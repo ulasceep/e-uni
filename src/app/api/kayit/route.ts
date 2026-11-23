@@ -3,7 +3,7 @@ import { z } from "zod";
 import { sql } from "@/lib/db";
 import { bolumGetir } from "@/lib/depo";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
-import { NviHatasi, nviDogrula, tcGecerliMi, tcOzet } from "@/lib/tc";
+import { NviHatasi, nviAtlaniyorMu, nviDogrula, tcGecerliMi, tcOzet } from "@/lib/tc";
 
 const yil = new Date().getFullYear();
 const isim = z.string().trim().min(2).max(60).regex(/^[\p{L}][\p{L} '.-]*$/u, "Geçersiz karakter");
@@ -43,7 +43,7 @@ export async function POST(req: Request) {
   const [var_] = await db`select 1 from profiller where tc_ozet = ${ozet}`;
   if (var_) return hata("Bu T.C. Kimlik Numarası ile zaten bir hesap var. Giriş yapmayı dene.", 409);
 
-  try {
+  if (!nviAtlaniyorMu()) try {
     if (!(await nviDogrula({ tc: v.tc, ad: v.ad, soyad: v.soyad, dogumYili: v.dogumYili }))) {
       return hata("Kimlik bilgileri doğrulanamadı. Ad, soyad (kimlikteki gibi), doğum yılı ve TC numarasını kontrol et.");
     }

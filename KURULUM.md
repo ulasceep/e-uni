@@ -2,6 +2,19 @@
 
 > **Site kapalı modu:** `SITE_KAPALI=1` tanımlıysa **veya** zorunlu ayarlardan biri (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `DATABASE_URL`, `TC_GIZLI_ANAHTAR`) eksikse tüm sayfalar "Çok yakında" sayfasını gösterir. Her şey hazır olduğunda Vercel'de `SITE_KAPALI` değişkenini silip yeniden deploy edin.
 
+## 0. Özel test (yayına çıkmadan ekip olarak denemek)
+Site herkese açılmadan sadece sizin kullanabileceğiniz bir şekilde canlıda denemek için:
+
+1. Aşağıdaki **1. ve 2. adımları** yap (Supabase SQL + Vercel değişkenleri). Ödeme için PayTR gerekmez; üyeliği admin panelinden manuel verirsiniz.
+2. Vercel'e ekle:
+   - `SITE_SIFRESI` = ekibe vereceğiniz bir şifre. Siteye girerken tarayıcı şifre sorar; kullanıcı adı alanına herhangi bir şey yazılabilir.
+   - `NVI_DOGRULAMA` = `kapali` (isteğe bağlı). NVİ servisi Vercel'in yurt dışı sunucularından yanıt vermezse kayıt yapılamaz; test sürecinde bununla kontrol atlanır. **Sadece site şifreliyken geçerlidir**, şifre kaldırılınca NVİ kontrolü otomatik devreye girer.
+   - `SITE_KAPALI` varsa **sil**.
+3. Supabase > **Authentication > Sign In / Providers > Email** bölümünde **"Confirm email" kapat**. Supabase'in ücretsiz e-posta servisi yalnızca proje ekibinin adreslerine e-posta gönderir; açık kalırsa diğer test hesapları onay e-postası alamaz. Yayından önce kendi SMTP'nizi bağlayıp tekrar açın.
+4. Redeploy → siteye girip üye ol → 3. adımla kendini admin yap → Yönetim > Öğrenciler'den test hesaplarına manuel üyelik ver.
+
+**Yayına alırken:** `SITE_SIFRESI` ve `NVI_DOGRULAMA` değişkenlerini silin, "Confirm email"i SMTP ile birlikte açın.
+
 ## 1. Supabase veritabanı
 1. Supabase panelinde **SQL Editor** sayfasını aç.
 2. `supabase/migrations/` klasöründeki dosyaları **sırayla** (tarih önekine göre) yapıştırıp **Run** de:

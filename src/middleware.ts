@@ -23,6 +23,22 @@ function siteKapaliMi() {
   );
 }
 
+/** Tarayıcı şifre penceresi (HTTP Basic). Kullanıcı adı önemsiz, sadece şifre kontrol edilir. */
+function sifreDogruMu(baslik: string | null, beklenen: string) {
+  if (!baslik?.startsWith("Basic ")) return false;
+  let cozulen = "";
+  try {
+    cozulen = new TextDecoder().decode(Uint8Array.from(atob(baslik.slice(6)), (c) => c.charCodeAt(0)));
+  } catch {
+    return false;
+  }
+  const gelen = cozulen.slice(cozulen.indexOf(":") + 1);
+  if (gelen.length !== beklenen.length) return false;
+  let fark = 0;
+  for (let i = 0; i < gelen.length; i++) fark |= gelen.charCodeAt(i) ^ beklenen.charCodeAt(i);
+  return fark === 0;
+}
+
 export async function middleware(req: NextRequest) {
   if (siteKapaliMi()) {
     if (req.nextUrl.pathname.startsWith("/api/")) return NextResponse.json({ hata: "Site henüz hizmette değil." }, { status: 503 });
@@ -31,6 +47,15 @@ export async function middleware(req: NextRequest) {
     hedef.search = "";
     return NextResponse.rewrite(hedef, { headers: { "x-robots-tag": "noindex" } });
   }
+  // Özel test modu: SITE_SIFRESI tanımlıysa site tarayıcı şifresiyle korunur (PayTR bildirimi hariç)
+  const siteSifresi = process.env.SITE_SIFRESI;
+  if (siteSifresi && req.nextUrl.pathname !== "/api/odeme/bildirim" && !sifreDogruMu(req.headers.get("authorization"), siteSifresi)) {
+    return new NextResponse("Bu site şu an özel test aşamasında.", {
+      status: 401,
+      headers: { "WWW-Authenticate": 'Basic realm="e-uni test", charset="UTF-8"', "x-robots-tag": "noindex" },
+    });
+  }
+
   let yanit = NextResponse.next({ request: req });
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL!;
   const anahtar = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;

@@ -24,6 +24,12 @@ const xmlKacis = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").r
 export class NviHatasi extends Error {}
 
 /**
+ * Test kolaylığı: NVI_DOGRULAMA=kapali iken NVİ sorgusu atlanır (algoritma kontrolü yine yapılır).
+ * Güvenlik için yalnızca site şifreyle korunurken (SITE_SIFRESI) geçerlidir; herkese açık sitede her zaman açıktır.
+ */
+export const nviAtlaniyorMu = () => process.env.NVI_DOGRULAMA === "kapali" && Boolean(process.env.SITE_SIFRESI);
+
+/**
  * Nüfus ve Vatandaşlık İşleri (NVİ) KPSPublic servisiyle kimlik doğrulama.
  * TC + ad + soyad + doğum yılı eşleşirse true döner.
  */

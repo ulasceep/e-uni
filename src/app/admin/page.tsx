@@ -5,6 +5,7 @@ import { tlYaz } from "@/lib/uyelik";
 import { aiHazirMi } from "@/lib/ai";
 import { paytrHazirMi } from "@/lib/paytr";
 import { genelIstatistik, gunlukKayitlar } from "@/lib/yonetim";
+import { nviAtlaniyorMu } from "@/lib/tc";
 
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
@@ -31,8 +32,10 @@ export default async function GenelBakis() {
         })}
       </div>
 
-      {(s.bekleyen_odeme > 0 || !paytrHazirMi() || !aiHazirMi()) && (
+      {(s.bekleyen_odeme > 0 || !paytrHazirMi() || !aiHazirMi() || nviAtlaniyorMu() || process.env.SITE_SIFRESI) && (
         <div className="space-y-2">
+          {process.env.SITE_SIFRESI && <p className="rounded-2xl bg-lila px-4 py-2.5 text-sm text-lila-koyu">🔒 Özel test modu açık: site şifreyle korunuyor. Yayına alırken Vercel&apos;den SITE_SIFRESI değişkenini silin.</p>}
+          {nviAtlaniyorMu() && <p className="rounded-2xl bg-pembe px-4 py-2.5 text-sm text-pembe-koyu">⚠ NVİ kimlik doğrulaması kapalı (NVI_DOGRULAMA=kapali). Sadece test içindir; site herkese açılınca otomatik olarak devreye girer.</p>}
           {s.bekleyen_odeme > 0 && <p className="rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">⚠ {s.bekleyen_odeme} ödeme 1 saatten uzun süredir sonuçlanmadı. <Link href="/admin/odemeler?durum=bekliyor" className="font-bold underline">İncele</Link></p>}
           {!paytrHazirMi() && <p className="rounded-2xl bg-mavi-100 px-4 py-2.5 text-sm text-mavi-700">ℹ PayTR yapılandırılmadı: online ödeme kapalı, öğrencilere Öğrenciler sekmesinden manuel üyelik verebilirsin.</p>}
           {!aiHazirMi() && <p className="rounded-2xl bg-mavi-100 px-4 py-2.5 text-sm text-mavi-700">ℹ AI anahtarı yok: sınavlar hazır soru havuzundan çalışır ve asistan önerileri çalışır; ancak klasik cevaplar puanlanmaz (öğrenci örnek cevapla karşılaştırır) ve asistan sohbeti kapalıdır.</p>}
