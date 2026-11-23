@@ -11,13 +11,29 @@ function acikMi(yol: string) {
   return ACIK.some((a) => yol === a || (a !== "/" && yol.startsWith(a + "/")));
 }
 
+/**
+ * Site kapalı modu: SITE_KAPALI=1 ise ya da zorunlu ayarlar eksikse her sayfa "Çok yakında" sayfasını gösterir.
+ * Böylece yapılandırma tamamlanmadan yayına çıkan bir sürüm çökmez; açılış zamanını SITE_KAPALI belirler.
+ */
+function siteKapaliMi() {
+  return (
+    process.env.SITE_KAPALI === "1" ||
+    !process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ||
+    !process.env.DATABASE_URL || !process.env.TC_GIZLI_ANAHTAR
+  );
+}
+
 export async function middleware(req: NextRequest) {
-  let yanit = NextResponse.next({ request: req });
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const anahtar = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-  if (!url || !anahtar) {
-    return acikMi(req.nextUrl.pathname) ? yanit : new NextResponse("Sunucu yapılandırması eksik (Supabase).", { status: 503 });
+  if (siteKapaliMi()) {
+    if (req.nextUrl.pathname.startsWith("/api/")) return NextResponse.json({ hata: "Site henüz hizmette değil." }, { status: 503 });
+    const hedef = req.nextUrl.clone();
+    hedef.pathname = "/yakinda";
+    hedef.search = "";
+    return NextResponse.rewrite(hedef, { headers: { "x-robots-tag": "noindex" } });
   }
+  let yanit = NextResponse.next({ request: req });
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL!;
+  const anahtar = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
 
   const supabase = createServerClient(url, anahtar, {
     cookies: {

@@ -1,5 +1,7 @@
 # e-üni Kurulum Rehberi
 
+> **Site kapalı modu:** `SITE_KAPALI=1` tanımlıysa **veya** zorunlu ayarlardan biri (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `DATABASE_URL`, `TC_GIZLI_ANAHTAR`) eksikse tüm sayfalar "Çok yakında" sayfasını gösterir. Her şey hazır olduğunda Vercel'de `SITE_KAPALI` değişkenini silip yeniden deploy edin.
+
 ## 1. Supabase veritabanı
 1. Supabase panelinde **SQL Editor** sayfasını aç.
 2. `supabase/migrations/` klasöründeki dosyaları **sırayla** (tarih önekine göre) yapıştırıp **Run** de:
