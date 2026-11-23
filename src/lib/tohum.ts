@@ -1,4 +1,4 @@
-import type { Bolum, Ders, Fakulte, Mufredat } from "./tipler";
+import type { Bolum, Ders, Fakulte } from "./tipler";
 
 export const fakulteler: Fakulte[] = [
   { id: "muhendislik", ad: "Mühendislik Fakültesi", aciklama: "Bilgisayar, Elektrik-Elektronik, Makine, Endüstri ve İnşaat mühendisliği." },
@@ -80,29 +80,4 @@ export const dersler: Ders[] = [
     ["Zemin özellikleri", "Sınıflandırma", "Kompaksiyon", "Permeabilite", "Efektif gerilme", "Konsolidasyon", "Kayma direnci"]),
   d("insaat", "akiskanlar-mekanigi", "INS204", "Akışkanlar Mekaniği", 2, "Bahar",
     ["Akışkan özellikleri", "Hidrostatik", "Kaldırma kuvveti", "Akışkan kinematiği", "Bernoulli", "Momentum denklemi", "Boyut analizi", "Boru akımları"]),
-];
-
-// AI anahtarı olmadan da site dolu görünsün diye hazır örnek müfredat
-export const ornekMufredatlar: Mufredat[] = [
-  {
-    dersId: "veri-yapilari",
-    kaynak: "ornek",
-    olusturulma: "2026-11-23T00:00:00.000Z",
-    haftalar: [
-      { hafta: 1, baslik: "Giriş ve Algoritma Analizi", altKonular: ["Veri yapısı kavramı", "Zaman/alan karmaşıklığı", "Big-O, Ω, Θ"], ogrenmeHedefleri: ["Bir algoritmanın karmaşıklığını hesaplayabilmek"] },
-      { hafta: 2, baslik: "Diziler", altKonular: ["Statik/dinamik diziler", "Çok boyutlu diziler", "Amortize analiz"], ogrenmeHedefleri: ["Dinamik dizi büyütme maliyetini açıklayabilmek"] },
-      { hafta: 3, baslik: "Bağlı Listeler", altKonular: ["Tek yönlü", "Çift yönlü", "Dairesel liste"], ogrenmeHedefleri: ["Ekleme/silme işlemlerini kodlayabilmek"] },
-      { hafta: 4, baslik: "Yığın (Stack)", altKonular: ["Push/Pop", "Dizi ve liste ile gerçekleme", "Infix-postfix dönüşümü"], ogrenmeHedefleri: ["Postfix ifade değerlendirebilmek"] },
-      { hafta: 5, baslik: "Kuyruk (Queue)", altKonular: ["Dairesel kuyruk", "Öncelikli kuyruk kavramı", "Deque"], ogrenmeHedefleri: ["Dairesel kuyruğu gerçekleyebilmek"] },
-      { hafta: 6, baslik: "Özyineleme", altKonular: ["Taban durum", "Özyineleme ağacı", "Kuyruk özyinelemesi"], ogrenmeHedefleri: ["Özyinelemeli çözümün karmaşıklığını bulabilmek"] },
-      { hafta: 7, baslik: "Vize Tekrarı", altKonular: ["1-6. hafta özeti", "Örnek problemler"], ogrenmeHedefleri: ["Vize konularını bütüncül değerlendirebilmek"] },
-      { hafta: 8, baslik: "Ağaçlar", altKonular: ["Terminoloji", "İkili ağaç", "Preorder/Inorder/Postorder"], ogrenmeHedefleri: ["Ağaç gezinme çıktısını üretebilmek"] },
-      { hafta: 9, baslik: "İkili Arama Ağacı", altKonular: ["Arama", "Ekleme", "Silme (3 durum)"], ogrenmeHedefleri: ["BST üzerinde silme yapabilmek"] },
-      { hafta: 10, baslik: "Dengeli Ağaçlar (AVL)", altKonular: ["Denge faktörü", "Tekli/çiftli döndürme"], ogrenmeHedefleri: ["Ekleme sonrası AVL dengelemesi yapabilmek"] },
-      { hafta: 11, baslik: "Heap ve Öncelikli Kuyruk", altKonular: ["Min/Max heap", "Heapify", "Heap sort"], ogrenmeHedefleri: ["Diziden heap inşa edebilmek"] },
-      { hafta: 12, baslik: "Hash Tabloları", altKonular: ["Hash fonksiyonu", "Zincirleme", "Açık adresleme", "Yük faktörü"], ogrenmeHedefleri: ["Çakışma çözüm yöntemlerini karşılaştırabilmek"] },
-      { hafta: 13, baslik: "Graflar", altKonular: ["Komşuluk matrisi/listesi", "BFS", "DFS"], ogrenmeHedefleri: ["BFS/DFS ziyaret sırasını bulabilmek"] },
-      { hafta: 14, baslik: "Sıralama Algoritmaları", altKonular: ["Insertion/Selection", "Merge sort", "Quick sort", "Karşılaştırma"], ogrenmeHedefleri: ["Algoritmaları karmaşıklık açısından karşılaştırabilmek"] },
-    ],
-  },
 ];

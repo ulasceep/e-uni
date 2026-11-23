@@ -1,8 +1,7 @@
 import "server-only";
 import { sql } from "./db";
 import type { Bolum, Ders, Fakulte, Mufredat, MufredatHaftasi, Sinav, Soru } from "./tipler";
-import { bolumler, dersler, fakulteler, ornekMufredatlar } from "./tohum";
-import { ornekSorular } from "./tohumSorular";
+import { bolumler, dersler, fakulteler } from "./tohum";
 
 /**
  * Veri katmanı: koddaki hazır içerik (tohum) + Supabase Postgres'teki eklemeler.
@@ -69,13 +68,12 @@ export async function konuBasliklariniGuncelle(dersId: string, basliklar: string
 export async function mufredatGetir(dersId: string): Promise<Mufredat | undefined> {
   const [m] = await sql()<{ haftalar: MufredatHaftasi[]; kaynak: "ai" | "ornek"; olusturulma: Date }[]>`
     select haftalar, kaynak, olusturulma from mufredatlar where ders_id = ${dersId}`;
-  if (m) return { dersId, haftalar: m.haftalar, kaynak: m.kaynak, olusturulma: m.olusturulma.toISOString() };
-  return ornekMufredatlar.find((x) => x.dersId === dersId);
+  return m ? { dersId, haftalar: m.haftalar, kaynak: m.kaynak, olusturulma: m.olusturulma.toISOString() } : undefined;
 }
 
 export async function mufredatliDersIdleri(): Promise<Set<string>> {
   const satirlar = await sql()<{ ders_id: string }[]>`select ders_id from mufredatlar`;
-  return new Set([...satirlar.map((s) => s.ders_id), ...ornekMufredatlar.map((m) => m.dersId)]);
+  return new Set(satirlar.map((s) => s.ders_id));
 }
 
 export async function mufredatKaydet(m: Mufredat): Promise<void> {
@@ -99,16 +97,15 @@ const soruCevir = (s: SoruSatiri): Soru => ({
 export async function dersSorulari(dersId: string, haftalar?: number[]): Promise<Soru[]> {
   const db = sql();
   const satirlar = haftalar
-    ? await db<SoruSatiri[]>`select * from sorular where ders_id = ${dersId} and hafta = any(${haftalar}::smallint[])`
-    : await db<SoruSatiri[]>`select * from sorular where ders_id = ${dersId}`;
-  const ornek = ornekSorular.filter((s) => s.dersId === dersId && (!haftalar || haftalar.includes(s.hafta)));
-  return [...ornek, ...satirlar.map(soruCevir)];
+    ? await db<SoruSatiri[]>`select * from sorular where aktif and ders_id = ${dersId} and hafta = any(${haftalar}::smallint[])`
+    : await db<SoruSatiri[]>`select * from sorular where aktif and ders_id = ${dersId}`;
+  return satirlar.map(soruCevir);
 }
 
 export async function sorulariGetir(idler: string[]): Promise<Soru[]> {
   if (!idler.length) return [];
   const satirlar = await sql()<SoruSatiri[]>`select * from sorular where id = any(${idler}::text[])`;
-  const harita = new Map<string, Soru>([...ornekSorular.map((s) => [s.id, s] as const), ...satirlar.map((s) => [s.id, soruCevir(s)] as const)]);
+  const harita = new Map<string, Soru>(satirlar.map((s) => [s.id, soruCevir(s)] as const));
   return idler.map((id) => harita.get(id)).filter((s): s is Soru => Boolean(s));
 }
 

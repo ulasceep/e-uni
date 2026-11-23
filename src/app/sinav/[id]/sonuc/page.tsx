@@ -3,6 +3,7 @@ import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { dersGetir, mufredatGetir, sinavGetir } from "@/lib/depo";
 import { sinavSorulari, toplamPuan } from "@/lib/sinav";
+import SoruMetni from "@/components/SoruMetni";
 import { erisimVarMi, girisGerekli } from "@/lib/uyelik";
 import { analizEt } from "@/lib/asistan";
 import OneriKartlari from "@/components/asistan/OneriKartlari";
@@ -128,7 +129,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
                 <span className="etiket bg-mavi-50 text-slate-600">{TIP_AD[s.tip]} · {s.hafta}. hafta</span>
                 <span className={`etiket ml-auto ${durum.sinif}`}>{durum.ad}</span>
               </div>
-              <p className="mt-3 whitespace-pre-line font-semibold">{s.metin}</p>
+              <SoruMetni metin={s.metin} className="mt-3 font-semibold" />
 
               {s.tip !== "klasik" ? (
                 <ul className={`mt-3 grid gap-2 text-sm ${s.tip === "dy" ? "sm:grid-cols-2" : ""}`}>
@@ -152,14 +153,14 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
                   </div>
                   <div className="rounded-2xl bg-nane p-3">
                     <p className="font-bold text-nane-koyu">Örnek cevap</p>
-                    <p className="mt-1 whitespace-pre-line text-slate-700">{s.ornekCevap}</p>
+                    <SoruMetni metin={s.ornekCevap} className="mt-1 text-slate-700" />
                   </div>
                   {r?.geriBildirim && (
                     <p className="rounded-2xl bg-lila p-3 md:col-span-2"><b className="text-lila-koyu">✦ AI geri bildirimi:</b> {r.geriBildirim}</p>
                   )}
                 </div>
               )}
-              <p className="mt-3 rounded-2xl bg-mavi-50 p-3 text-sm"><b className="text-mavi-700">Açıklama:</b> {s.aciklama}</p>
+              <div className="mt-3 rounded-2xl bg-mavi-50 p-3 text-sm"><b className="text-mavi-700">Açıklama:</b> <SoruMetni metin={s.aciklama} className="inline" /></div>
             </li>
           );
         })}

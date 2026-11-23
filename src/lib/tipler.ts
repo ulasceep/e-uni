@@ -23,7 +23,7 @@ export type Mufredat = {
   dersId: string;
   haftalar: MufredatHaftasi[];
   olusturulma: string; // ISO tarih
-  kaynak: "ai" | "ornek";
+  kaynak: "ai" | "ornek" | "editor";
 };
 
 export type Zorluk = "kolay" | "orta" | "zor";
@@ -40,7 +40,7 @@ export type Soru = {
   dogru: number; // coktan: 0-4, dy: 0=Doğru 1=Yanlış, klasik: -1
   ornekCevap: string; // klasik için beklenen cevap (diğerlerinde boş)
   aciklama: string;
-  kaynak: "ai" | "ornek";
+  kaynak: "ai" | "ornek" | "editor";
 };
 
 /** Öğrenciye giden, cevapsız soru */

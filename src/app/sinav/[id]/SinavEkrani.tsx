@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { AcikSoru, Cevap } from "@/lib/tipler";
+import SoruMetni from "@/components/SoruMetni";
 
 const TIP_AD = { coktan: "Çoktan seçmeli", dy: "Doğru / Yanlış", klasik: "Klasik" } as const;
 
@@ -117,7 +118,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
             <span className="etiket bg-mavi-50 text-slate-600">{TIP_AD[soru.tip]}</span>
             <span className={`etiket ${soru.hafta <= 7 ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>{soru.hafta}. hafta</span>
           </div>
-          <p className="mt-4 whitespace-pre-line text-lg font-semibold leading-relaxed">{soru.metin}</p>
+          <SoruMetni metin={soru.metin} className="mt-4 text-lg font-semibold leading-relaxed" />
 
           {soru.tip === "klasik" ? (
             <textarea
@@ -143,7 +144,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
                     <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-bold ${secili ? "bg-mavi-500 text-white" : "bg-mavi-50 text-mavi-700"}`}>
                       {soru.tip === "dy" ? (i === 0 ? "D" : "Y") : String.fromCharCode(65 + i)}
                     </span>
-                    <span>{sik}</span>
+                    <span className="whitespace-pre-line">{sik}</span>
                   </button>
                 );
               })}

@@ -25,10 +25,9 @@ async function sinavCoz(ctx, haftalar, basari, zorluk = "orta", tipler = ["cokta
   if (!r.ok()) throw new Error(await r.text());
   const { id } = await r.json();
   const [s] = await sql`select soru_idleri from sinavlar where id = ${id}`;
-  const { ornekSorular } = await import("../../src/lib/tohumSorular.ts").catch(() => ({ ornekSorular: null }));
   const dogrular = new Map((await sql`select id, dogru, hafta from sorular where id = any(${s.soru_idleri})`).map((x) => [x.id, x]));
   const cevaplar = s.soru_idleri.map((sid) => {
-    const bilgi = dogrular.get(sid) ?? ornekSorular?.find((o) => o.id === sid);
+    const bilgi = dogrular.get(sid);
     const oran = typeof basari === "function" ? basari(bilgi?.hafta) : basari;
     const dogru = bilgi?.dogru ?? 0;
     const sec = Math.random() < oran ? dogru : (dogru + 1) % (dogru > 1 ? 5 : 2);

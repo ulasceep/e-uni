@@ -1,0 +1,62 @@
+# İçerik Klasörü
+
+Derslerin müfredatı ve soru havuzu burada, **okunabilir metin dosyaları** olarak durur.
+Bir dosyayı düzelttikten sonra:
+
+```bash
+npm run icerik:kontrol   # hataları gösterir, veritabanına dokunmaz
+npm run icerik:yukle     # doğrular ve veritabanına yükler (DATABASE_URL gerekli)
+```
+
+## Klasör yapısı
+
+```
+icerik/
+  ortak/matematik-1/          ← birden çok bölümde aynı olan ders
+    ders.json
+    hafta-01.md … hafta-14.md
+  bilgisayar/veri-yapilari/
+    ders.json
+    hafta-01.md … hafta-14.md
+```
+
+`ders.json`: hangi derslere uygulanacağı (`dersler`) ve 14 haftalık müfredat.
+Ortak derslerde `dersler` listesine tüm bölümlerin ders kimlikleri yazılır; içerik hepsine birden yüklenir.
+
+## Soru dosyası (`hafta-XX.md`)
+
+Her hafta üç bölümden oluşur: `## kolay`, `## orta`, `## zor` (her birinde hedef 8 soru).
+Her soru `? tip` satırıyla başlar.
+
+```
+# 4. Hafta: Yığın (Stack)
+
+## kolay
+
+? coktan
+Yığın veri yapısı hangi prensiple çalışır?
+- FIFO (ilk giren ilk çıkar)
+* LIFO (son giren ilk çıkar)
+- Öncelik sırası
+- Rastgele erişim
+- Sıralı erişim
+> Yığında son eklenen eleman ilk çıkarılır.
+
+? dy
+Yığında ekleme ve çıkarma aynı uçtan yapılır.
+= doğru
+> Her iki işlem de tepe (top) üzerinden yapılır.
+
+? klasik
+Yığının bir dizi ile nasıl gerçekleneceğini açıklayınız.
+= Bir dizi ve tepe indeksi tutulur. push: top++ ve dizi[top] = x …
+> Taşma (overflow) ve boşluk (underflow) kontrolleri de anlatılmalıdır.
+```
+
+Kurallar:
+- **Çoktan seçmeli:** tam 5 şık; yanlışlar `-`, doğru olan `*` ile başlar.
+- **Doğru/Yanlış:** `= doğru` veya `= yanlış`.
+- **Klasik:** `=` ile başlayan satır(lar) örnek cevap ve puanlama ölçütüdür.
+- `>` ile başlayan satır(lar) öğrenciye sonuçta gösterilen açıklamadır (zorunlu).
+- Soru metninde kod gerekiyorsa üç ters tırnakla (```) blok açılabilir.
+- Soruların sırasını değiştirmek soru kimliklerini değiştirir; düzeltme yaparken yerinde düzeltin.

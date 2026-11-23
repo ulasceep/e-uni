@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "icerik:kontrol": "node scripts/icerik/yukle.mjs --kontrol",
+    "icerik:yukle": "node scripts/icerik/yukle.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.13.0",
