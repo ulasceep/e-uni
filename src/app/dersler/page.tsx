@@ -2,6 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { fakulteBolumleri, tumFakulteler, bolumDersleri } from "@/lib/depo";
 
+const PASTEL = ["bg-lila text-lila-koyu", "bg-nane text-nane-koyu", "bg-seftali text-seftali-koyu", "bg-limon text-limon-koyu", "bg-pembe text-pembe-koyu"];
+
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Dersler · e-üni" };
 
@@ -16,20 +18,20 @@ export default async function DerslerSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <h1 className="font-serif text-4xl font-bold">Bölümünü seç</h1>
-      <p className="mt-2 text-lacivert-700">Bölümünü seç, dersini bul, hafta hafta çalış.</p>
+      <h1 className="baslik text-4xl">Bölümünü seç</h1>
+      <p className="mt-2 text-slate-600">Bölümünü seç, dersini bul, hafta hafta çalış.</p>
 
       {veri.map(({ f, bolumler }) => (
         <section key={f.id} className="mt-10">
-          <h2 className="font-serif text-2xl font-bold">{f.ad}</h2>
-          <p className="text-sm text-lacivert-400">{f.aciklama}</p>
+          <h2 className="baslik text-2xl">{f.ad}</h2>
+          <p className="text-sm text-slate-600">{f.aciklama}</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {bolumler.map(({ b, sayi }) => (
-              <Link key={b.id} href={`/dersler/${b.id}`} className="kart group flex items-center gap-4 transition hover:-translate-y-0.5 hover:border-altin-400">
-                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-lacivert-800 text-xl text-altin-400">{b.ikon}</span>
+            {bolumler.map(({ b, sayi }, i) => (
+              <Link key={b.id} href={`/dersler/${b.id}`} className="kart group flex items-center gap-4 transition hover:-translate-y-1 hover:shadow-kabarik">
+                <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl text-xl ${PASTEL[i % PASTEL.length]}`}>{b.ikon}</span>
                 <span>
-                  <span className="block font-semibold group-hover:text-lacivert-600">{b.ad}</span>
-                  <span className="text-sm text-lacivert-400">{sayi} ders</span>
+                  <span className="block font-semibold group-hover:text-mavi-700">{b.ad}</span>
+                  <span className="text-sm text-slate-600">{sayi} ders</span>
                 </span>
               </Link>
             ))}

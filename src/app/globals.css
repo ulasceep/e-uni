@@ -4,26 +4,29 @@
 
 html { scroll-behavior: smooth; }
 body {
-  @apply bg-krem-50 text-lacivert-900 font-sans antialiased;
+  @apply bg-mavi-50 text-mavi-900 font-sans antialiased;
 }
 
 @layer components {
-  .btn-altin {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-altin-500 px-5 py-2.5 font-semibold text-lacivert-900 transition hover:bg-altin-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-altin-300 disabled:opacity-50;
+  .baslik {
+    @apply font-extrabold tracking-tight text-mavi-900;
+  }
+  .btn-ana {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-mavi-500 px-6 py-2.5 font-semibold text-white shadow-kabarik transition hover:-translate-y-0.5 hover:bg-mavi-600 focus:outline-none focus-visible:ring-4 focus-visible:ring-mavi-200 disabled:translate-y-0 disabled:opacity-50 disabled:shadow-none;
   }
   .btn-cerceve {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-lacivert-200 bg-white px-5 py-2.5 font-semibold text-lacivert-800 transition hover:border-lacivert-400 hover:bg-lacivert-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-mavi-200 bg-white px-6 py-2 font-semibold text-mavi-700 transition hover:border-mavi-400 hover:bg-mavi-50 disabled:opacity-50;
   }
   .kart {
-    @apply rounded-xl border border-krem-200 bg-white p-6 shadow-kart;
+    @apply rounded-3xl border border-mavi-100 bg-white p-6 shadow-kart;
   }
   .kapsayici {
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
   }
-}
-
-@layer components {
+  .etiket {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold;
+  }
   .giris-alani {
-    @apply block w-full rounded-lg border border-lacivert-200 bg-white px-3 py-2 font-normal text-lacivert-900 outline-none transition focus:border-altin-500 focus:ring-2 focus:ring-altin-300/50;
+    @apply block w-full rounded-2xl border-2 border-mavi-100 bg-white px-4 py-2.5 font-normal text-mavi-900 outline-none transition focus:border-mavi-400 focus:ring-4 focus:ring-mavi-100;
   }
 }

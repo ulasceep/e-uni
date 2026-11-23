@@ -11,8 +11,8 @@ const satirlar = (metin: string) =>
 
 function Bildirim({ durum }: { durum: Durum }) {
   if (!durum) return null;
-  const renk = { basari: "bg-green-50 text-green-800 border-green-200", hata: "bg-red-50 text-red-800 border-red-200", bilgi: "bg-lacivert-50 text-lacivert-700 border-lacivert-100" }[durum.tur];
-  return <p role="status" className={`mt-4 rounded-lg border px-3 py-2 text-sm ${renk}`}>{durum.mesaj}</p>;
+  const renk = { basari: "bg-nane text-nane-koyu border-nane-koyu/20", hata: "bg-pembe text-pembe-koyu border-pembe-koyu/20", bilgi: "bg-mavi-100 text-mavi-700 border-mavi-200" }[durum.tur];
+  return <p role="status" className={`mt-4 rounded-2xl border px-4 py-2.5 text-sm ${renk}`}>{durum.mesaj}</p>;
 }
 
 export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolumler: Bolum[]; dersler: Ders[]; aiMufredatli: string[] }) {
@@ -111,10 +111,10 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
     return (
       <div className="kapsayici grid min-h-[60vh] place-items-center py-12">
         <form onSubmit={(e) => { e.preventDefault(); giris(sifre); }} className="kart w-full max-w-sm">
-          <h1 className="font-serif text-2xl font-bold">Yönetim Paneli</h1>
+          <h1 className="baslik text-2xl">Yönetim Paneli</h1>
           <label className="mt-4 block text-sm font-semibold" htmlFor="sifre">Yönetici şifresi</label>
           <input id="sifre" type="password" value={sifre} onChange={(e) => setSifre(e.target.value)} className="giris-alani mt-1" required />
-          <button className="btn-altin mt-4 w-full">Giriş</button>
+          <button className="btn-ana mt-4 w-full">Giriş</button>
           <Bildirim durum={girisDurum} />
         </form>
       </div>
@@ -123,9 +123,9 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
 
   return (
     <div className="kapsayici py-12">
-      <h1 className="font-serif text-4xl font-bold">Yönetim Paneli</h1>
+      <h1 className="baslik text-4xl">Yönetim Paneli</h1>
       {!aiHazir && (
-        <p className="mt-4 rounded-lg border border-altin-300 bg-altin-300/20 px-3 py-2 text-sm">
+        <p className="mt-4 rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">
           ⚠ <b>ANTHROPIC_API_KEY</b> tanımlı değil. Başlıkları kaydedebilirsin ama AI müfredat üretimi çalışmaz.
         </p>
       )}
@@ -141,7 +141,7 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
 
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
         <section className="kart">
-          <h2 className="font-serif text-xl font-bold">Konu başlıkları → AI müfredat</h2>
+          <h2 className="baslik text-xl">Konu başlıkları → AI müfredat</h2>
           <label className="mt-4 block text-sm font-semibold">
             Ders
             <select value={dersId} onChange={(e) => setDersId(e.target.value)} className="giris-alani mt-1">
@@ -151,26 +151,26 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
             </select>
           </label>
           <label className="mt-4 block text-sm font-semibold">
-            Konu başlıkları <span className="font-normal text-lacivert-400">(her satıra bir başlık)</span>
+            Konu başlıkları <span className="font-normal text-slate-600">(her satıra bir başlık)</span>
             <textarea value={basliklar} onChange={(e) => setBasliklar(e.target.value)} rows={12} className="giris-alani mt-1 font-mono text-sm" />
           </label>
-          <p className="mt-1 text-xs text-lacivert-400">{satirlar(basliklar).length} başlık</p>
+          <p className="mt-1 text-xs text-slate-600">{satirlar(basliklar).length} başlık</p>
           <div className="mt-4 flex flex-wrap gap-2">
-            <button onClick={mufredatUret} disabled={isleniyor || !dersId || !aiHazir} className="btn-altin">
+            <button onClick={mufredatUret} disabled={isleniyor || !dersId || !aiHazir} className="btn-ana">
               {isleniyor ? "Çalışıyor…" : "✦ AI ile müfredat üret"}
             </button>
             <button onClick={basliklariKaydet} disabled={isleniyor || !dersId} className="btn-cerceve">Sadece başlıkları kaydet</button>
           </div>
           <Bildirim durum={durum} />
           {sonMufredat && (
-            <ol className="mt-4 max-h-80 space-y-1 overflow-auto rounded-lg bg-krem-50 p-3 text-sm">
+            <ol className="mt-4 max-h-80 space-y-1 overflow-auto rounded-2xl bg-mavi-50 p-4 text-sm">
               {sonMufredat.haftalar.map((h) => <li key={h.hafta}><b>{h.hafta}.</b> {h.baslik}</li>)}
             </ol>
           )}
         </section>
 
         <section className="kart">
-          <h2 className="font-serif text-xl font-bold">Yeni ders ekle</h2>
+          <h2 className="baslik text-xl">Yeni ders ekle</h2>
           <form onSubmit={dersEkle} className="mt-4 grid gap-3 sm:grid-cols-2">
             <label className="text-sm font-semibold">Ders kodu<input value={yeni.kod} onChange={(e) => setYeni({ ...yeni, kod: e.target.value })} placeholder="BIL305" className="giris-alani mt-1" required /></label>
             <label className="text-sm font-semibold">Ders adı<input value={yeni.ad} onChange={(e) => setYeni({ ...yeni, ad: e.target.value })} placeholder="Bilgisayar Ağları" className="giris-alani mt-1" required /></label>
@@ -184,10 +184,10 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
                 <option>Güz</option><option>Bahar</option>
               </select>
             </label>
-            <label className="text-sm font-semibold sm:col-span-2">Konu başlıkları <span className="font-normal text-lacivert-400">(her satıra bir)</span>
+            <label className="text-sm font-semibold sm:col-span-2">Konu başlıkları <span className="font-normal text-slate-600">(her satıra bir)</span>
               <textarea value={yeni.basliklar} onChange={(e) => setYeni({ ...yeni, basliklar: e.target.value })} rows={6} className="giris-alani mt-1 font-mono text-sm" required />
             </label>
-            <button className="btn-altin sm:col-span-2">Dersi ekle</button>
+            <button className="btn-ana sm:col-span-2">Dersi ekle</button>
           </form>
           <Bildirim durum={yeniDurum} />
         </section>

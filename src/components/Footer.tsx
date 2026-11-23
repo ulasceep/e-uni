@@ -1,34 +1,31 @@
 import Link from "next/link";
+import Logo from "./Logo";
 
 export default function Footer() {
   return (
-    <footer className="bg-lacivert-900 text-lacivert-100">
+    <footer className="mt-20 border-t border-mavi-100 bg-white">
       <div className="kapsayici grid gap-8 py-12 sm:grid-cols-3">
         <div>
-          <p className="font-serif text-xl font-bold text-white">
-            e-<span className="text-altin-400">üni</span>
-          </p>
-          <p className="mt-2 text-sm text-lacivert-200">
-            Yapay zeka destekli testler, örnek vizeler ve ders notlarıyla sınavlara hazırlan.
-          </p>
+          <Logo />
+          <p className="mt-3 text-sm text-slate-500">Yapay zeka destekli testler, örnek vizeler ve ders notlarıyla sınavlara hazırlan.</p>
         </div>
         <div>
-          <p className="font-semibold text-white">Keşfet</p>
-          <ul className="mt-2 space-y-1 text-sm">
-            <li><Link href="/dersler" className="hover:text-altin-300">Dersler</Link></li>
-            <li><Link href="/testler" className="hover:text-altin-300">Testler</Link></li>
-            <li><Link href="/notlar" className="hover:text-altin-300">Notlar</Link></li>
+          <p className="font-bold">Keşfet</p>
+          <ul className="mt-2 space-y-1.5 text-sm text-slate-600">
+            <li><Link href="/dersler" className="hover:text-mavi-600">Dersler</Link></li>
+            <li><Link href="/testler" className="hover:text-mavi-600">Testler</Link></li>
+            <li><Link href="/notlar" className="hover:text-mavi-600">Notlar</Link></li>
           </ul>
         </div>
         <div>
-          <p className="font-semibold text-white">Hesap</p>
-          <ul className="mt-2 space-y-1 text-sm">
-            <li><Link href="/giris" className="hover:text-altin-300">Giriş Yap</Link></li>
-            <li><Link href="/panel" className="hover:text-altin-300">İlerlemem</Link></li>
+          <p className="font-bold">Hesap</p>
+          <ul className="mt-2 space-y-1.5 text-sm text-slate-600">
+            <li><Link href="/giris" className="hover:text-mavi-600">Giriş Yap</Link></li>
+            <li><Link href="/panel" className="hover:text-mavi-600">İlerlemem</Link></li>
           </ul>
         </div>
       </div>
-      <div className="border-t border-lacivert-700 py-4 text-center text-xs text-lacivert-200">
+      <div className="border-t border-mavi-100 py-4 text-center text-xs text-slate-400">
         © {new Date().getFullYear()} e-üni · AI içerikleri hata içerebilir, resmi kaynaklarla doğrulayın.
       </div>
     </footer>

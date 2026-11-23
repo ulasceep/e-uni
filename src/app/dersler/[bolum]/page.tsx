@@ -29,25 +29,25 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   return (
     <div className="kapsayici py-12">
       <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }]} />
-      <h1 className="mt-3 font-serif text-4xl font-bold">{bolum.ad}</h1>
+      <h1 className="mt-3 baslik text-4xl">{bolum.ad}</h1>
 
-      {dersler.length === 0 && <p className="mt-8 text-lacivert-700">Bu bölüme henüz ders eklenmedi.</p>}
+      {dersler.length === 0 && <p className="mt-8 text-slate-600">Bu bölüme henüz ders eklenmedi.</p>}
 
       {[...gruplar.entries()].map(([grup, liste]) => (
         <section key={grup} className="mt-10">
-          <h2 className="border-b border-krem-200 pb-2 font-serif text-xl font-bold">{grup}</h2>
+          <h2 className="baslik border-b-2 border-mavi-100 pb-2 text-xl">{grup}</h2>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
             {liste.map((d) => (
               <li key={d.id}>
-                <Link href={`/dersler/${bolum.id}/${d.id}`} className="kart flex items-center justify-between gap-3 p-4 transition hover:border-altin-400">
+                <Link href={`/dersler/${bolum.id}/${d.id}`} className="kart flex items-center justify-between gap-3 p-4 transition hover:shadow-kabarik">
                   <span>
-                    <span className="block text-xs font-semibold text-lacivert-400">{d.kod}</span>
+                    <span className="block text-xs font-semibold text-slate-600">{d.kod}</span>
                     <span className="font-semibold">{d.ad}</span>
                   </span>
                   {hazir.has(d.id) ? (
-                    <span className="shrink-0 rounded-full bg-green-100 px-2.5 py-1 text-xs font-semibold text-green-800">Müfredat hazır</span>
+                    <span className="shrink-0 etiket shrink-0 bg-nane text-nane-koyu">Müfredat hazır</span>
                   ) : (
-                    <span className="shrink-0 rounded-full bg-krem-100 px-2.5 py-1 text-xs font-semibold text-lacivert-400">{d.konuBasliklari.length} konu</span>
+                    <span className="etiket shrink-0 bg-mavi-50 text-mavi-700">{d.konuBasliklari.length} konu</span>
                   )}
                 </Link>
               </li>

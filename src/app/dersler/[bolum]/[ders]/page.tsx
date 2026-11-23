@@ -23,11 +23,11 @@ export default async function DersSayfasi({ params }: P) {
       <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad, href: `/dersler/${bolum.id}` }, { ad: ders.ad }]} />
       <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="text-sm font-semibold text-altin-600">{ders.kod} · {ders.sinif}. Sınıf · {ders.donem}</p>
-          <h1 className="font-serif text-4xl font-bold">{ders.ad}</h1>
+          <p className="text-sm font-semibold text-mavi-600">{ders.kod} · {ders.sinif}. Sınıf · {ders.donem}</p>
+          <h1 className="baslik text-4xl">{ders.ad}</h1>
         </div>
         {mufredat && (
-          <p className="text-xs text-lacivert-400">
+          <p className="text-xs text-slate-600">
             {mufredat.kaynak === "ai" ? "AI ile oluşturuldu" : "Örnek müfredat"} · {new Date(mufredat.olusturulma).toLocaleDateString("tr-TR")}
           </p>
         )}
@@ -36,19 +36,19 @@ export default async function DersSayfasi({ params }: P) {
       <div className="mt-8">
         {mufredat ? (
           <>
-            <div className="mb-4 flex gap-4 text-xs text-lacivert-700">
-              <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded bg-lacivert-800" /> Vize dönemi</span>
-              <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded bg-altin-500" /> Final dönemi</span>
+            <div className="mb-4 flex gap-4 text-xs text-slate-600">
+              <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-lila-koyu" /> Vize dönemi</span>
+              <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-seftali-koyu" /> Final dönemi</span>
             </div>
             <HaftaSecici dersId={ders.id} haftalar={mufredat.haftalar} />
           </>
         ) : (
           <div className="kart">
-            <p className="font-serif text-xl font-bold">Haftalık müfredat henüz hazırlanmadı</p>
-            <p className="mt-1 text-lacivert-700">Yönetici bu dersin konu başlıklarından AI ile 14 haftalık müfredat oluşturduğunda burada görünecek.</p>
-            <p className="mt-5 text-sm font-semibold text-lacivert-600">Dersin konu başlıkları</p>
+            <p className="baslik text-xl">Haftalık müfredat henüz hazırlanmadı</p>
+            <p className="mt-1 text-slate-600">Yönetici bu dersin konu başlıklarından AI ile 14 haftalık müfredat oluşturduğunda burada görünecek.</p>
+            <p className="mt-5 text-sm font-semibold text-mavi-700">Dersin konu başlıkları</p>
             <ul className="mt-2 flex flex-wrap gap-2">
-              {ders.konuBasliklari.map((k) => <li key={k} className="rounded-full bg-krem-100 px-3 py-1 text-sm">{k}</li>)}
+              {ders.konuBasliklari.map((k) => <li key={k} className="rounded-full bg-mavi-100 px-3 py-1 text-sm text-mavi-800">{k}</li>)}
             </ul>
           </div>
         )}
