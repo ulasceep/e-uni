@@ -1,16 +1,76 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+import Yol from "@/components/Yol";
+import { bolumGetir, dersGetir, mufredatGetir, tumBolumler, tumDersler } from "@/lib/depo";
+import { aiHazirMi } from "@/lib/ai";
+import SinavKurulum from "./SinavKurulum";
 
-export const metadata = { title: "Testler · e-üni" };
+export const dynamic = "force-dynamic";
+export const metadata: Metadata = { title: "Testler · e-üni" };
 
-export default function Sayfa() {
-  return (
-    <div className="kapsayici grid min-h-[50vh] place-items-center py-16 text-center">
-      <div>
-        <span className="etiket bg-limon text-limon-koyu">🚧 Yapım aşamasında</span>
-        <h1 className="mt-4 baslik text-4xl">Testler</h1>
-        <p className="mt-2 text-slate-600">AI destekli konu testleri ve örnek vize/final sınavları çok yakında burada.</p>
-        <Link href="/dersler" className="btn-ana mt-6">Derslere göz at</Link>
+type P = { searchParams: Promise<{ ders?: string; haftalar?: string }> };
+
+export default async function TestlerSayfasi({ searchParams }: P) {
+  const { ders: dersId, haftalar } = await searchParams;
+  const ders = dersId ? await dersGetir(dersId) : undefined;
+  const mufredat = ders ? await mufredatGetir(ders.id) : undefined;
+
+  if (ders && mufredat) {
+    const bolum = await bolumGetir(ders.bolumId);
+    const secili = (haftalar ?? "")
+      .split(",")
+      .map(Number)
+      .filter((h) => mufredat.haftalar.some((m) => m.hafta === h));
+    return (
+      <div className="kapsayici py-12">
+        <Yol parcalar={[{ ad: "Testler", href: "/testler" }, { ad: bolum?.ad ?? "", href: `/dersler/${ders.bolumId}` }, { ad: ders.ad, href: `/dersler/${ders.bolumId}/${ders.id}` }, { ad: "Sınav oluştur" }]} />
+        <p className="mt-3 text-sm font-bold text-mavi-600">{ders.kod}</p>
+        <h1 className="baslik text-4xl">{ders.ad} · Örnek Sınav</h1>
+        <p className="mt-2 text-slate-600">Kapsamı ve ayarları seç, gerçek sınav gibi süreli çöz.</p>
+        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} aiHazir={aiHazirMi()} />
       </div>
+    );
+  }
+
+  // Ders seçilmemişse: müfredatı hazır dersleri listele
+  const [bolumler, dersler] = await Promise.all([tumBolumler(), tumDersler()]);
+  const hazirDersler = (await Promise.all(dersler.map(async (d) => ((await mufredatGetir(d.id)) ? d : null)))).filter((d) => d !== null);
+
+  return (
+    <div className="kapsayici py-12">
+      <span className="etiket bg-lila text-lila-koyu">✎ Örnek vize & final</span>
+      <h1 className="baslik mt-4 text-4xl">Hangi dersten sınav olacaksın?</h1>
+      <p className="mt-2 text-slate-600">Haftalık müfredatı hazır olan dersler aşağıda. Diğer dersler yakında eklenecek.</p>
+
+      {ders && !mufredat && (
+        <p className="mt-6 rounded-2xl bg-limon px-4 py-3 text-sm text-limon-koyu">
+          <b>{ders.ad}</b> dersinin müfredatı henüz hazır değil, bu yüzden sınav oluşturulamıyor.
+        </p>
+      )}
+
+      {hazirDersler.length === 0 ? (
+        <p className="mt-8 text-slate-600">Şu an müfredatı hazır ders yok.</p>
+      ) : (
+        bolumler
+          .filter((b) => hazirDersler.some((d) => d.bolumId === b.id))
+          .map((b) => (
+            <section key={b.id} className="mt-8">
+              <h2 className="baslik text-xl">{b.ad}</h2>
+              <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {hazirDersler
+                  .filter((d) => d.bolumId === b.id)
+                  .map((d) => (
+                    <li key={d.id}>
+                      <Link href={`/testler?ders=${d.id}`} className="kart block p-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
+                        <span className="block text-xs font-bold text-mavi-500">{d.kod}</span>
+                        <span className="font-bold">{d.ad}</span>
+                      </Link>
+                    </li>
+                  ))}
+              </ul>
+            </section>
+          ))
+      )}
     </div>
   );
 }

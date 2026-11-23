@@ -23,6 +23,9 @@ Tarayıcıda http://localhost:3000 açın. Yönetim paneli: `/admin`.
 | `/dersler` | Fakülte → bölüm listesi |
 | `/dersler/[bolum]` | Bölümün dersleri (sınıf/dönem) |
 | `/dersler/[bolum]/[ders]` | 14 haftalık müfredat, sınav kapsamı seçimi |
+| `/testler` | Ders seçimi ve sınav kurulumu (hafta, zorluk, soru sayısı, süre, soru tipi) |
+| `/sinav/[id]` | Süreli sınav ekranı |
+| `/sinav/[id]/sonuc` | Puan, hafta bazlı başarı, cevap anahtarı, AI geri bildirimi |
 | `/admin` | Konu başlıklarından AI ile müfredat üretme, ders ekleme |
 
 > Not: Veriler şimdilik `.veri/depo.json` dosyasında tutulur (yerel geliştirme). Kalıcı depolama için Supabase'e geçilecek.
