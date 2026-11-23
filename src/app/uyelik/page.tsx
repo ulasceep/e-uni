@@ -3,21 +3,24 @@ import type { Metadata } from "next";
 import Planlar from "@/components/Planlar";
 import { bolumGetir } from "@/lib/depo";
 import { oturumGetir } from "@/lib/uyelik";
+import { aktifPaketler } from "@/lib/paketler";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = { title: "Üyelik · e-üni" };
 
 const kazanimlar = [
   { ikon: "🗂", baslik: "Bölümüne özel içerik", metin: "Kayıtta seçtiğin bölümün tüm dersleri, hafta hafta müfredatıyla.", renk: "bg-lila" },
   { ikon: "✎", baslik: "Sınırsız örnek sınav", metin: "Haftaları, zorluğu, süreyi sen seç; gerçek sınav gibi çöz.", renk: "bg-nane" },
-  { ikon: "✦", baslik: "AI puanlama", metin: "Klasik sorulara yazdığın cevabı AI 10 üzerinden puanlar, eksiğini söyler.", renk: "bg-seftali" },
+  { ikon: "✦", baslik: "Kişisel asistan", metin: "Çözdüğün sorulara ve baktığın konulara göre zayıf yönlerini bulur, ne çalışman gerektiğini söyler.", renk: "bg-seftali" },
   { ikon: "📈", baslik: "İlerleme takibi", metin: "Hangi haftada zayıfsın, ders ders başarı grafiğin.", renk: "bg-limon" },
-  { ikon: "❖", baslik: "AI ders notları", metin: "Her hafta için özet ve kilit kavramlar (yakında).", renk: "bg-pembe" },
+  { ikon: "❖", baslik: "AI ders notları", metin: "Her hafta için özet ve kilit kavramlar.", renk: "bg-pembe" },
   { ikon: "🔒", baslik: "Güvenli & kişisel", metin: "e-Devlet (NVİ) doğrulamalı, kişiye özel tek hesap.", renk: "bg-mavi-100" },
 ];
 
 export default async function UyelikSayfasi({ searchParams }: { searchParams: Promise<{ gerekli?: string }> }) {
   const { gerekli } = await searchParams;
-  const oturum = await oturumGetir();
+  const [oturum, paketler] = await Promise.all([oturumGetir(), aktifPaketler()]);
   const bolum = oturum?.profil ? await bolumGetir(oturum.profil.bolumId) : undefined;
 
   return (
@@ -41,7 +44,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
 
       <section className="kapsayici max-w-4xl py-12">
         {bolum && <p className="mb-6 text-center text-sm text-slate-600">Üyeliğin <b>{bolum.ad}</b> bölümünü kapsar.</p>}
-        <Planlar hedef={(plan) => (oturum ? `/odeme?plan=${plan}` : `/kayit`)} />
+        <Planlar paketler={paketler} hedef={(id) => (oturum ? `/odeme?plan=${id}` : `/kayit`)} />
         {!oturum && <p className="mt-6 text-center text-sm text-slate-600">Zaten hesabın var mı? <Link href="/giris?sonra=/uyelik" className="font-bold text-mavi-600 hover:underline">Giriş yap</Link></p>}
       </section>
 

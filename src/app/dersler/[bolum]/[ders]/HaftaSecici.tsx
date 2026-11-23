@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import type { MufredatHaftasi } from "@/lib/tipler";
 
 const hazirSecimler = [
@@ -13,6 +13,16 @@ const hazirSecimler = [
 export default function HaftaSecici({ dersId, haftalar }: { dersId: string; haftalar: MufredatHaftasi[] }) {
   const [secili, setSecili] = useState<Set<number>>(new Set());
   const [acik, setAcik] = useState<number | null>(null);
+  const bakilan = useRef(new Set<number>());
+
+  // Konuya bakıldığını asistan için kaydet (sayfa başına hafta başına bir kez)
+  const ac = (h: number) => {
+    setAcik(acik === h ? null : h);
+    if (acik !== h && !bakilan.current.has(h)) {
+      bakilan.current.add(h);
+      fetch("/api/takip", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ dersId, hafta: h, tur: "mufredat" }), keepalive: true }).catch(() => {});
+    }
+  };
 
   const sorgu = useMemo(() => [...secili].sort((a, b) => a - b).join(","), [secili]);
 
@@ -43,7 +53,7 @@ export default function HaftaSecici({ dersId, haftalar }: { dersId: string; haft
                 <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-2xl text-sm font-extrabold ${vize ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>
                   {h.hafta}
                 </span>
-                <button onClick={() => setAcik(acik === h.hafta ? null : h.hafta)} className="flex flex-1 items-center justify-between gap-2 text-left">
+                <button onClick={() => ac(h.hafta)} aria-expanded={acik === h.hafta} className="flex flex-1 items-center justify-between gap-2 text-left">
                   <span className="font-semibold">{h.baslik}</span>
                   <span className="text-slate-600" aria-hidden>{acik === h.hafta ? "−" : "+"}</span>
                 </button>

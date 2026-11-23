@@ -1,0 +1,85 @@
+import "server-only";
+import { sql } from "./db";
+
+export async function genelIstatistik() {
+  const [r] = await sql()<{
+    ogrenci: number; aktif_uye: number; bugun_kayit: number; hafta_kayit: number; gelir_ay: number; gelir_toplam: number;
+    sinav_bugun: number; sinav_toplam: number; bekleyen_odeme: number;
+  }[]>`
+    select
+      (select count(*)::int from profiller) as ogrenci,
+      (select count(distinct kullanici_id)::int from uyelikler where baslangic <= now() and bitis > now()) as aktif_uye,
+      (select count(*)::int from profiller where olusturulma >= current_date) as bugun_kayit,
+      (select count(*)::int from profiller where olusturulma >= now() - interval '7 days') as hafta_kayit,
+      (select coalesce(sum(tutar_kurus), 0)::int from odemeler where durum = 'basarili' and saglayici = 'paytr' and tamamlanma >= date_trunc('month', now())) as gelir_ay,
+      (select coalesce(sum(tutar_kurus), 0)::int from odemeler where durum = 'basarili' and saglayici = 'paytr') as gelir_toplam,
+      (select count(*)::int from sinavlar where baslangic >= current_date) as sinav_bugun,
+      (select count(*)::int from sinavlar) as sinav_toplam,
+      (select count(*)::int from odemeler where durum = 'bekliyor' and olusturulma < now() - interval '1 hour') as bekleyen_odeme`;
+  return r;
+}
+
+export async function gunlukKayitlar(gun = 30) {
+  return sql()<{ gun: string; kayit: number; sinav: number }[]>`
+    select to_char(g, 'YYYY-MM-DD') as gun,
+      (select count(*)::int from profiller where olusturulma::date = g::date) as kayit,
+      (select count(*)::int from sinavlar where baslangic::date = g::date) as sinav
+    from generate_series(current_date - (${gun}::int - 1), current_date, interval '1 day') g order by g`;
+}
+
+export type OgrenciSatiri = {
+  id: string; ad: string; soyad: string; eposta: string; universite: string; bolum_id: string; sinif: number; rol: string;
+  olusturulma: Date; uyelik_bitis: Date | null; aktif: boolean; sinav_sayisi: number;
+};
+
+export async function ogrenciler(p: { arama?: string; durum?: "aktif" | "pasif" | "admin"; sayfa: number; boyut: number }) {
+  const db = sql();
+  const ara = p.arama?.trim() ? `%${p.arama.trim().toLocaleLowerCase("tr")}%` : null;
+  const satirlar = await db<(OgrenciSatiri & { toplam: number })[]>`
+    with t as (
+      select pr.id, pr.ad, pr.soyad, u.email as eposta, pr.universite, pr.bolum_id, pr.sinif, pr.rol, pr.olusturulma,
+        (select max(bitis) from uyelikler m where m.kullanici_id = pr.id) as uyelik_bitis,
+        exists (select 1 from uyelikler m where m.kullanici_id = pr.id and m.baslangic <= now() and m.bitis > now()) as aktif,
+        (select count(*)::int from sinavlar s where s.kullanici_id = pr.id) as sinav_sayisi
+      from profiller pr join auth.users u on u.id = pr.id
+      where (${ara}::text is null or lower(pr.ad || ' ' || pr.soyad || ' ' || u.email || ' ' || pr.universite) like ${ara})
+    )
+    select *, count(*) over ()::int as toplam from t
+    where (${p.durum ?? null}::text is null
+      or (${p.durum ?? null} = 'aktif' and aktif) or (${p.durum ?? null} = 'pasif' and not aktif) or (${p.durum ?? null} = 'admin' and rol = 'admin'))
+    order by olusturulma desc
+    limit ${p.boyut} offset ${(p.sayfa - 1) * p.boyut}`;
+  return { satirlar, toplam: satirlar[0]?.toplam ?? 0 };
+}
+
+export async function ogrenciDetay(id: string) {
+  if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
+  const db = sql();
+  const [o] = await db<(OgrenciSatiri & { dogum_yili: number })[]>`
+    select pr.id, pr.ad, pr.soyad, u.email as eposta, pr.universite, pr.bolum_id, pr.sinif, pr.rol, pr.olusturulma, pr.dogum_yili,
+      (select max(bitis) from uyelikler m where m.kullanici_id = pr.id) as uyelik_bitis,
+      exists (select 1 from uyelikler m where m.kullanici_id = pr.id and m.baslangic <= now() and m.bitis > now()) as aktif,
+      (select count(*)::int from sinavlar s where s.kullanici_id = pr.id) as sinav_sayisi
+    from profiller pr join auth.users u on u.id = pr.id where pr.id = ${id}`;
+  if (!o) return null;
+  const [uyelikler, odemeler] = await Promise.all([
+    db<{ paket_ad: string; baslangic: Date; bitis: Date }[]>`select paket_ad, baslangic, bitis from uyelikler where kullanici_id = ${id} order by baslangic desc`,
+    db<OdemeSatiri[]>`select merchant_oid, paket_ad, tutar_kurus, durum, saglayici, olusturulma, null::text as eposta, null::text as ad_soyad from odemeler where kullanici_id = ${id} order by olusturulma desc`,
+  ]);
+  return { ...o, uyelikler, odemeler };
+}
+
+export type OdemeSatiri = {
+  merchant_oid: string; paket_ad: string; tutar_kurus: number; durum: string; saglayici: string; olusturulma: Date;
+  eposta: string | null; ad_soyad: string | null;
+};
+
+export async function odemeler(p: { durum?: string; sayfa: number; boyut: number }) {
+  const satirlar = await sql()<(OdemeSatiri & { kullanici_id: string | null; toplam: number })[]>`
+    select o.merchant_oid, o.paket_ad, o.tutar_kurus, o.durum, o.saglayici, o.olusturulma, o.kullanici_id,
+      u.email as eposta, pr.ad || ' ' || pr.soyad as ad_soyad, count(*) over ()::int as toplam
+    from odemeler o left join auth.users u on u.id = o.kullanici_id left join profiller pr on pr.id = o.kullanici_id
+    where (${p.durum ?? null}::text is null or o.durum = ${p.durum ?? null})
+    order by o.olusturulma desc limit ${p.boyut} offset ${(p.sayfa - 1) * p.boyut}`;
+  return { satirlar, toplam: satirlar[0]?.toplam ?? 0 };
+}

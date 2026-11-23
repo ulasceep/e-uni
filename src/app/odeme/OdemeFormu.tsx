@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
 
-export default function OdemeFormu({ plan, hazir }: { plan: "donem" | "yil"; hazir: boolean }) {
+export default function OdemeFormu({ plan, hazir }: { plan: string; hazir: boolean }) {
   const [telefon, setTelefon] = useState("");
   const [adres, setAdres] = useState("");
   const [sozlesme, setSozlesme] = useState(false);

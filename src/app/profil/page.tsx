@@ -1,0 +1,29 @@
+import type { Metadata } from "next";
+import { redirect } from "next/navigation";
+import { bolumGetir } from "@/lib/depo";
+import { girisGerekli } from "@/lib/uyelik";
+import ProfilFormlari from "./ProfilFormlari";
+
+export const dynamic = "force-dynamic";
+export const metadata: Metadata = { title: "Profilim · e-üni" };
+
+export default async function ProfilSayfasi() {
+  const o = await girisGerekli("/profil");
+  if (!o.profil) redirect("/giris?hata=profil");
+  const bolum = await bolumGetir(o.profil.bolumId);
+  return (
+    <div className="kapsayici max-w-3xl py-12">
+      <h1 className="baslik text-4xl">Profilim</h1>
+      <div className="kart mt-8">
+        <p className="font-bold">Kimlik bilgileri</p>
+        <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
+          {[["Ad soyad", `${o.profil.ad} ${o.profil.soyad}`], ["E-posta", o.eposta], ["Doğum yılı", String(o.profil.dogumYili)], ["T.C. Kimlik", "✓ e-Devlet (NVİ) ile doğrulandı"], ["Bölüm", `${bolum?.ad ?? ""} 🔒`]].map(([k, v]) => (
+            <div key={k}><dt className="text-slate-500">{k}</dt><dd className="font-semibold">{v}</dd></div>
+          ))}
+        </dl>
+        <p className="mt-3 text-xs text-slate-500">Kimlik bilgileri ve bölüm değiştirilemez. Hata varsa destek ile iletişime geç.</p>
+      </div>
+      <ProfilFormlari universite={o.profil.universite} sinif={o.profil.sinif} />
+    </div>
+  );
+}

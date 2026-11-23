@@ -1,17 +1,48 @@
+import Link from "next/link";
 import type { Metadata } from "next";
-import { mufredatGetir, tumBolumler, tumDersler } from "@/lib/depo";
+import SutunGrafik from "@/components/admin/SutunGrafik";
+import { tlYaz } from "@/lib/uyelik";
 import { aiHazirMi } from "@/lib/ai";
-import { adminGerekli } from "@/lib/uyelik";
-import AdminPaneli from "./AdminPaneli";
+import { paytrHazirMi } from "@/lib/paytr";
+import { genelIstatistik, gunlukKayitlar } from "@/lib/yonetim";
 
-export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
-export default async function AdminSayfasi() {
-  await adminGerekli();
-  const [bolumler, dersler] = await Promise.all([tumBolumler(), tumDersler()]);
-  const hazir = (await Promise.all(dersler.map(async (d) => ((await mufredatGetir(d.id))?.kaynak === "ai" ? d.id : null)))).filter(
-    (x): x is string => Boolean(x),
+export default async function GenelBakis() {
+  const [s, gunluk] = await Promise.all([genelIstatistik(), gunlukKayitlar(30)]);
+  const kartlar = [
+    { ad: "Öğrenci", deger: s.ogrenci, alt: `Bu hafta +${s.hafta_kayit} · bugün +${s.bugun_kayit}`, href: "/admin/ogrenciler" },
+    { ad: "Aktif üye", deger: s.aktif_uye, alt: s.ogrenci ? `Öğrencilerin %${Math.round((s.aktif_uye / s.ogrenci) * 100)}'i` : "—", href: "/admin/ogrenciler?durum=aktif" },
+    { ad: "Bu ay gelir", deger: tlYaz(s.gelir_ay), alt: `Toplam ${tlYaz(s.gelir_toplam)} (online)`, href: "/admin/odemeler?durum=basarili" },
+    { ad: "Çözülen sınav", deger: s.sinav_toplam, alt: `Bugün ${s.sinav_bugun}`, href: null },
+  ];
+  return (
+    <div className="space-y-6">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {kartlar.map((k) => {
+          const icerik = (
+            <>
+              <p className="text-sm font-bold text-slate-500">{k.ad}</p>
+              <p className="mt-1 text-3xl font-extrabold tabular-nums">{k.deger}</p>
+              <p className="mt-1 text-xs text-slate-500">{k.alt}</p>
+            </>
+          );
+          return k.href ? <Link key={k.ad} href={k.href} className="kart transition hover:shadow-kabarik">{icerik}</Link> : <div key={k.ad} className="kart">{icerik}</div>;
+        })}
+      </div>
+
+      {(s.bekleyen_odeme > 0 || !paytrHazirMi() || !aiHazirMi()) && (
+        <div className="space-y-2">
+          {s.bekleyen_odeme > 0 && <p className="rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">⚠ {s.bekleyen_odeme} ödeme 1 saatten uzun süredir sonuçlanmadı. <Link href="/admin/odemeler?durum=bekliyor" className="font-bold underline">İncele</Link></p>}
+          {!paytrHazirMi() && <p className="rounded-2xl bg-mavi-100 px-4 py-2.5 text-sm text-mavi-700">ℹ PayTR yapılandırılmadı: online ödeme kapalı, öğrencilere Öğrenciler sekmesinden manuel üyelik verebilirsin.</p>}
+          {!aiHazirMi() && <p className="rounded-2xl bg-mavi-100 px-4 py-2.5 text-sm text-mavi-700">ℹ AI anahtarı yok: sınavlar hazır soru havuzundan çalışır ve asistan önerileri çalışır; ancak klasik cevaplar puanlanmaz (öğrenci örnek cevapla karşılaştırır) ve asistan sohbeti kapalıdır.</p>}
+        </div>
+      )}
+
+      <div className="grid gap-6 lg:grid-cols-2">
+        <SutunGrafik baslik="Yeni kayıtlar" birim="kayıt" veri={gunluk.map((g) => ({ etiket: g.gun, deger: g.kayit }))} />
+        <SutunGrafik baslik="Çözülen sınavlar" birim="sınav" veri={gunluk.map((g) => ({ etiket: g.gun, deger: g.sinav }))} />
+      </div>
+    </div>
   );
-  return <AdminPaneli bolumler={bolumler} dersler={dersler} aiMufredatli={hazir} aiHazir={aiHazirMi()} />;
 }

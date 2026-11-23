@@ -1,8 +1,12 @@
-import { PLANLAR, tlYaz } from "@/lib/uyelik";
+import { aktifPaketler } from "@/lib/paketler";
+import { tlYaz } from "@/lib/uyelik";
+
+export const dynamic = "force-dynamic";
 
 export const metadata = { title: "Mesafeli Satış Sözleşmesi · e-üni" };
 
-export default function Sozlesme() {
+export default async function Sozlesme() {
+  const paketler = await aktifPaketler().catch(() => []);
   return (
     <div className="kapsayici max-w-3xl py-12">
       <h1 className="baslik text-4xl">Mesafeli Satış Sözleşmesi</h1>
@@ -12,8 +16,7 @@ export default function Sozlesme() {
         <section><h2 className="baslik text-xl">2. Konu</h2><p className="mt-2">Alıcının seçtiği bölüme ait dijital eğitim içeriklerine (müfredat, örnek sınavlar, yapay zeka destekli değerlendirme ve notlar) süreli erişim hizmetidir.</p></section>
         <section><h2 className="baslik text-xl">3. Ücret ve süre</h2>
           <ul className="mt-2 list-disc pl-5">
-            <li>{PLANLAR.donem.ad}: {tlYaz(PLANLAR.donem.fiyatKurus)} (KDV dahil), {PLANLAR.donem.gun} gün</li>
-            <li>{PLANLAR.yil.ad}: {tlYaz(PLANLAR.yil.fiyatKurus)} (KDV dahil), {PLANLAR.yil.gun} gün</li>
+            {paketler.map((p) => <li key={p.id}>{p.ad}: {tlYaz(p.fiyatKurus)} (KDV dahil), {p.gun} gün</li>)}
           </ul>
           <p className="mt-2">Süre ödemenin onaylandığı andan (aktif üyelik varsa onun bitişinden) itibaren başlar. Üyelik otomatik yenilenmez.</p>
         </section>

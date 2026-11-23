@@ -2,17 +2,20 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { bolumGetir, kullaniciSinavlari, tumDersler } from "@/lib/depo";
 import { toplamPuan } from "@/lib/sinav";
-import { PLANLAR, adminMi, girisGerekli } from "@/lib/uyelik";
+import { adminMi, erisimVarMi, girisGerekli } from "@/lib/uyelik";
+import { analizEt } from "@/lib/asistan";
+import OneriKartlari from "@/components/asistan/OneriKartlari";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "İlerlemem · e-üni" };
 
 export default async function PanelSayfasi() {
   const oturum = await girisGerekli("/panel");
-  const [sinavlar, dersler, bolum] = await Promise.all([
+  const [sinavlar, dersler, bolum, analiz] = await Promise.all([
     kullaniciSinavlari(oturum.kullaniciId, 100),
     tumDersler(),
     oturum.profil ? bolumGetir(oturum.profil.bolumId) : undefined,
+    erisimVarMi(oturum) ? analizEt(oturum.kullaniciId) : null,
   ]);
   const dersAdi = new Map(dersler.map((d) => [d.id, d]));
   const biten = sinavlar.filter((s) => s.durum === "bitti" && s.sonuclar);
@@ -37,7 +40,7 @@ export default async function PanelSayfasi() {
             <p className="mt-2 text-2xl font-extrabold text-nane-koyu">Yönetici</p>
           ) : u.aktif ? (
             <>
-              <p className="mt-2 text-2xl font-extrabold text-nane-koyu">{u.plan ? PLANLAR[u.plan].ad : "Aktif"}</p>
+              <p className="mt-2 text-2xl font-extrabold text-nane-koyu">{u.paketAd ?? "Aktif"}</p>
               <p className="text-sm text-nane-koyu">{new Date(u.bitis!).toLocaleDateString("tr-TR")} tarihine kadar · {kalanGun} gün kaldı</p>
               <Link href="/uyelik" className="mt-3 inline-block text-sm font-bold text-nane-koyu underline">Süreyi uzat</Link>
             </>
@@ -57,6 +60,16 @@ export default async function PanelSayfasi() {
           <p className="mt-2 text-4xl font-extrabold">{ortalama ?? "—"}</p>
         </div>
       </div>
+
+      {analiz && (
+        <section className="mt-10">
+          <div className="flex items-end justify-between gap-3">
+            <h2 className="baslik text-2xl">✦ Asistanın önerileri</h2>
+            <Link href="/asistan" className="text-sm font-bold text-mavi-600 hover:underline">Tüm analiz →</Link>
+          </div>
+          <div className="mt-4"><OneriKartlari oneriler={analiz.oneriler} sinir={2} /></div>
+        </section>
+      )}
 
       {dersBazli.size > 0 && (
         <section className="mt-10">

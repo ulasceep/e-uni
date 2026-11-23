@@ -4,18 +4,12 @@ import { redirect } from "next/navigation";
 import { sql } from "./db";
 import { supabaseSunucu } from "./supabase/sunucu";
 
-export const PLANLAR = {
-  donem: { ad: "1 Dönem", aciklama: "Bir dönem (yaklaşık 6 ay) sınırsız erişim", fiyatKurus: 100_000, gun: 183 },
-  yil: { ad: "1 Yıl", aciklama: "İki dönem (12 ay) sınırsız erişim", fiyatKurus: 160_000, gun: 365 },
-} as const;
-export type PlanId = keyof typeof PLANLAR;
-
 export const tlYaz = (kurus: number) => (kurus / 100).toLocaleString("tr-TR", { minimumFractionDigits: 0, maximumFractionDigits: 2 }) + " ₺";
 
 export type Profil = {
   id: string; ad: string; soyad: string; dogumYili: number; universite: string; bolumId: string; sinif: number; rol: "ogrenci" | "admin";
 };
-export type Uyelik = { aktif: boolean; plan: PlanId | null; bitis: string | null };
+export type Uyelik = { aktif: boolean; paketAd: string | null; bitis: string | null };
 export type Oturum = { kullaniciId: string; eposta: string; profil: Profil | null; uyelik: Uyelik };
 
 /** Mevcut isteğin oturumu (istek başına bir kez hesaplanır) */
@@ -29,9 +23,9 @@ export const oturumGetir = cache(async (): Promise<Oturum | null> => {
   const [[p], [u]] = await Promise.all([
     db<{ ad: string; soyad: string; dogum_yili: number; universite: string; bolum_id: string; sinif: number; rol: Profil["rol"] }[]>`
       select ad, soyad, dogum_yili, universite, bolum_id, sinif, rol from profiller where id = ${id}`,
-    db<{ plan: PlanId | null; bitis: Date | null; aktif: boolean }[]>`
+    db<{ paket_ad: string | null; bitis: Date | null; aktif: boolean }[]>`
       select
-        (select plan from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now() order by bitis desc limit 1) as plan,
+        (select paket_ad from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now() order by bitis desc limit 1) as paket_ad,
         (select max(bitis) from uyelikler where kullanici_id = ${id}) as bitis,
         exists (select 1 from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now()) as aktif`,
   ]);
@@ -39,7 +33,7 @@ export const oturumGetir = cache(async (): Promise<Oturum | null> => {
     kullaniciId: id,
     eposta: data.user.email ?? "",
     profil: p ? { id, ad: p.ad, soyad: p.soyad, dogumYili: p.dogum_yili, universite: p.universite, bolumId: p.bolum_id, sinif: p.sinif, rol: p.rol } : null,
-    uyelik: { aktif: u.aktif, plan: u.plan, bitis: u.aktif && u.bitis ? u.bitis.toISOString() : null },
+    uyelik: { aktif: u.aktif, paketAd: u.paket_ad, bitis: u.aktif && u.bitis ? u.bitis.toISOString() : null },
   };
 });
 

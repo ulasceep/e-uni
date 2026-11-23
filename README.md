@@ -25,12 +25,14 @@ Tarayıcıda http://localhost:3000 açın. Kurulum adımları için **[KURULUM.m
 | `/uyelik` | Planlar ve fiyatlar (herkese açık) |
 | `/kayit`, `/giris` | TC doğrulamalı kayıt, giriş, şifre sıfırlama |
 | `/odeme` | PayTR ile ödeme |
-| `/panel` | İlerlemem: üyelik durumu, sınav geçmişi, ders bazında başarı |
+| `/panel` | İlerlemem: üyelik durumu, asistan önerileri, sınav geçmişi, ders bazında başarı |
+| `/asistan` | Kişisel asistan: hafta hafta güçlü/zayıf konular, zorluk ve soru tipi analizi, hedefli test önerileri, AI sohbet |
+| `/profil` | Profil, şifre değiştirme, hesap silme |
 | `/dersler` | Öğrencinin kendi bölümü (üyelik gerekli) |
 | `/dersler/[bolum]` | Bölümün dersleri (sınıf/dönem) |
 | `/dersler/[bolum]/[ders]` | 14 haftalık müfredat, sınav kapsamı seçimi |
 | `/testler` | Ders seçimi ve sınav kurulumu (hafta, zorluk, soru sayısı, süre, soru tipi) |
 | `/sinav/[id]` | Süreli sınav ekranı |
 | `/sinav/[id]/sonuc` | Puan, hafta bazlı başarı, cevap anahtarı, AI geri bildirimi |
-| `/admin` | Konu başlıklarından AI ile müfredat üretme, ders ekleme |
+| `/admin` | Yönetim: genel bakış, öğrenciler, ödemeler, paketler, içerik |
 

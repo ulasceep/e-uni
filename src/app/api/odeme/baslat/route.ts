@@ -2,10 +2,11 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { sql } from "@/lib/db";
 import { PaytrHatasi, iframeTokenAl, siparisNoUret } from "@/lib/paytr";
-import { PLANLAR, oturumGetir } from "@/lib/uyelik";
+import { paketGetir } from "@/lib/paketler";
+import { oturumGetir } from "@/lib/uyelik";
 
 const Istek = z.object({
-  plan: z.enum(["donem", "yil"]),
+  plan: z.string().min(1).max(40),
   telefon: z.string().trim().regex(/^(\+?90|0)?5\d{9}$/, "telefon"),
   adres: z.string().trim().min(10).max(300),
   sozlesme: z.literal(true),
@@ -20,7 +21,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ hata: alan === "telefon" ? "Geçerli bir cep telefonu gir (05xx…)." : alan === "adres" ? "Fatura adresini eksiksiz yaz." : alan === "sozlesme" ? "Mesafeli satış sözleşmesini onaylamalısın." : "Formu kontrol et." }, { status: 400 });
   }
   const { plan, telefon, adres } = sonuc.data;
-  const p = PLANLAR[plan];
+  const p = await paketGetir(plan);
+  if (!p?.aktif) return NextResponse.json({ hata: "Bu paket artık satışta değil." }, { status: 400 });
   const db = sql();
 
   // Kısa sürede çok fazla ödeme denemesi açılmasın
@@ -29,7 +31,7 @@ export async function POST(req: Request) {
   if (n >= 5) return NextResponse.json({ hata: "Çok fazla ödeme denemesi yaptın, biraz sonra tekrar dene." }, { status: 429 });
 
   const siparisNo = siparisNoUret();
-  await db`insert into odemeler (merchant_oid, kullanici_id, plan, tutar_kurus) values (${siparisNo}, ${oturum.kullaniciId}, ${plan}, ${p.fiyatKurus})`;
+  await db`insert into odemeler (merchant_oid, kullanici_id, plan, paket_ad, gun, tutar_kurus) values (${siparisNo}, ${oturum.kullaniciId}, ${p.id}, ${p.ad}, ${p.gun}, ${p.fiyatKurus})`;
 
   const origin = new URL(req.url).origin;
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() || req.headers.get("x-real-ip") || "127.0.0.1";

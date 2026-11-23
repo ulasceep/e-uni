@@ -182,3 +182,27 @@ export async function klasikPuanla(
     return { soruId: o.soru.id, puan: Math.max(0, Math.min(10, Math.round(d.puan))), geriBildirim: d.geriBildirim };
   });
 }
+
+// ---------------- Kişisel asistan sohbeti ----------------
+export type SohbetMesaji = { rol: "ogrenci" | "asistan"; metin: string };
+
+export async function asistanYanitla(ozet: string, mesajlar: SohbetMesaji[]): Promise<string> {
+  const yanit = await ai().beta.messages.create({
+    model: AI_MODEL,
+    max_tokens: 4000,
+    output_config: { effort: "low" },
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default",
+    system:
+      "Sen e-üni platformunda üniversite öğrencilerine yardım eden samimi ve motive edici bir çalışma koçusun. Türkçe yaz, öğrenciye 'sen' diye hitap et. " +
+      "Öğrencinin çözdüğü sorulara ve konulara bakma verilerine dayanarak zayıf yönlerini, öncelikleri ve somut çalışma planını söyle. " +
+      "Yanıtların kısa ve uygulanabilir olsun (en fazla ~200 kelime, gerekirse madde işaretleri). Verilerde olmayan bir şeyi uydurma; veri azsa bunu söyle. " +
+      "Ders konularıyla ilgili kısa kavram açıklamaları yapabilirsin. Platform dışı konularda (ödev yaptırma, sınavda kopya vb.) nazikçe reddet.\n\n" +
+      "<ogrenci_verileri>\n" + ozet + "\n</ogrenci_verileri>",
+    messages: mesajlar.map((m) => ({ role: m.rol === "ogrenci" ? ("user" as const) : ("assistant" as const), content: m.metin })),
+  });
+  if (yanit.stop_reason === "refusal") return "Bu soruya yardımcı olamıyorum. Çalışma planın veya derslerinle ilgili başka bir şey sorabilirsin.";
+  const metin = yanit.content.flatMap((b) => (b.type === "text" ? [b.text] : [])).join("\n").trim();
+  if (!metin) throw new AiHatasi("Yanıt alınamadı.");
+  return metin;
+}

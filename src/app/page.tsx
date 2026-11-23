@@ -1,6 +1,9 @@
 import Link from "next/link";
 import Planlar from "@/components/Planlar";
 import { oturumGetir } from "@/lib/uyelik";
+import { aktifPaketler } from "@/lib/paketler";
+
+export const dynamic = "force-dynamic";
 
 const ozellikler = [
   { baslik: "Konu Testleri", metin: "Seçtiğin haftalara özel, AI'ın ürettiği sorular. Anında puan ve açıklama.", ikon: "✎", renk: "bg-lila text-lila-koyu", href: "/uyelik" },
@@ -15,7 +18,7 @@ const adimlar = [
 ];
 
 export default async function AnaSayfa() {
-  const oturum = await oturumGetir().catch(() => null);
+  const [oturum, paketler] = await Promise.all([oturumGetir().catch(() => null), aktifPaketler().catch(() => [])]);
   const basla = oturum ? "/dersler" : "/kayit";
   return (
     <>
@@ -99,7 +102,7 @@ export default async function AnaSayfa() {
       <section className="kapsayici max-w-4xl py-20">
         <h2 className="baslik text-center text-3xl sm:text-4xl">Basit fiyatlar</h2>
         <p className="mt-2 text-center text-slate-600">Dönemlik veya yıllık; bölümünün tüm derslerine sınırsız erişim.</p>
-        <div className="mt-10"><Planlar hedef={(plan) => (oturum ? `/odeme?plan=${plan}` : "/kayit")} /></div>
+        <div className="mt-10"><Planlar paketler={paketler} hedef={(id) => (oturum ? `/odeme?plan=${id}` : "/kayit")} /></div>
       </section>
     </>
   );

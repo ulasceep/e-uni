@@ -15,7 +15,7 @@ function Bildirim({ durum }: { durum: Durum }) {
   return <p role="status" className={`mt-4 rounded-2xl border px-4 py-2.5 text-sm ${renk}`}>{durum.mesaj}</p>;
 }
 
-export default function AdminPaneli({ bolumler, dersler, aiMufredatli, aiHazir }: { bolumler: Bolum[]; dersler: Ders[]; aiMufredatli: string[]; aiHazir: boolean }) {
+export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir }: { bolumler: Bolum[]; dersler: Ders[]; aiMufredatli: string[]; aiHazir: boolean }) {
   const router = useRouter();
 
   const [bolumId, setBolumId] = useState(bolumler[0]?.id ?? "");
@@ -27,8 +27,6 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli, aiHazir }
   const [durum, setDurum] = useState<Durum>(null);
   const [sonMufredat, setSonMufredat] = useState<Mufredat | null>(null);
 
-  const [uye, setUye] = useState({ eposta: "", plan: "donem" as "donem" | "yil" });
-  const [uyeDurum, setUyeDurum] = useState<Durum>(null);
   const [yeni, setYeni] = useState({ kod: "", ad: "", sinif: 1, donem: "Güz" as "Güz" | "Bahar", basliklar: "" });
   const [yeniDurum, setYeniDurum] = useState<Durum>(null);
 
@@ -72,15 +70,6 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli, aiHazir }
     router.refresh();
   }
 
-  async function uyelikVer(e: React.FormEvent) {
-    e.preventDefault();
-    setUyeDurum(null);
-    const { ok, j } = await istek("/api/admin/uyelik", "POST", uye);
-    if (!ok) return setUyeDurum({ tur: "hata", mesaj: j.hata });
-    setUyeDurum({ tur: "basari", mesaj: `Üyelik tanımlandı. Bitiş: ${new Date(j.bitis).toLocaleDateString("tr-TR")}` });
-    setUye({ ...uye, eposta: "" });
-  }
-
   async function dersEkle(e: React.FormEvent) {
     e.preventDefault();
     const liste = satirlar(yeni.basliklar);
@@ -93,8 +82,8 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli, aiHazir }
   }
 
   return (
-    <div className="kapsayici py-12">
-      <h1 className="baslik text-4xl">Yönetim Paneli</h1>
+    <div>
+      <h2 className="baslik text-2xl">İçerik</h2>
       {!aiHazir && (
         <p className="mt-4 rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">
           ⚠ <b>ANTHROPIC_API_KEY</b> tanımlı değil. Başlıkları kaydedebilirsin ama AI müfredat üretimi çalışmaz.
@@ -164,21 +153,6 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli, aiHazir }
         </section>
       </div>
 
-      <section className="kart mt-6">
-        <h2 className="text-xl font-bold">Manuel üyelik ver <span className="text-sm font-normal text-slate-500">(havale/EFT ödemeleri için)</span></h2>
-        <form onSubmit={uyelikVer} className="mt-4 flex flex-wrap items-end gap-3">
-          <label className="min-w-64 flex-1 text-sm font-semibold">Öğrencinin e-postası
-            <input type="email" required value={uye.eposta} onChange={(e) => setUye({ ...uye, eposta: e.target.value })} className="giris-alani mt-1" />
-          </label>
-          <label className="text-sm font-semibold">Plan
-            <select value={uye.plan} onChange={(e) => setUye({ ...uye, plan: e.target.value as "donem" | "yil" })} className="giris-alani mt-1">
-              <option value="donem">1 Dönem</option><option value="yil">1 Yıl</option>
-            </select>
-          </label>
-          <button className="btn-ana">Üyelik ver</button>
-        </form>
-        <Bildirim durum={uyeDurum} />
-      </section>
     </div>
   );
 }

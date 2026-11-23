@@ -47,12 +47,12 @@ function SecimGrubu<T extends string | number>({ baslik, secenekler, secili, sec
   );
 }
 
-export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, aiHazir }: {
-  dersId: string; haftalar: { hafta: number; baslik: string }[]; baslangicSecimi: number[]; aiHazir: boolean;
+export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslangicZorluk, aiHazir }: {
+  dersId: string; haftalar: { hafta: number; baslik: string }[]; baslangicSecimi: number[]; baslangicZorluk: string; aiHazir: boolean;
 }) {
   const router = useRouter();
   const [secili, setSecili] = useState<Set<number>>(new Set(baslangicSecimi));
-  const [zorluk, setZorluk] = useState("orta");
+  const [zorluk, setZorluk] = useState(baslangicZorluk);
   const [sayi, setSayi] = useState(10);
   const [sure, setSure] = useState(30);
   const [tipler, setTipler] = useState<string[]>(["coktan", "dy"]);

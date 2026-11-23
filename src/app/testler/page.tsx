@@ -9,10 +9,10 @@ import SinavKurulum from "./SinavKurulum";
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Testler · e-üni" };
 
-type P = { searchParams: Promise<{ ders?: string; haftalar?: string }> };
+type P = { searchParams: Promise<{ ders?: string; haftalar?: string; zorluk?: string }> };
 
 export default async function TestlerSayfasi({ searchParams }: P) {
-  const { ders: dersId, haftalar } = await searchParams;
+  const { ders: dersId, haftalar, zorluk } = await searchParams;
   const oturum = await uyelikGerekli("/testler");
   const bulunan = dersId ? await dersGetir(dersId) : undefined;
   const ders = bulunan && bolumErisimi(oturum, bulunan.bolumId) ? bulunan : undefined;
@@ -30,7 +30,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
         <p className="mt-3 text-sm font-bold text-mavi-600">{ders.kod}</p>
         <h1 className="baslik text-4xl">{ders.ad} · Örnek Sınav</h1>
         <p className="mt-2 text-slate-600">Kapsamı ve ayarları seç, gerçek sınav gibi süreli çöz.</p>
-        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} aiHazir={aiHazirMi()} />
+        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi()} />
       </div>
     );
   }

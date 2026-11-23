@@ -2,7 +2,9 @@
 
 ## 1. Supabase veritabanı
 1. Supabase panelinde **SQL Editor** sayfasını aç.
-2. `supabase/migrations/20261123000000_baslangic.sql` dosyasının tamamını yapıştırıp **Run** de.
+2. `supabase/migrations/` klasöründeki dosyaları **sırayla** (tarih önekine göre) yapıştırıp **Run** de:
+   - `20261123000000_baslangic.sql`
+   - `20261124000000_paketler_asistan.sql`
 3. **Authentication > Sign In / Providers > Email**: "Confirm email" açık kalsın (önerilen).
 4. **Authentication > URL Configuration**:
    - Site URL: `https://SENIN-SITEN.vercel.app`
@@ -21,7 +23,12 @@ Siteye normal şekilde üye ol, sonra Supabase SQL Editor'de şunu çalıştır:
 update profiller set rol = 'admin'
 where id = (select id from auth.users where email = 'SENIN@EPOSTAN.com');
 ```
-Admin üyelik almadan tüm bölümlere erişir. Menüde **Yönetim** bağlantısı görünür. Buradan müfredat üretebilir, ders ekleyebilir ve havale/EFT ödemeleri için manuel üyelik verebilirsin.
+Admin üyelik almadan tüm bölümlere erişir. Menüde **Yönetim** bağlantısı görünür:
+- **Genel bakış:** öğrenci, aktif üye, gelir, sınav sayıları ve son 30 gün grafikleri
+- **Öğrenciler:** arama, filtre, öğrenci detayı, manuel üyelik verme/sonlandırma, yönetici yapma
+- **Ödemeler:** tüm ödemeler ve durumları
+- **Paketler:** paket ekleme, fiyat/süre değiştirme, satıştan kaldırma, öne çıkarma
+- **İçerik:** konu başlıklarından müfredat üretme, ders ekleme
 
 ## 4. PayTR
 1. PayTR Mağaza Paneli > **Bilgi**: Merchant ID, Key ve Salt değerlerini Vercel'e ekle.
@@ -31,6 +38,19 @@ Admin üyelik almadan tüm bölümlere erişir. Menüde **Yönetim** bağlantıs
 
 ## 5. Yasal metinler
 `/kvkk` ve `/sozlesme` sayfaları **taslaktır**. Köşeli parantezli alanları doldur ve bir hukukçuya kontrol ettir.
+
+## Yerel demo (Supabase hesabı olmadan)
+```bash
+# 1) Yerel Postgres'e şemayı uygula
+psql "$DATABASE_URL" -f scripts/yerel-supabase-taklit.sql
+for f in supabase/migrations/*.sql; do psql "$DATABASE_URL" -f "$f"; done
+# 2) Sahte Auth / NVİ / PayTR servisleri
+node scripts/test/sahte-servisler.mjs &
+# 3) Uygulama
+npm run build && npx next start -p 3100 &
+# 4) Örnek veri: admin@demo.co, mehmet@demo.co, zeynep@demo.co (şifre: demo1234)
+node scripts/test/demo-veri.mjs
+```
 
 ## Yerel geliştirme
 ```bash

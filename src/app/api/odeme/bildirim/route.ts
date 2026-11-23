@@ -1,6 +1,5 @@
 import { sql } from "@/lib/db";
 import { bildirimDogrula } from "@/lib/paytr";
-import { PLANLAR, type PlanId } from "@/lib/uyelik";
 
 /**
  * PayTR Bildirim URL'i (PayTR Mağaza Paneli > Ayarlar > Bildirim URL).
@@ -15,13 +14,13 @@ export async function POST(req: Request) {
   }
 
   const db = sql();
-  const [odeme] = await db<{ plan: PlanId; tutar_kurus: number; durum: string }[]>`
-    select plan, tutar_kurus, durum from odemeler where merchant_oid = ${alanlar.merchant_oid}`;
+  const [odeme] = await db<{ tutar_kurus: number; durum: string }[]>`
+    select tutar_kurus, durum from odemeler where merchant_oid = ${alanlar.merchant_oid}`;
   if (!odeme || odeme.durum !== "bekliyor") return new Response("OK"); // bilinmeyen veya zaten işlenmiş: tekrar gönderilmesin
 
   const ham = db.json(Object.fromEntries([...(f?.entries() ?? [])].filter(([k]) => k !== "hash").map(([k, v]) => [k, String(v)])));
   if (alanlar.status === "success" && Number(alanlar.total_amount) >= odeme.tutar_kurus) {
-    await db`select odeme_onayla(${alanlar.merchant_oid}, ${ham}, ${PLANLAR[odeme.plan].gun})`;
+    await db`select odeme_onayla(${alanlar.merchant_oid}, ${ham})`;
   } else {
     await db`update odemeler set durum = 'basarisiz', ham_bildirim = ${ham}, tamamlanma = now()
              where merchant_oid = ${alanlar.merchant_oid} and durum = 'bekliyor'`;

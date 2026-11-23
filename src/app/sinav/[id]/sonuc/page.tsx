@@ -3,7 +3,9 @@ import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { dersGetir, mufredatGetir, sinavGetir } from "@/lib/depo";
 import { sinavSorulari, toplamPuan } from "@/lib/sinav";
-import { girisGerekli } from "@/lib/uyelik";
+import { erisimVarMi, girisGerekli } from "@/lib/uyelik";
+import { analizEt } from "@/lib/asistan";
+import OneriKartlari from "@/components/asistan/OneriKartlari";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Sınav sonucu · e-üni", robots: { index: false } };
@@ -23,7 +25,12 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
   if (!sinav || sinav.kullaniciId !== oturum.kullaniciId) notFound();
   if (sinav.durum !== "bitti" || !sinav.sonuclar) redirect(`/sinav/${id}`);
 
-  const [ders, sorular, mufredat] = await Promise.all([dersGetir(sinav.dersId), sinavSorulari(sinav), mufredatGetir(sinav.dersId)]);
+  const [ders, sorular, mufredat, analiz] = await Promise.all([
+    dersGetir(sinav.dersId), sinavSorulari(sinav), mufredatGetir(sinav.dersId),
+    erisimVarMi(oturum) ? analizEt(oturum.kullaniciId) : null,
+  ]);
+  // Bu dersle ilgili asistan önerileri
+  const dersOnerileri = (analiz?.oneriler ?? []).filter((o) => o.eylem?.href.includes(`ders=${sinav.dersId}`) || (ders ? o.baslik.includes(ders.ad) : false));
   const sonucHarita = new Map(sinav.sonuclar.map((s) => [s.soruId, s]));
   const cevapHarita = new Map((sinav.cevaplar ?? []).map((c) => [c.soruId, c]));
   const ozet = toplamPuan(sinav.sonuclar);
@@ -94,6 +101,16 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
           <p className="mt-1 text-sm text-slate-600">{zayif.map((h) => `${h}. ${haftaAdi(h)}`).join(" · ")}</p>
           <Link href={`/testler?ders=${sinav.dersId}&haftalar=${zayif.join(",")}`} className="btn-cerceve mt-3 text-sm">Sadece bu haftalardan sınav ol</Link>
         </div>
+      )}
+
+      {dersOnerileri.length > 0 && (
+        <section className="mt-8">
+          <div className="flex items-end justify-between gap-3">
+            <h2 className="baslik text-xl">✦ Asistan diyor ki</h2>
+            <a href="/asistan" className="text-sm font-bold text-mavi-600 hover:underline">Tüm analiz →</a>
+          </div>
+          <div className="mt-3"><OneriKartlari oneriler={dersOnerileri} sinir={2} /></div>
+        </section>
       )}
 
       <h2 className="baslik mt-12 text-2xl">Cevap anahtarı</h2>
