@@ -1,0 +1,58 @@
+import "server-only";
+import { createHmac } from "crypto";
+
+/** T.C. Kimlik No algoritma kontrolü (11 hane, ilk hane 0 değil, 10. ve 11. hane kontrol basamakları) */
+export function tcGecerliMi(tc: string): boolean {
+  if (!/^[1-9][0-9]{10}$/.test(tc)) return false;
+  const d = tc.split("").map(Number);
+  const tek = d[0] + d[2] + d[4] + d[6] + d[8];
+  const cift = d[1] + d[3] + d[5] + d[7];
+  const h10 = (((tek * 7 - cift) % 10) + 10) % 10;
+  const h11 = d.slice(0, 10).reduce((a, b) => a + b, 0) % 10;
+  return d[9] === h10 && d[10] === h11;
+}
+
+/** TC'nin kendisi saklanmaz; tekillik kontrolü için gizli anahtarla HMAC özeti tutulur */
+export function tcOzet(tc: string): string {
+  const gizli = process.env.TC_GIZLI_ANAHTAR;
+  if (!gizli || gizli.length < 32) throw new Error("TC_GIZLI_ANAHTAR tanımlı değil veya 32 karakterden kısa.");
+  return createHmac("sha256", gizli).update(tc).digest("hex");
+}
+
+const xmlKacis = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+
+export class NviHatasi extends Error {}
+
+/**
+ * Nüfus ve Vatandaşlık İşleri (NVİ) KPSPublic servisiyle kimlik doğrulama.
+ * TC + ad + soyad + doğum yılı eşleşirse true döner.
+ */
+export async function nviDogrula(p: { tc: string; ad: string; soyad: string; dogumYili: number }): Promise<boolean> {
+  const url = process.env.NVI_SERVIS_URL || "https://tckimlik.nvi.gov.tr/Service/KPSPublic.asmx";
+  const govde =
+    `<?xml version="1.0" encoding="utf-8"?>` +
+    `<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">` +
+    `<soap:Body><TCKimlikNoDogrula xmlns="http://tckimlik.nvi.gov.tr/WS">` +
+    `<TCKimlikNo>${xmlKacis(p.tc)}</TCKimlikNo>` +
+    `<Ad>${xmlKacis(p.ad.toLocaleUpperCase("tr-TR"))}</Ad>` +
+    `<Soyad>${xmlKacis(p.soyad.toLocaleUpperCase("tr-TR"))}</Soyad>` +
+    `<DogumYili>${p.dogumYili}</DogumYili>` +
+    `</TCKimlikNoDogrula></soap:Body></soap:Envelope>`;
+
+  let yanit: Response;
+  try {
+    yanit = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "text/xml; charset=utf-8", SOAPAction: '"http://tckimlik.nvi.gov.tr/WS/TCKimlikNoDogrula"' },
+      body: govde,
+      signal: AbortSignal.timeout(10_000),
+      cache: "no-store",
+    });
+  } catch {
+    throw new NviHatasi("Kimlik doğrulama servisine ulaşılamadı. Lütfen biraz sonra tekrar deneyin.");
+  }
+  const metin = await yanit.text();
+  const eslesme = metin.match(/<TCKimlikNoDogrulaResult>\s*(true|false)\s*<\/TCKimlikNoDogrulaResult>/i);
+  if (!yanit.ok || !eslesme) throw new NviHatasi("Kimlik doğrulama servisi beklenmeyen bir yanıt verdi. Lütfen tekrar deneyin.");
+  return eslesme[1].toLowerCase() === "true";
+}

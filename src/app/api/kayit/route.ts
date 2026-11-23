@@ -1,0 +1,87 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { sql } from "@/lib/db";
+import { bolumGetir } from "@/lib/depo";
+import { supabaseSunucu } from "@/lib/supabase/sunucu";
+import { NviHatasi, nviDogrula, tcGecerliMi, tcOzet } from "@/lib/tc";
+
+const yil = new Date().getFullYear();
+const isim = z.string().trim().min(2).max(60).regex(/^[\p{L}][\p{L} '.-]*$/u, "Geçersiz karakter");
+
+const Kayit = z.object({
+  tc: z.string().trim(),
+  ad: isim,
+  soyad: isim,
+  dogumYili: z.number().int().min(yil - 80).max(yil - 15),
+  eposta: z.string().trim().toLowerCase().email().max(254),
+  sifre: z.string().min(8).max(72),
+  universite: z.string().trim().min(2).max(120),
+  bolumId: z.string().min(1),
+  sinif: z.number().int().min(1).max(4),
+  kvkk: z.literal(true),
+});
+
+const hata = (mesaj: string, status = 400) => NextResponse.json({ hata: mesaj }, { status });
+
+export async function POST(req: Request) {
+  const sonuc = Kayit.safeParse(await req.json().catch(() => null));
+  if (!sonuc.success) {
+    const alan = sonuc.error.issues[0]?.path[0];
+    const mesajlar: Record<string, string> = {
+      ad: "Adını kontrol et.", soyad: "Soyadını kontrol et.", dogumYili: "Doğum yılını kontrol et.", eposta: "Geçerli bir e-posta gir.",
+      sifre: "Şifre en az 8 karakter olmalı.", universite: "Üniversiteni yaz.", bolumId: "Bölümünü seç.", sinif: "Sınıfını seç.",
+      kvkk: "Devam etmek için KVKK aydınlatma metnini onaylamalısın.",
+    };
+    return hata(mesajlar[String(alan)] ?? "Formu kontrol et.");
+  }
+  const v = sonuc.data;
+  if (!tcGecerliMi(v.tc)) return hata("Geçersiz T.C. Kimlik Numarası.");
+  if (!(await bolumGetir(v.bolumId))) return hata("Bölümünü seç.");
+
+  const ozet = tcOzet(v.tc);
+  const db = sql();
+  const [var_] = await db`select 1 from profiller where tc_ozet = ${ozet}`;
+  if (var_) return hata("Bu T.C. Kimlik Numarası ile zaten bir hesap var. Giriş yapmayı dene.", 409);
+
+  try {
+    if (!(await nviDogrula({ tc: v.tc, ad: v.ad, soyad: v.soyad, dogumYili: v.dogumYili }))) {
+      return hata("Kimlik bilgileri doğrulanamadı. Ad, soyad (kimlikteki gibi), doğum yılı ve TC numarasını kontrol et.");
+    }
+  } catch (e) {
+    if (e instanceof NviHatasi) return hata(e.message, 503);
+    throw e;
+  }
+
+  const supabase = await supabaseSunucu();
+  const origin = new URL(req.url).origin;
+  const { data, error } = await supabase.auth.signUp({
+    email: v.eposta,
+    password: v.sifre,
+    options: { emailRedirectTo: `${origin}/auth/callback?sonra=/uyelik` },
+  });
+  if (error) {
+    if (error.code === "user_already_exists" || error.code === "email_exists") return hata("Bu e-posta ile zaten bir hesap var.", 409);
+    if (error.code === "weak_password") return hata("Şifre çok zayıf, daha güçlü bir şifre seç.");
+    if (error.status === 429) return hata("Çok fazla deneme yapıldı, biraz sonra tekrar dene.", 429);
+    console.error("signUp hatası:", error);
+    return hata("Kayıt şu an tamamlanamadı, tekrar dene.", 500);
+  }
+  // E-posta onayı açıkken kayıtlı e-postayla tekrar kayıt "kimliksiz" kullanıcı döner
+  if (!data.user || data.user.identities?.length === 0) return hata("Bu e-posta ile zaten bir hesap var.", 409);
+
+  const kullaniciId = data.user.id;
+  try {
+    await db`
+      insert into profiller (id, ad, soyad, tc_ozet, dogum_yili, universite, bolum_id, sinif, kvkk_onay)
+      values (${kullaniciId}, ${v.ad}, ${v.soyad}, ${ozet}, ${v.dogumYili}, ${v.universite}, ${v.bolumId}, ${v.sinif}, now())`;
+  } catch (e) {
+    // Profil oluşturulamadıysa yarım kalan hesabı sil (örn. aynı TC ile eşzamanlı kayıt)
+    await db`delete from auth.users where id = ${kullaniciId}`.catch(() => undefined);
+    await supabase.auth.signOut().catch(() => undefined);
+    if ((e as { code?: string }).code === "23505") return hata("Bu T.C. Kimlik Numarası ile zaten bir hesap var.", 409);
+    console.error("Profil oluşturma hatası:", e);
+    return hata("Kayıt şu an tamamlanamadı, tekrar dene.", 500);
+  }
+
+  return NextResponse.json({ durum: data.session ? "giris" : "eposta" });
+}

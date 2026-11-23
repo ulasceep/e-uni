@@ -1,18 +1,22 @@
 import Link from "next/link";
+import Planlar from "@/components/Planlar";
+import { oturumGetir } from "@/lib/uyelik";
 
 const ozellikler = [
-  { baslik: "Konu Testleri", metin: "Seçtiğin haftalara özel, AI'ın ürettiği sorular. Anında puan ve açıklama.", ikon: "✎", renk: "bg-lila text-lila-koyu", href: "/testler" },
-  { baslik: "Örnek Vize & Final", metin: "Dersin müfredatına göre gerçek sınav formatında deneme sınavları.", ikon: "◷", renk: "bg-nane text-nane-koyu", href: "/testler" },
-  { baslik: "AI Ders Notları", metin: "Her konu için özet, kilit kavramlar ve AI'a soru sorabileceğin akıllı notlar.", ikon: "✦", renk: "bg-seftali text-seftali-koyu", href: "/notlar" },
+  { baslik: "Konu Testleri", metin: "Seçtiğin haftalara özel, AI'ın ürettiği sorular. Anında puan ve açıklama.", ikon: "✎", renk: "bg-lila text-lila-koyu", href: "/uyelik" },
+  { baslik: "Örnek Vize & Final", metin: "Dersin müfredatına göre gerçek sınav formatında deneme sınavları.", ikon: "◷", renk: "bg-nane text-nane-koyu", href: "/uyelik" },
+  { baslik: "AI Ders Notları", metin: "Her konu için özet, kilit kavramlar ve AI'a soru sorabileceğin akıllı notlar.", ikon: "✦", renk: "bg-seftali text-seftali-koyu", href: "/uyelik" },
 ];
 
 const adimlar = [
-  { no: "1", ad: "Bölümünü seç", metin: "Fakülte → Bölüm → Ders", renk: "bg-limon text-limon-koyu" },
+  { no: "1", ad: "Üye ol", metin: "Kimliğini doğrula, bölümünü seç", renk: "bg-limon text-limon-koyu" },
   { no: "2", ad: "Haftalarını işaretle", metin: "Vize mi final mi, hangi haftalar?", renk: "bg-pembe text-pembe-koyu" },
   { no: "3", ad: "Çalış & çöz", metin: "Notu oku, testi çöz, eksiğini gör", renk: "bg-nane text-nane-koyu" },
 ];
 
-export default function AnaSayfa() {
+export default async function AnaSayfa() {
+  const oturum = await oturumGetir().catch(() => null);
+  const basla = oturum ? "/dersler" : "/kayit";
   return (
     <>
       {/* Hero */}
@@ -32,8 +36,8 @@ export default function AnaSayfa() {
               Bölümüne özel testler, örnek vize ve final sınavları, AI ile hazırlanmış ders notları. Hepsi tek yerde.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/dersler" className="btn-ana">Hemen Başla →</Link>
-              <Link href="/testler" className="btn-cerceve">Örnek Test Çöz</Link>
+              <Link href={basla} className="btn-ana">{oturum ? "Derslerime git →" : "Hemen Üye Ol →"}</Link>
+              <Link href="/uyelik" className="btn-cerceve">Planları incele</Link>
             </div>
           </div>
 
@@ -86,9 +90,16 @@ export default function AnaSayfa() {
             ))}
           </ol>
           <div className="mt-10 text-center">
-            <Link href="/dersler" className="btn-ana">Bölümünü Seç</Link>
+            <Link href={basla} className="btn-ana">{oturum ? "Derslerime git" : "Bölümünü seç, üye ol"}</Link>
           </div>
         </div>
+      </section>
+
+      {/* Fiyatlar */}
+      <section className="kapsayici max-w-4xl py-20">
+        <h2 className="baslik text-center text-3xl sm:text-4xl">Basit fiyatlar</h2>
+        <p className="mt-2 text-center text-slate-600">Dönemlik veya yıllık; bölümünün tüm derslerine sınırsız erişim.</p>
+        <div className="mt-10"><Planlar hedef={(plan) => (oturum ? `/odeme?plan=${plan}` : "/kayit")} /></div>
       </section>
     </>
   );

@@ -19,7 +19,7 @@ const YeniDers = z.object({
 const Guncelle = z.object({ dersId: z.string().min(1), konuBasliklari: z.array(z.string().trim().min(1)).min(1).max(60) });
 
 export async function POST(req: Request) {
-  if (!adminDogrula(req)) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
+  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
   const sonuc = YeniDers.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) return NextResponse.json({ hata: "Eksik veya hatalı alan var." }, { status: 400 });
   const v = sonuc.data;
@@ -34,7 +34,7 @@ export async function POST(req: Request) {
 }
 
 export async function PUT(req: Request) {
-  if (!adminDogrula(req)) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
+  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
   const sonuc = Guncelle.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) return NextResponse.json({ hata: "En az bir konu başlığı girin." }, { status: 400 });
   if (!(await dersGetir(sonuc.data.dersId))) return NextResponse.json({ hata: "Ders bulunamadı." }, { status: 404 });

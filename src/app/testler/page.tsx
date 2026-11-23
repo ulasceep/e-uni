@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import Yol from "@/components/Yol";
-import { bolumGetir, dersGetir, mufredatGetir, tumBolumler, tumDersler } from "@/lib/depo";
+import { bolumGetir, dersGetir, mufredatGetir, mufredatliDersIdleri, tumBolumler, tumDersler } from "@/lib/depo";
+import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
 import { aiHazirMi } from "@/lib/ai";
 import SinavKurulum from "./SinavKurulum";
 
@@ -12,7 +13,9 @@ type P = { searchParams: Promise<{ ders?: string; haftalar?: string }> };
 
 export default async function TestlerSayfasi({ searchParams }: P) {
   const { ders: dersId, haftalar } = await searchParams;
-  const ders = dersId ? await dersGetir(dersId) : undefined;
+  const oturum = await uyelikGerekli("/testler");
+  const bulunan = dersId ? await dersGetir(dersId) : undefined;
+  const ders = bulunan && bolumErisimi(oturum, bulunan.bolumId) ? bulunan : undefined;
   const mufredat = ders ? await mufredatGetir(ders.id) : undefined;
 
   if (ders && mufredat) {
@@ -34,7 +37,8 @@ export default async function TestlerSayfasi({ searchParams }: P) {
 
   // Ders seçilmemişse: müfredatı hazır dersleri listele
   const [bolumler, dersler] = await Promise.all([tumBolumler(), tumDersler()]);
-  const hazirDersler = (await Promise.all(dersler.map(async (d) => ((await mufredatGetir(d.id)) ? d : null)))).filter((d) => d !== null);
+  const hazirIdler = await mufredatliDersIdleri();
+  const hazirDersler = dersler.filter((d) => hazirIdler.has(d.id) && bolumErisimi(oturum, d.bolumId));
 
   return (
     <div className="kapsayici py-12">

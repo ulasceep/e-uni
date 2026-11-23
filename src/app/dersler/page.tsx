@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import { fakulteBolumleri, tumFakulteler, bolumDersleri } from "@/lib/depo";
+import { adminMi, uyelikGerekli } from "@/lib/uyelik";
 
 const PASTEL = ["bg-lila text-lila-koyu", "bg-nane text-nane-koyu", "bg-seftali text-seftali-koyu", "bg-limon text-limon-koyu", "bg-pembe text-pembe-koyu"];
 
@@ -8,6 +10,9 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Dersler · e-üni" };
 
 export default async function DerslerSayfasi() {
+  const oturum = await uyelikGerekli("/dersler");
+  // Öğrenci yalnızca kendi bölümünü görür
+  if (!adminMi(oturum)) redirect(`/dersler/${oturum.profil.bolumId}`);
   const fakulteler = await tumFakulteler();
   const veri = await Promise.all(
     fakulteler.map(async (f) => ({

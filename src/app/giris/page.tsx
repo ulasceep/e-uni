@@ -1,16 +1,19 @@
-import Link from "next/link";
+import type { Metadata } from "next";
+import { redirect } from "next/navigation";
+import FormKutusu from "@/components/FormKutusu";
+import { oturumGetir } from "@/lib/uyelik";
+import { guvenliYol } from "@/lib/guvenliYol";
+import GirisFormu from "./GirisFormu";
 
-export const metadata = { title: "Giriş Yap · e-üni" };
+export const metadata: Metadata = { title: "Giriş Yap · e-üni" };
 
-export default function Sayfa() {
+export default async function GirisSayfasi({ searchParams }: { searchParams: Promise<{ sonra?: string; hata?: string }> }) {
+  const { sonra, hata } = await searchParams;
+  const hedef = guvenliYol(sonra);
+  if (await oturumGetir()) redirect(hedef);
   return (
-    <div className="kapsayici grid min-h-[50vh] place-items-center py-16 text-center">
-      <div>
-        <span className="etiket bg-limon text-limon-koyu">🚧 Yapım aşamasında</span>
-        <h1 className="mt-4 baslik text-4xl">Giriş Yap</h1>
-        <p className="mt-2 text-slate-600">Üyelik ve giriş çok yakında burada.</p>
-        <Link href="/dersler" className="btn-ana mt-6">Derslere göz at</Link>
-      </div>
-    </div>
+    <FormKutusu baslik="Tekrar hoş geldin 👋" alt="Hesabına giriş yap.">
+      <GirisFormu sonra={hedef} hata={hata === "baglanti" ? "Bağlantı geçersiz veya süresi dolmuş." : hata === "profil" ? "Hesap profilin eksik. Destek ile iletişime geç." : undefined} />
+    </FormKutusu>
   );
 }

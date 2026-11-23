@@ -6,21 +6,27 @@ e-uni Ulaş Çepni ,Metehan Argun
 ## Teknoloji
 - Next.js 15 (App Router) + Tailwind CSS
 - Claude API (`@anthropic-ai/sdk`): müfredat, test ve not üretimi
-- Supabase (planlanan): üyelik ve veritabanı, şema `supabase/sema.sql`
+- Supabase: Auth (e-posta + şifre) ve Postgres, şema `supabase/migrations/`
+- NVİ KPSPublic: T.C. kimlik doğrulama (kişi başı tek hesap)
+- PayTR iFrame API: dönemlik (1.000 ₺) ve yıllık (1.600 ₺) üyelik ödemeleri
 
 ## Çalıştırma
 ```bash
 npm install
-cp .env.example .env.local   # ANTHROPIC_API_KEY ve ADMIN_SIFRE doldur
+cp .env.example .env.local   # değerleri doldur (bkz. KURULUM.md)
 npm run dev
 ```
-Tarayıcıda http://localhost:3000 açın. Yönetim paneli: `/admin`.
+Tarayıcıda http://localhost:3000 açın. Kurulum adımları için **[KURULUM.md](KURULUM.md)**.
 
 ## Sayfalar
 | Yol | Açıklama |
 |---|---|
-| `/` | Ana sayfa |
-| `/dersler` | Fakülte → bölüm listesi |
+| `/` | Tanıtım sayfası (herkese açık) |
+| `/uyelik` | Planlar ve fiyatlar (herkese açık) |
+| `/kayit`, `/giris` | TC doğrulamalı kayıt, giriş, şifre sıfırlama |
+| `/odeme` | PayTR ile ödeme |
+| `/panel` | İlerlemem: üyelik durumu, sınav geçmişi, ders bazında başarı |
+| `/dersler` | Öğrencinin kendi bölümü (üyelik gerekli) |
 | `/dersler/[bolum]` | Bölümün dersleri (sınıf/dönem) |
 | `/dersler/[bolum]/[ders]` | 14 haftalık müfredat, sınav kapsamı seçimi |
 | `/testler` | Ders seçimi ve sınav kurulumu (hafta, zorluk, soru sayısı, süre, soru tipi) |
@@ -28,4 +34,3 @@ Tarayıcıda http://localhost:3000 açın. Yönetim paneli: `/admin`.
 | `/sinav/[id]/sonuc` | Puan, hafta bazlı başarı, cevap anahtarı, AI geri bildirimi |
 | `/admin` | Konu başlıklarından AI ile müfredat üretme, ders ekleme |
 
-> Not: Veriler şimdilik `.veri/depo.json` dosyasında tutulur (yerel geliştirme). Kalıcı depolama için Supabase'e geçilecek.

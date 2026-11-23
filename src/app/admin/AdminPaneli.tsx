@@ -15,12 +15,8 @@ function Bildirim({ durum }: { durum: Durum }) {
   return <p role="status" className={`mt-4 rounded-2xl border px-4 py-2.5 text-sm ${renk}`}>{durum.mesaj}</p>;
 }
 
-export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolumler: Bolum[]; dersler: Ders[]; aiMufredatli: string[] }) {
+export default function AdminPaneli({ bolumler, dersler, aiMufredatli, aiHazir }: { bolumler: Bolum[]; dersler: Ders[]; aiMufredatli: string[]; aiHazir: boolean }) {
   const router = useRouter();
-  const [sifre, setSifre] = useState("");
-  const [girisli, setGirisli] = useState(false);
-  const [aiHazir, setAiHazir] = useState(false);
-  const [girisDurum, setGirisDurum] = useState<Durum>(null);
 
   const [bolumId, setBolumId] = useState(bolumler[0]?.id ?? "");
   const bolumDersleri = useMemo(() => dersler.filter((d) => d.bolumId === bolumId), [dersler, bolumId]);
@@ -31,15 +27,10 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
   const [durum, setDurum] = useState<Durum>(null);
   const [sonMufredat, setSonMufredat] = useState<Mufredat | null>(null);
 
+  const [uye, setUye] = useState({ eposta: "", plan: "donem" as "donem" | "yil" });
+  const [uyeDurum, setUyeDurum] = useState<Durum>(null);
   const [yeni, setYeni] = useState({ kod: "", ad: "", sinif: 1, donem: "Güz" as "Güz" | "Bahar", basliklar: "" });
   const [yeniDurum, setYeniDurum] = useState<Durum>(null);
-
-  useEffect(() => {
-    try {
-      const k = sessionStorage.getItem("eu-admin");
-      if (k) giris(k);
-    } catch {}
-  }, []);
 
   useEffect(() => {
     if (!bolumDersleri.some((d) => d.id === dersId)) setDersId(bolumDersleri[0]?.id ?? "");
@@ -51,23 +42,8 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
     setSonMufredat(null);
   }, [ders]);
 
-  async function giris(s: string) {
-    setGirisDurum(null);
-    const r = await fetch("/api/admin/giris", { method: "POST", headers: { "x-admin-sifre": s } });
-    const j = await r.json().catch(() => ({}));
-    if (!r.ok) {
-      setGirisDurum({ tur: "hata", mesaj: j.hata ?? "Giriş başarısız." });
-      try { sessionStorage.removeItem("eu-admin"); } catch {}
-      return;
-    }
-    setSifre(s);
-    setGirisli(true);
-    setAiHazir(Boolean(j.aiHazir));
-    try { sessionStorage.setItem("eu-admin", s); } catch {}
-  }
-
   async function istek(url: string, method: string, govde: unknown) {
-    const r = await fetch(url, { method, headers: { "content-type": "application/json", "x-admin-sifre": sifre }, body: JSON.stringify(govde) });
+    const r = await fetch(url, { method, headers: { "content-type": "application/json" }, body: JSON.stringify(govde) });
     const j = await r.json().catch(() => ({ hata: "Sunucu yanıtı okunamadı." }));
     return { ok: r.ok, j };
   }
@@ -96,6 +72,15 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
     router.refresh();
   }
 
+  async function uyelikVer(e: React.FormEvent) {
+    e.preventDefault();
+    setUyeDurum(null);
+    const { ok, j } = await istek("/api/admin/uyelik", "POST", uye);
+    if (!ok) return setUyeDurum({ tur: "hata", mesaj: j.hata });
+    setUyeDurum({ tur: "basari", mesaj: `Üyelik tanımlandı. Bitiş: ${new Date(j.bitis).toLocaleDateString("tr-TR")}` });
+    setUye({ ...uye, eposta: "" });
+  }
+
   async function dersEkle(e: React.FormEvent) {
     e.preventDefault();
     const liste = satirlar(yeni.basliklar);
@@ -105,20 +90,6 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
     setYeniDurum({ tur: "basari", mesaj: "Ders eklendi." });
     setYeni({ kod: "", ad: "", sinif: 1, donem: "Güz", basliklar: "" });
     router.refresh();
-  }
-
-  if (!girisli) {
-    return (
-      <div className="kapsayici grid min-h-[60vh] place-items-center py-12">
-        <form onSubmit={(e) => { e.preventDefault(); giris(sifre); }} className="kart w-full max-w-sm">
-          <h1 className="baslik text-2xl">Yönetim Paneli</h1>
-          <label className="mt-4 block text-sm font-semibold" htmlFor="sifre">Yönetici şifresi</label>
-          <input id="sifre" type="password" value={sifre} onChange={(e) => setSifre(e.target.value)} className="giris-alani mt-1" required />
-          <button className="btn-ana mt-4 w-full">Giriş</button>
-          <Bildirim durum={girisDurum} />
-        </form>
-      </div>
-    );
   }
 
   return (
@@ -192,6 +163,22 @@ export default function AdminPaneli({ bolumler, dersler, aiMufredatli }: { bolum
           <Bildirim durum={yeniDurum} />
         </section>
       </div>
+
+      <section className="kart mt-6">
+        <h2 className="text-xl font-bold">Manuel üyelik ver <span className="text-sm font-normal text-slate-500">(havale/EFT ödemeleri için)</span></h2>
+        <form onSubmit={uyelikVer} className="mt-4 flex flex-wrap items-end gap-3">
+          <label className="min-w-64 flex-1 text-sm font-semibold">Öğrencinin e-postası
+            <input type="email" required value={uye.eposta} onChange={(e) => setUye({ ...uye, eposta: e.target.value })} className="giris-alani mt-1" />
+          </label>
+          <label className="text-sm font-semibold">Plan
+            <select value={uye.plan} onChange={(e) => setUye({ ...uye, plan: e.target.value as "donem" | "yil" })} className="giris-alani mt-1">
+              <option value="donem">1 Dönem</option><option value="yil">1 Yıl</option>
+            </select>
+          </label>
+          <button className="btn-ana">Üyelik ver</button>
+        </form>
+        <Bildirim durum={uyeDurum} />
+      </section>
     </div>
   );
 }

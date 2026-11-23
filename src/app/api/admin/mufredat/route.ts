@@ -10,7 +10,7 @@ export const maxDuration = 300;
 const Istek = z.object({ dersId: z.string().min(1), konuBasliklari: z.array(z.string().trim().min(1)).min(1).max(60) });
 
 export async function POST(req: Request) {
-  if (!adminDogrula(req)) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
+  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
   if (!aiHazirMi()) return NextResponse.json({ hata: "ANTHROPIC_API_KEY tanımlı değil (.env.local)." }, { status: 503 });
 
   const sonuc = Istek.safeParse(await req.json().catch(() => null));

@@ -39,6 +39,7 @@ async function sinirliParalel<T>(isler: (() => Promise<T>)[], limit: number): Pr
 }
 
 export type SinavIstegi = {
+  kullaniciId: string;
   dersId: string;
   haftalar: number[];
   zorluk: Zorluk | "karisik";
@@ -64,7 +65,7 @@ export async function sinavOlustur(istek: SinavIstegi): Promise<Sinav> {
   const sirali = karistir(haftalar);
   sirali.forEach((h, i) => kota.set(h, Math.floor(istek.sayi / haftalar.length) + (i < istek.sayi % haftalar.length ? 1 : 0)));
 
-  let havuz = await dersSorulari(ders.id);
+  let havuz = await dersSorulari(ders.id, haftalar);
   const notlar: string[] = [];
 
   // Eksik haftalar için AI ile havuzu doldur
@@ -128,6 +129,7 @@ export async function sinavOlustur(istek: SinavIstegi): Promise<Sinav> {
   const simdi = new Date();
   return {
     id: randomUUID(),
+    kullaniciId: istek.kullaniciId,
     dersId: ders.id,
     haftalar,
     zorluk: istek.zorluk,

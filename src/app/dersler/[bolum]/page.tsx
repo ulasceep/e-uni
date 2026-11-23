@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
-import { bolumDersleri, bolumGetir, mufredatGetir } from "@/lib/depo";
+import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
+import { adminMi, bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
 
 export const dynamic = "force-dynamic";
 
@@ -12,13 +13,12 @@ export async function generateMetadata({ params }: { params: Promise<{ bolum: st
 
 export default async function BolumSayfasi({ params }: { params: Promise<{ bolum: string }> }) {
   const { bolum: bolumId } = await params;
+  const oturum = await uyelikGerekli(`/dersler/${bolumId}`);
   const bolum = await bolumGetir(bolumId);
-  if (!bolum) notFound();
+  if (!bolum || !bolumErisimi(oturum, bolum.id)) notFound();
 
   const dersler = await bolumDersleri(bolum.id);
-  const hazir = new Set(
-    (await Promise.all(dersler.map(async (d) => ((await mufredatGetir(d.id)) ? d.id : null)))).filter(Boolean),
-  );
+  const hazir = await mufredatliDersIdleri();
 
   const gruplar = new Map<string, typeof dersler>();
   for (const d of dersler) {
@@ -28,7 +28,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
 
   return (
     <div className="kapsayici py-12">
-      <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }]} />
+      <Yol parcalar={adminMi(oturum) ? [{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }] : [{ ad: "Derslerim" }, { ad: bolum.ad }]} />
       <h1 className="mt-3 baslik text-4xl">{bolum.ad}</h1>
 
       {dersler.length === 0 && <p className="mt-8 text-slate-600">Bu bölüme henüz ders eklenmedi.</p>}

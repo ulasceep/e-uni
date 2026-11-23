@@ -3,6 +3,7 @@ import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { dersGetir, mufredatGetir, sinavGetir } from "@/lib/depo";
 import { sinavSorulari, toplamPuan } from "@/lib/sinav";
+import { girisGerekli } from "@/lib/uyelik";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Sınav sonucu · e-üni", robots: { index: false } };
@@ -17,8 +18,9 @@ function puanRengi(y: number) {
 
 export default async function SonucSayfasi({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
+  const oturum = await girisGerekli(`/sinav/${id}/sonuc`);
   const sinav = await sinavGetir(id);
-  if (!sinav) notFound();
+  if (!sinav || sinav.kullaniciId !== oturum.kullaniciId) notFound();
   if (sinav.durum !== "bitti" || !sinav.sonuclar) redirect(`/sinav/${id}`);
 
   const [ders, sorular, mufredat] = await Promise.all([dersGetir(sinav.dersId), sinavSorulari(sinav), mufredatGetir(sinav.dersId)]);

@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import { bolumGetir, dersGetir, mufredatGetir } from "@/lib/depo";
+import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
 import HaftaSecici from "./HaftaSecici";
 
 export const dynamic = "force-dynamic";
@@ -14,13 +15,14 @@ export async function generateMetadata({ params }: P) {
 
 export default async function DersSayfasi({ params }: P) {
   const { bolum: bolumId, ders: dersId } = await params;
+  const oturum = await uyelikGerekli(`/dersler/${bolumId}/${dersId}`);
   const [bolum, ders] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId)]);
-  if (!bolum || !ders || ders.bolumId !== bolum.id) notFound();
+  if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id)) notFound();
   const mufredat = await mufredatGetir(ders.id);
 
   return (
     <div className="kapsayici py-12">
-      <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad, href: `/dersler/${bolum.id}` }, { ad: ders.ad }]} />
+      <Yol parcalar={[{ ad: bolum.ad, href: `/dersler/${bolum.id}` }, { ad: ders.ad }]} />
       <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-sm font-semibold text-mavi-600">{ders.kod} · {ders.sinif}. Sınıf · {ders.donem}</p>

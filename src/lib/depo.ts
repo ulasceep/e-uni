@@ -1,87 +1,46 @@
 import "server-only";
-import { promises as fs } from "fs";
-import path from "path";
-import type { Bolum, Ders, Fakulte, Mufredat, Sinav, Soru } from "./tipler";
+import { sql } from "./db";
+import type { Bolum, Ders, Fakulte, Mufredat, MufredatHaftasi, Sinav, Soru } from "./tipler";
 import { bolumler, dersler, fakulteler, ornekMufredatlar } from "./tohum";
 import { ornekSorular } from "./tohumSorular";
 
 /**
- * Geçici yerel depo: tohum veri + .veri/depo.json içindeki eklemeler.
- * Üyelik bölümünde Supabase'e taşınacak (şema: supabase/sema.sql).
+ * Veri katmanı: koddaki hazır içerik (tohum) + Supabase Postgres'teki eklemeler.
+ * Şema: supabase/migrations/
  */
-type DepoDosyasi = {
-  ekDersler: Ders[];
-  dersGuncellemeleri: Record<string, string[]>;
-  mufredatlar: Mufredat[];
-  sorular: Soru[];
-  sinavlar: Sinav[];
-};
 
-const DOSYA = path.join(process.cwd(), ".veri", "depo.json");
-
-async function oku(): Promise<DepoDosyasi> {
-  try {
-    const ham = await fs.readFile(DOSYA, "utf8");
-    const veri = JSON.parse(ham) as Partial<DepoDosyasi>;
-    return {
-      ekDersler: veri.ekDersler ?? [],
-      dersGuncellemeleri: veri.dersGuncellemeleri ?? {},
-      mufredatlar: veri.mufredatlar ?? [],
-      sorular: veri.sorular ?? [],
-      sinavlar: veri.sinavlar ?? [],
-    };
-  } catch {
-    return { ekDersler: [], dersGuncellemeleri: {}, mufredatlar: [], sorular: [], sinavlar: [] };
-  }
-}
-
-// Eşzamanlı yazmalar birbirini ezmesin diye tüm değişiklikler sırayla yapılır
-let kuyruk: Promise<unknown> = Promise.resolve();
-function degistir<T>(fn: (v: DepoDosyasi) => T | Promise<T>): Promise<T> {
-  const is = kuyruk.then(async () => {
-    const v = await oku();
-    const sonuc = await fn(v);
-    await yaz(v);
-    return sonuc;
-  });
-  kuyruk = is.catch(() => undefined);
-  return is;
-}
-
-async function yaz(veri: DepoDosyasi) {
-  await fs.mkdir(path.dirname(DOSYA), { recursive: true });
-  const gecici = `${DOSYA}.tmp`;
-  await fs.writeFile(gecici, JSON.stringify(veri, null, 2), "utf8");
-  await fs.rename(gecici, DOSYA);
-}
-
+// ---- Fakülte / bölüm (koddan) ----
 export async function tumFakulteler(): Promise<Fakulte[]> {
   return fakulteler;
 }
-
 export async function fakulteBolumleri(fakulteId: string): Promise<Bolum[]> {
   return bolumler.filter((b) => b.fakulteId === fakulteId);
 }
-
 export async function tumBolumler(): Promise<Bolum[]> {
   return bolumler;
 }
-
 export async function bolumGetir(id: string): Promise<Bolum | undefined> {
   return bolumler.find((b) => b.id === id);
 }
 
+// ---- Dersler ----
+type DersSatiri = { id: string; bolum_id: string; kod: string; ad: string; sinif: number; donem: "Güz" | "Bahar"; konu_basliklari: string[] };
+
 export async function tumDersler(): Promise<Ders[]> {
-  const v = await oku();
-  return [...dersler, ...v.ekDersler].map((d) =>
-    v.dersGuncellemeleri[d.id] ? { ...d, konuBasliklari: v.dersGuncellemeleri[d.id] } : d,
-  );
+  const db = sql();
+  const [ekler, basliklar] = await Promise.all([
+    db<DersSatiri[]>`select id, bolum_id, kod, ad, sinif, donem, konu_basliklari from ek_dersler`,
+    db<{ ders_id: string; konu_basliklari: string[] }[]>`select ders_id, konu_basliklari from ders_basliklari`,
+  ]);
+  const harita = new Map(basliklar.map((b) => [b.ders_id, b.konu_basliklari]));
+  const ek: Ders[] = ekler.map((d) => ({ id: d.id, bolumId: d.bolum_id, kod: d.kod, ad: d.ad, sinif: d.sinif, donem: d.donem, konuBasliklari: d.konu_basliklari }));
+  return [...dersler.map((d) => (harita.has(d.id) ? { ...d, konuBasliklari: harita.get(d.id)! } : d)), ...ek];
 }
 
 export async function bolumDersleri(bolumId: string): Promise<Ders[]> {
   return (await tumDersler())
     .filter((d) => d.bolumId === bolumId)
-    .sort((a, b) => a.sinif - b.sinif || a.donem.localeCompare(b.donem, "tr") * -1 || a.kod.localeCompare(b.kod));
+    .sort((a, b) => a.sinif - b.sinif || (a.donem === b.donem ? 0 : a.donem === "Güz" ? -1 : 1) || a.kod.localeCompare(b.kod));
 }
 
 export async function dersGetir(id: string): Promise<Ders | undefined> {
@@ -89,67 +48,135 @@ export async function dersGetir(id: string): Promise<Ders | undefined> {
 }
 
 export async function dersEkle(ders: Ders): Promise<void> {
-  await degistir((v) => {
-    if ([...dersler, ...v.ekDersler].some((d) => d.id === ders.id)) throw new Error("Bu kimlikle bir ders zaten var.");
-    v.ekDersler.push(ders);
-  });
+  if (dersler.some((d) => d.id === ders.id)) throw new Error("Bu kimlikle bir ders zaten var.");
+  const r = await sql()`
+    insert into ek_dersler (id, bolum_id, kod, ad, sinif, donem, konu_basliklari)
+    values (${ders.id}, ${ders.bolumId}, ${ders.kod}, ${ders.ad}, ${ders.sinif}, ${ders.donem}, ${ders.konuBasliklari}::text[])
+    on conflict (id) do nothing`;
+  if (r.count === 0) throw new Error("Bu kimlikle bir ders zaten var.");
 }
 
 export async function konuBasliklariniGuncelle(dersId: string, basliklar: string[]): Promise<void> {
-  await degistir((v) => {
-    const ek = v.ekDersler.find((d) => d.id === dersId);
-    if (ek) ek.konuBasliklari = basliklar;
-    else v.dersGuncellemeleri[dersId] = basliklar;
-  });
+  const db = sql();
+  const r = await db`update ek_dersler set konu_basliklari = ${basliklar}::text[] where id = ${dersId}`;
+  if (r.count === 0) {
+    await db`insert into ders_basliklari (ders_id, konu_basliklari) values (${dersId}, ${basliklar}::text[])
+             on conflict (ders_id) do update set konu_basliklari = excluded.konu_basliklari`;
+  }
 }
 
+// ---- Müfredat ----
 export async function mufredatGetir(dersId: string): Promise<Mufredat | undefined> {
-  const v = await oku();
-  return v.mufredatlar.find((m) => m.dersId === dersId) ?? ornekMufredatlar.find((m) => m.dersId === dersId);
+  const [m] = await sql()<{ haftalar: MufredatHaftasi[]; kaynak: "ai" | "ornek"; olusturulma: Date }[]>`
+    select haftalar, kaynak, olusturulma from mufredatlar where ders_id = ${dersId}`;
+  if (m) return { dersId, haftalar: m.haftalar, kaynak: m.kaynak, olusturulma: m.olusturulma.toISOString() };
+  return ornekMufredatlar.find((x) => x.dersId === dersId);
+}
+
+export async function mufredatliDersIdleri(): Promise<Set<string>> {
+  const satirlar = await sql()<{ ders_id: string }[]>`select ders_id from mufredatlar`;
+  return new Set([...satirlar.map((s) => s.ders_id), ...ornekMufredatlar.map((m) => m.dersId)]);
 }
 
 export async function mufredatKaydet(m: Mufredat): Promise<void> {
-  await degistir((v) => {
-    v.mufredatlar = [...v.mufredatlar.filter((x) => x.dersId !== m.dersId), m];
-  });
+  const db = sql();
+  await db`
+    insert into mufredatlar (ders_id, haftalar, kaynak, olusturulma)
+    values (${m.dersId}, ${db.json(m.haftalar)}, ${m.kaynak}, ${m.olusturulma}::timestamptz)
+    on conflict (ders_id) do update set haftalar = excluded.haftalar, kaynak = excluded.kaynak, olusturulma = excluded.olusturulma`;
 }
 
 // ---- Soru havuzu ----
-export async function dersSorulari(dersId: string): Promise<Soru[]> {
-  const v = await oku();
-  return [...ornekSorular, ...v.sorular].filter((s) => s.dersId === dersId);
+type SoruSatiri = {
+  id: string; ders_id: string; hafta: number; zorluk: Soru["zorluk"]; tip: Soru["tip"]; metin: string;
+  siklar: string[]; dogru: number; ornek_cevap: string; aciklama: string; kaynak: Soru["kaynak"];
+};
+const soruCevir = (s: SoruSatiri): Soru => ({
+  id: s.id, dersId: s.ders_id, hafta: s.hafta, zorluk: s.zorluk, tip: s.tip, metin: s.metin,
+  siklar: s.siklar, dogru: s.dogru, ornekCevap: s.ornek_cevap, aciklama: s.aciklama, kaynak: s.kaynak,
+});
+
+export async function dersSorulari(dersId: string, haftalar?: number[]): Promise<Soru[]> {
+  const db = sql();
+  const satirlar = haftalar
+    ? await db<SoruSatiri[]>`select * from sorular where ders_id = ${dersId} and hafta = any(${haftalar}::smallint[])`
+    : await db<SoruSatiri[]>`select * from sorular where ders_id = ${dersId}`;
+  const ornek = ornekSorular.filter((s) => s.dersId === dersId && (!haftalar || haftalar.includes(s.hafta)));
+  return [...ornek, ...satirlar.map(soruCevir)];
 }
 
 export async function sorulariGetir(idler: string[]): Promise<Soru[]> {
-  const v = await oku();
-  const harita = new Map([...ornekSorular, ...v.sorular].map((s) => [s.id, s]));
+  if (!idler.length) return [];
+  const satirlar = await sql()<SoruSatiri[]>`select * from sorular where id = any(${idler}::text[])`;
+  const harita = new Map<string, Soru>([...ornekSorular.map((s) => [s.id, s] as const), ...satirlar.map((s) => [s.id, soruCevir(s)] as const)]);
   return idler.map((id) => harita.get(id)).filter((s): s is Soru => Boolean(s));
 }
 
 export async function sorulariEkle(yeni: Soru[]): Promise<void> {
   if (!yeni.length) return;
-  await degistir((v) => {
-    v.sorular.push(...yeni);
+  const db = sql();
+  await db.begin(async (tx) => {
+    for (const s of yeni) {
+      await tx`
+        insert into sorular (id, ders_id, hafta, zorluk, tip, metin, siklar, dogru, ornek_cevap, aciklama, kaynak)
+        values (${s.id}, ${s.dersId}, ${s.hafta}, ${s.zorluk}, ${s.tip}, ${s.metin}, ${s.siklar}::text[], ${s.dogru}, ${s.ornekCevap}, ${s.aciklama}, ${s.kaynak})`;
+    }
   });
 }
 
 // ---- Sınavlar ----
+type SinavSatiri = {
+  id: string; kullanici_id: string; ders_id: string; haftalar: number[]; zorluk: Sinav["zorluk"]; sure_dk: number;
+  soru_idleri: string[]; baslangic: Date; bitis: Date; durum: Sinav["durum"]; cevaplar: Sinav["cevaplar"] | null;
+  sonuclar: Sinav["sonuclar"] | null; teslim: Date | null; gec_teslim: boolean | null; notlar: string | null;
+};
+const sinavCevir = (s: SinavSatiri): Sinav => ({
+  id: s.id, kullaniciId: s.kullanici_id, dersId: s.ders_id, haftalar: s.haftalar, zorluk: s.zorluk, sureDk: s.sure_dk,
+  soruIdleri: s.soru_idleri, baslangic: s.baslangic.toISOString(), bitis: s.bitis.toISOString(), durum: s.durum,
+  cevaplar: s.cevaplar ?? undefined, sonuclar: s.sonuclar ?? undefined, teslim: s.teslim?.toISOString(),
+  gecTeslim: s.gec_teslim ?? undefined, not: s.notlar ?? undefined,
+});
+
 export async function sinavGetir(id: string): Promise<Sinav | undefined> {
-  return (await oku()).sinavlar.find((s) => s.id === id);
+  if (!/^[0-9a-f-]{36}$/i.test(id)) return undefined;
+  const [s] = await sql()<SinavSatiri[]>`select * from sinavlar where id = ${id}`;
+  return s ? sinavCevir(s) : undefined;
 }
 
-export async function sinavKaydet(sinav: Sinav): Promise<void> {
-  await degistir((v) => {
-    v.sinavlar = [...v.sinavlar.filter((s) => s.id !== sinav.id), sinav];
-  });
+export async function kullaniciSinavlari(kullaniciId: string, limit = 50): Promise<Sinav[]> {
+  const satirlar = await sql()<SinavSatiri[]>`
+    select * from sinavlar where kullanici_id = ${kullaniciId} order by baslangic desc limit ${limit}`;
+  return satirlar.map(sinavCevir);
 }
 
-/** Sınavı atomik olarak "bitti" durumuna geçirir; zaten bitmişse null döner */
-export async function sinavBitir(id: string, guncelle: (s: Sinav) => Sinav): Promise<Sinav | null> {
-  return degistir((v) => {
-    const i = v.sinavlar.findIndex((s) => s.id === id);
-    if (i < 0 || v.sinavlar[i].durum === "bitti") return null;
-    v.sinavlar[i] = guncelle(v.sinavlar[i]);
-    return v.sinavlar[i];
-  });
+export async function sinavKaydet(s: Sinav): Promise<void> {
+  await sql()`
+    insert into sinavlar (id, kullanici_id, ders_id, haftalar, zorluk, sure_dk, soru_idleri, baslangic, bitis, durum, notlar)
+    values (${s.id}, ${s.kullaniciId}, ${s.dersId}, ${s.haftalar}::smallint[], ${s.zorluk}, ${s.sureDk}, ${s.soruIdleri}::text[],
+            ${s.baslangic}::timestamptz, ${s.bitis}::timestamptz, ${s.durum}, ${s.not ?? null})`;
+}
+
+/** Devam eden sınavı atomik olarak bitirir; zaten bitmişse false döner */
+export async function sinavBitir(
+  id: string,
+  veri: { cevaplar: NonNullable<Sinav["cevaplar"]>; sonuclar: NonNullable<Sinav["sonuclar"]>; gecTeslimToleransMs: number; ekNot?: string },
+): Promise<boolean> {
+  const db = sql();
+  const r = await db`
+    update sinavlar set
+      durum = 'bitti',
+      cevaplar = ${db.json(veri.cevaplar)},
+      sonuclar = ${db.json(veri.sonuclar)},
+      teslim = now(),
+      gec_teslim = now() > bitis + make_interval(secs => ${veri.gecTeslimToleransMs / 1000}),
+      notlar = nullif(concat_ws(' ', notlar, ${veri.ekNot ?? null}::text), '')
+    where id = ${id} and durum = 'devam'`;
+  return r.count > 0;
+}
+
+/** Son N dakikada oluşturulan sınav sayısı (hız sınırı için) */
+export async function sonSinavSayisi(kullaniciId: string, dakika: number): Promise<number> {
+  const [r] = await sql()<{ n: number }[]>`
+    select count(*)::int as n from sinavlar where kullanici_id = ${kullaniciId} and baslangic > now() - make_interval(mins => ${dakika})`;
+  return r.n;
 }

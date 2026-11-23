@@ -58,6 +58,7 @@ export type SoruSonucu = {
 
 export type Sinav = {
   id: string;
+  kullaniciId: string;
   dersId: string;
   haftalar: number[];
   zorluk: Zorluk | "karisik";

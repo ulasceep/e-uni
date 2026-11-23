@@ -10,16 +10,17 @@ export default function Footer() {
           <p className="mt-3 text-sm text-slate-500">Yapay zeka destekli testler, örnek vizeler ve ders notlarıyla sınavlara hazırlan.</p>
         </div>
         <div>
-          <p className="font-bold">Keşfet</p>
+          <p className="font-bold">Kurumsal</p>
           <ul className="mt-2 space-y-1.5 text-sm text-slate-600">
-            <li><Link href="/dersler" className="hover:text-mavi-600">Dersler</Link></li>
-            <li><Link href="/testler" className="hover:text-mavi-600">Testler</Link></li>
-            <li><Link href="/notlar" className="hover:text-mavi-600">Notlar</Link></li>
+            <li><Link href="/uyelik" className="hover:text-mavi-600">Üyelik & fiyatlar</Link></li>
+            <li><Link href="/kvkk" className="hover:text-mavi-600">KVKK Aydınlatma Metni</Link></li>
+            <li><Link href="/sozlesme" className="hover:text-mavi-600">Mesafeli Satış Sözleşmesi</Link></li>
           </ul>
         </div>
         <div>
           <p className="font-bold">Hesap</p>
           <ul className="mt-2 space-y-1.5 text-sm text-slate-600">
+            <li><Link href="/kayit" className="hover:text-mavi-600">Üye Ol</Link></li>
             <li><Link href="/giris" className="hover:text-mavi-600">Giriş Yap</Link></li>
             <li><Link href="/panel" className="hover:text-mavi-600">İlerlemem</Link></li>
           </ul>
