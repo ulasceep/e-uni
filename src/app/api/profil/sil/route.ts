@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { sql } from "@/lib/db";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
+import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
 import { oturumGetir } from "@/lib/uyelik";
 
 // KVKK: kullanıcı hesabını ve kişisel verilerini siler. Ödeme kayıtları yasal saklama için kişiyle bağı koparılarak tutulur.
@@ -15,6 +16,9 @@ export async function POST(req: Request) {
   if (o.profil?.rol === "admin") {
     const [{ n }] = await sql()<{ n: number }[]>`select count(*)::int as n from profiller where rol = 'admin'`;
     if (n <= 1) return NextResponse.json({ hata: "Son yönetici hesabı silinemez. Önce başka birini yönetici yap." }, { status: 400 });
+  }
+  if (!(await hizSinirlari([["sifre-dogrula", o.kullaniciId, 5, 900], ["sifre-dogrula-ip", istemciIp(req), 20, 900]]))) {
+    return NextResponse.json({ hata: COK_DENEME }, { status: 429 });
   }
   const supabase = await supabaseSunucu();
   const { error } = await supabase.auth.signInWithPassword({ email: o.eposta, password: s.data.sifre });

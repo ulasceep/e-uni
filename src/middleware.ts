@@ -44,8 +44,28 @@ function sifreDogruMu(baslik: string | null, beklenen: string) {
   return fark === 0;
 }
 
+/**
+ * CSRF koruması: veri değiştiren API isteklerini yalnızca sitenin kendi sayfalarından kabul eder.
+ * Tarayıcılar bu isteklerde her zaman Origin / Sec-Fetch-Site gönderir; başka bir siteden gelen istek reddedilir.
+ * PayTR'nin sunucudan sunucuya ödeme bildirimi bu kontrolden muaftır (kendi imzasıyla doğrulanır).
+ */
+function baskaSitedenMi(req: NextRequest) {
+  if (["GET", "HEAD", "OPTIONS"].includes(req.method)) return false;
+  if (!req.nextUrl.pathname.startsWith("/api/") || req.nextUrl.pathname === "/api/odeme/bildirim") return false;
+  const site = req.headers.get("sec-fetch-site");
+  if (site && site !== "same-origin" && site !== "none") return true;
+  const kaynak = req.headers.get("origin");
+  if (!kaynak) return false;
+  try {
+    return new URL(kaynak).host !== (req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? req.nextUrl.host);
+  } catch {
+    return true;
+  }
+}
+
 export async function middleware(req: NextRequest) {
   if (herZamanAcikMi(req.nextUrl.pathname) && req.nextUrl.pathname.startsWith("/api/cron/")) return NextResponse.next();
+  if (baskaSitedenMi(req)) return NextResponse.json({ hata: "İstek reddedildi." }, { status: 403 });
   if (siteKapaliMi()) {
     if (req.nextUrl.pathname.startsWith("/api/")) return NextResponse.json({ hata: "Site henüz hizmette değil." }, { status: 503 });
     const hedef = req.nextUrl.clone();

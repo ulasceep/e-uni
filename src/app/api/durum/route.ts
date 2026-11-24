@@ -59,6 +59,9 @@ export async function GET() {
     const [n] = await db`select to_regclass('public.kisisel_notlar') is not null and to_regclass('public.not_parcalari') is not null as tamam`;
     if (n.tamam) ok("Not asistanı tabloları kurulmuş");
     else no("Güncelleme eksik: supabase/kurulum/3-guncelleme-not-asistani.sql dosyasını SQL Editor'da çalıştırın");
+    const [gv] = await db`select to_regclass('public.hiz_sayaclari') is not null as tamam`;
+    if (gv.tamam) ok("Güvenlik güncellemesi kurulmuş (deneme sınırları)");
+    else no("Güncelleme eksik: supabase/kurulum/4-guncelleme-guvenlik.sql dosyasını SQL Editor'da çalıştırın");
     if (t.profiller) {
       const [s] = await db`select (select count(*) from profiller)::int as uye, (select count(*) from profiller where rol = 'admin')::int as admin,
         (select count(*) from sorular where aktif)::int as soru`;

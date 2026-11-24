@@ -3,6 +3,7 @@ import { z } from "zod";
 import { sql } from "@/lib/db";
 import { bolumGetir } from "@/lib/depo";
 import { universiteler } from "@/lib/katalog";
+import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
 import { NviHatasi, nviAtlaniyorMu, nviDogrula, tcGecerliMi, tcOzet } from "@/lib/tc";
 
@@ -35,6 +36,8 @@ export async function POST(req: Request) {
 }
 
 async function kayitIsle(req: Request) {
+  // Toplu sahte hesap açmaya ve T.C. numarası taramaya karşı
+  if (!(await hizSinirlari([["kayit-ip", istemciIp(req), 10, 3600]]))) return hata(COK_DENEME, 429);
   const sonuc = Kayit.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) {
     const alan = sonuc.error.issues[0]?.path[0];
