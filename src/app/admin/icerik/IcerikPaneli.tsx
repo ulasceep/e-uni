@@ -29,6 +29,8 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
 
   const [yeni, setYeni] = useState({ kod: "", ad: "", sinif: 1, donem: "Güz" as "Güz" | "Bahar", basliklar: "" });
   const [yeniDurum, setYeniDurum] = useState<Durum>(null);
+  const [hazirYukleniyor, setHazirYukleniyor] = useState(false);
+  const [hazirDurum, setHazirDurum] = useState<Durum>(null);
 
   useEffect(() => {
     if (!bolumDersleri.some((d) => d.id === dersId)) setDersId(bolumDersleri[0]?.id ?? "");
@@ -44,6 +46,18 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
     const r = await fetch(url, { method, headers: { "content-type": "application/json" }, body: JSON.stringify(govde) });
     const j = await r.json().catch(() => ({ hata: "Sunucu yanıtı okunamadı." }));
     return { ok: r.ok, j };
+  }
+
+  async function hazirIcerigiYukle() {
+    setHazirYukleniyor(true);
+    setHazirDurum({ tur: "bilgi", mesaj: "Yükleniyor, bu birkaç saniye sürebilir…" });
+    const { ok, j } = await istek("/api/admin/icerik-yukle", "POST", {});
+    setHazirYukleniyor(false);
+    if (!ok) return setHazirDurum({ tur: "hata", mesaj: j.hata });
+    const toplam = (j.yuklenen as { soru: number }[]).reduce((t, x) => t + x.soru, 0);
+    const atlanan = (j.atlanan as { klasor: string; neden: string }[]).map((a) => `${a.klasor} (${a.neden})`).join(", ");
+    setHazirDurum({ tur: "basari", mesaj: `${j.yuklenen.length} ders, ${toplam} soru yüklendi.${atlanan ? ` Atlanan: ${atlanan}.` : ""}` });
+    router.refresh();
   }
 
   async function basliklariKaydet() {
@@ -89,6 +103,17 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
           ⚠ <b>ANTHROPIC_API_KEY</b> tanımlı değil. Başlıkları kaydedebilirsin ama AI müfredat üretimi çalışmaz.
         </p>
       )}
+
+      <section className="kart mt-6">
+        <h2 className="baslik text-xl">Hazır içeriği yükle</h2>
+        <p className="mt-2 text-sm text-slate-600">
+          Editörün hazırladığı tamamlanmış derslerin müfredatlarını ve soru havuzlarını veritabanına yazar. Tekrar basmak güvenlidir: sorular güncellenir, çözülmüş sınavlar bozulmaz.
+        </p>
+        <button type="button" onClick={hazirIcerigiYukle} disabled={hazirYukleniyor} className="btn-ana mt-4">
+          {hazirYukleniyor ? "Yükleniyor…" : "İçeriği yükle"}
+        </button>
+        <Bildirim durum={hazirDurum} />
+      </section>
 
       <div className="mt-6 flex flex-wrap gap-3">
         <label className="text-sm font-semibold">
