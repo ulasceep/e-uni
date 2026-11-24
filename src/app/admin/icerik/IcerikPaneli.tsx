@@ -50,14 +50,38 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
 
   async function hazirIcerigiYukle() {
     setHazirYukleniyor(true);
-    setHazirDurum({ tur: "bilgi", mesaj: "Yükleniyor, bu birkaç saniye sürebilir…" });
-    const { ok, j } = await istek("/api/admin/icerik-yukle", "POST", {});
-    setHazirYukleniyor(false);
-    if (!ok) return setHazirDurum({ tur: "hata", mesaj: j.hata });
-    const toplam = (j.yuklenen as { soru: number }[]).reduce((t, x) => t + x.soru, 0);
-    const atlanan = (j.atlanan as { klasor: string; neden: string }[]).map((a) => `${a.klasor} (${a.neden})`).join(", ");
-    setHazirDurum({ tur: "basari", mesaj: `${j.yuklenen.length} ders, ${toplam} soru yüklendi.${atlanan ? ` Atlanan: ${atlanan}.` : ""}` });
-    router.refresh();
+    // Her ders ayrı istekte yüklenir; takılan istek 50 sn sonra hata olarak gösterilir.
+    const zamanli = async (url: string, init: RequestInit) => {
+      const kontrol = new AbortController();
+      const sayac = setTimeout(() => kontrol.abort(), 50_000);
+      try {
+        const r = await fetch(url, { ...init, signal: kontrol.signal });
+        const j = await r.json().catch(() => ({ hata: "Sunucu yanıtı okunamadı." }));
+        return { ok: r.ok, j };
+      } catch {
+        return { ok: false, j: { hata: "Sunucu yanıt vermedi (zaman aşımı)." } };
+      } finally {
+        clearTimeout(sayac);
+      }
+    };
+    try {
+      setHazirDurum({ tur: "bilgi", mesaj: "Hazır dersler kontrol ediliyor…" });
+      const liste = await zamanli("/api/admin/icerik-yukle", { method: "GET" });
+      if (!liste.ok) return setHazirDurum({ tur: "hata", mesaj: liste.j.hata });
+      const hazir = liste.j.hazir as { klasor: string; soru: number }[];
+      let toplam = 0;
+      for (const [i, d] of hazir.entries()) {
+        setHazirDurum({ tur: "bilgi", mesaj: `${i + 1}/${hazir.length} yükleniyor: ${d.klasor} (${d.soru} soru)…` });
+        const r = await zamanli("/api/admin/icerik-yukle", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ klasor: d.klasor }) });
+        if (!r.ok) return setHazirDurum({ tur: "hata", mesaj: `${toplam ? `${i} ders yüklendi. ` : ""}${r.j.hata}` });
+        toplam += d.soru;
+      }
+      const atlanan = (liste.j.atlanan as { klasor: string; neden: string }[]).map((a) => `${a.klasor} (${a.neden})`).join(", ");
+      setHazirDurum({ tur: "basari", mesaj: `${hazir.length} ders, ${toplam} soru yüklendi.${atlanan ? ` Atlanan: ${atlanan}.` : ""}` });
+      router.refresh();
+    } finally {
+      setHazirYukleniyor(false);
+    }
   }
 
   async function basliklariKaydet() {
