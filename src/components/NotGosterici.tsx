@@ -1,0 +1,128 @@
+import type { ReactNode } from "react";
+
+/**
+ * Ders notlarını (Markdown alt kümesi) güvenli biçimde React öğelerine çevirir; ham HTML kullanılmaz.
+ * Desteklenen: # başlıklar, paragraf, **kalın**, *italik*, `kod`, ``` kod bloğu ```, - / 1. listeler,
+ * | tablo |, > not kutusu (💡 ipucu, ⚠️ uyarı), --- ayraç.
+ */
+
+let anahtarSayaci = 0;
+const k = () => `n${anahtarSayaci++}`;
+
+function satirIci(metin: string): ReactNode[] {
+  const parcalar: ReactNode[] = [];
+  // Sıra önemli: kod > kalın > italik
+  const desen = /(`[^`]+`)|(\*\*[^*]+\*\*)|(\*[^*\s][^*]*\*)/g;
+  let son = 0;
+  for (const m of metin.matchAll(desen)) {
+    if (m.index! > son) parcalar.push(metin.slice(son, m.index));
+    const t = m[0];
+    if (t.startsWith("`")) parcalar.push(<code key={k()} className="rounded-md bg-mavi-50 px-1.5 py-0.5 font-mono text-[0.9em] text-mavi-800">{t.slice(1, -1)}</code>);
+    else if (t.startsWith("**")) parcalar.push(<strong key={k()} className="font-bold text-mavi-900">{t.slice(2, -2)}</strong>);
+    else parcalar.push(<em key={k()}>{t.slice(1, -1)}</em>);
+    son = m.index! + t.length;
+  }
+  if (son < metin.length) parcalar.push(metin.slice(son));
+  return parcalar;
+}
+
+/** Tablo satırını hücrelere böler; \| kaçışı hücre içinde dikey çizgi olarak kalır */
+function hucreler(satir: string): string[] {
+  const ic = satir.trim().replace(/^\|/, "").replace(/\|$/, "");
+  return ic.split(/(?<!\\)\|/).map((h) => h.trim().replace(/\\\|/g, "|"));
+}
+
+const baslikId = (metin: string) =>
+  metin.toLocaleLowerCase("tr-TR").replace(/[^a-z0-9çğıöşü]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
+
+export function notBasliklari(md: string): { id: string; metin: string }[] {
+  return md
+    .split("\n")
+    .filter((s) => /^## /.test(s))
+    .map((s) => s.slice(3).trim())
+    .map((metin) => ({ id: baslikId(metin), metin }));
+}
+
+export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string; ilkBaslikGizle?: boolean }) {
+  anahtarSayaci = 0;
+  const satirlar = md.replace(/\r\n/g, "\n").split("\n");
+  const ogeler: ReactNode[] = [];
+  let i = 0;
+  let ilkH1 = true;
+  while (i < satirlar.length) {
+    const s = satirlar[i];
+    if (!s.trim()) { i++; continue; }
+
+    // Kod bloğu
+    if (s.trim().startsWith("```")) {
+      const kod: string[] = [];
+      i++;
+      while (i < satirlar.length && !satirlar[i].trim().startsWith("```")) kod.push(satirlar[i++]);
+      i++;
+      ogeler.push(<pre key={k()} className="my-4 overflow-x-auto rounded-2xl bg-mavi-900 px-4 py-3 font-mono text-sm leading-relaxed text-mavi-50"><code>{kod.join("\n")}</code></pre>);
+      continue;
+    }
+    // Başlıklar
+    const b = s.match(/^(#{1,4})\s+(.*)$/);
+    if (b) {
+      const d = b[1].length;
+      const metin = b[2].trim();
+      if (d === 1) {
+        if (!(ilkBaslikGizle && ilkH1)) ogeler.push(<h2 key={k()} className="baslik mt-8 text-3xl">{satirIci(metin)}</h2>);
+        ilkH1 = false;
+      } else if (d === 2) ogeler.push(<h2 key={k()} id={baslikId(metin)} className="baslik mt-10 scroll-mt-24 border-t border-mavi-100 pt-8 text-2xl first:mt-0 first:border-0 first:pt-0">{satirIci(metin)}</h2>);
+      else ogeler.push(<h3 key={k()} className="mt-6 text-lg font-extrabold text-mavi-800">{satirIci(metin)}</h3>);
+      i++;
+      continue;
+    }
+    // Ayraç
+    if (/^-{3,}$/.test(s.trim())) { ogeler.push(<hr key={k()} className="my-8 border-mavi-100" />); i++; continue; }
+    // Not kutusu
+    if (s.startsWith(">")) {
+      const ic: string[] = [];
+      while (i < satirlar.length && satirlar[i].startsWith(">")) ic.push(satirlar[i++].replace(/^>\s?/, ""));
+      const metin = ic.join(" ").trim();
+      const uyari = metin.startsWith("⚠️");
+      const ipucu = metin.startsWith("💡");
+      const stil = uyari ? "border-seftali-koyu/30 bg-seftali text-seftali-koyu" : ipucu ? "border-nane-koyu/30 bg-nane text-nane-koyu" : "border-mavi-200 bg-mavi-50 text-mavi-800";
+      ogeler.push(<div key={k()} className={`my-4 rounded-2xl border-l-4 px-4 py-3 text-[15px] leading-relaxed ${stil}`}><span className="text-mavi-900">{satirIci(metin)}</span></div>);
+      continue;
+    }
+    // Tablo
+    if (s.trim().startsWith("|") && satirlar[i + 1]?.trim().match(/^\|?\s*:?-{3,}/)) {
+      const baslik = hucreler(s);
+      i += 2;
+      const govde: string[][] = [];
+      while (i < satirlar.length && satirlar[i].trim().startsWith("|")) govde.push(hucreler(satirlar[i++]));
+      ogeler.push(
+        <div key={k()} className="my-5 overflow-x-auto rounded-2xl border border-mavi-100">
+          <table className="w-full min-w-[28rem] border-collapse text-left text-sm">
+            <thead className="bg-mavi-50"><tr>{baslik.map((h) => <th key={k()} className="px-4 py-2.5 font-bold text-mavi-800">{satirIci(h)}</th>)}</tr></thead>
+            <tbody>{govde.map((r) => <tr key={k()} className="border-t border-mavi-100">{r.map((h) => <td key={k()} className="px-4 py-2.5 align-top text-slate-700">{satirIci(h)}</td>)}</tr>)}</tbody>
+          </table>
+        </div>,
+      );
+      continue;
+    }
+    // Listeler
+    if (/^\s*([-*]|\d+\.)\s+/.test(s)) {
+      const sirali = /^\s*\d+\./.test(s);
+      const baslangic = sirali ? Number(s.trim().match(/^(\d+)/)![1]) : undefined;
+      const maddeler: string[] = [];
+      while (i < satirlar.length && /^\s*([-*]|\d+\.)\s+/.test(satirlar[i])) maddeler.push(satirlar[i++].replace(/^\s*([-*]|\d+\.)\s+/, ""));
+      const Liste = sirali ? "ol" : "ul";
+      ogeler.push(
+        <Liste key={k()} start={baslangic !== 1 ? baslangic : undefined} className={`my-4 space-y-1.5 pl-6 leading-relaxed text-slate-700 ${sirali ? "list-decimal" : "list-disc"} marker:text-mavi-400`}>
+          {maddeler.map((m) => <li key={k()}>{satirIci(m)}</li>)}
+        </Liste>,
+      );
+      continue;
+    }
+    // Paragraf (boş satıra kadar)
+    const p: string[] = [];
+    while (i < satirlar.length && satirlar[i].trim() && !/^(#{1,4}\s|>|```|\s*([-*]|\d+\.)\s|\|)/.test(satirlar[i])) p.push(satirlar[i++].trim());
+    if (!p.length) { p.push(s.trim()); i++; }
+    ogeler.push(<p key={k()} className="my-3 leading-relaxed text-slate-700">{satirIci(p.join(" "))}</p>);
+  }
+  return <div className="text-[16px]">{ogeler}</div>;
+}

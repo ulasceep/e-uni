@@ -45,7 +45,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-lila-koyu" /> Vize dönemi</span>
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-seftali-koyu" /> Final dönemi</span>
             </div>
-            <HaftaSecici dersId={ders.id} haftalar={mufredat.haftalar} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} soruluHaftalar={soruluHaftalar} />
+            <HaftaSecici dersId={ders.id} dersHref={`/dersler/${bolum.id}/${ders.id}`} haftalar={mufredat.haftalar.map(({ not, ...h }) => ({ ...h, notVar: Boolean(not) }))} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} soruluHaftalar={soruluHaftalar} />
           </>
         ) : (
           <div className="kart">

@@ -11,8 +11,8 @@ const hazirSecimler = [
   { ad: "Tümü", haftalar: Array.from({ length: 14 }, (_, i) => i + 1) },
 ];
 
-export default function HaftaSecici({ dersId, haftalar, ilkAcik, soruluHaftalar = null }: {
-  dersId: string; haftalar: MufredatHaftasi[]; ilkAcik?: number; soruluHaftalar?: number[] | null;
+export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, soruluHaftalar = null }: {
+  dersId: string; dersHref: string; haftalar: (Omit<MufredatHaftasi, "not"> & { notVar: boolean })[]; ilkAcik?: number; soruluHaftalar?: number[] | null;
 }) {
   const [secili, setSecili] = useState<Set<number>>(new Set(ilkAcik ? [ilkAcik] : []));
   const [acik, setAcik] = useState<number | null>(ilkAcik ?? null);
@@ -68,12 +68,20 @@ export default function HaftaSecici({ dersId, haftalar, ilkAcik, soruluHaftalar 
                   {h.hafta}
                 </span>
                 <button onClick={() => ac(h.hafta)} aria-expanded={acik === h.hafta} className="flex flex-1 items-center justify-between gap-2 text-left">
-                  <span className="font-semibold">{h.baslik}{h.videolar?.length ? <span className="etiket ml-2 bg-seftali align-middle text-seftali-koyu">▶ video</span> : null}{soruluHaftalar && !soruluHaftalar.includes(h.hafta) ? <span className="etiket ml-2 bg-mavi-50 align-middle font-semibold text-slate-500">Sorular yakında</span> : null}</span>
+                  <span className="font-semibold">{h.baslik}{h.notVar ? <span className="etiket ml-2 bg-nane align-middle text-nane-koyu">📖 not</span> : null}{h.videolar?.length ? <span className="etiket ml-2 bg-seftali align-middle text-seftali-koyu">▶ video</span> : null}{soruluHaftalar && !soruluHaftalar.includes(h.hafta) ? <span className="etiket ml-2 bg-mavi-50 align-middle font-semibold text-slate-500">Sorular yakında</span> : null}</span>
                   <span className="text-slate-600" aria-hidden>{acik === h.hafta ? "−" : "+"}</span>
                 </button>
               </div>
               {acik === h.hafta && (
                 <div className="grid gap-4 border-t border-mavi-100 p-4 text-sm sm:grid-cols-2">
+                  <div className="flex flex-wrap gap-2 sm:col-span-2">
+                    <Link href={`${dersHref}/hafta/${h.hafta}`} className={`${h.notVar ? "btn-ana" : "btn-cerceve"} px-5 py-2 text-sm`}>
+                      📖 {h.notVar ? "Ders notunu oku" : "Konu sayfası"}
+                    </Link>
+                    {(!soruluHaftalar || soruluHaftalar.includes(h.hafta)) && (
+                      <Link href={`/testler?ders=${dersId}&haftalar=${h.hafta}&zorluk=kolay`} className="btn-cerceve px-5 py-2 text-sm">✎ Bu haftanın testi</Link>
+                    )}
+                  </div>
                   <div>
                     <p className="font-semibold text-mavi-700">Alt konular</p>
                     <ul className="mt-1 list-disc pl-5 text-slate-600">{h.altKonular.map((k) => <li key={k}>{k}</li>)}</ul>

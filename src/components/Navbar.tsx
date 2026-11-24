@@ -16,6 +16,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
   const linkler = kullanici
     ? [
         { href: "/dersler", ad: "Derslerim" },
+        { href: "/notlar", ad: "Notlar" },
         { href: "/testler", ad: "Testler" },
         { href: "/takvim", ad: "Takvim" },
         { href: "/yanlislar", ad: "Yanlışlarım" },

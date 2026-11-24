@@ -62,7 +62,7 @@ function sinavGorevleri(
   soruVar: (h: number) => boolean,
 ): Omit<Gorev, "gun" | "tamam" | "otomatik">[] {
   const temel = { sinavId: s.id, dersId: ders.id, dersAdi: ders.ad };
-  const konuLink = (h: number) => `/dersler/${ders.bolumId}/${ders.id}?hafta=${h}`;
+  const konuLink = (h: number) => `/dersler/${ders.bolumId}/${ders.id}/hafta/${h}`;
   const testLink = (h: number, zorluk: string) => `/testler?ders=${ders.id}&haftalar=${h}&zorluk=${zorluk}`;
   const sirali = [...s.haftalar].sort((a, b) => ONCELIK[durumlar.get(a) ?? "baslanmadi"] - ONCELIK[durumlar.get(b) ?? "baslanmadi"] || a - b);
   const gorevler: Omit<Gorev, "gun" | "tamam" | "otomatik">[] = [];

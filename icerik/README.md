@@ -37,6 +37,13 @@ Ders kimliği sitede tanımlı değilse `tanim` eklenir; yükleme sırasında de
 
 Bölüm kimlikleri: `bilgisayar`, `elektrik-elektronik`, `makine`, `endustri`, `insaat`.
 
+### Haftalık ders notu (`not-XX.md`)
+
+Her haftanın konu anlatımı `not-01.md` … `not-14.md` dosyalarına Markdown olarak yazılır (isteğe bağlı).
+Desteklenenler: `#`/`##`/`###` başlıklar, **kalın**, *italik*, `kod`, ``` kod blokları, `-` ve `1.` listeler,
+`| tablo |` (hücre içinde dikey çizgi için `\|`), `> 💡 ipucu` ve `> ⚠️ uyarı` kutuları, `---` ayraç. HTML kullanılmaz.
+`##` başlıkları sayfanın yanındaki "Bu notta" içindekiler listesine eklenir.
+
 ### Kısmi yayın (bazı haftaları hazır ders)
 
 Normalde 14 haftanın tamamı (her zorlukta 8 soru) hazır olmayan ders yüklenmez. `ders.json`'a `"kismi": true` eklenirse

@@ -137,6 +137,17 @@ export function dersOku(klasor) {
     }
   }
 
+  // Haftalık ders notları: not-01.md … not-14.md (isteğe bağlı, Markdown)
+  for (const h of mufredat) {
+    const notDosyasi = path.join(klasor, `not-${String(h.hafta).padStart(2, "0")}.md`);
+    if (!existsSync(notDosyasi)) continue;
+    const metin = readFileSync(notDosyasi, "utf8").replace(/\r\n/g, "\n").trim();
+    if (metin.length < 50) hatalar.push(`${anahtar}: ${h.hafta}. hafta notu çok kısa`);
+    else if (metin.length > 120_000) hatalar.push(`${anahtar}: ${h.hafta}. hafta notu çok uzun (en fazla 120.000 karakter)`);
+    else if (/<\s*(script|iframe|style)/i.test(metin)) hatalar.push(`${anahtar}: ${h.hafta}. hafta notunda HTML etiketi kullanılamaz`);
+    else h.not = metin;
+  }
+
   const sorular = [];
   for (let hafta = 1; hafta <= 14; hafta++) {
     const dosya = path.join(klasor, `hafta-${String(hafta).padStart(2, "0")}.md`);

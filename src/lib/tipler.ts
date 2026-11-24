@@ -18,6 +18,7 @@ export type MufredatHaftasi = {
   altKonular: string[];
   ogrenmeHedefleri: string[];
   videolar?: { baslik: string; url: string }[]; // isteğe bağlı konu anlatım videoları (YouTube, Google Drive, Vimeo veya mp4)
+  not?: string; // haftanın ders notu (Markdown)
 };
 
 export type Mufredat = {
