@@ -71,7 +71,7 @@ export function haftaAyristir(metin, dosya) {
     if (s.tip === "coktan") {
       if (s.siklar.length !== 5) hatalar.push(`${yer} çoktan seçmeli soruda tam 5 şık olmalı (${s.siklar.length} var)`);
       if (s.dogruSayisi !== 1) hatalar.push(`${yer} tam bir doğru şık (*) işaretlenmeli (${s.dogruSayisi} var)`);
-      if (new Set(s.siklar.map((x) => x.toLocaleLowerCase("tr-TR"))).size !== s.siklar.length) hatalar.push(`${yer} aynı şık iki kez yazılmış`);
+      if (new Set(s.siklar.map((x) => x.trim())).size !== s.siklar.length) hatalar.push(`${yer} aynı şık iki kez yazılmış`);
     }
     if (s.tip === "dy") { if (s.dogruSayisi !== 1) hatalar.push(`${yer} doğru/yanlış sorusunda tek bir "= doğru|yanlış" satırı olmalı`); s.siklar = ["Doğru", "Yanlış"]; }
     if (s.tip === "klasik") { if (!s.ornekCevap) hatalar.push(`${yer} klasik soruda "=" ile örnek cevap yazılmalı`); s.dogru = -1; }
