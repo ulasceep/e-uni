@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { fakulteBolumleri, tumFakulteler, bolumDersleri } from "@/lib/depo";
+import { fakulteBolumleri, tumDersler, tumFakulteler } from "@/lib/depo";
 import { adminMi, uyelikGerekli } from "@/lib/uyelik";
 
 const PASTEL = ["bg-lila text-lila-koyu", "bg-nane text-nane-koyu", "bg-seftali text-seftali-koyu", "bg-limon text-limon-koyu", "bg-pembe text-pembe-koyu"];
@@ -14,10 +14,12 @@ export default async function DerslerSayfasi() {
   // Öğrenci yalnızca kendi bölümünü görür
   if (!adminMi(oturum)) redirect(`/dersler/${oturum.profil.bolumId}`);
   const fakulteler = await tumFakulteler();
+  // Ders listesi bir kez okunur (bölüm başına ayrı sorgu atılmaz)
+  const tum = await tumDersler();
   const veri = await Promise.all(
     fakulteler.map(async (f) => ({
       f,
-      bolumler: await Promise.all((await fakulteBolumleri(f.id)).map(async (b) => ({ b, sayi: (await bolumDersleri(b.id)).length }))),
+      bolumler: (await fakulteBolumleri(f.id)).map((b) => ({ b, sayi: tum.filter((d) => d.bolumId === b.id).length })),
     })),
   );
 

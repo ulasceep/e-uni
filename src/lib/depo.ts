@@ -71,6 +71,11 @@ export async function mufredatGetir(dersId: string): Promise<Mufredat | undefine
   return m ? { dersId, haftalar: m.haftalar, kaynak: m.kaynak, olusturulma: m.olusturulma.toISOString() } : undefined;
 }
 
+export async function mufredatKaynaklari(): Promise<Map<string, string>> {
+  const satirlar = await sql()<{ ders_id: string; kaynak: string }[]>`select ders_id, kaynak from mufredatlar`;
+  return new Map(satirlar.map((s) => [s.ders_id, s.kaynak]));
+}
+
 export async function mufredatliDersIdleri(): Promise<Set<string>> {
   const satirlar = await sql()<{ ders_id: string }[]>`select ders_id from mufredatlar`;
   return new Set(satirlar.map((s) => s.ders_id));

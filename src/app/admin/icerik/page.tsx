@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { mufredatGetir, tumBolumler, tumDersler } from "@/lib/depo";
+import { mufredatKaynaklari, tumBolumler, tumDersler } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
 import { adminGerekli } from "@/lib/uyelik";
 import IcerikPaneli from "./IcerikPaneli";
@@ -10,8 +10,8 @@ export const metadata: Metadata = { title: "İçerik · Yönetim · e-üni", rob
 export default async function AdminSayfasi() {
   await adminGerekli();
   const [bolumler, dersler] = await Promise.all([tumBolumler(), tumDersler()]);
-  const hazir = (await Promise.all(dersler.map(async (d) => ((await mufredatGetir(d.id))?.kaynak === "ai" ? d.id : null)))).filter(
-    (x): x is string => Boolean(x),
-  );
+  // Tek sorgu: derslerin müfredat kaynakları (her ders için ayrı sorgu atmak bağlantı havuzunu tıkayabiliyor)
+  const kaynaklar = await mufredatKaynaklari();
+  const hazir = dersler.filter((d) => kaynaklar.get(d.id) === "ai").map((d) => d.id);
   return <IcerikPaneli bolumler={bolumler} dersler={dersler} aiMufredatli={hazir} aiHazir={aiHazirMi()} />;
 }
