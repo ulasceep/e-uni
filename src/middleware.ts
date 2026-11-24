@@ -4,8 +4,13 @@ import { NextResponse, type NextRequest } from "next/server";
 // Giriş gerektirmeyen sayfalar
 const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth"];
 const ACIK_API = ["/api/kayit", "/api/giris", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum"];
+// Tarayıcının kendiliğinden (çerez/şifre olmadan) istediği dosyalar ve zamanlanmış görevler.
+// Zamanlanmış görevler kendi gizli anahtarıyla (CRON_SECRET) korunur.
+const HER_ZAMAN_ACIK = ["/manifest.webmanifest", "/sw.js", "/robots.txt", "/sitemap.xml"];
+const herZamanAcikMi = (yol: string) => HER_ZAMAN_ACIK.includes(yol) || yol.startsWith("/api/cron/");
 
 function acikMi(yol: string) {
+  if (herZamanAcikMi(yol)) return true;
   if (ACIK_API.some((a) => yol === a)) return true;
   if (yol.startsWith("/api/")) return false;
   return ACIK.some((a) => yol === a || (a !== "/" && yol.startsWith(a + "/")));
@@ -40,6 +45,7 @@ function sifreDogruMu(baslik: string | null, beklenen: string) {
 }
 
 export async function middleware(req: NextRequest) {
+  if (herZamanAcikMi(req.nextUrl.pathname) && req.nextUrl.pathname.startsWith("/api/cron/")) return NextResponse.next();
   if (siteKapaliMi()) {
     if (req.nextUrl.pathname.startsWith("/api/")) return NextResponse.json({ hata: "Site henüz hizmette değil." }, { status: 503 });
     const hedef = req.nextUrl.clone();
@@ -49,7 +55,7 @@ export async function middleware(req: NextRequest) {
   }
   // Özel test modu: SITE_SIFRESI tanımlıysa site tarayıcı şifresiyle korunur (PayTR bildirimi hariç)
   const siteSifresi = process.env.SITE_SIFRESI;
-  if (siteSifresi && req.nextUrl.pathname !== "/api/odeme/bildirim" && !sifreDogruMu(req.headers.get("authorization"), siteSifresi)) {
+  if (siteSifresi && req.nextUrl.pathname !== "/api/odeme/bildirim" && !herZamanAcikMi(req.nextUrl.pathname) && !sifreDogruMu(req.headers.get("authorization"), siteSifresi)) {
     return new NextResponse("Bu site şu an özel test aşamasında.", {
       status: 401,
       headers: { "WWW-Authenticate": 'Basic realm="e-uni test", charset="UTF-8"', "x-robots-tag": "noindex" },
@@ -72,11 +78,13 @@ export async function middleware(req: NextRequest) {
     },
   });
 
-  // Oturumu tazeler (süresi dolan token yenilenir)
-  const { data } = await supabase.auth.getUser();
+  // Oturumu tazeler (süresi dolan token yenilenir). getClaims token imzasını yerel olarak
+  // (önbelleklenen açık anahtarla) doğrular; her istekte Supabase'e ağ isteği atmaz.
+  const { data } = await supabase.auth.getClaims();
+  const kullaniciVar = Boolean(data?.claims?.sub);
   const yol = req.nextUrl.pathname;
 
-  if (!data.user && !acikMi(yol)) {
+  if (!kullaniciVar && !acikMi(yol)) {
     if (yol.startsWith("/api/")) return NextResponse.json({ hata: "Giriş yapmalısın." }, { status: 401 });
     const hedef = req.nextUrl.clone();
     hedef.pathname = "/giris";

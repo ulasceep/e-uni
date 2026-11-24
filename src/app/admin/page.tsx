@@ -6,6 +6,8 @@ import { aiHazirMi } from "@/lib/ai";
 import { paytrHazirMi } from "@/lib/paytr";
 import { genelIstatistik, gunlukKayitlar } from "@/lib/yonetim";
 import { nviAtlaniyorMu } from "@/lib/tc";
+import { pushHazirMi } from "@/lib/push";
+import BildirimAyari from "@/components/admin/BildirimAyari";
 
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
@@ -41,6 +43,8 @@ export default async function GenelBakis() {
           {!aiHazirMi() && <p className="rounded-2xl bg-mavi-100 px-4 py-2.5 text-sm text-mavi-700">ℹ AI anahtarı yok: sınavlar hazır soru havuzundan çalışır ve asistan önerileri çalışır; ancak klasik cevaplar puanlanmaz (öğrenci örnek cevapla karşılaştırır) ve asistan sohbeti kapalıdır.</p>}
         </div>
       )}
+
+      <BildirimAyari pushHazir={pushHazirMi()} cronHazir={Boolean(process.env.CRON_SECRET)} />
 
       <div className="grid gap-6 lg:grid-cols-2">
         <SutunGrafik baslik="Yeni kayıtlar" birim="kayıt" veri={gunluk.map((g) => ({ etiket: g.gun, deger: g.kayit }))} />

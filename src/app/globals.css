@@ -30,3 +30,11 @@ body {
     @apply block w-full rounded-2xl border-2 border-mavi-100 bg-white px-4 py-2.5 font-normal text-mavi-900 outline-none transition focus:border-mavi-400 focus:ring-4 focus:ring-mavi-100;
   }
 }
+
+/* Sayfa geçiş çubuğu: hızla %70'e çıkar, sayfa gelene kadar yavaşça %95'e ilerler */
+@keyframes gecis {
+  0% { width: 0%; }
+  15% { width: 55%; }
+  40% { width: 75%; }
+  100% { width: 95%; }
+}

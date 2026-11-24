@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { sql } from "./db";
 import type { Bolum, Ders, Fakulte, Mufredat, MufredatHaftasi, Sinav, Soru } from "./tipler";
 import { bolumler, dersler, fakulteler } from "./tohum";
@@ -25,7 +26,8 @@ export async function bolumGetir(id: string): Promise<Bolum | undefined> {
 // ---- Dersler ----
 type DersSatiri = { id: string; bolum_id: string; kod: string; ad: string; sinif: number; donem: "Güz" | "Bahar"; konu_basliklari: string[] };
 
-export async function tumDersler(): Promise<Ders[]> {
+// İstek başına bir kez okunur (dersGetir, bolumDersleri vb. hepsi bunu kullanır)
+export const tumDersler = cache(async function tumDersler(): Promise<Ders[]> {
   const db = sql();
   const [ekler, basliklar] = await Promise.all([
     db<DersSatiri[]>`select id, bolum_id, kod, ad, sinif, donem, konu_basliklari from ek_dersler`,
@@ -33,8 +35,10 @@ export async function tumDersler(): Promise<Ders[]> {
   ]);
   const harita = new Map(basliklar.map((b) => [b.ders_id, b.konu_basliklari]));
   const ek: Ders[] = ekler.map((d) => ({ id: d.id, bolumId: d.bolum_id, kod: d.kod, ad: d.ad, sinif: d.sinif, donem: d.donem, konuBasliklari: d.konu_basliklari }));
-  return [...dersler.map((d) => (harita.has(d.id) ? { ...d, konuBasliklari: harita.get(d.id)! } : d)), ...ek];
-}
+  // Koddaki hazır bir dersle aynı kimlikte ek ders varsa koddaki geçerlidir (çift kayıt oluşmaz)
+  const koddaki = new Set(dersler.map((d) => d.id));
+  return [...dersler.map((d) => (harita.has(d.id) ? { ...d, konuBasliklari: harita.get(d.id)! } : d)), ...ek.filter((e) => !koddaki.has(e.id))];
+});
 
 export async function bolumDersleri(bolumId: string): Promise<Ders[]> {
   return (await tumDersler())
@@ -65,11 +69,11 @@ export async function konuBasliklariniGuncelle(dersId: string, basliklar: string
 }
 
 // ---- Müfredat ----
-export async function mufredatGetir(dersId: string): Promise<Mufredat | undefined> {
+export const mufredatGetir = cache(async function mufredatGetir(dersId: string): Promise<Mufredat | undefined> {
   const [m] = await sql()<{ haftalar: MufredatHaftasi[]; kaynak: "ai" | "ornek"; olusturulma: Date }[]>`
     select haftalar, kaynak, olusturulma from mufredatlar where ders_id = ${dersId}`;
   return m ? { dersId, haftalar: m.haftalar, kaynak: m.kaynak, olusturulma: m.olusturulma.toISOString() } : undefined;
-}
+});
 
 export async function mufredatKaynaklari(): Promise<Map<string, string>> {
   const satirlar = await sql()<{ ders_id: string; kaynak: string }[]>`select ders_id, kaynak from mufredatlar`;
@@ -130,13 +134,13 @@ export async function sorulariEkle(yeni: Soru[]): Promise<void> {
 type SinavSatiri = {
   id: string; kullanici_id: string; ders_id: string; haftalar: number[]; zorluk: Sinav["zorluk"]; sure_dk: number;
   soru_idleri: string[]; baslangic: Date; bitis: Date; durum: Sinav["durum"]; cevaplar: Sinav["cevaplar"] | null;
-  sonuclar: Sinav["sonuclar"] | null; teslim: Date | null; gec_teslim: boolean | null; notlar: string | null;
+  sonuclar: Sinav["sonuclar"] | null; teslim: Date | null; gec_teslim: boolean | null; notlar: string | null; tur?: string | null;
 };
 const sinavCevir = (s: SinavSatiri): Sinav => ({
   id: s.id, kullaniciId: s.kullanici_id, dersId: s.ders_id, haftalar: s.haftalar, zorluk: s.zorluk, sureDk: s.sure_dk,
   soruIdleri: s.soru_idleri, baslangic: s.baslangic.toISOString(), bitis: s.bitis.toISOString(), durum: s.durum,
   cevaplar: s.cevaplar ?? undefined, sonuclar: s.sonuclar ?? undefined, teslim: s.teslim?.toISOString(),
-  gecTeslim: s.gec_teslim ?? undefined, not: s.notlar ?? undefined,
+  gecTeslim: s.gec_teslim ?? undefined, not: s.notlar ?? undefined, tur: s.tur === "tekrar" ? "tekrar" : "normal",
 });
 
 export async function sinavGetir(id: string): Promise<Sinav | undefined> {
@@ -152,10 +156,23 @@ export async function kullaniciSinavlari(kullaniciId: string, limit = 50): Promi
 }
 
 export async function sinavKaydet(s: Sinav): Promise<void> {
+  try {
+    await sinavKaydetSql(s);
+  } catch (e) {
+    // Güncelleme SQL'i henüz çalıştırılmadıysa (tur sütunu yok) eski biçimde kaydet; site çalışmaya devam eder
+    if ((e as { code?: string }).code !== "42703" || s.tur === "tekrar") throw e;
+    await sql()`
+      insert into sinavlar (id, kullanici_id, ders_id, haftalar, zorluk, sure_dk, soru_idleri, baslangic, bitis, durum, notlar)
+      values (${s.id}, ${s.kullaniciId}, ${s.dersId}, ${s.haftalar}::smallint[], ${s.zorluk}, ${s.sureDk}, ${s.soruIdleri}::text[],
+              ${s.baslangic}::timestamptz, ${s.bitis}::timestamptz, ${s.durum}, ${s.not ?? null})`;
+  }
+}
+
+async function sinavKaydetSql(s: Sinav): Promise<void> {
   await sql()`
-    insert into sinavlar (id, kullanici_id, ders_id, haftalar, zorluk, sure_dk, soru_idleri, baslangic, bitis, durum, notlar)
+    insert into sinavlar (id, kullanici_id, ders_id, haftalar, zorluk, sure_dk, soru_idleri, baslangic, bitis, durum, notlar, tur)
     values (${s.id}, ${s.kullaniciId}, ${s.dersId}, ${s.haftalar}::smallint[], ${s.zorluk}, ${s.sureDk}, ${s.soruIdleri}::text[],
-            ${s.baslangic}::timestamptz, ${s.bitis}::timestamptz, ${s.durum}, ${s.not ?? null})`;
+            ${s.baslangic}::timestamptz, ${s.bitis}::timestamptz, ${s.durum}, ${s.not ?? null}, ${s.tur ?? "normal"})`;
 }
 
 /** Devam eden sınavı atomik olarak bitirir; zaten bitmişse false döner */

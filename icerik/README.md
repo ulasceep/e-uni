@@ -23,6 +23,35 @@ icerik/
 `ders.json`: hangi derslere uygulanacağı (`dersler`) ve 14 haftalık müfredat.
 Ortak derslerde `dersler` listesine tüm bölümlerin ders kimlikleri yazılır; içerik hepsine birden yüklenir.
 
+### Sistemde olmayan yeni bir ders
+
+Ders kimliği sitede tanımlı değilse `tanim` eklenir; yükleme sırasında ders kendiliğinden oluşturulur:
+
+```json
+{
+  "dersler": ["bilgisayar-bilgisayar-aglari"],
+  "tanim": { "bolum": "bilgisayar", "kod": "BIL305", "ad": "Bilgisayar Ağları", "sinif": 3, "donem": "Güz" },
+  "mufredat": [ … 14 hafta … ]
+}
+```
+
+Bölüm kimlikleri: `bilgisayar`, `elektrik-elektronik`, `makine`, `endustri`, `insaat`.
+
+### Haftaya video eklemek (isteğe bağlı)
+
+Müfredatta herhangi bir haftaya `videolar` listesi eklenebilir. YouTube (liste dışı olabilir), Google Drive
+(paylaşım: "bağlantıya sahip olan herkes"), Vimeo veya doğrudan .mp4 adresi desteklenir:
+
+```json
+{ "hafta": 3, "baslik": "…", "altKonular": […], "ogrenmeHedefleri": […],
+  "videolar": [{ "baslik": "Bağlı listeler · konu anlatımı", "url": "https://youtu.be/XXXXXXXX" }] }
+```
+
+### Siteye yükleme
+
+Dosyalar GitHub'a gönderildikten sonra Vercel siteyi yeniden yayınlar. Ardından **Yönetim → İçerik → İçeriği yükle**
+düğmesi tamamlanmış (hatasız, 14 haftası dolu) dersleri veritabanına yazar. Yarım dersler atlanır ve nedeni gösterilir.
+
 ## Soru dosyası (`hafta-XX.md`)
 
 Her hafta üç bölümden oluşur: `## kolay`, `## orta`, `## zor` (her birinde hedef 8 soru).

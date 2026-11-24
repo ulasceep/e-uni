@@ -8,7 +8,7 @@ export const maxDuration = 60;
 // Yüklenebilecek dersleri listeler; istemci bunları tek tek POST eder (her istek kısa sürer).
 export async function GET() {
   if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
-  const liste = hazirDersleriListele();
+  const liste = await hazirDersleriListele();
   if (!liste.hazir.length) return NextResponse.json({ hata: "Yüklenecek tamamlanmış ders bulunamadı.", ...liste }, { status: 404 });
   return NextResponse.json(liste);
 }

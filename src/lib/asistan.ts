@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { sql } from "./db";
 import { dersGetir, kullaniciSinavlari, mufredatGetir, sorulariGetir } from "./depo";
 import type { Soru, SoruTipi, Zorluk } from "./tipler";
@@ -54,7 +55,8 @@ function seriHesapla(gunler: Set<string>): number {
   return n;
 }
 
-export async function analizEt(kullaniciId: string): Promise<Analiz> {
+// İstek başına bir kez hesaplanır (panel, takvim, bildirimler aynı analizi kullanır)
+export const analizEt = cache(async function analizEt(kullaniciId: string): Promise<Analiz> {
   const sinavlar = (await kullaniciSinavlari(kullaniciId, 200)).filter((s) => s.durum === "bitti" && s.sonuclar);
   sinavlar.sort((a, b) => a.baslangic.localeCompare(b.baslangic)); // eskiden yeniye
 
@@ -123,7 +125,7 @@ export async function analizEt(kullaniciId: string): Promise<Analiz> {
   };
   analiz.oneriler = onerileriUret(analiz);
   return analiz;
-}
+});
 
 function onerileriUret(a: Analiz): Oneri[] {
   const o: Oneri[] = [];

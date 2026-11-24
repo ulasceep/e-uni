@@ -5,18 +5,25 @@ import { toplamPuan } from "@/lib/sinav";
 import { adminMi, erisimVarMi, girisGerekli } from "@/lib/uyelik";
 import { analizEt } from "@/lib/asistan";
 import OneriKartlari from "@/components/asistan/OneriKartlari";
+import { SINAV_TURLERI, planOlustur } from "@/lib/calismaPlani";
+import { defterOzeti } from "@/lib/yanlisDefteri";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "İlerlemem · e-üni" };
 
 export default async function PanelSayfasi() {
   const oturum = await girisGerekli("/panel");
-  const [sinavlar, dersler, bolum, analiz] = await Promise.all([
+  const erisim = erisimVarMi(oturum);
+  const [sinavlar, dersler, bolum, analiz, plan, defter] = await Promise.all([
     kullaniciSinavlari(oturum.kullaniciId, 100),
     tumDersler(),
     oturum.profil ? bolumGetir(oturum.profil.bolumId) : undefined,
-    erisimVarMi(oturum) ? analizEt(oturum.kullaniciId) : null,
+    erisim ? analizEt(oturum.kullaniciId) : null,
+    // Güncelleme tabloları yoksa (SQL çalıştırılmadıysa) bu kartlar gizlenir, panel yine açılır
+    erisim ? planOlustur(oturum.kullaniciId).catch(() => null) : null,
+    erisim ? defterOzeti(oturum.kullaniciId).catch(() => null) : null,
   ]);
+  const siradaki = plan?.sinavlar[0];
   const dersAdi = new Map(dersler.map((d) => [d.id, d]));
   const biten = sinavlar.filter((s) => s.durum === "bitti" && s.sonuclar);
   const puanlar = biten.map((s) => ({ s, p: toplamPuan(s.sonuclar!).yuzde }));
@@ -60,6 +67,47 @@ export default async function PanelSayfasi() {
           <p className="mt-2 text-4xl font-extrabold">{ortalama ?? "—"}</p>
         </div>
       </div>
+
+      {plan && defter && (
+        <section className="mt-8 grid gap-4 md:grid-cols-3">
+          <Link href="/takvim" className="kart flex items-center gap-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
+            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-lila text-xl">🎯</span>
+            <span className="min-w-0">
+              <span className="block text-sm font-bold text-slate-500">Sıradaki sınav</span>
+              {siradaki ? (
+                <>
+                  <span className="block truncate font-extrabold">{siradaki.dersAdi} {SINAV_TURLERI[siradaki.tur].toLocaleLowerCase("tr-TR")}</span>
+                  <span className="block text-sm font-bold text-lila-koyu">{siradaki.kalanGun === 0 ? "Bugün!" : siradaki.kalanGun === 1 ? "Yarın" : `${siradaki.kalanGun} gün kaldı`}</span>
+                </>
+              ) : (
+                <span className="block font-extrabold text-mavi-600">Sınav tarihi ekle →</span>
+              )}
+            </span>
+          </Link>
+          <Link href="/takvim" className="kart flex items-center gap-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
+            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-mavi-100 text-xl">🗓️</span>
+            <span className="min-w-0">
+              <span className="block text-sm font-bold text-slate-500">Bugünün planı</span>
+              {plan.bugun.toplam ? (
+                <>
+                  <span className="block font-extrabold">{plan.bugun.tamam}/{plan.bugun.toplam} görev</span>
+                  <span className="block text-sm text-slate-600">{plan.bugun.dakika ? `~${plan.bugun.dakika} dk kaldı` : "Hepsi tamam 🎉"}</span>
+                </>
+              ) : (
+                <span className="block font-extrabold text-slate-600">Bugün görev yok</span>
+              )}
+            </span>
+          </Link>
+          <Link href="/yanlislar" className="kart flex items-center gap-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
+            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-pembe text-xl font-extrabold text-pembe-koyu">✎</span>
+            <span className="min-w-0">
+              <span className="block text-sm font-bold text-slate-500">Yanlış defteri</span>
+              <span className="block font-extrabold">{defter.acik} soru</span>
+              <span className={`block text-sm ${defter.zamaniGelen ? "font-bold text-limon-koyu" : "text-slate-600"}`}>{defter.zamaniGelen ? `${defter.zamaniGelen} tanesi tekrar bekliyor` : "Tekrar bekleyen yok"}</span>
+            </span>
+          </Link>
+        </section>
+      )}
 
       {analiz && (
         <section className="mt-10">

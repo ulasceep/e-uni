@@ -6,15 +6,16 @@ import HaftaSecici from "./HaftaSecici";
 
 export const dynamic = "force-dynamic";
 
-type P = { params: Promise<{ bolum: string; ders: string }> };
+type P = { params: Promise<{ bolum: string; ders: string }>; searchParams: Promise<{ hafta?: string }> };
 
 export async function generateMetadata({ params }: P) {
   const d = await dersGetir((await params).ders);
   return { title: d ? `${d.ad} · e-üni` : "Ders bulunamadı · e-üni" };
 }
 
-export default async function DersSayfasi({ params }: P) {
+export default async function DersSayfasi({ params, searchParams }: P) {
   const { bolum: bolumId, ders: dersId } = await params;
+  const istenenHafta = Number((await searchParams).hafta) || undefined;
   const oturum = await uyelikGerekli(`/dersler/${bolumId}/${dersId}`);
   const [bolum, ders] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id)) notFound();
@@ -30,7 +31,7 @@ export default async function DersSayfasi({ params }: P) {
         </div>
         {mufredat && (
           <p className="text-xs text-slate-600">
-            {mufredat.kaynak === "ai" ? "AI ile oluşturuldu" : "Örnek müfredat"} · {new Date(mufredat.olusturulma).toLocaleDateString("tr-TR")}
+            {mufredat.kaynak === "ai" ? "AI ile oluşturuldu" : mufredat.kaynak === "editor" ? "Editör tarafından hazırlandı" : "Örnek müfredat"} · {new Date(mufredat.olusturulma).toLocaleDateString("tr-TR")}
           </p>
         )}
       </div>
@@ -42,7 +43,7 @@ export default async function DersSayfasi({ params }: P) {
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-lila-koyu" /> Vize dönemi</span>
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-seftali-koyu" /> Final dönemi</span>
             </div>
-            <HaftaSecici dersId={ders.id} haftalar={mufredat.haftalar} />
+            <HaftaSecici dersId={ders.id} haftalar={mufredat.haftalar} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} />
           </>
         ) : (
           <div className="kart">

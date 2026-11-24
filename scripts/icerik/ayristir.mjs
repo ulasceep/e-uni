@@ -98,14 +98,43 @@ export function dersOku(klasor) {
   const anahtar = path.basename(klasor);
   let ders;
   try { ders = JSON.parse(readFileSync(path.join(klasor, "ders.json"), "utf8")); }
-  catch (e) { return { anahtar, hatalar: [`${klasor}/ders.json okunamadı: ${e.message}`], uyarilar, sorular: [], mufredat: [], dersler: [] }; }
+  catch (e) { return { anahtar, hatalar: [`${klasor}/ders.json okunamadı: ${e.message}`], uyarilar, sorular: [], mufredat: [], dersler: [], tanim: null }; }
   const dersler = Array.isArray(ders.dersler) ? ders.dersler : [];
   if (!dersler.length) hatalar.push(`${anahtar}: ders.json içinde "dersler" listesi boş`);
+  for (const id of dersler) if (typeof id !== "string" || !/^[a-z0-9-]{2,80}$/.test(id)) hatalar.push(`${anahtar}: ders kimliği geçersiz: ${JSON.stringify(id)} (küçük harf, rakam ve tire)`);
+
+  // Sistemde olmayan yeni bir ders için tanım (bölüm, kod, ad, sınıf, dönem); yükleyici dersi kendisi oluşturur
+  let tanim = null;
+  if (ders.tanim !== undefined) {
+    const t = ders.tanim;
+    const sorun = [];
+    if (!t || typeof t !== "object") sorun.push("nesne olmalı");
+    else {
+      if (typeof t.bolum !== "string" || !/^[a-z0-9-]{2,60}$/.test(t.bolum)) sorun.push('"bolum" bölüm kimliği olmalı (ör. "bilgisayar")');
+      if (typeof t.kod !== "string" || !t.kod.trim() || t.kod.length > 20) sorun.push('"kod" gerekli (ör. "BIL305")');
+      if (typeof t.ad !== "string" || t.ad.trim().length < 2 || t.ad.length > 120) sorun.push('"ad" gerekli');
+      if (![1, 2, 3, 4].includes(t.sinif)) sorun.push('"sinif" 1-4 arası olmalı');
+      if (!["Güz", "Bahar"].includes(t.donem)) sorun.push('"donem" "Güz" veya "Bahar" olmalı');
+    }
+    if (sorun.length) hatalar.push(`${anahtar}: tanim ${sorun.join("; ")}`);
+    else if (dersler.length !== 1) hatalar.push(`${anahtar}: "tanim" yalnızca tek ders kimliği içeren ders.json'da kullanılabilir`);
+    else tanim = { bolum: t.bolum, kod: t.kod.trim(), ad: t.ad.trim(), sinif: t.sinif, donem: t.donem };
+  }
   const mufredat = Array.isArray(ders.mufredat) ? ders.mufredat : [];
   if (mufredat.length !== 14 || mufredat.some((h, i) => h.hafta !== i + 1)) hatalar.push(`${anahtar}: müfredat 1'den 14'e sıralı 14 hafta içermeli`);
   for (const h of mufredat) {
     if (!h.baslik || !Array.isArray(h.altKonular) || !h.altKonular.length || !Array.isArray(h.ogrenmeHedefleri) || !h.ogrenmeHedefleri.length)
       hatalar.push(`${anahtar}: ${h.hafta}. hafta başlık/altKonular/ogrenmeHedefleri eksik`);
+    // İsteğe bağlı ders videoları: [{ "baslik": "...", "url": "https://..." }]
+    if (h.videolar !== undefined) {
+      if (!Array.isArray(h.videolar)) hatalar.push(`${anahtar}: ${h.hafta}. hafta "videolar" liste olmalı`);
+      else for (const v of h.videolar) {
+        if (!v || typeof v.baslik !== "string" || !v.baslik.trim()) hatalar.push(`${anahtar}: ${h.hafta}. hafta videosunun "baslik" alanı eksik`);
+        let gecerli = false;
+        try { gecerli = new URL(v?.url).protocol === "https:"; } catch { gecerli = false; }
+        if (!gecerli) hatalar.push(`${anahtar}: ${h.hafta}. hafta video adresi https:// ile başlamalı: ${JSON.stringify(v?.url)}`);
+      }
+    }
   }
 
   const sorular = [];
@@ -127,5 +156,5 @@ export function dersOku(klasor) {
     if (gorulen.has(k)) hatalar.push(`${anahtar}: aynı soru iki kez: ${s.hafta}. hafta satır ${s.satir} ve ${gorulen.get(k)}`);
     else gorulen.set(k, `${s.hafta}. hafta satır ${s.satir}`);
   }
-  return { anahtar, dersler, mufredat, sorular, hatalar, uyarilar };
+  return { anahtar, dersler, tanim, mufredat, sorular, hatalar, uyarilar };
 }

@@ -3,6 +3,7 @@ import path from "node:path";
 // Komut satırındaki yükleyiciyle (scripts/icerik/yukle.mjs) aynı ayrıştırıcı kullanılır.
 import { dersKlasorleri, dersOku } from "../../scripts/icerik/ayristir.mjs";
 import { sql } from "./db";
+import { bolumGetir, tumDersler } from "./depo";
 
 export type YuklemeSonucu = {
   yuklenen: { dersId: string; soru: number; silinen: number; pasif: number }[];
@@ -23,17 +24,32 @@ type AyrisanSoru = {
 
 const kok = () => path.join(process.cwd(), "icerik");
 
+type Tanim = { bolum: string; kod: string; ad: string; sinif: number; donem: "Güz" | "Bahar" } | null;
+
+/** Ders kimlikleri sistemde var mı; yoksa ders.json'daki tanımla oluşturulabilir mi? Sorun varsa açıklamasını döndürür. */
+async function dersSorunu(dersler: string[], tanim: Tanim): Promise<string | null> {
+  const mevcut = new Set((await tumDersler()).map((d) => d.id));
+  const eksik = dersler.filter((id) => !mevcut.has(id));
+  if (!eksik.length) return null;
+  if (!tanim) return `ders sistemde yok (${eksik.join(", ")}); ders.json'a "tanim" ekleyin`;
+  if (!(await bolumGetir(tanim.bolum))) return `bölüm bulunamadı: ${tanim.bolum}`;
+  return null;
+}
+
 // Yüklenebilecek (hatasız ve 14 haftası tam) dersleri ve atlananları listeler.
 // Yarım kalmış dersler atlanır, böylece taslak içerik öğrencilere görünmez.
-export function hazirDersleriListele(): { hazir: { klasor: string; dersler: string[]; soru: number }[]; atlanan: { klasor: string; neden: string }[] } {
-  const hazir: { klasor: string; dersler: string[]; soru: number }[] = [];
+export async function hazirDersleriListele(): Promise<{ hazir: { klasor: string; dersler: string[]; soru: number; yeni: boolean }[]; atlanan: { klasor: string; neden: string }[] }> {
+  const hazir: { klasor: string; dersler: string[]; soru: number; yeni: boolean }[] = [];
   const atlanan: { klasor: string; neden: string }[] = [];
+  const mevcut = new Set((await tumDersler()).map((d) => d.id));
   for (const klasor of dersKlasorleri(kok())) {
     const d = dersOku(klasor);
     const ad = path.basename(klasor);
-    if (d.hatalar.length) atlanan.push({ klasor: ad, neden: `${d.hatalar.length} hata` });
-    else if (d.uyarilar.length) atlanan.push({ klasor: ad, neden: "henüz tamamlanmadı" });
-    else hazir.push({ klasor: ad, dersler: d.dersler as string[], soru: d.sorular.length });
+    if (d.hatalar.length) { atlanan.push({ klasor: ad, neden: `${d.hatalar.length} hata` }); continue; }
+    if (d.uyarilar.length) { atlanan.push({ klasor: ad, neden: "henüz tamamlanmadı" }); continue; }
+    const sorun = await dersSorunu(d.dersler as string[], d.tanim as Tanim);
+    if (sorun) { atlanan.push({ klasor: ad, neden: sorun }); continue; }
+    hazir.push({ klasor: ad, dersler: d.dersler as string[], soru: d.sorular.length, yeni: (d.dersler as string[]).some((id) => !mevcut.has(id)) });
   }
   return { hazir, atlanan };
 }
@@ -44,8 +60,24 @@ export async function dersKlasorunuYukle(klasorAdi: string): Promise<YuklemeSonu
   if (!klasor) throw new Error(`İçerik klasörü bulunamadı: ${klasorAdi}`);
   const d = dersOku(klasor);
   if (d.hatalar.length || d.uyarilar.length) throw new Error(`${klasorAdi} yüklemeye hazır değil.`);
+  const sorun = await dersSorunu(d.dersler as string[], d.tanim as Tanim);
+  if (sorun) throw new Error(`${klasorAdi}: ${sorun}`);
   const db = sql();
   const yuklenen: YuklemeSonucu["yuklenen"] = [];
+  // Yeni ders: tanımdan oluşturulur (koddaki hazır dersler değişmez); konu başlıkları müfredattan alınır
+  const tanim = d.tanim as Tanim;
+  if (tanim) {
+    const hazirDers = (await tumDersler()).find((x) => x.id === d.dersler[0]);
+    const kodda = hazirDers && !(await db`select 1 from ek_dersler where id = ${d.dersler[0]}`).length;
+    if (!kodda) {
+      const basliklar = (d.mufredat as { baslik: string }[]).map((h) => h.baslik);
+      await db`
+        insert into ek_dersler (id, bolum_id, kod, ad, sinif, donem, konu_basliklari)
+        values (${d.dersler[0]}, ${tanim.bolum}, ${tanim.kod}, ${tanim.ad}, ${tanim.sinif}, ${tanim.donem}, ${basliklar}::text[])
+        on conflict (id) do update set bolum_id = excluded.bolum_id, kod = excluded.kod, ad = excluded.ad,
+          sinif = excluded.sinif, donem = excluded.donem, konu_basliklari = excluded.konu_basliklari`;
+    }
+  }
     for (const dersId of d.dersler as string[]) {
       const satirlar = (d.sorular as AyrisanSoru[]).map((s) => ({
         id: `${dersId}-h${String(s.hafta).padStart(2, "0")}-${s.zorluk}-${String(s.sira).padStart(2, "0")}`,

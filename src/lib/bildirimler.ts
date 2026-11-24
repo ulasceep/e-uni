@@ -1,0 +1,83 @@
+import "server-only";
+import { SINAV_TURLERI, planOlustur } from "./calismaPlani";
+import { defterOzeti } from "./yanlisDefteri";
+import { erisimVarMi, oturumGetir, type Oturum } from "./uyelik";
+import { kacGunSonra } from "./zaman";
+
+export type Bildirim = {
+  id: string;
+  tur: "sinav" | "plan" | "defter" | "uyelik" | "oneri";
+  aciliyet: "yuksek" | "orta" | "bilgi";
+  baslik: string;
+  aciklama: string;
+  href: string;
+};
+
+/** Öğrencinin şu anki bildirimleri (zil menüsü ve telefon hatırlatması aynı listeyi kullanır) */
+export async function bildirimleriHesapla(oturum: Oturum): Promise<Bildirim[]> {
+  const liste: Bildirim[] = [];
+  const u = oturum.uyelik;
+
+  if (u.aktif && u.bitis) {
+    const kalan = kacGunSonra(u.bitis);
+    if (kalan <= 7) {
+      liste.push({
+        id: "uyelik-bitiyor", tur: "uyelik", aciliyet: kalan <= 2 ? "yuksek" : "orta",
+        baslik: kalan <= 0 ? "Üyeliğin bugün bitiyor" : `Üyeliğinin bitmesine ${kalan} gün kaldı`,
+        aciklama: "Kaldığın yerden devam etmek için süreni uzat.", href: "/uyelik",
+      });
+    }
+  }
+  if (!erisimVarMi(oturum)) return liste;
+
+  const [plan, defter] = await Promise.all([planOlustur(oturum.kullaniciId), defterOzeti(oturum.kullaniciId)]);
+  for (const s of plan.sinavlar) {
+    if (s.kalanGun > 14) continue;
+    const tur = SINAV_TURLERI[s.tur].toLocaleLowerCase("tr-TR");
+    const ne = `${s.dersAdi} ${tur}`;
+    liste.push({
+      id: `sinav-${s.id}-${s.kalanGun}`, tur: "sinav", aciliyet: s.kalanGun <= 3 ? "yuksek" : "orta",
+      baslik: s.kalanGun === 0 ? `${ne} sınavın bugün!` : s.kalanGun === 1 ? `${ne} sınavın yarın` : `${ne} sınavına ${s.kalanGun} gün kaldı`,
+      aciklama: s.kalanGun === 0 ? "Başarılar! Son bir hızlı tekrar yapabilirsin." : `Hazırlık: ${s.ilerleme.tamam}/${s.ilerleme.toplam} görev tamamlandı.`,
+      href: "/takvim",
+    });
+  }
+  const kalanGorev = plan.bugun.toplam - plan.bugun.tamam;
+  if (kalanGorev > 0) {
+    liste.push({
+      id: "plan-bugun", tur: "plan", aciliyet: "orta",
+      baslik: `Bugün ${kalanGorev} çalışma görevin var`, aciklama: `Yaklaşık ${plan.bugun.dakika} dakika sürer.`, href: "/takvim",
+    });
+  }
+  if (defter.zamaniGelen > 0) {
+    liste.push({
+      id: "defter", tur: "defter", aciliyet: "orta",
+      baslik: `${defter.zamaniGelen} yanlışının tekrar zamanı geldi`, aciklama: "Yanlış defterinden kısa bir tekrar sınavı çöz.", href: "/yanlislar",
+    });
+  }
+  if (plan.sinavlar.length === 0) {
+    liste.push({
+      id: "takvim-bos", tur: "oneri", aciliyet: "bilgi",
+      baslik: "Sınav tarihlerini ekle", aciklama: "Sınavlarına göre günlük çalışma planı hazırlayayım.", href: "/takvim",
+    });
+  }
+  const sira = { yuksek: 0, orta: 1, bilgi: 2 } as const;
+  return liste.sort((a, b) => sira[a.aciliyet] - sira[b.aciliyet]);
+}
+
+export async function oturumBildirimleri(): Promise<Bildirim[] | null> {
+  const o = await oturumGetir();
+  return o?.profil ? bildirimleriHesapla(o) : null;
+}
+
+/** Telefona gidecek tek satırlık sabah özeti; gönderilecek önemli bir şey yoksa null */
+export function sabahOzeti(liste: Bildirim[]): { baslik: string; govde: string; href: string } | null {
+  const onemli = liste.filter((b) => b.aciliyet !== "bilgi");
+  if (!onemli.length) return null;
+  // Sınav geri sayımı yalnızca belirli günlerde gönderilir; diğer günler plan/defter varsa gönderilir
+  const sinav = onemli.find((b) => b.tur === "sinav" && /-(0|1|2|3|5|7|10|14)$/.test(b.id));
+  const ilk = sinav ?? onemli.find((b) => b.tur !== "sinav");
+  if (!ilk) return null;
+  const digerleri = onemli.filter((b) => b !== ilk && b.tur !== "sinav").map((b) => b.baslik);
+  return { baslik: ilk.baslik, govde: digerleri.length ? digerleri.join(" · ") : ilk.aciklama, href: ilk.href };
+}

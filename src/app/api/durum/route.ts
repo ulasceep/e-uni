@@ -52,6 +52,10 @@ export async function GET() {
       exists (select 1 from information_schema.columns where table_name = 'sorular' and column_name = 'aktif') as icerik`;
     if (t.profiller && t.paketler && t.icerik) ok("Tablolar kurulmuş");
     else no("Tablolar eksik: supabase/kurulum/1-tablolar.sql SQL Editor'da çalıştırılmamış veya yarım kalmış");
+    const [g] = await db`select to_regclass('public.yanlis_defteri') is not null and to_regclass('public.sinav_takvimi') is not null
+      and to_regclass('public.push_abonelikleri') is not null as tamam`;
+    if (g.tamam) ok("Güncelleme tabloları kurulmuş (yanlış defteri, takvim, bildirimler)");
+    else no("Güncelleme eksik: supabase/kurulum/2-guncelleme-calisma-araclari.sql dosyasını SQL Editor'da çalıştırın");
     if (t.profiller) {
       const [s] = await db`select (select count(*) from profiller)::int as uye, (select count(*) from profiller where rol = 'admin')::int as admin,
         (select count(*) from sorular where aktif)::int as soru`;
@@ -84,6 +88,12 @@ export async function GET() {
       no("Auth servisine ulaşılamadı: NEXT_PUBLIC_SUPABASE_URL yanlış olabilir");
     }
   }
+
+  // 4) Telefon bildirimleri (isteğe bağlı)
+  satir.push("", "— Telefon bildirimleri (isteğe bağlı) —");
+  const vapid = Boolean(process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY && process.env.VAPID_PRIVATE_KEY);
+  (vapid ? ok : no)(vapid ? "Bildirim anahtarları tanımlı" : "Bildirim anahtarları yok (Yönetim > Genel bakış > Telefon bildirimleri kartından üretilir)");
+  (process.env.CRON_SECRET ? ok : no)(process.env.CRON_SECRET ? "Sabah hatırlatma zamanlayıcısı (CRON_SECRET) tanımlı" : "CRON_SECRET yok: sabah hatırlatmaları gönderilmez");
 
   satir.push("", "Değişiklik yaptıktan sonra Vercel'de Redeploy yapmayı unutmayın.");
   return new NextResponse(satir.join("\n"), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" } });

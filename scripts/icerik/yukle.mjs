@@ -32,6 +32,15 @@ if (!process.env.DATABASE_URL) { console.error("DATABASE_URL tanımlı değil.")
 const sql = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 });
 try {
   for (const d of okunan) {
+    // Sistemde olmayan yeni ders: ders.json'daki "tanim" ile oluşturulur (koddaki hazır dersler değişmez)
+    if (d.tanim) {
+      const basliklar = d.mufredat.map((h) => h.baslik);
+      await sql`
+        insert into ek_dersler (id, bolum_id, kod, ad, sinif, donem, konu_basliklari)
+        values (${d.dersler[0]}, ${d.tanim.bolum}, ${d.tanim.kod}, ${d.tanim.ad}, ${d.tanim.sinif}, ${d.tanim.donem}, ${basliklar}::text[])
+        on conflict (id) do update set bolum_id = excluded.bolum_id, kod = excluded.kod, ad = excluded.ad,
+          sinif = excluded.sinif, donem = excluded.donem, konu_basliklari = excluded.konu_basliklari`;
+    }
     for (const dersId of d.dersler) {
       await sql.begin(async (tx) => {
         await tx`insert into mufredatlar (ders_id, haftalar, kaynak) values (${dersId}, ${tx.json(d.mufredat)}, 'editor')

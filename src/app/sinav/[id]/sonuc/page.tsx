@@ -53,7 +53,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
 
   return (
     <div className="kapsayici py-12">
-      <p className="text-sm font-bold text-mavi-600">{ders?.kod} · Sınav sonucu</p>
+      <p className="text-sm font-bold text-mavi-600">{ders?.kod} · {sinav.tur === "tekrar" ? "Yanlış defteri tekrarı" : "Sınav sonucu"}</p>
       <h1 className="baslik text-4xl">{ders?.ad}</h1>
 
       <div className="mt-8 grid gap-6 md:grid-cols-[280px_1fr]">
@@ -94,6 +94,17 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
         <p className="mt-6 rounded-2xl bg-limon px-4 py-3 text-sm text-limon-koyu">
           {sinav.gecTeslim && "Sınav süre dolduktan sonra teslim edildi. "}{sinav.not}
         </p>
+      )}
+
+      {ozet.yanlis > 0 && (
+        <div className="mt-6 flex flex-wrap items-center gap-3 rounded-3xl bg-white p-5 shadow-kart">
+          <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-pembe text-lg font-extrabold text-pembe-koyu">✎</span>
+          <div className="min-w-0 flex-1">
+            <p className="font-bold">{ozet.yanlis} soru yanlış defterine eklendi</p>
+            <p className="text-sm text-slate-600">Bu sorular belli aralıklarla tekrar karşına çıkacak; art arda 2 kez doğru yapınca defterden çıkar.</p>
+          </div>
+          <Link href={`/yanlislar?ders=${sinav.dersId}`} className="btn-cerceve px-4 py-1.5 text-sm">Yanlış defteri →</Link>
+        </div>
       )}
 
       {zayif.length > 0 && (

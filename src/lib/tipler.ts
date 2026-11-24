@@ -17,6 +17,7 @@ export type MufredatHaftasi = {
   baslik: string;
   altKonular: string[];
   ogrenmeHedefleri: string[];
+  videolar?: { baslik: string; url: string }[]; // isteğe bağlı konu anlatım videoları (YouTube, Google Drive, Vimeo veya mp4)
 };
 
 export type Mufredat = {
@@ -72,4 +73,5 @@ export type Sinav = {
   teslim?: string;
   gecTeslim?: boolean;
   not?: string; // örn. AI yoksa uyarı
+  tur?: "normal" | "tekrar"; // tekrar: yanlış defterinden oluşturulan sınav
 };

@@ -17,9 +17,10 @@ Site herkese açılmadan sadece sizin kullanabileceğiniz bir şekilde canlıda 
 
 ## 1. Supabase veritabanı
 1. Supabase panelinde **SQL Editor** sayfasını aç.
-2. `supabase/migrations/` klasöründeki dosyaları **sırayla** (tarih önekine göre) yapıştırıp **Run** de:
-   - `20261123000000_baslangic.sql`
-   - `20261124000000_paketler_asistan.sql`
+2. **Yeni kurulum:** `supabase/kurulum/1-tablolar.sql` dosyasının tamamını yapıştırıp **Run** de (tüm tablolar tek dosyada).
+   **Mevcut kurulumu güncelleme:** yalnızca `supabase/kurulum/2-guncelleme-calisma-araclari.sql` dosyasını çalıştır
+   (yanlış defteri, sınav takvimi, çalışma planı, telefon bildirimleri). İki kez çalıştırmak sorun çıkarmaz.
+   Kontrol: `https://SENIN-SITEN/api/durum` sayfası (test modunda veya admin girişliyken) eksik adımı söyler.
 3. **Authentication > Sign In / Providers > Email**: "Confirm email" açık kalsın (önerilen).
 4. **Authentication > URL Configuration**:
    - Site URL: `https://SENIN-SITEN.vercel.app`
@@ -32,6 +33,13 @@ Site herkese açılmadan sadece sizin kullanabileceğiniz bir şekilde canlıda 
 - `DATABASE_URL`: Supabase > **Connect** > **Transaction pooler** adresi (6543 portu).
 - `TC_GIZLI_ANAHTAR`: Bir kez üret, sonra **asla değiştirme**. Değişirse aynı TC ile ikinci hesap açılabilir.
 
+### Telefon bildirimleri (isteğe bağlı)
+Öğrencilere her sabah 09:00'da "sınavına 3 gün kaldı · bugün 2 görevin var" bildirimi gider.
+1. Siteye admin olarak gir → **Yönetim → Genel bakış → 🔔 Telefon bildirimleri → Anahtarları üret**.
+2. Çıkan üç değeri Vercel'e ekle: `NEXT_PUBLIC_VAPID_PUBLIC_KEY` (Config), `VAPID_PRIVATE_KEY` ve `CRON_SECRET` (Secret).
+3. Redeploy. Zamanlayıcı `vercel.json` içinde tanımlıdır; Vercel kendisi çağırır.
+4. iPhone'da bildirim için öğrencinin siteyi Safari'den **Ana Ekrana Ekle** ile kurması gerekir (iOS 16.4+). Android ve masaüstünde doğrudan çalışır.
+
 ## 3. Kendini admin yap
 Siteye normal şekilde üye ol, sonra Supabase SQL Editor'de şunu çalıştır:
 ```sql
@@ -43,7 +51,7 @@ Admin üyelik almadan tüm bölümlere erişir. Menüde **Yönetim** bağlantıs
 - **Öğrenciler:** arama, filtre, öğrenci detayı, manuel üyelik verme/sonlandırma, yönetici yapma
 - **Ödemeler:** tüm ödemeler ve durumları
 - **Paketler:** paket ekleme, fiyat/süre değiştirme, satıştan kaldırma, öne çıkarma
-- **İçerik:** konu başlıklarından müfredat üretme, ders ekleme
+- **İçerik:** hazır içeriği yükleme (`icerik/` klasörü, bkz. `icerik/README.md`), konu başlıklarından müfredat üretme, ders ekleme
 
 ## 4. PayTR
 1. PayTR Mağaza Paneli > **Bilgi**: Merchant ID, Key ve Salt değerlerini Vercel'e ekle.

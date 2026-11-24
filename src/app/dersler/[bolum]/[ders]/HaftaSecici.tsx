@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { MufredatHaftasi } from "@/lib/tipler";
+import DersVideolari from "@/components/DersVideosu";
 
 const hazirSecimler = [
   { ad: "Vize (1-7)", haftalar: [1, 2, 3, 4, 5, 6, 7] },
@@ -10,18 +11,29 @@ const hazirSecimler = [
   { ad: "Tümü", haftalar: Array.from({ length: 14 }, (_, i) => i + 1) },
 ];
 
-export default function HaftaSecici({ dersId, haftalar }: { dersId: string; haftalar: MufredatHaftasi[] }) {
-  const [secili, setSecili] = useState<Set<number>>(new Set());
-  const [acik, setAcik] = useState<number | null>(null);
+export default function HaftaSecici({ dersId, haftalar, ilkAcik }: { dersId: string; haftalar: MufredatHaftasi[]; ilkAcik?: number }) {
+  const [secili, setSecili] = useState<Set<number>>(new Set(ilkAcik ? [ilkAcik] : []));
+  const [acik, setAcik] = useState<number | null>(ilkAcik ?? null);
   const bakilan = useRef(new Set<number>());
+
+  const kaydet = (h: number) => {
+    if (bakilan.current.has(h)) return;
+    bakilan.current.add(h);
+    fetch("/api/takip", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ dersId, hafta: h, tur: "mufredat" }), keepalive: true }).catch(() => {});
+  };
+
+  // Plandan "konuyu çalış" ile gelindiyse o hafta açık gelir ve görüntüleme kaydedilir
+  useEffect(() => {
+    if (!ilkAcik) return;
+    kaydet(ilkAcik);
+    document.getElementById(`hafta-${ilkAcik}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ilkAcik]);
 
   // Konuya bakıldığını asistan için kaydet (sayfa başına hafta başına bir kez)
   const ac = (h: number) => {
     setAcik(acik === h ? null : h);
-    if (acik !== h && !bakilan.current.has(h)) {
-      bakilan.current.add(h);
-      fetch("/api/takip", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ dersId, hafta: h, tur: "mufredat" }), keepalive: true }).catch(() => {});
-    }
+    if (acik !== h) kaydet(h);
   };
 
   const sorgu = useMemo(() => [...secili].sort((a, b) => a - b).join(","), [secili]);
@@ -41,7 +53,7 @@ export default function HaftaSecici({ dersId, haftalar }: { dersId: string; haft
           const isaretli = secili.has(h.hafta);
           const vize = h.hafta <= 7;
           return (
-            <li key={h.hafta} className={`kart p-0 transition ${isaretli ? "border-mavi-300 ring-2 ring-mavi-200" : ""}`}>
+            <li key={h.hafta} id={`hafta-${h.hafta}`} className={`kart scroll-mt-24 p-0 transition ${isaretli ? "border-mavi-300 ring-2 ring-mavi-200" : ""}`}>
               <div className="flex items-center gap-4 p-4">
                 <input
                   type="checkbox"
@@ -54,7 +66,7 @@ export default function HaftaSecici({ dersId, haftalar }: { dersId: string; haft
                   {h.hafta}
                 </span>
                 <button onClick={() => ac(h.hafta)} aria-expanded={acik === h.hafta} className="flex flex-1 items-center justify-between gap-2 text-left">
-                  <span className="font-semibold">{h.baslik}</span>
+                  <span className="font-semibold">{h.baslik}{h.videolar?.length ? <span className="etiket ml-2 bg-seftali align-middle text-seftali-koyu">▶ video</span> : null}</span>
                   <span className="text-slate-600" aria-hidden>{acik === h.hafta ? "−" : "+"}</span>
                 </button>
               </div>
@@ -68,6 +80,9 @@ export default function HaftaSecici({ dersId, haftalar }: { dersId: string; haft
                     <p className="font-semibold text-mavi-700">Öğrenme hedefleri</p>
                     <ul className="mt-1 list-disc pl-5 text-slate-600">{h.ogrenmeHedefleri.map((k) => <li key={k}>{k}</li>)}</ul>
                   </div>
+                  {h.videolar && h.videolar.length > 0 && (
+                    <div className="sm:col-span-2"><DersVideolari videolar={h.videolar} /></div>
+                  )}
                 </div>
               )}
             </li>
@@ -98,15 +113,14 @@ export default function HaftaSecici({ dersId, haftalar }: { dersId: string; haft
             {secili.size === 0 ? (
               <>
                 <span className="btn-ana pointer-events-none opacity-50">Test oluştur</span>
-                <span className="btn-cerceve pointer-events-none opacity-50">Notları aç</span>
               </>
             ) : (
               <>
                 <Link href={`/testler?ders=${dersId}&haftalar=${sorgu}`} className="btn-ana">Test oluştur</Link>
-                <Link href={`/notlar?ders=${dersId}&haftalar=${sorgu}`} className="btn-cerceve">Notları aç</Link>
               </>
             )}
           </div>
+          <Link href="/takvim" className="mt-4 block text-center text-sm font-bold text-mavi-600 hover:underline">🗓️ Sınav tarihini takvime ekle</Link>
         </div>
       </aside>
     </div>

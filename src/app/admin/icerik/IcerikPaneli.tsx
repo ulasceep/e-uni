@@ -68,7 +68,7 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
       setHazirDurum({ tur: "bilgi", mesaj: "Hazır dersler kontrol ediliyor…" });
       const liste = await zamanli("/api/admin/icerik-yukle", { method: "GET" });
       if (!liste.ok) return setHazirDurum({ tur: "hata", mesaj: liste.j.hata });
-      const hazir = liste.j.hazir as { klasor: string; soru: number }[];
+      const hazir = liste.j.hazir as { klasor: string; soru: number; yeni: boolean }[];
       let toplam = 0;
       for (const [i, d] of hazir.entries()) {
         setHazirDurum({ tur: "bilgi", mesaj: `${i + 1}/${hazir.length} yükleniyor: ${d.klasor} (${d.soru} soru)…` });
@@ -77,7 +77,8 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
         toplam += d.soru;
       }
       const atlanan = (liste.j.atlanan as { klasor: string; neden: string }[]).map((a) => `${a.klasor} (${a.neden})`).join(", ");
-      setHazirDurum({ tur: "basari", mesaj: `${hazir.length} ders, ${toplam} soru yüklendi.${atlanan ? ` Atlanan: ${atlanan}.` : ""}` });
+      const yeniSayi = hazir.filter((d) => d.yeni).length;
+      setHazirDurum({ tur: "basari", mesaj: `${hazir.length} ders, ${toplam} soru yüklendi.${yeniSayi ? ` ${yeniSayi} yeni ders oluşturuldu.` : ""}${atlanan ? ` Atlanan: ${atlanan}.` : ""}` });
       router.refresh();
     } finally {
       setHazirYukleniyor(false);
