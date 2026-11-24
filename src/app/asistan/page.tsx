@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import AsistanSohbet from "@/components/asistan/AsistanSohbet";
 import HaftaIzgarasi, { DurumLejant } from "@/components/asistan/HaftaIzgarasi";
 import OneriKartlari from "@/components/asistan/OneriKartlari";
@@ -38,6 +39,15 @@ export default async function AsistanSayfasi() {
       <span className="etiket bg-lila text-lila-koyu">✦ Kişisel asistan</span>
       <h1 className="baslik mt-3 text-4xl">Merhaba {oturum.profil.ad}, işte durumun</h1>
       <p className="mt-1 text-slate-600">Çözdüğün sorulara ve baktığın konulara göre güçlü ve zayıf yönlerini çıkardım.</p>
+
+      <Link href="/asistan/notlar" className="mt-6 flex flex-wrap items-center gap-4 rounded-3xl bg-gradient-to-r from-lila to-mavi-100 p-5 transition hover:-translate-y-0.5 hover:shadow-kabarik">
+        <span aria-hidden className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-white text-2xl shadow-kart">📄</span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-extrabold text-mavi-900">Yeni: Notlarını yükle, sınava hazır hale gelsin</span>
+          <span className="block text-sm text-slate-600">PDF, slayt ya da defter fotoğrafından özet, ezber kartları ve örnek vize.</span>
+        </span>
+        <span className="btn-ana shrink-0 py-2 text-sm">Not yükle →</span>
+      </Link>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
         {kartlar.map((k) => (

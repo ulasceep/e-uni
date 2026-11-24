@@ -8,20 +8,22 @@ import { genelIstatistik, gunlukKayitlar } from "@/lib/yonetim";
 import { nviAtlaniyorMu } from "@/lib/tc";
 import { pushHazirMi } from "@/lib/push";
 import BildirimAyari from "@/components/admin/BildirimAyari";
+import { notMaliyeti } from "@/lib/notAsistani";
 
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
 export default async function GenelBakis() {
-  const [s, gunluk] = await Promise.all([genelIstatistik(), gunlukKayitlar(30)]);
+  const [s, gunluk, ai] = await Promise.all([genelIstatistik(), gunlukKayitlar(30), notMaliyeti().catch(() => null)]);
   const kartlar = [
     { ad: "Öğrenci", deger: s.ogrenci, alt: `Bu hafta +${s.hafta_kayit} · bugün +${s.bugun_kayit}`, href: "/admin/ogrenciler" },
     { ad: "Aktif üye", deger: s.aktif_uye, alt: s.ogrenci ? `Öğrencilerin %${Math.round((s.aktif_uye / s.ogrenci) * 100)}'i` : "—", href: "/admin/ogrenciler?durum=aktif" },
     { ad: "Bu ay gelir", deger: tlYaz(s.gelir_ay), alt: `Toplam ${tlYaz(s.gelir_toplam)} (online)`, href: "/admin/odemeler?durum=basarili" },
     { ad: "Çözülen sınav", deger: s.sinav_toplam, alt: `Bugün ${s.sinav_bugun}`, href: null },
+    ...(ai ? [{ ad: "Not asistanı (bu ay)", deger: ai.not, alt: `Tahmini maliyet ≈ ${ai.usd.toFixed(2)} USD`, href: null }] : []),
   ];
   return (
     <div className="space-y-6">
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
         {kartlar.map((k) => {
           const icerik = (
             <>

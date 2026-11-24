@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { bildirimleriHesapla, sabahOzeti } from "@/lib/bildirimler";
 import { bugunGonderilmemisAboneler, gonder, gonderildiIsaretle, pushHazirMi } from "@/lib/push";
+import { notTemizligi } from "@/lib/notAsistani";
 import { kullaniciOturumu } from "@/lib/uyelik";
 import { trGun } from "@/lib/zaman";
 
@@ -11,7 +12,9 @@ export const maxDuration = 60;
 export async function GET(req: Request) {
   const gizli = process.env.CRON_SECRET;
   if (!gizli || req.headers.get("authorization") !== `Bearer ${gizli}`) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
-  if (!pushHazirMi()) return NextResponse.json({ atlandi: "Bildirim anahtarları tanımlı değil." });
+  // Not asistanının yarım kalmış yüklemelerini ve eski dosya parçalarını temizle
+  const temizlik = await notTemizligi().catch((e) => { console.error("Not temizliği:", e); return null; });
+  if (!pushHazirMi()) return NextResponse.json({ atlandi: "Bildirim anahtarları tanımlı değil.", temizlik });
 
   const bugun = trGun();
   const baslangic = Date.now();
@@ -38,5 +41,5 @@ export async function GET(req: Request) {
       if (Date.now() - baslangic > 45_000) break;
     }
   }
-  return NextResponse.json({ tamam: true, kullanici, gonderilen, sessiz });
+  return NextResponse.json({ tamam: true, kullanici, gonderilen, sessiz, temizlik });
 }

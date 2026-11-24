@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { sql } from "@/lib/db";
 import { bolumGetir } from "@/lib/depo";
+import { universiteler } from "@/lib/katalog";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
 import { NviHatasi, nviAtlaniyorMu, nviDogrula, tcGecerliMi, tcOzet } from "@/lib/tc";
 
@@ -46,7 +47,10 @@ async function kayitIsle(req: Request) {
   }
   const v = sonuc.data;
   if (!tcGecerliMi(v.tc)) return hata("Geçersiz T.C. Kimlik Numarası.");
-  if (!(await bolumGetir(v.bolumId))) return hata("Bölümünü seç.");
+  const bolum = await bolumGetir(v.bolumId);
+  if (!bolum) return hata("Bölümünü listeden seç.");
+  if (!universiteler.some((u) => u.ad === v.universite)) return hata("Üniversiteni listeden seç.");
+  if (bolum.duzey === "onlisans" && v.sinif > 2) return hata("Önlisans programlarında sınıf 1 veya 2 olabilir.");
 
   const ozet = tcOzet(v.tc);
   const db = sql();

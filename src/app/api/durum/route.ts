@@ -56,6 +56,9 @@ export async function GET() {
       and to_regclass('public.push_abonelikleri') is not null as tamam`;
     if (g.tamam) ok("Güncelleme tabloları kurulmuş (yanlış defteri, takvim, bildirimler)");
     else no("Güncelleme eksik: supabase/kurulum/2-guncelleme-calisma-araclari.sql dosyasını SQL Editor'da çalıştırın");
+    const [n] = await db`select to_regclass('public.kisisel_notlar') is not null and to_regclass('public.not_parcalari') is not null as tamam`;
+    if (n.tamam) ok("Not asistanı tabloları kurulmuş");
+    else no("Güncelleme eksik: supabase/kurulum/3-guncelleme-not-asistani.sql dosyasını SQL Editor'da çalıştırın");
     if (t.profiller) {
       const [s] = await db`select (select count(*) from profiller)::int as uye, (select count(*) from profiller where rol = 'admin')::int as admin,
         (select count(*) from sorular where aktif)::int as soru`;
@@ -94,6 +97,13 @@ export async function GET() {
   const vapid = Boolean(process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY && process.env.VAPID_PRIVATE_KEY);
   (vapid ? ok : no)(vapid ? "Bildirim anahtarları tanımlı" : "Bildirim anahtarları yok (Yönetim > Genel bakış > Telefon bildirimleri kartından üretilir)");
   (process.env.CRON_SECRET ? ok : no)(process.env.CRON_SECRET ? "Sabah hatırlatma zamanlayıcısı (CRON_SECRET) tanımlı" : "CRON_SECRET yok: sabah hatırlatmaları gönderilmez");
+
+  // 5) Yapay zeka (isteğe bağlı)
+  satir.push("", "— Yapay zeka: not asistanı ve sohbet (isteğe bağlı) —");
+  const anahtar = process.env.ANTHROPIC_API_KEY ?? "";
+  if (!anahtar) no("ANTHROPIC_API_KEY yok: not asistanı ve asistan sohbeti kapalı");
+  else if (!anahtar.startsWith("sk-ant-")) no("ANTHROPIC_API_KEY biçimi beklenenden farklı (sk-ant- ile başlamalı)");
+  else ok("ANTHROPIC_API_KEY tanımlı");
 
   satir.push("", "Değişiklik yaptıktan sonra Vercel'de Redeploy yapmayı unutmayın.");
   return new NextResponse(satir.join("\n"), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" } });

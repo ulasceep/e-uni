@@ -49,7 +49,7 @@ Desteklenenler: `#`/`##`/`###` başlıklar, **kalın**, *italik*, `kod`, ``` kod
 Normalde 14 haftanın tamamı (her zorlukta 8 soru) hazır olmayan ders yüklenmez. `ders.json`'a `"kismi": true` eklenirse
 müfredatın tamamı ve **soruları hazır olan haftalar** yayınlanır; diğer haftalar öğrenciye "Sorular yakında" olarak görünür,
 testte seçilemez ve çalışma planında yalnızca konu görevi olarak yer alır. Haftalar tamamlandıkça dosyaları ekleyip
-tekrar "İçeriği yükle"ye basmak yeterlidir.
+tekrar "İçeriği eşitle"ye basmak yeterlidir.
 
 ### Haftaya video eklemek (isteğe bağlı)
 
@@ -63,7 +63,7 @@ Müfredatta herhangi bir haftaya `videolar` listesi eklenebilir. YouTube (liste 
 
 ### Siteye yükleme
 
-Dosyalar GitHub'a gönderildikten sonra Vercel siteyi yeniden yayınlar. Ardından **Yönetim → İçerik → İçeriği yükle**
+Dosyalar GitHub'a gönderildikten sonra Vercel siteyi yeniden yayınlar. Ardından **Yönetim → İçerik → İçeriği eşitle**
 düğmesi tamamlanmış (hatasız, 14 haftası dolu) dersleri veritabanına yazar. Yarım dersler atlanır ve nedeni gösterilir.
 
 ## Soru dosyası (`hafta-XX.md`)

@@ -100,3 +100,35 @@ http.createServer(async (req, res) => {
   console.log("PayTR token istegi:", f.get("merchant_oid"), f.get("payment_amount"), "hash", ok ? "OK" : "HATALI");
   json(res, 200, ok ? { status: "success", token: "sahte" + f.get("merchant_oid") } : { status: "failed", reason: "paytr_token hatalı" });
 }).listen(54401, () => console.log("sahte PayTR :54401"));
+
+// ---- Anthropic Messages API (54402): not asistanı için sabit, şemaya uygun yanıt ----
+// Kullanım: ANTHROPIC_BASE_URL=http://localhost:54402 ANTHROPIC_API_KEY=sk-ant-test
+http.createServer(async (req, res) => {
+  const g = JSON.parse((await govde(req)) || "{}");
+  const icerik = g.messages?.[0]?.content ?? [];
+  const bloklar = Array.isArray(icerik) ? icerik : [{ type: "text", text: icerik }];
+  const metin = bloklar.filter((b) => b.type === "text").map((b) => b.text).join("\n");
+  const turler = bloklar.map((b) => b.type).join(",");
+  const pdfOk = bloklar.filter((b) => b.type === "document").every((b) => Buffer.from(b.source.data, "base64").subarray(0, 5).toString() === "%PDF-");
+  console.log("Anthropic istegi:", g.model, "bloklar:", turler, "pdf baslik:", pdfOk);
+  await new Promise((r) => setTimeout(r, Number(process.env.SAHTE_AI_GECIKME ?? 3000)));
+  const uygun = !/UYGUNSUZ/.test(metin);
+  const cikti = uygun ? {
+    uygun: true, neden: "", baslik: "Türev Kuralları",
+    ozet: "## Türev nedir?\n\nBir fonksiyonun **anlık değişim hızıdır**.\n\n### Temel kurallar\n\n- Kuvvet kuralı: (xⁿ)′ = n·xⁿ⁻¹\n- Çarpım kuralı: (f·g)′ = f′g + fg′\n\n| Fonksiyon | Türevi |\n|---|---|\n| sin x | cos x |\n| eˣ | eˣ |\n\n> 💡 Zincir kuralını bileşke fonksiyonlarda unutma.",
+    kavramlar: [{ terim: "Türev", tanim: "Anlık değişim hızı." }, { terim: "Zincir kuralı", tanim: "(f∘g)′ = f′(g)·g′" }],
+    kartlar: Array.from({ length: 6 }, (_, i) => ({ on: `Kart ${i + 1}: (x${i + 2})′ = ?`, arka: `${i + 2}x${i + 1}` })),
+    vize: [
+      { tip: "coktan", metin: "(x³)′ nedir?", siklar: ["x²", "3x²", "3x", "x³", "0"], dogru: 1, ornekCevap: "", aciklama: "Kuvvet kuralı." },
+      { tip: "coktan", metin: "Bozuk soru", siklar: ["a"], dogru: 4, ornekCevap: "", aciklama: "" },
+      { tip: "dy", metin: "sin x'in türevi cos x'tir.", siklar: ["D", "Y"], dogru: 0, ornekCevap: "", aciklama: "Doğru." },
+      { tip: "dy", metin: "eˣ'in türevi x·eˣ⁻¹'dir.", siklar: [], dogru: 1, ornekCevap: "", aciklama: "Yanlış; eˣ'tir." },
+      { tip: "klasik", metin: "Zincir kuralını açıklayınız.", siklar: ["x"], dogru: 2, ornekCevap: "(f∘g)′(x) = f′(g(x))·g′(x)", aciklama: "Bileşke türevi." },
+    ],
+  } : { uygun: false, neden: "Yüklenen dosyada ders notu bulunamadı.", baslik: "", ozet: "", kavramlar: [], kartlar: [], vize: [] };
+  json(res, 200, {
+    id: "msg_sahte", type: "message", role: "assistant", model: g.model, stop_reason: "end_turn", stop_sequence: null,
+    content: [{ type: "text", text: JSON.stringify(cikti) }],
+    usage: { input_tokens: 12000, output_tokens: 3000, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 },
+  });
+}).listen(54402, () => console.log("sahte Anthropic :54402"));

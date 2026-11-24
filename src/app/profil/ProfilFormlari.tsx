@@ -1,8 +1,9 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
+import AramaliSecim from "@/components/AramaliSecim";
 
 type Durum = { tur: "hata" | "basari"; m: string } | null;
 
@@ -12,9 +13,10 @@ async function gonder(url: string, method: string, govde: unknown) {
   return { ok: r.ok, hata: j.hata as string | undefined };
 }
 
-export default function ProfilFormlari({ universite, sinif }: { universite: string; sinif: number }) {
+export default function ProfilFormlari({ universite, sinif, enFazlaSinif, universiteler }: { universite: string; sinif: number; enFazlaSinif: number; universiteler: string[] }) {
   const router = useRouter();
-  const [okul, setOkul] = useState({ universite, sinif: String(sinif) });
+  const [okul, setOkul] = useState({ universite: universiteler.includes(universite) ? universite : "", sinif: String(sinif) });
+  const universiteSecenekleri = useMemo(() => [...universiteler].sort((a, b) => a.localeCompare(b, "tr")).map((u) => ({ deger: u, ad: u })), [universiteler]);
   const [okulDurum, setOkulDurum] = useState<Durum>(null);
   const [sifre, setSifre] = useState({ eski: "", yeni: "", yeni2: "" });
   const [sifreDurum, setSifreDurum] = useState<Durum>(null);
@@ -25,14 +27,15 @@ export default function ProfilFormlari({ universite, sinif }: { universite: stri
     <div className="mt-6 space-y-6">
       <form className="kart grid gap-3 sm:grid-cols-[1fr_160px]" onSubmit={async (e) => {
         e.preventDefault();
+        if (!okul.universite) return setOkulDurum({ tur: "hata", m: "Üniversiteni listeden seç." });
         const r = await gonder("/api/profil", "PATCH", { universite: okul.universite, sinif: Number(okul.sinif) });
         setOkulDurum(r.ok ? { tur: "basari", m: "Bilgilerin güncellendi." } : { tur: "hata", m: r.hata ?? "Kaydedilemedi." });
         if (r.ok) router.refresh();
       }}>
         <p className="font-bold sm:col-span-2">Okul bilgileri</p>
-        <label className="text-sm font-semibold">Üniversite<input required value={okul.universite} onChange={(e) => setOkul({ ...okul, universite: e.target.value })} className="giris-alani mt-1" /></label>
+        <AramaliSecim etiket="Üniversite" zorunlu deger={okul.universite} degistir={(v) => setOkul({ ...okul, universite: v })} secenekler={universiteSecenekleri} yerTutucu="Üniversiteni yaz" />
         <label className="text-sm font-semibold">Sınıf
-          <select value={okul.sinif} onChange={(e) => setOkul({ ...okul, sinif: e.target.value })} className="giris-alani mt-1">{[1, 2, 3, 4].map((s) => <option key={s} value={s}>{s}. sınıf</option>)}</select>
+          <select value={okul.sinif} onChange={(e) => setOkul({ ...okul, sinif: e.target.value })} className="giris-alani mt-1">{Array.from({ length: enFazlaSinif }, (_, i) => i + 1).map((s) => <option key={s} value={s}>{s}. sınıf</option>)}</select>
         </label>
         <div className="sm:col-span-2"><button className="btn-ana py-2">Kaydet</button></div>
         {okulDurum && <div className="sm:col-span-2"><Uyari tur={okulDurum.tur}>{okulDurum.m}</Uyari></div>}

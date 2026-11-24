@@ -115,3 +115,21 @@ export async function dersKlasorunuYukle(klasorAdi: string): Promise<YuklemeSonu
     }
   return yuklenen;
 }
+
+/**
+ * Eşitleme: icerik/ klasöründe artık bulunmayan (arşivlenen ya da silinen) derslerin editör içeriğini yayından kaldırır.
+ * Müfredat silinir; sorular silinmez, pasifleşir (çözülmüş sınavların sonuç sayfaları bozulmaz).
+ * Yapay zekayla üretilmiş içerik (kaynak = 'ai') etkilenmez.
+ */
+export async function eskiIcerigiKaldir(): Promise<{ mufredat: number; soru: number; dersler: string[] }> {
+  const { hazir } = await hazirDersleriListele();
+  const korunacak = hazir.flatMap((h) => h.dersler);
+  const db = sql();
+  return db.begin(async (tx) => {
+    const m = await tx<{ ders_id: string }[]>`
+      delete from mufredatlar where kaynak = 'editor' and not (ders_id = any(${korunacak}::text[])) returning ders_id`;
+    const s = await tx`
+      update sorular set aktif = false where kaynak = 'editor' and aktif and not (ders_id = any(${korunacak}::text[]))`;
+    return { mufredat: m.length, soru: s.count, dersler: m.map((x) => x.ders_id) };
+  });
+}

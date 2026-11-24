@@ -1,6 +1,6 @@
 export type Fakulte = { id: string; ad: string; aciklama: string };
 
-export type Bolum = { id: string; fakulteId: string; ad: string; ikon: string };
+export type Bolum = { id: string; fakulteId: string; ad: string; ikon: string; duzey: "lisans" | "onlisans" };
 
 export type Ders = {
   id: string; // slug, örn: "veri-yapilari"

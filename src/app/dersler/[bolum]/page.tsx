@@ -29,9 +29,16 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   return (
     <div className="kapsayici py-12">
       <Yol parcalar={adminMi(oturum) ? [{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }] : [{ ad: "Derslerim" }, { ad: bolum.ad }]} />
-      <h1 className="mt-3 baslik text-4xl">{bolum.ad}</h1>
+      <p className="mt-3 text-sm font-semibold text-mavi-600">{bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
+      <h1 className="baslik text-4xl">{bolum.ad}</h1>
 
-      {dersler.length === 0 && <p className="mt-8 text-slate-600">Bu bölüme henüz ders eklenmedi.</p>}
+      {dersler.length === 0 && (
+        <div className="kart mt-8 text-center">
+          <p className="text-4xl">📚</p>
+          <p className="mt-2 text-lg font-bold">Bu bölümün ders listesi hazırlanıyor</p>
+          <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Dersler, konu anlatımları ve soru havuzları eklendikçe burada görünecek.</p>
+        </div>
+      )}
 
       {[...gruplar.entries()].map(([grup, liste]) => (
         <section key={grup} className="mt-10">

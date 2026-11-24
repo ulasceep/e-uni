@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import type { Bolum, Ders, Mufredat } from "@/lib/tipler";
+import AramaliSecim from "@/components/AramaliSecim";
 
 type Durum = { tur: "basari" | "hata" | "bilgi"; mesaj: string } | null;
 
@@ -18,7 +19,14 @@ function Bildirim({ durum }: { durum: Durum }) {
 export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir }: { bolumler: Bolum[]; dersler: Ders[]; aiMufredatli: string[]; aiHazir: boolean }) {
   const router = useRouter();
 
-  const [bolumId, setBolumId] = useState(bolumler[0]?.id ?? "");
+  const [bolumId, setBolumId] = useState(bolumler.find((b) => b.id === "bilgisayar")?.id ?? bolumler[0]?.id ?? "");
+  const bolumSecenekleri = useMemo(() => {
+    const sayi = new Map<string, number>();
+    for (const d of dersler) sayi.set(d.bolumId, (sayi.get(d.bolumId) ?? 0) + 1);
+    return [...bolumler]
+      .sort((a, b) => (sayi.get(b.id) ?? 0) - (sayi.get(a.id) ?? 0) || a.ad.localeCompare(b.ad, "tr"))
+      .map((b) => ({ deger: b.id, ad: b.ad, etiket: `${b.duzey === "onlisans" ? "Önlisans" : "Lisans"}${sayi.get(b.id) ? ` · ${sayi.get(b.id)} ders` : ""}` }));
+  }, [bolumler, dersler]);
   const bolumDersleri = useMemo(() => dersler.filter((d) => d.bolumId === bolumId), [dersler, bolumId]);
   const [dersId, setDersId] = useState("");
   const ders = dersler.find((d) => d.id === dersId);
@@ -69,6 +77,11 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
       const liste = await zamanli("/api/admin/icerik-yukle", { method: "GET" });
       if (!liste.ok) return setHazirDurum({ tur: "hata", mesaj: liste.j.hata });
       const hazir = liste.j.hazir as { klasor: string; soru: number; yeni: boolean }[];
+      // Önce klasörde artık olmayan derslerin içeriği yayından kaldırılır
+      setHazirDurum({ tur: "bilgi", mesaj: "Arşivlenen içerik yayından kaldırılıyor…" });
+      const es = await zamanli("/api/admin/icerik-yukle", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ islem: "eslestir" }) });
+      if (!es.ok) return setHazirDurum({ tur: "hata", mesaj: es.j.hata });
+      const kaldirilan = es.j.kaldirilan as { mufredat: number; soru: number };
       let toplam = 0;
       for (const [i, d] of hazir.entries()) {
         setHazirDurum({ tur: "bilgi", mesaj: `${i + 1}/${hazir.length} yükleniyor: ${d.klasor} (${d.soru} soru)…` });
@@ -78,7 +91,13 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
       }
       const atlanan = (liste.j.atlanan as { klasor: string; neden: string }[]).map((a) => `${a.klasor} (${a.neden})`).join(", ");
       const yeniSayi = hazir.filter((d) => d.yeni).length;
-      setHazirDurum({ tur: "basari", mesaj: `${hazir.length} ders, ${toplam} soru yüklendi.${yeniSayi ? ` ${yeniSayi} yeni ders oluşturuldu.` : ""}${atlanan ? ` Atlanan: ${atlanan}.` : ""}` });
+      const parcalar = [
+        hazir.length ? `${hazir.length} ders, ${toplam} soru yüklendi.` : "Yüklenecek hazır ders yok.",
+        yeniSayi ? `${yeniSayi} yeni ders oluşturuldu.` : "",
+        kaldirilan.mufredat ? `${kaldirilan.mufredat} dersin eski içeriği yayından kaldırıldı (${kaldirilan.soru} soru pasif).` : "",
+        atlanan ? `Atlanan: ${atlanan}.` : "",
+      ];
+      setHazirDurum({ tur: "basari", mesaj: parcalar.filter(Boolean).join(" ") });
       router.refresh();
     } finally {
       setHazirYukleniyor(false);
@@ -130,23 +149,24 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
       )}
 
       <section className="kart mt-6">
-        <h2 className="baslik text-xl">Hazır içeriği yükle</h2>
+        <h2 className="baslik text-xl">İçeriği eşitle</h2>
         <p className="mt-2 text-sm text-slate-600">
-          Editörün hazırladığı tamamlanmış derslerin müfredatlarını ve soru havuzlarını veritabanına yazar. Tekrar basmak güvenlidir: sorular güncellenir, çözülmüş sınavlar bozulmaz.
+          Sitedeki ders içeriğini depodaki <code className="rounded bg-mavi-50 px-1">icerik/</code> klasörüyle aynı hâle getirir: hazır derslerin müfredat, not ve sorularını yükler; klasörden kaldırılan derslerin içeriğini yayından kaldırır. Tekrar basmak güvenlidir, çözülmüş sınavlar bozulmaz.
         </p>
         <button type="button" onClick={hazirIcerigiYukle} disabled={hazirYukleniyor} className="btn-ana mt-4">
-          {hazirYukleniyor ? "Yükleniyor…" : "İçeriği yükle"}
+          {hazirYukleniyor ? "Eşitleniyor…" : "İçeriği eşitle"}
         </button>
         <Bildirim durum={hazirDurum} />
       </section>
 
-      <div className="mt-6 flex flex-wrap gap-3">
-        <label className="text-sm font-semibold">
-          Bölüm
-          <select value={bolumId} onChange={(e) => setBolumId(e.target.value)} className="giris-alani mt-1">
-            {bolumler.map((b) => <option key={b.id} value={b.id}>{b.ad}</option>)}
-          </select>
-        </label>
+      <div className="mt-6 max-w-md">
+        <AramaliSecim
+          etiket="Bölüm"
+          deger={bolumId}
+          degistir={(v) => v && setBolumId(v)}
+          yerTutucu="Bölüm ara…"
+          secenekler={bolumSecenekleri}
+        />
       </div>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-2">

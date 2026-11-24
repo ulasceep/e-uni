@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { bolumGetir } from "@/lib/depo";
 import { girisGerekli } from "@/lib/uyelik";
 import ProfilFormlari from "./ProfilFormlari";
+import { universiteler } from "@/lib/katalog";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Profilim · e-üni" };
@@ -23,7 +24,7 @@ export default async function ProfilSayfasi() {
         </dl>
         <p className="mt-3 text-xs text-slate-500">Kimlik bilgileri ve bölüm değiştirilemez. Hata varsa destek ile iletişime geç.</p>
       </div>
-      <ProfilFormlari universite={o.profil.universite} sinif={o.profil.sinif} />
+      <ProfilFormlari universite={o.profil.universite} sinif={o.profil.sinif} enFazlaSinif={bolum?.duzey === "onlisans" ? 2 : 4} universiteler={universiteler.map((u) => u.ad)} />
     </div>
   );
 }

@@ -1,16 +1,9 @@
 import type { Bolum, Ders, Fakulte } from "./tipler";
+import { alanlar, katalogBolumleri } from "./katalog";
 
-export const fakulteler: Fakulte[] = [
-  { id: "muhendislik", ad: "Mühendislik Fakültesi", aciklama: "Bilgisayar, Elektrik-Elektronik, Makine, Endüstri ve İnşaat mühendisliği." },
-];
-
-export const bolumler: Bolum[] = [
-  { id: "bilgisayar", fakulteId: "muhendislik", ad: "Bilgisayar Mühendisliği", ikon: "⌨" },
-  { id: "elektrik-elektronik", fakulteId: "muhendislik", ad: "Elektrik-Elektronik Mühendisliği", ikon: "⚡" },
-  { id: "makine", fakulteId: "muhendislik", ad: "Makine Mühendisliği", ikon: "⚙" },
-  { id: "endustri", fakulteId: "muhendislik", ad: "Endüstri Mühendisliği", ikon: "▦" },
-  { id: "insaat", fakulteId: "muhendislik", ad: "İnşaat Mühendisliği", ikon: "▲" },
-];
+// Fakülte yerine puan türüne göre alanlar; bölümler YÖK Atlas kataloğundan gelir (bkz. scripts/katalog/olustur.py)
+export const fakulteler: Fakulte[] = alanlar;
+export const bolumler: Bolum[] = katalogBolumleri;
 
 const d = (
   bolumId: string, id: string, kod: string, ad: string, sinif: number, donem: "Güz" | "Bahar", konuBasliklari: string[],

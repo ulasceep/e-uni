@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 import type { Metadata } from "next";
-import { bolumGetir } from "@/lib/depo";
+import { bolumGetir, hazirBolumIdleri } from "@/lib/depo";
 import { paketGetir } from "@/lib/paketler";
 import { paytrHazirMi } from "@/lib/paytr";
 import { girisGerekli, tlYaz } from "@/lib/uyelik";
@@ -16,6 +16,7 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
   const oturum = await girisGerekli(`/odeme?plan=${p.id}`);
   if (!oturum.profil) redirect("/giris?hata=profil");
   const bolum = await bolumGetir(oturum.profil.bolumId);
+  const icerikHazir = bolum ? (await hazirBolumIdleri().catch(() => new Set<string>())).has(bolum.id) : false;
 
   return (
     <div className="kapsayici max-w-4xl py-12">
@@ -33,6 +34,9 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
             <span className="font-bold">Toplam</span><span className="text-2xl font-extrabold">{tlYaz(p.fiyatKurus)}</span>
           </div>
           <p className="mt-1 text-xs text-slate-500">KDV dahil</p>
+          {!icerikHazir && (
+            <p className="mt-3 rounded-2xl bg-limon px-3 py-2 text-xs text-limon-koyu">Bölümünün ders içerikleri henüz hazırlanıyor. Şimdilik e-üni Asistan ile kendi notlarından çalışabilirsin.</p>
+          )}
           {oturum.uyelik.aktif && oturum.uyelik.bitis && (
             <p className="mt-3 rounded-2xl bg-nane px-3 py-2 text-xs text-nane-koyu">Mevcut üyeliğin {new Date(oturum.uyelik.bitis).toLocaleDateString("tr-TR")} tarihinde bitiyor; bu paket onun ardına eklenecek.</p>
           )}

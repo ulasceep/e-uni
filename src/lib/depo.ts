@@ -87,6 +87,12 @@ export async function mufredatKaynaklari(): Promise<Map<string, string>> {
   return new Map(satirlar.map((s) => [s.ders_id, s.kaynak]));
 }
 
+/** En az bir dersinin müfredatı yayında olan bölümler ("içerik hazır") */
+export async function hazirBolumIdleri(): Promise<Set<string>> {
+  const [dersler, hazir] = await Promise.all([tumDersler(), mufredatliDersIdleri()]);
+  return new Set(dersler.filter((d) => hazir.has(d.id)).map((d) => d.bolumId));
+}
+
 export async function mufredatliDersIdleri(): Promise<Set<string>> {
   const satirlar = await sql()<{ ders_id: string }[]>`select ders_id from mufredatlar`;
   return new Set(satirlar.map((s) => s.ders_id));

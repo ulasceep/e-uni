@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
-import { dersKlasorunuYukle, hazirDersleriListele } from "@/lib/icerikYukle";
+import { dersKlasorunuYukle, eskiIcerigiKaldir, hazirDersleriListele } from "@/lib/icerikYukle";
 
 export const maxDuration = 60;
 
@@ -9,22 +9,30 @@ export const maxDuration = 60;
 export async function GET() {
   if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
   const liste = await hazirDersleriListele();
-  if (!liste.hazir.length) return NextResponse.json({ hata: "Yüklenecek tamamlanmış ders bulunamadı.", ...liste }, { status: 404 });
   return NextResponse.json(liste);
 }
 
-const Istek = z.object({ klasor: z.string().regex(/^[a-z0-9-]+$/) });
+const Istek = z.union([z.object({ klasor: z.string().regex(/^[a-z0-9-]+$/) }), z.object({ islem: z.literal("eslestir") })]);
 
 export async function POST(req: Request) {
   if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
   const istek = Istek.safeParse(await req.json().catch(() => null));
   if (!istek.success) return NextResponse.json({ hata: "Geçersiz istek." }, { status: 400 });
+  if ("islem" in istek.data) {
+    try {
+      return NextResponse.json({ tamam: true, kaldirilan: await eskiIcerigiKaldir() });
+    } catch (e) {
+      console.error(e);
+      return NextResponse.json({ hata: "Eski içerik kaldırılamadı." }, { status: 500 });
+    }
+  }
+  const klasor = istek.data.klasor;
   try {
-    const yuklenen = await dersKlasorunuYukle(istek.data.klasor);
+    const yuklenen = await dersKlasorunuYukle(klasor);
     return NextResponse.json({ tamam: true, yuklenen });
   } catch (e) {
     console.error(e);
     const mesaj = e instanceof Error ? e.message : String(e);
-    return NextResponse.json({ hata: `${istek.data.klasor} yüklenemedi: ${mesaj.slice(0, 200)}` }, { status: 500 });
+    return NextResponse.json({ hata: `${klasor} yüklenemedi: ${mesaj.slice(0, 200)}` }, { status: 500 });
   }
 }

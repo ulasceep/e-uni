@@ -1,21 +1,33 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
+import AramaliSecim from "@/components/AramaliSecim";
 
-const UNIVERSITELER = [
-  "İstanbul Teknik Üniversitesi", "Orta Doğu Teknik Üniversitesi", "Boğaziçi Üniversitesi", "Yıldız Teknik Üniversitesi", "Hacettepe Üniversitesi",
-  "Ankara Üniversitesi", "Ege Üniversitesi", "Dokuz Eylül Üniversitesi", "Gazi Üniversitesi", "İstanbul Üniversitesi-Cerrahpaşa",
-  "Marmara Üniversitesi", "Karadeniz Teknik Üniversitesi", "Sakarya Üniversitesi", "Kocaeli Üniversitesi", "Selçuk Üniversitesi",
-];
 
-export default function KayitFormu({ bolumler }: { bolumler: { id: string; ad: string }[] }) {
+
+type BolumSecenegi = { id: string; ad: string; duzey: "lisans" | "onlisans"; hazir: boolean };
+const GRUP_AD = { turkiye: "", kktc: "KKTC", yurtdisi: "Yurt dışı" } as const;
+
+export default function KayitFormu({ bolumler, universiteler }: {
+  bolumler: BolumSecenegi[]; universiteler: { ad: string; grup: "turkiye" | "kktc" | "yurtdisi" }[];
+}) {
   const yil = new Date().getFullYear();
   const [f, setF] = useState({ tc: "", ad: "", soyad: "", dogumYili: "", eposta: "", sifre: "", sifre2: "", universite: "", bolumId: "", sinif: "", kvkk: false });
   const [hata, setHata] = useState("");
   const [bekle, setBekle] = useState(false);
   const [epostaGonderildi, setEpostaGonderildi] = useState(false);
+  const seciliBolum = bolumler.find((b) => b.id === f.bolumId);
+  const universiteSecenekleri = useMemo(
+    () => [...universiteler].sort((a, b) => a.ad.localeCompare(b.ad, "tr")).map((u) => ({ deger: u.ad, ad: u.ad, etiket: GRUP_AD[u.grup] || undefined })),
+    [universiteler],
+  );
+  const bolumSecenekleri = useMemo(
+    () => [...bolumler].sort((a, b) => Number(b.hazir) - Number(a.hazir) || a.ad.localeCompare(b.ad, "tr") || a.duzey.localeCompare(b.duzey))
+      .map((b) => ({ deger: b.id, ad: b.ad, etiket: `${b.duzey === "onlisans" ? "Önlisans · 2 yıl" : "Lisans"}${b.hazir ? " · ✓ dersler hazır" : ""}` })),
+    [bolumler],
+  );
   const d = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
     setF({ ...f, [k]: e.target.type === "checkbox" ? (e.target as HTMLInputElement).checked : e.target.value });
 
@@ -24,7 +36,8 @@ export default function KayitFormu({ bolumler }: { bolumler: { id: string; ad: s
     setHata("");
     if (!/^[1-9][0-9]{10}$/.test(f.tc)) return setHata("T.C. Kimlik No 11 haneli olmalı.");
     if (f.sifre !== f.sifre2) return setHata("Şifreler eşleşmiyor.");
-    if (!f.bolumId) return setHata("Bölümünü seç.");
+    if (!f.universite) return setHata("Üniversiteni listeden seç.");
+    if (!f.bolumId) return setHata("Bölümünü listeden seç.");
     if (!f.kvkk) return setHata("Devam etmek için KVKK aydınlatma metnini onaylamalısın.");
     setBekle(true);
     const r = await fetch("/api/kayit", {
@@ -71,22 +84,38 @@ export default function KayitFormu({ bolumler }: { bolumler: { id: string; ad: s
       <div />
 
       <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-500 sm:col-span-2">Okul bilgileri</p>
-      <label className="block text-sm font-bold sm:col-span-2">Üniversite
-        <input list="universiteler" required value={f.universite} onChange={d("universite")} className="giris-alani mt-1" placeholder="Yazmaya başla…" />
-        <datalist id="universiteler">{UNIVERSITELER.map((u) => <option key={u} value={u} />)}</datalist>
-      </label>
-      <label className="block text-sm font-bold">Bölüm
-        <select required value={f.bolumId} onChange={d("bolumId")} className="giris-alani mt-1">
-          <option value="">Seç…</option>
-          {bolumler.map((b) => <option key={b.id} value={b.id}>{b.ad}</option>)}
-        </select>
-      </label>
+      <div className="sm:col-span-2">
+        <AramaliSecim
+          etiket="Üniversite"
+          zorunlu
+          deger={f.universite}
+          degistir={(v) => setF({ ...f, universite: v })}
+          yerTutucu="Üniversiteni yaz (ör. Yıldız Teknik)"
+          secenekler={universiteSecenekleri}
+          bosMesaj="Bulunamadı. Adın bir kısmını yazmayı dene."
+        />
+      </div>
+      <div className="sm:col-span-2">
+        <AramaliSecim
+          etiket="Bölüm / program"
+          zorunlu
+          deger={f.bolumId}
+          degistir={(v) => setF({ ...f, bolumId: v, sinif: "" })}
+          yerTutucu="Bölümünü yaz (ör. bilgisayar, hemşirelik, muhasebe)"
+          secenekler={bolumSecenekleri}
+          bosMesaj="Bulunamadı. Bölüm adının bir kısmını yazmayı dene."
+        />
+        {seciliBolum && !seciliBolum.hazir && (
+          <p className="mt-2 rounded-2xl bg-mavi-50 px-4 py-2.5 text-xs text-mavi-700">ℹ Bu bölümün ders içerikleri hazırlanıyor. Kayıt olabilirsin; içerikler eklendikçe hesabında görünecek.</p>
+        )}
+      </div>
       <label className="block text-sm font-bold">Sınıf
         <select required value={f.sinif} onChange={d("sinif")} className="giris-alani mt-1">
           <option value="">Seç…</option>
-          {[1, 2, 3, 4].map((s) => <option key={s} value={s}>{s}. sınıf</option>)}
+          {Array.from({ length: seciliBolum?.duzey === "onlisans" ? 2 : 4 }, (_, i) => i + 1).map((s) => <option key={s} value={s}>{s}. sınıf</option>)}
         </select>
       </label>
+      <div />
       <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2">⚠ Bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Üyeliğin seçtiğin bölümün tüm derslerini kapsar.</p>
 
       <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-500 sm:col-span-2">Hesap bilgileri</p>

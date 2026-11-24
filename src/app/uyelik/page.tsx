@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import Planlar from "@/components/Planlar";
-import { bolumGetir } from "@/lib/depo";
+import { bolumGetir, hazirBolumIdleri } from "@/lib/depo";
 import { oturumGetir } from "@/lib/uyelik";
 import { aktifPaketler } from "@/lib/paketler";
 
@@ -14,7 +14,7 @@ const kazanimlar = [
   { ikon: "✎", baslik: "Sınırsız örnek sınav", metin: "Haftaları, zorluğu, süreyi sen seç; gerçek sınav gibi çöz.", renk: "bg-nane" },
   { ikon: "✦", baslik: "Kişisel asistan", metin: "Çözdüğün sorulara ve baktığın konulara göre zayıf yönlerini bulur, ne çalışman gerektiğini söyler.", renk: "bg-seftali" },
   { ikon: "📈", baslik: "İlerleme takibi", metin: "Hangi haftada zayıfsın, ders ders başarı grafiğin.", renk: "bg-limon" },
-  { ikon: "❖", baslik: "AI ders notları", metin: "Her hafta için özet ve kilit kavramlar.", renk: "bg-pembe" },
+  { ikon: "❖", baslik: "e-üni Asistan ile kendi notların", metin: "Notunu, slaydını ya da defter fotoğrafını yükle; özet, ezber kartları ve örnek vize saniyeler içinde hazır (ayda 30 not).", renk: "bg-pembe" },
   { ikon: "🔒", baslik: "Güvenli & kişisel", metin: "e-Devlet (NVİ) doğrulamalı, kişiye özel tek hesap.", renk: "bg-mavi-100" },
 ];
 
@@ -22,6 +22,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
   const { gerekli } = await searchParams;
   const [oturum, paketler] = await Promise.all([oturumGetir(), aktifPaketler()]);
   const bolum = oturum?.profil ? await bolumGetir(oturum.profil.bolumId) : undefined;
+  const icerikHazir = bolum ? (await hazirBolumIdleri().catch(() => new Set<string>())).has(bolum.id) : true;
 
   return (
     <div>
@@ -44,6 +45,11 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
 
       <section className="kapsayici max-w-4xl py-12">
         {bolum && <p className="mb-6 text-center text-sm text-slate-600">Üyeliğin <b>{bolum.ad}</b> bölümünü kapsar.</p>}
+        {bolum && !icerikHazir && (
+          <p className="mx-auto mb-8 max-w-2xl rounded-2xl bg-limon px-5 py-3 text-sm text-limon-koyu">
+            ℹ <b>{bolum.ad}</b> bölümünün ders içerikleri (konu anlatımı, soru havuzu) henüz hazırlanıyor. Üyelikle şimdilik <b>e-üni Asistan</b>&apos;a kendi notlarını yükleyip özet, ezber kartı ve örnek vize oluşturabilirsin; dersler eklendikçe otomatik açılır.
+          </p>
+        )}
         <Planlar paketler={paketler} hedef={(id) => (oturum ? `/odeme?plan=${id}` : `/kayit`)} />
         {!oturum && <p className="mt-6 text-center text-sm text-slate-600">Zaten hesabın var mı? <Link href="/giris?sonra=/uyelik" className="font-bold text-mavi-600 hover:underline">Giriş yap</Link></p>}
       </section>
