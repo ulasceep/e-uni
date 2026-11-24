@@ -24,6 +24,16 @@ const Kayit = z.object({
 const hata = (mesaj: string, status = 400) => NextResponse.json({ hata: mesaj }, { status });
 
 export async function POST(req: Request) {
+  try {
+    return await kayitIsle(req);
+  } catch (e) {
+    // Beklenmeyen hata (çoğunlukla eksik/yanlış sunucu ayarı): düz hata sayfası yerine okunur bir mesaj dön
+    console.error("Kayıt hatası:", e);
+    return hata("Sunucu ayarlarında bir sorun var, kayıt tamamlanamadı. (Yönetici: /api/durum sayfasına bakın.)", 500);
+  }
+}
+
+async function kayitIsle(req: Request) {
   const sonuc = Kayit.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) {
     const alan = sonuc.error.issues[0]?.path[0];

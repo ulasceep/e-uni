@@ -1,0 +1,90 @@
+import { NextResponse } from "next/server";
+import { sql } from "@/lib/db";
+import { adminDogrula } from "@/lib/admin";
+
+export const dynamic = "force-dynamic";
+
+// Kurulum teşhis sayfası: ayarların ve bağlantıların durumunu düz yazıyla gösterir.
+// Hiçbir gizli değeri göstermez. Yalnızca özel test modunda (site şifreliyken) veya adminlere açıktır.
+export async function GET() {
+  const testModu = Boolean(process.env.SITE_SIFRESI);
+  if (!testModu && !(await adminDogrula().catch(() => false))) return new NextResponse("Bulunamadı", { status: 404 });
+
+  const satir: string[] = ["e-üni kurulum durumu", ""];
+  const ok = (m: string) => satir.push(`✓ ${m}`);
+  const no = (m: string) => satir.push(`✗ ${m}`);
+
+  // 1) Ortam değişkenleri
+  satir.push("— Vercel değişkenleri —");
+  const ad = ["NEXT_PUBLIC_SUPABASE_URL", "NEXT_PUBLIC_SUPABASE_ANON_KEY", "DATABASE_URL", "TC_GIZLI_ANAHTAR", "SITE_SIFRESI", "NVI_DOGRULAMA"];
+  for (const a of ad) (process.env[a] ? ok : no)(`${a} ${process.env[a] ? "tanımlı" : "TANIMLI DEĞİL"}`);
+  const tc = process.env.TC_GIZLI_ANAHTAR ?? "";
+  if (tc && tc.length < 32) no(`TC_GIZLI_ANAHTAR ${tc.length} karakter; en az 32 olmalı`);
+  else if (tc) ok(`TC_GIZLI_ANAHTAR uzunluğu yeterli (${tc.length})`);
+  if (process.env.NVI_DOGRULAMA && process.env.NVI_DOGRULAMA !== "kapali") no(`NVI_DOGRULAMA değeri "kapali" olmalı`);
+
+  const supaUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").trim();
+  if (supaUrl && !/^https:\/\/[a-z0-9]+\.supabase\.co\/?$/.test(supaUrl)) no("NEXT_PUBLIC_SUPABASE_URL biçimi beklenenden farklı (https://xxxx.supabase.co olmalı)");
+
+  const dbUrl = process.env.DATABASE_URL ?? "";
+  if (dbUrl) {
+    if (!/^postgres(ql)?:\/\//.test(dbUrl)) no("DATABASE_URL postgresql:// ile başlamalı");
+    if (/\[|\]/.test(dbUrl)) no("DATABASE_URL içinde köşeli parantez var: [YOUR-PASSWORD] kısmı şifreyle değiştirilmemiş");
+    if (/\s/.test(dbUrl)) no("DATABASE_URL içinde boşluk var");
+    if (!dbUrl.includes(":6543/")) no("DATABASE_URL Transaction pooler adresi değil gibi (6543 portu bekleniyordu)");
+    try {
+      const u = new URL(dbUrl);
+      const sifre = decodeURIComponent(u.password);
+      if (!sifre) no("DATABASE_URL içinde şifre yok");
+      else if (/[@#/?%:\s]/.test(sifre)) no("Veritabanı şifresinde @ # / ? % : gibi işaretler var; yalnızca harf ve rakamdan oluşan yeni bir şifre üretin");
+    } catch {
+      no("DATABASE_URL okunamadı (adres bozuk; büyük ihtimalle şifredeki bir işaret yüzünden)");
+    }
+  }
+
+  // 2) Veritabanı
+  satir.push("", "— Veritabanı —");
+  try {
+    const db = sql();
+    await Promise.race([db`select 1`, new Promise((_, r) => setTimeout(() => r(Object.assign(new Error("zaman aşımı"), { code: "ZAMAN" })), 12000))]);
+    ok("Bağlantı başarılı");
+    const [t] = await db`select to_regclass('public.profiller') is not null as profiller, to_regclass('public.paketler') is not null as paketler,
+      exists (select 1 from information_schema.columns where table_name = 'sorular' and column_name = 'aktif') as icerik`;
+    if (t.profiller && t.paketler && t.icerik) ok("Tablolar kurulmuş");
+    else no("Tablolar eksik: supabase/kurulum/1-tablolar.sql SQL Editor'da çalıştırılmamış veya yarım kalmış");
+    if (t.profiller) {
+      const [s] = await db`select (select count(*) from profiller)::int as uye, (select count(*) from profiller where rol = 'admin')::int as admin,
+        (select count(*) from sorular where aktif)::int as soru`;
+      satir.push(`  Üye: ${s.uye} · Admin: ${s.admin} · Soru: ${s.soru}`);
+    }
+  } catch (e) {
+    const err = e as { code?: string; message?: string };
+    const m = err.message ?? "";
+    if (err.code === "28P01" || /password authentication failed/i.test(m)) no("Bağlantı reddedildi: veritabanı şifresi yanlış");
+    else if (/tenant or user not found/i.test(m)) no("Bağlantı reddedildi: kullanıcı adı/proje bulunamadı (DATABASE_URL'i Connect > Transaction pooler'dan yeniden kopyalayın)");
+    else if (err.code === "ENOTFOUND" || /getaddrinfo/i.test(m)) no("Sunucu adresi bulunamadı: DATABASE_URL'deki adres yanlış");
+    else if (err.code === "ZAMAN" || /timeout|ETIMEDOUT|CONNECT_TIMEOUT/i.test(m)) no("Bağlantı zaman aşımına uğradı: adres/port yanlış olabilir (6543 portlu pooler adresi kullanın)");
+    else no(`Bağlantı hatası: ${err.code ?? ""} ${m.slice(0, 160)}`);
+  }
+
+  // 3) Supabase Auth
+  satir.push("", "— Supabase Auth —");
+  if (supaUrl && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
+    try {
+      const r = await fetch(`${supaUrl.replace(/\/$/, "")}/auth/v1/settings`, { headers: { apikey: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY }, cache: "no-store" });
+      if (r.ok) {
+        const j = (await r.json()) as { mailer_autoconfirm?: boolean; external?: { email?: boolean } };
+        ok("Auth servisine erişildi, anahtar geçerli");
+        if (j.external?.email === false) no("E-posta ile giriş kapalı (Authentication > Sign In / Providers > Email açık olmalı)");
+        if (j.mailer_autoconfirm) ok("Confirm email kapalı (test için doğru)");
+        else no("Confirm email AÇIK: Authentication > Sign In / Providers > Email > Confirm email kapatılmalı");
+      } else if (r.status === 401 || r.status === 403) no("Auth anahtarı reddedildi: NEXT_PUBLIC_SUPABASE_ANON_KEY yanlış ya da başka projeye ait");
+      else no(`Auth servisi ${r.status} döndü`);
+    } catch {
+      no("Auth servisine ulaşılamadı: NEXT_PUBLIC_SUPABASE_URL yanlış olabilir");
+    }
+  }
+
+  satir.push("", "Değişiklik yaptıktan sonra Vercel'de Redeploy yapmayı unutmayın.");
+  return new NextResponse(satir.join("\n"), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" } });
+}

@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 
 // Giriş gerektirmeyen sayfalar
 const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth"];
-const ACIK_API = ["/api/kayit", "/api/giris", "/api/sifre-sifirla", "/api/odeme/bildirim"];
+const ACIK_API = ["/api/kayit", "/api/giris", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum"];
 
 function acikMi(yol: string) {
   if (ACIK_API.some((a) => yol === a)) return true;
