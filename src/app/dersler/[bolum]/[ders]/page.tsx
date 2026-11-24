@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
-import { bolumGetir, dersGetir, mufredatGetir } from "@/lib/depo";
+import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
+import { aiHazirMi } from "@/lib/ai";
 import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
 import HaftaSecici from "./HaftaSecici";
 
@@ -19,7 +20,8 @@ export default async function DersSayfasi({ params, searchParams }: P) {
   const oturum = await uyelikGerekli(`/dersler/${bolumId}/${dersId}`);
   const [bolum, ders] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id)) notFound();
-  const mufredat = await mufredatGetir(ders.id);
+  const [mufredat, sayilar] = await Promise.all([mufredatGetir(ders.id), haftaSoruSayilari(ders.id)]);
+  const soruluHaftalar = aiHazirMi() || !mufredat ? null : mufredat.haftalar.map((h) => h.hafta).filter((h) => (sayilar.get(h) ?? 0) > 0);
 
   return (
     <div className="kapsayici py-12">
@@ -43,7 +45,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-lila-koyu" /> Vize dönemi</span>
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-seftali-koyu" /> Final dönemi</span>
             </div>
-            <HaftaSecici dersId={ders.id} haftalar={mufredat.haftalar} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} />
+            <HaftaSecici dersId={ders.id} haftalar={mufredat.haftalar} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} soruluHaftalar={soruluHaftalar} />
           </>
         ) : (
           <div className="kart">

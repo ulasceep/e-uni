@@ -47,9 +47,11 @@ function SecimGrubu<T extends string | number>({ baslik, secenekler, secili, sec
   );
 }
 
-export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslangicZorluk, aiHazir }: {
+export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslangicZorluk, aiHazir, soruluHaftalar = null }: {
   dersId: string; haftalar: { hafta: number; baslik: string }[]; baslangicSecimi: number[]; baslangicZorluk: string; aiHazir: boolean;
+  soruluHaftalar?: number[] | null; // null: her hafta seçilebilir
 }) {
+  const secilebilir = (h: number) => !soruluHaftalar || soruluHaftalar.includes(h);
   const router = useRouter();
   const [secili, setSecili] = useState<Set<number>>(new Set(baslangicSecimi));
   const [zorluk, setZorluk] = useState(baslangicZorluk);
@@ -88,7 +90,7 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
           <legend className="text-sm font-bold">Sınav kapsamı (haftalar)</legend>
           <div className="mt-2 flex flex-wrap gap-2">
             {[{ ad: "Vize (1-7)", l: [1, 2, 3, 4, 5, 6, 7] }, { ad: "Final (8-14)", l: [8, 9, 10, 11, 12, 13, 14] }, { ad: "Tümü", l: haftalar.map((h) => h.hafta) }].map((k) => (
-              <button key={k.ad} type="button" onClick={() => setSecili(new Set(k.l.filter((h) => haftalar.some((x) => x.hafta === h))))} className="rounded-full bg-mavi-50 px-3 py-1.5 text-xs font-bold text-mavi-700 hover:bg-mavi-100">
+              <button key={k.ad} type="button" onClick={() => setSecili(new Set(k.l.filter((h) => haftalar.some((x) => x.hafta === h) && secilebilir(h))))} className="rounded-full bg-mavi-50 px-3 py-1.5 text-xs font-bold text-mavi-700 hover:bg-mavi-100">
                 {k.ad}
               </button>
             ))}
@@ -96,11 +98,13 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
           <div className="mt-3 grid gap-2 sm:grid-cols-2">
             {haftalar.map((h) => {
               const aktif = secili.has(h.hafta);
+              const acik = secilebilir(h.hafta);
               return (
-                <label key={h.hafta} className={`flex cursor-pointer items-center gap-3 rounded-2xl border-2 px-3 py-2 text-sm transition ${aktif ? "border-mavi-300 bg-mavi-50" : "border-mavi-100 hover:border-mavi-200"}`}>
-                  <input type="checkbox" checked={aktif} onChange={() => haftaDegistir(h.hafta)} className="h-4 w-4 accent-mavi-500" />
+                <label key={h.hafta} className={`flex items-center gap-3 rounded-2xl border-2 px-3 py-2 text-sm transition ${!acik ? "cursor-not-allowed border-dashed border-mavi-100 opacity-60" : aktif ? "cursor-pointer border-mavi-300 bg-mavi-50" : "cursor-pointer border-mavi-100 hover:border-mavi-200"}`}>
+                  <input type="checkbox" checked={aktif} disabled={!acik} onChange={() => haftaDegistir(h.hafta)} className="h-4 w-4 accent-mavi-500" />
                   <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-xl text-xs font-extrabold ${h.hafta <= 7 ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>{h.hafta}</span>
-                  <span className="font-semibold">{h.baslik}</span>
+                  <span className="min-w-0 flex-1 font-semibold">{h.baslik}</span>
+                  {!acik && <span className="etiket shrink-0 bg-mavi-50 text-slate-500">Sorular yakında</span>}
                 </label>
               );
             })}

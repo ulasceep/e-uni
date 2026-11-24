@@ -156,5 +156,8 @@ export function dersOku(klasor) {
     if (gorulen.has(k)) hatalar.push(`${anahtar}: aynı soru iki kez: ${s.hafta}. hafta satır ${s.satir} ve ${gorulen.get(k)}`);
     else gorulen.set(k, `${s.hafta}. hafta satır ${s.satir}`);
   }
-  return { anahtar, dersler, tanim, mufredat, sorular, hatalar, uyarilar };
+  // "kismi": true → yalnızca soruları hazır olan haftalar yayınlanır; eksik haftalar öğrenciye "yakında" görünür
+  const kismi = ders.kismi === true;
+  if (kismi && !sorular.length) hatalar.push(`${anahtar}: "kismi" ders için en az bir haftanın soruları hazır olmalı`);
+  return { anahtar, dersler, tanim, mufredat, sorular, hatalar, uyarilar, kismi };
 }

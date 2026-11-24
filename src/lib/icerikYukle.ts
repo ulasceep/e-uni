@@ -46,7 +46,7 @@ export async function hazirDersleriListele(): Promise<{ hazir: { klasor: string;
     const d = dersOku(klasor);
     const ad = path.basename(klasor);
     if (d.hatalar.length) { atlanan.push({ klasor: ad, neden: `${d.hatalar.length} hata` }); continue; }
-    if (d.uyarilar.length) { atlanan.push({ klasor: ad, neden: "henüz tamamlanmadı" }); continue; }
+    if (d.uyarilar.length && !d.kismi) { atlanan.push({ klasor: ad, neden: "henüz tamamlanmadı" }); continue; }
     const sorun = await dersSorunu(d.dersler as string[], d.tanim as Tanim);
     if (sorun) { atlanan.push({ klasor: ad, neden: sorun }); continue; }
     hazir.push({ klasor: ad, dersler: d.dersler as string[], soru: d.sorular.length, yeni: (d.dersler as string[]).some((id) => !mevcut.has(id)) });
@@ -59,7 +59,7 @@ export async function dersKlasorunuYukle(klasorAdi: string): Promise<YuklemeSonu
   const klasor = dersKlasorleri(kok()).find((k) => path.basename(k) === klasorAdi);
   if (!klasor) throw new Error(`İçerik klasörü bulunamadı: ${klasorAdi}`);
   const d = dersOku(klasor);
-  if (d.hatalar.length || d.uyarilar.length) throw new Error(`${klasorAdi} yüklemeye hazır değil.`);
+  if (d.hatalar.length || (d.uyarilar.length && !d.kismi)) throw new Error(`${klasorAdi} yüklemeye hazır değil.`);
   const sorun = await dersSorunu(d.dersler as string[], d.tanim as Tanim);
   if (sorun) throw new Error(`${klasorAdi}: ${sorun}`);
   const db = sql();

@@ -75,6 +75,13 @@ export const mufredatGetir = cache(async function mufredatGetir(dersId: string):
   return m ? { dersId, haftalar: m.haftalar, kaynak: m.kaynak, olusturulma: m.olusturulma.toISOString() } : undefined;
 });
 
+/** Dersin hangi haftasında kaç aktif soru var (kısmi yayınlanan derslerde "sorular yakında" göstermek için) */
+export const haftaSoruSayilari = cache(async function haftaSoruSayilari(dersId: string): Promise<Map<number, number>> {
+  const satirlar = await sql()<{ hafta: number; n: number }[]>`
+    select hafta, count(*)::int as n from sorular where ders_id = ${dersId} and aktif group by hafta`;
+  return new Map(satirlar.map((r) => [r.hafta, r.n]));
+});
+
 export async function mufredatKaynaklari(): Promise<Map<string, string>> {
   const satirlar = await sql()<{ ders_id: string; kaynak: string }[]>`select ders_id, kaynak from mufredatlar`;
   return new Map(satirlar.map((s) => [s.ders_id, s.kaynak]));

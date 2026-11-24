@@ -11,7 +11,9 @@ const hazirSecimler = [
   { ad: "Tümü", haftalar: Array.from({ length: 14 }, (_, i) => i + 1) },
 ];
 
-export default function HaftaSecici({ dersId, haftalar, ilkAcik }: { dersId: string; haftalar: MufredatHaftasi[]; ilkAcik?: number }) {
+export default function HaftaSecici({ dersId, haftalar, ilkAcik, soruluHaftalar = null }: {
+  dersId: string; haftalar: MufredatHaftasi[]; ilkAcik?: number; soruluHaftalar?: number[] | null;
+}) {
   const [secili, setSecili] = useState<Set<number>>(new Set(ilkAcik ? [ilkAcik] : []));
   const [acik, setAcik] = useState<number | null>(ilkAcik ?? null);
   const bakilan = useRef(new Set<number>());
@@ -66,7 +68,7 @@ export default function HaftaSecici({ dersId, haftalar, ilkAcik }: { dersId: str
                   {h.hafta}
                 </span>
                 <button onClick={() => ac(h.hafta)} aria-expanded={acik === h.hafta} className="flex flex-1 items-center justify-between gap-2 text-left">
-                  <span className="font-semibold">{h.baslik}{h.videolar?.length ? <span className="etiket ml-2 bg-seftali align-middle text-seftali-koyu">▶ video</span> : null}</span>
+                  <span className="font-semibold">{h.baslik}{h.videolar?.length ? <span className="etiket ml-2 bg-seftali align-middle text-seftali-koyu">▶ video</span> : null}{soruluHaftalar && !soruluHaftalar.includes(h.hafta) ? <span className="etiket ml-2 bg-mavi-50 align-middle font-semibold text-slate-500">Sorular yakında</span> : null}</span>
                   <span className="text-slate-600" aria-hidden>{acik === h.hafta ? "−" : "+"}</span>
                 </button>
               </div>

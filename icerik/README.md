@@ -37,6 +37,13 @@ Ders kimliği sitede tanımlı değilse `tanim` eklenir; yükleme sırasında de
 
 Bölüm kimlikleri: `bilgisayar`, `elektrik-elektronik`, `makine`, `endustri`, `insaat`.
 
+### Kısmi yayın (bazı haftaları hazır ders)
+
+Normalde 14 haftanın tamamı (her zorlukta 8 soru) hazır olmayan ders yüklenmez. `ders.json`'a `"kismi": true` eklenirse
+müfredatın tamamı ve **soruları hazır olan haftalar** yayınlanır; diğer haftalar öğrenciye "Sorular yakında" olarak görünür,
+testte seçilemez ve çalışma planında yalnızca konu görevi olarak yer alır. Haftalar tamamlandıkça dosyaları ekleyip
+tekrar "İçeriği yükle"ye basmak yeterlidir.
+
 ### Haftaya video eklemek (isteğe bağlı)
 
 Müfredatta herhangi bir haftaya `videolar` listesi eklenebilir. YouTube (liste dışı olabilir), Google Drive

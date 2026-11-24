@@ -1,7 +1,8 @@
 import "server-only";
 import { sql } from "./db";
 import { analizEt, type HaftaDurumu } from "./asistan";
-import { dersGetir, kullaniciSinavlari, mufredatGetir } from "./depo";
+import { dersGetir, haftaSoruSayilari, kullaniciSinavlari, mufredatGetir } from "./depo";
+import { aiHazirMi } from "./ai";
 import { defterOzeti } from "./yanlisDefteri";
 import { gunEkle, gunFarki, trGun } from "./zaman";
 import type { Ders } from "./tipler";
@@ -58,6 +59,7 @@ export async function takvimGetir(kullaniciId: string, gecmisDahil = false): Pro
  */
 function sinavGorevleri(
   s: TakvimSinavi, ders: Ders, durumlar: Map<number, HaftaDurumu>, haftaAdi: (h: number) => string, konuTamam: (h: number) => boolean,
+  soruVar: (h: number) => boolean,
 ): Omit<Gorev, "gun" | "tamam" | "otomatik">[] {
   const temel = { sinavId: s.id, dersId: ders.id, dersAdi: ders.ad };
   const konuLink = (h: number) => `/dersler/${ders.bolumId}/${ders.id}?hafta=${h}`;
@@ -67,12 +69,13 @@ function sinavGorevleri(
   for (const h of sirali) {
     const d = durumlar.get(h) ?? "baslanmadi";
     const zayif = d === "zayif" || d === "baslanmadi";
-    if (zayif || konuTamam(h)) {
+    if (zayif || konuTamam(h) || !soruVar(h)) {
       gorevler.push({
         ...temel, anahtar: `${s.id}:konu:${h}`, tip: "konu", haftalar: [h], sureDk: SURE.konu, href: konuLink(h),
         baslik: `${h}. hafta konusunu çalış`, aciklama: `${haftaAdi(h)}${d === "zayif" ? " · bu haftada zorlanıyorsun" : d === "baslanmadi" ? " · henüz başlamadın" : ""}`,
       });
     }
+    if (!soruVar(h)) continue; // bu haftanın soruları henüz hazır değil: yalnızca konu çalışılır
     const guclu = d === "guclu";
     gorevler.push({
       ...temel, anahtar: `${s.id}:test:${h}`, tip: guclu ? "tekrar" : "test", haftalar: [h], sureDk: guclu ? 15 : SURE.test,
@@ -138,15 +141,18 @@ export async function planOlustur(kullaniciId: string): Promise<CalismaPlani> {
 
     const konuTamam = (h: number) =>
       elleHarita.has(`${s.id}:konu:${h}`) || goruntuleme.some((x) => x.ders_id === ders.id && x.hafta === h && x.son.toISOString() >= s.olusturulma);
-    const liste = sinavGorevleri(s, ders, durumlar, haftaAdi, konuTamam);
+    const sayilar = await haftaSoruSayilari(ders.id);
+    const soruVar = (h: number) => aiHazirMi() || (sayilar.get(h) ?? 0) > 0;
+    const liste = sinavGorevleri(s, ders, durumlar, haftaAdi, konuTamam, soruVar);
+    const denemeHaftalari = [...s.haftalar].filter(soruVar).sort((a, b) => a - b);
     const deneme: Omit<Gorev, "gun" | "tamam" | "otomatik"> = {
-      sinavId: s.id, dersId: ders.id, dersAdi: ders.ad, anahtar: `${s.id}:deneme`, tip: "deneme", haftalar: [...s.haftalar].sort((a, b) => a - b),
-      sureDk: SURE.deneme, href: `/testler?ders=${ders.id}&haftalar=${[...s.haftalar].sort((a, b) => a - b).join(",")}&zorluk=karisik`,
+      sinavId: s.id, dersId: ders.id, dersAdi: ders.ad, anahtar: `${s.id}:deneme`, tip: "deneme", haftalar: denemeHaftalari,
+      sureDk: SURE.deneme, href: `/testler?ders=${ders.id}&haftalar=${denemeHaftalari.join(",")}&zorluk=karisik`,
       baslik: `Genel deneme: ${SINAV_TURLERI[s.tur]} provası`, aciklama: "Tüm sınav konularından süreli deneme",
     };
 
     // Tamamlananlar ayrılır; kalanlar sınav gününe kadar eşit dağıtılır
-    const hepsi = [...liste, deneme];
+    const hepsi = denemeHaftalari.length ? [...liste, deneme] : liste; // sorusu hazır hafta yoksa deneme olmaz
     const durum = hepsi.map((g) => ({ g, t: tamamlanma(g, s.olusturulma) }));
     ozetler.push({ ...s, dersAdi: ders.ad, dersKod: ders.kod, kalanGun: kalan, ilerleme: { tamam: durum.filter((x) => x.t).length, toplam: hepsi.length } });
 

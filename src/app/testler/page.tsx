@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import Yol from "@/components/Yol";
-import { bolumGetir, dersGetir, mufredatGetir, mufredatliDersIdleri, tumBolumler, tumDersler } from "@/lib/depo";
+import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir, mufredatliDersIdleri, tumBolumler, tumDersler } from "@/lib/depo";
 import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
 import { aiHazirMi } from "@/lib/ai";
 import SinavKurulum from "./SinavKurulum";
@@ -19,18 +19,20 @@ export default async function TestlerSayfasi({ searchParams }: P) {
   const mufredat = ders ? await mufredatGetir(ders.id) : undefined;
 
   if (ders && mufredat) {
-    const bolum = await bolumGetir(ders.bolumId);
+    const [bolum, sayilar] = await Promise.all([bolumGetir(ders.bolumId), haftaSoruSayilari(ders.id)]);
+    // AI yoksa yalnızca soru havuzu dolu haftalar seçilebilir
+    const soruluHaftalar = aiHazirMi() ? null : mufredat.haftalar.map((h) => h.hafta).filter((h) => (sayilar.get(h) ?? 0) > 0);
     const secili = (haftalar ?? "")
       .split(",")
       .map(Number)
-      .filter((h) => mufredat.haftalar.some((m) => m.hafta === h));
+      .filter((h) => mufredat.haftalar.some((m) => m.hafta === h) && (!soruluHaftalar || soruluHaftalar.includes(h)));
     return (
       <div className="kapsayici py-12">
         <Yol parcalar={[{ ad: "Testler", href: "/testler" }, { ad: bolum?.ad ?? "", href: `/dersler/${ders.bolumId}` }, { ad: ders.ad, href: `/dersler/${ders.bolumId}/${ders.id}` }, { ad: "Sınav oluştur" }]} />
         <p className="mt-3 text-sm font-bold text-mavi-600">{ders.kod}</p>
         <h1 className="baslik text-4xl">{ders.ad} · Örnek Sınav</h1>
         <p className="mt-2 text-slate-600">Kapsamı ve ayarları seç, gerçek sınav gibi süreli çöz.</p>
-        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi()} />
+        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi()} soruluHaftalar={soruluHaftalar} />
       </div>
     );
   }
