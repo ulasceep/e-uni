@@ -11,7 +11,9 @@ declare global {
 function baglan() {
   const url = process.env.DATABASE_URL;
   if (!url) throw new Error("DATABASE_URL tanımlı değil (.env.local / Vercel ortam değişkenleri).");
-  return postgres(url, { prepare: false, max: 5, idle_timeout: 20, connect_timeout: 10 });
+  // max_pipeline: 1 → bir bağlantıda aynı anda tek sorgu. Supabase havuzu (Supavisor, transaction modu)
+  // aynı bağlantıdan üst üste gönderilen sorgularda takılabiliyor; fazla sorgular boş bağlantı bekler.
+  return postgres(url, { prepare: false, max: 5, max_pipeline: 1, idle_timeout: 20, connect_timeout: 10 });
 }
 
 export function sql() {
