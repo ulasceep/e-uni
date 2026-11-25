@@ -6,7 +6,7 @@ import ProfilFormlari from "./ProfilFormlari";
 import { universiteler } from "@/lib/katalog";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Profilim · e-üni" };
+export const metadata: Metadata = { title: "Hesabım · e-üni" };
 
 export default async function ProfilSayfasi() {
   const o = await girisGerekli("/profil");
@@ -14,7 +14,12 @@ export default async function ProfilSayfasi() {
   const bolum = await bolumGetir(o.profil.bolumId);
   return (
     <div className="kapsayici max-w-3xl py-12">
-      <h1 className="baslik text-4xl">Profilim</h1>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h1 className="baslik text-4xl">Hesabım</h1>
+        <form action="/api/cikis" method="post">
+          <button className="btn-cerceve py-2 text-sm">↪ Çıkış yap</button>
+        </form>
+      </div>
       <div className="kart mt-8">
         <p className="font-bold">Kimlik bilgileri</p>
         <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">

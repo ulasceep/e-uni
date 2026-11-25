@@ -32,13 +32,10 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
   const sag = kullanici ? (
     <>
       {!kullanici.uyelikAktif && !kullanici.admin && <Link href="/uyelik" onClick={() => setAcik(false)} className="btn-ana py-2 text-sm">Üyelik al</Link>}
-      <Link href="/profil" onClick={() => setAcik(false)} aria-label="Profilim" className={`flex items-center gap-2 rounded-full py-1 pl-1 pr-3 text-sm font-semibold transition ${aktif("/profil") ? "bg-mavi-100 text-mavi-700" : "text-slate-600 hover:bg-mavi-50"}`}>
+      <Link href="/profil" onClick={() => setAcik(false)} aria-label="Hesabım" className={`flex items-center gap-2 rounded-full py-1 pl-1 pr-3 text-sm font-semibold transition ${aktif("/profil") ? "bg-mavi-100 text-mavi-700" : "text-slate-600 hover:bg-mavi-50"}`}>
         <span className="grid h-8 w-8 place-items-center rounded-full bg-gradient-to-br from-mavi-300 to-lila-koyu text-xs font-extrabold text-white">{kullanici.ad.slice(0, 1).toLocaleUpperCase("tr-TR") || "?"}</span>
         <span className="max-w-[8rem] truncate">{kullanici.ad}</span>
       </Link>
-      <form action="/api/cikis" method="post">
-        <button className="rounded-full px-3 py-2 text-sm font-semibold text-slate-500 hover:bg-mavi-50 hover:text-mavi-700">Çıkış</button>
-      </form>
     </>
   ) : (
     <>
