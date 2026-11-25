@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { COK_DENEME, hizSiniri } from "@/lib/hizSiniri";
-import { cevapEkle, enIyiSec, gonderiOlustur, icerikSil, kanallar, puanVer, sikayetEt, uygunsuzMu, SINAV_ADLARI, SORU_TIPLERI } from "@/lib/kampus";
+import { CEVAP_GORSEL_SINIRI, GONDERI_GORSEL_SINIRI, gorselleriBagla, cevapEkle, enIyiSec, gonderiOlustur, icerikSil, kanallar, puanVer, sikayetEt, uygunsuzMu, SINAV_ADLARI, SORU_TIPLERI } from "@/lib/kampus";
 import { adminMi, oturumGetir } from "@/lib/uyelik";
 import { tumDersler } from "@/lib/depo";
 
@@ -22,8 +22,9 @@ const Istek = z.discriminatedUnion("islem", [
       tipler: z.array(z.enum(Object.keys(SORU_TIPLERI) as [string, ...string[]])).max(5).optional(),
       konular: z.string().trim().max(500).optional(),
     }).default({}),
+    gorseller: z.array(kimlik).max(GONDERI_GORSEL_SINIRI).default([]),
   }),
-  z.object({ islem: z.literal("cevap"), gonderiId: kimlik, metin: temiz(3000, 2) }),
+  z.object({ islem: z.literal("cevap"), gonderiId: kimlik, metin: temiz(3000, 2), gorseller: z.array(kimlik).max(CEVAP_GORSEL_SINIRI).default([]) }),
   z.object({ islem: z.literal("puan"), hedefId: kimlik, puan: z.number().int().min(1).max(5) }),
   z.object({ islem: z.literal("sikayet"), hedefId: kimlik, neden: z.enum(["hakaret", "spam", "kopya", "telif", "kisisel", "diger"]) }),
   z.object({ islem: z.literal("enIyi"), cevapId: kimlik }),
@@ -54,13 +55,17 @@ export async function POST(req: Request) {
       if (!izinli.includes(d.dersId)) return hata("Bu derse paylaşım yapamazsın.");
       const ek = d.tur === "sinav" ? d.ek : {};
       if (d.tur === "sinav" && !ek.sinav) return hata("Sınav türünü seç.");
-      return NextResponse.json({ id: await gonderiOlustur(id, o.profil, { tur: d.tur, dersId: d.dersId, baslik: d.baslik, metin: d.metin, ek }) });
+      const gonderiId = await gonderiOlustur(id, o.profil, { tur: d.tur, dersId: d.dersId, baslik: d.baslik, metin: d.metin, ek });
+      await gorselleriBagla(id, d.gorseller, { gonderiId });
+      return NextResponse.json({ id: gonderiId });
     }
     case "cevap": {
       if (!(await hizSiniri("kampus-cevap", id, admin ? 1000 : 60, 86400))) return hata("Bugünlük cevap sınırına ulaştın.", 429);
       if (uygunsuzMu(d.metin)) return hata(UYGUNSUZ);
       const cevapId = await cevapEkle(id, d.gonderiId, d.metin, o.profil);
-      return cevapId ? NextResponse.json({ id: cevapId }) : hata("Gönderi bulunamadı.", 404);
+      if (!cevapId) return hata("Gönderi bulunamadı.", 404);
+      await gorselleriBagla(id, d.gorseller, { cevapId });
+      return NextResponse.json({ id: cevapId });
     }
     case "puan": {
       if (!(await hizSiniri("kampus-puan", id, 300, 86400))) return hata(COK_DENEME, 429);

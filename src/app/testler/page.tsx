@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import Yol from "@/components/Yol";
 import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir, mufredatliDersIdleri, tumBolumler, tumDersler } from "@/lib/depo";
-import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
+import { bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import { aiHazirMi } from "@/lib/ai";
 import SinavKurulum from "./SinavKurulum";
 
@@ -13,7 +13,8 @@ type P = { searchParams: Promise<{ ders?: string; haftalar?: string; zorluk?: st
 
 export default async function TestlerSayfasi({ searchParams }: P) {
   const { ders: dersId, haftalar, zorluk } = await searchParams;
-  const oturum = await uyelikGerekli("/testler");
+  const oturum = await profilGerekli("/testler");
+  const ucretsiz = !erisimVarMi(oturum);
   const bulunan = dersId ? await dersGetir(dersId) : undefined;
   const ders = bulunan && bolumErisimi(oturum, bulunan.bolumId) ? bulunan : undefined;
   const mufredat = ders ? await mufredatGetir(ders.id) : undefined;
@@ -21,7 +22,9 @@ export default async function TestlerSayfasi({ searchParams }: P) {
   if (ders && mufredat) {
     const [bolum, sayilar] = await Promise.all([bolumGetir(ders.bolumId), haftaSoruSayilari(ders.id)]);
     // AI yoksa yalnızca soru havuzu dolu haftalar seçilebilir
-    const soruluHaftalar = aiHazirMi() ? null : mufredat.haftalar.map((h) => h.hafta).filter((h) => (sayilar.get(h) ?? 0) > 0);
+    // Ücretsiz denemede yalnızca deneme haftası (ve yalnızca hazır sorular; yapay zeka kullanılmaz)
+    const soruluHaftalar = aiHazirMi() && !ucretsiz ? null : mufredat.haftalar.map((h) => h.hafta)
+      .filter((h) => (sayilar.get(h) ?? 0) > 0 && (!ucretsiz || h === UCRETSIZ_HAFTA));
     const secili = (haftalar ?? "")
       .split(",")
       .map(Number)
@@ -32,7 +35,12 @@ export default async function TestlerSayfasi({ searchParams }: P) {
         <p className="mt-3 text-sm font-bold text-mavi-600">{ders.kod}</p>
         <h1 className="baslik text-4xl">{ders.ad} · Örnek Sınav</h1>
         <p className="mt-2 text-slate-600">Kapsamı ve ayarları seç, gerçek sınav gibi süreli çöz.</p>
-        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi()} soruluHaftalar={soruluHaftalar} />
+        {ucretsiz && (
+          <p className="mt-4 max-w-2xl rounded-2xl bg-nane/60 px-4 py-3 text-sm text-slate-700">
+            🎁 Ücretsiz denemedesin: {UCRETSIZ_HAFTA}. haftadan günde 3 sınav oluşturabilirsin. Tüm haftalar ve sınırsız sınav için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>.
+          </p>
+        )}
+        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi() && !ucretsiz} soruluHaftalar={soruluHaftalar} />
       </div>
     );
   }

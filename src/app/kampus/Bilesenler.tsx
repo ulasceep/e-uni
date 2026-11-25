@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import AramaliSecim from "@/components/AramaliSecim";
+import GorselYukleyici from "./GorselYukleyici";
 
 async function islem(govde: unknown): Promise<{ ok: boolean; j: Record<string, unknown> & { hata?: string } }> {
   const r = await fetch("/api/kampus", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(govde) }).catch(() => null);
@@ -132,19 +133,22 @@ export function EnIyiDugmesi({ cevapId, secili }: { cevapId: string; secili: boo
 export function CevapFormu({ gonderiId }: { gonderiId: string }) {
   const router = useRouter();
   const [metin, setMetin] = useState("");
+  const [gorseller, setGorseller] = useState<string[]>([]);
+  const [anahtar, setAnahtar] = useState(0);
   const [bekle, setBekle] = useState(false);
   const [hata, setHata] = useState("");
   return (
     <form className="kart" onSubmit={async (e) => {
       e.preventDefault();
       setBekle(true); setHata("");
-      const { ok, j } = await islem({ islem: "cevap", gonderiId, metin });
-      if (ok) { setMetin(""); router.refresh(); } else setHata(j.hata ?? "Gönderilemedi.");
+      const { ok, j } = await islem({ islem: "cevap", gonderiId, metin, gorseller });
+      if (ok) { setMetin(""); setGorseller([]); setAnahtar((k) => k + 1); router.refresh(); } else setHata(j.hata ?? "Gönderilemedi.");
       setBekle(false);
     }}>
       <label htmlFor="cevap" className="font-bold">Cevap yaz</label>
       <textarea id="cevap" value={metin} onChange={(e) => setMetin(e.target.value.slice(0, 3000))} rows={4} required minLength={2}
         placeholder="Açıklayıcı ve saygılı bir cevap yaz. Çözüm adımlarını göstermek herkese yardımcı olur." className="giris-alani mt-2 resize-y" />
+      <div className="mt-3"><GorselYukleyici key={anahtar} sinir={2} degisti={setGorseller} /></div>
       {hata && <p role="alert" className="mt-2 text-sm text-pembe-koyu">{hata}</p>}
       <div className="mt-3 flex items-center justify-between gap-3">
         <span className="text-xs tabular-nums text-slate-400">{metin.length} / 3000</span>

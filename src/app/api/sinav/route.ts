@@ -3,7 +3,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
 import { dersGetir, sinavKaydet, sonSinavSayisi } from "@/lib/depo";
 import { SinavHatasi, SORU_SAYILARI, SURELER, TIPLER, ZORLUKLAR, sinavOlustur } from "@/lib/sinav";
-import { adminMi, bolumErisimi, erisimVarMi, oturumGetir } from "@/lib/uyelik";
+import { GUNLUK_UCRETSIZ_SINAV, UCRETSIZ_HAFTA, adminMi, bolumErisimi, erisimVarMi, oturumGetir } from "@/lib/uyelik";
 
 export const maxDuration = 300;
 
@@ -19,10 +19,19 @@ const Istek = z.object({
 export async function POST(req: Request) {
   const oturum = await oturumGetir();
   if (!oturum?.profil) return NextResponse.json({ hata: "Giriş yapmalısın." }, { status: 401 });
-  if (!erisimVarMi(oturum)) return NextResponse.json({ hata: "Sınav oluşturmak için aktif üyelik gerekiyor." }, { status: 402 });
-
   const sonuc = Istek.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) return NextResponse.json({ hata: "Sınav ayarları geçersiz." }, { status: 400 });
+
+  // Ücretsiz deneme: üyeliği olmayan öğrenci yalnızca deneme haftasından, günde sınırlı sayıda sınav oluşturur
+  const ucretsiz = !erisimVarMi(oturum);
+  if (ucretsiz) {
+    if (sonuc.data.haftalar.some((h) => h !== UCRETSIZ_HAFTA)) {
+      return NextResponse.json({ hata: `Ücretsiz denemede yalnızca ${UCRETSIZ_HAFTA}. haftadan sınav oluşturabilirsin. Tüm haftalar için üyelik gerekiyor.` }, { status: 402 });
+    }
+    if ((await sonSinavSayisi(oturum.kullaniciId, 24 * 60)) >= GUNLUK_UCRETSIZ_SINAV) {
+      return NextResponse.json({ hata: `Ücretsiz denemede günde ${GUNLUK_UCRETSIZ_SINAV} sınav oluşturabilirsin. Sınırsız sınav için üyelik al.` }, { status: 402 });
+    }
+  }
 
   const ders = await dersGetir(sonuc.data.dersId);
   if (!ders || !bolumErisimi({ ...oturum, profil: oturum.profil }, ders.bolumId)) {
@@ -33,7 +42,7 @@ export async function POST(req: Request) {
   }
 
   try {
-    const sinav = await sinavOlustur({ ...sonuc.data, kullaniciId: oturum.kullaniciId });
+    const sinav = await sinavOlustur({ ...sonuc.data, kullaniciId: oturum.kullaniciId, aiKullan: !ucretsiz });
     await sinavKaydet(sinav);
     return NextResponse.json({ id: sinav.id });
   } catch (e) {

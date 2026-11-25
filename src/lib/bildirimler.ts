@@ -2,12 +2,13 @@ import "server-only";
 import { SINAV_TURLERI, planOlustur } from "./calismaPlani";
 import { defterOzeti } from "./yanlisDefteri";
 import { yeniCevaplar } from "./kampus";
+import { ogrenciDuyurulari } from "./duyurular";
 import { erisimVarMi, oturumGetir, type Oturum } from "./uyelik";
 import { kacGunSonra } from "./zaman";
 
 export type Bildirim = {
   id: string;
-  tur: "sinav" | "plan" | "defter" | "uyelik" | "oneri" | "kampus";
+  tur: "sinav" | "plan" | "defter" | "uyelik" | "oneri" | "kampus" | "duyuru";
   aciliyet: "yuksek" | "orta" | "bilgi";
   baslik: string;
   aciklama: string;
@@ -28,6 +29,10 @@ export async function bildirimleriHesapla(oturum: Oturum): Promise<Bildirim[]> {
         aciklama: "Kaldığın yerden devam etmek için süreni uzat.", href: "/uyelik",
       });
     }
+  }
+  // Yönetimin gönderdiği duyurular (öğrencinin üniversitesine / bölümüne / üyelik durumuna göre)
+  for (const d of await ogrenciDuyurulari(oturum.kullaniciId).catch(() => [])) {
+    liste.push({ id: `duyuru-${d.id}`, tur: "duyuru", aciliyet: "orta", baslik: d.baslik, aciklama: d.metin.slice(0, 140), href: d.href ?? "/panel" });
   }
   // Kampüs: kendi gönderilerine gelen yeni cevaplar (üyelik gerekmez). Yeni cevap gelince kimlik değişir, zil yeniden yanar.
   for (const c of await yeniCevaplar(oturum.kullaniciId).catch(() => [])) {

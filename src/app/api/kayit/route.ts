@@ -2,10 +2,11 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { sql } from "@/lib/db";
 import { bolumGetir } from "@/lib/depo";
+import { belirtectenOturum, cihazKaydet } from "@/lib/oturumlar";
 import { digerBolumMu, istekKaydet, ozelAdGecerliMi, universiteSorunu } from "@/lib/katalogIstek";
 import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
-import { NviHatasi, nviAtlaniyorMu, nviDogrula, tcGecerliMi, tcOzet } from "@/lib/tc";
+import { NviHatasi, NviServisUyumsuz, nviAtlaniyorMu, nviDogrula, nviYabanciDogrula, tcGecerliMi, tcOzet, yabanciKimlikGecerliMi } from "@/lib/tc";
 
 const yil = new Date().getFullYear();
 const isim = z.string().trim().min(2).max(60).regex(/^[\p{L}][\p{L} '.-]*$/u, "Geçersiz karakter");
@@ -23,6 +24,17 @@ const Kayit = z.object({
   kvkk: z.literal(true),
   // "Listede yok" seçenekleri: öğrenci adını kendisi yazar, yönetici kataloğa ekler
   universiteOzel: z.boolean().default(false),
+  // Yabancı uyruklu: yabancı kimlik no (99…) + tam doğum tarihi
+  yabanci: z.boolean().default(false),
+  // Ticari elektronik ileti (duyuru/kampanya e-postası) onayı; isteğe bağlı
+  epostaIzni: z.boolean().default(false),
+  // Kayıt kaynağı (reklam / elçi bağlantısı); yalnızca istatistik için
+  kaynak: z.object({
+    kaynak: z.string().max(100).optional(), ortam: z.string().max(100).optional(), kampanya: z.string().max(100).optional(),
+    ref: z.string().max(100).optional(), yonlendiren: z.string().max(100).optional(), giris: z.string().max(100).optional(),
+  }).optional(),
+  dogumGun: z.number().int().min(1).max(31).optional(),
+  dogumAy: z.number().int().min(1).max(12).optional(),
   bolumOzelAd: z.string().trim().max(120).optional(),
 });
 
@@ -52,7 +64,12 @@ async function kayitIsle(req: Request) {
     return hata(mesajlar[String(alan)] ?? "Formu kontrol et.");
   }
   const v = sonuc.data;
-  if (!tcGecerliMi(v.tc)) return hata("Geçersiz T.C. Kimlik Numarası.");
+  if (v.yabanci) {
+    if (!yabanciKimlikGecerliMi(v.tc)) return hata("Yabancı kimlik numarası 99 ile başlayan 11 haneli bir numara olmalı.");
+    if (!v.dogumGun || !v.dogumAy) return hata("Doğum gününü ve ayını seç.");
+    const t = new Date(Date.UTC(v.dogumYili, v.dogumAy - 1, v.dogumGun));
+    if (t.getUTCDate() !== v.dogumGun) return hata("Doğum tarihini kontrol et.");
+  } else if (!tcGecerliMi(v.tc)) return hata("Geçersiz T.C. Kimlik Numarası.");
   const bolum = await bolumGetir(v.bolumId);
   if (!bolum) return hata("Bölümünü listeden seç.");
   const uniSorun = universiteSorunu(v.universite, v.universiteOzel);
@@ -64,15 +81,23 @@ async function kayitIsle(req: Request) {
   const ozet = tcOzet(v.tc);
   const db = sql();
   const [var_] = await db`select 1 from profiller where tc_ozet = ${ozet}`;
-  if (var_) return hata("Bu T.C. Kimlik Numarası ile zaten bir hesap var. Giriş yapmayı dene.", 409);
+  if (var_) return hata(`Bu ${v.yabanci ? "kimlik numarası" : "T.C. Kimlik Numarası"} ile zaten bir hesap var. Giriş yapmayı dene.`, 409);
 
+  // Yabancı kimlik servisi beklenmedik yanıt verirse kayıt engellenmez, yönetici kontrolüne düşer
+  let kimlikInceleme = false;
   if (!nviAtlaniyorMu()) try {
-    if (!(await nviDogrula({ tc: v.tc, ad: v.ad, soyad: v.soyad, dogumYili: v.dogumYili }))) {
-      return hata("Kimlik bilgileri doğrulanamadı. Ad, soyad (kimlikteki gibi), doğum yılı ve TC numarasını kontrol et.");
+    const dogru = v.yabanci
+      ? await nviYabanciDogrula({ kimlikNo: v.tc, ad: v.ad, soyad: v.soyad, gun: v.dogumGun!, ay: v.dogumAy!, yil: v.dogumYili })
+      : await nviDogrula({ tc: v.tc, ad: v.ad, soyad: v.soyad, dogumYili: v.dogumYili });
+    if (!dogru) {
+      return hata(v.yabanci
+        ? "Kimlik bilgileri doğrulanamadı. Ad, soyad (kimlik kartındaki gibi), doğum tarihi ve yabancı kimlik numarasını kontrol et."
+        : "Kimlik bilgileri doğrulanamadı. Ad, soyad (kimlikteki gibi), doğum yılı ve TC numarasını kontrol et.");
     }
   } catch (e) {
-    if (e instanceof NviHatasi) return hata(e.message, 503);
-    throw e;
+    if (e instanceof NviServisUyumsuz) { console.error(e.message); kimlikInceleme = true; }
+    else if (e instanceof NviHatasi) return hata(e.message, 503);
+    else throw e;
   }
 
   const supabase = await supabaseSunucu();
@@ -99,6 +124,9 @@ async function kayitIsle(req: Request) {
       values (${kullaniciId}, ${v.ad}, ${v.soyad}, ${ozet}, ${v.dogumYili}, ${v.universite}, ${v.bolumId}, ${v.sinif}, now())`;
     // Listede olmayan üniversite / bölüm yöneticinin listesine düşer; kayıt bekletilmez.
     // (Güncelleme SQL'i henüz kurulmamışsa kayıt yine de tamamlanır.)
+    if (v.epostaIzni) await db`update profiller set eposta_izni = now() where id = ${kullaniciId}`.catch((e) => console.error("eposta izni:", e));
+    if (v.kaynak && Object.keys(v.kaynak).length) await db`update profiller set kaynak = ${db.json(v.kaynak)} where id = ${kullaniciId}`.catch((e) => console.error("kaynak:", e));
+    if (v.yabanci) await db`update profiller set yabanci = true, kimlik_inceleme = ${kimlikInceleme} where id = ${kullaniciId}`.catch((e) => console.error("yabanci:", e));
     if (ozelBolum) await db`update profiller set bolum_ozel_ad = ${v.bolumOzelAd!} where id = ${kullaniciId}`.catch((e) => console.error("bolum_ozel_ad:", e));
     if (v.universiteOzel && universiteSorunu(v.universite, false)) await istekKaydet(db, kullaniciId, { tur: "universite", ad: v.universite }).catch((e) => console.error("katalog isteği:", e));
     if (ozelBolum) await istekKaydet(db, kullaniciId, { tur: "bolum", ad: v.bolumOzelAd!, duzey: bolum.duzey, universite: v.universite }).catch((e) => console.error("katalog isteği:", e));
@@ -111,5 +139,6 @@ async function kayitIsle(req: Request) {
     return hata("Kayıt şu an tamamlanamadı, tekrar dene.", 500);
   }
 
+  if (data.session) await cihazKaydet(kullaniciId, belirtectenOturum(data.session.access_token), req.headers.get("user-agent")).catch(() => undefined);
   return NextResponse.json({ durum: data.session ? "giris" : "eposta" });
 }

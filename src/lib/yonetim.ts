@@ -83,3 +83,17 @@ export async function odemeler(p: { durum?: string; sayfa: number; boyut: number
     order by o.olusturulma desc limit ${p.boyut} offset ${(p.sayfa - 1) * p.boyut}`;
   return { satirlar, toplam: satirlar[0]?.toplam ?? 0 };
 }
+
+/** Son N günde kayıtların geldiği kaynaklar ve bunlardan kaçının ücretli üye olduğu */
+export async function kayitKaynaklari(gun = 30): Promise<{ kaynak: string; kayit: number; uye: number }[]> {
+  return sql()<{ kaynak: string; kayit: number; uye: number }[]>`
+    select
+      coalesce(nullif(p.kaynak->>'kaynak', ''), case when p.kaynak->>'ref' is not null then 'ref: ' || (p.kaynak->>'ref') end,
+               nullif(p.kaynak->>'yonlendiren', ''), 'doğrudan / bilinmiyor')
+        || coalesce(' · ' || nullif(p.kaynak->>'kampanya', ''), '') as kaynak,
+      count(*)::int as kayit,
+      count(*) filter (where exists (select 1 from uyelikler u where u.kullanici_id = p.id and u.odeme_oid is not null))::int as uye
+    from profiller p
+    where p.olusturulma > now() - make_interval(days => ${gun}) and p.rol <> 'admin'
+    group by 1 order by 2 desc limit 30`;
+}

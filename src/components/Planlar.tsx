@@ -4,7 +4,7 @@ import { tlYaz } from "@/lib/uyelik";
 
 const ortak = ["Bölümündeki tüm dersler", "Haftalık müfredat", "Sınırsız örnek vize & final", "Kişisel çalışma asistanı", "İlerleme takibi", "Konu notları"];
 
-export default function Planlar({ paketler, hedef }: { paketler: Paket[]; hedef: (paketId: string) => string }) {
+export default function Planlar({ paketler, hedef, kapali = false }: { paketler: Paket[]; hedef: (paketId: string) => string; kapali?: boolean }) {
   if (!paketler.length) return <p className="text-center text-slate-600">Şu an satışta paket yok.</p>;
   return (
     <div className={`grid gap-6 ${paketler.length === 1 ? "mx-auto max-w-md" : paketler.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
@@ -23,7 +23,11 @@ export default function Planlar({ paketler, hedef }: { paketler: Paket[]; hedef:
             <ul className="mt-5 flex-1 space-y-2 text-sm">
               {ortak.map((o) => <li key={o} className="flex gap-2"><span className="text-nane-koyu">✓</span>{o}</li>)}
             </ul>
-            <Link href={hedef(p.id)} className={`${p.oneCikan ? "btn-ana" : "btn-cerceve"} mt-6 w-full`}>{p.ad} al</Link>
+            {kapali ? (
+              <span aria-disabled className="btn-cerceve mt-6 w-full cursor-not-allowed opacity-60">Yakında satışta</span>
+            ) : (
+              <Link href={hedef(p.id)} className={`${p.oneCikan ? "btn-ana" : "btn-cerceve"} mt-6 w-full`}>{p.ad} al</Link>
+            )}
           </div>
         );
       })}

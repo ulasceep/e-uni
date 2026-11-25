@@ -25,7 +25,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
         { href: "/kampus", ad: "Kampüs" },
         ...(kullanici.admin ? [{ href: "/admin", ad: "Yönetim" }] : []),
       ]
-    : [{ href: "/uyelik", ad: "Üyelik" }];
+    : [{ href: "/rehber", ad: "Ders rehberi" }, { href: "/uyelik", ad: "Üyelik" }];
 
   const linkSinif = (href: string, mobil = false) =>
     `${mobil ? "block rounded-2xl px-4 py-2.5" : "rounded-full px-3.5 py-2 text-[15px]"} font-semibold transition ${aktif(href) ? "bg-mavi-100 text-mavi-700" : "text-slate-600 hover:bg-mavi-50 hover:text-mavi-700"}`;

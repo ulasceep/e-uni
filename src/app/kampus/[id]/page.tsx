@@ -6,6 +6,7 @@ import { gonderiGetir, GIZLEME_ESIGI, KAMPUS_TURLERI, SINAV_ADLARI, SORU_TIPLERI
 import { adminMi, girisGerekli } from "@/lib/uyelik";
 import { CevapFormu, EnIyiDugmesi, SikayetDugmesi, SilDugmesi, YildizPuani } from "../Bilesenler";
 import { YazarSatiri } from "../GonderiKarti";
+import GorselIzgarasi from "../GorselIzgarasi";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Kampüs · e-üni" };
@@ -44,7 +45,7 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
           {g.cozuldu && <span className="etiket bg-nane text-nane-koyu">✓ Çözüldü</span>}
         </div>
         <h1 className="baslik mt-3 text-2xl sm:text-3xl">{g.baslik}</h1>
-        <div className="mt-2"><YazarSatiri ad={g.yazar.ad} sinif={g.yazar.sinif} tarih={g.olusturulma} /></div>
+        <div className="mt-2"><YazarSatiri ad={g.yazar.ad} sinif={g.yazar.sinif} tarih={g.olusturulma} dogrulanmis={g.yazar.dogrulanmis} /></div>
 
         {sinavBilgisi.length > 0 && (
           <dl className="mt-5 grid gap-3 rounded-2xl bg-seftali/40 p-4 text-sm sm:grid-cols-2">
@@ -52,6 +53,7 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
           </dl>
         )}
         <p className="mt-5 whitespace-pre-line break-words leading-relaxed text-slate-700">{g.metin}</p>
+        <GorselIzgarasi idler={g.gorseller} />
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-mavi-100 pt-4">
           <YildizPuani hedefId={g.id} ortalama={g.puan.ortalama} sayi={g.puan.sayi} benim={g.puan.benim} kendi={g.benimMi} />
@@ -70,8 +72,9 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
             <li key={c.id} className={`kart p-5 ${c.enIyi ? "ring-2 ring-nane-koyu/40" : ""} ${c.gizli ? "opacity-60" : ""}`}>
               {c.enIyi && <p className="mb-2 text-xs font-bold text-nane-koyu">✓ Soruyu soranın seçtiği en iyi cevap</p>}
               {c.gizli && <p className="mb-2 text-xs font-bold text-pembe-koyu">Şikayet nedeniyle gizlendi</p>}
-              <YazarSatiri ad={c.yazar.ad} sinif={c.yazar.sinif} tarih={c.olusturulma} />
+              <YazarSatiri ad={c.yazar.ad} sinif={c.yazar.sinif} tarih={c.olusturulma} dogrulanmis={c.yazar.dogrulanmis} />
               <p className="mt-3 whitespace-pre-line break-words text-slate-700">{c.metin}</p>
+              <GorselIzgarasi idler={c.gorseller} kucuk />
               <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
                 <span className="flex flex-wrap items-center gap-2">
                   <YildizPuani kucuk hedefId={c.id} ortalama={c.puan.ortalama} sayi={c.puan.sayi} benim={c.puan.benim} kendi={c.benimMi} />

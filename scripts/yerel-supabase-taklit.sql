@@ -13,3 +13,13 @@ create table if not exists auth.users (
   email_confirmed_at timestamptz,
   created_at timestamptz not null default now()
 );
+-- Supabase Auth oturumları (gerçek tablodaki sütunların bu projede kullanılanları)
+create table if not exists auth.sessions (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now(),
+  refreshed_at timestamp,
+  user_agent text,
+  ip inet
+);

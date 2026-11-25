@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import Yol from "@/components/Yol";
 import NotGosterici, { notBasliklari } from "@/components/NotGosterici";
 import DersVideolari from "@/components/DersVideosu";
 import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
-import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
+import { bolumErisimi, haftaErisimi, profilGerekli } from "@/lib/uyelik";
 import OkumaKaydi from "./OkumaKaydi";
 
 export const dynamic = "force-dynamic";
@@ -22,7 +22,9 @@ export async function generateMetadata({ params }: P) {
 export default async function DersNotu({ params }: P) {
   const { bolum: bolumId, ders: dersId, hafta: haftaMetni } = await params;
   const no = Number(haftaMetni);
-  const oturum = await uyelikGerekli(`/dersler/${bolumId}/${dersId}/hafta/${haftaMetni}`);
+  const oturum = await profilGerekli(`/dersler/${bolumId}/${dersId}/hafta/${haftaMetni}`);
+  // Üyeliği olmayan öğrenci yalnızca ücretsiz deneme haftasını okuyabilir
+  if (!haftaErisimi(oturum, no)) redirect("/uyelik?gerekli=1");
   const [bolum, ders, mufredat, sayilar] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId), mufredatGetir(dersId), haftaSoruSayilari(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id) || !mufredat) notFound();
   const hafta = mufredat.haftalar.find((h) => h.hafta === no);

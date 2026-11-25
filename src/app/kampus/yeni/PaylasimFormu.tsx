@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import AramaliSecim from "@/components/AramaliSecim";
+import GorselYukleyici from "../GorselYukleyici";
 
 const YER_TUTUCU: Record<string, [string, string]> = {
   soru: ["ör. Rekürsif fonksiyonun zaman karmaşıklığı nasıl bulunur?", "Takıldığın yeri, denediğin çözümü ve sorunun tamamını yaz."],
@@ -24,6 +25,7 @@ export default function PaylasimFormu({ kanallar, ilkDers, ilkTur, turler, sinav
   const [hoca, setHoca] = useState("");
   const [secTipler, setSecTipler] = useState<string[]>([]);
   const [konular, setKonular] = useState("");
+  const [gorseller, setGorseller] = useState<string[]>([]);
   const [bekle, setBekle] = useState(false);
   const [hata, setHata] = useState("");
 
@@ -34,7 +36,7 @@ export default function PaylasimFormu({ kanallar, ilkDers, ilkTur, turler, sinav
       setBekle(true); setHata("");
       const r = await fetch("/api/kampus", {
         method: "POST", headers: { "content-type": "application/json" },
-        body: JSON.stringify({ islem: "gonderi", tur, dersId: ders, baslik, metin, ek: tur === "sinav" ? { sinav: sinav || undefined, donem, hoca: hoca || undefined, tipler: secTipler, konular: konular || undefined } : {} }),
+        body: JSON.stringify({ islem: "gonderi", tur, dersId: ders, baslik, metin, ek: tur === "sinav" ? { sinav: sinav || undefined, donem, hoca: hoca || undefined, tipler: secTipler, konular: konular || undefined } : {}, gorseller }),
       }).catch(() => null);
       const j = await r?.json().catch(() => null);
       if (r?.ok && j?.id) { router.push(`/kampus/${j.id}`); router.refresh(); }
@@ -104,6 +106,10 @@ export default function PaylasimFormu({ kanallar, ilkDers, ilkTur, turler, sinav
           <label htmlFor="metin" className="text-sm font-semibold">Açıklama</label>
           <textarea id="metin" required minLength={10} rows={7} value={metin} onChange={(e) => setMetin(e.target.value.slice(0, 5000))} placeholder={YER_TUTUCU[tur][1]} className="giris-alani mt-1 resize-y" />
           <p className="mt-1 text-right text-xs tabular-nums text-slate-400">{metin.length} / 5000</p>
+        </div>
+        <div>
+          <p className="text-sm font-semibold">Fotoğraf <span className="font-normal text-slate-500">(isteğe bağlı: soru, defter ya da tahta fotoğrafı)</span></p>
+          <div className="mt-2"><GorselYukleyici sinir={4} degisti={setGorseller} /></div>
         </div>
       </div>
 

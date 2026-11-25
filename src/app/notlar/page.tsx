@@ -1,14 +1,14 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { mufredatGetir, mufredatliDersIdleri, tumBolumler, tumDersler } from "@/lib/depo";
-import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
+import { bolumErisimi, haftaErisimi, profilGerekli } from "@/lib/uyelik";
 import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Ders notları · e-üni", robots: { index: false } };
 
 export default async function Notlar() {
-  const oturum = await uyelikGerekli("/notlar");
+  const oturum = await profilGerekli("/notlar");
   const [dersler, bolumler, hazir] = await Promise.all([tumDersler(), tumBolumler(), mufredatliDersIdleri()]);
   const erisilen = dersler.filter((d) => hazir.has(d.id) && bolumErisimi(oturum, d.bolumId));
   const liste = (
@@ -49,10 +49,10 @@ export default async function Notlar() {
               <ul className="mt-3 space-y-1.5">
                 {notlu.map((h) => (
                   <li key={h.hafta}>
-                    <Link href={`/dersler/${d.bolumId}/${d.id}/hafta/${h.hafta}`} className="flex items-center gap-3 rounded-2xl p-2 transition hover:bg-mavi-50">
+                    <Link href={haftaErisimi(oturum, h.hafta) ? `/dersler/${d.bolumId}/${d.id}/hafta/${h.hafta}` : "/uyelik"} className="flex items-center gap-3 rounded-2xl p-2 transition hover:bg-mavi-50">
                       <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-xl text-xs font-extrabold ${h.hafta <= 7 ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>{h.hafta}</span>
                       <span className="font-semibold">{h.baslik}</span>
-                      <span className="ml-auto text-sm font-bold text-mavi-600">Oku →</span>
+                      <span className="ml-auto text-sm font-bold text-mavi-600">{haftaErisimi(oturum, h.hafta) ? "Oku →" : "🔒"}</span>
                     </Link>
                   </li>
                 ))}

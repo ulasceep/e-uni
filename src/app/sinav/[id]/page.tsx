@@ -2,7 +2,7 @@ import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { dersGetir, sinavGetir } from "@/lib/depo";
 import { acikSoru, sinavSorulari } from "@/lib/sinav";
-import { uyelikGerekli } from "@/lib/uyelik";
+import { profilGerekli } from "@/lib/uyelik";
 import SinavEkrani from "./SinavEkrani";
 
 export const dynamic = "force-dynamic";
@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Sınav · e-üni", robots: { index: 
 
 export default async function SinavSayfasi({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const oturum = await uyelikGerekli(`/sinav/${id}`);
+  const oturum = await profilGerekli(`/sinav/${id}`);
   const sinav = await sinavGetir(id);
   if (!sinav || sinav.kullaniciId !== oturum.kullaniciId) notFound();
   if (sinav.durum === "bitti") redirect(`/sinav/${id}/sonuc`);

@@ -1,12 +1,17 @@
 import type { MetadataRoute } from "next";
+import { rehberAdresleri, siteAdresi } from "@/lib/rehber";
 
-const site = process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+// Ders rehberi sayfaları veritabanından üretildiği için her istekte hesaplanır
+export const dynamic = "force-dynamic";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const site = siteAdresi();
+  const rehber = await rehberAdresleri().catch(() => []);
   return [
     { url: `${site}/`, changeFrequency: "weekly", priority: 1 },
     { url: `${site}/uyelik`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${site}/kayit`, changeFrequency: "monthly", priority: 0.6 },
+    ...rehber.map((y) => ({ url: `${site}${y}`, changeFrequency: "weekly" as const, priority: y === "/rehber" ? 0.8 : 0.6 })),
     { url: `${site}/kvkk`, changeFrequency: "yearly", priority: 0.2 },
     { url: `${site}/sozlesme`, changeFrequency: "yearly", priority: 0.2 },
   ];

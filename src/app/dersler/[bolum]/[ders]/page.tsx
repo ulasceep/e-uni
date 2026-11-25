@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
-import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
+import { bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import HaftaSecici from "./HaftaSecici";
 
 export const dynamic = "force-dynamic";
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: P) {
 export default async function DersSayfasi({ params, searchParams }: P) {
   const { bolum: bolumId, ders: dersId } = await params;
   const istenenHafta = Number((await searchParams).hafta) || undefined;
-  const oturum = await uyelikGerekli(`/dersler/${bolumId}/${dersId}`);
+  const oturum = await profilGerekli(`/dersler/${bolumId}/${dersId}`);
   const [bolum, ders] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id)) notFound();
   const [mufredat, sayilar] = await Promise.all([mufredatGetir(ders.id), haftaSoruSayilari(ders.id)]);
@@ -45,7 +45,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-lila-koyu" /> Vize dönemi</span>
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-seftali-koyu" /> Final dönemi</span>
             </div>
-            <HaftaSecici dersId={ders.id} dersHref={`/dersler/${bolum.id}/${ders.id}`} haftalar={mufredat.haftalar.map(({ not, ...h }) => ({ ...h, notVar: Boolean(not) }))} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} soruluHaftalar={soruluHaftalar} />
+            <HaftaSecici dersId={ders.id} dersHref={`/dersler/${bolum.id}/${ders.id}`} haftalar={mufredat.haftalar.map(({ not, ...h }) => ({ ...h, notVar: Boolean(not) }))} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} soruluHaftalar={soruluHaftalar} ucretsizHafta={erisimVarMi(oturum) ? null : UCRETSIZ_HAFTA} />
           </>
         ) : (
           <div className="kart">

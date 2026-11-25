@@ -3,7 +3,7 @@ import { z } from "zod";
 import { sinavBitir, sinavGetir } from "@/lib/depo";
 import { puanla, sinavSorulari } from "@/lib/sinav";
 import { defteriGuncelle } from "@/lib/yanlisDefteri";
-import { oturumGetir } from "@/lib/uyelik";
+import { erisimVarMi, oturumGetir } from "@/lib/uyelik";
 
 export const maxDuration = 300;
 
@@ -26,7 +26,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
 
   const gecerliIdler = new Set(sinav.soruIdleri);
   const cevaplar = sonuc.data.cevaplar.filter((c) => gecerliIdler.has(c.soruId));
-  const { sonuclar, not } = await puanla(sinav, cevaplar);
+  const { sonuclar, not } = await puanla(sinav, cevaplar, erisimVarMi(oturum));
   const bitirildi = await sinavBitir(id, { cevaplar, sonuclar, gecTeslimToleransMs: 2 * 60_000, ekNot: not });
   // Yanlış defteri güncellenir; bir hata sınav teslimini bozmaz
   if (bitirildi) {

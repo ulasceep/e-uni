@@ -3,6 +3,7 @@ import { cache } from "react";
 import { redirect } from "next/navigation";
 import { sql } from "./db";
 import { supabaseSunucu } from "./supabase/sunucu";
+import { oturumGecerliMi } from "./oturumlar";
 
 export const tlYaz = (kurus: number) => (kurus / 100).toLocaleString("tr-TR", { minimumFractionDigits: 0, maximumFractionDigits: 2 }) + " ₺";
 
@@ -32,25 +33,50 @@ export async function kullaniciOturumu(id: string, eposta = ""): Promise<Oturum>
   };
 }
 
-/** Mevcut isteğin oturumu (istek başına bir kez hesaplanır) */
-export const oturumGetir = cache(async (): Promise<Oturum | null> => {
-  if (!process.env.NEXT_PUBLIC_SUPABASE_URL) return null;
+/**
+ * Mevcut isteğin oturumu (istek başına bir kez hesaplanır).
+ * sonlandi: belirteç geçerli ama oturum başka bir cihazdan girişle kapatılmış (en fazla 2 cihaz kuralı).
+ */
+export const oturumDurumu = cache(async (): Promise<{ oturum: Oturum | null; sonlandi: boolean; oturumId: string | null }> => {
+  if (!process.env.NEXT_PUBLIC_SUPABASE_URL) return { oturum: null, sonlandi: false, oturumId: null };
   const supabase = await supabaseSunucu();
   // İmza yerel doğrulanır (bkz. middleware); kullanıcı kimliği ve e-posta token içinden okunur
   const { data } = await supabase.auth.getClaims();
   const id = data?.claims?.sub;
-  if (!id) return null;
-  return kullaniciOturumu(id, typeof data.claims.email === "string" ? data.claims.email : "");
+  if (!id) return { oturum: null, sonlandi: false, oturumId: null };
+  const oturumId = typeof data.claims.session_id === "string" ? data.claims.session_id : null;
+  const [oturum, gecerli] = await Promise.all([
+    kullaniciOturumu(id, typeof data.claims.email === "string" ? data.claims.email : ""),
+    // Oturum tablosuna erişilemezse (beklenmedik durum) kullanıcı dışarıda bırakılmaz
+    oturumId ? oturumGecerliMi(oturumId).catch(() => true) : Promise.resolve(true),
+  ]);
+  if (!gecerli && oturum.profil?.rol !== "admin") return { oturum: null, sonlandi: true, oturumId };
+  return { oturum, sonlandi: false, oturumId };
 });
+
+export const oturumGetir = cache(async (): Promise<Oturum | null> => (await oturumDurumu()).oturum);
 
 export const adminMi = (o: Oturum | null) => o?.profil?.rol === "admin";
 /** Admin her şeye erişir; öğrenci aktif üyelik ister */
 export const erisimVarMi = (o: Oturum | null) => Boolean(o?.profil && (o.uyelik.aktif || adminMi(o)));
 
+/** Ücretsiz deneme: üyeliği olmayan kayıtlı öğrenciler her dersin bu haftasının konu anlatımını ve testlerini kullanabilir */
+export const UCRETSIZ_HAFTA = 1;
+/** Üyeliği olmayan öğrencinin günde oluşturabileceği ücretsiz deneme sınavı */
+export const GUNLUK_UCRETSIZ_SINAV = 3;
+export const haftaErisimi = (o: Oturum | null, hafta: number) => erisimVarMi(o) || (Boolean(o?.profil) && hafta === UCRETSIZ_HAFTA);
+
+/** Profili olan (kayıtlı) öğrenci ister; üyelik şartı aramaz (ücretsiz deneme sayfaları) */
+export async function profilGerekli(sonra = "/panel"): Promise<Oturum & { profil: Profil }> {
+  const o = await girisGerekli(sonra);
+  if (!o.profil) redirect("/giris?hata=profil");
+  return o as Oturum & { profil: Profil };
+}
+
 /** Sayfa korumaları (Server Component) */
 export async function girisGerekli(sonra = "/panel"): Promise<Oturum> {
-  const o = await oturumGetir();
-  if (!o) redirect(`/giris?sonra=${encodeURIComponent(sonra)}`);
+  const { oturum: o, sonlandi } = await oturumDurumu();
+  if (!o) redirect(`/giris?${sonlandi ? "neden=cihaz&" : ""}sonra=${encodeURIComponent(sonra)}`);
   return o;
 }
 

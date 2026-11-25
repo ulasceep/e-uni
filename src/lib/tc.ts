@@ -62,3 +62,42 @@ export async function nviDogrula(p: { tc: string; ad: string; soyad: string; dog
   if (!yanit.ok || !eslesme) throw new NviHatasi("Kimlik doğrulama servisi beklenmeyen bir yanıt verdi. Lütfen tekrar deneyin.");
   return eslesme[1].toLowerCase() === "true";
 }
+
+/** Yabancı kimlik numarası: 11 hane, 99 ile başlar (asıl doğrulamayı NVİ yapar) */
+export const yabanciKimlikGecerliMi = (no: string) => /^99[0-9]{9}$/.test(no);
+
+/** Servis tanımı beklenenden farklıysa (adres değişmiş, yanıt biçimi farklı) fırlatılır: kayıt elle incelemeye düşer */
+export class NviServisUyumsuz extends Error {}
+
+/**
+ * NVİ yabancı kimlik doğrulama servisi (KPSPublicYabanciDogrula). Kimlik no + ad + soyad + tam doğum tarihi eşleşirse true.
+ * NVİ_YABANCI_SERVIS_URL ile adres değiştirilebilir.
+ */
+export async function nviYabanciDogrula(p: { kimlikNo: string; ad: string; soyad: string; gun: number; ay: number; yil: number }): Promise<boolean> {
+  const url = process.env.NVI_YABANCI_SERVIS_URL || "https://tckimlik.nvi.gov.tr/Service/KPSPublicYabanciDogrula.asmx";
+  const govde =
+    `<?xml version="1.0" encoding="utf-8"?>` +
+    `<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">` +
+    `<soap:Body><YabanciKimlikNoDogrula xmlns="http://tckimlik.nvi.gov.tr/WS">` +
+    `<KimlikNo>${xmlKacis(p.kimlikNo)}</KimlikNo>` +
+    `<Ad>${xmlKacis(p.ad.toLocaleUpperCase("tr-TR"))}</Ad>` +
+    `<Soyad>${xmlKacis(p.soyad.toLocaleUpperCase("tr-TR"))}</Soyad>` +
+    `<DogumGun>${p.gun}</DogumGun><DogumAy>${p.ay}</DogumAy><DogumYil>${p.yil}</DogumYil>` +
+    `</YabanciKimlikNoDogrula></soap:Body></soap:Envelope>`;
+  let yanit: Response;
+  try {
+    yanit = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "text/xml; charset=utf-8", SOAPAction: '"http://tckimlik.nvi.gov.tr/WS/YabanciKimlikNoDogrula"' },
+      body: govde,
+      signal: AbortSignal.timeout(10_000),
+      cache: "no-store",
+    });
+  } catch {
+    throw new NviHatasi("Kimlik doğrulama servisine ulaşılamadı. Lütfen biraz sonra tekrar deneyin.");
+  }
+  const metin = await yanit.text();
+  const eslesme = metin.match(/<YabanciKimlikNoDogrulaResult>\s*(true|false)\s*<\/YabanciKimlikNoDogrulaResult>/i);
+  if (!eslesme) throw new NviServisUyumsuz(`NVİ yabancı kimlik servisi beklenmeyen yanıt (${yanit.status})`);
+  return eslesme[1].toLowerCase() === "true";
+}

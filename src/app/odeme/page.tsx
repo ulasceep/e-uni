@@ -1,6 +1,8 @@
 import { redirect } from "next/navigation";
 import type { Metadata } from "next";
-import { bolumGetir, hazirBolumIdleri } from "@/lib/depo";
+import Link from "next/link";
+import { bolumGetir } from "@/lib/depo";
+import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
 import { paketGetir } from "@/lib/paketler";
 import { paytrHazirMi } from "@/lib/paytr";
 import { girisGerekli, tlYaz } from "@/lib/uyelik";
@@ -16,13 +18,22 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
   const oturum = await girisGerekli(`/odeme?plan=${p.id}`);
   if (!oturum.profil) redirect("/giris?hata=profil");
   const bolum = await bolumGetir(oturum.profil.bolumId);
-  const icerikHazir = bolum ? (await hazirBolumIdleri().catch(() => new Set<string>())).has(bolum.id) : false;
+  const satisAcik = oturum.profil.rol === "admin" || (bolum ? (await satisAcikMi(bolum.id)).acik : false);
 
   return (
     <div className="kapsayici max-w-4xl py-12">
       <h1 className="baslik text-4xl">Ödeme</h1>
       <div className="mt-8 grid gap-6 md:grid-cols-[1fr_300px]">
-        <OdemeFormu plan={p.id} hazir={paytrHazirMi()} />
+        {satisAcik ? (
+          <OdemeFormu plan={p.id} hazir={paytrHazirMi()} />
+        ) : (
+          <div className="kart text-center">
+            <p className="text-4xl">🛠️</p>
+            <p className="mt-2 text-lg font-bold">Bölümün için satış henüz açılmadı</p>
+            <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">{SATIS_KAPALI_MESAJI}</p>
+            <Link href="/kampus" className="btn-ana mt-4">Kampüs&apos;e git</Link>
+          </div>
+        )}
         <aside className="kart h-fit">
           <p className="font-bold">Sipariş özeti</p>
           <dl className="mt-3 space-y-1.5 text-sm">
@@ -34,9 +45,6 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
             <span className="font-bold">Toplam</span><span className="text-2xl font-extrabold">{tlYaz(p.fiyatKurus)}</span>
           </div>
           <p className="mt-1 text-xs text-slate-500">KDV dahil</p>
-          {!icerikHazir && (
-            <p className="mt-3 rounded-2xl bg-limon px-3 py-2 text-xs text-limon-koyu">Bölümünün ders içerikleri henüz hazırlanıyor. Şimdilik e-üni Asistan ile kendi notlarından çalışabilirsin.</p>
-          )}
           {oturum.uyelik.aktif && oturum.uyelik.bitis && (
             <p className="mt-3 rounded-2xl bg-nane px-3 py-2 text-xs text-nane-koyu">Mevcut üyeliğin {new Date(oturum.uyelik.bitis).toLocaleDateString("tr-TR")} tarihinde bitiyor; bu paket onun ardına eklenecek.</p>
           )}

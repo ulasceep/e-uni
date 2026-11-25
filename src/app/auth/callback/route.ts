@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
 import { guvenliYol } from "@/lib/guvenliYol";
+import { belirtectenOturum, cihazKaydet, oturumSiniriUygula } from "@/lib/oturumlar";
 
 // E-posta doğrulama ve şifre sıfırlama bağlantıları buraya döner
 export async function GET(req: Request) {
@@ -9,8 +10,15 @@ export async function GET(req: Request) {
   const sonra = guvenliYol(url.searchParams.get("sonra"));
   if (kod) {
     const supabase = await supabaseSunucu();
-    const { error } = await supabase.auth.exchangeCodeForSession(kod);
-    if (!error) return NextResponse.redirect(new URL(sonra, url.origin));
+    const { data, error } = await supabase.auth.exchangeCodeForSession(kod);
+    if (!error) {
+      if (data.user) {
+        const sid = belirtectenOturum(data.session?.access_token);
+        await oturumSiniriUygula(data.user.id, sid).catch(() => 0);
+        await cihazKaydet(data.user.id, sid, req.headers.get("user-agent")).catch(() => undefined);
+      }
+      return NextResponse.redirect(new URL(sonra, url.origin));
+    }
   }
   return NextResponse.redirect(new URL("/giris?hata=baglanti", url.origin));
 }

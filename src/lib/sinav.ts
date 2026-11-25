@@ -46,6 +46,8 @@ export type SinavIstegi = {
   sayi: number;
   sureDk: number;
   tipler: SoruTipi[];
+  /** false: yalnızca hazır soru havuzu kullanılır (ücretsiz denemede yapay zeka maliyeti oluşmaz) */
+  aiKullan?: boolean;
 };
 
 export async function sinavOlustur(istek: SinavIstegi): Promise<Sinav> {
@@ -69,7 +71,7 @@ export async function sinavOlustur(istek: SinavIstegi): Promise<Sinav> {
   const notlar: string[] = [];
 
   // Eksik haftalar için AI ile havuzu doldur
-  if (aiHazirMi()) {
+  if (aiHazirMi() && istek.aiKullan !== false) {
     for (let tur = 0; tur < 2; tur++) {
       const eksik = haftalar.filter((h) => havuz.filter((s) => uygun(s, h, true)).length < (kota.get(h) ?? 0));
       if (!eksik.length) break;
@@ -151,7 +153,7 @@ export async function sinavSorulari(sinav: Sinav): Promise<Soru[]> {
 }
 
 /** Cevapları puanlar. Klasik sorular AI ile (yoksa puansız) değerlendirilir. */
-export async function puanla(sinav: Sinav, cevaplar: Cevap[]): Promise<{ sonuclar: SoruSonucu[]; not?: string }> {
+export async function puanla(sinav: Sinav, cevaplar: Cevap[], aiKullan = true): Promise<{ sonuclar: SoruSonucu[]; not?: string }> {
   const ders = await dersGetir(sinav.dersId);
   const sorular = await sinavSorulari(sinav);
   const cevapHarita = new Map(cevaplar.map((c) => [c.soruId, c]));
@@ -174,8 +176,10 @@ export async function puanla(sinav: Sinav, cevaplar: Cevap[]): Promise<{ sonucla
       }
     }
     if (doluOlanlar.length) {
-      if (!aiHazirMi() || !ders) {
-        not = "AI bağlı olmadığı için klasik sorular puanlanamadı; örnek cevapla kendin karşılaştır.";
+      if (!aiHazirMi() || !ders || !aiKullan) {
+        not = !aiKullan
+          ? "Klasik soruların yapay zeka ile puanlanması üyelikle açılır; şimdilik örnek cevapla kendin karşılaştır."
+          : "AI bağlı olmadığı için klasik sorular puanlanamadı; örnek cevapla kendin karşılaştır.";
         for (const s of doluOlanlar) Object.assign(sonuclar.find((x) => x.soruId === s.id)!, { puanlanmadi: true, geriBildirim: "AI değerlendirmesi yapılamadı." });
       } else {
         try {

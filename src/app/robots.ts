@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export default function robots(): MetadataRoute.Robots {
   if (process.env.SITE_SIFRESI || process.env.SITE_KAPALI === "1") return { rules: { userAgent: "*", disallow: "/" } };
   return {
-    rules: { userAgent: "*", allow: ["/", "/uyelik", "/kvkk", "/sozlesme"], disallow: ["/api/", "/admin", "/panel", "/sinav", "/profil", "/odeme"] },
+    rules: { userAgent: "*", allow: ["/", "/uyelik", "/rehber", "/kvkk", "/sozlesme"], disallow: ["/api/", "/admin", "/panel", "/sinav", "/profil", "/odeme"] },
     sitemap: `${site}/sitemap.xml`,
   };
 }

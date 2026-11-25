@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import Planlar from "@/components/Planlar";
-import { bolumGetir, hazirBolumIdleri } from "@/lib/depo";
+import { bolumGetir } from "@/lib/depo";
+import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
 import { oturumGetir } from "@/lib/uyelik";
 import { aktifPaketler } from "@/lib/paketler";
 
@@ -22,7 +23,8 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
   const { gerekli } = await searchParams;
   const [oturum, paketler] = await Promise.all([oturumGetir(), aktifPaketler()]);
   const bolum = oturum?.profil ? await bolumGetir(oturum.profil.bolumId) : undefined;
-  const icerikHazir = bolum ? (await hazirBolumIdleri().catch(() => new Set<string>())).has(bolum.id) : true;
+  // Yönetici her zaman satın alabilir (deneme için); öğrencide bölümün satış durumu geçerli
+  const satisAcik = !bolum || oturum?.profil?.rol === "admin" || (await satisAcikMi(bolum.id)).acik;
 
   return (
     <div>
@@ -45,12 +47,10 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
 
       <section className="kapsayici max-w-4xl py-12">
         {bolum && <p className="mb-6 text-center text-sm text-slate-600">Üyeliğin <b>{bolum.ad}</b> bölümünü kapsar.</p>}
-        {bolum && !icerikHazir && (
-          <p className="mx-auto mb-8 max-w-2xl rounded-2xl bg-limon px-5 py-3 text-sm text-limon-koyu">
-            ℹ <b>{bolum.ad}</b> bölümünün ders içerikleri (konu anlatımı, soru havuzu) henüz hazırlanıyor. Üyelikle şimdilik <b>e-üni Asistan</b>&apos;a kendi notlarını yükleyip özet, ezber kartı ve örnek vize oluşturabilirsin; dersler eklendikçe otomatik açılır.
-          </p>
+        {bolum && !satisAcik && (
+          <p className="mx-auto mb-8 max-w-2xl rounded-2xl bg-limon px-5 py-3 text-sm text-limon-koyu">ℹ <b>{bolum.ad}</b>: {SATIS_KAPALI_MESAJI}</p>
         )}
-        <Planlar paketler={paketler} hedef={(id) => (oturum ? `/odeme?plan=${id}` : `/kayit`)} />
+        <Planlar paketler={paketler} kapali={!satisAcik} hedef={(id) => (oturum ? `/odeme?plan=${id}` : `/kayit`)} />
         {!oturum && <p className="mt-6 text-center text-sm text-slate-600">Zaten hesabın var mı? <Link href="/giris?sonra=/uyelik" className="font-bold text-mavi-600 hover:underline">Giriş yap</Link></p>}
       </section>
 

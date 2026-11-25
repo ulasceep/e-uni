@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { sql } from "@/lib/db";
 import { adminDogrula } from "@/lib/admin";
+import { eksikAyarlar } from "@/lib/siteAyarlari";
 
 export const dynamic = "force-dynamic";
 
@@ -71,6 +72,19 @@ export async function GET() {
     const [ki] = await db`select to_regclass('public.katalog_istekleri') is not null as tamam`;
     if (ki.tamam) ok("“Listede yok” bildirimleri kurulmuş");
     else no("Güncelleme eksik: supabase/kurulum/7-guncelleme-katalog-istekleri.sql dosyasını SQL Editor'da çalıştırın");
+    const [la] = await db`select to_regclass('public.site_ayarlari') is not null and to_regclass('public.kampus_gorselleri') is not null as tamam`;
+    if (la.tamam) {
+      ok("Açılış güncellemesi kurulmuş (satış ayarı, duyurular, fotoğraflar, okul e-postası)");
+      const eksik = await eksikAyarlar();
+      if (eksik.length) no(`Şirket bilgileri eksik (Yönetim > Ayarlar): ${eksik.join(", ")}`);
+      else ok("Şirket bilgileri dolu");
+    } else no("Güncelleme eksik: supabase/kurulum/8-guncelleme-acilis.sql dosyasını SQL Editor'da çalıştırın");
+    try {
+      await db`select count(*) from auth.sessions where false`;
+      ok("Oturum tablosuna erişim var (aynı anda en fazla 2 cihaz kuralı çalışır)");
+    } catch {
+      no("auth.sessions tablosuna erişilemiyor: 2 cihaz sınırı devre dışı (site çalışmaya devam eder)");
+    }
     if (t.profiller) {
       const [s] = await db`select (select count(*) from profiller)::int as uye, (select count(*) from profiller where rol = 'admin')::int as admin,
         (select count(*) from sorular where aktif)::int as soru`;
@@ -116,6 +130,11 @@ export async function GET() {
   if (!anahtar) no("ANTHROPIC_API_KEY yok: not asistanı ve asistan sohbeti kapalı");
   else if (!anahtar.startsWith("sk-ant-")) no("ANTHROPIC_API_KEY biçimi beklenenden farklı (sk-ant- ile başlamalı)");
   else ok("ANTHROPIC_API_KEY tanımlı");
+
+  // 6) E-posta servisi (isteğe bağlı)
+  satir.push("", "— E-posta: duyurular ve okul e-postası doğrulaması (isteğe bağlı) —");
+  if (process.env.RESEND_API_KEY && process.env.EPOSTA_GONDEREN) ok("RESEND_API_KEY ve EPOSTA_GONDEREN tanımlı");
+  else no("RESEND_API_KEY / EPOSTA_GONDEREN yok: duyuru e-postası ve okul e-postası doğrulaması kapalı");
 
   satir.push("", "Değişiklik yaptıktan sonra Vercel'de Redeploy yapmayı unutmayın.");
   return new NextResponse(satir.join("\n"), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" } });

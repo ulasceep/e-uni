@@ -30,7 +30,7 @@ export async function aboneSil(kullaniciId: string, endpoint: string): Promise<v
   await sql()`delete from push_abonelikleri where endpoint = ${endpoint} and kullanici_id = ${kullaniciId}`;
 }
 
-type AboneSatiri = { endpoint: string; kullanici_id: string; p256dh: string; auth: string };
+export type AboneSatiri = { endpoint: string; kullanici_id: string; p256dh: string; auth: string };
 
 /** Tek bir aboneliğe gönderir; abonelik geçersizleşmişse (404/410) siler. Başarılıysa true. */
 export async function gonder(a: AboneSatiri, m: PushMesaji): Promise<boolean> {

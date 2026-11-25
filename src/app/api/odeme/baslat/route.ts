@@ -4,6 +4,7 @@ import { sql } from "@/lib/db";
 import { PaytrHatasi, iframeTokenAl, siparisNoUret } from "@/lib/paytr";
 import { paketGetir } from "@/lib/paketler";
 import { oturumGetir } from "@/lib/uyelik";
+import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
 
 const Istek = z.object({
   plan: z.string().min(1).max(40),
@@ -23,6 +24,10 @@ export async function POST(req: Request) {
   const { plan, telefon, adres } = sonuc.data;
   const p = await paketGetir(plan);
   if (!p?.aktif) return NextResponse.json({ hata: "Bu paket artık satışta değil." }, { status: 400 });
+  // İçeriği hazır olmayan bölüme satış yapılmaz (yönetici deneme amaçlı satın alabilir)
+  if (oturum.profil.rol !== "admin" && !(await satisAcikMi(oturum.profil.bolumId)).acik) {
+    return NextResponse.json({ hata: SATIS_KAPALI_MESAJI }, { status: 403 });
+  }
   const db = sql();
 
   // Kısa sürede çok fazla ödeme denemesi açılmasın

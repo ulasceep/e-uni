@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GecisCubugu from "@/components/GecisCubugu";
+import KaynakYakalayici from "@/components/KaynakYakalayici";
 import { Suspense } from "react";
 import { cookies } from "next/headers";
 import { adminMi, oturumGetir } from "@/lib/uyelik";
@@ -48,6 +49,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
       <body className="flex min-h-screen flex-col">
         <div aria-hidden className="arka-plan"><span /><span /><span /></div>
         <Suspense fallback={null}><GecisCubugu /></Suspense>
+        <KaynakYakalayici />
         <Navbar kullanici={kullanici} />
         <main className="flex-1">{children}</main>
         <Footer />

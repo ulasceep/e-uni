@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
-import { adminMi, bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
+import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
 
 export const dynamic = "force-dynamic";
@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ bolum: st
 
 export default async function BolumSayfasi({ params }: { params: Promise<{ bolum: string }> }) {
   const { bolum: bolumId } = await params;
-  const oturum = await uyelikGerekli(`/dersler/${bolumId}`);
+  const oturum = await profilGerekli(`/dersler/${bolumId}`);
   const bolum = await bolumGetir(bolumId);
   if (!bolum || !bolumErisimi(oturum, bolum.id)) notFound();
 
@@ -33,6 +33,11 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
       {adminMi(oturum) && <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }]} />}
       <p className="mt-3 text-sm font-semibold text-mavi-600">{bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
       <h1 className="baslik text-4xl">{bolum.ad}</h1>
+      {!erisimVarMi(oturum) && dersler.length > 0 && (
+        <p className="mt-4 max-w-2xl rounded-2xl bg-nane/60 px-4 py-3 text-sm text-slate-700">
+          🎁 <b>Ücretsiz deneme:</b> her dersin {UCRETSIZ_HAFTA}. haftasının konu anlatımını oku ve testlerini çöz. Tüm haftalar, örnek vize-final ve yanlış defteri için <a href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</a>.
+        </p>
+      )}
 
       {dersler.length === 0 && (
         <div className="kart mt-8 text-center">

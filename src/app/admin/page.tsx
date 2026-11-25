@@ -4,18 +4,25 @@ import SutunGrafik from "@/components/admin/SutunGrafik";
 import { tlYaz } from "@/lib/uyelik";
 import { aiHazirMi } from "@/lib/ai";
 import { paytrHazirMi } from "@/lib/paytr";
-import { genelIstatistik, gunlukKayitlar } from "@/lib/yonetim";
+import { genelIstatistik, gunlukKayitlar, kayitKaynaklari } from "@/lib/yonetim";
+import KayitKaynaklari from "@/components/admin/KayitKaynaklari";
 import { nviAtlaniyorMu } from "@/lib/tc";
 import { pushHazirMi } from "@/lib/push";
 import BildirimAyari from "@/components/admin/BildirimAyari";
 import { notMaliyeti } from "@/lib/notAsistani";
 import { acikIstekler } from "@/lib/katalogIstek";
 import KatalogIstekleri from "@/components/admin/KatalogIstekleri";
+import KimlikIncelemesi from "@/components/admin/KimlikIncelemesi";
+import { sql } from "@/lib/db";
 
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
 export default async function GenelBakis() {
-  const [s, gunluk, ai, istekler] = await Promise.all([genelIstatistik(), gunlukKayitlar(30), notMaliyeti().catch(() => null), acikIstekler().catch(() => [])]);
+  const [s, gunluk, ai, istekler, kimlik, kaynaklar] = await Promise.all([
+    genelIstatistik(), gunlukKayitlar(30), notMaliyeti().catch(() => null), acikIstekler().catch(() => []),
+    sql()<{ id: string; ad: string; universite: string }[]>`select id, ad || ' ' || soyad as ad, universite from profiller where kimlik_inceleme order by ad limit 50`.catch(() => []),
+    kayitKaynaklari(30).catch(() => []),
+  ]);
   const kartlar = [
     { ad: "Öğrenci", deger: s.ogrenci, alt: `Bu hafta +${s.hafta_kayit} · bugün +${s.bugun_kayit}`, href: "/admin/ogrenciler" },
     { ad: "Aktif üye", deger: s.aktif_uye, alt: s.ogrenci ? `Öğrencilerin %${Math.round((s.aktif_uye / s.ogrenci) * 100)}'i` : "—", href: "/admin/ogrenciler?durum=aktif" },
@@ -48,6 +55,8 @@ export default async function GenelBakis() {
         </div>
       )}
 
+      <KimlikIncelemesi liste={kimlik} />
+      <KayitKaynaklari satirlar={kaynaklar} />
       <KatalogIstekleri istekler={istekler} />
       <BildirimAyari pushHazir={pushHazirMi()} cronHazir={Boolean(process.env.CRON_SECRET)} />
 
