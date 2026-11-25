@@ -66,6 +66,20 @@ for u in oku("university.json"):
     kok = re.sub(r"\s*ÜNİVERSİTESİ$", "", u)
     grup = "kktc" if kok in KKTC else "yurtdisi" if kok in YURTDISI else "turkiye"
     unis.append({"ad": baslik(u), "grup": grup})
+# YÖK Atlas listesinde yer almayan ama öğrencisi olan kurumlar (kendi sınavıyla öğrenci alanlar, yeni kurulanlar, KKTC kampüsleri)
+EK_UNIVERSITELER = [
+    ("Milli Savunma Üniversitesi", "turkiye"),
+    ("Jandarma ve Sahil Güvenlik Akademisi", "turkiye"),
+    ("Polis Akademisi", "turkiye"),
+    ("Türk-Japon Bilim ve Teknoloji Üniversitesi", "turkiye"),
+    ("Kıbrıs Sosyal Bilimler Üniversitesi", "kktc"),
+    ("Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu", "kktc"),
+    ("İstanbul Teknik Üniversitesi KKTC Eğitim-Araştırma Yerleşkeleri", "kktc"),
+]
+mevcut = {u["ad"] for u in unis}
+for ad, grup in EK_UNIVERSITELER:
+    if ad not in mevcut:
+        unis.append({"ad": ad, "grup": grup})
 unis.sort(key=lambda x: x["ad"].translate(TR).lower())
 
 # ---------------- Bölümler ----------------
@@ -112,8 +126,15 @@ for i, ad in enumerate(lisans):
 # YÖK Atlas listesinde bulunmayan bazı özel yetenek programları
 for ad in ["Müzik Öğretmenliği", "Resim-İş Öğretmenliği", "Resim", "Heykel", "Seramik", "Tiyatro"]:
     ekle(ad, "lisans-oy", "lisans")
+# Kendi sınavıyla öğrenci alan kurumların programları
+for ad in ["Güvenlik Bilimleri"]:
+    ekle(ad, "lisans-ea", "lisans")
 for ad in onlisans:
     ekle(ad, "onlisans", "onlisans")
+# Listede bulunamayan programlar için yer tutucular: öğrenci "Bölümüm listede yok" deyip adını yazar,
+# yönetim panelindeki istek listesinden kataloğa eklenir.
+bolumler.append({"id": "diger-lisans", "fakulteId": "lisans-ea", "ad": "Diğer lisans programı", "ikon": "◇", "duzey": "lisans"})
+bolumler.append({"id": "diger-onlisans", "fakulteId": "onlisans", "ad": "Diğer önlisans programı", "ikon": "◇", "duzey": "onlisans"})
 
 bolumler.sort(key=lambda b: (b["fakulteId"], b["ad"].translate(TR).lower()))
 alanlar = [

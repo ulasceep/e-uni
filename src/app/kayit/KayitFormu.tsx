@@ -18,7 +18,12 @@ export default function KayitFormu({ bolumler, universiteler }: {
   const [hata, setHata] = useState("");
   const [bekle, setBekle] = useState(false);
   const [epostaGonderildi, setEpostaGonderildi] = useState(false);
-  const seciliBolum = bolumler.find((b) => b.id === f.bolumId);
+  // "Listede yok" seçenekleri: kimse kayıt dışında kalmasın
+  const [uniOzel, setUniOzel] = useState(false);
+  const [bolumOzel, setBolumOzel] = useState<null | { ad: string; duzey: "lisans" | "onlisans" }>(null);
+  const uniListedeYok = () => { setUniOzel(true); setF((x) => ({ ...x, universite: "" })); };
+  const bolumListedeYok = () => { setBolumOzel({ ad: "", duzey: "lisans" }); setF((x) => ({ ...x, bolumId: "", sinif: "" })); };
+  const seciliBolum = bolumOzel ? { duzey: bolumOzel.duzey, hazir: false } : bolumler.find((b) => b.id === f.bolumId);
   const universiteSecenekleri = useMemo(
     () => [...universiteler].sort((a, b) => a.ad.localeCompare(b.ad, "tr")).map((u) => ({ deger: u.ad, ad: u.ad, etiket: GRUP_AD[u.grup] || undefined })),
     [universiteler],
@@ -36,8 +41,8 @@ export default function KayitFormu({ bolumler, universiteler }: {
     setHata("");
     if (!/^[1-9][0-9]{10}$/.test(f.tc)) return setHata("T.C. Kimlik No 11 haneli olmalı.");
     if (f.sifre !== f.sifre2) return setHata("Şifreler eşleşmiyor.");
-    if (!f.universite) return setHata("Üniversiteni listeden seç.");
-    if (!f.bolumId) return setHata("Bölümünü listeden seç.");
+    if (!f.universite.trim()) return setHata(uniOzel ? "Üniversitenin adını yaz." : "Üniversiteni listeden seç.");
+    if (bolumOzel ? bolumOzel.ad.trim().length < 3 : !f.bolumId) return setHata(bolumOzel ? "Bölümünün adını yaz." : "Bölümünü listeden seç.");
     if (!f.kvkk) return setHata("Devam etmek için KVKK aydınlatma metnini onaylamalısın.");
     setBekle(true);
     const r = await fetch("/api/kayit", {
@@ -45,7 +50,8 @@ export default function KayitFormu({ bolumler, universiteler }: {
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
         tc: f.tc, ad: f.ad, soyad: f.soyad, dogumYili: Number(f.dogumYili), eposta: f.eposta, sifre: f.sifre,
-        universite: f.universite, bolumId: f.bolumId, sinif: Number(f.sinif), kvkk: f.kvkk,
+        universite: f.universite.trim(), universiteOzel: uniOzel, sinif: Number(f.sinif), kvkk: f.kvkk,
+        bolumId: bolumOzel ? `diger-${bolumOzel.duzey}` : f.bolumId, bolumOzelAd: bolumOzel?.ad.trim(),
       }),
     });
     const j = await r.json().catch(() => ({ hata: "Sunucu yanıtı okunamadı." }));
@@ -85,17 +91,42 @@ export default function KayitFormu({ bolumler, universiteler }: {
 
       <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-500 sm:col-span-2">Okul bilgileri</p>
       <div className="sm:col-span-2">
-        <AramaliSecim
-          etiket="Üniversite"
-          zorunlu
-          deger={f.universite}
-          degistir={(v) => setF({ ...f, universite: v })}
-          yerTutucu="Üniversiteni yaz (ör. Yıldız Teknik)"
-          secenekler={universiteSecenekleri}
-          bosMesaj="Bulunamadı. Adın bir kısmını yazmayı dene."
-        />
+        {uniOzel ? (
+          <label className="block text-sm font-bold">Üniversite <span className="font-normal text-slate-500">(tam adıyla yaz)</span>
+            <input required minLength={5} maxLength={120} value={f.universite} onChange={d("universite")} placeholder="ör. … Üniversitesi" className="giris-alani mt-1" />
+          </label>
+        ) : (
+          <AramaliSecim
+            etiket="Üniversite"
+            zorunlu
+            deger={f.universite}
+            degistir={(v) => setF({ ...f, universite: v })}
+            yerTutucu="Üniversiteni yaz (ör. Yıldız Teknik, ODTÜ)"
+            secenekler={universiteSecenekleri}
+            bosMesaj="Bulunamadı. Adın bir kısmını ya da kısaltmasını yazmayı dene."
+            etiketYani={<button type="button" onClick={uniListedeYok} className="text-xs font-bold text-mavi-600 hover:underline">Üniversitem listede yok</button>}
+            bosEylem={{ ad: "Üniversitem listede yok, adını yazacağım", tikla: uniListedeYok }}
+          />
+        )}
+        {uniOzel && (
+          <button type="button" onClick={() => { setUniOzel(false); setF({ ...f, universite: "" }); }} className="mt-1.5 text-xs font-bold text-mavi-600 hover:underline">← Listeden seç</button>
+        )}
+        {uniOzel && <p className="mt-1 text-xs text-slate-500">Yazdığın ad ekibimize iletilir ve listeye eklenir. Kaydın beklemeden açılır.</p>}
       </div>
       <div className="sm:col-span-2">
+        {bolumOzel ? (
+          <div className="grid gap-3 sm:grid-cols-[1fr_auto]">
+            <label className="block text-sm font-bold">Bölüm / program <span className="font-normal text-slate-500">(tam adıyla yaz)</span>
+              <input required minLength={3} maxLength={120} value={bolumOzel.ad} onChange={(e) => setBolumOzel({ ...bolumOzel, ad: e.target.value })} placeholder="ör. … Mühendisliği" className="giris-alani mt-1" />
+            </label>
+            <label className="block text-sm font-bold">Süre
+              <select value={bolumOzel.duzey} onChange={(e) => { setBolumOzel({ ...bolumOzel, duzey: e.target.value as "lisans" | "onlisans" }); setF({ ...f, sinif: "" }); }} className="giris-alani mt-1">
+                <option value="lisans">Lisans (4+ yıl)</option>
+                <option value="onlisans">Önlisans (2 yıl)</option>
+              </select>
+            </label>
+          </div>
+        ) : (
         <AramaliSecim
           etiket="Bölüm / program"
           zorunlu
@@ -104,7 +135,13 @@ export default function KayitFormu({ bolumler, universiteler }: {
           yerTutucu="Bölümünü yaz (ör. bilgisayar, hemşirelik, muhasebe)"
           secenekler={bolumSecenekleri}
           bosMesaj="Bulunamadı. Bölüm adının bir kısmını yazmayı dene."
+          etiketYani={<button type="button" onClick={bolumListedeYok} className="text-xs font-bold text-mavi-600 hover:underline">Bölümüm listede yok</button>}
+          bosEylem={{ ad: "Bölümüm listede yok, adını yazacağım", tikla: bolumListedeYok }}
         />
+        )}
+        {bolumOzel && (
+          <button type="button" onClick={() => { setBolumOzel(null); setF({ ...f, bolumId: "", sinif: "" }); }} className="mt-1.5 text-xs font-bold text-mavi-600 hover:underline">← Listeden seç</button>
+        )}
         {seciliBolum && !seciliBolum.hazir && (
           <p className="mt-2 rounded-2xl bg-mavi-50 px-4 py-2.5 text-xs text-mavi-700">ℹ Bu bölümün ders içerikleri hazırlanıyor. Kayıt olabilirsin; içerikler eklendikçe hesabında görünecek.</p>
         )}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 
 export type Secenek = { deger: string; ad: string; grup?: string; etiket?: string };
 
@@ -13,9 +13,13 @@ const sade = (s: string) => kucuk(s).replace(/[çğıöşüâîû]/g, (c) => ({ 
  * Klavye: ↑/↓ gezinme, Enter seçme, Esc kapatma. Ekran okuyucu için combobox/listbox rolleri kullanılır.
  */
 export default function AramaliSecim({
-  secenekler, deger, degistir, yerTutucu = "Yazmaya başla…", etiket, zorunlu = false, enFazla = 80, bosMesaj = "Sonuç bulunamadı",
+  secenekler, deger, degistir, yerTutucu = "Yazmaya başla…", etiket, zorunlu = false, enFazla = 80, bosMesaj = "Sonuç bulunamadı", etiketYani, bosEylem,
 }: {
   secenekler: Secenek[]; deger: string; degistir: (d: string) => void; yerTutucu?: string; etiket: string; zorunlu?: boolean; enFazla?: number; bosMesaj?: string;
+  /** Etiketin sağında gösterilen ek bağlantı (ör. "listede yok") — açılır liste bunu örtmez */
+  etiketYani?: ReactNode;
+  /** Sonuç bulunamayınca listede gösterilecek eylem */
+  bosEylem?: { ad: string; tikla: () => void };
 }) {
   const id = useId();
   const secili = secenekler.find((s) => s.deger === deger);
@@ -57,7 +61,10 @@ export default function AramaliSecim({
 
   return (
     <div ref={kutu} className="relative">
-      <label htmlFor={id} className="text-sm font-semibold">{etiket}</label>
+      <div className="flex items-baseline justify-between gap-2">
+        <label htmlFor={id} className="text-sm font-semibold">{etiket}</label>
+        {etiketYani}
+      </div>
       <div className="relative mt-1">
         <input
           id={id}
@@ -86,7 +93,15 @@ export default function AramaliSecim({
       {acik && (
         <ul ref={liste} id={`${id}-liste`} role="listbox" className="absolute z-30 mt-1 max-h-72 w-full overflow-y-auto rounded-2xl border border-mavi-100 bg-yuzey p-1 shadow-kabarik">
           {sonuclar.length === 0 ? (
-            <li className="px-3 py-3 text-sm text-slate-500">{bosMesaj}</li>
+            <li className="px-3 py-3 text-sm text-slate-500">
+              {bosMesaj}
+              {bosEylem && (
+                <button type="button" onMouseDown={(e) => { e.preventDefault(); setAcik(false); bosEylem.tikla(); }}
+                  className="mt-2 block w-full rounded-xl bg-mavi-50 px-3 py-2 text-left font-bold text-mavi-700 hover:bg-mavi-100">
+                  ＋ {bosEylem.ad}
+                </button>
+              )}
+            </li>
           ) : (
             sonuclar.map((s, i) => (
               <li

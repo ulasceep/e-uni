@@ -15,7 +15,9 @@ async function gonder(url: string, method: string, govde: unknown) {
 
 export default function ProfilFormlari({ universite, sinif, enFazlaSinif, universiteler }: { universite: string; sinif: number; enFazlaSinif: number; universiteler: string[] }) {
   const router = useRouter();
-  const [okul, setOkul] = useState({ universite: universiteler.includes(universite) ? universite : "", sinif: String(sinif) });
+  // Kayıtta "listede yok" ile yazılmış üniversite: yazı kutusunda gösterilir
+  const [uniOzel, setUniOzel] = useState(!universiteler.includes(universite));
+  const [okul, setOkul] = useState({ universite, sinif: String(sinif) });
   const universiteSecenekleri = useMemo(() => [...universiteler].sort((a, b) => a.localeCompare(b, "tr")).map((u) => ({ deger: u, ad: u })), [universiteler]);
   const [okulDurum, setOkulDurum] = useState<Durum>(null);
   const [sifre, setSifre] = useState({ eski: "", yeni: "", yeni2: "" });
@@ -27,13 +29,26 @@ export default function ProfilFormlari({ universite, sinif, enFazlaSinif, univer
     <div className="mt-6 space-y-6">
       <form className="kart grid gap-3 sm:grid-cols-[1fr_160px]" onSubmit={async (e) => {
         e.preventDefault();
-        if (!okul.universite) return setOkulDurum({ tur: "hata", m: "Üniversiteni listeden seç." });
-        const r = await gonder("/api/profil", "PATCH", { universite: okul.universite, sinif: Number(okul.sinif) });
+        if (!okul.universite.trim()) return setOkulDurum({ tur: "hata", m: uniOzel ? "Üniversitenin adını yaz." : "Üniversiteni listeden seç." });
+        const r = await gonder("/api/profil", "PATCH", { universite: okul.universite.trim(), sinif: Number(okul.sinif), universiteOzel: uniOzel });
         setOkulDurum(r.ok ? { tur: "basari", m: "Bilgilerin güncellendi." } : { tur: "hata", m: r.hata ?? "Kaydedilemedi." });
         if (r.ok) router.refresh();
       }}>
         <p className="font-bold sm:col-span-2">Okul bilgileri</p>
-        <AramaliSecim etiket="Üniversite" zorunlu deger={okul.universite} degistir={(v) => setOkul({ ...okul, universite: v })} secenekler={universiteSecenekleri} yerTutucu="Üniversiteni yaz" />
+        <div>
+          {uniOzel ? (
+            <label className="block text-sm font-semibold">Üniversite
+              <input required minLength={5} maxLength={120} value={okul.universite} onChange={(e) => setOkul({ ...okul, universite: e.target.value })} className="giris-alani mt-1" />
+            </label>
+          ) : (
+            <AramaliSecim etiket="Üniversite" zorunlu deger={okul.universite} degistir={(v) => setOkul({ ...okul, universite: v })} secenekler={universiteSecenekleri} yerTutucu="Üniversiteni yaz"
+              etiketYani={<button type="button" onClick={() => { setUniOzel(true); setOkul({ ...okul, universite: "" }); }} className="text-xs font-bold text-mavi-600 hover:underline">Listede yok</button>}
+              bosEylem={{ ad: "Üniversitem listede yok, adını yazacağım", tikla: () => { setUniOzel(true); setOkul({ ...okul, universite: "" }); } }} />
+          )}
+          {uniOzel && (
+            <button type="button" onClick={() => { setUniOzel(false); setOkul({ ...okul, universite: "" }); }} className="mt-1.5 text-xs font-bold text-mavi-600 hover:underline">← Listeden seç</button>
+          )}
+        </div>
         <label className="text-sm font-semibold">Sınıf
           <select value={okul.sinif} onChange={(e) => setOkul({ ...okul, sinif: e.target.value })} className="giris-alani mt-1">{Array.from({ length: enFazlaSinif }, (_, i) => i + 1).map((s) => <option key={s} value={s}>{s}. sınıf</option>)}</select>
         </label>

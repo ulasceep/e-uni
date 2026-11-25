@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { sql } from "@/lib/db";
 import { bolumGetir } from "@/lib/depo";
-import { universiteler } from "@/lib/katalog";
+import { digerBolumMu, istekKaydet, ozelAdGecerliMi, universiteSorunu } from "@/lib/katalogIstek";
 import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
 import { NviHatasi, nviAtlaniyorMu, nviDogrula, tcGecerliMi, tcOzet } from "@/lib/tc";
@@ -21,6 +21,9 @@ const Kayit = z.object({
   bolumId: z.string().min(1),
   sinif: z.number().int().min(1).max(4),
   kvkk: z.literal(true),
+  // "Listede yok" seçenekleri: öğrenci adını kendisi yazar, yönetici kataloğa ekler
+  universiteOzel: z.boolean().default(false),
+  bolumOzelAd: z.string().trim().max(120).optional(),
 });
 
 const hata = (mesaj: string, status = 400) => NextResponse.json({ hata: mesaj }, { status });
@@ -52,7 +55,10 @@ async function kayitIsle(req: Request) {
   if (!tcGecerliMi(v.tc)) return hata("Geçersiz T.C. Kimlik Numarası.");
   const bolum = await bolumGetir(v.bolumId);
   if (!bolum) return hata("Bölümünü listeden seç.");
-  if (!universiteler.some((u) => u.ad === v.universite)) return hata("Üniversiteni listeden seç.");
+  const uniSorun = universiteSorunu(v.universite, v.universiteOzel);
+  if (uniSorun) return hata(uniSorun);
+  const ozelBolum = digerBolumMu(v.bolumId);
+  if (ozelBolum && (!v.bolumOzelAd || v.bolumOzelAd.length < 3 || !ozelAdGecerliMi(v.bolumOzelAd))) return hata("Bölümünün tam adını yaz.");
   if (bolum.duzey === "onlisans" && v.sinif > 2) return hata("Önlisans programlarında sınıf 1 veya 2 olabilir.");
 
   const ozet = tcOzet(v.tc);
@@ -91,6 +97,11 @@ async function kayitIsle(req: Request) {
     await db`
       insert into profiller (id, ad, soyad, tc_ozet, dogum_yili, universite, bolum_id, sinif, kvkk_onay)
       values (${kullaniciId}, ${v.ad}, ${v.soyad}, ${ozet}, ${v.dogumYili}, ${v.universite}, ${v.bolumId}, ${v.sinif}, now())`;
+    // Listede olmayan üniversite / bölüm yöneticinin listesine düşer; kayıt bekletilmez.
+    // (Güncelleme SQL'i henüz kurulmamışsa kayıt yine de tamamlanır.)
+    if (ozelBolum) await db`update profiller set bolum_ozel_ad = ${v.bolumOzelAd!} where id = ${kullaniciId}`.catch((e) => console.error("bolum_ozel_ad:", e));
+    if (v.universiteOzel && universiteSorunu(v.universite, false)) await istekKaydet(db, kullaniciId, { tur: "universite", ad: v.universite }).catch((e) => console.error("katalog isteği:", e));
+    if (ozelBolum) await istekKaydet(db, kullaniciId, { tur: "bolum", ad: v.bolumOzelAd!, duzey: bolum.duzey, universite: v.universite }).catch((e) => console.error("katalog isteği:", e));
   } catch (e) {
     // Profil oluşturulamadıysa yarım kalan hesabı sil (örn. aynı TC ile eşzamanlı kayıt)
     await db`delete from auth.users where id = ${kullaniciId}`.catch(() => undefined);

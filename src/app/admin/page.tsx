@@ -9,11 +9,13 @@ import { nviAtlaniyorMu } from "@/lib/tc";
 import { pushHazirMi } from "@/lib/push";
 import BildirimAyari from "@/components/admin/BildirimAyari";
 import { notMaliyeti } from "@/lib/notAsistani";
+import { acikIstekler } from "@/lib/katalogIstek";
+import KatalogIstekleri from "@/components/admin/KatalogIstekleri";
 
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
 export default async function GenelBakis() {
-  const [s, gunluk, ai] = await Promise.all([genelIstatistik(), gunlukKayitlar(30), notMaliyeti().catch(() => null)]);
+  const [s, gunluk, ai, istekler] = await Promise.all([genelIstatistik(), gunlukKayitlar(30), notMaliyeti().catch(() => null), acikIstekler().catch(() => [])]);
   const kartlar = [
     { ad: "Öğrenci", deger: s.ogrenci, alt: `Bu hafta +${s.hafta_kayit} · bugün +${s.bugun_kayit}`, href: "/admin/ogrenciler" },
     { ad: "Aktif üye", deger: s.aktif_uye, alt: s.ogrenci ? `Öğrencilerin %${Math.round((s.aktif_uye / s.ogrenci) * 100)}'i` : "—", href: "/admin/ogrenciler?durum=aktif" },
@@ -46,6 +48,7 @@ export default async function GenelBakis() {
         </div>
       )}
 
+      <KatalogIstekleri istekler={istekler} />
       <BildirimAyari pushHazir={pushHazirMi()} cronHazir={Boolean(process.env.CRON_SECRET)} />
 
       <div className="grid gap-6 lg:grid-cols-2">

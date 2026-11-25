@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import TemaSecici from "@/components/TemaSecici";
 import { bolumGetir } from "@/lib/depo";
+import { sql } from "@/lib/db";
 import { girisGerekli } from "@/lib/uyelik";
 import ProfilFormlari from "./ProfilFormlari";
 import { universiteler } from "@/lib/katalog";
@@ -13,6 +14,9 @@ export default async function ProfilSayfasi() {
   const o = await girisGerekli("/profil");
   if (!o.profil) redirect("/giris?hata=profil");
   const bolum = await bolumGetir(o.profil.bolumId);
+  // "Bölümüm listede yok" diyerek kayıt olanların yazdığı program adı
+  const [ek] = await sql()<{ bolum_ozel_ad: string | null }[]>`select bolum_ozel_ad from profiller where id = ${o.kullaniciId}`.catch(() => []);
+  const bolumAdi = ek?.bolum_ozel_ad ? `${ek.bolum_ozel_ad} (listeye ekleniyor)` : bolum?.ad ?? "";
   return (
     <div className="kapsayici max-w-3xl py-12">
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -24,7 +28,7 @@ export default async function ProfilSayfasi() {
       <div className="kart mt-8">
         <p className="font-bold">Kimlik bilgileri</p>
         <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
-          {[["Ad soyad", `${o.profil.ad} ${o.profil.soyad}`], ["E-posta", o.eposta], ["Doğum yılı", String(o.profil.dogumYili)], ["T.C. Kimlik", "✓ e-Devlet (NVİ) ile doğrulandı"], ["Bölüm", `${bolum?.ad ?? ""} 🔒`]].map(([k, v]) => (
+          {[["Ad soyad", `${o.profil.ad} ${o.profil.soyad}`], ["E-posta", o.eposta], ["Doğum yılı", String(o.profil.dogumYili)], ["T.C. Kimlik", "✓ e-Devlet (NVİ) ile doğrulandı"], ["Bölüm", `${bolumAdi} 🔒`]].map(([k, v]) => (
             <div key={k}><dt className="text-slate-500">{k}</dt><dd className="font-semibold">{v}</dd></div>
           ))}
         </dl>
