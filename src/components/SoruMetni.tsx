@@ -5,7 +5,7 @@ export default function SoruMetni({ metin, className = "" }: { metin: string; cl
     <div className={className}>
       {parcalar.map((p, i) =>
         i % 2 === 1 ? (
-          <pre key={i} className="my-2 overflow-x-auto rounded-2xl bg-mavi-900 px-4 py-3 font-mono text-sm font-normal leading-relaxed text-mavi-50">
+          <pre key={i} className="my-2 overflow-x-auto rounded-2xl bg-[#1b3558] px-4 py-3 font-mono text-sm font-normal leading-relaxed text-[#f3f9ff]">
             <code>{p.replace(/\n$/, "")}</code>
           </pre>
         ) : (

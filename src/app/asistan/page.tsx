@@ -37,13 +37,13 @@ export default async function AsistanSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={ASISTAN_MENUSU} />
+      <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan" />
       <span className="etiket bg-lila text-lila-koyu">✦ Kişisel asistan</span>
       <h1 className="baslik mt-3 text-4xl">Merhaba {oturum.profil.ad}, işte durumun</h1>
       <p className="mt-1 text-slate-600">Çözdüğün sorulara ve baktığın konulara göre güçlü ve zayıf yönlerini çıkardım.</p>
 
       <Link href="/asistan/notlar" className="mt-6 flex flex-wrap items-center gap-4 rounded-3xl bg-gradient-to-r from-lila to-mavi-100 p-5 transition hover:-translate-y-0.5 hover:shadow-kabarik">
-        <span aria-hidden className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-white text-2xl shadow-kart">📄</span>
+        <span aria-hidden className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-yuzey text-2xl shadow-kart">📄</span>
         <span className="min-w-0 flex-1">
           <span className="block font-extrabold text-mavi-900">Yeni: Notlarını yükle, sınava hazır hale gelsin</span>
           <span className="block text-sm text-slate-600">PDF, slayt ya da defter fotoğrafından özet, ezber kartları ve örnek vize.</span>

@@ -16,7 +16,7 @@ export default function AdminSekmeler() {
   const yol = usePathname();
   return (
     <nav className="mt-5 -mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0" aria-label="Yönetim bölümleri">
-      <ul className="flex w-max gap-1 rounded-full bg-white p-1 shadow-kart">
+      <ul className="flex w-max gap-1 rounded-full bg-yuzey p-1 shadow-kart">
         {SEKMELER.map((s) => {
           const aktif = s.href === "/admin" ? yol === "/admin" : yol.startsWith(s.href);
           return (

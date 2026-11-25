@@ -124,7 +124,7 @@ export default function NotYukle({ dersler, kalan }: { dersler: Ders[]; kalan: n
       <div role="tablist" aria-label="Not türü" className="grid grid-cols-3 gap-2 rounded-2xl bg-mavi-50 p-1">
         {MODLAR.map(([m, ad]) => (
           <button key={m} type="button" role="tab" aria-selected={mod === m} disabled={kilitli} onClick={() => modDegistir(m)}
-            className={`whitespace-nowrap rounded-xl px-1 py-2 text-xs font-bold transition sm:px-2 sm:text-sm ${mod === m ? "bg-white text-mavi-800 shadow-kart" : "text-slate-500 hover:text-mavi-700"}`}>
+            className={`whitespace-nowrap rounded-xl px-1 py-2 text-xs font-bold transition sm:px-2 sm:text-sm ${mod === m ? "bg-yuzey text-mavi-800 shadow-kart" : "text-slate-500 hover:text-mavi-700"}`}>
             {ad}
           </button>
         ))}
@@ -161,7 +161,7 @@ export default function NotYukle({ dersler, kalan }: { dersler: Ders[]; kalan: n
                     <span className="min-w-0 flex-1 truncate">{f.name}</span>
                     <span className="shrink-0 text-xs tabular-nums text-slate-500">{boyutYaz(f.size)}</span>
                     <button type="button" disabled={kilitli} aria-label={`${f.name} dosyasını kaldır`} onClick={() => setDosyalar((d) => d.filter((_, j) => j !== i))}
-                      className="shrink-0 rounded-full px-2 text-slate-400 hover:bg-white hover:text-pembe-koyu">✕</button>
+                      className="shrink-0 rounded-full px-2 text-slate-400 hover:bg-yuzey hover:text-pembe-koyu">✕</button>
                   </li>
                 ))}
               </ul>

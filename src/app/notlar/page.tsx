@@ -27,7 +27,7 @@ export default async function Notlar() {
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={DERS_MENUSU} />
+      <AltMenu ogeler={DERS_MENUSU} aktif="/notlar" />
       <span className="etiket bg-nane text-nane-koyu">📖 Ders notları</span>
       <h1 className="baslik mt-4 text-4xl">Konu anlatımları</h1>
       <p className="mt-2 max-w-2xl text-slate-600">Her haftanın konusunu tanımlar, çözümlü örnekler ve özetlerle oku; ardından o haftanın testini çöz.</p>

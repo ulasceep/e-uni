@@ -29,7 +29,7 @@ export default async function NotlarSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={ASISTAN_MENUSU} />
+      <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan/notlar" />
       <span className="etiket bg-lila text-lila-koyu">✦ e-üni Asistan</span>
       <h1 className="baslik mt-3 text-4xl">Notlarını sınava hazır hale getir</h1>
       <p className="mt-1 max-w-2xl text-slate-600">

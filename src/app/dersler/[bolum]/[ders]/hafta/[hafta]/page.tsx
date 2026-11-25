@@ -64,7 +64,7 @@ export default async function DersNotu({ params }: P) {
           <div className="mt-10 rounded-3xl bg-gradient-to-br from-mavi-500 to-lila-koyu p-6 text-white">
             <p className="text-lg font-extrabold">Konuyu bitirdin mi?</p>
             <p className="mt-1 text-sm text-white/85">{testVar ? "Öğrendiklerini bu haftanın sorularıyla hemen test et." : "Bu haftanın soruları çok yakında eklenecek."}</p>
-            {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="mt-4 inline-flex items-center gap-2 rounded-full bg-white px-6 py-2.5 font-bold text-mavi-700 shadow-kabarik transition hover:-translate-y-0.5">Bu haftanın testini çöz →</Link>}
+            {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="mt-4 inline-flex items-center gap-2 rounded-full bg-yuzey px-6 py-2.5 font-bold text-mavi-700 shadow-kabarik transition hover:-translate-y-0.5">Bu haftanın testini çöz →</Link>}
           </div>
 
           <nav className="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Haftalar arası geçiş">

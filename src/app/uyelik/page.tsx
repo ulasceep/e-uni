@@ -29,7 +29,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
       <section className="relative overflow-hidden bg-gradient-to-b from-mavi-100 to-mavi-50">
         <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-lila blur-3xl" />
         <div className="kapsayici relative py-14 text-center">
-          <span className="etiket bg-white text-mavi-600 shadow-kart">Üyelik</span>
+          <span className="etiket bg-yuzey text-mavi-600 shadow-kart">Üyelik</span>
           <h1 className="baslik mx-auto mt-4 max-w-2xl text-4xl sm:text-5xl">Üye ol, sınavlara <span className="text-mavi-500">hazır</span> gir.</h1>
           <p className="mx-auto mt-3 max-w-xl text-slate-600">Dönemlik veya yıllık üyelikle bölümünün tüm derslerine sınırsız erişim.</p>
           {gerekli && oturum && !oturum.uyelik.aktif && (

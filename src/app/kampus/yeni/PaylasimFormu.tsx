@@ -8,7 +8,6 @@ const YER_TUTUCU: Record<string, [string, string]> = {
   soru: ["ör. Rekürsif fonksiyonun zaman karmaşıklığı nasıl bulunur?", "Takıldığın yeri, denediğin çözümü ve sorunun tamamını yaz."],
   sinav: ["ör. Vize: 4 klasik soru, ağırlık ağaçlar konusundaydı", "Hangi konulardan, kaç soru, nasıl bir tarzda soruldu? Neye çalışmak işe yaradı? (Hoca hakkında kişisel yorum yapma.)"],
   not: ["ör. Türev kuralları tek sayfa özet", "Kendi hazırladığın özeti ya da ipucunu yaz."],
-  grup: ["ör. Cuma 14:00 kütüphanede Analiz çalışıyoruz", "Ne zaman, nerede (ya da çevrimiçi), hangi konu? İletişim için kişisel numara paylaşma; cevaplardan yazışın."],
 };
 
 export default function PaylasimFormu({ kanallar, ilkDers, ilkTur, turler, sinavlar, tipler, donemler }: {
@@ -43,9 +42,9 @@ export default function PaylasimFormu({ kanallar, ilkDers, ilkTur, turler, sinav
     }}>
       <fieldset>
         <legend className="font-bold">Ne paylaşmak istiyorsun?</legend>
-        <div className="mt-3 grid gap-3 sm:grid-cols-2">
+        <div className="mt-3 grid gap-3 sm:grid-cols-3">
           {turler.map((t) => (
-            <label key={t.id} className={`flex cursor-pointer items-start gap-3 rounded-2xl border-2 bg-white p-4 transition ${tur === t.id ? "border-mavi-400 shadow-kart" : "border-mavi-100 hover:border-mavi-200"}`}>
+            <label key={t.id} className={`flex cursor-pointer items-start gap-3 rounded-2xl border-2 bg-yuzey p-4 transition ${tur === t.id ? "border-mavi-400 shadow-kart" : "border-mavi-100 hover:border-mavi-200"}`}>
               <input type="radio" name="tur" value={t.id} checked={tur === t.id} onChange={() => setTur(t.id)} className="sr-only" />
               <span className="text-2xl" aria-hidden>{t.ikon}</span>
               <span><span className="block font-bold text-mavi-900">{t.ad}</span><span className="text-sm text-slate-500">{t.aciklama}</span></span>
@@ -82,7 +81,7 @@ export default function PaylasimFormu({ kanallar, ilkDers, ilkTur, turler, sinav
                 {tipler.map(([k, ad]) => {
                   const secili = secTipler.includes(k);
                   return (
-                    <label key={k} className={`cursor-pointer rounded-full border-2 px-3 py-1 text-sm font-semibold transition ${secili ? "border-mavi-400 bg-white text-mavi-800" : "border-transparent bg-white/70 text-slate-600"}`}>
+                    <label key={k} className={`cursor-pointer rounded-full border-2 px-3 py-1 text-sm font-semibold transition ${secili ? "border-mavi-400 bg-yuzey text-mavi-800" : "border-transparent bg-yuzey/70 text-slate-600"}`}>
                       <input type="checkbox" className="sr-only" checked={secili} onChange={() => setSecTipler((l) => secili ? l.filter((x) => x !== k) : [...l, k])} />
                       {secili ? "✓ " : ""}{ad}
                     </label>

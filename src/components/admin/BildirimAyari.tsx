@@ -13,7 +13,7 @@ function Satir({ ad, deger }: { ad: string; deger: string }) {
         <button
           type="button"
           onClick={async () => { await navigator.clipboard.writeText(deger); setKopyalandi(true); setTimeout(() => setKopyalandi(false), 1500); }}
-          className="rounded-full bg-white px-3 py-1 text-xs font-bold text-mavi-700 shadow-kart hover:bg-mavi-100"
+          className="rounded-full bg-yuzey px-3 py-1 text-xs font-bold text-mavi-700 shadow-kart hover:bg-mavi-100"
         >
           {kopyalandi ? "Kopyalandı ✓" : "Kopyala"}
         </button>

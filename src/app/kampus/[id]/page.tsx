@@ -4,7 +4,7 @@ import { notFound, redirect } from "next/navigation";
 import Yol from "@/components/Yol";
 import { gonderiGetir, GIZLEME_ESIGI, KAMPUS_TURLERI, SINAV_ADLARI, SORU_TIPLERI } from "@/lib/kampus";
 import { adminMi, girisGerekli } from "@/lib/uyelik";
-import { CevapFormu, EnIyiDugmesi, OyDugmesi, SikayetDugmesi, SilDugmesi } from "../Bilesenler";
+import { CevapFormu, EnIyiDugmesi, SikayetDugmesi, SilDugmesi, YildizPuani } from "../Bilesenler";
 import { YazarSatiri } from "../GonderiKarti";
 
 export const dynamic = "force-dynamic";
@@ -15,11 +15,10 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
   const o = await girisGerekli(`/kampus/${id}`);
   if (!o.profil) redirect("/giris?hata=profil");
   const admin = adminMi(o);
-  const veri = await gonderiGetir(id, o.kullaniciId, admin);
+  const veri = await gonderiGetir(id, o.kullaniciId, o.profil);
   if (!veri) notFound();
   const { gonderi: g, cevaplar } = veri;
   const t = KAMPUS_TURLERI[g.tur];
-  const baskaOkul = g.yazar.universite !== o.profil.universite;
   const sinavBilgisi = g.tur === "sinav" ? ([
     ["Sınav", g.ek.sinav ? SINAV_ADLARI[g.ek.sinav] : ""],
     ["Dönem", g.ek.donem ?? ""],
@@ -45,7 +44,7 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
           {g.cozuldu && <span className="etiket bg-nane text-nane-koyu">✓ Çözüldü</span>}
         </div>
         <h1 className="baslik mt-3 text-2xl sm:text-3xl">{g.baslik}</h1>
-        <div className="mt-2"><YazarSatiri ad={g.yazar.ad} sinif={g.yazar.sinif} universite={g.yazar.universite} tarih={g.olusturulma} okulGoster={baskaOkul} /></div>
+        <div className="mt-2"><YazarSatiri ad={g.yazar.ad} sinif={g.yazar.sinif} tarih={g.olusturulma} /></div>
 
         {sinavBilgisi.length > 0 && (
           <dl className="mt-5 grid gap-3 rounded-2xl bg-seftali/40 p-4 text-sm sm:grid-cols-2">
@@ -55,7 +54,7 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
         <p className="mt-5 whitespace-pre-line break-words leading-relaxed text-slate-700">{g.metin}</p>
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-mavi-100 pt-4">
-          <OyDugmesi hedefId={g.id} oy={g.oy} oyVerdim={g.oyVerdim} kendi={g.benimMi} />
+          <YildizPuani hedefId={g.id} ortalama={g.puan.ortalama} sayi={g.puan.sayi} benim={g.puan.benim} kendi={g.benimMi} />
           <span className="flex items-center gap-1">
             {!g.benimMi && <SikayetDugmesi hedefId={g.id} />}
             {(g.benimMi || admin) && <SilDugmesi hedefId={g.id} sonra="/kampus" />}
@@ -71,11 +70,11 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
             <li key={c.id} className={`kart p-5 ${c.enIyi ? "ring-2 ring-nane-koyu/40" : ""} ${c.gizli ? "opacity-60" : ""}`}>
               {c.enIyi && <p className="mb-2 text-xs font-bold text-nane-koyu">✓ Soruyu soranın seçtiği en iyi cevap</p>}
               {c.gizli && <p className="mb-2 text-xs font-bold text-pembe-koyu">Şikayet nedeniyle gizlendi</p>}
-              <YazarSatiri ad={c.yazar.ad} sinif={c.yazar.sinif} universite={c.yazar.universite} tarih={c.olusturulma} okulGoster={c.yazar.universite !== o.profil!.universite} />
+              <YazarSatiri ad={c.yazar.ad} sinif={c.yazar.sinif} tarih={c.olusturulma} />
               <p className="mt-3 whitespace-pre-line break-words text-slate-700">{c.metin}</p>
               <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
                 <span className="flex flex-wrap items-center gap-2">
-                  <OyDugmesi hedefId={c.id} oy={c.oy} oyVerdim={c.oyVerdim} kendi={c.benimMi} />
+                  <YildizPuani kucuk hedefId={c.id} ortalama={c.puan.ortalama} sayi={c.puan.sayi} benim={c.puan.benim} kendi={c.benimMi} />
                   {g.benimMi && g.tur === "soru" && !c.benimMi && <EnIyiDugmesi cevapId={c.id} secili={c.enIyi} />}
                 </span>
                 <span className="flex items-center gap-1">

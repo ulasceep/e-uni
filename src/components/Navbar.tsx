@@ -46,7 +46,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
   );
 
   return (
-    <header className="sticky top-0 z-40 border-b border-mavi-100 bg-white/80 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-mavi-100 bg-yuzey/80 backdrop-blur-md">
       <nav className="kapsayici flex h-16 items-center justify-between">
         <Link href={kullanici ? "/panel" : "/"} aria-label="e-üni"><Logo /></Link>
         <div className="hidden items-center gap-1 xl:flex">

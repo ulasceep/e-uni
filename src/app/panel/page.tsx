@@ -38,7 +38,7 @@ export default async function PanelSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={ASISTAN_MENUSU} />
+      <AltMenu ogeler={ASISTAN_MENUSU} aktif="/panel" />
       <h1 className="baslik text-4xl">Merhaba{oturum.profil ? `, ${oturum.profil.ad}` : ""} 👋</h1>
       <p className="mt-1 text-slate-600">{bolum?.ad}{oturum.profil ? ` · ${oturum.profil.sinif}. sınıf · ${oturum.profil.universite}` : ""}</p>
 

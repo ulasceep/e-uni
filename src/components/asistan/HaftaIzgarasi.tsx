@@ -7,7 +7,7 @@ const STIL: Record<HaftaDurumu, { sinif: string; simge: string }> = {
   gelisiyor: { sinif: "bg-limon text-limon-koyu", simge: "~" },
   zayif: { sinif: "bg-pembe text-pembe-koyu", simge: "!" },
   "veri-az": { sinif: "bg-mavi-100 text-mavi-700", simge: "·" },
-  baslanmadi: { sinif: "bg-white text-slate-400 ring-1 ring-inset ring-mavi-100", simge: "" },
+  baslanmadi: { sinif: "bg-yuzey text-slate-400 ring-1 ring-inset ring-mavi-100", simge: "" },
 };
 
 export function DurumLejant() {
@@ -38,7 +38,7 @@ export default function HaftaIzgarasi({ ders }: { ders: DersAnalizi }) {
               <span>{h.hafta}</span>
               <span aria-hidden className="text-[10px] leading-none">{STIL[h.durum].simge}</span>
             </Link>
-            <span className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-1 hidden w-48 -translate-x-1/2 rounded-xl bg-mavi-900 px-3 py-2 text-xs text-white group-hover:block">
+            <span className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-1 hidden w-48 -translate-x-1/2 rounded-xl bg-[#1b3558] px-3 py-2 text-xs text-white group-hover:block">
               <b>{h.hafta}. {h.baslik}</b><br />
               {DURUM_ETIKET[h.durum]}{h.oran !== null ? ` · %${h.oran}` : ""} · {h.cozulen} soru · {h.goruntuleme} kez bakıldı
             </span>

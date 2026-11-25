@@ -84,7 +84,7 @@ export default function AramaliSecim({
         <span aria-hidden className={`pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-xs transition ${acik ? "rotate-180" : ""}`}>▾</span>
       </div>
       {acik && (
-        <ul ref={liste} id={`${id}-liste`} role="listbox" className="absolute z-30 mt-1 max-h-72 w-full overflow-y-auto rounded-2xl border border-mavi-100 bg-white p-1 shadow-kabarik">
+        <ul ref={liste} id={`${id}-liste`} role="listbox" className="absolute z-30 mt-1 max-h-72 w-full overflow-y-auto rounded-2xl border border-mavi-100 bg-yuzey p-1 shadow-kabarik">
           {sonuclar.length === 0 ? (
             <li className="px-3 py-3 text-sm text-slate-500">{bosMesaj}</li>
           ) : (

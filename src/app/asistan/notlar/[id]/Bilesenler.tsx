@@ -81,7 +81,7 @@ export function NotCalisma({ id, ozet, kartlar, bilinen, vize, kavramlar }: {
       <div role="tablist" aria-label="Not içeriği" className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-2 pt-1">
         {sekmeler.map(([s, ad]) => (
           <button key={s} type="button" role="tab" aria-selected={sekme === s} onClick={() => setSekme(s)}
-            className={`shrink-0 rounded-full px-4 py-2 text-sm font-bold transition ${sekme === s ? "bg-mavi-500 text-white shadow-kabarik" : "bg-white text-slate-600 shadow-kart hover:text-mavi-700"}`}>
+            className={`shrink-0 rounded-full px-4 py-2 text-sm font-bold transition ${sekme === s ? "bg-mavi-500 text-white shadow-kabarik" : "bg-yuzey text-slate-600 shadow-kart hover:text-mavi-700"}`}>
             {ad}
           </button>
         ))}
@@ -143,7 +143,7 @@ function Kartlar({ id, kartlar, bilinenIlk }: { id: string; kartlar: { on: strin
           <button type="button" onClick={() => setCevrik((c) => !c)} aria-label={cevrik ? "Kartın ön yüzünü göster" : "Cevabı göster"}
             className="mt-4 block w-full [perspective:1200px]">
             <span className={`relative block min-h-64 w-full transition-transform duration-500 [transform-style:preserve-3d] ${cevrik ? "[transform:rotateY(180deg)]" : ""}`}>
-              <span className="absolute inset-0 flex flex-col items-center justify-center rounded-3xl bg-white p-8 text-center shadow-kabarik [backface-visibility:hidden]">
+              <span className="absolute inset-0 flex flex-col items-center justify-center rounded-3xl bg-yuzey p-8 text-center shadow-kabarik [backface-visibility:hidden]">
                 <span className="text-xs font-bold uppercase tracking-wider text-mavi-500">Soru</span>
                 <span className="mt-3 text-xl font-bold text-mavi-900">{kart.on}</span>
                 <span className="mt-6 text-xs text-slate-400">Cevabı görmek için dokun</span>

@@ -29,7 +29,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={DERS_MENUSU} />
+      <AltMenu ogeler={DERS_MENUSU} aktif="/dersler" />
       {adminMi(oturum) && <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }]} />}
       <p className="mt-3 text-sm font-semibold text-mavi-600">{bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
       <h1 className="baslik text-4xl">{bolum.ad}</h1>

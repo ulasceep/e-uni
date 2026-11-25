@@ -41,7 +41,7 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
                 <li key={i} className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-mavi-50 px-4 py-2">
                   <span className="font-semibold">{u.paket_ad}</span>
                   <span className="text-slate-600">{u.baslangic.toLocaleDateString("tr-TR")} → {u.bitis.toLocaleDateString("tr-TR")}</span>
-                  <span className={`etiket ${durum === "Aktif" ? "bg-nane text-nane-koyu" : durum === "Sırada" ? "bg-lila text-lila-koyu" : "bg-white text-slate-500"}`}>{durum}</span>
+                  <span className={`etiket ${durum === "Aktif" ? "bg-nane text-nane-koyu" : durum === "Sırada" ? "bg-lila text-lila-koyu" : "bg-yuzey text-slate-500"}`}>{durum}</span>
                 </li>
               );
             })}

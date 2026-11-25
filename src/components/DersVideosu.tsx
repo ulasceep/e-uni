@@ -42,14 +42,14 @@ export default function DersVideolari({ videolar }: { videolar: { baslik: string
         if (k.tur === "baglanti") {
           return (
             <a key={i} href={k.src} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 rounded-2xl bg-mavi-50 p-3 font-semibold text-mavi-700 hover:bg-mavi-100">
-              <span aria-hidden className="grid h-9 w-9 place-items-center rounded-xl bg-white">▶</span> {v.baslik} <span className="ml-auto text-xs">yeni sekmede aç ↗</span>
+              <span aria-hidden className="grid h-9 w-9 place-items-center rounded-xl bg-yuzey">▶</span> {v.baslik} <span className="ml-auto text-xs">yeni sekmede aç ↗</span>
             </a>
           );
         }
         return (
-          <div key={i} className="overflow-hidden rounded-2xl border border-mavi-100 bg-white">
+          <div key={i} className="overflow-hidden rounded-2xl border border-mavi-100 bg-yuzey">
             {acik === i ? (
-              <div className="aspect-video w-full bg-mavi-900">
+              <div className="aspect-video w-full bg-black">
                 {k.tur === "iframe" ? (
                   <iframe src={k.src} title={v.baslik} className="h-full w-full" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen loading="lazy" referrerPolicy="strict-origin-when-cross-origin" />
                 ) : (

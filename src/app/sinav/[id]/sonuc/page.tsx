@@ -97,7 +97,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
       )}
 
       {ozet.yanlis > 0 && (
-        <div className="mt-6 flex flex-wrap items-center gap-3 rounded-3xl bg-white p-5 shadow-kart">
+        <div className="mt-6 flex flex-wrap items-center gap-3 rounded-3xl bg-yuzey p-5 shadow-kart">
           <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-pembe text-lg font-extrabold text-pembe-koyu">✎</span>
           <div className="min-w-0 flex-1">
             <p className="font-bold">{ozet.yanlis} soru yanlış defterine eklendi</p>
@@ -108,7 +108,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
       )}
 
       {zayif.length > 0 && (
-        <div className="mt-6 rounded-3xl bg-white p-5 shadow-kart">
+        <div className="mt-6 rounded-3xl bg-yuzey p-5 shadow-kart">
           <p className="font-bold">📌 Tekrar etmen gereken haftalar</p>
           <p className="mt-1 text-sm text-slate-600">{zayif.map((h) => `${h}. ${haftaAdi(h)}`).join(" · ")}</p>
           <Link href={`/testler?ders=${sinav.dersId}&haftalar=${zayif.join(",")}`} className="btn-cerceve mt-3 text-sm">Sadece bu haftalardan sınav ol</Link>

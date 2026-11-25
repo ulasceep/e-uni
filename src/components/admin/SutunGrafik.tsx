@@ -17,7 +17,7 @@ export default function SutunGrafik({ baslik, veri, birim }: { baslik: string; v
               {/* Geniş, görünmez dokunma alanı */}
               <div className="w-full max-w-6 rounded-t-[4px] bg-mavi-600 transition group-hover:bg-mavi-700" style={{ height: v.deger ? `${(v.deger / enBuyuk) * 100}%` : "0" }} />
               {i === tepeIndeks && <span className="absolute -top-5 text-xs font-bold text-mavi-900" style={{ bottom: `${(v.deger / enBuyuk) * 100}%` }}>{v.deger}</span>}
-              <span className="pointer-events-none absolute bottom-full z-10 mb-1 hidden whitespace-nowrap rounded-lg bg-mavi-900 px-2 py-1 text-xs text-white group-hover:block">
+              <span className="pointer-events-none absolute bottom-full z-10 mb-1 hidden whitespace-nowrap rounded-lg bg-[#1b3558] px-2 py-1 text-xs text-white group-hover:block">
                 {gunAy(v.etiket)}: <b>{v.deger}</b> {birim}
               </span>
             </div>

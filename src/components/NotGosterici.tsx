@@ -59,7 +59,7 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
       i++;
       while (i < satirlar.length && !satirlar[i].trim().startsWith("```")) kod.push(satirlar[i++]);
       i++;
-      ogeler.push(<pre key={k()} className="my-4 overflow-x-auto rounded-2xl bg-mavi-900 px-4 py-3 font-mono text-sm leading-relaxed text-mavi-50"><code>{kod.join("\n")}</code></pre>);
+      ogeler.push(<pre key={k()} className="my-4 overflow-x-auto rounded-2xl bg-[#1b3558] px-4 py-3 font-mono text-sm leading-relaxed text-[#f3f9ff]"><code>{kod.join("\n")}</code></pre>);
       continue;
     }
     // Başlıklar

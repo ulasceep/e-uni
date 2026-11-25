@@ -17,11 +17,11 @@ export default async function Odemeler({ searchParams }: { searchParams: Promise
     <div>
       <div className="flex flex-wrap gap-1">
         {[[undefined, "Tümü"] as const, ...Object.entries(DURUM).map(([k, v]) => [k, v[0]] as const)].map(([k, ad]) => (
-          <Link key={ad} href={k ? `/admin/odemeler?durum=${k}` : "/admin/odemeler"} className={`rounded-full px-3 py-1.5 text-xs font-bold ${d === k ? "bg-mavi-500 text-white" : "bg-white text-slate-600 shadow-kart hover:bg-mavi-50"}`}>{ad}</Link>
+          <Link key={ad} href={k ? `/admin/odemeler?durum=${k}` : "/admin/odemeler"} className={`rounded-full px-3 py-1.5 text-xs font-bold ${d === k ? "bg-mavi-500 text-white" : "bg-yuzey text-slate-600 shadow-kart hover:bg-mavi-50"}`}>{ad}</Link>
         ))}
       </div>
       <p className="mt-4 text-sm text-slate-500">{toplam} kayıt</p>
-      <div className="mt-2 overflow-x-auto rounded-3xl bg-white shadow-kart">
+      <div className="mt-2 overflow-x-auto rounded-3xl bg-yuzey shadow-kart">
         <table className="w-full min-w-[720px] text-left text-sm">
           <thead className="border-b border-mavi-100 text-xs uppercase tracking-wider text-slate-500">
             <tr><th className="px-4 py-3">Tarih</th><th className="px-4 py-3">Öğrenci</th><th className="px-4 py-3">Paket</th><th className="px-4 py-3 text-right">Tutar</th><th className="px-4 py-3">Yöntem</th><th className="px-4 py-3">Durum</th></tr>

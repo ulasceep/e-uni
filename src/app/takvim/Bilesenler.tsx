@@ -151,7 +151,7 @@ export function SinavSilDugmesi({ id, ad }: { id: string; ad: string }) {
         await istek(`/api/takvim?id=${id}`, "DELETE");
         router.refresh();
       }}
-      className="rounded-full p-1.5 text-slate-400 transition hover:bg-white/60 hover:text-pembe-koyu disabled:opacity-50"
+      className="rounded-full p-1.5 text-slate-400 transition hover:bg-yuzey/60 hover:text-pembe-koyu disabled:opacity-50"
     >
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" /></svg>
     </button>
@@ -177,7 +177,7 @@ export function GorevSatiri({ g }: { g: GorevGorunum }) {
   const s = TIP_STIL[g.tip];
   const elleIsaretlenebilir = !g.otomatik && g.tip !== "defter";
   return (
-    <li className={`flex items-center gap-3 rounded-2xl border border-mavi-100 bg-white p-3 transition sm:gap-4 ${tamam ? "opacity-60" : ""}`}>
+    <li className={`flex items-center gap-3 rounded-2xl border border-mavi-100 bg-yuzey p-3 transition sm:gap-4 ${tamam ? "opacity-60" : ""}`}>
       <button
         type="button"
         disabled={bekle || !elleIsaretlenebilir}

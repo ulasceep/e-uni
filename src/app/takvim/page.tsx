@@ -71,7 +71,7 @@ export default async function TakvimSayfasi() {
                   </p>
                   <div className="mt-3">
                     <div className="flex justify-between text-xs font-bold text-mavi-900/70"><span>Hazırlık</span><span>{s.ilerleme.tamam}/{s.ilerleme.toplam} görev</span></div>
-                    <div className="mt-1 h-2 overflow-hidden rounded-full bg-white/70">
+                    <div className="mt-1 h-2 overflow-hidden rounded-full bg-yuzey/70">
                       <div className="h-full rounded-full bg-mavi-500 transition-all" style={{ width: `${Math.max(oran, 3)}%` }} />
                     </div>
                   </div>
@@ -104,7 +104,7 @@ export default async function TakvimSayfasi() {
             )}
           </div>
           {plan.bugun.toplam > 0 && (
-            <div className="mt-3 h-2.5 overflow-hidden rounded-full bg-white shadow-kart">
+            <div className="mt-3 h-2.5 overflow-hidden rounded-full bg-yuzey shadow-kart">
               <div className="h-full rounded-full bg-gradient-to-r from-mavi-400 to-nane-koyu transition-all" style={{ width: `${Math.max(bugunOrani, 2)}%` }} />
             </div>
           )}
@@ -118,7 +118,7 @@ export default async function TakvimSayfasi() {
                     <p className="text-sm text-slate-500">{gunAdi(g.gun, { day: "numeric", month: "long" })}</p>
                   </div>
                   {g.sinavlar.map((s) => (
-                    <p key={s.id} className="mt-2 flex items-center gap-2 rounded-2xl bg-mavi-900 px-4 py-2.5 text-sm font-bold text-white">
+                    <p key={s.id} className="mt-2 flex items-center gap-2 rounded-2xl bg-[#1b3558] px-4 py-2.5 text-sm font-bold text-white">
                       <span aria-hidden>🎯</span> {s.dersAdi} {SINAV_TURLERI[s.tur].toLocaleLowerCase("tr-TR")} sınavı · {trSaat(s.tarih)}
                     </p>
                   ))}

@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GecisCubugu from "@/components/GecisCubugu";
 import { Suspense } from "react";
+import { cookies } from "next/headers";
 import { adminMi, oturumGetir } from "@/lib/uyelik";
 
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin", "latin-ext"], variable: "--font-jakarta", display: "swap" });
@@ -39,9 +40,13 @@ export const viewport: Viewport = {
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const o = await oturumGetir().catch(() => null);
   const kullanici = o ? { ad: o.profil?.ad ?? "", admin: adminMi(o), uyelikAktif: o.uyelik.aktif } : null;
+  // Görünüm tercihi (Hesabım > Görünüm) çerezde tutulur; sunucu doğru temayla çizer, sayfa açılırken renk sıçraması olmaz
+  const tercih = (await cookies()).get("tema")?.value;
+  const tema = tercih === "koyu" || tercih === "sistem" ? tercih : "acik";
   return (
-    <html lang="tr" className={jakarta.variable}>
+    <html lang="tr" className={jakarta.variable} data-tema={tema}>
       <body className="flex min-h-screen flex-col">
+        <div aria-hidden className="arka-plan"><span /><span /><span /></div>
         <Suspense fallback={null}><GecisCubugu /></Suspense>
         <Navbar kullanici={kullanici} />
         <main className="flex-1">{children}</main>

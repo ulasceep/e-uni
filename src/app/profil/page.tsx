@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
+import TemaSecici from "@/components/TemaSecici";
 import { bolumGetir } from "@/lib/depo";
 import { girisGerekli } from "@/lib/uyelik";
 import ProfilFormlari from "./ProfilFormlari";
@@ -29,6 +30,7 @@ export default async function ProfilSayfasi() {
         </dl>
         <p className="mt-3 text-xs text-slate-500">Kimlik bilgileri ve bölüm değiştirilemez. Hata varsa destek ile iletişime geç.</p>
       </div>
+      <TemaSecici />
       <ProfilFormlari universite={o.profil.universite} sinif={o.profil.sinif} enFazlaSinif={bolum?.duzey === "onlisans" ? 2 : 4} universiteler={universiteler.map((u) => u.ad)} />
     </div>
   );

@@ -4,33 +4,45 @@ export default {
   content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     extend: {
+      // Renkler CSS değişkenlerinden gelir (globals.css): açık/koyu tema yalnızca değişkenleri değiştirir
       colors: {
         // Ana renk: açık / gök mavisi
         mavi: {
-          50: "#f3f9ff",
-          100: "#e4f1ff",
-          200: "#c9e3ff",
-          300: "#a0cfff",
-          400: "#68b4fb",
-          500: "#3e9bf2",
-          600: "#2580dc",
-          700: "#1d68b8",
-          800: "#1c518d",
-          900: "#1b3558",
+          50: "rgb(var(--mavi-50) / <alpha-value>)",
+          100: "rgb(var(--mavi-100) / <alpha-value>)",
+          200: "rgb(var(--mavi-200) / <alpha-value>)",
+          300: "rgb(var(--mavi-300) / <alpha-value>)",
+          400: "rgb(var(--mavi-400) / <alpha-value>)",
+          500: "rgb(var(--mavi-500) / <alpha-value>)",
+          600: "rgb(var(--mavi-600) / <alpha-value>)",
+          700: "rgb(var(--mavi-700) / <alpha-value>)",
+          800: "rgb(var(--mavi-800) / <alpha-value>)",
+          900: "rgb(var(--mavi-900) / <alpha-value>)",
         },
+        // Metin grileri (koyu modda açık tonlara döner)
+        slate: {
+          300: "rgb(var(--slate-300) / <alpha-value>)",
+          400: "rgb(var(--slate-400) / <alpha-value>)",
+          500: "rgb(var(--slate-500) / <alpha-value>)",
+          600: "rgb(var(--slate-600) / <alpha-value>)",
+          700: "rgb(var(--slate-700) / <alpha-value>)",
+          800: "rgb(var(--slate-800) / <alpha-value>)",
+        },
+        // Kart ve kutu zemini (açıkta beyaz, koyuda lacivert)
+        yuzey: "rgb(var(--yuzey) / <alpha-value>)",
         // Pastel vurgular (zemin + koyu yazı rengi çiftleri)
-        lila: { DEFAULT: "#ece6ff", koyu: "#6a4fd6" },
-        nane: { DEFAULT: "#daf5ea", koyu: "#1d8a5b" },
-        seftali: { DEFAULT: "#ffe7da", koyu: "#c4552a" },
-        limon: { DEFAULT: "#fff5c9", koyu: "#8f7100" },
-        pembe: { DEFAULT: "#ffe2ee", koyu: "#c23a76" },
+        lila: { DEFAULT: "rgb(var(--lila) / <alpha-value>)", koyu: "rgb(var(--lila-koyu) / <alpha-value>)" },
+        nane: { DEFAULT: "rgb(var(--nane) / <alpha-value>)", koyu: "rgb(var(--nane-koyu) / <alpha-value>)" },
+        seftali: { DEFAULT: "rgb(var(--seftali) / <alpha-value>)", koyu: "rgb(var(--seftali-koyu) / <alpha-value>)" },
+        limon: { DEFAULT: "rgb(var(--limon) / <alpha-value>)", koyu: "rgb(var(--limon-koyu) / <alpha-value>)" },
+        pembe: { DEFAULT: "rgb(var(--pembe) / <alpha-value>)", koyu: "rgb(var(--pembe-koyu) / <alpha-value>)" },
       },
       fontFamily: {
         sans: ["var(--font-jakarta)", "system-ui", "-apple-system", "'Segoe UI'", "Roboto", "Arial", "sans-serif"],
       },
       boxShadow: {
-        kart: "0 1px 2px rgba(27,53,88,.04), 0 8px 24px rgba(37,128,220,.08)",
-        kabarik: "0 12px 32px rgba(37,128,220,.18)",
+        kart: "var(--golge-kart)",
+        kabarik: "var(--golge-kabarik)",
       },
     },
   },

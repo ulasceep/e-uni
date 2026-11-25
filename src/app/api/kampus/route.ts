@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { COK_DENEME, hizSiniri } from "@/lib/hizSiniri";
-import { cevapEkle, enIyiSec, gonderiOlustur, icerikSil, kanallar, oyDegistir, sikayetEt, uygunsuzMu, SINAV_ADLARI, SORU_TIPLERI } from "@/lib/kampus";
+import { cevapEkle, enIyiSec, gonderiOlustur, icerikSil, kanallar, puanVer, sikayetEt, uygunsuzMu, SINAV_ADLARI, SORU_TIPLERI } from "@/lib/kampus";
 import { adminMi, oturumGetir } from "@/lib/uyelik";
 import { tumDersler } from "@/lib/depo";
 
@@ -11,7 +11,7 @@ const temiz = (en: number, az = 1) => z.string().trim().min(az).max(en).transfor
 const Istek = z.discriminatedUnion("islem", [
   z.object({
     islem: z.literal("gonderi"),
-    tur: z.enum(["soru", "sinav", "not", "grup"]),
+    tur: z.enum(["soru", "sinav", "not"]),
     dersId: z.string().regex(/^[a-z0-9-]+$/),
     baslik: temiz(140, 3),
     metin: temiz(5000, 10),
@@ -24,7 +24,7 @@ const Istek = z.discriminatedUnion("islem", [
     }).default({}),
   }),
   z.object({ islem: z.literal("cevap"), gonderiId: kimlik, metin: temiz(3000, 2) }),
-  z.object({ islem: z.literal("oy"), hedefId: kimlik }),
+  z.object({ islem: z.literal("puan"), hedefId: kimlik, puan: z.number().int().min(1).max(5) }),
   z.object({ islem: z.literal("sikayet"), hedefId: kimlik, neden: z.enum(["hakaret", "spam", "kopya", "telif", "kisisel", "diger"]) }),
   z.object({ islem: z.literal("enIyi"), cevapId: kimlik }),
   z.object({ islem: z.literal("sil"), hedefId: kimlik }),
@@ -59,17 +59,17 @@ export async function POST(req: Request) {
     case "cevap": {
       if (!(await hizSiniri("kampus-cevap", id, admin ? 1000 : 60, 86400))) return hata("Bugünlük cevap sınırına ulaştın.", 429);
       if (uygunsuzMu(d.metin)) return hata(UYGUNSUZ);
-      const cevapId = await cevapEkle(id, d.gonderiId, d.metin, admin);
+      const cevapId = await cevapEkle(id, d.gonderiId, d.metin, o.profil);
       return cevapId ? NextResponse.json({ id: cevapId }) : hata("Gönderi bulunamadı.", 404);
     }
-    case "oy": {
-      if (!(await hizSiniri("kampus-oy", id, 300, 86400))) return hata(COK_DENEME, 429);
-      const r = await oyDegistir(id, d.hedefId);
+    case "puan": {
+      if (!(await hizSiniri("kampus-puan", id, 300, 86400))) return hata(COK_DENEME, 429);
+      const r = await puanVer(id, o.profil, d.hedefId, d.puan);
       return typeof r === "string" ? hata(r) : NextResponse.json(r);
     }
     case "sikayet": {
       if (!(await hizSiniri("kampus-sikayet", id, 30, 86400))) return hata(COK_DENEME, 429);
-      const r = await sikayetEt(id, d.hedefId, d.neden);
+      const r = await sikayetEt(id, o.profil, d.hedefId, d.neden);
       return r ? hata(r) : NextResponse.json({ tamam: true });
     }
     case "enIyi": {

@@ -101,7 +101,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
           <p className="text-xs text-slate-500">{sorular.length - bosSayisi}/{sorular.length} cevaplandı</p>
         </div>
         <div className="flex items-center gap-3">
-          <span aria-live="off" className={`etiket text-sm tabular-nums ${az ? "animate-pulse bg-pembe text-pembe-koyu" : "bg-white text-mavi-700 shadow-kart"}`}>
+          <span aria-live="off" className={`etiket text-sm tabular-nums ${az ? "animate-pulse bg-pembe text-pembe-koyu" : "bg-yuzey text-mavi-700 shadow-kart"}`}>
             ⏱ {kalan === null ? "--:--" : sureYaz(kalan)}
           </span>
           <button onClick={() => setOnay(true)} disabled={gonderiliyor} className="btn-ana px-4 py-2 text-sm">Bitir</button>
@@ -180,7 +180,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
       </div>
 
       {(onay || gonderiliyor) && (
-        <div className="fixed inset-0 z-50 grid place-items-center bg-mavi-900/20 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="onay-baslik">
+        <div className="fixed inset-0 z-50 grid place-items-center bg-[#0a111f]/40 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="onay-baslik">
           <div className="kart w-full max-w-sm text-center">
             {gonderiliyor ? (
               <>

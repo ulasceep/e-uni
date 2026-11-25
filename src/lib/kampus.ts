@@ -3,12 +3,11 @@ import { sql } from "./db";
 import { bolumDersleri, tumDersler } from "./depo";
 import type { Profil } from "./uyelik";
 
-export type KampusTuru = "soru" | "sinav" | "not" | "grup";
+export type KampusTuru = "soru" | "sinav" | "not";
 export const KAMPUS_TURLERI: Record<KampusTuru, { ad: string; cogul: string; ikon: string; renk: string; aciklama: string }> = {
   soru: { ad: "Soru", cogul: "Sorular", ikon: "❓", renk: "bg-mavi-100 text-mavi-800", aciklama: "Takıldığın bir konuyu ya da soruyu sor" },
   sinav: { ad: "Sınav deneyimi", cogul: "Sınav deneyimleri", ikon: "🎯", renk: "bg-seftali text-seftali-koyu", aciklama: "Sınavda neler çıktı, hoca nasıl sordu?" },
   not: { ad: "Not / ipucu", cogul: "Notlar", ikon: "📝", renk: "bg-nane text-nane-koyu", aciklama: "Kendi notunu, özetini ya da ipucunu paylaş" },
-  grup: { ad: "Çalışma grubu", cogul: "Çalışma grupları", ikon: "👥", renk: "bg-lila text-lila-koyu", aciklama: "Birlikte çalışacak arkadaş bul" },
 };
 export const SINAV_ADLARI: Record<string, string> = { vize: "Vize", final: "Final", butunleme: "Bütünleme", quiz: "Quiz", odev: "Ödev / proje" };
 export const SORU_TIPLERI: Record<string, string> = { klasik: "Klasik", coktan: "Çoktan seçmeli", dy: "Doğru / Yanlış", bosluk: "Boşluk doldurma", uygulama: "Uygulama / kod" };
@@ -18,15 +17,18 @@ const SAYFA = 20;
 
 export type SinavEki = { sinav?: string; donem?: string; hoca?: string; tipler?: string[]; konular?: string };
 
-export type Yazar = { ad: string; sinif: number; universite: string; bolumAd?: string };
+export type Yazar = { ad: string; sinif: number };
+/** Puan özeti: ortalama (1 ondalık) ve kaç kişinin puan verdiği; benim = izleyenin verdiği puan */
+export type Puan = { ortalama: number | null; sayi: number; benim: number | null };
+const puanOzeti = (toplam: number, sayi: number, benim: number | null): Puan => ({ ortalama: sayi ? Math.round((toplam / sayi) * 10) / 10 : null, sayi, benim });
 export type KampusGonderi = {
   id: string; kullaniciId: string; tur: KampusTuru; dersId: string; dersAd: string; baslik: string; metin: string; ek: SinavEki;
-  oy: number; cevapSayisi: number; cozuldu: boolean; gizli: boolean; sikayet: number; olusturulma: Date;
-  yazar: Yazar; benimMi: boolean; oyVerdim: boolean;
+  puan: Puan; cevapSayisi: number; cozuldu: boolean; gizli: boolean; sikayet: number; olusturulma: Date;
+  yazar: Yazar; benimMi: boolean;
 };
 export type KampusCevap = {
-  id: string; kullaniciId: string; metin: string; oy: number; gizli: boolean; sikayet: number; olusturulma: Date;
-  yazar: Yazar; benimMi: boolean; oyVerdim: boolean; enIyi: boolean;
+  id: string; kullaniciId: string; metin: string; puan: Puan; gizli: boolean; sikayet: number; olusturulma: Date;
+  yazar: Yazar; benimMi: boolean; enIyi: boolean;
 };
 
 /** Gizlilik: tam ad yerine "Mehmet D." gösterilir */
@@ -42,8 +44,8 @@ export const uygunsuzMu = (metin: string) => kufurDeseni.test(metin.toLocaleLowe
 // ---------------- Okuma ----------------
 type Satir = {
   id: string; kullanici_id: string; tur: KampusTuru; ders_id: string; baslik: string; metin: string; ek: SinavEki;
-  oy: number; cevap_sayisi: number; en_iyi_cevap: string | null; gizli: boolean; sikayet: number; olusturulma: Date;
-  ad: string | null; soyad: string | null; sinif: number | null; universite: string; oy_verdim: boolean;
+  puan_toplam: number; puan_sayisi: number; cevap_sayisi: number; en_iyi_cevap: string | null; gizli: boolean; sikayet: number; olusturulma: Date;
+  ad: string | null; soyad: string | null; sinif: number | null; universite: string; benim_puan: number | null;
 };
 
 async function dersAdlari(): Promise<Map<string, string>> {
@@ -54,26 +56,32 @@ function cevir(r: Satir, izleyen: string, adlar: Map<string, string>, kisaltilmi
   return {
     id: r.id, kullaniciId: r.kullanici_id, tur: r.tur, dersId: r.ders_id, dersAd: r.ders_id === "genel" ? "Bölüm geneli" : adlar.get(r.ders_id) ?? r.ders_id,
     baslik: r.baslik, metin: kisaltilmis && r.metin.length > 280 ? r.metin.slice(0, 280).trimEnd() + "…" : r.metin, ek: r.ek ?? {},
-    oy: r.oy, cevapSayisi: r.cevap_sayisi, cozuldu: Boolean(r.en_iyi_cevap), gizli: r.gizli, sikayet: r.sikayet, olusturulma: r.olusturulma,
-    yazar: { ad: r.ad ? gorunenAd(r.ad, r.soyad ?? "") : "Silinmiş hesap", sinif: r.sinif ?? 0, universite: r.universite },
-    benimMi: r.kullanici_id === izleyen, oyVerdim: r.oy_verdim,
+    puan: puanOzeti(r.puan_toplam, r.puan_sayisi, r.benim_puan), cevapSayisi: r.cevap_sayisi, cozuldu: Boolean(r.en_iyi_cevap),
+    gizli: r.gizli, sikayet: r.sikayet, olusturulma: r.olusturulma,
+    yazar: { ad: r.ad ? gorunenAd(r.ad, r.soyad ?? "") : "Silinmiş hesap", sinif: r.sinif ?? 0 },
+    benimMi: r.kullanici_id === izleyen,
   };
 }
 
 export type AkisFiltresi = {
   dersId: string | null; // null = bölümün tüm kanalları
   tur: KampusTuru | null;
-  kapsam: "okul" | "tum";
-  sirala: "yeni" | "populer";
+  sirala: "yeni" | "puan";
   sayfa: number;
 };
 
-/** Kampüs akışı. Gizlenen içerik yalnızca sahibine ve yöneticiye görünür. */
+/**
+ * "En yüksek puan" sıralaması: az sayıda puanla öne geçmeyi önlemek için Bayes ortalaması kullanılır
+ * (her içeriğe 3 yıldızlık 2 sanal puan eklenmiş gibi). 1 kişinin 5 yıldızı, 20 kişinin 4,6 ortalamasını geçemez.
+ */
+const BAYES = (t: string) => `(${t}.puan_toplam + 6.0) / (${t}.puan_sayisi + 2)`;
+
+/** Kampüs akışı: yalnızca öğrencinin kendi üniversitesi. Gizlenen içerik yalnızca sahibine ve yöneticiye görünür. */
 export async function akisGetir(profil: Profil, izleyen: string, f: AkisFiltresi): Promise<{ gonderiler: KampusGonderi[]; dahaVar: boolean }> {
   const db = sql();
   const admin = profil.rol === "admin";
   const kosullar = [
-    f.kapsam === "okul" ? db`g.universite = ${profil.universite}` : db`true`,
+    admin ? db`true` : db`g.universite = ${profil.universite}`,
     f.dersId === null ? db`g.bolum_id = ${profil.bolumId}`
       : f.dersId === "genel" ? db`g.ders_id = 'genel' and g.bolum_id = ${profil.bolumId}`
       : db`g.ders_id = ${f.dersId}`,
@@ -81,10 +89,10 @@ export async function akisGetir(profil: Profil, izleyen: string, f: AkisFiltresi
     admin ? db`true` : db`(not g.gizli or g.kullanici_id = ${izleyen})`,
   ];
   const nerede = kosullar.reduce((a, k) => db`${a} and ${k}`);
-  const sira = f.sirala === "populer" ? db`(g.oy * 2 + g.cevap_sayisi) desc, g.olusturulma desc` : db`g.olusturulma desc`;
+  const sira = f.sirala === "puan" ? db`${db.unsafe(BAYES("g"))} desc, g.puan_sayisi desc, g.olusturulma desc` : db`g.olusturulma desc`;
   const satirlar = await db<Satir[]>`
     select g.*, p.ad, p.soyad, p.sinif,
-      exists (select 1 from kampus_oylar o where o.kullanici_id = ${izleyen} and o.hedef_id = g.id) as oy_verdim
+      (select o.puan from kampus_puanlar o where o.kullanici_id = ${izleyen} and o.hedef_id = g.id) as benim_puan
     from kampus_gonderiler g left join profiller p on p.id = g.kullanici_id
     where ${nerede}
     order by ${sira}
@@ -93,26 +101,30 @@ export async function akisGetir(profil: Profil, izleyen: string, f: AkisFiltresi
   return { gonderiler: satirlar.slice(0, SAYFA).map((r) => cevir(r, izleyen, adlar, true)), dahaVar: satirlar.length > SAYFA };
 }
 
-export async function gonderiGetir(id: string, izleyen: string, admin: boolean): Promise<{ gonderi: KampusGonderi; cevaplar: KampusCevap[] } | null> {
+export async function gonderiGetir(id: string, izleyen: string, profil: Profil): Promise<{ gonderi: KampusGonderi; cevaplar: KampusCevap[] } | null> {
+  const admin = profil.rol === "admin";
   if (!/^[0-9a-f-]{36}$/.test(id)) return null;
   const db = sql();
   const [r] = await db<Satir[]>`
     select g.*, p.ad, p.soyad, p.sinif,
-      exists (select 1 from kampus_oylar o where o.kullanici_id = ${izleyen} and o.hedef_id = g.id) as oy_verdim
+      (select o.puan from kampus_puanlar o where o.kullanici_id = ${izleyen} and o.hedef_id = g.id) as benim_puan
     from kampus_gonderiler g left join profiller p on p.id = g.kullanici_id where g.id = ${id}`;
   if (!r || (r.gizli && !admin && r.kullanici_id !== izleyen)) return null;
-  const cs = await db<{ id: string; kullanici_id: string; metin: string; oy: number; gizli: boolean; sikayet: number; olusturulma: Date; ad: string | null; soyad: string | null; sinif: number | null; universite: string | null; oy_verdim: boolean }[]>`
-    select c.*, p.ad, p.soyad, p.sinif, p.universite,
-      exists (select 1 from kampus_oylar o where o.kullanici_id = ${izleyen} and o.hedef_id = c.id) as oy_verdim
+  // Paylaşımlar yalnızca aynı üniversitenin öğrencilerine açık
+  if (!admin && r.universite !== profil.universite) return null;
+  const cs = await db<{ id: string; kullanici_id: string; metin: string; puan_toplam: number; puan_sayisi: number; gizli: boolean; sikayet: number; olusturulma: Date; ad: string | null; soyad: string | null; sinif: number | null; benim_puan: number | null }[]>`
+    select c.*, p.ad, p.soyad, p.sinif,
+      (select o.puan from kampus_puanlar o where o.kullanici_id = ${izleyen} and o.hedef_id = c.id) as benim_puan
     from kampus_cevaplar c left join profiller p on p.id = c.kullanici_id
     where c.gonderi_id = ${id} ${admin ? db`` : db`and (not c.gizli or c.kullanici_id = ${izleyen})`}
-    order by (c.id = ${r.en_iyi_cevap ?? "00000000-0000-0000-0000-000000000000"}) desc, c.oy desc, c.olusturulma`;
+    order by (c.id = ${r.en_iyi_cevap ?? "00000000-0000-0000-0000-000000000000"}) desc, ${db.unsafe(BAYES("c"))} desc, c.olusturulma`;
   return {
     gonderi: cevir(r, izleyen, await dersAdlari()),
     cevaplar: cs.map((c) => ({
-      id: c.id, kullaniciId: c.kullanici_id, metin: c.metin, oy: c.oy, gizli: c.gizli, sikayet: c.sikayet, olusturulma: c.olusturulma,
-      yazar: { ad: c.ad ? gorunenAd(c.ad, c.soyad ?? "") : "Silinmiş hesap", sinif: c.sinif ?? 0, universite: c.universite ?? "" },
-      benimMi: c.kullanici_id === izleyen, oyVerdim: c.oy_verdim, enIyi: c.id === r.en_iyi_cevap,
+      id: c.id, kullaniciId: c.kullanici_id, metin: c.metin, puan: puanOzeti(c.puan_toplam, c.puan_sayisi, c.benim_puan),
+      gizli: c.gizli, sikayet: c.sikayet, olusturulma: c.olusturulma,
+      yazar: { ad: c.ad ? gorunenAd(c.ad, c.soyad ?? "") : "Silinmiş hesap", sinif: c.sinif ?? 0 },
+      benimMi: c.kullanici_id === izleyen, enIyi: c.id === r.en_iyi_cevap,
     })),
   };
 }
@@ -132,44 +144,48 @@ export async function gonderiOlustur(kullaniciId: string, profil: Profil, g: { t
   return r.id;
 }
 
-export async function cevapEkle(kullaniciId: string, gonderiId: string, metin: string, admin: boolean): Promise<string | null> {
+export async function cevapEkle(kullaniciId: string, gonderiId: string, metin: string, profil: Profil): Promise<string | null> {
+  const admin = profil.rol === "admin";
   return sql().begin(async (tx) => {
-    const [g] = await tx<{ gizli: boolean; kullanici_id: string }[]>`select gizli, kullanici_id from kampus_gonderiler where id = ${gonderiId} for update`;
+    const [g] = await tx<{ gizli: boolean; kullanici_id: string; universite: string }[]>`select gizli, kullanici_id, universite from kampus_gonderiler where id = ${gonderiId} for update`;
     if (!g || (g.gizli && !admin && g.kullanici_id !== kullaniciId)) return null;
+    if (!admin && g.universite !== profil.universite) return null;
     const [c] = await tx<{ id: string }[]>`insert into kampus_cevaplar (gonderi_id, kullanici_id, metin) values (${gonderiId}, ${kullaniciId}, ${metin}) returning id`;
     await tx`update kampus_gonderiler set cevap_sayisi = cevap_sayisi + 1 where id = ${gonderiId}`;
     return c.id;
   });
 }
 
-type Hedef = { tur: "gonderi" | "cevap"; kullaniciId: string; gonderiId: string };
+type Hedef = { tur: "gonderi" | "cevap"; kullaniciId: string; gonderiId: string; universite: string };
 async function hedefBul(id: string): Promise<Hedef | null> {
   const db = sql();
-  const [g] = await db<{ kullanici_id: string }[]>`select kullanici_id from kampus_gonderiler where id = ${id}`;
-  if (g) return { tur: "gonderi", kullaniciId: g.kullanici_id, gonderiId: id };
-  const [c] = await db<{ kullanici_id: string; gonderi_id: string }[]>`select kullanici_id, gonderi_id from kampus_cevaplar where id = ${id}`;
-  return c ? { tur: "cevap", kullaniciId: c.kullanici_id, gonderiId: c.gonderi_id } : null;
+  const [g] = await db<{ kullanici_id: string; universite: string }[]>`select kullanici_id, universite from kampus_gonderiler where id = ${id}`;
+  if (g) return { tur: "gonderi", kullaniciId: g.kullanici_id, gonderiId: id, universite: g.universite };
+  const [c] = await db<{ kullanici_id: string; gonderi_id: string; universite: string }[]>`
+    select c.kullanici_id, c.gonderi_id, g.universite from kampus_cevaplar c join kampus_gonderiler g on g.id = c.gonderi_id where c.id = ${id}`;
+  return c ? { tur: "cevap", kullaniciId: c.kullanici_id, gonderiId: c.gonderi_id, universite: c.universite } : null;
 }
 
-/** "Faydalı" oyu verir ya da geri alır. Yeni durumu döndürür. */
-export async function oyDegistir(kullaniciId: string, hedefId: string): Promise<{ oyVerdim: boolean; oy: number } | string> {
+/** 1-5 yıldız puan verir ya da verdiği puanı değiştirir. Güncel özeti döndürür. */
+export async function puanVer(kullaniciId: string, profil: Profil, hedefId: string, puan: number): Promise<Puan | string> {
   const h = await hedefBul(hedefId);
-  if (!h) return "İçerik bulunamadı.";
-  if (h.kullaniciId === kullaniciId) return "Kendi paylaşımına oy veremezsin.";
+  if (!h || (profil.rol !== "admin" && h.universite !== profil.universite)) return "İçerik bulunamadı.";
+  if (h.kullaniciId === kullaniciId) return "Kendi paylaşımına puan veremezsin.";
   return sql().begin(async (tx) => {
-    const eklenen = await tx`insert into kampus_oylar (kullanici_id, hedef_id) values (${kullaniciId}, ${hedefId}) on conflict do nothing returning hedef_id`;
-    const fark = eklenen.length ? 1 : -1;
-    if (!eklenen.length) await tx`delete from kampus_oylar where kullanici_id = ${kullaniciId} and hedef_id = ${hedefId}`;
+    const [eski] = await tx<{ puan: number }[]>`select puan from kampus_puanlar where kullanici_id = ${kullaniciId} and hedef_id = ${hedefId} for update`;
+    await tx`insert into kampus_puanlar (kullanici_id, hedef_id, puan) values (${kullaniciId}, ${hedefId}, ${puan})
+             on conflict (kullanici_id, hedef_id) do update set puan = excluded.puan, olusturulma = now()`;
+    const fark = puan - (eski?.puan ?? 0), yeni = eski ? 0 : 1;
     const [r] = h.tur === "gonderi"
-      ? await tx<{ oy: number }[]>`update kampus_gonderiler set oy = greatest(0, oy + ${fark}) where id = ${hedefId} returning oy`
-      : await tx<{ oy: number }[]>`update kampus_cevaplar set oy = greatest(0, oy + ${fark}) where id = ${hedefId} returning oy`;
-    return { oyVerdim: fark === 1, oy: r.oy };
+      ? await tx<{ t: number; n: number }[]>`update kampus_gonderiler set puan_toplam = puan_toplam + ${fark}, puan_sayisi = puan_sayisi + ${yeni} where id = ${hedefId} returning puan_toplam as t, puan_sayisi as n`
+      : await tx<{ t: number; n: number }[]>`update kampus_cevaplar set puan_toplam = puan_toplam + ${fark}, puan_sayisi = puan_sayisi + ${yeni} where id = ${hedefId} returning puan_toplam as t, puan_sayisi as n`;
+    return puanOzeti(r.t, r.n, puan);
   });
 }
 
-export async function sikayetEt(kullaniciId: string, hedefId: string, neden: string): Promise<string | null> {
+export async function sikayetEt(kullaniciId: string, profil: Profil, hedefId: string, neden: string): Promise<string | null> {
   const h = await hedefBul(hedefId);
-  if (!h) return "İçerik bulunamadı.";
+  if (!h || (profil.rol !== "admin" && h.universite !== profil.universite)) return "İçerik bulunamadı.";
   if (h.kullaniciId === kullaniciId) return "Kendi paylaşımını şikayet edemezsin; istersen silebilirsin.";
   await sql().begin(async (tx) => {
     const yeni = await tx`insert into kampus_sikayetler (kullanici_id, hedef_id, tur, neden) values (${kullaniciId}, ${hedefId}, ${h.tur}, ${neden})
@@ -199,11 +215,11 @@ export async function icerikSil(kullaniciId: string, hedefId: string, admin: boo
   if (h.kullaniciId !== kullaniciId && !admin) return "Bu içeriği silme yetkin yok.";
   await sql().begin(async (tx) => {
     if (h.tur === "gonderi") {
-      await tx`delete from kampus_oylar where hedef_id in (select id from kampus_cevaplar where gonderi_id = ${hedefId}) or hedef_id = ${hedefId}`;
+      await tx`delete from kampus_puanlar where hedef_id in (select id from kampus_cevaplar where gonderi_id = ${hedefId}) or hedef_id = ${hedefId}`;
       await tx`delete from kampus_sikayetler where hedef_id in (select id from kampus_cevaplar where gonderi_id = ${hedefId}) or hedef_id = ${hedefId}`;
       await tx`delete from kampus_gonderiler where id = ${hedefId}`;
     } else {
-      await tx`delete from kampus_oylar where hedef_id = ${hedefId}`;
+      await tx`delete from kampus_puanlar where hedef_id = ${hedefId}`;
       await tx`delete from kampus_sikayetler where hedef_id = ${hedefId}`;
       await tx`delete from kampus_cevaplar where id = ${hedefId}`;
       await tx`update kampus_gonderiler set cevap_sayisi = greatest(0, cevap_sayisi - 1),

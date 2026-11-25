@@ -24,12 +24,12 @@ export default async function Ogrenciler({ searchParams }: { searchParams: Promi
         <div className="flex flex-wrap gap-1">
           {filtre.map((f) => (
             <Link key={f.ad} href={`/admin/ogrenciler?${new URLSearchParams({ ...(q ? { q } : {}), ...(f.v ? { durum: f.v } : {}) })}`}
-              className={`rounded-full px-3 py-1.5 text-xs font-bold ${d === f.v ? "bg-mavi-500 text-white" : "bg-white text-slate-600 shadow-kart hover:bg-mavi-50"}`}>{f.ad}</Link>
+              className={`rounded-full px-3 py-1.5 text-xs font-bold ${d === f.v ? "bg-mavi-500 text-white" : "bg-yuzey text-slate-600 shadow-kart hover:bg-mavi-50"}`}>{f.ad}</Link>
           ))}
         </div>
       </form>
       <p className="mt-4 text-sm text-slate-500">{toplam} öğrenci</p>
-      <div className="mt-2 overflow-x-auto rounded-3xl bg-white shadow-kart">
+      <div className="mt-2 overflow-x-auto rounded-3xl bg-yuzey shadow-kart">
         <table className="w-full min-w-[720px] text-left text-sm">
           <thead className="border-b border-mavi-100 text-xs uppercase tracking-wider text-slate-500">
             <tr><th className="px-4 py-3">Öğrenci</th><th className="px-4 py-3">Bölüm</th><th className="px-4 py-3">Üyelik</th><th className="px-4 py-3 text-right">Sınav</th><th className="px-4 py-3">Kayıt</th></tr>

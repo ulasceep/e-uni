@@ -32,7 +32,7 @@ export default async function YeniPaylasim({ searchParams }: { searchParams: Pro
     <div className="kapsayici max-w-3xl py-12">
       <Yol parcalar={[{ ad: "Kampüs", href: "/kampus" }, { ad: "Yeni paylaşım" }]} />
       <h1 className="baslik mt-4 text-4xl">Yeni paylaşım</h1>
-      <p className="mt-1 text-slate-600">{o.profil.universite} öğrencileri görecek. Görünen adın: <b>{o.profil.ad.split(" ")[0]} {o.profil.soyad.slice(0, 1)}.</b></p>
+      <p className="mt-1 text-slate-600">Yalnızca {o.profil.universite} öğrencileri görecek. Görünen adın: <b>{o.profil.ad.split(" ")[0]} {o.profil.soyad.slice(0, 1)}.</b></p>
       <PaylasimFormu
         kanallar={liste.map((k) => ({ id: k.id, ad: k.kod ? `${k.kod} · ${k.ad}` : k.ad, etiket: k.sinif ? `${k.sinif}. sınıf` : undefined }))}
         ilkDers={q.ders && liste.some((k) => k.id === q.ders) ? q.ders : "genel"}

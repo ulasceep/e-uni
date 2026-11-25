@@ -31,21 +31,48 @@ export function DersSecici({ kanallar, secili, parametreler }: { kanallar: { id:
   );
 }
 
-export function OyDugmesi({ hedefId, oy, oyVerdim, kendi }: { hedefId: string; oy: number; oyVerdim: boolean; kendi: boolean }) {
-  const [durum, setDurum] = useState({ oy, oyVerdim });
+const PUAN_ADI = ["", "Hiç faydalı değil", "Az faydalı", "Fena değil", "Faydalı", "Çok faydalı"];
+
+/** 5 yıldızlı puanlama: üzerine gelince önizler, tıklayınca puan verir (sonradan değiştirilebilir) */
+export function YildizPuani({ hedefId, ortalama, sayi, benim, kendi, kucuk = false }: {
+  hedefId: string; ortalama: number | null; sayi: number; benim: number | null; kendi: boolean; kucuk?: boolean;
+}) {
+  const [durum, setDurum] = useState({ ortalama, sayi, benim });
+  const [uzerinde, setUzerinde] = useState(0);
   const [bekle, setBekle] = useState(false);
+  const [hata, setHata] = useState("");
+  const gosterilen = uzerinde || durum.benim || 0;
+  const boyut = kucuk ? "text-lg" : "text-2xl";
   return (
-    <button type="button" disabled={kendi || bekle} title={kendi ? "Kendi paylaşımına oy veremezsin" : "Faydalı buldum"}
-      aria-pressed={durum.oyVerdim}
-      onClick={async () => {
-        setBekle(true);
-        const { ok, j } = await islem({ islem: "oy", hedefId });
-        if (ok) setDurum({ oy: Number(j.oy), oyVerdim: Boolean(j.oyVerdim) });
-        setBekle(false);
-      }}
-      className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-bold transition disabled:cursor-default ${durum.oyVerdim ? "bg-nane text-nane-koyu" : "bg-mavi-50 text-slate-600 enabled:hover:bg-nane enabled:hover:text-nane-koyu"}`}>
-      👍 <span className="tabular-nums">{durum.oy}</span> <span className="hidden sm:inline">Faydalı</span>
-    </button>
+    <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+      {kendi ? (
+        <span className={`${boyut} leading-none tracking-tight`} aria-hidden>
+          {[1, 2, 3, 4, 5].map((n) => <span key={n} className={n <= Math.round(durum.ortalama ?? 0) ? "text-amber-400" : "text-mavi-200"}>★</span>)}
+        </span>
+      ) : (
+        <span role="radiogroup" aria-label="Puan ver" className="flex" onMouseLeave={() => setUzerinde(0)}>
+          {[1, 2, 3, 4, 5].map((n) => (
+            <button key={n} type="button" role="radio" aria-checked={durum.benim === n} aria-label={`${n} yıldız: ${PUAN_ADI[n]}`} title={PUAN_ADI[n]} disabled={bekle}
+              onMouseEnter={() => setUzerinde(n)} onFocus={() => setUzerinde(n)} onBlur={() => setUzerinde(0)}
+              onClick={async () => {
+                setBekle(true); setHata("");
+                const { ok, j } = await islem({ islem: "puan", hedefId, puan: n });
+                if (ok) setDurum({ ortalama: j.ortalama as number | null, sayi: Number(j.sayi), benim: j.benim as number | null });
+                else setHata(j.hata ?? "Puan verilemedi.");
+                setBekle(false);
+              }}
+              className={`${boyut} px-0.5 leading-none transition hover:scale-125 focus:outline-none focus-visible:scale-125 ${n <= gosterilen ? "text-amber-400" : "text-mavi-200"}`}>
+              ★
+            </button>
+          ))}
+        </span>
+      )}
+      <span className="text-sm text-slate-500">
+        {durum.sayi ? <><b className="tabular-nums text-slate-700">{durum.ortalama?.toLocaleString("tr-TR", { minimumFractionDigits: 1 })}</b> · {durum.sayi} puan</> : "Henüz puan yok"}
+        {!kendi && (uzerinde ? <span className="ml-2 font-semibold text-amber-600">{PUAN_ADI[uzerinde]}</span> : durum.benim ? <span className="ml-2 text-xs">(sen: {durum.benim}★)</span> : null)}
+      </span>
+      {hata && <span role="alert" className="w-full text-xs text-pembe-koyu">{hata}</span>}
+    </div>
   );
 }
 
@@ -59,7 +86,7 @@ export function SikayetDugmesi({ hedefId }: { hedefId: string }) {
     <span className="relative">
       <button type="button" onClick={() => setAcik((a) => !a)} className="rounded-full px-2.5 py-1.5 text-xs font-semibold text-slate-400 transition hover:bg-pembe hover:text-pembe-koyu">⚑ Şikayet et</button>
       {acik && (
-        <span className="absolute right-0 z-20 mt-1 block w-56 rounded-2xl border border-mavi-100 bg-white p-1.5 shadow-kabarik">
+        <span className="absolute right-0 z-20 mt-1 block w-56 rounded-2xl border border-mavi-100 bg-yuzey p-1.5 shadow-kabarik">
           {NEDENLER.map(([k, ad]) => (
             <button key={k} type="button" className="block w-full rounded-xl px-3 py-2 text-left text-sm hover:bg-mavi-50"
               onClick={async () => {
