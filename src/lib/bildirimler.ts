@@ -1,12 +1,13 @@
 import "server-only";
 import { SINAV_TURLERI, planOlustur } from "./calismaPlani";
 import { defterOzeti } from "./yanlisDefteri";
+import { yeniCevaplar } from "./kampus";
 import { erisimVarMi, oturumGetir, type Oturum } from "./uyelik";
 import { kacGunSonra } from "./zaman";
 
 export type Bildirim = {
   id: string;
-  tur: "sinav" | "plan" | "defter" | "uyelik" | "oneri";
+  tur: "sinav" | "plan" | "defter" | "uyelik" | "oneri" | "kampus";
   aciliyet: "yuksek" | "orta" | "bilgi";
   baslik: string;
   aciklama: string;
@@ -28,7 +29,14 @@ export async function bildirimleriHesapla(oturum: Oturum): Promise<Bildirim[]> {
       });
     }
   }
-  if (!erisimVarMi(oturum)) return liste;
+  // Kampüs: kendi gönderilerine gelen yeni cevaplar (üyelik gerekmez). Yeni cevap gelince kimlik değişir, zil yeniden yanar.
+  for (const c of await yeniCevaplar(oturum.kullaniciId).catch(() => [])) {
+    liste.push({
+      id: `kampus-${c.id}-${c.son}`, tur: "kampus", aciliyet: "orta",
+      baslik: `Paylaşımına ${c.sayi} yeni cevap`, aciklama: `“${c.baslik.slice(0, 60)}”`, href: `/kampus/${c.id}`,
+    });
+  }
+  if (!erisimVarMi(oturum)) return sirala(liste);
 
   const [plan, defter] = await Promise.all([planOlustur(oturum.kullaniciId), defterOzeti(oturum.kullaniciId)]);
   for (const s of plan.sinavlar) {
@@ -61,9 +69,11 @@ export async function bildirimleriHesapla(oturum: Oturum): Promise<Bildirim[]> {
       baslik: "Sınav tarihlerini ekle", aciklama: "Sınavlarına göre günlük çalışma planı hazırlayayım.", href: "/takvim",
     });
   }
-  const sira = { yuksek: 0, orta: 1, bilgi: 2 } as const;
-  return liste.sort((a, b) => sira[a.aciliyet] - sira[b.aciliyet]);
+  return sirala(liste);
 }
+
+const SIRA = { yuksek: 0, orta: 1, bilgi: 2 } as const;
+const sirala = (liste: Bildirim[]) => liste.sort((a, b) => SIRA[a.aciliyet] - SIRA[b.aciliyet]);
 
 export async function oturumBildirimleri(): Promise<Bildirim[] | null> {
   const o = await oturumGetir();

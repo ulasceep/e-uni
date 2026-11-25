@@ -7,6 +7,7 @@ import { goreceliGun, kacGunSonra } from "@/lib/zaman";
 import SoruMetni from "@/components/SoruMetni";
 import { OgrendimDugmesi, TekrarDugmesi } from "./Dugmeler";
 import type { Soru } from "@/lib/tipler";
+import AltMenu, { ASISTAN_MENUSU } from "@/components/AltMenu";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Yanlış defteri · e-üni", robots: { index: false } };
@@ -87,6 +88,7 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
 
   return (
     <div className="kapsayici py-12">
+      <AltMenu ogeler={ASISTAN_MENUSU} />
       <p className="text-sm font-bold text-mavi-600">Çalışma araçları</p>
       <h1 className="baslik text-4xl">Yanlış defteri</h1>
       <p className="mt-2 max-w-2xl text-slate-600">

@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Yol from "@/components/Yol";
 import { aiHazirMi } from "@/lib/ai";
 import { bolumDersleri } from "@/lib/depo";
 import { aylikKullanim, notlariListele, type KisiselNot } from "@/lib/notAsistani";
 import { uyelikGerekli } from "@/lib/uyelik";
 import { goreceliGun } from "@/lib/zaman";
 import NotYukle from "./NotYukle";
+import AltMenu, { ASISTAN_MENUSU } from "@/components/AltMenu";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Not Asistanı · e-üni" };
@@ -29,8 +29,8 @@ export default async function NotlarSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <Yol parcalar={[{ ad: "Asistanım", href: "/asistan" }, { ad: "Not asistanı" }]} />
-      <span className="etiket mt-4 bg-lila text-lila-koyu">✦ e-üni Asistan</span>
+      <AltMenu ogeler={ASISTAN_MENUSU} />
+      <span className="etiket bg-lila text-lila-koyu">✦ e-üni Asistan</span>
       <h1 className="baslik mt-3 text-4xl">Notlarını sınava hazır hale getir</h1>
       <p className="mt-1 max-w-2xl text-slate-600">
         Kendi ders notunu, hocanın slaytını ya da defterinin fotoğrafını yükle; asistan senin için <b>özet</b>, <b>ezber kartları</b> ve

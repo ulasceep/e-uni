@@ -7,6 +7,7 @@ import { analizEt } from "@/lib/asistan";
 import OneriKartlari from "@/components/asistan/OneriKartlari";
 import { SINAV_TURLERI, planOlustur } from "@/lib/calismaPlani";
 import { defterOzeti } from "@/lib/yanlisDefteri";
+import AltMenu, { ASISTAN_MENUSU } from "@/components/AltMenu";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "İlerlemem · e-üni" };
@@ -37,6 +38,7 @@ export default async function PanelSayfasi() {
 
   return (
     <div className="kapsayici py-12">
+      <AltMenu ogeler={ASISTAN_MENUSU} />
       <h1 className="baslik text-4xl">Merhaba{oturum.profil ? `, ${oturum.profil.ad}` : ""} 👋</h1>
       <p className="mt-1 text-slate-600">{bolum?.ad}{oturum.profil ? ` · ${oturum.profil.sinif}. sınıf · ${oturum.profil.universite}` : ""}</p>
 

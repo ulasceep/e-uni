@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
 import { adminMi, bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
+import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
 
 export const dynamic = "force-dynamic";
 
@@ -28,7 +29,8 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
 
   return (
     <div className="kapsayici py-12">
-      <Yol parcalar={adminMi(oturum) ? [{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }] : [{ ad: "Derslerim" }, { ad: bolum.ad }]} />
+      <AltMenu ogeler={DERS_MENUSU} />
+      {adminMi(oturum) && <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }]} />}
       <p className="mt-3 text-sm font-semibold text-mavi-600">{bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
       <h1 className="baslik text-4xl">{bolum.ad}</h1>
 

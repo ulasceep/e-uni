@@ -25,13 +25,20 @@ export default function AramaliSecim({
   const kutu = useRef<HTMLDivElement>(null);
   const liste = useRef<HTMLUListElement>(null);
 
-  useEffect(() => { setMetin(secili?.ad ?? ""); }, [secili?.ad]);
+  // Dışarıdan bir seçim yapıldığında kutudaki yazıyı eşitle. Seçim, kullanıcı yazarken temizlendiğinde yazılan metne dokunma
+  // (aksi halde ilk tuş vuruşu silinir).
+  useEffect(() => { if (secili) setMetin(secili.ad); }, [secili]);
 
   const sonuclar = useMemo(() => {
     const q = sade(metin.trim());
     if (!q || (secili && metin === secili.ad)) return secenekler.slice(0, enFazla);
     const kelimeler = q.split(/\s+/);
-    const uyan = secenekler.filter((s) => { const a = sade(s.ad); return kelimeler.every((k) => a.includes(k)); });
+    // Kısaltmayla arama: "odtu" → Orta Doğu Teknik Üniversitesi, "itu" → İstanbul Teknik Üniversitesi
+    const kisaltma = (ad: string) => sade(ad).split(/[\s()-]+/).filter((w) => w && w !== "ve").map((w) => w[0]).join("");
+    const uyan = secenekler.filter((s) => {
+      const a = sade(s.ad);
+      return kelimeler.every((k) => a.includes(k)) || (kelimeler.length === 1 && q.length >= 2 && kisaltma(s.ad).startsWith(q));
+    });
     // Başında eşleşenler önce
     uyan.sort((a, b) => Number(!sade(a.ad).startsWith(q)) - Number(!sade(b.ad).startsWith(q)));
     return uyan.slice(0, enFazla);
@@ -63,6 +70,8 @@ export default function AramaliSecim({
           value={metin}
           placeholder={yerTutucu}
           onFocus={(e) => { setAcik(true); e.currentTarget.select(); }}
+          // Seçim yaptıktan sonra kutu odakta kalır; tekrar tıklayınca da yazının tamamı seçilsin ki yeni arama eskisinin sonuna eklenmesin
+          onClick={(e) => { setAcik(true); if (secili && metin === secili.ad) e.currentTarget.select(); }}
           onChange={(e) => { setMetin(e.target.value); setAcik(true); setAktif(0); if (deger) degistir(""); }}
           onKeyDown={(e) => {
             if (e.key === "ArrowDown") { e.preventDefault(); setAcik(true); setAktif((a) => Math.min(a + 1, sonuclar.length - 1)); }

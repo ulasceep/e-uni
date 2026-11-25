@@ -7,6 +7,7 @@ import { aiHazirMi } from "@/lib/ai";
 import { analizEt } from "@/lib/asistan";
 import type { SoruTipi, Zorluk } from "@/lib/tipler";
 import { uyelikGerekli } from "@/lib/uyelik";
+import AltMenu, { ASISTAN_MENUSU } from "@/components/AltMenu";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Asistanım · e-üni" };
@@ -36,6 +37,7 @@ export default async function AsistanSayfasi() {
 
   return (
     <div className="kapsayici py-12">
+      <AltMenu ogeler={ASISTAN_MENUSU} />
       <span className="etiket bg-lila text-lila-koyu">✦ Kişisel asistan</span>
       <h1 className="baslik mt-3 text-4xl">Merhaba {oturum.profil.ad}, işte durumun</h1>
       <p className="mt-1 text-slate-600">Çözdüğün sorulara ve baktığın konulara göre güçlü ve zayıf yönlerini çıkardım.</p>

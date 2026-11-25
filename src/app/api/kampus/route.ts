@@ -1,0 +1,84 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { COK_DENEME, hizSiniri } from "@/lib/hizSiniri";
+import { cevapEkle, enIyiSec, gonderiOlustur, icerikSil, kanallar, oyDegistir, sikayetEt, uygunsuzMu, SINAV_ADLARI, SORU_TIPLERI } from "@/lib/kampus";
+import { adminMi, oturumGetir } from "@/lib/uyelik";
+import { tumDersler } from "@/lib/depo";
+
+const kimlik = z.string().regex(/^[0-9a-f-]{36}$/);
+const temiz = (en: number, az = 1) => z.string().trim().min(az).max(en).transform((s) => s.replace(/\r\n/g, "\n").replace(/\n{4,}/g, "\n\n\n"));
+
+const Istek = z.discriminatedUnion("islem", [
+  z.object({
+    islem: z.literal("gonderi"),
+    tur: z.enum(["soru", "sinav", "not", "grup"]),
+    dersId: z.string().regex(/^[a-z0-9-]+$/),
+    baslik: temiz(140, 3),
+    metin: temiz(5000, 10),
+    ek: z.object({
+      sinav: z.enum(Object.keys(SINAV_ADLARI) as [string, ...string[]]).optional(),
+      donem: z.string().trim().max(40).optional(),
+      hoca: z.string().trim().max(80).optional(),
+      tipler: z.array(z.enum(Object.keys(SORU_TIPLERI) as [string, ...string[]])).max(5).optional(),
+      konular: z.string().trim().max(500).optional(),
+    }).default({}),
+  }),
+  z.object({ islem: z.literal("cevap"), gonderiId: kimlik, metin: temiz(3000, 2) }),
+  z.object({ islem: z.literal("oy"), hedefId: kimlik }),
+  z.object({ islem: z.literal("sikayet"), hedefId: kimlik, neden: z.enum(["hakaret", "spam", "kopya", "telif", "kisisel", "diger"]) }),
+  z.object({ islem: z.literal("enIyi"), cevapId: kimlik }),
+  z.object({ islem: z.literal("sil"), hedefId: kimlik }),
+]);
+
+const hata = (mesaj: string, status = 400) => NextResponse.json({ hata: mesaj }, { status });
+const UYGUNSUZ = "Paylaşımında uygunsuz bir ifade var. Lütfen saygılı bir dil kullan.";
+
+// Kampüs işlemleri: gönderi, cevap, oy, şikayet, en iyi cevap, silme
+export async function POST(req: Request) {
+  const o = await oturumGetir();
+  if (!o?.profil) return hata("Giriş yapmalısın.", 401);
+  const s = Istek.safeParse(await req.json().catch(() => null));
+  if (!s.success) {
+    const alan = s.error.issues[0]?.path[0];
+    return hata(alan === "baslik" ? "Başlık 3-140 karakter olmalı." : alan === "metin" ? "Yazdığın metin çok kısa ya da çok uzun." : "İstek okunamadı.");
+  }
+  const d = s.data;
+  const admin = adminMi(o);
+  const id = o.kullaniciId;
+
+  switch (d.islem) {
+    case "gonderi": {
+      if (!(await hizSiniri("kampus-gonderi", id, admin ? 1000 : 10, 86400))) return hata("Bugün en fazla 10 paylaşım yapabilirsin.", 429);
+      if (uygunsuzMu(`${d.baslik} ${d.metin} ${d.ek.hoca ?? ""} ${d.ek.konular ?? ""}`)) return hata(UYGUNSUZ);
+      const izinli = admin ? ["genel", ...(await tumDersler()).map((x) => x.id)] : (await kanallar(o.profil)).map((k) => k.id);
+      if (!izinli.includes(d.dersId)) return hata("Bu derse paylaşım yapamazsın.");
+      const ek = d.tur === "sinav" ? d.ek : {};
+      if (d.tur === "sinav" && !ek.sinav) return hata("Sınav türünü seç.");
+      return NextResponse.json({ id: await gonderiOlustur(id, o.profil, { tur: d.tur, dersId: d.dersId, baslik: d.baslik, metin: d.metin, ek }) });
+    }
+    case "cevap": {
+      if (!(await hizSiniri("kampus-cevap", id, admin ? 1000 : 60, 86400))) return hata("Bugünlük cevap sınırına ulaştın.", 429);
+      if (uygunsuzMu(d.metin)) return hata(UYGUNSUZ);
+      const cevapId = await cevapEkle(id, d.gonderiId, d.metin, admin);
+      return cevapId ? NextResponse.json({ id: cevapId }) : hata("Gönderi bulunamadı.", 404);
+    }
+    case "oy": {
+      if (!(await hizSiniri("kampus-oy", id, 300, 86400))) return hata(COK_DENEME, 429);
+      const r = await oyDegistir(id, d.hedefId);
+      return typeof r === "string" ? hata(r) : NextResponse.json(r);
+    }
+    case "sikayet": {
+      if (!(await hizSiniri("kampus-sikayet", id, 30, 86400))) return hata(COK_DENEME, 429);
+      const r = await sikayetEt(id, d.hedefId, d.neden);
+      return r ? hata(r) : NextResponse.json({ tamam: true });
+    }
+    case "enIyi": {
+      const r = await enIyiSec(id, d.cevapId);
+      return r ? hata(r) : NextResponse.json({ tamam: true });
+    }
+    case "sil": {
+      const r = await icerikSil(id, d.hedefId, admin);
+      return r ? hata(r, 403) : NextResponse.json({ tamam: true });
+    }
+  }
+}

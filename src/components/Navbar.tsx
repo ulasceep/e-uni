@@ -11,17 +11,18 @@ export type NavKullanici = { ad: string; admin: boolean; uyelikAktif: boolean } 
 export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
   const [acik, setAcik] = useState(false);
   const yol = usePathname();
-  const aktif = (href: string) => yol === href || yol.startsWith(href + "/");
+  // Bir başlığın altında toplanan sayfalar da o başlığı etkin gösterir
+  const GRUPLAR: Record<string, string[]> = { "/dersler": ["/notlar"], "/asistan": ["/panel", "/yanlislar"] };
+  const eslesir = (href: string) => yol === href || yol.startsWith(href + "/");
+  const aktif = (href: string) => eslesir(href) || (GRUPLAR[href] ?? []).some(eslesir);
 
   const linkler = kullanici
     ? [
         { href: "/dersler", ad: "Derslerim" },
-        { href: "/notlar", ad: "Notlar" },
         { href: "/testler", ad: "Testler" },
         { href: "/takvim", ad: "Takvim" },
-        { href: "/yanlislar", ad: "Yanlışlarım" },
         { href: "/asistan", ad: "Asistan" },
-        { href: "/panel", ad: "İlerlemem" },
+        { href: "/kampus", ad: "Kampüs" },
         ...(kullanici.admin ? [{ href: "/admin", ad: "Yönetim" }] : []),
       ]
     : [{ href: "/uyelik", ad: "Üyelik" }];

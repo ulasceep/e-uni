@@ -9,6 +9,7 @@ const SEKMELER = [
   { href: "/admin/odemeler", ad: "Ödemeler" },
   { href: "/admin/paketler", ad: "Paketler" },
   { href: "/admin/icerik", ad: "İçerik" },
+  { href: "/admin/kampus", ad: "Kampüs" },
 ];
 
 export default function AdminSekmeler() {

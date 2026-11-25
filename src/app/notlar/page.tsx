@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { mufredatGetir, mufredatliDersIdleri, tumBolumler, tumDersler } from "@/lib/depo";
 import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
+import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Ders notları · e-üni", robots: { index: false } };
@@ -26,6 +27,7 @@ export default async function Notlar() {
 
   return (
     <div className="kapsayici py-12">
+      <AltMenu ogeler={DERS_MENUSU} />
       <span className="etiket bg-nane text-nane-koyu">📖 Ders notları</span>
       <h1 className="baslik mt-4 text-4xl">Konu anlatımları</h1>
       <p className="mt-2 max-w-2xl text-slate-600">Her haftanın konusunu tanımlar, çözümlü örnekler ve özetlerle oku; ardından o haftanın testini çöz.</p>
