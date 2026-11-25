@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { bolumGetir } from "@/lib/depo";
+import { bolumGetir, tumBolumler } from "@/lib/depo";
+import { universiteler } from "@/lib/katalog";
 import { tumPaketler } from "@/lib/paketler";
 import { tlYaz } from "@/lib/uyelik";
 import { ogrenciDetay } from "@/lib/yonetim";
@@ -14,7 +15,7 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
   const { id } = await params;
   const o = await ogrenciDetay(id);
   if (!o) notFound();
-  const [bolum, paketler] = await Promise.all([bolumGetir(o.bolum_id), tumPaketler()]);
+  const [bolum, paketler, tumBolumlerListesi] = await Promise.all([bolumGetir(o.bolum_id), tumPaketler(), tumBolumler()]);
   const simdi = Date.now();
   return (
     <div className="space-y-6">
@@ -28,7 +29,9 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
             ))}
           </dl>
         </div>
-        <OgrenciIslemleri kullaniciId={o.id} rol={o.rol} aktif={o.aktif} paketler={paketler.map((p) => ({ id: p.id, ad: `${p.ad} (${p.gun} gün)${p.aktif ? "" : " · satış dışı"}` }))} />
+        <OgrenciIslemleri kullaniciId={o.id} rol={o.rol} aktif={o.aktif} paketler={paketler.map((p) => ({ id: p.id, ad: `${p.ad} (${p.gun} gün)${p.aktif ? "" : " · satış dışı"}` }))}
+          okul={{ universite: o.universite, bolumId: o.bolum_id, sinif: o.sinif }}
+          universiteler={universiteler.map((u) => u.ad)} bolumler={tumBolumlerListesi.map((b) => ({ id: b.id, ad: `${b.ad}${b.duzey === "onlisans" ? " (önlisans)" : ""}` }))} />
       </div>
 
       <section className="kart">

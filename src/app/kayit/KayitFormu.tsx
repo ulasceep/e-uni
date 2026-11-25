@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
 import AramaliSecim from "@/components/AramaliSecim";
 import { kaynakAl } from "@/lib/kaynakIstemci";
+import { enFazlaSinif } from "@/lib/sinif";
 
 
 
@@ -26,7 +27,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
   const [bolumOzel, setBolumOzel] = useState<null | { ad: string; duzey: "lisans" | "onlisans" }>(null);
   const uniListedeYok = () => { setUniOzel(true); setF((x) => ({ ...x, universite: "" })); };
   const bolumListedeYok = () => { setBolumOzel({ ad: "", duzey: "lisans" }); setF((x) => ({ ...x, bolumId: "", sinif: "" })); };
-  const seciliBolum = bolumOzel ? { duzey: bolumOzel.duzey, hazir: false } : bolumler.find((b) => b.id === f.bolumId);
+  const seciliBolum = bolumOzel ? { ad: bolumOzel.ad, duzey: bolumOzel.duzey, hazir: false } : bolumler.find((b) => b.id === f.bolumId);
   const universiteSecenekleri = useMemo(
     () => [...universiteler].sort((a, b) => a.ad.localeCompare(b.ad, "tr")).map((u) => ({ deger: u.ad, ad: u.ad, etiket: GRUP_AD[u.grup] || undefined })),
     [universiteler],
@@ -195,11 +196,11 @@ export default function KayitFormu({ bolumler, universiteler }: {
       <label className="block text-sm font-bold">Sınıf
         <select required value={f.sinif} onChange={d("sinif")} className="giris-alani mt-1">
           <option value="">Seç…</option>
-          {Array.from({ length: seciliBolum?.duzey === "onlisans" ? 2 : 4 }, (_, i) => i + 1).map((s) => <option key={s} value={s}>{s}. sınıf</option>)}
+          {Array.from({ length: enFazlaSinif(seciliBolum) }, (_, i) => i + 1).map((s) => <option key={s} value={s}>{s}. sınıf</option>)}
         </select>
       </label>
       <div />
-      <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2">⚠ Bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Üyeliğin seçtiğin bölümün tüm derslerini kapsar.</p>
+      <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2">⚠ Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Kampüs&apos;te kendi üniversitenin öğrencileriyle buluşursun; üyeliğin seçtiğin bölümün tüm derslerini kapsar.</p>
 
       <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-500 sm:col-span-2">Hesap bilgileri</p>
       <label className="block text-sm font-bold sm:col-span-2">E-posta

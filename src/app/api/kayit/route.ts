@@ -3,6 +3,7 @@ import { z } from "zod";
 import { sql } from "@/lib/db";
 import { bolumGetir } from "@/lib/depo";
 import { belirtectenOturum, cihazKaydet } from "@/lib/oturumlar";
+import { enFazlaSinif } from "@/lib/sinif";
 import { digerBolumMu, istekKaydet, ozelAdGecerliMi, universiteSorunu } from "@/lib/katalogIstek";
 import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
@@ -20,7 +21,7 @@ const Kayit = z.object({
   sifre: z.string().min(8).max(72),
   universite: z.string().trim().min(2).max(120),
   bolumId: z.string().min(1),
-  sinif: z.number().int().min(1).max(4),
+  sinif: z.number().int().min(1).max(6),
   kvkk: z.literal(true),
   // "Listede yok" seçenekleri: öğrenci adını kendisi yazar, yönetici kataloğa ekler
   universiteOzel: z.boolean().default(false),
@@ -76,7 +77,9 @@ async function kayitIsle(req: Request) {
   if (uniSorun) return hata(uniSorun);
   const ozelBolum = digerBolumMu(v.bolumId);
   if (ozelBolum && (!v.bolumOzelAd || v.bolumOzelAd.length < 3 || !ozelAdGecerliMi(v.bolumOzelAd))) return hata("Bölümünün tam adını yaz.");
-  if (bolum.duzey === "onlisans" && v.sinif > 2) return hata("Önlisans programlarında sınıf 1 veya 2 olabilir.");
+  if (v.sinif > enFazlaSinif(ozelBolum ? { ad: v.bolumOzelAd ?? "", duzey: bolum.duzey } : bolum)) {
+    return hata(bolum.duzey === "onlisans" ? "Önlisans programlarında sınıf 1 veya 2 olabilir." : "Sınıfını kontrol et.");
+  }
 
   const ozet = tcOzet(v.tc);
   const db = sql();

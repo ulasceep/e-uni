@@ -1,9 +1,8 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
-import AramaliSecim from "@/components/AramaliSecim";
 
 type Durum = { tur: "hata" | "basari"; m: string } | null;
 
@@ -13,12 +12,9 @@ async function gonder(url: string, method: string, govde: unknown) {
   return { ok: r.ok, hata: j.hata as string | undefined };
 }
 
-export default function ProfilFormlari({ universite, sinif, enFazlaSinif, universiteler }: { universite: string; sinif: number; enFazlaSinif: number; universiteler: string[] }) {
+export default function ProfilFormlari({ universite, bolumAdi, sinif, enFazlaSinif }: { universite: string; bolumAdi: string; sinif: number; enFazlaSinif: number }) {
   const router = useRouter();
-  // Kayıtta "listede yok" ile yazılmış üniversite: yazı kutusunda gösterilir
-  const [uniOzel, setUniOzel] = useState(!universiteler.includes(universite));
-  const [okul, setOkul] = useState({ universite, sinif: String(sinif) });
-  const universiteSecenekleri = useMemo(() => [...universiteler].sort((a, b) => a.localeCompare(b, "tr")).map((u) => ({ deger: u, ad: u })), [universiteler]);
+  const [okul, setOkul] = useState({ sinif: String(sinif) });
   const [okulDurum, setOkulDurum] = useState<Durum>(null);
   const [sifre, setSifre] = useState({ eski: "", yeni: "", yeni2: "" });
   const [sifreDurum, setSifreDurum] = useState<Durum>(null);
@@ -27,33 +23,29 @@ export default function ProfilFormlari({ universite, sinif, enFazlaSinif, univer
 
   return (
     <div className="mt-6 space-y-6">
-      <form className="kart grid gap-3 sm:grid-cols-[1fr_160px]" onSubmit={async (e) => {
+      <form className="kart" onSubmit={async (e) => {
         e.preventDefault();
-        if (!okul.universite.trim()) return setOkulDurum({ tur: "hata", m: uniOzel ? "Üniversitenin adını yaz." : "Üniversiteni listeden seç." });
-        const r = await gonder("/api/profil", "PATCH", { universite: okul.universite.trim(), sinif: Number(okul.sinif), universiteOzel: uniOzel });
-        setOkulDurum(r.ok ? { tur: "basari", m: "Bilgilerin güncellendi." } : { tur: "hata", m: r.hata ?? "Kaydedilemedi." });
+        if (Number(okul.sinif) === sinif) return setOkulDurum({ tur: "hata", m: "Sınıfın zaten bu." });
+        if (!confirm(`Sınıfın ${okul.sinif}. sınıf olarak güncellenecek. Sınıf sonradan geri alınamaz. Emin misin?`)) return;
+        const r = await gonder("/api/profil", "PATCH", { sinif: Number(okul.sinif) });
+        setOkulDurum(r.ok ? { tur: "basari", m: "Sınıfın güncellendi." } : { tur: "hata", m: r.hata ?? "Kaydedilemedi." });
         if (r.ok) router.refresh();
       }}>
-        <p className="font-bold sm:col-span-2">Okul bilgileri</p>
-        <div>
-          {uniOzel ? (
-            <label className="block text-sm font-semibold">Üniversite
-              <input required minLength={5} maxLength={120} value={okul.universite} onChange={(e) => setOkul({ ...okul, universite: e.target.value })} className="giris-alani mt-1" />
-            </label>
-          ) : (
-            <AramaliSecim etiket="Üniversite" zorunlu deger={okul.universite} degistir={(v) => setOkul({ ...okul, universite: v })} secenekler={universiteSecenekleri} yerTutucu="Üniversiteni yaz"
-              etiketYani={<button type="button" onClick={() => { setUniOzel(true); setOkul({ ...okul, universite: "" }); }} className="text-xs font-bold text-mavi-600 hover:underline">Listede yok</button>}
-              bosEylem={{ ad: "Üniversitem listede yok, adını yazacağım", tikla: () => { setUniOzel(true); setOkul({ ...okul, universite: "" }); } }} />
-          )}
-          {uniOzel && (
-            <button type="button" onClick={() => { setUniOzel(false); setOkul({ ...okul, universite: "" }); }} className="mt-1.5 text-xs font-bold text-mavi-600 hover:underline">← Listeden seç</button>
-          )}
+        <p className="font-bold">Okul bilgileri</p>
+        <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
+          <div><dt className="text-slate-500">Üniversite</dt><dd className="font-semibold">{universite} 🔒</dd></div>
+          <div><dt className="text-slate-500">Bölüm</dt><dd className="font-semibold">{bolumAdi} 🔒</dd></div>
+        </dl>
+        <div className="mt-4 flex flex-wrap items-end gap-3">
+          <label className="text-sm font-semibold">Sınıf
+            <select value={okul.sinif} onChange={(e) => setOkul({ ...okul, sinif: e.target.value })} className="giris-alani mt-1 w-40">
+              {Array.from({ length: enFazlaSinif }, (_, i) => i + 1).filter((x) => x >= sinif).map((x) => <option key={x} value={x}>{x}. sınıf</option>)}
+            </select>
+          </label>
+          <button disabled={Number(okul.sinif) === sinif} className="btn-ana py-2">Sınıfımı güncelle</button>
         </div>
-        <label className="text-sm font-semibold">Sınıf
-          <select value={okul.sinif} onChange={(e) => setOkul({ ...okul, sinif: e.target.value })} className="giris-alani mt-1">{Array.from({ length: enFazlaSinif }, (_, i) => i + 1).map((s) => <option key={s} value={s}>{s}. sınıf</option>)}</select>
-        </label>
-        <div className="sm:col-span-2"><button className="btn-ana py-2">Kaydet</button></div>
-        {okulDurum && <div className="sm:col-span-2"><Uyari tur={okulDurum.tur}>{okulDurum.m}</Uyari></div>}
+        <p className="mt-3 text-xs text-slate-500">Üniversite ve bölüm kayıtta bir kez seçilir, sonradan değiştirilemez. Sınıfını yeni öğretim yılında ileri alabilirsin. Yanlış bir bilgi varsa destek ile iletişime geç.</p>
+        {okulDurum && <div className="mt-3"><Uyari tur={okulDurum.tur}>{okulDurum.m}</Uyari></div>}
       </form>
 
       <form className="kart grid gap-3 sm:grid-cols-3" onSubmit={async (e) => {

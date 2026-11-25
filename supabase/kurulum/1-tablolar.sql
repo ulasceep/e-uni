@@ -1,5 +1,5 @@
 -- e-üni: tüm tablolar tek dosyada (YENİ kurulum için). Supabase > SQL Editor'a yapıştırıp Run'a basın (bir kez).
--- Daha önce kurulum yaptıysanız bunun yerine yalnızca eksik güncelleme dosyalarını (2-... 8-...) sırayla çalıştırın.
+-- Daha önce kurulum yaptıysanız bunun yerine yalnızca eksik güncelleme dosyalarını (2-... 9-...) sırayla çalıştırın.
 
 -- ===== 20261123000000_baslangic.sql =====
 -- e-üni veritabanı şeması
@@ -585,4 +585,19 @@ alter table public.duyurular enable row level security;
 alter table public.kampus_gorselleri enable row level security;
 alter table public.oturum_cihazlari enable row level security;
 revoke all on public.bolum_satis, public.eposta_kodlari, public.site_ayarlari, public.duyurular, public.kampus_gorselleri, public.oturum_cihazlari from anon, authenticated;
+
+-- ===== 20261203000000_okul_kilidi.sql =====
+-- Okul bilgileri kayıttan sonra kilitlenir: TC, bölüm ve üniversite değiştirilemez; sınıf yalnızca ileri alınabilir.
+-- Yalnızca yönetici düzeltmesi (aynı işlemde "set local e_uni.yonetim_duzeltmesi = 'evet'") bu kuralı aşabilir.
+-- Tekrar çalıştırılabilir.
+create or replace function public.profil_sabit_alanlar() returns trigger language plpgsql as $$
+declare
+  yonetici boolean := coalesce(current_setting('e_uni.yonetim_duzeltmesi', true), '') = 'evet';
+begin
+  if new.tc_ozet <> old.tc_ozet then raise exception 'TC değiştirilemez'; end if;
+  if new.bolum_id <> old.bolum_id and not yonetici then raise exception 'Bölüm değiştirilemez'; end if;
+  if new.universite <> old.universite and not yonetici then raise exception 'Üniversite değiştirilemez'; end if;
+  if new.sinif < old.sinif and not yonetici then raise exception 'Sınıf geri alınamaz'; end if;
+  return new;
+end $$;
 

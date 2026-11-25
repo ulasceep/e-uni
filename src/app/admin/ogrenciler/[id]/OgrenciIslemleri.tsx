@@ -3,9 +3,14 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
+import AramaliSecim from "@/components/AramaliSecim";
 
-export default function OgrenciIslemleri({ kullaniciId, rol, aktif, paketler }: { kullaniciId: string; rol: string; aktif: boolean; paketler: { id: string; ad: string }[] }) {
+export default function OgrenciIslemleri({ kullaniciId, rol, aktif, paketler, okul, universiteler, bolumler }: {
+  kullaniciId: string; rol: string; aktif: boolean; paketler: { id: string; ad: string }[];
+  okul: { universite: string; bolumId: string; sinif: number }; universiteler: string[]; bolumler: { id: string; ad: string }[];
+}) {
   const router = useRouter();
+  const [duzelt, setDuzelt] = useState<null | { universite: string; bolumId: string; sinif: string }>(null);
   const [paket, setPaket] = useState(paketler[0]?.id ?? "");
   const [durum, setDurum] = useState<{ tur: "hata" | "basari"; m: string } | null>(null);
   const [bekle, setBekle] = useState(false);
@@ -41,6 +46,28 @@ export default function OgrenciIslemleri({ kullaniciId, rol, aktif, paketler }: 
       <button disabled={bekle} onClick={() => istek("/api/admin/ogrenci", { islem: "rol", kullaniciId, rol: rol === "admin" ? "ogrenci" : "admin" }, () => "Rol güncellendi.", rol === "admin" ? "Yönetici yetkisi kaldırılsın mı?" : "Bu kişi yönetici yapılsın mı? Tüm öğrenci ve ödeme bilgilerine erişebilecek.")} className="btn-cerceve w-full py-2 text-sm">
         {rol === "admin" ? "Yönetici yetkisini kaldır" : "Yönetici yap"}
       </button>
+      <div className="border-t border-mavi-100 pt-4">
+        <p className="font-bold">Okul bilgisini düzelt</p>
+        <p className="text-xs text-slate-500">Öğrenci üniversite, bölüm ve sınıfını kayıttan sonra değiştiremez. Yanlış girdiyse buradan düzelt.</p>
+        {!duzelt ? (
+          <button type="button" onClick={() => setDuzelt({ universite: okul.universite, bolumId: okul.bolumId, sinif: String(okul.sinif) })} className="btn-cerceve mt-2 w-full py-2 text-sm">Düzenle</button>
+        ) : (
+          <div className="mt-2 space-y-2">
+            <AramaliSecim etiket="Üniversite" deger={universiteler.includes(duzelt.universite) ? duzelt.universite : ""} degistir={(v) => v && setDuzelt({ ...duzelt, universite: v })}
+              secenekler={(universiteler.includes(duzelt.universite) ? universiteler : [duzelt.universite, ...universiteler]).map((u) => ({ deger: u, ad: u }))} yerTutucu={duzelt.universite} />
+            <AramaliSecim etiket="Bölüm" deger={duzelt.bolumId} degistir={(v) => v && setDuzelt({ ...duzelt, bolumId: v })} secenekler={bolumler.map((b) => ({ deger: b.id, ad: b.ad }))} />
+            <label className="block text-sm font-semibold">Sınıf
+              <select value={duzelt.sinif} onChange={(e) => setDuzelt({ ...duzelt, sinif: e.target.value })} className="giris-alani mt-1">
+                {[1, 2, 3, 4, 5, 6].map((x) => <option key={x} value={x}>{x}. sınıf</option>)}
+              </select>
+            </label>
+            <div className="flex gap-2">
+              <button type="button" disabled={bekle} onClick={() => istek("/api/admin/ogrenci", { islem: "okul", kullaniciId, universite: duzelt.universite, bolumId: duzelt.bolumId, sinif: Number(duzelt.sinif) }, () => { setDuzelt(null); return "Okul bilgisi düzeltildi."; }, "Öğrencinin okul bilgisi değiştirilecek. Kampüs'te göreceği okul da değişir. Emin misin?")} className="btn-ana flex-1 py-2 text-sm">Kaydet</button>
+              <button type="button" onClick={() => setDuzelt(null)} className="btn-cerceve py-2 text-sm">Vazgeç</button>
+            </div>
+          </div>
+        )}
+      </div>
       {durum && <Uyari tur={durum.tur}>{durum.m}</Uyari>}
     </div>
   );

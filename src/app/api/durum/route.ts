@@ -79,6 +79,9 @@ export async function GET() {
       if (eksik.length) no(`Şirket bilgileri eksik (Yönetim > Ayarlar): ${eksik.join(", ")}`);
       else ok("Şirket bilgileri dolu");
     } else no("Güncelleme eksik: supabase/kurulum/8-guncelleme-acilis.sql dosyasını SQL Editor'da çalıştırın");
+    const [ok9] = await db`select exists (select 1 from pg_proc where proname = 'profil_sabit_alanlar' and prosrc like '%Üniversite değiştirilemez%') as tamam`;
+    if (ok9.tamam) ok("Okul bilgisi kilidi kurulmuş");
+    else no("Güncelleme eksik: supabase/kurulum/9-guncelleme-okul-kilidi.sql dosyasını SQL Editor'da çalıştırın");
     try {
       await db`select count(*) from auth.sessions where false`;
       ok("Oturum tablosuna erişim var (aynı anda en fazla 2 cihaz kuralı çalışır)");

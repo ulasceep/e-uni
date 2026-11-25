@@ -3,11 +3,17 @@ import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
 import { sql } from "@/lib/db";
 import { oturumGetir } from "@/lib/uyelik";
+import { bolumGetir } from "@/lib/depo";
 
 // Öğrencinin rolünü değiştirir veya üyeliğini sonlandırır
 const Istek = z.discriminatedUnion("islem", [
   z.object({ islem: z.literal("rol"), kullaniciId: z.string().uuid(), rol: z.enum(["ogrenci", "admin"]) }),
   z.object({ islem: z.literal("uyelik-bitir"), kullaniciId: z.string().uuid() }),
+  // Okul bilgileri öğrenciye kilitlidir; yanlış girilmişse yalnızca yönetici düzeltir
+  z.object({
+    islem: z.literal("okul"), kullaniciId: z.string().uuid(),
+    universite: z.string().trim().min(3).max(120), bolumId: z.string().regex(/^[a-z0-9-]+$/), sinif: z.number().int().min(1).max(6),
+  }),
 ]);
 
 export async function POST(req: Request) {
@@ -21,6 +27,16 @@ export async function POST(req: Request) {
       return NextResponse.json({ hata: "Kendi yönetici yetkini kaldıramazsın." }, { status: 400 });
     }
     await db`update profiller set rol = ${s.data.rol} where id = ${s.data.kullaniciId}`;
+  } else if (s.data.islem === "okul") {
+    const d = s.data;
+    if (!(await bolumGetir(d.bolumId))) return NextResponse.json({ hata: "Bölüm bulunamadı." }, { status: 400 });
+    await db.begin(async (tx) => {
+      // Veritabanındaki kilit yalnızca bu işlem için yönetici düzeltmesi olarak açılır
+      await tx`select set_config('e_uni.yonetim_duzeltmesi', 'evet', true)`;
+      await tx`update profiller set universite = ${d.universite}, bolum_id = ${d.bolumId}, sinif = ${d.sinif},
+                 bolum_ozel_ad = case when ${d.bolumId} like 'diger-%' then bolum_ozel_ad else null end
+               where id = ${d.kullaniciId}`;
+    });
   } else {
     // Aktif ve ileri tarihli üyelikleri şimdi bitir (iade vb. durumlar için)
     await db`update uyelikler set bitis = greatest(baslangic + interval '1 second', now())

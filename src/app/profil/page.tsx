@@ -11,7 +11,7 @@ import { bolumGetir } from "@/lib/depo";
 import { sql } from "@/lib/db";
 import { girisGerekli } from "@/lib/uyelik";
 import ProfilFormlari from "./ProfilFormlari";
-import { universiteler } from "@/lib/katalog";
+import { enFazlaSinif } from "@/lib/sinif";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Hesabım · e-üni" };
@@ -37,17 +37,17 @@ export default async function ProfilSayfasi() {
       <div className="kart mt-8">
         <p className="font-bold">Kimlik bilgileri</p>
         <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
-          {[["Ad soyad", `${o.profil.ad} ${o.profil.soyad}`], ["E-posta", o.eposta], ["Doğum yılı", String(o.profil.dogumYili)], [ek?.yabanci ? "Yabancı kimlik" : "T.C. Kimlik", "✓ e-Devlet (NVİ) ile doğrulandı"], ["Bölüm", `${bolumAdi} 🔒`]].map(([k, v]) => (
+          {[["Ad soyad", `${o.profil.ad} ${o.profil.soyad}`], ["E-posta", o.eposta], ["Doğum yılı", String(o.profil.dogumYili)], [ek?.yabanci ? "Yabancı kimlik" : "T.C. Kimlik", "✓ e-Devlet (NVİ) ile doğrulandı"]].map(([k, v]) => (
             <div key={k}><dt className="text-slate-500">{k}</dt><dd className="font-semibold">{v}</dd></div>
           ))}
         </dl>
-        <p className="mt-3 text-xs text-slate-500">Kimlik bilgileri ve bölüm değiştirilemez. Hata varsa destek ile iletişime geç.</p>
+        <p className="mt-3 text-xs text-slate-500">Kimlik bilgileri değiştirilemez. Hata varsa destek ile iletişime geç.</p>
       </div>
       <TemaSecici />
       <OkulEposta alanAdi={ek?.okul_dogrulama ? ek.okul_alan_adi : null} hazir={epostaHazirMi()} />
       <EpostaIzni ilk={Boolean(ek?.eposta_izni)} />
       {oturumlar.length > 0 && <AcikOturumlar oturumlar={oturumlar.map((x) => ({ id: x.id, cihaz: x.cihaz, son: x.son.toISOString(), buCihaz: x.buCihaz }))} sinir={EN_FAZLA_CIHAZ} admin={o.profil.rol === "admin"} />}
-      <ProfilFormlari universite={o.profil.universite} sinif={o.profil.sinif} enFazlaSinif={bolum?.duzey === "onlisans" ? 2 : 4} universiteler={universiteler.map((u) => u.ad)} />
+      <ProfilFormlari universite={o.profil.universite} bolumAdi={bolumAdi} sinif={o.profil.sinif} enFazlaSinif={enFazlaSinif(bolum)} />
     </div>
   );
 }
