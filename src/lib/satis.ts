@@ -1,6 +1,6 @@
 import "server-only";
 import { sql } from "./db";
-import { hazirBolumIdleri } from "./depo";
+import { satisaHazirBolumIdleri } from "./depo";
 
 export type SatisAyari = "otomatik" | "acik" | "kapali";
 
@@ -12,10 +12,10 @@ export async function satisAyarlari(): Promise<Map<string, boolean>> {
 
 /**
  * Bölümde üyelik satışı açık mı? Yönetici elle karar verdiyse o geçerli;
- * vermediyse bölümde hazır ders içeriği varsa açık, yoksa kapalı (boş bölüme para alınmaz).
+ * vermediyse bölümde baştan sona hazır en az bir ders varsa açık, yoksa kapalı (boş ya da yarım bölüme para alınmaz).
  */
 export async function satisAcikMi(bolumId: string): Promise<{ acik: boolean; ayar: SatisAyari }> {
-  const [elle, hazir] = await Promise.all([satisAyarlari(), hazirBolumIdleri().catch(() => new Set<string>())]);
+  const [elle, hazir] = await Promise.all([satisAyarlari(), satisaHazirBolumIdleri().catch(() => new Set<string>())]);
   if (elle.has(bolumId)) return { acik: elle.get(bolumId)!, ayar: elle.get(bolumId) ? "acik" : "kapali" };
   return { acik: hazir.has(bolumId), ayar: "otomatik" };
 }

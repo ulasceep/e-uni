@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import FormKutusu from "@/components/FormKutusu";
-import { hazirBolumIdleri, tumBolumler } from "@/lib/depo";
+import { satisaHazirBolumIdleri, tumBolumler } from "@/lib/depo";
 import { universiteler } from "@/lib/katalog";
 import { oturumGetir } from "@/lib/uyelik";
 import KayitFormu from "./KayitFormu";
@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Üye Ol · e-üni" };
 
 export default async function KayitSayfasi() {
   if (await oturumGetir()) redirect("/panel");
-  const [bolumler, hazir] = await Promise.all([tumBolumler(), hazirBolumIdleri().catch(() => new Set<string>())]);
+  const [bolumler, hazir] = await Promise.all([tumBolumler(), satisaHazirBolumIdleri().catch(() => new Set<string>())]);
   return (
     <FormKutusu genis baslik="Üye ol ✦" alt="Kimliğin e-Devlet (NVİ) üzerinden doğrulanır. Her T.C. Kimlik No ile tek hesap açılabilir.">
       <KayitFormu

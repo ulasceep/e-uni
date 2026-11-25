@@ -93,6 +93,21 @@ export async function hazirBolumIdleri(): Promise<Set<string>> {
   return new Set(dersler.filter((d) => hazir.has(d.id)).map((d) => d.bolumId));
 }
 
+/** Tamamı hazır dersler: müfredattaki her haftada en az bir aktif soru var (kısmi yayımlanan dersler hariç) */
+export async function tamDersIdleri(): Promise<Set<string>> {
+  const satirlar = await sql()<{ ders_id: string }[]>`
+    select m.ders_id from mufredatlar m
+    where jsonb_array_length(m.haftalar) > 0
+      and (select count(distinct s.hafta) from sorular s where s.ders_id = m.ders_id and s.aktif) >= jsonb_array_length(m.haftalar)`;
+  return new Set(satirlar.map((s) => s.ders_id));
+}
+
+/** Satışa hazır bölümler: en az bir dersi baştan sona hazır olanlar */
+export async function satisaHazirBolumIdleri(): Promise<Set<string>> {
+  const [dersler, tam] = await Promise.all([tumDersler(), tamDersIdleri()]);
+  return new Set(dersler.filter((d) => tam.has(d.id)).map((d) => d.bolumId));
+}
+
 export async function mufredatliDersIdleri(): Promise<Set<string>> {
   const satirlar = await sql()<{ ders_id: string }[]>`select ders_id from mufredatlar`;
   return new Set(satirlar.map((s) => s.ders_id));

@@ -1,0 +1,154 @@
+# Türev Tanımı ve Türev Kuralları
+
+Limit konusunu bitirdik; şimdi kalkülüsün kalbine geliyoruz. Türev, bir büyüklüğün **ne kadar hızlı değiştiğini** ölçer.
+Bu hafta türevi önce tanımından hesaplayacak, sonra her seferinde limit almadan türev bulmamızı sağlayan kuralları öğreneceğiz.
+
+## 1. Türev nedir?
+
+Türev, bir fonksiyonun bir noktadaki **anlık değişim hızıdır**. Geometrik olarak grafiğe o noktada çizilen **teğet doğrusunun eğimidir**.
+
+- Konum fonksiyonunun türevi **hız**, hızın türevi **ivme**dir.
+- Maliyet fonksiyonunun türevi, bir birim fazla üretmenin **ek maliyetidir** (marjinal maliyet).
+
+Türevin limit tanımı:
+
+```
+f′(x) = lim (h → 0) [ f(x + h) − f(x) ] / h
+```
+
+Buradaki kesir, x ile x + h arasındaki **ortalama değişim hızıdır** (iki nokta arasındaki kirişin eğimi). h sıfıra yaklaştıkça kiriş teğete, ortalama hız anlık hıza dönüşür.
+
+### Örnek: tanımdan türev
+
+f(x) = x² için:
+
+1. f(x + h) − f(x) = (x + h)² − x² = x² + 2xh + h² − x² = 2xh + h²
+2. Bölü h: (2xh + h²) / h = 2x + h
+3. h → 0: **f′(x) = 2x**
+
+### Örnek: teğet doğrusu
+
+f(x) = x² eğrisine x = 3 noktasında teğet:
+
+- Nokta: (3, f(3)) = (3, 9)
+- Eğim: f′(3) = 2 · 3 = 6
+- Doğru denklemi y − y₁ = m(x − x₁): y − 9 = 6(x − 3) ⇒ **y = 6x − 9**
+
+> 💡 Teğet sorularında üç adım hep aynıdır: noktayı bul, eğimi (türevi) bul, y − y₁ = m(x − x₁) ile doğruyu yaz.
+
+## 2. Türevlenebilirlik ve süreklilik
+
+- Bir noktada **türevlenebilen** fonksiyon o noktada **süreklidir**.
+- **Tersi her zaman doğru değildir:** sürekli olup türevlenemeyen fonksiyonlar vardır.
+
+Klasik örnek **f(x) = |x|**: x = 0'da süreklidir ama sağdan türev +1, soldan türev −1'dir. İki taraf eşit olmadığı için f′(0) yoktur.
+
+Türevin olmadığı tipik durumlar:
+
+| Durum | Örnek (x = 0'da) | Grafikte görünüş |
+|---|---|---|
+| Köşe | \|x\| | Sivri bir dönüş |
+| Sivri uç | x^(2/3) | İki taraftan dik sivrilme |
+| Düşey teğet | x^(1/3) | Teğet dikey (eğim sonsuz) |
+| Süreksizlik | basamak fonksiyonu | Grafikte kopukluk |
+
+> ⚠️ Sınavda "türevlenebilir mi?" sorusu gelirse önce sürekliliğe bak: süreksizse kesinlikle türevlenemez. Sürekliyse sağdan ve soldan türevleri karşılaştır.
+
+## 3. Temel türev kuralları
+
+Her seferinde limit almak zorunda değiliz. Bu kurallar tanımdan ispatlanmıştır:
+
+| Kural | Formül | Örnek |
+|---|---|---|
+| Sabit | (c)′ = 0 | (7)′ = 0, (π²)′ = 0 |
+| Kuvvet | (xⁿ)′ = n · xⁿ⁻¹ | (x⁵)′ = 5x⁴ |
+| Sabitle çarpım | (c · f)′ = c · f′ | (3x²)′ = 6x |
+| Toplam / fark | (f ± g)′ = f′ ± g′ | (x³ + x)′ = 3x² + 1 |
+
+**Örnek:** (5x⁴ − 3x² + 7x − 2)′ = **20x³ − 6x + 7**
+
+Kuvvet kuralı yalnızca tam sayı üsler için değil, **her gerçel üs** için geçerlidir. Kök ve kesirli ifadeleri önce üslü biçime çevir:
+
+- (√x)′ = (x^(1/2))′ = (1/2) · x^(−1/2) = **1 / (2√x)**
+- (1 / x³)′ = (x^(−3))′ = −3 · x^(−4) = **−3 / x⁴**
+
+## 4. Çarpım kuralı
+
+```
+(f · g)′ = f′ · g + f · g′
+```
+
+"Birincinin türevi çarpı ikinci, artı birinci çarpı ikincinin türevi."
+
+**Örnek:** (x² · sin x)′ = 2x · sin x + x² · cos x
+
+> ⚠️ Çarpımın türevi, türevlerin çarpımı **değildir**: (f · g)′ ≠ f′ · g′. Kontrol: (x · x)′ = (x²)′ = 2x, ama f′ · g′ = 1 · 1 = 1 olurdu.
+
+## 5. Bölüm kuralı
+
+```
+(f / g)′ = ( f′ · g − f · g′ ) / g²      (g ≠ 0)
+```
+
+"Payın türevi çarpı payda, eksi pay çarpı paydanın türevi; bölü paydanın karesi."
+
+**Örnek:** f(x) = (x² + 1) / (x − 1)
+
+f′(x) = [2x · (x − 1) − (x² + 1) · 1] / (x − 1)² = (2x² − 2x − x² − 1) / (x − 1)² = **(x² − 2x − 1) / (x − 1)²**
+
+> ⚠️ Paydaki sıra önemlidir. Toplamada sıra fark etmez ama burada çıkarma var: sırayı ters yazarsan sonucun işareti değişir.
+
+## 6. Temel fonksiyonların türevleri
+
+| Fonksiyon | Türevi |
+|---|---|
+| sin x | cos x |
+| cos x | −sin x |
+| tan x | 1 / cos² x = 1 + tan² x |
+| eˣ | eˣ |
+| aˣ | aˣ · ln a |
+| ln x (x > 0) | 1 / x |
+| logₐ x | 1 / (x · ln a) |
+
+**tan x'in türevi nereden geliyor?** tan x = sin x / cos x olduğundan bölüm kuralıyla:
+
+(tan x)′ = [cos x · cos x − sin x · (−sin x)] / cos² x = (cos² x + sin² x) / cos² x = **1 / cos² x**
+
+**Kuralları birleştirme:** (eˣ · ln x)′ = eˣ · ln x + eˣ / x
+
+> 💡 eˣ türevi kendisine eşit olan tek (sıfırdan farklı) fonksiyon ailesindendir; bu yüzden doğal üstel fonksiyon denir.
+
+## 7. En sık yapılan hatalar
+
+1. **(f · g)′ = f′ · g′ sanmak.** Doğrusu: f′ · g + f · g′.
+2. **Bölüm kuralında sırayı ters yazmak.** Doğrusu: f′ · g − f · g′ (önce payın türevi).
+3. **Üstel fonksiyona kuvvet kuralı uygulamak.** (eˣ)′ = x · eˣ⁻¹ yanlıştır; doğrusu (eˣ)′ = eˣ. Kuvvet kuralı yalnızca **taban değişken, üs sabit** iken geçerlidir.
+4. **(cos x)′ işaretini unutmak.** (cos x)′ = −sin x.
+5. **Sabitin türevini sıfır yazmamak.** (π²)′ = 0, (ln 5)′ = 0; bunlar sayıdır.
+
+## 8. Sınav tarzı çözümlü sorular
+
+### Soru 1
+
+f(x) = (x³ − 2x) · eˣ ise f′(0) kaçtır?
+
+- Çarpım kuralı: f′(x) = (3x² − 2) · eˣ + (x³ − 2x) · eˣ
+- x = 0: f′(0) = (−2) · 1 + 0 · 1 = **−2**
+
+### Soru 2
+
+y = (2x + 1) / (x² + 3) eğrisinin x = 1 noktasındaki teğet doğrusunu bulunuz.
+
+- Nokta: y(1) = 3 / 4 ⇒ (1, 3/4)
+- Bölüm kuralı: y′ = [2(x² + 3) − (2x + 1) · 2x] / (x² + 3)² = (−2x² − 2x + 6) / (x² + 3)²
+- Eğim: y′(1) = (−2 − 2 + 6) / 16 = 1 / 8
+- Teğet: y − 3/4 = (1/8)(x − 1) ⇒ **y = x/8 + 5/8**
+
+## 9. Özet
+
+- Türev = anlık değişim hızı = teğetin eğimi; tanımı f′(x) = lim (h → 0) [f(x + h) − f(x)] / h.
+- Türevlenebilir ⇒ sürekli; sürekli ⇏ türevlenebilir (|x| örneği).
+- Kuvvet: (xⁿ)′ = n · xⁿ⁻¹ · Çarpım: f′g + fg′ · Bölüm: (f′g − fg′) / g².
+- (sin x)′ = cos x, (cos x)′ = −sin x, (eˣ)′ = eˣ, (ln x)′ = 1/x.
+
+**Gelecek hafta:** iç içe (bileşke) fonksiyonların türevi için **zincir kuralı** ve kapalı türev.

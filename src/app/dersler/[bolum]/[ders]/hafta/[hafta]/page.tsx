@@ -50,6 +50,8 @@ export default async function DersNotu({ params }: P) {
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_300px]">
         <article className="kart min-w-0 p-6 sm:p-10">
+          {/* Video notun başında: önce izle, sonra oku */}
+          {hafta.videolar && hafta.videolar.length > 0 && <div className="mb-8 border-b border-mavi-100 pb-8"><DersVideolari videolar={hafta.videolar} /></div>}
           {hafta.not ? (
             <NotGosterici md={hafta.not} />
           ) : (
@@ -60,7 +62,6 @@ export default async function DersNotu({ params }: P) {
               <ul className="mx-auto mt-5 max-w-md list-disc space-y-1 pl-6 text-left text-slate-700">{hafta.altKonular.map((a) => <li key={a}>{a}</li>)}</ul>
             </div>
           )}
-          {hafta.videolar && hafta.videolar.length > 0 && <div className="mt-10 border-t border-mavi-100 pt-8"><DersVideolari videolar={hafta.videolar} /></div>}
 
           {/* Okuma sonu: teste geçiş */}
           <div className="mt-10 rounded-3xl bg-gradient-to-br from-mavi-500 to-lila-koyu p-6 text-white">

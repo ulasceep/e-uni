@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 
-type Satir = { id: string; ad: string; duzey: "lisans" | "onlisans"; icerik: boolean; ayar: "otomatik" | "acik" | "kapali"; acik: boolean; ogrenci: number };
+type Satir = { id: string; ad: string; duzey: "lisans" | "onlisans"; icerik: "tam" | "kismi" | "yok"; ayar: "otomatik" | "acik" | "kapali"; acik: boolean; ogrenci: number };
 const sade = (s: string) => s.toLocaleLowerCase("tr-TR").replace(/[çğıöşü]/g, (c) => ({ ç: "c", ğ: "g", ı: "i", ö: "o", ş: "s", ü: "u" })[c] ?? c);
 const AYAR_AD = { otomatik: "Otomatik", acik: "Açık", kapali: "Kapalı" } as const;
 
@@ -37,7 +37,7 @@ export default function SatisPaneli({ satirlar }: { satirlar: readonly Satir[] }
       <div className="kart">
         <p className="font-bold">Bölüm bazında üyelik satışı</p>
         <p className="mt-1 text-sm text-slate-600">
-          <b>Otomatik</b>: bölümde hazır ders içeriği varsa satış açılır, yoksa kapalı kalır (boş bölüme para alınmaz).
+          <b>Otomatik</b>: bölümde baştan sona (14 haftası) hazır en az bir ders varsa satış açılır; içerik yoksa ya da yalnızca kısmi ders varsa kapalı kalır.
           İstersen bir bölümü elle <b>Açık</b> ya da <b>Kapalı</b> yapabilirsin. Şu an <b>{acikSayi}</b> bölümde satış açık.
         </p>
         <div className="mt-4 flex flex-wrap items-center gap-2">
@@ -58,7 +58,7 @@ export default function SatisPaneli({ satirlar }: { satirlar: readonly Satir[] }
               <tr key={s.id} className="border-b border-mavi-50 last:border-0">
                 <td className="px-4 py-2.5 font-semibold">{s.ad}<span className="ml-2 text-xs font-normal text-slate-400">{s.duzey === "onlisans" ? "önlisans" : "lisans"}</span></td>
                 <td className="px-4 py-2.5 tabular-nums">{s.ogrenci}</td>
-                <td className="px-4 py-2.5">{s.icerik ? <span className="etiket bg-nane text-nane-koyu">Hazır</span> : <span className="etiket bg-mavi-50 text-slate-500">Yok</span>}</td>
+                <td className="px-4 py-2.5">{s.icerik === "tam" ? <span className="etiket bg-nane text-nane-koyu">Tam ders var</span> : s.icerik === "kismi" ? <span className="etiket bg-limon text-limon-koyu">Kısmi</span> : <span className="etiket bg-mavi-50 text-slate-500">Yok</span>}</td>
                 <td className="px-4 py-2.5">{s.acik ? <span className="etiket bg-nane text-nane-koyu">Açık</span> : <span className="etiket bg-pembe text-pembe-koyu">Kapalı</span>}</td>
                 <td className="px-4 py-2.5">
                   <div role="radiogroup" aria-label={`${s.ad} satış ayarı`} className="inline-flex rounded-full bg-mavi-50 p-0.5">

@@ -1,0 +1,217 @@
+{
+  "dersler": [
+    "bilgisayar-matematik-1",
+    "elektrik-elektronik-matematik-1",
+    "makine-matematik-1",
+    "endustri-matematik-1",
+    "insaat-matematik-1"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Sayılar, Eşitsizlikler ve Fonksiyonlar",
+      "altKonular": [
+        "Gerçel sayılar ve aralık gösterimi",
+        "Eşitsizlikler ve mutlak değer",
+        "Fonksiyon, tanım ve değer kümesi",
+        "Bileşke ve ters fonksiyon",
+        "Tek ve çift fonksiyonlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Eşitsizlik ve mutlak değerli eşitsizlikleri çözebilmek",
+        "Bir fonksiyonun tanım ve değer kümesini bulabilmek",
+        "Bileşke ve ters fonksiyonu hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Temel Fonksiyonlar",
+      "altKonular": [
+        "Polinom ve rasyonel fonksiyonlar",
+        "Üstel ve logaritmik fonksiyonlar",
+        "Trigonometrik fonksiyonlar",
+        "Ters trigonometrik fonksiyonlar",
+        "Grafik dönüşümleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Temel fonksiyonların grafiklerini çizebilmek",
+        "Öteleme, yansıma ve ölçekleme dönüşümlerini uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Limit",
+      "altKonular": [
+        "Limit kavramı",
+        "Limit kuralları",
+        "Belirsizlikler ve sadeleştirme",
+        "Sıkıştırma (sandviç) teoremi",
+        "Özel trigonometrik limitler"
+      ],
+      "ogrenmeHedefleri": [
+        "Limit kurallarıyla limit hesaplayabilmek",
+        "0/0 belirsizliklerini cebirsel yöntemlerle giderebilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Tek Taraflı Limitler ve Süreklilik",
+      "altKonular": [
+        "Sağdan ve soldan limit",
+        "Sonsuz limitler ve sonsuzda limit",
+        "Asimptotlar",
+        "Süreklilik ve süreksizlik türleri",
+        "Ara değer teoremi"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir fonksiyonun bir noktada sürekliliğini inceleyebilmek",
+        "Yatay ve düşey asimptotları bulabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Türev Tanımı ve Türev Kuralları",
+      "altKonular": [
+        "Türevin limit tanımı",
+        "Teğet doğrusu ve anlık değişim",
+        "Türevlenebilirlik ve süreklilik",
+        "Toplam, çarpım ve bölüm kuralları",
+        "Temel fonksiyonların türevleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Türevi tanımdan hesaplayabilmek",
+        "Türev kurallarını doğru uygulayabilmek"
+      ],
+      "videolar": [
+        {
+          "baslik": "Türev tanımı ve türev kuralları · video anlatım",
+          "url": "https://youtu.be/82KbAGZVG8w"
+        }
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Zincir Kuralı ve Kapalı Türev",
+      "altKonular": [
+        "Zincir kuralı",
+        "Kapalı (örtük) türev",
+        "Ters fonksiyonların türevi",
+        "Logaritmik türev",
+        "Yüksek mertebeden türevler"
+      ],
+      "ogrenmeHedefleri": [
+        "Bileşke fonksiyonların türevini alabilmek",
+        "Kapalı fonksiyonlarda dy/dx bulabilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Vize Tekrarı",
+      "altKonular": [
+        "Fonksiyonlar",
+        "Limit ve süreklilik",
+        "Türev ve türev kuralları"
+      ],
+      "ogrenmeHedefleri": [
+        "İlk altı haftanın konularını karma sorularda uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Türev Uygulamaları I",
+      "altKonular": [
+        "Mutlak ve yerel ekstremumlar",
+        "Rolle ve ortalama değer teoremi",
+        "Artan ve azalan fonksiyonlar",
+        "Birinci türev testi"
+      ],
+      "ogrenmeHedefleri": [
+        "Kapalı aralıkta mutlak ekstremumları bulabilmek",
+        "Ortalama değer teoremini yorumlayabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Türev Uygulamaları II",
+      "altKonular": [
+        "Konkavlık ve büküm noktaları",
+        "İkinci türev testi",
+        "Eğri çizimi",
+        "L'Hospital kuralı",
+        "Optimizasyon problemleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir fonksiyonun grafiğini türev bilgileriyle çizebilmek",
+        "Optimizasyon problemlerini modelleyip çözebilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Belirsiz İntegral",
+      "altKonular": [
+        "Ters türev kavramı",
+        "Temel integral formülleri",
+        "Değişken değiştirme yöntemi",
+        "Başlangıç değer problemleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Temel integralleri hesaplayabilmek",
+        "Uygun değişken değiştirmeyi seçebilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Belirli İntegral",
+      "altKonular": [
+        "Riemann toplamları",
+        "Belirli integralin özellikleri",
+        "Analizin temel teoremi",
+        "Belirli integralde değişken değiştirme"
+      ],
+      "ogrenmeHedefleri": [
+        "Analizin temel teoremini uygulayabilmek",
+        "Belirli integralleri hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "İntegral Teknikleri I",
+      "altKonular": [
+        "Kısmi integrasyon",
+        "Trigonometrik integraller",
+        "Trigonometrik değişken değiştirme"
+      ],
+      "ogrenmeHedefleri": [
+        "Kısmi integrasyonu doğru seçimle uygulayabilmek",
+        "Trigonometrik integralleri hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "İntegral Teknikleri II",
+      "altKonular": [
+        "Basit kesirlere ayırma",
+        "Genelleştirilmiş (has olmayan) integraller",
+        "Yakınsaklık ve ıraksaklık"
+      ],
+      "ogrenmeHedefleri": [
+        "Rasyonel fonksiyonları basit kesirlere ayırarak integre edebilmek",
+        "Genelleştirilmiş integrallerin yakınsaklığını inceleyebilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "İntegral Uygulamaları",
+      "altKonular": [
+        "İki eğri arasındaki alan",
+        "Dönel cisimlerin hacmi (disk ve kabuk)",
+        "Yay uzunluğu",
+        "Final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Alan ve hacim problemlerini integralle kurup çözebilmek"
+      ]
+    }
+  ]
+}
