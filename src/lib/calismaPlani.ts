@@ -129,10 +129,14 @@ export async function planOlustur(kullaniciId: string): Promise<CalismaPlani> {
   const ozetler: CalismaPlani["sinavlar"] = [];
   const yerlestir: { g: Omit<Gorev, "gun" | "tamam" | "otomatik">; son: number; sabit: boolean }[] = [];
 
+  // Her yaklaşan sınavın dersi, müfredatı ve soru sayıları döngüden önce birlikte okunur (sırayla beklemek yerine)
+  const dersIdleri = [...new Set(yaklasan.map((s) => s.dersId))];
+  const dersVerisi = new Map(await Promise.all(dersIdleri.map(async (id) =>
+    [id, await Promise.all([dersGetir(id), mufredatGetir(id), haftaSoruSayilari(id)])] as const)));
+
   for (const s of yaklasan) {
-    const ders = await dersGetir(s.dersId);
+    const [ders, mufredat, sayilar] = dersVerisi.get(s.dersId)!;
     if (!ders) continue;
-    const mufredat = await mufredatGetir(ders.id);
     const haftaAdi = (h: number) => mufredat?.haftalar.find((m) => m.hafta === h)?.baslik ?? `${h}. hafta`;
     const durumlar = new Map((analiz.dersler.find((d) => d.dersId === ders.id)?.haftalar ?? []).map((h) => [h.hafta, h.durum]));
     const sinavGunu = trGun(s.tarih);
@@ -141,7 +145,6 @@ export async function planOlustur(kullaniciId: string): Promise<CalismaPlani> {
 
     const konuTamam = (h: number) =>
       elleHarita.has(`${s.id}:konu:${h}`) || goruntuleme.some((x) => x.ders_id === ders.id && x.hafta === h && x.son.toISOString() >= s.olusturulma);
-    const sayilar = await haftaSoruSayilari(ders.id);
     const soruVar = (h: number) => aiHazirMi() || (sayilar.get(h) ?? 0) > 0;
     const liste = sinavGorevleri(s, ders, durumlar, haftaAdi, konuTamam, soruVar);
     const denemeHaftalari = [...s.haftalar].filter(soruVar).sort((a, b) => a - b);

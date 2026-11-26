@@ -97,8 +97,9 @@ export const analizEt = cache(async function analizEt(kullaniciId: string): Prom
   // Etkinlik olan dersler
   const dersIdleri = [...new Set([...[...skorlar.keys()].map((k) => k.split("|")[0]), ...goruntulemeler.map((g) => g.ders_id)])];
   const dersler: DersAnalizi[] = [];
-  for (const dersId of dersIdleri) {
-    const [ders, mufredat] = await Promise.all([dersGetir(dersId), mufredatGetir(dersId)]);
+  const dersBilgileri = await Promise.all(dersIdleri.map((id) => Promise.all([dersGetir(id), mufredatGetir(id)])));
+  for (const [i, dersId] of dersIdleri.entries()) {
+    const [ders, mufredat] = dersBilgileri[i];
     if (!ders || !mufredat) continue;
     const haftalar: HaftaAnalizi[] = mufredat.haftalar.map((h) => {
       const l = skorlar.get(`${dersId}|${h.hafta}`) ?? [];

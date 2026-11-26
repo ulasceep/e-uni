@@ -80,10 +80,13 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
   const tekDers = dersSirasi.length === 1 ? dersSirasi[0].id : undefined;
   const aktifDers = secili ?? tekDers;
   const gosterilecek = goster === "ogrenilen" ? ogrenilen : aktifDers ? acik.filter((d) => d.dersId === aktifDers) : [];
-  const sorular = new Map((await sorulariGetir(gosterilecek.slice(0, sinir).map((d) => d.soruId))).map((s) => [s.id, s]));
-  const mufredatlar = new Map(
-    await Promise.all([...new Set(gosterilecek.slice(0, sinir).map((d) => d.dersId))].map(async (id) => [id, await mufredatGetir(id)] as const)),
-  );
+  const gorunen = gosterilecek.slice(0, sinir);
+  const [soruListesi, mufredatListesi] = await Promise.all([
+    sorulariGetir(gorunen.map((d) => d.soruId)),
+    Promise.all([...new Set(gorunen.map((d) => d.dersId))].map(async (id) => [id, await mufredatGetir(id)] as const)),
+  ]);
+  const sorular = new Map(soruListesi.map((s) => [s.id, s]));
+  const mufredatlar = new Map(mufredatListesi);
   const haftaAdi = (dersId: string, h: number) => mufredatlar.get(dersId)?.haftalar.find((m) => m.hafta === h)?.baslik ?? "";
 
   return (

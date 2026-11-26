@@ -1,6 +1,7 @@
 import "server-only";
 import { cache } from "react";
 import { sql } from "./db";
+import { onbellekli, onbellekTemizle } from "./onbellek";
 
 /** Yönetim > Ayarlar'dan doldurulan şirket ve iletişim bilgileri (yasal metinlerde ve site altında kullanılır) */
 export const AYAR_ALANLARI = [
@@ -26,7 +27,7 @@ export const VARSAYILAN_IADE =
 
 export const siteAyarlari = cache(async (): Promise<SiteAyarlari> => {
   const bos = Object.fromEntries(AYAR_ALANLARI.map((a) => [a.anahtar, ""])) as SiteAyarlari;
-  const r = await sql()<{ anahtar: string; deger: string }[]>`select anahtar, deger from site_ayarlari`.catch(() => []);
+  const r = await onbellekli("ayarlar", () => sql()<{ anahtar: string; deger: string }[]>`select anahtar, deger from site_ayarlari`).catch(() => []);
   for (const x of r) if (x.anahtar in bos) bos[x.anahtar as AyarAnahtari] = x.deger;
   if (!bos.iade.trim()) bos.iade = VARSAYILAN_IADE;
   return bos;
@@ -45,6 +46,7 @@ export async function ayarlariKaydet(degerler: Partial<SiteAyarlari>): Promise<v
     insert into site_ayarlari (anahtar, deger)
     select x.anahtar, x.deger from jsonb_to_recordset(${sql().json(satirlar)}) as x(anahtar text, deger text)
     on conflict (anahtar) do update set deger = excluded.deger, guncelleme = now()`;
+  onbellekTemizle("ayarlar");
 }
 
 /** Boş alan yasal metinde köşeli parantezle görünür (yöneticinin fark etmesi için) */

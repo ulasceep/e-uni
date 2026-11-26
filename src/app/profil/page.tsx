@@ -19,12 +19,14 @@ export const metadata: Metadata = { title: "Hesabım · e-üni" };
 export default async function ProfilSayfasi() {
   const o = await girisGerekli("/profil");
   if (!o.profil) redirect("/giris?hata=profil");
-  const bolum = await bolumGetir(o.profil.bolumId);
   const { oturumId } = await oturumDurumu();
-  const oturumlar = await acikOturumlar(o.kullaniciId, oturumId).catch(() => []);
-  // "Bölümüm listede yok" diyerek kayıt olanların yazdığı program adı
-  const [ek] = await sql()<{ bolum_ozel_ad: string | null; yabanci: boolean; eposta_izni: Date | null; okul_alan_adi: string | null; okul_dogrulama: Date | null }[]>`
-    select bolum_ozel_ad, yabanci, eposta_izni, okul_alan_adi, okul_dogrulama from profiller where id = ${o.kullaniciId}`.catch(() => []);
+  const [bolum, oturumlar, [ek]] = await Promise.all([
+    bolumGetir(o.profil.bolumId),
+    acikOturumlar(o.kullaniciId, oturumId).catch(() => []),
+    // "Bölümüm listede yok" diyerek kayıt olanların yazdığı program adı
+    sql()<{ bolum_ozel_ad: string | null; yabanci: boolean; eposta_izni: Date | null; okul_alan_adi: string | null; okul_dogrulama: Date | null }[]>`
+      select bolum_ozel_ad, yabanci, eposta_izni, okul_alan_adi, okul_dogrulama from profiller where id = ${o.kullaniciId}`.catch(() => []),
+  ]);
   const bolumAdi = ek?.bolum_ozel_ad ? `${ek.bolum_ozel_ad} (listeye ekleniyor)` : bolum?.ad ?? "";
   return (
     <div className="kapsayici max-w-3xl py-12">

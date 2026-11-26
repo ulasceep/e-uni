@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { randomUUID } from "crypto";
 import { sql } from "./db";
 import { dersGetir } from "./depo";
@@ -78,24 +79,26 @@ const cevir = (r: Satir): DefterSatiri => ({
 /** Kullanıcının defteri: açık sorular (tekrar zamanı yakın olan önce) + son öğrenilenler */
 export async function defterGetir(kullaniciId: string): Promise<{ acik: DefterSatiri[]; ogrenilen: DefterSatiri[] }> {
   const db = sql();
-  const acik = await db<Satir[]>`
-    select d.* from yanlis_defteri d join sorular q on q.id = d.soru_id
-    where d.kullanici_id = ${kullaniciId} and d.ogrenildi is null and q.aktif
-    order by d.sonraki_tekrar, d.yanlis_sayisi desc limit 500`;
-  const ogrenilen = await db<Satir[]>`
-    select * from yanlis_defteri where kullanici_id = ${kullaniciId} and ogrenildi is not null
-    order by ogrenildi desc limit 100`;
+  const [acik, ogrenilen] = await Promise.all([
+    db<Satir[]>`
+      select d.* from yanlis_defteri d join sorular q on q.id = d.soru_id
+      where d.kullanici_id = ${kullaniciId} and d.ogrenildi is null and q.aktif
+      order by d.sonraki_tekrar, d.yanlis_sayisi desc limit 500`,
+    db<Satir[]>`
+      select * from yanlis_defteri where kullanici_id = ${kullaniciId} and ogrenildi is not null
+      order by ogrenildi desc limit 100`,
+  ]);
   return { acik: acik.map(cevir), ogrenilen: ogrenilen.map(cevir) };
 }
 
 /** Bildirimler ve panel için hızlı sayım */
-export async function defterOzeti(kullaniciId: string): Promise<{ acik: number; zamaniGelen: number }> {
+export const defterOzeti = cache(async function defterOzeti(kullaniciId: string): Promise<{ acik: number; zamaniGelen: number }> {
   const [r] = await sql()<{ acik: number; zamani_gelen: number }[]>`
     select count(*)::int as acik, count(*) filter (where d.sonraki_tekrar <= now())::int as zamani_gelen
     from yanlis_defteri d join sorular q on q.id = d.soru_id
     where d.kullanici_id = ${kullaniciId} and d.ogrenildi is null and q.aktif`;
   return { acik: r.acik, zamaniGelen: r.zamani_gelen };
-}
+});
 
 /** Öğrenci soruyu "öğrendim" diye kendisi defterden çıkarır ya da geri alır */
 export async function ogrenildiIsaretle(kullaniciId: string, soruId: string, ogrenildi: boolean): Promise<boolean> {

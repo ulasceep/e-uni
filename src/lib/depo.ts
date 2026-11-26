@@ -1,6 +1,7 @@
 import "server-only";
 import { cache } from "react";
 import { sql } from "./db";
+import { onbellekli, onbellekTemizle } from "./onbellek";
 import type { Bolum, Ders, Fakulte, Mufredat, MufredatHaftasi, Sinav, Soru } from "./tipler";
 import { bolumler, dersler, fakulteler } from "./tohum";
 
@@ -28,11 +29,13 @@ type DersSatiri = { id: string; bolum_id: string; kod: string; ad: string; sinif
 
 // İstek başına bir kez okunur (dersGetir, bolumDersleri vb. hepsi bunu kullanır)
 export const tumDersler = cache(async function tumDersler(): Promise<Ders[]> {
-  const db = sql();
-  const [ekler, basliklar] = await Promise.all([
-    db<DersSatiri[]>`select id, bolum_id, kod, ad, sinif, donem, konu_basliklari from ek_dersler`,
-    db<{ ders_id: string; konu_basliklari: string[] }[]>`select ders_id, konu_basliklari from ders_basliklari`,
-  ]);
+  const [ekler, basliklar] = await onbellekli("dersler", () => {
+    const db = sql();
+    return Promise.all([
+      db<DersSatiri[]>`select id, bolum_id, kod, ad, sinif, donem, konu_basliklari from ek_dersler`,
+      db<{ ders_id: string; konu_basliklari: string[] }[]>`select ders_id, konu_basliklari from ders_basliklari`,
+    ]);
+  });
   const harita = new Map(basliklar.map((b) => [b.ders_id, b.konu_basliklari]));
   const ek: Ders[] = ekler.map((d) => ({ id: d.id, bolumId: d.bolum_id, kod: d.kod, ad: d.ad, sinif: d.sinif, donem: d.donem, konuBasliklari: d.konu_basliklari }));
   // Koddaki hazır bir dersle aynı kimlikte ek ders varsa koddaki geçerlidir (çift kayıt oluşmaz)
@@ -56,6 +59,7 @@ export async function dersEkle(ders: Ders): Promise<void> {
     insert into ek_dersler (id, bolum_id, kod, ad, sinif, donem, konu_basliklari)
     values (${ders.id}, ${ders.bolumId}, ${ders.kod}, ${ders.ad}, ${ders.sinif}, ${ders.donem}, ${ders.konuBasliklari}::text[])
     on conflict (id) do nothing`;
+  onbellekTemizle("dersler");
   if (r.count === 0) throw new Error("Bu kimlikle bir ders zaten var.");
 }
 
@@ -66,19 +70,21 @@ export async function konuBasliklariniGuncelle(dersId: string, basliklar: string
     await db`insert into ders_basliklari (ders_id, konu_basliklari) values (${dersId}, ${basliklar}::text[])
              on conflict (ders_id) do update set konu_basliklari = excluded.konu_basliklari`;
   }
+  onbellekTemizle("dersler");
 }
 
 // ---- Müfredat ----
 export const mufredatGetir = cache(async function mufredatGetir(dersId: string): Promise<Mufredat | undefined> {
-  const [m] = await sql()<{ haftalar: MufredatHaftasi[]; kaynak: "ai" | "ornek"; olusturulma: Date }[]>`
-    select haftalar, kaynak, olusturulma from mufredatlar where ders_id = ${dersId}`;
-  return m ? { dersId, haftalar: m.haftalar, kaynak: m.kaynak, olusturulma: m.olusturulma.toISOString() } : undefined;
+  const [m] = await onbellekli(`mufredat:${dersId}`, () => sql()<{ haftalar: MufredatHaftasi[]; kaynak: "ai" | "ornek"; olusturulma: Date }[]>`
+    select haftalar, kaynak, olusturulma from mufredatlar where ders_id = ${dersId}`);
+  // Önbellekteki nesne istekler arasında paylaşıldığı için kopyası verilir
+  return m ? { dersId, haftalar: structuredClone(m.haftalar), kaynak: m.kaynak, olusturulma: m.olusturulma.toISOString() } : undefined;
 });
 
 /** Dersin hangi haftasında kaç aktif soru var (kısmi yayınlanan derslerde "sorular yakında" göstermek için) */
 export const haftaSoruSayilari = cache(async function haftaSoruSayilari(dersId: string): Promise<Map<number, number>> {
-  const satirlar = await sql()<{ hafta: number; n: number }[]>`
-    select hafta, count(*)::int as n from sorular where ders_id = ${dersId} and aktif group by hafta`;
+  const satirlar = await onbellekli(`soruSayisi:${dersId}`, () => sql()<{ hafta: number; n: number }[]>`
+    select hafta, count(*)::int as n from sorular where ders_id = ${dersId} and aktif group by hafta`);
   return new Map(satirlar.map((r) => [r.hafta, r.n]));
 });
 
@@ -95,10 +101,10 @@ export async function hazirBolumIdleri(): Promise<Set<string>> {
 
 /** Tamamı hazır dersler: müfredattaki her haftada en az bir aktif soru var (kısmi yayımlanan dersler hariç) */
 export async function tamDersIdleri(): Promise<Set<string>> {
-  const satirlar = await sql()<{ ders_id: string }[]>`
+  const satirlar = await onbellekli("tamDersler", () => sql()<{ ders_id: string }[]>`
     select m.ders_id from mufredatlar m
     where jsonb_array_length(m.haftalar) > 0
-      and (select count(distinct s.hafta) from sorular s where s.ders_id = m.ders_id and s.aktif) >= jsonb_array_length(m.haftalar)`;
+      and (select count(distinct s.hafta) from sorular s where s.ders_id = m.ders_id and s.aktif) >= jsonb_array_length(m.haftalar)`);
   return new Set(satirlar.map((s) => s.ders_id));
 }
 
@@ -109,7 +115,7 @@ export async function satisaHazirBolumIdleri(): Promise<Set<string>> {
 }
 
 export async function mufredatliDersIdleri(): Promise<Set<string>> {
-  const satirlar = await sql()<{ ders_id: string }[]>`select ders_id from mufredatlar`;
+  const satirlar = await onbellekli("mufredatli", () => sql()<{ ders_id: string }[]>`select ders_id from mufredatlar`);
   return new Set(satirlar.map((s) => s.ders_id));
 }
 
@@ -119,6 +125,7 @@ export async function mufredatKaydet(m: Mufredat): Promise<void> {
     insert into mufredatlar (ders_id, haftalar, kaynak, olusturulma)
     values (${m.dersId}, ${db.json(m.haftalar)}, ${m.kaynak}, ${m.olusturulma}::timestamptz)
     on conflict (ders_id) do update set haftalar = excluded.haftalar, kaynak = excluded.kaynak, olusturulma = excluded.olusturulma`;
+  onbellekTemizle(`mufredat:${m.dersId}`, "mufredatli", "tamDersler");
 }
 
 // ---- Soru havuzu ----
@@ -156,6 +163,7 @@ export async function sorulariEkle(yeni: Soru[]): Promise<void> {
         values (${s.id}, ${s.dersId}, ${s.hafta}, ${s.zorluk}, ${s.tip}, ${s.metin}, ${s.siklar}::text[], ${s.dogru}, ${s.ornekCevap}, ${s.aciklama}, ${s.kaynak})`;
     }
   });
+  onbellekTemizle(...new Set(yeni.map((s) => `soruSayisi:${s.dersId}`)), "tamDersler");
 }
 
 // ---- Sınavlar ----
@@ -177,10 +185,18 @@ export async function sinavGetir(id: string): Promise<Sinav | undefined> {
   return s ? sinavCevir(s) : undefined;
 }
 
-export async function kullaniciSinavlari(kullaniciId: string, limit = 50): Promise<Sinav[]> {
+// Panel, asistan analizi ve çalışma planı aynı istekte bu listeyi ayrı ayrı ister; tek sorguda en fazla
+// SINAV_ONBELLEK_SINIRI kayıt okunur ve istek boyunca paylaşılır (daha büyük sınır isteyen olursa ayrıca sorulur).
+const SINAV_ONBELLEK_SINIRI = 200;
+const sonSinavlar = cache(async function sonSinavlar(kullaniciId: string, limit: number): Promise<Sinav[]> {
   const satirlar = await sql()<SinavSatiri[]>`
     select * from sinavlar where kullanici_id = ${kullaniciId} order by baslangic desc limit ${limit}`;
   return satirlar.map(sinavCevir);
+});
+
+export async function kullaniciSinavlari(kullaniciId: string, limit = 50): Promise<Sinav[]> {
+  if (limit > SINAV_ONBELLEK_SINIRI) return sonSinavlar(kullaniciId, limit);
+  return (await sonSinavlar(kullaniciId, SINAV_ONBELLEK_SINIRI)).slice(0, limit);
 }
 
 export async function sinavKaydet(s: Sinav): Promise<void> {

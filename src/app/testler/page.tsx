@@ -17,10 +17,11 @@ export default async function TestlerSayfasi({ searchParams }: P) {
   const ucretsiz = !erisimVarMi(oturum);
   const bulunan = dersId ? await dersGetir(dersId) : undefined;
   const ders = bulunan && bolumErisimi(oturum, bulunan.bolumId) ? bulunan : undefined;
-  const mufredat = ders ? await mufredatGetir(ders.id) : undefined;
+  const [mufredat, sayilar, bolum] = ders
+    ? await Promise.all([mufredatGetir(ders.id), haftaSoruSayilari(ders.id), bolumGetir(ders.bolumId)])
+    : [undefined, undefined, undefined];
 
-  if (ders && mufredat) {
-    const [bolum, sayilar] = await Promise.all([bolumGetir(ders.bolumId), haftaSoruSayilari(ders.id)]);
+  if (ders && mufredat && sayilar) {
     // AI yoksa yalnızca soru havuzu dolu haftalar seçilebilir
     // Ücretsiz denemede yalnızca deneme haftası (ve yalnızca hazır sorular; yapay zeka kullanılmaz)
     const soruluHaftalar = aiHazirMi() && !ucretsiz ? null : mufredat.haftalar.map((h) => h.hafta)

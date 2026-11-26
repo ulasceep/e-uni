@@ -3,6 +3,7 @@ import path from "node:path";
 // Komut satırındaki yükleyiciyle (scripts/icerik/yukle.mjs) aynı ayrıştırıcı kullanılır.
 import { dersKlasorleri, dersOku } from "../../scripts/icerik/ayristir.mjs";
 import { sql } from "./db";
+import { onbellekTemizle } from "./onbellek";
 import { bolumGetir, tumDersler } from "./depo";
 
 export type YuklemeSonucu = {
@@ -56,6 +57,15 @@ export async function hazirDersleriListele(): Promise<{ hazir: { klasor: string;
 
 // Tek bir ders klasörünü (ör. "algoritmalar") veritabanına yazar. Tekrar çalıştırmak güvenlidir.
 export async function dersKlasorunuYukle(klasorAdi: string): Promise<YuklemeSonucu["yuklenen"]> {
+  // Ders listesi, müfredat ve soru sayıları önbellekte tutulur; yükleme yarıda kalsa bile temizlenir
+  try {
+    return await klasoruYaz(klasorAdi);
+  } finally {
+    onbellekTemizle();
+  }
+}
+
+async function klasoruYaz(klasorAdi: string): Promise<YuklemeSonucu["yuklenen"]> {
   const klasor = dersKlasorleri(kok()).find((k) => path.basename(k) === klasorAdi);
   if (!klasor) throw new Error(`İçerik klasörü bulunamadı: ${klasorAdi}`);
   const d = dersOku(klasor);
@@ -125,11 +135,15 @@ export async function eskiIcerigiKaldir(): Promise<{ mufredat: number; soru: num
   const { hazir } = await hazirDersleriListele();
   const korunacak = hazir.flatMap((h) => h.dersler);
   const db = sql();
-  return db.begin(async (tx) => {
-    const m = await tx<{ ders_id: string }[]>`
-      delete from mufredatlar where kaynak = 'editor' and not (ders_id = any(${korunacak}::text[])) returning ders_id`;
-    const s = await tx`
-      update sorular set aktif = false where kaynak = 'editor' and aktif and not (ders_id = any(${korunacak}::text[]))`;
-    return { mufredat: m.length, soru: s.count, dersler: m.map((x) => x.ders_id) };
-  });
+  try {
+    return await db.begin(async (tx) => {
+      const m = await tx<{ ders_id: string }[]>`
+        delete from mufredatlar where kaynak = 'editor' and not (ders_id = any(${korunacak}::text[])) returning ders_id`;
+      const s = await tx`
+        update sorular set aktif = false where kaynak = 'editor' and aktif and not (ders_id = any(${korunacak}::text[]))`;
+      return { mufredat: m.length, soru: s.count, dersler: m.map((x) => x.ders_id) };
+    });
+  } finally {
+    onbellekTemizle();
+  }
 }
