@@ -12,7 +12,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
   const [acik, setAcik] = useState(false);
   const yol = usePathname();
   // Bir başlığın altında toplanan sayfalar da o başlığı etkin gösterir
-  const GRUPLAR: Record<string, string[]> = { "/dersler": ["/notlar"], "/asistan": ["/panel", "/yanlislar"] };
+  const GRUPLAR: Record<string, string[]> = { "/dersler": ["/notlar"], "/asistan": ["/yanlislar"] };
   const eslesir = (href: string) => yol === href || yol.startsWith(href + "/");
   const aktif = (href: string) => eslesir(href) || (GRUPLAR[href] ?? []).some(eslesir);
 
@@ -48,7 +48,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
   return (
     <header className="sticky top-0 z-40 border-b border-mavi-100 bg-yuzey/80 backdrop-blur-md">
       <nav className="kapsayici flex h-16 items-center justify-between">
-        <Link href={kullanici ? "/panel" : "/"} aria-label="e-üni"><Logo /></Link>
+        <Link href={kullanici ? "/panel" : "/"} aria-label={kullanici ? "e-üni · Ana sayfam" : "e-üni · Ana sayfa"}><Logo /></Link>
         <div className="hidden items-center gap-1 xl:flex">
           <ul className="flex items-center gap-0.5">
             {linkler.map((l) => <li key={l.href}><Link href={l.href} className={linkSinif(l.href)}>{l.ad}</Link></li>)}

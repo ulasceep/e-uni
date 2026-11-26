@@ -2,10 +2,9 @@ import Link from "next/link";
 
 export type AltMenuOgesi = { href: string; ad: string; ikon: string };
 
-// Üst menüde tek başlık altında toplanan sayfalar (ör. Asistan → İlerlemem, Yanlışlarım, Not asistanı)
+// Üst menüde tek başlık altında toplanan sayfalar (ör. Asistan → Yanlışlarım, Not asistanı)
 export const ASISTAN_MENUSU: AltMenuOgesi[] = [
   { href: "/asistan", ad: "Genel bakış", ikon: "✦" },
-  { href: "/panel", ad: "İlerlemem", ikon: "📈" },
   { href: "/yanlislar", ad: "Yanlışlarım", ikon: "✎" },
   { href: "/asistan/notlar", ad: "Not asistanı", ikon: "📄" },
 ];

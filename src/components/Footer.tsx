@@ -29,7 +29,7 @@ export default async function Footer() {
           <ul className="mt-2 space-y-1.5 text-sm text-slate-600">
             <li><Link href="/kayit" className="hover:text-mavi-600">Üye Ol</Link></li>
             <li><Link href="/giris" className="hover:text-mavi-600">Giriş Yap</Link></li>
-            <li><Link href="/panel" className="hover:text-mavi-600">İlerlemem</Link></li>
+            <li><Link href="/panel" className="hover:text-mavi-600">Ana sayfam</Link></li>
           </ul>
         </div>
       </div>
