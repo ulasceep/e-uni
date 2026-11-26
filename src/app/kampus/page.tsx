@@ -31,7 +31,7 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
   };
   const mevcut = new URLSearchParams(Object.entries({ tur, sirala: sirala === "puan" ? "puan" : null }).filter(([, v]) => v) as [string, string][]).toString();
   const secili = liste.find((k) => k.id === dersId);
-  const cip = (etkin: boolean) => `shrink-0 rounded-full px-3.5 py-1.5 text-sm font-bold transition ${etkin ? "bg-mavi-500 text-white" : "bg-yuzey text-slate-600 shadow-kart hover:text-mavi-700"}`;
+  const cip = (etkin: boolean) => `shrink-0 rounded-full px-3.5 py-1.5 text-sm font-bold transition ${etkin ? "bg-dugme text-white" : "bg-yuzey text-slate-600 shadow-kart hover:text-mavi-700"}`;
 
   return (
     <div className="kapsayici py-12">
@@ -87,9 +87,12 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
               </div>
             </div>
           ) : (
-            <ul className="mt-4 space-y-3">
-              {gonderiler.map((g) => <li key={g.id}><GonderiKarti g={g} /></li>)}
-            </ul>
+            <>
+              <h2 className="sr-only">Paylaşımlar</h2>
+              <ul className="mt-4 space-y-3">
+                {gonderiler.map((g) => <li key={g.id}><GonderiKarti g={g} /></li>)}
+              </ul>
+            </>
           )}
           {(sayfa > 1 || dahaVar) && (
             <div className="mt-6 flex justify-between">

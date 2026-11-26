@@ -30,6 +30,8 @@ export default {
         },
         // Kart ve kutu zemini (açıkta beyaz, koyuda lacivert)
         yuzey: "rgb(var(--yuzey) / <alpha-value>)",
+        // Beyaz yazılı dolu düğmeler (erişilebilir kontrast, iki temada sabit)
+        dugme: { DEFAULT: "rgb(var(--dugme) / <alpha-value>)", koyu: "rgb(var(--dugme-koyu) / <alpha-value>)" },
         // Pastel vurgular (zemin + koyu yazı rengi çiftleri)
         lila: { DEFAULT: "rgb(var(--lila) / <alpha-value>)", koyu: "rgb(var(--lila-koyu) / <alpha-value>)" },
         nane: { DEFAULT: "rgb(var(--nane) / <alpha-value>)", koyu: "rgb(var(--nane-koyu) / <alpha-value>)" },

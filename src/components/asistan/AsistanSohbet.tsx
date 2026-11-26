@@ -50,7 +50,7 @@ export default function AsistanSohbet() {
         )}
         {mesajlar.map((m, i) => (
           <div key={i} className={`flex ${m.rol === "ogrenci" ? "justify-end" : ""}`}>
-            <p className={`max-w-[85%] whitespace-pre-line rounded-2xl px-4 py-2.5 text-sm ${m.rol === "ogrenci" ? "bg-mavi-500 text-white" : "bg-mavi-50 text-mavi-900"}`}>{m.metin}</p>
+            <p className={`max-w-[85%] whitespace-pre-line rounded-2xl px-4 py-2.5 text-sm ${m.rol === "ogrenci" ? "bg-dugme text-white" : "bg-mavi-50 text-mavi-900"}`}>{m.metin}</p>
           </div>
         ))}
         {bekle && <p className="w-fit animate-pulse rounded-2xl bg-mavi-50 px-4 py-2.5 text-sm text-slate-500">Düşünüyor…</p>}

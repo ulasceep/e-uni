@@ -24,7 +24,7 @@ export default function AdminSekmeler() {
           const aktif = s.href === "/admin" ? yol === "/admin" : yol.startsWith(s.href);
           return (
             <li key={s.href}>
-              <Link href={s.href} aria-current={aktif ? "page" : undefined} className={`block whitespace-nowrap rounded-full px-4 py-2 text-sm font-bold transition ${aktif ? "bg-mavi-500 text-white" : "text-slate-600 hover:bg-mavi-50"}`}>
+              <Link href={s.href} aria-current={aktif ? "page" : undefined} className={`block whitespace-nowrap rounded-full px-4 py-2 text-sm font-bold transition ${aktif ? "bg-dugme text-white" : "text-slate-600 hover:bg-mavi-50"}`}>
                 {s.ad}
               </Link>
             </li>

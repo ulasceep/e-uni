@@ -72,7 +72,7 @@ export default async function TakvimSayfasi() {
                   <div className="mt-3">
                     <div className="flex justify-between text-xs font-bold text-mavi-900/70"><span>Hazırlık</span><span>{s.ilerleme.tamam}/{s.ilerleme.toplam} görev</span></div>
                     <div className="mt-1 h-2 overflow-hidden rounded-full bg-yuzey/70">
-                      <div className="h-full rounded-full bg-mavi-500 transition-all" style={{ width: `${Math.max(oran, 3)}%` }} />
+                      <div className="h-full rounded-full bg-mavi-500 transition-[width]" style={{ width: `${Math.max(oran, 3)}%` }} />
                     </div>
                   </div>
                 </li>
@@ -105,7 +105,7 @@ export default async function TakvimSayfasi() {
           </div>
           {plan.bugun.toplam > 0 && (
             <div className="mt-3 h-2.5 overflow-hidden rounded-full bg-yuzey shadow-kart">
-              <div className="h-full rounded-full bg-gradient-to-r from-mavi-400 to-nane-koyu transition-all" style={{ width: `${Math.max(bugunOrani, 2)}%` }} />
+              <div className="h-full rounded-full bg-gradient-to-r from-mavi-400 to-nane-koyu transition-[width]" style={{ width: `${Math.max(bugunOrani, 2)}%` }} />
             </div>
           )}
           <ol className="mt-6 space-y-8">

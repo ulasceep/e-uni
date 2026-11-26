@@ -137,7 +137,7 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, sorul
           <div className="mt-4 flex flex-col gap-2">
             {secili.size === 0 ? (
               <>
-                <span className="btn-ana pointer-events-none opacity-50">Test oluştur</span>
+                <button type="button" disabled className="btn-ana">Test oluştur</button>
               </>
             ) : (
               <>

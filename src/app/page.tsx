@@ -75,7 +75,7 @@ export default async function AnaSayfa() {
             <div className="absolute -inset-6 rounded-[3rem] bg-gradient-to-br from-mavi-200/60 via-lila/60 to-nane/60 blur-2xl" />
             <div className="yuzen kart relative shadow-kabarik">
               <div className="flex items-center justify-between">
-                <p className="text-xs font-bold uppercase tracking-wider text-mavi-500">Örnek soru · Calculus I</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-mavi-600">Örnek soru · Calculus I</p>
                 <span className="etiket bg-limon text-limon-koyu">Hafta 4</span>
               </div>
               <p className="mt-3 text-lg font-semibold">f(x) = x² · eˣ fonksiyonunun türevi nedir?</p>

@@ -26,7 +26,7 @@ export default function GirisFormu({ sonra, hata: ilkHata }: { sonra: string; ha
   return (
     <form onSubmit={gonder} className="space-y-4">
       <label className="block text-sm font-bold">E-posta
-        <input type="email" autoComplete="email" required value={eposta} onChange={(e) => setEposta(e.target.value)} className="giris-alani mt-1" />
+        <input type="email" spellCheck={false} autoCapitalize="none" autoComplete="email" required value={eposta} onChange={(e) => setEposta(e.target.value)} className="giris-alani mt-1" />
       </label>
       <label className="block text-sm font-bold">Şifre
         <input type="password" autoComplete="current-password" required value={sifre} onChange={(e) => setSifre(e.target.value)} className="giris-alani mt-1" />

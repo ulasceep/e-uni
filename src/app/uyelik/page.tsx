@@ -32,7 +32,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
         <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-lila blur-3xl" />
         <div className="kapsayici relative py-14 text-center">
           <span className="etiket bg-yuzey text-mavi-600 shadow-kart">Üyelik</span>
-          <h1 className="baslik mx-auto mt-4 max-w-2xl text-4xl sm:text-5xl">Üye ol, sınavlara <span className="text-mavi-500">hazır</span> gir.</h1>
+          <h1 className="baslik mx-auto mt-4 max-w-2xl text-4xl sm:text-5xl">Üye ol, sınavlara <span className="text-mavi-600">hazır</span> gir.</h1>
           <p className="mx-auto mt-3 max-w-xl text-slate-600">Dönemlik veya yıllık üyelikle bölümünün tüm derslerine sınırsız erişim.</p>
           {gerekli && oturum && !oturum.uyelik.aktif && (
             <p className="mx-auto mt-6 max-w-md rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">Bu içeriğe erişmek için aktif bir üyelik gerekiyor.</p>
@@ -77,7 +77,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
             ["Üyeliğim bitince ne olur?", "Geçmiş sınav sonuçlarını görmeye devam edersin; yeni sınav ve içerik için üyeliğini yenilemen gerekir."],
           ].map(([s, c]) => (
             <details key={s} className="kart group p-5">
-              <summary className="cursor-pointer list-none font-bold">{s}<span className="float-right text-mavi-500 group-open:rotate-45 transition">+</span></summary>
+              <summary className="cursor-pointer list-none font-bold">{s}<span className="float-right text-mavi-600 group-open:rotate-45 transition">+</span></summary>
               <p className="mt-2 text-sm text-slate-600">{c}</p>
             </details>
           ))}

@@ -38,7 +38,7 @@ function SecimGrubu<T extends string | number>({ baslik, secenekler, secili, sec
               className={`rounded-2xl border-2 px-4 py-2 text-left transition ${aktif ? "border-mavi-400 bg-mavi-100 text-mavi-800" : "border-mavi-100 bg-yuzey text-slate-600 hover:border-mavi-200"}`}
             >
               <span className="block text-sm font-bold">{coklu && (aktif ? "✓ " : "")}{s.ad}</span>
-              {s.alt && <span className="block text-xs opacity-75">{s.alt}</span>}
+              {s.alt && <span className={`block text-xs ${aktif ? "text-mavi-700" : "text-slate-500"}`}>{s.alt}</span>}
             </button>
           );
         })}

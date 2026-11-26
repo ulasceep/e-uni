@@ -43,7 +43,7 @@ export default function SatisPaneli({ satirlar }: { satirlar: readonly Satir[] }
         <div className="mt-4 flex flex-wrap items-center gap-2">
           <input value={ara} onChange={(e) => setAra(e.target.value)} placeholder="Bölüm ara…" className="giris-alani max-w-xs py-2" aria-label="Bölüm ara" />
           {([["ogrencili", "Öğrencisi olanlar"], ["acik", "Satışı açık"], ["elle", "Elle ayarlanan"], ["hepsi", "Tümü"]] as const).map(([k, ad]) => (
-            <button key={k} type="button" onClick={() => setFiltre(k)} className={`rounded-full px-3.5 py-1.5 text-sm font-bold ${filtre === k ? "bg-mavi-500 text-white" : "bg-mavi-50 text-slate-600"}`}>{ad}</button>
+            <button key={k} type="button" onClick={() => setFiltre(k)} className={`rounded-full px-3.5 py-1.5 text-sm font-bold ${filtre === k ? "bg-dugme text-white" : "bg-mavi-50 text-slate-600"}`}>{ad}</button>
           ))}
         </div>
         {hata && <p role="alert" className="mt-3 text-sm text-pembe-koyu">{hata}</p>}

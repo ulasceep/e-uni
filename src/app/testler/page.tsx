@@ -76,7 +76,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
                   .map((d) => (
                     <li key={d.id}>
                       <Link href={`/testler?ders=${d.id}`} className="kart block p-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
-                        <span className="block text-xs font-bold text-mavi-500">{d.kod}</span>
+                        <span className="block text-xs font-bold text-mavi-600">{d.kod}</span>
                         <span className="font-bold">{d.ad}</span>
                       </Link>
                     </li>

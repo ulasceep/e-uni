@@ -48,6 +48,7 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
   const satirlar = md.replace(/\r\n/g, "\n").split("\n");
   const ogeler: ReactNode[] = [];
   let i = 0;
+  let tabloNo = 0;
   let ilkH1 = true;
   while (i < satirlar.length) {
     const s = satirlar[i];
@@ -59,7 +60,7 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
       i++;
       while (i < satirlar.length && !satirlar[i].trim().startsWith("```")) kod.push(satirlar[i++]);
       i++;
-      ogeler.push(<pre key={k()} className="my-4 overflow-x-auto rounded-2xl bg-[#1b3558] px-4 py-3 font-mono text-sm leading-relaxed text-[#f3f9ff]"><code>{kod.join("\n")}</code></pre>);
+      ogeler.push(<pre key={k()} tabIndex={0} aria-label="Kod örneği" className="my-4 overflow-x-auto focus-visible:ring-4 focus-visible:ring-mavi-200 outline-none rounded-2xl bg-[#1b3558] px-4 py-3 font-mono text-sm leading-relaxed text-[#f3f9ff]"><code>{kod.join("\n")}</code></pre>);
       continue;
     }
     // Başlıklar
@@ -94,8 +95,9 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
       i += 2;
       const govde: string[][] = [];
       while (i < satirlar.length && satirlar[i].trim().startsWith("|")) govde.push(hucreler(satirlar[i++]));
+      tabloNo++;
       ogeler.push(
-        <div key={k()} className="my-5 overflow-x-auto rounded-2xl border border-mavi-100">
+        <div key={k()} role="region" aria-label={`Tablo ${tabloNo} (yana kaydırılabilir)`} tabIndex={0} className="my-5 overflow-x-auto rounded-2xl border border-mavi-100 outline-none focus-visible:ring-4 focus-visible:ring-mavi-200">
           <table className="w-full min-w-[28rem] border-collapse text-left text-sm">
             <thead className="bg-mavi-50"><tr>{baslik.map((h) => <th key={k()} className="px-4 py-2.5 font-bold text-mavi-800">{satirIci(h)}</th>)}</tr></thead>
             <tbody>{govde.map((r) => <tr key={k()} className="border-t border-mavi-100">{r.map((h) => <td key={k()} className="px-4 py-2.5 align-top text-slate-700">{satirIci(h)}</td>)}</tr>)}</tbody>

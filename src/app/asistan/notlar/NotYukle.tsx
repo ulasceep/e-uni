@@ -189,7 +189,7 @@ export default function NotYukle({ dersler, kalan }: { dersler: Ders[]; kalan: n
       {ilerleme ? (
         <div className="mt-5" aria-live="polite">
           <div className="h-3 overflow-hidden rounded-full bg-mavi-50">
-            <div className="h-full rounded-full bg-gradient-to-r from-mavi-400 to-mavi-600 transition-all" style={{ width: `${ilerleme.yuzde}%` }} />
+            <div className="h-full rounded-full bg-gradient-to-r from-mavi-400 to-mavi-600 transition-[width]" style={{ width: `${ilerleme.yuzde}%` }} />
           </div>
           <p className="mt-2 text-center text-sm text-slate-600">{ilerleme.mesaj}</p>
         </div>

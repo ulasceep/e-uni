@@ -81,7 +81,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
 
   return (
     <form onSubmit={gonder} className="grid gap-4 sm:grid-cols-2">
-      <p className="text-xs font-bold uppercase tracking-wider text-mavi-500 sm:col-span-2">Kimlik bilgileri</p>
+      <p className="text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Kimlik bilgileri</p>
       <div className="sm:col-span-2">
         <label className="block text-sm font-bold">{yabanci ? "Yabancı Kimlik No" : "T.C. Kimlik No"}
           <input inputMode="numeric" autoComplete="off" maxLength={11} required value={f.tc} placeholder={yabanci ? "99 ile başlar" : undefined}
@@ -136,7 +136,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
         </>
       )}
 
-      <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-500 sm:col-span-2">Okul bilgileri</p>
+      <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Okul bilgileri</p>
       <div className="sm:col-span-2">
         {uniOzel ? (
           <label className="block text-sm font-bold">Üniversite <span className="font-normal text-slate-500">(tam adıyla yaz)</span>
@@ -202,9 +202,9 @@ export default function KayitFormu({ bolumler, universiteler }: {
       <div />
       <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2">⚠ Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Kampüs&apos;te kendi üniversitenin öğrencileriyle buluşursun; üyeliğin seçtiğin bölümün tüm derslerini kapsar.</p>
 
-      <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-500 sm:col-span-2">Hesap bilgileri</p>
+      <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Hesap bilgileri</p>
       <label className="block text-sm font-bold sm:col-span-2">E-posta
-        <input type="email" autoComplete="email" required value={f.eposta} onChange={d("eposta")} className="giris-alani mt-1" />
+        <input type="email" spellCheck={false} autoCapitalize="none" autoComplete="email" required value={f.eposta} onChange={d("eposta")} className="giris-alani mt-1" />
       </label>
       <label className="block text-sm font-bold">Şifre <span className="font-normal text-slate-500">(en az 8 karakter)</span>
         <input type="password" autoComplete="new-password" minLength={8} required value={f.sifre} onChange={d("sifre")} className="giris-alani mt-1" />

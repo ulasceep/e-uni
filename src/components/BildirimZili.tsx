@@ -76,7 +76,7 @@ export default function BildirimZili() {
           ) : liste.length === 0 ? (
             <p className="px-3 py-6 text-center text-sm text-slate-500">Şu an bildirimin yok. 🎉</p>
           ) : (
-            <ul className="max-h-[60vh] overflow-y-auto">
+            <ul className="max-h-[60vh] overflow-y-auto overscroll-contain">
               {liste.map((b) => (
                 <li key={b.id}>
                   <Link href={b.href} onClick={() => setAcik(false)} className="flex gap-3 rounded-2xl p-3 transition hover:bg-mavi-50">

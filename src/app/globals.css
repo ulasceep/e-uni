@@ -12,27 +12,30 @@
   --mavi-300: 160 207 255;
   --mavi-400: 104 180 251;
   --mavi-500: 62 155 242;
-  --mavi-600: 37 128 220;
-  --mavi-700: 29 104 184;
+  --mavi-600: 31 108 186;
+  --mavi-700: 25 90 158;
   --mavi-800: 28 81 141;
   --mavi-900: 27 53 88;
   --slate-300: 203 213 225;
-  --slate-400: 148 163 184;
-  --slate-500: 100 116 139;
+  --slate-400: 105 115 130;
+  --slate-500: 94 109 130;
   --slate-600: 71 85 105;
   --slate-700: 51 65 85;
   --slate-800: 30 41 59;
   --yuzey: 255 255 255;
+  /* Dolu düğmeler (beyaz yazı) iki temada da aynı: kontrast 5,4:1 */
+  --dugme: 31 108 186;
+  --dugme-koyu: 25 90 158;
   --lila: 236 230 255;
   --lila-koyu: 106 79 214;
   --nane: 218 245 234;
-  --nane-koyu: 29 138 91;
+  --nane-koyu: 25 122 80;
   --seftali: 255 231 218;
-  --seftali-koyu: 196 85 42;
+  --seftali-koyu: 174 75 37;
   --limon: 255 245 201;
-  --limon-koyu: 143 113 0;
+  --limon-koyu: 135 107 0;
   --pembe: 255 226 238;
-  --pembe-koyu: 194 58 118;
+  --pembe-koyu: 182 54 110;
   --golge-kart: 0 1px 2px rgba(27,53,88,.04), 0 8px 24px rgba(37,128,220,.08);
   --golge-kabarik: 0 12px 32px rgba(37,128,220,.18);
   color-scheme: light;
@@ -49,7 +52,7 @@
   --mavi-800: 186 220 253;
   --mavi-900: 231 241 255;
   --slate-300: 71 85 105;
-  --slate-400: 110 125 148;
+  --slate-400: 134 147 166;
   --slate-500: 150 164 186;
   --slate-600: 192 202 217;
   --slate-700: 222 229 238;
@@ -82,7 +85,7 @@
     --mavi-800: 186 220 253;
     --mavi-900: 231 241 255;
     --slate-300: 71 85 105;
-    --slate-400: 110 125 148;
+    --slate-400: 134 147 166;
     --slate-500: 150 164 186;
     --slate-600: 192 202 217;
     --slate-700: 222 229 238;
@@ -104,7 +107,25 @@
   }
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  /* Yapışkan üst menü, bağlantıyla gidilen başlıkları ve klavye odağını örtmesin */
+  scroll-padding-top: 5.5rem;
+  -webkit-tap-highlight-color: rgb(62 155 242 / 0.15);
+}
+/* Dokunmatikte çift dokunma yakınlaştırma gecikmesi olmasın */
+a, button, input, select, textarea, label, summary, [role="button"], [role="tab"], [role="radio"] { touch-action: manipulation; }
+/* Başlıklarda tek kelimenin alt satırda kalmasını önle */
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+/* Klavye kullananlar için genel odak göstergesi (fare tıklamasında görünmez) */
+:where(a, button, [role="button"], [role="tab"], [role="radio"], [role="switch"], summary):focus-visible {
+  outline: 3px solid rgb(var(--mavi-400)); outline-offset: 2px; border-radius: 0.75rem;
+}
+/* Yatay kaydırılan iç alanlar sayfayı kaydırmasın */
+[role="listbox"], [role="menu"], [role="dialog"], dialog { overscroll-behavior: contain; }
+/* Çentikli telefonlar yatay tutulduğunda içerik kenara yapışmasın */
+body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
 body {
   @apply bg-mavi-50 text-mavi-900 font-sans antialiased;
 }
@@ -114,7 +135,7 @@ body {
     @apply font-extrabold tracking-tight text-mavi-900;
   }
   .btn-ana {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-mavi-500 px-6 py-2.5 font-semibold text-white shadow-kabarik transition hover:-translate-y-0.5 hover:bg-mavi-600 focus:outline-none focus-visible:ring-4 focus-visible:ring-mavi-200 disabled:translate-y-0 disabled:opacity-50 disabled:shadow-none;
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-dugme px-6 py-2.5 font-semibold text-white shadow-kabarik transition hover:-translate-y-0.5 hover:bg-dugme-koyu focus:outline-none focus-visible:ring-4 focus-visible:ring-mavi-200 disabled:translate-y-0 disabled:opacity-50 disabled:shadow-none;
   }
   .btn-cerceve {
     @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-mavi-200 bg-yuzey px-6 py-2 font-semibold text-mavi-700 transition hover:border-mavi-400 hover:bg-mavi-50 disabled:opacity-50;

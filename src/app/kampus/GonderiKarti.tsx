@@ -33,7 +33,7 @@ export default function GonderiKarti({ g }: { g: KampusGonderi }) {
         {g.gorseller.length > 0 && (
           <span className="relative mt-2 shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/api/kampus/gorsel/${g.gorseller[0]}`} alt="" loading="lazy" className="h-20 w-20 rounded-xl object-cover" />
+            <img src={`/api/kampus/gorsel/${g.gorseller[0]}`} alt="" width={80} height={80} loading="lazy" className="h-20 w-20 rounded-xl object-cover" />
             {g.gorseller.length > 1 && <span className="absolute bottom-1 right-1 rounded-full bg-black/60 px-1.5 text-[10px] font-bold text-white">+{g.gorseller.length - 1}</span>}
           </span>
         )}

@@ -24,7 +24,7 @@ export default async function Ogrenciler({ searchParams }: { searchParams: Promi
         <div className="flex flex-wrap gap-1">
           {filtre.map((f) => (
             <Link key={f.ad} href={`/admin/ogrenciler?${new URLSearchParams({ ...(q ? { q } : {}), ...(f.v ? { durum: f.v } : {}) })}`}
-              className={`rounded-full px-3 py-1.5 text-xs font-bold ${d === f.v ? "bg-mavi-500 text-white" : "bg-yuzey text-slate-600 shadow-kart hover:bg-mavi-50"}`}>{f.ad}</Link>
+              className={`rounded-full px-3 py-1.5 text-xs font-bold ${d === f.v ? "bg-dugme text-white" : "bg-yuzey text-slate-600 shadow-kart hover:bg-mavi-50"}`}>{f.ad}</Link>
           ))}
         </div>
       </form>

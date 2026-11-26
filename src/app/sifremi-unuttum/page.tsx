@@ -21,7 +21,7 @@ export default function SifremiUnuttum() {
     <FormKutusu baslik="Şifremi unuttum" alt="E-postana bir sıfırlama bağlantısı gönderelim.">
       <form onSubmit={gonder} className="space-y-4">
         <label className="block text-sm font-bold">E-posta
-          <input type="email" required value={eposta} onChange={(e) => setEposta(e.target.value)} className="giris-alani mt-1" />
+          <input type="email" spellCheck={false} autoCapitalize="none" autoComplete="email" name="email" required value={eposta} onChange={(e) => setEposta(e.target.value)} className="giris-alani mt-1" />
         </label>
         {durum && <Uyari tur={durum.tur}>{durum.m}</Uyari>}
         <button disabled={bekle} className="btn-ana w-full">{bekle ? "Gönderiliyor…" : "Bağlantı gönder"}</button>

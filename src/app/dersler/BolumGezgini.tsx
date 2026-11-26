@@ -32,7 +32,7 @@ export default function BolumGezgini({ bolumler, alanlar }: { bolumler: B[]; ala
       <div className="mt-4 flex flex-wrap gap-2">
         {[{ id: "hepsi", ad: "Hepsi" }, ...alanlar].map((a) => (
           <button key={a.id} type="button" onClick={() => setAlan(a.id)} aria-pressed={alan === a.id}
-            className={`rounded-full px-4 py-1.5 text-sm font-bold transition ${alan === a.id ? "bg-mavi-500 text-white" : "bg-yuzey text-mavi-700 shadow-kart hover:bg-mavi-50"}`}>
+            className={`rounded-full px-4 py-1.5 text-sm font-bold transition ${alan === a.id ? "bg-dugme text-white" : "bg-yuzey text-mavi-700 shadow-kart hover:bg-mavi-50"}`}>
             {a.ad}
           </button>
         ))}

@@ -12,7 +12,7 @@ export default function Yakinda() {
         <div className="max-w-xl">
           <div className="flex justify-center"><Logo /></div>
           <span className="etiket mt-8 bg-limon text-limon-koyu">🚧 Hazırlanıyor</span>
-          <h1 className="baslik mt-4 text-4xl sm:text-5xl">Çok yakında <span className="text-mavi-500">buradayız.</span></h1>
+          <h1 className="baslik mt-4 text-4xl sm:text-5xl">Çok yakında <span className="text-mavi-600">buradayız.</span></h1>
           <p className="mt-4 text-lg text-slate-600">
             Her bölüm, her ders ve her konu için yapay zeka destekli testler, örnek vize ve final sınavları ve kişisel çalışma asistanı hazırlıyoruz.
           </p>

@@ -21,7 +21,7 @@ export default function AltMenu({ ogeler, aktif }: { ogeler: AltMenuOgesi[]; akt
         const etkin = aktif === o.href;
         return (
           <Link key={o.href} href={o.href} aria-current={etkin ? "page" : undefined}
-            className={`flex shrink-0 items-center gap-1.5 rounded-full px-4 py-2 text-sm font-bold transition ${etkin ? "bg-mavi-500 text-white shadow-kabarik" : "bg-yuzey text-slate-600 shadow-kart hover:text-mavi-700"}`}>
+            className={`flex shrink-0 items-center gap-1.5 rounded-full px-4 py-2 text-sm font-bold transition ${etkin ? "bg-dugme text-white shadow-kabarik" : "bg-yuzey text-slate-600 shadow-kart hover:text-mavi-700"}`}>
             <span aria-hidden>{o.ikon}</span>{o.ad}
           </Link>
         );

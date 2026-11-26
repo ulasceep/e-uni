@@ -52,9 +52,9 @@ export default function OkulEposta({ alanAdi, hazir }: { alanAdi: string | null;
       <p className="mt-1 text-sm text-slate-500">Üniversitenin verdiği .edu.tr adresini doğrula; Kampüs&apos;te adının yanında “doğrulanmış öğrenci” rozeti görünsün.</p>
       <div className="mt-3 flex flex-wrap gap-2">
         {asama === "eposta" ? (
-          <input type="email" required value={eposta} onChange={(e) => setEposta(e.target.value)} placeholder="ad.soyad@ogr.universite.edu.tr" aria-label="Okul e-postası" className="giris-alani min-w-0 flex-1" />
+          <input type="email" spellCheck={false} autoCapitalize="none" autoComplete="off" name="okul-eposta" required value={eposta} onChange={(e) => setEposta(e.target.value)} placeholder="ad.soyad@ogr.universite.edu.tr" aria-label="Okul e-postası" className="giris-alani min-w-0 flex-1" />
         ) : (
-          <input inputMode="numeric" required pattern="\d{6}" maxLength={6} value={kod} onChange={(e) => setKod(e.target.value.replace(/\D/g, ""))} placeholder="6 haneli kod" aria-label="Doğrulama kodu" className="giris-alani w-40 text-center tracking-[.4em]" />
+          <input inputMode="numeric" autoComplete="one-time-code" name="kod" required pattern="\d{6}" maxLength={6} value={kod} onChange={(e) => setKod(e.target.value.replace(/\D/g, ""))} placeholder="6 haneli kod" aria-label="Doğrulama kodu" className="giris-alani w-40 text-center tracking-[.4em]" />
         )}
         <button disabled={bekle} className="btn-ana py-2">{bekle ? "…" : asama === "eposta" ? "Kod gönder" : "Doğrula"}</button>
         {asama === "kod" && <button type="button" className="text-sm font-semibold text-mavi-600 hover:underline" onClick={() => { setAsama("eposta"); setKod(""); setMesaj(null); }}>Adresi değiştir</button>}

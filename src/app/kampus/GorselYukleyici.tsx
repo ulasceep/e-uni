@@ -48,7 +48,7 @@ export default function GorselYukleyici({ sinir, degisti }: { sinir: number; deg
         {liste.map((g) => (
           <span key={g.id} className="relative">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={g.onizleme} alt="Eklenen fotoğraf" className="h-20 w-20 rounded-xl object-cover shadow-kart" />
+            <img src={g.onizleme} alt="Eklenen fotoğraf" width={80} height={80} className="h-20 w-20 rounded-xl object-cover shadow-kart" />
             <button type="button" aria-label="Fotoğrafı kaldır" onClick={() => guncelle(liste.filter((x) => x.id !== g.id))}
               className="absolute -right-2 -top-2 grid h-6 w-6 place-items-center rounded-full bg-pembe text-xs font-bold text-pembe-koyu shadow">✕</button>
           </span>

@@ -89,7 +89,7 @@ export function SinavEkleFormu({ dersler, bugun }: { dersler: DersSecenek[]; bug
                 key={t.deger}
                 type="button"
                 onClick={() => { setTur(t.deger); if (t.varsayilan.length) setSecili(new Set(t.varsayilan)); }}
-                className={`rounded-full px-4 py-1.5 text-sm font-bold transition ${tur === t.deger ? "bg-mavi-500 text-white" : "bg-mavi-50 text-mavi-700 hover:bg-mavi-100"}`}
+                className={`rounded-full px-4 py-1.5 text-sm font-bold transition ${tur === t.deger ? "bg-dugme text-white" : "bg-mavi-50 text-mavi-700 hover:bg-mavi-100"}`}
                 aria-pressed={tur === t.deger}
               >
                 {t.ad}
@@ -123,7 +123,7 @@ export function SinavEkleFormu({ dersler, bugun }: { dersler: DersSecenek[]; bug
               aria-pressed={secili.has(h.hafta)}
               aria-label={`${h.hafta}. hafta: ${h.baslik}`}
               onClick={() => degistir(h.hafta)}
-              className={`h-10 rounded-2xl text-sm font-extrabold transition ${secili.has(h.hafta) ? "bg-mavi-500 text-white shadow-kabarik" : "bg-mavi-50 text-mavi-700 hover:bg-mavi-100"}`}
+              className={`h-10 rounded-2xl text-sm font-extrabold transition ${secili.has(h.hafta) ? "bg-dugme text-white shadow-kabarik" : "bg-mavi-50 text-mavi-700 hover:bg-mavi-100"}`}
             >
               {h.hafta}
             </button>

@@ -141,7 +141,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
                     onClick={() => setCevaplar((c) => ({ ...c, [soru.id]: { soruId: soru.id, secim: i } }))}
                     className={`flex items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left transition ${secili ? "border-mavi-400 bg-mavi-100" : "border-mavi-100 hover:border-mavi-200 hover:bg-mavi-50"}`}
                   >
-                    <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-bold ${secili ? "bg-mavi-500 text-white" : "bg-mavi-50 text-mavi-700"}`}>
+                    <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-bold ${secili ? "bg-dugme text-white" : "bg-mavi-50 text-mavi-700"}`}>
                       {soru.tip === "dy" ? (i === 0 ? "D" : "Y") : String.fromCharCode(65 + i)}
                     </span>
                     <span className="whitespace-pre-line">{sik}</span>
@@ -169,7 +169,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
                 key={s.id}
                 onClick={() => setAktif(i)}
                 aria-label={`Soru ${i + 1}${cevaplandi(s) ? ", cevaplandı" : ""}`}
-                className={`grid aspect-square place-items-center rounded-xl text-sm font-bold transition ${i === aktif ? "ring-2 ring-mavi-400 ring-offset-2" : ""} ${cevaplandi(s) ? "bg-mavi-500 text-white" : "bg-mavi-50 text-mavi-700 hover:bg-mavi-100"}`}
+                className={`grid aspect-square place-items-center rounded-xl text-sm font-bold transition ${i === aktif ? "ring-2 ring-mavi-400 ring-offset-2" : ""} ${cevaplandi(s) ? "bg-dugme text-white" : "bg-mavi-50 text-mavi-700 hover:bg-mavi-100"}`}
               >
                 {i + 1}
               </button>
