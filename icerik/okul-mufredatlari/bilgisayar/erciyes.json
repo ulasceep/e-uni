@@ -1,0 +1,381 @@
+{
+ "universite": "Erciyes Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://dbp.erciyes.edu.tr/Program/P3.aspx?Fak=103&lang=0&Pro=103051",
+ "plan": "2026-2027",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "Aİ 101",
+   "ad": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ-I (Rektörlük/Uzaktan Eğitim)",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 1,
+   "kod": "BZ 101",
+   "ad": "Bilgisayar Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BZ 105",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 1,
+   "kod": "BZ 111",
+   "ad": "Bilgisayar Programlama I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BZ 113",
+   "ad": "İletişim ve Sunum Teknikleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "FİZ 117",
+   "ad": "Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "MAT 111",
+   "ad": "Matematik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "TD 101",
+   "ad": "TÜRK DİLİ I (Rektörlük/Uzaktan Eğitim)",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 1,
+   "kod": "YD 101",
+   "ad": "English for Computer Engineering I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "Aİ 102",
+   "ad": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ-II (Rektörlük/Uzaktan Eğitim)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BZ 102",
+   "ad": "Bilgisayar Programlama II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "BZ 106",
+   "ad": "Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 2,
+   "kod": "BZ 112",
+   "ad": "Kariyer Planlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "FİZ 118",
+   "ad": "Fizik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "MAT 112",
+   "ad": "Matematik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "TD 102",
+   "ad": "TÜRK DİLİ II (Rektörlük/Uzaktan Eğitim)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "YD 102",
+   "ad": "English for Computer Engineering II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BZ 203",
+   "ad": "Elektrik Devreler",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 3,
+   "kod": "BZ 205",
+   "ad": "Veri Yapıları ve Algoritmalar",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "BZ 207",
+   "ad": "Olasılık Teorisi ve İstatistik",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 3,
+   "kod": "BZ 209",
+   "ad": "Nesne Yönelimli Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 3,
+   "kod": "BZ 211",
+   "ad": "İŞ SAĞLIĞI VE GÜVENLİĞİ I (Rektörlük/Uzaktan Eğitim)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MAT 221",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "BZ 202",
+   "ad": "Elektronik Devreler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BZ 204",
+   "ad": "Sayısal Yöntemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 4,
+   "kod": "BZ 206",
+   "ad": "Mühendislik Matematiği",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BZ 210",
+   "ad": "Lojik Devreler ve Tasarımı",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 4,
+   "kod": "BZ 212",
+   "ad": "Elektrik ve Elektronik Devreler Laboratuvarı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BZ 214",
+   "ad": "Görsel Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BZ 216",
+   "ad": "Programlama Laboratuvarı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BZ 301",
+   "ad": "Dosya Organizasyon Teknikleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BZ 303",
+   "ad": "Bilgisayar Grafik",
+   "tur": "Z",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 5,
+   "kod": "BZ 309",
+   "ad": "Microprocessors",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 5,
+   "kod": "BZ 311",
+   "ad": "Digital Systems Laboratory",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BZ 313",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 5,
+   "kod": "BZ 315",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "BZ 302",
+   "ad": "Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "BZ 304",
+   "ad": "System Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BZ 306",
+   "ad": "Sistem Analizi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BZ 310",
+   "ad": "Veritabanı Yönetim Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 6,
+   "kod": "BZ 316",
+   "ad": "Embedded Systems",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BZ 318",
+   "ad": "Biçimsel Diller ve Otomata Teorisi",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 6,
+   "kod": "BZ 320",
+   "ad": "İŞ SAĞLIĞI VE GÜVENLİĞİ II (Rektörlük/Uzaktan Eğitim)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BZ 403",
+   "ad": "Computer Architecture",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 7,
+   "kod": "BZ 411",
+   "ad": "Design Project",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BZ 412",
+   "ad": "Bitirme Ödevi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BZ 413",
+   "ad": "Staj I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BZ 415",
+   "ad": "Girişimcilik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BZ 410",
+   "ad": "Optimizasyon Algoritmaları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BZ 411",
+   "ad": "Design Project",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BZ 412",
+   "ad": "Bitirme Ödevi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BZ 414",
+   "ad": "Staj II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BZ 416",
+   "ad": "Bilişim Hukuku",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}

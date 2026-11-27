@@ -1,0 +1,304 @@
+{
+ "universite": "Hacettepe Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://tanitim.cs.hacettepe.edu.tr/lisans_programi.html",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "BBM101",
+   "ad": "Programlamaya Giriş I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BBM103",
+   "ad": "Programlamaya Giriş Lab. I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MAT123",
+   "ad": "Matematik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "FİZ137",
+   "ad": "Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "İNG111",
+   "ad": "Dil Becerileri I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TKD103",
+   "ad": "Türk Dili I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 1,
+   "kod": "BEB650",
+   "ad": "Temel Bilgi ve İletişim Teknolojileri Kullanımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BBM102",
+   "ad": "Programlamaya Giriş II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "BBM104",
+   "ad": "Programlamaya Giriş Lab. II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MAT124",
+   "ad": "Matematik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "FİZ138",
+   "ad": "Fizik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "FİZ117",
+   "ad": "Genel Fizik Lab.",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "İNG112",
+   "ad": "Dil Becerileri II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "TKD104",
+   "ad": "Türk Dili II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 3,
+   "kod": "BBM201",
+   "ad": "Veri Yapıları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "BBM203",
+   "ad": "Yazılım Lab. I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BBM205",
+   "ad": "Kesikli Matematiksel Yapılar",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "BBM231",
+   "ad": "Mantıksal Tasarım",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "BBM233",
+   "ad": "Mantıksal Tasarım Lab.",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "İST299",
+   "ad": "Olasılık",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 3,
+   "kod": "AİT203",
+   "ad": "Atatürk İlkeleri ve İnk. Tarihi I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 3,
+   "kod": "MÜH103",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BBM202",
+   "ad": "Algoritmalar",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 4,
+   "kod": "BBM204",
+   "ad": "Yazılım Lab. II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BBM234",
+   "ad": "Bilgisayar Yapısı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MAT254",
+   "ad": "Temel Doğrusal Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 4,
+   "kod": "ELE296",
+   "ad": "Temel Elektrik Devreleri ve Elektronik",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 4,
+   "kod": "İST292",
+   "ad": "İstatistik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "AİT204",
+   "ad": "Atatürk İlk. ve İnk. Tar. II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 4,
+   "kod": "MÜH104",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BBM301",
+   "ad": "Programlama Dilleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BBM325",
+   "ad": "Staj I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BBM341",
+   "ad": "Sistem Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BBM371",
+   "ad": "Veri Yönetimi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BBM342",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "BBM382",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 6,
+   "kod": "BBM384",
+   "ad": "Yazılım Mühendisliği Lab.",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BBM479",
+   "ad": "Tasarım Projesi I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BBM425",
+   "ad": "Staj II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BBM427",
+   "ad": "Teknoloji Seminerleri I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BBM480",
+   "ad": "Tasarım Projesi II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BBM428",
+   "ad": "Teknoloji Seminerleri II",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}

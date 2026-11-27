@@ -1,0 +1,332 @@
+{
+ "universite": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/ders-mufredati",
+ "plan": "2026-2027",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "BİL 113",
+   "ad": "Bilgisayar Programlama I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BİL 132",
+   "ad": "Bilgisayar Bilimleri İçin Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 1,
+   "kod": "MAT 101",
+   "ad": "Matematik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "FİZ 101",
+   "ad": "Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "FİZ 101L",
+   "ad": "Fizik Laboratuvarı I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TÜR 101",
+   "ad": "Türk Dili I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 1,
+   "kod": "İNG 001",
+   "ad": "İngilizce I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BİL 133",
+   "ad": "Kombinatorik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BİL 211",
+   "ad": "Bilgisayar Programlama II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "MAT 102",
+   "ad": "Matematik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "FİZ 102",
+   "ad": "Fizik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "FİZ 102L",
+   "ad": "Fizik Laboratuvarı II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "TÜR 102",
+   "ad": "Türk Dili II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 2,
+   "kod": "İNG 002",
+   "ad": "İngilizce II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BİL 212",
+   "ad": "Veri Yapıları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 2,
+   "kod": "BİL 265",
+   "ad": "Mantık Devresi Tasarımı ve Uygulamaları",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 2,
+   "kod": "BİL 245",
+   "ad": "Doğrusal Cebir ve Uygulamaları",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "YAP 191",
+   "ad": "Eleştirel Düşünme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "AİT 201",
+   "ad": "Atatürk İlkeleri ve İnkılâp Tarihi I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 2,
+   "kod": "İNG 003",
+   "ad": "İngilizce Yazma Becerileri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİL 214",
+   "ad": "Sistem Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİL 345",
+   "ad": "Olasılık Teorisi",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 3,
+   "kod": "BİL 361",
+   "ad": "Bilgisayar Mimarisi ve Organizasyonu",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 3,
+   "kod": "İKT 105",
+   "ad": "Ekonomiye Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "OEG 101",
+   "ad": "Ortak Eğitime Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "AİT 202",
+   "ad": "Atatürk İlkeleri ve İnkılâp Tarihi II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 3,
+   "kod": "İNG 004",
+   "ad": "İngilizce Sunum Teknikleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BİL 331",
+   "ad": "Algoritma Analizi",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 4,
+   "kod": "BİL 395",
+   "ad": "Programlama Dilleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BİL 481",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 4,
+   "kod": "YAP 470",
+   "ad": "Yapay Öğrenme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "UGİ 315",
+   "ad": "Girişimcilik ve Liderlik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "OEG 200",
+   "ad": "Ortak Eğitim I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL 334",
+   "ad": "Biçimsel Diller ve Otomata",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL 372",
+   "ad": "Veritabanı Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "BİL 461",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "OEG 300",
+   "ad": "Ortak Eğitim II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL 452",
+   "ad": "Veri İletişimi ve Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "BİL 495",
+   "ad": "Yenilikçi Bilgisayar Uygulamaları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "OEG 400",
+   "ad": "Ortak Eğitim III",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL 496",
+   "ad": "Bitirme Projesi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "YAP 191",
+   "ad": "Eleştirel Düşünme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BİL 132",
+   "ad": "Bilgisayar Bilimleri İçin Ayrık Matematik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİL 334",
+   "ad": "Biçimsel Diller ve Otomata",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 4,
+   "kod": "BİL 345",
+   "ad": "Olasılık Teorisi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "YAP 470",
+   "ad": "Yapay Öğrenme",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}

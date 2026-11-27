@@ -1,0 +1,605 @@
+{
+ "universite": "Işık Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://www.isikun.edu.tr/akademik/mdbf/bilgisayar-muhendisligi/bilgisayar-muhendisligi-lisans/ders-programi",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "COMP1007",
+   "ad": "Bilgisayar ve Yazılım Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 1,
+   "kod": "COMP1111",
+   "ad": "Programlama Temelleri",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "CORE0101",
+   "ad": "Türkiye Cumhuriyeti Tarihi I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "CORE0103",
+   "ad": "Türkçe I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "CORE0203",
+   "ad": "Yapay Zeka ve Veri Analitiği",
+   "tur": "Z",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 1,
+   "kod": "ENGL1101",
+   "ad": "Akademik İngilizce 1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MATH1001",
+   "ad": "Diferansiyel ve Integral Hesap I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "OHES4411",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "COMP1112",
+   "ad": "Nesne Yönelimli Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 2,
+   "kod": "CORE0102",
+   "ad": "Türkiye Cumhuriyeti Tarihi II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "CORE0104",
+   "ad": "Türkçe II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "CORE0116",
+   "ad": "Kariyer Planlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "ENGL1102",
+   "ad": "Akademik İngilizce 2",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MATH1002",
+   "ad": "Diferansiyel ve Integral Hesap II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "OHES4412",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS1002",
+   "ad": "Fizik – Elektrik ve Manyetizma",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "COMP2112",
+   "ad": "Veri Yapıları ve Algoritmalar",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "ELEC1421",
+   "ad": "Mantık Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MATH2103",
+   "ad": "Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "MATH2114",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 4,
+   "kod": "COMP2232",
+   "ad": "Veritabanı Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 4,
+   "kod": "COMP3920",
+   "ad": "Yaz Stajı I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "ELEC2215",
+   "ad": "Elektrik Devreleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MATH2211",
+   "ad": "Olasılık",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "COMP2502",
+   "ad": "İnsan-Bilgisayar Etkileşimine Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "COMP3112",
+   "ad": "Algoritma Analizi",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 5,
+   "kod": "COMP3401",
+   "ad": "Bilgisayar Organizasyonu",
+   "tur": "Z",
+   "havuz": "bilgisayar-organizasyonu"
+  },
+  {
+   "yy": 5,
+   "kod": "COMP3616",
+   "ad": "Makine Öğrenmesinin Temelleri",
+   "tur": "Z",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 5,
+   "kod": "CORE0403",
+   "ad": "İnovasyon ve Girişimciliğin Temelleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "INDE2156",
+   "ad": "Mühendislik İstatistiği",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "COMP3334",
+   "ad": "Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "COMP3412",
+   "ad": "Mikroişlemciler",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 6,
+   "kod": "COMP3432",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "ENGR4911",
+   "ad": "Tasarım Projelerine Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "MATH2117",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 7,
+   "kod": "COMP3105",
+   "ad": "Özdevinirler ve Biçimsel Diller",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "COMP4921",
+   "ad": "Bitirme Projesi-1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "SOFT3132",
+   "ad": "Akıllı Sistem Geliştirme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP4920",
+   "ad": "Yaz Stajı II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP4922",
+   "ad": "Bitirme Projesi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "CORE0105",
+   "ad": "Oryantasyon",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "CORE0201",
+   "ad": "Doğa, Bilim, İnsan I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "CORE0501",
+   "ad": "Sanat, Toplum, İnsan",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "CORE0301",
+   "ad": "Sayılar, Formüller, İnsan I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS1112",
+   "ad": "Elektrik Ve Manyetizma",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS1114",
+   "ad": "Elektrik Ve Manyetizma Laboratuvarı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CORE0107",
+   "ad": "Yaratıcı Düşünme ve Problem Çözme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CORE0108",
+   "ad": "Büyük Eserler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CORE0401",
+   "ad": "Toplum, Bilim ve İnsan",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CORE0402",
+   "ad": "Etik, Hukuk, Toplum",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "ELEC2205",
+   "ad": "Elektrik Devreleri",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 4,
+   "kod": "COMP2502",
+   "ad": "İnsan-Bilgisayar Etkileşimine Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "ELEC1402",
+   "ad": "Mantık Devreleri Tasarımı Laboratuvarı",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 4,
+   "kod": "ELEC1411",
+   "ad": "Mantık Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MATH2104",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "COMP3920",
+   "ad": "Yaz Stajı I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "ELEC3305",
+   "ad": "Elektronik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "ELEC3307",
+   "ad": "Elektronik laboratuvarı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "SOFT2101",
+   "ad": "Yazılım Mühendisliğinin İlkeleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BIOL1101",
+   "ad": "Biyoloji",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "COMP3105",
+   "ad": "Özdevinirler ve Biçimsel Diller",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 6,
+   "kod": "SOFT3112",
+   "ad": "Yazılım Geliştirme Uygulamaları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "COMP4920",
+   "ad": "Yaz Stajı II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "ENGR4901",
+   "ad": "Tasarım Projelerine Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "OHES4411",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP4912",
+   "ad": "Bitirme Tasarım Projesi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "OHES4412",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "ECON1005",
+   "ad": "İktisada Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS1101",
+   "ad": "Genel Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS1103",
+   "ad": "Fizik Laboratuvarı I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BIOL1101",
+   "ad": "Biyoloji",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "ITEC1001",
+   "ad": "Bilgisayar Okur-Yazarlığı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS1102",
+   "ad": "Genel Fizik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS1104",
+   "ad": "Fizik Laboratuvarı II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "ELEC2204",
+   "ad": "Elektrik Devreleri Laboratuvarı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MATH2201",
+   "ad": "Olasılık",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 4,
+   "kod": "ELEC1401",
+   "ad": "Mantık Devreleri Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "INDE2156",
+   "ad": "Mühendislik İstatistiği",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "HIST1101",
+   "ad": "Türkiye Cumhuriyeti Tarihi I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "HUSS1002",
+   "ad": "Etik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "OHES4411",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "TURK1201",
+   "ad": "Türkçe I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "OHES4412",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "TURK1202",
+   "ad": "Türkçe II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "HIST1102",
+   "ad": "Türkiye Cumhuriyeti Tarihi II",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}

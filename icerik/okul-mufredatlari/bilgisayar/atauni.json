@@ -1,0 +1,283 @@
+{
+ "universite": "Atatürk Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://atauni.edu.tr/yuklemeler/001d5569c25e8d8dca4ad7196cd82238.pdf",
+ "plan": "2018 tarihli belge",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "MAT 101",
+   "ad": "Matematik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "FIZ 101",
+   "ad": "Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "KIM 101",
+   "ad": "Genel Kimya I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "BIM 101",
+   "ad": "Bilgisayar Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BIM 103",
+   "ad": "Programlamaya Giriş",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "YDY 101",
+   "ad": "Yabancı Dil I (İngilizce)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MAT 102",
+   "ad": "Matematik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "FIZ 102",
+   "ad": "Fizik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "BIM 102",
+   "ad": "Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 2,
+   "kod": "BIM 104",
+   "ad": "Nesneye Yönelik Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 2,
+   "kod": "BIM 106",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "YDY 102",
+   "ad": "Yabancı Dil II (İngilizce)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MAT 201",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 3,
+   "kod": "BIM 201",
+   "ad": "Sayısal Tasarım",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "BIM 203",
+   "ad": "Veri Yapıları ve Algoritmaları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "BIM 205",
+   "ad": "Görsel Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BIM 207",
+   "ad": "Programlama Dilleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "TDE 201",
+   "ad": "Türk Dili I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 4,
+   "kod": "BIM 204",
+   "ad": "İleri Programlama",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 4,
+   "kod": "BIM 206",
+   "ad": "Web Programlama",
+   "tur": "Z",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 4,
+   "kod": "BIM 208",
+   "ad": "Elektronik Devreler",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 4,
+   "kod": "BIM 210",
+   "ad": "Sinyaller ve Sistemler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "TDE 202",
+   "ad": "Türk Dili II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 5,
+   "kod": "BIM 301",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 5,
+   "kod": "BIM 303",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 5,
+   "kod": "BIM 305",
+   "ad": "Mikrodenetleyiciler",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 5,
+   "kod": "BIM 307",
+   "ad": "Veri Tabanı Yönetim Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "BIM 309",
+   "ad": "Bilgisayar Grafiği",
+   "tur": "Z",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 5,
+   "kod": "AIT 301",
+   "ad": "Atatürk İlke ve İnkılapları I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 6,
+   "kod": "BIM 302",
+   "ad": "Algoritmaların Tasarımı ve Analizi",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 6,
+   "kod": "BIM 304",
+   "ad": "Otomata Teorisi",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 6,
+   "kod": "BIM 306",
+   "ad": "Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "BIM 308",
+   "ad": "Paralel Programlamaya Giriş",
+   "tur": "Z",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 6,
+   "kod": "BIM 310",
+   "ad": "Kontrol Sistemleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "AIT 302",
+   "ad": "Atatürk İlke ve İnkılap Tarihi II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 7,
+   "kod": "BIM 401",
+   "ad": "Mobil Programlama",
+   "tur": "Z",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 7,
+   "kod": "BIM 403",
+   "ad": "Bitirme Projesi I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BIM 402",
+   "ad": "Nesnelerin İnterneti",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BIM 406",
+   "ad": "Bitirme Projesi II",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "universite": "Koç Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://eng.ku.edu.tr/en/computer-engineering/undergraduate/curriculum/",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "ACWR 101",
+   "ad": "Basic Academic Writing",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "ALIS 100",
+   "ad": "Academic and Life Skills",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "COMP 100",
+   "ad": "Introduction to Computer Science and Programming",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "COMP 106",
+   "ad": "Discrete Mathematics for Computer Science and Engineering",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 1,
+   "kod": "MATH 106",
+   "ad": "Calculus",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS 101",
+   "ad": "General Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS 101L",
+   "ad": "General Physics I Laboratory",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "UNIV 101",
+   "ad": "Introductıon to Koç Unıversıty",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "COMP 132",
+   "ad": "Advanced Programming",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "DOS 171",
+   "ad": "Digital Literacy",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MATH 107",
+   "ad": "Introduction to Linear Algebra",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "MATH 203",
+   "ad": "Multıvarıable Calculus",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS 102",
+   "ad": "General Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS 102L",
+   "ad": "General Physics II Laboratory",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "TURK 100",
+   "ad": "Turkish-Speech and Composition",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "UNIV 198",
+   "ad": "AI Literacy: Foundations&applications",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CHEM 104",
+   "ad": "Chemistry for Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CHEM 104L",
+   "ad": "Chemistry for Engineering Laboratory",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "COMP 201",
+   "ad": "Computer Systems&programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "ENGR 200",
+   "ad": "Probability and Random Variables for Engineers",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 3,
+   "kod": "MATH 204",
+   "ad": "Differential Equations",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "ACWR 106",
+   "ad": "Academic Writing for Science & Technology",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "COMP 202",
+   "ad": "Data Structures&algorithms",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 4,
+   "kod": "COMP 291",
+   "ad": "Summer Practice I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "COMP 312",
+   "ad": "Foundations of Artificial Intelligence",
+   "tur": "Z",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 4,
+   "kod": "ELEC 205",
+   "ad": "Digital System Design",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 4,
+   "kod": "MBGE 200",
+   "ad": "Introductory Biology",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "COMP 301",
+   "ad": "Programming Language Concepts",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "COMP 302",
+   "ad": "Software Engineering",
+   "tur": "S",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 5,
+   "kod": "HIST 300",
+   "ad": "Hıstory of Modern Türkiye",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "COMP 304",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "COMP 305",
+   "ad": "Algorithms&complexity",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "COMP 391",
+   "ad": "Summer Practice II",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "COMP 491",
+   "ad": "Computer Engineering Design I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "ENGR 493",
+   "ad": "Multidisciplinary Teamwork Experience",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "universite": "TED Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://cmpe.tedu.edu.tr/sites/default/files/inline-files/2025-yili-ve-sonrasi-girisli-ogrencilere-uygulanan-mufredat_cmpe.pdf",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "CMPE 113",
+   "ad": "Programlamanın Temelleri I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "ENG 101",
+   "ad": "Akademik İngilizce Becerileri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "LIBE 110",
+   "ad": "İnsanlık Üzerine Eleştrisel Yaklaşımlar",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MATH 101",
+   "ad": "Tek Değişkenli Analiz",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS 101",
+   "ad": "Genel Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "TEDU 101",
+   "ad": "TEDU'de İlk Yıl Deneyimi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TUR 101",
+   "ad": "Türkçe I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "CMPE 114",
+   "ad": "Programlamanın Temelleri II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "ENG 102",
+   "ad": "Akademik Yazma",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "LIBE 120",
+   "ad": "Bilimin Temelleri ve Ufukları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MATH 102",
+   "ad": "Çok Değişkenli Analiz",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS 102",
+   "ad": "Genel Fizik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "TEDU 102",
+   "ad": "Topluma Hizmet Ederek Öğrenme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "TUR 102",
+   "ad": "Türkçe II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CMPE 223",
+   "ad": "Veri Yapıları ve Algoritmalar I",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "CMPE 232",
+   "ad": "Veritabanı Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 3,
+   "kod": "EE 207",
+   "ad": "Elektrik Devreler ve Mantıksal Tasarım",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "HIST 101",
+   "ad": "Türkiye Cumhuriyeti Tarihi I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "LIBE 140",
+   "ad": "Sosyal ve Siyasal Çalışmalar",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MATH 220",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 4,
+   "kod": "CMPE 224",
+   "ad": "Veri Yapıları ve Algoritmalar II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CMPE 252",
+   "ad": "C Programlama",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 4,
+   "kod": "HIST 102",
+   "ad": "Türkiye Cumhuriyeti Tarihi II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "LIBE 130",
+   "ad": "Sanat ve Tasarım",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MATH 244",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "MATH 250",
+   "ad": "Mühendislik İçin Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 5,
+   "kod": "CMPE 327",
+   "ad": "Hesaplama Kuramı",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 5,
+   "kod": "CMPE 361",
+   "ad": "Bilgisayar Organizasyonu",
+   "tur": "Z",
+   "havuz": "bilgisayar-organizasyonu"
+  },
+  {
+   "yy": 5,
+   "kod": "CMPE 371",
+   "ad": "Bilgisayar Mühendisleri için Sinyaller ve Sistemler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CMPE 399",
+   "ad": "Yaz Stajı I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "LIBE 150",
+   "ad": "Dünya Edebiyatı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "MATH 240",
+   "ad": "Mühendislik için Olasılık ve İstatistiğe Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 6,
+   "kod": "CMPE 326",
+   "ad": "Programlama Dili Kavramları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CMPE 382",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "SENG 214",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 7,
+   "kod": "CMPE 421",
+   "ad": "Yapay Zeka",
+   "tur": "Z",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 7,
+   "kod": "CMPE 453",
+   "ad": "Gömülü Sistemler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CMPE 491",
+   "ad": "Bitirme Projesi I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CMPE 499",
+   "ad": "Yaz Stajı II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "ENGR 490",
+   "ad": "Mühendislikte Güncel Konular",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CMPE 472",
+   "ad": "Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 8,
+   "kod": "CMPE 492",
+   "ad": "Bitirme Projesi II",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}

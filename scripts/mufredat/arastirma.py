@@ -60,7 +60,7 @@ ESLEME = [
     (r"atatürk|ataturk|inkılap tarihi|inkilap|ilke.*inkılap|principles of atatürk|history of turkish revolution", "ataturk-ilkeleri"),
     (r"lineer cebir|doğrusal cebir|linear algebra", "lineer-cebir"),
     (r"diferansiyel denklem|differential equation", "diferansiyel-denklemler"),
-    (r"olasılık|probability|istatistik|statistics", "olasilik-istatistik"),
+    (r"olasılık|probability|istatistik|statistic", "olasilik-istatistik"),
     (r"sayısal (analiz|yöntem|çözümleme|hesaplama)|nümerik|numerical (analysis|method)", "sayisal-analiz"),
     (r"ayrık (matematik|yapı|hesaplama)|discrete (math|struct|computation)|kesikli (matematik|hesaplama|yapı)", "ayrik-matematik"),
     (r"veri yapı|data struct", "veri-yapilari"),
@@ -72,7 +72,7 @@ ESLEME = [
     (r"bilgisayar mimari|computer architecture", "bilgisayar-mimarisi"),
     (r"mikroişlemci|mikro ?bilgisayar|mikrodenetleyici|microprocessor|microcomputer|microcontroller", "mikroislemciler"),
     (r"sayısal (tasarım|devre|sistem|elektronik)|lojik|mantık devre|mantıksal tasarım|digital (circuit|logic|design|system)|logic (circuit|design)", "sayisal-tasarim"),
-    (r"biçimsel dil|otomat|özdevinir|formal language|automata|hesaplama (kuram|teori)|theory of computation", "bicimsel-diller"),
+    (r"biçimsel dil|otomat|özdevinir|formal langu|formal language|automata|hesaplama (kuram|teori)|theory of computation", "bicimsel-diller"),
     (r"^(temel )?bilgisayar ağları( ?-? ?(i|1))?$|^computer networks?( ?-? ?(i|1))?$|^(veri (iletişimi|haberleşmesi) ve )?bilgisayar ağları( ve (veri iletişimi|sosyal ağlar))?$|^data communications? and computer networks$|bilgisayar ağlarına giriş|introduction to computer networks|computer communications?|bilgisayar haberleşme", "bilgisayar-aglari"),
     (r"yazılım mühendis|software engineering", "yazilim-muhendisligi"),
     (r"yapay zek|artificial intelligence", "yapay-zeka"),
@@ -92,6 +92,8 @@ ESLEME = [
      r"|^programlama( lab\S*)?[\s\-]*(i|ii|1|2)?$|^programming[\s\-]*(i|ii|1|2)?$|^programming languages?[\s\-]*(i|ii|1|2)$|^programlama dilleri[\s\-]*(i|ii|1|2)$|programlama dillerine giriş"
      r"|^(introduction to )?algorithms? and (computer )?programming|^algoritmalar ve .{1,20} ile programlama|^c (ile |dili ile )?programlama|^c programming|yapısal programlama|structured programming"
      r"|programlama tekniklerine giriş|programlama ve problem çözme|programming and problem solving", "programlama"),
+    (r"^calculus with analytic geometry$", "matematik-1"),
+    (r"^calculus of functions of several variables$", "matematik-2"),
     (r"matematik|mathematics|calculus|analiz|mathematical analysis", "matematik"),
     (r"fizik|physics", "fizik"),
 ]
@@ -144,6 +146,30 @@ def tablo_satirlari(t):
             tur = "S" if tur in ("S", "Seçmeli", "E", "Elective") else "Z"
             sonuc.append((yy, re.sub(r"\s+", " ", h), ad, tur))
     return sonuc
+
+
+def secmeli_suz(satirlar):
+    """Seçmeliler yalnızca bölümün kendi kodlu dersleri (zorunlularda ≥3 kez geçen önek; kampüs geneli havuzlar değil);
+    aynı yarıyılda aynı numaralı Türkçe/İngilizce şube kopyalarından ilki."""
+    from collections import Counter
+
+    def on(k):
+        m = re.match(r"[A-Za-zÇĞİÖŞÜçğıöşü]+", k)
+        return sade(m.group(0)) if m else k[:3]
+    say = Counter(on(k) for _, k, _, t in satirlar if t == "Z")
+    bol = {o for o, n in say.items() if n >= 3 and o not in ("tdi", "tar", "ati", "ata", "tur", "yd", "isg", "mat", "fiz", "kim", "eng", "ing", "uni")}
+    s = [x for x in satirlar if x[3] == "Z" or any(on(x[1]).startswith(o) for o in bol)]
+    numara, kalan = set(), []
+    for x in s:
+        kod = re.sub(r"E$", "", re.sub(r"[^0-9A-ZÇĞİÖŞÜ]", "", x[1].upper()))
+        anahtarlar = {(x[0], "kod", kod), (x[0], "ad", sade(x[2]))}
+        if x[3] == "S" and len(re.sub(r"\D", "", x[1])) >= 3:
+            anahtarlar.add((x[0], "no", re.sub(r"\D", "", x[1])))
+        if anahtarlar & numara:
+            continue
+        numara |= anahtarlar
+        kalan.append(x)
+    return kalan
 
 
 def plan_yaz(kisa, universite, program, kaynak, plan, satirlar, bolum="bilgisayar", elle=None):

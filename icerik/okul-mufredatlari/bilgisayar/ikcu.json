@@ -1,0 +1,689 @@
+{
+ "universite": "İzmir Katip Çelebi Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://ceng.ikcu.edu.tr/S/16843",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "CENG101",
+   "ad": "Algoritma ve Programlama I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "CHE103",
+   "ad": "Genel Kimya",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MAT101",
+   "ad": "Matematik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHY101",
+   "ad": "Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 2,
+   "kod": "CENG102",
+   "ad": "Algoritma ve Programlama II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "MAT102",
+   "ad": "Matematik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "OPR201",
+   "ad": "Mühendisler için Olasılık ve İstatistik",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 2,
+   "kod": "PHY102",
+   "ad": "Fizik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 3,
+   "kod": "CENG201",
+   "ad": "Bilgisayar Bilimleri İçin Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "CENG203",
+   "ad": "Nesne Yönelimli Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 3,
+   "kod": "CENG205",
+   "ad": "Hesaplama Kuramı",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 3,
+   "kod": "CENG207",
+   "ad": "Devreler ve Elektronik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MAT203",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 3,
+   "kod": "MAT205",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "CENG202",
+   "ad": "Veri Yapıları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 4,
+   "kod": "CENG204",
+   "ad": "Programlama Dili Kavramları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CENG206",
+   "ad": "Mantık Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CENG208",
+   "ad": "Veri Tabanı Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG301",
+   "ad": "Algoritma Analizi ve Tasarımı",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG300",
+   "ad": "Yaz Stajı I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CENG303",
+   "ad": "Yazılım Geliştirme I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CENG305",
+   "ad": "Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG307",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 6,
+   "kod": "CENG302",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "CENG304",
+   "ad": "Bilgisayar Mimarisi",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 6,
+   "kod": "CENG306",
+   "ad": "Yazılım Geliştirme II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG400",
+   "ad": "Yaz Stajı II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG401",
+   "ad": "Lisans Bitirme Projesi I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG404",
+   "ad": "Yapay Zeka ve Veri Biliminin Temelleri",
+   "tur": "Z",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG402",
+   "ad": "Lisans Bitirme Projesi II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG 311",
+   "ad": "Makine Öğrenmesinin Temelleri",
+   "tur": "Z",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG312",
+   "ad": "Esnek Hesaplama Yöntemleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG313",
+   "ad": "Mikroişlemciler",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG314",
+   "ad": "Veri Madenciliği ve Bilgi Keşfi",
+   "tur": "Z",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG315",
+   "ad": "Yönetim Bilişim Sistemleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG316",
+   "ad": "Web Programlama",
+   "tur": "Z",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG317",
+   "ad": "Kablosuz ve Mobil Ağlar",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG318",
+   "ad": "Mobil Uygulama Geliştirme",
+   "tur": "Z",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG319",
+   "ad": "Oyun Teknolojileri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG320",
+   "ad": "Yapay Zekanın İlkeleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG321",
+   "ad": "Yazılım Mühendisliği Araçları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG322",
+   "ad": "Evrimsel Hesaplamaya Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG323",
+   "ad": "Stokastik Süreçler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG324",
+   "ad": "Pratik Zaman Serileri Analizi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG325",
+   "ad": "Bilgisayar Sistemleri için Geribesleme Kontrolü",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG326",
+   "ad": "Tasarım Örüntüleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG327",
+   "ad": "Yazılım Testi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG328",
+   "ad": "Ayrık Olay Sistemleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG329",
+   "ad": "Dart Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "MTH402",
+   "ad": "Project Management in Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG411",
+   "ad": "Ağ Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG412",
+   "ad": "Ağ Tasarımı ve Yönetimi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG413",
+   "ad": "Bilgi Güvenliği",
+   "tur": "Z",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG414",
+   "ad": "Bilgisayar Grafiği",
+   "tur": "Z",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG415",
+   "ad": "Biyoenformatiğe Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG416",
+   "ad": "Bulanık Mantık",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG417",
+   "ad": "Dağıtık Sistemler",
+   "tur": "Z",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG418",
+   "ad": "Derin Öğrenmeye Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG419",
+   "ad": "Doğal Dil İşlemeye Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG420",
+   "ad": "Görüntü İşlemenin Temelleri",
+   "tur": "Z",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 8,
+   "kod": "CENG421",
+   "ad": "Kriptoloji",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG422",
+   "ad": "Mantık Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG423",
+   "ad": "Metin Madenciliğine Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG424",
+   "ad": "Gömülü Sistem Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG425",
+   "ad": "Paralel Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG426",
+   "ad": "Sistem Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG427",
+   "ad": "Veri Yoğunluklu Uygulamalar",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG428",
+   "ad": "Web Servisleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG429",
+   "ad": "Yazılım Mimarisi ve Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG430",
+   "ad": "Yazılım Gereksinim Mühendisliği",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG431",
+   "ad": "Yazılım Kalite Güvencesi ve Sınama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG432",
+   "ad": "Yazılım Ölçütleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG433",
+   "ad": "Veri Tabanı Sistemlerinde İleri Konular",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG434",
+   "ad": "Yazılım Geliştirmede İleri Konular",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG435",
+   "ad": "İşaretler ve Sistemler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG436",
+   "ad": "Nesnelerin Interneti",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG437",
+   "ad": "Hata Tespiti ve Düzeltme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG438",
+   "ad": "İleri Algoritmalar ve Veri Yapıları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG439",
+   "ad": "Çizgi Teorisi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG440",
+   "ad": "İnsan Bilgisayar Etkileşimi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG441",
+   "ad": "Mühendislik ve Bilişim Etiği",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG442",
+   "ad": "Sürü Zekasına Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG443",
+   "ad": "Makine Çevirisine Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG444",
+   "ad": "Çok Kriterli Karar Verme Teknikleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG445",
+   "ad": "Girişimcilik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG446",
+   "ad": "Bilgi Erişim Sistemleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "MTH401",
+   "ad": "Dijital Dönüşüm ve Endüstri 4.0",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "ENG401",
+   "ad": "Disiplinlerarası Mühendislik Tasarım Projesi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "PFD201",
+   "ad": "Eğitime Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "PFD204",
+   "ad": "Öğretim İlke ve Yöntemleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "PFD202",
+   "ad": "Eğitim Psikolojisi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "PFD301",
+   "ad": "Öğretim Teknolojileri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "PFD303",
+   "ad": "Sınıf Yönetimi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "PFD302",
+   "ad": "Eğitimde Ölçme ve Değerlendirme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "PFD304",
+   "ad": "Rehberlik ve Özel Eğitim",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "PFD401",
+   "ad": "Özel Öğretim Yöntemleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "PFD402",
+   "ad": "Öğretmenlik Uygulaması I",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}

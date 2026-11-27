@@ -172,5 +172,21 @@ def calistir(kok, universite, kisa, bolum="bilgisayar", desen=r"^bilgisayar muhe
     return plan_yaz(kisa, universite, program, kaynak, muf, s, bolum)
 
 
+def tek(kok, sunit, universite, kisa, bolum="bilgisayar"):
+    """Program kimliği (curSunit) bilinen tek bir OİBS planını okur (birim listesi açılmayan okullar için)"""
+    kok = kok.rstrip("/")
+    url = f"{kok}/oibs/bologna/progCourses.aspx?lang=tr&curSunit={sunit}"
+    h = hucreler(url)
+    s = plan_ayristir(h)
+    from arastirma import secmeli_suz
+    s = secmeli_suz(s)
+    ham = open(indir(url), encoding="utf-8", errors="ignore").read()
+    secili = re.search(r'<option[^>]*selected[^>]*>([^<]+)</option>', ham)
+    muf = re.match(r"\s*(\d{4})", html.unescape(secili.group(1))) if secili else None
+    ust = next((x for x in h if " - Dersler" in x), "")
+    program = baslik(ust.split(" / ")[-1].replace(" - Dersler", "")) if ust else "Bilgisayar Mühendisliği"
+    return plan_yaz(kisa, universite, program, f"{kok}/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curSunit={sunit}", f"{muf.group(1)} müfredatı" if muf else None, s, bolum)
+
+
 if __name__ == "__main__":
     calistir(*sys.argv[1:])

@@ -1,0 +1,444 @@
+{
+ "universite": "Eskişehir Teknik Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://akts.eskisehir.edu.tr/tr/program/dersler/243/13",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "BİM103",
+   "ad": "Computer Programming I (Bilgisayar Programlama I)",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BİM105",
+   "ad": "Introduction to Computer Engineering (Bilgisayar Müh. Giriş)",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "FİZ105",
+   "ad": "Physics I (Fizik I)",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "FİZ107",
+   "ad": "Physics Laboratory I(Fizik Laboratuvarı I)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "KİM1005",
+   "ad": "General Chemistry (Genel Kimya)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MAT1011",
+   "ad": "Calculus I (Genel Matematik I)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TÜR125",
+   "ad": "Türk Dili I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 2,
+   "kod": "BİM108",
+   "ad": "Computer Programming II (Bilgisayar Programlama II)",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "BİM122",
+   "ad": "Discrete Computational Structures (Kesikli Matematiksel Yapı",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 2,
+   "kod": "FİZ106",
+   "ad": "Physics II (Fizik II)",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "FİZ108",
+   "ad": "Physics Laboratory II (Fizik Laboratuvarı II)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MAT1012",
+   "ad": "Calculus II (Genel Matematik II)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "TÜR126",
+   "ad": "Türk Dili II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 3,
+   "kod": "BİM2005",
+   "ad": "Computer Programming III (Bilgisayar Programlama III)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİM203",
+   "ad": "Logic Design (Mantık Tasarımı)",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "BİM209",
+   "ad": "Principles of Software Design and Devel. (Yaz. Tas. ve G.P.)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİM213",
+   "ad": "Data Structures and Algorithms",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "MAT2021",
+   "ad": "Linear Algebra (Lineer Cebir)",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 3,
+   "kod": "TAR165",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 4,
+   "kod": "BİM2006",
+   "ad": "Computer Programming IV (Bilgisayar Programlama IV)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BİM2008",
+   "ad": "Formal Languages and Automata Theory (Biç. Dil. ve Oto. Te.)",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 4,
+   "kod": "BİM216",
+   "ad": "Database Management Systems (Veritabanı Yönetim Sistemleri)",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 4,
+   "kod": "BİM222",
+   "ad": "Internet Programming (İnternet Programlama)",
+   "tur": "Z",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 4,
+   "kod": "İST252",
+   "ad": "Probability and Statistics (Olasılık ve İstatistik)",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 4,
+   "kod": "MAT2004",
+   "ad": "Differential Equations and Num. Meth. (Dif. De. ve Sa. Yön.)",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "TAR166",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 5,
+   "kod": "BİM3005",
+   "ad": "Fundamentals of Software Engineering (Yazılım Müh. Temel.)",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 5,
+   "kod": "BİM3007",
+   "ad": "Mathematical Tools for Comp. Eng. (Bil. Müh. için Mat. Yön.)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİM303",
+   "ad": "Microcomputers (Mikrobilgisayarlar)",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 5,
+   "kod": "BİM305",
+   "ad": "Computer Organization (Bilgisayar Organizasyonu)",
+   "tur": "Z",
+   "havuz": "bilgisayar-organizasyonu"
+  },
+  {
+   "yy": 6,
+   "kod": "BİM218",
+   "ad": "Operating Systems (İşletim Sistemleri)",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "BİM3006",
+   "ad": "Engineering Practices (Mühendislik Uygulamaları)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİM304",
+   "ad": "Computer Algorithm Design (Bilgisayar Algoritma Tasarımı)",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 6,
+   "kod": "BİM308",
+   "ad": "Web Server Programming (Web Sunucu Programlama)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİM324",
+   "ad": "Computer Networks (Bilgisayar Ağları)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİMSJ302",
+   "ad": "Computer Engineering Internship I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİM437",
+   "ad": "Computer Engineering Design (Bilgisayar Müh. için Tasarım)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİMSJ401",
+   "ad": "Computer Engineering Internship II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "İSG2001",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM444",
+   "ad": "Computer Engineering Applications (Bilgisayar Müh.Uyg.)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "İSG2002",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM309",
+   "ad": "Artificial Intelligence (Yapay Us)",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 8,
+   "kod": "BİM447",
+   "ad": "Introduction to Deep Learning (Derin Öğrenmeye Giriş)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM449",
+   "ad": "Introduction to Game Programming (Oyun Programlamaya Giriş)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM4501",
+   "ad": "Deep Reinforcement Learning (Derin Pekiştirmeli Öğrenme)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM453",
+   "ad": "Introduction to Machine Learning (Makine Öğrenmesine Giriş)",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 8,
+   "kod": "BİM454",
+   "ad": "Programming Language Concepts (Programlama Dili Kavramları)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM456",
+   "ad": "Network Security Principles (Ağ Güvenlik Prensipleri)",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 8,
+   "kod": "BİM459",
+   "ad": "Artificial Intelligence in Healthcare (Sağlıkta Yapay Zeka)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM461",
+   "ad": "Introduction to Cloud Computing (Bulut Hesaplamaya Giriş)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM463",
+   "ad": "Introduction to Natural Language Processing (Doğal Dil İşlemeye Giriş)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM466",
+   "ad": "Fuzzy Logic (Bulanık Mantık)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM472",
+   "ad": "Image Processing (Görüntü işleme)",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 8,
+   "kod": "BİM474",
+   "ad": "Introduction to Cryptography (Kriptolojiye Giriş)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM476",
+   "ad": "Data Acquisition and Processing (Veri Toplama ve İşleme)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM485",
+   "ad": "Research in Computer Science I (Bilgisayar Bilim. Araş. I)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM486",
+   "ad": "Research in Computer Science II (Bilgisayar Bilim. Araş. II)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM490",
+   "ad": "Introduction to Information Retrieval (Bilgi Erişimine Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM492",
+   "ad": "Design Patterns (Tasarım Desenleri)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM493",
+   "ad": "Mobile Programming I (Mobil Programlama I)",
+   "tur": "S",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 8,
+   "kod": "BİM494",
+   "ad": "Mobile Programming II (Mobil Programlama II)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİM496",
+   "ad": "Computer Vision (Bilgisayarla Görme)",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

@@ -73,7 +73,8 @@ if (fs.existsSync(KAYNAK)) {
         toplamDers++; if (d.havuz) eslesen++;
       });
       const yarim = new Set(p.dersler.map((d) => d.yy));
-      for (let k = 1; k <= 8; k++) if (!yarim.has(k)) hatalar.push(`${yer}: ${k}. yarıyılda hiç ders yok`);
+      // Bazı okullarda son yarıyıllar yalnızca seçmeli/staj olur ve planda ders satırı bulunmaz: en az 6 yarıyıl ve ilk yıl şart
+      if (yarim.size < 6 || !yarim.has(1) || !yarim.has(2)) hatalar.push(`${yer}: yarıyıllar eksik (${[...yarim].sort().join(",")})`);
       cikti[`${p.bolum}|${p.universite}`] = {
         universite: p.universite, bolum: p.bolum, program: p.program, kaynak: p.kaynak, plan: p.plan ?? null, erisim: p.erisim,
         dersler: p.dersler.map((d) => ({ yy: d.yy, kod: d.kod.trim(), ad: d.ad.trim(), tur: d.tur, havuz: d.havuz })),
