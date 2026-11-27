@@ -38,6 +38,8 @@ export default {
         seftali: { DEFAULT: "rgb(var(--seftali) / <alpha-value>)", koyu: "rgb(var(--seftali-koyu) / <alpha-value>)" },
         limon: { DEFAULT: "rgb(var(--limon) / <alpha-value>)", koyu: "rgb(var(--limon-koyu) / <alpha-value>)" },
         pembe: { DEFAULT: "rgb(var(--pembe) / <alpha-value>)", koyu: "rgb(var(--pembe-koyu) / <alpha-value>)" },
+        // Logodaki marka renkleri: lacivert yazı, mavi/gök kitap, şeftali nokta
+        marka: { seftali: "rgb(var(--marka-seftali) / <alpha-value>)", laci: "rgb(var(--marka-laci) / <alpha-value>)" },
       },
       fontFamily: {
         sans: ["var(--font-jakarta)", "system-ui", "-apple-system", "'Segoe UI'", "Roboto", "Arial", "sans-serif"],

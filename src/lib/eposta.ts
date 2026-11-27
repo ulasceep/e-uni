@@ -51,10 +51,10 @@ export function sablon(p: { baslik: string; metin: string; dugme?: { ad: string;
   const html = `<!doctype html><html lang="tr"><body style="margin:0;background:#f3f9ff;font-family:Arial,Helvetica,sans-serif;color:#1b3558">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f9ff;padding:24px 12px"><tr><td align="center">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-radius:20px;padding:28px">
-<tr><td style="font-size:22px;font-weight:800;color:#2580dc;padding-bottom:16px">e-üni</td></tr>
+<tr><td style="font-size:24px;font-weight:800;letter-spacing:-0.5px;color:#1b3558;padding-bottom:16px">e-üni<span style="color:#f08a5d">.</span></td></tr>
 <tr><td style="font-size:20px;font-weight:700;padding-bottom:12px">${kacis(p.baslik)}</td></tr>
 <tr><td style="font-size:15px;color:#334155">${paragraflar}</td></tr>
-${p.dugme ? `<tr><td style="padding:8px 0 4px"><a href="${kacis(p.dugme.href)}" style="display:inline-block;background:#3e9bf2;color:#ffffff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px">${kacis(p.dugme.ad)}</a></td></tr>` : ""}
+${p.dugme ? `<tr><td style="padding:8px 0 4px"><a href="${kacis(p.dugme.href)}" style="display:inline-block;background:#1f6cba;color:#ffffff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px">${kacis(p.dugme.ad)}</a></td></tr>` : ""}
 </table>
 <p style="max-width:560px;font-size:12px;color:#64748b;line-height:1.5;margin:16px auto 0">${p.kunye ? kacis(p.kunye) + "<br>" : ""}${p.iptalHref ? `Bu e-postayı, duyuru e-postalarına izin verdiğin için aldın. <a href="${kacis(p.iptalHref)}" style="color:#2580dc">Abonelikten çık</a>` : ""}</p>
 </td></tr></table></body></html>`;

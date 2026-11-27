@@ -36,6 +36,9 @@
   --limon-koyu: 135 107 0;
   --pembe: 255 226 238;
   --pembe-koyu: 182 54 110;
+  /* Logo renkleri (marka): şeftali nokta, lacivert yazı */
+  --marka-seftali: 240 138 93;
+  --marka-laci: 27 53 88;
   --golge-kart: 0 1px 2px rgba(27,53,88,.04), 0 8px 24px rgba(37,128,220,.08);
   --golge-kabarik: 0 12px 32px rgba(37,128,220,.18);
   color-scheme: light;
@@ -68,6 +71,8 @@
   --limon-koyu: 250 221 128;
   --pembe: 70 24 46;
   --pembe-koyu: 249 168 212;
+  --marka-seftali: 255 158 115;
+  --marka-laci: 231 241 255;
   --golge-kart: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
   --golge-kabarik: 0 12px 32px rgba(62,155,242,.22);
   color-scheme: dark;
@@ -101,6 +106,10 @@
     --limon-koyu: 250 221 128;
     --pembe: 70 24 46;
     --pembe-koyu: 249 168 212;
+    --marka-seftali: 255 158 115;
+    --marka-laci: 231 241 255;
+  --marka-seftali: 255 158 115;
+  --marka-laci: 231 241 255;
     --golge-kart: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
     --golge-kabarik: 0 12px 32px rgba(62,155,242,.22);
     color-scheme: dark;
@@ -187,7 +196,7 @@ body {
 
 /* Hareketli renk geçişli yazı */
 .parlak-yazi {
-  background-image: linear-gradient(100deg, rgb(var(--mavi-500)), rgb(var(--lila-koyu)), rgb(var(--mavi-400)), rgb(var(--mavi-500)));
+  background-image: linear-gradient(100deg, rgb(var(--mavi-500)), rgb(var(--marka-seftali)), rgb(var(--mavi-400)), rgb(var(--mavi-500)));
   background-size: 300% 100%;
   -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: parilti 8s ease-in-out infinite;
@@ -221,3 +230,8 @@ body {
 @media (max-width: 1279.98px) {
   body.alt-cubuk-boslugu { padding-bottom: calc(3.75rem + env(safe-area-inset-bottom)); }
 }
+
+/* ---- Marka (logo) renkleri ---- */
+::selection { background: rgb(var(--marka-seftali) / .28); }
+/* Logodaki gibi: lacivert → mavi → gök → şeftali ince şerit (üst menünün üstünde) */
+.marka-serit { height: 3px; background: linear-gradient(90deg, rgb(var(--mavi-900)) 0%, rgb(var(--mavi-600)) 35%, rgb(var(--mavi-500)) 70%, rgb(var(--marka-seftali)) 100%); }

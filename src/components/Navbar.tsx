@@ -39,7 +39,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
     : [{ href: "/rehber", ad: "Ders rehberi" }, { href: "/uyelik", ad: "Üyelik" }];
 
   const linkSinif = (href: string, mobil = false) =>
-    `${mobil ? "block rounded-2xl px-4 py-2.5" : "rounded-full px-3.5 py-2 text-[15px]"} font-semibold transition ${aktif(href) ? "bg-mavi-100 text-mavi-700" : "text-slate-600 hover:bg-mavi-50 hover:text-mavi-700"}`;
+    `${mobil ? "block rounded-2xl px-4 py-2.5" : "rounded-full px-3.5 py-2 text-[15px]"} font-semibold transition ${aktif(href) ? "bg-mavi-100 text-mavi-700 shadow-[inset_0_-2px_0_rgb(var(--marka-seftali))]" : "text-slate-600 hover:bg-mavi-50 hover:text-mavi-700"}`;
 
   const sag = kullanici ? (
     <>
@@ -71,6 +71,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
                     <svg aria-hidden width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">{s.ikon}</svg>
                   </span>
                   {s.ad}
+                  <span aria-hidden className={`h-1 w-1 rounded-full ${etkin ? "bg-marka-seftali" : "bg-transparent"}`} />
                 </Link>
               </li>
             );
@@ -79,6 +80,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
       </nav>
     )}
     <header className="sticky top-0 z-40 border-b border-mavi-100 bg-yuzey/80 backdrop-blur-md">
+        <div aria-hidden className="marka-serit" />
       <nav className="kapsayici flex h-16 items-center justify-between">
         <Link href={kullanici ? "/panel" : "/"} aria-label={kullanici ? "e-üni · Ana sayfam" : "e-üni · Ana sayfa"}><Logo /></Link>
         <div className="hidden items-center gap-1 xl:flex">

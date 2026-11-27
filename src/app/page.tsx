@@ -50,7 +50,7 @@ export default async function AnaSayfa() {
             </span>
             <h1 className="giris-animasyonu-2 baslik mt-6 text-[2.6rem] leading-[1.05] sm:text-6xl lg:text-7xl">
               Sınavlarına<br />
-              <span className="parlak-yazi">akıllıca</span> hazırlan.
+              <span className="parlak-yazi">akıllıca</span> hazırlan<span className="text-marka-seftali">.</span>
             </h1>
             <p className="giris-animasyonu-3 mt-6 max-w-lg text-lg leading-relaxed text-slate-600">
               Bölümüne özel testler, örnek vize ve finaller, yanlış defteri, kişisel çalışma planı ve okulundaki öğrencilerle
