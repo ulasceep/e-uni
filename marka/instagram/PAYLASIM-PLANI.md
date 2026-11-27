@@ -3,7 +3,7 @@
 Dosyalar:
 - Kaydırmalı gönderiler: `marka/instagram/gonderiler/<ad>/1.png, 2.png …` (1080×1350, sırayla seç)
 - Reels: `marka/instagram/reels/<ad>.mp4` + kapak `<ad>-kapak.jpg` (1080×1920)
-- Tanıtım Reels'i: `tanitim/e-uni-tanitim-dikey-9x16.mp4`
+- Tanıtım Reels'i: `marka/instagram/reels/01-tanitim.mp4`
 
 Reels'ler **sessiz** hazırlandı. Yüklerken Instagram'ın müzik kütüphanesinden o hafta trend olan, sözsüz ya da lo-fi bir ses seç (müzikli Reels daha çok gösteriliyor).
 
@@ -26,7 +26,7 @@ Reels'ler **sessiz** hazırlandı. Yüklerken Instagram'ın müzik kütüphanesi
 
 ---
 
-## 1 · Tanıtım (Reels) — `tanitim/e-uni-tanitim-dikey-9x16.mp4`
+## 1 · Tanıtım (Reels) — `reels/01-tanitim.mp4`
 Kapak: videonun 2. saniyesi (logo ekranı)
 
 ```
