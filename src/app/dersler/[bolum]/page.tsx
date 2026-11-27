@@ -71,9 +71,10 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
                     <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>
                   ) : dersIstegi(d.id, d.ad) ? (
                     <span className="etiket shrink-0 bg-limon text-limon-koyu">{dersIstegi(d.id, d.ad)!.benim ? "İstedin" : `${dersIstegi(d.id, d.ad)!.destek} istek`}</span>
-                  ) : (
-                    <span className="etiket shrink-0 bg-mavi-50 text-mavi-700">İstenebilir</span>
-                  )}
+                  ) : adminMi(oturum) ? (
+                    // Henüz içeriği olmayan ders: yalnızca yönetici görür
+                    <span className="etiket shrink-0 bg-mavi-50 text-mavi-700">İçerik yok</span>
+                  ) : null}
                 </Link>
               </li>
             ))}
