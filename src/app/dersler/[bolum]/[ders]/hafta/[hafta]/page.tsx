@@ -7,6 +7,8 @@ import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir } from "@/lib/d
 import { aiHazirMi } from "@/lib/ai";
 import { bolumErisimi, haftaErisimi, profilGerekli } from "@/lib/uyelik";
 import OkumaKaydi from "./OkumaKaydi";
+import IstekDugmesi from "@/components/IstekDugmesi";
+import { bolumIstekleri, istekAnahtari } from "@/lib/icerikIstek";
 
 export const dynamic = "force-dynamic";
 
@@ -35,6 +37,10 @@ export default async function DersNotu({ params }: P) {
   const basliklar = hafta.not ? notBasliklari(hafta.not) : [];
   const dersHref = `/dersler/${bolum.id}/${ders.id}`;
   const haftaHref = (h: number) => `${dersHref}/hafta/${h}`;
+  const videoYok = !hafta.videolar?.length;
+  const videoIstegi = videoYok
+    ? (await bolumIstekleri(bolum.id, oturum.kullaniciId)).find((i) => i.anahtar === istekAnahtari({ tur: "video", bolumId: bolum.id, dersId: ders.id, dersAdi: ders.ad, hafta: no }))
+    : undefined;
 
   return (
     <div className="kapsayici py-10">
@@ -52,6 +58,12 @@ export default async function DersNotu({ params }: P) {
         <article className="kart min-w-0 p-6 sm:p-10">
           {/* Video notun başında: önce izle, sonra oku */}
           {hafta.videolar && hafta.videolar.length > 0 && <div className="mb-8 border-b border-mavi-100 pb-8"><DersVideolari videolar={hafta.videolar} /></div>}
+          {videoYok && (
+            <div className="mb-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-mavi-50 px-4 py-3">
+              <p className="text-sm text-slate-700"><b className="text-mavi-900">Bu konunun videosu yok.</b> İstersen konu anlatım videosunu hazırlayalım.</p>
+              <IstekDugmesi kucuk govde={{ tur: "video", dersId: ders.id, hafta: no }} istendi={videoIstegi?.benim ?? false} destek={videoIstegi?.destek ?? 0} metin="🎬 Videosunu iste" />
+            </div>
+          )}
           {hafta.not ? (
             <NotGosterici md={hafta.not} />
           ) : (

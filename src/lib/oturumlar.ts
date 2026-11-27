@@ -1,5 +1,6 @@
 import "server-only";
 import { sql } from "./db";
+import { bekleyenOturumlar } from "./dogrulamaKodu";
 
 /** Bir hesap aynı anda en fazla bu kadar cihazda açık kalabilir (yönetici hariç) */
 export const EN_FAZLA_CIHAZ = 2;
@@ -23,10 +24,12 @@ export async function oturumSiniriUygula(kullaniciId: string, yeniOturum: string
   if (!yeniOturum) return 0;
   const [r] = await sql()<{ rol: string }[]>`select rol from profiller where id = ${kullaniciId}`;
   if (r?.rol === "admin") return 0;
+  // Başka cihazda kodu henüz girilmemiş girişler sayılmaz ve kapatılmaz (süresi dolunca kendiliğinden kapanır)
+  const bekleyen = [...(await bekleyenOturumlar(kullaniciId))];
   const silinen = await sql()`
-    delete from auth.sessions where user_id = ${kullaniciId} and id <> ${yeniOturum}
+    delete from auth.sessions where user_id = ${kullaniciId} and id <> ${yeniOturum} and not (id = any(${bekleyen}::uuid[]))
       and id not in (
-        select id from auth.sessions where user_id = ${kullaniciId} and id <> ${yeniOturum}
+        select id from auth.sessions where user_id = ${kullaniciId} and id <> ${yeniOturum} and not (id = any(${bekleyen}::uuid[]))
         order by coalesce(refreshed_at::timestamptz, updated_at, created_at) desc limit ${Math.max(0, sinir - 1)}
       )
     returning id`;
@@ -66,7 +69,8 @@ export async function acikOturumlar(kullaniciId: string, mevcut: string | null):
     where s.user_id = ${kullaniciId} order by son desc`.catch(() => sql()<{ id: string; user_agent: string | null; created_at: Date; son: Date }[]>`
     select id, user_agent, created_at, coalesce(refreshed_at::timestamptz, updated_at, created_at) as son
     from auth.sessions where user_id = ${kullaniciId} order by son desc`);
-  return r.map((x) => ({ id: x.id, cihaz: cihazAdi(x.user_agent), son: x.son, ilk: x.created_at, buCihaz: x.id === mevcut }));
+  const bekleyen = await bekleyenOturumlar(kullaniciId);
+  return r.filter((x) => !bekleyen.has(x.id)).map((x) => ({ id: x.id, cihaz: cihazAdi(x.user_agent), son: x.son, ilk: x.created_at, buCihaz: x.id === mevcut }));
 }
 
 export async function digerOturumlariKapat(kullaniciId: string, mevcut: string): Promise<number> {

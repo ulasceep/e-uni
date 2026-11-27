@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
 import { dersKlasorunuYukle, eskiIcerigiKaldir, hazirDersleriListele } from "@/lib/icerikYukle";
+import { yayinlananIstekleriKapat } from "@/lib/icerikIstek";
 
 export const maxDuration = 60;
 
@@ -29,7 +30,9 @@ export async function POST(req: Request) {
   const klasor = istek.data.klasor;
   try {
     const yuklenen = await dersKlasorunuYukle(klasor);
-    return NextResponse.json({ tamam: true, yuklenen });
+    // Bu yüklemeyle yayına giren ders/video istekleri kapanır, isteyen öğrencilere haber gider
+    const istekKapanan = await yayinlananIstekleriKapat();
+    return NextResponse.json({ tamam: true, yuklenen, istekKapanan });
   } catch (e) {
     console.error(e);
     const mesaj = e instanceof Error ? e.message : String(e);

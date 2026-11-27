@@ -4,6 +4,8 @@ import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir } from "@/lib/d
 import { aiHazirMi } from "@/lib/ai";
 import { bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import HaftaSecici from "./HaftaSecici";
+import IstekDugmesi from "@/components/IstekDugmesi";
+import { bolumIstekleri, istekAnahtari } from "@/lib/icerikIstek";
 
 export const dynamic = "force-dynamic";
 
@@ -20,7 +22,8 @@ export default async function DersSayfasi({ params, searchParams }: P) {
   const oturum = await profilGerekli(`/dersler/${bolumId}/${dersId}`);
   const [bolum, ders] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id)) notFound();
-  const [mufredat, sayilar] = await Promise.all([mufredatGetir(ders.id), haftaSoruSayilari(ders.id)]);
+  const [mufredat, sayilar, istekler] = await Promise.all([mufredatGetir(ders.id), haftaSoruSayilari(ders.id), bolumIstekleri(bolum.id, oturum.kullaniciId)]);
+  const istek = istekler.find((i) => i.anahtar === istekAnahtari({ tur: "ders", bolumId: bolum.id, dersId: ders.id, dersAdi: ders.ad }));
   const soruluHaftalar = aiHazirMi() || !mufredat ? null : mufredat.haftalar.map((h) => h.hafta).filter((h) => (sayilar.get(h) ?? 0) > 0);
 
   return (
@@ -49,9 +52,14 @@ export default async function DersSayfasi({ params, searchParams }: P) {
           </>
         ) : (
           <div className="kart">
-            <p className="baslik text-xl">Haftalık müfredat henüz hazırlanmadı</p>
-            <p className="mt-1 text-slate-600">Yönetici bu dersin konu başlıklarından AI ile 14 haftalık müfredat oluşturduğunda burada görünecek.</p>
-            <p className="mt-5 text-sm font-semibold text-mavi-700">Dersin konu başlıkları</p>
+            <h2 className="baslik text-2xl">Bu dersin içerikleri henüz hazırlanmadı</h2>
+            <p className="mt-1 max-w-2xl text-slate-600">
+              İhtiyacın varsa “Bu dersi iste”ye bas. İsteğin bize ulaşır; haftalık konu anlatımlarını, soruları ve örnek sınavları hazırlayıp yükleriz, hazır olunca sana haber veririz.
+            </p>
+            <div className="mt-5">
+              <IstekDugmesi govde={{ tur: "ders", dersId: ders.id }} istendi={istek?.benim ?? false} destek={istek?.destek ?? 0} metin="📩 Bu dersi iste" />
+            </div>
+            <p className="mt-6 text-sm font-semibold text-mavi-700">Dersin konu başlıkları</p>
             <ul className="mt-2 flex flex-wrap gap-2">
               {ders.konuBasliklari.map((k) => <li key={k} className="rounded-full bg-mavi-100 px-3 py-1 text-sm text-mavi-800">{k}</li>)}
             </ul>

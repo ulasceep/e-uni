@@ -4,6 +4,9 @@ import Yol from "@/components/Yol";
 import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
 import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
+import { bolumIstekleri, DURUM_ADI, istekAnahtari } from "@/lib/icerikIstek";
+import IstekDugmesi from "@/components/IstekDugmesi";
+import DersIstekFormu from "@/components/DersIstekFormu";
 
 export const dynamic = "force-dynamic";
 
@@ -18,8 +21,11 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   const bolum = await bolumGetir(bolumId);
   if (!bolum || !bolumErisimi(oturum, bolum.id)) notFound();
 
-  const dersler = await bolumDersleri(bolum.id);
-  const hazir = await mufredatliDersIdleri();
+  const [dersler, hazir, istekler] = await Promise.all([bolumDersleri(bolum.id), mufredatliDersIdleri(), bolumIstekleri(bolum.id, oturum.kullaniciId)]);
+  const istekHaritasi = new Map(istekler.map((i) => [i.anahtar, i]));
+  const dersIstegi = (dersId: string, dersAdi: string) => istekHaritasi.get(istekAnahtari({ tur: "ders", bolumId: bolum.id, dersId, dersAdi }));
+  // Ders listesinde olmayan, öğrencilerin adını yazarak istediği dersler
+  const yazilanIstekler = istekler.filter((i) => i.tur === "ders" && !i.dersId);
 
   const gruplar = new Map<string, typeof dersler>();
   for (const d of dersler) {
@@ -40,10 +46,13 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
       )}
 
       {dersler.length === 0 && (
-        <div className="kart mt-8 text-center">
-          <p className="text-4xl">📚</p>
-          <p className="mt-2 text-lg font-bold">Bu bölümün ders listesi hazırlanıyor</p>
-          <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Dersler, konu anlatımları ve soru havuzları eklendikçe burada görünecek.</p>
+        <div className="kart mt-8">
+          <p className="text-4xl" aria-hidden>📚</p>
+          <h2 className="baslik mt-2 text-2xl">Bu bölümün dersleri isteğe göre hazırlanıyor</h2>
+          <p className="mt-1 max-w-2xl text-slate-600">
+            İhtiyacın olan dersin adını yaz ve “Dersi iste”ye bas. İsteğin bize ulaşır; dersi konu anlatımı ve sorularıyla hazırlayıp buraya yükleriz, hazır olunca sana haber veririz.
+          </p>
+          <div className="mt-5 max-w-2xl"><DersIstekFormu /></div>
         </div>
       )}
 
@@ -59,9 +68,11 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
                     <span className="font-semibold">{d.ad}</span>
                   </span>
                   {hazir.has(d.id) ? (
-                    <span className="shrink-0 etiket shrink-0 bg-nane text-nane-koyu">Müfredat hazır</span>
+                    <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>
+                  ) : dersIstegi(d.id, d.ad) ? (
+                    <span className="etiket shrink-0 bg-limon text-limon-koyu">{dersIstegi(d.id, d.ad)!.benim ? "İstedin" : `${dersIstegi(d.id, d.ad)!.destek} istek`}</span>
                   ) : (
-                    <span className="etiket shrink-0 bg-mavi-50 text-mavi-700">{d.konuBasliklari.length} konu</span>
+                    <span className="etiket shrink-0 bg-mavi-50 text-mavi-700">İstenebilir</span>
                   )}
                 </Link>
               </li>
@@ -69,6 +80,26 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
           </ul>
         </section>
       ))}
+
+      {(dersler.length > 0 || yazilanIstekler.length > 0) && (
+        <section className="mt-12" aria-labelledby="istekler-baslik">
+          <h2 id="istekler-baslik" className="baslik border-b-2 border-mavi-100 pb-2 text-xl">{dersler.length ? "Aradığın ders listede yok mu?" : "Bölümünden istenen dersler"}</h2>
+          {dersler.length > 0 && <div className="mt-4 max-w-2xl"><DersIstekFormu ornek="Seçmeli bir ders adı" /></div>}
+          {yazilanIstekler.length > 0 && (
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+              {yazilanIstekler.map((i) => (
+                <li key={i.anahtar} className="kart flex flex-col gap-3 p-4">
+                  <span className="flex items-start justify-between gap-2">
+                    <span className="font-semibold">{i.dersAdi}</span>
+                    <span className={`etiket shrink-0 ${i.durum === "yayinda" ? "bg-nane text-nane-koyu" : i.durum === "hazirlaniyor" ? "bg-lila text-lila-koyu" : "bg-limon text-limon-koyu"}`}>{DURUM_ADI[i.durum]}</span>
+                  </span>
+                  {i.durum !== "yayinda" && <IstekDugmesi kucuk govde={{ tur: "ders", dersAdi: i.dersAdi }} istendi={i.benim} destek={i.destek} metin="Ben de istiyorum" />}
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      )}
     </div>
   );
 }

@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 
 // Giriş gerektirmeyen sayfalar
 const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth", "/eposta-iptal", "/rehber"];
-const ACIK_API = ["/api/kayit", "/api/giris", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum", "/api/eposta-iptal"];
+const ACIK_API = ["/api/kayit", "/api/giris", "/api/giris/dogrula", "/api/giris/yeniden", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum", "/api/eposta-iptal"];
 // Tarayıcının kendiliğinden (çerez/şifre olmadan) istediği dosyalar ve zamanlanmış görevler.
 // Zamanlanmış görevler kendi gizli anahtarıyla (CRON_SECRET) korunur.
 const HER_ZAMAN_ACIK = ["/manifest.webmanifest", "/sw.js", "/robots.txt", "/sitemap.xml"];

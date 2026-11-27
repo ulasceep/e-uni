@@ -5,10 +5,11 @@ import { yeniCevaplar } from "./kampus";
 import { ogrenciDuyurulari } from "./duyurular";
 import { erisimVarMi, oturumGetir, type Oturum } from "./uyelik";
 import { kacGunSonra } from "./zaman";
+import { bekleyenIstekSayisi, yayinlananIsteklerim } from "./icerikIstek";
 
 export type Bildirim = {
   id: string;
-  tur: "sinav" | "plan" | "defter" | "uyelik" | "oneri" | "kampus" | "duyuru";
+  tur: "sinav" | "plan" | "defter" | "uyelik" | "oneri" | "kampus" | "duyuru" | "istek";
   aciliyet: "yuksek" | "orta" | "bilgi";
   baslik: string;
   aciklama: string;
@@ -39,6 +40,24 @@ export async function bildirimleriHesapla(oturum: Oturum): Promise<Bildirim[]> {
     liste.push({
       id: `kampus-${c.id}-${c.son}`, tur: "kampus", aciliyet: "orta",
       baslik: `Paylaşımına ${c.sayi} yeni cevap`, aciklama: `“${c.baslik.slice(0, 60)}”`, href: `/kampus/${c.id}`,
+    });
+  }
+  // Ders/video istekleri: öğrenciye "istediğin içerik yayında", yöneticiye bekleyen istek sayısı
+  const [yayinlanan, bekleyen] = await Promise.all([
+    yayinlananIsteklerim(oturum.kullaniciId).catch(() => []),
+    oturum.profil?.rol === "admin" ? bekleyenIstekSayisi().catch(() => ({ n: 0, son: null })) : Promise.resolve({ n: 0, son: null }),
+  ]);
+  for (const y of yayinlanan) {
+    liste.push({
+      id: `istek-${y.id}`, tur: "istek", aciliyet: "orta",
+      baslik: y.tur === "ders" ? `İstediğin ders yayında: ${y.dersAdi}` : `İstediğin video yayında: ${y.dersAdi} · ${y.hafta}. hafta`,
+      aciklama: y.tur === "ders" ? "Konu anlatımları ve sorular eklendi." : "Konu anlatım videosu eklendi.", href: y.href,
+    });
+  }
+  if (bekleyen.n > 0) {
+    liste.push({
+      id: `istek-bekleyen-${bekleyen.n}-${bekleyen.son ? new Date(bekleyen.son).getTime() : 0}`, tur: "istek", aciliyet: "orta",
+      baslik: `${bekleyen.n} bekleyen ders/video isteği`, aciklama: "Öğrencilerin istediği içerikleri gör.", href: "/admin/istekler",
     });
   }
   if (!erisimVarMi(oturum)) return sirala(liste);

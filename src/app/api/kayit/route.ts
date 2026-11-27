@@ -7,7 +7,8 @@ import { enFazlaSinif } from "@/lib/sinif";
 import { digerBolumMu, istekKaydet, ozelAdGecerliMi, universiteSorunu } from "@/lib/katalogIstek";
 import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
-import { NviHatasi, NviServisUyumsuz, nviAtlaniyorMu, nviDogrula, nviYabanciDogrula, tcGecerliMi, tcOzet, yabanciKimlikGecerliMi } from "@/lib/tc";
+import { NviHatasi, NviServisUyumsuz, nviDogrula, nviYabanciDogrula, tcGecerliMi, tcOzet, yabanciKimlikGecerliMi } from "@/lib/tc";
+import { DogrulamaHatasi, bekleyenKayit, ikiAdimAcikMi, kodGonder, koduKontrolEt, koduKullan, maskele, veriOzeti } from "@/lib/dogrulamaKodu";
 
 const yil = new Date().getFullYear();
 const isim = z.string().trim().min(2).max(60).regex(/^[\p{L}][\p{L} '.-]*$/u, "Geçersiz karakter");
@@ -37,6 +38,8 @@ const Kayit = z.object({
   dogumGun: z.number().int().min(1).max(31).optional(),
   dogumAy: z.number().int().min(1).max(12).optional(),
   bolumOzelAd: z.string().trim().max(120).optional(),
+  // 2. adım: e-postaya gelen 6 haneli kod (e-posta doğrulaması açıkken zorunlu)
+  kod: z.string().trim().regex(/^\d{6}$/).optional(),
 });
 
 const hata = (mesaj: string, status = 400) => NextResponse.json({ hata: mesaj }, { status });
@@ -81,14 +84,36 @@ async function kayitIsle(req: Request) {
     return hata(bolum.duzey === "onlisans" ? "Önlisans programlarında sınıf 1 veya 2 olabilir." : "Sınıfını kontrol et.");
   }
 
+  // Aynı kimlik numarasıyla ikinci hesap açılamaz (veritabanında da tekil anahtar var)
   const ozet = tcOzet(v.tc);
   const db = sql();
   const [var_] = await db`select 1 from profiller where tc_ozet = ${ozet}`;
-  if (var_) return hata(`Bu ${v.yabanci ? "kimlik numarası" : "T.C. Kimlik Numarası"} ile zaten bir hesap var. Giriş yapmayı dene.`, 409);
+  if (var_) return hata(`Bu ${v.yabanci ? "kimlik numarası" : "T.C. Kimlik Numarası"} ile zaten bir hesap var. Giriş yapmayı dene; şifreni unuttuysan “Şifremi unuttum”u kullan.`, 409);
+  const [epostaVar] = await db`select 1 from auth.users where lower(email) = ${v.eposta}`;
+  if (epostaVar) return hata("Bu e-posta ile zaten bir hesap var. Giriş yapmayı dene.", 409);
+
+  // E-posta doğrulaması: önce kimlik doğrulanır ve koda gider; hesap ancak kod doğru girilince açılır.
+  const ikiAdim = ikiAdimAcikMi();
+  const kimlikOzeti = veriOzeti({ tc: v.tc, ad: v.ad, soyad: v.soyad, yil: v.dogumYili, gun: v.dogumGun ?? null, ay: v.dogumAy ?? null, yabanci: v.yabanci, eposta: v.eposta });
+  let kimlikInceleme = false;
+  let kimlikDogrulandi = false;
+  if (ikiAdim && v.kod) {
+    try {
+      const k = await koduKontrolEt("kayit", v.eposta, v.kod);
+      if (k.veriOzet !== kimlikOzeti) return hata("Kimlik bilgilerin kod istendikten sonra değişmiş. Yeni kod iste.", 409);
+      kimlikInceleme = k.kimlikInceleme;
+      kimlikDogrulandi = true; // kimlik, kod gönderilmeden önce NVİ'de doğrulandı
+    } catch (e) {
+      if (e instanceof DogrulamaHatasi) return hata(e.message, e.durum);
+      throw e;
+    }
+  } else if (ikiAdim) {
+    const b = await bekleyenKayit(v.eposta, kimlikOzeti);
+    if (b) { kimlikInceleme = b.kimlikInceleme; kimlikDogrulandi = true; }
+  }
 
   // Yabancı kimlik servisi beklenmedik yanıt verirse kayıt engellenmez, yönetici kontrolüne düşer
-  let kimlikInceleme = false;
-  if (!nviAtlaniyorMu()) try {
+  if (!kimlikDogrulandi) try {
     const dogru = v.yabanci
       ? await nviYabanciDogrula({ kimlikNo: v.tc, ad: v.ad, soyad: v.soyad, gun: v.dogumGun!, ay: v.dogumAy!, yil: v.dogumYili })
       : await nviDogrula({ tc: v.tc, ad: v.ad, soyad: v.soyad, dogumYili: v.dogumYili });
@@ -101,6 +126,17 @@ async function kayitIsle(req: Request) {
     if (e instanceof NviServisUyumsuz) { console.error(e.message); kimlikInceleme = true; }
     else if (e instanceof NviHatasi) return hata(e.message, 503);
     else throw e;
+  }
+
+  if (ikiAdim && !v.kod) {
+    if (!(await hizSinirlari([["kod-eposta", v.eposta, 6, 900], ["kod-ip", istemciIp(req), 30, 900]]))) return hata(COK_DENEME, 429);
+    try {
+      const { bekleme } = await kodGonder({ amac: "kayit", eposta: v.eposta, veriOzet: kimlikOzeti, kimlikInceleme });
+      return NextResponse.json({ durum: "kod", eposta: maskele(v.eposta), bekleme });
+    } catch (e) {
+      if (e instanceof DogrulamaHatasi) return hata(e.message, e.durum);
+      throw e;
+    }
   }
 
   const supabase = await supabaseSunucu();
@@ -142,6 +178,20 @@ async function kayitIsle(req: Request) {
     return hata("Kayıt şu an tamamlanamadı, tekrar dene.", 500);
   }
 
-  if (data.session) await cihazKaydet(kullaniciId, belirtectenOturum(data.session.access_token), req.headers.get("user-agent")).catch(() => undefined);
-  return NextResponse.json({ durum: data.session ? "giris" : "eposta" });
+  let oturum = data.session;
+  if (ikiAdim) {
+    await koduKullan("kayit", v.eposta).catch(() => undefined);
+    // E-posta adresi kodla doğrulandı: Supabase'in ayrıca onay bağlantısı beklemesine gerek yok
+    if (!oturum) {
+      try {
+        await db`update auth.users set email_confirmed_at = coalesce(email_confirmed_at, now()) where id = ${kullaniciId}`;
+        const g = await supabase.auth.signInWithPassword({ email: v.eposta, password: v.sifre });
+        oturum = g.data.session;
+      } catch (e) {
+        console.error("kayıt sonrası giriş:", e);
+      }
+    }
+  }
+  if (oturum) await cihazKaydet(kullaniciId, belirtectenOturum(oturum.access_token), req.headers.get("user-agent")).catch(() => undefined);
+  return NextResponse.json({ durum: oturum ? "giris" : "eposta" });
 }

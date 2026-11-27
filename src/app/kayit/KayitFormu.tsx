@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
+import KodAdimi from "@/components/KodAdimi";
 import AramaliSecim from "@/components/AramaliSecim";
 import { kaynakAl } from "@/lib/kaynakIstemci";
 import { enFazlaSinif } from "@/lib/sinif";
@@ -22,6 +23,8 @@ export default function KayitFormu({ bolumler, universiteler }: {
   const [hata, setHata] = useState("");
   const [bekle, setBekle] = useState(false);
   const [epostaGonderildi, setEpostaGonderildi] = useState(false);
+  // E-posta doğrulaması: form gönderilince koda geçilir, hesap kod doğru girilince açılır
+  const [kodAdimi, setKodAdimi] = useState<null | { maskeli: string; bekleme: number }>(null);
   // "Listede yok" seçenekleri: kimse kayıt dışında kalmasın
   const [uniOzel, setUniOzel] = useState(false);
   const [bolumOzel, setBolumOzel] = useState<null | { ad: string; duzey: "lisans" | "onlisans" }>(null);
@@ -50,6 +53,14 @@ export default function KayitFormu({ bolumler, universiteler }: {
     if (bolumOzel ? bolumOzel.ad.trim().length < 3 : !f.bolumId) return setHata(bolumOzel ? "Bölümünün adını yaz." : "Bölümünü listeden seç.");
     if (!f.kvkk) return setHata("Devam etmek için KVKK aydınlatma metnini onaylamalısın.");
     setBekle(true);
+    const { r, j } = await kayitIstegi();
+    setBekle(false);
+    if (!r.ok) return setHata(j.hata ?? "Kayıt yapılamadı.");
+    sonuc(j);
+  }
+
+  /** Aynı form bilgileri hem kod istemek (kod yok) hem hesabı açmak (kodla) için gönderilir */
+  async function kayitIstegi(kod?: string) {
     const r = await fetch("/api/kayit", {
       method: "POST",
       headers: { "content-type": "application/json" },
@@ -59,13 +70,36 @@ export default function KayitFormu({ bolumler, universiteler }: {
         yabanci, ...(yabanci ? { dogumGun: Number(f.dogumGun), dogumAy: Number(f.dogumAy) } : {}),
         universite: f.universite.trim(), universiteOzel: uniOzel, sinif: Number(f.sinif), kvkk: f.kvkk,
         bolumId: bolumOzel ? `diger-${bolumOzel.duzey}` : f.bolumId, bolumOzelAd: bolumOzel?.ad.trim(),
+        ...(kod ? { kod } : {}),
       }),
     });
     const j = await r.json().catch(() => ({ hata: "Sunucu yanıtı okunamadı." }));
-    setBekle(false);
-    if (!r.ok) return setHata(j.hata ?? "Kayıt yapılamadı.");
-    if (j.durum === "giris") window.location.assign("/uyelik");
+    return { r, j };
+  }
+
+  function sonuc(j: { durum?: string; eposta?: string; bekleme?: number }) {
+    if (j.durum === "kod") setKodAdimi({ maskeli: j.eposta ?? f.eposta, bekleme: j.bekleme ?? 60 });
+    else if (j.durum === "giris") window.location.assign("/uyelik");
     else setEpostaGonderildi(true);
+  }
+
+  if (kodAdimi) {
+    return (
+      <KodAdimi
+        amac="kayit" eposta={kodAdimi.maskeli} ilkBekleme={kodAdimi.bekleme}
+        dogrula={async (kod) => {
+          const { r, j } = await kayitIstegi(kod);
+          if (r.ok) { sonuc(j); return null; }
+          if (r.status === 410 || r.status === 429 || r.status === 409) { setKodAdimi(null); setHata(j.hata ?? "Yeni kod iste."); return null; }
+          return j.hata ?? "Kod doğrulanamadı.";
+        }}
+        yenidenGonder={async () => {
+          const { r, j } = await kayitIstegi();
+          return r.ok ? { bekleme: j.bekleme } : { hata: j.hata ?? "Kod gönderilemedi." };
+        }}
+        geri={() => { setKodAdimi(null); setHata(""); }}
+      />
+    );
   }
 
   if (epostaGonderildi) {

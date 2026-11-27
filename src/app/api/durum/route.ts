@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { sql } from "@/lib/db";
 import { adminDogrula } from "@/lib/admin";
 import { eksikAyarlar } from "@/lib/siteAyarlari";
+import { nviDogrula } from "@/lib/tc";
 
 export const dynamic = "force-dynamic";
 
@@ -17,12 +18,22 @@ export async function GET() {
 
   // 1) Ortam değişkenleri
   satir.push("— Vercel değişkenleri —");
-  const ad = ["NEXT_PUBLIC_SUPABASE_URL", "NEXT_PUBLIC_SUPABASE_ANON_KEY", "DATABASE_URL", "TC_GIZLI_ANAHTAR", "SITE_SIFRESI", "NVI_DOGRULAMA"];
+  const ad = ["NEXT_PUBLIC_SUPABASE_URL", "NEXT_PUBLIC_SUPABASE_ANON_KEY", "DATABASE_URL", "TC_GIZLI_ANAHTAR", "SITE_SIFRESI", "RESEND_API_KEY", "EPOSTA_GONDEREN"];
   for (const a of ad) (process.env[a] ? ok : no)(`${a} ${process.env[a] ? "tanımlı" : "TANIMLI DEĞİL"}`);
   const tc = process.env.TC_GIZLI_ANAHTAR ?? "";
   if (tc && tc.length < 32) no(`TC_GIZLI_ANAHTAR ${tc.length} karakter; en az 32 olmalı`);
   else if (tc) ok(`TC_GIZLI_ANAHTAR uzunluğu yeterli (${tc.length})`);
-  if (process.env.NVI_DOGRULAMA && process.env.NVI_DOGRULAMA !== "kapali") no(`NVI_DOGRULAMA değeri "kapali" olmalı`);
+  if (process.env.NVI_DOGRULAMA) no("NVI_DOGRULAMA artık kullanılmıyor (kimlik doğrulaması her zaman açık); Vercel'den silebilirsiniz");
+  if (!(process.env.RESEND_API_KEY && process.env.EPOSTA_GONDEREN)) no("E-posta gönderimi kurulmadı: kayıt ve girişte e-posta kodu İSTENMİYOR");
+  else ok("E-posta kodlu kayıt/giriş açık");
+
+  // NVİ kimlik servisi erişimi (geçerli biçimde ama gerçek olmayan bir kimlikle sorgu: "false" dönmesi erişimin çalıştığını gösterir)
+  try {
+    await nviDogrula({ tc: "10000000146", ad: "DENEME", soyad: "DENEME", dogumYili: 1990 });
+    ok("NVİ kimlik doğrulama servisine erişiliyor");
+  } catch (e) {
+    no(`NVİ kimlik doğrulama servisine erişilemiyor: ${(e as Error).message}`);
+  }
 
   const supaUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").trim();
   if (supaUrl && !/^https:\/\/[a-z0-9]+\.supabase\.co\/?$/.test(supaUrl)) no("NEXT_PUBLIC_SUPABASE_URL biçimi beklenenden farklı (https://xxxx.supabase.co olmalı)");
