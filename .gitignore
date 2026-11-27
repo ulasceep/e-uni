@@ -43,3 +43,6 @@ onizleme-*.png
 .veri/
 demo/
 !.env.example
+
+# Tanıtım videoları (büyük dosyalar; depoya girmez)
+/tanitim/
