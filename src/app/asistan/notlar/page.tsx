@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { aiHazirMi } from "@/lib/ai";
 import { bolumDersleri } from "@/lib/depo";
+import { ogrencininDersleri } from "@/lib/okulMufredati";
 import { aylikKullanim, notlariListele, type KisiselNot } from "@/lib/notAsistani";
 import { uyelikGerekli } from "@/lib/uyelik";
 import { goreceliGun } from "@/lib/zaman";
@@ -23,7 +24,7 @@ export default async function NotlarSayfasi() {
   const [notlar, kullanim, dersler] = await Promise.all([
     notlariListele(oturum.kullaniciId),
     aylikKullanim(oturum.kullaniciId),
-    bolumDersleri(oturum.profil.bolumId),
+    bolumDersleri(oturum.profil.bolumId).then((l) => ogrencininDersleri(oturum.profil, l)),
   ]);
   const dersAdi = new Map(dersler.map((d) => [d.id, d.ad]));
 

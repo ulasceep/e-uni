@@ -1,6 +1,7 @@
 import "server-only";
 import { sql } from "./db";
 import { bolumDersleri, tumDersler } from "./depo";
+import { ogrencininDersleri } from "./okulMufredati";
 import type { Profil } from "./uyelik";
 
 export type KampusTuru = "soru" | "sinav" | "not";
@@ -137,7 +138,8 @@ export async function gonderiGetir(id: string, izleyen: string, profil: Profil):
 
 /** Öğrencinin paylaşım yapabileceği kanallar: bölüm geneli + bölümünün dersleri */
 export async function kanallar(profil: Profil): Promise<{ id: string; ad: string; kod?: string; sinif?: number }[]> {
-  const dersler = await bolumDersleri(profil.bolumId);
+  // Öğrencinin okul planı varsa yalnızca okulundaki dersler, okulun kendi kod/adıyla
+  const dersler = await ogrencininDersleri(profil, await bolumDersleri(profil.bolumId));
   return [{ id: "genel", ad: "Bölüm geneli" }, ...dersler.map((d) => ({ id: d.id, ad: d.ad, kod: d.kod, sinif: d.sinif }))];
 }
 

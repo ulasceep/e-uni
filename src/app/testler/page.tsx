@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import Yol from "@/components/Yol";
 import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir, mufredatliDersIdleri, tumBolumler, tumDersler } from "@/lib/depo";
-import { bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
+import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
+import { ogrencininDersleri } from "@/lib/okulMufredati";
 import { aiHazirMi } from "@/lib/ai";
 import SinavKurulum from "./SinavKurulum";
 
@@ -49,7 +50,8 @@ export default async function TestlerSayfasi({ searchParams }: P) {
   // Ders seçilmemişse: müfredatı hazır dersleri listele
   const [bolumler, dersler] = await Promise.all([tumBolumler(), tumDersler()]);
   const hazirIdler = await mufredatliDersIdleri();
-  const hazirDersler = dersler.filter((d) => hazirIdler.has(d.id) && bolumErisimi(oturum, d.bolumId));
+  const erisilen = adminMi(oturum) ? dersler : await ogrencininDersleri(oturum.profil, dersler.filter((d) => d.bolumId === oturum.profil.bolumId));
+  const hazirDersler = erisilen.filter((d) => hazirIdler.has(d.id) && bolumErisimi(oturum, d.bolumId));
 
   return (
     <div className="kapsayici py-12">

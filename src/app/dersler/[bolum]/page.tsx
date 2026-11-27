@@ -7,6 +7,7 @@ import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
 import { bolumIstekleri, DURUM_ADI, istekAnahtari } from "@/lib/icerikIstek";
 import IstekDugmesi from "@/components/IstekDugmesi";
 import DersIstekFormu from "@/components/DersIstekFormu";
+import { ogrencininPlani, yariyilDonem, yariyilSinif } from "@/lib/okulMufredati";
 
 export const dynamic = "force-dynamic";
 
@@ -21,14 +22,20 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   const bolum = await bolumGetir(bolumId);
   if (!bolum || !bolumErisimi(oturum, bolum.id)) notFound();
 
-  const [dersler, hazir, istekler] = await Promise.all([bolumDersleri(bolum.id), mufredatliDersIdleri(), bolumIstekleri(bolum.id, oturum.kullaniciId)]);
+  const [dersler, hazir, istekler, okul] = await Promise.all([
+    bolumDersleri(bolum.id), mufredatliDersIdleri(), bolumIstekleri(bolum.id, oturum.kullaniciId),
+    // Öğrencinin kendi üniversitesinin ders planı (yönetici genel listeyi görür)
+    !adminMi(oturum) && oturum.profil.bolumId === bolum.id ? ogrencininPlani(oturum.profil) : Promise.resolve(null),
+  ]);
   const istekHaritasi = new Map(istekler.map((i) => [i.anahtar, i]));
   const dersIstegi = (dersId: string, dersAdi: string) => istekHaritasi.get(istekAnahtari({ tur: "ders", bolumId: bolum.id, dersId, dersAdi }));
   // Ders listesinde olmayan, öğrencilerin adını yazarak istediği dersler
-  const yazilanIstekler = istekler.filter((i) => i.tur === "ders" && !i.dersId);
+  // (okul planındaki dersler kendi satırlarında gösterildiği için burada tekrar edilmez)
+  const plandakiAnahtarlar = new Set((okul?.dersler ?? []).map((d) => istekAnahtari({ tur: "ders", bolumId: bolum.id, dersAdi: d.ad })));
+  const yazilanIstekler = istekler.filter((i) => i.tur === "ders" && !i.dersId && !plandakiAnahtarlar.has(i.anahtar));
 
   const gruplar = new Map<string, typeof dersler>();
-  for (const d of dersler) {
+  for (const d of okul ? [] : dersler) {
     const anahtar = `${d.sinif}. Sınıf · ${d.donem}`;
     gruplar.set(anahtar, [...(gruplar.get(anahtar) ?? []), d]);
   }
@@ -55,6 +62,42 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
           <div className="mt-5 max-w-2xl"><DersIstekFormu /></div>
         </div>
       )}
+
+      {okul && (
+        <p className="mt-2 text-sm text-slate-600">
+          <b className="text-slate-800">{okul.plan.universite}</b> ders planı{okul.plan.plan ? ` (${okul.plan.plan})` : ""} ·{" "}
+          <a href={okul.plan.kaynak} target="_blank" rel="noopener noreferrer" className="font-semibold text-mavi-700 underline">okulun resmi ders planı</a>
+        </p>
+      )}
+      {okul && [...new Set(okul.dersler.map((d) => d.yy))].sort((a, b) => a - b).map((yy) => (
+        <section key={yy} className="mt-10">
+          <h2 className="baslik border-b-2 border-mavi-100 pb-2 text-xl">{yariyilSinif(yy)}. Sınıf · {yariyilDonem(yy)} <span className="text-base font-semibold text-slate-500">({yy}. yarıyıl)</span></h2>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {okul.dersler.filter((d) => d.yy === yy).map((d) => {
+              const ust = <span className="block text-xs font-semibold text-slate-600">{d.kod}{d.tur === "S" ? " · Seçmeli" : ""}</span>;
+              if (d.ders) {
+                return (
+                  <li key={`${d.kod}-${d.ad}`}>
+                    <Link href={`/dersler/${bolum.id}/${d.ders.id}`} className="kart flex h-full items-center justify-between gap-3 p-4 transition hover:shadow-kabarik">
+                      <span>{ust}<span className="font-semibold">{d.ad}</span></span>
+                      {hazir.has(d.ders.id) ? <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>
+                        : dersIstegi(d.ders.id, d.ders.ad) ? <span className="etiket shrink-0 bg-limon text-limon-koyu">{dersIstegi(d.ders.id, d.ders.ad)!.benim ? "İstedin" : `${dersIstegi(d.ders.id, d.ders.ad)!.destek} istek`}</span> : null}
+                    </Link>
+                  </li>
+                );
+              }
+              // Sitede henüz karşılığı olmayan ders: adıyla istenebilir
+              const istek = istekHaritasi.get(istekAnahtari({ tur: "ders", bolumId: bolum.id, dersAdi: d.ad }));
+              return (
+                <li key={`${d.kod}-${d.ad}`} className="kart flex h-full flex-col justify-between gap-3 p-4">
+                  <span>{ust}<span className="font-semibold">{d.ad}</span></span>
+                  {istek?.durum !== "yayinda" && <IstekDugmesi kucuk govde={{ tur: "ders", dersAdi: d.ad }} istendi={istek?.benim ?? false} destek={istek?.destek ?? 0} metin="Bu dersi iste" />}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
 
       {[...gruplar.entries()].map(([grup, liste]) => (
         <section key={grup} className="mt-10">

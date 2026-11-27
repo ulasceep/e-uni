@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { mufredatGetir, mufredatliDersIdleri, tumDersler } from "@/lib/depo";
 import { SINAV_TURLERI, planOlustur } from "@/lib/calismaPlani";
-import { bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
+import { adminMi, bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
+import { ogrencininDersleri } from "@/lib/okulMufredati";
 import { gunAdi, trGun, trSaat } from "@/lib/zaman";
 import BildirimIzni from "@/components/BildirimIzni";
 import { GorevSatiri, SinavEkleFormu, SinavSilDugmesi } from "./Bilesenler";
@@ -27,8 +28,9 @@ export default async function TakvimSayfasi() {
   const oturum = await uyelikGerekli("/takvim");
   const bugun = trGun();
   const [plan, dersler, hazirIdler] = await Promise.all([planOlustur(oturum.kullaniciId), tumDersler(), mufredatliDersIdleri()]);
+  const erisilen = adminMi(oturum) ? dersler : await ogrencininDersleri(oturum.profil, dersler.filter((d) => d.bolumId === oturum.profil.bolumId));
   const secenekDersler = await Promise.all(
-    dersler
+    erisilen
       .filter((d) => hazirIdler.has(d.id) && bolumErisimi(oturum, d.bolumId))
       .sort((a, b) => a.sinif - b.sinif || a.kod.localeCompare(b.kod))
       .map(async (d) => ({ id: d.id, ad: d.ad, kod: d.kod, haftalar: ((await mufredatGetir(d.id))?.haftalar ?? []).map((h) => ({ hafta: h.hafta, baslik: h.baslik })) })),
