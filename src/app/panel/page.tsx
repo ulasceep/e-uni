@@ -7,6 +7,7 @@ import { analizEt } from "@/lib/asistan";
 import OneriKartlari from "@/components/asistan/OneriKartlari";
 import { SINAV_TURLERI, planOlustur } from "@/lib/calismaPlani";
 import { defterOzeti } from "@/lib/yanlisDefteri";
+import { trGun } from "@/lib/zaman";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Ana sayfam · e-üni" };
@@ -33,12 +34,32 @@ export default async function PanelSayfasi() {
   for (const { s, p } of puanlar) dersBazli.set(s.dersId, [...(dersBazli.get(s.dersId) ?? []), p]);
 
   const u = oturum.uyelik;
+
+  // "Sıradaki adımın": öğrencinin şu an yapması gereken tek şey (karar yorgunluğu olmasın)
+  const yarim = sinavlar.find((s) => s.durum !== "bitti" && new Date(s.bitis).getTime() > Date.now());
+  const bugunGorev = plan?.gunler.find((g) => g.gun === trGun())?.gorevler.find((g) => !g.tamam);
+  const bolumHref = oturum.profil ? `/dersler/${oturum.profil.bolumId}` : "/dersler";
+  const siradakiAdim: { ust: string; baslik: string; aciklama: string; href: string; dugme: string } =
+    yarim ? { ust: "Yarım kalan sınav", baslik: `${dersAdi.get(yarim.dersId)?.ad ?? "Sınav"} · ${yarim.soruIdleri.length} soru`, aciklama: "Süre dolmadan kaldığın yerden devam et.", href: `/sinav/${yarim.id}`, dugme: "Sınava dön" }
+    : bugunGorev ? { ust: "Bugünün sıradaki görevi", baslik: bugunGorev.baslik, aciklama: `${bugunGorev.dersAdi} · ~${bugunGorev.sureDk} dk · ${bugunGorev.aciklama}`, href: bugunGorev.href, dugme: "Başla" }
+    : !erisim && !adminMi(oturum) ? { ust: "Ücretsiz deneme", baslik: "Derslerinin 1. haftasını ücretsiz çalış", aciklama: "Konu anlatımını oku, haftanın testini çöz; beğenirsen üyeliğe geç.", href: bolumHref, dugme: "Derslerime git" }
+    : plan && plan.sinavlar.length === 0 ? { ust: "Planını kuralım", baslik: "Sınav tarihlerini ekle", aciklama: "Vize ve finallerine göre her gün ne çalışacağını senin için planlayalım.", href: "/takvim", dugme: "Tarih ekle" }
+    : { ust: "Çalışmaya devam", baslik: "Kısa bir test çöz", aciklama: "Haftalarını seç, zorluğu belirle; anında puan ve açıklama.", href: "/testler", dugme: "Test oluştur" };
   const kalanGun = u.bitis ? Math.max(0, Math.ceil((new Date(u.bitis).getTime() - Date.now()) / 86_400_000)) : 0;
 
   return (
     <div className="kapsayici py-12">
       <h1 className="baslik text-4xl">Merhaba{oturum.profil ? `, ${oturum.profil.ad}` : ""} 👋</h1>
       <p className="mt-1 text-slate-600">{bolum?.ad}{oturum.profil ? ` · ${oturum.profil.sinif}. sınıf · ${oturum.profil.universite}` : ""}</p>
+
+      <Link href={siradakiAdim.href} className="group mt-6 flex flex-col gap-4 rounded-3xl bg-gradient-to-br from-[#1d5fa8] to-[#5b47c7] p-6 text-white shadow-kabarik transition hover:-translate-y-0.5 sm:flex-row sm:items-center sm:justify-between">
+        <span className="min-w-0">
+          <span className="block text-xs font-bold uppercase tracking-wider text-white/80">Sıradaki adımın · {siradakiAdim.ust}</span>
+          <span className="mt-1 block text-xl font-extrabold sm:text-2xl">{siradakiAdim.baslik}</span>
+          <span className="mt-1 block text-sm text-white/90">{siradakiAdim.aciklama}</span>
+        </span>
+        <span className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-yuzey px-6 py-2.5 font-bold text-mavi-800 transition group-hover:translate-x-0.5 sm:self-auto">{siradakiAdim.dugme} →</span>
+      </Link>
 
       <div className="mt-8 grid gap-5 md:grid-cols-3">
         <div className={`kart border-none ${u.aktif || adminMi(oturum) ? "bg-nane" : "bg-limon"}`}>

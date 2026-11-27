@@ -1,26 +1,38 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { akisGetir, kanallar, KAMPUS_TURLERI, type KampusTuru } from "@/lib/kampus";
+import { akisGetir, kampusNabzi, kanallar, KAMPUS_TURLERI, type KampusTuru } from "@/lib/kampus";
+import { bolumGetir } from "@/lib/depo";
 import { girisGerekli } from "@/lib/uyelik";
 import { DersSecici } from "./Bilesenler";
-import GonderiKarti from "./GonderiKarti";
+import GonderiKarti, { Avatar } from "./GonderiKarti";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Kampüs · e-üni" };
 
 type Parametre = { ders?: string; tur?: string; sirala?: string; sayfa?: string };
 
+/** "Yıldız Teknik Üniversitesi" → "YTÜ" (kapaktaki okul rozeti) */
+function okulKisaltmasi(ad: string): string {
+  const kelimeler = ad.replace(/[()]/g, " ").split(/\s+/).filter((k) => k && !/^(ve|ile)$/i.test(k));
+  const harfler = kelimeler.map((k) => k[0]).join("").toLocaleUpperCase("tr-TR");
+  return harfler.slice(0, 4) || "Ü";
+}
+
 export default async function KampusSayfasi({ searchParams }: { searchParams: Promise<Parametre> }) {
   const o = await girisGerekli("/kampus");
   if (!o.profil) redirect("/giris?hata=profil");
+  const profil = o.profil;
   const q = await searchParams;
-  const liste = await kanallar(o.profil);
-  const dersId = q.ders && (q.ders === "genel" || liste.some((k) => k.id === q.ders) || o.profil.rol === "admin") ? q.ders : null;
+  const [liste, bolum] = await Promise.all([kanallar(profil), bolumGetir(profil.bolumId)]);
+  const dersId = q.ders && (q.ders === "genel" || liste.some((k) => k.id === q.ders) || profil.rol === "admin") ? q.ders : null;
   const tur = q.tur && q.tur in KAMPUS_TURLERI ? (q.tur as KampusTuru) : null;
   const sirala = q.sirala === "puan" ? "puan" : "yeni";
   const sayfa = Math.max(1, Math.min(50, Number(q.sayfa) || 1));
-  const { gonderiler, dahaVar } = await akisGetir(o.profil, o.kullaniciId, { dersId, tur, sirala, sayfa });
+  const [{ gonderiler, dahaVar }, nabiz] = await Promise.all([
+    akisGetir(profil, o.kullaniciId, { dersId, tur, sirala, sayfa }),
+    kampusNabzi(profil).catch(() => null),
+  ]);
 
   // Filtre bağlantıları: değişen parametre dışındakiler korunur
   const adres = (degisen: Partial<Parametre>) => {
@@ -31,68 +43,118 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
   };
   const mevcut = new URLSearchParams(Object.entries({ tur, sirala: sirala === "puan" ? "puan" : null }).filter(([, v]) => v) as [string, string][]).toString();
   const secili = liste.find((k) => k.id === dersId);
-  const cip = (etkin: boolean) => `shrink-0 rounded-full px-3.5 py-1.5 text-sm font-bold transition ${etkin ? "bg-dugme text-white" : "bg-yuzey text-slate-600 shadow-kart hover:text-mavi-700"}`;
+  const kanalAdi = new Map(liste.map((k) => [k.id, k.kod ? `${k.kod} · ${k.ad}` : k.ad]));
+  const ilkAd = profil.ad.split(/\s+/)[0];
+  const benimAdim = `${ilkAd} ${profil.soyad.slice(0, 1)}.`;
+  const yeniHref = (t?: KampusTuru) => {
+    const p = new URLSearchParams();
+    if (dersId) p.set("ders", dersId);
+    if (t) p.set("tur", t);
+    return `/kampus/yeni${p.size ? `?${p}` : ""}`;
+  };
+  const sekme = (etkin: boolean) =>
+    `shrink-0 border-b-[3px] px-1 pb-3 pt-1 text-sm font-bold transition ${etkin ? "border-mavi-600 text-mavi-800" : "border-transparent text-slate-600 hover:text-mavi-700"}`;
+  const kanal = (etkin: boolean) =>
+    `flex items-center gap-2 rounded-xl px-3 py-2 text-sm transition ${etkin ? "bg-mavi-100 font-bold text-mavi-800" : "text-slate-700 hover:bg-mavi-50"}`;
 
   return (
-    <div className="kapsayici py-12">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div className="min-w-0">
-          <span className="etiket bg-lila text-lila-koyu">🏛 Kampüs</span>
-          <h1 className="baslik mt-3 text-3xl sm:text-4xl">{o.profil.universite}</h1>
-          <p className="mt-1 max-w-2xl text-slate-600">Okulundaki öğrencilerle soru sor, sınav deneyimlerini paylaş; en faydalı paylaşımları yıldızlarla öne çıkarın.</p>
+    <div className="kapsayici py-8 sm:py-10">
+      {/* ============ Kampüs kapağı ============ */}
+      <section className="kart overflow-hidden p-0" aria-labelledby="kampus-baslik">
+        <div className="relative h-28 bg-gradient-to-br from-[#1d5fa8] via-[#2f6fd0] to-[#6a4fd6] sm:h-36">
+          <div aria-hidden className="nokta-izgara absolute inset-0 opacity-30" />
+          <p className="absolute right-4 top-4 rounded-full bg-white/15 px-3 py-1 text-xs font-bold text-white backdrop-blur">🏛 Yalnızca okulundaki öğrenciler görür</p>
         </div>
-        <Link href={`/kampus/yeni${dersId ? `?ders=${dersId}` : ""}`} className="btn-ana">＋ Paylaş</Link>
-      </div>
+        <div className="relative px-5 pb-1 sm:px-8">
+          {/* Yalnızca okul rozeti kapağın üstüne taşar; ad ve bölüm beyaz alanda kalır */}
+          <div className="flex items-end justify-between gap-4">
+            <span aria-hidden className="-mt-10 grid h-20 w-20 shrink-0 place-items-center rounded-3xl border-4 border-yuzey bg-yuzey text-xl font-extrabold tracking-tight text-mavi-700 shadow-kabarik sm:-mt-12 sm:h-24 sm:w-24 sm:text-2xl">
+              {okulKisaltmasi(profil.universite)}
+            </span>
+            <Link href={yeniHref()} className="btn-ana mt-3">＋ Paylaş</Link>
+          </div>
+          <div className="mt-3 min-w-0">
+            <h1 id="kampus-baslik" className="baslik text-2xl sm:text-3xl">{profil.universite}</h1>
+            <p className="text-sm font-semibold text-slate-600">{bolum?.ad ?? "Bölümün"} · Kampüs</p>
+          </div>
+          {nabiz && (
+            <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm text-slate-600">
+              <span><b className="text-slate-800">{nabiz.uye}</b> öğrenci</span>
+              <span><b className="text-slate-800">{nabiz.paylasim}</b> paylaşım</span>
+              <span><b className="text-slate-800">{nabiz.katilan}</b> kişi katkı verdi</span>
+              {nabiz.buHafta > 0 && <span className="font-semibold text-seftali-koyu">Bu hafta {nabiz.buHafta} yeni paylaşım</span>}
+            </p>
+          )}
+          <nav aria-label="Paylaşım türü" className="-mx-1 mt-4 flex gap-6 overflow-x-auto px-1">
+            <Link href={adres({ tur: undefined, sayfa: undefined })} aria-current={!tur ? "page" : undefined} className={sekme(!tur)}>Akış</Link>
+            {(Object.keys(KAMPUS_TURLERI) as KampusTuru[]).map((t) => (
+              <Link key={t} href={adres({ tur: t, sayfa: undefined })} aria-current={tur === t ? "page" : undefined} className={sekme(tur === t)}>{KAMPUS_TURLERI[t].ikon} {KAMPUS_TURLERI[t].cogul}</Link>
+            ))}
+          </nav>
+        </div>
+      </section>
 
-      <div className="mt-8 grid gap-8 lg:grid-cols-[280px_minmax(0,1fr)]">
-        <aside className="space-y-5">
-          <div className="kart p-4">
+      <div className="mt-6 grid gap-6 lg:grid-cols-[240px_minmax(0,1fr)] xl:grid-cols-[240px_minmax(0,1fr)_280px]">
+        {/* ============ Kanallar ============ */}
+        <aside className="min-w-0 space-y-4" aria-label="Ders kanalları">
+          <div className="kart p-4 lg:hidden">
             <DersSecici kanallar={liste.map((k) => ({ id: k.id, ad: k.kod ? `${k.kod} · ${k.ad}` : k.ad, etiket: k.sinif ? `${k.sinif}. sınıf` : undefined }))} secili={dersId ?? "tumu"} parametreler={mevcut} />
-            {liste.length <= 1 && <p className="mt-2 text-xs text-slate-500">Bölümünün ders listesi hazırlanıyor; şimdilik bölüm genelinde paylaşım yapabilirsin.</p>}
           </div>
-          <div className="kart hidden p-4 text-sm text-slate-600 lg:block">
-            <p className="font-bold text-mavi-900">Kampüs kuralları</p>
-            <ul className="mt-2 list-disc space-y-1 pl-5">
-              <li>Saygılı ol; hakaret ve kaba dil kaldırılır.</li>
-              <li>Hocalar hakkında kişisel yorum değil, sınavın nasıl olduğunu paylaş.</li>
-              <li>Paylaşımları yıldızla puanla; en faydalılar öne çıksın.</li>
-              <li>Sınav sırasında paylaşım yapmak kopyadır.</li>
-              <li>Hocanın slaytını, kitap sayfalarını paylaşma; kendi notunu paylaş.</li>
+          <nav className="kart hidden p-3 lg:block" aria-label="Kanallar">
+            <p className="px-3 pb-2 pt-1 text-xs font-bold uppercase tracking-wider text-slate-500">Kanallar</p>
+            <ul className="max-h-[60vh] space-y-0.5 overflow-y-auto overscroll-contain">
+              <li><Link href={adres({ ders: undefined, sayfa: undefined })} aria-current={!dersId ? "page" : undefined} className={kanal(!dersId)}><span aria-hidden className="text-slate-500">#</span> Tüm dersler</Link></li>
+              {liste.map((k) => (
+                <li key={k.id}>
+                  <Link href={adres({ ders: k.id, sayfa: undefined })} aria-current={dersId === k.id ? "page" : undefined} className={kanal(dersId === k.id)}>
+                    <span aria-hidden className="text-slate-500">#</span>
+                    <span className="min-w-0 truncate">{k.kod ? <><span className="font-semibold">{k.kod}</span> {k.ad}</> : k.ad}</span>
+                  </Link>
+                </li>
+              ))}
             </ul>
-          </div>
+            {liste.length <= 1 && <p className="px-3 pt-2 text-xs text-slate-500">Bölümünün ders listesi hazırlanıyor; şimdilik bölüm genelinde paylaşım yapabilirsin.</p>}
+          </nav>
         </aside>
 
-        <section className="min-w-0">
-          <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-2 pt-1">
-            <Link href={adres({ tur: undefined, sayfa: undefined })} className={cip(!tur)}>Tümü</Link>
-            {(Object.keys(KAMPUS_TURLERI) as KampusTuru[]).map((t) => (
-              <Link key={t} href={adres({ tur: t, sayfa: undefined })} className={cip(tur === t)}>{KAMPUS_TURLERI[t].ikon} {KAMPUS_TURLERI[t].cogul}</Link>
-            ))}
+        {/* ============ Akış ============ */}
+        <section className="min-w-0" aria-labelledby="akis-baslik">
+          <h2 id="akis-baslik" className="sr-only">Paylaşımlar</h2>
+          <div className="kart p-4">
+            <div className="flex items-center gap-3">
+              <Avatar ad={benimAdim} />
+              <Link href={yeniHref()} className="flex-1 rounded-full border-2 border-mavi-100 bg-mavi-50 px-4 py-2.5 text-sm text-slate-600 transition hover:border-mavi-200 hover:text-slate-800">
+                Bir soru sor ya da deneyimini paylaş, {ilkAd}…
+              </Link>
+            </div>
+            <div className="mt-3 flex flex-wrap gap-2 sm:pl-[52px]">
+              {(Object.keys(KAMPUS_TURLERI) as KampusTuru[]).map((t) => (
+                <Link key={t} href={yeniHref(t)} className={`rounded-full px-3 py-1.5 text-xs font-bold transition hover:-translate-y-0.5 ${KAMPUS_TURLERI[t].renk}`}>{KAMPUS_TURLERI[t].ikon} {KAMPUS_TURLERI[t].ad}</Link>
+              ))}
+            </div>
           </div>
-          <div className="mt-2 flex items-center justify-between gap-3 text-sm">
-            <p className="min-w-0 truncate font-semibold text-slate-600">{secili ? secili.ad : dersId ? "Ders" : "Bölümündeki tüm paylaşımlar"}</p>
-            <span className="flex shrink-0 gap-1 whitespace-nowrap">
-              <Link href={adres({ sirala: undefined, sayfa: undefined })} className={`rounded-full px-3 py-1 font-bold ${sirala === "yeni" ? "bg-mavi-100 text-mavi-800" : "text-slate-500"}`}>En yeni</Link>
-              <Link href={adres({ sirala: "puan", sayfa: undefined })} className={`rounded-full px-3 py-1 font-bold ${sirala === "puan" ? "bg-mavi-100 text-mavi-800" : "text-slate-500"}`}>★ En yüksek puan</Link>
+
+          <div className="mt-4 flex items-center justify-between gap-3 text-sm">
+            <p className="min-w-0 truncate font-bold text-slate-700">{secili ? `# ${kanalAdi.get(secili.id)}` : dersId ? "Ders" : "Bölümündeki tüm paylaşımlar"}</p>
+            <span className="flex shrink-0 gap-1 whitespace-nowrap" role="group" aria-label="Sıralama">
+              <Link href={adres({ sirala: undefined, sayfa: undefined })} aria-current={sirala === "yeni" ? "true" : undefined} className={`rounded-full px-3 py-1 font-bold ${sirala === "yeni" ? "bg-mavi-100 text-mavi-800" : "text-slate-600"}`}>En yeni</Link>
+              <Link href={adres({ sirala: "puan", sayfa: undefined })} aria-current={sirala === "puan" ? "true" : undefined} className={`rounded-full px-3 py-1 font-bold ${sirala === "puan" ? "bg-mavi-100 text-mavi-800" : "text-slate-600"}`}>★ En faydalı</Link>
             </span>
           </div>
 
           {gonderiler.length === 0 ? (
-            <div className="kart mt-4 text-center">
-              <p className="text-4xl">🌱</p>
+            <div className="kart mt-3 text-center">
+              <p className="text-4xl" aria-hidden>🌱</p>
               <p className="mt-2 text-lg font-bold">Burada henüz paylaşım yok</p>
               <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">İlk paylaşımı sen yap; bir soru sor ya da son sınavının nasıl geçtiğini anlat.</p>
               <div className="mt-4 flex flex-wrap justify-center gap-2">
-                <Link href={`/kampus/yeni${dersId ? `?ders=${dersId}` : ""}`} className="btn-ana py-2 text-sm">＋ İlk paylaşımı yap</Link>
+                <Link href={yeniHref()} className="btn-ana py-2 text-sm">＋ İlk paylaşımı yap</Link>
               </div>
             </div>
           ) : (
-            <>
-              <h2 className="sr-only">Paylaşımlar</h2>
-              <ul className="mt-4 space-y-3">
-                {gonderiler.map((g) => <li key={g.id}><GonderiKarti g={g} /></li>)}
-              </ul>
-            </>
+            <ul className="mt-3 space-y-4">
+              {gonderiler.map((g) => <li key={g.id}><GonderiKarti g={g} /></li>)}
+            </ul>
           )}
           {(sayfa > 1 || dahaVar) && (
             <div className="mt-6 flex justify-between">
@@ -101,6 +163,51 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
             </div>
           )}
         </section>
+
+        {/* ============ Kampüsün nabzı ============ */}
+        <aside className="min-w-0 space-y-4 lg:col-start-2 xl:col-start-auto" aria-label="Kampüsün nabzı">
+          {nabiz && nabiz.enFaydali.length > 0 && (
+            <div className="kart p-5">
+              <p className="font-bold text-mavi-900">⭐ En faydalı paylaşımlar</p>
+              <ol className="mt-3 space-y-3">
+                {nabiz.enFaydali.map((g, i) => (
+                  <li key={g.id} className="flex gap-3">
+                    <span aria-hidden className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-limon text-xs font-extrabold text-limon-koyu">{i + 1}</span>
+                    <span className="min-w-0">
+                      <Link href={`/kampus/${g.id}`} className="line-clamp-2 text-sm font-semibold text-slate-800 hover:text-mavi-700 hover:underline">{g.baslik}</Link>
+                      <span className="text-xs text-slate-500"><span aria-hidden className="text-amber-500">★</span> {g.ortalama.toLocaleString("tr-TR", { minimumFractionDigits: 1 })} ({g.sayi} puan) · {g.cevap} cevap</span>
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          )}
+          {nabiz && nabiz.hareketli.length > 0 && (
+            <div className="kart p-5">
+              <p className="font-bold text-mavi-900">🔥 Hareketli kanallar</p>
+              <ul className="mt-3 space-y-1">
+                {nabiz.hareketli.map((h) => (
+                  <li key={h.dersId}>
+                    <Link href={adres({ ders: h.dersId, sayfa: undefined })} className="flex items-center justify-between gap-2 rounded-xl px-2 py-1.5 text-sm hover:bg-mavi-50">
+                      <span className="min-w-0 truncate"><span aria-hidden className="text-slate-500"># </span>{kanalAdi.get(h.dersId) ?? h.dersId}</span>
+                      <span className="shrink-0 text-xs font-bold text-slate-500">{h.sayi} paylaşım</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <details className="kart p-5 text-sm text-slate-600" open={!nabiz || nabiz.paylasim < 5}>
+            <summary className="cursor-pointer font-bold text-mavi-900">Kampüs kuralları</summary>
+            <ul className="mt-2 list-disc space-y-1 pl-5">
+              <li>Saygılı ol; hakaret ve kaba dil kaldırılır.</li>
+              <li>Hocalar hakkında kişisel yorum değil, sınavın nasıl olduğunu paylaş.</li>
+              <li>Paylaşımları yıldızla puanla; en faydalılar öne çıksın.</li>
+              <li>Sınav sırasında paylaşım yapmak kopyadır.</li>
+              <li>Hocanın slaytını, kitap sayfalarını paylaşma; kendi notunu paylaş.</li>
+            </ul>
+          </details>
+        </aside>
       </div>
     </div>
   );

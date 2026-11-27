@@ -216,3 +216,8 @@ body {
   .arka-plan span, .parlak-yazi, .yuzen, .yuzen-2, .yuzen-3, .belir, .giris-animasyonu, .giris-animasyonu-2, .giris-animasyonu-3 { animation: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* Telefonda alt sekme çubuğu içeriğin (ve site altının) üstüne binmesin */
+@media (max-width: 1279.98px) {
+  body.alt-cubuk-boslugu { padding-bottom: calc(3.75rem + env(safe-area-inset-bottom)); }
+}

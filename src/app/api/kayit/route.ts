@@ -55,9 +55,11 @@ export async function POST(req: Request) {
 }
 
 async function kayitIsle(req: Request) {
-  // Toplu sahte hesap açmaya ve T.C. numarası taramaya karşı
-  if (!(await hizSinirlari([["kayit-ip", istemciIp(req), 10, 3600]]))) return hata(COK_DENEME, 429);
   const sonuc = Kayit.safeParse(await req.json().catch(() => null));
+  // Toplu sahte hesap açmaya ve T.C. numarası taramaya karşı: kimlik sorgusu yapan istekler (kod isteme) sınırlı.
+  // Kod onayı ayrı sayılır (kod en fazla 5 kez denenebilir); böylece aynı kampüs ağındaki öğrenciler birbirini engellemez.
+  const kodOnayi = Boolean(sonuc.success && sonuc.data.kod);
+  if (!(await hizSinirlari([kodOnayi ? ["kayit-kod-ip", istemciIp(req), 60, 900] : ["kayit-ip", istemciIp(req), 20, 3600]]))) return hata(COK_DENEME, 429);
   if (!sonuc.success) {
     const alan = sonuc.error.issues[0]?.path[0];
     const mesajlar: Record<string, string> = {

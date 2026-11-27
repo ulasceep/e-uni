@@ -341,3 +341,39 @@ export async function gorselIdleri(hedef: { gonderiIdler?: string[]; cevapIdler?
 export async function sahipsizGorselleriSil(): Promise<number> {
   return (await sql()`delete from kampus_gorselleri where gonderi_id is null and cevap_id is null and olusturulma < now() - interval '1 day' returning id`).length;
 }
+
+// ---------------- Kampüsün nabzı (sosyal kenar çubuğu) ----------------
+export type KampusNabzi = {
+  uye: number; paylasim: number; buHafta: number; katilan: number;
+  enFaydali: { id: string; baslik: string; tur: KampusTuru; ortalama: number; sayi: number; cevap: number }[];
+  hareketli: { dersId: string; sayi: number }[];
+};
+
+/** Öğrencinin üniversitesi + bölümündeki topluluk özeti (yalnızca görünür içerik) */
+export async function kampusNabzi(profil: Profil): Promise<KampusNabzi> {
+  const db = sql();
+  const kapsam = db`g.universite = ${profil.universite} and g.bolum_id = ${profil.bolumId} and not g.gizli`;
+  const [[s], enFaydali, hareketli] = await Promise.all([
+    db<{ uye: number; paylasim: number; bu_hafta: number; katilan: number }[]>`
+      select (select count(*) from profiller where universite = ${profil.universite} and bolum_id = ${profil.bolumId})::int as uye,
+        (select count(*) from kampus_gonderiler g where ${kapsam})::int as paylasim,
+        (select count(*) from kampus_gonderiler g where ${kapsam} and g.olusturulma > now() - interval '7 days')::int as bu_hafta,
+        (select count(distinct k) from (
+          select g.kullanici_id as k from kampus_gonderiler g where ${kapsam}
+          union all
+          select c.kullanici_id from kampus_cevaplar c join kampus_gonderiler g on g.id = c.gonderi_id where ${kapsam} and not c.gizli
+        ) x)::int as katilan`,
+    db<{ id: string; baslik: string; tur: KampusTuru; puan_toplam: number; puan_sayisi: number; cevap_sayisi: number }[]>`
+      select g.id, g.baslik, g.tur, g.puan_toplam, g.puan_sayisi, g.cevap_sayisi from kampus_gonderiler g
+      where ${kapsam} and g.puan_sayisi > 0 and g.olusturulma > now() - interval '60 days'
+      order by ${db.unsafe(BAYES("g"))} desc, g.puan_sayisi desc limit 3`,
+    db<{ ders_id: string; sayi: number }[]>`
+      select g.ders_id, count(*)::int as sayi from kampus_gonderiler g
+      where ${kapsam} and g.olusturulma > now() - interval '30 days' group by g.ders_id order by count(*) desc limit 5`,
+  ]);
+  return {
+    uye: s.uye, paylasim: s.paylasim, buHafta: s.bu_hafta, katilan: s.katilan,
+    enFaydali: enFaydali.map((g) => ({ id: g.id, baslik: g.baslik, tur: g.tur, ortalama: Math.round((g.puan_toplam / g.puan_sayisi) * 10) / 10, sayi: g.puan_sayisi, cevap: g.cevap_sayisi })),
+    hareketli: hareketli.map((h) => ({ dersId: h.ders_id, sayi: h.sayi })),
+  };
+}
