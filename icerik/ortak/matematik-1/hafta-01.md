@@ -185,3 +185,137 @@ f(x) = ⌊x⌋ (tam değer / taban fonksiyonu) çift bir fonksiyondur.
 f(x) = (2x + 3)/(x − 1) fonksiyonu için (a) tanım kümesini, (b) ters fonksiyonunu, (c) değer kümesini bulunuz.
 = (a) x − 1 ≠ 0 ⇒ tanım kümesi ℝ ∖ {1}. (b) y = (2x + 3)/(x − 1) ⇒ y(x − 1) = 2x + 3 ⇒ yx − y = 2x + 3 ⇒ x(y − 2) = y + 3 ⇒ x = (y + 3)/(y − 2). Dolayısıyla f⁻¹(x) = (x + 3)/(x − 2). (c) f'nin değer kümesi, f⁻¹'in tanım kümesidir: x − 2 ≠ 0 ⇒ ℝ ∖ {2}. (y = 2 olamaz çünkü 2(x − 1) = 2x + 3 ⇒ −2 = 3 çelişkisi çıkar; bu yatay asimptottur.) Kontrol: f(2) = 7, f⁻¹(7) = 10/5 = 2. Puanlama: (a) 2, (b) 5, (c) gerekçesiyle 3.
 > Rasyonel fonksiyonun değer kümesini bulmanın pratik yolu ters fonksiyonun tanım kümesine bakmaktır.
+
+## kolay
+
+? coktan
+f(x) = x² − 1 ise f(−3) kaçtır?
+- −10
+* 8
+- 10
+- −8
+- 9
+> f(−3) = (−3)² − 1 = 9 − 1 = 8. Negatif sayının karesi pozitiftir; (−3)² = 9, ama −3² = −9 olurdu (parantez önemlidir).
+
+? coktan
+[−2, 5) aralığı aşağıdaki eşitsizliklerden hangisini ifade eder?
+* −2 ≤ x < 5
+- −2 < x ≤ 5
+- −2 < x < 5
+- −2 ≤ x ≤ 5
+- x < 5
+> Köşeli parantez uç noktayı dahil eder, normal parantez etmez: −2 dahil, 5 dahil değil.
+
+? coktan
+−2x + 4 > 10 eşitsizliğinin çözüm kümesi nedir?
+* (−∞, −3)
+- (−3, ∞)
+- (−∞, 3)
+- (3, ∞)
+- (−∞, −3]
+> −2x > 6. Negatif sayıya (−2) bölünce eşitsizliğin yönü değişir: x < −3. Kesin eşitsizlik olduğu için −3 dahil değildir.
+
+? coktan
+Aşağıdaki fonksiyonlardan hangisi çift fonksiyondur?
+* f(x) = x⁴ + cos x
+- f(x) = x³ + 1
+- f(x) = sin x
+- f(x) = x + x²
+- f(x) = eˣ
+> Çift fonksiyon: f(−x) = f(x). (−x)⁴ = x⁴ ve cos(−x) = cos x olduğundan x⁴ + cos x çifttir. sin x tektir; diğerleri ne tek ne çifttir.
+
+? dy
+f(x) = 1/x fonksiyonunun tanım kümesi ℝ ∖ {0}'dır.
+= doğru
+> Payda sıfır olamaz; yalnızca x = 0 tanım dışıdır.
+
+## orta
+
+? coktan
+f(x) = x² ve g(x) = √x ise (g ∘ f)(x) aşağıdakilerden hangisidir?
+* |x|
+- x
+- −x
+- x²
+- √x
+> (g ∘ f)(x) = √(x²) = |x|. Sık yapılan hata √(x²) = x yazmaktır: x = −3 için √9 = 3 = |−3| olur, −3 değil.
+
+? coktan
+x² − 5x + 4 ≤ 0 eşitsizliğinin çözüm kümesi nedir?
+* [1, 4]
+- (1, 4)
+- (−∞, 1] ∪ [4, ∞)
+- [−4, −1]
+- (−∞, 4]
+> x² − 5x + 4 = (x − 1)(x − 4). Baş katsayı pozitif olduğundan ifade kökler arasında negatiftir; "≤" olduğu için kökler de dahildir: [1, 4].
+
+? coktan
+f(x) = 1/(x² − 9) fonksiyonunun tanım kümesi nedir?
+* ℝ ∖ {−3, 3}
+- ℝ ∖ {3}
+- (−3, 3)
+- ℝ ∖ {9}
+- (3, ∞)
+> Payda sıfır olamaz: x² − 9 = 0 ⇒ x = ±3. İki değer de çıkarılır.
+
+? coktan
+y = f(x) grafiği 2 birim sağa ve 3 birim yukarı ötelenirse yeni grafiğin denklemi ne olur?
+* y = f(x − 2) + 3
+- y = f(x + 2) + 3
+- y = f(x − 2) − 3
+- y = f(x + 3) − 2
+- y = f(x − 3) + 2
+> Sağa a birim öteleme x yerine (x − a) yazmaktır; yukarı b birim öteleme sonuca + b eklemektir. "Sağa = eksi" kuralı en sık karıştırılan noktadır.
+
+? dy
+y = −f(x) grafiği, y = f(x) grafiğinin x eksenine göre yansımasıdır.
+= doğru
+> Her noktanın y değeri işaret değiştirir: (a, b) noktası (a, −b) olur. y = f(−x) ise y eksenine göre yansımadır.
+
+? klasik
+f(x) = x + 2 (x < 1 için) ve f(x) = x² (x ≥ 1 için) olarak tanımlanan parçalı fonksiyon için f(−3), f(1) ve f(2) değerlerini bulunuz; f'nin değer kümesini belirleyiniz.
+= f(−3) = −3 + 2 = −1 (x < 1 parçası); f(1) = 1² = 1 (x ≥ 1 parçası); f(2) = 2² = 4. Değer kümesi: x < 1 için x + 2 < 3 olduğundan bu parça (−∞, 3) aralığını; x ≥ 1 için x² ≥ 1 olduğundan [1, ∞) aralığını verir. Birleşimleri (−∞, 3) ∪ [1, ∞) = ℝ. Puanlama: üç değer 2'şer puan, değer kümesi 4 puan.
+> Parçalı fonksiyonda önce x'in hangi parçaya düştüğüne bakılır; x = 1 sınırı yalnızca "≥" yazan parçaya aittir.
+
+## zor
+
+? coktan
+f(x) = (x + 1)/(x − 1) ise (f ∘ f)(x) nedir? (x ≠ 1)
+* x
+- 1/x
+- (x + 1)/(x − 1)
+- −x
+- x²
+> f(f(x)) = [(x + 1)/(x − 1) + 1] / [(x + 1)/(x − 1) − 1] = [2x/(x − 1)] / [2/(x − 1)] = x. Yani f kendi kendisinin tersidir: f⁻¹ = f.
+
+? coktan
+|x² − 4| < 5 eşitsizliğinin çözüm kümesi nedir?
+* (−3, 3)
+- (−1, 3)
+- [−3, 3]
+- (−∞, −3) ∪ (3, ∞)
+- (−√5, √5)
+> −5 < x² − 4 < 5 ⇒ −1 < x² < 9. x² > −1 her zaman doğrudur; x² < 9 ⇒ −3 < x < 3.
+
+? coktan
+f(x) = √(x − 1) + 1/(x − 3) fonksiyonunun tanım kümesi nedir?
+* [1, 3) ∪ (3, ∞)
+- (1, 3) ∪ (3, ∞)
+- [1, ∞)
+- ℝ ∖ {3}
+- (3, ∞)
+> Karekök için x − 1 ≥ 0 ⇒ x ≥ 1; payda için x ≠ 3. İki koşulun kesişimi [1, 3) ∪ (3, ∞).
+
+? coktan
+f(x) = x² + 2x fonksiyonu x ≥ −1 için birebirdir. Bu aralıkta f⁻¹(x) nedir?
+* f⁻¹(x) = −1 + √(x + 1)
+- f⁻¹(x) = −1 − √(x + 1)
+- f⁻¹(x) = √(x + 1)
+- f⁻¹(x) = 1 + √(x − 1)
+- f⁻¹(x) = √x − 1
+> Kareye tamamla: y = (x + 1)² − 1 ⇒ x + 1 = √(y + 1) (x ≥ −1 olduğundan pozitif kök) ⇒ f⁻¹(x) = −1 + √(x + 1), tanım kümesi [−1, ∞).
+
+? dy
+f ve g birebir fonksiyonlar ise f ∘ g de birebirdir.
+= doğru
+> f(g(a)) = f(g(b)) ise f birebir olduğundan g(a) = g(b), g birebir olduğundan a = b olur.

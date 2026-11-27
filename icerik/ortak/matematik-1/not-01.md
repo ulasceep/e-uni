@@ -129,6 +129,38 @@ Dolayısıyla **f⁻¹(x) = (x + 3)/(x − 2)**. f'nin değer kümesi, f⁻¹'in
 
 > 💡 Kontrol için bir sayı deneyin: f(2) = 7 ve f⁻¹(7) = 10/5 = 2 ✓
 
+## 8. Grafik dönüşümleri
+
+Bildiğin bir grafiği (ör. y = x²) kaydırarak, yansıtarak ve esneterek yeni grafikleri çizim yapmadan bulabilirsin. a, b, c > 0 olmak üzere:
+
+| Denklem | Grafiğe etkisi |
+|---|---|
+| y = f(x) + b | b birim **yukarı** öteleme |
+| y = f(x) − b | b birim **aşağı** öteleme |
+| y = f(x − a) | a birim **sağa** öteleme |
+| y = f(x + a) | a birim **sola** öteleme |
+| y = −f(x) | x eksenine göre yansıma |
+| y = f(−x) | y eksenine göre yansıma |
+| y = c · f(x) | dikey esneme (c > 1) ya da daralma (0 < c < 1) |
+
+**Örnek:** y = (x − 2)² + 3, y = x² parabolünün 2 birim sağa ve 3 birim yukarı ötelenmiş hâlidir. Tepe noktası (0, 0)'dan **(2, 3)**'e taşınır.
+
+> ⚠️ Yatay ötelemede işaret ters çalışır: f(x − 2) grafiği **sağa** kayar. Neden? f(x − 2) ifadesi x = 2'de, f'nin 0'daki değerini alır; yani her şey 2 birim geç olur.
+
+## 9. Parçalı tanımlı fonksiyonlar
+
+Bazı fonksiyonlar tanım kümesinin farklı parçalarında farklı kurallarla verilir. Mutlak değer de aslında parçalı bir fonksiyondur.
+
+**Örnek:** f(x) = x + 2 (x < 1 için), f(x) = x² (x ≥ 1 için).
+
+- f(−3): −3 < 1 olduğundan ilk kural: −3 + 2 = **−1**
+- f(1): 1 ≥ 1 olduğundan ikinci kural: 1² = **1**
+- f(2): 2² = **4**
+
+> 💡 Önce x'in hangi parçaya düştüğüne bak; sınır noktası (burada x = 1) yalnızca "≤" ya da "≥" yazan parçaya aittir.
+
+Değer kümesini bulmak için her parçanın değerlerini ayrı ayrı bulup birleştir: x < 1 iken x + 2 < 3, yani (−∞, 3); x ≥ 1 iken x² ≥ 1, yani [1, ∞). Birleşim (−∞, 3) ∪ [1, ∞) = **ℝ**.
+
 ## Özet
 
 - Aralıklarda köşeli parantez uç noktayı **dahil eder**, normal parantez **dahil etmez**; ∞ yanına daima normal parantez gelir.
@@ -138,3 +170,5 @@ Dolayısıyla **f⁻¹(x) = (x + 3)/(x − 2)**. f'nin değer kümesi, f⁻¹'in
 - (f ∘ g)(x) = f(g(x)): önce içteki fonksiyon.
 - Çift: y eksenine simetrik; tek: orijine simetrik.
 - Ters fonksiyon için birebirlik gerekir; f'nin değer kümesi = f⁻¹'in tanım kümesi.
+- f(x − a) **sağa**, f(x + a) **sola** öteler; −f(x) x eksenine, f(−x) y eksenine göre yansıtır.
+- Parçalı fonksiyonda önce x'in hangi parçaya düştüğüne bakılır.

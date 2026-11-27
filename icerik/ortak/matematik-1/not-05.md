@@ -116,9 +116,30 @@ f′(x) = [2x · (x − 1) − (x² + 1) · 1] / (x − 1)² = (2x² − 2x − 
 
 **Kuralları birleştirme:** (eˣ · ln x)′ = eˣ · ln x + eˣ / x
 
-> 💡 eˣ türevi kendisine eşit olan tek (sıfırdan farklı) fonksiyon ailesindendir; bu yüzden doğal üstel fonksiyon denir.
+> 💡 Türevi kendisine eşit olan fonksiyonlar yalnızca C · eˣ biçimindedir (C sabit). e sayısını (≈ 2,718) özel yapan budur; bu yüzden eˣ'e doğal üstel fonksiyon denir.
 
-## 7. En sık yapılan hatalar
+## 7. Yüksek mertebeden türevler ve normal doğrusu
+
+Türevin türevi **ikinci türevdir**: f″(x) = (f′(x))′. Aynı şekilde f‴ üçüncü türevdir; daha yüksek mertebeler f⁽⁴⁾, f⁽⁵⁾ diye yazılır.
+
+**Örnek:** f(x) = x⁴ − 2x³ ⇒ f′(x) = 4x³ − 6x² ⇒ f″(x) = 12x² − 12x ⇒ f‴(x) = 24x − 12.
+
+**Fizikteki anlamı:** s(t) konum ise v(t) = s′(t) hız, a(t) = v′(t) = s″(t) ivmedir.
+
+s(t) = t³ − 6t² + 9t için: v(t) = 3t² − 12t + 9 ve a(t) = 6t − 12. t = 2 s'de v = −3 m/s (cisim geri gidiyor), a = 0.
+
+**Normal doğrusu:** Eğriye bir noktada teğete **dik** olan doğrudur. Dik doğruların eğimleri çarpımı −1 olduğundan:
+
+```
+normal eğimi = −1 / f′(x₀)      (f′(x₀) ≠ 0)
+```
+
+**Örnek:** f(x) = x² − 4x, x = 3. Nokta (3, −3), teğet eğimi f′(3) = 2, normal eğimi −1/2.
+Normal: y + 3 = −(1/2)(x − 3) ⇒ **y = −x/2 − 3/2**.
+
+> ⚠️ Teğet yatay ise (f′(x₀) = 0) normal düşeydir: denklemi x = x₀ olur.
+
+## 8. En sık yapılan hatalar
 
 1. **(f · g)′ = f′ · g′ sanmak.** Doğrusu: f′ · g + f · g′.
 2. **Bölüm kuralında sırayı ters yazmak.** Doğrusu: f′ · g − f · g′ (önce payın türevi).
@@ -126,7 +147,7 @@ f′(x) = [2x · (x − 1) − (x² + 1) · 1] / (x − 1)² = (2x² − 2x − 
 4. **(cos x)′ işaretini unutmak.** (cos x)′ = −sin x.
 5. **Sabitin türevini sıfır yazmamak.** (π²)′ = 0, (ln 5)′ = 0; bunlar sayıdır.
 
-## 8. Sınav tarzı çözümlü sorular
+## 9. Sınav tarzı çözümlü sorular
 
 ### Soru 1
 
@@ -144,11 +165,12 @@ y = (2x + 1) / (x² + 3) eğrisinin x = 1 noktasındaki teğet doğrusunu bulunu
 - Eğim: y′(1) = (−2 − 2 + 6) / 16 = 1 / 8
 - Teğet: y − 3/4 = (1/8)(x − 1) ⇒ **y = x/8 + 5/8**
 
-## 9. Özet
+## 10. Özet
 
 - Türev = anlık değişim hızı = teğetin eğimi; tanımı f′(x) = lim (h → 0) [f(x + h) − f(x)] / h.
 - Türevlenebilir ⇒ sürekli; sürekli ⇏ türevlenebilir (|x| örneği).
 - Kuvvet: (xⁿ)′ = n · xⁿ⁻¹ · Çarpım: f′g + fg′ · Bölüm: (f′g − fg′) / g².
 - (sin x)′ = cos x, (cos x)′ = −sin x, (eˣ)′ = eˣ, (ln x)′ = 1/x.
+- İkinci türev = değişim hızının değişim hızı (konum → hız → ivme); normal doğrusunun eğimi −1 / f′(x₀).
 
 **Gelecek hafta:** iç içe (bileşke) fonksiyonların türevi için **zincir kuralı** ve kapalı türev.

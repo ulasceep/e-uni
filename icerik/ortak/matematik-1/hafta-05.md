@@ -193,3 +193,141 @@ f(x) = x² fonksiyonunun türevini limit tanımını kullanarak bulunuz. Ardınd
 f(x) = (x² − 1) / (x² + 1) fonksiyonunun türevini bulunuz ve eğrinin yatay teğete sahip olduğu noktayı belirleyiniz.
 = Bölüm kuralı: f′(x) = [2x(x² + 1) − (x² − 1)·2x] / (x² + 1)² = (2x³ + 2x − 2x³ + 2x) / (x² + 1)² = 4x / (x² + 1)². Yatay teğet için f′(x) = 0 ⇒ 4x = 0 ⇒ x = 0 (payda hiçbir zaman sıfır olmaz). f(0) = −1 olduğundan nokta (0, −1)'dir. Puanlama: türev 6, f′ = 0 çözümü 2, nokta 2.
 > Yatay teğet ⇔ türev sıfır. Rasyonel ifadede yalnızca pay sıfırlanır; paydanın sıfır olmadığı kontrol edilmelidir.
+
+## kolay
+
+? coktan
+f(x) = 4x³ ise f′(x) nedir?
+* 12x²
+- 4x²
+- 12x³
+- 3x²
+- 12x
+> Kuvvet kuralı ve sabitle çarpım: (4x³)′ = 4 · 3x² = 12x².
+
+? coktan
+(sin x)′ aşağıdakilerden hangisidir?
+* cos x
+- −cos x
+- sin x
+- −sin x
+- tan x
+> (sin x)′ = cos x, (cos x)′ = −sin x. Eksi işareti yalnızca kosinüsün türevinde vardır.
+
+? coktan
+f(x) = 3x² − 2x + 5 ise f′(2) kaçtır?
+* 10
+- 12
+- 8
+- 7
+- 9
+> f′(x) = 6x − 2 ⇒ f′(2) = 12 − 2 = 10. Sabit terim (5) türevde kaybolur.
+
+? dy
+Sabit bir fonksiyonun türevi her noktada sıfırdır.
+= doğru
+> Sabit fonksiyonun grafiği yatay bir doğrudur; eğimi (değişim hızı) her yerde 0'dır.
+
+? coktan
+f(x) = 1/x ise f′(x) nedir?
+* −1/x²
+- 1/x²
+- ln x
+- −1/x
+- 1/(2x)
+> 1/x = x⁻¹ ⇒ (x⁻¹)′ = −1 · x⁻² = −1/x². ln x, türevi 1/x olan fonksiyondur; karıştırılmamalı.
+
+## orta
+
+? coktan
+f(x) = x³ · cos x ise f′(x) nedir?
+* 3x² cos x − x³ sin x
+- 3x² cos x + x³ sin x
+- −3x² sin x
+- 3x² sin x
+- x³ cos x − 3x² sin x
+> Çarpım kuralı: (x³)′ · cos x + x³ · (cos x)′ = 3x² cos x + x³ · (−sin x).
+
+? coktan
+f(x) = eˣ / x ise f′(x) nedir?
+* eˣ(x − 1) / x²
+- eˣ / x²
+- eˣ(1 − x) / x²
+- eˣ(x + 1) / x²
+- eˣ
+> Bölüm kuralı: (eˣ · x − eˣ · 1) / x² = eˣ(x − 1) / x². Payda sıra önemli: önce payın türevi çarpı payda.
+
+? coktan
+Bir cismin konumu s(t) = t³ − 6t² + 9t (metre, t saniye) ile veriliyor. t = 2 saniyedeki hızı kaç m/s'dir?
+* −3
+- 3
+- 2
+- 0
+- −1
+> Hız konumun türevidir: v(t) = 3t² − 12t + 9 ⇒ v(2) = 12 − 24 + 9 = −3 m/s. Eksi işaret, cismin o anda geri yönde hareket ettiğini gösterir.
+
+? coktan
+Aynı cisim için (s(t) = t³ − 6t² + 9t) t = 2 saniyedeki ivme kaç m/s²'dir?
+* 0
+- −3
+- 6
+- 12
+- −12
+> İvme hızın türevidir (konumun ikinci türevi): a(t) = v′(t) = 6t − 12 ⇒ a(2) = 0.
+
+? coktan
+f(x) = x² − 4x eğrisine x = 1 noktasında çizilen normal doğrusunun eğimi kaçtır?
+* 1/2
+- −2
+- 2
+- −1/2
+- 1
+> Teğetin eğimi f′(1) = 2 · 1 − 4 = −2. Normal teğete diktir; dik doğruların eğimleri çarpımı −1 olduğundan normalin eğimi −1/(−2) = 1/2.
+
+? dy
+f(x) = ∛x fonksiyonu x = 0 noktasında türevlenebilirdir.
+= yanlış
+> ∛x sürekli ama x = 0'da teğeti düşeydir: [∛h − 0] / h = h^(−2/3) → ∞. Türev sonlu bir sayı olmadığı için türevlenemez.
+
+## zor
+
+? coktan
+f(x) = (x² + 1) / (x² − 1) ise f′(2) kaçtır?
+* −8/9
+- 8/9
+- −4/9
+- 4/3
+- −8/3
+> f′(x) = [2x(x² − 1) − (x² + 1) · 2x] / (x² − 1)² = −4x / (x² − 1)². f′(2) = −8 / 9.
+
+? coktan
+f(x) = x² + ax + b eğrisi (1, 3) noktasından geçiyor ve bu noktadaki teğetinin eğimi 4 ise a + b kaçtır?
+* 2
+- 4
+- 3
+- 0
+- 1
+> f′(x) = 2x + a ⇒ f′(1) = 2 + a = 4 ⇒ a = 2. f(1) = 1 + 2 + b = 3 ⇒ b = 0. a + b = 2.
+
+? coktan
+f(x) = x⁴ ise f‴(1) (üçüncü türev) kaçtır?
+* 24
+- 12
+- 48
+- 4
+- 36
+> f′ = 4x³, f″ = 12x², f‴ = 24x ⇒ f‴(1) = 24.
+
+? coktan
+f(x) = |x² − 4| fonksiyonu hangi x değerlerinde türevlenemez?
+* x = −2 ve x = 2
+- yalnızca x = 0
+- x = −2, x = 0 ve x = 2
+- hiçbir noktada
+- yalnızca x = 4
+> İçi sıfır olan noktalarda (x = ±2) grafik köşe yapar: x = 2'de soldan türev −4, sağdan +4. x = 0'da f(x) = 4 − x² olup türevlenebilir (yatay teğet).
+
+? klasik
+f(x) = x² (x ≤ 1 için) ve f(x) = ax + b (x > 1 için) fonksiyonunun x = 1'de türevlenebilir olması için a ve b ne olmalıdır?
+= Türevlenebilir fonksiyon önce sürekli olmalıdır: lim (x → 1⁻) x² = 1 ve lim (x → 1⁺) (ax + b) = a + b ⇒ a + b = 1. Sağ ve sol türevler eşit olmalıdır: soldan (x²)′ = 2x ⇒ 2; sağdan (ax + b)′ = a ⇒ a = 2. Buradan b = −1. Puanlama: süreklilik koşulu 4, türev eşitliği 4, sonuç 2.
+> İki koşul birlikte gerekir: yalnız türevleri eşitlemek (a = 2) yetmez; süreklilik sağlanmazsa fonksiyon yine türevlenemez.
