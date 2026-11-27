@@ -3,7 +3,7 @@
 Reels seslendirmesi: Chatterbox çok dilli ses modeli (MIT lisans, ticari kullanım serbest) ile Türkçe konuşma üretir,
 her cümleyi videodaki sahnesinin başlangıç saniyesine yerleştirir, sesi -14 LUFS'e dengeler ve videoya ekler.
 
-  <venv>/bin/python scripts/instagram/seslendir.py 01-tanitim
+  HF_HUB_DISABLE_XET=1 <venv>/bin/python scripts/instagram/seslendir.py 01-tanitim
 Gerekenler (ayrı sanal ortamda): pip install chatterbox-tts faster-whisper
 Kontrol: her cümle Whisper ile geri yazıya çevrilir, metinle benzerliği yazdırılır.
 """
@@ -76,7 +76,8 @@ def main(ad):
     w = WhisperModel("small", device="cpu", compute_type="int8")
     def sade(t): return re.sub(r"[^a-zçğıöşü0-9 ]", "", t.lower().replace("İ", "i").replace("I", "ı"))
     for i, (bas, yol, tempo, _) in enumerate(parcalar):
-        seg, _ = w.transcribe(yol, language="tr")
+        import librosa
+        seg, _ = w.transcribe(librosa.load(yol, sr=16000)[0], language="tr", beam_size=5)
         duyulan = " ".join(s.text for s in seg).strip()
         oran = difflib.SequenceMatcher(None, sade(okunus(METIN[ad][i][2])), sade(duyulan)).ratio()
         print(f"{i:02d} benzerlik %{oran*100:.0f} · duyulan: {duyulan}", flush=True)
