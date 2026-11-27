@@ -1,0 +1,1144 @@
+{
+ "universite": "Aydın Adnan Menderes Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://akts.adu.edu.tr/programme-detail/3/4515/course-structure/",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "FİZ161",
+   "ad": "Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "MAT153",
+   "ad": "Matematik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "CSE115",
+   "ad": "Çizge Teorisine Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "CSE113",
+   "ad": "Bilgisayar Bilimlerine ve Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "AI101",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 1,
+   "kod": "İSG102",
+   "ad": "Profesyoneller İçin İş Sağlığı ve Güvenliği",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "FİZ141",
+   "ad": "Fizik Laboratuvarı I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MAT154",
+   "ad": "Matematik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "CSE104",
+   "ad": "Formel Mantık",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "CSE102",
+   "ad": "Algoritma ve Programlama",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 2,
+   "kod": "KP111",
+   "ad": "Kariyer Planlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "TD101",
+   "ad": "Türk Dili",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 2,
+   "kod": "YD101",
+   "ad": "İngilizce Dil Becerileri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MAT257",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 3,
+   "kod": "CSE201",
+   "ad": "Veri Yapıları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "CSE203",
+   "ad": "Nesneye Yönelik Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 3,
+   "kod": "STAJ201",
+   "ad": "Staj I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CSE209",
+   "ad": "Elektroteknik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CSE211",
+   "ad": "Sayısal Devreler",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 4,
+   "kod": "MAT253",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "CSE206",
+   "ad": "Web Teknolojileri ve Programlama",
+   "tur": "Z",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 4,
+   "kod": "CSE204",
+   "ad": "Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 4,
+   "kod": "CSE202",
+   "ad": "Veritabanı Yönetim Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 4,
+   "kod": "CSE205",
+   "ad": "Formel Diller ve Otomata Teorisi",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 4,
+   "kod": "CSE441",
+   "ad": "Bilgisayar Mühendisleri İçin Olasılık ve İstatistik",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 5,
+   "kod": "CSE317",
+   "ad": "Nümerik Analiz",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 5,
+   "kod": "CSE309",
+   "ad": "Bilgisayar Mimarisi ve Organizasyonu",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 5,
+   "kod": "STAJ202",
+   "ad": "Staj II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CSE414",
+   "ad": "Sistem Analizi ve Tasarım",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CSE305",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 5,
+   "kod": "CSE321",
+   "ad": "Proje Yönetimi ve Mühendislik Ekonomisi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE306",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE315",
+   "ad": "Yapay Öğrenme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE310",
+   "ad": "İnsan Bilgisayar Etkileşimi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE405",
+   "ad": "Windows Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE407",
+   "ad": "Paralel Sistemler",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE409",
+   "ad": "Dağıtık Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE411",
+   "ad": "Bilgisayar Grafikleri",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE413",
+   "ad": "Programlama Dilleri Kavramları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE412",
+   "ad": "Çevik Yazılım Geliştirme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE408",
+   "ad": "Mikroişlemciler ve Mikrobilgisayarlar",
+   "tur": "S",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE307",
+   "ad": "Görüntü İşlemenin Temelleri",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE417",
+   "ad": "Ip İletişimleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE423",
+   "ad": "Bulut Bilişim ve Sanallaştırma",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE406",
+   "ad": "Ağ Güvenliği",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE420",
+   "ad": "Bilgisayar Oyunları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE422",
+   "ad": "Yapay Sinir Ağları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE424",
+   "ad": "Büyük Veri Analizi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE430",
+   "ad": "Nörobilime Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE464",
+   "ad": "Karmaşıklık Kuramı ve Algoritma Çözümlemesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE425",
+   "ad": "Derleyici Tasarımı",
+   "tur": "S",
+   "havuz": "derleyici-tasarimi"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE428",
+   "ad": "Kriptolojiye Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE438",
+   "ad": "Metasezgiselliğe Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE439",
+   "ad": "Derin Öğrenmeye Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE426",
+   "ad": "Sembolik Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE442",
+   "ad": "Az Kodlu Web ve Mobil Uygulama Geliştirme",
+   "tur": "S",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE445",
+   "ad": "Siber Güvenlik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE446",
+   "ad": "Yapay Zeka ve Robotik",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE313",
+   "ad": "Bildirimsel Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE447",
+   "ad": "Çizge Veri Tabanı Yönetimi ve Madenciliğine Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE443",
+   "ad": "Yapılı Çevre İçin Yapay Zekâ",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE450",
+   "ad": "Bilgisayar Oyunları Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE451",
+   "ad": "Biyoinformatiğe Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE214",
+   "ad": "İstatistiksel Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE444",
+   "ad": "Endüstriyel Yapay Zeka ve Akıllı Üretim Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE437",
+   "ad": "Siber-Fiziksel Sistemlere Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE436",
+   "ad": "Sinyal İşleme ve Makine Öğrenmesi",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE427",
+   "ad": "Ontoloji Mühendisliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE429",
+   "ad": "Bulanık Mantık",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE421",
+   "ad": "Optik Haberleşme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE419",
+   "ad": "Yapay Zeka",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE440",
+   "ad": "İstatistiksel Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE401",
+   "ad": "Lisans Tezi I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE405",
+   "ad": "Windows Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE407",
+   "ad": "Paralel Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE409",
+   "ad": "Dağıtık Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE411",
+   "ad": "Bilgisayar Grafikleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE413",
+   "ad": "Programlama Dilleri Kavramları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE412",
+   "ad": "Çevik Yazılım Geliştirme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE408",
+   "ad": "Mikroişlemciler ve Mikrobilgisayarlar",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE307",
+   "ad": "Görüntü İşlemenin Temelleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE417",
+   "ad": "Ip İletişimleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE418",
+   "ad": "Veri Madenciliği",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 7,
+   "kod": "CSE423",
+   "ad": "Bulut Bilişim ve Sanallaştırma",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE406",
+   "ad": "Ağ Güvenliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE420",
+   "ad": "Bilgisayar Oyunları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE422",
+   "ad": "Yapay Sinir Ağları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE424",
+   "ad": "Büyük Veri Analizi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE430",
+   "ad": "Nörobilime Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE464",
+   "ad": "Karmaşıklık Kuramı ve Algoritma Çözümlemesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE425",
+   "ad": "Derleyici Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE428",
+   "ad": "Kriptolojiye Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE438",
+   "ad": "Metasezgiselliğe Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE439",
+   "ad": "Derin Öğrenmeye Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE426",
+   "ad": "Sembolik Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE442",
+   "ad": "Az Kodlu Web ve Mobil Uygulama Geliştirme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE445",
+   "ad": "Siber Güvenlik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE446",
+   "ad": "Yapay Zeka ve Robotik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE313",
+   "ad": "Bildirimsel Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE447",
+   "ad": "Çizge Veri Tabanı Yönetimi ve Madenciliğine Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE443",
+   "ad": "Yapılı Çevre İçin Yapay Zekâ",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE450",
+   "ad": "Bilgisayar Oyunları Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE451",
+   "ad": "Biyoinformatiğe Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE214",
+   "ad": "İstatistiksel Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE444",
+   "ad": "Endüstriyel Yapay Zeka ve Akıllı Üretim Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE437",
+   "ad": "Siber-Fiziksel Sistemlere Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE435",
+   "ad": "Biyomedikal Sinyal Analizi ve Yapay Öğrenme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE436",
+   "ad": "Sinyal İşleme ve Makine Öğrenmesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE433",
+   "ad": "Otonom Mobil Robotlar",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE434",
+   "ad": "Biyomedikal Görüntü İşleme ve Yapay Öğrenme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE431",
+   "ad": "Yapay Öğrenme ile Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE432",
+   "ad": "Nesnelerin İnterneti",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE427",
+   "ad": "Ontoloji Mühendisliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE429",
+   "ad": "Bulanık Mantık",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE421",
+   "ad": "Optik Haberleşme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE419",
+   "ad": "Yapay Zeka",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE440",
+   "ad": "İstatistiksel Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE402",
+   "ad": "Lisans Tezi II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE405",
+   "ad": "Windows Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE407",
+   "ad": "Paralel Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE409",
+   "ad": "Dağıtık Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE411",
+   "ad": "Bilgisayar Grafikleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE413",
+   "ad": "Programlama Dilleri Kavramları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE412",
+   "ad": "Çevik Yazılım Geliştirme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE408",
+   "ad": "Mikroişlemciler ve Mikrobilgisayarlar",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE307",
+   "ad": "Görüntü İşlemenin Temelleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE417",
+   "ad": "Ip İletişimleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE418",
+   "ad": "Veri Madenciliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE423",
+   "ad": "Bulut Bilişim ve Sanallaştırma",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE406",
+   "ad": "Ağ Güvenliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE420",
+   "ad": "Bilgisayar Oyunları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE422",
+   "ad": "Yapay Sinir Ağları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE424",
+   "ad": "Büyük Veri Analizi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE430",
+   "ad": "Nörobilime Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE464",
+   "ad": "Karmaşıklık Kuramı ve Algoritma Çözümlemesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE425",
+   "ad": "Derleyici Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE428",
+   "ad": "Kriptolojiye Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE438",
+   "ad": "Metasezgiselliğe Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE439",
+   "ad": "Derin Öğrenmeye Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE426",
+   "ad": "Sembolik Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE442",
+   "ad": "Az Kodlu Web ve Mobil Uygulama Geliştirme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE445",
+   "ad": "Siber Güvenlik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE446",
+   "ad": "Yapay Zeka ve Robotik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE313",
+   "ad": "Bildirimsel Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE447",
+   "ad": "Çizge Veri Tabanı Yönetimi ve Madenciliğine Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE443",
+   "ad": "Yapılı Çevre İçin Yapay Zekâ",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE450",
+   "ad": "Bilgisayar Oyunları Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE451",
+   "ad": "Biyoinformatiğe Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE214",
+   "ad": "İstatistiksel Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE444",
+   "ad": "Endüstriyel Yapay Zeka ve Akıllı Üretim Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE437",
+   "ad": "Siber-Fiziksel Sistemlere Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE435",
+   "ad": "Biyomedikal Sinyal Analizi ve Yapay Öğrenme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE436",
+   "ad": "Sinyal İşleme ve Makine Öğrenmesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE433",
+   "ad": "Otonom Mobil Robotlar",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE434",
+   "ad": "Biyomedikal Görüntü İşleme ve Yapay Öğrenme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE431",
+   "ad": "Yapay Öğrenme ile Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE432",
+   "ad": "Nesnelerin İnterneti",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE427",
+   "ad": "Ontoloji Mühendisliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE429",
+   "ad": "Bulanık Mantık",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE421",
+   "ad": "Optik Haberleşme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE419",
+   "ad": "Yapay Zeka",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE440",
+   "ad": "İstatistiksel Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

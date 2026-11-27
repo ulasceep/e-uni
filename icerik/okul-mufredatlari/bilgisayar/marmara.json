@@ -1,0 +1,535 @@
+{
+ "universite": "Marmara Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://cse-eng.marmara.edu.tr/en/undergraduate-program/curriculum",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "ATA121",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 1,
+   "kod": "MBG1201",
+   "ad": "Introduction to Modern Biology",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "CSE1200",
+   "ad": "Introduction to Computer Engineering",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "CSE1241",
+   "ad": "Computer Programming I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "MATH1001",
+   "ad": "Calculus I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS1101",
+   "ad": "Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS1103",
+   "ad": "Physics Lab I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TRD121",
+   "ad": "Türk Dili I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 2,
+   "kod": "ATA122",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 2,
+   "kod": "CSE1242",
+   "ad": "Computer Programming II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "MATH1002",
+   "ad": "Calculus II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "MATH2256",
+   "ad": "Linear Algebra for Computer Engineering",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS1102",
+   "ad": "Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS1104",
+   "ad": "Physics Lab II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "TRD122",
+   "ad": "Türk Dili II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 3,
+   "kod": "CSE2023",
+   "ad": "Discrete Computational Structures",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "CSE2225",
+   "ad": "Data Structures",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "ECON2004",
+   "ad": "Engineering Economy",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "EE2031",
+   "ad": "Electric Circuits",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 3,
+   "kod": "MATH2055",
+   "ad": "Differential Equations",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 3,
+   "kod": "MATH2059",
+   "ad": "Numerical Methods",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 4,
+   "kod": "CSE2246",
+   "ad": "Analysis of Algorithms",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 4,
+   "kod": "CSE2138",
+   "ad": "Systems Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CSE2260",
+   "ad": "Principles of Programming Languages",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "EE2032",
+   "ad": "Electronics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "STAT2253",
+   "ad": "Introduction to Probability and Statistics",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 5,
+   "kod": "CSE3000",
+   "ad": "Summer Practice I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CSE3215",
+   "ad": "Digital Logic Design",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 5,
+   "kod": "CSE3033",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 5,
+   "kod": "CSE3055",
+   "ad": "Database Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "CSE3063",
+   "ad": "Object-Oriented Software Design",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 5,
+   "kod": "IE3081",
+   "ad": "Modeling and Discrete Simulation",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE3038",
+   "ad": "Computer Organization",
+   "tur": "Z",
+   "havuz": "bilgisayar-organizasyonu"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE3044",
+   "ad": "Software Engineering",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 6,
+   "kod": "CSE3048",
+   "ad": "Introduction to Signals and Systems",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CSE3264",
+   "ad": "Formal Languages and Automata Theory",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 6,
+   "kod": "IE3235",
+   "ad": "Operations Research",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "COM2202",
+   "ad": "Technical Comm. and Entrepreneurship",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE4000",
+   "ad": "Summer Practice II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE4074",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 7,
+   "kod": "CSE4219",
+   "ad": "Principles of Embedded System Design",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE4297",
+   "ad": "Engineering Project I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "ISG121",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CSE4288",
+   "ad": "Introduction to Machine Learning",
+   "tur": "Z",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4298",
+   "ad": "Engineering Project II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "ISG122",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4026",
+   "ad": "Introduction to Robotics and Control Theory",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4032",
+   "ad": "Introduction to Distributed Systems",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4034",
+   "ad": "Advanced Unix Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4038",
+   "ad": "Introduction to Parallel Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4040",
+   "ad": "Cloud Computing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4044",
+   "ad": "Software Project Management",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4053",
+   "ad": "Information Systems: Analysis and Design",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4056",
+   "ad": "Management of Information Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4057",
+   "ad": "Information Systems Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4058",
+   "ad": "Fundamentals of Electronic Commerce",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4059",
+   "ad": "Internet Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4061",
+   "ad": "Compiler Design",
+   "tur": "S",
+   "havuz": "derleyici-tasarimi"
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4062",
+   "ad": "Introduction to Data Science and Analytics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4063",
+   "ad": "Fundamentals of Data Mining",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4065",
+   "ad": "Introduction to Computational Genomics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4066",
+   "ad": "Introduction to Cryptography",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4067",
+   "ad": "Introduction to Blockchain Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4070",
+   "ad": "Software Frameworks",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4075",
+   "ad": "Wireless and Mobile Networks",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4082",
+   "ad": "Artificial Intelligence",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4083",
+   "ad": "Computer Graphics",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4084",
+   "ad": "Multimedia Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4085",
+   "ad": "Human Computer Interaction",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4086",
+   "ad": "Mobile Device Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4217",
+   "ad": "Microprocessors",
+   "tur": "S",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4093",
+   "ad": "Special Topics in Computer Engineering I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4094",
+   "ad": "Special Topics in Computer Engineering II",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4095",
+   "ad": "Special Topics in Computer Engineering III",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CSE4096",
+   "ad": "Special Topics in Computer Engineering IV",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

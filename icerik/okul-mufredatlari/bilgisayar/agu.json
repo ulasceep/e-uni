@@ -1,0 +1,444 @@
+{
+ "universite": "Abdullah Gül Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://cmpw4.agu.edu.tr/undergraduate-course-plan",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "MATH 101",
+   "ad": "Calculus I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS 101",
+   "ad": "Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS 107",
+   "ad": "Physics Lab I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "COMP 103",
+   "ad": "Art of Computing",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "GLB 101",
+   "ad": "Agu Ways",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "ENG 101",
+   "ad": "English I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MATH 102",
+   "ad": "Calculus II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS 102",
+   "ad": "Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS 108",
+   "ad": "Physics Lab II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "COMP 103",
+   "ad": "Object-Oriented Programming",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 2,
+   "kod": "COMP 104",
+   "ad": "Exploring Computer Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "CP100",
+   "ad": "Career Planning",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "ENG 101",
+   "ad": "English II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "COMP 114",
+   "ad": "Data Structures and Algorithms",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "COMP 103",
+   "ad": "Mobile Programming",
+   "tur": "Z",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 3,
+   "kod": "EE 203",
+   "ad": "Digital Design",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "EE 213",
+   "ad": "Digital Design Lab",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "COMP 114",
+   "ad": "Software Engineering",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 4,
+   "kod": "COMP208",
+   "ad": "Mathematical Modeling and Algorithmic Thinking",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "COMP 351",
+   "ad": "Summer Training I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "COMP 208",
+   "ad": "Algorithm Analysis",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 5,
+   "kod": "EE 203",
+   "ad": "Computer Organization",
+   "tur": "Z",
+   "havuz": "bilgisayar-organizasyonu"
+  },
+  {
+   "yy": 6,
+   "kod": "COMP 114",
+   "ad": "Systems Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "EE 203",
+   "ad": "Embedded Systems",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "COMP 306",
+   "ad": "Formal Languages and Automata Theory",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 6,
+   "kod": "COMP 308",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 7,
+   "kod": "COMP351",
+   "ad": "Summer Training II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "COMP 491",
+   "ad": "Capstone Project I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "OHS 401",
+   "ad": "Occupational Health and Safety I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 400",
+   "ad": "Workplace Experience",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "OHS 402",
+   "ad": "Occupational Health and Safety II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "EE 423",
+   "ad": "Optics and Photonics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "EE 424",
+   "ad": "Fiber Optic Communications",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "EE 434",
+   "ad": "Sensors and Measurement",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "EE 440",
+   "ad": "Neural Engineering",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "EE 443",
+   "ad": "Biomedical Instrumentation and Signal Analysis",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "EE 465",
+   "ad": "Data Mining",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 8,
+   "kod": "EE 473",
+   "ad": "Introduction to Robotics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 421",
+   "ad": "Introduction to Blockchain",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 411",
+   "ad": "Communication Networks",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 413",
+   "ad": "Internet of Things",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 414",
+   "ad": "Network Security",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 405",
+   "ad": "Image Processing",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 431",
+   "ad": "Computer Vision",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 455",
+   "ad": "Linux for Engineers and Scientists",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 461",
+   "ad": "Deep Learning",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 462",
+   "ad": "Bioinformatics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 463",
+   "ad": "Computational Genomics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 464",
+   "ad": "Pattern Recognition",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 482",
+   "ad": "Parallel Architectures",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 415",
+   "ad": "Data Privacy",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 417",
+   "ad": "Introduction to Cryptography",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 468",
+   "ad": "Machine Learning in Python",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 1,
+   "kod": "MATH 151",
+   "ad": "Mathematics I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "CHEM 101",
+   "ad": "Chemistry for Engineers",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MATH 151",
+   "ad": "Mathematics II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MATH 203",
+   "ad": "Linear Algebra",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 4,
+   "kod": "MATH 152",
+   "ad": "Discrete Mathematics",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 4,
+   "kod": "COMP 101",
+   "ad": "Database Management Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "MATH 152",
+   "ad": "Probability and Statistics",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 5,
+   "kod": "COMP 203",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 8,
+   "kod": "COMP 430",
+   "ad": "Digital Image Processing",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

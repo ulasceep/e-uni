@@ -1,0 +1,612 @@
+{
+ "universite": "İzmir Ekonomi Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://ce.ieu.edu.tr/en/curr",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "ENG 101",
+   "ad": "Academic Skills in English I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "FENG 101",
+   "ad": "Fundamentals of Engineering Culture",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "IUE 100",
+   "ad": "Orientation and Career Planning",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MATH 153",
+   "ad": "Calculus I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS 100",
+   "ad": "General Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "SE 115",
+   "ad": "Introduction to Programming I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "SFL 1013",
+   "ad": "Second Foreign Languages I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "CE 112",
+   "ad": "Introduction to Computer Engineering",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 2,
+   "kod": "ENG 102",
+   "ad": "Academic Skills in English II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MATH 154",
+   "ad": "Calculus II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS 102",
+   "ad": "General Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "SE 116",
+   "ad": "Introduction to Programming II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "SFL 1024",
+   "ad": "Second Foreign Languages II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "CE 215",
+   "ad": "Discrete Mathematics for Computer Science",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "CE 221",
+   "ad": "Data Structures and Algorithms I",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "EEE 215",
+   "ad": "Introduction to Electrical Circuits and Electronics for Computer Engineers",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 3,
+   "kod": "MATH 240",
+   "ad": "Probability for Engineers",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 3,
+   "kod": "SFL 201",
+   "ad": "Second Foreign Languages III",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CE 216",
+   "ad": "Fundamental Topics in Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CE 223",
+   "ad": "Database Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 4,
+   "kod": "ENG 210",
+   "ad": "Technical English for Engineers",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MATH 207",
+   "ad": "Introduction to Differential Equations I",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "SFL 202",
+   "ad": "Second Foreign Languages IV",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "TURK 100",
+   "ad": "Turkish",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CE 315",
+   "ad": "Automata Theory and Formal Languages",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 5,
+   "kod": "CE 323",
+   "ad": "Operating System Concepts",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 5,
+   "kod": "EEE 242",
+   "ad": "Digital Design",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 5,
+   "kod": "MATH 250",
+   "ad": "Linear Algebra for Engineers",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 5,
+   "kod": "SE 302",
+   "ad": "Principles of Software Engineering",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 6,
+   "kod": "CE 316",
+   "ad": "Programming Paradigms",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CE 326",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "CE 346",
+   "ad": "Computer Architecture and Organization",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 6,
+   "kod": "FENG 345",
+   "ad": "Numerical Methods for Engineers I",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 6,
+   "kod": "MATH 236",
+   "ad": "Engineering Statistics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CEST 400",
+   "ad": "Engineering Summer Training (4 weeks)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "FENG 497",
+   "ad": "Multidisciplinary Engineering Projects",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "TMD 001",
+   "ad": "Complementary Engineering Courses",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "FENG 498",
+   "ad": "Engineering Capstone",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "HIST 100",
+   "ad": "Principles of Atatürk and History of Revolution",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 8,
+   "kod": "TMD 002",
+   "ad": "Complementary Engineering Courses",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 304",
+   "ad": "Operating Systems Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 320",
+   "ad": "Application Development with MATLAB",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 322",
+   "ad": "Pattern Recognition",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 340",
+   "ad": "Cryptography and Network Security",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 8,
+   "kod": "CE 342",
+   "ad": "Fundamentals of Microprocessors",
+   "tur": "S",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 8,
+   "kod": "CE 344",
+   "ad": "Advanced Machine Learning",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 345",
+   "ad": "Introduction to Machine Learning",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 8,
+   "kod": "CE 350",
+   "ad": "Linux Utilities and Shell Scripting",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 360",
+   "ad": "Wireless Communications",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 370",
+   "ad": "Distributed Database Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 380",
+   "ad": "Computational Geometry",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 390",
+   "ad": "Analysis of Algorithms",
+   "tur": "S",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 8,
+   "kod": "CE 395",
+   "ad": "Special Topics in Machine Learning",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 401",
+   "ad": "Algorithms Design",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 405",
+   "ad": "Programming for Bioinformatics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 407",
+   "ad": "Introduction to Cloud Computing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 450",
+   "ad": "Distributed Systems and Parallel Computing",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 8,
+   "kod": "CE 455",
+   "ad": "Deep Neural Networks",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 462",
+   "ad": "Intoduction to Sparse Representations",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 466",
+   "ad": "Computer Vision",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 470",
+   "ad": "Introduction to Neural Networks",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 475",
+   "ad": "Fundamentals and Applications of Machine Learning",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 476",
+   "ad": "Music and Computers",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 477",
+   "ad": "Data Science",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 485",
+   "ad": "Linear and Integer Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CE 490",
+   "ad": "Introduction to Digital Image Processing",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 8,
+   "kod": "SE 204",
+   "ad": "Human-Computer Interaction",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 306",
+   "ad": "Database Management Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 307",
+   "ad": "Concepts of Object-Oriented Programming",
+   "tur": "S",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 8,
+   "kod": "SE 309",
+   "ad": "Concepts of Programming Languages",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 310",
+   "ad": "Advanced C++: Templates and Generic Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 311",
+   "ad": "Software Architecture",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 313",
+   "ad": "Computer Graphics",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 8,
+   "kod": "SE 330",
+   "ad": "Advanced Game Development",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 352",
+   "ad": "Network Programming in Computer Games",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 354",
+   "ad": "Artificial Intelligence in Computer Games",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 8,
+   "kod": "SE 355",
+   "ad": "Mobile Game Development",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 362",
+   "ad": "Server-Side Scripting Languages",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 410",
+   "ad": "Software Framework Applications",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 420",
+   "ad": "Artificial Intelligence and Expert Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 431",
+   "ad": "3D Modeling in Computer Games",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 432",
+   "ad": "3D Animation in Computer Games",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 460",
+   "ad": "Software Measurement",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 480",
+   "ad": "Client Side Scripting Languages",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "SE 482",
+   "ad": "E-Business: Administration, Security and Marketing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "FENG 372",
+   "ad": "Project Management",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

@@ -33,6 +33,9 @@ def yariyil(metin):
     t = kucuk(metin).strip()
     if len(t) > 60:
         return None
+    m = re.fullmatch(r"([1-4])\s*(?:st|nd|rd|th)?\.?\s*(?:year|yil|sinif)\s*[-,]?\s*(fall|autumn|spring|guz|bahar)(?:\s+(?:semester|term|donemi|yariyili))?", sade(t))
+    if m:
+        return (int(m.group(1)) - 1) * 2 + (1 if m.group(2) in ("fall", "autumn", "guz") else 2)
     if re.fullmatch(r"(freshman|sophomore|junior|senior)\s+(semester|term)\s*[12]", t):
         return {"freshman": 0, "sophomore": 2, "junior": 4, "senior": 6}[t.split()[0]] + int(t[-1])
     if len(ARTIK.sub("", re.sub(r"\b(?:i{1,3}|iv|vi{0,3}|v|first|second|third|fourth|fifth|sixth|seventh|eighth|birinci|ikinci|ucuncu|dorduncu|besinci|altinci|yedinci|sekizinci)\b", "", sade(t))).strip()) > 3:
@@ -138,11 +141,32 @@ def tarayici_hucreleri(url):
     return [c.strip() for c in re.split(r"[\t\n]+", t) if c.strip()], t
 
 
+KOD_AD = re.compile(r"^([A-ZÇĞİÖŞÜ]{1,6}[\s\-]?\d{3,4}[A-Z]{0,2})\s+[-–:]?\s*([A-Za-zÇĞİÖŞÜçğıöşü].{2,})$")
+
+
 def satirlar_genel(h):
     """[(yy, kod, ad, tur)]"""
     from collections import Counter
+    # "BM101 Bilgisayar Mühendisliğine Giriş" gibi kod ve adın aynı hücrede olduğu sayfalar
+    ayrik = []
+    for x in h:
+        m = KOD_AD.match(x)
+        ayrik += [m.group(1), m.group(2)] if m and not yariyil(x) else [x]
+    h = ayrik
+    # "Ders Adı | Kod | Tür" sırasıyla yazılmış sayfalar (ad koddan önce): sırayı "Kod | Ad" yap
+    ters = 0
+    for k in range(1, len(h) - 1):
+        if KOD.match(h[k]) and re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]{3}", h[k - 1]) and not KOD.match(h[k - 1]) \
+                and (kucuk(h[k + 1]) in TUR or re.fullmatch(r"[\d.,+ ]+", h[k + 1])):
+            ters += 1
+    if ters >= 15:
+        h = h[:]
+        for k in range(1, len(h) - 1):
+            if KOD.match(h[k]) and re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]{3}", h[k - 1]) and not KOD.match(h[k - 1]) \
+                    and (kucuk(h[k + 1]) in TUR or re.fullmatch(r"[\d.,+ ]+", h[k + 1])):
+                h[k - 1], h[k] = h[k], h[k - 1]
     sik = {x for x, n in Counter(h).items() if n >= 6}  # "1 Yarıyıl" gibi süre sütunu değerleri başlık değildir
-    yy, sinif, sonuc, i, secmeli_blok, havuz_atla = None, None, [], 0, False, False
+    yy, sinif, sonuc, i, secmeli_blok, havuz_atla, sinif_yeni, sira_yy = None, None, [], 0, False, False, False, 0
 
     def satir_basi(j):
         """h[j] yeni bir ders satırının kodu mu? (ön koşul sütunundaki kodlardan ayırmak için: ardından ders adı gelmeli)"""
@@ -155,10 +179,22 @@ def satirlar_genel(h):
         m = re.fullmatch(r"(first|second|third|fourth|birinci|ikinci|ucuncu|dorduncu|[1-4])\.?\s*(year|yil|sinif|class)", t)
         if m:
             sinif = {"first": 1, "second": 2, "third": 3, "fourth": 4, "birinci": 1, "ikinci": 2, "ucuncu": 3, "dorduncu": 4}.get(m.group(1)) or int(m.group(1))
+            # art arda gelen sınıf sekmeleri ("1. Sınıf 2. Sınıf 3. Sınıf 4. Sınıf") bir sınıf başlığı değildir
+            komsu = [h[k] for k in (i - 1, i + 1) if 0 <= k < len(h)]
+            sinif_yeni = not any(re.fullmatch(r"[1-4]\.?\s*(sinif|year|yil)", sade(k)) for k in komsu)
             i += 1; continue
-        m = re.fullmatch(r"(autumn|fall|guz|spring|bahar)(\s+(semester|term|donemi|yariyili|donem))?", t)
-        if m and sinif:
-            yy = (sinif - 1) * 2 + (1 if m.group(1) in ("autumn", "fall", "guz") else 2)
+        m = re.fullmatch(r"(?:20\d\d\s*-\s*20\d\d\s+)?(autumn|fall|guz|spring|bahar)(\s+(semester|term|donemi|yariyili|donem))?(\s+(dersleri|courses))?", t)
+        if m:
+            guz = m.group(1) in ("autumn", "fall", "guz")
+            if sinif and sinif_yeni:
+                yy = (sinif - 1) * 2 + (1 if guz else 2)
+            else:
+                # sınıf başlığı yoksa (ör. sekmeler sayfanın başında toplanmış) dönemler sırayla ilerler
+                sira_yy += 1
+                if (sira_yy % 2 == 1) != guz:
+                    sira_yy += 1
+                yy = sira_yy
+            sinif_yeni = False
             i += 1; continue
         y = yariyil(x) if not KOD.match(x) and x not in sik else None
         if y and 1 <= y <= 8:
@@ -167,14 +203,14 @@ def satirlar_genel(h):
             # seçmeli havuzu başlığı: altındaki dersler seçmelidir; sosyal/serbest/üniversite havuzları alınmaz
             secmeli_blok, havuz_atla = True, bool(re.search(r"sosyal|serbest|universite|ortak|non|free|social|kultur", t))
             i += 1; continue
-        if yy and satir_basi(i):
+        if yy and yy <= 8 and satir_basi(i):
             ad = h[i + 1]
             if len(ad) > 120:
                 i += 1; continue
             # satırın geri kalanı: sonraki ders satırına ya da yarıyıl başlığına kadar
             j, kuyruk = i + 2, []
             while j < len(h) and j < i + 12 and not satir_basi(j) and not (yariyil(h[j]) and h[j] not in sik) \
-                    and not re.fullmatch(r"(first|second|third|fourth|birinci|ikinci|ucuncu|dorduncu|[1-4])\.?\s*(year|yil|sinif|class)|(autumn|fall|guz|spring|bahar)(\s+(semester|term|donemi|yariyili|donem))?"
+                    and not re.fullmatch(r"(first|second|third|fourth|birinci|ikinci|ucuncu|dorduncu|[1-4])\.?\s*(year|yil|sinif|class)|(?:20\d\d\s*-\s*20\d\d\s+)?(autumn|fall|guz|spring|bahar)(\s+(semester|term|donemi|yariyili|donem))?(\s+(dersleri|courses))?"
                                          r"|(teknik |bolum |alan |mesleki )?(secmeli dersler?|secmeli ders havuzu|elective courses?|technical electives?)( listesi| list)?:?", sade(h[j])) \
                     and not (HAVUZ_BASLIGI.fullmatch(sade(h[j])) and sum(1 for k in kuyruk if re.fullmatch(r"[\d.,+ ]+", k)) >= 2):
                 kuyruk.append(h[j]); j += 1
@@ -192,7 +228,20 @@ def satirlar_genel(h):
                 sonuc.append((yy, re.sub(r"\s+", " ", x), baslik(ad), tur))
             i = j; continue
         i += 1
-    return secmeli_suz(sonuc)
+    # Bir yarıyılda 12'den fazla "zorunlu" görünüyorsa sayfanın sonundaki ders kataloğu/seçmeli listesi o yarıyıla
+    # yapışmıştır (tür sütunu olmayan sayfalar): diğer yarıyılların ortancası kadar zorunludan sonrakiler seçmeli sayılır
+    from collections import Counter
+    say = Counter(r[0] for r in sonuc if r[3] == "Z")
+    normal = sorted(n for n in say.values() if n <= 12) or [8]
+    sinir = max(4, normal[len(normal) // 2])  # diğer yarıyılların ortanca zorunlu ders sayısı
+    sira, duzelt = Counter(), []
+    for r in sonuc:
+        if r[3] == "Z" and say[r[0]] > 12:
+            sira[r[0]] += 1
+            if sira[r[0]] > sinir:
+                r = (r[0], r[1], r[2], "S")
+        duzelt.append(r)
+    return secmeli_suz(duzelt)
 
 
 BOLUM = r"bilgisayar muhendisligi|computer engineering|bilgisayar muh\.?|bilg\.? muh"
