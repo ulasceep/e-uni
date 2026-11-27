@@ -1,0 +1,381 @@
+{
+ "universite": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği Programı",
+ "kaynak": "https://ubys.gibtu.edu.tr/AIS/OutcomeBasedLearning/Home/Index",
+ "plan": "Bilgisayar Mühendisliği Programı Öğretim Planı (2020)",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "BMB101",
+   "ad": "Bilgisayar Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BMB102",
+   "ad": "Türk Dili - I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 1,
+   "kod": "BMB103",
+   "ad": "Yabancı Dil - I (İngilizce)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "BMB104",
+   "ad": "Matematik - I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "BMB105",
+   "ad": "Fizik - I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "BMB106",
+   "ad": "Liner Cebir",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "BMB107",
+   "ad": "Bilgisayar Programlama - I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 2,
+   "kod": "BMB201",
+   "ad": "Görsel Programlamaya Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BMB202",
+   "ad": "Türk Dili - II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 2,
+   "kod": "BMB203",
+   "ad": "Yabancı Dil - II (İngilizce)",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BMB204",
+   "ad": "Matematik - II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "BMB205",
+   "ad": "Fizik - II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "BMB207",
+   "ad": "Bilgisayar Programlama - II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 3,
+   "kod": "BMB301",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi - I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 3,
+   "kod": "BMB302",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 3,
+   "kod": "BMB303",
+   "ad": "Veri Yapıları ve Algoritma",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "BMB304",
+   "ad": "Web ve İnternet Teknolojileri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BMB305",
+   "ad": "Elektrik Devre Temelleri",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 3,
+   "kod": "BMB306",
+   "ad": "Mesleki İngilizce",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BMB401",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi - II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 4,
+   "kod": "BMB402",
+   "ad": "Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 4,
+   "kod": "BMB403",
+   "ad": "Elektroniğe Giriş",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BMB404",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 4,
+   "kod": "BMB405",
+   "ad": "Olasılık ve İstatistik",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 4,
+   "kod": "BMB406",
+   "ad": "Veritabanı Yönetimi",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 4,
+   "kod": "BMB407",
+   "ad": "Staj - I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BMB408",
+   "ad": "Mantıksal Devre Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BMB501",
+   "ad": "Bilgisayar Ağlarına Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 5,
+   "kod": "BMB502",
+   "ad": "Mikro İşlemciler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BMB503",
+   "ad": "Bilgisayar Mimarisi",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 5,
+   "kod": "BMB504",
+   "ad": "Otomata Teorisi",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 5,
+   "kod": "BMB505",
+   "ad": "Nesne Tabanlı Programlama - I",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 5,
+   "kod": "BMB506",
+   "ad": "Web Tasarımı ve Programlama",
+   "tur": "Z",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 6,
+   "kod": "BMB601",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 6,
+   "kod": "BMB602",
+   "ad": "Sunucu İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BMB603",
+   "ad": "Sistem Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BMB604",
+   "ad": "Algoritma Analizi ve Tasarım",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 6,
+   "kod": "BMB605",
+   "ad": "Nesne Tabanlı Programlama - II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BMB606",
+   "ad": "Yapay Zekaya Giriş",
+   "tur": "Z",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 6,
+   "kod": "BMB607",
+   "ad": "Staj - II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BMB701",
+   "ad": "İş Sağlığı ve Güvenliği - I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BMB702",
+   "ad": "Proje - I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BMB801",
+   "ad": "İş Sağlığı ve Güvenliği - II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BMB802",
+   "ad": "Proje - II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BMB809",
+   "ad": "Kariyer Planlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BMB703",
+   "ad": "Yapay Öğrenme ve Yapay Sinir Ağları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BMB705",
+   "ad": "Derin Öğrenmenin Temelleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BMB803",
+   "ad": "Python İle Derin Öğrenme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BMB825",
+   "ad": "Veri Madenciliği",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 8,
+   "kod": "BMB805",
+   "ad": "Genetik Algoritma",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BMB806",
+   "ad": "Akan Veriye Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BMB807",
+   "ad": "Makine Öğrenmesine Giriş",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 8,
+   "kod": "BMB808",
+   "ad": "E-Ticaret",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

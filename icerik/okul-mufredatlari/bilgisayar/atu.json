@@ -1,0 +1,1067 @@
+{
+ "universite": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://obs.atu.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=06&curSunit=11145",
+ "plan": "2026 müfredatı",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "CAL1",
+   "ad": "Calculus I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "CEN123",
+   "ad": "Introduction to Computer Engineering",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "CIF101",
+   "ad": "Introduction to Programming",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "ENG103",
+   "ad": "Academic and Technical English Skills",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "HIS1",
+   "ad": "Ataturk s Principles and History of Turkish Revolution I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHY1",
+   "ad": "Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHY1L",
+   "ad": "Physics I Laboratory",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TUR1",
+   "ad": "Turkish Language I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 2,
+   "kod": "CAL2",
+   "ad": "Calculus II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "CIF102",
+   "ad": "Discrete Mathematics",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 2,
+   "kod": "CIF104",
+   "ad": "Object Oriented Programming",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 2,
+   "kod": "HIS2",
+   "ad": "Ataturk s Principles and History of Turkish Revolution II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHY2",
+   "ad": "Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHY2L",
+   "ad": "Physics II Laboratory",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "TUR2",
+   "ad": "Turkish Language II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 3,
+   "kod": "CEN209",
+   "ad": "Logic Design",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "CEN211",
+   "ad": "Probability",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 3,
+   "kod": "CIF203",
+   "ad": "Data Structures",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "CIF205",
+   "ad": "Web Design and Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CEN214",
+   "ad": "Statistics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CEN224",
+   "ad": "Database Management Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 4,
+   "kod": "CEN226",
+   "ad": "Automata Theory",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 4,
+   "kod": "CEN228",
+   "ad": "Digital Electronics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CEN311",
+   "ad": "Computer Organization",
+   "tur": "Z",
+   "havuz": "bilgisayar-organizasyonu"
+  },
+  {
+   "yy": 5,
+   "kod": "CEN313",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 5,
+   "kod": "CEN315",
+   "ad": "Programming Languages",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CEN319",
+   "ad": "Software Engineering and Project Management",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 5,
+   "kod": "CEN321",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 5,
+   "kod": "CEN323",
+   "ad": "Numerical Analysis",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 5,
+   "kod": "OHS1",
+   "ad": "Occupational Health and Safety I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEN348",
+   "ad": "Summer Internship",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEN350",
+   "ad": "Theory of Computation",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CIF302",
+   "ad": "Design and Analysis of Algorithms",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 6,
+   "kod": "CIF304",
+   "ad": "Law and Ethics in Informatics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "OHS2",
+   "ad": "Occupational Health and Safety II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEN320",
+   "ad": "File Structures and Indexing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEN324",
+   "ad": "Compiler Design",
+   "tur": "S",
+   "havuz": "derleyici-tasarimi"
+  },
+  {
+   "yy": 6,
+   "kod": "CEN328",
+   "ad": "Computer Graphics",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 6,
+   "kod": "CEN352",
+   "ad": "Artificial Intelligence",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 6,
+   "kod": "CEN356",
+   "ad": "Digital Signal Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEN358",
+   "ad": "Embedded Systems Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEN360",
+   "ad": "Prompt Engineering",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CEN455",
+   "ad": "Graduation Project",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CEN495",
+   "ad": "Multidisciplinary Design Project",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF461",
+   "ad": "Career Planning and Entrepreneurship",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF401",
+   "ad": "AI for Audio Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF402",
+   "ad": "AI for Forensic Sciences",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF403",
+   "ad": "Big Data Analytics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF404",
+   "ad": "Cognitive Robotics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF405",
+   "ad": "Collective Intelligence",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF406",
+   "ad": "Combinatorics and Graph Theory",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF409",
+   "ad": "Cyber Security",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 7,
+   "kod": "CIF410",
+   "ad": "Data Intensive Applications",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF412",
+   "ad": "Distributed Systems",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 7,
+   "kod": "CIF415",
+   "ad": "Fundamentals of Blockchain",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF416",
+   "ad": "Fuzzy Logic",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF417",
+   "ad": "Game Design and Development",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF418",
+   "ad": "Generative AI",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF419",
+   "ad": "Human Computer Interaction",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF420",
+   "ad": "Internet of Things",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF421",
+   "ad": "Introduction to Bioinformatics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF422",
+   "ad": "Introduction to Cryptography",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF423",
+   "ad": "Introduction to E-commerce",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF424",
+   "ad": "Introduction to High Performance Computing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF425",
+   "ad": "Introduction to Large Language Models",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF426",
+   "ad": "Introduction to Quantum Computation",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF427",
+   "ad": "Introduction to Recommender Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF428",
+   "ad": "Introduction to Robotics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF429",
+   "ad": "Introduction to Virtual Reality",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF430",
+   "ad": "Introduction to Web Application Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF431",
+   "ad": "Malware Analysis",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF432",
+   "ad": "Mobile Programming",
+   "tur": "S",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 7,
+   "kod": "CIF433",
+   "ad": "Multithreaded Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF434",
+   "ad": "Network Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF435",
+   "ad": "Network Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF436",
+   "ad": "Pattern Recognition",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF438",
+   "ad": "Social Network Analysis",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF439",
+   "ad": "Software Quality Assurance",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF440",
+   "ad": "User Experience Design",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF441",
+   "ad": "Computer Vision",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF442",
+   "ad": "Data Analytics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF443",
+   "ad": "Data Privacy and Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF444",
+   "ad": "Data Visualization",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF445",
+   "ad": "Deep Learning",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF446",
+   "ad": "Image Processing",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 7,
+   "kod": "CIF447",
+   "ad": "Information Retrieval Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF448",
+   "ad": "Introduction to Data Mining",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 7,
+   "kod": "CIF449",
+   "ad": "Introduction to Natural Language Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF450",
+   "ad": "Machine Learning",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 7,
+   "kod": "CIF451",
+   "ad": "Optimization Algorithms",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF452",
+   "ad": "Scientific Computing Techniques",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF453",
+   "ad": "Scripting Languages",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF454",
+   "ad": "Software Design Patterns",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF455",
+   "ad": "Software Project Development",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF462",
+   "ad": "Network Management and Administration",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF463",
+   "ad": "Advanced System Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CIF465",
+   "ad": "Introduction to Data Science",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CEN496",
+   "ad": "Applied Engineering Education",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF401",
+   "ad": "AI for Audio Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF402",
+   "ad": "AI for Forensic Sciences",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF403",
+   "ad": "Big Data Analytics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF404",
+   "ad": "Cognitive Robotics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF405",
+   "ad": "Collective Intelligence",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF406",
+   "ad": "Combinatorics and Graph Theory",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF409",
+   "ad": "Cyber Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF410",
+   "ad": "Data Intensive Applications",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF412",
+   "ad": "Distributed Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF415",
+   "ad": "Fundamentals of Blockchain",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF416",
+   "ad": "Fuzzy Logic",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF417",
+   "ad": "Game Design and Development",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF418",
+   "ad": "Generative AI",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF419",
+   "ad": "Human Computer Interaction",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF420",
+   "ad": "Internet of Things",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF421",
+   "ad": "Introduction to Bioinformatics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF422",
+   "ad": "Introduction to Cryptography",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF423",
+   "ad": "Introduction to E-commerce",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF424",
+   "ad": "Introduction to High Performance Computing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF425",
+   "ad": "Introduction to Large Language Models",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF426",
+   "ad": "Introduction to Quantum Computation",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF427",
+   "ad": "Introduction to Recommender Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF428",
+   "ad": "Introduction to Robotics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF429",
+   "ad": "Introduction to Virtual Reality",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF430",
+   "ad": "Introduction to Web Application Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF431",
+   "ad": "Malware Analysis",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF432",
+   "ad": "Mobile Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF433",
+   "ad": "Multithreaded Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF434",
+   "ad": "Network Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF435",
+   "ad": "Network Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF436",
+   "ad": "Pattern Recognition",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF438",
+   "ad": "Social Network Analysis",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF439",
+   "ad": "Software Quality Assurance",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF440",
+   "ad": "User Experience Design",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF441",
+   "ad": "Computer Vision",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF442",
+   "ad": "Data Analytics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF443",
+   "ad": "Data Privacy and Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF444",
+   "ad": "Data Visualization",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF445",
+   "ad": "Deep Learning",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF446",
+   "ad": "Image Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF447",
+   "ad": "Information Retrieval Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF448",
+   "ad": "Introduction to Data Mining",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF449",
+   "ad": "Introduction to Natural Language Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF450",
+   "ad": "Machine Learning",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF451",
+   "ad": "Optimization Algorithms",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF452",
+   "ad": "Scientific Computing Techniques",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF453",
+   "ad": "Scripting Languages",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF454",
+   "ad": "Software Design Patterns",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF455",
+   "ad": "Software Project Development",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF462",
+   "ad": "Network Management and Administration",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF463",
+   "ad": "Advanced System Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CIF465",
+   "ad": "Introduction to Data Science",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN496",
+   "ad": "Applied Engineering Education",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

@@ -1,0 +1,738 @@
+{
+ "universite": "Şırnak Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://obs.sirnak.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=3&curSunit=5234",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "BM110",
+   "ad": "Bilgisayar Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BM111",
+   "ad": "Bilgisayar Biliminin Temelleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "BM112",
+   "ad": "Fizik-1",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "BM113",
+   "ad": "Matematik-1",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "BM114",
+   "ad": "Algoritma ve Programlama-1",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BM115",
+   "ad": "Dijital Okuryazarlık",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "OZ101",
+   "ad": "Türk Dili-1",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 1,
+   "kod": "OZ105",
+   "ad": "Kariyer Planlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "OZ121",
+   "ad": "İngilizce-1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BM210",
+   "ad": "Algoritma ve Programlama-2",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "BM211",
+   "ad": "Elektrik Devreleri",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 2,
+   "kod": "BM212",
+   "ad": "Fizik-2",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "BM213",
+   "ad": "Matematik-2",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "OZ102",
+   "ad": "Türk Dili-2",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 2,
+   "kod": "OZ122",
+   "ad": "İngilizce-2",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BM214",
+   "ad": "Proje Yönetimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BM215",
+   "ad": "Mühendislik Etiği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BM216",
+   "ad": "Bilim ve Teknoloji Tarihi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BM217",
+   "ad": "Araştırma Geliştirme Teknikleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BM218",
+   "ad": "Etkili İletişim ve Davranış Teknikleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BM310",
+   "ad": "Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "BM311",
+   "ad": "Veri Yapıları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "BM312",
+   "ad": "Mesleki İngilizce",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BM313",
+   "ad": "Sistemler ve Sinyal İşleme",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BM314",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 3,
+   "kod": "BM315",
+   "ad": "Sayısal Tasarım",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "OZ103",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi-1",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 4,
+   "kod": "BM410",
+   "ad": "Bilgisayar Organizasyonu ve Mimarisi",
+   "tur": "Z",
+   "havuz": "bilgisayar-organizasyonu"
+  },
+  {
+   "yy": 4,
+   "kod": "BM411",
+   "ad": "Nesne Tabanlı Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 4,
+   "kod": "BM412",
+   "ad": "Olasılık ve İstatistik",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 4,
+   "kod": "BM413",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "OZ104",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi-2",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 4,
+   "kod": "BM414",
+   "ad": "Yapay Zekâ",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 4,
+   "kod": "BM415",
+   "ad": "Sayısal Yöntemler",
+   "tur": "S",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 4,
+   "kod": "BM416",
+   "ad": "Bilgi Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BM417",
+   "ad": "Makine Öğrenmesi",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 4,
+   "kod": "BM418",
+   "ad": "Görüntü İşleme",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 5,
+   "kod": "BM512",
+   "ad": "Mikroişlemciler",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 5,
+   "kod": "BM513",
+   "ad": "Biçimsel Diller ve Otomata Teorisi",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 5,
+   "kod": "BM514",
+   "ad": "Veri tabanı Yönetim Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "BM515",
+   "ad": "Programlama Dilleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BM516",
+   "ad": "Mesleki Uygulama-1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BM517",
+   "ad": "Bilgisayarlı Grafik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BM518",
+   "ad": "Sayısal Kontrol",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BM519",
+   "ad": "Veri Biliminin Temelleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BM520",
+   "ad": "Yapay Sinir Ağları ve Bulanık Mantık",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BM521",
+   "ad": "Bilgisayar Görmesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BM610",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "BM611",
+   "ad": "Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "BM612",
+   "ad": "Algoritma Analizi",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 6,
+   "kod": "BM613",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 6,
+   "kod": "BM614",
+   "ad": "Bilgi Güvenliği",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 6,
+   "kod": "BM615",
+   "ad": "Derin Öğrenme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BM616",
+   "ad": "Bulut Bilişim",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BM617",
+   "ad": "Gömülü Sistem Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BM618",
+   "ad": "Oyun Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BM619",
+   "ad": "Elektronik Ticaret",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BM620",
+   "ad": "Nesnelerin İnterneti",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BM621",
+   "ad": "Yazılım Test Mühendisliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BM622",
+   "ad": "Yöneylem Araştırması",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BM623",
+   "ad": "Paralel Programlama İlkeleri",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 6,
+   "kod": "BM624",
+   "ad": "Ontoloji Mühendisliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM711",
+   "ad": "Bilgisayar Mühendisliği Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM712",
+   "ad": "Mesleki Uygulama-2",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM713",
+   "ad": "Fikri ve Sınai Mülkiyet Hakları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM714",
+   "ad": "İşletme Yönetimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM715",
+   "ad": "Sosyal Medya ve Etik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM716",
+   "ad": "Dijital Dönüşümün Temelleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM717",
+   "ad": "İnsan Kaynakları Yönetimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM718",
+   "ad": "Mobil Programlama",
+   "tur": "S",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 7,
+   "kod": "BM719",
+   "ad": "Web Servisleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM720",
+   "ad": "Duyarga Ağları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM721",
+   "ad": "Veri Madenciliği",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 7,
+   "kod": "BM722",
+   "ad": "Bilgisayar Mimarisi",
+   "tur": "S",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 7,
+   "kod": "BM723",
+   "ad": "Ağ Güvenliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM724",
+   "ad": "Blokzincir Teknolojisi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM725",
+   "ad": "Sosyal Ağ Analizi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM726",
+   "ad": "Paralel ve Dağıtık Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM727",
+   "ad": "Optimizasyon Teknikleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM728",
+   "ad": "Mobil Uygulamalar",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM729",
+   "ad": "Simülasyon ve Modelleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM730",
+   "ad": "İş Hukuku",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BM731",
+   "ad": "Medikal Görüntü İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM811",
+   "ad": "Bitirme Projesi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM812",
+   "ad": "Mühendislik Ekonomisi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM813",
+   "ad": "Girişimcilik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM815",
+   "ad": "Toplam Kalite Yönetimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM816",
+   "ad": "Yönetim Sosyolojisi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM817",
+   "ad": "İş Sağlığı ve Güvenliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM818",
+   "ad": "Tasarım Desenleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM819",
+   "ad": "Biyoinformatik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM820",
+   "ad": "Web Teknolojileri ve Programlama",
+   "tur": "S",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 8,
+   "kod": "BM821",
+   "ad": "Derleyici Tasarımı",
+   "tur": "S",
+   "havuz": "derleyici-tasarimi"
+  },
+  {
+   "yy": 8,
+   "kod": "BM822",
+   "ad": "Kuantum Hesaplama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM823",
+   "ad": "Ağ Teknolojileri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM824",
+   "ad": "Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM825",
+   "ad": "Sistem Mühendisliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM826",
+   "ad": "Coğrafi Bilgi Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM827",
+   "ad": "Robotik ve Otonom Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM828",
+   "ad": "Yüksek Performanslı Hesaplama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM829",
+   "ad": "Bilgisayar Destekli Tasarım",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM830",
+   "ad": "Siber Güvenlik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM831",
+   "ad": "Süreç Madenciliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BM832",
+   "ad": "Fiberoptik Haberleşme",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

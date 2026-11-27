@@ -1,0 +1,815 @@
+{
+ "universite": "Kütahya Dumlupınar Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://obs.dpu.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=13&curSunit=13171",
+ "plan": "2023 müfredatı",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "131711003",
+   "ad": "Türk Dili I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 1,
+   "kod": "131711100",
+   "ad": "Bilgisayar Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "131711101",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 1,
+   "kod": "G111",
+   "ad": "Fizik I Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "131711302",
+   "ad": "Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "131711352",
+   "ad": "Physics I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "G121",
+   "ad": "Matematik I Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "131711306",
+   "ad": "Matematik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "131711356",
+   "ad": "Mathematics I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "G131",
+   "ad": "Bilgisayar ve Programlamaya Giriş Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "131711128",
+   "ad": "Bilgisayar ve Programlamaya Giriş",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "131711178",
+   "ad": "Introduction to Computer and Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "131711009",
+   "ad": "İngilizce I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "KP1317101",
+   "ad": "Kariyer Planlaması",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "131712004",
+   "ad": "Türk Dili II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 2,
+   "kod": "131712104",
+   "ad": "Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 2,
+   "kod": "131712303",
+   "ad": "Fizik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "131712307",
+   "ad": "Matematik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "G112",
+   "ad": "Algoritmalar ve Programlama Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "131712129",
+   "ad": "Algoritmalar ve Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "131712179",
+   "ad": "Algorithms and Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "G122",
+   "ad": "Deney Aletleri ve Ölçümler Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "131712103",
+   "ad": "Deney Aletleri ve Ölçümler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "131712153",
+   "ad": "Experimental Instruments and Measurements",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "131712010",
+   "ad": "İngilizce II",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "131713001",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 3,
+   "kod": "131713108",
+   "ad": "Devre Teorileri",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 3,
+   "kod": "131713109",
+   "ad": "Lojik Tasarım",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "131713115",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "131713309",
+   "ad": "Matematik III",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "G211",
+   "ad": "Sayısal Analiz Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "131713310",
+   "ad": "Sayısal Analiz",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 3,
+   "kod": "131713360",
+   "ad": "Numerical Analysis",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "G221",
+   "ad": "C Programlama Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "131713107",
+   "ad": "C Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "131713157",
+   "ad": "C Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "131714002",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 4,
+   "kod": "131714111",
+   "ad": "Veri Yapıları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 4,
+   "kod": "131714112",
+   "ad": "Olasılık ve İstatistik",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 4,
+   "kod": "131714115",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "131714122",
+   "ad": "Görsel Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "G212",
+   "ad": "Nesneye Dayalı Programlama Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "131714110",
+   "ad": "Nesneye Dayalı Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 4,
+   "kod": "131714160",
+   "ad": "Object-Oriented Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "G232",
+   "ad": "Elektronik Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "131714113",
+   "ad": "Elektronik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "131714163",
+   "ad": "Electronics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "131715115",
+   "ad": "Mikroişlemciler",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 5,
+   "kod": "131715117",
+   "ad": "Programlama Dilleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "131715118",
+   "ad": "Sinyaller ve Sistemler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "131715119",
+   "ad": "Algoritma Analizi",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 5,
+   "kod": "131715996",
+   "ad": "Staj I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "G341",
+   "ad": "Veri Tabanı Yönetim Sistemleri Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "131715123",
+   "ad": "Veri Tabanı Yönetim Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "131715173",
+   "ad": "Database Management Systems",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "131716120",
+   "ad": "Bilgisayar Mimarisi",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 6,
+   "kod": "G312",
+   "ad": "İnternet Programlama Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "131716163",
+   "ad": "İnternet Programlama",
+   "tur": "Z",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 6,
+   "kod": "131716213",
+   "ad": "Internet Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "G322",
+   "ad": "Bilgisayar Grafikleri Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "131716126",
+   "ad": "Bilgisayar Grafikleri",
+   "tur": "Z",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 6,
+   "kod": "131716176",
+   "ad": "Computer Graphics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "G332",
+   "ad": "İşletim Sistemleri Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "131716117",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "131716167",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "G342",
+   "ad": "Hesaplama Kuramı Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "131716125",
+   "ad": "Hesaplama Kuramı",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 6,
+   "kod": "131716175",
+   "ad": "Theory of Computation",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "131716510",
+   "ad": "Sanal ve Artırılmış Gerçeklik Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "131716511",
+   "ad": "Görüntü İşlemenin Temelleri",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 7,
+   "kod": "131717161",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 7,
+   "kod": "131717998",
+   "ad": "Staj II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "G411",
+   "ad": "Bilgisayar Ağları Ders Grubu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717124",
+   "ad": "Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 7,
+   "kod": "131717174",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "1317MTHG01",
+   "ad": "Modern Web Geliştirme Temelleri (Doğuş Bilgi İşlem ve Tek. Hiz. A.Ş.)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "G451",
+   "ad": "Mühendislik Çözümlemeleri Ders Grubu",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717901",
+   "ad": "Gerçekçi Modelleme ve Simülasyon Çözümlemeleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717902",
+   "ad": "Bulanık Mantık Çözümlemeleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717903",
+   "ad": "Görsel Programlama Çözümlemeleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717904",
+   "ad": "Web Tabanlı Uygulama Çözümlemeleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717906",
+   "ad": "Paralel Bilgisayar Çözümlemeleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717907",
+   "ad": "Gömülü Sistem Çözümlemeleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717908",
+   "ad": "Mobil Tabanlı Uygulama Çözümlemeleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717909",
+   "ad": "Bilgi Erişim Sistemleri Çözümlemeleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717910",
+   "ad": "Kontrol ve Otomasyon Çözümlemeleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "131717911",
+   "ad": "Yapay Zekâ Çözümlemeleri",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 8,
+   "kod": "131718127",
+   "ad": "Mühendislik Ekonomisi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718554",
+   "ad": "Metin Madenciliğine Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718754",
+   "ad": "Sağlıkta Yapay Zeka",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "G442",
+   "ad": "Mühendislik Projesi Ders Grubu",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718951",
+   "ad": "Gerçekçi Modelleme ve Simülasyon Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718952",
+   "ad": "Bulanık Mantık Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718953",
+   "ad": "Görsel Programlama Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718954",
+   "ad": "Web Tabanlı Uygulama Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718955",
+   "ad": "Gömülü Sistem Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718957",
+   "ad": "Paralel Bilgisayar Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718958",
+   "ad": "Mobil Sistem Programlama Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718959",
+   "ad": "Bilgisayar Ağları Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718960",
+   "ad": "Mobil Tabanlı Uygulama Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718961",
+   "ad": "Bilgi Erişim Sistemleri Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718962",
+   "ad": "Yapay Zekâ Projesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "G452",
+   "ad": "Mühendislik Tasarımı Ders Grubu",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718001",
+   "ad": "Mühendislik Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718901",
+   "ad": "Gerçekçi Modelleme ve Simülasyon Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718902",
+   "ad": "Bulanık Mantık Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718903",
+   "ad": "Görsel Programlama Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718904",
+   "ad": "Web Tabanlı Uygulama Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718905",
+   "ad": "Gömülü Sistem Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718906",
+   "ad": "Paralel Bilgisayar Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718907",
+   "ad": "Mobil Sistem Programlama Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718908",
+   "ad": "Bilgisayar Ağları Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718909",
+   "ad": "Mobil Tabanlı Uygulama Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718910",
+   "ad": "Bilgi Erişim Sistemleri Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "131718911",
+   "ad": "Yapay Zekâ Tasarımı",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

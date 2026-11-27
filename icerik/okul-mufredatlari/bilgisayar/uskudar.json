@@ -1,0 +1,360 @@
+{
+ "universite": "Üsküdar Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği (İngilizce)",
+ "kaynak": "https://obs.uskudar.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=02&curSunit=1022",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "CHEM105",
+   "ad": "General Chemistry I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "COME103",
+   "ad": "Introduction to Computer Engineering",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "ENG103",
+   "ad": "English I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MATH105",
+   "ad": "Calculus I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS103",
+   "ad": "Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "RCUL103",
+   "ad": "University Culture I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "RPSC109",
+   "ad": "Positive Psychology and Communication Skills",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "COME102",
+   "ad": "Introduction to Algorithms and Programming",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 2,
+   "kod": "COME104",
+   "ad": "Discrete Mathematics",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 2,
+   "kod": "ENG104",
+   "ad": "English II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MATH104",
+   "ad": "Basic Linear Algebra",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "MATH106",
+   "ad": "Calculus II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS104",
+   "ad": "Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "RCUL104",
+   "ad": "University Culture II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "ATA103",
+   "ad": "Principles of Atatürk and History of Revolutions I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 3,
+   "kod": "COME205",
+   "ad": "Data Structures",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "COME209",
+   "ad": "Introduction to Signals and Systems",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "COME215",
+   "ad": "Electronic Circuits",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 3,
+   "kod": "MATH203",
+   "ad": "Differential Equations",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 3,
+   "kod": "RPRE104",
+   "ad": "Entrepreneurship and Project Culture",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "TURK103",
+   "ad": "Turkish Language I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 4,
+   "kod": "ATA104",
+   "ad": "Principles of Atatürk and History of Revolutions II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 4,
+   "kod": "COME204",
+   "ad": "Logic Circuits",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 4,
+   "kod": "COME206",
+   "ad": "Object Oriented Programming",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 4,
+   "kod": "COME284",
+   "ad": "Summer Practice I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MATH204",
+   "ad": "Statistics",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 4,
+   "kod": "TURK104",
+   "ad": "Turkish Language II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 4,
+   "kod": "COME309",
+   "ad": "Web Programming",
+   "tur": "S",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 5,
+   "kod": "COME301",
+   "ad": "Database Management Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "COME305",
+   "ad": "Analysis of Algorithms",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 5,
+   "kod": "COME315",
+   "ad": "Computer Architecture",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 5,
+   "kod": "COME317",
+   "ad": "Intelligent Robotics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "COME401",
+   "ad": "Data Mining",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 6,
+   "kod": "COME302",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "COME322",
+   "ad": "Microprocessors",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 6,
+   "kod": "COME384",
+   "ad": "Summer Practice II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "MATH302",
+   "ad": "Numerical Analysis",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 6,
+   "kod": "COME405",
+   "ad": "Artificial Intelligence",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 6,
+   "kod": "COME407",
+   "ad": "Image Processing",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 6,
+   "kod": "COME424",
+   "ad": "Recommender Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "COME413",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 7,
+   "kod": "COME491",
+   "ad": "Graduation Project",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "COME421",
+   "ad": "Introduction to Computer Vision",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COME492",
+   "ad": "Graduation Thesis",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "OHS404",
+   "ad": "Occupational Health and Safety",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COME405",
+   "ad": "Artificial Intelligence",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COME407",
+   "ad": "Image Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COME408",
+   "ad": "Network Security",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 8,
+   "kod": "COME418",
+   "ad": "Natural Language Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "COME424",
+   "ad": "Recommender Systems",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

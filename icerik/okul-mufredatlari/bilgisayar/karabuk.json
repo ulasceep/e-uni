@@ -1,0 +1,703 @@
+{
+ "universite": "Karabük Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği (İngilizce)",
+ "kaynak": "https://obs.karabuk.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=0200&curSunit=181",
+ "plan": "2023 müfredatı",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "CAL195",
+   "ad": "Mathematics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "CHE195",
+   "ad": "General Chemistry",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "CPE101",
+   "ad": "Programming Languages I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "CPE103",
+   "ad": "Introduction to Computer Engineering",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "FOL183",
+   "ad": "Foreign Language I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "PHY195",
+   "ad": "General Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "TRK181",
+   "ad": "Turkish Language I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 2,
+   "kod": "CAL196",
+   "ad": "Mathematics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "CAL198",
+   "ad": "Linear Algebra",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "CEC118",
+   "ad": "Probability and Statistics",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 2,
+   "kod": "CPE104",
+   "ad": "Programming Languages II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "FOL184",
+   "ad": "Foreign Language II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "PHY196",
+   "ad": "General Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "TRK182",
+   "ad": "Turkish Language II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 3,
+   "kod": "CAL289",
+   "ad": "Differential Equations",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 3,
+   "kod": "CPE203",
+   "ad": "Logic Circuits",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "CPE205",
+   "ad": "Circuit Analysis",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 3,
+   "kod": "CPE207",
+   "ad": "Object-Oriented Programming",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 3,
+   "kod": "CPE209",
+   "ad": "Data Structures",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "FOL281",
+   "ad": "Technical Foreign Language I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "HST181",
+   "ad": "Ataturk's Principles and History of Revolutions I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 4,
+   "kod": "CPE204",
+   "ad": "Discrete Mathematics",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 4,
+   "kod": "CPE206",
+   "ad": "Algorithms",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 4,
+   "kod": "CPE208",
+   "ad": "Electronic Circuits",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CPE210",
+   "ad": "Database Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 4,
+   "kod": "CPE212",
+   "ad": "Internet Based Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "FOL282",
+   "ad": "Technical Foreign Language II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "HST182",
+   "ad": "Ataturk's Principles and History of Revolutions II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 5,
+   "kod": "CEC305",
+   "ad": "Occupational Health and Safety I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CEC315",
+   "ad": "Numerical Analysis",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 5,
+   "kod": "CPE305",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 5,
+   "kod": "CPE323",
+   "ad": "Microprocessors",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 5,
+   "kod": "CPE385",
+   "ad": "Practice I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CPE309",
+   "ad": "Data Communication",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CPE311",
+   "ad": "Computer Graphics",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 5,
+   "kod": "CPE313",
+   "ad": "Robot Technologies",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CPE315",
+   "ad": "System Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CPE317",
+   "ad": "Visual Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEC306",
+   "ad": "Occupational Health and Safety II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEC312",
+   "ad": "Ethics in Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CPE302",
+   "ad": "Automata Theory",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 6,
+   "kod": "CPE304",
+   "ad": "Computer Architecture",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 6,
+   "kod": "CPE306",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "CPE308",
+   "ad": "Signals and Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CPE310",
+   "ad": "Software Engineering",
+   "tur": "S",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 6,
+   "kod": "CPE312",
+   "ad": "Introduction to Machine Learning",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 6,
+   "kod": "CPE314",
+   "ad": "Remote Sensing Technologies",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CPE316",
+   "ad": "Embedded Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE485",
+   "ad": "Practice II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE487",
+   "ad": "Graduation Project I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE400",
+   "ad": "Vocational Training in Business",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE404",
+   "ad": "Parallel Programming",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 7,
+   "kod": "CPE405",
+   "ad": "Web Services",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE406",
+   "ad": "Game Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE407",
+   "ad": "GPS Based Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE408",
+   "ad": "Digital Signal Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE409",
+   "ad": "Image Processing",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 7,
+   "kod": "CPE410",
+   "ad": "Server Side Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE411",
+   "ad": "Artificial Intelligence",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 7,
+   "kod": "CPE412",
+   "ad": "Pattern Recognition",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE413",
+   "ad": "Wireless Networks",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE414",
+   "ad": "Mobile Programming",
+   "tur": "S",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 7,
+   "kod": "CPE415",
+   "ad": "Compiler Design",
+   "tur": "S",
+   "havuz": "derleyici-tasarimi"
+  },
+  {
+   "yy": 7,
+   "kod": "CPE416",
+   "ad": "Bioinformatics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE417",
+   "ad": "Data Mining",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 7,
+   "kod": "CPE418",
+   "ad": "Optimization Theory",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE419",
+   "ad": "Geographical Information Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE420",
+   "ad": "Computer and Network Security",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 7,
+   "kod": "CPE421",
+   "ad": "Cloud Computing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE422",
+   "ad": "Computer Vision and Imaging Techniques",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE450",
+   "ad": "Biomedical Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE451",
+   "ad": "Fundamentals of Radar Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE452",
+   "ad": "Industrial Automation Systems I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CPE453",
+   "ad": "Building Blocks of Blockchain Technology",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE488",
+   "ad": "Graduation Project II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE400",
+   "ad": "Vocational Training in Business",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE404",
+   "ad": "Parallel Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE405",
+   "ad": "Web Services",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE406",
+   "ad": "Game Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE407",
+   "ad": "GPS Based Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE408",
+   "ad": "Digital Signal Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE409",
+   "ad": "Image Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE410",
+   "ad": "Server Side Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE411",
+   "ad": "Artificial Intelligence",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE412",
+   "ad": "Pattern Recognition",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE413",
+   "ad": "Wireless Networks",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE414",
+   "ad": "Mobile Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE415",
+   "ad": "Compiler Design",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE416",
+   "ad": "Bioinformatics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE417",
+   "ad": "Data Mining",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE418",
+   "ad": "Optimization Theory",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE419",
+   "ad": "Geographical Information Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE420",
+   "ad": "Computer and Network Security",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE421",
+   "ad": "Cloud Computing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE422",
+   "ad": "Computer Vision and Imaging Techniques",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE450",
+   "ad": "Biomedical Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE451",
+   "ad": "Fundamentals of Radar Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE452",
+   "ad": "Industrial Automation Systems I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CPE453",
+   "ad": "Building Blocks of Blockchain Technology",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

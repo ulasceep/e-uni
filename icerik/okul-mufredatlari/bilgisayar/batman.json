@@ -1,0 +1,689 @@
+{
+ "universite": "Batman Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://obs.batman.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=02&curSunit=24",
+ "plan": "2023 müfredatı",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "02050121",
+   "ad": "Bilgisayar Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "02050122",
+   "ad": "Algoritmalar ve Programlama I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "02050123",
+   "ad": "Matematik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "02050124",
+   "ad": "Fizik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "02050130",
+   "ad": "Türk Dili ve Edebiyatı I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 1,
+   "kod": "02050132",
+   "ad": "Atatürk İlkeleri ve İnkılâp Tarihi I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 1,
+   "kod": "02050134",
+   "ad": "Yabancı Dil I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "02050221",
+   "ad": "Algoritmalar ve Programlama II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "02050222",
+   "ad": "Ayrık Yapılar",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 2,
+   "kod": "02050223",
+   "ad": "Matematik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "02050224",
+   "ad": "Fizik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "02050231",
+   "ad": "Türk Dili ve Edebiyatı II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 2,
+   "kod": "02050233",
+   "ad": "Atatürk İlkeleri ve İnkılâp Tarihi II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 2,
+   "kod": "02050235",
+   "ad": "Yabancı Dil II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "02050321",
+   "ad": "Veri Yapıları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "02050322",
+   "ad": "Elektronik Devreler",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 3,
+   "kod": "02050323",
+   "ad": "Elektrik Devreleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "02050324",
+   "ad": "Mühendislik Matematiği I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "02050325",
+   "ad": "Olasılık ve İstatistik",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 3,
+   "kod": "02050326",
+   "ad": "Mesleki İngilizce",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "02050327",
+   "ad": "Dijital Okuryazarlık",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "020503nn",
+   "ad": "Tosd I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "02050421",
+   "ad": "Nesneye Dayalı Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 4,
+   "kod": "02050422",
+   "ad": "Sayısal Tasarım",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 4,
+   "kod": "02050423",
+   "ad": "Veritabanı Yönetim Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 4,
+   "kod": "02050424",
+   "ad": "Programlama Dilleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "02050425",
+   "ad": "Mühendislik Matematiği II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "02050426",
+   "ad": "Yaz Stajı I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "020504nn",
+   "ad": "Tosd II",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "02050521",
+   "ad": "Sayısal Bilgisayar Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "02050522",
+   "ad": "Bilgisayar Ağları I",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 5,
+   "kod": "02050523",
+   "ad": "Windows Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "02050524",
+   "ad": "İşletim Sistemleri I",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 5,
+   "kod": "02050525",
+   "ad": "Mikroişlemciler",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 5,
+   "kod": "020505nn",
+   "ad": "Tosd III",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "020505n1",
+   "ad": "Tsd 1",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "02050506",
+   "ad": "Üst Ortam Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "02050526",
+   "ad": "Bilgisayar Destekli Tasarım",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "02050527",
+   "ad": "Biçimsel Diller ve Otomata Teorisi",
+   "tur": "S",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 5,
+   "kod": "02050528",
+   "ad": "Otomatik Kontrol Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "02050529",
+   "ad": "Yapay Zeka",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 6,
+   "kod": "02050621",
+   "ad": "Bilgisayar Mimarisi",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 6,
+   "kod": "02050622",
+   "ad": "Mikrodenetleyici Tabanlı Sistem Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "02050623",
+   "ad": "İşletim Sistemleri II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "02050624",
+   "ad": "Bilgisayar Ağları II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "02050625",
+   "ad": "Sinyaller ve Sistemler",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "02050626",
+   "ad": "Yaz stajı II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "020506nn",
+   "ad": "Tosd IV",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "020506n1",
+   "ad": "Tsd II",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "02050627",
+   "ad": "Web Programlama",
+   "tur": "S",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 6,
+   "kod": "02050628",
+   "ad": "Bilgisayar Grafikleri",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 6,
+   "kod": "02050629",
+   "ad": "Matlab ile mühendislik uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "02050630",
+   "ad": "Veri Madenciliği",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 7,
+   "kod": "02050721",
+   "ad": "Mühendislik Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050722",
+   "ad": "Algoritma Analizi",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 7,
+   "kod": "02050723",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 7,
+   "kod": "02057n1",
+   "ad": "TSD Yazılım/Donanım",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050725",
+   "ad": "Kriptoloji",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050727",
+   "ad": "Derleyici Tasarımı",
+   "tur": "S",
+   "havuz": "derleyici-tasarimi"
+  },
+  {
+   "yy": 7,
+   "kod": "02050728",
+   "ad": "Sistem Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050729",
+   "ad": "Web Servisleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050730",
+   "ad": "Simülasyon ve Modelleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050731",
+   "ad": "Sunucu Yazılım Teknolojileri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050733",
+   "ad": "Yöneylem Araştırması",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050734",
+   "ad": "Makine Öğrenmesi",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 7,
+   "kod": "02050735",
+   "ad": "Mobil Uygulama Geliştirme",
+   "tur": "S",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 7,
+   "kod": "02050736",
+   "ad": "Biyobilişim",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050737",
+   "ad": "Ağ Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050738",
+   "ad": "Blokzincir Teknolojileri ve Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050739",
+   "ad": "Yönetim Bilişim Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050740",
+   "ad": "Gömülü ve Gerçek Zamanlı Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050741",
+   "ad": "Kablosuz Ağ Teknolojileri ve Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050742",
+   "ad": "Fiber Optik Ağlar",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050743",
+   "ad": "Biyomedikal Veri İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "02050744",
+   "ad": "Sayısal Görüntü İşleme",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 8,
+   "kod": "02050821",
+   "ad": "Bitirme Projesi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050822",
+   "ad": "Bilgisayar ve Ağ Güvenliği",
+   "tur": "Z",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 8,
+   "kod": "02050823",
+   "ad": "İş Sağlığı ve Güvenliği",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "020508n1",
+   "ad": "TSD Yazılım/Donanım",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050824",
+   "ad": "Üst Ortam Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050827",
+   "ad": "Yapay Sinir Ağları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050828",
+   "ad": "Üretim Bilgi Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050829",
+   "ad": "İstemci Sunucu Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050830",
+   "ad": "Paralel ve Dağıtık Sistemler",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 8,
+   "kod": "02050831",
+   "ad": "Oyun Teknolojileri ve Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050832",
+   "ad": "Siber Tehditler ve Güvenlik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050833",
+   "ad": "Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050834",
+   "ad": "Nesnelerin İnterneti",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050835",
+   "ad": "Bulut Bilişimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050836",
+   "ad": "Derin Öğrenme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050837",
+   "ad": "Örüntü Tanıma",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050838",
+   "ad": "Semantik Web",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050839",
+   "ad": "VLSI Devre Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050840",
+   "ad": "Robotik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050841",
+   "ad": "Veri İletişimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050842",
+   "ad": "Sayısal Kontrol Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "02050843",
+   "ad": "Sistem Analizi ve Tasarımı",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

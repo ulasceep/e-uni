@@ -1,0 +1,395 @@
+{
+ "universite": "İstanbul Beykent Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği (En)",
+ "kaynak": "https://obs.beykent.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=03&curSunit=240",
+ "plan": "2026 müfredatı",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "TMD01",
+   "ad": "Tamamlayıcı Ders I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TMD02",
+   "ad": "Tamamlayıcı Ders II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TMD03",
+   "ad": "Tamamlayıcı Ders III",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TMD04",
+   "ad": "Tamamlayıcı Ders IV",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TMD05",
+   "ad": "Tamamlayıcı Ders V",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "141022600001101",
+   "ad": "Understanding University and Critical Thinking",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "222031202231102",
+   "ad": "English for Academic Purposes",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "441000000001101",
+   "ad": "Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "442000000001103",
+   "ad": "General Chemistry",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "461046200001101",
+   "ad": "Mathematics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "520048002261195",
+   "ad": "Career Planning and Introduction to Computer Engineering",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 2,
+   "kod": "223000000001101",
+   "ad": "Critical Reading and Writing in Turkish",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "441000000001102",
+   "ad": "Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "461046000001203",
+   "ad": "Linear Algebra",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "461046200001102",
+   "ad": "Mathematics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "461048105201201",
+   "ad": "Algorithms and Programming",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 2,
+   "kod": "482046203221101",
+   "ad": "Information and Data Literacy",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "224031300001101",
+   "ad": "Ataturk s Principles and History of Turkish Revolution and Establishment of Modern Turkey",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 3,
+   "kod": "441052000001209",
+   "ad": "Thermodynamics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "461048100001203",
+   "ad": "Discrete Mathematics",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "461052000001205",
+   "ad": "Mathematical Methods in Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "481048200001251",
+   "ad": "Data Structures and Algorithms",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "482048100001153",
+   "ad": "Programming Language Concepts",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "461000000001229",
+   "ad": "Numerical Analysis",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 4,
+   "kod": "462000000001223",
+   "ad": "Probability and Statistics",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 4,
+   "kod": "482048100001257",
+   "ad": "Object-oriented Programming with Java",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 4,
+   "kod": "482052000001202",
+   "ad": "Computer Applications in Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "523048100001202",
+   "ad": "Logic Circuits and Microprocessors",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 4,
+   "kod": "523048104411201",
+   "ad": "Fundamentals of Electrical Circuits in Computer Engineering",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 5,
+   "kod": "481000000001469",
+   "ad": "Formal Languages and Automata Theory",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 5,
+   "kod": "481052000001354",
+   "ad": "Software Engineering",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 5,
+   "kod": "482000000001221",
+   "ad": "Visual Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "482000000001357",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 5,
+   "kod": "482052304411359",
+   "ad": "Internet of Things",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "100000000001401",
+   "ad": "Internship I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "481000000001312",
+   "ad": "Computer Organization",
+   "tur": "Z",
+   "havuz": "bilgisayar-organizasyonu"
+  },
+  {
+   "yy": 6,
+   "kod": "482032200001254",
+   "ad": "Database Management Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 6,
+   "kod": "482052003221351",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "523048100001302",
+   "ad": "Embedded System Design",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "862072008531003",
+   "ad": "Risk Management in Occupational Health and Safety",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "481000000001481",
+   "ad": "Computer Engineering Design Project",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "482000000001433",
+   "ad": "Mobile Application Programming",
+   "tur": "Z",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 7,
+   "kod": "482032008601461",
+   "ad": "Computer and Network Security",
+   "tur": "Z",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 7,
+   "kod": "862072008531801",
+   "ad": "Advanced Occupational Safety and Health",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "481000000001424",
+   "ad": "Service Oriented Architectures",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "482048100001486",
+   "ad": "Computer Vision",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "481086004611401",
+   "ad": "Cyber Security and Big Data",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "482000000001489",
+   "ad": "Data Mining",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 8,
+   "kod": "100000000001402",
+   "ad": "Internship II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "345000000001103",
+   "ad": "Entrepreneurship",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "480000000001498",
+   "ad": "Graduation Project in Computer Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "481046004821401",
+   "ad": "Advanced Database Applications",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "482000000001376",
+   "ad": "Computer Graphics",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 8,
+   "kod": "481048200001433",
+   "ad": "Machine Learning",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 8,
+   "kod": "481052302261402",
+   "ad": "Artificial Intelligence and Deep Learning",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  }
+ ]
+}

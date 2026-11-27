@@ -1,0 +1,661 @@
+{
+ "universite": "İskenderun Teknik Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://obs.iste.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=25&curSunit=5650",
+ "plan": "2026 müfredatı",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "AİİT2-1101",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 1,
+   "kod": "BLM2-1105",
+   "ad": "Bilgisayar Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BLM2-1111",
+   "ad": "Algoritmalar ve Programlama I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "FLB2-1101",
+   "ad": "Fizik Laboratuarı I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "FZK2-1101",
+   "ad": "Fizik I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "İNG2-1101",
+   "ad": "İngilizce I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MTM2-1105",
+   "ad": "Matematik I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "TOY2-1101",
+   "ad": "Teknoloji Okuryazarlığı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TUR2-1101",
+   "ad": "Türk Dili I",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 2,
+   "kod": "AİİT2-1202",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 2,
+   "kod": "BLM2-1218",
+   "ad": "Algoritmalar ve Programlama II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 2,
+   "kod": "FLB2-1202",
+   "ad": "Fizik Laboratuarı II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "FZK2-1202",
+   "ad": "Fizik II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "İNG2-1202",
+   "ad": "İngilizce II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "LNC2-2019",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "MTM2-1206",
+   "ad": "Matematik II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "TUR2-1202",
+   "ad": "Türk Dili II",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 2,
+   "kod": "YOG2-1202",
+   "ad": "Yenilikçilik ve Girişimcilik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BLM2-2305",
+   "ad": "Veritabanı Yönetim Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 3,
+   "kod": "BLM2-2307",
+   "ad": "Sayısal Tasarım",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "BLM2-2311",
+   "ad": "Veri Yapıları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "BLM2-2335",
+   "ad": "Kesikli Matematiksel Yapılar",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "DFD2-2317",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "BLM2-2402",
+   "ad": "Olasılık ve İstatistik",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 4,
+   "kod": "BLM2-2410",
+   "ad": "Yazılım Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 4,
+   "kod": "BLM2-2414",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 4,
+   "kod": "BLM2-2416",
+   "ad": "Devre Elemanları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BLM2-2424",
+   "ad": "Sayısal Tasarım Laboratuvarı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "İSG2-2402",
+   "ad": "İş Sağlığı ve Güvenliği",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BLM2-2430",
+   "ad": "Görsel Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BLM2-2434",
+   "ad": "Bilgisayar Mühendisliği için Analiz Yazılımları ve Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BLM2-2436",
+   "ad": "Mantık Devreleri Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BLM2-2331",
+   "ad": "Teknik İngilizce",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BLM2-2337",
+   "ad": "Devre Elemanlari Laboratuvari",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BLM2-3509",
+   "ad": "Bilgisayar Mimarisi",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 5,
+   "kod": "BLM2-3515",
+   "ad": "Biçimsel Diller ve Otomatlar",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 5,
+   "kod": "BLM2-3517",
+   "ad": "Nesne Tabanlı Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 5,
+   "kod": "BLM2-3521",
+   "ad": "Bilgisayar Ağ Teknolojileri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BLM2-3535",
+   "ad": "Programlama Dilleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "ETK2-3501",
+   "ad": "Etik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3600",
+   "ad": "Staj",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3616",
+   "ad": "Mikroişlemciler",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3622",
+   "ad": "Web Tabanlı Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3644",
+   "ad": "Nümerik Yöntemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3646",
+   "ad": "İngilizce Yazışma",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "KRP2-3602",
+   "ad": "Kariyer Planlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3624",
+   "ad": "Bilgisayar Ağları",
+   "tur": "S",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3626",
+   "ad": "Mobil Teknolojiler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3630",
+   "ad": "Tip Bilişimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3632",
+   "ad": "Yapay Öğrenme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3634",
+   "ad": "Derleyici Tasarımları",
+   "tur": "S",
+   "havuz": "derleyici-tasarimi"
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3638",
+   "ad": "Graf Teorisi ve Algoritmaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BLM2-3640",
+   "ad": "Veri Bilimi ve Büyük Veri Analizine Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4799",
+   "ad": "Bitirme Projesi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "GNÇ2-4701",
+   "ad": "Gönüllülük Çalışmaları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "MOS2-4701",
+   "ad": "Karmaşık Mühendislik Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4701",
+   "ad": "Yapay Zeka",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4703",
+   "ad": "Sayısal İşaret İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4705",
+   "ad": "Mühendislikte Bilgisayar Uygulamaları I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4709",
+   "ad": "Mobil Uygulama Geliştirme",
+   "tur": "S",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4711",
+   "ad": "Betik Diller",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4715",
+   "ad": "Makine Öğrenmesi",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4717",
+   "ad": "Gömülü Yazılım Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4727",
+   "ad": "Parelel Bilgisayar Mimarisi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4729",
+   "ad": "Bilgisayar Mühendisliğinde Özel Konular I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4731",
+   "ad": "Tasarım ve Animasyon",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4733",
+   "ad": "VLSI Devre Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4735",
+   "ad": "Özel Konular I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4737",
+   "ad": "Algoritma Analizi",
+   "tur": "S",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4739",
+   "ad": "Bilgi ve Ağ Güvenliği",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4741",
+   "ad": "Mühendislikte İstatistik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4743",
+   "ad": "Bilgisayar Grafiklerinin Temelleri",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4745",
+   "ad": "Otomatik Kontrol I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4747",
+   "ad": "Otonom Sistemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BLM2-4749",
+   "ad": "Programlanabilir Denetleyiciler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4858",
+   "ad": "Proje Tasarımı",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4802",
+   "ad": "Yapay Zeka Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4804",
+   "ad": "Sayısal Görüntü İşleme",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4806",
+   "ad": "Mühendislikte Bilgisayar Uygulamaları II",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4810",
+   "ad": "Doğal Dil İşleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4812",
+   "ad": "Makina Öğrenmesi Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4814",
+   "ad": "Unix Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4816",
+   "ad": "Bilgisayar Mühendisliğinde Özel Konular II",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4822",
+   "ad": "Kablosuz Sensör Ağlar",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4826",
+   "ad": "FPGA ve Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4828",
+   "ad": "İnsan-Bilgisayar Etkileşimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4830",
+   "ad": "Özel Konular II",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4838",
+   "ad": "Oyun Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4840",
+   "ad": "Nesnelerin İnterneti Teknolojisi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4848",
+   "ad": "Robotik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4850",
+   "ad": "Makine Öğrenmesi Yaklaşımları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4852",
+   "ad": "Otomatik Kontrol II",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BLM2-4854",
+   "ad": "Sistem Modelleme ve Simulasyonu",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

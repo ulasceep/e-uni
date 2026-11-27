@@ -1,0 +1,423 @@
+{
+ "universite": "Muğla Sıtkı Koçman Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://obs.mu.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=07&curSunit=253",
+ "plan": "2026 müfredatı",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "CENG 1007",
+   "ad": "Introduction to Computer Science",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "CENG 1009",
+   "ad": "Programming Fundamentals",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "ENG 1803",
+   "ad": "Academic Writing and Oral Presentation Skills I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "ISG 1801",
+   "ad": "Occupational Health and Safety I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MATH 1851",
+   "ad": "Calculus I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS 1851",
+   "ad": "General Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 2,
+   "kod": "CENG 1004",
+   "ad": "Introduction to Object Oriented Programming",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 2,
+   "kod": "CENG 1010",
+   "ad": "Social and Professional Issues in Computer Science",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "ISG 1802",
+   "ad": "Occupational Health and Safety II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MATH 1852",
+   "ad": "Calculus II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "MATH 1856",
+   "ad": "Basic Linear Algebra for Engineers",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS 1852",
+   "ad": "General Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 3,
+   "kod": "CENG 2001",
+   "ad": "Data Structures and Algorithms",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "CENG 2005",
+   "ad": "Discrete Computational Structures",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "CENG 2007",
+   "ad": "Digital Logic Design",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "CHEM 2801",
+   "ad": "General Chemistry",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MATH 2855",
+   "ad": "Differential Equations",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "CENG 2010",
+   "ad": "Programming Language Concepts",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CENG 2012",
+   "ad": "Statistics and Probability for Engineers",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 4,
+   "kod": "CENG 2014",
+   "ad": "Design and Analysis of Algorithms",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 4,
+   "kod": "CENG 2032",
+   "ad": "Computer Organization",
+   "tur": "Z",
+   "havuz": "bilgisayar-organizasyonu"
+  },
+  {
+   "yy": 4,
+   "kod": "CENG 2034",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG 3005",
+   "ad": "Database Management Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG 3007",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG 3011",
+   "ad": "Summer Practice I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CENG 3507",
+   "ad": "Web Development and Programming",
+   "tur": "S",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG 3511",
+   "ad": "Artificial Intelligence",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG 3521",
+   "ad": "Data Mining",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG 3545",
+   "ad": "Mobile Application Development",
+   "tur": "S",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG 3547",
+   "ad": "Introduction to Computer Graphics",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 5,
+   "kod": "CENG 3549",
+   "ad": "Functional Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3004",
+   "ad": "Software Engineering",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3006",
+   "ad": "Introduction to Embedded Systems",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "ENG 3802",
+   "ad": "Academic Writing and Oral Presentation Skills II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3502",
+   "ad": "Dynamic Web Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3512",
+   "ad": "Evolutionary Computation",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3516",
+   "ad": "Statistical Computing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3522",
+   "ad": "Applied Machine Learning",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3526",
+   "ad": "Natural Language Processing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3530",
+   "ad": "Information Retrieval Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3544",
+   "ad": "Computer and Network Security",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3548",
+   "ad": "Web Mining",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3550",
+   "ad": "Decentralized Systems and Applications",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3552",
+   "ad": "Network Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3554",
+   "ad": "Fundamentals of Game Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CENG 3556",
+   "ad": "Andasis Network Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4005",
+   "ad": "Formal Languages and Abstract Machines",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4011",
+   "ad": "Senior Design Project I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4015",
+   "ad": "Summer Practice II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4501",
+   "ad": "Software Design Patterns",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4511",
+   "ad": "Operations Research",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4513",
+   "ad": "Modeling and Simulation",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4515",
+   "ad": "Data Science and Analytics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4525",
+   "ad": "Introduction to Bioinformatics",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4535",
+   "ad": "Distributed Computing",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 7,
+   "kod": "CENG 4541",
+   "ad": "Advanced Computer Networks",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG 4012",
+   "ad": "Senior Design Project II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG 4502",
+   "ad": "Software Validation, Verification and Testing",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CENG 4524",
+   "ad": "Fundamental Image Processing Techniques",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  }
+ ]
+}

@@ -1,0 +1,990 @@
+{
+ "universite": "Kırıkkale Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://obs.kku.edu.tr/oibs/bologna/index.aspx?lang=tr&curOp=showPac&curUnit=34&curSunit=89461",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "BİL1001",
+   "ad": "Programlama Tekniklerine Giriş",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "BİL1003",
+   "ad": "Bilgisayar Mühendisliğine Giriş",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 1,
+   "kod": "KKÜ1019",
+   "ad": "Matematik 1",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "MÜH0100",
+   "ad": "Lineer Cebir",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 1,
+   "kod": "MÜH1003",
+   "ad": "Fizik 1",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "OZD0101",
+   "ad": "Türk Dili 1",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-1"
+  },
+  {
+   "yy": 1,
+   "kod": "OZD0103",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi 1",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 1,
+   "kod": "OZD1101",
+   "ad": "İngilizce 1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BİL1002",
+   "ad": "Yapısal Programlama",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "BİL1004",
+   "ad": "Elektrik Devreleri",
+   "tur": "Z",
+   "havuz": "elektrik-elektronik-devreleri"
+  },
+  {
+   "yy": 2,
+   "kod": "BİL1008",
+   "ad": "Olasılık Teorisi",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 2,
+   "kod": "MÜH1002",
+   "ad": "Fizik 2",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "MÜH1006",
+   "ad": "Matematik 2",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "OZD0102",
+   "ad": "Türk Dili 2",
+   "tur": "Z",
+   "havuz": "bilgisayar-turk-dili-2"
+  },
+  {
+   "yy": 2,
+   "kod": "OZD0104",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi 2",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 2,
+   "kod": "OZD0106",
+   "ad": "İngilizce 2",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİL2001",
+   "ad": "Ayrık Matematik",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 3,
+   "kod": "BİL2003",
+   "ad": "Nesne Yönelimli Programlama",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 3,
+   "kod": "BİL2005",
+   "ad": "Mantıksal Devre Tasarımı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİL2007",
+   "ad": "Mantıksal Devre Tasarımı Laboratuvarı",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİL2009",
+   "ad": "Veri Yapıları",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "KÜG1020",
+   "ad": "İş Sağlığı ve Güvenliği 1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MÜH2007",
+   "ad": "Mesleki İngilizce 1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MÜH2120",
+   "ad": "Diferansiyel Denklemler",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 3,
+   "kod": "BİL2011",
+   "ad": "Teknoloji ve Etik",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİL2013",
+   "ad": "Kariyer Planlama ve Kişisel Gelişim",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "BİL2015",
+   "ad": "Dijital Okuryazarlık ve Eleştirel Düşünme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BİL2000",
+   "ad": "Staj 1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BİL2002",
+   "ad": "Bilgisayar Tasarımı ve Organizasyonu",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "BİL2004",
+   "ad": "Algoritmalar",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 4,
+   "kod": "BİL2006",
+   "ad": "Web Teknolojileri",
+   "tur": "Z",
+   "havuz": "web-programlama"
+  },
+  {
+   "yy": 4,
+   "kod": "KÜG1030",
+   "ad": "İş Sağlığı ve Güvenliği 2",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MÜH0150",
+   "ad": "Nümerik Analiz 1",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 4,
+   "kod": "MÜH2004",
+   "ad": "Elektronik Devreleri Laboratuvarı 1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MÜH2006",
+   "ad": "Elektronik Devreleri 1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MÜH2008",
+   "ad": "Mesleki İngilizce 2",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3001",
+   "ad": "Bilgisayar Mimarisi",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3003",
+   "ad": "İşletim Sistemleri",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3005",
+   "ad": "Veritabanı Sistemleri",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3010",
+   "ad": "Proje 1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3035",
+   "ad": "İstatistik",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "MÜH3007",
+   "ad": "Sunum Teknikleri ve Akademik İngilizce",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3007",
+   "ad": "Graf Teorisi*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3009",
+   "ad": "İnsan Bilgisayar Etkileşimi*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3011",
+   "ad": "Yapay Sinir Ağları*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3013",
+   "ad": "Kuyruk Teorisi*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3015",
+   "ad": "Ağ Teknolojilerinde Yönlendirme ve Anahtarlama*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3017",
+   "ad": "Mobil Programlama*",
+   "tur": "S",
+   "havuz": "mobil-programlama"
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3019",
+   "ad": "Optimizasyon Algoritmaları*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3021",
+   "ad": "Oyun Programlama*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3023",
+   "ad": "Bilgi Güvenliği*",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3025",
+   "ad": "Python Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3027",
+   "ad": "Temiz ve Okunabilir Kod Geliştirme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3029",
+   "ad": "FPGA ve Verilog Donanım Tanımlama Diline Giriş",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3031",
+   "ad": "E-Ticaret ve Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3037",
+   "ad": "Bilişim Etiği 1",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3039",
+   "ad": "Tıbbi Cihaz Yasal Düzenlemeleri ve Süreçler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3041",
+   "ad": "Biyomedikal Uygulamalar",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3043",
+   "ad": "Robotik Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3045",
+   "ad": "Çalışma Alan Semineri 1",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "BİL3047",
+   "ad": "Artırılmış ve Sanal Gerçeklik Uygulamaları 1",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "MÜH0003",
+   "ad": "Çevre ve Ekolojik Denge",
+   "tur": "S",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 5,
+   "kod": "MÜH3110",
+   "ad": "Programlama Dilleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3000",
+   "ad": "Staj 2",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3002",
+   "ad": "Biçimsel Diller ve Otomata",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3004",
+   "ad": "Mikroişlemciler",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3006",
+   "ad": "Veritabanı Uygulamaları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3020",
+   "ad": "Proje 2",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "MÜH3008",
+   "ad": "Sürdürülebilirlik ve İklim Değişikliği",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3008",
+   "ad": "Derleyici ve Kod Üretimi*",
+   "tur": "S",
+   "havuz": "derleyici-tasarimi"
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3012",
+   "ad": "Bilgisayar Mühendisliğinde Özel Konular*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3014",
+   "ad": "Genetik Algoritmalar ve Programlama*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3018",
+   "ad": "Web Programlama*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3022",
+   "ad": "Benzetim*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3024",
+   "ad": "Programlanabilir Mantık Denetleyicileri (PLC)",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3026",
+   "ad": "Java Programlama*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3028",
+   "ad": "Bilişim Hukuku*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3032",
+   "ad": "Bilişim Etiği 2",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3034",
+   "ad": "Tasarım Örüntüleri ve Mimarileri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3038",
+   "ad": "Yazılım Sistemleri ve Güvenliği",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3040",
+   "ad": "Veri Yönetimi ve Dosya Yapıları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3042",
+   "ad": "Yazılım Kalite Güvencesi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3044",
+   "ad": "Tıbbi Cihazlarda Kalite Yönetim Sisteminin Kurulması",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3046",
+   "ad": "GPU Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3048",
+   "ad": "Çalışma Alan Semineri 2",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3050",
+   "ad": "Tıp Bilişimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "BİL3052",
+   "ad": "Artırılmış ve Sanal Gerçeklik Uygulamaları 2",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "MÜH0002",
+   "ad": "Bulanık Mantık",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "MÜH3100",
+   "ad": "Sinyaller ve Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4000",
+   "ad": "Bitirme Projesi 1",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4001",
+   "ad": "Veri İletişimi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4003",
+   "ad": "Yazılım Mühendisliği",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4013",
+   "ad": "Sunucu ve Güvenlik Sistemleri",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "MÜH4007",
+   "ad": "Çok Disiplinli Mühendislik Tasarım Projesi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4005",
+   "ad": "Kriptografiye Giriş*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4007",
+   "ad": "Nesne Yönelimli Tasarım ve Analiz*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4009",
+   "ad": "İleri Bilgisayar Mimarisi*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4011",
+   "ad": "Ağ Optimizasyonu*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4015",
+   "ad": "Doğal Dil işleme*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4017",
+   "ad": "Bulut Bilişim ve Uygulamaları*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4019",
+   "ad": "Nesnelerin İnterneti*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4021",
+   "ad": "Veri Madenciliği*",
+   "tur": "S",
+   "havuz": "veri-madenciligi"
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4023",
+   "ad": "Makina Öğrenmesi*",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4025",
+   "ad": "Uzaktan Eğitim ve E-Öğrenme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4027",
+   "ad": "Algoritma Analizi 1",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4029",
+   "ad": "Endüstriyel Bilgisayarlar",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4031",
+   "ad": "Bilgisayar Mühendisliği Akademik Bilgi Yönetimi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4033",
+   "ad": "Bilgisayar Mühendisliğinde Akademik Çalışmalar 1",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4035",
+   "ad": "Paralel Ve Dağıtık Sistemler",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4037",
+   "ad": "Unity İle Oyun Geliştirme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4039",
+   "ad": "Tıbbi Görüntü İşleme",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4041",
+   "ad": "Modelleme ve Simülasyon",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "BİL4043",
+   "ad": "Büyük Dil Modelleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "MÜH4001",
+   "ad": "Gömülü Sistemler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "MÜH4100",
+   "ad": "Yapay Zeka",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4002",
+   "ad": "Bilgisayar Ağları",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4010",
+   "ad": "Bitirme Projesi 2",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4012",
+   "ad": "Yazılım Mühendisliği ve Uygulamaları",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4040",
+   "ad": "Mühendislik Ekonomisi",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4004",
+   "ad": "Sistem Programlama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4006",
+   "ad": "Kablosuz Mobil Ağlara Giriş*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4008",
+   "ad": "Kontrol Sistemleri*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4014",
+   "ad": "Mikrodenetleyiciler*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4016",
+   "ad": "Derin Öğrenme*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4018",
+   "ad": "İleri Programlama*",
+   "tur": "S",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4022",
+   "ad": "Mikroişlemciler Uygulamaları",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4024",
+   "ad": "Siber Güvenlik*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4026",
+   "ad": "Büyük Veri*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4028",
+   "ad": "Metin Madenciliği*",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4032",
+   "ad": "Bilgisayarlı Grafik ve Animasyon",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4034",
+   "ad": "Yazılım Geçerleme ve Sınama",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4036",
+   "ad": "Algoritma Analizi 2",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4038",
+   "ad": "Veri Gizleme",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4042",
+   "ad": "Büyük Ölçekli Yazılım Geliştirme ve Mimarileri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4044",
+   "ad": "Bilgisayar Mühendisliği Sektör Analizi",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4046",
+   "ad": "Bilgisayar Mühendisliğinde Akademik Çalışmalar 2",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "BİL4048",
+   "ad": "Sızma Testleri ve Güvenlik Önlemleri",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "MÜH0140",
+   "ad": "Nanoteknolojiler",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "MÜH4000",
+   "ad": "İşletmede Mesleki Eğitim",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "MÜH4002",
+   "ad": "Görüntü İşleme",
+   "tur": "S",
+   "havuz": null
+  }
+ ]
+}

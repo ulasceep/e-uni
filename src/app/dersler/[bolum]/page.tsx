@@ -69,35 +69,46 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
           <a href={okul.plan.kaynak} target="_blank" rel="noopener noreferrer" className="font-semibold text-mavi-700 underline">okulun resmi ders planı</a>
         </p>
       )}
-      {okul && [...new Set(okul.dersler.map((d) => d.yy))].sort((a, b) => a - b).map((yy) => (
-        <section key={yy} className="mt-10">
-          <h2 className="baslik border-b-2 border-mavi-100 pb-2 text-xl">{yariyilSinif(yy)}. Sınıf · {yariyilDonem(yy)} <span className="text-base font-semibold text-slate-500">({yy}. yarıyıl)</span></h2>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {okul.dersler.filter((d) => d.yy === yy).map((d) => {
-              const ust = <span className="block text-xs font-semibold text-slate-600">{d.kod}{d.tur === "S" ? " · Seçmeli" : ""}</span>;
-              if (d.ders) {
-                return (
-                  <li key={`${d.kod}-${d.ad}`}>
-                    <Link href={`/dersler/${bolum.id}/${d.ders.id}`} className="kart flex h-full items-center justify-between gap-3 p-4 transition hover:shadow-kabarik">
-                      <span>{ust}<span className="font-semibold">{d.ad}</span></span>
-                      {hazir.has(d.ders.id) ? <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>
-                        : dersIstegi(d.ders.id, d.ders.ad) ? <span className="etiket shrink-0 bg-limon text-limon-koyu">{dersIstegi(d.ders.id, d.ders.ad)!.benim ? "İstedin" : `${dersIstegi(d.ders.id, d.ders.ad)!.destek} istek`}</span> : null}
-                    </Link>
-                  </li>
-                );
-              }
-              // Sitede henüz karşılığı olmayan ders: adıyla istenebilir
-              const istek = istekHaritasi.get(istekAnahtari({ tur: "ders", bolumId: bolum.id, dersAdi: d.ad }));
-              return (
-                <li key={`${d.kod}-${d.ad}`} className="kart flex h-full flex-col justify-between gap-3 p-4">
+      {okul && [...new Set(okul.dersler.map((d) => d.yy))].sort((a, b) => a - b).map((yy) => {
+        const zorunlu = okul.dersler.filter((d) => d.yy === yy && d.tur === "Z");
+        const secmeli = okul.dersler.filter((d) => d.yy === yy && d.tur === "S");
+        const kart = (d: (typeof okul.dersler)[number]) => {
+          const ust = <span className="block text-xs font-semibold text-slate-600">{d.kod}{d.tur === "S" ? " · Seçmeli" : ""}</span>;
+          if (d.ders) {
+            const istek = dersIstegi(d.ders.id, d.ders.ad);
+            return (
+              <li key={`${d.kod}-${d.ad}`}>
+                <Link href={`/dersler/${bolum.id}/${d.ders.id}`} className="kart flex h-full items-center justify-between gap-3 p-4 transition hover:shadow-kabarik">
                   <span>{ust}<span className="font-semibold">{d.ad}</span></span>
-                  {istek?.durum !== "yayinda" && <IstekDugmesi kucuk govde={{ tur: "ders", dersAdi: d.ad }} istendi={istek?.benim ?? false} destek={istek?.destek ?? 0} metin="Bu dersi iste" />}
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-      ))}
+                  {hazir.has(d.ders.id) ? <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>
+                    : istek ? <span className="etiket shrink-0 bg-limon text-limon-koyu">{istek.benim ? "İstedin" : `${istek.destek} istek`}</span> : null}
+                </Link>
+              </li>
+            );
+          }
+          // Sitede henüz karşılığı olmayan ders: adıyla istenebilir
+          const istek = istekHaritasi.get(istekAnahtari({ tur: "ders", bolumId: bolum.id, dersAdi: d.ad }));
+          return (
+            <li key={`${d.kod}-${d.ad}`} className="kart flex h-full flex-col justify-between gap-3 p-4">
+              <span>{ust}<span className="font-semibold">{d.ad}</span></span>
+              {istek?.durum !== "yayinda" && <IstekDugmesi kucuk govde={{ tur: "ders", dersAdi: d.ad }} istendi={istek?.benim ?? false} destek={istek?.destek ?? 0} metin="Bu dersi iste" />}
+            </li>
+          );
+        };
+        return (
+          <section key={yy} className="mt-10">
+            <h2 className="baslik border-b-2 border-mavi-100 pb-2 text-xl">{yariyilSinif(yy)}. Sınıf · {yariyilDonem(yy)} <span className="text-base font-semibold text-slate-500">({yy}. yarıyıl)</span></h2>
+            {zorunlu.length > 0 && <ul className="mt-4 grid gap-3 sm:grid-cols-2">{zorunlu.map(kart)}</ul>}
+            {secmeli.length > 0 && (
+              // Seçmeli dersler kalabalık olabilir: katlanmış gelir (yalnızca seçmeli varsa açık)
+              <details className="mt-4" open={zorunlu.length === 0}>
+                <summary className="cursor-pointer select-none font-semibold text-mavi-700">Seçmeli dersler ({secmeli.length})</summary>
+                <ul className="mt-3 grid gap-3 sm:grid-cols-2">{secmeli.map(kart)}</ul>
+              </details>
+            )}
+          </section>
+        );
+      })}
 
       {[...gruplar.entries()].map(([grup, liste]) => (
         <section key={grup} className="mt-10">

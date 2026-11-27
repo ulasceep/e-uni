@@ -62,34 +62,37 @@ ESLEME = [
     (r"diferansiyel denklem|differential equation", "diferansiyel-denklemler"),
     (r"olasılık|probability|istatistik|statistics", "olasilik-istatistik"),
     (r"sayısal (analiz|yöntem|çözümleme|hesaplama)|nümerik|numerical (analysis|method)", "sayisal-analiz"),
-    (r"ayrık (matematik|yapı)|discrete (math|struct)|kesikli matematik", "ayrik-matematik"),
+    (r"ayrık (matematik|yapı|hesaplama)|discrete (math|struct|computation)|kesikli (matematik|hesaplama|yapı)", "ayrik-matematik"),
     (r"veri yapı|data struct", "veri-yapilari"),
     (r"nesne(ye)? (yönelimli|yönelik|tabanlı|dayalı)|object[\s\-]*orient", "nesneye-yonelik"),
-    (r"algoritma (analiz|tasarım)|algoritmaların (analiz|tasarım)|analysis of algorithm|design (and|&) analysis of algorithm|algorithm (analysis|design)|algoritmalar ve karmaşıklık", "algoritmalar"),
+    (r"^(algoritmalar|algorithms)( ?(i|1))?$|algoritma (analiz|tasarım)|algorithms? (design|analysis)|algoritma tasarımı ve analizi|algoritmaların (analiz|tasarım)|analysis of algorithm|design (and|&) analysis of algorithm|algorithm (analysis|design)|algoritmalar ve karmaşıklık", "algoritmalar"),
     (r"işletim sistem|operating system", "isletim-sistemleri"),
-    (r"veri ?taban|database", "veritabani"),
+    (r"veri ?taban|database", "veritabani"),  # ilişkisel olmayan/NoSQL dersleri aşağıdaki dışlama ile ayrılır
     (r"bilgisayar organizasyon|computer organi[sz]ation|bilgisayar örgütlenişi", "bilgisayar-organizasyonu"),
     (r"bilgisayar mimari|computer architecture", "bilgisayar-mimarisi"),
     (r"mikroişlemci|mikro ?bilgisayar|mikrodenetleyici|microprocessor|microcomputer|microcontroller", "mikroislemciler"),
     (r"sayısal (tasarım|devre|sistem|elektronik)|lojik|mantık devre|mantıksal tasarım|digital (circuit|logic|design|system)|logic (circuit|design)", "sayisal-tasarim"),
-    (r"biçimsel dil|otomat|formal language|automata|hesaplama (kuram|teori)|theory of computation", "bicimsel-diller"),
-    (r"bilgisayar ağ|computer network|veri iletişim|data communication|ağ programlama", "bilgisayar-aglari"),
+    (r"biçimsel dil|otomat|özdevinir|formal language|automata|hesaplama (kuram|teori)|theory of computation", "bicimsel-diller"),
+    (r"^(temel )?bilgisayar ağları( ?-? ?(i|1))?$|^computer networks?( ?-? ?(i|1))?$|^(veri (iletişimi|haberleşmesi) ve )?bilgisayar ağları( ve (veri iletişimi|sosyal ağlar))?$|^data communications? and computer networks$|bilgisayar ağlarına giriş|introduction to computer networks|computer communications?|bilgisayar haberleşme", "bilgisayar-aglari"),
     (r"yazılım mühendis|software engineering", "yazilim-muhendisligi"),
     (r"yapay zek|artificial intelligence", "yapay-zeka"),
-    (r"makine öğren|machine learning|learning from data|veriden öğrenme", "makine-ogrenmesi"),
+    (r"makine öğren|makina öğren|machine learning|learning from data|veriden öğrenme", "makine-ogrenmesi"),
     (r"derleyici|compiler", "derleyici-tasarimi"),
-    (r"bilgi güvenli|kriptograf|cryptograph|siber güvenlik|cyber ?security|information security|computer security|network security|ağ güvenli", "bilgi-guvenligi"),
+    (r"bilgi güvenli|bilgisayar güvenli|kriptograf|cryptograph|siber güvenlik|cyber ?security|information security|computer security|network security|ağ güvenli", "bilgi-guvenligi"),
     (r"web (programla|tasarım|teknoloji|geliştir|uygulama)|web programming|web development|internet programla", "web-programlama"),
-    (r"bilgisayar grafi|computer graphic", "bilgisayar-grafigi"),
+    (r"bilgisayar grafi|bilgisayarla grafik|computer graphic", "bilgisayar-grafigi"),
     (r"görüntü işle|image processing", "goruntu-isleme"),
     (r"dağıtık (sistem|hesaplama)|distributed (system|computing)|paralel (programla|hesaplama|sistem)|parallel (programming|computing)", "dagitik-sistemler"),
     (r"mobil (programla|uygulama|cihaz)|mobile (programming|application|app)", "mobil-programlama"),
     (r"veri madencili|data mining", "veri-madenciligi"),
-    (r"elektrik(sel)? devre|devre (teori|analiz)|electric(al)? circuit|circuit (theory|analysis)|elektronik|electronics", "elektrik-elektronik-devreleri"),
-    (r"bilgisayar mühendisliğine giriş|bilgisayar mühendisliği(ne)? giriş|introduction to computer engineering|intr\.? ?to ?comp\.? ?eng", "bilgisayar-muhendisligine-giris"),
+    (r"elektrik(sel)? (devre|ve elektronik)|elektrik[- ]elektronik|devre (teori|analiz)|electric(al)? circuit|circuit (theory|analysis)|elektronik devre|electronic circuit|^(temel |analog )?elektronik( (i|ii|1|2))?$|^(basic |analog )?electronics( (i|ii|1|2))?$|elektroniğe giriş|introduction to electronics", "elektrik-elektronik-devreleri"),
+    (r"bilgisayar mühendisliği kavramları|bilgisayar bilimlerine giriş|introduction to computer science|bilgisayar mühendisliğinin temelleri|bilgisayar mühendisliği temelleri|bilgisayar mühendisliğine giriş|bilgisayar mühendisliği(ne)? giriş|introduction to computer engineering|intr\.? ?to ?comp\.? ?eng", "bilgisayar-muhendisligine-giris"),
     (r"ileri programlama|advanced programming", "ileri-programlama"),
-    (r"programlamaya giriş|introduction to programming|algoritma(lar)? ve programlama|bilgisayar programlama|computer programming|programlama( dilleri)? (temel|esas)|programming (fundamentals|in c)|sci&eng comp|temel programlama", "programlama"),
-    (r"matematik|mathematics|calculus|analiz", "matematik"),
+    (r"programlamaya giriş|introduction to programming|^(temel )?algoritma(lar)? ve programlama|^(temel )?bilgisayar programlama|^computer programming|^programlama( dilleri)? (temel|esas)|programming (fundamentals|in c)|sci&eng comp|temel programlama"
+     r"|^programlama( lab\S*)?[\s\-]*(i|ii|1|2)?$|^programming[\s\-]*(i|ii|1|2)?$|^programming languages?[\s\-]*(i|ii|1|2)$|^programlama dilleri[\s\-]*(i|ii|1|2)$|programlama dillerine giriş"
+     r"|^(introduction to )?algorithms? and (computer )?programming|^algoritmalar ve .{1,20} ile programlama|^c (ile |dili ile )?programlama|^c programming|yapısal programlama|structured programming"
+     r"|programlama tekniklerine giriş|programlama ve problem çözme|programming and problem solving", "programlama"),
+    (r"matematik|mathematics|calculus|analiz|mathematical analysis", "matematik"),
     (r"fizik|physics", "fizik"),
 ]
 SIRALI = {"turk-dili": ("turk-dili-1", "turk-dili-2"), "ataturk-ilkeleri": ("ataturk-ilkeleri-1", "ataturk-ilkeleri-2"),
@@ -99,14 +102,23 @@ ORTAK = {"turk-dili-1", "turk-dili-2", "ataturk-ilkeleri-1", "ataturk-ilkeleri-2
 BOLUM_ONEKI = {"bilgisayar": "bilgisayar"}
 
 
+def sade(s):
+    """Aksansız karşılaştırma ("Programlamaya Giris" ile "Programlamaya Giriş" aynı sayılır)"""
+    return kucuk(s).translate(str.maketrans("şçğöü", "scgou"))
+
+
 def havuz_esle(ad, bolum="bilgisayar"):
-    k = kucuk(ad)
-    if re.search(r"secmeli|seçmeli|elective|staj|internship|bitirme|graduation|tasarım projesi|design project|kariyer|career|seminer|seminar|beden eğitimi|güzel sanat|ingilizce|english|yabancı dil|foreign language|academic|iş sağlığı|occupational", k):
+    k = sade(re.sub(r"\s+", " ", ad).strip())
+    if re.search(r"ders grubu$", k):
+        return None
+    if re.search(sade(r"secmeli|seçmeli|elective|staj|internship|bitirme|graduation|tasarım projesi|design project|kariyer planlama$|career planning$|seminer|seminar|beden eğitimi|güzel sanat|ingilizce|english|yabancı dil|foreign language|academic|iş sağlığı|occupational"), k):
+        return None
+    if re.search(sade(r"özel konular|special topics|ilişkisel olmayan|non-?relational|nosql|^(ileri|advanced) (?!programlama|programming)|genetik|genetic"), k) and not re.search(r"^(ileri|advanced) (programlama|programming)", k):
         return None
     for desen, hedef in ESLEME:
-        if re.search(desen.replace("ı", "i"), k):
+        if re.search(sade(desen), k):
             # "Matematik I/II" yalnızca düz matematik/calculus dersleriyse (ör. "Mühendislik Matematiği" değil)
-            if hedef == "matematik" and not re.fullmatch(r"(genel )?(matematik|mathematics|calculus|analiz)\s*-?\s*(i|ii|1|2)?", re.sub(r"\s+", " ", k).strip()):
+            if hedef == "matematik" and not re.fullmatch(sade(r"(genel |temel )?(matematik|mathematics|calculus|analiz|mathematical analysis|bilim ve mühendislik için analiz|matematiksel analiz)\s*-?\s*(i|ii|1|2)?"), k):
                 return None
             if hedef in SIRALI:
                 hedef = SIRALI[hedef][(sira(ad) or 1) - 1]
@@ -144,6 +156,15 @@ def plan_yaz(kisa, universite, program, kaynak, plan, satirlar, bolum="bilgisaya
         goruldu.add((yy, kod, ad))
         h = elle[kod] if kod in elle else havuz_esle(ad, bolum)
         dersler.append({"yy": yy, "kod": kod, "ad": ad, "tur": tur, "havuz": h})
+    # Her ortak ders planda bir kez bağlanır: önce zorunlu dersler, sonra seçmeliler (yarıyıl sırasıyla).
+    # Böylece "İleri Bilgisayar Mimarisi" gibi bir seçmeli, zorunlu "Bilgisayar Mimarisi"nin içeriğini almaz.
+    alinan = set()
+    for d in sorted(dersler, key=lambda d: (d["tur"] != "Z", d["yy"])):
+        if d["havuz"] and d["kod"] not in elle:
+            if d["havuz"] in alinan:
+                d["havuz"] = None
+            else:
+                alinan.add(d["havuz"])
     veri = {"universite": universite, "bolum": bolum, "program": program, "kaynak": kaynak, "plan": plan,
             "erisim": date.today().isoformat(), "dersler": dersler}
     hedef = os.path.join(KOK, "icerik", "okul-mufredatlari", bolum, f"{kisa}.json")

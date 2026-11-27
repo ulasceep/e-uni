@@ -18,7 +18,7 @@
    "kod": "FIZ 101EL",
    "ad": "Physics I Laboratory",
    "tur": "Z",
-   "havuz": "bilgisayar-fizik-1"
+   "havuz": null
   },
   {
    "yy": 1,
@@ -88,7 +88,7 @@
    "kod": "FIZ 102EL",
    "ad": "Physics II Laboratory",
    "tur": "Z",
-   "havuz": "bilgisayar-fizik-2"
+   "havuz": null
   },
   {
    "yy": 2,
@@ -179,7 +179,7 @@
    "kod": "BLG 242E",
    "ad": "Logic Circuits Laboratory",
    "tur": "Z",
-   "havuz": "sayisal-tasarim"
+   "havuz": null
   },
   {
    "yy": 4,
@@ -214,14 +214,14 @@
    "kod": "BLG 351E",
    "ad": "Microcomputer Lab.",
    "tur": "Z",
-   "havuz": "mikroislemciler"
+   "havuz": null
   },
   {
    "yy": 5,
    "kod": "EHB 311E",
    "ad": "Intr.to Electronics Laboratory",
    "tur": "Z",
-   "havuz": "elektrik-elektronik-devreleri"
+   "havuz": null
   },
   {
    "yy": 5,
@@ -235,7 +235,7 @@
    "kod": "BBF 303E",
    "ad": "Analysis of Algorithms II",
    "tur": "Z",
-   "havuz": "algoritmalar"
+   "havuz": null
   },
   {
    "yy": 6,
