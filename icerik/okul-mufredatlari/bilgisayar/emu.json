@@ -1,0 +1,283 @@
+{
+ "universite": "Doğu Akdeniz Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://www.emu.edu.tr/en/programs/computer-engineering-undergraduate-program/907?tab=curriculum",
+ "plan": "2026-2027",
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "CMPE107",
+   "ad": "Foundations of Computer Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MATH163",
+   "ad": "Discrete Mathematics",
+   "tur": "Z",
+   "havuz": "ayrik-matematik"
+  },
+  {
+   "yy": 1,
+   "kod": "ENGL191",
+   "ad": "Communication in English - I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "ENGL181",
+   "ad": "Academic English - I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MATH151",
+   "ad": "Calculus - I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PHYS101",
+   "ad": "Physics - I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 2,
+   "kod": "CMPE100",
+   "ad": "Introduction to Computer Engineering",
+   "tur": "Z",
+   "havuz": "bilgisayar-muhendisligine-giris"
+  },
+  {
+   "yy": 2,
+   "kod": "CMPE112",
+   "ad": "Programming Fundamentals",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 2,
+   "kod": "ENGL192",
+   "ad": "Communication in English - II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "ENGL182",
+   "ad": "Academic English - II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MATH152",
+   "ad": "Calculus - II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "PHYS102",
+   "ad": "Physics - II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "TUSL181",
+   "ad": "Turkish as a Second Language",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "HIST280",
+   "ad": "Atatürk's Principles and History of Turkish Reforms",
+   "tur": "Z",
+   "havuz": "bilgisayar-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 3,
+   "kod": "CMPE223",
+   "ad": "Digital Logic Design",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 3,
+   "kod": "CMPE231",
+   "ad": "Data Structures",
+   "tur": "Z",
+   "havuz": "veri-yapilari"
+  },
+  {
+   "yy": 3,
+   "kod": "CMPE211",
+   "ad": "Object Oriented Programming",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 3,
+   "kod": "ENGL201",
+   "ad": "Communication Skills",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MATH241",
+   "ad": "Linear Algebra and Ordinary Differential Equations",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 4,
+   "kod": "CMPE224",
+   "ad": "Digital Logic Systems",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CMPE226",
+   "ad": "Electronics for Computer Engineers",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "CMPE242",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 4,
+   "kod": "MATH373",
+   "ad": "Numerical Analysis for Engineers",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 5,
+   "kod": "CMPE325",
+   "ad": "Computer Architecture and Organization",
+   "tur": "Z",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 5,
+   "kod": "CMPE353",
+   "ad": "Database Management Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 5,
+   "kod": "CMPE371",
+   "ad": "Analysis of Algorithms",
+   "tur": "Z",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 5,
+   "kod": "CMPE321",
+   "ad": "Signals and Systems for Computer Engineers",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "MATH322",
+   "ad": "Probability and Statistical Methods",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 6,
+   "kod": "CMPE318",
+   "ad": "Principles of Programming Languages",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CMPE344",
+   "ad": "Computer Networks",
+   "tur": "Z",
+   "havuz": "bilgisayar-aglari"
+  },
+  {
+   "yy": 6,
+   "kod": "CMPE342",
+   "ad": "Client/Server Programming",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CMPE312",
+   "ad": "Software Engineering",
+   "tur": "Z",
+   "havuz": "yazilim-muhendisligi"
+  },
+  {
+   "yy": 7,
+   "kod": "CMPE400",
+   "ad": "Summer Training",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CMPE455",
+   "ad": "Security of Computer System and Networks",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CMPE471",
+   "ad": "Automata Theory",
+   "tur": "Z",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 7,
+   "kod": "CMPE405",
+   "ad": "Graduation Project - I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "IENG355",
+   "ad": "Ethics in Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CMPE420",
+   "ad": "Embedded Systems Design",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CMPE406",
+   "ad": "Graduation Project - II",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}

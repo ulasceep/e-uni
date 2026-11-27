@@ -16,8 +16,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from arastirma import indir, plan_yaz, kucuk, sade, secmeli_suz
 from oibs import baslik
 
-KOD = re.compile(r"^(?:[A-ZÇĞİÖŞÜ]{1,6}[\s\-_.]?\d{2,4}[A-Z]{0,2}(?:[.\-]\d{1,2})?|\d{5,9}|[A-ZÇĞİÖŞÜ]{2,5}\d{1,2}[\-_]\d{2,4}[A-Z]?)$")
-TUR = {"z/c": "Z", "s/e": "S", "zorunlu/compulsory": "Z", "seçmeli/elective": "S", "zorunlu": "Z", "z": "Z", "c": "Z", "compulsory": "Z", "required": "Z", "zorunlu ders": "Z",
+KOD = re.compile(r"^(?:[A-ZÇĞİÖŞÜ]{1,6}[\s\-_.]?\d{2,4}[A-Z]{0,2}(?:[.\-]\d{1,2})?(?:\s*\([a-z]\))?|\d{5,9}|[A-ZÇĞİÖŞÜ]{2,5}\d{1,2}[\-_]\d{2,4}[A-Z]?)$")
+TUR = {"must": "Z", "required": "Z", "core": "Z", "z/c": "Z", "s/e": "S", "zorunlu/compulsory": "Z", "seçmeli/elective": "S", "zorunlu": "Z", "z": "Z", "c": "Z", "compulsory": "Z", "required": "Z", "zorunlu ders": "Z",
        "seçmeli": "S", "secmeli": "S", "s": "S", "e": "S", "elective": "S", "seçmeli ders": "S", "bölüm seçmeli": "S"}
 ROMA = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8}
 SIRA_EN = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7, "eighth": 8,
@@ -36,6 +36,10 @@ def yariyil(metin):
     m = re.fullmatch(r"([1-4])\s*(?:st|nd|rd|th)?\.?\s*(?:year|yil|sinif)\s*[-,]?\s*(fall|autumn|spring|guz|bahar)(?:\s+(?:semester|term|donemi|yariyili))?", sade(t))
     if m:
         return (int(m.group(1)) - 1) * 2 + (1 if m.group(2) in ("fall", "autumn", "guz") else 2)
+    rom = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "1": 1, "2": 2, "3": 3, "4": 4}
+    m = re.fullmatch(r"(i{1,3}|iv|[1-4])\s*\.?\s*(?:year|yil|sinif)\s*[/,\-]?\s*(i{1,2}|[12])\s*\.?\s*(?:semester|yariyil|donem)", sade(t))
+    if m:
+        return (rom[m.group(1)] - 1) * 2 + rom[m.group(2)]
     if re.fullmatch(r"(freshman|sophomore|junior|senior)\s+(semester|term)\s*[12]", t):
         return {"freshman": 0, "sophomore": 2, "junior": 4, "senior": 6}[t.split()[0]] + int(t[-1])
     if len(ARTIK.sub("", re.sub(r"\b(?:i{1,3}|iv|vi{0,3}|v|first|second|third|fourth|fifth|sixth|seventh|eighth|birinci|ikinci|ucuncu|dorduncu|besinci|altinci|yedinci|sekizinci)\b", "", sade(t))).strip()) > 3:
@@ -197,6 +201,8 @@ def satirlar_genel(h):
             sinif_yeni = False
             i += 1; continue
         y = yariyil(x) if not KOD.match(x) and x not in sik else None
+        if y in (1, 2) and sinif and re.fullmatch(r"(first|second|1st|2nd)\s+(semester|term)", t):
+            y = (sinif - 1) * 2 + y
         if y and 1 <= y <= 8:
             yy, secmeli_blok, havuz_atla = y, False, False; i += 1; continue
         if HAVUZ_BASLIGI.fullmatch(t) or "secmeli ders plani" in t:
@@ -214,7 +220,7 @@ def satirlar_genel(h):
                                          r"|(teknik |bolum |alan |mesleki )?(secmeli dersler?|secmeli ders havuzu|elective courses?|technical electives?)( listesi| list)?:?", sade(h[j])) \
                     and not (HAVUZ_BASLIGI.fullmatch(sade(h[j])) and sum(1 for k in kuyruk if re.fullmatch(r"[\d.,+ ]+", k)) >= 2):
                 kuyruk.append(h[j]); j += 1
-            sayi = sum(1 for k in kuyruk if re.fullmatch(r"\d+([.,]\d+)?|\d+\s*\+\s*\d+(\s*\+\s*\d+)?", k))
+            sayi = sum(1 for k in kuyruk if re.fullmatch(r"\d+([.,]\d+)?|\d+\s*\+\s*\d+(\s*\+\s*\d+)?|\(\d+\s*-\s*\d+\)\s*(\d+|NC)?", k))
             if sayi < 1:
                 i += 1; continue
             tur = next((TUR[kucuk(k)] for k in kuyruk + h[max(0, i - 2):i] if kucuk(k) in TUR), "S" if secmeli_blok else "Z")

@@ -1,0 +1,388 @@
+{
+ "universite": "Girne Amerikan Üniversitesi",
+ "bolum": "bilgisayar",
+ "program": "Bilgisayar Mühendisliği",
+ "kaynak": "https://www.gau.edu.tr/index.php/en/faculty-of-engineering/computer-engineering.html",
+ "plan": null,
+ "erisim": "2026-11-27",
+ "dersler": [
+  {
+   "yy": 8,
+   "kod": "CEN407",
+   "ad": "Introduction to Web Design",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN415",
+   "ad": "Data Communications",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN420",
+   "ad": "Automata Theory & Formal Languages",
+   "tur": "S",
+   "havuz": "bicimsel-diller"
+  },
+  {
+   "yy": 8,
+   "kod": "CEN440",
+   "ad": "Computer Hardware & Applications",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN450",
+   "ad": "Computer Architecture",
+   "tur": "S",
+   "havuz": "bilgisayar-mimarisi"
+  },
+  {
+   "yy": 8,
+   "kod": "CEN455",
+   "ad": "Parallel Computing",
+   "tur": "S",
+   "havuz": "dagitik-sistemler"
+  },
+  {
+   "yy": 8,
+   "kod": "CEN421",
+   "ad": "Computer Graphics I",
+   "tur": "S",
+   "havuz": "bilgisayar-grafigi"
+  },
+  {
+   "yy": 8,
+   "kod": "CEN428",
+   "ad": "Introduction to Neural Networks",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN430",
+   "ad": "System Analysis & Design",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN432",
+   "ad": "Data Security and Protection",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN446",
+   "ad": "Introduction to Information Retrieval",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN448",
+   "ad": "Qt Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN470",
+   "ad": "Artificial Intelligence",
+   "tur": "S",
+   "havuz": "yapay-zeka"
+  },
+  {
+   "yy": 8,
+   "kod": "CEN480",
+   "ad": "Management Information Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN490",
+   "ad": "Distributed Systems",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN457",
+   "ad": "Analysis of Algorithms",
+   "tur": "S",
+   "havuz": "algoritmalar"
+  },
+  {
+   "yy": 8,
+   "kod": "CEN465",
+   "ad": "Image Processing",
+   "tur": "S",
+   "havuz": "goruntu-isleme"
+  },
+  {
+   "yy": 8,
+   "kod": "CEN468",
+   "ad": "Visual Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN472",
+   "ad": "Machine Learning",
+   "tur": "S",
+   "havuz": "makine-ogrenmesi"
+  },
+  {
+   "yy": 8,
+   "kod": "CEN477",
+   "ad": "Java Programming",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN479",
+   "ad": "Introduction to Cryptography",
+   "tur": "S",
+   "havuz": "bilgi-guvenligi"
+  },
+  {
+   "yy": 1,
+   "kod": "ENG103",
+   "ad": "Computer Aided Design",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "MT111",
+   "ad": "Calculus I",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "PS111",
+   "ad": "General Physics I",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-1"
+  },
+  {
+   "yy": 1,
+   "kod": "CH101",
+   "ad": "General Chemistry",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "ENG101",
+   "ad": "Introduction to Computers",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "TURK001",
+   "ad": "Turkish I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "TURK002",
+   "ad": "Turkish II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "ENG106",
+   "ad": "Fundamentals of Industrial Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "MT104",
+   "ad": "Linear Algebra",
+   "tur": "Z",
+   "havuz": "bilgisayar-lineer-cebir"
+  },
+  {
+   "yy": 2,
+   "kod": "ENG102",
+   "ad": "Computer Programming I",
+   "tur": "Z",
+   "havuz": "programlamaya-giris"
+  },
+  {
+   "yy": 2,
+   "kod": "PS112",
+   "ad": "General Physics II",
+   "tur": "Z",
+   "havuz": "bilgisayar-fizik-2"
+  },
+  {
+   "yy": 2,
+   "kod": "MT112",
+   "ad": "Calculus II",
+   "tur": "Z",
+   "havuz": "bilgisayar-matematik-2"
+  },
+  {
+   "yy": 3,
+   "kod": "MT211",
+   "ad": "Calculus III",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "MT207",
+   "ad": "Probability Theory",
+   "tur": "Z",
+   "havuz": "bilgisayar-olasilik-istatistik"
+  },
+  {
+   "yy": 3,
+   "kod": "ENG201",
+   "ad": "Fund. of Electrical Engineering",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 3,
+   "kod": "ENG203",
+   "ad": "Computer Programming II",
+   "tur": "Z",
+   "havuz": "ileri-programlama"
+  },
+  {
+   "yy": 3,
+   "kod": "ENG205",
+   "ad": "Logic Circuit Design",
+   "tur": "Z",
+   "havuz": "sayisal-tasarim"
+  },
+  {
+   "yy": 4,
+   "kod": "MT212",
+   "ad": "Engineering Mathematics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "MT206",
+   "ad": "Differential Equations",
+   "tur": "Z",
+   "havuz": "bilgisayar-diferansiyel-denklemler"
+  },
+  {
+   "yy": 4,
+   "kod": "ENG202",
+   "ad": "Physical Electronics",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "ENG204",
+   "ad": "Intro. to Modelling and Optimisation",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 4,
+   "kod": "ENG206",
+   "ad": "Digital Systems",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 5,
+   "kod": "CEN301",
+   "ad": "Microprocessors",
+   "tur": "Z",
+   "havuz": "mikroislemciler"
+  },
+  {
+   "yy": 5,
+   "kod": "CEN305",
+   "ad": "Object Oriented Programming",
+   "tur": "Z",
+   "havuz": "nesneye-yonelik"
+  },
+  {
+   "yy": 5,
+   "kod": "CEN307",
+   "ad": "Operating Systems",
+   "tur": "Z",
+   "havuz": "isletim-sistemleri"
+  },
+  {
+   "yy": 6,
+   "kod": "CEN302",
+   "ad": "Structured Prog. Languages",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEN304",
+   "ad": "File Organization & Access Methods",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "CEN306",
+   "ad": "Database Systems",
+   "tur": "Z",
+   "havuz": "veritabani"
+  },
+  {
+   "yy": 6,
+   "kod": "ENG304",
+   "ad": "Engineering Economy",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 6,
+   "kod": "MT308",
+   "ad": "Numerical Analysis",
+   "tur": "Z",
+   "havuz": "bilgisayar-sayisal-analiz"
+  },
+  {
+   "yy": 7,
+   "kod": "CEN401",
+   "ad": "Graduation Project I",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 7,
+   "kod": "CEN403",
+   "ad": "Software Design",
+   "tur": "S",
+   "havuz": null
+  },
+  {
+   "yy": 8,
+   "kod": "CEN402",
+   "ad": "Graduation Project II",
+   "tur": "Z",
+   "havuz": null
+  }
+ ]
+}
