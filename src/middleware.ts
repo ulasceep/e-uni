@@ -1,5 +1,6 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { OTURUM_CEREZI } from "@/lib/supabase/ayar";
 
 // Giriş gerektirmeyen sayfalar
 const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth", "/eposta-iptal", "/rehber"];
@@ -87,6 +88,7 @@ export async function middleware(req: NextRequest) {
   const anahtar = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
 
   const supabase = createServerClient(url, anahtar, {
+    cookieOptions: OTURUM_CEREZI,
     cookies: {
       getAll: () => req.cookies.getAll(),
       setAll(liste, basliklar) {

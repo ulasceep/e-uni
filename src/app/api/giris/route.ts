@@ -4,7 +4,7 @@ import { createClient } from "@supabase/supabase-js";
 import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
 import { supabaseAyar } from "@/lib/supabase/ayar";
-import { belirtectenOturum, cihazKaydet, oturumSiniriUygula } from "@/lib/oturumlar";
+import { belirtectenOturum, cihazKaydet, oturumOnayla, oturumSiniriUygula } from "@/lib/oturumlar";
 import { DogrulamaHatasi, ikiAdimAcikMi, kodGonder, maskele } from "@/lib/dogrulamaKodu";
 
 const Giris = z.object({ eposta: z.string().trim().toLowerCase().email(), sifre: z.string().min(1).max(72) });
@@ -58,6 +58,6 @@ export async function POST(req: Request) {
 
   // Hesap paylaşımına karşı: aynı anda en fazla 2 cihaz; en eski oturumlar kapatılır
   const kapanan = await oturumSiniriUygula(data.user.id, sid).catch((e) => { console.error("oturum sınırı:", e); return 0; });
-  await cihazKaydet(data.user.id, sid, req.headers.get("user-agent")).catch(() => undefined);
+  await oturumOnayla(data.user.id, sid, req.headers.get("user-agent")).catch((e) => console.error("oturum onayı:", e));
   return NextResponse.json({ tamam: true, kapanan });
 }

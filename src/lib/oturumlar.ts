@@ -45,10 +45,40 @@ export async function cihazKaydet(kullaniciId: string, oturumId: string | null, 
   await sql()`delete from oturum_cihazlari c where c.kullanici_id = ${kullaniciId} and not exists (select 1 from auth.sessions s where s.id = c.oturum_id)`;
 }
 
-/** Oturum hâlâ geçerli mi (başka cihazdan girişle ya da "diğer cihazlardan çık" ile kapatılmamış mı)? */
-export async function oturumGecerliMi(oturumId: string): Promise<boolean> {
-  const [r] = await sql()<{ var: boolean }[]>`select exists (select 1 from auth.sessions where id = ${oturumId}) as var`;
-  return r.var;
+/**
+ * Oturumu "onaylı" işaretler: yalnızca sitenin kendi giriş akışları (şifre + varsa e-posta kodu, kayıt, e-posta
+ * bağlantısı) çağırır. Supabase'in herkese açık giriş adresine doğrudan gidilerek alınan oturumlar onaysız kalır ve
+ * site tarafından tanınmaz: e-posta kodu ve "en fazla 2 cihaz" kuralı böylece atlanamaz.
+ */
+export async function oturumOnayla(kullaniciId: string, oturumId: string | null, userAgent: string | null): Promise<void> {
+  if (!oturumId) return;
+  try {
+    await sql()`insert into oturum_cihazlari (oturum_id, kullanici_id, cihaz, onayli) values (${oturumId}, ${kullaniciId}, ${(userAgent ?? "").slice(0, 300)}, true)
+                on conflict (oturum_id) do update set onayli = true`;
+  } catch (e) {
+    // Güncelleme SQL'i (10) henüz çalıştırılmadıysa "onayli" sütunu yoktur: eski davranış
+    if ((e as { code?: string }).code !== "42703") throw e;
+    await cihazKaydet(kullaniciId, oturumId, userAgent);
+    return;
+  }
+  await sql()`delete from oturum_cihazlari c where c.kullanici_id = ${kullaniciId} and not exists (select 1 from auth.sessions s where s.id = c.oturum_id)`;
+}
+
+/**
+ * Oturum hâlâ geçerli mi (başka cihazdan girişle ya da "diğer cihazlardan çık" ile kapatılmamış mı)
+ * ve sitenin giriş akışından mı açılmış (onaylı mı)?
+ */
+export async function oturumGecerliMi(oturumId: string): Promise<{ var: boolean; onayli: boolean }> {
+  try {
+    const [r] = await sql()<{ var: boolean; onayli: boolean }[]>`
+      select exists (select 1 from auth.sessions where id = ${oturumId}) as var,
+        exists (select 1 from oturum_cihazlari where oturum_id = ${oturumId} and onayli) as onayli`;
+    return r;
+  } catch (e) {
+    if ((e as { code?: string }).code !== "42703") throw e;
+    const [r] = await sql()<{ var: boolean }[]>`select exists (select 1 from auth.sessions where id = ${oturumId}) as var`;
+    return { var: r.var, onayli: true };
+  }
 }
 
 export type AcikOturum = { id: string; cihaz: string; son: Date; ilk: Date; buCihaz: boolean };

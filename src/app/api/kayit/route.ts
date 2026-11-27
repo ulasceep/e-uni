@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { sql } from "@/lib/db";
 import { bolumGetir } from "@/lib/depo";
-import { belirtectenOturum, cihazKaydet } from "@/lib/oturumlar";
+import { belirtectenOturum, oturumOnayla } from "@/lib/oturumlar";
 import { enFazlaSinif } from "@/lib/sinif";
 import { digerBolumMu, istekKaydet, ozelAdGecerliMi, universiteSorunu } from "@/lib/katalogIstek";
 import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
@@ -194,6 +194,6 @@ async function kayitIsle(req: Request) {
       }
     }
   }
-  if (oturum) await cihazKaydet(kullaniciId, belirtectenOturum(oturum.access_token), req.headers.get("user-agent")).catch(() => undefined);
+  if (oturum) await oturumOnayla(kullaniciId, belirtectenOturum(oturum.access_token), req.headers.get("user-agent")).catch((e) => console.error("oturum onayı:", e));
   return NextResponse.json({ durum: oturum ? "giris" : "eposta" });
 }

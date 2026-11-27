@@ -49,3 +49,11 @@ alter table public.dogrulama_kodlari enable row level security;
 alter table public.icerik_istekleri enable row level security;
 alter table public.icerik_istek_destekleri enable row level security;
 revoke all on public.dogrulama_kodlari, public.icerik_istekleri, public.icerik_istek_destekleri from anon, authenticated;
+
+-- ============ Onaylı oturumlar ============
+-- Yalnızca sitenin kendi giriş akışından (şifre + e-posta kodu, kayıt, e-posta bağlantısı) açılan oturumlar geçerlidir.
+-- Supabase'in giriş adresine doğrudan gidilerek alınan oturumlar onaysız kalır (kod ve cihaz sınırı atlanamaz).
+alter table public.oturum_cihazlari add column if not exists onayli boolean not null default false;
+-- Bu güncellemeden önce açılmış oturumlar sitenin giriş akışından geçti: onaylı sayılır (kimse çıkışa zorlanmaz)
+update public.oturum_cihazlari set onayli = true
+where not onayli and not exists (select 1 from public.dogrulama_kodlari k where k.oturum_id = oturum_cihazlari.oturum_id);

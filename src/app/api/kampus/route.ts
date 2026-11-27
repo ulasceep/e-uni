@@ -46,6 +46,15 @@ export async function POST(req: Request) {
   const d = s.data;
   const admin = adminMi(o);
   const id = o.kullaniciId;
+  // Spam ve kötüye kullanıma karşı kişi başı sınırlar (yönetici hariç)
+  const SINIR: Partial<Record<typeof d.islem, [number, number, string]>> = {
+    gonderi: [10, 3600, "Bir saatte en fazla 10 paylaşım yapabilirsin."],
+    cevap: [40, 3600, "Bir saatte en fazla 40 cevap yazabilirsin."],
+    puan: [200, 3600, "Çok hızlı puan veriyorsun, biraz sonra tekrar dene."],
+    sikayet: [20, 3600, "Bir saatte en fazla 20 şikayet gönderebilirsin."],
+  };
+  const sinir = SINIR[d.islem];
+  if (sinir && !admin && !(await hizSiniri(`kampus-${d.islem}`, id, sinir[0], sinir[1]))) return hata(sinir[2], 429);
 
   switch (d.islem) {
     case "gonderi": {

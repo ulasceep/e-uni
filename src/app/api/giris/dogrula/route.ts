@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
-import { belirtectenOturum, cihazKaydet, oturumSiniriUygula } from "@/lib/oturumlar";
+import { belirtectenOturum, oturumOnayla, oturumSiniriUygula } from "@/lib/oturumlar";
 import { DogrulamaHatasi, iptalEt, koduKontrolEt, koduKullan } from "@/lib/dogrulamaKodu";
 
 const Istek = z.object({ eposta: z.string().trim().toLowerCase().email(), kod: z.string().trim().regex(/^\d{6}$/) });
@@ -27,7 +27,7 @@ export async function POST(req: Request) {
     const sid = belirtectenOturum(data.session.access_token);
     // Hesap paylaşımına karşı: aynı anda en fazla 2 cihaz; en eski oturumlar kapatılır
     const kapanan = await oturumSiniriUygula(k.kullaniciId, sid).catch((e) => { console.error("oturum sınırı:", e); return 0; });
-    await cihazKaydet(k.kullaniciId, sid, req.headers.get("user-agent")).catch(() => undefined);
+    await oturumOnayla(k.kullaniciId, sid, req.headers.get("user-agent")).catch((e) => console.error("oturum onayı:", e));
     return NextResponse.json({ tamam: true, kapanan });
   } catch (e) {
     if (e instanceof DogrulamaHatasi) return hata(e.message, e.durum);

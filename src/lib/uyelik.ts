@@ -48,9 +48,14 @@ export const oturumDurumu = cache(async (): Promise<{ oturum: Oturum | null; son
   const [oturum, gecerli] = await Promise.all([
     kullaniciOturumu(id, typeof data.claims.email === "string" ? data.claims.email : ""),
     // Oturum tablosuna erişilemezse (beklenmedik durum) kullanıcı dışarıda bırakılmaz
-    oturumId ? oturumGecerliMi(oturumId).catch(() => true) : Promise.resolve(true),
+    oturumId ? oturumGecerliMi(oturumId).catch(() => ({ var: true, onayli: true })) : Promise.resolve({ var: false, onayli: false }),
   ]);
-  if (!gecerli && oturum.profil?.rol !== "admin") return { oturum: null, sonlandi: true, oturumId };
+  // Oturum kimliği olmayan belirteç tanınmaz
+  if (!oturumId) return { oturum: null, sonlandi: false, oturumId };
+  // Başka cihazdan girişle ya da "diğer cihazlardan çık" ile kapatılmış oturum
+  if (!gecerli.var) return { oturum: null, sonlandi: true, oturumId };
+  // Sitenin giriş akışından geçmemiş (doğrudan Supabase'den alınmış) oturum: e-posta kodunu ve cihaz sınırını atlatmasın
+  if (!gecerli.onayli) return { oturum: null, sonlandi: false, oturumId };
   return { oturum, sonlandi: false, oturumId };
 });
 

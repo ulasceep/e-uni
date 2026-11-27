@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
 import { guvenliYol } from "@/lib/guvenliYol";
-import { belirtectenOturum, cihazKaydet, oturumSiniriUygula } from "@/lib/oturumlar";
+import { belirtectenOturum, oturumOnayla, oturumSiniriUygula } from "@/lib/oturumlar";
 
 // E-posta doğrulama ve şifre sıfırlama bağlantıları buraya döner
 export async function GET(req: Request) {
@@ -15,7 +15,7 @@ export async function GET(req: Request) {
       if (data.user) {
         const sid = belirtectenOturum(data.session?.access_token);
         await oturumSiniriUygula(data.user.id, sid).catch(() => 0);
-        await cihazKaydet(data.user.id, sid, req.headers.get("user-agent")).catch(() => undefined);
+        await oturumOnayla(data.user.id, sid, req.headers.get("user-agent")).catch((e) => console.error("oturum onayı:", e));
       }
       return NextResponse.redirect(new URL(sonra, url.origin));
     }
