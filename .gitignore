@@ -47,3 +47,4 @@ demo/
 # Tanıtım videoları (büyük dosyalar; depoya girmez)
 /tanitim/
 __pycache__/
+marka/instagram/reels/.*.html
