@@ -331,3 +331,94 @@ f(x) = |x² − 4| fonksiyonu hangi x değerlerinde türevlenemez?
 f(x) = x² (x ≤ 1 için) ve f(x) = ax + b (x > 1 için) fonksiyonunun x = 1'de türevlenebilir olması için a ve b ne olmalıdır?
 = Türevlenebilir fonksiyon önce sürekli olmalıdır: lim (x → 1⁻) x² = 1 ve lim (x → 1⁺) (ax + b) = a + b ⇒ a + b = 1. Sağ ve sol türevler eşit olmalıdır: soldan (x²)′ = 2x ⇒ 2; sağdan (ax + b)′ = a ⇒ a = 2. Buradan b = −1. Puanlama: süreklilik koşulu 4, türev eşitliği 4, sonuç 2.
 > İki koşul birlikte gerekir: yalnız türevleri eşitlemek (a = 2) yetmez; süreklilik sağlanmazsa fonksiyon yine türevlenemez.
+
+## kolay
+
+? klasik
+f(x) = 3x² türevini türevin limit tanımıyla bulunuz.
+= f′(x) = lim (h → 0) [3(x + h)² − 3x²]/h = lim (6xh + 3h²)/h = lim (6x + 3h) = 6x. Puanlama: tanımın yazılması 3, açılım 3, sadeleştirme ve limit 4.
+> Tanımdan türev sorularında kural kullanmak puan getirmez; adımlar yazılmalıdır.
+
+? klasik
+f(x) = 4x³ − 5x² + 2x − 7 fonksiyonunun türevini ve f′(1) değerini bulunuz.
+= f′(x) = 12x² − 10x + 2. f′(1) = 12 − 10 + 2 = 4. Puanlama: türev 6, değer 4.
+> Kuvvet kuralı her terime ayrı uygulanır; sabitin türevi sıfırdır.
+
+? klasik
+f(x) = x² eğrisine x = −1 noktasında çizilen teğet doğrusunun denklemini bulunuz.
+= f(−1) = 1, f′(x) = 2x ⇒ f′(−1) = −2. y − 1 = −2(x + 1) ⇒ y = −2x − 1. Puanlama: nokta 2, eğim 4, doğru denklemi 4.
+> Teğet denklemi: y − f(a) = f′(a)(x − a).
+
+? klasik
+f(x) = x² sin x fonksiyonunun türevini çarpım kuralıyla bulunuz.
+= (uv)′ = u′v + uv′: f′(x) = 2x sin x + x² cos x. Puanlama: kuralın yazılması 3, türevler 4, sonuç 3.
+> Çarpım kuralı: birincinin türevi × ikinci + birinci × ikincinin türevi.
+
+? klasik
+f(x) = (x + 1)/(x − 1) fonksiyonunun türevini bölüm kuralıyla bulunuz.
+= f′ = [(1)(x − 1) − (x + 1)(1)]/(x − 1)² = (x − 1 − x − 1)/(x − 1)² = −2/(x − 1)². Puanlama: kural 3, pay hesabı 4, sonuç 3.
+> Bölüm kuralında sıra önemlidir: (pay′ · payda − pay · payda′)/payda².
+
+? klasik
+s(t) = t³ − 6t² + 9t (metre, saniye) konum fonksiyonu için t = 2 s'deki hızı ve ivmeyi bulunuz.
+= v(t) = s′(t) = 3t² − 12t + 9 ⇒ v(2) = 12 − 24 + 9 = −3 m/s. a(t) = v′(t) = 6t − 12 ⇒ a(2) = 0 m/s². Puanlama: hız fonksiyonu 3, v(2) 2, ivme fonksiyonu 3, a(2) 2.
+> Konumun türevi hız, hızın türevi ivmedir.
+
+## orta
+
+? klasik
+f(x) = √x fonksiyonunun türevini türevin limit tanımıyla bulunuz.
+= f′(x) = lim (h → 0) (√(x + h) − √x)/h. Eşlenik: [(x + h) − x]/[h(√(x + h) + √x)] = 1/(√(x + h) + √x) → 1/(2√x). Puanlama: tanım 3, eşlenik 4, sonuç 3.
+> Köklü fonksiyonların tanımdan türevinde eşlenikle çarpmak gerekir.
+
+? klasik
+f(x) = |x − 2| fonksiyonunun x = 2'de türevlenebilir olup olmadığını sağ ve sol türevleri hesaplayarak inceleyiniz.
+= Sağ türev: lim (h → 0⁺) |h|/h = 1. Sol türev: lim (h → 0⁻) |h|/h = −1. Eşit olmadıklarından f′(2) yoktur (köşe noktası). f bu noktada süreklidir. Puanlama: sağ türev 3, sol türev 3, sonuç 2, süreklilik yorumu 2.
+> Süreklilik türevlenebilirlik için gerekli ama yeterli değildir.
+
+? klasik
+f(x) = tan x fonksiyonunun türevinin sec²x olduğunu bölüm kuralıyla gösteriniz.
+= tan x = sin x/cos x ⇒ f′ = (cos x · cos x − sin x · (−sin x))/cos²x = (cos²x + sin²x)/cos²x = 1/cos²x = sec²x. Puanlama: bölüm kuralı 4, özdeşlik 4, sonuç 2.
+> sin²x + cos²x = 1 özdeşliği trigonometrik türev ispatlarında sıkça kullanılır.
+
+? klasik
+y = x³ − 3x eğrisinin yatay teğetlerinin olduğu noktaları bulunuz.
+= Yatay teğet ⇔ y′ = 0: 3x² − 3 = 0 ⇒ x = ±1. y(1) = −2, y(−1) = 2. Noktalar (1, −2) ve (−1, 2). Puanlama: koşul 3, kökler 3, noktalar 4.
+> Yatay teğetin eğimi sıfırdır.
+
+? klasik
+f(x) = x eˣ fonksiyonunun birinci ve ikinci türevlerini bulunuz.
+= f′ = eˣ + x eˣ = eˣ(1 + x). f″ = eˣ(1 + x) + eˣ = eˣ(2 + x). Puanlama: f′ 5, f″ 5.
+> İkinci türev, birinci türevin yeniden türevidir; çarpım kuralı tekrar uygulanır.
+
+? klasik
+y = 1/x eğrisine (2, 1/2) noktasında çizilen teğet ve normal doğrularının denklemlerini bulunuz.
+= y′ = −1/x² ⇒ y′(2) = −1/4. Teğet: y − 1/2 = −(1/4)(x − 2) ⇒ y = −x/4 + 1. Normalin eğimi 4: y − 1/2 = 4(x − 2) ⇒ y = 4x − 15/2. Puanlama: eğim 3, teğet 4, normal 3.
+> Normal doğrunun eğimi teğet eğiminin negatif tersidir (−1/m).
+
+## zor
+
+? klasik
+f(x) = x² (x ≤ 1), f(x) = ax + b (x > 1) fonksiyonunun x = 1'de türevlenebilir olması için a ve b'yi bulunuz.
+= Süreklilik: 1 = a + b. Türevlerin eşitliği: soldan 2x → 2, sağdan a ⇒ a = 2 ⇒ b = −1. Puanlama: süreklilik koşulu 4, türev koşulu 4, sonuç 2.
+> Türevlenebilirlik için hem süreklilik hem de sağ ve sol türevlerin eşitliği gerekir.
+
+? klasik
+y = x² parabolüne (2, 3) noktasından (parabol üzerinde olmayan) çizilen teğetlerin denklemlerini bulunuz.
+= Teğet noktası (a, a²), eğim 2a: y − a² = 2a(x − a). (2, 3) bu doğrunun üzerinde: 3 − a² = 2a(2 − a) ⇒ 3 − a² = 4a − 2a² ⇒ a² − 4a + 3 = 0 ⇒ a = 1 veya a = 3. a = 1: y = 2x − 1; a = 3: y = 6x − 9. Puanlama: genel teğet 3, nokta koşulu 3, kökler 2, doğrular 2.
+> Eğri dışındaki bir noktadan teğet sorularında teğet noktası bilinmeyen alınır.
+
+? klasik
+f(x) = x³ + ax² + bx eğrisinin (1, 0) noktasındaki teğeti yataysa a ve b'yi bulunuz.
+= f(1) = 1 + a + b = 0 ve f′(1) = 3 + 2a + b = 0. Çıkar: 2 + a = 0 ⇒ a = −2, b = 1. Puanlama: iki koşul 5, çözüm 5.
+> Noktanın eğri üzerinde olması bir, teğetin yatay olması ikinci denklemi verir.
+
+? klasik
+Türevin tanımını kullanarak (fg)′ = f′g + fg′ çarpım kuralını kanıtlayınız (f ve g türevlenebilir).
+= [f(x + h)g(x + h) − f(x)g(x)]/h ifadesine −f(x + h)g(x) + f(x + h)g(x) ekle: = f(x + h)[g(x + h) − g(x)]/h + g(x)[f(x + h) − f(x)]/h. h → 0: f(x + h) → f(x) (türevlenebilir ⇒ sürekli), kesirler g′(x) ve f′(x)'e gider ⇒ (fg)′ = f g′ + g f′. Puanlama: ekle-çıkar hilesi 4, limit alma 4, süreklilik gerekçesi 2.
+> Ekle-çıkar tekniği birçok limit ispatının anahtarıdır.
+
+? klasik
+y = (x² + 1)/(x² − 1) fonksiyonunun türevini bulunuz ve fonksiyonun artan olduğu aralıkları belirleyiniz.
+= y′ = [2x(x² − 1) − (x² + 1)2x]/(x² − 1)² = −4x/(x² − 1)². Payda pozitif (x ≠ ±1) ⇒ işaret −4x'e bağlı: x < 0'da y′ > 0 ⇒ artan: (−∞, −1) ve (−1, 0). Puanlama: türev 5, işaret analizi 3, aralıklar 2.
+> Tanımsız noktalar (x = ±1) aralıkları böler; aralıklar ayrı yazılır.
