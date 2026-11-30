@@ -243,3 +243,94 @@ lim (x → 0) (1 − cos 2x)/(x sin x) limitini hesaplayınız.
 g(x) ≤ f(x) ≤ h(x) olmak üzere g(x) = 1 − x² ve h(x) = 1 + x² olsun. lim (x → 0) f(x) değerini bulunuz ve hangi teoremi kullandığınızı açıklayınız. Ayrıca f(x) = 1 + x² sin(1/x) fonksiyonunun bu koşulu sağladığını gösteriniz.
 = Sıkıştırma (sandviç) teoremi: lim (x → 0) g(x) = 1 ve lim (x → 0) h(x) = 1 olduğundan arada kalan f için de lim (x → 0) f(x) = 1. f(x) = 1 + x² sin(1/x) için: −1 ≤ sin(1/x) ≤ 1 ⇒ −x² ≤ x² sin(1/x) ≤ x² ⇒ 1 − x² ≤ f(x) ≤ 1 + x². Koşul sağlanır. Puanlama: teoremin adı ve koşulları 3, limit değeri 3, örneğin gösterilmesi 4.
 > Sandviç teoreminde iki sınır fonksiyonun limitleri aynı olmalıdır; aksi halde teorem sonuç vermez.
+
+## kolay
+
+? klasik
+lim (x → 3) (x² + 2x − 15)/(x − 3) limitini hesaplayınız.
+= Yerine koyunca 0/0. Pay (x − 3)(x + 5) ⇒ ifade x + 5 (x ≠ 3) ⇒ limit 8. Puanlama: belirsizlik 2, çarpanlara ayırma 5, sonuç 3.
+> 0/0 çıkan rasyonel limitlerde pay ve payda ortak çarpanı (x − a) taşır.
+
+? klasik
+lim (x → 0) sin(6x)/(2x) limitini hesaplayınız ve kullandığınız temel limiti yazınız.
+= sin(6x)/(2x) = 3 · sin(6x)/(6x). lim (u → 0) sin u/u = 1 ⇒ limit 3. Puanlama: temel limit 3, düzenleme 4, sonuç 3.
+> Paydayı sinüsün içiyle aynı yapmak için sabit çarpanla düzenle.
+
+? klasik
+lim (x → 2) (3x² − x + 1) limitini limit kurallarını belirterek hesaplayınız.
+= Polinom süreklidir; toplam, sabitle çarpım ve kuvvet kurallarıyla doğrudan yerine koyma: 3 · 4 − 2 + 1 = 11. Puanlama: kural/gerekçe 4, hesap 6.
+> Polinom ve tanım kümesindeki rasyonel fonksiyonlarda limit doğrudan yerine koymayla bulunur.
+
+? klasik
+lim (x → 0) (√(x + 16) − 4)/x limitini eşlenik yöntemiyle hesaplayınız.
+= Eşlenik (√(x + 16) + 4) ile çarp: (x + 16 − 16)/[x(√(x + 16) + 4)] = 1/(√(x + 16) + 4) → 1/8. Puanlama: eşlenik 4, sadeleştirme 3, sonuç 3.
+> Kareler farkı (a − b)(a + b) = a² − b² kökü ortadan kaldırır.
+
+? klasik
+lim (x → 1) (x³ − 1)/(x − 1) limitini hesaplayınız.
+= x³ − 1 = (x − 1)(x² + x + 1) ⇒ limit 1 + 1 + 1 = 3. Puanlama: küp farkı 5, sadeleştirme 2, sonuç 3.
+> a³ − b³ = (a − b)(a² + ab + b²) özdeşliği sık kullanılır.
+
+? klasik
+lim (x → 0) x² cos(3/x) limitini sandviç teoremiyle hesaplayınız.
+= −1 ≤ cos(3/x) ≤ 1 ⇒ −x² ≤ x² cos(3/x) ≤ x². lim −x² = lim x² = 0 ⇒ limit 0. Puanlama: sınırlama 4, iki tarafın limiti 3, sonuç ve teorem adı 3.
+> Sınırlı bir ifadeyi sıfıra giden bir çarpanla çarpmak limiti sıfır yapar.
+
+## orta
+
+? klasik
+lim (x → 0) (1 − cos 3x)/x² limitini hesaplayınız.
+= (1 − cos u)/u² → 1/2 ve u = 3x: (1 − cos 3x)/x² = 9 · (1 − cos 3x)/(3x)² → 9/2. Puanlama: temel limit 4, düzenleme 3, sonuç 3.
+> (1 − cos x)/x² → 1/2 kalıbında iç ifadenin karesi paydada olmalıdır.
+
+? klasik
+lim (x → 4) (√x − 2)/(x − 4) limitini iki farklı yöntemle hesaplayınız.
+= Yöntem 1 (eşlenik): (x − 4)/[(x − 4)(√x + 2)] = 1/(√x + 2) → 1/4. Yöntem 2 (çarpanlar): x − 4 = (√x − 2)(√x + 2) ⇒ 1/(√x + 2) → 1/4. Puanlama: her yöntem 5.
+> x − a ifadesi (√x − √a)(√x + √a) olarak yazılabilir.
+
+? klasik
+lim (x → 0) tan(2x)/sin(5x) limitini hesaplayınız.
+= tan(2x)/sin(5x) = [tan(2x)/(2x)] · [(5x)/sin(5x)] · (2/5) → 1 · 1 · 2/5 = 2/5. Puanlama: düzenleme 5, temel limitler 3, sonuç 2.
+> tan u/u → 1 ve u/sin u → 1 kalıplarına benzetmek için pay ve paydayı uygun çarpanlarla düzenle.
+
+? klasik
+lim (x → 1) [1/(x − 1) − 2/(x² − 1)] limitini hesaplayınız.
+= Payda eşitle: [(x + 1) − 2]/(x² − 1) = (x − 1)/[(x − 1)(x + 1)] = 1/(x + 1) → 1/2. Puanlama: payda eşitleme 4, sadeleştirme 3, sonuç 3.
+> ∞ − ∞ türündeki kesir farklarında önce payda eşitlenir.
+
+? klasik
+lim (h → 0) [√(9 + h) − 3]/h limitini hesaplayınız ve bu limitin hangi fonksiyonun hangi noktadaki türevi olduğunu belirtiniz.
+= Eşlenik: h/[h(√(9 + h) + 3)] = 1/(√(9 + h) + 3) → 1/6. Bu, f(x) = √x fonksiyonunun x = 9'daki türevidir: f′(9) = 1/(2√9) = 1/6. Puanlama: hesap 6, türev yorumu 4.
+> [f(a + h) − f(a)]/h biçimindeki limitler türevin tanımıdır.
+
+? klasik
+f(x) = (x² − ax + 8)/(x − 4) için lim (x → 4) f(x) sonlu olsun. a'yı ve limiti bulunuz.
+= Payda 0'a gittiği için pay da 0 olmalı: 16 − 4a + 8 = 0 ⇒ a = 6. Pay x² − 6x + 8 = (x − 2)(x − 4) ⇒ limit 4 − 2 = 2. Puanlama: koşul 4, a 2, çarpanlar 2, limit 2.
+> Sonlu limit için payda sıfıra giderken pay da sıfıra gitmek zorundadır.
+
+## zor
+
+? klasik
+lim (x → 0) (x − sin x)/x³ limitini L'Hospital kuralı kullanmadan, sin x ≈ x − x³/6 yaklaşımının nedenini tartışarak tahmin ediniz; sonra L'Hospital kuralıyla doğrulayınız.
+= Küçük x için sin x ≈ x − x³/6 (Taylor açılımının ilk iki terimi) ⇒ x − sin x ≈ x³/6 ⇒ oran → 1/6. L'Hospital (3 kez, her adımda 0/0): (1 − cos x)/(3x²) → sin x/(6x) → cos x/6 → 1/6. Puanlama: yaklaşım ve tahmin 4, L'Hospital adımları 4, sonuç 2.
+> Bu limit, sin x ile x arasındaki farkın x³ mertebesinde olduğunu gösterir.
+
+? klasik
+lim (x → 0) (√(1 + x) − √(1 − x))/(√(4 + x) − 2) limitini hesaplayınız.
+= Pay: eşlenikle 2x/(√(1 + x) + √(1 − x)) → 2x/2 = x ölçeğinde. Payda: eşlenikle x/(√(4 + x) + 2) → x/4 ölçeğinde. Oran = [2/(√(1 + x) + √(1 − x))] · [(√(4 + x) + 2)/1] → (2/2) · 4 = 4. Puanlama: pay eşleniği 3, payda eşleniği 3, birleştirme 2, sonuç 2.
+> Pay ve paydada ayrı ayrı kök varsa her birini kendi eşleniğiyle çarp.
+
+? klasik
+lim (x → π/4) (sin x − cos x)/(x − π/4) limitini hesaplayınız.
+= sin x − cos x = √2 sin(x − π/4). t = x − π/4 ⇒ √2 sin t/t → √2. Puanlama: özdeşlik 4, değişken değiştirme 3, sonuç 3.
+> a sin x + b cos x biçimindeki ifadeler R sin(x + φ) olarak yazılabilir.
+
+? klasik
+x ≠ 0 için 1 − x²/4 ≤ u(x) ≤ 1 + x²/2 olduğu biliniyor. lim (x → 0) u(x) değerini bulunuz; sonucu hangi teoremle elde ettiğinizi ve teoremin şartlarını yazınız.
+= lim (x → 0)(1 − x²/4) = 1 ve lim (x → 0)(1 + x²/2) = 1. Sıkıştırma teoremi: g ≤ u ≤ h, 0'ın bir komşuluğunda sağlanıyor ve lim g = lim h = 1 ⇒ lim u = 1. Puanlama: iki sınırın limiti 4, teorem adı ve şartları 4, sonuç 2.
+> Sınır fonksiyonlarının limitleri eşit olmazsa teorem bir sonuç vermez.
+
+? klasik
+lim (x → 0) (eˣ − 1)/x = 1 olduğu biliniyor. Bunu kullanarak lim (x → 0) (e^(3x) − e^(x))/x limitini hesaplayınız.
+= (e^(3x) − eˣ)/x = (e^(3x) − 1)/x − (eˣ − 1)/x = 3 · (e^(3x) − 1)/(3x) − (eˣ − 1)/x → 3 − 1 = 2. Puanlama: ifadeyi ayırma 4, temel limitin uygulanması 4, sonuç 2.
+> Bilinen bir limite ulaşmak için ±1 ekleyip çıkarmak etkili bir yöntemdir.
