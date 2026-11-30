@@ -243,3 +243,94 @@ y = (sin x)^x (0 < x < π) fonksiyonunun türevini logaritmik türev yöntemiyle
 f(x) = x⁵ + 2x + 1 fonksiyonunun tersi g = f⁻¹ olmak üzere g′(4) değerini bulunuz. f'nin tersinin var olduğunu kısaca gerekçelendiriniz.
 = f′(x) = 5x⁴ + 2 > 0 olduğundan f her yerde artandır, dolayısıyla birebirdir ve tersi vardır. g(4) = a ⇔ f(a) = 4 ⇒ a⁵ + 2a + 1 = 4 ⇒ a = 1 (1 + 2 + 1 = 4). g′(4) = 1/f′(1) = 1/(5 + 2) = 1/7. Puanlama: tersin varlığı 2, g(4) = 1'in bulunması 3, formülün uygulanması 3, sonuç 2.
 > Ters fonksiyonun türevinde en kritik adım, f(a) = x denklemini sağlayan a'yı bulmaktır; formül f′(a)'yı ister, f′(x)'i değil.
+
+## kolay
+
+? klasik
+y = (3x² − 1)⁴ fonksiyonunun türevini zincir kuralıyla bulunuz.
+= Dış: u⁴, iç: u = 3x² − 1. y′ = 4(3x² − 1)³ · 6x = 24x(3x² − 1)³. Puanlama: dış türev 4, iç türev 3, sonuç 3.
+> Zincir kuralı: dıştakinin türevi (içi aynen) × içtekinin türevi.
+
+? klasik
+y = e^(x² + 1) fonksiyonunun türevini bulunuz.
+= y′ = e^(x² + 1) · 2x. Puanlama: üstel türev 5, iç türev 3, sonuç 2.
+> (e^u)′ = e^u · u′.
+
+? klasik
+y = ln(5x − 2) fonksiyonunun türevini bulunuz ve tanım kümesini yazınız.
+= Tanım: 5x − 2 > 0 ⇒ x > 2/5. y′ = 5/(5x − 2). Puanlama: tanım 3, türev 7.
+> (ln u)′ = u′/u.
+
+? klasik
+y = cos(4x) + sin²x fonksiyonunun türevini bulunuz.
+= (cos 4x)′ = −4 sin 4x; (sin²x)′ = 2 sin x cos x = sin 2x. y′ = −4 sin 4x + sin 2x. Puanlama: ilk terim 5, ikinci terim 5.
+> sin²x = (sin x)² olarak düşünülür: dış kare, iç sin x.
+
+? klasik
+x² + y² = 100 çemberi için dy/dx'i kapalı türevle bulunuz ve (6, 8) noktasındaki teğetin eğimini hesaplayınız.
+= 2x + 2y y′ = 0 ⇒ y′ = −x/y. (6, 8)'de y′ = −6/8 = −3/4. Puanlama: kapalı türev 6, eğim 4.
+> Kapalı türevde y'nin her teriminde zincir kuralıyla y′ çarpanı oluşur.
+
+? klasik
+y = arctan(3x) fonksiyonunun türevini bulunuz.
+= (arctan u)′ = u′/(1 + u²) ⇒ y′ = 3/(1 + 9x²). Puanlama: formül 4, iç türev 3, sonuç 3.
+> Ters trigonometrik fonksiyonlarda da zincir kuralı iç türevi ekler.
+
+## orta
+
+? klasik
+xy + y³ = 10 eğrisi için dy/dx'i bulunuz ve (2, 2)'nin eğri üzerinde olup olmadığını kontrol edip bu noktadaki eğimi hesaplayınız.
+= Kontrol: 2·2 + 8 = 12 ≠ 10 ⇒ (2, 2) eğri üzerinde değildir. Kapalı türev: y + x y′ + 3y² y′ = 0 ⇒ y′ = −y/(x + 3y²). Eğri üzerindeki bir nokta, örneğin (9, 1): 9 + 1 = 10 ✓, eğim −1/(9 + 3) = −1/12. Puanlama: kapalı türev 5, nokta kontrolü 3, uygun noktada eğim 2.
+> Eğim hesaplamadan önce noktanın eğri üzerinde olduğu mutlaka kontrol edilmelidir.
+
+? klasik
+f(x) = x³ + 2x + 1 fonksiyonunun tersinin x = 4'teki türevini bulunuz.
+= f(a) = 4 ⇒ a³ + 2a + 1 = 4 ⇒ a = 1. f′(x) = 3x² + 2 ⇒ f′(1) = 5. (f⁻¹)′(4) = 1/5. Puanlama: a'nın bulunması 4, f′(1) 3, sonuç 3.
+> (f⁻¹)′(b) = 1/f′(a), f(a) = b.
+
+? klasik
+y = x^(sin x) (x > 0) fonksiyonunun türevini logaritmik türevle bulunuz.
+= ln y = sin x · ln x ⇒ y′/y = cos x · ln x + sin x/x ⇒ y′ = x^(sin x)(cos x ln x + sin x/x). Puanlama: ln alma 3, çarpım kuralı 4, son ifade 3.
+> Değişken hem tabanda hem üste ise logaritmik türev zorunludur.
+
+? klasik
+y = sin³(2x) fonksiyonunun türevini bulunuz.
+= Üç katman: küp → sin → 2x. y′ = 3 sin²(2x) · cos(2x) · 2 = 6 sin²(2x) cos(2x). Puanlama: her katman 3, sonuç 1.
+> Çok katmanlı fonksiyonlarda dıştan içe her katmanın türevi çarpılır.
+
+? klasik
+y = √(x² + 9) eğrisine x = 4 noktasında çizilen teğetin denklemini bulunuz.
+= y(4) = 5. y′ = x/√(x² + 9) ⇒ y′(4) = 4/5. Teğet: y − 5 = (4/5)(x − 4) ⇒ y = (4/5)x + 9/5. Puanlama: nokta 2, türev 4, doğru 4.
+> (√u)′ = u′/(2√u).
+
+? klasik
+x² − xy + y² = 3 eğrisinin (1, −1) noktasındaki teğetinin denklemini bulunuz.
+= Kontrol: 1 + 1 + 1 = 3 ✓. Türev: 2x − (y + x y′) + 2y y′ = 0 ⇒ y′(2y − x) = y − 2x ⇒ y′ = (y − 2x)/(2y − x). (1, −1): (−1 − 2)/(−2 − 1) = 1. Teğet y + 1 = x − 1 ⇒ y = x − 2. Puanlama: nokta kontrolü 1, kapalı türev 5, eğim 2, doğru 2.
+> xy terimi çarpım kuralı gerektirir: (xy)′ = y + x y′.
+
+## zor
+
+? klasik
+x² + y² = 25 için ikinci türev y″'yü x ve y cinsinden bulup sadeleştiriniz.
+= y′ = −x/y. y″ = −(y − x y′)/y² = −(y + x²/y)/y² = −(y² + x²)/y³ = −25/y³. Puanlama: birinci türev 2, ikinci türev kurulumu 4, y′'nün yerine konması 2, sadeleştirme 2.
+> İkinci türevde y′ yerine bulunan ifade konur ve eğri denklemiyle sadeleştirilir.
+
+? klasik
+y = (x² + 1)³ (2x − 1)⁴ / √(x + 3) fonksiyonunun türevini logaritmik türev yöntemiyle bulunuz (x > 1/2).
+= ln y = 3 ln(x² + 1) + 4 ln(2x − 1) − (1/2) ln(x + 3). y′/y = 6x/(x² + 1) + 8/(2x − 1) − 1/(2(x + 3)). y′ = y · [6x/(x² + 1) + 8/(2x − 1) − 1/(2(x + 3))]. Puanlama: logaritma açılımı 4, terimlerin türevi 4, sonuç 2.
+> Çok çarpanlı ifadelerde logaritmik türev, çarpım ve bölüm kurallarını tekrar tekrar uygulamaktan çok daha kısadır.
+
+? klasik
+eˣʸ = x + y eğrisi için dy/dx'i bulunuz ve (0, 1) noktasındaki eğimi hesaplayınız.
+= Kontrol: e⁰ = 1 = 0 + 1 ✓. Türev: eˣʸ(y + x y′) = 1 + y′ ⇒ y′(x eˣʸ − 1) = 1 − y eˣʸ ⇒ y′ = (1 − y eˣʸ)/(x eˣʸ − 1). (0, 1): (1 − 1)/(0 − 1) = 0. Puanlama: nokta 1, kapalı türev 5, sadeleştirme 2, eğim 2.
+> Üstteki çarpım için zincir ve çarpım kuralları birlikte uygulanır.
+
+? klasik
+f(x) = sin x için f⁽ⁿ⁾(x) genel formülünü bulunuz ve f⁽¹⁰³⁾(0) değerini hesaplayınız.
+= Türevler dört adımda tekrar eder: sin, cos, −sin, −cos. Genel: f⁽ⁿ⁾(x) = sin(x + nπ/2). 103 = 4·25 + 3 ⇒ f⁽¹⁰³⁾ = −cos x ⇒ f⁽¹⁰³⁾(0) = −1. Puanlama: periyodiklik 3, genel formül 3, kalan hesabı 2, sonuç 2.
+> Periyodik türevlerde n'nin 4'e bölümünden kalan yeterlidir.
+
+? klasik
+g(x) = f(x²) · f(x) ve f(1) = 2, f′(1) = 3 ise g′(1) değerini bulunuz.
+= g′(x) = f′(x²) · 2x · f(x) + f(x²) · f′(x). x = 1: f′(1) · 2 · f(1) + f(1) · f′(1) = 3 · 2 · 2 + 2 · 3 = 12 + 6 = 18. Puanlama: çarpım kuralı 3, zincir kuralı 3, yerine koyma 2, sonuç 2.
+> Soyut fonksiyonlu türev sorularında kurallar aynen uygulanır, değerler en sonda yerine konur.
