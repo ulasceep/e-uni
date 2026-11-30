@@ -1,0 +1,216 @@
+{
+  "ortak": "fizik-1",
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Ölçme, Birimler ve Vektörler",
+      "altKonular": [
+        "SI birim sistemi ve önekler",
+        "Boyut analizi",
+        "Anlamlı rakamlar ve birim dönüşümü",
+        "Vektörler: bileşenler, toplama, birim vektörler",
+        "Skaler ve vektörel çarpım"
+      ],
+      "ogrenmeHedefleri": [
+        "Birim dönüşümü ve boyut analizi yapabilmek",
+        "Vektörleri bileşenleriyle toplayıp çarpabilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Tek Boyutta Hareket",
+      "altKonular": [
+        "Konum, yer değiştirme ve yol",
+        "Ortalama ve anlık hız",
+        "İvme",
+        "Sabit ivmeli hareket denklemleri",
+        "Serbest düşme"
+      ],
+      "ogrenmeHedefleri": [
+        "Hareket grafiklerini yorumlayabilmek",
+        "Sabit ivmeli hareket problemlerini çözebilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "İki ve Üç Boyutta Hareket",
+      "altKonular": [
+        "Konum, hız ve ivme vektörleri",
+        "Eğik atış hareketi",
+        "Düzgün dairesel hareket ve merkezcil ivme",
+        "Teğetsel ivme",
+        "Bağıl hareket"
+      ],
+      "ogrenmeHedefleri": [
+        "Eğik atışta menzil, tepe yüksekliği ve uçuş süresini hesaplayabilmek",
+        "Merkezcil ivmeyi hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Newton'un Hareket Yasaları",
+      "altKonular": [
+        "Kuvvet ve kütle kavramı",
+        "Newton'un birinci yasası (eylemsizlik)",
+        "Newton'un ikinci yasası",
+        "Ağırlık ve normal kuvvet",
+        "Newton'un üçüncü yasası ve serbest cisim diyagramı"
+      ],
+      "ogrenmeHedefleri": [
+        "Serbest cisim diyagramı çizebilmek",
+        "Newton yasalarıyla ivme ve kuvvet hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Newton Yasalarının Uygulamaları",
+      "altKonular": [
+        "Statik ve kinetik sürtünme",
+        "Eğik düzlem problemleri",
+        "Bağlı cisimler ve makaralar",
+        "Düzgün dairesel hareketin dinamiği",
+        "Direnç kuvvetleri ve limit hız"
+      ],
+      "ogrenmeHedefleri": [
+        "Sürtünmeli sistemlerde ivme ve gerilme bulabilmek",
+        "Dairesel harekette gereken net kuvveti hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "İş ve Kinetik Enerji",
+      "altKonular": [
+        "Sabit kuvvetin yaptığı iş",
+        "Değişken kuvvetin işi ve yay kuvveti",
+        "Kinetik enerji",
+        "İş–kinetik enerji teoremi",
+        "Güç"
+      ],
+      "ogrenmeHedefleri": [
+        "İşi skaler çarpımla ve integral ile hesaplayabilmek",
+        "İş–enerji teoremini uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Potansiyel Enerji ve Enerjinin Korunumu",
+      "altKonular": [
+        "Korunumlu ve korunumsuz kuvvetler",
+        "Yer çekimi ve esneklik potansiyel enerjisi",
+        "Mekanik enerjinin korunumu",
+        "Sürtünmeli sistemlerde enerji",
+        "Kuvvet ile potansiyel enerji ilişkisi"
+      ],
+      "ogrenmeHedefleri": [
+        "Enerji korunumuyla hız ve yükseklik bulabilmek",
+        "Sürtünmenin harcadığı enerjiyi hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Doğrusal Momentum ve Çarpışmalar",
+      "altKonular": [
+        "Doğrusal momentum",
+        "İtme (impuls) ve momentum teoremi",
+        "Momentumun korunumu",
+        "Esnek ve esnek olmayan çarpışmalar",
+        "Kütle merkezi"
+      ],
+      "ogrenmeHedefleri": [
+        "Çarpışmalarda son hızları bulabilmek",
+        "Kütle merkezini hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Dönme Kinematiği",
+      "altKonular": [
+        "Açısal konum, hız ve ivme",
+        "Sabit açısal ivmeli dönme",
+        "Açısal ve doğrusal büyüklükler arasındaki ilişki",
+        "Eylemsizlik momenti",
+        "Dönme kinetik enerjisi ve paralel eksen teoremi"
+      ],
+      "ogrenmeHedefleri": [
+        "Dönme hareketi denklemlerini uygulayabilmek",
+        "Eylemsizlik momentini ve dönme enerjisini hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Dönme Dinamiği ve Tork",
+      "altKonular": [
+        "Tork (kuvvet momenti)",
+        "Dönme için Newton'un ikinci yasası",
+        "Makara ve dönen cisim sistemleri",
+        "Yuvarlanma hareketi",
+        "Dönmede iş ve güç"
+      ],
+      "ogrenmeHedefleri": [
+        "Tork ve açısal ivme hesaplayabilmek",
+        "Yuvarlanan cisimlerde enerji korunumunu uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Açısal Momentum",
+      "altKonular": [
+        "Parçacığın açısal momentumu",
+        "Katı cismin açısal momentumu",
+        "Açısal momentumun korunumu",
+        "Tork ile açısal momentum ilişkisi",
+        "Jiroskop ve presesyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Açısal momentumun korunumunu uygulayabilmek",
+        "Dönme hızı değişimlerini hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Statik Denge ve Esneklik",
+      "altKonular": [
+        "Denge şartları",
+        "Ağırlık merkezi",
+        "Kiriş ve merdiven problemleri",
+        "Gerilme ve şekil değiştirme",
+        "Young, kayma ve hacim modülleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Denge problemlerinde bilinmeyen kuvvetleri bulabilmek",
+        "Esneklik modülleriyle uzama hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Kütle Çekimi",
+      "altKonular": [
+        "Newton'un evrensel çekim yasası",
+        "Kütle çekim ivmesi ve yükseklikle değişimi",
+        "Kütle çekim potansiyel enerjisi",
+        "Kurtulma hızı",
+        "Kepler yasaları ve uydu yörüngeleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Çekim kuvveti ve yörünge hızı hesaplayabilmek",
+        "Kurtulma hızını bulabilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Basit Harmonik Hareket",
+      "altKonular": [
+        "Yay–kütle sistemi",
+        "Basit harmonik hareketin denklemi",
+        "BHH'de enerji",
+        "Basit ve fiziksel sarkaç",
+        "Sönümlü ve zorlanmış salınımlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Periyot, frekans ve genliği hesaplayabilmek",
+        "BHH'de hız, ivme ve enerjiyi bulabilmek"
+      ]
+    }
+  ]
+}
