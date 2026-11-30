@@ -243,3 +243,94 @@ Bir roket durgun hâlden 20 m/s² sabit ivmeyle 10 s boyunca düşey yükseliyor
 x(t) = 2t³ − 9t² + 12t + 1 (m, s) konum fonksiyonuyla hareket eden cisim için hız ve ivme fonksiyonlarını bulunuz; cismin yön değiştirdiği anları ve bu anlardaki konumlarını belirleyiniz.
 = v(t) = 6t² − 18t + 12 = 6(t − 1)(t − 2); a(t) = 12t − 18. v = 0 ⇒ t = 1 s ve t = 2 s; v işaret değiştirdiği için cisim bu anlarda yön değiştirir. x(1) = 2 − 9 + 12 + 1 = 6 m; x(2) = 16 − 36 + 24 + 1 = 5 m. (0–1 s ileri, 1–2 s geri, 2 s'den sonra tekrar ileri.) Puanlama: v ve a 3, kökler 3, konumlar 2, yorum 2.
 > Yön değiştirme için v = 0 yetmez, v'nin işaret değiştirmesi gerekir; burada iki kök de basit olduğundan işaret değişir.
+
+## kolay
+
+? klasik
+Durgun hâlden 3 m/s² sabit ivmeyle hızlanan bir araç 6 s sonra hangi hıza ulaşır ve bu sürede ne kadar yol alır?
+= v = at = 18 m/s. x = ½at² = ½ · 3 · 36 = 54 m. Puanlama: hız 5, yol 5.
+> Durgun başlangıçta v₀ = 0 alınır.
+
+? klasik
+Bir taş 80 m yükseklikten serbest bırakılıyor (g = 10 m/s²). Düşme süresini ve yere çarpma hızını bulunuz.
+= h = ½gt² ⇒ 80 = 5t² ⇒ t = 4 s. v = gt = 40 m/s. Puanlama: süre 5, hız 5.
+> Serbest düşmede v₀ = 0 ve a = g.
+
+? klasik
+Bir koşucu 400 m'lik pisti 80 s'de bir tur atarak başladığı noktaya dönüyor. Ortalama süratini ve ortalama hızını bulunuz.
+= Ortalama sürat = 400/80 = 5 m/s. Yer değiştirme 0 ⇒ ortalama hız 0. Puanlama: sürat 5, hız 5.
+> Başladığı noktaya dönen cismin ortalama hızı sıfırdır.
+
+? klasik
+x(t) = 5 + 2t − t² (m, s) konum fonksiyonuyla hareket eden cismin hız ve ivme fonksiyonlarını bulunuz; t = 1 s'de ne olur?
+= v = 2 − 2t, a = −2 m/s². t = 1'de v = 0 (anlık durur, yön değiştirir), x = 6 m. Puanlama: v 3, a 3, t = 1 yorumu 4.
+> v = 0 ve ivme sıfır değilse cisim o anda yön değiştirir.
+
+? klasik
+v–t grafiğinde hız 0–5 s arasında 10 m/s'den 0'a düzgün olarak azalıyor. İvmeyi ve bu sürede alınan yolu bulunuz.
+= a = (0 − 10)/5 = −2 m/s². Yol = üçgen alanı = ½ · 5 · 10 = 25 m. Puanlama: ivme 5, yol 5.
+> v–t grafiğinin eğimi ivme, altındaki alan yer değiştirmedir.
+
+? klasik
+Yukarı doğru 15 m/s ile atılan bir topun tepeye çıkış süresini ve çıkabileceği en büyük yüksekliği bulunuz (g = 10 m/s²).
+= t = v₀/g = 1,5 s. h = v₀²/(2g) = 225/20 = 11,25 m. Puanlama: süre 5, yükseklik 5.
+> Tepe noktasında v = 0.
+
+## orta
+
+? klasik
+30 m/s hızla giden bir sürücü önündeki engeli görüp 0,5 s tepki süresinden sonra 6 m/s² ile fren yapıyor. Toplam durma mesafesini bulunuz.
+= Tepki süresinde: 30 · 0,5 = 15 m. Fren: 0 = 900 − 12d ⇒ d = 75 m. Toplam 90 m. Puanlama: tepki mesafesi 3, fren mesafesi 5, toplam 2.
+> Tepki süresinde araç hâlâ sabit hızla gider.
+
+? klasik
+Bir cisim sabit ivmeyle 4 s'de 20 m/s'den 36 m/s'ye hızlanıyor. İvmeyi ve bu sürede alınan yolu bulunuz.
+= a = 16/4 = 4 m/s². x = ½(v₀ + v)t = ½ · 56 · 4 = 112 m. Puanlama: ivme 4, yol 6.
+> Ortalama hız formülü ivme gerektirmeden yolu verir.
+
+? klasik
+Bir köprüden düşey aşağı 5 m/s ile atılan taş 3 s sonra suya çarpıyor (g = 10 m/s²). Köprünün yüksekliğini ve çarpma hızını bulunuz.
+= h = v₀t + ½gt² = 15 + 45 = 60 m. v = v₀ + gt = 35 m/s. Puanlama: yükseklik 5, hız 5.
+> Aşağı yönü pozitif almak işaret karmaşasını azaltır.
+
+? klasik
+Bir cismin ivmesi a(t) = 4 − 2t (m/s²) ve v(0) = 0'dır. Hız fonksiyonunu ve cismin en büyük hızını bulunuz.
+= v(t) = 4t − t². En büyük hız a = 0 ⇒ t = 2 s ⇒ v = 8 − 4 = 4 m/s. Puanlama: integral 4, koşul 3, sonuç 3.
+> Hızın en büyük olduğu anda ivme sıfırdır.
+
+? klasik
+Bir trenden ilk vagon geçerken durgun hâlden 1 m/s² ile hızlanıyor. 100 m'lik peronu ne kadar sürede geçer ve peronun sonunda hızı ne olur?
+= 100 = ½ · 1 · t² ⇒ t = √200 ≈ 14,1 s. v = at ≈ 14,1 m/s (ya da v² = 2ax ⇒ v = √200). Puanlama: süre 5, hız 5.
+> v² = v₀² + 2ax süreye ihtiyaç duymadan hızı verir.
+
+? klasik
+İki araç aynı noktadan aynı anda aynı yönde harekete başlıyor: A sabit 15 m/s ile, B durgun hâlden 3 m/s² ile. B, A'yı ne zaman ve nerede yakalar?
+= A: x = 15t; B: x = 1,5t². 15t = 1,5t² ⇒ t = 10 s, x = 150 m. Puanlama: denklemler 4, süre 3, konum 3.
+> Yakalama anında iki konum eşittir.
+
+## zor
+
+? klasik
+Bir top yerden 25 m/s ile düşey yukarı atılıyor; 1 s sonra aynı noktadan ikinci bir top 20 m/s ile atılıyor (g = 10 m/s²). Toplar ne zaman ve hangi yükseklikte karşılaşır?
+= y₁ = 25t − 5t², y₂ = 20(t − 1) − 5(t − 1)². Eşitle: 25t − 5t² = 20t − 20 − 5t² + 10t − 5 ⇒ 25t = 30t − 25 ⇒ t = 5 s. y₁(5) = 125 − 125 = 0 ⇒ karşılaşma yerde olur: birinci top yere dönerken ikinci top da (t − 1 = 4 s, 20 · 4 − 80 = 0) yere dönmektedir. Yerden yüksekte karşılaşmazlar. Puanlama: denklemler 4, çözüm 3, fiziksel yorum 3.
+> Matematiksel çözümün fiziksel anlamını mutlaka kontrol et.
+
+? klasik
+Bir cisim sabit ivmeyle hareket ederken t = 0'dan itibaren 1. saniyede 5 m, 2. saniyede 9 m yol alıyor. İlk hızı ve ivmeyi bulunuz.
+= x(1) = v₀ + a/2 = 5; x(2) − x(1) = (2v₀ + 2a) − (v₀ + a/2) = v₀ + 3a/2 = 9. Çıkar: a = 4 m/s², v₀ = 3 m/s. Puanlama: iki denklem 5, çözüm 5.
+> n. saniyede alınan yol x(n) − x(n − 1) ile bulunur.
+
+? klasik
+45 m yüksekliğindeki bir binanın tepesinden bir taş serbest bırakılıyor; 1 s sonra aynı noktadan ikinci taş düşey aşağı atılıyor ve iki taş yere aynı anda çarpıyor (g = 10 m/s²). İkinci taşın atış hızını bulunuz.
+= Birinci taş: 45 = 5t² ⇒ t = 3 s. İkinci taşın uçuş süresi 2 s: 45 = v₀ · 2 + 5 · 4 ⇒ v₀ = 12,5 m/s. Puanlama: ilk süre 3, ikinci süre 2, denklem 3, sonuç 2.
+> Ortak bitiş anı, iki hareketin sürelerini bağlar.
+
+? klasik
+Bir cismin hızı v(t) = t² − 4t + 3 (m/s). 0–3 s arasında yer değiştirmeyi ve alınan toplam yolu bulunuz.
+= v = (t − 1)(t − 3): 0–1 s pozitif, 1–3 s negatif. ∫₀¹ v dt = 1/3 − 2 + 3 = 4/3. ∫₁³ v dt = (9 − 18 + 9) − (1/3 − 2 + 3) = 0 − 4/3 = −4/3. Yer değiştirme 0; yol 4/3 + 4/3 = 8/3 m. Puanlama: işaret analizi 3, integraller 4, sonuçlar 3.
+> Toplam yol için hızın işaret değiştirdiği noktada integral bölünür.
+
+? klasik
+Bir asansör durgun hâlden 2 m/s² ile 3 s hızlanıyor, 5 s sabit hızla gidiyor ve 3 m/s² ile yavaşlayarak duruyor. Toplam yükselişi ve toplam süreyi bulunuz.
+= v = 6 m/s. 1. evre: ½ · 2 · 9 = 9 m. 2. evre: 6 · 5 = 30 m. 3. evre: 36/(2 · 3) = 6 m, süre 2 s. Toplam 45 m, 10 s. Puanlama: her evre 3 (toplam 9), toplam süre 1.
+> Çok evreli hareketlerde önceki evrenin son hızı sonrakinin ilk hızıdır.
