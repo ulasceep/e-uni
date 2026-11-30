@@ -1,11 +1,16 @@
 {
  "bolum": "deniz-ulastirma-isletme-muhendisligi",
- "okulSayisi": 4,
+ "okulSayisi": 5,
  "kaynaklar": [
   {
    "universite": "İskenderun Teknik Üniversitesi",
    "program": "Deniz Ulaştırma İşletme Mühendisliği",
    "kaynak": "https://obs.iste.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5673"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Deniz Ulaştırma İşletme Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1557"
   },
   {
    "universite": "Mersin Üniversitesi",
@@ -26,31 +31,31 @@
  "dersler": [
   {
    "ortak": "matematik-1",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "fizik-1",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "matematik-2",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 4
+   "okul": 5
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-denizde-emniyet-ve-guvenlik-1",
@@ -151,6 +156,112 @@
    "kod": "DUI1104"
   },
   {
+   "id": "deniz-ulastirma-isletme-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "DUI1105"
+  },
+  {
+   "id": "deniz-ulastirma-isletme-muhendisligi-seamanship",
+   "ad": "Seamanship",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi personeli tanımı ve görevleri",
+    "Deniz hayatı, gemide çalışma prensipleri ve çalışma düzeni",
+    "Gemi çeşitleri ve sınıflandırması",
+    "Gemi ebatları, tonaj ve draft markaları",
+    "Gemicilik terimleri, güverte teçhizat ve makineleri",
+    "Gemici bağları, halat çeşitleri ve ölçüleri",
+    "Kılavuz alma-verme operasyonuna hazırlık",
+    "Manevra komutları",
+    "Güverte planlı bakım tutum ve gemide boya işleri"
+   ],
+   "kod": "DUI1106"
+  },
+  {
+   "id": "deniz-ulastirma-isletme-muhendisligi-temel-yuzme-becerisi",
+   "ad": "Temel Yüzme Becerisi",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Havuz Hijyeni, Emniyet Kuralları ve Suyun Hidrodinamik Prensipleri",
+    "Suya Adaptasyon I: Nefes Egzersizleri ve Su Altı Farkındalığı",
+    "Suya Adaptasyon II: Horizontal Pozisyon, Floatasyon (Yüzme/Kayma)",
+    "Suda Kalma Becerileri: Dikey Pozisyonda Kalma",
+    "Serbest Stil Mekaniği I: Bacak Vuruşu ve Kalça Pozisyonu",
+    "Serbest Stil Mekaniği II: Kol Çekiş Evreleri (Giriş, Çekiş, İtiş, Toparlanma)",
+    "Serbest Stil Koordinasyon: Kol-Bacak-Nefes Bilimsel Senkronizasyonu",
+    "Sırtüstü Stil Mekaniği I: Vücut Pozisyonu ve Sırtüstü Bacak Vuruşu",
+    "Sırtüstü Stil Mekaniği II: Alternatif Kol Çekişi ve Rotasyon (Roll) Mekaniği",
+    "Sırtüstü Stil Koordinasyon: Kesintisiz Bacak Vuruşu ve Kol Çekiş Dönüşümü",
+    "Serbest yüzme tekniği ve sırtüstü yüzme teknikleri pekiştirme",
+    "Balıklama Atlama Temelleri (Oturarak ve Diz Çökerek)",
+    "Suya Giriş Teknikleri II: Ayakta Balıklama Atlama ve Su Altı Geçiş Faz ı Çoklu Beceri Kombinasyonları",
+    "Öğrenilen becerileri pekiştirme ve sınava hazırlık",
+    "Son Sınav"
+   ],
+   "kod": "DUI1107"
+  },
+  {
+   "id": "deniz-ulastirma-isletme-muhendisligi-denizde-guvenlik-1",
+   "ad": "Denizde Güvenlik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "DUI1108"
+  },
+  {
+   "id": "deniz-ulastirma-isletme-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yük ve madde, Coulomb Yasası",
+    "Elektriksel alan",
+    "Gauss kanunu",
+    "Elektriksel potansiyel",
+    "Kapasitörler ve dielektrikler",
+    "Akım ve direnç",
+    "Elektromanyetik kuvvet ve elektrik devreleri",
+    "Manyetik Alan",
+    "Amper kanunu",
+    "Faraday kanunu",
+    "İndükleme",
+    "Maddenin manyetik özellikleri",
+    "Elektromanyetik salınımlar",
+    "Alternatif akım, Maxwell denklemleri"
+   ],
+   "kod": "DUI1201"
+  },
+  {
    "id": "deniz-ulastirma-isletme-muhendisligi-vardiya-standartlari-1",
    "ad": "Vardiya Standartları I",
    "sinif": 1,
@@ -172,31 +283,6 @@
     "Acil durumlarda vardiya yönetimi (vaka analizi)",
     "Genel tekrar, vaka analizi ve ders değerlendirmesi",
     "Genel tekrar, uygulama analizi"
-   ],
-   "kod": "DUI1201"
-  },
-  {
-   "id": "deniz-ulastirma-isletme-muhendisligi-fizik-2",
-   "ad": "Fizik II",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Yük ve madde, Coulomb Yasası",
-    "Elektriksel alan",
-    "Gauss kanunu",
-    "Elektriksel potansiyel",
-    "Kapasitörler ve dielektrikler",
-    "Akım ve direnç",
-    "Elektromanyetik kuvvet ve elektrik devreleri",
-    "Manyetik Alan",
-    "Amper kanunu",
-    "Faraday kanunu",
-    "İndükleme",
-    "Maddenin manyetik özellikleri",
-    "Elektromanyetik salınımlar",
-    "Alternatif akım, Maxwell denklemleri"
    ],
    "kod": "DUI1202"
   },
@@ -251,6 +337,16 @@
    "kod": "DUI1204"
   },
   {
+   "id": "deniz-ulastirma-isletme-muhendisligi-bilgisayar-destekli-teknik-resim",
+   "ad": "Bilgisayar Destekli Teknik Resim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "DUI1205"
+  },
+  {
    "id": "deniz-ulastirma-isletme-muhendisligi-gemicilik-2",
    "ad": "Gemicilik II",
    "sinif": 1,
@@ -273,7 +369,7 @@
     "Tatlı su tanklarının bakım-tutumu; Hareketli donanımın bakım-tutumu, yağlama işleri",
     "Yükleme–boşaltma donanımının bakım-tutumu; Sac kalınlıklarının ölçülmesi"
    ],
-   "kod": "DUI1205"
+   "kod": "DUI1206"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-gemi-insa-1",
@@ -297,31 +393,6 @@
     "Trim ve Boyuna Denge; Boyuna denge; Su yoğunluğunun değişmesinin trime etkisi; Transfer problemleri",
     "Küçük yükleme/boşaltmadan sonra yeni draft ve trimin hesaplanması",
     "Hasarlı Gemi Dengesi; Tam yüzebilirliğin kaybı; Ağırlık ilavesi ve sephiye kaybı yöntemleri; Hasarlı gemi"
-   ],
-   "kod": "DUI1206"
-  },
-  {
-   "id": "deniz-ulastirma-isletme-muhendisligi-bilgisayar-destekli-teknik-resim",
-   "ad": "Bilgisayar Destekli Teknik Resim",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Dersin tanıtım formlarının dağıtılması, dersin içeriğinin tanıtılması, Giriş",
-    "Dosyalama, düzenleme, işlemleri View, inset, format, tools menüsü",
-    "Çizim (Line, polyline, circle, ellipse, donut ..) komutlar ve uygulamaları",
-    "Çizim (arc, spline, block, point, boundary) komutlar ve uygulamaları",
-    "Çizim işlemleri ile ilgili uygulamalar",
-    "Tarama (hatch) ve yazı (text) yazılması",
-    "Düzenleme (modify) komutları;copy, mirror, offset, array uygulamalı anlatımı",
-    "Düzenleme (modify) komutları; move, rotate, scale, stretch, lengthen, trim komutlarının uygulamalı anlatımı",
-    "İzdüşümler Üç boyutlu (perspektif) görünüşler",
-    "Görünüş çıkarma ve uygulamaları",
-    "Çizimlere ölçü verme ve kütüphane oluşturma",
-    "Üç boyutlu çizim ve uygulamaları",
-    "Katı modelleme uygulamalı anlatım",
-    "Yapılan çizimlerin istenilen ölçekte çıktısının alınması"
    ],
    "kod": "DUI1207"
   },
@@ -400,6 +471,31 @@
    "kod": "DUI2103"
   },
   {
+   "id": "deniz-ulastirma-isletme-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diferansiyel denklemlere giriş; birinci mertebeden denklemler ve modelleme",
+    "Ayrılabilir, homojen ve tam diferansiyel denklemler; integral çarpanı",
+    "Birinci mertebeden lineer denklemler; Bernoulli ve Riccati denklemleri",
+    "Yüksek mertebeden lineer diferansiyel denklemler ve sabit katsayılı denklemler",
+    "Belirsiz katsayılar ve parametrelerin değişimi yöntemleri",
+    "Parametrelerin değişimi yöntemleri",
+    "Cauchy-Euler Denklemi",
+    "Genel tekrar ve uygulama",
+    "Matrisler",
+    "Determinantlar",
+    "Lineer Denklem Sistemleri",
+    "Vektörler",
+    "Lineer Dönüşümler",
+    "Genel tekrar ve uygulamalar"
+   ],
+   "kod": "DUI2104"
+  },
+  {
    "id": "deniz-ulastirma-isletme-muhendisligi-teknik-resim",
    "ad": "Teknik Resim",
    "sinif": 2,
@@ -422,7 +518,7 @@
     "Toleranslar",
     "Genel Tekrar"
    ],
-   "kod": "DUI2104"
+   "kod": "DUI2105"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-matematik-3",
@@ -447,7 +543,7 @@
     "Birinci Mertebeden Lineer Denklem Sistemleri",
     "Birinci Mertebeden Lineer Denklem Sistemleri"
    ],
-   "kod": "DUI2105"
+   "kod": "DUI2106"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-elektrik-elektronik",
@@ -472,7 +568,7 @@
     "Radyo sinyalleri, radyo yayım ve alımı",
     "Yüksek voltaj sistemleri; Elektrikli gemi sevk sistemleri"
    ],
-   "kod": "DUI2106"
+   "kod": "DUI2107"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-istatistik-1",
@@ -495,31 +591,6 @@
     "Örnek araştırmanın istatistiksel Analizi",
     "Denizcilik Uygulamaları",
     "Denizcilik Uygulamaları"
-   ],
-   "kod": "DUI2107"
-  },
-  {
-   "id": "deniz-ulastirma-isletme-muhendisligi-muhendislik-matematigi",
-   "ad": "Mühendislik Matematiği",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Diferansiyel denklemlere giriş; birinci mertebeden denklemler ve modelleme",
-    "Ayrılabilir, homojen ve tam diferansiyel denklemler; integral çarpanı",
-    "Birinci mertebeden lineer denklemler; Bernoulli ve Riccati denklemleri",
-    "Yüksek mertebeden lineer diferansiyel denklemler ve sabit katsayılı denklemler",
-    "Belirsiz katsayılar ve parametrelerin değişimi yöntemleri",
-    "Parametrelerin değişimi yöntemleri",
-    "Cauchy-Euler Denklemi",
-    "Genel tekrar ve uygulama",
-    "Matrisler",
-    "Determinantlar",
-    "Lineer Denklem Sistemleri",
-    "Vektörler",
-    "Lineer Dönüşümler",
-    "Genel tekrar ve uygulamalar"
    ],
    "kod": "DUI2108"
   },
@@ -549,6 +620,31 @@
    "kod": "DUI2201"
   },
   {
+   "id": "deniz-ulastirma-isletme-muhendisligi-meteoroloji",
+   "ad": "Meteoroloji",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Meteorolojiye Giriş; Dünyanın Hareketleri",
+    "Isı ve Sıcaklık; Isı, Sıcaklık ve Ölçüm Aletleri",
+    "Buharlaşma ve Yoğunlaşma; Buharlaşma, Yoğunlaşma, Nem ve Nem Ölçüm Aletleri",
+    "Gemide kullanılan meteorolojik aygıtlar",
+    "Atmosfer, yapısı ve fiziksel özellikleri",
+    "Atmosfer basıncı; Hava Yoğunluğu, Hava Basıncı Ölçen Aletler",
+    "Rüzgâr",
+    "Bulut ve yağış; Yağış Ölçen Aletler",
+    "Görüş",
+    "Okyanus üstündeki rüzgâr ve basınç sistemleri",
+    "Alçak basınç bölgelerinin yapısı",
+    "Antisiklonlar ve diğer basınç sistemleri",
+    "Denizcilik için hava durumu hizmetleri; Hava gözlemlerinin kayıt ve rapor edilmesi",
+    "Hava tahmini"
+   ],
+   "kod": "DUI2202"
+  },
+  {
    "id": "deniz-ulastirma-isletme-muhendisligi-goksel-seyir-1",
    "ad": "Göksel Seyir",
    "sinif": 2,
@@ -572,7 +668,7 @@
     "Cayro- manyetik pusula hatalarının göksel seyirde bulma usulleri, Meridyen geçişte semt ölçerek",
     "Kutup yıldızından semt ölçerek, Hesabi yükseklik bulunurken hesabi semti hassas hesaplayarak"
    ],
-   "kod": "DUI2202"
+   "kod": "DUI2203"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-elektronik-seyir-2",
@@ -597,7 +693,7 @@
     "Kötü Hava ve Görüş Kısıtlılığı Koşullarında Simülatör Destekli Seyir Yönetimi",
     "Yönetim Düzeyi Kompleks Seyir Senaryoları ve Değerlendirme"
    ],
-   "kod": "DUI2203"
+   "kod": "DUI2204"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-emniyet-ve-kalite-yonetimi",
@@ -621,7 +717,7 @@
     "İç ve dış denetimler: denetim planlama, teknikler, uygunsuzluklar, düzeltici faaliyet (canlandırma)",
     "Emniyet kültürü, ramak kala raporlama, kaza vaka çalışmaları; genel değerlendirme"
    ],
-   "kod": "DUI2204"
+   "kod": "DUI2205"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-uluslararasi-denizcilik-sozlesmeleri-1",
@@ -645,31 +741,6 @@
     "IMO emniyetli uygulama kitapları hakkında genel bilgiler",
     "FAL 1965 “Convention on Facilitation of International Maritime Traffic,1965”",
     "SAR 1979 ve Ekleri “International Convention on Maritime Search and Rescue,1979”"
-   ],
-   "kod": "DUI2205"
-  },
-  {
-   "id": "deniz-ulastirma-isletme-muhendisligi-meteoroloji",
-   "ad": "Meteoroloji",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Meteorolojiye Giriş; Dünyanın Hareketleri",
-    "Isı ve Sıcaklık; Isı, Sıcaklık ve Ölçüm Aletleri",
-    "Buharlaşma ve Yoğunlaşma; Buharlaşma, Yoğunlaşma, Nem ve Nem Ölçüm Aletleri",
-    "Gemide kullanılan meteorolojik aygıtlar",
-    "Atmosfer, yapısı ve fiziksel özellikleri",
-    "Atmosfer basıncı; Hava Yoğunluğu, Hava Basıncı Ölçen Aletler",
-    "Rüzgâr",
-    "Bulut ve yağış; Yağış Ölçen Aletler",
-    "Görüş",
-    "Okyanus üstündeki rüzgâr ve basınç sistemleri",
-    "Alçak basınç bölgelerinin yapısı",
-    "Antisiklonlar ve diğer basınç sistemleri",
-    "Denizcilik için hava durumu hizmetleri; Hava gözlemlerinin kayıt ve rapor edilmesi",
-    "Hava tahmini"
    ],
    "kod": "DUI2206"
   },
@@ -774,6 +845,53 @@
    "kod": "DUI2210"
   },
   {
+   "id": "deniz-ulastirma-isletme-muhendisligi-gemi-elektronigi",
+   "ad": "Gemi Elektroniği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektroniğin temelleri",
+    "Yarı iletkenler",
+    "Diyotlar ve diyot devreleri",
+    "Transistörler",
+    "BJT ve FET",
+    "Transistörlü anahtarlama ve yükselteç devreleri",
+    "Dijital elektronik",
+    "Güç elektroniği",
+    "Elektronik devre elemanlarının testi",
+    "Ölçüm cihazları",
+    "Gemi makineleri ve sistemlerindeki elektronik uygulamalar"
+   ],
+   "kod": "DUI2211"
+  },
+  {
+   "id": "deniz-ulastirma-isletme-muhendisligi-deniz-hukuku-1",
+   "ad": "Deniz Hukuku I",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel Hukuk; Hukukun tanımı, kaynakları ve türleri",
+    "Hukukun temel ilkeleri; Temel tanımlar",
+    "Uluslararası hukuk, ulusal hukuk, uygulama ve yaptırımlar",
+    "Deniz Hukuku; Deniz hukukunun tanımı ve sınıflandırılması",
+    "Uluslararası deniz hukukunun temel ilkeleri",
+    "Ulusal denizcilik mevzuatının yapısı ve kaynakları",
+    "Denizde can ve mal koruma hakkında yasa gerekleri",
+    "Deniz iş yasası",
+    "Kaptanın tanımı, yetki ve sorumlulukları",
+    "Geminin tanımı ve denize, yola ve yüke elverişliliği",
+    "Gemide bulundurulması gereken belgeler ve kayıtlar",
+    "Deniz kazaları ve çatma",
+    "Avaryalar",
+    "Kurtarma yardım"
+   ],
+   "kod": "DUI3101"
+  },
+  {
    "id": "deniz-ulastirma-isletme-muhendisligi-vardiya-standartlari-2",
    "ad": "Vardiya Standartları II",
    "sinif": 3,
@@ -795,31 +913,6 @@
     "Denizde Çatışmayı Önleme Kuralları (COLREG)",
     "Deniz Çevresinin Korunması (MARPOL)",
     "Deniz Çevresinin Korunması (MARPOL)"
-   ],
-   "kod": "DUI3101"
-  },
-  {
-   "id": "deniz-ulastirma-isletme-muhendisligi-deniz-hukuku-1",
-   "ad": "Deniz Hukuku I",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Temel Hukuk; Hukukun tanımı, kaynakları ve türleri",
-    "Hukukun temel ilkeleri; Temel tanımlar",
-    "Uluslararası hukuk, ulusal hukuk, uygulama ve yaptırımlar",
-    "Deniz Hukuku; Deniz hukukunun tanımı ve sınıflandırılması",
-    "Uluslararası deniz hukukunun temel ilkeleri",
-    "Ulusal denizcilik mevzuatının yapısı ve kaynakları",
-    "Denizde can ve mal koruma hakkında yasa gerekleri",
-    "Deniz iş yasası",
-    "Kaptanın tanımı, yetki ve sorumlulukları",
-    "Geminin tanımı ve denize, yola ve yüke elverişliliği",
-    "Gemide bulundurulması gereken belgeler ve kayıtlar",
-    "Deniz kazaları ve çatma",
-    "Avaryalar",
-    "Kurtarma yardım"
    ],
    "kod": "DUI3102"
   },
@@ -987,7 +1080,7 @@
    "ad": "Gemi Makineleri",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Gemi makine dairesi elemanları, Gemi sevk sistemleri",
@@ -1006,31 +1099,6 @@
     "Güverte Makineleri"
    ],
    "kod": "DUI4101"
-  },
-  {
-   "id": "deniz-ulastirma-isletme-muhendisligi-deniz-hukuku-2",
-   "ad": "Deniz Hukuku II",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Deniz Hukukuna Giriş; Deniz hukukunun tanımı, kapsamı ve dalları",
-    "Deniz Kamu Hukuku; Deniz kamu hukukunun tanımı, kapsamı ve dalları",
-    "Deniz Özel Hukuku; Deniz özel hukukunun tanımı, kapsamı ve dalları",
-    "Gemi; Gemi tanımları; Gemilerin tescili; Bayrak taşıma hakkı; Gemilerin denize",
-    "Kılavuz almanın hukuksal yönleri",
-    "Kaptan; Kaptanın tanımı; Kaptanın kamu hukukundaki yetki ve sorumluluğu; Kaptanın özel hukuk açısından yetki",
-    "Donatan; Donatanın tanımı; Donatan, sorumlulukları ve hakları",
-    "Navlun Sözleşmeleri; Navlun sözleşmelerinin türleri; Navlun sözleşmelerinin hukuki niteliği; Sorumluluklar",
-    "Deniz Kazaları; Çatma/ çatışma; Deniz raporu; Hususi ve müşterek avaryalar; Kurtarma, yardım",
-    "Genel Olarak Ulusal Denizcilik Mevzuat; Kabotaj Kanunu; Deniz İş Kanunu",
-    "Denizde Zapt ve Müsadere Kanunu; Ceza ve usul yasalarının denizciliği ilgilendiren bölümleri",
-    "Limanlar kanunu, liman tüzükleri; Gemi adamları yönetmeliği",
-    "Sahil Sıhhiye mevzuatı; Harçlar kanununun ilgili bölümleri; Kaptan talimatı (teslim alma, saklama ve kullanma)",
-    "Gümrük ve kaçakçılık mevzuatı hakkında bilgi; Kaçakçılık ile ilgili 4922 sayılı kanun"
-   ],
-   "kod": "DUI4102"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-deniz-sigortalari",
@@ -1055,7 +1123,7 @@
     "Kiracı Sorumluluk Sigortaları, Gecikme Sigortaları, Liman/Terminal İşletmecileri Sorumluluk Sigortaları",
     "Reasürans"
    ],
-   "kod": "DUI4103"
+   "kod": "DUI4102"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-gemi-insa-2",
@@ -1080,7 +1148,7 @@
     "Gemi dengesi ile ilgili IMO önerileri",
     "Uluslararası sözleşmeler ve kodlar ile ilgili gereklilikler ve sorumluluklar"
    ],
-   "kod": "DUI4104"
+   "kod": "DUI4103"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-risk-yonetimi",
@@ -1105,7 +1173,7 @@
     "Kriz ve Acil Durum Yönetimi",
     "Güncel Riskler ve Vaka Analizleri"
    ],
-   "kod": "DUI4105"
+   "kod": "DUI4104"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-gemi-kiralama-ve-brokerlik",
@@ -1129,7 +1197,46 @@
     "Güncel klozlar: BIMCO AB ETS ve CII Operations klozları",
     "Fixture simülasyonu (armatör / kiracı / broker rol oyunu, recap yazımı) ve genel tekrar"
    ],
-   "kod": "DUI4106"
+   "kod": "DUI4105"
+  },
+  {
+   "id": "deniz-ulastirma-isletme-muhendisligi-deniz-hukuku-2",
+   "ad": "Deniz Hukuku II",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Deniz Özel Hukukuna giriş",
+    "Haksız fiil ve sözleşme sorumluluğu",
+    "Deniz Ticaret Hukukuna giriş",
+    "Gemi, sicil, bayrak, denize ve yola elverişlilik",
+    "Kaptan ve gemi adamları",
+    "Kaptanın görev, yetki ve sorumlulukları",
+    "Donatan, gemi işletme müteahhidi, donatanın hak ve sorumlulukları",
+    "Deniz ticareti sözleşmeleri",
+    "Deniz kazaları, çatma, kurtarma, müşterek avarya",
+    "Gemi ve yük alacaklısı hakları, deniz kirliliğinden doğan hukuki sorumluluk ve zararların tazmini",
+    "Deniz sigortaları, tekne ve makine sigortaları, kulüp sigortaları"
+   ],
+   "kod": "DUI4201"
+  },
+  {
+   "id": "deniz-ulastirma-isletme-muhendisligi-osinografi",
+   "ad": "Oşinografi",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sinoptik haritalar ve hava sistemleri",
+    "Tropikal siklonlar",
+    "Okyanus akıntı sistemleri",
+    "Dalgalar",
+    "Gel-git ve akıntı sistemleri",
+    "Deniz buzları ve deniz ulaşımına etkileri"
+   ],
+   "kod": "DUI4202"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-uluslararasi-denizcilik-sozlesmeleri-2",
@@ -1154,7 +1261,7 @@
     "Denizde Can Emniyetinin Sağlanması ve Deniz Çevresinin Korunması İçin Yasal Gerekliliklere ve Ölçütlere",
     "Deniz sağlık bildirimleri ve Uluslararası Sağlık Kurallarının (IHR) gerekleri"
    ],
-   "kod": "DUI4201"
+   "kod": "DUI4203"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-is-sagligi-ve-guvenligi",
@@ -1179,7 +1286,7 @@
     "El Aletlerinde ve Bakım - Onarım İşlerinde İş Sağlığı ve Güvenliği",
     "Yangın"
    ],
-   "kod": "DUI4202"
+   "kod": "DUI4204"
   },
   {
    "id": "deniz-ulastirma-isletme-muhendisligi-meteoroloji-ve-osinografi",
@@ -1204,32 +1311,7 @@
     "Dalga yüksekliği ve hava koşullarına göre sefer planlama ilkeleri",
     "Deniz dalga ve soluğanlarının oluşumu"
    ],
-   "kod": "DUI4203"
-  },
-  {
-   "id": "deniz-ulastirma-isletme-muhendisligi-osinografi",
-   "ad": "Oşinografi",
-   "sinif": 4,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş",
-    "Deniz suyunun özellikleri, denizlerden yararlanma, deniz ekosistemi",
-    "Dalga hareketleri, ağırlık dalgası kavramı",
-    "Lineer ve non-lineer teoriler",
-    "Lineer ve non-lineer teoriler",
-    "Dalga karakteristikleri",
-    "Sığlaşma",
-    "Refreksiyon",
-    "Yansıma, difraksiyon",
-    "Taban eşikleri",
-    "Sahil akıntıları",
-    "Akıntılar, tuzlu su kaması",
-    "Froude sayısı, yeraltı suyu - deniz suyu etkileşimi",
-    "Froude sayısı, yeraltı suyu - deniz suyu etkileşimi"
-   ],
-   "kod": "DUI4204"
+   "kod": "DUI4205"
   }
  ]
 }

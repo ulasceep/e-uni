@@ -1,29 +1,75 @@
 {
  "bolum": "robotik-ve-otonom-sistemleri-muhendisligi",
- "okulSayisi": 1,
+ "okulSayisi": 2,
  "kaynaklar": [
   {
    "universite": "Fatih Sultan Mehmet Vakıf Üniversitesi",
    "program": "Robotik ve Otonom Sistemleri Mühendisliği",
    "kaynak": "https://obs.fsm.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=6307"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Robotik ve Otonom Sistemleri Mühendisliği Lisans Programı 2024-2025 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/2296"
   }
  ],
  "dersler": [
   {
    "ortak": "fizik-1",
-   "okul": 1
+   "okul": 2
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 2
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 2
   },
   {
    "ortak": "matematik-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "matematik-2",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "lineer-cebir",
    "okul": 1
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 1
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-physics-1",
+   "ad": "Physics",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Birim sistemleri",
+    "Vektörler",
+    "Bir Boyutta Hareket",
+    "İki Boyutta Hareket",
+    "Newtonun Hareket Yasaları",
+    "Newtonun Hareket Yasalarının Uygulamaları",
+    "Newtonun Evrensel Kütle Çekim Yasası",
+    "İş ve Enerji",
+    "Enerjinin Korunumu",
+    "Momentum ve Sistemlerin Hareketi",
+    "Katı Cisimlerin Statik Dengesi",
+    "Açısal Momentum ve Dönme",
+    "Basit Harmonik Hareket",
+    "Genel tekrar"
+   ],
+   "kod": "ROS1101"
   },
   {
    "id": "robotik-ve-otonom-sistemleri-muhendisligi-ortak-zorunlu-ders",
@@ -33,7 +79,32 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "ROS1101"
+   "kod": "ROS1102"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-calculus-1",
+   "ad": "Calculus",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ön bilgiler, gerçel sayılar, eşitsizlikler, doğrusal ve ikinci dereceden denklemler ve grafikleri",
+    "Limit tek yönlü limitler, limit hesaplama kuralları, sonsuzda limitler",
+    "Asimptotlar süreklilik kavramı",
+    "Eğrinin bir noktada teğeti ve türev kavramı, fonksiyonun türevi ve türev alma kuralları",
+    "Zincir kuralı, kapalı türetme",
+    "Fonksiyonların terslerinin türevleri",
+    "Türev uygulamaları, bir fonksiyonun maksimum ve minimum değerleri, grafik çizimi",
+    "Uygulamalı optimizasyon, belirsiz formlar ve L’Hopital kuralı",
+    "Ters fonksiyonlar, üstel fonksiyonlar, logaritmik fonksiyonlar",
+    "Ters türev, belirsiz integral alma teknikleri ve uygulamaları, değişken değiştirme",
+    "Belirsiz integral alma teknikleri ve uygulamaları, basit kesirlere ayırma yöntemi",
+    "Belirli integraller ve özellikleri, İntegral uygulamaları: eğriler arasında kalan alan",
+    "Trigonometrik integraller, trigonometrik dönüşümler",
+    "Üstel fonksiyonlar, logaritma fonksiyonları, ters trigonometrik fonksiyonların integrali"
+   ],
+   "kod": "ROS1103"
   },
   {
    "id": "robotik-ve-otonom-sistemleri-muhendisligi-robotik-ve-otonom-sistemleri-muhendisligine-giris",
@@ -58,7 +129,32 @@
     "Güncel Robotik Teknolojileri ve Gelecek Trendleri",
     "Genel Tekrar"
    ],
-   "kod": "ROS1102"
+   "kod": "ROS1104"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-introduction-to-robotics-autonomous-systems-engineering",
+   "ad": "Introduction to Robotics Autonomous Systems Engineering",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Robotik ve Otonom Sistemleri Mühendisliğine Giriş",
+    "Robotların Tarihsel Gelişimi ve Kullanım Alanları",
+    "Robotik Sistemlerin Temel Bileşenleri",
+    "Sensörler ve Aktüatörler",
+    "Temel Elektronik ve Mekanik Sistemler",
+    "Kontrol Sistemlerine Giriş",
+    "Yapay Zekâ ve Otonom Karar Verme",
+    "Endüstriyel Robotlar",
+    "Mobil Robotlar ve Otonom Araçlar",
+    "İnsansız Hava Araçları (İHA)",
+    "Robot Programlamaya Giriş",
+    "Robotikte Güvenlik ve Etik",
+    "Güncel Robotik Teknolojileri ve Gelecek Trendleri",
+    "Genel Tekrar"
+   ],
+   "kod": "ROS1105"
   },
   {
    "id": "robotik-ve-otonom-sistemleri-muhendisligi-bilgisayar-programlama-1",
@@ -83,32 +179,175 @@
     "Kalıtım ve çokbiçimlilik",
     "Öğrenci proje sunumları"
    ],
-   "kod": "ROS1103"
+   "kod": "ROS1106"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-computer-programming-1",
+   "ad": "Computer Programming",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Programlamaya giriş",
+    "Değişken, operatör ve şart yapıları",
+    "Döngü yapıları",
+    "Fonksiyonlar",
+    "Diziler",
+    "Çok Boyutlu Diziler",
+    "İşaretçiler",
+    "İşaretçiler",
+    "İleri Veri Tipleri ( Struct, Enum, Typedef)",
+    "Dinamik Bellek Yönetimi",
+    "String işlemleri",
+    "Fonksiyon İşaretçileri",
+    "Akış ve Giriş/Çıkış İşlemleri",
+    "İstisna Yönetimi ve Akışlar"
+   ],
+   "kod": "ROS1107"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-robotik-ve-otonom-sistemler-muhendisligine-giris-ve-etik",
+   "ad": "Robotik ve Otonom Sistemler Mühendisliğine Giriş ve Etik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Etik kavramına giriş ve tarihçesi",
+    "Etik felsefesi ve ilgili kavramlarının tanıtılması",
+    "Mesleki ve Mühendislik etiği",
+    "İlkeler ve standartlar",
+    "Uluslararası mühendislik kurumlarından örnekler (IEEE ve Dünya Mühendisler Birliği gibi kurumlar vb.)",
+    "Tarihteki büyük mühendislik kazalarının etik açısından analizi",
+    "Çeşitli durum ve vaka çalışmalarının interaktif analizi"
+   ],
+   "kod": "ROS1108"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "ROS1109"
   },
   {
    "id": "robotik-ve-otonom-sistemleri-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
+   ],
+   "kod": "ROS1201"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-physics-2",
+   "ad": "Physics II",
+   "sinif": 1,
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Elektrik Yükleri ve Coulomb Yasası",
-    "Elektrik Alan",
+    "Coulomb kanunları ve elektriksel alan",
     "Gauss Yasası",
     "Elektriksel Potansiyel",
-    "Sığa ve Dielektrikler",
-    "Akım, Direnç ve Elektromotor Kuvvet",
-    "Doğru Akım Devreleri",
-    "Manyetik Kuvvetler",
+    "Kapasitans",
+    "Elektrostatik enerji ve yalıtkanların özellikleri",
+    "Akım ve direnç",
+    "DC devreler",
     "Manyetik Alan",
-    "Manyetik Alan Kaynakları",
-    "Faraday Yasası",
-    "İndüktans",
-    "Alternatif Akım Devreleri",
-    "Elektromanyetik Dalgalar"
+    "Manyetik alan kaynakları",
+    "Faraday kanunu",
+    "Induktans",
+    "Maddenin manyetik alanı",
+    "Elekromanyetik osilasyonlar ve AC devreler",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
    ],
-   "kod": "ROS1201"
+   "kod": "ROS1202"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-calculus-2",
+   "ad": "Calculus II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diziler ve Seiler, Yakınsaklık Testleri",
+    "Improper integraller ve yakınsaklık testleri",
+    "Kısmi türvlr ve zincir kuralı",
+    "Çok değişkenli fonksiyonların extrmumlarının bulunması ve diferansiyeli",
+    "İki katlı integraller ve uygulamaları",
+    "İki katlı intgraller için değişken değiştirme",
+    "Üç katlı integraller ve uygulamaları",
+    "Üç katlı integraller için değişken değiştirme, silindirik ve kürsel koordinatlar",
+    "Vektör analiziz ve Eğrisel integraller",
+    "İş hesabı",
+    "Vektör analizi ve eğrisel integraller",
+    "Eğrisel integraller ve yoldan bağımsızlık",
+    "Yüzey integralleri ve yüzey alanı hesabı",
+    "Yüzey integralleri, Green ve stokes teoremleri"
+   ],
+   "kod": "ROS1203"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-linear-algebra",
+   "ad": "Linear Algebra",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Doğrusal denklem sistemleri, çözüm kümeleri",
+    "Matrisler. Gauss eleme yöntemi. Homojen sistemler",
+    "Matrislerle işlemler. Matris tersi",
+    "Elementer matrisler, elementer satır işlemleri",
+    "LU ayrıştırması. Matris işlemlerinin uygulamaları",
+    "Bir matrisin determinantı. Minör ve kofaktör",
+    "Determinantın uygulamaları: Cramer kuralı, alan, hacim",
+    "Vektörler, vektör işlemleri. Vektör uzayları",
+    "Geren kümeler. Doğrusal bağımsız kümeler",
+    "Baz ve boyut",
+    "Doğrusal dönüşümler",
+    "Bir doğrusal dönüşümün çekirdeği ve görüntü kümesi",
+    "Özdeğerler ve özvektörler",
+    "Köşegenleştirme. Simetrik matrisler"
+   ],
+   "kod": "ROS1204"
   },
   {
    "id": "robotik-ve-otonom-sistemleri-muhendisligi-bilgisayar-programlama-2",
@@ -133,7 +372,368 @@
     "C Programlama Dili İle Kullanıcı Arayüzü İşlemleri",
     "Karakter Dizini İşleme Uygulamaları ve Matematiksel Fonksiyonlar"
    ],
-   "kod": "ROS1202"
+   "kod": "ROS1205"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-computer-programming-2",
+   "ad": "Computer Programming II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Nesneye yönelik programlama temel kavramları",
+    "Arayüzler ve Soyut sınıflar",
+    "İstisna yönetimi ve girdi/çıktı",
+    "Özyinemeli fonksiyonlar ve iş parçacığı",
+    "Java Swing Bileşenleri -1",
+    "Java Swing Bileşenleri -2",
+    "Java Swing Bileşenleri -3",
+    "Java'da Veritabanı Yönetimi -1",
+    "Java'da Veritabanı Yönetimi -2",
+    "Gömülü sınıflar ve Akışlar",
+    "Grafikler",
+    "Java'da jenerikler",
+    "Java Koleksiyonları",
+    "Öğrenci Proje Sunumları"
+   ],
+   "kod": "ROS1206"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-introduction-to-prog-language",
+   "ad": "Introduction to Prog. Language (C)",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ROS1207"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-lineer-cebir-ve-uygulamalari",
+   "ad": "Lineer Cebir ve Uygulamaları",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Matrisler ve Denklem Sistemleri",
+    "Lineer Denklem Sistemleri",
+    "Satır Basamak Form, Matris Cebri",
+    "Elemanter Matrisler",
+    "Determinantlar",
+    "Vektör Uzayları, Altuzaylar",
+    "Lineer Bağımsızlık",
+    "Baz ve Boyut, Bazların Değişimi",
+    "Satır Uzayı ve Sütun Uzayı",
+    "Ortogonallik, Ortogonal Altuzaylar",
+    "Ortonormal Kümeler",
+    "Gram-Schmidt Yöntemi",
+    "Özdeğerler ve Özvektörler",
+    "Köşegenleştirme"
+   ],
+   "kod": "ROS1208"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-lojik-tasarima-giris",
+   "ad": "Lojik Tasarıma Giriş",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Lojik Sistemler ve İkili Sayılar",
+    "Boole Cebrinin Aksiyomlar ile Tanımı",
+    "Boole Fonksiyonları",
+    "Boole Fonksiyonlarının İndirgenmesi",
+    "Lojik Kapılar",
+    "Donanım Tanımlama Dilleri (HDL)",
+    "Kombinezonsal Devrelerin Analiz ve Tasarımı",
+    "HDL ile kombinezonsaI devre tasarım örnekleri",
+    "Boole Fonksiyonlarının orta (MSl) ölçekli tümdevre elemanları ile gerçeklenmesi",
+    "HDL ile MSl elemanlarını kullanarak Boole fonksiyonlarının gerçekleştirilmesi",
+    "Bellek Elemanları: Tutucular, Flip-Flop'lar, SR ve D Tutucunun HDL Modelleri",
+    "Senkron Ardışıl Devrelerin Analiz ve Tasarımı",
+    "Sonlu durum makinelerinin HDL Modelleri"
+   ],
+   "kod": "ROS2101"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Birinci Mertebeden Diferansiyel Denklemler",
+    "İkinci Mertebeden LineerDiferansiyel Denklemler",
+    "Yüksek Mertebeden Lineer Diferansiyel Denklemler",
+    "Laplace Dönüşümleri",
+    "Birinci Mertebeden Lineer Denklem Sistemleri",
+    "İkinci Mertebeden Lineer Denklemlerin Seri Çözümleri"
+   ],
+   "kod": "ROS2102"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-devre-analizi",
+   "ad": "Elektrik Devre Temelleri",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Fiziksel elektrik devreleri",
+    "Elektrik devre elemanları ve devrelerin matematiksel modelinin elde edilmesi",
+    "Güç ve enerji fonksiyonları",
+    "Aktif ve pasif eleman tanımları",
+    "Devre teorisinin aksiyomları, tanımsız büyüklükleri",
+    "Kirchhoff yasalarına ilişkin denklemlerin yazılması",
+    "Graf teorisinin temel tanımları",
+    "Devre grafları, Graf matrisleri, Tellegen Teoremi",
+    "İki ve çok uçlu devre elemanları: direnç, kapasite, endüktans, memristör",
+    "Direnç devrelerine ilişkin devre denklemlerinin elde edilmesi",
+    "Lineer olmayan direnç devrelerinin incelenmesi",
+    "Thevenin ve Norton teoremleri",
+    "Dinamik (RLC) devrelerin incelenmesi: durum denklemleri yöntemi",
+    "Birinci ve ikinci mertebeden durum denklemlerinin öz, zorlanmış ve tam çözümü"
+   ],
+   "kod": "ROS2103"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Çarpım kuralı, permütasyon, kombinasyon",
+    "Olasılık kavramı (Kolmogorov aksiomları)",
+    "Şartlı olasılık ve bağımsızlık",
+    "Rastgele değişken, olasılık yoğunluk fonksiyonu",
+    "Dağılım fonksiyonu, kesikli dağılımlar: Bernoulli",
+    "Binom, Poisson Dağılımları, sürekli dağılımlar: Normal",
+    "Gamma ve Eksponansiyel, Beklenen değer",
+    "Moment çıkaran fonksiyonu",
+    "Ortalama, varyans, standart sapma",
+    "Kovaryans, korelasyon, Chebyshev eşitsizliği",
+    "Tahmin edici ve özellikleri",
+    "En çok olabilirlik tahmin edicisi",
+    "Güven aralığı, Hipotez testi",
+    "Tek ve çift Ana Kütle Ortalaması Hipotez Testi, regresyon"
+   ],
+   "kod": "ROS2104"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-isaret-isleme-ve-lineer-sistemleri",
+   "ad": "İşaret İşleme ve Lineer Sistemleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sürekli zamanlı (SZ) işaret ve sistemlere giriş",
+    "SZ işaretlerin sınıflandırılması ve önemli SZ işaretler, SZ sistem özellikleri",
+    "SZ lineer zamanla değişmeyen (LZD) sistemler: impuls yanıtı, SZ konvolüsyon integrali, diferansiyel denklemler",
+    "SZ Fourier serisi açılımı (SZFS), SZ Fourier dönüşümü (SZFD)",
+    "SZFD ve SZFS arasındaki ilişki, Laplace dönüşümü, SZ-LZD sistemlerin dönüşüm bölgesi analizi",
+    "Örnekleme ve örnekleme teoremi, Düzgün Kuvantalama",
+    "Ayrık zamanlı (AZ) işaret ve sistemlere giriş",
+    "AZ işaretlerin sınıflandırılması ve önemli AZ işaretler",
+    "AZ sistem özellikleri, AZ-LZD sistemler",
+    "AZ-LZD sistemlerin zaman bölgesi gösterimi: impuls yanıtı, AZ konvolüsyon toplamı, fark denklemleri",
+    "AZ Fourier serisi açılımı (AZFS), AZ Fourier dönüşümü (AZFD)",
+    "AZFD ve AZFS arasındaki ilişki, z-dönüşümü, AZ-LZD sistemlerin dönüşüm bölgesi analizi",
+    "Haberleşme uygulamaları, Modülasyon ve demodülasyon",
+    "Süzgeçleme, Çok-boyutlu işaretler, Görüntü işleme uygulamaları"
+   ],
+   "kod": "ROS2201"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-circuit-and-system-analysis",
+   "ad": "Circuit and System Analysis",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sinüzoidal sürekli hal",
+    "Dinamik devrelerin ve sistemlerin durum denklemlerinin jw-domeninde elde edilmesi",
+    "Fazörler",
+    "Kompleks Güç",
+    "Üç-fazlı sistemler",
+    "Dinamik devrelerin ve sistemlerin durum ve çıkış denklemlerinin s-domeninde elde edilmesi",
+    "Empedans ve admitans kavramı",
+    "Kararlılık ve Routh kriteri",
+    "Devre fonksiyonları ve parametreleri"
+   ],
+   "kod": "ROS2202"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-introduction-to-electronics",
+   "ad": "Introduction to Electronics",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yarıiletkenlerle ilgili kavramlar ve yarıiletken elemanlar",
+    "Yarıiletken diyot",
+    "Fiziksel yapı, uç karakteristikleri",
+    "Diyotlu devreler",
+    "Bipolar Jonksiyonlu Transistör (BJT)",
+    "Yapısı ve türleri, anahtar olarak çalışma, kutuplama, kuvvetlendiriciler, küçük işaret analizi",
+    "MOSFET",
+    "Yapısı ve türleri, anahtar olarak çalışma ve MOSFET’li kuvvetlendiriciler",
+    "İşlemsel kuvvetlendiriciler ve uygulama örnekleri"
+   ],
+   "kod": "ROS2203"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-foundational-mathematics-for-robotics",
+   "ad": "Foundational Mathematics for Robotics",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Robotik ve otonom sistemler için matematiksel bir temel sağlama",
+    "Katı cisim kinematiği",
+    "Koordinat dönüşümleri ve Lie cebiri konularını tanıtma",
+    "Robot algısı ve hareket kestirimi için Kalman filtreleri gibi filtreleme tekniklerini inceleme",
+    "Robot modelleme",
+    "Konum kestirimi ve sensör verisi işleme için matematiksel araçlara vurgu yapma",
+    "Seyrüsefer",
+    "Haritalama ve durum kestirimi uygulamalarını destekleme"
+   ],
+   "kod": "ROS2204"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-geribeslemeli-kontrol-sistemleri",
+   "ad": "Geribeslemeli Kontrol Sistemleri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Geribeslemeli kontrol sistemlerine giriş",
+    "Blok diyagramları",
+    "Dinamik sistemlerin modellenmesi",
+    "Geçici zaman ve sürekli hal davranış kriterleri",
+    "Köklerin geometrik yerleri",
+    "Kök geometrik yer eğrileri ile Tasarım",
+    "Frekanstanım bölgesi kriterleri",
+    "Bode ve Nyquist Diyagramları",
+    "Nyquist Kararlılık Kriteri",
+    "Kapalı çevrim frekans cevabı",
+    "Kontrol sistemlerin durum uzayı analizi ve tasarımı",
+    "Sayısal kontrol sistemlerinin tanıtılması"
+   ],
+   "kod": "ROS3101"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-programming-techniques-for-robotics",
+   "ad": "Programming Techniques for Robotics",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "ROS ve ekosistemine giriş",
+    "Robot programlama için C++ ve Python kullanımı",
+    "ROS’un evrimi ve alternatifleri (ROS, ROS2, micro-ROS, ROS-Industrial)",
+    "ROS mimarisi: işletim sistemi, arakatman yazılımı, uygulama ve iletişim katmanları",
+    "ROS yapı taşları—düğümler, konular, servisler, aksiyonlar, parametreler, nodelet’ler, paketler",
+    "Geliştirme, hata ayıklama, görselleştirme ve simülasyon için ROS araçları",
+    "URDF modelleri, tf ağaçları, kinematik model eklentileri, özel robot entegrasyonu",
+    "İletişim modelleri (1-1, 1-N, M-N)",
+    "ROS2 Navigation ve MoveIt2 paketleri",
+    "Konteynerleştirme, QoS politikaları, RTOS entegrasyonu",
+    "Test ve uygulama için simülasyon ortamları"
+   ],
+   "kod": "ROS3102"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-robot-kinematics-and-dynamics",
+   "ad": "Robot Kinematics and Dynamics",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Robot kinematiği ve dinamiğine dair temel ve ileri düzey kavramların tanıtımı",
+    "Ileri, ters ve diferansiyel kinematik analizleri",
+    "Jacobian, çalışma uzayı ve tekilliklerin incelenmesi",
+    "Tam tahrikli, eksik tahrikli, artıktan kontrollü ve kinematik olarak yetersiz yapıların tanıtımı",
+    "Euler-Lagrange ve Newton-Euler yöntemleriyle dinamiklerin formülasyonu",
+    "Paralel robotik sistemlerin incelenmesi",
+    "Mobil ve bacaklı robotların kinematik ve dinamik analizleri",
+    "Yarı doğrudan sürücü, seri elastik eyleyiciler ve paralel elastik eyleyiciler gibi robot eyleyici"
+   ],
+   "kod": "ROS3103"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-elektrik-elektronik-muhendisleri-icin-makine-ogrenmesi",
+   "ad": "Elektrik-Elektronik Mühendisleri için Makine Öğrenmesi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Öğrencilere elektrik ve elektronik mühendisliği bağlamında makine öğreniminin prensiplerini ve uygulamalarını",
+    "Öğrenciler",
+    "Temel makine öğrenimi algoritmalarını ve tekniklerini öğrenecekler ve bunları sinyal işleme",
+    "Kontrol sistemleri",
+    "İletişim sistemleri ve elektrik ve elektronik mühendisliği ile ilgili diğer alanlardaki sorunları çözmek için"
+   ],
+   "kod": "ROS3104"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-robot-motion-planning-control",
+   "ad": "Robot Motion Planning & Control",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yapılandırılmış ve yapılandırılmamış ortamlarda robot hareket planlaması ve kontrolü",
+    "Konfigürasyon uzayı",
+    "Yol ve yörünge planlama",
+    "Potansiyel fonksiyonlar",
+    "Yol haritaları",
+    "Hücre ayrışımı",
+    "Örnekleme tabanlı algoritmalar",
+    "Eklemsel ve görev uzayında kontrol",
+    "Kuvvet kontrolü",
+    "Mobil robotlar ve mobil manipülatörler için kontrol yaklaşımları"
+   ],
+   "kod": "ROS3201"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-principles-of-robot-autonomy",
+   "ad": "Principles of Robot Autonomy",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu derste",
+    "Mobil otonom robotlara algılama",
+    "Planlama ve karar verme yetenekleri kazandırmak için gerekli olan temel ilkeleri içermektedir",
+    "Robot algılama",
+    "Konumlama ve eşzamanlı konumlama ve haritalama için algoritmik yaklaşımlar",
+    "Doğrusal olmayan sistemlerin kontrolü",
+    "Öğrenmeye dayalı kontrol",
+    "Robot hareket planlaması",
+    "Belirsizlik altında kara verme metodolojilerine giriş",
+    "Örneğin (kısmi gözlemlenebilir) Markov karar süreçleri konularına yer verilecektir",
+    "Ders boyunca",
+    "Robot İşletim Sistemi (ROS)",
+    "Gösteriler ve uygulamalı aktiviteler için yaygın olarak kullanılacaktır"
+   ],
+   "kod": "ROS3202"
   }
  ]
 }

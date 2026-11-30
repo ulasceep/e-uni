@@ -1,7 +1,12 @@
 {
  "bolum": "gemi-makineleri-isletme-muhendisligi",
- "okulSayisi": 1,
+ "okulSayisi": 2,
  "kaynaklar": [
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Gemi Makinaları İşletme Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1558"
+  },
   {
    "universite": "Bandırma Onyedi Eylül Üniversitesi",
    "program": "Denizcilik Fakültesi - Gemi Makineleri İşletme Mühendisliği Bölümü / Gemi Makineleri İşletme Mühendisliği",
@@ -10,32 +15,109 @@
  ],
  "dersler": [
   {
-   "ortak": "ataturk-ilkeleri-1",
-   "okul": 1
-  },
-  {
    "ortak": "matematik-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "fizik-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 1
+   "okul": 2
   },
   {
-   "ortak": "ataturk-ilkeleri-2",
-   "okul": 1
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 2
   },
   {
    "ortak": "matematik-2",
-   "okul": 1
+   "okul": 2
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 2
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 1
+   "okul": 2
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-denizde-guvenlik-1",
+   "ad": "Denizde Güvenlik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GMI1101"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "GMI1102"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-makineleri-islemleri-muhendisligi-gir-veetik",
+   "ad": "Gemi Makineleri İşlemleri Mühendisliği Gir. veEtik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Mühendislik mesleği ve gemi makineleri işletme mühendisliğinin mühendislik alanı içerisindeki yeri",
+    "Denizcilik endüstrisinin yapısı ve anahtar denizcilik paydaşları",
+    "Ticaret gemilerininsınıflandırılması ve özellikleri",
+    "Gemi makinelerinin sınıflandırılması ve gemi üzerindeki temel fonksiyonları",
+    "Gemi makineleri işletme mühendisinin sahip olması gereken yetkinlikler.Gemi makineleri işletme mühendisinin",
+    "Yetki ve sorumlulukları",
+    "Mühendislik Etiği ilkeleri ve kanunları",
+    "Gemi makineleri işletme mühendisinin görev",
+    "Yetki ve sorumlulukları açısından mühendislik etiği ilke ve kanunlarınınincelenmesi.Gemi makine dairesi takım"
+   ],
+   "kod": "GMI1103"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-malzeme-bilimi-ve-uretim-yontem",
+   "ad": "Malzeme Bilgisi ve Üretim Yöntem.",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Malzeme bilimine giriş",
+    "Metalik malzemelerin yapıları ve faz diyagramları",
+    "Metallerin mekanik özellikleri",
+    "Çelik, dökme demir ve demir dışı metallerin esasları ve sınıflandırılması",
+    "Metallerin ısıl işlemleri",
+    "Tahribatlı ve tahribatsız muayene (test) yöntemleri",
+    "Kompozit malzemeler ve üretim yöntemleri",
+    "Korozyon ve korozyondan korunma",
+    "Uluslararası malzeme standartları",
+    "Klasik üretim yöntemlerinin sınıflandırılması",
+    "Kaynak yöntemleri, döküm yöntemleri ve plastik şekil verme"
+   ],
+   "kod": "GMI1104"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-gemi-makineleri-isletme-muhendisligine-giris",
@@ -45,7 +127,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI1101"
+   "kod": "GMI1105"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-temel-bilgi-teknojileri",
@@ -55,7 +137,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI1102"
+   "kod": "GMI1106"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-uluslararasi-denizcilik-sozlesmeleri",
@@ -80,57 +162,110 @@
     "Tonalito 1969 Sözleşmesi",
     "Uluslararası sözleşmelere göre gemide bulundurulacak belgeler"
    ],
-   "kod": "GMI1103"
-  },
-  {
-   "id": "gemi-makineleri-isletme-muhendisligi-bilgisayar-destekli-teknik-resim",
-   "ad": "Bilgisayar Destekli Teknik Resim",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Dersin tanıtım formlarının dağıtılması, dersin içeriğinin tanıtılması, Giriş",
-    "Dosyalama, düzenleme, işlemleri View, inset, format, tools menüsü",
-    "Çizim (Line, polyline, circle, ellipse, donut ..) komutlar ve uygulamaları",
-    "Çizim (arc, spline, block, point, boundary) komutlar ve uygulamaları",
-    "Çizim işlemleri ile ilgili uygulamalar",
-    "Tarama (hatch) ve yazı (text) yazılması",
-    "Düzenleme (modify) komutları;copy, mirror, offset, array uygulamalı anlatımı",
-    "Düzenleme (modify) komutları; move, rotate, scale, stretch, lengthen, trim komutlarının uygulamalı anlatımı",
-    "İzdüşümler Üç boyutlu (perspektif) görünüşler",
-    "Görünüş çıkarma ve uygulamaları",
-    "Çizimlere ölçü verme ve kütüphane oluşturma",
-    "Üç boyutlu çizim ve uygulamaları",
-    "Katı modelleme uygulamalı anlatım",
-    "Yapılan çizimlerin istenilen ölçekte çıktısının alınması"
-   ],
-   "kod": "GMI1104"
+   "kod": "GMI1107"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
+   ],
+   "kod": "GMI1201"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-bilgisayar-destekli-teknik-resim",
+   "ad": "Bilgisayar Destekli Teknik Resim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel teknik resme giriş",
+    "Kesit alma",
+    "Ölçülendirme ve toleranslandırmanın esasları",
+    "Makine elemanları standartları",
+    "Bilgisayar destekli teknik resme giriş",
+    "Tek görünüşlü çizimler",
+    "Geometrik çizimler",
+    "Görünüş çıkarma",
+    "Ölçülendirme teknikleri",
+    "Kesit görünüşler",
+    "Makine elemanlarının çizimleri",
+    "Montaj parçalarının çizimleri"
+   ],
+   "kod": "GMI1202"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-atolye",
+   "ad": "Atölye",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Makine dairesinde çalışma güvenliği uygulamaları ve önlemleri",
+    "Gemilerde bakım ve imalat",
+    "El aletleri",
+    "Bağlantı elemanları ve yöntemleri",
+    "Sızdırmazlık elemanları ve yapıştırıcılar",
+    "Ölçme ve kontrol",
+    "Tesviye yapma",
+    "Takım tezgâhları ve temel uygulamalar",
+    "Elektrik ark ve oksi-asetilen kaynak çeşitleri ile uygulamaları"
+   ],
+   "kod": "GMI1203"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-numerical-analy-of-engineering-syst",
+   "ad": "Numerical Analy. of Engineering Syst.",
+   "sinif": 1,
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Elektrik Yükleri ve Coulomb Yasası",
-    "Elektrik Alan",
-    "Gauss Yasası",
-    "Elektriksel Potansiyel",
-    "Sığa ve Dielektrikler",
-    "Akım, Direnç ve Elektromotor Kuvvet",
-    "Doğru Akım Devreleri",
-    "Manyetik Kuvvetler",
-    "Manyetik Alan",
-    "Manyetik Alan Kaynakları",
-    "Faraday Yasası",
-    "İndüktans",
-    "Alternatif Akım Devreleri",
-    "Elektromanyetik Dalgalar"
+    "Hata analizi",
+    "Taylor serileri",
+    "Kök bulma yöntemleri",
+    "Lineer denklem sistemlerinin çözüm yöntemleri",
+    "Optimizasyon",
+    "Eğri uydurma",
+    "En küçük kareler metodu",
+    "Enterpolasyon-ekstrapolasyon",
+    "Sayısal türev ve entegrasyon",
+    "Adi diferansiyel denklemlerin çözüm metotları",
+    "Bilgisayarlarda sayı sistemleri",
+    "Stabilite ve hata yayılması",
+    "Polinomlar",
+    "Başlangıç değer problemleri"
    ],
-   "kod": "GMI1201"
+   "kod": "GMI1204"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-denizde-guvenlik-2",
+   "ad": "Denizde Güvenlik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GMI1205"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-spor-ve-yuzme",
@@ -140,7 +275,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI1202"
+   "kod": "GMI1206"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-gemi-malzemeleri",
@@ -150,32 +285,138 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI1203"
+   "kod": "GMI1207"
   },
   {
-   "id": "gemi-makineleri-isletme-muhendisligi-atolye",
-   "ad": "Atölye",
-   "sinif": 1,
-   "donem": "Bahar",
+   "id": "gemi-makineleri-isletme-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Matrisler ve Lineer Denklem Sistemleri",
+    "Vektör uzayları",
+    "Özdeğerler ve Özvektörler",
+    "Birinci Mertebeden Diferansiyel Denklemler",
+    "Yüksek Mertebeden Lineer Diferansiyel Denklemler",
+    "Laplace Dönüşümleri",
+    "Birinci Mertebeden Lineer Diferensiyel Denklem Sistemleri"
+   ],
+   "kod": "GMI2101"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-yardimci-makineleri-1",
+   "ad": "Gemi Yardımcı Makineleri I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Pompaların sınıflandırılması",
+    "Dinamik ve hacimsel pompalar",
+    "Pompa elemanları ile bağlantı, devre ve sızdırmazlık elemanları",
+    "Valfler",
+    "Gemi devreleri",
+    "Yağlama yağı ve yakıt separatörleri",
+    "Sintine separatörleri",
+    "Hava kompresörleri",
+    "Buzluk sistemleri ve soğutma odaları",
+    "Evaporatörler (Tatlı su üreticileri)",
+    "Çöp yakma kazanları (insineratörler)",
+    "Pis (atık) su üniteleri",
+    "Dümen donanımları"
+   ],
+   "kod": "GMI2102"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-engineering-mechanics",
+   "ad": "Engineering Mechanics",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GMI2103"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-temel-yuzme-becerisi",
+   "ad": "Temel Yüzme Becerisi",
+   "sinif": 2,
+   "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Gemilerde bakım-tutum ve imalatın tanıtımı",
-    "Makine atölyesinde emniyet tedbirleri, çalışma güvenliği uygulamaları",
-    "Kaynak işlemine giriş",
-    "Ark kaynağı ve oksi-asetilen kaynağı",
-    "Boru işleri",
-    "Eğeler ve eğeleme, temizlik ve tashih elemanları",
-    "Gönyeleme, markalama, ölçme ve kontrol, yapıştırıcılar ve yapıştırma, ölçü aletleri",
-    "Anahtarlar, kesici aletler",
-    "Penseler ve mengeneler, darbe aletleri",
-    "Matkaplar, el takımları ve aletleri, Sızdırmazlık elemanları",
-    "Bağlantı elemanları",
-    "V kayış, perçin tabancası, kelepçe, caraskal, segman, rulman",
-    "Torna tezgahı ve uygulamaları",
-    "Freze tezgahı ve uygulamaları"
+    "Suya uyum",
+    "Suda rahat bir pozisyonda hareketsiz durma",
+    "Suda rahat bir pozisyonda ve istenilen yönde yer değiştirebilme",
+    "Suya nefes verme alışkanlığı",
+    "Temel yüzme ayak vuruşu hareketi",
+    "Yan pozisyonda ayak vuruşu",
+    "Ayak vuruşu ve nefes koordinasyonu",
+    "Temel serbest stil (crawl) kol çekiş ve itiş hareketi",
+    "Nefes-kol-ayak koordinasyonu",
+    "Temel suya atlama teknikleri"
    ],
-   "kod": "GMI1204"
+   "kod": "GMI2104"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-introduction-to-sci-engineering-computer",
+   "ad": "Introduction to Sci& Engineering Computer (MATLAB)",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GMI2105"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-insaati-ve-stabilite",
+   "ad": "Gemi İnşaatı ve Stabilite",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemilerin genel olarak tanıtılması",
+    "Gemilerin sınıflandırılması",
+    "Geminin geometrik özellikleri",
+    "Gemilerde tonaj ve fribord",
+    "Gemi elemanlarının incelenmesi",
+    "Deniz sandıkları",
+    "Sintine kuyuları",
+    "Pervane, şaft ve dümen sistemleri",
+    "Gemi inşaatında kullanılan yapı teknik yöntemleri",
+    "Gemide enine, boyuna stabilite ve trim",
+    "Serbest sıvı yüzeylerinin dengeye etkisi",
+    "Karaya oturma ve havuzlanmada stabilite"
+   ],
+   "kod": "GMI2106"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemilerde-acil-durum-mudahale",
+   "ad": "Gemilerde Acil Durum. Müdahale",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemideki tüm kişilerin acil durumlarda korunması için yapılması gerekenler",
+    "Sevk ve idareden aciz kalan geminin yedeklenmesi",
+    "Yangın",
+    "Patlama",
+    "Su alma",
+    "Çatışma veya oturmadan sonra gemiyi ve personelini kurtarma faaliyetleri",
+    "Arama kurtarma faaliyetleri",
+    "MARPOL kapsamında deniz kirliliğine müdahale",
+    "Gemi içinde emniyetli çalışma ortamı oluşturulması",
+    "Güvenlik seviyeleri",
+    "Güvenlik acil durum planları",
+    "Güvenlik önlemleri",
+    "Güvenlik deklarasyonu",
+    "Güvenlik kontrolleri ve role talimleri"
+   ],
+   "kod": "GMI2107"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-muhendislik-mekanigi",
@@ -200,57 +441,7 @@
     "Parçacık kinetiği: iş ve enerji",
     "Parçacık kinetiği: impuls momentum"
    ],
-   "kod": "GMI2101"
-  },
-  {
-   "id": "gemi-makineleri-isletme-muhendisligi-gemi-yardimci-makineleri-1",
-   "ad": "Gemi Yardımcı Makineleri",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Birim dönüşümleri, basınç, sıcaklık kavramları",
-    "Gemi yardımcı makinelerinde kullanılan manometre, geyç termometre, ölçme aletlerinin çalışma prensipleri",
-    "Borular ve Bağlantı Elemanları",
-    "Valfler ve Kontrol Elemanları",
-    "Tulumbalar (pompalar)",
-    "Fanlar ve Kompresörler",
-    "Isı Değiştiriciler",
-    "Kondensörler",
-    "Yakıt, Yağlama Yağı ve Seperatörleri",
-    "İklimlendirme sistemleri",
-    "Yük Elleçleme Sistemleri",
-    "Dümen ve dümen makineleri",
-    "Yalpa sönümleyiciler",
-    "Diğer yardımcı sistemler"
-   ],
-   "kod": "GMI2102"
-  },
-  {
-   "id": "gemi-makineleri-isletme-muhendisligi-termodinamik",
-   "ad": "Termodinamik",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Termodinamiğin temel kavramları, birim sistemleri ve dönüşümleri, basınç, sıcaklık, özgül hacim, iç enerji",
-    "Saf madde, saf maddelere ait diyagramlar ve P-v-T bağıntıları",
-    "Saf maddelerin termodinamik özeliklerine ait tablolar, ideal gazlar",
-    "Termodinamiğin birinci kanunu",
-    "Termodinamiğin birinci kanunu(kapalı sistemler)",
-    "İş kavramları ve uygulamaları",
-    "Isı iletim Yöntemleri",
-    "Entalpi, ideal gazlarlarda özgül ısı",
-    "Katı ve sıvılarda özgül ısı",
-    "Termodinamiğin birinci kanunu(açık sistemler)",
-    "Kütlenin korunumu, enerjinin korunumu",
-    "Kütlenin korunumu, enerjinin korunumu, açık sistemler",
-    "Kütlenin korunumu, enerjinin korunumu, kapalı sistemler",
-    "Termodinamiğin ikinci kanunu"
-   ],
-   "kod": "GMI2103"
+   "kod": "GMI2108"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-denizde-emniyet-ve-guvenlik-1",
@@ -275,32 +466,7 @@
     "BELİRLENMİŞ GÜVENLİK GÖREVLERİ EĞİTİMİ",
     "Deniz haydutları ve silahlı soyguncular tarafından gerçekleştirilecek saldırılar karşısında kullanılabilecek"
    ],
-   "kod": "GMI2104"
-  },
-  {
-   "id": "gemi-makineleri-isletme-muhendisligi-muhendislik-matematigi",
-   "ad": "Mühendislik Matematiği",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, Mühendislikte Matematiksel Yöntem Türleri, Matematiksel Modelleme",
-    "Adi diferansiyel denklemler ve mühendislik uygulamaları-I",
-    "Adi diferansiyel denklemler ve mühendislik uygulamaları-II",
-    "Adi diferansiyel denklemler ve mühendislik uygulamaları-III",
-    "Adi diferansiyel denklemler ve mühendislik uygulamaları-IV",
-    "Laplace dönüşümleri ve mühendislik uygulamaları-I",
-    "Laplace dönüşümleri ve mühendislik uygulamaları-II",
-    "Kuvvet Serileri-I",
-    "Kuvvet Serileri-II",
-    "Kuvvet Serileri-III",
-    "Fourier serileri-I",
-    "Fourier serileri-II",
-    "Fourier serileri-III",
-    "Fourier serileri-IV"
-   ],
-   "kod": "GMI2105"
+   "kod": "GMI2109"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-makine-elemanlari",
@@ -325,42 +491,123 @@
     "Bütünleşik tasarım: mini proje çalışması (takım)",
     "Mini proje sunumları ve ders tekrarı"
    ],
-   "kod": "GMI2106"
+   "kod": "GMI2110"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel termodinamik özellikler",
+    "Enerji, ısı ve iş",
+    "Termodinamiğin kanunları",
+    "Carnot ilkeleri",
+    "Clausius eşitsizliği",
+    "Entropi",
+    "Entropinin artışı ilkesi",
+    "Gaz akışkanlı güç çevrimleri",
+    "Buharlı güç çevrimleri",
+    "Soğutma çevrimleri, ısı pompası",
+    "Performans problemleri"
+   ],
+   "kod": "GMI2201"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-akiskanlar-mekanigi",
    "ad": "Akışkanlar Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel kavramlar",
+    "Hidrostatik",
+    "Bir noktada basınç",
+    "Sıvı ve gazlarda basınç dağılımı",
+    "Basınç kuvvetlerinin hesabı",
+    "Kaldırma kuvveti",
+    "Bir boyutlu akımların temel denklemleri (süreklilik, enerji ve impals-momentum denklemleri)",
+    "Navier-Stokes denklemleri.Bernoulli denklemi",
+    "Borularda akış",
+    "Sınır tabakası kavramı",
+    "Boyut analizi ve benzerlik yasaları"
+   ],
+   "kod": "GMI2202"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-dizel-makineleri-1",
+   "ad": "Gemi Dizel Makineleri",
+   "sinif": 2,
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Akışkanlara Giriş",
-    "Akışkanlar Mekaniğinin anlamı, tanıtımı, yeri, uygulama alanı",
-    "Akışkanların fiziksel özellikleri",
-    "Hidrostatik, basınç, basıncın anlamı, değişimi",
-    "Manometre sistemleri, Paskal Prensibi",
-    "Yüzeylere etki eden basınç, İtki merkezi",
-    "Kinematik, Akım çizgisi",
-    "Hidrodinamik ve temel denklemleri",
-    "Süreklilik denklemi",
-    "Enerji (Bernoulli) denklemi",
-    "İmpuls-Momentum denklemi (Hareket miktarı teoremi)",
-    "Laminer akım",
-    "Türbülanslı Akım, Reynolds sayısı",
-    "Konu hakkında uygulamalar"
+    "Dizel makinelerin teorik ve gerçek çevrimleri ile diyagramları",
+    "Trank pistonlu ve kroshedli makinelerin yapıları",
+    "Süpürme havası sistemleri ve turboşarjerler",
+    "Dizel makinelerin parçaları",
+    "Gavernörler",
+    "Yanma ve yakıtlar",
+    "Isıl değer",
+    "Gemilerde kullanılan yakıtlar ve standartları",
+    "Yağlama yağları"
    ],
-   "kod": "GMI2201"
+   "kod": "GMI2203"
   },
   {
-   "id": "gemi-makineleri-isletme-muhendisligi-gemi-yardimci-makineleri-2",
-   "ad": "Gemi Yardımcı Makineleri II",
+   "id": "gemi-makineleri-isletme-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI2202"
+   "kod": "GMI2204"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-temel-elektronik",
+   "ad": "Temel Elektronik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektroniğin temelleri",
+    "Devre teorisi",
+    "Yarı iletkenler",
+    "Diyotlar ve diyot devreleri",
+    "Transistörler",
+    "BJT ve FET",
+    "Transistörlü anahtarlama ve yükselteç devreleri",
+    "Dijital elektronik",
+    "Güç elektroniği",
+    "Elektronik devre elemanlarının testi",
+    "Ölçüm cihazları",
+    "Gemi makineleri ve sistemlerindeki elektronik uygulamalar (Anahtarlama, yükseltici, ölçümler, hata bulma)"
+   ],
+   "kod": "GMI2205"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-elektroteknik",
+   "ad": "Elektroteknik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik emniyet kuralları ve ekipmanları",
+    "Elektrik devre elemanları",
+    "Yıldız-üçgen dönüşümleri",
+    "DA Devre teorisi",
+    "AA Devre teorisi",
+    "Tek fazlı AA, üç fazlı AA",
+    "Gemilerde kullanılan yüksek gerilim sistemlerinde fonksiyonel, operasyonel ve emniyet gerekleri",
+    "Gemi elektrik dağıtım sistemleri ve topraklama sistemleri"
+   ],
+   "kod": "GMI2206"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-denizde-emniyet-ve-guvenlik-2",
@@ -385,7 +632,7 @@
     "Güvenlik ekipmanları, alarm sistemleri, güvenlik tatbikatları ve güvenlik farkındalığı",
     "Çatışma, karaya oturma, gemi terk, arama-kurtarma ve acil durum uygulamaları"
    ],
-   "kod": "GMI2203"
+   "kod": "GMI2207"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-imalat-yontemleri",
@@ -410,7 +657,7 @@
     "Talaşlı işleme yöntemleri",
     "Freze, torna vb talaşlı işlemeler"
    ],
-   "kod": "GMI2204"
+   "kod": "GMI2208"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-ilk-yardim-ve-tibbi-bakim",
@@ -435,7 +682,7 @@
     "Tıbbi kayıtlar, ulusal ve uluslararası düzenlemeler",
     "Uygulamalı ilk yardım senaryoları ve genel değerlendirme"
    ],
-   "kod": "GMI2205"
+   "kod": "GMI2209"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-denizcilik-kimyasi",
@@ -459,7 +706,183 @@
     "Alternatif Yakıtlar II (Hidrojen, Amonyak, Yakıt Hücreleri)",
     "Genel Değerlendirme, Vaka Analizleri ve MARPOL Bağlantısı"
    ],
-   "kod": "GMI2206"
+   "kod": "GMI2210"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-deniz-hukuku",
+   "ad": "Deniz Hukuku",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Haklar ve yargılama",
+    "Montrö Sözleşmesi ve Türk boğazları",
+    "Kutuplar hukuku",
+    "IMO’nun yapısı ve işlemesi",
+    "Deniz kirliliği hukuku",
+    "Bayrak, sicil ve denize elverişlilik",
+    "Gemiadamlarının sorumlulukları",
+    "Deniz İş Kanunu",
+    "Gemi işletmeciliği hukuku",
+    "Deniz ticareti sözleşmeleri",
+    "Kazalar, müşterek avarya, çatma ve kurtarma"
+   ],
+   "kod": "GMI3101"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-automatic-control-systems",
+   "ad": "Automatic Control Systems",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Otomatik kontrol sistemleri ve güvenlik donanımları",
+    "İstatistikselkontrol yöntemi",
+    "Dinamik sistemlerin modellenmesi",
+    "Geri besleme",
+    "Mekanik, elektrik ve elektronik otomasyon bileşenleri",
+    "PID, PLC ve PIC denetleyicileri",
+    "PID laboratuvar çalışması",
+    "Ana makine ve buhar kazanı uzaktan kumandası",
+    "Ana makine hava, yakıt, yağlama, soğutma denetleyicileri",
+    "Gemi tahrik sistemi kontrolü, jeneratör kontrol sistemleri",
+    "İstatistiksel veri analizi ve kontrol yöntemleri.Sorunlar ve çözümler"
+   ],
+   "kod": "GMI3102"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-buhar-kazanlari-operas",
+   "ad": "Gemi Buhar Kazanları & Operas.",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Su buharı oluşumu",
+    "H-S ve T-S diyagramları",
+    "Kazanlarda yanma",
+    "Kazanlarda kayıplar, verim ve yakıt tüketimi",
+    "Alev ve su borulu kazanlar, operasyonları ve bakımı",
+    "Kazan donanımları, sorunlar ve çözümleri",
+    "Kazanlarda kışır ve korozyon",
+    "Kazan sularının ıslah edilmesi ve kazan su testleri",
+    "Kazan sörveyleri"
+   ],
+   "kod": "GMI3103"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-dizel-makineleri-2",
+   "ad": "Gemi Dizel Makineleri II",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yakıt sistemleri",
+    "Yağlama ve yağlama sistemleri",
+    "Soğutma sistemleri",
+    "Hava sistemleri",
+    "Egzoz sistemleri",
+    "İlk hareket ve tornistan yöntemleri",
+    "Yanma ürünleri ve çevre",
+    "Planlı bakım sistemleri",
+    "Vardiya tutma esasları",
+    "Sevk sistemleri",
+    "Emisyon kontrolü"
+   ],
+   "kod": "GMI3104"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-makineleri-operasyonu-ve-bakimi",
+   "ad": "Gemi Makineleri Operasyonu ve Bakımı",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Operasyon ve bakım kavramları",
+    "Bakım teknikleri, Planlı bakım sistemi",
+    "Bakım planlama yazılımları",
+    "Kondisyon/arıza izleme sistemleri",
+    "Çalışma yeri emniyet önlemleri",
+    "Bakım prosedürleri",
+    "Ölçüm araçları ve kontrol cihazları",
+    "Metrolojik doğrulama, Krankşaft, layer vb",
+    "Parçaların ölçülerinin alınması ve değerlendirilmesi",
+    "Valf, yakıt pompası, enjektör, kaver vb",
+    "Parçaların bakım-tutumu, Pompa bakımları",
+    "Performans diyagramları",
+    "Yağlama yağı, yakıt ve su testleri",
+    "Gemi makineleri ve sistemlerinde arıza çözümü"
+   ],
+   "kod": "GMI3105"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-maritime-rules-regulations",
+   "ad": "Maritime Rules & Regulations",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Uluslararası Denizcilik Örgütü",
+    "Konvansiyon ve kodlar, Kural inceleme yaklaşımı",
+    "Sürdürülebilir deniz taşımacılığında gemi makine işletme mühendislerinin rolü",
+    "STCW 78 sözleşmesi, 2010 yeniliklerinin adaptasyonu",
+    "SOLAS 74 sözleşmesi, ISM kod ve ISPS Kod uygulamaları",
+    "MARPOL 73/38 sözleşmesi ve ekleri",
+    "Kaza İnceleme Kodu ve kaza analizi teknikleri, LSA Kodu, FSS Kodu",
+    "Balast Suyu Sözleşmesi ve deniz teknolojisi gereksinimleri",
+    "NOx Teknik Kod gereksinimleri, ILO ve MLC’2006",
+    "Denizcilik kurallarının makine dairesi tasarımına ve operasyonlara etkisi",
+    "Deniz teknolojileri ve yazılımları",
+    "Liman devlet kontrol denetimleri",
+    "Yoğunlaştırılmış denetim faaliyetleri",
+    "Gemi dokümantasyonu, Denetim sonuçları"
+   ],
+   "kod": "GMI3106"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-isi-gecisi",
+   "ad": "Isı Geçişi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel bilgiler, ısı geçiş mekanizmaları",
+    "Farklı koordinat sistemlerinde ısı iletimi",
+    "Sürekli ve geçici rejimde ısı iletimi ve çözüm yöntemleri",
+    "Düz ve silindirik duvarlarda ısı iletimi",
+    "Taşınımın temeli, sınır tabaka, zorlanmış taşınım ve doğal taşınım",
+    "Faz değişimi",
+    "Isı değiştiriciler",
+    "İletimde ve taşınımda olasılık",
+    "Isı geçiş uygulamaları"
+   ],
+   "kod": "GMI3107"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-engine-room-simulator-1",
+   "ad": "Engine Room Simulator (ERS)",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ana makine",
+    "Dizel ve turbo jeneratör",
+    "Kazan",
+    "Gemi yardımcı makineleri ve sistemleri ile ilgili simülatör uygulamaları",
+    "Manevra hazırlıkları",
+    "Seyir ve vardiya tutma",
+    "Makine takımı oluşturma",
+    "Takım yönetimi",
+    "Etkili kaynak yönetimi uygulaması ve liderlik çalışmaları"
+   ],
+   "kod": "GMI3108"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-isi-transferi",
@@ -484,32 +907,7 @@
     "Isı Değiştiriciler",
     "Radyasyonla ısı transferi"
    ],
-   "kod": "GMI3101"
-  },
-  {
-   "id": "gemi-makineleri-isletme-muhendisligi-deniz-hukuku",
-   "ad": "Deniz Hukuku",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Hukukun tanımı ve türleri",
-    "Sosyal hayatı düzenleyen kurallar",
-    "Deniz Hukuku. Deniz Hukukunun tanımı ve sınıflandırılması",
-    "Deniz iş ve sosyal güvenlik hukuku",
-    "Kaptanın tanımı, yetki ve sorumlulukları",
-    "Geminin tanımı ile denize, yola ve yüke elverişliliği",
-    "Deniz kazaları ve çatışma",
-    "Deniz kazaları ve çatışma",
-    "Türk iş kanunu ve onun analizi",
-    "Türk iş kanunu ve onun analizi",
-    "Deniz iş kanununun kapsamı",
-    "Hizmet akdinin düzenlenmesi",
-    "SOLAS, STCW sözleşmelerinin kuralları",
-    "MARPOL, STP sözleşmelerinin kuralları"
-   ],
-   "kod": "GMI3102"
+   "kod": "GMI3109"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-gemi-insa",
@@ -519,7 +917,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI3103"
+   "kod": "GMI3110"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-gemi-dizel-motorlari",
@@ -529,7 +927,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI3104"
+   "kod": "GMI3111"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-gemi-elektronigi",
@@ -538,8 +936,20 @@
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "GMI3105"
+   "konuBasliklari": [
+    "Elektroniğin temelleri",
+    "Yarı iletkenler",
+    "Diyotlar ve diyot devreleri",
+    "Transistörler",
+    "BJT ve FET",
+    "Transistörlü anahtarlama ve yükselteç devreleri",
+    "Dijital elektronik",
+    "Güç elektroniği",
+    "Elektronik devre elemanlarının testi",
+    "Ölçüm cihazları",
+    "Gemi makineleri ve sistemlerindeki elektronik uygulamalar"
+   ],
+   "kod": "GMI3112"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-gemi-makineleri-operasyon-ve-bakim",
@@ -549,7 +959,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI3106"
+   "kod": "GMI3113"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-liderlik-ve-ekip-calismasi",
@@ -574,7 +984,116 @@
     "Vaka analizleri ve simülasyon",
     "Vaka analizleri ve simülasyon"
    ],
-   "kod": "GMI3107"
+   "kod": "GMI3114"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-hidrolik-ve-pnomatik",
+   "ad": "Hidrolik ve Pnömatik",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hidrolik ve pnömatik ilkeleri",
+    "Hidrolik pompalar",
+    "Hava kompresörleri",
+    "Silindirler ve motorlar",
+    "Hidrolik yağlar ve özellikleri",
+    "Kontrol cihazları ve sızdırmazlık elemanları",
+    "Basınç, akış ve yön kontrol valfleri ve sembolleri",
+    "Hidrolik ve pnömatik sistemlerde sorunlar ve çözüm yöntemleri",
+    "Gemilerdeki hidrolik ve pnömatik sistemler",
+    "(Dümen donanımı, iki ve dört stroklu makinelerin ilk hareket sistemleri vb.)"
+   ],
+   "kod": "GMI3201"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-yardimci-makineleri-2",
+   "ad": "Gemi Yardımcı Makineleri II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Pompa kavramları",
+    "Pompalarda manometrik yükseklik",
+    "Devre (boru ve valf) kayıplarının hesaplanması",
+    "Debi kontrol yöntemleri ve benzeşim yasaları",
+    "Emmedeki net pozitif yük ve kavitasyon",
+    "Dinamik ve hacimsel pompalar",
+    "Yağlama yağı ve yakıt separatörleri",
+    "Sintine separatörleri",
+    "Hava kompresörleri",
+    "Buzluk sistemleri",
+    "Evaporatörler",
+    "Çöp yakma kazanları (insineratörler)",
+    "Pis su üniteleri",
+    "Dümen donanımları ve gemi devrelerinde çıkabilecek sorunlar ve olası çözüm yöntemleri"
+   ],
+   "kod": "GMI3202"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-long-term-sea-training",
+   "ad": "Long Term Sea Training (6 ay)",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi ana ve yardımcı makineleri ve ilgili kontrol sistemleri",
+    "Gemi devre sistemleri",
+    "Elektrik",
+    "Elektronik ve kontrol sistemleri",
+    "Ilgili sistemlerin operasyon",
+    "Bakım tutum ve tamiri",
+    "Makine dairesi vardiyası",
+    "Dâhili iletişim sistemleri",
+    "El ve ölçü aletleri",
+    "Takım tezgâhları",
+    "Deniz kirliliğini önleme şartları",
+    "Liderlik ve takım çalışması becerileri",
+    "Gemi",
+    "Personel ve çevre emniyeti"
+   ],
+   "kod": "GMI3203"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-elektroteknigi",
+   "ad": "Gemi Elektrotekniği",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel elektrik kavramları ve elektrik devre diyagramları",
+    "Bataryalar",
+    "Transformatörler",
+    "Gemi elektrik üretim ve dağıtım sistemleri.Yüksek gerilim sistemleri",
+    "DA ve AA jeneratörleri ve motorları",
+    "Motor kontrol ekipmanları ve devreleri",
+    "Elektrikli cihazların ölçümü",
+    "Testive hata teşhisi.Devre okuma"
+   ],
+   "kod": "GMI4101"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-gemi-dizel-makineleri-3",
+   "ad": "Gemi Dizel Makineleri III",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Teorik ve gerçek çevrimler",
+    "Isı hesapları",
+    "Yanma ve yanma verimi",
+    "Ortalama basınç, endişe güç, fren gücü, mekanik kayıpların gücü",
+    "Verimler",
+    "Teorik verim, ısıl verim, dolgu verimi, hacimsel verim vb",
+    "Yakıt tüketimleri",
+    "Makine performans diyagramları"
+   ],
+   "kod": "GMI4102"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-isitma-sogutma-ve-iklimlendirme",
@@ -584,7 +1103,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI4101"
+   "kod": "GMI4103"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-sorvey-yontemleri",
@@ -594,32 +1113,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI4102"
-  },
-  {
-   "id": "gemi-makineleri-isletme-muhendisligi-hidrolik-ve-pnomatik",
-   "ad": "Hidrolik ve Pnömatik",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Hidrolik sistemlere giriş, temel prensipler ve semboller",
-    "Hidrolik pompalar ve çalışma prensipleri",
-    "Hidrolik valfler, bağlantı elemanları ve devreler",
-    "Hidrolik motorlar ve silindirler",
-    "Hidrolik sistemlerin işletimi ve bakımı",
-    "Hidrolik sistem arızaları ve arıza giderme yöntemleri",
-    "Basınç düşürücülü hidrolik devreler ve uygulamaları",
-    "Pressure-reducing hydraulic circuits and applications",
-    "Pnömatik kontrol elemanları, hava besleme sistemleri, silindir ve valfler",
-    "Pnömatik devreler, piston hız kontrolü ve sıralı kontrol",
-    "Pnömatik sistemlerin işletimi, bakımı ve arızaları",
-    "Gözetim sistemleri ve elektrikli kontrol elemanları",
-    "Röleler, butonlar, güç kaynakları ve kontrol uygulamaları",
-    "Hidrolik ve pnömatik sistemlerin genel değerlendirilmesi ve uygulama örnekleri"
-   ],
-   "kod": "GMI4103"
+   "kod": "GMI4104"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-makine-dairesi-simulatoru",
@@ -644,7 +1138,69 @@
     "Takım yönetimi, vardiya devri ve senaryo uygulamaları",
     "Kapsamlı simülatör uygulaması ve genel değerlendirme"
    ],
-   "kod": "GMI4104"
+   "kod": "GMI4105"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-engine-room-simulator-2",
+   "ad": "Engine Room Simulator (ERS) II",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ana makine",
+    "Dizel ve turbo jeneratör",
+    "Kazan",
+    "Gemi yardımcı makineleri ve sistemlerindeki sorunlar ve çözümleri ile ilgili simülatör uygulamaları",
+    "Manevra ve vardiya tutma sırasında çıkan sorunlar ve çözümleri",
+    "Verimli operasyon",
+    "Makine takımı oluşturma ve takım yönetimi",
+    "Acil durumlarda personelin sevk ve idaresi"
+   ],
+   "kod": "GMI4201"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-economics",
+   "ad": "Economics",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders ekonomideki temel kavramları incelemektedir",
+    "İlk bölüm mikro ekonomiyi kapsar",
+    "Bu bölüm, piyasaların nasıl çalıştığını inceler",
+    "Firmaların üretim ve fiyatlama kararlarıyla hane halkının mal ve hizmet tüketimiyle ilgili verdikleri",
+    "İkinci bölüm makroekonomiyi kapsar",
+    "Bu bölüm, ekonomiyi bir bütün olarak ele alır ve makro denge çözümlemelerini inceler",
+    "Konular",
+    "Milli gelir, işsizlik, enflasyon, büyüme, gelir dağılımı, para ve maliye politikalarını içerir"
+   ],
+   "kod": "GMI4202"
+  },
+  {
+   "id": "gemi-makineleri-isletme-muhendisligi-buhar-gaz-turbinleri-operas",
+   "ad": "Buhar & Gaz Türbinleri Operas.",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Buhar türbinlerinin çevrimleri, güç, verim ve kayıplar",
+    "H-S diyagramı uygulamaları",
+    "Buhar türbinlerinin çalışma ilkeleri",
+    "Türbin türleri ve bileşenleri",
+    "Türbin devreleri",
+    "Buhar türbinlerinin operasyonu, bakımı ve performansları",
+    "Buhar türbinlerinde oluşabilecek arızalar ve çözümleri",
+    "Gaz türbinlerinin çevrimi, güç, verim ve kayıplar",
+    "Gaz türbinlerinin çalışma ilkeleri",
+    "Türbin türleri ve bileşenleri",
+    "Türbin devreleri",
+    "Gaz türbinlerinin operasyonu, bakımı ve performansları",
+    "Gaz türbinlerde oluşabilecek arızalar ve çözümleri"
+   ],
+   "kod": "GMI4203"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-buhar-ve-gaz-turbinleri",
@@ -654,7 +1210,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI4201"
+   "kod": "GMI4204"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-gemi-elektrigi-ve-elektroteknik",
@@ -679,7 +1235,7 @@
     "Bazı faydalı devre analizi teknikleri: Thevenin ve Norton teoremleri, maksimum güç transferi",
     "Güç/Enerji: Güç, çalışma ve enerji (kinetik ve potansiyel)"
    ],
-   "kod": "GMI4202"
+   "kod": "GMI4205"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-kontrol-sistemleri",
@@ -704,7 +1260,7 @@
     "Frekans alanında denetleyici tasarımı (PID Denetleyiciler)",
     "Frekans alanında denetleyici tasarımı (Faz İleri-Geri Kompanzatörler)"
    ],
-   "kod": "GMI4203"
+   "kod": "GMI4206"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-emniyet-ve-kalite-yonetimi",
@@ -728,7 +1284,7 @@
     "İç ve dış denetimler: denetim planlama, teknikler, uygunsuzluklar, düzeltici faaliyet (canlandırma)",
     "Emniyet kültürü, ramak kala raporlama, kaza vaka çalışmaları; genel değerlendirme"
    ],
-   "kod": "GMI4204"
+   "kod": "GMI4207"
   },
   {
    "id": "gemi-makineleri-isletme-muhendisligi-dizel-motorlari-operasyon-ve-bakimi",
@@ -738,7 +1294,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "GMI4205"
+   "kod": "GMI4208"
   }
  ]
 }

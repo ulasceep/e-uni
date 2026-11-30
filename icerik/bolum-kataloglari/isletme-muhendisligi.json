@@ -1,29 +1,75 @@
 {
  "bolum": "isletme-muhendisligi",
- "okulSayisi": 1,
+ "okulSayisi": 2,
  "kaynaklar": [
   {
    "universite": "İstanbul Beykent Üniversitesi",
    "program": "İŞLETME MÜHENDİSLİĞİ (TR)",
    "kaynak": "https://obs.beykent.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=122"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "İşletme Mühendisliği Lisans Programı 2017-2018 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/882"
   }
  ],
  "dersler": [
   {
    "ortak": "fizik-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "matematik-1",
-   "okul": 1
+   "okul": 2
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 2
   },
   {
    "ortak": "lineer-cebir",
    "okul": 1
   },
   {
-   "ortak": "matematik-2",
+   "ortak": "turk-dili-1",
    "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 1
+  },
+  {
+   "id": "isletme-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "ISM1101"
   },
   {
    "id": "isletme-muhendisligi-universiteyi-anlamak-ve-elestirel-dusunce",
@@ -47,7 +93,7 @@
     "Beykent Üniversitesi Tarafından Desteklenen Sosyal Yardım Projeleri Hakkında Bilgi",
     "Beykent Üniversitesi Mezunlar Derneği Tanıtımı"
    ],
-   "kod": "ISM1101"
+   "kod": "ISM1102"
   },
   {
    "id": "isletme-muhendisligi-genel-iletisim",
@@ -71,30 +117,6 @@
     "Çevrimiçi iletişim. 9.3. Çevrimiçi iletişimin birey üzerine etkileri. 9.4. Çevrimiçi iletişimin toplum",
     "Kültürlerarası iletişim. 10.1. Kültürlerarası iletişimin tanımı. 10.2. Kültürlerarası iletişimin yararları"
    ],
-   "kod": "ISM1102"
-  },
-  {
-   "id": "isletme-muhendisligi-genel-kimya",
-   "ad": "Genel Kimya",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Ders tanıtım ve uygulama, değerlendirme bilgilerinin öğrenciye açıklanması 2",
-    "Atom teorisi 4.1. Atomun yapısı. 4.2. Elektron, radyoaktivite, proton ve çekirdek",
-    "Kuantum teorisi ve atomların elektronik yapısı 5.1",
-    "Kuantum teorisi ve atomların elektronik yapısı 5.1",
-    "Kimyasal reaksiyonlarda kütle ilişkileri 6.1",
-    "Reaktiflerin ve ürünlerin miktarlarının hesaplanması 7.1",
-    "Katyonların ve anyonların elektron dizilişleri 8.1",
-    "Elementler arasındaki periyodik ilişkiler 9.1",
-    "Gazlar 10.1. Gaz halinde bulunan maddeler. 10.2. Bir gazın basıncı. 10.3. Gaz kanunları",
-    "Kimyasal bağlar 11.1. Lewis nokta sembolleri, iyonik bağ, iyonik bileşiklerin kristal örgü enerjisi",
-    "Moleküler geometri ve atomik orbitallerin hibritleşmesi 12.1",
-    "VSEPR Modelinin uygulanması 13.1",
-    "Sulu çözelti tepkimeleri"
-   ],
    "kod": "ISM1103"
   },
   {
@@ -106,6 +128,51 @@
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
    "kod": "ISM1104"
+  },
+  {
+   "id": "isletme-muhendisligi-introduction-to-management-engin",
+   "ad": "Introduction to Management Engin.",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM1105"
+  },
+  {
+   "id": "isletme-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
+   ],
+   "kod": "ISM1201"
+  },
+  {
+   "id": "isletme-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM1202"
   },
   {
    "id": "isletme-muhendisligi-turkce-elestirel-okuma-ve-yazma",
@@ -129,59 +196,37 @@
     "Sözlü ve Yazılı Anlatım Türleri (Ö 6)",
     "Türkçenin Söz Varlığı, Anlatım Biçimleri (Ö 6)"
    ],
-   "kod": "ISM1201"
-  },
-  {
-   "id": "isletme-muhendisligi-fizik-2",
-   "ad": "Fizik II",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Elektrik Alan. Elektrik Yüklerin Özellikleri, Yalıtkan ve İletkenler, Coulomb Yasası (Ö1)",
-    "Elektrik Alanı, Sürekli Bir Yük Dağılımının Elektrik Alanı, Elektrik Alan Çizgileri",
-    "Gauss Yasası. Elektrik Akısı, Gauss Yasası, Gauss Yasasının Yüklü Yalıtkanlara Uygulanması",
-    "Elektriksel Potansiyel. Elektriksel Potansiyel ve Potansiyel Farkı",
-    "Sığa ve Dilektrikler. Sığanın Tanımı, Sığanın Hesaplanması, Kondansatörlerin Bağlanması",
-    "Akım ve Direnç. Elektrik Akımı, Direnç ve Ohm Kanunu, Direnç ve Sıcaklık, Elektrik Enerjisi ve Güç (Ö3, Ö8)",
-    "Doğru Akım Devreleri. Elektromotor Kuvveti, Seri ve Paralel Bağlı Dirençler, Kirchhoff Kuralları",
-    "Manyetik Alanlar. Manyetik Alan, Akım Taşıyan Bir İletkene Etkiyen Manyetik Kuvvet (Ö5)",
-    "Düzgün Bir Manyetik Alan İçerisinde Akım İlmeğine Etkiyen Tork",
-    "Manyetik Alan Kaynakları. Bio-Savart Yasası, İki Paralel İletken Arasındaki Manyetik Kuvvet",
-    "Bir Solenoidin Manyetik Alanı, Manyetik Akı, Manyetizmada Gauss Yasası",
-    "Faraday Yasası. Faraday ve İndüksiyon Yasası, Hareketsel emk, Lenz Yasası",
-    "İndüktans. Öz-İndüktans, RL Devreleri, Manyetik Alan İçinde Enerji, Karşılıklı İndüktans"
-   ],
-   "kod": "ISM1202"
-  },
-  {
-   "id": "isletme-muhendisligi-malzeme-bilimi",
-   "ad": "Malzeme Bilimi",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Malzeme bilimine giriş ve temel kavramlar",
-    "Malzemelerin kimyasal özellikleri, bağ yapıları ve bağ enerjisi kavramı",
-    "Malzemelerin mekanik özellikleri I",
-    "Malzemelerin mekanik özellikleri II",
-    "Malzemelerin dayanıklılık özellikleri, aşınma ve sertlik direnci",
-    "Malzemelerin dayanıklılık özellikleri, tokluk ve darbeye dayanıklılık",
-    "Metal malzemelerin korozyonu ve önlemleri",
-    "Malzemelerin reolojik özellikleri",
-    "Malzemelerin sünme ve yorulma direnci",
-    "Malzemelerin fiziksel özellikleri I temel kavramlar",
-    "Malzemelerin fiziksel özellikleri II termik özellikler, akustik özellikler",
-    "Metaller",
-    "Seramikler, Camlar",
-    "Polimerler, Ahşap"
-   ],
    "kod": "ISM1203"
   },
   {
-   "id": "isletme-muhendisligi-ataturk-ilkeleri-inkilap-tarihi-ve-modern-turkiye-nin-olusumu",
+   "id": "isletme-muhendisligi-engineering-ethics",
+   "ad": "Engineering Ethics",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Etik değerler",
+    "Etik kuramları",
+    "Etik kararların toplumsal normlara uygunluğunu değerlendirme",
+    "Mühendislik mesleği",
+    "Mühendislik mesleğine özgü etik problemler",
+    "Vaka çalışmaları"
+   ],
+   "kod": "ISM1204"
+  },
+  {
+   "id": "isletme-muhendisligi-teknik-resim",
+   "ad": "Teknik Resim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM1205"
+  },
+  {
+   "id": "isletme-muhendisligi-ataturk-ilkeleri-ve-inkilap-tarihi-ve-modern-turkiye-nin-olusumu",
    "ad": "Atatürk İlkeleri İnkılap Tarihi ve Modern Türkiye nin Oluşumu",
    "sinif": 2,
    "donem": "Güz",
@@ -254,31 +299,6 @@
    "kod": "ISM2103"
   },
   {
-   "id": "isletme-muhendisligi-isletme-hukuku",
-   "ad": "İşletme Hukuku",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Açılış ve dersin tanıtımı",
-    "Hukuk kavramı, hukukun yaptırımları, benzer kavramlar",
-    "Hukuki işlemler, borç ilişkileri, sözleşmeler",
-    "Hukukun bölümleri (medeni, idare, ceza hukukları)",
-    "Anayasa ve Cumhuriyetin nitelikleri",
-    "Hukukun kaynakları",
-    "Kişiler (gerçek ve tüzel)",
-    "Haklar (türleri ve korunması)",
-    "Satım sözleşmesi",
-    "Kira ve finansal kira sözleşmeleri",
-    "Ticaret hukuku ve ticaret şirketleri",
-    "Kıymetli evrak hukuku",
-    "Fikri ve sınai mülkiyet hakları (marka, patent vb.)",
-    "Haksız rekabet ve rekabete aykırı davranışlar"
-   ],
-   "kod": "ISM2104"
-  },
-  {
    "id": "isletme-muhendisligi-termodinamik",
    "ad": "Termodinamik",
    "sinif": 2,
@@ -301,7 +321,7 @@
     "Soğutma makineleri ve ısı pompaları",
     "Entropi"
    ],
-   "kod": "ISM2105"
+   "kod": "ISM2104"
   },
   {
    "id": "isletme-muhendisligi-muhendislikte-matematiksel-yontemler",
@@ -324,7 +344,127 @@
     "1. Kuvvet serileri yardımıyla çözüm yöntemleri",
     "Laplace dönüşümü ve uygulamaları"
    ],
+   "kod": "ISM2105"
+  },
+  {
+   "id": "isletme-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Matrisler ve Lineer Denklem Sistemleri",
+    "Vektör uzayları",
+    "Özdeğerler ve Özvektörler",
+    "Birinci Mertebeden Diferansiyel Denklemler",
+    "Yüksek Mertebeden Lineer Diferansiyel Denklemler",
+    "Laplace Dönüşümleri",
+    "Birinci Mertebeden Lineer Diferensiyel Denklem Sistemleri"
+   ],
    "kod": "ISM2106"
+  },
+  {
+   "id": "isletme-muhendisligi-mikroiktisat",
+   "ad": "Mikroiktisat",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İktisat",
+    "Iktisatın konusu",
+    "İktisadi analiz araçları",
+    "Arz, talep ve piyasa",
+    "Esneklikler",
+    "Tüketici davranışları",
+    "Üretici davranışları",
+    "Piyasa türleri ve fiyatlandırma: tam rekabet, tekel, tekelci rekabet, oligopol",
+    "Oyun kuramı ve strateji"
+   ],
+   "kod": "ISM2107"
+  },
+  {
+   "id": "isletme-muhendisligi-uretim-yonetiminin-temelleri",
+   "ad": "Üretim Yönetiminin Temelleri",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM2108"
+  },
+  {
+   "id": "isletme-muhendisligi-istatistik-1",
+   "ad": "İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Temel kavramlar",
+    "Betimleyici istatistik",
+    "Sorgulayıcı İstatistik",
+    "Indeksler",
+    "Zaman serileri çözümlemesi",
+    "Olasılık",
+    "Rassal değişkenler",
+    "Kesikli ve sürekli olasılık dağılımları konularını kapsar"
+   ],
+   "kod": "ISM2109"
+  },
+  {
+   "id": "isletme-muhendisligi-introduction-to-prog-language",
+   "ad": "Introduction to Prog. Language(PYTHON)",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM2110"
+  },
+  {
+   "id": "isletme-muhendisligi-isletme-hukuku",
+   "ad": "İşletme Hukuku",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hukuka giriş",
+    "Devletin ekonomik yaşamı yönlendirmesine ilişkin kamu hukuku kurumları",
+    "Anayasadaki sosyal ve ekonomik haklar",
+    "Kişiler hukuku",
+    "Haklar ve hukuki işlemler ve türleri",
+    "Borç ilişkisi",
+    "Borcun kaynakları",
+    "Sözleşme türleri",
+    "Borç ve sorumluluk ilişkisinde borcun sona ermesi",
+    "Yeni sözleşme türleri",
+    "Işletme faaliyetlerinde bir ödeme ve kredi işlevi gören kambiyo senetleri",
+    "Kullanımı ve sonuçları"
+   ],
+   "kod": "ISM2201"
+  },
+  {
+   "id": "isletme-muhendisligi-yonetim-ve-organizasyon",
+   "ad": "Yönetim ve Organizasyon",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yönetim",
+    "Yöneticilik kavramları",
+    "Yönetim süreci döngüsü",
+    "Yönetim düşüncesinin evrimi",
+    "Planlama",
+    "Örgütleme",
+    "Liderlik ve uyumlaştırma",
+    "Denetleme ve düzeltme işlevleri konularının teknoloji yönelimli üretim ve hizmet firmalarına vurgu yapılarak"
+   ],
+   "kod": "ISM2202"
   },
   {
    "id": "isletme-muhendisligi-genel-muhasebe-2",
@@ -334,7 +474,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "ISM2201"
+   "kod": "ISM2203"
   },
   {
    "id": "isletme-muhendisligi-sayisal-analiz",
@@ -359,7 +499,7 @@
     "Sayısal Türev",
     "Diferansiyel denklemlerin sayısal çözümü"
    ],
-   "kod": "ISM2202"
+   "kod": "ISM2204"
   },
   {
    "id": "isletme-muhendisligi-olasilik-ve-istatistik",
@@ -383,7 +523,7 @@
     "Sürekli Rastgele Değişkenlerin Dağılımları 8.1",
     "4. Normal Dağılım Hesaplamaları"
    ],
-   "kod": "ISM2203"
+   "kod": "ISM2205"
   },
   {
    "id": "isletme-muhendisligi-bilgi-teknolojileri-kullanimi",
@@ -407,7 +547,7 @@
     "Birincil anahtarlar ve veri türleri",
     "Form ve rapor hazırlama, Tablolar arası ilişkiler kurma"
    ],
-   "kod": "ISM2204"
+   "kod": "ISM2206"
   },
   {
    "id": "isletme-muhendisligi-muhendisler-icin-stratejik-yonetim",
@@ -417,7 +557,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "ISM2205"
+   "kod": "ISM2207"
   },
   {
    "id": "isletme-muhendisligi-sistem-muhendisligine-giris",
@@ -427,7 +567,100 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "ISM2206"
+   "kod": "ISM2208"
+  },
+  {
+   "id": "isletme-muhendisligi-macroeconomics",
+   "ad": "Macroeconomics",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders birinci dönemde verilen Mikroekonomi dersini takip etmek üzere tasarlanmıştır",
+    "Mikroekonomi dersi tekil ürün piyasalarına odaklanır",
+    "Bireyler olarak tüketiciler ve işçiler ile üreticiler olarak firmalar/işletmelerden oluşan topumdaki ekonomik",
+    "Makroekonomi dersi, milli gelir, işsizlik, enflasyon, tasarruf ve yatırımlar, verimlilik",
+    "Bu makro değişkenlerin nasıl tanımlandığı ve ölçüldüğü, zaman içinde gözlemlenen eğilimleri",
+    "Bu makroekonomik olguların birbirleriyle olan ilişkisini ve ekonomik politikalarla olan bağlantısını",
+    "Dersin ikinci kısmında açık makroekonomiye ilişkin uluslararası ticaret, uluslararası sermaye akımları",
+    "Ekonomik küreselleşmenin ekonomik krizler"
+   ],
+   "kod": "ISM2209"
+  },
+  {
+   "id": "isletme-muhendisligi-istatistik-2",
+   "ad": "İstatistik II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM2210"
+  },
+  {
+   "id": "isletme-muhendisligi-introduction-to-sci-engineering-computer",
+   "ad": "Introduction to Sci& Engineering Computer (MATLAB)",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM2211"
+  },
+  {
+   "id": "isletme-muhendisligi-insan-kaynaklari-yonetimi",
+   "ad": "İnsan Kaynakları Yönetimi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders, insan kaynakları yönetiminin anlamını",
+    "Temel işlevlerini ve örgütlerdeki stratejik rolünü ele alır",
+    "Ders kapsamında insan kaynakları planlaması",
+    "Iş analizi ve iş tasarımı",
+    "Işe alım, seçme ve değerlendirme",
+    "Eğitim ve geliştirme",
+    "Kariyer yönetimi, performans yönetimi",
+    "Ücretlendirme ve yan haklar",
+    "Çalışan bağlılığı ve elde tutma",
+    "Iş etiği, disiplin, çalışan destek programları",
+    "Iş sağlığı ve güvenliği",
+    "Çalışma hayatında iyi olma hali",
+    "Sürdürülebilirlik",
+    "Çeşitlilik yönetimi ve insan kaynakları analitiği konuları incelenir"
+   ],
+   "kod": "ISM3101"
+  },
+  {
+   "id": "isletme-muhendisligi-yoneylem-arastirmasi",
+   "ad": "Yöneylem Araştırması",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Karar verme problemi modeli kurma",
+    "Çözme ve analiz etme temel teknikleri",
+    "Doğrusal programlama",
+    "Dualite",
+    "Tam sayılı programlama",
+    "Ulaştırma",
+    "Atama ve aktarma modellerinin imalat ve hizmet sistemlerinde uygulanması",
+    "Problemlerin bilgisayar çözümleri"
+   ],
+   "kod": "ISM3102"
+  },
+  {
+   "id": "isletme-muhendisligi-maliyet-muhasebesi",
+   "ad": "Maliyet Muhasebesi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM3103"
   },
   {
    "id": "isletme-muhendisligi-yonetim-bilisim-sistemleri",
@@ -452,32 +685,7 @@
     "Operasyonel Mükemmelliğe Ulaşma",
     "Genel Tekrar ve Soru Çözümü"
    ],
-   "kod": "ISM3101"
-  },
-  {
-   "id": "isletme-muhendisligi-yonetim-ve-organizasyon",
-   "ad": "Yönetim ve Organizasyon",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Yönetim ve Organizasyona Giriş: Temel Kavramlar",
-    "Yönetim Teorileri ve Evrimi",
-    "Yönetim Fonksiyonları: Planlama, Örgütleme, Yönlendirme ve Kontrol",
-    "Organizasyon Yapıları ve Tasarım İlkeleri",
-    "Liderlik ve Motivasyon Teorileri",
-    "Karar Alma Süreçleri ve Stratejik Yönetim",
-    "Kurumsal Kültür ve Etik Yönetimi",
-    "Değişim Yönetimi ve Örgütsel Gelişim",
-    "İletişim ve Takım Çalışması",
-    "Çatışma Yönetimi ve Problem Çözme Teknikleri",
-    "Yenilikçilik ve Girişimcilik Yönetimi",
-    "Küresel Yönetim ve Uluslararası İşletmeler",
-    "Uygulamalı Vaka Analizleri ve Proje Sunumları",
-    "Genel Değerlendirme ve Dönem Sonu Kapanışı"
-   ],
-   "kod": "ISM3102"
+   "kod": "ISM3104"
   },
   {
    "id": "isletme-muhendisligi-kalite-yonetim-sistemleri-ve-standartlari",
@@ -501,30 +709,7 @@
     "Kaynak yönetimi sistemi",
     "EFQM mükemmellik modeli"
    ],
-   "kod": "ISM3103"
-  },
-  {
-   "id": "isletme-muhendisligi-insan-kaynaklari-yonetimi",
-   "ad": "İnsan Kaynakları Yönetimi",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İnsan kaynakları yönetiminin temelleri",
-    "İnsan kaynakları yönetimi stratejileri",
-    "İş Hukukunun önemi ve güncel konular. Ayrımcılık ve Mobbing",
-    "Çalışan hakları işveren hakları",
-    "Etkin İş Analizi",
-    "İşe Alım Süreci ve analizi",
-    "İnsan kaynakları planlaması",
-    "İşe Alımda Seçim Süreci İşe alım sürecinde kaynaklar İnsan Kaynakları Yönetimi Performans Değerlendirmesi",
-    "Kariyer Gelişimi Kariyer Planlama Kariyer Gelişimi",
-    "Çalışanların Düzeyini Arttırma Çalışan Eğitimleri",
-    "Çalışanların Düzeyini Arttırma Çalışan Gelişimi",
-    "Kariyer Gelişimi Kariyer Planlama"
-   ],
-   "kod": "ISM3104"
+   "kod": "ISM3105"
   },
   {
    "id": "isletme-muhendisligi-karar-verme-teknikleri",
@@ -548,31 +733,66 @@
     "Çok Kriterli Karar Verme: İdeal Sonuç Odaklı Çok ölçütlü Karar Verme (TOPSIS) (Ö5)",
     "TOPSIS’in İşletme Uygulamaları ve Grup Kararlarında Kullanımı (Ö5, Ö6, Ö7)"
    ],
-   "kod": "ISM3105"
+   "kod": "ISM3106"
   },
   {
-   "id": "isletme-muhendisligi-yoneylem-arastirmasi",
-   "ad": "Yöneylem Araştırması",
+   "id": "isletme-muhendisligi-marketing",
+   "ad": "Marketing",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM3107"
+  },
+  {
+   "id": "isletme-muhendisligi-finance",
+   "ad": "Finance",
    "sinif": 3,
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Ders tanıtım ve uygulama, değerlendirme bilgilerinin öğrenciye açıklanması Dersin müfredat içindeki önemi ve",
-    "Doğrusal (lineer) programlama modelleri özellik ve bileşenleri ile açıklanır - Maksimizasyon amaçlı doğrusal",
-    "Minimizasyon amaçlı doğrusal programlama model kurulumu açıklanır ve açıklamalar örneklerle desteklenir –",
-    "Maksimizasyon amaçlı DP modelinin grafik çözümünde karşılaşılabilecek özel durumlar açıklanır – DP",
-    "Simpleks çözüm yöntemi açıklanır - Maksimizasyon ve Minimizasyon amaçlı doğrusal programlama modellerinin",
-    "Doğrusal programlama modellerinin çözümünde karşılaşılan özel durumlar açıklanır - Yozlaşma",
-    "Simpleks çözüm yönteminde suni başlangıç çözüm açıklanır – Uygulama adımları anlatılır – Büyük M Ceza Metodu",
-    "Dualite kavramı açıklanır - Primal modelden simetrik şekilde dual modele geçiş adımları açıklanır ve",
-    "Ulaştırma problemleri ve özellikleri açıklanır – Ulaştırma problemlerinin ağ ve tablo gösterimi açıklanır -",
-    "Ulaştırma problemlerinde karşılaşılabilecek özel durumlar açıklanır - Toplam arz ve toplam talebin birbirine",
-    "Ulaştırma problemlerinin çözümünde kullanılan başlangıç çözüm belirleme teknikleri açıklanır – Kuzeybatı",
-    "Ulaştırma problemlerinde optimallik kontrolü açıklanır – Çarpanlar metodu ve En Kısa Çevrim metodu açıklanır",
-    "Atama problemleri ve özellikleri açıklanır – Atama problemlerinin doğrusal programlama modellerinin kurulumu"
+    "Finansal yönetime giriş",
+    "Finansal analiz",
+    "Finansal planlama",
+    "Kaldıraç",
+    "Çalışma sermayesi yönetimi",
+    "Paranın zaman değeri",
+    "Tahvil ve hisse senetlerinin değerlendirilmesi",
+    "Finansal tablolar",
+    "Büyüme",
+    "Faaliyet kaldıracı ve finansal kaldıraç",
+    "Işletme sermayesi yönetimi",
+    "Kısa süreli finanslama",
+    "Risk ve getiri ve sermaye bütçelemesi",
+    "Sermaye maliyeti ve kâr payı politikaları"
    ],
-   "kod": "ISM3106"
+   "kod": "ISM3108"
+  },
+  {
+   "id": "isletme-muhendisligi-uretim-planlama-ve-kontrol",
+   "ad": "Üretim Planlama ve Kontrol",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Üretim Yönetiminin Temelleri dersinin devamı niteliğindeki bu ders",
+    "Üretimin planlanması ve kontrolüne yönelik genel kavramların ve karşılaşılan problemlerin tanıtılması için",
+    "Şirketler",
+    "Rekabetçi ortamda devamlılıklarını koruyabilmek için üretim planlama ve kontrol problemlerine etkin çözümler",
+    "Söz konusu problemlerin çözümüne ve engellenmesine yönelik olarak analitik çözümler üretmek ve strateji",
+    "Talep tahmini",
+    "Envanter yönetimi",
+    "Toplu üretim planlama",
+    "Ana üretim çizelgeleme",
+    "MRP",
+    "ERP",
+    "Iş sıralama",
+    "Kapasite planlama gibi konuları içeren bu dersin ana konusudur"
+   ],
+   "kod": "ISM3201"
   },
   {
    "id": "isletme-muhendisligi-finansal-yonetim",
@@ -595,31 +815,6 @@
     "Kâr dağıtım politikaları",
     "Uluslararası finansal yönetim",
     "Finansal performans ölçümü"
-   ],
-   "kod": "ISM3201"
-  },
-  {
-   "id": "isletme-muhendisligi-maliyet-muhasebesi",
-   "ad": "Maliyet Muhasebesi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Maliyet Muhasebesinin Muhasebe Sistemi İçindeki Yeri ve Temel Kavramlar",
-    "İlk Madde ve Malzeme Giderleri I",
-    "İlk Madde ve Malzeme Giderleri II - Stok Yönetimi",
-    "İşçilik ve Genel Giderler",
-    "Temel Maliyet Yöntemleri I",
-    "Temel Maliyet Yöntemleri II",
-    "Üretimde Genel Giderlerin Dağıtımı: I. Dağıtım",
-    "Üretimde Genel Giderlerin Dağıtımı: II. Dağıtım",
-    "Üretimde Genel Giderlerin Dağıtımı: III Dağıtım",
-    "Faaliyet Tabanlı Maliyetleme Yöntemi",
-    "Sipariş Maliyet Sistemi",
-    "Safha Maliyet Sistemi I",
-    "Safha Maliyeti Sistemi II - Üretim Kayıpları",
-    "Standart Maliyet Sistemi"
    ],
    "kod": "ISM3202"
   },
@@ -696,6 +891,61 @@
    "kod": "ISM3205"
   },
   {
+   "id": "isletme-muhendisligi-quantitative-rsrch-dataanlys",
+   "ad": "Quantitative Rsrch&DataAnlys.",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Araştırmada Etik Kurallar",
+    "Araştırma Süreci",
+    "Araştırma Tasarımı Türleri",
+    "İşletme ve mühendislik problemlerinin çözümüne yönelik nicel veri toplama yöntemleri",
+    "Değişkenleri Ölçme Yöntemleri",
+    "Ölçek Türleri",
+    "Örnekleme Yönteminin belirlenmesi",
+    "Örnek hacmi saptanması",
+    "Veri Analiz Tekniğinin Seçimi",
+    "Temel İstatistiksel Testlere Bakış",
+    "Seçilmiş Parametrik Olmayan Testler",
+    "Temel Parametrik testler",
+    "Seçilmiş Çok değişkenli Analizler",
+    "SPSS de ders kapsamındaki istatistiki testlerin uygulanmasını ve sonuçların raporlanması"
+   ],
+   "kod": "ISM3206"
+  },
+  {
+   "id": "isletme-muhendisligi-isletme-muhendisligi-tasarimi-1",
+   "ad": "İşletme Mühendisliği Tasarımı",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ISM3207"
+  },
+  {
+   "id": "isletme-muhendisligi-management-information-systems",
+   "ad": "Management Information Systems",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yönetim Bilişim Sistemleri ile ilgili temel kavramlar ve bilgi sistemlerinin evrimi",
+    "Bilgi sistemine yönelik gereksinimler ve bilgi sistemlerinin etkinliğin ve rekabet gücünün artırılmasına",
+    "Bilgi sistemlerinin analizi",
+    "Tasarımı",
+    "Geliştirilmesi ve yönetilmesine ilişkin temel yöntemler ve yaklaşımlar",
+    "Bilgi yönetimi",
+    "Iş zekası",
+    "Kurumsal sistemler",
+    "Elektronik ticaret"
+   ],
+   "kod": "ISM3208"
+  },
+  {
    "id": "isletme-muhendisligi-butunlesik-sistem-tasarimi",
    "ad": "Bütünleşik Sistem Tasarımı",
    "sinif": 4,
@@ -736,28 +986,42 @@
    "kod": "ISM4104"
   },
   {
-   "id": "isletme-muhendisligi-uretim-planlama-ve-kontrol",
-   "ad": "Üretim Planlama ve Kontrol",
+   "id": "isletme-muhendisligi-isletme-muhendisligi-tasarimi-2",
+   "ad": "İşletme Mühendisliği Tasarımı II",
    "sinif": 4,
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Ders tanıtım ve uygulama, değerlendirme bilgilerinin öğrenciye açıklanmasıDersin müfredat içindeki önemi ve",
-    "5. Sezgisel Yaklaşım2.6. Grafik ve Çizelgeleme Yöntemi2.7. Grafik ve Çizelgeleme Yöntemi ile Örnek Problemler",
-    "8. Grafik ve Çizelgeleme Yöntemi ile Örnek Problemler2.9. Matematiksel Yaklaşım",
-    "10. Toplu Üretim Planlama Konusunda Öğrenci Sunumları3. Ana Üretim Çizelgesi3.1. Ana Üretim Çizelgesi Temel",
-    "8. Ana Üretim Çizelgesi İle İlgili Öğrenci Sunumları4. Malzeme İhtiyaç Planlaması ve Envanter Modelleri4.1.",
-    "5. Talep Tahmin Yöntemleri İle İlgili Öğrenci Sunumları4.6. Envanter Kavramları4.7. Envanter Sistemleri",
-    "8. Envanter Modelleri: Ekonomik Sipariş Modeli4.9. Parti Büyüklüğü Hesaplamaları İle İlgili Öğrenci",
-    "Kapasite İhtiyaç Planlaması5.1",
-    "4. Kapasite İhtiyaç Planlaması Süreci5.5. Geriye Doğru Çizelgeleme5.6. İş Yüklerinin Hesaplanması5.7. Sonsuz",
-    "9. Kapasite İhtiyaç Planlaması ile ilgili Örnek Problemler",
-    "Production Scheduling6.1. Kısa Dönem Çizelgeleme6.2. Çizelgeleme ve Kontrol6.3. Girdi-Çıktı Kontrolü6.4.",
-    "5. İş Sıralama6.6. Öncelik Kuralları6.7. Performans Ölçütleri6.8. Kritik Oran6.9. İş Sıralama İle İlgili Önek",
-    "10. Johnson Kuralının Uygulanması6.11. İşlerin Makinelere Atanması ve Macar Algoritması6.12. Örnek Problemler"
+    "Belirlenmiş bir ürün için ürün ve süreç gereksinimlerinin maliyet",
+    "Hacim",
+    "Alan gibi belirli kısıtlar altında formüle edilmesi",
+    "Ürünün küresel pazarlarda rekabet edebilecek şekilde üretilebilmesinde gerekli olan uygun tesis için lojistik",
+    "Yerleşim",
+    "Insan kaynakları gereksinimi",
+    "Donanım seçimi",
+    "Işlem ve bakım planları ile fabrika tasarımı planlarının belirlenmesi"
    ],
    "kod": "ISM4105"
+  },
+  {
+   "id": "isletme-muhendisligi-strategic-manage-for-engin",
+   "ad": "Strategic Manage. for Engin.",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dış çevre analizi",
+    "Rekabet çevresi analizi",
+    "Iç kabiliyet ve kaynak analizi",
+    "Strateji geliştirme",
+    "Kurumsal stratejiler",
+    "Iş birimi stratejileri",
+    "Yenilik ve katma değer üretimi",
+    "Örnek olay incelemeleri"
+   ],
+   "kod": "ISM4106"
   },
   {
    "id": "isletme-muhendisligi-girisimcilik",
@@ -817,6 +1081,31 @@
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
    "kod": "ISM4203"
+  },
+  {
+   "id": "isletme-muhendisligi-is-hukuku",
+   "ad": "İş Hukuku",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş Hukukunun gelişimi",
+    "Temel prensipleri ve kaynaklarından oluşan dersin çerçevesi doğrultusunda ele alınacak konular şunlardır: işçi",
+    "İşveren",
+    "Çırak",
+    "Stajyer",
+    "Alt işveren",
+    "İşveren vekili",
+    "İşyeri ve işletme",
+    "Iş sözleşmesi türleri",
+    "Tarafların iş sözleşmesinden doğan temel ve yan borçları",
+    "Iş sözleşmesinin sona ermesi ve sonuçları",
+    "Iş güvencesi",
+    "Işin düzenlenmesi",
+    "Yıllık ücretli izin ve işverenin işçinin iş sağlığı ve güvenliğine ilişkin hak ve yükümlülükleri"
+   ],
+   "kod": "ISM4204"
   }
  ]
 }

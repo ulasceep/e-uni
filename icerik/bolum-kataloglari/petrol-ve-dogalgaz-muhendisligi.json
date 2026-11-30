@@ -1,6 +1,6 @@
 {
  "bolum": "petrol-ve-dogalgaz-muhendisligi",
- "okulSayisi": 3,
+ "okulSayisi": 4,
  "kaynaklar": [
   {
    "universite": "Batman Üniversitesi",
@@ -13,6 +13,11 @@
    "kaynak": "https://obs.iste.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5658"
   },
   {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Petrol ve Doğal Gaz Mühendisliği Lisans Programı 2009-2010 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/617"
+  },
+  {
    "universite": "Şırnak Üniversitesi",
    "program": "Petrol ve Doğalgaz Mühendisliği",
    "kaynak": "https://obs.sirnak.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5305"
@@ -21,26 +26,30 @@
  "dersler": [
   {
    "ortak": "matematik-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "fizik-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "matematik-2",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 2
+   "okul": 3
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 2
+   "okul": 3
   },
   {
    "ortak": "turk-dili-2",
+   "okul": 3
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
    "okul": 2
   },
   {
@@ -48,22 +57,23 @@
    "ad": "Genel Kimya I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Kimya Nedir? Maddenin Özellikleri ve Ölçümü",
-    "Atomlar ve Atom Kuramları",
-    "Periyodik Cetvel, Mol kavramı",
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
     "Kimyasal Bileşikler",
-    "Bileşiklerin adlandırılması, Kimyasal tepkimeler",
-    "Kimyasal risk etmenleri",
-    "Çözeltide kimyasal tepkimeler",
-    "Sınırlayıcı bileşenin belirlenmesi",
-    "Sulu çözelti tepkimelerine giriş ve doğası",
-    "Çökelme tepkimeleri, Asit-Baz tepkimeleri, Yükseltgenme-İndirgenme Tepkimeleri",
-    "Gazlar ve özellikleri, Basit gaz yasaları, İdeal gaz denklemi",
-    "Gaz karışımları, Termokimyada bazı terimler, Isı, Tepkime ısısı ve Kalorimetri",
-    "İş, Enerji, Tepkime ısısı, Standart oluşum entalpisi"
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
    ],
    "kod": "PDM1101"
   },
@@ -144,11 +154,86 @@
    "kod": "PDM1104"
   },
   {
+   "id": "petrol-ve-dogalgaz-muhendisligi-turk-dili-ve-edebiyati-1",
+   "ad": "Türk Dili ve Edebiyatı",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dil( Dil- Millet İlişkisi/ Dil-Kültür İlişkisi)",
+    "Yeryüzündeki Diller",
+    "Kaynakları Bakımından Dil Aileleri",
+    "Türk Dilinin Tarihi Devirleri. Türk Yazı Dilinin Tarihi Gelişimi",
+    "Eski Türkçe- Orta Türkçe- Yeni Türkçe- Modern Türkçe",
+    "Türk Dilinin Bugünkü Durumu ve Yayılma Alanları",
+    "Ses Bilgisi",
+    "Ses Bilgisi. Şekil Bilgisi- Kökler Ekler (Yapım ve Çekim Ekleri)",
+    "Anlam ve Vazifeleri Bakımından Kelimeler",
+    "Anlam Bilimi- Kelimede Anlam- Kelimeler Arası İlişkiler",
+    "Cümle Bilgisi- Kelime Gruplarının Özellikleri",
+    "Kelime Gruplarının Çeşitleri",
+    "Cümlenin unsurları, cümle çeşitleri ve cümle tahlilleri",
+    "Genel Tekrar"
+   ],
+   "kod": "PDM1105"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-fizik-laboratuari",
+   "ad": "Fizik Laboratuarı I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Fizik ve Ölçme, Birimler, Fiziksel Nicelikler",
+    "Vernier kumpas ve mikrometre kullanımı",
+    "Ölçüm Hataları ve Anlamlı Rakamlar",
+    "Grafik Çizimi",
+    "DENEY: Ölçme ve Hatalar",
+    "DENEY: Sabit Hızlı Tek Boyutlu Hareket",
+    "DENEY: Sabit İvmeli Tek Boyutlu Hareket",
+    "DENEY: Yatay Atış",
+    "DENEY: Eğik Atış",
+    "DENEY: Atwood Makinası",
+    "DENEY: Hooke Yasası",
+    "DENEY: Esnek Çarpışmalar ve Enerji Korunumu",
+    "Telafi Deneyleri",
+    "Alıştırma, tekrar"
+   ],
+   "kod": "PDM1106"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-teknoloji-okuryazarligi",
+   "ad": "Teknoloji Okuryazarlığı",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Analog-Sayısal kavramlar ve elektriksel büyüklükler; gerilim, akım (DC, AC), güç ve enerji",
+    "Yarı iletkenler ve diyotlar",
+    "Elektronik devre elemanları ve kontrolü, direnç, diyot, transistor, kondansatör ve bobin ölçümleri",
+    "Sayı sistemleri, Temel lojik kapı ve devreleri",
+    "Bilgisayarın donanımsal yapısı; Anakartlar, BIOS ve ayarları",
+    "Veri yolları",
+    "İşlemciler /Chipsetler",
+    "Hafıza birimleri (Bellekler)",
+    "Manyetik diskler ( Sabit ve taşınabilir diskler)",
+    "Optik diskler ve Manyetik teypler",
+    "Giriş birimleri (Klavye, Fare, Tarayıcı,..)",
+    "Çıkış birimleri (Monitörler, Yazıcılar,..)",
+    "Diğer donanım birimleri (Ekran kartları, Ses kartları, TV kartları,..)",
+    "Örnek soru çalışması"
+   ],
+   "kod": "PDM1107"
+  },
+  {
    "id": "petrol-ve-dogalgaz-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Vektörler",
@@ -173,7 +258,7 @@
    "ad": "Genel Kimya II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimya Nedir? Maddenin Özellikleri ve Ölçümü",
@@ -243,29 +328,124 @@
    "kod": "PDM1204"
   },
   {
-   "id": "petrol-ve-dogalgaz-muhendisligi-muhendislik-etigi",
-   "ad": "Mühendislik Etiği",
+   "id": "petrol-ve-dogalgaz-muhendisligi-petrol-ve-dogalgaz-muhendisliginde-veri-analizi",
+   "ad": "Petrol ve Doğalgaz Mühendisliğinde Veri Analizi",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Mühendislik etiğine giriş",
-    "Neden mühendislik etiği çalışıoruz? Niçin pofosyonel etik? Felsefe de etiğinin kökleri",
-    "Etik düşüncenin kısa tarihi",
-    "Mühendislik etiği: Ne? Neden? Nasıl? Ne zaman?",
-    "Mühendisliğin etik ikilemi",
-    "Etik problemlerin yeniden çözümü",
-    "Mühendislikte organizasyon",
-    "Mühendislikte sorumluluk",
-    "Mühendisliğin etik kodu",
-    "Mühendisler ve toplum",
-    "Profesyonel ve etik görev",
-    "Mühendisler ve çevre",
-    "İş hayatından örnekler",
-    "Sunumlar"
-   ],
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
    "kod": "PDM1205"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-turk-dili-ve-edebiyati-2",
+   "ad": "Türk Dili ve Edebiyatı II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Zarfların ve edatların Türkçe’de kullanılış şekilleri",
+    "Cümle bilgisi (Türkçe’de kelime grupları)",
+    "Cümlenin unsurları, cümle tahlili ve uygulaması",
+    "Cümle tahlili ve uygulaması cümle teşkili",
+    "Sözlü kompozisyon türleri ve uygulaması",
+    "Konuşma planı, hazırlıklı konuşmalar",
+    "Güzel konuşma kuralları",
+    "Hazırlıksız konuşma çeşitleri ve uygulamaları",
+    "Kompozisyonda anlatım şekilleri ve uygulamaları",
+    "Yazılı kompozisyon türleri ve uygulamaları",
+    "Yazılı kompozisyon türleri ve uygulamaları (olay yazıları)",
+    "Anlatım ve cümle bozuklukları ve bunların düzeltilmesi",
+    "Bilimsel yazıların hazırlanmasında uyulacak kurallar",
+    "Edebiyat ve düşünce dünyasıyla ilgili eserlerin okunup incelenmesi ve retorik uygulamaları"
+   ],
+   "kod": "PDM1206"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-ataturk-ilkeleri-ve-ink-tarihi-2",
+   "ad": "Atatürk İlkeleri ve İnk.tarihi II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Türkiye Büyük Millet Meclisi’nin açılışı ve özellikleri",
+    "Meclisin ilk faaliyetleri ve ilk kanunlar",
+    "Meclise tepkiler, dahili isyanlar, karşıt topluluklar, Milli mücadelede basın",
+    "Milli Mücadelede cepheler, güney ve güneydoğu cephesi",
+    "Milli Mücadelede cepheler, doğu cephesi ve Ermeni sorunu",
+    "Milli Mücadelede cepheler, Batı cephesi, ilk işgaller ve milli ordular",
+    "Düzenli ordunun kuruluşu ve milli mücadelenin finansal kaynakları",
+    "Sevr Anlaşması ve Türk milleti üzerindeki etkisi",
+    "Milli Mücadelede cepheler, İnönü I, İnönü II, Sakarya Savaşları ve Büyük Taarruz",
+    "Milli Mücadelede cepheler, İnönü I, İnönü II, Sakarya Savaşları ve Büyük Taarruz",
+    "Siyaset, eğitim, kültür, hukuk ve sosyal alanlarda devrimler",
+    "Atatürk İlkeleri (Cumhuriyetçilik, Milliyetçilik)",
+    "Atatürk İlkeleri (Laiklik, Halkçılık)",
+    "Atatürk İlkeleri (Devletçilik, İnkılapçılık)"
+   ],
+   "kod": "PDM1207"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-yenilikcilik-ve-girisimcilik",
+   "ad": "Yenilikçilik ve Girişimcilik",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş",
+    "Operasyonların Doğası",
+    "Kalite Kavramı",
+    "Kalite ve Kalitesizlik Maliyetleri",
+    "TKY, İstatistiksel Kalite Kontrol, Kalite Güvencesi",
+    "Ürünler, Hizmetler ve Prosesler",
+    "Ürün ve Hizmetler için Tasarım Prosesi, Fizibilite Etüdü",
+    "HTEA, KFG, HAA, VA",
+    "Proses Planlama",
+    "Proses Seçimi, Başabaş Analizi",
+    "Process Selection, Break-Even Analysis",
+    "Proses Akış Şemaları",
+    "Tesis Yer Seçimi",
+    "Esis Yerleştirme"
+   ],
+   "kod": "PDM1208"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-intr-tosci-eng-comp",
+   "ad": "Intr toSci& Eng Comp (Fortran)",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM1209"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-temel-bilgi-teknolojileri",
+   "ad": "Temel Bilgi Teknolojileri",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gıda mühendisliği uygulamalarında yaygın olarak kullanılan temel programlar, doküman/kayıt oluşturma-1",
+    "Doküman/kayıt oluşturma-2",
+    "Hesaplamaların gerçekleştirilmesi ve grafiklerin oluşturulması-1",
+    "Hesaplamaların gerçekleştirilmesi ve grafiklerin oluşturulması-2",
+    "Şekil çizme",
+    "Sunum hazırlama",
+    "Temel istatistiksel analizleri gerçekleştirme",
+    "Temel istatistiksel analizleri gerçekleştirme-2",
+    "Temel istatistiksel analizleri gerçekleştirme-3",
+    "Temel istatistiksel analizleri gerçekleştirme-4",
+    "Bu dersin kapsamında bir araştırma projesi hazırlanması-1",
+    "Bu dersin kapsamında bir araştırma projesi hazırlanması-2",
+    "Bu dersin kapsamında bir araştırma projesi hazırlanması-3",
+    "Bu dersin kapsamında bir araştırma projesi hazırlanması-4"
+   ],
+   "kod": "PDM1210"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-genel-jeoloji",
@@ -293,29 +473,54 @@
    "kod": "PDM2101"
   },
   {
-   "id": "petrol-ve-dogalgaz-muhendisligi-termodinamik",
-   "ad": "Termodinamik",
+   "id": "petrol-ve-dogalgaz-muhendisligi-muhendislik-mekanigi",
+   "ad": "Mühendislik Mekaniği",
    "sinif": 2,
    "donem": "Güz",
    "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Kavramlar, tanımlar ve temel esaslar",
-    "Saf maddelerin özellikleri",
-    "Termodinamiğin yasaları",
-    "Termodinamiğin yasaları",
-    "Gaz güç çevrimleri",
-    "Gaz güç çevrimleri",
-    "Buhar güç çevrimleri",
-    "Buharlı güç çevrimleri",
-    "Soğutma çevrimleri",
-    "Soğutma çevrimleri",
-    "Termodinamik bağıntılar",
-    "Karışımlar ve çözeltiler",
-    "Yanma",
-    "Yanma"
+    "Mekaniğe Giriş",
+    "Maddesel Noktanın Statiği: Düzlemde Kuvvetler",
+    "Maddesel Noktanın Statiği: Uzayda Kuvvetler",
+    "Rijit Cisimler: Eşdeğer Kuvvet Sistemleri",
+    "Rijit Cisimler: Eşdeğer Kuvvet Sistemleri",
+    "Rijit Cismin Dengesi",
+    "Rijit Cismin Dengesi",
+    "Yayılı Yükler: Geometrik Merkez ve Ağırlık Merkezi",
+    "Yapıların Analizi",
+    "Kiriş Kuvvetleri",
+    "Sürtünme",
+    "Virtüel İşler Metodu",
+    "Yayılı Kuvvetler: Eylemsizlik Momenti",
+    "Yayılı Kuvvetler: Eylemsizlik Momenti"
    ],
    "kod": "PDM2102"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diferansiyel Denklemlerin ,Tanımı ve Sınıflandırılması",
+    "Birinci Mertebe Diferansiyel Denklemler",
+    "Lineer Denklemler, İntegrasyon Çarpanları Metodu, Parametrelerin Değişimi Metodu",
+    "Bernoulli Diferansiyel Denklemi, Tam Diferansiyel Denklemler",
+    "Riccati Diferansiyel Denklemi",
+    "Yüksek Mertebe Lineer Diferansiyel Denklemler",
+    "Yüksek Mertebe Lineer Diferansiyel Denklemler",
+    "Belirsiz Katsayılar Yöntemi",
+    "Parametrelerin Değişimi (Sabitin Değişimi- Lagrange) Yöntemi",
+    "Bazı Özel İkinci Mertebe Diferansiyel Denklemleri",
+    "İkinci Mertebe Lineer Diferansiyel Denlemlerin Serilerle Çözümleri: Bir Adi Nokta Civarında Serilerle Çözüm",
+    "Birinci Mertebeden Lineer Diferansiyel Denklem Sistemleri: Yok etme ve Determinant Yöntemi",
+    "Laplace transformasyonu, Laplace Transformasyonu’nun Tanımı , Özellikleri",
+    "Ters (İnvers) Laplace Dönüşümü, Sabit Katsayılı Lineer Diferansiyel Denklemlerin Laplace Transformasyonu ile"
+   ],
+   "kod": "PDM2103"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-muhendislik-matematigi-1",
@@ -340,39 +545,147 @@
     "Genel Tekrar",
     "Genel Tekrar"
    ],
-   "kod": "PDM2103"
+   "kod": "PDM2104"
   },
   {
-   "id": "petrol-ve-dogalgaz-muhendisligi-muhendislik-mekanigi",
-   "ad": "Mühendislik Mekaniği",
+   "id": "petrol-ve-dogalgaz-muhendisligi-muhendislik-ekonomisi",
+   "ad": "Mühendislik Ekonomisi",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 2,
+   "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Mekaniğe Giriş",
-    "Maddesel Noktanın Statiği: Düzlemde Kuvvetler",
-    "Maddesel Noktanın Statiği: Uzayda Kuvvetler",
-    "Rijit Cisimler: Eşdeğer Kuvvet Sistemleri",
-    "Rijit Cisimler: Eşdeğer Kuvvet Sistemleri",
-    "Rijit Cismin Dengesi",
-    "Rijit Cismin Dengesi",
-    "Yayılı Yükler: Geometrik Merkez ve Ağırlık Merkezi",
-    "Yapıların Analizi",
-    "Kiriş Kuvvetleri",
-    "Sürtünme",
-    "Virtüel İşler Metodu",
-    "Yayılı Kuvvetler: Eylemsizlik Momenti",
-    "Yayılı Kuvvetler: Eylemsizlik Momenti"
+    "Yatırım ve yatırım projeleri ile ilgili temel kavramlar",
+    "Yatırım imkânları ve sabit sermaye yatırım çeşitleri",
+    "Nakit akışları ve faiz hesapları",
+    "Şimdiki değer analizleri",
+    "Yıllık nakit akışı analizleri",
+    "Geri ödeme oranı analizleri",
+    "Yatırım farklarının ve sürekli yatırım artışlarının analizleri",
+    "Kar-Maliyet oranı analizleri",
+    "Depreciation methods and applications",
+    "Gelir, kurumlar ve katma değer vergileri",
+    "Enflasyon ve deflasyon",
+    "Vergi ödenmesi ve enflasyona bağlı durumlarda mühendislik ekonomisi analizleri",
+    "Sürdürülebilir kalkınma"
    ],
-   "kod": "PDM2104"
+   "kod": "PDM2105"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-bilgisayar-destekli-tasarim",
+   "ad": "Bilgisayar Destekli Tasarım",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Mühendislik ve teknik çizim, ortografik çizimin temel prensipleri",
+    "Bilgisayarda çizimin temel elemanları, “AutoCAD” çizim paketinde çizim ortamının tanıtılması",
+    "“AutoCAD” çizim paketinde yeni bir çizim oluşturmak, var olan çizimi açmak, çizim ayarları",
+    "Obje snaplarını kullanmak, çizim elemanlarının özelliklerini değiştirmek, obje patlatmak",
+    "AutoCAD ortamında yay, elips, eliptik yay ve çokgenlerin alternatif çizimleri",
+    "Çizim üzerine yazı eklemek, yazı stil ve fontlarıyla çalışmak., blok oluşturmak, boyutlandırmak",
+    "Ortografik çizimlerin, çizim planına uygun olarak oluşturulması ve boyutlandırılması",
+    "Çizim bilgilerini almak (Harcanan zaman, çizimdeki mesafeler, açılar ve alanların ölçümleri)",
+    "Objelerde kesit alınması ve kesit çizimlerde genel prensipler ve katmanların oluşturulması",
+    "Kesit görüntülerde tarama işlemleri ve tarama stilleri, taramada çıkan problemlerin çözüm alternatifleri",
+    "Mühendislikte kullanılan ekipmanların kesit görüntülerinin oluşturulması",
+    "D koordinat sistemleri ve 3-D çizime giriş. 3-D görüntülerin saklanması ve görüntü transferi",
+    "D koordinat sistemleri ve 3-D çizime giriş. 3-D görüntülerin saklanması ve görüntü transferi"
+   ],
+   "kod": "PDM2106"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-ekonomi",
+   "ad": "Ekonomi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders ekonomideki temel kavramları incelemektedir",
+    "İlk bölüm mikro ekonomiyi kapsar",
+    "Bu bölüm, piyasaların nasıl çalıştığını inceler",
+    "Firmaların üretim ve fiyatlama kararlarıyla hane halkının mal ve hizmet tüketimiyle ilgili verdikleri",
+    "İkinci bölüm makroekonomiyi kapsar",
+    "Bu bölüm, ekonomiyi bir bütün olarak ele alır ve makro denge çözümlemelerini inceler",
+    "Konular",
+    "Milli gelir, işsizlik, enflasyon, büyüme, gelir dağılımı, para ve maliye politikalarını içerir"
+   ],
+   "kod": "PDM2107"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-fiziksel-kimya",
+   "ad": "Fiziksel Kimya",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Fiziksel kimyanın temel kavramları",
+    "Ideal gaz, gazların kinetik teorisi",
+    "Gerçek gazlar",
+    "Dağılım fonksiyonları",
+    "Çarpışmalar, taşınma özellikleri",
+    "Termodinamiğin 1, ve 3, prensipleri",
+    "Isı, entalpi, entropy",
+    "Gibbs ve Helmholtz serbest enerjileri",
+    "Kimyasal potansiyel",
+    "Denge, faz dengeleri, çözeltiler",
+    "Koligatif özellikler",
+    "Reaksiyon hızı ifadeleri",
+    "Reaksiyon kinetiği, hız yasası",
+    "Galvanik ve elektrolitik piller"
+   ],
+   "kod": "PDM2108"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-general-geology",
+   "ad": "General Geology",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yeryuvarının genel özellikleri",
+    "Mineralller ve kristaller",
+    "Üç ana kaya grubunun tanımı",
+    "Sınıflaması ve özellikleri",
+    "Mağmatizma",
+    "Metamorfizma",
+    "Sedimentasyon",
+    "Tektonik deformasyon",
+    "Jeolojide zaman ve yaş",
+    "Levha tektoniği"
+   ],
+   "kod": "PDM2109"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-muhendisler-icin-python-ile-programlama",
+   "ad": "Mühendisler için Python ile Programlama",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM2110"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-rezervuar-kayac-ozellikleri",
+   "ad": "Rezervuar Kayaç özellikleri",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM2111"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-akiskanlar-mekanigi",
    "ad": "Akışkanlar Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, tanımlamalar, akışkan mekaniği ve hidrolik birimleri",
@@ -391,6 +704,41 @@
     "Türbin, pompa, vantilatör kompresör gibi akım makineleri"
    ],
    "kod": "PDM2201"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kavramlar, tanımlar ve temel esaslar",
+    "Saf maddelerin özellikleri",
+    "Termodinamiğin yasaları",
+    "Termodinamiğin yasaları",
+    "Gaz güç çevrimleri",
+    "Gaz güç çevrimleri",
+    "Buhar güç çevrimleri",
+    "Buharlı güç çevrimleri",
+    "Soğutma çevrimleri",
+    "Soğutma çevrimleri",
+    "Termodinamik bağıntılar",
+    "Karışımlar ve çözeltiler",
+    "Yanma",
+    "Yanma"
+   ],
+   "kod": "PDM2202"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-muhendislik-etigi",
+   "ad": "Mühendislik Etiği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [],
+   "kod": "PDM2203"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-kayac-ve-akiskan-ozellikleri",
@@ -416,7 +764,7 @@
     "Kayaç sıkıştırılabilirliği, örtü tabaka etkileri",
     "Rezervuarda doymuşluk dağılımları"
    ],
-   "kod": "PDM2202"
+   "kod": "PDM2204"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-mukavemet",
@@ -441,7 +789,7 @@
     "Burulma",
     "Burulma"
    ],
-   "kod": "PDM2203"
+   "kod": "PDM2205"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-is-sagligi-ve-guvenligi",
@@ -466,7 +814,7 @@
     "Türkiye'de İş Güvenliği Denetiminin Uygulanışı",
     "Türkiye'de İş Güvenliği Denetiminin Uygulanışı"
    ],
-   "kod": "PDM2204"
+   "kod": "PDM2206"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-petrol-ve-dogalgaz-jeolojisi",
@@ -476,57 +824,167 @@
    "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "PDM2205"
+   "kod": "PDM2207"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Yöntemler",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [],
+   "kod": "PDM2208"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-statik-ve-mukavemet",
+   "ad": "Statik ve Mukavemet",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM2209"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-muhendislik-matematigi-2",
+   "ad": "Mühendislik Matematiği II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diferansiyel denklemlere giriş ve temel kavramlar",
+    "Diferansiyel denklemlerin elde edilmesi",
+    "Değişkenlerine ayırma ve değişken dönüşümleri ile diferansiyel denklem çözümleri",
+    "Tam diferansiyel denklemler",
+    "Integral çarpanları ve tam diferansiyel hale getirme",
+    "Homojen ve Homojen yapılabilen diferansiyel denklemler",
+    "Bernoulli ve Riccati Denklemleri",
+    "Birinci mertebeden lineer diferansiyel denklemlerin çözümleri",
+    "Yüksek mertebeden diferansiyel denklemler",
+    "Yüksek mertebeden sabit katsayılı lineer diferansiyel denklemlerin homojen çözümleri",
+    "Yüksek mertebeden sabit katsayılı lineer diferansiyel denklemlerin non-homojen çözümü",
+    "Yüksek mertebeden sabit katsayılı lineer diferansiyel denklemlerin non-homojen çözümü",
+    "Yüksek mertebeden değişken katsayılı lineer diferansiyel denklemlerin çözümü: Euler-Cauchy Denklemi",
+    "Diferansiyel denklem sistemleri",
+    "Dönem sonu sınavı"
+   ],
+   "kod": "PDM2210"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-teknik-iletisim-ve-sunum-becerileri",
+   "ad": "Teknik İletişim ve Sunum Becerileri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Teknik İletişime Giriş: Mühendislikte iletişimin rolü ve türleri",
+    "Teknik Yazımda Temel Kurallar: Açıklık, sadelik, doğruluk ve dil bilgisi",
+    "Teknik Rapor Yapısı - I: Özet (Abstract), Giriş ve Amaç kısımlarının yazımı",
+    "Teknik Rapor Yapısı - II: Materyal, Metot, Bulgular ve Sonuç bölümleri",
+    "Görselleştirme: Mühendislik verilerinin (Sondaj logları, üretim grafikleri) tablo ve grafiklere dökülmesi",
+    "Kaynak Araştırma ve Atıf: Kütüphane veritabanları, intihal ve referans sistemleri (SPE, IEEE vb.)",
+    "Rapor Türleri: Fizibilite raporları, saha görev raporları ve staj defteri yazım teknikleri",
+    "Etkili Sunum Teknikleri - I: Hedef kitle analizi, sunum kurgusu ve hikayeleştirme",
+    "Etkili Sunum Teknikleri - II: Görsel tasarım ilkeleri (PowerPoint/Canva kullanımı), yazı tipi ve renk seçimi",
+    "Sözlü İletişim: Beden dili, ses tonu yönetimi, göz teması ve sahne hakimiyeti",
+    "Zor Durum Yönetimi: Soru-cevap bölümü yönetimi ve heyecan kontrolü",
+    "Öğrenci Sunumları (Uygulama)",
+    "Öğrenci Sunumları (Uygulama) ve Genel Değerlendirme"
+   ],
+   "kod": "PDM2211"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-yapisal-jeoloji",
+   "ad": "Yapısal Jeoloji",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sedimanter kaya kütlelerinde tabaka ve tabakalanma",
+    "Tabaka çeşitleri",
+    "Tabaka çeşitleri",
+    "Kıvrım ve kıvrımlanma çeşitleri",
+    "Fay ve oluşum mekanizması, fay çeşitleri",
+    "Tabaka-kıvrım ve fay ilişkileri",
+    "Levha tektoniği ve levha sınırlarında gelişen jeolojik olaylar",
+    "Earthquakes and their cause",
+    "Harita ve harita çeşitleri",
+    "Harita ve harita çeşitleri",
+    "Tabaka-kıvrım ve fay ilişkilerini topografik harita üzerinde gösterimi",
+    "Tabaka-kıvrım ve fay ilişkilerini topografik harita üzerinde gösterimi",
+    "Jeolojik Harita ve Kesit Yapımı ve yorumlanmaları",
+    "Jeolojik Harita ve Kesit Yapımı ve yorumlanmaları"
+   ],
+   "kod": "PDM2212"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-rock-properties",
+   "ad": "Rock Properties",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gözeneklilik",
+    "Geçirgenlik",
+    "Doygunluk ve sıkıştırılabilirlik",
+    "Kaya–akışkan etkileşimleri: ıslanabilirlik kavramı",
+    "Bağıl geçirgenlik ve kapiler basınç",
+    "Gözenekli ortamlarda akışkan akışı: tek fazlı ve çok fazlı akış için Darcy denklemi",
+    "Rezervuar kayalarının elektriksel",
+    "Isıl",
+    "Akustik ve ışınımsal özellikleri"
+   ],
+   "kod": "PDM2213"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-rezervuar-akiskan-ozellikleri",
+   "ad": "Rezervuar Akışkan Özellikleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM2214"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-sondaj-muhendisligi-1",
+   "ad": "Sondaj Mühendisliği I",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, Genel olarak sondaj mühendisliği, Döner Sondaj",
+    "Kule sistemleri, Açık deniz donanımları",
+    "Sondaj maliyeti analizi, Sondaj akışkanları",
+    "Sondaj akışkanları, Çimento ve çimentolama, Sondajın çevre etkisi",
+    "Sondaj hidroliği, Bouyancy",
+    "Kuyu kontrol operasyonları",
+    "Statik olmayan kuyu koşulları, Reolojik modeller, Rotasyonel viskometre, Boru ve anülüste laminer akış",
+    "Konili sondaj matkaplar, Matkap türleri, Mohr teorisi ve kayaç başarısızlık mekanizması",
+    "Matkap seçimi ve değerlendirmesi, Diş ve yatak aşınımı",
+    "Matkap çalışmasının sonlandırılması, İlerleme hızına etkiyen faktörler",
+    "Matkap operasyonu",
+    "Koruma borusu tasarımı, API koruma borusu performans özellikleri",
+    "Özel koruma borusu tasarım koşulları",
+    "Yönlü sondaj, Yön kontrolü"
+   ],
+   "kod": "PDM3101"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-olasilik-ve-istatistik",
    "ad": "Olasılık ve İstatistik",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 2,
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kümeler, Kombinatorik Metotlar, Binom Katsayıları",
-    "Örneklem Uzayı, Olay, Bir Olayın Olasılığı, Bazı Olasılık Kuralları",
-    "Koşullu Olasılık, Bağımsız Olaylar, Bayes Teoremi",
-    "Rassal Değişkenler, Kesikli Olasılık Dağılımı",
-    "Sürekli Rassal Değişkenler",
-    "Ortak Dağılımlar",
-    "Marjinal ve Koşullu Dağılımlar",
-    "Bir Rassal Değişkenin Matematiksel Beklentisi, Momentler",
-    "Chebyshev Teoremi, Moment Üreten Fonksiyonlar",
-    "Çarpım Momentleri, Koşullu Beklenti",
-    "Kesikli Düzgün Dağılım, Bernolli Dağılımı, Binom Dağılımı",
-    "Negatif Binom ve Geometrik Dağılımlar, Hipergeometrik Dağılım",
-    "Poisson Dağılımı, Düzgün Dağılım",
-    "Normal Dağılım, Binom Dağılımına Normal Yaklaşım, Poisson Dağılımına Normal Yaklaşım"
-   ],
-   "kod": "PDM2206"
-  },
-  {
-   "id": "petrol-ve-dogalgaz-muhendisligi-diferansiyel-denklemler",
-   "ad": "Diferansiyel Denklemler",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Diferansiyel Denklemlerin ,Tanımı ve Sınıflandırılması",
-    "Birinci Mertebe Diferansiyel Denklemler",
-    "Lineer Denklemler, İntegrasyon Çarpanları Metodu, Parametrelerin Değişimi Metodu",
-    "Bernoulli Diferansiyel Denklemi, Tam Diferansiyel Denklemler",
-    "Riccati Diferansiyel Denklemi",
-    "Yüksek Mertebe Lineer Diferansiyel Denklemler",
-    "Yüksek Mertebe Lineer Diferansiyel Denklemler",
-    "Belirsiz Katsayılar Yöntemi",
-    "Parametrelerin Değişimi (Sabitin Değişimi- Lagrange) Yöntemi",
-    "Bazı Özel İkinci Mertebe Diferansiyel Denklemleri",
-    "İkinci Mertebe Lineer Diferansiyel Denlemlerin Serilerle Çözümleri: Bir Adi Nokta Civarında Serilerle Çözüm",
-    "Birinci Mertebeden Lineer Diferansiyel Denklem Sistemleri: Yok etme ve Determinant Yöntemi",
-    "Laplace transformasyonu, Laplace Transformasyonu’nun Tanımı , Özellikleri",
-    "Ters (İnvers) Laplace Dönüşümü, Sabit Katsayılı Lineer Diferansiyel Denklemlerin Laplace Transformasyonu ile"
-   ],
-   "kod": "PDM2207"
+   "konuBasliklari": [],
+   "kod": "PDM3102"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-rezervuar-muhendisligi-1",
@@ -552,32 +1010,7 @@
     "Rezervuar Modelleme",
     "YIL SONU SINAVI"
    ],
-   "kod": "PDM3101"
-  },
-  {
-   "id": "petrol-ve-dogalgaz-muhendisligi-sondaj-muhendisligi-1",
-   "ad": "Sondaj Mühendisliği I",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, Genel olarak sondaj mühendisliği, Döner Sondaj",
-    "Kule sistemleri, Açık deniz donanımları",
-    "Sondaj maliyeti analizi, Sondaj akışkanları",
-    "Sondaj akışkanları, Çimento ve çimentolama, Sondajın çevre etkisi",
-    "Sondaj hidroliği, Bouyancy",
-    "Kuyu kontrol operasyonları",
-    "Statik olmayan kuyu koşulları, Reolojik modeller, Rotasyonel viskometre, Boru ve anülüste laminer akış",
-    "Konili sondaj matkaplar, Matkap türleri, Mohr teorisi ve kayaç başarısızlık mekanizması",
-    "Matkap seçimi ve değerlendirmesi, Diş ve yatak aşınımı",
-    "Matkap çalışmasının sonlandırılması, İlerleme hızına etkiyen faktörler",
-    "Matkap operasyonu",
-    "Koruma borusu tasarımı, API koruma borusu performans özellikleri",
-    "Özel koruma borusu tasarım koşulları",
-    "Yönlü sondaj, Yön kontrolü"
-   ],
-   "kod": "PDM3102"
+   "kod": "PDM3103"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-uretim-muhendisligi-1",
@@ -601,7 +1034,81 @@
     "Genel tekrar",
     "Dönem sonu değerlendirmesi"
    ],
-   "kod": "PDM3103"
+   "kod": "PDM3104"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-isi-transferi",
+   "ad": "Isı Transferi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Isı Transferinin Temel Kavramları",
+    "İletime Giriş",
+    "İletim Mekanizması, Isı İletim Denklemi",
+    "Düzlem, Silindirik ve Küresel Yüzeylerde Yatışkın (Kararlı, Sürekli) Hal Isı İletimi",
+    "Genişletilmiş Yüzeylerde Isı Aktarımı",
+    "Kanatlı Yüzeylerden Isı Aktarımı;Kanat Verimi",
+    "İki Boyutlu Isı İletimi",
+    "Şekil Faktörü",
+    "Zamana Bağlı Isı İletimi",
+    "Taşınımla Isı Transferi",
+    "Dairesel Silindirde Taşınımla Isı Transferi",
+    "Zorlanmış İç Taşınım",
+    "Isı Değiştiriciler",
+    "Radyasyonla ısı transferi"
+   ],
+   "kod": "PDM3105"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-muhendislikte-etik",
+   "ad": "Mühendislikte Etik",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersin genel tanımı",
+    "Mühendislik tarihi",
+    "Etik değerler ve değer yargısı",
+    "Mühendislik etik kodları, mühendislerin topluma, mesleklerine ve meslektaşlarına karşı sorumlulukları",
+    "Örnek mühendislik problemleri",
+    "Örnek mühendislik problemleri",
+    "Mühendislik etiği ile ilgili DVD sunumu",
+    "DVD sunumunun analizi",
+    "Örnek mühendislik problemleri",
+    "Sınıf içi grup çalışması",
+    "Ödevlerin sınıf içi tartışılması",
+    "Bilgisayar etiği",
+    "Ticaret etiği",
+    "Ticaret etiği"
+   ],
+   "kod": "PDM3106"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-isi-ve-kutle-transferi",
+   "ad": "Isı ve Kütle Transferi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Isı aktarımının temel kavramları, Termodinamikle olan ilişkisi. Isı aktarım mekanizmaları",
+    "Genel Isı İletim Denklemi. Başlangıç ve değişik türden sınır koşulları",
+    "Düzlemsel duvarlardan tek yönlü kararlı ısı iletimi",
+    "Silindirik ve küresel duvarlardan tek yönlü kararlı ısı iletimi",
+    "Taşınıma giriş: Genel ilkeler. Sınır tabaka analizi. Laminer ve türbülent akış",
+    "Kanallar içinde iç akışta taşınım. Teorik denklikler ve deneysel korelasyonlar",
+    "Kanallar içinde iç akışta taşınım. Teorik denklikler ve deneysel korelasyonlar",
+    "Dikey/Yatay levha ve borulardan doğal taşınım",
+    "Kütle transferine giriş",
+    "Kütle aktarımı, molekülsel ve kitlesel yayınım, çok bileşenli karışımlarda yayınım",
+    "Kütle aktarım katsayılarının hesaplanması",
+    "Turbulent difüzyon ile kütle aktarımı, boyutsuz sayılarla kütle aktarım korelasyonları ve kütle aktarım",
+    "Fazlararası kütle aktarımında denge ve direnç kavramı"
+   ],
+   "kod": "PDM3107"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-rezervuar-muhendisligi-2",
@@ -647,6 +1154,76 @@
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
    "kod": "PDM3203"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-kuyu-loglama-ve-formasyon-degerlendirme",
+   "ad": "Kuyu Loglama ve Formasyon Değerlendirme",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM3204"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-petrol-ve-dogalgaz-tasarim",
+   "ad": "Petrol ve Doğalgaz Tasarım I",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş - Litolojik Değerlendirme",
+    "Koruma borusu indirme derinliklerinin belirlenmesi",
+    "Koruma borusu ve matkap çaplarının tespiti",
+    "Sondaj dizisi, elemanları ve sınıflandırılması",
+    "Dizi elemanları üzerine etkiyen eksenel ve basınç ilişkili gerilmeler",
+    "Dizi elemanları üzerine etkiyen burkulma, bükülme ve yorulmadan kaynaklı gerilmeler",
+    "Stabilizer tasarımı",
+    "Sadece eksensel gerilimin dikkate alındığı sondaj dizisi tasarımı",
+    "Basınç ilişkili gerilimin hesaba katıldığı dizi tasarımı",
+    "Burkulmanın hesaba katıldığı sondaj dizisi tasarımı",
+    "Bükülmenin hesaba katıldığı sondaj dizisi tasarımı",
+    "Matkap seçimi ve planlaması",
+    "Kule seçimi ve planlaması",
+    "Hidrolik tasarım"
+   ],
+   "kod": "PDM3205"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-tasinim-olaylari",
+   "ad": "Taşınım Olayları",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM3206"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-uretim-muhendisligi-ve-yuzey-tesisleri",
+   "ad": "Üretim Mühendisliği ve Yüzey Tesisleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Üretim mühendisliğinin temel ilkeleri ve üretim dizgelerinin ana ögeleri",
+    "Yüzey donanımları: gaz/petrol/su ayırma yöntemleri",
+    "Ayırıcılar",
+    "Üretilen petrol ve doğal gazın yüzeyde arıtımı",
+    "Yapay kaldırma yöntemleri",
+    "Rezervuar davranışı: gözenekli ortamda akış",
+    "Üretkenlik katsayısı",
+    "Vogel yöntemi ve akış verimi, Fetkovitch yöntemi",
+    "Gelecekteki rezervuar davranışını kestirme yöntemleri",
+    "Boru akışının temel ilkeleri, çok fazlı akış",
+    "Çok fazlı akışta basınç düşümü hesapları",
+    "Farklı kuyu biçimleri için boru tasarımı",
+    "Kuyu başı ve kısma aygıtı davranışını kestirme yöntemleri",
+    "Temel üretim düşüş eğrisi çözümlemesi"
+   ],
+   "kod": "PDM3207"
   },
   {
    "id": "petrol-ve-dogalgaz-muhendisligi-dogalgaz-muhendisligi",
@@ -721,6 +1298,162 @@
     "Hatlarda gözlemlene riskler ve çözümleri"
    ],
    "kod": "PDM4103"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-petrol-ve-dogal-gaz-ekonomisi",
+   "ad": "Petrol ve Doğal Gaz Ekonomisi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM4104"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-petrol-ve-dogalgaz-tasarimi-2",
+   "ad": "Petrol ve Doğalgaz Tasarımı II",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş - Litolojik değerlendirme",
+    "Koruma borusu indirme derinliklerinin belirlenmesi",
+    "Koruma borusu sınıflandırılması ve performans özellikleri",
+    "Koruma borusu üzerine etkiyen eksenel kuvvetler",
+    "Koruma borusu üzerine etkiyen iç ve dış basınçlar kuvvetler",
+    "Koruma borusu tasarım parametreleri",
+    "Yüzey koruma borusu tasarımı",
+    "Ara koruma borusu tasarımı",
+    "Üretim koruma borusu tasarımı",
+    "Üretim borusu tasarımı",
+    "Muhafaza boruları tasarım özeti",
+    "Çimentolama ekipmanları ve seçim kriterleri",
+    "Çimentolama tasarımı",
+    "Maliyet analizi"
+   ],
+   "kod": "PDM4105"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-kuyu-tamamlama-ve-tasarimi",
+   "ad": "Kuyu Tamamlama ve Tasarımı",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kuyu Tamamlama Operasyonları Ve Kuyu Değerlendirme",
+    "Packerların tanımı, türleri ve operasyonlarda kullanımlarına göre sınıflamaları",
+    "Perforasyon",
+    "Perforasyon Hesaplamaları",
+    "Perforasyon Hesaplamaları",
+    "Asitleme",
+    "Kuyu tamamlama ve tasarımında kullanılan malzemeler",
+    "Hidrolik Çatlatma",
+    "Hidrolik Çatlatma Hesaplamaları",
+    "Çimentolama Operasyonları",
+    "Tahlisiye ve Tahlisiye elamanları",
+    "Kuyu tamamlamada kullanılan kuyu logları",
+    "Jeotermal kuyularda yapılan kuyu testleri",
+    "Kum Kontrolü"
+   ],
+   "kod": "PDM4106"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-muhendislikte-istatiksel-yontemler",
+   "ad": "Mühendislikte İstatiksel Yöntemler",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İstatistikte temel kavramlar",
+    "Verilerin organize edilmesi ve sunulması",
+    "Ortalama Ölçüleri",
+    "Dağılma ve Değişkenlik ölçüleri",
+    "Tahminler",
+    "Z dağılışı ile Tahminler",
+    "T dağılışı ile Tahminler",
+    "Olasılık Teorisi ve İhtimal Bölünmeleri",
+    "Olasılık Teorisi ve İhtimal Bölünmeleri",
+    "Hipotez testleri",
+    "Hipotez Testi",
+    "Hipotez testleri",
+    "Regresyon Analizi",
+    "Korelasyon Analizi"
+   ],
+   "kod": "PDM4107"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-enhanced-oil-recovery",
+   "ad": "Enhanced Oil Recovery",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Geliştirilmiş petrol geri kazanımı (EOR) yöntemlerine giriş ve sınıflandırılması",
+    "EOR’un gerekliliği ve dünyadaki kullanımı",
+    "Islanabilirlik, kapiler basınç, artık faz doygunlukları, bağıl geçirgenlik, hareketlilik oranı",
+    "Gözenekli ortamlarda ıslatıcı ve ıslatıcı olmayan fazların tutulma mekanizmaları",
+    "Gözenekli ortamlarda iki fazlı akış, kesirsel akış, Buckley‑Leverett denklemi, Welge çözümü",
+    "Alan süpürme verimliliği ve viskoz parmaklanma",
+    "Enjeksiyon desenleri",
+    "Performans tahmin hesaplamaları",
+    "Üçlü faz diyagramları ve çözücü yöntemleri",
+    "Termal ve kimyasal yöntemler",
+    "EOR için tarama kriterleri"
+   ],
+   "kod": "PDM4108"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-formasyon-degerlendirmesi",
+   "ad": "Formasyon Değerlendirmesi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM4109"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-yoneylem-arastirmasi",
+   "ad": "Yöneylem Araştırması",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM4110"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-jeotermal-muhendisligi",
+   "ad": "Jeotermal Mühendisliği",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "PDM4201"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-petroluem-natural-gas-eco",
+   "ad": "Petroluem& Natural Gas Eco.",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Petrol ve doğal gaz ekonomisine genel bakış ve temel kavramlar",
+    "Karlılık ölçüm yöntemleri",
+    "Risk ve belirsizliğin tanımı",
+    "Karar çözümlemesi, karar ağacı çözümlemesi ve beklenen parasal değerin değerlendirilmesi",
+    "Olasılığın temel ilkeleri: olasılık dağılımları, ikili, çoklu ve üstgeometrik dağılımlar",
+    "Petrol ve doğal gaz aramacılığında risk çözümleme yöntemleri",
+    "Keşfedilmiş sahalarda değerleme",
+    "Belirsizlik altında riskli yatırımların değerlendirilmesi"
+   ],
+   "kod": "PDM4202"
   }
  ]
 }

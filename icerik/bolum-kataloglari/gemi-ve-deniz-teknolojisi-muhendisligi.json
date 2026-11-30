@@ -1,0 +1,557 @@
+{
+ "bolum": "gemi-ve-deniz-teknolojisi-muhendisligi",
+ "okulSayisi": 1,
+ "kaynaklar": [
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Gemi ve Deniz Teknolojisi Mühendisliği Lisans Programı 2026-2027 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/2685"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "matematik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 1
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-gemi-deniz-teknolojisi-muhendisligi-giris-etik",
+   "ad": "Gemi&Deniz Teknolojisi Mühendisliği Giriş&Etik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi yapımının tarihçesi ve gemilerin genel tanımı gemilerin sınıflandırılması ve geometrik özellikleri",
+    "Açıkdeniz sondaj ve üretim sistemleri ve araştırma platformları",
+    "Hidrostatik",
+    "Stabilite",
+    "Direnç",
+    "Sevk",
+    "Denizcilik ve manevra hesaplarının tanıtımı",
+    "Mühendislik etiğine giriş",
+    "Mühendislik sorumluluğu"
+   ],
+   "kod": "GDT1101"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "GDT1102"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-introduction-to-prog-language",
+   "ad": "Introduction to Prog. Language(PYTHON)",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT1103"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-economics",
+   "ad": "Economics",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders ekonomideki temel kavramları incelemektedir",
+    "İlk bölüm mikro ekonomiyi kapsar",
+    "Bu bölüm, piyasaların nasıl çalıştığını inceler",
+    "Firmaların üretim ve fiyatlama kararlarıyla hane halkının mal ve hizmet tüketimiyle ilgili verdikleri",
+    "İkinci bölüm makroekonomiyi kapsar",
+    "Bu bölüm, ekonomiyi bir bütün olarak ele alır ve makro denge çözümlemelerini inceler",
+    "Konular",
+    "Milli gelir, işsizlik, enflasyon, büyüme, gelir dağılımı, para ve maliye politikalarını içerir"
+   ],
+   "kod": "GDT1201"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
+   ],
+   "kod": "GDT1202"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-statik",
+   "ad": "Statik",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT1203"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Matrisler ve Lineer Denklem Sistemleri",
+    "Vektör uzayları",
+    "Özdeğerler ve Özvektörler",
+    "Birinci Mertebeden Diferansiyel Denklemler",
+    "Yüksek Mertebeden Lineer Diferansiyel Denklemler",
+    "Laplace Dönüşümleri",
+    "Birinci Mertebeden Lineer Diferansiyel Denklem Sistemleri"
+   ],
+   "kod": "GDT2101"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-dinamik",
+   "ad": "Dinamik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT2102"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT2103"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Yöntemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT2104"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-mukavemet",
+   "ad": "Mukavemet",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT2105"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT2201"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT2202"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-data-analysis-for-marine-applications",
+   "ad": "Data Analysis for Marine Applications",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Çeşitli denizcilik/okyanus veri kaynakları türleri",
+    "Veri kümelerinin belirlenmesi ve elde edilmesi",
+    "Ön işleme ve görselleştirme",
+    "Denizcilik veri analitiği",
+    "Denizcilik büyük verisi",
+    "Veri yönetimi",
+    "Veri kümelerine fiziksel kavrayış ve matematiksel analizin uygulanması",
+    "Temel istatistiksel analiz",
+    "Nicel bulguların aktarılması",
+    "Veri hikâye anlatımı"
+   ],
+   "kod": "GDT2203"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT2204"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-elektrik-elektronik-muhendisliginin-temelleri",
+   "ad": "ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİNİN TEMELLERİ",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT2205"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-wave-mechanics",
+   "ad": "Wave Mechanics",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Derin ve sığ su dalga teorileri",
+    "Dalga zerreciklerinin kinematiği",
+    "Lineer olmayan dalga teorileri",
+    "Farklı dalga teorilerinin geçerlilik domenleri",
+    "Dalga kırılma mekaniği",
+    "Refraksiyon",
+    "Difraksiyon ve Yansıma",
+    "Tek yönlü dalga spektrumu",
+    "Tek yönlü dalga spektrum formülleri",
+    "Çok yönlü dalga spektrumu",
+    "Dalga İstatistiği",
+    "Dalga yükseklik ve periyod dağılım diyagramları",
+    "Spektra formülasyonu ve dağılım diyagramları yardımıyla kısa ve uzun dönem dizayn dalga yüksekliği hesabı"
+   ],
+   "kod": "GDT3101"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-artificial-intelligence-in-marine-technology",
+   "ad": "Artificial Intelligence in Marine Technology",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GDT3102"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-marine-structural-engineering",
+   "ad": "Marine Structural Engineering",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Gemi ve açık deniz yapılarının yapısal tasarım",
+    "Boyutlandırma ve analiz süreçlerini bütüncül olarak ele alır",
+    "Yapısal eleman tipleri ve tasarım ilkeleri ile başlanarak klas kuralları çerçevesinde boyutlandırma",
+    "Orta kesit tasarımı ve üretim/konstrüksiyon tasarımı incelenir",
+    "Sonlu elemanlar yöntemi uygulamaları ile yapıları statik",
+    "Stabilite",
+    "Titreşim perspektifiyle analizi gösterilir",
+    "Uzay çerçeve analizleri ile yapısal davranışın temelleri somutlaştırılır"
+   ],
+   "kod": "GDT3103"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-sensor-systems-for-marine-applications",
+   "ad": "Sensor Systems for Marine Applications",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Gemi mühendisliğinde kullanılan algılayıcı sistemlerinin temel prensiplerini",
+    "Çalışma mekanizmalarını ve uygulamalarını tanıtır",
+    "Mekanik, termal",
+    "Akış, optik",
+    "Elektromanyetik, kimyasal",
+    "Biyolojik algılayıcılar ile radar",
+    "LiDAR ve giyilebilir cihazlar gibi ileri algılayıcı teknolojileri ele alınır",
+    "Gürültü, belirsizlik",
+    "Kalibrasyon",
+    "Algılayıcı füzyonu ve algılayıcı teknolojilerindeki gelecek eğilimler konuları işlenir",
+    "Ders, robotik",
+    "Otonom sistemler, sağlık",
+    "Çevresel izleme ve endüstriyel otomasyon gibi alanlarda hem teorik bilgi hem de pratik uygulamaları vurgular"
+   ],
+   "kod": "GDT3104"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-marine-propulsion",
+   "ad": "Marine Propulsion",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi direncini etkileyen boyutsuz sayılar",
+    "Benzerlik ve model teorisi",
+    "Gemi direncinin bileşenleri",
+    "Froude ve Hughes yaklaşımları",
+    "Model deneyleriyle gemi direnci hesabı",
+    "Ampirik yöntemlerle direnç tahmini",
+    "Sevk sistemlerine giriş",
+    "Pervane geometrisi",
+    "Açık su pervane performansı",
+    "Gemi-pervane etkileşimi, İz katsayısı",
+    "İtme azalması katsayısı",
+    "Özitme kavramı",
+    "Gemilerde güç ve verim hesabı",
+    "Kavitasyon, Pervane gürültüsü"
+   ],
+   "kod": "GDT3105"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-hydrostatics-of-marine-vehic",
+   "ad": "Hydrostatics of Marine Vehic.",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi geometrisi",
+    "Alan",
+    "Hacim",
+    "Ağırlık merkezi hesapları",
+    "Alan ve hacim merkezleri hesapları",
+    "Hidrostatik hesaplar ve eğrileri",
+    "Başlangıç stabilitesi",
+    "Ağırlık değişiminin etkileri"
+   ],
+   "kod": "GDT3106"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-marine-energy-conversion-systems",
+   "ad": "Marine Energy Conversion Systems",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Deniz yenilenebilir enerji dönüşüm sistemlerine kapsamlı bir giriş sunmakta olup özellikle dalga ve deniz",
+    "Öğrenciler",
+    "Dalga enerjisinin soğurulmasını yöneten hidrodinamik prensipleri",
+    "Dalga enerjisi dönüştürücülerinin (WEC) sınıflandırılmasını ve çalışma prensiplerini",
+    "Ayrıca deniz akıntısı enerjisi cihazlarının temel işleyişini öğrenirler",
+    "Ders kapsamında enerji dönüşüm zincirinin tüm aşamaları ele alınmakta",
+    "Güç Çekme (Power Take-Off",
+    "PTO) sistemleri",
+    "Elektromekanik enerji dönüşümü ve enerji yakalamayı en üst düzeye çıkarmaya yönelik kontrol stratejileri",
+    "Ayrıca şebeke entegrasyonu",
+    "Kısa süreli enerji depolama uygulamaları ve deniz enerjisi teknolojilerinin zorlu açık deniz koşullarında",
+    "Ders",
+    "Öğrencilere sürdürülebilir deniz enerjisi sistemlerini analiz edebilmek ve bu sistemlerin geliştirilmesine"
+   ],
+   "kod": "GDT3201"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-hydrodynamics-of-marine-vehicles",
+   "ad": "Hydrodynamics of Marine Vehicles",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders, çevresel yüklerin etkisi altındaki gemi ve açık deniz yapılarının hidrodinamik davranışlarını ve",
+    "Ders, temel akışkanlar mekaniği ilkeleri ile ileri düzey deniz araçları dinamiği arasında akademik bir köprü",
+    "Bu çerçevede ders, deniz yapılarının hidrodinamik davranışını yapı ve dalga parametreleriyle ilişkilendirerek",
+    "Narin elemanlar ve kompakt cisimler için farklı hidrodinamik yaklaşımların kullanımını tanıtmaktadır",
+    "Narin elemanlara etki eden dalga kaynaklı kuvvetler Morison denklemi ile değerlendirilirken",
+    "Ek kütle, sönüm ve geri çağırıcı kuvvetlerin hareket üzerindeki etkileri dikkate alınarak hareket",
+    "Düzensiz denizlerde dalga spektrumları ve RAO kullanılarak gemi hareketlerine ait tepki spektrumları",
+    "Gemi hareketlerinin daha ileri düzeyde incelenmesi kapsamında global ve lokal koordinat sistemleri",
+    "Gemi sevk sistemleri ile dinamik entegrasyonu",
+    "Standart manevra testleri ITTC önerileri, IMO ve STANAG kuralları çerçevesinde incelenmekte",
+    "Uluslararası sevk, manevra ve emniyet regülasyonları detaylıca ele alınmaktadır"
+   ],
+   "kod": "GDT3202"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-marine-design",
+   "ad": "Marine Design",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi üretim pazar araştırması",
+    "Deniz araçlarının genel tasarım özellikleri",
+    "Gemi tasarım prensipleri",
+    "Gemi tasarım yöntemleri",
+    "Sistematik ve parametrik analizler",
+    "Ana gemi kategorileri için temel tasarım prosedürü",
+    "Ana boyutların ve tekne formu parametrelerinin seçimi",
+    "Borda ve ağırlık hesaplamaları",
+    "Tekne formu tasarımı",
+    "Gemi inşaatı çizimleri ve planları",
+    "Güç tahmini, güvenlik ve çevre yönetmelikleri",
+    "Inşa maliyetlerinin tahmini",
+    "Açık deniz yapılarının tasarımı",
+    "Açık deniz enerji yapıları"
+   ],
+   "kod": "GDT3203"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-oceanography",
+   "ad": "Oceanography",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Genel fiziksel kavramlar (yoğunluk, basınç, kaldırma kuvveti, Reynolds sayısı)",
+    "Su ve deniz suyunun kimyası",
+    "Deniz suyunun termodinamik özellikleri (sıcaklık, tuzluluk, yoğunluk)",
+    "Su, tuz, ısı bütçesi",
+    "Okyanus dalgası modellemesi ve biyokimyasal döngüler",
+    "Jeostrofik akıntılar",
+    "Sualtı akustiği, akustik algılama ve sonar sistemleri",
+    "Okyanus rengi uzaktan algılama",
+    "Deniz sedimenti, Deniz yaşamı ve deniz ortamı",
+    "Biyolojik verimlilik ve enerji transferi",
+    "Deniz çiftçiliği, Deniz kirliliği",
+    "Okyanus veri analizi (metocean verileri)",
+    "Hidrografik araştırma",
+    "Karbon yakalama teknolojisi, Dijital ikiz"
+   ],
+   "kod": "GDT3204"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-stability-of-marine-vehicles",
+   "ad": "Stability of Marine Vehicles",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Alan, hacim,ağırlık merkezi hesapları, Başlangıç stabilitesi",
+    "Ağırlık değişiminin etkileri",
+    "Büyük açılarda stabilite",
+    "Serbest yüzey etkileri",
+    "Meyil testi",
+    "Dinamik stabilite",
+    "Dalgalarda ve karaya oturmada stabilite",
+    "Stabilite kriterleri",
+    "Boyuna stabilite ve trim",
+    "Yaralanma hesapları",
+    "Uluslararası bölmeleme kuralları",
+    "Denize indirme hesapları",
+    "Statik, dinamik ve basınç hesapları"
+   ],
+   "kod": "GDT3205"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-deniz-ve-is-hukuku",
+   "ad": "Deniz ve İş Hukuku",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hukukun dalları, kaynakları",
+    "Deniz Özel Hukuku ve Deniz Kamu Hukukunun dalları, kaynakları, tarihsel gelişimi, özellikleri",
+    "Deniz Devletler Hukukuna ilişkin önemli milletlerarası antlaşmalar",
+    "İç sular, karasuları, bitişik bölge, kıta sahanlığı, münhasır ekonomik bölge tanımları, özellikleri",
+    "Türk Boğazlarının hukuki statüsü, Montrö Boğazlar Sözleşmesi 1936, Deniz kirliliği, önemi, ilgili mevzuat",
+    "Denizcilik alanında önemli milletlerarası kuruluşlar, IMO ve IMO’nun temel konvansiyonları",
+    "Genel hukukta, borç, sorumluluk, kusur, Gemi İnşa veya deniz teknolojisi mühendisinin uzman sorumluluğu",
+    "Gemi, denize ve yola elverişlilik, Bağlama limanı, sicili, Kaptan, tanımı, görev ve yetkileri, sorumluluğu",
+    "Donatan, gemi ve işletme müteahhidi, donatma iştiraki, Donatanın sorumluluğu",
+    "Deniz ticareti sözleşmeleri (kira –zaman carter -navlun sözleşmeleri)",
+    "Taşıyanın hakları ve sorumluluğu, Deniz kazaları, çatma, kurtarma ve yardım, müşterek avarya",
+    "Türk İş Hukuku ve Türk Deniz İş hukukun Kaynakları, Deniz İş Hukukunda Milletlerarası Konvansiyonlar",
+    "İş Sözleşmeleri Türk Deniz İş Kanunu kapsamında, gemi, gemiadamı, sözleşmenin kurulması",
+    "Milletlerarası Çalışma Örgütü (ILO) Standartları ILO 2006 Deniz İş Konvansiyonu"
+   ],
+   "kod": "GDT4101"
+  },
+  {
+   "id": "gemi-ve-deniz-teknolojisi-muhendisligi-mechanics-of-mooring-lines",
+   "ad": "Mechanics of Mooring Lines",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Demirleme halatlarının statiği: esneklik dikkate alınmaksızın demirleme halatları",
+    "Çok-ayaklı sistemlerin statiği",
+    "Demirleme halatlarının dinamiği: sürekli bir ortam olarak demirleme halatları",
+    "Yay-kütle sistemi olarak demirleme halatları",
+    "Şamandra sistemleri",
+    "Çeşitleri",
+    "Dizayn ve bileşenleri: şamandra sistemleri dizaynı",
+    "Çevresel problemler ve iyileştirici önlemler"
+   ],
+   "kod": "GDT4102"
+  }
+ ]
+}

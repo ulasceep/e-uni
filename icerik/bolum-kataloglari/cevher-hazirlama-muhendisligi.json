@@ -1,0 +1,739 @@
+{
+ "bolum": "cevher-hazirlama-muhendisligi",
+ "okulSayisi": 1,
+ "kaynaklar": [
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Cevher Hazırlama Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1479"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "matematik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 1
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "CHM1101"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-introduction-to-prog-language",
+   "ad": "Introduction to Prog. Language(PYTHON)",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "CHM1102"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-cevher-hazirlama-muhendisligi-giris-ve-etik",
+   "ad": "Cevher Hazırlama Mühendisliği Giriş ve Etik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Cevher ve kömür hazırlama işlemler hakkında genel bilgiler verilecektir",
+    "Bu kapsamda verilecek ana başlıklar: Cevher ve kömür hazırlamanın tanımı",
+    "Yeri ve tarihçesi, Cevher karekterizasyonu ve önemi, Cevher hazırlama",
+    "Fiziksel zenginleştirme, flotasyon, kimyasal zenginleştirme yöntemleri, katı/sıvı ayırımı",
+    "Cevher ve kömür hazırlama tesislerinin tasarımı ve tesislerden örnekler.Felsefe ve etik kavramları",
+    "Genel ahlak ilkeleri, İnsan hakları, Ahlak felsefesinin temel kavramları, Etik teorileri",
+    "Mühendislik etiğinin tarihsel gelişimi",
+    "Mühendislik etiği kodları, tasarımda mühendislik etiği",
+    "Mühendislik mesleğinde seçim ve etik",
+    "Mühendislik etiği ilkeleri.Mühendislik alanlarında etik",
+    "Kurum etiği, Yöneticilik etiği, Etik ve küreselleşme",
+    "Mühendislikte dürüstlük ve sorumluluk, Ürün sorumluluğu",
+    "Mühendislikte bilgilendirerek kabul etme, Anlaşmazlıkların çözümüne etik yaklaşımlar",
+    "Uzlaşma, Görüşme stratejileri, Mühendislik ve çevre"
+   ],
+   "kod": "CHM1103"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
+   ],
+   "kod": "CHM1201"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-teknik-resim",
+   "ad": "Teknik Resim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "CHM1202"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-mineraloji-ve-petrografi",
+   "ad": "Mineraloji ve Petrografi",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "CHM1203"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Mühendislik öğrencilerine temel istatistiksel kavramları ve veri analizi yöntemlerini kazandırmayı",
+    "Öğrenciler betimsel istatistik",
+    "Olasılık teorisi",
+    "Olasılık dağılımları (kesikli ve sürekli)",
+    "Merkezi Limit Teoremi",
+    "Örnekleme dağılımları",
+    "Korelasyon ve regresyon analizi ile hipotez testleri konularını öğrenir",
+    "Ders",
+    "Veri görselleştirme teknikleri ve istatistiksel sonuçların yorumlanması becerilerini de kapsamaktadır"
+   ],
+   "kod": "CHM1204"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Matrisler ve Lineer Denklem Sistemleri",
+    "Vektör uzayları",
+    "Özdeğerler ve Özvektörler",
+    "Birinci Mertebeden Diferansiyel Denklemler",
+    "Yüksek Mertebeden Lineer Diferansiyel Denklemler",
+    "Laplace Dönüşümleri",
+    "Birinci Mertebeden Lineer Diferensiyel Denklem Sistemleri"
+   ],
+   "kod": "CHM2101"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "CHM2102"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-surface-and-colloid-chemistry",
+   "ad": "Surface and Kolloid Chemistry",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Flotasyon prosesinde yüzey ve kolloid kimyasının rolünü ayrıntılı olarak ele alır",
+    "Çözelti kimyası",
+    "Mineral tanelerinin elektrokinetik özellikleri",
+    "Su ortamındaki kolloidal davranışları ve flotasyonda kullanılan reaktiflerin yüzey aktif özellikleri ile bu",
+    "Ayrıca",
+    "Susuzlandırma prosesleri ve bunun alt aşamaları olan koagülasyon ve flokülasyonun anlaşılması amacıyla"
+   ],
+   "kod": "CHM2103"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-zenginlestirme-oncesi-hazirlama-islemleri",
+   "ad": "Zenginleştirme Öncesi Hazırlama İşlemleri",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Cevher hazırlamaya giriş, tanımlar, boyut küçültmenin tanımı, amaçları, sınıflandırılması",
+    "Boyut küçültme oranı ve harcanan enerji hesapları",
+    "Kırma, tanımı, kırıcıların sınıflandırılması, çeneli (tek ve çift dayanak kollu)",
+    "Konili (kısa ve uzun başlıklı, symons), merdaneli, çekiçli kırıcılar ve özellikleri, kırma devrelerinin (açık",
+    "Kapalı) oluşturulması ve hesaplamalar, öğütme, değirmenlerin sınıflandırılması",
+    "Otojen, yarı otojen, çubuklu, çakıllı, bilyalı değirmenler ve özellikleri",
+    "Değirmen parametrelerine ilişkin hesaplamalar, öğütme devre tertipleri ve hesaplamaları",
+    "Boyut küçültme ve sınıflandırma ünitelerinde yeni gelişmeler",
+    "Endüstriyel örnekler, eleme, tanımı, sınıflandırması, laboratuvar tipi eleme",
+    "Boyut dağılımı çizelgesi hesaplamaları ve boyut dağılım eğrilerinin çizimi",
+    "Gaudin-Schumann fonksiyonu ve kullanımı, endüstriyel eleme, tanımı",
+    "Elek çeşitleri ve çalışma prensipleri ve hesaplamalar, klasifikasyon tanımı",
+    "Tanelerin akışkan ortam içindeki hareketleri ve boyuta göre ayırma prensipleri, mekanik klasifikatörler",
+    "Siklonlar, havalı ayırıcılar, çeşitleri, çalışma koşulları, pülp hesapları, dönem seminerleri"
+   ],
+   "kod": "CHM2104"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-introduction-to-sci-engineering-computer",
+   "ad": "Introduction to Sci& Engineering Computer (MATLAB)",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "CHM2105"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-tanecik-teknolojisi",
+   "ad": "Tanecik Teknolojisi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tane tanımı ve özellikleri",
+    "Taneli sistemlerin özellikleri",
+    "Tanelerin şekilleri",
+    "Şekil fonksiyonları",
+    "Tane Boyutu ve boyut dağılımları",
+    "Tane boyutu ölçüm yöntemleri",
+    "Boyut dağılım fonksiyonları",
+    "Ortalama boyutlar",
+    "Tanelerin ve taneli sistemin yoğunluğu",
+    "Tane yüzey alanı ölçüm yöntemleri",
+    "Tane sistemlerinin akışkan ortam içindeki hareketleri"
+   ],
+   "kod": "CHM2201"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Yöntemler",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "CHM2202"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-fiziksel-zenginlestirme-yontemleri",
+   "ad": "Fiziksel Zenginleştirme Yöntemleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Cevher zenginleştirmenin tanımı ve önemi",
+    "Uygulama amacı ve uygulama alanları",
+    "Zenginleştirmede yararlanılan mineral özellikleri",
+    "Zenginleştirme yöntemleri ve yöntem seçimi",
+    "Temel zenginleştirme devre tertipleri",
+    "Zenginleştirme sonuçlarının değerlendirilmesi",
+    "Tane serbestleşmesi",
+    "Boyuta göre sınıflandırma ile zenginleştirme",
+    "Ayıklama ile zenginleştirme",
+    "Tanelerin akışkan ortamlardaki hareketlerinin gravitedeki önemi",
+    "Ağır ortam ile zenginleştirme yöntemleri",
+    "Jig ile zenginleştirme",
+    "Tabaka halinde akış ile zenginleştirme ve santrifüjlü ayırıcılar",
+    "Manyetik ayırma, elektrostatik ayırma"
+   ],
+   "kod": "CHM2203"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-proses-mineralojisi",
+   "ad": "Proses Mineralojisi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Numune alma prensipleri",
+    "Mikroskop numunelerinin hazırlanması",
+    "Mineral ve mineral özelliklerinin tespiti ve zenginleştirme açısından önemi",
+    "Serbestleşme boyutunun tespiti",
+    "Mineral özelliklerinin proses planlanması ve tesis performansı açısından önemi",
+    "Minerallerde izlenen ayrışma şekilleri ve zenginleştirmeye etkisi"
+   ],
+   "kod": "CHM2204"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-cevher-hazirlama-akiskanlar-mekanigi",
+   "ad": "Cevher Hazırlama Akışkanlar Mekaniği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Akışkanlar mekaniğine giriş ve temel kavramlar",
+    "Birim sistemleri, boyut analizi, Hidrostatik",
+    "Bir noktada basınç",
+    "Basınç kuvvetlerinin hesabı, kaldırma kuvveti",
+    "Yüzen cisimlerde statik denge ve askıda katı statik denge",
+    "Katı cisim hareketi yapan akışkanlar",
+    "Silindirik bir kapta dönme",
+    "Akışkanların kinematiği",
+    "Viskozite, sıvıların viskozitesi, Viskoz hareket",
+    "Newtoniyen ve Newtoniyen olmayan akışkanlar",
+    "Reolojiye giriş",
+    "Bir boyutlu akımların hareket denklemleri ve enerji analizi (süreklilik",
+    "Enerji ve momentum), Sınır tabakası kavramı",
+    "Akışkanların taşınması ve ölçümü"
+   ],
+   "kod": "CHM2205"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-statik-ve-mukavemet",
+   "ad": "Statik ve Mukavemet",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "CHM2206"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-cevher-hazirlama-tesis-otomasyonu",
+   "ad": "Cevher Hazırlama Tesis Otomasyonu",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Cevher zenginleştirme tesislerinde otomasyonun tanımı ve önemi",
+    "Uygulama amacı ve uygulama alanları",
+    "Cevher hazırlama tesislerinde kullanılan Saha Ekipmanlarının ve ölçüm yöntemlerinin tanıtılmas",
+    "Akış ölçerler",
+    "Seviye ölçerler",
+    "Basınç ölçerler",
+    "Ağırlık ölçerler",
+    "Sıcaklık ölçerler",
+    "Strain gaugeler",
+    "PLC kartları",
+    "SCADA programı",
+    "Tesis otomasyon Örnekleri"
+   ],
+   "kod": "CHM3101"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-komur-hazirlama",
+   "ad": "Kömür Hazırlama",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kömürün tanımı ve özellikleri",
+    "Kömür özelliklerinin tüketimdeki yeri ve Türk kömürleri",
+    "Taş kömürleri, linyit",
+    "Artıkların kullanımı, Kömürde numune alma",
+    "Kömür hazırlama, yıkama eğrileri",
+    "M-eğrisi, Kırma, eleme",
+    "Kömürün yaş olarak zenginleştirilmesi",
+    "Kömürde kuru zenginleştirme",
+    "Kömürde kükürt miktarının düşürülmesi",
+    "Kömürde rutubet miktarının azaltılması",
+    "Kömür hazırlamada yardımcı işlemler",
+    "Kömür yıkama tesislerinde proses değerlendirme yöntemleri",
+    "Kömür analiz yöntemleri",
+    "Toz kömür değerlendirme teknikleri ve kömür teknolojileri hakkında öğrencileri bilgilendirmek"
+   ],
+   "kod": "CHM3102"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-metallurgy-1",
+   "ad": "Metallurgy",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Metalürjinin tanımı ve sınıflandırılması",
+    "Cevher hazırlama ve zenginleştirme proseslerinin özeti",
+    "Aglomerasyon (nodülizasyon",
+    "Briketleme",
+    "Sinterleme",
+    "Peletleme)",
+    "Pirometalurjinin tanımı ve sınıflandırılması",
+    "Kurutma, kalsinasyon",
+    "Kavurma",
+    "Ergitme ve ateşle rafinasyon",
+    "Demir ve çelik üretimi",
+    "Bakır ergitme ve rafinasyonu",
+    "Pirometalurjik çinko ve kurşun üretimi",
+    "Endüstriyel uygulamalardan örnekler"
+   ],
+   "kod": "CHM3103"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-maden-uretim-teknolojisi",
+   "ad": "Maden Üretim Teknolojisi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Türk maden endüstrisi",
+    "Maden kaynaklarının arama ve değerlendirmesi",
+    "Madencilikte jeoteknik prensipler",
+    "Yeraltı maden işletmeciliği",
+    "Yeraltı üretim yöntemi seçim kriterleri",
+    "Yeraltı üretim yöntemleri",
+    "Madenlerde havalandırma",
+    "Maddelerde nakliyat",
+    "Açık ocak madenciliği",
+    "Şev stabilite esasları",
+    "Açık işletmecilikte makine ve ekipmanlar",
+    "Reklamasyon"
+   ],
+   "kod": "CHM3104"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-ore-deposits",
+   "ad": "Ore Deposits",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "CHM3105"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-endustriyel-hammaddeler",
+   "ad": "Endüstriyel Hammaddeler",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Endüstriyel hammaddelerin tanımı",
+    "Önemi, rezervi, Türkiye’deki üretimi, ihracatı ve ithalatı",
+    "Türkiye’de üretilen endüstriyel mineraller",
+    "Feldspat, kaolen, seramik killeri, vollastonit",
+    "Talk, pirofillit, zirkon (Seramik sanayi)",
+    "Manyezit, kromit, refrakter kil, mika, disten",
+    "Dolomit, boksit, grafit (Refrakter sanayi)",
+    "Kuvars, trona, nefelinli siyenit, lityum (Cam sanayi), sepiyolit, zeolit",
+    "Diyatomit, bentonit, kalsit (Dolgu ve Filtrasyon sanayi)",
+    "Kireçtaşı, pomza, perlit, tras, kum, (İnşaat ve Çimento sanayi)",
+    "Bor mineralleri, tuz, sodyum sülfat, florit, barit, selestit",
+    "Demir ve titan oksitli mineraller (Kimya, Boya ve Deterjan sanayi)",
+    "Fosfat kayacı, apatit, kükürt (Gübre sanayi), elmas, korund, zımpara taşı",
+    "Garnet, spinel, yarı kıymetli mineraller, nadir toprak mineralleri"
+   ],
+   "kod": "CHM3201"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-metallurgy-2",
+   "ad": "Metallurgy II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hidrometalurjinin tanımı ve sınıflandırılması",
+    "Çözücülerin tanımı ve sınıflandırılması",
+    "Liç yöntemleri",
+    "Katı/sıvı ayırımı",
+    "Çözeltilerden metallerin kazanımı (solvent extraksiyon-iyon değiştirme",
+    "Çöktürme, elektroliz)",
+    "Hidrometalurjik proseslerden örnekler (bakır",
+    "Çinko, altın, gümüş",
+    "Vs.) Electrometallurgy- elektrolitik kazanım ve electrolitik rafinasyon",
+    "Örnekler: bakır",
+    "Çinko ve alüminyum elektrolizi",
+    "Fiziksel metalurji",
+    "Döküm",
+    "Plastik şekillendirme"
+   ],
+   "kod": "CHM3202"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-flotasyon-ve-flokulasyon",
+   "ad": "Flotasyon ve Flokülasyon",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Flotasyonun yüzey kimyası, katı, sıvı ve gaz fazları",
+    "Elektrokimyasal potansiyel, yüzeyler ve arayüzeyler",
+    "Arayüzeylerin termodinamiği",
+    "Üç fazlı sistemlerde temas açıları",
+    "Flotasyon reaktifleri, anyonik ve katyonik toplayıcılar",
+    "Iyonlaşmayan toplayıcılar, kontrol reaktifleri, köpükler",
+    "Reaktiflerin minerallerle etkileşimi",
+    "Koagülasyon, flokülasyon ve dispersiyon",
+    "Inorganik kimyasallar ve organik polimerlerle topaklanma",
+    "Seçici flokülasyon, Flotasyon teknikleri",
+    "Cevher ve pulpun özellikleri, flotasyon makineleri",
+    "Flotasyon devreleri, yardımcı cihazlar",
+    "Doğal olarak yüzebilen mineraller, sülfürler",
+    "Oksitler ve tuz tipi mineraller üzerinde flotasyon uygulamaları"
+   ],
+   "kod": "CHM3203"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-computer-applications-in-mineral-processing",
+   "ad": "Computer Applications in Mineral Processing",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bilgisayar programlarının hesaplama amaçlı kullanımı",
+    "Boyut küçültme işlemlerinin matematiksel modellemesi",
+    "Matrix model",
+    "Bazı boyut küçültme araçları için matematiksel modeller",
+    "Konili kırıcılar, çubuklu değirmenler, bilyalı değirmenler",
+    "Hidrosiklonların matematiksel modellemesi",
+    "Modelin oluşturulmasında kullanılan yaklaşımlar, mineral karışımlarının davranışı",
+    "Titreşimli elekler için matematiksel modeller"
+   ],
+   "kod": "CHM3204"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-cevher-hazirlamada-is-guvenligi",
+   "ad": "Cevher Hazırlamada İş Güvenliği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İSG konusu ve tarihsel gelişimi, İş ortamının çalışanlar üzerindeki etkileri (kimyasal, fiziksel",
+    "Meslek hastalıkları",
+    "Tanımı, nedenler, korunma ve sonuçları",
+    "İş kazaları",
+    "Tanım, nedenler, önleme ve sonuçları",
+    "İSG’de risk değerlendirme",
+    "Kişisel koruyucular",
+    "İş kazaları ve meslek hastalıkları davalarında bilirkişilik",
+    "Cevher hazırlama Tesislerinde iş sağlığı ve güvenliği ile ilgili sorunlar ve çözüm teknikleri",
+    "Ergonomi uygulamaları"
+   ],
+   "kod": "CHM3205"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-komur-teknolojisi",
+   "ad": "Kömür Teknolojisi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dünya",
+    "Avrupa Birliği ve Türkiye’de Enerji Görümü",
+    "Enerji Üretiminde Kömür Kullanımı ve Politikaları",
+    "Kömür Yıkama Yöntemleri",
+    "Yıkanmış kömürlerde kalite kontrolü",
+    "Homojenizasyon ve harmanlama",
+    "Termik Santrallerde Kömür Kullanımı",
+    "Kömürün Koklaştırma",
+    "Gazlaştırma ve sıvılaştırılması teknolojileri",
+    "Kömürün Yanma Mekanizması ve yanma sonrası açığa çıkna emisyonlar ve bu emisyonların azaltılma yöntemleri",
+    "Güvenli CO2 tutma ve depolama yöntemleri",
+    "Kömür teknolojilerinde güncel araştırmalar"
+   ],
+   "kod": "CHM3206"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-mineral-processing-environment",
+   "ad": "Mineral Processing & Environment",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ekosistem, kirliliğin ekosistem ve insan sağlığı üzerindeki etkisi",
+    "Çevre hukuku ve çevresel etki değerlendirmesi",
+    "Madencilik faaliyetlerinin çevre üzerindeki etkileri",
+    "Maden kapatma ve madencilik sonrası arazi kullanımı",
+    "Cevher hazırlama tesislerinin çevresel etkileri",
+    "Cevher hazırlama atıklarının tanımı ve sınıflandırılması",
+    "Mineral işlemede katı, sıvı",
+    "Gaz ve kimyasal atıkların bertarafı ve yönetimi",
+    "Atık bertarafı ve atık barajlarının düzenlemeleri",
+    "Mineral işlemede tehlikeli atık kaynakları ve çevresel etkileri",
+    "Tehlikeli atıkların risk değerlendirmesi ve yönetimi",
+    "Kömür hazırlama, kullanımı ve çevresel etkileri",
+    "Temiz kömür teknolojileri",
+    "Cevher hazırlama tesislerinin kapatılması ve saha rehabilitasyonu"
+   ],
+   "kod": "CHM4101"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-cevher-hazirlama-proses-tasarimi",
+   "ad": "Cevher Hazırlama Proses Tasarımı",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Proses planlama ve cevher hazırlamadaki önemi",
+    "Numune almanın ve mineralojinin proses planlamadaki önemi",
+    "Kırma ve eleme devrelerinin tasarımı ve malzeme dengesi",
+    "Öğütme devrelerinin tasarımı ve malzeme dengesi",
+    "Temel zenginleştirme devre tertipleri",
+    "Fiziksel zenginleştirme devrelerinin tasarımı ve malzeme dengesi (Boyuta göre sınıflandırma ile",
+    "Flotasyon devrelerinin tasarımı ve malzeme dengesi",
+    "Zenginleştirme tesislerine ait proseslerden örnekler"
+   ],
+   "kod": "CHM4102"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-bulk-materials-handling",
+   "ad": "Bulk Materials Handling",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dökme malzemelerin depolanması ve akış özellikleri",
+    "Depolama sistemleri",
+    "Temel malzeme özellikleri",
+    "Dökme malzemelerin akış özellikleri",
+    "Akış kanalları",
+    "Dökme malzemelerin akış özelliklerinin belirlenmesi",
+    "Depolama sistemlerinin tasarımı",
+    "Silo tasarımı",
+    "Duvar basınçları"
+   ],
+   "kod": "CHM4103"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-cevher-hazirlama-tesis-yonetimi-ve-ekonomisi",
+   "ad": "Cevher Hazırlama Tesis Yönetimi ve Ekonomisi",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Maden Üretim Stratejileri ve Planlama",
+    "Tesis Yöneticisinin Özellikleri",
+    "Yöneticinin Kontrol Fonksiyonları",
+    "Organizasyon Planlama",
+    "Tesis Denetimi, İdari Denetim",
+    "Teknik Denetim",
+    "Cevher Hazırlama Zenginleştirme Sonuçlarının Değerlendirilmesi",
+    "Cevher Hazırlama Tesislerinin Ekonomisi",
+    "Cevher Hazırlama Tesislerinin Fizibilitesi",
+    "Ekonomik Analizler",
+    "Cevher Hazırlama Tesisleri Ürün",
+    "Satış Yönetimi",
+    "Uluslararası Maden Ürünleri Piyasaları",
+    "Ürün Satış Koşulları"
+   ],
+   "kod": "CHM4201"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-cevher-hazirlama-tesis-tasarimi",
+   "ad": "Cevher Hazırlama Tesis Tasarımı",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tesis tasarımında etkili olan parametreler",
+    "Tesis yeri seçimi",
+    "Kırıcıların seçimi ve yerleştirilmesi",
+    "Kırma tesis tasarımları",
+    "Değirmen seçimleri ve öğütme tesis tasarımları",
+    "Elek seçimleri",
+    "Eleme tesisi tasarımları",
+    "Siklon seçimi ve boyutlandırmaları",
+    "Tikiner seçimi ve tasarımları",
+    "Pompa seçimleri ve boyutlandırmaları",
+    "Bant konveyör tasarımları",
+    "Flotasyon zenginleştirme ünite tasarımları",
+    "Diğer zenginleştirme sistemleri seçimleri ve boyutlandırmaları"
+   ],
+   "kod": "CHM4202"
+  },
+  {
+   "id": "cevher-hazirlama-muhendisligi-susuzlandirma-ve-kurutma",
+   "ad": "Susuzlandırma ve Kurutma",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Koagülasyon, Flokülasyon",
+    "Gravite çökelmesi (veya çöktürme)",
+    "Lamella Tikinerler",
+    "Santrifüj çökelmesi",
+    "Filtrasyon (filtre ortamı",
+    "Filtrasyon testleri",
+    "Basınçlı filtreler",
+    "Vakumlu filtreler",
+    "Kesintili çalışan vakumlu filtreler",
+    "Sürekli çalışan vakumlu filtreler",
+    "Tamburlu filtreler",
+    "Disk filtreler",
+    "Pan filtreler",
+    "Yatay bantlı filtreler gibi filtre çeşitleri) ve kurutma özellikle döner kurutucular problemleri ve"
+   ],
+   "kod": "CHM4203"
+  }
+ ]
+}

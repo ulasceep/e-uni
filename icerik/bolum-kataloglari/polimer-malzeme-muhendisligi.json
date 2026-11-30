@@ -163,6 +163,29 @@
    "kod": "PMM1202"
   },
   {
+   "id": "polimer-malzeme-muhendisligi-organic-chemistry",
+   "ad": "Organic Chemistry",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Alkenler ve Alkinler; Özellikleri ve Sentezleri",
+    "Alkenler ve Alkinler; Katılma Tepkimeleri",
+    "Spektroskopik Teknikler (NMR, IR, Kütle)",
+    "Radikal Tepkimeleri",
+    "Alkoller ve Eterler; Sentezleri ve Reaksiyonları",
+    "Alkoller ve Eterler; Sentezleri ve Reaksiyonları",
+    "Yükseltgenme-İndirgenme Tepkimeleri ve Organometalik Bileşikler",
+    "Konjuge Doymamış Sistemler",
+    "Konjuge Doymamış Sistemler; UV-Vis",
+    "Aromatik Bileşikler",
+    "Aromatik Bileşiklerin Tepkimeleri",
+    "Uygulamalar"
+   ],
+   "kod": "PMM1203"
+  },
+  {
    "id": "polimer-malzeme-muhendisligi-konvensiyonel-lifler",
    "ad": "Konvensiyonel Lifler",
    "sinif": 1,
@@ -184,7 +207,7 @@
     "Poliolefin grubu lifler, üretimi, kullanım alanı özellikleri",
     "Diğer sentetik lifler"
    ],
-   "kod": "PMM1203"
+   "kod": "PMM1204"
   },
   {
    "id": "polimer-malzeme-muhendisligi-elestirel-dusunme-yontemleri",
@@ -212,6 +235,30 @@
    "kod": "PMM2101"
   },
   {
+   "id": "polimer-malzeme-muhendisligi-structure-and-properties-of-fiber-forming-polymers",
+   "ad": "Structure and Properties of Fiber Forming Polymers",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel organik kimya, kimyasal bağlar ve moleküler geometriler",
+    "Temel polimer kavramları ve polimerizasyon çeşitleri",
+    "Polimer moleküllerinin özellikleri",
+    "Polimer moleküllerinin özellikleri: simetri, düzenlilik, oryantasyon, dallanma ve çapraz bağlanma",
+    "Polimer özellikleri: erime ve camsı geçiş sıcaklığı, yoğunluk, nem alma, opaklık, alev almazlık",
+    "Vinil polimerler",
+    "Polyesterler, polyamidler, aramidler, polikarbonatlar, polyimidler, polieterler",
+    "Elastomerler: doğal ve sentetik kauçuklar, poliüretanlar",
+    "Doğal polimerler: polisakkaritler, polipeptidler, polinükleotidler",
+    "Kopolimerizasyon, katkı maddeleri, ve polimer modifikasyon yöntemleri",
+    "Polimerik filmler, köpükler, ve lifler",
+    "Öğrenci sunumları",
+    "Kompozit malzemeler ve genel tekrar"
+   ],
+   "kod": "PMM2102"
+  },
+  {
    "id": "polimer-malzeme-muhendisligi-is-sagligi-ve-guvenligi-1",
    "ad": "İş Sağlığı ve Güvenliği",
    "sinif": 2,
@@ -233,7 +280,7 @@
     "Acil Durum Planlama ve Tatbikatları",
     "İş Sağlığı ve Güvenliği Kültürü Oluşturma ve Sürdürme"
    ],
-   "kod": "PMM2102"
+   "kod": "PMM2103"
   },
   {
    "id": "polimer-malzeme-muhendisligi-termodinamik",
@@ -258,7 +305,7 @@
     "Kapalı ve açık sistemlerde entropi dengesi;Katı ve sıvı ve gazların entropi-I",
     "Kapalı ve açık sistemlerde entropi dengesi;Katı ve sıvı ve gazların entropi-II"
    ],
-   "kod": "PMM2103"
+   "kod": "PMM2104"
   },
   {
    "id": "polimer-malzeme-muhendisligi-muhendislik-mekanigi",
@@ -282,7 +329,7 @@
     "Sürtünme",
     "Sürtünme (devam)"
    ],
-   "kod": "PMM2104"
+   "kod": "PMM2105"
   },
   {
    "id": "polimer-malzeme-muhendisligi-diferansiyel-denklemler",
@@ -307,7 +354,7 @@
     "Laplace dönüşümü ile lineer dif. denklem sistemlerinin çözümü",
     "Uygulamalar"
    ],
-   "kod": "PMM2105"
+   "kod": "PMM2106"
   },
   {
    "id": "polimer-malzeme-muhendisligi-olasilik-ve-istatistik",
@@ -332,7 +379,7 @@
     "Rasgele süreç kavramı, rasgele süreç tipleri, süreçlerin ölçülmesi",
     "İlişki fonksiyonu kavramı, özilişki fonksiyonları, özellikleri ve problemler"
    ],
-   "kod": "PMM2106"
+   "kod": "PMM2107"
   },
   {
    "id": "polimer-malzeme-muhendisligi-malzeme-bilimi",
@@ -350,7 +397,57 @@
     "Katılarda kusurlar - I",
     "Katılarda kusurlar - II"
    ],
-   "kod": "PMM2107"
+   "kod": "PMM2108"
+  },
+  {
+   "id": "polimer-malzeme-muhendisligi-polymer-chemistry",
+   "ad": "Polymer Chemistry",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel polimer ve polimerizasyon kavramları",
+    "Polimerlerin yapısal ve fiziksel özellikleri",
+    "Polimerlerin ortalama zincir boyutları ve ölçüm yöntemleri",
+    "Adım polimerizasyonu",
+    "Serbest radikal katılma polimerizasyon",
+    "İyonik ve kontollü katılma polimerizasyonları",
+    "Stereospesifik ve halka-açılma polimerizasyonu",
+    "Kopolimerizasyon",
+    "Blok ve graft kopolimerler",
+    "Polimer çözelti termodinamiği",
+    "Polimerizasyon sistemleri ve özellikleri",
+    "Öğrenci sunumları",
+    "Fonksiyonel polimerler"
+   ],
+   "kod": "PMM2201"
+  },
+  {
+   "id": "polimer-malzeme-muhendisligi-polymer-processing",
+   "ad": "Polymer Processing",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Polimerler hakkında temel bilgiler",
+    "Ekstrüzyon",
+    "Karıştırma yöntemleri",
+    "Karıştırma yöntemleri",
+    "Enjeksiyon kalıplama",
+    "Özel enjeksiyon kalıplama yöntemleri",
+    "İkincil şekillendirme",
+    "İkincil şekillendirme",
+    "Kalenderleme",
+    "Kaplama",
+    "Sıkıştırma kalıplama",
+    "Köpürme",
+    "Dönme kalıplama",
+    "Dönme kalıplama",
+    "Dönme Kalıplama"
+   ],
+   "kod": "PMM2202"
   },
   {
    "id": "polimer-malzeme-muhendisligi-high-performance-fibers",
@@ -375,7 +472,56 @@
     "Sürdürülebilirlik, Geri Dönüşüm ve Güncel Gelişmeler",
     "Genel Değerlendirme, Öğrenci Sunumları ve Vaka Analizleri"
    ],
-   "kod": "PMM2201"
+   "kod": "PMM2203"
+  },
+  {
+   "id": "polimer-malzeme-muhendisligi-polymer-physics",
+   "ad": "Polymer Physics",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel tanımlar",
+    "Polimer çözeltilerinin termodinamiği",
+    "Makromolekül çözeltilerinin teorisi",
+    "Çok seyreltik ve yarı seyreltik makromoleküler çözeltiler",
+    "Fraksiyonasyon",
+    "Boyut dışlama kromatografisi I",
+    "Boyut dışlama kromatografisi II",
+    "Viskozimetre",
+    "Ozmometre - Tonometre",
+    "Dinamik ışık saçılımı",
+    "Termal özellikler I",
+    "Termal özellikler II",
+    "Elektrisksel özellikler",
+    "Optik özellikler"
+   ],
+   "kod": "PMM2204"
+  },
+  {
+   "id": "polimer-malzeme-muhendisligi-engineering-economy",
+   "ad": "Engineering Economy",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Mühendislik Ekonomisi Temel Kavramları",
+    "Maliyet Kavramı ve Maliyetler",
+    "Nakit akışları ve faiz hesapları",
+    "Paranın Zaman Değeri Problemleri",
+    "Değerleme Metotları - Eşdeğer Kıymet Yöntemleri",
+    "Değerleme Metotları - Getiri Oranı Yöntemleri",
+    "Değerleme Metotları - Diğer Yöntemler",
+    "Alternatiflerin Seçilmesi Yöntemleri",
+    "Amortisman Yöntemleri",
+    "Başa Baş Analizi",
+    "Fayda/Maliyet Analizi",
+    "Yenileme Analizleri",
+    "Yatırımların teşvik tedbirleri ve fizibilite raporu"
+   ],
+   "kod": "PMM2205"
   },
   {
    "id": "polimer-malzeme-muhendisligi-is-sagligi-ve-guvenligi-2",
@@ -400,7 +546,7 @@
     "İş Sağlığı ve Güvenliği Yönetim Sistemleri",
     "İSG Hizmetlerinde Denetim ve Güvenlik Kültürü"
    ],
-   "kod": "PMM2202"
+   "kod": "PMM2206"
   },
   {
    "id": "polimer-malzeme-muhendisligi-akiskanlar-mekanigi",
@@ -424,7 +570,7 @@
     "Pompalar, fanlar, kompresörler",
     "Ölçme teknikleri ve cihazları"
    ],
-   "kod": "PMM2203"
+   "kod": "PMM2207"
   },
   {
    "id": "polimer-malzeme-muhendisligi-yapay-zeka",
@@ -449,7 +595,31 @@
     "Yapay Zekanın Geleceği",
     "Genel Değerlendirme"
    ],
-   "kod": "PMM2204"
+   "kod": "PMM2208"
+  },
+  {
+   "id": "polimer-malzeme-muhendisligi-rubber-materials",
+   "ad": "Rubber Materials",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yüksek performanslı polimerlere ve liflere genel giriş",
+    "Karbazol polimerleri ve Poli(p-ksilen)ler; monomer, polimerizasyon ve imalat, özellik ve uygulamaları",
+    "Poli(arilen vinilen)ler ve Poli(fenilen eter)ler; monomer, polimerizasyon ve imalat, özellik ve uygulamaları",
+    "Poli(fenilen sülfit), Poli(arilen eter sulfon)lar, Poli(arlen eter nitrit)ler ve Poli(aril eter keton)lar",
+    "Triazol Polimerleri, Poli(oksadiazol)ler, Poli(nafthalatlar) ve Poli(pitalamid)ler",
+    "Poli(amid imid)ler, Poli(imide) ve Sıvı Kristal Polimerler",
+    "Aramidler; polimer hazırlama, lif üretimi ve özellikleri ile uygulamaları ve Jel-spun yüksek performanslı",
+    "Lineer polimerlerden yüksek modül-yüksek mukavemetli (HM-HT) lifler",
+    "Karbon lifleri, fiziksel özellikleri, üretim yöntemleri ve uygulamaları",
+    "Cam lifleri, fiziksel özellikleri, üretim yöntemleri ve uygulamaları, kompozitleri",
+    "Seramik lifleri, fiziksel özellikleri, üretim yöntemleri ve uygulamaları",
+    "Kimyasal ve sıcaklık olarak dayanıklı lifler, üretim yöntemleri ve uygulamaları",
+    "Öğrenci sunumları"
+   ],
+   "kod": "PMM3101"
   },
   {
    "id": "polimer-malzeme-muhendisligi-polymeric-composites",
@@ -474,7 +644,7 @@
     "Malzeme seçimi - II",
     "Uygulamalar"
    ],
-   "kod": "PMM3101"
+   "kod": "PMM3102"
   },
   {
    "id": "polimer-malzeme-muhendisligi-plastik-parca-tasarimi-ve-uygulamalari",
@@ -499,7 +669,7 @@
     "Prototip Oluşturma ve Deneysel Gerilim Analizi-I",
     "Gelişmiş Geri Dönüştürülebilirlik ve Sürdürülebilirlik için Tasarım"
    ],
-   "kod": "PMM3102"
+   "kod": "PMM3103"
   },
   {
    "id": "polimer-malzeme-muhendisligi-isi-transferi",
@@ -524,7 +694,7 @@
     "Isı Değiştiriciler",
     "Radyasyonla ısı transferi"
    ],
-   "kod": "PMM3103"
+   "kod": "PMM3104"
   },
   {
    "id": "polimer-malzeme-muhendisligi-polimer-katkilari",
@@ -549,7 +719,7 @@
     "Anti-blok, anti-slip ve anti-fogging katkıları",
     "Anti-statik ve yanma geciktirici katkılar"
    ],
-   "kod": "PMM3104"
+   "kod": "PMM3105"
   },
   {
    "id": "polimer-malzeme-muhendisligi-lif-ve-polimer-muhendisliginde-tasarim",
@@ -624,6 +794,55 @@
    "kod": "PMM3203"
   },
   {
+   "id": "polimer-malzeme-muhendisligi-coatings-and-lamination",
+   "ad": "Coatings and Lamination",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Polimerlerin reolojisi, viskozite ve akış eğrileri",
+    "Newtonian ve Non-Newtonian akışlar, yüzey kimyası",
+    "Polimerlerin yapı-yüzey ilişkileri, temas açısı, hidrofilisite ve hidrofobisite",
+    "Kaplama teknolojisine giriş",
+    "Kaplamada kullanılan terimler",
+    "Kaplama yöntemleri ve kaplama ünitelerinin genel özellikleri - 1",
+    "Kaplama yöntemleri ve kaplama ünitelerinin genel özellikleri - 2",
+    "Kaplama teknolojisinde kullanılan polimerler",
+    "Laminasyon teknolojisi ve uygulama alanları",
+    "Kaplama ve Laminasyonda meydana gelen problemler",
+    "Laminer Kompozitler",
+    "Öğrenci sunumları",
+    "Öğrenci sunumları"
+   ],
+   "kod": "PMM4201"
+  },
+  {
+   "id": "polimer-malzeme-muhendisligi-surface-wet-processing",
+   "ad": "Surface Wet Processing",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Terbiye Teknolojisine giriş/ders tanıtımı",
+    "Pamuklu mamullerde haşıl sökme 2",
+    "Yünlü mamullerin yıkanması 2",
+    "Poliesterin yıkanması, ağartılması, optik beyazlatılması 2",
+    "Pamuklu mamullerin reaktif boyarmaddeler ile boyanması 2",
+    "Yünlü mamullerin asit boyarmaddeler ile boyanması 2",
+    "Poliester mamullerin boyanması 2. Poliamid mamullerin boyanması",
+    "Ders tekrarı",
+    "Baskı patları ve kıvamlaştırıcılar 2. Direk baskı 3. Aşındırma baskı 4. Rezerv baskı",
+    "Şablon baskı teknolojisi 2. Rotasyon baskı teknolojisi",
+    "Dijital baskı teknolojisi/makineları",
+    "Güç tutuşurluk bitim işlemleri 2. Su iticilik bitim işlemleri",
+    "Kir iticilik bitim işlemleri 2. Antibakteriyel bitim işlemleri",
+    "Güve yemezlik bitim işlemleri 2. Antipilling bitim işlemleri 3. Antistatik bitim işlemleri"
+   ],
+   "kod": "PMM4202"
+  },
+  {
    "id": "polimer-malzeme-muhendisligi-polimerik-malzemelerde-test-ve-analiz",
    "ad": "Polimerik Malzemelerde Test ve Analiz",
    "sinif": 4,
@@ -646,7 +865,7 @@
     "Yapısal analiz I: X-Işını Kırınımı (XRD) ile kristalinite ve nanoyapı (Intercalated/Exfoliated) analizi",
     "Yapısal analiz II: Mikroskopi teknikleri (SEM ve TEM) ile morfolojik karakterizasyon"
    ],
-   "kod": "PMM4201"
+   "kod": "PMM4203"
   }
  ]
 }

@@ -277,8 +277,8 @@ def birlestir(bolum, onek, esik):
     def girer(k):
         if len(okullar) == 1:  # tek kaynak: yalnızca zorunlu dersler (seçmeli havuzu tüm kataloğu doldurmasın)
             return k["zorunlu"] >= 1
-        if len(okullar) == 2:  # iki kaynak: zorunlular + iki okulda da olan seçmeliler
-            return k["zorunlu"] >= 1 or len(k["okullar"]) == 2
+        if len(okullar) < 5:  # 2-4 kaynak (okullar çok farklı olabilir): bir okulda zorunlu olanlar + en az iki okulda okutulanlar
+            return k["zorunlu"] >= 1 or len(k["okullar"]) >= 2
         return len(k["okullar"]) >= alt
     dersler = []
     for a, k in kume.items():

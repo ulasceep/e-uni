@@ -1,6 +1,6 @@
 {
  "bolum": "gemi-insaati-ve-gemi-makineleri-muhendisligi",
- "okulSayisi": 3,
+ "okulSayisi": 4,
  "kaynaklar": [
   {
    "universite": "Bursa Teknik Üniversitesi",
@@ -13,6 +13,11 @@
    "kaynak": "https://obs.iste.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5778"
   },
   {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Gemi İnşaatı ve Gemi Makinaları Mühendisliği Lisans Programı 2025-2026 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/2399"
+  },
+  {
    "universite": "Bandırma Onyedi Eylül Üniversitesi",
    "program": "Denizcilik Fakültesi - Gemi İnşaatı ve Gemi Makineleri Mühendisliği Bölümü / Gemi İnşaatı ve Gemi Makineleri Mühendisliği  ",
    "kaynak": "https://ubys.bandirma.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
@@ -21,31 +26,31 @@
  "dersler": [
   {
    "ortak": "fizik-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "matematik-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "matematik-2",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "lineer-cebir",
@@ -56,7 +61,7 @@
    "ad": "Genel Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Madde, atom teorisi ve temel kimya kavramları",
@@ -102,11 +107,153 @@
    "kod": "GIM1102"
   },
   {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-muhendisligine-giris",
+   "ad": "Gemi Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi İnşaatı ve Gemi Makineleri Mühendisliği mesleğine giriş, çalışma alanları ve sektör tanıtımı",
+    "Gemi yapım yerleri, tersaneler ve gemi üretim süreçleri",
+    "Deniz araçlarının sınıflandırılması ve kullanım amaçları",
+    "Gemilerin genel yerleşim planı (General Arrangement) ve görev tanımları",
+    "Gemi boyutları, temel geometrik tanımlar ve ana boyutlar",
+    "Deplasman, kaldırma kuvveti, ağırlık merkezi ve ağırlık bileşenleri",
+    "En kesitler, su hatları, batoklar ve diyagonaller",
+    "Gemi form katsayıları",
+    "Yüzer cisimlerin dengesi ve başlangıç stabilitesi",
+    "Gemi yapı elemanları ve gemiye etkiyen yükler",
+    "Gemi inşasında kullanılan malzemeler ve kaynak teknolojileri",
+    "Gemi sevk sistemleri, dümen ve pervane sistemleri",
+    "Ana ve yardımcı makineler, yakıt, yağlama ve soğutma sistemleri",
+    "Mühendislik etiği"
+   ],
+   "kod": "GIM1103"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-teknik-resim",
+   "ad": "Teknik Resim",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Teknik resim çiziminde genel kurallar",
+    "Kalem, kağıt ve malzemelerin tanıtımı",
+    "Çizgiler",
+    "Yazılar",
+    "İzdüşüm",
+    "Ölçülendirme ve ölçek",
+    "Görünüş",
+    "Kesit",
+    "Perspektif",
+    "Yüzey pürüzlülüğü ve yüzey işleme sembolleri",
+    "Vida, cıvata, somun ve bağlama elemanlarının çizimi",
+    "Perçinli ve kaynaklı bağlantılar, kaynak sembolleri",
+    "Yataklar, keçeler ve standart makine elemanları",
+    "Dişli çizimleri ve montaj esasları"
+   ],
+   "kod": "GIM1104"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-teknoloji-okuryazarligi",
+   "ad": "Teknoloji Okuryazarlığı",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Günümüzün önemli teknolojilerine genel bakış",
+    "Elektrik ve elektroniğin gelişimi, sayı sistemleri, veri boyutu kavramı ve karakter kodlaması",
+    "Bilgisayar donanımları",
+    "Ekran/monitör ve yazıcılara genel bakış",
+    "Bilgisayar ağları ve ağ bileşenleri",
+    "Bilgi güvenliği",
+    "Bilgisayar ve ağ güvenliği",
+    "Sosyal mühendislik, oltalama saldırıları ve eposta güvenliği",
+    "İşletim sistemleri ve özgür yazılım",
+    "Kişisel Verilerin Korunması Kanunu (KVKK)",
+    "Boyut Teknolojileri",
+    "Zeka ve Yapay Zeka, Blokzincir",
+    "Nesnelerin İnterneti (IoT), Büyük Veri, Bulut Teknolojisi ve Endüstri 4.0"
+   ],
+   "kod": "GIM1105"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-ins-gem-makineleri-muhendisligi-gir-etk",
+   "ad": "Gemi İnş. &Gem. Makineleri Mühendisliği Gir. &Etk",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemilerin ve gemi mühendisliğinin genel olarak tanıtılması",
+    "Gemi tipleri ve genel yerleştirme",
+    "Gemi ağırlığı ve bileşenleri",
+    "Gemi hidrostatiği ve stabilitesi",
+    "Tonaj ve fribord",
+    "Gemi direnci ve sevk",
+    "Gemi konstrüksiyonunun tipleri ve bileşenleri",
+    "Gemi makine ve sistemleri",
+    "Gemi üretiminde kullanılan malzemeler",
+    "Gemi üretimi ve tersaneler",
+    "Gemi tasarımı ve tasarım ofisleri",
+    "Mühendislik etiği"
+   ],
+   "kod": "GIM1106"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-temel-bilgi-teknolojileri",
+   "ad": "Temel Bilgi Teknolojileri",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gıda mühendisliği uygulamalarında yaygın olarak kullanılan temel programlar, doküman/kayıt oluşturma-1",
+    "Doküman/kayıt oluşturma-2",
+    "Hesaplamaların gerçekleştirilmesi ve grafiklerin oluşturulması-1",
+    "Hesaplamaların gerçekleştirilmesi ve grafiklerin oluşturulması-2",
+    "Şekil çizme",
+    "Sunum hazırlama",
+    "Temel istatistiksel analizleri gerçekleştirme",
+    "Temel istatistiksel analizleri gerçekleştirme-2",
+    "Temel istatistiksel analizleri gerçekleştirme-3",
+    "Temel istatistiksel analizleri gerçekleştirme-4",
+    "Bu dersin kapsamında bir araştırma projesi hazırlanması-1",
+    "Bu dersin kapsamında bir araştırma projesi hazırlanması-2",
+    "Bu dersin kapsamında bir araştırma projesi hazırlanması-3",
+    "Bu dersin kapsamında bir araştırma projesi hazırlanması-4"
+   ],
+   "kod": "GIM1107"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-tasari-geometri-ve-teknik-resim",
+   "ad": "Tasarı Geometri ve Teknik Resim",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GIM1108"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislikte-bilgisayar-programlama",
+   "ad": "Mühendislikte Bilgisayar Programlama",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GIM1109"
+  },
+  {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Elektrik alanlar I",
@@ -125,6 +272,31 @@
     "Özindüksiyon"
    ],
    "kod": "GIM1201"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-geometrisi",
+   "ad": "Gemi Geometrisi",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş. Gemi geometrisine ilişkin tanımlar. Gemi su altı form katsayıları",
+    "Gemi formunu elde etme yöntemleri. Gemi resmi araç ve materyalleri, standart yazı ve çizgi",
+    "Ana değerler tablosunun ve ofset tablosunun hazırlanması",
+    "Ağ çizgilerinin çizimi. Kıç ve baş bodoslamalar ile temel hattı ve şiyer çizimleri",
+    "En kesit eğrilerinin çizimi",
+    "Su hattı eğrilerinin çizimi",
+    "Batok eğrilerinin çizimi",
+    "Diyagonal hatları",
+    "Boyuna çapraz düzlemlerle teknenin ara kesiti",
+    "Meyilli su hattının çizimi",
+    "Trimli su hattının çizimi",
+    "Hem meyilli hem de trimli su hattının çizimi",
+    "Trapez yöntemi ile alan hesabı ve en kesit alanları eğrisinin çizimi",
+    "Resim kağıdına ofset tablosu, ana değerler tablosu ile çizgi ve eğrilere ilişkin yazıların yazılması"
+   ],
+   "kod": "GIM1202"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-bilgisayar-programlama",
@@ -148,32 +320,192 @@
     "Çoklu İş Parçacığı ve Çoklu İşlem",
     "Konuların Tekrarı"
    ],
-   "kod": "GIM1202"
+   "kod": "GIM1203"
   },
   {
-   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-geometrisi",
-   "ad": "Gemi Geometrisi",
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-statik",
+   "ad": "Statik",
    "sinif": 1,
    "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, Vektör cebri, Maddesel noktaların statiği",
+    "Maddesel noktaların statiği, Equivalent systems of forces",
+    "Ağırlık merkezleri",
+    "Rijit cisimlerin dengesi-I",
+    "Rijit cisimlerin dengesi-II",
+    "İç kuvvetler-I",
+    "İç kuvvetler-II",
+    "İç kuvvetler-III",
+    "Çerçeveler",
+    "Kafes sistemler-I",
+    "Kafes Sistemler-II",
+    "Kablolar",
+    "Atalet momentleri",
+    "Virtüel iş metodu"
+   ],
+   "kod": "GIM1204"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-bilgisayar-destekli-teknik-resim",
+   "ad": "Bilgisayar Destekli Teknik Resim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Teknik ve Sanatsal Çizim, Çizim Ekipmanları",
+    "Geometrik çizim, izometrik çizimde yansıtma",
+    "Kesit Alma",
+    "Ölçülendirme",
+    "Teknik Resim-AutoCad temel komutlar",
+    "Teknik Resim- AutoCad yardımıyla perspektiften 3 görünüş çıkarma-Örnekler",
+    "B Teknik Resim- AutoCad örnek çizimler-I",
+    "B Teknik Resim- AutoCad örnek çizimler-II",
+    "Yardımcı Görünüş -AutoCad uygulaması",
+    "Yüzey İşeleme İşaretleri, Ölçüsel Toleranslandırma",
+    "Geometrik Toleranslar- AutoCad uygulama",
+    "Katı Modelleme- Solid Works temelleri",
+    "Montaj Unsurları- Vidalar, Civata, Somun, Kama vs",
+    "Montaj Resimleri-Temeller"
+   ],
+   "kod": "GIM1205"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-bigisayar-destekli-muhendislik-cizimi",
+   "ad": "Bilgisayar Destekli Mühendislik Çizimi",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "CAD sistemlerine giriş ve mühendislikte CAD uygulamaları",
+    "CAD arayüzü, koordinat sistemleri ve çalışma ortamı",
+    "Temel çizim komutları",
+    "Düzenleme (Modify) komutları",
+    "Katman (Layer) yönetimi ve çizim standartları",
+    "Ölçülendirme komutları",
+    "Kesit alma ve görünüş oluşturma",
+    "Bloklar ve tekrar kullanılan elemanlar",
+    "İki boyutlu makine parçalarının çizimi",
+    "Gemi yapı elemanlarının CAD ortamında çizimi",
+    "Projeksiyon işlemleri",
+    "Teknik resimlerin düzenlenmesi ve çıktı alınması",
+    "Gemi inşaatına yönelik uygulama çizimleri",
+    "Kapsamlı CAD uygulaması ve proje sunumu"
+   ],
+   "kod": "GIM1206"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-yenilikcilik-ve-girisimcilik",
+   "ad": "Yenilikçilik ve Girişimcilik",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş",
+    "Operasyonların Doğası",
+    "Kalite Kavramı",
+    "Kalite ve Kalitesizlik Maliyetleri",
+    "TKY, İstatistiksel Kalite Kontrol, Kalite Güvencesi",
+    "Ürünler, Hizmetler ve Prosesler",
+    "Ürün ve Hizmetler için Tasarım Prosesi, Fizibilite Etüdü",
+    "HTEA, KFG, HAA, VA",
+    "Proses Planlama",
+    "Proses Seçimi, Başabaş Analizi",
+    "Process Selection, Break-Even Analysis",
+    "Proses Akış Şemaları",
+    "Tesis Yer Seçimi",
+    "Tesis Yerleştirme"
+   ],
+   "kod": "GIM1207"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-malzeme-ve-gemi-yapi-malzemeleri",
+   "ad": "Malzeme ve Gemi Yapı Malzemeleri",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GIM1208"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş",
+    "Matris ve determinantlar",
+    "Lineer Denklem Sistemleri (LDS) (Cramer Yöntemi)",
+    "LDS (Gaus eliminasyonu)",
+    "LDS (Ters Matris Yöntemi)",
+    "Vektör Cebri (VC)",
+    "VC(Teğet ve normal birim vektörler, oskülatör düzlemi)",
+    "Diverjans, Gradyen ve Rotasyonel Kavramları",
+    "Çok değişkenli Fonksiyonlar (ÇDF) (limit, türev, teğet düzlem)",
+    "ÇDF (doğrultu türevi, ekstremum problemleri)",
+    "Katlı İntegraller I",
+    "Katlı İntegraller II",
+    "Eğrisel İntegral",
+    "Uygulama"
+   ],
+   "kod": "GIM2101"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Olasılık Modelleri",
+    "Şartlı Olasılık",
+    "Toplam Olasılık Teoremi",
+    "Bayes Kuralı",
+    "Bağımsızlık",
+    "Sayma",
+    "Ayrık Olasılık Dağılımları",
+    "Ayrık Olasılık Dağılımları",
+    "Sürekli ve Birleşik Olasılık Dağılımları",
+    "Matematiksel Beklenti",
+    "Ayrık Düzenli ve Binom Dağılımları",
+    "Sürekli Düzenli ve Normal Dağılımlar",
+    "Örnekleme",
+    "Rasgele değişkenler ve süreçler"
+   ],
+   "kod": "GIM2102"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-dinamik",
+   "ad": "Dinamik",
+   "sinif": 2,
+   "donem": "Güz",
    "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Giriş. Gemi geometrisine ilişkin tanımlar. Gemi su altı form katsayıları",
-    "Gemi formunu elde etme yöntemleri. Gemi resmi araç ve materyalleri, standart yazı ve çizgi",
-    "Ana değerler tablosunun ve ofset tablosunun hazırlanması",
-    "Ağ çizgilerinin çizimi. Kıç ve baş bodoslamalar ile temel hattı ve şiyer çizimleri",
-    "En kesit eğrilerinin çizimi",
-    "Su hattı eğrilerinin çizimi",
-    "Batok eğrilerinin çizimi",
-    "Diyagonal hatları",
-    "Boyuna çapraz düzlemlerle teknenin ara kesiti",
-    "Meyilli su hattının çizimi",
-    "Trimli su hattının çizimi",
-    "Hem meyilli hem de trimli su hattının çizimi",
-    "Trapez yöntemi ile alan hesabı ve en kesit alanları eğrisinin çizimi",
-    "Resim kağıdına ofset tablosu, ana değerler tablosu ile çizgi ve eğrilere ilişkin yazıların yazılması"
+    "Giriş Parçacık Kinematiği Doğrusal Hareket, Eğrisel Hareket",
+    "Parçacık Kinematiği, Eğrisel Hareket, Normal ve Teğetsel Koordinatlar, Silindirik Koordinatlar",
+    "Parçacık Kinetiği, Kuvvet ve İvme, Hareket Denklemleri: Kartezyen Koordinatlar",
+    "Parçacık Kinetiği, Hareket Denklemleri, Normal ve teğetsel Koordinatlar, Silindirik Koordinatlar",
+    "Parçacık Kinetiği: İş ve Enerji",
+    "Parçacık Kinetiği: İtme",
+    "Parçacık kinetiği: Momentum",
+    "Katı Cisimlerin Düzlemsel Kinematiği: Mutlak Hareket Analizi",
+    "Katı Cicimlerin Düzlemsel Kinematiği: Bağıl Hareket",
+    "Katı Cisimlerin Düzlemsel Kinetiği: Kuvvet ve İvme",
+    "Katı Cisimlerin Düzlemsel Kinetiği, İş ve Enerji",
+    "Katı Cisimlerin Düzlemsel Kinetiği, İtme ve Momentum",
+    "Katı Cisimlerin Üç Boyutlu Kinematik ve Kinetiği",
+    "Titreşimler"
    ],
-   "kod": "GIM1203"
+   "kod": "GIM2103"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-diferansiyel-denklemler",
@@ -198,7 +530,7 @@
     "Laplace dönüşümü ile lineer dif. denklem sistemlerinin çözümü",
     "Uygulamalar"
    ],
-   "kod": "GIM2101"
+   "kod": "GIM2104"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislik-termodinamigi-1",
@@ -222,7 +554,7 @@
     "Kontrol hacminde 2. Yasa; entropi dengesi; tersinmezlik",
     "Birleşik uygulamalar; kapsamlı problem çözümü; sınav odaklı tekrar"
    ],
-   "kod": "GIM2102"
+   "kod": "GIM2105"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislik-mekanigi",
@@ -247,39 +579,114 @@
     "Parçacık kinetiği: iş ve enerji",
     "Parçacık kinetiği: impuls momentum"
    ],
-   "kod": "GIM2103"
+   "kod": "GIM2106"
   },
   {
-   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-mukavemet",
-   "ad": "Mukavemet",
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-malzeme-ve-imalat-yontemleri",
+   "ad": "Malzeme ve İmal Usülleri",
    "sinif": 2,
-   "donem": "Bahar",
-   "okul": 3,
+   "donem": "Güz",
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Giriş, Temel Kavramlar, Mukavemetin İlkeleri",
-    "Gerilme Hali: Tek Eksenli ve Düzlem Gerilme Halleri, Gerilme Dönüşüm Bağıntıları",
-    "Gerilme Hali: Mohr Çemberi, Özel Gerilme Durumları, Üç eksenli Gerilme Durumu",
-    "Şekil Değiştirme Hali: Şekil Değiştirme bileşenleri, Tek eksenli ve Düzlem şekil değiştirme halleri",
-    "Şekil Değiştirme Hali: Üç eksenli şekil değiştirme hali, Mohr Çemberi, Hacim değişim oranı",
-    "Cisimlerin Mekanik Özellikleri, Gerilme-şekil değiştirme bağıntıları, (Hooke Yasası), Emniyet Gerilmeleri",
-    "Şekil Değiştirme Enerjisi, Çubuk Mukavemetin Esasları",
-    "Eksenel normal kuvvet: Eksenel normal kuvvet durumunda gerilme",
-    "Eksenel Normal Kuvvet: Sıcaklık Etkileri, Kompozit elemanlarda eksenel normal kuvvet problemleri",
-    "Kesme Kuvveti: Kesme kuvveti durumunda Gerilme, Şekil değiştirme ve Şekil Değiştirme Enerjisi",
-    "Basit Eğilme: Basit Eğilmede Gerilme, Şekil Değiştirme ve şekil değiştirme enerjisi, Eğilme Teorileri",
-    "Basit Eğilme: Eğik Eğilme, Kompozit Kirişlerde Eğilme, Sıcaklık etkisi altında eğilme problemleri",
-    "Burulma: Burulmada Gerilme, Şekil Değiştirme ve şekil değiştirme enerjisi",
-    "Kırılma ve Plastisite Teorileri, Deneysel Uygulamalar"
+    "Temel malzeme bilimi",
+    "Kristal yapıları ve kusurlar",
+    "Mühendislik malzemelerinin mekanik ve fiziksel özellikleri",
+    "Katı-hal difüzyonu",
+    "Faz diyagramları ve katılaşım",
+    "Demirli ve demirsiz alaşımlar ve ısı muamelesi İmal usullerinin sınıflandırılması",
+    "Kıyaslanması",
+    "Üstünlükleri ve sınırları",
+    "Tasarım-imalat ilişkisi",
+    "Imal usulü seçimi, döküm, kaynak",
+    "Plastik şekil verme",
+    "Talaşlı imalat ve toz metalürjisi imal usulleri",
+    "Plastik ve kompozit malzemelerle imalat",
+    "Seramik parça üretimi"
    ],
-   "kod": "GIM2201"
+   "kod": "GIM2107"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-bilgisayar-destekli-gemi-geometrisi",
+   "ad": "Bilgisayar Destekli Gemi Geometrisi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi geometrisi tanımları",
+    "Gemi form katsayıları",
+    "Gemi endazesi çizimi için araç ve materyallerin tanıtımı",
+    "Gemi ana değerlerinin ve ofset tablosunun oluşturulması",
+    "Endaze boyutlandırması ve çizim kuralları, ağ çizgilerinin çizilmesi",
+    "En kesit eğrilerinin çizilmesi",
+    "En kesit eğrilerinin çizilmesi (devamı)",
+    "Su hatlarının çizilmesi",
+    "Batok ve diyagonel çizimi",
+    "Bilgisayar destekli çizim için kullanılacak programın tanıtımı (AUTOCAD)",
+    "Autocad komutlarının tanıtılması, Autocad ile en kesit ve su hatlarının çizimi",
+    "Autocad ile batok ve diyagonel çizimi",
+    "Meyill ve trimli gemi endaze çizimi",
+    "Farklı gemi formlarının tanıtımı ve endazesinin çizilmesi"
+   ],
+   "kod": "GIM2108"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Malzeme bilimine giriş ve malzemelerin sınıflandırılması",
+    "Atomik yapı ve bağ",
+    "Malzemelerde kristal ve amorf yapı",
+    "Kristal Hataları",
+    "Katılarda difüzyon",
+    "Metallerin Mekanik Özellikleri I",
+    "Metallerin Mekanik Özellikleri II",
+    "Faz Diyagramları",
+    "Demir-Karbon Denge Diyagramları",
+    "Metallerin Isıl İşlemleri",
+    "Demir Esaslı Alaşımlar",
+    "Demir Dışı Alaşımlar",
+    "Malzeme Karakterizasyonu",
+    "Malzemelerin Korozyonu ve Bozulması"
+   ],
+   "kod": "GIM2109"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-bilgisayar-destekli-tasarim",
+   "ad": "Bilgisayar Destekli Tasarım",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Solidworks programına giriş, programın PARÇA bölümünün ara yüz analizi",
+    "2 boyutlu resim çizme tekniği",
+    "2 boyutlu resim çizme tekniği uygulamaları",
+    "3 boyutlu resim çizme tekniği",
+    "3 boyutlu resim çizme tekniği uygulamaları",
+    "Süpürerek katı oluşturma uygulamaları",
+    "Loft ile katı oluşturma uygulamaları",
+    "Ekstrüzyon ile katı oluşturma uygulamaları",
+    "Döndürerek katı oluşturma uygulamaları",
+    "Süpürerek, loft, ekstrüzyon ve döndürerek kesme komutları ile uygulama çalışmaları",
+    "Solidworks programının MONTAJ bölümüne giriş ve analizi",
+    "Hazır entegre parçaları ve baştan çizilen parçaların montajının yapılması",
+    "Solidworks programının TEKNİK RESİM BÖLÜMÜNE GİRİŞ VE ANALİZİNİN YAPILMASI",
+    "Tasarımı yapılan parçaların imalatının yapılabilmesi için teknik resimlerinin çıkarılması"
+   ],
+   "kod": "GIM2110"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-akiskanlar-mekanigi",
    "ad": "Akışkanlar Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Öncelikli kavramlar, akışkan özellikleri",
@@ -297,7 +704,55 @@
     "Akım hattı, yörünge çizgisi, akım fonksiyonu ve hız potansiyeli",
     "Akışkanların deneysel ve sayısal incelemesi"
    ],
+   "kod": "GIM2201"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-mukavemet-1",
+   "ad": "Mukavemet",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Mühendislik mekaniğinin temel kavram ve ilkeleri",
+    "Maddesel noktaların dengesi",
+    "Moment kavramı, Kuvvet çifti momenti",
+    "Eşdeğer kuvvet sistemleri",
+    "Rijit cisimlerin iki ve üç boyutlu dengesi (serbest cisim diyagramları, denge eşitlikleri, mesnet koşulları",
+    "Kafes ve çerçeve sistemler",
+    "İç kuvvetler",
+    "Kesme kuvveti ve eğilme momenti diyagramları",
+    "Normal gerilme ve şekilde değiştirme",
+    "Kayma gerilmesi ve şekilde değiştirmesi",
+    "Eksenel kuvvet, burulma momenti, kesme kuvveti ve eğilme momenti tarafından zorlanan yapısal elemanların",
+    "Gerilme ve şekilde değiştirme analizi"
+   ],
    "kod": "GIM2202"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Yöntemler",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sayısal çözümün anlamı ve önemi. Hata ve hata kaynakları",
+    "Lineer denklem sistemleri, Direkt yöntemler: Gauss Eliminasyonu,Gauss-Jordan,LU Yöntemi",
+    "Iteratif Yöntemler: Basit iterasyon, Gauss-Seidel ve SOR yöntemleri",
+    "Lineer denklem sistemlerinin çözümünün varlığı ve tekliği",
+    "Newton-Raphson ve Secant yöntemleri,Nonlineer denklem sistemleri,Newton metodu",
+    "Sonlu farklar, sonlu fark tabloları. İnterpolasyon polinomları",
+    "Lagrange polinomu, spline interpolasyon,Kübik spline tekniği,Quiz 1",
+    "Temel istatistik,eğri uydurma.En küçük kareler yöntemi, lineer ve nonlineer regresyon",
+    "Sayısal türev",
+    "Sayısal integrasyon. Newton-Cotes integrasyon formülleri",
+    "Çok katlı integraller. Improper integraller",
+    "Adi diferansiyel denklemlerin sayısal çözümü.Başlangıç ve sınır değer problemleri,Taylor ve Euler yöntemleri",
+    "Runge-Kutta yöntemi,adi diferansiyel denklemlerde çoklu adım metodu.Quiz 2",
+    "Yüksek mertebeden adi diferansiyel denklemler ve diferansiyel denklem sistemleri"
+   ],
+   "kod": "GIM2203"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-is-sagligi-ve-guvenligi-1",
@@ -322,82 +777,32 @@
     "Çalışanların Sağlık Gözetimi ve İSG Kurulu",
     "İSGB - OSGB ve Acil Durum Planları"
    ],
-   "kod": "GIM2203"
-  },
-  {
-   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-sayisal-analiz",
-   "ad": "Sayısal analiz",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Sayısal çözümün anlamı ve önemi. Hata ve hata kaynakları",
-    "Lineer denklem sistemleri, Direkt yöntemler: Gauss Eliminasyonu,Gauss-Jordan,LU Yöntemi",
-    "Iteratif Yöntemler: Basit iterasyon, Gauss-Seidel ve SOR yöntemleri",
-    "Lineer denklem sistemlerinin çözümünün varlığı ve tekliği",
-    "Newton-Raphson ve Secant yöntemleri,Nonlineer denklem sistemleri,Newton metodu",
-    "Sonlu farklar, sonlu fark tabloları. İnterpolasyon polinomları",
-    "Lagrange polinomu, spline interpolasyon,Kübik spline tekniği,Quiz 1",
-    "Temel istatistik,eğri uydurma.En küçük kareler yöntemi, lineer ve nonlineer regresyon",
-    "Sayısal türev",
-    "Sayısal integrasyon. Newton-Cotes integrasyon formülleri",
-    "Çok katlı integraller. Improper integraller",
-    "Adi diferansiyel denklemlerin sayısal çözümü.Başlangıç ve sınır değer problemleri,Taylor ve Euler yöntemleri",
-    "Runge-Kutta yöntemi,adi diferansiyel denklemlerde çoklu adım metodu.Quiz 2",
-    "Yüksek mertebeden adi diferansiyel denklemler ve diferansiyel denklem sistemleri"
-   ],
    "kod": "GIM2204"
   },
   {
-   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislik-matematigi",
-   "ad": "Mühendislik Matematiği",
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Giriş",
-    "Matris ve determinantlar",
-    "Lineer Denklem Sistemleri (LDS) (Cramer Yöntemi)",
-    "LDS (Gaus eliminasyonu)",
-    "LDS (Ters Matris Yöntemi)",
-    "Vektör Cebri (VC)",
-    "VC(Teğet ve normal birim vektörler, oskülatör düzlemi)",
-    "Diverjans, Gradyen ve Rotasyonel Kavramları",
-    "Çok değişkenli Fonksiyonlar (ÇDF) (limit, türev, teğet düzlem)",
-    "ÇDF (doğrultu türevi, ekstremum problemleri)",
-    "Katlı İntegraller I",
-    "Katlı İntegraller II",
-    "Eğrisel İntegral",
-    "Uygulama"
+    "Termodinamiğin Temel Kavramları",
+    "Sistemin özellikleri ve kontrol hacmi; Durum ve denge",
+    "Sıcaklık ve Termodinamiğin Sıfırıncı Yasası; Basınç",
+    "Termodinamiğin Birinci Yasası",
+    "Enerji, Enerji Transferi ve Genel Enerji Analizi",
+    "Saf maddeler ve fazları; Faz değişimi diyagramları; Özellik tabloları",
+    "Gaz Denklemleri; Hareketli sınır işi; Kapalı sistemlerde enerji denkliği",
+    "Özgül ısı; iç enerji, entalpi ve ideal gazların, sıvı ve katıların özgül ısıları",
+    "Kütlenin korunumu; akım işi ve akan bir akışkanın enerjisi; kararlı akım cihazları",
+    "Kararsız akım sistemlerinde enerji analizi",
+    "Entropi kavramı ve Termodinamiğin İkinci Yasası-I",
+    "Entropi kavramı ve Termodinamiğin İkinci Yasası-II",
+    "Kapalı ve açık sistemlerde entropi dengesi;Katı ve sıvı ve gazların entropi-I",
+    "Kapalı ve açık sistemlerde entropi dengesi;Katı ve sıvı ve gazların entropi-II"
    ],
    "kod": "GIM2205"
-  },
-  {
-   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-olasilik-ve-istatistik",
-   "ad": "Olasılık ve İstatistik",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Olasılık Modelleri",
-    "Şartlı Olasılık",
-    "Toplam Olasılık Teoremi",
-    "Bayes Kuralı",
-    "Bağımsızlık",
-    "Sayma",
-    "Ayrık Olasılık Dağılımları",
-    "Ayrık Olasılık Dağılımları",
-    "Sürekli ve Birleşik Olasılık Dağılımları",
-    "Matematiksel Beklenti",
-    "Ayrık Düzenli ve Binom Dağılımları",
-    "Sürekli Düzenli ve Normal Dağılımlar",
-    "Örnekleme",
-    "Rasgele değişkenler ve süreçler"
-   ],
-   "kod": "GIM2206"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislik-termodinamigi-2",
@@ -421,32 +826,138 @@
     "Rankine iyileştirmeleri: kızdırma, yeniden ısıtma, rejenerasyon; çevrim karşılaştırmaları ve işletme etkisi",
     "Buhar sıkıştırmalı soğutma çevrimi; gemi HVAC/soğuk oda/refer uygulamaları; COP ve temel parametreler"
    ],
+   "kod": "GIM2206"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-tersane-ve-fabrika-organizasyonu",
+   "ad": "Tersane ve Fabrika Organizasyonu",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tersanelerdeki iş tanımları",
+    "Üretim yöntemleri, ürün yönetimi",
+    "Yer seçimi, kapasite yönetimi, yerleştirme düzeni",
+    "Üretim yönetimi",
+    "Talep tahminleri, stok yönetimi",
+    "Kaynak, boya ve raspa prosesleri",
+    "Kalite, çevre, sağlık ve güvenlik yönetim sistemleri I",
+    "Kalite, çevre, sağlık ve güvenlik yönetim sistemleri II",
+    "Tersane atık yönetimi",
+    "İşgücü planlaması, insan yönetimi",
+    "Malzeme ihtiyaç planlaması yöntemi",
+    "Proje ve risk yönetimi",
+    "Maliyet, kalite yönetimi",
+    "İş sağlığı ve güvenliği"
+   ],
    "kod": "GIM2207"
   },
   {
-   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-makineleri-1",
-   "ad": "Gemi Makineleri",
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-yapay-zeka",
+   "ad": "Yapay Zeka",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 2,
+   "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Gemi Makinaları Hakkında Genel Bilgiler",
-    "İçten yanmalı motorların tarihi, sınıflandırılması ve karşılaştırılması",
-    "Motor dinamiği: Krank mili, biyel ve piston ` a etki eden kuvvetler ve bu kuvvetlerden yaralanarak motor",
-    "Motor elemanlarının tanıtılması (piston)",
-    "Motor elemanlarının tanıtılması (biyel, kam mili ve krank mili)",
-    "Motor elemanlarının tanıtılması (supaplar ve silindir bloğu)",
-    "Motor çevrimleri: dört-stroklu buji-ateşlemeli ve sıkıştırma ateşlemeli (dizel) motor çevrimleri",
-    "Motor çevrimleri: dört-stroklu buji-ateşlemeli ve sıkıştırma ateşlemeli (dizel) motor çevrimleri II",
-    "İki-zamanlı buji-ateşlemeli ve sıkıştırma ateşlemeli (dizel) motor çevrimleri",
-    "Otto çevrimi",
-    "Dizel çevrimi",
-    "Gaz türbini çevrimi",
-    "Diğer motor çevrimleri ve termodinamik analizleri",
-    "Motor performans parametrelerinin hesabı"
+    "Yapay Zeka Tanımı, Farklı Perspektifler, Tarihi, Gelişimi, Uygulama Alanları",
+    "Bilginin ifade edilmesi",
+    "Sezgi ve Sezgiye Dayalı Arama Algoritmaları",
+    "Oyun Teorisi, Oyun Ağacı",
+    "Genetik Algoritmalar",
+    "Bulanık Mantık",
+    "Mantıksal Programlama I",
+    "Mantıksal Programlama II",
+    "Mantıksal Programlama III",
+    "Mantıksal Programlama IV"
    ],
    "kod": "GIM2208"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislikte-sayisal-analiz",
+   "ad": "Mühendislikte Sayısal Yöntemler",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hata Analizi",
+    "Doğrusal Denklem Sistemlerin Çözümü",
+    "Doğrusal Denklem Sistemlerin Çözümü",
+    "Özdeğer ve Özvektör Hesabı",
+    "Doğrusal Olmayan Denklemlerin Çözümü",
+    "Doğrusal Olmayan Denklemlerin Çözümü",
+    "Sonlu Farklar",
+    "Sonlu Farklar",
+    "İnterpolasyon",
+    "Sayısal Türev",
+    "Sayısal integral",
+    "Adi Diferansiyel Denklemlerin Sayısal Çözümü",
+    "Adi Diferansiyel Denklemlerin Sayısal Çözümü",
+    "Mühendislik uygulama problemleri"
+   ],
+   "kod": "GIM2209"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-bilgisayar-programlama-ve-yazilim",
+   "ad": "Bilgisayar Programlama ve Yazılım",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "C++ temelleri genel tekrar, ve nesne yönelimli programlamanın tanıtılması",
+    "Diziler ve işaretçiler – Kısım I: Diziler, genel kavram, dizilerin başlatılması ve kullanılması",
+    "Diziler ve işaretçiler – Kısım II: işaretçiler, referans kullanarak başlatma, dinamik bellek yönetimi",
+    "Diziler ve işaretçiler – Kısım III: Diziler ve işaretçilerin ilişkisi",
+    "String Sınıfı – Kısım I: Karakter dizileri, C++ string sınıfı, string değişken tanımı",
+    "String Sınıfı – Kısım II: C++ string sınıfı üye fonksiyonları",
+    "Diğer veri tipleri : enum, union, typedef",
+    "Yapılar - Kısım I: Basit yapıların bildirimi ve uygulanması",
+    "Yapılar - Kısım II: Yapı dizilerini kullanmak ve yapı kullanan gelişmiş uygulamalar geliştirmek",
+    "Sınıflar - Kısım I: sınıf tanımlanması ve kullanılması, kurucular ve bozucular",
+    "Sınıflar - Kısım II: üye değişken ve fonksiyon kavramları, “this” işaretçisi",
+    "Sınıflar - Kısım III: Kapsülleme, public,private ve protected erişim tipleri",
+    "Sınıflar - Kısım IV: Arkadaş sınıflar, kalıtım ve çok biçimlilik",
+    "Dosya işlemleri"
+   ],
+   "kod": "GIM2210"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-mukavemet-2",
+   "ad": "Mukavemet II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GIM2211"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-imalat-yontemleri",
+   "ad": "İmal Usülleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İmal usullerine giriş ve temel kavramları",
+    "Döküm yönteminin esası ve katılaşma tekniği",
+    "Model tekniği ve maça imalatı",
+    "Kalıplama yöntemleri",
+    "Plastik şekillendirme yöntemlerine giriş",
+    "Serbest ve kalıpta dövme ve basma",
+    "Kütle ve saç metal şekillendirme yöntemleri",
+    "Toz metalürjisi: Toz üretimi, sıkıştırma, sinterleme, uygulama alanları",
+    "Kaynak birleştirme esasları",
+    "Kaynağa uygulanan ısıl işlemler",
+    "Kütle Şekillendirme işlemleri",
+    "Talaşlı şekillendirmeye giriş, talaş oluşumu ve izafi hareketler",
+    "Talaşlı işleme yöntemleri",
+    "Freze, torna vb talaşlı işlemeler"
+   ],
+   "kod": "GIM2212"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-teorisi",
@@ -474,6 +985,31 @@
    "kod": "GIM3101"
   },
   {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-makineleri-1",
+   "ad": "Gemi Makineleri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi Makinaları Hakkında Genel Bilgiler",
+    "İçten yanmalı motorların tarihi, sınıflandırılması ve karşılaştırılması",
+    "Motor dinamiği: Krank mili, biyel ve piston ` a etki eden kuvvetler ve bu kuvvetlerden yaralanarak motor",
+    "Motor elemanlarının tanıtılması (piston)",
+    "Motor elemanlarının tanıtılması (biyel, kam mili ve krank mili)",
+    "Motor elemanlarının tanıtılması (supaplar ve silindir bloğu)",
+    "Motor çevrimleri: dört-stroklu buji-ateşlemeli ve sıkıştırma ateşlemeli (dizel) motor çevrimleri",
+    "Motor çevrimleri: dört-stroklu buji-ateşlemeli ve sıkıştırma ateşlemeli (dizel) motor çevrimleri II",
+    "İki-zamanlı buji-ateşlemeli ve sıkıştırma ateşlemeli (dizel) motor çevrimleri",
+    "Otto çevrimi",
+    "Dizel çevrimi",
+    "Gaz türbini çevrimi",
+    "Diğer motor çevrimleri ve termodinamik analizleri",
+    "Motor performans parametrelerinin hesabı"
+   ],
+   "kod": "GIM3102"
+  },
+  {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-direnci-ve-sevki",
    "ad": "Gemi Direnci ve Sevki",
    "sinif": 3,
@@ -496,7 +1032,7 @@
     "Kavitasyon",
     "Pervane dizaynı ve açık su deneyleri"
    ],
-   "kod": "GIM3102"
+   "kod": "GIM3103"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-makine-elemanlari",
@@ -521,7 +1057,215 @@
     "Kaymalı yataklar",
     "Yuvarlanmalı yataklar"
    ],
-   "kod": "GIM3103"
+   "kod": "GIM3104"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-hidrodinamigi",
+   "ad": "Gemi Hidrodinamiği (Direnç&Sevk)",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Konu Gemi Direncine Giriş",
+    "Benzerlik ve Model Teorisi, Boyut Analizinin Deniz Araçlarının Direncine Uygulanışı",
+    "Gemi Direnci, Gemi Direncinin Bileşenleri, Sınır Tabaka",
+    "Sürtünme Direnci, Türbülans Yapıcılar, Pürüzlülük ve Kirlenme, Dalga Direnci, Hava ve Rüzgar Direnci",
+    "Model Deneyleriyle Gemi Direncini Belirleme Yöntemleri",
+    "Deplasman Gemileri İçin Güç Hesaplama Yöntemleri",
+    "Gemi Sevkine Giriş, Sevk Şekilleri",
+    "Pervane Geometrisi, Pervane Çizimi",
+    "İz ve İz Dağılımı",
+    "Gemi İle Pervane Arasındaki Karşılıklı Etkiler, Gemiler İçin Kullanılan Güç ve Verim Tanımları",
+    "Pervane Teorileri, Pervane Dizaynı",
+    "Kavitasyon, Kavitasyonun Etkileri",
+    "Kavitasyonun Başlangıcı, Kavitasyon Kontrolü",
+    "Özel Sevk Sistemleri"
+   ],
+   "kod": "GIM3105"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-imalat-teknolojileri",
+   "ad": "İmalat Teknolojileri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Üretim yöntemlerine giriş",
+    "Döküm",
+    "Döküm yöntemleri-I",
+    "Döküm yöntemleri-II",
+    "Döküm hataları",
+    "Plastik şekil verme ilkeleri",
+    "Plastik şekil verme yöntemleri-I",
+    "Plastik şekil verme yöntemleri-II",
+    "Ekstrüzyon, çubuk ve tel çekme",
+    "Boru üretimi ve sac şekillendirme yöntemleri",
+    "Haddeleme",
+    "Açık ve kapalı kalıpta dövme",
+    "Kaynak ve Kaynak yöntemleri",
+    "Kaynak bölgelerinin mühendislik performansı"
+   ],
+   "kod": "GIM3106"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-etik",
+   "ad": "Etik",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Etik ve ahlak kavramları",
+    "Etik kuramları",
+    "Meslek etiği",
+    "Hak, adalet ve sorumluluk",
+    "Etik karar verme süreçleri",
+    "Kamu ve özel sektörde etik",
+    "Mühendislik etiği",
+    "Mühendislik etiği",
+    "Denizcilikte etik uygulamalar",
+    "Sosyal sorumluluk",
+    "Çevresel etik ve sürdürülebilirlik",
+    "Etik ikilemler ve vaka analizleri",
+    "Uluslararası etik standartları",
+    "Etik ihlallerinin sonuçları"
+   ],
+   "kod": "GIM3107"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-makineleri-2",
+   "ad": "Gemi Makineleri II",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi dizel motorları",
+    "Valf hareket mekanizması",
+    "Yakıt püskürtme sistemleri",
+    "Yağlama sistemleri",
+    "Soğutma sistemleri",
+    "Hava giriş sistemleri (süperşarj, tuboşarj)",
+    "İlk hareket sistemleri",
+    "Yanmanın temelleri ve gemi makinelerinde yanma",
+    "Yakıtlar, gemi yakıt standartları ve yakıt sistemleri",
+    "Emisyonlar ve kontrol yöntemleri",
+    "Emisyonlar ve kontrol yöntemleri",
+    "Gemi dizel motorlarında enerji verimliliği",
+    "Gemi dizel motorlarında enerji verimliliği",
+    "Manevra hazırlıkları ve güvenli vardiya tutma esasları"
+   ],
+   "kod": "GIM3108"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-ship-hydrodynamics",
+   "ad": "Ship Hydrodynamics(Resistance)",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Boyut analizi",
+    "Froude hipotezi ve gemi direncinin bileşenleri",
+    "Sürtünme direnci",
+    "Viskoz direnç",
+    "Sınır tabaka",
+    "Dalga direnci",
+    "Hesaplamalı direnç analizi",
+    "Gemi toplam direncinin ve etkin gücün deneysel yolla belirlenmesi",
+    "Standart seriler",
+    "Istatistiksel yöntemlerle gemi direnç hesabı",
+    "Takıntı direnci",
+    "Sığ sularda direnç"
+   ],
+   "kod": "GIM3109"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-deniz-ve-is-hukuku",
+   "ad": "Deniz ve İş Hukuku",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hukuka giriş",
+    "Deniz ticareti hukuku, gemi",
+    "Denize/yola/yüke elverişli gemi",
+    "Gemi mülkiyeti",
+    "Gemi sicili, gemi rehni",
+    "Tersane sahibinin ipotek hakkı",
+    "Yapı halindeki gemi ipoteği",
+    "Gemi inşaa sözleşmesi, donatan",
+    "Gemi yönetim sözleşmesi",
+    "Gemi alım satım sözleşmesi (gemi finansı)",
+    "Deniz kazaları, çatma, kurtarma yardım",
+    "Müşterek avarya, iş hukuku",
+    "Bireysel iş sözleşmeleri",
+    "Iş kazaları ve sorumluluk"
+   ],
+   "kod": "GIM3110"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-dizel-makineleri",
+   "ad": "Gemi Dizel Makineleri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GIM3111"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-mukavemeti",
+   "ad": "Gemi Mukavemeti",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Genel mukavemet bilgilerinin hatırlatılması",
+    "Gemilerin boyuna mukavemetin incelenmesine giriş",
+    "Gemi bünyesinin global yapısal modellemesi",
+    "Boyuna mukavemet hesabı projesinin tanıtımı ve dağıtılması",
+    "Zorunlu projenin örneklerle açıklanması",
+    "Enine mukavemete I",
+    "Enine mukavemet II",
+    "Gemi bünyesinin yapısal alt gruplar olarak modellemesi",
+    "Geminin en kesitinin düzlem çerçeve olarak modellemesi",
+    "Sürekli kiriş sistemlerinin analizi için çözüm yöntemleri",
+    "Geometrik ve cross çözüm metotları",
+    "Gemi elemanlarının local yapısal modeli",
+    "Izgara system analizi ve gemi levha mukavemetine giriş",
+    "Sonlu Elemanlar Yöntemlerie giriş"
+   ],
+   "kod": "GIM3201"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-yardimci-makineleri",
+   "ad": "Gemi Yardımcı Makineleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Birim dönüşümleri, basınç, sıcaklık kavramları",
+    "Gemi yardımcı makinelerinde kullanılan manometre, geyç termometre, ölçme aletlerinin çalışma prensipleri",
+    "Borular ve Bağlantı Elemanları",
+    "Valfler ve Kontrol Elemanları",
+    "Tulumbalar (pompalar)",
+    "Fanlar ve Kompresörler",
+    "Isı Değiştiriciler",
+    "Kondensörler",
+    "Yakıt, Yağlama Yağı ve Seperatörleri",
+    "İklimlendirme sistemleri",
+    "Yük Elleçleme Sistemleri",
+    "Dümen ve dümen makineleri",
+    "Yalpa sönümleyiciler",
+    "Diğer yardımcı sistemler"
+   ],
+   "kod": "GIM3202"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-dizayni",
@@ -546,7 +1290,32 @@
     "Proje çizim ve sunum standartları",
     "Fizibite, maliyetlendirme, şartname, teklif hazırlama"
    ],
-   "kod": "GIM3201"
+   "kod": "GIM3203"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-yapi-elemanlari",
+   "ad": "Gemi Yapı Elemanları",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, Tekneve elemanları",
+    "Yapısal dizayn faktörleri, postalama sistemleri",
+    "Tekne elemanları ve kaynak",
+    "Yapısal kurallar ve kural kuruluşları",
+    "Direct hesaplama ile dizayn",
+    "Gemi yapısının detay dizaynı, gemi tipleri",
+    "Kuru yük gemisi yapısal dizaynı, tanker",
+    "Dökme yük ve sıvı gaz tankerlerinin yapısal dizaynı",
+    "Cevher gemileri ve dökme yük gemilerinin yapısal dizaynı",
+    "Konteyner gemilerinin yapısal dizaynı, Ro-ro",
+    "Yolcu ve balıkçı gemilerinin yapısal dizaynı",
+    "Çelikdışı yapısal malzemeler",
+    "Fiberglas, ağaç, aluminyum ve beton",
+    "Kargo elleçleme sistemleri"
+   ],
+   "kod": "GIM3204"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-isi-transferi",
@@ -571,32 +1340,7 @@
     "Isıl ışınımın esasları",
     "Işınımla ısı transferi"
    ],
-   "kod": "GIM3202"
-  },
-  {
-   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-yapi-elemanlari",
-   "ad": "Gemi Yapı Elemanları",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Statik Analiz ve Denge Prensipleri",
-    "Kirişlerde Kesit Tesirleri: İç kuvvetlerin belirlenmesi, Kesme kuvveti ve Eğilme momenti tanımları",
-    "Kirişlerde Kesit Tesirleri",
-    "Eğilme Teorisi ve Gerilme Analizi",
-    "Kirişlerde Şekil Değiştirme",
-    "Gemi Kirişi Teorisi ve Yapısal Hasar Mekanizmaları",
-    "Gemi Yapısal Elemanları, Bağlantılar ve Süreklilik",
-    "Gemi Yapısal Elemanları, Üst Yapılar ve Açıklıklar",
-    "Gemi Yapısal Elemanları, İç Bölmeler: Su geçirmez perdeler, Tanklar, Punteller, Baş ve Kıç yapısı, Dümen",
-    "Türk Loydu Kuralları ile Yapısal Tasarım ve Python Uygulamaları",
-    "Türk Loydu Kurallarına Göre Borda Konstrüksiyonu ve Python Uygulamaları",
-    "Türk Loydu Kurallarına Göre Güverte Konstrüksiyonu ve Python Uygulamaları",
-    "Türk Loydu Kurallarına göre Su geçirmez perde ve tank perdesi konstrüksiyonu ve Python uygulamaları",
-    "Karmaşık Gemi Yapılarının Kiriş Teorisine İndirgenmesi ve Analizi"
-   ],
-   "kod": "GIM3203"
+   "kod": "GIM3205"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-elektrigi-ve-elektroteknik",
@@ -621,39 +1365,190 @@
     "Bazı faydalı devre analizi teknikleri: Thevenin ve Norton teoremleri, maksimum güç transferi",
     "Güç/Enerji: Güç, çalışma ve enerji (kinetik ve potansiyel)"
    ],
-   "kod": "GIM3204"
+   "kod": "GIM3206"
   },
   {
-   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-mukavemeti",
-   "ad": "Gemi Mukavemeti",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 3,
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-sevk-sistemleri",
+   "ad": "Gemi Sevk Sistemleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Genel mukavemet bilgilerinin hatırlatılması",
-    "Gemilerin boyuna mukavemetin incelenmesine giriş",
-    "Gemi bünyesinin global yapısal modellemesi",
-    "Boyuna mukavemet hesabı projesinin tanıtımı ve dağıtılması",
-    "Zorunlu projenin örneklerle açıklanması",
-    "Enine mukavemete I",
-    "Enine mukavemet II",
-    "Gemi bünyesinin yapısal alt gruplar olarak modellemesi",
-    "Geminin en kesitinin düzlem çerçeve olarak modellemesi",
-    "Sürekli kiriş sistemlerinin analizi için çözüm yöntemleri",
-    "Geometrik ve cross çözüm metotları",
-    "Gemi elemanlarının local yapısal modeli",
-    "Izgara system analizi ve gemi levha mukavemetine giriş",
-    "Sonlu Elemanlar Yöntemlerie giriş"
+    "Sevk çeşitleri",
+    "Uskur pervaneler",
+    "Hatvesi Kontrol edilebilir pervaneler",
+    "Nozullu pervaneler",
+    "Zıt Dönüşlü pervaneler",
+    "Voith-Schneider pervaneler",
+    "Grim Tekerlekli pervaneler",
+    "Z Sürüşlü pervaneler",
+    "Yüzey yarıcı pervaneler",
+    "Kavitasyon",
+    "Süper kavitasyonlu pervaneler",
+    "Ardıl pervaneler",
+    "Su jeti sevk sistemi",
+    "Grotheus dağıtıcıları"
    ],
-   "kod": "GIM4101"
+   "kod": "GIM3207"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-kariyer-danismanligi",
+   "ad": "Kariyer Danışmanlığı",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi İnşaatı ve Gemi Makineleri mühendisi görev tanımı",
+    "Gemi İnşaatı ve Gemi Makineleri mühendisi çalışma alanları",
+    "Sivil Tersaneler",
+    "Askeri tersaneler",
+    "Savunma Sanayii Projeleri",
+    "Klas kuruluşları",
+    "Arge şirketleri",
+    "Saha mühendisliği",
+    "Gemi/yat tasarım ofisleri",
+    "Akademisyenlik",
+    "Uluslararası tersaneler, denizcilik ve sigorta şirketleri",
+    "Deniz Kuvvetleri Komutanlığı çalışma yerleri",
+    "Mezuniyet öncesi gerekli donanımlar",
+    "Gemi İnşa sektöründe yabancı dilin önemi"
+   ],
+   "kod": "GIM3208"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-yapisi-ve-elemanlari",
+   "ad": "Gemi Yapısı ve Elemanları",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Cisimlerin mukavemetinin temelleri",
+    "Boyutlandırmayı etkileyen faktörler: Açıklık, yük, malzeme, sınır koşulu",
+    "Kesme kuvveti, eğilme momenti, sehim, normal ve kayma gerilmesi",
+    "Atalet momenti hesabı, Kesit modülü hesabı",
+    "Temel mukavemet ilkeleriyle boyutlandırma",
+    "Klas kuruluşları kurallarıyla boyutlandırma",
+    "Farklı yapı sistemlerinin tanıtılması",
+    "Enine, boyuna ve karışık yapı sistemleri-I",
+    "Enine, boyuna ve karışık yapı sistemleri-II",
+    "Dip, borda ve güverte yapı elemanları",
+    "Orta kesit yapı elemanlarının detay tasarımı",
+    "Perde ve puntellerin tasarımı-I",
+    "Perde ve puntellerin tasarımı-II",
+    "Dip, borda ve güverte levhalarının tasarımı"
+   ],
+   "kod": "GIM3209"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş kazası ve meslek hastalığından doğan tazminat davaları",
+    "Tazminat Türleri",
+    "Destekten Yoksun Kalma Tazminatı",
+    "Manevi Tazminat",
+    "İş sağlığı ve güvenliği önlemlerini almayan işverenlere uygulanacak kamu hukuku yaptırımları",
+    "İdari Yaptırımlar",
+    "Cezai Yaptırımlar",
+    "İşyerinde iş sağlığı ve güvenliği örgütlenmesi",
+    "İş Güvenliği Kurulu Oluşturma Yükümü",
+    "İşyeri Sağlık ve Güvenlik Birimi ve Ortak Sağlık ve Güvenlik Birimi",
+    "Uluslararası mevzuatta iş sağlığı ve güvenliği",
+    "Uluslararası Çalışma Örgütü'nün İş Sağlığı ve Güvenliği Mevzuatı",
+    "Avrupa Birliği'nin İş Sağlığı ve Güvenliği Mevzuatı",
+    "Ulusal Mevzuatın Uluslararası Mevzuat Karşısındaki Durumunun Değerlendirilmesi"
+   ],
+   "kod": "GIM3210"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-atolye",
+   "ad": "Atölye",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Atölye güvenliği ve iş sağlığı",
+    "Ölçme ve kontrol aletleri",
+    "Markalama, eğeleme ve gönyeleme",
+    "Kesme ve delme işlemleri",
+    "Vida açma uygulamaları",
+    "Torna tezgâhı uygulamaları",
+    "Freze tezgâhı uygulamaları",
+    "Kaynak yöntemleri",
+    "Ark kaynağı uygulamaları",
+    "Oksi-asetilen kaynağı",
+    "Boru işleri ve montaj teknikleri",
+    "Isıl işlem ve yapıştırma teknikleri",
+    "Makine dairesi bakım uygulamaları",
+    "Makine dairesi bakım uygulamaları"
+   ],
+   "kod": "GIM3211"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gem-ins-gem-san-is-gv-isc-sg",
+   "ad": "Gem. İnş. &Gem. San. İş Gv. &İşç. Sğ",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GIM3212"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-elektrik-sistemleri",
+   "ad": "Gemi Elektrik Sistemleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi elektriğinin genel tanımı",
+    "Elektrik ve bileşenleri",
+    "Ohm kanunu",
+    "Kirşof yasaları",
+    "Akım analiz metotları",
+    "Doğru akım",
+    "Alternatif akım",
+    "Gemilerde kullanılan elektrik makineleri",
+    "Güç sistemleri",
+    "Kablolama ve güvenlik"
+   ],
+   "kod": "GIM3213"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-buhar-ve-gaz-turbinleri",
+   "ad": "Gemi Buhar ve Gaz Türbinleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GIM3214"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-ve-makine-tasarimi-projesi",
+   "ad": "Gemi ve Makine Tasarımı Projesi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "GIM3215"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-hareket-ve-manevralari",
    "ad": "Gemi Hareket ve Manevraları",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Gemi hareketlerine giriş",
@@ -671,32 +1566,7 @@
     "Gemi Manevralarına Giriş",
     "Hareket Denklemleri ve Doğrusal Stabilite"
    ],
-   "kod": "GIM4102"
-  },
-  {
-   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-yardimci-makineleri",
-   "ad": "Gemi Yardımcı Makineleri",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Birim dönüşümleri, basınç, sıcaklık kavramları",
-    "Gemi yardımcı makinelerinde kullanılan manometre, geyç termometre, ölçme aletlerinin çalışma prensipleri",
-    "Borular ve Bağlantı Elemanları",
-    "Valfler ve Kontrol Elemanları",
-    "Tulumbalar (pompalar)",
-    "Fanlar ve Kompresörler",
-    "Isı Değiştiriciler",
-    "Kondensörler",
-    "Yakıt, Yağlama Yağı ve Seperatörleri",
-    "İklimlendirme sistemleri",
-    "Yük Elleçleme Sistemleri",
-    "Dümen ve dümen makineleri",
-    "Yalpa sönümleyiciler",
-    "Diğer yardımcı sistemler"
-   ],
-   "kod": "GIM4103"
+   "kod": "GIM4101"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-uluslararasi-denizcilik-sozlesmeleri",
@@ -721,7 +1591,7 @@
     "Tonalito 1969 Sözleşmesi",
     "Uluslararası sözleşmelere göre gemide bulundurulacak belgeler"
    ],
-   "kod": "GIM4104"
+   "kod": "GIM4102"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-kontrol-sistemleri",
@@ -746,7 +1616,7 @@
     "Kök yer eğrileri",
     "Uygulama"
    ],
-   "kod": "GIM4105"
+   "kod": "GIM4103"
   },
   {
    "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-tersane-isletme-ve-organizasyonu",
@@ -771,7 +1641,145 @@
     "İş sağlığı ve güvenliği, ISO 9001, ISO 14001 ve ISO 45001 yönetim sistemleri",
     "Gemi havuzlama, gemi sökümü ve tersane otomasyonu"
    ],
+   "kod": "GIM4104"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-deniz-ve-liman-isletmeciligi",
+   "ad": "Deniz ve Liman İşletmeciliği",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Deniz Taşımacılığının Tarihsel Gelişimi ve Uluslararası Deniz Ticareti",
+    "Deniz Ticareti ve Ulaştırmasına İlişkin Temel Kavramlar",
+    "Deniz Taşımacılığında Yük ve Gemi Türleri",
+    "Deniz Taşımacılığı Türleri ve Deniz Ticaretinde Piyasalar",
+    "Deniz Taşımacılığında Aktörler ve İşlevleri",
+    "Deniz Taşımacılığında Ana Ticaret Rotaları",
+    "Gemi Tescili ve Bayraklar",
+    "Liman İşletmeciliğinde Temel Kavramlar ve Taraflar",
+    "Limanlarda Verilen Hizmetler",
+    "Liman Tasarımı ve Planlaması",
+    "Yük Elleçleme Ekipmanları",
+    "Liman Operasyonları ve Verimliliği",
+    "Limanlarda Yönetim ve Organizasyon",
+    "Liman İşletmeciliğinde Güncel Konular"
+   ],
+   "kod": "GIM4105"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-makine-elamanlari",
+   "ad": "Makine Elamanları",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Mukavemet hesabının amacı, İç ve dış kuvvet, gerilme, normal gerilme, kayma gerilmesi, Basit Gerilme Halleri",
+    "Mukavemet Sınırlarını Belirleme Deneyleri, Statik ve dinamik deneyler, Yorulma ve Ömür",
+    "Bileşik gerilmelerde yapılan hesaplamaların akma gerilmesi ile mukayese edilmesinin mantığının anlaşılması",
+    "Bağlama elemanları, kaynak bağlantıları",
+    "Cıvata Bağlantıları, Vidanın oluşturulması ve çeşitleri, Cıvata bağlantılarında sıkma momenti hesabı",
+    "Ön gerilme teorisi, Sızdırmazlığı sağlamak için gereken şart. Ön gerilme ile bağlanan cıvataların hesabı",
+    "Mil-Göbek Bağlantıları Pimler, pernolar ve akslar",
+    "Radyal ve eksenel monte edilen pimler, Pimlerin hesap yöntemi",
+    "Kamalı ve profilli miller, Kama bağlantıları",
+    "Uygulama",
+    "Uygulama",
+    "Miller ve Akslar Millerin, mukavemet, deformasyon ve titreşim hesabı",
+    "Elastik Bağlama Elemanları, Yaylar",
+    "Uygulama"
+   ],
    "kod": "GIM4106"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-isletmeciligi",
+   "ad": "Gemi İşletmeciliği",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders kapsamında",
+    "Deniz taşımacılığının tanımı",
+    "Kargo Liner",
+    "Büyük hacimli taşımacılık",
+    "Tanker taşımacılığı",
+    "Gemi sigortaları",
+    "Gemi inşaatı ve finansmanı",
+    "Mühendislik ekonomisi hesapları",
+    "Bir gemi işletme şirketinin yapısı",
+    "Gemi işletme maliyet hesapları",
+    "Gemi kiralama türleri ve antlaşmaları konusunda öğrenciler bilgilendirilir"
+   ],
+   "kod": "GIM4107"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-titresimleri",
+   "ad": "Gemi Titreşimleri",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ana kavramlar ve bileşenler, dış kuvvetler ve etkileri, temel ilkeler",
+    "Tek ve çok serbestlik dereceli sistemlerin serbest ve zorlanmış (harmonik ve periyodik kuvvetler altında)",
+    "Dinamik karakteristikler",
+    "Modal analiz",
+    "Sürekli sistemlerin sonlu eleman yöntemi ile titreşim analizi",
+    "Gemi yapılarının zorlanmış titreşimi",
+    "Titreşim ölçümüne giriş",
+    "Gemi yapılarında titreşim azaltılması, Gemi titreşim kriterleri"
+   ],
+   "kod": "GIM4108"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-shipyard-organization",
+   "ad": "Shipyard Organization",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş ve üretim yönetimi",
+    "Gemi üretiminin öğeleri",
+    "Tersane yerleşimi ve iş",
+    "Malzeme akışı",
+    "Iş (proses) analizi",
+    "Gemi inşaatında bilgi akışı",
+    "Gemi üretim kademeleri ve tesisleri",
+    "Üretim planlama ve kontrolu",
+    "Organizasyon teorisi",
+    "Kalite yönetimi",
+    "Bilgisayar uygulamaları"
+   ],
+   "kod": "GIM4201"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-hesaplamali-akiskanlar-mekanigi",
+   "ad": "Hesaplamalı Akışkanlar Mekaniği",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hesaplamalı Akışkanlar Dinamiğine giriş ve temel akışkanlar mekaniği kavram ve denklemleri",
+    "Veri işleme yöntemleri, panel metotları",
+    "Ayrıklaştırma yöntemleri, kararlılık, kesme hatası",
+    "Tutarlılık, yakınsaklık, algoritma tipleri",
+    "Kısmi diferansiyel denklemlerin sınıflandırılması ve sonlu farklar metodu",
+    "Parabolik, eliptik",
+    "Hiperbolik kısmi diferansiyel denklem sayısal çözümleri",
+    "Sınır koşulları, başlangıç koşulları",
+    "Sonlu hacim metodu, RANS denklemleri",
+    "Türbülans modellerine giriş, sayısal ağ örgüleri",
+    "Ağ örgüsü oluşturulması, ağdan bağımsızlık",
+    "HAD ile akış alanı çözümleri: dış akışlar",
+    "Kapalı akışlar, duvar cidarı, ayrılmalı akışlar",
+    "Zamana bağlı akışlar ve girdap salınımı"
+   ],
+   "kod": "GIM4202"
   }
  ]
 }
