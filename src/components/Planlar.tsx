@@ -2,7 +2,7 @@ import Link from "next/link";
 import { tasarrufHesapla, type Paket } from "@/lib/paketler";
 import { tlYaz } from "@/lib/uyelik";
 
-const ortak = ["Bölümündeki tüm dersler", "Haftalık müfredat", "Sınırsız örnek vize & final", "Kişisel çalışma asistanı", "İlerleme takibi", "Konu notları"];
+const ortak = ["Bölümündeki tüm dersler, tüm haftalar", "Konu anlatımı, notlar ve videolar", "Sınırsız test, örnek vize ve final", "Yanlış defteri ve günlük çalışma planı", "Kişisel asistan", "Kendi notundan özet ve örnek vize"];
 
 export default function Planlar({ paketler, hedef, kapali = false }: { paketler: Paket[]; hedef: (paketId: string) => string; kapali?: boolean }) {
   if (!paketler.length) return <p className="text-center text-slate-600">Şu an satışta paket yok.</p>;

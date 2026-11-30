@@ -5,10 +5,15 @@ import { bolumGetir } from "@/lib/depo";
 import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
 import { oturumGetir } from "@/lib/uyelik";
 import { aktifPaketler } from "@/lib/paketler";
+import UyelikKarsilastirma from "@/components/ana/UyelikKarsilastirma";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = { title: "Üyelik · e-üni" };
+export const metadata: Metadata = {
+  title: "Üyelik ve fiyatlar · e-üni",
+  description: "Ücretsiz hesap ile Premium üyelik karşılaştırması ve dönemlik/yıllık paket fiyatları. Her dersin ilk haftası ücretsiz.",
+  alternates: { canonical: "/uyelik" },
+};
 
 const kazanimlar = [
   { ikon: "🗂", baslik: "Bölümüne özel içerik", metin: "Kayıtta seçtiğin bölümün tüm dersleri, hafta hafta müfredatıyla.", renk: "bg-lila" },
@@ -52,6 +57,11 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
         )}
         <Planlar paketler={paketler} kapali={!satisAcik} hedef={(id) => (oturum ? `/odeme?plan=${id}` : `/kayit`)} />
         {!oturum && <p className="mt-6 text-center text-sm text-slate-600">Zaten hesabın var mı? <Link href="/giris?sonra=/uyelik" className="font-bold text-mavi-600 hover:underline">Giriş yap</Link></p>}
+      </section>
+
+      <section className="kapsayici max-w-5xl py-8" aria-labelledby="karsilastirma-baslik">
+        <h2 id="karsilastirma-baslik" className="baslik text-center text-3xl">Ücretsiz ve Premium karşılaştırması</h2>
+        <div className="mt-8"><UyelikKarsilastirma /></div>
       </section>
 
       <section className="kapsayici py-8">

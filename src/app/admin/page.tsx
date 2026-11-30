@@ -15,15 +15,18 @@ import KatalogIstekleri from "@/components/admin/KatalogIstekleri";
 import KimlikIncelemesi from "@/components/admin/KimlikIncelemesi";
 import { sql } from "@/lib/db";
 import { bekleyenIstekSayisi } from "@/lib/icerikIstek";
+import { bekleyenYorumlar } from "@/lib/yorumlar";
+import YorumOnayi from "@/components/admin/YorumOnayi";
 
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
 export default async function GenelBakis() {
-  const [s, gunluk, ai, istekler, kimlik, kaynaklar, icerikIstek] = await Promise.all([
+  const [s, gunluk, ai, istekler, kimlik, kaynaklar, icerikIstek, yorumlar] = await Promise.all([
     genelIstatistik(), gunlukKayitlar(30), notMaliyeti().catch(() => null), acikIstekler().catch(() => []),
     sql()<{ id: string; ad: string; universite: string }[]>`select id, ad || ' ' || soyad as ad, universite from profiller where kimlik_inceleme order by ad limit 50`.catch(() => []),
     kayitKaynaklari(30).catch(() => []),
     bekleyenIstekSayisi(),
+    bekleyenYorumlar(),
   ]);
   const kartlar = [
     { ad: "Öğrenci", deger: s.ogrenci, alt: `Bu hafta +${s.hafta_kayit} · bugün +${s.bugun_kayit}`, href: "/admin/ogrenciler" },
@@ -50,7 +53,7 @@ export default async function GenelBakis() {
       {(icerikIstek.n > 0 || s.bekleyen_odeme > 0 || !paytrHazirMi() || !aiHazirMi() || !ikiAdimAcikMi() || process.env.SITE_SIFRESI) && (
         <div className="space-y-2">
           {icerikIstek.n > 0 && <p className="rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">📩 {icerikIstek.n} bekleyen ders/video isteği var. <Link href="/admin/istekler" className="font-bold underline">İstekleri aç</Link></p>}
-          {process.env.SITE_SIFRESI && <p className="rounded-2xl bg-lila px-4 py-2.5 text-sm text-lila-koyu">🔒 Özel test modu açık: site şifreyle korunuyor. Yayına alırken Vercel&apos;den SITE_SIFRESI değişkenini silin.</p>}
+          {process.env.SITE_SIFRESI && <p className="rounded-2xl bg-lila px-4 py-2.5 text-sm text-lila-koyu">🔒 Açılış öncesi mod açık: ziyaretçiler “Çok yakında” sayfasını görüyor; ekip /onizleme adresinden şifreyle giriyor. Yayına alırken Vercel&apos;den SITE_SIFRESI değişkenini silin.</p>}
           {!ikiAdimAcikMi() && <p className="rounded-2xl bg-pembe px-4 py-2.5 text-sm text-pembe-koyu">⚠ E-posta kodlu doğrulama KAPALI: e-posta gönderimi (Resend) kurulmadı. Kayıt ve girişte kod istenmiyor. Vercel&apos;e RESEND_API_KEY ve EPOSTA_GONDEREN eklenince kendiliğinden açılır.</p>}
           {s.bekleyen_odeme > 0 && <p className="rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">⚠ {s.bekleyen_odeme} ödeme 1 saatten uzun süredir sonuçlanmadı. <Link href="/admin/odemeler?durum=bekliyor" className="font-bold underline">İncele</Link></p>}
           {!paytrHazirMi() && <p className="rounded-2xl bg-mavi-100 px-4 py-2.5 text-sm text-mavi-700">ℹ PayTR yapılandırılmadı: online ödeme kapalı, öğrencilere Öğrenciler sekmesinden manuel üyelik verebilirsin.</p>}
@@ -59,6 +62,7 @@ export default async function GenelBakis() {
       )}
 
       <KimlikIncelemesi liste={kimlik} />
+      <YorumOnayi liste={yorumlar} />
       <KayitKaynaklari satirlar={kaynaklar} />
       <KatalogIstekleri istekler={istekler} />
       <BildirimAyari pushHazir={pushHazirMi()} cronHazir={Boolean(process.env.CRON_SECRET)} />

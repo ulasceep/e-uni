@@ -8,6 +8,8 @@ import OneriKartlari from "@/components/asistan/OneriKartlari";
 import { SINAV_TURLERI, planOlustur } from "@/lib/calismaPlani";
 import { defterOzeti } from "@/lib/yanlisDefteri";
 import { trGun } from "@/lib/zaman";
+import YorumFormu from "@/components/yorum/YorumFormu";
+import { kendiYorumum, kisaAd, YORUM_ICIN_SINAV } from "@/lib/yorumlar";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Ana sayfam · e-üni" };
@@ -15,7 +17,7 @@ export const metadata: Metadata = { title: "Ana sayfam · e-üni" };
 export default async function PanelSayfasi() {
   const oturum = await girisGerekli("/panel");
   const erisim = erisimVarMi(oturum);
-  const [sinavlar, dersler, bolum, analiz, plan, defter] = await Promise.all([
+  const [sinavlar, dersler, bolum, analiz, plan, defter, yorum] = await Promise.all([
     kullaniciSinavlari(oturum.kullaniciId, 100),
     tumDersler(),
     oturum.profil ? bolumGetir(oturum.profil.bolumId) : undefined,
@@ -23,6 +25,7 @@ export default async function PanelSayfasi() {
     // Güncelleme tabloları yoksa (SQL çalıştırılmadıysa) bu kartlar gizlenir, panel yine açılır
     erisim ? planOlustur(oturum.kullaniciId).catch(() => null) : null,
     erisim ? defterOzeti(oturum.kullaniciId).catch(() => null) : null,
+    kendiYorumum(oturum.kullaniciId),
   ]);
   const siradaki = plan?.sinavlar[0];
   const dersAdi = new Map(dersler.map((d) => [d.id, d]));
@@ -189,6 +192,14 @@ export default async function PanelSayfasi() {
           </ul>
         )}
       </section>
+
+      {/* Gerçek öğrenci yorumu: siteyi kullanmış (sınav bitirmiş) öğrenciden istenir */}
+      {oturum.profil && !adminMi(oturum) && (yorum || biten.length >= YORUM_ICIN_SINAV) && (
+        <YorumFormu
+          mevcut={yorum && { metin: yorum.metin, puan: yorum.puan, durum: yorum.durum }}
+          ornekAd={{ kisa: kisaAd(oturum.profil.ad, oturum.profil.soyad), ilk: oturum.profil.ad.trim().split(/\s+/)[0] }}
+        />
+      )}
     </div>
   );
 }

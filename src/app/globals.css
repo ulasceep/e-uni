@@ -220,6 +220,9 @@ body {
 .giris-animasyonu-2 { animation: belir .6s .12s cubic-bezier(.2,.7,.2,1) both; }
 .giris-animasyonu-3 { animation: belir .6s .24s cubic-bezier(.2,.7,.2,1) both; }
 
+/* Ekranın altında kalan ana sayfa bölümleri görünene kadar çizilmez (ilk açılış hızlanır) */
+.ertele-ciz > section { content-visibility: auto; contain-intrinsic-size: auto 720px; }
+
 /* Hareketi azalt tercihi: tüm süs animasyonları kapanır */
 @media (prefers-reduced-motion: reduce) {
   .arka-plan span, .parlak-yazi, .yuzen, .yuzen-2, .yuzen-3, .belir, .giris-animasyonu, .giris-animasyonu-2, .giris-animasyonu-3 { animation: none !important; }
