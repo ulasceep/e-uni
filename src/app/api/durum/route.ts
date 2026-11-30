@@ -24,18 +24,19 @@ export async function GET() {
   if (tc && tc.length < 32) no(`TC_GIZLI_ANAHTAR ${tc.length} karakter; en az 32 olmalı`);
   else if (tc) ok(`TC_GIZLI_ANAHTAR uzunluğu yeterli (${tc.length})`);
   if (process.env.NVI_DOGRULAMA) no("NVI_DOGRULAMA artık kullanılmıyor (kimlik doğrulaması her zaman açık); Vercel'den silebilirsiniz");
-  if (!(process.env.RESEND_API_KEY && process.env.EPOSTA_GONDEREN)) no("E-posta gönderimi kurulmadı: kayıt ve girişte e-posta kodu İSTENMİYOR");
+  if (!(process.env.RESEND_API_KEY && process.env.EPOSTA_GONDEREN)) no("E-posta gönderimi kurulmadı: e-posta kodu gönderilemediği için GİRİŞ VE KAYIT KAPALI (RESEND_API_KEY ve EPOSTA_GONDEREN gerekli)");
   else ok("E-posta kodlu kayıt/giriş açık");
 
   // NVİ kimlik servisi erişimi (geçerli biçimde ama gerçek olmayan bir kimlikle sorgu: "false" dönmesi erişimin çalıştığını gösterir)
   try {
     await nviDogrula({ tc: "10000000146", ad: "DENEME", soyad: "DENEME", dogumYili: 1990 });
-    ok("NVİ kimlik doğrulama servisine erişiliyor");
+    ok(`NVİ kimlik doğrulama servisine erişiliyor${process.env.NVI_ARACI_ANAHTAR ? " (Türkiye'deki aracı sunucu üzerinden)" : ""}`);
   } catch (e) {
     const ayrinti = (e as { ayrinti?: string }).ayrinti;
     no(`NVİ kimlik doğrulama servisine erişilemiyor: ${(e as Error).message}${ayrinti ? ` (${ayrinti})` : ""}`);
     satir.push("  → Kayıtlar engellenmez; kimliği doğrulanamayanlar yönetim panelinde 'elle kontrol' listesine düşer.");
-    if (/rejected|reddedil|engel|forbidden|403|access denied/i.test(ayrinti ?? "")) satir.push("  → NVİ, sunucunun IP adresini reddediyor gibi görünüyor (yurt dışı IP engeli). NVI_SERVIS_URL ile Türkiye'deki bir aktarıcı adres verilebilir.");
+    if (!process.env.NVI_ARACI_ANAHTAR) satir.push("  → NVİ yurt dışı bağlantılarını kabul etmiyor. Türkiye'deki aracı sunucuyu kurun: scripts/nvi-araci/KURULUM.md (NVI_SERVIS_URL, NVI_YABANCI_SERVIS_URL, NVI_ARACI_ANAHTAR).");
+    else satir.push("  → Aracı sunucu tanımlı ama yanıt vermiyor: sunucunun açık olduğunu ve https://.../saglik adresinin \"ok\" döndüğünü kontrol edin.");
   }
 
   const supaUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").trim();

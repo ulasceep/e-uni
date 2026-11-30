@@ -19,6 +19,13 @@ export function tcOzet(tc: string): string {
   return createHmac("sha256", gizli).update(tc).digest("hex");
 }
 
+/**
+ * NVİ yalnızca Türkiye'den gelen bağlantılara yanıt verir. Site yurt dışında (Vercel) çalıştığı için sorgu,
+ * Türkiye'deki aracı sunucuya (scripts/nvi-araci) gönderilebilir: NVI_SERVIS_URL / NVI_YABANCI_SERVIS_URL o sunucuyu
+ * gösterir, NVI_ARACI_ANAHTAR her istekte başlıkta gider (aracı, anahtarı bilmeyen isteği reddeder).
+ */
+const araciBasligi = (): Record<string, string> => (process.env.NVI_ARACI_ANAHTAR ? { "x-araci-anahtar": process.env.NVI_ARACI_ANAHTAR } : {});
+
 const xmlKacis = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 
 /** NVİ servisine ulaşılamadı ya da servis beklenmeyen yanıt verdi. `ayrinti`: HTTP durumu ve yanıtın başı (teşhis için, kullanıcıya gösterilmez) */
@@ -47,7 +54,7 @@ export async function nviDogrula(p: { tc: string; ad: string; soyad: string; dog
   try {
     yanit = await fetch(url, {
       method: "POST",
-      headers: { "Content-Type": "text/xml; charset=utf-8", SOAPAction: '"http://tckimlik.nvi.gov.tr/WS/TCKimlikNoDogrula"' },
+      headers: { ...araciBasligi(), "Content-Type": "text/xml; charset=utf-8", SOAPAction: '"http://tckimlik.nvi.gov.tr/WS/TCKimlikNoDogrula"' },
       body: govde,
       signal: AbortSignal.timeout(10_000),
       cache: "no-store",
@@ -86,7 +93,7 @@ export async function nviYabanciDogrula(p: { kimlikNo: string; ad: string; soyad
   try {
     yanit = await fetch(url, {
       method: "POST",
-      headers: { "Content-Type": "text/xml; charset=utf-8", SOAPAction: '"http://tckimlik.nvi.gov.tr/WS/YabanciKimlikNoDogrula"' },
+      headers: { ...araciBasligi(), "Content-Type": "text/xml; charset=utf-8", SOAPAction: '"http://tckimlik.nvi.gov.tr/WS/YabanciKimlikNoDogrula"' },
       body: govde,
       signal: AbortSignal.timeout(10_000),
       cache: "no-store",

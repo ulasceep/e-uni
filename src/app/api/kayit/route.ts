@@ -95,7 +95,9 @@ async function kayitIsle(req: Request) {
   if (epostaVar) return hata("Bu e-posta ile zaten bir hesap var. Giriş yapmayı dene.", 409);
 
   // E-posta doğrulaması: önce kimlik doğrulanır ve koda gider; hesap ancak kod doğru girilince açılır.
-  const ikiAdim = ikiAdimAcikMi();
+  // E-posta kodu zorunlu: e-posta servisi (Resend) kurulmadıysa kod gönderilemez, giriş/kayıt yapılmaz (kod atlanmaz)
+  if (!ikiAdimAcikMi()) return hata("E-posta doğrulama servisi şu an kullanılamıyor. Biraz sonra tekrar dene.", 503);
+  const ikiAdim = true;
   const kimlikOzeti = veriOzeti({ tc: v.tc, ad: v.ad, soyad: v.soyad, yil: v.dogumYili, gun: v.dogumGun ?? null, ay: v.dogumAy ?? null, yabanci: v.yabanci, eposta: v.eposta });
   let kimlikInceleme = false;
   let kimlikDogrulandi = false;

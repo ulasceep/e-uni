@@ -11,8 +11,8 @@ create table public.paketler (
   olusturulma timestamptz not null default now()
 );
 insert into public.paketler (id, ad, aciklama, fiyat_kurus, gun, one_cikan, sira) values
-  ('donem', '1 Dönem', 'Bir dönem (yaklaşık 6 ay) sınırsız erişim', 100000, 183, false, 1),
-  ('yil', '1 Yıl', 'İki dönem (12 ay) sınırsız erişim', 160000, 365, true, 2);
+  ('donem', '1 Dönem', 'Bir dönem (yaklaşık 6 ay) sınırsız erişim', 120000, 183, false, 1),
+  ('yil', '1 Yıl', 'İki dönem (12 ay) sınırsız erişim', 180000, 365, true, 2);
 
 -- Ödeme anındaki paket bilgisi kopyalanır; paket sonradan değişse de ödeme etkilenmez
 alter table public.odemeler drop constraint if exists odemeler_plan_check;
