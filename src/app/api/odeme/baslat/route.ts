@@ -31,7 +31,8 @@ export async function POST(req: Request) {
   const p = await paketGetir(plan);
   if (!p || !satista(p)) return NextResponse.json({ hata: "Bu paket artık satışta değil." }, { status: 400 });
   // İçeriği hazır olmayan bölüme satış yapılmaz (yönetici deneme amaçlı satın alabilir)
-  if (oturum.profil.rol !== "admin" && !(await satisAcikMi(oturum.profil.bolumId)).acik) {
+  // İngilizce Hazırlık bölümden bağımsızdır; bölüm satış ayarı ona uygulanmaz
+  if (p.tur === "bolum" && oturum.profil.rol !== "admin" && !(await satisAcikMi(oturum.profil.bolumId)).acik) {
     return NextResponse.json({ hata: SATIS_KAPALI_MESAJI }, { status: 403 });
   }
   // Kimliği henüz doğrulanmamış hesap: ilk satın almada T.C. Kimlik (NVİ) doğrulaması

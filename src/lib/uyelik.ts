@@ -14,8 +14,12 @@ export type Profil = {
  * kapsam: "tum" = bölümün tüm dersleri (yıllık, 300+ gün), "secili" = dönemlik/yaz okulu: yalnızca onaylanan en fazla `dersSiniri` ders
  * aktifId: şu an geçerli üyelik kaydı (dönemlik ders kilidi bu kayda bağlanır)
  * dersSiniri: paketin ders sınırı (paketler.ders_siniri; boşsa DONEMLIK_DERS_SINIRI), "tum" kapsamda null
+ * Bu alanların hepsi bölüm üyeliğine aittir; İngilizce Hazırlık üyeliği ayrı tutulur (ingilizceBitis) ve bölüm derslerini açmaz.
  */
-export type Uyelik = { aktif: boolean; paketAd: string | null; bitis: string | null; kapsam: "tum" | "secili" | null; aktifId: string | null; dersSiniri: number | null };
+export type Uyelik = {
+  aktif: boolean; paketAd: string | null; bitis: string | null; kapsam: "tum" | "secili" | null; aktifId: string | null; dersSiniri: number | null;
+  ingilizceBitis: string | null;
+};
 /** Bu süreden uzun üyelik "yıllık" sayılır ve bölümün tüm derslerini açar */
 export const YILLIK_GUN = 300;
 export const DONEMLIK_DERS_SINIRI = 8;
@@ -24,20 +28,24 @@ export type Oturum = { kullaniciId: string; eposta: string; profil: Profil | nul
 /** Kullanıcı kimliğinden oturum bilgisi (profil + üyelik); çerez gerektirmez (ör. zamanlanmış görevler) */
 export async function kullaniciOturumu(id: string, eposta = ""): Promise<Oturum> {
   const db = sql();
+  // İngilizce Hazırlık paketiyle alınan üyelikler bölüm üyeliği sayılmaz (to_jsonb: tur sütunu yoksa da çalışır)
+  const ingilizce = (alan: string) => db.unsafe(`exists (select 1 from paketler pk where pk.id = ${alan} and to_jsonb(pk) ->> 'tur' = 'ingilizce')`);
+  const bolumde = (alan: string) => db.unsafe(`not exists (select 1 from paketler pk where pk.id = ${alan} and to_jsonb(pk) ->> 'tur' = 'ingilizce')`);
   const [[p], [u]] = await Promise.all([
     db<{ ad: string; soyad: string; dogum_yili: number | null; universite: string; bolum_id: string; sinif: number; rol: Profil["rol"] }[]>`
       select ad, soyad, dogum_yili, universite, bolum_id, sinif, rol from profiller where id = ${id}`,
-    db<{ paket_ad: string | null; bitis: Date | null; aktif: boolean; aktif_id: string | null; tum: boolean; ders_siniri: number | null }[]>`
+    db<{ paket_ad: string | null; bitis: Date | null; aktif: boolean; aktif_id: string | null; tum: boolean; ders_siniri: number | null; ingilizce_bitis: Date | null }[]>`
       select
-        (select paket_ad from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now() order by bitis desc limit 1) as paket_ad,
-        (select id from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now() order by bitis desc limit 1) as aktif_id,
+        (select paket_ad from uyelikler u where kullanici_id = ${id} and baslangic <= now() and bitis > now() and ${bolumde("u.plan")} order by bitis desc limit 1) as paket_ad,
+        (select id from uyelikler u where kullanici_id = ${id} and baslangic <= now() and bitis > now() and ${bolumde("u.plan")} order by bitis desc limit 1) as aktif_id,
         -- to_jsonb: ders_siniri sütunu henüz eklenmemiş veritabanında da hata vermez
         (select (to_jsonb(pk) ->> 'ders_siniri')::int from uyelikler u join paketler pk on pk.id = u.plan
-          where u.kullanici_id = ${id} and u.baslangic <= now() and u.bitis > now() order by u.bitis desc limit 1) as ders_siniri,
-        exists (select 1 from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now()
+          where u.kullanici_id = ${id} and u.baslangic <= now() and u.bitis > now() and ${bolumde("u.plan")} order by u.bitis desc limit 1) as ders_siniri,
+        exists (select 1 from uyelikler u where kullanici_id = ${id} and baslangic <= now() and bitis > now() and ${bolumde("u.plan")}
                 and bitis - baslangic >= make_interval(days => ${YILLIK_GUN})) as tum,
-        (select max(bitis) from uyelikler where kullanici_id = ${id}) as bitis,
-        exists (select 1 from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now()) as aktif`,
+        (select max(bitis) from uyelikler u where kullanici_id = ${id} and ${bolumde("u.plan")}) as bitis,
+        exists (select 1 from uyelikler u where kullanici_id = ${id} and baslangic <= now() and bitis > now() and ${bolumde("u.plan")}) as aktif,
+        (select max(bitis) from uyelikler u where kullanici_id = ${id} and bitis > now() and ${ingilizce("u.plan")}) as ingilizce_bitis`,
   ]);
   return {
     kullaniciId: id,
@@ -47,6 +55,7 @@ export async function kullaniciOturumu(id: string, eposta = ""): Promise<Oturum>
       aktif: u.aktif, paketAd: u.paket_ad, bitis: u.aktif && u.bitis ? u.bitis.toISOString() : null,
       kapsam: u.aktif ? (u.tum ? "tum" : "secili") : null, aktifId: u.aktif_id,
       dersSiniri: u.aktif && !u.tum ? (u.ders_siniri ?? DONEMLIK_DERS_SINIRI) : null,
+      ingilizceBitis: u.ingilizce_bitis ? u.ingilizce_bitis.toISOString() : null,
     },
   };
 }

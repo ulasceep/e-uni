@@ -4,15 +4,18 @@ import { sql } from "./db";
 /**
  * dersSiniri: paketin açtığı en fazla ders sayısı (boş: süreye göre, 300+ gün tüm dersler, daha kısası 8 ders)
  * satisAylari: yalnızca bu aylarda (1-12, Türkiye saati) satılır (boş: her zaman), ör. Yaz Okulu [6, 7, 8]
+ * tur: "bolum" = bölüm dersleri üyeliği · "ingilizce" = İngilizce hazırlık (bölüm derslerini açmaz, ayrı süre işler)
  */
+export type PaketTuru = "bolum" | "ingilizce";
 export type Paket = {
   id: string; ad: string; aciklama: string; fiyatKurus: number; gun: number; aktif: boolean; oneCikan: boolean; sira: number;
-  dersSiniri: number | null; satisAylari: number[] | null;
+  dersSiniri: number | null; satisAylari: number[] | null; tur: PaketTuru;
 };
-type Satir = { id: string; ad: string; aciklama: string; fiyat_kurus: number; gun: number; aktif: boolean; one_cikan: boolean; sira: number; ders_siniri?: number | null; satis_aylari?: number[] | null };
+type Satir = { id: string; ad: string; aciklama: string; fiyat_kurus: number; gun: number; aktif: boolean; one_cikan: boolean; sira: number; ders_siniri?: number | null; satis_aylari?: number[] | null; tur?: string | null };
 const cevir = (p: Satir): Paket => ({
   id: p.id, ad: p.ad, aciklama: p.aciklama, fiyatKurus: p.fiyat_kurus, gun: p.gun, aktif: p.aktif, oneCikan: p.one_cikan, sira: p.sira,
   dersSiniri: p.ders_siniri ?? null, satisAylari: p.satis_aylari?.length ? p.satis_aylari : null,
+  tur: p.tur === "ingilizce" ? "ingilizce" : "bolum",
 });
 
 /** Paket şu an satın alınabilir mi (aktif ve satış ayı içinde) */
@@ -37,7 +40,7 @@ export async function paketGetir(id: string): Promise<Paket | undefined> {
   return p ? cevir(p) : undefined;
 }
 
-export async function paketKaydet(p: Omit<Paket, "dersSiniri" | "satisAylari">, yeni: boolean): Promise<void> {
+export async function paketKaydet(p: Omit<Paket, "dersSiniri" | "satisAylari" | "tur">, yeni: boolean): Promise<void> {
   const db = sql();
   if (yeni) {
     const r = await db`
@@ -59,8 +62,8 @@ export async function paketKaydet(p: Omit<Paket, "dersSiniri" | "satisAylari">, 
  * Ör. yıllık 1.800 ₺, dönemlik 1.200 ₺ → 2 dönem 2.400 ₺ → 600 ₺ tasarruf. Yalnızca en az iki katı süreli paketlerde gösterilir.
  */
 export function tasarrufHesapla(paketler: Paket[], p: Paket): number {
-  const enKisa = paketler.filter((x) => !x.satisAylari).sort((a, b) => a.gun - b.gun)[0];
-  if (!enKisa || enKisa.id === p.id || p.satisAylari) return 0;
+  const enKisa = paketler.filter((x) => !x.satisAylari && x.tur === "bolum").sort((a, b) => a.gun - b.gun)[0];
+  if (!enKisa || enKisa.id === p.id || p.satisAylari || p.tur !== "bolum") return 0;
   const kat = Math.round(p.gun / enKisa.gun);
   if (kat < 2) return 0;
   return Math.max(0, kat * enKisa.fiyatKurus - p.fiyatKurus);

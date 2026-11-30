@@ -87,6 +87,9 @@ export default async function PanelSayfasi() {
               <Link href="/uyelik" className="btn-ana mt-3 py-2 text-sm">Üyelik al</Link>
             </>
           )}
+          {u.ingilizceBitis && (
+            <p className="mt-3 border-t border-black/5 pt-3 text-sm"><b>İngilizce Hazırlık</b> · {new Date(u.ingilizceBitis).toLocaleDateString("tr-TR")} tarihine kadar. İçerikler hazırlanıyor.</p>
+          )}
         </div>
         <div className="kart">
           <p className="text-sm font-bold text-slate-500">Çözülen sınav</p>

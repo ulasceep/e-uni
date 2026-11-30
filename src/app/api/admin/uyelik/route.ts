@@ -30,6 +30,6 @@ export async function POST(req: Request) {
              values (${oid}, ${k.id}, ${p.id}, ${p.ad}, ${p.gun}, ${p.fiyatKurus}, 'manuel')`;
     await tx`select odeme_onayla(${oid}, ${tx.json({ manuel: true })})`;
   });
-  const [{ bitis }] = await db<{ bitis: Date }[]>`select max(bitis) as bitis from uyelikler where kullanici_id = ${k.id}`;
+  const [{ bitis }] = await db<{ bitis: Date }[]>`select bitis from uyelikler where odeme_oid = ${oid}`;
   return NextResponse.json({ tamam: true, bitis: bitis.toISOString() });
 }
