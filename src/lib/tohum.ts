@@ -1,5 +1,6 @@
 import type { Bolum, Ders, Fakulte } from "./tipler";
 import { alanlar, katalogBolumleri } from "./katalog";
+import kataloglar from "./bolumKataloglari.json";
 
 // Fakülte yerine puan türüne göre alanlar; bölümler YÖK Atlas kataloğundan gelir (bkz. scripts/katalog/olustur.py)
 export const fakulteler: Fakulte[] = alanlar;
@@ -33,7 +34,7 @@ const universiteOrtak = (b: string): Ders[] => [
     ["Batı Cephesi: İnönü muharebeleri", "Sakarya Meydan Muharebesi", "Büyük Taarruz ve Mudanya Ateşkesi", "Lozan Barış Antlaşması", "Saltanatın kaldırılması ve Cumhuriyet'in ilanı", "Halifeliğin kaldırılması", "Hukuk alanındaki inkılaplar", "Eğitim ve kültür alanındaki inkılaplar", "Toplumsal hayattaki inkılaplar", "Ekonomi alanındaki gelişmeler", "Çok partili hayata geçiş denemeleri", "Atatürk dönemi Türk dış politikası", "Atatürk ilkeleri", "Atatürk'ün ölümü ve sonrası Türkiye"]),
 ];
 
-export const dersler: Ders[] = [
+const elleGirilen: Ders[] = [
   // ================= Bilgisayar Mühendisliği =================
   // Türkiye'deki bilgisayar mühendisliği programlarının ortak çekirdeği (8 yarıyıl). Üniversiteye göre dersin
   // yarıyılı ve kodu değişebilir; konu başlıkları 14 haftalık bir dönemi kapsar (vize/final haftaları hariç).
@@ -143,3 +144,21 @@ export const dersler: Ders[] = [
   d("insaat", "akiskanlar-mekanigi", "INS204", "Akışkanlar Mekaniği", 2, "Bahar",
     ["Akışkan özellikleri", "Hidrostatik", "Kaldırma kuvveti", "Akışkan kinematiği", "Bernoulli", "Momentum denklemi", "Boyut analizi", "Boru akımları"]),
 ];
+
+// ================= Araştırmayla üretilen bölüm katalogları =================
+// scripts/katalog-ders (üniversitelerin resmi Bologna ders planları ve haftalık konuları) → src/lib/bolumKataloglari.json.
+// Ortak dersler (Matematik, Fizik I, Lineer Cebir, Türk Dili, Atatürk İlkeleri) yukarıdaki ortak tanımlardan gelir.
+type KatalogDersi = { ortak: string } | Omit<Ders, "bolumId">;
+const uretilen: Ders[] = (kataloglar as { bolum: string; dersler: KatalogDersi[] }[]).flatMap(({ bolum, dersler: liste }) => {
+  const hazir = new Map([...ortak(bolum, "MAT"), ...universiteOrtak(bolum)].map((d) => [d.id.slice(bolum.length + 1), d]));
+  const ortakIdler = new Set(["turk-dili-1", "ataturk-ilkeleri-1", "turk-dili-2", "ataturk-ilkeleri-2"]);
+  for (const d of liste) if ("ortak" in d) ortakIdler.add(d.ortak);
+  return [
+    ...[...ortakIdler].flatMap((s) => (hazir.has(s) ? [hazir.get(s)!] : [])),
+    ...liste.flatMap((d) => ("ortak" in d ? [] : [{ ...d, bolumId: bolum }])),
+  ];
+});
+const uretilenBolumler = new Set(uretilen.map((d) => d.bolumId));
+
+// Kataloğu üretilen bölümün eski, elle girilmiş birkaç dersi katalogla değiştirilir (Bilgisayar Mühendisliği elle bakılır)
+export const dersler: Ders[] = [...elleGirilen.filter((d) => !uretilenBolumler.has(d.bolumId)), ...uretilen];

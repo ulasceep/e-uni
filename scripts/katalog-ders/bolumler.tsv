@@ -1,0 +1,70 @@
+# bolum-id	program adı deseni (sade)	kod öneki
+makine	^makine muhendisligi	MAK
+elektrik-elektronik	^elektrik.?elektronik muhendisligi	EEM
+insaat	^insaat muhendisligi	INS
+endustri	^endustri muhendisligi	END
+yazilim-muhendisligi	^yazilim muhendisligi	YZM
+kimya-muhendisligi	^kimya muhendisligi	KMM
+mekatronik-muhendisligi	^mekatronik muhendisligi	MKT
+biyomedikal-muhendisligi	^biyomedikal muhendisligi	BME
+elektronik-ve-haberlesme-muhendisligi	^elektronik ve haberlesme muhendisligi	EHM
+elektrik-muhendisligi	^elektrik muhendisligi	ELK
+elektronik-muhendisligi	^elektronik muhendisligi	ELN
+gida-muhendisligi	^gida muhendisligi	GDM
+cevre-muhendisligi	^cevre muhendisligi	CEV
+harita-muhendisligi	^(harita|geomatik) muhendisligi	HRT
+jeoloji-muhendisligi	^jeoloji muhendisligi	JEO
+maden-muhendisligi	^maden muhendisligi	MDN
+metalurji-ve-malzeme-muhendisligi	^metalurji ve malzeme muhendisligi	MTL
+malzeme-bilimi-ve-muhendisligi	^malzeme bilimi ve muhendisligi	MLZ
+otomotiv-muhendisligi	^otomotiv muhendisligi	OTO
+enerji-sistemleri-muhendisligi	^enerji sistemleri muhendisligi	ENS
+biyosistem-muhendisligi	^biyosistem muhendisligi	BSM
+jeofizik-muhendisligi	^jeofizik muhendisligi	JFM
+bilisim-sistemleri-muhendisligi	^bilisim sistemleri muhendisligi	BSI
+tekstil-muhendisligi	^tekstil muhendisligi	TKS
+orman-muhendisligi	^orman muhendisligi	ORM
+orman-endustrisi-muhendisligi	^orman endustrisi muhendisligi	OEM
+kontrol-ve-otomasyon-muhendisligi	^kontrol ve otomasyon muhendisligi	KOT
+imalat-muhendisligi	^imalat muhendisligi	IML
+ucak-muhendisligi	^ucak muhendisligi	UCK
+havacilik-ve-uzay-muhendisligi	^havacilik ve uzay muhendisligi	HUM
+uzay-muhendisligi	^uzay muhendisligi	UZY
+yapay-zeka-muhendisligi	^yapay zeka muhendisligi	YZK
+yapay-zeka-ve-veri-muhendisligi	^yapay zeka ve veri muhendisligi	YZV
+siber-guvenlik-muhendisligi	^siber guvenlik muhendisligi	SBG
+adli-bilisim-muhendisligi	^adli bilisim muhendisligi	ADB
+bilgisayar-bilimleri-ve-muhendisligi	^bilgisayar bilimleri ve muhendisligi	BBM
+biyomuhendislik	^biyomuhendislik	BYM
+genetik-ve-biyomuhendislik	^genetik ve biyomuhendislik	GBM
+kimya-biyoloji-muhendisligi	^kimya.?biyoloji muhendisligi	KBM
+fizik-muhendisligi	^fizik muhendisligi	FZM
+matematik-muhendisligi	^matematik muhendisligi	MTM
+nukleer-enerji-muhendisligi	^nukleer enerji muhendisligi	NEM
+petrol-ve-dogalgaz-muhendisligi	^petrol ve dogal ?gaz muhendisligi	PDM
+polimer-malzeme-muhendisligi	^polimer malzeme muhendisligi	PMM
+nanoteknoloji-muhendisligi	^nanoteknoloji muhendisligi	NAN
+malzeme-bilimi-ve-nanoteknoloji-muhendisligi	^malzeme bilimi ve nanoteknoloji muhendisligi	MNT
+gemi-insaati-ve-gemi-makineleri-muhendisligi	^gemi insaati ve gemi makineleri muhendisligi	GIM
+gemi-makineleri-isletme-muhendisligi	^gemi makineleri isletme muhendisligi	GMI
+gemi-ve-deniz-teknolojisi-muhendisligi	^gemi ve deniz teknolojisi muhendisligi	GDT
+deniz-ulastirma-isletme-muhendisligi	^deniz ulastirma isletme muhendisligi	DUI
+rayli-sistemler-muhendisligi	^rayli sistemler muhendisligi	RSM
+endustri-yonetimi-muhendisligi	^endustri yonetimi muhendisligi	EYM
+endustriyel-tasarim-muhendisligi	^endustriyel tasarim muhendisligi	ETM
+isletme-muhendisligi	^isletme muhendisligi	ISM
+agac-isleri-endustri-muhendisligi	^agac isleri endustri muhendisligi	AIE
+tarim-makineleri-ve-teknolojileri-muhendisligi	^tarim makineleri ve teknolojileri muhendisligi	TMT
+tarimsal-genetik-muhendisligi	^tarimsal genetik muhendisligi	TGM
+su-urunleri-muhendisligi	^su urunleri muhendisligi	SUM
+su-urunleri-endustrisi-muhendisligi	^su urunleri endustrisi muhendisligi	SUE
+balikcilik-teknolojisi-muhendisligi	^balikcilik teknolojisi muhendisligi	BTM
+su-bilimleri-ve-muhendisligi	^su bilimleri ve muhendisligi	SBM
+cevher-hazirlama-muhendisligi	^cevher hazirlama muhendisligi	CHM
+hidrojeoloji-muhendisligi	^hidrojeoloji muhendisligi	HJM
+meteoroloji-muhendisligi	^meteoroloji muhendisligi	MET
+iklim-bilimi-ve-meteoroloji-muhendisligi	^iklim bilimi ve meteoroloji muhendisligi	IBM
+optik-ve-akustik-muhendisligi	^optik ve akustik muhendisligi	OAM
+deri-muhendisligi	^deri muhendisligi	DRM
+robotik-ve-otonom-sistemleri-muhendisligi	^robotik ve otonom sistemler(i)? muhendisligi	ROS
+ziraat-muhendisligi-programlari	^(ziraat muhendisligi|tarla bitkileri|bahce bitkileri|bitki koruma|toprak bilimi)	ZRT
