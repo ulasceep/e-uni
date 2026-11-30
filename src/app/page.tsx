@@ -140,7 +140,7 @@ const SSS: [string, string][] = [
   ["Dönemlik ve yıllık paket farkı nedir?", "Dönemlik paket, dönem başında seçtiğin 8 dersi tüm haftalarıyla açar; seçim dönem boyunca değişmez. Yıllık paket bölümünün tüm derslerini açar ve dönem başına daha ucuzdur. Yaz aylarında (Haziran-Ağustos) 4 derslik Yaz Okulu paketi de satılır."],
   ["Premium üyelik neleri açar?", "Açılan derslerin tüm haftalarının konu anlatımı ve testleri, sınırsız sınav, örnek vize ve final, yanlış defteri, sınav takvimi ve günlük plan, kişisel asistan ve kendi notlarından özet/örnek vize hazırlama."],
   ["Benim okulumun dersleri var mı?", "Kayıtta üniversiteni ve bölümünü seçersin; dersler bölümüne göre gelir. İçeriği henüz hazır olmayan bir ders için istek bırakabilirsin, hazır olunca haber veririz."],
-  ["Neden T.C. Kimlik No istiyorsunuz?", "Her öğrencinin tek hesabı olması için kimlik NVİ üzerinden doğrulanır. Numaranın kendisi saklanmaz, yalnızca şifreli bir özeti tutulur."],
+  ["Neden T.C. Kimlik No istiyorsunuz?", "Kayıt için kimlik istemiyoruz. Üyelik satın alırken her kimliğe tek üyelik açılması için kimliğin NVİ üzerinden bir kez doğrulanır. Numaranın kendisi saklanmaz, yalnızca şifreli bir özeti tutulur."],
   ["Ödeme nasıl alınıyor?", "Ödemeler PayTR güvenli ödeme altyapısıyla kredi/banka kartıyla alınır; kart bilgilerin bize ulaşmaz."],
 ];
 

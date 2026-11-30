@@ -21,7 +21,7 @@ const kazanimlar = [
   { ikon: "✦", baslik: "Kişisel asistan", metin: "Çözdüğün sorulara ve baktığın konulara göre zayıf yönlerini bulur, ne çalışman gerektiğini söyler.", renk: "bg-seftali" },
   { ikon: "📈", baslik: "İlerleme takibi", metin: "Hangi haftada zayıfsın, ders ders başarı grafiğin.", renk: "bg-limon" },
   { ikon: "❖", baslik: "e-üni Asistan ile kendi notların", metin: "Notunu, slaydını ya da defter fotoğrafını yükle; özet, ezber kartları ve örnek vize saniyeler içinde hazır (ayda 30 not).", renk: "bg-pembe" },
-  { ikon: "🔒", baslik: "Güvenli & kişisel", metin: "e-Devlet (NVİ) doğrulamalı, kişiye özel tek hesap.", renk: "bg-mavi-100" },
+  { ikon: "🔒", baslik: "Güvenli & kişisel", metin: "Üyelik kişiye özel; satın alırken kimlik e-Devlet (NVİ) ile doğrulanır.", renk: "bg-mavi-100" },
 ];
 
 export default async function UyelikSayfasi({ searchParams }: { searchParams: Promise<{ gerekli?: string }> }) {
@@ -82,7 +82,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
         <div className="mt-6 space-y-3">
           {[
             ["Bölümümü sonradan değiştirebilir miyim?", "Hayır. Bölüm kayıt sırasında bir kez seçilir ve üyeliğin o bölümün derslerini kapsar."],
-            ["Neden T.C. Kimlik No istiyorsunuz?", "Her öğrencinin tek hesabı olması için kimliğin NVİ üzerinden doğrulanır. Numaranın kendisi saklanmaz, yalnızca şifreli bir özeti tutulur."],
+            ["Neden T.C. Kimlik No istiyorsunuz?", "Kayıt için kimlik istemiyoruz. Üyelik satın alırken her kimliğe tek üyelik açılması için kimliğin NVİ üzerinden bir kez doğrulanır. Numaranın kendisi saklanmaz, yalnızca şifreli bir özeti tutulur."],
             ["Ödeme nasıl alınıyor?", "Ödemeler PayTR güvenli ödeme altyapısıyla kredi/banka kartıyla alınır; kart bilgilerin bize ulaşmaz."],
             ["Üyeliğim bitince ne olur?", "Geçmiş sınav sonuçlarını görmeye devam edersin; yeni sınav ve içerik için üyeliğini yenilemen gerekir."],
           ].map(([s, c]) => (

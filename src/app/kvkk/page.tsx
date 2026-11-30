@@ -25,8 +25,8 @@ const bolumlerOlustur = (a: Awaited<ReturnType<typeof siteAyarlari>>): [string, 
     "Yasal yükümlülüklerin yerine getirilmesi ve bilgi güvenliğinin sağlanması.",
   ]],
   ["T.C. Kimlik Numarası", [
-    "T.C. Kimlik Numaran (ya da yabancı kimlik numaran), ad, soyad ve doğum yılınla (yabancı uyruklularda doğum tarihinle) birlikte yalnızca kayıt sırasında doğrulama amacıyla Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü'nün (NVİ) kimlik doğrulama servisine iletilir. Doğum günü ve ayı saklanmaz.",
-    "Numaranın kendisi sistemimizde saklanmaz; yalnızca aynı kişinin ikinci hesap açmasını önlemek için geri döndürülemez şekilde şifrelenmiş bir özeti (HMAC) tutulur.",
+    "T.C. Kimlik Numaran (ya da yabancı kimlik numaran), ad, soyad ve doğum yılınla (yabancı uyruklularda doğum tarihinle) birlikte yalnızca ilk üyelik satın alımında doğrulama amacıyla Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü'nün (NVİ) kimlik doğrulama servisine iletilir. Doğum günü ve ayı saklanmaz.",
+    "Numaranın kendisi sistemimizde saklanmaz; yalnızca aynı kimliğin ikinci bir hesapta kullanılmasını önlemek için geri döndürülemez şekilde şifrelenmiş bir özeti (HMAC) tutulur.",
   ]],
   ["Kampüs paylaşımları", [
     "Kampüs'te paylaştıkların yalnızca aynı üniversitedeki üyelere, adının ilk hâli ve soyadının baş harfiyle (ör. “Mehmet D.”) gösterilir; tam adın, e-postan ve diğer bilgilerin gösterilmez.",

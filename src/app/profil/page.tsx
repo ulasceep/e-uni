@@ -24,8 +24,8 @@ export default async function ProfilSayfasi() {
     bolumGetir(o.profil.bolumId),
     acikOturumlar(o.kullaniciId, oturumId).catch(() => []),
     // "Bölümüm listede yok" diyerek kayıt olanların yazdığı program adı
-    sql()<{ bolum_ozel_ad: string | null; yabanci: boolean; eposta_izni: Date | null; okul_alan_adi: string | null; okul_dogrulama: Date | null }[]>`
-      select bolum_ozel_ad, yabanci, eposta_izni, okul_alan_adi, okul_dogrulama from profiller where id = ${o.kullaniciId}`.catch(() => []),
+    sql()<{ bolum_ozel_ad: string | null; yabanci: boolean; kimlikli: boolean; eposta_izni: Date | null; okul_alan_adi: string | null; okul_dogrulama: Date | null }[]>`
+      select bolum_ozel_ad, yabanci, tc_ozet is not null as kimlikli, eposta_izni, okul_alan_adi, okul_dogrulama from profiller where id = ${o.kullaniciId}`.catch(() => []),
   ]);
   const bolumAdi = ek?.bolum_ozel_ad ? `${ek.bolum_ozel_ad} (listeye ekleniyor)` : bolum?.ad ?? "";
   return (
@@ -39,7 +39,7 @@ export default async function ProfilSayfasi() {
       <div className="kart mt-8">
         <p className="font-bold">Kimlik bilgileri</p>
         <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
-          {[["Ad soyad", `${o.profil.ad} ${o.profil.soyad}`], ["E-posta", o.eposta], ["Doğum yılı", String(o.profil.dogumYili)], [ek?.yabanci ? "Yabancı kimlik" : "T.C. Kimlik", "✓ e-Devlet (NVİ) ile doğrulandı"]].map(([k, v]) => (
+          {[["Ad soyad", `${o.profil.ad} ${o.profil.soyad}`], ["E-posta", o.eposta], ["Doğum yılı", o.profil.dogumYili ? String(o.profil.dogumYili) : "—"], [ek?.yabanci ? "Yabancı kimlik" : "T.C. Kimlik", ek?.kimlikli ? "✓ e-Devlet (NVİ) ile doğrulandı" : "İlk üyelik alımında doğrulanır"]].map(([k, v]) => (
             <div key={k}><dt className="text-slate-500">{k}</dt><dd className="font-semibold">{v}</dd></div>
           ))}
         </dl>

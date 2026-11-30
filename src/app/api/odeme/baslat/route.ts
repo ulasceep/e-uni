@@ -5,12 +5,18 @@ import { PaytrHatasi, iframeTokenAl, siparisNoUret } from "@/lib/paytr";
 import { paketGetir, satista } from "@/lib/paketler";
 import { oturumGetir } from "@/lib/uyelik";
 import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
+import { KimlikGirdisi, kimlikBagla, kimlikVarMi } from "@/lib/kimlik";
+import { COK_DENEME, hizSinirlari } from "@/lib/hizSiniri";
 
 const Istek = z.object({
   plan: z.string().min(1).max(40),
   telefon: z.string().trim().regex(/^(\+?90|0)?5\d{9}$/, "telefon"),
   adres: z.string().trim().min(10).max(300),
   sozlesme: z.literal(true),
+  // Dijital içerik: tüketici ifaya başlanmasını onaylayıp cayma hakkının sona ereceğini kabul etmeli (MSY m.15/1-ğ)
+  cayma: z.literal(true),
+  // İlk satın almada kimlik doğrulaması (kayıtta istenmez)
+  kimlik: KimlikGirdisi.optional(),
 });
 
 export async function POST(req: Request) {
@@ -19,14 +25,23 @@ export async function POST(req: Request) {
   const sonuc = Istek.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) {
     const alan = sonuc.error.issues[0]?.path[0];
-    return NextResponse.json({ hata: alan === "telefon" ? "Geçerli bir cep telefonu gir (05xx…)." : alan === "adres" ? "Fatura adresini eksiksiz yaz." : alan === "sozlesme" ? "Mesafeli satış sözleşmesini onaylamalısın." : "Formu kontrol et." }, { status: 400 });
+    return NextResponse.json({ hata: alan === "telefon" ? "Geçerli bir cep telefonu gir (05xx…)." : alan === "adres" ? "Fatura adresini eksiksiz yaz." : alan === "sozlesme" ? "Mesafeli satış sözleşmesini onaylamalısın." : alan === "cayma" ? "İçeriğin hemen açılmasını ve cayma hakkıyla ilgili bilgilendirmeyi onaylamalısın." : alan === "kimlik" ? "Kimlik bilgilerini kontrol et." : "Formu kontrol et." }, { status: 400 });
   }
-  const { plan, telefon, adres } = sonuc.data;
+  const { plan, telefon, adres, kimlik } = sonuc.data;
   const p = await paketGetir(plan);
   if (!p || !satista(p)) return NextResponse.json({ hata: "Bu paket artık satışta değil." }, { status: 400 });
   // İçeriği hazır olmayan bölüme satış yapılmaz (yönetici deneme amaçlı satın alabilir)
   if (oturum.profil.rol !== "admin" && !(await satisAcikMi(oturum.profil.bolumId)).acik) {
     return NextResponse.json({ hata: SATIS_KAPALI_MESAJI }, { status: 403 });
+  }
+  // Kimliği henüz doğrulanmamış hesap: ilk satın almada T.C. Kimlik (NVİ) doğrulaması
+  if (!(await kimlikVarMi(oturum.kullaniciId))) {
+    if (!kimlik) return NextResponse.json({ hata: "Kimlik bilgilerini doldur." }, { status: 400 });
+    if (!(await hizSinirlari([["kimlik-kullanici", oturum.kullaniciId, 5, 3600]]))) return NextResponse.json({ hata: COK_DENEME }, { status: 429 });
+    const kimlikHatasi = await kimlikBagla(oturum.kullaniciId, kimlik);
+    if (kimlikHatasi) return NextResponse.json({ hata: kimlikHatasi }, { status: 400 });
+    oturum.profil.ad = kimlik.ad;
+    oturum.profil.soyad = kimlik.soyad;
   }
   const db = sql();
 
@@ -37,6 +52,8 @@ export async function POST(req: Request) {
 
   const siparisNo = siparisNoUret();
   await db`insert into odemeler (merchant_oid, kullanici_id, plan, paket_ad, gun, tutar_kurus) values (${siparisNo}, ${oturum.kullaniciId}, ${p.id}, ${p.ad}, ${p.gun}, ${p.fiyatKurus})`;
+  // Cayma hakkı onayının zamanı (güncelleme SQL'i 16 kurulmadıysa ödeme yine de başlar)
+  await db`update odemeler set cayma_onay = now() where merchant_oid = ${siparisNo}`.catch((e) => console.error("cayma_onay:", e));
 
   const origin = new URL(req.url).origin;
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() || req.headers.get("x-real-ip") || "127.0.0.1";

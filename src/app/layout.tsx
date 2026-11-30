@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GecisCubugu from "@/components/GecisCubugu";
 import KaynakYakalayici from "@/components/KaynakYakalayici";
+import ZiyaretSayaci from "@/components/ZiyaretSayaci";
 import { Suspense } from "react";
 import { cookies, headers } from "next/headers";
 import { adminMi, oturumGetir } from "@/lib/uyelik";
@@ -46,7 +47,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   if ((await headers()).get("x-euni-yakinda") === "1") {
     return (
       <html lang="tr" className={jakarta.variable} data-tema={tema}>
-        <body className="min-h-screen"><main id="icerik">{children}</main></body>
+        <body className="min-h-screen"><ZiyaretSayaci /><main id="icerik">{children}</main></body>
       </html>
     );
   }
@@ -59,6 +60,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         <div aria-hidden className="arka-plan"><span /><span /><span /></div>
         <Suspense fallback={null}><GecisCubugu /></Suspense>
         <KaynakYakalayici />
+        {!kullanici?.admin && <ZiyaretSayaci />}
         <Navbar kullanici={kullanici} />
         <main id="icerik" tabIndex={-1} className="flex-1 outline-none">{children}</main>
         <Footer />

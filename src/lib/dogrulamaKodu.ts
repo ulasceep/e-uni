@@ -182,12 +182,6 @@ export async function iptalEt(amac: Amac, eposta: string): Promise<void> {
   if (r?.oturum_id) await db`delete from auth.sessions where id = ${r.oturum_id}`.catch(() => undefined);
 }
 
-/** Aynı kimlik bilgileriyle bekleyen (süresi dolmamış) kayıt varsa: "Kodu tekrar gönder"de NVİ yeniden sorgulanmaz */
-export async function bekleyenKayit(eposta: string, veriOzet: string): Promise<{ kimlikInceleme: boolean } | null> {
-  const r = await satirGetir("kayit", epostaOzeti(eposta));
-  return r?.gecerli && r.veri_ozet === veriOzet ? { kimlikInceleme: r.kimlik_inceleme } : null;
-}
-
 /** Hesabım'daki açık oturumlar listesinde, kodu henüz girilmemiş girişler gösterilmez */
 export async function bekleyenOturumlar(kullaniciId: string): Promise<Set<string>> {
   const r = await sql()<{ oturum_id: string }[]>`

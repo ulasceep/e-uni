@@ -4,7 +4,14 @@ import Link from "next/link";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
 
-export default function OdemeFormu({ plan, hazir }: { plan: string; hazir: boolean }) {
+const AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+
+/** kimlikGerekli: ilk satın alma; T.C. Kimlik (NVİ) doğrulaması burada yapılır (kayıtta istenmez) */
+export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad }: { plan: string; hazir: boolean; kimlikGerekli: boolean; ad: string; soyad: string }) {
+  const yil = new Date().getFullYear();
+  const [k, setK] = useState({ tc: "", ad, soyad, dogumYili: "", dogumGun: "", dogumAy: "" });
+  const [yabanci, setYabanci] = useState(false);
+  const [cayma, setCayma] = useState(false);
   const [telefon, setTelefon] = useState("");
   const [adres, setAdres] = useState("");
   const [sozlesme, setSozlesme] = useState(false);
@@ -15,11 +22,20 @@ export default function OdemeFormu({ plan, hazir }: { plan: string; hazir: boole
   async function gonder(e: React.FormEvent) {
     e.preventDefault();
     setHata("");
+    if (kimlikGerekli && (yabanci ? !/^99[0-9]{9}$/.test(k.tc) : !/^[1-9][0-9]{10}$/.test(k.tc))) {
+      return setHata(yabanci ? "Yabancı kimlik numarası 99 ile başlayan 11 haneli bir numara olmalı." : "T.C. Kimlik No 11 haneli olmalı.");
+    }
     setBekle(true);
     const r = await fetch("/api/odeme/baslat", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ plan, telefon: telefon.replace(/[\s()-]/g, ""), adres, sozlesme }),
+      body: JSON.stringify({
+        plan, telefon: telefon.replace(/[\s()-]/g, ""), adres, sozlesme, cayma,
+        ...(kimlikGerekli ? { kimlik: {
+          tc: k.tc, ad: k.ad, soyad: k.soyad, dogumYili: Number(k.dogumYili), yabanci,
+          ...(yabanci ? { dogumGun: Number(k.dogumGun), dogumAy: Number(k.dogumAy) } : {}),
+        } } : {}),
+      }),
     });
     const j = await r.json().catch(() => ({ hata: "Sunucu yanıtı okunamadı." }));
     setBekle(false);
@@ -45,6 +61,55 @@ export default function OdemeFormu({ plan, hazir }: { plan: string; hazir: boole
 
   return (
     <form onSubmit={gonder} className="kart space-y-4">
+      {kimlikGerekli && (
+        <fieldset className="space-y-4 border-b border-mavi-100 pb-5">
+          <legend className="font-bold">Kimlik doğrulaması <span className="font-normal text-slate-500">(yalnızca ilk satın almada)</span></legend>
+          <label className="block text-sm font-bold">{yabanci ? "Yabancı Kimlik No" : "T.C. Kimlik No"}
+            <input inputMode="numeric" autoComplete="off" maxLength={11} required value={k.tc} placeholder={yabanci ? "99 ile başlar" : undefined}
+              onChange={(e) => setK({ ...k, tc: e.target.value.replace(/\D/g, "") })} className="giris-alani mt-1 tracking-widest" />
+          </label>
+          <label className="flex items-center gap-2 text-sm text-slate-600">
+            <input type="checkbox" checked={yabanci} onChange={(e) => { setYabanci(e.target.checked); setK({ ...k, tc: "" }); }} className="h-4 w-4 accent-mavi-500" />
+            T.C. vatandaşı değilim (yabancı uyruklu öğrenciyim)
+          </label>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <label className="block text-sm font-bold">Ad <span className="font-normal text-slate-500">(kimlikteki gibi)</span>
+              <input autoComplete="given-name" required value={k.ad} onChange={(e) => setK({ ...k, ad: e.target.value })} className="giris-alani mt-1" />
+            </label>
+            <label className="block text-sm font-bold">Soyad
+              <input autoComplete="family-name" required value={k.soyad} onChange={(e) => setK({ ...k, soyad: e.target.value })} className="giris-alani mt-1" />
+            </label>
+          </div>
+          <div className="grid grid-cols-3 gap-2">
+            {yabanci && (
+              <>
+                <label className="block text-sm font-bold">Doğum günü
+                  <select required value={k.dogumGun} onChange={(e) => setK({ ...k, dogumGun: e.target.value })} className="giris-alani mt-1">
+                    <option value="">Gün</option>
+                    {Array.from({ length: 31 }, (_, i) => i + 1).map((g) => <option key={g} value={g}>{g}</option>)}
+                  </select>
+                </label>
+                <label className="block text-sm font-bold">Ay
+                  <select required value={k.dogumAy} onChange={(e) => setK({ ...k, dogumAy: e.target.value })} className="giris-alani mt-1">
+                    <option value="">Ay seç</option>
+                    {AYLAR.map((a, i) => <option key={a} value={i + 1}>{a}</option>)}
+                  </select>
+                </label>
+              </>
+            )}
+            <label className={`block text-sm font-bold ${yabanci ? "" : "col-span-3 sm:col-span-1"}`}>Doğum yılı
+              <input type="number" inputMode="numeric" min={yil - 80} max={yil - 15} required value={k.dogumYili} onChange={(e) => setK({ ...k, dogumYili: e.target.value })} className="giris-alani mt-1" />
+            </label>
+          </div>
+          <p className="flex gap-3 rounded-2xl bg-nane/60 px-4 py-3 text-xs text-slate-700">
+            <span aria-hidden className="text-lg leading-none">🔒</span>
+            <span>
+              <b className="text-nane-koyu">Numaran saklanmaz.</b> Yalnızca e-Devlet&apos;in (NVİ) resmi servisinde doğrulanır; sistemimizde numaranın
+              kendisi değil, geri çevrilemeyen şifreli bir izi tutulur. Amaç her kimliğe tek üyelik açılmasıdır.
+            </span>
+          </p>
+        </fieldset>
+      )}
       <p className="font-bold">Fatura bilgileri</p>
       <label className="block text-sm font-bold">Cep telefonu
         <input type="tel" autoComplete="tel" required placeholder="05xx xxx xx xx" value={telefon} onChange={(e) => setTelefon(e.target.value)} className="giris-alani mt-1" />
@@ -56,8 +121,12 @@ export default function OdemeFormu({ plan, hazir }: { plan: string; hazir: boole
         <input type="checkbox" checked={sozlesme} onChange={(e) => setSozlesme(e.target.checked)} className="mt-1 h-4 w-4 accent-mavi-500" />
         <span><Link href="/sozlesme" target="_blank" className="font-bold text-mavi-600 underline">Mesafeli Satış Sözleşmesi</Link>&apos;ni ve ön bilgilendirme formunu okudum, onaylıyorum.</span>
       </label>
+      <label className="flex items-start gap-3 text-sm">
+        <input type="checkbox" checked={cayma} onChange={(e) => setCayma(e.target.checked)} className="mt-1 h-4 w-4 accent-mavi-500" />
+        <span>Üyeliğimin ödemeden hemen sonra açılmasını istiyorum. Dijital içerik hemen sunulduğu için <b>cayma hakkımın sona ereceğini</b> biliyor ve kabul ediyorum.</span>
+      </label>
       {hata && <Uyari tur="hata">{hata}</Uyari>}
-      <button disabled={bekle || !sozlesme} className="btn-ana w-full">{bekle ? "Hazırlanıyor…" : "Güvenli ödemeye geç 🔒"}</button>
+      <button disabled={bekle || !sozlesme || !cayma} className="btn-ana w-full">{bekle ? (kimlikGerekli ? "Kimlik doğrulanıyor…" : "Hazırlanıyor…") : "Güvenli ödemeye geç 🔒"}</button>
       <p className="text-center text-xs text-slate-500">Kart bilgilerin PayTR güvenli ödeme sayfasında girilir, bize ulaşmaz.</p>
     </form>
   );

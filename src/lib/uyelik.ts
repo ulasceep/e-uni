@@ -8,7 +8,7 @@ import { oturumGecerliMi } from "./oturumlar";
 export const tlYaz = (kurus: number) => (kurus / 100).toLocaleString("tr-TR", { minimumFractionDigits: 0, maximumFractionDigits: 2 }) + " ₺";
 
 export type Profil = {
-  id: string; ad: string; soyad: string; dogumYili: number; universite: string; bolumId: string; sinif: number; rol: "ogrenci" | "admin";
+  id: string; ad: string; soyad: string; dogumYili: number | null; universite: string; bolumId: string; sinif: number; rol: "ogrenci" | "admin";
 };
 /**
  * kapsam: "tum" = bölümün tüm dersleri (yıllık, 300+ gün), "secili" = dönemlik/yaz okulu: yalnızca onaylanan en fazla `dersSiniri` ders
@@ -25,7 +25,7 @@ export type Oturum = { kullaniciId: string; eposta: string; profil: Profil | nul
 export async function kullaniciOturumu(id: string, eposta = ""): Promise<Oturum> {
   const db = sql();
   const [[p], [u]] = await Promise.all([
-    db<{ ad: string; soyad: string; dogum_yili: number; universite: string; bolum_id: string; sinif: number; rol: Profil["rol"] }[]>`
+    db<{ ad: string; soyad: string; dogum_yili: number | null; universite: string; bolum_id: string; sinif: number; rol: Profil["rol"] }[]>`
       select ad, soyad, dogum_yili, universite, bolum_id, sinif, rol from profiller where id = ${id}`,
     db<{ paket_ad: string | null; bitis: Date | null; aktif: boolean; aktif_id: string | null; tum: boolean; ders_siniri: number | null }[]>`
       select

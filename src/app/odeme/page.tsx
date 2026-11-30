@@ -4,6 +4,7 @@ import Link from "next/link";
 import { bolumGetir } from "@/lib/depo";
 import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
 import { paketGetir, satista } from "@/lib/paketler";
+import { kimlikVarMi } from "@/lib/kimlik";
 import { paytrHazirMi } from "@/lib/paytr";
 import { girisGerekli, tlYaz } from "@/lib/uyelik";
 import OdemeFormu from "./OdemeFormu";
@@ -25,7 +26,7 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
       <h1 className="baslik text-4xl">Ödeme</h1>
       <div className="mt-8 grid gap-6 md:grid-cols-[1fr_300px]">
         {satisAcik ? (
-          <OdemeFormu plan={p.id} hazir={paytrHazirMi()} />
+          <OdemeFormu plan={p.id} hazir={paytrHazirMi()} kimlikGerekli={!(await kimlikVarMi(oturum.kullaniciId))} ad={oturum.profil.ad} soyad={oturum.profil.soyad} />
         ) : (
           <div className="kart text-center">
             <p className="text-4xl">🛠️</p>

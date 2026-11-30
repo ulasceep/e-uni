@@ -20,16 +20,27 @@ export default async function DersSecSayfasi() {
   const donemlik = oturum.uyelik.kapsam === "secili";
   const sinir = oturum.uyelik.dersSiniri ?? DONEMLIK_DERS_SINIRI;
   const okul = okulDonemleri(oturum.profil, katalog);
-  const baslangic = (secim ?? onerilenDersIdleri(oturum.profil, katalog)).slice(0, donemlik ? sinir : undefined);
+  // Kilitli ama sınır dolmadı: boş yerlere (hazır) ders eklenebilir
+  const eklenebilir = kilitli && (secim?.length ?? 0) < sinir;
+  // Paket seçiminde öneriler yalnızca içeriği hazır derslerden gelir (hazır olmayan ders pakete eklenemez)
+  const baslangic = kilitli ? (secim ?? []) : donemlik
+    ? (secim ?? onerilenDersIdleri(oturum.profil, katalog)).filter((id) => hazir.has(id)).slice(0, sinir)
+    : (secim ?? onerilenDersIdleri(oturum.profil, katalog));
   return (
     <div className="kapsayici max-w-3xl pb-28 pt-6 sm:pt-12">
       <h1 className="baslik text-3xl sm:text-4xl">{kilitli ? "Paketindeki derslerin" : "Derslerimi seç"}</h1>
-      {kilitli ? (
+      {kilitli && !eklenebilir ? (
         <p className="mt-2 text-slate-600">Paketin bu {secim?.length ?? 0} dersi kapsıyor; paket süresi bitene kadar değiştirilemez. Bölümünün tüm dersleri için <Link href="/uyelik" className="font-bold text-mavi-700 underline">yıllık paket</Link>.</p>
+      ) : kilitli ? (
+        <p className="mt-2 text-slate-600">
+          Paketinde <b>{sinir - (secim?.length ?? 0)} ders hakkın</b> daha var. Seçtiğin {secim?.length} ders (🔒) değiştirilemez; içeriği hazırlanan
+          yeni derslerden ekleme yapabilirsin. Eklediğin dersler de paket süresince değiştirilemez.
+        </p>
       ) : donemlik ? (
         <p className="mt-2 text-slate-600">
           Paketin <b>en fazla {sinir} ders</b> kapsıyor. Bu dönem aldığın dersleri seç ve onayla;
-          <b> onayladıktan sonra paket süresince değiştirilemez.</b> Diğer derslerin 1. haftası yine açık.
+          <b> onayladıktan sonra paket süresince değiştirilemez.</b> Yalnızca içeriği <b>hazır</b> dersler seçilebilir; hakkını doldurmazsan
+          diğer derslerin içeriği hazırlandıkça boş kalan yerlere ekleyebilirsin. Diğer derslerin 1. haftası yine açık.
         </p>
       ) : (
         <p className="mt-2 text-slate-600">
@@ -44,7 +55,8 @@ export default async function DersSecSayfasi() {
           return { id: d.id, ad: d.ad, sinif: yy ? Math.ceil(yy / 2) : d.sinif, donem: yy ? (yy % 2 ? "Güz" : "Bahar") : d.donem, hazir: hazir.has(d.id) };
         })}
         baslangic={baslangic}
-        mod={kilitli ? "kilitli" : donemlik ? "donemlik" : "serbest"}
+        mod={kilitli && !eklenebilir ? "kilitli" : donemlik ? "donemlik" : "serbest"}
+        sabit={kilitli ? (secim ?? []) : []}
         sinir={sinir}
         donemNotu={okul.size ? "Dönemler okulunun ders planına göre." : "Dönemler çoğu okulun planına göre; okulunda farklı dönemde olabilir, arama kutusunu kullan."}
       />

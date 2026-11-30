@@ -11,10 +11,11 @@ const katla = (s: string) => s.toLocaleLowerCase("tr-TR").normalize("NFD").repla
 
 /**
  * Bölüm kataloğundan ders seçimi: sınıf/dönem grupları, arama, grup başına "tümü".
- * serbest: istediği kadar, istediği zaman · donemlik: en fazla `sinir` ders, onaylanınca kilitlenir · kilitli: yalnızca görüntüleme
+ * serbest: istediği kadar, istediği zaman · donemlik: en fazla `sinir` hazır ders, onaylanınca kilitlenir · kilitli: yalnızca görüntüleme
+ * sabit: daha önce kilitlenmiş dersler (donemlik modda boş yerlere ekleme yapılırken kaldırılamaz)
  */
-export default function DersSecici({ bolumId, dersler, baslangic, mod, sinir, donemNotu }: {
-  bolumId: string; dersler: D[]; baslangic: string[]; mod: Mod; sinir: number; donemNotu: string;
+export default function DersSecici({ bolumId, dersler, baslangic, mod, sinir, donemNotu, sabit = [] }: {
+  bolumId: string; dersler: D[]; baslangic: string[]; mod: Mod; sinir: number; donemNotu: string; sabit?: string[];
 }) {
   const router = useRouter();
   const [secili, setSecili] = useState(() => new Set(baslangic));
@@ -36,6 +37,7 @@ export default function DersSecici({ bolumId, dersler, baslangic, mod, sinir, do
 
   const degistir = (id: string) => setSecili((s) => {
     const y = new Set(s);
+    if (sabit.includes(id)) return s;
     if (y.has(id)) y.delete(id); else if (!(mod === "donemlik" && y.size >= sinir)) y.add(id);
     return y;
   });
@@ -74,14 +76,17 @@ export default function DersSecici({ bolumId, dersler, baslangic, mod, sinir, do
               </div>
               <ul className="mt-3 grid gap-2 sm:grid-cols-2">
                 {l.map((d) => {
-                  const pasif = !kilitli && dolu && !secili.has(d.id);
+                  const kilitliDers = sabit.includes(d.id);
+                  const hazirDegil = mod === "donemlik" && !d.hazir && !secili.has(d.id);
+                  const pasif = !kilitli && ((dolu && !secili.has(d.id)) || hazirDegil || kilitliDers);
                   return (
                     <li key={d.id}>
                       <label className={`kart flex items-center gap-3 p-3.5 transition ${kilitli ? "" : "cursor-pointer"} ${secili.has(d.id) ? "border-mavi-300 ring-2 ring-mavi-200" : ""} ${pasif ? "opacity-50" : ""}`}>
-                        {!kilitli && <input type="checkbox" checked={secili.has(d.id)} disabled={pasif} onChange={() => degistir(d.id)} className="h-5 w-5 shrink-0 accent-mavi-600" />}
-                        {kilitli && <span aria-hidden className="text-lg">🔒</span>}
+                        {!kilitli && !kilitliDers && <input type="checkbox" checked={secili.has(d.id)} disabled={pasif} onChange={() => degistir(d.id)} className="h-5 w-5 shrink-0 accent-mavi-600" />}
+                        {(kilitli || kilitliDers) && <span aria-hidden className="text-lg">🔒</span>}
                         <span className="min-w-0 flex-1 font-semibold">{d.ad}</span>
-                        {d.hazir && <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>}
+                        {d.hazir ? <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>
+                          : mod === "donemlik" && <span className="shrink-0 text-xs font-semibold text-slate-500">Hazırlanıyor</span>}
                       </label>
                     </li>
                   );
@@ -103,7 +108,7 @@ export default function DersSecici({ bolumId, dersler, baslangic, mod, sinir, do
               <b>{secili.size}</b>{mod === "donemlik" ? ` / ${sinir}` : ""} ders seçili
               {durum.tur === "hata" && <span className="ml-2 font-semibold text-pembe-koyu">{durum.metin}</span>}
             </p>
-            <button type="button" disabled={durum.tur === "kaydediliyor" || (mod === "donemlik" && secili.size === 0)}
+            <button type="button" disabled={durum.tur === "kaydediliyor" || (mod === "donemlik" && secili.size <= sabit.length)}
               onClick={() => (mod === "donemlik" ? setOnay(true) : kaydet())} className="btn-ana">
               {durum.tur === "kaydediliyor" ? "Kaydediliyor…" : mod === "donemlik" ? "Onayla" : "Kaydet"}
             </button>

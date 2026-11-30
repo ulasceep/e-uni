@@ -16,10 +16,7 @@ const GRUP_AD = { turkiye: "", kktc: "KKTC", yurtdisi: "Yurt dışı" } as const
 export default function KayitFormu({ bolumler, universiteler }: {
   bolumler: BolumSecenegi[]; universiteler: { ad: string; grup: "turkiye" | "kktc" | "yurtdisi" }[];
 }) {
-  const yil = new Date().getFullYear();
-  const [f, setF] = useState({ tc: "", ad: "", soyad: "", dogumYili: "", dogumGun: "", dogumAy: "", eposta: "", sifre: "", sifre2: "", universite: "", bolumId: "", sinif: "", kvkk: false, epostaIzni: false });
-  // Yabancı uyruklu öğrenciler yabancı kimlik numarası (99…) ve tam doğum tarihiyle doğrulanır
-  const [yabanci, setYabanci] = useState(false);
+  const [f, setF] = useState({ ad: "", soyad: "", eposta: "", sifre: "", sifre2: "", universite: "", bolumId: "", sinif: "", kvkk: false, epostaIzni: false });
   const [hata, setHata] = useState("");
   const [bekle, setBekle] = useState(false);
   const [epostaGonderildi, setEpostaGonderildi] = useState(false);
@@ -46,8 +43,6 @@ export default function KayitFormu({ bolumler, universiteler }: {
   async function gonder(e: React.FormEvent) {
     e.preventDefault();
     setHata("");
-    if (yabanci ? !/^99[0-9]{9}$/.test(f.tc) : !/^[1-9][0-9]{10}$/.test(f.tc)) return setHata(yabanci ? "Yabancı kimlik numarası 99 ile başlayan 11 haneli bir numara olmalı." : "T.C. Kimlik No 11 haneli olmalı.");
-    if (yabanci && (!f.dogumGun || !f.dogumAy)) return setHata("Doğum gününü ve ayını seç.");
     if (f.sifre !== f.sifre2) return setHata("Şifreler eşleşmiyor.");
     if (!f.universite.trim()) return setHata(uniOzel ? "Üniversitenin adını yaz." : "Üniversiteni listeden seç.");
     if (bolumOzel ? bolumOzel.ad.trim().length < 3 : !f.bolumId) return setHata(bolumOzel ? "Bölümünün adını yaz." : "Bölümünü listeden seç.");
@@ -65,9 +60,8 @@ export default function KayitFormu({ bolumler, universiteler }: {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
-        tc: f.tc, ad: f.ad, soyad: f.soyad, dogumYili: Number(f.dogumYili), eposta: f.eposta, sifre: f.sifre,
+        ad: f.ad, soyad: f.soyad, eposta: f.eposta, sifre: f.sifre,
         kaynak: kaynakAl() ?? undefined, epostaIzni: f.epostaIzni,
-        yabanci, ...(yabanci ? { dogumGun: Number(f.dogumGun), dogumAy: Number(f.dogumAy) } : {}),
         universite: f.universite.trim(), universiteOzel: uniOzel, sinif: Number(f.sinif), kvkk: f.kvkk,
         bolumId: bolumOzel ? `diger-${bolumOzel.duzey}` : f.bolumId, bolumOzelAd: bolumOzel?.ad.trim(),
         ...(kod ? { kod } : {}),
@@ -115,60 +109,13 @@ export default function KayitFormu({ bolumler, universiteler }: {
 
   return (
     <form onSubmit={gonder} className="grid gap-4 sm:grid-cols-2">
-      <p className="text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Kimlik bilgileri</p>
-      <div className="sm:col-span-2">
-        <label className="block text-sm font-bold">{yabanci ? "Yabancı Kimlik No" : "T.C. Kimlik No"}
-          <input inputMode="numeric" autoComplete="off" maxLength={11} required value={f.tc} placeholder={yabanci ? "99 ile başlar" : undefined}
-            onChange={(e) => setF({ ...f, tc: e.target.value.replace(/\D/g, "") })} className="giris-alani mt-1 tracking-widest" />
-        </label>
-        <label className="mt-2 flex items-center gap-2 text-sm text-slate-600">
-          <input type="checkbox" checked={yabanci} onChange={(e) => { setYabanci(e.target.checked); setF({ ...f, tc: "" }); }} className="h-4 w-4 accent-mavi-500" />
-          T.C. vatandaşı değilim (yabancı uyruklu öğrenciyim)
-        </label>
-        <div className="mt-3 flex gap-3 rounded-2xl bg-nane/60 px-4 py-3 text-xs text-slate-700">
-          <span aria-hidden className="text-lg leading-none">🔒</span>
-          <span>
-            <b className="text-nane-koyu">Numaran saklanmaz.</b> Yalnızca kimliğinin gerçek olduğunu doğrulamak için e-Devlet&apos;in (NVİ) resmi servisine
-            gönderilir. Sistemimizde numaranın kendisi değil, geri çevrilemeyen şifreli bir izi tutulur; amaç her öğrenciye tek hesap açılmasıdır.
-            Kimlik bilgilerin hiçbir yerde gösterilmez ve kimseyle paylaşılmaz.
-          </span>
-        </div>
-      </div>
-      <label className="block text-sm font-bold">Ad <span className="font-normal text-slate-500">(kimlikteki gibi)</span>
+      <p className="text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Kişisel bilgiler</p>
+      <label className="block text-sm font-bold">Ad
         <input autoComplete="given-name" required value={f.ad} onChange={d("ad")} className="giris-alani mt-1" />
       </label>
       <label className="block text-sm font-bold">Soyad
         <input autoComplete="family-name" required value={f.soyad} onChange={d("soyad")} className="giris-alani mt-1" />
       </label>
-      {yabanci ? (
-        <div className="grid grid-cols-3 gap-2 sm:col-span-2">
-          <div>
-            <label htmlFor="dogum-gun" className="block text-sm font-bold">Doğum günü</label>
-            <select id="dogum-gun" required value={f.dogumGun} onChange={d("dogumGun")} className="giris-alani mt-1">
-              <option value="">Gün</option>
-              {Array.from({ length: 31 }, (_, i) => i + 1).map((g) => <option key={g} value={g}>{g}</option>)}
-            </select>
-          </div>
-          <div>
-            <label htmlFor="dogum-ay" className="block text-sm font-bold">Ay</label>
-            <select id="dogum-ay" required value={f.dogumAy} onChange={d("dogumAy")} className="giris-alani mt-1">
-              <option value="">Ay seç</option>
-              {["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"].map((a, i) => <option key={a} value={i + 1}>{a}</option>)}
-            </select>
-          </div>
-          <div>
-            <label htmlFor="dogum-yil" className="block text-sm font-bold">Yıl</label>
-            <input id="dogum-yil" type="number" inputMode="numeric" min={yil - 80} max={yil - 15} required value={f.dogumYili} onChange={d("dogumYili")} className="giris-alani mt-1" />
-          </div>
-        </div>
-      ) : (
-        <>
-          <label className="block text-sm font-bold">Doğum yılı
-            <input type="number" inputMode="numeric" min={yil - 80} max={yil - 15} required value={f.dogumYili} onChange={d("dogumYili")} className="giris-alani mt-1" />
-          </label>
-          <div />
-        </>
-      )}
 
       <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Okul bilgileri</p>
       <div className="sm:col-span-2">
@@ -234,7 +181,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
         </select>
       </label>
       <div />
-      <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2">⚠ Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Kampüs&apos;te kendi üniversitenin öğrencileriyle buluşursun; üyeliğin seçtiğin bölümün tüm derslerini kapsar.</p>
+      <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2">⚠ Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Kampüs&apos;te kendi üniversitenin öğrencileriyle buluşursun; dersler bu bölümün listesinden seçilir.</p>
 
       <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Hesap bilgileri</p>
       <label className="block text-sm font-bold sm:col-span-2">E-posta
@@ -249,7 +196,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
 
       <label className="flex items-start gap-3 text-sm sm:col-span-2">
         <input type="checkbox" checked={f.kvkk} onChange={d("kvkk")} className="mt-1 h-4 w-4 accent-mavi-500" />
-        <span><Link href="/kvkk" target="_blank" className="font-bold text-mavi-600 underline">KVKK Aydınlatma Metni</Link>&apos;ni okudum; kimlik bilgilerimin doğrulama amacıyla NVİ&apos;ye iletilmesini ve işlenmesini kabul ediyorum.</span>
+        <span><Link href="/kvkk" target="_blank" className="font-bold text-mavi-600 underline">KVKK Aydınlatma Metni</Link>&apos;ni okudum, kabul ediyorum.</span>
       </label>
 
       <label className="flex items-start gap-3 text-sm text-slate-600 sm:col-span-2">
@@ -258,7 +205,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
       </label>
 
       {hata && <div className="sm:col-span-2"><Uyari tur="hata">{hata}</Uyari></div>}
-      <button disabled={bekle} className="btn-ana sm:col-span-2">{bekle ? "Kimlik doğrulanıyor…" : "Üye ol"}</button>
+      <button disabled={bekle} className="btn-ana sm:col-span-2">{bekle ? "Kaydediliyor…" : "Üye ol"}</button>
       <p className="text-center text-sm text-slate-600 sm:col-span-2">Zaten hesabın var mı? <Link href="/giris" className="font-bold text-mavi-600 hover:underline">Giriş yap</Link></p>
     </form>
   );

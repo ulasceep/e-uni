@@ -24,7 +24,7 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
         <div className="kart">
           <h2 className="baslik text-2xl">{o.ad} {o.soyad} {o.rol === "admin" && <span className="etiket ml-1 align-middle bg-lila text-lila-koyu">Yönetici</span>}</h2>
           <dl className="mt-4 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
-            {[["E-posta", o.eposta], ["Bölüm", bolum?.ad ?? o.bolum_id], ["Sınıf", `${o.sinif}. sınıf`], ["Üniversite", o.universite], ["Doğum yılı", String(o.dogum_yili)], ["Kayıt", o.olusturulma.toLocaleString("tr-TR")], ["Çözülen sınav", String(o.sinav_sayisi)], ["T.C. Kimlik", "Doğrulandı (saklanmaz)"]].map(([k, v]) => (
+            {[["E-posta", o.eposta], ["Bölüm", bolum?.ad ?? o.bolum_id], ["Sınıf", `${o.sinif}. sınıf`], ["Üniversite", o.universite], ["Doğum yılı", o.dogum_yili ? String(o.dogum_yili) : "— (henüz satın almadı)"], ["Kayıt", o.olusturulma.toLocaleString("tr-TR")], ["Çözülen sınav", String(o.sinav_sayisi)], ["T.C. Kimlik", "Doğrulandı (saklanmaz)"]].map(([k, v]) => (
               <div key={k}><dt className="text-slate-500">{k}</dt><dd className="font-semibold">{v}</dd></div>
             ))}
           </dl>

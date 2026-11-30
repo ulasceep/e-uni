@@ -14,6 +14,7 @@ import { acikIstekler } from "@/lib/katalogIstek";
 import KatalogIstekleri from "@/components/admin/KatalogIstekleri";
 import KimlikIncelemesi from "@/components/admin/KimlikIncelemesi";
 import { sql } from "@/lib/db";
+import { bugunkuZiyaretci } from "@/lib/ziyaretler";
 import { bekleyenIstekSayisi } from "@/lib/icerikIstek";
 import { bekleyenYorumlar } from "@/lib/yorumlar";
 import YorumOnayi from "@/components/admin/YorumOnayi";
@@ -21,14 +22,16 @@ import YorumOnayi from "@/components/admin/YorumOnayi";
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
 export default async function GenelBakis() {
-  const [s, gunluk, ai, istekler, kimlik, kaynaklar, icerikIstek, yorumlar] = await Promise.all([
+  const [s, gunluk, ai, istekler, kimlik, kaynaklar, icerikIstek, yorumlar, ziyaretci] = await Promise.all([
     genelIstatistik(), gunlukKayitlar(30), notMaliyeti().catch(() => null), acikIstekler().catch(() => []),
     sql()<{ id: string; ad: string; universite: string }[]>`select id, ad || ' ' || soyad as ad, universite from profiller where kimlik_inceleme order by ad limit 50`.catch(() => []),
     kayitKaynaklari(30).catch(() => []),
     bekleyenIstekSayisi(),
     bekleyenYorumlar(),
+    bugunkuZiyaretci(),
   ]);
   const kartlar = [
+    ...(ziyaretci !== null ? [{ ad: "Bugün ziyaretçi", deger: ziyaretci, alt: "Ayrıntı: Ziyaretçiler sekmesi", href: "/admin/ziyaretciler" }] : []),
     { ad: "Öğrenci", deger: s.ogrenci, alt: `Bu hafta +${s.hafta_kayit} · bugün +${s.bugun_kayit}`, href: "/admin/ogrenciler" },
     { ad: "Aktif üye", deger: s.aktif_uye, alt: s.ogrenci ? `Öğrencilerin %${Math.round((s.aktif_uye / s.ogrenci) * 100)}'i` : "—", href: "/admin/ogrenciler?durum=aktif" },
     { ad: "Bu ay gelir", deger: tlYaz(s.gelir_ay), alt: `Toplam ${tlYaz(s.gelir_toplam)} (online)`, href: "/admin/odemeler?durum=basarili" },

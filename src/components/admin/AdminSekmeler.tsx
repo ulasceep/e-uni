@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 
 const SEKMELER = [
   { href: "/admin", ad: "Genel bakış" },
+  { href: "/admin/ziyaretciler", ad: "Ziyaretçiler" },
   { href: "/admin/ogrenciler", ad: "Öğrenciler" },
   { href: "/admin/odemeler", ad: "Ödemeler" },
   { href: "/admin/paketler", ad: "Paketler" },

@@ -55,7 +55,7 @@ export async function ogrenciler(p: { arama?: string; durum?: "aktif" | "pasif" 
 export async function ogrenciDetay(id: string) {
   if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
   const db = sql();
-  const [o] = await db<(OgrenciSatiri & { dogum_yili: number })[]>`
+  const [o] = await db<(OgrenciSatiri & { dogum_yili: number | null })[]>`
     select pr.id, pr.ad, pr.soyad, u.email as eposta, pr.universite, pr.bolum_id, pr.sinif, pr.rol, pr.olusturulma, pr.dogum_yili,
       (select max(bitis) from uyelikler m where m.kullanici_id = pr.id) as uyelik_bitis,
       exists (select 1 from uyelikler m where m.kullanici_id = pr.id and m.baslangic <= now() and m.bitis > now()) as aktif,
