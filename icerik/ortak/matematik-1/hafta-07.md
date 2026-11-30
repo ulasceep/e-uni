@@ -243,3 +243,94 @@ f(x) = (x² − 1)/(x² − x) fonksiyonu için: (a) tanım kümesini, (b) tüm 
 y = (x + 1)^x (x > −1) fonksiyonunun türevini bulup y′(0) değerini hesaplayınız.
 = Logaritmik türev: ln y = x ln(x + 1). Türev: y′/y = ln(x + 1) + x/(x + 1). y′ = (x + 1)^x [ln(x + 1) + x/(x + 1)]. x = 0'da y = 1^0 = 1 ve köşeli parantez ln 1 + 0 = 0 ⇒ y′(0) = 0. Puanlama: ln alma 2, çarpım ve zincir kuralı 4, son ifade 2, y′(0) 2.
 > Değişken hem tabanda hem üste olduğunda logaritmik türev zorunludur.
+
+## kolay
+
+? klasik
+f(x) = √(x + 2)/(x − 1) fonksiyonunun tanım kümesini bulunuz.
+= Kök içi: x + 2 ≥ 0 ⇒ x ≥ −2. Payda: x ≠ 1. Tanım kümesi [−2, 1) ∪ (1, ∞). Puanlama: kök koşulu 4, payda koşulu 4, birleşim 2.
+> Tanım kümesinde tüm koşullar yazılıp kesişimleri alınır.
+
+? klasik
+lim (x → 2) (x² − 4)/(x² − 3x + 2) limitini hesaplayınız.
+= Pay (x − 2)(x + 2), payda (x − 2)(x − 1) ⇒ (x + 2)/(x − 1) → 4/1 = 4. Puanlama: çarpanlar 5, sadeleştirme 2, sonuç 3.
+> 0/0 belirsizliğinde ortak çarpan sadeleştirilir.
+
+? klasik
+f(x) = 5x⁴ − 3x² + 8 fonksiyonunun türevini ve x = 1'deki teğet doğrusunun eğimini bulunuz.
+= f′(x) = 20x³ − 6x ⇒ f′(1) = 14. Puanlama: türev 6, eğim 4.
+> Kuvvet kuralı terim terim uygulanır.
+
+? klasik
+lim (x → 0) sin(4x)/x limitini hesaplayınız.
+= 4 · sin(4x)/(4x) → 4 · 1 = 4. Puanlama: düzenleme 5, sonuç 5.
+> sin(ax)/x → a.
+
+? klasik
+f(x) = x/(x + 1) fonksiyonunun türevini bulunuz.
+= f′ = [(x + 1) − x]/(x + 1)² = 1/(x + 1)². Puanlama: bölüm kuralı 5, sadeleştirme 3, sonuç 2.
+> Bölüm kuralında pay: pay′ · payda − pay · payda′.
+
+? klasik
+y = e^(3x) cos x fonksiyonunun türevini bulunuz.
+= y′ = 3e^(3x) cos x − e^(3x) sin x = e^(3x)(3 cos x − sin x). Puanlama: çarpım kuralı 4, zincir 3, sonuç 3.
+> Çarpım ve zincir kuralı birlikte kullanılır.
+
+## orta
+
+? klasik
+f(x) = x² + 1 (x ≤ 1), f(x) = ax − 1 (x > 1) fonksiyonunun sürekli olması için a'yı bulunuz; bu a değerinde f'nin x = 1'de türevlenebilir olup olmadığını inceleyiniz.
+= Süreklilik: 2 = a − 1 ⇒ a = 3. Sol türev 2x → 2, sağ türev a = 3. Eşit değil ⇒ türevlenemez (köşe). Puanlama: süreklilik 4, sağ/sol türevler 4, sonuç 2.
+> Sürekli olmak türevlenebilir olmayı garanti etmez.
+
+? klasik
+lim (x → ∞) (2x² + 3)/(5x² − x) ve lim (x → ∞) (x³ + 1)/(x² + 4) limitlerini hesaplayınız.
+= İlki: dereceler eşit ⇒ 2/5. İkincisi: pay derecesi büyük ⇒ +∞. Puanlama: her limit 5.
+> Sonsuzdaki limitte derece karşılaştırması en hızlı yöntemdir.
+
+? klasik
+x³ + y³ = 9 eğrisinin (1, 2) noktasındaki teğetinin denklemini bulunuz.
+= Kontrol: 1 + 8 = 9 ✓. 3x² + 3y² y′ = 0 ⇒ y′ = −x²/y² = −1/4. Teğet: y − 2 = −(1/4)(x − 1) ⇒ y = −x/4 + 9/4. Puanlama: kapalı türev 5, eğim 2, doğru 3.
+> Kapalı türevde y³'ün türevi 3y² y′'dür.
+
+? klasik
+f(x) = (x² − 1)/(x − 1)² fonksiyonunun asimptotlarını ve süreksizlik noktalarını bulunuz.
+= Sadeleşme: (x − 1)(x + 1)/(x − 1)² = (x + 1)/(x − 1) (x ≠ 1). x = 1'de payda yine sıfır ve pay 2 ≠ 0 ⇒ düşey asimptot x = 1 (sonsuz süreksizlik). Yatay asimptot y = 1. Puanlama: sadeleştirme 3, düşey 3, yatay 2, süreksizlik türü 2.
+> Sadeleşmeden sonra payda hâlâ sıfırsa asimptot vardır, delik değil.
+
+? klasik
+y = ln(x² + 4x + 5) fonksiyonunun türevini bulunuz ve y′ = 0 olan noktayı belirleyiniz.
+= y′ = (2x + 4)/(x² + 4x + 5). y′ = 0 ⇒ x = −2 (payda her zaman pozitif: (x + 2)² + 1). Nokta (−2, ln 1) = (−2, 0). Puanlama: türev 5, kök 3, nokta 2.
+> ln içindeki ifade her yerde pozitifse tanım kümesi ℝ'dir.
+
+? klasik
+f(x) = 2x³ + x − 4 denkleminin [1, 2] aralığında kökü olduğunu ADT ile gösteriniz.
+= f polinom ⇒ sürekli. f(1) = −1 < 0, f(2) = 16 + 2 − 4 = 14 > 0. ADT ⇒ (1, 2)'de kök var. Puanlama: süreklilik 3, uç değerler 4, sonuç 3.
+> Kök varlığı için kapalı aralıkta süreklilik ve işaret değişimi yeterlidir.
+
+## zor
+
+? klasik
+lim (x → 0) (√(1 + 2x) − 1 − x)/x² limitini hesaplayınız.
+= Eşlenik: [(1 + 2x) − (1 + x)²]/[x²(√(1 + 2x) + 1 + x)] = (−x²)/[x²(√(1 + 2x) + 1 + x)] = −1/(√(1 + 2x) + 1 + x) → −1/2. Puanlama: eşlenik seçimi 3, pay açılımı 4, sonuç 3.
+> Eşlenikte iki terimli grubu (1 + x) tek parça gibi düşün.
+
+? klasik
+y = x^x (x > 0) fonksiyonunun y = 1 olduğu noktadaki teğetinin denklemini bulunuz.
+= x^x = 1 ⇒ x = 1 (x ln x = 0 ve x > 0). y′ = x^x(ln x + 1) ⇒ y′(1) = 1. Teğet: y − 1 = x − 1 ⇒ y = x. Puanlama: nokta 3, logaritmik türev 4, teğet 3.
+> x^x = 1 denklemi x ln x = 0 ile çözülür.
+
+? klasik
+f(x) = x² sin(1/x) (x ≠ 0), f(0) = 0 fonksiyonu için f′(0)'ı tanımdan bulunuz; f′ fonksiyonunun x = 0'da sürekli olup olmadığını inceleyiniz.
+= f′(0) = lim (h → 0) h sin(1/h) = 0 (sandviç). x ≠ 0 için f′(x) = 2x sin(1/x) − cos(1/x). x → 0 iken 2x sin(1/x) → 0 ama cos(1/x) salınır ⇒ lim f′(x) yoktur ⇒ f′ x = 0'da sürekli değildir. Puanlama: f′(0) 4, f′(x) 3, süreklilik incelemesi 3.
+> Bir fonksiyon her yerde türevlenebilir olup türevi süreksiz olabilir.
+
+? klasik
+f(x) = (x³ − 8)/(x − 2) (x ≠ 2) fonksiyonunu x = 2'de sürekli yapacak f(2) değerini bulunuz ve bu genişletilmiş fonksiyonun f′(2) değerini hesaplayınız.
+= x ≠ 2 için f(x) = x² + 2x + 4 ⇒ lim = 12 ⇒ f(2) = 12 alınmalı. Genişletilmiş f(x) = x² + 2x + 4 her yerde ⇒ f′(x) = 2x + 2 ⇒ f′(2) = 6. Puanlama: sadeleştirme 3, f(2) 3, türev 4.
+> Kaldırılabilir süreksizlik giderildikten sonra fonksiyon basit polinoma dönüşebilir.
+
+? klasik
+f(x) = ln(1 + x²) için (f⁻¹ yoksa nedenini açıklayarak) f'nin [0, ∞) aralığına kısıtlanmış halinin tersinin x = ln 2'deki türevini bulunuz.
+= ℝ'de f çifttir (f(−x) = f(x)) ⇒ birebir değil, tersi yok. [0, ∞)'da f′(x) = 2x/(1 + x²) ≥ 0 ⇒ artan, tersi var. f(a) = ln 2 ⇒ 1 + a² = 2 ⇒ a = 1. f′(1) = 2/2 = 1 ⇒ (f⁻¹)′(ln 2) = 1. Puanlama: birebirlik tartışması 3, kısıtlama 2, a 2, sonuç 3.
+> Birebir olmayan bir fonksiyonun tersi, tanım kümesi kısıtlanarak elde edilir.
