@@ -4,6 +4,9 @@ import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import path from "node:path";
 
 export const ZORLUKLAR = ["kolay", "orta", "zor"];
+const EN_AZ_KLASIK = 30;
+// Her haftada en az bu kadar klasik soru hedeflenir (eksikse bilgi verilir, yükleme engellenmez)
+const HAFTALIK_KLASIK = 20;
 const HEDEF_ZORLUK_BASI = 8;
 
 export function haftaAyristir(metin, dosya) {
@@ -176,6 +179,7 @@ export function dersOku(klasor) {
   }
 
   const sorular = [];
+  const bilgiler = [];
   for (let hafta = 1; hafta <= 14; hafta++) {
     const dosya = path.join(klasor, `hafta-${String(hafta).padStart(2, "0")}.md`);
     if (!existsSync(dosya)) { uyarilar.push(`${anahtar}: ${hafta}. hafta soru dosyası yok`); continue; }
@@ -187,6 +191,8 @@ export function dersOku(klasor) {
       sorular.push({ ...s, hafta, sira: sayac[s.zorluk] });
     }
     for (const z of ZORLUKLAR) if (sayac[z] < HEDEF_ZORLUK_BASI) uyarilar.push(`${anahtar}: ${hafta}. hafta ${z}: ${sayac[z]}/${HEDEF_ZORLUK_BASI} soru`);
+    const haftaKlasik = r.sorular.filter((s) => s.tip === "klasik").length;
+    if (haftaKlasik < HAFTALIK_KLASIK) bilgiler.push(`${hafta}. hafta: ${haftaKlasik}/${HAFTALIK_KLASIK} klasik`);
   }
   const gorulen = new Map();
   for (const s of sorular) {
@@ -196,6 +202,9 @@ export function dersOku(klasor) {
   }
   // "kismi": true → yalnızca soruları hazır olan haftalar yayınlanır; eksik haftalar öğrenciye "yakında" görünür
   const kismi = ders.kismi === true;
+  // Her tamamlanmış derste en az 30 klasik (açık uçlu) soru bulunur
+  const klasik = sorular.filter((s) => s.tip === "klasik").length;
+  if (!kismi && klasik < EN_AZ_KLASIK) uyarilar.push(`${anahtar}: ders genelinde ${klasik}/${EN_AZ_KLASIK} klasik soru`);
   if (kismi && !sorular.length) hatalar.push(`${anahtar}: "kismi" ders için en az bir haftanın soruları hazır olmalı`);
-  return { anahtar, dersler, tanim, mufredat, sorular, hatalar, uyarilar, kismi, ortak };
+  return { anahtar, dersler, tanim, mufredat, sorular, hatalar, uyarilar, kismi, ortak, bilgiler };
 }

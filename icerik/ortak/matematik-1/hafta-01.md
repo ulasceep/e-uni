@@ -319,3 +319,89 @@ f(x) = x² + 2x fonksiyonu x ≥ −1 için birebirdir. Bu aralıkta f⁻¹(x) n
 f ve g birebir fonksiyonlar ise f ∘ g de birebirdir.
 = doğru
 > f(g(a)) = f(g(b)) ise f birebir olduğundan g(a) = g(b), g birebir olduğundan a = b olur.
+
+## kolay
+
+? klasik
+|x − 3| < 5 eşitsizliğini çözünüz ve çözüm kümesini aralık gösterimiyle yazınız.
+= |x − 3| < 5 ⇔ −5 < x − 3 < 5 ⇔ −2 < x < 8. Çözüm kümesi (−2, 8). Puanlama: mutlak değeri çift eşitsizliğe çevirme 5, çözüm 3, aralık gösterimi 2.
+> |u| < a (a > 0) ⇔ −a < u < a kuralı mutlak değerli eşitsizliklerin temelidir.
+
+? klasik
+f(x) = 3x − 2 ve g(x) = x² + 1 için (f ∘ g)(x) ve (g ∘ f)(x) ifadelerini bulunuz. İkisi eşit midir?
+= (f ∘ g)(x) = f(x² + 1) = 3(x² + 1) − 2 = 3x² + 1. (g ∘ f)(x) = g(3x − 2) = (3x − 2)² + 1 = 9x² − 12x + 5. Eşit değildir; bileşke işlemi genelde değişmeli değildir. Puanlama: f ∘ g 4, g ∘ f 4, yorum 2.
+> Bileşkede sıra önemlidir: önce sağdaki fonksiyon uygulanır.
+
+? klasik
+f(x) = √(6 − 2x) fonksiyonunun tanım kümesini ve değer kümesini bulunuz.
+= Kök içi ≥ 0: 6 − 2x ≥ 0 ⇒ x ≤ 3. Tanım kümesi (−∞, 3]. Karekök negatif olmayan değerler verir ve x → −∞ iken √(6 − 2x) → ∞, x = 3'te 0 olduğundan değer kümesi [0, ∞). Puanlama: tanım kümesi 5, değer kümesi 5.
+> Karekökün değer kümesi her zaman [0, ∞)'un bir alt kümesidir.
+
+? klasik
+f(x) = x³ − x fonksiyonunun tek mi, çift mi, yoksa hiçbiri mi olduğunu gerekçesiyle gösteriniz.
+= f(−x) = (−x)³ − (−x) = −x³ + x = −(x³ − x) = −f(x). Dolayısıyla f tek fonksiyondur; grafiği orijine göre simetriktir. Puanlama: f(−x) hesabı 5, sonuç 3, simetri yorumu 2.
+> Tek/çift testinde yalnızca f(−x) hesaplanıp f(x) ve −f(x) ile karşılaştırılır.
+
+? klasik
+f(x) = (2x + 1)/(x − 3) fonksiyonunun ters fonksiyonunu bulunuz ve ters fonksiyonun tanım kümesini yazınız.
+= y = (2x + 1)/(x − 3) ⇒ y(x − 3) = 2x + 1 ⇒ xy − 3y = 2x + 1 ⇒ x(y − 2) = 3y + 1 ⇒ x = (3y + 1)/(y − 2). Değişkenleri değiştir: f⁻¹(x) = (3x + 1)/(x − 2). Tanım kümesi ℝ − {2} (bu, f'nin değer kümesidir). Puanlama: x'i yalnız bırakma 5, değişken değişimi 2, tanım kümesi 3.
+> Ters fonksiyonun tanım kümesi, asıl fonksiyonun değer kümesine eşittir.
+
+? klasik
+2x − 5 ≤ 7 + 4x eşitsizliğini çözünüz.
+= 2x − 4x ≤ 7 + 5 ⇒ −2x ≤ 12 ⇒ x ≥ −6 (negatif sayıya bölünce eşitsizlik yön değiştirir). Çözüm kümesi [−6, ∞). Puanlama: terimleri toplama 3, yön değiştirme 4, sonuç 3.
+> Eşitsizliğin iki tarafı negatif bir sayıyla çarpılır ya da bölünürse yön tersine döner.
+
+## orta
+
+? klasik
+(x − 1)(x + 2)/(x − 4) ≥ 0 eşitsizliğini işaret tablosu kurarak çözünüz.
+= Kritik noktalar: x = 1, x = −2 (pay sıfır), x = 4 (payda sıfır, dahil edilemez). Aralıklar ve işaretler: (−∞, −2): (−)(−)/(−) = − ; (−2, 1): (−)(+)/(−) = + ; (1, 4): (+)(+)/(−) = − ; (4, ∞): + . Pay sıfır olan noktalar eşitlik nedeniyle dahil. Çözüm: [−2, 1] ∪ (4, ∞). Puanlama: kritik noktalar 3, işaret tablosu 4, uç noktaların dahil edilmesi 3.
+> Paydanın sıfır olduğu nokta hiçbir zaman çözüme dahil edilmez.
+
+? klasik
+|2x + 1| ≥ 5 eşitsizliğini çözünüz.
+= |u| ≥ a ⇔ u ≥ a veya u ≤ −a. 2x + 1 ≥ 5 ⇒ x ≥ 2; 2x + 1 ≤ −5 ⇒ x ≤ −3. Çözüm (−∞, −3] ∪ [2, ∞). Puanlama: iki duruma ayırma 4, her durum 2 + 2, birleşim 2.
+> "Büyüktür" içeren mutlak değer eşitsizliği iki ayrı aralık (birleşim) verir.
+
+? klasik
+f(x) = 1/(x − 2) ve g(x) = √x için (f ∘ g)(x) fonksiyonunu ve tanım kümesini bulunuz.
+= (f ∘ g)(x) = f(√x) = 1/(√x − 2). Koşullar: g'nin tanımı için x ≥ 0; f'nin tanımı için √x ≠ 2 ⇒ x ≠ 4. Tanım kümesi [0, 4) ∪ (4, ∞). Puanlama: bileşke 3, x ≥ 0 koşulu 3, x ≠ 4 koşulu 3, sonuç 1.
+> Bileşkenin tanım kümesi hem iç fonksiyonun tanım kümesini hem de dış fonksiyonun koşulunu sağlamalıdır.
+
+? klasik
+f(x) = x² − 4x + 7 fonksiyonunun değer kümesini kareye tamamlayarak bulunuz. Fonksiyon ℝ'de birebir midir?
+= x² − 4x + 7 = (x − 2)² + 3. (x − 2)² ≥ 0 ⇒ f(x) ≥ 3; değer kümesi [3, ∞). Birebir değildir: örneğin f(1) = f(3) = 4 (parabol x = 2'ye göre simetrik). Puanlama: kareye tamamlama 4, değer kümesi 3, birebirlik ve karşı örnek 3.
+> Birebir olmadığını göstermek için tek bir karşı örnek yeterlidir.
+
+? klasik
+f(x) = (x + 2)/(x² − 9) fonksiyonunun tanım kümesini bulunuz ve f(−x) hesaplayarak fonksiyonun tek ya da çift olup olmadığını inceleyiniz.
+= Payda x² − 9 ≠ 0 ⇒ x ≠ ±3; tanım kümesi ℝ − {−3, 3}. f(−x) = (−x + 2)/(x² − 9). Bu ne f(x) = (x + 2)/(x² − 9)'a ne de −f(x) = (−x − 2)/(x² − 9)'a eşittir. Fonksiyon ne tek ne çifttir. Puanlama: tanım kümesi 3, f(−x) 3, karşılaştırma ve sonuç 4.
+> Tanım kümesi simetrik olsa bile fonksiyon tek ya da çift olmak zorunda değildir.
+
+? klasik
+x² − 5x + 6 < 0 eşitsizliğini çözünüz ve sonucu sayı doğrusunda yorumlayınız.
+= x² − 5x + 6 = (x − 2)(x − 3) < 0. Çarpım, çarpanlar zıt işaretli olduğunda negatiftir: 2 < x < 3. Çözüm (2, 3). Parabol yukarı açık olduğundan kökler arasında x ekseninin altındadır. Puanlama: çarpanlara ayırma 4, işaret analizi 4, yorum 2.
+> Yukarı açık parabol kökler arasında negatif, köklerin dışında pozitiftir.
+
+## zor
+
+? klasik
+|x − 1| + |x + 2| = 5 denklemini çözünüz.
+= Kritik noktalar x = −2 ve x = 1. (i) x < −2: −(x − 1) − (x + 2) = 5 ⇒ −2x − 1 = 5 ⇒ x = −3 (x < −2 ✓). (ii) −2 ≤ x < 1: −(x − 1) + (x + 2) = 3 ≠ 5 ⇒ çözüm yok. (iii) x ≥ 1: (x − 1) + (x + 2) = 5 ⇒ 2x + 1 = 5 ⇒ x = 2 ✓. Çözüm kümesi {−3, 2}. Puanlama: aralıklara ayırma 3, her aralık 2 (toplam 6), sonuç 1.
+> Birden fazla mutlak değerde kritik noktalarla aralıklara ayır ve her aralıkta bulduğun çözümün o aralıkta olduğunu kontrol et.
+
+? klasik
+f(x) = (x − 1)/(x + 1) olmak üzere (f ∘ f)(x) fonksiyonunu sadeleştiriniz ve tanım kümesini bulunuz.
+= f(f(x)) = [(x − 1)/(x + 1) − 1]/[(x − 1)/(x + 1) + 1] = [(x − 1 − x − 1)/(x + 1)]/[(x − 1 + x + 1)/(x + 1)] = (−2)/(2x) = −1/x. Tanım kümesi: f(x) için x ≠ −1, dış f için f(x) ≠ −1 ⇒ (x − 1)/(x + 1) = −1 ⇒ x = 0 olamaz. Sonuç: (f ∘ f)(x) = −1/x, tanım kümesi ℝ − {−1, 0}. Puanlama: bileşke kurulumu 3, sadeleştirme 4, tanım kümesi 3.
+> Sadeleşmiş ifade (−1/x) x = −1'de tanımlı görünse de bileşkenin tanım kümesinden −1 çıkarılmalıdır.
+
+? klasik
+f(x) = x + 1/x (x > 0) fonksiyonunun değer kümesini, aritmetik–geometrik ortalama eşitsizliğini kullanarak bulunuz.
+= x > 0 için AO ≥ GO: (x + 1/x)/2 ≥ √(x · 1/x) = 1 ⇒ x + 1/x ≥ 2; eşitlik x = 1/x ⇒ x = 1'de sağlanır. x → 0⁺ veya x → ∞ iken f(x) → ∞. f sürekli olduğundan değer kümesi [2, ∞). Puanlama: AO–GO uygulaması 4, eşitlik durumu 2, sınırsızlık 2, sonuç 2.
+> Alt sınırın gerçekten alındığını (eşitlik koşulu) göstermek gerekir; yoksa değer kümesi eksik kalır.
+
+? klasik
+f(x) = √(x − 1) (x ≥ 1) fonksiyonunun ters fonksiyonunu bulunuz; f ve f⁻¹'in tanım ve değer kümelerini yazıp grafiklerinin hangi doğruya göre simetrik olduğunu belirtiniz.
+= y = √(x − 1) ⇒ y² = x − 1 ⇒ x = y² + 1 (y ≥ 0). f⁻¹(x) = x² + 1, x ≥ 0. f: tanım [1, ∞), değer [0, ∞). f⁻¹: tanım [0, ∞), değer [1, ∞). Grafikler y = x doğrusuna göre simetriktir. Puanlama: ters fonksiyon 4, x ≥ 0 kısıtı 2, kümeler 3, simetri 1.
+> Ters fonksiyonun tanım kümesi kısıtı (x ≥ 0) yazılmazsa x² + 1 birebir olmaz ve cevap eksik sayılır.

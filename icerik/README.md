@@ -68,7 +68,7 @@ düğmesi tamamlanmış (hatasız, 14 haftası dolu) dersleri veritabanına yaza
 
 ## Soru dosyası (`hafta-XX.md`)
 
-Her hafta üç bölümden oluşur: `## kolay`, `## orta`, `## zor` (her birinde hedef 8 soru).
+Her hafta üç bölümden oluşur: `## kolay`, `## orta`, `## zor` (her birinde hedef 8 soru). Tamamlanmış her derste toplam en az 30 klasik soru bulunmalıdır.
 Her soru `? tip` satırıyla başlar.
 
 ```

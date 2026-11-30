@@ -22,6 +22,7 @@ for (const d of okunan) {
   for (const h of d.hatalar) console.log(`  ✗ ${h}`);
   if (d.uyarilar.length > 6) console.log(`  ! ${d.uyarilar.length} uyarı (eksik soru sayıları), ilk 6:`);
   for (const u of d.uyarilar.slice(0, 6)) console.log(`  ! ${u}`);
+  if (d.bilgiler?.length) console.log(`  ℹ Klasik soru hedefi (haftada 20): ${d.bilgiler.join(" · ")}`);
   if (d.hatalar.length) hataVar = true;
 }
 console.log(`\nToplam: ${okunan.length} içerik, ${toplamSoru} soru`);
