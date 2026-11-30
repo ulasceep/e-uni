@@ -243,3 +243,94 @@ F ve G aynı fonksiyonun iki ters türevi ise F − G sabittir.
 Bir eğrinin her noktasındaki teğet eğimi 3x² − 2x ile veriliyor ve eğri (1, 4) noktasından geçiyor. Eğrinin denklemini bulunuz ve x = 2'deki y değerini hesaplayınız.
 = Eğim y′ = 3x² − 2x ⇒ y = x³ − x² + C. (1, 4): 1 − 1 + C = 4 ⇒ C = 4. Eğri y = x³ − x² + 4. x = 2: y = 8 − 4 + 4 = 8. Puanlama: integral 4, C'nin bulunması 3, denklem 1, y(2) 2.
 > "Teğet eğimi" türev demektir; eğriyi bulmak için integral alınır, verilen nokta C'yi belirler.
+
+## kolay
+
+? klasik
+∫ (6x² − 4x + 3) dx integralini hesaplayınız ve sonucunuzu türev alarak kontrol ediniz.
+= ∫ = 2x³ − 2x² + 3x + C. Kontrol: (2x³ − 2x² + 3x + C)′ = 6x² − 4x + 3 ✓. Puanlama: integral 6, C 2, kontrol 2.
+> Belirsiz integralde C sabiti unutulmamalıdır.
+
+? klasik
+∫ (√x + 1/x²) dx integralini hesaplayınız.
+= ∫ x^(1/2) dx + ∫ x⁻² dx = (2/3)x^(3/2) − 1/x + C. Puanlama: üslü yazım 3, her terim 3, sonuç 1.
+> Kök ve kesirleri önce üslü biçime çevir.
+
+? klasik
+∫ (3 cos x − 2 sin x) dx integralini hesaplayınız.
+= 3 sin x + 2 cos x + C. Puanlama: her terim 4, C 2.
+> ∫ sin x dx = −cos x olduğundan −2 sin x'in integrali +2 cos x'tir.
+
+? klasik
+∫ e^(5x) dx ve ∫ 1/(2x + 1) dx integrallerini hesaplayınız.
+= ∫ e^(5x) dx = (1/5)e^(5x) + C. ∫ dx/(2x + 1) = (1/2) ln|2x + 1| + C. Puanlama: her integral 5.
+> İç fonksiyon ax + b ise sonuç 1/a ile çarpılır.
+
+? klasik
+f′(x) = 4x − 3 ve f(2) = 5 ise f(x) fonksiyonunu bulunuz.
+= f(x) = 2x² − 3x + C; f(2) = 8 − 6 + C = 5 ⇒ C = 3 ⇒ f(x) = 2x² − 3x + 3. Puanlama: integral 4, C'nin bulunması 4, sonuç 2.
+> Başlangıç değeri C'yi tek bir sayıya sabitler.
+
+? klasik
+∫ (x² + 2x)/x dx integralini hesaplayınız (x ≠ 0).
+= Böl: x + 2 ⇒ ∫ (x + 2) dx = x²/2 + 2x + C. Puanlama: sadeleştirme 4, integral 4, C 2.
+> Pay tek terimli paydaya bölünebiliyorsa önce bölmek integrali basitleştirir.
+
+## orta
+
+? klasik
+∫ x(x² + 3)⁴ dx integralini değişken değiştirme yöntemiyle hesaplayınız.
+= u = x² + 3, du = 2x dx ⇒ x dx = du/2. ∫ (1/2)u⁴ du = u⁵/10 + C = (x² + 3)⁵/10 + C. Puanlama: u seçimi 3, du 2, integral 3, geri dönüş 2.
+> Sabit çarpan eksikse du'yu ona göre düzenle.
+
+? klasik
+∫ sin x cos x dx integralini iki farklı yerine koymayla hesaplayınız ve sonuçların neden farklı göründüğünü açıklayınız.
+= u = sin x ⇒ sin²x/2 + C₁. u = cos x ⇒ −cos²x/2 + C₂. sin²x/2 = (1 − cos²x)/2 = 1/2 − cos²x/2: iki sonuç yalnızca sabit kadar farklıdır (C₁ = C₂ − 1/2). İkisi de doğrudur. Puanlama: iki çözüm 6, açıklama 4.
+> Ters türevler birbirinden yalnızca bir sabit kadar farklı olabilir.
+
+? klasik
+∫ 3x²/(x³ + 1) dx integralini hesaplayınız.
+= Pay paydanın türevi: ∫ f′/f dx = ln|x³ + 1| + C. Puanlama: kalıbın tanınması 5, sonuç 5.
+> ∫ f′(x)/f(x) dx = ln|f(x)| + C.
+
+? klasik
+∫ cos(3x) e^(sin 3x) dx integralini hesaplayınız.
+= u = sin 3x, du = 3 cos 3x dx ⇒ (1/3)∫ eᵘ du = (1/3)e^(sin 3x) + C. Puanlama: u seçimi 4, katsayı 3, sonuç 3.
+> Üsteki ifadenin türevi dışarıdaysa u = üs seçilir.
+
+? klasik
+Bir cismin hızı v(t) = 3t² − 2t (m/s) ve t = 0'da konumu s(0) = 4 m'dir. s(t) fonksiyonunu ve t = 3 s'deki konumu bulunuz.
+= s(t) = t³ − t² + C; s(0) = 4 ⇒ C = 4 ⇒ s(t) = t³ − t² + 4. s(3) = 27 − 9 + 4 = 22 m. Puanlama: integral 4, C 3, s(3) 3.
+> Konum, hızın integralidir; başlangıç konumu sabiti belirler.
+
+? klasik
+∫ 1/(x² + 16) dx integralini hesaplayınız.
+= ∫ dx/(x² + a²) = (1/a) arctan(x/a) + C ⇒ (1/4) arctan(x/4) + C. Puanlama: formül 5, a = 4 2, sonuç 3.
+> Türev alarak kontrol: [(1/4) arctan(x/4)]′ = (1/4) · (1/4)/(1 + x²/16) = 1/(x² + 16).
+
+## zor
+
+? klasik
+∫ x/√(x + 1) dx integralini hesaplayınız.
+= u = x + 1 ⇒ x = u − 1, dx = du. ∫ (u − 1)/√u du = ∫ (u^(1/2) − u^(−1/2)) du = (2/3)u^(3/2) − 2u^(1/2) + C = (2/3)(x + 1)^(3/2) − 2√(x + 1) + C. Puanlama: dönüşüm 3, x'in u cinsinden yazılması 3, integral 3, sonuç 1.
+> Payda x kalırsa onu da u cinsinden ifade etmek gerekir.
+
+? klasik
+∫ tan³x sec²x dx integralini hesaplayınız.
+= u = tan x, du = sec²x dx ⇒ ∫ u³ du = tan⁴x/4 + C. Puanlama: u seçimi 5, integral 3, sonuç 2.
+> sec²x, tan x'in türevidir.
+
+? klasik
+f″(x) = 6x + 2, f′(1) = 5 ve f(0) = −1 ise f(x)'i bulunuz.
+= f′ = 3x² + 2x + C₁; f′(1) = 5 ⇒ C₁ = 0 ⇒ f′ = 3x² + 2x. f = x³ + x² + C₂; f(0) = −1 ⇒ C₂ = −1 ⇒ f(x) = x³ + x² − 1. Puanlama: ilk integral ve C₁ 5, ikinci integral ve C₂ 5.
+> İkinci türev verilince iki integral ve iki sabit gerekir.
+
+? klasik
+∫ eˣ/(eˣ + 1)² dx integralini hesaplayınız.
+= u = eˣ + 1, du = eˣ dx ⇒ ∫ u⁻² du = −1/u + C = −1/(eˣ + 1) + C. Puanlama: u seçimi 4, integral 4, sonuç 2.
+> Paydadaki ifadenin türevi payda görünüyorsa u = payda seçilir.
+
+? klasik
+∫ (2x + 3)/(x² + 3x + 7) dx ve ∫ 1/(x² + 2x + 5) dx integrallerini hesaplayınız.
+= Birincisi: pay paydanın türevi ⇒ ln(x² + 3x + 7) + C (payda her zaman pozitif). İkincisi: kareye tamamla x² + 2x + 5 = (x + 1)² + 4 ⇒ (1/2) arctan((x + 1)/2) + C. Puanlama: birinci 4, kareye tamamlama 3, ikinci 3.
+> Pay paydanın türevi değilse ve payda çarpanlara ayrılmıyorsa kareye tamamlanır.
