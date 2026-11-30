@@ -1,0 +1,334 @@
+{
+ "bolum": "elektrik-muhendisligi",
+ "okulSayisi": 3,
+ "kaynaklar": [
+  {
+   "universite": "Afyon Kocatepe Üniversitesi",
+   "program": "Elektrik Mühendisliği",
+   "kaynak": "https://obs.aku.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5346"
+  },
+  {
+   "universite": "Bandırma Onyedi Eylül Üniversitesi",
+   "program": "Mühendislik ve Doğa Bilimleri Fakültesi - Elektrik Mühendisliği Bölümü / Elektrik Mühendisliği",
+   "kaynak": "https://ubys.bandirma.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Yıldız Teknik Üniversitesi",
+   "program": "Elektrik Mühendisliği",
+   "kaynak": "https://obs.yildiz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=2"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 3
+  },
+  {
+   "ortak": "lineer-cebir",
+   "okul": 3
+  },
+  {
+   "id": "elektrik-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş Sağlığı ve Güvenliğine giriş, Güvenlik kültürü",
+    "İş sağlıve güvenliğinin tarihsel gelişimi",
+    "Çalışan tiplerinin gelişimi ve çalışma hayatında riskli gruplar",
+    "İş kazaları prensipleri",
+    "Risk yönetimi",
+    "Risk Analizi",
+    "Hijyen ve iş hijyeni",
+    "Laboratuvarlarda iş sağlığı ve güvenliği",
+    "Elektrik işlerinde iş sağlığı ve güvenliği",
+    "İşyerinde tozla mücadele",
+    "Yangın",
+    "İş sağlığı ve güvenliği işaretleri",
+    "Kişisel Koruyucu Donanımlar",
+    "İş sağlığı ve güvenliği konularının genel değerlendirilmesi"
+   ],
+   "kod": "ELK1101"
+  },
+  {
+   "id": "elektrik-muhendisligi-devre-analizi-1",
+   "ad": "Devre Analizi",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.33,
+   "konuBasliklari": [
+    "Temel kavramlar. Gerilim, akım, enerji, gücün tanımı ve örnek problem çözümleri",
+    "Pasif Devre Elemanlarının (Direnç) Tanımı",
+    "Devre yasaları ve DA devrelerinin çözüm metodları: Seri-paralel devre bağlantıları ve özellikleri",
+    "Karmaşık devrelerin eşdeğerine indirgenmeleri. Yıldız-Üçgen dönüşümleri",
+    "Göz akımları metodu, düğüm noktası potansiyelleri metodu ve örnek problemler",
+    "Enerji depolayabilen devre elemanları: Kapasitör",
+    "Enerji depolayabilen devre elemanları: Endüktans",
+    "Enerji depolayabilen devre elemanları: Endüktans",
+    "Alternatif Akımda Periyod, frekans ve faz farkı kavramları",
+    "Alternatif Akımın değerleri. AA'da direnç, kapasite ve endüktans",
+    "Yarı İletken Devre Elemanları : Diyotlar",
+    "Yarı İletken Devre Elemanları: Transistörler",
+    "Ayarlı Güç Kaynağı Uygulaması"
+   ],
+   "kod": "ELK1201"
+  },
+  {
+   "id": "elektrik-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diferensiyel Denklemlere giriş",
+    "Diferential denklemlerin elde edilmesi, Birinci mertebeden diferensiyel denklemler",
+    "Değişkenlerine ayrılabilen diferensiyel denklemler,Homojen diferensiyel denklemler",
+    "Homojen hale getirilebilen dif.denk,Tam Diferensiyel denklemler",
+    "Tam dif. denk haline getirilebilen dif. denklemler",
+    "Bernoulli ve Riccati dif. denk",
+    "Claurit ve Dalembert dif. denk",
+    "Yüksek mertebeden diferensiyel denklemlere giriş",
+    "Bağımlı ve bağımsız değişken içermeyen diferensiyel denklemler",
+    "İki türevi bulunduran denklemler ve sabitlerin değişimi metodu",
+    "Cauchy-Euler diferensiyel denklemleri",
+    "Lagrange Diferensiyel denklemleri"
+   ],
+   "kod": "ELK2101"
+  },
+  {
+   "id": "elektrik-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel kavramlar, istatistiğin amacı",
+    "Merkezi eğilim ölçüleri, dağılım ölçüleri",
+    "Olasılığa giriş, bazı olasılık kuralları",
+    "Koşullu olasılık, bağımsız olaylar",
+    "Bayes teoremi, örnek soru çözümü",
+    "Rasgele değişken",
+    "Rasgele değişken",
+    "Rasgele değişken",
+    "İki boyutlu rasgele değişken",
+    "Bir rasgele değişkenin beklenen değeri, varyansı",
+    "Örnek soru çözümü",
+    "Bazı kesikli dağılımlar",
+    "Bazı kesikli dağılımlar, örnek soru çözümü",
+    "Bazı sürekli dağılımlar, örnek soru çözümü"
+   ],
+   "kod": "ELK2102"
+  },
+  {
+   "id": "elektrik-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Analiz",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "HATALAR , Hata Türleri, Hata Birikimi",
+    "Lineer Olmayan Denklemlerin Yaklaşık Çözüm Yöntemleri, Sistemler İçin Basit İterasyon Yöntemi",
+    "Yarılama yöntemi",
+    "Newton Raphson Yöntemi",
+    "Secant ve Regula Falsi Yöntemi",
+    "Operatörler ve Özellikleri(İleri fark,Geri fark, Shift Operatörleri)",
+    "Türev ve İntegral Operatörü",
+    "Sonlu Farklar , Fark Denklemleri, Sonlu Fark Operatörleri",
+    "Bölünmüş farklar ve Özellikleri ve Bölünmüş fark Tablosu",
+    "İnterpolasyon , Polinom İnterpolasyonu",
+    "Newton İnterpolasyon Polinomu",
+    "Ters İnterpolasyon",
+    "Lagrange İnterpolasyonu"
+   ],
+   "kod": "ELK2103"
+  },
+  {
+   "id": "elektrik-muhendisligi-yuksek-gerilim-teknigi",
+   "ad": "Yüksek Gerilim Tekniği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Statik elektrik alanı: temel elektrot sistemleri, maksimum elektrik alan şiddetinin yaklaşık hesabı",
+    "Tabakalı elektrot sistemleri",
+    "Konform dönüşüm, sayısal yöntemler",
+    "Boşalma olaylarına giriş: gazlarda boşalma olayları (Townsend ve kanal teorileri)",
+    "Aşırı gerilimler ve aşırı gerilimlere karşı korumanın temelleri",
+    "Yüksek gerilimlerin üretilmesi ve ölçülmesi",
+    "Yüksek Gerilim Laboratuvarında deneysel ders işlenmesi",
+    "Yüksek Gerilim Kabloları",
+    "Yüksek Gerilim Güç Kesicileri",
+    "Yüksek Gerilim İşletme Mühendisliği",
+    "Yüksek Gerilim Mühendisliğinde iş güvenliği",
+    "Korona, yıldırım ve yüzeysel boşalma, katı ve sıvı yalıtkanlarda boşalma olayları",
+    "Geri Bildirim"
+   ],
+   "kod": "ELK3101"
+  },
+  {
+   "id": "elektrik-muhendisligi-guc-elektronigi-1",
+   "ad": "Güç Elektroniği I",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Güç Elektroniği tanıtım, Güç yarı iletkenleri",
+    "Yarıiletkenlerde Güç kayıpları ve hesaplanması",
+    "Güç yarı iletkenlerinin soğutulması",
+    "Ideal olmayan akım, hat akımı harmonikleri, giriş güç faktörü, faydalanma faktörü",
+    "Temel fourier analizi",
+    "Bir Fazlı denetimsiz doğrultucular",
+    "Üç fazlı denetimsiz doğrultucular",
+    "Bir ve Üç Fazlı denetimli doğrultucular",
+    "Doğrultucular dört bölge çalışması, AC voltaj regülatörleri",
+    "DC-DC Konvertörler",
+    "Buck Konvertörler analizi ve tasarımı",
+    "Boost Konvertörler, Analiz ve Dizaynı",
+    "Buck-boost, cuk, dönüştürücüler, analizi ve tasarımı, DC-DC dönüştürücüler PWM üretimi"
+   ],
+   "kod": "ELK3102"
+  },
+  {
+   "id": "elektrik-muhendisligi-elektrik-makineleri-1",
+   "ad": "Elektrik Makineleri I",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik makinelerinin uygarlığın gelişimine olan etkisi ve önemi",
+    "Endüktans. Manyetik malzemelerin özellikleri ve kayıplar. Sinüsoidal uyarma ve mıknatıslanma akımı. Enerji",
+    "Manyetik malzemelerin mıknatıslanma eğrilerinin elde edilmesi, şekil faktörü",
+    "Transformatörler. Tek fazlı transformatörün yapısı. Transformatörün eşdeğer devresi",
+    "Transformatörde verim ve gerilim ayarı. Oto transformatörler. Transformatörlerin tasarım prensipleri",
+    "Üç fazlı transformatörler. Bağlama grupları. Ölçü transformatörleri",
+    "Üç fazlı transformatörlerin bağlama grupları, mıknatıslama akımının deneysel incelenmesi",
+    "Döner makinelerin ortak özellikleri. Sargı faktörü. Kalıp sargı, zincir sargı. Döner alan",
+    "DC makinelerin yapısı, türleri ve çalışma prensibi. Dış karakteristik. Kayma",
+    "DC makinenin eşdeğer devresi. Eşdeğer devre parametrelerinin deneysel bulunması",
+    "Moment. Önemli moment ve kayma değerlerinin belirlenmesi. LAB",
+    "DC motorlara yol verme yöntemleri. DC motorların hız ayar yöntemleri. DC motorun frenlenmesi",
+    "DC motorlara yolverme, hız ayarı ve frenleme deneyleri, DC motorun dış karakteristiğinin elde edilmesi"
+   ],
+   "kod": "ELK3103"
+  },
+  {
+   "id": "elektrik-muhendisligi-kontrol-sistemleri",
+   "ad": "Otomatik Kontrol Sistemleri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Kontrole giriş",
+    "Matematiksel modelleme",
+    "Laplace dönüşümü",
+    "DC motor modelleme",
+    "DC motor simülasyon",
+    "DC motor kontrol",
+    "Kararlılık",
+    "Köklerin yer eğrisi",
+    "Köklerin yer eğrisi",
+    "Frekans metodları",
+    "Frekans metodları",
+    "Durum uzayı",
+    "Durum uzayı",
+    "Özet ve daha ilerisi"
+   ],
+   "kod": "ELK3104"
+  },
+  {
+   "id": "elektrik-muhendisligi-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, İSG Uzmanlığı",
+    "Hukukun Temel İlkeleri, İSG ve Mühendislik İlişkisi",
+    "Temel ergonomi kavramları",
+    "Ergonomi ve İş verimi",
+    "Gürültü",
+    "Titreşim",
+    "Termal Konfor, Aydınlatma, Radyasyon",
+    "Kapalı Alan Çalışmalarında İSG",
+    "İş Kazaları ve Meslek Hastalıkları 1",
+    "İş Kazaları ve Meslek Hastalıkları 2",
+    "Yüksekte Çalışmalarda İSG",
+    "Elektrik İşlerinde İş Sağlığı ve Güvenliği",
+    "Mevzuata göre Elektrik işlerinde İş Sağlığı ve Güvenliği",
+    "İş Hayatında Etik"
+   ],
+   "kod": "ELK3105"
+  },
+  {
+   "id": "elektrik-muhendisligi-guc-elektronigi-2",
+   "ad": "Güç Elektroniği II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş: Güç elektroniği sistemleri",
+    "DC-DC Konvertörler:Boost Konvertörler",
+    "DC-DC Konvertörler:Boost Konvertörler",
+    "DC-DC dönüştürücüler: Buck Konvertörler",
+    "DC-DC dönüştürücüler: Buck Konvertörler",
+    "DC-DC dönüştürücüler: Buck-Boost Konvertörler",
+    "AC-AC Konvertörler",
+    "AC-AC Konvertörler",
+    "PWM teknikleri"
+   ],
+   "kod": "ELK3201"
+  },
+  {
+   "id": "elektrik-muhendisligi-elektrik-makineleri-2",
+   "ad": "Elektrik Makineleri II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Senkron makinelerin tarihi gelişimi ve önemi",
+    "Senkron makinenin çalışma prensibi, motor çalışma ve jeneratör çalışma arasındaki geçiş",
+    "Senkron makinede endüvi reaksiyonu. Yuvarlak rotorlu senkron makinenin eşdeğer devresi ve fazör diyagramlar",
+    "Senkron makine karakteristikleri. Senkron makinede güç ve moment. Senkron Makinede aktif ve reaktif güç ayarı",
+    "Senkron makine uygulamaları. LAB: Senkron makine karakteristiklerinin deneysel elde edilmesi",
+    "Çıkık kutuplu senkron makine",
+    "Senkron motora yolverme ve hız ayarı",
+    "Senkron jeneratörlerin paralel çalıştırılması",
+    "Asenkron makinelerinin yapısı, sargıları ve çalışma prensibi",
+    "Asenkron makinesinin eşdeğer devresi ve üzerinde analizler. Bağlama şekilleri",
+    "Asenkron karakteristiklerinin deneysel elde edilmesi",
+    "Asenkron motorlarına yolverme ve hız ayarı",
+    "Asenkron motor karakteristiklerinin deneysel elde edilmesi, yolverme ve hız ayarı"
+   ],
+   "kod": "ELK3202"
+  }
+ ]
+}

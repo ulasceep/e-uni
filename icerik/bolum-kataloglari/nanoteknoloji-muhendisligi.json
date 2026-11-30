@@ -1,0 +1,64 @@
+{
+ "bolum": "nanoteknoloji-muhendisligi",
+ "okulSayisi": 3,
+ "kaynaklar": [
+  {
+   "universite": "İstanbul Gedik Üniversitesi",
+   "program": "Nanoteknoloji Mühendisliği",
+   "kaynak": "https://obs.gedik.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5731"
+  },
+  {
+   "universite": "OSTİM Teknik Üniversitesi",
+   "program": "NANOTEKNOLOJİ MÜHENDİSLİĞİ (İNGİLİZCE)",
+   "kaynak": "https://obs.ostimteknik.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1042"
+  },
+  {
+   "universite": "Sivas Cumhuriyet Üniversitesi",
+   "program": "NANOTEKNOLOJİ MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.cumhuriyet.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=124"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 3
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 3
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş ve Birinci Dereceden Diferansiyel Denklemler",
+    "İkinci Dereceden Doğrusal Diferansiyel Denklemler",
+    "İkinci Dereceden Doğrusal Diferansiyel Denklemler",
+    "Yüksek Mertebeli Doğrusal Diferansiyel Denklemler",
+    "Doğrusal Diferansiyel Denklemler: Değişken Katsayılar",
+    "Doğrusal Diferansiyel Denklemler: Değişken Katsayılar",
+    "Doğrusal Diferansiyel Denklem Sistemleri: Skalar Yaklaşım",
+    "Doğrusal Diferansiyel Denklem Sistemleri: Matris Yaklaşımı",
+    "Doğrusal Diferansiyel Denklem Sistemleri: Matris Yaklaşımı",
+    "Laplace Dönüşümleri",
+    "Laplace Dönüşümleri",
+    "Özfonksiyon açılımı",
+    "Trigonometrik Fourier Serileri",
+    "Diferansiyel Denklemlerin Sayısal Çözümü"
+   ],
+   "kod": "NAN2101"
+  }
+ ]
+}

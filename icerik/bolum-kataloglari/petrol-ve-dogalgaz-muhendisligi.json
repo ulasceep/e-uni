@@ -1,0 +1,183 @@
+{
+ "bolum": "petrol-ve-dogalgaz-muhendisligi",
+ "okulSayisi": 3,
+ "kaynaklar": [
+  {
+   "universite": "Batman Üniversitesi",
+   "program": "Petrol ve Doğalgaz Mühendisliği",
+   "kaynak": "https://obs.batman.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=19"
+  },
+  {
+   "universite": "İskenderun Teknik Üniversitesi",
+   "program": "Petrol ve Doğalgaz Mühendisliği",
+   "kaynak": "https://obs.iste.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5658"
+  },
+  {
+   "universite": "Şırnak Üniversitesi",
+   "program": "Petrol ve Doğalgaz Mühendisliği",
+   "kaynak": "https://obs.sirnak.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5305"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "matematik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 3
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-genel-kimya-1",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kimya Nedir? Maddenin Özellikleri ve Ölçümü",
+    "Atomlar ve Atom Kuramları",
+    "Periyodik Cetvel, Mol kavramı",
+    "Kimyasal Bileşikler",
+    "Bileşiklerin adlandırılması, Kimyasal tepkimeler",
+    "Kimyasal risk etmenleri",
+    "Çözeltide kimyasal tepkimeler",
+    "Sınırlayıcı bileşenin belirlenmesi",
+    "Sulu çözelti tepkimelerine giriş ve doğası",
+    "Çökelme tepkimeleri, Asit-Baz tepkimeleri, Yükseltgenme-İndirgenme Tepkimeleri",
+    "Gazlar ve özellikleri, Basit gaz yasaları, İdeal gaz denklemi",
+    "Gaz karışımları, Termokimyada bazı terimler, Isı, Tepkime ısısı ve Kalorimetri",
+    "İş, Enerji, Tepkime ısısı, Standart oluşum entalpisi"
+   ],
+   "kod": "PDM1101"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, Vektörler",
+    "Elektrik Yükü",
+    "Coulomb Yasası",
+    "Elektrik Alan",
+    "Sürekli Yük Dağılımları",
+    "Elektrik akısı ve Gauss Yasası",
+    "Elektriksel Potansiyel",
+    "Kapasitörler: Sığa ve Dielektrikler",
+    "Akım ve Direnç, Ohm Kanunu",
+    "Doğru Akım Devreleri: EMK, Seri/Paralel Bağlı Dirençler, Kirchhoff Kuralları, RC devreleri",
+    "Manyetik Alanlar: Akım Taşıyan Tel, Manyetik Alanın Akım Taşıyan İlmeğe Tork Etkisi",
+    "Manyetik Alanın Kaynakları",
+    "Faraday’ın İndüksiyon Yasası, Lenz Yasası",
+    "Genel Tekrar"
+   ],
+   "kod": "PDM1201"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-genel-kimya-2",
+   "ad": "Genel Kimya II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kimya Nedir? Maddenin Özellikleri ve Ölçümü",
+    "Atomlar ve Atom Kuramları",
+    "Periyodik Cetvel, Mol kavramı",
+    "Kimyasal Bileşikler",
+    "Bileşiklerin adlandırılması, Kimyasal tepkimeler",
+    "Kimyasal risk etmenleri",
+    "Çözeltide kimyasal tepkimeler",
+    "Sınırlayıcı bileşenin belirlenmesi",
+    "Sulu çözelti tepkimelerine giriş ve doğası",
+    "Çökelme tepkimeleri, Asit-Baz tepkimeleri, Yükseltgenme-İndirgenme Tepkimeleri",
+    "Gazlar ve özellikleri, Basit gaz yasaları, İdeal gaz denklemi",
+    "Gaz karışımları, Termokimyada bazı terimler, Isı, Tepkime ısısı ve Kalorimetri",
+    "İş, Enerji, Tepkime ısısı, Standart oluşum entalpisi"
+   ],
+   "kod": "PDM1202"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-genel-jeoloji",
+   "ad": "Genel Jeoloji",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Jeolojinin Tanımı, Konusu ve Tarihçesi",
+    "Yeryuvarının Genel Özellikleri",
+    "Jeolojide Yaş Kavramı",
+    "Yerkabuğunu Oluşturan Maddeler: Mineraller ve Kayaçlar",
+    "Minerallerin Fiziksel Özellikleri",
+    "Minerallerin Kimyasal Özellikleri",
+    "Kristal ve Kristal sistemleri",
+    "Kayaç oluşturan mineraller",
+    "Kayaç oluşturan mineraller",
+    "Magmatizma",
+    "Plütonizma",
+    "Volkanizma",
+    "Metamorfizma",
+    "Metamorfizma"
+   ],
+   "kod": "PDM2101"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kavramlar, tanımlar ve temel esaslar",
+    "Saf maddelerin özellikleri",
+    "Termodinamiğin yasaları",
+    "Termodinamiğin yasaları",
+    "Gaz güç çevrimleri",
+    "Gaz güç çevrimleri",
+    "Buhar güç çevrimleri",
+    "Buharlı güç çevrimleri",
+    "Soğutma çevrimleri",
+    "Soğutma çevrimleri",
+    "Termodinamik bağıntılar",
+    "Karışımlar ve çözeltiler",
+    "Yanma",
+    "Yanma"
+   ],
+   "kod": "PDM2102"
+  },
+  {
+   "id": "petrol-ve-dogalgaz-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, tanımlamalar, akışkan mekaniği ve hidrolik birimleri",
+    "Viskozite; Düzlem yüzeylere etkiyen hidrostatik kuvvet",
+    "Sıvı akış; Daimi ve üniform akış",
+    "Akım çizgileri; Süreklilik denklemi",
+    "Enerji denklemi; Bernoulli teoremi",
+    "Enerji denklemi; Bernoulli teoremi",
+    "Borularda akış; Laminer ve türbülanslı akış",
+    "Borularda akış; Laminer ve türbülanslı akış",
+    "Kayma gerilmesi ve yük kayıpları",
+    "Sıvı akımın ölçülmesi",
+    "Açık kanallardaki akış",
+    "Açık kanallardaki akış",
+    "Türbin, pompa, vantilatör kompresör gibi akım makineleri",
+    "Türbin, pompa, vantilatör kompresör gibi akım makineleri"
+   ],
+   "kod": "PDM2201"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "bolum": "elektronik-ve-haberlesme-muhendisligi",
+ "okulSayisi": 4,
+ "kaynaklar": [
+  {
+   "universite": "Doğuş Üniversitesi",
+   "program": "ELEKTRONİK VE HABERLEŞME MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.dogus.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=59"
+  },
+  {
+   "universite": "Bandırma Onyedi Eylül Üniversitesi",
+   "program": "Mühendislik ve Doğa Bilimleri Fakültesi - Elektronik ve Haberleşme Mühendisliği / Elektronik ve Haberleşme Mühendisliği",
+   "kaynak": "https://ubys.bandirma.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "İzmir Yüksek Teknoloji Enstitüsü",
+   "program": "Mühendislik Fakültesi Dekanlığı - Elektrik - Elektronik Mühendisliği Bölüm Başkanlığı / ELEKTRONİK VE HABERLEŞME MÜHENDİSLİĞİ ",
+   "kaynak": "https://ubys.iyte.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Yıldız Teknik Üniversitesi",
+   "program": "Elektronik ve Haberleşme Mühendisliği",
+   "kaynak": "https://obs.yildiz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=4"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "matematik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 3
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 3
+  },
+  {
+   "id": "elektronik-ve-haberlesme-muhendisligi-devre-analizi-1",
+   "ad": "Devre Analizi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik devrelerine giriş",
+    "Elektriksel işaretler",
+    "Direnç devreleri (Düğüm gerilimleri yöntemi )",
+    "Direnç devreleri ( Çevre akımları yöntemi)",
+    "Thevenin ve Norton Eşdeğeri",
+    "Lineerlik Prensibi",
+    "İndüktanslar",
+    "Birinci dereceden RC devreleri",
+    "Birinci dereceden RC devreleri",
+    "İkinci dereceden RLC devreleri",
+    "Sinüzoidal sürekli hal analizi (Fazör kavramı ve tanımları)",
+    "Sinüzoidal sürekli hal analizi (Devre analizi)"
+   ],
+   "kod": "EHM2101"
+  },
+  {
+   "id": "elektronik-ve-haberlesme-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel Kavramler ve diferansiyel denklemlerin kaynağı",
+    "Birinci mertebe denklemler: Ayrılabilir, homojen, lineer denklemler, Bernoulli denklemi",
+    "Tam diferansiyel denklemler, integrasyon çarpanı, elementer uygulamalar",
+    "Linear diferansiyel denklemler, çözümlerin genel teorisi: lineer bağımlılık ve bağımsızlık, Wronskien",
+    "İkinci mertebe lineer denklemler",
+    "Homojen olmayan denklemler, ikinci mertebe denklemler için belirsiz katsayılar yöntemi",
+    "Sabitlerin değişimi yöntemi",
+    "Yüksek mertebe lineer denklemler, Cauchy-Euler denklemi",
+    "Laplace dönüşümü, dönüşüm kuralları, ters dönüşüm",
+    "Konvolüsyon teoremi, Laplace dönüşümünün diferansiyel ve integral denklemlere uygulamaları",
+    "Lineer denklem sistemleri, temel matris, temel çözümler",
+    "Birinci mertebe homojen ve homojen olmayan sabit katsayılı lineer sistemler için çözüm yöntemleri",
+    "Lineer denklemlerin kuvvet seri çözümleri, sıradan (düzenli) noktalar",
+    "Düzenli tekil noktalar"
+   ],
+   "kod": "EHM2102"
+  },
+  {
+   "id": "elektronik-ve-haberlesme-muhendisligi-sinyaller-ve-sistemler",
+   "ad": "Sinyaller ve Sistemler",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sinyal ve Sistemlerin Sınıflandırılması: Ayrık Zaman, Sürekli Zaman, Analog, Sayısal, vb",
+    "Sistem Özellikleri: Nedensellik, Hafıza, Doğrusallık, Zamanla Değişmezlik, Sonlu Boyutluluk, Süreklilik vb",
+    "Konvolüsyon Gösterilimi, İki Sinyalin Konvolüsyonu, Dizi Yöntemi, Konvolüsyon İşleminin Özellikleri",
+    "Ayrık Zamanlı Sistemlerin Fark Denklemleri Gösterilimi, Fark Denklemlerinin Çözümleri",
+    "Ayrık Zamanlı Sistemlerin Gerçeklenmesi, Simülasyon (Blok) Diyagramlarıyla Sistem Modelleme",
+    "Ayrık Zaman Durum Denklemlerinin Çözümü, Durum Geçiş Matrisi, Dürtü Cevabı Kararlılık",
+    "Sürekli Zamanlı Sistemlerin Frekans Düzlemi Tanımı",
+    "Fourier Dönüşümü, Fourier Dönüşümünün Özellikleri: Doğrusallık, Simetri, Ölçekleme Kaydırma",
+    "Fourier Dönüşümünün Özellikleri",
+    "Ayrık Zamanlı Sistemlerin Frekans Düzlemi Tanımı",
+    "Ayrık Zamanlı Fourier Serisi, Ayrık Zamanlı Fourier Dönüşümü (AZFD)",
+    "Ayrık Fourier Dönüşümü (AFD) ve Özellikleri, Ters Ayrık Fourier Dönüşümü, Hızlı Fourier Dönüşümü (FFT)"
+   ],
+   "kod": "EHM3101"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "bolum": "tekstil-muhendisligi",
+ "okulSayisi": 3,
+ "kaynaklar": [
+  {
+   "universite": "Adıyaman Üniversitesi",
+   "program": "Tekstil Mühendisliği Programı",
+   "kaynak": "https://obs.adiyaman.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1492"
+  },
+  {
+   "universite": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "program": "Tekstil Mühendisliği",
+   "kaynak": "https://obs.ksu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1102"
+  },
+  {
+   "universite": "Bartın Üniversitesi",
+   "program": "Mühendislik, Mimarlık ve Tasarım Fakültesi - Tekstil Mühendisliği Bölümü / Tekstil Mühendisliği Programı",
+   "kaynak": "https://ubys.bartin.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "fizik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 3
+  },
+  {
+   "id": "tekstil-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bilimde belirsizlik ve anlamlı rakamlar, brim sistemleri",
+    "Temel kimyasal yasalar, kimyasal formüllerin bulunması, yükseltgenme sayıları",
+    "Kimyasal Hesaplamalar",
+    "Atomun yapısı, atom spektrumları, periyodik tablo",
+    "Kuantum sayıları, atom çekirdeğinin yapısı, çekirdek reaksiyonları, kimyasal bağlar",
+    "Sıvılar, katılar, çözeltilerin hazırlanması",
+    "Gazlar, kinetik teori, gazların sıvılaştırılması",
+    "Özellikleri yardımıyla maddelerin tanınması",
+    "Katı, sıvı ve gazlarda yoğunluk tayini",
+    "Belirli oranlar yasası, elektroliz",
+    "Ayırma ve saflaştırma yöntemleri",
+    "Saf maddelerin erime ve kaynama noktaları tayini",
+    "Asit-baz titrasyonları, gazların difüzyonu",
+    "Genel Tekrar"
+   ],
+   "kod": "TKS1101"
+  },
+  {
+   "id": "tekstil-muhendisligi-organik-kimya",
+   "ad": "Organik Kimya",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Organik Kimyaya Giriş",
+    "Alkanlar: konformasyon, fiziksel özellikler, elde etme, reaksiyonlar",
+    "Alkenler: C = C çift bağı, adlandırma, geometrik izomeri",
+    "Dienler: konjuge dienler ve rezonans, fiziksel özellikleri, polimerizasyon",
+    "Alkinler",
+    "Halkalı alifatik hidrokarbonlar: gerginlik kavramı, geometrik izomeri",
+    "Elektrofil aromatik sübstitüsyon, indüktif ve rezonans etki, elektrofil aromatik sübstitüsyonda yönelme",
+    "Alkil halojenürler: nükleofil alifatik sübstitüsyon",
+    "Alkoller: hidrojen bağı, reaksiyonları",
+    "Eterler",
+    "Aldehit ve ketonlar",
+    "Karboksilli asitler",
+    "Esterler, aminler, ve fenoller: adlandırma, strüktür, elde etme, reaksiyonlar",
+    "Esterler, aminler, ve fenoller: adlandırma, strüktür, elde etme, reaksiyonlar"
+   ],
+   "kod": "TKS1201"
+  },
+  {
+   "id": "tekstil-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektromanyetik kavramların temel prensip ve kuramları",
+    "Coulomb yasası",
+    "Elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyeli",
+    "Elektrik devreleri",
+    "Manyetik alan kaynakları",
+    "Ampere yasası",
+    "Faraday yasası",
+    "Maddenin manyetik özelikleri",
+    "AC devreleri",
+    "Maxwell denklemlerinin sunumu",
+    "Elektromanyetik dalga kavramı",
+    "Genel Tekrar"
+   ],
+   "kod": "TKS1202"
+  },
+  {
+   "id": "tekstil-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilgisi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersin tanıtım formlarının dağıtılması, dersin içeriğinin tanıtılması, malzeme bilgisine giriş",
+    "Malzeme seçimi",
+    "Malzemenin fiziksel ve mekanik özellikleri",
+    "Malzemelerin iç yapısı, atomlar arası bağlar ve kristal yapı çeşitleri",
+    "Demir-karbon alaşımları (Çelik Malzemeler)",
+    "Ham demir ve çelik üretimi",
+    "Çelik türleri ve çeliklerin sertleştirimesi",
+    "Alaşımlar",
+    "Malzemelerde mekanik muayeneler, gerilme ve şekil değiştirmeler",
+    "Malzemelerde sertlik, yorulma ve sünme",
+    "Malzemede sertlik muayene metodları ve etkileri",
+    "Seramik malzemeler",
+    "Kompozit malzemeler",
+    "Korozyon ve korunma yöntemleri",
+    "Ödev sunumları",
+    "Demir olmayan metal ve alaşımlar"
+   ],
+   "kod": "TKS2101"
+  },
+  {
+   "id": "tekstil-muhendisligi-statik",
+   "ad": "Statik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Newton Hareket yasaları",
+    "Vektörler",
+    "Parçacık dengesi",
+    "Kuvvet ve Bileşenleri",
+    "Katı cisimler",
+    "Dış ve İç Kuvvetler, Kuvvetin Momenti",
+    "Kuvvetin eksenlere göre momenti",
+    "Kuvvet çiftleri",
+    "Katı cisimlerin dengesi",
+    "İki ve üç boyutta denge",
+    "Yayılı kuvvetler",
+    "İki boyutlu cisimlerin ağırlık merkezi",
+    "Krişler üzerindeki yayılı kuvvetler",
+    "Yapıların analizi"
+   ],
+   "kod": "TKS2102"
+  },
+  {
+   "id": "tekstil-muhendisligi-dinamik",
+   "ad": "Dinamik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dinamik",
+    "Fizik",
+    "Doğrusal Hareket",
+    "Düzlemde Eğrisel Hareket",
+    "Bağıl Hareket",
+    "Birbirine Bağlı Hareket",
+    "Kuvvet, Kütle ve İvme",
+    "İş ve Enerji",
+    "İmpuls ve Momentum",
+    "Rijit cisim kinematiği",
+    "Rijit cismin düzlemsel hareketinin dinamiği",
+    "Bir parçacığın dinamiği",
+    "Zorlanmış titreşimler",
+    "Serbest (lineer) titreşimler"
+   ],
+   "kod": "TKS2103"
+  },
+  {
+   "id": "tekstil-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diferensiyel denklemler, derece, mertebe ve diferensiyel denklemlerin sınıflandırması",
+    "Diferensiyel denklemlerin elde edilmesi",
+    "Birinci mertebeden diferensiyel denklemler, Lineer diferensiyel denklemler",
+    "Homogen denklemler, değişkenlerine ayrılabilir denklemler",
+    "Denklemlerin çözümlerinin varlık ve tekliği,Tam diferensiyel denklemler",
+    "İkinci mertebeden diferensiyel denklemler, Lineer bağımsızlık ve Wronkian",
+    "Arsınav ve geri bildirm",
+    "Sabit katsayılı homogen diferensiyel denklemler ve lineer homogen diferensiyel denklemlerin çözümleri",
+    "Homogen olmayan lineer diferensiyel denklemler, belirsiz katsayılar metodu",
+    "Paremetrelerin değişimi metodu",
+    "Operator metodu",
+    "Mertebenin düşürülmesi",
+    "Cauchy-Euler diferensiyel denklemleri"
+   ],
+   "kod": "TKS2201"
+  },
+  {
+   "id": "tekstil-muhendisligi-mukavemet",
+   "ad": "Mukavemet",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tanımlamalar ve dersin içeriği",
+    "İç kuvvet ve gerilme kavramı, gerilme çeşitleri, eksenel yükleme, çekme testi",
+    "Normal gerilme ve şekil değiştirme",
+    "Kayma gerilmesi ve kayma şekil değiştirmesi",
+    "Isıl gerilmeler, Hooke Kanununun genel hali,bünye denklemleri",
+    "Kesme kuvveti ve eğilme momenti diyagramları",
+    "Dolu mil ve içi boş millerin burulması",
+    "Eğilme, kirişlerde normal ve kayma gerilmeleri",
+    "Eğilme, eğilme etkisindeki kirişlerin boyutlandırılması",
+    "Düzlem gerilme durumu için bir nokta civarındaki gerilme hali ve gerilme dönüşümleri",
+    "Bileşik mukavemet hallerindeki gerilmeler",
+    "Elastik eğri, kirişlerde eğim ve sehim",
+    "Kırılma ve akma teorileri",
+    "Elastik şekil değiştirme enerjisi"
+   ],
+   "kod": "TKS2202"
+  },
+  {
+   "id": "tekstil-muhendisligi-makine-elemanlari",
+   "ad": "Makine Elemanları",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Makine ve makine elemanlarının tanınması hakkında genel bilgileri öğretmek",
+    "Makine elemanlarının kuvvetler altında şekil değiştirmesi, gerilme kavramlarıne öğretmek",
+    "Emniyet gerilmesi ve emniyet katsayısı olgusunun öğretilmesi",
+    "Mukavemet azaltıcı faktörlerin anlatılması",
+    "Cıvata somun bağlantılarının benimsetilmesi",
+    "Somunların emniyete alınması, anahtarlar",
+    "Güç ve hareket aktarma elemanları",
+    "Kamalı bağlantılar",
+    "Yataklar, kasnaklar",
+    "Perçin bağlantıları",
+    "Kaynaklı bağlantılar",
+    "Yağlama ve yağlama sistemlerinin öğretilmesi",
+    "Akışkan sızdırmalık elemanları",
+    "Içten yanmalı motorların çalışma prensibinin öğretilmesi",
+    "Sıkı geçme bağlantıları",
+    "Dişli çarklar"
+   ],
+   "kod": "TKS3101"
+  },
+  {
+   "id": "tekstil-muhendisligi-mekanizma-teknigi",
+   "ad": "Mekanizma Tekniği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Mekanizma tekniğine giriş ve temel kavramlar",
+    "Mekanizmaların sınıflandırılması",
+    "Serbestlik derecesi",
+    "Grübler ölçütü",
+    "Dört kollu mekanizmalar",
+    "Dört kol mekanizmalarının tasarımı",
+    "Krank biyel mekanizması tasarımı",
+    "Mekanizmaların kinematik analizi",
+    "Hız analizi, İvme analizi",
+    "Basit ve güneş dişli mekanizmalar",
+    "Çeşitli mekanizmalar",
+    "Kam mekanizmaları",
+    "Kam mekanizmalarının tasarımı",
+    "Genel Tekrar"
+   ],
+   "kod": "TKS3102"
+  }
+ ]
+}

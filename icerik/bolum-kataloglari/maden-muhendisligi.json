@@ -1,0 +1,504 @@
+{
+ "bolum": "maden-muhendisligi",
+ "okulSayisi": 1,
+ "kaynaklar": [
+  {
+   "universite": "Çanakkale Onsekiz Mart Üniversitesi",
+   "program": "Mühendislik Fakültesi - Maden Mühendisliği Bölümü / Lisans - Normal Öğretim",
+   "kaynak": "https://ubys.comu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 1
+  },
+  {
+   "ortak": "lineer-cebir",
+   "okul": 1
+  },
+  {
+   "id": "maden-muhendisligi-genel-fizik-1",
+   "ad": "Genel Fizik I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ölçme Tahmin Etme, Hareketin Tanımlanması, Bir Boyutta Mekanik, Vektörler",
+    "İki ve Üç Boyutta Kinematik / Laboratuvarda Ön Hazırlık çalışması",
+    "Dinamik, Newton Hareket Yasaları",
+    "Newton Hareket Yasalarının Uygulaması / Laboratuvarda Sabit Hızlı Doğrusal Hareket deneyi",
+    "İş ve Enerji",
+    "Enerjinin Korunumu",
+    "Doğrusal momentum ve çarpışmalar",
+    "Katı Cisimlerin Sabit Bir Eksen Etrafında Dönmesi",
+    "Yuvarlanma Hareketi ve Açısal Momentum",
+    "Statik Denge, Esneklik ve Kırılma / Laboratuvarda Bir Boyutta Hareket (Konum, Hız ve İvme) deneyi",
+    "Kütle Çekim Kanunu",
+    "Salınımlar ve Dalga Hareketi / Laboratuvarda Esnek ve Esnek Olmayan Çarpışmalar deneyi",
+    "Akışkanlar",
+    "Gazların Kinetik teorisi, Termodinamik Yasaları"
+   ],
+   "kod": "MDN1101"
+  },
+  {
+   "id": "maden-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kimyanın mühendislikteki yeri ve önemi, Madde ve Kimya",
+    "Kimyanın temel kanunları, atom ve molekül ağırlığı, mol, Avogadro sayısı, kimyasal hesaplamalar",
+    "Semboller, Formüller ve Denklemler",
+    "Çözeltiler; çözelti, çözünürlük, çözünürlüğe etki eden etmenler",
+    "Konsantrasyon hesaplamaları (Molarite, normalite, %, molalite, ppm)",
+    "Sulu çözeltilerde denge; pH hesaplamaları",
+    "Asitler- Bazlar",
+    "Elektrokimya ve korozyon",
+    "Periyodik cetvel ve atomun yapısı",
+    "Metaller ve özellikleri",
+    "Kimyasal bağlar-I",
+    "Kimyasal bağlar-II",
+    "Değerlik kavramı ve redoks reaksiyonları",
+    "Tekrar"
+   ],
+   "kod": "MDN1102"
+  },
+  {
+   "id": "maden-muhendisligi-temel-bilgi-teknolojisi-kullanimi",
+   "ad": "Temel Bilgi Teknolojisi Kullanımı",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bilgisayara giriş, temel kavramlar, tarihçe",
+    "Bilgisayarların çalışma prensibi, ikili sayı sistemi, bit-bayt kavramı",
+    "Bilgisayar donanımı, bileşenlerin görevleri, tanımlar",
+    "Yazılım türleri, işletim sistemleri, uygulama yazılımları, programlama dilleri",
+    "Windows İşletim Sistemi hakkında genel bilgiler",
+    "Microsoft Word - Kelime İşlemciye İlk Adımlar ve Temel İşlemler",
+    "Microsoft Word - Biçimlendirme (Metin, Paragraf, Belge)",
+    "Microsoft Word - Nesneler (Tablo, Resim. Görüntü, Grafik) ve Yazdırma",
+    "Microsoft Excel - Giriş, Hücreler ve Çalışma Sayfaları",
+    "Microsoft Excel - Biçimlendirme, Formüller ve İşlevler",
+    "Microsoft Excel - Grafikler, Sayfa Yapısı ve Çıktıların Hazırlanması",
+    "Microsoft PowerPoint - Temel Ayarlar, Sunum Oluşturma, Metin, Görüntüler ve Tablo",
+    "Microsoft PowerPoint - Grafik ve Çizim Nesneleri, Ekran Gösterisi Efektleri",
+    "Ödev Sunumu"
+   ],
+   "kod": "MDN1103"
+  },
+  {
+   "id": "maden-muhendisligi-maden-muhendisligine-giris",
+   "ad": "Maden Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN1104"
+  },
+  {
+   "id": "maden-muhendisligi-genel-fizik-2",
+   "ad": "Genel Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik Yükü, İletken ve Yalıtkanlar, Coulomb Yasası",
+    "Elektrik Alan / Laboratuvarda Direnç Renk Okuma Ve Ölçmeleri deneyi",
+    "Gauss Yasası",
+    "Elektrik Potansiyel",
+    "Elektrik Potansiyel Sığa, Dielektrikler, Elektrik Enerjisini Depolanması",
+    "Elektrik Akımları, Ohm Yasası ve Tek halkalı DA Devreleri / Laboratuvarda Doğru Akım ve Gerilim Ölçmeleri",
+    "Çok halkalı DA devreleri ve RC Devreleri",
+    "Manyetizma",
+    "Manyetik Alan Kaynakları / Laboratuvarda Kirchoff Yasaları deneyi",
+    "Elektromanyetik İndüksiyon, Faraday Yasası",
+    "İndüktans, Öz İndüksiyon ve Karşılıklı indükleme",
+    "Elektromanyetik Salınımlar / Laboratuvarda Kondansatörün Dolma Ve Boşalması deneyi",
+    "Alternatif Akım Devreleri",
+    "Maxwell Denklemleri, Elektromanyetik Dalgalar"
+   ],
+   "kod": "MDN1201"
+  },
+  {
+   "id": "maden-muhendisligi-analatik-kimya",
+   "ad": "Analitik Kimya",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Analitik Kimyaya Giriş",
+    "Sulu Çözeltilerin Kimyası",
+    "Sulu Çözeltilerin Kimyası",
+    "Çözünürlük dengeleri",
+    "Çözünürlük dengeleri",
+    "Kimyasal Tepkimeler ve Kimyasal Denge",
+    "Kimyasal Tepkimeler ve Kimyasal Denge",
+    "Asit baz titrasyonu",
+    "Asit baz titrasyonu",
+    "Asit baz titrasyonu",
+    "Elektrokimya",
+    "Elektrokimya",
+    "Değerlendirme"
+   ],
+   "kod": "MDN1202"
+  },
+  {
+   "id": "maden-muhendisligi-genel-jeoloji",
+   "ad": "Genel Jeoloji",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, Genel Bilgiler",
+    "Jeolojinin Tarihçesi",
+    "Yerşekillerinin Genel Özellikleri",
+    "Yerkabuğunun Malzemesi",
+    "Dünyanın Jeofizik Özellikleri",
+    "Yerkabuğu Hareketleri ve İç Kuvvetler I",
+    "Yerkabuğu Hareketleri ve İç Kuvvetler II",
+    "Jeolojik Zamanlar ve Jeokronoloji",
+    "Dış Kuvvetler ve Süreçler",
+    "İç Kuvvetler ve Süreçler",
+    "Tektonik Yapı",
+    "Levha Tektoniği Kuramı",
+    "Çözünme Ürünleri",
+    "Karstik Şekiller"
+   ],
+   "kod": "MDN1203"
+  },
+  {
+   "id": "maden-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diferansiyel Denklemler, Tanımlar",
+    "Birinci mertebeden adi diferansiyel denklemlerin çözümleri",
+    "Birinci mertebeden tam diferansiyel denklemler",
+    "Birinci mertebeden ayrılabilir diferansiyel denklemler",
+    "Birinci mertebeden lineer diferansiyel denklemler",
+    "Birinci mertebeden diferansiyel denklemlerin uygulamaları",
+    "Lineer diferansiyel denklemler Çözümler teorisi",
+    "Parametrelerin değiştirilmesi ve mertebenin indirgenmesi",
+    "İkinci mertebeden sabit katsayılı lineer homojen dif. denkl",
+    "Yüksek mertebeden lineer homojen denklemler",
+    "Sabit katsayılı homojen olmayan adi diferansiyel denklemler",
+    "Homojen olmayan lineer dif. denklemlere ait uygulamalar",
+    "Laplace Dönüşümü",
+    "Kısmi diferansiyel denklemlere giriş"
+   ],
+   "kod": "MDN2101"
+  },
+  {
+   "id": "maden-muhendisligi-mineraloji-ve-petrografi",
+   "ad": "Mineraloji ve Petrografi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN2102"
+  },
+  {
+   "id": "maden-muhendisligi-bilgisayar-destekli-teknik-resim",
+   "ad": "Bilgisayar Destekli Teknik Resim",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersin tanıtım formlarının dağıtılması, dersin içeriğinin tanıtılması, Giriş",
+    "Dosyalama, düzenleme, işlemleri View, inset, format, tools menüsü",
+    "Çizim (Line, polyline, circle, ellipse, donut ..) komutlar ve uygulamaları",
+    "Çizim (arc, spline, block, point, boundary) komutlar ve uygulamaları",
+    "Çizim işlemleri ile ilgili uygulamalar",
+    "Tarama (hatch) ve yazı (text) yazılması",
+    "Düzenleme (modify) komutları;copy, mirror, offset, array uygulamalı anlatımı",
+    "Düzenleme (modify) komutları; move, rotate, scale, stretch, lengthen, trim komutlarının uygulamalı anlatımı",
+    "İzdüşümler Üç boyutlu (perspektif) görünüşler",
+    "Görünüş çıkarma ve uygulamaları",
+    "Çizimlere ölçü verme ve kütüphane oluşturma",
+    "Üç boyutlu çizim ve uygulamaları",
+    "Katı modelleme uygulamalı anlatım",
+    "Yapılan çizimlerin istenilen ölçekte çıktısının alınması"
+   ],
+   "kod": "MDN2103"
+  },
+  {
+   "id": "maden-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Akışkanların temel özelliklerini tanımlar",
+    "Viskozite, Newtonian ve Newtonian olmayan akışkanlar",
+    "Statik akışkanların temel denklemleri",
+    "Daldırılmış düzlem yüzeylere etki eden hidrostatik kuvvet analizi",
+    "Daldırılmış eğrisel yüzeylere etki eden hidrostatik kuvvet analizi. Kaldırma kuvveti ve stabilite",
+    "Barajlara etki eden kuvvetler",
+    "Akışkanlar Kinematiği",
+    "Akışkanların Kinematiği 2",
+    "Rölatif olarak durgun sıvılar",
+    "Euler-Langrange Bakış Açısı",
+    "Süreklilik Denklemi",
+    "Enerji-Bernoulli Denklemi",
+    "Bernoulli denkleminin pratikteki uygulamaları",
+    "İmpuls-Momentum Denklemi"
+   ],
+   "kod": "MDN2104"
+  },
+  {
+   "id": "maden-muhendisligi-acik-isletme-yontemleri",
+   "ad": "Açık İşletme Yöntemleri",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN2105"
+  },
+  {
+   "id": "maden-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş sağlığı ve güvenliği kavramı",
+    "İş sağlığı ve güvenliğinin tarihsel gelişimi ve önemi",
+    "İş sağlığı ve güvenliğine genel bakış",
+    "İş sağlığı ve güvenliği kültürü",
+    "Türkiye'de ve Dünyada iş sağlığı ve güvenliği",
+    "İş sağlığı ve güvenliği hukuku",
+    "Ulusal ve uluslararası kuruluşlar ve sözleşmeler",
+    "İş sağlığı ve güvenliği yönetim sistemleri",
+    "İş sağlığı ve güvenliği hizmetleri",
+    "Yangın",
+    "İlkyardım",
+    "Ergonomi",
+    "Acil durum planları",
+    "Sağlık gözetimi ve meslek hastalıkları"
+   ],
+   "kod": "MDN2106"
+  },
+  {
+   "id": "maden-muhendisligi-muhendislik-mekanigi",
+   "ad": "Mühendislik Mekaniği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Statiğin ilkeleri, kuvvet vektörleri",
+    "Serbest cisim diyagramı, moment, Varignon teoremi, kuvvet çifti",
+    "Düzlem kuvvetler, kuvvetler sisteminde bileşke, denge denklemleri",
+    "Rijit cismin dengesi",
+    "Mesnetler ve bağ kuvvetleri",
+    "Ağırlık merkezi, Pappus-Guldinus teoremleri",
+    "Sürtünme",
+    "Dinamiğin temelleri, noktasal cismin kinematiğine giriş",
+    "Noktasal cismin kinematiği: Düzlemde hareket",
+    "Noktasal cismin kinematiği: Uzayda hareket",
+    "Noktasal cismin kinetiği",
+    "İş ve enerji",
+    "İmpals ve momentum",
+    "İmpals-momentum(Devam) ve çarpışma"
+   ],
+   "kod": "MDN2201"
+  },
+  {
+   "id": "maden-muhendisligi-sondaj",
+   "ad": "Sondaj",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN2202"
+  },
+  {
+   "id": "maden-muhendisligi-yeralti-uretim-yontemleri",
+   "ad": "Yeraltı Üretim Yöntemleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN2203"
+  },
+  {
+   "id": "maden-muhendisligi-cevher-hazirlama-1",
+   "ad": "Cevher Hazırlama I",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN2204"
+  },
+  {
+   "id": "maden-muhendisligi-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, İSG Uzmanlığı",
+    "Güvenlik Kültürü ve İSG nin Tarihsel Gelişimi",
+    "Temel ergonomi kavramları",
+    "Ergonomi ve İş verimi",
+    "Gürültü",
+    "Titreşim",
+    "Termal Konfor, Aydınlatma, Radyasyon",
+    "Kapalı Alan Çalışmalarında İSG",
+    "İş Kazaları ve Meslek Hastalıkları 1",
+    "İş Kazaları ve Meslek Hastalıkları 2",
+    "Yüksekte Çalışmalarda İSG",
+    "İnşaat İşlerinde İSG 1",
+    "İnşaat İşlerinde İSG 2",
+    "İş Hayatında Etik"
+   ],
+   "kod": "MDN2205"
+  },
+  {
+   "id": "maden-muhendisligi-kaya-mekanigi",
+   "ad": "Kaya Mekaniği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tanim,Kaya Mekaniğinin gelişimi.Kaya Mekaniğinin konuları",
+    "Gerilme Kavramı. Gerilme Türleri.Asal Gerilmeler.Asal Gerilme Düzlemleri.Gerilme Durumları",
+    "Gerilme Durumlarının Analitik Olarak İncelenmesi.Gerilme Durumlarının Mohr Gerilme Çemberiyle İncelenmesi",
+    "Kayaların Deformasyonu: Deformasyon Tanımı",
+    "Gerilme-Birim Deformasyon arasındaki ilişkiler",
+    "Kayaların Mekanik Davranışına Etkiyen Faktörler: Çevre Basıncı",
+    "Kayaların Kırılma Mekanizması. Kayaların Kırılma Modları. Kırılma Kriterleri",
+    "Doğal gerilme. Gravitasyonal Gerilme.Rezidüel Gerilme. Değişik Tipteki Yüklemeler Nedeniyle Meydana Gelen",
+    "Kaya Mekaniği Laboratuvar Deneyleri: Örnek Alımı. Örneklerin Deneye Hazırlanması.Kayaların Indeks Özellikleri",
+    "Kaya Mekaniği Laboratuvar Deneyleri:Tek Eksenli Basınç Direnci.Direkt Çekme Direnci.İndirekt Çekme",
+    "Arazide Yapılan Kaya Mekaniği Deneyleri: Hidrolik Kriko Deneyi",
+    "Laboratuvarda Uygulama",
+    "Laboratuvarda Uygulama"
+   ],
+   "kod": "MDN3101"
+  },
+  {
+   "id": "maden-muhendisligi-maden-yataklari",
+   "ad": "Maden Yatakları",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN3102"
+  },
+  {
+   "id": "maden-muhendisligi-cevher-hazirlama-2",
+   "ad": "Cevher Hazırlama II",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN3103"
+  },
+  {
+   "id": "maden-muhendisligi-tahkimat",
+   "ad": "Tahkimat",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN3201"
+  },
+  {
+   "id": "maden-muhendisligi-kazi-ve-mekanizasyon",
+   "ad": "Kazı ve Mekanizasyon",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN3202"
+  },
+  {
+   "id": "maden-muhendisligi-endustriyel-hammaddeler",
+   "ad": "Endüstriyel Hammaddeler",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN3203"
+  },
+  {
+   "id": "maden-muhendisligi-cevher-hazirlama-3",
+   "ad": "Cevher Hazırlama III",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN3204"
+  },
+  {
+   "id": "maden-muhendisligi-maden-hukuku",
+   "ad": "Maden Hukuku",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN4101"
+  },
+  {
+   "id": "maden-muhendisligi-havalandirma-ve-emniyet",
+   "ad": "Havalandırma ve Emniyet",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MDN4102"
+  }
+ ]
+}

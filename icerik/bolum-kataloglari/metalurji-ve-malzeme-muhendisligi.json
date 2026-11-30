@@ -1,0 +1,136 @@
+{
+ "bolum": "metalurji-ve-malzeme-muhendisligi",
+ "okulSayisi": 3,
+ "kaynaklar": [
+  {
+   "universite": "Bartın Üniversitesi",
+   "program": "Mühendislik, Mimarlık ve Tasarım Fakültesi - Metalurji ve Malzeme Mühendisliği Bölümü / Metalürji ve Malzeme Mühendisliği Pr.",
+   "kaynak": "https://ubys.bartin.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Kastamonu Üniversitesi",
+   "program": "Mühendislik ve Mimarlık Fakültesi Dekanlığı - Metalurji ve Malzeme Mühendisliği Bölümü / Metalurji ve Malzeme Mühendisliği",
+   "kaynak": "https://ubys.kastamonu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Ondokuz Mayıs Üniversitesi",
+   "program": "Mühendislik Fakültesi Dekanlığı - Metalurji ve Malzeme Mühendisliği Bölümü / Metalurji ve Malzeme Mühendisliği",
+   "kaynak": "https://ubys.omu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "matematik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 3
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 3
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 3
+  },
+  {
+   "id": "metalurji-ve-malzeme-muhendisligi-genel-kimya-1",
+   "ad": "Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kimyanın Temelleri",
+    "Maddenin Özellikleri ve Ölçümü",
+    "Atomlar ve Atom Kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Bazı Atom Özellikleri",
+    "Kimyasal Bileşikler ve Kimyasal Bağlar",
+    "Kimyasal Bağ I: Temel Kavramlar",
+    "Kimyasal Bağ II: Bağ Kuramları",
+    "Kimyasal Tepkimeler",
+    "Çözeltiler ve fiziksel özellikleri",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Moleküller Arası Kuvvetler: Sıvılar ve Katılar",
+    "Gazlar",
+    "Termokimya"
+   ],
+   "kod": "MTL1101"
+  },
+  {
+   "id": "metalurji-ve-malzeme-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik Yükleri ve Coulomb Yasası",
+    "Elektrik Alan",
+    "Gauss Yasası",
+    "Elektriksel Potansiyel",
+    "Sığa ve Dielektrikler",
+    "Akım, Direnç ve Elektromotor Kuvvet",
+    "Doğru Akım Devreleri",
+    "Manyetik Kuvvetler",
+    "Manyetik Alan",
+    "Manyetik Alan Kaynakları",
+    "Faraday Yasası",
+    "İndüktans",
+    "Alternatif Akım Devreleri",
+    "Elektromanyetik Dalgalar"
+   ],
+   "kod": "MTL1201"
+  },
+  {
+   "id": "metalurji-ve-malzeme-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diferansiyel Denklemler, Tanımlar",
+    "Birinci mertebeden adi diferansiyel denklemlerin çözümleri",
+    "Birinci mertebeden tam diferansiyel denklemler",
+    "Birinci mertebeden ayrılabilir diferansiyel denklemler",
+    "Birinci mertebeden lineer diferansiyel denklemler",
+    "Birinci mertebeden diferansiyel denklemlerin uygulamaları",
+    "Lineer diferansiyel denklemler Çözümler teorisi",
+    "Parametrelerin değiştirilmesi ve mertebenin indirgenmesi",
+    "İkinci mertebeden sabit katsayılı lineer homojen dif. denkl",
+    "Yüksek mertebeden lineer homojen denklemler",
+    "Sabit katsayılı homojen olmayan adi diferansiyel denklemler",
+    "Homojen olmayan lineer dif. denklemlere ait uygulamalar",
+    "Laplace Dönüşümü",
+    "Kısmi diferansiyel denklemlere giriş"
+   ],
+   "kod": "MTL2101"
+  },
+  {
+   "id": "metalurji-ve-malzeme-muhendisligi-faz-diyagramlari",
+   "ad": "Faz Diyagramları",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "MTL2201"
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+{
+ "bolum": "tarim-makineleri-ve-teknolojileri-muhendisligi",
+ "okulSayisi": 5,
+ "kaynaklar": [
+  {
+   "universite": "Dicle Üniversitesi",
+   "program": "TARIM MAKİNELERİ VE TEKNOLOJİLERİ MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.dicle.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=2435"
+  },
+  {
+   "universite": "Harran Üniversitesi",
+   "program": "TARIM MAKİNELERİ VE TEKNOLOJİLERİ MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.harran.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5829"
+  },
+  {
+   "universite": "Çanakkale Onsekiz Mart Üniversitesi",
+   "program": "Ziraat Fakültesi - Tarım Makineleri ve Teknolojileri Mühendisliği Bölümü / Lisans - Normal Öğretim",
+   "kaynak": "https://ubys.comu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Ondokuz Mayıs Üniversitesi",
+   "program": "Ziraat Fakültesi Dekanlığı - Tarım Makinaları ve Teknolojileri Mühendisliği Bölümü / Tarım Makineleri ve Teknolojileri Mühendisliği",
+   "kaynak": "https://ubys.omu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Yaşar Üniversitesi",
+   "program": "TARIM MAKİNELERİ VE TEKNOLOJİLERİ MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.yasar.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=401264"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "turk-dili-1",
+   "okul": 5
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 5
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 4
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 4
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 4
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 4
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-genel-kimya",
+   "ad": "Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Maddenin özellikleri",
+    "Kimyasal bileşikler",
+    "Kimyasal reaksiyonlar",
+    "Atomun yapısı",
+    "Periyodik tablo",
+    "Periyodik tablo",
+    "Uygulama",
+    "Kimyasal bağlar",
+    "Kimyasal bağlar",
+    "Kimyasal termodinamik",
+    "Çözeltilerin özellikleri",
+    "Çözelti konsantrasyonu",
+    "Asitler ve bazlar",
+    "Asitler ve bazlar",
+    "Dönem Sonu Sınavı"
+   ],
+   "kod": "TMT1101"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş sağlığı ve güvenliği tanımı ve amacı, önemi",
+    "Sanayi Devrimi ve Sonrasında Dünyada İSG ve gelişim aşamaları, İSG'nin Türkiye'de gelişimi",
+    "Uluslararası İSG Kaynakları: ILO Sözleşmeleri, Avrupa Sosyal Şartı, AB Direktifleri",
+    "İSG ile ilgili ulusal kuruluşlar ve görevleri: ÇSGB, ÇASGEM, İSGAGEM, SGK, Teftiş Kurulu",
+    "İSG'nin amaçları, uygulanmasında rol alan taraflar, taraflar açısından İSG maliyetlerinin değerlendirilmesi",
+    "Kaza tanımı ve iş kazası, kaza oluşum teorileri, kaza çeşitleri",
+    "Meslek hastalıkları tanımı, hastalık çeşitleri ve nedenleri",
+    "Fiziksel risk etmenleri",
+    "Fiziksel risk etmenleri",
+    "Fiziksel risk etmenleri",
+    "Kimyasal risk etmenleri",
+    "Kimyasal risk etmenleri",
+    "Biyolojik risk etmenleri",
+    "Biyolojik risk faktörleri"
+   ],
+   "kod": "TMT1201"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-istatistik",
+   "ad": "İstatistik",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ders tanıtımı, İstatistiksel temel kavramlar, örneklem seçimi",
+    "Veri düzenlenmesi ve analizi (Frekans dağılımı, grafikler)",
+    "Merkezi eğilim ölçüleri",
+    "Merkezi eğilim ölçüleri ve dağılım ölçüleri",
+    "Dağılım ölçüleri ve değişim katsayısı",
+    "Sürekli rasgele değişimlerin dağılımları",
+    "Sürekli rasgele değişimlerin dağılımları",
+    "Örnekleme dağılımları ve tahmin etme",
+    "Örnekleme dağılımları ve tahmin etme",
+    "Hipotez testleri",
+    "Hipotez testleri",
+    "Regresyon ve korelasyon",
+    "Regresyon ve korelasyon"
+   ],
+   "kod": "TMT1202"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersle ilgili genel bilgilerin verilmesi",
+    "Elektrik Yükü, Yük Korunumu,Yüklerin Kuantumlu Olusu,Coulomb Yasası,Yük sisteminin Elektrik Enerjisi,Kristal",
+    "Elektrik alan, Çeşitli yük sistemlerinin ve Yük Dağılımın Elektrik Alanı, Akı, Gauss Yasası",
+    "Elektrik Alanın Çizgi İntegrali, Potansiyel Farkı ve Potansiyel Fonksiyonu ,Bir Skaler Fonksiyonun Gradyenti",
+    "Bir Yüzey Yüküne Etkiyen Kuvvet,Elektrik Alanına Bağlı Enerji",
+    "Bir Vektör Fonksiyonunun Rotasyoneli , Stokes Teoremi, Dik Koordinatlarda Rotasyonel Hesabi",
+    "İletkenler Çevresindeki Elektrik Alanlar, İletkenler ve Yalıtkanlar",
+    "Sığa ve Kondansatörler, çeşitli İletken Sistemler ve bunların Sığaları, Bir Kondansatörde Depolanan Enerji",
+    "Elektrik Akımı, Akim Yoğunluğu, Kararlı Akımlar, Elektrik İletkenliği ve Ohm Yasası",
+    "İletkenlerin direnci, Devreler ve Devre Elemanları, Akımda Enerji Kaybı",
+    "Manyetik Alan, Manyetik Kuvvet, Hareketli Yükün Ölçülmesi, Farklı Gözlem Çerçevelerinde Ölçülen Elektrik Alan",
+    "Sabit Hızla Hareket Eden Nokta Yükün Alanı, Hareketli bir Yüke Etkiyen Kuvvet",
+    "Manyetik Alanın Özellikleri, Vektör Potansiyeli, Alanların Dönüşüm Bağıntıları",
+    "Elektromanyetik indüksiyon",
+    "Manyetik Alanda Biriken Enerji , Yer değiştirme Akımı ve Maxwell Denklemlerinin Türetilmesi"
+   ],
+   "kod": "TMT1203"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-teknik-resim",
+   "ad": "Teknik Resim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Makina elemanlarının tanıtımını",
+    "Sökülebilir bağlantıların tanıtılması ve çizimleri (Cıvatalar, somunlar, saplamalar, rondelalar, pimler",
+    "Cıvata somun bağlantıları ve saplama çizimleri yapılacaktır",
+    "Perçinler, kamalar ve yay çizimleri yapılacaktır",
+    "Kaynak birleştirmeleri hakkında bilgi verilecektir",
+    "Yataklar hakkında bilgiler verilecektir",
+    "Kasnaklar hakkında bilgiler verilecektir",
+    "Dişli çarklar hakkında bilgiler verilecektir",
+    "Dişli çarklar konusuna devam edilecektir",
+    "Kramayer dişli çarkların çizim tekniği anlatılacaktır",
+    "Sonsuz vida ve zincir dişli çark çizimi anlatılacaktır",
+    "Öğrenilen konular ışığında montaj resimleri yapılacaktır",
+    "Montaj resimleri yapılacaktır",
+    "Genel tekrar"
+   ],
+   "kod": "TMT1204"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tehlikelerin Belirlenmesi, Tanımlanması",
+    "Tehlikelerin Belirlenmesi, Tanımlanması",
+    "Risk Değerleme",
+    "Risk Değerleme",
+    "Risk Analizi Yöntemleri",
+    "Risk Analizi Yöntemleri",
+    "Önleyici Yaklaşım",
+    "Önleyici Yaklaşım",
+    "Acil Durumlarda Tehlike ve Risk",
+    "Acil Durumlarda Tehlike ve Risk",
+    "Acil Durum Planları",
+    "Acil Durum Planları",
+    "Risk Analizi Uygulamaları",
+    "Risk Analizi Uygulamaları"
+   ],
+   "kod": "TMT2101"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-tarim-ekonomisi",
+   "ad": "Tarım Ekonomisi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tarım Ekonomisinin tanımı, diğer bilim dalları ile ilişkisi ve kapsamı",
+    "Tarımın tanımı ve özellikleri (tarım ürünleri ile ilgili özellikler",
+    "Tarım ürünleri ile ilgili özellikler",
+    "Tarım ürünleri ile ilgili özellikler",
+    "Tarım ürünleri ile ilgili özellikler:Tarım ürünleri fiyatlarında dalgalanmalar",
+    "Tarımın ülke ekonomisindeki yeri",
+    "Devletin tarıma müdahalesi ve tarım sektöründe desteklemeler",
+    "Üretim faktörü olarak doğal kaynaklar ve emek (arazi varlığı ve kullanımı, tarımsal nüfus ve özellikleri)",
+    "Üretim faktörü olarak sermaye, sermayenin tasnifi",
+    "Üretim faktörü olarak müteşebbis (girişimci), tarımsal üretim, üretim masrafları ve üretim gelirleri",
+    "Tarımdaki uygulamaları ile ekonomik kurallar: Ekonomik davranış ve azalan verim kanunu",
+    "Tarımdaki uygulamaları ile ekonomik kurallar: Eşit marjinal gelirler, fırsat maliyeti ve ikame",
+    "Tarımdaki uygulamaları ile ekonomik kurallar: Eş ürün analizi, nispi üstünlük ve yatırım kararları",
+    "Tarımdaki uygulamaları ile ekonomik kurallar: Eş ürün analizi, nispi üstünlük ve yatırım kararları (devam)"
+   ],
+   "kod": "TMT2102"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-tarimsal-yapilar-ve-sulama",
+   "ad": "Tarımsal Yapılar ve Sulama",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
+    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
+    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
+    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
+    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
+    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
+    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
+    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
+    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
+    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
+    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
+    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
+    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
+    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
+   ],
+   "kod": "TMT2103"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Malzeme yapısı, atomik yapı ve atomlararası bağ türleri",
+    "Kristal yapılar, düzlem ve doğrultular",
+    "Katı yapılarda kusurlar, difüzyon",
+    "Mekanik özellikler, çekme özellikleri",
+    "Noktasal kusurlar, Yayınma, Katı Hal Yayınması, Çizgisel Kusurlar: Dislokasyonlar, Kayma Sistemleri",
+    "Mukavemet artırma mekanizmaları",
+    "Hasar, kopma, yorulma, sürünme",
+    "Sertlik Özellikleri, Darbe Özellikleri ve Kırılma özellikleri",
+    "Faz Kavramı, Faz Diyagramları",
+    "Demir Karbon sisteminin incelenmesi",
+    "Metallerde faz dönüşümleri, Demir-Karbon alaşımlarında izotermal dönüşümler",
+    "Demir-Karbon sisteminde sürekli soğuma dönüşümleri, ısıl işlem pratiği",
+    "Mühendislik malzemeleri, Metalik malzemelerin özellikleri, ısıl işlemleri",
+    "Metal olmayan mühendislik malzemelerinin yapıları, özellikleri ve kullanımı"
+   ],
+   "kod": "TMT2201"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-bitki-koruma",
+   "ad": "Bitki Koruma",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "TMT2202"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-bahce-bitkileri",
+   "ad": "Bahçe Bitkileri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bahçe Bitkilerinin Tanımı ve Sınıflandırılması",
+    "Bahçe Bitkilerinin Ülke ekonomisindeki Yeri",
+    "Bahçe Bitkilerinin Biyolojik Özellikleri",
+    "Tohum ve Meyve Oluşumu",
+    "Bahçe Bitkilerinin Ekolojik İstekleri",
+    "Bahçe Bitkilerinin Özel İklim İstekleri",
+    "Fizyoloji",
+    "Bahçe Bitkilerinin Çoğaltılması",
+    "Vegetatif Çoğaltma Yöntemleri",
+    "Daldırma İle Çoğaltma",
+    "Bahçe ve Bağ Tesisi",
+    "Yıllık Bakım İşleri",
+    "Bahçe Bitkisi Ürünlerinin Muhafazası ve Pazara Hazırlanması",
+    "Bahçe Bitkileri Tarımında Büyümeyi Düzenleyicilerden Yararlanma"
+   ],
+   "kod": "TMT2203"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-tarla-bitkileri",
+   "ad": "Tarla Bitkileri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
+    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
+    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
+    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
+    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
+    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
+    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
+    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
+    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
+    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
+    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
+    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
+    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
+    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
+   ],
+   "kod": "TMT2204"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-dinamik",
+   "ad": "Dinamik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Giriş, Doğrusal hareket, Eğrisel hareket",
+    "Eğrisel hareket, Yatay ve düşey bileşenler, Teğetsel ve normal bileşenler",
+    "Radyal ve enine bileşenler, Parçacık kinetiği, Hareket denklemi",
+    "Açısal momentum",
+    "Parçacık kinetiği, İş ve enerji, Enerjinin korunumu",
+    "Rijit cisimlerin kinematiği, öteleme ve dönme",
+    "Parçacık kinetiği, İtki ve momentum, Çarpışma",
+    "Düzlemsel harekette hız, Ani hız merkezi",
+    "Düzlemsel harekette ivme , Dönen eksenlere göre genel hareket",
+    "Kütle atalet momenti, Zorlanmış düzlemsel hareket",
+    "Euler denklemleri",
+    "Zorlanmış düzlemsel hareket",
+    "İş ve enerji",
+    "İş ve enerji, İmpuls ve momentum"
+   ],
+   "kod": "TMT2205"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Akışkanlar mekaniğinin önemi, tarihsel gelişimi ve tarım makinaları sektöründe (tarımsal pompalar",
+    "Akışkanların özellikleri (viskozite, yüzeysel gerilme, kılcallık)",
+    "Duran akışkan içindeki basınç yayılışı, mutlak ve atmosferik basınç kavramları, basınç ölçerler (manometre",
+    "Sıvı içerisinde düşey, yatay ve eğik düz yüzey ve dairesel düzlem yüzeylere gelen kuvvetler",
+    "Kaldırma kuvveti, yoğunluk ölçerler (hidrometre) ve tarımsal alanda kullanım",
+    "Akışkanların kinematiğine giriş. Sıkıştırabilen ve sıkıştırılamayan akışkan akımlarında süreklilik eşitliği",
+    "Akışkan akımında Euler ve Bernoulli enerji denklikleri ve uygulamaları (yatay ve düşey akımlarda)",
+    "Akışkan akımında Bernoulli enerji denklikleri ve uygulamaları (pompa ve türbin uygulaması)",
+    "Akışkan akımında akım türleri (laminar, geçiş ve türbülanslı akımlar)",
+    "Düz borularda sürtünme kayıpları (üniversal yük kayıpları)",
+    "Düz borularda sürtünme kayıpları, hidrolik eğim. Boru imalatı (çelik, PVC, PE) ve standartlar",
+    "Boru ekleme parçalarında sürtünme kayıpları (Lokal yük kayıpları) ve ekleme parçaları imalatı",
+    "Düz borularda, damla sulama laterallerinde ve boru ekleme parçalarında debi ve sürtünme kayıplarının ölçümü",
+    "Sürtünme kayıplarının sıvı iletim hatlarında ve basınçlı sulama sistemlerindeki uygulamaları"
+   ],
+   "kod": "TMT3101"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-makine-elemanlari",
+   "ad": "Makine Elemanları",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Giriş: Makine elemanlarında temel kavramalar, mekanik sistemlerin analiz ve tasarım esasları",
+    "Gerilme analizi, gerilme yığılması, emniyet faktörü, yük analizi",
+    "Malzeme seçimi, malzemelerde hasar ve yorulma",
+    "Malzemelerde hasar ve yorulma",
+    "Çözülemeyen bağlantı elemanlarının tasarımı: Perçin, kaynak, lehim ve yapıştırma bağlantıları",
+    "Çözülebilir bağlantı elemanlarının tasarımı: kamalar, pimler ve pernolar",
+    "Çözülebilir bağlantı elemanlarının tasarımı: cıvata bağlantıları, sıkı geçmeler",
+    "Akslar ve millerin tasarımı: Akslar ve millerin tanıtılması, hesabı",
+    "Yataklar: Yatak çeşitleri, yağlama ve kaymalı yataklar",
+    "Yataklar: Yuvarlanmalı yataklar, yatak hesabı",
+    "Güç aktarma elemanları: Dişli çarklar",
+    "Dişli ve Hesapları",
+    "Güç aktarma elemanları: Kayış , kasnak ve zincir mekanizmaları İrtibat elemanları: Kaplinler",
+    "İrtibat elemanları: Kaplinler, kavramalar ve frenler Elastik elemanlar: Helisel yaylar"
+   ],
+   "kod": "TMT3102"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-bitki-koruma-makineleri",
+   "ad": "Bitki Koruma Makineleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Dersin tanıtımı, tanışma",
+    "Tarımsal savaşın tarihçesi ve önemi, uygulama tekniklerinin tanıtımı",
+    "Tarla pulverizatölerinin tanıtılması, çalışma prensibinin açıklanması, depo, ragülatör, pompa",
+    "Bahçe pulverizatölerinin tanıtılması, çalışma prensibinin açıklanması, depo, ragülatör, pompa",
+    "Sırt pulverizatölerinin tanıtılması, çalışma prensiplerinin açıklanması",
+    "Depoya konulması gereken ilaç miktarının, uygulama normu ve dozunun hesaplanması",
+    "Damla büyüklüğünün önemi",
+    "Kalibrasyonun önemi",
+    "Kalibrasyonun önemi",
+    "Sürüklenmenin tanıtımı",
+    "Tozlayıcılar ve granül aplikatörlerinin tanıtılması",
+    "Tohum ilaçlama tekniklerinin tanıtılması",
+    "Havadan ilaçlama",
+    "Tarım ilacı uygulamalarında güvenlik"
+   ],
+   "kod": "TMT3201"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-termik-motorlar",
+   "ad": "Termik Motorlar",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
+    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
+    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
+    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
+    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
+    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
+    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
+    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
+    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
+    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
+    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
+    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
+    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
+    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
+   ],
+   "kod": "TMT3202"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-ergonomi",
+   "ad": "Ergonomi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Ergonomi biliminin tanımı, kapsamı ve ilişkili olduğu disiplinler",
+    "Ergonomi biliminin tarihçesi",
+    "Ergonominin yeri. İnsan vücudunun yapısal özellikleri ve hareket sistemi",
+    "İş, enerji tüketimi ve ergonomi ilişkisi",
+    "Antropometri kavramı. İçmekan tasarımında antropometrik ölçülerin önemi ve kullanımı. Antropometrik veriler",
+    "Kontrol elemanlarının ergonomisi",
+    "İş yeri tasarımı ve ergonomi",
+    "Fiziksel risk etmenleri ve ergonomi (titreşim)",
+    "Fiziksel risk etmenleri ve ergonomi (aydınlatma)",
+    "Fiziksel risk etmenleri ve ergonomi (iklimsel parametreler)",
+    "Oturma ve çalışma donatılarının tasarımında ergonomik tasarım ölçütleri",
+    "Yapılarda ve çalışma ortamlarında ergonomik tasarım ilkeleri",
+    "İş güvenliği ve ergonomi",
+    "İş güvenliği ve ergonomi"
+   ],
+   "kod": "TMT4101"
+  },
+  {
+   "id": "tarim-makineleri-ve-teknolojileri-muhendisligi-hassas-tarim-teknolojileri",
+   "ad": "Hassas Tarım Teknolojileri",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [],
+   "kod": "TMT4102"
+  }
+ ]
+}

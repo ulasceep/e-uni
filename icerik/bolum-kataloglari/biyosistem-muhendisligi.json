@@ -1,0 +1,553 @@
+{
+ "bolum": "biyosistem-muhendisligi",
+ "okulSayisi": 4,
+ "kaynaklar": [
+  {
+   "universite": "Alanya Alaaddin Keykubat Üniversitesi",
+   "program": "BİYOSİSTEM MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.alanya.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=10406"
+  },
+  {
+   "universite": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "program": "Biyosistem Mühendisliği",
+   "kaynak": "https://obs.ksu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1716"
+  },
+  {
+   "universite": "Tokat Gaziosmanpaşa Üniversitesi",
+   "program": "Biyosistem Mühendisliği",
+   "kaynak": "https://obs.gop.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=2001237"
+  },
+  {
+   "universite": "Bingöl Üniversitesi",
+   "program": "Ziraat Fakültesi - Biyosistem Mühendisliği Bölümü / Biyosistem Mühendisliği",
+   "kaynak": "https://ubys.bingol.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 4
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 4
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 4
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 4
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 4
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 4
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 3
+  },
+  {
+   "id": "biyosistem-muhendisligi-botanik",
+   "ad": "Botanik I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hücre ve sitoplâzma",
+    "Sitoplazma hareketleri, vakuol ve geçitler",
+    "Plazmoliz, Deplazmoliz",
+    "Sitoplazmik organeller ve çekirdek",
+    "Mitoz ve mayoz bölünme",
+    "Basit Biyokimyasal Bileşikler, Karbonhidratlar ve lipitler",
+    "Proteinler ve Nükleik asitler (DNA ve RNA)",
+    "Enzimler ve Vitaminler",
+    "Protein Sentezi",
+    "Fotosentez",
+    "Solunum",
+    "Bitkisel dokular"
+   ],
+   "kod": "BSM1101"
+  },
+  {
+   "id": "biyosistem-muhendisligi-biyosistem-muhendisligine-giris",
+   "ad": "Biyosistem Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Biyosistem Mühendisliğine Giriş",
+    "Biyosistem Mühendisliği Uygulama Alanları",
+    "Biyosistem Mühendisliği Çalışma Konuları",
+    "Arazi ve Su Kaynakları + Tarımsal Yapılar Lab. Tanıtımları",
+    "Tarımsal Enerji Sistemlerine Giriş",
+    "Enerji Kavramı",
+    "Enerji Kaynaklarının Sınıflandırılması",
+    "Tarımsal Enerji Sistemleri + Tarımsal Makine Sistemleri Lab. tanıtımları",
+    "Tarımsal Makine Sistemlerine Giriş",
+    "Hasat Öncesi Tarımsal Mekanizasyon",
+    "Hasat Sonrası Tarımsal Mekanizasyon",
+    "Kırsal Yerleşimler ve Yerleşim Elemanları, Türkiye’deki Yerleşim Tipleri",
+    "Tarım işletmelerinde gereksinim duyulan yapı ve tesisler",
+    "Ahırların, Kümeslerin ve Ağılların Planlanması"
+   ],
+   "kod": "BSM1102"
+  },
+  {
+   "id": "biyosistem-muhendisligi-genel-kimya-1",
+   "ad": "Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde ve özellikleri",
+    "Atom ve yapısı",
+    "Element, bileşik ve karışım kavramları",
+    "Ölçü birimleri sıcaklık, hacim, yoğunluk",
+    "Kesinlik, doğruluk terimlerinin kavratılması",
+    "Sabit oranlar ve katlı oranlar yasası",
+    "Periyodik tablo ve özellikleri",
+    "Kimyasal formüller ve adlandırmaları",
+    "Kimyasal bağlar",
+    "Kimyasal Tepkimeler ve bileşikler",
+    "Mol ve Hesaplamalar",
+    "Çözeltiler ve problemler",
+    "Asitler ve Bazlar"
+   ],
+   "kod": "BSM1103"
+  },
+  {
+   "id": "biyosistem-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Temel iş sağlığı ve güvenliği konuları",
+    "Temel iş sağlığı ve güvenliği konuları",
+    "Tehlike ve risk nedir?",
+    "İSG Tarihi",
+    "Yasal mevzuat",
+    "Yasal Mevzuat",
+    "Kimyasal Risk Etmenleri",
+    "Kimyasal Risk Etmenleri",
+    "Fiziksel risk etmenleri",
+    "Fiziksel risk etmenleri",
+    "Biyolojik risk etmenleri",
+    "Biyolojik risk etmenleri",
+    "Psikolojik risk etmenleri",
+    "Ergonomi"
+   ],
+   "kod": "BSM1104"
+  },
+  {
+   "id": "biyosistem-muhendisligi-meteoroloji",
+   "ad": "Meteoroloji",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Atmosfer, Hava ve İklime Giriş",
+    "Hava basıncı ve yoğunluğu",
+    "Atmosferin kompozisyonu ve yüksekliği",
+    "Basınç sistemlerinin çeşitleri, yüzey ve yüksek hava haritaları",
+    "Enerji: yeryüzü ve atmosferin ısınması",
+    "Hava sıcaklığı, sıcaklık ölçekleri, gizli ısı ve fırtınalar için ısı enerjisinin önemi",
+    "Isı transferi",
+    "Atmosferik sera etkisi",
+    "Mevsimlik ve günlük sıcaklıklar",
+    "Atmosferik nem",
+    "Yoğunlaşma: Çiğ, Sis ve Bulutlar",
+    "Bulutların Sınıflandırılması",
+    "İklim Türleri; İklim Değişmesi",
+    "Tarım ve meteoroloji: İklim Etmenleri; İklim ve Bitki; Fenolojik Gözlemler; Sıcaklık ve Bitki"
+   ],
+   "kod": "BSM1201"
+  },
+  {
+   "id": "biyosistem-muhendisligi-statik",
+   "ad": "Statik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Statiğin temel ilkeleri",
+    "Kuvvet sistemleri",
+    "Kuvvet sistemlerinin dengesi",
+    "Kuvvet sistemlerinin dengesi (devam)",
+    "Kuvvet sistemlerinin dengesi (devam)",
+    "Kafes sistemler",
+    "Kafes sistemler (devam)",
+    "Düzlem çerçeveler",
+    "Kablolar",
+    "Sürtünme",
+    "Ağırlık merkezi ve geometrik merkez",
+    "Ağırlık merkezi ve geometrik merkez (Devam)",
+    "Atalet momenti",
+    "Atalet momenti (devam)"
+   ],
+   "kod": "BSM2101"
+  },
+  {
+   "id": "biyosistem-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Malzemenin tanımı ve sınıflandırılması. Malzemenin bazı fiziksel ve mekanik özellikleri",
+    "Malzemenin yapısı ve kristaller",
+    "Metaller ve Alaşımları Çelik üretim teknolojisi",
+    "Çelik çeşitleri, sınıflandırılması ve standartları",
+    "Isıl işlemler",
+    "Plastikler",
+    "Korozyon ve korozyondan korunma",
+    "Yapı ve yapıların sınıflandırılması, yapı ile ilgili kavramlar",
+    "Doğal taşlar, agregalar",
+    "Bağlayıcı malzemeler, harçlar",
+    "Betonlar, Ahşap ve ahşap içerikli malzemeler",
+    "Tuğla, briket blok ve kartonlu alçı plaklar",
+    "Kiremitler, camlar",
+    "Plastik içerikli malzemeler"
+   ],
+   "kod": "BSM2102"
+  },
+  {
+   "id": "biyosistem-muhendisligi-istatistik",
+   "ad": "İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Genel tanımlar",
+    "T testleri",
+    "Ki kare testi",
+    "Z testleri",
+    "Frekans tabloları",
+    "Varyans analizleri",
+    "Regresyon analizi",
+    "Korelasyon analizi",
+    "Dağılım tabloları",
+    "Binom ve poisson dağılımı",
+    "Eşli karşılaştırma",
+    "Duncan, SNK Testi",
+    "Analiz sonuçlarının yorumlanması",
+    "Tek yönlü varyans analizi"
+   ],
+   "kod": "BSM2103"
+  },
+  {
+   "id": "biyosistem-muhendisligi-mukavemet",
+   "ad": "Mukavemet",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel kavramlar, yükleme çeşitleri",
+    "Statik merkezi yükler, gerilme ve deformasyon",
+    "Gerilme uzama eğrisi ve hook kanunu",
+    "Sıcaklık ve gerilme ilişkisi ve örnek problemler",
+    "Burulma yükleri ile gerilme uzama",
+    "Hiperstatik burulma elemanları",
+    "Diyagonal çekme basma",
+    "Örnek problemler",
+    "Kirişlerde gerilmeler",
+    "Kesme moment diyagramları",
+    "Konsol kirişler",
+    "Kirişlerde kesme gerilmesi ve örnek problemler",
+    "Kirişlerin sehimi",
+    "Moment alan metodu"
+   ],
+   "kod": "BSM2201"
+  },
+  {
+   "id": "biyosistem-muhendisligi-dinamik",
+   "ad": "Dinamik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, temel tanımlar, mekaniğin prensipleri, birim sistemler",
+    "Maddesel noktanın kinematiği",
+    "Doğrusal hareket",
+    "Düzlemsel hareket, kartezyen koordinat takımı",
+    "Maddesel Noktanın Eğrisel Hareketi",
+    "Bağıl hareketler",
+    "Bağımlı Hareketler",
+    "Maddesel Noktanın Kinetiği",
+    "Kuvvet, Kütle ve İvme",
+    "Kartezyen Koordinatlarda Maddesel Noktanın Kinetiği",
+    "Polar, Teğetsel ve Normal koordinatlarda Maddesel Noktanın Kinetiği",
+    "İş ve Güç",
+    "Kinetik Enerji",
+    "İmpuls ve Momentum",
+    "Maddesel noktanın titreşimi, bir serbestlik dereceli sistemin genel hareket denklemi"
+   ],
+   "kod": "BSM2202"
+  },
+  {
+   "id": "biyosistem-muhendisligi-olcme-bilgisi",
+   "ad": "Ölçme Bilgisi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersin tanıtımı: Kapsamı, İçeriği, Önemi, Kuralları",
+    "Ölçü birimleri, Hata hesabı",
+    "Basit ölçme aletleriyle uzunluk ölçme ve dik açıların çakılması",
+    "Üçgenlere ayırma, dik koordinat ve kutupsal alım yöntemiyle konum planlarının çıkarılması",
+    "Ölçü değerlerine ve koordinat değerlerine göre alan hesabı",
+    "Grafik yöntemle ve planimetre ile alan hesabı",
+    "Nivelman aleti ve nokta nivelmanı",
+    "Profil nivelmanı",
+    "Yüzey nivelmanı",
+    "Eşyükselti eğrilerinin çizilmesi",
+    "Topografik haritaların okunması, kesit çıkarma",
+    "GPS’in temel esasları",
+    "Arazi ve laboratuvar uygulamaları",
+    "Arazi uygulamaları"
+   ],
+   "kod": "BSM2203"
+  },
+  {
+   "id": "biyosistem-muhendisligi-bitki-koruma",
+   "ad": "Bitki Koruma",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [],
+   "kod": "BSM2204"
+  },
+  {
+   "id": "biyosistem-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sıvıların fiziksel özellikleri",
+    "Sıvı statiği, basınç ve basınç ölçümleri",
+    "Düzlem yüzeyler üzerine uygulanan hidrostatik kuvvetler",
+    "Eğri yüzeyler üzerine uygulanan hidrostatik kuvvetler",
+    "Düzlem ve eğri yüzeyler üzerine uygulanan hidrostatik kuvvetlerle ilgili problemler",
+    "Sıvı akımının temel prensipleri",
+    "Sıvı akımının çeşitleri ve ideal sıvılarda akım",
+    "Sıvı dinamiğinin temel eşitlikleri",
+    "Sıvılarda enerji eşitliği ve uygulamaları",
+    "Sıvılarda momentum eşitliği ve uygulamaları",
+    "Gerçek sıvılarda akım",
+    "Borularda sıvı akımı",
+    "Borularda sıvı akım",
+    "Genel Tekrar"
+   ],
+   "kod": "BSM2205"
+  },
+  {
+   "id": "biyosistem-muhendisligi-hidroloji",
+   "ad": "Hidroloji",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel Bilgiler",
+    "Suyun Kimyasal ve Fiziksel Özellikleri",
+    "Sıcaklık",
+    "Buharlaşma ve terleme",
+    "Nem",
+    "Yağış",
+    "İnfiltrasyon",
+    "Yeraltı Suyu",
+    "Yüzey Akış",
+    "Akarsu-Havza",
+    "Yüzey Akışın Analizi",
+    "Birim Hidrograf Analizi",
+    "Taşkın Ötelemesi",
+    "Hidrolojide Olasılık Yöntemleri ve Sedimantasyon"
+   ],
+   "kod": "BSM3101"
+  },
+  {
+   "id": "biyosistem-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Isısal olaylara giriş",
+    "Sıcaklık kavramı",
+    "Termodinamiğin sıfırıncı kanunu",
+    "Termometre ve sıcaklık skalaları",
+    "Isısal genleşme",
+    "İdeal bir gazın makroskobik tanımı",
+    "Isı ve ısısal enerji",
+    "Isı kapasitesi ve özgül ısı",
+    "Isısal süreçlerde iş ve ısı"
+   ],
+   "kod": "BSM3102"
+  },
+  {
+   "id": "biyosistem-muhendisligi-yenilenebilir-enerji-kaynaklari",
+   "ad": "Yenilenebilir Enerji Kaynakları",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersin tanıtım formlarının dağıtılması, dersin içeriğinin tanıtılması, Giriş",
+    "Enerji ve türleri hakkında genel bilgiler",
+    "Dünyada ve Türkiye’de enerji kaynakları ve kullanımı",
+    "Enerji ile ilgili birimler ve örnek çözümleri",
+    "Güneş enerjisi ve teknolojileri",
+    "Rüzgar enerjisi ve teknolojileri",
+    "Biyokütle enerjisi ve teknolojileri",
+    "Jeotermal enerji ve teknolojisi",
+    "Enerjinin geri kazanımı",
+    "Enerji tüketiminin optimizasyonu",
+    "Konulara ilişkin görüntülerin izlenmesi",
+    "Konuların genel tekrarı",
+    "Genel konu tekrarı",
+    "Genel konu tekrarı"
+   ],
+   "kod": "BSM3201"
+  },
+  {
+   "id": "biyosistem-muhendisligi-tarimsal-yapilar",
+   "ad": "Tarımsal Yapılar",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tarımsal Yapılar Dersine Giriş, konu ile ilgili kavramların verilmesi",
+    "Tarımsal Yapılarda İklimsel, Çevre ve Yönetimi: Temel Kavramlar",
+    "İklimsel Çevre Denetimi",
+    "İç Ortam Havasına İlişkin Proje Değerleri, Yalıtım",
+    "Havalandırma ve Aydınlatma Sistemleri",
+    "Tarım İşletmelerinde İşletme Merkezi ve Düzenlenmesi",
+    "Büyük baş hayvan barınakları Besi Sığırı Ahırları ve Süt Sığırı Ahırları",
+    "Koyun Ağılları",
+    "Tavuk Kümesleri",
+    "Bitkisel üretim yapıları: Seralar ve Mantar Üretim Tesisleri",
+    "Koruma ve Depolama Yapıları",
+    "Gübre Yönetimi ve Biyogaz Tesisleri",
+    "Tarımsal İşletmelerde Su Temini ve Atık Su Sistemleri"
+   ],
+   "kod": "BSM3202"
+  },
+  {
+   "id": "biyosistem-muhendisligi-mezuniyet-calismasi-1",
+   "ad": "Mezuniyet Çalışması I",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersin tanıtımı, mezuniyet çalışmasının amacı ve tasarım–proje yaklaşımı",
+    "Proje konusu belirleme ve mühendislik problemi tanımlama",
+    "Sistem yaklaşımı ve mühendislik tasarım süreci",
+    "Literatür tarama yöntemleri ve eleştirel değerlendirme",
+    "Tasarım kriterlerinin belirlenmesi",
+    "Proje planı ve araştırma yöntemi geliştirme",
+    "Deneysel düzenek / model / sistem tasarımı",
+    "Veri toplama planı ve analiz yöntemleri",
+    "Akademik yazım ve proje önerisi hazırlama",
+    "Etik ilkeler ve bilimsel sorumluluk",
+    "Ön rapor oluşturma",
+    "Proje taslağı sunumu",
+    "Dönem değerlendirmesi"
+   ],
+   "kod": "BSM4101"
+  },
+  {
+   "id": "biyosistem-muhendisligi-arazi-toplulastirma",
+   "ad": "Arazi Toplulaştırma",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Derse giriş",
+    "Arazi toplulaştırmasının tanımı ve gerekliliği, Arazi toplulaştırmasının yararları",
+    "Türkiye’de tarımsal bünye, Türkiye’de tarım arazilerinin parçalanma nedenleri ve arazi toplulaştırmasının",
+    "Yasal düzenlemeler ve Türkiye’de arazi toplulaştırmasının gelişmesi",
+    "Türkiye'de arazi toplulaştırmasın da yasal süreç",
+    "Arazi toplulaştırmasında projeleme aşamaları, Ön çalışmalar ve Bilgi sistemlerinin oluşturulması-planlamalar",
+    "Arazi derecelendirmesi, Arazi derecelendirmesi yöntemleri",
+    "Türkiye’de Arazi derecelendirmesi",
+    "Geniş alanlarda blokların tasarımı, Sulama sistemlerinin ve yolların planlanması",
+    "Ortak tesislerin kapladığı Alanlar ve çiftçi paylarının belirlenmesi",
+    "Katılımcı isteklerinin belirlenmesi, mülakat çalışması",
+    "Parsellerin yeniden düzenlenmesi, blok dengelemesi",
+    "Parsellerin yeniden düzenlenmesi, Yeni mülkiyet ve bilgi sisteminin oluşturulması"
+   ],
+   "kod": "BSM4201"
+  },
+  {
+   "id": "biyosistem-muhendisligi-mezuniyet-calismasi-2",
+   "ad": "Mezuniyet Çalışması II",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Proje planının gözden geçirilmesi",
+    "Deney düzeneği / saha uygulaması kurulumu",
+    "Tasarım–proje temelli saha uygulamaları, sistem performans ölçümleri ve veri toplama",
+    "Tasarım–proje temelli saha uygulamaları, sistem performans ölçümleri ve veri toplama",
+    "Tasarım–proje temelli saha uygulamaları, sistem performans ölçümleri ve veri toplama",
+    "Tasarım–proje temelli saha uygulamaları, sistem performans ölçümleri ve veri toplama",
+    "Veri analizi",
+    "Bulguların değerlendirilmesi",
+    "Tez yazımı",
+    "Tartışma ve yorumlama",
+    "Sonuç ve öneriler",
+    "Tez taslak sunumu"
+   ],
+   "kod": "BSM4202"
+  },
+  {
+   "id": "biyosistem-muhendisligi-su-kaynaklarinin-planlanmasi",
+   "ad": "Su Kaynaklarının Planlanması",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Dünya ve Türkiyede su varlığı",
+    "Türkiyenin toprak-su kaynakları",
+    "Devlet organizasyonları",
+    "Su kullanım alanları",
+    "Su kaynaklarının geliştirilmesinin tarımsal üretimdeki yeri",
+    "Su kaynakları yönetiminde dikkate alınacak hususlar",
+    "Su kaynakları problemine sistem yaklaşımı",
+    "Su kaynakları planlamasında ekonomik hesaplamalar",
+    "Su kaynakları mühendisliğinde problem",
+    "Su kaynakları geliştirme projesinin faydaları",
+    "Proje seçimi",
+    "Sulama planlaması",
+    "Planlama raporu"
+   ],
+   "kod": "BSM4203"
+  }
+ ]
+}

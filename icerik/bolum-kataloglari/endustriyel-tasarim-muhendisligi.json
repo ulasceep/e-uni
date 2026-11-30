@@ -1,0 +1,482 @@
+{
+ "bolum": "endustriyel-tasarim-muhendisligi",
+ "okulSayisi": 4,
+ "kaynaklar": [
+  {
+   "universite": "Gazi Üniversitesi",
+   "program": "ENDÜSTRİYEL TASARIM MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.gazi.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=181818928"
+  },
+  {
+   "universite": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+   "program": "Endüstriyel Tasarım Mühendisliği",
+   "kaynak": "https://obs.istun.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=603001"
+  },
+  {
+   "universite": "Karabük Üniversitesi",
+   "program": "Endüstriyel Tasarım Mühendisliği",
+   "kaynak": "https://obs.karabuk.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=423"
+  },
+  {
+   "universite": "Kütahya Dumlupınar Üniversitesi",
+   "program": "Endüstriyel Tasarım Mühendisliği",
+   "kaynak": "https://obs.dpu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=90904719"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "matematik-1",
+   "okul": 4
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 4
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 4
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 4
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 4
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 4
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 3
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-temel-tasarim-1",
+   "ad": "Temel Tasarım",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Derse Giriş, Oryantasyon ve Tanışma: Bir ürün olsan ne olurdun?",
+    "Nokta ve Çizgi: \"Bir şeyler\" çiz",
+    "Simetrik- Statik, Asimetrik- Dinamik: \"Birtakım\" şeyler çiz",
+    "Desen, Örüntü: Yönler ve Geometri",
+    "Şekil-Zemin: İlişkileri Çözmek",
+    "Gestalt Prensipleri: Kompozisyon oluştur",
+    "Çokyüzlüler, Geometri ve Boyutlar: Deneysel ve Hesaplamalı Süreçler",
+    "Ödevlerin Ara Teslimi",
+    "Algı Soyutlama ve 3 Boyut",
+    "Algı, Soyutlama ve 3 Boyut I: Çevreni algıla ve soyutla",
+    "Algı, Soyutlama ve 3 Boyut II: Bir hayvanı 3 boyutlu soyutla",
+    "Ambalaj Tasarımı: Derinlemesine ürün analizi, malzeme ve detay çözümleri",
+    "Tasarım Sunumu I: Kendini ifade et",
+    "Tasarım Sunumu II - Teknik Çizim: Fikrini ifade et",
+    "Tasarım Sunumu III"
+   ],
+   "kod": "ETM1101"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-genel-kimya",
+   "ad": "Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Maddenin özellikleri ve ölçümü",
+    "Atomlar ve Atom Kuramı",
+    "Atomların elektronik yapısı",
+    "Periyodik Çizelge",
+    "Kimyasal Bağlar ve etkileşimler",
+    "Kimyasal bağlanma kuramları",
+    "Adlandırma ve değerlik bulma",
+    "Mol kavramı",
+    "Kimyasal yasalar",
+    "Tepkimeler ve hesaplamalar",
+    "Stokiyometri",
+    "Gazlar",
+    "Çözeltiler ve derişim",
+    "Molar Konsantrasyon"
+   ],
+   "kod": "ETM1102"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-endustriyel-tasarim-muhendisligine-giris",
+   "ad": "Endüstriyel Tasarım Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Oryantasyon, dersin tanıtımı-içeriği, biçimi ve işleyişi, değerlendirme usulleri",
+    "Sanat, tasarım, zanaat, mühendislik, iletişim",
+    "Antropoloji ilgisinde tasarım / ihtiyaç, problem, çözüm, fonksiyon",
+    "Tasarım orjinleri",
+    "Evrenin yaratılışı, ilk insanlar ve nesneler",
+    "Endüstri tarihi, makineleşme, Henry Ford, seri üretim mantığı",
+    "Mühendislik temelleri, komponent ve bileşkeler",
+    "Ergonomi, malzeme-üretim ilişkileri",
+    "Bilinçaltı, form, biçim, şekil, geometri ve yüzey örüntüleri",
+    "Tasarım Odaklı Düşünme",
+    "Tasarımda teknik, iletişim ve tasarımcı hassasiyeti",
+    "Tasarıma sosyal ve kültürel yaklaşımlar",
+    "Tasarıma ekonomik ve politik yaklaşımlar",
+    "Tasarıma çevresel yaklaşımlar"
+   ],
+   "kod": "ETM1103"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik yük ve elektrik alanlar",
+    "Sürekli yük dağılımın elektrik alanı",
+    "Gauss yasası ve uygulamaları",
+    "Elektriksel Potansiyel",
+    "Sürekli yük dağılımlarının elektriksel potansiyeli",
+    "Kapasitans ve dielektrikler",
+    "Akım, direnç ve elektromanyetik kuvvetler",
+    "Doğru Akım Devreleri",
+    "Manyetik alanlar",
+    "Manyetik alan kaynakları",
+    "Elektromanyetik indüksiyon",
+    "Faraday Yasası ve İndüktans",
+    "Alternatif Akım Devreleri",
+    "Elektromanyetik dalgalar"
+   ],
+   "kod": "ETM1201"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Malzemelerin sınıflandırılması",
+    "Atomik bağlar, kafes sistemleri",
+    "Kristal sistemleri",
+    "Yaşlanma",
+    "Malzeme test yöntemleri",
+    "Çekme, basma, eğme, burulma, yorulma, vurma ve sertlik ölçme deneyleri",
+    "Alaşım, faz, bileşen tanımı",
+    "Faz kanunu, soğuma eğrileri, Demir-sementit faz diyagramı",
+    "İzotermal dönüşüm ve devamlı soğuma diyagramları",
+    "Çeliklerin ısıl işlemleri, çelik standartları, Alaşım elementlerinin rolü",
+    "Paslanmaz çelikler, takım çelikleri, yüksek hız çelikleri",
+    "Metal olmayan malzemeler",
+    "Korozyon türleri",
+    "Korozyondan korunma yöntemleri"
+   ],
+   "kod": "ETM2101"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diferansiyel Denklem,Tanım,Derece,mertebe ve kuruluş",
+    "Tam Diferansiyel denklemler",
+    "Tam Diferansiyel olmayan denklemler",
+    "Değişkenlerine ayrılabilen diferansiyel denklemler",
+    "Homojen diferansiyel denklemler",
+    "Homojen hale getirilebilen diferansiyel denklemler",
+    "Lineer diferansiyel denklemler",
+    "Bernoulli Diferansiyel denklemleri",
+    "Bernoulli ve Riccati diferansiyel denklemleri",
+    "Yüksek mertebeden homojen diferansiyel denklemler",
+    "Yüksek mertebeden homojen olmayan diferansiyel denklemler",
+    "Belirsiz katsayılar metodu",
+    "Parametrelerin değişimi metodu",
+    "Belirsiz katsayılar ve Parametrelerin değişimi metotları"
+   ],
+   "kod": "ETM2102"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Güvenlik Kültürü ve İş Sağlığı ve Güvenliği. Temel kavramlar, amacı ve önemi",
+    "İş Hukukunda Temel İlkeler ve İş Sağlığı ve Güvenliğinin Yeri",
+    "İş Sağlığı ve Güvenliği Mevzuatı ve İSG Hizmetleri",
+    "İSG Profesyonelleri, Etik - İş Sağlığı Güvenliğinde Etik",
+    "İSG Yönetim Sistemleri",
+    "Vardiyalı Çalışma ve Gece Çalışması, Çalışma Yaşamında Özel Risk Grupları",
+    "İş Kazaları, Meslek Hastalıkları ve Sağlık Gözetimi",
+    "Ergonomi",
+    "Korunma Politikaları ve Temel Yöntemler - Sağlık ve Güvenlik İşaretleri - Kişisel Koruyucu Donanımlar",
+    "Acil Durum Yönetimi ve İlk Yardım",
+    "İş Hijyeni, İş Ortamında Tehlikeler (Ortam, Mekanik, Elektrik vb.) Çalışma Ortamı Gözetimi",
+    "Fiziksel Risk Etmenleri, Ergonomik Risk Etmenleri",
+    "Biyolojik Risk Etmenleri",
+    "Kimyasal Risk Etmenleri"
+   ],
+   "kod": "ETM2103"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-bilgisayar-destekli-tasarim-1",
+   "ad": "Bilgisayar Destekli Tasarım I",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş ve Bilgisayar Destekli Tasarımın Temelleri",
+    "2B Çizim Temelleri ve Araçları",
+    "İleri 2B Çizim Teknikleri ve uygulamaları",
+    "3B Modelleme Temelleri",
+    "3B Parça Modelleme Teknikleri",
+    "3B Parça Modelleme ve Uygulama",
+    "3B Parça modelleme ve Düzenleme",
+    "Montaj Tasarımına Giriş",
+    "Montaj Tasarımı ve Analizi",
+    "Montaj ve Hareket Simülasyonları",
+    "Parça düzeyinde Teknik Resim ve Dokümantasyon",
+    "Montaj düzeyinde Teknik Resim ve Dokümantasyon",
+    "Yüzey modelleme Tasarımı ve Modelleme",
+    "Yüzey modelleme Uygulaması"
+   ],
+   "kod": "ETM2201"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-tasari-geometri",
+   "ad": "Tasarı Geometri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Giriş (tasarı geometrinin tanıtım ve önemi)",
+    "Dik izdüşüm",
+    "Noktanın izdüşümleri",
+    "Doğruların izdüşümleri (genel konular)",
+    "Doğruların izdüşümleri (tam boy ve açılar)",
+    "Düzlemlerin izdüşümleri (genel konular)",
+    "Düzlemlerin izdüşümleri (çizgi görüntüsü ve gerçek büyüklük)",
+    "Çoklu yardımcı izdüşüm",
+    "Düzlemlerin kesişmeleri",
+    "Paralellik ve diklik",
+    "Döndürme metodu",
+    "Düzlemlerle cisimlerin kesişmesi",
+    "Cisimlerin arakesitleri",
+    "Açınımlar"
+   ],
+   "kod": "ETM2202"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-bilgisayar-programlama",
+   "ad": "Bilgisayar Programlama",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş",
+    "Matris kavramı",
+    "MATLAB programlama ortamı",
+    "Veri tipleri - 1",
+    "Veri tipleri - 2",
+    "Değişkenler",
+    "Temel ve aritmetik işlemler",
+    "Temel komutlar ve fonksiyonlar",
+    "Tekrarlı işlemler ve döngüler - 1",
+    "Tekrarlı işlemler ve döngüler - 2",
+    "Karar verme (koşul) ifadeleri",
+    "Koşul ifadelerinin döngülerle kullanımı",
+    "MATLAB ile programlama",
+    "Fonksiyon dosyası oluşturmak"
+   ],
+   "kod": "ETM2203"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İSG Kavramlarının Tekrarı",
+    "Çalışma Yaşamında Özel Politika Gerektiren Gruplar Vardiyalı Çalışma",
+    "İSG ve Sürdürülebilirlik",
+    "Çalışma Hayatında Etik ve İSG",
+    "İş Ekipmanlarının Tasarım, İmalat ve Kullanımında İş Sağlığı ve Güvenliği",
+    "Yüksek çalışmalarda, İnşaat ve kapalı alanlarda İSG",
+    "Yüksek çalışmalarda, İnşaat ve kapalı alanlarda İSG",
+    "Motorlu araçlarda, kaynakta, el aletlerinde, kaldırma süreçlerinde, elektrik ve bakım-onarım işlerinde İSG",
+    "Havalandırma-İklimlendirme sistemlerinde ve Basınçlı kaplarda İSG",
+    "Yetişkin Eğitimi ve İş Güvenliği",
+    "Mühendislik Çözümlerinin Sağlık, Çevre ve Toplum Üzerindeki Etkileri",
+    "İSG Hizmetleri ve Sistemleri -Risk yönetimi",
+    "Sunumlar",
+    "Sunumlar"
+   ],
+   "kod": "ETM2204"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Genel bilgiler, birimler ve temel tanımlar",
+    "İdeal gaz kanunları, hal değişimleri, problem çözümleri",
+    "Gerçek gazlar, problem çözümleri",
+    "Termodinamik tarifler, Termodinamiğin sıfırıncı kanunu, saf maddenin özellikleri",
+    "Saf madeninin faz değişimleri, özellik diyagramları ve tabloları, problem çözümleri",
+    "Özgül ısılar, İdeal gazların iç enerji, Entalpi ve özgül ısıları, Sıvı ve katıların özgül ısıları",
+    "Termodinamiğin 1. kanunu, kapalı sistemler",
+    "Sürekli akışlı açık sistemler ve problem çözümleri",
+    "Termodinamiğin II. Kanunu, Kelvin-Planck ve Clasius ifadeleri, tersinir ve tersinmez hal",
+    "Isıl verim ve etkinlik, Soğutma makineleri ve ısı pompaları, problem çözümleri",
+    "Carnot çevrimi, Carnot ısı makinesi, soğutma makinesi ve ısı pompası, problem çözümleri",
+    "Claisus eşitsizliği, Entropi, Entropinin artış ilkesi, Entropi ile ilgili özellik diyagramları",
+    "T ds bağıntıları, saf madde ve ideal gazların Entropi değişimleri, problem çözümleri",
+    "T ds bağıntıları, saf madde ve ideal gazların Entropi değişimleri, problem çözümleri"
+   ],
+   "kod": "ETM3101"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-makine-elemanlari-1",
+   "ad": "Makine Elemanları",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Makine elemanlarında mukavemet hesapları",
+    "Gerilme sınırları, çok eksenli gerilmeler, kırılma hipotezleri",
+    "Yorulma: giriş, dinamik yükleme çeşitleri",
+    "Yorulma: smith diyagramları",
+    "Dinamik yük altında çalışan makine elemanlarının hesabı",
+    "Malzeme seçimi",
+    "Lehimli ve yapıştırmalı bağlantılar",
+    "Kaynaklı bağlantılar",
+    "Kaynaklı bağlantılar",
+    "Perçinli bağlantılar",
+    "Perno ve pim bağlantıları",
+    "Civatalar",
+    "Civatalar",
+    "Civatalar"
+   ],
+   "kod": "ETM3102"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-bilgisayar-destekli-tasarim-2",
+   "ad": "Bilgisayar Destekli Tasarım II",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Giriş ve Bilgisayar Destekli Tasarımın Temelleri",
+    "2B Çizim Temelleri ve Araçları",
+    "İleri 2B Çizim Teknikleri ve uygulamaları",
+    "3B Modelleme Temelleri",
+    "3B Parça Modelleme Teknikleri",
+    "3B Parça Modelleme ve Uygulama",
+    "3B Parça modelleme ve Düzenleme",
+    "Montaj Tasarımına Giriş",
+    "Montaj Tasarımı ve Analizi",
+    "Montaj ve Hareket Simülasyonları",
+    "Parça düzeyinde Teknik Resim ve Dokümantasyon",
+    "Montaj düzeyinde Teknik Resim ve Dokümantasyon",
+    "Yüzey modelleme Tasarımı ve Modelleme",
+    "Yüzey modelleme Uygulaması"
+   ],
+   "kod": "ETM3103"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-mobilya-tasarimi",
+   "ad": "Mobilya Tasarımı",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Mobilya kavramının kapsamı ve genel anlamda ele alınması",
+    "Mobilyaların Strüktürel açıdan sınıflandırılması",
+    "Bir mobilyayı tanıtıcı temel özellikler",
+    "Mobilya tasarımında sistematik biçim verme",
+    "Biçim arama, Biçim sentezi",
+    "Ürün sentezi ve problem analizi",
+    "Malzeme genel özelliklerine göre biçim araştırmaları",
+    "Mobilyaların kimlik ve kişilik sorunları",
+    "Mobilya tasarımında malzeme koşulları",
+    "İnsan - öge ilişkisine göre mobilyaları inceleme vücut konumuna göre omurga açıları",
+    "Mobilya tasarımında İşlev ve İşlevin giydirilmesi",
+    "Mobilya tasarımında değişmez değerler, değişen davranışlar",
+    "Mobilya – Mobilya ilişkileri",
+    "Mobilya kavramının kapsamı ve genel anlamda ele alınması"
+   ],
+   "kod": "ETM3201"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş",
+    "Akışkan statiği",
+    "Temel akışkan dinamiği ? Bernolli denklemi",
+    "Akışkan kinematiği",
+    "Kontrol edilebilir hacim analizi",
+    "Akışkan akışının diferansiyel analizi",
+    "Boyutsal analiz, benzetim (simülasyon) ve modelleme",
+    "Borularda viskoz akış",
+    "Daldırılmış nesneler üzerinde akış",
+    "Uygulamalar",
+    "Açık kanalda akış",
+    "Sıkıştırılabilir akış",
+    "Uygulama",
+    "Turbo makineler"
+   ],
+   "kod": "ETM3202"
+  },
+  {
+   "id": "endustriyel-tasarim-muhendisligi-sistematik-tasarim-1",
+   "ad": "Sistematik Tasarım",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Tasarım ve sistematik tasarımın tanımı ve gereği",
+    "Tasarım kapsamı",
+    "Mühendislik sistemlerinin temelleri, tasarım işlemi, tasarım çeşitleri",
+    "Mühendislik sistemlerinin temelleri",
+    "Kavramsal tasarım, önemli problemleri belirleme, işlev yapılarının tespiti",
+    "Tasarım işlemi",
+    "Çözüm prensiplerini araştırma, birleştirme ve seçim. Çözüm alternatiflerini değerlendirme",
+    "Kavramsal tasarım",
+    "Ayrıntılı tasarım. Belgelendirme",
+    "Fonksiyon yapıları",
+    "Proje çalışması (Görev netleştirme)",
+    "Çözüm arama, çözümlerin birleştirilmesi",
+    "Proje çalışması (Şekillendirme tasarımı)",
+    "Uygulamalar"
+   ],
+   "kod": "ETM4101"
+  }
+ ]
+}

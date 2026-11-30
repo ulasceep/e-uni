@@ -1,6 +1,6 @@
 {
  "bolum": "biyomedikal-muhendisligi",
- "okulSayisi": 10,
+ "okulSayisi": 11,
  "kaynaklar": [
   {
    "universite": "Acıbadem Mehmet Ali Aydınlar Üniversitesi",
@@ -43,6 +43,11 @@
    "kaynak": "https://obs.karabuk.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5975"
   },
   {
+   "universite": "Kastamonu Üniversitesi",
+   "program": "Mühendislik ve Mimarlık Fakültesi Dekanlığı - Biyomedikal Mühendisliği Bölümü / Biyomedikal Mühendisliği",
+   "kaynak": "https://ubys.kastamonu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
    "universite": "Yıldız Teknik Üniversitesi",
    "program": "Biyomedikal Mühendisliği (İngilizce)",
    "kaynak": "https://obs.yildiz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=7"
@@ -56,10 +61,22 @@
  "dersler": [
   {
    "ortak": "fizik-1",
-   "okul": 9
+   "okul": 10
   },
   {
    "ortak": "ataturk-ilkeleri-2",
+   "okul": 10
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 10
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 10
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
    "okul": 9
   },
   {
@@ -67,32 +84,20 @@
    "okul": 9
   },
   {
-   "ortak": "matematik-1",
-   "okul": 9
-  },
-  {
-   "ortak": "matematik-2",
-   "okul": 9
-  },
-  {
-   "ortak": "ataturk-ilkeleri-1",
+   "ortak": "turk-dili-1",
    "okul": 8
   },
   {
-   "ortak": "turk-dili-1",
+   "ortak": "turk-dili-2",
    "okul": 7
   },
   {
-   "ortak": "turk-dili-2",
-   "okul": 6
-  },
-  {
-   "id": "biyomedikal-muhendisligi-genel-kimya",
+   "id": "biyomedikal-muhendisligi-genel-kimya-1",
    "ad": "Genel Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.89,
+   "okul": 10,
+   "zorunluOrani": 0.9,
    "konuBasliklari": [
     "Genel Bilgilendirme, Maddenin Özellikleri ve Ölçümü",
     "Madde ve Ölçüm",
@@ -116,7 +121,7 @@
    "ad": "Biyomedikal Mühendisliğine Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Canlı Kimyası",
@@ -141,7 +146,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 9,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Vektörler",
@@ -187,6 +192,30 @@
    "kod": "BME1202"
   },
   {
+   "id": "biyomedikal-muhendisligi-tibbi-biyoloji",
+   "ad": "Tıbbi Biyoloji",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hücre yapısı ve hücrenin temel özellikleri",
+    "Prokaryotik ve ökaryotik hücreler",
+    "Laboratuvar çalışmaları",
+    "Hücre zarı",
+    "Laboratuvar teçhizatları",
+    "Hücre zarından madde taşınması",
+    "Mitoz ve mayoz bölünme",
+    "Protein sentezi",
+    "Golgi aygıtı ve lizozom",
+    "Mikroskoplar ve uygulamaları",
+    "Mitokondri ve peroksizom",
+    "Endoplazmik retikulum",
+    "Mendel genetiği, gen kavramı, resesif kalıtılan hastalıklar ve genetik testler"
+   ],
+   "kod": "BME1203"
+  },
+  {
    "id": "biyomedikal-muhendisligi-malzeme-bilimi",
    "ad": "Malzeme Bilimi",
    "sinif": 1,
@@ -209,7 +238,7 @@
     "Biyomalzeme, Biyouyumluluk, Biyobozunurluk (Uygulama: Soru Çözümü)",
     "Malzemelerde Korozyon ve Önlenmesi (Uygulama: Laboratuvar Çalışması)"
    ],
-   "kod": "BME1203"
+   "kod": "BME1204"
   },
   {
    "id": "biyomedikal-muhendisligi-is-sagligi-ve-guvenligi-1",
@@ -262,12 +291,12 @@
    "kod": "BME2102"
   },
   {
-   "id": "biyomedikal-muhendisligi-diferansiyel-denklemler",
+   "id": "biyomedikal-muhendisligi-diferansiyel-denklemler-1",
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.88,
+   "okul": 9,
+   "zorunluOrani": 0.89,
    "konuBasliklari": [
     "Normlu Uzaylarda Diferansiyelin Tanımı",
     "Birinci Mertebeden Denklemler: Doğrusal ve Doğrusal Olmayan",
@@ -285,31 +314,6 @@
     "Diferansiyel Denklemlere Dönüşüm Uygulaması"
    ],
    "kod": "BME2103"
-  },
-  {
-   "id": "biyomedikal-muhendisligi-biyofizik",
-   "ad": "Biyofizik",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.2,
-   "konuBasliklari": [
-    "Tıpta kullanılan Birimle vücut sıvılar ölçümü",
-    "Biyoenerji ve Metabolizma",
-    "Hücre membranı moleküler ve biyofiziksel özellikleri",
-    "Maddenin fiziksel özellikleri",
-    "Elektrik; elektrostatik",
-    "Manyetizma; Elektromanyetik dalgalar",
-    "Hücre zarında biyofiziksel olaylar",
-    "Aksiyon potansiyeli",
-    "Yon Kanalları",
-    "Kanal Kinetiği",
-    "Kasta Biyoelektrik olaylar",
-    "Biyomekanik ve biyoenerjetik olaylar",
-    "Sinir liflerinin özellikleri",
-    "Sinir kas kavşağı"
-   ],
-   "kod": "BME2104"
   },
   {
    "id": "biyomedikal-muhendisligi-insan-anatomisi-ve-fizyolojisi",
@@ -334,7 +338,7 @@
     "Sinir sistemi anatomisi ve fizyolojisi",
     "Duyu Organları"
    ],
-   "kod": "BME2105"
+   "kod": "BME2104"
   },
   {
    "id": "biyomedikal-muhendisligi-teknik-resim",
@@ -359,7 +363,7 @@
     "Application",
     "Bilgisayar ortamında kesit resimlerinin oluşturulması ve düzenlenmes"
    ],
-   "kod": "BME2106"
+   "kod": "BME2105"
   },
   {
    "id": "biyomedikal-muhendisligi-muhendislik-matematigi",
@@ -384,7 +388,7 @@
     "Fourier dönüşümü: dualite, konvolüsyon, devre uygulamaları, Parseval Teoremi",
     "Genel tekrar"
    ],
-   "kod": "BME2107"
+   "kod": "BME2106"
   },
   {
    "id": "biyomedikal-muhendisligi-insan-anatomisi-1",
@@ -408,7 +412,32 @@
     "Gövde Kasları ve Fonksiyonları",
     "Karın Kasları ile Diyafram ve Fonksiyonları"
    ],
-   "kod": "BME2108"
+   "kod": "BME2107"
+  },
+  {
+   "id": "biyomedikal-muhendisligi-biyokimya",
+   "ad": "Biyokimya",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.62,
+   "konuBasliklari": [
+    "Canlılık Kavramı ve Biyokimya",
+    "Su, pH ve Tampon Sistemler",
+    "Karbonhidratlar",
+    "Lipitler",
+    "Amino Asitler ve Protein Yapısı",
+    "Protein Fonksiyonları ve Enzimler",
+    "Enzim Kinetiği ve Enzim İnhibisyonu",
+    "Nükleik Asitler (DNA ve RNA)",
+    "Genetik Bilginin Akışı (Replikasyon, Transkripsiyon, Translasyon)",
+    "Karbonhidrat Metabolizması",
+    "Lipit ve Protein Metabolizması",
+    "Hücresel Enerji ve Elektron Taşıma",
+    "Biyokimyanın Biyomedikal Uygulamaları (Biyosensörler, tanı kitleri ve biyokimyasal testler...)",
+    "Öğrenci proje/ödev sunumları"
+   ],
+   "kod": "BME2201"
   },
   {
    "id": "biyomedikal-muhendisligi-is-sagligi-ve-guvenligi-2",
@@ -433,7 +462,57 @@
     "Elektrikle Çalışmalarda İş Sağlığı ve Güvenliği",
     "Genel Değerlendirme"
    ],
-   "kod": "BME2201"
+   "kod": "BME2202"
+  },
+  {
+   "id": "biyomedikal-muhendisligi-biyofizik",
+   "ad": "Biyofizik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Tıpta kullanılan Birimle vücut sıvılar ölçümü",
+    "Biyoenerji ve Metabolizma",
+    "Hücre membranı moleküler ve biyofiziksel özellikleri",
+    "Maddenin fiziksel özellikleri",
+    "Elektrik; elektrostatik",
+    "Manyetizma; Elektromanyetik dalgalar",
+    "Hücre zarında biyofiziksel olaylar",
+    "Aksiyon potansiyeli",
+    "Yon Kanalları",
+    "Kanal Kinetiği",
+    "Kasta Biyoelektrik olaylar",
+    "Biyomekanik ve biyoenerjetik olaylar",
+    "Sinir liflerinin özellikleri",
+    "Sinir kas kavşağı"
+   ],
+   "kod": "BME2203"
+  },
+  {
+   "id": "biyomedikal-muhendisligi-elektronik-1",
+   "ad": "Elektronik I",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş ve Ders Konularının Tanıtımı",
+    "Yarıiletken Malzemeler Diyotlar",
+    "Diyot Uygulamaları 1",
+    "Diyot Uygulamaları 2",
+    "Bipolar Jonksiyonlu Transistorlar (BJTler)",
+    "BJTlerin DC Kutuplanması 1",
+    "BJTlerin DC Kutuplanması 2",
+    "BJTlerin DC Kutuplanması 3",
+    "Alan Etkili Transistorlar (FETler) - 1",
+    "Alan Etkili Transistorlar (FETler) - 2",
+    "FETlerin DC Kutuplanması 1",
+    "FETlerin DC Kutuplanması 2",
+    "FETlerin DC Kutuplanması 3",
+    "Çok Katlı Kuvvetlendiriciler"
+   ],
+   "kod": "BME2204"
   },
   {
    "id": "biyomedikal-muhendisligi-biyomekanik-1",
@@ -457,7 +536,7 @@
     "Biyomekanik Hareket Sinerjileri",
     "Proje sunumları / Veri Analizi ve Sonuçlandırma"
    ],
-   "kod": "BME2202"
+   "kod": "BME2205"
   },
   {
    "id": "biyomedikal-muhendisligi-bilgisayar-destekli-tasarim",
@@ -482,7 +561,7 @@
     "Yüzey Modellemeye Giriş",
     "Örnek Uygulamalar"
    ],
-   "kod": "BME2203"
+   "kod": "BME2206"
   },
   {
    "id": "biyomedikal-muhendisligi-olasilik-ve-istatistik",
@@ -507,32 +586,56 @@
     "Ki kare analizi",
     "Korelasyon Analizi ve Regresyon Analizi"
    ],
-   "kod": "BME2204"
+   "kod": "BME2207"
   },
   {
-   "id": "biyomedikal-muhendisligi-elektronik-1",
-   "ad": "Elektronik I",
+   "id": "biyomedikal-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 5,
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Giriş Mikroskobik ve Makroskobik Tanım, Termodinamiğin İçeriği, Termodinamiğin Önemi",
+    "Sıcaklık ve Termodinamiğin Sıfırıncı Yasası Sıcaklık Kavramı, Sıcaklığın Ölçülmesi, İdeal Gaz Sıcaklığı",
+    "Basit Termodinamik Sistemler Denge, Durum Denklemi, Diferansiyel İlişkiler",
+    "İş Kavramı, Yarı-Durağan Denge, Örnek Sistemler",
+    "Isı ve Termodinamiğin Birinci Yasası İş ve Isı, Adyabatik İş, İç Enerji ve Isı Kapasitesi",
+    "Gazların Kinetik Teorisi Bir ideal Gazın Moleküler Modeli, İdeal Gazda Adyabatik İşlemler, Eşbölüşüm Teoremi",
+    "Boltzman Dağılım Yasası, Moleküler Hız Dağılımı, Ortalama Serbest Yol",
+    "Termodinamiğin İkinci Yasası Çevrimler",
+    "Mutlak Sıfır ve Termodinamik Sıcaklık Ölçeği, Entropi ve İkinci Yasa Entropi ve Tersinmezlik",
+    "Mikroskobik Ölçüde Entropi , Termodinamik Potansiyeller Serbest Enerjiler Maxwell Denklemleri",
+    "Açık Sistemler ve Faz Karalılığı Saf Sistemin Faz Şemaları",
+    "Faz Geçişleri, Clausius-Clapeyron Denklemi",
+    "Faz Kararlılığı, Kimyasal Potansiyel"
+   ],
+   "kod": "BME2208"
+  },
+  {
+   "id": "biyomedikal-muhendisligi-elektronik-2",
+   "ad": "Elektronik II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Giriş ve Ders Konularının Tanıtımı",
-    "Yarıiletken Malzemeler Diyotlar",
-    "Diyot Uygulamaları 1",
-    "Diyot Uygulamaları 2",
-    "Bipolar Jonksiyonlu Transistorlar (BJTler)",
-    "BJTlerin DC Kutuplanması 1",
-    "BJTlerin DC Kutuplanması 2",
-    "BJTlerin DC Kutuplanması 3",
-    "Alan Etkili Transistorlar (FETler) - 1",
-    "Alan Etkili Transistorlar (FETler) - 2",
-    "FETlerin DC Kutuplanması 1",
-    "FETlerin DC Kutuplanması 2",
-    "FETlerin DC Kutuplanması 3",
-    "Çok Katlı Kuvvetlendiriciler"
+    "Ortak baz, kollektör ve emetör yükselteçleri",
+    "Ortak gate, drain ve source yükselteçleri",
+    "BJT'li fark amplifikatör devresi",
+    "MOSFET ile fark amplifikatör devresi",
+    "Akım aynası devreleri",
+    "Doğrusal ve doğrusal olmayan işlem yükselteçlerinin uygulamaları",
+    "Doğrusal ve doğrusal olmayan işlem yükselteçlerinin uygulamaları",
+    "Güç amplifikatörleri",
+    "Gerilim Serisi Geri Besleme devresi",
+    "Gerilim-Şönt Geri Besleme devresi",
+    "Akım Serisi Geri Besleme devresi",
+    "Akım-Şönt Geri Besleme devresi",
+    "RTL devre tasarımı",
+    "TTL devre tasarımı"
    ],
-   "kod": "BME2205"
+   "kod": "BME2209"
   },
   {
    "id": "biyomedikal-muhendisligi-muhendislik-etigi",
@@ -557,7 +660,7 @@
     "Mühendislik Çözümlerinin Hukuki Sonuçları",
     "Genel Tartışma"
    ],
-   "kod": "BME2206"
+   "kod": "BME2210"
   },
   {
    "id": "biyomedikal-muhendisligi-sayisal-devreler",
@@ -582,7 +685,7 @@
     "Sayısal Tümdevreler",
     "CAD Deney ve Uygulamaları"
    ],
-   "kod": "BME2207"
+   "kod": "BME2211"
   },
   {
    "id": "biyomedikal-muhendisligi-sayisal-analiz",
@@ -607,31 +710,7 @@
     "Euler Metodu",
     "Runge-Kutta Yöntemleri, Çok Adımlı Yöntemler"
    ],
-   "kod": "BME2208"
-  },
-  {
-   "id": "biyomedikal-muhendisligi-termodinamik",
-   "ad": "Termodinamik",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 0.67,
-   "konuBasliklari": [
-    "Giriş Mikroskobik ve Makroskobik Tanım, Termodinamiğin İçeriği, Termodinamiğin Önemi",
-    "Sıcaklık ve Termodinamiğin Sıfırıncı Yasası Sıcaklık Kavramı, Sıcaklığın Ölçülmesi, İdeal Gaz Sıcaklığı",
-    "Basit Termodinamik Sistemler Denge, Durum Denklemi, Diferansiyel İlişkiler",
-    "İş Kavramı, Yarı-Durağan Denge, Örnek Sistemler",
-    "Isı ve Termodinamiğin Birinci Yasası İş ve Isı, Adyabatik İş, İç Enerji ve Isı Kapasitesi",
-    "Gazların Kinetik Teorisi Bir ideal Gazın Moleküler Modeli, İdeal Gazda Adyabatik İşlemler, Eşbölüşüm Teoremi",
-    "Boltzman Dağılım Yasası, Moleküler Hız Dağılımı, Ortalama Serbest Yol",
-    "Termodinamiğin İkinci Yasası Çevrimler",
-    "Mutlak Sıfır ve Termodinamik Sıcaklık Ölçeği, Entropi ve İkinci Yasa Entropi ve Tersinmezlik",
-    "Mikroskobik Ölçüde Entropi , Termodinamik Potansiyeller Serbest Enerjiler Maxwell Denklemleri",
-    "Açık Sistemler ve Faz Karalılığı Saf Sistemin Faz Şemaları",
-    "Faz Geçişleri, Clausius-Clapeyron Denklemi",
-    "Faz Kararlılığı, Kimyasal Potansiyel"
-   ],
-   "kod": "BME2209"
+   "kod": "BME2212"
   },
   {
    "id": "biyomedikal-muhendisligi-elektronik-devreler-1",
@@ -656,7 +735,7 @@
     "SCR ve Dört Bölgeli Diyotlar",
     "Diyak, Triyak ve IGBT´ler"
    ],
-   "kod": "BME2210"
+   "kod": "BME2213"
   },
   {
    "id": "biyomedikal-muhendisligi-insan-fizyolojisi-1",
@@ -680,15 +759,15 @@
     "Kan ve Egzersiz",
     "Hormonal Sistem ve Egzersiz"
    ],
-   "kod": "BME2211"
+   "kod": "BME2214"
   },
   {
    "id": "biyomedikal-muhendisligi-sinyaller-ve-sistemler",
    "ad": "Sinyaller ve Sistemler",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 10,
-   "zorunluOrani": 0.9,
+   "okul": 11,
+   "zorunluOrani": 0.91,
    "konuBasliklari": [
     "Sinyallerin sınıflandırılması, Temel işaretler",
     "Sistemlerin özellikleri",
@@ -733,27 +812,26 @@
    "kod": "BME3102"
   },
   {
-   "id": "biyomedikal-muhendisligi-biyokimya",
-   "ad": "Biyokimya",
+   "id": "biyomedikal-muhendisligi-girisimcilik",
+   "ad": "Girişimcilik",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.57,
+   "okul": 5,
+   "zorunluOrani": 0.4,
    "konuBasliklari": [
-    "Canlılık Kavramı ve Biyokimya",
-    "Su, pH ve Tampon Sistemler",
-    "Karbonhidratlar",
-    "Lipitler",
-    "Amino Asitler ve Protein Yapısı",
-    "Protein Fonksiyonları ve Enzimler",
-    "Enzim Kinetiği ve Enzim İnhibisyonu",
-    "Nükleik Asitler (DNA ve RNA)",
-    "Genetik Bilginin Akışı (Replikasyon, Transkripsiyon, Translasyon)",
-    "Karbonhidrat Metabolizması",
-    "Lipit ve Protein Metabolizması",
-    "Hücresel Enerji ve Elektron Taşıma",
-    "Biyokimyanın Biyomedikal Uygulamaları (Biyosensörler, tanı kitleri ve biyokimyasal testler...)",
-    "Öğrenci proje/ödev sunumları"
+    "Girişimcilik özelliğinin sınanması",
+    "İş fikri nasıl bulunur?İş fikri geliştirme ve yaratıcılık egzersizleri ile sorumlu girişimcilik kavramı ve",
+    "İş fikri geliştirme ve yaratıcılık egzersizleri ile sorumlu girişimcilik kavramı ve tecrübe paylaşımı",
+    "Rakip değerlendirmesi- Swot analizi",
+    "Müşteri personaları ve müşteri haritaları oluşturmak.Problem çözme yöntemleri",
+    "İş modeline yönelik atölye çalışmaları.Kanvas iş modeli uygulama çalışması",
+    "İş Planı Kavramı ve Öğeleri: Pazar araştırma",
+    "İş Planı Kavramı ve Öğeleri: Pazarlama planı",
+    "İş Planı Kavramı ve Öğeleri: Üretim planı, yönetim planı",
+    "İş Planı Kavramı ve Öğeleri: Finansal plan Kaynağın Sunumu",
+    "İş planı nasıl hazırlanır?",
+    "İş planına yönelik atölye çalışmaları (Destekler)- Kuluçka Merkez ziyareti",
+    "Girişimcilik Dersinin Değerlendirilmesi ve Beyin Fırtınası"
    ],
    "kod": "BME3103"
   },
@@ -762,8 +840,8 @@
    "ad": "Mikroişlemciler",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 0.75,
+   "okul": 5,
+   "zorunluOrani": 0.8,
    "konuBasliklari": [
     "Intel 8086 ve 286 mimarisi ve iç yapısı",
     "Giriş-Çıkış birimlerinin programlanması",
@@ -833,37 +911,86 @@
    "kod": "BME3106"
   },
   {
-   "id": "biyomedikal-muhendisligi-elektronik-2",
-   "ad": "Elektronik II",
+   "id": "biyomedikal-muhendisligi-biyoistatistik",
+   "ad": "Biyoistatistik",
    "sinif": 3,
    "donem": "Güz",
    "okul": 3,
-   "zorunluOrani": 1.0,
+   "zorunluOrani": 0.67,
    "konuBasliklari": [
-    "Ortak baz, kollektör ve emetör yükselteçleri",
-    "Ortak gate, drain ve source yükselteçleri",
-    "BJT'li fark amplifikatör devresi",
-    "MOSFET ile fark amplifikatör devresi",
-    "Akım aynası devreleri",
-    "Doğrusal ve doğrusal olmayan işlem yükselteçlerinin uygulamaları",
-    "Doğrusal ve doğrusal olmayan işlem yükselteçlerinin uygulamaları",
-    "Güç amplifikatörleri",
-    "Gerilim Serisi Geri Besleme devresi",
-    "Gerilim-Şönt Geri Besleme devresi",
-    "Akım Serisi Geri Besleme devresi",
-    "Akım-Şönt Geri Besleme devresi",
-    "RTL devre tasarımı",
-    "TTL devre tasarımı"
+    "Biyoistatistiğe giriş ve biyomedikal araştırmalarda veri türleri",
+    "Tanımlayıcı istatistikler, olasılık kavramı ve olasılık dağılımları",
+    "Örnekleme, tahmin yöntemleri ve hipotez testlerine giriş",
+    "Parametrik ve parametrik olmayan testler",
+    "Korelasyon analizi ve basit regresyon analizi",
+    "Çoklu regresyon analizi",
+    "Lojistik regresyon analizi",
+    "Varyans analizi ve kovaryans analizi",
+    "Varyans-kovaryans matrisi ve çok değişkenli veri yapıları",
+    "Temel bileşenler analizi",
+    "Faktör analizi",
+    "Diskriminant analizi",
+    "Epidemiyolojik çalışmalarda tasarım ve analiz teknikleri",
+    "SPSS uygulamaları ve genel değerlendirme"
    ],
    "kod": "BME3107"
+  },
+  {
+   "id": "biyomedikal-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Giriş ve Temel Kavramlar",
+    "Giriş ve Temel Kavramlar",
+    "Giriş ve Temel Kavramlar",
+    "Akışkanların Özellikleri",
+    "Akışkanların Özellikleri",
+    "Basınç ve Akışkan Statiği",
+    "Basınç ve Akışkan Statiği",
+    "Problem Çözümü",
+    "Basınç ve Akışkan Statiği",
+    "Akışkan Kinematiği",
+    "Akışkan Kinematiği",
+    "Kütle Bernoulli ve Enerji Denklemleri",
+    "Kütle Bernoulli ve Enerji Denklemleri"
+   ],
+   "kod": "BME3108"
+  },
+  {
+   "id": "biyomedikal-muhendisligi-biyosensorler",
+   "ad": "Biyosensörler",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.25,
+   "konuBasliklari": [
+    "Biyosensörlerin Tanımı",
+    "Biyosensörlerin Sınıflandırılması",
+    "Biyolojik Algılama Elemanları",
+    "Biyoreseptör Çeşitleri",
+    "Biyoreseptör Çeşitleri",
+    "Biyolojik Algılama Elemanlarının immobilizasyonu",
+    "Transdüserlerin fonksiyon ve yapıları",
+    "Biyosensörlerin İmalatı",
+    "Elektrokimyasal Biyosensörler",
+    "Optik Biyosensörler",
+    "Nanobiyosensörler",
+    "Metabolizma Sensörleri",
+    "Affinite Biyosensörleri",
+    "Biyosensörlerin Uygulamaları Alanları"
+   ],
+   "kod": "BME3201"
   },
   {
    "id": "biyomedikal-muhendisligi-tibbi-goruntuleme-sistemleri-1",
    "ad": "Medikal Görüntüleme",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.71,
+   "okul": 8,
+   "zorunluOrani": 0.75,
    "konuBasliklari": [
     "Tıbbi Görüntülemeye Giriş: Tarih, Fizik ve Modaliteler",
     "Sinyal ve Sistemlerin Gözden Geçirilmesi",
@@ -880,14 +1007,14 @@
     "Manyetik Rezonans Görüntüleme",
     "Difüzyon Manyetik Rezonans Görüntüleme"
    ],
-   "kod": "BME3201"
+   "kod": "BME3202"
   },
   {
    "id": "biyomedikal-muhendisligi-biyomedikal-enstrumantasyon-1",
    "ad": "Biyomedikal Enstrümantasyon",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 6,
+   "okul": 7,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Biyomedikal Enstrümantasyon Tanımı",
@@ -904,30 +1031,6 @@
     "Hemodiyaliz, Odyometre",
     "Hasta Başı Monitör, Pulse Oksimetre ve Defibrilatör Cihazı",
     "Filtre Tasarımı"
-   ],
-   "kod": "BME3202"
-  },
-  {
-   "id": "biyomedikal-muhendisligi-girisimcilik",
-   "ad": "Girişimcilik",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.25,
-   "konuBasliklari": [
-    "Girişimcilik özelliğinin sınanması",
-    "İş fikri nasıl bulunur?İş fikri geliştirme ve yaratıcılık egzersizleri ile sorumlu girişimcilik kavramı ve",
-    "İş fikri geliştirme ve yaratıcılık egzersizleri ile sorumlu girişimcilik kavramı ve tecrübe paylaşımı",
-    "Rakip değerlendirmesi- Swot analizi",
-    "Müşteri personaları ve müşteri haritaları oluşturmak.Problem çözme yöntemleri",
-    "İş modeline yönelik atölye çalışmaları.Kanvas iş modeli uygulama çalışması",
-    "İş Planı Kavramı ve Öğeleri: Pazar araştırma",
-    "İş Planı Kavramı ve Öğeleri: Pazarlama planı",
-    "İş Planı Kavramı ve Öğeleri: Üretim planı, yönetim planı",
-    "İş Planı Kavramı ve Öğeleri: Finansal plan Kaynağın Sunumu",
-    "İş planı nasıl hazırlanır?",
-    "İş planına yönelik atölye çalışmaları (Destekler)- Kuluçka Merkez ziyareti",
-    "Girişimcilik Dersinin Değerlendirilmesi ve Beyin Fırtınası"
    ],
    "kod": "BME3203"
   },
@@ -981,6 +1084,31 @@
    "kod": "BME3205"
   },
   {
+   "id": "biyomedikal-muhendisligi-biyoelektromanyetizma",
+   "ad": "Biyoelektromanyetizma",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Vektör Analizi",
+    "Elektrik kaynakları ve elektrik ve manyetik alanlar",
+    "Membran biyofiziğine giriş",
+    "Sinir hücreleri ve aksiyon potansiyelleri",
+    "Hodgkin-Huxley nöron modeli",
+    "Membran potansiyel dinamiklerinin bilgisayar benzetim yaklaşımları",
+    "Membran potansiyel dinamiklerinin bilgisayar benzetim yaklaşımları",
+    "Hacim kaynakları ve hacim iletken alanları",
+    "Bir hacim iletkeni olarak insan vücudu",
+    "Hacim kaynakları ve hacim iletkenlerinin analiz yöntemleri",
+    "Hücre dışı alanlar",
+    "EKG ileri yön problemi",
+    "Biyomanyetik ölçümler",
+    "Biyomanyetik ölçümler (devam)"
+   ],
+   "kod": "BME3206"
+  },
+  {
    "id": "biyomedikal-muhendisligi-biyoakiskanlar-mekanigi",
    "ad": "Biyoakışkanlar Mekaniği",
    "sinif": 3,
@@ -1003,7 +1131,7 @@
     "Göz İçi Sıvı Akışı ve böbrekteki akış",
     "Mikroakışkan sistemler ve tıbbi teşhiste kullanımı"
    ],
-   "kod": "BME3206"
+   "kod": "BME3207"
   },
   {
    "id": "biyomedikal-muhendisligi-biyopolimerler",
@@ -1028,32 +1156,7 @@
     "Biyopolimerlerin tıpta uygulamaları (ilaç salınım sistemleri vb.)",
     "Biyopolimerlerin tıpta uygulamaları (ilaç salınım sistemleri vb.)"
    ],
-   "kod": "BME3207"
-  },
-  {
-   "id": "biyomedikal-muhendisligi-biyosensorler",
-   "ad": "Biyosensörler",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.14,
-   "konuBasliklari": [
-    "Biyosensörlerin Tanımı",
-    "Biyosensörlerin Sınıflandırılması",
-    "Biyolojik Algılama Elemanları",
-    "Biyoreseptör Çeşitleri",
-    "Biyoreseptör Çeşitleri",
-    "Biyolojik Algılama Elemanlarının immobilizasyonu",
-    "Transdüserlerin fonksiyon ve yapıları",
-    "Biyosensörlerin İmalatı",
-    "Elektrokimyasal Biyosensörler",
-    "Optik Biyosensörler",
-    "Nanobiyosensörler",
-    "Metabolizma Sensörleri",
-    "Affinite Biyosensörleri",
-    "Biyosensörlerin Uygulamaları Alanları"
-   ],
-   "kod": "BME4101"
+   "kod": "BME3208"
   },
   {
    "id": "biyomedikal-muhendisligi-biyomedikal-sinyal-isleme",
@@ -1078,7 +1181,7 @@
     "Biyomedikal İşaretlerin yazılım paketleriyle analiz örnekleri",
     "Ders konuların genel tekrarı ve değerlendirilmesi"
    ],
-   "kod": "BME4102"
+   "kod": "BME4101"
   },
   {
    "id": "biyomedikal-muhendisligi-biyoinformatige-giris",
@@ -1103,7 +1206,7 @@
     "Moleküler Filogeni -1",
     "Moleküler Filogeni -2"
    ],
-   "kod": "BME4103"
+   "kod": "BME4102"
   },
   {
    "id": "biyomedikal-muhendisligi-goruntu-isleme",
@@ -1128,7 +1231,7 @@
     "Renkli Görüntü İşleme",
     "Nesne Tanıma"
    ],
-   "kod": "BME4104"
+   "kod": "BME4103"
   },
   {
    "id": "biyomedikal-muhendisligi-fizyolojik-kontrol-sistemleri",
@@ -1153,7 +1256,7 @@
     "Problem çözümü",
     "Problem çözümü"
    ],
-   "kod": "BME4105"
+   "kod": "BME4104"
   },
   {
    "id": "biyomedikal-muhendisligi-lazer-doku-etkilesimleri",
@@ -1178,7 +1281,7 @@
     "Lazerin Biyomedikal Uygulamaları-2",
     "Lazer Güvenliği"
    ],
-   "kod": "BME4106"
+   "kod": "BME4105"
   },
   {
    "id": "biyomedikal-muhendisligi-biyomedikal-optik",
@@ -1203,7 +1306,7 @@
     "Işığın tanısal uygulamaları: fotokimyasal",
     "Işığın tanısal uygulamaları: fotobiyolojik"
    ],
-   "kod": "BME4107"
+   "kod": "BME4106"
   },
   {
    "id": "biyomedikal-muhendisligi-muhendislik-ekonomisi",

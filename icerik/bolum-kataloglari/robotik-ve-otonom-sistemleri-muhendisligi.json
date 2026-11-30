@@ -1,0 +1,197 @@
+{
+ "bolum": "robotik-ve-otonom-sistemleri-muhendisligi",
+ "okulSayisi": 1,
+ "kaynaklar": [
+  {
+   "universite": "Fatih Sultan Mehmet Vakıf Üniversitesi",
+   "program": "Robotik ve Otonom Sistemleri Mühendisliği",
+   "kaynak": "https://obs.fsm.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=6307"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "fizik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 1
+  },
+  {
+   "ortak": "lineer-cebir",
+   "okul": 1
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-ortak-zorunlu-ders",
+   "ad": "Ortak Zorunlu Ders",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ROS1101"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-turk-dili-ve-kulturu-1",
+   "ad": "Türk Dili ve Kültürü I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Dil-kültür ilişkisi",
+    "Dillerin sınıflandırılması",
+    "Ural-Altay dil grubunun özellikleri",
+    "Türkçe’nin ses bilgisi",
+    "Türkçe’de sözcük yapısı (Yapım ekleri-Çekim ekleri)",
+    "Türkçe’de sözcük türleri ve cümledeki görevleri",
+    "Türkçe’de cümle yapısı ve özellikleri",
+    "İmla kuralları ve noktalama bilgisi",
+    "Metin üzerinde imla-noktalama uygulamaları",
+    "Anlatım bozuklukları",
+    "Bir bilim dili olarak Türkçe",
+    "Edebi metinlerde dilin özelliklerinin incelenmesi",
+    "Edebi metinlerde dilin özelliklerinin incelenmesi",
+    "Atatürk’ün Türk Dili’nin gelişmesine katkıları"
+   ],
+   "kod": "ROS1102"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-turk-dili-ve-kulturu-2",
+   "ad": "Türk Dili ve Kültürü II",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Kompozisyon yazma planı",
+    "İmla ve noktalama kuralları",
+    "Anlatım bozuklukları",
+    "Anlatım biçimleri",
+    "Cümle analizleri",
+    "Metin analizleri",
+    "Kompozisyon uygulamaları",
+    "Sözlü kompozisyon türleri",
+    "Yazılı kompozisyon türleri",
+    "Bilimsel yazının özellikleri",
+    "Bilimsel yazı yazma teknikleri",
+    "Edebi metinlerin özellikleri",
+    "Türk ve Dünya edebiyatından metin örnekleri",
+    "Türk ve Dünya edebiyatından metin örnekleri"
+   ],
+   "kod": "ROS1103"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-robotik-ve-otonom-sistemleri-muhendisligine-giris",
+   "ad": "Robotik ve Otonom Sistemleri Mühendisliğine Giriş I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Robotik ve Otonom Sistemleri Mühendisliğine Giriş",
+    "Robotların Tarihsel Gelişimi ve Kullanım Alanları",
+    "Robotik Sistemlerin Temel Bileşenleri",
+    "Sensörler ve Aktüatörler",
+    "Temel Elektronik ve Mekanik Sistemler",
+    "Kontrol Sistemlerine Giriş",
+    "Yapay Zekâ ve Otonom Karar Verme",
+    "Endüstriyel Robotlar",
+    "Mobil Robotlar ve Otonom Araçlar",
+    "İnsansız Hava Araçları (İHA)",
+    "Robot Programlamaya Giriş",
+    "Robotikte Güvenlik ve Etik",
+    "Güncel Robotik Teknolojileri ve Gelecek Trendleri",
+    "Genel Tekrar"
+   ],
+   "kod": "ROS1104"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-bilgisayar-programlama-1",
+   "ad": "Bilgisayar Programlama I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Algoritma tanımı, problem çözme metotları ve akış diyagramları",
+    "Programlama dillerinin temel kavramları, Java'ya giriş, derleyiciler, yazılım geliştirme ortamları",
+    "Temel Programlama",
+    "Değişken atamaları, operatörler",
+    "Veri tipleri, aritmetik ifadeler",
+    "Şart ve döngü yapıları",
+    "Metodun tanımı ve çağrılması",
+    "Değişken geçişleri ve metotların aşırı yüklenmesi",
+    "Java programlamada dizi kavramı",
+    "Java'da çokboyutlu dizi yapıları ve matris işlemleri",
+    "Nesne yönelimli programlamaya giriş",
+    "Sınıf yapısı",
+    "Kalıtım ve çokbiçimlilik",
+    "Öğrenci proje sunumları"
+   ],
+   "kod": "ROS1105"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik Yükleri ve Coulomb Yasası",
+    "Elektrik Alan",
+    "Gauss Yasası",
+    "Elektriksel Potansiyel",
+    "Sığa ve Dielektrikler",
+    "Akım, Direnç ve Elektromotor Kuvvet",
+    "Doğru Akım Devreleri",
+    "Manyetik Kuvvetler",
+    "Manyetik Alan",
+    "Manyetik Alan Kaynakları",
+    "Faraday Yasası",
+    "İndüktans",
+    "Alternatif Akım Devreleri",
+    "Elektromanyetik Dalgalar"
+   ],
+   "kod": "ROS1201"
+  },
+  {
+   "id": "robotik-ve-otonom-sistemleri-muhendisligi-bilgisayar-programlama-2",
+   "ad": "Bilgisayar Programlama II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Fonksiyonlar",
+    "Fonksiyonlar ile İlgili Örnekler",
+    "Diziler",
+    "Diziler ile İlgili Örnekler",
+    "İşaretçiler",
+    "İşaretçiler ile İlgili Örnekler",
+    "C Yapıları (Struct), Birlikler (Union) ve Numaralandırmalar (Enum)",
+    "C ile Bit İşleme Uygulamaları",
+    "C ile Dosya İşleme",
+    "Veri Yapıları",
+    "Mikrodenetleyici Çevre Birimi için Sürücü Geliştirme",
+    "C'de Nesne Yönelimli Programlama ile Sayısal Filtre Uygulaması",
+    "C Programlama Dili İle Kullanıcı Arayüzü İşlemleri",
+    "Karakter Dizini İşleme Uygulamaları ve Matematiksel Fonksiyonlar"
+   ],
+   "kod": "ROS1202"
+  }
+ ]
+}

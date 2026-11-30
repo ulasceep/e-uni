@@ -1,6 +1,6 @@
 {
  "bolum": "kimya-muhendisligi",
- "okulSayisi": 10,
+ "okulSayisi": 17,
  "kaynaklar": [
   {
    "universite": "Afyon Kocatepe Üniversitesi",
@@ -48,6 +48,41 @@
    "kaynak": "https://obs.cumhuriyet.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=116"
   },
   {
+   "universite": "Bolu Abant İzzet Baysal Üniversitesi",
+   "program": "Mühendislik Fakültesi - Kimya Mühendisliği Bölümü Başkanlığı / Kimya Mühendisliği (İngilizce)",
+   "kaynak": "https://ubys.ibu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Çanakkale Onsekiz Mart Üniversitesi",
+   "program": "Mühendislik Fakültesi - Kimya Mühendisliği Bölümü / Lisans - Normal Öğretim",
+   "kaynak": "https://ubys.comu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Çankırı Karatekin Üniversitesi",
+   "program": "Mühendislik Fakültesi - Kimya Mühendisliği Bölümü / Kimya Mühendisliği",
+   "kaynak": "https://ubys.karatekin.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Hitit Üniversitesi",
+   "program": "Mühendislik Fakültesi - Kimya Mühendisliği Bölümü / Kimya Mühendisliği",
+   "kaynak": "https://ubys.hitit.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "İzmir Yüksek Teknoloji Enstitüsü",
+   "program": "Mühendislik Fakültesi Dekanlığı - Kimya Mühendisliği Bölüm Başkanlığı / KİMYA MÜHENDİSLİĞİ ",
+   "kaynak": "https://ubys.iyte.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Munzur Üniversitesi",
+   "program": "Mühendislik Fakültesi Dekanlığı - Kimya Mühendisliği Bölümü / KİMYA MÜHENDİSLİĞİ Birinci Öğretim Lisans Anadal Programı",
+   "kaynak": "https://ubys.munzur.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Ondokuz Mayıs Üniversitesi",
+   "program": "Mühendislik Fakültesi Dekanlığı - Kimya Mühendisliği Bölümü / Kimya Mühendisliği",
+   "kaynak": "https://ubys.omu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
    "universite": "Yıldız Teknik Üniversitesi",
    "program": "Kimya Mühendisliği",
    "kaynak": "https://obs.yildiz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=33"
@@ -56,38 +91,38 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 9
-  },
-  {
-   "ortak": "fizik-1",
-   "okul": 8
+   "okul": 15
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 8
+   "okul": 14
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 8
-  },
-  {
-   "ortak": "matematik-2",
-   "okul": 8
+   "okul": 14
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 8
+   "okul": 14
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 13
   },
   {
    "ortak": "matematik-1",
-   "okul": 7
+   "okul": 12
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 12
   },
   {
    "id": "kimya-muhendisligi-genel-kimya-1",
    "ad": "Genel Kimya I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 16,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimyanın Temelleri",
@@ -112,7 +147,7 @@
    "ad": "Kimya Mühendisliğine Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 15,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimya Mühendisliğinin Tanımı, Tarihsel Gelişimi ve Geleceği",
@@ -137,8 +172,8 @@
    "ad": "Teknik Resim",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 0.75,
+   "okul": 6,
+   "zorunluOrani": 0.83,
    "konuBasliklari": [
     "Teknik resim temel kuralları ve temel çizim kavramları",
     "Teknik resim çizim araç ve gereçlerinin tanıtılması",
@@ -158,36 +193,85 @@
    "kod": "KMM1103"
   },
   {
-   "id": "kimya-muhendisligi-bilgisayar-programlama",
-   "ad": "Bilgisayar Programlama",
+   "id": "kimya-muhendisligi-genel-fizik-1",
+   "ad": "Genel Fizik I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Fizik ve ölçme, SI birim sistemi, boyut analizi",
+    "Vektörler ve vektör işlemleri",
+    "Bir boyutta hareket ve kinematik denklemler",
+    "İki boyutta hareket ve eğik atış hareketi",
+    "Newton’un hareket yasaları",
+    "Newton yasalarının uygulamaları, sürtünme",
+    "Dairesel hareket",
+    "İş ve kinetik enerji",
+    "Potansiyel enerji ve enerjinin korunumu",
+    "Kütle merkezi",
+    "Doğrusal momentum",
+    "Momentumun korunumu ve çarpışmalar",
+    "Katı bir cismin sabit eksen etrafında dönmesi",
+    "Yuvarlanma hareketi ve açısal momentum"
+   ],
+   "kod": "KMM1104"
+  },
+  {
+   "id": "kimya-muhendisligi-temel-bilgi-teknolojileri",
+   "ad": "Temel Bilgi Teknolojileri",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ders tanıtımı, hedefler, ölçme-değerlendirme, dijital etik ve güvenli kullanım",
+    "Bilişim temelleri: donanım–yazılım, bilgisayar türleri, çevre birimleri",
+    "İşletim sistemi mantığı, dosya/klasör yapısı, yedekleme",
+    "İnternet ve ağ temelleri, tarayıcılar, güvenli gezinme",
+    "Arama stratejileri, bilgi doğrulama, e-posta kuralları",
+    "Bulut depolama ve ortak çalışma (Drive/OneDrive vb.), paylaşım izinleri",
+    "Kelime işlemci (Word): biçimlendirme, tablo, görsel, sayfa düzeni",
+    "Kelime işlemci (Word): biçimlendirme, tablo, görsel, sayfa düzeni",
+    "Elektronik tablo (Excel): arayüz, veri girişi, temel işlemler",
+    "Excel: temel fonksiyonlar (TOPLA, ORTALAMA, EĞER vb.), mutlak-göreli başvuru",
+    "Excel: grafikler, sıralama-filtreleme, koşullu biçimlendirme",
+    "Sunum (PowerPoint): slayt tasarımı, düzen, görsel okuryazarlık",
+    "PowerPoint: animasyon/geçiş (yerinde), sunum teknikleri, prova"
+   ],
+   "kod": "KMM1105"
+  },
+  {
+   "id": "kimya-muhendisligi-genel-matematik-1",
+   "ad": "Genel Matematik I",
    "sinif": 1,
    "donem": "Güz",
    "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Temel mühendislik problemleri ve kullanılan yazılım ortamlarının tanıtımı; MATLAB ve Simulink",
-    "Genel veri, veri gösterimleri, ve işleme yöntemlerine genel bakış",
-    "Rasgele sayılar, istatistiks",
-    "Optimizasyon ve yöntemleri",
-    "Eğri uydurma, enterpolasyon, ekstrapolasyon ve splineler, kök bulma",
-    "Modelleme için regresyon",
-    "Veri kümeleri üzerine işlemler : sıralama, gruplama, birleştirme algoritmaları (1)",
-    "Veri kümeleri üzerine işlemler : sıralama, gruplama, birleştirme algoritmaları (2)",
-    "MATLAB ile programlama temelleri",
-    "MATLAB kullanıcı arayüzü ile veri işleme, Simulink ve blok programlama",
-    "Diferensiyel denklemler, çözüm yöntemleri",
-    "Bayağı diferansiyel denklemler ve nümerik çözümleme",
-    "Sistem gösterim, modelleme ve temel dönüşümler",
-    "Yaygın test işaretleri, basit işaret işleme, filtreleme, belirsizlik olarak gürültü"
+    "Belirsiz integral kavramı ve uygulamaları",
+    "İntegral alma yöntemleri ve uygulamaları",
+    "Belirli integral kavramı ve uygulamaları",
+    "İntegrallerin türevi ve ortalama değer teoremleri",
+    "Alan hesabı, iki eğri arasında kalan alanın hesabı",
+    "Hacim hesabı, eğri uzunluğu hesabı",
+    "Dönel yüzeylerin alanı, moment ve ağırlık merkezi, bazı limitlerin integral yardımıyla hesabı",
+    "Genelleştirilmiş integraller ve uygulamaları",
+    "Diziler, dizilerin yakınsaklığı Newton yöntemi",
+    "Seriler, pozitif terimli seriler için yakınsaklık testleri",
+    "Alterne seriler, mutlak ve şartlı yakınsaklık",
+    "Kuvvet serileri, Taylor serileri, Fourier serileri",
+    "Çok değişkenli fonksiyonlar, kısmi türevler",
+    "Çok katlı integraller"
    ],
-   "kod": "KMM1104"
+   "kod": "KMM1106"
   },
   {
    "id": "kimya-muhendisligi-genel-kimya-2",
    "ad": "Genel Kimya II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 9,
+   "okul": 16,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimyasal Kinetik",
@@ -212,7 +296,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 7,
+   "okul": 11,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Genel Bilgiler ve Yük Dağılımları",
@@ -233,36 +317,110 @@
    "kod": "KMM1202"
   },
   {
-   "id": "kimya-muhendisligi-malzeme-bilimi",
-   "ad": "Malzeme Bilimi",
+   "id": "kimya-muhendisligi-bilgisayar-programlama",
+   "ad": "Bilgisayar Programlama",
    "sinif": 1,
    "donem": "Bahar",
    "okul": 6,
-   "zorunluOrani": 0.83,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Malzeme bilimine giriş ve malzemelerin sınıflandırılması",
-    "Atomik yapı ve bağ",
-    "Malzemelerde kristal ve amorf yapı",
-    "Kristal Kusurları",
-    "Katılarda difüzyon",
-    "Metallerin Mekanik Özellikleri I",
-    "Metallerin Mekanik Özellikleri II",
-    "Faz Diyagramları",
-    "Demir-Karbon Denge Diyagramları",
-    "Metallerin Isıl İşlemleri",
-    "Demir Esaslı Alaşımlar",
-    "Demir Dışı Alaşımlar",
-    "Malzeme Karakterizasyonu I",
-    "Malzemelerin Korozyonu ve Bozulması"
+    "Temel mühendislik problemleri ve kullanılan yazılım ortamlarının tanıtımı; MATLAB ve Simulink",
+    "Genel veri, veri gösterimleri, ve işleme yöntemlerine genel bakış",
+    "Rasgele sayılar, istatistiks",
+    "Optimizasyon ve yöntemleri",
+    "Eğri uydurma, enterpolasyon, ekstrapolasyon ve splineler, kök bulma",
+    "Modelleme için regresyon",
+    "Veri kümeleri üzerine işlemler : sıralama, gruplama, birleştirme algoritmaları (1)",
+    "Veri kümeleri üzerine işlemler : sıralama, gruplama, birleştirme algoritmaları (2)",
+    "MATLAB ile programlama temelleri",
+    "MATLAB kullanıcı arayüzü ile veri işleme, Simulink ve blok programlama",
+    "Differensiyel denklemler, çözüm yöntemleri",
+    "Bayağı diferansiyel denklemler ve nümerik çözümleme",
+    "Sistem gösterim, modelleme ve temel dönüşümler",
+    "Yaygın test işaretleri, basit işaret işleme, filtreleme, belirsizlik olarak gürültü"
    ],
    "kod": "KMM1203"
+  },
+  {
+   "id": "kimya-muhendisligi-genel-fizik-2",
+   "ad": "Genel Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik Yükü, İletken ve Yalıtkanlar, Coulomb Yasası",
+    "Elektrik Alan / Laboratuvarda Direnç Renk Okuma Ve Ölçmeleri deneyi",
+    "Gauss Yasası",
+    "Elektrik Potansiyel",
+    "Elektrik Potansiyel Sığa, Dielektrikler, Elektrik Enerjisini Depolanması",
+    "Elektrik Akımları, Ohm Yasası ve Tek halkalı DA Devreleri / Laboratuvarda Doğru Akım ve Gerilim Ölçmeleri",
+    "Çok halkalı DA devreleri ve RC Devreleri",
+    "Manyetizma",
+    "Manyetik Alan Kaynakları / Laboratuvarda Kirchoff Yasaları deneyi",
+    "Elektromanyetik İndüksiyon, Faraday Yasası",
+    "İndüktans, Öz İndüksiyon ve Karşılıklı indükleme",
+    "Elektromanyetik Salınımlar / Laboratuvarda Kondansatörün Dolma Ve Boşalması deneyi",
+    "Alternatif Akım Devreleri",
+    "Maxwell Denklemleri, Elektromanyetik Dalgalar"
+   ],
+   "kod": "KMM1204"
+  },
+  {
+   "id": "kimya-muhendisligi-bilgisayar-destekli-teknik-resim",
+   "ad": "Bilgisayar Destekli Teknik Resim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Teknik ve Sanatsal Çizim, Çizim Ekipmanları",
+    "Geometrik çizim, izometrik çizimde yansıtma",
+    "Kesit Alma",
+    "Ölçülendirme",
+    "Teknik Resim-temel komutlar",
+    "Teknik Resim-perspektiften 3 görünüş çıkarma-Örnekler",
+    "B Teknik Resim- örnek çizimler",
+    "Yardımcı Görünüş",
+    "Yüzey İşeleme İşaretleri, Ölçüsel Toleranslandırma",
+    "Geometrik Toleranslar- uygulama",
+    "Katı Modelleme, Solid Works Temelleri-1",
+    "Katı Modelleme, Solid Works Temelleri-2",
+    "Katı Modelleme, Solid Works Temelleri-3",
+    "Montaj Resimleri-Temeller"
+   ],
+   "kod": "KMM1205"
+  },
+  {
+   "id": "kimya-muhendisligi-genel-matematik-2",
+   "ad": "Genel Matematik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Çok Degiskenli Fonksiyonlar",
+    "Kuadratik Yüzeylere Kısa Bir Bakış (duzlem, kure, elipsoid, eliptik paraboloid, silindir, koni)",
+    "Iki ve Üç Degiskenli Fonksiyonlar İçin Zincir Kuralı [Tek ve Iki Bagımsız Degisken Iceren Fonksiyonlar Icin]",
+    "Teget Duzlemler ve Diferansiyeller: Bir Yuzeyin Teget Duzlemi ve Normal Dogrusu",
+    "Katlı Integraller: Dikdortgenler Uzerinde Iki Katlı Integraller, Hacim olarak Iki Katlı Integraller",
+    "Dikdortgen olmayan Sınırlı Bolgeler Uzerinde Iki Katlı Integraller, Hacimler (iki yuzey arasındaki hacim)",
+    "Ortalama Deger Teoremi. Kutupsal Formda Iki Katlı Integraller",
+    "Iki Katlı Integrallerde Degisken Donusumu",
+    "Eğrisel İntegraller: Vektör Alanlarının Eğrisel İntegrali",
+    "Sıkca Rastlanan Limitler, Tekrarlı Tanımlanan Diziler, Sınırlı Monoton Diziler, Monoton Dizi Teoremi",
+    "Küçük Sınav; Harmonik Seri, Karsılastırma Testi, Limit Karsılastırma Testi",
+    "Mutlak ve Sartlı Yakınsaklık",
+    "Taylor Serisinin Uygulamaları: Yaklaşık Değer Hesabı, Limit Hesabı, Elemanter Olmayan Integrallerin Hesabı"
+   ],
+   "kod": "KMM1206"
   },
   {
    "id": "kimya-muhendisligi-diferansiyel-denklemler",
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 13,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, mühendislikte diferensiyel denklemler",
@@ -287,7 +445,7 @@
    "ad": "Analitik Kimya",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 13,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Analitik kimya nedir; Analitik Kimyada Kimyasallar gereçler ve Temel İşlemler, analitik Kimyada Hesaplamalar",
@@ -309,11 +467,11 @@
    "kod": "KMM2102"
   },
   {
-   "id": "kimya-muhendisligi-fizikokimya",
+   "id": "kimya-muhendisligi-fizikokimya-1",
    "ad": "Fizikokimya",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 6,
+   "okul": 12,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Fizikokimyasal Sistemler, Maddenin Halleri, İdeal Gaz Sistemi",
@@ -334,35 +492,134 @@
    "kod": "KMM2103"
   },
   {
-   "id": "kimya-muhendisligi-kutle-ve-enerji-denklikleri-1",
-   "ad": "Kütle ve Enerji Denklikleri",
+   "id": "kimya-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.8,
+   "okul": 11,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Boyutlar, birimler ve çevirme faktörleri;Birimlerin Dönüştürülmesi, sıcaklık, kuvvet, basınç",
-    "Yoğunluk, özgül ağırlık, gazların yoğunluğu, gazların bağıl yoğunluğu",
-    "Özgül hacim, mol kesri ve ağırlık kesri, moleküler hacim",
-    "Boyutlu ve boyutsuz eşitlikler, gaz kanunları",
-    "Kimyasal reaksiyon olmadığı hallerde kütle denkliği",
-    "Kimyasal reaksiyon olduğu hallerde kütle denkliği",
-    "Problem çözümü",
-    "Geri döngü, kimyasal reaksiyonlu sistemlerde geri döngü",
-    "Yanma prosesleri;Yakıt analizine dayanan hesaplar",
-    "Yanma prosesleri;Yakıt analizine dayanan hesaplar",
-    "Serbest oksijen içeren yakıtlar, kükürt içeren yakıtlar",
-    "Baca gazı analizine dayanan hesaplar",
-    "Genel Değerlendirme"
+    "İş Sağlığı ve Güvenliği Kavramı-Tarihçesi-İlkeleri",
+    "İş Sağlığı ve Güvenliği Mevzuatı",
+    "Çalışanların Yasal Hak ve Sorumlulukları",
+    "İşyeri Ortamının Fiziksel Risk Etkenleri",
+    "İşyeri Ortamının Kimyasal Risk Etkenleri",
+    "İşyeri Ortamının Biyolojik Risk Etkenleri",
+    "İşyeri Ortamının Ergonomik Risk Etkenleri",
+    "İşyeri Ortamının Psiko-Sosyal Risk Etkenleri",
+    "İşyeri Ortamının Toz Etkenleri",
+    "Çalışanlarda Risk Grupları",
+    "Risk Yönetimi ve Değerlendirmesi",
+    "Çalışma Ortamı Gözetimi",
+    "Çalışanların Sağlık Gözetimi ve İSG Kurulu",
+    "İSGB - OSGB ve Acil Durum Planları"
    ],
    "kod": "KMM2104"
+  },
+  {
+   "id": "kimya-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 10,
+   "zorunluOrani": 0.9,
+   "konuBasliklari": [
+    "Malzeme bilimine giriş ve malzemelerin sınıflandırılması",
+    "Atomik yapı ve bağ",
+    "Malzemelerde kristal ve amorf yapı",
+    "Kristal Kusurları",
+    "Katılarda difüzyon",
+    "Metallerin Mekanik Özellikleri I",
+    "Metallerin Mekanik Özellikleri II",
+    "Faz Diyagramları",
+    "Demir-Karbon Denge Diyagramları",
+    "Metallerin Isıl İşlemleri",
+    "Demir Esaslı Alaşımlar",
+    "Demir Dışı Alaşımlar",
+    "Malzeme Karakterizasyonu I",
+    "Malzemelerin Korozyonu ve Bozulması"
+   ],
+   "kod": "KMM2105"
+  },
+  {
+   "id": "kimya-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Giriş",
+    "Atomik yapı ve atomlararası bağlar",
+    "Katılarda kristal yapılar",
+    "Katılarda kusurlar",
+    "Yayınma",
+    "Quiz 1",
+    "Metallerin mekanik özellikleri",
+    "Demir-Carbon faz diyağramı",
+    "Karakterizasyon teknikleri (XRD)",
+    "Karakterizasyon teknikleri (XRF, SEM)",
+    "Quiz2",
+    "Korozyon",
+    "Çözümlemeler",
+    "Dönem sonu sınavı"
+   ],
+   "kod": "KMM2106"
+  },
+  {
+   "id": "kimya-muhendisligi-fiziksel-kimya-1",
+   "ad": "Fiziksel Kimya",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, Temel kavramlar, Sistem ve hal değişimleri, Hal değişkenleri arasındaki denklemler",
+    "İdeal gazlar ve karışımları, İdeal gaz yasaları, İdeal gaz karışımları",
+    "Gerçek Gazlar, Moleküllerarası Etkileşimler, Hal Denklemeleri, Virial Eşitlik, van der Waals Denklemleri",
+    "Kinetik Gaz Kuramı, Isınma ısıları, Barometrik dağılım, Maxwell-Boltzman Enerji-Hız Dağılımları",
+    "Termodinamiğe Giriş, 1. Yasa ve Enerjinin Korunumu, İç enerji Fonksiyonu-Cv Isınma Isısı",
+    "Örnek problem çözümü+ Kısa Sınav (Quiz)",
+    "Termodinamiğin 2. Ve 3. Yasası, Entropi Fonksiyonu ve Mutlak Sıcaklık, Tersinir/Tersinmez Sistemler",
+    "Termokimya (İç Enerji (?U)-Entalpi (?H) İlişkisi)",
+    "Termodinamiğin Temel Eşitlikleri, Serbest İş Enerjisi(Helmholtz Enerjisi)",
+    "Fazlar arası dengeler ve Faz diagramları, Kritik Sıcaklık, Kritik Hacim, Claisus Clapeyron Denklemi",
+    "Sıvıların Vizkozitesi, Yüzey Gerilimi, Camsı Yapı, Sıvı Kristaller",
+    "Problem Çözümleri"
+   ],
+   "kod": "KMM2107"
+  },
+  {
+   "id": "kimya-muhendisligi-muhendislik-mekanigi",
+   "ad": "Mühendislik Mekaniği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Statiğin ilkeleri, kuvvet vektörleri",
+    "Serbest cisim diyagramı, moment, Varignon teoremi, kuvvet çifti",
+    "Düzlem kuvvetler, kuvvetler sisteminde bileşke, denge denklemleri",
+    "Rijit cismin dengesi",
+    "Mesnetler ve bağ kuvvetleri",
+    "Ağırlık merkezi, Pappus-Guldinus teoremleri",
+    "Sürtünme",
+    "Dinamiğin temelleri, noktasal cismin kinematiğine giriş",
+    "Noktasal cismin kinematiği: Düzlemde hareket",
+    "Noktasal cismin kinematiği: Uzayda hareket",
+    "Noktasal cismin kinetiği",
+    "İş ve enerji",
+    "İmpals ve momentum",
+    "İmpals-momentum(Devam) ve çarpışma"
+   ],
+   "kod": "KMM2108"
   },
   {
    "id": "kimya-muhendisligi-organik-kimya-1",
    "ad": "Organik Kimya",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 10,
+   "okul": 17,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Ders Tanıtım / Oryantasyon",
@@ -387,7 +644,7 @@
    "ad": "Akışkanlar Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 8,
+   "okul": 15,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Temel Kavramlar",
@@ -408,61 +665,36 @@
    "kod": "KMM2202"
   },
   {
-   "id": "kimya-muhendisligi-is-sagligi-ve-guvenligi-1",
-   "ad": "İş Sağlığı ve Güvenliği I",
+   "id": "kimya-muhendisligi-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 7,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "İş Sağlığı ve Güvenliği Kavramı-Tarihçesi-İlkeleri",
-    "İş Sağlığı ve Güvenliği Mevzuatı",
-    "Çalışanların Yasal Hak ve Sorumlulukları",
-    "İşyeri Ortamının Fiziksel Risk Etkenleri",
-    "İşyeri Ortamının Kimyasal Risk Etkenleri",
-    "İşyeri Ortamının Biyolojik Risk Etkenleri",
-    "İşyeri Ortamının Ergonomik Risk Etkenleri",
-    "İşyeri Ortamının Psiko-Sosyal Risk Etkenleri",
-    "İşyeri Ortamının Toz Etkenleri",
-    "Çalışanlarda Risk Grupları",
-    "Risk Yönetimi ve Değerlendirmesi",
-    "Çalışma Ortamı Gözetimi",
-    "Çalışanların Sağlık Gözetimi ve İSG Kurulu",
-    "İSGB - OSGB ve Acil Durum Planları"
+    "İş Kazaları ve Korunma",
+    "Meslek Hastalıkları",
+    "Ergonomi",
+    "İş Hijyeni",
+    "Yangın ve Korunma",
+    "Ekranlı Araçlarla Çalışmalarda İş Sağlığı ve Güvenliği",
+    "Elektrik Riskleri ve Korunma",
+    "İş Ekipmanların Güvenli Kullanımı",
+    "Kişisel Koruyucu Donanımlar",
+    "Elle Kaldırma ve Taşıma İşlerinde İş Sağlığı ve Güvenliği",
+    "Sağlık ve Güvenlik İşaretleri",
+    "İlk Yardım",
+    "İş Sağlığı ve Güvenliği Yönetim Sistemleri",
+    "İSG Hizmetlerinde Denetim ve Güvenlik Kültürü"
    ],
    "kod": "KMM2203"
   },
   {
-   "id": "kimya-muhendisligi-sayisal-analiz",
-   "ad": "Sayısal Analiz",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.83,
-   "konuBasliklari": [
-    "Giriş, dersin amacı ve içeriğinin anlatılması",
-    "Sayısal yaklaşımlar ve hatalar",
-    "Lineer olmayan bir bilinmeyenli denklemlerin çözümü",
-    "Lineer olmayan denklem sistemlerinin çözümü 1",
-    "Lineer olmayan denklem sistemlerinin çözümü 2",
-    "Sonlu farklar ve interpolasyon polinomları 1",
-    "Sonlu farklar ve interpolasyon polinomları 2",
-    "Eğri uydurma 1",
-    "Eğri uydurma 2",
-    "Sayısal integrasyon teknikleri 1",
-    "Sayısal integrasyon teknikleri 2",
-    "Başlangıç ve sınır değer problemleri. Adi diferansiyel denklemlerin sayısal çözümü 1",
-    "Başlangıç ve sınır değer problemleri. Adi diferansiyel denklemlerin sayısal çözümü 2",
-    "İnterpolasyon yöntemlerinin uygulanması"
-   ],
-   "kod": "KMM2204"
-  },
-  {
    "id": "kimya-muhendisligi-termodinamik-1",
-   "ad": "Termodinamik",
+   "ad": "Termodinamik I",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Termodinamiğe giriş",
@@ -480,15 +712,89 @@
     "Termodinamik özellikler arasındaki bağıntılar",
     "Kimyasal reaksiyonlar ve denge"
    ],
+   "kod": "KMM2204"
+  },
+  {
+   "id": "kimya-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Analiz",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 9,
+   "zorunluOrani": 0.89,
+   "konuBasliklari": [
+    "Giriş, dersin amacı ve içeriğinin anlatılması",
+    "Sayısal yaklaşımlar ve hatalar",
+    "Lineer olmayan bir bilinmeyenli denklemlerin çözümü",
+    "Lineer olmayan denklem sistemlerinin çözümü 1",
+    "Lineer olmayan denklem sistemlerinin çözümü 2",
+    "Sonlu farklar ve interpolasyon polinomları 1",
+    "Sonlu farklar ve interpolasyon polinomları 2",
+    "Eğri uydurma 1",
+    "Eğri uydurma 2",
+    "Sayısal integrasyon teknikleri 1",
+    "Sayısal integrasyon teknikleri 2",
+    "Başlangıç ve sınır değer problemleri. Adi diferansiyel denklemlerin sayısal çözümü 1",
+    "Başlangıç ve sınır değer problemleri. Adi diferansiyel denklemlerin sayısal çözümü 2",
+    "İnterpolasyon yöntemlerinin uygulanması"
+   ],
    "kod": "KMM2205"
+  },
+  {
+   "id": "kimya-muhendisligi-kutle-ve-enerji-denklikleri-1",
+   "ad": "Kütle ve Enerji Denklikleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.88,
+   "konuBasliklari": [
+    "Boyutlar, birimler ve çevirme faktörleri;Birimlerin Dönüştürülmesi, sıcaklık, kuvvet, basınç",
+    "Yoğunluk, özgül ağırlık, gazların yoğunluğu, gazların bağıl yoğunluğu",
+    "Özgül hacim, mol kesri ve ağırlık kesri, moleküler hacim",
+    "Boyutlu ve boyutsuz eşitlikler, gaz kanunları",
+    "Kimyasal reaksiyon olmadığı hallerde kütle denkliği",
+    "Kimyasal reaksiyon olduğu hallerde kütle denkliği",
+    "Problem çözümü",
+    "Geri döngü, kimyasal reaksiyonlu sistemlerde geri döngü",
+    "Yanma prosesleri;Yakıt analizine dayanan hesaplar",
+    "Yanma prosesleri;Yakıt analizine dayanan hesaplar",
+    "Serbest oksijen içeren yakıtlar, kükürt içeren yakıtlar",
+    "Baca gazı analizine dayanan hesaplar",
+    "Genel Değerlendirme"
+   ],
+   "kod": "KMM2206"
+  },
+  {
+   "id": "kimya-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İstatistik nedir ? Uygulama alanları, istatistik türleri",
+    "Veri toplama teknikleri",
+    "Örnekleme, örnekleme planı",
+    "Merkezi Eğilim Ölçüleri",
+    "Dağılım Ölçüleri",
+    "Veri sunum şekilleri (diyagramlar, grafikler vb.) ve yorumlanması",
+    "Merkezi eğilim ve dağılım ölçüleri için soru çözümü",
+    "Olasılık ve olasılık dağılımları-I",
+    "Olasılık ve olasılık dağılımları-II",
+    "Olasılık dağılımları için soru çözümü",
+    "Tahmin ve Hipotez Testleri-I",
+    "Tahmin ve Hipotez Testleri-II",
+    "Korelasyon ve Regresyon Analizi",
+    "Hipotez testleri ve korelasyon-regresyon için soru çözümü"
+   ],
+   "kod": "KMM2207"
   },
   {
    "id": "kimya-muhendisligi-isi-transferi",
    "ad": "Isı Aktarımı",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.88,
+   "okul": 14,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Isı Transferinin Temel Kavramları-I",
     "Isı Transferinin Temel Kavramları-II",
@@ -512,7 +818,7 @@
    "ad": "Kimyasal Reaksiyon Mühendisliği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 13,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, temel kavramlar",
@@ -537,7 +843,7 @@
    "ad": "Kimya Mühendisliği Termodinamiği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 7,
+   "okul": 11,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Temel kavramlar ve tanımlar",
@@ -556,6 +862,31 @@
     "Genel tekrar ve problem çözümü"
    ],
    "kod": "KMM3103"
+  },
+  {
+   "id": "kimya-muhendisligi-enstrumental-analiz",
+   "ad": "Enstrümental Analiz",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Enstrümantal Analize Giriş",
+    "Ultraviyole ve Görünür Bölge Spektroskopisi (UV-VİS)",
+    "Moleküler Luminesans ve Kemilüminesans Spektroskopisi",
+    "İnfrared Spektroskopisi (FT-IR)",
+    "Nükleer Manyetik Rezonans Spektroskopisi (NMR)",
+    "Nükleer Manyetik Rezonans Spektroskopisi(NMR)",
+    "Kütle Spektroskopisi",
+    "Atomik Spektroskopi",
+    "Atomik Spektroskopi AAS, AFS, AES",
+    "Kromatografik ayırma yöntemleri",
+    "Kromatografi metotları",
+    "Gaz kromatografi (GC)",
+    "Termal yöntemler",
+    "Termal Yöntemler"
+   ],
+   "kod": "KMM3104"
   },
   {
    "id": "kimya-muhendisligi-genel-kimya-muhendisliginde-bilgisayar-uygulamalari",
@@ -580,7 +911,7 @@
     "Yatışkın olmayan Sistem Analizi ve Bilgisayar Programı Yardımı ile Çözümü-II",
     "Son Sınav"
    ],
-   "kod": "KMM3104"
+   "kod": "KMM3105"
   },
   {
    "id": "kimya-muhendisligi-tasinim-olaylarina-giris",
@@ -604,7 +935,7 @@
     "Işınım yoluyla ısı transferi, yüzeylerin ışınım özellikleri, yüzeyler arasında ışınımla ısı alış verişi",
     "Faz değişiminde ısı transferi: Ergime - katılaşma ve kaynama - yoğuşma prosesleri sırasında ısı geçişi"
    ],
-   "kod": "KMM3105"
+   "kod": "KMM3106"
   },
   {
    "id": "kimya-muhendisligi-cevre-kimyasi",
@@ -627,7 +958,7 @@
     "Toprak kirleticilerin kaynakları ve türleri, Toprak Kalitesi tayini",
     "Radyoaktif maddelerin tepkimeleri, Radyoaktif atıklar"
    ],
-   "kod": "KMM3106"
+   "kod": "KMM3107"
   },
   {
    "id": "kimya-muhendisligi-elektrokimya",
@@ -652,40 +983,40 @@
     "Elektrokimyasal analiz yöntemleri: Kondüktometri, Kulometri, Amperometri",
     "Elektrokimya ve çevre: Elektrokimyasal prosesler ve çevre, elektrokimyanın tıbbi uygulamaları"
    ],
-   "kod": "KMM3107"
-  },
-  {
-   "id": "kimya-muhendisligi-enstrumental-analiz",
-   "ad": "Enstrümental Analiz",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 0.67,
-   "konuBasliklari": [
-    "Enstrümantal Analize Giriş",
-    "Ultraviyole ve Görünür Bölge Spektroskopisi (UV-VİS)",
-    "Moleküler Lüminesans ve Kemilüminesans Spektroskopisi",
-    "İnfrared Spektroskopisi (FT-IR)",
-    "Nükleer Manyetik Rezonans Spektroskopisi (NMR)",
-    "Nükleer Manyetik Rezonans Spektroskopisi(NMR)",
-    "Kütle Spektroskopisi",
-    "Atomik Spektroskopi",
-    "Atomik Spektroskopi AAS, AFS, AES",
-    "Kromatografik ayırma yöntemleri",
-    "Kromatografi metotları",
-    "Gaz kromatografi (GC)",
-    "Termal yöntemler",
-    "Termal Yöntemler"
-   ],
    "kod": "KMM3108"
   },
   {
+   "id": "kimya-muhendisligi-biyokimyaya-giris",
+   "ad": "Biyokimyaya Giriş",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Biyokimyaya giriş",
+    "Biyomoleküllerin yapıları",
+    "Karbonhidratlar",
+    "Amino asitler",
+    "Proteinler",
+    "Lipidler",
+    "Lipidler",
+    "Nükleik asitler",
+    "Enzimler",
+    "Enzim kofaktör, vitamin ve inhibitörler",
+    "Enzim substrat etkileşimleri",
+    "Enzim kinetiği",
+    "Koenzimler",
+    "Proje sunumları"
+   ],
+   "kod": "KMM3109"
+  },
+  {
    "id": "kimya-muhendisligi-kutle-transferi",
-   "ad": "Kütle Aktarımı",
+   "ad": "Kütle Transferi",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 8,
-   "zorunluOrani": 0.88,
+   "okul": 14,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Kütle aktarımına giriş",
     "Momentum, ısı ve kütle aktarımı arasındaki benzerlik",
@@ -705,37 +1036,12 @@
    "kod": "KMM3201"
   },
   {
-   "id": "kimya-muhendisligi-is-sagligi-ve-guvenligi-2",
-   "ad": "İş Sağlığı ve Güvenliği II",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İş Kazaları ve Korunma",
-    "Meslek Hastalıkları",
-    "Ergonomi",
-    "İş Hijyeni",
-    "Yangın ve Korunma",
-    "Ekranlı Araçlarla Çalışmalarda İş Sağlığı ve Güvenliği",
-    "Elektrik Riskleri ve Korunma",
-    "İş Ekipmanların Güvenli Kullanımı",
-    "Kişisel Koruyucu Donanımlar",
-    "Elle Kaldırma ve Taşıma İşlerinde İş Sağlığı ve Güvenliği",
-    "Sağlık ve Güvenlik İşaretleri",
-    "İlk Yardım",
-    "İş Sağlığı ve Güvenliği Yönetim Sistemleri",
-    "İSG Hizmetlerinde Denetim ve Güvenlik Kültürü"
-   ],
-   "kod": "KMM3202"
-  },
-  {
    "id": "kimya-muhendisligi-muhendislik-ekonomisi",
    "ad": "Mühendislik Ekonomisi",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.83,
+   "okul": 11,
+   "zorunluOrani": 0.91,
    "konuBasliklari": [
     "Giriş: genel kavramlar, maliyet türleri, ölçek ekonomisi",
     "Paranın zaman değeri, faiz türleri",
@@ -752,15 +1058,15 @@
     "Risk ve belirsizlik altında yatırım analizleri",
     "Genel tekrar & Excel'de soru çözümü"
    ],
-   "kod": "KMM3203"
+   "kod": "KMM3202"
   },
   {
-   "id": "kimya-muhendisligi-ayirma-islemleri",
+   "id": "kimya-muhendisligi-ayirma-islemleri-1",
    "ad": "Ayırma İşlemleri",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.83,
+   "okul": 9,
+   "zorunluOrani": 0.89,
    "konuBasliklari": [
     "Ayırma tekniklerinin sınıflandırılması (I)",
     "Ayırma tekniklerinin sınıflandırılması (II)",
@@ -777,6 +1083,31 @@
     "Katı-sıvı dengesi ve katı-sıvı ekstraksiyonu (Liçing), tek kademeli liçing",
     "Çok kademeli zıt akışlı liçing"
    ],
+   "kod": "KMM3203"
+  },
+  {
+   "id": "kimya-muhendisligi-kimyasal-reaksiyon-muhendisligi-2",
+   "ad": "Kimyasal Tepkime Mühendisliği II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 7,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, temel kavramlar",
+    "Reaktörlerde Genel kütle denklikleri",
+    "İdeal homojen izotermal reaktörler için dizayn eşitliklerinin türetilmesi, matematiksel analizi",
+    "Tek kademeli reaksiyonlar için ideal homojen izotermal reaktörler için dizayn eşitliklerinin türetilmesi",
+    "Tek kademeli reaksiyonlar için ideal homojen izotermal reaktörlerde hacim hesaplanması",
+    "Tek kademeli reaksiyonlar için ideal homojen izotermal reaktörlerde hacim hesaplanması",
+    "Tek kademeli reaksiyonlar için çoklu reaktör sistemlerinin matematiksel analizi",
+    "Tek kademeli reaksiyonlar için çoklu reaktör sistemlerinin matematiksel analizi",
+    "Geri devirli reaktörler",
+    "Çoklu reaksiyonlar için reaktörlerin matematiksel analizi",
+    "Çoklu reaksiyonlar için reaktörlerin matematiksel analizi",
+    "Yarı kesikli/sürekli reaktörlerin matematiksel analizi",
+    "İzotermal olmayan reaktörler",
+    "Son Sınav"
+   ],
    "kod": "KMM3204"
   },
   {
@@ -784,8 +1115,8 @@
    "ad": "Matematiksel Modelleme",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.8,
+   "okul": 6,
+   "zorunluOrani": 0.83,
    "konuBasliklari": [
     "Matematiksel modellemenin ilkeleri",
     "Kimya Mühendisliği proseslerinin modellenmesinde ve çözümünde kullanılan matematiksel yöntemler",
@@ -805,36 +1136,62 @@
    "kod": "KMM3205"
   },
   {
-   "id": "kimya-muhendisligi-kimyasal-reaksiyon-muhendisligi-2",
-   "ad": "Kimyasal Tepkime Mühendisliği II",
+   "id": "kimya-muhendisligi-genel-kimya-muhendisliginde-matematiksel-modelleme",
+   "ad": "Kimya Mühendisliğinde Matematiksel Modelleme",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Matematik modellemede temel kavramlar-I",
+    "Matematik modellemede temel kavramlar-II",
+    "Koordinat sistemleri",
+    "Moleküler Momentum Dengesi",
+    "Moleküler Momentum Dengesi-I",
+    "Kabuk Momentum Dengesi-I",
+    "Kabuk Momentum Dengesi-II",
+    "Isı aktarımında kabuk denkliklerinin modellenmesi-I",
+    "Isı aktarımında kabuk denkliklerinin modellenmesi-II",
+    "Isı aktarımında kabuk denkliklerinin modellenmesi-III",
+    "Kütle aktarımında kabuk denkliklerinin modellenmesi-I",
+    "Kütle aktarımında kabuk denkliklerinin modellenmesi-II",
+    "Tank ve reaktörde modelleme-I",
+    "Tank ve reaktörde modelleme-II",
+    "Tank ve reaktörde modelleme-III"
+   ],
+   "kod": "KMM3206"
+  },
+  {
+   "id": "kimya-muhendisligi-termodinamik-2",
+   "ad": "Termodinamik II",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Giriş, temel kavramlar",
-    "Reaktörlerde Genel kütle denklikleri",
-    "İdeal homojen izotermal reaktörler için dizayn eşitliklerinin türetilmesi, matematiksel analizi",
-    "Tek kademeli reaksiyonlar için ideal homojen izotermal reaktörler için dizayn eşitliklerinin türetilmesi",
-    "Tek kademeli reaksiyonlar için ideal homojen izotermal reaktörlerde hacim hesaplanması",
-    "Tek kademeli reaksiyonlar için ideal homojen izotermal reaktörlerde hacim hesaplanması",
-    "Tek kademeli reaksiyonlar için çoklu reaktör sistemlerinin matematiksel analizi",
-    "Tek kademeli reaksiyonlar için çoklu reaktör sistemlerinin matematiksel analizi",
-    "Geri devirli reaktörler",
-    "Çoklu reaksiyonlar için reaktörlerin matematiksel analizi",
-    "Çoklu reaksiyonlar için reaktörlerin matematiksel analizi",
-    "Yarı kesikli/sürekli reaktörlerin matematiksel analizi",
-    "İzotermal olmayan reaktörler",
-    "Son Sınav"
+    "Entropi ve entropinin artışı ilkesi",
+    "Saf maddenin entropi değişimi",
+    "İdeal gazların entropi değişimi",
+    "Entropi içeren özelik diyagramları. Izanropik durum değişimleri. Tds bağıntıları",
+    "Ekserji",
+    "Ekserji",
+    "Termodinamik özelik bağıntıları",
+    "Termodinamik özelik bağıntıları",
+    "Gaz karışımları",
+    "Gaz karışımları",
+    "Kimyasal tepkimeler ve 1. yasa",
+    "Kimyasal tepkimeler ve 2. yasa",
+    "Örnek termodinamik çalışmaları",
+    "Örnek termodinamik çalışmaları"
    ],
-   "kod": "KMM3206"
+   "kod": "KMM3207"
   },
   {
    "id": "kimya-muhendisligi-genel-kimya-muhendisligi-termodinamigi-2",
    "ad": "Kimya Mühendisliği Termodinamiği II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Temel termodinamik kavramlar: sıcaklık, basınç, termodinamik denge",
@@ -852,7 +1209,57 @@
     "Rankine çevrimi",
     "Genel tekrar ve problem çözümü"
    ],
-   "kod": "KMM3207"
+   "kod": "KMM3208"
+  },
+  {
+   "id": "kimya-muhendisligi-reaktor-tasarimi",
+   "ad": "Reaktör Tasarımı",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Sıvı ve gazların taşınması",
+    "Boru sistemleri, boru bağlama elemanları, contalar",
+    "Pompalar ve üfleçler",
+    "Katıların taşınma sistemleri, bant ve helezon taşıyıcılar, elevatörler",
+    "Katı-sıvı ayrılması, dekantörler",
+    "Filtreler, hidrosiklonlar",
+    "Gaz temizleme sistemleri, siklonlar",
+    "Gaz filtreleri, moleküler elekler",
+    "Cottrell cihazı, elektrofiltreler",
+    "Buhar kazanları",
+    "Buhar türbinleri",
+    "Evaporatörler",
+    "Isı değiştiriciler",
+    "Isı değiştirici tasarım yöntemleri ve uygulama"
+   ],
+   "kod": "KMM3209"
+  },
+  {
+   "id": "kimya-muhendisligi-is-hukuku",
+   "ad": "İş Hukuku",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hukukun temel kavram ve ilkeleri",
+    "Hukukun dalları",
+    "Hukukun kaynakları",
+    "İş hukukunun özellikleri, bireysel iş hukuku, toplu iş hukuku",
+    "İş hukukunun temel kavramları (işçi, işveren, işveren vekili)",
+    "İşyeri, İş Kanunu’nun uygulama alanı, stajyer",
+    "İşverenin borçları",
+    "İş sağlığı ve güvenliği",
+    "İş sağlığı ve güvenliği (2)",
+    "Ücret",
+    "İşçinin borçları",
+    "Esnek çalışma biçimleri",
+    "İş sözleşmesinin sona ermesi ve iş güvencesi",
+    "Kıdem tazminatı"
+   ],
+   "kod": "KMM3210"
   },
   {
    "id": "kimya-muhendisligi-bor-teknolojisi",
@@ -877,7 +1284,7 @@
     "Türkiye ` nin bor stratejisi, sürdürülebilirlik, güncel gelişmeler ve öğrenci sunumları",
     "Genel Tekrar"
    ],
-   "kod": "KMM3208"
+   "kod": "KMM3211"
   },
   {
    "id": "kimya-muhendisligi-adsorpsiyon",
@@ -902,33 +1309,32 @@
     "Öğrenci sunumları: Adsorpsiyon üzerine yazılmış bir makalenin sunumu-I",
     "Öğrenci sunumları: Adsorpsiyon üzerine yazılmış bir makalenin sunumu-II"
    ],
-   "kod": "KMM3209"
+   "kod": "KMM3212"
   },
   {
-   "id": "kimya-muhendisligi-genel-kimya-muhendisliginde-matematiksel-modelleme",
-   "ad": "Kimya Mühendisliğinde Matematiksel Modelleme",
+   "id": "kimya-muhendisligi-muhendislik-etigi",
+   "ad": "Mühendislik Etiği",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 3,
-   "zorunluOrani": 1.0,
+   "zorunluOrani": 0.67,
    "konuBasliklari": [
-    "Matematik modellemede temel kavramlar-I",
-    "Matematik modellemede temel kavramlar-II",
-    "Koordinat sistemleri",
-    "Moleküler Momentum Dengesi",
-    "Moleküler Momentum Dengesi-I",
-    "Kabuk Momentum Dengesi-I",
-    "Kabuk Momentum Dengesi-II",
-    "Isı aktarımında kabuk denkliklerinin modellenmesi-I",
-    "Isı aktarımında kabuk denkliklerinin modellenmesi-II",
-    "Isı aktarımında kabuk denkliklerinin modellenmesi-III",
-    "Kütle aktarımında kabuk denkliklerinin modellenmesi-I",
-    "Kütle aktarımında kabuk denkliklerinin modellenmesi-II",
-    "Tank ve reaktörde modelleme-I",
-    "Tank ve reaktörde modelleme-II",
-    "Tank ve reaktörde modelleme-III"
+    "Mühendislik Etiğine Giriş ve Temel Kavramlar",
+    "Etik İlkeler ve Değerler",
+    "Etik Karar Verme",
+    "Profesyonel Sorumluluklar",
+    "Etik Kodlar ve Standartlar",
+    "Çıkar Çatışmaları ve Etik Riskler",
+    "Mesleki Etik ve Yasal Çerçeve",
+    "Teknolojinin Toplumsal Etkileri",
+    "İletişim ve Etik",
+    "Etik Kültür ve Kurumsal Etik",
+    "Kültürel ve Çokkültürlü Etik",
+    "Gerçek hayattan etik sorunlarla ilgili vaka analizleri ve tartışmalar",
+    "Gerçek hayattan etik sorunlarla ilgili vaka analizleri ve tartışmalar",
+    "Gerçek hayattan etik sorunlarla ilgili vaka analizleri ve tartışmalar"
    ],
-   "kod": "KMM3210"
+   "kod": "KMM3213"
   },
   {
    "id": "kimya-muhendisligi-gida-teknolojisi",
@@ -953,14 +1359,39 @@
     "Dersin değerlendirilmesi",
     "Son Sınav"
    ],
-   "kod": "KMM3211"
+   "kod": "KMM3214"
   },
   {
-   "id": "kimya-muhendisligi-proses-dinamigi-ve-kontrolu",
+   "id": "kimya-muhendisligi-kimyasal-proses-endustrileri-1",
+   "ad": "Kimyasal Proses Endüstrileri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Su teknolojisine giriş",
+    "Su arıtma prosesleri, endüstriyel sulardan ve şehir sularından beklenen özellikler",
+    "Şehir suyunun ve kazan besleme suyunun hazırlanması, atık suları temizleme sistemleri",
+    "Azot endüstrisi",
+    "Sentetik amonyak üretimi",
+    "Nitrik asit üretim prosesi",
+    "Amonyum nitrat üretim prosesi",
+    "Gübre üretimi",
+    "Çimento üretimi",
+    "Çimento üretimi",
+    "Cam üretimi",
+    "Şeker üretim teknolojisi",
+    "Şeker üretim teknolojisi",
+    "Sülfirik asit üretim teknolojisi"
+   ],
+   "kod": "KMM3215"
+  },
+  {
+   "id": "kimya-muhendisligi-proses-dinamigi-ve-kontrolu-1",
    "ad": "Proses Kontrol",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 7,
+   "okul": 13,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Proses kontrole giriş",
@@ -981,11 +1412,11 @@
    "kod": "KMM4101"
   },
   {
-   "id": "kimya-muhendisligi-kimyasal-teknolojiler",
+   "id": "kimya-muhendisligi-kimyasal-teknolojiler-1",
    "ad": "Kimyasal Teknolojiler",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 7,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimyasal teknolojiye giriş, su teknolojisi",
@@ -1004,6 +1435,31 @@
     "Sunum"
    ],
    "kod": "KMM4102"
+  },
+  {
+   "id": "kimya-muhendisligi-genel-kimya-muhendisligi-tasarimi-1",
+   "ad": "Kimya Mühendisliği Tasarımı I",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş ve ders tanıtımı, Kimya mühendisliği tasarımının temelleri",
+    "Sunum teknikleri, Proje dökümantasyonu, Kod ve standartlar, Tasarım faktörleri, Tasarım bilgilerine erişim",
+    "Kimyasal proses diyagramları: Proseslerin anlaşılması için gerekli olan akım diyagramları",
+    "Kimyasal proseslerde kullanılan genel amaçlı elemanlar ve bu elemanların standardizasyonu",
+    "Proses kütle denkliği",
+    "Reaktör seçimi ve tasarımı (I)",
+    "Reaktör seçimi ve tasarımı (II)",
+    "Reaktör seçimi ve tasarımı (III)",
+    "Isı değiştirici secimi ve tasarımı (I)",
+    "Isı değiştirici secimi ve tasarımı (II)",
+    "Enerji ve kütle denkliklerii",
+    "Enerji ve kütle denklikleri",
+    "Akışkan akımı ve akış elamanlar",
+    "Proje Raporlarının Değerlendirilmesi"
+   ],
+   "kod": "KMM4103"
   },
   {
    "id": "kimya-muhendisligi-petrokimya-teknolojisi",
@@ -1026,7 +1482,7 @@
     "Petrol ve hidrokarbonların analiz yöntemleri",
     "Sentetik petrol üretimi ve petrol benzeri hammaddeler"
    ],
-   "kod": "KMM4103"
+   "kod": "KMM4104"
   },
   {
    "id": "kimya-muhendisligi-yag-teknolojisi",
@@ -1049,31 +1505,6 @@
     "Yağların rafinasyonu 2",
     "Vinterizasyon; yağların hidrojenasyonu",
     "Margarin Üretimi"
-   ],
-   "kod": "KMM4104"
-  },
-  {
-   "id": "kimya-muhendisligi-genel-kimya-muhendisligi-tasarimi-1",
-   "ad": "Kimya Mühendisliği Tasarımı",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş ve ders tanıtımı, Kimya mühendisliği tasarımının temelleri",
-    "Sunum teknikleri, Proje dökümantasyonu, Kod ve standartlar, Tasarım faktörleri, Tasarım bilgilerine erişim",
-    "Kimyasal proses diyagramları: Proseslerin anlaşılması için gerekli olan akım diyagramları",
-    "Kimyasal proseslerde kullanılan genel amaçlı elemanlar ve bu elemanların standardizasyonu",
-    "Proses kütle denkliği",
-    "Reaktör seçimi ve tasarımı (I)",
-    "Reaktör seçimi ve tasarımı (II)",
-    "Reaktör seçimi ve tasarımı (III)",
-    "Isı değiştirici secimi ve tasarımı (I)",
-    "Isı değiştirici secimi ve tasarımı (II)",
-    "Enerji ve kütle denkliklerii",
-    "Enerji ve kütle denklikleri",
-    "Akışkan akımı ve akış elamanlar",
-    "Proje Raporlarının Değerlendirilmesi"
    ],
    "kod": "KMM4105"
   },
@@ -1126,27 +1557,27 @@
    "kod": "KMM4107"
   },
   {
-   "id": "kimya-muhendisligi-reaktor-tasarimi",
-   "ad": "Reaktör Tasarımı",
+   "id": "kimya-muhendisligi-genel-kimya-muhendisligi-tasarimi-2",
+   "ad": "Kimya Mühendisliği Tasarımı II",
    "sinif": 4,
    "donem": "Güz",
    "okul": 3,
-   "zorunluOrani": 0.67,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Sıvı ve gazların taşınması",
-    "Boru sistemleri, boru bağlama elemanları, contalar",
-    "Pompalar ve üfleçler",
-    "Katıların taşınma sistemleri, bant ve helezon taşıyıcılar, elevatörler",
-    "Katı-sıvı ayrılması, dekantörler",
-    "Filtreler, hidrosiklonlar",
-    "Gaz temizleme sistemleri, siklonlar",
-    "Gaz filtreleri, moleküler elekler",
-    "Cottrell cihazı, elektrofiltreler",
-    "Buhar kazanları",
-    "Buhar türbinleri",
-    "Evaporatörler",
-    "Isı değiştiriciler",
-    "Isı değiştirici tasarım yöntemleri ve uygulama"
+    "Giriş ve ders tanıtımı, Kimya mühendisliği tasarımının temelleri",
+    "Sunum teknikleri, Proje dökümantasyonu, Kod ve standartlar, Tasarım faktörleri, Tasarım bilgilerine erişim",
+    "Kimyasal proses diyagramları: Proseslerin anlaşılması için gerekli olan akım diyagramları",
+    "Kimyasal proseslerde kullanılan genel amaçlı elemanlar ve bu elemanların standardizasyonu",
+    "Proses kütle denkliği",
+    "Reaktör seçimi ve tasarımı",
+    "Ayırma süreç tasarımı (I)",
+    "Ayırma süreç tasarımı (II)",
+    "Ayırma süreç tasarımı (III)",
+    "Ayırma süreç tasarımı (IV)",
+    "Enerji ve kütle denkliklerii",
+    "Maliyet analizi (I)",
+    "Maliyet analizi (II)",
+    "Proje sunumu"
    ],
    "kod": "KMM4108"
   },
@@ -1170,7 +1601,7 @@
     "Başabaş Analizi",
     "Alternatif Yatırım Kararlarının Karşılaştırılması",
     "İç Karlılık Oranı Yöntemi",
-    "Fayda Maliyet Analizi",
+    "Fayda Maliyet Anallizi",
     "Uygulama örnekleri"
    ],
    "kod": "KMM4109"

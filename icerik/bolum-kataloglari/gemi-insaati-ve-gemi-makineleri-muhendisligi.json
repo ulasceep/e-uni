@@ -1,0 +1,301 @@
+{
+ "bolum": "gemi-insaati-ve-gemi-makineleri-muhendisligi",
+ "okulSayisi": 3,
+ "kaynaklar": [
+  {
+   "universite": "Bursa Teknik Üniversitesi",
+   "program": "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+   "kaynak": "https://obs.btu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=6223"
+  },
+  {
+   "universite": "İskenderun Teknik Üniversitesi",
+   "program": "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+   "kaynak": "https://obs.iste.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5778"
+  },
+  {
+   "universite": "Bandırma Onyedi Eylül Üniversitesi",
+   "program": "Denizcilik Fakültesi - Gemi İnşaatı ve Gemi Makineleri Mühendisliği Bölümü / Gemi İnşaatı ve Gemi Makineleri Mühendisliği  ",
+   "kaynak": "https://ubys.bandirma.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "fizik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 3
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 3
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 3
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde, atom teorisi ve temel kimya kavramları",
+    "Atomun yapısı ve periyodik tablo",
+    "Kimyasal bağlar",
+    "Kimyasal bileşikler ve adlandırma",
+    "Kimyasal tepkimeler ve stokiyometri",
+    "Gazlar ve gaz kanunları",
+    "Termokimya",
+    "Sıvılar, çözeltiler ve derişim hesapları",
+    "Kimyasal denge",
+    "Asitler, bazlar ve pH",
+    "Su kimyası",
+    "Korozyon mekanizmaları ve korunma yöntemleri",
+    "Yakıtlar, yağlar ve deniz boyaları",
+    "Kimyanın gemi mühendisliği uygulamalarındaki yeri ve genel değerlendirme"
+   ],
+   "kod": "GIM1101"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik alanlar I",
+    "Elektrik alanlar II",
+    "Gauss Kanunu",
+    "Elektrik Potansiyeli",
+    "Sığa ve Dielektrik",
+    "Akım ve Direnç I",
+    "Akım ve Direnç II",
+    "Doğru Akım Devreleri",
+    "RC Devreleri",
+    "Manyetik Alanlar I",
+    "Manyetik Alanlar II",
+    "Manyetik Alan Kaynakları",
+    "Faraday Kanunu",
+    "Özindüksiyon"
+   ],
+   "kod": "GIM1201"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-mukavemet",
+   "ad": "Mukavemet",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, Temel Kavramlar, Mukavemetin İlkeleri",
+    "Gerilme Hali: Tek Eksenli ve Düzlem Gerilme Halleri, Gerilme Dönüşüm Bağıntıları",
+    "Gerilme Hali: Mohr Çemberi, Özel Gerilme Durumları, Üç eksenli Gerilme Durumu",
+    "Şekil Değiştirme Hali: Şekil Değiştirme bileşenleri, Tek eksenli ve Düzlem şekil değiştirme halleri",
+    "Şekil Değiştirme Hali: Üç eksenli şekil değiştirme hali, Mohr Çemberi, Hacim değişim oranı",
+    "Cisimlerin Mekanik Özellikleri, Gerilme-şekil değiştirme bağıntıları, (Hooke Yasası), Emniyet Gerilmeleri",
+    "Şekil Değiştirme Enerjisi, Çubuk Mukavemetin Esasları",
+    "Eksenel normal kuvvet: Eksenel normal kuvvet durumunda gerilme",
+    "Eksenel Normal Kuvvet: Sıcaklık Etkileri, Kompozit elemanlarda eksenel normal kuvvet problemleri",
+    "Kesme Kuvveti: Kesme kuvveti durumunda Gerilme, Şekil değiştirme ve Şekil Değiştirme Enerjisi",
+    "Basit Eğilme: Basit Eğilmede Gerilme, Şekil Değiştirme ve şekil değiştirme enerjisi, Eğilme Teorileri",
+    "Basit Eğilme: Eğik Eğilme, Kompozit Kirişlerde Eğilme, Sıcaklık etkisi altında eğilme problemleri",
+    "Burulma: Burulmada Gerilme, Şekil Değiştirme ve şekil değiştirme enerjisi",
+    "Kırılma ve Plastisite Teorileri, Deneysel Uygulamalar"
+   ],
+   "kod": "GIM2201"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Öncelikli kavramlar, akışkan özellikleri",
+    "Hidrostatik",
+    "Hidrostatik (devamı)",
+    "Bernoulli denklemi",
+    "Bernoulli denklemi (devamı)",
+    "Akışkanların kinematiğine giriş",
+    "Kontrol hacmi, kütlenin korunumu",
+    "Momentumun korunumu",
+    "İç akışlar",
+    "Dış akışlar",
+    "Hidrodinamik kuvvet ve moment",
+    "Türbülans ve türbülanslı akışlar",
+    "Akım hattı, yörünge çizgisi, akım fonksiyonu ve hız potansiyeli",
+    "Akışkanların deneysel ve sayısal incelemesi"
+   ],
+   "kod": "GIM2202"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş Sağlığı ve Güvenliği Kavramı-Tarihçesi-İlkeleri",
+    "İş Sağlığı ve Güvenliği Mevzuatı",
+    "Çalışanların Yasal Hak ve Sorumlulukları",
+    "İşyeri Ortamının Fiziksel Risk Etkenleri",
+    "İşyeri Ortamının Kimyasal Risk Etkenleri",
+    "İşyeri Ortamının Biyolojik Risk Etkenleri",
+    "İşyeri Ortamının Ergonomik Risk Etkenleri",
+    "İşyeri Ortamının Psiko-Sosyal Risk Etkenleri",
+    "İşyeri Ortamının Toz Etkenleri",
+    "Çalışanlarda Risk Grupları",
+    "Risk Yönetimi ve Değerlendirmesi",
+    "Çalışma Ortamı Gözetimi",
+    "Çalışanların Sağlık Gözetimi ve İSG Kurulu",
+    "İSGB - OSGB ve Acil Durum Planları"
+   ],
+   "kod": "GIM2203"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-teorisi",
+   "ad": "Gemi Teorisi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sayısal integrasyon yöntemleri ve gemi inşa sektöründe kullanımı",
+    "Hidrostatik eğriler ve gemilerdeki kullanım alanları",
+    "Geminin yüzme kriteri ve başlangıç stabilitesi",
+    "Geminin enine stabilitesi (Küçük meyil açılarında stabilite)",
+    "Geminin enine stabilitesi (Büyük meyil açılarında stabilite, Asılı yükler, Meyil deneyi)",
+    "Geminin enine stabilitesi",
+    "Geminin enine stabilitesi (Yük alma/atma ve kaydırma işlemlerinde stabilite hesabı)",
+    "Boyuna stabilite (Trim hesapları, yoğunluk değişiminde trim)",
+    "Havuzlama (Stabilite hesabı ve tersanelerdeki havuzlama faaliyetlerinin detayları)",
+    "Karaya oturma",
+    "Yaralı stabilite hesapları",
+    "Denize indirme hesapları ve tersanelerdeki denize indirme faaliyetlerinin detayları",
+    "Hasarsız stabilite kuralları",
+    "IMO, SOLAS kuralları"
+   ],
+   "kod": "GIM3101"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-dizayni",
+   "ad": "Gemi Dizaynı",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Deniz teknolojisinde yüzer araçların görevleri, dizayn özellikleri, dizayn ve estetik tasarım beklentileri",
+    "Temel gemi, gemi serisi ve istatistiki yöntemlerle dizayn",
+    "Gemi dizayn aşamaları, dizayn sentezi, dizaynda yenilikçilik, risk ve karar destekli yaklaşımlar",
+    "Ağırlık bileşenleri, fribord, stabilite, bölmeleme",
+    "Hidrodinamik performans amaçları ve ölçütleri, yaklaşık yöntemler-I",
+    "Hidrodinamik performans amaçları ve ölçütleri, yaklaşık yöntemler-II",
+    "Form ve takıntılar dizaynı-I",
+    "Form ve takıntılar dizaynı-II",
+    "Gemi elemanlarında temel kavramlar",
+    "IMO, ILO kuralları, yerel kurallar, standartlar-I",
+    "IMO, ILO kuralları, yerel kurallar, standartlar-II",
+    "Dizayn can, yangın ve çevre emniyetinin yansımaları",
+    "Proje çizim ve sunum standartları",
+    "Fizibite, maliyetlendirme, şartname, teklif hazırlama"
+   ],
+   "kod": "GIM3201"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-mukavemeti",
+   "ad": "Gemi Mukavemeti",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Genel mukavemet bilgilerinin hatırlatılması",
+    "Gemilerin boyuna mukavemetin incelenmesine giriş",
+    "Gemi bünyesinin global yapısal modellemesi",
+    "Boyuna mukavemet hesabı projesinin tanıtımı ve dağıtılması",
+    "Zorunlu projenin örneklerle açıklanması",
+    "Enine mukavemete I",
+    "Enine mukavemet II",
+    "Gemi bünyesinin yapısal alt gruplar olarak modellemesi",
+    "Geminin en kesitinin düzlem çerçeve olarak modellemesi",
+    "Sürekli kiriş sistemlerinin analizi için çözüm yöntemleri",
+    "Geometrik ve cross çözüm metotları",
+    "Gemi elemanlarının local yapısal modeli",
+    "Izgara system analizi ve gemi levha mukavemetine giriş",
+    "Sonlu Elemanlar Yöntemlerie giriş"
+   ],
+   "kod": "GIM4101"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-hareket-ve-manevralari",
+   "ad": "Gemi Hareket ve Manevraları",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gemi hareketlerine giriş",
+    "Düzenli dalgalar - 1",
+    "Düzenli dalgalar - 2",
+    "6 serbestlik dereceli gemi hareketleri ve karşılaşma frekansı",
+    "Düzgün dalgalarda tek serbestlik dereceli gemi hareketleri",
+    "Ayrık gemi hareketleri (dalıp-çıkma) 1",
+    "Ayrık gemi hareketleri (baş-kıç vurma)",
+    "Ayrık gemi hareketleri (yalpa)",
+    "Düzensiz dalgalar",
+    "Düzensiz dalgalarda gemi hareketleri - 1",
+    "Düzensiz dalgalarda gemi hareketleri - 2",
+    "Süperpozisyon Prensibinin Uygulanması",
+    "Gemi Manevralarına Giriş",
+    "Hareket Denklemleri ve Doğrusal Stabilite"
+   ],
+   "kod": "GIM4102"
+  },
+  {
+   "id": "gemi-insaati-ve-gemi-makineleri-muhendisligi-gemi-yardimci-makineleri",
+   "ad": "Gemi Yardımcı Makineleri",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Birim dönüşümleri, basınç, sıcaklık kavramları",
+    "Gemi yardımcı makinelerinde kullanılan manometre, geyç termometre, ölçme aletlerinin çalışma prensipleri",
+    "Borular ve Bağlantı Elemanları",
+    "Valfler ve Kontrol Elemanları",
+    "Tulumbalar (pompalar)",
+    "Fanlar ve Kompresörler",
+    "Isı Değiştiriciler",
+    "Kondensörler",
+    "Yakıt, Yağlama Yağı ve Seperatörleri",
+    "İklimlendirme sistemleri",
+    "Yük Elleçleme Sistemleri",
+    "Dümen ve dümen makineleri",
+    "Yalpa sönümleyiciler",
+    "Diğer yardımcı sistemler"
+   ],
+   "kod": "GIM4103"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "bolum": "genetik-ve-biyomuhendislik",
+ "okulSayisi": 4,
+ "kaynaklar": [
+  {
+   "universite": "Alanya Alaaddin Keykubat Üniversitesi",
+   "program": "GENETİK VE BİYOMÜHENDİSLİK (İNG.)",
+   "kaynak": "https://obs.alanya.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=10291"
+  },
+  {
+   "universite": "İstanbul Okan Üniversitesi",
+   "program": "Genetik ve Biyomühendislik",
+   "kaynak": "https://obs.okan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=213001"
+  },
+  {
+   "universite": "Trakya Üniversitesi",
+   "program": "GENETİK VE BİYOMÜHENDİSLİK",
+   "kaynak": "https://obs.trakya.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=375"
+  },
+  {
+   "universite": "Kastamonu Üniversitesi",
+   "program": "Genetik ve Biyomühendislik Bölümü - Genetik ve Biyomühendislik Anabilim Dalı / Genetik ve Biyomühendislik",
+   "kaynak": "https://ubys.kastamonu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 3
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 3
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 3
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-biyomuhendislige-giris",
+   "ad": "Biyomühendisliğe Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ders tanıtımı, biyomühendisliğin amaç ve tarihi",
+    "Biyomühendisliği oluşturan disiplinler",
+    "Biyoteknoloji",
+    "Biyomoleküller",
+    "Biyolojik ilaç ve aşılar",
+    "Genetiği değiştirilmiş organizmalar",
+    "Bitkilere dayalı biyomühendislik uygulamaları",
+    "Hayvanlara dayalı biyomühendislik uygulamaları",
+    "Biyoteknolojik ürün ve enzimlerin endüstriyel üretimi",
+    "Biyoprosesler",
+    "Biyoenformatik",
+    "Çevre sorunlarında biyomühendislik uygulamaları",
+    "Biyoetik",
+    "Bilimsel literatür tarama ve raporlama"
+   ],
+   "kod": "GBM1101"
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-genel-kimya",
+   "ad": "Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve Ölçümü / (Laboratuvarın işleyişi, rapor tutma hakkında genel bilgilendirme)",
+    "Atomlar ve Atom Kuramı / (Laboratuvar güvenliğinin ve kurallarının açıklanması)",
+    "Kimyasal Bileşikler / (Laboratuvarda kullanılacak, malzeme, ekipman ve cihazların tanıtılması)",
+    "Kimyasal Tepkimeler / (Kütle, hacim, sıcaklık ölçümü)",
+    "Sulu Çözelti Tepkimelerine Giriş / (Katı ve sıvıların yoğunluk tayini)",
+    "Gazlar / (Asit, baz ve çöktürme reaksiyonları)",
+    "Termokimya / (Kompleksleşme ve redoks reaksiyonları)",
+    "Atomun Elektron Yapısı / (İdeal gaz sabitinin hesaplanması)",
+    "Periyodik Çizelge ve Atom Özellikleri / (Anyonların ve Katyonların tanınma reaksiyonları)",
+    "Kimyasal Bağ-I / (Faz dönüşümleri deneyi: Erime ve kaynama noktasının saptanması, süblimleşme )",
+    "Kimyasal Bağ-II / (Skokiyometri-Göztaşının kristal suyunun hesaplanması)",
+    "Moleküler Arası Kuvvetler / (Katı maddelerden çözelti hazırlama)",
+    "Çözeltiler ve Fiziksel özellikleri / (Sıvılardan çözelti hazırlama) Laboratuvar Sınavı",
+    "Genel Tekrar ve Problem Çözümü / (Telafi Haftası)"
+   ],
+   "kod": "GBM1102"
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-mikrobiyoloji",
+   "ad": "Mikrobiyoloji",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Syllabus",
+    "Mikrobiyolojiye giriş, tarihçe ve sınıflandırma",
+    "Bakteri yapısı ve fizyolojisi",
+    "Mikroorganizma genetiği 1",
+    "Mikroorganizma genetiği 2",
+    "Virusların genel özellikleri ve sınıflandırılması",
+    "Mantarların genel özellikleri ve sınıflandırılması",
+    "Parazitlerin genel özellikleri ve sınıflandırılması",
+    "Mikroorganizma konak ilişkileri",
+    "İmmunolojiye giriş, immun sistem hücre ve organları",
+    "İmmun yanıt mekanizmaları",
+    "Antimikrobiyal ajanlar ve direnç mekanizmaları",
+    "Sterilizasyon ve dezenfeksiyon ilkeleri ve uygulamaları"
+   ],
+   "kod": "GBM2101"
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-biyokimya-1",
+   "ad": "Biyokimya",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Biyokimyaya Giriş",
+    "Hücre Yapısı",
+    "Biyomoleküller",
+    "Su ve Sulu Çözeltilerin Özellikleri",
+    "Tampon çözeltiler ve Canlılıardaki Önemi",
+    "Amino asitler ve Peptidler",
+    "Proteinler",
+    "Enzimler",
+    "Karbonhidratlar",
+    "Glikokonjügatlar",
+    "Nükleik asitler",
+    "Lipidler",
+    "Lipid türevi diğer biyolojik moleküller",
+    "Biyolojik Membran Yapısı"
+   ],
+   "kod": "GBM2102"
+  }
+ ]
+}
