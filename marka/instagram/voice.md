@@ -57,4 +57,4 @@ Hepsi sitede gerçekten olan şeyler:
 
 - **Anahtar kelime (CTA):** PLAN (yorumlara "PLAN" yazana finale kalan haftalara göre çalışma planı şablonu gönderilir)
 - **Anahtar kelime ne gönderir:** `marka/instagram/gonderiler/02-finale-6-hafta-plan` görselleri + site linki
-- **Link nereye gidiyor:** e-üni ana sayfası (açılıştan önce "Çok yakında" sayfası)
+- **Link nereye gidiyor:** https://euni.com.tr (e-üni ana sayfası) (açılıştan önce "Çok yakında" sayfası)

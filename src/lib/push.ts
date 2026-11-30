@@ -12,7 +12,7 @@ function ayarla() {
   if (ayarlandi) return;
   const iletisim =
     process.env.VAPID_SUBJECT ||
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://e-uni.vercel.app");
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://euni.com.tr");
   webpush.setVapidDetails(iletisim, process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY!, process.env.VAPID_PRIVATE_KEY!);
   ayarlandi = true;
 }
