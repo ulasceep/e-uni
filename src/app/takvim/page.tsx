@@ -5,7 +5,6 @@ import { SINAV_TURLERI, planOlustur } from "@/lib/calismaPlani";
 import { adminMi, bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
 import { ogrencininDersleri } from "@/lib/okulMufredati";
 import { gunAdi, trGun, trSaat } from "@/lib/zaman";
-import BildirimIzni from "@/components/BildirimIzni";
 import { GorevSatiri, SinavEkleFormu, SinavSilDugmesi } from "./Bilesenler";
 
 export const dynamic = "force-dynamic";
@@ -140,8 +139,7 @@ export default async function TakvimSayfasi() {
         </section>
       )}
 
-      <section className="mt-12 grid gap-4 md:grid-cols-2">
-        <BildirimIzni />
+      <section className="mt-12 max-w-2xl">
         <div className="kart">
           <p className="baslik text-lg">Plan nasıl hazırlanıyor?</p>
           <ul className="mt-2 space-y-1.5 text-sm text-slate-600">

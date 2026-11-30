@@ -19,14 +19,20 @@ const DURUM: Record<KisiselNot["durum"], [string, string]> = {
   hata: ["Hata", "bg-pembe text-pembe-koyu"],
 };
 
-export default async function NotlarSayfasi() {
+export default async function NotlarSayfasi({ searchParams }: { searchParams: Promise<{ ders?: string }> }) {
   const oturum = await uyelikGerekli("/asistan/notlar");
+  const { ders: dersFiltresi } = await searchParams;
   const [notlar, kullanim, dersler] = await Promise.all([
     notlariListele(oturum.kullaniciId),
     aylikKullanim(oturum.kullaniciId),
     bolumDersleri(oturum.profil.bolumId).then((l) => ogrencininDersleri(oturum.profil, l)),
   ]);
   const dersAdi = new Map(dersler.map((d) => [d.id, d.ad]));
+  // Notlarım: derse göre filtre (yalnızca notu olan dersler listelenir)
+  const notluDersler = [...new Set(notlar.map((n) => n.dersId).filter((id): id is string => Boolean(id && dersAdi.has(id))))];
+  const filtre = dersFiltresi && notluDersler.includes(dersFiltresi) ? dersFiltresi : null;
+  const gosterilen = filtre ? notlar.filter((n) => n.dersId === filtre) : notlar;
+  const cip = (etkin: boolean) => `rounded-full px-3 py-1.5 text-sm font-bold transition ${etkin ? "bg-dugme text-white" : "bg-mavi-50 text-mavi-700 hover:bg-mavi-100"}`;
 
   return (
     <div className="kapsayici py-12">
@@ -72,11 +78,21 @@ export default async function NotlarSayfasi() {
 
       <section className="mt-12">
         <h2 className="baslik text-2xl">Notlarım</h2>
+        {notluDersler.length > 0 && (
+          <nav aria-label="Derse göre filtrele" className="mt-4 flex flex-wrap gap-2">
+            <Link href="/asistan/notlar" aria-current={!filtre ? "page" : undefined} className={cip(!filtre)}>Tümü ({notlar.length})</Link>
+            {notluDersler.map((id) => (
+              <Link key={id} href={`/asistan/notlar?ders=${id}`} aria-current={filtre === id ? "page" : undefined} className={cip(filtre === id)}>
+                {dersAdi.get(id)} ({notlar.filter((n) => n.dersId === id).length})
+              </Link>
+            ))}
+          </nav>
+        )}
         {notlar.length === 0 ? (
           <p className="kart mt-4 text-center text-sm text-slate-500">Henüz not yüklemedin. İlk notunu yukarıdan yükleyebilirsin.</p>
         ) : (
           <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {notlar.map((n) => {
+            {gosterilen.map((n) => {
               const [ad, renk] = DURUM[n.durum];
               return (
                 <li key={n.id}>

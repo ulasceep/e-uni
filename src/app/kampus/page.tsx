@@ -100,9 +100,17 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
           <div className="kart p-4 lg:hidden">
             <DersSecici kanallar={liste.map((k) => ({ id: k.id, ad: k.kod ? `${k.kod} · ${k.ad}` : k.ad, etiket: k.sinif ? `${k.sinif}. sınıf` : undefined }))} secili={dersId ?? "tumu"} parametreler={mevcut} />
           </div>
-          <nav className="kart hidden p-3 lg:block" aria-label="Kanallar">
-            <p className="px-3 pb-2 pt-1 text-xs font-bold uppercase tracking-wider text-slate-500">Kanallar</p>
-            <ul className="max-h-[60vh] space-y-0.5 overflow-y-auto overscroll-contain">
+          {/* Kanal listesi kapalı gelir; tıklayınca açılır */}
+          <details className="kart group hidden p-3 lg:block">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-2 rounded-xl px-3 py-2 hover:bg-mavi-50">
+              <span className="min-w-0">
+                <span className="block text-xs font-bold uppercase tracking-wider text-slate-500">Kanallar</span>
+                <span className="block truncate text-sm font-bold text-mavi-800"># {secili ? kanalAdi.get(secili.id) : dersId === "genel" ? "Bölüm geneli" : "Tüm dersler"}</span>
+              </span>
+              <span aria-hidden className="shrink-0 text-slate-500 transition group-open:rotate-180">▾</span>
+            </summary>
+            <nav aria-label="Kanallar">
+            <ul className="mt-2 max-h-[60vh] space-y-0.5 overflow-y-auto overscroll-contain">
               <li><Link href={adres({ ders: undefined, sayfa: undefined })} aria-current={!dersId ? "page" : undefined} className={kanal(!dersId)}><span aria-hidden className="text-slate-500">#</span> Tüm dersler</Link></li>
               {liste.map((k) => (
                 <li key={k.id}>
@@ -114,7 +122,8 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
               ))}
             </ul>
             {liste.length <= 1 && <p className="px-3 pt-2 text-xs text-slate-500">Bölümünün ders listesi hazırlanıyor; şimdilik bölüm genelinde paylaşım yapabilirsin.</p>}
-          </nav>
+            </nav>
+          </details>
         </aside>
 
         {/* ============ Akış ============ */}
