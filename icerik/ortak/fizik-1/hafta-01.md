@@ -243,3 +243,94 @@ Bir uçak önce 300 km kuzeye, sonra 400 km doğuya uçuyor. (a) Toplam yer değ
 A = 2î − ĵ + k̂ ve B = î + 3ĵ − 2k̂ için A × B vektörel çarpımını hesaplayınız ve sonucun A'ya dik olduğunu gösteriniz.
 = A × B = (AᵧB_z − A_zBᵧ)î − (AₓB_z − A_zBₓ)ĵ + (AₓBᵧ − AᵧBₓ)k̂ = ((−1)(−2) − 1·3)î − (2·(−2) − 1·1)ĵ + (2·3 − (−1)·1)k̂ = (2 − 3)î − (−4 − 1)ĵ + (6 + 1)k̂ = −î + 5ĵ + 7k̂. Diklik: A · (A × B) = 2(−1) + (−1)(5) + 1(7) = −2 − 5 + 7 = 0 ✓. Puanlama: formül 2, bileşenler 2 + 2 + 2, diklik kontrolü 2.
 > Determinantta ortadaki (ĵ) bileşenin önündeki eksi işareti en sık unutulan adımdır.
+
+## kolay
+
+? klasik
+90 km/h hızı m/s'ye, 15 m/s hızı km/h'ye çeviriniz; dönüşüm çarpanını gösteriniz.
+= 90 km/h × (1000 m/1 km) × (1 h/3600 s) = 25 m/s. 15 m/s × 3,6 = 54 km/h. Puanlama: çarpanın yazılması 4, iki dönüşüm 3 + 3.
+> km/h → m/s için 3,6'ya böl, m/s → km/h için 3,6 ile çarp.
+
+? klasik
+3,5 cm² kaç m²'dir? 2 L kaç cm³ ve kaç m³'tür?
+= 1 cm² = 10⁻⁴ m² ⇒ 3,5 cm² = 3,5 × 10⁻⁴ m². 2 L = 2000 cm³ = 2 × 10⁻³ m³. Puanlama: alan 4, hacim 3 + 3.
+> Kare birimlerde çarpanın karesi, küp birimlerde küpü alınır.
+
+? klasik
+A = 6î − 8ĵ vektörünün büyüklüğünü ve +x ekseniyle yaptığı açıyı bulunuz.
+= |A| = √(36 + 64) = 10. tan θ = −8/6 ⇒ θ ≈ −53,1° (IV. çeyrek, ya da 306,9°). Puanlama: büyüklük 4, açı 4, çeyrek yorumu 2.
+> Açıyı bulurken bileşenlerin işaretlerine göre çeyrek seçilmelidir.
+
+? klasik
+Büyüklüğü 20 N olan bir kuvvet +x ekseniyle 120° açı yapıyor. Kuvvetin x ve y bileşenlerini bulunuz.
+= Fₓ = 20 cos 120° = 20 · (−1/2) = −10 N. Fᵧ = 20 sin 120° = 20 · (√3/2) ≈ 17,3 N. Puanlama: her bileşen 4, işaret yorumu 2.
+> Açı ikinci çeyrekte olduğundan x bileşeni negatiftir.
+
+? klasik
+A = 2î + 3ĵ ve B = −î + 4ĵ vektörleri için 2A − B vektörünü ve büyüklüğünü bulunuz.
+= 2A = 4î + 6ĵ; 2A − B = 5î + 2ĵ. |2A − B| = √(25 + 4) = √29 ≈ 5,39. Puanlama: vektör işlemi 5, büyüklük 5.
+> Vektör işlemleri bileşen bileşen yapılır.
+
+? klasik
+F = ma bağıntısının boyutsal olarak tutarlı olduğunu ve kuvvetin SI birimini temel birimler cinsinden gösteriniz.
+= [F] = [M][L][T]⁻² ve [m][a] = [M] · [L][T]⁻² aynıdır. Birim: 1 N = 1 kg · m/s². Puanlama: boyut analizi 5, birim 5.
+> Boyut analizi, bir denklemin iki tarafının aynı boyutta olup olmadığını kontrol eder.
+
+## orta
+
+? klasik
+A = 3î + 4ĵ ve B = 4î − 3ĵ vektörlerinin dik olduğunu skaler çarpımla gösteriniz; A + B'nin büyüklüğünü Pisagor ile kontrol ediniz.
+= A · B = 12 − 12 = 0 ⇒ dik. |A| = |B| = 5. A + B = 7î + ĵ ⇒ |A + B| = √50 = 5√2; Pisagor: √(5² + 5²) = 5√2 ✓. Puanlama: skaler çarpım 4, toplam 3, kontrol 3.
+> Dik vektörlerin bileşkesinin büyüklüğü Pisagor teoremiyle bulunur.
+
+? klasik
+Bir yürüyüşçü 4 km doğuya, sonra 3 km kuzeye, sonra 8 km batıya yürüyor. Toplam yer değiştirmesinin büyüklüğünü ve yönünü bulunuz.
+= Doğu +x, kuzey +y: d = (4 − 8)î + 3ĵ = −4î + 3ĵ km. |d| = 5 km. Yön: tan α = 3/4, batının ≈ 36,9° kuzeyi. Puanlama: bileşenler 4, büyüklük 3, yön 3.
+> Yer değiştirme vektörlerin toplamıdır; alınan yol (15 km) farklıdır.
+
+? klasik
+A = 2î − ĵ + 2k̂ ve B = î + 2ĵ + 2k̂ vektörleri arasındaki açıyı bulunuz.
+= A · B = 2 − 2 + 4 = 4. |A| = 3, |B| = 3. cos θ = 4/9 ⇒ θ ≈ 63,6°. Puanlama: skaler çarpım 3, büyüklükler 3, açı 4.
+> cos θ = A · B/(|A||B|).
+
+? klasik
+v = (2 m/s)î + (3 m/s)ĵ hızıyla hareket eden bir cismin 4 s'deki yer değiştirmesini ve bu yer değiştirmenin büyüklüğünü bulunuz.
+= d = v t = 8î + 12ĵ m. |d| = √(64 + 144) = √208 ≈ 14,4 m. Puanlama: vektör 5, büyüklük 5.
+> Sabit hızda yer değiştirme d = v t vektörel olarak hesaplanır.
+
+? klasik
+Bir sarkacın periyodunun T = 2π√(L/g) olduğu biliniyor. Boyut analiziyle bu formülün boyutsal olarak tutarlı olduğunu gösteriniz; 2π çarpanının neden boyut analiziyle bulunamayacağını açıklayınız.
+= [L/g] = [L]/([L][T]⁻²) = [T]² ⇒ √ = [T] ✓. 2π boyutsuz bir sayıdır; boyut analizi yalnızca birimlerin nasıl birleştiğini gösterir, sayısal katsayıları vermez. Puanlama: boyut analizi 6, açıklama 4.
+> Boyutsuz sabitler deney ya da tam türetme ile bulunur.
+
+? klasik
+A = î + 2ĵ ve B = 3î − ĵ vektörleri için A × B'yi ve A ile B'nin oluşturduğu paralelkenarın alanını bulunuz.
+= A × B = (AₓBᵧ − AᵧBₓ)k̂ = (1·(−1) − 2·3)k̂ = −7k̂. Alan |A × B| = 7. Puanlama: çapraz çarpım 6, alan 4.
+> Çapraz çarpımın büyüklüğü paralelkenar alanıdır.
+
+## zor
+
+? klasik
+A = î + 2ĵ − k̂ ve B = 2î − ĵ + k̂ vektörlerinin çapraz çarpımını bulunuz ve sonucun her iki vektöre de dik olduğunu gösteriniz.
+= A × B = (2·1 − (−1)(−1))î − (1·1 − (−1)·2)ĵ + (1·(−1) − 2·2)k̂ = (2 − 1)î − (1 + 2)ĵ + (−1 − 4)k̂ = î − 3ĵ − 5k̂. Kontrol: A · (A × B) = 1 − 6 + 5 = 0; B · (A × B) = 2 + 3 − 5 = 0 ✓. Puanlama: çapraz çarpım 6, iki diklik kontrolü 4.
+> Determinantta ĵ bileşeninin önündeki eksi işareti unutulmamalıdır.
+
+? klasik
+Büyüklükleri 5 N ve 12 N olan iki kuvvetin bileşkesi 13 N ise kuvvetler arasındaki açı nedir? Bileşke 7 N ve 17 N olabilir mi?
+= R² = A² + B² + 2AB cos θ ⇒ 169 = 25 + 144 + 120 cos θ ⇒ cos θ = 0 ⇒ θ = 90°. Bileşke 12 − 5 = 7 N (zıt yön, θ = 180°) ile 12 + 5 = 17 N (aynı yön, θ = 0°) arasında olabilir; uç değerler de mümkündür. Puanlama: kosinüs bağıntısı 4, açı 3, sınırlar 3.
+> İki vektörün bileşkesi |A − B| ile A + B arasında değer alır.
+
+? klasik
+Bir nehirde akıntı 2 m/s doğuya, tekne suya göre 4 m/s kuzeye gidiyor. Teknenin yere göre hızının büyüklüğünü ve yönünü vektör toplamıyla bulunuz; nehir 100 m genişse tekne karşı kıyıya varınca akıntı yönünde ne kadar sürüklenmiş olur?
+= v = 2î + 4ĵ ⇒ |v| = √20 ≈ 4,47 m/s; yön kuzeyin tan⁻¹(2/4) ≈ 26,6° doğusu. Geçiş süresi 100/4 = 25 s ⇒ sürüklenme 2 · 25 = 50 m. Puanlama: vektör toplamı 3, büyüklük ve yön 3, süre 2, sürüklenme 2.
+> Kıyıya dik hız bileşeni geçiş süresini belirler.
+
+? klasik
+r = 3î + 4ĵ (m) konum vektörüne uygulanan F = 2î − ĵ (N) kuvvetinin orijine göre torkunu τ = r × F ile hesaplayınız.
+= τ = (rₓFᵧ − rᵧFₓ)k̂ = (3·(−1) − 4·2)k̂ = (−3 − 8)k̂ = −11k̂ N·m. Büyüklük 11 N·m, yön −z (saat yönünde). Puanlama: formül 3, hesap 5, yön yorumu 2.
+> Düzlemde çapraz çarpım yalnızca k̂ bileşenine sahiptir.
+
+? klasik
+A ve B vektörleri için |A + B|² = |A|² + |B|² + 2A · B eşitliğini kanıtlayınız ve |A + B| = |A − B| ise A ⟂ B olduğunu gösteriniz.
+= |A + B|² = (A + B) · (A + B) = A · A + 2A · B + B · B = |A|² + |B|² + 2A · B. Benzer şekilde |A − B|² = |A|² + |B|² − 2A · B. Eşitlikten 4A · B = 0 ⇒ A · B = 0 ⇒ A ⟂ B. Puanlama: ilk kanıt 5, ikinci açılım 2, sonuç 3.
+> Skaler çarpımın dağılma özelliği vektör özdeşliklerinin temelidir.
