@@ -243,3 +243,94 @@ Kütlesi 2 kg olan bir blok, k = 500 N/m olan yatay bir yaya 4 m/s hızla çarp�
 Bir cisme etki eden kuvvet F(x) = (6 − 2x) N'dur. Cisim x = 0'dan x = 5 m'ye hareket ederken kuvvetin yaptığı işi bulunuz. Kuvvetin hangi noktada yön değiştirdiğini ve işin hangi aralıkta pozitif, hangi aralıkta negatif olduğunu açıklayınız.
 = W = ∫₀⁵ (6 − 2x) dx = [6x − x²]₀⁵ = 30 − 25 = 5 J. F = 0 ⇒ x = 3 m. 0 < x < 3'te F > 0 (harekete destek), iş ∫₀³ = 18 − 9 = 9 J (pozitif). 3 < x < 5'te F < 0, iş ∫₃⁵ = (30 − 25) − (18 − 9) = −4 J (negatif). Toplam 9 − 4 = 5 J. Puanlama: integral 4, yön değişim noktası 2, aralık işleri 3, toplam 1.
 > F–x grafiğinde x ekseninin altında kalan alan negatif iştir.
+
+## kolay
+
+? klasik
+50 N'luk yatay bir kuvvet bir kutuyu yatayda 8 m itiyor. Yapılan işi bulunuz; kuvvet yatayla 60° açı yapsaydı iş ne olurdu?
+= Yatay: W = 50 · 8 = 400 J. 60° ile: W = 50 · 8 · cos 60° = 200 J. Puanlama: her durum 5.
+> İşte yalnızca kuvvetin yer değiştirme yönündeki bileşeni etkilidir.
+
+? klasik
+1500 kg'lık bir aracın hızı 10 m/s'den 20 m/s'ye çıkıyor. Kinetik enerjideki değişimi ve net işi bulunuz.
+= K₁ = ½ · 1500 · 100 = 75 000 J; K₂ = 300 000 J. ΔK = 225 000 J = W_net. Puanlama: iki kinetik enerji 6, ΔK ve teorem 4.
+> İş–kinetik enerji teoremi: W_net = ΔK.
+
+? klasik
+k = 400 N/m olan bir yayı 5 cm germek için gereken işi bulunuz.
+= W = ½kx² = ½ · 400 · 0,05² = 0,5 J. Puanlama: formül 4, birim dönüşümü 3, sonuç 3.
+> Uzamayı metreye çevirmeyi unutma.
+
+? klasik
+80 kg'lık bir kişi 10 s'de 5 m yükseğe merdivenle çıkıyor (g = 10 m/s²). Yaptığı işi ve ortalama gücü bulunuz.
+= W = mgh = 4000 J. P = 400 W. Puanlama: iş 5, güç 5.
+> Güç, birim zamanda yapılan iştir.
+
+? klasik
+Düzgün dairesel hareket yapan bir cisme etki eden merkezcil kuvvetin bir tam turda yaptığı işi bulunuz ve nedenini açıklayınız.
+= W = 0. Merkezcil kuvvet her an hıza diktir (θ = 90°) ⇒ F · dr = 0; ayrıca sürat değişmediği için ΔK = 0. Puanlama: sonuç 4, diklik gerekçesi 3, iş–enerji gerekçesi 3.
+> Hıza dik kuvvetler iş yapmaz.
+
+? klasik
+2 kg'lık bir cisme sürtünmesiz yüzeyde 36 J net iş yapılıyor; cisim 2 m/s ile başlıyor. Son hızını bulunuz.
+= ½ · 2 · v² − ½ · 2 · 4 = 36 ⇒ v² − 4 = 36 ⇒ v = √40 ≈ 6,32 m/s. Puanlama: teorem 5, sonuç 5.
+> İlk kinetik enerji sıfır değilse ΔK hesabında çıkarılmalıdır.
+
+## orta
+
+? klasik
+10 kg'lık bir kutu μₖ = 0,25 olan yatay zeminde 60 N'luk yatay kuvvetle 5 m çekiliyor (g = 10 m/s²). Her kuvvetin işini ve kutunun son hızını bulunuz (durgun başlangıç).
+= W_F = 300 J; f = 25 N ⇒ W_f = −125 J; ağırlık ve normal: 0. W_net = 175 J = ½ · 10 · v² ⇒ v = √35 ≈ 5,92 m/s. Puanlama: işler 5, net iş 2, hız 3.
+> Sürtünmenin işi negatiftir.
+
+? klasik
+F(x) = 2x + 3 (N) kuvveti cismi x = 1 m'den x = 4 m'ye götürüyor. Kuvvetin yaptığı işi bulunuz.
+= W = ∫₁⁴ (2x + 3) dx = [x² + 3x]₁⁴ = 28 − 4 = 24 J. Puanlama: integral 5, sınırlar 3, sonuç 2.
+> Değişken kuvvetin işi integralle bulunur.
+
+? klasik
+k = 500 N/m'lik yayı 0,1 m'den 0,3 m'ye germek için gereken işi bulunuz.
+= W = ½k(x₂² − x₁²) = 250(0,09 − 0,01) = 20 J. Puanlama: formül 5, hesap 5.
+> Yay işi uzamanın karesine bağlıdır.
+
+? klasik
+900 kg'lık bir araç 30 m/s hızla giderken frene basılıyor ve 45 m'de duruyor. Ortalama fren kuvvetini iş–enerji teoremiyle bulunuz.
+= −F · 45 = 0 − ½ · 900 · 900 ⇒ F = 405 000/45 = 9000 N. Puanlama: teorem 5, sonuç 5.
+> Fren kuvveti hareketin tersi yönünde iş yapar.
+
+? klasik
+Bir motor 1200 kg'lık asansörü 3 m/s sabit hızla yukarı taşıyor (g = 10 m/s², sürtünme yok). Motorun gücünü bulunuz.
+= Sabit hızda F = mg = 12 000 N ⇒ P = Fv = 36 000 W = 36 kW. Puanlama: kuvvet 4, P = Fv 4, sonuç 2.
+> Sabit hızda motor kuvveti ağırlığı dengeler.
+
+? klasik
+F = (4î − 2ĵ + k̂) N kuvveti cismi d = (3î + ĵ − 2k̂) m yer değiştiriyor. Kuvvetin işini ve kuvvet ile yer değiştirme arasındaki açının kosinüsünü bulunuz.
+= W = 12 − 2 − 2 = 8 J. |F| = √21, |d| = √14 ⇒ cos θ = 8/√294 ≈ 0,467. Puanlama: iş 5, büyüklükler 3, cos θ 2.
+> İş, kuvvet ve yer değiştirme vektörlerinin skaler çarpımıdır.
+
+## zor
+
+? klasik
+Bir cisme etki eden kuvvet F(x) = −kx + bx³ biçimindedir (k = 10 N/m, b = 40 N/m³). Cisim x = 0'dan x = 0,5 m'ye giderken kuvvetin yaptığı işi bulunuz.
+= W = ∫₀^0,5 (−10x + 40x³) dx = [−5x² + 10x⁴]₀^0,5 = −1,25 + 0,625 = −0,625 J. Puanlama: integral 5, hesap 3, işaret yorumu 2.
+> Negatif iş, kuvvetin net olarak harekete karşı koyduğunu gösterir.
+
+? klasik
+3 kg'lık bir blok k = 300 N/m olan yaya 5 m/s ile çarpıyor; zemin sürtünmesiz. Yayın en büyük sıkışmasını bulunuz; zeminde μₖ = 0,2 olsaydı sıkışma için denklemi kurup çözünüz (g = 10 m/s²).
+= Sürtünmesiz: ½mv² = ½kx² ⇒ 37,5 = 150x² ⇒ x = 0,5 m. Sürtünmeli: 37,5 = 150x² + 6x ⇒ 150x² + 6x − 37,5 = 0 ⇒ x = [−6 + √(36 + 22 500)]/300 = (−6 + 150,12)/300 ≈ 0,48 m. Puanlama: sürtünmesiz 4, sürtünmeli denklem 3, çözüm 3.
+> Sürtünme varsa kinetik enerjinin bir kısmı ısıya gider.
+
+? klasik
+Bir araç motoru sabit 60 kW güçle çalışıyor. Araca etki eden toplam direnç kuvveti 2400 N ise aracın ulaşabileceği en büyük hızı bulunuz.
+= En büyük hızda motor kuvveti = direnç: P = Fv ⇒ v = 60 000/2400 = 25 m/s (90 km/h). Puanlama: koşul 4, formül 3, sonuç 3.
+> Sabit güçte hız arttıkça motor kuvveti azalır; dirençle eşitlendiği an hız en büyüktür.
+
+? klasik
+0,2 kg'lık bir top 30 m/s ile düşey yukarı atılıyor ve 40 m yükselebiliyor (g = 10 m/s²). Hava direncinin yaptığı işi ve ortalama direnç kuvvetini bulunuz.
+= ΔK = −½ · 0,2 · 900 = −90 J. Ağırlığın işi −mgh = −80 J. W_hava = −90 + 80 = −10 J ⇒ ortalama direnç 10/40 = 0,25 N. Puanlama: ΔK 3, ağırlık işi 3, hava işi 2, kuvvet 2.
+> Toplam iş tüm kuvvetlerin işlerinin toplamıdır.
+
+? klasik
+İş–kinetik enerji teoremini sabit kuvvet altında tek boyutta, sabit ivmeli hareket denklemlerinden türetiniz.
+= F = ma ve v² = v₀² + 2ad ⇒ ad = (v² − v₀²)/2. W = Fd = m a d = m(v² − v₀²)/2 = ½mv² − ½mv₀² = ΔK. Puanlama: Newton yasası 2, kinematik denklem 3, türetme 4, sonuç 1.
+> Teorem değişken kuvvetler için de geçerlidir (integralle kanıtlanır).
