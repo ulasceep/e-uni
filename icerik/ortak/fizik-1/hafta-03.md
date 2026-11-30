@@ -243,3 +243,94 @@ Bir top yerden 25 m/s hızla atılıyor ve 30 m uzaklıktaki 10 m yüksekliğind
 Düzgün dairesel hareket yapan bir cismin merkezcil ivmesinin a = v²/r olduğunu, konum vektörü r(t) = r cos(ωt) î + r sin(ωt) ĵ alarak türev yoluyla gösteriniz.
 = v(t) = dr/dt = −rω sin(ωt) î + rω cos(ωt) ĵ ⇒ |v| = rω. a(t) = dv/dt = −rω² cos(ωt) î − rω² sin(ωt) ĵ = −ω² r(t). Yani ivme konum vektörüne zıt yönde (merkeze doğru) ve büyüklüğü |a| = ω²r. v = rω ⇒ ω = v/r ⇒ |a| = (v/r)² r = v²/r. Puanlama: hız türevi 3, ivme türevi 3, a = −ω²r yorumu 2, v²/r'ye dönüşüm 2.
 > a = −ω²r ifadesi ivmenin her an merkeze doğru olduğunu doğrudan gösterir.
+
+## kolay
+
+? klasik
+20 m yükseklikten 10 m/s ile yatay atılan bir cismin düşme süresini, yatay menzilini ve yere çarpma hızının büyüklüğünü bulunuz (g = 10 m/s²).
+= t = √(2h/g) = √4 = 2 s. x = 10 · 2 = 20 m. vᵧ = gt = 20 m/s ⇒ v = √(100 + 400) = √500 ≈ 22,4 m/s. Puanlama: süre 3, menzil 3, hız 4.
+> Yatay atışta düşey hareket serbest düşmedir.
+
+? klasik
+30 m/s ile yatayla 30° açıyla atılan bir cismin hız bileşenlerini, tepe süresini ve maksimum yüksekliğini bulunuz (g = 10 m/s²).
+= v₀ₓ = 30 cos 30° ≈ 26 m/s, v₀ᵧ = 15 m/s. t_tepe = 1,5 s. H = 15²/20 = 11,25 m. Puanlama: bileşenler 4, tepe süresi 3, yükseklik 3.
+> Tepe noktasında yalnızca düşey hız sıfırdır.
+
+? klasik
+Yarıçapı 0,5 m olan bir tekerlek dakikada 120 tur atıyor. Periyodu, çevresindeki bir noktanın süratini ve merkezcil ivmesini bulunuz.
+= f = 2 Hz ⇒ T = 0,5 s. v = 2πr/T = 2π · 0,5/0,5 = 2π ≈ 6,28 m/s. a = v²/r = 4π²/0,5 = 8π² ≈ 79 m/s². Puanlama: periyot 3, sürat 3, ivme 4.
+> Dakikadaki tur sayısını önce saniyedeki frekansa çevir.
+
+? klasik
+r(t) = (4t) î + (2t² − t) ĵ (m, s) konum vektörü için hız ve ivme vektörlerini bulunuz.
+= v = 4î + (4t − 1)ĵ m/s; a = 4ĵ m/s² (sabit). Puanlama: hız 5, ivme 5.
+> Vektörün türevi bileşen bileşen alınır.
+
+? klasik
+Aynı hızla 37° ve 53° açılarla atılan iki cismin menzillerini karşılaştırınız; hangisi daha yükseğe çıkar?
+= R = v₀² sin 2θ/g; sin 74° = sin 106° olduğundan menziller eşittir (tümler açılar). H = v₀² sin²θ/(2g): sin 53° > sin 37° ⇒ 53° ile atılan daha yükseğe çıkar. Puanlama: menzil karşılaştırması 5, yükseklik 5.
+> Tümler açılar aynı menzili, büyük açı daha yüksek yörüngeyi verir.
+
+? klasik
+60 m genişliğindeki bir nehirde akıntı 4 m/s'dir. Suya göre 3 m/s hızla akıntıya dik yönelen yüzücü karşıya kaç saniyede geçer ve ne kadar sürüklenir?
+= t = 60/3 = 20 s. Sürüklenme 4 · 20 = 80 m. Puanlama: süre 5, sürüklenme 5.
+> Geçiş süresini yalnızca dik bileşen belirler.
+
+## orta
+
+? klasik
+Bir futbol topu 25 m/s ile yatayla 53° açıyla vuruluyor (sin 53° = 0,8, cos 53° = 0,6, g = 10 m/s²). Topun 40 m uzaklıktaki 2,5 m yüksekliğindeki kalenin üstünden geçip geçmediğini belirleyiniz.
+= vₓ = 15 m/s, vᵧ = 20 m/s. x = 40 m'ye varış t = 40/15 = 8/3 s. y = 20(8/3) − 5(64/9) = 53,33 − 35,56 = 17,8 m > 2,5 m ⇒ kalenin üstünden geçer. Puanlama: bileşenler 2, süre 3, yükseklik 4, sonuç 1.
+> Belirli bir x konumundaki yükseklik için önce o noktaya varış süresi bulunur.
+
+? klasik
+Bir uçak 200 m/s yatay hızla 500 m yükseklikte uçarken bir yardım paketi bırakıyor (g = 10 m/s²). Paket yere ne kadar sürede düşer ve uçak hedefin ne kadar gerisindeyken paketi bırakmalıdır?
+= t = √(2 · 500/10) = 10 s. Yatay mesafe 200 · 10 = 2000 m. Paket hedeften 2000 m önce (geride) bırakılmalıdır. Puanlama: süre 4, mesafe 4, yorum 2.
+> Bırakılan paket uçağın yatay hızını taşır.
+
+? klasik
+Düzgün dairesel hareket yapan bir cisim 4 m yarıçaplı çemberde 2 s'de bir tur atıyor. Sürati, açısal hızı ve merkezcil ivmesini bulunuz.
+= v = 2π · 4/2 = 4π ≈ 12,6 m/s; ω = 2π/2 = π rad/s; a = ω²r = 4π² ≈ 39,5 m/s². Puanlama: sürat 3, açısal hız 3, ivme 4.
+> a = v²/r = ω²r iki yoldan da aynı sonucu verir.
+
+? klasik
+Eğik atışta menzilin R = v₀² sin 2θ/g olduğunu türetiniz (aynı seviyeye düşme, hava direnci yok).
+= Uçuş süresi: y = v₀ sin θ t − ½gt² = 0 ⇒ T = 2v₀ sin θ/g. Menzil R = v₀ cos θ · T = 2v₀² sin θ cos θ/g = v₀² sin 2θ/g. Puanlama: uçuş süresi 4, menzil ifadesi 4, sin 2θ özdeşliği 2.
+> sin 2θ = 2 sin θ cos θ özdeşliği formülü sadeleştirir.
+
+? klasik
+Bir araç yarıçapı 100 m olan virajda sürati 20 m/s iken 3 m/s² teğetsel ivmeyle hızlanıyor. Toplam ivmenin büyüklüğünü ve hız vektörüyle yaptığı açıyı bulunuz.
+= a_r = 400/100 = 4 m/s², a_t = 3 m/s² ⇒ a = 5 m/s². Hız teğet yönünde olduğundan açı tan φ = a_r/a_t = 4/3 ⇒ φ ≈ 53°. Puanlama: merkezcil ivme 3, toplam 3, açı 4.
+> Teğetsel ivme hız yönünde, merkezcil ivme ona dik doğrultudadır.
+
+? klasik
+Yağmur damlaları düşey olarak 10 m/s ile düşüyor. Bir bisikletli damlaları düşeyle 30° açıyla geliyormuş gibi görüyor. Bisikletlinin hızı nedir?
+= Bağıl hız: v_damla/bisiklet = v_damla − v_bisiklet. Yatay bileşen v_b, düşey 10 m/s; tan 30° = v_b/10 ⇒ v_b = 10/√3 ≈ 5,77 m/s. Puanlama: bağıl hız 4, geometri 4, sonuç 2.
+> Bağıl harekette gözlemcinin hızı ters yönde eklenir.
+
+## zor
+
+? klasik
+Bir top 20 m yüksekliğindeki bir kulenin tepesinden 20 m/s hızla yatayla 30° yukarı atılıyor (g = 10 m/s²). Topun havada kalma süresini ve kulenin dibinden ne kadar uzağa düştüğünü bulunuz.
+= v₀ₓ = 10√3 ≈ 17,3 m/s, v₀ᵧ = 10 m/s. Yer y = −20: −20 = 10t − 5t² ⇒ t² − 2t − 4 = 0 ⇒ t = 1 + √5 ≈ 3,24 s. x = 17,3 · 3,24 ≈ 56 m. Puanlama: bileşenler 2, denklem 3, kök 3, menzil 2.
+> Atış yüksekten yapılınca düşme seviyesi negatif konum olarak alınır.
+
+? klasik
+Yerden atılan bir cismin maksimum yüksekliği menzilinin yarısı ise atış açısının tanjantını bulunuz.
+= H/R = (v₀² sin²θ/2g)/(2v₀² sin θ cos θ/g) = tan θ/4. H = R/2 ⇒ tan θ/4 = 1/2 ⇒ tan θ = 2 (θ ≈ 63,4°). Puanlama: oran ifadesi 5, denklem 3, sonuç 2.
+> H/R = tan θ/4 genel bağıntısı birçok soruyu hızlandırır.
+
+? klasik
+Akıntı hızı 3 m/s olan 120 m genişliğindeki nehirde tekne suya göre 5 m/s hızla gidiyor. (a) En kısa sürede karşıya geçmek için nasıl yönelmeli ve süre ne olur? (b) Tam karşıdaki noktaya varmak için nasıl yönelmeli ve süre ne olur?
+= (a) Akıntıya dik yönel: t = 120/5 = 24 s (sürüklenme 72 m). (b) Akıntıya karşı bileşen 3 m/s olmalı: sin α = 3/5 ⇒ α ≈ 37° (dikle). Dik bileşen 4 m/s ⇒ t = 30 s. Puanlama: (a) 4, (b) yönelme 3, süre 3.
+> En kısa süre ile en kısa yol farklı yönelmeler gerektirir.
+
+? klasik
+r(t) = (R cos ωt) î + (R sin ωt) ĵ konum vektörü için hızın her an konuma dik olduğunu skaler çarpımla gösteriniz ve hız büyüklüğünün Rω olduğunu bulunuz.
+= v = −Rω sin ωt î + Rω cos ωt ĵ. r · v = −R²ω sin ωt cos ωt + R²ω sin ωt cos ωt = 0 ⇒ dik. |v| = Rω√(sin² + cos²) = Rω. Puanlama: türev 3, skaler çarpım 4, büyüklük 3.
+> Dairesel harekette hız her zaman yarıçapa diktir.
+
+? klasik
+Bir oyuncu topu yerden 20 m/s ile atıyor ve top 20√3 ≈ 34,6 m ileriye düşüyor (g = 10 m/s²). Olası atış açılarını bulunuz.
+= R = v₀² sin 2θ/g ⇒ 20√3 = 400 sin 2θ/10 ⇒ sin 2θ = √3/2 ⇒ 2θ = 60° veya 120° ⇒ θ = 30° veya 60°. Puanlama: formül 3, denklem 3, iki çözüm 4.
+> sin 2θ = k denkleminin [0°, 90°] aralığında genelde iki çözümü vardır.
