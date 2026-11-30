@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const kazanimlar = [
-  { ikon: "🗂", baslik: "Bölümüne özel içerik", metin: "Bölümünün dersleri hafta hafta müfredatıyla (dönemlik: seçtiğin 8 ders, yıllık: tüm dersler).", renk: "bg-lila" },
+  { ikon: "🗂", baslik: "Bölümüne özel içerik", metin: "Bölümünün dersleri hafta hafta müfredatıyla (dönemlik: seçtiğin 8 ders, yaz okulu: 4 ders, yıllık: tüm dersler).", renk: "bg-lila" },
   { ikon: "✎", baslik: "Sınırsız örnek sınav", metin: "Haftaları, zorluğu, süreyi sen seç; gerçek sınav gibi çöz.", renk: "bg-nane" },
   { ikon: "✦", baslik: "Kişisel asistan", metin: "Çözdüğün sorulara ve baktığın konulara göre zayıf yönlerini bulur, ne çalışman gerektiğini söyler.", renk: "bg-seftali" },
   { ikon: "📈", baslik: "İlerleme takibi", metin: "Hangi haftada zayıfsın, ders ders başarı grafiğin.", renk: "bg-limon" },

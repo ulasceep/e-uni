@@ -62,7 +62,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
       </div>
       {donemlik && !paketKilitli && katalog.length > 0 && (
         <div className="mt-4 flex max-w-2xl flex-col gap-3 rounded-2xl border-2 border-marka-seftali/40 bg-seftali/50 p-4 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm text-slate-700"><b>Dönemlik paketinin 8 dersini seç.</b> Bu dönem aldığın dersleri seçip onayladığında o dersler tamamen açılır.</p>
+          <p className="text-sm text-slate-700"><b>Paketinin {oturum.uyelik.dersSiniri} dersini seç.</b> Bu dönem aldığın dersleri seçip onayladığında o dersler tamamen açılır.</p>
           <Link href="/dersler/sec" className="btn-ana shrink-0 py-2 text-sm">Derslerimi seç</Link>
         </div>
       )}

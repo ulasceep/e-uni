@@ -1,18 +1,35 @@
 import "server-only";
 import { sql } from "./db";
 
+/**
+ * dersSiniri: paketin açtığı en fazla ders sayısı (boş: süreye göre, 300+ gün tüm dersler, daha kısası 8 ders)
+ * satisAylari: yalnızca bu aylarda (1-12, Türkiye saati) satılır (boş: her zaman), ör. Yaz Okulu [6, 7, 8]
+ */
 export type Paket = {
   id: string; ad: string; aciklama: string; fiyatKurus: number; gun: number; aktif: boolean; oneCikan: boolean; sira: number;
+  dersSiniri: number | null; satisAylari: number[] | null;
 };
-type Satir = { id: string; ad: string; aciklama: string; fiyat_kurus: number; gun: number; aktif: boolean; one_cikan: boolean; sira: number };
-const cevir = (p: Satir): Paket => ({ id: p.id, ad: p.ad, aciklama: p.aciklama, fiyatKurus: p.fiyat_kurus, gun: p.gun, aktif: p.aktif, oneCikan: p.one_cikan, sira: p.sira });
+type Satir = { id: string; ad: string; aciklama: string; fiyat_kurus: number; gun: number; aktif: boolean; one_cikan: boolean; sira: number; ders_siniri?: number | null; satis_aylari?: number[] | null };
+const cevir = (p: Satir): Paket => ({
+  id: p.id, ad: p.ad, aciklama: p.aciklama, fiyatKurus: p.fiyat_kurus, gun: p.gun, aktif: p.aktif, oneCikan: p.one_cikan, sira: p.sira,
+  dersSiniri: p.ders_siniri ?? null, satisAylari: p.satis_aylari?.length ? p.satis_aylari : null,
+});
+
+/** Paket şu an satın alınabilir mi (aktif ve satış ayı içinde) */
+export function satista(p: Paket, an = new Date()): boolean {
+  if (!p.aktif) return false;
+  if (!p.satisAylari) return true;
+  const ay = Number(new Intl.DateTimeFormat("en-US", { timeZone: "Europe/Istanbul", month: "numeric" }).format(an));
+  return p.satisAylari.includes(ay);
+}
 
 export async function tumPaketler(): Promise<Paket[]> {
   return (await sql()<Satir[]>`select * from paketler order by sira, fiyat_kurus`).map(cevir);
 }
 
+/** Şu an satışta olan paketler (Yaz Okulu yalnızca yaz aylarında) */
 export async function aktifPaketler(): Promise<Paket[]> {
-  return (await sql()<Satir[]>`select * from paketler where aktif order by sira, fiyat_kurus`).map(cevir);
+  return (await sql()<Satir[]>`select * from paketler where aktif order by sira, fiyat_kurus`).map(cevir).filter((p) => satista(p));
 }
 
 export async function paketGetir(id: string): Promise<Paket | undefined> {
@@ -20,7 +37,7 @@ export async function paketGetir(id: string): Promise<Paket | undefined> {
   return p ? cevir(p) : undefined;
 }
 
-export async function paketKaydet(p: Paket, yeni: boolean): Promise<void> {
+export async function paketKaydet(p: Omit<Paket, "dersSiniri" | "satisAylari">, yeni: boolean): Promise<void> {
   const db = sql();
   if (yeni) {
     const r = await db`
@@ -37,10 +54,14 @@ export async function paketKaydet(p: Paket, yeni: boolean): Promise<void> {
   }
 }
 
-/** Fiyatı en düşük günlük maliyete göre "tasarruf" hesabı için referans paket */
+/**
+ * "Tasarruf": aynı süreyi en kısa (mevsimlik olmayan) paketi art arda alarak karşılamaya göre fark.
+ * Ör. yıllık 1.800 ₺, dönemlik 1.200 ₺ → 2 dönem 2.400 ₺ → 600 ₺ tasarruf. Yalnızca en az iki katı süreli paketlerde gösterilir.
+ */
 export function tasarrufHesapla(paketler: Paket[], p: Paket): number {
-  const enKisa = [...paketler].sort((a, b) => a.gun - b.gun)[0];
-  if (!enKisa || enKisa.id === p.id || p.gun <= enKisa.gun) return 0;
-  const esdeger = Math.round((enKisa.fiyatKurus / enKisa.gun) * p.gun);
-  return Math.max(0, esdeger - p.fiyatKurus);
+  const enKisa = paketler.filter((x) => !x.satisAylari).sort((a, b) => a.gun - b.gun)[0];
+  if (!enKisa || enKisa.id === p.id || p.satisAylari) return 0;
+  const kat = Math.round(p.gun / enKisa.gun);
+  if (kat < 2) return 0;
+  return Math.max(0, kat * enKisa.fiyatKurus - p.fiyatKurus);
 }

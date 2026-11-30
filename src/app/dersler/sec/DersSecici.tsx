@@ -115,7 +115,7 @@ export default function DersSecici({ bolumId, dersler, baslangic, mod, sinir, do
         <div role="dialog" aria-modal="true" aria-labelledby="onay-baslik" className="fixed inset-0 z-50 grid place-items-center bg-mavi-900/40 p-4" onClick={() => setOnay(false)}>
           <div className="kart w-full max-w-md" onClick={(e) => e.stopPropagation()}>
             <h2 id="onay-baslik" className="baslik text-xl">Derslerin kesinleşsin mi?</h2>
-            <p className="mt-2 text-sm text-slate-600">Dönemlik paketin şu <b>{secili.size} dersi</b> açacak. Onayladıktan sonra <b>paket süresince değiştirilemez</b>.</p>
+            <p className="mt-2 text-sm text-slate-600">Paketin şu <b>{secili.size} dersi</b> açacak. Onayladıktan sonra <b>paket süresince değiştirilemez</b>.</p>
             <ul className="mt-3 max-h-48 list-disc overflow-y-auto pl-5 text-sm">
               {dersler.filter((d) => secili.has(d.id)).map((d) => <li key={d.id}>{d.ad}</li>)}
             </ul>

@@ -48,7 +48,7 @@ export default async function PanelSayfasi() {
   const paketSecimiBekliyor = Boolean(oturum.profil) && !adminMi(oturum) && u.kapsam === "secili" && !(await paketDersleriKilitli(oturum));
   const siradakiAdim: { ust: string; baslik: string; aciklama: string; href: string; dugme: string } =
     yarim ? { ust: "Yarım kalan sınav", baslik: `${dersAdi.get(yarim.dersId)?.ad ?? "Sınav"} · ${yarim.soruIdleri.length} soru`, aciklama: "Süre dolmadan kaldığın yerden devam et.", href: `/sinav/${yarim.id}`, dugme: "Sınava dön" }
-    : paketSecimiBekliyor ? { ust: "Dönemlik paket", baslik: "Paketinin 8 dersini seç", aciklama: "Bu dönem aldığın dersleri seçip onayla; seçtiğin dersler tamamen açılır.", href: "/dersler/sec", dugme: "Derslerimi seç" }
+    : paketSecimiBekliyor ? { ust: u.paketAd ?? "Paketin", baslik: `Paketinin ${u.dersSiniri} dersini seç`, aciklama: "Bu dönem aldığın dersleri seçip onayla; seçtiğin dersler tamamen açılır.", href: "/dersler/sec", dugme: "Derslerimi seç" }
     : oturum.profil && !adminMi(oturum) && secim === null ? { ust: "Hoş geldin", baslik: "Derslerini seç", aciklama: "Bu dönem aldığın dersleri işaretle; testler, plan ve Kampüs sana göre gelsin.", href: "/dersler/sec", dugme: "Derslerimi seç" }
     : bugunGorev ? { ust: "Bugünün sıradaki görevi", baslik: bugunGorev.baslik, aciklama: `${bugunGorev.dersAdi} · ~${bugunGorev.sureDk} dk · ${bugunGorev.aciklama}`, href: bugunGorev.href, dugme: "Başla" }
     : !erisim && !adminMi(oturum) ? { ust: "Ücretsiz deneme", baslik: "Derslerinin 1. haftasını ücretsiz çalış", aciklama: "Konu anlatımını oku, haftanın testini çöz; beğenirsen üyeliğe geç.", href: bolumHref, dugme: "Derslerime git" }

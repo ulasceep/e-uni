@@ -137,7 +137,7 @@ const DIGER = [
 
 const SSS: [string, string][] = [
   ["Ücretsiz hesapla neler yapabilirim?", `Kayıt ücretsizdir. Bölümündeki her dersin ${UCRETSIZ_HAFTA}. haftasının konu anlatımını okuyabilir, o haftadan günde birkaç test çözebilir ve Kampüs'ü kullanabilirsin. Kart bilgisi istenmez.`],
-  ["Dönemlik ve yıllık paket farkı nedir?", "Dönemlik paket, dönem başında seçtiğin 8 dersi tüm haftalarıyla açar; seçim dönem boyunca değişmez. Yıllık paket bölümünün tüm derslerini açar ve dönem başına daha ucuzdur."],
+  ["Dönemlik ve yıllık paket farkı nedir?", "Dönemlik paket, dönem başında seçtiğin 8 dersi tüm haftalarıyla açar; seçim dönem boyunca değişmez. Yıllık paket bölümünün tüm derslerini açar ve dönem başına daha ucuzdur. Yaz aylarında (Haziran-Ağustos) 4 derslik Yaz Okulu paketi de satılır."],
   ["Premium üyelik neleri açar?", "Açılan derslerin tüm haftalarının konu anlatımı ve testleri, sınırsız sınav, örnek vize ve final, yanlış defteri, sınav takvimi ve günlük plan, kişisel asistan ve kendi notlarından özet/örnek vize hazırlama."],
   ["Benim okulumun dersleri var mı?", "Kayıtta üniversiteni ve bölümünü seçersin; dersler bölümüne göre gelir. İçeriği henüz hazır olmayan bir ders için istek bırakabilirsin, hazır olunca haber veririz."],
   ["Neden T.C. Kimlik No istiyorsunuz?", "Her öğrencinin tek hesabı olması için kimlik NVİ üzerinden doğrulanır. Numaranın kendisi saklanmaz, yalnızca şifreli bir özeti tutulur."],

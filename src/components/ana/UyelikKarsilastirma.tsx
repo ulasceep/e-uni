@@ -8,7 +8,7 @@ import { AYLIK_NOT_SINIRI } from "@/lib/notAsistani";
 type Hucre = boolean | string;
 const SATIRLAR: { ozellik: string; aciklama?: string; ucretsiz: Hucre; premium: Hucre }[] = [
   { ozellik: "Bölümünün dersleri ve haftalık konu başlıkları", ucretsiz: true, premium: true },
-  { ozellik: "Açılan dersler", aciklama: "Dönemlik pakette dersler dönem başında seçilir, dönem boyunca değişmez", ucretsiz: `Her dersin ${UCRETSIZ_HAFTA}. haftası`, premium: `Dönemlik: seçtiğin ${DONEMLIK_DERS_SINIRI} ders · Yıllık: bölümün tüm dersleri` },
+  { ozellik: "Açılan dersler", aciklama: "Dönemlik ve yaz okulu paketinde dersler başta seçilir, paket süresince değişmez", ucretsiz: `Her dersin ${UCRETSIZ_HAFTA}. haftası`, premium: `Dönemlik: seçtiğin ${DONEMLIK_DERS_SINIRI} ders\nYaz okulu: seçtiğin 4 ders\nYıllık: bölümün tüm dersleri` },
   { ozellik: "Konu anlatımı, notlar ve videolar", ucretsiz: `Her dersin ${UCRETSIZ_HAFTA}. haftası`, premium: "Açılan derslerin tüm haftaları" },
   { ozellik: "Haftalık testler", aciklama: "Anında puan ve her sorunun çözümü", ucretsiz: `${UCRETSIZ_HAFTA}. hafta · günde ${GUNLUK_UCRETSIZ_SINAV} sınav`, premium: "Tüm haftalar · sınırsız" },
   { ozellik: "Örnek vize ve final", aciklama: "Süreli, birden çok haftayı kapsayan deneme", ucretsiz: false, premium: true },
@@ -22,7 +22,7 @@ const SATIRLAR: { ozellik: string; aciklama?: string; ucretsiz: Hucre; premium: 
 function Deger({ d, premium }: { d: Hucre; premium?: boolean }) {
   if (d === true) return <span className={`inline-grid h-7 w-7 place-items-center rounded-full font-bold ${premium ? "bg-dugme text-white" : "bg-nane text-nane-koyu"}`}><span aria-hidden>✓</span><span className="sr-only">Var</span></span>;
   if (d === false) return <span className="inline-grid h-7 w-7 place-items-center rounded-full bg-mavi-50 text-slate-500"><span aria-hidden>–</span><span className="sr-only">Yok</span></span>;
-  return <span className={`text-sm font-semibold ${premium ? "text-mavi-800" : "text-slate-700"}`}>{d}</span>;
+  return <span className={`whitespace-pre-line text-sm font-semibold ${premium ? "text-mavi-800" : "text-slate-700"}`}>{d}</span>;
 }
 
 export default function UyelikKarsilastirma({ premiumFiyat }: { premiumFiyat?: string | null }) {

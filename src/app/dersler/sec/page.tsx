@@ -18,16 +18,17 @@ export default async function DersSecSayfasi() {
   ]);
   if (!katalog.length) redirect(`/dersler/${oturum.profil.bolumId}`);
   const donemlik = oturum.uyelik.kapsam === "secili";
+  const sinir = oturum.uyelik.dersSiniri ?? DONEMLIK_DERS_SINIRI;
   const okul = okulDonemleri(oturum.profil, katalog);
-  const baslangic = (secim ?? onerilenDersIdleri(oturum.profil, katalog)).slice(0, donemlik ? DONEMLIK_DERS_SINIRI : undefined);
+  const baslangic = (secim ?? onerilenDersIdleri(oturum.profil, katalog)).slice(0, donemlik ? sinir : undefined);
   return (
     <div className="kapsayici max-w-3xl pb-28 pt-6 sm:pt-12">
-      <h1 className="baslik text-3xl sm:text-4xl">{kilitli ? "Dönemlik paket derslerin" : "Derslerimi seç"}</h1>
+      <h1 className="baslik text-3xl sm:text-4xl">{kilitli ? "Paketindeki derslerin" : "Derslerimi seç"}</h1>
       {kilitli ? (
-        <p className="mt-2 text-slate-600">Dönemlik paketin bu {secim?.length ?? 0} dersi kapsıyor; paket süresi bitene kadar değiştirilemez. Bölümünün tüm dersleri için <Link href="/uyelik" className="font-bold text-mavi-700 underline">yıllık paket</Link>.</p>
+        <p className="mt-2 text-slate-600">Paketin bu {secim?.length ?? 0} dersi kapsıyor; paket süresi bitene kadar değiştirilemez. Bölümünün tüm dersleri için <Link href="/uyelik" className="font-bold text-mavi-700 underline">yıllık paket</Link>.</p>
       ) : donemlik ? (
         <p className="mt-2 text-slate-600">
-          Dönemlik paketin <b>en fazla {DONEMLIK_DERS_SINIRI} ders</b> kapsıyor. Bu dönem aldığın dersleri seç ve onayla;
+          Paketin <b>en fazla {sinir} ders</b> kapsıyor. Bu dönem aldığın dersleri seç ve onayla;
           <b> onayladıktan sonra paket süresince değiştirilemez.</b> Diğer derslerin 1. haftası yine açık.
         </p>
       ) : (
@@ -44,7 +45,7 @@ export default async function DersSecSayfasi() {
         })}
         baslangic={baslangic}
         mod={kilitli ? "kilitli" : donemlik ? "donemlik" : "serbest"}
-        sinir={DONEMLIK_DERS_SINIRI}
+        sinir={sinir}
         donemNotu={okul.size ? "Dönemler okulunun ders planına göre." : "Dönemler çoğu okulun planına göre; okulunda farklı dönemde olabilir, arama kutusunu kullan."}
       />
     </div>

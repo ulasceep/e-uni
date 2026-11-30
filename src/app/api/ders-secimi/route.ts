@@ -9,7 +9,7 @@ const Istek = z.object({ dersler: z.array(z.string().regex(/^[a-z0-9-]+$/)).max(
 
 /**
  * Öğrenci "Derslerim" listesini kaydeder. Yalnızca kendi bölümünün kataloğundaki dersler kabul edilir.
- * Dönemlik üyelikte en fazla 8 ders seçilir ve kayıt o üyeliğe kilitlenir: üyelik bitene kadar değiştirilemez.
+ * Dönemlik/yaz okulu üyeliğinde paketin ders sınırı kadar (8 / 4) ders seçilir ve kayıt o üyeliğe kilitlenir: üyelik bitene kadar değiştirilemez.
  */
 export async function POST(req: Request) {
   const o = await oturumGetir();
@@ -20,12 +20,13 @@ export async function POST(req: Request) {
   const dersler = [...new Set(s.data.dersler)].filter((id) => katalog.has(id));
 
   const donemlik = o.uyelik.kapsam === "secili" && o.profil.rol !== "admin";
+  const sinir = o.uyelik.dersSiniri ?? DONEMLIK_DERS_SINIRI;
   if (donemlik) {
     if (await paketDersleriKilitli(o)) {
-      return NextResponse.json({ hata: "Dönemlik paketinin dersleri seçildi; paket süresi bitene kadar değiştirilemez." }, { status: 409 });
+      return NextResponse.json({ hata: "Paketinin dersleri seçildi; paket süresi bitene kadar değiştirilemez." }, { status: 409 });
     }
-    if (dersler.length === 0 || dersler.length > DONEMLIK_DERS_SINIRI) {
-      return NextResponse.json({ hata: `Dönemlik pakette 1 ile ${DONEMLIK_DERS_SINIRI} arasında ders seçebilirsin.` }, { status: 400 });
+    if (dersler.length === 0 || dersler.length > sinir) {
+      return NextResponse.json({ hata: `Paketinde 1 ile ${sinir} arasında ders seçebilirsin.` }, { status: 400 });
     }
   }
   const kilit = donemlik ? o.uyelik.aktifId : null;

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { bolumGetir } from "@/lib/depo";
 import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
-import { paketGetir } from "@/lib/paketler";
+import { paketGetir, satista } from "@/lib/paketler";
 import { paytrHazirMi } from "@/lib/paytr";
 import { girisGerekli, tlYaz } from "@/lib/uyelik";
 import OdemeFormu from "./OdemeFormu";
@@ -14,7 +14,7 @@ export const metadata: Metadata = { title: "Ödeme · e-üni", robots: { index: 
 export default async function OdemeSayfasi({ searchParams }: { searchParams: Promise<{ plan?: string }> }) {
   const { plan } = await searchParams;
   const p = plan ? await paketGetir(plan) : undefined;
-  if (!p || !p.aktif) redirect("/uyelik");
+  if (!p || !satista(p)) redirect("/uyelik");
   const oturum = await girisGerekli(`/odeme?plan=${p.id}`);
   if (!oturum.profil) redirect("/giris?hata=profil");
   const bolum = await bolumGetir(oturum.profil.bolumId);

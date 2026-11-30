@@ -42,7 +42,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
         {ucretsiz && (
           <p className="mt-4 max-w-2xl rounded-2xl bg-nane/60 px-4 py-3 text-sm text-slate-700">
             {oturum.uyelik.kapsam === "secili"
-              ? <>Bu ders dönemlik paketinde değil: {UCRETSIZ_HAFTA}. haftadan günde 3 sınav oluşturabilirsin. Tüm dersler için <Link href="/uyelik" className="font-bold text-mavi-700 underline">yıllık paket</Link>.</>
+              ? <>Bu ders paketinde değil: {UCRETSIZ_HAFTA}. haftadan günde 3 sınav oluşturabilirsin. Tüm dersler için <Link href="/uyelik" className="font-bold text-mavi-700 underline">yıllık paket</Link>.</>
               : <>🎁 Ücretsiz denemedesin: {UCRETSIZ_HAFTA}. haftadan günde 3 sınav oluşturabilirsin. Tüm haftalar ve sınırsız sınav için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>.</>}
           </p>
         )}

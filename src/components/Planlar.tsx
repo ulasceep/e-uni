@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { tasarrufHesapla, type Paket } from "@/lib/paketler";
-import { tlYaz } from "@/lib/uyelik";
-
-import { DONEMLIK_DERS_SINIRI, YILLIK_GUN } from "@/lib/uyelik";
+import { DONEMLIK_DERS_SINIRI, tlYaz, YILLIK_GUN } from "@/lib/uyelik";
 
 const ortak = ["Konu anlatımı, notlar ve videolar", "Sınırsız test, örnek vize ve final", "Yanlış defteri ve günlük çalışma planı", "Kişisel asistan", "Kendi notundan özet ve örnek vize"];
 
@@ -13,6 +11,7 @@ export default function Planlar({ paketler, hedef, kapali = false }: { paketler:
       {paketler.map((p) => {
         const tasarruf = tasarrufHesapla(paketler, p);
         const ay = Math.round(p.gun / 30.4);
+        const sinir = p.dersSiniri ?? (p.gun >= YILLIK_GUN ? null : DONEMLIK_DERS_SINIRI);
         return (
           <div key={p.id} className={`kart relative flex flex-col ${p.oneCikan ? "border-2 border-mavi-400 shadow-kabarik" : ""}`}>
             {(p.oneCikan || tasarruf > 0) && (
@@ -21,16 +20,16 @@ export default function Planlar({ paketler, hedef, kapali = false }: { paketler:
             <p className="text-lg font-bold">{p.ad}</p>
             <p className="text-sm text-slate-500">{p.aciklama}</p>
             <p className="mt-4"><span className="text-4xl font-extrabold tracking-tight">{tlYaz(p.fiyatKurus)}</span></p>
-            <p className="text-sm text-slate-500">{p.gun} gün{ay >= 2 ? ` · aylık ~${tlYaz(Math.round(p.fiyatKurus / ay))}` : ""}</p>
+            <p className="text-sm text-slate-500">{ay >= 1 ? `${ay} ay` : `${p.gun} gün`}{ay >= 2 ? ` · aylık ~${tlYaz(Math.round(p.fiyatKurus / ay))}` : ""}</p>
             <ul className="mt-5 flex-1 space-y-2 text-sm">
-              {[p.gun >= YILLIK_GUN ? "Bölümündeki tüm dersler, tüm haftalar" : `Seçtiğin ${DONEMLIK_DERS_SINIRI} ders, tüm haftalar`, ...ortak].map((o, i) => (
-                <li key={o} className="flex gap-2"><span className="text-nane-koyu">✓</span>{i === 0 ? <b>{o}</b> : o}</li>
+              {[sinir ? `Seçtiğin ${sinir} ders, tüm haftalar` : "Bölümündeki tüm dersler, tüm haftalar", ...ortak].map((o) => (
+                <li key={o} className="flex gap-2"><span className="text-nane-koyu">✓</span>{o}</li>
               ))}
             </ul>
             {kapali ? (
               <span aria-disabled className="btn-cerceve mt-6 w-full cursor-not-allowed opacity-60">Yakında satışta</span>
             ) : (
-              <Link href={hedef(p.id)} className={`${p.oneCikan ? "btn-ana" : "btn-cerceve"} mt-6 w-full`}>{p.ad} al</Link>
+              <Link href={hedef(p.id)} className={`${p.oneCikan ? "btn-ana" : "btn-cerceve"} mt-6 w-full`}>Satın al</Link>
             )}
           </div>
         );
