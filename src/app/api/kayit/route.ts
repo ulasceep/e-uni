@@ -96,8 +96,10 @@ async function kayitIsle(req: Request) {
 
   // E-posta doğrulaması: önce kimlik doğrulanır ve koda gider; hesap ancak kod doğru girilince açılır.
   // E-posta kodu zorunlu: e-posta servisi (Resend) kurulmadıysa kod gönderilemez, giriş/kayıt yapılmaz (kod atlanmaz)
-  if (!ikiAdimAcikMi()) return hata("E-posta doğrulama servisi şu an kullanılamıyor. Biraz sonra tekrar dene.", 503);
-  const ikiAdim = true;
+  // EPOSTA_KODU_GECICI_KAPALI=1: e-posta servisi kurulana kadar kodsuz giriş/kayıt (yalnızca Vercel'den bilerek açılır)
+  const geciciKapali = process.env.EPOSTA_KODU_GECICI_KAPALI === "1";
+  if (!ikiAdimAcikMi() && !geciciKapali) return hata("E-posta doğrulama servisi şu an kullanılamıyor. Biraz sonra tekrar dene.", 503);
+  const ikiAdim = ikiAdimAcikMi() && !geciciKapali;
   const kimlikOzeti = veriOzeti({ tc: v.tc, ad: v.ad, soyad: v.soyad, yil: v.dogumYili, gun: v.dogumGun ?? null, ay: v.dogumAy ?? null, yabanci: v.yabanci, eposta: v.eposta });
   let kimlikInceleme = false;
   let kimlikDogrulandi = false;

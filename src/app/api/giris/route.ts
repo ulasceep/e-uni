@@ -23,8 +23,10 @@ export async function POST(req: Request) {
   if (!(await hizSinirlari([["giris-ip", istemciIp(req), 30, 900], ["giris-eposta", eposta, 10, 900]]))) return hata(COK_DENEME, 429);
 
   // E-posta kodu zorunlu: e-posta servisi (Resend) kurulmadıysa kod gönderilemez, giriş/kayıt yapılmaz (kod atlanmaz)
-  if (!ikiAdimAcikMi()) return hata("E-posta doğrulama servisi şu an kullanılamıyor. Biraz sonra tekrar dene.", 503);
-  const ikiAdim = true;
+  // EPOSTA_KODU_GECICI_KAPALI=1: e-posta servisi kurulana kadar kodsuz giriş/kayıt (yalnızca Vercel'den bilerek açılır)
+  const geciciKapali = process.env.EPOSTA_KODU_GECICI_KAPALI === "1";
+  if (!ikiAdimAcikMi() && !geciciKapali) return hata("E-posta doğrulama servisi şu an kullanılamıyor. Biraz sonra tekrar dene.", 503);
+  const ikiAdim = ikiAdimAcikMi() && !geciciKapali;
   // İki adımlı girişte oturum çerezlere yazılmaz: bellekteki geçici istemciyle açılıp şifreli bekletilir
   const supabase = ikiAdim
     ? createClient(supabaseAyar().url, supabaseAyar().anahtar, { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false } })
