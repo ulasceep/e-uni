@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const kazanimlar = [
-  { ikon: "🗂", baslik: "Bölümüne özel içerik", metin: "Kayıtta seçtiğin bölümün tüm dersleri, hafta hafta müfredatıyla.", renk: "bg-lila" },
+  { ikon: "🗂", baslik: "Bölümüne özel içerik", metin: "Bölümünün dersleri hafta hafta müfredatıyla (dönemlik: seçtiğin 8 ders, yıllık: tüm dersler).", renk: "bg-lila" },
   { ikon: "✎", baslik: "Sınırsız örnek sınav", metin: "Haftaları, zorluğu, süreyi sen seç; gerçek sınav gibi çöz.", renk: "bg-nane" },
   { ikon: "✦", baslik: "Kişisel asistan", metin: "Çözdüğün sorulara ve baktığın konulara göre zayıf yönlerini bulur, ne çalışman gerektiğini söyler.", renk: "bg-seftali" },
   { ikon: "📈", baslik: "İlerleme takibi", metin: "Hangi haftada zayıfsın, ders ders başarı grafiğin.", renk: "bg-limon" },
@@ -38,7 +38,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
         <div className="kapsayici relative py-14 text-center">
           <span className="etiket bg-yuzey text-mavi-600 shadow-kart">Üyelik</span>
           <h1 className="baslik mx-auto mt-4 max-w-2xl text-4xl sm:text-5xl">Üye ol, sınavlara <span className="text-mavi-600">hazır</span> gir.</h1>
-          <p className="mx-auto mt-3 max-w-xl text-slate-600">Dönemlik veya yıllık üyelikle bölümünün tüm derslerine sınırsız erişim.</p>
+          <p className="mx-auto mt-3 max-w-xl text-slate-600">Dönemlik paket seçtiğin 8 dersi, yıllık paket bölümünün tüm derslerini açar.</p>
           {gerekli && oturum && !oturum.uyelik.aktif && (
             <p className="mx-auto mt-6 max-w-md rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">Bu içeriğe erişmek için aktif bir üyelik gerekiyor.</p>
           )}

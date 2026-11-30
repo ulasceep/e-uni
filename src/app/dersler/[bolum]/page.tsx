@@ -6,7 +6,8 @@ import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } fro
 import { bolumIstekleri, DURUM_ADI, istekAnahtari } from "@/lib/icerikIstek";
 import IstekDugmesi from "@/components/IstekDugmesi";
 import DersIstekFormu from "@/components/DersIstekFormu";
-import { dersSecimi, onerilenDersIdleri } from "@/lib/okulMufredati";
+import { dersSecimi, okulDonemleri, onerilenDersIdleri } from "@/lib/okulMufredati";
+import { paketDersleriKilitli } from "@/lib/dersErisimi";
 
 export const dynamic = "force-dynamic";
 
@@ -26,9 +27,16 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
     bolumDersleri(bolum.id), mufredatliDersIdleri(), bolumIstekleri(bolum.id, oturum.kullaniciId),
     admin ? Promise.resolve(null) : dersSecimi(oturum.kullaniciId),
   ]);
+  const donemlik = !admin && oturum.uyelik.kapsam === "secili";
+  const paketKilitli = donemlik && (await paketDersleriKilitli(oturum));
+  // Okul planı olan öğrencide dersler okulun dönemlerine göre gruplanır (yalnızca sıralama; liste öğrencinin seçimi)
+  const okulYy = admin ? new Map<string, number>() : okulDonemleri(oturum.profil, katalog);
   // Öğrenci kendi seçtiği dersleri görür; henüz seçmediyse okul planından önerilenleri (yönetici tüm kataloğu)
   const secili = new Set(admin ? katalog.map((d) => d.id) : secim ?? onerilenDersIdleri(oturum.profil, katalog));
-  const dersler = katalog.filter((d) => secili.has(d.id));
+  const dersler = katalog.filter((d) => secili.has(d.id)).map((d) => {
+    const yy = okulYy.get(d.id);
+    return yy ? { ...d, sinif: Math.ceil(yy / 2), donem: (yy % 2 ? "Güz" : "Bahar") as "Güz" | "Bahar" } : d;
+  }).sort((a, b) => a.sinif - b.sinif || (a.donem === b.donem ? 0 : a.donem === "Güz" ? -1 : 1));
   const secimYok = !admin && secim === null && katalog.length > 0;
   const istekHaritasi = new Map(istekler.map((i) => [i.anahtar, i]));
   const dersIstegi = (dersId: string, dersAdi: string) => istekHaritasi.get(istekAnahtari({ tur: "ders", bolumId: bolum.id, dersId, dersAdi }));
@@ -50,9 +58,15 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
       <p className="mt-3 text-sm font-semibold text-mavi-600">{bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <h1 className="baslik text-3xl sm:text-4xl">{bolum.ad}</h1>
-        {!admin && katalog.length > 0 && !secimYok && <Link href="/dersler/sec" className="btn-cerceve py-2 text-sm">✎ Derslerimi düzenle</Link>}
+        {!admin && katalog.length > 0 && !secimYok && !(donemlik && !paketKilitli) && <Link href="/dersler/sec" className="btn-cerceve py-2 text-sm">{paketKilitli ? "🔒 Paket derslerim" : "✎ Derslerimi düzenle"}</Link>}
       </div>
-      {secimYok && (
+      {donemlik && !paketKilitli && katalog.length > 0 && (
+        <div className="mt-4 flex max-w-2xl flex-col gap-3 rounded-2xl border-2 border-marka-seftali/40 bg-seftali/50 p-4 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-sm text-slate-700"><b>Dönemlik paketinin 8 dersini seç.</b> Bu dönem aldığın dersleri seçip onayladığında o dersler tamamen açılır.</p>
+          <Link href="/dersler/sec" className="btn-ana shrink-0 py-2 text-sm">Derslerimi seç</Link>
+        </div>
+      )}
+      {secimYok && !donemlik && (
         <div className="mt-4 flex max-w-2xl flex-col gap-3 rounded-2xl border-2 border-marka-seftali/40 bg-seftali/50 p-4 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-slate-700"><b>Derslerini seç.</b> Şimdilik okulunun planına göre önerdiğimiz dersleri görüyorsun; aldığın dersleri işaretle, liste tam sana göre olsun.</p>
           <Link href="/dersler/sec" className="btn-ana shrink-0 py-2 text-sm">Derslerimi seç</Link>

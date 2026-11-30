@@ -10,6 +10,7 @@ import { defterOzeti } from "@/lib/yanlisDefteri";
 import { trGun } from "@/lib/zaman";
 import YorumFormu from "@/components/yorum/YorumFormu";
 import { dersSecimi } from "@/lib/okulMufredati";
+import { paketDersleriKilitli } from "@/lib/dersErisimi";
 import { kendiYorumum, kisaAd, YORUM_ICIN_SINAV } from "@/lib/yorumlar";
 
 export const dynamic = "force-dynamic";
@@ -44,8 +45,10 @@ export default async function PanelSayfasi() {
   const yarim = sinavlar.find((s) => s.durum !== "bitti" && new Date(s.bitis).getTime() > Date.now());
   const bugunGorev = plan?.gunler.find((g) => g.gun === trGun())?.gorevler.find((g) => !g.tamam);
   const bolumHref = oturum.profil ? `/dersler/${oturum.profil.bolumId}` : "/dersler";
+  const paketSecimiBekliyor = Boolean(oturum.profil) && !adminMi(oturum) && u.kapsam === "secili" && !(await paketDersleriKilitli(oturum));
   const siradakiAdim: { ust: string; baslik: string; aciklama: string; href: string; dugme: string } =
     yarim ? { ust: "Yarım kalan sınav", baslik: `${dersAdi.get(yarim.dersId)?.ad ?? "Sınav"} · ${yarim.soruIdleri.length} soru`, aciklama: "Süre dolmadan kaldığın yerden devam et.", href: `/sinav/${yarim.id}`, dugme: "Sınava dön" }
+    : paketSecimiBekliyor ? { ust: "Dönemlik paket", baslik: "Paketinin 8 dersini seç", aciklama: "Bu dönem aldığın dersleri seçip onayla; seçtiğin dersler tamamen açılır.", href: "/dersler/sec", dugme: "Derslerimi seç" }
     : oturum.profil && !adminMi(oturum) && secim === null ? { ust: "Hoş geldin", baslik: "Derslerini seç", aciklama: "Bu dönem aldığın dersleri işaretle; testler, plan ve Kampüs sana göre gelsin.", href: "/dersler/sec", dugme: "Derslerimi seç" }
     : bugunGorev ? { ust: "Bugünün sıradaki görevi", baslik: bugunGorev.baslik, aciklama: `${bugunGorev.dersAdi} · ~${bugunGorev.sureDk} dk · ${bugunGorev.aciklama}`, href: bugunGorev.href, dugme: "Başla" }
     : !erisim && !adminMi(oturum) ? { ust: "Ücretsiz deneme", baslik: "Derslerinin 1. haftasını ücretsiz çalış", aciklama: "Konu anlatımını oku, haftanın testini çöz; beğenirsen üyeliğe geç.", href: bolumHref, dugme: "Derslerime git" }

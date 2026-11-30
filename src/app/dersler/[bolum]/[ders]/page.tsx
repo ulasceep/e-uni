@@ -2,7 +2,9 @@ import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
-import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
+import { adminMi, bolumErisimi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
+import { dersErisimi, paketDersleriKilitli } from "@/lib/dersErisimi";
+import Link from "next/link";
 import HaftaSecici from "./HaftaSecici";
 import IstekDugmesi from "@/components/IstekDugmesi";
 import { bolumIstekleri, istekAnahtari } from "@/lib/icerikIstek";
@@ -23,7 +25,10 @@ export default async function DersSayfasi({ params, searchParams }: P) {
   const [bolum, ders] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id)) notFound();
   // Öğrencinin okulunda bu dersin kodu ve adı (okul planı eklenmişse)
-  const [mufredat, sayilar, istekler] = await Promise.all([mufredatGetir(ders.id), haftaSoruSayilari(ders.id), bolumIstekleri(bolum.id, oturum.kullaniciId)]);
+  const [mufredat, sayilar, istekler, tamErisim] = await Promise.all([mufredatGetir(ders.id), haftaSoruSayilari(ders.id), bolumIstekleri(bolum.id, oturum.kullaniciId), dersErisimi(oturum, ders.id)]);
+  // Dönemlik üye ama bu ders paketinde değil (ya da paket dersleri henüz seçilmedi)
+  const paketDisi = !tamErisim && oturum.uyelik.kapsam === "secili";
+  const paketSecildi = paketDisi && (await paketDersleriKilitli(oturum));
   const istek = istekler.find((i) => i.anahtar === istekAnahtari({ tur: "ders", bolumId: bolum.id, dersId: ders.id, dersAdi: ders.ad }));
   const soruluHaftalar = aiHazirMi() || !mufredat ? null : mufredat.haftalar.map((h) => h.hafta).filter((h) => (sayilar.get(h) ?? 0) > 0);
 
@@ -42,6 +47,17 @@ export default async function DersSayfasi({ params, searchParams }: P) {
         )}
       </div>
 
+      {paketDisi && (
+        <div className="mt-6 flex max-w-3xl flex-col gap-3 rounded-2xl border-2 border-marka-seftali/40 bg-seftali/50 p-4 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-sm text-slate-700">
+            {paketSecildi
+              ? <>Bu ders <b>dönemlik paketindeki 8 dersten biri değil</b>; yalnızca {UCRETSIZ_HAFTA}. haftası açık. Bölümünün tüm dersleri için yıllık pakete geçebilirsin.</>
+              : <>Dönemlik paketin <b>seçeceğin 8 dersi</b> açar. Derslerini seçip onaylayınca bu dersler tamamen açılır.</>}
+          </p>
+          <Link href={paketSecildi ? "/uyelik" : "/dersler/sec"} className="btn-ana shrink-0 py-2 text-sm">{paketSecildi ? "Paketleri incele" : "Derslerimi seç"}</Link>
+        </div>
+      )}
+
       <div className="mt-8">
         {mufredat ? (
           <>
@@ -49,7 +65,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-lila-koyu" /> Vize dönemi</span>
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-seftali-koyu" /> Final dönemi</span>
             </div>
-            <HaftaSecici dersId={ders.id} dersHref={`/dersler/${bolum.id}/${ders.id}`} haftalar={mufredat.haftalar.map(({ not, ...h }) => ({ ...h, notVar: Boolean(not) }))} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} soruluHaftalar={soruluHaftalar} ucretsizHafta={erisimVarMi(oturum) ? null : UCRETSIZ_HAFTA} />
+            <HaftaSecici dersId={ders.id} dersHref={`/dersler/${bolum.id}/${ders.id}`} haftalar={mufredat.haftalar.map(({ not, ...h }) => ({ ...h, notVar: Boolean(not) }))} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} soruluHaftalar={soruluHaftalar} ucretsizHafta={tamErisim ? null : UCRETSIZ_HAFTA} />
           </>
         ) : (
           <div className="kart">

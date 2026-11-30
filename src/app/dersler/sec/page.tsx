@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
+import Link from "next/link";
 import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
-import { adminMi, profilGerekli } from "@/lib/uyelik";
-import { dersSecimi, onerilenDersIdleri } from "@/lib/okulMufredati";
+import { adminMi, DONEMLIK_DERS_SINIRI, profilGerekli } from "@/lib/uyelik";
+import { dersSecimi, okulDonemleri, onerilenDersIdleri } from "@/lib/okulMufredati";
+import { paketDersleriKilitli } from "@/lib/dersErisimi";
 import DersSecici from "./DersSecici";
 
 export const dynamic = "force-dynamic";
@@ -11,22 +13,39 @@ export const metadata: Metadata = { title: "Derslerimi seç · e-üni", robots: 
 export default async function DersSecSayfasi() {
   const oturum = await profilGerekli("/dersler/sec");
   if (adminMi(oturum)) redirect("/dersler");
-  const [bolum, katalog, hazir, secim] = await Promise.all([
-    bolumGetir(oturum.profil.bolumId), bolumDersleri(oturum.profil.bolumId), mufredatliDersIdleri(), dersSecimi(oturum.kullaniciId),
+  const [bolum, katalog, hazir, secim, kilitli] = await Promise.all([
+    bolumGetir(oturum.profil.bolumId), bolumDersleri(oturum.profil.bolumId), mufredatliDersIdleri(), dersSecimi(oturum.kullaniciId), paketDersleriKilitli(oturum),
   ]);
   if (!katalog.length) redirect(`/dersler/${oturum.profil.bolumId}`);
-  const baslangic = secim ?? onerilenDersIdleri(oturum.profil, katalog);
+  const donemlik = oturum.uyelik.kapsam === "secili";
+  const okul = okulDonemleri(oturum.profil, katalog);
+  const baslangic = (secim ?? onerilenDersIdleri(oturum.profil, katalog)).slice(0, donemlik ? DONEMLIK_DERS_SINIRI : undefined);
   return (
     <div className="kapsayici max-w-3xl pb-28 pt-6 sm:pt-12">
-      <h1 className="baslik text-3xl sm:text-4xl">Derslerimi seç</h1>
-      <p className="mt-2 text-slate-600">
-        {bolum?.ad} dersleri. Bu dönem aldığın ve çalışmak istediğin dersleri işaretle; istediğin zaman değiştirebilirsin.
-        {secim === null && " Okulunun planına göre önerdiklerimizi işaretledik, kontrol et."}
-      </p>
+      <h1 className="baslik text-3xl sm:text-4xl">{kilitli ? "Dönemlik paket derslerin" : "Derslerimi seç"}</h1>
+      {kilitli ? (
+        <p className="mt-2 text-slate-600">Dönemlik paketin bu {secim?.length ?? 0} dersi kapsıyor; paket süresi bitene kadar değiştirilemez. Bölümünün tüm dersleri için <Link href="/uyelik" className="font-bold text-mavi-700 underline">yıllık paket</Link>.</p>
+      ) : donemlik ? (
+        <p className="mt-2 text-slate-600">
+          Dönemlik paketin <b>en fazla {DONEMLIK_DERS_SINIRI} ders</b> kapsıyor. Bu dönem aldığın dersleri seç ve onayla;
+          <b> onayladıktan sonra paket süresince değiştirilemez.</b> Diğer derslerin 1. haftası yine açık.
+        </p>
+      ) : (
+        <p className="mt-2 text-slate-600">
+          {bolum?.ad} dersleri. Aldığın ve çalışmak istediğin dersleri işaretle; istediğin zaman değiştirebilirsin.
+          {secim === null && " Okulunun planına göre önerdiklerimizi işaretledik, kontrol et."}
+        </p>
+      )}
       <DersSecici
         bolumId={oturum.profil.bolumId}
-        dersler={katalog.map((d) => ({ id: d.id, ad: d.ad, sinif: d.sinif, donem: d.donem, hazir: hazir.has(d.id) }))}
+        dersler={katalog.map((d) => {
+          const yy = okul.get(d.id);
+          return { id: d.id, ad: d.ad, sinif: yy ? Math.ceil(yy / 2) : d.sinif, donem: yy ? (yy % 2 ? "Güz" : "Bahar") : d.donem, hazir: hazir.has(d.id) };
+        })}
         baslangic={baslangic}
+        mod={kilitli ? "kilitli" : donemlik ? "donemlik" : "serbest"}
+        sinir={DONEMLIK_DERS_SINIRI}
+        donemNotu={okul.size ? "Dönemler okulunun ders planına göre." : "Dönemler çoğu okulun planına göre; okulunda farklı dönemde olabilir, arama kutusunu kullan."}
       />
     </div>
   );

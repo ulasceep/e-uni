@@ -3,7 +3,8 @@ import Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
 import { dersGetir, sinavKaydet, sonSinavSayisi } from "@/lib/depo";
 import { SinavHatasi, SORU_SAYILARI, SURELER, TIPLER, ZORLUKLAR, sinavOlustur } from "@/lib/sinav";
-import { GUNLUK_UCRETSIZ_SINAV, UCRETSIZ_HAFTA, adminMi, bolumErisimi, erisimVarMi, oturumGetir } from "@/lib/uyelik";
+import { GUNLUK_UCRETSIZ_SINAV, UCRETSIZ_HAFTA, adminMi, bolumErisimi, oturumGetir } from "@/lib/uyelik";
+import { dersErisimi } from "@/lib/dersErisimi";
 
 export const maxDuration = 300;
 
@@ -22,8 +23,12 @@ export async function POST(req: Request) {
   const sonuc = Istek.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) return NextResponse.json({ hata: "Sınav ayarları geçersiz." }, { status: 400 });
 
-  // Ücretsiz deneme: üyeliği olmayan öğrenci yalnızca deneme haftasından, günde sınırlı sayıda sınav oluşturur
-  const ucretsiz = !erisimVarMi(oturum);
+  const ders = await dersGetir(sonuc.data.dersId);
+  if (!ders || !bolumErisimi({ ...oturum, profil: oturum.profil }, ders.bolumId)) {
+    return NextResponse.json({ hata: "Bu derse erişimin yok." }, { status: 403 });
+  }
+  // Ücretsiz deneme (üyeliği olmayan ya da ders dönemlik paketinde değilse): öğrenci yalnızca deneme haftasından, günde sınırlı sayıda sınav oluşturur
+  const ucretsiz = !(await dersErisimi(oturum, ders.id));
   if (ucretsiz) {
     if (sonuc.data.haftalar.some((h) => h !== UCRETSIZ_HAFTA)) {
       return NextResponse.json({ hata: `Ücretsiz denemede yalnızca ${UCRETSIZ_HAFTA}. haftadan sınav oluşturabilirsin. Tüm haftalar için üyelik gerekiyor.` }, { status: 402 });
@@ -33,10 +38,6 @@ export async function POST(req: Request) {
     }
   }
 
-  const ders = await dersGetir(sonuc.data.dersId);
-  if (!ders || !bolumErisimi({ ...oturum, profil: oturum.profil }, ders.bolumId)) {
-    return NextResponse.json({ hata: "Bu derse erişimin yok." }, { status: 403 });
-  }
   if (!adminMi(oturum) && (await sonSinavSayisi(oturum.kullaniciId, 10)) >= 8) {
     return NextResponse.json({ hata: "Çok fazla sınav oluşturdun, birkaç dakika sonra tekrar dene." }, { status: 429 });
   }

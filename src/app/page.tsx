@@ -137,7 +137,8 @@ const DIGER = [
 
 const SSS: [string, string][] = [
   ["Ücretsiz hesapla neler yapabilirim?", `Kayıt ücretsizdir. Bölümündeki her dersin ${UCRETSIZ_HAFTA}. haftasının konu anlatımını okuyabilir, o haftadan günde birkaç test çözebilir ve Kampüs'ü kullanabilirsin. Kart bilgisi istenmez.`],
-  ["Premium üyelik neleri açar?", "Tüm haftaların konu anlatımı ve testleri, sınırsız sınav, örnek vize ve final, yanlış defteri, sınav takvimi ve günlük plan, kişisel asistan ve kendi notlarından özet/örnek vize hazırlama."],
+  ["Dönemlik ve yıllık paket farkı nedir?", "Dönemlik paket, dönem başında seçtiğin 8 dersi tüm haftalarıyla açar; seçim dönem boyunca değişmez. Yıllık paket bölümünün tüm derslerini açar ve dönem başına daha ucuzdur."],
+  ["Premium üyelik neleri açar?", "Açılan derslerin tüm haftalarının konu anlatımı ve testleri, sınırsız sınav, örnek vize ve final, yanlış defteri, sınav takvimi ve günlük plan, kişisel asistan ve kendi notlarından özet/örnek vize hazırlama."],
   ["Benim okulumun dersleri var mı?", "Kayıtta üniversiteni ve bölümünü seçersin; dersler bölümüne göre gelir. İçeriği henüz hazır olmayan bir ders için istek bırakabilirsin, hazır olunca haber veririz."],
   ["Neden T.C. Kimlik No istiyorsunuz?", "Her öğrencinin tek hesabı olması için kimlik NVİ üzerinden doğrulanır. Numaranın kendisi saklanmaz, yalnızca şifreli bir özeti tutulur."],
   ["Ödeme nasıl alınıyor?", "Ödemeler PayTR güvenli ödeme altyapısıyla kredi/banka kartıyla alınır; kart bilgilerin bize ulaşmaz."],
@@ -295,7 +296,7 @@ export default async function AnaSayfa() {
           </div>
 
           <h3 id="paketler" className="belir baslik mt-20 scroll-mt-24 text-center text-2xl sm:text-3xl">Premium paketler</h3>
-          <p className="belir mt-2 text-center text-slate-600">Dönemlik ya da yıllık; bölümünün tüm derslerine sınırsız erişim. Otomatik yenileme yok.</p>
+          <p className="belir mt-2 text-center text-slate-600">Dönemlik paket seçtiğin 8 dersi, yıllık paket bölümünün tüm derslerini açar. Otomatik yenileme yok.</p>
           <div className="belir mt-8"><Planlar paketler={paketler} hedef={(id) => (oturum ? `/odeme?plan=${id}` : "/kayit")} /></div>
         </section>
 

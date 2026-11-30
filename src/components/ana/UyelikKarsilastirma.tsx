@@ -1,4 +1,4 @@
-import { GUNLUK_UCRETSIZ_SINAV, UCRETSIZ_HAFTA } from "@/lib/uyelik";
+import { DONEMLIK_DERS_SINIRI, GUNLUK_UCRETSIZ_SINAV, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import { AYLIK_NOT_SINIRI } from "@/lib/notAsistani";
 
 /**
@@ -8,7 +8,8 @@ import { AYLIK_NOT_SINIRI } from "@/lib/notAsistani";
 type Hucre = boolean | string;
 const SATIRLAR: { ozellik: string; aciklama?: string; ucretsiz: Hucre; premium: Hucre }[] = [
   { ozellik: "Bölümünün dersleri ve haftalık konu başlıkları", ucretsiz: true, premium: true },
-  { ozellik: "Konu anlatımı, notlar ve videolar", ucretsiz: `Her dersin ${UCRETSIZ_HAFTA}. haftası`, premium: "Tüm haftalar" },
+  { ozellik: "Açılan dersler", aciklama: "Dönemlik pakette dersler dönem başında seçilir, dönem boyunca değişmez", ucretsiz: `Her dersin ${UCRETSIZ_HAFTA}. haftası`, premium: `Dönemlik: seçtiğin ${DONEMLIK_DERS_SINIRI} ders · Yıllık: bölümün tüm dersleri` },
+  { ozellik: "Konu anlatımı, notlar ve videolar", ucretsiz: `Her dersin ${UCRETSIZ_HAFTA}. haftası`, premium: "Açılan derslerin tüm haftaları" },
   { ozellik: "Haftalık testler", aciklama: "Anında puan ve her sorunun çözümü", ucretsiz: `${UCRETSIZ_HAFTA}. hafta · günde ${GUNLUK_UCRETSIZ_SINAV} sınav`, premium: "Tüm haftalar · sınırsız" },
   { ozellik: "Örnek vize ve final", aciklama: "Süreli, birden çok haftayı kapsayan deneme", ucretsiz: false, premium: true },
   { ozellik: "Yanlış defteri", aciklama: "Yanlışlar zamanı gelince yeniden sorulur", ucretsiz: false, premium: true },

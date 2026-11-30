@@ -5,7 +5,8 @@ import NotGosterici, { notBasliklari } from "@/components/NotGosterici";
 import DersVideolari from "@/components/DersVideosu";
 import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
-import { bolumErisimi, haftaErisimi, profilGerekli } from "@/lib/uyelik";
+import { bolumErisimi, profilGerekli } from "@/lib/uyelik";
+import { dersHaftaErisimi } from "@/lib/dersErisimi";
 import OkumaKaydi from "./OkumaKaydi";
 import IstekDugmesi from "@/components/IstekDugmesi";
 import { bolumIstekleri, istekAnahtari } from "@/lib/icerikIstek";
@@ -25,8 +26,8 @@ export default async function DersNotu({ params }: P) {
   const { bolum: bolumId, ders: dersId, hafta: haftaMetni } = await params;
   const no = Number(haftaMetni);
   const oturum = await profilGerekli(`/dersler/${bolumId}/${dersId}/hafta/${haftaMetni}`);
-  // Üyeliği olmayan öğrenci yalnızca ücretsiz deneme haftasını okuyabilir
-  if (!haftaErisimi(oturum, no)) redirect("/uyelik?gerekli=1");
+  // Üyeliği olmayan (ya da dersi dönemlik paketinde olmayan) öğrenci yalnızca ücretsiz deneme haftasını okuyabilir
+  if (!(await dersHaftaErisimi(oturum, dersId, no))) redirect("/uyelik?gerekli=1");
   const [bolum, ders, mufredat, sayilar] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId), mufredatGetir(dersId), haftaSoruSayilari(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id) || !mufredat) notFound();
   const hafta = mufredat.haftalar.find((h) => h.hafta === no);

@@ -10,7 +10,14 @@ export const tlYaz = (kurus: number) => (kurus / 100).toLocaleString("tr-TR", { 
 export type Profil = {
   id: string; ad: string; soyad: string; dogumYili: number; universite: string; bolumId: string; sinif: number; rol: "ogrenci" | "admin";
 };
-export type Uyelik = { aktif: boolean; paketAd: string | null; bitis: string | null };
+/**
+ * kapsam: "tum" = bölümün tüm dersleri (yıllık, 300+ gün), "secili" = dönemlik/yaz okulu: yalnızca onaylanan en fazla 8 ders
+ * aktifId: şu an geçerli üyelik kaydı (dönemlik ders kilidi bu kayda bağlanır)
+ */
+export type Uyelik = { aktif: boolean; paketAd: string | null; bitis: string | null; kapsam: "tum" | "secili" | null; aktifId: string | null };
+/** Bu süreden uzun üyelik "yıllık" sayılır ve bölümün tüm derslerini açar */
+export const YILLIK_GUN = 300;
+export const DONEMLIK_DERS_SINIRI = 8;
 export type Oturum = { kullaniciId: string; eposta: string; profil: Profil | null; uyelik: Uyelik };
 
 /** Kullanıcı kimliğinden oturum bilgisi (profil + üyelik); çerez gerektirmez (ör. zamanlanmış görevler) */
@@ -19,9 +26,12 @@ export async function kullaniciOturumu(id: string, eposta = ""): Promise<Oturum>
   const [[p], [u]] = await Promise.all([
     db<{ ad: string; soyad: string; dogum_yili: number; universite: string; bolum_id: string; sinif: number; rol: Profil["rol"] }[]>`
       select ad, soyad, dogum_yili, universite, bolum_id, sinif, rol from profiller where id = ${id}`,
-    db<{ paket_ad: string | null; bitis: Date | null; aktif: boolean }[]>`
+    db<{ paket_ad: string | null; bitis: Date | null; aktif: boolean; aktif_id: string | null; tum: boolean }[]>`
       select
         (select paket_ad from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now() order by bitis desc limit 1) as paket_ad,
+        (select id from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now() order by bitis desc limit 1) as aktif_id,
+        exists (select 1 from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now()
+                and bitis - baslangic >= make_interval(days => ${YILLIK_GUN})) as tum,
         (select max(bitis) from uyelikler where kullanici_id = ${id}) as bitis,
         exists (select 1 from uyelikler where kullanici_id = ${id} and baslangic <= now() and bitis > now()) as aktif`,
   ]);
@@ -29,7 +39,10 @@ export async function kullaniciOturumu(id: string, eposta = ""): Promise<Oturum>
     kullaniciId: id,
     eposta,
     profil: p ? { id, ad: p.ad, soyad: p.soyad, dogumYili: p.dogum_yili, universite: p.universite, bolumId: p.bolum_id, sinif: p.sinif, rol: p.rol } : null,
-    uyelik: { aktif: u.aktif, paketAd: u.paket_ad, bitis: u.aktif && u.bitis ? u.bitis.toISOString() : null },
+    uyelik: {
+      aktif: u.aktif, paketAd: u.paket_ad, bitis: u.aktif && u.bitis ? u.bitis.toISOString() : null,
+      kapsam: u.aktif ? (u.tum ? "tum" : "secili") : null, aktifId: u.aktif_id,
+    },
   };
 }
 

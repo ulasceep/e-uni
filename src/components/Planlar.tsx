@@ -2,7 +2,9 @@ import Link from "next/link";
 import { tasarrufHesapla, type Paket } from "@/lib/paketler";
 import { tlYaz } from "@/lib/uyelik";
 
-const ortak = ["Bölümündeki tüm dersler, tüm haftalar", "Konu anlatımı, notlar ve videolar", "Sınırsız test, örnek vize ve final", "Yanlış defteri ve günlük çalışma planı", "Kişisel asistan", "Kendi notundan özet ve örnek vize"];
+import { DONEMLIK_DERS_SINIRI, YILLIK_GUN } from "@/lib/uyelik";
+
+const ortak = ["Konu anlatımı, notlar ve videolar", "Sınırsız test, örnek vize ve final", "Yanlış defteri ve günlük çalışma planı", "Kişisel asistan", "Kendi notundan özet ve örnek vize"];
 
 export default function Planlar({ paketler, hedef, kapali = false }: { paketler: Paket[]; hedef: (paketId: string) => string; kapali?: boolean }) {
   if (!paketler.length) return <p className="text-center text-slate-600">Şu an satışta paket yok.</p>;
@@ -21,7 +23,9 @@ export default function Planlar({ paketler, hedef, kapali = false }: { paketler:
             <p className="mt-4"><span className="text-4xl font-extrabold tracking-tight">{tlYaz(p.fiyatKurus)}</span></p>
             <p className="text-sm text-slate-500">{p.gun} gün{ay >= 2 ? ` · aylık ~${tlYaz(Math.round(p.fiyatKurus / ay))}` : ""}</p>
             <ul className="mt-5 flex-1 space-y-2 text-sm">
-              {ortak.map((o) => <li key={o} className="flex gap-2"><span className="text-nane-koyu">✓</span>{o}</li>)}
+              {[p.gun >= YILLIK_GUN ? "Bölümündeki tüm dersler, tüm haftalar" : `Seçtiğin ${DONEMLIK_DERS_SINIRI} ders, tüm haftalar`, ...ortak].map((o, i) => (
+                <li key={o} className="flex gap-2"><span className="text-nane-koyu">✓</span>{i === 0 ? <b>{o}</b> : o}</li>
+              ))}
             </ul>
             {kapali ? (
               <span aria-disabled className="btn-cerceve mt-6 w-full cursor-not-allowed opacity-60">Yakında satışta</span>

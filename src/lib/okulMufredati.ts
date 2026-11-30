@@ -44,6 +44,15 @@ export function onerilenDersIdleri(profil: { universite: string; bolumId: string
   return bolumDersleri.filter((d) => !profil.sinif || d.sinif <= profil.sinif).map((d) => d.id);
 }
 
+/** Okul planı olan öğrencide katalog derslerinin okuldaki yarıyılı (ders kimliği → yarıyıl). Yalnızca sıralama/gruplama için. */
+export function okulDonemleri(profil: { universite: string; bolumId: string }, bolumDersleri: Ders[]): Map<string, number> {
+  const p = okulPlani(profil.universite, profil.bolumId);
+  const katalog = new Set(bolumDersleri.map((d) => d.id));
+  const m = new Map<string, number>();
+  for (const d of p?.dersler ?? []) if (d.havuz && katalog.has(d.havuz) && !m.has(d.havuz)) m.set(d.havuz, d.yy);
+  return m;
+}
+
 /** Öğrencinin kaydettiği ders seçimi (hiç seçim yapmadıysa null) */
 export async function dersSecimi(kullaniciId: string): Promise<string[] | null> {
   const [r] = await sql()<{ dersler: string[] }[]>`select dersler from ders_secimleri where kullanici_id = ${kullaniciId}`.catch(() => []);
