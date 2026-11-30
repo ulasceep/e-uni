@@ -243,3 +243,94 @@ Sürtünmesiz yatay masadaki 4 kg'lık bir blok, masanın kenarındaki makaradan
 Bir kişi 50 kg'lık bir sandığı yatayla 37° açı yapan bir iple 200 N kuvvetle çekiyor; zemin sürtünmesiz (sin 37° = 0,6, cos 37° = 0,8, g = 10 m/s²). Sandığın ivmesini ve zeminin uyguladığı normal kuvveti bulunuz.
 = Kuvvet bileşenleri: Fₓ = 200 · 0,8 = 160 N, Fᵧ = 200 · 0,6 = 120 N. Yatay: a = 160/50 = 3,2 m/s². Düşey denge: N + 120 − 500 = 0 ⇒ N = 380 N. Puanlama: bileşenler 3, ivme 3, normal kuvvet denklemi 2, sonuç 2.
 > İp yukarı doğru eğik çekiyorsa sandığı biraz kaldırır; normal kuvvet mg'den küçük olur.
+
+## kolay
+
+? klasik
+8 kg kütleli bir cisme sürtünmesiz yatay yüzeyde 24 N yatay kuvvet uygulanıyor. İvmeyi ve 3 s sonraki hızını bulunuz (cisim durgun başlıyor).
+= a = F/m = 3 m/s². v = at = 9 m/s. Puanlama: ivme 5, hız 5.
+> Newton'un ikinci yasası ΣF = ma.
+
+? klasik
+Masada duran 3 kg'lık bir kitaba etki eden kuvvetleri serbest cisim diyagramıyla tarif ediniz ve normal kuvveti bulunuz (g = 10 m/s²).
+= Kuvvetler: aşağı ağırlık mg = 30 N, yukarı normal kuvvet N. Denge ⇒ N = 30 N. Puanlama: SCD 5, denge denklemi 3, sonuç 2.
+> Durgun cisimde net kuvvet sıfırdır.
+
+? klasik
+Bir cisme +x yönünde 15 N ve +y yönünde 20 N kuvvet etki ediyor; kütlesi 5 kg. Net kuvvetin büyüklüğünü ve ivmeyi bulunuz.
+= |ΣF| = √(225 + 400) = 25 N. a = 25/5 = 5 m/s², net kuvvet yönünde (x ekseniyle ≈ 53°). Puanlama: net kuvvet 5, ivme 5.
+> Dik kuvvetlerin bileşkesi Pisagor ile bulunur.
+
+? klasik
+Newton'un üçüncü yasasına göre yere düşmekte olan bir elmanın Dünya'ya uyguladığı kuvveti tarif ediniz. Dünya neden elma kadar ivmelenmez?
+= Elma Dünya'yı, Dünya'nın elmayı çektiği kuvvetle (mg) eşit büyüklükte ve zıt yönde çeker. İvme a = F/m olduğundan Dünya'nın devasa kütlesi (≈ 6 × 10²⁴ kg) ivmesini ihmal edilebilir kılar. Puanlama: etki–tepki tarifi 5, ivme açıklaması 5.
+> Etki–tepki kuvvetleri eşittir ama farklı kütlelere farklı ivme kazandırır.
+
+? klasik
+Kütlesi 50 kg olan bir kişi sabit hızla yükselen asansördeki tartıda kaç N görünür? Asansör 2 m/s² ile yukarı hızlanırsa ne olur? (g = 10 m/s²)
+= Sabit hız: N = mg = 500 N. Yukarı ivmeli: N = m(g + a) = 600 N. Puanlama: her durum 5.
+> Tartı normal kuvveti gösterir.
+
+? klasik
+5 kg'lık bir kutu iple düşey olarak 4 m/s² ivmeyle aşağı indiriliyor. İpteki gerilmeyi bulunuz (g = 10 m/s²).
+= Aşağı pozitif: mg − T = ma ⇒ T = 5(10 − 4) = 30 N. Puanlama: SCD 3, denklem 4, sonuç 3.
+> Aşağı ivmeli harekette gerilme ağırlıktan küçüktür.
+
+## orta
+
+? klasik
+Sürtünmesiz yatay düzlemde m₁ = 4 kg ve m₂ = 6 kg kütleli bloklar birbirine değiyor; m₁'e 30 N yatay kuvvet uygulanıyor. Sistemin ivmesini ve bloklar arasındaki temas kuvvetini bulunuz.
+= a = 30/10 = 3 m/s². m₂ için temas kuvveti F₁₂ = 6 · 3 = 18 N. Puanlama: ivme 4, SCD 3, temas kuvveti 3.
+> Temas kuvveti, ittiği bloğun kütlesiyle orantılıdır.
+
+? klasik
+Bir Atwood makinesinde m₁ = 4 kg ve m₂ = 6 kg kütleler var (g = 10 m/s²). İvmeyi ve ipteki gerilmeyi bulunuz.
+= a = (6 − 4) · 10/10 = 2 m/s². T = m₁(g + a) = 4 · 12 = 48 N (kontrol: 6(10 − 2) = 48). Puanlama: ivme 5, gerilme 5.
+> Her kütle için ayrı denklem yazılıp toplandığında gerilme sadeleşir.
+
+? klasik
+12 kg'lık bir lamba iki iple tavana asılıdır; ipler yatayla 37° ve 53° açı yapıyor (sin 37° = 0,6, cos 37° = 0,8, g = 10 m/s²). İplerdeki gerilmeleri bulunuz.
+= Yatay: T₁ cos 37° = T₂ cos 53° ⇒ 0,8T₁ = 0,6T₂. Düşey: 0,6T₁ + 0,8T₂ = 120. T₂ = (4/3)T₁ ⇒ 0,6T₁ + (16/15)T₁ = 120 ⇒ (5/3)T₁ = 120 ⇒ T₁ = 72 N, T₂ = 96 N. Puanlama: iki denge denklemi 4, çözüm 4, sonuç 2.
+> Asılı cisimde yatay bileşenler birbirini dengeler, düşeyler ağırlığı taşır.
+
+? klasik
+2 kg'lık bir cismin hızı v(t) = (3t)î + (t² − 2)ĵ m/s. t = 2 s'deki net kuvvet vektörünü ve büyüklüğünü bulunuz.
+= a = 3î + 2tĵ ⇒ a(2) = 3î + 4ĵ. F = ma = 6î + 8ĵ N, |F| = 10 N. Puanlama: ivme 4, kuvvet 4, büyüklük 2.
+> Net kuvvet m ile ivme vektörünün çarpımıdır.
+
+? klasik
+40 kg'lık bir sandık, yatayla 30° yukarı açı yapan bir iple 100 N'luk kuvvetle sürtünmesiz zeminde çekiliyor (g = 10 m/s²). İvmeyi ve normal kuvveti bulunuz.
+= Fₓ = 100 cos 30° ≈ 86,6 N ⇒ a ≈ 2,17 m/s². Düşey: N = 400 − 100 sin 30° = 350 N. Puanlama: bileşenler 3, ivme 4, normal kuvvet 3.
+> Yukarı eğik çekiş normal kuvveti azaltır.
+
+? klasik
+Bir asansör 1000 kg ve halatın dayanabileceği en büyük gerilme 13 000 N. Asansör en fazla hangi ivmeyle yukarı hızlanabilir? (g = 10 m/s²)
+= T − mg = ma ⇒ a = (13 000 − 10 000)/1000 = 3 m/s². Puanlama: denklem 5, sonuç 5.
+> Gerilme sınırı, izin verilen en büyük ivmeyi belirler.
+
+## zor
+
+? klasik
+Sürtünmesiz yatay masadaki 3 kg'lık blok, iki taraftaki makaralardan geçen iplerle 2 kg ve 5 kg'lık asılı kütlelere bağlı (makaralar ve ipler ideal, g = 10 m/s²). Sistemin ivmesini ve iki ipteki gerilmeleri bulunuz.
+= Sistem 5 kg tarafına doğru hareket eder: a = (5 − 2) · 10/(2 + 3 + 5) = 3 m/s². 5 kg için: 50 − T₂ = 5 · 3 ⇒ T₂ = 35 N. 2 kg için: T₁ − 20 = 2 · 3 ⇒ T₁ = 26 N. Kontrol (masa): 35 − 26 = 3 · 3 = 9 ✓. Puanlama: ivme 4, iki gerilme 4, kontrol 2.
+> Farklı iplerde gerilmeler farklıdır; her ip kendi denklemini verir.
+
+? klasik
+Kütleleri 1 kg, 2 kg ve 3 kg olan üç blok sürtünmesiz zeminde iplerle bağlı; 3 kg'lık bloğa 24 N kuvvet uygulanıyor (sıra: 1–2–3, kuvvet 3'e). İpteki gerilmeleri bulunuz.
+= a = 24/6 = 4 m/s². 1 ile 2 arasındaki ip yalnızca 1 kg'ı çeker: T₁₂ = 1 · 4 = 4 N. 2 ile 3 arasındaki ip 1 + 2 kg'ı çeker: T₂₃ = 3 · 4 = 12 N. Puanlama: ivme 4, iki gerilme 3 + 3.
+> Bir ipin gerilmesi, arkasında çektiği toplam kütle × ivmedir.
+
+? klasik
+Bir kişi ağırlığı 600 N olan kendini, bir makaradan geçen ipin ucunu tutarak çekiyor; ipin diğer ucu oturduğu 200 N'luk platforma bağlı. Kişi ipi 450 N ile çekerse sistemin ivmesi nedir? (g = 10 m/s²)
+= Sistem (kişi + platform) iki ip parçasıyla yukarı çekilir: 2T − (600 + 200) = (80 kg) a ⇒ 900 − 800 = 80a ⇒ a = 1,25 m/s² yukarı. Puanlama: sistemi seçme 3, iki ip parçası 3, denklem 2, sonuç 2.
+> Kendini çeken kişide ip sisteme iki kez etki eder.
+
+? klasik
+0,5 kg'lık bir top durgun hâlden düşerken üzerine 2 N'luk sabit hava direnci etki ediyor. Topun ivmesini ve 3 s sonraki hızını bulunuz (g = 10 m/s²).
+= mg − f = ma ⇒ 5 − 2 = 0,5a ⇒ a = 6 m/s². v = 6 · 3 = 18 m/s. Puanlama: SCD 3, ivme 4, hız 3.
+> Direnç kuvveti hareket yönüne zıttır.
+
+? klasik
+Bir asansörün tavanından asılı dinamometrede 2 kg'lık bir kütle var. Dinamometre 16 N gösteriyorsa asansörün ivmesini ve olası hareket durumlarını belirtiniz (g = 10 m/s²).
+= T − mg = ma ⇒ 16 − 20 = 2a ⇒ a = −2 m/s² (aşağı). Olası durumlar: asansör aşağı doğru hızlanıyor ya da yukarı giderken yavaşlıyor. Puanlama: denklem 4, ivme 3, iki durum 3.
+> Yalnızca ivmenin yönü bilinir; hızın yönü iki farklı senaryoyla uyumludur.
