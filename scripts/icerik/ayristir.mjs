@@ -77,7 +77,7 @@ export function haftaAyristir(metin, dosya) {
     const yer = `${dosya}:${s.satir}`;
     // Yazım sırasında bırakılmış taslak notları yayına çıkmasın
     const tumu = [s.metin, ...(s.siklar ?? []), s.aciklama, s.ornekCevap].flat().join(" ").toLocaleLowerCase("tr-TR");
-    if (/düzeltilecek|düzeltilmeli|\btodo\b|taslak not/.test(tumu)) hatalar.push(`${yer} taslak notu kalmış ("düzeltilecek" vb.)`);
+    if (/düzeltilecek|düzeltilmeli|\btodo\b|taslak not|\.\.\. yerine|… yerine/.test(tumu)) hatalar.push(`${yer} taslak notu kalmış ("düzeltilecek" vb.)`);
     if (!s.metin) hatalar.push(`${yer} soru metni boş`);
     if (!s.aciklama) hatalar.push(`${yer} açıklama (">") eksik`);
     if (s.tip === "coktan") {

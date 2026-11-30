@@ -243,3 +243,94 @@ f, [a, b]'de sürekli ise (1/(b − a))∫ₐᵇ f(x) dx = f(c) olacak şekilde 
 Riemann toplamının limitini kullanarak ∫₀¹ x dx değerini hesaplayınız (sağ uç noktalarla).
 = Δx = 1/n, xᵢ = i/n. Rₙ = Σᵢ₌₁ⁿ (i/n)(1/n) = (1/n²) Σ i = (1/n²) · n(n + 1)/2 = (n + 1)/(2n). n → ∞ iken (n + 1)/(2n) → 1/2. Dolayısıyla ∫₀¹ x dx = 1/2 (ATT ile kontrol: [x²/2]₀¹ = 1/2). Puanlama: Δx ve noktalar 2, toplamın yazılması 2, toplam formülü 3, limit 3.
 > Σ i = n(n + 1)/2 formülü Riemann limiti sorularının anahtarıdır.
+
+## kolay
+
+? klasik
+∫₁³ (2x + 1) dx integralini hesaplayınız.
+= [x² + x]₁³ = (9 + 3) − (1 + 1) = 10. Puanlama: ters türev 4, sınırlar 4, sonuç 2.
+> Belirli integral: üst sınırdaki değer eksi alt sınırdaki değer.
+
+? klasik
+∫₀^(π/2) sin x dx integralini hesaplayınız ve geometrik anlamını yazınız.
+= [−cos x]₀^(π/2) = 0 − (−1) = 1. sin x bu aralıkta pozitif olduğundan sonuç, eğri ile x ekseni arasındaki alandır. Puanlama: hesap 6, yorum 4.
+> Fonksiyon pozitifse belirli integral alandır.
+
+? klasik
+∫₀¹ eˣ dx + ∫₁² eˣ dx toplamını tek bir integral olarak yazıp hesaplayınız.
+= Aralık birleştirme: ∫₀² eˣ dx = e² − 1. Puanlama: özellik 4, hesap 4, sonuç 2.
+> ∫ₐᵇ + ∫ᵦᶜ = ∫ₐᶜ.
+
+? klasik
+F(x) = ∫₂ˣ (t³ + 1) dt ise F′(x) ve F(2) değerlerini bulunuz.
+= ATT-1: F′(x) = x³ + 1. F(2) = ∫₂² … = 0. Puanlama: F′ 6, F(2) 4.
+> Alt ve üst sınır aynı olan integral sıfırdır.
+
+? klasik
+∫₋₂² x⁵ dx integralini hesaplamadan değerini bulunuz; gerekçenizi yazınız.
+= x⁵ tek fonksiyondur (f(−x) = −f(x)) ve aralık simetriktir ⇒ integral 0. Puanlama: tek fonksiyon gerekçesi 6, sonuç 4.
+> Simetrik aralıkta tek fonksiyonun integrali sıfırdır.
+
+? klasik
+f(x) = 2x fonksiyonunun [0, 4] aralığındaki ortalama değerini bulunuz.
+= f_ort = (1/4)∫₀⁴ 2x dx = (1/4)[x²]₀⁴ = 16/4 = 4. Puanlama: formül 4, integral 4, sonuç 2.
+> Ortalama değer integralin aralık uzunluğuna bölümüdür.
+
+## orta
+
+? klasik
+∫₀² x(x² + 1)² dx integralini sınırları dönüştürerek hesaplayınız.
+= u = x² + 1, du = 2x dx; x = 0 ⇒ u = 1, x = 2 ⇒ u = 5. (1/2)∫₁⁵ u² du = (1/6)[u³]₁⁵ = (125 − 1)/6 = 62/3. Puanlama: dönüşüm 3, sınırlar 3, integral 3, sonuç 1.
+> Sınırları u'ya dönüştürünce x'e geri dönmeye gerek kalmaz.
+
+? klasik
+d/dx ∫₀^(x²) cos t dt ifadesini hesaplayınız.
+= ATT ve zincir kuralı: cos(x²) · 2x = 2x cos(x²). Puanlama: ATT 5, zincir kuralı 4, sonuç 1.
+> Üst sınır x'in fonksiyonuysa f(g(x)) · g′(x).
+
+? klasik
+∫₋₁² |x| dx integralini hesaplayınız.
+= ∫₋₁⁰ (−x) dx + ∫₀² x dx = 1/2 + 2 = 5/2. Puanlama: bölme 4, iki integral 4, sonuç 2.
+> Mutlak değerli integralde içinin sıfır olduğu noktadan bölünür.
+
+? klasik
+f(x) = x² fonksiyonu için [0, 1] aralığında n = 4 eşit parça ve sol uç noktalarla Riemann toplamını hesaplayınız; gerçek değerle karşılaştırınız.
+= Δx = 1/4, noktalar 0, 1/4, 1/2, 3/4. L₄ = (1/4)(0 + 1/16 + 1/4 + 9/16) = (1/4)(14/16) = 7/32 ≈ 0,219. Gerçek değer 1/3 ≈ 0,333; artan fonksiyonda sol uçlar eksik tahmin eder. Puanlama: Δx ve noktalar 3, toplam 4, karşılaştırma 3.
+> Artan fonksiyonda sol uç toplamı alt tahmin, sağ uç toplamı üst tahmindir.
+
+? klasik
+∫₁⁴ (√x − 1/√x) dx integralini hesaplayınız.
+= ∫ (x^(1/2) − x^(−1/2)) dx = (2/3)x^(3/2) − 2x^(1/2). [·]₁⁴ = (16/3 − 4) − (2/3 − 2) = 4/3 + 4/3 = 8/3. Puanlama: ters türev 4, sınırlar 4, sonuç 2.
+> Üslü yazım ters türevi doğrudan verir.
+
+? klasik
+g(x) = ∫₀ˣ (t² − 1) dt fonksiyonunun kritik noktalarını ve türlerini bulunuz.
+= g′(x) = x² − 1 = 0 ⇒ x = ±1. g″(x) = 2x: g″(1) = 2 > 0 ⇒ yerel min; g″(−1) = −2 < 0 ⇒ yerel maks. Puanlama: ATT 3, kritik noktalar 3, sınıflandırma 4.
+> İntegralle tanımlı fonksiyonun türevi, integrandın kendisidir.
+
+## zor
+
+? klasik
+lim (n → ∞) (1/n) Σᵢ₌₁ⁿ (i/n)³ limitini belirli integral olarak yazıp hesaplayınız.
+= Δx = 1/n, xᵢ = i/n ∈ [0, 1], f(x) = x³ ⇒ ∫₀¹ x³ dx = 1/4. Puanlama: integrale çevirme 6, hesap 4.
+> (1/n)Σ f(i/n) biçimindeki limitler ∫₀¹ f(x) dx'tir.
+
+? klasik
+∫₀^√π x sin(x²) dx integralini hesaplayınız.
+= u = x², du = 2x dx; sınırlar 0 → π. (1/2)∫₀^π sin u du = (1/2)[−cos u]₀^π = (1/2)(1 + 1) = 1. Puanlama: dönüşüm 4, sınırlar 3, sonuç 3.
+> Üst sınır √π seçildiği için u'nun sınırı tam π olur.
+
+? klasik
+F(x) = ∫ₓ^(2x) (1/t) dt (x > 0) fonksiyonunun sabit olduğunu gösteriniz ve değerini bulunuz.
+= F′(x) = (1/(2x)) · 2 − 1/x = 0 ⇒ F sabit. F(x) = ln(2x) − ln x = ln 2. Puanlama: türev (iki sınır) 5, sabitlik 2, değer 3.
+> Değişken iki sınırda da varsa: f(üst)·üst′ − f(alt)·alt′.
+
+? klasik
+∫₀² f(x) dx = 5 ve ∫₀² g(x) dx = −1 ise ∫₀² [3f(x) − 2g(x) + 4] dx değerini bulunuz.
+= Doğrusallık: 3 · 5 − 2 · (−1) + ∫₀² 4 dx = 15 + 2 + 8 = 25. Puanlama: doğrusallık 5, sabitin integrali 3, sonuç 2.
+> Sabitin integrali sabit × aralık uzunluğudur.
+
+? klasik
+∫₀¹ x e^(x²) dx integralini hesaplayınız ve sonucu yaklaşık olarak veriniz.
+= u = x², du = 2x dx; sınırlar 0 → 1. (1/2)∫₀¹ eᵘ du = (e − 1)/2 ≈ 0,859. Puanlama: dönüşüm 4, integral 4, sonuç 2.
+> e^(x²) tek başına temel fonksiyonlarla integre edilemez; x çarpanı değişken değiştirmeyi mümkün kılar.
