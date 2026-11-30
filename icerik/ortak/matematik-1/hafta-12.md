@@ -4,8 +4,8 @@
 
 ? coktan
 Kısmi integrasyon formülü aşağıdakilerden hangisidir?
-- ∫ u dv = u v + ∫ v du
 * ∫ u dv = u v − ∫ v du
+- ∫ u dv = u v + ∫ v du
 - ∫ u dv = u′ v − ∫ v du
 - ∫ u dv = ∫ u du · ∫ dv
 - ∫ u dv = u v
@@ -22,9 +22,9 @@ Kısmi integrasyon formülü aşağıdakilerden hangisidir?
 
 ? coktan
 ∫ x eˣ dx integralinde LİATE kuralına göre u ne seçilmelidir?
-* x
 - eˣ
 - x eˣ
+* x
 - dx
 - eˣ dx
 > Cebirsel (A) fonksiyon, üstelden (E) önce gelir; u = x seçilir.
@@ -32,25 +32,25 @@ Kısmi integrasyon formülü aşağıdakilerden hangisidir?
 ? coktan
 ∫ ln x dx nedir?
 - 1/x + C
-* x ln x − x + C
 - x ln x + C
 - (ln x)²/2 + C
+* x ln x − x + C
 - ln x − x + C
 > u = ln x, dv = dx ⇒ x ln x − ∫ x · (1/x) dx = x ln x − x.
 
 ? coktan
 sin²x aşağıdaki ifadelerden hangisine eşittir?
-* (1 − cos 2x)/2
 - (1 + cos 2x)/2
 - 1 − cos 2x
 - sin 2x/2
 - (cos 2x − 1)/2
+* (1 − cos 2x)/2
 > Yarım açı formülü: cos 2x = 1 − 2 sin²x ⇒ sin²x = (1 − cos 2x)/2.
 
 ? coktan
 ∫ dx/√(4 − x²) nedir?
-- arcsin x + C
 * arcsin(x/2) + C
+- arcsin x + C
 - 2 arcsin(x/2) + C
 - arctan(x/2) + C
 - (1/2) arcsin x + C
@@ -58,8 +58,8 @@ sin²x aşağıdaki ifadelerden hangisine eşittir?
 
 ? coktan
 √(9 − x²) içeren bir integralde hangi dönüşüm uygundur?
-* x = 3 sin θ
 - x = 3 tan θ
+* x = 3 sin θ
 - x = 3 sec θ
 - x = 9 sin θ
 - x = sin θ
@@ -85,28 +85,28 @@ sin²x aşağıdaki ifadelerden hangisine eşittir?
 ? coktan
 ∫ x sin x dx nedir?
 - x cos x + sin x + C
-* −x cos x + sin x + C
 - −x cos x − sin x + C
+* −x cos x + sin x + C
 - x sin x + cos x + C
 - −x sin x + C
 > u = x, dv = sin x dx ⇒ v = −cos x. −x cos x + ∫ cos x dx = −x cos x + sin x.
 
 ? coktan
 ∫ sin³x dx nedir?
-* −cos x + cos³x/3 + C
 - cos x − cos³x/3 + C
 - sin⁴x/4 + C
 - −cos³x/3 + C
+* −cos x + cos³x/3 + C
 - 3 sin²x cos x + C
 > sin³x = (1 − cos²x) sin x; u = cos x ⇒ −∫ (1 − u²) du = −u + u³/3.
 
 ? coktan
 ∫ sin²x dx nedir?
 - sin³x/3 + C
-* x/2 − sin(2x)/4 + C
 - x/2 + sin(2x)/4 + C
 - −cos²x/2 + C
 - x − sin(2x)/2 + C
+* x/2 − sin(2x)/4 + C
 > sin²x = (1 − cos 2x)/2 ⇒ x/2 − sin(2x)/4.
 
 ? coktan
@@ -130,28 +130,28 @@ sin²x aşağıdaki ifadelerden hangisine eşittir?
 ? coktan
 ∫ dx/(x² + 9) nedir?
 - arctan(x/3) + C
-* (1/3) arctan(x/3) + C
 - 3 arctan(x/3) + C
+* (1/3) arctan(x/3) + C
 - (1/9) arctan x + C
 - ln(x² + 9) + C
 > ∫ dx/(x² + a²) = (1/a) arctan(x/a); a = 3.
 
 ? coktan
 ∫ cos³x dx nedir?
-* sin x − sin³x/3 + C
 - cos⁴x/4 + C
 - −sin x + sin³x/3 + C
 - sin³x/3 + C
+* sin x − sin³x/3 + C
 - 3 cos²x sin x + C
 > cos³x = (1 − sin²x) cos x; u = sin x ⇒ ∫ (1 − u²) du = u − u³/3.
 
 ? coktan
 ∫₀^π sin²x dx kaçtır?
 - π
-* π/2
 - 0
 - 1
 - 2
+* π/2
 > [x/2 − sin(2x)/4]₀^π = π/2.
 
 ? dy
@@ -168,8 +168,8 @@ sin²x aşağıdaki ifadelerden hangisine eşittir?
 
 ? coktan
 ∫ eˣ sin x dx nedir?
-- eˣ cos x + C
 * eˣ(sin x − cos x)/2 + C
+- eˣ cos x + C
 - eˣ(sin x + cos x)/2 + C
 - −eˣ cos x + C
 - eˣ(sin x − cos x) + C
@@ -177,8 +177,8 @@ sin²x aşağıdaki ifadelerden hangisine eşittir?
 
 ? coktan
 ∫ x² sin x dx nedir?
-* −x² cos x + 2x sin x + 2 cos x + C
 - x² cos x − 2x sin x − 2 cos x + C
+* −x² cos x + 2x sin x + 2 cos x + C
 - −x² cos x + 2x sin x − 2 cos x + C
 - −x² cos x + 2 cos x + C
 - x² sin x + 2x cos x + C
@@ -187,28 +187,28 @@ sin²x aşağıdaki ifadelerden hangisine eşittir?
 ? coktan
 ∫ arctan x dx nedir?
 - 1/(1 + x²) + C
-* x arctan x − (1/2) ln(1 + x²) + C
 - x arctan x + (1/2) ln(1 + x²) + C
+* x arctan x − (1/2) ln(1 + x²) + C
 - arctan²x/2 + C
 - x arctan x − ln(1 + x²) + C
 > u = arctan x, dv = dx ⇒ x arctan x − ∫ x/(1 + x²) dx = x arctan x − (1/2) ln(1 + x²).
 
 ? coktan
 ∫ sin²x cos²x dx nedir?
-* x/8 − sin(4x)/32 + C
 - x/4 − sin(4x)/16 + C
 - sin³x cos³x/9 + C
 - x/8 + sin(4x)/32 + C
+* x/8 − sin(4x)/32 + C
 - sin²(2x)/8 + C
 > sin x cos x = sin 2x/2 ⇒ sin²x cos²x = sin²(2x)/4 = (1 − cos 4x)/8. İntegral x/8 − sin(4x)/32.
 
 ? coktan
 ∫ dx/(x²√(x² + 4)) integralinde x = 2 tan θ dönüşümü yapılırsa sonuç aşağıdakilerden hangisidir?
-* −√(x² + 4)/(4x) + C
 - √(x² + 4)/(4x) + C
 - −√(x² + 4)/x + C
 - (1/2) arctan(x/2) + C
 - −x/(4√(x² + 4)) + C
+* −√(x² + 4)/(4x) + C
 > dx = 2 sec²θ dθ, √(x² + 4) = 2 sec θ: ∫ 2 sec²θ/(4 tan²θ · 2 sec θ) dθ = (1/4)∫ cos θ/sin²θ dθ = −1/(4 sin θ). sin θ = x/√(x² + 4) ⇒ −√(x² + 4)/(4x).
 
 ? coktan
@@ -222,8 +222,8 @@ sin²x aşağıdaki ifadelerden hangisine eşittir?
 
 ? coktan
 ∫ sec³x dx için aşağıdaki ifadelerden hangisi doğrudur?
-* (1/2)(sec x tan x + ln|sec x + tan x|) + C
 - sec⁴x/4 + C
+* (1/2)(sec x tan x + ln|sec x + tan x|) + C
 - tan x sec x + C
 - (1/2) sec²x tan x + C
 - ln|sec x + tan x| + C

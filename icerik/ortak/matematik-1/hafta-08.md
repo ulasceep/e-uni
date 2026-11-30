@@ -5,8 +5,8 @@
 ? coktan
 f(x) = x² − 6x + 5 fonksiyonunun kritik noktası hangisidir?
 - x = 5
-* x = 3
 - x = 1
+* x = 3
 - x = −3
 - x = 6
 > f′(x) = 2x − 6 = 0 ⇒ x = 3.
@@ -14,26 +14,26 @@ f(x) = x² − 6x + 5 fonksiyonunun kritik noktası hangisidir?
 ? coktan
 f(x) = x³ − 3x fonksiyonu hangi aralıkta azalandır?
 - (−∞, −1)
-* (−1, 1)
 - (1, ∞)
 - (0, ∞)
+* (−1, 1)
 - (−∞, 0)
 > f′(x) = 3x² − 3 = 3(x − 1)(x + 1) < 0 ⇒ −1 < x < 1.
 
 ? coktan
 f′(x) > 0 olan bir aralıkta f fonksiyonu için ne söylenebilir?
-* Artandır
 - Azalandır
 - Sabittir
 - Konkavdır
 - Ekstremum vardır
+* Artandır
 > Türevin pozitif olması fonksiyonun o aralıkta arttığını gösterir.
 
 ? coktan
 f(x) = x² fonksiyonunun [−1, 2] aralığındaki mutlak maksimum değeri nedir?
+* 4
 - 1
 - 0
-* 4
 - 2
 - 3
 > Kritik nokta x = 0 (f = 0). Uçlar: f(−1) = 1, f(2) = 4. En büyük 4.
@@ -41,17 +41,17 @@ f(x) = x² fonksiyonunun [−1, 2] aralığındaki mutlak maksimum değeri nedir
 ? coktan
 Rolle teoreminin şartlarından biri DEĞİLDİR?
 - f, [a, b]'de sürekli
+* f′(a) = f′(b)
 - f, (a, b)'de türevlenebilir
 - f(a) = f(b)
-* f′(a) = f′(b)
 - Hepsi şarttır
 > Rolle teoreminin şartları: kapalı aralıkta süreklilik, açık aralıkta türevlenebilirlik ve f(a) = f(b). Uçlardaki türevlerin eşitliği şart değildir.
 
 ? coktan
 f(x) = x³ − 12x için x = −2 noktasında ne vardır?
-* Yerel maksimum
 - Yerel minimum
 - Büküm noktası
+* Yerel maksimum
 - Mutlak minimum
 - Ekstremum yok
 > f′(x) = 3(x − 2)(x + 2). x = −2'den geçerken f′ işareti + → −, yerel maksimum.
@@ -60,8 +60,8 @@ f(x) = x³ − 12x için x = −2 noktasında ne vardır?
 f(x) = x² − 4x için Rolle teoremini [0, 4] aralığında sağlayan c değeri nedir?
 - 0
 - 1
-* 2
 - 3
+* 2
 - 4
 > f(0) = f(4) = 0. f′(c) = 2c − 4 = 0 ⇒ c = 2.
 
@@ -86,15 +86,15 @@ Bir aralıkta f′(x) = 0 ise f o aralıkta sabittir.
 f(x) = x³ − 3x² + 1 fonksiyonunun [−1, 4] aralığındaki mutlak minimum değeri nedir?
 - 1
 - −1
-* −3
 - 0
 - −5
+* −3
 > f′ = 3x(x − 2) ⇒ kritik x = 0, 2. f(−1) = −3, f(0) = 1, f(2) = −3, f(4) = 17. Minimum −3.
 
 ? coktan
 f(x) = x³ fonksiyonu için [0, 3] aralığında ortalama değer teoremini sağlayan c değeri nedir?
-- 3/2
 * √3
+- 3/2
 - 3
 - 9
 - 1
@@ -111,9 +111,9 @@ f(x) = x⁴ − 2x² fonksiyonunun yerel minimum noktaları hangileridir?
 
 ? coktan
 f(x) = x e^(−x) fonksiyonu hangi aralıkta artandır?
-* (−∞, 1)
 - (1, ∞)
 - (0, ∞)
+* (−∞, 1)
 - (−∞, 0)
 - Her yerde
 > f′ = e^(−x) − x e^(−x) = e^(−x)(1 − x) > 0 ⇔ x < 1 (e^(−x) her zaman pozitif).
@@ -121,25 +121,25 @@ f(x) = x e^(−x) fonksiyonu hangi aralıkta artandır?
 ? coktan
 f(x) = x^(2/3) fonksiyonunun kritik noktası ve türü nedir?
 - x = 0, yerel maksimum
-* x = 0, yerel minimum (f′ tanımsız)
 - x = 1, yerel minimum
 - Kritik noktası yoktur
+* x = 0, yerel minimum (f′ tanımsız)
 - x = 0, büküm noktası
 > f′(x) = 2/(3x^(1/3)), x = 0'da tanımsız. x < 0'da f′ < 0, x > 0'da f′ > 0 ⇒ yerel minimum.
 
 ? coktan
 f(x) = 2x³ − 9x² + 12x fonksiyonunun yerel maksimum değeri nedir?
 - 4
-* 5
 - 6
 - 1
 - 9
+* 5
 > f′ = 6x² − 18x + 12 = 6(x − 1)(x − 2). x = 1'de + → − ⇒ maksimum f(1) = 2 − 9 + 12 = 5.
 
 ? coktan
 f(x) = sin x + cos x fonksiyonunun [0, π] aralığındaki mutlak maksimum değeri nedir?
-- 1
 * √2
+- 1
 - 2
 - 0
 - √2/2
@@ -168,9 +168,9 @@ f(x) = x³ − 6x² + 9x + 1 fonksiyonunun artan ve azalan olduğu aralıkları,
 
 ? coktan
 f(x) = x − 2 sin x fonksiyonunun [0, π] aralığındaki mutlak minimum değeri nedir?
-* π/3 − √3
 - 0
 - −1
+* π/3 − √3
 - π − 2
 - π/6 − 1
 > f′ = 1 − 2 cos x = 0 ⇒ cos x = 1/2 ⇒ x = π/3. f(π/3) = π/3 − √3 ≈ −0,68. f(0) = 0, f(π) = π. Minimum π/3 − √3.
@@ -179,24 +179,24 @@ f(x) = x − 2 sin x fonksiyonunun [0, π] aralığındaki mutlak minimum değer
 f(x) = x ln x (x > 0) fonksiyonunun mutlak minimum değeri nedir?
 - 0
 - −1
-* −1/e
 - −e
+* −1/e
 - 1/e
 > f′ = ln x + 1 = 0 ⇒ x = 1/e. f′ işareti − → + (mutlak min). f(1/e) = (1/e)(−1) = −1/e.
 
 ? coktan
 x³ + 3x + 1 = 0 denkleminin kaç reel kökü vardır?
 - 0
-* 1
 - 2
 - 3
 - Belirlenemez
+* 1
 > f′ = 3x² + 3 > 0 ⇒ f kesin artan, en fazla bir kök. f(−1) = −3 < 0, f(0) = 1 > 0 ⇒ ADT ile tam olarak bir kök.
 
 ? coktan
 f(x) = (x² − 3)eˣ fonksiyonunun yerel minimum noktası hangisidir?
-- x = −3
 * x = 1
+- x = −3
 - x = 0
 - x = −1
 - x = 3
@@ -223,9 +223,9 @@ f ve g, ℝ'de türevlenebilir, f′(x) = g′(x) her x için ve f(0) = 5, g(0) 
 ? coktan
 f(x) = x³ + ax² + bx fonksiyonunun x = 1'de yerel minimumu ve x = −1'de yerel maksimumu varsa a + b kaçtır?
 - −1
-* −3
 - 3
 - 0
+* −3
 - 1
 > f′ = 3x² + 2ax + b. f′(1) = 3 + 2a + b = 0 ve f′(−1) = 3 − 2a + b = 0 ⇒ a = 0, b = −3. a + b = −3. (f″(1) = 6 > 0 min, f″(−1) = −6 < 0 maks.)
 

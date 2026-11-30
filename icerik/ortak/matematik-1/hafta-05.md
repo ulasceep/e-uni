@@ -5,25 +5,25 @@
 ? coktan
 f(x) = x⁵ fonksiyonunun türevi nedir?
 - x⁴
-* 5x⁴
 - 5x⁵
 - 4x⁵
+* 5x⁴
 - 5x⁶
 > Kuvvet kuralı: (xⁿ)′ = n·xⁿ⁻¹. Üs başa katsayı olarak iner, üs bir azalır: (x⁵)′ = 5x⁴.
 
 ? coktan
 (7x³ − 4x + 9)′ ifadesinin sonucu nedir?
 - 21x² + 5
-* 21x² − 4
 - 7x² − 4
 - 21x³ − 4
 - 21x² + 9
+* 21x² − 4
 > Her terimin türevi ayrı alınır: (7x³)′ = 21x², (−4x)′ = −4, sabitin türevi (9)′ = 0. Sonuç 21x² − 4.
 
 ? coktan
 f(x) = √x fonksiyonunun türevi nedir?
-- √x / 2
 * 1 / (2√x)
+- √x / 2
 - 2√x
 - 1 / √x
 - −1 / (2√x)
@@ -41,8 +41,8 @@ f(x) = √x fonksiyonunun türevi nedir?
 ? coktan
 f(x) = eˣ + ln x ise f′(1) kaçtır?
 - e
-* e + 1
 - 1
+* e + 1
 - e − 1
 - 0
 > f′(x) = eˣ + 1/x. x = 1 için f′(1) = e¹ + 1/1 = e + 1.
@@ -50,9 +50,9 @@ f(x) = eˣ + ln x ise f′(1) kaçtır?
 ? coktan
 f(x) = x² eğrisine x = 3 noktasında çizilen teğet doğrusunun eğimi kaçtır?
 - 9
-* 6
 - 3
 - 2
+* 6
 - 18
 > Teğetin eğimi o noktadaki türevdir: f′(x) = 2x ⇒ f′(3) = 6. (9, eğim değil f(3) değeridir.)
 
@@ -71,16 +71,16 @@ Bir noktada türevlenebilen fonksiyon o noktada süreklidir.
 ? coktan
 (x² · sin x)′ ifadesinin sonucu nedir?
 - 2x · cos x
-* 2x · sin x + x² · cos x
 - 2x · sin x − x² · cos x
 - x² · cos x
 - 2x · sin x
+* 2x · sin x + x² · cos x
 > Çarpım kuralı: (f·g)′ = f′·g + f·g′. f = x², g = sin x ⇒ 2x·sin x + x²·cos x. (f·g)′ ≠ f′·g′ olduğuna dikkat.
 
 ? coktan
 f(x) = (x² + 1) / (x − 1) fonksiyonunun türevi nedir?
-- (x² + 2x + 1) / (x − 1)²
 * (x² − 2x − 1) / (x − 1)²
+- (x² + 2x + 1) / (x − 1)²
 - (−x² + 2x + 1) / (x − 1)²
 - 2x
 - (3x² − 2x + 1) / (x − 1)²
@@ -98,8 +98,8 @@ f(x) = (x² + 1) / (x − 1) fonksiyonunun türevi nedir?
 ? coktan
 f(x) = x³ − 3x eğrisinin teğetinin yatay (eğimi 0) olduğu noktaların x değerleri nelerdir?
 - Yalnız x = 1
-* x = 1 ve x = −1
 - x = 0
+* x = 1 ve x = −1
 - x = √3 ve x = −√3
 - x = 3
 > Yatay teğet ⇔ f′(x) = 0. f′(x) = 3x² − 3 = 0 ⇒ x² = 1 ⇒ x = ±1. (±√3, f(x) = 0 olan yerlerdir; teğetle karıştırılmamalı.)
@@ -107,19 +107,19 @@ f(x) = x³ − 3x eğrisinin teğetinin yatay (eğimi 0) olduğu noktaların x d
 ? coktan
 f(x) = x² + 3x eğrisine x = 1 noktasında çizilen teğet doğrusunun denklemi nedir?
 - y = 5x + 4
-* y = 5x − 1
 - y = 4x + 1
 - y = 5x − 4
+* y = 5x − 1
 - y = 2x + 2
 > Nokta: f(1) = 4 ⇒ (1, 4). Eğim: f′(x) = 2x + 3 ⇒ f′(1) = 5. Teğet: y − 4 = 5(x − 1) ⇒ y = 5x − 1.
 
 ? coktan
 (x · eˣ)′ ifadesinin sonucu nedir?
 - eˣ
-* eˣ(x + 1)
 - x · eˣ
 - eˣ(x − 1)
 - x · eˣ⁻¹
+* eˣ(x + 1)
 > Çarpım kuralı: (x)′·eˣ + x·(eˣ)′ = eˣ + x·eˣ = eˣ(x + 1).
 
 ? dy
@@ -136,8 +136,8 @@ Bölüm kuralı (f / g)′ = (f·g′ − f′·g) / g² şeklindedir.
 
 ? coktan
 f(x) = (x³ − 2x) · eˣ ise f′(0) kaçtır?
-- 0
 * −2
+- 0
 - 2
 - −1
 - 1
@@ -155,8 +155,8 @@ y = (2x + 1) / (x² + 3) eğrisinin x = 1 noktasındaki teğet doğrusunun denkl
 ? coktan
 f(x) = 1/x için lim (h → 0) [f(x + h) − f(x)] / h limitinin sonucu nedir?
 - 1 / x²
-* −1 / x²
 - −1 / x
+* −1 / x²
 - ln x
 - 0
 > [1/(x + h) − 1/x] / h = [x − (x + h)] / [h·x(x + h)] = −h / [h·x(x + h)] = −1 / [x(x + h)]. h → 0 ⇒ −1/x². Bu, (x⁻¹)′ = −x⁻² sonucunun tanımdan bulunuşudur.
@@ -164,19 +164,19 @@ f(x) = 1/x için lim (h → 0) [f(x + h) − f(x)] / h limitinin sonucu nedir?
 ? coktan
 f(x) = x · ln x ise f′(e) kaçtır?
 - 1
-* 2
 - e
 - 1/e
+* 2
 - e + 1
 > f′(x) = 1·ln x + x·(1/x) = ln x + 1. f′(e) = ln e + 1 = 1 + 1 = 2.
 
 ? coktan
 f(x) = tan x ise f′(π/4) kaçtır?
 - 1
-* 2
 - √2
 - 1/2
 - 0
+* 2
 > (tan x)′ = 1 / cos² x. cos(π/4) = √2/2 ⇒ cos²(π/4) = 1/2 ⇒ f′(π/4) = 1 / (1/2) = 2. (Ya da 1 + tan²(π/4) = 1 + 1 = 2.)
 
 ? dy
@@ -207,8 +207,8 @@ f(x) = 4x³ ise f′(x) nedir?
 
 ? coktan
 (sin x)′ aşağıdakilerden hangisidir?
-* cos x
 - −cos x
+* cos x
 - sin x
 - −sin x
 - tan x
@@ -216,9 +216,9 @@ f(x) = 4x³ ise f′(x) nedir?
 
 ? coktan
 f(x) = 3x² − 2x + 5 ise f′(2) kaçtır?
-* 10
 - 12
 - 8
+* 10
 - 7
 - 9
 > f′(x) = 6x − 2 ⇒ f′(2) = 12 − 2 = 10. Sabit terim (5) türevde kaybolur.
@@ -230,10 +230,10 @@ Sabit bir fonksiyonun türevi her noktada sıfırdır.
 
 ? coktan
 f(x) = 1/x ise f′(x) nedir?
-* −1/x²
 - 1/x²
 - ln x
 - −1/x
+* −1/x²
 - 1/(2x)
 > 1/x = x⁻¹ ⇒ (x⁻¹)′ = −1 · x⁻² = −1/x². ln x, türevi 1/x olan fonksiyondur; karıştırılmamalı.
 
@@ -241,11 +241,11 @@ f(x) = 1/x ise f′(x) nedir?
 
 ? coktan
 f(x) = x³ · cos x ise f′(x) nedir?
-* 3x² cos x − x³ sin x
 - 3x² cos x + x³ sin x
 - −3x² sin x
 - 3x² sin x
 - x³ cos x − 3x² sin x
+* 3x² cos x − x³ sin x
 > Çarpım kuralı: (x³)′ · cos x + x³ · (cos x)′ = 3x² cos x + x³ · (−sin x).
 
 ? coktan
@@ -259,8 +259,8 @@ f(x) = eˣ / x ise f′(x) nedir?
 
 ? coktan
 Bir cismin konumu s(t) = t³ − 6t² + 9t (metre, t saniye) ile veriliyor. t = 2 saniyedeki hızı kaç m/s'dir?
-* −3
 - 3
+* −3
 - 2
 - 0
 - −1
@@ -268,19 +268,19 @@ Bir cismin konumu s(t) = t³ − 6t² + 9t (metre, t saniye) ile veriliyor. t = 
 
 ? coktan
 Aynı cisim için (s(t) = t³ − 6t² + 9t) t = 2 saniyedeki ivme kaç m/s²'dir?
-* 0
 - −3
 - 6
+* 0
 - 12
 - −12
 > İvme hızın türevidir (konumun ikinci türevi): a(t) = v′(t) = 6t − 12 ⇒ a(2) = 0.
 
 ? coktan
 f(x) = x² − 4x eğrisine x = 1 noktasında çizilen normal doğrusunun eğimi kaçtır?
-* 1/2
 - −2
 - 2
 - −1/2
+* 1/2
 - 1
 > Teğetin eğimi f′(1) = 2 · 1 − 4 = −2. Normal teğete diktir; dik doğruların eğimleri çarpımı −1 olduğundan normalin eğimi −1/(−2) = 1/2.
 
@@ -293,11 +293,11 @@ f(x) = ∛x fonksiyonu x = 0 noktasında türevlenebilirdir.
 
 ? coktan
 f(x) = (x² + 1) / (x² − 1) ise f′(2) kaçtır?
-* −8/9
 - 8/9
 - −4/9
 - 4/3
 - −8/3
+* −8/9
 > f′(x) = [2x(x² − 1) − (x² + 1) · 2x] / (x² − 1)² = −4x / (x² − 1)². f′(2) = −8 / 9.
 
 ? coktan
@@ -311,8 +311,8 @@ f(x) = x² + ax + b eğrisi (1, 3) noktasından geçiyor ve bu noktadaki teğeti
 
 ? coktan
 f(x) = x⁴ ise f‴(1) (üçüncü türev) kaçtır?
-* 24
 - 12
+* 24
 - 48
 - 4
 - 36
@@ -320,9 +320,9 @@ f(x) = x⁴ ise f‴(1) (üçüncü türev) kaçtır?
 
 ? coktan
 f(x) = |x² − 4| fonksiyonu hangi x değerlerinde türevlenemez?
-* x = −2 ve x = 2
 - yalnızca x = 0
 - x = −2, x = 0 ve x = 2
+* x = −2 ve x = 2
 - hiçbir noktada
 - yalnızca x = 4
 > İçi sıfır olan noktalarda (x = ±2) grafik köşe yapar: x = 2'de soldan türev −4, sağdan +4. x = 0'da f(x) = 4 − x² olup türevlenebilir (yatay teğet).

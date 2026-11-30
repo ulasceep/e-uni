@@ -4,8 +4,8 @@
 
 ? coktan
 f(x) = √(x − 2) / (x − 5) fonksiyonunun tanım kümesi nedir?
-- [2, ∞)
 * [2, 5) ∪ (5, ∞)
+- [2, ∞)
 - (2, ∞)
 - ℝ − {5}
 - (2, 5)
@@ -33,25 +33,25 @@ lim (x → 5) (x² − 25)/(x − 5) kaçtır?
 lim (x → 0) sin(7x)/x kaçtır?
 - 1
 - 1/7
-* 7
 - 0
+* 7
 - ∞
 > sin(ax)/x → a = 7.
 
 ? coktan
 f(x) = x³ − 2x ise f′(1) kaçtır?
-* 1
 - −1
 - 3
 - 0
 - 5
+* 1
 > f′(x) = 3x² − 2 ⇒ f′(1) = 1.
 
 ? coktan
 f(x) = x eˣ ise f′(x) nedir?
+* eˣ(1 + x)
 - eˣ
 - x eˣ
-* eˣ(1 + x)
 - eˣ(x − 1)
 - 2x eˣ
 > Çarpım kuralı: 1 · eˣ + x · eˣ = eˣ(1 + x).
@@ -84,9 +84,9 @@ lim (x → ∞) (4x² − x)/(2x² + 3) = 2'dir.
 
 ? coktan
 f(x) = (3x − 1)/(x + 2) fonksiyonunun tersi f⁻¹(x) nedir?
-* (2x + 1)/(3 − x)
 - (x + 2)/(3x − 1)
 - (2x − 1)/(x + 3)
+* (2x + 1)/(3 − x)
 - (3x + 1)/(x − 2)
 - (1 − 2x)/(x − 3)
 > y = (3x − 1)/(x + 2) ⇒ xy + 2y = 3x − 1 ⇒ x(y − 3) = −1 − 2y ⇒ x = (2y + 1)/(3 − y). Değişkenleri değiştir.
@@ -94,19 +94,19 @@ f(x) = (3x − 1)/(x + 2) fonksiyonunun tersi f⁻¹(x) nedir?
 ? coktan
 lim (x → 0) (√(1 + x) − 1)/x kaçtır?
 - 1
-* 1/2
 - 2
 - 0
+* 1/2
 - 1/4
 > Eşlenik: x/[x(√(1 + x) + 1)] → 1/2.
 
 ? coktan
 f(x) = ax + 1 (x < 2) ve f(x) = x² − 1 (x ≥ 2) fonksiyonunun sürekli olması için a kaçtır?
 - 2
-* 1
 - 3/2
 - 3
 - 0
+* 1
 > 2a + 1 = 4 − 1 = 3 ⇒ a = 1.
 
 ? coktan
@@ -120,8 +120,8 @@ y = x² − 3x eğrisine x = 1 noktasında çizilen teğetin denklemi nedir?
 
 ? coktan
 f(x) = x/(x² + 1) ise f′(0) kaçtır?
-* 1
 - 0
+* 1
 - −1
 - 1/2
 - 2
@@ -130,8 +130,8 @@ f(x) = x/(x² + 1) ise f′(0) kaçtır?
 ? coktan
 x² + 3xy + y² = 5 için (1, 1) noktasında dy/dx kaçtır?
 - 1
-* −1
 - −5/2
+* −1
 - 0
 - −2/5
 > 2x + 3y + 3x y′ + 2y y′ = 0 ⇒ y′ = −(2x + 3y)/(3x + 2y) = −5/5 = −1.
@@ -139,19 +139,19 @@ x² + 3xy + y² = 5 için (1, 1) noktasında dy/dx kaçtır?
 ? coktan
 f(x) = (x² − 4)/(x² − 5x + 6) fonksiyonunun düşey asimptotu hangisidir?
 - x = 2
-* x = 3
 - x = 2 ve x = 3
 - x = −2
+* x = 3
 - y = 1
 > (x − 2)(x + 2)/[(x − 2)(x − 3)] = (x + 2)/(x − 3). x = 2 deliktir, x = 3 düşey asimptottur.
 
 ? coktan
 lim (x → 0) (1 − cos 4x)/x² kaçtır?
 - 4
-* 8
 - 16
 - 2
 - 1/2
+* 8
 > (1 − cos u)/u² → 1/2 ve u = 4x: (1 − cos 4x)/(16x²) · 16 → 16/2 = 8.
 
 ? dy
@@ -168,8 +168,8 @@ f(x) = x² fonksiyonunun x = 3'teki türevini türevin limit tanımını kullana
 
 ? coktan
 f(x) = ln(x² − 4x + 3) fonksiyonunun tanım kümesi nedir?
-- (1, 3)
 * (−∞, 1) ∪ (3, ∞)
+- (1, 3)
 - [1, 3]
 - ℝ − {1, 3}
 - (3, ∞)
@@ -187,8 +187,8 @@ lim (x → −∞) (√(x² + 2x) + x) kaçtır?
 ? coktan
 f(x) = |x² − 1| fonksiyonu hangi noktalarda türevlenemez?
 - Yalnızca x = 0
-* x = −1 ve x = 1
 - x = −1, x = 0 ve x = 1
+* x = −1 ve x = 1
 - Hiçbir noktada
 - Yalnızca x = 1
 > İçi sıfır olduğu yerde grafik köşe yapar: x = 1'de soldan türev −2, sağdan +2 (x = −1 benzer). x = 0'da yatay teğet vardır, türevlenebilir.
@@ -196,34 +196,34 @@ f(x) = |x² − 1| fonksiyonu hangi noktalarda türevlenemez?
 ? coktan
 y = e^(sin 2x) ise y′(0) kaçtır?
 - 1
-* 2
 - 0
 - e
+* 2
 - 2e
 > y′ = e^(sin 2x) · cos 2x · 2 ⇒ y′(0) = 1 · 1 · 2 = 2.
 
 ? coktan
 f(x) = x³ + 2x − 1 için f⁻¹ fonksiyonunun x = 2'deki türevi kaçtır?
 - 1/2
-* 1/5
 - 5
 - 1/14
 - 1/3
+* 1/5
 > f(a) = 2 ⇒ a³ + 2a − 1 = 2 ⇒ a = 1. f′(1) = 3 + 2 = 5 ⇒ (f⁻¹)′(2) = 1/5.
 
 ? coktan
 lim (x → 0) (tan x − sin x)/x³ kaçtır?
+* 1/2
 - 0
 - 1
-* 1/2
 - 1/6
 - 1/3
 > tan x − sin x = tan x(1 − cos x). Oran (tan x/x) · (1 − cos x)/x² → 1 · 1/2 = 1/2.
 
 ? coktan
 f(x) = x² sin(1/x) (x ≠ 0), f(0) = 0 fonksiyonu için f′(0) kaçtır?
-* 0
 - 1
+* 0
 - −1
 - Türev yoktur
 - ∞

@@ -5,17 +5,17 @@
 ? coktan
 lim (x → 2) (x² + 3x − 1) kaçtır?
 - 7
-* 9
 - 11
 - 5
 - 10
+* 9
 > Polinom süreklidir, doğrudan yerine koy: 4 + 6 − 1 = 9.
 
 ? coktan
 lim (x → 4) (x² − 16)/(x − 4) kaçtır?
+* 8
 - 0
 - 4
-* 8
 - 16
 - Limit yoktur
 > 0/0 belirsizliği. (x − 4)(x + 4)/(x − 4) = x + 4 ⇒ 4 + 4 = 8.
@@ -23,27 +23,27 @@ lim (x → 4) (x² − 16)/(x − 4) kaçtır?
 ? coktan
 lim (x → 0) sin(3x)/x kaçtır?
 - 1
-- 0
 * 3
+- 0
 - 1/3
 - ∞
 > sin(ax)/x → a kalıbı: 3 · [sin(3x)/(3x)] → 3 · 1 = 3.
 
 ? coktan
 lim (x → 1) (2x + 1)/(x + 2) kaçtır?
-* 1
 - 3
 - 1/2
+* 1
 - 0
 - 2/3
 > Payda x = 1'de sıfır değil, doğrudan yerine koy: 3/3 = 1.
 
 ? coktan
 lim (x → 0) (1 − cos x)/x kaçtır?
-* 0
 - 1
 - 1/2
 - −1
+* 0
 - ∞
 > Temel trigonometrik limitlerden biridir: (1 − cos x)/x → 0.
 
@@ -51,16 +51,16 @@ lim (x → 0) (1 − cos x)/x kaçtır?
 lim (x → −1) (x² − 1)/(x + 1) kaçtır?
 - 0
 - 2
-* −2
 - −1
 - Limit yoktur
+* −2
 > (x − 1)(x + 1)/(x + 1) = x − 1 ⇒ −1 − 1 = −2.
 
 ? coktan
 lim (x → 9) √x kaçtır?
+* 3
 - 81
 - 9
-* 3
 - −3
 - ±3
 > Karekök fonksiyonu x > 0'da süreklidir: √9 = 3 (karekök negatif değer vermez).
@@ -85,8 +85,8 @@ lim (x → 0) x² sin(1/x) = 0'dır.
 ? coktan
 lim (x → 0) (√(x + 9) − 3)/x kaçtır?
 - 0
-- 1/3
 * 1/6
+- 1/3
 - 3
 - 6
 > Eşlenikle çarp: [(x + 9) − 9] / [x(√(x + 9) + 3)] = 1/(√(x + 9) + 3) → 1/6.
@@ -94,8 +94,8 @@ lim (x → 0) (√(x + 9) − 3)/x kaçtır?
 ? coktan
 lim (x → 2) (x³ − 8)/(x² − 4) kaçtır?
 - 2
-* 3
 - 4
+* 3
 - 12
 - 0
 > x³ − 8 = (x − 2)(x² + 2x + 4), x² − 4 = (x − 2)(x + 2). Sadeleşince (x² + 2x + 4)/(x + 2) → 12/4 = 3.
@@ -103,9 +103,9 @@ lim (x → 2) (x³ − 8)/(x² − 4) kaçtır?
 ? coktan
 lim (x → 0) sin(4x)/sin(2x) kaçtır?
 - 1
-* 2
 - 4
 - 1/2
+* 2
 - 0
 > sin(ax)/sin(bx) → a/b = 4/2 = 2.
 
@@ -113,15 +113,15 @@ lim (x → 0) sin(4x)/sin(2x) kaçtır?
 lim (x → 0) tan(3x)/(2x) kaçtır?
 - 2/3
 - 1
-* 3/2
 - 3
 - 6
+* 3/2
 > tan(3x)/(3x) → 1 olduğundan sonuç 3/2.
 
 ? coktan
 lim (x → 3) (1/x − 1/3)/(x − 3) kaçtır?
-- 1/9
 * −1/9
+- 1/9
 - −1/3
 - 0
 - 3
@@ -130,8 +130,8 @@ lim (x → 3) (1/x − 1/3)/(x − 3) kaçtır?
 ? coktan
 lim (x → 0) (1 − cos x)/x² kaçtır?
 - 0
-- 1
 * 1/2
+- 1
 - 2
 - ∞
 > (1 + cos x) ile çarp: sin²x/[x²(1 + cos x)] → 1 · 1/2 = 1/2.
@@ -139,8 +139,8 @@ lim (x → 0) (1 − cos x)/x² kaçtır?
 ? coktan
 lim (h → 0) [(2 + h)² − 4]/h kaçtır?
 - 2
-* 4
 - 0
+* 4
 - 8
 - 1
 > (4 + 4h + h² − 4)/h = 4 + h → 4. (Bu limit aslında x² fonksiyonunun x = 2'deki türevidir.)
@@ -148,9 +148,9 @@ lim (h → 0) [(2 + h)² − 4]/h kaçtır?
 ? coktan
 lim (x → 1) (x² + x − 2)/(x² − 1) kaçtır?
 - 1
-* 3/2
 - 2/3
 - 0
+* 3/2
 - 3
 > (x + 2)(x − 1)/[(x − 1)(x + 1)] = (x + 2)/(x + 1) → 3/2.
 
@@ -169,16 +169,16 @@ lim (x → 0) (√(1 + x) − √(1 − x))/x limitini hesaplayınız. Kullandı
 ? coktan
 lim (x → 0) (√(x² + 4) − 2)/x² kaçtır?
 - 1/2
-* 1/4
 - 1/8
 - 0
 - 4
+* 1/4
 > Eşlenik: [(x² + 4) − 4]/[x²(√(x² + 4) + 2)] = 1/(√(x² + 4) + 2) → 1/4.
 
 ? coktan
 lim (x → 0) (x sin x)/(1 − cos x) kaçtır?
-- 1
 * 2
+- 1
 - 1/2
 - 0
 - ∞
@@ -187,8 +187,8 @@ lim (x → 0) (x sin x)/(1 − cos x) kaçtır?
 ? coktan
 lim (x → 1) (∛x − 1)/(x − 1) kaçtır?
 - 1
-- 3
 * 1/3
+- 3
 - 0
 - 2/3
 > t = ∛x dersek x = t³ ve t → 1: (t − 1)/(t³ − 1) = 1/(t² + t + 1) → 1/3.
@@ -205,25 +205,25 @@ lim (x → 0) sin²(3x)/(x tan(2x)) kaçtır?
 ? coktan
 f(x) = (x² − ax + 6)/(x − 2) fonksiyonunun x → 2 iken limitinin sonlu olması için a kaç olmalı ve limit kaçtır?
 - a = 3, limit 0
-* a = 5, limit −1
 - a = 5, limit 1
 - a = 6, limit 2
+* a = 5, limit −1
 - a = 4, limit −2
 > Payda sıfıra gittiği için pay da sıfır olmalı: 4 − 2a + 6 = 0 ⇒ a = 5. Pay (x − 2)(x − 3) ⇒ limit x − 3 → −1.
 
 ? coktan
 lim (x → 0) x · cos(1/x) kaçtır?
-* 0
 - 1
 - −1
 - Limit yoktur
 - ∞
+* 0
 > −|x| ≤ x cos(1/x) ≤ |x| ve iki taraf da 0'a gider; sandviç teoremiyle limit 0'dır.
 
 ? coktan
 lim (x → π) sin x/(x − π) kaçtır?
-- 1
 * −1
+- 1
 - 0
 - π
 - Limit yoktur

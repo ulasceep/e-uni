@@ -4,8 +4,8 @@
 
 ? coktan
 f(x) = √(x − 3) fonksiyonunun (gerçel sayılarda) tanım kümesi nedir?
-- (3, ∞)
 * [3, ∞)
+- (3, ∞)
 - (−∞, 3]
 - ℝ
 - [−3, ∞)
@@ -23,8 +23,8 @@ f(x) = 2x + 1 ve g(x) = x² ise (f ∘ g)(2) kaçtır?
 ? coktan
 |x − 2| < 3 eşitsizliğinin çözüm kümesi nedir?
 - [−1, 5]
-* (−1, 5)
 - (−5, 1)
+* (−1, 5)
 - (−∞, −1) ∪ (5, ∞)
 - (1, 5)
 > |x − 2| < 3 ⇔ −3 < x − 2 < 3 ⇔ −1 < x < 5. Eşitsizlik kesin (<) olduğu için uç noktalar dahil değildir.
@@ -32,19 +32,19 @@ f(x) = 2x + 1 ve g(x) = x² ise (f ∘ g)(2) kaçtır?
 ? coktan
 Aşağıdaki fonksiyonlardan hangisi tek fonksiyondur?
 - f(x) = x²
-* f(x) = x³
 - f(x) = cos x
 - f(x) = |x|
+* f(x) = x³
 - f(x) = x² + 1
 > Tek fonksiyon: f(−x) = −f(x). (−x)³ = −x³ olduğu için x³ tektir. Diğerleri f(−x) = f(x) sağladığı için çifttir.
 
 ? coktan
 f(x) = 3x − 6 fonksiyonunun ters fonksiyonu nedir?
 - f⁻¹(x) = (x − 6)/3
-* f⁻¹(x) = (x + 6)/3
 - f⁻¹(x) = 3x + 6
 - f⁻¹(x) = x/3 − 6
 - f⁻¹(x) = 1/(3x − 6)
+* f⁻¹(x) = (x + 6)/3
 > y = 3x − 6 ⇒ x = (y + 6)/3. Değişkenler yer değiştirince f⁻¹(x) = (x + 6)/3. Kontrol: f(f⁻¹(x)) = 3·(x + 6)/3 − 6 = x.
 
 ? dy
@@ -66,8 +66,8 @@ f(x) = (x + 1)/(x − 2) fonksiyonunun tanım kümesini bulunuz ve f(3) ile f(�
 
 ? coktan
 f(x) = √(4 − x²) fonksiyonunun değer (görüntü) kümesi nedir?
-- [−2, 2]
 * [0, 2]
+- [−2, 2]
 - [0, 4]
 - [0, ∞)
 - (0, 2)
@@ -85,28 +85,28 @@ f(x) = √(4 − x²) fonksiyonunun değer (görüntü) kümesi nedir?
 ? coktan
 f(x) = (x − 1)/(x + 2) fonksiyonunun tersi nedir?
 - f⁻¹(x) = (x + 2)/(x − 1)
-* f⁻¹(x) = (2x + 1)/(1 − x)
 - f⁻¹(x) = (2x − 1)/(x + 1)
+* f⁻¹(x) = (2x + 1)/(1 − x)
 - f⁻¹(x) = (x + 1)/(x − 2)
 - f⁻¹(x) = (1 − x)/(2x + 1)
 > y = (x − 1)/(x + 2) ⇒ yx + 2y = x − 1 ⇒ x(y − 1) = −1 − 2y ⇒ x = (2y + 1)/(1 − y). Kontrol: x = 0 için f(0) = −1/2, f⁻¹(−1/2) = 0/(3/2) = 0.
 
 ? coktan
 f(x) = x² − 4x + 3 fonksiyonunun en küçük değeri kaçtır?
-* −1
 - 3
 - 0
 - −4
+* −1
 - 1
 > Kareye tamamlama: x² − 4x + 3 = (x − 2)² − 1. (x − 2)² ≥ 0 olduğundan en küçük değer x = 2'de −1'dir.
 
 ? coktan
 f(x) = √x ve g(x) = x − 1 ise (f ∘ g)(x) fonksiyonunun tanım kümesi nedir?
 - [0, ∞)
-* [1, ∞)
 - (1, ∞)
 - ℝ
 - [−1, ∞)
+* [1, ∞)
 > (f ∘ g)(x) = √(x − 1). Karekök içi x − 1 ≥ 0 olmalı ⇒ x ≥ 1.
 
 ? dy
@@ -128,8 +128,8 @@ x² − x − 6 > 0 eşitsizliğini işaret tablosu kullanarak çözünüz.
 
 ? coktan
 f(x) = ln(x² − 4x) fonksiyonunun tanım kümesi nedir?
-- (0, 4)
 * (−∞, 0) ∪ (4, ∞)
+- (0, 4)
 - (4, ∞)
 - [0, 4]
 - ℝ ∖ {0, 4}
@@ -147,8 +147,8 @@ Aşağıdaki fonksiyonlardan hangisi ℝ'den ℝ'ye birebirdir?
 ? coktan
 f(x + 1) = x² + 3x ise f(x) nedir?
 - x² + 3x − 1
-* x² + x − 2
 - x² + 5x + 4
+* x² + x − 2
 - x² + 3x + 1
 - x² − x − 2
 > t = x + 1 denirse x = t − 1: f(t) = (t − 1)² + 3(t − 1) = t² − 2t + 1 + 3t − 3 = t² + t − 2. Kontrol: x = 0 için f(1) = 0 ve 1 + 1 − 2 = 0.
@@ -157,18 +157,18 @@ f(x + 1) = x² + 3x ise f(x) nedir?
 f(x) = |x − 1| + |x − 3| fonksiyonunun en küçük değeri kaçtır?
 - 0
 - 1
-* 2
 - 3
+* 2
 - 4
 > |x − 1| + |x − 3|, x'in 1'e ve 3'e uzaklıklarının toplamıdır. x, 1 ile 3 arasında olduğunda toplam 3 − 1 = 2 olur; dışında daha büyüktür.
 
 ? coktan
 f(x) = e²ˣ − 1 fonksiyonunun ters fonksiyonu ve onun tanım kümesi nedir?
 - f⁻¹(x) = ln(2x + 1), x > −1/2
-* f⁻¹(x) = ½·ln(x + 1), x > −1
 - f⁻¹(x) = ln(x + 1)/2, x > 0
 - f⁻¹(x) = 2·ln(x − 1), x > 1
 - f⁻¹(x) = e^(x/2) + 1, x ∈ ℝ
+* f⁻¹(x) = ½·ln(x + 1), x > −1
 > y = e²ˣ − 1 ⇒ e²ˣ = y + 1 ⇒ x = ½ln(y + 1). Logaritma için y + 1 > 0 ⇒ y > −1; bu aynı zamanda f'nin değer kümesidir (−1, ∞).
 
 ? dy
@@ -190,8 +190,8 @@ f(x) = (2x + 3)/(x − 1) fonksiyonu için (a) tanım kümesini, (b) ters fonksi
 
 ? coktan
 f(x) = x² − 1 ise f(−3) kaçtır?
-- −10
 * 8
+- −10
 - 10
 - −8
 - 9
@@ -199,8 +199,8 @@ f(x) = x² − 1 ise f(−3) kaçtır?
 
 ? coktan
 [−2, 5) aralığı aşağıdaki eşitsizliklerden hangisini ifade eder?
-* −2 ≤ x < 5
 - −2 < x ≤ 5
+* −2 ≤ x < 5
 - −2 < x < 5
 - −2 ≤ x ≤ 5
 - x < 5
@@ -208,19 +208,19 @@ f(x) = x² − 1 ise f(−3) kaçtır?
 
 ? coktan
 −2x + 4 > 10 eşitsizliğinin çözüm kümesi nedir?
-* (−∞, −3)
 - (−3, ∞)
 - (−∞, 3)
+* (−∞, −3)
 - (3, ∞)
 - (−∞, −3]
 > −2x > 6. Negatif sayıya (−2) bölünce eşitsizliğin yönü değişir: x < −3. Kesin eşitsizlik olduğu için −3 dahil değildir.
 
 ? coktan
 Aşağıdaki fonksiyonlardan hangisi çift fonksiyondur?
-* f(x) = x⁴ + cos x
 - f(x) = x³ + 1
 - f(x) = sin x
 - f(x) = x + x²
+* f(x) = x⁴ + cos x
 - f(x) = eˣ
 > Çift fonksiyon: f(−x) = f(x). (−x)⁴ = x⁴ ve cos(−x) = cos x olduğundan x⁴ + cos x çifttir. sin x tektir; diğerleri ne tek ne çifttir.
 
@@ -233,11 +233,11 @@ f(x) = 1/x fonksiyonunun tanım kümesi ℝ ∖ {0}'dır.
 
 ? coktan
 f(x) = x² ve g(x) = √x ise (g ∘ f)(x) aşağıdakilerden hangisidir?
-* |x|
 - x
 - −x
 - x²
 - √x
+* |x|
 > (g ∘ f)(x) = √(x²) = |x|. Sık yapılan hata √(x²) = x yazmaktır: x = −3 için √9 = 3 = |−3| olur, −3 değil.
 
 ? coktan
@@ -251,8 +251,8 @@ x² − 5x + 4 ≤ 0 eşitsizliğinin çözüm kümesi nedir?
 
 ? coktan
 f(x) = 1/(x² − 9) fonksiyonunun tanım kümesi nedir?
-* ℝ ∖ {−3, 3}
 - ℝ ∖ {3}
+* ℝ ∖ {−3, 3}
 - (−3, 3)
 - ℝ ∖ {9}
 - (3, ∞)
@@ -260,9 +260,9 @@ f(x) = 1/(x² − 9) fonksiyonunun tanım kümesi nedir?
 
 ? coktan
 y = f(x) grafiği 2 birim sağa ve 3 birim yukarı ötelenirse yeni grafiğin denklemi ne olur?
-* y = f(x − 2) + 3
 - y = f(x + 2) + 3
 - y = f(x − 2) − 3
+* y = f(x − 2) + 3
 - y = f(x + 3) − 2
 - y = f(x − 3) + 2
 > Sağa a birim öteleme x yerine (x − a) yazmaktır; yukarı b birim öteleme sonuca + b eklemektir. "Sağa = eksi" kuralı en sık karıştırılan noktadır.
@@ -281,20 +281,20 @@ f(x) = x + 2 (x < 1 için) ve f(x) = x² (x ≥ 1 için) olarak tanımlanan par�
 
 ? coktan
 f(x) = (x + 1)/(x − 1) ise (f ∘ f)(x) nedir? (x ≠ 1)
-* x
 - 1/x
 - (x + 1)/(x − 1)
 - −x
+* x
 - x²
 > f(f(x)) = [(x + 1)/(x − 1) + 1] / [(x + 1)/(x − 1) − 1] = [2x/(x − 1)] / [2/(x − 1)] = x. Yani f kendi kendisinin tersidir: f⁻¹ = f.
 
 ? coktan
 |x² − 4| < 5 eşitsizliğinin çözüm kümesi nedir?
-* (−3, 3)
 - (−1, 3)
 - [−3, 3]
 - (−∞, −3) ∪ (3, ∞)
 - (−√5, √5)
+* (−3, 3)
 > −5 < x² − 4 < 5 ⇒ −1 < x² < 9. x² > −1 her zaman doğrudur; x² < 9 ⇒ −3 < x < 3.
 
 ? coktan
@@ -308,8 +308,8 @@ f(x) = √(x − 1) + 1/(x − 3) fonksiyonunun tanım kümesi nedir?
 
 ? coktan
 f(x) = x² + 2x fonksiyonu x ≥ −1 için birebirdir. Bu aralıkta f⁻¹(x) nedir?
-* f⁻¹(x) = −1 + √(x + 1)
 - f⁻¹(x) = −1 − √(x + 1)
+* f⁻¹(x) = −1 + √(x + 1)
 - f⁻¹(x) = √(x + 1)
 - f⁻¹(x) = 1 + √(x − 1)
 - f⁻¹(x) = √x − 1

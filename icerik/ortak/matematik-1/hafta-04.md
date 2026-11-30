@@ -5,17 +5,17 @@
 ? coktan
 f(x) = x + 2 (x < 1) ve f(x) = 4x − 1 (x ≥ 1) için lim (x → 1⁻) f(x) kaçtır?
 - 1
-- 2
 * 3
+- 2
 - 4
 - Limit yoktur
 > Soldan yaklaşırken x < 1 parçası kullanılır: 1 + 2 = 3.
 
 ? coktan
 lim (x → 0⁺) |x|/x kaçtır?
-* 1
 - −1
 - 0
+* 1
 - ∞
 - Limit yoktur
 > x > 0 iken |x| = x olduğundan oran 1'dir.
@@ -24,24 +24,24 @@ lim (x → 0⁺) |x|/x kaçtır?
 lim (x → ∞) (5x² + 1)/(2x² − 3) kaçtır?
 - 0
 - 5
-* 5/2
 - −1/3
+* 5/2
 - ∞
 > Dereceler eşit; baş katsayılar oranı 5/2.
 
 ? coktan
 lim (x → ∞) (3x + 1)/(x² + 4) kaçtır?
-* 0
 - 3
 - 1/4
 - ∞
 - 3/4
+* 0
 > Pay derecesi (1) paydanınkinden (2) küçük ⇒ limit 0.
 
 ? coktan
 f(x) = 1/(x − 2) fonksiyonunun düşey asimptotu nedir?
-- x = 0
 * x = 2
+- x = 0
 - x = −2
 - y = 0
 - y = 2
@@ -49,8 +49,8 @@ f(x) = 1/(x − 2) fonksiyonunun düşey asimptotu nedir?
 
 ? coktan
 lim (x → 3⁺) 1/(x − 3) nedir?
-* +∞
 - −∞
+* +∞
 - 0
 - 1/3
 - 3
@@ -60,8 +60,8 @@ lim (x → 3⁺) 1/(x − 3) nedir?
 Bir f fonksiyonunun x = a'da sürekli olması için aşağıdakilerden hangisi gerekli DEĞİLDİR?
 - f(a) tanımlı olmalı
 - lim (x → a) f(x) var olmalı
-- lim (x → a) f(x) = f(a) olmalı
 * f, x = a'da türevlenebilir olmalı
+- lim (x → a) f(x) = f(a) olmalı
 - Sağdan ve soldan limitler eşit olmalı
 > Süreklilik için türevlenebilirlik gerekmez (ör. |x| sürekli ama x = 0'da türevlenemez). Diğer üçü süreklilik tanımının parçasıdır.
 
@@ -85,34 +85,34 @@ f(x) = 1/x fonksiyonu için f(−1) < 0 ve f(1) > 0 olduğundan ara değer teore
 ? coktan
 f(x) = x² + k (x < 2) ve f(x) = 3x + 1 (x ≥ 2) fonksiyonunun x = 2'de sürekli olması için k kaç olmalıdır?
 - 1
-* 3
 - 5
 - 7
+* 3
 - −1
 > Soldan limit 4 + k, sağdan limit ve f(2) = 7. 4 + k = 7 ⇒ k = 3.
 
 ? coktan
 lim (x → −∞) (2x³ − x)/(5 − x³) kaçtır?
 - 2
-* −2
 - 0
 - −∞
 - 2/5
+* −2
 > Dereceler eşit (3); baş katsayılar 2/(−1) = −2.
 
 ? coktan
 lim (x → ∞) (√(x² + 6x) − x) kaçtır?
+* 3
 - 0
 - 6
-* 3
 - ∞
 - 1
 > Eşlenik: 6x/(√(x² + 6x) + x) = 6/(√(1 + 6/x) + 1) → 6/2 = 3.
 
 ? coktan
 f(x) = (x² − 9)/(x² − 3x) fonksiyonunun x = 3'teki süreksizliği hangi türdendir?
-* Kaldırılabilir süreksizlik
 - Sıçrama süreksizliği
+* Kaldırılabilir süreksizlik
 - Sonsuz süreksizlik
 - Salınım süreksizliği
 - Fonksiyon x = 3'te süreklidir
@@ -129,26 +129,26 @@ f(x) = (3x² − 2x)/(x² + 1) fonksiyonunun yatay asimptotu nedir?
 
 ? coktan
 lim (x → 2⁻) ⌊x⌋ (taban fonksiyonu) kaçtır?
-* 1
 - 2
 - 0
 - 3
+* 1
 - Limit yoktur
 > x 2'den küçük ve 2'ye yakınken (ör. 1,999) ⌊x⌋ = 1'dir.
 
 ? coktan
 f(x) = x³ − 4x + 1 denkleminin kökü için ara değer teoremine göre aşağıdaki aralıklardan hangisinde kesinlikle bir kök vardır?
 - (2, 3)
-* (0, 1)
 - (3, 4)
 - (−1, 0)
 - (4, 5)
+* (0, 1)
 > f(0) = 1 > 0, f(1) = −2 < 0. Polinom sürekli ve işaret değişiyor ⇒ (0, 1)'de kök var. Diğer aralıklarda uç değerler aynı işaretlidir.
 
 ? coktan
 f(x) = (2x² + 3)/(x − 1) fonksiyonunun eğik asimptotu nedir?
-- y = 2x
 * y = 2x + 2
+- y = 2x
 - y = 2x − 2
 - y = x + 2
 - y = 2x + 5
@@ -178,8 +178,8 @@ lim (x → −∞) (√(x² + 1))/(2x) kaçtır?
 ? coktan
 f(x) = (x² − x − 6)/(x² − 9) fonksiyonu için aşağıdakilerden hangisi doğrudur?
 - x = 3 ve x = −3 düşey asimptottur
-* x = −3 düşey asimptot, x = 3'te kaldırılabilir süreksizlik vardır
 - x = 3 düşey asimptot, x = −3'te delik vardır
+* x = −3 düşey asimptot, x = 3'te kaldırılabilir süreksizlik vardır
 - Yatay asimptotu y = 0'dır
 - Fonksiyon her yerde süreklidir
 > (x − 3)(x + 2)/[(x − 3)(x + 3)] = (x + 2)/(x + 3). x = 3 sadeleşir (delik), x = −3 düşey asimptottur. Yatay asimptot y = 1.
@@ -187,9 +187,9 @@ f(x) = (x² − x − 6)/(x² − 9) fonksiyonu için aşağıdakilerden hangisi
 ? coktan
 lim (x → ∞) (√(4x² + x) − 2x) kaçtır?
 - 0
-* 1/4
 - 1/2
 - 1
+* 1/4
 - ∞
 > Eşlenik: x/(√(4x² + x) + 2x) = 1/(√(4 + 1/x) + 2) → 1/(2 + 2) = 1/4.
 
@@ -197,34 +197,34 @@ lim (x → ∞) (√(4x² + x) − 2x) kaçtır?
 f(x) = (ax + 3) (x ≤ 1) ve f(x) = (x² + bx) (x > 1) fonksiyonu sürekli ve f(2) = 6 ise a + b kaçtır?
 - 2
 - 1
-* 0
 - 3
 - −2
+* 0
 > f(2) ikinci parçadan hesaplanır: 4 + 2b = 6 ⇒ b = 1. Süreklilik (x = 1): a + 3 = 1 + b = 2 ⇒ a = −1. a + b = −1 + 1 = 0.
 
 ? coktan
 lim (x → 1) (x − 1)/|x − 1| için aşağıdakilerden hangisi doğrudur?
+* Limit yoktur
 - Limit 1'dir
 - Limit −1'dir
 - Limit 0'dır
-* Limit yoktur
 - Limit +∞'dur
 > Sağdan |x − 1| = x − 1 ⇒ oran 1; soldan |x − 1| = −(x − 1) ⇒ oran −1. Tek taraflı limitler farklı.
 
 ? coktan
 f(x) = x/(x² − 4) fonksiyonunun kaç tane asimptotu (düşey + yatay + eğik) vardır?
 - 1
-- 2
 * 3
+- 2
 - 4
 - 0
 > Düşey: x = 2 ve x = −2 (pay sıfır değil). Yatay: pay derecesi küçük ⇒ y = 0. Toplam 3.
 
 ? coktan
 g(x) = cos x − x denklemi için aşağıdakilerden hangisi kesinlikle doğrudur?
-* (0, π/2) aralığında en az bir kökü vardır
 - (π/2, π) aralığında bir kökü vardır
 - Hiç kökü yoktur
+* (0, π/2) aralığında en az bir kökü vardır
 - (−π/2, 0) aralığında bir kökü vardır
 - x = 0 bir köküdür
 > g(0) = 1 > 0, g(π/2) = −π/2 < 0, g sürekli ⇒ ADT'ye göre (0, π/2)'de kök vardır. (−π/2, 0)'da g pozitiftir, (π/2, π)'de negatiftir.

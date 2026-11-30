@@ -6,8 +6,8 @@
 ∫₀² x² dx kaçtır?
 - 2
 - 4
-* 8/3
 - 4/3
+* 8/3
 - 8
 > [x³/3]₀² = 8/3 − 0 = 8/3.
 
@@ -15,9 +15,9 @@
 ∫₀^π sin x dx kaçtır?
 - 0
 - 1
-* 2
 - −2
 - π
+* 2
 > [−cos x]₀^π = −cos π + cos 0 = 1 + 1 = 2.
 
 ? coktan
@@ -31,8 +31,8 @@
 
 ? coktan
 ∫₂² (x³ + 5) dx kaçtır?
-* 0
 - 13
+* 0
 - 26
 - 8
 - Hesaplanamaz
@@ -41,8 +41,8 @@
 ? coktan
 ∫₀³ f(x) dx = 7 ise ∫₃⁰ f(x) dx kaçtır?
 - 7
-* −7
 - 0
+* −7
 - 1/7
 - 21
 > Sınırların yeri değişince işaret değişir.
@@ -50,19 +50,19 @@
 ? coktan
 ∫₀¹ (2x + 1) dx kaçtır?
 - 1
-* 2
 - 3
 - 3/2
+* 2
 - 0
 > [x² + x]₀¹ = 1 + 1 = 2.
 
 ? coktan
 d/dx ∫₀ˣ (t² + 1) dt aşağıdakilerden hangisidir?
-* x² + 1
 - x³/3 + x
 - 2x
 - t² + 1
 - 0
+* x² + 1
 > Analizin temel teoreminin birinci kısmı: F′(x) = f(x) = x² + 1.
 
 ? dy
@@ -84,8 +84,8 @@ Belirli integralin sonucu her zaman pozitiftir.
 
 ? coktan
 ∫₀¹ 2x(x² + 1)³ dx kaçtır?
-- 4
 * 15/4
+- 4
 - 16/4
 - 3
 - 1/4
@@ -94,8 +94,8 @@ Belirli integralin sonucu her zaman pozitiftir.
 ? coktan
 f(x) = x², [0, 2] aralığında n = 4 alt aralık ve sağ uç noktalarla Riemann toplamı kaçtır?
 - 2,25
-- 2,67
 * 3,75
+- 2,67
 - 4
 - 1,75
 > Δx = 0,5. Sağ uçlar 0,5; 1; 1,5; 2 ⇒ f değerleri 0,25; 1; 2,25; 4. Toplam 7,5 · 0,5 = 3,75.
@@ -103,8 +103,8 @@ f(x) = x², [0, 2] aralığında n = 4 alt aralık ve sağ uç noktalarla Rieman
 ? coktan
 f(x) = x² fonksiyonunun [0, 3] aralığındaki ortalama değeri nedir?
 - 9
-* 3
 - 9/2
+* 3
 - 1
 - 27
 > (1/3)∫₀³ x² dx = (1/3)(9) = 3.
@@ -112,25 +112,25 @@ f(x) = x² fonksiyonunun [0, 3] aralığındaki ortalama değeri nedir?
 ? coktan
 d/dx ∫₁^(x²) sin t dt aşağıdakilerden hangisidir?
 - sin(x²)
-* 2x sin(x²)
 - −cos(x²)
 - 2x cos(x²)
+* 2x sin(x²)
 - sin(2x)
 > ATT + zincir kuralı: f(g(x)) · g′(x) = sin(x²) · 2x.
 
 ? coktan
 ∫₀^(π/2) cos x dx kaçtır?
-* 1
 - 0
 - −1
 - π/2
 - 2
+* 1
 > [sin x]₀^(π/2) = 1 − 0 = 1.
 
 ? coktan
 ∫₋₁¹ (x⁴ + x³) dx kaçtır?
-- 0
 * 2/5
+- 0
 - 1/5
 - 4/5
 - 9/20
@@ -169,26 +169,26 @@ F(x) = ∫ₓ⁵ eᵗ² dt ise F′(x) = eˣ²'dir.
 ? coktan
 lim (n → ∞) (1/n) Σᵢ₌₁ⁿ (i/n)² limiti hangi integrale eşittir ve değeri nedir?
 - ∫₀¹ x dx = 1/2
-* ∫₀¹ x² dx = 1/3
 - ∫₀² x² dx = 8/3
 - ∫₁² x² dx = 7/3
+* ∫₀¹ x² dx = 1/3
 - ∫₀¹ x³ dx = 1/4
 > Δx = 1/n, xᵢ = i/n ∈ [0, 1], f(x) = x². Riemann toplamının limiti ∫₀¹ x² dx = 1/3.
 
 ? coktan
 ∫₁^e (ln x)/x dx kaçtır?
-* 1/2
 - 1
 - e
 - 0
 - 2
+* 1/2
 > u = ln x, sınırlar 0 → 1. ∫₀¹ u du = 1/2.
 
 ? coktan
 F(x) = ∫₀^(x³) √(1 + t) dt ise F′(2) kaçtır?
+* 36
 - 3
 - 12
-* 36
 - 6
 - 24
 > F′(x) = √(1 + x³) · 3x². x = 2: √9 · 12 = 36.
@@ -196,17 +196,17 @@ F(x) = ∫₀^(x³) √(1 + t) dt ise F′(2) kaçtır?
 ? coktan
 ∫₀^π |cos x| dx kaçtır?
 - 0
-- 1
 * 2
+- 1
 - π
 - −2
 > [0, π/2]'de cos ≥ 0 ⇒ 1; [π/2, π]'de cos ≤ 0 ⇒ |…| integrali 1. Toplam 2.
 
 ? coktan
 ∫₀^(π/4) tan x sec²x dx kaçtır?
-* 1/2
 - 1
 - √2/2
+* 1/2
 - 0
 - 2
 > u = tan x, sınırlar 0 → 1. ∫₀¹ u du = 1/2.
@@ -224,9 +224,9 @@ F(x) = ∫₀^(x³) √(1 + t) dt ise F′(2) kaçtır?
 g(x) = ∫₀ˣ (t² − 4) dt fonksiyonu hangi x değerinde yerel minimuma sahiptir?
 - x = 0
 - x = −2
-* x = 2
 - x = 4
 - Yerel minimum yoktur
+* x = 2
 > g′(x) = x² − 4 = 0 ⇒ x = ±2. g″(x) = 2x ⇒ g″(2) = 4 > 0 (min), g″(−2) < 0 (maks).
 
 ? dy

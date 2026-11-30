@@ -4,9 +4,9 @@
 
 ? coktan
 1/[(x − 1)(x + 2)] ifadesini basit kesirlere ayırmak için hangi biçim kullanılır?
-* A/(x − 1) + B/(x + 2)
 - A/(x − 1)(x + 2)
 - (Ax + B)/(x − 1) + C/(x + 2)
+* A/(x − 1) + B/(x + 2)
 - A/(x − 1) + B/(x + 2)²
 - Ax + B/(x + 2)
 > Farklı doğrusal çarpanların her biri için bir sabit paylı kesir yazılır.
@@ -15,8 +15,8 @@
 ∫₁^∞ 1/x² dx kaçtır?
 - 0
 - ∞
-* 1
 - 1/2
+* 1
 - 2
 > lim (t → ∞) [−1/x]₁ᵗ = lim (1 − 1/t) = 1.
 
@@ -24,9 +24,9 @@
 ∫₁^∞ 1/x dx için aşağıdakilerden hangisi doğrudur?
 - Değeri 1'dir
 - Değeri 0'dır
-* Iraksaktır
 - Değeri e'dir
 - Değeri ln 2'dir
+* Iraksaktır
 > lim (t → ∞) ln t = ∞; p-integralinde p = 1 olduğundan ıraksaktır.
 
 ? coktan
@@ -41,8 +41,8 @@
 ? coktan
 ∫₁^∞ 1/xᵖ dx integrali hangi p değerleri için yakınsaktır?
 - p < 1
-- p ≤ 1
 * p > 1
+- p ≤ 1
 - p ≥ 1
 - Her p için
 > p-integrali sonsuz aralıkta p > 1 için yakınsaktır (değeri 1/(p − 1)).
@@ -50,18 +50,18 @@
 ? coktan
 ∫₀¹ 1/√x dx kaçtır?
 - 1
-* 2
 - 1/2
+* 2
 - ∞
 - 0
 > x = 0'da integrand sonsuza gider. lim (t → 0⁺) [2√x]ₜ¹ = 2.
 
 ? coktan
 ∫ (x² + 1)/(x − 1) dx integralinde ilk adım ne olmalıdır?
-* Polinom bölmesi yapmak
 - Basit kesirlere ayırmak
 - Kısmi integrasyon uygulamak
 - x = sin θ dönüşümü yapmak
+* Polinom bölmesi yapmak
 - Doğrudan ln|x − 1| yazmak
 > Payın derecesi (2) paydanınkinden (1) büyük; önce bölme yapılır: x + 1 + 2/(x − 1).
 
@@ -84,11 +84,11 @@ x² + 4 ifadesi reel sayılarda doğrusal çarpanlara ayrılamaz; bu yüzden ona
 
 ? coktan
 ∫ 1/(x² − 1) dx nedir?
-* (1/2) ln|(x − 1)/(x + 1)| + C
 - ln|x² − 1| + C
 - arctan x + C
 - (1/2) ln|(x + 1)/(x − 1)| + C
 - ln|x − 1| + ln|x + 1| + C
+* (1/2) ln|(x − 1)/(x + 1)| + C
 > A = 1/2, B = −1/2 ⇒ (1/2)ln|x − 1| − (1/2)ln|x + 1|.
 
 ? coktan
@@ -102,8 +102,8 @@ x² + 4 ifadesi reel sayılarda doğrusal çarpanlara ayrılamaz; bu yüzden ona
 
 ? coktan
 ∫ 3/[(x − 1)(x + 2)] dx nedir?
-* ln|x − 1| − ln|x + 2| + C
 - 3 ln|x − 1| − 3 ln|x + 2| + C
+* ln|x − 1| − ln|x + 2| + C
 - ln|x − 1| + ln|x + 2| + C
 - (1/3) ln|(x − 1)/(x + 2)| + C
 - 3 ln|(x − 1)(x + 2)| + C
@@ -111,9 +111,9 @@ x² + 4 ifadesi reel sayılarda doğrusal çarpanlara ayrılamaz; bu yüzden ona
 
 ? coktan
 ∫₀^∞ x e^(−x) dx kaçtır?
-* 1
 - 0
 - 2
+* 1
 - ∞
 - 1/2
 > Kısmi integrasyon: [−(x + 1)e^(−x)]₀^∞ = 0 − (−1) = 1.
@@ -121,9 +121,9 @@ x² + 4 ifadesi reel sayılarda doğrusal çarpanlara ayrılamaz; bu yüzden ona
 ? coktan
 ∫₁^∞ 1/x³ dx kaçtır?
 - 1/3
-* 1/2
 - 1
 - 2
+* 1/2
 - Iraksak
 > p = 3 > 1 ⇒ 1/(p − 1) = 1/2.
 
@@ -131,9 +131,9 @@ x² + 4 ifadesi reel sayılarda doğrusal çarpanlara ayrılamaz; bu yüzden ona
 ∫₀^1 1/x^(2/3) dx kaçtır?
 - 1/3
 - 3/2
-* 3
 - Iraksak
 - 2/3
+* 3
 > p = 2/3 < 1 ⇒ yakınsak. ∫ x^(−2/3) dx = 3x^(1/3) ⇒ [3x^(1/3)]₀¹ = 3.
 
 ? coktan
@@ -147,8 +147,8 @@ x² + 4 ifadesi reel sayılarda doğrusal çarpanlara ayrılamaz; bu yüzden ona
 
 ? coktan
 ∫ x/[(x + 1)(x + 2)] dx nedir?
-* 2 ln|x + 2| − ln|x + 1| + C
 - ln|x + 1| − 2 ln|x + 2| + C
+* 2 ln|x + 2| − ln|x + 1| + C
 - ln|x + 1| + ln|x + 2| + C
 - 2 ln|x + 1| − ln|x + 2| + C
 - x ln|x + 1| + C
@@ -169,43 +169,43 @@ x² + 4 ifadesi reel sayılarda doğrusal çarpanlara ayrılamaz; bu yüzden ona
 ? coktan
 ∫₀^∞ 1/(x² + 4) dx kaçtır?
 - π/2
-* π/4
 - π/8
+* π/4
 - 1/2
 - Iraksak
 > (1/2) arctan(x/2) ⇒ lim (t → ∞) (1/2) arctan(t/2) − 0 = (1/2)(π/2) = π/4.
 
 ? coktan
 ∫ (2x² + 3)/(x(x − 1)²) dx için basit kesir katsayıları A/x + B/(x − 1) + C/(x − 1)² biçiminde hangileridir?
-* A = 3, B = −1, C = 5
 - A = 3, B = 1, C = 5
 - A = −3, B = 5, C = 1
 - A = 1, B = 1, C = 3
+* A = 3, B = −1, C = 5
 - A = 3, B = −1, C = −5
 > 2x² + 3 = A(x − 1)² + Bx(x − 1) + Cx. x = 0 ⇒ A = 3; x = 1 ⇒ C = 5; x² katsayısı: A + B = 2 ⇒ B = −1.
 
 ? coktan
 ∫₂^∞ 1/(x ln² x) dx kaçtır?
-* 1/ln 2
 - ln 2
 - 1
 - Iraksak
 - 1/2
+* 1/ln 2
 > u = ln x ⇒ ∫_{ln 2}^∞ du/u² = [−1/u]_{ln 2}^∞ = 1/ln 2.
 
 ? coktan
 ∫₂^∞ 1/(x ln x) dx için aşağıdakilerden hangisi doğrudur?
+* Iraksaktır
 - 1/ln 2'dir
 - ln 2'dir
-* Iraksaktır
 - 0'dır
 - 1'dir
 > u = ln x ⇒ ∫_{ln 2}^∞ du/u = lim ln u = ∞. (Bir önceki sorudaki ln² ile karşılaştır: küçük fark yakınsaklığı değiştirir.)
 
 ? coktan
 ∫₁^∞ 1/√(x³ + 1) dx için aşağıdakilerden hangisi doğrudur?
-* Yakınsaktır, çünkü 1/√(x³ + 1) ≤ 1/x^(3/2) ve p = 3/2 > 1
 - Iraksaktır, çünkü 1/√(x³ + 1) ≥ 1/x
+* Yakınsaktır, çünkü 1/√(x³ + 1) ≤ 1/x^(3/2) ve p = 3/2 > 1
 - Değeri 2/3'tür
 - Iraksaktır, çünkü p = 1/2
 - Karşılaştırma testi uygulanamaz
@@ -213,19 +213,19 @@ x² + 4 ifadesi reel sayılarda doğrusal çarpanlara ayrılamaz; bu yüzden ona
 
 ? coktan
 ∫ (x³ + x)/(x² − 1) dx nedir?
-* x²/2 + ln|x² − 1| + C
 - x²/2 + ln|x − 1| + C
 - x²/2 − ln|x² − 1| + C
+* x²/2 + ln|x² − 1| + C
 - x + 2 ln|x² − 1| + C
 - x²/2 + (1/2) ln|x² − 1| + C
 > Bölme: x³ + x = x(x² − 1) + 2x ⇒ integrand x + 2x/(x² − 1). İntegral x²/2 + ln|x² − 1|.
 
 ? coktan
 ∫₀^3 1/(x − 1)^(2/3) dx kaçtır?
-* 3 + 3∛2
 - 3∛2
 - 3
 - Iraksak
+* 3 + 3∛2
 - 3∛2 − 3
 > x = 1'de süreksizlik; iki parçaya böl. ∫ (x − 1)^(−2/3) dx = 3(x − 1)^(1/3). [0, 1]: 0 − 3(−1) = 3. [1, 3]: 3∛2 − 0. Toplam 3 + 3∛2 (p = 2/3 < 1, iki parça da yakınsak).
 

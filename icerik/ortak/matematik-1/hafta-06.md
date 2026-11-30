@@ -5,26 +5,26 @@
 ? coktan
 f(x) = (2x + 1)³ fonksiyonunun türevi nedir?
 - 3(2x + 1)²
-* 6(2x + 1)²
 - 2(2x + 1)³
 - 3(2x + 1)
+* 6(2x + 1)²
 - 6(2x + 1)³
 > Zincir kuralı: 3(2x + 1)² · (2x + 1)′ = 3(2x + 1)² · 2 = 6(2x + 1)².
 
 ? coktan
 (sin 5x)′ aşağıdakilerden hangisidir?
 - cos 5x
-* 5 cos 5x
 - −5 cos 5x
 - 5 sin 5x
 - cos x
+* 5 cos 5x
 > Dıştakinin türevi cos 5x, içtekinin türevi 5. Çarpım 5 cos 5x.
 
 ? coktan
 y = e^(4x) ise y′ nedir?
+* 4e^(4x)
 - e^(4x)
 - 4x e^(4x − 1)
-* 4e^(4x)
 - e^(4x)/4
 - 4e^x
 > (e^u)′ = e^u · u′ = e^(4x) · 4.
@@ -41,8 +41,8 @@ y = ln(x² + 1) ise y′ nedir?
 ? coktan
 x² + y² = 25 çemberi için dy/dx nedir?
 - x/y
-* −x/y
 - −y/x
+* −x/y
 - 2x
 - y/x
 > Kapalı türev: 2x + 2y y′ = 0 ⇒ y′ = −x/y.
@@ -50,19 +50,19 @@ x² + y² = 25 çemberi için dy/dx nedir?
 ? coktan
 (arctan x)′ aşağıdakilerden hangisidir?
 - 1/√(1 − x²)
-* 1/(1 + x²)
 - −1/(1 + x²)
 - sec² x
+* 1/(1 + x²)
 - 1/(1 − x²)
 > Ters trigonometrik türev formülü: (arctan x)′ = 1/(1 + x²).
 
 ? coktan
 f(x) = x⁴ ise f″(x) nedir?
 - 4x³
-* 12x²
 - 24x
 - 12x³
 - 4x²
+* 12x²
 > f′ = 4x³, f″ = 12x².
 
 ? dy
@@ -84,8 +84,8 @@ x³ + y³ = 6 denkleminde kapalı türev alırken y³ teriminin türevi 3y²'dir
 
 ? coktan
 y = √(1 + x³) ise y′ nedir?
-- 1/(2√(1 + x³))
 * 3x²/(2√(1 + x³))
+- 1/(2√(1 + x³))
 - 3x²√(1 + x³)
 - 3x²/√(1 + x³)
 - x³/(2√(1 + x³))
@@ -94,8 +94,8 @@ y = √(1 + x³) ise y′ nedir?
 ? coktan
 y = sin²(3x) ise y′ nedir?
 - 2 sin 3x
-- 6 sin 3x
 * 6 sin 3x cos 3x
+- 6 sin 3x
 - 2 sin 3x cos 3x
 - 3 cos² 3x
 > Üç katman: kare → sinüs → 3x. 2 sin 3x · cos 3x · 3 = 6 sin 3x cos 3x (= 3 sin 6x).
@@ -103,8 +103,8 @@ y = sin²(3x) ise y′ nedir?
 ? coktan
 xy + y² = 7 denklemi için dy/dx nedir?
 - −y/(2y)
-* −y/(x + 2y)
 - y/(x + 2y)
+* −y/(x + 2y)
 - −x/(x + 2y)
 - −(x + y)/(2y)
 > Türev: (y + x y′) + 2y y′ = 0 ⇒ y′(x + 2y) = −y ⇒ y′ = −y/(x + 2y).
@@ -112,9 +112,9 @@ xy + y² = 7 denklemi için dy/dx nedir?
 ? coktan
 x² + y² = 25 çemberine (3, 4) noktasında çizilen teğetin eğimi nedir?
 - 3/4
-* −3/4
 - −4/3
 - 4/3
+* −3/4
 - −1
 > y′ = −x/y = −3/4.
 
@@ -122,15 +122,15 @@ x² + y² = 25 çemberine (3, 4) noktasında çizilen teğetin eğimi nedir?
 y = ln(cos x) ise y′ nedir?
 - 1/cos x
 - sin x/cos x
-* −tan x
 - tan x
 - −cot x
+* −tan x
 > (ln u)′ = u′/u = (−sin x)/cos x = −tan x.
 
 ? coktan
 f(x) = x³ + x ise (f⁻¹)′(2) kaçtır?
-- 1/2
 * 1/4
+- 1/2
 - 4
 - 1/13
 - 13
@@ -148,8 +148,8 @@ y = 2ˣ ise y′ nedir?
 ? coktan
 (arcsin 2x)′ aşağıdakilerden hangisidir?
 - 1/√(1 − 4x²)
-* 2/√(1 − 4x²)
 - 2/√(1 − x²)
+* 2/√(1 − 4x²)
 - 2/(1 + 4x²)
 - −2/√(1 − 4x²)
 > (arcsin u)′ = u′/√(1 − u²), u = 2x ⇒ 2/√(1 − 4x²).
@@ -170,25 +170,25 @@ x³ + xy + y³ = 3 eğrisine (1, 1) noktasında çizilen teğet doğrusunun denk
 y = xˣ (x > 0) ise y′ nedir?
 - x · xˣ⁻¹
 - xˣ ln x
-* xˣ (ln x + 1)
 - xˣ⁻¹ (x + ln x)
+* xˣ (ln x + 1)
 - ln x + 1
 > Logaritmik türev: ln y = x ln x ⇒ y′/y = ln x + 1 ⇒ y′ = xˣ(ln x + 1).
 
 ? coktan
 y = sin(cos(x²)) ise y′ nedir?
-* −2x sin(x²) cos(cos(x²))
 - 2x sin(x²) cos(cos(x²))
 - cos(cos(x²))
 - −sin(x²) cos(cos(x²))
 - −2x cos(x²) sin(cos(x²))
+* −2x sin(x²) cos(cos(x²))
 > Üç katman: cos(cos x²) · (−sin x²) · 2x = −2x sin(x²) cos(cos(x²)).
 
 ? coktan
 x² + y² = 25 için y″ (ikinci türev) aşağıdakilerden hangisidir?
+* −25/y³
 - −1/y
 - −x/y²
-* −25/y³
 - 25/y³
 - −(x + y)/y²
 > y′ = −x/y. y″ = −(y − x y′)/y² = −(y + x²/y)/y² = −(x² + y²)/y³ = −25/y³.
@@ -196,17 +196,17 @@ x² + y² = 25 için y″ (ikinci türev) aşağıdakilerden hangisidir?
 ? coktan
 f(x) = e^(2x) için f⁽ⁿ⁾(0) aşağıdakilerden hangisidir?
 - 2
-- n
 * 2ⁿ
+- n
 - 2n
 - n!
 > Her türev 2 ile çarpar: f⁽ⁿ⁾(x) = 2ⁿ e^(2x) ⇒ f⁽ⁿ⁾(0) = 2ⁿ.
 
 ? coktan
 f(x) = (x² + 1)/(x − 1)² fonksiyonu için logaritmik türevle f′(x)/f(x) nedir?
-* 2x/(x² + 1) − 2/(x − 1)
 - 2x/(x² + 1) + 2/(x − 1)
 - 2x/(x² + 1) − 1/(x − 1)
+* 2x/(x² + 1) − 2/(x − 1)
 - (2x − 2)/(x² + 1)
 - 2x/[(x² + 1)(x − 1)]
 > ln f = ln(x² + 1) − 2 ln(x − 1) ⇒ f′/f = 2x/(x² + 1) − 2/(x − 1).
@@ -215,18 +215,18 @@ f(x) = (x² + 1)/(x − 1)² fonksiyonu için logaritmik türevle f′(x)/f(x) n
 g(x) = f(3x²) ve f′(12) = 5 ise g′(2) kaçtır?
 - 5
 - 30
-* 60
 - 12
+* 60
 - 120
 > Zincir kuralı: g′(x) = f′(3x²) · 6x ⇒ g′(2) = f′(12) · 12 = 5 · 12 = 60.
 
 ? coktan
 eʸ = x + y denklemiyle tanımlı eğri için dy/dx aşağıdakilerden hangisidir?
 - eʸ
-* 1/(eʸ − 1)
 - 1/eʸ
 - (1 + y)/eʸ
 - eʸ − 1
+* 1/(eʸ − 1)
 > Türev: eʸ y′ = 1 + y′ ⇒ y′(eʸ − 1) = 1 ⇒ y′ = 1/(eʸ − 1).
 
 ? dy

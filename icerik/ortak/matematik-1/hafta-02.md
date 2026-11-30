@@ -5,8 +5,8 @@
 ? coktan
 P(x) = 4x⁵ − 3x² + 7 polinomunun derecesi ve baş katsayısı nedir?
 - Derece 2, baş katsayı −3
-* Derece 5, baş katsayı 4
 - Derece 5, baş katsayı 7
+* Derece 5, baş katsayı 4
 - Derece 7, baş katsayı 4
 - Derece 4, baş katsayı 5
 > Derece en büyük üstür (5), baş katsayı o terimin katsayısıdır (4).
@@ -15,24 +15,24 @@ P(x) = 4x⁵ − 3x² + 7 polinomunun derecesi ve baş katsayısı nedir?
 f(x) = eˣ fonksiyonunun değer kümesi nedir?
 - ℝ
 - [0, ∞)
-* (0, ∞)
 - (1, ∞)
+* (0, ∞)
 - (−∞, 0)
 > Üstel fonksiyon her zaman pozitiftir, sıfıra yaklaşır ama sıfır olmaz. Değer kümesi (0, ∞).
 
 ? coktan
 f(x) = ln(x − 3) fonksiyonunun tanım kümesi nedir?
 - x ≥ 3
-* x > 3
 - x > 0
 - x ≠ 3
 - x < 3
+* x > 3
 > Logaritmanın içi pozitif olmalıdır: x − 3 > 0 ⇒ x > 3. Eşitlik olamaz çünkü ln 0 tanımsızdır.
 
 ? coktan
 sin(π/6) + cos(π/3) toplamı kaçtır?
-- 1/2
 * 1
+- 1/2
 - √3
 - √3/2
 - 0
@@ -41,9 +41,9 @@ sin(π/6) + cos(π/3) toplamı kaçtır?
 ? coktan
 y = x² grafiği 3 birim sağa kaydırılırsa yeni fonksiyon hangisi olur?
 - y = x² + 3
+* y = (x − 3)²
 - y = x² − 3
 - y = (x + 3)²
-* y = (x − 3)²
 - y = 3x²
 > Sağa kaydırma x yerine (x − c) yazılarak yapılır: y = (x − 3)². Parantez içi değişiklik ters yönde görünür.
 
@@ -59,9 +59,9 @@ ln(e⁴) ifadesinin değeri nedir?
 ? coktan
 f(x) = 3 sin(2x) fonksiyonunun periyodu nedir?
 - 2π
-* π
 - 3π
 - π/2
+* π
 - 6π
 > y = A sin(Bx) için periyot 2π/|B| = 2π/2 = π. A = 3 periyodu değil genliği etkiler.
 
@@ -85,17 +85,17 @@ arctan x fonksiyonunun tanım kümesi tüm reel sayılardır.
 ? coktan
 f(x) = √(4 − x²) + ln(x + 1) fonksiyonunun tanım kümesi nedir?
 - [−2, 2]
-* (−1, 2]
 - [−1, 2]
 - (−1, ∞)
 - (−2, 2)
+* (−1, 2]
 > Kök içi: 4 − x² ≥ 0 ⇒ −2 ≤ x ≤ 2. Logaritma: x + 1 > 0 ⇒ x > −1. Kesişim: −1 < x ≤ 2.
 
 ? coktan
 R(x) = (2x² + 1) / (x² − 9) fonksiyonunun yatay asimptotu nedir?
+* y = 2
 - y = 0
 - y = 1
-* y = 2
 - y = −1/9
 - Yatay asimptot yoktur
 > Pay ve payda derecesi eşit (2). Yatay asimptot baş katsayılar oranıdır: 2/1 = 2.
@@ -112,8 +112,8 @@ R(x) = (x² − 4) / (x² − 2x) fonksiyonunun düşey asimptotu hangisidir?
 ? coktan
 2^(x+1) = 32 denkleminin çözümü nedir?
 - 5
-* 4
 - 3
+* 4
 - 6
 - 16
 > 32 = 2⁵ ⇒ x + 1 = 5 ⇒ x = 4.
@@ -121,9 +121,9 @@ R(x) = (x² − 4) / (x² − 2x) fonksiyonunun düşey asimptotu hangisidir?
 ? coktan
 ln 12 − ln 3 + ln 2 ifadesi aşağıdakilerden hangisine eşittir?
 - ln 11
-* ln 8
 - ln 6
 - ln 72
+* ln 8
 - ln 2
 > ln 12 − ln 3 = ln(12/3) = ln 4; ln 4 + ln 2 = ln 8.
 
@@ -132,14 +132,14 @@ arccos(−√3/2) değeri nedir?
 - −π/6
 - π/6
 - 2π/3
-* 5π/6
 - 7π/6
+* 5π/6
 > cos(π/6) = √3/2 olduğundan, değer kümesi [0, π] içinde kosinüsü −√3/2 olan açı π − π/6 = 5π/6'dır.
 
 ? coktan
 y = −(x + 1)² + 4 parabolünün tepe noktası nedir?
-- (1, 4)
 * (−1, 4)
+- (1, 4)
 - (−1, −4)
 - (1, −4)
 - (4, −1)
@@ -174,8 +174,8 @@ f(x) = 2e^(x − 1) + 3 fonksiyonunun tanım kümesini, değer kümesini ve yata
 ? coktan
 f(x) = log₂(x² − 5x + 6) fonksiyonunun tanım kümesi nedir?
 - (2, 3)
-* (−∞, 2) ∪ (3, ∞)
 - [2, 3]
+* (−∞, 2) ∪ (3, ∞)
 - (−∞, 2] ∪ [3, ∞)
 - ℝ − {2, 3}
 > İç kısım pozitif olmalı: x² − 5x + 6 = (x − 2)(x − 3) > 0. Bu çarpım köklerin dışında pozitiftir: x < 2 veya x > 3.
@@ -183,26 +183,26 @@ f(x) = log₂(x² − 5x + 6) fonksiyonunun tanım kümesi nedir?
 ? coktan
 R(x) = (x² + 3x + 1) / (x + 1) fonksiyonunun eğik asimptotu nedir?
 - y = x + 3
-* y = x + 2
 - y = x + 1
 - y = x
+* y = x + 2
 - Eğik asimptot yoktur
 > Polinom bölmesi: x² + 3x + 1 = (x + 1)(x + 2) − 1. R(x) = x + 2 − 1/(x + 1); x → ±∞ iken son terim sıfıra gider. Eğik asimptot y = x + 2.
 
 ? coktan
 e^(2x) − 5eˣ + 6 = 0 denkleminin çözüm kümesi nedir?
 - {2, 3}
-* {ln 2, ln 3}
 - {ln 5, ln 6}
 - {ln 6}
 - {0, ln 6}
+* {ln 2, ln 3}
 > t = eˣ dersek t² − 5t + 6 = 0 ⇒ t = 2 veya t = 3. eˣ = 2 ⇒ x = ln 2, eˣ = 3 ⇒ x = ln 3. İkisi de geçerli (t > 0).
 
 ? coktan
 log₃ 5 · log₅ 27 çarpımı kaçtır?
+* 3
 - 5
 - 9
-* 3
 - 1
 - 15
 > Taban değiştirme: (ln 5 / ln 3) · (ln 27 / ln 5) = ln 27 / ln 3 = log₃ 27 = 3.
@@ -228,9 +228,9 @@ f(x) = |ln x| fonksiyonu için aşağıdakilerden hangisi doğrudur?
 ? coktan
 y = 2 sin(3x − π) + 1 fonksiyonunun en büyük değeri ve periyodu nedir?
 - En büyük 2, periyot 2π/3
-* En büyük 3, periyot 2π/3
 - En büyük 3, periyot 3π
 - En büyük 1, periyot π
+* En büyük 3, periyot 2π/3
 - En büyük 2, periyot 6π
 > sin en fazla 1 olur: 2 · 1 + 1 = 3. Periyot 2π/|B| = 2π/3. İç kaydırma (−π) periyodu değiştirmez.
 

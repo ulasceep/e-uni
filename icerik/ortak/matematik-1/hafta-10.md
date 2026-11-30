@@ -14,8 +14,8 @@
 ? coktan
 ∫ (3x² + 2x) dx nedir?
 - 6x + 2 + C
-* x³ + x² + C
 - 3x³ + 2x² + C
+* x³ + x² + C
 - x³ + 2x + C
 - x² + x + C
 > Her terimin ayrı integrali: 3 · x³/3 + 2 · x²/2 = x³ + x².
@@ -23,9 +23,9 @@
 ? coktan
 ∫ cos x dx nedir?
 - −sin x + C
-* sin x + C
 - −cos x + C
 - cos x + C
+* sin x + C
 - tan x + C
 > (sin x)′ = cos x olduğundan ∫ cos x dx = sin x + C.
 
@@ -33,9 +33,9 @@
 ∫ 1/x dx nedir?
 - x⁰/0 + C
 - −1/x² + C
-* ln|x| + C
 - 1/x² + C
 - eˣ + C
+* ln|x| + C
 > Kuvvet formülü n = −1'de kullanılamaz; ∫ 1/x dx = ln|x| + C.
 
 ? coktan
@@ -59,8 +59,8 @@
 ? coktan
 ∫ √x dx nedir?
 - (1/2)x^(−1/2) + C
-* (2/3)x^(3/2) + C
 - (3/2)x^(3/2) + C
+* (2/3)x^(3/2) + C
 - x^(3/2) + C
 - 2√x + C
 > √x = x^(1/2) ⇒ x^(3/2)/(3/2) = (2/3)x^(3/2).
@@ -85,34 +85,34 @@
 ? coktan
 ∫ 2x(x² + 1)⁵ dx nedir?
 - (x² + 1)⁶ + C
-* (x² + 1)⁶/6 + C
 - 2(x² + 1)⁶/6 + C
 - x²(x² + 1)⁶/6 + C
+* (x² + 1)⁶/6 + C
 - 5(x² + 1)⁴ + C
 > u = x² + 1, du = 2x dx ⇒ ∫ u⁵ du = u⁶/6.
 
 ? coktan
 ∫ x cos(x²) dx nedir?
 - sin(x²) + C
-* (1/2) sin(x²) + C
 - 2 sin(x²) + C
 - −(1/2) sin(x²) + C
 - x² sin(x²)/2 + C
+* (1/2) sin(x²) + C
 > u = x², du = 2x dx ⇒ (1/2)∫ cos u du = (1/2) sin(x²).
 
 ? coktan
 ∫ e^(3x) dx nedir?
+* (1/3)e^(3x) + C
 - e^(3x) + C
 - 3e^(3x) + C
-* (1/3)e^(3x) + C
 - e^(3x)/(3x) + C
 - e^(3x + 1)/(3x + 1) + C
 > İç fonksiyon 3x doğrusal ⇒ sonuç 1/3 ile çarpılır.
 
 ? coktan
 ∫ (x² + 1)/x dx (x > 0) nedir?
-* x²/2 + ln x + C
 - (x³/3 + x)/(x²/2) + C
+* x²/2 + ln x + C
 - x + 1/x + C
 - x²/2 − 1/x² + C
 - x²/2 + 1/x + C
@@ -121,34 +121,34 @@
 ? coktan
 ∫ tan x dx nedir?
 - sec²x + C
-* −ln|cos x| + C
 - ln|cos x| + C
+* −ln|cos x| + C
 - ln|sin x| + C
 - tan²x/2 + C
 > tan x = sin x/cos x; u = cos x, du = −sin x dx ⇒ −∫ du/u = −ln|cos x|.
 
 ? coktan
 ∫ 2x/(x² + 4) dx nedir?
-* ln(x² + 4) + C
 - 2 ln(x² + 4) + C
 - arctan(x/2) + C
 - 1/(x² + 4) + C
+* ln(x² + 4) + C
 - ln|x| + C
 > Pay paydanın türevi: ∫ f′/f = ln|f|. x² + 4 > 0 olduğundan mutlak değer gerekmez.
 
 ? coktan
 f′(x) = 6x² − 2 ve f(1) = 5 ise f(x) nedir?
 - 2x³ − 2x
-* 2x³ − 2x + 5
 - 2x³ − 2x + 3
 - 6x³ − 2x + 1
 - 12x
+* 2x³ − 2x + 5
 > f(x) = 2x³ − 2x + C, f(1) = 2 − 2 + C = 5 ⇒ C = 5.
 
 ? coktan
 ∫ 1/x² dx nedir?
-- ln(x²) + C
 * −1/x + C
+- ln(x²) + C
 - 1/x + C
 - −2/x³ + C
 - x⁻³/3 + C
@@ -178,35 +178,35 @@ Bir cismin ivmesi a(t) = 6t − 4 (m/s²), başlangıç hızı v(0) = 3 m/s ve b
 ? coktan
 ∫ (ln x)/x dx nedir?
 - ln(ln x) + C
-* (ln x)²/2 + C
 - ln x + C
+* (ln x)²/2 + C
 - 1/x² + C
 - x ln x − x + C
 > u = ln x, du = dx/x ⇒ ∫ u du = u²/2.
 
 ? coktan
 ∫ sin³x cos x dx nedir?
-* sin⁴x/4 + C
 - cos⁴x/4 + C
 - −sin⁴x/4 + C
 - sin²x/2 + C
+* sin⁴x/4 + C
 - 3 sin²x cos²x + C
 > u = sin x, du = cos x dx ⇒ ∫ u³ du = u⁴/4.
 
 ? coktan
 ∫ x√(x − 1) dx nedir?
-* (2/5)(x − 1)^(5/2) + (2/3)(x − 1)^(3/2) + C
 - (2/3)x(x − 1)^(3/2) + C
 - (x²/2)(2/3)(x − 1)^(3/2) + C
 - (2/5)(x − 1)^(5/2) + C
 - (2/3)(x − 1)^(3/2) + C
+* (2/5)(x − 1)^(5/2) + (2/3)(x − 1)^(3/2) + C
 > u = x − 1 ⇒ x = u + 1. ∫ (u + 1)u^(1/2) du = ∫ (u^(3/2) + u^(1/2)) du = (2/5)u^(5/2) + (2/3)u^(3/2).
 
 ? coktan
 f″(x) = 12x, f′(0) = 1 ve f(0) = 2 ise f(1) kaçtır?
+* 5
 - 3
 - 4
-* 5
 - 6
 - 7
 > f′ = 6x² + C₁, C₁ = 1 ⇒ f′ = 6x² + 1. f = 2x³ + x + C₂, C₂ = 2 ⇒ f(1) = 2 + 1 + 2 = 5.

@@ -4,17 +4,17 @@
 
 ? coktan
 f(x) = x³ fonksiyonunun büküm noktası nedir?
-* (0, 0)
 - (1, 1)
 - (−1, −1)
 - Büküm noktası yoktur
 - (0, 1)
+* (0, 0)
 > f″(x) = 6x; x = 0'da işaret − → + değişir. Büküm noktası (0, 0).
 
 ? coktan
 f″(x) > 0 olan bir aralıkta grafik için ne söylenebilir?
-- Aşağı bükük (∩)
 * Yukarı bükük (∪)
+- Aşağı bükük (∩)
 - Artandır
 - Azalandır
 - Doğrusaldır
@@ -31,19 +31,19 @@ lim (x → 0) (eˣ − 1)/x kaçtır?
 
 ? coktan
 f(x) = x² − 4x + 7 fonksiyonu için x = 2 noktasında ne vardır?
-* Yerel minimum
 - Yerel maksimum
 - Büküm noktası
+* Yerel minimum
 - Ekstremum yok
 - Süreksizlik
 > f′(2) = 0 ve f″(x) = 2 > 0 ⇒ ikinci türev testine göre yerel minimum.
 
 ? coktan
 lim (x → ∞) ln x / x kaçtır?
-* 0
 - 1
 - ∞
 - e
+* 0
 - Limit yoktur
 > ∞/∞. L'Hospital: (1/x)/1 → 0.
 
@@ -51,15 +51,15 @@ lim (x → ∞) ln x / x kaçtır?
 Çevresi 20 cm olan dikdörtgenlerden alanı en büyük olanın alanı kaç cm²'dir?
 - 20
 - 24
-* 25
 - 50
 - 100
+* 25
 > 2x + 2y = 20 ⇒ y = 10 − x. A = x(10 − x), A′ = 10 − 2x = 0 ⇒ x = 5 ⇒ kare, alan 25.
 
 ? coktan
 f(x) = x³ − 3x fonksiyonunun x = −1'deki yerel ekstremumu nedir?
-- Yerel minimum −2
 * Yerel maksimum 2
+- Yerel minimum −2
 - Yerel minimum 2
 - Yerel maksimum −2
 - Ekstremum yok
@@ -84,8 +84,8 @@ lim (x → 0) (x + 1)/(x + 2) limitine L'Hospital kuralı uygulanabilir.
 
 ? coktan
 f(x) = x³ − 3x² + 2 fonksiyonu hangi aralıkta aşağı bükük (∩)?
-* (−∞, 1)
 - (1, ∞)
+* (−∞, 1)
 - (0, 2)
 - (−∞, 0)
 - (2, ∞)
@@ -102,27 +102,27 @@ lim (x → 0) (x − sin x)/x³ kaçtır?
 
 ? coktan
 lim (x → 0⁺) x ln x kaçtır?
-* 0
 - −∞
 - 1
 - −1
+* 0
 - ∞
 > 0 · (−∞). ln x/(1/x) → L'Hospital: (1/x)/(−1/x²) = −x → 0.
 
 ? coktan
 lim (x → ∞) x²/eˣ kaçtır?
-* 0
 - 1
 - ∞
 - 2
 - e
+* 0
 > İki kez L'Hospital: 2x/eˣ → 2/eˣ → 0. Üstel fonksiyon her polinomdan hızlı büyür.
 
 ? coktan
 f(x) = x⁴ − 4x³ fonksiyonunun büküm noktalarının x değerleri hangileridir?
+* x = 0 ve x = 2
 - Yalnızca x = 0
 - Yalnızca x = 2
-* x = 0 ve x = 2
 - x = 0 ve x = 3
 - Büküm noktası yoktur
 > f″ = 12x² − 24x = 12x(x − 2). İşaret: (−∞,0) +, (0,2) −, (2,∞) +. İki noktada da işaret değişiyor.
@@ -149,8 +149,8 @@ Kenarı 12 cm olan kare kartonun köşelerinden x cm'lik kareler kesilip üstü 
 lim (x → ∞) (1 + 2/x)ˣ kaçtır?
 - 1
 - e
-* e²
 - 2
+* e²
 - ∞
 > 1^∞ belirsizliği. ln y = x ln(1 + 2/x) → L'Hospital ile 2 ⇒ y → e².
 
@@ -168,17 +168,17 @@ f(x) = x³ − 6x² + 9x fonksiyonu için: kritik noktaları, artan/azalan aral�
 
 ? coktan
 lim (x → 0) (1/x − 1/sin x) kaçtır?
-* 0
 - 1
 - −1
 - 1/2
 - ∞
+* 0
 > ∞ − ∞. Payda eşitle: (sin x − x)/(x sin x) → 0/0. L'Hospital: (cos x − 1)/(sin x + x cos x) → 0/0 → (−sin x)/(2 cos x − x sin x) → 0/2 = 0.
 
 ? coktan
 lim (x → 0⁺) xˣ kaçtır?
-- 0
 * 1
+- 0
 - e
 - ∞
 - Limit yoktur
@@ -196,8 +196,8 @@ y = x² parabolü üzerinde (3, 0) noktasına en yakın noktanın x koordinatı 
 ? coktan
 Yarıçapı r olan bir küreye içten çizilen en büyük hacimli silindirin yüksekliği nedir?
 - r
-* 2r/√3
 - r√2
+* 2r/√3
 - 2r
 - r/√3
 > Silindirin yarıçapı a, yüksekliği h ⇒ a² + (h/2)² = r². V = π(r² − h²/4)h. V′ = π(r² − 3h²/4) = 0 ⇒ h = 2r/√3.
@@ -205,9 +205,9 @@ Yarıçapı r olan bir küreye içten çizilen en büyük hacimli silindirin yü
 ? coktan
 f(x) = x e^(−x²) fonksiyonunun mutlak maksimum değeri nedir?
 - 1
-* 1/√(2e)
 - 1/e
 - √2
+* 1/√(2e)
 - 1/2
 > f′ = e^(−x²)(1 − 2x²) = 0 ⇒ x = ±1/√2. f(1/√2) = (1/√2)e^(−1/2) = 1/√(2e). x → ±∞ iken f → 0 olduğundan mutlak maksimumdur.
 
@@ -215,15 +215,15 @@ f(x) = x e^(−x²) fonksiyonunun mutlak maksimum değeri nedir?
 lim (x → 0) (eˣ − 1 − x)/x² kaçtır?
 - 0
 - 1
-* 1/2
 - 2
 - ∞
+* 1/2
 > İki kez L'Hospital: (eˣ − 1)/(2x) → eˣ/2 → 1/2.
 
 ? coktan
 f(x) = ax³ + bx² fonksiyonunun (1, 2) noktasında büküm noktası varsa a + b kaçtır?
-- 4
 * 2
+- 4
 - 6
 - −2
 - 0
