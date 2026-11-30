@@ -32,7 +32,10 @@ export async function GET() {
     await nviDogrula({ tc: "10000000146", ad: "DENEME", soyad: "DENEME", dogumYili: 1990 });
     ok("NVİ kimlik doğrulama servisine erişiliyor");
   } catch (e) {
-    no(`NVİ kimlik doğrulama servisine erişilemiyor: ${(e as Error).message}`);
+    const ayrinti = (e as { ayrinti?: string }).ayrinti;
+    no(`NVİ kimlik doğrulama servisine erişilemiyor: ${(e as Error).message}${ayrinti ? ` (${ayrinti})` : ""}`);
+    satir.push("  → Kayıtlar engellenmez; kimliği doğrulanamayanlar yönetim panelinde 'elle kontrol' listesine düşer.");
+    if (/rejected|reddedil|engel|forbidden|403|access denied/i.test(ayrinti ?? "")) satir.push("  → NVİ, sunucunun IP adresini reddediyor gibi görünüyor (yurt dışı IP engeli). NVI_SERVIS_URL ile Türkiye'deki bir aktarıcı adres verilebilir.");
   }
 
   const supaUrl = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").trim();

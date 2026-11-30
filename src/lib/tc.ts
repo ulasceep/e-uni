@@ -21,7 +21,11 @@ export function tcOzet(tc: string): string {
 
 const xmlKacis = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 
-export class NviHatasi extends Error {}
+/** NVİ servisine ulaşılamadı ya da servis beklenmeyen yanıt verdi. `ayrinti`: HTTP durumu ve yanıtın başı (teşhis için, kullanıcıya gösterilmez) */
+export class NviHatasi extends Error {
+  constructor(mesaj: string, public ayrinti = "") { super(mesaj); }
+}
+const ozetle = (durum: number, metin: string) => `HTTP ${durum} · ${metin.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 160)}`;
 
 /**
  * Nüfus ve Vatandaşlık İşleri (NVİ) KPSPublic servisiyle kimlik doğrulama.
@@ -48,12 +52,12 @@ export async function nviDogrula(p: { tc: string; ad: string; soyad: string; dog
       signal: AbortSignal.timeout(10_000),
       cache: "no-store",
     });
-  } catch {
-    throw new NviHatasi("Kimlik doğrulama servisine ulaşılamadı. Lütfen biraz sonra tekrar deneyin.");
+  } catch (e) {
+    throw new NviHatasi("Kimlik doğrulama servisine ulaşılamadı. Lütfen biraz sonra tekrar deneyin.", `bağlantı: ${(e as Error).message}`);
   }
   const metin = await yanit.text();
   const eslesme = metin.match(/<TCKimlikNoDogrulaResult>\s*(true|false)\s*<\/TCKimlikNoDogrulaResult>/i);
-  if (!yanit.ok || !eslesme) throw new NviHatasi("Kimlik doğrulama servisi beklenmeyen bir yanıt verdi. Lütfen tekrar deneyin.");
+  if (!yanit.ok || !eslesme) throw new NviHatasi("Kimlik doğrulama servisi beklenmeyen bir yanıt verdi. Lütfen tekrar deneyin.", ozetle(yanit.status, metin));
   return eslesme[1].toLowerCase() === "true";
 }
 
@@ -87,8 +91,8 @@ export async function nviYabanciDogrula(p: { kimlikNo: string; ad: string; soyad
       signal: AbortSignal.timeout(10_000),
       cache: "no-store",
     });
-  } catch {
-    throw new NviHatasi("Kimlik doğrulama servisine ulaşılamadı. Lütfen biraz sonra tekrar deneyin.");
+  } catch (e) {
+    throw new NviHatasi("Kimlik doğrulama servisine ulaşılamadı. Lütfen biraz sonra tekrar deneyin.", `bağlantı: ${(e as Error).message}`);
   }
   const metin = await yanit.text();
   const eslesme = metin.match(/<YabanciKimlikNoDogrulaResult>\s*(true|false)\s*<\/YabanciKimlikNoDogrulaResult>/i);

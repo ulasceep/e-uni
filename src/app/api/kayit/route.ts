@@ -114,7 +114,9 @@ async function kayitIsle(req: Request) {
     if (b) { kimlikInceleme = b.kimlikInceleme; kimlikDogrulandi = true; }
   }
 
-  // Yabancı kimlik servisi beklenmedik yanıt verirse kayıt engellenmez, yönetici kontrolüne düşer
+  // NVİ servisi yanıt veremezse (erişim engeli, bakım, beklenmedik yanıt) kayıt engellenmez: hesap açılır ama
+  // "kimliği elle kontrol edilecek" olarak yönetim paneline düşer. NVİ açıkça "eşleşmiyor" derse kayıt reddedilir.
+  // Aynı TC ile ikinci kayıt engeli (TC özeti) bu durumda da geçerlidir.
   if (!kimlikDogrulandi) try {
     const dogru = v.yabanci
       ? await nviYabanciDogrula({ kimlikNo: v.tc, ad: v.ad, soyad: v.soyad, gun: v.dogumGun!, ay: v.dogumAy!, yil: v.dogumYili })
@@ -126,7 +128,7 @@ async function kayitIsle(req: Request) {
     }
   } catch (e) {
     if (e instanceof NviServisUyumsuz) { console.error(e.message); kimlikInceleme = true; }
-    else if (e instanceof NviHatasi) return hata(e.message, 503);
+    else if (e instanceof NviHatasi) { console.error("NVİ doğrulanamadı, kayıt incelemeye alındı:", e.ayrinti || e.message); kimlikInceleme = true; }
     else throw e;
   }
 
@@ -168,6 +170,7 @@ async function kayitIsle(req: Request) {
     if (v.epostaIzni) await db`update profiller set eposta_izni = now() where id = ${kullaniciId}`.catch((e) => console.error("eposta izni:", e));
     if (v.kaynak && Object.keys(v.kaynak).length) await db`update profiller set kaynak = ${db.json(v.kaynak)} where id = ${kullaniciId}`.catch((e) => console.error("kaynak:", e));
     if (v.yabanci) await db`update profiller set yabanci = true, kimlik_inceleme = ${kimlikInceleme} where id = ${kullaniciId}`.catch((e) => console.error("yabanci:", e));
+    else if (kimlikInceleme) await db`update profiller set kimlik_inceleme = true where id = ${kullaniciId}`.catch((e) => console.error("kimlik_inceleme:", e));
     if (ozelBolum) await db`update profiller set bolum_ozel_ad = ${v.bolumOzelAd!} where id = ${kullaniciId}`.catch((e) => console.error("bolum_ozel_ad:", e));
     if (v.universiteOzel && universiteSorunu(v.universite, false)) await istekKaydet(db, kullaniciId, { tur: "universite", ad: v.universite }).catch((e) => console.error("katalog isteği:", e));
     if (ozelBolum) await istekKaydet(db, kullaniciId, { tur: "bolum", ad: v.bolumOzelAd!, duzey: bolum.duzey, universite: v.universite }).catch((e) => console.error("katalog isteği:", e));

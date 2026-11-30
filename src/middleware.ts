@@ -45,6 +45,25 @@ function sifreDogruMu(baslik: string | null, beklenen: string) {
   return fark === 0;
 }
 
+/** Önizleme çerezi: şifrenin kendisi değil, şifreden türetilmiş özet saklanır */
+const ONIZLEME_CEREZI = "euni_onizleme";
+async function onizlemeCerezi(sifre: string) {
+  const ozet = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`e-uni-onizleme:${sifre}`));
+  return Array.from(new Uint8Array(ozet), (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+/** "Çok yakında" sayfasını gösterir; düzen (layout) bu başlığı görünce üst menü ve alt bilgiyi çizmez */
+function yakindaSayfasi(req: NextRequest) {
+  const hedef = req.nextUrl.clone();
+  hedef.pathname = "/yakinda";
+  hedef.search = "";
+  const basliklar = new Headers(req.headers);
+  basliklar.set("x-euni-yakinda", "1");
+  const y = NextResponse.rewrite(hedef, { request: { headers: basliklar } });
+  y.headers.set("x-robots-tag", "noindex");
+  return y;
+}
+
 /**
  * CSRF koruması: veri değiştiren API isteklerini yalnızca sitenin kendi sayfalarından kabul eder.
  * Tarayıcılar bu isteklerde her zaman Origin / Sec-Fetch-Site gönderir; başka bir siteden gelen istek reddedilir.
@@ -69,18 +88,31 @@ export async function middleware(req: NextRequest) {
   if (baskaSitedenMi(req)) return NextResponse.json({ hata: "İstek reddedildi." }, { status: 403 });
   if (siteKapaliMi()) {
     if (req.nextUrl.pathname.startsWith("/api/")) return NextResponse.json({ hata: "Site henüz hizmette değil." }, { status: 503 });
-    const hedef = req.nextUrl.clone();
-    hedef.pathname = "/yakinda";
-    hedef.search = "";
-    return NextResponse.rewrite(hedef, { headers: { "x-robots-tag": "noindex" } });
+    return yakindaSayfasi(req);
   }
-  // Özel test modu: SITE_SIFRESI tanımlıysa site tarayıcı şifresiyle korunur (PayTR bildirimi hariç)
+  // Açılış öncesi mod: SITE_SIFRESI tanımlıysa ziyaretçiler "Çok yakında" sayfasını görür (şifre penceresi çıkmaz).
+  // Ekip /onizleme adresinde şifreyi bir kez girer; tarayıcıya 30 günlük önizleme çerezi yazılır ve site tamamen açılır.
   const siteSifresi = process.env.SITE_SIFRESI;
-  if (siteSifresi && req.nextUrl.pathname !== "/api/odeme/bildirim" && !herZamanAcikMi(req.nextUrl.pathname) && !sifreDogruMu(req.headers.get("authorization"), siteSifresi)) {
-    return new NextResponse("Bu site şu an özel test aşamasında.", {
-      status: 401,
-      headers: { "WWW-Authenticate": 'Basic realm="e-uni test", charset="UTF-8"', "x-robots-tag": "noindex" },
-    });
+  if (siteSifresi && req.nextUrl.pathname !== "/api/odeme/bildirim" && !herZamanAcikMi(req.nextUrl.pathname)) {
+    const beklenenCerez = await onizlemeCerezi(siteSifresi);
+    const cerezVar = req.cookies.get(ONIZLEME_CEREZI)?.value === beklenenCerez;
+    const sifreVar = sifreDogruMu(req.headers.get("authorization"), siteSifresi);
+    if (req.nextUrl.pathname === "/onizleme") {
+      if (!sifreVar && !cerezVar) {
+        return new NextResponse("Önizleme için şifre gerekli.", {
+          status: 401,
+          headers: { "WWW-Authenticate": 'Basic realm="e-uni onizleme", charset="UTF-8"', "x-robots-tag": "noindex" },
+        });
+      }
+      const ana = req.nextUrl.clone(); ana.pathname = "/"; ana.search = "";
+      const y = NextResponse.redirect(ana);
+      y.cookies.set(ONIZLEME_CEREZI, beklenenCerez, { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production", path: "/", maxAge: 60 * 60 * 24 * 30 });
+      return y;
+    }
+    if (!cerezVar && !sifreVar) {
+      if (req.nextUrl.pathname.startsWith("/api/")) return NextResponse.json({ hata: "Çok yakında açılıyoruz." }, { status: 503 });
+      return yakindaSayfasi(req);
+    }
   }
 
   let yanit = NextResponse.next({ request: req });

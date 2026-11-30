@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import GecisCubugu from "@/components/GecisCubugu";
 import KaynakYakalayici from "@/components/KaynakYakalayici";
 import { Suspense } from "react";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { adminMi, oturumGetir } from "@/lib/uyelik";
 
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin", "latin-ext"], variable: "--font-jakarta", display: "swap" });
@@ -39,11 +39,19 @@ export const viewport: Viewport = {
 };
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const o = await oturumGetir().catch(() => null);
-  const kullanici = o ? { ad: o.profil?.ad ?? "", admin: adminMi(o), uyelikAktif: o.uyelik.aktif } : null;
   // Görünüm tercihi (Hesabım > Görünüm) çerezde tutulur; sunucu doğru temayla çizer, sayfa açılırken renk sıçraması olmaz
   const tercih = (await cookies()).get("tema")?.value;
   const tema = tercih === "koyu" || tercih === "sistem" ? tercih : "acik";
+  // Site açılış öncesi moddaysa (middleware "Çok yakında" sayfasına yönlendirdi) menü ve alt bilgi gösterilmez
+  if ((await headers()).get("x-euni-yakinda") === "1") {
+    return (
+      <html lang="tr" className={jakarta.variable} data-tema={tema}>
+        <body className="min-h-screen"><main id="icerik">{children}</main></body>
+      </html>
+    );
+  }
+  const o = await oturumGetir().catch(() => null);
+  const kullanici = o ? { ad: o.profil?.ad ?? "", admin: adminMi(o), uyelikAktif: o.uyelik.aktif } : null;
   return (
     <html lang="tr" className={jakarta.variable} data-tema={tema}>
       <body className={`flex min-h-screen flex-col ${kullanici ? "alt-cubuk-boslugu" : ""}`}>
