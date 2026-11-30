@@ -18,3 +18,8 @@ yalnızca kodlama asistanının başvuru kaynağıdır.
   düzenlendi (bulut oturumlarında ev dizini her seferinde silinir). Hesabın ses tonu: `marka/instagram/voice.md`
 - Not: kanca puanlayıcı (hookscore.py) ve insanlaştırıcı İngilizce kelime listeleriyle çalışır; Türkçe metinde
   biçim/uzunluk/tipografi kontrolleri doğru, "somutluk/gerilim" puanları yalnızca yol göstericidir
+
+## task-observer ("One Skill to Rule Them All")
+- Kaynak: https://github.com/rebelytics/one-skill-to-rule-them-all (commit 48a5ee904be716bdee89d26af64917e663a5f172), lisans CC-BY-4.0
+- Oturumlarda yapılan düzeltmeleri gözlem olarak kaydeder ve skill güncellemesi önerir; değişiklikler onaysız uygulanmaz.
+- Oturum başlatma kancası (hook) ve CLAUDE.md etkinleştirme bloğu EKLENMEDİ; yalnızca skill olarak duruyor.
