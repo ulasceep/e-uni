@@ -17,7 +17,7 @@ import glob, json, math, os, re, statistics, sys, unicodedata
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "mufredat"))
 from arastirma import KOK  # noqa: E402
 
-ATLA = r"\blab\b|laboratuvar|laboratory|staj|internship|bitirme|graduation|tasarım projesi|tasarim projesi|mühendislik tasarımı|seminer|seminar|işyeri|isyeri|iş yeri|mesleki uygulama|mesleki eğitim|uygulamalı eğitim|yabancı dil|ingilizce|english|almanca|german|rusça|arapça|french|fransızca|beden eğitimi|güzel sanatlar|kariyer planlama|bilimsel araştırma|araştırma projesi|bitirme ödevi|tez\b|proje\b|öğretim ilke|öğretmenlik|eğitim psikolojisi|eğitimde ölçme|sınıf yönetimi|rehberlik|özel öğretim|eğitim bilimine giriş|eğitimde araştırma|türk eğitim|öğretim teknolojileri|eğitim felsefesi|eğitim sosyolojisi|gönüllülük|topluma hizmet|program geliştirme"
+ATLA = r"\blab\b|laboratuvar|laboratory|staj|internship|bitirme|graduation|tasarım projesi|tasarim projesi|mühendislik tasarımı|seminer|seminar|işyeri|isyeri|iş yeri|mesleki uygulama|mesleki eğitim|uygulamalı eğitim|yabancı dil|ingilizce|english|almanca|german|rusça|arapça|french|fransızca|beden eğitimi|güzel sanatlar|kariyer planlama|bilimsel araştırma|araştırma projesi|bitirme ödevi|tez\b|proje\b|öğretim ilke|öğretmenlik|eğitim psikolojisi|eğitimde ölçme|sınıf yönetimi|rehberlik|özel öğretim|eğitim bilimine giriş|eğitimde araştırma|türk eğitim|öğretim teknolojileri|eğitim felsefesi|eğitim sosyolojisi|gönüllülük|topluma hizmet|program geliştirme|eğitime giriş|finansal okuryazarlık"
 ORTAK = {  # tohum.ts'deki ortak dersler (her bölümde aynı kimlik kalıbı)
     "matematik 1": "matematik-1", "matematik 2": "matematik-2", "fizik 1": "fizik-1", "lineer cebir": "lineer-cebir",
     "turk dili 1": "turk-dili-1", "turk dili 2": "turk-dili-2", "ataturk ilkeleri ve inkilap tarihi 1": "ataturk-ilkeleri-1",
@@ -54,6 +54,10 @@ ESANLAM = [
     (r"^elektromanyetik teori\b", "elektromanyetik alan teorisi"), (r"^sayisal sinyal isleme\b", "sayisal isaret isleme"),
     (r"^isaretler ve sistemler\b", "sinyaller ve sistemler"), (r"^lojik devreler\b", "sayisal devreler"), (r"^mantik devreleri\b", "sayisal devreler"),
     (r"^sayisal elektronik\b", "sayisal devreler"), (r"^yapi malzemesi\b", "yapi malzemeleri"), (r"^yapi dinamigine giris\b", "yapi dinamigi"),
+    (r"\baktarimi\b", "transferi"), (r"\bkimyasal tepkime\b", "kimyasal reaksiyon"), (r"^proses kontrol(u)?\b", "proses dinamigi ve kontrolu"),
+    (r"^malzeme bilgisi\b", "malzeme bilimi"), (r"^medikal goruntuleme\b", "tibbi goruntuleme sistemleri"), (r"^tibbi goruntuleme\b", "tibbi goruntuleme sistemleri"),
+    (r"^tibbi goruntuleme sistemleri sistemleri\b", "tibbi goruntuleme sistemleri"), (r"^elektrik devre temelleri\b", "devre analizi"),
+    (r"^elektrik devreleri\b", "devre analizi"), (r"^muhendislik mekanigi statik\b", "statik"), (r"^muhendislik mekanigi dinamik\b", "dinamik"),
     (r"\bveri tabani\b", "veritabani"), (r"^veritabani sistemleri\b", "veritabani yonetim sistemleri"), (r"^veritabani yonetimi\b", "veritabani yonetim sistemleri"),
     (r"^yazilim tasarimi ve mimarisi\b", "yazilim mimarisi ve tasarimi"), (r"^mobil uygulama gelistirme\b", "mobil programlama"),
     (r"^sayisal goruntu isleme\b", "goruntu isleme"), (r"^yapay zekaya giris\b", "yapay zeka"), (r"^makine ogrenmesine giris\b", "makine ogrenmesi"),
@@ -118,7 +122,7 @@ def sozlukte_olmayanlar(metinler):
 
 
 # Kaynaklarda sık görülen, sözlük tabanlı düzeltmenin yanlış çözeceği hatalar
-SABIT = {"phyton": "Python", "Phyton": "Python", "PHYTON": "PYTHON", "Taraım": "Tasarım", "taraım": "tasarım"}
+SABIT = {"phyton": "Python", "Phyton": "Python", "PHYTON": "PYTHON", "Taraım": "Tasarım", "taraım": "tasarım", "Clausus": "Clausius"}
 
 
 def yazim(k):
@@ -203,6 +207,21 @@ def gorunen_ad(adlar):
     return max(say, key=lambda a: (("." not in a), say[a], -len(a)))
 
 
+_genel_konular = None
+
+
+def genel_konular():
+    """Tüm bölümlerin ham verisinde ders anahtarı → konu listeleri (bölümde konusu bulunmayan ders için yedek kaynak)"""
+    global _genel_konular
+    if _genel_konular is None:
+        _genel_konular = {}
+        for f in glob.glob("/tmp/katalog-arastirma/*/*.json"):
+            for d in json.load(open(f, encoding="utf-8"))["dersler"]:
+                if d["konular"]:
+                    _genel_konular.setdefault(anahtar(d["ad"]), []).append(d["konular"])
+    return _genel_konular
+
+
 def birinci(ad, a, ikinci_var):
     """'X 1' kümesi: katalogda 'X 2' de varsa ad 'I' ile biter, yoksa numarasız yazılır ('Dinamik I' değil 'Dinamik')"""
     if not a.endswith(" 1"):
@@ -215,8 +234,8 @@ def birinci(ad, a, ikinci_var):
 def birlestir(bolum, onek, esik):
     dosyalar = sorted(glob.glob(f"/tmp/katalog-arastirma/{bolum}/*.json"))
     okullar = [o for o in (json.load(open(f, encoding="utf-8")) for f in dosyalar) if not ingilizce_mi(o)]
-    if len(okullar) < 3:
-        sys.exit(f"{bolum}: yeterli okul yok ({len(okullar)})")
+    if not okullar:
+        sys.exit(f"{bolum}: kaynak okul yok")
     kume = {}
     for o in okullar:
         anahtarlar = {anahtar(d["ad"]) for d in o["dersler"]}
@@ -246,7 +265,9 @@ def birlestir(bolum, onek, esik):
             hedef[alan] += k[alan]
         hedef["zorunlu"] += k["zorunlu"]
         hedef["okullar"] = list(dict.fromkeys(hedef["okullar"]))
-    alt = max(3, math.ceil(len(okullar) * esik))
+    # UNIPA kaynakları seçmeli havuzlarını vermez: eşik tam planlı (OİBS) okul sayısına göre hesaplanır, UNIPA okulları sayıma katkı verir
+    tam = sum(1 for o in okullar if "/oibs/" in o["kaynak"]) or len(okullar)
+    alt = max(3, math.ceil(tam * esik)) if len(okullar) >= 3 else 1
     dersler = []
     for a, k in kume.items():
         if len(k["okullar"]) < alt:
@@ -256,10 +277,11 @@ def birlestir(bolum, onek, esik):
         if a in ORTAK:
             dersler.append({"ortak": ORTAK[a], "okul": len(k["okullar"])})
             continue
-        en_iyi = max(k["konular"], key=konu_puani, default=[])
+        adaylar = k["konular"] or genel_konular().get(a, []) or genel_konular().get(re.sub(r" 1$", "", a), [])
+        en_iyi = max(adaylar, key=konu_puani, default=[])
         BILINMEYEN.update(sozlukte_olmayanlar([x for _, x in en_iyi] + k["adlar"]))
         if konu_puani(en_iyi) <= 0:  # düzgün liste yoksa en az 6 haftalık en uzun liste
-            en_iyi = max([l for l in k["konular"] if len(l) >= 6], key=len, default=[])
+            en_iyi = max([l for l in adaylar if len(l) >= 6], key=len, default=[])
         basliklar = [temiz_konu(x) for _, x in en_iyi]
         basliklar = [b for b in basliklar if len(b) > 2]
         dersler.append({
