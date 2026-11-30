@@ -243,3 +243,94 @@ Bir çiftçi nehir kenarında dikdörtgen bir alanı 600 m'lik telle çevirecekt
 lim (x → 0) (cos x)^(1/x²) limitini hesaplayınız.
 = 1^∞ belirsizliği. y = (cos x)^(1/x²) ⇒ ln y = ln(cos x)/x². x → 0 iken 0/0 ⇒ L'Hospital: (−sin x/cos x)/(2x) = −tan x/(2x) → −1/2. Dolayısıyla ln y → −1/2 ve y → e^(−1/2) = 1/√e. Puanlama: belirsizliğin tespiti 2, ln alma 2, L'Hospital uygulaması 4, sonuç 2.
 > Üslü belirsizliklerde önce logaritmanın limiti bulunur, en sonda e üssüne geri dönülür; bu son adım sık unutulur.
+
+## kolay
+
+? klasik
+f(x) = x³ − 6x² + 5 fonksiyonunun konkavlık aralıklarını ve büküm noktasını bulunuz.
+= f″ = 6x − 12. x < 2: f″ < 0 (aşağı bükük); x > 2: f″ > 0 (yukarı bükük). Büküm noktası (2, f(2)) = (2, 8 − 24 + 5) = (2, −11). Puanlama: f″ 3, aralıklar 4, büküm noktası 3.
+> Büküm noktasında f″ işaret değiştirir.
+
+? klasik
+lim (x → 0) (e^(2x) − 1)/x limitini L'Hospital kuralıyla hesaplayınız.
+= 0/0 ⇒ L'Hospital: 2e^(2x)/1 → 2. Puanlama: belirsizlik 3, türevler 4, sonuç 3.
+> L'Hospital'da pay ve payda ayrı ayrı türetilir.
+
+? klasik
+f(x) = x³ − 3x² fonksiyonunun kritik noktalarını ikinci türev testiyle sınıflandırınız.
+= f′ = 3x² − 6x = 3x(x − 2) ⇒ x = 0, 2. f″ = 6x − 6: f″(0) = −6 < 0 ⇒ yerel maks f(0) = 0; f″(2) = 6 > 0 ⇒ yerel min f(2) = −4. Puanlama: kritik noktalar 3, f″ 2, sınıflandırma 3, değerler 2.
+> f″ > 0 minimum, f″ < 0 maksimum.
+
+? klasik
+lim (x → ∞) x/eˣ limitini hesaplayınız.
+= ∞/∞ ⇒ L'Hospital: 1/eˣ → 0. Puanlama: belirsizlik 3, türev 4, sonuç 3.
+> Üstel fonksiyon her polinomdan hızlı büyür.
+
+? klasik
+Toplamı 20 olan iki pozitif sayının çarpımının en büyük değerini bulunuz.
+= y = 20 − x, P = x(20 − x), P′ = 20 − 2x = 0 ⇒ x = 10, P″ = −2 < 0 ⇒ maksimum P = 100. Puanlama: fonksiyon 3, türev 3, doğrulama 2, sonuç 2.
+> Toplamı sabit iki sayının çarpımı, sayılar eşitken en büyüktür.
+
+? klasik
+lim (x → 0⁺) x² ln x limitini hesaplayınız.
+= 0 · (−∞) ⇒ ln x/(1/x²) → (−∞)/∞. L'Hospital: (1/x)/(−2/x³) = −x²/2 → 0. Puanlama: dönüşüm 4, L'Hospital 4, sonuç 2.
+> 0 · ∞ belirsizliği bölüme çevrilerek L'Hospital uygulanır.
+
+## orta
+
+? klasik
+f(x) = x⁴ − 4x³ fonksiyonunun artan/azalan aralıklarını, yerel ekstremumlarını, konkavlık aralıklarını ve büküm noktalarını bulunuz.
+= f′ = 4x³ − 12x² = 4x²(x − 3): x < 3 (x ≠ 0) azalan, x > 3 artan; x = 0'da işaret değişmez (ekstremum yok), x = 3'te yerel min f(3) = −27. f″ = 12x² − 24x = 12x(x − 2): (−∞, 0) ∪ (2, ∞) yukarı bükük, (0, 2) aşağı bükük; büküm noktaları (0, 0) ve (2, −16). Puanlama: f′ analizi 4, ekstremum 2, f″ analizi 2, büküm noktaları 2.
+> f′'nin çift katlı kökünde işaret değişmez, ekstremum olmaz.
+
+? klasik
+lim (x → 0) (1 − cos 2x)/(x sin x) limitini L'Hospital kuralıyla hesaplayınız.
+= 0/0 ⇒ (2 sin 2x)/(sin x + x cos x) → 0/0 ⇒ (4 cos 2x)/(2 cos x − x sin x) → 4/2 = 2. Puanlama: ilk adım 4, ikinci adım 4, sonuç 2.
+> Belirsizlik devam ederse L'Hospital tekrar uygulanır.
+
+? klasik
+Hacmi 32 m³ olan, tabanı kare ve üstü açık bir kutunun yüzey alanının en küçük olması için boyutları ne olmalıdır?
+= Taban kenarı x, yükseklik h: x²h = 32 ⇒ h = 32/x². Alan A = x² + 4xh = x² + 128/x. A′ = 2x − 128/x² = 0 ⇒ x³ = 64 ⇒ x = 4, h = 2. A″ = 2 + 256/x³ > 0 ⇒ minimum; A = 16 + 32 = 48 m². Puanlama: kısıt 2, alan fonksiyonu 3, türev 2, doğrulama 1, sonuç 2.
+> Üstü açık kutuda yalnızca bir taban ve dört yan yüz vardır.
+
+? klasik
+lim (x → ∞) (1 + 3/x)^(2x) limitini hesaplayınız.
+= 1^∞. ln y = 2x ln(1 + 3/x) = 2 ln(1 + 3/x)/(1/x) → 0/0. L'Hospital: 2 · [(−3/x²)/(1 + 3/x)]/(−1/x²) = 6/(1 + 3/x) → 6 ⇒ y → e⁶. Puanlama: ln alma 3, L'Hospital 4, sonuç 3.
+> (1 + a/x)^(bx) → e^(ab) genel kalıbıdır.
+
+? klasik
+y = x² eğrisi üzerinde (0, 2) noktasına en yakın noktaları bulunuz.
+= Uzaklığın karesi D = x² + (x² − 2)² = x⁴ − 3x² + 4. D′ = 4x³ − 6x = 2x(2x² − 3) = 0 ⇒ x = 0 veya x = ±√(3/2). D(0) = 4, D(±√(3/2)) = 9/4 − 9/2 + 4 = 7/4. En yakın noktalar (±√(3/2), 3/2), uzaklık √7/2. Puanlama: fonksiyon 3, kritik noktalar 3, karşılaştırma 2, sonuç 2.
+> Uzaklık yerine karesini minimize etmek türevi kolaylaştırır.
+
+? klasik
+f(x) = x/(x² + 1) fonksiyonunun grafiğini çizmek için tanım kümesini, simetrisini, asimptotlarını ve ekstremumlarını bulunuz.
+= Tanım ℝ. f(−x) = −f(x) ⇒ tek, orijine simetrik. Yatay asimptot y = 0 (düşey yok). f′ = (1 − x²)/(x² + 1)² ⇒ x = ±1: x = 1'de maks f = 1/2, x = −1'de min f = −1/2. Puanlama: tanım ve simetri 3, asimptot 2, türev 3, ekstremumlar 2.
+> Simetri bilgisi grafiğin yarısını çizmeyi yeterli kılar.
+
+## zor
+
+? klasik
+lim (x → 0) (1/sin²x − 1/x²) limitini hesaplayınız.
+= Payda eşitle: (x² − sin²x)/(x² sin²x). Küçük x için sin x = x − x³/6 + … ⇒ sin²x = x² − x⁴/3 + … ⇒ pay ≈ x⁴/3, payda ≈ x⁴ ⇒ limit 1/3. (L'Hospital dört kez uygulanarak da aynı sonuç bulunur.) Puanlama: payda eşitleme 3, açılım ya da L'Hospital 5, sonuç 2.
+> ∞ − ∞ belirsizliğinde payda eşitledikten sonra seri açılımı en hızlı yoldur.
+
+? klasik
+Yarıçapı R olan bir yarım daireye, tabanı çap üzerinde olan bir dikdörtgen yerleştiriliyor. Dikdörtgenin en büyük alanını bulunuz.
+= Üst köşe (x, √(R² − x²)): A = 2x√(R² − x²), 0 < x < R. A² = 4x²(R² − x²) = 4(R²x² − x⁴); türev 4(2R²x − 4x³) = 0 ⇒ x² = R²/2 ⇒ x = R/√2. A = 2(R/√2)(R/√2) = R². Puanlama: alan fonksiyonu 3, türev 3, kritik nokta 2, sonuç 2.
+> Karekök içeren fonksiyonlarda karesini maksimize etmek aynı kritik noktayı verir.
+
+? klasik
+f(x) = x² e^(−x) fonksiyonunun büküm noktalarını bulunuz.
+= f′ = e^(−x)(2x − x²); f″ = e^(−x)(x² − 4x + 2). f″ = 0 ⇒ x = 2 ± √2. x² − 4x + 2 kökler dışında pozitif, arasında negatif ⇒ işaret değişir ⇒ büküm noktaları x = 2 − √2 ve x = 2 + √2. Puanlama: f′ 3, f″ 3, kökler 2, işaret 2.
+> Üstel çarpan pozitif olduğundan işareti polinom kısmı belirler.
+
+? klasik
+Bir fabrikanın günlük kârı P(x) = −2x² + 120x − 1000 (TL, x ürün adedi) ile veriliyor. Kârı en büyük yapan üretim miktarını ve en büyük kârı bulunuz; ayrıca kârın pozitif olduğu üretim aralığını belirleyiniz.
+= P′ = −4x + 120 = 0 ⇒ x = 30; P″ = −4 < 0 ⇒ maksimum P(30) = −1800 + 3600 − 1000 = 800 TL. P > 0 ⇔ 2x² − 120x + 1000 < 0 ⇔ x² − 60x + 500 < 0 ⇔ (x − 10)(x − 50) < 0 ⇔ 10 < x < 50. Puanlama: türev ve kritik nokta 3, maksimum 3, kâr aralığı 4.
+> Optimizasyon sonuçları gerçek bağlamda (adet, para) yorumlanmalıdır.
+
+? klasik
+lim (x → 0⁺) (sin x)^x limitini hesaplayınız.
+= 0⁰. ln y = x ln(sin x) = ln(sin x)/(1/x) → −∞/∞. L'Hospital: (cos x/sin x)/(−1/x²) = −x² cos x/sin x = −x · (x/sin x) · cos x → 0 ⇒ y → e⁰ = 1. Puanlama: ln alma 3, L'Hospital 4, sonuç 3.
+> 0⁰ belirsizliği de logaritma alınarak çözülür.
