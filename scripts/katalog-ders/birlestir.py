@@ -233,7 +233,10 @@ def birinci(ad, a, ikinci_var):
 
 def birlestir(bolum, onek, esik):
     dosyalar = sorted(glob.glob(f"/tmp/katalog-arastirma/{bolum}/*.json"))
-    okullar = [o for o in (json.load(open(f, encoding="utf-8")) for f in dosyalar) if not ingilizce_mi(o)]
+    hepsi = [json.load(open(f, encoding="utf-8")) for f in dosyalar]
+    okullar = [o for o in hepsi if not ingilizce_mi(o)]
+    yalniz_ingilizce = not okullar  # Türkçe programı olmayan bölüm: İngilizce kaynak kullanılır
+    okullar = okullar or hepsi
     if not okullar:
         sys.exit(f"{bolum}: kaynak okul yok")
     kume = {}
@@ -244,7 +247,7 @@ def birlestir(bolum, onek, esik):
             if re.search(ATLA, d["ad"], re.I) and not re.search(r"mühendisliğine giriş", d["ad"], re.I):
                 continue
             # İngilizce adlı ders (karma programlar): Türkçe karşılığı başka okullardan gelir
-            if INGILIZCE.search(d["ad"]) and not re.search(r"[çğıöşüÇĞİÖŞÜ]", d["ad"]):
+            if not yalniz_ingilizce and INGILIZCE.search(d["ad"]) and not re.search(r"[çğıöşüÇĞİÖŞÜ]", d["ad"]):
                 continue
             a = anahtar(d["ad"])
             # okulda "X 2" yoksa "X 1" ile "X" aynı derstir
@@ -267,10 +270,18 @@ def birlestir(bolum, onek, esik):
         hedef["okullar"] = list(dict.fromkeys(hedef["okullar"]))
     # UNIPA kaynakları seçmeli havuzlarını vermez: eşik tam planlı (OİBS) okul sayısına göre hesaplanır, UNIPA okulları sayıma katkı verir
     tam = sum(1 for o in okullar if "/oibs/" in o["kaynak"]) or len(okullar)
-    alt = max(3, math.ceil(tam * esik)) if len(okullar) >= 3 else 1
+    # Örneklem küçükse eşik yumuşar: 3-9 okulda "en az 2 okul ya da dörtte biri", 10+ okulda %20 (en az 3)
+    alt = max(3, math.ceil(tam * esik)) if len(okullar) >= 10 else max(2, math.ceil(len(okullar) * 0.25))
+
+    def girer(k):
+        if len(okullar) == 1:  # tek kaynak: yalnızca zorunlu dersler (seçmeli havuzu tüm kataloğu doldurmasın)
+            return k["zorunlu"] >= 1
+        if len(okullar) == 2:  # iki kaynak: zorunlular + iki okulda da olan seçmeliler
+            return k["zorunlu"] >= 1 or len(k["okullar"]) == 2
+        return len(k["okullar"]) >= alt
     dersler = []
     for a, k in kume.items():
-        if len(k["okullar"]) < alt:
+        if not girer(k):
             continue
         yy = round(statistics.median(k["yy"]))
         sinif, donem = math.ceil(yy / 2), ("Güz" if yy % 2 else "Bahar")

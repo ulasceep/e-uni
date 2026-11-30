@@ -27,6 +27,11 @@ def oibs_kokleri():
         m = re.match(r"(https?://[^/]+)/oibs/", j["kaynak"])
         if m:
             kokler[j["universite"]] = m.group(1)
+    # Tüm üniversitelerin alan adlarında yoklanarak bulunan ek OİBS adresleri (scripts/katalog-ders/oibs-ek-kokler.json)
+    ek = os.path.join(os.path.dirname(__file__), "oibs-ek-kokler.json")
+    if os.path.exists(ek):
+        for u, k in json.load(open(ek, encoding="utf-8")).items():
+            kokler.setdefault(u, k)
     return kokler
 
 

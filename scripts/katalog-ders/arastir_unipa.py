@@ -24,6 +24,10 @@ def kokler():
         m = re.match(r"(https?://ubys\.[^/]+)/AIS/", j["kaynak"])
         if m:
             k[j["universite"]] = m.group(1)
+    ek = os.path.join(os.path.dirname(__file__), "unipa-ek-kokler.json")
+    if os.path.exists(ek):
+        for u, kk in json.load(open(ek, encoding="utf-8")).items():
+            k.setdefault(u, kk)
     return k
 
 
