@@ -1,6 +1,6 @@
 {
  "bolum": "makine",
- "okulSayisi": 49,
+ "okulSayisi": 50,
  "kaynaklar": [
   {
    "universite": "Adıyaman Üniversitesi",
@@ -91,6 +91,11 @@
    "universite": "İstanbul Sağlık ve Teknoloji Üniversitesi",
    "program": "Makine Mühendisliği",
    "kaynak": "https://obs.istun.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=607001"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Makina Mühendisliği Lisans Programı 2023-2024 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1918"
   },
   {
    "universite": "Kafkas Üniversitesi",
@@ -251,31 +256,31 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 47
+   "okul": 48
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 46
+   "okul": 47
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 46
+   "okul": 47
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 44
+   "okul": 45
   },
   {
    "ortak": "matematik-2",
-   "okul": 43
+   "okul": 44
   },
   {
    "ortak": "matematik-1",
-   "okul": 42
+   "okul": 43
   },
   {
    "ortak": "fizik-1",
-   "okul": 41
+   "okul": 42
   },
   {
    "ortak": "lineer-cebir",
@@ -286,23 +291,23 @@
    "ad": "Genel Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 44,
+   "okul": 45,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Maddenin Özellikleri ve Ölçümü Semboller, Formüller",
-    "Atomlar ve Atom Kuramı",
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
     "Kimyasal Bileşikler",
     "Kimyasal Tepkimeler",
-    "Reaksiyon Stokiyometrisi",
     "Sulu Çözelti Tepkimelerine Giriş",
-    "Gazlar, Gazların Özellikleri,Gazların Kinetik Teorisi",
-    "Termokimya",
-    "Atomun Elektron Yapısı",
-    "Periyodik Çizelge ve Bazı Atom Özellikleri",
-    "Kimyasal Bağ1:Temel Kavramlar",
-    "Kimyasal Bağ2:Bağ Kuramları",
-    "Sıvılar, Katılar ve Moleküllerarası Kuvvetler",
-    "Çözeltiler ve Fiziksel Özellikler"
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
    ],
    "kod": "MAK1101"
   },
@@ -361,7 +366,7 @@
    "ad": "Statik",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 43,
+   "okul": 44,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Vektörler",
@@ -386,7 +391,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 39,
+   "okul": 40,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Electrik Yüklerin Özellikleri, Elektrik Alan, Coulomb Yasası",
@@ -487,7 +492,7 @@
    "ad": "Termodinamik I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 47,
+   "okul": 48,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Basınç, sıcaklık ölçümleri ve ölçekleri, termodinamiğin O. yasası",
@@ -512,7 +517,7 @@
    "ad": "Mukavemet I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 45,
+   "okul": 46,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, gerilme hali",
@@ -537,7 +542,7 @@
    "ad": "Dinamik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 44,
+   "okul": 45,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Dinamikte temel kavramlar",
@@ -556,6 +561,31 @@
     "Rijit cisimlerde impuls ve momentum"
    ],
    "kod": "MAK2103"
+  },
+  {
+   "id": "makine-malzeme-bilimi-1",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 36,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Malzemelerin sınıflandırılması",
+    "Atomik yapı, atomik ve moleküler bağlar",
+    "Kristal yapılı ve kristal yapılı olmayan malzemeler",
+    "Atomik dizilim ve birim hücre",
+    "Kristal Sistemleri",
+    "Miller İndisleri",
+    "Alaşımların yapısı, faz diyagramlarına giriş ve Gibbs faz kuralı",
+    "X-Işınları, Difraksiyonu ve Bragg Kanunu",
+    "Katılardaki kusurlar; nokta ve yüzey kusurları",
+    "Katılardaki kusurlar; dislokasyonlar",
+    "Malzemelerin deformasyonu",
+    "Mukavemetlendirme mekanizmaları",
+    "Malzemelerin mekanik özellikleri (çekme, darbe, sertlik deneyleri)",
+    "Malzemelerin mekanik özellikleri (yorulma, sürünme, eğme ve burulma deneyleri)"
+   ],
+   "kod": "MAK2104"
   },
   {
    "id": "makine-diferansiyel-denklemler",
@@ -579,31 +609,6 @@
     "Yüksek mertebeden sabit katsayılı homojen olmayan diferansiyel denklemlerin Türev Operatörü yöntemiyle çözümü",
     "Yüksek mertebeden sabit katsayılı homojen olmayan diferansiyel denklemlerin Sabitlerin Değişimi yöntemiyle",
     "Diferansiyel denklemlerin sayısal çözümüne giriş"
-   ],
-   "kod": "MAK2104"
-  },
-  {
-   "id": "makine-malzeme-bilimi-1",
-   "ad": "Malzeme Bilimi",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 35,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Malzemelerin sınıflandırılması",
-    "Atomik yapı, atomik ve moleküler bağlar",
-    "Kristal yapılı ve kristal yapılı olmayan malzemeler",
-    "Atomik dizilim ve birim hücre",
-    "Kristal Sistemleri",
-    "Miller İndisleri",
-    "Alaşımların yapısı, faz diyagramlarına giriş ve Gibbs faz kuralı",
-    "X-Işınları, Difraksiyonu ve Bragg Kanunu",
-    "Katılardaki kusurlar; nokta ve yüzey kusurları",
-    "Katılardaki kusurlar; dislokasyonlar",
-    "Malzemelerin deformasyonu",
-    "Mukavemetlendirme mekanizmaları",
-    "Malzemelerin mekanik özellikleri (çekme, darbe, sertlik deneyleri)",
-    "Malzemelerin mekanik özellikleri (yorulma, sürünme, eğme ve burulma deneyleri)"
    ],
    "kod": "MAK2105"
   },
@@ -662,7 +667,7 @@
    "ad": "Termodinamik II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 43,
+   "okul": 44,
    "zorunluOrani": 0.95,
    "konuBasliklari": [
     "Gaz akışkanlı güç çevrimleri, Carnot çevrimi",
@@ -712,7 +717,7 @@
    "ad": "İmal Usulleri I",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 37,
+   "okul": 38,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İmal Usullerine Giriş",
@@ -737,7 +742,7 @@
    "ad": "Mukavemet II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 35,
+   "okul": 36,
    "zorunluOrani": 0.94,
    "konuBasliklari": [
     "Kirişlerin eğilmede analizi ve tasarımı",
@@ -812,7 +817,7 @@
    "ad": "Mühendislik Matematiği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 20,
+   "okul": 21,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Üç boyutlu koordinat sistemleri, vektörler, scalar ve vektörel çarpım",
@@ -862,7 +867,7 @@
    "ad": "Olasılık ve İstatistik",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 17,
+   "okul": 18,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Faktöriyel, Sayma Yöntemleri, Permütasyon ve Kombinasyon",
@@ -962,7 +967,7 @@
    "ad": "Makine Elemanları I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 47,
+   "okul": 48,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Mukavemet Hesapları, Gerilme Hipotezleri, Malzemelerin Muk.Yorulma",
@@ -987,7 +992,7 @@
    "ad": "Akışkanlar Mekaniği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 44,
+   "okul": 45,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Akışkanlar mekaniğine giriş",
@@ -1083,6 +1088,31 @@
    "kod": "MAK3105"
   },
   {
+   "id": "makine-makine-teorisi-1",
+   "ad": "Makine Teorisi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 11,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Statik, Newton yasaları",
+    "D'Alembert ilkesi",
+    "Sanal işler ilkesi",
+    "Dinamik analiz - I",
+    "Dinamik analiz - II",
+    "Pistonlu makina dinamik - I",
+    "Pistonlu makina dinamiği - II",
+    "Matlab programı ile makinaların dinamik kuvvet analizleri - I",
+    "Matlab programı ile makinaların dinamik kuvvet analizleri - II",
+    "Statik ve dinamik dengeleme - I",
+    "Statik ve dinamik dengeleme - II",
+    "Gidip gelen kütlelerin dengelenmesi",
+    "Volan Analizi",
+    "Genel tekrar"
+   ],
+   "kod": "MAK3106"
+  },
+  {
    "id": "makine-elektrik-elektronik-bilgisi",
    "ad": "Elektrik Elektronik Bilgisi",
    "sinif": 3,
@@ -1105,31 +1135,6 @@
     "Doğruluk tabloları ve lojik fonksiyonlar",
     "Basit kumanda devreleri ve devre elemanları"
    ],
-   "kod": "MAK3106"
-  },
-  {
-   "id": "makine-makine-teorisi-1",
-   "ad": "Makine Teorisi",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 10,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Statik, Newton yasaları",
-    "D'Alembert ilkesi",
-    "Sanal işler ilkesi",
-    "Dinamik analiz - I",
-    "Dinamik analiz - II",
-    "Pistonlu makina dinamik - I",
-    "Pistonlu makina dinamiği - II",
-    "Matlab programı ile makinaların dinamik kuvvet analizleri - I",
-    "Matlab programı ile makinaların dinamik kuvvet analizleri - II",
-    "Statik ve dinamik dengeleme - I",
-    "Statik ve dinamik dengeleme - II",
-    "Gidip gelen kütlelerin dengelenmesi",
-    "Volan Analizi",
-    "Genel tekrar"
-   ],
    "kod": "MAK3107"
   },
   {
@@ -1137,8 +1142,8 @@
    "ad": "Sistem Dinamiği ve Kontrol",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.75,
+   "okul": 9,
+   "zorunluOrani": 0.78,
    "konuBasliklari": [
     "Kontrol sistemlerine giriş; açık ve kapalı çevrim sistemler, örnekler",
     "Fiziksel sistemlerin diferansiyel denklemleri (mekanik, elektrik sistemler)",
@@ -1162,7 +1167,7 @@
    "ad": "Makine Elemanları II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 44,
+   "okul": 45,
    "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Vida çeşitleri, cıvatalar, somunlar, saplamalar, vidalı makine elemanlarının malzemeleri ve kaliteleri",
@@ -1187,8 +1192,8 @@
    "ad": "Akışkanlar Mekaniği II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 33,
-   "zorunluOrani": 0.67,
+   "okul": 34,
+   "zorunluOrani": 0.68,
    "konuBasliklari": [
     "Dersin hedef, içerik, öğretim şekli, değerlendirme yöntemlerinin tanıtılması",
     "Boyutlar ve birimler, Boyut analizi ve benzerlik",
@@ -1437,8 +1442,8 @@
    "ad": "Mekanik Titreşimler",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 26,
-   "zorunluOrani": 0.12,
+   "okul": 27,
+   "zorunluOrani": 0.15,
    "konuBasliklari": [
     "Mekanik titreşimlere giriş",
     "Titreşimlerin kinematiği",

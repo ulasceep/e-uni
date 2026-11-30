@@ -1,6 +1,6 @@
 {
  "bolum": "jeoloji-muhendisligi",
- "okulSayisi": 10,
+ "okulSayisi": 12,
  "kaynaklar": [
   {
    "universite": "Afyon Kocatepe Üniversitesi",
@@ -13,6 +13,11 @@
    "kaynak": "https://obs.akdeniz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=38"
   },
   {
+   "universite": "Aksaray Üniversitesi",
+   "program": "JEOLOJİ MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.aksaray.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=203"
+  },
+  {
    "universite": "Balıkesir Üniversitesi",
    "program": "Jeoloji Mühendisliği",
    "kaynak": "https://obs.balikesir.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5239"
@@ -21,6 +26,11 @@
    "universite": "Batman Üniversitesi",
    "program": "Jeoloji Mühendisliği",
    "kaynak": "https://obs.batman.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=18"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Jeoloji Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1481"
   },
   {
    "universite": "Kahramanmaraş Sütçü İmam Üniversitesi",
@@ -56,38 +66,38 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 9
+   "okul": 10
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 8
-  },
-  {
-   "ortak": "ataturk-ilkeleri-2",
-   "okul": 8
+   "okul": 10
   },
   {
    "ortak": "matematik-1",
-   "okul": 7
+   "okul": 9
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 9
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 7
+   "okul": 9
   },
   {
    "ortak": "fizik-1",
-   "okul": 6
+   "okul": 8
   },
   {
    "ortak": "matematik-2",
-   "okul": 6
+   "okul": 8
   },
   {
    "id": "jeoloji-muhendisligi-genel-kimya-1",
    "ad": "Genel Kimya I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 11,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Madde, Maddenin Sınıflandırılması, Metrik Sistem, Enerji",
@@ -112,7 +122,7 @@
    "ad": "Jeoloji Mühendisliğine Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 7,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Jeolojinin Temel İlkeleri",
@@ -162,7 +172,7 @@
    "ad": "Genel Jeoloji I",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 8,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Yeryuvarı’nı anlamak: dinamik ve gelişen bir gezegen olarak dünya",
@@ -187,7 +197,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 5,
+   "okul": 7,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Sıcaklık ve Isıl Denge, Isı İletimi, Termodinamiğin Kanunları",
@@ -212,23 +222,24 @@
    "ad": "Genel Kimya II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Karışımlar ve çözeltilerin hazırlanması",
-    "Raoult yasası, çözeltilerin buhar basıncı, kaynama ve donma noktaları",
-    "Ozmoz olayı, kimyasal kinetik, tepkime hızları",
-    "Tepkimelerin kinetiği, tepkime mekanizmaları ve hız denklemleri",
-    "Kimyasal denge",
-    "PH, pOH, zayıf asit ve bazların ayrışması, çok protonlu asitler",
-    "Tampon çözeltiler ve çözünürlük çarpımı",
-    "Termodinamiğin yasaları",
-    "Entalpi, iç enerji, entropi, serbest entalpi ve serbest iç enerji kavramları",
-    "Tepkime entalpisi, Hess yasası, Born-Haber döngüsü",
-    "Tepkime serbest entalpisi ve kimyasal denge",
-    "Elektroliz ve Faraday yasaları",
-    "Piller",
-    "Genel tekrar ve problem çözümü"
+    "Çözeltiler ve fiziksel özellikleri. Katılarda çözelti hazırlama",
+    "Çözeltiler ve fiziksel özellikleri .Sıvılarda çözelti hazırlama",
+    "Kimyasal kinetik. Sıcaklığın tepkime hızına etkisi",
+    "Kimyasal dengenin ilkeleri. Kimyasal dengede sıcaklığın etkisi deneyi",
+    "Kimyasal dengenin ilkeleri. Kimyasal dengede Kromat -Dikromat deneyi",
+    "Asit-baz ve çözünürlük dengeleri, Asit- Baz titrasyon deneyi",
+    "Asit-baz ve çözünürlük dengeleri, Kurşun ile çöktürme ve çözünürlük deneyi",
+    "Çözünürlük Dengesi. Ortak iyon etkisi deneyi",
+    "Entropi ve serbest enerji, Çinko- bakır pili",
+    "Redoks tepkimeleri ve elektrokimya. Elektrokimyada aktiflik deneyi",
+    "Redoks tepkimeleri ve elektrokimya. Basit pil düzeneği hazırlama",
+    "Çekirdek kimyası, Yarı ömür similasyonu deneyi",
+    "Organik kimya, Alkollerle ilgili deney",
+    "Organik kimya, Eterlerle ilgili deney",
+    "Dönem sonu sınavı"
    ],
    "kod": "JEO1203"
   },
@@ -308,6 +319,55 @@
    "kod": "JEO1206"
   },
   {
+   "id": "jeoloji-muhendisligi-mineraloji-1",
+   "ad": "Mineraloji I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, Mineral tanımı, Mineraloji tarihçesi",
+    "Kristalleşme, Kristal büyümesi",
+    "Tek boyutlu düzen, Düzlem kafesleri, Üç boyutlu düzen",
+    "Uzay grupları, Simetri",
+    "Simetri elemanları, Simetri işlemleri",
+    "Kristal morfolojisi, Kristal biçimi",
+    "Kristal eksenleri, Eksenel oran, Parametre",
+    "Kristal projeksiyonu, Küresel projeksiyon, Stereografik projeksiyon",
+    "Kristal sınıfları, Kübik sistem",
+    "Heksagonal sistem, tetragonal sistem",
+    "Ortorombik sistem, monoklinik sistem",
+    "Triklinik sistem, ikiz, ikizlenme",
+    "X – ışınları kristallografisi",
+    "Zon ve zon kanunları, Kristallerde açı sabitliği"
+   ],
+   "kod": "JEO2101"
+  },
+  {
+   "id": "jeoloji-muhendisligi-optik-mineraloji",
+   "ad": "Optik Mineraloji",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 8,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Optik mineralojiye giriş ve ışığın doğası",
+    "Işığın mineraller içindeki davranışı ve kırılma indisi",
+    "Polarize ışık mikroskobu ve temel bileşenleri",
+    "İzotrop ve anizotrop mineraller",
+    "Tek eksenli mineraller",
+    "Çift eksenli mineraller",
+    "İnce kesit yapımı ve mineral inceleme yöntemleri",
+    "Pleokroizm, çift kırılma ve interferans renkleri",
+    "Sönme türleri ve ikizlenme",
+    "Tek eksenli minerallerin optik tanımlaması",
+    "Çift eksenli minerallerin optik tanımlaması",
+    "İzotrop ve opak minerallerin mikroskopta tanınması",
+    "İzotrop ve opak minerallerin mikroskopta tanınması"
+   ],
+   "kod": "JEO2102"
+  },
+  {
    "id": "jeoloji-muhendisligi-stratigrafi",
    "ad": "Stratigrafi",
    "sinif": 2,
@@ -330,7 +390,32 @@
     "Litostratigrafi Birimleri ayırtlama ve adlandırma yöntemleri",
     "Stratigrafik analizler"
    ],
-   "kod": "JEO2101"
+   "kod": "JEO2103"
+  },
+  {
+   "id": "jeoloji-muhendisligi-paleontoloji",
+   "ad": "Paleontoloji",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 8,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Paleontolojiye giriş",
+    "Paleontolojik araştırma yöntemleri",
+    "Taksonomi - sınıflama, organizmalar, gruplar",
+    "Nannofosiller; Diatomeae",
+    "Radyolarya",
+    "Foraminiferler",
+    "Kalpionellidler",
+    "Mercanlar",
+    "Brakyopodlar",
+    "Molluska",
+    "Osteichthyes (kemikli balıklar)",
+    "Konodontlar",
+    "Memeliler",
+    "Dersin genel tekrarı"
+   ],
+   "kod": "JEO2104"
   },
   {
    "id": "jeoloji-muhendisligi-sedimantoloji",
@@ -355,106 +440,57 @@
     "Karasal Ortamların ekonomik önemi",
     "Denizel Ortamların Ekonomik Önemi"
    ],
-   "kod": "JEO2102"
-  },
-  {
-   "id": "jeoloji-muhendisligi-paleontoloji",
-   "ad": "Paleontoloji",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Paleontolojiye giriş",
-    "Paleontolojik araştırma yöntemleri",
-    "Taksonomi - sınıflama, organizmalar, gruplar",
-    "Nannofosiller; Diatomeae",
-    "Radyolarya",
-    "Foraminiferler",
-    "Kalpionellidler",
-    "Mercanlar",
-    "Brakyopodlar",
-    "Molluska",
-    "Osteichthyes (kemikli balıklar)",
-    "Konodontlar",
-    "Memeliler",
-    "Dersin genel tekrarı"
-   ],
-   "kod": "JEO2103"
-  },
-  {
-   "id": "jeoloji-muhendisligi-mineraloji-1",
-   "ad": "Mineraloji I",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, Mineral tanımı, Mineraloji tarihçesi",
-    "Kristalleşme, Kristal büyümesi",
-    "Tek boyutlu düzen, Düzlem kafesleri, Üç boyutlu düzen",
-    "Uzay grupları, Simetri",
-    "Simetri elemanları, Simetri işlemleri",
-    "Kristal morfolojisi, Kristal biçimi",
-    "Kristal eksenleri, Eksenel oran, Parametre",
-    "Kristal projeksiyonu, Küresel projeksiyon, Stereografik projeksiyon",
-    "Kristal sınıfları, Kübik sistem",
-    "Heksagonal sistem, tetragonal sistem",
-    "Ortorombik sistem, monoklinik sistem",
-    "Triklinik sistem, ikiz, ikizlenme",
-    "X – ışınları kristallografisi",
-    "Zon ve zon kanunları, Kristallerde açı sabitliği"
-   ],
-   "kod": "JEO2104"
+   "kod": "JEO2105"
   },
   {
    "id": "jeoloji-muhendisligi-yapisal-jeoloji-1",
    "ad": "Yapısal Jeoloji",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 7,
+   "okul": 8,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Jeolojik anlamda kuvvetler",
-    "Gerilme ve deformasyon",
-    "Sönümlü ve gevrek deformasyonların tanımı",
-    "Stereografik Projeksiyon Tekniği",
-    "Kıvrımlar,Kıvrımlarla Stereografik Çözümlemeler",
-    "Çatlaklar",
-    "Çatlak Analizleri,Faylar",
-    "Faylarla Stereografik Çözümlemeler",
-    "Klivajlar",
-    "Levha tektoniği (Dalma-batma zonları)",
-    "Levha tektoniği (Ayrılan levhalar ve transform faylar )",
-    "Levha tektoniği (Türkiye ve Dünya’daki depremlerin dağılımı)",
-    "Yapısal jeoloji uygulamaları",
-    "Yapısal jeoloji uygulamaları"
-   ],
-   "kod": "JEO2105"
-  },
-  {
-   "id": "jeoloji-muhendisligi-optik-mineraloji",
-   "ad": "Optik Mineraloji",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Optik mineralojiye giriş ve ışığın doğası",
-    "Işığın mineraller içindeki davranışı ve kırılma indisi",
-    "Polarize ışık mikroskobu ve temel bileşenleri",
-    "İzotrop ve anizotrop mineraller",
-    "Tek eksenli mineraller",
-    "Çift eksenli mineraller",
-    "İnce kesit yapımı ve mineral inceleme yöntemleri",
-    "Pleokroizm, çift kırılma ve interferans renkleri",
-    "Sönme türleri ve ikizlenme",
-    "Tek eksenli minerallerin optik tanımlaması",
-    "Çift eksenli minerallerin optik tanımlaması",
-    "İzotrop ve opak minerallerin mikroskopta tanınması",
-    "İzotrop ve opak minerallerin mikroskopta tanınması"
+    "Yapısal jeolojinin kapsamı, yapısal unsurlar ve inceleme yöntemleri",
+    "Kuvvet, gerilme ve temel gerilme türleri",
+    "Deformasyon ve birim şekil değiştirme; kayaçların deformasyon davranışını etkileyen faktörler",
+    "Düzlemsel ve çizgisel yapılar; doğrultu, eğim, yöntem ve dalım ölçümleri",
+    "Yapısal yönelim verilerinin kaydedilmesi, simgelerle gösterimi ve geometrik yorumlanması",
+    "Kıvrımların geometrik unsurları ve sınıflandırılması",
+    "Kıvrımlanma mekanizmaları ve kıvrımlı yapıların yorumlanması",
+    "Çatlakların oluşumu, geometrik özellikleri ve çatlak sistemleri",
+    "Fayların geometrik unsurları, sınıflandırılması ve hareket göstergeleri",
+    "Normal faylar ve genişlemeli deformasyon yapıları",
+    "Ters faylar, bindirmeler ve sıkışmalı deformasyon yapıları",
+    "Doğrultu atımlı faylar ve ilişkili deformasyon yapıları",
+    "Kıvrım, fay ve çatlakların birlikte değerlendirilmesi; deformasyon sırasının belirlenmesi",
+    "Yapısal ölçüm verilerinin bütüncül yorumlanması ve sonuçların teknik çizimlerle sunulması"
    ],
    "kod": "JEO2106"
+  },
+  {
+   "id": "jeoloji-muhendisligi-kristalografi",
+   "ad": "Kristalografi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Kristal, mineral, mineraloid, kristalografi, mineraloji tanımları, referanslar, literatür",
+    "Kristal içyapısı",
+    "Tek, iki, üç boyutlu düzenler, kafes, kafesler, uzay grupları",
+    "Kristalleşme, kristal büyümesi, yapı tipleri, yapı kusurları, ikizlik, ikiz kristal, kristal habitusları",
+    "Simetri uygulamaları",
+    "Kristalografik eksenler, Weiss ve Miller indisleri",
+    "Kristal şekilleri, Zon, zon yasaları",
+    "Kristal izdüşümleri, İzdüşüm uygulamaları",
+    "Kristal Sistemleri: Kübik, Tetragonal, Ortorombik, Monoklinik, Triklinik, Hekzagonal, Romboedrik sistemler",
+    "Sınıflar, şekiller",
+    "Uygulamalar, Kristal kimyası",
+    "Minerallerin fiziksel özelliklerine özet giriş",
+    "X-ışınları, X-ışınları difraksiyonu (XRD)",
+    "XRD uygulaması"
+   ],
+   "kod": "JEO2107"
   },
   {
    "id": "jeoloji-muhendisligi-muhendislik-mekanigi",
@@ -479,7 +515,32 @@
     "Kesme kuvveti ve eğilme momenti diyagramları",
     "Kirişlerde gerilmeler"
    ],
-   "kod": "JEO2107"
+   "kod": "JEO2108"
+  },
+  {
+   "id": "jeoloji-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "İş Sağlığı ve Güvenliği Tanımlar",
+    "İş Sağlığı ve Güvenliği: Kavram ve Kurallar",
+    "İş Sağlığı ve Güvenliği Kavram ve Kuralların Gelişimi",
+    "6331 Sayılı İş Sağlığı ve Güvenliği Kanunu-1",
+    "6331 Sayılı İş Sağlığı ve Güvenliğ Kanunu-2",
+    "6331 Sayılı İş Sağlığı ve Güvenliğ Kanunu-3",
+    "Risk Değerlendirme Yöntemi-1",
+    "Risk Değerlendirme Yöntemi-2",
+    "Risk Değerlendirme Yöntemi-3",
+    "İş Sağlığı ve Güvenliği Yönetim Sistemleri",
+    "Kişisel Koruyucu Donatılar",
+    "İkaz ve Uyarı İşaretleri",
+    "Meslek Hastalıkları",
+    "Güncel İş Kazalarının Değerlendirilmesi"
+   ],
+   "kod": "JEO2201"
   },
   {
    "id": "jeoloji-muhendisligi-diferansiyel-denklemler",
@@ -502,58 +563,56 @@
     "Cauchy-Euler diferensiyel denklemleri",
     "Lagrange Diferensiyel denklemleri"
    ],
-   "kod": "JEO2201"
+   "kod": "JEO2202"
   },
   {
-   "id": "jeoloji-muhendisligi-magmatik-petrografi",
-   "ad": "Magmatik Petrografi",
+   "id": "jeoloji-muhendisligi-mukavemet",
+   "ad": "Mukavemet",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Giriş. Yeryuvarının yapısı. Lab: Kayaç grupları sınıflaması",
-    "Magmanın tanımı, oluşumu ve fiziksel özellikleri. Lab: Kayaç oluşturan minerallerin incelenmesi",
-    "Levha tektoniği ve mağmatizma arasındaki ilişki. Lab: Magmatik kayaçların dokuları",
-    "Magmanın kristallenmesi, Bowen reaksiyon serisi Lab: Magmatik kayaçların dokuları",
-    "Farklılaşma, asimilasyon ve magma karışımı",
-    "Magmatik kayaçların yapısı ve ortamı Lab:Magmatik kayaç dokuları",
-    "Magmatik kayaçların dokusu. Lab:Magmatik kayaç dokuları",
-    "Magmatik kayaçların sınıflandırılması Lab:Magmatik kayaç dokuları",
-    "Granit ailesi. Lab: Granit ailesi kayaçlarının mikroskopta ve el örneğinde tanıtılması",
-    "Siyenit-monzonit ailesi. Lab: Siyenit-monzonit ailesi kayaçlarının mikroskopta ve el örneğinde tanıtılması",
-    "Gabro-diyorit-anortozit ailesi. Lab: Gabro-diyorit ailesi kayaçlarının mikroskopta ve el örneğinde tanıtılması",
-    "Feldispatoidli magmatik kayaçlar",
-    "Ultramafik kayaçlar. Lab: Granit ailesi kayaçlarının mikroskopta ve el örneğinde tanıtılması",
-    "Piroklastik kayaçlar Lab: Granit ailesi kayaçlarının mikroskopta ve el örneğinde tanıtılması",
-    "Ev ödevi sunumları Lab: Tüm kayaç gruplarına genel bir bakış"
+    "Mukavemete Giriş ve Temel Kavramlar",
+    "Kesit Tesirleri",
+    "Gerilme Kavramı",
+    "Düzlem Gerilme",
+    "Düzlem Gerilme ve Mohr Çemberi",
+    "Birim Şekil Değiştirme",
+    "Eylemsizlik Momentleri",
+    "Eylemsizlik Momentleri Uygulamalar",
+    "Basit Eğilme",
+    "Basit Eğilme Uygulamaları",
+    "Normal Kuvvet",
+    "Normal Kuvvet Uygulamaları",
+    "Sayısal Örnek Çözümü"
    ],
-   "kod": "JEO2202"
+   "kod": "JEO2203"
   },
   {
-   "id": "jeoloji-muhendisligi-deprem-jeolojisi",
-   "ad": "Deprem Jeolojisi",
+   "id": "jeoloji-muhendisligi-jeomorfoloji",
+   "ad": "Jeomorfoloji",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 4,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Depremlerin sınıflandırılması: a)Köken b)Büyüklük c)Derinlik",
-    "Deprem parametreleri (Hiposantr – Episantr – Odak derinliği)",
-    "Depremlerin oluşum mekanizmaları",
-    "Deprem kayıt istasyonları",
-    "Deprem dalgaları,Deprem şiddeti ve deprem büyüklüğü",
-    "Deprem merkez üssünün belirlenmesi, odak ve odak derinliğinin belirlenmesi",
-    "Depremlerde odak hareketleri",
-    "Deprem hasarlarında rol oynayan önemli risk faktörleri ve özellikleri",
-    "Tsunami,Depremlerin yeryüzündeki dağılımı",
-    "Türkiye’nin depremselliği",
-    "Türkiye’de deprem üreten önemli sistemler",
-    "Türkiye’nin deprem bölgeleri",
-    "Türkiye’nin deprem bölgeleri",
-    "Türkiye’nin deprem bölgeleri"
+    "Jeomorfolojinin tanımı, kapsamı ve morfolojik analizin temel ilkeleri",
+    "Yeryüzünün ana şekilleri ve dağılışı; orojenik ve epirojenik hareketlerin etkileri",
+    "Yer şekillerinin gelişiminde iklim ve kayaç özelliklerinin rolü",
+    "Fiziksel ve kimyasal ayrışma süreçleri",
+    "Kütle hareketlerinin türleri ve oluşum koşulları",
+    "Akarsularda aşındırma ve taşıma süreçleri; akarsu aşınım şekilleri",
+    "Akarsu biriktirme süreçleri ve birikim şekilleri",
+    "Buzulların oluşumu, hareketi ve buzul aşınım şekilleri",
+    "Buzul birikim şekilleri ve buzul topoğrafyasının gelişimi",
+    "Kıyı süreçleri ve kıyı aşınım şekilleri",
+    "Kıyı birikim şekilleri ve kıyıların gelişimi",
+    "Kurak bölgelerde rüzgâr ve yüzeysel akış süreçleri; aşınım ve birikim şekilleri",
+    "Volkanik yer şekilleri ve gelişimleri",
+    "Fotoğraf ve şemalar üzerinden yer şekillerinin ve oluşum süreçlerinin karşılaştırmalı yorumlanması"
    ],
-   "kod": "JEO2203"
+   "kod": "JEO2204"
   },
   {
    "id": "jeoloji-muhendisligi-mineraloji-2",
@@ -578,55 +637,7 @@
     "Özel Konular (İkame, Katı Çözeltiler, Jeokimya",
     "Öğrenci Sunumları ve Genel Değerlendirme"
    ],
-   "kod": "JEO2204"
-  },
-  {
-   "id": "jeoloji-muhendisligi-mukavemet",
-   "ad": "Mukavemet",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Mukavemete Giriş ve Temel Kavramlar",
-    "Kesit Tesirleri",
-    "Gerilme Kavramı",
-    "Düzlem Gerilme",
-    "Düzlem Gerilme ve Mohr Çemberi",
-    "Birim Şekil Değiştirme",
-    "Eylemsizlik Momentleri",
-    "Eylemsizlik Momentleri Uygulamalar",
-    "Basit Eğilme",
-    "Basit Eğilme Uygulamaları",
-    "Normal Kuvvet",
-    "Normal Kuvvet Uygulamaları",
-    "Sayısal Örnek Çözümü"
-   ],
    "kod": "JEO2205"
-  },
-  {
-   "id": "jeoloji-muhendisligi-jeomorfoloji",
-   "ad": "Jeomorfoloji",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Jeomorfolojinin tanımı ve konusu",
-    "Yerkabuğunun Hareketleri",
-    "Litolojinin jeomorfolojik etkileri",
-    "Yeryuvarının Jeomorfolojik Evrimi",
-    "Sedimanter kayaları ve üzerinde gelişen yüzey şekilleri",
-    "Morfojenetik Bölgeler",
-    "Yaş Tayini",
-    "Flüvyal Topografya",
-    "Kıyı jeomorfolojisi",
-    "Kuvaterner Jeomorfolojisi",
-    "Aktif tektonik ve jeomorfoloji",
-    "Arazi gözlemi yapma",
-    "Sunumlar"
-   ],
-   "kod": "JEO2206"
   },
   {
    "id": "jeoloji-muhendisligi-cografi-bilgi-sistemleri",
@@ -650,6 +661,32 @@
     "Koordinat dönüşümleri ve koordinatlandırma",
     "CBS uygulamaları ve yazılımları",
     "CBS analiz örnekleri, değerlendirmeler"
+   ],
+   "kod": "JEO2206"
+  },
+  {
+   "id": "jeoloji-muhendisligi-topografya",
+   "ad": "Topoğrafya",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Harita ve çeşitleri",
+    "Haritaların kullanım alanları",
+    "Hatalar ve çeşitleri",
+    "Ölçekler ve çeşitleri",
+    "Ölçme aletleri",
+    "Alan hesapları",
+    "Temel ödevler",
+    "Kontrol noktaları",
+    "Boy kesitler ve en kesitler",
+    "Hacim hesapları",
+    "Eş yükseklik eğrileri",
+    "Topoğrafik çalışmaların toplumsal etkileri, etik ve iş güvenliği",
+    "Uygulamalar",
+    "Uygulamalar",
+    "Dönem sonu sınavı"
    ],
    "kod": "JEO2207"
   },
@@ -679,37 +716,90 @@
    "kod": "JEO2208"
   },
   {
+   "id": "jeoloji-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Giriş, malzemebiliminin konuları, amacı",
+    "Malzemelerin iç yapısı, atomların yapısı, atomlararası bağ kuvvetler",
+    "Kristal yapı ve türleri, kafes yapıları , kristal geometrisi, kristal yapı kusurları)",
+    "Malzemelerin elektriksel, optik, manyetik ve ısıl özellikleri",
+    "Malzemenin fiziksel ve mekanik özellikleri",
+    "Seramikler ve Kompozit malzemeler",
+    "Malzemelerin gerilme analizi",
+    "Malzemelerde gerilme ve deformasyon ilişkileri",
+    "Malzemelerde gerilme ve deformasyon ilişkileri konusuna devam",
+    "Eğilme gerilmesi",
+    "Kayma gerilmeleri",
+    "Mohr dairesi",
+    "Mekanik özellikler ile ilgili problem çözümü",
+    "Fiziksel özellikler ile ilgili problem çözümü",
+    "Dönem sonu sınavı"
+   ],
+   "kod": "JEO2209"
+  },
+  {
    "id": "jeoloji-muhendisligi-jeokimya",
    "ad": "Jeokimya",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.89,
+   "okul": 10,
+   "zorunluOrani": 0.9,
    "konuBasliklari": [
-    "Tanım ve tarihçe",
-    "Elementlerin jeokimyasal davranışları ve sınıflama",
-    "Mineral kimyası",
-    "Termodinamik prensipler ve uygulamaları",
-    "Faz diyagramları",
-    "Faz diyagramları",
-    "Eh–Ph diagramları",
-    "Eh–Ph diagramları",
-    "Jeokimyasal analiz yöntemleri ve yeryuvarının yapısı ve bileşimi",
-    "Jeokimyasal analiz yöntemleri ve yeryuvarının yapısı ve bileşimi",
-    "İzotop jeokimyası",
-    "Jeokimyasal devre",
-    "Meteoritler",
-    "Çevre jeokimyası"
+    "Jeokimyanın konusu ve dalları",
+    "Jeokimyasal Çevrim ve Jeokimyasal Dağılım",
+    "Evrenin ve Meteoritlerin Kimyasal Bileşimi",
+    "Jeokimyanın ilkeleri",
+    "Elementlerin yeryüzündeki dağılışı ve elementlerin jeokimyasal sınıflandırılması",
+    "Jeokimyasal prospeksiyon",
+    "Jeokimyasal analiz yöntemleri, Jeokimyasal analizlerin özellikleri",
+    "Jeokimyasal anomaliler, normal, anomali dağılım toplulukları, eşik değer",
+    "Kayaç, toprak, dere kumu anomaliler ve özellikleri",
+    "Su ve biyolojik anomalilerin oluşumu ve özellikleri",
+    "Sonuçların değerlendirilmesinde kullanılan istatistiksel yöntemler ve yazılımlar-I",
+    "İzotop jeolojisinin temelleri",
+    "Çevre jeokimyası",
+    "Sonuçların değerlendirilmesinde kullanılan istatistiksel yöntemler ve yazılımlar-II",
+    "Dönem sonu sınavı"
    ],
    "kod": "JEO3101"
+  },
+  {
+   "id": "jeoloji-muhendisligi-sondaj-teknigi",
+   "ad": "Sondaj Tekniği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.78,
+   "konuBasliklari": [
+    "Sondaj tarihçesi",
+    "Sondaj yöntemleri",
+    "Darbeli sondaj",
+    "Döner sondaj",
+    "Sondaj makine ve teçhizatı",
+    "Jeolojik malzemenin tanımlanması ve örnekleme yötemleri",
+    "Sondaj karotlarının muhafazası",
+    "Zemin etüdü (temel) sondajları",
+    "Su sondajları",
+    "Maden sondajları",
+    "Enjeksiyon sondajları",
+    "Sondajda karşılaşılan güçlükler",
+    "Sondaj sırasında yapılan jeolojik çalışmalar",
+    "Sondaj kuyusunda uygulanan saha deneyleri",
+    "Genel değerlendirme"
+   ],
+   "kod": "JEO3102"
   },
   {
    "id": "jeoloji-muhendisligi-jeolojik-harita-bilgisi",
    "ad": "Jeolojik Harita Bilgisi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.86,
+   "okul": 8,
+   "zorunluOrani": 0.88,
    "konuBasliklari": [
     "Tanım, giriş ve kapsam",
     "Topoğrafik haritalar, topoğrafik kesitler",
@@ -726,15 +816,15 @@
     "Jeolojik kesitler (magmatik, metamorfik volkanik kayalar)",
     "Birimlerin gerçek ve görünür kalınlıklarının hesaplanması"
    ],
-   "kod": "JEO3102"
+   "kod": "JEO3103"
   },
   {
    "id": "jeoloji-muhendisligi-tarihsel-jeoloji",
    "ad": "Tarihsel Jeoloji",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 1.0,
+   "okul": 6,
+   "zorunluOrani": 0.83,
    "konuBasliklari": [
     "Yeryuvarı’nı anlamak: dinamik ve gelişen bir gezegen olarak dünya",
     "Güneş sistemi, gezegenler, yıldızlar ve evren",
@@ -751,7 +841,33 @@
     "Sedimanter ortamlar",
     "Dersin genel tekrarı"
    ],
-   "kod": "JEO3103"
+   "kod": "JEO3104"
+  },
+  {
+   "id": "jeoloji-muhendisligi-magmatik-petrografi",
+   "ad": "Magmatik Petrografi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş. Yeryuvarının yapısı",
+    "Magmanın tanımı, oluşumu ve fiziksel özellikleri",
+    "Levha tektoniği ve mağmatizma arasındaki ilişki",
+    "Magmanın kristallenmesi, Bowen reaksiyon serisi ve kristallenme sırası",
+    "Farklılaşma, asimilasyon ve magma karışımı. Plütonik ve volkanik kayaçlarda soğuma evreleri",
+    "Magmatik kayaçların doğada bulunuş şekilleri ve yapısı",
+    "Magmatik kayaçların dokusu",
+    "Magmatik kayaçların sınıflandırılması ve isimlendirilmesi",
+    "Granit ailesi",
+    "Siyenit-monzonit ailesi",
+    "Gabro-diyorit-anortozit ailesi",
+    "Feldispatoidli magmatik kayaçlar",
+    "Ultramafik kayaçlar",
+    "Piroklastik kayaçlar",
+    "Dönem sonu sınavı"
+   ],
+   "kod": "JEO3105"
   },
   {
    "id": "jeoloji-muhendisligi-jeofizik",
@@ -776,32 +892,7 @@
     "Sismik uygulamaları, Sismoloji",
     "Arazi uygulamalarına örnekler"
    ],
-   "kod": "JEO3104"
-  },
-  {
-   "id": "jeoloji-muhendisligi-is-sagligi-ve-guvenligi-1",
-   "ad": "İş Sağlığı ve Güvenliği I",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.8,
-   "konuBasliklari": [
-    "İş Sağlığı ve Güvenliği Tanımlar",
-    "İş Sağlığı ve Güvenliği: Kavram ve Kurallar",
-    "İş Sağlığı ve Güvenliği Kavram ve Kuralların Gelişimi",
-    "6331 Sayılı İş Sağlığı ve Güvenliği Kanunu-1",
-    "6331 Sayılı İş Sağlığı ve Güvenliğ Kanunu-2",
-    "6331 Sayılı İş Sağlığı ve Güvenliğ Kanunu-3",
-    "Risk Değerlendirme Yöntemi-1",
-    "Risk Değerlendirme Yöntemi-2",
-    "Risk Değerlendirme Yöntemi-3",
-    "İş Sağlığı ve Güvenliği Yönetim Sistemleri",
-    "Kişisel Koruyucu Donatılar",
-    "İkaz ve Uyarı İşaretleri",
-    "Meslek Hastalıkları",
-    "Güncel İş Kazalarının Değerlendirilmesi"
-   ],
-   "kod": "JEO3105"
+   "kod": "JEO3106"
   },
   {
    "id": "jeoloji-muhendisligi-tektonik",
@@ -826,7 +917,32 @@
     "Depremlerin yeryüzündeki dağılımları ve Türkiye’de son yıllarda meydana gelmiş önemli depremler",
     "Türkiye'nin Diri Fayları"
    ],
-   "kod": "JEO3106"
+   "kod": "JEO3107"
+  },
+  {
+   "id": "jeoloji-muhendisligi-jeoistatistik",
+   "ad": "Jeoistatistik",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Deneyler, hipotezler ve aksinin ispatı",
+    "Veri toplama ve görüntüleme",
+    "Bilimin sorumluluğu ve etiği",
+    "Olasılık ve karar verme",
+    "Örneklerle çalışma: veriler, popülasyonlar ve istatistikler",
+    "Normal ve log-normal dağılımlar",
+    "Bir ve iki örneklemin ortalamalarını karşılaştırma testleri",
+    "Tip 1 ve Tip 2 hatası, Güç ve örneklem büyüklüğü",
+    "Tek faktörlü (yönlü) varyans analizi (ANOVA)",
+    "ANOVA'dan sonra çoklu karşılaştırmalar",
+    "İki faktörlü (yönlü) varyans analizi",
+    "Değişkenler arasındaki ilişkiler: doğrusal korelasyon ve doğrusal regresyon",
+    "Çok değişkenli analizin tanımsal kavramları, Sıralı analize giriş ve kavramlar",
+    "Uzaysal analizin tanımsal kavramları"
+   ],
+   "kod": "JEO3108"
   },
   {
    "id": "jeoloji-muhendisligi-genel-jeofizik",
@@ -851,7 +967,7 @@
     "Sismik Kırılma",
     "Jeofiziksel Sonuçların Jeoloji ile İlişkili Olarak Yorumlanması"
    ],
-   "kod": "JEO3107"
+   "kod": "JEO3109"
   },
   {
    "id": "jeoloji-muhendisligi-sedimanter-petrografi",
@@ -875,7 +991,7 @@
     "Mikrofasiyeler ve tanımlamaları",
     "Diyajenetik mineral ve yapıların mikroskopta incelenmesi"
    ],
-   "kod": "JEO3108"
+   "kod": "JEO3110"
   },
   {
    "id": "jeoloji-muhendisligi-madencilik-bilgisi",
@@ -900,7 +1016,32 @@
     "Provens hesaplamaları",
     "Maden sahalarında jeoloji mühendisinin görevleri"
    ],
-   "kod": "JEO3109"
+   "kod": "JEO3111"
+  },
+  {
+   "id": "jeoloji-muhendisligi-jeoarkeoloji",
+   "ad": "Jeoarkeoloji",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Jeoarkeolojinin tanımı ve tarihçesi",
+    "Arkeoloji ve yer bilimleri",
+    "Jeoarkeolojik çalışmalarda kullanılan araştırma teknikleri",
+    "Kayaçların sınıflandırması ve çevresel çalışmalarda kullanılması",
+    "Sedimanlar sedimantasyon süreçleri ve çevresel çalışmalarda kullanılması",
+    "Jeolojik miras, jeotop, jeosit, jeopark ve jeoturizm tanımlarını bilir",
+    "Toprak analizleri",
+    "Jeolojik miras uluslararası örnekleri bilir",
+    "Tarihlendirme yöntemleri I",
+    "Tarihlendirme yöntemleri II",
+    "Jeolojik miras ulusal örnekler",
+    "Paleoçevresel rekonstrüksiyonlar",
+    "Arkeolojik mineraloji",
+    "Genel Değerlendirme"
+   ],
+   "kod": "JEO3112"
   },
   {
    "id": "jeoloji-muhendisligi-uzaktan-algilama",
@@ -925,7 +1066,32 @@
     "Fay ve Çizgiselliklerin Belirlenmesinde Uzaktan Algılama Çalışmaları Jeotermal Enerji Sahalarında Uzaktan",
     "Uzaktan Algılama Laboratuvarında uygulamalar (Multispec yazılımı)"
    ],
-   "kod": "JEO3110"
+   "kod": "JEO3113"
+  },
+  {
+   "id": "jeoloji-muhendisligi-metamorfik-kayac-petrografisi",
+   "ad": "Metamorfik Kayaç Petrografisi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Metamorfizmanın tanımı, metamorfizmanın türleri",
+    "Bölgesel, gömülme, kontakt ve dinamik metamorfizma",
+    "Matamorfizmayı oluşturan etkenler; sıcaklık, basınç, kimyasal bileşim",
+    "Metamorfizma süreçleri",
+    "Metamorfik diyagramlar; ACF A’FK ve AFM diyagramı",
+    "Metamorfik zon ve fasiyesler, Metamorfik kayaçların sınıflandırılması",
+    "Metamorfik kayaçların dokuları, kristaloblastik, kristaloklastik, yönlü ve kalıntı doku",
+    "Kontakt metamorfizma özellikleri ve kayaçların kontak metamorfizma ile değişimi",
+    "Dinamik metamorfizma özellikleri ve kayaçların dinamik metamorfizma ile değişimi",
+    "Gömülme metamorfizması özellikleri ve kayaçların gömülme metamorfizma ile değişimi",
+    "Bölgesel metamorfizma özellikleri ve kayaçların bölgesel metamorfizma ile değişimi",
+    "Anateksi ve migmatitler",
+    "Çeşitli kayaç gruplarının ilerleyen metamorfizması",
+    "Granulit ve Eklojitler"
+   ],
+   "kod": "JEO3114"
   },
   {
    "id": "jeoloji-muhendisligi-tibbi-jeoloji",
@@ -951,33 +1117,58 @@
     "Genel tekrar",
     "Dönem sonu sınavı"
    ],
-   "kod": "JEO3111"
+   "kod": "JEO3115"
   },
   {
    "id": "jeoloji-muhendisligi-hidrojeoloji",
    "ad": "Hidrojeoloji",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 9,
-   "zorunluOrani": 0.78,
+   "okul": 11,
+   "zorunluOrani": 0.82,
    "konuBasliklari": [
-    "Yeraltısularının kökeni ve hidrolojik dolaşımı",
-    "Ortalama yağış hesabı ile ilgili uygulama",
-    "Gözenekli Ortamların hidrolik özellikleri",
-    "Darcy yasası",
-    "Yeraltısuyunun düşey dağılımı",
-    "Yeraltısularının hareketi",
-    "Buharlaşma ile ilgili uygulama",
+    "Hidrojeolojinin konusu ve tarihsel gelişimi",
+    "Doğada suyun dönüşüm ve dolaşımı, yeraltısularının sınıflandırılması",
+    "Kayaçların hidrojeoloji özellikleri (gözeneklilik, Geçirimlilik, iletimlilik, depolama katsayısı",
+    "Yeraltısıyunun hareketi (hidrolik yük, hidrolik eğim, Darcy yasası); kayaçlarda suyu dengede tutan güçler",
     "Akifer türleri",
-    "Yeraltısuyu oluşumunun jeolojisi",
-    "Yeraltısularının araştırılması",
-    "Yeraltısularından yararlanma",
-    "Kuyu hidroliği",
-    "Maden suları ve kaplıcalar",
-    "Kıyılarda tuzlu su girişimi",
-    "Genel değerlendirme"
+    "Akiferlerde homojenite-heterojenite, izotropi ve anizotropi kavramları",
+    "Eş yeraltı su düzeyi haritaları-1: Su tablası ve basınç yüzeyi haritalarının çizimi",
+    "Yeraltı suyu düzeyinin doğal ve yapay değişim nedenleri",
+    "Debi ölçme yöntemleri",
+    "Yeraltı suyu izleme deneyleri",
+    "Kıyı akiferlerine deniz suyu girişimi ve önlenmesi",
+    "Kaynakların sınıflandırılması; karstlaşma",
+    "Yeraltısuyu kimyası ve suların köken değerlendirmesi",
+    "Yeraltısuyu bilançosu",
+    "Dönem sonu sınavı"
    ],
    "kod": "JEO3201"
+  },
+  {
+   "id": "jeoloji-muhendisligi-saha-jeolojisi-1",
+   "ad": "Saha Jeolojisi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 10,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Saha Jeolojisinin Önemi",
+    "Saha Çalışmalarında Gözlem ve Yorumun Önemi",
+    "Saha Çalışmalarında Kullanılan Temel Gereçler",
+    "Saha Defterinin Kullanımı",
+    "Jeolog Pusulası ve GPS Kullanımı",
+    "Mostra İnceleme ve Örnek Alım Teknikleri",
+    "Jeolojik Harita Alım Amaçları ve Yöntemleri",
+    "Kaya Birimi Dokanaklarının ve Jeolojik Yapıların Haritalanması",
+    "Uydu Görüntülerinin Saha Jeolojisi Çalışmalarında Kullanımı",
+    "Stratigrafik Kesit Ölçümü",
+    "Tortul Kayaçların Sahada Araştırılması",
+    "Plütonik ve Volkanik Kayaçların Sahada Araştırılması",
+    "Metamorfik Kayaçların Sahada Araştırılması",
+    "Jeolojik Rapor Yazım Amaçları ve Teknikleri"
+   ],
+   "kod": "JEO3202"
   },
   {
    "id": "jeoloji-muhendisligi-zemin-mekanigi",
@@ -1002,7 +1193,32 @@
     "Zemin Özelliklerinin İyileştirilmesi",
     "Zemin Tabakalarının Özelliklerinin Yerinde İyileştirilmesi"
    ],
-   "kod": "JEO3202"
+   "kod": "JEO3203"
+  },
+  {
+   "id": "jeoloji-muhendisligi-maden-yataklari",
+   "ad": "Maden Yatakları",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 9,
+   "zorunluOrani": 0.89,
+   "konuBasliklari": [
+    "Maden yataklarını etkileyen faktörler",
+    "Maden yataklarının sınıflandırılması",
+    "Cevher yerleşimi",
+    "Maden yataklarının yapı ve dokuları",
+    "Magmaların kristalleşmesi ve maden yataklarının oluşumu",
+    "Magmatik kökenli yataklar",
+    "Granitleşme ve granitik kayaçlara bağlı kayaçlar",
+    "Kalıntı yatakları",
+    "Türkiye alüminyum yatakları",
+    "Karstik maden yatakları",
+    "Kırıntı yatakları",
+    "Tortul kayaçlar içindeki katmansı yataklar",
+    "Volkano sedimanter maden yatakları",
+    "Başkalaşım maden yatakları"
+   ],
+   "kod": "JEO3204"
   },
   {
    "id": "jeoloji-muhendisligi-kaya-mekanigi",
@@ -1027,81 +1243,30 @@
     "Kaya Şevlerinde ve Temel Mühendisliğinde Kaya Mekaniği Uygulamaları",
     "Kaya Mekaniği Kapsamında Laboratuvarda ve Arazide Yapılan Deneyler"
    ],
-   "kod": "JEO3203"
-  },
-  {
-   "id": "jeoloji-muhendisligi-maden-yataklari",
-   "ad": "Maden Yatakları",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 8,
-   "zorunluOrani": 0.88,
-   "konuBasliklari": [
-    "Maden yataklarını etkileyen faktörler",
-    "Maden yataklarının sınıflandırılması",
-    "Cevher yerleşimi",
-    "Maden yataklarının yapı ve dokuları",
-    "Magmaların kristalleşmesi ve maden yataklarının oluşumu",
-    "Magmatik kökenli yataklar",
-    "Granitleşme ve granitik kayaçlara bağlı kayaçlar",
-    "Kalıntı yatakları",
-    "Türkiye alüminyum yatakları",
-    "Karstik maden yatakları",
-    "Kırıntı yatakları",
-    "Tortul kayaçlar içindeki katmansı yataklar",
-    "Volkano sedimanter maden yatakları",
-    "Başkalaşım maden yatakları"
-   ],
-   "kod": "JEO3204"
-  },
-  {
-   "id": "jeoloji-muhendisligi-saha-jeolojisi-1",
-   "ad": "Saha Jeolojisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 8,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Saha Jeolojisinin Önemi",
-    "Saha Çalışmalarında Gözlem ve Yorumun Önemi",
-    "Saha Çalışmalarında Kullanılan Temel Gereçler",
-    "Saha Defterinin Kullanımı",
-    "Jeolog Pusulası ve GPS Kullanımı",
-    "Mostra İnceleme ve Örnek Alım Teknikleri",
-    "Jeolojik Harita Alım Amaçları ve Yöntemleri",
-    "Kaya Birimi Dokanaklarının ve Jeolojik Yapıların Haritalanması",
-    "Uydu Görüntülerinin Saha Jeolojisi Çalışmalarında Kullanımı",
-    "Stratigrafik Kesit Ölçümü",
-    "Tortul Kayaçların Sahada Araştırılması",
-    "Plütonik ve Volkanik Kayaçların Sahada Araştırılması",
-    "Metamorfik Kayaçların Sahada Araştırılması",
-    "Jeolojik Rapor Yazım Amaçları ve Teknikleri"
-   ],
    "kod": "JEO3205"
   },
   {
-   "id": "jeoloji-muhendisligi-sondaj-teknigi",
-   "ad": "Sondaj Tekniği",
+   "id": "jeoloji-muhendisligi-cevre-jeolojisi",
+   "ad": "Çevre Jeolojisi",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.86,
+   "okul": 6,
+   "zorunluOrani": 0.33,
    "konuBasliklari": [
-    "Sondaj tarihçesi",
-    "Sondaj yöntemleri",
-    "Darbeli sondaj",
-    "Döner sondaj",
-    "Sondaj makine ve teçhizatı",
-    "Jeolojik malzemenin tanımlanması ve örnekleme yötemleri",
-    "Sondaj karotlarının muhafazası",
-    "Zemin etüdü (temel) sondajları",
-    "Su sondajları",
-    "Maden sondajları",
-    "Enjeksiyon sondajları",
-    "Sondajda karşılaşılan güçlükler",
-    "Sondaj sırasında yapılan jeolojik çalışmalar",
-    "Sondaj kuyusunda uygulanan saha deneyleri",
-    "Genel değerlendirme"
+    "Çevre Jeolojisinin felsefesi ve temel ilkeleri",
+    "Evren ve Yer, Yer`in temel özellikleri ve Yer`in katmanları",
+    "Yerkabuğunu oluşturan mineraller ve kayalar türleri",
+    "Toprak oluşumu, katmanları ve Erozyon",
+    "Yüzey ve Yeraltı Su kaynakların mineral içeriği ve kayaç ilişkileri",
+    "Yapısal jeoloji, tektonik hareketleri",
+    "Havzaların jeomorfolojik yapıları ve Akarsuların selleri ve taşkınları",
+    "Tehlike yaratan tektonik hareketler (depremler, heyelanlar, sel ve taşkınlar, tsunamiler)",
+    "Arazinin kullanımının planlanması ve haritalama teknikleri",
+    "Jeolojik yapıların çevreye etkileri",
+    "Yüzey ve Yeraltı suyu kirliliği ve Asit Maden Atıkları",
+    "Su kaynakları ve Jeolojik yapıları",
+    "Jeolojik birimlerin yapısı, özellikleri, ve atık depolamanın Su kaynakların üzerindeki Çevresel Etkisi",
+    "Çevre ve İnsan İlişkisi Kavramları"
    ],
    "kod": "JEO3206"
   },
@@ -1131,37 +1296,11 @@
    "kod": "JEO3207"
   },
   {
-   "id": "jeoloji-muhendisligi-cevre-jeolojisi",
-   "ad": "Çevre Jeolojisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.4,
-   "konuBasliklari": [
-    "Giriş, temel kavramlar ve tanımlamalar",
-    "Madde döngüleri: Karbon döngüsü, Oksijen döngüsü, Azot döngüsü, Fosfor döngüsü",
-    "Jeolojik ve Çevresel risk modülleri",
-    "Arazi duraysızlığı ve sınıflandırılması",
-    "Kütle hareketleri ve çevresel etkileri",
-    "Volkanizma ve çevresel etkileri",
-    "Depremler ve çevresel etkileri",
-    "Hidrometeorolojik risklerin çevresel etkileri",
-    "Çevre jeokimyasına giriş",
-    "Hava kirliliği ve çevresel etkileri",
-    "Su kirliliği nedenleri ve önlenmesi",
-    "Toprak kirliliği nedenleri ve önlenmesi",
-    "Katı atıklar ve depolanmaları",
-    "Çevre kirliliği ve iz elementler",
-    "Çevre ve sağlık"
-   ],
-   "kod": "JEO3208"
-  },
-  {
    "id": "jeoloji-muhendisligi-is-sagligi-ve-guvenligi-2",
    "ad": "İş Sağlığı ve Güvenliği II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Fiziksel Risk Etmenleri-1",
@@ -1179,14 +1318,14 @@
     "Güncel Maden Kazalarının Nedenleri",
     "Maden İş Yerlerindeki Meslek Hastalıkları"
    ],
-   "kod": "JEO3209"
+   "kod": "JEO3208"
   },
   {
    "id": "jeoloji-muhendisligi-metamorfik-petrografi",
    "ad": "Metamorfik Petrografi",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, temel kavramların tanımı Lab: Kayaç gruplarının sınıflandırılması",
@@ -1205,15 +1344,66 @@
     "Levha Tektoniği ve Metamorfizma Lab: Tüm kayaç gruplarına genel bir bakış",
     "Ev ödevi sunumları Lab: Tüm kayaç gruplarına genel bir bakış"
    ],
+   "kod": "JEO3209"
+  },
+  {
+   "id": "jeoloji-muhendisligi-deprem-jeolojisi",
+   "ad": "Deprem Jeolojisi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 5,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Deprem Jeolojisine giriş ve dersin içeriği",
+    "Deprem ve deprem dinamik mekanizması",
+    "Sismik dalgalar ve deprem kaynak parametreleri",
+    "Global deprem dağılımları ve plaka tektoniği",
+    "Deprem jeolojisinde kullanılan yöntemler ve aletler: Tektonik Jeodezi ve jeokronoloji",
+    "Fay tiplerinin morfolojik özellikleri",
+    "Karmaşık deprem kırıkları ve deprem gerilme etkileşimleri",
+    "Deprem kaynak mekanizmaları",
+    "Kaynak mekanizması çözümleri ve fayların kinematik analizi",
+    "Deprem lokasyonlarının ve büyüklüklerinin tahmini",
+    "Deprem tehlike ve risk analizi",
+    "Anadolu bloğunun sismotektoniği",
+    "Jeoloji ve diğer bilim dalları arasındaki ilişki",
+    "Sismolojik ve petrolojik yorumları sonuçların yorumları",
+    "Dönem sonu sınavı"
+   ],
    "kod": "JEO3210"
+  },
+  {
+   "id": "jeoloji-muhendisligi-uygulamali-jeofizik",
+   "ad": "Uygulamalı Jeofizik",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Jeofiziğin Tanımı",
+    "Elektrik Yöntemler",
+    "Doğal Gerilim Yöntemi ve Uygulamaları",
+    "Düşey Elektrik Sondajı Yöntemi ve Uygulamaları",
+    "Çok Elektrotlu Özdirenç Yöntemi ve Uygulamaları",
+    "Yapay Uçlaşma Yöntemi ve Uygulamaları",
+    "Yapay Elektromanyetik Yöntemler (Uzun Kablo, Eğim Açısı Yöntemi)",
+    "Doğal Elektromanyetik Yöntemler (AFMAG, Manyetotellürik Yöntem)",
+    "Yerçekimi Alanı (Gravite) Yöntemi ve Uygulamaları",
+    "Yer Manyetik Alanı (Jeomanyetik) Yöntemi ve Uygulamaları",
+    "Sismik Yöntemler",
+    "Sismik Yansıma Uygulamaları",
+    "Sismik Kırılma Uygulamaları",
+    "Jeofiziksel Sonuçların Jeoloji ile İlişkili Olarak Yorumlanması"
+   ],
+   "kod": "JEO3211"
   },
   {
    "id": "jeoloji-muhendisligi-turkiye-jeolojisi",
    "ad": "Türkiye Jeolojisi",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.75,
+   "okul": 10,
+   "zorunluOrani": 0.7,
    "konuBasliklari": [
     "Yeryuvarı’nı anlamak: dinamik ve gelişen bir gezegen olarak dünya",
     "Güneş sistemi, gezegenler, yıldızlar ve evren",
@@ -1237,7 +1427,7 @@
    "ad": "Mühendislik Jeolojisi",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 6,
+   "okul": 8,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Mühendislik Jeolojisinin Temel İlkeleri",
@@ -1256,6 +1446,56 @@
     "Mühendislik Jeolojisi Haritalarının Genel Tanıtımı"
    ],
    "kod": "JEO4102"
+  },
+  {
+   "id": "jeoloji-muhendisligi-petrol-jeolojisi",
+   "ad": "Petrol Jeolojisi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 0.6,
+   "konuBasliklari": [
+    "Petrol Jeolojisine Giriş ve Petrolün Dünya ` daki ve Türkiye ` deki rezerv, üretim ve tüketim açısından durumu",
+    "Hidrokarbonların Özellikleri ve Sınıflandırılması",
+    "Petrolün Kökeni ve Oluşum Teorileri",
+    "Organik Maddenin Bileşimi ve Kerojen Tipleri",
+    "Petrolün Oluşumu (Diyajenetik, Katajenetik ve Metajenetik Evre)",
+    "Kaynak Kaya ve Çökelme Ortamları",
+    "Hidrokarbon Aramalarında Organik Jeokimyasal ve Petrografik Yöntemler",
+    "Kaynak Kaya Potansiyelinin Değerlendirilmesi",
+    "Hidrokarbonların Göçü (Migrasyon)",
+    "Hazne Kayaç",
+    "Örtü Kayaç",
+    "Petrol Kapanları",
+    "Petrol ve Doğal Gaz Birikimi: Petrol Sistemi Bileşenlerinin Bütünleşik Değerlendirilmesi",
+    "Petrol Arama Yöntemleri ve Petrol Jeoloğunun Görevleri"
+   ],
+   "kod": "JEO4103"
+  },
+  {
+   "id": "jeoloji-muhendisligi-komur-jeolojisi",
+   "ad": "Kömür Jeolojisi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 0.4,
+   "konuBasliklari": [
+    "Kömür jeolojisine giriş ve temel kavramlar",
+    "Kömürlerin oluşumu ve dünyadaki dağılımı",
+    "Kömür damarlarının jeolojik özellikleri",
+    "Kömür damarlarına eşlik eden çökeller ve jeolojik özellikleri",
+    "Kömürlerin petrografik özellikleri",
+    "Kömür oluşumunu denetleyen çökelme ortamları",
+    "Kömür havzalarının gelişimi ve jeolojik özellikleri",
+    "Kömürleşme süreçleri ve evreleri",
+    "Kömürleşmeyi etkileyen temel faktörler",
+    "Kömürlerin sınıflandırılması ve temel sınıflandırma ölçütleri",
+    "Kömür yataklarının oluşum ve bulunuş biçimleri",
+    "Kömür yataklarının jeolojik özelliklerinin değerlendirilmesi",
+    "Kömür arama yöntemleri ve arama sistematiği",
+    "Kömür aramalarında jeolojik verilerin değerlendirilmesi"
+   ],
+   "kod": "JEO4104"
   },
   {
    "id": "jeoloji-muhendisligi-muhendislik-ekonomisi",
@@ -1280,32 +1520,7 @@
     "Amortisman ve gelir vergisinin yatırımlara etkileri",
     "Ekonomik fizibilite raporu hazırlama ve risk analizi"
    ],
-   "kod": "JEO4103"
-  },
-  {
-   "id": "jeoloji-muhendisligi-komur-jeolojisi",
-   "ad": "Kömür Jeolojisi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Dünya enerji kaynakları ve kömürün önemi",
-    "Fosil yakıtlarına genel bakış",
-    "Kömür türleri ve sınıflaması",
-    "Kömürlerin fiziksel ve kimyasal özellikleri",
-    "Turba oluşumu ve turbaların çökelme ortamları",
-    "Kömürleşme, kömürleşmeye etki eden faktörler",
-    "Kömürlerin yataklanması ,kömür petrografisi",
-    "Kömürlerin çevreye olan etkileri",
-    "Kömürlerde rezerv hesaplama ve işletme yöntemleri",
-    "Kömür işletmelerinde grizu ve alıması gereken önlemler",
-    "Türkiye taşkömürü havzaları",
-    "Türkiye linyit havzaları",
-    "Türkiye linyit havzaları",
-    "Asfaltlı kum ve bitümlü şistler"
-   ],
-   "kod": "JEO4104"
+   "kod": "JEO4105"
   },
   {
    "id": "jeoloji-muhendisligi-levha-tektonigi",
@@ -1320,7 +1535,7 @@
     "Kıtasal kabuk oluşumu",
     "Okyanus tabanı yayılması ve transform faylar",
     "Okyanus sırtları",
-    "Kıtasal çiftler ve rift kenarları",
+    "Kıtasal riftler ve rift kenarları",
     "Kıtasal doğrultu atımlı faylar",
     "Plaka tektoniğinin mekanizması",
     "Plaka Tektoniğinin önemi",
@@ -1330,7 +1545,32 @@
     "Türkiye’nin Neotektonik periyodu",
     "Orojenik kuşaklar"
    ],
-   "kod": "JEO4105"
+   "kod": "JEO4106"
+  },
+  {
+   "id": "jeoloji-muhendisligi-jeotermal-enerji",
+   "ad": "Jeotermal Enerji",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Jeotermal enerjinin tanımı ve tarihçesi",
+    "Jeotermal alan modelleri",
+    "Jeotermal alanlardaki yüzey belirtileri",
+    "Yerkürenin iç ısısı",
+    "Jeotermal enerjinin volkanizma türleri ile ilişkisi",
+    "Akifer ile ilgili hidrojeolojik görüşler",
+    "Hidrojeokimyasal arama yöntemleri",
+    "Jeotermal kaynakların özellikleri",
+    "Bir jeotermal sahanın hidrojeokimya ile yorumlanması",
+    "Jeotermal sistemlerde hazne kaya sıcaklıklarının saptanması",
+    "Jeotermal sistem araştırmaları",
+    "Jeotermal akışkanın sıcaklığına göre kullanım alanları",
+    "Sorunlar",
+    "Jeotermal akışkanların çevresel etkileri"
+   ],
+   "kod": "JEO4107"
   },
   {
    "id": "jeoloji-muhendisligi-cevre-jeokimyasi",
@@ -1355,7 +1595,7 @@
     "Sanayi atıklarının çevresel etkisi",
     "Evsel ve tıbbi atıkların çevresel etkisi"
    ],
-   "kod": "JEO4106"
+   "kod": "JEO4108"
   },
   {
    "id": "jeoloji-muhendisligi-baraj-ve-tunel-jeolojisi",
@@ -1380,32 +1620,31 @@
     "Tünel Açılmasında Jeolojik ve Jeoteknik Çalışmalar",
     "Tünel Açılmasında Jeolojik ve Jeoteknik Çalışmalar"
    ],
-   "kod": "JEO4107"
+   "kod": "JEO4109"
   },
   {
-   "id": "jeoloji-muhendisligi-petrol-jeolojisi",
-   "ad": "Petrol Jeolojisi",
+   "id": "jeoloji-muhendisligi-muhendislik-etigi",
+   "ad": "Mühendislik Etiği",
    "sinif": 4,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.75,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
    "konuBasliklari": [
-    "Petrol Jeolojisine Giriş ve Petrolün Dünya ` daki ve Türkiye ` deki rezerv, üretim ve tüketim açısından durumu",
-    "Hidrokarbonların Özellikleri ve Sınıflandırılması",
-    "Petrolün Kökeni ve Oluşum Teorileri",
-    "Organik Maddenin Bileşimi ve Kerojen Tipleri",
-    "Petrolün Oluşumu (Diyajenetik, Katajenetik ve Metajenetik Evre)",
-    "Kaynak Kaya ve Çökelme Ortamları",
-    "Hidrokarbon Aramalarında Organik Jeokimyasal ve Petrografik Yöntemler",
-    "Kaynak Kaya Potansiyelinin Değerlendirilmesi",
-    "Hidrokarbonların Göçü (Migrasyon)",
-    "Hazne Kayaç",
-    "Örtü Kayaç",
-    "Petrol Kapanları",
-    "Petrol ve Doğal Gaz Birikimi: Petrol Sistemi Bileşenlerinin Bütünleşik Değerlendirilmesi",
-    "Petrol Arama Yöntemleri ve Petrol Jeoloğunun Görevleri"
+    "Etiğe Giriş",
+    "Meslek Ahlakı",
+    "Mesleğin Ana Prensipleri",
+    "Mühendisleri Görev ve Sorumlulukları",
+    "Yakınılar Olaylar",
+    "Yakınılar Olaylar devam",
+    "Yakınılar Olaylar devam",
+    "İş Güvenliği ve Riziko",
+    "Mühendisin tutum ve davranışı",
+    "Etik İkilem",
+    "Kişisel girişim",
+    "Sorumluluk",
+    "Toplumun tutum ve davranışı"
    ],
-   "kod": "JEO4201"
+   "kod": "JEO4110"
   },
   {
    "id": "jeoloji-muhendisligi-maden-jeolojisi",
@@ -1430,7 +1669,7 @@
     "Kalınlık hesapları, Ortalama tenör hesabı, Yoğunluk hesapları",
     "Rezerv hesaplama yöntemleri: Jeolojik kesit yöntemi, poligon yöntemi, eş kalınlık yöntemi ve uygulamalar"
    ],
-   "kod": "JEO4202"
+   "kod": "JEO4201"
   },
   {
    "id": "jeoloji-muhendisligi-yeralti-jeolojisi",
@@ -1440,7 +1679,7 @@
    "okul": 3,
    "zorunluOrani": 0.67,
    "konuBasliklari": [],
-   "kod": "JEO4203"
+   "kod": "JEO4202"
   }
  ]
 }

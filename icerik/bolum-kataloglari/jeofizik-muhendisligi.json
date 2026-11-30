@@ -1,7 +1,12 @@
 {
  "bolum": "jeofizik-muhendisligi",
- "okulSayisi": 2,
+ "okulSayisi": 3,
  "kaynaklar": [
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Jeofizik Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1480"
+  },
   {
    "universite": "Sivas Cumhuriyet Üniversitesi",
    "program": "JEOFİZİK MÜHENDİSLİĞİ",
@@ -16,27 +21,37 @@
  "dersler": [
   {
    "ortak": "turk-dili-1",
-   "okul": 2
+   "okul": 3
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 2
+   "okul": 3
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 2
+   "okul": 3
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 2
+   "okul": 3
   },
   {
    "ortak": "matematik-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "matematik-2",
-   "okul": 1
+   "okul": 2
+  },
+  {
+   "id": "jeofizik-muhendisligi-jeofizik-muhendisligine-giris",
+   "ad": "Jeofizik Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "JFM1101"
   },
   {
    "id": "jeofizik-muhendisligi-genel-fizik-1",
@@ -61,7 +76,7 @@
     "Kütle çekimi ve gezegen hareketleri, Uygulama föy teslimi",
     "Akışkanlar mekaniği (basınç, Pascal ve Arşimet ilkeleri, süreklilik ve Bernoulli denklemleri)"
    ],
-   "kod": "JFM1101"
+   "kod": "JFM1102"
   },
   {
    "id": "jeofizik-muhendisligi-genel-jeoloji-1",
@@ -86,127 +101,32 @@
     "Sedimanter ortamlar",
     "Dersin genel tekrarı"
    ],
-   "kod": "JFM1102"
-  },
-  {
-   "id": "jeofizik-muhendisligi-temel-bilgi-teknolojileri-kullanimi",
-   "ad": "Temel Bilgi Teknolojileri Kullanımı",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Bilgi ve İletişim Teknolojisi Kavramları Donanım, Yazılım, Ağ Çeşitleri, Sağlık, Çevre ve Güvenlik",
-    "Bilgisayar Kullanımı ve Dosya Yönetimi İşletim Sistemi, Denetim Masası, Dosya/Klasör Yönetimi, Yazıcı Yönetimi",
-    "İnternet Terimler, Tarayıcılar, Gezinti, Güvenli İnternet, Dosya Paylaşım sistemleri, e-posta yönetimi",
-    "Kelime İşlemci Uygulamayı Kullanma, Doküman Oluşturma, Metin ve Paragraf Biçimlendirme",
-    "Kelime İşlemci Sayfa Düzeni, Simgeler, Sütunlar, Tablo Oluşturma, Grafik Objeleri",
-    "Kelime İşlemci İçindekiler Tablosu Oluşturma, Referanslar, Belge Organizasyonu, Adres-Mektup Birleştirme",
-    "Hesap Çizelgesi Çalışma Sayfasını Tanıma, Hücre/Satır/Sütün Kavramları, Veri Girişi",
-    "Hesap Çizelgesi Temel Formül ve Fonksiyonlar, Biçimlendirme, Koşullu Biçimlendirme, Grafik Oluşturma",
-    "Hesap Çizelgesi İleri Düzey Formüller ve Fonksiyonlar, Sıralama/Sorgulama/Süzme",
-    "Hesap Çizelgesi Eksen Tablosu, Basit Makrolar",
-    "Veritabanı Veri Tabanlarını Anlama (Anahtar Kavramlar, Veri Tabanı Organizasyonu, Operasyon)",
-    "Veritabanı Genel Görevler (Tablo, Sorgu, Rapor Açmak/Kapatmak/Kaydetmek), Tablolar, Ana Operasyonlar",
-    "Veritabanı Sorgular, Nesneler ve Raporlama",
-    "Sunum Uygulamayı Kullanma, Sunum Görünümleri, Slayt Düzenleri ve Tasarımı, Metin/Grafik/Nesnelerle Çalışma"
-   ],
    "kod": "JFM1103"
-  },
-  {
-   "id": "jeofizik-muhendisligi-jeofizik-muhendisligine-giris",
-   "ad": "Jeofizik Mühendisliğine Giriş",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM1104"
   },
   {
    "id": "jeofizik-muhendisligi-genel-kimya",
    "ad": "Genel Kimya",
    "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
+   "donem": "Bahar",
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Kimyanın mühendislikteki yeri ve önemi, Madde ve Kimya",
-    "Kimyanın temel kanunları, atom ve molekül ağırlığı, mol, Avogadro sayısı, kimyasal hesaplamalar",
-    "Semboller, Formüller ve Denklemler",
-    "Çözeltiler; çözelti, çözünürlük, çözünürlüğe etki eden etmenler",
-    "Konsantrasyon hesaplamaları (Molarite, normalite, %, molalite, ppm)",
-    "Sulu çözeltilerde denge; pH hesaplamaları",
-    "Asitler- Bazlar",
-    "Elektrokimya ve korozyon",
-    "Periyodik cetvel ve atomun yapısı",
-    "Metaller ve özellikleri",
-    "Kimyasal bağlar-I",
-    "Kimyasal bağlar-II",
-    "Değerlik kavramı ve redoks reaksiyonları",
-    "Tekrar"
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
    ],
-   "kod": "JFM1105"
-  },
-  {
-   "id": "jeofizik-muhendisligi-genel-matematik-1",
-   "ad": "Genel Matematik",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Belirsiz integral kavramı ve uygulamaları",
-    "İntegral alma yöntemleri ve uygulamaları",
-    "Belirli integral kavramı ve uygulamaları",
-    "İntegrallerin türevi ve ortalama değer teoremleri",
-    "Alan hesabı, iki eğri arasında kalan alanın hesabı",
-    "Hacim hesabı, eğri uzunluğu hesabı",
-    "Dönel yüzeylerin alanı, moment ve ağırlık merkezi, bazı limitlerin integral yardımıyla hesabı",
-    "Genelleştirilmiş integraller ve uygulamaları",
-    "Diziler, dizilerin yakınsaklığı Newton yöntemi",
-    "Seriler, pozitif terimli seriler için yakınsaklık testleri",
-    "Alterne seriler, mutlak ve şartlı yakınsaklık",
-    "Kuvvet serileri, Taylor serileri, Fourier serileri",
-    "Çok değişkenli fonksiyonlar, kısmi türevler",
-    "Çok katlı integraller"
-   ],
-   "kod": "JFM1106"
-  },
-  {
-   "id": "jeofizik-muhendisligi-jeofizige-giris",
-   "ad": "Jeofiziğe Giriş",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM1107"
-  },
-  {
-   "id": "jeofizik-muhendisligi-bilisim-teknolojileri",
-   "ad": "Bilişim Teknolojileri",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Bilgisayar, tablet, akıllı telefon ve gömülü sistemler gibi bilgi saklayan ve işleyen cihazlar",
-    "Çevre birimleri",
-    "Veri saklama ortamları",
-    "Veri büyüklükleri (bit, bayt, KB, MB, GB, vs.)",
-    "Dosyada ve veri tabanında veri saklama",
-    "İşletim sistemleri",
-    "Internet",
-    "Web tarayıcılar",
-    "Kelime işlemci",
-    "İşlem tabloları",
-    "Sunu hazırlama",
-    "Resim ve çizim programları",
-    "Güncel MS Windows ve MS Office sürümlerinin kullanımı",
-    "Genel değerlendirme"
-   ],
-   "kod": "JFM1108"
+   "kod": "JFM1201"
   },
   {
    "id": "jeofizik-muhendisligi-genel-fizik-2",
@@ -231,7 +151,7 @@
     "Alternatif Akım Devreleri",
     "Maxwell Denklemleri, Elektromanyetik Dalgalar"
    ],
-   "kod": "JFM1201"
+   "kod": "JFM1202"
   },
   {
    "id": "jeofizik-muhendisligi-bilgisayar-programlama-1",
@@ -256,117 +176,7 @@
     "Kalıtım ve çokbiçimlilik",
     "Öğrenci proje sunumları"
    ],
-   "kod": "JFM1202"
-  },
-  {
-   "id": "jeofizik-muhendisligi-genel-matematik-2",
-   "ad": "Genel Matematik II",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Belirsiz integral kavramı ve uygulamaları",
-    "İntegral alma yöntemleri ve uygulamaları",
-    "Belirli integral kavramı ve uygulamaları",
-    "İntegrallerin türevi ve ortalama değer teoremleri",
-    "Alan hesabı, iki eğri arasında kalan alanın hesabı",
-    "Hacim hesabı, eğri uzunluğu hesabı",
-    "Dönel yüzeylerin alanı, moment ve ağırlık merkezi, bazı limitlerin integral yardımıyla hesabı",
-    "Genelleştirilmiş integraller ve uygulamaları",
-    "Diziler, dizilerin yakınsaklığı Newton yöntemi",
-    "Seriler, pozitif terimli seriler için yakınsaklık testleri",
-    "Alterne seriler, mutlak ve şartlı yakınsaklık",
-    "Kuvvet serileri, Taylor serileri, Fourier serileri",
-    "Çok değişkenli fonksiyonlar, kısmi türevler",
-    "Çok katlı integraller"
-   ],
    "kod": "JFM1203"
-  },
-  {
-   "id": "jeofizik-muhendisligi-teknik-resim",
-   "ad": "Teknik Resim",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Derse giriş, tanışma, kullanılacak araç gereçler hakkında ön bilgi",
-    "Teknik resmin tanımı, teknik resim araç ve gereçlerinin doğru kullanımı",
-    "Standart yazı, ölçek, çizgi tipleri",
-    "Temel geometrik çizimler (doğrunun iki eşit parçaya bölünmesi, doğruya dikme çıkma, doğruya dikme inme",
-    "İki görünüşü bilinen parçanın üçüncü görünüşünün çizilmesi",
-    "İzdüşüm (nokta, doğru ve düzlemin izdüşümleri)",
-    "İzdüşüm (görünüşler)",
-    "Perspektife giriş",
-    "Perspektif (izometrik perspektifler)",
-    "Perspektif (konik perspektifler tek kaçışlı)",
-    "Perspektif (konik perspektifler çift kaçışlı)",
-    "Kesit",
-    "Kesit (mimari plan üzerinde)",
-    "Merdivenler (dengelendirme ve çizimi)"
-   ],
-   "kod": "JFM1204"
-  },
-  {
-   "id": "jeofizik-muhendisligi-genel-jeoloji-2",
-   "ad": "Genel Jeoloji II",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Yeryuvarını anlamak: Dinamik ve gelişen bir gezegen olarak Dünya",
-    "Tortul kayaçlarda bazı önemli özellikler, Yeryuvarı dinamiğine genel bir bakış",
-    "Tortul kayaçlarda bazı önemli özellikler (Fasiyes, Walther kuralı, Tane kavramı)",
-    "Zaman kavramının anlamı, jeolojik zaman: Kavramlar ve ilkeler",
-    "Canlı varlıkların oluşumu ve evrimi",
-    "Yeryuvarını derinliklerine doğru görmemizi sağlayan yöntem: Stratigrafi",
-    "Yeryuvarı dinamiğine genel bir bakış (Yeraltı suları, akarsular, buzullar,göller,denizler",
-    "Depremler; Dünya’da Depremsellik, Türkiye’de depremsellik, Batı Anadolu’nun Depremselliği",
-    "Arazi uygulaması",
-    "Deniz düzeyi konumunu etkileyen faktörler: Transgresyon , regresyon ve nedenleri",
-    "Deformasyon, dağ oluşumu, kıtaların evrimi; Levha tektoniği",
-    "Fiziki Jeoloji Perspektifi",
-    "Harita ve pusula uygulamaları",
-    "Dersin genel tekrarı"
-   ],
-   "kod": "JFM1205"
-  },
-  {
-   "id": "jeofizik-muhendisligi-uygulamali-jeofizige-giris",
-   "ad": "Uygulamalı Jeofiziğe Giriş",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM1206"
-  },
-  {
-   "id": "jeofizik-muhendisligi-bilgisayar-destekli-cizim",
-   "ad": "Bilgisayar Destekli Çizim",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Autocad e giriş",
-    "AutoCAD in özellikleri",
-    "Çizim olusturma-I: nokta, çizgi",
-    "Çizim oluşturma-II: daire, tarama",
-    "Çizim oluşturma-III: dikdörtgen, çokgenler",
-    "Çizim oluşturma-IV: elips, çoklu çizgi",
-    "Çizimleri düzenleme-I: taşıma, kopyalama, öteleme",
-    "Çizimleri düzenleme-II: budama, uzatma, pah kırma, kavis verme",
-    "Çizim düzenleme-III: döndürme, ölçeklendirme, aynalama,kırma, birleştirme",
-    "Yüzey kalite işaretleri ve tolerans uygulamaları",
-    "Şekil ve konum toleransı uygulamaları",
-    "Standart makine elemanları çizimleri",
-    "Makine parçasının yapım resim çizimi",
-    "Montaj resim çizimleri"
-   ],
-   "kod": "JFM1207"
   },
   {
    "id": "jeofizik-muhendisligi-diferansiyel-denklemler",
@@ -394,339 +204,39 @@
    "kod": "JFM2101"
   },
   {
-   "id": "jeofizik-muhendisligi-topografya",
-   "ad": "Topoğrafya",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Ölçme bilgisinin konusu/önemi/kullanıldığı alanlar",
-    "Teknik terimler",
-    "Ölçü birimleri ve dönüşümleri",
-    "Harita/planlar/ölçek",
-    "Haritalarda yer şekillerinin gösterimi",
-    "Ölçme araçları",
-    "Ölçme hataları",
-    "Uzunluk ölçümü (şenaj)",
-    "Alım yöntemleri ve röperleme",
-    "Aplikasyon",
-    "Alan hesapları",
-    "Yüksekliklerin ölçülmesi (nivelman)",
-    "Hacim (kübaj) hesapları",
-    "Koordinat sistemleri"
-   ],
-   "kod": "JFM2102"
-  },
-  {
-   "id": "jeofizik-muhendisligi-mineraloji",
-   "ad": "Mineraloji",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2103"
-  },
-  {
    "id": "jeofizik-muhendisligi-sayisal-analiz",
    "ad": "Sayısal Analiz",
    "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Hata analizi, lineer denklem çözümleri",
-    "Basit Bir Nokta İterasyon Yöntemi",
-    "Aralığı ikiye bölme yöntemi",
-    "Newton-Raphson Yöntemi",
-    "Regula-Falsi Yöntemi",
-    "Matrisler, Kramer Yöntemi",
-    "Gauss Eliminasyon, Gauss Jordan Yöntemleri",
-    "Jacobi, Gauss-Siedel Yöntemleri",
-    "Newton ve Bir nokta İterasyon Yöntemleri",
-    "Çok değişkenli denklem çözümlerinde diğer yöntemler",
-    "İki değişkenli fonksiyonların türevleri",
-    "Sayısal integral",
-    "Sayısal Türev",
-    "Diferansiyel denklemlerin sayısal çözümü"
-   ],
-   "kod": "JFM2104"
-  },
-  {
-   "id": "jeofizik-muhendisligi-jeofizikte-veri-islem",
-   "ad": "Jeofizikte Veri İşlem",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2105"
-  },
-  {
-   "id": "jeofizik-muhendisligi-sayisal-analiz-ve-programlama",
-   "ad": "Sayısal Analiz ve Programlama",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2106"
-  },
-  {
-   "id": "jeofizik-muhendisligi-genel-jeofizik",
-   "ad": "Genel Jeofizik",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Jeofiziğin Tanımı, Jeofizikçi-Jeolog-Maden Mühendisi İşbirliği",
-    "Kayaçların Elektrik Özellikleri, Elektrik Yöntemlere Giriş",
-    "Doğal Gerilim Yöntemi",
-    "Düşey Elektrik Sondajı Yöntemi",
-    "Çok Elektrotlu Özdirenç Yöntemi",
-    "Yapay Uçlaşma Yöntemi",
-    "Yapay Elektromanyetik Yöntemler (Uzun Kablo, Eğim Açısı Yöntemi)",
-    "Doğal Elektromanyetik Yöntemler (AFMAG, Manyetotellürik Yöntem)",
-    "Yerçekimi Alanı (Gravite) Yöntemi",
-    "Yer Manyetik Alanı (Jeomanyetik) Yöntemi",
-    "Sismik Yöntemler",
-    "Sismik Yansıma",
-    "Sismik Kırılma",
-    "Jeofiziksel Sonuçların Jeoloji ile İlişkili Olarak Yorumlanması"
-   ],
-   "kod": "JFM2107"
-  },
-  {
-   "id": "jeofizik-muhendisligi-istatistik",
-   "ad": "İstatistik",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İstatistiğe giriş ve İstatistiğin tanımı",
-    "Veri türleri ve Betimsel istatistikler",
-    "Verilerin sınıflandırılması ve grafiklerle gösterimi",
-    "Sınıflandırılmış verilerde betimsel istatistikler",
-    "Olasılığa giriş ve olasılık aksiyomları. Sayma problemleri",
-    "Örneklem dağılımları ve kitle ortalaması için güven aralıkları",
-    "İki kitle ortalaması farkı ve varyansları için güven aralıkları",
-    "Hipotez testlerine giriş. Tek örneklem kitle ortalaması ve oranı için hipotez testleri",
-    "İki örneklem kitle ortalamaları için hipotez testleri",
-    "İki örneklem oran testi ve varyansların homojenliği testleri",
-    "Çapraz tablolar ve uygulamaları",
-    "Doğrusal korelasyon ve sonuç çıkarımı. Basit doğrusal regresyon analizine giriş",
-    "Basit doğrusal regresyon analizi ve sonuç çıkarımı",
-    "Varyans analizi ve uygulamaları"
-   ],
-   "kod": "JFM2108"
-  },
-  {
-   "id": "jeofizik-muhendisligi-statik-dinamik",
-   "ad": "Statik - Dinamik",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2109"
-  },
-  {
-   "id": "jeofizik-muhendisligi-harita-olcme-bilgisi",
-   "ad": "Harita Ölçme Bilgisi",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2110"
-  },
-  {
-   "id": "jeofizik-muhendisligi-yapisal-jeoloji",
-   "ad": "Yapısal Jeoloji",
-   "sinif": 2,
    "donem": "Bahar",
-   "okul": 1,
+   "okul": 2,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Jeolojik anlamda kuvvetler",
-    "Gerilme ve deformasyon",
-    "Sönümlü ve gevrek deformasyonların tanımı",
-    "Stereografik Projeksiyon Tekniği",
-    "Kıvrımlar,Kıvrımlarla Stereografik Çözümlemeler",
-    "Çatlaklar",
-    "Çatlak Analizleri,Faylar",
-    "Faylarla Stereografik Çözümlemeler",
-    "Klivajlar",
-    "Levha tektoniği (Dalma-batma zonları)",
-    "Levha tektoniği (Ayrılan levhalar ve transform faylar )",
-    "Levha tektoniği (Türkiye ve Dünya’daki depremlerin dağılımı)",
-    "Yapısal jeoloji uygulamaları",
-    "Yapısal jeoloji uygulamaları"
-   ],
+   "konuBasliklari": [],
    "kod": "JFM2201"
   },
   {
-   "id": "jeofizik-muhendisligi-petrografi",
-   "ad": "Petrografi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
+   "id": "jeofizik-muhendisligi-elektrik-prospeksiyon",
+   "ad": "Elektrik Prospeksiyon",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Giriş",
-    "Yerin yapısı, Kayaçların sınıflandırılması, Kayaç çevrimi",
-    "Magmatik kayaçların sınıflandırılması",
-    "Magmatik kayaçları oluşturan mineraller",
-    "Magmanın tanımı, oluşumu, çeşitleri ve oluşum ortamları",
-    "Magmanın yerleşme şekilleri",
-    "Magmatik kayaçlardaki makro ve mikro dokular",
-    "Magmatik kayaçlarda görülen ayrışma türleri",
-    "Plütonik ve volkanik kayaçların tanımlanması",
-    "Piroklastik kayaç tanımlamaları",
-    "Metamorfizma tanımı ve metamorfizma süreçleri",
-    "Metamorfik kayaçların sınıflandırılması",
-    "Metamorfizma türleri ve fasiyesler",
-    "Metamorfik kayaçların dokusal özellikleri"
+    "Elektrik direnç ve özdirenç kavramları, minerallerin ve kayaçların elektriksel özellikleri",
+    "Tektonik ve jeolojik yapı ile elektriksel iletkenlik/özdirenç arasındaki ilişki",
+    "Maxwell denklemleri ve Durağan elektromanyetik alanlar için Maxwell denklemlerinin çözümü",
+    "Elektrik potansiyel ve akım yoğunluğu kavramı, homojen ve tabakalı ortamlar için potansiyel kavramı",
+    "Dar-Zarrouk parametreleri ve elektriksel anizotropi kavramı",
+    "Elektrik özdirenç yöntemi, görünür özdirenç kavramı, tabakalı ortamlar için görünür özdirenç kavramı",
+    "Elektrik özdirenç yönteminde kullanılan elektrot dizilimleri",
+    "Düşey Elektrik Sondaj yöntemi, bir boyutlu özdirenç eğrileri ve yorumlama yöntemleri",
+    "Elektrik özdirenç yöntemi iki ve üç boyutlu veri değerlendirme ve yorumlama",
+    "Elektrik kaydırma ve haritalama yöntemleri ile ölçüm düzenleri ve yorumlama",
+    "Doğal polarizasyon yöntemi ölçü teknikleri ve uygulanan düzeltmeler, kuramsal anomaliler",
+    "Yapay polarizasyon (IP) kavramı ve yer altında oluşum mekanizmaları",
+    "Zaman ortamı ve Frekans ortamı ölçü teknikleri, veri işlem ve değerlendirme yöntemleri",
+    "Spektral IP yöntemi ve Cole-Cole dispersiyonu ile diğer modelleme teknikleri"
    ],
-   "kod": "JFM2202"
-  },
-  {
-   "id": "jeofizik-muhendisligi-yoneyler-ve-dizeyler",
-   "ad": "Yöneyler ve Dizeyler",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2203"
-  },
-  {
-   "id": "jeofizik-muhendisligi-jeomanyetizma-ve-paleomanyetizma",
-   "ad": "Jeomanyetizma ve Paleomanyetizma",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2204"
-  },
-  {
-   "id": "jeofizik-muhendisligi-jeofizikte-potansiyel-teori",
-   "ad": "Jeofizikte Potansiyel Teori",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2205"
-  },
-  {
-   "id": "jeofizik-muhendisligi-mukavemet",
-   "ad": "Mukavemet",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Tanımlamalar ve dersin içeriği",
-    "İç kuvvet ve gerilme kavramı, gerilme çeşitleri, eksenel yükleme, çekme testi",
-    "Normal gerilme ve şekil değiştirme",
-    "Kayma gerilmesi ve kayma şekil değiştirmesi",
-    "Isıl gerilmeler, Hooke Kanununun genel hali,bünye denklemleri",
-    "Kesme kuvveti ve eğilme momenti diyagramları",
-    "Dolu mil ve içi boş millerin burulması",
-    "Eğilme, kirişlerde normal ve kayma gerilmeleri",
-    "Eğilme, eğilme etkisindeki kirişlerin boyutlandırılması",
-    "Düzlem gerilme durumu için bir nokta civarındaki gerilme hali ve gerilme dönüşümleri",
-    "Bileşik mukavemet hallerindeki gerilmeler",
-    "Elastik eğri, kirişlerde eğim ve sehim",
-    "Kırılma ve akma teorileri",
-    "Elastik şekil değiştirme enerjisi"
-   ],
-   "kod": "JFM2206"
-  },
-  {
-   "id": "jeofizik-muhendisligi-veri-islem-1",
-   "ad": "Veri İşlem",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2207"
-  },
-  {
-   "id": "jeofizik-muhendisligi-bilgisayar-programlama-2",
-   "ad": "Bilgisayar Programlama II",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Fonksiyonlar",
-    "Fonksiyonlar ile İlgili Örnekler",
-    "Diziler",
-    "Diziler ile İlgili Örnekler",
-    "İşaretçiler",
-    "İşaretçiler ile İlgili Örnekler",
-    "C Yapıları (Struct), Birlikler (Union) ve Numaralandırmalar (Enum)",
-    "C ile Bit İşleme Uygulamaları",
-    "C ile Dosya İşleme",
-    "Veri Yapıları",
-    "Mikrodenetleyici Çevre Birimi için Sürücü Geliştirme",
-    "C'de Nesne Yönelimli Programlama ile Sayısal Filtre Uygulaması",
-    "C Programlama Dili İle Kullanıcı Arayüzü İşlemleri",
-    "Karakter Dizini İşleme Uygulamaları ve Matematiksel Fonksiyonlar"
-   ],
-   "kod": "JFM2208"
-  },
-  {
-   "id": "jeofizik-muhendisligi-sayisal-cozumleme",
-   "ad": "Sayısal Çözümleme",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, R programı",
-    "Denklem sistemleri, matris işlemleri, determinant hesabı, hata analizi",
-    "Denklem Kökleri",
-    "Lineer denklem sistemleri",
-    "Lineer olmayan denklem sistemleri",
-    "Diferansiyel denklemler",
-    "Diferansiyel denklemlerin sayısal çözümleme ile çözüm yöntemleri",
-    "Sayısal çözümleme ile integral",
-    "Sayısal çözümleme ile türev",
-    "Lineer ve parabolic regresyon",
-    "Ortogonal fonksiyonlar ve faktorizasyon",
-    "Enterpolasyon yöntemleri, lineer, polinomal, spline, rasyonel",
-    "Fourier, Taylor, Maclaurin Seri açılımı",
-    "Bessel, Legendre ve Chebyshev fonksiyonları"
-   ],
-   "kod": "JFM2209"
-  },
-  {
-   "id": "jeofizik-muhendisligi-potansiyel-teori",
-   "ad": "Potansiyel Teori",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2210"
-  },
-  {
-   "id": "jeofizik-muhendisligi-elastik-dalga-yayinimi",
-   "ad": "Elastik Dalga Yayınımı",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM2211"
+   "kod": "JFM3101"
   },
   {
    "id": "jeofizik-muhendisligi-saha-jeofizigi",
@@ -736,7 +246,7 @@
    "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "JFM3101"
+   "kod": "JFM3102"
   },
   {
    "id": "jeofizik-muhendisligi-sismoloji",
@@ -746,251 +256,47 @@
    "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "JFM3102"
-  },
-  {
-   "id": "jeofizik-muhendisligi-sismotektonik",
-   "ad": "Sismotektonik",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
    "kod": "JFM3103"
-  },
-  {
-   "id": "jeofizik-muhendisligi-elektrik-prospeksiyon",
-   "ad": "Elektrik Prospeksiyon",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM3104"
   },
   {
    "id": "jeofizik-muhendisligi-sismik-prospeksiyon",
    "ad": "Sismik Prospeksiyon",
    "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
+   "donem": "Bahar",
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "JFM3105"
+   "kod": "JFM3201"
   },
   {
    "id": "jeofizik-muhendisligi-elektromanyetik-prospeksiyon",
    "ad": "Elektromanyetik Prospeksiyon",
    "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM3106"
-  },
-  {
-   "id": "jeofizik-muhendisligi-is-sagligi-ve-guvenligi-1",
-   "ad": "İş Sağlığı ve Güvenliği",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
+   "donem": "Bahar",
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "İş sağlığı ve güvenliği kavramı",
-    "İş sağlığı ve güvenliğinin tarihsel gelişimi ve önemi",
-    "İş sağlığı ve güvenliğine genel bakış",
-    "İş sağlığı ve güvenliği kültürü",
-    "Türkiye'de ve Dünyada iş sağlığı ve güvenliği",
-    "İş sağlığı ve güvenliği hukuku",
-    "Ulusal ve uluslararası kuruluşlar ve sözleşmeler",
-    "İş sağlığı ve güvenliği yönetim sistemleri",
-    "İş sağlığı ve güvenliği hizmetleri",
-    "Yangın",
-    "İlkyardım",
-    "Ergonomi",
-    "Acil durum planları",
-    "Sağlık gözetimi ve meslek hastalıkları"
+    "Elektromanyetik Alanlar fiziksel esaslar ve Maxwell denklemleri",
+    "Jeofizikte elektromanyetik alanlar ve zaman ortamı",
+    "Frekans ortamı doğal ve yapay kaynaklı yöntemler (Manyetotellürik",
+    "Kontrolkaynaklı Manyetotellürik",
+    "Çok alçak frekanslı elektromanyetik",
+    "Yatay halka elektromanyetik",
+    "Geçici Elektromanyetik ve Yer Radarı)",
+    "Fizik esaslar",
+    "Ölçüm teknikleri",
+    "Verilerin değerlendirilmesi ve güncel uygulama örnekleri"
    ],
-   "kod": "JFM3107"
-  },
-  {
-   "id": "jeofizik-muhendisligi-veri-islem-2",
-   "ad": "Veri İşlem II",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM3108"
-  },
-  {
-   "id": "jeofizik-muhendisligi-jeofizikte-ters-cozum",
-   "ad": "Jeofizikte Ters Çözüm",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM3109"
-  },
-  {
-   "id": "jeofizik-muhendisligi-gravite-ve-manyetik-yontemler",
-   "ad": "Gravite ve Manyetik Yöntemler",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM3110"
-  },
-  {
-   "id": "jeofizik-muhendisligi-zemin-mekanigi",
-   "ad": "Zemin Mekaniği",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Toprakların oluşumu ve fiziksel özellikleri",
-    "Toprakların indeks özellikleri",
-    "Zemin sınıflandırması",
-    "Hidrolik özellikler ve kılcallık",
-    "Geçirgenlik ve donma etkisi",
-    "Etkin, tarafsız ve toplam gerilmeler",
-    "Zemin gerilme-gerinim ilişkisi",
-    "Stres dağılımı",
-    "Sıkışma",
-    "Konsolidasyon",
-    "Kayma Gerilmesi",
-    "Consolidation",
-    "Zeminde plastik denge",
-    "Toprak basınçları"
-   ],
-   "kod": "JFM3201"
-  },
-  {
-   "id": "jeofizik-muhendisligi-afet-yonetimi-ve-organizasyonu",
-   "ad": "Afet Yönetimi ve Organizasyonu",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
    "kod": "JFM3202"
-  },
-  {
-   "id": "jeofizik-muhendisligi-gravite-ve-manyetik-prospeksiyon",
-   "ad": "Gravite Ve Manyetik Prospeksiyon",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM3203"
-  },
-  {
-   "id": "jeofizik-muhendisligi-yer-fizigi",
-   "ad": "Yer Fiziği",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM3204"
-  },
-  {
-   "id": "jeofizik-muhendisligi-sondaj-teknigi",
-   "ad": "Sondaj Tekniği",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Dersin Tanıtımı, Maden yatakları ile ilgili terimler",
-    "Elementlerin Yerküre ve Yerkabuğundaki Jeokimyasal Dağılımları, Maden Yataklarının Oluşumu",
-    "Maden Yataklarının Sınıflandırılması",
-    "Yataklanma ve yan kayaç ilişkileri",
-    "Cevher yapı ve dokuları",
-    "Granitleşme ve Granitik kayaçlara bağlı yataklar",
-    "Pegmatitik Yataklar, Pnömatolitik yataklar",
-    "Pirometazomatik ve Hidrotermal yataklar",
-    "Volkanizma ve yarı volkanizmaya bağlı yataklar",
-    "Taneli Bazik ve Ultrabazik Kayaçlara bağlı yataklar",
-    "Başkalaşım ve başkalaşmış serilere bağlı yataklar",
-    "Kalıntı yataklar",
-    "Oksidasyon ve sementasyon yatakları",
-    "Kırıntı yataklar"
-   ],
-   "kod": "JFM3205"
-  },
-  {
-   "id": "jeofizik-muhendisligi-is-sagligi-ve-guvenligi-2",
-   "ad": "İş Sağlığı ve Güvenliği II",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Psikososyal Risk Etmenleri",
-    "Fiziksel Risk Etmenleri",
-    "Biyolojik Risk Etmenleri",
-    "Kimyasal Risk Etmenleri",
-    "Yüksekte Çalışmalarda İş Sağlığı ve Güvenliği",
-    "İnşaat İşyerlerinde İş Sağlığı ve Güvenliği",
-    "İşyeri Bina ve Eklentileri",
-    "Bakım Onarım İşlerinde İş Sağlığı ve Güvenliği",
-    "Kapalı Alanlarda Çalışmalarda İş Sağlığı ve Güvenliği",
-    "Basınçlı Kaplarla Çalışmalarda İş Sağlığı ve Güvenliği",
-    "Elle kaldırma ve taşıma işlerinde iş ağlığı ve güvenliği",
-    "Havalandırma ve İklimlendirme Prensipleri",
-    "Kaldırma Araçlarında İş Sağlığı ve Güvenliği",
-    "Genel tekrar ve değerlendirme"
-   ],
-   "kod": "JFM3206"
-  },
-  {
-   "id": "jeofizik-muhendisligi-sismik-yontemler",
-   "ad": "Sismik Yöntemler",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM3207"
-  },
-  {
-   "id": "jeofizik-muhendisligi-elektrik-yontemler",
-   "ad": "Elektrik Yöntemler",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM3208"
   },
   {
    "id": "jeofizik-muhendisligi-muhendislik-jeofizigi",
    "ad": "Mühendislik Jeofiziği",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 2,
+   "okul": 3,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş",
-    "Jeofizik yöntemleri",
-    "Sismik yöntemlerin prensibi",
-    "Sismik yöntemlerde veri toplama ve analizi",
-    "Sismik yöntemlerde veri değerlendirmesi ve yorumlama",
-    "Elektrik yöntemlerin prensibi",
-    "Elektrik yöntemlerde veri toplama ve analizi",
-    "Elektrik yöntemlerde veri değerlendirmesi ve yorumlama",
-    "Mikrotremör yönteminin prensibi",
-    "Mikrotremör yönteminde veri toplama ve analizi",
-    "Mikrotremör yönteminde veri değerlendirme ve yorumlama",
-    "Deprem etkisi ve çekincesi",
-    "Deprem sıvılaşma ilişkisi",
-    "Deprem-yapısal hasar ilişkisi"
-   ],
+   "konuBasliklari": [],
    "kod": "JFM4101"
   },
   {
@@ -1002,116 +308,6 @@
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
    "kod": "JFM4102"
-  },
-  {
-   "id": "jeofizik-muhendisligi-jeofizikte-duz-ve-ters-cozum",
-   "ad": "Jeofizikte Düz ve Ters Çözüm",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM4103"
-  },
-  {
-   "id": "jeofizik-muhendisligi-kuyu-loglari",
-   "ad": "Kuyu Logları",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kuyu Logları Tanımı",
-    "Rezistivite Logları, Kuyu Ortamı",
-    "Rezistivite Logları",
-    "Gözeneklik Ölçümünde Kullanılan Loglar, Density Logu",
-    "Litoloji Density Logu",
-    "Neutron Logu",
-    "Akustik Loglar",
-    "Sonik Log",
-    "Natural Gamma Ray Logu (Gr), Natural Gamma Ray Spectroscopy Logu (Ngs)",
-    "Spontaneous Potential Logu (Sp)",
-    "Temperature (Sıcaklık) Logu",
-    "Kaliper Log",
-    "Korelasyon",
-    "Kuyu Logları Yorumlama Teknikleri"
-   ],
-   "kod": "JFM4104"
-  },
-  {
-   "id": "jeofizik-muhendisligi-muhendislik-ekonomisi",
-   "ad": "Mühendislik Ekonomisi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş",
-    "Maliyet kavramı",
-    "Maliyet kavramı örnekleri",
-    "Paranın zaman değeri",
-    "Paranın zaman değeri : problemler-1",
-    "Paranın zaman değeri : problemler-2",
-    "Fiyat değişimi ve enflasyon",
-    "Fiyat değişimi ve enflasyon : problemler",
-    "Yatırım değerlendirme",
-    "Yatırım değerlendirme örnekleri - 1",
-    "Yatırım değerlendirme örnekleri- 2",
-    "Tesis yatırım değerlendirmesi",
-    "İnşaat Mühendisliği Projelerinde finansal metotlar",
-    "Genel tekrar"
-   ],
-   "kod": "JFM4105"
-  },
-  {
-   "id": "jeofizik-muhendisligi-yeraltisuyu-ve-cevre-arastirmalari",
-   "ad": "Yeraltısuyu ve Çevre Araştırmaları",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM4106"
-  },
-  {
-   "id": "jeofizik-muhendisligi-jeofizikte-elektromanyetik-yontemler",
-   "ad": "Jeofizikte Elektromanyetik Yöntemler",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM4107"
-  },
-  {
-   "id": "jeofizik-muhendisligi-isletmede-mesleki-ders",
-   "ad": "İşletmede Mesleki Ders",
-   "sinif": 4,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM4201"
-  },
-  {
-   "id": "jeofizik-muhendisligi-jeofizikte-yorumlama-2",
-   "ad": "Jeofizikte Yorumlama II",
-   "sinif": 4,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM4202"
-  },
-  {
-   "id": "jeofizik-muhendisligi-muhendislik-sismolojisi",
-   "ad": "Mühendislik Sismolojisi",
-   "sinif": 4,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "JFM4203"
   }
  ]
 }

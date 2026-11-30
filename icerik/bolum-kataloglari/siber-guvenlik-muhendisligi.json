@@ -1,0 +1,446 @@
+{
+ "bolum": "siber-guvenlik-muhendisligi",
+ "okulSayisi": 1,
+ "kaynaklar": [
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Siber Güvenlik Mühendisliği Lisans Programı (%100 İngilizce) 2024-2025 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/2299"
+  }
+ ],
+ "dersler": [
+  {
+   "ortak": "fizik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 1
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-introduction-to-information-systems",
+   "ad": "Introduction to Information Systems",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "SBG1101"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-linear-algebra-and-applications",
+   "ad": "Linear Algebra and Applications",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "SBG1102"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-introduction-to-cyber-sec-eng-ethics",
+   "ad": "Introduction to Cyber Sec. Eng & Ethics",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Siber Güvenlik Mühendisliği’ne giriş",
+    "Siber Güvenlik Mühendisleri için çalışma fırsatları",
+    "Siber Güvenlik Mühendisliği programında araştırma alanları",
+    "Siber Güvenlik Mühendisliği programında verilen dersler",
+    "Siber Güvenlik Mühendisliği eğitimi",
+    "Etik tanımı",
+    "Siber Güvenlik Mühendisliğindeki alanlardaki etik yükümlülükler"
+   ],
+   "kod": "SBG1103"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-discrete-mathematics",
+   "ad": "Discrete Mathematics",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Logic",
+    "Algebra of propositioons",
+    "Proof Techniques",
+    "Set theory",
+    "Relations",
+    "Equivalence Classes, Lattice, Hasse diagram",
+    "Functions",
+    "Introduction to the number theory, diaphont equations, china remainder theorem",
+    "Boolean Algebra and Logical Functions",
+    "Boolean Algebra and Logical Functions, Functional Completeness",
+    "Introduction to graph theory",
+    "Euler and hamiltonian graphs",
+    "Trees"
+   ],
+   "kod": "SBG1201"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-intr-to-sci-eng-comp",
+   "ad": "Intr to Sci&Eng Comp (C)",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Problem modelleme",
+    "Algoritmalar",
+    "Seçme ve yineleme yapıları",
+    "Türemiş veri yapıları",
+    "Diziler",
+    "Soyutlama",
+    "Temel giriş-çıkış işlemleri",
+    "Temel sayısal yöntemler"
+   ],
+   "kod": "SBG1202"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
+   ],
+   "kod": "SBG1203"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-essentials-of-cyber-security",
+   "ad": "Essentials of Cyber Security",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Siber güvenliğine giriş",
+    "Temel kriptografi",
+    "Bilgisayar güvenliğinde insan etkeni",
+    "Kötü amaçlı yazılımlardaki problemlerin tartışılması",
+    "Kimlik doğrulama ve erişim kontrolünün prensipleri",
+    "Yazılım güvenliği, ağ güvenliği ve güvenilir hesaplama kavramları",
+    "Fiziksel ve altyapı güvenliğinin anlaşılması",
+    "Bilgisayar ve bilgi güvenliği ile ilgili belirli bir konuda araştırma yapmak ve onu bir topluluk önünde sunmak"
+   ],
+   "kod": "SBG2101"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Olasılık kavramı, permütasyon, kombinasyon",
+    "Şartlı olasılık ve bağımsızlık değişkenler",
+    "Rastgele değişkenler",
+    "Olasılık yoğunluk fonksiyonu",
+    "Olasılık kütle fonksiyonu",
+    "Kümülatif dağılım fonksiyonu",
+    "Kesikli/sürekli değişkenler",
+    "Bernoulli, Binom, Poisson dağılımları",
+    "Merkezi eğilim ve dağılım",
+    "Yaygın olarak kullanılan dağılımlar",
+    "Moment tipi ve sıralama tipi parametreler",
+    "Kovaryans, korelasyon",
+    "Güven aralıkları, hipotez testi",
+    "Doğrusal regresyon"
+   ],
+   "kod": "SBG2102"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-data-structures",
+   "ad": "Data Structures",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ders temel veri yapıları (yığın",
+    "Kuyruk",
+    "Liste",
+    "Ağaç",
+    "Ikili sıralama ağacı",
+    "Heap) ve bu yapılara ilişkin algoritmaları inceleyecektir"
+   ],
+   "kod": "SBG2103"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-digital-circuits",
+   "ad": "Digital Circuits",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "SBG2104"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-fundamentals-of-cryptography",
+   "ad": "Fundamentals of Cryptography",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders kriptografinin temelleri için matematiksel gerekleri",
+    "Kriptografinin temel prensiplerini ve tarihsel kriptografi algoritmalarını kapsar",
+    "Klasik kriptografi: bazı basit kripto sistemleri",
+    "Basit kripto sistemlerinin analizi",
+    "Shannon teorisi: olasılık teorisi",
+    "Entropinin özellikleri",
+    "Çarpım kriptosistemleri"
+   ],
+   "kod": "SBG2201"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-numerical-methods-in-computer-engineering",
+   "ad": "Numerical Methods in Computer Engineering",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "SBG2202"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-object-oriented-programming",
+   "ad": "Object Oriented Programming",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Nesneye yönelik programlamaya giriş",
+    "Nesne referans değişkenlerini tanımlama, başlatma ve kullanma",
+    "UML diagramlarını anlamak ve çizmek",
+    "Static değişkenler ve metodlar",
+    "Görülebilirlik tanımlayıcıları, veri kapsülleme, nesnelerin metodlara geçişi",
+    "Nesnelerin dizisi",
+    "Değişmez nesneler ve String sınıfı",
+    "Miras ve Polimorfizm",
+    "Miras ve Polimorfizm- devamı",
+    "Soyut sınıflar ve arayüzler",
+    "Soyut sınıflar ve arayüzler - devamı",
+    "Hata Yakalama",
+    "Hata Yakalama - 2",
+    "GUI ve Event-Driven Programlama"
+   ],
+   "kod": "SBG2203"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-formal-languages-and-automata",
+   "ad": "Formal Languages and Automata",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "SBG2204"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-computer-organization",
+   "ad": "Computer Organization",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "SBG2205"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-computer-security",
+   "ad": "Computer Security",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bilgisayar güvenliğine giriş",
+    "Temel kriptografi",
+    "Bilgisayar güvenliğinde insan etkeni",
+    "Kötü amaçlı yazılımlardaki problemlerin tartışılması",
+    "Kimlik doğrulama ve erişim kontrolünün prensipleri",
+    "Yazılım güvenliği, işletim sistemi güvenliği, ağ güvenliği ve güvenilir hesaplama kavramları",
+    "Ağ saldırıları problemlerinin tartışılması",
+    "Saldırıları tespit edip önlemek için güvenlik duvarı ve saldırı tespit sistemlerinin kullanılması",
+    "Fiziksel ve altyapı güvenliğinin anlaşılması",
+    "Bilgisayar güvenliği ile ilgili belirli bir konuda araştırma yapmak ve onu bir topluluk önünde sunmak"
+   ],
+   "kod": "SBG3101"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-applied-cryptography",
+   "ad": "Applied Cryptography",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "SBG3102"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-analysis-of-algorithms-1",
+   "ad": "Analysis of Algorithms",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "SBG3103"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-computer-forensics",
+   "ad": "Computer Forensics",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bilgisayar Adli Bilişim dersi",
+    "Dijital cihazlardan veri toplama",
+    "Analiz etme",
+    "Saklama ve yasal süreçlerde kullanılabilir hale getirme süreçlerini kapsar",
+    "Öğrenciler",
+    "Adli bilişim yazılımlarını",
+    "Veri kurtarma tekniklerini",
+    "Olay yeri inceleme prosedürlerini ve dijital delil yönetimini öğrenir",
+    "Ayrıca",
+    "Adli bilişim ile siber güvenlik arasındaki farklara da değinilir"
+   ],
+   "kod": "SBG3201"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-secure-programming",
+   "ad": "Secure Programming",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yazılımda güvenliği etkileyen hataların belirlenmesi ve giderilmesi",
+    "Yığın taşırma saldırıları",
+    "Komut iliştirme saldırıları",
+    "Ters mühendislik ve kod perdeleme yöntemleri",
+    "İnternet yörelerine yapılan saldırılar",
+    "Programlama dillerinde izin ve yetkilerin kullanımı",
+    "Temel kriptolojik işlevler ve bunların bilgisayar haberleşmesinde uygulanması",
+    "Temel işletim sistemi görevleri ve yazılım güvenliğini etkileyen yanları"
+   ],
+   "kod": "SBG3202"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-analysis-of-algorithms-2",
+   "ad": "Analysis of Algorithms II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "SBG3203"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-computer-operating-systems",
+   "ad": "Computer Operating Systems",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, tarihçe",
+    "Proses kavramı, eşzamanlı prosesler ve karşılıklı dışlama",
+    "Proses yönetimi ve iş sıralama yöntemleri",
+    "Ölümcül kilitlenme ve önleme algoritmaları",
+    "Bellek yönetimi: segmentasyon, sayfalama ve ilgili yöntemler",
+    "Görüntü bellek",
+    "Giriş/Çıkış işlemleri",
+    "Dosya sistemleri",
+    "Unix işletim sistemi ve diğer örnek sistemler"
+   ],
+   "kod": "SBG3204"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-cloud-computing-security",
+   "ad": "Cloud Computing & Security",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bulut ve dağıtılmış dizgeler",
+    "Dağıtılmış dizgelerde haberleşme modelleri",
+    "Bulutta ve dağıtılmış dizgelerde hata hoşgörüsü",
+    "Dağıtılmış dosya sistemleri",
+    "Uzlaşma ve güvence kavramları için güvenli protokoller",
+    "Oydaşım protokolleri, yararlanırlık ve toparlanabilirlik",
+    "Bulutta tehditler ve hedefler",
+    "Bulutta yerleşim modellerinin güvenliğe etkileri",
+    "Bulutta sanallaştırma kavramının getirisi ve güvenlik sorunları",
+    "Bulutta kaynak paylaşımının güvenliğe etkileri",
+    "Bulutta özlük bilgilerinin açığa çıkması ve bunu engelleme yolları",
+    "Güvenliğin maliyeti",
+    "Masrafa sokma ve hizmet engelleme saldırıları",
+    "Olası tehditlerin öngörülmesi için mühendislik yaklaşımları"
+   ],
+   "kod": "SBG4101"
+  },
+  {
+   "id": "siber-guvenlik-muhendisligi-economics",
+   "ad": "Economics",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders ekonomideki temel kavramları incelemektedir",
+    "İlk bölüm mikro ekonomiyi kapsar",
+    "Bu bölüm, piyasaların nasıl çalıştığını inceler",
+    "Firmaların üretim ve fiyatlama kararlarıyla hane halkının mal ve hizmet tüketimiyle ilgili verdikleri",
+    "İkinci bölüm makroekonomiyi kapsar",
+    "Bu bölüm, ekonomiyi bir bütün olarak ele alır ve makro denge çözümlemelerini inceler",
+    "Konular",
+    "Milli gelir, işsizlik, enflasyon, büyüme, gelir dağılımı, para ve maliye politikalarını içerir"
+   ],
+   "kod": "SBG4201"
+  }
+ ]
+}

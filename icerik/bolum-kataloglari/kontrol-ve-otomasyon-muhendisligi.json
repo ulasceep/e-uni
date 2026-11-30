@@ -1,7 +1,12 @@
 {
  "bolum": "kontrol-ve-otomasyon-muhendisligi",
- "okulSayisi": 1,
+ "okulSayisi": 2,
  "kaynaklar": [
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Kontrol ve Otomasyon Mühendisliği Lisans Programı 2025-2026 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/2580"
+  },
   {
    "universite": "Yıldız Teknik Üniversitesi",
    "program": "Kontrol ve Otomasyon Mühendisliği",
@@ -10,24 +15,74 @@
  ],
  "dersler": [
   {
-   "ortak": "ataturk-ilkeleri-1",
-   "okul": 1
-  },
-  {
    "ortak": "fizik-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "matematik-1",
-   "okul": 1
-  },
-  {
-   "ortak": "ataturk-ilkeleri-2",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "matematik-2",
+   "okul": 2
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 2
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 2
+  },
+  {
+   "ortak": "turk-dili-1",
    "okul": 1
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 1
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "KOT1101"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-kontrol-otom-muhendisligi-giris-etik",
+   "ad": "Kontrol & Otom. Mühendisliği Giriş&Etik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kontrol ve Otomasyon Mühendisliğine giriş",
+    "Kontrol ve Otomasyon Mühendisleri için çalışma fırsatları",
+    "Kontrol ve Otomasyon programında araştırma alanları",
+    "Kontrol ve Otomasyon Mühendisliği eğitimi",
+    "Etik tanımı",
+    "Kontrol ve Otomasyon Mühendisliğindeki alanlardaki etik yükümlülükler"
+   ],
+   "kod": "KOT1102"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-lineer-cebir-ve-kontrol-muhendisligi-uygulamalari",
@@ -37,7 +92,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "KOT1101"
+   "kod": "KOT1103"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-kontrol-ve-otomasyon-muhendisligi-giris",
@@ -47,7 +102,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "KOT1102"
+   "kod": "KOT1104"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-is-sagligi-ve-guvenligi-1",
@@ -72,7 +127,7 @@
     "Acil durum planları",
     "Sağlık gözetimi ve meslek hastalıkları"
    ],
-   "kod": "KOT1103"
+   "kod": "KOT1105"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-turkce-1",
@@ -97,32 +152,67 @@
     "Türkçenin Cümle Bilgisi (Cümle Türleri)",
     "Uygulama Çalışması"
    ],
-   "kod": "KOT1104"
+   "kod": "KOT1106"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
+   ],
+   "kod": "KOT1201"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-introduction-to-prog-language",
+   "ad": "Introduction to Prog. Language (C)",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "KOT1202"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-lineer-cebir-ve-uygulamalari",
+   "ad": "Lineer Cebir ve Uygulamaları",
+   "sinif": 1,
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Elektrik Yükleri ve Coulomb Yasası",
-    "Elektrik Alan",
-    "Gauss Yasası",
-    "Elektriksel Potansiyel",
-    "Sığa ve Dielektrikler",
-    "Akım, Direnç ve Elektromotor Kuvvet",
-    "Doğru Akım Devreleri",
-    "Manyetik Kuvvetler",
-    "Manyetik Alan",
-    "Manyetik Alan Kaynakları",
-    "Faraday Yasası",
-    "İndüktans",
-    "Alternatif Akım Devreleri",
-    "Elektromanyetik Dalgalar"
+    "Matrisler ve Denklem Sistemleri",
+    "Lineer Denklem Sistemleri",
+    "Satır Basamak Form, Matris Cebri",
+    "Elemanter Matrisler",
+    "Determinantlar",
+    "Vektör Uzayları, Altuzaylar",
+    "Lineer Bağımsızlık",
+    "Baz ve Boyut, Bazların Değişimi",
+    "Satır Uzayı ve Sütun Uzayı",
+    "Ortogonallik, Ortogonal Altuzaylar",
+    "Ortonormal Kümeler",
+    "Gram-Schmidt Yöntemi",
+    "Özdeğerler ve Özvektörler",
+    "Köşegenleştirme"
    ],
-   "kod": "KOT1201"
+   "kod": "KOT1203"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-algoritma-tasarimi-ve-programlamaya-giris",
@@ -132,7 +222,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "KOT1202"
+   "kod": "KOT1204"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-ayrik-matematik",
@@ -157,7 +247,7 @@
     "Maksimum akış ve minimum kesim",
     "İki taraflı grafiklerde eşleşmeler"
    ],
-   "kod": "KOT1203"
+   "kod": "KOT1205"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-is-sagligi-ve-guvenligi-2",
@@ -182,7 +272,7 @@
     "Kaldırma Araçlarında İş Sağlığı ve Güvenliği",
     "Genel tekrar ve değerlendirme"
    ],
-   "kod": "KOT1204"
+   "kod": "KOT1206"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-turkce-2",
@@ -192,7 +282,73 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "KOT1205"
+   "kod": "KOT1207"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-devre-analizi",
+   "ad": "Elektrik Devre Temelleri",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Fiziksel elektrik devreleri",
+    "Elektrik devre elemanları ve devrelerin matematiksel modelinin elde edilmesi",
+    "Güç ve enerji fonksiyonları",
+    "Aktif ve pasif eleman tanımları",
+    "Devre teorisinin aksiyomları, tanımsız büyüklükleri",
+    "Kirchhoff yasalarına ilişkin denklemlerin yazılması",
+    "Graf teorisinin temel tanımları",
+    "Devre grafları, Graf matrisleri, Tellegen Teoremi",
+    "İki ve çok uçlu devre elemanları: direnç, kapasite, endüktans, memristör",
+    "Direnç devrelerine ilişkin devre denklemlerinin elde edilmesi",
+    "Lineer olmayan direnç devrelerinin incelenmesi",
+    "Thevenin ve Norton teoremleri",
+    "Dinamik (RLC) devrelerin incelenmesi: durum denklemleri yöntemi",
+    "Birinci ve ikinci mertebeden durum denklemlerinin öz, zorlanmış ve tam çözümü"
+   ],
+   "kod": "KOT2101"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Birinci Mertebeden Diferansiyel Denklemler",
+    "İkinci Mertebeden LineerDiferansiyel Denklemler",
+    "Yüksek Mertebeden Lineer Diferansiyel Denklemler",
+    "Laplace Dönüşümleri",
+    "Birinci Mertebeden Lineer Denklem Sistemleri",
+    "İkinci Mertebeden Lineer Denklemlerin Seri Çözümleri"
+   ],
+   "kod": "KOT2102"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-lojik-tasarima-giris",
+   "ad": "Lojik Tasarıma Giriş",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Lojik Sistemler ve İkili Sayılar",
+    "Boole Cebrinin Aksiyomlar ile Tanımı",
+    "Boole Fonksiyonları",
+    "Boole Fonksiyonlarının İndirgenmesi",
+    "Lojik Kapılar",
+    "Donanım Tanımlama Dilleri (HDL)",
+    "Kombinezonsal Devrelerin Analiz ve Tasarımı",
+    "HDL ile kombinezonsaI devre tasarım örnekleri",
+    "Boole Fonksiyonlarının orta (MSl) ölçekli tümdevre elemanları ile gerçeklenmesi",
+    "HDL ile MSl elemanlarını kullanarak Boole fonksiyonlarının gerçekleştirilmesi",
+    "Bellek Elemanları: Tutucular, Flip-Flop'lar, SR ve D Tutucunun HDL Modelleri",
+    "Senkron Ardışıl Devrelerin Analiz ve Tasarımı",
+    "Sonlu durum makinelerinin HDL Modelleri"
+   ],
+   "kod": "KOT2103"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-programlama-dilleri",
@@ -217,7 +373,7 @@
     "Mobil uygulamaya giriş",
     "Sınıf içi uygulama"
    ],
-   "kod": "KOT2101"
+   "kod": "KOT2104"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-lojik-devrelere-giris",
@@ -242,7 +398,7 @@
     "Saklayıcılar sayıcılar",
     "Genel Tekrar"
    ],
-   "kod": "KOT2102"
+   "kod": "KOT2105"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-sinyaller-ve-sistemler-kontrol-muhendisliginde-uygulamalari",
@@ -252,57 +408,120 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "KOT2103"
+   "kod": "KOT2106"
   },
   {
-   "id": "kontrol-ve-otomasyon-muhendisligi-devre-analizi",
-   "ad": "Elektrik Devre Temelleri",
+   "id": "kontrol-ve-otomasyon-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
    "sinif": 2,
-   "donem": "Güz",
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Çarpım kuralı, permütasyon, kombinasyon",
+    "Olasılık kavramı (Kolmogorov aksiomları)",
+    "Şartlı olasılık ve bağımsızlık",
+    "Rastgele değişken, olasılık yoğunluk fonksiyonu",
+    "Dağılım fonksiyonu, kesikli dağılımlar: Bernoulli",
+    "Binom, Poisson Dağılımları, sürekli dağılımlar: Normal",
+    "Gamma ve Eksponansiyel, Beklenen değer",
+    "Moment çıkaran fonksiyonu",
+    "Ortalama, varyans, standart sapma",
+    "Kovaryans, korelasyon, Chebyshev eşitsizliği",
+    "Tahmin edici ve özellikleri",
+    "En çok olabilirlik tahmin edicisi",
+    "Güven aralığı, Hipotez testi",
+    "Tek ve çift Ana Kütle Ortalaması Hipotez Testi, regresyon"
+   ],
+   "kod": "KOT2201"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-introduction-to-electronics",
+   "ad": "Introduction to Electronics",
+   "sinif": 2,
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Elektrik devrelerinin temel kavramları",
-    "Ohm ve Kirchoff yasaları",
-    "Direnç devreleri",
-    "Gerilim ve Akım Ölçümü, Wheatstone Köprüsü",
-    "Üçgen-Yıldız Dönüşümlü devreler",
-    "Düğüm gerilimleri yöntemi",
-    "Çevre akımları yöntemi",
-    "Bağımlı kaynaklı devrelerde analiz yöntemleri",
-    "Süper Pozisyon Teoremi, Kaynak Dönüşümleri",
-    "Thevenin ve Norton eşdeğer devreleri. Maksimum Güç Transferi",
-    "Enerji Depolama Alanları, Kondansatör ve Bobin Yapısı Çalışma ilkesi, Gerilim Akım Karakteristik eğrileri",
-    "Birinci mertemeden RC devreleri diferansiyel denklemler ile çözümü",
-    "Birinci mertemeden RL devreleri diferansiyel denklemler ile çözümü",
-    "İkinci mertemeden RLC devreleri diferansiyel denklemler ile çözümü"
+    "Yarıiletkenlerle ilgili kavramlar ve yarıiletken elemanlar",
+    "Yarıiletken diyot",
+    "Fiziksel yapı, uç karakteristikleri",
+    "Diyotlu devreler",
+    "Bipolar Jonksiyonlu Transistör (BJT)",
+    "Yapısı ve türleri, anahtar olarak çalışma, kutuplama, kuvvetlendiriciler, küçük işaret analizi",
+    "MOSFET",
+    "Yapısı ve türleri, anahtar olarak çalışma ve MOSFET’li kuvvetlendiriciler",
+    "İşlemsel kuvvetlendiriciler ve uygulama örnekleri"
    ],
-   "kod": "KOT2104"
+   "kod": "KOT2202"
   },
   {
-   "id": "kontrol-ve-otomasyon-muhendisligi-diferansiyel-denklemler",
-   "ad": "Diferansiyel Denklemler",
+   "id": "kontrol-ve-otomasyon-muhendisligi-system-modelling-simulation",
+   "ad": "System Modelling&Simulation",
    "sinif": 2,
-   "donem": "Güz",
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Diferansiyel Denklemler, Tanımlar",
-    "Birinci mertebeden adi diferansiyel denklemlerin çözümleri",
-    "Birinci mertebeden tam diferansiyel denklemler",
-    "Birinci mertebeden ayrılabilir diferansiyel denklemler",
-    "Birinci mertebeden lineer diferansiyel denklemler",
-    "Birinci mertebeden diferansiyel denklemlerin uygulamaları",
-    "Lineer diferansiyel denklemler Çözümler teorisi",
-    "Parametrelerin değiştirilmesi ve mertebenin indirgenmesi",
-    "İkinci mertebeden sabit katsayılı lineer homojen dif. denkl",
-    "Yüksek mertebeden lineer homojen denklemler",
-    "Sabit katsayılı homojen olmayan adi diferansiyel denklemler",
-    "Homojen olmayan lineer dif. denklemlere ait uygulamalar",
-    "Laplace Dönüşümü",
-    "Kısmi diferansiyel denklemlere giriş"
+    "Sistem modelleme ve simülasyonuna giriş",
+    "Model gösterimi",
+    "Model analizi yaklaşımları",
+    "Mekanik sistemler",
+    "Sürtünme",
+    "Elektriksel sistemler",
+    "Elektromekanik sistemler",
+    "Akışkan sistemler",
+    "Isıl sistemler",
+    "Kinematik modelleme",
+    "Newton-Euler hareket denklemleri",
+    "Sistem simülasyonu"
    ],
-   "kod": "KOT2105"
+   "kod": "KOT2203"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-circuit-and-system-analysis",
+   "ad": "Circuit and System Analysis",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sinüzoidal sürekli hal",
+    "Dinamik devrelerin ve sistemlerin durum denklemlerinin jw-domeninde elde edilmesi",
+    "Fazörler",
+    "Kompleks Güç",
+    "Üç-fazlı sistemler",
+    "Dinamik devrelerin ve sistemlerin durum ve çıkış denklemlerinin s-domeninde elde edilmesi",
+    "Empedans ve admitans kavramı",
+    "Kararlılık ve Routh kriteri",
+    "Devre fonksiyonları ve parametreleri"
+   ],
+   "kod": "KOT2204"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-isaret-isleme-ve-lineer-sistemleri",
+   "ad": "İşaret İşleme ve Lineer Sistemleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sürekli zamanlı (SZ) işaret ve sistemlere giriş",
+    "SZ işaretlerin sınıflandırılması ve önemli SZ işaretler, SZ sistem özellikleri",
+    "SZ lineer zamanla değişmeyen (LZD) sistemler: impuls yanıtı, SZ konvolüsyon integrali, diferansiyel denklemler",
+    "SZ Fourier serisi açılımı (SZFS), SZ Fourier dönüşümü (SZFD)",
+    "SZFD ve SZFS arasındaki ilişki, Laplace dönüşümü, SZ-LZD sistemlerin dönüşüm bölgesi analizi",
+    "Örnekleme ve örnekleme teoremi, Düzgün Kuvantalama",
+    "Ayrık zamanlı (AZ) işaret ve sistemlere giriş",
+    "AZ işaretlerin sınıflandırılması ve önemli AZ işaretler",
+    "AZ sistem özellikleri, AZ-LZD sistemler",
+    "AZ-LZD sistemlerin zaman bölgesi gösterimi: impuls yanıtı, AZ konvolüsyon toplamı, fark denklemleri",
+    "AZ Fourier serisi açılımı (AZFS), AZ Fourier dönüşümü (AZFD)",
+    "AZFD ve AZFS arasındaki ilişki, z-dönüşümü, AZ-LZD sistemlerin dönüşüm bölgesi analizi",
+    "Haberleşme uygulamaları, Modülasyon ve demodülasyon",
+    "Süzgeçleme, Çok-boyutlu işaretler, Görüntü işleme uygulamaları"
+   ],
+   "kod": "KOT2205"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-devre-analizi-ve-sentezi",
@@ -312,7 +531,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "KOT2201"
+   "kod": "KOT2206"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-sistem-dinamigi-modelleme-ve-benzetimi",
@@ -322,7 +541,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "KOT2202"
+   "kod": "KOT2207"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-sayisal-analiz",
@@ -347,7 +566,7 @@
     "Sayısal Türev",
     "Diferansiyel denklemlerin sayısal çözümü"
    ],
-   "kod": "KOT2203"
+   "kod": "KOT2208"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-mikrokontrolorler-ve-endustriyel-uygulamalari-1",
@@ -357,7 +576,82 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "KOT2204"
+   "kod": "KOT2209"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-endustriyel-otomasyon-sistemleri-1",
+   "ad": "Endüstriyel Otomasyon Sistemleri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik ve pnömatik kontrol devreleri",
+    "Programlanabilir mantık denetleyicileri (PLC'ler)",
+    "PLC işletim sistemi ve program işleme",
+    "PLC programlama dilleri: Merdiven diyagramı (LAD)",
+    "Temel ikili mantık işlemleri, zamanlayıcı, sayıcı, aritmetik ve karşılaştırma fonksiyonları",
+    "Röle ve PLC tabanlı endüstriyel otomatik sistemlerin tasarım yöntemleri ve uygulaması",
+    "Modüler programlama, fonksiyonlar, fonksiyon blokları",
+    "Kesmeli çalışma, HSC, PTO ve PWM işlemleri",
+    "Proses Otomasyonu: otomasyon sistemlerinin elemanları ve çalışma prensipleri, arayüz modülleri",
+    "Belirli yapılardaki süreçler için PID Kontrolü",
+    "Uygun PID kontrol yapılarının seçimi",
+    "Üst-denetimli kontrol ve veri toplama sistemleri",
+    "Kontrol sistemleri uygulaması ve entegrasyonu",
+    "Endüstriyel uygulamalar"
+   ],
+   "kod": "KOT3101"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-olcme-ve-enstrumantasyon",
+   "ad": "Ölçme ve Enstrümantasyon",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ölçme sistemlerinin ve algılayıcıların statik (doğruluk, duyarlılık, doğrusallık",
+    "Hata türleri, hata analizi, Belirsizlik",
+    "Elektriksel işaretlerin ölçülebilen değerleri (Efektif değer, ortalama değer, vb.)",
+    "Analog ve sayısal multimetreler: Çalışma prensipleri, doğrulukları",
+    "Bir ve üç fazlı sistemlerde ölçümler, Tümdevre (IC) algılayıcıların prensipleri",
+    "Rezistif işaret koşullama devreleri: Gerilim bölücüler, doğrusallaştırma devreleri",
+    "Wheatstone köprüsü ile gerçekleştirilen denge ve dengeden sapma devreleri, yük hücreleri",
+    "Endüstriyel enstrümantasyon devreleri",
+    "Kıyıcı kuvvetlendiriciler, Gerilim/Akım dönüştürücüler, Ekranlama ve topraklama yöntemleri",
+    "Reaktans değişimi prensibine göre çalışan algılayıcılar için işaret koşullama devreleri",
+    "AC-köprüler, taşıyıcı kuvvetlendiriciler, yük kuvvetlendiricileri",
+    "Analog/Sayısal ve Sayısal/Analog çeviriciler: Çalışma prensipleri, özellikleri",
+    "Veri toplama yapıları, Uzaktan ölçme yöntemleri",
+    "Deneyler: Sıcaklık, kuvvet, yer-değiştirme, açı, akış ölçülmesi, mikrokontrolör tabanlı ölçme sistemleri"
+   ],
+   "kod": "KOT3102"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-kontrol-sistemlerinin-analizi",
+   "ad": "Kontrol Sistemlerinin Analizi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "DersinTanımı (Course Description) Sürekli ve ayrık zamanlı kontrol sistemlerin tanıtımı",
+    "Sürekli zamanlı sistemlerde geçici ve sürekli yanıt ve hataları",
+    "Kararlılık, Köklerin geometrik yer eğrisi tekniği",
+    "Frekans cevabı, Frekans tanım bölgesi kriterleri",
+    "Bode diyagramı, Nyquist diyagramı ve kararlılık kriteri",
+    "Göreli kararlılık, Kapalı çevrim frekans cevabı, A/D ve D/A çeviriciler",
+    "Örnekleme ve tutma işlemi, Z-dönüşümü, Ayrık zamanlı işaretler",
+    "Ayrık zamanlı sistemlerin transfer fonksiyonu, s ve z düzlemleri arasındaki dönüşümler",
+    "Sürekli zamanlı sistemlerin ayrık zamanlı modelleri",
+    "Ayrık-zamanlı sistemlerde geçici ve sürekli yanıt ve hataları",
+    "Ayrık-zamanlı sistemlerde kararlılık",
+    "Jury testi, bilineer dönüşüm ve Routh Hurwitz testi",
+    "Ayrık zamanlı sistemlerde frekans tanım bölgesi yanıtı",
+    "Ayrık zamanlı sistemlerde frekans tanım bölgesi analiz yöntemleri"
+   ],
+   "kod": "KOT3103"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-kontrol-sistemleri",
@@ -382,57 +676,52 @@
     "Frekans alanında denetleyici tasarımı (PID Denetleyiciler)",
     "Frekans alanında denetleyici tasarımı (Faz İleri-Geri Kompanzatörler)"
    ],
-   "kod": "KOT3101"
+   "kod": "KOT3104"
   },
   {
-   "id": "kontrol-ve-otomasyon-muhendisligi-endustriyel-otomasyon-sistemleri-1",
-   "ad": "Endüstriyel Otomasyon Sistemleri",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Endüstriyel otomasyon sistemlerine giriş",
-    "Programlanabilir Mantık Denetleyici (PLC)'lere Giriş",
-    "Giriş Cihazları ve Çıkış Elemanları",
-    "Lojik Komutlar",
-    "Matematik ve Karşılaştırma Komutları, Analog Komutlar",
-    "Zaman Röleleri ve Sayaçlar",
-    "Bit Operasyon Komutları",
-    "Hareket Kontrolü Komutları",
-    "Alt Program ve RTC (Gerçek Zaman Saati) Komutları",
-    "Step ve Log Komutları",
-    "Çevrim Komutları, Küme Tanımlamaları",
-    "Sistem Komutları ve ileri matematik işlemleri",
-    "PID Blokları ile Otomasyon",
-    "Tartışma, Araştırma ve Sunumlar"
-   ],
-   "kod": "KOT3102"
-  },
-  {
-   "id": "kontrol-ve-otomasyon-muhendisligi-olasilik-ve-istatistik",
-   "ad": "Olasılık ve İstatistik",
+   "id": "kontrol-ve-otomasyon-muhendisligi-kontrol-sistem-tasarimi",
+   "ad": "Kontrol Sistem Tasarımı",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Kümeler, Kombinatorik Metotlar, Binom Katsayıları",
-    "Örneklem Uzayı, Olay, Bir Olayın Olasılığı, Bazı Olasılık Kuralları",
-    "Koşullu Olasılık, Bağımsız Olaylar, Bayes Teoremi",
-    "Rassal Değişkenler, Kesikli Olasılık Dağılımı",
-    "Sürekli Rassal Değişkenler",
-    "Ortak Dağılımlar",
-    "Marjinal ve Koşullu Dağılımlar",
-    "Bir Rassal Değişkenin Matematiksel Beklentisi, Momentler",
-    "Chebyshev Teoremi, Moment Üreten Fonksiyonlar",
-    "Çarpım Momentleri, Koşullu Beklenti",
-    "Kesikli Düzgün Dağılım, Bernolli Dağılımı, Binom Dağılımı",
-    "Negatif Binom ve Geometrik Dağılımlar, Hipergeometrik Dağılım",
-    "Poisson Dağılımı, Düzgün Dağılım",
-    "Normal Dağılım, Binom Dağılımına Normal Yaklaşım, Poisson Dağılımına Normal Yaklaşım"
+    "Polinom eşitliklerini ve frekans tanım bölgesi yaklaşımını kullanarak düşük dereceli kontrolör tasarımı",
+    "Baskın kutup atama yöntemi",
+    "SISO sistemlerin kontrolündeki temel kısıtlamalar",
+    "Kutup-sıfır götürmesi ile tasarım",
+    "Model eşleme",
+    "Iç model kontrolör tasarımı",
+    "Zaman gecikmeli sistemlerin kontrolü",
+    "Iki giriş iki çıkışlı sistemler için dekuplaj",
+    "Göreceli kazanç matrisi ve kutup atama yöntemleri"
    ],
    "kod": "KOT3201"
+  },
+  {
+   "id": "kontrol-ve-otomasyon-muhendisligi-state-space-meth-in-contr-syst",
+   "ad": "State Space Meth. in Contr. Syst",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kontrol sistemlerinin analiz ve tasarımında durum değişkenleri yöntemi",
+    "Durum denklemlerinin kurulması ve çözümü",
+    "Lineerleştirme",
+    "Çeşitli kanonik biçimlerin incelenmesi",
+    "Kontrol edilebilirlik",
+    "Gözlenebilirlik",
+    "Kararlı kılınabilirlik ve meydana çıkarılabilirlik (sezilebilirlik)",
+    "Minimal gerçekleme, kararlılık",
+    "Lyapunov kararlılık kriteri",
+    "Durum geri beslemesi tasarım yöntemleri",
+    "Durum geri beslemesi ile kutup atama",
+    "Gözleyiciler, gözleyici tasarımı",
+    "Ayrıştırma ilkesi ve gözleyici tabanlı kompanzatör tasarımı",
+    "Kalman filtre algoritması"
+   ],
+   "kod": "KOT3202"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-kontrol-sistemleri-tasarimi",
@@ -457,7 +746,7 @@
     "Örnek Sayısal İşlemci Tabanlı Endustriyel Kontrol Uygulamaları-1 (DC Motor Kontrolü, Sıcaklık Kontrolü",
     "Örnek Sayısal İşlemci Tabanlı Endustriyel Kontrol Uygulamaları-2"
    ],
-   "kod": "KOT3202"
+   "kod": "KOT3203"
   },
   {
    "id": "kontrol-ve-otomasyon-muhendisligi-cok-degiskenli-kontrol-teorisi",

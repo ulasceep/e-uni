@@ -1,11 +1,16 @@
 {
  "bolum": "imalat-muhendisligi",
- "okulSayisi": 4,
+ "okulSayisi": 5,
  "kaynaklar": [
   {
    "universite": "Gazi Üniversitesi",
    "program": "İMALAT MÜHENDİSLİĞİ",
    "kaynak": "https://obs.gazi.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=180606279"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "İmalat Mühendisliği Lisans Programı 2026-2027 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/2683"
   },
   {
    "universite": "Karabük Üniversitesi",
@@ -26,50 +31,54 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "matematik-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "matematik-2",
-   "okul": 3
+   "okul": 4
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 2
   },
   {
    "id": "imalat-muhendisligi-genel-kimya",
    "ad": "Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Maddenin özellikleri ve ölçümü",
-    "Atomlar ve Atom Kuramı",
-    "Atomların elektronik yapısı",
-    "Periyodik Çizelge",
-    "Kimyasal Bağlar ve etkileşimler",
-    "Kimyasal bağlanma kuramları",
-    "Adlandırma ve değerlik bulma",
-    "Mol kavramı",
-    "Kimyasal yasalar",
-    "Tepkimeler ve hesaplamalar",
-    "Stokiyometri",
-    "Gazlar",
-    "Çözeltiler ve derişim",
-    "Molar Konsantrasyon"
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
    ],
    "kod": "IML1101"
   },
@@ -152,7 +161,7 @@
    "ad": "Malzeme Bilimi",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Malzeme Bilimine Giriş",
@@ -170,6 +179,56 @@
     "Elektrik, Manyetik, Termal ve Optik Özellikler"
    ],
    "kod": "IML1201"
+  },
+  {
+   "id": "imalat-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik yük ve elektrik alanlar",
+    "Sürekli yük dağılımın elektrik alanı",
+    "Gauss yasası ve uygulamaları",
+    "Elektriksel Potansiyel",
+    "Sürekli yük dağılımlarının elektriksel potansiyeli",
+    "Kapasitans ve dielektrikler",
+    "Akım, direnç ve elektromanyetik kuvvetler",
+    "Doğru Akım Devreleri",
+    "Manyetik alanlar",
+    "Manyetik alan kaynakları",
+    "Elektromanyetik indüksiyon",
+    "Faraday Yasası ve İndüktans",
+    "Alternatif Akım Devreleri",
+    "Elektromanyetik dalgalar"
+   ],
+   "kod": "IML1202"
+  },
+  {
+   "id": "imalat-muhendisligi-muhendislik-mekanigi",
+   "ad": "Mühendislik Mekaniği",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Mekanige Giriş",
+    "Temel Kavramlar ve İlkeler. Düzlemde ve Uzayda Kuvvetler, Mekanikte Kullanılan Birim Sistemleri",
+    "Vektörler ve vektör işlemleri",
+    "Maddesel Noktanın Statigi",
+    "Uzayda, düzlemde moment kavramları ve uygulamaları",
+    "Rijit Cisimlerin dengesi",
+    "Kafes Kiris Sistemlerinin Analizi, çerçeveler ve makinalar",
+    "Agırlık Merkezi",
+    "Atalet Momenti",
+    "Kiris ve kablolardaki kuvvetler, yayılı kuvvetler, kirislerde eğilme kuvveti",
+    "Sürtünme ve sürtünme kanunları",
+    "Virtüel iş metodu",
+    "Dinamik, dinamiğe giris, maddesel noktanın dinamigi",
+    "Rijit cisimlerin dinamigi, D’Alembert prensibi"
+   ],
+   "kod": "IML1203"
   },
   {
    "id": "imalat-muhendisligi-genel-fizik-2",
@@ -194,7 +253,32 @@
     "Alternatif akım",
     "Elektromanyetik dalgalar"
    ],
-   "kod": "IML1202"
+   "kod": "IML1204"
+  },
+  {
+   "id": "imalat-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel kavramlar, Termodinamiğin sıfırıncı yasası, Termodinamik denge ve süreçler",
+    "Durum denklemleri; ideal gaz, gerçek gaz ve maddeler için PVT yüzeyleri",
+    "Kısmi türevler; sıkışabilirlik ve genleşebilirlik; tam diferansiyeller",
+    "İş, Termodinamiğin birinci yasası, iç enerji, ısı",
+    "Isı, entalpi, Termodinamiğin 1. Yasasının genel biçimi, problem çözümü",
+    "Enerji denklemleri, Gay Lussac – Joule ve Joule – Thomson deneyi",
+    "Adyabatik süreçler, Carnot çevrimi, ısı makinaları",
+    "Konu uygulamaları",
+    "Dönem içi sınavı",
+    "Termodinamiğin İkinci yasası, entropi, entropinin artış yasası",
+    "Termodinamiğin 1. ve 2. Yasalarının birleştirilmesi, Helmholtz ve Gibbs fonksiyonları",
+    "Maxwell bağıntıları, evre geçişleri, Clausius-Claypeyron denklemi, Termodinamiğin Üçüncü yasası",
+    "Kimyasal potansiyel, yüzey gerilimi, tersinir volta pili, siyah cisim ışıması, manyetizasyon",
+    "Problem çözümü"
+   ],
+   "kod": "IML2101"
   },
   {
    "id": "imalat-muhendisligi-statik",
@@ -219,7 +303,7 @@
     "Sürtünme",
     "Virtüel iş"
    ],
-   "kod": "IML2101"
+   "kod": "IML2102"
   },
   {
    "id": "imalat-muhendisligi-muhendislik-malzemeleri",
@@ -243,7 +327,32 @@
     "Toz metalurjisi uygulamaları",
     "Mühendislik Malzemelerinin Seçimi ve kullanımı"
    ],
-   "kod": "IML2102"
+   "kod": "IML2103"
+  },
+  {
+   "id": "imalat-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Makina mühendisliği öğrencilerine veri analizi ve karar verme süreçlerinde temel bir araç olan istatistik",
+    "Ders kapsamında, istatistiğin mühendislikteki rolü",
+    "Verilerin toplanması",
+    "Özetlenmesi ve grafiksel olarak sunulmasını sağlayan betimsel istatistikler ele alınır",
+    "Olasılık teorisinin temelleri",
+    "Kesikli ve sürekli olasılık dağılımları incelenerek öğrencilerin belirsizlik altında modelleme yapma",
+    "Dersin ilerleyen bölümlerinde",
+    "Örneklem verilerinden yola çıkarak ana kütle hakkında genellemeler yapmayı sağlayan kestirim teorisi",
+    "Güven aralıkları ve hipotez testleri gibi çıkarımsal istatistik konularına odaklanılır",
+    "Ayrıca",
+    "Değişkenler arasındaki ilişkileri analiz etmek için kullanılan doğrusal regresyon ve korelasyon analizine de",
+    "Son olarak",
+    "Istatistiksel deney tasarımı ve kalite kontrol gibi doğrudan mühendislik uygulamalarına yönelik konular"
+   ],
+   "kod": "IML2104"
   },
   {
    "id": "imalat-muhendisligi-diferansiyel-denklemler",
@@ -268,32 +377,32 @@
     "Parametrelerin değişimi metodu",
     "Belirsiz katsayılar ve Parametrelerin değişimi metotları"
    ],
-   "kod": "IML2103"
+   "kod": "IML2105"
   },
   {
-   "id": "imalat-muhendisligi-imalat-yontemleri-1",
-   "ad": "İmal Usulleri",
+   "id": "imalat-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
    "sinif": 2,
    "donem": "Güz",
    "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Dersin tanıtımı, imal usulleri, imalatı yapılacak parçayı parça geometrisi, mekanik özellikler",
-    "Döküm yöntemleri, ergitme ocakları",
-    "Döküm yöntemleri, döküm malzemeler",
-    "Plastik şekil verme yöntemleri, metal malzemelerin yapısı, mekanik özellikleri",
-    "Plastik şekil değiştirme, plastik şekil değiştirme mekanizmaları",
-    "Sıcak, ılık soğuk plastik şekil değiştirme ve özellikleri",
-    "Dövme",
-    "YARIYIL İÇİ SINAVI",
-    "Haddeleme",
-    "Ekstrüzyon",
-    "Çubuk ve tel çekme, boru imalatı. sıvama, gererek şekillendirme",
-    "Kaynak yöntemleri",
-    "Kaynak yöntemleri, sert ve yumuşak lehimleme",
-    "Toz metalurjisi"
+    "Hatalar,Mutlak ve Bağıl hatalar",
+    "Lineer olmayan denklemlerin çözümleri.İkiye Bölme metodu",
+    "Newton-Raphson Yöntemi ve Kök hesaplamak",
+    "Teğet yöntemi,Regula False Yöntemi",
+    "Sonlu Farklar,Bölünmüş Farklar",
+    "İnterpolasyon,Lineer interpolasyon",
+    "Newton İnterpolasyonu",
+    "Lagrange İnterpolasyonu",
+    "Sayısal Yaklaşım yöntemleri",
+    "Eğri Uydurma Problemleri?",
+    "Eğri Uydurma Problemleri",
+    "Sayısal Türev",
+    "Sayısal İntegral,Yamuk ve bileşke Yamuk kuralı",
+    "Sayısal integral, Simpson Kuralı"
    ],
-   "kod": "IML2104"
+   "kod": "IML2106"
   },
   {
    "id": "imalat-muhendisligi-olcme-ve-kontrol",
@@ -317,32 +426,7 @@
     "Basınç, sıcaklık, sertlik, gerinim ölçme teknikleri",
     "Takım tezgahlarında kesme kuvvetlerinin ölçülmesi"
    ],
-   "kod": "IML2105"
-  },
-  {
-   "id": "imalat-muhendisligi-olasilik-ve-istatistik",
-   "ad": "Olasılık ve İstatistik",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Olasılığın tanımı, örnek uzay ve olay, geometrik olasılık, olasılığın temel aksiyomları",
-    "Koşullu olasılık, koşullu olasılık aksiyomları, çarpım kuralı, koşullu olasılık ile ilgili bazı özellikler",
-    "Bağımsız olaylar, tam bağımsızlık, toplam olasılık formülü, ağaç diyagramları, Bayes Teoremi",
-    "Rassal değişken, Sürekli ve kesikli rassal değişken tanımları",
-    "Sürekli rassal değişkenlerin olasılık dağılımı ve olasılık yoğunluk fonksiyonu",
-    "Kesikli ve sürekli rassal değişkenlerin dağılım fonksiyonları, dağılım fonksiyonunun özellikleri",
-    "Beklenen değer, varyans ve standart sapma kavramları, beklenen değer ve varyansın özellikleri",
-    "Kesikli olasılık dağılımları: Düzgün (tekdüze), Bernoulli, Binom, Hipergeometrik",
-    "Kesikli olasılık dağılımları: geometrik, Pascal (negatif binom dağılım), Poisson",
-    "Sürekli olasılık dağılımları: Düzgün (tekdüze), Üstel, Normal (Gauss)",
-    "İstatistiğin tanımı, temel kavramlar: Yığın, parametre, örnek, örnekleme, tam sayım, örnekleme türleri",
-    "Örnekleme dağılımı, merkezi limit teoremi",
-    "Nokta tahmini, aralık tahmini (güven aralığı)",
-    "Hipotez testleri, testin gücü, bağımsızlık testi, uygunluk testi"
-   ],
-   "kod": "IML2106"
+   "kod": "IML2107"
   },
   {
    "id": "imalat-muhendisligi-is-sagligi-ve-guvenligi-1",
@@ -367,7 +451,7 @@
     "Biyolojik Risk Etmenleri",
     "Kimyasal Risk Etmenleri"
    ],
-   "kod": "IML2107"
+   "kod": "IML2108"
   },
   {
    "id": "imalat-muhendisligi-bilgisayar-destekli-tasarim-1",
@@ -394,29 +478,54 @@
    "kod": "IML2201"
   },
   {
-   "id": "imalat-muhendisligi-termodinamik",
-   "ad": "Termodinamik",
+   "id": "imalat-muhendisligi-mukavemet-1",
+   "ad": "Mukavemet",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Temel kavramlar, Termodinamiğin sıfırıncı yasası, Termodinamik denge ve süreçler",
-    "Durum denklemleri; ideal gaz, gerçek gaz ve maddeler için PVT yüzeyleri",
-    "Kısmi türevler; sıkışabilirlik ve genleşebilirlik; tam diferansiyeller",
-    "İş, Termodinamiğin birinci yasası, iç enerji, ısı",
-    "Isı, entalpi, Termodinamiğin 1. Yasasının genel biçimi, problem çözümü",
-    "Enerji denklemleri, Gay Lussac – Joule ve Joule – Thomson deneyi",
-    "Adyabatik süreçler, Carnot çevrimi, ısı makinaları",
-    "Konu uygulamaları",
-    "Dönem içi sınavı",
-    "Termodinamiğin İkinci yasası, entropi, entropinin artış yasası",
-    "Termodinamiğin 1. ve 2. Yasalarının birleştirilmesi, Helmholtz ve Gibbs fonksiyonları",
-    "Maxwell bağıntıları, evre geçişleri, Clausius-Claypeyron denklemi, Termodinamiğin Üçüncü yasası",
-    "Kimyasal potansiyel, yüzey gerilimi, tersinir volta pili, siyah cisim ışıması, manyetizasyon",
-    "Problem çözümü"
+    "Genel kavramlar",
+    "Çekme-uzama deneyi, Hooke kanunu",
+    "Çekme, basma, kesme gerilmeleri",
+    "Çekme, basma, kesme gerilmeleri",
+    "Civata, perçinli birleştirmeler",
+    "Basınçlı kaplar",
+    "Atalet momenti",
+    "Yarıyıl içi sınavı",
+    "Eğilme gerilmesi, kuvvet-moment grafikleri",
+    "Eğilme gerilmesi, kuvvet-moment grafikleri",
+    "Eğilme miktarı (sehim)",
+    "Burulma",
+    "Birleşik gerilme",
+    "Birleşik gerilme"
    ],
    "kod": "IML2202"
+  },
+  {
+   "id": "imalat-muhendisligi-imalat-yontemleri-1",
+   "ad": "İmal Usulleri I",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersin tanıtımı, imal usulleri, imalatı yapılacak parçayı parça geometrisi, mekanik özellikler",
+    "Döküm yöntemleri, ergitme ocakları",
+    "Döküm yöntemleri, döküm malzemeler",
+    "Plastik şekil verme yöntemleri, metal malzemelerin yapısı, mekanik özellikleri",
+    "Plastik şekil değiştirme, plastik şekil değiştirme mekanizmaları",
+    "Sıcak, ılık soğuk plastik şekil değiştirme ve özellikleri",
+    "Dövme",
+    "YARIYIL İÇİ SINAVI",
+    "Haddeleme",
+    "Ekstrüzyon",
+    "Çubuk ve tel çekme, boru imalatı. sıvama, gererek şekillendirme",
+    "Kaynak yöntemleri",
+    "Kaynak yöntemleri, sert ve yumuşak lehimleme",
+    "Toz metalurjisi"
+   ],
+   "kod": "IML2203"
   },
   {
    "id": "imalat-muhendisligi-dinamik",
@@ -439,31 +548,6 @@
     "RİJİT CİSİMLERİN KİNEMATİĞİ (Mutlak ve bağıl hareket, ötelenme, açısal hareket bağıntıları ve dönme)",
     "RİJİT CİSİMLERİN KİNEMATİĞİ (Ani dönme merkezi, sabit eksen etrafında hareket",
     "RİJİT CİSİMLERİN KİNETİĞİ (Kuvvet, kütle ve ivme, iş ve enerji, impuls ve momentum)"
-   ],
-   "kod": "IML2203"
-  },
-  {
-   "id": "imalat-muhendisligi-mukavemet",
-   "ad": "Mukavemet",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Genel kavramlar",
-    "Çekme-uzama deneyi, Hooke kanunu",
-    "Çekme, basma, kesme gerilmeleri",
-    "Çekme, basma, kesme gerilmeleri",
-    "Civata, perçinli birleştirmeler",
-    "Basınçlı kaplar",
-    "Atalet momenti",
-    "Yarıyıl içi sınavı",
-    "Eğilme gerilmesi, kuvvet-moment grafikleri",
-    "Eğilme gerilmesi, kuvvet-moment grafikleri",
-    "Eğilme miktarı (sehim)",
-    "Burulma",
-    "Birleşik gerilme",
-    "Birleşik gerilme"
    ],
    "kod": "IML2204"
   },
@@ -493,36 +577,11 @@
    "kod": "IML2205"
   },
   {
-   "id": "imalat-muhendisligi-muhendislik-matematigi",
-   "ad": "Mühendislik Matematiği",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Hatalar,Mutlak ve Bağıl hatalar",
-    "Lineer olmayan denklemlerin çözümleri.İkiye Bölme metodu",
-    "Newton-Raphson Yöntemi ve Kök hesaplamak",
-    "Teğet yöntemi,Regula False Yöntemi",
-    "Sonlu Farklar,Bölünmüş Farklar",
-    "İnterpolasyon,Lineer interpolasyon",
-    "Newton İnterpolasyonu",
-    "Lagrange İnterpolasyonu",
-    "Sayısal Yaklaşım yöntemleri",
-    "Eğri Uydurma Problemleri?",
-    "Eğri Uydurma Problemleri",
-    "Sayısal Türev",
-    "Sayısal İntegral,Yamuk ve bileşke Yamuk kuralı",
-    "Sayısal integral, Simpson Kuralı"
-   ],
-   "kod": "IML2206"
-  },
-  {
    "id": "imalat-muhendisligi-makine-elemanlari-1",
    "ad": "Makine Elemanları I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş ve genel kavramlar",
@@ -540,6 +599,31 @@
     "Tasarlanan bir sistemde kaynak, güç vidası ve tespit vidası hesaplamaları, Örnek uygulamalar"
    ],
    "kod": "IML3101"
+  },
+  {
+   "id": "imalat-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Genel bilgiler, birimler, akışkanların özellikleri ve sınıflandırılması",
+    "Akışkanların statiği, basınç tipleri ve ölçümü, hidrostatik basınç alanının analizi",
+    "Batık yüzeyler üzerinde etkili hidrostatik basınç kuvvetlerinin hesabı",
+    "Akışkanların kinematiği, Temel akış analiz teknikleri",
+    "Kararlı ve kararsız akışlar, akım çizgisi, akım tüpü ve ivme kavramları",
+    "Viskoz olmayan sıkıştırılamaz akışkanların dinamiği, Laminer ve türbülanslı akış",
+    "Süreklilik, Euler, Bernoulli denklemleri",
+    "Yarıyıl içi sınavı",
+    "Bernoulli denklemi uygulamaları",
+    "İmpuls-Momentum denklemleri, problem çözümleri",
+    "Sınır tabakası, Kavitasyon",
+    "Sürtünme kayıpları ve Boru Hidroliği",
+    "Boru şebekesi kayıp hesaplamaları",
+    "Boyut analizi ve deneysel akışkanlar mekaniği"
+   ],
+   "kod": "IML3102"
   },
   {
    "id": "imalat-muhendisligi-isi-transferi",
@@ -563,7 +647,7 @@
     "Işınım ısı transferi",
     "Kütle transferi"
    ],
-   "kod": "IML3102"
+   "kod": "IML3103"
   },
   {
    "id": "imalat-muhendisligi-bilgisayar-programlama",
@@ -587,32 +671,31 @@
     "Mekanizmaların animasyonlarının oluşturulması",
     "İstatistiksel işlemler ile ilgili uygulamalar"
    ],
-   "kod": "IML3103"
+   "kod": "IML3104"
   },
   {
-   "id": "imalat-muhendisligi-akiskanlar-mekanigi",
-   "ad": "Akışkanlar Mekaniği",
+   "id": "imalat-muhendisligi-ekonomi",
+   "ad": "Ekonomi",
    "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
+   "donem": "Güz",
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Genel bilgiler, birimler, akışkanların özellikleri ve sınıflandırılması",
-    "Akışkanların statiği, basınç tipleri ve ölçümü, hidrostatik basınç alanının analizi",
-    "Batık yüzeyler üzerinde etkili hidrostatik basınç kuvvetlerinin hesabı",
-    "Akışkanların kinematiği, Temel akış analiz teknikleri",
-    "Kararlı ve kararsız akışlar, akım çizgisi, akım tüpü ve ivme kavramları",
-    "Viskoz olmayan sıkıştırılamaz akışkanların dinamiği, Laminer ve türbülanslı akış",
-    "Süreklilik, Euler, Bernoulli denklemleri",
-    "Yarıyıl içi sınavı",
-    "Bernoulli denklemi uygulamaları",
-    "İmpuls-Momentum denklemleri, problem çözümleri",
-    "Sınır tabakası, Kavitasyon",
-    "Sürtünme kayıpları ve Boru Hidroliği",
-    "Boru şebekesi kayıp hesaplamaları",
-    "Boyut analizi ve deneysel akışkanlar mekaniği"
+    "Ekonomi İle İlgili Düşünceler ve Temel Kavramlar",
+    "Bütün Toplumların Ortak Ekonomik Problemleri",
+    "Talebin Tanımı, Talebi Etkileyen Faktörler, Talep Esnekliği",
+    "Arzın Tanımı, Arzı Etkileyen Faktörler, Arz Esnekliği",
+    "Piyasa ve Piyasada Fiyat Oluşumu, Piyasa Çeşitleri",
+    "Devletin Fiyatlara Müdahelesi, Tavan-Taban Fiyat Uygulaması",
+    "Tüketici Dengesi",
+    "Firma Dengesi",
+    "Milli Gelir, Milli Geliri Belirleyen Faktörler",
+    "İstihdam ve İşsizlik",
+    "Gelir Dağılımı",
+    "Para ve Banka",
+    "Dış Ticaret, Büyüme ve Kalkınma"
    ],
-   "kod": "IML3201"
+   "kod": "IML3105"
   },
   {
    "id": "imalat-muhendisligi-bilgisayar-destekli-imalat-1",
@@ -637,7 +720,7 @@
     "Uygulamalar (Bir BDİ Yazılımında İmalat Benzeşiminin Yapılması)",
     "Uygulamalar (Örnek Bir Parça için bir BSD Tezgahında İmalat Uygulaması)"
    ],
-   "kod": "IML3202"
+   "kod": "IML3201"
   },
   {
    "id": "imalat-muhendisligi-makine-elemanlari-2",
@@ -662,7 +745,7 @@
     "Dişliler: Konik",
     "Dişliler: Sonsuz vida"
    ],
-   "kod": "IML3203"
+   "kod": "IML3202"
   },
   {
    "id": "imalat-muhendisligi-toz-metalurjisi",
@@ -686,7 +769,7 @@
     "Yoğunlaştırma işlemleri",
     "Uygulamalar"
    ],
-   "kod": "IML3204"
+   "kod": "IML3203"
   },
   {
    "id": "imalat-muhendisligi-hidrolik-pnomatik",
@@ -711,7 +794,7 @@
     "Arıza bulma. Elektro-pnömatik. Sistem tasarımı ve kurulması",
     "Programlanabilir kontrol mantık sistemi, programlanması ve uygulamalar"
    ],
-   "kod": "IML3205"
+   "kod": "IML3204"
   },
   {
    "id": "imalat-muhendisligi-hasar-analizi",
@@ -735,6 +818,26 @@
     "Olay çalışmaları: proses hasarları",
     "Olay çalışmaları: servis hasarları",
     "Proje sunumu, öğrencinin projesini tartışma ve değerlendirme"
+   ],
+   "kod": "IML3205"
+  },
+  {
+   "id": "imalat-muhendisligi-sistem-dinamigi-ve-kontrol",
+   "ad": "Sistem Dinamiği ve Kontrol",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu derste sistem dinamiği ve kontrolün temelleri öğretilecektir",
+    "Derste Laplace yöntemi ile diferansiyel denklem çözümleri",
+    "Lineerleştirme",
+    "Sistemlerin modellenmesi",
+    "Durum uzay modellerinin kurulması ve transfer fonksiyonlarının çıkarılma yöntemleri gösterilecektir",
+    "Lineer sistemlerin geçici rejim analizi",
+    "Kararlılık analizi yapılarak temel kontrol algoritmaları ve yapıları",
+    "PID ayar metodları üzerinde durulacaktır",
+    "Son olarak sistemlerin frekans cevabı analizi gösterilerek temel kontrolör tasarım metodları ve örneklerinden"
    ],
    "kod": "IML3206"
   },
@@ -787,6 +890,56 @@
    "kod": "IML3208"
   },
   {
+   "id": "imalat-muhendisligi-imalatta-otomasyon",
+   "ad": "İmalatta Otomasyon",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Otomasyonun tarihi gelişimi ve otomasyonda temel kavram ve tanımlar. Ödev konuları verilecek",
+    "Sayısal elektronik, binary sistemi ve boole cebri, Sibernetik",
+    "Mekanik otomasyon, kamlar ve uygulama yerleri",
+    "Kam kontrollü otomatlarda iş planlaması ve kam hesapları",
+    "Mekatronik ve robotik, otomasyonda hidrolik ve pnömatiğin yeri, elektro-pnömatik valfler ve uygulamaları",
+    "Hidrolik, pnömatik devreler ve kontrol elemanları",
+    "Pnömatik sistemde mantık devreleri",
+    "Pnömatiğin endüstriyel otomasyondaki uygulamaları., yol–adım diyagramları",
+    "Laboratuarda devre tasarımı ve uygulamaları",
+    "NC,CNC ve DNC, FMS,FMC ve CIM ’in tanımı ve otomasyondaki yeri",
+    "Elektrik ve elektronik kontrol elemanlarının endüstriyel otomasyondaki yeri ve fonksiyonları",
+    "Programlanabilir kontrolörler (PLC), otomasyondaki yeri ve avantajları",
+    "PLC’lerin endüstriyel uygulamaları",
+    "Ödev ve projelerin incelenmesi ve tartışılması"
+   ],
+   "kod": "IML3209"
+  },
+  {
+   "id": "imalat-muhendisligi-imalat-yontemleri-2",
+   "ad": "İmal Usülleri II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Plastikler",
+    "Termoplastikler",
+    "Termoset plastikler",
+    "Seramikler",
+    "Camlar",
+    "Refrakter malzemeler",
+    "Kompozit malzemeler",
+    "Tabakalı kompozitler",
+    "Yapısal kompozitler",
+    "Sandviç paneller",
+    "Kaplama",
+    "Çok katmanlı kaplamalar",
+    "Galvanizleme",
+    "Parlatma işlemleri"
+   ],
+   "kod": "IML3210"
+  },
+  {
    "id": "imalat-muhendisligi-malzeme-muayene-yontemleri",
    "ad": "Malzeme Muayene Yöntemleri",
    "sinif": 3,
@@ -804,12 +957,12 @@
     "Sıvı penetrant sıvı testi. test prensipleri ve manyetik muayene",
     "Ödev sunumları",
     "Radyografitesti, ultrasonik test, Eddy current testi",
-    "Basınçlı konsol",
+    "Basınçlı konrol",
     "Mekanik test uygulamaları",
     "Servis şartlarında kontrol",
     "Dönem ödevi sunumları"
    ],
-   "kod": "IML3209"
+   "kod": "IML3211"
   },
   {
    "id": "imalat-muhendisligi-dokum-teknolojisi",
@@ -833,7 +986,7 @@
     "Demir esaslı dökme malzemeler (Çelikler)",
     "Demir esaslı dökme malzemeler"
    ],
-   "kod": "IML3210"
+   "kod": "IML3212"
   },
   {
    "id": "imalat-muhendisligi-kati-hal-kaynak-yontemleri",
@@ -858,7 +1011,7 @@
     "Detanasyon alev spreyleme, Yüksek hızlı oksi-yakıt spreyleme",
     "Katı-hal kaynak yöntemlerinde görülen kaynak hataları"
    ],
-   "kod": "IML3211"
+   "kod": "IML3213"
   },
   {
    "id": "imalat-muhendisligi-is-kaliplari-tasarimi",
@@ -883,7 +1036,7 @@
     "Montaj kalıpları",
     "İş kalıplarında kullanılan standart elemanlar"
    ],
-   "kod": "IML3212"
+   "kod": "IML3214"
   },
   {
    "id": "imalat-muhendisligi-endustriyel-urun-tasarimi",
@@ -908,7 +1061,7 @@
     "Proje çalışması (Şekillendirme Tasarımı)",
     "Proje çalışması (Ayrıntılı Tasarım)"
    ],
-   "kod": "IML3213"
+   "kod": "IML3215"
   },
   {
    "id": "imalat-muhendisligi-triboloji",

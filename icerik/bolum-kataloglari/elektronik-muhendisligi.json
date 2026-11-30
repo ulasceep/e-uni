@@ -1,37 +1,46 @@
 {
  "bolum": "elektronik-muhendisligi",
- "okulSayisi": 1,
+ "okulSayisi": 2,
  "kaynaklar": [
   {
    "universite": "Gebze Teknik Üniversitesi",
    "program": "Elektronik Mühendisliği (En Az %30 İngilizce)",
    "kaynak": "https://obs.gtu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=21562"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Elektronik Mühendisliği Lisans Programı 2009-2010 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/255"
   }
  ],
  "dersler": [
   {
-   "id": "elektronik-muhendisligi-ataturk-ilkeleri-ve-inkilap-tarihi",
-   "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Derse giriş. Ders ve kavramlar hakkında genel bilgi",
-    "Osmanlı Devletinin genel yapısı",
-    "Tanzimat Dönemi; I. Meşrutiyet Dönemi, İttihad-ı Osmanî Cemiyeti’nden İttihat ve Terakki’ye (İttihad-ı Osmanî",
-    "Reformlar ve Siyasal Yaşam (II. Meşrutiyet Dönemi Düşünce Akımları); Trablusgarp Savaşı; Balkan Savaşları",
-    "Birinci Dünya Savaşı ve Osmanlı Devleti",
-    "Mondros Mütarekesi 30 Ekim 1918 ( Mütarekenin İmzalanması- Mütareke’nin Başlıca Hükümleri)",
-    "Mütareke Döneminde Siyasal Gelişmeler Ve Paris Barış Konferansı 18 Ocak 1919 ( Konferansa Genel Bir",
-    "Mütareke Sonrası Siyasal Olaylar-Mütareke’den İzmir’in İşgali’ne İstanbul Hükümetleri- İzmir’in İşgali ve",
-    "Mütareke Döneminde Mustafa Kemal Paşa (Mustafa Kemal Paşa’nın Anadolu’ya Geçmesi-Mustafa Kemal Paşa’nın IX",
-    "Genelgeler ve Kongreler Dönemi (Havza Genelgesi-Amasya Genelgesi-Erzurum Kongresi- Sivas Kongresi-Diğer",
-    "Misak-ı Millinin kabulü, İstanbul’un İşgali ve Birinci TBMM’nin Açılması 23 Nisan 1920",
-    "TBMM’nin Genel özellikleri, Çıkartılan kanunlar",
-    "Milli Mücadele’de Basın"
-   ],
-   "kod": "ELN1101"
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 2
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 1
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 1
   },
   {
    "id": "elektronik-muhendisligi-elektronik-muhendisligine-giris-ve-kariyer-planlama",
@@ -41,30 +50,53 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "ELN1102"
+   "kod": "ELN1101"
   },
   {
-   "id": "elektronik-muhendisligi-malzeme-bilimi",
-   "ad": "Malzeme Bilimi",
+   "id": "elektronik-muhendisligi-algorithms-and-programming-1",
+   "ad": "Algorithms and Programming",
    "sinif": 1,
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "I. Genel Giriş",
-    "Atomik yapı ve atomlararası bağlar",
-    "Kristal katıların yapısı",
-    "Katılar içerisinde hatalar",
-    "Difüzyon",
-    "Genel Tekrar",
-    "Malzemelerin Elektriksel Özellikleri",
-    "Malzemelerin Elektriksel Özellikleri",
-    "Malzemelerin Elektriksel Özellikleri",
-    "Malzemelerin Manyetik Özellikleri",
-    "Malzemelerin Manyetik Özellikleri",
-    "Malzemelerin Optik Özellikleri",
-    "Malzemelerin Optik Özellikleri",
-    "Genel Tekrar"
+    "Bilgisayarlara ve programlamaya giriş. Donanım ve yazılım. Introduction to Python",
+    "Dallanma ve Yineleme. Döngüler",
+    "Karakter Dizileri ve Değişiklikler",
+    "İşlevler",
+    "Demetler, Listeler",
+    "Kümeler ve Sözlükler",
+    "Deneme, Böcek Ayıklama",
+    "İstisnalar, Onaylamalar",
+    "Nesne Temelli Programlama",
+    "Python Sınıfları ve Kalıtım",
+    "Algoritmik Karmaşıklık",
+    "Sıralama ve Arama",
+    "Grafik Çizdirme"
+   ],
+   "kod": "ELN1102"
+  },
+  {
+   "id": "elektronik-muhendisligi-calculus-1",
+   "ad": "Calculus",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş ve Ön Bilgiler (Kümeler, Sayı sistemleri, Aralıklar, Mutlak Değer, Kartezyen koordinat sistemi",
+    "Giriş ve Ön Bilgiler (Polinomlar, Trigonometri ve Trigonometrik Fonksiyonlar) , Limit kavramına giriş",
+    "Limit ve Süreklilik",
+    "Diferansiyel Alma",
+    "Zincir Kuralı, Trigonometrik Fonksiyonların Türevi, Yüksek Mertebeden Türevler",
+    "Ortalama Değer Teoremi, Kapalı Diferansiyel Alma, Ters Türevler",
+    "Ters Trigonometrik Fonksiyonlar, İlişkili Oranlar, L'Hopital Kuralı",
+    "Uç Değerler, İçbükeylilik ve Bükülmeler",
+    "Bir fonksiyonun grafiğinin çizimi, Uç Değer Problemleri",
+    "İntegral Alma, Riemann Toplamı, Belirli İntegral, Kalkülüsün Temel Teorem, Yerine Koyma Yöntemi",
+    "İntegral Alma Yöntemleri: Parçalı İntegral Alma, Rasyonel Fonsiyonların İntegralleri, Ters Yerine Koyma",
+    "Düzlemsel Bölgelerin Alanları, Has Olmayan İntegraller",
+    "Has Olmayan İntegraller, İntegral Almanın Uygulamaları"
    ],
    "kod": "ELN1103"
   },
@@ -93,6 +125,99 @@
    "kod": "ELN1104"
   },
   {
+   "id": "elektronik-muhendisligi-physics-1",
+   "ad": "Physics",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Birimler, Fiziksel Nicelikler ve Vektörler",
+    "Doğrusal Hareket",
+    "İki ve Üç Boyutta Hareket",
+    "Newton’un Hareket Yasaları",
+    "Newton Yasalarının Uygulamaları",
+    "İş ve Kinetik Enerji",
+    "Momentum, İtme ve Çarpışma",
+    "Katı Cisimlerin Dönme Hareketi",
+    "Dönme Hareketinin Dinamiği",
+    "Denge ve Esneklik",
+    "Mekanik Dalgalar",
+    "Sıcaklık ve Isı, Hal Değişimleri"
+   ],
+   "kod": "ELN1105"
+  },
+  {
+   "id": "elektronik-muhendisligi-elektronik-muhendisligine-giris",
+   "ad": "Elektronik Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN1106"
+  },
+  {
+   "id": "elektronik-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "ELN1107"
+  },
+  {
+   "id": "elektronik-muhendisligi-lineer-cebir-ve-uygulamalari",
+   "ad": "Lineer Cebir ve Uygulamaları",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN1108"
+  },
+  {
+   "id": "elektronik-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "I. Genel Giriş",
+    "Atomik yapı ve atomlararası bağlar",
+    "Kristal katıların yapısı",
+    "Katılar içerisinde hatalar",
+    "Difüzyon",
+    "Genel Tekrar",
+    "Malzemelerin Elektriksel Özellikleri",
+    "Malzemelerin Elektriksel Özellikleri",
+    "Malzemelerin Elektriksel Özellikleri",
+    "Malzemelerin Manyetik Özellikleri",
+    "Malzemelerin Manyetik Özellikleri",
+    "Malzemelerin Optik Özellikleri",
+    "Malzemelerin Optik Özellikleri",
+    "Genel Tekrar"
+   ],
+   "kod": "ELN1201"
+  },
+  {
    "id": "elektronik-muhendisligi-ataturk-ilkeleri-ve-inkilap-tarihi-ll",
    "ad": "Atatürk İlkeleri ve İnkılap Tarihi ll",
    "sinif": 1,
@@ -114,7 +239,79 @@
     "İkinci Dünya Savaşı Yıllarında İç Politika",
     "İkinci Dünya Savaşı Yıllarında Dış Politika ve İsmet İnönü Döneminin Sonu"
    ],
-   "kod": "ELN1201"
+   "kod": "ELN1202"
+  },
+  {
+   "id": "elektronik-muhendisligi-algorithms-and-programming-2",
+   "ad": "Algorithms and Programming II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "C programlama diline giriş",
+    "Koşullu durumlar (if else )",
+    "Repetitions (for, while)",
+    "Arrays & Functions",
+    "Arrays & Functions",
+    "Pointers. Pointers and arrays. Passing array to functions",
+    "Memory management in C",
+    "String Operations / Input & Output",
+    "ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI",
+    "Structures",
+    "Bitwise Operators",
+    "Preprocessor. Conditional compilation",
+    "Macros with parameters"
+   ],
+   "kod": "ELN1203"
+  },
+  {
+   "id": "elektronik-muhendisligi-calculus-2",
+   "ad": "Calculus II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diziler ve dizilerde yakınsaklık",
+    "Infinite series, Convergence tests for Positive series",
+    "Mutlak ve Koşullu Yakınsaklık, Kuvvet Serileri",
+    "Taylor ve Maclaurin Serileri ve Uygulamaları",
+    "Üç Boyutlu Analitik Geometri, Vektörler",
+    "Üç Boyutlu Uzayda Vektörel Çarpım, Düzlem ve Doğru Denklemleri ve Uzaklıklar",
+    "Kısmi Türev, Yüksek Mertebeli Türevler, Zincir Kuralı",
+    "Doğrusal Yakınlaştırmalar, Diferansiyellenebilirlik, ve Türevler, Gradyanlar ve Doğrultu Türevleri",
+    "Kapalı Fonksiyonlar, Ekstremum Değerler",
+    "Kısıtlı Tanım Bölgesi olan Fonksiyonlarda Uç Değerler, Lagranj Çarpanları",
+    "Çift Katlı İntegraller, Kartezyen Koordinatlarda Çift Katlı İntegralin İterasyonu",
+    "Kutupsal Koordinatlarda Çift Katlı İntegraller, Üç Katlı İntegraller",
+    "Üçlü İntegrallerde Değişken Dönüşümü"
+   ],
+   "kod": "ELN1204"
+  },
+  {
+   "id": "elektronik-muhendisligi-linear-algebra",
+   "ad": "Linear Algebra",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Matrisler, lineer denklem sistemleri, matris işlemleri",
+    "Determinantlar, matris tersleri",
+    "Eşhelon formu, indirgenmiş eşelon formu, lineer denklemlerin çözümü",
+    "Vektor uzayları. Lineer bağımsızlık",
+    "Vector uzaylarının tabanları",
+    "Taban değişimi",
+    "Eşhelon formları ve LU ayrışımı",
+    "Matris rankı, satır uzayı, sütun uzayı, Alt Uzaylar",
+    "Lineer dönüşümler",
+    "İç çarpım uzayları, Ortogonallik",
+    "Özdeğerler ve özvektörler",
+    "Köşegenleştirme",
+    "Gram-Schmidt methodu"
+   ],
+   "kod": "ELN1205"
   },
   {
    "id": "elektronik-muhendisligi-bilim-metodolojisi",
@@ -124,32 +321,119 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "ELN1202"
+   "kod": "ELN1206"
+  },
+  {
+   "id": "elektronik-muhendisligi-physics-2",
+   "ad": "Physics II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik Yükü ve Elektrik Alanı",
+    "Gauss Yasası",
+    "Elektriksel Potansiyel",
+    "Sığa ve Dielektrikler",
+    "Akım, direnç ve EMK",
+    "Doğru Akım Devreleri",
+    "Manyetik Alan Kaynakları",
+    "Elektromanyetik İndüksiyon",
+    "Özindüksiyon ve Karşılıklı İndüksiyon",
+    "Alternatif Akım",
+    "Elektromanyetik Dalgalar I",
+    "Elektromanyetik Dalgalar II"
+   ],
+   "kod": "ELN1207"
+  },
+  {
+   "id": "elektronik-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN1208"
+  },
+  {
+   "id": "elektronik-muhendisligi-int-to-comp-and-inf-systems",
+   "ad": "Int to Comp and Inf Systems",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN1209"
+  },
+  {
+   "id": "elektronik-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN1210"
   },
   {
    "id": "elektronik-muhendisligi-devre-analizi",
    "ad": "Devre Teorisi I",
    "sinif": 2,
    "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2101"
+  },
+  {
+   "id": "elektronik-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel tanımlar, Ayrılabilir Denklemler ve bu forma İndirgenebilir Denklemler",
+    "Lineer ve Lineer olmayan denklemler: Bernoulli ve Riccati Denklemleri",
+    "Tam Diferansiyel Denklemler ve İntegral Çarpanları, Özel Tip İntegral Çarpanları",
+    "Mekanik ve Fizikdeki Problemlere Uygulamaları, Oran Problemleri",
+    "Başlangıç Değer Problemi (Cauchy Problemi)’ nin Formülasyonu Temel Varlık ve Teklik Teoremleri",
+    "Yüksek Mertebeden Lineer Diferansiyel Denklemlerin Temel Teorisi ve Çözümleri",
+    "Belirsiz Katsayılar Metodu, Sabitlerin Değişimi Metodu",
+    "Cauchy-Euler Denklemleri, Değişken Katsayılı Lineer Denklemler, Mertebenin İndirgenmesi",
+    "Serisel Çözümler: Diferansiyel Denklemlerin Adi nokta Çivarındaki Kuvvet Seri Çözümleri",
+    "Düzenli Tekil Nokta Civarındaki Kuvvet Serileri ve Frobenius Metodu",
+    "Laplace Dönüşümü: Tanım, Varlık ve Laplace Dönüşümünün Temel Özellikleri; Ters Laplace Dönüşümü",
+    "Konvolüsyon kavramı, Sabit Katsayılı Lineer Diferansiyel Denklemlerin Laplace Dönüşümü ile çözümleri",
+    "Sabit Katsayılı Homojen Lineer Diferansiyel Denklem Sistemleri (Üç Durum",
+    "Homojen olmayan sistemler için çözüm teknikleri"
+   ],
+   "kod": "ELN2102"
+  },
+  {
+   "id": "elektronik-muhendisligi-data-structures-and-algorithms-for-scientific-computations",
+   "ad": "Data Structures and Algorithms for Scientific Computations",
+   "sinif": 2,
+   "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Elektrik devrelerinin temel kavramları",
-    "Ohm ve Kirchoff yasaları",
-    "Direnç devreleri",
-    "Gerilim ve Akım Ölçümü, Wheatstone Köprüsü",
-    "Üçgen-Yıldız Dönüşümlü devreler",
-    "Düğüm gerilimleri yöntemi",
-    "Çevre akımları yöntemi",
-    "Bağımlı kaynaklı devrelerde analiz yöntemleri",
-    "Süper Pozisyon Teoremi, Kaynak Dönüşümleri",
-    "Thevenin ve Norton eşdeğer devreleri. Maksimum Güç Transferi",
-    "Enerji Depolama Alanları, Kondansatör ve Bobin Yapısı Çalışma ilkesi, Gerilim Akım Karakteristik eğrileri",
-    "Birinci mertemeden RC devreleri diferansiyel denklemler ile çözümü",
-    "Birinci mertemeden RL devreleri diferansiyel denklemler ile çözümü",
-    "İkinci mertemeden RLC devreleri diferansiyel denklemler ile çözümü"
+    "Algoritmaların karmaşıklık analizi",
+    "Program tasarımında soyut veri türleri (ADT'ler)",
+    "Referans türleri, fonksiyon argümanı olarak diziler, dizi işleme, fonksiyon çağrıları ve dönüşleri",
+    "Yapılar ve iç içe geçmiş yapılar, ağaçlar, sıralı ikili ağaçlar, öncelik kuyrukları",
+    "Sıralama Algoritmaları ve arama algoritmaları",
+    "Yinelemeli ve özyinelemeli implementasyonlar",
+    "Karatsuba, Toom–Cook, Strassen'in algoritmaları; gelişmiş sıralama ve arama algoritmaları",
+    "Öklid algoritması, modüler çarpma yöntemleri, Montgomery algoritması",
+    "Matris determinantı ve ters çözüm hesaplamaları, dengeli aranan ağaçlar",
+    "Modüler ters bulma algoritmaları",
+    "Dinamik programlama",
+    "Açgözlü teknik, Huffman kodlaması, Dijkstra algoritması",
+    "Simpleks yöntemi"
    ],
-   "kod": "ELN2101"
+   "kod": "ELN2103"
   },
   {
    "id": "elektronik-muhendisligi-matematik-3",
@@ -174,7 +458,7 @@
     "Silindirik koordinatlarda üçlü integraller",
     "Uygulamalı problem çözümleri"
    ],
-   "kod": "ELN2102"
+   "kod": "ELN2104"
   },
   {
    "id": "elektronik-muhendisligi-sayisal-analiz",
@@ -195,32 +479,7 @@
     "Non-lineer denklemlerin çözümleri",
     "Matrisler ve Lineer Denklem Sistemleri: Matrislerin özellikleri, lineer sistemlerin eliminasyon ile çözümü"
    ],
-   "kod": "ELN2103"
-  },
-  {
-   "id": "elektronik-muhendisligi-diferansiyel-denklemler",
-   "ad": "Diferansiyel Denklemler",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Temel tanımlar, Ayrılabilir Denklemler ve bu forma İndirgenebilir Denklemler",
-    "Lineer ve Lineer olmayan denklemler: Bernoulli ve Riccati Denklemleri",
-    "Tam Diferansiyel Denklemler ve İntegral Çarpanları, Özel Tip İntegral Çarpanları",
-    "Mekanik ve Fizikdeki Problemlere Uygulamaları, Oran Problemleri",
-    "Başlangıç Değer Problemi (Cauchy Problemi)’ nin Formülasyonu Temel Varlık ve Teklik Teoremleri",
-    "Yüksek Mertebeden Lineer Diferansiyel Denklemlerin Temel Teorisi ve Çözümleri",
-    "Belirsiz Katsayılar Metodu, Sabitlerin Değişimi Metodu",
-    "Cauchy-Euler Denklemleri, Değişken Katsayılı Lineer Denklemler, Mertebenin İndirgenmesi",
-    "Serisel Çözümler: Diferansiyel Denklemlerin Adi nokta Çivarındaki Kuvvet Seri Çözümleri",
-    "Düzenli Tekil Nokta Civarındaki Kuvvet Serileri ve Frobenius Metodu",
-    "Laplace Dönüşümü: Tanım, Varlık ve Laplace Dönüşümünün Temel Özellikleri; Ters Laplace Dönüşümü",
-    "Konvolüsyon kavramı, Sabit Katsayılı Lineer Diferansiyel Denklemlerin Laplace Dönüşümü ile çözümleri",
-    "Sabit Katsayılı Homojen Lineer Diferansiyel Denklem Sistemleri (Üç Durum",
-    "Homojen olmayan sistemler için çözüm teknikleri"
-   ],
-   "kod": "ELN2104"
+   "kod": "ELN2105"
   },
   {
    "id": "elektronik-muhendisligi-turkce",
@@ -245,7 +504,106 @@
     "Türkçenin Cümle Bilgisi (Cümle Türleri)",
     "Uygulama Çalışması"
    ],
-   "kod": "ELN2105"
+   "kod": "ELN2106"
+  },
+  {
+   "id": "elektronik-muhendisligi-basics-of-electrical-circuits",
+   "ad": "Basics of Electrical Circuits",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2107"
+  },
+  {
+   "id": "elektronik-muhendisligi-elektronik",
+   "ad": "Elektronik I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2108"
+  },
+  {
+   "id": "elektronik-muhendisligi-introduction-to-programming-in-c",
+   "ad": "Introduction to Programming in C",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2109"
+  },
+  {
+   "id": "elektronik-muhendisligi-electronics-1",
+   "ad": "Electronics I",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2201"
+  },
+  {
+   "id": "elektronik-muhendisligi-sinyaller-ve-sistemler",
+   "ad": "İşaretler ve Sistemler",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "A) İşaretlerde işlemler b) Periyodik, sinüsoidal işaretler",
+    "A) Karmaşık değişkenler, karmaşık üstel işaretler b) Birim dürtü ve birim basamak fonksiyonları c) Çift/tek",
+    "A) Sistemlerin özellikleri b) Doğrusal ve zamanda değişmeyen (DZD) sistemler, birim dürtü yanıtı",
+    "A) Konvolüsyon toplamı ve konvolüsyon integrali b) DZD sistemlerin özellikleri",
+    "A) DZD sistemlerin türev ve fark denklemleri ile tanımlanması b) Sistemlerin blok diyagramları",
+    "A) DZD sistemlerin sıfır-durum/sıfır-girdi çıktıları",
+    "Fourier serileri",
+    "Fourier dönüşümü",
+    "Fourier dönüşümünün özellikleri",
+    "Laplace dönüşümü",
+    "A) Laplace dönüşümünün özellikleri b) Filtreleme",
+    "A) Örnekleme b) Ayrık zamanlı Fourier serileri",
+    "Ayrık zamanlı Fourier dönüşümü"
+   ],
+   "kod": "ELN2202"
+  },
+  {
+   "id": "elektronik-muhendisligi-electronics-2",
+   "ad": "Electronics II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2203"
+  },
+  {
+   "id": "elektronik-muhendisligi-circuit-theory-2",
+   "ad": "Circuit Theory II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sinüssel kaynak ve sinüssel tepki",
+    "Edilgen devre elemanları ve frekans etki alanında Kirchoff kanunları",
+    "Düğüm gerilimi ve göz akım yöntemleri",
+    "Sinüssel yatışkın durum güç hesaplamaları",
+    "Anlık, ortalama karmaşık güç hesaplamaları",
+    "En yüksek güç aktarımı",
+    "Karşılıklı indüktans",
+    "Durum denklemleri",
+    "Laplace dönümüşüme giriş",
+    "Devre analizinde Laplace dönüşümü",
+    "S- etki alanında devre elamanları ve devre analizi",
+    "Frekans seçici devrelere giriş",
+    "Alçak, yüksek, bant geçiren ve bant çıkaran süzgeçler",
+    "Aktif süzgeç devreleri"
+   ],
+   "kod": "ELN2204"
   },
   {
    "id": "elektronik-muhendisligi-olasilik-ve-rastgelelik",
@@ -269,7 +627,7 @@
     "Limit teoremleri, Markov ve Chebyshev eşitsizlikleri, büyük sayıların zayıf yasası, merkezi limit teoremi",
     "Rasgele süreçler, özilinti ve kovaryans fonksiyonları, güç görüngesel yoğunluğu"
    ],
-   "kod": "ELN2201"
+   "kod": "ELN2205"
   },
   {
    "id": "elektronik-muhendisligi-sayisal-devreler-ve-tasarim",
@@ -293,31 +651,7 @@
     "Ardışık Lojik Devrelerde Zamanlama, Metastabilite, Senkronizasyon ve Paralelleştirme",
     "Sayısal Lojik Devre Gerçekleme Teknolojileri ve Yöntemleri, Programlanabilir Lojik Aygıtlar PLA, PAL"
    ],
-   "kod": "ELN2202"
-  },
-  {
-   "id": "elektronik-muhendisligi-sinyaller-ve-sistemler",
-   "ad": "İşaretler ve Sistemler",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "A) İşaretlerde işlemler b) Periyodik, sinüsoidal işaretler",
-    "A) Karmaşık değişkenler, karmaşık üstel işaretler b) Birim dürtü ve birim basamak fonksiyonları c) Çift/tek",
-    "A) Sistemlerin özellikleri b) Doğrusal ve zamanda değişmeyen (DZD) sistemler, birim dürtü yanıtı",
-    "A) Konvolüsyon toplamı ve konvolüsyon integrali b) DZD sistemlerin özellikleri",
-    "A) DZD sistemlerin türev ve fark denklemleri ile tanımlanması b) Sistemlerin blok diyagramları",
-    "A) DZD sistemlerin sıfır-durum/sıfır-girdi çıktıları",
-    "Fourier serileri",
-    "Fourier dönüşümü",
-    "Fourier dönüşümünün özellikleri",
-    "Laplace dönüşümü",
-    "A) Laplace dönüşümünün özellikleri b) Filtreleme",
-    "A) Örnekleme b) Ayrık zamanlı Fourier serileri",
-    "Ayrık zamanlı Fourier dönüşümü"
-   ],
-   "kod": "ELN2203"
+   "kod": "ELN2206"
   },
   {
    "id": "elektronik-muhendisligi-turkce-ll",
@@ -342,7 +676,47 @@
     "Sözlü Anlatım Türleri: Panel, Forum, Seminer, Kongre, Sempozyum, Açılış Konuşması, Telekonferans",
     "Akademik Makale -Bilimel araştırma teknikleri"
    ],
-   "kod": "ELN2204"
+   "kod": "ELN2207"
+  },
+  {
+   "id": "elektronik-muhendisligi-devre-ve-sistem-analizi",
+   "ad": "Devre ve Sistem Analizi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2208"
+  },
+  {
+   "id": "elektronik-muhendisligi-elektromagnetik-alanlara-giris",
+   "ad": "Elektromagnetik Alanlara Giriş",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2209"
+  },
+  {
+   "id": "elektronik-muhendisligi-elektonik-2",
+   "ad": "Elektonik II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2210"
+  },
+  {
+   "id": "elektronik-muhendisligi-signals-and-systems",
+   "ad": "Signals and Systems",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN2211"
   },
   {
    "id": "elektronik-muhendisligi-microprocessors",
@@ -414,6 +788,104 @@
    "kod": "ELN3104"
   },
   {
+   "id": "elektronik-muhendisligi-analog-elektronik-devreleri",
+   "ad": "Analog Elektronik Devreleri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3105"
+  },
+  {
+   "id": "elektronik-muhendisligi-kontrol-sistemleri",
+   "ad": "Otomatik Kontrol Sistemleri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İşaretler ve sistemler",
+    "Geri-besleme",
+    "Sistemlerde modelleme ve transfer fonksiyonu",
+    "Mekanik ve elektromekanik sistemlerin modellenmesi",
+    "Elektriksel sistemlerin modellenmesi",
+    "Isıl sistemlerin modellenmesi",
+    "Zaman tanım bölgesi ölçütleri",
+    "Kararlılık analizi",
+    "Köklerin yer eğrisi yöntemi",
+    "Kontrolör yapıları ve PID kontrolörü",
+    "Frekans tanım bölgesi analizi",
+    "Nyquist diyagramı ve kararlılık ölçütü"
+   ],
+   "kod": "ELN3106"
+  },
+  {
+   "id": "elektronik-muhendisligi-elektromanyetik-dalgalar",
+   "ad": "Elektromanyetik Dalgalar",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3107"
+  },
+  {
+   "id": "elektronik-muhendisligi-electromagnetic-waves",
+   "ad": "Electromagnetic Waves",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3108"
+  },
+  {
+   "id": "elektronik-muhendisligi-sayisal-devreler",
+   "ad": "Sayısal Devreler",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3109"
+  },
+  {
+   "id": "elektronik-muhendisligi-digital-circuits",
+   "ad": "Digital Circuits",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3110"
+  },
+  {
+   "id": "elektronik-muhendisligi-fundamentals-of-digital-communication",
+   "ad": "Fundamentals of Digital Communication",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sayısal haberleşmenin temelleri. İşaretler ve sistemler teorisinin gözden geçirilmesi",
+    "Olasılık ve rastgele prosesler teorisinin gözden geçirilmesi",
+    "Örnekleme",
+    "Darbe genlik, süre, konum modülasyonları. Zaman bölmeli çoklama",
+    "Kaynak kodlaması: Darbe kod modülasyonu (PCM)",
+    "Kaynak kodlaması: Delta modülasyonu",
+    "Temel band haberleşmesi",
+    "Temel band haberleşmesi: Karşılayıcı filtre alıcısı, ilişkilendiricili alıcı",
+    "Temel band modülasyon teknikleri",
+    "Temel band haberleşmesi: Semboller arası karışım",
+    "Sayısal modülasyona giriş: Frekans kaydırmalı anahtarlama teknikleri",
+    "Sayısal modülasyona giriş: Faz kaydırmalı anahtarlama teknikleri",
+    "Sayısal modülasyona giriş: Genlik kaydırmalı anahtarlama teknikleri",
+    "Kodlama teorisine giriş"
+   ],
+   "kod": "ELN3201"
+  },
+  {
    "id": "elektronik-muhendisligi-elektromagnetik-dalga-teorisi",
    "ad": "Elektromagnetik Dalga Teorisi",
    "sinif": 3,
@@ -430,7 +902,7 @@
     "DÜZLEMSEL DALGALAR",
     "DÜZLEMSEL DALGALARIN YANSIMASI ve KIRILMASI"
    ],
-   "kod": "ELN3201"
+   "kod": "ELN3202"
   },
   {
    "id": "elektronik-muhendisligi-sayisal-isaret-islemenin-temelleri",
@@ -454,7 +926,107 @@
     "Örnekleme, örneklemenin frekans domeni gösterimi, örtüşme önleyici filtre",
     "Sürekli-zaman işaretlerinin ayrık-zamanda işlenmesi"
    ],
-   "kod": "ELN3202"
+   "kod": "ELN3203"
+  },
+  {
+   "id": "elektronik-muhendisligi-devre-sentezi",
+   "ad": "Devre Sentezi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3204"
+  },
+  {
+   "id": "elektronik-muhendisligi-mikrodalga-muhendisligi",
+   "ad": "Mikrodalga Mühendisliği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3205"
+  },
+  {
+   "id": "elektronik-muhendisligi-haberlesmenin-temelleri",
+   "ad": "Haberleşmenin Temelleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3206"
+  },
+  {
+   "id": "elektronik-muhendisligi-mikroislemci-sistemleri",
+   "ad": "Mikroişlemci Sistemleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bilgisayar ve mikroişlemci tabanlı sistemlere giriş dersidir",
+    "Ders",
+    "Sayı sistemleri ve ikili değer aritmetiği",
+    "Bellek ve bellek genişletme",
+    "Merkezi İşlem Birimi mimarisi",
+    "Adresleme yöntemleri",
+    "Genel mikroişlemciler ve mimarileri",
+    "Adresleme türleri ve komut kümeleri",
+    "Giriş/Çıkış: paralel ve seri G/Ç aygıtları",
+    "Çevre birimleri, alt yordam",
+    "Kesme ve yığın yapıları",
+    "Veri transferi",
+    "Assembly dili ve komutları",
+    "Mikroişlemci tabanlı sistem tasarımı gibi konuları kapsamaktadır"
+   ],
+   "kod": "ELN3207"
+  },
+  {
+   "id": "elektronik-muhendisligi-microprocessor-systems",
+   "ad": "Microprocessor Systems",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bilgisayar ve mikroişlemci tabanlı sistemlere giriş dersidir",
+    "Ders",
+    "Sayı sistemleri ve ikili değer aritmetiği",
+    "Bellek ve bellek genişletme",
+    "Merkezi İşlem Birimi mimarisi",
+    "Adresleme yöntemleri",
+    "Genel mikroişlemciler ve mimarileri",
+    "Adresleme türleri ve komut kümeleri",
+    "Giriş/Çıkış: paralel ve seri G/Ç aygıtları",
+    "Çevre birimleri, alt yordam",
+    "Kesme ve yığın yapıları",
+    "Veri transferi",
+    "Assembly dili ve komutları",
+    "Mikroişlemci tabanlı sistem tasarımı gibi konuları kapsamaktadır"
+   ],
+   "kod": "ELN3208"
+  },
+  {
+   "id": "elektronik-muhendisligi-sayisal-devreler-devreleri",
+   "ad": "Sayısal Elektronik Devreleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3209"
+  },
+  {
+   "id": "elektronik-muhendisligi-digital-electronic-circuits",
+   "ad": "Digital Electronic Circuits",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELN3210"
   }
  ]
 }

@@ -1,11 +1,16 @@
 {
  "bolum": "ucak-muhendisligi",
- "okulSayisi": 2,
+ "okulSayisi": 3,
  "kaynaklar": [
   {
    "universite": "Ankara Bilim Üniversitesi",
    "program": "Uçak Mühendisliği",
    "kaynak": "https://obs.ankarabilim.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=6091"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Uçak Mühendisliği Lisans Programı 2026-2027/ Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/2727"
   },
   {
    "universite": "Necmettin Erbakan Üniversitesi",
@@ -15,51 +20,55 @@
  ],
  "dersler": [
   {
+   "ortak": "matematik-1",
+   "okul": 3
+  },
+  {
    "ortak": "turk-dili-1",
+   "okul": 3
+  },
+  {
+   "ortak": "fizik-1",
    "okul": 2
   },
   {
-   "ortak": "matematik-1",
+   "ortak": "matematik-2",
+   "okul": 2
+  },
+  {
+   "ortak": "turk-dili-2",
    "okul": 2
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 1
-  },
-  {
-   "ortak": "turk-dili-2",
-   "okul": 1
-  },
-  {
-   "ortak": "matematik-2",
-   "okul": 1
+   "okul": 2
   },
   {
    "id": "ucak-muhendisligi-genel-kimya",
    "ad": "Genel Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 2,
+   "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Madde: Özellikleri ve Ölçümü",
-    "Atomlar ve Atom Kuramı",
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
     "Kimyasal Bileşikler",
     "Kimyasal Tepkimeler",
     "Sulu Çözelti Tepkimelerine Giriş",
-    "Gazlar",
-    "Atomun Elektron Yapısı",
-    "Periyodik Çizelge ve Atom Özellikleri",
-    "Kimyasal Bağ I: Temel Kavramlar",
-    "Kimyasal Bağ II: Bağ Kuramları",
-    "Termokimya",
-    "Moleküller Arası Kuvvetler: Sıvılar ve Katılar",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
     "Çözeltiler ve Fiziksel Özellikleri",
-    "Genel Tekrar"
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
    ],
    "kod": "UCK1101"
   },
@@ -89,66 +98,6 @@
    "kod": "UCK1102"
   },
   {
-   "id": "ucak-muhendisligi-fizik",
-   "ad": "Fizik I",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Fizik ve Ölçüm",
-    "Bir boyutta hareket",
-    "Vektörler",
-    "İki boyutta hareket",
-    "Hareket kanunları",
-    "Çembersel hareket ve Newton kanunlarının diğer uygulamaları",
-    "Çembersel hareket ve Newton kanunlarının diğer uygulamaları",
-    "Enerji ve enerji aktarımı",
-    "Enerji ve enerji aktarımı",
-    "Potansiyel enerji",
-    "Çizgisel momentum ve çarpışmalar",
-    "Katı bir cismin sabit bir eksen etrafında dönmesi",
-    "Katı bir cismin sabit bir eksen etrafında dönmesi",
-    "Açısal momentum"
-   ],
-   "kod": "UCK1103"
-  },
-  {
-   "id": "ucak-muhendisligi-ucak-muhendisligine-giris",
-   "ad": "Uçak Mühendisliğine Giriş",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "UCK1104"
-  },
-  {
-   "id": "ucak-muhendisligi-introduction-to-aeronautical-engineering",
-   "ad": "İntroduction to Aeronautical Engineering",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, UUBF de Uçak Mühendisliği eğitimi",
-    "Dünyada havacılığın gelişimi",
-    "Türkiye'de havacılığın gelişimi, Mevcut potansiyel",
-    "Uçakların genel tanıtımı, ana elemanları, Uçak tipleri",
-    "Aerostatik, Atmosfer, Aerostatik taşıma",
-    "Uçağa etki eden kuvvetler. Aerodinamik kuvvet ve moment",
-    "Uçak kanatları, Aerodinamik taşıma, sürükleme ve yunuslama",
-    "Kuyruk yüzeyleri, Kumanda yüzeyleri",
-    "Kuiz/Teknik Gezi",
-    "Uçak gövdesi, Güç grubu, iniş takımları",
-    "Uçağın sistemleri. Basınçlandırma, havalandırma, ısıtma",
-    "Diğer hava ulaşım araçları",
-    "Mühendislik etiği",
-    "Etik kodları"
-   ],
-   "kod": "UCK1105"
-  },
-  {
    "id": "ucak-muhendisligi-is-sagligi-ve-guvenligi-1",
    "ad": "İş Sağlığı ve Güvenliği",
    "sinif": 1,
@@ -174,84 +123,11 @@
    "kod": "UCK1201"
   },
   {
-   "id": "ucak-muhendisligi-introduction-to-engineering-and-scientific-programming-muhendislik-ve-bilimsel-programlamaya-giris",
-   "ad": "İntroduction to Engineering and Scıentıfıc Programmıng/Mühendislik ve Bilimsel Programlamaya Giriş",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Ders Tanıtımı, Konular, Bilgisayar, Yazılım, Programlama Dilleri, Problem Çözme ve Algoritma Mantığı",
-    "Sözde Kod, Akış Şeması ve Örnekler",
-    "Akış Şeması, Matlab'ın Genel Yapısı, Tanıtımı, Değişkenler, Operatörler, Giriş-Çıkış ve Özel Komutları",
-    "Şart-Kontrol Deyimleri (if-else, switch-case)",
-    "Döngüler (for, while, do-while), break-continue",
-    "Diziler",
-    "Çok Boyutlu Diziler",
-    "Fonksiyonlar",
-    "Hazır Fonksiyonlar",
-    "Veri Dosyası Oluşturma (.mat), Dosya İşlemleri (.xls,.txt)",
-    "Grafikler"
-   ],
-   "kod": "UCK1202"
-  },
-  {
-   "id": "ucak-muhendisligi-introduction-to-aircraft-performance",
-   "ad": "İntroduction to Aircraft Performance",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Uçak elemanları",
-    "Bir uçağa etki eden kuvvetler ve momentler",
-    "Uçak Performansı",
-    "Uçak Performansı",
-    "Yatay Uçuş",
-    "Tırmanma Performansı",
-    "Kalkış Performansı",
-    "Kayma ve Düşme Performansı",
-    "Landing Performance",
-    "Aralık, Dayanıklılık ve Yük",
-    "Aralık, Dayanıklılık ve Yük",
-    "Uçuş Grafiği",
-    "Boyuna Statik Kararlılık",
-    "Boyuna Statik Kararlılık"
-   ],
-   "kod": "UCK1203"
-  },
-  {
-   "id": "ucak-muhendisligi-bilim-tarihi-ve-felsefesi",
-   "ad": "Bilim Tarihi ve Felsefesi",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş: Felsefe, Tarih ve Bilim nedir?",
-    "Antik Yakındoğu’da Bilim, Presokratik Dönemde Felsefe/Bilim ve Platon",
-    "Aristoteles’te, Helenistik Dönem’de ve Orta Çağ’da Felsefe/Bilim",
-    "Geç Rönesans’ta Bilim: Copernicus, Kepler, Galileo ve Bilimsel Devrim; Rönesans Döneminde Tıp",
-    "Modern Felsefenin/Bilimin Başlangıcı, Descartes ve Bacon, Rasyonalizm ve Emprisizm",
-    "Newton ve Kant, Aydınlanma Döneminde Felsefe/Bilim",
-    "Giambattista Vico ve Tin (Tarih/Kültür/Sosyal) Bilimlerinin Ortaya Çıkışı",
-    "-20. Yüzyıllarda Kimya, Jeoloji ve Biyoloji ve Fizikte Yaşananlar ve Etkileri",
-    "Bilim Felsefesinde Başlıca Eğilimler 1 [Mantıksal Pozitivizm, Yanlışlanabilirlik ]",
-    "Bilim Felsefesinde Başlıca Eğilimler 2 [Tarihsel-Toplumsal Epistemoloji Hareketleri]",
-    "İslam Medeniyetinde Bilgi ve Bilim",
-    "Matematik Tarihi ve Felsefesi",
-    "Fizik Tarihi ve Felsefesi",
-    "Biyoloji Tarihi ve Felsefesi",
-    "Bilim Din İlişkileri"
-   ],
-   "kod": "UCK2101"
-  },
-  {
    "id": "ucak-muhendisligi-diferansiyel-denklemler",
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 1,
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Temel kavramlar ve diferansiyel denklemlerin sınıflandırılması",
@@ -269,306 +145,7 @@
     "Lineer denklem sistemleri",
     "Diferansiyel denklemler için nümerik yöntemlere giriş"
    ],
-   "kod": "UCK2102"
-  },
-  {
-   "id": "ucak-muhendisligi-elektrik-ve-elektronik-muhendisliginin-temelleri",
-   "ad": "Elektrik ve Elektronik Mühendisliğinin Temelleri",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, temel büyüklükler",
-    "Elektrik Devrelerinin temelleri; tanımlar ve yasalar",
-    "Dirençli Devrelerin Hesabı",
-    "Dirençli Devrelerin Hesabı (devam)",
-    "Alternatif akım devreleri",
-    "Alternatif akım devreleri (devam)",
-    "Alternatif Akımda Güç",
-    "Elektrik devrelerinde geçici olaylar",
-    "Yarı iletken devre elemanları; diod",
-    "Transistörler",
-    "İşlemsel Kuvvetlendirici, Sayısal Elektronik",
-    "Elektromekaniğin prensipleri, yasalar ve Transformatörler",
-    "Elektrik makinalarına giriş; dönen elektrik makinaları",
-    "Elektrik makinalarına giriş; dönen elektrik makinaları (devam), Elektrik Sistemlerinde Güvenlik"
-   ],
-   "kod": "UCK2103"
-  },
-  {
-   "id": "ucak-muhendisligi-malzeme-bilimi",
-   "ad": "Malzeme Bilimi",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Ders tanıtımı",
-    "Standart tanıtımı-malzeme özellikleri",
-    "Atom yapısı ve bağlar",
-    "Kristal yapısı",
-    "Katılaşma ve kristal yapı kusurları",
-    "Mukavemetlenme mekanizmaları",
-    "Deformasyon sertleşmesi dislokasyon etkileşimleri",
-    "Difüzyon",
-    "Çekme deneyi",
-    "Tahribatlı muayeneler",
-    "Tahribatlı muayeneler",
-    "Metalografi ve spektral analiz",
-    "Faz Diyagramları",
-    "Faz Diyagramları"
-   ],
-   "kod": "UCK2104"
-  },
-  {
-   "id": "ucak-muhendisligi-muhendislik-matematigi",
-   "ad": "Mühendislik Matematiği",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Lineer denklem sistemleri",
-    "Gauss Jordan eliminasyon yöntemi",
-    "Matrisler, Matrislerde işlemler",
-    "Matrisin basamak (eşolon) formu",
-    "Matrisin rankı",
-    "Matrisin rankı ile lineer denklem sistemlerinin irdelenmesi",
-    "Matrisin tersi, Matrislerin özel türleri",
-    "Determinant",
-    "Determinantın kofaktör yöntemi ile hesaplanması",
-    "Determinantın özellikleri",
-    "Ek matris",
-    "Lineer denklem sistemleri ile determinantın ilişkisi",
-    "Kramer kuralı",
-    "Determinantın uygulamaları"
-   ],
-   "kod": "UCK2105"
-  },
-  {
-   "id": "ucak-muhendisligi-is-sagligi-ve-guvenligi-2",
-   "ad": "İş Sağlığı ve Güvenliği II",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Ders Planı ve Giriş, Sağlık ve Güvenlik İşaretleri",
-    "Kişisel Koruyucu Donanımlar ve Kullanımı, Çalışma Ortamı ve Sağlık Gözetimi ile Kontrolleri",
-    "İş Yerinde Temizlik, Düzen ve Hijyen",
-    "Parlama, Patlama, Yangın ve Yangından Korunma",
-    "Elle Kaldırma ve Taşıma, Yüksekte Çalışmada İSG kuralları",
-    "Yükleme, Boşaltma, İstifleme ve Depolamada İSG kuralları",
-    "İş Yeri Bina ve Eklentilerinde, Kapalı ve Dar Alanlarda İSG kuralları",
-    "Elektrikli Aletlerle Çalışmada ve Kaynak İşlerinde İSG kuralları",
-    "Ekranlı Araçlarla Çalışmada ve Bakım Onarımda İSG kuralları",
-    "Atık Yönetimi, Motorlu Araçlarda İSG kuralları",
-    "Acil Durumlar ve Acil Durum Planının Hazırlanması",
-    "Çalışan Temsilcisinin Görevlendirilmesi, İSG Eğitimlerinin Belgelendirilmesi",
-    "İSG Yönetim Sistemleri",
-    "Uçak Mühendisliğinde Örnek İSG uygulamaları"
-   ],
-   "kod": "UCK2201"
-  },
-  {
-   "id": "ucak-muhendisligi-numerical-methods",
-   "ad": "Numerıcal Methods",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, Sayısal İşlemlerde Hatalar",
-    "Grafik Yöntemler, İkiye Bölme Yöntemi, Yanlış Konum Yöntemi",
-    "Basit Sabit Nokta İterasyonu, Newton-Raphson Yöntemi, Secant Yöntemi",
-    "En Küçük Kareler Yöntemi",
-    "Newton’s Divided-Difference Interpolating Polynomials Yöntemi",
-    "Lagrange İnterpolasyon Polinomları",
-    "Spline İnterpolasyonu",
-    "İntegral için Yamuk Kuralı",
-    "Simpson'ın İntegral Kuralları",
-    "Euler'in Yöntemleri",
-    "Heun Yöntemi, Orta Nokta Yöntemi",
-    "Runge-Kutta Yöntemleri",
-    "Denklem Sistemleri için Sayısal Çözümler",
-    "Uyarlanabilir Runge-Kutta Yöntemleri"
-   ],
-   "kod": "UCK2202"
-  },
-  {
-   "id": "ucak-muhendisligi-akiskanlar-mekanigi-fluid-mechanics",
-   "ad": "Akışkanlar Mekaniği / Fluıd Mechanics",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "TEMEL TANIM VE KAVRAMLAR: Bazı akış karakteristikleri, boyutlar, boyutsal benzerlik, birimler",
-    "BASINÇ VE BASINÇ ÖLÇÜMÜ: Bir noktadaki basınç, basınç alanı için temel denklem",
-    "Düzlem yüzeylere etkiyen hidrostatik kuvvet ve etki noktası",
-    "Düzlem yüzeylere etkiyen hidrostatik kuvvet ve etki noktası ile ilgili uygulamalar",
-    "Eğri yüzeylere etkiyen hidrostatik kuvvet ve etki noktası. Bernoulli denklemi, Enerji denklemi",
-    "Eğri yüzeylere etkiyen hidrostatik kuvvet ve etki noktası ile ilgili uygulamalar",
-    "Yüzen ve dalmış cisimlere etkiyen kaldırma kuvveti ve etki noktası",
-    "Yüzen cisimlerin kararlılığı",
-    "Kaldırma kuvveti ve yüzen cisimlerin kararlılığı ile ilgili uygulamalar",
-    "Rijit-cisim hareketi yapan bir akışkan da basınç değişimi",
-    "Rijit-cisim hareketi yapan akışkanlarda öteleme hareketi",
-    "Rijit-cisim hareketi yapan akışkanlarda öteleme hareketi ile ilgili uygulamalar",
-    "Rijit-cisim hareketi yapan akışkanlarda dönme hareketi ve vorteks oluşumu ve ilgili uygulamalar"
-   ],
-   "kod": "UCK2203"
-  },
-  {
-   "id": "ucak-muhendisligi-hava-uzay-malzemeleri",
-   "ad": "Hava/Uzay Malzemeleri",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Hava-Uzay malzemelerine giriş",
-    "Hava-Uzay uygulamaları için metal alasımlar",
-    "Metal sekillendirme",
-    "Hava-Uzay uygulamaları için kompozit malzemeler",
-    "Kompozitlerin üretim yöntemleri",
-    "Akıllı malzemeler",
-    "Nano malzemeler",
-    "Nano malzemeler (devamı)",
-    "Hava-Uzay uygulamaları için yüksek sıcaklığa dayanıklı malzemeler",
-    "Korozyon, asınma ve erozyon",
-    "Kırılma mekaniği ve hasar",
-    "Kırılma mekaniği ve hasar (devamı)",
-    "Yorulma",
-    "Tahribatsız muayene yöntemleri"
-   ],
-   "kod": "UCK2204"
-  },
-  {
-   "id": "ucak-muhendisligi-aerodinamik-1-aerodynamics",
-   "ad": "Aerodinamik-I/Aerodynamics I",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Aerodinamik kuvvet ve momentler. Basınç merkezi",
-    "Boyut analizi, akım benzerliği, akım türleri",
-    "Akış modelleri, kütle ve lineer momentumun korunumu, 2 boyutlu cisme etki eden sürükleme ve taşıma kuvvetleri",
-    "Materyal türev cinsinden korunum denklemleri, yörünge, akım çizgisi, çıkış çizgisi",
-    "Akım fonksiyonu, hız potansiyeli, sürtünmesiz, sıkıştırılamaz akımın temelleri",
-    "Bernoulli denklemi, Pitot tübü",
-    "Laplace denklemi, üniform akım, kaynak akımı, duble akımı, daire etrafındaki akış",
-    "Vorteks akımı, Daire etrafındaki sirkülasyonlu akım, Kutta Joukowski teoremi",
-    "Kanat profili etrafındaki sıkıştırılamaz akım, Kutta şartı, Kelvin sirkülasyon teoremi",
-    "İnce profil teorisi, simetrik ve kamburluklu profiller",
-    "Sonlu kanat etrafındaki sıkıştırılamaz akış, indüklenmiş sürükleme, vorteks flamenti",
-    "Panel yöntemleri",
-    "Taşıyıcı çizgi teorisi, eliptik taşıma dağılımı",
-    "Genel taşıma dağılımı, açıklık oranı etkisi"
-   ],
-   "kod": "UCK3101"
-  },
-  {
-   "id": "ucak-muhendisligi-makine-elemanlari",
-   "ad": "Makine Elemanları",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Mekanik tasarım, Tasarım faktörleri, Emniyet katsayısı, Gerilme ve gerinim",
-    "Mekanik tasarım, Tasarım faktörleri, Emniyet katsayısı, Gerilme ve gerinim",
-    "Durağan yükleme ve statik hasar teorileri, Değişken yükleme ve yorulma",
-    "Vidalar ve bağlantı elemanları",
-    "Dişli çarklar-genel, Dişli çarkların tasarımı",
-    "Dişli çarklar-genel, Dişli çarklaryn tasarımı",
-    "Yuvarlanmalı yataklar",
-    "Yağlama ve kılavuz yataklar",
-    "Kaynak ve yapıştırma bağlantıları",
-    "Mekanik yaylar",
-    "Kavramalar ve frenler",
-    "Kaplinler",
-    "Bükülebilir makine elemanları",
-    "Miller ve akslar"
-   ],
-   "kod": "UCK3102"
-  },
-  {
-   "id": "ucak-muhendisligi-elestirel-dusunme",
-   "ad": "Eleştirel Düşünme",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kimliğimiz Üzerinde Etkisi Olan Unsurlar ve Eleştirel Düşünme",
-    "Gerçeklik Nedir? Bilmek Ne Anlama Gelir?",
-    "Görüşlerin Sağlamlığı ve Kanıt",
-    "Düşünme Hataları",
-    "Yöntemsel Hatalar",
-    "İfade Hataları",
-    "Hatalar Dizisi",
-    "Doğru Düşünmek için Yapılacaklar",
-    "Eleştirel Düşünme Kavramlarına Dayalı Sokratik Sorular",
-    "Sokratik Sorgulama Metinleri",
-    "Öncüllerin Değerlendirilmesi: Kendinde-Kanıt, Tutarlılık ve Dolaylı Kanıtı",
-    "Sokratik Sorgulama Teknikleri",
-    "Öğretim, Düşünme ve Öğrenmede Soruların Önemi",
-    "Genel Değerlendirme"
-   ],
-   "kod": "UCK3201"
-  },
-  {
-   "id": "ucak-muhendisligi-aerodinamik-2-aerodynamics-2",
-   "ad": "Aerodinamik-II/Aerodynamics II",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş; Termodinamik hatırlatma; Sıkıştırılabilirlik tarifi, Temel Denklemler",
-    "Normal Şok",
-    "Normal Şok",
-    "Eğik Şok",
-    "Genişleme Dalgalan",
-    "Genişleme Dalgalan",
-    "Lüle, Düfüzör, Rüzgar Tüneli",
-    "Nozzle, diffuzor, wind tunnel",
-    "Lineer teori ile profil üzerinde ses altı sıkıştırılabilir akışlar",
-    "Lineer teori ile profil üzerinde ses altı sıkıştırılabilir akışlar",
-    "Lineerleştirilmiş Ses üstü Akış",
-    "Linear theory for supersonic compressible flows",
-    "Sıkıştırılabilir akışlar için sayısal yöntemler",
-    "Hipersonik akış"
-   ],
-   "kod": "UCK3202"
-  },
-  {
-   "id": "ucak-muhendisligi-academic-oral-presentation-skills",
-   "ad": "Academic Oral Presentation Skills",
-   "sinif": 4,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, ders amaçlarının açıklanması ve ders planlama",
-    "Yazım araçları ve kullanma yöntemleri",
-    "Kaynak tarama yöntemleri",
-    "Referans yönetim araçları",
-    "Araştırma konusu belirme, soru sorma, hipotez geliştirme",
-    "Makale İnceleme, okuma ve not alma teknikleri",
-    "Makale İnceleme, okuma ve not alma teknikleri",
-    "Sözel ve görsel sunum teknikleri",
-    "Çalışma planlama, sözel ve görsel sunum",
-    "Çalışma planlama, sözel ve görsel sunum",
-    "Çalışma planlama, sözel ve görsel sunum",
-    "Çalışma planlama, sözel ve görsel sunum",
-    "Çalışma planlama, sözel ve görsel sunum",
-    "Genel Değerlendirme"
-   ],
-   "kod": "UCK4201"
+   "kod": "UCK2101"
   }
  ]
 }

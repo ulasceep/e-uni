@@ -1,6 +1,6 @@
 {
  "bolum": "endustri",
- "okulSayisi": 35,
+ "okulSayisi": 36,
  "kaynaklar": [
   {
    "universite": "Alanya Alaaddin Keykubat Üniversitesi",
@@ -81,6 +81,11 @@
    "universite": "İstanbul Ticaret Üniversitesi",
    "program": "Endüstri Mühendisliği Lisans %30(İngilizce)",
    "kaynak": "https://obs.ticaret.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=545"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Endüstri Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1510"
   },
   {
    "universite": "Kahramanmaraş İstiklal Üniversitesi",
@@ -181,31 +186,31 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 31
+   "okul": 32
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 30
+   "okul": 31
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 30
+   "okul": 31
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 30
+   "okul": 31
   },
   {
    "ortak": "matematik-2",
-   "okul": 29
+   "okul": 30
   },
   {
    "ortak": "matematik-1",
-   "okul": 28
+   "okul": 29
   },
   {
    "ortak": "fizik-1",
-   "okul": 26
+   "okul": 27
   },
   {
    "ortak": "lineer-cebir",
@@ -216,23 +221,23 @@
    "ad": "Genel Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 27,
+   "okul": 28,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Genel bilgilendirme, Maddenin özellikleri ve ölçümü",
-    "Madde ve Ölçüm",
-    "Atomlar, Moleküller ve İyonlar,Atomun yapısı",
-    "Atomların elektronik yapısı",
-    "Periyodik Çizelge",
-    "Kimyasal Bağlar ve etkileşimler",
-    "Kimyasal Bağlar II: Kimyasal bağ teorisi",
-    "Mol kavramı ve kimyasal yasalar",
-    "Kimyasal Tepkimeler ve Hesaplamalar",
-    "Kimyasal tepkimeler ve stokiyometri",
-    "Gazlar",
-    "Çözeltiler ve Molarite",
-    "Termokimya",
-    "Genel Değerlendirmeler"
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
    ],
    "kod": "END1101"
   },
@@ -316,7 +321,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 24,
+   "okul": 25,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Genel Bilgiler ve Yük Dağılımları",
@@ -489,8 +494,8 @@
    "ad": "Ekonomi",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.88,
+   "okul": 9,
+   "zorunluOrani": 0.89,
    "konuBasliklari": [
     "İktisada giriş, ödünleşmeler, iktisadi modeller, pozitif ve normatif ifadeler",
     "Arz ve talep modeli, arz ve talep fonksiyonları, arz ve talep eğrileri, piyasa dengesi",
@@ -510,11 +515,36 @@
    "kod": "END2105"
   },
   {
+   "id": "endustri-muhendislik-mekanigi",
+   "ad": "Mühendislik Mekaniği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Statiğin ilkeleri, kuvvet vektörleri",
+    "Serbest cisim diyagramı, moment, Varignon teoremi, kuvvet çifti",
+    "Düzlem kuvvetler, kuvvetler sisteminde bileşke, denge denklemleri",
+    "Rijit cismin dengesi",
+    "Mesnetler ve bağ kuvvetleri",
+    "Ağırlık merkezi, Pappus-Guldinus teoremleri",
+    "Sürtünme",
+    "Dinamiğin temelleri, noktasal cismin kinematiğine giriş",
+    "Noktasal cismin kinematiği: Düzlemde hareket",
+    "Noktasal cismin kinematiği: Uzayda hareket",
+    "Noktasal cismin kinetiği",
+    "İş ve enerji",
+    "İmpals ve momentum",
+    "İmpals-momentum(Devam) ve çarpışma"
+   ],
+   "kod": "END2106"
+  },
+  {
    "id": "yoneylem-1",
    "ad": "Yöneylem Araştırması I",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 29,
+   "okul": 30,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Yöneylem Araştırmasına Giriş, Temel Kavramlar, Doğrusal Programlamaya Giriş",
@@ -664,7 +694,7 @@
    "ad": "İstatistik",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 13,
+   "okul": 14,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İstatistik ve Temel Kavramlar",
@@ -911,7 +941,7 @@
    "ad": "Mühendislik Ekonomisi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 31,
+   "okul": 32,
    "zorunluOrani": 0.97,
    "konuBasliklari": [
     "Derse Giriş ve Temel Kavramlar",
@@ -986,7 +1016,7 @@
    "ad": "Üretim Planlama ve Kontrol I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 22,
+   "okul": 23,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Üretim ve hizmet sistemlerine giriş",
@@ -1057,6 +1087,31 @@
    "kod": "END3106"
   },
   {
+   "id": "endustri-is-hukuku",
+   "ad": "İş Hukuku",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 11,
+   "zorunluOrani": 0.45,
+   "konuBasliklari": [
+    "Hukukun temel kavram ve ilkeleri",
+    "Hukukun dalları",
+    "Hukukun kaynakları",
+    "İş hukukunun özellikleri, bireysel iş hukuku, toplu iş hukuku",
+    "İş hukukunun temel kavramları (işçi, işveren, işveren vekili)",
+    "İşyeri, İş Kanunu’nun uygulama alanı, stajyer",
+    "İşverenin borçları",
+    "İş sağlığı ve güvenliği",
+    "İş sağlığı ve güvenliği (2)",
+    "Ücret",
+    "İşçinin borçları",
+    "Esnek çalışma biçimleri",
+    "İş sözleşmesinin sona ermesi ve iş güvencesi",
+    "Kıdem tazminatı"
+   ],
+   "kod": "END3107"
+  },
+  {
    "id": "endustri-veritabani-yonetim-sistemleri-1",
    "ad": "Veri Tabanı Yönetimi",
    "sinif": 3,
@@ -1079,7 +1134,7 @@
     "Eş Zamanlılık Kontrolü ve Kilitleme Mekanizmaları",
     "Yeni Teknolojiler ve Yeni Uygulamalar"
    ],
-   "kod": "END3107"
+   "kod": "END3108"
   },
   {
    "id": "endustri-finansal-yonetim",
@@ -1103,7 +1158,7 @@
     "Uluslararası finansal yönetim",
     "Finansal performans ölçümü"
    ],
-   "kod": "END3108"
+   "kod": "END3109"
   },
   {
    "id": "endustri-teknoloji-yonetimi",
@@ -1128,7 +1183,7 @@
     "Aşama-Geçit-Değer Analizi",
     "Öğrenci sunumları"
    ],
-   "kod": "END3109"
+   "kod": "END3110"
   },
   {
    "id": "endustri-yapay-zeka",
@@ -1153,7 +1208,32 @@
     "Biyolojik modelden yapay modele, ileri beslemeli ağ yapısı",
     "Veri gizliliği, algoritmik şeffaflık ve açıklanabilir YZ (XAI)"
    ],
-   "kod": "END3110"
+   "kod": "END3111"
+  },
+  {
+   "id": "endustri-kalite-muhendisligi",
+   "ad": "Kalite Mühendisliği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Kalitenin tanımı, temel kavramlar, kalite karakteristikleri",
+    "Kalite kontrolünün tarihçesi ve gelişimi",
+    "Kalite maliyetleri, kalite kayıp fonksiyonu, kalite ve üretkenlik arasındaki ilişki",
+    "Kalite kontrolünde istatistiksel esaslar",
+    "Kalite geliştirme araçları",
+    "Kalite kontrol ve iyileştirme için problem çözme yöntemleri",
+    "Değişkenler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması- uygulama I",
+    "Değişkenler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması- uygulama II",
+    "Değişkenler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması- uygulama III",
+    "Özellikler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması I",
+    "Özellikler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması II",
+    "Proses yeterliliği analizi",
+    "Kabul Örneklemesi, Kafile ve Örneklem Seçimi, Örnekleme Planları, İşletim Karakteristik Eğrisi",
+    "Yaratıcı problem çözme, Minitab uygulamaları"
+   ],
+   "kod": "END3112"
   },
   {
    "id": "endustri-insan-kaynaklari-yonetimi",
@@ -1206,6 +1286,31 @@
    "kod": "END3202"
   },
   {
+   "id": "endustri-yonetim-ve-organizasyon",
+   "ad": "Yönetim ve Organizasyon",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 13,
+   "zorunluOrani": 0.54,
+   "konuBasliklari": [
+    "Yönetim ve Organizasyona Giriş: Temel Kavramlar",
+    "Yönetim Teorileri ve Evrimi",
+    "Yönetim Fonksiyonları: Planlama, Örgütleme, Yönlendirme ve Kontrol",
+    "Organizasyon Yapıları ve Tasarım İlkeleri",
+    "Liderlik ve Motivasyon Teorileri",
+    "Karar Alma Süreçleri ve Stratejik Yönetim",
+    "Kurumsal Kültür ve Etik Yönetimi",
+    "Değişim Yönetimi ve Örgütsel Gelişim",
+    "İletişim ve Takım Çalışması",
+    "Çatışma Yönetimi ve Problem Çözme Teknikleri",
+    "Yenilikçilik ve Girişimcilik Yönetimi",
+    "Küresel Yönetim ve Uluslararası İşletmeler",
+    "Uygulamalı Vaka Analizleri ve Proje Sunumları",
+    "Genel Değerlendirme ve Dönem Sonu Kapanışı"
+   ],
+   "kod": "END3203"
+  },
+  {
    "id": "endustri-yonetim-bilisim-sistemleri",
    "ad": "Yönetim Bilişim Sistemleri",
    "sinif": 3,
@@ -1227,31 +1332,6 @@
     "Bilgi Sistemleri Güvenliği",
     "Operasyonel Mükemmelliğe Ulaşma",
     "Genel Tekrar ve Soru Çözümü"
-   ],
-   "kod": "END3203"
-  },
-  {
-   "id": "endustri-yonetim-ve-organizasyon",
-   "ad": "Yönetim ve Organizasyon",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 12,
-   "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Yönetim ve Organizasyona Giriş: Temel Kavramlar",
-    "Yönetim Teorileri ve Evrimi",
-    "Yönetim Fonksiyonları: Planlama, Örgütleme, Yönlendirme ve Kontrol",
-    "Organizasyon Yapıları ve Tasarım İlkeleri",
-    "Liderlik ve Motivasyon Teorileri",
-    "Karar Alma Süreçleri ve Stratejik Yönetim",
-    "Kurumsal Kültür ve Etik Yönetimi",
-    "Değişim Yönetimi ve Örgütsel Gelişim",
-    "İletişim ve Takım Çalışması",
-    "Çatışma Yönetimi ve Problem Çözme Teknikleri",
-    "Yenilikçilik ve Girişimcilik Yönetimi",
-    "Küresel Yönetim ve Uluslararası İşletmeler",
-    "Uygulamalı Vaka Analizleri ve Proje Sunumları",
-    "Genel Değerlendirme ve Dönem Sonu Kapanışı"
    ],
    "kod": "END3204"
   },
@@ -1331,31 +1411,6 @@
    "kod": "END3207"
   },
   {
-   "id": "endustri-is-hukuku",
-   "ad": "İş Hukuku",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 10,
-   "zorunluOrani": 0.4,
-   "konuBasliklari": [
-    "Hukukun temel kavram ve ilkeleri",
-    "Hukukun dalları",
-    "Hukukun kaynakları",
-    "İş hukukunun özellikleri, bireysel iş hukuku, toplu iş hukuku",
-    "İş hukukunun temel kavramları (işçi, işveren, işveren vekili)",
-    "İşyeri, İş Kanunu’nun uygulama alanı, stajyer",
-    "İşverenin borçları",
-    "İş sağlığı ve güvenliği",
-    "İş sağlığı ve güvenliği (2)",
-    "Ücret",
-    "İşçinin borçları",
-    "Esnek çalışma biçimleri",
-    "İş sözleşmesinin sona ermesi ve iş güvencesi",
-    "Kıdem tazminatı"
-   ],
-   "kod": "END3208"
-  },
-  {
    "id": "endustri-uretim-planlama-ve-kontrol-2",
    "ad": "Üretim Planlama ve Kontrol II",
    "sinif": 3,
@@ -1378,7 +1433,7 @@
     "Montaj Hattı Dengeleme",
     "Genel Değerlendirme"
    ],
-   "kod": "END3209"
+   "kod": "END3208"
   },
   {
    "id": "endustri-girisimcilik-1",
@@ -1402,6 +1457,31 @@
     "Küçük İşletmelerin Finansman Yapısı, Sorunları ve Finansman Teknikleri",
     "Türkiye'de Küçük İşletmelerin Sorunları ve Çözüm Yolları",
     "Genel Değerlendirme"
+   ],
+   "kod": "END3209"
+  },
+  {
+   "id": "endustri-sistem-simulasyonu",
+   "ad": "Sistem Simülasyonu",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sistem Simulasyonuna Giriş",
+    "Temel Simulasyon Örnekleri I",
+    "Temel Simulasyon Örnekleri II",
+    "Simulasyonda İstatistiksel Modeller I",
+    "Simülasyonda İstatistiksel Modeller II",
+    "Olasılık dağılımlarından karışık örnekler ve genel tekrar",
+    "Simulasyonda Rassallğın Modellenmesi",
+    "Girdi Analizi I",
+    "Girdi Analizi II",
+    "Dağılımlara iyi uyum testleri",
+    "Rassal Sayı ve Rassal Değer Üretimi",
+    "Temel Simulasyon Örnekleri III",
+    "Temel Simulasyon Örnekleri IV",
+    "Simulasyonun yineleme sayısının belirlenmesi"
    ],
    "kod": "END3210"
   },
@@ -1505,31 +1585,6 @@
    "kod": "END3214"
   },
   {
-   "id": "endustri-sistem-simulasyonu",
-   "ad": "Sistem Simülasyonu",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Sistem Simulasyonuna Giriş",
-    "Temel Simulasyon Örnekleri I",
-    "Temel Simulasyon Örnekleri II",
-    "Simulasyonda İstatistiksel Modeller I",
-    "Simülasyonda İstatistiksel Modeller II",
-    "Olasılık dağılımlarından karışık örnekler ve genel tekrar",
-    "Simulasyonda Rassallğın Modellenmesi",
-    "Girdi Analizi I",
-    "Girdi Analizi II",
-    "Dağılımlara iyi uyum testleri",
-    "Rassal Sayı ve Rassal Değer Üretimi",
-    "Temel Simulasyon Örnekleri III",
-    "Temel Simulasyon Örnekleri IV",
-    "Simulasyonun yineleme sayısının belirlenmesi"
-   ],
-   "kod": "END3215"
-  },
-  {
    "id": "endustri-kalite-kontrol",
    "ad": "Kalite Kontrol",
    "sinif": 3,
@@ -1552,7 +1607,7 @@
     "Ölçüm sistemlerinin analizi (MSA)",
     "Genel Değerlendirme"
    ],
-   "kod": "END3216"
+   "kod": "END3215"
   },
   {
    "id": "endustri-verimlilik-yonetimi",
@@ -1577,7 +1632,7 @@
     "Sigma, Yalın Üretim, Tam Zamanında Üretim, TKY",
     "Ödev Sunumları"
    ],
-   "kod": "END3217"
+   "kod": "END3216"
   },
   {
    "id": "endustri-yoneylem-arastirmasi-3",
@@ -1602,7 +1657,7 @@
     "Sürekli Zaman Markov Zincirleri-I",
     "Sürekli Zaman Markov Zincirleri-II"
    ],
-   "kod": "END3218"
+   "kod": "END3217"
   },
   {
    "id": "endustri-deney-tasarimi",
@@ -1627,7 +1682,7 @@
     "Problem çözme-Minitab uygulamaları I",
     "Problem çözme-Minitab uygulamaları II"
    ],
-   "kod": "END3219"
+   "kod": "END3218"
   },
   {
    "id": "endustri-makine-ogrenmesi",
@@ -1652,7 +1707,7 @@
     "Pekiştirmeli Öğrenme ve Q-Öğrenme",
     "Proje Sunumları ve Genel Tekrar"
    ],
-   "kod": "END3220"
+   "kod": "END3219"
   },
   {
    "id": "endustri-karar-analizi",
@@ -1677,7 +1732,7 @@
     "Bilgisayar Uygulamaları",
     "Bilgisayar Uygulamaları"
    ],
-   "kod": "END3221"
+   "kod": "END3220"
   },
   {
    "id": "endustri-kalite-planlama-ve-kontrol",
@@ -1702,7 +1757,7 @@
     "Yeniden Yapılanma, Kıyaslama",
     "Kalite Yönetimi Alanında Seçilmiş Diğer Konular"
    ],
-   "kod": "END3222"
+   "kod": "END3221"
   },
   {
    "id": "endustri-simulasyon",
@@ -1727,7 +1782,7 @@
     "Benzetim uygulamaları - arena’da modellemede ileri konular-ıı",
     "Projeler"
    ],
-   "kod": "END3223"
+   "kod": "END3222"
   },
   {
    "id": "endustri-yalin-uretim",

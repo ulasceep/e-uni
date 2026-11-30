@@ -1,6 +1,6 @@
 {
  "bolum": "metalurji-ve-malzeme-muhendisligi",
- "okulSayisi": 21,
+ "okulSayisi": 22,
  "kaynaklar": [
   {
    "universite": "Adıyaman Üniversitesi",
@@ -36,6 +36,11 @@
    "universite": "İstanbul Gedik Üniversitesi",
    "program": "Metalurji ve Malzeme Mühendisliği",
    "kaynak": "https://obs.gedik.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=63"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Metalurji ve Malzeme Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1489"
   },
   {
    "universite": "Karabük Üniversitesi",
@@ -111,38 +116,38 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 21
+   "okul": 22
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 19
+   "okul": 20
   },
   {
    "ortak": "matematik-1",
-   "okul": 19
+   "okul": 20
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 19
+   "okul": 20
   },
   {
    "ortak": "matematik-2",
-   "okul": 19
+   "okul": 20
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 19
+   "okul": 20
   },
   {
    "ortak": "fizik-1",
-   "okul": 17
+   "okul": 18
   },
   {
    "id": "metalurji-ve-malzeme-muhendisligi-genel-kimya-1",
    "ad": "Genel Kimya I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 20,
+   "okul": 21,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimyaya Giriş - Maddenin Özellikleri",
@@ -192,7 +197,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 18,
+   "okul": 19,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Genel Bilgiler ve Yük Dağılımları",
@@ -211,6 +216,31 @@
     "Elektromanyetik Etkilenme"
    ],
    "kod": "MTL1201"
+  },
+  {
+   "id": "metalurji-ve-malzeme-muhendisligi-teknik-resim-1",
+   "ad": "Teknik Resim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 12,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Teknik resmin tanımı, amacı ve önemi, çizim araç ve gereçlerinin tanımı",
+    "Geometrik çizimler-Standartlar",
+    "İzdüşüm yöntemleri ve görünüş çıkarma",
+    "Tasarım Programları",
+    "Perspektif resimler, paket program alım menülerinin tanımı",
+    "Basit geometrik çizimler",
+    "Ölçülendirme ve ölçekler",
+    "Ölçülendirme ve komutları ve uygulamaları",
+    "Kesit görünüşler",
+    "Kesit alma, tarama ve kesit düzenleme komut ve uygulamaları",
+    "Bilgisayar ortamında görünüş alma ve düzenleme",
+    "Uygulama",
+    "Application",
+    "Bilgisayar ortamında kesit resimlerinin oluşturulması ve düzenlenmes"
+   ],
+   "kod": "MTL1202"
   },
   {
    "id": "metalurji-ve-malzeme-muhendisligi-fizikokimya",
@@ -234,31 +264,6 @@
     "Termodinamiğin Üçüncüi Yasası",
     "Serbest Helmholtz Enerjisi",
     "Serbest Gibbs enerjisi"
-   ],
-   "kod": "MTL1202"
-  },
-  {
-   "id": "metalurji-ve-malzeme-muhendisligi-teknik-resim-1",
-   "ad": "Teknik Resim",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 11,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Teknik resmin tanımı, amacı ve önemi, çizim araç ve gereçlerinin tanımı",
-    "Geometrik çizimler-Standartlar",
-    "İzdüşüm yöntemleri ve görünüş çıkarma",
-    "Tasarım Programları",
-    "Perspektif resimler, paket program alım menülerinin tanımı",
-    "Basit geometrik çizimler",
-    "Ölçülendirme ve ölçekler",
-    "Ölçülendirme ve komutları ve uygulamaları",
-    "Kesit görünüşler",
-    "Kesit alma, tarama ve kesit düzenleme komut ve uygulamaları",
-    "Bilgisayar ortamında görünüş alma ve düzenleme",
-    "Uygulama",
-    "Application",
-    "Bilgisayar ortamında kesit resimlerinin oluşturulması ve düzenlenmes"
    ],
    "kod": "MTL1203"
   },
@@ -337,6 +342,31 @@
    "kod": "MTL1206"
   },
   {
+   "id": "metalurji-ve-malzeme-muhendisligi-analitik-kimya",
+   "ad": "Analitik Kimya",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kantitatif Analiz Basamakları",
+    "Çözeltilerin konsantrasyonlarını ifade etme metotları",
+    "Kimyasal analizlerde hata",
+    "Analiz verilerinin hesaplanmasında istatistik uygulamalar",
+    "Gravimetrik analiz yöntemleri",
+    "Titrimetrik analiz yöntemleri",
+    "Sulu çözelti kimyası",
+    "İyonik dengelere elektrolitlerin etkisi",
+    "Denge hesaplarının kompleks sistemlere uygulanması",
+    "Nötralizasyon titrasyonlarının teorisi",
+    "Kompleks asit baz sistemlerin titrasyon eğrileri",
+    "Kompleks oluşum titrasyonları",
+    "Çökelme titrasyonları",
+    "Tüm konuların gözden geçirilmesi"
+   ],
+   "kod": "MTL1207"
+  },
+  {
    "id": "metalurji-ve-malzeme-muhendisligi-statik-mukavemet",
    "ad": "Statik-Mukavemet",
    "sinif": 1,
@@ -358,30 +388,6 @@
     "Kuvvet-moment diyagramları, ağırlık merkezi kavramı, atalet momenti",
     "Mukavemet Hipotezleri",
     "Denge Şartları ve Denge Denklemleri, Sürtünme ve sürtünme kuvvetleri"
-   ],
-   "kod": "MTL1207"
-  },
-  {
-   "id": "metalurji-ve-malzeme-muhendisligi-analitik-kimya",
-   "ad": "Analitik Kimya",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Analitik Kimyanın Anlamı ve Sınıflandırması",
-    "Analitik İstatistiğe Giriş",
-    "Analitik İstatistiğin uygulamaları",
-    "Gravimetrik Metotlar",
-    "Titrimetrik Metotlar",
-    "Sulu Çözelti Kimyası",
-    "İyonik Denge",
-    "Nötralleştirme Titrasyonu ve Uygulamaları",
-    "Çöktürme Titrasyonu ve Uygulamaları",
-    "Elektrokimyaya Giriş",
-    "Standar Elektrot Potansiyellerinin Uygulamaları",
-    "Ödev",
-    "Genel Tartışma"
    ],
    "kod": "MTL1208"
   },
@@ -539,7 +545,7 @@
    "ad": "Olasılık ve İstatistik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 6,
+   "okul": 7,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Mühendislik metodu, istatistik tanımı, deneysel çalışmalarda istatistiğin rolü",
@@ -859,11 +865,11 @@
    "kod": "MTL3102"
   },
   {
-   "id": "metalurji-ve-malzeme-muhendisligi-kimyasal-metalurji",
+   "id": "metalurji-ve-malzeme-muhendisligi-kimyasal-metalurji-1",
    "ad": "Kimyasal Metalurji",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 14,
+   "okul": 15,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Cevher hazırlama, sınıflandırma ve cevher zenginleştirme",

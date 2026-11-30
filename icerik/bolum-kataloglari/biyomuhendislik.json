@@ -1,11 +1,21 @@
 {
  "bolum": "biyomuhendislik",
- "okulSayisi": 8,
+ "okulSayisi": 10,
  "kaynaklar": [
   {
    "universite": "Bursa Teknik Üniversitesi",
    "program": "Biyomühendislik",
    "kaynak": "https://obs.btu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=6149"
+  },
+  {
+   "universite": "Kafkas Üniversitesi",
+   "program": "Biyomühendislik",
+   "kaynak": "https://obs.kafkas.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=957"
+  },
+  {
+   "universite": "Karamanoğlu Mehmetbey Üniversitesi",
+   "program": "BİYOMÜHENDİSLİK",
+   "kaynak": "https://obs.kmu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=12409"
   },
   {
    "universite": "Konya Gıda ve Tarım Üniversitesi",
@@ -46,38 +56,38 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 7
+   "okul": 9
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 7
+   "okul": 9
   },
   {
    "ortak": "fizik-1",
-   "okul": 5
+   "okul": 7
   },
   {
    "ortak": "matematik-1",
-   "okul": 5
+   "okul": 7
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 5
+   "okul": 7
   },
   {
    "ortak": "matematik-2",
-   "okul": 5
+   "okul": 7
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 5
+   "okul": 7
   },
   {
    "id": "biyomuhendislik-biyomuhendislige-giris",
    "ad": "Biyomühendisliğe Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 7,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Tanışma, öğrencilerin Biyomühendislik Bölümü tercih nedenleri, Biyomühendislik bölümünden beklentileri",
@@ -102,7 +112,7 @@
    "ad": "Genel Kimya I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 6,
+   "okul": 8,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimyanın Temelleri",
@@ -127,7 +137,7 @@
    "ad": "Genel Biyoloji",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 6,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Hücrenin tanımı",
@@ -148,61 +158,11 @@
    "kod": "BYM1103"
   },
   {
-   "id": "biyomuhendislik-genel-matematik-1",
-   "ad": "Genel Matematik I",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kümeler, sayılar, üslü ve köklü çokluklar, 2. Dereceden denklem ve eşitsizlikler",
-    "Doğrunun ve çemberin analitik incelenmesi",
-    "Fonksiyon kavramı, bazı özel fonksiyonlar, fonksiyon grafiklerinin çizimi",
-    "Trigonometrik ve ters trigonometrik fonksiyonlar",
-    "Trigonometrik ve ters trigonometrik fonksiyonlar",
-    "Üstel, logaritmik ,hiperbolik ve ters hiperbolik fonksiyonlar",
-    "Limit, sağ ve sol taraflı limitler, bazı trigonometrik limitler",
-    "Süreklilik, kapalı bir aralıkta sürekli fonksiyonların özellikleri",
-    "Türev kavramı, türev almada genel kurallar, ters fonksiyon",
-    "Logaritmik türev alma, logaritma, üstel, hiperbolik ve ters hiperbolik fonksiyonların türevi",
-    "Parametrik ve kapalı fonksiyonların türevi, yüksek mertebeden türevler",
-    "Türevin geometrik ve fiziksel anlamı, artan ve azalan fonksiyonlar, maksimum ve minimum problemleri",
-    "İkinci türevin geometrik yorumu, türevle ilgili teoremler, L’Hospital kuralı",
-    "Diferensiyel kavramı, eğri çizimleri ve uygulamaları"
-   ],
-   "kod": "BYM1104"
-  },
-  {
-   "id": "biyomuhendislik-genel-fizik-1",
-   "ad": "GENEL FİZİK",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Birimler ve fiziksel niceliklerde ölçüm",
-    "Uygulama 1-Uzunluk ölçümü",
-    "Ve 3. Boyutta hareket",
-    "Uygulama 2-Eğik atış deneyi",
-    "Dairesel hareket ve Newton kanunlarının diğer uygulamaları",
-    "İş ve kinetik enerji, Uygulama 3- Eğik düzlemde sürtünme katsayısının bulunması",
-    "Potansiyel Enerji",
-    "Doğrusal momentum, anlık itme ve çarpışmalar",
-    "Katı cismin sabit bir eksen üzerindeki dönme hareketinin dinamiği, Uygulama 4- Atwood makarası",
-    "Yuvarlanma hareketi ve açısal momentum",
-    "Statik denge ve esneklik",
-    "Titreşim hareketi",
-    "Kütle çekimi ve gezegen hareketleri, Uygulama föy teslimi",
-    "Akışkanlar mekaniği (basınç, Pascal ve Arşimet ilkeleri, süreklilik ve Bernoulli denklemleri)"
-   ],
-   "kod": "BYM1105"
-  },
-  {
    "id": "biyomuhendislik-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 5,
+   "okul": 6,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Genel Bilgiler ve Yük Dağılımları",
@@ -223,54 +183,27 @@
    "kod": "BYM1201"
   },
   {
-   "id": "biyomuhendislik-bilgisayar-programlama-1",
-   "ad": "Bilgisayar Programlama",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.75,
-   "konuBasliklari": [
-    "Temel programlama teknikleri ve dilleri",
-    "Algoritmalar ve akış diyagramları",
-    "Girdi-çıktı, açıklamalar, değişkenler, veri tipleri, aritmetik operatörler",
-    "Koşullu operatörler",
-    "Çevrim işlemleri",
-    "İçiçe çevrim işlemleri, mantıksal operatörler",
-    "Koleksiyonlar",
-    "Sınıflar, Erişim belirleyiciler",
-    "Fonksiyonlara Giriş",
-    "Fonksiyonlara parametre olarak koleksiyon verilmesi",
-    "Fonksiyon uygulamaları",
-    "Statik üye elemanlar ve sınıflar",
-    "Veri Görselleştirme-I",
-    "Veri Görselleştirme-II"
-   ],
-   "kod": "BYM1202"
-  },
-  {
    "id": "biyomuhendislik-hucre-biyolojisi",
    "ad": "Hücre Biyolojisi",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Giriş: Tarihçe, hücre tipleri metodlar, mikroskobi, elektron mikroskopları ve preparat hazırlama",
-    "Hücre Dışı: Hücre duvarı, hücre diışı matriks, hücre hücre bağlantı tipleri ve adezyon molekülleri",
-    "Protein taşınımı 1. bölüm: Nukleus zarı, polar ve porlardan proteinlerin geçişi",
-    "Hücre kimyası ve mebran bilgileri",
-    "Protein taşınımı 2. bölüm",
-    "Protein taşınımı 3. bölüm: Proteinlerin ER dan Golgiye yönlenmesi. Vezikülle taşınma mekanizması",
-    "Protein taşınımı 4. bölüm",
-    "Hücre İskeleti 1. bölüm : Aktin filamanlarının düzenlenmesi, aktin-miyozin ve hücre hareketi, kas kasılması",
-    "Hücre İskeleti 2. bölüm : Ara filamanlar,yapılanması ve hücre içi düzenlenmesi. Mikrotübüller. Yapılanması ve",
-    "Hücre içi transport",
-    "Sinyal iletimi 1. bölüm: Sinyal iletim tipleri,molekülleri ve reseptörleri. Hücre içi sinyal ileti yolakları",
-    "Sinyal iletimi 2. bölüm: Hücre içi sinyal ileti yolakları",
-    "Sinyal iletimi 3. bölüm: Sinyal iletimi hücre iskeleti",
-    "Kanser: Kanserin hücrede gelişimi,nedenleri, kanser hücresinin özellikleri, tümör virüsleri, onkogenler"
+    "Hücre Biyolojisine giriş, Hücrelerin genel özellikleri, Hücrelerin orijini ve evrimi",
+    "Hücrenin kimyasal yapısı, Su, Proteinler, Karbohidratlar, Lipitler, Nükleik asitler, Enzimler",
+    "DNA, Kromozomlar ve Kromatin",
+    "Çekirdek , Çekirdek zarı, Nukleusun yapısı, Nükleolus, Mitoz esnasında nukleus",
+    "Ribozomlar, Protein sentezi",
+    "Hücre zar yapısı, lipit tabakaları, zar proteinleri, Zarlarda taşınma, iyon kanalları",
+    "Endoplasmik retikulum, Golgi Kompleksi, Lizozomlar, Hücre içi vesiküler hareket",
+    "Mitokondriler, Oksidatif fosforilizasyonun mekanizması",
+    "Kloroplastlar ve diğer plastitler, Fotosentez, Peroksizomlar",
+    "Hücre yüzeyi ve ekstrasellüler matriks, Bağlantı bölgeleri",
+    "Hücre iskeleti, Aktin filamentlerin yapı ve organizasyonu, Aktin, miyozin ve hücre hareketi",
+    "Hücre iskeleti, Ara filamentler, Mikrotubüller, Mikrotübül motor ve hareketleri"
    ],
-   "kod": "BYM1203"
+   "kod": "BYM1202"
   },
   {
    "id": "biyomuhendislik-genel-kimya-2",
@@ -295,64 +228,64 @@
     "Organik Kimya",
     "Canlılar Kimyası"
    ],
-   "kod": "BYM1204"
+   "kod": "BYM1203"
   },
   {
    "id": "biyomuhendislik-fizikokimya",
-   "ad": "FİZİKOKİMYA",
+   "ad": "Fizikokimya",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 2,
+   "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Fizikokimyada temel kavramlar",
-    "Madde ve özellikleri",
-    "Gazlar ve gaz yasaları",
-    "İdeal gaz denklemi ve van der walls denklemi",
-    "Termodinamik",
-    "Termodinamiğin 1. yasası",
-    "Yasanın işleyişi",
-    "Termodinamiğin 2. yasası Entropi",
-    "Yasanın işleyişi, serbest enerji",
-    "Uygulama",
-    "Termodinamiğin 3. yasası",
-    "Yasanın işleyişi",
-    "Termokimya",
-    "Uygulama"
+    "Fizikokimya tanımı ve genel kavramlar, fizikokimyanın biyomühendislikteki uygulamaları",
+    "Gaz kanunları ve ideal gaz kanunu",
+    "Kinetik gaz kuramı",
+    "İdeal olmayan gaz hali ve gazların sıvılaştırılması",
+    "Gazların çözünürlüğü ve gazların biyomühendislikteki uygulamaları",
+    "Sıvıların özellikleri, Kritik olgu ve faz diyagramları",
+    "Çözeltiler ve özellikleri",
+    "Adsorpsiyon, absorpsiyon, ozmoz kavramları",
+    "Termokimya (sistem ve sistem değişkenleri, termodinamik yasaları)",
+    "Termokimya (Entalpi entropi)",
+    "Termokimya (Gibbs serbest enerji ve uygulamaları)",
+    "Elektrokimya (yükseltgenme-indirgenme, elektrokimyasal hücreler, piller, yakıt pilleri)",
+    "Elektrokimya (Elektrokimya ve termokimya ilişkileri)",
+    "Elektrokimya (Elektrokimya ve termokimya ilişkileri)"
    ],
-   "kod": "BYM1205"
+   "kod": "BYM1204"
   },
   {
-   "id": "biyomuhendislik-genel-matematik-2",
-   "ad": "Genel Matematik II",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
+   "id": "biyomuhendislik-biyokimya-1",
+   "ad": "Biyokimya I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 7,
+   "zorunluOrani": 0.86,
    "konuBasliklari": [
-    "Belirsiz integral kavramı ve uygulamaları",
-    "İntegral alma yöntemleri ve uygulamaları",
-    "Belirli integral kavramı ve uygulamaları",
-    "İntegrallerin türevi ve ortalama değer teoremleri",
-    "Alan hesabı, iki eğri arasında kalan alanın hesabı",
-    "Hacim hesabı, eğri uzunluğu hesabı",
-    "Dönel yüzeylerin alanı, moment ve ağırlık merkezi, bazı limitlerin integral yardımıyla hesabı",
-    "Genelleştirilmiş integraller ve uygulamaları",
-    "Diziler, dizilerin yakınsaklığı Newton yöntemi",
-    "Seriler, pozitif terimli seriler için yakınsaklık testleri",
-    "Alterne seriler, mutlak ve şartlı yakınsaklık",
-    "Kuvvet serileri, Taylor serileri, Fourier serileri",
-    "Çok değişkenli fonksiyonlar, kısmi türevler",
-    "Çok katlı integraller"
+    "Yaşamın Moleküler Anlamı ve Su",
+    "Amino asitler ve pH'ın rolü",
+    "Proteinlerin yapısı",
+    "Globüler proteinler",
+    "Fibroz proteinler",
+    "Enzimler",
+    "Karbonhidratlara giriş",
+    "Karbonhidratlar",
+    "Lipitlere giriş",
+    "Lipitler",
+    "Glikozaminoglikanlar, proteoglikanlar",
+    "Glikoproteinler",
+    "Nükleotidler ve Nükleik Asitler",
+    "Biyomoleküller ve beslenme"
    ],
-   "kod": "BYM1206"
+   "kod": "BYM2101"
   },
   {
    "id": "biyomuhendislik-is-sagligi-ve-guvenligi-1",
    "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 6,
+   "okul": 7,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İş Sağlığı ve Güvenliği Kavramı-Tarihçesi-İlkeleri",
@@ -370,14 +303,39 @@
     "Çalışanların Sağlık Gözetimi ve İSG Kurulu",
     "İSGB - OSGB ve Acil Durum Planları"
    ],
-   "kod": "BYM2101"
+   "kod": "BYM2102"
+  },
+  {
+   "id": "biyomuhendislik-organik-kimya",
+   "ad": "Organik Kimya",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 7,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Organik kimyaya giriş, organik bileşiklerin temel özellikleri",
+    "Atom yapısı, bağlanma, izomerlik",
+    "Organik reaksiyonları anlamak",
+    "Asitler ve bazlar",
+    "Alkanlar",
+    "Alkenler ve alkinler",
+    "Aromatik bileşikler ve stereoizomerlik",
+    "Alkoller, fenoller, tiyoller",
+    "Aldehitler ve ketonlar",
+    "Aminler ve ilgili azot bileşikleri",
+    "Spektroskopi ve yapı tayini",
+    "Karbonhidratlar, lipitler, deterjanlar",
+    "Aminoasitler, peptitler ve proteinler",
+    "Sentetik polimerler"
+   ],
+   "kod": "BYM2103"
   },
   {
    "id": "biyomuhendislik-diferansiyel-denklemler",
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 6,
+   "okul": 7,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, mühendislikte diferensiyel denklemler",
@@ -395,39 +353,14 @@
     "Laplace dönüşümü ile lineer dif. denklem sistemlerinin çözümü",
     "Uygulamalar"
    ],
-   "kod": "BYM2102"
-  },
-  {
-   "id": "biyomuhendislik-organik-kimya",
-   "ad": "Organik Kimya",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Genel Kimyanın Özeti: Elektronlar, Bağlar ve Moleküler Özellikler",
-    "Asitler ve Bazlar",
-    "Alkan ve Zincirli Alkanların Adlandırılması, Fiziksel Özellikleri ve Yapı İzomerisi",
-    "Kimyasal Reaktiflik ve Mekanizmaları",
-    "SN1 ve SN2 Tepkimeleri",
-    "Alkenlerin Yapısı ve E1 ve E2 Tepkimeleri",
-    "Alkenlerin Ek Reaksiyonları",
-    "Alkinlerin Fiziksel Özellikleri, Sentezleri ve Kimyasal Reaksiyonları",
-    "Serbest Radikal Tepkimeler",
-    "Alkol ve Fenoller",
-    "Eterler ve Epoksiler",
-    "Aromatik Bileşikler",
-    "Aldehitler ve Ketonlar",
-    "Karboksilik Asit ve Türevleri"
-   ],
-   "kod": "BYM2103"
+   "kod": "BYM2104"
   },
   {
    "id": "biyomuhendislik-mikrobiyoloji",
    "ad": "Mikrobiyoloji",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 6,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Mikrobiyoloji bilgisinin önemi ve endüstride kullanımı",
@@ -443,14 +376,14 @@
     "Mikrobiyoloji bilgisinin biyoteknolojideki önemi ve dna biyoteknolojisi",
     "Mikroorganizmaların morfolojik, biyokimyasal ve moleküler sınıflandırması"
    ],
-   "kod": "BYM2104"
+   "kod": "BYM2105"
   },
   {
-   "id": "biyomuhendislik-molekuler-biyoloji",
+   "id": "biyomuhendislik-molekuler-biyoloji-1",
    "ad": "Moleküler Biyoloji",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 6,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Genetik materyalin yapısı ve analizi",
@@ -468,90 +401,40 @@
     "Populasyon ve organizmaların gelişimsel genetiği",
     "Evrimsel genetik"
    ],
-   "kod": "BYM2105"
-  },
-  {
-   "id": "biyomuhendislik-temel-mikrobiyoloji",
-   "ad": "Temel Mikrobiyoloji",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Mikrobiyolojinin tanımı ve kapsamı",
-    "Mikrobiyolojinin tarihsel gelişimi",
-    "Taksonomi",
-    "Prokaryot hücre yapıları",
-    "Ökaryot hücre yapıları",
-    "Bakteriler",
-    "Riketsiyalar, Algler, Virüsler",
-    "Küf ve mayalar",
-    "Protozoa",
-    "Mikroorganizmaların tanımlanması",
-    "Mikrobiyal metabolizma",
-    "Mikrobiyal üreme ve üremeye etki eden faktörler",
-    "Mikrobiyal bulaşma kaynakları ve mikroorganizmaların kontrolü",
-    "İmmunoloji ve seroloji"
-   ],
    "kod": "BYM2106"
   },
   {
-   "id": "biyomuhendislik-olasilik-ve-istatistik",
-   "ad": "Olasılık ve İstatistik",
+   "id": "biyomuhendislik-bilgisayar-programlama-1",
+   "ad": "Bilgisayar Programlama",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 1.0,
+   "okul": 5,
+   "zorunluOrani": 0.8,
    "konuBasliklari": [
-    "Kümeler, Kombinatorik Metotlar, Binom Katsayıları",
-    "Örneklem Uzayı, Olay, Bir Olayın Olasılığı, Bazı Olasılık Kuralları",
-    "Koşullu Olasılık, Bağımsız Olaylar, Bayes Teoremi",
-    "Rassal Değişkenler, Kesikli Olasılık Dağılımı",
-    "Sürekli Rassal Değişkenler",
-    "Ortak Dağılımlar",
-    "Marjinal ve Koşullu Dağılımlar",
-    "Bir Rassal Değişkenin Matematiksel Beklentisi, Momentler",
-    "Chebyshev Teoremi, Moment Üreten Fonksiyonlar",
-    "Çarpım Momentleri, Koşullu Beklenti",
-    "Kesikli Düzgün Dağılım, Bernolli Dağılımı, Binom Dağılımı",
-    "Negatif Binom ve Geometrik Dağılımlar, Hipergeometrik Dağılım",
-    "Poisson Dağılımı, Düzgün Dağılım",
-    "Normal Dağılım, Binom Dağılımına Normal Yaklaşım, Poisson Dağılımına Normal Yaklaşım"
+    "Temel programlama teknikleri ve dilleri",
+    "Algoritmalar ve akış diyagramları",
+    "Girdi-çıktı, açıklamalar, değişkenler, veri tipleri, aritmetik operatörler",
+    "Koşullu operatörler",
+    "Çevrim işlemleri",
+    "İçiçe çevrim işlemleri, mantıksal operatörler",
+    "Koleksiyonlar",
+    "Sınıflar, Erişim belirleyiciler",
+    "Fonksiyonlara Giriş",
+    "Fonksiyonlara parametre olarak koleksiyon verilmesi",
+    "Fonksiyon uygulamaları",
+    "Statik üye elemanlar ve sınıflar",
+    "Veri Görselleştirme-I",
+    "Veri Görselleştirme-II"
    ],
    "kod": "BYM2107"
-  },
-  {
-   "id": "biyomuhendislik-biyokimya-1",
-   "ad": "Biyokimya I",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.83,
-   "konuBasliklari": [
-    "Yaşamın Moleküler Anlamı ve Su",
-    "Amino asitler ve pH'ın rolü",
-    "Proteinlerin yapısı",
-    "Globüler proteinler",
-    "Fibroz proteinler",
-    "Enzimler",
-    "Karbonhidratlara giriş",
-    "Karbonhidratlar",
-    "Lipitlere giriş",
-    "Lipitler",
-    "Glikozaminoglikanlar, proteoglikanlar",
-    "Glikoproteinler",
-    "Nükleotidler ve Nükleik Asitler",
-    "Biyomoleküller ve beslenme"
-   ],
-   "kod": "BYM2201"
   },
   {
    "id": "biyomuhendislik-akiskanlar-mekanigi",
    "ad": "Akışkanlar Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.83,
+   "okul": 8,
+   "zorunluOrani": 0.88,
    "konuBasliklari": [
     "Akışkanlar Mekaniğine Giriş",
     "Akışkanlar statiği: Akışkanların özellikleri, statik bir akışkanda basınç",
@@ -567,7 +450,7 @@
     "Pompalar, fanlar, kompresörler",
     "Genel tekrar"
    ],
-   "kod": "BYM2202"
+   "kod": "BYM2201"
   },
   {
    "id": "biyomuhendislik-termodinamik",
@@ -592,14 +475,14 @@
     "Carnot Buzdolabı, Problem Çözme",
     "Buhar Sıkıştırma Çevrimi; Soğutucu Seçimi; Absorpsiyon Soğutma; Isı Pompası; Sıvılaşma Süreçleri"
    ],
-   "kod": "BYM2203"
+   "kod": "BYM2202"
   },
   {
    "id": "biyomuhendislik-is-sagligi-ve-guvenligi-2",
    "ad": "İş Sağlığı ve Güvenliği II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İş Kazaları ve Korunma",
@@ -617,14 +500,14 @@
     "İş Sağlığı ve Güvenliği Yönetim Sistemleri",
     "İSG Hizmetlerinde Denetim ve Güvenlik Kültürü"
    ],
-   "kod": "BYM2204"
+   "kod": "BYM2203"
   },
   {
    "id": "biyomuhendislik-biyokimya-2",
    "ad": "Biyokimya II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Metabolizmaya giriş",
@@ -640,7 +523,80 @@
     "Aminoasitlerin yıkımı, sentezi ve özelleşmiş ürünlere dönüşümü",
     "Nükleotid metabolizması"
    ],
+   "kod": "BYM2204"
+  },
+  {
+   "id": "biyomuhendislik-isi-transferi",
+   "ad": "Isı Transferi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş",
+    "İletime Giriş",
+    "Tek Yönlü Durağan İletim",
+    "İki Yönlü Durağan İletim",
+    "Durağan Olmayan İletim",
+    "Konveksiyona Giriş",
+    "Cisimler Etrafında Akış",
+    "Borularda ve Kanallarda Akış",
+    "Borularda ve Kanallarda Akış",
+    "Isı Eşanjörleri",
+    "Radyasyonla ısı transferi",
+    "Radyasyonla ısı transferi"
+   ],
    "kod": "BYM2205"
+  },
+  {
+   "id": "biyomuhendislik-genetik",
+   "ad": "Genetik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Genetiğe Giriş, genetik kavramlar ve genetik araştırmalar",
+    "Mitoz ve mayoz bölünme, genetik kontrolü ve önemi",
+    "Mendel Genetiği; monohibrit, dihibrit, trihibrit kalıtım, test çaprazlamaları",
+    "Olasılık kanunları ve genetikte kullanımı, ki-kare analizi",
+    "Soy ağacı analizi",
+    "Mendel Genetiğinin Uzantıları(Eş baskınlık, eksik baskınlık, letalite)",
+    "Mendel Genetiğinin Uzantıları (Epistaziler, Eşey etkili-sınırlı kalıtım)",
+    "Ökaryotlarda gen bağlantısı ve genetik haritalama",
+    "Bakteri genetiği: konjugasyon, transformasyon, transdüksiyon",
+    "Bakterilerde genetik haritalama",
+    "Eşey belirlenmesi ve eşey kromozomları",
+    "Gen mutasyonları",
+    "Kromozom mutasyonları",
+    "Genetik hastalıklar"
+   ],
+   "kod": "BYM2206"
+  },
+  {
+   "id": "biyomuhendislik-kutle-transferi",
+   "ad": "Kütle Transferi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kütle Aktarımına Giriş",
+    "Aktarım İşlemlerinin Temelleri",
+    "Gazlarda Moleküler Yayınma",
+    "Sıvılarda Moleküler Yayınma",
+    "Katılarda Moleküler Yayınma",
+    "Türbülanslı Yayınma İle Kütle Aktarımı",
+    "Fazlararası Kütle Aktarımı",
+    "Buharlaştırma",
+    "Kurutma",
+    "Gaz Absorpsiyonu-I",
+    "Gaz Absorpsiyonu-II",
+    "Sıvı-Sıvı Ekstraksiyonu",
+    "Katı-Sıvı Ekstraksiyonu",
+    "Adsorpsiyon"
+   ],
+   "kod": "BYM2207"
   },
   {
    "id": "biyomuhendislik-biyoistatistik",
@@ -665,30 +621,7 @@
     "Varyans analizi",
     "Regresyon ve korelasyon"
    ],
-   "kod": "BYM2206"
-  },
-  {
-   "id": "biyomuhendislik-isi-transferi",
-   "ad": "Isı Transferi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş",
-    "İletime Giriş",
-    "Tek Yönlü Durağan İletim",
-    "İki Yönlü Durağan İletim",
-    "Durağan Olmayan İletim",
-    "Konveksiyona Giriş",
-    "Cisimler Etrafında Akış",
-    "Borularda ve Kanallarda Akış",
-    "Borularda ve Kanallarda Akış",
-    "Isı Eşanjörleri",
-    "Radyasyonla ısı transferi",
-    "Radyasyonla ısı transferi"
-   ],
-   "kod": "BYM2207"
+   "kod": "BYM2208"
   },
   {
    "id": "biyomuhendislik-ekoloji",
@@ -712,32 +645,58 @@
     "Toprak - gürültü kirliliği ve Kirleticileri ile ekosistem üzerine etkileri",
     "Sanayileşme ve Ekolojik İlişkiler, ÇED Raporları"
    ],
-   "kod": "BYM2208"
+   "kod": "BYM2209"
   },
   {
-   "id": "biyomuhendislik-genetik",
-   "ad": "Genetik",
+   "id": "biyomuhendislik-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Genetiğe Giriş, genetik kavramlar ve genetik araştırmalar",
-    "Mitoz ve mayoz bölünme, genetik kontrolü ve önemi",
-    "Mendel Genetiği; monohibrit, dihibrit, trihibrit kalıtım, test çaprazlamaları",
-    "Olasılık kanunları ve genetikte kullanımı, ki-kare analizi",
-    "Soy ağacı analizi",
-    "Mendel Genetiğinin Uzantıları(Eş baskınlık, eksik baskınlık, letalite)",
-    "Mendel Genetiğinin Uzantıları (Epistaziler, Eşey etkili-sınırlı kalıtım)",
-    "Ökaryotlarda gen bağlantısı ve genetik haritalama",
-    "Bakteri genetiği: konjugasyon, transformasyon, transdüksiyon",
-    "Bakterilerde genetik haritalama",
-    "Eşey belirlenmesi ve eşey kromozomları",
-    "Gen mutasyonları",
-    "Kromozom mutasyonları",
-    "Genetik hastalıklar"
+    "İstatistiğe Giriş",
+    "Açıklayıcı İstatistik",
+    "Eğilim Ölçüleri",
+    "Olasılık Teorisi",
+    "Anakütle Dağılımları",
+    "Anakütle Dağılımları (Devam)",
+    "Örnekleme Plan Dağılımları",
+    "Tahminler",
+    "Tahminler (Devam)",
+    "Hipotez Testleri",
+    "Hipotez Testleri (Devam",
+    "Varyans Analizi",
+    "Korelasyon-Regresyon Analizi",
+    "Genel Tekrar",
+    "DÖNEM SONU SINAVI"
    ],
-   "kod": "BYM2209"
+   "kod": "BYM2210"
+  },
+  {
+   "id": "biyomuhendislik-biyoproses-muhendisligi",
+   "ad": "Biyoproses Mühendisliği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Biyoproseslerin tanımı ve tarihsel gelişimi,biyoteknolojik proseslerin temel özellikleri",
+    "Biyolojik materyallerin özellikleri; polisakkaritler, lipidler, proteinler ve nükleik asitler",
+    "Mikroskobik canlıların özellikleri",
+    "Hücre metabolizması",
+    "Metabolik denetim mekanizmaları",
+    "Biyoproses kinetiği: mikrobiyal dönüşümler ve matematiksel modeller",
+    "Biyoproseslerde işletme modları: kesikli ve sürekli üretimler",
+    "Biyoproseslerde işletme modları: kesikli-beslemeli ve yarı-sürekli üretimler",
+    "Biyoproseslerde transport olayları: kütle transferi ve oksijen ihtiyacı",
+    "Biyoproseslerde transport olayları: reoloji, havalandırm ve karıştırma",
+    "Biyoproseslerde transport olayları: ısı transferi",
+    "Biyoproseslerde sterilizasyon",
+    "Ölçek büyütme",
+    "Endüstriyel üretimlere ilişkin proje sunumları"
+   ],
+   "kod": "BYM3101"
   },
   {
    "id": "biyomuhendislik-biyomalzemeler",
@@ -762,184 +721,15 @@
     "Biyomalzemelerin Uygulamaları-3",
     "Biyomalzemelerin Uygulamaları-4"
    ],
-   "kod": "BYM3101"
-  },
-  {
-   "id": "biyomuhendislik-biyoproses-muhendisligi",
-   "ad": "Biyoproses Mühendisliği",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Biyoproseslerin tanımı ve tarihsel gelişimi,biyoteknolojik proseslerin temel özellikleri",
-    "Biyolojik materyallerin özellikleri; polisakkaritler, lipidler, proteinler ve nükleik asitler",
-    "Mikroskobik canlıların özellikleri",
-    "Hücre metabolizması",
-    "Metabolik denetim mekanizmaları",
-    "Biyoproses kinetiği: mikrobiyal dönüşümler ve matematiksel modeller",
-    "Biyoproseslerde işletme modları: kesikli ve sürekli üretimler",
-    "Biyoproseslerde işletme modları: kesikli-beslemeli ve yarı-sürekli üretimler",
-    "Biyoproseslerde transport olayları: kütle transferi ve oksijen ihtiyacı",
-    "Biyoproseslerde transport olayları: reoloji, havalandırm ve karıştırma",
-    "Biyoproseslerde transport olayları: ısı transferi",
-    "Biyoproseslerde sterilizasyon",
-    "Ölçek büyütme",
-    "Endüstriyel üretimlere ilişkin proje sunumları"
-   ],
    "kod": "BYM3102"
-  },
-  {
-   "id": "biyomuhendislik-kutle-transferi",
-   "ad": "Kütle Transferi",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kütle Aktarımına Giriş",
-    "Aktarım İşlemlerinin Temelleri",
-    "Gazlarda Moleküler Yayınma",
-    "Sıvılarda Moleküler Yayınma",
-    "Katılarda Moleküler Yayınma",
-    "Türbülanslı Yayınma İle Kütle Aktarımı",
-    "Fazlararası Kütle Aktarımı",
-    "Buharlaştırma",
-    "Kurutma",
-    "Gaz Absorpsiyonu-I",
-    "Gaz Absorpsiyonu-II",
-    "Sıvı-Sıvı Ekstraksiyonu",
-    "Katı-Sıvı Ekstraksiyonu",
-    "Adsorpsiyon"
-   ],
-   "kod": "BYM3103"
-  },
-  {
-   "id": "biyomuhendislik-biyopolimerler",
-   "ad": "Biyopolimerler",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Giriş Ve Tanımlar",
-    "Biyopolimer Sınıflandırması",
-    "Doğal Biyopolimerler",
-    "Polisakkaritler Bölüm 1",
-    "Polisakkaritler Bölüm 2",
-    "Proteinler Bölüm 1",
-    "Sunumlar",
-    "Proteinler Bölüm 2",
-    "Nükleik Asitler Ve İşlevleri",
-    "Sentetik Biyopolimerler Bölüm 1",
-    "Sentetik Biyopolimerler Bölüm 2",
-    "Biyopolimer Üretim Teknikleri",
-    "Biyopolimer İşleme Teknikleri",
-    "Biyopolimer Uygulamaları: Ödev Sunumları"
-   ],
-   "kod": "BYM3201"
-  },
-  {
-   "id": "biyomuhendislik-genetik-muhendisligi",
-   "ad": "Genetik Mühendisliği",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.75,
-   "konuBasliklari": [
-    "Gen klonlaması ve kullanılan vektörler",
-    "Canlı hücrelerden DNA’nın saflaştırılması",
-    "Saflaştırılmış DNA’nın manipülasyonu",
-    "DNA’nın canlı hücrelere aktarımı",
-    "E. coli ve ökaryotlar için konlama vektörleri",
-    "Belirli bir genin klonu nasıl elde edilir",
-    "Polimeraz zincir reaksiyonu",
-    "Gen ve Genom Dizileme",
-    "Gen ekspresyonu, transkriptomik, proteomik",
-    "Crispr, Talen",
-    "Tıp, tarım ve adli bilimlerde genetik mühendisliği",
-    "Genetik mühendisliği ve etik"
-   ],
-   "kod": "BYM3202"
-  },
-  {
-   "id": "biyomuhendislik-fizyoloji",
-   "ad": "Fizyoloji",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.75,
-   "konuBasliklari": [
-    "Fizyoloji ve Homeostaza Giriş",
-    "Hücre Fizyolojisi",
-    "Nörofizyoloji 1",
-    "Nörofizyoloji 2",
-    "Kas Fizyolojisi",
-    "Kardiyovasküler Fizyoloji",
-    "Solunum Sistemi Fizyolojisi",
-    "Böbrek Fizyolojisi",
-    "Hormonal Sistem",
-    "Ürme Sistemi"
-   ],
-   "kod": "BYM3203"
-  },
-  {
-   "id": "biyomuhendislik-immunoloji",
-   "ad": "İmmünoloji",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İmmun Sistem ve özellikleri",
-    "İmmun Sistem ve özellikleri",
-    "Lenfatik organlar ve hücreler",
-    "Lenfatik organlar ve hücreler",
-    "T ve B hücrelerin gelişimi ve farklılaşması",
-    "T ve B Hücrelerinin farklılaşması ve gelişmesi",
-    "Monositler ve dendritik hücreler",
-    "Antikorlar ve monoklonal antikorlar",
-    "Antikorlar ve monoklonal antikorlar",
-    "Klasik aşı geliştirilmesi",
-    "Klasik aşı geliştirilmesi",
-    "Rekombinant aşı geliştirilmesi",
-    "Rekombinant aşı geliştirilmesi",
-    "İmmunolojik teknikler"
-   ],
-   "kod": "BYM3204"
-  },
-  {
-   "id": "biyomuhendislik-biyotransport",
-   "ad": "Biyotransport",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 0.67,
-   "konuBasliklari": [
-    "Farklı sistemlerde transport olayları",
-    "Transport sistemleri için kavramlar",
-    "Transport çeşitleri: kararlı hal, kararsız hal transport genel balans eşitlikleri, sistem uygulamaları",
-    "Denge ve enerjinin korunumu",
-    "Genel hareket denkleminin çıkarılması ve tüm transport sistemlerine uygulanabilirliği",
-    "Akış sistemleri (momentum transferi): Süreklilik, Bernouilli denklemi",
-    "Akış sistemleri (momentum transferi): Süreklilik, Bernouilli denklemi",
-    "Akış sistemleri (momentum transferi): Bitkilerde akışkan akışıi reolojik farklılıklar",
-    "Isı transport sistemleri: Kondüksiyon, konveksiyon, radyasyon",
-    "Isı transport sistemleri: Biyolojik ve biyolojik olmayan ısı oluşumu, ısı depolama",
-    "Kütle transferi: Kütle dengesi, moleküler difüzyon, konvektif kütle transferi",
-    "Kütle transferi: Enzimatik reaksiyonlar, bitki kökleri nutrient alımı, bakteriyel büyüme hızı",
-    "Yatışkın ve dinamik transport sistemleri",
-    "Yatışkın ve dinamik transport sistemleri"
-   ],
-   "kod": "BYM3205"
   },
   {
    "id": "biyomuhendislik-biyoreaktorler",
    "ad": "Biyoreaktörler",
    "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 0.5,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
    "konuBasliklari": [
     "Biyoreaktörlere giriş: verim, verimlilik ve ürün konsantrasyonu",
     "Reaktör konsepti, ideal olmayan reaktörler",
@@ -956,14 +746,14 @@
     "Bitki hücre ve doku kültürü için biyoreaktörler",
     "Katı kültür fermantasyonu için biyoreaktörler"
    ],
-   "kod": "BYM3206"
+   "kod": "BYM3103"
   },
   {
    "id": "biyomuhendislik-biyoyakitlar",
    "ad": "Biyoyakıtlar",
    "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
+   "donem": "Güz",
+   "okul": 3,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Dünyada Enerji Kullanımı",
@@ -981,197 +771,38 @@
     "Biyoyakıtların Çevresel Etkileri",
     "Biyoyakıt Üretimini Değerlendirmek için Yaşam Döngüsü Analizleri"
    ],
-   "kod": "BYM3207"
+   "kod": "BYM3104"
   },
   {
-   "id": "biyomuhendislik-tibbi-genetik",
-   "ad": "Tıbbi Genetik",
+   "id": "biyomuhendislik-genetik-muhendisligi",
+   "ad": "Genetik Mühendisliği",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Canlılık ve Hücre Bilgisi, Hücreyi İnceleme Yöntemleri",
-    "Hücresel Organizasyon",
-    "Hücre Döngüsü ve Bölünmeleri (Mitoz ve Mayoz)",
-    "Nükleik Asitler ve DNA Replikasyonu",
-    "Gen Yapısı ve İfadesi",
-    "Transkripsiyon ve Translasyon",
-    "Sitogenetik: DNA’nın Paketlenmesi",
-    "Sayısal ve Yapısal Kromozom Anomalileri",
-    "Kalıtımın Genel Prensipleri",
-    "Kalıtım Kalıpları",
-    "Mutasyon ve Mutajenler",
-    "Genetik Tanı Yöntemleri",
-    "Ödev sunumları",
-    "Ödev sunumları"
-   ],
-   "kod": "BYM3208"
-  },
-  {
-   "id": "biyomuhendislik-viroloji",
-   "ad": "Viroloji",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Virüs tanımı ve yapısı",
-    "Virüsların yapısı- Virüs yapı prensipleri",
-    "Viruslarda çoğalma/replikasyon – çoğalmanın yönetilmesi-engellenmesi",
-    "Virüslerin sınıflandırılması",
-    "Virüslerde mutasyon",
-    "Virüslerin üretilmesi-in vivo ve in vitro teknikler",
-    "Primer hücre kültürü tekniği",
-    "Viral enfeksiyonlarda patojenez",
-    "Viral tanı/teşhis",
-    "Virüslerin hüce kültüründe üretilmeleri",
-    "Viral teknikler (titrasyon/seroloji)",
-    "Viral teknikler (Moleküler)"
-   ],
-   "kod": "BYM3209"
-  },
-  {
-   "id": "biyomuhendislik-kontrollu-salim-sistemleri",
-   "ad": "Kontrollü Salım Sistemleri",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Kontrollü salım sistemlerinin tanıtımı amacı ve önemi",
-    "Kontrollü salım sistemlerinin tanıtımı amacı ve önemi",
-    "Kontrollü salım sistemlerinin avantaj ve dezavantajları",
-    "Kontrollü salım sistemlerinin uygulama yolları",
-    "Kontrollü salım sistemlerinde kullanılan polimerlerin yapıları/Fiziksel ve Kimyasal Özellikleri",
-    "Kontrollü salım sistemlerinde kullanılan polimerlerin yapıları/Fiziksel ve Kimyasal Özellikleri",
-    "Taşıyıcı Partiküler sistemler",
-    "Liposomlar ve Emülsiyon Sistemler",
-    "Hidrojel ve nanofiberler",
-    "Kontrollü salım sistemlerinin salım kinetikleri",
-    "Kontrollü Salım Sistemlerinin Uygulama Alanları",
-    "Kontrollü Salım Sistemlerinin Uygulama Alanları",
-    "Sözlü sunumlar",
-    "Sözlü sunumlar"
-   ],
-   "kod": "BYM3210"
-  },
-  {
-   "id": "biyomuhendislik-ayirma-ve-saflastirma",
-   "ad": "Ayırma ve Saflaştırma",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
+   "okul": 6,
    "zorunluOrani": 0.5,
    "konuBasliklari": [
-    "Ayırma proseslerinin tanıtımı",
-    "Heterojen karışımları ayırma yöntemleri",
-    "Homojen karışımları ayırma yöntemleri",
-    "Buharlaştırma",
-    "Destilasyon",
-    "Adsorpsiyon",
-    "Ekstraksiyon",
-    "Ekstraksiyon - 2",
-    "Kristalizasyon",
-    "İyon Değiştiriciler",
-    "Kromatografik Ayırmalar",
-    "Flotasyon",
-    "Absorpsiyon"
-   ],
-   "kod": "BYM3211"
-  },
-  {
-   "id": "biyomuhendislik-biyoenstrumental-teknikler",
-   "ad": "Biyoenstrümental Teknikler",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Biyoenstrümental Analize Giriş",
-    "Spektroskopik Teknikler",
-    "Infrared (IR) Spektroskopisi",
-    "Raman Spektorskopisi",
-    "Nükleer Manyetik Rezonans Spektroskopisi",
-    "Dinamik Işık Saçılımı",
-    "Brunauer-Emmett-Teller (BET) Analizi",
-    "Sıvı Kromatografisi",
-    "Gaz Kromatografisi",
-    "Gen ve Genom Dizileme-I",
-    "Gen ve Genom Dizileme-II",
-    "Mikroskopi Teknikleri",
-    "Termal Analiz Yöntemleri",
-    "Biyoenstrümental Tekniklerin Değerlendirilmesi"
-   ],
-   "kod": "BYM3212"
-  },
-  {
-   "id": "biyomuhendislik-biyoinformatik",
-   "ad": "Biyoinformatik",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "DNA ve RNa yapısı kromozom organizasyonu",
-    "Replikasyon",
-    "Trankripsiyon",
-    "Translasyon",
+    "Gen klonlaması ve kullanılan vektörler",
+    "Canlı hücrelerden DNA’nın saflaştırılması",
+    "Saflaştırılmış DNA’nın manipülasyonu",
+    "DNA’nın canlı hücrelere aktarımı",
+    "E. coli ve ökaryotlar için konlama vektörleri",
+    "Belirli bir genin klonu nasıl elde edilir",
     "Polimeraz zincir reaksiyonu",
-    "Insan genom projesi ve gen sekanslama",
-    "Mikroarrayler ve kullanımı",
-    "Biyolojik databaz kullanımı",
-    "Gen sekanlarına ulaşılması ve primer dizayn edilmesi",
-    "Gen sekanslarının karşılaştırılması",
-    "Çoklu gen karşılaştırmaları ile mikroarray data analizi",
-    "Filogenetik ağaç çizilmesi ve evrimsel süreçler",
-    "Gen sekanslama ve analizi",
-    "Gen dizaynı ve aktarımı"
+    "Gen ve Genom Dizileme",
+    "Gen ekspresyonu, transkriptomik, proteomik",
+    "Crispr, Talen",
+    "Tıp, tarım ve adli bilimlerde genetik mühendisliği",
+    "Genetik mühendisliği ve etik"
    ],
-   "kod": "BYM3213"
-  },
-  {
-   "id": "biyomuhendislik-biyoreaktor-tasarimi",
-   "ad": "Biyoreaktör Tasarımı",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş",
-    "Biyoreaktörleri Tanıma",
-    "Biyoreaktör Operasyonu",
-    "Biyoreaktör Tasarımının Biyokimyasal Yönü",
-    "Biyoreaktörlerde İdeal Olmayan Davranışın Analizi",
-    "Biyoreaktör Modelleme",
-    "Biyoreaktörlerde Taşıma İşlemleri",
-    "Biyoreaktörlerde Kontroller",
-    "Vaka Çalışmaları",
-    "Biyoreaktör Analizi ve Tasarımında Hesaplamalı Akışkanlar Dinamiğinin Uygulanması",
-    "Biyoreaktörlerin Ölçeklendirilmesi",
-    "Biyoreaktör Tasarımının Mekanik Yönleri",
-    "Çipte Biyoreaktörler",
-    "Biyoreaktör İzleme ve Kontrolü İçin Yumuşak Sensör Tasarımı"
-   ],
-   "kod": "BYM3214"
-  },
-  {
-   "id": "biyomuhendislik-ayirma-ve-saflastirma-islemleri",
-   "ad": "Ayırma ve Saflaştırma İşlemleri",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "BYM3215"
+   "kod": "BYM3201"
   },
   {
    "id": "biyomuhendislik-biyosensorler",
    "ad": "Biyosensörler",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.4,
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 0.33,
    "konuBasliklari": [
     "Biyosensör kavramı ve çeşitleri",
     "Biyosensörlerin uygulama alanları ve biyomühendislik ile ilişkisi",
@@ -1188,15 +819,149 @@
     "MALDI-TOF çalışma prensibi",
     "MALDI-TOF uygulama alanları"
    ],
-   "kod": "BYM4101"
+   "kod": "BYM3202"
+  },
+  {
+   "id": "biyomuhendislik-biyopolimerler",
+   "ad": "Biyopolimerler",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 5,
+   "zorunluOrani": 0.4,
+   "konuBasliklari": [
+    "Polimer ve biyopolimer kavramlarının tanıtılması",
+    "Sentetik polimerler",
+    "Yarı-sentetik polimerler",
+    "Biyopolimerler (doğal polimerler)",
+    "Biyopolimerlerin sınıflandırılması",
+    "Biyobozunurluk konsepti",
+    "Biyopolimerlerin endüstriyel uygulamaları",
+    "Biyorafineri konsepti",
+    "Kontrollü ilaç salımında biyopolimer uygulamaları",
+    "Hidrojeller",
+    "Biyomalzemeler",
+    "Ambalaj malzemesi olarak biyopolimerler",
+    "Yapay organlar",
+    "Biyopolimerlerin çevresel etkileri"
+   ],
+   "kod": "BYM3203"
+  },
+  {
+   "id": "biyomuhendislik-fizyoloji",
+   "ad": "Fizyoloji",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 5,
+   "zorunluOrani": 0.8,
+   "konuBasliklari": [
+    "Fizyolojiye Giriş ve Temel Kavramlar",
+    "Hücre Yapısı ve Hücresel Bileşenlerin İncelenmesi",
+    "Hücre Fizyolojisi ve Zar Taşınım Mekanizmaları",
+    "Kan Fizyolojisi: Kanın Bileşimi ve İşlevleri",
+    "Hemostaz Fizyolojisi ve Pıhtılaşma Mekanizmaları",
+    "Sinir Sistemi Fizyolojisine Giriş ve Nöronal İletim",
+    "İskelet Sistemi Fizyolojisi ve Biyomekanik Temelle",
+    "Kas Sistemi Fizyolojisi ve Kasılma Mekanizmaları",
+    "Dolaşım (Kardiyovasküler) Sistemi Fizyolojik Mekanizmaları",
+    "Solunum ve Boşaltım (Renal) Sistemleri Fizyolojisi",
+    "Sindirim Sistemi Fizyolojisi ve Metabolizma",
+    "Hayvan ve İnsan Fizyolojisinde Hareketin Entegrasyonu",
+    "Hayvan Fizyolojisinin Biyomedikal Uygulama Alanları",
+    "Vaka Çalışmaları: Biyomedikal Mühendislikte Fizyolojik Yaklaşımlar"
+   ],
+   "kod": "BYM3204"
+  },
+  {
+   "id": "biyomuhendislik-biyotransport",
+   "ad": "Biyotransport",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Kütle aktarımına giriş ve Fick moleküler difüzyon yasası",
+    "Gazlarda ve sıvılarda Fick moleküler difüzyon yasası uygulamaları",
+    "Gaz-sıvı ayırma işlemlerinde kütle aktarımı uygulamaları",
+    "Gaz-sıvı ayırma işlemlerinde kütle aktarımı uygulamaları",
+    "Sıvı fazda gaz emiliminde kütle aktarımı uygulamaları",
+    "Damıtma sistemleri ve damıtma sistemlerinde kütle aktarımı",
+    "Isı aktarımının genel kavramları ve ısı aktarım mekanizmaları",
+    "Farklı geometrik sistemlerde iletimle ısı aktarımı uygulamaları",
+    "Farklı geometrik sistemlerde iletimle ve taşınımla ısı aktarımı uygulamaları",
+    "Doğal ve zorlama yolu taşınım ile ısı aktarımı uygulamaları",
+    "Kaynama ve yoğunlaşma",
+    "Isı değiştiriciler ve uygulamaları",
+    "Isı değiştiriciler ve gıda sanayinde uygulamaları",
+    "Işıma yolu ile ısı aktarımı"
+   ],
+   "kod": "BYM3205"
+  },
+  {
+   "id": "biyomuhendislik-ayirma-ve-saflastirma",
+   "ad": "Ayırma ve Saflaştırma",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Ayırma proseslerinin tanıtımı",
+    "Heterojen karışımları ayırma yöntemleri",
+    "Homojen karışımları ayırma yöntemleri",
+    "Buharlaştırma",
+    "Destilasyon",
+    "Adsorpsiyon",
+    "Ekstraksiyon",
+    "Ekstraksiyon - 2",
+    "Kristalizasyon",
+    "İyon Değiştiriciler",
+    "Kromatografik Ayırmalar",
+    "Flotasyon",
+    "Absorpsiyon"
+   ],
+   "kod": "BYM3206"
+  },
+  {
+   "id": "biyomuhendislik-genomik-ve-proteomik",
+   "ad": "Genomik ve Proteomik",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "DNA ve RNa yapısı kromozom organizasyonu",
+    "Replikasyon",
+    "Trankripsiyon",
+    "Translasyon",
+    "Polimeraz zincir reaksiyonu",
+    "Insan genom projesi ve gen sekanslama",
+    "Mikroarrayler ve kullanımı",
+    "Biyolojik databaz kullanımı",
+    "Gen sekanlarına ulaşılması ve primer dizayn edilmesi",
+    "Gen sekanslarının karşılaştırılması",
+    "Çoklu gen karşılaştırmaları ile mikroarray data analizi",
+    "Filogenetik ağaç çizilmesi ve evrimsel süreçler",
+    "Gen sekanslama ve analizi",
+    "Gen dizaynı ve aktarımı"
+   ],
+   "kod": "BYM3207"
+  },
+  {
+   "id": "biyomuhendislik-ayirma-ve-saflastirma-islemleri",
+   "ad": "Ayırma ve Saflaştırma İşlemleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [],
+   "kod": "BYM3208"
   },
   {
    "id": "biyomuhendislik-doku-muhendisligi",
    "ad": "Doku Mühendisliği",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 0.67,
+   "okul": 5,
+   "zorunluOrani": 0.4,
    "konuBasliklari": [
     "Doku Mühendisliğine Giriş",
     "Kök Hücre ve Rejeneratif Tıp",
@@ -1213,6 +978,29 @@
     "Ödev sunumları",
     "Ödev sunumları"
    ],
+   "kod": "BYM4101"
+  },
+  {
+   "id": "biyomuhendislik-immunoloji",
+   "ad": "İmmunoloji",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 0.8,
+   "konuBasliklari": [
+    "Giriş ve Tarihsel Gelişim",
+    "Temel İmmunoloji ve konukçu faktörleri",
+    "Antijenler ve antijen sunumu T lenfositler",
+    "Antikorlar",
+    "Bağışıklık ve konukçu savunması",
+    "Enfeksiyöz hastalıklardan korunma ve bağışıklık",
+    "Moleküler İmmunoloji Reseptörler",
+    "Büyük doku uygunluk kompleksi (MHC) antikorlar",
+    "T-hücre reseptörleri",
+    "Bağışıklılıkta moleküler sinyaller",
+    "İmmunoloji ve klinik diagnostik metotlar",
+    "Biyomühendislikte immunolojinin kullanımı"
+   ],
    "kod": "BYM4102"
   },
   {
@@ -1220,8 +1008,8 @@
    "ad": "Biyoteknoloji",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 0.67,
+   "okul": 4,
+   "zorunluOrani": 0.75,
    "konuBasliklari": [
     "Biyoteknoloji Çağı ve İş Gücü",
     "Ürün Olarak Proteinler",
@@ -1245,56 +1033,83 @@
    "ad": "Biyomedikal Mühendisliği",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 1.0,
+   "okul": 4,
+   "zorunluOrani": 0.75,
    "konuBasliklari": [
-    "Biyomedikal mühendisliğin tanımı ve tarihi",
-    "Mühendisler için temel anatomi ve fizyoloji",
-    "Yapay organlar",
-    "Biyomateryaller ve doku mühendisliği",
-    "Biyomateryaller ve doku mühendisliği",
-    "Kontrollü salım sistemleri",
-    "Etik yaklaşımlar",
-    "Biyoelektrik ve sinyal iletimi",
-    "Fizyolojik modelleme",
-    "Biyomedikal sinyal prosesi ve analizi",
-    "Biyomedikal sinyal prosesi ve analizi",
-    "Biyomedikal görüntüleme",
-    "Ödev sunumları",
-    "Ödev sunumları"
+    "Biomedical tarihçe",
+    "Biyomedikal Mühendisliği nedir? Tanım ve çalışma alanları",
+    "Hastane cihaz ve ekipmanlarının sınıflandırılması",
+    "EKG cihazı ve çalışma prensibi ve diğer fizyolojik sinyaller",
+    "Genel dolaşım sistemi ve hastalıkları",
+    "Ultrason ve çalışma prensibi",
+    "Ultrason ve çalışma prensibi",
+    "Biyomalzemeler",
+    "Doku Mühendisliği ve Kök hücre çalışmaları",
+    "Biyomekanik",
+    "Tıbbi görüntüleme sistemleri",
+    "Sterilizasyon",
+    "Moleküler biyoloji ve genetik",
+    "Nanotıp",
+    "Yılsonu sınavı"
    ],
    "kod": "BYM4104"
   },
   {
-   "id": "biyomuhendislik-biyomuhendislikte-etik",
-   "ad": "Biyomühendislikte Etik",
+   "id": "biyomuhendislik-biyoinformatik",
+   "ad": "Biyoinformatik",
    "sinif": 4,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.8,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Etik, ahlak ve yaşamdaki yeri hakkında tanımlamalar ve genel bilgilendirme, ahlaki sorumluluklar",
-    "Biyomühendislik merkezli mühendislik ilkeleri, etik değerler, güncel olaylar",
-    "İnsan hakları, hasta hakları, güncel olaylar",
-    "Hayvan hakları, deney hayvanları ile çalışma kuralları, güncel olaylar",
-    "Biyolojik silahlar (biyoterörizm), güncel olaylar",
-    "Genetik olarak modifiye organizmalar (GMO) ile insan-hayvan sağlığı, çevre bilinci ilişkisi, güncel olaylar",
-    "Laboratuar güvenliği, iş yeri güvenliği, iş yeri ilişkileri, güncel olaylar",
-    "Çevre bilinci ve güncel olaylar",
-    "Patent ve etik ilişkisi",
-    "Bilimsel araştırmalarda etik, güncel olaylar",
-    "Yayın etiği, yaptırımlar, güncel olaylar",
-    "Yasal uygulamalar (yönetmelikler, yaptırımlar)",
-    "Dersin dönem sonu genel değerlendirmesi"
+    "Biyoinformatiğe giriş 1",
+    "Biyoinformatiğe giris 2",
+    "Biyolojik veri tabanları",
+    "Veri tabanlarının kullanımı",
+    "Ensembl",
+    "NCBI",
+    "SMS",
+    "Primer3",
+    "Oligo calc",
+    "GEN PROMOTOR BÖLGELERİNİN TESPİTİ VE ANALİZİ",
+    "Cluster",
+    "Prot param (Expasy)",
+    "Neb cutter",
+    "Peptide cutter"
    ],
-   "kod": "BYM4201"
+   "kod": "BYM4105"
+  },
+  {
+   "id": "biyomuhendislik-tibbi-genetik",
+   "ad": "Tıbbi Genetik",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Canlılık ve Hücre Bilgisi, Hücreyi İnceleme Yöntemleri",
+    "Hücresel Organizasyon",
+    "Hücre Döngüsü ve Bölünmeleri (Mitoz ve Mayoz)",
+    "Nükleik Asitler ve DNA Replikasyonu",
+    "Gen Yapısı ve İfadesi",
+    "Transkripsiyon ve Translasyon",
+    "Sitogenetik: DNA’nın Paketlenmesi",
+    "Sayısal ve Yapısal Kromozom Anomalileri",
+    "Kalıtımın Genel Prensipleri",
+    "Kalıtım Kalıpları",
+    "Mutasyon ve Mutajenler",
+    "Genetik Tanı Yöntemleri",
+    "Ödev sunumları",
+    "Ödev sunumları"
+   ],
+   "kod": "BYM4106"
   },
   {
    "id": "biyomuhendislik-muhendislik-ekonomisi",
    "ad": "Mühendislik Ekonomisi",
    "sinif": 4,
-   "donem": "Bahar",
-   "okul": 2,
+   "donem": "Güz",
+   "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş: genel kavramlar, maliyet türleri, ölçek ekonomisi",
@@ -1312,7 +1127,31 @@
     "Risk ve belirsizlik altında yatırım analizleri",
     "Genel tekrar & Excel'de soru çözümü"
    ],
-   "kod": "BYM4202"
+   "kod": "BYM4107"
+  },
+  {
+   "id": "biyomuhendislik-biyomuhendislikte-etik",
+   "ad": "Biyomühendislikte Etik",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Etik, ahlak ve yaşamdaki yeri hakkında tanımlamalar ve genel bilgilendirme, ahlaki sorumluluklar",
+    "Biyomühendislik merkezli mühendislik ilkeleri, etik değerler, güncel olaylar",
+    "İnsan hakları, hasta hakları, güncel olaylar",
+    "Hayvan hakları, deney hayvanları ile çalışma kuralları, güncel olaylar",
+    "Biyolojik silahlar (biyoterörizm), güncel olaylar",
+    "Genetik olarak modifiye organizmalar (GMO) ile insan-hayvan sağlığı, çevre bilinci ilişkisi, güncel olaylar",
+    "Laboratuar güvenliği, iş yeri güvenliği, iş yeri ilişkileri, güncel olaylar",
+    "Çevre bilinci ve güncel olaylar",
+    "Patent ve etik ilişkisi",
+    "Bilimsel araştırmalarda etik, güncel olaylar",
+    "Yayın etiği, yaptırımlar, güncel olaylar",
+    "Yasal uygulamalar (yönetmelikler, yaptırımlar)",
+    "Dersin dönem sonu genel değerlendirmesi"
+   ],
+   "kod": "BYM4201"
   }
  ]
 }

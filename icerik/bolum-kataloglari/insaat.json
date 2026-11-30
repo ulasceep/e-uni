@@ -1,6 +1,6 @@
 {
  "bolum": "insaat",
- "okulSayisi": 52,
+ "okulSayisi": 53,
  "kaynaklar": [
   {
    "universite": "Adıyaman Üniversitesi",
@@ -106,6 +106,11 @@
    "universite": "İstanbul Rumeli Üniversitesi",
    "program": "İnşaat Mühendisliği",
    "kaynak": "https://obs.rumeli.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1059"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "İnşaat Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1474"
   },
   {
    "universite": "Kahramanmaraş Sütçü İmam Üniversitesi",
@@ -266,31 +271,31 @@
  "dersler": [
   {
    "ortak": "turk-dili-2",
-   "okul": 46
+   "okul": 47
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 45
+   "okul": 46
   },
   {
    "ortak": "matematik-1",
-   "okul": 44
+   "okul": 45
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 44
+   "okul": 45
   },
   {
    "ortak": "matematik-2",
-   "okul": 44
+   "okul": 45
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 43
+   "okul": 44
   },
   {
    "ortak": "fizik-1",
-   "okul": 41
+   "okul": 42
   },
   {
    "ortak": "lineer-cebir",
@@ -301,7 +306,7 @@
    "ad": "Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 47,
+   "okul": 48,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimyasal araçlar: deney ve ölçme",
@@ -351,7 +356,7 @@
    "ad": "Teknik Resim",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 27,
+   "okul": 28,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Teknik resme giriş, çizgi çeşitleri, çizim standartları, ölçek kavramı ve AutoCAD programının tanıtımı",
@@ -376,7 +381,7 @@
    "ad": "Statik",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 46,
+   "okul": 47,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş",
@@ -401,7 +406,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 38,
+   "okul": 39,
    "zorunluOrani": 0.97,
    "konuBasliklari": [
     "Yük ve madde, Coulomb Yasası",
@@ -526,7 +531,7 @@
    "ad": "Mukavemet I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 52,
+   "okul": 53,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş ve Temel İlkeler",
@@ -551,7 +556,7 @@
    "ad": "Dinamik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 45,
+   "okul": 46,
    "zorunluOrani": 0.98,
    "konuBasliklari": [
     "Maddesel Noktaların Kinematiği",
@@ -576,7 +581,7 @@
    "ad": "Malzeme Bilimi",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 44,
+   "okul": 45,
    "zorunluOrani": 0.98,
    "konuBasliklari": [
     "Giriş",
@@ -651,22 +656,23 @@
    "ad": "Olasılık ve İstatistik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 25,
+   "okul": 26,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "İstatistiğe Giriş ve Betimleyici İstatistik",
-    "Olasılığın Temelleri (Küme Teorisi)",
-    "Koşullu olasılık, Bayes teoremi",
-    "İstatistiksel bağımsızlık, bağılılık kavramı",
-    "Ayrık Rastgele Değişkenler ve olasılık kütle ve dağılım fonksiyonları",
-    "Raslantı değişkenlerinin beklenen değeri ve varyansı",
-    "Raslantı değişkenlerinin varyansı ve kovaryansı",
-    "Bernoulli, Binom",
-    "Negatif binom, geometric ve Poisson raslantı değişkenleri ile uygulamaları",
-    "Sürekli rastgele değişkenlere giriş",
-    "Düzgün, ve üstel raslantı değişkenleri, bir raslantı değişkeninin fonksiyonun yoğunluk fonksiyonu",
-    "Gauss (normal) rastlantı değişkenleri ve uygulamaları.Örnekleme İstatistiğinin Dağılımları",
-    "Uygulamalar"
+    "Olasılık kavramı, permütasyon, kombinasyon",
+    "Şartlı olasılık ve bağımsızlık değişkenler",
+    "Rastgele değişkenler",
+    "Olasılık yoğunluk fonksiyonu",
+    "Olasılık kütle fonksiyonu",
+    "Kümülatif dağılım fonksiyonu",
+    "Kesikli/sürekli değişkenler",
+    "Bernoulli, Binom, Poisson dağılımları",
+    "Merkezi eğilim ve dağılım",
+    "Yaygın olarak kullanılan dağılımlar",
+    "Moment tipi ve sıralama tipi parametreler",
+    "Kovaryans, korelasyon",
+    "Güven aralıkları, hipotez testi",
+    "Doğrusal regresyon"
    ],
    "kod": "INS2106"
   },
@@ -772,10 +778,10 @@
   },
   {
    "id": "insaat-yapi-malzemeleri-1",
-   "ad": "Yapı Malzemeleri",
+   "ad": "Yapı Malzemesi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 50,
+   "okul": 51,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Doğal Taşlar, Agregalar ve Özellikleri",
@@ -800,7 +806,7 @@
    "ad": "Akışkanlar Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 48,
+   "okul": 49,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş ve Birim sistemleri, Akışkanların özellikleri",
@@ -825,7 +831,7 @@
    "ad": "Mukavemet II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 45,
+   "okul": 46,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Dairesel Millerin Burulması",
@@ -850,8 +856,8 @@
    "ad": "Mühendislik Ekonomisi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 35,
-   "zorunluOrani": 0.54,
+   "okul": 36,
+   "zorunluOrani": 0.56,
    "konuBasliklari": [
     "İçerik,Tanım ve Kavramlar",
     "Temel Kavramlar ve Değer Yönetimi",
@@ -950,7 +956,7 @@
    "ad": "Ölçme Bilgisi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 21,
+   "okul": 22,
    "zorunluOrani": 0.86,
    "konuBasliklari": [
     "İmar bilgisi ve tapu sicil bilgisi genel tanımlar",
@@ -975,8 +981,8 @@
    "ad": "Mühendislik Etiği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 10,
-   "zorunluOrani": 0.5,
+   "okul": 11,
+   "zorunluOrani": 0.55,
    "konuBasliklari": [
     "Mühendislik etiğine giriş",
     "Neden mühendislik etiği çalışıoruz? Niçin pofosyonel etik? Felsefe de etiğinin kökleri",
@@ -1025,7 +1031,7 @@
    "ad": "Zemin Mekaniği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 51,
+   "okul": 52,
    "zorunluOrani": 0.98,
    "konuBasliklari": [
     "Zeminle İlgili Problemler ve Zeminlerin Oluşumu",
@@ -1050,7 +1056,7 @@
    "ad": "Betonarme I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 49,
+   "okul": 50,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Betonarmenin tarihsel gelişimi, betonarme yapılara ilişkin kanun standard ve yönetmelikler",
@@ -1075,7 +1081,7 @@
    "ad": "Yapı Statiği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 48,
+   "okul": 49,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Taşıyıcı Sistemler, Tarihsel Perspektif",
@@ -1100,7 +1106,7 @@
    "ad": "Hidrolik",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 42,
+   "okul": 43,
    "zorunluOrani": 0.98,
    "konuBasliklari": [
     "Giriş",
@@ -1150,7 +1156,7 @@
    "ad": "Yapı İşletmesi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 17,
+   "okul": 18,
    "zorunluOrani": 0.94,
    "konuBasliklari": [
     "Yapı İşletmesine Giriş ve Temel Kavramlar",
@@ -1175,7 +1181,7 @@
    "ad": "Karayolu Mühendisliği",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 14,
+   "okul": 15,
    "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Giriş. Karayolu elemanlarıyla ilgili genel tanımlamalar",
@@ -1225,7 +1231,7 @@
    "ad": "Yapı Statiği II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 48,
+   "okul": 49,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Hiperstatik sistemler",
@@ -1250,7 +1256,7 @@
    "ad": "Betonarme II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 45,
+   "okul": 46,
    "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Giriş, yapı elemanları, yükler, yük kombinasyonları",
@@ -1275,7 +1281,7 @@
    "ad": "Çelik Yapılar I",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 45,
+   "okul": 46,
    "zorunluOrani": 0.96,
    "konuBasliklari": [
     "Giriş, çelik yapılar ve çeliğin mekanik özellikleri, avantaj ve dezavantajlar",
@@ -1300,8 +1306,8 @@
    "ad": "Hidroloji",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 43,
-   "zorunluOrani": 0.79,
+   "okul": 44,
+   "zorunluOrani": 0.8,
    "konuBasliklari": [
     "Hidrolojik çevirim 1",
     "Hidrolojik çevirim 2 ve Lab",
@@ -1430,7 +1436,7 @@
    "konuBasliklari": [
     "Giriş, Ahşap malzemeye âit özellikler, Ahşap yapılarda dikkate alınan yükler ve yükleme çeşitleri",
     "Emniyet gerilmeleri ve onlarda yapılacak azaltma miktarları. En küçük kesitler, Kesit zayıflamaları",
-    "Birleştirme vâsıtaları: Dişli birleşimler: Tek ve çift dişli birleşimler (teori ve uygulamalar)",
+    "Birleştirme vâsığaları: Dişli birleşimler: Tek ve çift dişli birleşimler (teori ve uygulamalar)",
     "Kamalı Birleştirmeler: Ahşap prizmatik kamalar (teori ve uygulamalar) Özel biçimli çelik kamalar (teori)",
     "Özel biçimli çelik kamalar (uygulamalar). Bulonlu ve pim kamalı birleştirmeler (teori ve uygulamalar)",
     "Çivili birleştirmeler (teori ve uygulamalar)",
@@ -1475,8 +1481,8 @@
    "ad": "Demiryolu Mühendisliği",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 10,
-   "zorunluOrani": 0.2,
+   "okul": 11,
+   "zorunluOrani": 0.27,
    "konuBasliklari": [
     "Ulaşım Sistemlerinin Genel Özellikleri ve Demiryolu Ulaşımı",
     "Ülkemizde ve Dünyada Demiryolu Tarihçesi ve Gelişimi",
@@ -1575,8 +1581,8 @@
    "ad": "Su Kaynakları",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 32,
-   "zorunluOrani": 0.69,
+   "okul": 33,
+   "zorunluOrani": 0.7,
    "konuBasliklari": [
     "Dersin Tanıtımı, Giriş, Su Kaynakları",
     "Akarsu Morfolojisi",
@@ -2125,8 +2131,8 @@
    "ad": "İş Hukuku",
    "sinif": 4,
    "donem": "Bahar",
-   "okul": 9,
-   "zorunluOrani": 0.56,
+   "okul": 10,
+   "zorunluOrani": 0.6,
    "konuBasliklari": [
     "Hukukun temel kavram ve ilkeleri",
     "Hukukun dalları",

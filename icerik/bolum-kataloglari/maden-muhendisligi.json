@@ -1,6 +1,6 @@
 {
  "bolum": "maden-muhendisligi",
- "okulSayisi": 9,
+ "okulSayisi": 10,
  "kaynaklar": [
   {
    "universite": "Afyon Kocatepe Üniversitesi",
@@ -21,6 +21,11 @@
    "universite": "İnönü Üniversitesi",
    "program": "Maden Mühendisliği",
    "kaynak": "https://obs.inonu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=598"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Maden Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1482"
   },
   {
    "universite": "Kütahya Dumlupınar Üniversitesi",
@@ -51,31 +56,31 @@
  "dersler": [
   {
    "ortak": "matematik-1",
-   "okul": 9
+   "okul": 10
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 9
+   "okul": 10
   },
   {
    "ortak": "matematik-2",
-   "okul": 9
+   "okul": 10
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 9
+   "okul": 10
   },
   {
    "ortak": "fizik-1",
-   "okul": 8
+   "okul": 9
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 7
+   "okul": 8
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 7
+   "okul": 8
   },
   {
    "ortak": "lineer-cebir",
@@ -83,26 +88,26 @@
   },
   {
    "id": "maden-muhendisligi-genel-kimya-1",
-   "ad": "Kimya I",
+   "ad": "Genel Kimya I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Maddelerin özellikleri ve ölçümü",
-    "Atomlar ve atom kuramı",
-    "Kimyasal bileşikler",
-    "Kimyasal tepkimeler",
-    "Sulu çözelti tepkimelerine giriş",
-    "Sulu çözelti tepkimeleri: asitler, bazlar, tuzlar",
-    "Gazlar",
-    "Termokimya",
-    "Atomun elektron yapısı",
-    "Periyodik çizelge ve bazı atom özellikleri",
-    "Kimyasal bağlar I: Temel kavramlar",
-    "Kimyasal bağlar II: Bağ kuramları",
-    "Sıvılar, katılar ve moleküller arası kuvvetler",
-    "Çözeltiler ve Fiziksel Özellikleri"
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
    ],
    "kod": "MDN1101"
   },
@@ -160,7 +165,7 @@
    "ad": "Genel Jeoloji",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 9,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Jeolojiye giriş: Dersin tanıtımı, dersin müfredatının ve kaynakların verilmesi",
@@ -185,50 +190,25 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 8,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Coulomb Yasası ve Elektriksel Kuvvet",
-    "Elektrik Alanı ve Gauss Yasası",
-    "Elektriksel Potansiyel",
-    "Sığa ve Kondansatörler, Dielektriklerin Özellikleri",
-    "Akım ve Direnç",
-    "Doğru Akım Devreleri",
-    "Manyetik Alanlar, Elektromanyetik Kuvvet",
-    "Manyetik Alan Kaynakları",
-    "Elektromanyetik İndüksiyon, Faraday Yasası",
-    "İndüktans",
-    "Alternatif Akım Devreleri (RL ve RC Devreleri)",
-    "Alternatif Akım Devreleri (RLC Devreleri)",
-    "Elektromanyetik Dalgalar",
-    "Elektromanyetik Dalgalar devam ediyor"
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
    ],
    "kod": "MDN1202"
-  },
-  {
-   "id": "maden-muhendisligi-mineraloji-ve-petrografi",
-   "ad": "Mineraloji ve Petrografi",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kristallerin fiziksel özellikleri",
-    "Kristallerin optik özellikleri ve kristal geometrisi",
-    "Kristal kimyası, doğal elementler",
-    "Sülfidler ve benzeri mineraller",
-    "Sülfotuzlar ve Halojen tuzlar",
-    "Oksitler ve Hidroksitler Karbonatlar boratlar nitratlar",
-    "Sülfatlar, volframatlar, molibdatlar, fosfatlar, arsenatlar, vanadatlar, silikatlar , kayaç yapan mineraller",
-    "Yer yuvarının genel özellikleri, yerin iç yapısı, yer kabuğunu oluşturan mineraller",
-    "Magmatik kayaçlar, oluşumu, konumları ve ortamları, yapı ve dokuları , magma",
-    "Diyoritik ve Gabroik kayaçlar, ultrabazik ve ultramafik kayaçlar, Piroklastikler",
-    "Sedimanter kayaçlar oluşum ortamları ve sınıflandırılmaları",
-    "Kırıntılı sedimanter kayaçlar, kimyasal sedimanter kayaçlar",
-    "Metamorfik kayaçlar, oluşum ortamları ve sınıflandırılmaları",
-    "Değişik metamorfizma ortamlarında oluşan kayaçlar"
-   ],
-   "kod": "MDN1203"
   },
   {
    "id": "maden-muhendisligi-genel-kimya-2",
@@ -250,7 +230,7 @@
     "Tampon çözeltiler",
     "Titrasyon"
    ],
-   "kod": "MDN1204"
+   "kod": "MDN1203"
   },
   {
    "id": "maden-muhendisligi-teknik-resim",
@@ -276,7 +256,7 @@
     "Bilgisayar programları ile teknik resimlerin çizilmesi",
     "Dönem sonu sınavı"
    ],
-   "kod": "MDN1205"
+   "kod": "MDN1204"
   },
   {
    "id": "maden-muhendisligi-statik-ve-dinamik",
@@ -300,7 +280,7 @@
     "Ötelenme, dönme ve ivme hesaplanması",
     "Teğetsel kuvvet, Rölatif hız ve ivme"
    ],
-   "kod": "MDN1206"
+   "kod": "MDN1205"
   },
   {
    "id": "maden-muhendisligi-is-sagligi-ve-guvenligi-1",
@@ -328,6 +308,31 @@
    "kod": "MDN2101"
   },
   {
+   "id": "maden-muhendisligi-mineraloji-ve-petrografi",
+   "ad": "Mineraloji ve Petrografi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 7,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kristallerin fiziksel özellikleri",
+    "Kristallerin optik özellikleri ve kristal geometrisi",
+    "Kristal kimyası, doğal elementler",
+    "Sülfidler ve benzeri mineraller",
+    "Sülfotuzlar ve Halojen tuzlar",
+    "Oksitler ve Hidroksitler Karbonatlar boratlar nitratlar",
+    "Sülfatlar, volframatlar, molibdatlar, fosfatlar, arsenatlar, vanadatlar, silikatlar , kayaç yapan mineraller",
+    "Yer yuvarının genel özellikleri, yerin iç yapısı, yer kabuğunu oluşturan mineraller",
+    "Magmatik kayaçlar, oluşumu, konumları ve ortamları, yapı ve dokuları , magma",
+    "Diyoritik ve Gabroik kayaçlar, ultrabazik ve ultramafik kayaçlar, Piroklastikler",
+    "Sedimanter kayaçlar oluşum ortamları ve sınıflandırılmaları",
+    "Kırıntılı sedimanter kayaçlar, kimyasal sedimanter kayaçlar",
+    "Metamorfik kayaçlar, oluşum ortamları ve sınıflandırılmaları",
+    "Değişik metamorfizma ortamlarında oluşan kayaçlar"
+   ],
+   "kod": "MDN2102"
+  },
+  {
    "id": "maden-muhendisligi-mukavemet",
    "ad": "Mukavemet",
    "sinif": 2,
@@ -351,7 +356,32 @@
     "Burulma: b) Burulma formülü, güç iletimi",
     "Dönem sonu sınavı"
    ],
-   "kod": "MDN2102"
+   "kod": "MDN2103"
+  },
+  {
+   "id": "maden-muhendisligi-muhendislik-etigi",
+   "ad": "Mühendislik Etiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Giriş. Etik nedir?. Mühendislik etiğinin önemi, genel tanımlar",
+    "Etik tarihi, etik felsefesi",
+    "Temel Etik Kuramı Tipleri ve Etiğin Temel İlkeleri",
+    "Etik Gerekçelendirme ve Temellendirmeler",
+    "İş ve Meslek Etiği ve Bilimsel Mesleki Etik Standartlar",
+    "Mühendisliğin tarihçesi, mühendislik mesleğindeki etik değerler",
+    "Mühendislerin topluma, çalıştıkları kuruma, mesleğine ve çalışma arkadaşlarına karşı etik sorumlulukları",
+    "Mühendislerin topluma, çalıştıkları kuruma",
+    "TMMOB Mesleki Davranış İlkeleri",
+    "“Etik Problem” Nedir? Etik problemlerin çözülmesi",
+    "Mühendislikte etik sorunların ele verilmesi",
+    "Fikri mülkiyet hakları. Patent, basım hakkı, isim hakkı",
+    "İş Etiği, hukuksal ve kanuni düzenlemeler. Mevcut Örneklemelerin incelenmesi",
+    "Örnek mühendislik etik vaka örnekleri . Konular üzerinde tartışma"
+   ],
+   "kod": "MDN2104"
   },
   {
    "id": "maden-muhendisligi-diferansiyel-denklemler",
@@ -376,7 +406,7 @@
     "Euler-Cauchy diferensiyel denklemleri ve uygulaması",
     "Tekrar ve uygulamalar, Kısmi türevli diferensiyel denklemlere hazırlık"
    ],
-   "kod": "MDN2103"
+   "kod": "MDN2105"
   },
   {
    "id": "maden-muhendisligi-istatistik",
@@ -400,7 +430,7 @@
     "Çoklu Regrasyon Analizleri ve Çoklu Korelasyon",
     "Madencilikte regrasyon korelasyon analizleri uygulamaları"
    ],
-   "kod": "MDN2104"
+   "kod": "MDN2106"
   },
   {
    "id": "maden-muhendisligi-madenlerde-hazirlik-ve-kazi",
@@ -425,39 +455,14 @@
     "Özel kuyu açma yöntemleri",
     "Madenlerde hazırlık ve kazı işleriyle ilgili emniyet tüzüğü hükümleri"
    ],
-   "kod": "MDN2105"
-  },
-  {
-   "id": "maden-muhendisligi-muhendislik-etigi",
-   "ad": "Mühendislik Etiği",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.6,
-   "konuBasliklari": [
-    "Giriş. Etik nedir?. Mühendislik etiğinin önemi, genel tanımlar",
-    "Etik tarihi, etik felsefesi",
-    "Temel Etik Kuramı Tipleri ve Etiğin Temel İlkeleri",
-    "Etik Gerekçelendirme ve Temellendirmeler",
-    "İş ve Meslek Etiği ve Bilimsel Mesleki Etik Standartlar",
-    "Mühendisliğin tarihçesi, mühendislik mesleğindeki etik değerler",
-    "Mühendislerin topluma, çalıştıkları kuruma, mesleğine ve çalışma arkadaşlarına karşı etik sorumlulukları",
-    "Mühendislerin topluma, çalıştıkları kuruma",
-    "TMMOB Mesleki Davranış İlkeleri",
-    "“Etik Problem” Nedir? Etik problemlerin çözülmesi",
-    "Mühendislikte etik sorunların ele verilmesi",
-    "Fikri mülkiyet hakları. Patent, basım hakkı, isim hakkı",
-    "İş Etiği, hukuksal ve kanuni düzenlemeler. Mevcut Örneklemelerin incelenmesi",
-    "Örnek mühendislik etik vaka örnekleri . Konular üzerinde tartışma"
-   ],
-   "kod": "MDN2106"
+   "kod": "MDN2107"
   },
   {
    "id": "maden-muhendisligi-muhendislik-mekanigi",
    "ad": "Mühendislik Mekaniği",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş- Statik",
@@ -475,7 +480,7 @@
     "Kesme kuvveti ve eğilme momenti diyagramları",
     "Kirişlerde gerilmeler"
    ],
-   "kod": "MDN2107"
+   "kod": "MDN2108"
   },
   {
    "id": "maden-muhendisligi-bilgisayar-programlama",
@@ -500,7 +505,32 @@
     "Pointer’ler",
     "C++ giriş ve arayüz uygulamaları"
    ],
-   "kod": "MDN2108"
+   "kod": "MDN2109"
+  },
+  {
+   "id": "maden-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Diferansiyel denklem kavramı",
+    "Diferansiyel denklemlerin sınıflandırılması",
+    "Değişkenlerine ayrılabilen denklemler",
+    "Homojen denklemler",
+    "Tam diferansiyel denklemler",
+    "İntegral çarpanı",
+    "Birinci mertebeden diferansiyel denklemler",
+    "Birinci mertebeden yüksek dereceli denklemler",
+    "Birinci mertebeden diferansiyel denklemlerin uygulamaları",
+    "Yüksek mertebeden sabit katsayılı homojen diferansiyel denklemler",
+    "Yüksek mertebeden sabit katsayılı homojen olmayan diferansiyel denklemler",
+    "Sınır değer problemleri",
+    "Laplace ve ters laplace dönüşümleri",
+    "Laplace dönüşümünün uygulamaları"
+   ],
+   "kod": "MDN2110"
   },
   {
    "id": "maden-muhendisligi-dijital-okuryazarlik",
@@ -525,7 +555,7 @@
     "Sosyal Medya Saldırılarına İlişkin Hak ve Sorumluluklarımız, Sonuç ve Öneriler",
     "Sosyal medya ve yeni toplumsal hareketler"
    ],
-   "kod": "MDN2109"
+   "kod": "MDN2111"
   },
   {
    "id": "maden-muhendisligi-matematik-3",
@@ -549,7 +579,32 @@
     "Vektör fonksiyonlarında işlemler. Yay uzunluğu, eğrilik. Oskülatör düzlem, binormal, burulma",
     "Eğrisel integraller, Gren formülü. Yüzey integralleri, diverjans Stokes teoremleri, Ostragradski formülleri"
    ],
-   "kod": "MDN2110"
+   "kod": "MDN2112"
+  },
+  {
+   "id": "maden-muhendisligi-maden-yataklari",
+   "ad": "Maden Yatakları",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 10,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Maden yatakları jeolojisine giriş; temel kavram ve tanımlar",
+    "Maden yataklarının doğası, morfolojisi ve temel özellikleri",
+    "Maden yataklarında cevher dokuları ve yapıları",
+    "Akışkan kazanımları ve cevher oluşturan akışkanların özellikleri",
+    "Cevher kökenine ilişkin temel teoriler ve cevher oluşum süreçleri",
+    "Mineral parajenezi, alterasyon tipleri ve Jeotermometri, jeobarometri",
+    "Maden yataklarının genetik sınıflandırılması",
+    "Magmatik yataklar; kimberlit, karbonatit ve ortomagmatik cevherleşmeler",
+    "Pegmatit, IOCG&IOA yatakları",
+    "Skarn ve damar tipi cevherleşmeler",
+    "Porfiri yataklar",
+    "VMS, stratiform ve sedimanter yataklar",
+    "Epitermal ve diğer hidrotermal cevherleşme sistemleri",
+    "Kalıntı yataklar, süperjen zenginleşme ve maden aramalarında temel göstergeler"
+   ],
+   "kod": "MDN2201"
   },
   {
    "id": "maden-muhendisligi-akiskanlar-mekanigi",
@@ -574,31 +629,6 @@
     "Borularda ve açık kanallarda akış",
     "Borularda ve açık kanallarda akış (devam)",
     "Dönem sonu sınavı"
-   ],
-   "kod": "MDN2201"
-  },
-  {
-   "id": "maden-muhendisligi-maden-yataklari",
-   "ad": "Maden Yatakları",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 9,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Maden yatakları jeolojisine giriş; temel kavram ve tanımlar",
-    "Maden yataklarının doğası, morfolojisi ve temel özellikleri",
-    "Maden yataklarında cevher dokuları ve yapıları",
-    "Akışkan kazanımları ve cevher oluşturan akışkanların özellikleri",
-    "Cevher kökenine ilişkin temel teoriler ve cevher oluşum süreçleri",
-    "Mineral parajenezi, alterasyon tipleri ve Jeotermometri, jeobarometri",
-    "Maden yataklarının genetik sınıflandırılması",
-    "Magmatik yataklar; kimberlit, karbonatit ve ortomagmatik cevherleşmeler",
-    "Pegmatit, IOCG&IOA yatakları",
-    "Skarn ve damar tipi cevherleşmeler",
-    "Porfiri yataklar",
-    "VMS, stratiform ve sedimanter yataklar",
-    "Epitermal ve diğer hidrotermal cevherleşme sistemleri",
-    "Kalıntı yataklar, süperjen zenginleşme ve maden aramalarında temel göstergeler"
    ],
    "kod": "MDN2202"
   },
@@ -653,6 +683,30 @@
    "kod": "MDN2204"
   },
   {
+   "id": "maden-muhendisligi-topografya",
+   "ad": "Topoğrafya",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tanışma, Dersin tanıtımı, Kaynaklar",
+    "Genel kavramlar, ölçü birimleri, ölçü hataları ve hataların yayılma esasları",
+    "Basit ölçme aletleriyle harita alım yöntemleri",
+    "Yatay ve düşey açıların ölçülmesi",
+    "Alan hesaplama yöntemleri, arazi ölçüleri ve koordinat değerlerinden alan hesabı",
+    "Jeodezik koordinat sistemi, Temel ödevler",
+    "Poligon hesapları",
+    "Yükseklik ölçmeleri: Geometrik nivelman, yüzey nivelmanı, trigonomerik yükseklik ölçümü",
+    "Takeometri, klasik ve elektronik takeometrik alım, hesaplama ve çizim",
+    "Kesit işlemleri, en kesit ve boy kesit alımı, çizimi ve kesit alanlarının hesabı",
+    "Hacim hesaplamaları",
+    "Harita ve planların çizimi, Uydu tekniklerinin Topografyada kullanımı",
+    "Genel tekrar"
+   ],
+   "kod": "MDN2205"
+  },
+  {
    "id": "maden-muhendisligi-is-sagligi-ve-guvenligi-2",
    "ad": "İş Sağlığı ve Güvenliği II",
    "sinif": 2,
@@ -674,30 +728,6 @@
     "İş makinelerinde güvenlik",
     "Kimyasal risk etmenleri",
     "Parlayıcı ve patlayıcı maddeler"
-   ],
-   "kod": "MDN2205"
-  },
-  {
-   "id": "maden-muhendisligi-topografya",
-   "ad": "Topoğrafya",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Tanışma, Dersin tanıtımı, Kaynaklar",
-    "Genel kavramlar, ölçü birimleri, ölçü hataları ve hataların yayılma esasları",
-    "Basit ölçme aletleriyle harita alım yöntemleri",
-    "Yatay ve düşey açıların ölçülmesi",
-    "Alan hesaplama yöntemleri, arazi ölçüleri ve koordinat değerlerinden alan hesabı",
-    "Jeodezik koordinat sistemi, Temel ödevler",
-    "Poligon hesapları",
-    "Yükseklik ölçmeleri: Geometrik nivelman, yüzey nivelmanı, trigonomerik yükseklik ölçümü",
-    "Takeometri, klasik ve elektronik takeometrik alım, hesaplama ve çizim",
-    "Kesit işlemleri, en kesit ve boy kesit alımı, çizimi ve kesit alanlarının hesabı",
-    "Hacim hesaplamaları",
-    "Harita ve planların çizimi, Uydu tekniklerinin Topografyada kullanımı",
-    "Genel tekrar"
    ],
    "kod": "MDN2206"
   },
@@ -752,6 +782,31 @@
    "kod": "MDN2208"
   },
   {
+   "id": "maden-muhendisligi-cevher-hazirlama-1",
+   "ad": "Cevher Hazırlama I",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Cevher Hazırlamaya Giriş. Cevher hazırlamada Temel Kavramlar",
+    "Cevher Hazırlamanın Önemi. Cevher Hazırlamanın amaçları",
+    "Konsantrasyon oranı, Tenör ve verim kavramları. Metalurjik denge hesapları",
+    "Kırma-öğütme teorileri (Rittinger, Kick ve Bond teorileri)",
+    "Kırmada etken olan kuvvetler. Kırma Devreleri. Ufalama Oranı",
+    "Primer Kırıcılar. Sekonder kırıcılar. Tersiyer Kırıcılar",
+    "Eleme ve elek çeşitleri. Eleme grafiklerinin çizimi ve yorumlanması",
+    "Eleme ve elek çeşitleri. Eleme grafiklerinin çizimi ve yorumlanması (devam)",
+    "Öğütme ve temel kavramlar. Kritik hız",
+    "Öğütme. Öğütücü ortam çeşitleri. Değirmen tipleri",
+    "Bilyalı değirmen, Çubuklu değirmen, Otojen Değirmen. İnce tane boyutunda öğütme yapan değirmenler",
+    "Değirmen tasarımı. Öğütme Devreleri. Bond İş indeksi",
+    "Klasifikasyon ve Sınıflandırıcılar. Hidrosiklon ve Siklon",
+    "Hidrolik klasifikatörler. Mekanik klasifikatörler. Değirmen-klasifikatör devreleri"
+   ],
+   "kod": "MDN3101"
+  },
+  {
    "id": "maden-muhendisligi-kaya-mekanigi",
    "ad": "Kaya Mekaniği",
    "sinif": 3,
@@ -774,31 +829,6 @@
     "Kaya kütle sınıflama sistemleri,Kaya Şev Stabilite Analizi",
     "Verilen ödevlerin sunumu ve tartışma",
     "Dönem sonu sınavı"
-   ],
-   "kod": "MDN3101"
-  },
-  {
-   "id": "maden-muhendisligi-cevher-hazirlama-1",
-   "ad": "Cevher Hazırlama I",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Cevher Hazırlamaya Giriş. Cevher hazırlamada Temel Kavramlar",
-    "Cevher Hazırlamanın Önemi. Cevher Hazırlamanın amaçları",
-    "Konsantrasyon oranı, Tenör ve verim kavramları. Metalurjik denge hesapları",
-    "Kırma-öğütme teorileri (Rittinger, Kick ve Bond teorileri)",
-    "Kırmada etken olan kuvvetler. Kırma Devreleri. Ufalama Oranı",
-    "Primer Kırıcılar. Sekonder kırıcılar. Tersiyer Kırıcılar",
-    "Eleme ve elek çeşitleri. Eleme grafiklerinin çizimi ve yorumlanması",
-    "Eleme ve elek çeşitleri. Eleme grafiklerinin çizimi ve yorumlanması (devam)",
-    "Öğütme ve temel kavramlar. Kritik hız",
-    "Öğütme. Öğütücü ortam çeşitleri. Değirmen tipleri",
-    "Bilyalı değirmen, Çubuklu değirmen, Otojen Değirmen. İnce tane boyutunda öğütme yapan değirmenler",
-    "Değirmen tasarımı. Öğütme Devreleri. Bond İş indeksi",
-    "Klasifikasyon ve Sınıflandırıcılar. Hidrosiklon ve Siklon",
-    "Hidrolik klasifikatörler. Mekanik klasifikatörler. Değirmen-klasifikatör devreleri"
    ],
    "kod": "MDN3102"
   },
@@ -828,6 +858,56 @@
    "kod": "MDN3103"
   },
   {
+   "id": "maden-muhendisligi-maden-ekonomisi",
+   "ad": "Maden Ekonomisi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Maden ekonomisine giriş",
+    "Üretim giderleri (Sabit ve değişken giderler)",
+    "Üretim giderleri (ort gider,marjinal maliyet)",
+    "Üretim gelirleri",
+    "İşletmelerde başabaş noktası analizi",
+    "Lineer olmayan başabaş noktası analizi",
+    "Amortisman, amortisman yöntemleri",
+    "Eşdeğerlik ve bileşik faiz",
+    "Eşdeğerlik ve bileşik faiz",
+    "Yatırım projelerinin hazırlanması",
+    "Yatırım projelerinin değerlendirilmesi",
+    "Yatırım projesi planlama yöntemleri",
+    "Yatırım projesi planlama yöntemleri",
+    "Ücret Sistemleri"
+   ],
+   "kod": "MDN3104"
+  },
+  {
+   "id": "maden-muhendisligi-jeofizik",
+   "ad": "Jeofizik",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Yerkürenin katmanlı yapısının çeşitli jeofizik yöntemler kullanılarak incelenmesi",
+    "Depremlerin ve levha tektoniği kuramının anlaşılması",
+    "Sismoloji",
+    "Gravite",
+    "Elektrik",
+    "Elektromanyetik",
+    "Sismik",
+    "Radyoaktivite ve kuyu logları yöntemlerinin kullanılması",
+    "Yeraltı suyu",
+    "Kömür",
+    "Petrol-doğal gaz",
+    "Madencilik",
+    "Endüstri ve radyoaktif mineral aramalarında kullanılan jeofizik yöntemlerin tanımlanması",
+    "Çevre jeofiziği ve arkeo-jeofizik araştırmalarında seçilmiş konular"
+   ],
+   "kod": "MDN3105"
+  },
+  {
    "id": "maden-muhendisligi-girisimcilik-1",
    "ad": "Girişimcilik",
    "sinif": 3,
@@ -850,14 +930,14 @@
     "Başarılı Girişimcilik Öyküleri",
     "Yerel Girişimcilik, Genel Değerlendirme"
    ],
-   "kod": "MDN3104"
+   "kod": "MDN3106"
   },
   {
    "id": "maden-muhendisligi-madenlerde-havalandirma",
    "ad": "Madenlerde Havalandırma",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 6,
+   "okul": 7,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş",
@@ -876,30 +956,6 @@
     "Havalandırma Termodinamiği"
    ],
    "kod": "MDN3201"
-  },
-  {
-   "id": "maden-muhendisligi-maden-makineleri",
-   "ad": "Maden Makineleri",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.67,
-   "konuBasliklari": [
-    "Motor nedir",
-    "Benzinli motor",
-    "Dizel motor",
-    "İş makinaları",
-    "Açık ocak makinaları",
-    "İş makinaları-yeraltı",
-    "Güç hesapları",
-    "Hidrolik ve pnömatik sistemler",
-    "Motor ve makina seçimi",
-    "Arızalar ve çözümleri",
-    "Arızalar ve çözümleri",
-    "Maden şantiyeleri yardımcı donanımı",
-    "Kaynak ve diğer yardımcı işlemler"
-   ],
-   "kod": "MDN3202"
   },
   {
    "id": "maden-muhendisligi-flotasyon",
@@ -924,6 +980,31 @@
     "Polar olmayan minerallerin flotasyonu",
     "Flotasyon teknikleri, cevher özellikleri",
     "Flotasyon teknikleri, pulp özellikleri, flotasyon makineleri"
+   ],
+   "kod": "MDN3202"
+  },
+  {
+   "id": "maden-muhendisligi-cevher-hazirlama-2",
+   "ad": "Cevher Hazırlama II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Cevher zenginleştirmenin tanımı ve önemi",
+    "Uygulama amacı ve uygulama alanları",
+    "Zenginleştirmede yararlanılan mineral özellikleri",
+    "Zenginleştirme yöntemleri ve yöntem seçimi",
+    "Temel zenginleştirme devre (Course Description) tertipleri",
+    "Zenginleştirme sonuçlarının değerlendirilmesi",
+    "Tane serbestleşmesi",
+    "Boyuta göre sınıflandırma ile zenginleştirme",
+    "Ayıklama ile zenginleştirme",
+    "Tanelerin akışkan ortamlardaki hareketleri ve gravite zenginleştirmesindeki önemi",
+    "Ağır ortam ile zenginleştirme yöntemleri",
+    "Jig ile zenginleştirme",
+    "Tabaka halinde akış ile zenginleştirme ve santrifüjlü ayırıcılar",
+    "Manyetik ayırma, elektrostatik ayırma"
    ],
    "kod": "MDN3203"
   },
@@ -1003,31 +1084,6 @@
    "kod": "MDN3206"
   },
   {
-   "id": "maden-muhendisligi-cevher-hazirlama-2",
-   "ad": "Cevher Hazırlama II",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Cevher zenginleştirmenin temel prensipleri ve zenginleştirme yöntemlerinin genel sınıflandırılması",
-    "Yoğunluk farkına dayalı zenginleştirme genel tanımı ve esasları",
-    "Ağır Ortam Ayırıcıları Tanıtımı, çalışma esasları",
-    "Ağır Ortam Ayırıcıları çalışma esasları ve Uygulamaları",
-    "Jig ile zenginleştirme",
-    "Jig ile zenginleştirme çalışma esasları ve Uygulamaları",
-    "Tabaka halinde akan akışkan ortamda zenginleştirme",
-    "Santrifüj esaslı yoğunluğa dayalı zenginleştirme",
-    "Yoğunluğa dayalı zenginleştirme yöntemi uygulaması ve sonuçların değerlendirilmesi",
-    "Manyetik Ayırma ile Zenginleştirme",
-    "Elektrostatik Ayırma ile Zenginleştirme",
-    "Flotasyon ve Uygulamaları",
-    "Kimyasal zenginleştirme ve Uygulamaları",
-    "Zenginleştirme tesis akım şemalarının incelenmesi ve değerlendirilmesi"
-   ],
-   "kod": "MDN3207"
-  },
-  {
    "id": "maden-muhendisligi-aglomerasyon",
    "ad": "Aglomerasyon",
    "sinif": 3,
@@ -1050,7 +1106,7 @@
     "Pelet Sertleştirme",
     "Sinterleme"
    ],
-   "kod": "MDN3208"
+   "kod": "MDN3207"
   },
   {
    "id": "maden-muhendisligi-cevher-zenginlestirme-1",
@@ -1075,7 +1131,7 @@
     "Fiziko-kimyasal Zenginleştirme",
     "Kimyasal Zenginleştirme"
    ],
-   "kod": "MDN3209"
+   "kod": "MDN3208"
   },
   {
    "id": "maden-muhendisligi-tahkimat",
@@ -1100,7 +1156,32 @@
     "Beton tahkimat",
     "Dolgu işlemleri"
    ],
-   "kod": "MDN3210"
+   "kod": "MDN3209"
+  },
+  {
+   "id": "maden-muhendisligi-maden-makineleri",
+   "ad": "Maden Makineleri",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 7,
+   "zorunluOrani": 0.71,
+   "konuBasliklari": [
+    "Basınçlı hava, izotermik ve adyabatik sıkıştırma",
+    "Kompresör ve motor işleri",
+    "Soğutucular",
+    "Şebeke hesapları",
+    "Pnömatik ramble makineleri ve boruları",
+    "Hava ihtiyacı ve güç hesapları",
+    "Maden kuyuları, tasarım prensipleri",
+    "Kuyu nakliye (ihraç) sistemlerinin seçimi, tasarımı ve kıyaslaması",
+    "Nakliye halatları, tasarım hesapları",
+    "Kuleler, tasarım hesapları",
+    "Kuyu nakliye araçları: kafes ve skip sistemleri",
+    "Tambur ve koepe nakliye sistemleri, tasarım hesapları",
+    "Kuyu nakliye tesislerinin dinamiği",
+    "Kuyu dibi düzenleri"
+   ],
+   "kod": "MDN4101"
   },
   {
    "id": "maden-muhendisligi-komur-hazirlama-teknolojisi",
@@ -1126,7 +1207,7 @@
     "Tikiner dizaynı ve boyutlandırılması",
     "Dönem sonu sınavı"
    ],
-   "kod": "MDN4101"
+   "kod": "MDN4102"
   },
   {
    "id": "maden-muhendisligi-madencilikte-bilgisayar-uygulamalari",
@@ -1152,7 +1233,7 @@
     "DELPAT programının tanıtılması ve uygulaması",
     "Dönem sonu sınavı"
    ],
-   "kod": "MDN4102"
+   "kod": "MDN4103"
   },
   {
    "id": "maden-muhendisligi-muhendislik-ekonomisi",
@@ -1175,7 +1256,7 @@
     "Bağılım ve bağımsız proje kavramı ve değerlendirmesi",
     "Proje değerlendirme konuları tekrarı ve uygulama. Kiralama - Satın alma analizi"
    ],
-   "kod": "MDN4103"
+   "kod": "MDN4104"
   },
   {
    "id": "maden-muhendisligi-delme-ve-patlatma",
@@ -1200,7 +1281,7 @@
     "Titreşim kontrolü ve zaman aralığı kavramı",
     "Patlatmada yeni teknolojiler"
    ],
-   "kod": "MDN4104"
+   "kod": "MDN4105"
   },
   {
    "id": "maden-muhendisligi-komur-hazirlama-ve-teknolojisi",
@@ -1225,15 +1306,15 @@
     "Yüksek sıcaklık karbonizasyonu,Metalurjik kok üretimi, Klasik kok fırınında koklaştırma",
     "Kömürlerin gazlaştırılması ve sıvılaştırılması"
    ],
-   "kod": "MDN4105"
+   "kod": "MDN4106"
   },
   {
    "id": "maden-muhendisligi-maden-hukuku",
    "ad": "Maden Hukuku",
    "sinif": 4,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 0.67,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.75,
    "konuBasliklari": [
     "Giriş ve Amaç, Kaynaklar. Maden hukukunun konusu ve nitelikleri. Maden hukukunun kaynakları",
     "Maden Hukuku ile İlgili Yasal Kaynaklar",
@@ -1250,7 +1331,7 @@
     "Daimi Nezaretçilik ve Maden Mühendisinin Sorumluluğu. (Devam)",
     "Madencilikte ÇED Uygulamaları ve Doğaya Yeniden Kazandırma çalışmaları. Genel değerlendirmeler ve tartışmalar"
    ],
-   "kod": "MDN4106"
+   "kod": "MDN4201"
   },
   {
    "id": "maden-muhendisligi-madencilik-ve-cevre",
@@ -1274,7 +1355,7 @@
     "Madencilik Sektöründe Atık Yönetimi",
     "Rehabilitasyon, Rekültüvasyon, Restorasyon, Rekreasyon Terimlerinin Tartışılması Madencilikte Yeri"
    ],
-   "kod": "MDN4201"
+   "kod": "MDN4202"
   },
   {
    "id": "maden-muhendisligi-hidrometalurji",
@@ -1299,7 +1380,7 @@
     "Wolframın Hidrometalurji ile Zenginleştirilmesi",
     "Titanın Hidrometalurji ile Zenginleştirilmesi"
    ],
-   "kod": "MDN4202"
+   "kod": "MDN4203"
   },
   {
    "id": "maden-muhendisligi-tesis-yonetimi-ve-isletmesi",
@@ -1324,7 +1405,7 @@
     "Halkla ilişkiler",
     "Toplam Kalite Yönetimi"
    ],
-   "kod": "MDN4203"
+   "kod": "MDN4204"
   }
  ]
 }

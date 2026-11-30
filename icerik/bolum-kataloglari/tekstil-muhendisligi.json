@@ -1,11 +1,16 @@
 {
  "bolum": "tekstil-muhendisligi",
- "okulSayisi": 4,
+ "okulSayisi": 5,
  "kaynaklar": [
   {
    "universite": "Adıyaman Üniversitesi",
    "program": "Tekstil Mühendisliği Programı",
    "kaynak": "https://obs.adiyaman.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1492"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Tekstil Mühendisliği Lisans Programı 2009-2010 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1133"
   },
   {
    "universite": "Kahramanmaraş Sütçü İmam Üniversitesi",
@@ -26,38 +31,42 @@
  "dersler": [
   {
    "ortak": "fizik-1",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "matematik-1",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "matematik-2",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 4
+   "okul": 5
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 3
+   "okul": 4
+  },
+  {
+   "ortak": "lineer-cebir",
+   "okul": 2
   },
   {
    "id": "tekstil-muhendisligi-genel-kimya",
    "ad": "Genel Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Bilimde belirsizlik ve anlamlı rakamlar, brim sistemleri",
@@ -76,6 +85,56 @@
     "Genel Tekrar"
    ],
    "kod": "TKS1101"
+  },
+  {
+   "id": "tekstil-muhendisligi-teknik-resim-1",
+   "ad": "Teknik Resim I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tenik resim tanımı,resim kağıtları,çizgi türleri ve özellikleri, ölçek tanımı, ölçek çeşitleri",
+    "İzdüşümün tanımı ve çeşitleri, merkezi izdüşüm, paralel izdüşüm, izdüşüm düzlemleri, noktanın izdüşümü",
+    "Ortografik görünüş ilkeleri, bir cismin ön, sol ve üst görünüşünün belirlenmesi ve çizimi",
+    "Tek görünüşle ifade edilen parçalar, İki görünüşle ifade edilen parçalar, üç görünüşle ifade edilen parçalar",
+    "Ölçülendirmede genel ilkeler, ölçü çizgileri ve özellikleri, ölçülendirme türleri",
+    "Cad Nedir ? Cad Programlarının Özellikleri Autocad’in Çalıştırılması Autocad Ekranı Giriş Penceresi Araç",
+    "Çizim araç çubuğu komutları",
+    "Obje yakalama araç çubuğu, OSNAP komutu, Snap ve grid ayarları, OSNAP modları",
+    "Ölçülendirme araç çubuğu, lineer ölçülendirme, Aligned, Radius, Diameter,angular, Baseline,Continue",
+    "Modify toolbar, Erase, copy object, Mirror, offset, array, move, rotate, trim, extend, chamfer, fillet,explode",
+    "Koordinat sistemleri; , Dünya koordinat sistemi,Kişisel koordinat sistemi,object ucs, face ucs",
+    "Kesit alma, tarama çizgileri ve özelliklerini ayarlama (Hatch Komutu), tarama bölgesini seçme",
+    "Edit Hatch, Edit polyline, edit multiline,edit spline",
+    "Toleranslar"
+   ],
+   "kod": "TKS1102"
+  },
+  {
+   "id": "tekstil-muhendisligi-tekstil-muhendisligine-giris",
+   "ad": "Tekstil Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Mühendis, tekstil ve tekstil mühendisliği kavramları",
+    "Tekstil sektörünün Türkiye ve dünyadaki yeri, çalışma alanları",
+    "Tekstilde kullanılan doğal ve yapay liflerin tanıtılması",
+    "İplik üretim sistemlerinin sınıflandırılması ve kısa açıklaması",
+    "İpliğin temel özellikleri ve katlı ipliklerin gösterimi",
+    "Dokuma kumaşlar, dokuma hazırlık işlemleri ve dokuma makineleri",
+    "Kumaş üretim yöntemlerinin sınıflandırılması ve kumaşları karakterize eden temel özellikler",
+    "Örme kumaşlar, üretim yöntemleri ve makineleri",
+    "Dokusuz yüzey (Non-woven) ürünleri ve üretim yöntemleri",
+    "Tekstil terbiyesinde temel kavramlar, ön terbiye işlemleri",
+    "Tekstil boyar maddeleri ve boyama makinelerinin tanıtımı",
+    "Tekstilde baskı teknikleri ve bitim (apre) işlemleri",
+    "Konfeksiyonda üretim aşamalarının tanıtılması",
+    "Genel Tekrar"
+   ],
+   "kod": "TKS1103"
   },
   {
    "id": "tekstil-muhendisligi-dogal-lifler",
@@ -100,32 +159,7 @@
     "İpek liflerinin fiziksel ve kimyasal özellikleri",
     "Genel Tekrar"
    ],
-   "kod": "TKS1102"
-  },
-  {
-   "id": "tekstil-muhendisligi-teknik-resim-1",
-   "ad": "Teknik Resim I",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Tenik resim tanımı,resim kağıtları,çizgi türleri ve özellikleri, ölçek tanımı, ölçek çeşitleri",
-    "İzdüşümün tanımı ve çeşitleri, merkezi izdüşüm, paralel izdüşüm, izdüşüm düzlemleri, noktanın izdüşümü",
-    "Ortografik görünüş ilkeleri, bir cismin ön, sol ve üst görünüşünün belirlenmesi ve çizimi",
-    "Tek görünüşle ifade edilen parçalar, İki görünüşle ifade edilen parçalar, üç görünüşle ifade edilen parçalar",
-    "Ölçülendirmede genel ilkeler, ölçü çizgileri ve özellikleri, ölçülendirme türleri",
-    "Cad Nedir ? Cad Programlarının Özellikleri Autocad’in Çalıştırılması Autocad Ekranı Giriş Penceresi Araç",
-    "Çizim araç çubuğu komutları",
-    "Obje yakalama araç çubuğu, OSNAP komutu, Snap ve grid ayarları, OSNAP modları",
-    "Ölçülendirme araç çubuğu, lineer ölçülendirme, Aligned, Radius, Diameter,angular, Baseline,Continue",
-    "Modify toolbar, Erase, copy object, Mirror, offset, array, move, rotate, trim, extend, chamfer, fillet,explode",
-    "Koordinat sistemleri; , Dünya koordinat sistemi,Kişisel koordinat sistemi,object ucs, face ucs",
-    "Kesit alma, tarama çizgileri ve özelliklerini ayarlama (Hatch Komutu), tarama bölgesini seçme",
-    "Edit Hatch, Edit polyline, edit multiline,edit spline",
-    "Toleranslar"
-   ],
-   "kod": "TKS1103"
+   "kod": "TKS1104"
   },
   {
    "id": "tekstil-muhendisligi-temel-bilgi-teknolojileri-1",
@@ -150,31 +184,6 @@
     "Etkin ve güvenli internet kullanımı bilgisi verilmesi",
     "Genel Tekrar"
    ],
-   "kod": "TKS1104"
-  },
-  {
-   "id": "tekstil-muhendisligi-tekstil-muhendisligine-giris",
-   "ad": "Tekstil Mühendisliğine Giriş",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Mühendis, tekstil ve tekstil mühendisliği kavramları",
-    "Tekstil sektörünün Türkiye ve dünyadaki yeri, çalışma alanları",
-    "Tekstilde kullanılan doğal ve yapay liflerin tanıtılması",
-    "İplik üretim sistemlerinin sınıflandırılması ve kısa açıklaması",
-    "İpliğin temel özellikleri ve katlı ipliklerin gösterimi",
-    "Dokuma kumaşlar, dokuma hazırlık işlemleri ve dokuma makineleri",
-    "Kumaş üretim yöntemlerinin sınıflandırılması ve kumaşları karakterize eden temel özellikler",
-    "Örme kumaşlar, üretim yöntemleri ve makineleri",
-    "Dokusuz yüzey (Non-woven) ürünleri ve üretim yöntemleri",
-    "Tekstil terbiyesinde temel kavramlar, ön terbiye işlemleri",
-    "Tekstil boyar maddeleri ve boyama makinelerinin tanıtımı",
-    "Tekstilde baskı teknikleri ve bitim (apre) işlemleri",
-    "Konfeksiyonda üretim aşamalarının tanıtılması",
-    "Genel Tekrar"
-   ],
    "kod": "TKS1105"
   },
   {
@@ -182,7 +191,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Elektromanyetik kavramların temel prensip ve kuramları",
@@ -201,6 +210,31 @@
     "Genel Tekrar"
    ],
    "kod": "TKS1201"
+  },
+  {
+   "id": "tekstil-muhendisligi-statik",
+   "ad": "Statik",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Newton Hareket yasaları",
+    "Vektörler",
+    "Parçacık dengesi",
+    "Kuvvet ve Bileşenleri",
+    "Katı cisimler",
+    "Dış ve İç Kuvvetler, Kuvvetin Momenti",
+    "Kuvvetin eksenlere göre momenti",
+    "Kuvvet çiftleri",
+    "Katı cisimlerin dengesi",
+    "İki ve üç boyutta denge",
+    "Yayılı kuvvetler",
+    "İki boyutlu cisimlerin ağırlık merkezi",
+    "Krişler üzerindeki yayılı kuvvetler",
+    "Yapıların analizi"
+   ],
+   "kod": "TKS1202"
   },
   {
    "id": "tekstil-muhendisligi-organik-kimya",
@@ -225,7 +259,7 @@
     "Esterler, aminler, ve fenoller: adlandırma, strüktür, elde etme, reaksiyonlar",
     "Esterler, aminler, ve fenoller: adlandırma, strüktür, elde etme, reaksiyonlar"
    ],
-   "kod": "TKS1202"
+   "kod": "TKS1203"
   },
   {
    "id": "tekstil-muhendisligi-teknik-resim-2",
@@ -250,7 +284,7 @@
     "Katı modelleme ve düzenleme/ 3 boyutlu giydirme (rendering)",
     "Genel Tekrar"
    ],
-   "kod": "TKS1203"
+   "kod": "TKS1204"
   },
   {
    "id": "tekstil-muhendisligi-is-sagligi-ve-guvenligi",
@@ -275,7 +309,7 @@
     "Temel İlkyardım",
     "Konuların tekrarı ve telafi dersi"
    ],
-   "kod": "TKS1204"
+   "kod": "TKS1205"
   },
   {
    "id": "tekstil-muhendisligi-kimyasal-lifler",
@@ -299,14 +333,14 @@
     "Polivinil türevi lifler. Poliakrilonitril liflerinin üretimi",
     "Poliolefin (polietilen, polipropilen) ve poliüretan (Spandex-likra) liflerinin üretim yöntemleri"
    ],
-   "kod": "TKS1205"
+   "kod": "TKS1206"
   },
   {
    "id": "tekstil-muhendisligi-dinamik",
    "ad": "Dinamik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Dinamik",
@@ -328,10 +362,10 @@
   },
   {
    "id": "tekstil-muhendisligi-malzeme-bilimi",
-   "ad": "Malzeme Bilgisi",
+   "ad": "Malzeme Bilimi",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Dersin tanıtım formlarının dağıtılması, dersin içeriğinin tanıtılması, malzeme bilgisine giriş",
@@ -354,36 +388,11 @@
    "kod": "TKS2102"
   },
   {
-   "id": "tekstil-muhendisligi-statik",
-   "ad": "Statik",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Newton Hareket yasaları",
-    "Vektörler",
-    "Parçacık dengesi",
-    "Kuvvet ve Bileşenleri",
-    "Katı cisimler",
-    "Dış ve İç Kuvvetler, Kuvvetin Momenti",
-    "Kuvvetin eksenlere göre momenti",
-    "Kuvvet çiftleri",
-    "Katı cisimlerin dengesi",
-    "İki ve üç boyutta denge",
-    "Yayılı kuvvetler",
-    "İki boyutlu cisimlerin ağırlık merkezi",
-    "Krişler üzerindeki yayılı kuvvetler",
-    "Yapıların analizi"
-   ],
-   "kod": "TKS2103"
-  },
-  {
    "id": "tekstil-muhendisligi-tekstil-kimyasi",
    "ad": "Tekstil Kimyası",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Tekstil liflerinin sınıflandırılması ve liflerin morfolojik ve kimyasal yapısı",
@@ -401,7 +410,7 @@
     "Polipropilen ve polietilen liflerinin yapısı ve özellikleri",
     "Yüksek performanslı lifler hakkında genel bilgi"
    ],
-   "kod": "TKS2104"
+   "kod": "TKS2103"
   },
   {
    "id": "tekstil-muhendisligi-renk-bilgisi",
@@ -427,7 +436,7 @@
     "Ödev anlatımı",
     "Spektrofotometre kullanımında püf noktalar"
    ],
-   "kod": "TKS2105"
+   "kod": "TKS2104"
   },
   {
    "id": "tekstil-muhendisligi-iplikcilik-esaslari",
@@ -454,7 +463,7 @@
     "Fabrika Gezisi",
     "Ev ödevi sunumları"
    ],
-   "kod": "TKS2106"
+   "kod": "TKS2105"
   },
   {
    "id": "tekstil-muhendisligi-ormecilik-esaslari",
@@ -480,39 +489,14 @@
     "Örme kumaşlarda hataları giderme çareleri",
     "Genel Değerlendirme"
    ],
-   "kod": "TKS2107"
-  },
-  {
-   "id": "tekstil-muhendisligi-makine-elemanlari",
-   "ad": "Makine Elemanları",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.75,
-   "konuBasliklari": [
-    "Makine Tasarımına Giriş; Mühendislik malzemeleri: çubuklar, saclar, plakalar",
-    "Yorulma; Bağlama elemanları: Vidalar, cıvatalar, perçinler",
-    "Güç Vidaları; Vida-cıvata hesapları",
-    "Güç iletimi: Miller ve akslar",
-    "Güç iletimi: Kamalar, pim ve pernolar",
-    "Güç iletimi: Kaplinler",
-    "Sürtünmeli Yataklar ve Rulmanlar",
-    "Dişliler ve dişli kutuları",
-    "Dişliler ve dişli kutuları",
-    "Kayış kasnak mekanizmaları",
-    "Zincirler ve zincir dişli mekanizmaları",
-    "Fren ve kavramalar",
-    "Yaylar ve sönümleyiciler",
-    "Motorlar"
-   ],
-   "kod": "TKS2201"
+   "kod": "TKS2106"
   },
   {
    "id": "tekstil-muhendisligi-diferansiyel-denklemler",
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Diferensiyel denklemler, derece, mertebe ve diferensiyel denklemlerin sınıflandırması",
@@ -529,14 +513,14 @@
     "Mertebenin düşürülmesi",
     "Cauchy-Euler diferensiyel denklemleri"
    ],
-   "kod": "TKS2202"
+   "kod": "TKS2201"
   },
   {
    "id": "tekstil-muhendisligi-mukavemet",
    "ad": "Mukavemet",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Tanımlamalar ve dersin içeriği",
@@ -554,14 +538,14 @@
     "Kırılma ve akma teorileri",
     "Elastik şekil değiştirme enerjisi"
    ],
-   "kod": "TKS2203"
+   "kod": "TKS2202"
   },
   {
    "id": "tekstil-muhendisligi-orme-teknolojisi",
    "ad": "Örme Teknolojisi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 2,
+   "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Örmeciliğin tanımı ve sınıflandırılması ve Yuvarlak örme teknolojisine giriş (temel tanım ve terimler ile",
@@ -578,7 +562,57 @@
     "Temel çözgülü örme kumaş yapıları ve özellikleri",
     "Temel çözgülü örme kumaş yapıları ve özellikleri"
    ],
+   "kod": "TKS2203"
+  },
+  {
+   "id": "tekstil-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Termodinamiğin temel kavramları; Hal ve denge",
+    "Hal değişimleri, çevrimler, sıcaklık, termodinamiğin sıfırıncı yasası",
+    "Saf maddenin özellikleri",
+    "İdeal gaz hal denklemi, Sıkıştırılabilme çarpanı",
+    "Termodinamiğin birinci yasasına giriş: Isı geçişi ve iş Mekanik iş",
+    "Birinci yasa, kapalı sistemler, özgül ısılar ideal gazların iç enerji entalpi ve özgül ısıları",
+    "Kontrol hacimlerin termodinamik çözümlemesi",
+    "Sürekli akışlı açık sistemler",
+    "Termodinamiğin ikinci yasasına giriş",
+    "Isıl enerji depoları,Isı makineleri, Soğutma makineleri ve ısı pompaları",
+    "Tersinir ve tersinmez hal değişimi",
+    "Entropi: Entropi denklikleri, Entropi değişimleri",
+    "Güç ve enerji çevrimleri: Carnot çevrimi, Rankine çevrimi",
+    "Soğutma çevrimleri"
+   ],
    "kod": "TKS2204"
+  },
+  {
+   "id": "tekstil-muhendisligi-dokuma-teknolojisi-1",
+   "ad": "Dokuma Teknolojisi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dokuma temel bilgileri : çözgü, atkı, örgü, dokuma mak. v.b",
+    "Dokumacılık esasları",
+    "Dokuma makinasının çalışma prensibi ve hareketleri",
+    "Dokuma tezgahının çalışma prensibi ve ana hareketlerin zamanlanması",
+    "Dokuma kumaş analizi",
+    "Dokuma hazırlık genel bilgileri",
+    "Seri çözgü, çalışma prensibi, seri çözgü hesapları, verimli kullanma teknikleri",
+    "Konik çözgü, çalışma prensibi,konik çözgü hesapları,verimli kullanma teknikleri",
+    "Konik çözgü, çalışma prensibi,konik çözgü hesapları,verimli kullanma teknikleri",
+    "Haşıl maddeleri, haşıl yardımcı maddeleri,haşıl reçeteleri",
+    "Haşıl makinaları, haşıl makinası proses ayarları",
+    "Haşıl makinalarını verimli kullanma yolları",
+    "Tahar makinaları,düğüm makinaları",
+    "Genel Tekrar"
+   ],
+   "kod": "TKS2205"
   },
   {
    "id": "tekstil-muhendisligi-tekstil-yardimci-maddeleri",
@@ -603,7 +637,31 @@
     "Enzimler",
     "Konuların tekrarı ve telafi dersi"
    ],
-   "kod": "TKS2205"
+   "kod": "TKS2206"
+  },
+  {
+   "id": "tekstil-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Analiz",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Giriş: Matematiksel Modelleme ve Mühendislik Problemlerinin Çözümü",
+    "Yaklaştırma ve Yuvarlatma Hataları, Kesme Hataları ve Taylor Serisi",
+    "Doğrusal Olmayan (Nonlineer) Denklemlerin Çözümleri",
+    "Doğrusal Olmayan (Nonlineer) Denklemlerin Çözümleri, Açık Yöntemler",
+    "Kare olmayan (Dikdörtgen) matrislerin tersinin alınması ve Mühendislikte uygulamaları",
+    "Doğrusal Denklem Sistemlerinin Sayısal Çözümleri",
+    "Doğrusal Denklem Sistemlerinin Sayısal Çözümleri: Tekrarlamalı Yöntemler, Jacobi, Gaus-Seidel, SOR yöntemi",
+    "Doğrusal Olmayan (Nonlineer) Denklem Sistemlerinin Çözümü",
+    "Eğri uydurma: En Küçük Kareler Regresyonu ve polinom çözümler",
+    "Eğri uydurma: İnterpolasyon, Lagrange Polinomu, Diferansiyel Quadrature metodu (DQM) katsayıları hesabı",
+    "Sayısal Türev: DQM ile çözüm, Sonlu Farklar Metodu",
+    "Sayısal İntegral: Yamuk Kuralı, Simpson Kuralı,Integral Quadrature ile çözüm",
+    "Adi Diferansiyel Denklemler: Seriler ile Çözüm, Runge-Kutta Yöntemleri, Çok adımlı yöntemler, DQM ile Çözüm"
+   ],
+   "kod": "TKS2207"
   },
   {
    "id": "tekstil-muhendisligi-kisa-lif-iplikciligi",
@@ -629,7 +687,33 @@
     "Yeni eğirme teknojileri",
     "Genel değerlendirme"
    ],
-   "kod": "TKS2206"
+   "kod": "TKS2208"
+  },
+  {
+   "id": "tekstil-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İstatistiğe giriş ve tanımlar",
+    "Tanımlayıcı istatistikler (ortalama, ortanca, medyan, vb)",
+    "İhtimal dağılımları ve uygulamaları",
+    "Tahmin teorileri ve hipotez testleri Olasılık Teorisi",
+    "Binom ve poisson dağılışları Örnekleme teorisi ve dağılımları",
+    "Normal dağılış",
+    "Hipotez testleri",
+    "T dağılışı (küçük örnek testleri)",
+    "Khi kare dağılışı Varyasyon analizleri",
+    "Genel değerlendirme",
+    "Basit lineer regresyona giriş",
+    "Korelasyon analizi",
+    "Devam",
+    "Deneme desenlerine giriş ve varyans analizi",
+    "Genel Değerlendirme"
+   ],
+   "kod": "TKS2209"
   },
   {
    "id": "tekstil-muhendisligi-dokumacilik-esaslari",
@@ -655,32 +739,7 @@
     "Dokuma kumaşta gramaj, örtme faktörü ve krimp hesaplamaları",
     "Yılsonu sınavı"
    ],
-   "kod": "TKS2207"
-  },
-  {
-   "id": "tekstil-muhendisligi-termodinamik",
-   "ad": "Termodinamik",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Termodinamiğin temel kavramları; Hal ve denge",
-    "Hal değişimleri, çevrimler, sıcaklık, termodinamiğin sıfırıncı yasası",
-    "Saf maddenin özellikleri",
-    "İdeal gaz hal denklemi, Sıkıştırılabilme çarpanı",
-    "Termodinamiğin birinci yasasına giriş: Isı geçişi ve iş Mekanik iş",
-    "Birinci yasa, kapalı sistemler, özgül ısılar ideal gazların iç enerji entalpi ve özgül ısıları",
-    "Kontrol hacimlerin termodinamik çözümlemesi",
-    "Sürekli akışlı açık sistemler",
-    "Termodinamiğin ikinci yasasına giriş",
-    "Isıl enerji depoları,Isı makineleri, Soğutma makineleri ve ısı pompaları",
-    "Tersinir ve tersinmez hal değişimi",
-    "Entropi: Entropi denklikleri, Entropi değişimleri",
-    "Güç ve enerji çevrimleri: Carnot çevrimi, Rankine çevrimi",
-    "Soğutma çevrimleri"
-   ],
-   "kod": "TKS2208"
+   "kod": "TKS2210"
   },
   {
    "id": "tekstil-muhendisligi-konfeksiyon-esaslari",
@@ -705,32 +764,7 @@
     "Konfeksiyonda taşıma sistemleri",
     "Ürün maliyeti hesaplamaları"
    ],
-   "kod": "TKS2209"
-  },
-  {
-   "id": "tekstil-muhendisligi-dokuma-teknolojisi-1",
-   "ad": "Dokuma Teknolojisi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Dokuma temel bilgileri : çözgü, atkı, örgü, dokuma mak. v.b",
-    "Dokumacılık esasları",
-    "Dokuma makinasının çalışma prensibi ve hareketleri",
-    "Dokuma tezgahının çalışma prensibi ve ana hareketlerin zamanlanması",
-    "Dokuma kumaş analizi",
-    "Dokuma hazırlık genel bilgileri",
-    "Seri çözgü, çalışma prensibi, seri çözgü hesapları, verimli kullanma teknikleri",
-    "Konik çözgü, çalışma prensibi,konik çözgü hesapları,verimli kullanma teknikleri",
-    "Konik çözgü, çalışma prensibi,konik çözgü hesapları,verimli kullanma teknikleri",
-    "Haşıl maddeleri, haşıl yardımcı maddeleri,haşıl reçeteleri",
-    "Haşıl makinaları, haşıl makinası proses ayarları",
-    "Haşıl makinalarını verimli kullanma yolları",
-    "Tahar makinaları,düğüm makinaları",
-    "Genel Tekrar"
-   ],
-   "kod": "TKS2210"
+   "kod": "TKS2211"
   },
   {
    "id": "tekstil-muhendisligi-istatistik",
@@ -755,7 +789,7 @@
     "Basit Regresyon Analizi",
     "Dönem içi işlenen konuların genel tekrarı ve Öğrencilerin geçmiş konular hakkındaki sorularını cevaplama"
    ],
-   "kod": "TKS2211"
+   "kod": "TKS2212"
   },
   {
    "id": "tekstil-muhendisligi-iplik-teknolojisi-1",
@@ -780,15 +814,40 @@
     "İplikçilik ile ilgili temel hesaplamalar: İplik üretim hesapları",
     "Genel Tekrar"
    ],
-   "kod": "TKS2212"
+   "kod": "TKS2213"
+  },
+  {
+   "id": "tekstil-muhendisligi-makine-elemanlari",
+   "ad": "Makine Elemanları",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 0.8,
+   "konuBasliklari": [
+    "Makine Tasarımına Giriş; Mühendislik malzemeleri: çubuklar, saclar, plakalar",
+    "Yorulma; Bağlama elemanları: Vidalar, cıvatalar, perçinler",
+    "Güç Vidaları; Vida-cıvata hesapları",
+    "Güç iletimi: Miller ve akslar",
+    "Güç iletimi: Kamalar, pim ve pernolar",
+    "Güç iletimi: Kaplinler",
+    "Sürtünmeli Yataklar ve Rulmanlar",
+    "Dişliler ve dişli kutuları",
+    "Dişliler ve dişli kutuları",
+    "Kayış kasnak mekanizmaları",
+    "Zincirler ve zincir dişli mekanizmaları",
+    "Fren ve kavramalar",
+    "Yaylar ve sönümleyiciler",
+    "Motorlar"
+   ],
+   "kod": "TKS3101"
   },
   {
    "id": "tekstil-muhendisligi-mekanizma-teknigi",
    "ad": "Mekanizma Tekniği",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 0.5,
+   "okul": 5,
+   "zorunluOrani": 0.6,
    "konuBasliklari": [
     "Mekanizma tekniğine giriş ve temel kavramlar",
     "Mekanizmaların sınıflandırılması",
@@ -805,7 +864,32 @@
     "Kam mekanizmalarının tasarımı",
     "Genel Tekrar"
    ],
-   "kod": "TKS3101"
+   "kod": "TKS3102"
+  },
+  {
+   "id": "tekstil-muhendisligi-konfeksiyon-teknolojisi",
+   "ad": "Konfeksiyon Teknolojisi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Konfeksiyon ürününün tanımlanması",
+    "Konfeksiyon sanayiinin dünyadaki ve Türkiyedeki konumu",
+    "Konfeksiyonun rekabet şartları, marka ve tasarımın önemi",
+    "Konfeksiyonun imalat adımlarını tanıma",
+    "Ana ve yardımcı malzeme özelliklerini belirleme",
+    "Model tasarımı ve planlama departmanını inceleme",
+    "Konfeksiyon ölçü sistemlerini tanıma ve kalıp hazırlama",
+    "CAD-CAM sistemlerini tanıma",
+    "Kumaş serim ve kesim makinalarını tanıma",
+    "Dikiş makinalarını tanıma ve uygulama",
+    "Kalite kontrol, kalite güvence, QC, incpection kavramlarını tanıma",
+    "Ülkelere ve ürünlere göre paketleme standartlarını kavrama",
+    "Sevkiyat şekilleri ve mamül deposu kavramlarını tanıyabilme",
+    "Fason imalat süreçleri ve kriterlerini kavrayabilme"
+   ],
+   "kod": "TKS3103"
   },
   {
    "id": "tekstil-muhendisligi-makine-dinamigi",
@@ -831,32 +915,31 @@
     "Pistonlu makinelerde dengeleme Kaynak kitaplardaki ilgili konular",
     "Genel Tekrar"
    ],
-   "kod": "TKS3102"
+   "kod": "TKS3104"
   },
   {
-   "id": "tekstil-muhendisligi-konfeksiyon-teknolojisi",
-   "ad": "Konfeksiyon Teknolojisi",
+   "id": "tekstil-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
    "sinif": 3,
    "donem": "Güz",
    "okul": 3,
    "zorunluOrani": 0.67,
    "konuBasliklari": [
-    "Konfeksiyon ürününün tanımlanması",
-    "Konfeksiyon sanayiinin dünyadaki ve Türkiyedeki konumu",
-    "Konfeksiyonun rekabet şartları, marka ve tasarımın önemi",
-    "Konfeksiyonun imalat adımlarını tanıma",
-    "Ana ve yardımcı malzeme özelliklerini belirleme",
-    "Model tasarımı ve planlama departmanını inceleme",
-    "Konfeksiyon ölçü sistemlerini tanıma ve kalıp hazırlama",
-    "CAD-CAM sistemlerini tanıma",
-    "Kumaş serim ve kesim makinalarını tanıma",
-    "Dikiş makinalarını tanıma ve uygulama",
-    "Kalite kontrol, kalite güvence, QC, incpection kavramlarını tanıma",
-    "Ülkelere ve ürünlere göre paketleme standartlarını kavrama",
-    "Sevkiyat şekilleri ve mamül deposu kavramlarını tanıyabilme",
-    "Fason imalat süreçleri ve kriterlerini kavrayabilme"
+    "Genel Giriş, Dersin Amacı, Kaynaklar",
+    "Akışkanların temel özellikleri, ideal ve gerçek akışkan tanımları",
+    "Hidrostatik basınç, basınç-derinlik",
+    "Hidrostatik basınç (yüzeylere etkiyen kuvvetler)",
+    "Akışkanların kinematiği",
+    "Kütlenin korunumu",
+    "Süreklilik denklemi",
+    "Süreklilik denklemi uygulamaları",
+    "Bir boyutlu akımın matematik ifadesi",
+    "Enerjinin korunumu",
+    "Enerji denklemi",
+    "Enerji denklemi uygulamaları",
+    "Genel değerlendirme"
    ],
-   "kod": "TKS3103"
+   "kod": "TKS3105"
   },
   {
    "id": "tekstil-muhendisligi-dokuma-hazirlik",
@@ -881,7 +964,7 @@
     "Taharlama ve Çözgü bağlama işlemleri, Çözgü düğümleme ve diğer hazırlama makineleri, Genel değerlendirme",
     "Genel tekrar"
    ],
-   "kod": "TKS3104"
+   "kod": "TKS3106"
   },
   {
    "id": "tekstil-muhendisligi-on-terbiye",
@@ -906,7 +989,7 @@
     "Sentetik Liflerinin Ön Terbiyesi",
     "Sentetik Liflerinin Ön Terbiyesi (Devam)"
    ],
-   "kod": "TKS3105"
+   "kod": "TKS3107"
   },
   {
    "id": "tekstil-muhendisligi-atki-ormeciligi",
@@ -931,7 +1014,7 @@
     "Örme makinelerinin teknik verileri",
     "Üretim hesapları"
    ],
-   "kod": "TKS3106"
+   "kod": "TKS3108"
   },
   {
    "id": "tekstil-muhendisligi-fiziksel-tekstil-muayeneleri-1",
@@ -957,31 +1040,7 @@
     "Kumaşlarda patlama mukavemeti ve hava geçirgenliği ölçümleri",
     "Kumaşlarda tutum ve dökümlülük ölçümleri"
    ],
-   "kod": "TKS3107"
-  },
-  {
-   "id": "tekstil-muhendisligi-akiskanlar-mekanigi",
-   "ad": "Akışkanlar Mekaniği",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 2,
-   "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Genel Giriş, Dersin Amacı, Kaynaklar",
-    "Akışkanların temel özellikleri, ideal ve gerçek akışkan tanımları",
-    "Hidrostatik basınç, basınç-derinlik",
-    "Hidrostatik basınç (yüzeylere etkiyen kuvvetler)",
-    "Akışkanların kinematiği",
-    "Kütlenin korunumu",
-    "Süreklilik denklemi",
-    "Süreklilik denklemi uygulamaları",
-    "Bir boyutlu akımın matematik ifadesi",
-    "Enerjinin korunumu",
-    "Enerji denklemi",
-    "Enerji denklemi uygulamaları",
-    "Genel değerlendirme"
-   ],
-   "kod": "TKS3108"
+   "kod": "TKS3109"
   },
   {
    "id": "tekstil-muhendisligi-boyarmadde-kimyasi",
@@ -1004,7 +1063,7 @@
     "Elyaf türleri ve boyanması",
     "Elyaf türlerinin boyarmaddelerle bağlanma yerleri"
    ],
-   "kod": "TKS3109"
+   "kod": "TKS3110"
   },
   {
    "id": "tekstil-muhendisligi-is-ve-zaman-etudu",
@@ -1181,6 +1240,30 @@
    "kod": "TKS3207"
   },
   {
+   "id": "tekstil-muhendisligi-yun-iplikciligi",
+   "ad": "Yün İplikçiliği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Dünyadaki yıllık yün ipliği üretim miktarı ve bunun önemi",
+    "Hammadde karakteristikleri",
+    "Strayhgarn iplik üretimi. Ön taraklama ve harman",
+    "Taraklama teorisi",
+    "Strayhgarn taraklarının yapısı",
+    "Strayhgarn iplikçiliği",
+    "Kamgarn iplik üretimi Taranmış tops hazırlama",
+    "Kamgarn iplikçiliği ve kamgarn taraklarının yapısı",
+    "Yün tarama işlemi",
+    "Tops boyama, lizöz işlemi ve kurutma",
+    "Kamgarn fitil hazırlama",
+    "Kamgarn iplik eğirme",
+    "Yünlü ipliklerin özellikleri ve kullanım alanları Yün iplikçiliğindeki gelişmeler"
+   ],
+   "kod": "TKS3208"
+  },
+  {
    "id": "tekstil-muhendisligi-cozgu-ormeciligi",
    "ad": "Çözgü Örmeciliği",
    "sinif": 3,
@@ -1203,7 +1286,7 @@
     "Çözgü örmeciliğinde kumaş parametreleri ve üretim hesapları",
     "Kroşe yapıları ve Kroşe makineleri"
    ],
-   "kod": "TKS3208"
+   "kod": "TKS3209"
   },
   {
    "id": "tekstil-muhendisligi-teksture",
@@ -1228,7 +1311,32 @@
     "Geçmiş, günümüz ve gelecek teknolojilerine bakış",
     "Genel Tekrar"
    ],
-   "kod": "TKS3209"
+   "kod": "TKS3210"
+  },
+  {
+   "id": "tekstil-muhendisligi-ekonomi",
+   "ad": "Ekonomi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Dersin genel içeriği ve amacı hakkında öğrencileri bilgilendirmek",
+    "Ekonomi ile ilgili temel kavramlar",
+    "Ulusal ekonomik sorunların temel çerçevesinin çizilmesi",
+    "Ekonomik sistemler ve sonuçları",
+    "Piyasa çeşitleri ve uygulanacak politikalar",
+    "Piyasa kavramı ve piyasa çeşitleri",
+    "İşletmeler arası bütünleşmeler, nedenleri ve sonuçları",
+    "İşletmeler arası bütünleşmeler, nedenleri ve sonuçları",
+    "Para ve para ile ilgili temel kavramlar",
+    "Para politikası araçları",
+    "Parasal sorunlar (enflasyon, deflasyon, stagflasyon, revelüasyon ve devalüasyon)",
+    "Parasal Sorunlar",
+    "Milli gelir, büyüme ve kalkınma sorunları",
+    "Genel değerlendirme ve Türkiye’nin ekonomik analizi"
+   ],
+   "kod": "TKS3211"
   },
   {
    "id": "tekstil-muhendisligi-dokusuz-yuzeyler",
@@ -1253,7 +1361,7 @@
     "Kaplama Yöntemleri",
     "Tufting Bitim İşlemleri"
    ],
-   "kod": "TKS3210"
+   "kod": "TKS3212"
   },
   {
    "id": "tekstil-muhendisligi-baski-teknolojisi",
@@ -1278,7 +1386,7 @@
     "Baskıda proses kontrol ve önemi, baskı hataları",
     "Baskıda proses kontrol ve önemi, baskı hataları"
    ],
-   "kod": "TKS3211"
+   "kod": "TKS3213"
   },
   {
    "id": "tekstil-muhendisligi-giysi-kalipciligi-1",
@@ -1302,7 +1410,7 @@
     "CAD sistemi menü özellikleri ve fonksiyonlarına ilişkin örnekler",
     "Konfeksiyon teknolojisinde giysi bakım talimatları"
    ],
-   "kod": "TKS3212"
+   "kod": "TKS3214"
   },
   {
    "id": "tekstil-muhendisligi-teknik-tekstiller",
@@ -1352,6 +1460,31 @@
     "Renkli iplik kullanılarak desenlendirilen RR Rib örgü kumaş yapılarının analizi ve arka yüzey yapıları"
    ],
    "kod": "TKS4102"
+  },
+  {
+   "id": "tekstil-muhendisligi-muhendislik-etigi",
+   "ad": "Mühendislik Etiği",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Öğrencilerle tanışma ve etik-ahlak kavramları üzerine sohbet",
+    "Ahlak ve etik kavramı ve gelişimi",
+    "Aile yaşamında etik",
+    "Aile yaşamında etik",
+    "Toplum yaşamında etik",
+    "Eğitim hayatında etik; yayın etiği, ölçme değerlendirme de öğretim üyesi ve öğrencinin etik sorumlulukları",
+    "Eğitim hayatında etik; yayın etiği, ölçme değerlendirme de öğretim üyesi ve öğrencinin etik sorumlulukları",
+    "Meslek hayatında etik",
+    "Üretim esansında işyerine, müşteriye ve topluma karşı etik sorumluluklar",
+    "Üretim esnasında işyerine, müşteriye ve topluma karşı etik sorumluluklar",
+    "Kurumlarda etik kontroller",
+    "Tartışma",
+    "Tartışma",
+    "Ahilik"
+   ],
+   "kod": "TKS4103"
   }
  ]
 }

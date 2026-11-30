@@ -1,11 +1,16 @@
 {
  "bolum": "elektronik-ve-haberlesme-muhendisligi",
- "okulSayisi": 4,
+ "okulSayisi": 5,
  "kaynaklar": [
   {
    "universite": "Doğuş Üniversitesi",
    "program": "ELEKTRONİK VE HABERLEŞME MÜHENDİSLİĞİ",
    "kaynak": "https://obs.dogus.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=59"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Elektronik ve Haberleşme Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1452"
   },
   {
    "universite": "Bandırma Onyedi Eylül Üniversitesi",
@@ -26,18 +31,30 @@
  "dersler": [
   {
    "ortak": "matematik-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "matematik-2",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "fizik-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "ataturk-ilkeleri-1",
+   "okul": 3
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 3
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 2
+  },
+  {
+   "ortak": "turk-dili-2",
    "okul": 2
   },
   {
@@ -45,8 +62,29 @@
    "okul": 2
   },
   {
-   "ortak": "ataturk-ilkeleri-2",
-   "okul": 2
+   "id": "elektronik-ve-haberlesme-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "EHM1101"
   },
   {
    "id": "elektronik-ve-haberlesme-muhendisligi-bilgisayar-programlama-1",
@@ -71,7 +109,7 @@
     "Kalıtım ve çokbiçimlilik",
     "Öğrenci proje sunumları"
    ],
-   "kod": "EHM1101"
+   "kod": "EHM1102"
   },
   {
    "id": "elektronik-ve-haberlesme-muhendisligi-sayisal-devreler",
@@ -98,25 +136,52 @@
    "kod": "EHM1201"
   },
   {
-   "id": "elektronik-ve-haberlesme-muhendisligi-devre-analizi-1",
-   "ad": "Devre Analizi I",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 4,
+   "id": "elektronik-ve-haberlesme-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Elektrik devrelerine giriş",
-    "Elektriksel işaretler",
-    "Direnç devreleri (Düğüm gerilimleri yöntemi )",
-    "Direnç devreleri ( Çevre akımları yöntemi)",
-    "Thevenin ve Norton Eşdeğeri",
-    "Lineerlik Prensibi",
-    "İndüktanslar",
-    "Birinci dereceden RC devreleri",
-    "Birinci dereceden RC devreleri",
-    "İkinci dereceden RLC devreleri",
-    "Sinüzoidal sürekli hal analizi (Fazör kavramı ve tanımları)",
-    "Sinüzoidal sürekli hal analizi (Devre analizi)"
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
+   ],
+   "kod": "EHM1202"
+  },
+  {
+   "id": "elektronik-ve-haberlesme-muhendisligi-devre-analizi-1",
+   "ad": "Elektrik Devre Temelleri I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Fiziksel elektrik devreleri",
+    "Elektrik devre elemanları ve devrelerin matematiksel modelinin elde edilmesi",
+    "Güç ve enerji fonksiyonları",
+    "Aktif ve pasif eleman tanımları",
+    "Devre teorisinin aksiyomları, tanımsız büyüklükleri",
+    "Kirchhoff yasalarına ilişkin denklemlerin yazılması",
+    "Graf teorisinin temel tanımları",
+    "Devre grafları, Graf matrisleri, Tellegen Teoremi",
+    "İki ve çok uçlu devre elemanları: direnç, kapasite, endüktans, memristör",
+    "Direnç devrelerine ilişkin devre denklemlerinin elde edilmesi",
+    "Lineer olmayan direnç devrelerinin incelenmesi",
+    "Thevenin ve Norton teoremleri",
+    "Dinamik (RLC) devrelerin incelenmesi: durum denklemleri yöntemi",
+    "Birinci ve ikinci mertebeden durum denklemlerinin öz, zorlanmış ve tam çözümü"
    ],
    "kod": "EHM2101"
   },
@@ -125,7 +190,7 @@
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Temel Kavramler ve diferansiyel denklemlerin kaynağı",
@@ -144,6 +209,56 @@
     "Düzenli tekil noktalar"
    ],
    "kod": "EHM2102"
+  },
+  {
+   "id": "elektronik-ve-haberlesme-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Çarpım kuralı, permütasyon, kombinasyon",
+    "Olasılık kavramı (Kolmogorov aksiomları)",
+    "Şartlı olasılık ve bağımsızlık",
+    "Rastgele değişken, olasılık yoğunluk fonksiyonu",
+    "Dağılım fonksiyonu, kesikli dağılımlar: Bernoulli",
+    "Binom, Poisson Dağılımları, sürekli dağılımlar: Normal",
+    "Gamma ve Eksponansiyel, Beklenen değer",
+    "Moment çıkaran fonksiyonu",
+    "Ortalama, varyans, standart sapma",
+    "Kovaryans, korelasyon, Chebyshev eşitsizliği",
+    "Tahmin edici ve özellikleri",
+    "En çok olabilirlik tahmin edicisi",
+    "Güven aralığı, Hipotez testi",
+    "Tek ve çift Ana Kütle Ortalaması Hipotez Testi, regresyon"
+   ],
+   "kod": "EHM2103"
+  },
+  {
+   "id": "elektronik-ve-haberlesme-muhendisligi-devre-ve-sistem-analizi",
+   "ad": "Devre ve Sistem Analizi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yüksek mertebeden dinamik devreler. Öz ve zorlanmış çözüm",
+    "Fazör kavramı ve durum denklemlerinin çözümü",
+    "Jw tanım bölgesinde eleman tanım bağıntıları, empedans ve admitans kavramları",
+    "Jw tanım bölgesinde devre denklemlerinin elde edilmesi ve çözümü",
+    "Toplamsallık ve çarpımsallık özelliği, rezonans devreleri",
+    "Jw tanımbölgesinde güç kavramı. Maksimum güç aktarma. Empedans uyumlaştırma devreleri",
+    "Fazlı sistemler",
+    "Sınav",
+    "Laplace dönüşümü, s-tanım bölgesinde devre elemanlarının tanım bağıntıları",
+    "S tanım bölgesinde devre denklemlerinin elde edilmesi ve çözümü",
+    "Devrelerin Norton ve Thevenin eşdeğerlerinin bulunması. Kararlılık analizi",
+    "Devre fonksiyonları ve parametreleri",
+    "Blok diagramlarıi, işaret akış diyagramları",
+    "Bode Diyagramları"
+   ],
+   "kod": "EHM2201"
   },
   {
    "id": "elektronik-ve-haberlesme-muhendisligi-mikroislemci-sistemleri",
@@ -167,31 +282,6 @@
     "RS-232 haberşleşme protokulü ve SCI Modülü",
     "SPI-Modülü",
     "Darbe genlik modülü"
-   ],
-   "kod": "EHM2201"
-  },
-  {
-   "id": "elektronik-ve-haberlesme-muhendisligi-devre-ve-sistem-analizi",
-   "ad": "Devre ve Sistem Analizi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Yüksek mertebeden dinamik devreler. Öz ve zorlanmış çözüm",
-    "Fazör kavramı ve durum denklemlerinin çözümü",
-    "Jw tanım bölgesinde eleman tanım bağıntıları, empedans ve admitans kavramları",
-    "Jw tanım bölgesinde devre denklemlerinin elde edilmesi ve çözümü",
-    "Toplamsallık ve çarpımsallık özelliği, rezonans devreleri",
-    "Jw tanımbölgesinde güç kavramı. Maksimum güç aktarma. Empedans uyumlaştırma devreleri",
-    "Fazlı sistemler",
-    "Sınav",
-    "Laplace dönüşümü, s-tanım bölgesinde devre elemanlarının tanım bağıntıları",
-    "S tanım bölgesinde devre denklemlerinin elde edilmesi ve çözümü",
-    "Devrelerin Norton ve Thevenin eşdeğerlerinin bulunması. Kararlılık analizi",
-    "Devre fonksiyonları ve parametreleri",
-    "Blok diagramlarıi, işaret akış diyagramları",
-    "Bode Diyagramları"
    ],
    "kod": "EHM2202"
   },
@@ -315,6 +405,31 @@
    "kod": "EHM2207"
   },
   {
+   "id": "elektronik-ve-haberlesme-muhendisligi-elektromagnetik-teori-1",
+   "ad": "ELEKTROMAGNETİK TEORİ",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Vektör analizi",
+    "Vektör diferansiyel operatörler",
+    "Statik elektrik alan",
+    "Elektrik potansiyel",
+    "Iletken ve dielektrik ortamlarda elektrostatik alan",
+    "Elektrostatik enerji",
+    "Elektrostatik sınır koşulları",
+    "Statik magnetik alan",
+    "Vektör potansiyel",
+    "Magnetik devreler, magnetik enerji",
+    "Magnetik alana ilişkin sınır koşulları",
+    "Yarı-statik alanlar",
+    "Zamanla değişen alanlar ve Maxwell denklemleri",
+    "Basit ortamda dalga yayılımı ve frekans domeni dalga büyüklükleri"
+   ],
+   "kod": "EHM2208"
+  },
+  {
    "id": "elektronik-ve-haberlesme-muhendisligi-sinyaller-ve-sistemler",
    "ad": "Sinyaller ve Sistemler",
    "sinif": 3,
@@ -338,6 +453,29 @@
    "kod": "EHM3101"
   },
   {
+   "id": "elektronik-ve-haberlesme-muhendisligi-haberlesme-1",
+   "ad": "Haberleşme",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, spektral analiz, doğrusal sistemlerden iletim",
+    "Doğrusal modülasyon teknikleri",
+    "Üstel modülasyon teknikleri: Frekans ve faz modülasyonu (FM ve PM)/demodülasyonu",
+    "Frekans bölmeli çoğullama (FDM)",
+    "Stereo iletim",
+    "Süperheterodin alıcılar",
+    "Rastlantı süreçlerine giriş, gürültünün modellenmesi, AWGN kanal",
+    "Doğrusal ve üstel modülasyonlu sistemlerde gürültü analizi",
+    "Örnekleme, darbe genlik, genişlik, konum modülasyonları (PAM, PWM, PPM)",
+    "Kuantalama, darbe kod modülasyonu (PCM), delta modülasyonu, farksal PCM",
+    "Sayısal PAM, PWM, PPM",
+    "Zaman bölmeli çoğullama (TDM)"
+   ],
+   "kod": "EHM3102"
+  },
+  {
    "id": "elektronik-ve-haberlesme-muhendisligi-elektrik-makineleri-1",
    "ad": "Elektrik Makineleri",
    "sinif": 3,
@@ -358,7 +496,7 @@
     "Asenkron motorların çalıştırılması",
     "Daire diyagramları"
    ],
-   "kod": "EHM3102"
+   "kod": "EHM3103"
   },
   {
    "id": "elektronik-ve-haberlesme-muhendisligi-elektronik-2",
@@ -383,7 +521,7 @@
     "Op-Amp devrelerinde frekans cevabının belirlenmesi",
     "BJT, FET ve Op-Amp için pratik uygulamalar"
    ],
-   "kod": "EHM3103"
+   "kod": "EHM3104"
   },
   {
    "id": "elektronik-ve-haberlesme-muhendisligi-is-sagligi-ve-guvenligi-2",
@@ -408,7 +546,7 @@
     "Kaldırma Araçlarında İş Sağlığı ve Güvenliği",
     "Genel tekrar ve değerlendirme"
    ],
-   "kod": "EHM3104"
+   "kod": "EHM3105"
   },
   {
    "id": "elektronik-ve-haberlesme-muhendisligi-yuksek-gerilim-teknigi",
@@ -509,16 +647,6 @@
     "Seri haberleşme"
    ],
    "kod": "EHM3204"
-  },
-  {
-   "id": "elektronik-ve-haberlesme-muhendisligi-haberlesme-1",
-   "ad": "Haberleşme",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "EHM3205"
   },
   {
    "id": "elektronik-ve-haberlesme-muhendisligi-endustriyel-elektronik",

@@ -1,11 +1,16 @@
 {
  "bolum": "elektrik-muhendisligi",
- "okulSayisi": 3,
+ "okulSayisi": 4,
  "kaynaklar": [
   {
    "universite": "Afyon Kocatepe Üniversitesi",
    "program": "Elektrik Mühendisliği",
    "kaynak": "https://obs.aku.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5346"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Elektrik Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1456"
   },
   {
    "universite": "Bandırma Onyedi Eylül Üniversitesi",
@@ -21,22 +26,26 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "matematik-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "fizik-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "matematik-2",
+   "okul": 4
+  },
+  {
+   "ortak": "turk-dili-1",
    "okul": 3
   },
   {
@@ -44,12 +53,33 @@
    "okul": 3
   },
   {
-   "ortak": "turk-dili-1",
-   "okul": 2
+   "ortak": "turk-dili-2",
+   "okul": 3
   },
   {
-   "ortak": "turk-dili-2",
-   "okul": 2
+   "id": "elektrik-muhendisligi-genel-kimya",
+   "ad": "Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "ELK1101"
   },
   {
    "id": "elektrik-muhendisligi-is-sagligi-ve-guvenligi-1",
@@ -74,7 +104,7 @@
     "Kişisel Koruyucu Donanımlar",
     "İş sağlığı ve güvenliği konularının genel değerlendirilmesi"
    ],
-   "kod": "ELK1101"
+   "kod": "ELK1102"
   },
   {
    "id": "elektrik-muhendisligi-elektrik-muhendisligine-giris",
@@ -84,83 +114,39 @@
    "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "ELK1102"
-  },
-  {
-   "id": "elektrik-muhendisligi-devre-analizi-1",
-   "ad": "Devre Analizi I",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 1.33,
-   "konuBasliklari": [
-    "Temel kavramlar. Gerilim, akım, enerji, gücün tanımı ve örnek problem çözümleri",
-    "Pasif Devre Elemanlarının (Direnç) Tanımı",
-    "Devre yasaları ve DA devrelerinin çözüm metodları: Seri-paralel devre bağlantıları ve özellikleri",
-    "Karmaşık devrelerin eşdeğerine indirgenmeleri. Yıldız-Üçgen dönüşümleri",
-    "Göz akımları metodu, düğüm noktası potansiyelleri metodu ve örnek problemler",
-    "Enerji depolayabilen devre elemanları: Kapasitör",
-    "Enerji depolayabilen devre elemanları: Endüktans",
-    "Enerji depolayabilen devre elemanları: Endüktans",
-    "Alternatif Akımda Periyod, frekans ve faz farkı kavramları",
-    "Alternatif Akımın değerleri. AA'da direnç, kapasite ve endüktans",
-    "Yarı İletken Devre Elemanları : Diyotlar",
-    "Yarı İletken Devre Elemanları: Transistörler",
-    "Ayarlı Güç Kaynağı Uygulaması"
-   ],
-   "kod": "ELK1201"
-  },
-  {
-   "id": "elektrik-muhendisligi-genel-kimya",
-   "ad": "Kimya",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 2,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Maddenin Özellikleri ve Ölçümü",
-    "Atomlar ve Atom Kuramı",
-    "Kimyasal Bileşikler",
-    "Kimyasal Tepkimeler",
-    "Sulu Çözelti Tepkimelerine Giriş",
-    "Ölçme ve Değerlendirme",
-    "Gazlar",
-    "Gazlar",
-    "Termokimya",
-    "Termokimya",
-    "Sıvılar, Katılar ve Moleküller Arası Kuvvetler",
-    "Sıvılar, Katılar ve Moleküller Arası Kuvvetler"
-   ],
-   "kod": "ELK1202"
+   "kod": "ELK1103"
   },
   {
    "id": "elektrik-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 2,
+   "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Elektrik Yükleri ve Coulomb Yasası a)Elektrik yüklerinin özellikleri b)Yalıtkanlar ve iletkenler c)Coulomb",
-    "Elektrik Alan ve Elektrik Alanda Hareket",
-    "Gauss Yasası: a) Elektrik akısı b) Gauss yasası c) Gauss yasasının yüklü yalıtkanlara uygulanması d)",
-    "Elektrik Potansiyeli:a) Potansiyel farkı ve elektrik potansiyeli b) Düzgün bir elektrik alanda potansiyel",
-    "Kondansatörle ve Dielektrikler:a) Sığanın tanımı b) Sığanın hesaplanması c) Kondansatörlerin bağlanması",
-    "Akım ve Direnç: a) Elektri akım ve akım yoğunluğu b) Direnç ve Ohm yasası c) Çeşitli iletkenlerin özdirenci",
-    "Doğru Akım Devreleri: a) Elektromotor kuvvet b) Seri ve paralel bağlı dirençler c) Kirchhoff kuralları",
-    "Doğru Akım Devreleri: a) Elektromotor kuvvet b) Seri ve paralel bağlı dirençler c) Kirchhoff kuralları",
-    "Manyetik Alanlar: a) Manyetik alanın tanımı ve özellikleri b) Akım taşıyan iletkene etkiyen manyetik kuvvet",
-    "Manyetik Alan Kaynakları:a) Biot- Savart yasası b) İki paralel iletken arasındaki manyetik kuvvet",
-    "Manyetik Alan Kaynakları:a) Biot- Savart yasası b) İki paralel iletken arasındaki manyetik kuvvet"
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
    ],
-   "kod": "ELK1203"
+   "kod": "ELK1201"
   },
   {
    "id": "elektrik-muhendisligi-diferansiyel-denklemler",
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Diferensiyel Denklemlere giriş",
@@ -183,25 +169,50 @@
    "ad": "Olasılık ve İstatistik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Temel kavramlar, istatistiğin amacı",
-    "Merkezi eğilim ölçüleri, dağılım ölçüleri",
-    "Olasılığa giriş, bazı olasılık kuralları",
-    "Koşullu olasılık, bağımsız olaylar",
-    "Bayes teoremi, örnek soru çözümü",
-    "Rasgele değişken",
-    "Rasgele değişken",
-    "Rasgele değişken",
-    "İki boyutlu rasgele değişken",
-    "Bir rasgele değişkenin beklenen değeri, varyansı",
-    "Örnek soru çözümü",
-    "Bazı kesikli dağılımlar",
-    "Bazı kesikli dağılımlar, örnek soru çözümü",
-    "Bazı sürekli dağılımlar, örnek soru çözümü"
+    "Çarpım kuralı, permütasyon, kombinasyon",
+    "Olasılık kavramı (Kolmogorov aksiomları)",
+    "Şartlı olasılık ve bağımsızlık",
+    "Rastgele değişken, olasılık yoğunluk fonksiyonu",
+    "Dağılım fonksiyonu, kesikli dağılımlar: Bernoulli",
+    "Binom, Poisson Dağılımları, sürekli dağılımlar: Normal",
+    "Gamma ve Eksponansiyel, Beklenen değer",
+    "Moment çıkaran fonksiyonu",
+    "Ortalama, varyans, standart sapma",
+    "Kovaryans, korelasyon, Chebyshev eşitsizliği",
+    "Tahmin edici ve özellikleri",
+    "En çok olabilirlik tahmin edicisi",
+    "Güven aralığı, Hipotez testi",
+    "Tek ve çift Ana Kütle Ortalaması Hipotez Testi, regresyon"
    ],
    "kod": "ELK2102"
+  },
+  {
+   "id": "elektrik-muhendisligi-devre-analizi-1",
+   "ad": "Elektrik Devre Temelleri I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 1.25,
+   "konuBasliklari": [
+    "Fiziksel elektrik devreleri",
+    "Elektrik devre elemanları ve devrelerin matematiksel modelinin elde edilmesi",
+    "Güç ve enerji fonksiyonları",
+    "Aktif ve pasif eleman tanımları",
+    "Devre teorisinin aksiyomları, tanımsız büyüklükleri",
+    "Kirchhoff yasalarına ilişkin denklemlerin yazılması",
+    "Graf teorisinin temel tanımları",
+    "Devre grafları, Graf matrisleri, Tellegen Teoremi",
+    "İki ve çok uçlu devre elemanları: direnç, kapasite, endüktans, memristör",
+    "Direnç devrelerine ilişkin devre denklemlerinin elde edilmesi",
+    "Lineer olmayan direnç devrelerinin incelenmesi",
+    "Thevenin ve Norton teoremleri",
+    "Dinamik (RLC) devrelerin incelenmesi: durum denklemleri yöntemi",
+    "Birinci ve ikinci mertebeden durum denklemlerinin öz, zorlanmış ve tam çözümü"
+   ],
+   "kod": "ELK2103"
   },
   {
    "id": "elektrik-muhendisligi-sayisal-analiz",
@@ -225,7 +236,7 @@
     "Ters İnterpolasyon",
     "Lagrange İnterpolasyonu"
    ],
-   "kod": "ELK2103"
+   "kod": "ELK2104"
   },
   {
    "id": "elektrik-muhendisligi-malzeme-bilimi",
@@ -250,7 +261,7 @@
     "Malzemelerin termal ve optik özellikleri",
     "Malzemelerin karakterizasyon metodları"
    ],
-   "kod": "ELK2104"
+   "kod": "ELK2105"
   },
   {
    "id": "elektrik-muhendisligi-elektronige-giris",
@@ -346,6 +357,31 @@
    "kod": "ELK2204"
   },
   {
+   "id": "elektrik-muhendisligi-elektromekanik-enerji-donusumu",
+   "ad": "Elektromekanik Enerji Dönüşümü",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Manyetik devreler ve akı",
+    "Manyetik malzemelerin özellikleri ve kayıplar",
+    "Deri ve yakınlık etkisi, kalıcı mıknatıs tipleri ve özellikleri",
+    "Mıknatıs içeren manyetik devrelerin analizi",
+    "Manyetik alanlarla ilgili temel yasalar",
+    "Transformatörler, fazör diyagramları",
+    "Eşdeğer devre parametreleri",
+    "Manyetik alan içerisinde akım taşıyan bir iletkende oluşan kuvvet ve hareket eden bir iletkende endüklenen",
+    "Lineer doğru akım makinası",
+    "Enerji sakınımı ve enerji denge denklemi",
+    "Moment ve kuvvet ile manyetik alan ve elektrik alan enerjileri arasındaki ilişkiler",
+    "Döner makinalarda sargıların oluşturduğu manyeto motor kuvveti (MMK)",
+    "Döner alan oluşumu",
+    "AA ve DA makinalarında gerilim endüklenmesi ve moment oluşumu"
+   ],
+   "kod": "ELK2205"
+  },
+  {
    "id": "elektrik-muhendisligi-devre-analizi-2",
    "ad": "Devre Analizi II",
    "sinif": 2,
@@ -368,7 +404,7 @@
     "Frekans seçici devreler",
     "Fourier serilerine giriş"
    ],
-   "kod": "ELK2205"
+   "kod": "ELK2206"
   },
   {
    "id": "elektrik-muhendisligi-aydinlatma-teknigi-ve-ic-tesisat",
@@ -378,29 +414,29 @@
    "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "ELK2206"
+   "kod": "ELK2207"
   },
   {
-   "id": "elektrik-muhendisligi-yuksek-gerilim-teknigi",
-   "ad": "Yüksek Gerilim Tekniği",
+   "id": "elektrik-muhendisligi-elektrik-makineleri-1",
+   "ad": "Elektrik Makineleri I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Statik elektrik alanı: temel elektrot sistemleri, maksimum elektrik alan şiddetinin yaklaşık hesabı",
-    "Tabakalı elektrot sistemleri",
-    "Konform dönüşüm, sayısal yöntemler",
-    "Boşalma olaylarına giriş: gazlarda boşalma olayları (Townsend ve kanal teorileri)",
-    "Aşırı gerilimler ve aşırı gerilimlere karşı korumanın temelleri",
-    "Yüksek gerilimlerin üretilmesi ve ölçülmesi",
-    "Yüksek Gerilim Laboratuvarında deneysel ders işlenmesi",
-    "Yüksek Gerilim Kabloları",
-    "Yüksek Gerilim Güç Kesicileri",
-    "Yüksek Gerilim İşletme Mühendisliği",
-    "Yüksek Gerilim Mühendisliğinde iş güvenliği",
-    "Korona, yıldırım ve yüzeysel boşalma, katı ve sıvı yalıtkanlarda boşalma olayları",
-    "Geri Bildirim"
+    "Elektrik makinelerinin uygarlığın gelişimine olan etkisi ve önemi",
+    "Endüktans. Manyetik malzemelerin özellikleri ve kayıplar. Sinüsoidal uyarma ve mıknatıslanma akımı. Enerji",
+    "Manyetik malzemelerin mıknatıslanma eğrilerinin elde edilmesi, şekil faktörü",
+    "Transformatörler. Tek fazlı transformatörün yapısı. Transformatörün eşdeğer devresi",
+    "Transformatörde verim ve gerilim ayarı. Oto transformatörler. Transformatörlerin tasarım prensipleri",
+    "Üç fazlı transformatörler. Bağlama grupları. Ölçü transformatörleri",
+    "Üç fazlı transformatörlerin bağlama grupları, mıknatıslama akımının deneysel incelenmesi",
+    "Döner makinelerin ortak özellikleri. Sargı faktörü. Kalıp sargı, zincir sargı. Döner alan",
+    "DC makinelerin yapısı, türleri ve çalışma prensibi. Dış karakteristik. Kayma",
+    "DC makinenin eşdeğer devresi. Eşdeğer devre parametrelerinin deneysel bulunması",
+    "Moment. Önemli moment ve kayma değerlerinin belirlenmesi. LAB",
+    "DC motorlara yol verme yöntemleri. DC motorların hız ayar yöntemleri. DC motorun frenlenmesi",
+    "DC motorlara yolverme, hız ayarı ve frenleme deneyleri, DC motorun dış karakteristiğinin elde edilmesi"
    ],
    "kod": "ELK3101"
   },
@@ -429,30 +465,6 @@
    "kod": "ELK3102"
   },
   {
-   "id": "elektrik-muhendisligi-elektrik-makineleri-1",
-   "ad": "Elektrik Makineleri I",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Elektrik makinelerinin uygarlığın gelişimine olan etkisi ve önemi",
-    "Endüktans. Manyetik malzemelerin özellikleri ve kayıplar. Sinüsoidal uyarma ve mıknatıslanma akımı. Enerji",
-    "Manyetik malzemelerin mıknatıslanma eğrilerinin elde edilmesi, şekil faktörü",
-    "Transformatörler. Tek fazlı transformatörün yapısı. Transformatörün eşdeğer devresi",
-    "Transformatörde verim ve gerilim ayarı. Oto transformatörler. Transformatörlerin tasarım prensipleri",
-    "Üç fazlı transformatörler. Bağlama grupları. Ölçü transformatörleri",
-    "Üç fazlı transformatörlerin bağlama grupları, mıknatıslama akımının deneysel incelenmesi",
-    "Döner makinelerin ortak özellikleri. Sargı faktörü. Kalıp sargı, zincir sargı. Döner alan",
-    "DC makinelerin yapısı, türleri ve çalışma prensibi. Dış karakteristik. Kayma",
-    "DC makinenin eşdeğer devresi. Eşdeğer devre parametrelerinin deneysel bulunması",
-    "Moment. Önemli moment ve kayma değerlerinin belirlenmesi. LAB",
-    "DC motorlara yol verme yöntemleri. DC motorların hız ayar yöntemleri. DC motorun frenlenmesi",
-    "DC motorlara yolverme, hız ayarı ve frenleme deneyleri, DC motorun dış karakteristiğinin elde edilmesi"
-   ],
-   "kod": "ELK3103"
-  },
-  {
    "id": "elektrik-muhendisligi-kontrol-sistemleri",
    "ad": "Otomatik Kontrol Sistemleri",
    "sinif": 3,
@@ -475,7 +487,7 @@
     "Durum uzayı",
     "Özet ve daha ilerisi"
    ],
-   "kod": "ELK3104"
+   "kod": "ELK3103"
   },
   {
    "id": "elektrik-muhendisligi-is-sagligi-ve-guvenligi-2",
@@ -500,7 +512,7 @@
     "Mevzuata göre Elektrik işlerinde İş Sağlığı ve Güvenliği",
     "İş Hayatında Etik"
    ],
-   "kod": "ELK3105"
+   "kod": "ELK3104"
   },
   {
    "id": "elektrik-muhendisligi-yenilenebilir-enerji-sistemleri",
@@ -524,7 +536,31 @@
     "Hidroelektrik santralleri sistemlerinin kontrolü ve tasarımı",
     "Hibrit sistemlerin anlatımı"
    ],
-   "kod": "ELK3106"
+   "kod": "ELK3105"
+  },
+  {
+   "id": "elektrik-muhendisligi-yuksek-gerilim-teknigi",
+   "ad": "Yüksek Gerilim Tekniği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Statik elektrik alanı: temel elektrot sistemleri, maksimum elektrik alan şiddetinin yaklaşık hesabı",
+    "Tabakalı elektrot sistemleri",
+    "Konform dönüşüm, sayısal yöntemler",
+    "Boşalma olaylarına giriş: gazlarda boşalma olayları (Townsend ve kanal teorileri)",
+    "Aşırı gerilimler ve aşırı gerilimlere karşı korumanın temelleri",
+    "Yüksek gerilimlerin üretilmesi ve ölçülmesi",
+    "Yüksek Gerilim Laboratuvarında deneysel ders işlenmesi",
+    "Yüksek Gerilim Kabloları",
+    "Yüksek Gerilim Güç Kesicileri",
+    "Yüksek Gerilim İşletme Mühendisliği",
+    "Yüksek Gerilim Mühendisliğinde iş güvenliği",
+    "Korona, yıldırım ve yüzeysel boşalma, katı ve sıvı yalıtkanlarda boşalma olayları",
+    "Geri Bildirim"
+   ],
+   "kod": "ELK3201"
   },
   {
    "id": "elektrik-muhendisligi-guc-elektronigi-2",
@@ -544,7 +580,7 @@
     "AC-AC Konvertörler",
     "PWM teknikleri"
    ],
-   "kod": "ELK3201"
+   "kod": "ELK3202"
   },
   {
    "id": "elektrik-muhendisligi-elektrik-makineleri-2",
@@ -568,7 +604,30 @@
     "Asenkron motorlarına yolverme ve hız ayarı",
     "Asenkron motor karakteristiklerinin deneysel elde edilmesi, yolverme ve hız ayarı"
    ],
-   "kod": "ELK3202"
+   "kod": "ELK3203"
+  },
+  {
+   "id": "elektrik-muhendisligi-elektrik-enerjisi-uretimi",
+   "ad": "Elektrik Enerjisi Üretimi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Elektrik Enerji Üretimine giriş",
+    "Buhar santralları",
+    "Gaz turbini santralları",
+    "Hidroelektrik santrallar",
+    "Kojenerasyon santralları",
+    "Kombine çevrim santralları",
+    "Nükleer Santralların çalışma şekilleri ve tesisleri hakkında bilgilendirme",
+    "Yenilenebilir enerji kaynakları ile elektrik enerjisi üretimi",
+    "Elektrik enerji fiyatı ve tarifeleri",
+    "Yük- frekans kontrolu",
+    "Senkron makinalarda uyarma sistemleri ve gerilim kontrolü",
+    "Elektrik Santrallarında koruma yöntemleri"
+   ],
+   "kod": "ELK3204"
   },
   {
    "id": "elektrik-muhendisligi-yapay-zeka",
@@ -593,7 +652,7 @@
     "Öğrenci sunumları - 1. etap",
     "Öğrenci sunumları- 2. etap"
    ],
-   "kod": "ELK3203"
+   "kod": "ELK3205"
   },
   {
    "id": "elektrik-muhendisligi-elektrikli-arac-teknolojileri",
@@ -617,7 +676,7 @@
     "Güç santrallerinin elektrik donanımı",
     "Güç santrallerinin şalt istasyonları ve temel elemanları"
    ],
-   "kod": "ELK3204"
+   "kod": "ELK3206"
   },
   {
    "id": "elektrik-muhendisligi-enerji-dagitimi",
@@ -642,7 +701,7 @@
     "Veritabanına kayıt yapma",
     "Visual Basic SCRIPT işlemleri"
    ],
-   "kod": "ELK3205"
+   "kod": "ELK3207"
   },
   {
    "id": "elektrik-muhendisligi-enerji-iletim-sistemleri",
@@ -667,7 +726,7 @@
     "Güç sistemleri stabilitesi, FACT sistemleri",
     "Güç sistemleri stabilitesi, FACT sistemleri"
    ],
-   "kod": "ELK3206"
+   "kod": "ELK3208"
   },
   {
    "id": "elektrik-muhendisligi-elektrik-tesislerinde-koruma-teknigi",

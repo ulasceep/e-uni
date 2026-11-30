@@ -1,7 +1,12 @@
 {
  "bolum": "fizik-muhendisligi",
- "okulSayisi": 1,
+ "okulSayisi": 2,
  "kaynaklar": [
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Fizik Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1438"
+  },
   {
    "universite": "İstanbul Medeniyet Üniversitesi",
    "program": "Mühendislik ve Doğa Bilimleri Fakültesi Dekanlığı - Fizik Mühendisliği Bölüm Başkanlığı / Fizik Mühendisliği",
@@ -10,24 +15,85 @@
  ],
  "dersler": [
   {
+   "ortak": "matematik-1",
+   "okul": 2
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 2
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 2
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 2
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
+   "okul": 1
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 1
+  },
+  {
    "ortak": "fizik-1",
    "okul": 1
   },
   {
-   "ortak": "turk-dili-1",
-   "okul": 1
+   "id": "fizik-muhendisligi-genel-fizik-1",
+   "ad": "Genel Fizik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Birimler, Fiziksel Niceliker vektörler",
+    "Doğrusal Haraket",
+    "İki ve Üç Boyutta Hareket",
+    "Newton’un Hareket Yasaları",
+    "Newton Yasalarının Uygulamaları",
+    "İş ve Kinetik Enerji",
+    "Potansiyel Enerji ve Enerjinin korunumu",
+    "Momentum,İtme ve Çarpışma",
+    "Katı Cisimlerin Dönme Hareketi",
+    "Dönme Hareketinin Dinamiği",
+    "Denge ve Esneklik",
+    "Kütleçekimi",
+    "Periyodik hareket ve küçük salınımlar"
+   ],
+   "kod": "FZM1101"
   },
   {
-   "ortak": "matematik-1",
-   "okul": 1
+   "id": "fizik-muhendisligi-introduction-to-prog-language",
+   "ad": "Introduction to Prog. Language(PYTHON)",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "FZM1102"
   },
   {
-   "ortak": "turk-dili-2",
-   "okul": 1
-  },
-  {
-   "ortak": "matematik-2",
-   "okul": 1
+   "id": "fizik-muhendisligi-fizik-muhendisligi-giris-etik",
+   "ad": "Fizik Mühendisliği Giriş & Etik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Fizik Mühendisliği Programının tanıtımı",
+    "Fizik Mühendislerinin, çalışma alanları",
+    "Fizik Mühendisliği Programının araştırma alanları",
+    "Fizik Mühendisliği Programı dersleri ve birbirleri ile ilişkileri",
+    "Fizik Mühendisliği eğitimi",
+    "Mühendislik etiği",
+    "Etik dışı uygulama örnekleri",
+    "Fizik mühendislerinin toplum sorunlarının çözümüne katkısı"
+   ],
+   "kod": "FZM1103"
   },
   {
    "id": "fizik-muhendisligi-bilgisayar-programlama",
@@ -52,7 +118,7 @@
     "Sıralama algoritmaları",
     "Dosya işlemleri"
    ],
-   "kod": "FZM1101"
+   "kod": "FZM1104"
   },
   {
    "id": "fizik-muhendisligi-fizik-labaratuari",
@@ -62,32 +128,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM1102"
-  },
-  {
-   "id": "fizik-muhendisligi-genel-kimya-1",
-   "ad": "Kimya",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kimyanın Temelleri",
-    "Maddenin Özellikleri ve Ölçümü",
-    "Atomlar ve Atom Kuramı",
-    "Atomun Elektron Yapısı",
-    "Periyodik Çizelge ve Bazı Atom Özellikleri",
-    "Kimyasal Bileşikler ve Kimyasal Bağlar",
-    "Kimyasal Bağ I: Temel Kavramlar",
-    "Kimyasal Bağ II: Bağ Kuramları",
-    "Kimyasal Tepkimeler",
-    "Çözeltiler ve fiziksel özellikleri",
-    "Sulu Çözelti Tepkimelerine Giriş",
-    "Moleküller Arası Kuvvetler: Sıvılar ve Katılar",
-    "Gazlar",
-    "Termokimya"
-   ],
-   "kod": "FZM1103"
+   "kod": "FZM1105"
   },
   {
    "id": "fizik-muhendisligi-muhendislige-giris",
@@ -111,7 +152,57 @@
     "İmalat mühendisi iş imkanları, yetki ve sorumlulukları",
     "Türkiye'de ve yurt dışında lisansüstü eğitim ve kariyer imkânları"
    ],
-   "kod": "FZM1104"
+   "kod": "FZM1106"
+  },
+  {
+   "id": "fizik-muhendisligi-genel-kimya-1",
+   "ad": "Kimya",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "FZM1201"
+  },
+  {
+   "id": "fizik-muhendisligi-genel-fizik-2",
+   "ad": "Genel Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Elektromanyetizmanın temel kavramlarını kapsar",
+    "İşlenen konular arasında elektrik yükü ve Coulomb Yasası",
+    "Gauss Yasası, elektrik potansiyeli",
+    "Kapasitans ve dielektrik malzemeler",
+    "Akım, direnç",
+    "Elektromotor kuvvet (EMK)",
+    "Doğru akım (DC) devreleri",
+    "Manyetik alanlar ve manyetik kuvvetler",
+    "Manyetik alan kaynakları",
+    "Maddenin manyetik özellikleri",
+    "Elektromanyetik indüksiyon ve Faraday Yasası",
+    "Endüktans",
+    "Elektromanyetik salınımlar ve alternatif akım (AC) devreleri yer almaktadır"
+   ],
+   "kod": "FZM1202"
   },
   {
    "id": "fizik-muhendisligi-fizik-2",
@@ -136,7 +227,7 @@
     "Alternatif Akım Devreleri",
     "Elektromanyetik Dalgalar"
    ],
-   "kod": "FZM1201"
+   "kod": "FZM1203"
   },
   {
    "id": "fizik-muhendisligi-elektrik-ve-manyetizma",
@@ -146,7 +237,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM1202"
+   "kod": "FZM1204"
   },
   {
    "id": "fizik-muhendisligi-matlab-programlama",
@@ -156,7 +247,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM1203"
+   "kod": "FZM1205"
   },
   {
    "id": "fizik-muhendisligi-genel-kimya-2",
@@ -181,32 +272,100 @@
     "Piller",
     "Genel tekrar ve problem çözümü"
    ],
-   "kod": "FZM1204"
+   "kod": "FZM1206"
   },
   {
-   "id": "fizik-muhendisligi-modern-fizik",
-   "ad": "Modern Fizik I",
+   "id": "fizik-muhendisligi-fizikte-matematiksel-yontemlere-giris",
+   "ad": "Fizikte Matematiksel Yöntemlere Giriş",
    "sinif": 2,
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Işık Dalgaları, Girişim, Kırınım",
-    "Özel Görelilik",
-    "Kuantum Mekaniği: Kökeni",
-    "Kuantum Mekaniği: Temel Kanunlar",
-    "Kuantum Mekaniği: Denklemler",
-    "Kuantum Mekaniği: Atomlar",
-    "Moleküller ve Katılar - I: Bağlar, Moleküller",
-    "Moleküller ve Katılar II: Bağlar, Katılar",
-    "Katılarda Elektronlar - I: Metaller, Yarı İletkenler",
-    "Katılarda Elektronlar - II: Lazerler, Süper İletkenler",
-    "Kuantum Etkili Elektronik Cihazlar",
-    "Nükleer Fizik",
-    "Nükleer Enerji",
-    "Parçacıklar ve Kozmoloji"
+    "Matrisler ve lineer denklem sistemleri",
+    "Vektör uzayları, özdeğerler ve özvektörler",
+    "Lineer operatörlerin matris temsili",
+    "Hermitsel ve üniter operatörler",
+    "Eğrisel koordinatlar ve eğrisel koordinatlarda vektör analizi",
+    "Gauss ve Stokes teoremleri, Gradyan",
+    "Rotasyonel ve Laplace operatörleri",
+    "Dirac delta fonksiyonu",
+    "Birinci mertebeden diferansiyel denklemler",
+    "Ikinci mertebeden lineer diferansiyel denklemler",
+    "Yüksek mertebe lineer denklemler",
+    "Kuvvet serisi yöntemi, sınır değer problemleri",
+    "Lineer diferansiyel denklem sistemleri",
+    "Homojen ve homojen olmayan denklem sistemleri"
    ],
    "kod": "FZM2101"
+  },
+  {
+   "id": "fizik-muhendisligi-electronics",
+   "ad": "Electronics I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Elektronik devre elemanlarının temel ilkelerini ve çalışma prensiplerini tanıtmayı amaçlamaktadır",
+    "İçeriğinde enerji seviyeleri ve bant yapıları",
+    "Yarıiletken malzemeler ve iletkenlik özellikleri",
+    "Yarıiletken diyotlar ve uygulamaları",
+    "Özel diyot türleri",
+    "Bipolar jonksiyon transistörler (BJT)",
+    "Transistörlerin kutuplandırılması ve devre uygulamaları",
+    "Alan etkili transistörler (FET)",
+    "FET'lerin kutuplandırılması ve kullanım alanları ile işlemsel kuvvetlendiricilere (op-amp) giriş konuları yer"
+   ],
+   "kod": "FZM2102"
+  },
+  {
+   "id": "fizik-muhendisligi-symblc-numrc-tchnqs-in-physc",
+   "ad": "Symblc & Numrc Tchnqs in Physc",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "C++ diline giriş",
+    "For ve if yapıları",
+    "Fonksiyon kullanımı",
+    "Void fonksiyonların alt rutin olarak kullanımı",
+    "İostream ve fstream kullanılarak ekran ve dosyadan okuma / yazma",
+    "Valarray sınıfı",
+    "Dizi işlemleri",
+    "Basit sayısal hesap teknikleri",
+    "MATLAB programlama dili",
+    "SageMath sembolik hesaplama dili",
+    "Sembolik hesap yöntemleri"
+   ],
+   "kod": "FZM2103"
+  },
+  {
+   "id": "fizik-muhendisligi-dalgalar-fizigi",
+   "ad": "Dalgalar Fiziği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sinüzoidal titreşimler",
+    "Kompleks üstel fonksiyon ile basit harmonik hareketin tanımlanması",
+    "Periyodik titreşimlerin üstüste bindirilmesi",
+    "Normal kipler ve frekanslar",
+    "Sürekli sistemlerin serbest salınımları",
+    "Fourier analizi",
+    "Sönümlü ve zorlanmış salınımlar",
+    "Rezonans",
+    "İlerleyen dalgalar",
+    "Iki ve üç boyutlu dalgalar",
+    "Ses dalgaları",
+    "Maxwell denklemleri ve Elektomanyetik dalgalar",
+    "Elektromanyetik dalgalarda girişim ve kırınım",
+    "Kırma indisi, kutuplanma"
+   ],
+   "kod": "FZM2104"
   },
   {
    "id": "fizik-muhendisligi-malzeme-bilimi",
@@ -231,7 +390,7 @@
     "Seramikler, Camlar",
     "Polimerler, Ahşap"
    ],
-   "kod": "FZM2102"
+   "kod": "FZM2105"
   },
   {
    "id": "fizik-muhendisligi-fizikte-matematiksel-metotlar",
@@ -241,7 +400,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM2103"
+   "kod": "FZM2106"
   },
   {
    "id": "fizik-muhendisligi-nanoteknolojiye-giris",
@@ -266,7 +425,7 @@
     "Nanoteknoloji Uygulama Alanları 3",
     "Nanoteknoloji Uygulama Alanları 4"
    ],
-   "kod": "FZM2104"
+   "kod": "FZM2107"
   },
   {
    "id": "fizik-muhendisligi-optik",
@@ -276,7 +435,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM2105"
+   "kod": "FZM2108"
   },
   {
    "id": "fizik-muhendisligi-diferansiyel-denklemler",
@@ -301,7 +460,86 @@
     "Laplace Dönüşümü",
     "Kısmi diferansiyel denklemlere giriş"
    ],
-   "kod": "FZM2106"
+   "kod": "FZM2109"
+  },
+  {
+   "id": "fizik-muhendisligi-klasik-mekanik",
+   "ad": "Klasik Mekanik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Vektör Hesabı (index notasyonu ile)",
+    "Dönme Matrisleri",
+    "Koordinat Sistemleri",
+    "Newton Mekaniği",
+    "Korunum Yasaları",
+    "Varyasyon Hesabı",
+    "Lagrange Mekaniği",
+    "Hamilton Mekaniği",
+    "Merkezcil Kuvvet Problemi",
+    "İvmelenen Gözlem Çerçevelerinde Mekanik",
+    "Katı Cisimlerin Dinamiği"
+   ],
+   "kod": "FZM2201"
+  },
+  {
+   "id": "fizik-muhendisligi-modern-fizik",
+   "ad": "Modern Fizik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Klasik fizikte görelilik",
+    "Uzay ve zamanda görelilik",
+    "Dalgaların Parçacık Özelliği",
+    "Parçacıkların Dalga Özellikleri",
+    "Atomik Yapı",
+    "Kuantum Mekaniği",
+    "Hidrojen Atomunun Kuantum Teorisi",
+    "Çok Elektronlu Atomlar",
+    "Moleküller",
+    "İstatistik Mekanik",
+    "Katı Hal Fiziği"
+   ],
+   "kod": "FZM2202"
+  },
+  {
+   "id": "fizik-muhendisligi-computatnl-methods-in-physics",
+   "ad": "Computatnl Methods in Physics",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kodlarda performans artırımı",
+    "Matris işlemleri",
+    "Basit Monte Carlo yöntemlerinin uygulanması",
+    "Interpolasyon ve eğri uydurma",
+    "Sayısal integrasyon",
+    "Başlangıç değer problemlerinin sayısal çözümleri",
+    "Sonlu farklar yönteminin temelleri"
+   ],
+   "kod": "FZM2203"
+  },
+  {
+   "id": "fizik-muhendisligi-fizikciler-icin-termodinamik",
+   "ad": "Fizikçiler için Termodinamik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Makroskopik Sistemlerin Karakteristik Özellikleri",
+    "Temel Olasılık Kavramlar",
+    "Parçacık Sistemlerinin İstatistiki Tasviri",
+    "Makroskopik Sistemlerin Etkileşmeleri ve Termodinamik Yasaları",
+    "İdeal ve İdeal Olmayan (Klasik) Gazlar",
+    "Ideal Kuantum Gazlar ve Kuantum İstatistiği"
+   ],
+   "kod": "FZM2204"
   },
   {
    "id": "fizik-muhendisligi-muhendislikte-numerik-metotlar",
@@ -311,7 +549,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM2201"
+   "kod": "FZM2205"
   },
   {
    "id": "fizik-muhendisligi-elektronik",
@@ -336,7 +574,7 @@
     "Bipolar jonksiyon transistörler BJT",
     "Transistörün anahtar olarak kullanılması"
    ],
-   "kod": "FZM2202"
+   "kod": "FZM2206"
   },
   {
    "id": "fizik-muhendisligi-muhendisler-icin-kuantum-mekanigi",
@@ -346,7 +584,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM2203"
+   "kod": "FZM2207"
   },
   {
    "id": "fizik-muhendisligi-is-sagligi-ve-guvenligi",
@@ -371,7 +609,7 @@
     "El Aletlerinde ve Bakım - Onarım İşlerinde İş Sağlığı ve Güvenliği",
     "Yangın"
    ],
-   "kod": "FZM2204"
+   "kod": "FZM2208"
   },
   {
    "id": "fizik-muhendisligi-termodinamik",
@@ -396,17 +634,51 @@
     "Kütlenin korunumu, enerjinin korunumu, kapalı sistemler",
     "Termodinamiğin ikinci kanunu"
    ],
-   "kod": "FZM2205"
+   "kod": "FZM2209"
   },
   {
-   "id": "fizik-muhendisligi-klasik-mekanik",
-   "ad": "Klasik Mekanik",
+   "id": "fizik-muhendisligi-fizikte-matematiksel-yonteml",
+   "ad": "Fizikte Matematiksel Yönteml I",
    "sinif": 3,
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [],
+   "konuBasliklari": [
+    "Kompleks sayılar",
+    "Kompleks sayılarla temel işlemler, analitik fonksiyonlar",
+    "Cauchy teoremi, Tekillikler",
+    "Taylor ve Laurent serileri",
+    "Residü teoremi ve uygulamaları, Kompleks fonksiyonlar",
+    "İkinci dereceden lineer diferansiyel denklemler: giriş.Tekillikler ve seri çözümler",
+    "Frobenius yöntemi",
+    "Özel fonksiyonlar: silindirik ve küresel koordinatlar",
+    "Sturm-Liouville problemi, Kendine eşlenik işlemciler",
+    "Bessel, Neumann, Değiştirilmiş Bessel fonksiyonları",
+    "Legendre polinomları",
+    "Associated Legendre fonksiyonları",
+    "Küresel harmonikler, Fourier-Legendre serileri",
+    "Bazı özel fonksiyonların asimtotik davranışları"
+   ],
    "kod": "FZM3101"
+  },
+  {
+   "id": "fizik-muhendisligi-kuantum-mekanigi-1",
+   "ad": "Kuantum Mekaniği",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Modern fiziğin gelişim süreci çerçevesinde kuantum mekaniğinin temel kavramlarının incelenmesi",
+    "Madde-dalga ikiliği, belirsizlik ilkesi ve kuantum mekaniğinin temel postülatları",
+    "Dalga fonksiyonu ve kuantum formalizmi",
+    "Schrödinger denklemi: zamana bağlı, zamandan bağımsız ve rölativistik yaklaşımlar",
+    "Tek boyutlu kuantum sistemleri ve uygulamaları",
+    "Harmonik salınıcı problemi",
+    "Kuantum mekaniğinin matematiksel formalizmi",
+    "Üç boyutlu sistemler ve küresel koordinatlarda Schrödinger denklemi ile uygulamaları"
+   ],
+   "kod": "FZM3102"
   },
   {
    "id": "fizik-muhendisligi-bilgisayar-destekli-tasarim-ve-modelleme",
@@ -416,7 +688,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM3102"
+   "kod": "FZM3103"
   },
   {
    "id": "fizik-muhendisligi-ataturk-ilke-ve-inkilaplari-tarihi-1",
@@ -426,32 +698,92 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM3103"
+   "kod": "FZM3104"
   },
   {
-   "id": "fizik-muhendisligi-elektromanyetik-alan-teorisi",
+   "id": "fizik-muhendisligi-istatistik-fizik",
+   "ad": "İstatistik Fizik",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Makroskopik Sistemlerin Karakteristik Özellikleri",
+    "Temel Olasılık Kavramlar",
+    "Parçacık Sistemlerinin İstatistiki Tasviri",
+    "Makroskopik Sistemlerin Etkileşmeleri ve Termodinamik Yasaları",
+    "İdeal ve İdeal Olmayan (Klasik) Gazlar",
+    "Ideal Kuantum Gazlar ve Kuantum İstatistiği"
+   ],
+   "kod": "FZM3201"
+  },
+  {
+   "id": "fizik-muhendisligi-elektromanyetik-alan-teorisi-1",
    "ad": "Elektromanyetik Teori",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Vektör Analizi",
+    "Gauss Yasası",
+    "Elektrostatik",
+    "İletkenler",
+    "Potansiyel Hesap Teknikleri",
+    "Dielektrik Ortamlar",
+    "Magnetostatik",
+    "Magnetostatik Uygulamalar",
+    "Manyetik Ortamlar",
+    "Elektrodinamik",
+    "Elektromanyetik Dalgalar",
+    "Maxwell Denklemleri",
+    "Elektrodinamikte Enerji ve Momentum"
+   ],
+   "kod": "FZM3202"
+  },
+  {
+   "id": "fizik-muhendisligi-fizikte-deneysel-yontemler",
+   "ad": "Fizikte Deneysel Yöntemler I",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Vektör Analizi",
-    "Koordinat Sistemleri ve Dönüşümler",
-    "Elektrik Yükleri ve Alanlar",
-    "Elektriksel Akı ve Gauss Yasası",
-    "Diverjansın Fiziksel Anlamı ve Uygulamaları",
-    "Statik Elektriksel Alanın Endüstriyel Uygulamaları",
-    "Elektriksel Potansiyel",
-    "Akım ve Akım Yoğunluğu",
-    "Dielektrikler ve Sınır Şartları, Kapasitör ve Uygulamaları",
-    "Laplace ve Poisson Denklemlerinin Çözümü",
-    "Görüntü Metodu",
-    "Satatik Manyetik Alanlar, Ampere Yasası",
-    "Manyetik Kuvvetler, karşılıklı endüktans",
-    "Manyetik devreler"
+    "Deneysel fiziğe ve deney tasarımı kavramlarına genel bakış",
+    "Deneysel verinin ve hatanın analizi",
+    "Çeşitli veri tipleri (optik",
+    "Elektrik",
+    "Akustik vb",
+    ") ve veri toplama yöntemleri",
+    "Sensörler ve dedektörler",
+    "Gürültü",
+    "Gürültü kaynakları ve önleme yöntemleri",
+    "Topraklama",
+    "Bilgisayarla veri toplama sistemleri"
    ],
-   "kod": "FZM3201"
+   "kod": "FZM3203"
+  },
+  {
+   "id": "fizik-muhendisligi-kuantum-mekanigi-2",
+   "ad": "Kuantum Mekaniği II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Küresel simetrili sistemler",
+    "Radyal denklem",
+    "Serbest parçacık",
+    "Sonsuz küresel çukur",
+    "İki parçacık problemi",
+    "Hidrojen atomu",
+    "Stern-Gerlach deneyi, spin açısal momentumu",
+    "Operatörlerin diferansiyel ve matris temsilleri",
+    "Spin-manyetik alan etkileşmesi",
+    "Açısal momentumların toplanması: Clebsh-Jordan katsayıları",
+    "Özdeş parçacıklar, değiş-tokuş operatörü, Pauli ilkesi, N-parçacıklı sistemler, spin ve istatistik"
+   ],
+   "kod": "FZM3204"
   },
   {
    "id": "fizik-muhendisligi-katihal-fizigi",
@@ -475,7 +807,7 @@
     "Elektron-fonon etkileşmesi:Polaronlar",
     "Optik yansıma katsayısı, Eksitonlar"
    ],
-   "kod": "FZM3202"
+   "kod": "FZM3205"
   },
   {
    "id": "fizik-muhendisligi-ataturk-ilke-ve-inkilaplari-tarihi-2",
@@ -485,17 +817,30 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM3203"
+   "kod": "FZM3206"
   },
   {
-   "id": "fizik-muhendisligi-istatistik-fizik",
-   "ad": "İstatistik Fizik",
+   "id": "fizik-muhendisligi-elektromanyetik-alan-teorisi-2",
+   "ad": "Elektromanyetik Teori II",
    "sinif": 4,
-   "donem": "Güz",
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "FZM4101"
+   "konuBasliklari": [
+    "Elektromanyetik dalgalar",
+    "Dalga denklemi",
+    "Dielektrik ortamda elektromanyetik dalga",
+    "Iletken elektromanyetik dalga",
+    "Dalga propagasyonu ve dispersiyon",
+    "Elektromanyetik radyasyon",
+    "Dipol radyasyonu",
+    "Noktasal yükün radyasyonu",
+    "Radyasyon tepkisi",
+    "Farklı kaynakların ışıması",
+    "Özel görelilik teorisi",
+    "Göreli mekanik ve göreli elektrodinamik"
+   ],
+   "kod": "FZM4201"
   },
   {
    "id": "fizik-muhendisligi-biyofizik",
@@ -520,7 +865,7 @@
     "Sinir liflerinin özellikleri",
     "Sinir kas kavşağı"
    ],
-   "kod": "FZM4201"
+   "kod": "FZM4202"
   },
   {
    "id": "fizik-muhendisligi-nukleer-fizik",
@@ -530,7 +875,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "FZM4202"
+   "kod": "FZM4203"
   }
  ]
 }

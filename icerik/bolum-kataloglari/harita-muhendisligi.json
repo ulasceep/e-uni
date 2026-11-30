@@ -1,11 +1,16 @@
 {
  "bolum": "harita-muhendisligi",
- "okulSayisi": 12,
+ "okulSayisi": 15,
  "kaynaklar": [
   {
    "universite": "Afyon Kocatepe Üniversitesi",
    "program": "Harita Mühendisliği",
    "kaynak": "https://obs.aku.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=2912"
+  },
+  {
+   "universite": "Aksaray Üniversitesi",
+   "program": "HARİTA MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.aksaray.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=205"
   },
   {
    "universite": "Artvin Çoruh Üniversitesi",
@@ -28,9 +33,19 @@
    "kaynak": "https://obs.okan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=207001"
   },
   {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Geomatik Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1471"
+  },
+  {
    "universite": "Mersin Üniversitesi",
    "program": "HARİTA MÜHENDİSLİĞİ",
    "kaynak": "https://obs.mersin.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=2082"
+  },
+  {
+   "universite": "Necmettin Erbakan Üniversitesi",
+   "program": "HARİTA MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.erbakan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=305000609"
   },
   {
    "universite": "Sivas Cumhuriyet Üniversitesi",
@@ -66,42 +81,42 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 11
+   "okul": 14
   },
   {
    "ortak": "matematik-1",
-   "okul": 10
+   "okul": 13
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 10
+   "okul": 13
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 10
+   "okul": 13
   },
   {
    "ortak": "matematik-2",
-   "okul": 10
+   "okul": 13
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 10
+   "okul": 13
   },
   {
    "ortak": "fizik-1",
-   "okul": 9
+   "okul": 12
   },
   {
    "ortak": "lineer-cebir",
-   "okul": 8
+   "okul": 10
   },
   {
    "id": "harita-muhendisligi-olcme-bilgisi-1",
    "ad": "Ölçme Bilgisi I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 10,
+   "okul": 12,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Ölçme bilgisinin tanımı, tarihçesi",
@@ -120,6 +135,31 @@
     "Genel Değerlendirme ve Uygulamalar"
    ],
    "kod": "HRT1101"
+  },
+  {
+   "id": "harita-muhendisligi-harita-muhendisligine-giris",
+   "ad": "Harita Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 7,
+   "zorunluOrani": 0.86,
+   "konuBasliklari": [
+    "Harita Mühendisliğinin kısa tarihçesi ve çalışma alanları",
+    "Harita Mühendisliği ABD, harita mühendislerinin çalışma konularının tanıtılması",
+    "Ulusal ve uluslararası mesleki organizasyonlar, Harita Mühendisliği iş imkanları",
+    "AÇÜ yönetmelikleri (Eğitim-Öğretim ve sınav yönetmeliği, disiplin yönetmeliği",
+    "Öğrenci destek programları hakkında bilgilendirme",
+    "Etkin sunum teknikleri Tez/Rapor yazım kuralları, dilekçe, resmi e-mail yazım kuralları",
+    "Yerin temel şekli, temel haritacılık terimleri ve konuları",
+    "Jeodezi Anabilim Dalı ve Ölçme Tekniği Anabilim Dalının tanıtımı",
+    "Fotogrametri Anabilim Dalı ve Uzaktan Algılama Anabilim Dalının tanıtımı",
+    "Kamu Ölçmeleri Anabilim Dalı ve Kartoğrafya Anabilim Dalının tanıtımı",
+    "Kamu Kurumlarında çalışan Harita Mühendislerinin çalışma konuları ve görevleri hakkında bilgi verilmesi",
+    "Belediyelerde çalışan Harita Mühendislerinin çalışma konuları ve görevleri hakkında bilgi verilmesi",
+    "Özel Sektörde çalışan Harita Mühendislerinin iş alanlarının tanıtılması",
+    "Harita mühendisliği alanında proje yönetimi, risk yönetimi ve bunların iş hayatına kazandırılması"
+   ],
+   "kod": "HRT1102"
   },
   {
    "id": "harita-muhendisligi-genel-kimya",
@@ -144,31 +184,6 @@
     "Soru Çözümü",
     "Son Sınav"
    ],
-   "kod": "HRT1102"
-  },
-  {
-   "id": "harita-muhendisligi-harita-muhendisligine-giris",
-   "ad": "Harita Mühendisliğine Giriş",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Harita Mühendisliğinin kısa tarihçesi ve çalışma alanları",
-    "Harita Mühendisliği ABD, harita mühendislerinin çalışma konularının tanıtılması",
-    "Ulusal ve uluslararası mesleki organizasyonlar, Harita Mühendisliği iş imkanları",
-    "AÇÜ yönetmelikleri (Eğitim-Öğretim ve sınav yönetmeliği, disiplin yönetmeliği",
-    "Öğrenci destek programları hakkında bilgilendirme",
-    "Etkin sunum teknikleri Tez/Rapor yazım kuralları, dilekçe, resmi e-mail yazım kuralları",
-    "Yerin temel şekli, temel haritacılık terimleri ve konuları",
-    "Jeodezi Anabilim Dalı ve Ölçme Tekniği Anabilim Dalının tanıtımı",
-    "Fotogrametri Anabilim Dalı ve Uzaktan Algılama Anabilim Dalının tanıtımı",
-    "Kamu Ölçmeleri Anabilim Dalı ve Kartografya Anabilim Dalının tanıtımı",
-    "Kamu Kurumlarında çalışan Harita Mühendislerinin çalışma konuları ve görevleri hakkında bilgi verilmesi",
-    "Belediyelerde çalışan Harita Mühendislerinin çalışma konuları ve görevleri hakkında bilgi verilmesi",
-    "Özel Sektörde çalışan Harita Mühendislerinin iş alanlarının tanıtılması",
-    "Harita mühendisliği alanında proje yönetimi, risk yönetimi ve bunların iş hayatına kazandırılması"
-   ],
    "kod": "HRT1103"
   },
   {
@@ -176,7 +191,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 9,
+   "okul": 11,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Elektrik yükü, elektrik alan",
@@ -201,7 +216,7 @@
    "ad": "Ölçme Bilgisi II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 9,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Dik Koordinat sistemine giriş",
@@ -220,31 +235,6 @@
     "Uygulama ve problem çözümleri"
    ],
    "kod": "HRT1202"
-  },
-  {
-   "id": "harita-muhendisligi-bilgisayar-programlama",
-   "ad": "Bilgisayar Programlama",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Programlamaya giriş, veri ve bilgi kavramları, veri türleri, bir programının ana hatları, değişken kapsamı",
-    "Algoritma kavramı, akış şeması, programlama elemanları",
-    "Veri girişi, işlem ve çıkış bölümleri, komutlar, sabitler ve değişkenler",
-    "Otomatik tür dönüşümleri, giriş ve çıkış deyimleri",
-    "İşlem operatörleri ve işlem öncelik sırası, atama, aritmetiksel ve bitsel operatörler",
-    "Artırma ve azaltma operatörleri, atama operatörleri",
-    "Mantıksal karşılaştırma, kontrol ve karar yapıları",
-    "Döngüler; Statik döngü ve şartlı döngü kavramları",
-    "Diziler, dizi oluşturma, değer atama, dizi elemanlarına erişim, dizileri döngülerde kullanma",
-    "Çok boyutlu diziler, iç içe döngüler",
-    "Dizi değişkenleriyle problem çözme ve uygulamalar",
-    "Altprogramlar ve Fonksiyonlar",
-    "Fonksiyon uygulamaları, Özyineleme",
-    "Sıralı ve rasgele erişimli dosyalarda işlemler"
-   ],
-   "kod": "HRT1203"
   },
   {
    "id": "harita-muhendisligi-programlama-1",
@@ -269,39 +259,39 @@
     "Ölçme bilgisinde kullanılan temel ödevlere ilişkin program yazımı",
     "Zaman serileri, GPS ve meteorolojik veri setleri üzerine uygulamalar"
    ],
-   "kod": "HRT1204"
+   "kod": "HRT1203"
   },
   {
    "id": "harita-muhendisligi-is-sagligi-ve-guvenligi-1",
    "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 11,
+   "okul": 13,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Temel bilgiler",
-    "Tarihçe",
-    "Istatistik veriler ve değerlendirme",
-    "Yasal düzenlemeler",
-    "Ulusal ve uluslararası örgütlenmeler",
-    "Güvensiz davranışlar,güvensiz koşullar",
-    "Iş kolları",
-    "Risk etmenleri",
-    "Iş kazaları",
-    "Meslek hastalıkları",
-    "Önlemler",
-    "Iş sağlığı ve güvenliği yönetim sistemleri",
-    "Örnek olaylar",
-    "Genel değerlendirme ve sonuçlar"
+    "İş Güvenliğine Giriş",
+    "İş Kazaları ve Meslek Hastalıkları / İş Kazaları",
+    "İş Kazaları ve Meslek Hastalıkları / Meslek Hastalıkları",
+    "Kazanın Temel Nedenleri",
+    "İş Güvenliğniin Temel İlkeleri",
+    "İş Güvenliğinin Temel İlkeleri",
+    "İş Güvenliğinin Üretime ve Verimliliğe Etkisi",
+    "İş Güvenliğinde Yöntem / Mühendislik Revizyon",
+    "İş Güvenliği Organizasyonu / İş Güvenliği Görevlileri",
+    "İş Güvenliği Organizasyonu / İş Güvenliği Hizmetlerin Yürütülmesi",
+    "İş Kazası Soruşturması / Özel ve Yasal Soruşturma",
+    "İş Kazası Soruşturması / Kusur Oranı Tespiti",
+    "İş Kazaları ve Meslek Hastalıkları Davaları",
+    "Dönem Sonu Sınavı"
    ],
    "kod": "HRT2101"
   },
   {
-   "id": "harita-muhendisligi-kartografya",
+   "id": "harita-muhendisligi-kartografya-1",
    "ad": "Kartografya",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 10,
+   "okul": 12,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kartografya’nın Tanımı ve Kapsamı, Harita ve Ölçek Kavramları, Haritaların Sınıflandırılması",
@@ -326,7 +316,7 @@
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İntegral işareti altında türev",
@@ -347,27 +337,27 @@
    "kod": "HRT2103"
   },
   {
-   "id": "harita-muhendisligi-muhendislik-etigi",
-   "ad": "Mühendislik Etiği",
+   "id": "harita-muhendisligi-bilgisayar-programlama",
+   "ad": "Bilgisayar Programlama",
    "sinif": 2,
    "donem": "Güz",
    "okul": 7,
-   "zorunluOrani": 0.86,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Mühendislik ve etik kavramlarına giriş",
-    "Etik teorileri ve karar verme modelleri",
-    "Mühendislikte temel etik ilkeler: dürüstlük, tarafsızlık, sorumluluk",
-    "Harita Mühendisliği meslek pratiğinde karşılaşılan etik sorunlar",
-    "Kamusal yarar, toplumsal sorumluluk ve mühendislik kararları",
-    "TMMOB ve HKMO’nun meslek etiği ilkeleri",
-    "Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliği (BÖHHBÜY) çerçevesinde etik değerlendirme",
-    "Mülkiyet, kamulaştırma ve veri gizliliği bağlamında etik tartışmalar",
-    "Etik dışı uygulamaların teknik, sosyal ve hukuki sonuçları",
-    "Etik ikilemler üzerine vaka analizleri (1) makale araştırmaları",
-    "Etik ikilemler üzerine vaka analizleri (2) makale araştırmaları",
-    "Sürdürülebilirlik, çevresel etik ve SKH bağlamında mühendislik etiği",
-    "Genel değerlendirme ve dersin kapanışı",
-    "Genel Tekrar ve örnek bilimsel yayınların incelenmesi"
+    "Bilgisayar sistemleri, program geliştirme aşamaları ve problem analizi",
+    "Algoritmalar ve akış diyagramları",
+    "Python çalışma ortamı, ilk program ve betik dosyaları",
+    "Değişkenler, veri türleri ve operatörler",
+    "Kullanıcı girdisi, program çıktısı ve metin biçimlendirme",
+    "Listeler, dizinleme ve dilimleme",
+    "Demetler ve sözlükler; birinci uygulama ve birinci ödev",
+    "Koşul ifadeleri ve ikinci uygulama",
+    "For döngüsü ve koleksiyonlar üzerinde gezinme",
+    "While döngüsü ve döngü uygulamaları",
+    "Fonksiyonlar, parametreler, dönüş değerleri ve üçüncü uygulama",
+    "Modüller ve standart kütüphane; ikinci ödev",
+    "Metin ve CSV dosyalarını okuma ve yazma",
+    "Hata ayıklama, istisnalar ve dördüncü veri işleme uygulaması"
    ],
    "kod": "HRT2104"
   },
@@ -397,27 +387,27 @@
    "kod": "HRT2105"
   },
   {
-   "id": "harita-muhendisligi-sayisal-analiz",
-   "ad": "Sayısal Analiz",
+   "id": "harita-muhendisligi-konum-olcmeleri",
+   "ad": "Konum Ölçmeleri",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 7,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Giriş, Matrislerin Tanıtımı",
-    "Matrislerin transpozesi,determinantı, rankı ve izi",
-    "Temel matris işlemleri: Özel matrisler ve tanımlar",
-    "İnvers alma yöntemleri ve örnekler",
-    "Determinant hesaplama yöntemleri, Özdeğer, özvektör",
-    "Doğrusal denklem sistemlerinin çözümü: Gauss eliminasyon, cholesky yöntemi örnekleri",
-    "Doğrusal denklem sistemlerinin çözümü",
-    "Doğrusal olmayan denklemler sistemlerinin çözümü: Grafik yöntem, Kuvvet Serisi yöntemi",
-    "Doğrusal olmayan denklemler sistemlerinin çözümü",
-    "Enterpolasyon: doğrusal ent., üçgen ent. Polinomlarla ent, multiquadratik ent. yöntemleri",
-    "Extrapolasyon",
-    "En küçük kareler yöntemi ve mesleki uygulamaları",
-    "Eğri uydurma",
-    "Regresyon hesapları"
+    "Giriş, ders içeriği tanıtımı",
+    "Türkiye Ulusal Jeodezik ağları",
+    "BÖHHBÜY (2005) yönetmeliği Jeodezik işlemlerin incelenmesi",
+    "Nirengi, Üçgen, Koordinat hesabı",
+    "Önden ve yandan kestirme hesabı, kenar ve semt hesabı",
+    "Semt açılarına göre önden kestirme, üçgen açılarına göre kestirme",
+    "Geriden kestirme hesapları",
+    "Zincir şebeke ve geriden kestirme",
+    "Serbest istasyon hesabı",
+    "Yatay, düşey aplikasyonlar",
+    "GNSS uydu sistemleri ölçme teknikleri",
+    "GNSS hata kaynakları, ölçme yöntemleri",
+    "GNSS koordinat ve zaman sistemleri",
+    "Uygulamalar ve problem çözümleri"
    ],
    "kod": "HRT2106"
   },
@@ -426,8 +416,8 @@
    "ad": "Mühendislik Matematiği",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 0.67,
+   "okul": 4,
+   "zorunluOrani": 0.75,
    "konuBasliklari": [
     "Giriş , Sayılar, tanımlar ve hatalar",
     "Kök bulma yöntemleri, Basit iterasyon yöntemi, Newton-Raphson yöntemi",
@@ -447,61 +437,186 @@
    "kod": "HRT2107"
   },
   {
+   "id": "harita-muhendisligi-muhendislik-istatistigi",
+   "ad": "Mühendislik İstatistiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Olasılık istatistiğe giriş",
+    "Hata dağılım kuralı",
+    "Dağılımlar",
+    "Standart sapmanın güven aralığı",
+    "Q için güven aralığı",
+    "Birbirinden bağımsız iki normal dağılım tesadüfi değişkenin test edilmesi",
+    "Uyuşumsuz ölçüler testi (? biliniyorsa)",
+    "İki ölçü vektörü arasındaki farkın test edilmesi",
+    "Uyuşumsuz ölçüler testi (? bilinmiyorsa)",
+    "İki Ampirik standart sapmanın karşılaştırılması",
+    "Birçok ampirik standart sapmanın Karşılaştırılması",
+    "İki boyutlu tesadüfi vektör",
+    "Uygulama"
+   ],
+   "kod": "HRT2108"
+  },
+  {
+   "id": "harita-muhendisligi-tasinmaz-mal-hukuku",
+   "ad": "Taşınmaz Mal Hukuku",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hukuk kavramı ve hukukun kaynakları",
+    "Sosyal hayatı düzenleyen kurallar",
+    "Medeni Hukuk sistemi",
+    "Haklar, Ayni Haklar",
+    "Sınırlı Ayni Haklar",
+    "İrtifak hakları",
+    "Eşya Hukuku ve Zilyetlik",
+    "Tapu ve Tapu Sicili",
+    "Tapu Sicilinde yapılan işlemler",
+    "Kişiler hukuku",
+    "Kat mülkiyeti, kat irtifakı ve Devre mülk kavramları ve uygulamaları",
+    "Kamu malları",
+    "Miras Hukuku",
+    "Ölüme bağlı tasarruflar"
+   ],
+   "kod": "HRT2109"
+  },
+  {
    "id": "harita-muhendisligi-is-sagligi-ve-guvenligi-2",
    "ad": "İş Sağlığı ve Güvenliği II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 11,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş Güvenliğine Giriş",
+    "İş Kazaları ve Meslek Hastalıkları / İş Kazaları",
+    "İş Kazaları ve Meslek Hastalıkları / Meslek Hastalıkları",
+    "Kazanın Temel Nedenleri",
+    "İş Güvenliğniin Temel İlkeleri",
+    "İş Güvenliğinin Temel İlkeleri",
+    "İş Güvenliğinin Üretime ve Verimliliğe Etkisi",
+    "İş Güvenliğinde Yöntem / Mühendislik Revizyon",
+    "İş Güvenliği Organizasyonu / İş Güvenliği Görevlileri",
+    "İş Güvenliği Organizasyonu / İş Güvenliği Hizmetlerin Yürütülmesi",
+    "İş Kazası Soruşturması / Özel ve Yasal Soruşturma",
+    "İş Kazası Soruşturması / Kusur Oranı Tespiti",
+    "İş Kazaları ve Meslek Hastalıkları Davaları",
+    "Dönem Sonu Sınavı"
+   ],
+   "kod": "HRT2201"
+  },
+  {
+   "id": "harita-muhendisligi-kadastro-bilgisi",
+   "ad": "Kadastro Bilgisi",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "İş sağlığı ve güvenliğine giriş",
-    "Biyolojik risk etmenleri",
-    "Ergonomik Risk Etmenleri",
-    "Fiziksel Risk Etmenleri",
-    "Kimyasal Risk Etmenleri",
-    "Psikolojik Risk Etmenleri",
-    "İlkyardım - İş Kazaları ve Meslek Hastalıklarının Hukuki Sonuçları",
-    "Meslek Hastalıkları - Hastalıktan Korunma",
-    "Elle Kaldırma İşlerinde İş Sağlığı ve Güvenliği",
-    "Elektrikle Çalışmalarda İş sağlığı ve Güvenliği",
-    "Ekranlı Araçlarla Çalışmalarda İş Sağlığı ve Güvenliği - Sağlık ve Güvenlik İşaretleri",
-    "Yangın - Tahliye ve Kurtarma",
-    "Kişisel Koruyucu Donanımlar – Radyasyondan Korunma"
-   ],
-   "kod": "HRT2201"
-  },
-  {
-   "id": "harita-muhendisligi-goruntu-isleme",
-   "ad": "Sayısal Görüntü İşleme",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.57,
-   "konuBasliklari": [
-    "Giriş, Matlab tanıtımı",
-    "Görüntü, piksel, histogram, Artırma tanımları ve uygulamaları",
-    "Filtreleme ve gürültü giderme",
-    "Görüntü restorasyonu",
-    "Resim geometrisi",
-    "Morfolojik operatörler ve işlemler",
-    "Matlab uygulamaları",
-    "Görüntü bölütleme",
-    "Görüntü sınıflandırma",
-    "Düşük seviye özellik çıkarımı (Kenar bulma)",
-    "Geometrik operasyonlar",
-    "Temel bileşen analizleri ve özellik çıkarımı",
-    "Görüntü netlik artırma filtreleme",
-    "Matlab uygulamalar"
+    "Kadastronun tanımı, kapsam ve önemi",
+    "Kadastronun tarihsel gelişimi",
+    "Taşınmaz mal kavramı ve ayni haklar",
+    "Tapu sicili",
+    "Türkiye’de kadastro çalışmalarının tarihsel süreci",
+    "İlk tesis kadastrosunda hukuksal işlemler",
+    "İlk tesis kadastrosunda teknik işlemler",
+    "İlk tesis kadastrosunun tamamlanması, ilan ve tescil süreçleri",
+    "Kadastroda değişiklik ve yaşatma hizmetleri",
+    "Yenileme çalışmaları",
+    "Talebe dayalı yapılan işlemler",
+    "Orman, mera ve altyapı kadastrosu",
+    "Kadastro çalışmalarında özel sektör uygulamaları",
+    "Çok amaçlı kadastro çalışmaları, Bilgi Sistemleri, TAKBİS ve MEGSİS"
    ],
    "kod": "HRT2202"
+  },
+  {
+   "id": "harita-muhendisligi-muhendislik-etigi",
+   "ad": "Mühendislik Etiği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Mühendislik ve etik kavramlarına giriş",
+    "Etik teorileri ve karar verme modelleri",
+    "Mühendislikte temel etik ilkeler: dürüstlük, tarafsızlık, sorumluluk",
+    "Harita Mühendisliği meslek pratiğinde karşılaşılan etik sorunlar",
+    "Kamusal yarar, toplumsal sorumluluk ve mühendislik kararları",
+    "TMMOB ve HKMO’nun meslek etiği ilkeleri",
+    "Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliği (BÖHHBÜY) çerçevesinde etik değerlendirme",
+    "Mülkiyet, kamulaştırma ve veri gizliliği bağlamında etik tartışmalar",
+    "Etik dışı uygulamaların teknik, sosyal ve hukuki sonuçları",
+    "Etik ikilemler üzerine vaka analizleri (1) makale araştırmaları",
+    "Etik ikilemler üzerine vaka analizleri (2) makale araştırmaları",
+    "Sürdürülebilirlik, çevresel etik ve SKH bağlamında mühendislik etiği",
+    "Genel değerlendirme ve dersin kapanışı",
+    "Genel Tekrar ve örnek bilimsel yayınların incelenmesi"
+   ],
+   "kod": "HRT2203"
+  },
+  {
+   "id": "harita-muhendisligi-yukseklik-olcmeleri",
+   "ad": "Yükseklik Ölçmeleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.88,
+   "konuBasliklari": [
+    "Giriş: a) Yükseklik kavramı ve temel yükseklik türleri",
+    "Nivelman: a) Yükseklik tanımları b) Yükseklik ölçüsüne giriş",
+    "Nivelman Aletleri: a) Basit nivelman aletleri b) Nivolar, Nivoların genel yapıları",
+    "Nivelman Hesapları: Nivelman Ağları, Nivelman Noktalarının Yüksekliklerinin Hesabı ve Geometrik Nivelman",
+    "Geometrik Nivelman: Dayalı Nivelman ve Kapalı Nivelman",
+    "Trigonometrik Nivelman: a) Trigonometrik Yükseklik Belirlemesi b) Düşey Açı, Kule Yüksekliği Ölçümü",
+    "Yıl içi sınavı",
+    "Kule Yüksekliği Ölçümü, Trigonometrik Yükseklik Ölçümü",
+    "Yüzey Nivelmanı: a) Yüzey nivelmanı b) Boyuna ve enine kesit",
+    "Enine Kesit a) Kesitlerle Alan ve Hacim Hesabı",
+    "Hassas Nivelmanı: a) Hassas nivelmanı b) Nivelmana etki eden hatalar",
+    "Takeometrik Alım: Klasik Takeometrik Alım",
+    "Elektronik Takeometrik Alım",
+    "Genel Değerlendirme ve Uygulamalar"
+   ],
+   "kod": "HRT2204"
+  },
+  {
+   "id": "harita-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Analiz",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersin tanıtımı. İstatistiğin harita mühendisliğindeki yeri ve veri türleri",
+    "Betimsel istatistik: frekans dağılımları ve histogram",
+    "Merkezi eğilim, değişkenlik ve asimetri ölçütleri",
+    "Olasılık kavramı ve kesikli dağılımlar",
+    "Sürekli dağılımlar ve normal dağılım",
+    "Örnekleme dağılımları ve merkezi limit teoremi",
+    "Güven aralıkları",
+    "Hipotez testlerine giriş: hata türleri ve anlamlılık düzeyi",
+    "Parametrik testler: t, F ve ki-kare testleri",
+    "Uyuşumsuz ölçü testleri",
+    "Korelasyon analizi",
+    "Basit doğrusal regresyon",
+    "Çoklu doğrusal regresyon ve zaman serilerine giriş",
+    "Uygulama: ölçü hatalarının istatistiksel analizi ve dönemin değerlendirilmesi"
+   ],
+   "kod": "HRT2205"
   },
   {
    "id": "harita-muhendisligi-tasinmaz-hukuku",
    "ad": "Taşınmaz Hukuku",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.71,
+   "okul": 8,
+   "zorunluOrani": 0.75,
    "konuBasliklari": [
     "Oryantasyon Haftası",
     "Taşınmaz mal kavramı",
@@ -518,15 +633,15 @@
     "Kat mülkiyeti",
     "Miras, mirasçılık ve mirasın intikali"
    ],
-   "kod": "HRT2203"
+   "kod": "HRT2206"
   },
   {
    "id": "harita-muhendisligi-koordinat-sistemleri",
    "ad": "Koordinat Sistemleri",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.5,
+   "okul": 7,
+   "zorunluOrani": 0.43,
    "konuBasliklari": [
     "Koordinat sistemlerinin tanımı",
     "İki boyutlu koordinat sistemleri",
@@ -543,7 +658,7 @@
     "İki boyutlu koordinat sistemleri arasında benzerlik dönüşüm hesabı ve örnek uygulamalar",
     "Üç boyutlu koordinat sistemleri arasında benzerlik dönüşüm hesabı ve örnek uygulamalar"
    ],
-   "kod": "HRT2204"
+   "kod": "HRT2207"
   },
   {
    "id": "harita-muhendisligi-veritabani-yonetim-sistemleri",
@@ -568,57 +683,7 @@
     "Tasarlanan VT lerde Sorgulama Uygulamaları",
     "Laboratuar Sınavı - Projelerin değerlendirilmesi"
    ],
-   "kod": "HRT2205"
-  },
-  {
-   "id": "harita-muhendisligi-yukseklik-olcmeleri",
-   "ad": "Yükseklik Ölçmeleri",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.83,
-   "konuBasliklari": [
-    "Giriş: a) Yükseklik kavramı ve temel yükseklik türleri",
-    "Nivelman: a) Yükseklik tanımları b) Yükseklik ölçüsüne giriş",
-    "Nivelman Aletleri: a) Basit nivelman aletleri b) Nivolar, Nivoların genel yapıları",
-    "Nivelman Hesapları: Nivelman Ağları, Nivelman Noktalarının Yüksekliklerinin Hesabı ve Geometrik Nivelman",
-    "Geometrik Nivelman: Dayalı Nivelman ve Kapalı Nivelman",
-    "Trigonometrik Nivelman: a) Trigonometrik Yükseklik Belirlemesi b) Düşey Açı, Kule Yüksekliği Ölçümü",
-    "Yıl içi sınavı",
-    "Kule Yüksekliği Ölçümü, Trigonometrik Yükseklik Ölçümü",
-    "Yüzey Nivelmanı: a) Yüzey nivelmanı b) Boyuna ve enine kesit",
-    "Enine Kesit a) Kesitlerle Alan ve Hacim Hesabı",
-    "Hassas Nivelmanı: a) Hassas nivelmanı b) Nivelmana etki eden hatalar",
-    "Takeometrik Alım: Klasik Takeometrik Alım",
-    "Elektronik Takeometrik Alım",
-    "Genel Değerlendirme ve Uygulamalar"
-   ],
-   "kod": "HRT2206"
-  },
-  {
-   "id": "harita-muhendisligi-kadastro-bilgisi",
-   "ad": "Kadastro Bilgisi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kadastronun tanımı, kapsam ve önemi",
-    "Kadastronun tarihsel gelişimi",
-    "Taşınmaz mal kavramı ve ayni haklar",
-    "Tapu sicili",
-    "Türkiye’de kadastro çalışmalarının tarihsel süreci",
-    "İlk tesis kadastrosunda hukuksal işlemler",
-    "İlk tesis kadastrosunda teknik işlemler",
-    "İlk tesis kadastrosunun tamamlanması, ilan ve tescil süreçleri",
-    "Kadastroda değişiklik ve yaşatma hizmetleri",
-    "Yenileme çalışmaları",
-    "Talebe dayalı yapılan işlemler",
-    "Orman, mera ve altyapı kadastrosu",
-    "Kadastro çalışmalarında özel sektör uygulamaları",
-    "Çok amaçlı kadastro çalışmaları, Bilgi Sistemleri, TAKBİS ve MEGSİS"
-   ],
-   "kod": "HRT2207"
+   "kod": "HRT2208"
   },
   {
    "id": "harita-muhendisligi-sehir-ve-bolge-planlama",
@@ -643,32 +708,32 @@
     "Arazi toplulaştırma işlem aşamaları",
     "Arazi toplulaştırma ile ilgili sayısal örnekler"
    ],
-   "kod": "HRT2208"
+   "kod": "HRT2209"
   },
   {
-   "id": "harita-muhendisligi-hata-kurami-ve-parametre-kestirimi",
-   "ad": "Hata Kuramı ve Parametre Kestirimi",
+   "id": "harita-muhendisligi-bilgisayar-destekli-harita-yapimi",
+   "ad": "Bilgisayar Destekli Harita Yapımı",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 4,
-   "zorunluOrani": 1.0,
+   "zorunluOrani": 0.75,
    "konuBasliklari": [
-    "Giriş, Temel Kavramlar, Jeodezik ölçüler",
-    "HataTürleri ve olasılık kuramı ile ilişkiler,normal dağılım kavramları",
-    "Ümit değer, varyans, kovaryans ve Korelasyon",
-    "Doğruluk ölçütleri Kofaktör ve ağırlık kavramları",
-    "Dengelemede ağırlık ve korelasyon uygulamalrı",
-    "Hata yayılma kuralları ve fonksiyonların kısmi türevleri",
-    "Hata yayılım kuralları örnek uygulamalar",
-    "Parametre kestirimi için doğrusal modeller",
-    "Dolaysız ölçüler dengelemesi Ağırlıkları eşit ve korelasyonsuz ölçüler",
-    "Dolaysız ölçüler dengelemesi Ağrılıkları farklı ve korelasyonlu ölçüler",
-    "Dolaylı ölçüler dengelemesi Ağrılıkları eşit ve korelasyonsuz ölçüler",
-    "Dolaylı ölçüler dengelemesi Ağrılıkları farklı ve korelasyonlu ölçüler",
-    "Koşullu ölçüler dengelemesi Ağırlıkları eşit ve korelasyonsuz ölçüler",
-    "Koşullu ölçüler dengelemesi Ağırlıkları farklı ve korelasyonlu ölçüler"
+    "Giriş",
+    "Temel kavramlar ve tanımlar",
+    "Haritaların kartografik tasarımı",
+    "Genelleştirme",
+    "İşaretleştirme",
+    "Noktasal, çizgisel ve alansal verilerin işaretleştirilmesi",
+    "İstatistiksel Yüzeyin İşaretleştirilmesi",
+    "Yeryüzünün gösterimi",
+    "Tematik harita türleri",
+    "Üretim",
+    "Basılı haritalar ve ekran haritaları",
+    "Fotoğrafçılık",
+    "Harita çoğaltma teknikleri",
+    "Tematik haritaların incelenmesi"
    ],
-   "kod": "HRT2209"
+   "kod": "HRT2210"
   },
   {
    "id": "harita-muhendisligi-mesleki-standartlar-ve-organizasyonlar",
@@ -692,7 +757,7 @@
     "Büro çalışması",
     "Proje Teslimi ve Sunumu"
    ],
-   "kod": "HRT2210"
+   "kod": "HRT2211"
   },
   {
    "id": "harita-muhendisligi-tasinmaz-hukuku-ve-kadastro",
@@ -708,7 +773,7 @@
     "Yasal Mirasçılar, ve miras payları, saklı paylar",
     "Mülkiyet hakkının çeşitleri ve kazanımı",
     "Mülkiyet hakları ve kapsamı",
-    "Mülkiyet hakkının sınırlandırılması",
+    "Mülkiyet hakkının sınıflandırlması",
     "Kadastro tanımı ve tarihsel gelişimi",
     "Kadastro; Dünyada ve Türkiye’deki Uygulamaları",
     "3402 sayılı Kadastro Kanununa ve Türkiye’de Kadastro Çalışmaları",
@@ -717,31 +782,58 @@
     "Kadastro yenileme çalışmaları",
     "Orman Kadastrosu"
    ],
-   "kod": "HRT2211"
+   "kod": "HRT2212"
   },
   {
-   "id": "harita-muhendisligi-bilgisayar-destekli-harita-yapimi",
-   "ad": "Bilgisayar Destekli Harita Yapımı",
+   "id": "harita-muhendisligi-bilgisayar-destekli-harita-tasarimi",
+   "ad": "Bilgisayar Destekli Harita Tasarımı",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 3,
-   "zorunluOrani": 0.67,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Haritalar: Tanım, Türler ve Örnekler",
-    "Temel harita bileşenleri. CAD programında yeni proje oluşturma ve nesne oluşturma süreci (nokta, çizgi",
-    "CAD programında katman oluşturma, biçimlendirme, silme ve kapatma",
-    "CAD programında nokta, metin, sembol oluşturma ve düzenleme işlemleri. Ödev 2",
-    "CAD programında nesne düzenleme işlemleri (kaydırma, birleştirme, uzatma, kesme, ölçekleme, döndürme)",
-    "Proje hazırlama ve koordinatlarla çizim. Ödev 3",
-    "Kutupsal ve Ortogonal Koordinatlar. Ölçmeye dayalı aplikasyon çizimleri",
-    "Kutupsal ve ortogonal koordinatlarla hesaplama ve çizim. Ödev 4",
-    "Raster veriler, çözünürlük, Raster–vektör farkları, Raster dönüşümleri (yeniden örnekleme, koordinat dönüşümü)",
-    "Sayısallaştırma ve Raster–Vektör Entegrasyonu, Raster tabanlı haritaların CAD ortamına aktarılması, Ödev 6",
-    "Sayısal Arazi Modelleme: Üçgenleme ve eş yükselti eğrisi (contour) üretme. Ödev 7",
-    "Kesit ve profil üretimi, boyuna ve enine kesit oluşturma, hacim hesaplamalarına hazırlık",
-    "Kesişim hesaplamaları ve koordinat dönüşümleri. Ödev 9"
+    "Bilgisayar destekli haritacılık, coğrafi bilgi sistemleri, veritabanı yönetim sistemleri kavramları",
+    "Bilgisayar sistemleri ve alt sistemleri. İletişim teknolojileri ve bilgisayar ağları",
+    "Konumsal veri dönüşümü; yarı ve tam otomatik sayısallaştırma",
+    "Konumsal veri dönüşümü; yarı ve tam otomatik sayısallaştırma",
+    "Veri yapıları ve dosya organizasyonları",
+    "Vektör sunum ve ilgili veri yapıları",
+    "Vektör sunum ve ilgili veri yapıları. Raster sunum ve ilgili veri yapıları",
+    "Her iki sunumun anlaşılması için analitik operasyonlar açısından vektör ve raster veri sunumlarının",
+    "Cartographic output design and symbolization",
+    "Konumsal veri dönüşümü",
+    "Sayısal Yükseklik Modelleri (SYM) ve yüzey analizleri",
+    "Sayısal Yükseklik Modelleri (SYM) ve yüzey analizleri",
+    "Developing application programs in GIS software",
+    "Laboratuar Sınavı",
+    "Dönem sonu sınavı"
    ],
-   "kod": "HRT2212"
+   "kod": "HRT2213"
+  },
+  {
+   "id": "harita-muhendisligi-sayisal-cozumleme",
+   "ad": "Sayısal Çözümleme",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, R programı",
+    "Denklem sistemleri, matris işlemleri, determinant hesabı, hata analizi",
+    "Denklem Kökleri",
+    "Lineer denklem sistemleri",
+    "Lineer olmayan denklem sistemleri",
+    "Diferansiyel denklemler",
+    "Diferansiyel denklemlerin sayısal çözümleme ile çözüm yöntemleri",
+    "Sayısal çözümleme ile integral",
+    "Sayısal çözümleme ile türev",
+    "Lineer ve parabolic regresyon",
+    "Ortogonal fonksiyonlar ve faktorizasyon",
+    "Enterpolasyon yöntemleri, lineer, polinomal, spline, rasyonel",
+    "Fourier, Taylor, Maclaurin Seri açılımı",
+    "Bessel, Legendre ve Chebyshev fonksiyonları"
+   ],
+   "kod": "HRT2214"
   },
   {
    "id": "harita-muhendisligi-muhendislik-mekanigi",
@@ -766,7 +858,7 @@
     "Koordinat Dönüşümler",
     "Kinetik ( Kuvvet – Kütle – İvme), Hareket denklemleri"
    ],
-   "kod": "HRT2213"
+   "kod": "HRT2215"
   },
   {
    "id": "harita-muhendisligi-insan-kaynaklari-yonetimi",
@@ -791,30 +883,30 @@
     "Stratejik İnsan Kaynakları Yönetimi",
     "Ülkemizde İnsan Kaynaklarına Yönelik Sorunlar"
    ],
-   "kod": "HRT2214"
+   "kod": "HRT2216"
   },
   {
    "id": "harita-muhendisligi-fotogrametri-1",
    "ad": "Fotogrametri I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 12,
+   "okul": 15,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Oryantasyon Haftası",
-    "Dersin amacı ve kaynakları",
-    "Dersle ilgili temel kavramlar",
-    "Fotogrametrinin Tarihçesi",
-    "Fotogrametrik yöntemlerin özellikleri",
-    "Fotogrametrinin sınıflandırılması ve kullanım alanları",
-    "İç yöneltme elemanları",
-    "Fotogrametride kullanılan kameralar (metrik kameralar)",
-    "Fotogrametride kullanılan kameralar (metrik olmayan kameralar)",
-    "Fotogrametride kullanılan kameralar için kalibrasyon teknikleri",
-    "Fotogrametride koordinat sistemleri",
-    "Dönme matrisi",
-    "Matematiksel model (havai fotogrametri)",
-    "Matematiksel model (yersel fotogrametri)"
+    "Fotogrametrinin tanımı, gelişimi, sınıflandırılması ve uygulama alanları",
+    "Fotogrametride temel terimler, görüntü ve ölçme kavramları",
+    "Fotogrametrik koordinat sistemleri",
+    "İki boyutlu geometrik dönüşümler ve koordinat hesapları",
+    "İzdüşüm yöntemleri ve merkezsel izdüşüm geometrisi",
+    "Eşdoğrusallık ilkesi ve temel izdüşüm hesapları",
+    "Optik temeller, mercek sistemleri ve görüntü oluşumu",
+    "Mercek hataları, görüntü bozulmaları ve düzeltme yaklaşımları",
+    "Fotoğrafik temeller, görüntü kaydı ve filtreler",
+    "Fotogrametrik kameralar ve temel kamera özellikleri",
+    "Kamera kalibrasyonu ve kalibrasyon parametreleri",
+    "Monoskobik görüş ve görüntü üzerinde ölçme",
+    "Stereoskopik görüş, paralaks ve derinlik algısı",
+    "Stereoskopik ölçme, fotogrametrik değerlendirme sistemleri ve proje sonuçlarının incelenmesi"
    ],
    "kod": "HRT3101"
   },
@@ -823,7 +915,7 @@
    "ad": "Coğrafi Bilgi Sistemleri I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 11,
+   "okul": 12,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Coğrafi Bilgi Sistemleri (CBS): Temel kavramlar ve tanımlar",
@@ -848,7 +940,7 @@
    "ad": "Dengeleme Hesabı I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 11,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Jeodezik ağlar ve jeodezik datum kavramı",
@@ -873,7 +965,7 @@
    "ad": "Jeodezi I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Jeodezinin tanımı, tarihçesi, yeryuvarı modelleri, ülke temel ağları ve jeodezik datum",
@@ -898,7 +990,7 @@
    "ad": "Arazi Çalışması I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Oryantasyon Haftası",
@@ -917,6 +1009,31 @@
     "Araziye ait proje dosyalarının hazırlanması, Paftaların çizdirilmesi"
    ],
    "kod": "HRT3105"
+  },
+  {
+   "id": "harita-muhendisligi-goruntu-isleme",
+   "ad": "Sayısal Görüntü İşleme",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 8,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Sayısal görüntü işlemeye giriş ve uygulama alanları",
+    "Görüntü gösterimi, örnekleme ve kuantalama",
+    "Görüntü histogramları ve radyometrik iyileştirme",
+    "Uzamsal bölgede filtreleme ve gürültü azaltma",
+    "Fourier dönüşümü ve frekans bölgesinde filtrelemeye giriş",
+    "Görüntü restorasyonunun temel ilkeleri",
+    "Kenar ve köşe belirleme yöntemleri",
+    "Matematiksel morfoloji işlemleri",
+    "Eşikleme ve bölge tabanlı görüntü bölütleme",
+    "Öznitelik çıkarımı ve görüntü eşleme",
+    "Geometrik dönüşümler ve görüntü kaydı",
+    "Görüntü sınıflandırmanın temel ilkeleri",
+    "Görüntü analizinde makine öğrenmesi ve derin öğrenmeye giriş",
+    "Fotogrametrik ve uzaktan algılama görüntüleri üzerinde uygulama ve doğruluk değerlendirmesi"
+   ],
+   "kod": "HRT3106"
   },
   {
    "id": "harita-muhendisligi-muhendislik-ekonomisi",
@@ -941,40 +1058,91 @@
     "Yavuz Sultan Köprüsünün maliyeti",
     "İstanbul Havalimanının maliyeti, Kanal İstanbul projesi"
    ],
-   "kod": "HRT3106"
+   "kod": "HRT3107"
   },
   {
-   "id": "harita-muhendisligi-arazi-yonetimi-1",
-   "ad": "Arazi Yönetimi",
+   "id": "harita-muhendisligi-hata-kurami-ve-parametre-kestirimi",
+   "ad": "Hata Kuramı ve Parametre Kestirimi",
    "sinif": 3,
    "donem": "Güz",
    "okul": 5,
-   "zorunluOrani": 0.4,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Taşınmaz mal olarak toprağın tanımı ve önemi",
-    "İnsan toprak ilişkilerinin tarihçesi",
-    "Sürdürülebilir arazi yönetimi kavramı ve önemi",
-    "Toprak mülkiyeti ve idaresinin tarihçesi",
-    "Avrupa’da toprak mülkiyeti ve idaresi",
-    "Osmanlıda toprak mülkiyeti ve idaresi",
-    "Cumhuriyet dönemi toprak mülkiyeti ve idaresi",
-    "Mülkiyet bakımından özel ve tüzel kişilere, devlete ve kamuya ait taşınmazlar",
-    "Kent arazilerinin mülkiyeti ve bunlar üzerinde yapılan faaliyetler",
-    "Kırsal alan arazileri üzerinde yapılan faaliyetler",
-    "Yabancıların taşınmaz edinimi",
-    "Arazi bilgi yönetimi",
-    "Arazi idaresinde modern eğilimler",
-    "Uluslararası organizasyonlar ve çalışmalar"
+    "Giriş, Temel Kavramlar, Jeodezik ölçüler",
+    "HataTürleri ve olasılık kuramı ile ilişkiler,normal dağılım kavramları",
+    "Ümit değer, varyans, kovaryans ve Korelasyon",
+    "Doğruluk ölçütleri Kofaktör ve ağırlık kavramları",
+    "Dengelemede ağırlık ve korelasyon uygulamalrı",
+    "Hata yayılma kuralları ve fonksiyonların kısmi türevleri",
+    "Hata yayılım kuralları örnek uygulamalar",
+    "Parametre kestirimi için doğrusal modeller",
+    "Dolaysız ölçüler dengelemesi Ağırlıkları eşit ve korelasyonsuz ölçüler",
+    "Dolaysız ölçüler dengelemesi Ağrılıkları farklı ve korelasyonlu ölçüler",
+    "Dolaylı ölçüler dengelemesi Ağrılıkları eşit ve korelasyonsuz ölçüler",
+    "Dolaylı ölçüler dengelemesi Ağrılıkları farklı ve korelasyonlu ölçüler",
+    "Koşullu ölçüler dengelemesi Ağırlıkları eşit ve korelasyonsuz ölçüler",
+    "Koşullu ölçüler dengelemesi Ağırlıkları farklı ve korelasyonlu ölçüler"
    ],
-   "kod": "HRT3107"
+   "kod": "HRT3108"
+  },
+  {
+   "id": "harita-muhendisligi-aplikasyon",
+   "ad": "Aplikasyon",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Giriş: a) Ders ve içeriğinin tanıtılması",
+    "APLİKASYON NEDİR",
+    "PRİZMATİK ALIM VE APLİKASYON (TEORİK)",
+    "PRİZMATİK APLİKASYON (CAD UYGULAMA)",
+    "TAKIMETRİK ÖLÇÜ KROKİLERİ (TEORİK)",
+    "TAKIMETRİK ÖLÇÜ KROKİLERİ (CAD UYGULAMA)",
+    "KUTUPSAL ALIM VE APLİKASYON (TEORİK)",
+    "Yıl içi sınavı",
+    "KUTUPSAL ALIM VE APLİKASYON (CAD UYGULAMA)",
+    "YÜKSEKLİK APLİKASYONLARI",
+    "YÜKSEKLİK APLİKASYONLARI",
+    "HAT APLİKASYONLARI",
+    "YAPI APLİKASYONLARI",
+    "Uygulama",
+    "Genel Değerlendirme ve Uygulamalar"
+   ],
+   "kod": "HRT3109"
+  },
+  {
+   "id": "harita-muhendisligi-futbol",
+   "ad": "Futbol",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Futbolun dünyadaki ve ülkemizdeki tarihi ve gelişimi",
+    "Futbolun oyun kuralları",
+    "Futbol saha ölçüleri ve semboller",
+    "Futbol branşına özgü ısınma yöntemleri",
+    "Futbolda eğitsel oyunlar",
+    "Futbolda teknik, taktik, kondisyon çalışmalarının yüklenme yöntemlerine göre açıklanması",
+    "Futbolda teknik, taktik, kondisyon çalışmalarının yüklenme yöntemlerine göre açıklanması",
+    "Futbolda dayanıklılık",
+    "Futbolda kuvvet",
+    "Futbolda sürat ve koordinasyon",
+    "Çocuk ve gençlerde antrenman modelleri",
+    "Öğrenme modellerinden taktiksel oyun yaklaşım antrenmanı (toya) anlatımı",
+    "Çocuklara yönelik örnek teknik taktik kondisyon çalışmaları",
+    "Çocuklara yönelik örnek teknik taktik kondisyon çalışmaları Dersle ilgili kaynakların incelenmesi"
+   ],
+   "kod": "HRT3110"
   },
   {
    "id": "harita-muhendisligi-uydu-jeodezisi",
    "ad": "Uydu Jeodezisi",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 9,
-   "zorunluOrani": 0.67,
+   "okul": 11,
+   "zorunluOrani": 0.73,
    "konuBasliklari": [
     "Giriş, temel kavramlar, tarihçe",
     "Uydu Jeodezisinin temelleri, yörünge geometrisi ve matrisler",
@@ -998,97 +1166,98 @@
    "ad": "Fotogrametri II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 8,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Hava Fotogrametrisi",
-    "Hava Fotoğraflarının çekimi",
-    "Analog fotogrametrinin temelleri",
-    "Analitik fotogrametrinin temelleri",
-    "Fotogrametrik değerlendirme yöntemleri",
-    "Fotogrametrik Nirengi nin temelleri",
-    "Fotogrametrik Nirengi yöntemleri",
-    "Dijital Fotogrametrinin temelleri",
-    "Dijital fotogrametrik değerlendirme yöntemi",
-    "Ortofoto",
-    "Sayısal Arazi Modelleri",
-    "Fotogrametrik harita yapım projeleri",
-    "Genel Değerlendirme ve Uygulamalar"
+    "Fotogrametri I konularının hatırlanması ve Fotogrametri II işlem akışı",
+    "İç yöneltme ve görüntü koordinatlarının belirlenmesi",
+    "Dış yöneltme parametreleri ve eşdoğrusallık koşulu",
+    "Tek görüntüden konum belirleme ve uzaysal geriden kestirme",
+    "Stereo görüntü geometrisi ve eşdüzlemlilik koşulu",
+    "Karşılıklı yöneltme ve stereo modelin oluşturulması",
+    "Mutlak yöneltme ve model koordinatlarının arazi koordinatlarına dönüşümü",
+    "Uzaysal önden kestirme ve üç boyutlu nokta koordinatlarının hesabı",
+    "Yer kontrol noktalarının seçimi ve dağılımı",
+    "Hava nirengisinin amacı ve işlem aşamaları",
+    "Demet dengelemesinin temel ilkeleri",
+    "Görüntü düzeltme ve ortofoto üretiminin temel ilkeleri",
+    "Sayısal yükseklik modeli ve fotogrametrik ürünler",
+    "Fotogrametrik sonuçların doğruluk değerlendirmesi ve proje çalışmasının incelenmesi"
    ],
    "kod": "HRT3202"
-  },
-  {
-   "id": "harita-muhendisligi-hidrografik-olcmeler",
-   "ad": "Hidrografik Ölçmeler",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Giriş: a) Hidrografik haritaların türleri ve yapılması hakkında genel bilgi",
-    "Hidrografik ölçmelerde ön çalışmalar",
-    "Düşey kontrol datum ve gel-git ölçerle",
-    "Derinlik ölçmeleri: ip, lata ve iskandil yöntemleri",
-    "Eko sounder, radar, lazer yöntemleri",
-    "Fotogrametrik ve Uzaktan algılama yöntemleri",
-    "Derinlik ölçmelerindeki hata kaynakları ve giderilmesi",
-    "Yıl içi sınavı",
-    "Derinlik ölçmelerindeki hata kaynakları ve giderilmesi",
-    "Yatay kontrol ve yatay konum belirleme yöntemleri",
-    "Klasik yöntemler",
-    "GPS yöntemleri",
-    "Ölçülerin değerlendirilmesi",
-    "Hidrografik haritalama"
-   ],
-   "kod": "HRT3203"
   },
   {
    "id": "harita-muhendisligi-jeodezi-2",
    "ad": "Jeodezi II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 6,
+   "okul": 7,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Ülke ölçmelerine giriş",
-    "Bir yüzeyin başka bir yüzeye izdüşümü",
-    "İzdüşümlerde deformasyonlar",
-    "Açı koruyan izdüşümlerde izometrik parametreler",
-    "İzometrik enlem ve sayısal uygulama",
-    "Coğrafiden düzlem koordinatlara dönüşüm",
-    "Düzlemden coğrafi koordinatlara dönüşüm",
-    "Gauss-Krüger Projeksiyonunda diferansiyel ölçek",
-    "Gauss-Krüger Projeksiyon koordinatları ile 1.temel ödev",
-    "Gauss Krüger Projeksiyon koordinatları ile 2. temel ödev",
-    "Gauss-Krüger Projeksiyonunda indirgeme formülleri",
-    "İndirgeme formülleriyle temel ödev çözümleri",
-    "UTM ve Gauss-Krüger Projeksiyon koordinat sistemi",
-    "Gauss-Krüger Projeksiyonunda komşu dilimler arası koordinat dönüşümü"
+    "Giriş, dersin kapsamı, kavramlar, kaynaklar",
+    "Kürenin Düzleme Tasviri, Perspektif projeksiyonlar",
+    "Kürenin düzleme ordinat koruyan tasviri",
+    "Kürenin düzleme Gauss-konform tasviri",
+    "Tasvirlerin karşılaştırılması. Transversal Merkatör tasviri",
+    "Kürenin düzleme konform konik tasviri",
+    "Stereografik projeksiyon",
+    "Genel yüzeylerin konform tasviri",
+    "Elipsoid üzerinde izometrik enlem",
+    "Elipsoidin düzleme Gauss-Krüger tasviri",
+    "Gauss-Krüger tasviri ve UTM sistemi",
+    "Dilim dönüşümü",
+    "Konform Lambert tasviri",
+    "Dönem sonu sınavı"
    ],
-   "kod": "HRT3204"
+   "kod": "HRT3203"
   },
   {
    "id": "harita-muhendisligi-madencilik-olcmeleri",
    "ad": "Madencilik Ölçmeleri",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 6,
+   "okul": 7,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Madencilikte ölçmenin yeri ve önemi – Temel kavramlar, açık ve kapalı ocak farkları",
-    "Açık ocaklarda klasik ölçüm teknikleri (total station, nivo, GPS uygulamaları)",
-    "İHA ile açık ocak veri toplama: planlama, uçuş ve veri çıkışı",
-    "Ortofoto ve DSM üretimi – Görüntü işlemeye giriş",
-    "Açık ocaklarda hacim hesapları ve zaman serili yüzey değişimi analizi",
-    "Kapalı ocaklarda ölçüm teknikleri: galeri yönü, eğim, kesit alma",
-    "Tavan çökmelerinin izlenmesi, deformasyon ve güvenlik amaçlı ölçümler",
-    "Kapalı ocaklarda üç boyutlu modelleme tekniklerine giriş",
-    "Lazer tarayıcılarla (TLS/WMLS) kapalı ocak veri toplama",
-    "Madencilik yazılımları ve veri işleme araçları (CloudCompare, QGIS, LiCAD vb.) ve ödev",
-    "Açık ve kapalı ocak projelerinin karşılaştırılması: uygulama senaryoları",
-    "Sahadan laboratuvara veri akışı: raporlama ve belgelendirme teknikleri",
-    "Etik, güvenlik ve sürdürülebilirlik çerçevesinde madencilikte ölçme uygulamaları",
-    "Genel tekrar ve değerlendirme ve ödev uygulaması"
+    "Giriş, Arazi ölçmelerinde İş Sağlığı ve Güvenliği",
+    "Jeodezik gözlem ve istatistik Özellikleri",
+    "İstatistik Parametre kestirimi yöntemleri ve özellikleri",
+    "En küçük kareler ve Maximum Likelihood kestirim yöntemleri",
+    "En küçük kareler yönteminin Maximum likelihood yöntemiyle olan ilişkisi",
+    "Normal dağılım ve özellikleri, konuyla ilgili çeşitli örnek problemlerin çözümü uygulamaları",
+    "Diğer test dağılımları ve özellikleri",
+    "Hipotez testi; hipotez kurma,işlem adımları ve Hata türleri, Tek değişkenli aralık tahmini",
+    "Verilerin normal dağılımda olup olmadıklarının irdelenmesi ile ilgili testleri ve uygulama",
+    "Ekstrem ölçüler ve ölçü kümelerinin ortalama değerlerinin testi ve uygulamalar",
+    "Varyans testleri ve konuyla ilgili çeşitli örnek problemlerin çözümü uygulamaları",
+    "Uyuşumsuz ölçüler testi ve konuyla ilgili çeşitli örnek problemlerin çözümü uygulamaları",
+    "Konularla ilgili çeşitli uygulamalar",
+    "Dönem sonu sınavı"
+   ],
+   "kod": "HRT3204"
+  },
+  {
+   "id": "harita-muhendisligi-arazi-yonetimi-1",
+   "ad": "Arazi Yönetimi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Taşınmaz mal olarak toprağın tanımı ve önemi",
+    "İnsan toprak ilişkilerinin tarihçesi",
+    "Sürdürülebilir arazi yönetimi kavramı ve önemi",
+    "Toprak mülkiyeti ve idaresinin tarihçesi",
+    "Avrupa’da toprak mülkiyeti ve idaresi",
+    "Osmanlıda toprak mülkiyeti ve idaresi",
+    "Cumhuriyet dönemi toprak mülkiyeti ve idaresi",
+    "Mülkiyet bakımından özel ve tüzel kişilere, devlete ve kamuya ait taşınmazlar",
+    "Kent arazilerinin mülkiyeti ve bunlar üzerinde yapılan faaliyetler",
+    "Kırsal alan arazileri üzerinde yapılan faaliyetler",
+    "Yabancıların taşınmaz edinimi",
+    "Arazi bilgi yönetimi",
+    "Arazi idaresinde modern eğilimler",
+    "Uluslararası organizasyonlar ve çalışmalar"
    ],
    "kod": "HRT3205"
   },
@@ -1097,23 +1266,101 @@
    "ad": "Dengeleme Hesabı II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Yatay Kontrol Ağlarında Uzunluk, Doğrultu Ölçülerine İlişkin Düzeltme Denklemlerinin Yazılması",
-    "Uzunluk ve Doğrultu Ölçülerinin Ağırlıkları",
-    "Yöneltme Bilinmeyenlerinin Yok Edilmesi",
-    "Normal Denklemler ve Dengelemenin Denetimi",
-    "Hata ve Güven Elipsleri, Bağıl Hata ve Bağıl Güven Elipsleri",
-    "Nokta Dengelemesi",
-    "Trigonometrik Nivelman Ağlarının Dengelenmesi",
-    "Serbest Ağlar, Bir Jeodezik Ağın datumu, Serbest Ağ Dengelemesi",
-    "Serbest Ağ Dengeleme Çözüm Türleri (Zorlamasız klasik dengeleme, tüm-iz min., kısmi-iz min.)",
-    "Serbest Ağ Dengeleme Çözüm Türleri Arasında Dönüşüm (S-dönüşümü)",
-    "Dengeleyici Fonksiyonlar ve Dengeleme Sonuçlarının İstatistiksel Analizi",
-    "GPS Ağlarının Dengelenmesi"
+    "Duyarlıkları farklı korelasyonlu gözlemlerin dolaylı ölçüler yöntemine göre dengelenmesi",
+    "Düzeltme denklemlerinin indirgenmesi ve ilgili yöntemler, çeşitli uygulamalar",
+    "Durak noktası(istasyon) dengelemesi, örnek uygulamalar",
+    "Doğrultularla nokta kestirme dengelemesi, uygulama",
+    "Uzunluklarla kestirme, dengelemesi, uygulama",
+    "Karışık kestirme, dengelemesi, uygulama",
+    "Doğrultu ağlarının dolaylı ölçüler yöntemine göre dengelenmesi",
+    "Kenar ağlarının dolaylı ölçüler yöntemine göre dengelenmesi",
+    "Model hipotezinin testi ve uyuşumsuz ölçülerin belirlenmesi",
+    "Nivelman ağları ve dolaylı ölçüler yöntemine göre dengelenmesi",
+    "GPS ağlarının dolaylı ölçüler yöntemine göre dengelenmesi",
+    "Dengelemeli Benzerlik dönüşümü",
+    "Uygulama",
+    "Dönem sonu sınavı"
    ],
    "kod": "HRT3206"
+  },
+  {
+   "id": "harita-muhendisligi-girisimcilik",
+   "ad": "Girişimcilik",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Girişimcilik ile ilgili kavramlar",
+    "Girişimcilik kavramı ve kapsamı",
+    "Girişimciliğin gelişimi ve Türkiye boyutu",
+    "Girişimcilik kültürü ve özellikleri",
+    "Girişimcilik özelliklerinin sınanması",
+    "İş fikri geliştirme ve yaratıcılık egzersizleri",
+    "Sorumlu girişimcilik ve tecrübe paylaşımı",
+    "İşletme kavramı, işletme fonksiyonları, işletme türleri ve işletmelerin sınıflandırılması",
+    "İşletmenin kuruluşu, işletmelerin hukuki yapıları, işletmelerin mali ve hukuki sorumlulukları",
+    "İş planı kavramı",
+    "İş planının öğeleri",
+    "Atölye çalışmalarının girişimcilik açısından önemi",
+    "İş modeline yönelik atölye çalışmaları",
+    "İş planına yönelik atölye çalışmaları"
+   ],
+   "kod": "HRT3207"
+  },
+  {
+   "id": "harita-muhendisligi-kentsel-donusum",
+   "ad": "Kentsel Dönüşüm",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Kentleşme sorunları, planlama ve uygulama süreçleri",
+    "Kentsel dönüşüm kavramı ve bileşenleri",
+    "Gecekondulaşma ve İmar Afları",
+    "Kentsel Dönüşümün yasal dayanakları",
+    "Kentsel Dönüşümün hukuki ve teknik yönden incelenmesi",
+    "Dönüşüme konu alanların belirlenmesi ve yeni imar planlarının hazırlanması ilkeleri",
+    "Kentsel Dönüşüm alanlarında taşınmazların tespiti",
+    "Taşınmaz değerlemesi ve değerleme raporlarının düzenlenmesi",
+    "Kentsel dönüşümde kamulaştırma ve tapu-tescil işlemleri",
+    "Proje maliyetleri, finansman ve gelirler, devir işlemleri",
+    "Kentsel dönüşümde mülkiyet değişiminin sosyo-ekonomik etkileri",
+    "Dünyada gerçekleştirilmiş Kentsel Dönüşüm Projelerinin incelenmesi ve yorumlanması",
+    "Türkiye’de gerçekleştirilmiş Kentsel Dönüşüm Projelerinin incelenmesi ve yorumlanması",
+    "Öğrencilerin ödev sunumu, Genel Değerlendirme ve Öneriler"
+   ],
+   "kod": "HRT3208"
+  },
+  {
+   "id": "harita-muhendisligi-imar-bilgisi",
+   "ad": "İmar Bilgisi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "İmar kavramı, amacı, kapsamı ve temel ilkeler",
+    "Türkiye ` de imar sistemi ve temel imar mevzuatı",
+    "Mekânsal planlama ve plan kademelenmesi",
+    "Taşınmaz mal sahiplerinin isteği üzerine yapılan uygulamalar(sınır düzeltmesi, ifraz,tevhid,yola terk)",
+    "İmar planlarının gösterimi, plan notları ve plan kararları",
+    "Yapılaşma koşulları ve imar durumunun incelenmesi",
+    "İfraz, tevhit, yola terk ve kamuya terk işlemleri",
+    "Parselasyon ve arazi-arsa düzenlemesine giriş",
+    "Arazi ve arsa düzenlemesi, düzenleme ortaklık payı",
+    "Parselasyon planlarının hazırlanması ve kontrolü",
+    "İmar planı değişiklikleri ve planlama kararlarının değerlendirilmesi",
+    "Sayısal ortamda imar planlarının incelenmesi ve CBS uygulamaları",
+    "İmar uygulamalarında harita mühendisinin görevleri ve sorumlulukları",
+    "Uygulama örnekleri, vaka analizi ve dersin genel değerlendirmesi",
+    "Dönem sonu sınavı"
+   ],
+   "kod": "HRT3209"
   },
   {
    "id": "harita-muhendisligi-cografi-bilgi-sistemleri-2",
@@ -1138,7 +1385,7 @@
     "Kent Bilgi Sistemleri",
     "Ödev sunumları ve tekrar"
    ],
-   "kod": "HRT3207"
+   "kod": "HRT3210"
   },
   {
    "id": "harita-muhendisligi-arazi-calismasi-2",
@@ -1163,14 +1410,14 @@
     "Eşyükselti eğrili haritalar çizip hesap dosyası hazırlayabilecek",
     "Uygulama dosyasının hazırlanması, uygulama dosyasının teslimi"
    ],
-   "kod": "HRT3208"
+   "kod": "HRT3211"
   },
   {
    "id": "harita-muhendisligi-uzaktan-algilama-1",
    "ad": "Uzaktan Algılama I",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 12,
+   "okul": 14,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Uzaktan algılamaya giriş",
@@ -1195,8 +1442,8 @@
    "ad": "Mühendislik Ölçmeleri",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 10,
-   "zorunluOrani": 1.0,
+   "okul": 13,
+   "zorunluOrani": 0.92,
    "konuBasliklari": [
     "Giriş, tanımlar, mühendislik ölçmelerinin niteliği, içeriği ve uygulama alanları, doğruluk gereksinimi",
     "Aplikasyon, yatay aplikasyon, yatay aplikasyonda hassasiyet, düşey aplikasyon, düşey aplikasyonda hassasiyet",
@@ -1220,8 +1467,8 @@
    "ad": "Fiziksel Jeodezi",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.62,
+   "okul": 11,
+   "zorunluOrani": 0.64,
    "konuBasliklari": [
     "Oryantasyon Haftası",
     "Çekim kuvveti ve potansiyeli; çekim, potansiyel ve gravite gibi temel fiziksel kavramlar",
@@ -1241,12 +1488,37 @@
    "kod": "HRT4103"
   },
   {
+   "id": "harita-muhendisligi-hidrografik-olcmeler",
+   "ad": "Hidrografik Ölçmeler",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Giriş: a) Hidrografik haritaların türleri ve yapılması hakkında genel bilgi",
+    "Hidrografik ölçmelerde ön çalışmalar",
+    "Düşey kontrol datum ve gel-git ölçerle",
+    "Derinlik ölçmeleri: ip, lata ve iskandil yöntemleri",
+    "Eko sounder, radar, lazer yöntemleri",
+    "Fotogrametrik ve Uzaktan algılama yöntemleri",
+    "Derinlik ölçmelerindeki hata kaynakları ve giderilmesi",
+    "Yıl içi sınavı",
+    "Derinlik ölçmelerindeki hata kaynakları ve giderilmesi",
+    "Yatay kontrol ve yatay konum belirleme yöntemleri",
+    "Klasik yöntemler",
+    "GPS yöntemleri",
+    "Ölçülerin değerlendirilmesi",
+    "Hidrografik haritalama"
+   ],
+   "kod": "HRT4104"
+  },
+  {
    "id": "harita-muhendisligi-tasinmaz-degerlemesi",
    "ad": "Taşınmaz Değerlemesi",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.43,
+   "okul": 9,
+   "zorunluOrani": 0.56,
    "konuBasliklari": [
     "Taşınmaz, mülkiyet ve değer kavramları",
     "Taşınmaz değerlemesinin toplum yaşamındaki önemi",
@@ -1263,7 +1535,32 @@
     "Değer haritalarının üretilmesi ve yorumlanması",
     "Taşınmaz değerleme raporu düzenleme esasları ve örnek rapor hazırlama"
    ],
-   "kod": "HRT4104"
+   "kod": "HRT4105"
+  },
+  {
+   "id": "harita-muhendisligi-deformasyon-olcmeleri",
+   "ad": "Deformasyon Ölçmeleri",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Deformasyonun tanımı",
+    "Deformasyon analizi ve uygulama alanları",
+    "Deformasyon ölçümünde zamanın etkisi, ölçme periyotlarının belirlenmesi",
+    "Jeodezik ağlarda duyarlık ve güven ölçütleri",
+    "Jeodezik ağların serbest dengelenmesi",
+    "Uyuşumsuz ölçü testleri ve uyuşumsuz ölçülerin ayıklanması",
+    "Deformasyon modelleri ve sınıflandırılması; statik, kinematik ve dinamik deformasyon modelleri",
+    "Statik deformasyon analizi",
+    "Kinematik deformasyon analizi",
+    "Dinamik deformasyon analizi",
+    "?2 Tetakare yöntemiyle deformasyon analizi",
+    "S Transformasyon yöntemiyle deformasyon analizi",
+    "Kalman Filtreleme Tekniği ile deformasyon analizi",
+    "Kalman Filtreleme Tekniği ile deformasyon analizi"
+   ],
+   "kod": "HRT4106"
   },
   {
    "id": "harita-muhendisligi-yol-bilgisi",
@@ -1288,32 +1585,7 @@
     "Kübaj hesapları",
     "Bürükner ve taşıma momentum hesapları"
    ],
-   "kod": "HRT4105"
-  },
-  {
-   "id": "harita-muhendisligi-deformasyon-olcmeleri",
-   "ad": "Deformasyon Ölçmeleri",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Deformasyonun tanımı",
-    "Deformasyon analizi ve uygulama alanları",
-    "Deformasyon ölçümünde zamanın etkisi, ölçme periyotlarının belirlenmesi",
-    "Jeodezik ağlarda duyarlık ve güven ölçütleri",
-    "Jeodezik ağların serbest dengelenmesi",
-    "Uyuşumsuz ölçü testleri ve uyuşumsuz ölçülerin ayıklanması",
-    "Deformasyon modelleri ve sınıflandırılması; statik, kinematik ve dinamik deformasyon modelleri",
-    "Statik deformasyon analizi",
-    "Kinematik deformasyon analizi",
-    "Dinamik deformasyon analizi",
-    "?2 Tetakare yöntemiyle deformasyon analizi",
-    "S Transformasyon yöntemiyle deformasyon analizi",
-    "Kalman Filtreleme Tekniği ile deformasyon analizi",
-    "Kalman Filtreleme Tekniği ile deformasyon analizi"
-   ],
-   "kod": "HRT4106"
+   "kod": "HRT4107"
   },
   {
    "id": "harita-muhendisligi-uzaktan-algilama-uygulamasi",
@@ -1339,32 +1611,59 @@
     "Genel değerlendirme ve ödev kontrolu",
     "Son Sınav/Ödev Teslimi"
    ],
-   "kod": "HRT4107"
+   "kod": "HRT4108"
   },
   {
-   "id": "harita-muhendisligi-girisimcilik",
-   "ad": "Girişimcilik",
+   "id": "harita-muhendisligi-yersel-fotogrametri",
+   "ad": "Yersel Fotogrametri",
    "sinif": 4,
    "donem": "Güz",
    "okul": 3,
-   "zorunluOrani": 0.67,
+   "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Girişimcilik ile ilgili kavramlar",
-    "Girişimcilik kavramı ve kapsamı",
-    "Girişimciliğin gelişimi ve Türkiye boyutu",
-    "Girişimcilik kültürü ve özellikleri",
-    "Girişimcilik özelliklerinin sınanması",
-    "İş fikri geliştirme ve yaratıcılık egzersizleri",
-    "Sorumlu girişimcilik ve tecrübe paylaşımı",
-    "İşletme kavramı, işletme fonksiyonları, işletme türleri ve işletmelerin sınıflandırılması",
-    "İşletmenin kuruluşu, işletmelerin hukuki yapıları, işletmelerin mali ve hukuki sorumlulukları",
-    "İş planı kavramı",
-    "İş planının öğeleri",
-    "Atölye çalışmalarının girişimcilik açısından önemi",
-    "İş modeline yönelik atölye çalışmaları",
-    "İş planına yönelik atölye çalışmaları"
+    "Fotogrametrinin tanımı ve sınıflandırılması",
+    "Yersel fotogrametri ile ilgili temel kavramlar",
+    "Yersel fotogrametrinin uygulama alanları",
+    "Geometrik temeller",
+    "Yersel fotogrametride kullanılan resim çekme makinelerinin tanıtımı",
+    "Yersel lazer tarama teknolojisi",
+    "Kamera kalibrasyonu",
+    "Yersel fotogrametride resim çekimi",
+    "Kamera kalibrasyonu uygulaması",
+    "Photomodeler yazılımı anlatımı",
+    "Photomodeler yazılımı anlatımı",
+    "Yersel fotogrametri yöntemi ile 3B model oluşturma",
+    "Yersel fotogrametri yöntemi ile 3B model oluşturma",
+    "3B modelleme çalışmalarına örnekler",
+    "Dönem sonu sınavı"
    ],
-   "kod": "HRT4108"
+   "kod": "HRT4109"
+  },
+  {
+   "id": "harita-muhendisligi-kamulastirma-teknigi",
+   "ad": "Kamulaştırma Tekniği",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Kamulaştırmaya giriş, temel kavramlar, kamu yararı ve mülkiyet hakkı",
+    "Kamulaştırmanın hukuki temelleri ve ilgili mevzuat",
+    "Kamulaştırma süreci ve idari işlemler",
+    "Taşınmaz, tapu ve kadastro bilgilerinin araştırılması",
+    "Kamulaştırma haritası, parsel ve sınır bilgilerinin hazırlanması",
+    "Kamulaştırmada taşınmaz değerleme ilkeleri",
+    "Arazi ve arsa değerlemesi, emsal yaklaşımı ve gelir yaklaşımı",
+    "Kamulaştırma bedelinin hesaplanması ve uygulama örnekleri",
+    "Kısmi kamulaştırma ve kamulaştırma sonrası parsel düzenlemeleri",
+    "İrtifak hakkı tesisi ve bedel belirleme",
+    "Satın alma, trampa ve diğer edinim yöntemleri",
+    "Kamulaştırma bedelinin mahkemece tespiti ve bilirkişilik",
+    "Kamulaştırma dosyasının hazırlanması ve teknik uygulama",
+    "Bütünleşik örnek olay: kamulaştırma projesinin çözümü ve sunumu",
+    "Dönem sonu sınavı"
+   ],
+   "kod": "HRT4110"
   },
   {
    "id": "harita-muhendisligi-dijital-fotogrametri",
@@ -1388,14 +1687,14 @@
     "Yazılımlar üzerinde genel uygulamalar",
     "Genel tekrar"
    ],
-   "kod": "HRT4109"
+   "kod": "HRT4111"
   },
   {
    "id": "harita-muhendisligi-jeodezik-astronomi",
    "ad": "Jeodezik Astronomi",
    "sinif": 4,
    "donem": "Bahar",
-   "okul": 6,
+   "okul": 7,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Giriş",
@@ -1420,7 +1719,7 @@
    "ad": "Uzaktan Algılama II",
    "sinif": 4,
    "donem": "Bahar",
-   "okul": 3,
+   "okul": 4,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Temel kavramlar",

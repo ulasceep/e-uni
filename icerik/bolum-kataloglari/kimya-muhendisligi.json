@@ -1,6 +1,6 @@
 {
  "bolum": "kimya-muhendisligi",
- "okulSayisi": 20,
+ "okulSayisi": 21,
  "kaynaklar": [
   {
    "universite": "Afyon Kocatepe Üniversitesi",
@@ -36,6 +36,11 @@
    "universite": "İstanbul Sağlık ve Teknoloji Üniversitesi",
    "program": "Kimya Mühendisliği",
    "kaynak": "https://obs.istun.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=604001"
+  },
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Kimya Mühendisliği Lisans Programı 2021-2022 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/1485"
   },
   {
    "universite": "Kafkas Üniversitesi",
@@ -106,38 +111,38 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 18
+   "okul": 19
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 17
+   "okul": 18
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 17
+   "okul": 18
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 17
+   "okul": 18
   },
   {
    "ortak": "matematik-2",
-   "okul": 16
+   "okul": 17
   },
   {
    "ortak": "matematik-1",
-   "okul": 15
+   "okul": 16
   },
   {
    "ortak": "fizik-1",
-   "okul": 15
+   "okul": 16
   },
   {
    "id": "kimya-muhendisligi-genel-kimya-1",
    "ad": "Genel Kimya I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 19,
+   "okul": 20,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimyanın Temelleri",
@@ -187,8 +192,8 @@
    "ad": "Teknik Resim",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.86,
+   "okul": 8,
+   "zorunluOrani": 0.88,
    "konuBasliklari": [
     "Teknik resme giriş: çizim araçları, standartlar ve çizgi çeşitleri",
     "Elle geometrik çizimler, ölçek ve temel ölçülendirme",
@@ -311,7 +316,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 14,
+   "okul": 15,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Genel Bilgiler ve Yük Dağılımları",
@@ -530,6 +535,31 @@
    "kod": "KMM2103"
   },
   {
+   "id": "kimya-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 13,
+   "zorunluOrani": 0.92,
+   "konuBasliklari": [
+    "Malzeme bilimine giriş ve malzemelerin sınıflandırılması",
+    "Atomik yapı ve bağ",
+    "Malzemelerde kristal ve amorf yapı",
+    "Kristal Kusurları",
+    "Katılarda difüzyon",
+    "Metallerin Mekanik Özellikleri I",
+    "Metallerin Mekanik Özellikleri II",
+    "Faz Diyagramları",
+    "Demir-Karbon Denge Diyagramları",
+    "Metallerin Isıl İşlemleri",
+    "Demir Esaslı Alaşımlar",
+    "Demir Dışı Alaşımlar",
+    "Malzeme Karakterizasyonu I",
+    "Malzemelerin Korozyonu ve Bozulması"
+   ],
+   "kod": "KMM2104"
+  },
+  {
    "id": "kimya-muhendisligi-is-sagligi-ve-guvenligi-1",
    "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 2,
@@ -552,31 +582,6 @@
     "Çalışanların Sağlık Gözetimi ve İSG Kurulu",
     "İSGB - OSGB ve Acil Durum Planları"
    ],
-   "kod": "KMM2104"
-  },
-  {
-   "id": "kimya-muhendisligi-malzeme-bilimi",
-   "ad": "Malzeme Bilimi",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 12,
-   "zorunluOrani": 0.92,
-   "konuBasliklari": [
-    "Malzeme bilimine giriş ve malzemelerin sınıflandırılması",
-    "Atomik yapı ve bağ",
-    "Malzemelerde kristal ve amorf yapı",
-    "Kristal Kusurları",
-    "Katılarda difüzyon",
-    "Metallerin Mekanik Özellikleri I",
-    "Metallerin Mekanik Özellikleri II",
-    "Faz Diyagramları",
-    "Demir-Karbon Denge Diyagramları",
-    "Metallerin Isıl İşlemleri",
-    "Demir Esaslı Alaşımlar",
-    "Demir Dışı Alaşımlar",
-    "Malzeme Karakterizasyonu I",
-    "Malzemelerin Korozyonu ve Bozulması"
-   ],
    "kod": "KMM2105"
   },
   {
@@ -584,8 +589,8 @@
    "ad": "Mühendislik Matematiği",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 0.75,
+   "okul": 5,
+   "zorunluOrani": 0.8,
    "konuBasliklari": [
     "Giriş",
     "Atomik yapı ve atomlararası bağlar",
@@ -603,6 +608,31 @@
     "Dönem sonu sınavı"
    ],
    "kod": "KMM2106"
+  },
+  {
+   "id": "kimya-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İstatistik nedir ? Uygulama alanları, istatistik türleri",
+    "Veri toplama teknikleri",
+    "Örnekleme, örnekleme planı",
+    "Merkezi Eğilim Ölçüleri",
+    "Dağılım Ölçüleri",
+    "Veri sunum şekilleri (diyagramlar, grafikler vb.) ve yorumlanması",
+    "Merkezi eğilim ve dağılım ölçüleri için soru çözümü",
+    "Olasılık ve olasılık dağılımları-I",
+    "Olasılık ve olasılık dağılımları-II",
+    "Olasılık dağılımları için soru çözümü",
+    "Tahmin ve Hipotez Testleri-I",
+    "Tahmin ve Hipotez Testleri-II",
+    "Korelasyon ve Regresyon Analizi",
+    "Hipotez testleri ve korelasyon-regresyon için soru çözümü"
+   ],
+   "kod": "KMM2107"
   },
   {
    "id": "kimya-muhendisligi-kimyasal-proses-hesaplamalari",
@@ -627,7 +657,7 @@
     "Yanma süreçlerinde kütle ve enerji denklikleri II",
     "Yanma süreçlerinde kütle ve enerji denklikleri III"
    ],
-   "kod": "KMM2107"
+   "kod": "KMM2108"
   },
   {
    "id": "kimya-muhendisligi-fiziksel-kimya-1",
@@ -650,7 +680,7 @@
     "Sıvıların Vizkozitesi, Yüzey Gerilimi, Camsı Yapı, Sıvı Kristaller",
     "Problem Çözümleri"
    ],
-   "kod": "KMM2108"
+   "kod": "KMM2109"
   },
   {
    "id": "kimya-muhendisligi-muhendislik-mekanigi",
@@ -675,14 +705,14 @@
     "Atalet Momenti Taşıyıcı Sistemlerde İç Kuvvetler",
     "Paralel Eksen Teoremi, Bileşik Şekillerin Atalet Momenti"
    ],
-   "kod": "KMM2109"
+   "kod": "KMM2110"
   },
   {
    "id": "kimya-muhendisligi-organik-kimya-1",
    "ad": "Organik Kimya",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 20,
+   "okul": 21,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Ders Tanıtım / Oryantasyon",
@@ -707,7 +737,7 @@
    "ad": "Akışkanlar Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 18,
+   "okul": 19,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Temel Kavramlar",
@@ -807,8 +837,8 @@
    "ad": "Kütle ve Enerji Denklikleri",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 8,
-   "zorunluOrani": 0.88,
+   "okul": 9,
+   "zorunluOrani": 0.89,
    "konuBasliklari": [
     "Boyutlar, birimler ve çevirme faktörleri;Birimlerin Dönüştürülmesi, sıcaklık, kuvvet, basınç",
     "Yoğunluk, özgül ağırlık, gazların yoğunluğu, gazların bağıl yoğunluğu",
@@ -900,31 +930,6 @@
    "kod": "KMM2209"
   },
   {
-   "id": "kimya-muhendisligi-olasilik-ve-istatistik",
-   "ad": "Olasılık ve İstatistik",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İstatistik nedir ? Uygulama alanları, istatistik türleri",
-    "Veri toplama teknikleri",
-    "Örnekleme, örnekleme planı",
-    "Merkezi Eğilim Ölçüleri",
-    "Dağılım Ölçüleri",
-    "Veri sunum şekilleri (diyagramlar, grafikler vb.) ve yorumlanması",
-    "Merkezi eğilim ve dağılım ölçüleri için soru çözümü",
-    "Olasılık ve olasılık dağılımları-I",
-    "Olasılık ve olasılık dağılımları-II",
-    "Olasılık dağılımları için soru çözümü",
-    "Tahmin ve Hipotez Testleri-I",
-    "Tahmin ve Hipotez Testleri-II",
-    "Korelasyon ve Regresyon Analizi",
-    "Hipotez testleri ve korelasyon-regresyon için soru çözümü"
-   ],
-   "kod": "KMM2210"
-  },
-  {
    "id": "kimya-muhendisligi-fiziksel-kimya-2",
    "ad": "Fiziksel Kimya II",
    "sinif": 2,
@@ -945,7 +950,7 @@
     "Nerst eşitliği, elektrokimyasal hücre türleri, korozyon",
     "Yüzey-ara yüzey olayları, Yüzey gerilimi, temas açısı, vizkozite, kolloidler"
    ],
-   "kod": "KMM2211"
+   "kod": "KMM2210"
   },
   {
    "id": "kimya-muhendisligi-isi-transferi",
@@ -1002,7 +1007,7 @@
    "ad": "Kimya Mühendisliği Termodinamiği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 12,
+   "okul": 13,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Temel kavramlar ve tanımlar",
@@ -1198,8 +1203,8 @@
    "ad": "Ayırma İşlemleri",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 10,
-   "zorunluOrani": 0.9,
+   "okul": 11,
+   "zorunluOrani": 0.91,
    "konuBasliklari": [
     "Ayırma işlemlerine giriş, sınıflandırma",
     "Gaz-sıvı denge ilişkileri",
@@ -1694,7 +1699,7 @@
    "ad": "Kimyasal Teknolojiler",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Hammadde kaynakları ve Hammadde Hazırlama",
