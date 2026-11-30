@@ -243,3 +243,94 @@ y = 2x − x² eğrisi ile x ekseni arasındaki bölge (a) x ekseni etrafında, 
 y = x² ve y = √x eğrileri arasındaki bölgenin alanını ve bu bölgenin x ekseni etrafında dönmesiyle oluşan cismin hacmini bulunuz.
 = Kesişim x² = √x ⇒ x = 0, 1. (0, 1)'de √x ≥ x². Alan: ∫₀¹ (√x − x²) dx = 2/3 − 1/3 = 1/3. Hacim (pul, R = √x, r = x²): π ∫₀¹ (x − x⁴) dx = π(1/2 − 1/5) = 3π/10. Puanlama: kesişim 2, alan 4, hacim kurulumu 2, hacim sonucu 2.
 > Pul yönteminde kareler ayrı ayrı alınır: π(R² − r²), π(R − r)² değil.
+
+## kolay
+
+? klasik
+y = x² eğrisi, x ekseni ve x = 3 doğrusu arasında kalan bölgenin alanını bulunuz.
+= A = ∫₀³ x² dx = [x³/3]₀³ = 9. Puanlama: integral kurulumu 4, hesap 4, sonuç 2.
+> Eğri x ekseninin üstündeyse alan doğrudan belirli integraldir.
+
+? klasik
+y = 4 − x² parabolü ile x ekseni arasında kalan bölgenin alanını bulunuz.
+= Kesişim x = ±2. A = ∫₋₂² (4 − x²) dx = [4x − x³/3]₋₂² = (8 − 8/3) − (−8 + 8/3) = 32/3. Puanlama: kesişim 3, integral 5, sonuç 2.
+> Önce eğrinin x eksenini kestiği noktalar bulunur.
+
+? klasik
+y = x ve y = x³ eğrileri arasında [0, 1] aralığındaki alanı bulunuz.
+= (0, 1)'de x ≥ x³ (ör. x = 1/2: 1/2 > 1/8). A = ∫₀¹ (x − x³) dx = 1/2 − 1/4 = 1/4. Puanlama: üst/alt belirleme 4, integral 4, sonuç 2.
+> Üstteki fonksiyonu bir test noktasıyla belirle.
+
+? klasik
+y = x, 0 ≤ x ≤ 2 doğrusu x ekseni etrafında döndürülüyor. Oluşan koninin hacmini disk yöntemiyle bulunuz ve koni formülüyle kontrol ediniz.
+= V = π∫₀² x² dx = 8π/3. Koni: yarıçap 2, yükseklik 2 ⇒ (1/3)π · 4 · 2 = 8π/3 ✓. Puanlama: disk kurulumu 4, hesap 4, kontrol 2.
+> Bilinen geometrik cisimlerle kontrol hataları yakalar.
+
+? klasik
+y = √x, 0 ≤ x ≤ 9 eğrisi x ekseni etrafında döndürülüyor. Hacmi bulunuz.
+= V = π∫₀⁹ x dx = π · 81/2 = 81π/2. Puanlama: kurulum 4, hesap 4, sonuç 2.
+> Disk yönteminde f(x)² alınır: (√x)² = x.
+
+? klasik
+y = x²/2 eğrisinin [0, 1] aralığındaki yay uzunluğu için integral ifadesini yazınız.
+= f′(x) = x ⇒ L = ∫₀¹ √(1 + x²) dx. Puanlama: türev 4, formül 4, integral 2.
+> Yay uzunluğu formülü: ∫ √(1 + f′²) dx.
+
+## orta
+
+? klasik
+y = x² ve y = x + 2 eğrileri arasında kalan bölgenin alanını bulunuz.
+= Kesişim x² = x + 2 ⇒ x = −1, 2. Üstteki y = x + 2. A = ∫₋₁² (x + 2 − x²) dx = [x²/2 + 2x − x³/3]₋₁² = (2 + 4 − 8/3) − (1/2 − 2 + 1/3) = 10/3 + 7/6 = 9/2. Puanlama: kesişim 3, üst/alt 2, integral 4, sonuç 1.
+> Kesişim noktaları integralin sınırlarıdır.
+
+? klasik
+y = x² ve y = 2x arasındaki bölge x ekseni etrafında döndürülüyor. Hacmi pul yöntemiyle bulunuz.
+= Kesişim x = 0, 2; R = 2x, r = x². V = π∫₀² (4x² − x⁴) dx = π(32/3 − 32/5) = 64π/15. Puanlama: R ve r 3, kurulum 3, hesap 4.
+> Pul yönteminde R² − r² kullanılır, (R − r)² değil.
+
+? klasik
+y = 2x − x² eğrisi ile x ekseni arasındaki bölge y ekseni etrafında döndürülüyor. Hacmi kabuk yöntemiyle bulunuz.
+= V = 2π∫₀² x(2x − x²) dx = 2π[2x³/3 − x⁴/4]₀² = 2π(16/3 − 4) = 8π/3. Puanlama: kurulum 4, hesap 4, sonuç 2.
+> Y ekseni etrafında dönmede kabuk yöntemi x cinsinden çalışmayı sağlar.
+
+? klasik
+y = (2/3)(x − 1)^(3/2) eğrisinin [1, 4] aralığındaki yay uzunluğunu bulunuz.
+= f′ = √(x − 1) ⇒ √(1 + f′²) = √x. L = ∫₁⁴ √x dx = (2/3)[x^(3/2)]₁⁴ = (2/3)(8 − 1) = 14/3. Puanlama: türev 3, sadeleştirme 3, integral 4.
+> Yay uzunluğu sorularında kök içi genellikle tam kareye ya da basit ifadeye dönüşür.
+
+? klasik
+y = sin x ile y = cos x arasında [0, π/4] aralığındaki alanı bulunuz.
+= Bu aralıkta cos x ≥ sin x. A = ∫₀^(π/4) (cos x − sin x) dx = [sin x + cos x]₀^(π/4) = √2 − 1. Puanlama: üst/alt 3, integral 5, sonuç 2.
+> π/4'te iki eğri kesişir; aralık bu noktaya kadardır.
+
+? klasik
+y = 1/x, x = 1, x = 3 ve x ekseni arasındaki bölgenin alanını ve bu bölgenin x ekseni etrafında dönmesiyle oluşan hacmi bulunuz.
+= A = ∫₁³ dx/x = ln 3. V = π∫₁³ dx/x² = π[−1/x]₁³ = π(1 − 1/3) = 2π/3. Puanlama: alan 5, hacim 5.
+> Aynı bölge için alan ve hacim formülleri farklıdır: f ve πf².
+
+## zor
+
+? klasik
+x = y² ve x = 2 − y² eğrileri arasındaki bölgenin alanını bulunuz.
+= Kesişim y² = 2 − y² ⇒ y = ±1. y'ye göre: sağdaki x = 2 − y², soldaki x = y². A = ∫₋₁¹ (2 − 2y²) dy = [2y − 2y³/3]₋₁¹ = 8/3. Puanlama: kesişim 2, y'ye göre kurulum 4, hesap 4.
+> x = h(y) biçimli eğrilerde y'ye göre integral almak daha kolaydır.
+
+? klasik
+Yarıçapı r ve yüksekliği h olan dik dairesel koninin hacmini integralle türetiniz.
+= Koni, y = (r/h)x doğrusunun 0 ≤ x ≤ h aralığında x ekseni etrafında dönmesidir. V = π∫₀ʰ (r²/h²)x² dx = π(r²/h²)(h³/3) = πr²h/3. Puanlama: doğru denklemi 3, kurulum 3, hesap 4.
+> Geometrik formüller integralle türetilebilir.
+
+? klasik
+y = x² ve y = 4 arasındaki bölge y = 4 doğrusu etrafında döndürülüyor. Oluşan cismin hacmini bulunuz.
+= Disk yarıçapı 4 − x² (dönme ekseni y = 4). V = π∫₋₂² (4 − x²)² dx = 2π∫₀² (16 − 8x² + x⁴) dx = 2π(32 − 64/3 + 32/5) = 2π · 256/15 = 512π/15. Puanlama: yarıçap 3, kurulum 3, hesap 4.
+> Dönme ekseni x ekseni değilse yarıçap eksene olan uzaklıktır.
+
+? klasik
+y = cosh x = (eˣ + e^(−x))/2 eğrisinin [0, ln 2] aralığındaki yay uzunluğunu bulunuz.
+= f′ = sinh x ⇒ √(1 + sinh²x) = cosh x. L = ∫₀^(ln 2) cosh x dx = sinh(ln 2) = (2 − 1/2)/2 = 3/4. Puanlama: türev 3, özdeşlik 3, integral 4.
+> cosh²x − sinh²x = 1 özdeşliği kökü yok eder.
+
+? klasik
+y = x³ − 4x eğrisi ile x ekseni arasında [−2, 2] aralığındaki toplam alanı bulunuz; ∫₋₂² (x³ − 4x) dx değeriyle karşılaştırınız.
+= Kökler −2, 0, 2. [−2, 0]'da f ≥ 0, [0, 2]'de f ≤ 0. Her parça ∫₀² (4x − x³) dx = 8 − 4 = 4 ⇒ toplam alan 8. Net integral 0 (tek fonksiyon). Puanlama: işaret analizi 3, parçalar 4, karşılaştırma 3.
+> Alan her zaman pozitiftir; net integral ise işaretli alanların toplamıdır.
