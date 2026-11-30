@@ -248,3 +248,94 @@ f(x) = (x² − x − 2) / (x² − 4) fonksiyonunun tanım kümesini, delikleri
 y = |x² − 4| fonksiyonunun grafiğini y = x² grafiğinden adım adım nasıl elde edersiniz? Grafiğin x eksenini kestiği noktaları ve y eksenini kestiği noktayı yazınız.
 = Adım 1: y = x² parabolünü 4 birim aşağı kaydır ⇒ y = x² − 4 (tepe (0, −4), kökler x = ±2). Adım 2: mutlak değer, grafiğin x ekseninin altında kalan kısmını (−2 < x < 2 aralığı) x eksenine göre yukarı yansıtır. x eksenini kestiği noktalar (−2, 0) ve (2, 0); y eksenini kestiği nokta |0 − 4| = 4 ⇒ (0, 4). Bu noktada grafik yerel tepe yapar. Puanlama: aşağı kaydırma 3, mutlak değer yansıması 3, kesim noktaları 4.
 > Mutlak değer dışarıda olduğu için (|f(x)|) yalnızca negatif değerler yukarı katlanır; pozitif kısım değişmez.
+
+## kolay
+
+? klasik
+f(x) = ln(x + 4) fonksiyonunun tanım kümesini, x eksenini kestiği noktayı ve düşey asimptotunu bulunuz.
+= Tanım: x + 4 > 0 ⇒ x > −4, (−4, ∞). x ekseni: ln(x + 4) = 0 ⇒ x + 4 = 1 ⇒ x = −3, nokta (−3, 0). Düşey asimptot x = −4 (x → −4⁺ iken f → −∞). Puanlama: tanım 4, kesim noktası 3, asimptot 3.
+> ln u grafiği u = 1'de sıfırı keser ve u → 0⁺ iken −∞'a gider.
+
+? klasik
+e^(2x − 1) = 7 denklemini çözünüz.
+= Her iki tarafın ln'i: 2x − 1 = ln 7 ⇒ x = (1 + ln 7)/2 ≈ 1,47. Puanlama: ln alma 4, x'i yalnız bırakma 4, sonuç 2.
+> Üstel denklemde bilinmeyeni üsten indirmek için logaritma alınır.
+
+? klasik
+y = x² grafiğinden başlayarak y = (x + 3)² − 4 grafiğinin nasıl elde edildiğini açıklayınız; tepe noktasını ve x eksenini kestiği noktaları bulunuz.
+= y = x² önce 3 birim sola (x + 3), sonra 4 birim aşağı kaydırılır. Tepe (−3, −4). x kesimi: (x + 3)² = 4 ⇒ x + 3 = ±2 ⇒ x = −1 veya x = −5. Puanlama: dönüşümler 4, tepe 2, kesim noktaları 4.
+> f(x + c) grafiği c birim sola kayar; parantez içi ters yönde çalışır.
+
+? klasik
+log₂ 8 + log₃(1/9) − ln(e⁵) ifadesinin değerini hesaplayınız.
+= log₂ 8 = 3, log₃(1/9) = −2, ln(e⁵) = 5. Toplam 3 − 2 − 5 = −4. Puanlama: her terim 3, sonuç 1.
+> logₐ(aⁿ) = n özdeşliği hesap makinesi gerektirmeden sonuç verir.
+
+? klasik
+sin x = 3/5 ve π/2 < x < π olduğuna göre cos x ve tan x değerlerini bulunuz.
+= sin²x + cos²x = 1 ⇒ cos²x = 1 − 9/25 = 16/25 ⇒ cos x = ±4/5. İkinci bölgede kosinüs negatiftir: cos x = −4/5. tan x = sin x/cos x = −3/4. Puanlama: özdeşlik 3, işaret seçimi 4, tan x 3.
+> Açının hangi bölgede olduğu, karekök alırken işaretin seçimini belirler.
+
+? klasik
+f(x) = 2 sin(3x) fonksiyonunun genliğini, periyodunu ve [0, 2π/3] aralığındaki en büyük değerini aldığı x değerini bulunuz.
+= Genlik |2| = 2. Periyot 2π/3. sin(3x) = 1 ⇔ 3x = π/2 ⇒ x = π/6 (aralıkta), en büyük değer 2. Puanlama: genlik 3, periyot 3, x değeri 4.
+> y = A sin(Bx) için genlik |A|, periyot 2π/|B|.
+
+## orta
+
+? klasik
+R(x) = (3x² − 12)/(x² − x − 2) fonksiyonunun deliklerini, düşey asimptotlarını ve yatay asimptotunu bulunuz.
+= Pay 3(x − 2)(x + 2), payda (x − 2)(x + 1). (x − 2) sadeleşir ⇒ x = 2'de delik; sadeleşmiş hal 3(x + 2)/(x + 1), x = 2'de 12/3 = 4 ⇒ delik (2, 4). x = −1'de payda sıfır, pay 3 ≠ 0 ⇒ düşey asimptot x = −1. Dereceler eşit, baş katsayılar 3/1 ⇒ yatay asimptot y = 3. Puanlama: çarpanlar 2, delik 3, düşey asimptot 3, yatay asimptot 2.
+> Önce sadeleştir: ortak çarpan delik, kalan paydanın kökleri asimptot verir.
+
+? klasik
+2ˣ⁺¹ − 2ˣ = 16 denklemini çözünüz.
+= 2ˣ⁺¹ = 2 · 2ˣ ⇒ 2 · 2ˣ − 2ˣ = 2ˣ = 16 = 2⁴ ⇒ x = 4. Puanlama: ortak çarpana alma 5, tabanları eşitleme 3, sonuç 2.
+> aˣ⁺ⁿ = aⁿ · aˣ özdeşliği, farklı üsleri ortak çarpana almayı sağlar.
+
+? klasik
+ln(x) + ln(x − 2) = ln 3 denklemini çözünüz; bulduğunuz köklerin geçerliliğini kontrol ediniz.
+= Tanım: x > 0 ve x > 2 ⇒ x > 2. ln[x(x − 2)] = ln 3 ⇒ x² − 2x − 3 = 0 ⇒ (x − 3)(x + 1) = 0 ⇒ x = 3 veya x = −1. x = −1 tanım kümesinde değildir. Çözüm x = 3. Puanlama: tanım koşulu 3, logaritma kuralı 2, denklem 3, kök eleme 2.
+> Logaritmalı denklemlerde bulunan her kök tanım kümesine göre kontrol edilmelidir.
+
+? klasik
+arcsin(√3/2), arccos(−1/2) ve arctan(−1) değerlerini bulunuz; her birinin ilgili fonksiyonun değer kümesinde olduğunu belirtiniz.
+= arcsin(√3/2) = π/3 ∈ [−π/2, π/2]. arccos(−1/2) = 2π/3 ∈ [0, π]. arctan(−1) = −π/4 ∈ (−π/2, π/2). Puanlama: her değer 3, değer kümesi yorumu 1.
+> arccos için negatif argüman ikinci bölgede (π/2 ile π arası) bir açı verir, negatif açı değil.
+
+? klasik
+y = |x² − 2x − 3| fonksiyonunun grafiğini y = x² − 2x − 3 grafiğinden nasıl elde edersiniz? Grafiğin x eksenini kestiği noktaları ve [−1, 3] aralığındaki en büyük değerini bulunuz.
+= x² − 2x − 3 = (x − 3)(x + 1); kökler −1 ve 3, tepe (1, −4). Mutlak değer, (−1, 3) aralığında x ekseninin altında kalan kısmı yukarı yansıtır; tepe (1, 4) olur. x kesimleri (−1, 0) ve (3, 0). [−1, 3]'te en büyük değer x = 1'de 4. Puanlama: kökler ve tepe 3, yansıtma 3, kesimler 2, en büyük değer 2.
+> |f(x)| yalnızca negatif kısmı katlar; pozitif kısım değişmez.
+
+? klasik
+cos 2x = 1 − 2 sin²x özdeşliğini kullanarak sin²(π/8) değerini hesaplayınız.
+= sin²x = (1 − cos 2x)/2. x = π/8 ⇒ sin²(π/8) = (1 − cos(π/4))/2 = (1 − √2/2)/2 = (2 − √2)/4 ≈ 0,146. Puanlama: özdeşliği düzenleme 4, cos(π/4) 2, sonuç 4.
+> Yarım açı formülleri, bilinmeyen açıların trigonometrik değerlerini bilinen açılardan elde eder.
+
+## zor
+
+? klasik
+R(x) = (x³ + 1)/(x² − 1) fonksiyonunun sadeleşmiş halini, deliklerini ve eğik asimptotunu bulunuz.
+= x³ + 1 = (x + 1)(x² − x + 1), x² − 1 = (x + 1)(x − 1). x ≠ −1 için R(x) = (x² − x + 1)/(x − 1). x = −1'de delik: değer (1 + 1 + 1)/(−2) = −3/2 ⇒ (−1, −3/2). Düşey asimptot x = 1. Polinom bölmesi: x² − x + 1 = (x − 1)·x + 1 ⇒ R(x) = x + 1/(x − 1) ⇒ eğik asimptot y = x. Puanlama: çarpanlar 3, delik 2, düşey asimptot 2, eğik asimptot 3.
+> Küplerin toplamı a³ + b³ = (a + b)(a² − ab + b²) formülü bu tür sadeleştirmelerin anahtarıdır.
+
+? klasik
+4ˣ − 3 · 2ˣ⁺¹ + 8 = 0 denklemini çözünüz.
+= t = 2ˣ (t > 0): 4ˣ = t², 2ˣ⁺¹ = 2t ⇒ t² − 6t + 8 = 0 ⇒ (t − 2)(t − 4) = 0 ⇒ t = 2 veya t = 4 ⇒ x = 1 veya x = 2. Puanlama: değişken değiştirme 3, ikinci derece denklem 3, geri dönüş 3, t > 0 kontrolü 1.
+> 4ˣ = (2ˣ)² gözlemi üstel denklemi ikinci dereceden denkleme çevirir.
+
+? klasik
+f(x) = arctan x + arctan(1/x) ifadesinin x > 0 için sabit olduğunu tan toplam formülünü kullanmadan, x = 1 ve x = √3 değerlerinde hesaplayarak tahmin ediniz; ardından tan(α + β) formülüyle kanıtlayınız.
+= x = 1: arctan 1 + arctan 1 = π/4 + π/4 = π/2. x = √3: arctan √3 + arctan(1/√3) = π/3 + π/6 = π/2. Tahmin: π/2. Kanıt: α = arctan x, β = arctan(1/x) (x > 0 ⇒ α, β ∈ (0, π/2)). tan α · tan β = x · (1/x) = 1 ⇒ tan(α + β) = (tan α + tan β)/(1 − tan α tan β) paydası 0 ⇒ α + β = π/2 (çünkü α + β ∈ (0, π)). Puanlama: iki hesap 4, formül 3, aralık gerekçesi 3.
+> tan(α + β)'nın tanımsız olması α + β'nin π/2 olduğunu gösterir; aralık bilgisi π/2'yi diğer olası değerlerden ayırır.
+
+? klasik
+f(x) = log₂(x² − 4x) fonksiyonunun tanım kümesini bulunuz ve f(x) = 5 denklemini çözünüz.
+= Tanım: x² − 4x = x(x − 4) > 0 ⇒ x < 0 veya x > 4. f(x) = 5 ⇒ x² − 4x = 32 ⇒ x² − 4x − 32 = 0 ⇒ (x − 8)(x + 4) = 0 ⇒ x = 8 veya x = −4. İkisi de tanım kümesinde. Puanlama: tanım kümesi 4, denklem kurma 2, kökler 2, kontrol 2.
+> logₐ u = c ⇔ u = aᶜ; ardından kökler tanım kümesiyle karşılaştırılır.
+
+? klasik
+y = 3 cos(2x − π) + 1 fonksiyonunun genliğini, periyodunu, faz kaymasını, en büyük ve en küçük değerlerini bulunuz.
+= Genlik 3, periyot 2π/2 = π. 2x − π = 2(x − π/2) ⇒ faz kayması π/2 birim sağa. cos ∈ [−1, 1] ⇒ y ∈ [−2, 4]: en büyük 4, en küçük −2. Puanlama: genlik 2, periyot 2, faz kayması 3, en büyük/en küçük 3.
+> Faz kaymasını bulmak için parantez içinden B katsayısını dışarı al: Bx − C = B(x − C/B).
