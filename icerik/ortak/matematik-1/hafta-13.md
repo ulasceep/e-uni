@@ -243,3 +243,94 @@ x² + 4 ifadesi reel sayılarda doğrusal çarpanlara ayrılamaz; bu yüzden ona
 p'nin hangi değerleri için ∫₁^∞ 1/xᵖ dx yakınsaktır? İspatlayınız ve yakınsak olduğunda değerini bulunuz.
 = p ≠ 1 için: ∫₁ᵗ x^(−p) dx = [x^(1−p)/(1 − p)]₁ᵗ = (t^(1−p) − 1)/(1 − p). p > 1 ise 1 − p < 0, t^(1−p) → 0 ⇒ limit −1/(1 − p) = 1/(p − 1): yakınsak. p < 1 ise t^(1−p) → ∞ ⇒ ıraksak. p = 1 için ∫₁ᵗ dx/x = ln t → ∞ ⇒ ıraksak. Sonuç: yalnızca p > 1 için yakınsak ve değeri 1/(p − 1). Puanlama: p ≠ 1 integrali 3, p > 1 ve p < 1 durumları 4, p = 1 durumu 2, sonuç 1.
 > p = 1 durumu ayrı incelenmelidir; kuvvet formülü bu durumda paydada sıfır verir.
+
+## kolay
+
+? klasik
+∫ 5/((x − 2)(x + 3)) dx integralini basit kesirlere ayırarak hesaplayınız.
+= 5/((x − 2)(x + 3)) = A/(x − 2) + B/(x + 3). Kapatma: A = 5/5 = 1, B = 5/(−5) = −1. ∫ = ln|x − 2| − ln|x + 3| + C = ln|(x − 2)/(x + 3)| + C. Puanlama: ayırma 4, katsayılar 3, sonuç 3.
+> Farklı doğrusal çarpanlarda kapatma yöntemi hızlıdır.
+
+? klasik
+∫₁^∞ 1/x⁴ dx genelleştirilmiş integralini hesaplayınız.
+= lim (t → ∞) [−1/(3x³)]₁ᵗ = lim (1/3 − 1/(3t³)) = 1/3 ⇒ yakınsak. Puanlama: limit yazımı 4, ters türev 3, sonuç 3.
+> p = 4 > 1 olduğundan yakınsak, değeri 1/(p − 1) = 1/3.
+
+? klasik
+∫₀^∞ e^(−2x) dx integralini hesaplayınız.
+= lim (t → ∞) [−e^(−2x)/2]₀ᵗ = 0 + 1/2 = 1/2. Puanlama: limit 4, ters türev 3, sonuç 3.
+> Negatif üslü üstel fonksiyon sonsuzda sıfıra gider.
+
+? klasik
+∫₀¹ 1/x^(1/3) dx integralinin yakınsak olup olmadığını belirleyip değerini bulunuz.
+= x = 0'da sonsuz süreksizlik; p = 1/3 < 1 ⇒ yakınsak. lim (t → 0⁺) [(3/2)x^(2/3)]ₜ¹ = 3/2. Puanlama: tür tespiti 3, limit 4, sonuç 3.
+> Sıfır çevresinde p < 1 yakınsaktır.
+
+? klasik
+∫ (x + 1)/(x² + 2x) dx integralini hesaplayınız.
+= Pay, paydanın türevinin yarısıdır: (x² + 2x)′ = 2x + 2 ⇒ ∫ = (1/2) ln|x² + 2x| + C. Puanlama: kalıp 6, sonuç 4.
+> Basit kesirlere ayırmadan önce f′/f kalıbını kontrol et.
+
+? klasik
+∫₁^∞ 1/√x dx integralinin yakınsaklığını inceleyiniz.
+= lim (t → ∞) [2√x]₁ᵗ = lim (2√t − 2) = ∞ ⇒ ıraksak (p = 1/2 ≤ 1). Puanlama: limit 5, sonuç 5.
+> Sonsuz aralıkta p ≤ 1 ıraksaktır.
+
+## orta
+
+? klasik
+∫ (2x + 1)/(x² − 1) dx integralini hesaplayınız.
+= (2x + 1)/((x − 1)(x + 1)) = A/(x − 1) + B/(x + 1). A = 3/2, B = (−1)/(−2) = 1/2. ∫ = (3/2) ln|x − 1| + (1/2) ln|x + 1| + C. Puanlama: ayırma 3, katsayılar 4, sonuç 3.
+> Kapatma: A için x = 1, B için x = −1 koy.
+
+? klasik
+∫ x²/(x − 1) dx integralini hesaplayınız.
+= Bölme: x² = (x − 1)(x + 1) + 1 ⇒ x + 1 + 1/(x − 1). ∫ = x²/2 + x + ln|x − 1| + C. Puanlama: bölme 5, integral 3, sonuç 2.
+> Pay derecesi büyük ya da eşitse önce polinom bölmesi yapılır.
+
+? klasik
+∫ (3x + 5)/(x + 1)² dx integralini hesaplayınız.
+= 3x + 5 = A(x + 1) + B ⇒ A = 3, B = 2. ∫ [3/(x + 1) + 2/(x + 1)²] dx = 3 ln|x + 1| − 2/(x + 1) + C. Puanlama: ayırma biçimi 3, katsayılar 3, sonuç 4.
+> Tekrarlanan çarpanda her kuvvet için ayrı kesir yazılır.
+
+? klasik
+∫₀^∞ 1/(1 + x²) dx integralini hesaplayınız.
+= lim (t → ∞) arctan t − arctan 0 = π/2. Puanlama: limit 5, sonuç 5.
+> arctan sonsuzda π/2'ye yaklaşır.
+
+? klasik
+∫₀^∞ x e^(−x) dx integralini hesaplayınız.
+= Kısmi integrasyon: ∫ x e^(−x) dx = −(x + 1)e^(−x). lim (t → ∞) [−(x + 1)e^(−x)]₀ᵗ = 0 + 1 = 1 (L'Hospital ile (t + 1)/eᵗ → 0). Puanlama: kısmi integrasyon 4, limit 4, sonuç 2.
+> Polinom × e^(−x) sonsuzda sıfıra gider.
+
+? klasik
+∫₁^∞ 1/(x² + x) dx integralini hesaplayınız.
+= 1/(x(x + 1)) = 1/x − 1/(x + 1). ∫₁ᵗ = [ln(x/(x + 1))]₁ᵗ = ln(t/(t + 1)) − ln(1/2) → 0 + ln 2 = ln 2. Puanlama: ayırma 3, ters türev 3, limit 4.
+> İki ıraksak terimin farkı yakınsak olabilir; ln'leri birleştirerek limit alınır.
+
+## zor
+
+? klasik
+∫ 1/(x(x² + 4)) dx integralini hesaplayınız.
+= 1/(x(x² + 4)) = A/x + (Bx + C)/(x² + 4). x = 0 ⇒ A = 1/4. x² katsayısı: A + B = 0 ⇒ B = −1/4; x katsayısı: C = 0. ∫ = (1/4) ln|x| − (1/8) ln(x² + 4) + C. Puanlama: biçim 3, katsayılar 4, sonuç 3.
+> İndirgenemez ikinci derece çarpanın payı Bx + C biçimindedir.
+
+? klasik
+∫₀² 1/(x − 1)² dx integralinin yakınsak olup olmadığını inceleyiniz.
+= x = 1'de sonsuz süreksizlik ⇒ ∫₀¹ + ∫₁². ∫₀¹: lim (t → 1⁻) [−1/(x − 1)]₀ᵗ = lim (−1/(t − 1) − 1) = +∞ ⇒ ıraksak. Dolayısıyla integral ıraksaktır (yanlış hesapla [−1/(x − 1)]₀² = −2 bulunur). Puanlama: süreksizliğin fark edilmesi 4, bölme 2, limit 3, sonuç 1.
+> Aralık içindeki süreksizlik gözden kaçarsa anlamsız (negatif) bir sonuç çıkar.
+
+? klasik
+∫₂^∞ 1/(x (ln x)²) dx integralini hesaplayınız.
+= u = ln x, du = dx/x; sınırlar ln 2 → ∞. ∫ du/u² = [−1/u]_{ln 2}^∞ = 1/ln 2 ≈ 1,443. Puanlama: dönüşüm 4, limit 4, sonuç 2.
+> ln x'in kuvveti 1'den büyükse integral yakınsaktır.
+
+? klasik
+∫₁^∞ (sin²x)/x² dx integralinin yakınsak olduğunu karşılaştırma testiyle gösteriniz.
+= 0 ≤ sin²x ≤ 1 ⇒ 0 ≤ sin²x/x² ≤ 1/x². ∫₁^∞ 1/x² dx = 1 yakınsak ⇒ karşılaştırma testine göre ∫₁^∞ sin²x/x² dx de yakınsaktır. Puanlama: eşitsizlik 4, karşılaştırılan integral 3, sonuç 3.
+> Karşılaştırma testinde fonksiyonun negatif olmaması şarttır.
+
+? klasik
+∫ (x³ + 2x)/(x² + 1) dx integralini hesaplayınız.
+= Bölme: x³ + 2x = x(x² + 1) + x ⇒ x + x/(x² + 1). ∫ = x²/2 + (1/2) ln(x² + 1) + C. Puanlama: bölme 4, ikinci integral 4, sonuç 2.
+> Bölmeden sonra kalan kesir çoğu zaman f′/f kalıbına uyar.
