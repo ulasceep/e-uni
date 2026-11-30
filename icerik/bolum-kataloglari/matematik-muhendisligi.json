@@ -1,7 +1,12 @@
 {
  "bolum": "matematik-muhendisligi",
- "okulSayisi": 1,
+ "okulSayisi": 2,
  "kaynaklar": [
+  {
+   "universite": "İstanbul Teknik Üniversitesi",
+   "program": "Matematik Mühendisliği Lisans Programı 2025-2026 / Güz Dönemi Sonrası",
+   "kaynak": "https://obs.itu.edu.tr/public/DersPlan/DersPlanDetay/2534"
+  },
   {
    "universite": "Yıldız Teknik Üniversitesi",
    "program": "Matematik Mühendisliği",
@@ -11,19 +16,85 @@
  "dersler": [
   {
    "ortak": "fizik-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "lineer-cebir",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "ataturk-ilkeleri-2",
+   "okul": 2
+  },
+  {
+   "ortak": "matematik-1",
    "okul": 1
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-1",
+   "okul": 1
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 1
+  },
+  {
+   "id": "matematik-muhendisligi-intro-to-programming-language",
+   "ad": "Intro. to Programming Language",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Programlama Dillerine Giriş",
+    "Değişkenler, Veri Türleri",
+    "Atamalar, İşleçler",
+    "Akış Kontrol Yapıları",
+    "Döngüler",
+    "Temel Veri Giriş-Çıkışı",
+    "Fonksiyonlar",
+    "Matematik Kütüphanesi",
+    "Sayı ve Harf Dizileri",
+    "İşaretçiler",
+    "Dosya İşlemleri",
+    "Bellek Ataması",
+    "Hatalar, Algoritmalar",
+    "Bilimsel ve Mühendislik Hesaplamalarda Uygulamalar"
+   ],
+   "kod": "MTM1101"
+  },
+  {
+   "id": "matematik-muhendisligi-matematik-muhendisligi-giris-ve-etik",
+   "ad": "Matematik Mühendisliği Giriş ve Etik",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Matematik Mühendisliği Tanıtımı",
+    "İTÜ Lisans Eğitim ve Öğretim Yönetmeliği",
+    "Erasmus",
+    "Staj",
+    "Çift Anadal",
+    "Yandal hakkında Bilgilendirme",
+    "Matematik Mühendislerinin Çalışma Alanları",
+    "Matematik Tarihi",
+    "Ünlü Matematikçiler",
+    "Matematikte Mantıksal Düşünme Becerileri",
+    "Matematikte Tanım",
+    "Teorem ve Kanıt Okuma Yöntemleri",
+    "Matematiksel Kanıt Teknikleri",
+    "Meslek ve Mühendislik Etiği"
+   ],
+   "kod": "MTM1102"
   },
   {
    "id": "matematik-muhendisligi-analiz-1",
@@ -48,7 +119,7 @@
     "Dilimleme ve Bir Eksen Etrafında Döndürme yoluyla Hacim, Silindirik Kabul yöntemiyle Hacim",
     "Genel Tekrar"
    ],
-   "kod": "MTM1101"
+   "kod": "MTM1103"
   },
   {
    "id": "matematik-muhendisligi-programlama-dilleri-1",
@@ -73,7 +144,7 @@
     "Mobil uygulamaya giriş",
     "Sınıf içi uygulama"
    ],
-   "kod": "MTM1102"
+   "kod": "MTM1104"
   },
   {
    "id": "matematik-muhendisligi-is-sagligi-ve-guvenligi-1",
@@ -98,7 +169,7 @@
     "Acil durum planları",
     "Sağlık gözetimi ve meslek hastalıkları"
    ],
-   "kod": "MTM1103"
+   "kod": "MTM1105"
   },
   {
    "id": "matematik-muhendisligi-matematik-muhendisligine-giris",
@@ -108,32 +179,82 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "MTM1104"
+   "kod": "MTM1106"
   },
   {
    "id": "matematik-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik",
+    "Manyetizma ve elektromanyetizma hakkında giriş düzeyinde bir fizik dersidir",
+    "Ana konular: Coulomb yasası ve elektrik alanı",
+    "Gauss yasası",
+    "Elektrik potansiyel",
+    "Sığa",
+    "Elektrostatik enerji ve dielektriklerin özellikleri",
+    "Akım ve direnç",
+    "Doğru akım devreleri",
+    "Manyetik alan",
+    "Manyetik alan kaynakları",
+    "Faraday yasası",
+    "Indüktans",
+    "Maxwell denklemleri ve elektromanyetik dalgalar"
+   ],
+   "kod": "MTM1201"
+  },
+  {
+   "id": "matematik-muhendisligi-advanced-sci-engineering-computing",
+   "ad": "Advanced Sci. & Engineering Computing",
+   "sinif": 1,
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Elektrik Yükleri ve Coulomb Yasası",
-    "Elektrik Alan",
-    "Gauss Yasası",
-    "Elektriksel Potansiyel",
-    "Sığa ve Dielektrikler",
-    "Akım, Direnç ve Elektromotor Kuvvet",
-    "Doğru Akım Devreleri",
-    "Manyetik Kuvvetler",
-    "Manyetik Alan",
-    "Manyetik Alan Kaynakları",
-    "Faraday Yasası",
-    "İndüktans",
-    "Alternatif Akım Devreleri",
-    "Elektromanyetik Dalgalar"
+    "Bilimsel ve Mühendislik Hesaplamalara Giriş",
+    "Hesaplama Ortamına Giriş",
+    "Değişkenler, İşlemler, Listeler",
+    "Matrisler, Veri Çizimi, Fonksiyonlar",
+    "Görüntü İşleme Araçları",
+    "Algoritmalar, Mantıksal İşleçler",
+    "Hatalar ve Kaynakları",
+    "Döngüler, Koşullu İfadeler",
+    "Taylor Serileri",
+    "Lineer Cebir Uygulamaları",
+    "Polinomlar, Kök bulma",
+    "Eğri Uydurma, Interpolasyon",
+    "Sembolik Matematik",
+    "Sayısal İntegrasyon"
    ],
-   "kod": "MTM1201"
+   "kod": "MTM1202"
+  },
+  {
+   "id": "matematik-muhendisligi-genel-kimya",
+   "ad": "Genel Kimya I",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde: Özellikleri ve ölçümü",
+    "Atomlar ve Atom kuramı",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Atom Özellikleri",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Termokimya",
+    "Kimyasal Bağlar (Temel kavramlar ve Bağ Kuramları)",
+    "Moleküller arası Kuvvetler: Sıvılar ve Katılar",
+    "Çözeltiler ve Fiziksel Özellikleri",
+    "Kimyasal Denge ve Prensipleri",
+    "Asitler ve Bazlar",
+    "İstemli Değişme: Entropi ve Gibbs Enerji"
+   ],
+   "kod": "MTM1203"
   },
   {
    "id": "matematik-muhendisligi-analiz-2",
@@ -158,7 +279,7 @@
     "Polar koordinatlarda İntegral, Polar Formda İntegrasyon Sınırlarını Bulma, Polar Koordinatlarda Grafik Çizimi",
     "Polar Formda İki Katlı İntegraller, Kartezyen İntegralleri Polar İntegrallere Dönüştürme"
    ],
-   "kod": "MTM1202"
+   "kod": "MTM1204"
   },
   {
    "id": "matematik-muhendisligi-programlama-dilleri-2",
@@ -168,7 +289,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "MTM1203"
+   "kod": "MTM1205"
   },
   {
    "id": "matematik-muhendisligi-is-sagligi-ve-guvenligi-2",
@@ -193,7 +314,128 @@
     "Kaldırma Araçlarında İş Sağlığı ve Güvenliği",
     "Genel tekrar ve değerlendirme"
    ],
-   "kod": "MTM1204"
+   "kod": "MTM1206"
+  },
+  {
+   "id": "matematik-muhendisligi-soyut-matematik",
+   "ad": "Soyut Matematik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Önermeler ve Önermesel Fonksiyonlar",
+    "Niceleyiciler, Kümeler ve Küme İşlemleri",
+    "Çarpım Kümeleri",
+    "Bağıntılar ve Fonksiyonlar",
+    "Denklik ve Sıralama Bağıntıları",
+    "Zorn Lemması",
+    "Bileşke ve Ters Fonksiyonlar",
+    "Birebir ve Örten Fonksiyonlar",
+    "Sonlu ve Sonsuz Kümeler, Sayılabilirlik",
+    "Cantor’un Diyagonal Argümanı",
+    "Doğal Sayılar ve Tümevarım Prensibi",
+    "Tam Sayıların ve Rasyonel Sayıların İnşası",
+    "Asal Sayılar ve İrrasyonel Sayılar",
+    "Değişmeli Gruplar, Halkalar ve Cisimler"
+   ],
+   "kod": "MTM2101"
+  },
+  {
+   "id": "matematik-muhendisligi-ayrik-matematik",
+   "ad": "Ayrık Matematik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Kombinasyonlar, Permütasyonlar",
+    "Binom Teoremi ve Uygulamaları",
+    "Sayma Teknikleri",
+    "Algoritmalar ve Analizleri",
+    "Yineleme Algoritmaları",
+    "Tam sayıların Bilgisayarda Temsili",
+    "Euclid Algoritması",
+    "RSA Şifreleme Algoritması",
+    "Yineleme Bağıntıları, Çözümleme",
+    "Algoritma Analizine Uygulama",
+    "Çizge Kuramına Giriş, Boole Cebri",
+    "Kombinatoryal Devreler",
+    "Sonlu Durum Makineleri",
+    "Sonlu Durum Otomatları ve Turing Makinesi"
+   ],
+   "kod": "MTM2102"
+  },
+  {
+   "id": "matematik-muhendisligi-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Lineer Denklemler, Ayrılabilir Denklemler",
+    "Değişken Değişimi ve İntegrasyon Çarpanı, Varlık ve Teklik Teoremleri, Uygulamalar",
+    "İkinci Mertebeden Lineer Denklemler: Sabit Katsayılı Denklemler",
+    "Homojen Denklemler, Mertebe İndirgeme Metodu",
+    "Homojen Olmayan Denklemler, Belirsiz Katsayılar Metodu",
+    "Parametrelerin Değişimi Metodu, Yüksek Mertebe Lineer Denklemler",
+    "Euler-Cauchy Denklemi, Kuvvet Seri Yöntemi",
+    "Adi ve Düzgün Tekil Noktalar Civarında Seri Çözümü",
+    "Laplace Dönüşümleri, Temel Tanım ve Teoremler",
+    "Başlangıç-Değer Problemlerinin Çözümü",
+    "Konvolüsyon, Delta Fonksiyonu, Transfer Fonksiyon",
+    "Lineer Denklem Sistemleri, Temel Teoremler",
+    "Homojen ve Homojen Olmayan Denklem Sistemlerinin Çözümleri",
+    "Laplace Dönüşümü ile Çözümler"
+   ],
+   "kod": "MTM2103"
+  },
+  {
+   "id": "matematik-muhendisligi-computational-linear-algebra",
+   "ad": "Computational Linear Algebra",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Vektör ve Matris Normları, Pozitif Tanımlı Matris, Lineer Bağımsızlık",
+    "Baz ve Boyut Kavramları, Doğrusal Denklem Sistemlerinin Çözümleri",
+    "Direkt Yöntemler, Gauss-Eliminasyon",
+    "Gauss-Jordan, Pivotlama, Cramer Yöntemleri",
+    "Cholesky ve QR Ayrıştırımı, İteratif Yöntemler",
+    "Jacobi ve Gauss-Seidel Yöntemleri",
+    "SOR Yöntemi ve Yakınsaklık Analizleri",
+    "Doğrusal Denklem Sistemlerinin Güncel Bilgisayar Dilleri ile Çözümü",
+    "Özdeğer ve Özvektör Problemleri",
+    "Gerschgorin Diskleri, Rayleigh Oranı, İz Yöntemi",
+    "Kuvvet Yöntemi, Ters Kuvvet Yöntemi",
+    "Kaydırmalı Kuvvet Yöntemi, Özdeğer",
+    "Özvektör Problemlerinin Güncel Bilgisayar Dilleri ile Çözümü",
+    "Tekil Değer Ayrıştırımı"
+   ],
+   "kod": "MTM2104"
+  },
+  {
+   "id": "matematik-muhendisligi-matematik-3",
+   "ad": "Matematik III",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Fonksiyon Dizi ve Serileri",
+    "Fourier-Laplace Serileri",
+    "Eğrisel İntegraller",
+    "Vektör Alanları",
+    "Yoldan Bağımsızlık",
+    "Potansiyel Fonksiyonu",
+    "Eğrisel İntegrallerin Temel Teoremleri",
+    "Düzlemde Green Teoremi",
+    "Yüzey Alanı ve Yüzey İntegrali",
+    "Stokes ve Diverjans teoremleri"
+   ],
+   "kod": "MTM2105"
   },
   {
    "id": "matematik-muhendisligi-ileri-analiz-1",
@@ -203,7 +445,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "MTM2101"
+   "kod": "MTM2106"
   },
   {
    "id": "matematik-muhendisligi-algoritmalar-ve-veri-yapilari",
@@ -213,7 +455,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "MTM2102"
+   "kod": "MTM2107"
   },
   {
    "id": "matematik-muhendisligi-sayisal-analiz-1",
@@ -238,32 +480,7 @@
     "Sayısal Türev",
     "Diferansiyel denklemlerin sayısal çözümü"
    ],
-   "kod": "MTM2103"
-  },
-  {
-   "id": "matematik-muhendisligi-diferansiyel-denklemler",
-   "ad": "Diferansiyel Denklemler",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Diferansiyel Denklemler, Tanımlar",
-    "Birinci mertebeden adi diferansiyel denklemlerin çözümleri",
-    "Birinci mertebeden tam diferansiyel denklemler",
-    "Birinci mertebeden ayrılabilir diferansiyel denklemler",
-    "Birinci mertebeden lineer diferansiyel denklemler",
-    "Birinci mertebeden diferansiyel denklemlerin uygulamaları",
-    "Lineer diferansiyel denklemler Çözümler teorisi",
-    "Parametrelerin değiştirilmesi ve mertebenin indirgenmesi",
-    "İkinci mertebeden sabit katsayılı lineer homojen dif. denkl",
-    "Yüksek mertebeden lineer homojen denklemler",
-    "Sabit katsayılı homojen olmayan adi diferansiyel denklemler",
-    "Homojen olmayan lineer dif. denklemlere ait uygulamalar",
-    "Laplace Dönüşümü",
-    "Kısmi diferansiyel denklemlere giriş"
-   ],
-   "kod": "MTM2104"
+   "kod": "MTM2108"
   },
   {
    "id": "matematik-muhendisligi-turkce-1",
@@ -288,7 +505,124 @@
     "Türkçenin Cümle Bilgisi (Cümle Türleri)",
     "Uygulama Çalışması"
    ],
-   "kod": "MTM2105"
+   "kod": "MTM2109"
+  },
+  {
+   "id": "matematik-muhendisligi-olasilik-teorisi",
+   "ad": "Olasılık Teorisi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Örnek Uzay, Olay",
+    "Sigma-Cebir Üzerinde Olasılık Ölçüsü",
+    "Kolmogorov Aksiyomları, Koşullu Olasılık",
+    "Sayma Teknikleri, Bayes Teoremi, Rastlantı Değişkeni",
+    "Kesikli Dağılım Fonksiyonları, Sürekli Dağılım Fonksiyonları",
+    "Birikimli Dağılım Fonksiyonu",
+    "Rastlantı Değişkenin Fonksiyonu",
+    "İki Değişkenli Bileşik Dağılım Fonksiyonu, Marjinal ve Koşullu Dağılım Fonksiyonları",
+    "Beklenen Değer Tanımı ve Özellikleri",
+    "Özel Beklenen Değerler, Chebyshev’s Eşitsizliği",
+    "Moment Çıkaran Fonksiyonu",
+    "Bazı Kesikli ve Sürekli Dağılımlar",
+    "Limit Teoremleri, Slutsky Teoremi",
+    "Markov Zincirleri"
+   ],
+   "kod": "MTM2201"
+  },
+  {
+   "id": "matematik-muhendisligi-istatistik",
+   "ad": "İstatistik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Normal dağılımdan örnekleme",
+    "En çok olabilirlik fonksiyonu ve maksimum olabilirlik tahmin edicileri",
+    "Tahmin edicilerin yansızlık ve tutarlılık özellikleri",
+    "Fisher bilgisi ve etkin tahmin edici",
+    "En çok olabilirlik tahmin edicilerinin asimptotik özellikleri",
+    "Güven aralıkları",
+    "Hipotez testleri ve test istatistikleri",
+    "Optimal testler, güçlü test",
+    "Güç fonksiyonu, Neyman-Pearson teoremi",
+    "Tek-örneklem, iki-örneklem ve eşleştirilmiş modeller",
+    "Lineer regresyon ve korelasyon",
+    "Varyans analizi",
+    "Parametrik olmayan yöntemler"
+   ],
+   "kod": "MTM2202"
+  },
+  {
+   "id": "matematik-muhendisligi-computational-mathematics",
+   "ad": "Computational Mathematics",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Matematiksel Ön Bilgiler ve Hata Analizi",
+    "Doğrusal Olmayan Denklemin Köklerinin Bulunması",
+    "Doğrusal Olmayan Denklem Sistemlerinin Çözümü",
+    "Eğri Uydurma, Ara ve Dışkestirim Hesabı",
+    "Sonlu Fark Yöntemleri",
+    "Sayısal Türev",
+    "Sayısal İntegrasyon",
+    "Adi Türevli Diferansiyel Denklemlerin Sayısal Çözümü",
+    "Adi Türevli Diferansiyel Denklem Sistemlerinin Sayısal Çözümü"
+   ],
+   "kod": "MTM2203"
+  },
+  {
+   "id": "matematik-muhendisligi-veri-yapilari",
+   "ad": "Veri Yapıları",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Arama Algoritmaları",
+    "Diziler",
+    "Bağlı Listeler",
+    "Özyinelemeler",
+    "Yığıtlar",
+    "Kuyruklar",
+    "Ağaçlar",
+    "Öncelikli Kuyruklar",
+    "Yığın Ağaçları",
+    "Karım Tabloları",
+    "Çizgelere Giriş",
+    "Sıralama Algoritmaları"
+   ],
+   "kod": "MTM2204"
+  },
+  {
+   "id": "matematik-muhendisligi-advanced-mathematics",
+   "ad": "Advanced Mathematics",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Reel sayı dizileri ve serileri ve yakınsaklık",
+    "Sonlu boyutlu vektör uzayları",
+    "Young, Hölder ve Minkowski eşitsizlikleri",
+    "Metrik uzayları, Metrik uzaylarında diziler",
+    "Yakınsaklık ve sınırlılık, Cauchy dizileri ve tam uzaylar",
+    "Metrik uzaylarının topolojisi: açık ve kapalı kümeler",
+    "Tıkızlık, Heine-Borel Teoremi",
+    "Metrik uzaylar üzerindeki sürekli reel fonksiyonlar ve üzerlerindeki metrik yapıları",
+    "Süreklilik ve düzgün süreklilik, Lipschitz sürekliliği, Türevler",
+    "C^k[a,b] ve \\ell^p normlu uzayları",
+    "Metrik uzaylarda fonksiyon dizi ve serileri",
+    "Noktasal ve düzgün yakınsama",
+    "Düzgün yakınsama için Cauchy kriteri, Weierstrass’ın M-testi",
+    "Stone-Weierstrass Teoremi, Hilbert uzayları"
+   ],
+   "kod": "MTM2205"
   },
   {
    "id": "matematik-muhendisligi-ileri-analiz-2",
@@ -298,7 +632,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "MTM2201"
+   "kod": "MTM2206"
   },
   {
    "id": "matematik-muhendisligi-veri-yonetimi-ve-dosya-yapilari-1",
@@ -323,7 +657,7 @@
     "Normalleştirme",
     "Büyük veri"
    ],
-   "kod": "MTM2202"
+   "kod": "MTM2207"
   },
   {
    "id": "matematik-muhendisligi-analitik-geometri",
@@ -348,32 +682,7 @@
     "Üç Boyutlu Uzayda Üç Düzlemin Konumu",
     "Simetriklik"
    ],
-   "kod": "MTM2203"
-  },
-  {
-   "id": "matematik-muhendisligi-olasilik-teorisi",
-   "ad": "Olasılık Teorisi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Olasılık kavramları ve hesaplamalar",
-    "Koşullu olasılık, rassal değişken, olasılık dağılımları, beklenen değer ve varyans",
-    "Kovaryans, korelasyon, momentler",
-    "Olasılık fonksiyonu, olasılık yoğunluk fonksiyonu ve kümülatif olasılık fonksiyonu",
-    "Kesikli ve sürekli rassal değişkenler",
-    "Rassal değişkenin bir fonksiyonu",
-    "Moment çıkaran fonksiyon",
-    "Bazı kesikli dağılımlar: Bernoulli ve Binom dağılımları",
-    "Bazı kesikli dağılımlar: negative binam ve geometrik dağılım",
-    "Bazı kesikli dağılımlar: hipergeometrik ve çok terimli dağılımları",
-    "Bazı sürekli dağılımlar: uniform ve üstel dağılım",
-    "Bazı sürekli dağılımlar: beta ve gamma dağılımları",
-    "Normal dağılım",
-    "Normal dağılım uygulamaları"
-   ],
-   "kod": "MTM2204"
+   "kod": "MTM2208"
   },
   {
    "id": "matematik-muhendisligi-turkce-2",
@@ -383,32 +692,97 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "MTM2205"
+   "kod": "MTM2209"
   },
   {
-   "id": "matematik-muhendisligi-istatistik",
-   "ad": "İstatistik",
+   "id": "matematik-muhendisligi-kismi-diferansiyel-denklemler",
+   "ad": "Kısmi Diferansiyel Denklemler",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kısmi Diferansiyel Denklemler-Temel kavramlar",
+    "Birinci mertebe lineer denklemler",
+    "Temel KDDlerin türetilişleri hakkında bilgiler, KDD problemlerinin türleri",
+    "İkinci mertebe lineer denklemlerin sınıflandırılması",
+    "Tüm reel eksende dalga ve ısı/difüzyon denklemlerinin başlangıç değer problemlerinin çözümleri",
+    "Teklik için enerji yöntemleri ve maksimum ilkesi",
+    "Yansıma yöntemiyle yarı-reel eksende ısı/difüzyon denklemi",
+    "Yarı-reel eksende ve sonlu aralıkta dalga denkleminin çözümü",
+    "Tüm reel eksende homojen olmayan dalga ve ısı/difüzyon denkleminin çözümü",
+    "Değişkenlere ayırma yöntemiyle sonlu aralıkta dalga ve ısı/difüzyon denkleminin çözümü",
+    "Harmonik fonksiyonlar: Laplace denklemi",
+    "Maksimum ilkesi, teklik, değişmezlik",
+    "Sınır değer problemi, Poisson formülü",
+    "Green özdeşlikleri ve Green fonksiyonları"
+   ],
+   "kod": "MTM3101"
+  },
+  {
+   "id": "matematik-muhendisligi-computational-optimization",
+   "ad": "Computational Optimization",
    "sinif": 3,
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "İstatistiğe giriş ve İstatistiğin tanımı",
-    "Veri türleri ve Betimsel istatistikler",
-    "Verilerin sınıflandırılması ve grafiklerle gösterimi",
-    "Sınıflandırılmış verilerde betimsel istatistikler",
-    "Olasılığa giriş ve olasılık aksiyomları. Sayma problemleri",
-    "Örneklem dağılımları ve kitle ortalaması için güven aralıkları",
-    "İki kitle ortalaması farkı ve varyansları için güven aralıkları",
-    "Hipotez testlerine giriş. Tek örneklem kitle ortalaması ve oranı için hipotez testleri",
-    "İki örneklem kitle ortalamaları için hipotez testleri",
-    "İki örneklem oran testi ve varyansların homojenliği testleri",
-    "Çapraz tablolar ve uygulamaları",
-    "Doğrusal korelasyon ve sonuç çıkarımı. Basit doğrusal regresyon analizine giriş",
-    "Basit doğrusal regresyon analizi ve sonuç çıkarımı",
-    "Varyans analizi ve uygulamaları"
+    "Optimizasyon problemlerinin formülasyonu ve grafik çözümleri",
+    "Kısıtlamasız Optimizasyon",
+    "Yerel minimum koşulları",
+    "Tek Değişkenli Problemler",
+    "Altın Oran yöntemi, Newton yöntemi",
+    "Çok Değişkenli Problemler",
+    "En hızlı düşüş yöntemi ve ölçeklendirme, eşlenik yön yöntemleri",
+    "En küçük kareler yöntemi, Güvenli bölge yöntemleri",
+    "Doğrusal ve Doğrusal Olmayan Kısıtlamalı Optimizasyon",
+    "Lagrange çarpanları, Kuhn-Tucker koşulları, Duyarlılık analizi, Kuadratik programlama"
    ],
-   "kod": "MTM3101"
+   "kod": "MTM3102"
+  },
+  {
+   "id": "matematik-muhendisligi-data-processing-algorithms",
+   "ad": "Data Processing Algorithms",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Algoritma Matematiği",
+    "Mertebe Hesabı",
+    "Algoritmalar ve Veri Yapıları ile Problem Çözme",
+    "Algoritma Analizi",
+    "Çizge Algoritmaları",
+    "Açgözlü Algoritmalar",
+    "Böl ve Yönet",
+    "Dinamik Programlama",
+    "Ağ üzerinde Akım",
+    "'P Eşit midir NP' Problemi"
+   ],
+   "kod": "MTM3103"
+  },
+  {
+   "id": "matematik-muhendisligi-complex-analysis",
+   "ad": "Complex Analysis",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kompleks sayılar",
+    "Analitik ve harmonik fonksiyonlar",
+    "Elemanter fonksiyonlar",
+    "Kontur integralleri",
+    "Cauchy teoremi",
+    "Cauchy integral formülü",
+    "Taylor serisi",
+    "Singüler ve izole singüler noktalar",
+    "Laurent serisi",
+    "Rezidü teoremi",
+    "İntegral hesabında Rezidü teoreminin kullanılması",
+    "Maksimum modül prensibi"
+   ],
+   "kod": "MTM3104"
   },
   {
    "id": "matematik-muhendisligi-lineer-programlama-teorisi",
@@ -418,7 +792,7 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "MTM3102"
+   "kod": "MTM3105"
   },
   {
    "id": "matematik-muhendisligi-mekanik-1",
@@ -443,32 +817,122 @@
     "Sürtünme",
     "Genel tekrar ve problem çözme"
    ],
-   "kod": "MTM3103"
+   "kod": "MTM3106"
   },
   {
-   "id": "matematik-muhendisligi-kismi-diferansiyel-denklemler",
-   "ad": "Kısmi Diferansiyel Denklemler",
+   "id": "matematik-muhendisligi-dinamik",
+   "ad": "Dinamik",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Doğrusal ve eğrisel hareket (kartezyen bileşenler",
+    "Normal ve teğetsel bileşenler",
+    "Silindirik bileşenler), bağıl hareket",
+    "Parçacık kinetiği: Newton kanunları",
+    "Hareket denklemleri (Kartezyen",
+    "Normal ve teğetsel, silindirik koordinatlarda)",
+    "Iş ve enerji ilkesi",
+    "Korunumlu kuvvetler ve potansiyel enerji",
+    "Enerjinin korunumu, lineer impuls ve momentum ilkesi",
+    "Lineer momentumun korunumu",
+    "Çarpışma, açısal momentum, değişken kütleli hareket",
+    "Katı cismin düzlemsel kinematiği ve kinetiği",
+    "Parçacık titreşimi: Serbest, zorlanmış",
+    "Sönümsüz ve sönümlü titreşimler"
+   ],
+   "kod": "MTM3201"
+  },
+  {
+   "id": "matematik-muhendisligi-cebir",
+   "ad": "Cebir",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Grup Aksiyomları",
+    "Alt Grup, Normal Alt Grup",
+    "Bölüm Grupları, Lagrange Teoremi",
+    "Homomorfizmalar",
+    "İzomorfizma Teoremleri",
+    "Grupların Direkt Çarpımı",
+    "Değişmeli Grupların Yapısı",
+    "Permütasyon Grupları",
+    "Halka Aksiyomları",
+    "Halkaların Direkt Çarpımı",
+    "Alt Halka ve İdealler, Bölüm Halkaları",
+    "Homomorfizmalar, Tamlık Bölgesi",
+    "Asal ve Maksimal İdealler",
+    "Polinom Halkaları"
+   ],
+   "kod": "MTM3202"
+  },
+  {
+   "id": "matematik-muhendisligi-differential-geometry",
+   "ad": "Differential Geometry",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Temel kavramlar ve tanımlar",
-    "Mertebeden kdd: Lagrange metodu, verilen yüzeyden geçen integral yüzey",
-    "Yüzeyler ailesine dik yüzeyler, uyumluluk",
-    "Lineer olmayan 1.mertebeden kdd çözümlerinin sınıflandırılması, lineer olmayan 1.mertebeden kdd çözümü",
-    "İkinci mertebeden kısmi dif",
-    "Kanonik formlar, Cauchy problemi",
-    "Homojen dalga denklemi için Cauchy problemi, Homojen olmayan dalga denklemi için cauchy problemi",
-    "Değişkenlerine ayırma metodu",
-    "Titreşen tel problemi, Isı iletimi problemi",
-    "Laplace denklemi",
-    "Sonlu Fourier dönüşümü",
-    "Sonlu Fourier dönüşümü",
-    "Özdeğer problemleri",
-    "Özdeğer problemleri"
+    "R^3 Uzayında Regüler Eğrilerin Parametrizasyonları, Eğrilik, Burulma, Frenet Üçyüzlüsü",
+    "Küresel Eğriler",
+    "Özel eğri aileleri",
+    "Helisler, Basıtlar ve Mebsutlar, Bertrand Eğrileri",
+    "Eğriler Teorisinin Temel Teoremleri",
+    "Bazı Sembolik Hesaplama Uygulamaları",
+    "Yüzeylerin Diferansiyel Geometrisi: Regüler Yüzeyler",
+    "Teğet Düzlem",
+    "Bir Yüzeyin Birinci Esas Formu, Gauss Tasvirinin Yerel Geometrisi, İkinci Esas Form ve Şekil Operatörü",
+    "Normal Eğrilik, Esas Eğrilik ve Esas Doğrultular, Gauss Eğriliği, Ortalama Eğrilik",
+    "Eğrilik Çizgileri, Asimtotik Çizgiler, Dupin Göstergesi, Meunier Teoremi",
+    "Özel Yüzey Aileleri",
+    "Bazı Sembolik Hesaplama Uygulamaları",
+    "Gauss’ un Egregium Teoremi"
    ],
-   "kod": "MTM3201"
+   "kod": "MTM3203"
+  },
+  {
+   "id": "matematik-muhendisligi-yapay-zekanin-matematiksel-temelleri",
+   "ad": "Yapay Zekanın Matematiksel Temelleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders",
+    "Yapay zekânın temel prensipleri",
+    "Zeki etmenlerin çalışma prensipleri ve uygulamaları üzerine kapsamlı bir giriş sağlar",
+    "Öğrenciler",
+    "Olasılık temelleri ve Bayes teorisi kullanarak belirsizlik altında çıkarım yapmayı",
+    "Optimizasyon ve makine öğrenmesi algoritmalarını hem teorik hem de uygulamalı olarak öğrenirler",
+    "Ayrıca",
+    "Sinir ağları ve pekiştirmeli öğrenme yöntemleri incelenir",
+    "Ders kapsamında edinilen bilgiler",
+    "Proje çalışmaları ile pekiştirilir ve öğrencilerin analiz ve sunum becerileri geliştirilir"
+   ],
+   "kod": "MTM3204"
+  },
+  {
+   "id": "matematik-muhendisligi-economics",
+   "ad": "Economics",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bu ders ekonomideki temel kavramları incelemektedir",
+    "İlk bölüm mikro ekonomiyi kapsar",
+    "Bu bölüm, piyasaların nasıl çalıştığını inceler",
+    "Firmaların üretim ve fiyatlama kararlarıyla hane halkının mal ve hizmet tüketimiyle ilgili verdikleri",
+    "İkinci bölüm makroekonomiyi kapsar",
+    "Bu bölüm, ekonomiyi bir bütün olarak ele alır ve makro denge çözümlemelerini inceler",
+    "Konular",
+    "Milli gelir, işsizlik, enflasyon, büyüme, gelir dağılımı, para ve maliye politikalarını içerir"
+   ],
+   "kod": "MTM3205"
   },
   {
    "id": "matematik-muhendisligi-kompleks-analiz-1",
@@ -492,17 +956,32 @@
     "Karmaşık trigonometrik fonksiyonlar (sin z, cos z)",
     "Karmaşık hiperbolik fonksiyonlar ve ters fonksiyonlar"
    ],
-   "kod": "MTM3202"
+   "kod": "MTM3206"
   },
   {
-   "id": "matematik-muhendisligi-cebir",
-   "ad": "Cebir",
-   "sinif": 3,
-   "donem": "Bahar",
+   "id": "matematik-muhendisligi-financial-mathematics",
+   "ad": "Financial Mathematics",
+   "sinif": 4,
+   "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "MTM3203"
+   "konuBasliklari": [
+    "Opsiyon ve hisse senedi pazarlarının tanıtımı",
+    "Kesikli modeller, sürekli modeler",
+    "Stokastik süreçler",
+    "Ara kazanç değer teorisi",
+    "Ito şeması, Girsanov teoremi",
+    "Feynman-Kac teoremi",
+    "Portföy teorisi",
+    "Vadeli işlem sözleşmesi",
+    "Black Scholes analizi",
+    "Finansal korunma",
+    "Black Scholes kısmi diferansiyel denkleminin temel çözümü",
+    "Sayısal yöntemler",
+    "Opsiyon portföyleri",
+    "Avrupa ve Amerika pazarlarına uygulamalar"
+   ],
+   "kod": "MTM4101"
   },
   {
    "id": "matematik-muhendisligi-yoneylem-arastirmasi",
@@ -527,7 +1006,7 @@
     "Ormancılıkta yöneylem araştırması uygulamaları-I",
     "Ormancılıkta yöneylem araştırması uygulamaları-II"
    ],
-   "kod": "MTM4101"
+   "kod": "MTM4102"
   },
   {
    "id": "matematik-muhendisligi-optimizasyon-teknikleri",
