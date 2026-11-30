@@ -41,7 +41,13 @@ export function haftaAyristir(metin, dosya) {
     }
     if (!s) { if (satir.trim()) hatalar.push(`${dosya}:${no} soru dışında beklenmeyen satır: "${satir.slice(0, 40)}"`); return; }
     if (/^>\s?/.test(satir)) { bolum = "aciklama"; s.aciklama.push(satir.replace(/^>\s?/, "").replace(/^Açıklama:\s*/i, "")); return; }
-    if (s.tip === "coktan" && /^[-*]\s/.test(satir) && bolum !== "aciklama") {
+    // Açıklamadan sonra gelen şık satırı: soru bozuk (şık açıklamanın parçası sanılmasın)
+    if (s.tip === "coktan" && /^[-*](\s|$)/.test(satir) && bolum === "aciklama") {
+      hatalar.push(`${dosya}:${no} açıklamadan (">") sonra şık satırı var; şıklar açıklamadan önce yazılmalı`);
+      return;
+    }
+    if (s.tip === "coktan" && /^[-*](\s|$)/.test(satir) && bolum !== "aciklama") {
+      if (!satir.slice(2).trim()) hatalar.push(`${dosya}:${no} boş şık`);
       if (satir[0] === "*") { s.dogru = s.siklar.length; s.dogruSayisi++; }
       s.siklar.push(satir.slice(2).trim());
       bolum = "siklar";
@@ -66,6 +72,9 @@ export function haftaAyristir(metin, dosya) {
 
   for (const s of sorular) {
     const yer = `${dosya}:${s.satir}`;
+    // Yazım sırasında bırakılmış taslak notları yayına çıkmasın
+    const tumu = [s.metin, ...(s.siklar ?? []), s.aciklama, s.ornekCevap].flat().join(" ").toLocaleLowerCase("tr-TR");
+    if (/düzeltilecek|düzeltilmeli|\btodo\b|taslak not/.test(tumu)) hatalar.push(`${yer} taslak notu kalmış ("düzeltilecek" vb.)`);
     if (!s.metin) hatalar.push(`${yer} soru metni boş`);
     if (!s.aciklama) hatalar.push(`${yer} açıklama (">") eksik`);
     if (s.tip === "coktan") {
