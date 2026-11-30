@@ -1,0 +1,245 @@
+# 12. Hafta: İntegral Teknikleri I
+
+## kolay
+
+? coktan
+Kısmi integrasyon formülü aşağıdakilerden hangisidir?
+- ∫ u dv = u v + ∫ v du
+* ∫ u dv = u v − ∫ v du
+- ∫ u dv = u′ v − ∫ v du
+- ∫ u dv = ∫ u du · ∫ dv
+- ∫ u dv = u v
+> Çarpım kuralından gelir: (uv)′ = u′v + uv′ ⇒ ∫ u dv = uv − ∫ v du.
+
+? coktan
+∫ x eˣ dx nedir?
+- x eˣ + C
+* (x − 1)eˣ + C
+- (x + 1)eˣ + C
+- x² eˣ/2 + C
+- eˣ + C
+> u = x, dv = eˣ dx ⇒ x eˣ − ∫ eˣ dx = (x − 1)eˣ.
+
+? coktan
+∫ x eˣ dx integralinde LİATE kuralına göre u ne seçilmelidir?
+* x
+- eˣ
+- x eˣ
+- dx
+- eˣ dx
+> Cebirsel (A) fonksiyon, üstelden (E) önce gelir; u = x seçilir.
+
+? coktan
+∫ ln x dx nedir?
+- 1/x + C
+* x ln x − x + C
+- x ln x + C
+- (ln x)²/2 + C
+- ln x − x + C
+> u = ln x, dv = dx ⇒ x ln x − ∫ x · (1/x) dx = x ln x − x.
+
+? coktan
+sin²x aşağıdaki ifadelerden hangisine eşittir?
+* (1 − cos 2x)/2
+- (1 + cos 2x)/2
+- 1 − cos 2x
+- sin 2x/2
+- (cos 2x − 1)/2
+> Yarım açı formülü: cos 2x = 1 − 2 sin²x ⇒ sin²x = (1 − cos 2x)/2.
+
+? coktan
+∫ dx/√(4 − x²) nedir?
+- arcsin x + C
+* arcsin(x/2) + C
+- 2 arcsin(x/2) + C
+- arctan(x/2) + C
+- (1/2) arcsin x + C
+> ∫ dx/√(a² − x²) = arcsin(x/a) + C, a = 2.
+
+? coktan
+√(9 − x²) içeren bir integralde hangi dönüşüm uygundur?
+* x = 3 sin θ
+- x = 3 tan θ
+- x = 3 sec θ
+- x = 9 sin θ
+- x = sin θ
+> √(a² − x²) için x = a sin θ; a = 3.
+
+? dy
+∫ x cos x dx integralinde u = cos x seçmek işi kolaylaştırır.
+= yanlış
+> LİATE'ye göre cebirsel (x) trigonometrikten önce gelir; u = x seçilmelidir. u = cos x seçilirse integral daha karmaşık hale gelir (x²/2 sin x).
+
+? dy
+∫ tan²x dx = tan x − x + C'dir.
+= doğru
+> tan²x = sec²x − 1 ⇒ ∫ sec²x dx − ∫ dx = tan x − x.
+
+? dy
+∫₀¹ √(1 − x²) dx = π/4'tür.
+= doğru
+> Bu, yarıçapı 1 olan çeyrek dairenin alanıdır: π · 1²/4.
+
+## orta
+
+? coktan
+∫ x sin x dx nedir?
+- x cos x + sin x + C
+* −x cos x + sin x + C
+- −x cos x − sin x + C
+- x sin x + cos x + C
+- −x sin x + C
+> u = x, dv = sin x dx ⇒ v = −cos x. −x cos x + ∫ cos x dx = −x cos x + sin x.
+
+? coktan
+∫ sin³x dx nedir?
+* −cos x + cos³x/3 + C
+- cos x − cos³x/3 + C
+- sin⁴x/4 + C
+- −cos³x/3 + C
+- 3 sin²x cos x + C
+> sin³x = (1 − cos²x) sin x; u = cos x ⇒ −∫ (1 − u²) du = −u + u³/3.
+
+? coktan
+∫ sin²x dx nedir?
+- sin³x/3 + C
+* x/2 − sin(2x)/4 + C
+- x/2 + sin(2x)/4 + C
+- −cos²x/2 + C
+- x − sin(2x)/2 + C
+> sin²x = (1 − cos 2x)/2 ⇒ x/2 − sin(2x)/4.
+
+? coktan
+∫₀¹ x eˣ dx kaçtır?
+* 1
+- e
+- e − 1
+- 0
+- 2
+> [(x − 1)eˣ]₀¹ = 0 − (−1) = 1.
+
+? coktan
+∫ x ln x dx nedir?
+- x² ln x + C
+* (x²/2) ln x − x²/4 + C
+- (x²/2) ln x + x²/4 + C
+- x ln x − x + C
+- ln x/2 + C
+> u = ln x, dv = x dx ⇒ (x²/2) ln x − ∫ (x²/2)(1/x) dx = (x²/2) ln x − x²/4.
+
+? coktan
+∫ dx/(x² + 9) nedir?
+- arctan(x/3) + C
+* (1/3) arctan(x/3) + C
+- 3 arctan(x/3) + C
+- (1/9) arctan x + C
+- ln(x² + 9) + C
+> ∫ dx/(x² + a²) = (1/a) arctan(x/a); a = 3.
+
+? coktan
+∫ cos³x dx nedir?
+* sin x − sin³x/3 + C
+- cos⁴x/4 + C
+- −sin x + sin³x/3 + C
+- sin³x/3 + C
+- 3 cos²x sin x + C
+> cos³x = (1 − sin²x) cos x; u = sin x ⇒ ∫ (1 − u²) du = u − u³/3.
+
+? coktan
+∫₀^π sin²x dx kaçtır?
+- π
+* π/2
+- 0
+- 1
+- 2
+> [x/2 − sin(2x)/4]₀^π = π/2.
+
+? dy
+∫ arctan x dx integrali u = arctan x, dv = dx seçilerek kısmi integrasyonla çözülür.
+= doğru
+> LİATE'de ters trigonometrik en önde gelenlerdendir. Sonuç x arctan x − (1/2) ln(1 + x²) + C.
+
+? klasik
+∫ x² eˣ dx integralini kısmi integrasyonla hesaplayınız.
+= u = x², dv = eˣ dx ⇒ du = 2x dx, v = eˣ: x² eˣ − ∫ 2x eˣ dx. İkinci integral için u = 2x, dv = eˣ dx: ∫ 2x eˣ dx = 2x eˣ − 2eˣ. Sonuç: x² eˣ − 2x eˣ + 2eˣ + C = eˣ(x² − 2x + 2) + C. Kontrol: türev eˣ(x² − 2x + 2) + eˣ(2x − 2) = x² eˣ ✓. Puanlama: ilk kısmi integrasyon 4, ikinci kısmi integrasyon 4, sonuç ve kontrol 2.
+> Polinomun derecesi kadar (burada 2) kısmi integrasyon gerekir; işaretleri her adımda dikkatle taşı.
+
+## zor
+
+? coktan
+∫ eˣ sin x dx nedir?
+- eˣ cos x + C
+* eˣ(sin x − cos x)/2 + C
+- eˣ(sin x + cos x)/2 + C
+- −eˣ cos x + C
+- eˣ(sin x − cos x) + C
+> İki kez kısmi integrasyon: I = eˣ sin x − eˣ cos x − I ⇒ I = eˣ(sin x − cos x)/2.
+
+? coktan
+∫ x² sin x dx nedir?
+* −x² cos x + 2x sin x + 2 cos x + C
+- x² cos x − 2x sin x − 2 cos x + C
+- −x² cos x + 2x sin x − 2 cos x + C
+- −x² cos x + 2 cos x + C
+- x² sin x + 2x cos x + C
+> u = x²: −x² cos x + ∫ 2x cos x dx; ikinci adım 2x sin x + 2 cos x.
+
+? coktan
+∫ arctan x dx nedir?
+- 1/(1 + x²) + C
+* x arctan x − (1/2) ln(1 + x²) + C
+- x arctan x + (1/2) ln(1 + x²) + C
+- arctan²x/2 + C
+- x arctan x − ln(1 + x²) + C
+> u = arctan x, dv = dx ⇒ x arctan x − ∫ x/(1 + x²) dx = x arctan x − (1/2) ln(1 + x²).
+
+? coktan
+∫ sin²x cos²x dx nedir?
+* x/8 − sin(4x)/32 + C
+- x/4 − sin(4x)/16 + C
+- sin³x cos³x/9 + C
+- x/8 + sin(4x)/32 + C
+- sin²(2x)/8 + C
+> sin x cos x = sin 2x/2 ⇒ sin²x cos²x = sin²(2x)/4 = (1 − cos 4x)/8. İntegral x/8 − sin(4x)/32.
+
+? coktan
+∫ dx/(x²√(x² + 4)) integralinde x = 2 tan θ dönüşümü yapılırsa sonuç aşağıdakilerden hangisidir?
+* −√(x² + 4)/(4x) + C
+- √(x² + 4)/(4x) + C
+- −√(x² + 4)/x + C
+- (1/2) arctan(x/2) + C
+- −x/(4√(x² + 4)) + C
+> dx = 2 sec²θ dθ, √(x² + 4) = 2 sec θ: ∫ 2 sec²θ/(4 tan²θ · 2 sec θ) dθ = (1/4)∫ cos θ/sin²θ dθ = −1/(4 sin θ). sin θ = x/√(x² + 4) ⇒ −√(x² + 4)/(4x).
+
+? coktan
+∫₁^e ln x dx kaçtır?
+* 1
+- e
+- e − 1
+- 0
+- e − 2
+> [x ln x − x]₁^e = (e − e) − (0 − 1) = 1.
+
+? coktan
+∫ sec³x dx için aşağıdaki ifadelerden hangisi doğrudur?
+* (1/2)(sec x tan x + ln|sec x + tan x|) + C
+- sec⁴x/4 + C
+- tan x sec x + C
+- (1/2) sec²x tan x + C
+- ln|sec x + tan x| + C
+> u = sec x, dv = sec²x dx ile kısmi integrasyon ve tan²x = sec²x − 1 kullanılınca integral döngüsel olarak kendine döner; sonuç (1/2)(sec x tan x + ln|sec x + tan x|).
+
+? dy
+∫ x eˣ dx integrali u = eˣ, dv = x dx seçilerek daha kolay çözülür.
+= yanlış
+> Bu seçimle ∫ (x²/2) eˣ dx çıkar ve polinomun derecesi artar; integral zorlaşır. Doğru seçim u = x'tir.
+
+? klasik
+∫₀² √(4 − x²) dx integralini trigonometrik değişken değiştirme ile hesaplayınız ve sonucu geometrik olarak yorumlayınız.
+= x = 2 sin θ, dx = 2 cos θ dθ, √(4 − 4 sin²θ) = 2 cos θ (θ ∈ [0, π/2]'de cos θ ≥ 0). Sınırlar: x = 0 ⇒ θ = 0; x = 2 ⇒ θ = π/2. İntegral ∫₀^(π/2) 4 cos²θ dθ = 4 ∫₀^(π/2) (1 + cos 2θ)/2 dθ = 2[θ + sin 2θ/2]₀^(π/2) = 2 · π/2 = π. Geometrik anlam: y = √(4 − x²) yarıçapı 2 olan çemberin üst yarısıdır; [0, 2] aralığındaki alan çeyrek dairedir: π · 2²/4 = π ✓. Puanlama: dönüşüm 3, sınırlar 2, yarım açı ve integral 3, geometrik yorum 2.
+> Kök içi a² − x² ise sonucu çember alanıyla kontrol etmek hızlı ve güvenilir bir doğrulamadır.
+
+? klasik
+∫ e^(2x) cos x dx integralini hesaplayınız.
+= I = ∫ e^(2x) cos x dx. u = e^(2x), dv = cos x dx: I = e^(2x) sin x − 2∫ e^(2x) sin x dx. J = ∫ e^(2x) sin x dx için u = e^(2x), dv = sin x dx: J = −e^(2x) cos x + 2I. Yerine koy: I = e^(2x) sin x − 2(−e^(2x) cos x + 2I) = e^(2x) sin x + 2e^(2x) cos x − 4I ⇒ 5I = e^(2x)(sin x + 2 cos x) ⇒ I = e^(2x)(sin x + 2 cos x)/5 + C. Puanlama: ilk kısmi integrasyon 3, ikinci kısmi integrasyon 3, döngüyü çözme 3, sonuç 1.
+> Döngüsel integrallerde iki adımda aynı türden u (burada hep üstel) seçilmelidir; aksi halde başa dönülür.
