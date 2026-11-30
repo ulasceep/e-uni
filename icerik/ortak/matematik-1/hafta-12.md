@@ -243,3 +243,94 @@ sin²x aşağıdaki ifadelerden hangisine eşittir?
 ∫ e^(2x) cos x dx integralini hesaplayınız.
 = I = ∫ e^(2x) cos x dx. u = e^(2x), dv = cos x dx: I = e^(2x) sin x − 2∫ e^(2x) sin x dx. J = ∫ e^(2x) sin x dx için u = e^(2x), dv = sin x dx: J = −e^(2x) cos x + 2I. Yerine koy: I = e^(2x) sin x − 2(−e^(2x) cos x + 2I) = e^(2x) sin x + 2e^(2x) cos x − 4I ⇒ 5I = e^(2x)(sin x + 2 cos x) ⇒ I = e^(2x)(sin x + 2 cos x)/5 + C. Puanlama: ilk kısmi integrasyon 3, ikinci kısmi integrasyon 3, döngüyü çözme 3, sonuç 1.
 > Döngüsel integrallerde iki adımda aynı türden u (burada hep üstel) seçilmelidir; aksi halde başa dönülür.
+
+## kolay
+
+? klasik
+∫ x cos x dx integralini kısmi integrasyonla hesaplayınız.
+= u = x, dv = cos x dx ⇒ du = dx, v = sin x. ∫ = x sin x − ∫ sin x dx = x sin x + cos x + C. Puanlama: u, dv seçimi 3, formül 3, sonuç 4.
+> LİATE: cebirsel (x) trigonometrikten önce gelir.
+
+? klasik
+∫ x e^(2x) dx integralini hesaplayınız.
+= u = x, dv = e^(2x) dx ⇒ v = e^(2x)/2. ∫ = x e^(2x)/2 − ∫ e^(2x)/2 dx = x e^(2x)/2 − e^(2x)/4 + C = e^(2x)(2x − 1)/4 + C. Puanlama: seçim 3, v 2, sonuç 5.
+> dv'nin integralini alırken iç fonksiyonun katsayısını unutma.
+
+? klasik
+∫ cos²x dx integralini yarım açı formülüyle hesaplayınız.
+= cos²x = (1 + cos 2x)/2 ⇒ ∫ = x/2 + sin(2x)/4 + C. Puanlama: formül 4, integral 4, sonuç 2.
+> Çift kuvvetli sin/cos integrallerinde yarım açı formülü kullanılır.
+
+? klasik
+∫ ln(2x) dx integralini hesaplayınız (x > 0).
+= u = ln(2x), dv = dx ⇒ du = dx/x, v = x. ∫ = x ln(2x) − ∫ dx = x ln(2x) − x + C. Puanlama: seçim 4, du 2, sonuç 4.
+> (ln 2x)′ = 2/(2x) = 1/x.
+
+? klasik
+∫ sin x cos²x dx integralini hesaplayınız.
+= u = cos x, du = −sin x dx ⇒ −∫ u² du = −cos³x/3 + C. Puanlama: u seçimi 5, integral 3, sonuç 2.
+> Tek kuvvetli sin varsa u = cos x seçilir.
+
+? klasik
+∫ dx/√(9 − x²) integralini hesaplayınız ve hangi trigonometrik dönüşüme karşılık geldiğini belirtiniz.
+= x = 3 sin θ ⇒ dx = 3 cos θ dθ, √(9 − x²) = 3 cos θ ⇒ ∫ dθ = θ + C = arcsin(x/3) + C. Puanlama: dönüşüm 4, sadeleştirme 3, sonuç 3.
+> √(a² − x²) ⇒ x = a sin θ.
+
+## orta
+
+? klasik
+∫ x² ln x dx integralini hesaplayınız.
+= u = ln x, dv = x² dx ⇒ du = dx/x, v = x³/3. ∫ = (x³/3) ln x − ∫ (x³/3)(1/x) dx = (x³/3) ln x − x³/9 + C. Puanlama: LİATE seçimi 3, formül 3, sonuç 4.
+> Logaritma her zaman u seçilir.
+
+? klasik
+∫₀^π x sin x dx integralini hesaplayınız.
+= ∫ x sin x dx = −x cos x + sin x. [·]₀^π = (−π cos π + 0) − 0 = π. Puanlama: ters türev 5, sınırlar 3, sonuç 2.
+> Belirli integralde kısmi integrasyonun uv terimi de sınırlarla hesaplanır.
+
+? klasik
+∫ cos³x dx integralini hesaplayınız.
+= cos³x = (1 − sin²x) cos x; u = sin x ⇒ ∫ (1 − u²) du = sin x − sin³x/3 + C. Puanlama: ayırma 4, u 3, sonuç 3.
+> Tek kuvvetli cos'tan bir tane ayır, kalanı sin cinsinden yaz.
+
+? klasik
+∫ x arctan x dx integralini hesaplayınız.
+= u = arctan x, dv = x dx ⇒ v = x²/2. ∫ = (x²/2) arctan x − (1/2)∫ x²/(1 + x²) dx = (x²/2) arctan x − (1/2)∫ (1 − 1/(1 + x²)) dx = (x²/2) arctan x − x/2 + (1/2) arctan x + C. Puanlama: seçim 2, ilk adım 3, kesir ayırma 3, sonuç 2.
+> x²/(1 + x²) = 1 − 1/(1 + x²) dönüşümü integrali basitleştirir.
+
+? klasik
+∫ dx/(x² + 6x + 13) integralini hesaplayınız.
+= Kareye tamamla: (x + 3)² + 4 ⇒ (1/2) arctan((x + 3)/2) + C. Puanlama: kareye tamamlama 4, formül 4, sonuç 2.
+> Payda çarpanlara ayrılmıyorsa kareye tamamla ve arctan formülünü kullan.
+
+? klasik
+∫ tan²x sec²x dx ve ∫ tan²x dx integrallerini hesaplayınız.
+= Birincisi: u = tan x ⇒ tan³x/3 + C. İkincisi: tan²x = sec²x − 1 ⇒ tan x − x + C. Puanlama: her integral 5.
+> sec² çarpanı varsa u = tan x; yoksa tan² = sec² − 1 özdeşliği.
+
+## zor
+
+? klasik
+∫ e^x cos x dx integralini kısmi integrasyonla hesaplayınız.
+= I = ∫ eˣ cos x dx. u = eˣ, dv = cos x dx: I = eˣ sin x − ∫ eˣ sin x dx. J = ∫ eˣ sin x dx = −eˣ cos x + I. ⇒ I = eˣ sin x + eˣ cos x − I ⇒ I = eˣ(sin x + cos x)/2 + C. Puanlama: iki kısmi integrasyon 6, döngünün çözümü 4.
+> Döngüsel integralde iki adımda da aynı tür (üstel) u seçilmelidir.
+
+? klasik
+∫ x² e^(−x) dx integralini hesaplayınız.
+= u = x², dv = e^(−x) dx ⇒ −x² e^(−x) + ∫ 2x e^(−x) dx. ∫ 2x e^(−x) dx = −2x e^(−x) − 2e^(−x). Toplam: −e^(−x)(x² + 2x + 2) + C. Puanlama: ilk adım 4, ikinci adım 4, sonuç 2.
+> Polinomun derecesi kadar kısmi integrasyon gerekir.
+
+? klasik
+∫ √(4 − x²) dx integralini (belirsiz) trigonometrik değişken değiştirmeyle hesaplayınız.
+= x = 2 sin θ ⇒ dx = 2 cos θ dθ ⇒ ∫ 4 cos²θ dθ = 2θ + sin 2θ + C = 2θ + 2 sin θ cos θ + C. Geri dönüş: θ = arcsin(x/2), sin θ = x/2, cos θ = √(4 − x²)/2 ⇒ 2 arcsin(x/2) + (x/2)√(4 − x²) + C. Puanlama: dönüşüm 3, integral 3, geri dönüş 4.
+> θ'dan x'e dönerken dik üçgen çizmek kenarları bulmayı kolaylaştırır.
+
+? klasik
+∫ sin⁴x dx integralini hesaplayınız.
+= sin⁴x = [(1 − cos 2x)/2]² = (1 − 2 cos 2x + cos²2x)/4 = (1 − 2 cos 2x + (1 + cos 4x)/2)/4 = 3/8 − cos 2x/2 + cos 4x/8. ∫ = 3x/8 − sin 2x/4 + sin 4x/32 + C. Puanlama: ilk yarım açı 3, ikinci yarım açı 3, integral 4.
+> Yüksek çift kuvvetlerde yarım açı formülü tekrar tekrar uygulanır.
+
+? klasik
+∫ dx/(x²√(x² − 9)) (x > 3) integralini x = 3 sec θ dönüşümüyle hesaplayınız.
+= dx = 3 sec θ tan θ dθ, √(x² − 9) = 3 tan θ. ∫ 3 sec θ tan θ dθ/(9 sec²θ · 3 tan θ) = (1/9)∫ cos θ dθ = sin θ/9 + C. sec θ = x/3 ⇒ sin θ = √(x² − 9)/x ⇒ sonuç √(x² − 9)/(9x) + C. Puanlama: dönüşüm 3, sadeleştirme 3, integral 2, geri dönüş 2.
+> √(x² − a²) ⇒ x = a sec θ; sonuçta sin θ dik üçgenden bulunur.
