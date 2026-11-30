@@ -1,7 +1,7 @@
 import "server-only";
 import planlar from "./okulMufredatlari.json";
-import { tumDersler } from "./depo";
 import type { Ders } from "./tipler";
+import { sql } from "./db";
 
 /**
  * Üniversiteye özel ders planları.
@@ -28,36 +28,35 @@ export function planliUniversiteler(bolumId: string): string[] {
   return Object.values(PLANLAR).filter((p) => p.bolum === bolumId).map((p) => p.universite).sort((a, b) => a.localeCompare(b, "tr"));
 }
 
-export const yariyilSinif = (yy: number) => Math.ceil(yy / 2);
-export const yariyilDonem = (yy: number): "Güz" | "Bahar" => (yy % 2 === 1 ? "Güz" : "Bahar");
 
-export type OkulDersi = PlanDersi & { ders: Ders | null };
+/**
+ * Okul planından önerilen dersler (öğrenci henüz kendi seçimini yapmadıysa varsayılan liste).
+ * Okul planları her zaman güncel/doğru olmadığı için yalnızca öneridir; öğrenci "Derslerimi seç" ekranında düzeltir.
+ * Planı olmayan okulda: öğrencinin sınıfına kadar olan dersler.
+ */
+export function onerilenDersIdleri(profil: { universite: string; bolumId: string; sinif?: number }, bolumDersleri: Ders[]): string[] {
+  const p = okulPlani(profil.universite, profil.bolumId);
+  if (p) {
+    const okulda = new Set(p.dersler.map((d) => d.havuz).filter(Boolean));
+    const l = bolumDersleri.filter((d) => okulda.has(d.id)).map((d) => d.id);
+    if (l.length) return l;
+  }
+  return bolumDersleri.filter((d) => !profil.sinif || d.sinif <= profil.sinif).map((d) => d.id);
+}
 
-/** Öğrencinin okul planı, havuzdaki derslerle birlikte (plan yoksa null) */
-export async function ogrencininPlani(profil: { universite: string; bolumId: string }): Promise<{ plan: OkulPlani; dersler: OkulDersi[] } | null> {
-  const plan = okulPlani(profil.universite, profil.bolumId);
-  if (!plan) return null;
-  const havuz = new Map((await tumDersler()).map((d) => [d.id, d]));
-  return { plan, dersler: plan.dersler.map((d) => ({ ...d, ders: d.havuz ? havuz.get(d.havuz) ?? null : null })) };
+/** Öğrencinin kaydettiği ders seçimi (hiç seçim yapmadıysa null) */
+export async function dersSecimi(kullaniciId: string): Promise<string[] | null> {
+  const [r] = await sql()<{ dersler: string[] }[]>`select dersler from ders_secimleri where kullanici_id = ${kullaniciId}`.catch(() => []);
+  return r ? r.dersler : null;
 }
 
 /**
- * Öğrencinin göreceği havuz dersleri: okul planı varsa yalnızca plandaki derslere bağlı olanlar
- * (okulun kendi kodu ve adıyla), yoksa bölümün tüm dersleri. Kampüs kanalları, testler ve takvim bunu kullanır.
+ * Öğrencinin göreceği dersler: kendi seçtiği dersler; seçim yoksa okul planından önerilenler.
+ * Kampüs kanalları, testler, takvim ve not asistanı bunu kullanır. Yönetici bölümün tüm derslerini görür.
  */
-export async function ogrencininDersleri(profil: { universite: string; bolumId: string; rol?: string }, bolumDersleri: Ders[]): Promise<Ders[]> {
+export async function ogrencininDersleri(profil: { universite: string; bolumId: string; sinif?: number; rol?: string; id?: string }, bolumDersleri: Ders[]): Promise<Ders[]> {
   if (profil.rol === "admin") return bolumDersleri;
-  const p = okulPlani(profil.universite, profil.bolumId);
-  if (!p) return bolumDersleri;
-  const okulda = new Map<string, PlanDersi>();
-  for (const d of p.dersler) if (d.havuz && !okulda.has(d.havuz)) okulda.set(d.havuz, d);
-  return bolumDersleri
-    .filter((d) => okulda.has(d.id))
-    .map((d) => { const o = okulda.get(d.id)!; return { ...d, kod: o.kod, ad: o.ad, sinif: yariyilSinif(o.yy), donem: yariyilDonem(o.yy) }; })
-    .sort((a, b) => a.sinif - b.sinif || (a.donem === b.donem ? 0 : a.donem === "Güz" ? -1 : 1) || a.kod.localeCompare(b.kod));
-}
-
-/** Havuzdaki ders, öğrencinin okulunda hangi kod/adla okutuluyor? (ders sayfası başlığı için) */
-export function okuldakiAdi(profil: { universite: string; bolumId: string }, dersId: string): PlanDersi | null {
-  return okulPlani(profil.universite, profil.bolumId)?.dersler.find((d) => d.havuz === dersId) ?? null;
+  const secim = profil.id ? await dersSecimi(profil.id) : null;
+  const idler = new Set(secim ?? onerilenDersIdleri(profil, bolumDersleri));
+  return bolumDersleri.filter((d) => idler.has(d.id));
 }

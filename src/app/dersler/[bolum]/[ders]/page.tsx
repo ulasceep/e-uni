@@ -3,7 +3,6 @@ import Yol from "@/components/Yol";
 import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
 import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
-import { okuldakiAdi } from "@/lib/okulMufredati";
 import HaftaSecici from "./HaftaSecici";
 import IstekDugmesi from "@/components/IstekDugmesi";
 import { bolumIstekleri, istekAnahtari } from "@/lib/icerikIstek";
@@ -24,7 +23,6 @@ export default async function DersSayfasi({ params, searchParams }: P) {
   const [bolum, ders] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id)) notFound();
   // Öğrencinin okulunda bu dersin kodu ve adı (okul planı eklenmişse)
-  const okulda = adminMi(oturum) ? null : okuldakiAdi(oturum.profil, ders.id);
   const [mufredat, sayilar, istekler] = await Promise.all([mufredatGetir(ders.id), haftaSoruSayilari(ders.id), bolumIstekleri(bolum.id, oturum.kullaniciId)]);
   const istek = istekler.find((i) => i.anahtar === istekAnahtari({ tur: "ders", bolumId: bolum.id, dersId: ders.id, dersAdi: ders.ad }));
   const soruluHaftalar = aiHazirMi() || !mufredat ? null : mufredat.haftalar.map((h) => h.hafta).filter((h) => (sayilar.get(h) ?? 0) > 0);
@@ -34,13 +32,8 @@ export default async function DersSayfasi({ params, searchParams }: P) {
       <Yol parcalar={[{ ad: bolum.ad, href: `/dersler/${bolum.id}` }, { ad: ders.ad }]} />
       <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div>
-          {okulda ? (
-            <p className="text-sm font-semibold text-mavi-600">{okulda.kod} · {Math.ceil(okulda.yy / 2)}. Sınıf · {okulda.yy % 2 ? "Güz" : "Bahar"}{okulda.tur === "S" ? " · Seçmeli" : ""}</p>
-          ) : (
-            <p className="text-sm font-semibold text-mavi-600">{ders.kod} · {ders.sinif}. Sınıf · {ders.donem}</p>
-          )}
-          <h1 className="baslik text-3xl sm:text-4xl">{okulda?.ad ?? ders.ad}</h1>
-          {okulda && okulda.ad !== ders.ad && <p className="mt-1 text-sm text-slate-600">Bu dersin içerikleri “{ders.ad}” konularına göre hazırlanmıştır.</p>}
+          <p className="text-sm font-semibold text-mavi-600">{ders.sinif}. Sınıf · {ders.donem}</p>
+          <h1 className="baslik text-3xl sm:text-4xl">{ders.ad}</h1>
         </div>
         {mufredat && adminMi(oturum) && (
           <p className="text-xs text-slate-600">

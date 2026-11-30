@@ -5,6 +5,7 @@ Bu dosya her oturumda otomatik okunur.
 ## Proje
 - e-üni: üniversite öğrencileri için vize/final hazırlık sitesi. Next.js 15 (App Router) + Supabase + Vercel + PayTR + NVİ.
 - Canlı adres: https://www.euni.com.tr (Vercel). Açılış öncesi modda ziyaretçi "Çok yakında" görür; ekip `/onizleme` ile girer.
+- Dersler: her bölümün tek ders kataloğu (`src/lib/tohum.ts` + yönetimden eklenenler). Öğrenci kendi derslerini `/dersler/sec` ekranında seçer (`ders_secimleri`); okul planları (`okulMufredatlari.json`) yalnızca ilk öneri.
 - Veritabanı değişiklikleri: `supabase/migrations/` + kullanıcının Supabase SQL Editor'da elle çalıştırdığı `supabase/kurulum/NN-*.sql`.
 - Yerel test: `service postgresql start`, `node scripts/test/sahte-servisler.mjs` (sahte NVİ/Resend/Anthropic/PayTR), `npx next build && npx next start -p 3100`.
 

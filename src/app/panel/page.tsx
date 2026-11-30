@@ -9,6 +9,7 @@ import { SINAV_TURLERI, planOlustur } from "@/lib/calismaPlani";
 import { defterOzeti } from "@/lib/yanlisDefteri";
 import { trGun } from "@/lib/zaman";
 import YorumFormu from "@/components/yorum/YorumFormu";
+import { dersSecimi } from "@/lib/okulMufredati";
 import { kendiYorumum, kisaAd, YORUM_ICIN_SINAV } from "@/lib/yorumlar";
 
 export const dynamic = "force-dynamic";
@@ -17,7 +18,7 @@ export const metadata: Metadata = { title: "Ana sayfam · e-üni" };
 export default async function PanelSayfasi() {
   const oturum = await girisGerekli("/panel");
   const erisim = erisimVarMi(oturum);
-  const [sinavlar, dersler, bolum, analiz, plan, defter, yorum] = await Promise.all([
+  const [sinavlar, dersler, bolum, analiz, plan, defter, yorum, secim] = await Promise.all([
     kullaniciSinavlari(oturum.kullaniciId, 100),
     tumDersler(),
     oturum.profil ? bolumGetir(oturum.profil.bolumId) : undefined,
@@ -26,6 +27,7 @@ export default async function PanelSayfasi() {
     erisim ? planOlustur(oturum.kullaniciId).catch(() => null) : null,
     erisim ? defterOzeti(oturum.kullaniciId).catch(() => null) : null,
     kendiYorumum(oturum.kullaniciId),
+    oturum.profil && !adminMi(oturum) ? dersSecimi(oturum.kullaniciId) : null,
   ]);
   const siradaki = plan?.sinavlar[0];
   const dersAdi = new Map(dersler.map((d) => [d.id, d]));
@@ -44,6 +46,7 @@ export default async function PanelSayfasi() {
   const bolumHref = oturum.profil ? `/dersler/${oturum.profil.bolumId}` : "/dersler";
   const siradakiAdim: { ust: string; baslik: string; aciklama: string; href: string; dugme: string } =
     yarim ? { ust: "Yarım kalan sınav", baslik: `${dersAdi.get(yarim.dersId)?.ad ?? "Sınav"} · ${yarim.soruIdleri.length} soru`, aciklama: "Süre dolmadan kaldığın yerden devam et.", href: `/sinav/${yarim.id}`, dugme: "Sınava dön" }
+    : oturum.profil && !adminMi(oturum) && secim === null ? { ust: "Hoş geldin", baslik: "Derslerini seç", aciklama: "Bu dönem aldığın dersleri işaretle; testler, plan ve Kampüs sana göre gelsin.", href: "/dersler/sec", dugme: "Derslerimi seç" }
     : bugunGorev ? { ust: "Bugünün sıradaki görevi", baslik: bugunGorev.baslik, aciklama: `${bugunGorev.dersAdi} · ~${bugunGorev.sureDk} dk · ${bugunGorev.aciklama}`, href: bugunGorev.href, dugme: "Başla" }
     : !erisim && !adminMi(oturum) ? { ust: "Ücretsiz deneme", baslik: "Derslerinin 1. haftasını ücretsiz çalış", aciklama: "Konu anlatımını oku, haftanın testini çöz; beğenirsen üyeliğe geç.", href: bolumHref, dugme: "Derslerime git" }
     : plan && plan.sinavlar.length === 0 ? { ust: "Planını kuralım", baslik: "Sınav tarihlerini ekle", aciklama: "Vize ve finallerine göre her gün ne çalışacağını senin için planlayalım.", href: "/takvim", dugme: "Tarih ekle" }
