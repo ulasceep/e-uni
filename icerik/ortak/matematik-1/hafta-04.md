@@ -238,3 +238,99 @@ f fonksiyonu [a, b]'de sürekli ve f(a)·f(b) < 0 ise f'nin (a, b)'de tam olarak
 x⁵ + 2x − 1 = 0 denkleminin (0, 1) aralığında bir kökü olduğunu kanıtlayınız. Kullandığınız teoremin şartlarını açıkça belirtiniz.
 = f(x) = x⁵ + 2x − 1 polinom olduğundan tüm ℝ'de, dolayısıyla [0, 1]'de süreklidir. f(0) = −1 < 0 ve f(1) = 1 + 2 − 1 = 2 > 0. 0 sayısı f(0) ile f(1) arasındadır. Ara değer teoremine göre (0, 1)'de f(c) = 0 olacak şekilde en az bir c vardır. Puanlama: süreklilik gerekçesi 3, uç değerlerin hesabı 3, teoremin doğru uygulanması ve sonuç 4.
 > Kanıt sorularında iki şart açıkça yazılmalıdır: kapalı aralıkta süreklilik ve uç değerlerin zıt işaretli olması.
+
+## kolay
+
+? klasik
+f(x) = 2x − 1 (x < 3) ve f(x) = x + 2 (x ≥ 3) fonksiyonu için sağdan ve soldan limitleri hesaplayınız; lim (x → 3) f(x) var mıdır?
+= Soldan: lim (x → 3⁻) (2x − 1) = 5. Sağdan: lim (x → 3⁺) (x + 2) = 5. Eşit olduklarından limit vardır ve 5'tir. Puanlama: soldan 3, sağdan 3, sonuç 4.
+> İki taraflı limit, tek taraflı limitler eşit olduğunda vardır.
+
+? klasik
+lim (x → 0) |x|/x limitinin var olup olmadığını tek taraflı limitlerle gösteriniz.
+= x > 0: |x|/x = 1 ⇒ sağdan limit 1. x < 0: |x|/x = −1 ⇒ soldan limit −1. Farklı olduklarından limit yoktur. Puanlama: sağdan 3, soldan 3, sonuç 4.
+> Mutlak değerin içi sıfır olan noktada iki taraf mutlaka ayrı incelenir.
+
+? klasik
+lim (x → ∞) (4x³ − x + 2)/(2x³ + 5x²) limitini hesaplayınız.
+= Pay ve paydayı x³'e böl: (4 − 1/x² + 2/x³)/(2 + 5/x) → 4/2 = 2. Puanlama: bölme 4, limitler 3, sonuç 3.
+> Dereceler eşitse sonsuzdaki limit baş katsayıların oranıdır.
+
+? klasik
+f(x) = (x + 1)/(x − 2) fonksiyonunun düşey ve yatay asimptotlarını bulunuz.
+= x = 2'de payda 0, pay 3 ≠ 0 ⇒ düşey asimptot x = 2. x → ±∞ iken f → 1 ⇒ yatay asimptot y = 1. Puanlama: düşey 5, yatay 5.
+> Düşey asimptot paydanın sıfırları (pay sıfır değilken), yatay asimptot sonsuzdaki limittir.
+
+? klasik
+lim (x → 2⁻) 1/(x − 2) ve lim (x → 2⁺) 1/(x − 2) limitlerini bulunuz.
+= x < 2 için x − 2 küçük negatif ⇒ −∞. x > 2 için küçük pozitif ⇒ +∞. Puanlama: her taraf 4, işaret gerekçesi 2.
+> Sayı/0 durumunda işaret, paydanın o taraftaki işaretinden belirlenir.
+
+? klasik
+Bir fonksiyonun x = a'da sürekli olması için gereken üç şartı yazınız ve f(x) = x² + 1'in x = 2'de sürekli olduğunu gösteriniz.
+= Şartlar: (1) f(a) tanımlı, (2) lim (x → a) f(x) var, (3) lim = f(a). f(2) = 5; polinom olduğundan lim (x → 2) f(x) = 5; ikisi eşit ⇒ süreklidir. Puanlama: üç şart 6, örnek 4.
+> Süreklilik tanımının üç parçası da sınavda ayrı ayrı yazılmalıdır.
+
+## orta
+
+? klasik
+f(x) = kx² (x ≤ 2) ve f(x) = 3x + 2 (x > 2) fonksiyonunun her yerde sürekli olması için k ne olmalıdır?
+= x = 2'de: soldan ve f(2) = 4k, sağdan 3 · 2 + 2 = 8 ⇒ 4k = 8 ⇒ k = 2. Diğer noktalarda polinom parçalar zaten süreklidir. Puanlama: sınır noktası koşulu 5, çözüm 3, diğer noktalar gerekçesi 2.
+> Parçalı fonksiyonda süreklilik yalnızca parçaların birleştiği noktalarda kontrol edilir.
+
+? klasik
+lim (x → ∞) (√(x² + 3x) − x) limitini hesaplayınız.
+= Eşlenik: 3x/(√(x² + 3x) + x) = 3/(√(1 + 3/x) + 1) → 3/2. Puanlama: eşlenik 4, x'e bölme 4, sonuç 2.
+> ∞ − ∞ köklü belirsizliklerde eşlenikle çarpmak ifadeyi ∞/∞ türüne çevirir.
+
+? klasik
+f(x) = (x² − 4)/(x − 2) (x ≠ 2), f(2) = 3 fonksiyonu x = 2'de sürekli midir? Değilse süreksizliğin türünü belirtiniz ve f(2)'yi nasıl tanımlamak gerektiğini söyleyiniz.
+= lim (x → 2) (x + 2) = 4 ≠ f(2) = 3 ⇒ sürekli değil. Limit var ama fonksiyon değerine eşit değil ⇒ kaldırılabilir süreksizlik. f(2) = 4 tanımlanırsa sürekli olur. Puanlama: limit 3, sonuç 3, tür 2, düzeltme 2.
+> Kaldırılabilir süreksizlik, fonksiyon değeri yeniden tanımlanarak giderilebilir.
+
+? klasik
+f(x) = (2x² + x − 1)/(x + 3) fonksiyonunun eğik asimptotunu bulunuz.
+= Polinom bölmesi: 2x² + x − 1 = (x + 3)(2x − 5) + 14 ⇒ f(x) = 2x − 5 + 14/(x + 3). x → ±∞ iken son terim 0 ⇒ eğik asimptot y = 2x − 5. Puanlama: bölme 6, asimptot 4.
+> Pay derecesi paydanınkinden tam bir fazlaysa eğik asimptot vardır.
+
+? klasik
+x³ − 3x + 1 = 0 denkleminin (1, 2) aralığında bir kökü olduğunu ara değer teoremiyle gösteriniz.
+= f(x) = x³ − 3x + 1 polinom ⇒ [1, 2]'de sürekli. f(1) = −1 < 0, f(2) = 8 − 6 + 1 = 3 > 0. ADT'ye göre (1, 2)'de f(c) = 0 olan c vardır. Puanlama: süreklilik 3, uç değerler 4, sonuç 3.
+> İşaret değişimi ve kapalı aralıkta süreklilik birlikte kök varlığını garanti eder.
+
+? klasik
+lim (x → −∞) (3x + 1)/√(x² + 4) limitini hesaplayınız.
+= x < 0 ⇒ √(x² + 4) = |x|√(1 + 4/x²) = −x√(1 + 4/x²). Oran (3x + 1)/(−x√(1 + 4/x²)) = (3 + 1/x)/(−√(1 + 4/x²)) → −3. Puanlama: |x| = −x gözlemi 5, sadeleştirme 3, sonuç 2.
+> x → −∞ iken kökten x çıkarılırken işaret değişir.
+
+## zor
+
+? klasik
+f(x) = (x² − x − 2)/|x − 2| fonksiyonu için x = 2'deki sağdan ve soldan limitleri bulunuz; süreksizliğin türünü belirtiniz.
+= Pay (x − 2)(x + 1). x > 2: |x − 2| = x − 2 ⇒ f = x + 1 → 3. x < 2: |x − 2| = −(x − 2) ⇒ f = −(x + 1) → −3. Tek taraflı limitler sonlu ama farklı ⇒ sıçrama süreksizliği. Puanlama: çarpanlar 2, sağdan 3, soldan 3, tür 2.
+> Mutlak değer ve sadeleşen çarpan birlikteyse sıçrama süreksizliği oluşur.
+
+? klasik
+f(x) = (ax + b) (x < 1), f(1) = 3, f(x) = (x² + bx + a) (x > 1) fonksiyonunun x = 1'de sürekli olması için a ve b'yi bulunuz.
+= Soldan: a + b = 3. Sağdan: 1 + b + a = 3 ⇒ a + b = 2. İki koşul çelişir (3 ≠ 2) ⇒ hiçbir a, b için sürekli olamaz. Puanlama: soldan koşul 3, sağdan koşul 3, çelişkinin fark edilmesi ve sonuç 4.
+> Her parametre sorusunun çözümü olmak zorunda değildir; çelişki de geçerli bir sonuçtur.
+
+? klasik
+f(x) = x/(x² − 1) fonksiyonunun tüm asimptotlarını bulunuz ve x = 1 civarındaki tek taraflı limitlerin işaretlerini belirleyiniz.
+= Payda (x − 1)(x + 1) ⇒ x = ±1'de pay sıfır değil ⇒ düşey asimptotlar x = 1 ve x = −1. Pay derecesi küçük ⇒ yatay asimptot y = 0. x → 1⁺: pay ≈ 1 > 0, payda küçük pozitif ⇒ +∞; x → 1⁻: payda küçük negatif ⇒ −∞. Puanlama: düşey asimptotlar 3, yatay 2, tek taraflı limitler 5.
+> İşaret analizi, grafiğin asimptot yakınındaki davranışını çizmek için gereklidir.
+
+? klasik
+cos x = x denkleminin [0, 1] aralığında bir çözümü olduğunu gösteriniz.
+= g(x) = cos x − x süreklidir (sürekli fonksiyonların farkı). g(0) = 1 > 0, g(1) = cos 1 − 1 < 0 (cos 1 < 1). ADT'ye göre (0, 1)'de g(c) = 0, yani cos c = c olan c vardır. Puanlama: yardımcı fonksiyon 3, süreklilik 2, işaretler 3, sonuç 2.
+> Denklemi f(x) = 0 biçimine getirmek ADT'yi uygulanabilir kılar.
+
+? klasik
+lim (x → ∞) (√(4x² + x) − 2x) ve lim (x → −∞) (√(4x² + x) + 2x) limitlerini hesaplayınız.
+= x → ∞: eşlenik ⇒ x/(√(4x² + x) + 2x) = 1/(√(4 + 1/x) + 2) → 1/4. x → −∞: eşlenik ⇒ (4x² + x − 4x²)/(√(4x² + x) − 2x) = x/(−x√(4 + 1/x) − 2x) = 1/(−√(4 + 1/x) − 2) → −1/4. Puanlama: her limit 5.
+> Negatif sonsuzda √(x²) = −x olduğu için paydada iki terim aynı işaretli toplanır.
+
+? klasik
+f(x) = 1/(1 + e^(1/x)) fonksiyonu için x = 0'daki sağdan ve soldan limitleri bulunuz ve süreksizliğin türünü belirleyiniz.
+= x → 0⁺: 1/x → +∞, e^(1/x) → ∞ ⇒ f → 0. x → 0⁻: 1/x → −∞, e^(1/x) → 0 ⇒ f → 1. Tek taraflı limitler sonlu ve farklı ⇒ sıçrama süreksizliği. Puanlama: sağdan 4, soldan 4, tür 2.
+> e^(1/x) ifadesi sıfırın iki yanında çok farklı davrandığı için tek taraflı limitler mutlaka ayrı incelenir.
