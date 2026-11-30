@@ -1,0 +1,245 @@
+# 6. Hafta: Zincir Kuralı ve Kapalı Türev
+
+## kolay
+
+? coktan
+f(x) = (2x + 1)³ fonksiyonunun türevi nedir?
+- 3(2x + 1)²
+* 6(2x + 1)²
+- 2(2x + 1)³
+- 3(2x + 1)
+- 6(2x + 1)³
+> Zincir kuralı: 3(2x + 1)² · (2x + 1)′ = 3(2x + 1)² · 2 = 6(2x + 1)².
+
+? coktan
+(sin 5x)′ aşağıdakilerden hangisidir?
+- cos 5x
+* 5 cos 5x
+- −5 cos 5x
+- 5 sin 5x
+- cos x
+> Dıştakinin türevi cos 5x, içtekinin türevi 5. Çarpım 5 cos 5x.
+
+? coktan
+y = e^(4x) ise y′ nedir?
+- e^(4x)
+- 4x e^(4x − 1)
+* 4e^(4x)
+- e^(4x)/4
+- 4e^x
+> (e^u)′ = e^u · u′ = e^(4x) · 4.
+
+? coktan
+y = ln(x² + 1) ise y′ nedir?
+- 1/(x² + 1)
+* 2x/(x² + 1)
+- 2x
+- 2x ln(x² + 1)
+- x/(x² + 1)
+> (ln u)′ = u′/u = 2x/(x² + 1).
+
+? coktan
+x² + y² = 25 çemberi için dy/dx nedir?
+- x/y
+* −x/y
+- −y/x
+- 2x
+- y/x
+> Kapalı türev: 2x + 2y y′ = 0 ⇒ y′ = −x/y.
+
+? coktan
+(arctan x)′ aşağıdakilerden hangisidir?
+- 1/√(1 − x²)
+* 1/(1 + x²)
+- −1/(1 + x²)
+- sec² x
+- 1/(1 − x²)
+> Ters trigonometrik türev formülü: (arctan x)′ = 1/(1 + x²).
+
+? coktan
+f(x) = x⁴ ise f″(x) nedir?
+- 4x³
+* 12x²
+- 24x
+- 12x³
+- 4x²
+> f′ = 4x³, f″ = 12x².
+
+? dy
+(cos 3x)′ = −3 sin 3x'tir.
+= doğru
+> Dıştakinin türevi −sin 3x, içtekinin türevi 3. Çarpım −3 sin 3x.
+
+? dy
+x³ + y³ = 6 denkleminde kapalı türev alırken y³ teriminin türevi 3y²'dir.
+= yanlış
+> y, x'in fonksiyonu olduğundan zincir kuralı uygulanır: (y³)′ = 3y² · y′. y′ çarpanı unutulmamalıdır.
+
+? dy
+(eˣ)⁽¹⁰⁰⁾ = eˣ'tir.
+= doğru
+> eˣ'in türevi kendisidir; kaç kez türev alınırsa alınsın sonuç eˣ'tir.
+
+## orta
+
+? coktan
+y = √(1 + x³) ise y′ nedir?
+- 1/(2√(1 + x³))
+* 3x²/(2√(1 + x³))
+- 3x²√(1 + x³)
+- 3x²/√(1 + x³)
+- x³/(2√(1 + x³))
+> (√u)′ = u′/(2√u), u = 1 + x³, u′ = 3x².
+
+? coktan
+y = sin²(3x) ise y′ nedir?
+- 2 sin 3x
+- 6 sin 3x
+* 6 sin 3x cos 3x
+- 2 sin 3x cos 3x
+- 3 cos² 3x
+> Üç katman: kare → sinüs → 3x. 2 sin 3x · cos 3x · 3 = 6 sin 3x cos 3x (= 3 sin 6x).
+
+? coktan
+xy + y² = 7 denklemi için dy/dx nedir?
+- −y/(2y)
+* −y/(x + 2y)
+- y/(x + 2y)
+- −x/(x + 2y)
+- −(x + y)/(2y)
+> Türev: (y + x y′) + 2y y′ = 0 ⇒ y′(x + 2y) = −y ⇒ y′ = −y/(x + 2y).
+
+? coktan
+x² + y² = 25 çemberine (3, 4) noktasında çizilen teğetin eğimi nedir?
+- 3/4
+* −3/4
+- −4/3
+- 4/3
+- −1
+> y′ = −x/y = −3/4.
+
+? coktan
+y = ln(cos x) ise y′ nedir?
+- 1/cos x
+- sin x/cos x
+* −tan x
+- tan x
+- −cot x
+> (ln u)′ = u′/u = (−sin x)/cos x = −tan x.
+
+? coktan
+f(x) = x³ + x ise (f⁻¹)′(2) kaçtır?
+- 1/2
+* 1/4
+- 4
+- 1/13
+- 13
+> f(a) = 2 ⇒ a³ + a = 2 ⇒ a = 1. f′(x) = 3x² + 1 ⇒ f′(1) = 4. (f⁻¹)′(2) = 1/f′(1) = 1/4.
+
+? coktan
+y = 2ˣ ise y′ nedir?
+- x · 2ˣ⁻¹
+* 2ˣ ln 2
+- 2ˣ
+- 2ˣ / ln 2
+- 2ˣ⁺¹
+> 2ˣ = e^(x ln 2) ⇒ türev e^(x ln 2) · ln 2 = 2ˣ ln 2.
+
+? coktan
+(arcsin 2x)′ aşağıdakilerden hangisidir?
+- 1/√(1 − 4x²)
+* 2/√(1 − 4x²)
+- 2/√(1 − x²)
+- 2/(1 + 4x²)
+- −2/√(1 − 4x²)
+> (arcsin u)′ = u′/√(1 − u²), u = 2x ⇒ 2/√(1 − 4x²).
+
+? dy
+(sin x)⁽²⁷⁾ = −cos x'tir.
+= doğru
+> sin x'in türevleri dört adımda bir tekrar eder. 27 = 4·6 + 3 ⇒ üçüncü türevle aynı: −cos x.
+
+? klasik
+x³ + xy + y³ = 3 eğrisine (1, 1) noktasında çizilen teğet doğrusunun denklemini bulunuz.
+= Önce nokta eğri üzerinde mi: 1 + 1 + 1 = 3 ✓. Kapalı türev: 3x² + (y + x y′) + 3y² y′ = 0 ⇒ y′ = −(3x² + y)/(x + 3y²). (1, 1)'de y′ = −(3 + 1)/(1 + 3) = −1. Teğet: y − 1 = −1(x − 1) ⇒ y = −x + 2. Puanlama: kapalı türev 4 (xy için çarpım kuralı dahil), eğim 3, doğru denklemi 3.
+> xy teriminde çarpım kuralı (y + x y′) kullanılmalıdır; ardından y′ içeren terimler bir tarafta toplanır.
+
+## zor
+
+? coktan
+y = xˣ (x > 0) ise y′ nedir?
+- x · xˣ⁻¹
+- xˣ ln x
+* xˣ (ln x + 1)
+- xˣ⁻¹ (x + ln x)
+- ln x + 1
+> Logaritmik türev: ln y = x ln x ⇒ y′/y = ln x + 1 ⇒ y′ = xˣ(ln x + 1).
+
+? coktan
+y = sin(cos(x²)) ise y′ nedir?
+* −2x sin(x²) cos(cos(x²))
+- 2x sin(x²) cos(cos(x²))
+- cos(cos(x²))
+- −sin(x²) cos(cos(x²))
+- −2x cos(x²) sin(cos(x²))
+> Üç katman: cos(cos x²) · (−sin x²) · 2x = −2x sin(x²) cos(cos(x²)).
+
+? coktan
+x² + y² = 25 için y″ (ikinci türev) aşağıdakilerden hangisidir?
+- −1/y
+- −x/y²
+* −25/y³
+- 25/y³
+- −(x + y)/y²
+> y′ = −x/y. y″ = −(y − x y′)/y² = −(y + x²/y)/y² = −(x² + y²)/y³ = −25/y³.
+
+? coktan
+f(x) = e^(2x) için f⁽ⁿ⁾(0) aşağıdakilerden hangisidir?
+- 2
+- n
+* 2ⁿ
+- 2n
+- n!
+> Her türev 2 ile çarpar: f⁽ⁿ⁾(x) = 2ⁿ e^(2x) ⇒ f⁽ⁿ⁾(0) = 2ⁿ.
+
+? coktan
+f(x) = (x² + 1)/(x − 1)² fonksiyonu için logaritmik türevle f′(x)/f(x) nedir?
+* 2x/(x² + 1) − 2/(x − 1)
+- 2x/(x² + 1) + 2/(x − 1)
+- 2x/(x² + 1) − 1/(x − 1)
+- (2x − 2)/(x² + 1)
+- 2x/[(x² + 1)(x − 1)]
+> ln f = ln(x² + 1) − 2 ln(x − 1) ⇒ f′/f = 2x/(x² + 1) − 2/(x − 1).
+
+? coktan
+g(x) = f(3x²) ve f′(12) = 5 ise g′(2) kaçtır?
+- 5
+- 30
+* 60
+- 12
+- 120
+> Zincir kuralı: g′(x) = f′(3x²) · 6x ⇒ g′(2) = f′(12) · 12 = 5 · 12 = 60.
+
+? coktan
+eʸ = x + y denklemiyle tanımlı eğri için dy/dx aşağıdakilerden hangisidir?
+- eʸ
+* 1/(eʸ − 1)
+- 1/eʸ
+- (1 + y)/eʸ
+- eʸ − 1
+> Türev: eʸ y′ = 1 + y′ ⇒ y′(eʸ − 1) = 1 ⇒ y′ = 1/(eʸ − 1).
+
+? dy
+f(x) = arctan x + arctan(1/x) fonksiyonunun türevi (x > 0) sıfırdır.
+= doğru
+> (arctan(1/x))′ = [1/(1 + 1/x²)] · (−1/x²) = −1/(x² + 1). Toplam türev 1/(1 + x²) − 1/(1 + x²) = 0. (Gerçekten x > 0'da toplam π/2'dir.)
+
+? klasik
+y = (sin x)^x (0 < x < π) fonksiyonunun türevini logaritmik türev yöntemiyle bulunuz.
+= ln y = x ln(sin x). Kapalı türev: y′/y = ln(sin x) + x · (cos x/sin x) = ln(sin x) + x cot x. Buradan y′ = (sin x)^x [ln(sin x) + x cot x]. Puanlama: ln alma 2, çarpım kuralı 3, ln(sin x)'in türevi (zincir kuralı) 3, son ifade 2.
+> Değişken hem tabanda hem üste ise ne kuvvet kuralı ne de üstel kural tek başına işe yarar; logaritma alınmalıdır.
+
+? klasik
+f(x) = x⁵ + 2x + 1 fonksiyonunun tersi g = f⁻¹ olmak üzere g′(4) değerini bulunuz. f'nin tersinin var olduğunu kısaca gerekçelendiriniz.
+= f′(x) = 5x⁴ + 2 > 0 olduğundan f her yerde artandır, dolayısıyla birebirdir ve tersi vardır. g(4) = a ⇔ f(a) = 4 ⇒ a⁵ + 2a + 1 = 4 ⇒ a = 1 (1 + 2 + 1 = 4). g′(4) = 1/f′(1) = 1/(5 + 2) = 1/7. Puanlama: tersin varlığı 2, g(4) = 1'in bulunması 3, formülün uygulanması 3, sonuç 2.
+> Ters fonksiyonun türevinde en kritik adım, f(a) = x denklemini sağlayan a'yı bulmaktır; formül f′(a)'yı ister, f′(x)'i değil.
