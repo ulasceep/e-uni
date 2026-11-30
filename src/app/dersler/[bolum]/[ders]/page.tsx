@@ -30,7 +30,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
   const soruluHaftalar = aiHazirMi() || !mufredat ? null : mufredat.haftalar.map((h) => h.hafta).filter((h) => (sayilar.get(h) ?? 0) > 0);
 
   return (
-    <div className="kapsayici py-12">
+    <div className="kapsayici pb-12 pt-6 sm:pt-12">
       <Yol parcalar={[{ ad: bolum.ad, href: `/dersler/${bolum.id}` }, { ad: ders.ad }]} />
       <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div>
@@ -39,10 +39,10 @@ export default async function DersSayfasi({ params, searchParams }: P) {
           ) : (
             <p className="text-sm font-semibold text-mavi-600">{ders.kod} · {ders.sinif}. Sınıf · {ders.donem}</p>
           )}
-          <h1 className="baslik text-4xl">{okulda?.ad ?? ders.ad}</h1>
+          <h1 className="baslik text-3xl sm:text-4xl">{okulda?.ad ?? ders.ad}</h1>
           {okulda && okulda.ad !== ders.ad && <p className="mt-1 text-sm text-slate-600">Bu dersin içerikleri “{ders.ad}” konularına göre hazırlanmıştır.</p>}
         </div>
-        {mufredat && (
+        {mufredat && adminMi(oturum) && (
           <p className="text-xs text-slate-600">
             {mufredat.kaynak === "ai" ? "AI ile oluşturuldu" : mufredat.kaynak === "editor" ? "Editör tarafından hazırlandı" : "Örnek müfredat"} · {new Date(mufredat.olusturulma).toLocaleDateString("tr-TR")}
           </p>

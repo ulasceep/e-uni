@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
 import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
-import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
 import { bolumIstekleri, DURUM_ADI, istekAnahtari } from "@/lib/icerikIstek";
 import IstekDugmesi from "@/components/IstekDugmesi";
 import DersIstekFormu from "@/components/DersIstekFormu";
@@ -34,6 +33,10 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   const plandakiAnahtarlar = new Set((okul?.dersler ?? []).map((d) => istekAnahtari({ tur: "ders", bolumId: bolum.id, dersAdi: d.ad })));
   const yazilanIstekler = istekler.filter((i) => i.tur === "ders" && !i.dersId && !plandakiAnahtarlar.has(i.anahtar));
 
+  // İçeriği hazır dersler: uzun dönem listesinde aranmasın diye en üstte kısayol olarak gösterilir
+  const hazirDersler = (okul ? okul.dersler.flatMap((d) => (d.ders ? [d.ders] : [])) : dersler)
+    .filter((d, i, l) => hazir.has(d.id) && l.findIndex((x) => x.id === d.id) === i);
+
   const gruplar = new Map<string, typeof dersler>();
   for (const d of okul ? [] : dersler) {
     const anahtar = `${d.sinif}. Sınıf · ${d.donem}`;
@@ -41,14 +44,13 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   }
 
   return (
-    <div className="kapsayici py-12">
-      <AltMenu ogeler={DERS_MENUSU} aktif="/dersler" />
+    <div className="kapsayici pb-12 pt-6 sm:pt-12">
       {adminMi(oturum) && <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }]} />}
       <p className="mt-3 text-sm font-semibold text-mavi-600">{bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
-      <h1 className="baslik text-4xl">{bolum.ad}</h1>
+      <h1 className="baslik text-3xl sm:text-4xl">{bolum.ad}</h1>
       {!erisimVarMi(oturum) && dersler.length > 0 && (
         <p className="mt-4 max-w-2xl rounded-2xl bg-nane/60 px-4 py-3 text-sm text-slate-700">
-          🎁 <b>Ücretsiz deneme:</b> her dersin {UCRETSIZ_HAFTA}. haftasının konu anlatımını oku ve testlerini çöz. Tüm haftalar, örnek vize-final ve yanlış defteri için <a href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</a>.
+          🎁 Her dersin <b>{UCRETSIZ_HAFTA}. haftası ücretsiz.</b> Tüm haftalar için <a href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</a>.
         </p>
       )}
 
@@ -65,9 +67,23 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
 
       {okul && (
         <p className="mt-2 text-sm text-slate-600">
-          <b className="text-slate-800">{okul.plan.universite}</b> ders planı{okul.plan.plan ? ` (${okul.plan.plan})` : ""} ·{" "}
-          <a href={okul.plan.kaynak} target="_blank" rel="noopener noreferrer" className="font-semibold text-mavi-700 underline">okulun resmi ders planı</a>
+          <b className="text-slate-800">{okul.plan.universite}</b> ders planına göre ·{" "}
+          <a href={okul.plan.kaynak} target="_blank" rel="noopener noreferrer" title={okul.plan.plan ?? undefined} className="font-semibold text-mavi-700 underline">resmi plan ↗</a>
         </p>
+      )}
+      {hazirDersler.length > 0 && (
+        <section className="mt-6" aria-labelledby="hazir-baslik">
+          <h2 id="hazir-baslik" className="text-sm font-bold text-slate-600">Çalışmaya hazır dersler</h2>
+          <ul className="mt-2 flex gap-2 overflow-x-auto pb-1">
+            {hazirDersler.map((d) => (
+              <li key={d.id} className="shrink-0">
+                <Link href={`/dersler/${bolum.id}/${d.id}`} className="flex items-center gap-2 rounded-2xl bg-dugme px-4 py-2.5 font-bold text-white shadow-kabarik transition hover:bg-dugme-koyu">
+                  {d.ad} <span aria-hidden>→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
       {okul && [...new Set(okul.dersler.map((d) => d.yy))].sort((a, b) => a - b).map((yy) => {
         const zorunlu = okul.dersler.filter((d) => d.yy === yy && d.tur === "Z");

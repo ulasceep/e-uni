@@ -59,22 +59,33 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, sorul
           const vize = h.hafta <= 7;
           return (
             <li key={h.hafta} id={`hafta-${h.hafta}`} className={`kart scroll-mt-24 p-0 transition ${isaretli ? "border-mavi-300 ring-2 ring-mavi-200" : ""}`}>
-              <div className="flex items-center gap-4 p-4">
-                <input
-                  type="checkbox"
-                  checked={isaretli}
-                  disabled={kilitli(h.hafta)}
-                  title={kilitli(h.hafta) ? "Üyelikle açılır" : undefined}
-                  onChange={() => degistir(h.hafta)}
-                  aria-label={`${h.hafta}. haftayı sınav kapsamına ekle`}
-                  className="h-5 w-5 shrink-0 accent-mavi-500"
-                />
-                <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-2xl text-sm font-extrabold ${vize ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>
-                  {h.hafta}
-                </span>
-                <button onClick={() => ac(h.hafta)} aria-expanded={acik === h.hafta} className="flex flex-1 items-center justify-between gap-2 text-left">
-                  <span className="font-semibold">{h.baslik}{ucretsizHafta === h.hafta ? <span className="etiket ml-2 bg-nane align-middle text-nane-koyu">Ücretsiz</span> : kilitli(h.hafta) ? <span className="etiket ml-2 bg-mavi-50 align-middle text-slate-500">🔒 Üyelikle</span> : null}{h.notVar ? <span className="etiket ml-2 bg-nane align-middle text-nane-koyu">📖 not</span> : null}{h.videolar?.length ? <span className="etiket ml-2 bg-seftali align-middle text-seftali-koyu">▶ video</span> : null}{soruluHaftalar && !soruluHaftalar.includes(h.hafta) ? <span className="etiket ml-2 bg-mavi-50 align-middle font-semibold text-slate-500">Sorular yakında</span> : null}</span>
-                  <span className="text-slate-600" aria-hidden>{acik === h.hafta ? "−" : "+"}</span>
+              <div className="flex items-center gap-3 p-3 sm:gap-4 sm:p-4">
+                {!kilitli(h.hafta) && ucretsizHafta === null && (
+                  <input
+                    type="checkbox"
+                    checked={isaretli}
+                    onChange={() => degistir(h.hafta)}
+                    aria-label={`${h.hafta}. haftayı sınav kapsamına ekle`}
+                    className="h-5 w-5 shrink-0 accent-mavi-500"
+                  />
+                )}
+                <button onClick={() => ac(h.hafta)} aria-expanded={acik === h.hafta} className="flex min-w-0 flex-1 items-center gap-3 text-left sm:gap-4">
+                  <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-2xl text-sm font-extrabold ${kilitli(h.hafta) ? "bg-mavi-50 text-slate-500" : vize ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>
+                    {h.hafta}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className={`block font-semibold leading-snug ${kilitli(h.hafta) ? "text-slate-600" : ""}`}>
+                      {h.baslik}
+                      {ucretsizHafta === h.hafta && <span className="etiket ml-2 bg-nane align-middle text-nane-koyu">Ücretsiz</span>}
+                    </span>
+                    {(h.notVar || (h.videolar?.length ?? 0) > 0) && (
+                      <span className="mt-0.5 block text-xs font-semibold text-slate-500">
+                        {[h.notVar && "📖 Ders notu", h.videolar?.length && "▶ Video"].filter(Boolean).join(" · ")}
+                      </span>
+                    )}
+                  </span>
+                  <span className="shrink-0 text-slate-500" aria-hidden>{kilitli(h.hafta) ? "🔒" : acik === h.hafta ? "−" : "+"}</span>
+                  {kilitli(h.hafta) && <span className="sr-only">(üyelikle açılır)</span>}
                 </button>
               </div>
               {acik === h.hafta && (
@@ -89,8 +100,10 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, sorul
                     <Link href={`${dersHref}/hafta/${h.hafta}`} className={`${h.notVar ? "btn-ana" : "btn-cerceve"} px-5 py-2 text-sm`}>
                       📖 {h.notVar ? "Ders notunu oku" : "Konu sayfası"}
                     </Link>
-                    {(!soruluHaftalar || soruluHaftalar.includes(h.hafta)) && (
+                    {!soruluHaftalar || soruluHaftalar.includes(h.hafta) ? (
                       <Link href={`/testler?ders=${dersId}&haftalar=${h.hafta}&zorluk=kolay`} className="btn-cerceve px-5 py-2 text-sm">✎ Bu haftanın testi</Link>
+                    ) : (
+                      <span className="self-center text-xs text-slate-500">Bu haftanın soruları hazırlanıyor.</span>
                     )}
                   </div>
                   )}
@@ -112,14 +125,25 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, sorul
         })}
       </ol>
 
-      <aside className="lg:sticky lg:top-24 lg:self-start">
+      <aside className={`lg:sticky lg:top-24 lg:self-start ${ucretsizHafta !== null ? "order-first lg:order-none" : ""}`}>
+        {ucretsizHafta !== null ? (
+          // Ücretsiz deneme: seçim yok, tek adım
+          <div className="kart">
+            <p className="baslik text-lg">🎁 Ücretsiz deneme</p>
+            <p className="mt-1 text-sm text-slate-600">{ucretsizHafta}. haftanın konu anlatımı ve testi açık.</p>
+            <div className="mt-4 flex flex-col gap-2">
+              <Link href={`${dersHref}/hafta/${ucretsizHafta}`} className="btn-cerceve">📖 Konuyu oku</Link>
+              {(!soruluHaftalar || soruluHaftalar.includes(ucretsizHafta)) && (
+                <Link href={`/testler?ders=${dersId}&haftalar=${ucretsizHafta}&zorluk=kolay`} className="btn-ana">✎ Testi çöz</Link>
+              )}
+            </div>
+            <p className="mt-4 text-xs text-slate-600">Tüm haftalar, örnek vize-final ve yanlış defteri: <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link></p>
+          </div>
+        ) : (
         <div className="kart">
           <p className="baslik text-lg">Sınav kapsamı</p>
-          <p className="mt-1 text-sm text-slate-600">Hocanın açıkladığı haftaları işaretle.</p>
-          {ucretsizHafta !== null && (
-            <p className="mt-3 rounded-2xl bg-nane/60 px-3 py-2 text-xs text-slate-700">🎁 Ücretsiz denemedesin: {ucretsizHafta}. haftanın konu anlatımı ve testleri açık. Tüm haftalar için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>.</p>
-          )}
-          <div className={`mt-4 flex flex-wrap gap-2 ${ucretsizHafta !== null ? "hidden" : ""}`}>
+          <p className="mt-1 text-sm text-slate-600">Hocanın açıkladığı haftaları işaretle, testini oluştur.</p>
+          <div className="mt-4 flex flex-wrap gap-2">
             {hazirSecimler.map((s) => (
               <button key={s.ad} onClick={() => setSecili(new Set(s.haftalar))} className="rounded-full bg-mavi-50 px-3 py-1.5 text-xs font-bold text-mavi-700 hover:bg-mavi-100">
                 {s.ad}
@@ -135,18 +159,13 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, sorul
             <b>{secili.size}</b> hafta seçili{secili.size > 0 && <span className="text-slate-600"> ({sorgu})</span>}
           </p>
           <div className="mt-4 flex flex-col gap-2">
-            {secili.size === 0 ? (
-              <>
-                <button type="button" disabled className="btn-ana">Test oluştur</button>
-              </>
-            ) : (
-              <>
-                <Link href={`/testler?ders=${dersId}&haftalar=${sorgu}`} className="btn-ana">Test oluştur</Link>
-              </>
-            )}
+            {secili.size === 0
+              ? <button type="button" disabled className="btn-ana">Test oluştur</button>
+              : <Link href={`/testler?ders=${dersId}&haftalar=${sorgu}`} className="btn-ana">Test oluştur</Link>}
           </div>
           <Link href="/takvim" className="mt-4 block text-center text-sm font-bold text-mavi-600 hover:underline">🗓️ Sınav tarihini takvime ekle</Link>
         </div>
+        )}
       </aside>
     </div>
   );

@@ -8,10 +8,6 @@ export const ASISTAN_MENUSU: AltMenuOgesi[] = [
   { href: "/yanlislar", ad: "Yanlışlarım", ikon: "✎" },
   { href: "/asistan/notlar", ad: "Not asistanı", ikon: "📄" },
 ];
-export const DERS_MENUSU: AltMenuOgesi[] = [
-  { href: "/dersler", ad: "Derslerim", ikon: "📚" },
-  { href: "/notlar", ad: "Konu anlatımları", ikon: "📝" },
-];
 
 /** Bölüm içi sekme çubuğu (sunucuda çizilir; etkin sekmeyi sayfa bildirir) */
 export default function AltMenu({ ogeler, aktif }: { ogeler: AltMenuOgesi[]; aktif: string }) {
