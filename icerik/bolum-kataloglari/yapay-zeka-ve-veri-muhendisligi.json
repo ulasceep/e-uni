@@ -1,46 +1,49 @@
 {
  "bolum": "yapay-zeka-ve-veri-muhendisligi",
- "okulSayisi": 1,
+ "okulSayisi": 2,
  "kaynaklar": [
   {
    "universite": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
    "program": "Mühendislik ve Doğa Bilimleri Fakültesi - Yapay Zeka ve Veri Mühendisliği Bölümü / Yapay Zeka ve Veri Mühendisliği",
    "kaynak": "https://ubys.gibtu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Yıldız Teknik Üniversitesi",
+   "program": "Yapay Zeka ve Veri Mühendisliği (İngilizce)",
+   "kaynak": "https://obs.yildiz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1072"
   }
  ],
  "dersler": [
   {
    "ortak": "fizik-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "matematik-1",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "matematik-2",
-   "okul": 1
+   "okul": 2
   },
   {
    "ortak": "lineer-cebir",
+   "okul": 2
+  },
+  {
+   "ortak": "ataturk-ilkeleri-1",
    "okul": 1
   },
   {
-   "id": "yapay-zeka-ve-veri-muhendisligi-yapay-zeka-ve-veri-muhendisligine-giris",
-   "ad": "Yapay Zeka ve Veri Mühendisliğine Giriş",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "YZV1101"
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 1
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-bilgisayar-programlama-1",
-   "ad": "Algoritma ve Programlama I",
+   "ad": "Programlamaya Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 1,
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Algoritma tanımı, problem çözme metotları ve akış diyagramları",
@@ -58,14 +61,48 @@
     "Kalıtım ve çokbiçimlilik",
     "Öğrenci proje sunumları"
    ],
+   "kod": "YZV1101"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-yapay-zeka-ve-veri-muhendisligine-giris",
+   "ad": "Yapay Zeka ve Veri Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
    "kod": "YZV1102"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-yapay-zekanin-temelleri",
+   "ad": "Yapay Zekanın Temelleri",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ders tanıtımı Yapay Zekânın Temelleri",
+    "Veri",
+    "Makine Öğrenmesi",
+    "Makine Öğrenmesi",
+    "Derin Öğrenme",
+    "Derin Öğrenme",
+    "Robotik Süreç Otomasyonu (RPA)",
+    "Doğal Dil İşleme (NLP)",
+    "Fiziksel Robotlar",
+    "Yapay Zekâ (AI) Uygulamaları",
+    "Yapay Zekâ (AI) `nın Geleceği",
+    "Proje Sunumları",
+    "Proje Sunumları"
+   ],
+   "kod": "YZV1103"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 1,
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Elektrik Yükleri ve Coulomb Yasası",
@@ -90,7 +127,7 @@
    "ad": "Ayrık Matematik",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 1,
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Ayrık matematiğe giriş",
@@ -109,6 +146,31 @@
     "İki taraflı grafiklerde eşleşmeler"
    ],
    "kod": "YZV1202"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-veri-bilimine-giris",
+   "ad": "Veri Bilimine Giriş",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Veri nedir, biriken farklı veri tipleri nelerdir, biriken veriler niçin ve nasıl kullanılmalıdır",
+    "Veri madenciliği nedir, aşamaları nedir, veri nasıl temsil edilir",
+    "Eksik verilerin tamamlanması, örnek algoritmalar",
+    "Veri indirgeme nedir, örnek algoritmaların incelenmesi",
+    "Veri küpü nedir, niçin kullanılır",
+    "Birliktelik kurallarının keşfi algoritmalarının öğrenilmesi",
+    "Apriori algoritması uygulamaları",
+    "Web madenciliği algoritmaları",
+    "Page rank, hits algoritmaları uygulamaları",
+    "FP-growth FP-tree algoritmaları uygulamaları",
+    "Kümeleme algoritmaları",
+    "Kümeleme algoritmaları uygulamaları",
+    "Metin madenciliği ve algoritmaları",
+    "Metin madenciliği uygulamaları"
+   ],
+   "kod": "YZV1203"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-bilgisayar-programlama-2",
@@ -133,32 +195,82 @@
     "C Programlama Dili İle Kullanıcı Arayüzü İşlemleri",
     "Karakter Dizini İşleme Uygulamaları ve Matematiksel Fonksiyonlar"
    ],
-   "kod": "YZV1203"
+   "kod": "YZV1204"
   },
   {
-   "id": "yapay-zeka-ve-veri-muhendisligi-veri-bilimine-giris",
-   "ad": "Veri Bilimine Giriş",
-   "sinif": 2,
-   "donem": "Güz",
+   "id": "yapay-zeka-ve-veri-muhendisligi-ileri-programlama",
+   "ad": "İleri Programlama",
+   "sinif": 1,
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Veri nedir, biriken farklı veri tipleri nelerdir, biriken veriler niçin ve nasıl kullanılmalıdır",
-    "Veri madenciliği nedir, aşamaları nedir, veri nasıl temsil edilir",
-    "Eksik verilerin tamamlanması, örnek algoritmalar",
-    "Veri indirgeme nedir, örnek algoritmaların incelenmesi",
-    "Veri küpü nedir, niçin kullanılır",
-    "Birliktelik kurallarının keşfi algoritmalarının öğrenilmesi",
-    "Apriori algoritması uygulamaları",
-    "Web madenciliği algoritmaları",
-    "Page rank, hits algoritmaları uygulamaları",
-    "FP-growth FP-tree algoritmaları uygulamaları",
-    "Kümeleme algoritmaları",
-    "Kümeleme algoritmaları uygulamaları",
-    "Metin madenciliği ve algoritmaları",
-    "Metin madenciliği uygulamaları"
+    "Giriş",
+    "C# uygulamalarına giriş",
+    "C# class ve nesne yapıları",
+    "C# Kontrol Deyimleri I",
+    "C# Kontrol Deyimleri II",
+    "Metotlar",
+    "Diziler",
+    "Dizi Metot İlişkisi",
+    "LİNQ giriş",
+    "LINQ Sorgulama Örnekleri",
+    "Nesneye Yönelik Programla",
+    "Class ve Nesneye Ayrıntılı bakış",
+    "Hata Analizi",
+    "Uygulama Örnekleri"
+   ],
+   "kod": "YZV1205"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-olasilik-ve-istatistik",
+   "ad": "Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kümeler, Kombinatorik Metotlar, Binom Katsayıları",
+    "Örneklem Uzayı, Olay, Bir Olayın Olasılığı, Bazı Olasılık Kuralları",
+    "Koşullu Olasılık, Bağımsız Olaylar, Bayes Teoremi",
+    "Rassal Değişkenler, Kesikli Olasılık Dağılımı",
+    "Sürekli Rassal Değişkenler",
+    "Ortak Dağılımlar",
+    "Marjinal ve Koşullu Dağılımlar",
+    "Bir Rassal Değişkenin Matematiksel Beklentisi, Momentler",
+    "Chebyshev Teoremi, Moment Üreten Fonksiyonlar",
+    "Çarpım Momentleri, Koşullu Beklenti",
+    "Kesikli Düzgün Dağılım, Bernolli Dağılımı, Binom Dağılımı",
+    "Negatif Binom ve Geometrik Dağılımlar, Hipergeometrik Dağılım",
+    "Poisson Dağılımı, Düzgün Dağılım",
+    "Normal Dağılım, Binom Dağılımına Normal Yaklaşım, Poisson Dağılımına Normal Yaklaşım"
    ],
    "kod": "YZV2101"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-veri-yapilari",
+   "ad": "Veri Yapıları",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ders Tanıtımı Bilgilendirme Soru-Cevap",
+    "Programlama dili temel kavramları",
+    "Programlama dili veri türleri",
+    "Programlama dili karar ve döngü yapıları",
+    "Programlama dili Diziler, Matrisler ve Pointerlar",
+    "Programlama dili kütüphane dosyaları",
+    "Programlama dili Dosyalama işlemleri",
+    "Tek Yönlü Doğrusal ve Dairesel bağlı listeler",
+    "Çift Yönlü Doğrusal ve Dairesel bağlı listeler",
+    "Yığın Kavramı",
+    "Kuyruk Kavramı",
+    "İkili Ağaç Kavramı",
+    "Sıralama Algoritmaları",
+    "Arama Algoritmaları"
+   ],
+   "kod": "YZV2102"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-mantiksal-devre-tasarimi",
@@ -167,8 +279,23 @@
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "YZV2102"
+   "konuBasliklari": [
+    "Sayısal sistemlere giriş, dijital ve analog sistemler arasındaki farklar",
+    "Boole cebiri ve mantıksal işlemler, temel mantık kapıları (AND, OR, NOT)",
+    "NAND, NOR, XOR ve XNOR mantık kapıları, devre tasarımında kullanımları",
+    "Karnaugh haritaları, sadeleştirme yöntemleri, minimum ifade bulma",
+    "Kombinasyonel devreler, toplama ve çıkartma devreleri (Adder, Subtractor)",
+    "Kodlayıcılar (Encoder) ve Kod çözücüler (Decoder) tasarımı, kullanım alanları",
+    "Kodlayıcılar (Encoder) ve Kod çözücüler (Decoder) tasarımı, kullanım alanları",
+    "MUX (Multiplexer) ve DEMUX (Demultiplexer) devrelerinin işleyişi, uygulamaları",
+    "Flip-flop'lar: SR, D, JK, T flip-flop'lar, temel çalışma prensipleri",
+    "Senkron ve asenkron devreler, ardışıl devrelerin temel bileşenleri, sayıcılar (Counter) tasarımı",
+    "Durum makineleri (Finite State Machines - FSM), durum diyagramları, Moore ve Mealy makineleri",
+    "Devre tasarımı uygulamaları, sayısal devrelerde kullanılan donanım tanımlama dilleri (VHDL/Verilog)",
+    "Senkron devrelerin tasarımı, zaman diyagramları ve mantıksal devre simülasyonları",
+    "Gerçek dünya projeleri, kombinasyonel ve ardışıl devreler ile ilgili uygulamalar"
+   ],
+   "kod": "YZV2103"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-diferansiyel-denklemler",
@@ -193,57 +320,7 @@
     "Laplace Dönüşümü",
     "Kısmi diferansiyel denklemlere giriş"
    ],
-   "kod": "YZV2103"
-  },
-  {
-   "id": "yapay-zeka-ve-veri-muhendisligi-olasilik-ve-istatistik",
-   "ad": "Olasılık ve İstatistik",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kümeler, Kombinatorik Metotlar, Binom Katsayıları",
-    "Örneklem Uzayı, Olay, Bir Olayın Olasılığı, Bazı Olasılık Kuralları",
-    "Koşullu Olasılık, Bağımsız Olaylar, Bayes Teoremi",
-    "Rassal Değişkenler, Kesikli Olasılık Dağılımı",
-    "Sürekli Rassal Değişkenler",
-    "Ortak Dağılımlar",
-    "Marjinal ve Koşullu Dağılımlar",
-    "Bir Rassal Değişkenin Matematiksel Beklentisi, Momentler",
-    "Chebyshev Teoremi, Moment Üreten Fonksiyonlar",
-    "Çarpım Momentleri, Koşullu Beklenti",
-    "Kesikli Düzgün Dağılım, Bernolli Dağılımı, Binom Dağılımı",
-    "Negatif Binom ve Geometrik Dağılımlar, Hipergeometrik Dağılım",
-    "Poisson Dağılımı, Düzgün Dağılım",
-    "Normal Dağılım, Binom Dağılımına Normal Yaklaşım, Poisson Dağılımına Normal Yaklaşım"
-   ],
    "kod": "YZV2104"
-  },
-  {
-   "id": "yapay-zeka-ve-veri-muhendisligi-veri-yapilari",
-   "ad": "Veri Yapıları",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Ders Tanıtımı Bilgilendirme Soru-Cevap",
-    "Programlama dili temel kavramları",
-    "Programlama dili veri türleri",
-    "Programlama dili karar ve döngü yapıları",
-    "Programlama dili Diziler, Matrisler ve Pointerlar",
-    "Programlama dili kütüphane dosyaları",
-    "Programlama dili Dosyalama işlemleri",
-    "Tek Yönlü Doğrusal ve Dairesel bağlı listeler",
-    "Çift Yönlü Doğrusal ve Dairesel bağlı listeler",
-    "Yığın Kavramı",
-    "Kuyruk Kavramı",
-    "İkili Ağaç Kavramı",
-    "Sıralama Algoritmaları",
-    "Arama Algoritmaları"
-   ],
-   "kod": "YZV2105"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-temel-elektronik",
@@ -252,33 +329,193 @@
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Öz yarıiletkenleri, Katkılı yarı iletkenler",
+    "PN Jonksiyonu, Ters Kırılma",
+    "İdeal Diyot, Diyot olarak PN jonksiyonu",
+    "Büyük İşaret ve Küçük İşaret Analizi, Yarım Dalga ve Tam Dalga Doğrultucular",
+    "Gerilim Regülasyonu, Sınırlayıcı Devreler, Gerilim Katlayıcılar",
+    "Bipolar Tranzistörlerin Yapısı, Bipolar Tranzistörlerin Aktif Modda Çalışması",
+    "Bipolar Tranzistörün Doyma modunda çalışması, PNP Tranzistör",
+    "Bipolar Kuvvetlendiricilere Genel Bakış",
+    "BJT Çalışma noktası analizi ve Tasarımı",
+    "MOSFET'in Yapısı, Çalışması",
+    "MOS elemanlara ilişkin modeller",
+    "İşlemsel Kuvvetlendirici genel kavramlar",
+    "OPAMP tabanlı devreler Evirmeyen kuvvetlendirici Eviren Kuvvetlendirici",
+    "İntegral ve türev alıcı devreler, Gerilim toplayıcı"
+   ],
+   "kod": "YZV2105"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-yazilim-muhendisliginin-ilkeleri",
+   "ad": "Yazılım Mühendisliğinin İlkeleri",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [],
    "kod": "YZV2106"
   },
   {
-   "id": "yapay-zeka-ve-veri-muhendisligi-veritabani-yonetim-sistemleri",
-   "ad": "Veri Tabanı Yönetim Sistemleri",
+   "id": "yapay-zeka-ve-veri-muhendisligi-lojik-ve-mikroislemciler",
+   "ad": "Lojik ve Mikroişlemciler",
    "sinif": 2,
-   "donem": "Bahar",
+   "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "YZV2107"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-algoritma-analizi",
+   "ad": "Algoritma Analizi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Veritabanlarına giriş",
-    "Veri Tabanının Özellikleri ve SQL sorgulama dili tanıtımı",
-    "Örnek Veri tabanı Kurulumu Oracle Xe",
-    "Temel SQL sorgusu yazma",
-    "Örnek İnsan Kaynakları veri tabloları tanıtımı",
-    "SQL sorgularında Alias ve where şart ifadesi yazma",
-    "SQL sorgularında fonksiyon kullanımı",
-    "SQL sorgulamada tablo birleştirme (Join)",
-    "Gruplama fonksiyonları ve SQL uygulamaları",
-    "Alt Sorguların (iç içe sorgu) tanıtımı ve uygulaması",
-    "Birden çok SQL komut ifadesini (WHERE, JOIN; GRUOP BY, HAVING, ORDER BY )birlikte kullanma",
-    "Yeni özgün tablo oluşturma, veri ekleme/silme/düzelte",
-    "SQL Sorgulamada pekiştirici örnekler",
-    "Örnek kurumsal veri tabloları ve SQL sorgu ihtiyaçları"
+    "Algoritmalar ve teorik altyapı",
+    "Verimlilik, analiz ve büyüme hızı",
+    "Özyineleme I: yineleme bağıntıları",
+    "Özyineleme II: yineleme çözüm yöntemleri",
+    "Böl ve yönet I: temel yaklaşım",
+    "Böl ve yönet II: örnek algoritmalar ve analiz",
+    "Dinamik programlama I: alt problemler",
+    "Dinamik programlama II: çözüm geliştirme",
+    "Açgözlü yaklaşım ve doğruluk",
+    "Çizge algoritmaları I: gösterim ve dolaşma",
+    "Çizge algoritmaları II: yol ve ağaç problemleri",
+    "NP teorisi: P, NP ve NP-tamlık",
+    "Proje sunumları",
+    "Genel tekrar"
    ],
    "kod": "YZV2201"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Analiz",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Hata analizi, lineer denklem çözümleri",
+    "Basit Bir Nokta İterasyon Yöntemi",
+    "Aralığı ikiye bölme yöntemi",
+    "Newton-Raphson Yöntemi",
+    "Regula-Falsi Yöntemi",
+    "Matrisler, Kramer Yöntemi",
+    "Gauss Eliminasyon, Gauss Jordan Yöntemleri",
+    "Jacobi, Gauss-Siedel Yöntemleri",
+    "Newton ve Bir nokta İterasyon Yöntemleri",
+    "Çok değişkenli denklem çözümlerinde diğer yöntemler",
+    "İki değişkenli fonksiyonların türevleri",
+    "Sayısal integral",
+    "Sayısal Türev",
+    "Diferansiyel denklemlerin sayısal çözümü"
+   ],
+   "kod": "YZV2202"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-sinyaller-ve-sistemler",
+   "ad": "Sinyaller ve Sistemler",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sayısal sinyal ve sistemlere genel bakış",
+    "Örneklemenin frekans ve zaman gösterimi",
+    "Sürekli ve ayrık zaman sinyal temsilleri",
+    "Doğrusal zamanla değişmeyen sistemler",
+    "Sürekli ve Ayrık Zamanlı Sistemlerin özellikleri",
+    "Konvolüsyon toplamı",
+    "Farksal ve Türevsel eşitliklerle LTI (Doğrusal Zamanla Değişmeyen) sistemlerin tanımlanması",
+    "Periyodik Sinyallerin Fourier Seri Temsilleri",
+    "Sürekli Zaman Fourier Dönüşümü",
+    "Ayrık Zaman Fourier Transformu",
+    "Sinyal ve Sistemlerin Frekans Karakterizasyonu",
+    "Örnekleme Teoremi",
+    "Z-Dönüşümü",
+    "Hızlı fourier dönüşümü, Dijital Filtre Tasarımı"
+   ],
+   "kod": "YZV2203"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-veri-madenciligi",
+   "ad": "Veri Madenciliği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Veri Madenciliğine Giriş",
+    "Veri Madenciliği Kavramları ve Veri Ön işleme Teknikleri",
+    "Veri İndirgeme ve Veri Ayrıklaştırma-I",
+    "Veri İndirgeme ve Veri Ayrıklaştırma-II",
+    "Eğiticili Öğrenme, Karar Ağaçları ve Kuralları",
+    "Sınıflamada İstatistiksel Metodlar, Naïve Bayes Sınıflayıcı, Sınıflayıcıların Değerlendirilmesi",
+    "Eğiticisiz Öğrenme, K-Means Kümeleme, Hierarşik Kümeleme",
+    "Birliktelik Kuralları, Market Sepeti Analizi, Apriori Algoritmesı, Öneri Sistemleri",
+    "Veri Ambarları ve OLAP Teknolojileri, Çok boyutlu veri modelinde OLAP işlemleri",
+    "Web Madenciliği, Sayfa Sıralama(Page Ranking) Algoritmaları",
+    "Yapay Sinir Ağlarını Kullanarak Sınıflama",
+    "Sosyal Ağ Analizi",
+    "Veri Madenciliği Uygulamaları",
+    "Proje Sunumları"
+   ],
+   "kod": "YZV2204"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-makine-ogrenmesi",
+   "ad": "Makine Öğrenmesi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş ve Temel Kavramlar",
+    "Python ve Veri Bilimi Kütüphaneleri",
+    "Doğrusal Regresyon",
+    "Lojistik Regresyon ve Sınıflandırma Problemleri",
+    "K-En Yakın Komşu (K-NN) Algoritması",
+    "Destek Vektör Makineleri (SVM)",
+    "Naive Bayes ve Olasılık Temelli Modeller",
+    "Karar Ağaçları ve Ansambl Yöntemleri",
+    "Kümelendirme (Clustering) ve K-Means Algoritması",
+    "PCA ve Boyut Azaltma Teknikleri",
+    "Yapay Sinir Ağlarına Giriş",
+    "Derin Öğrenme ve Keras/TensorFlow Uygulamaları",
+    "Pekiştirmeli Öğrenme ve Q-Öğrenme",
+    "Proje Sunumları ve Genel Tekrar"
+   ],
+   "kod": "YZV2205"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş sağlığı ve güvenliği kavramı",
+    "İş sağlığı ve güvenliğinin tarihsel gelişimi ve önemi",
+    "İş sağlığı ve güvenliğine genel bakış",
+    "İş sağlığı ve güvenliği kültürü",
+    "Türkiye'de ve Dünyada iş sağlığı ve güvenliği",
+    "İş sağlığı ve güvenliği hukuku",
+    "Ulusal ve uluslararası kuruluşlar ve sözleşmeler",
+    "İş sağlığı ve güvenliği yönetim sistemleri",
+    "İş sağlığı ve güvenliği hizmetleri",
+    "Yangın",
+    "İlkyardım",
+    "Ergonomi",
+    "Acil durum planları",
+    "Sağlık gözetimi ve meslek hastalıkları"
+   ],
+   "kod": "YZV2206"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-mikroislemciler",
@@ -303,32 +540,7 @@
     "Eklentiler: Paralel ve seri haberleşme, örnekler",
     "Kesiciler"
    ],
-   "kod": "YZV2202"
-  },
-  {
-   "id": "yapay-zeka-ve-veri-muhendisligi-algoritma-analizi",
-   "ad": "Algoritma Analizi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Algoritmalar ve teorik altyapı",
-    "Verimlilik, analiz ve büyüme hızı",
-    "Özyineleme I: yineleme bağıntıları",
-    "Özyineleme II: yineleme çözüm yöntemleri",
-    "Böl ve yönet I: temel yaklaşım",
-    "Böl ve yönet II: örnek algoritmalar ve analiz",
-    "Dinamik programlama I: alt problemler",
-    "Dinamik programlama II: çözüm geliştirme",
-    "Açgözlü yaklaşım ve doğruluk",
-    "Çizge algoritmaları I: gösterim ve dolaşma",
-    "Çizge algoritmaları II: yol ve ağaç problemleri",
-    "NP teorisi: P, NP ve NP-tamlık",
-    "Proje sunumları",
-    "Genel tekrar"
-   ],
-   "kod": "YZV2203"
+   "kod": "YZV2207"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-optimizasyon-teknikleri",
@@ -353,124 +565,74 @@
     "Proje Sunumları - II",
     "Proje Sunumları - III"
    ],
-   "kod": "YZV2204"
+   "kod": "YZV2208"
   },
   {
-   "id": "yapay-zeka-ve-veri-muhendisligi-sayisal-analiz",
-   "ad": "Sayısal Analiz",
+   "id": "yapay-zeka-ve-veri-muhendisligi-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Hata analizi, lineer denklem çözümleri",
-    "Basit Bir Nokta İterasyon Yöntemi",
-    "Aralığı ikiye bölme yöntemi",
-    "Newton-Raphson Yöntemi",
-    "Regula-Falsi Yöntemi",
-    "Matrisler, Kramer Yöntemi",
-    "Gauss Eliminasyon, Gauss Jordan Yöntemleri",
-    "Jacobi, Gauss-Siedel Yöntemleri",
-    "Newton ve Bir nokta İterasyon Yöntemleri",
-    "Çok değişkenli denklem çözümlerinde diğer yöntemler",
-    "İki değişkenli fonksiyonların türevleri",
-    "Sayısal integral",
-    "Sayısal Türev",
-    "Diferansiyel denklemlerin sayısal çözümü"
+    "Psikososyal Risk Etmenleri",
+    "Fiziksel Risk Etmenleri",
+    "Biyolojik Risk Etmenleri",
+    "Kimyasal Risk Etmenleri",
+    "Yüksekte Çalışmalarda İş Sağlığı ve Güvenliği",
+    "İnşaat İşyerlerinde İş Sağlığı ve Güvenliği",
+    "İşyeri Bina ve Eklentileri",
+    "Bakım Onarım İşlerinde İş Sağlığı ve Güvenliği",
+    "Kapalı Alanlarda Çalışmalarda İş Sağlığı ve Güvenliği",
+    "Basınçlı Kaplarla Çalışmalarda İş Sağlığı ve Güvenliği",
+    "Elle kaldırma ve taşıma işlerinde iş ağlığı ve güvenliği",
+    "Havalandırma ve İklimlendirme Prensipleri",
+    "Kaldırma Araçlarında İş Sağlığı ve Güvenliği",
+    "Genel tekrar ve değerlendirme"
    ],
-   "kod": "YZV2205"
+   "kod": "YZV2209"
   },
   {
-   "id": "yapay-zeka-ve-veri-muhendisligi-buyuk-veri-sistemleri",
-   "ad": "Büyük Veri Sistemleri",
+   "id": "yapay-zeka-ve-veri-muhendisligi-yapay-zeka-ve-etik",
+   "ad": "Yapay Zeka ve Etik",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "YZV2206"
+   "kod": "YZV2210"
   },
   {
-   "id": "yapay-zeka-ve-veri-muhendisligi-sinyaller-ve-sistemler",
-   "ad": "Sinyaller ve Sistemler",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Sayısal sinyal ve sistemlere genel bakış",
-    "Örneklemenin frekans ve zaman gösterimi",
-    "Sürekli ve ayrık zaman sinyal temsilleri",
-    "Doğrusal zamanla değişmeyen sistemler",
-    "Sürekli ve Ayrık Zamanlı Sistemlerin özellikleri",
-    "Konvolüsyon toplamı",
-    "Farksal ve Türevsel eşitliklerle LTI (Doğrusal Zamanla Değişmeyen) sistemlerin tanımlanması",
-    "Periyodik Sinyallerin Fourier Seri Temsilleri",
-    "Sürekli Zaman Fourier Dönüşümü",
-    "Ayrık Zaman Fourier Transformu",
-    "Sinyal ve Sistemlerin Frekans Karakterizasyonu",
-    "Örnekleme Teoremi",
-    "Z-Dönüşümü",
-    "Hızlı fourier dönüşümü, Dijital Filtre Tasarımı"
-   ],
-   "kod": "YZV2207"
-  },
-  {
-   "id": "yapay-zeka-ve-veri-muhendisligi-veri-madenciligi",
-   "ad": "Veri Madenciliği",
+   "id": "yapay-zeka-ve-veri-muhendisligi-veritabani-yonetim-sistemleri",
+   "ad": "Veritabanı Sistemleri",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
+   "okul": 2,
+   "zorunluOrani": 0.5,
    "konuBasliklari": [
-    "Veri Madenciliğine Giriş",
-    "Veri Madenciliği Kavramları ve Veri Ön işleme Teknikleri",
-    "Veri İndirgeme ve Veri Ayrıklaştırma-I",
-    "Veri İndirgeme ve Veri Ayrıklaştırma-II",
-    "Eğiticili Öğrenme, Karar Ağaçları ve Kuralları",
-    "Sınıflamada İstatistiksel Metodlar, Naïve Bayes Sınıflayıcı, Sınıflayıcıların Değerlendirilmesi",
-    "Eğiticisiz Öğrenme, K-Means Kümeleme, Hierarşik Kümeleme",
-    "Birliktelik Kuralları, Market Sepeti Analizi, Apriori Algoritmesı, Öneri Sistemleri",
-    "Veri Ambarları ve OLAP Teknolojileri, Çok boyutlu veri modelinde OLAP işlemleri",
-    "Web Madenciliği, Sayfa Sıralama(Page Ranking) Algoritmaları",
-    "Yapay Sinir Ağlarını Kullanarak Sınıflama",
-    "Sosyal Ağ Analizi",
-    "Veri Madenciliği Uygulamaları",
-    "Proje Sunumları"
+    "Veritabanlarına giriş",
+    "Veri Tabanının Özellikleri ve SQL sorgulama dili tanıtımı",
+    "Örnek Veri tabanı Kurulumu Oracle Xe",
+    "Temel SQL sorgusu yazma",
+    "Örnek İnsan Kaynakları veri tabloları tanıtımı",
+    "SQL sorgularında Alias ve where şart ifadesi yazma",
+    "SQL sorgularında fonksiyon kullanımı",
+    "SQL sorgulamada tablo birleştirme (Join)",
+    "Gruplama fonksiyonları ve SQL uygulamaları",
+    "Alt Sorguların (iç içe sorgu) tanıtımı ve uygulaması",
+    "Birden çok SQL komut ifadesini (WHERE, JOIN; GRUOP BY, HAVING, ORDER BY )birlikte kullanma",
+    "Yeni özgün tablo oluşturma, veri ekleme/silme/düzelte",
+    "SQL Sorgulamada pekiştirici örnekler",
+    "Örnek kurumsal veri tabloları ve SQL sorgu ihtiyaçları"
    ],
    "kod": "YZV3101"
-  },
-  {
-   "id": "yapay-zeka-ve-veri-muhendisligi-makine-ogrenmesi",
-   "ad": "Makine Öğrenmesi",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş ve Temel Kavramlar",
-    "Python ve Veri Bilimi Kütüphaneleri",
-    "Doğrusal Regresyon",
-    "Lojistik Regresyon ve Sınıflandırma Problemleri",
-    "K-En Yakın Komşu (K-NN) Algoritması",
-    "Destek Vektör Makineleri (SVM)",
-    "Naive Bayes ve Olasılık Temelli Modeller",
-    "Karar Ağaçları ve Ansambl Yöntemleri",
-    "Kümelendirme (Clustering) ve K-Means Algoritması",
-    "PCA ve Boyut Azaltma Teknikleri",
-    "Yapay Sinir Ağlarına Giriş",
-    "Derin Öğrenme ve Keras/TensorFlow Uygulamaları",
-    "Pekiştirmeli Öğrenme ve Q-Öğrenme",
-    "Proje Sunumları ve Genel Tekrar"
-   ],
-   "kod": "YZV3102"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-dogal-dil-isleme",
    "ad": "Doğal Dil İşleme",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 1,
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "NLP’ye Giriş & NLP Pipeline",
@@ -488,7 +650,7 @@
     "Agent / MCP Tabanlı NLP Sistemleri",
     "End-to-End Modern NLP Sistemleri (Proje)"
    ],
-   "kod": "YZV3103"
+   "kod": "YZV3102"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-gomulu-sistemler",
@@ -513,14 +675,74 @@
     "Gömülü Çevre Birimler ve programlanması (CAN, USB, ETHERNET)",
     "Uygulamalar"
    ],
+   "kod": "YZV3103"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-turkce-1",
+   "ad": "Türkçe",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dil nedir? Dilin Özellikleri Nelerdir? Dillerin Doğuşu Dil-Duygu- Düşünce Bağlantısı",
+    "Kültür Nedir? Dil - Kültür İlişkisi Dilin Kültür ve Millet Varlığındaki Yeri",
+    "Yerüzündeki Diller Türkçenin Dünya Dilleri arasındaki Yeri Yapı ve Köken Bakımından Diller",
+    "Türk Dilinin Gelişmesi ve Tarihi Devirleri (Türkçenin Yaşı, Lehçe ve Ağızlar",
+    "Türk Dilinin Gelişmesi ve Tarihi Devirleri (İlk Türkçe Dönemi, Eski Türkçe Dönemi)",
+    "Türk Dilinin Gelişmesi ve Tarihi Devirleri (Orta Türkçe, Yeni Türkçe Dönemi)",
+    "Türkçenin Ses Bilgisi (Türkçenin Ses Özellikleri)",
+    "Türkçenin Ses Bilgisi (Türkçede Ses Olayları)",
+    "Türkçenin Şekil Bilgisi (Türkçede Ekler)",
+    "Türkçenin Şekil Bilgisi (Kelime Türleri)",
+    "Türkçenin Cümle Bilgisi (Kelime Grupları)",
+    "Türkçenin Cümle Bilgisi (Cümlenin Ögeleri)",
+    "Türkçenin Cümle Bilgisi (Cümle Türleri)",
+    "Uygulama Çalışması"
+   ],
    "kod": "YZV3104"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-derin-ogrenmeye-giris",
+   "ad": "Derin Öğrenmeye Giriş",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tanışma ve Dersin Kapsamına Giriş",
+    "Yapay Zekanın Tarihi ve Geleceği",
+    "Colab ve Python ile Programlamaya Hızlı Giriş",
+    "Sinir Ağları: Tarihsel Bir Giriş (I)",
+    "Sinir Ağları: Tarihsel Bir Giriş (II) / Proje Tanıtımı",
+    "Sinir Ağlarında Öğrenme",
+    "Sinir Ağları ile Regresyon",
+    "Sinir Ağları ile Sınıflandırma / Aşırı ve Yetersiz Öğrenme",
+    "Derin Öğrenme İçin Literatür Tarama",
+    "Yapay Sinir Ağlarının Sınırlılıkları ve Evrişimli Sinir Ağları (CNN)",
+    "Derin Öğrenmenin Sınırlılıkları ve Modern Mimarilerin Evrimi",
+    "Proje İlerleme Gözden Geçirme, Geribildirim ve Dönemin Toparlanması",
+    "Dönemin Özetlenmesi",
+    "Proje Sunumları"
+   ],
+   "kod": "YZV3105"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-buyuk-veri-sistemleri",
+   "ad": "Büyük Veri Sistemleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "YZV3201"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-bilgisayarla-goru",
    "ad": "Bilgisayarla Görü",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 1,
+   "okul": 2,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Bilgisayar görmesine giriş",
@@ -537,7 +759,7 @@
     "Örnek uygulamalar",
     "Tekrar"
    ],
-   "kod": "YZV3201"
+   "kod": "YZV3202"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-derin-ogrenme",
@@ -549,7 +771,7 @@
    "konuBasliklari": [
     "Yapay zeka, makine öğrenmesi ve derin öğrenmeye genel bakış",
     "Matematiksel temeller, Gradient descent algoritmaları, kayıp fonksiyonları, backpropagation",
-    "Python ile tensör işlemleri, Keras derin öğrenme kütüphanesi",
+    "Python ile tensor işlemleri, Keras derin öğrenme kütüphanesi",
     "Çok etiketli (multi label) sınıflandırma, Regresyon",
     "Veri önişleme, aşırı uydurmanın (overfitting) önlenmesi, ağırlık regülarizasyonu, dropout",
     "2 Boyutlu Konvolüsyon (conv2D) Sinir Ağları (convnets), pooling",
@@ -562,32 +784,77 @@
     "Keras functional API, Çok girişli veya çok çıkışlı modeller",
     "Generative deep learning"
    ],
-   "kod": "YZV3202"
+   "kod": "YZV3203"
   },
   {
-   "id": "yapay-zeka-ve-veri-muhendisligi-is-sagligi-ve-guvenligi",
-   "ad": "İş Sağlığı ve Güvenliği",
-   "sinif": 4,
-   "donem": "Güz",
+   "id": "yapay-zeka-ve-veri-muhendisligi-turkce-2",
+   "ad": "Türkçe II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "YZV3204"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-robotik-sistemlere-giris",
+   "ad": "Robotik Sistemlere Giriş",
+   "sinif": 3,
+   "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Temel bilgiler",
-    "Tarihçe",
-    "Istatistik veriler ve değerlendirme",
-    "Yasal düzenlemeler",
-    "Ulusal ve uluslararası örgütlenmeler",
-    "Güvensiz davranışlar,güvensiz koşullar",
-    "Iş kolları",
-    "Risk etmenleri",
-    "Iş kazaları",
-    "Meslek hastalıkları",
-    "Önlemler",
-    "Iş sağlığı ve güvenliği yönetim sistemleri",
-    "Örnek olaylar",
-    "Genel değerlendirme ve sonuçlar"
+    "Robotik sistemlere giriş ve robot türleri",
+    "Robotların kullanım alanları ve endüstriyel uygulamalar",
+    "Robot manipülatör yapıları ve robot bileşenleri",
+    "Robot eklem tipleri ve hareket türleri",
+    "Robot koordinat kavramı ve konum gösterimi",
+    "Robot hareketinin temel gösterimi ve basit kinematik kavramı",
+    "Basit robot kol örnekleri ve uygulama çalışmaları",
+    "Robot çalışma uzayı kavramı",
+    "Robot yörünge ve hareket planlama kavramları",
+    "Robot sensörleri",
+    "Uç işlevci sistemleri ve robot–çevre etkileşimi",
+    "Mobil robotlara giriş",
+    "Robot simülasyon ortamlarına giriş ve uygulama çalışmaları",
+    "Proje sunumları ve genel değerlendirme"
    ],
-   "kod": "YZV4101"
+   "kod": "YZV3205"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-yapay-zeka-projesi",
+   "ad": "Yapay Zeka Projesi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yapay Zekaya Giriş",
+    "Temel Yapay Zeka Kavramları",
+    "Temel Yapay Zeka Kavramları",
+    "Temel Yapay Zeka Kavramları",
+    "Yapay Sinir Ağları",
+    "Yapay Sinir Ağları",
+    "Derin Öğrenme",
+    "Derin Öğrenme",
+    "Bulanık Mantık",
+    "Bulanık Mantık",
+    "Sinirsel Bulanık Mantık",
+    "Görüntü İşleme",
+    "Görüntü İşleme",
+    "Uygulamalar"
+   ],
+   "kod": "YZV3206"
+  },
+  {
+   "id": "yapay-zeka-ve-veri-muhendisligi-yapay-zeka-icin-optimizasyon-teknikleri",
+   "ad": "Yapay Zeka için Optimizasyon Teknikleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 1,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "YZV3207"
   },
   {
    "id": "yapay-zeka-ve-veri-muhendisligi-uygulamali-muhendislik-egitimi",
@@ -597,20 +864,20 @@
    "okul": 1,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "İşletmeyi tanıma ve oryantasyon",
-    "İş süreci ile ilgili güncel mevzuat ve şartnameler",
-    "İş akışı, teknik donanımı öğrenme",
-    "İş akışı, teknik donanımı öğrenme",
-    "İş akışı, teknik donanımı öğrenme",
-    "İş akışı, teknik donanımı öğrenme",
-    "Çalıştığı birimde sorumluluk alma",
-    "Çalıştığı birimde sorumluluk alma",
-    "Çalıştığı birimde sorumluluk alma",
-    "Çalışma alanı ile ilgili gereklilikleri belirleme ve fizibilite çalışması",
-    "Oluşabilecek sorunları tanıma ve kriz yönetebilme",
-    "Oluşabilecek sorunları tanıma ve kriz yönetebilme",
-    "Oluşabilecek sorunları tanıma ve kriz yönetebilme",
-    "İşyerinde tekniğe uygun işlemlerin yapılabilmesi için düzenleyici ve önleyici faaliyetler"
+    "Kimya Mühendisliği Probleminin Tanımlanması - Konuların Belirlenmesi",
+    "Öğrencilerin literatür araştırması yapabilmesi için gerekli araçların gösterilmesi",
+    "Öğrencinin problem üzerinde yaptığı kaynak araştırmasının sonuçlarının tartışılması",
+    "Öğrencinin Teorik/deneysel araştırmaya başlaması",
+    "Teorik/Deneysel Araştırmanın Devamı",
+    "Teorik/Deneysel Araştırmanın Devamı",
+    "Teorik/Deneysel Araştırmanın Devamı - Ara Rapor",
+    "Teorik/Deneysel Araştırmanın Devamı",
+    "Teorik/Deneysel Araştırmanın Devamı",
+    "Teorik/Deneysel Araştırmanın Devamı - Sonuçların Değerlendirilmesi",
+    "Teorik/Deneysel Araştırmanın Devamı - Sonuç Raporu",
+    "Teorik/Deneysel Araştırmanın Devamı - Sonuç Raporu",
+    "Teorik/Deneysel Araştırmanın Devamı - Öğrencinin Sonuç Raporunu Teslimi",
+    "Teorik/Deneysel Araştırmanın Sonlandırılması - Öğrencinin araştırma sırasında elde ettiği verileri/sonuçları"
    ],
    "kod": "YZV4201"
   }

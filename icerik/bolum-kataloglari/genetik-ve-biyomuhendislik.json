@@ -49,6 +49,10 @@
    "okul": 3
   },
   {
+   "ortak": "matematik-2",
+   "okul": 2
+  },
+  {
    "id": "genetik-ve-biyomuhendislik-biyomuhendislige-giris",
    "ad": "Biyomühendisliğe Giriş",
    "sinif": 1,
@@ -99,6 +103,56 @@
    "kod": "GBM1102"
   },
   {
+   "id": "genetik-ve-biyomuhendislik-futbol",
+   "ad": "Futbol",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Futbolun dünyadaki ve ülkemizdeki tarihi ve gelişimi",
+    "Futbolun oyun kuralları",
+    "Futbol saha ölçüleri ve semboller",
+    "Futbol branşına özgü ısınma yöntemleri",
+    "Futbolda eğitsel oyunlar",
+    "Futbolda teknik, taktik, kondisyon çalışmalarının yüklenme yöntemlerine göre açıklanması",
+    "Futbolda teknik, taktik, kondisyon çalışmalarının yüklenme yöntemlerine göre açıklanması",
+    "Futbolda dayanıklılık",
+    "Futbolda kuvvet",
+    "Futbolda sürat ve koordinasyon",
+    "Çocuk ve gençlerde antrenman modelleri",
+    "Öğrenme modellerinden taktiksel oyun yaklaşım antrenmanı (toya) anlatımı",
+    "Çocuklara yönelik örnek teknik taktik kondisyon çalışmaları",
+    "Çocuklara yönelik örnek teknik taktik kondisyon çalışmaları Dersle ilgili kaynakların incelenmesi"
+   ],
+   "kod": "GBM1201"
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-organik-kimya",
+   "ad": "Organik Kimya",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kimyasal Bağlar ve hibritleşme türleri",
+    "Alkanlar, eldesi ve reaksiyonları",
+    "Alkenler, eldesi ve reaksiyonları",
+    "Alkenler eldesi ve reaksiyonları",
+    "Stereoizomerlik",
+    "Organik Halojen bileşikleri ve Yerdeğiştirme Tepkimeleri",
+    "Ayrılma Tepkimeleri",
+    "Alkoller, Fenoller ve Eterler",
+    "Aromatik Bileşikler, Elektrofilik Aromatik Yerdeğiştirme",
+    "Aldehit ve Ketonlar",
+    "Aldehit ve Ketonlar",
+    "Karboksilli Asitler",
+    "Karboksilli asitlerin türevleri",
+    "Aminler"
+   ],
+   "kod": "GBM1202"
+  },
+  {
    "id": "genetik-ve-biyomuhendislik-mikrobiyoloji",
    "ad": "Mikrobiyoloji",
    "sinif": 2,
@@ -146,6 +200,129 @@
     "Biyolojik Membran Yapısı"
    ],
    "kod": "GBM2102"
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-molekuler-biyoloji-ve-genetik",
+   "ad": "Moleküler Biyoloji ve Genetik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Ders tanıtımı, amaç ve önemi",
+    "Nükleik asitlerin yapısı",
+    "Genom, genom organizasyonu",
+    "Genler ve genetik bilginin akışı",
+    "Replikasyon (prokaryotlarda)",
+    "Replikasyon (ökaryotlarda)",
+    "DNA hasarı ve mutasyonlar",
+    "DNA onarım mekanizmaları",
+    "Transkripsiyon (prokaryotlarda)",
+    "Transkripsiyonun (ökaryotlarda)",
+    "MRNA’nın işlenmesi",
+    "Genetik kod",
+    "Translasyon",
+    "Translasyon sonrası modifikasyonlar"
+   ],
+   "kod": "GBM2103"
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-bilgisayar-programlama",
+   "ad": "Bilgisayar Programlama",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Bilgisayarın ve Programlama Dillerinin Tarihçesi",
+    "Sayı ve Kodlama Sistemleri",
+    "Algoritmalar ve Akış Çizelgeleri",
+    "C ile Programlamaya Giriş",
+    "Koşula Göre İşlem Yapma (if-else, switch-case)",
+    "Döngüler (for, while)",
+    "Diziler (array) ve Yapılar (struct)",
+    "Fonksiyonlar",
+    "Matematiksel işlemler ve string işlemleri ile ilgili hazır fonksiyonlar (math.h, string.h)",
+    "Dosyalar üzerinde veri saklama ve okuma işlemleri (stdio.h, io.h, conio.h)",
+    "İşaretçiler (pointer)",
+    "Veri sıralama yöntemleri",
+    "Veri arama yöntemleri",
+    "Belirli problemler için örnek kodlar"
+   ],
+   "kod": "GBM2201"
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-fizyoloji",
+   "ad": "Fizyoloji",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gametojenez ve Cinsiyet Farklılaşması ve Gelişimi • Puberte • Erkek Üreme Organlarının Fizyolojik İşlevleri •",
+    "Hu¨cre zarının yapısı ve hu¨cre organelleri • Hu¨crelerarası bağlantılar • Çekirdeğin Görevleri • Hu¨cre",
+    "Sinir Hu¨cresinde Zar Potansiyeli, İyonların Dağılımı",
+    "Genel duyu reseptörlerinin özellikleri ve duysal adaptasyon • Beş duyu organı",
+    "Sinir Sisteminin Yapı ve Fonksiyonları • Korteks Yapıları • Omurilik • Periferik Sinir Sistemi • Serebellum",
+    "Hormonların Sınıflandırılması ve Etki Mekanizmaları • Hormonlarının Salgılanmasının Kontrolu¨ • Hipofiz Bezi",
+    "Kalp kasi • Dolaşım Sisteminin Bileşenleri ve Fonksiyonu • Kalp Döngu¨su¨ • Kalbin Elektriksel Aktivitesive",
+    "Solunum Fonksiyonu ve Yapısı • Solunum Biyomekaniği • Solunum Fonksiyon Testi • Alveolde Gaz Değişimi •",
+    "Böbreğin Görevleri • Nefronun Yapısı • Glomeru¨ler Filtrasyon • Tu¨bu¨lerde Geriemilim",
+    "Kan plazması • Eritrositler • Kan Grupları • Trombositler, Hemostaz",
+    "Sindirim Sisteminin Yapısı ve Fonksiyonu • Sindirim ve Emilim • Ağız, Özafagus, Mide, İnce Bağırsak",
+    "Genel Fizyolojide Temel Kavramlar ve Tıbbî Terimler .Homeostaz • Negatif ve Pozitif Geri Bildirim"
+   ],
+   "kod": "GBM2202"
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel bilgiler",
+    "Tarihçe",
+    "Istatistik veriler ve değerlendirme",
+    "Yasal düzenlemeler",
+    "Ulusal ve uluslararası örgütlenmeler",
+    "Güvensiz davranışlar,güvensiz koşullar",
+    "Iş kolları",
+    "Risk etmenleri",
+    "Iş kazaları",
+    "Meslek hastalıkları",
+    "Önlemler",
+    "Iş sağlığı ve güvenliği yönetim sistemleri",
+    "Örnek olaylar",
+    "Genel değerlendirme ve sonuçlar"
+   ],
+   "kod": "GBM2203"
+  },
+  {
+   "id": "genetik-ve-biyomuhendislik-biyomedikal-muhendisligi",
+   "ad": "Biyomedikal Mühendisliği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Biyomedikal mühendisliğinin tanımı, kapsamı, tarihçesi",
+    "İnsan anatomi ve fizyolojisi",
+    "Biyomekanik",
+    "Rehabilitasyon mühendisliği",
+    "Biyomalzemeler",
+    "Doku mühendisliği",
+    "Biyoenstrümantasyon",
+    "Biyomedikal algılayıcılar",
+    "Biyomedikal işaret işleme",
+    "Biyomedikal görüntü işleme",
+    "Biyoinformatik-1",
+    "Biyoinformatik-2",
+    "Medikal görüntüleme teknikleri-1",
+    "Medikal görüntüleme teknikleri-2"
+   ],
+   "kod": "GBM3201"
   }
  ]
 }

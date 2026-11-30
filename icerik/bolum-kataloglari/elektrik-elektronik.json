@@ -1,6 +1,6 @@
 {
  "bolum": "elektrik-elektronik",
- "okulSayisi": 42,
+ "okulSayisi": 52,
  "kaynaklar": [
   {
    "universite": "Adıyaman Üniversitesi",
@@ -16,6 +16,11 @@
    "universite": "Akdeniz Üniversitesi",
    "program": "Elektrik-Elektronik Mühendisliği",
    "kaynak": "https://obs.akdeniz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=39"
+  },
+  {
+   "universite": "Aksaray Üniversitesi",
+   "program": "ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.aksaray.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=10099"
   },
   {
    "universite": "Amasya Üniversitesi",
@@ -88,9 +93,29 @@
    "kaynak": "https://obs.beykent.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=262"
   },
   {
+   "universite": "İstanbul Yeni Yüzyıl Üniversitesi",
+   "program": "ELEKTRİK ELEKTRONİK MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.yeniyuzyil.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1002"
+  },
+  {
+   "universite": "Kafkas Üniversitesi",
+   "program": "Elektrik-Elektronik Mühendisliği",
+   "kaynak": "https://obs.kafkas.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=10163"
+  },
+  {
    "universite": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "program": "Elektrik-Elektronik Mühendisliği",
    "kaynak": "https://obs.ksu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1101"
+  },
+  {
+   "universite": "Kilis 7 Aralık Üniversitesi",
+   "program": "ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.kilis.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=9582"
+  },
+  {
+   "universite": "Kırşehir Ahi Evran Üniversitesi",
+   "program": "Elektrik-Elektronik Mühendisliği",
+   "kaynak": "https://obs.ahievran.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=7491"
   },
   {
    "universite": "Konya Gıda ve Tarım Üniversitesi",
@@ -101,6 +126,16 @@
    "universite": "Kütahya Dumlupınar Üniversitesi",
    "program": "Elektrik-Elektronik Mühendisliği",
    "kaynak": "https://obs.dpu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=13151"
+  },
+  {
+   "universite": "Necmettin Erbakan Üniversitesi",
+   "program": "ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.erbakan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=305000604"
+  },
+  {
+   "universite": "Nuh Naci Yazgan Üniversitesi",
+   "program": "Elektrik-Elektronik Mühendisliği",
+   "kaynak": "https://obs.nny.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5391"
   },
   {
    "universite": "OSTİM Teknik Üniversitesi",
@@ -188,6 +223,11 @@
    "kaynak": "https://ubys.medeniyet.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
   },
   {
+   "universite": "İzmir Demokrasi Üniversitesi",
+   "program": "Mühendislik Fakültesi - Elektrik Elektronik Mühendisliği Bölümü / Elektrik-Elektronik Mühendisliği",
+   "kaynak": "https://ubys.idu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
    "universite": "Kastamonu Üniversitesi",
    "program": "Mühendislik ve Mimarlık Fakültesi Dekanlığı - Elektrik-Elektronik Mühendisliği Bölümü / Elektrik-Elektronik Mühendisliği",
    "kaynak": "https://ubys.kastamonu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
@@ -198,9 +238,19 @@
    "kaynak": "https://ubys.munzur.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
   },
   {
+   "universite": "Nevşehir Hacı Bektaş Veli Üniversitesi",
+   "program": "Mühendislik Mimarlık Fakültesi - Elektrik - Elektronik Mühendisliği Bölümü / Elektrik-Elektronik Mühendisliği",
+   "kaynak": "https://ubys.nevsehir.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
    "universite": "Ondokuz Mayıs Üniversitesi",
    "program": "Mühendislik Fakültesi Dekanlığı - Elektrik-Elektronik Mühendisliği Bölümü / Elektrik-Elektronik Mühendisliği",
    "kaynak": "https://ubys.omu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Uşak Üniversitesi",
+   "program": "Elektrik-Elektronik Mühendisliği",
+   "kaynak": "https://obs.usak.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1744"
   },
   {
    "universite": "Yaşar Üniversitesi",
@@ -216,68 +266,43 @@
  "dersler": [
   {
    "ortak": "turk-dili-1",
-   "okul": 37
+   "okul": 47
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 36
-  },
-  {
-   "ortak": "fizik-1",
-   "okul": 36
+   "okul": 46
   },
   {
    "ortak": "matematik-1",
-   "okul": 36
+   "okul": 45
   },
   {
    "ortak": "matematik-2",
-   "okul": 36
+   "okul": 45
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 44
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 34
+   "okul": 44
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 34
+   "okul": 44
   },
   {
    "ortak": "lineer-cebir",
-   "okul": 24
-  },
-  {
-   "id": "elektrik-elektronik-genel-kimya",
-   "ad": "Genel Kimya",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 27,
-   "zorunluOrani": 0.93,
-   "konuBasliklari": [
-    "Kimyasal araçlar: deney ve ölçme",
-    "Kimyasal bileşikler",
-    "Kimyasal tepkimelerde kütle ilişkileri",
-    "Sulu çözelti tepkimelerine giriş ve redox tepkimeleri, deneyler",
-    "Atomlar ve atom kuramı",
-    "Atomun elektron yapısı",
-    "Periyodik çizelge ve atom özellikleri",
-    "Kimyasal bağlar, moleküller arası özellikler",
-    "Sıvılar, katılar",
-    "Gazlar",
-    "Asitler ve bazlar",
-    "Çözeltiler ve özellikleri",
-    "Laboratuvar güvenliği ve genel laboratuvar kuralları, deneyler",
-    "Karışımların ayrılması: Kristalizasyon, Destilasyon, Süblimleşme, Kütlenin korunumu, erime noktası tayini"
-   ],
-   "kod": "EEM1101"
+   "okul": 31
   },
   {
    "id": "elektrik-elektronik-bilgisayar-programlama-1",
    "ad": "Bilgisayar Programlama I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 27,
-   "zorunluOrani": 0.96,
+   "okul": 34,
+   "zorunluOrani": 0.97,
    "konuBasliklari": [
     "Yazılım ve Programlama temel kavramları",
     "Algoritma",
@@ -294,6 +319,31 @@
     "Fonksiyonlar",
     "Güncel Uygulamalar"
    ],
+   "kod": "EEM1101"
+  },
+  {
+   "id": "elektrik-elektronik-genel-kimya",
+   "ad": "Genel Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 33,
+   "zorunluOrani": 0.94,
+   "konuBasliklari": [
+    "Kimyasal araçlar: deney ve ölçme",
+    "Kimyasal bileşikler",
+    "Kimyasal tepkimelerde kütle ilişkileri",
+    "Sulu çözelti tepkimelerine giriş ve redox tepkimeleri, deneyler",
+    "Atomlar ve atom kuramı",
+    "Atomun elektron yapısı",
+    "Periyodik çizelge ve atom özellikleri",
+    "Kimyasal bağlar, moleküller arası özellikler",
+    "Sıvılar, katılar",
+    "Gazlar",
+    "Asitler ve bazlar",
+    "Çözeltiler ve özellikleri",
+    "Laboratuvar güvenliği ve genel laboratuvar kuralları, deneyler",
+    "Karışımların ayrılması: Kristalizasyon, Destilasyon, Süblimleşme, Kütlenin korunumu, erime noktası tayini"
+   ],
    "kod": "EEM1102"
   },
   {
@@ -301,23 +351,23 @@
    "ad": "Elektrik-Elektronik Mühendisliğine Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 23,
+   "okul": 28,
    "zorunluOrani": 0.96,
    "konuBasliklari": [
-    "Mühendislik etiği, Elektrik-Elektronik mühendisliğinin çalışma alanları",
-    "Devre Değişkenleri, Devre Elemanları, Ohm Yasası, Kirchhoff Yasaları",
-    "Basit direnç devreleri",
-    "Düğüm Gerilimi Yöntemi, Ağ Akımı Yöntemi",
-    "Kaynak Dönüşümleri",
-    "Thevenin ve Norton Eşdeğerleri",
-    "Maksimum Güç Aktarımı",
-    "Eviren ve Evirmeyen Yükselteç Devreleri",
-    "Toplayan Yükselteç Devresi",
-    "Fark Yükselteç Devresi, Gerçekçi İşlemsel Yükselteç",
-    "İndüktör, Kapasitör",
-    "Endüktans ve Kapasitansın Seri ve Paralel Bağlantıları",
-    "Karşılıklı Endüktans",
-    "Genel Değerlendirme"
+    "Derse giriş ve Elektrik-Elektronik Mühendisliği",
+    "Bölümün tanıtılması",
+    "Elektrik Elektronik Mühendisliğinin ve elektriğin tarihçesi",
+    "Ahlak ve ahlaklı davranış",
+    "Mühendislik ahlakı",
+    "Birim Sistemleri ve yazım kuralları",
+    "Doğru akım, almaşık akım",
+    "Direnç, Kondansatör, Bobin",
+    "Gerilim ve Akım Kaynakları",
+    "Ohm Yasası",
+    "Devre Kavramı, Seri Devreler",
+    "Paralel ve Karışık Devreler",
+    "Diyot ve Diyot Çeşitleri",
+    "Transistorler ve Tristör"
    ],
    "kod": "EEM1103"
   },
@@ -326,7 +376,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 35,
+   "okul": 43,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Elektrik Yüklerin Özellikleri, Elektrik Alan, Coulomb Yasası",
@@ -351,8 +401,8 @@
    "ad": "Bilgisayar Destekli Teknik Resim",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 11,
-   "zorunluOrani": 0.91,
+   "okul": 14,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Teknik resme giriş, temel kavramlar, standartlar, kağıt türleri, çizim araçları ve yazı kuralları",
     "Çizgi çeşitleri ve ölçek kavramı",
@@ -376,7 +426,7 @@
    "ad": "Bilgisayar Programlama II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 8,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Python programlama diline giriş",
@@ -396,62 +446,12 @@
    "kod": "EEM1203"
   },
   {
-   "id": "elektrik-elektronik-bilgisayar-destekli-tasarim",
-   "ad": "Bilgisayar Destekli Tasarım",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.86,
-   "konuBasliklari": [
-    "Solidworks arayüz",
-    "Çizgi çizme",
-    "Çember ve dikdörtgen cizme",
-    "Katı oluşturma teknikleri,: ekstrüzyon",
-    "Katı oluşturmas: döndürme",
-    "Çizim ilişkileri",
-    "Delik sihirbazı ile çizim",
-    "Elips çizme, Daire çizme",
-    "Katı çizimlerin kütlesel özelliklerinin belirlenmesi",
-    "Montajlamaya giriş",
-    "Temel montajlama",
-    "İleri montajlama teknikleri",
-    "Solidworks ile Bloklar",
-    "Konu Tekrarı, Uygulama"
-   ],
-   "kod": "EEM1204"
-  },
-  {
-   "id": "elektrik-elektronik-dogrusal-cebir",
-   "ad": "Doğrusal Cebir",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Vektörler - Temeller, doğrusal fonksiyonlar",
-    "Vektörler - Norm ve uzaklık, doğrusal bağımsızlık",
-    "Matrisler - Temeller, doğrusal denklemler",
-    "Matrisler - Matris çarpımı, matris ayrıştırmaları",
-    "Matrisler - Matris tersleri, doğrusal denklemlerin çözümü",
-    "Doğrusal cebir - Determinant, özdeğerler, özvektörler",
-    "Doğrusal cebir - Köşegenleştirme, diferansiyel denklemler",
-    "Doğrusal cebir - Simetrik matrisler, pozitif tanımlılık",
-    "Doğrusal cebir - Tekil değer ayrıştırması",
-    "En küçük kareler - Temeller, veri uydurma, sınıflandırma",
-    "En küçük kareler - Çok amaçlı ve kısıtlı en küçük kareler",
-    "En küçük kareler - Doğrusal olmayan en küçük kareler",
-    "Optimizasyon ve makine öğrenmesine giriş",
-    "Uygulamalar - Kestirme ve kontrol, otonom sürüş"
-   ],
-   "kod": "EEM1205"
-  },
-  {
    "id": "devre-analizi-1",
    "ad": "Devre Analizi I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 38,
-   "zorunluOrani": 1.11,
+   "okul": 48,
+   "zorunluOrani": 1.1,
    "konuBasliklari": [
     "Devre Teorisinde Temel Kavramlar",
     "Birinci dereceden RL ve RC devrelerin doğal cevabı",
@@ -461,7 +461,7 @@
     "Paralel RLC devrelerin basamak cevabı",
     "Seri RLC devrelerin doğal ve basamak cevabı",
     "Sinüzoidal kararlı durum analizine giriş ve fazör dönüşümü",
-    "Fazör domeninde pasif devre elemanlarının akım-gerilim karakteristiği",
+    "Fazör domeninde pasif devre elemanlarının akım-gerilim karekteristiği",
     "Fazör domeninde devre analizi örnekleri",
     "Sinüzoidal kararlı durum güç hesapları",
     "Maksimum güç transferi",
@@ -475,7 +475,7 @@
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 34,
+   "okul": 39,
    "zorunluOrani": 0.97,
    "konuBasliklari": [
     "Diferansiyel Denklem Nedir",
@@ -500,8 +500,8 @@
    "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 28,
-   "zorunluOrani": 0.93,
+   "okul": 36,
+   "zorunluOrani": 0.94,
    "konuBasliklari": [
     "İş Sağlığı ve Güvenliği Kavramı-Tarihçesi-İlkeleri",
     "İş Sağlığı ve Güvenliği Mevzuatı",
@@ -525,7 +525,7 @@
    "ad": "Olasılık ve İstatistik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 23,
+   "okul": 27,
    "zorunluOrani": 0.96,
    "konuBasliklari": [
     "Temel istatistik kavramlar ve frekans dağılımları",
@@ -550,23 +550,23 @@
    "ad": "Lojik Devreler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 19,
-   "zorunluOrani": 1.0,
+   "okul": 24,
+   "zorunluOrani": 0.96,
    "konuBasliklari": [
-    "Sayısal - analog kavramları, sayı sistemleri, ikili sayı sistemi aritmetik, sayısal kodlar, lojik kapılari",
-    "Boolean cebir, Lojik fonksiyonların Boolean cebir kullanılarak analizi ve sadeleştirilmesi",
-    "Lojik fonksiyonların Karnaugh haritaları ile sadeleştirilmesi/ Lojik fonksiyonların Tablo yöntemi ile",
-    "Kombinasyonel devreler: aritmetik devreler, kodlayıcılar",
-    "Kombinasyonel devreler: kod dönüştürücüler, veri seçiciler (multiplexer), çoklayıcılar (demultiplexer)",
-    "Kombinasyonel devreler: kod çözücüler,eşlik biti üreticiler ve kontrol ediciler",
-    "Flip Floplar",
-    "Senkron Sıralı Mantık Devreleri 1",
-    "Senkron Sıralı Mantık Devreleri 2",
-    "Sayıcılar",
-    "Kaydırmalı Kaydediciler",
-    "Programlanabilir Mantık Devrelerine Giriş",
-    "Hafıza ve Depolama Birimleri",
-    "Proje değerlendirmesi"
+    "Mantık Devrelerine Giriş-1",
+    "Mantık Devrelerine Giriş-2",
+    "Mantık Kapıları ve Boole Cebri-1",
+    "Mantık Kapıları ve Boole Cebri-2",
+    "Mantık Devrelerinin Sadeleştirilmesi-1 : Karnough haritaları yöntemi",
+    "Mantık Devrelerinin Sadeleştirilmesi-1 : Quine-McClusky (tablolama) yöntemi",
+    "Bileşimsel Mantık Devrelerinin Tasarımı",
+    "Çoktitreşenler",
+    "Eşzamanlı Sıralı Devrelerin Analizi ve Tasarımı-1",
+    "Eşzamanlı Sıralı Devrelerin Analizi ve Tasarımı-2",
+    "Eşzamanlı Sıralı Devrelerin Analizi ve Tasarımı-3",
+    "Eşzamansız Sıralı Devrelerin Analizi ve Tasarımı-1",
+    "Eşzamansız Sıralı Devrelerin Analizi ve Tasarımı-2",
+    "Eşzamansız Sıralı Devrelerin Analizi ve Tasarımıı-3"
    ],
    "kod": "EEM2105"
   },
@@ -575,23 +575,23 @@
    "ad": "Mühendislik Matematiği",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 18,
-   "zorunluOrani": 0.89,
+   "okul": 23,
+   "zorunluOrani": 0.91,
    "konuBasliklari": [
-    "Vektör değerli fonksiyonlar, türev ve integralleri",
-    "Çok değişkenli fonksiyonlar",
-    "Kısmi türevler ve zincir kuralı",
-    "İki katlı integraller",
-    "İki katlı integrallerin uygulamaları",
-    "Üç katlı integraller",
-    "Üç katlı integrallerin uygulamaları",
-    "Silindirik ve küresel koordinatlarda integraller",
-    "Vektör alanları ve yüzey integralleri",
-    "Eğrisel integraller",
-    "Green teoremi, Stoke teoremi",
-    "Karmaşık sayılar, karmaşık düzlem ve bazı cebirsel özellikleri",
-    "Karmaşık değerli fonksiyonlar",
-    "Ayrık matematikten seçme konular"
+    "Diferansiyel denklemlerin tanımı ve sınıflandırılması",
+    "Değişkenlerine ayrılabilen diferensiyel denklemler",
+    "Lineer diferansiyel denklemler",
+    "Tam diferansiyel denklemler",
+    "Tam olmayan diferensiyel denklemler",
+    "Homojen diferensiyel denklemler",
+    "Bernoulli diferensiyel denklemleri",
+    "Riccati diferansiyel denklemler",
+    "Birinci mertebeden yüksek dereceli diferansiyel denklemler",
+    "Clairaut ve Lagrange diferansiyel denklemler",
+    "Yüksek mertebeden diferansiyel denklemler",
+    "Belirsiz katsayılar metodu",
+    "Cauchy Euler, Legendre diferansiyel denklemler",
+    "Dönem sonu sınavı"
    ],
    "kod": "EEM2106"
   },
@@ -600,23 +600,23 @@
    "ad": "Malzeme Bilimi",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.86,
+   "okul": 10,
+   "zorunluOrani": 0.8,
    "konuBasliklari": [
-    "Malzeme bilimi ve mühendisliğine giriş",
-    "Atom yapısı ve atomlar arası bağ",
-    "Kristal katıların yapısı",
-    "Katılardaki kusurlar",
-    "Metallerin mekanik özellikleri",
-    "Dislokasyon ve güçlendirme mekanizması",
-    "Başarısızlık",
-    "Mentor/danışmanlarla Değerlendirme Haftası",
-    "Metallerin özellikleri ve uygulamaları",
-    "Faz diyagramları ve Faz dönüşümleri",
-    "Metallerin imalatı ve işlenmesi",
-    "Kompozit/Nanokompozit Malzemeler",
-    "Malzemelerin Korozyonu ve Bozulması",
-    "Elektrik, Termal, Manyetik, Optik Malzemelerin Özellikleri Properties of Materials"
+    "Derse giriş ve elektrik-elektronikte malzeme kavramı",
+    "Atomun elektronik yapısı",
+    "İletken, yalıtkan, yarı iletkenler",
+    "PN eklemi, metal-yarı iletken eklemi",
+    "PN diyod uygulamaları",
+    "Bipolar transistörler",
+    "Bipolar transistör özellikleri",
+    "Alan etkili transistörler: JFET",
+    "Alan etkili transistörler: MOSFET",
+    "Alan etkili transistörler: CMOS",
+    "Yarı-iletken anahtarlama elemanları",
+    "Özel yarı iletken türleri Yeni geliştirilen elektronik elemanlar",
+    "Güncel elektronik malzemeler ve uygulama örnekleri",
+    "Elektronik malzemelerin enerji verimliliği, çevresel etkileri ve sürdürülebilirlik açısından değerlendirilmesi"
    ],
    "kod": "EEM2107"
   },
@@ -625,7 +625,7 @@
    "ad": "Elektromanyetik Alanlar",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 7,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Coulomb kanunu ve statik elektrik alanlar",
@@ -650,7 +650,7 @@
    "ad": "Devre Analizi II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 32,
+   "okul": 40,
    "zorunluOrani": 0.97,
    "konuBasliklari": [
     "Sinusoidal kaynaklar",
@@ -671,37 +671,12 @@
    "kod": "EEM2201"
   },
   {
-   "id": "elektronik-1",
-   "ad": "Elektronik I",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 26,
-   "zorunluOrani": 0.96,
-   "konuBasliklari": [
-    "Yarıiletken diyot yapısı",
-    "Zener diyot ve LED karakteristikleri",
-    "Diyot modelleri ve yük doğrusu analizi",
-    "Diyot doğrultucu devreleri, filtreleme ve yük regülasyonü",
-    "Diyot kırpıcı, kenetleyici ve gerilim katlayıcı devreleri",
-    "Zener diyot uygulamaları",
-    "BJT’nin dc kutuplanması",
-    "BJT anahtarlama devreleri",
-    "Kutuplanma noktasının kararlılığı",
-    "FET’in iç yapısı ve çalışması",
-    "FET dc kutuplanması",
-    "FET grafik analiz yöntemleri",
-    "BJT ortak emiterli ve ortak baseli devreler",
-    "Problem Çözümü"
-   ],
-   "kod": "EEM2202"
-  },
-  {
    "id": "elektromanyetik",
    "ad": "Elektromanyetik Alan Teorisi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 26,
-   "zorunluOrani": 0.96,
+   "okul": 34,
+   "zorunluOrani": 0.97,
    "konuBasliklari": [
     "Vektör analizi ve koordinat sistemleri",
     "Elektrik yükü, Coulomb yasası ve elektrik alan",
@@ -718,6 +693,31 @@
     "Kapasitans, kapasitörler ve elektrostatik enerji",
     "Elektrostatik problemlerin genel değerlendirmesi ve problem çözümü"
    ],
+   "kod": "EEM2202"
+  },
+  {
+   "id": "elektronik-1",
+   "ad": "Elektronik I",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 31,
+   "zorunluOrani": 0.97,
+   "konuBasliklari": [
+    "Yarıiletken diyot yapısı",
+    "Zener diyot ve LED karakteristikleri",
+    "Diyot modelleri ve yük doğrusu analizi",
+    "Diyot doğrultucu devreleri, filtreleme ve yük regülasyonü",
+    "Diyot kırpıcı, kenetleyici ve gerilim katlayıcı devreleri",
+    "Zener diyot uygulamaları",
+    "BJT’nin dc kutuplanması",
+    "BJT anahtarlama devreleri",
+    "Kutuplanma noktasının kararlılığı",
+    "FET’in iç yapısı ve çalışması",
+    "FET dc kutuplanması",
+    "FET grafik analiz yöntemleri",
+    "BJT ortak emiterli ve ortak baseli devreler",
+    "Problem Çözümü"
+   ],
    "kod": "EEM2203"
   },
   {
@@ -725,7 +725,7 @@
    "ad": "İş Sağlığı ve Güvenliği II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 20,
+   "okul": 26,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İşçi sağlığı ve iş güvenliğinin temelleri: Sağlık ve güvenlik konseptleri, iş kazaları, meslek hastalıkları",
@@ -750,8 +750,8 @@
    "ad": "Sayısal Analiz",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 16,
-   "zorunluOrani": 0.94,
+   "okul": 19,
+   "zorunluOrani": 0.95,
    "konuBasliklari": [
     "Modelleme, Yaklaşım ve Yuvarlatma Hataları",
     "Kesme Hataları ve Taylor Serisi",
@@ -769,6 +769,80 @@
     "Runge-Kutta Yöntemleri, Çok Adımlı Yöntemler"
    ],
    "kod": "EEM2205"
+  },
+  {
+   "id": "elektrik-elektronik-analog-elektronik-1",
+   "ad": "Analog Elektronik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 10,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yarı iletken elemanlarda duyarlılık, ısıl kararlılık ve tipik transistor kutuplama devreleri",
+    "FET´li ve MOS´lu çok katlı kuvvetlendiriciler ve ortak emiterli kuvvetlendiriciler",
+    "Ortak bazlı ve emiter çıkışlı kuvvetlendiriciler; darlington çifti",
+    "Bootstrap kutuplama devresi ve alan etkili transistorlu kuvvetlendirici",
+    "İşlemsel kuvvetlendiricilerin lineer ve nonlineer uygulamaları",
+    "Doğrultucu tipleri",
+    "Gerilim regülasyonu",
+    "Transistorlu ve zener diyotlu regülasyon devreleri",
+    "Seri ve fark kuvvetlendiricisi ile regülasyon",
+    "A sınıfı güç kuvvetlendiricileri",
+    "B ve AB sınıfı güç kuvvetlendiricileri",
+    "Akım kaynaklı, darlingtonlu ve sözde darlingtonlu çıkış katları",
+    "Temel lojik kapı devreleri",
+    "Temel lojik kapı devreleri"
+   ],
+   "kod": "EEM2206"
+  },
+  {
+   "id": "elektrik-elektronik-sayisal-tasarim-1",
+   "ad": "Sayısal Tasarım",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 10,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sinyaller ve Sistemler",
+    "Sayı Sistemleri ve Kodlar",
+    "Temel Mantık İşlemleri",
+    "Boolean Kanunları",
+    "Boole Fonksiyonlarının Sadeleştirilmesi",
+    "Birleşik Mantık Devreleri",
+    "MSI ve LSI ile Birleşik Mantık Devreleri",
+    "Ardışıl Devrelere Genel Bir Bakış",
+    "Flip-Flop Devreleri",
+    "Ardışıl Lojik Devrelerin Analizi ve Tasarımı",
+    "Kaydediciler",
+    "Sayıcılar",
+    "Dizi Dedektörleri",
+    "Sonlu Durum Makinalarının Tasarımı"
+   ],
+   "kod": "EEM2207"
+  },
+  {
+   "id": "elektrik-elektronik-kompleks-analiz",
+   "ad": "Kompleks Analiz",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Karmaşık sayı tanımı ve temel cebirsel işlemler",
+    "Karmaşık düzlem ve mutlak değer (modül) özellikleri",
+    "Kutupsal (polar) gösterim ve Argüman kavramı",
+    "Karmaşık sayıların çarpımı ve bölmesinin geometrisi",
+    "De Moivre Formülü ve n. dereceden kuvvetler",
+    "Karmaşık sayıların kökleri ve birimin kökleri",
+    "Karmaşık düzlemde topoloji: Komşuluklar, iç ve dış noktalar",
+    "Kompleks bölgeler: Açık, kapalı ve bağlantılı kümeler",
+    "Üstel fonksiyon ve özellikleri",
+    "Logaritma fonksiyonu ve esas değer (Principal value)",
+    "Genel kuvvetler ($z^c$) ve karmaşık üstel denklemler",
+    "Karmaşık trigonometrik fonksiyonlar (sin z, cos z)",
+    "Karmaşık hiperbolik fonksiyonlar ve ters fonksiyonlar"
+   ],
+   "kod": "EEM2208"
   },
   {
    "id": "elektrik-elektronik-toplam-kalite-yonetimi",
@@ -793,80 +867,6 @@
     "Kaliteyi Yönetmek ve Müşteri Odaklılık",
     "Kalite Yönetimi Vaka Çalışmaları"
    ],
-   "kod": "EEM2206"
-  },
-  {
-   "id": "elektrik-elektronik-sayisal-tasarim-1",
-   "ad": "Sayısal Tasarım",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 8,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Sinyaller ve Sistemler",
-    "Sayı Sistemleri ve Kodlar",
-    "Temel Mantık İşlemleri",
-    "Boolean Kanunları",
-    "Boole Fonksiyonlarının Sadeleştirilmesi",
-    "Birleşik Mantık Devreleri",
-    "MSI ve LSI ile Birleşik Mantık Devreleri",
-    "Ardışıl Devrelere Genel Bir Bakış",
-    "Flip-Flop Devreleri",
-    "Ardışıl Lojik Devrelerin Analizi ve Tasarımı",
-    "Kaydediciler",
-    "Sayıcılar",
-    "Dizi Dedektörleri",
-    "Sonlu Durum Makinalarının Tasarımı"
-   ],
-   "kod": "EEM2207"
-  },
-  {
-   "id": "elektrik-elektronik-analog-elektronik-1",
-   "ad": "Analog Elektronik",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Yarı iletken elemanlarda duyarlılık, ısıl kararlılık ve tipik transistor kutuplama devreleri",
-    "FET´li ve MOS´lu çok katlı kuvvetlendiriciler ve ortak emiterli kuvvetlendiriciler",
-    "Ortak bazlı ve emiter çıkışlı kuvvetlendiriciler; darlington çifti",
-    "Bootstrap kutuplama devresi ve alan etkili transistorlu kuvvetlendirici",
-    "İşlemsel kuvvetlendiricilerin lineer ve nonlineer uygulamaları",
-    "Doğrultucu tipleri",
-    "Gerilim regülasyonu",
-    "Transistorlu ve zener diyotlu regülasyon devreleri",
-    "Seri ve fark kuvvetlendiricisi ile regülasyon",
-    "A sınıfı güç kuvvetlendiricileri",
-    "B ve AB sınıfı güç kuvvetlendiricileri",
-    "Akım kaynaklı, darlingtonlu ve sözde darlingtonlu çıkış katları",
-    "Temel lojik kapı devreleri",
-    "Temel lojik kapı devreleri"
-   ],
-   "kod": "EEM2208"
-  },
-  {
-   "id": "elektrik-elektronik-elektronik-devreler-1",
-   "ad": "Elektronik Devreler",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Diyotun fiziksel yapısı, ideal diyot ve pn birleşimi",
-    "Diyodun akım–gerilim karakteristiği ve gerçek diyot modelleri",
-    "Diyot devrelerinin büyük genlikli işaretler için analizi",
-    "Diyot devrelerinin küçük genlikli işaretler için analizi",
-    "Zener diyotlar ve gerilim regülatörü uygulamaları",
-    "Doğrultucu devreler, filtreleme ve ripple analizi",
-    "Bipolar jonksiyonlu transistörün (BJT) yapısı ve çalışma prensibi",
-    "BJT’nin DC analizi ve çalışma noktası (Q noktası)",
-    "BJT için DC öngerilimleme yöntemleri",
-    "BJT’li kuvvetlendiricilere giriş, küçük işaret kavramı",
-    "Ortak emiterli (CE) kuvvetlendiriciler ve tasarımı",
-    "Ortak bazlı (CB) ve ortak kolektörlü (CC) kuvvetlendirici topolojileri",
-    "BJT kuvvetlendirici devrelerinin analizi ve uygulama soru çözümleri"
-   ],
    "kod": "EEM2209"
   },
   {
@@ -874,23 +874,23 @@
    "ad": "Sinyaller ve Sistemler",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 34,
-   "zorunluOrani": 0.97,
+   "okul": 43,
+   "zorunluOrani": 0.98,
    "konuBasliklari": [
-    "Sinyaller",
-    "Sistemler",
-    "Doğrusal Zamanla Değişmeyen Sistemler (Konvolüsyon)",
-    "Doğrusal Zamanla Değişmeyen Sistemler ( Sistem Özelliklerinin incelenmesi)",
-    "Periyodik Sinyallerin Fourier Serisi Gösterilimi (Sürekli-zaman periyodik sinyaller için)",
-    "Periyodik Sinyallerin Fourier Serisi Gösterilimi (Ayrık-zaman periyodik sinyaller için)",
-    "Sürekli-zaman Fourier Dönüşümü",
-    "Ayrık-zaman Fourier Dönüşümü",
-    "Transfer (Sistem) Fonksiyonu, Fark Denklemleri",
-    "Örnekleme",
-    "Laplace Dönüşümü",
-    "Laplace Dönüşümü (Doğrusal Geribeslemeli Sistem Uygulamaları)",
-    "Z-Dönüşümü",
-    "Z-Dönüşümü (Doğrusal Geribeslemeli Sistem Uygulamaları)"
+    "Sinyaller ve sistemlere giriş (1)",
+    "Sinyaller ve sistemlere giriş (2)",
+    "Doğrusal zamanla değişmez (DZD) sistemler (1)",
+    "Doğrusal zamanla değişmez (DZD) sistemler (2)",
+    "Doğrusal zamanla değişmez (DZD) sistemler (3)",
+    "Laplace dönüşümü ve sürekli zamanlı DZD sistemler (1)",
+    "Laplace dönüşümü ve sürekli zamanlı DZD sistemler (2)",
+    "Laplace dönüşümü ve sürekli zamanlı DZD sistemler (3)",
+    "Z dönüşümü ve ayrık zamanlı DZD sistemler (1)",
+    "Z dönüşümü ve ayrık zamanlı DZD sistemler (2)",
+    "Z dönüşümü ve ayrık zamanlı DZD sistemler (3)",
+    "Fourier dönüşümü (1)",
+    "Fourier dönüşümü (2)",
+    "Fourier dönüşümü (3)"
    ],
    "kod": "EEM3101"
   },
@@ -899,8 +899,8 @@
    "ad": "Elektrik Makineleri I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 33,
-   "zorunluOrani": 0.94,
+   "okul": 41,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Elektrik Makine İlkelerine Giriş, Temel Yasalar ve Kurallar",
     "Temel Yasalar ve Kurallar, Temel Yasalar ve Etkileri, Manyetik Malzemeler",
@@ -924,7 +924,7 @@
    "ad": "Elektromanyetik Dalga Teorisi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 25,
+   "okul": 32,
    "zorunluOrani": 0.88,
    "konuBasliklari": [
     "Statik Magnetik Alanlar",
@@ -949,47 +949,48 @@
    "ad": "Elektronik II",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 23,
+   "okul": 27,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "FET TRanzistörler",
-    "MODFETler",
-    "FET DC Eğilimleme",
-    "FET Yükselteçler",
-    "MOSFET Yükselteçler",
-    "RL ve RS 'in Etkisi",
-    "Çok Katlı Yükselteçler",
-    "Tasarım Problemleri ve Çözümleri",
-    "Desibel Kavramı",
-    "Alçak Frekans Tepkisi",
-    "Yüksek Frekans Tepkisi",
-    "İşlemsel Yükselteçler",
-    "İşlemsel Yükselteç Uygulamaları"
+    "Akım aynaları",
+    "Akım aynalar",
+    "Çıkış katları Sınıf A, B, AB",
+    "Frekans cevabı, bode diyagramları",
+    "Bode diyagramları",
+    "Fitreler, Alçak geçiren, yüksek geçiren, bant geçiren",
+    "Kuplaj ve bypass kapasitörlerinin etkisi",
+    "Miller teoremi",
+    "Transistörlerin yüksek frekans etkileri",
+    "OPAMP kararlılığı",
+    "Geri besleme",
+    "Geri besleme türleri",
+    "Osilasyon",
+    "Osilatörler, wien köprüsü, kristal"
    ],
    "kod": "EEM3104"
   },
   {
-   "id": "elektrik-elektronik-mikroislemciler",
-   "ad": "Mikroişlemciler",
+   "id": "elektrik-elektronik-muhendislik-ekonomisi",
+   "ad": "Mühendislik Ekonomisi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 20,
-   "zorunluOrani": 0.95,
+   "okul": 18,
+   "zorunluOrani": 0.39,
    "konuBasliklari": [
-    "Mikroişlemcilerin tarihi",
-    "Mikroişlemci mimarileri, hafıza yapıları ve bayraklar",
-    "8086 Mikroişlemcisi ve Assembly dili",
-    "8086 Mikroişlemcisinde matematiksel ve mantıksal işlemler",
-    "8086 Mikroişlemcisinde karar yapıları",
-    "8086 Mikroişlemcisinde döngüler",
-    "Mikroişlemcilerde yığın yapıları ve adresleme yöntemleri",
-    "Linux işletim sistemi üzerinde Assembly dili kullanarak konsol uygulamaları geliştirme",
-    "Mikrodenetleyici ile Mikroişlemci farkları",
-    "Mikrodenetleyiciler ile sayısal giriş-çıkış uygulamaları",
-    "Mikrodenetleyicilerde matematiksel, mantıksal işlemler, karar yapıları ve döngüler",
-    "Mikrodenetleyicilerde ADC ve DAC uygulamaları",
-    "Mikrodenetleyicilerde kesmeler ve zamanlayıcılar",
-    "Mikrodenetleyici uygulamaları"
+    "Giriş: genel kavramlar, maliyet türleri, ölçek ekonomisi",
+    "Paranın zaman değeri, faiz türleri",
+    "Nakit akışları: eşit taksit tutarlı, aritmetik artışlı, geometrik artışlı",
+    "Ekonomik eşdeğer, Başa baş analizi, Yatırım analizi: PW, FW, AW, B/C",
+    "Yatırım analizi: IRR, ERR, Geri ödeme süresi",
+    "Alternatiflerin karşılaştırılması ve Ek yatırım analizi",
+    "Genel tekrar & Soru Çözümü",
+    "Fizibilite etüdü ve Excel hesaplamaları",
+    "Mühendislik ekonomisinin temel kavramları ve varsayımları, alternatif finansman yöntemleri",
+    "Yenileme analizi ve ekonomik ömür",
+    "İndeksler, enflasyonun yatırımlara etkisi ve döviz",
+    "Amortisman ve gelir vergisinin yatırımlara etkisi: DA, ABA, ÇABA",
+    "Risk ve belirsizlik altında yatırım analizleri",
+    "Genel tekrar & Excel'de soru çözümü"
    ],
    "kod": "EEM3105"
   },
@@ -998,8 +999,8 @@
    "ad": "Elektromekanik Enerji Dönüşümü",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 14,
-   "zorunluOrani": 0.86,
+   "okul": 16,
+   "zorunluOrani": 0.88,
    "konuBasliklari": [
     "Manyetik devrelere giriş",
     "Manyetik devrelerde eşdeğer devre analizi",
@@ -1019,12 +1020,137 @@
    "kod": "EEM3106"
   },
   {
+   "id": "elektrik-elektronik-kontrol-sistemleri-1",
+   "ad": "Kontrol Sistemleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 40,
+   "zorunluOrani": 0.95,
+   "konuBasliklari": [
+    "Kontrol Sistemlerine Giriş",
+    "Laplace Dönüşümleri",
+    "Dinamik Sistemlerin Modellenmesi",
+    "Blok Diyagramları",
+    "Durum Uzayı Gösterimleri",
+    "Mekanik, Elektriksel, Elektronik Sistemler",
+    "Sıvı Seviye ve Isıtma Sistemleri",
+    "Geçici Hal, Kararlı Hal Cevapları",
+    "Kontrol Sistemlerinin Kararlılığı",
+    "Routh Hurwitz Analizi",
+    "Köklerin Yeri Eğrisi",
+    "Frekans Cevabı Analizi",
+    "Köklerin Yeri Eğrisi İle Kontrol Sistemi Tasarımı",
+    "Frekans Cevabı İle Kontrol Sistemi Tasarımı"
+   ],
+   "kod": "EEM3201"
+  },
+  {
+   "id": "elektrik-elektronik-guc-elektronigi-1",
+   "ad": "Güç Elektroniği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 34,
+   "zorunluOrani": 0.71,
+   "konuBasliklari": [
+    "Giriş: güç elektroniğinin uygulama alanları ve temel ilkeleri (ÖÇ1)",
+    "Fourier analizi ve geçici durum analizi (ÖÇ1, ÖÇ5)",
+    "Diyot ve tristör: çalışma ilkeleri, karakteristikler, anahtarlama (ÖÇ2)",
+    "Temel doğrultucu analizi ve başarım ölçütleri (ÖÇ3, ÖÇ5)",
+    "Tek fazlı diyotlu (denetimsiz) doğrultucular (ÖÇ3, ÖÇ6)",
+    "Tek fazlı tristörlü (denetimli) doğrultucular (ÖÇ3, ÖÇ6)",
+    "Genel tekrar ve soru çözümü (ÖÇ1–ÖÇ5)",
+    "Üç fazlı denetimsiz doğrultucular (ÖÇ3, ÖÇ6)",
+    "Üç fazlı denetimli doğrultucular (ÖÇ3, ÖÇ4, ÖÇ6)",
+    "Yarı denetimli doğrultucular (ÖÇ3, ÖÇ6)",
+    "Çok darbeli doğrultucular: 12 darbeli temel yapı, 18/24 darbeliye genelleme (ÖÇ3, ÖÇ5)",
+    "Hat endüktansının etkisi: çakışma (ÖÇ3, ÖÇ5)",
+    "AA gerilim ayarlayıcıları (ÖÇ3, ÖÇ6)",
+    "Tristör kapı devreleri, kayıp analizi ve bastırıcı devreler (ÖÇ2, ÖÇ4)"
+   ],
+   "kod": "EEM3202"
+  },
+  {
+   "id": "elektrik-elektronik-elektrik-makineleri-2",
+   "ad": "Elektrik Makineleri II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 29,
+   "zorunluOrani": 0.79,
+   "konuBasliklari": [
+    "Asenkron motorun yapısı",
+    "Asenkron motorun çalışması ve temel kavramları",
+    "Asenkron motorun eşdeğer devresi",
+    "Asenkron motorlarda güç ve moment",
+    "Asenkron motorda verim",
+    "Asenkron motora yol verme işlemi",
+    "Bir fazlı asenkron motorlar",
+    "Senkron makinelerin yapısı ve endüklenen gerilim",
+    "Senkron makinelerin çeşitleri",
+    "Senkron makinelerin eşdeğer devreleri",
+    "Senkron makine karakteristikleri",
+    "Senkron generatörlerin paralel çalışması",
+    "Senkron motorlar, Senkron Motorlara yolverme",
+    "Senkron makinelerde güç ve moment, senkron kompansatör"
+   ],
+   "kod": "EEM3203"
+  },
+  {
+   "id": "elektrik-elektronik-sayisal-isaret-isleme",
+   "ad": "Sayısal İşaret İşleme",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 27,
+   "zorunluOrani": 0.15,
+   "konuBasliklari": [
+    "Ayrık Sinyal Tanımı, DSP uygulamaları",
+    "Sürekli zaman kesikli zaman ilişkısı",
+    "D/A Çevirim",
+    "Örnekleme, nicemleme, girişim",
+    "Fark denklemleri",
+    "FIR - IIR Tanım ve denklemleri",
+    "Konvolüsyon, korolasyon",
+    "LTI Sistemler",
+    "Z ve Ters Z Dönüşümleri",
+    "Filtreler",
+    "FFT / DFT",
+    "Tek boyutlu sinyallerin analizi",
+    "İki boyutlu sinyallerin analizi",
+    "Güncel sinyal işleme tekniklerinin analizi"
+   ],
+   "kod": "EEM3204"
+  },
+  {
+   "id": "elektrik-elektronik-mikroislemciler",
+   "ad": "Mikroişlemciler",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 23,
+   "zorunluOrani": 0.96,
+   "konuBasliklari": [
+    "Mikroişlemcilerin tarihi",
+    "Mikroişlemci mimarileri, hafıza yapıları ve bayraklar",
+    "8086 Mikroişlemcisi ve Assembly dili",
+    "8086 Mikroişlemcisinde matematiksel ve mantıksal işlemler",
+    "8086 Mikroişlemcisinde karar yapıları",
+    "8086 Mikroişlemcisinde döngüler",
+    "Mikroişlemcilerde yığın yapıları ve adresleme yöntemleri",
+    "Linux işletim sistemi üzerinde Assembly dili kullanarak konsol uygulamaları geliştirme",
+    "Mikrodenetleyici ile Mikroişlemci farkları",
+    "Mikrodenetleyiciler ile sayısal giriş-çıkış uygulamaları",
+    "Mikrodenetleyicilerde matematiksel, mantıksal işlemler, karar yapıları ve döngüler",
+    "Mikrodenetleyicilerde ADC ve DAC uygulamaları",
+    "Mikrodenetleyicilerde kesmeler ve zamanlayıcılar",
+    "Mikrodenetleyici uygulamaları"
+   ],
+   "kod": "EEM3205"
+  },
+  {
    "id": "elektrik-elektronik-elektrik-tesisleri",
    "ad": "Elektrik Tesisleri",
    "sinif": 3,
-   "donem": "Güz",
-   "okul": 13,
-   "zorunluOrani": 0.54,
+   "donem": "Bahar",
+   "okul": 17,
+   "zorunluOrani": 0.53,
    "konuBasliklari": [
     "A-) Orta Gerilim Nakil Hattı Projesi giriş, genel bilgiler, yönetmelikler, tip projeler",
     "Paftalar, güzergah belirlenmesi, hat profili",
@@ -1041,150 +1167,15 @@
     "Yayılı Yük Kavramı yardımıyla AG Dağıtımında kesit tayini ve kontrolu",
     "Sokak Aydınlatması, Trafo Ag Dağıtım Pano Resimleri"
    ],
-   "kod": "EEM3107"
-  },
-  {
-   "id": "elektrik-elektronik-haberlesme-1",
-   "ad": "Haberleşme",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "EEM3108"
-  },
-  {
-   "id": "elektrik-elektronik-kontrol-sistemleri-1",
-   "ad": "Kontrol Sistemleri",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 33,
-   "zorunluOrani": 0.97,
-   "konuBasliklari": [
-    "Otomatik Kontrol dersine Giriş",
-    "Sistemlerin Matematiksel modelleri. Laplace dönüşümü'nün kısaca tekrarı",
-    "Açık ve kapalı çevrimli kontrol sistemleri. Geri besleme kavramı",
-    "Transfer fonksiyonu (TF). Elektriksel devrelerde TF’nin elde edilmesi",
-    "Elektriksel devrelerde TF’nin elde edilmesi. Örnek uygulamalar",
-    "Kontrol blok diyagramları ve indirgenmesi",
-    "Kararlılık tanımı ve kararlılık test yöntemleri. Routh-Hurwitz kararlılık testi",
-    "Genlik ve faz eğrileri. Bode diyagramı",
-    "Elektriksel sistemlerin zaman domeni cevapları ve sürekli hal hataları",
-    "Kök yer eğrilerinin çizimi-I",
-    "Kök yer eğrilerinin çizimi-II",
-    "Faz ilerletici ve faz geriletici kontrolör tasarımı",
-    "P, PI, PD ve PID kontrol devrelerinin tasarlanması. Ziegler-Nichols yöntemi",
-    "Matlab/Simulink ile kontrol sistemlerinin tasarımı. Örnek uygulamalar"
-   ],
-   "kod": "EEM3201"
-  },
-  {
-   "id": "elektrik-elektronik-guc-elektronigi-1",
-   "ad": "Güç Elektroniği",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 27,
-   "zorunluOrani": 0.78,
-   "konuBasliklari": [
-    "Güç Elektroniğine Giriş, Yarı İletken Güç Elemanlarına Genel Bakış",
-    "Yarı İletken Anahtarların Karakteristikleri",
-    "AA-DA Dönüştürücülerin Yapısı ve Türleri",
-    "Doğrultucuların farklı yükler için davranışlarının İncelenmesi",
-    "Üç fazlı doğrultucular",
-    "AA-AA Dönüştürücüler (Kıyıcılar)",
-    "DA-DA Dönüştürücülerin (Kıyıcıların) Yapısı",
-    "Alçaltıcı, yükseltici ve alçaltıcı-yükseltici DA-DA dönüştürücüler",
-    "DA Güç Kaynakları",
-    "DA-AA Dönüştürücülerin (Eviricilerin) Yapısı ve türleri",
-    "Üç Fazlı eviriciler",
-    "Yarıiletken Elemanların ve Devrelerin Korunması",
-    "Endüstriyel Güç Elektroniği Uygulamaları",
-    "Motor sürücü Uygulamaları"
-   ],
-   "kod": "EEM3202"
-  },
-  {
-   "id": "elektrik-elektronik-elektrik-makineleri-2",
-   "ad": "Elektrik Makineleri II",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 23,
-   "zorunluOrani": 0.74,
-   "konuBasliklari": [
-    "Transformatörlerin Analizi, Ototransformatörler",
-    "Transformatörlerde yükte gerilim değişimi",
-    "Transformatörler ile ilgili problem çözümü",
-    "Asenkron Motorların Analizi",
-    "Asenkron Motorlara Yol Verme Ve Hız Kontrol Yöntemleri",
-    "Asenkron Motor Tasarımında Eğilimler, Asenkron Generatörler, Bir Fazlı Asenkron Motorlar",
-    "Asenkron Motorlar ile ilgili problem çözümleri",
-    "Senkron Motorların Analizi",
-    "Senkron Motorlara Yol Verme, Senkron Motorlarla Reaktif Güç Kontrolü",
-    "Doğru Akım Makinalarının Analizi",
-    "DA Generatörleri",
-    "Elektrikle Tahrik, hız moment karakteristikleri",
-    "Fan, pompa, band ve makina elemanları gibi genel sürücü uygulamaları için güç ve moment gereksinimi",
-    "Problem çözümü"
-   ],
-   "kod": "EEM3203"
-  },
-  {
-   "id": "elektrik-elektronik-sayisal-isaret-isleme",
-   "ad": "Sayısal İşaret İşleme",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 23,
-   "zorunluOrani": 0.17,
-   "konuBasliklari": [
-    "Ayrık zamanlı işaretler ve sistemler",
-    "Z-dönüşümü ve özellikler",
-    "Doğrusal zamanla-değişmez (DZD) sistemlerin z-bölgesinde analizi",
-    "Sürekli ve ayrık zamanlı işaretlerin frekans çözümlemesi",
-    "DZD sistemlerin frekans bölgesi analizi",
-    "İşaretlerin örneklenmesi ve yeniden oluşturulması",
-    "Ayrık Fourier dönüşümü (AFD) ve özellikleri",
-    "AFD uygulamaları",
-    "AFD'nin verimli hesaplanması",
-    "Ayrık zamanlı sistemlerin gerçeklenmesi",
-    "Filtre tasarımına giriş",
-    "Ayrık zamanlı FIR filtre tasarımı",
-    "Ayrık zamanlı IIR filtrelerin tasarımı",
-    "Filtre tasarım uygulaması"
-   ],
-   "kod": "EEM3204"
-  },
-  {
-   "id": "elektrik-elektronik-muhendislik-ekonomisi",
-   "ad": "Mühendislik Ekonomisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 16,
-   "zorunluOrani": 0.44,
-   "konuBasliklari": [
-    "Giriş: genel kavramlar, maliyet türleri, ölçek ekonomisi",
-    "Paranın zaman değeri, faiz türleri",
-    "Nakit akışları: eşit taksit tutarlı, aritmetik artışlı, geometrik artışlı",
-    "Ekonomik eşdeğer, Başa baş analizi, Yatırım analizi: PW, FW, AW, B/C",
-    "Yatırım analizi: IRR, ERR, Geri ödeme süresi",
-    "Alternatiflerin karşılaştırılması ve Ek yatırım analizi",
-    "Genel tekrar & Soru Çözümü",
-    "Fizibilite etüdü ve Excel hesaplamaları",
-    "Mühendislik ekonomisinin temel kavramları ve varsayımları, alternatif finansman yöntemleri",
-    "Yenileme analizi ve ekonomik ömür",
-    "İndeksler, enflasyonun yatırımlara etkisi ve döviz",
-    "Amortisman ve gelir vergisinin yatırımlara etkisi: DA, ABA, ÇABA",
-    "Risk ve belirsizlik altında yatırım analizleri",
-    "Genel tekrar & Excel'de soru çözümü"
-   ],
-   "kod": "EEM3205"
+   "kod": "EEM3206"
   },
   {
    "id": "elektrik-elektronik-girisimcilik-1",
    "ad": "Girişimcilik",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 10,
-   "zorunluOrani": 0.3,
+   "okul": 13,
+   "zorunluOrani": 0.38,
    "konuBasliklari": [
     "Girişimcilik ve İlgili Kavramlar",
     "Girişimcilik Türleri",
@@ -1201,15 +1192,15 @@
     "Girişimcilere Yönelik Destekler",
     "Girişimcilere Yönelik Destekler"
    ],
-   "kod": "EEM3206"
+   "kod": "EEM3207"
   },
   {
    "id": "elektrik-elektronik-yapay-zeka",
    "ad": "Yapay Zeka",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 10,
-   "zorunluOrani": 0.0,
+   "okul": 13,
+   "zorunluOrani": 0.08,
    "konuBasliklari": [
     "Yapay zekaya giriş, temel kavramlar",
     "Bilginin temsili",
@@ -1226,15 +1217,15 @@
     "Takviyeli Öğrenme",
     "Örnek uygulamalar"
    ],
-   "kod": "EEM3207"
+   "kod": "EEM3208"
   },
   {
    "id": "elektrik-elektronik-analog-haberlesme",
    "ad": "Analog Haberleşme",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.71,
+   "okul": 9,
+   "zorunluOrani": 0.78,
    "konuBasliklari": [
     "Haberleşme sistemlerinde temel kavramlar",
     "Frekans ve zaman domeninde sinyal analizi",
@@ -1251,32 +1242,6 @@
     "Faz Demodülasyonu",
     "Analog haberleşme sistemlerinde güncel uygulamalar ve teknolojiler"
    ],
-   "kod": "EEM3208"
-  },
-  {
-   "id": "elektrik-elektronik-yenilenebilir-enerji-sistemleri",
-   "ad": "Yenilenebilir Enerji Sistemleri",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Yenilenebilir Enerjiye Giriş",
-    "Enerji Biçimleri, dönüşümü ve verim, Fotovoltaik (FV) ve solar termal sistemler",
-    "Rüzgar türbinleri, biokütle ve biogaz sistemleri, jeotermal kaynaklar",
-    "FV sistemlerin tarihi gelişimi",
-    "FV sistemler",
-    "FV sistem elemanları",
-    "Rüzgar Enerji Santralleri",
-    "Rüzgar türbini generatör tipleri",
-    "Rüzgar türbinlerinde şebeke bağlantı kriterleri",
-    "Rüzgâr Türbin Enerjisine Yönelik Pratik Tahmin Yöntemi",
-    "Dalga, akıntı, gel-git enerjisi: fiziksel özellikler, wells türbinleri",
-    "Jeotermal Enerji, Jeotermal kaynakların fiziği, ısı pompalama prensibi",
-    "Bioenerji, Yakıt olarak biyokütle (bioliq), genel prensipler",
-    "Türkiye’de YEK santral kurulum süreci",
-    "Enerji depolama yöntemleri, batarya tipleri ve sistemler"
-   ],
    "kod": "EEM3209"
   },
   {
@@ -1284,8 +1249,8 @@
    "ad": "Haberleşme Sistemleri",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.67,
+   "okul": 9,
+   "zorunluOrani": 0.56,
    "konuBasliklari": [
     "Giriş, İşaretler ve Sistemler Tekrarı",
     "Fourier Gösterimleri",
@@ -1309,8 +1274,8 @@
    "ad": "Yüksek Gerilim Tekniği",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 28,
-   "zorunluOrani": 0.46,
+   "okul": 36,
+   "zorunluOrani": 0.47,
    "konuBasliklari": [
     "Yüksek Gerilim hakkında genel bilgiler ve tanımlar",
     "Yüksek gerilim çeşitleri ve tanımları",
@@ -1334,7 +1299,7 @@
    "ad": "Görüntü İşleme",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 12,
+   "okul": 17,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Görüntü işlemenin amacı, Renkli ve gri tonlu görüntüler, Sayısal görüntü türleri",
@@ -1355,36 +1320,11 @@
    "kod": "EEM4102"
   },
   {
-   "id": "elektrik-elektronik-guc-sistemleri-analizi-1",
-   "ad": "Güç Sistemleri Analizi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 11,
-   "zorunluOrani": 0.18,
-   "konuBasliklari": [
-    "Elektrik güç sistemlerinin bileşenleri",
-    "Tek ve üç-fazlı sistemlerde güç kavramı",
-    "Birim değer güç sistemi modeli",
-    "Güç akışına giriş, bara admitans matrisi",
-    "Lineer olmayan cebirsel eşitliklerin çözümü",
-    "Gauss-Seidel yöntemi ile güç akışı çözümü",
-    "Gauss-Seidel yöntemi ile güç akışı çözümü (devam)",
-    "Newton-Raphson yöntemi ile güç akışı çözümü",
-    "Newton-Raphson yöntemi ile güç akışı çözümü (devam)",
-    "Fast-Decoupled yöntemi ile güç akışı çözümü",
-    "Siemens PSS/E yazılımı ile güç akışı hesaplamalarının yapılması",
-    "Optimal güç akışı çözümü",
-    "Optimal güç akışı çözümü (devam)",
-    "MATLAB üzerinde optimal güç akışı uygulaması"
-   ],
-   "kod": "EEM4103"
-  },
-  {
    "id": "elektrik-elektronik-mikrodalga-teknigi-1",
    "ad": "Mikrodalga Tekniği",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 11,
+   "okul": 16,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Frekans spektrumu, anten kavramı, uydu denklemi, radar kesit alanı",
@@ -1402,15 +1342,15 @@
     "Mikrodalga Pasif Elemanlar",
     "Mikrodalga Hatlarda Ölçme"
    ],
-   "kod": "EEM4104"
+   "kod": "EEM4103"
   },
   {
    "id": "elektrik-elektronik-sayisal-haberlesme",
    "ad": "Sayısal Haberleşme",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 10,
-   "zorunluOrani": 0.1,
+   "okul": 14,
+   "zorunluOrani": 0.14,
    "konuBasliklari": [
     "Sayısal haberleşmeye giriş ve temel haberleşme matematiği",
     "Analog-Sayısal dönüşüm, örnekleme",
@@ -1427,6 +1367,31 @@
     "Kaynak kodlama teoremi ve algoritmaları",
     "İletişim kanallarının modellemesi ve kanal kapasitesi"
    ],
+   "kod": "EEM4104"
+  },
+  {
+   "id": "elektrik-elektronik-guc-sistemleri-analizi-1",
+   "ad": "Güç Sistemleri Analizi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 13,
+   "zorunluOrani": 0.23,
+   "konuBasliklari": [
+    "Elektrik güç sistemlerinin bileşenleri",
+    "Tek ve üç-fazlı sistemlerde güç kavramı",
+    "Birim değer güç sistemi modeli",
+    "Güç akışına giriş, bara admitans matrisi",
+    "Lineer olmayan cebirsel eşitliklerin çözümü",
+    "Gauss-Seidel yöntemi ile güç akışı çözümü",
+    "Gauss-Seidel yöntemi ile güç akışı çözümü (devam)",
+    "Newton-Raphson yöntemi ile güç akışı çözümü",
+    "Newton-Raphson yöntemi ile güç akışı çözümü (devam)",
+    "Fast-Decoupled yöntemi ile güç akışı çözümü",
+    "Siemens PSS/E yazılımı ile güç akışı hesaplamalarının yapılması",
+    "Optimal güç akışı çözümü",
+    "Optimal güç akışı çözümü (devam)",
+    "MATLAB üzerinde optimal güç akışı uygulaması"
+   ],
    "kod": "EEM4105"
   },
   {
@@ -1434,8 +1399,8 @@
    "ad": "Aydınlatma Tekniği",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 10,
-   "zorunluOrani": 0.2,
+   "okul": 12,
+   "zorunluOrani": 0.17,
    "konuBasliklari": [
     "Aydınlatma tekniği konusuna genel bir giriş",
     "Işık, göz ve görme olayı",
@@ -1455,11 +1420,36 @@
    "kod": "EEM4106"
   },
   {
+   "id": "elektrik-elektronik-endustriyel-elektronik",
+   "ad": "Endüstriyel Elektronik",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 11,
+   "zorunluOrani": 0.09,
+   "konuBasliklari": [
+    "Mikro denetleyicilerin Genel Tanıtımı",
+    "PIC 18F452 Mikro denetleyicilerinin Genel Özellikleri ve Program Hafıza Yapısı",
+    "PIC 18F452 Mikro denetleyicilerinin Program Hafıza Yapısı",
+    "PIC 18F452 Mikro denetleyicilerinin Veri Hafıza Yapısı",
+    "PIC 18F452 Mikro denetleyicilerinin Komut Seti ve Direktifleri",
+    "PIC 18F452 Mikro denetleyicilerinin Adresleme Metotları ve Makro Tanımlamaları",
+    "Örnek programlar",
+    "PIC 18F452 mikrodenetleyicisine led ve buton bağlantısının yapılması ve örnek programlarının yazılması",
+    "PIC 18F452 mikrodenetleyicisine SSD ve tuş takımı bağlantısının yapılması ve örnek programlarının yazılması",
+    "PIC 18F452 mikrodenetleyicisinde kesme özelliği",
+    "PIC 18F452 mikrodenetleyicisinde zamanlayıcı özelliğinin anlatılması ve örnek programlarının yazılması",
+    "PIC 18F452 mikrodenetleyicisine LCD bağlantısının yapılması ve örnek programlarının yazılması",
+    "PIC 18F452 mikrodenetleyiciside ADC modülünün anlatılması ve örnek programlarının yazılması",
+    "Genel değerlendirme"
+   ],
+   "kod": "EEM4107"
+  },
+  {
    "id": "elektrik-elektronik-ozel-elektrik-makineleri-1",
    "ad": "Özel Elektrik Makineleri",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 10,
+   "okul": 11,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Elektrik Makinalarına Giriş",
@@ -1477,70 +1467,20 @@
     "Relüktans Motorların Yapısı ve Çalışma Prensipleri",
     "Anahtarlamalı, Senkron ve Hibrit Relüktans Motorlar"
    ],
-   "kod": "EEM4107"
-  },
-  {
-   "id": "elektrik-elektronik-endustriyel-elektronik",
-   "ad": "Endüstriyel Elektronik",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.11,
-   "konuBasliklari": [
-    "Mikro denetleyicilerin Genel Tanıtımı",
-    "PIC 18F452 Mikro denetleyicilerinin Genel Özellikleri ve Program Hafıza Yapısı",
-    "PIC 18F452 Mikro denetleyicilerinin Program Hafıza Yapısı",
-    "PIC 18F452 Mikro denetleyicilerinin Veri Hafıza Yapısı",
-    "PIC 18F452 Mikro denetleyicilerinin Komut Seti ve Direktifleri",
-    "PIC 18F452 Mikro denetleyicilerinin Adresleme Metotları ve Makro Tanımlamaları",
-    "Örnek programlar",
-    "PIC 18F452 mikrodenetleyicisine led ve buton bağlantısının yapılması ve örnek programlarının yazılması",
-    "PIC 18F452 mikrodenetleyicisine SSD ve tuş takımı bağlantısının yapılması ve örnek programlarının yazılması",
-    "PIC 18F452 mikrodenetleyicisinde kesme özelliği",
-    "PIC 18F452 mikrodenetleyicisinde zamanlayıcı özelliğinin anlatılması ve örnek programlarının yazılması",
-    "PIC 18F452 mikrodenetleyicisine LCD bağlantısının yapılması ve örnek programlarının yazılması",
-    "PIC 18F452 mikrodenetleyiciside ADC modülünün anlatılması ve örnek programlarının yazılması",
-    "Genel değerlendirme"
-   ],
    "kod": "EEM4108"
-  },
-  {
-   "id": "elektrik-elektronik-bilgisayar-aglari",
-   "ad": "Bilgisayar Ağları",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Bilgisayar ağlarına giriş, terminoloji, arayüzler, iletişim alt ağı",
-    "Katmanlar, protokollar, ağ mimarileri",
-    "Standardization, OSI Reference Model, TCP/IP Reference Model, layer data units",
-    "Fiziksel Katman, veri iletişimi, iletişim, kanal özellikleri",
-    "Devre anahtarlama, mesaj anahtarlama, paket anahtarlama",
-    "Kablolu ve mobil telefon sistemleri, çoklama, kodekler, modemler, xDSL",
-    "Veri Bağlantı Katmanı tasarım sorunları, çerçeve sınırları, akış kontrolü, hata algılama ve kurtarma",
-    "Veri Bağlantı Katmanı protokolleri, kayan pencere protokolleri, protokol performansı",
-    "Ortam Erişim Kontrolü, kanal tahsis sorunu, CSMA/CD",
-    "Ethernet, hubs and switches, VLANs",
-    "Network Layer design issues, congestion control, routing",
-    "Yönlendirme algoritmaları, mesafe vektörü yönlendirmesi, bağlantı durumu yönlendirmesi",
-    "İnternet Protokolü: IP adresleri, adres sınıfları, alt ağlar, maskeler. İlişkili protokoller",
-    "Taşıma katmanı hizmetleri, taşıma protokolleri ve ağ programlamasına giriş"
-   ],
-   "kod": "EEM4109"
   },
   {
    "id": "elektrik-elektronik-optoelektronik-1",
    "ad": "Optoelektronik",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 11,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Işıma teorisi, ışığın dalga ve parçacık yapısı",
     "Işığın elektromanyetik teorisi, ışınların yayılması, küresel dalgalar",
     "Gauss huzmeleri, Fourier optiği, Atom, molekül ve katıların optik spektrumları",
-    "Polarizasyon, Anisotropi, Çift kırınım, Pockel, Faraday ve Kerr etkileri",
+    "Polarizasyon, Anisotropi, Çift kırınım, Pocket, Faraday ve Kerr etkileri",
     "Optik ışımanın modülasyonu ve deteksiyonu: gürültü, girişim, kırınım, görüntüleme",
     "Ses ve ışığın girişimi. Lazerler, optik dalga kılavuzları, fiberler",
     "Rezonatörler ve uygulamaları, fiberoptik ve uygulamaları",
@@ -1552,7 +1492,182 @@
     "Kızılötesi aydınlatma ve gece görüş sistemleri",
     "Kızılötesi haberleşme sistemleri"
    ],
+   "kod": "EEM4109"
+  },
+  {
+   "id": "elektrik-elektronik-bilgisayar-aglari",
+   "ad": "Bilgisayar Ağları",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 10,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "İletişim ağlarına giriş ve ağ kavramlarının gelişimi",
+    "Ağ topolojilerini kavrama",
+    "Ağ kablo çeşitleri ve seçimi",
+    "İletişim standartları , OSI modeli, ve paket yapıları",
+    "Ağ cihazları (Modem, Router, Switch, Hub)",
+    "Yerel İletişim ağları (MAC CSMA /CD)",
+    "Uzak Alan ve Metropolitan İletişim Ağları",
+    "Uygulama Katmanı",
+    "İletim Katmanı",
+    "Ağ Katmanı",
+    "IP Adresleme",
+    "Veri Katmanı",
+    "Anahtarlayıcı",
+    "Fiziksel katman"
+   ],
    "kod": "EEM4110"
+  },
+  {
+   "id": "elektrik-elektronik-yenilenebilir-enerji-sistemleri",
+   "ad": "Yenilenebilir Enerji Sistemleri",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Yenilenebilir Enerjiye Giriş",
+    "Enerji Biçimleri, dönüşümü ve verim, Fotovoltaik (FV) ve solar termal sistemler",
+    "Rüzgar türbinleri, biokütle ve biogaz sistemleri, jeotermal kaynaklar",
+    "FV sistemlerin tarihi gelişimi",
+    "FV sistemler",
+    "FV sistem elemanları",
+    "Rüzgar Enerji Santralleri",
+    "Rüzgar türbini generatör tipleri",
+    "Rüzgar türbinlerinde şebeke bağlantı kriterleri",
+    "Rüzgâr Türbin Enerjisine Yönelik Pratik Tahmin Yöntemi",
+    "Dalga, akıntı, gel-git enerjisi: fiziksel özellikler, wells türbinleri",
+    "Jeotermal Enerji, Jeotermal kaynakların fiziği, ısı pompalama prensibi",
+    "Bioenerji, Yakıt olarak biyokütle (bioliq), genel prensipler",
+    "Türkiye’de YEK santral kurulum süreci",
+    "Enerji depolama yöntemleri, batarya tipleri ve sistemler"
+   ],
+   "kod": "EEM4111"
+  },
+  {
+   "id": "elektrik-elektronik-yenilenebilir-enerji-kaynaklari",
+   "ad": "Yenilenebilir Enerji Kaynakları",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.11,
+   "konuBasliklari": [
+    "Yenilenebilir ve yenilenemeyen enerji",
+    "Fosil Yakıtlar",
+    "Yenilenebilir Enerji Kaynakları",
+    "Güneş Enerjisi",
+    "Rüzgar Enerjisi",
+    "Dalga Enerjisi",
+    "Jeotermal Enerji",
+    "Hidrolik enerji",
+    "Hidrojen Enerjisi ve Yakıt Pilleri",
+    "Biyokütle",
+    "Biyodizel ve Biyoetanol",
+    "Biyogaz",
+    "Alternatif enerji kaynakları",
+    "Yenilenebilir ve alternatif enerji türlerinin karşılaştırılması"
+   ],
+   "kod": "EEM4112"
+  },
+  {
+   "id": "elektrik-elektronik-antenler-ve-propagasyon-1",
+   "ad": "Antenler ve Propagasyon",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Antenlere ve elektromanyetik dalga yayılımına giriş",
+    "Elektromanyetik dalga temelleri",
+    "Anten parametreleri: radyasyon desenleri, kazanç ve yönlülük",
+    "Dipol ve monopole antenler",
+    "Halka ve açıklık antenler",
+    "Boynuz antenler ve dalga kılavuzları",
+    "Mikroşerit yama antenler",
+    "Anten dizileri ve hüzmeleme teknikleri",
+    "Radyasyon mekanizmaları ve alan bölgeleri",
+    "Serbest uzay ve yer dalgası yayılımı",
+    "İyonosferik yayılım ve troposferik etkiler",
+    "Bağlantı bütçesi analizi ve pratik tasarım hususları",
+    "İleri düzey anten uygulamaları ve yeni teknolojiler",
+    "Genel Tekrar"
+   ],
+   "kod": "EEM4113"
+  },
+  {
+   "id": "elektrik-elektronik-gomulu-sistemler",
+   "ad": "Gömülü Sistemler",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 8,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Gömülü sistemlerin temel yapısı",
+    "Gömülü Sistem Problemlerini çözme metotları",
+    "Gerçek zamanlı işletim sistemleri",
+    "Gömülü Sistem Geliştirme süreci ve Mikro kontrol devreleri",
+    "Gömülü Sistemlerde kullanılan donanım araçları",
+    "Gömülü sistemler için programlama metotları",
+    "Gömülü sistemlerde Dijital giriş/çıkış uygulamaları",
+    "Gömülü sistemlerde Analog giriş/çıkış uygulamaları",
+    "Gömülü sistemlerde Seri iletişim uygulamaları",
+    "Gömülü sistemlerde Hafıza kullanım uygulamaları",
+    "STM32 ile gömülü sistem uygulaması-1",
+    "STM32 ile gömülü sistem uygulaması-2",
+    "STM32 ile gömülü sistem uygulaması-3",
+    "STM32 ile gömülü sistem uygulaması-4"
+   ],
+   "kod": "EEM4114"
+  },
+  {
+   "id": "elektrik-elektronik-makine-ogrenmesi-1",
+   "ad": "Makine Öğrenmesine Giriş",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 8,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Makine öğrenmesine giriş",
+    "Çok katmanlı neron ile sınıflandırma",
+    "CNN ve aktivasyon fonksiyonları",
+    "Datasetin hazırlanması",
+    "Sınıflandırma ve regrasyon için farklı hata fonksiyonlarının seçilmesi",
+    "Pytorch derin öğrenme kütüphanesinin tanıtılması",
+    "R-CNN ve Fast R-CNN ile nesne tespiti",
+    "YOLO ve SSD ile nesne tespiti",
+    "Nesne Tespitinde performans degerlendirmesi",
+    "Fotoğraf segmentasyonu",
+    "Pekiştirmeli öğrenme 1",
+    "Pekiştirmeli öğrenme 2",
+    "Gözetmensiz öğrenme 1",
+    "Gözetmensiz öğrenme 2"
+   ],
+   "kod": "EEM4115"
+  },
+  {
+   "id": "elektrik-elektronik-sayisal-kontrol-sistemleri",
+   "ad": "Sayısal Kontrol Sistemleri",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 8,
+   "zorunluOrani": 0.12,
+   "konuBasliklari": [
+    "Sayısal Kontrol sistemlerine giriş ve tasarım yaklaşımları",
+    "Doğrusal, ayrık-zaman dinamik sistem analizi darbe ve basamak cevapları, frekans cevabı",
+    "Transfer fonksiyonu, sıfır ve kutuplar, kararlılık analizi Routh-Jury testi",
+    "Geribeslemeli sürekli zaman denetleyici sistemlerin de tasarım yaklaşımları kök-yer eğrileri ve Bode",
+    "Ayrık eşdeğer sistemler örnekleme, A/D, D/A dönüştürücüler",
+    "Sürekli zaman sistemlerin ayrık eşdeğerlerinin elde edilmesi, tutucular",
+    "PID denetleyiciler ve ayrık eşdeğerleri",
+    "Sayısal tasarım yaklaşımları ve kontrol sistem istekleri",
+    "Kök-yer eğrisi ve Bode benzeme teknikleri kullanarak sayısal denetleyici tasarımı",
+    "Doğrudan kök-yer eğrisi ile sayısal denetleyici tasarımı",
+    "W-dönüşümü ile Bode diyagramları kullanarak sayısal denetleyici tasarımı",
+    "Durum-uzay denklemleri",
+    "Durum geribesleme ile denetleyici tasarımı"
+   ],
+   "kod": "EEM4116"
   },
   {
    "id": "elektrik-elektronik-yapay-sinir-aglari",
@@ -1577,232 +1692,32 @@
     "Yapay sinir ağı araç kutusu kullanarak yapay sinir ağı uygulamaları",
     "Yapay sinir ağları modellerinin ve öğrenme algoritmalarının değerlendirilmesi"
    ],
-   "kod": "EEM4111"
-  },
-  {
-   "id": "elektrik-elektronik-antenler-ve-propagasyon-1",
-   "ad": "Antenler ve Propagasyon",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Antenlere ve elektromanyetik dalga yayılımına giriş",
-    "Elektromanyetik dalga temelleri",
-    "Anten parametreleri: radyasyon desenleri, kazanç ve yönlülük",
-    "Dipol ve monopole antenler",
-    "Halka ve açıklık antenler",
-    "Boynuz antenler ve dalga kılavuzları",
-    "Mikroşerit yama antenler",
-    "Anten dizileri ve hüzmeleme teknikleri",
-    "Radyasyon mekanizmaları ve alan bölgeleri",
-    "Serbest uzay ve yer dalgası yayılımı",
-    "İyonosferik yayılım ve troposferik etkiler",
-    "Bağlantı bütçesi analizi ve pratik tasarım hususları",
-    "İleri düzey anten uygulamaları ve yeni teknolojiler",
-    "Genel Tekrar"
-   ],
-   "kod": "EEM4112"
-  },
-  {
-   "id": "elektrik-elektronik-yenilenebilir-enerji-kaynaklari",
-   "ad": "Yenilenebilir Enerji Kaynakları",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Yenilenebilir ve yenilenemeyen enerji",
-    "Fosil Yakıtlar",
-    "Yenilenebilir Enerji Kaynakları",
-    "Güneş Enerjisi",
-    "Rüzgar Enerjisi",
-    "Dalga Enerjisi",
-    "Jeotermal Enerji",
-    "Hidrolik enerji",
-    "Hidrojen Enerjisi ve Yakıt Pilleri",
-    "Biyokütle",
-    "Biyodizel ve Biyoetanol",
-    "Biyogaz",
-    "Alternatif enerji kaynakları",
-    "Yenilenebilir ve alternatif enerji türlerinin karşılaştırılması"
-   ],
-   "kod": "EEM4113"
-  },
-  {
-   "id": "elektrik-elektronik-sayisal-kontrol-sistemleri",
-   "ad": "Sayısal Kontrol Sistemleri",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.14,
-   "konuBasliklari": [
-    "Sayısal Kontrol sistemlerine giriş ve tasarım yaklaşımları",
-    "Doğrusal, ayrık-zaman dinamik sistem analizi darbe ve basamak cevapları, frekans cevabı",
-    "Transfer fonksiyonu, sıfır ve kutuplar, kararlılık analizi Routh-Jury testi",
-    "Geribeslemeli sürekli zaman denetleyici sistemlerin de tasarım yaklaşımları kök-yer eğrileri ve Bode",
-    "Ayrık eşdeğer sistemler örnekleme, A/D, D/A dönüştürücüler",
-    "Sürekli zaman sistemlerin ayrık eşdeğerlerinin elde edilmesi, tutucular",
-    "PID denetleyiciler ve ayrık eşdeğerleri",
-    "Sayısal tasarım yaklaşımları ve kontrol sistem istekleri",
-    "Kök-yer eğrisi ve Bode benzeme teknikleri kullanarak sayısal denetleyici tasarımı",
-    "Doğrudan kök-yer eğrisi ile sayısal denetleyici tasarımı",
-    "W-dönüşümü ile Bode diyagramları kullanarak sayısal denetleyici tasarımı",
-    "Durum-uzay denklemleri",
-    "Durum geribesleme ile denetleyici tasarımı"
-   ],
-   "kod": "EEM4114"
-  },
-  {
-   "id": "elektrik-elektronik-gomulu-sistem-tasarimi",
-   "ad": "Gömülü Sistem Tasarımı",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.29,
-   "konuBasliklari": [
-    "Gömülü Sistem Nedir",
-    "Gömülü Sistem Donanım Yapıları",
-    "İşlemci, entegre devre ve tasarım teknolojilerinin incelenmesi",
-    "Genel ve özel amaçlı gömülü sistem donanımları",
-    "Gömülü sistem yazılımları",
-    "Gömülü sistemlerde zamanlayıcılar",
-    "Mikro kontrol devreleri",
-    "Gömülü Sistem Tasarımı - Kısım 1",
-    "Gömülü Sistem Tasarımı - Kısım 2",
-    "Gömülü Sistemlerde hafıza elemanları, Çevre birimleri, kesmeler",
-    "Gömülü Sistem Uygulamaları - Kısım 1",
-    "Haberleşme Protokolleri",
-    "Gömülü Sistem Uygulamaları - Kısım 2",
-    "Sensör sinyal işleme ve kontrol kuramı",
-    "Yarı Yıl Sonu Sınavı"
-   ],
-   "kod": "EEM4115"
-  },
-  {
-   "id": "elektrik-elektronik-elektrik-enerjisi-uretimi",
-   "ad": "Elektrik Enerjisi Üretimi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 0.33,
-   "konuBasliklari": [
-    "Elektrik enerjisi üretimine giriş",
-    "Enerji üretiminde kullanılan kaynaklar ve elektrik santrallerinin sınıflandırılması",
-    "Santral işletmecisi ve tüketici için elektrik enerjisi maliyeti",
-    "Termik santraller",
-    "Buhar santralleri",
-    "Gaz türbini santralleri ve nükleer santraller",
-    "Hidroelektrik santrallar",
-    "Kojenerasyon ve kombine çevrim santraller",
-    "Yük-frekans kontrolü",
-    "Yenilebilir enerji kaynaklarından elektrik üretimi",
-    "Senkron generatörler için uyarma sistemleri ve gerilim kontrolü",
-    "Dizel jeneratörler",
-    "Santrallerde koruma yöntemleri ve ölçme ekipmanları",
-    "Elektrik enerji üretiminde güncel uygulamalar"
-   ],
-   "kod": "EEM4116"
-  },
-  {
-   "id": "elektrik-elektronik-gomulu-sistemler",
-   "ad": "Gömülü Sistemler",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Gömülü sistemlerin temel yapısı",
-    "Gömülü Sistem Problemlerini çözme metotları",
-    "Gerçek zamanlı işletim sistemleri",
-    "Gömülü Sistem Geliştirme süreci ve Mikro kontrol devreleri",
-    "Gömülü Sistemlerde kullanılan donanım araçları",
-    "Gömülü sistemler için programlama metotları",
-    "Gömülü sistemlerde Dijital giriş/çıkış uygulamaları",
-    "Gömülü sistemlerde Analog giriş/çıkış uygulamaları",
-    "Gömülü sistemlerde Seri iletişim uygulamaları",
-    "Gömülü sistemlerde Hafıza kullanım uygulamaları",
-    "STM32 ile gömülü sistem uygulaması-1",
-    "STM32 ile gömülü sistem uygulaması-2",
-    "STM32 ile gömülü sistem uygulaması-3",
-    "STM32 ile gömülü sistem uygulaması-4"
-   ],
    "kod": "EEM4117"
   },
   {
-   "id": "elektrik-elektronik-bilgisayar-mimarisi",
-   "ad": "Bilgisayar Mimarisi",
+   "id": "elektrik-elektronik-haberlesme-elektronigi",
+   "ad": "Haberleşme Elektroniği",
    "sinif": 4,
-   "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 0.0,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.12,
    "konuBasliklari": [
-    "Dersin tanıtımı",
-    "Asenkron sıralı devre analizi",
-    "Asenkron sıralı devre tasarımı",
-    "Algoritmik Durum Makineleri",
-    "Kaydediciler",
-    "Basit bilgisayar sistemi",
-    "CPU organizasyonu",
-    "Aritmetik mantik unitesi",
-    "Mikroprogramlama giriş",
-    "Mikroprogramlama",
-    "Aritmetik işlemci tasarımı",
-    "Aritmetik algoritmalar",
-    "Bellek organizasyonu",
-    "Çoklu işlemcili sistemler"
+    "Temel İletişim Kavramları",
+    "İletişim Sistemlerinde Bileşenler",
+    "Genlik Modülasyonu",
+    "Açı Modülasyonu",
+    "İletişim Devreleri",
+    "Empedans Eşleştirme",
+    "RF Filtreleri",
+    "RF Amplifikatörleri",
+    "Verici (Tx) Sistemleri",
+    "Verici (Tx) Bileşenleri",
+    "Verici (Tx) Yapıları",
+    "Alıcı (Rx) Sistemleri",
+    "Rx Sistem Bileşenleri",
+    "Rx Yapıları"
    ],
-   "kod": "EEM4118"
-  },
-  {
-   "id": "elektrik-elektronik-tip-elektronigi",
-   "ad": "Tip Elektroniği",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Tıp Elektroniğine Giriş: Genel Bakış ve Önemi",
-    "Hücre Elektriği: Zarı Potansiyeli ve İyon Kanalları",
-    "Biyosinyaller: Tanımı, Türleri ve Ölçüm Teknikleri",
-    "İnsan Enstrümantasyon Sistemleri: Sensörler ve Elektrotlar",
-    "Elektrosefalografi (EEG): Prensipler ve Uygulamalar",
-    "Elektrokardiyografi (EKG): Prensipler ve Sinyal Analizi",
-    "Elektromiyografi (EMG): Ölçüm ve Klinik Uygulamalar",
-    "Medikal Görüntüleme: X-Ray, MRI, BT ve Ultrason",
-    "Tıp Elektroniğinde Sinyal İşleme: Filtreleme ve Amplifikasyon",
-    "Biyomedikal Sinyal Alma Sistemleri",
-    "Hasta İzleme Sistemleri: Türleri ve Uygulamaları",
-    "Kardiyovasküler Cihazlar: Pacemaker ve Defibrilatörler",
-    "Nörolojik Cihazlar: Beyin Stimülasyonu ve Nöroprotezikler",
-    "Tıp Elektroniği Gelecek Trendler ve Yeni Teknolojiler"
-   ],
-   "kod": "EEM4119"
-  },
-  {
-   "id": "elektrik-elektronik-makine-ogrenmesi",
-   "ad": "Makine Öğrenmesine Giriş",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Makine öğrenmesine giriş",
-    "Olasılık, İstatistik ve lineer cebir hatırlatması- I",
-    "Olasılık, İstatistik ve lineer cebir hatırlatması- II",
-    "Gözetimli Öğrenme- I",
-    "Gözetimli Öğrenme- II",
-    "Bayes Öğrenmesi",
-    "Parametrik Yöntemler",
-    "Boyut azaltma",
-    "Gözetimsiz Öğrenme",
-    "Parametrik olmayan yöntemler",
-    "Lineer sınıflandırma",
-    "Destek vektör makinaları",
-    "Yapay sinir ağları",
-    "Farklı öğrenme yöntemlerinin değerlendirmesi ve karşılaştırması"
-   ],
-   "kod": "EEM4120"
+   "kod": "EEM4201"
   }
  ]
 }

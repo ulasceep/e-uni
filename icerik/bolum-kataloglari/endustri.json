@@ -1,6 +1,6 @@
 {
  "bolum": "endustri",
- "okulSayisi": 29,
+ "okulSayisi": 35,
  "kaynaklar": [
   {
    "universite": "Alanya Alaaddin Keykubat Üniversitesi",
@@ -43,6 +43,11 @@
    "kaynak": "https://obs.harran.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5870"
   },
   {
+   "universite": "Hasan Kalyoncu Üniversitesi",
+   "program": "Endüstri Mühendisliği",
+   "kaynak": "https://obs.hku.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=304"
+  },
+  {
    "universite": "İskenderun Teknik Üniversitesi",
    "program": "Endüstri Mühendisliği",
    "kaynak": "https://obs.iste.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5697"
@@ -63,6 +68,11 @@
    "kaynak": "https://obs.rumeli.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1058"
   },
   {
+   "universite": "İstanbul Sağlık ve Sosyal Bilimler Meslek Yüksekokulu",
+   "program": "Endüstri Mühendisliği",
+   "kaynak": "https://obs.istun.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=602001"
+  },
+  {
    "universite": "İstanbul Sağlık ve Teknoloji Üniversitesi",
    "program": "Endüstri Mühendisliği",
    "kaynak": "https://obs.istun.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=602001"
@@ -71,6 +81,11 @@
    "universite": "İstanbul Ticaret Üniversitesi",
    "program": "Endüstri Mühendisliği Lisans %30(İngilizce)",
    "kaynak": "https://obs.ticaret.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=545"
+  },
+  {
+   "universite": "Kahramanmaraş İstiklal Üniversitesi",
+   "program": "ENDÜSTRİ MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.istiklal.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=10239"
   },
   {
    "universite": "Karabük Üniversitesi",
@@ -91,6 +106,16 @@
    "universite": "Kütahya Dumlupınar Üniversitesi",
    "program": "Endüstri Mühendisliği",
    "kaynak": "https://obs.dpu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=13161"
+  },
+  {
+   "universite": "Necmettin Erbakan Üniversitesi",
+   "program": "ENDÜSTRİ MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.erbakan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1004"
+  },
+  {
+   "universite": "Nuh Naci Yazgan Üniversitesi",
+   "program": "Endüstri Mühendisliği",
+   "kaynak": "https://obs.nny.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5608"
   },
   {
    "universite": "OSTİM Teknik Üniversitesi",
@@ -133,6 +158,11 @@
    "kaynak": "https://ubys.medeniyet.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
   },
   {
+   "universite": "İzmir Demokrasi Üniversitesi",
+   "program": "Mühendislik Fakültesi - Endüstri Mühendisliği Bölümü / Endüstri Mühendisliği",
+   "kaynak": "https://ubys.idu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
    "universite": "Ondokuz Mayıs Üniversitesi",
    "program": "Mühendislik Fakültesi Dekanlığı - Endüstri Mühendisliği Bölümü / Endüstri Mühendisliği",
    "kaynak": "https://ubys.omu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
@@ -151,42 +181,42 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 26
-  },
-  {
-   "ortak": "ataturk-ilkeleri-2",
-   "okul": 26
+   "okul": 31
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 25
+   "okul": 30
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 25
+   "okul": 30
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 30
   },
   {
    "ortak": "matematik-2",
-   "okul": 23
+   "okul": 29
   },
   {
    "ortak": "matematik-1",
-   "okul": 22
+   "okul": 28
   },
   {
    "ortak": "fizik-1",
-   "okul": 22
+   "okul": 26
   },
   {
    "ortak": "lineer-cebir",
-   "okul": 18
+   "okul": 22
   },
   {
    "id": "endustri-genel-kimya",
    "ad": "Genel Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 22,
+   "okul": 27,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Genel bilgilendirme, Maddenin özellikleri ve ölçümü",
@@ -211,7 +241,7 @@
    "ad": "Endüstri Mühendisliğine Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 19,
+   "okul": 23,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Ahlak ve Etik Kavramları, Mühendislikte Meslek Ahlakı",
@@ -261,8 +291,8 @@
    "ad": "Bilgisayar Programlama I",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 21,
-   "zorunluOrani": 1.05,
+   "okul": 26,
+   "zorunluOrani": 1.04,
    "konuBasliklari": [
     "Temel Kavramlar, Algoritmaya Giriş",
     "Algoritma ve Program Geliştirme Süreci",
@@ -286,7 +316,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 20,
+   "okul": 24,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Genel Bilgiler ve Yük Dağılımları",
@@ -311,7 +341,7 @@
    "ad": "Bilgisayar Destekli Teknik Resim",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 11,
+   "okul": 13,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Teknik resmin önemi, teknik resim araç ve gereçlerinin tanıtımı, resim kağıtları",
@@ -335,8 +365,8 @@
    "ad": "Genel Ekonomi",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 1.0,
+   "okul": 7,
+   "zorunluOrani": 0.86,
    "konuBasliklari": [
     "Modern Ekonomi Biliminin Gelişim Süreci",
     "Görünmeyen El Mekanizması, Arz-Talep-Fiyat Kavramları",
@@ -360,8 +390,8 @@
    "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 27,
-   "zorunluOrani": 0.93,
+   "okul": 32,
+   "zorunluOrani": 0.94,
    "konuBasliklari": [
     "Giriş",
     "İş sağlığı ve güvenliği kavram ve kurallarının gelişimi",
@@ -385,7 +415,7 @@
    "ad": "Olasılık ve İstatistik I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 12,
+   "okul": 14,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Ders Tanıtımı",
@@ -410,7 +440,7 @@
    "ad": "Bilgisayar Programlama II",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 12,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Genel Tekrar",
@@ -428,6 +458,31 @@
     "Web programlamaya giriş: Raporlama"
    ],
    "kod": "END2103"
+  },
+  {
+   "id": "olasilik",
+   "ad": "Olasılık",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 10,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Olasılık Teorisi",
+    "Permutasyonlar ve Kombinasyonlar",
+    "Olasılığa Giriş, Bazı Olasılık Kuralları",
+    "Bağımsız Olaylar, Koşullu Olasılık",
+    "Toplam Olasılık Yasası",
+    "Karar Ağaçları ve Baye’s Teoremi",
+    "Rassal Degisken kavrami ve Kesikli Rassal Degiskenler",
+    "Kesikli Rassal Değişkenlerin Dağılım Fonksiyonları",
+    "Sürekli Rassal Değişkenler ve Olasılık Yoğunluk ve Dağılım Fonksiyonları",
+    "Sürekli Rassal Değişkenler ve Olasılık Yoğunluk ve Dağılım Fonksiyonları (Devam)",
+    "Rassal Değişkenlerin Beklenen Değeri ve Varyansı",
+    "Bazı Kesikli Olasılık Dağılımları",
+    "Bazı Sürekli Olasılık Dağılımları",
+    "Genel Tekrar"
+   ],
+   "kod": "END2104"
   },
   {
    "id": "endustri-ekonomi-1",
@@ -452,31 +507,6 @@
     "Rekabetçi modelin uygulaması II",
     "Genel denge ve ekonomik refah"
    ],
-   "kod": "END2104"
-  },
-  {
-   "id": "olasilik",
-   "ad": "Olasılık",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Olasılık Teorisi",
-    "Permutasyonlar ve Kombinasyonlar",
-    "Olasılığa Giriş, Bazı Olasılık Kuralları",
-    "Bağımsız Olaylar, Koşullu Olasılık",
-    "Toplam Olasılık Yasası",
-    "Karar Ağaçları ve Baye’s Teoremi",
-    "Rassal Degisken kavrami ve Kesikli Rassal Degiskenler",
-    "Kesikli Rassal Değişkenlerin Dağılım Fonksiyonları",
-    "Sürekli Rassal Değişkenler ve Olasılık Yoğunluk ve Dağılım Fonksiyonları",
-    "Sürekli Rassal Değişkenler ve Olasılık Yoğunluk ve Dağılım Fonksiyonları (Devam)",
-    "Rassal Değişkenlerin Beklenen Değeri ve Varyansı",
-    "Bazı Kesikli Olasılık Dağılımları",
-    "Bazı Sürekli Olasılık Dağılımları",
-    "Genel Tekrar"
-   ],
    "kod": "END2105"
   },
   {
@@ -484,7 +514,7 @@
    "ad": "Yöneylem Araştırması I",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 25,
+   "okul": 29,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Yöneylem Araştırmasına Giriş, Temel Kavramlar, Doğrusal Programlamaya Giriş",
@@ -509,8 +539,8 @@
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 22,
-   "zorunluOrani": 1.0,
+   "okul": 27,
+   "zorunluOrani": 0.96,
    "konuBasliklari": [
     "Diferansiyel denklemlere giriş: Temel kavramlar",
     "Diferansiyel Denklemlerin Elde Edilmesi",
@@ -534,7 +564,7 @@
    "ad": "İş Sağlığı ve Güvenliği II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 19,
+   "okul": 23,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İş Kazaları ve Korunma",
@@ -555,37 +585,12 @@
    "kod": "END2203"
   },
   {
-   "id": "endustri-ergonomi",
-   "ad": "Ergonomi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 17,
-   "zorunluOrani": 0.82,
-   "konuBasliklari": [
-    "Ergonominin yaklaşımı, prensipleri ve temel kavramlar",
-    "İnsan-çevre arakesiti tasarımı",
-    "Antropometri ve uygulamaları",
-    "İş istasyonu, çalışma şekilleri ve erişim limitleri",
-    "Duruş, oturma duruş şekilleri, oturma yüzeyleri",
-    "Ayakta ve yarı oturarak çalışma",
-    "Fizyolojik ergonomi",
-    "İklimlendirme",
-    "Gürültü ve titreşim",
-    "Aydınlatma ve görsel konfor",
-    "Psikolojik ergonomi. Renk yönetimi",
-    "Enformatik ve güvenlik ergonomisi",
-    "Üretim Sektöründe ergonomi",
-    "Hizmet Sektöründe ergonomi"
-   ],
-   "kod": "END2204"
-  },
-  {
    "id": "endustri-sayisal-analiz",
    "ad": "Sayısal Analiz",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 15,
-   "zorunluOrani": 0.8,
+   "okul": 18,
+   "zorunluOrani": 0.83,
    "konuBasliklari": [
     "Sayısal Analize Giriş ve Hata Analizi",
     "Sayısal Hesaplamalarda Hata Türleri",
@@ -602,6 +607,31 @@
     "Mühendislik Uygulamalarında Sayısal Yöntemler",
     "Proje Sunumları ve Genel Değerlendirme"
    ],
+   "kod": "END2204"
+  },
+  {
+   "id": "endustri-is-etudu",
+   "ad": "İş Etüdü",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 17,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş Etüdü ve Verimlilik ile İlgili Kavramlar",
+    "İş Etüdünün Tarihsel Gelişimi ve Bilimsel Yönetim",
+    "İş Etüdünde İnsan Faktörü",
+    "Metot Etüdü ve İşlerin Seçimi",
+    "Süreç Şemaları",
+    "İşlerin Şemalara Kaydedilmesi, İncelenmesi ve Geliştirilmesi",
+    "Malzeme Akışı",
+    "Yerleşim Düzeni ve İşçi, Malzeme Hareketleri",
+    "İp Diyagramı, Çoklu Etkinlik Şeması, Gezi Şeması",
+    "Hareket Ekonomisi İlkeleri, Iki El Süreç Şeması, Simo Şeması",
+    "İş Ölçümüne Giriş, İş Örneklemesi",
+    "Zaman Etüdü Teknikleri, Araçları",
+    "MTM ve Önceden belirlenmiş zaman sistemleri",
+    "İş etüdünde güncel teknolojiler"
+   ],
    "kod": "END2205"
   },
   {
@@ -609,8 +639,8 @@
    "ad": "Maliyet Muhasebesi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 11,
-   "zorunluOrani": 1.0,
+   "okul": 14,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Maliyet Muhasebesinin Muhasebe Sistemi İçindeki Yeri ve Temel Kavramlar",
     "İlk Madde ve Malzeme Giderleri I",
@@ -630,35 +660,11 @@
    "kod": "END2206"
   },
   {
-   "id": "endustri-malzeme-bilimi",
-   "ad": "Malzeme Bilimi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 11,
-   "zorunluOrani": 0.73,
-   "konuBasliklari": [
-    "Malzeme Bilimine Giriş",
-    "Atomik yapı ve Bağlar",
-    "Katılarda Kristal Yapılar ve kusurlar",
-    "Katılırda yayınım",
-    "Metaller",
-    "Seramikler",
-    "Kompozitler",
-    "Yarıiletkenler",
-    "Biyomalzemeler",
-    "Havacılık, savunma ve uzay alanında malzemeler",
-    "Malzemelerin Mekanik özellikleri",
-    "Malzemelerin Elektriksel ve Manyetik özellikleri",
-    "Malzemelerin ısı ve optik özellikleri"
-   ],
-   "kod": "END2207"
-  },
-  {
    "id": "endustri-istatistik-1",
-   "ad": "İstatistik I",
+   "ad": "İstatistik",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 10,
+   "okul": 13,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İstatistik ve Temel Kavramlar",
@@ -676,30 +682,54 @@
     "Çoklu Regresyon ve Model Varsayımları",
     "Normallik Testleri ve Parametrik Olmayan Testler"
    ],
+   "kod": "END2207"
+  },
+  {
+   "id": "endustri-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 12,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Malzeme Bilimine Giriş",
+    "Atomik yapı ve Bağlar",
+    "Katılarda Kristal Yapılar ve kusurlar",
+    "Katılırda yayınım",
+    "Metaller",
+    "Seramikler",
+    "Kompozitler",
+    "Yarıiletkenler",
+    "Biyomalzemeler",
+    "Havacılık, savunma ve uzay alanında malzemeler",
+    "Malzemelerin Mekanik özellikleri",
+    "Malzemelerin Elektriksel ve Manyetik özellikleri",
+    "Malzemelerin ısı ve optik özellikleri"
+   ],
    "kod": "END2208"
   },
   {
-   "id": "endustri-veritabani-yonetim-sistemleri-1",
-   "ad": "Veri Tabanı Yönetimi",
+   "id": "endustri-uretim-sistemleri",
+   "ad": "Üretim Sistemleri",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 9,
-   "zorunluOrani": 0.67,
+   "zorunluOrani": 0.89,
    "konuBasliklari": [
-    "Tanımlar ve Temel Kavramlar",
-    "Varlık-Bağıntı Modeli",
-    "Varlık-Bağıntı Modeli Uygulamaları",
-    "İlişkisel Veri Modeli ve Uygulamaları",
-    "Bütünlük Kısıtlamaları ve İlişkisel Tasarım",
-    "Bütünlük Kısıtlamaları ve İlişkisel Tasarım Uygulamaları",
-    "İlişkisel Cebir",
-    "İlişkisel Hesap",
-    "İlişkisel Cebir ve İlişkisel Hesap Uygulamaları",
-    "SQL-Standart İlişkisel Dil",
-    "Nesneye Yönelik Veri Tabanı",
-    "Gerçekleştirim Teknikleri",
-    "Eş Zamanlılık Kontrolü ve Kilitleme Mekanizmaları",
-    "Yeni Teknolojiler ve Yeni Uygulamalar"
+    "Üretim sistemlerine giriş",
+    "Modern imalat sistemleri",
+    "Transfer hatları",
+    "NC, CNC, DNC, AC tezgahlar",
+    "İşleme merkezleri",
+    "CAD-CAM",
+    "Endüstriyel robotlar",
+    "Malzeme taşıma ve depolama",
+    "Esnek imalat sistemleri",
+    "Envanter Sistemleri",
+    "Envanter Sistemleri",
+    "Talep Tahmini",
+    "MRP-ERP Sistemleri",
+    "MRP-ERP Sistemleri"
    ],
    "kod": "END2209"
   },
@@ -708,7 +738,7 @@
    "ad": "Olasılık ve İstatistik II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 8,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Tanımlayıcı istatistik",
@@ -727,24 +757,27 @@
    "kod": "END2210"
   },
   {
-   "id": "endustri-uretim-sistemleri",
-   "ad": "Üretim Sistemleri",
+   "id": "endustri-is-etudu-ve-ergonomi",
+   "ad": "İş Etüdü ve Ergonomi",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 7,
-   "zorunluOrani": 0.86,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Üretim sistemlerine giriş",
-    "Üretimde temel prensipler ve Modern imalat sistemleri",
-    "Talaşlı İmalat Yöntemleri Metal kesme teorisi Kesme işlemleri ve tezgahlar",
-    "Katılaşma Süreçleri Metal Dökümün Temelleri Metal Döküm Yöntemleri",
-    "Metal ve Seramiklerin Toza Dayalı İşlemleri",
-    "Kütle Metal Şekillendirme ve Saç Metal Şekillendirme Plastik Şekil Vermenin Esasları Kütle Plastik Şekil Verme",
-    "Süreç Seçiminin Temelleri ve Maliyet Analizi (bir yazılım yardımıyla)",
-    "Özel Yöntemler ve Montaj Teknolojileri",
-    "Yalın Üretim",
-    "Tam zamanında üretim",
-    "Esnek imalat sistemleri"
+    "İş Analizi ve Verimlilik Kavramı",
+    "İş Ölçümü",
+    "Proses Akış Şemaları",
+    "Metod Etüdü Kavramı ve Etken Olmayan Faaliyetlerin Azaltılması",
+    "Metod Ölçümü ve Analizi",
+    "İş Ölçümü ve Analizi",
+    "Standart Zamanların Belirlenmesi",
+    "İşletmelerde İnsan Kavramının Önemi ve Ergonomi",
+    "Ergonomi – Hareket Sistemleri ve Çalışma Koşulları",
+    "Ergonomi – Çevresel Faktörler-1",
+    "Ergonomi – Çevresel Faktörler-2",
+    "Kronometraj Tekniği",
+    "Önceden Belirlenmiş Zaman Standartları",
+    "Yarı Yıl Sonu Sınavı"
    ],
    "kod": "END2211"
   },
@@ -799,6 +832,31 @@
    "kod": "END2213"
   },
   {
+   "id": "endustri-istatistiksel-kalite-kontrol",
+   "ad": "İstatistiksel Kalite Kontrol",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Kalite ve kalite yönetimi",
+    "Temel istatistik ve istatistiksel kalite kontrol",
+    "İstatistiksel kalite kontrole giriş",
+    "Kalite kontrolde olasılık",
+    "Olasılık dağılımları",
+    "Tek değişkenli kontrol diyagramları",
+    "Tek değişkenli süreç yeterlilik analizi",
+    "Çok değişkenli süreç yeterlilik analizi",
+    "Nitel kontrol diyagramları",
+    "Nicel kontrol diyagramları",
+    "Proje Sunum",
+    "Proje Sunumu",
+    "Proje Sunumu",
+    "Proje Sunumu"
+   ],
+   "kod": "END2214"
+  },
+  {
    "id": "endustri-muhendislik-etigi",
    "ad": "Mühendislik Etiği",
    "sinif": 2,
@@ -821,115 +879,15 @@
     "Bilim etiği",
     "Bilimsel araştırmada etik ihlalleri"
    ],
-   "kod": "END2214"
-  },
-  {
-   "id": "endustri-istatistiksel-kalite-kontrol",
-   "ad": "İstatistiksel Kalite Kontrol",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.4,
-   "konuBasliklari": [
-    "Kalite ve kalite yönetimi",
-    "Temel istatistik ve istatistiksel kalite kontrol",
-    "İstatistiksel kalite kontrole giriş",
-    "Kalite kontrolde olasılık",
-    "Olasılık dağılımları",
-    "Tek değişkenli kontrol diyagramları",
-    "Tek değişkenli süreç yeterlilik analizi",
-    "Çok değişkenli süreç yeterlilik analizi",
-    "Nitel kontrol diyagramları",
-    "Nicel kontrol diyagramları",
-    "Proje Sunum",
-    "Proje Sunumu",
-    "Proje Sunumu",
-    "Proje Sunumu"
-   ],
    "kod": "END2215"
-  },
-  {
-   "id": "endustri-is-etudu-ve-ergonomi",
-   "ad": "İş Etüdü ve Ergonomi",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İş Analizi ve Verimlilik Kavramı",
-    "İş Ölçümü",
-    "Proses Akış Şemaları",
-    "Metod Etüdü Kavramı ve Etken Olmayan Faaliyetlerin Azaltılması",
-    "Metod Ölçümü ve Analizi",
-    "İş Ölçümü ve Analizi",
-    "Standart Zamanların Belirlenmesi",
-    "İşletmelerde İnsan Kavramının Önemi ve Ergonomi",
-    "Ergonomi – Hareket Sistemleri ve Çalışma Koşulları",
-    "Ergonomi – Çevresel Faktörler-1",
-    "Ergonomi – Çevresel Faktörler-2",
-    "Kronometraj Tekniği",
-    "Önceden Belirlenmiş Zaman Standartları",
-    "Yarı Yıl Sonu Sınavı"
-   ],
-   "kod": "END2216"
-  },
-  {
-   "id": "endustri-istatistik-2",
-   "ad": "İstatistik II",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Ki-Kare Dağılımı ve Uygulamaları",
-    "Ki-Kare Dağılımı ve Uygulamaları",
-    "Ki-Kare Dağılımı ve Uygulamaları",
-    "Regresyon ve Korelasyon Analizi",
-    "Regresyon ve Korelasyon Analizi",
-    "Regresyon ve Korelasyon Analizi",
-    "Çok Değişkenli Doğrusal Regresyon Analizi",
-    "Çok Değişkenli Doğrusal Regresyon Analizi",
-    "Doğrusal Olmayan Regresyon Analizi",
-    "Doğrusal Olmayan Regresyon Analizi",
-    "Tek Faktörlü Varyans Analizi",
-    "Tek Faktörlü Varyans Analizi",
-    "Çok Faktörlü Varyans Analizi",
-    "Çok Faktörlü Varyans Analizi"
-   ],
-   "kod": "END2217"
-  },
-  {
-   "id": "endustri-muhendislik-istatistigi",
-   "ad": "Mühendislik İstatistiği",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İstatistiğe Giriş, Temel Kavramlar",
-    "Veri Türleri, Tablo ve Grafikler",
-    "Tanımlayıcı İstatistik: Ortalama, Ortanca, Mod",
-    "Dağılım Ölçüleri: Varyans, Standart Sapma",
-    "Olasılık Kavramları",
-    "Olasılık Dağılımları: Binom, Poisson, Normal",
-    "Sürekli Olasılık Dağılımları",
-    "Örnekleme Yöntemleri",
-    "Nokta ve Aralık Tahminleri",
-    "Hipotez Testleri",
-    "Tek Örneklem Testleri (z ve t testleri)",
-    "İki Örneklem Karşılaştırmaları",
-    "Khi-kare Testleri ve Uygulamaları",
-    "Regresyon ve Korelasyon Analizi"
-   ],
-   "kod": "END2218"
   },
   {
    "id": "endustri-nesne-yonelimli-programlama",
    "ad": "Nesne Yönelimli Programlama",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.6,
+   "okul": 6,
+   "zorunluOrani": 0.67,
    "konuBasliklari": [
     "Nesne yönelimli programlamaya giriş, temel kavramlar",
     "Java diline giriş",
@@ -946,15 +904,15 @@
     "UML ile analiz ve tasarım",
     "UML ile analiz ve tasarım"
    ],
-   "kod": "END2219"
+   "kod": "END2216"
   },
   {
    "id": "endustri-muhendislik-ekonomisi",
    "ad": "Mühendislik Ekonomisi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 26,
-   "zorunluOrani": 1.0,
+   "okul": 31,
+   "zorunluOrani": 0.97,
    "konuBasliklari": [
     "Derse Giriş ve Temel Kavramlar",
     "Mühendislik Ekonomisi Kararları",
@@ -978,7 +936,7 @@
    "ad": "Yöneylem Araştırması II",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 26,
+   "okul": 31,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Ulaştırma Problemlerine giriş",
@@ -1003,8 +961,8 @@
    "ad": "Sistem Analizi ve Tasarımı",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 19,
-   "zorunluOrani": 0.84,
+   "okul": 23,
+   "zorunluOrani": 0.78,
    "konuBasliklari": [
     "Sistem Düşüncesi, Görüşü ve Yaklaşım İlkeleri",
     "Sistem Kuramı, Temel Kavramları ve Elemanları",
@@ -1028,7 +986,7 @@
    "ad": "Üretim Planlama ve Kontrol I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 19,
+   "okul": 22,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Üretim ve hizmet sistemlerine giriş",
@@ -1049,61 +1007,36 @@
    "kod": "END3104"
   },
   {
-   "id": "endustri-insan-kaynaklari-yonetimi",
-   "ad": "İnsan Kaynakları Yönetimi",
+   "id": "endustri-ergonomi",
+   "ad": "Ergonomi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 18,
-   "zorunluOrani": 0.11,
+   "okul": 19,
+   "zorunluOrani": 0.74,
    "konuBasliklari": [
-    "İnsan Kaynakları Yönetimi, içeriği",
-    "İKY nin geçirdiği tarihsel süreç, personel yönetimi-insan kaynakları yönetimi farklılığı",
-    "İş analizi",
-    "Personel Seçme ve yerleştirme",
-    "Eğitim ve Geliştirme",
-    "Performans Değerleme",
-    "İş Değerleme",
-    "Ücretlendirme",
-    "Kariyer Yönetimi",
-    "Işletmelerin sınıflandırılması",
-    "İnsan Kaynakları Planlamas",
-    "İş Sağlığı ve Güvenliği",
-    "Toplu Pazarlık-Sendika",
-    "İnsan Kaynakları Yönetimi bilgi sistemleri"
+    "Ergonominin yaklaşımı, prensipleri ve temel kavramlar",
+    "İnsan-çevre arakesiti tasarımı",
+    "Antropometri ve uygulamaları",
+    "İş istasyonu, çalışma şekilleri ve erişim limitleri",
+    "Duruş, oturma duruş şekilleri, oturma yüzeyleri",
+    "Ayakta ve yarı oturarak çalışma",
+    "Fizyolojik ergonomi",
+    "İklimlendirme",
+    "Gürültü ve titreşim",
+    "Aydınlatma ve görsel konfor",
+    "Psikolojik ergonomi. Renk yönetimi",
+    "Enformatik ve güvenlik ergonomisi",
+    "Üretim Sektöründe ergonomi",
+    "Hizmet Sektöründe ergonomi"
    ],
    "kod": "END3105"
-  },
-  {
-   "id": "endustri-is-etudu",
-   "ad": "İş Etüdü",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 14,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İş Etüdü ve Verimlilik ile İlgili Kavramlar",
-    "İş Etüdünün Tarihsel Gelişimi ve Bilimsel Yönetim",
-    "İş Etüdünde İnsan Faktörü",
-    "Metot Etüdü ve İşlerin Seçimi",
-    "Süreç Şemaları",
-    "İşlerin Şemalara Kaydedilmesi, İncelenmesi ve Geliştirilmesi",
-    "Malzeme Akışı",
-    "Yerleşim Düzeni ve İşçi, Malzeme Hareketleri",
-    "İp Diyagramı, Çoklu Etkinlik Şeması, Gezi Şeması",
-    "Hareket Ekonomisi İlkeleri, Iki El Süreç Şeması, Simo Şeması",
-    "İş Ölçümüne Giriş, İş Örneklemesi",
-    "Zaman Etüdü Teknikleri, Araçları",
-    "MTM ve Önceden belirlenmiş zaman sistemleri",
-    "İş etüdünde güncel teknolojiler"
-   ],
-   "kod": "END3106"
   },
   {
    "id": "endustri-pazarlama",
    "ad": "Pazarlama",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 12,
+   "okul": 13,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Pazarlamanın gelişimi",
@@ -1121,65 +1054,40 @@
     "Hizmet pazarlaması",
     "Uluslararası pazarlama"
    ],
+   "kod": "END3106"
+  },
+  {
+   "id": "endustri-veritabani-yonetim-sistemleri-1",
+   "ad": "Veri Tabanı Yönetimi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 11,
+   "zorunluOrani": 0.55,
+   "konuBasliklari": [
+    "Tanımlar ve Temel Kavramlar",
+    "Varlık-Bağıntı Modeli",
+    "Varlık-Bağıntı Modeli Uygulamaları",
+    "İlişkisel Veri Modeli ve Uygulamaları",
+    "Bütünlük Kısıtlamaları ve İlişkisel Tasarım",
+    "Bütünlük Kısıtlamaları ve İlişkisel Tasarım Uygulamaları",
+    "İlişkisel Cebir",
+    "İlişkisel Hesap",
+    "İlişkisel Cebir ve İlişkisel Hesap Uygulamaları",
+    "SQL-Standart İlişkisel Dil",
+    "Nesneye Yönelik Veri Tabanı",
+    "Gerçekleştirim Teknikleri",
+    "Eş Zamanlılık Kontrolü ve Kilitleme Mekanizmaları",
+    "Yeni Teknolojiler ve Yeni Uygulamalar"
+   ],
    "kod": "END3107"
-  },
-  {
-   "id": "endustri-is-hukuku",
-   "ad": "İş Hukuku",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.33,
-   "konuBasliklari": [
-    "Hukukun temel kavram ve ilkeleri",
-    "Hukukun dalları",
-    "Hukukun kaynakları",
-    "İş hukukunun özellikleri, bireysel iş hukuku, toplu iş hukuku",
-    "İş hukukunun temel kavramları (işçi, işveren, işveren vekili)",
-    "İşyeri, İş Kanunu’nun uygulama alanı, stajyer",
-    "İşverenin borçları",
-    "İş sağlığı ve güvenliği",
-    "İş sağlığı ve güvenliği (2)",
-    "Ücret",
-    "İşçinin borçları",
-    "Esnek çalışma biçimleri",
-    "İş sözleşmesinin sona ermesi ve iş güvencesi",
-    "Kıdem tazminatı"
-   ],
-   "kod": "END3108"
-  },
-  {
-   "id": "endustri-yonetim-bilisim-sistemleri",
-   "ad": "Yönetim Bilişim Sistemleri",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.33,
-   "konuBasliklari": [
-    "Bilgi Sistemleri ile İlgili Temel Kavramlar",
-    "Bilgi Sistemlerinin Tanımları, Önemi ve Modern Yaklaşımlar",
-    "Organizasyonlarda Bilgi Sistemi Departmanının Yeri ve Etik Kavramı",
-    "Bilgi Sistemi Tipleri",
-    "Yönetim Bilgi Sistemleri ile İlgili Temel Bilgiler",
-    "Fonksiyonel Alanlarda Yönetim Bilgi Sistemleri",
-    "Yönetim Bilgi Sistemlerinin Kurulmasında Klasik Yaklaşım",
-    "Yönetim Bilişim Sistemlerinin Kurulmasında Alternatif Yaklaşımlar",
-    "Yönetim Bilişim Sistemlerinin Kurulmasındaki Tüm Yaklaşımların Değerlendirilmesi ve Karşılaştırma",
-    "Yönetim Bilişim Sistemlerinin Kurulmasında Karşılaşılan Problemler",
-    "Yönetim Bilişim Sistemlerinin Kurulmasında Karşılaşılan Problemlere Çözüm Önerileri",
-    "Bilgi Sistemleri Güvenliği",
-    "Operasyonel Mükemmelliğe Ulaşma",
-    "Genel Tekrar ve Soru Çözümü"
-   ],
-   "kod": "END3109"
   },
   {
    "id": "endustri-finansal-yonetim",
    "ad": "Finansal Yönetim",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.12,
+   "okul": 10,
+   "zorunluOrani": 0.1,
    "konuBasliklari": [
     "Finansal yönetimin temelleri",
     "Finansal tabloların analizi",
@@ -1195,14 +1103,14 @@
     "Uluslararası finansal yönetim",
     "Finansal performans ölçümü"
    ],
-   "kod": "END3110"
+   "kod": "END3108"
   },
   {
    "id": "endustri-teknoloji-yonetimi",
    "ad": "Teknoloji Yönetimi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 9,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Teknoloji yönetimi kavram ve teknikleri",
@@ -1220,40 +1128,15 @@
     "Aşama-Geçit-Değer Analizi",
     "Öğrenci sunumları"
    ],
-   "kod": "END3111"
-  },
-  {
-   "id": "endustri-girisimcilik-1",
-   "ad": "Girişimcilik",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.57,
-   "konuBasliklari": [
-    "Giriş ve girişimcilikle ilgili temel kavramlar",
-    "Girişimciliğin sosyal, ekonomik açıdan önemi",
-    "Girişimci olma süreci, Türkiye'de ve Dünyada girişimcilik ve tarihi",
-    "Teknik gezi",
-    "Girişimcilik Türleri ve Girişimcilik Kültürü",
-    "Başarılı Girişimcilik Öyküleri",
-    "Türkiye'de Girişimciliğin Özendirilmesi",
-    "Küçük İşletmelerin Yönetim Fonksiyonu ve Yeni Yönetim Yaklaşımları",
-    "Küçük İşletmelerin Üretim Fonksiyonu ve Üretim Teknikleri",
-    "Küçük İşletmelerin Pazarlama Yapısı, Sorunları ve Pazarlama Teknikleri",
-    "Küçük İşletmelerin İnsan Kaynakları ve Halkla İlişkiler Fonksiyonları",
-    "Küçük İşletmelerin Finansman Yapısı, Sorunları ve Finansman Teknikleri",
-    "Türkiye'de Küçük İşletmelerin Sorunları ve Çözüm Yolları",
-    "Genel Değerlendirme"
-   ],
-   "kod": "END3112"
+   "kod": "END3109"
   },
   {
    "id": "endustri-yapay-zeka",
    "ad": "Yapay Zeka",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.43,
+   "okul": 8,
+   "zorunluOrani": 0.38,
    "konuBasliklari": [
     "Temel kavramlar, veri biliminin bileşenleri ve YZ ekosistemi",
     "Veri tipleri, normalizasyon, eksik veri ve aykırı değer analizi",
@@ -1270,57 +1153,107 @@
     "Biyolojik modelden yapay modele, ileri beslemeli ağ yapısı",
     "Veri gizliliği, algoritmik şeffaflık ve açıklanabilir YZ (XAI)"
    ],
-   "kod": "END3113"
+   "kod": "END3110"
   },
   {
-   "id": "endustri-isletme-yonetimi",
-   "ad": "İşletme Yönetimi",
+   "id": "endustri-insan-kaynaklari-yonetimi",
+   "ad": "İnsan Kaynakları Yönetimi",
    "sinif": 3,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.2,
+   "donem": "Bahar",
+   "okul": 20,
+   "zorunluOrani": 0.1,
    "konuBasliklari": [
-    "İŞLETME YÖNETİMİNE GİRİŞ: İşletme biliminin temel kavramları, amaçları",
-    "İşletmelerin Sınıflandırılması",
-    "İşletmelerin Kuruluş Aşamaları:Talep Tahminleri ve Pazar Araştırmaları",
-    "İşletmelerin Kuruluş Aşamaları: Kuruluş Yeri Seçimi, Kapasite Planlaması",
-    "İşletme Fonksiyonları: Yönetme İşlevi",
-    "İşletme Fonksiyonları: Üretim İşlevi",
-    "İşletme Fonksiyonları: Pazarlama İşlevi",
-    "İşletme Fonksiyonları: Finans İşlevi",
-    "Ekonomik Krizlerin İşletmeler Üzerindeki Etkileri",
-    "İşletme Fonksiyonları: İnsan Kaynakları Yönetimi",
-    "Verimlilik ve Performans Analizleri",
-    "Kalite Yönetimi",
-    "İşletmelerin Sosyal Sorumluluk İşlevleri",
-    "Küresel Rekabet Ortamının İşletme Yapıları Üzerindeki Etkisi"
+    "İnsan Kaynakları Yönetimi, içeriği",
+    "İKY nin geçirdiği tarihsel süreç, personel yönetimi-insan kaynakları yönetimi farklılığı",
+    "İş analizi",
+    "Personel Seçme ve yerleştirme",
+    "Eğitim ve Geliştirme",
+    "Performans Değerleme",
+    "İş Değerleme",
+    "Ücretlendirme",
+    "Kariyer Yönetimi",
+    "Işletmelerin sınıflandırılması",
+    "İnsan Kaynakları Planlamas",
+    "İş Sağlığı ve Güvenliği",
+    "Toplu Pazarlık-Sendika",
+    "İnsan Kaynakları Yönetimi bilgi sistemleri"
    ],
-   "kod": "END3114"
+   "kod": "END3201"
   },
   {
-   "id": "endustri-kalite-muhendisligi",
-   "ad": "Kalite Mühendisliği",
+   "id": "endustri-tedarik-zinciri-yonetimi",
+   "ad": "Tedarik Zinciri Yönetimi",
    "sinif": 3,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.8,
+   "donem": "Bahar",
+   "okul": 17,
+   "zorunluOrani": 0.53,
    "konuBasliklari": [
-    "Kalitenin tanımı, temel kavramlar, kalite karakteristikleri",
-    "Kalite kontrolünün tarihçesi ve gelişimi",
-    "Kalite maliyetleri, kalite kayıp fonksiyonu, kalite ve üretkenlik arasındaki ilişki",
-    "Kalite kontrolünde istatistiksel esaslar",
-    "Kalite geliştirme araçları",
-    "Kalite kontrol ve iyileştirme için problem çözme yöntemleri",
-    "Değişkenler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması- uygulama I",
-    "Değişkenler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması- uygulama II",
-    "Değişkenler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması- uygulama III",
-    "Özellikler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması I",
-    "Özellikler için kontrol diyagramlarının hazırlanması, analizi ve yorumlanması II",
-    "Proses yeterliliği analizi",
-    "Kabul Örneklemesi, Kafile ve Örneklem Seçimi, Örnekleme Planları, İşletim Karakteristik Eğrisi",
-    "Yaratıcı problem çözme, Minitab uygulamaları"
+    "Dersin tanıtımı, lojistik ve tedarik zinciri kavramları",
+    "Tedarik zinciri performansı, stratejik uyum ve kapsam",
+    "Tedarik zinciri performansını belirleyen sürücüler ve metrikler",
+    "Dağıtım ağının tasarımı, e-ticaret uygulamaları",
+    "Ağ tasarımı kararları, tesis yeri seçimi ve kapasite planlama",
+    "Küresel tedarik zinciri ağlarının tasarımı, offshoring/onshoring kararları",
+    "Talep tahmini ve yöntemleri",
+    "Agrega planlama ve optimizasyon teknikleri",
+    "Satış ve operasyon planlaması, arz-talep dengesi",
+    "Tedarik zincirinde koordinasyon, bullwhip etkisi",
+    "Envanter yönetimi: döngü stoğu, ölçek ekonomileri",
+    "Güvenlik stoku ve belirsizlik yönetimi",
+    "Ürün bulunabilirliği, taşıma ve kaynak kullanımı",
+    "Kaynak kullanımı, fiyatlandırma ve sürdürülebilirlik"
    ],
-   "kod": "END3115"
+   "kod": "END3202"
+  },
+  {
+   "id": "endustri-yonetim-bilisim-sistemleri",
+   "ad": "Yönetim Bilişim Sistemleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 13,
+   "zorunluOrani": 0.38,
+   "konuBasliklari": [
+    "Bilgi Sistemleri ile İlgili Temel Kavramlar",
+    "Bilgi Sistemlerinin Tanımları, Önemi ve Modern Yaklaşımlar",
+    "Organizasyonlarda Bilgi Sistemi Departmanının Yeri ve Etik Kavramı",
+    "Bilgi Sistemi Tipleri",
+    "Yönetim Bilgi Sistemleri ile İlgili Temel Bilgiler",
+    "Fonksiyonel Alanlarda Yönetim Bilgi Sistemleri",
+    "Yönetim Bilgi Sistemlerinin Kurulmasında Klasik Yaklaşım",
+    "Yönetim Bilişim Sistemlerinin Kurulmasında Alternatif Yaklaşımlar",
+    "Yönetim Bilişim Sistemlerinin Kurulmasındaki Tüm Yaklaşımların Değerlendirilmesi ve Karşılaştırma",
+    "Yönetim Bilişim Sistemlerinin Kurulmasında Karşılaşılan Problemler",
+    "Yönetim Bilişim Sistemlerinin Kurulmasında Karşılaşılan Problemlere Çözüm Önerileri",
+    "Bilgi Sistemleri Güvenliği",
+    "Operasyonel Mükemmelliğe Ulaşma",
+    "Genel Tekrar ve Soru Çözümü"
+   ],
+   "kod": "END3203"
+  },
+  {
+   "id": "endustri-yonetim-ve-organizasyon",
+   "ad": "Yönetim ve Organizasyon",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 12,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Yönetim ve Organizasyona Giriş: Temel Kavramlar",
+    "Yönetim Teorileri ve Evrimi",
+    "Yönetim Fonksiyonları: Planlama, Örgütleme, Yönlendirme ve Kontrol",
+    "Organizasyon Yapıları ve Tasarım İlkeleri",
+    "Liderlik ve Motivasyon Teorileri",
+    "Karar Alma Süreçleri ve Stratejik Yönetim",
+    "Kurumsal Kültür ve Etik Yönetimi",
+    "Değişim Yönetimi ve Örgütsel Gelişim",
+    "İletişim ve Takım Çalışması",
+    "Çatışma Yönetimi ve Problem Çözme Teknikleri",
+    "Yenilikçilik ve Girişimcilik Yönetimi",
+    "Küresel Yönetim ve Uluslararası İşletmeler",
+    "Uygulamalı Vaka Analizleri ve Proje Sunumları",
+    "Genel Değerlendirme ve Dönem Sonu Kapanışı"
+   ],
+   "kod": "END3204"
   },
   {
    "id": "endustri-toplam-kalite-yonetimi",
@@ -1345,7 +1278,32 @@
     "Süreç İyileştirme için Deney Tasarımı ve Çeşitleri",
     "Kabul Örneklemesi ve Kabul Örneklemesi Çeşitleri"
    ],
-   "kod": "END3201"
+   "kod": "END3205"
+  },
+  {
+   "id": "endustri-veri-madenciligi",
+   "ad": "Veri Madenciliği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 12,
+   "zorunluOrani": 0.08,
+   "konuBasliklari": [
+    "Veri Madenciliğine Giriş",
+    "Veri Madenciliği Kavramları ve Veri Ön işleme Teknikleri",
+    "Veri İndirgeme ve Veri Ayrıklaştırma-I",
+    "Veri İndirgeme ve Veri Ayrıklaştırma-II",
+    "Eğiticili Öğrenme, Karar Ağaçları ve Kuralları",
+    "Sınıflamada İstatistiksel Metodlar, Naïve Bayes Sınıflayıcı, Sınıflayıcıların Değerlendirilmesi",
+    "Eğiticisiz Öğrenme, K-Means Kümeleme, Hierarşik Kümeleme",
+    "Birliktelik Kuralları, Market Sepeti Analizi, Apriori Algoritmesı, Öneri Sistemleri",
+    "Veri Ambarları ve OLAP Teknolojileri, Çok boyutlu veri modelinde OLAP işlemleri",
+    "Web Madenciliği, Sayfa Sıralama(Page Ranking) Algoritmaları",
+    "Yapay Sinir Ağlarını Kullanarak Sınıflama",
+    "Sosyal Ağ Analizi",
+    "Veri Madenciliği Uygulamaları",
+    "Proje Sunumları"
+   ],
+   "kod": "END3206"
   },
   {
    "id": "endustri-tesis-planlama",
@@ -1370,64 +1328,39 @@
     "Tesis İçi Yerleşim Başlangıç Sezgisellleri",
     "Tesis İçi Yerleşim Geliştirme Sezgiselleri"
    ],
-   "kod": "END3202"
+   "kod": "END3207"
   },
   {
-   "id": "endustri-veri-madenciligi",
-   "ad": "Veri Madenciliği",
+   "id": "endustri-is-hukuku",
+   "ad": "İş Hukuku",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 10,
-   "zorunluOrani": 0.1,
+   "zorunluOrani": 0.4,
    "konuBasliklari": [
-    "Veri Madenciliğine Giriş",
-    "Veri Madenciliği Kavramları ve Veri Ön işleme Teknikleri",
-    "Veri İndirgeme ve Veri Ayrıklaştırma-I",
-    "Veri İndirgeme ve Veri Ayrıklaştırma-II",
-    "Eğiticili Öğrenme, Karar Ağaçları ve Kuralları",
-    "Sınıflamada İstatistiksel Metodlar, Naïve Bayes Sınıflayıcı, Sınıflayıcıların Değerlendirilmesi",
-    "Eğiticisiz Öğrenme, K-Means Kümeleme, Hierarşik Kümeleme",
-    "Birliktelik Kuralları, Market Sepeti Analizi, Apriori Algoritmesı, Öneri Sistemleri",
-    "Veri Ambarları ve OLAP Teknolojileri, Çok boyutlu veri modelinde OLAP işlemleri",
-    "Web Madenciliği, Sayfa Sıralama(Page Ranking) Algoritmaları",
-    "Yapay Sinir Ağlarını Kullanarak Sınıflama",
-    "Sosyal Ağ Analizi",
-    "Veri Madenciliği Uygulamaları",
-    "Proje Sunumları"
+    "Hukukun temel kavram ve ilkeleri",
+    "Hukukun dalları",
+    "Hukukun kaynakları",
+    "İş hukukunun özellikleri, bireysel iş hukuku, toplu iş hukuku",
+    "İş hukukunun temel kavramları (işçi, işveren, işveren vekili)",
+    "İşyeri, İş Kanunu’nun uygulama alanı, stajyer",
+    "İşverenin borçları",
+    "İş sağlığı ve güvenliği",
+    "İş sağlığı ve güvenliği (2)",
+    "Ücret",
+    "İşçinin borçları",
+    "Esnek çalışma biçimleri",
+    "İş sözleşmesinin sona ermesi ve iş güvencesi",
+    "Kıdem tazminatı"
    ],
-   "kod": "END3203"
-  },
-  {
-   "id": "endustri-yonetim-ve-organizasyon",
-   "ad": "Yönetim ve Organizasyon",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 9,
-   "zorunluOrani": 0.56,
-   "konuBasliklari": [
-    "Yönetim ve Organizasyona Giriş: Temel Kavramlar",
-    "Yönetim Teorileri ve Evrimi",
-    "Yönetim Fonksiyonları: Planlama, Örgütleme, Yönlendirme ve Kontrol",
-    "Organizasyon Yapıları ve Tasarım İlkeleri",
-    "Liderlik ve Motivasyon Teorileri",
-    "Karar Alma Süreçleri ve Stratejik Yönetim",
-    "Kurumsal Kültür ve Etik Yönetimi",
-    "Değişim Yönetimi ve Örgütsel Gelişim",
-    "İletişim ve Takım Çalışması",
-    "Çatışma Yönetimi ve Problem Çözme Teknikleri",
-    "Yenilikçilik ve Girişimcilik Yönetimi",
-    "Küresel Yönetim ve Uluslararası İşletmeler",
-    "Uygulamalı Vaka Analizleri ve Proje Sunumları",
-    "Genel Değerlendirme ve Dönem Sonu Kapanışı"
-   ],
-   "kod": "END3204"
+   "kod": "END3208"
   },
   {
    "id": "endustri-uretim-planlama-ve-kontrol-2",
    "ad": "Üretim Planlama ve Kontrol II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 8,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kapasite: Giriş",
@@ -1445,7 +1378,131 @@
     "Montaj Hattı Dengeleme",
     "Genel Değerlendirme"
    ],
-   "kod": "END3205"
+   "kod": "END3209"
+  },
+  {
+   "id": "endustri-girisimcilik-1",
+   "ad": "Girişimcilik",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 9,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Giriş ve girişimcilikle ilgili temel kavramlar",
+    "Girişimciliğin sosyal, ekonomik açıdan önemi",
+    "Girişimci olma süreci, Türkiye'de ve Dünyada girişimcilik ve tarihi",
+    "Teknik gezi",
+    "Girişimcilik Türleri ve Girişimcilik Kültürü",
+    "Başarılı Girişimcilik Öyküleri",
+    "Türkiye'de Girişimciliğin Özendirilmesi",
+    "Küçük İşletmelerin Yönetim Fonksiyonu ve Yeni Yönetim Yaklaşımları",
+    "Küçük İşletmelerin Üretim Fonksiyonu ve Üretim Teknikleri",
+    "Küçük İşletmelerin Pazarlama Yapısı, Sorunları ve Pazarlama Teknikleri",
+    "Küçük İşletmelerin İnsan Kaynakları ve Halkla İlişkiler Fonksiyonları",
+    "Küçük İşletmelerin Finansman Yapısı, Sorunları ve Finansman Teknikleri",
+    "Türkiye'de Küçük İşletmelerin Sorunları ve Çözüm Yolları",
+    "Genel Değerlendirme"
+   ],
+   "kod": "END3210"
+  },
+  {
+   "id": "endustri-karar-destek-sistemleri",
+   "ad": "Karar Destek Sistemleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Bilgisayar destekli bilişim sistemleri",
+    "Yapay Zeka Teknikleri",
+    "Uygulamalı yapay zeka",
+    "Uzman sistemlerin temelleri",
+    "Sistem Yaklaşımı",
+    "Bilgi mühendisliği",
+    "Bilginin temsil edilmesi",
+    "Bilginin temsil edilmesi",
+    "Çıkarım mekanizması",
+    "Karar Verme",
+    "Karar Destek Sistemleri",
+    "Uzman sistem geliştirme projesi",
+    "Uzman sistemlerin Karar Destek uygulamaları",
+    "Çok Kriterli karar destek sistemleri"
+   ],
+   "kod": "END3211"
+  },
+  {
+   "id": "endustri-kalite-yonetimi",
+   "ad": "Kalite Yönetimi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Yönetim Sürecinin Gelişimi, Yönetim Teorileri",
+    "Stratejik Planlama ve Yönetim",
+    "Kalite Yönetiminin Tarihçesi ve Öncüleri",
+    "Kalite Yönetiminin Kapsamı",
+    "Toplam Kalite Yönetiminin Bir Yönetim Sistemi Olarak Ayırt Edici Özellikleri ve Temel Unsurları",
+    "Toplam Kalite Konusunda Uygun Ortamın Hazırlanması ve Başarı Şartları",
+    "Kalitenin Stratejik Yayılımı",
+    "İnsan Kaynakları Kalite İlişkisi",
+    "Kalite Kontrol Çemberleri",
+    "Kalite Kontrol Çemberleri",
+    "Farklı Ülkelerde Toplam Kalite Yönetimi Uygulamaları ve Ödüller (Japonya, Singapur, Çin, Hindistan)",
+    "Farklı Ülkelerde Toplam Kalite Yönetimi Uygulamaları ve Ödüller (Avrupa Ülkeleri)",
+    "Farklı Ülkelerde Toplam Kalite Yönetimi Uygulamaları ve Ödüller (Latin Amerika, ABD)",
+    "Gelişmekte Olan Ülkelerde Toplam Kalite Yönetimi Süreci"
+   ],
+   "kod": "END3212"
+  },
+  {
+   "id": "endustri-cok-kriterli-karar-verme",
+   "ad": "Çok Kriterli Karar Verme",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.12,
+   "konuBasliklari": [
+    "Karar verme ile ilgili temel kavramlar",
+    "Karar verme problemlerinin modellemesi ve sınıflaması",
+    "Belirsizlik altında karar verme, Dört kriter: maximin, maximax, Hurwicz",
+    "Risk altında karar verme, beklenen değer, beklenen fırsat maliyeti, Laplace kriteri",
+    "Çok aşamalı karar modelleri",
+    "Bayesian karar verme",
+    "Genel Değerlendirme",
+    "Karar ağacı",
+    "Bayesian karar verme ve karar ağacı için uygulamalı problem ve vakalar",
+    "Analitik hiyerarşi metodu",
+    "Analitik hiyerarşi metodu için uygulamalı problem ve vakalar - I",
+    "Analitik hiyerarşi metodu için uygulamalı problem ve vakalar - II",
+    "Çok ölçütlü karar verme yöntemleri - I",
+    "Çok ölçütlü karar verme yöntemleri - II"
+   ],
+   "kod": "END3213"
+  },
+  {
+   "id": "endustri-benzetim",
+   "ad": "Benzetim",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Üretim, Süreç, Sistem Yaklaşımı ve Süreçlerle Yönetim Kavramları",
+    "Üretim Sisteminin Yalınlaştırılması, Esnek Üretim, Müşteri Odaklılık, Ürün Geliştirme",
+    "Üretim Planlama Alt Sistemlerinin Tasarımı, Mevcut Fiziksel Kapasite, Mevcut İşgücü, Mevcut Envanter Düzeyi",
+    "Ana Üretim Planlama Faaliyetlerinin Yeri, Ana Üretim Planlama Süreci, Üretimde Simülasyon, Modeller",
+    "Simülasyon Uygulama Süreci, Kesikli ve Sürekli Sistem Simülasyonları",
+    "Trafik Simülasyonu Uygulamaları, Tedarik Problemleri, Kuyruk Kuramı",
+    "Bekleme Hattına İlişkin Stokastik Modeller, Simülasyon Yazılımları",
+    "SIMAN Simülasyon Dili ve ARENA Model Geliştirme Ortamı",
+    "ARENA Uygulamaları I",
+    "ARENA Uygulamaları II",
+    "ARENA Uygulamaları III",
+    "ARENA Uygulamaları IV",
+    "ARENA Uygulamaları V ve Proje Sunumları"
+   ],
+   "kod": "END3214"
   },
   {
    "id": "endustri-sistem-simulasyonu",
@@ -1470,57 +1527,7 @@
     "Temel Simulasyon Örnekleri IV",
     "Simulasyonun yineleme sayısının belirlenmesi"
    ],
-   "kod": "END3206"
-  },
-  {
-   "id": "endustri-kalite-yonetimi",
-   "ad": "Kalite Yönetimi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.57,
-   "konuBasliklari": [
-    "Yönetim Sürecinin Gelişimi, Yönetim Teorileri",
-    "Stratejik Planlama ve Yönetim",
-    "Kalite Yönetiminin Tarihçesi ve Öncüleri",
-    "Kalite Yönetiminin Kapsamı",
-    "Toplam Kalite Yönetiminin Bir Yönetim Sistemi Olarak Ayırt Edici Özellikleri ve Temel Unsurları",
-    "Toplam Kalite Konusunda Uygun Ortamın Hazırlanması ve Başarı Şartları",
-    "Kalitenin Stratejik Yayılımı",
-    "İnsan Kaynakları Kalite İlişkisi",
-    "Kalite Kontrol Çemberleri",
-    "Kalite Kontrol Çemberleri",
-    "Farklı Ülkelerde Toplam Kalite Yönetimi Uygulamaları ve Ödüller (Japonya, Singapur, Çin, Hindistan)",
-    "Farklı Ülkelerde Toplam Kalite Yönetimi Uygulamaları ve Ödüller (Avrupa Ülkeleri)",
-    "Farklı Ülkelerde Toplam Kalite Yönetimi Uygulamaları ve Ödüller (Latin Amerika, ABD)",
-    "Gelişmekte Olan Ülkelerde Toplam Kalite Yönetimi Süreci"
-   ],
-   "kod": "END3207"
-  },
-  {
-   "id": "endustri-cok-kriterli-karar-verme",
-   "ad": "Çok Kriterli Karar Verme",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.14,
-   "konuBasliklari": [
-    "Karar verme ile ilgili temel kavramlar",
-    "Karar verme problemlerinin modellemesi ve sınıflaması",
-    "Belirsizlik altında karar verme, Dört kriter: maximin, maximax, Hurwicz",
-    "Risk altında karar verme, beklenen değer, beklenen fırsat maliyeti, Laplace kriteri",
-    "Çok aşamalı karar modelleri",
-    "Bayesian karar verme",
-    "Genel Değerlendirme",
-    "Karar ağacı",
-    "Bayesian karar verme ve karar ağacı için uygulamalı problem ve vakalar",
-    "Analitik hiyerarşi metodu",
-    "Analitik hiyerarşi metodu için uygulamalı problem ve vakalar - I",
-    "Analitik hiyerarşi metodu için uygulamalı problem ve vakalar - II",
-    "Çok ölçütlü karar verme yöntemleri - I",
-    "Çok ölçütlü karar verme yöntemleri - II"
-   ],
-   "kod": "END3208"
+   "kod": "END3215"
   },
   {
    "id": "endustri-kalite-kontrol",
@@ -1545,31 +1552,57 @@
     "Ölçüm sistemlerinin analizi (MSA)",
     "Genel Değerlendirme"
    ],
-   "kod": "END3209"
+   "kod": "END3216"
   },
   {
-   "id": "endustri-benzetim",
-   "ad": "Benzetim",
+   "id": "endustri-verimlilik-yonetimi",
+   "ad": "Verimlilik Yönetimi",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 7,
-   "zorunluOrani": 1.0,
+   "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Üretim, Süreç, Sistem Yaklaşımı ve Süreçlerle Yönetim Kavramları",
-    "Üretim Sisteminin Yalınlaştırılması, Esnek Üretim, Müşteri Odaklılık, Ürün Geliştirme",
-    "Üretim Planlama Alt Sistemlerinin Tasarımı, Mevcut Fiziksel Kapasite, Mevcut İşgücü, Mevcut Envanter Düzeyi",
-    "Ana Üretim Planlama Faaliyetlerinin Yeri, Ana Üretim Planlama Süreci, Üretimde Simülasyon, Modeller",
-    "Simülasyon Uygulama Süreci, Kesikli ve Sürekli Sistem Simülasyonları",
-    "Trafik Simülasyonu Uygulamaları, Tedarik Problemleri, Kuyruk Kuramı",
-    "Bekleme Hattına İlişkin Stokastik Modeller, Simülasyon Yazılımları",
-    "SIMAN Simülasyon Dili ve ARENA Model Geliştirme Ortamı",
-    "ARENA Uygulamaları I",
-    "ARENA Uygulamaları II",
-    "ARENA Uygulamaları III",
-    "ARENA Uygulamaları IV",
-    "ARENA Uygulamaları V ve Proje Sunumları"
+    "Üretim, Üretim Sistemleri, Üretim Sistemlerinin Özellikleri, Üretim Yönetiminin Tarihçesi",
+    "Verimlilik Kavramları (Etkinlik, Verimlilik, Etkililik…), Verimlilik İyileştirme Teknikleri",
+    "Verimlilik İyileştirme Teknikleri, Hoshin Kanri, PDCA Döngüsü",
+    "Verimlilik İyileştirme Teknikleri, Hoshin Kanri, PDCA Döngüsü",
+    "Performans göstergeleri, Dengelenmiş Puan Kartı",
+    "Veri Zarflama Analizi (VZA)",
+    "Veri Zarflama Analizi (VZA)",
+    "Performans Yönetimi, Performans Değerlendirme Yöntemleri",
+    "İş Genişletme, İş Rotasyonu, İş Zenginleştirme, Zaman ve Metod Etüdleri",
+    "Bahar Tatili",
+    "Kıyaslama, Değişim Mühendisliği, Delphi Tekniği",
+    "Sigma, Yalın Üretim, Tam Zamanında Üretim, TKY",
+    "Sigma, Yalın Üretim, Tam Zamanında Üretim, TKY",
+    "Ödev Sunumları"
    ],
-   "kod": "END3210"
+   "kod": "END3217"
+  },
+  {
+   "id": "endustri-yoneylem-arastirmasi-3",
+   "ad": "Yöneylem Araştırması III",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Dinamik Programlamaya Giriş",
+    "Deterministik Dinamik Programlama-I",
+    "Deterministik Dinamik Programlama-II",
+    "Deterministik Dinamik Programlama-III",
+    "Deterministik Dinamik Programlama-IV",
+    "Stokastik Dinamik Programlama-I",
+    "Stokastik Dinamik Programlama-II",
+    "Stokastik Süreçlere Giriş",
+    "Kesikli Zaman Markov Zincirleri-I",
+    "Kesikli Zaman Markov Zincirleri-II",
+    "Kesikli Zaman Markov Zincirleri-III",
+    "Kesikli Zaman Markov Zincirleri-IV",
+    "Sürekli Zaman Markov Zincirleri-I",
+    "Sürekli Zaman Markov Zincirleri-II"
+   ],
+   "kod": "END3218"
   },
   {
    "id": "endustri-deney-tasarimi",
@@ -1594,65 +1627,15 @@
     "Problem çözme-Minitab uygulamaları I",
     "Problem çözme-Minitab uygulamaları II"
    ],
-   "kod": "END3211"
-  },
-  {
-   "id": "endustri-karar-teorisi",
-   "ad": "Karar Teorisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Karar teorisinin tanımı, karar probleminin tanımlanması",
-    "Karar teorisinin yapısı ve sınıflandırılması",
-    "Karar verme sorununu tanımlama",
-    "Fayda teorisi",
-    "Karar Ölçütleri:Belirlilik altında karar ölçütü",
-    "Karar Ölçütleri: Belirsizlik altında karar ölçütü",
-    "Risk ortamında karar kuralları",
-    "Bayes teoremi",
-    "Bayes teoremi ve karar süreci",
-    "Karar ağaçları: Karar ağacı çizme, ağaç değerlerini hesaplama",
-    "Karar ağaçları: Belirsiz çıkış düğümlerini hesaplama, karar düğümlerinin değerlerini hesaplama, karar verme",
-    "Oyun teorisinin kavram ve kuralları",
-    "Sunum",
-    "Sunum"
-   ],
-   "kod": "END3212"
-  },
-  {
-   "id": "endustri-yoneylem-arastirmasi-3",
-   "ad": "Yöneylem Araştırması III",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Dinamik Programlamaya Giriş",
-    "Deterministik Dinamik Programlama-I",
-    "Deterministik Dinamik Programlama-II",
-    "Deterministik Dinamik Programlama-III",
-    "Deterministik Dinamik Programlama-IV",
-    "Stokastik Dinamik Programlama-I",
-    "Stokastik Dinamik Programlama-II",
-    "Stokastik Süreçlere Giriş",
-    "Kesikli Zaman Markov Zincirleri-I",
-    "Kesikli Zaman Markov Zincirleri-II",
-    "Kesikli Zaman Markov Zincirleri-III",
-    "Kesikli Zaman Markov Zincirleri-IV",
-    "Sürekli Zaman Markov Zincirleri-I",
-    "Sürekli Zaman Markov Zincirleri-II"
-   ],
-   "kod": "END3213"
+   "kod": "END3219"
   },
   {
    "id": "endustri-makine-ogrenmesi",
    "ad": "Makine Öğrenmesi",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.2,
+   "okul": 6,
+   "zorunluOrani": 0.17,
    "konuBasliklari": [
     "Giriş ve Temel Kavramlar",
     "Python ve Veri Bilimi Kütüphaneleri",
@@ -1669,64 +1652,89 @@
     "Pekiştirmeli Öğrenme ve Q-Öğrenme",
     "Proje Sunumları ve Genel Tekrar"
    ],
-   "kod": "END3214"
+   "kod": "END3220"
   },
   {
-   "id": "endustri-verimlilik-yonetimi",
-   "ad": "Verimlilik Yönetimi",
+   "id": "endustri-karar-analizi",
+   "ad": "Karar Analizi",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.0,
+   "okul": 6,
+   "zorunluOrani": 0.17,
    "konuBasliklari": [
-    "Üretim, Üretim Sistemleri, Üretim Sistemlerinin Özellikleri, Üretim Yönetiminin Tarihçesi",
-    "Verimlilik Kavramları (Etkinlik, Verimlilik, Etkililik…), Verimlilik İyileştirme Teknikleri",
-    "Verimlilik İyileştirme Teknikleri, Hoshin Kanri, PDCA Döngüsü",
-    "Verimlilik İyileştirme Teknikleri, Hoshin Kanri, PDCA Döngüsü",
-    "Performans göstergeleri, Dengelenmiş Puan Kartı",
-    "Veri Zarflama Analizi (VZA)",
-    "Veri Zarflama Analizi (VZA)",
-    "Performans Yönetimi, Performans Değerlendirme Yöntemleri",
-    "İş Genişletme, İş Rotasyonu, İş Zenginleştirme, Zaman ve Metod Etüdleri",
-    "Bahar Tatili",
-    "Kıyaslama, Değişim Mühendisliği, Delphi Tekniği",
-    "Sigma, Yalın Üretim, Tam Zamanında Üretim, TKY",
-    "Sigma, Yalın Üretim, Tam Zamanında Üretim, TKY",
-    "Ödev Sunumları"
+    "Doğrusal Olmayan Programlamaya Giriş ve Problem Örnekleri",
+    "Doğrusal ve Doğrusal Olmayan Programlama",
+    "Doğrusal Olmayan Programlama Örneklerinin Grafik Temsili",
+    "Doğrusal Olmayan Programlama Çeşitleri",
+    "Konveks Kümeler ve Konveks Fonksiyonlar",
+    "Tek Değişkenli Kısıtsız Eniyileme",
+    "Çok Değişkenli Kısıtsız Eniyileme",
+    "Gradyan Arama İşlemi",
+    "Kısıtsız Eniyileme için Karush-Kuhn-Tucker Şartları",
+    "Konveks Programlama",
+    "Konveks Olmayan Programlama",
+    "Eniyileme için Sezgisel Yöntemler",
+    "Bilgisayar Uygulamaları",
+    "Bilgisayar Uygulamaları"
    ],
-   "kod": "END3215"
+   "kod": "END3221"
   },
   {
-   "id": "endustri-envanter-yonetimi",
-   "ad": "Envanter Yönetimi",
+   "id": "endustri-kalite-planlama-ve-kontrol",
+   "ad": "Kalite Planlama ve Kontrol",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.2,
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Kalitenin Tanımı",
+    "Kalite Kontrolünün Tarihçesi ve Gelişimi",
+    "Kalite Kontrolünde İstatistik Esaslar",
+    "Kabul Örneklemesi Esasları, Temel Kavramlar, Kabul Örneklemesinde Çalışma Karakteristiği Eğrisi",
+    "İstatistiksel Süreç Kontrolü: Giriş ve Temel Kavramlar",
+    "Değişkenler İçin Kontrol Diyagramlarının Hazırlanması, Analizi ve Yorumlanması- Uygulama",
+    "Özellikler İçin Kontrol Diyagramlarının Hazırlanması, Analizi ve Yorumlanması - Uygulama",
+    "Kalite Geliştirme Araçları",
+    "Kalite Ödülleri",
+    "Kalite Fonksiyonu Açılımı",
+    "Hata Türü ve Etkileri Analizi",
+    "Kaizen ve 6 Sigma",
+    "Yeniden Yapılanma, Kıyaslama",
+    "Kalite Yönetimi Alanında Seçilmiş Diğer Konular"
+   ],
+   "kod": "END3222"
+  },
+  {
+   "id": "endustri-simulasyon",
+   "ad": "Simülasyon",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş",
-    "Maliyet ve Kapsamlar",
-    "Tek basamaklı sistemler: Deterministik parti büyüküğü belirleme",
-    "Tek basamaklı sistemler: Yeniden sipariş verme noktası",
-    "Tek basamaklı sistemler: Yeniden sipariş verme noktası",
-    "Tek basamaklı sistemler: Yeniden sipariş verme noktası",
-    "Tek basamaklı sistemler: Entegrasyon ve optimalite",
-    "Koordine sipariş",
-    "Çok basamaklı sistemler: Yapılar ve sipariş politikaları",
-    "Çok basamaklı sistemler: Parti büyüküğü belirleme",
-    "Çok basamaklı sistemler: Yeniden sipariş verme noktası",
-    "Pratikteki uygulamalar",
-    "Pratikteki uygulamalar",
-    "Pratikteki uygulamalar"
+    "Benzetim (Simülasyon) Temel Kavramlar",
+    "Simülasyon(Benzetim) Temel Yapısı ve Aşamaları",
+    "Kesikli Olay Benzetimi Discrete Event Simulation",
+    "Simülasyon Benzetim Örnekleri (Tek Kaynaklı Örnek) – Elle/Excel",
+    "İki Kaynaklı El ile Benzetim Örnekleri Elle simülasyonla gerçek problemlerin analizi",
+    "Berber ve Gazete Satışı Benzetimi Excel Çözümü (Excel ile Benzetim)",
+    "Benzetimde İstatistik ve Olasılık 1",
+    "Benzetimde İstatistik ve Olasılık 2",
+    "Simülasyonda modelleme dillerine giriş – arena",
+    "Çıktı analizi",
+    "Benzetim uygulamaları - arena’da modellemede ileri konular-ı",
+    "Benzetim uygulamaları - arena’da modellemede ileri konular-ıı",
+    "Projeler"
    ],
-   "kod": "END3216"
+   "kod": "END3223"
   },
   {
    "id": "endustri-yalin-uretim",
    "ad": "Yalın Üretim",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 11,
+   "okul": 14,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Yalın Üretime Giriş, Yalın üretim Araç ve Teknikleri",
@@ -1737,7 +1745,7 @@
     "5S Tekniği",
     "SMED Tekniği",
     "TPM Tekniği",
-    "SMED-TPM Ilişkisi",
+    "SMED-TPM Ilşkisi",
     "JIT Tekniği",
     "Poke Yoke",
     "Kanban",
@@ -1747,36 +1755,11 @@
    "kod": "END4101"
   },
   {
-   "id": "endustri-tedarik-zinciri-yonetimi",
-   "ad": "Tedarik Zinciri Yönetimi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 11,
-   "zorunluOrani": 0.55,
-   "konuBasliklari": [
-    "Dersin tanıtımı, lojistik ve tedarik zinciri kavramları",
-    "Tedarik zinciri performansı, stratejik uyum ve kapsam",
-    "Tedarik zinciri performansını belirleyen sürücüler ve metrikler",
-    "Dağıtım ağının tasarımı, e-ticaret uygulamaları",
-    "Ağ tasarımı kararları, tesis yeri seçimi ve kapasite planlama",
-    "Küresel tedarik zinciri ağlarının tasarımı, offshoring/onshoring kararları",
-    "Talep tahmini ve yöntemleri",
-    "Agrega planlama ve optimizasyon teknikleri",
-    "Satış ve operasyon planlaması, arz-talep dengesi",
-    "Tedarik zincirinde koordinasyon, bullwhip etkisi",
-    "Envanter yönetimi: döngü stoğu, ölçek ekonomileri",
-    "Güvenlik stoku ve belirsizlik yönetimi",
-    "Ürün bulunabilirliği, taşıma ve kaynak kullanımı",
-    "Kaynak kullanımı, fiyatlandırma ve sürdürülebilirlik"
-   ],
-   "kod": "END4102"
-  },
-  {
    "id": "endustri-stratejik-yonetim",
    "ad": "Stratejik Yönetim",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 11,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Stratejik Yönetim, İlgili Terim ve Kavramlar",
@@ -1794,19 +1777,19 @@
     "Stratejik Değerleme ve Kontrol",
     "İşletmelerde Stratejik Yönetim Uygulamaları ve Örnek Olay Analiz Yöntemi"
    ],
-   "kod": "END4103"
+   "kod": "END4102"
   },
   {
    "id": "endustri-cizelgeleme",
    "ad": "Çizelgeleme",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 10,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Çizelgeleme kavramı",
     "Üretim programlamanın amaçları",
-    "Çizelgelemede kabuller",
+    "Çizelgelemede kabüller",
     "Çizelgelemede performans ölçütleri",
     "Çeşitli üretim sistemleri için üretimin programlanması",
     "Tek makina çizelgeleme",
@@ -1819,40 +1802,15 @@
     "Sıralama problemleri için sezgisel yöntemler",
     "Sıralama problemleri için meta sezgisel yöntemler"
    ],
-   "kod": "END4104"
-  },
-  {
-   "id": "endustri-karar-destek-sistemleri",
-   "ad": "Karar Destek Sistemleri",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Bilgisayar destekli bilişim sistemleri",
-    "Yapay Zeka Teknikleri",
-    "Uygulamalı yapay zeka",
-    "Uzman sistemlerin temelleri",
-    "Sistem Yaklaşımı",
-    "Bilgi mühendisliği",
-    "Bilginin temsil edilmesi",
-    "Bilginin temsil edilmesi",
-    "Çıkarım mekanizması",
-    "Karar Verme",
-    "Karar Destek Sistemleri",
-    "Uzman sistem geliştirme projesi",
-    "Uzman sistemlerin Karar Destek uygulamaları",
-    "Çok Kriterli karar destek sistemleri"
-   ],
-   "kod": "END4105"
+   "kod": "END4103"
   },
   {
    "id": "endustri-kurumsal-kaynak-planlamasi",
    "ad": "Kurumsal Kaynak Planlaması",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.29,
+   "okul": 9,
+   "zorunluOrani": 0.22,
    "konuBasliklari": [
     "Dersin Tanıtımı",
     "ERP ile ilgili temel kavramlar",
@@ -1868,14 +1826,14 @@
     "ERP projelerinin yönetimi",
     "ERP sistemlerinin geleceği"
    ],
-   "kod": "END4106"
+   "kod": "END4104"
   },
   {
    "id": "endustri-bulanik-mantik",
    "ad": "Bulanık Mantık",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 6,
+   "okul": 7,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Bulanık kümeler,Üyelik fonksiyonları ve temel özellikleri",
@@ -1893,7 +1851,7 @@
     "Yapay sinir ağları, genetik algoritmalar -1",
     "Yapay sinir ağları, genetik algoritmalar -2"
    ],
-   "kod": "END4107"
+   "kod": "END4105"
   },
   {
    "id": "endustri-tesis-tasarimi-ve-planlamasi",
@@ -1917,82 +1875,7 @@
     "Dinamik Tesis Planlaması",
     "Yapay Zeka"
    ],
-   "kod": "END4108"
-  },
-  {
-   "id": "endustri-endustri-muhendisligi-tasarimi-1",
-   "ad": "Endüstri Mühendisliği Tasarımı",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Endüstri Mühendisliği Tasarımına Giriş: Amaç, Kapsam ve Temel İlkeler",
-    "Sistem ve Süreç Analizi: Problemin Tanımlanması",
-    "Literatür Taraması ve Kaynak İncelemesi",
-    "Veri Toplama ve Analiz Teknikleri",
-    "Modelleme ve Simülasyon Yöntemleri",
-    "Karar Destek Sistemleri ve Optimizasyon Teknikleri",
-    "Proje Planlama ve Yönetimi",
-    "Tasarım Alternatiflerinin Geliştirilmesi ve Değerlendirilmesi",
-    "Maliyet Analizi ve Fizibilite Çalışmaları",
-    "Sürdürülebilirlik, Yenilikçilik ve Etik Tasarım",
-    "Prototipleme, Test Etme ve Sonuçların Değerlendirilmesi",
-    "Endüstri Uygulamaları: Gerçek Dünya Proje Örnekleri",
-    "Öğrenci Proje Sunumları ve Tartışmalar",
-    "Genel Değerlendirme ve Dönem Sonu Kapanışı"
-   ],
-   "kod": "END4109"
-  },
-  {
-   "id": "endustri-yapay-sinir-aglari",
-   "ad": "Yapay Sinir Ağları",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Yapay Zekanın Gelişimi",
-    "Makine Öğrenmesi konuları ve ilgi alanları",
-    "Basit Doğrusal Regresyon",
-    "Yapay sinir ağ hücresi ve bileşenleri",
-    "Normalizasyon",
-    "Yapay sinir ağ modeli oluşturma",
-    "İleri doğru hesaplama",
-    "Tahmin problemleri",
-    "Yapay Sinir Ağlarının tahmin problemlerine uyarlanması",
-    "Performans ölçüm yöntemleri",
-    "Exel ile Yapay Sinir Ağları hesaplamaları",
-    "Python ile yapay Sinir Ağları",
-    "Örnek problem ve projeler 1",
-    "Örnek problem ve projeler 2"
-   ],
-   "kod": "END4110"
-  },
-  {
-   "id": "endustri-enerji-yonetimi",
-   "ad": "Enerji Yönetimi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Enerji Yönetimine Giriş ve Temel Kavramlar",
-    "Enerji Kaynakları ve Sınıflandırılması",
-    "Enerji Talebi, Arzı ve Küresel Enerji Trendleri",
-    "Sanayide ve Binalarda Enerji Yönetimi",
-    "Enerji Verimliliği Stratejileri ve Tasarruf Teknikleri",
-    "Yenilenebilir Enerji Kaynakları ve Sürdürülebilirlik",
-    "Akıllı Şebekeler ve Enerji Yönetiminde Dijitalleşme",
-    "Karbon Ayak İzi ve Çevresel Etkiler",
-    "Enerji Depolama Sistemleri ve Uygulamaları",
-    "Enerji Yönetimi Politikaları ve Mevzuat",
-    "Enerji Sistemlerinde Ekonomik Analiz ve Finansal Değerlendirme",
-    "Enerji Denetimi ve Performans Ölçüm Teknikleri",
-    "Gerçek Dünya Uygulamaları ve Vaka Analizleri",
-    "Proje Sunumları ve Genel Değerlendirme"
-   ],
-   "kod": "END4111"
+   "kod": "END4106"
   }
  ]
 }

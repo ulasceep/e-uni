@@ -44,6 +44,14 @@
    "okul": 3
   },
   {
+   "ortak": "turk-dili-1",
+   "okul": 2
+  },
+  {
+   "ortak": "turk-dili-2",
+   "okul": 2
+  },
+  {
    "id": "elektrik-muhendisligi-is-sagligi-ve-guvenligi-1",
    "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 1,
@@ -69,8 +77,18 @@
    "kod": "ELK1101"
   },
   {
+   "id": "elektrik-muhendisligi-elektrik-muhendisligine-giris",
+   "ad": "Elektrik Mühendisliğine Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELK1102"
+  },
+  {
    "id": "elektrik-muhendisligi-devre-analizi-1",
-   "ad": "Devre Analizi",
+   "ad": "Devre Analizi I",
    "sinif": 1,
    "donem": "Bahar",
    "okul": 3,
@@ -91,6 +109,51 @@
     "Ayarlı Güç Kaynağı Uygulaması"
    ],
    "kod": "ELK1201"
+  },
+  {
+   "id": "elektrik-muhendisligi-genel-kimya",
+   "ad": "Kimya",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Maddenin Özellikleri ve Ölçümü",
+    "Atomlar ve Atom Kuramı",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Ölçme ve Değerlendirme",
+    "Gazlar",
+    "Gazlar",
+    "Termokimya",
+    "Termokimya",
+    "Sıvılar, Katılar ve Moleküller Arası Kuvvetler",
+    "Sıvılar, Katılar ve Moleküller Arası Kuvvetler"
+   ],
+   "kod": "ELK1202"
+  },
+  {
+   "id": "elektrik-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik Yükleri ve Coulomb Yasası a)Elektrik yüklerinin özellikleri b)Yalıtkanlar ve iletkenler c)Coulomb",
+    "Elektrik Alan ve Elektrik Alanda Hareket",
+    "Gauss Yasası: a) Elektrik akısı b) Gauss yasası c) Gauss yasasının yüklü yalıtkanlara uygulanması d)",
+    "Elektrik Potansiyeli:a) Potansiyel farkı ve elektrik potansiyeli b) Düzgün bir elektrik alanda potansiyel",
+    "Kondansatörle ve Dielektrikler:a) Sığanın tanımı b) Sığanın hesaplanması c) Kondansatörlerin bağlanması",
+    "Akım ve Direnç: a) Elektri akım ve akım yoğunluğu b) Direnç ve Ohm yasası c) Çeşitli iletkenlerin özdirenci",
+    "Doğru Akım Devreleri: a) Elektromotor kuvvet b) Seri ve paralel bağlı dirençler c) Kirchhoff kuralları",
+    "Doğru Akım Devreleri: a) Elektromotor kuvvet b) Seri ve paralel bağlı dirençler c) Kirchhoff kuralları",
+    "Manyetik Alanlar: a) Manyetik alanın tanımı ve özellikleri b) Akım taşıyan iletkene etkiyen manyetik kuvvet",
+    "Manyetik Alan Kaynakları:a) Biot- Savart yasası b) İki paralel iletken arasındaki manyetik kuvvet",
+    "Manyetik Alan Kaynakları:a) Biot- Savart yasası b) İki paralel iletken arasındaki manyetik kuvvet"
+   ],
+   "kod": "ELK1203"
   },
   {
    "id": "elektrik-muhendisligi-diferansiyel-denklemler",
@@ -163,6 +226,159 @@
     "Lagrange İnterpolasyonu"
    ],
    "kod": "ELK2103"
+  },
+  {
+   "id": "elektrik-muhendisligi-malzeme-bilimi",
+   "ad": "Malzeme Bilimi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Malzeme bilimine giriş",
+    "Atomik yapısı ve periyodik tablo",
+    "Atomlararası bağlar",
+    "Kristal yapılar ve geometrisi",
+    "Atomik ve iyonik dizilmeler",
+    "Difüzyon",
+    "Metaller",
+    "Seramikler",
+    "Polimerler",
+    "Kompozitler",
+    "Malzemelerim mekanik özellikleri",
+    "Malzemelerin elektriksel ve manyetik özellikleri",
+    "Malzemelerin termal ve optik özellikleri",
+    "Malzemelerin karakterizasyon metodları"
+   ],
+   "kod": "ELK2104"
+  },
+  {
+   "id": "elektrik-muhendisligi-elektronige-giris",
+   "ad": "Elektroniğe Giriş",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Yarı iletken malzemelere ve üretim teknolojilerine giriş",
+    "P-n eklem diyodu ve ön gerilimlemesiz, doğru ön gerilimlemeli ve ters ön gerilimlemeli p-n eklemenin",
+    "Diyod eşdeğer devreleri",
+    "Zener diyodlar, LED'ler ve entegre diyodlar",
+    "Yük doğrusuyla diyodlu devrelerin analizi, indirgenmiş diyod eşdeğer devreleri",
+    "Yarım dalga ve tam dalga doğrultma devreleri, kırpıcılar",
+    "Kenetleyiciler, Zener diyodlu devreler, Gerilim katlayıcılar",
+    "BJT'nin yapısı ve çalışması",
+    "Ortak baz, emiter ve kollektör montajı, BJT'nin çalışma sınırları"
+   ],
+   "kod": "ELK2201"
+  },
+  {
+   "id": "elektrik-muhendisligi-elektromanyetik-alan-teorisi",
+   "ad": "Elektromanyetik Alan Teorisi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektromanyetik alan teorisine giris, alan kavramı, vektörel analiz, skaler ve vektör alanları",
+    "Dikdörtgen, silindirik ve küresel koordinat sistemleri",
+    "Uzunluk, yüzey ve hacim diferansiyel elemanları, çizgisel, yüzey ve hacim integralleri",
+    "Gradiyent, diverjans, rotasyonel işlemleri",
+    "Diverjans ve stokes teoremleri, Laplace operatörü",
+    "Green teoremi, alanların sınıflandırılması",
+    "Statik elektrik alanları, Coulomb yasası, elektrik alan şiddeti, yük dağılımlarının oluşturduğu elektrik alan",
+    "Elektrik akısı, akı yoğunlugu, Gauss yasası, elektriksel potansiyel",
+    "Elektriksel dipol, elektrik alanındaki iletkenler",
+    "Elektrik alandaki dielektrikler, elektrik alanından depolanan enerji",
+    "Sınır değer problemleri, kapasitörler ve sığa, Poisson ve Laplace eşitlikleri",
+    "Görüntü yük metodu, Kararlı elektrik akımları, akım yogunluğu, iletim ve taşınım akımları",
+    "Direnç kavramı, süreklilik eşitliği, Joule kanunu Elektromotor Kuvvet"
+   ],
+   "kod": "ELK2202"
+  },
+  {
+   "id": "elektrik-muhendisligi-rayli-sistem-muhendisligine-giris",
+   "ad": "Raylı Sistem Mühendisliğine Giriş",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Batarya Teknolojisine Giriş",
+    "Batarya Teknolojisine Genel Bakış",
+    "Batarya Yönetim Sistemleri",
+    "BYS devre şemaları ve incelemesi",
+    "BYS devre şemaları ve incelemesi",
+    "Proteus tabanlı BYS devrelerinin tasarımı-I",
+    "Proteus tabanlı BYS devrelerinin tasarımı-II",
+    "Proteus tabanlı BYS devrelerinin tasarımı-III",
+    "BYS devresinin kontrol yazılımının geliştirilmesi-I",
+    "BYS devresinin kontrol yazılımının geliştirilmesi-II",
+    "BYS devresinin kontrol yazılımının geliştirilmesi-III",
+    "BYS devresinin kontrol yazılımının geliştirilmesi-IV",
+    "BYS devresinin çalıştırılması ve kontrolü"
+   ],
+   "kod": "ELK2203"
+  },
+  {
+   "id": "elektrik-muhendisligi-bilesik-isi-ve-guc-sistemleri",
+   "ad": "Bileşik Isı ve Güç Sistemleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Termodinamik ve Temel Kavramlar",
+    "Enerji Geçişi ve Genel Enerji Çözümlemesi",
+    "Enerji Geçişi ve Genel Enerji Çözümlemesi Uygulaması",
+    "Saf Maddelerin Özellikleri",
+    "Saf Maddelerin Özellikleri Uygulaması",
+    "Açık ve Kapalı Sistemlerde Enerji Çözümlemesi",
+    "Açık ve Kapalı Sistemlerde Enerji Çözümlemesi Uygulaması",
+    "Termodinamiğin 2. Kanunu ve Entropi Kavramı",
+    "Gaz akışkanlı Güç Çevrimleri",
+    "Gaz akışkanlı Güç Çevrimleri Uygulaması",
+    "Buharlı ve Birleşik Güç Çevrimleri",
+    "Buharlı ve Birleşik Güç Çevrimleri Uygulaması",
+    "Kojenerasyon ve Trijenerasyon",
+    "Kojenerasyon ve Trijenerasyon Uygulamaları"
+   ],
+   "kod": "ELK2204"
+  },
+  {
+   "id": "elektrik-muhendisligi-devre-analizi-2",
+   "ad": "Devre Analizi II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sinusoidal kaynaklar",
+    "Fazörler",
+    "Sinüzoidal kalıcı-durum analiz metotları",
+    "Sinüzoidal kalıcı-durumda devre teoremleri",
+    "Sinüzoidal kalıcı-durumda güç hesaplamasına giriş",
+    "Kompleks güç hesaplamaları",
+    "Ortak endüktanslı (kuplajlı) devreler",
+    "Transformatörlü devreler",
+    "Fazlı devreler",
+    "Fazlı devrelerde güç hesaplamaları",
+    "Laplace dönüşümüne giriş",
+    "Laplace dönüşümü ile devre analizi",
+    "Frekans seçici devreler",
+    "Fourier serilerine giriş"
+   ],
+   "kod": "ELK2205"
+  },
+  {
+   "id": "elektrik-muhendisligi-aydinlatma-teknigi-ve-ic-tesisat",
+   "ad": "Aydınlatma Tekniği ve İç Tesisat",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [],
+   "kod": "ELK2206"
   },
   {
    "id": "elektrik-muhendisligi-yuksek-gerilim-teknigi",
@@ -287,6 +503,30 @@
    "kod": "ELK3105"
   },
   {
+   "id": "elektrik-muhendisligi-yenilenebilir-enerji-sistemleri",
+   "ad": "Yenilenebilir Enerji Sistemleri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Güneş enerji sistemlerinin analizi",
+    "Güneş enerji sistemlerinin kontrolü ve tasarımı",
+    "Güneş enerji sistemlerinin uygulama alanları",
+    "Rüzgar santralleri sistemlerinin analizi",
+    "Rüzgar santralleri sistemlerinin kontrolü",
+    "Rüzgar santralleri sistemlerinin tasarımı ve uygulamaları",
+    "Jeotermal enerji sistemlerinin tanıtılması",
+    "Jeotermal enerji sistemlerinin kontrol algoritmaları",
+    "Jeotermal enerji sistemlerinin kontrolü ve tasarımı",
+    "Hidroelektrik santralleri sistemlerinin tanıtılması",
+    "Hidroelektrik santralleri sistemlerinin kontrolü",
+    "Hidroelektrik santralleri sistemlerinin kontrolü ve tasarımı",
+    "Hibrit sistemlerin anlatımı"
+   ],
+   "kod": "ELK3106"
+  },
+  {
    "id": "elektrik-muhendisligi-guc-elektronigi-2",
    "ad": "Güç Elektroniği II",
    "sinif": 3,
@@ -329,6 +569,151 @@
     "Asenkron motor karakteristiklerinin deneysel elde edilmesi, yolverme ve hız ayarı"
    ],
    "kod": "ELK3202"
+  },
+  {
+   "id": "elektrik-muhendisligi-yapay-zeka",
+   "ad": "Yapay Zeka",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Yapay Zekaya ilişkin temel kavramlar",
+    "Yapay zeka uygulama alanları",
+    "Yapay Zeka matematiği ve istatistik",
+    "Akıllı Ajanlar",
+    "Arama Algoritmaları",
+    "Sezgisel arama algoritmaları",
+    "Yapay Sinir Ağları Temel Kavramlar",
+    "Perceptron ve çok katmanlı ağlar",
+    "Yapay Sinir Ağları uygulamaları",
+    "Bulanık mantık yöntemi ve uygulamaları",
+    "Genetik Algoritmalar ve uygulamaları",
+    "Regresyon yöntemleri ve uygulamaları",
+    "Öğrenci sunumları - 1. etap",
+    "Öğrenci sunumları- 2. etap"
+   ],
+   "kod": "ELK3203"
+  },
+  {
+   "id": "elektrik-muhendisligi-elektrikli-arac-teknolojileri",
+   "ad": "Elektrikli Araç Teknolojileri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Güç sistemlerinin temel elemanlarının tanıtımı",
+    "Elektromekanik Enerji Dönüşümünün Temelleri",
+    "Elektrik Enerjisinin Üretim İlkeleri",
+    "Elektrik Enerjisi ile ilgili temel kavramlar, Günlük Yük Eğrisi, Düzenlenmiş Yıllık Yük Eğrisi",
+    "Elektrik Enerjisi ile ilgili temel kavramlar, Günlük Yük Eğrisi, Düzenlenmiş Yıllık Yük Eğrisi",
+    "Elektrik enerjisi üretim yöntemleri: Termik santrallerde elektrik enerjisi üretimi",
+    "Elektrik enerjisi üretim yöntemleri: Termik santrallerde elektrik enerjisi üretimi",
+    "Elektrik enerjisi üretim yöntemleri: Hidroelektrik santrallerde elektrik enerjisi üretimi",
+    "Elektrik enerjisi üretim yöntemleri: Hidroelektrik santrallerde elektrik enerjisi üretimi",
+    "Santrallerin, kuruluş maliyeti ve kWh maliyeti açısından üretim kaynaklarının karşılaştırılması",
+    "Santrallerin, kuruluş maliyeti ve kWh maliyeti açısından üretim kaynaklarının karşılaştırılması",
+    "Güç santrallerinin elektrik donanımı",
+    "Güç santrallerinin şalt istasyonları ve temel elemanları"
+   ],
+   "kod": "ELK3204"
+  },
+  {
+   "id": "elektrik-muhendisligi-enerji-dagitimi",
+   "ad": "Enerji Dağıtımı",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Neden proses kontrol?",
+    "Proses dinamiğini modelleme",
+    "Doğrusal Açık döngü sistemler",
+    "Birinci derece sistemlerin cevabı",
+    "Birinci derece sistemlerim fiziksel örnekleri",
+    "Yüksek dereceli sistemler: İkinci derece ve gecikmeli",
+    "Kapalı Döngü Transfer fonksiyonu",
+    "Kullanıcı Yetkilendirme, Grafik Ekranı oluşturma",
+    "Reçete oluşturmak",
+    "Başka Program işlemleri, Ekranlar arası geçiş",
+    "Grafik ve Text listeleri",
+    "Analog and Discrete Alarm handling",
+    "Veritabanına kayıt yapma",
+    "Visual Basic SCRIPT işlemleri"
+   ],
+   "kod": "ELK3205"
+  },
+  {
+   "id": "elektrik-muhendisligi-enerji-iletim-sistemleri",
+   "ad": "Enerji İletim Sistemleri",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tek faz sistemlerde voltaj, akım ve güç",
+    "Üç fazlı sistemlerde voltaj, akım ve güç",
+    "Güç sistemi bileşenlerinin modellenmesi",
+    "Senkron makineler ve aktif, reaktif güç kontrolü",
+    "İletim hatlarının direnci, kapasitansı ve endüktansı",
+    "İletim hatlarında kalıcı hal durumu operasyonunun analizi",
+    "Uygulama",
+    "İletim hatlarında geçici hal durumu operasyonunun analizi",
+    "Güç ağı hesaplamaları ve güç akışı analizleri",
+    "Hatalı güç sistemleri analizi",
+    "Simetrik komponentler ve dengeli olmayan hatalı güç sistemleri analizi",
+    "Güç iletim hatlarının korunması",
+    "Güç sistemleri stabilitesi, FACT sistemleri",
+    "Güç sistemleri stabilitesi, FACT sistemleri"
+   ],
+   "kod": "ELK3206"
+  },
+  {
+   "id": "elektrik-muhendisligi-elektrik-tesislerinde-koruma-teknigi",
+   "ad": "Elektrik Tesislerinde Koruma Tekniği",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Elektriğin kısa tarihçesi, ülkemizdeki gelişmeler",
+    "Elektrikle çalışmalarda iş sağlığı ve güvenliği",
+    "Topraklamaya göre şebeke türleri (AG)",
+    "Koruma topraklaması ve hata hesapları",
+    "Kısa devrede koruma, düzeltme faktörleri ve kablo kesiti seçimi",
+    "Topraklama",
+    "Yıldırım ve yıldırıma karşı koruma sistemleri",
+    "Parafudurlar",
+    "Kesiciler ve Ayrıcılar",
+    "Röleler",
+    "Elektrik Dağıtım Şebekelerinde Adaptif Koruma",
+    "Ölçü Transformatörleri",
+    "Seçicilik"
+   ],
+   "kod": "ELK4201"
+  },
+  {
+   "id": "elektrik-muhendisligi-enerji-iletim-hatlari",
+   "ad": "Enerji İletim Hatları",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "İletim Sistemleri",
+    "Direk tipleri",
+    "Sehim hesabı",
+    "OG Projeleri",
+    "YG Projeleri",
+    "Topraklama",
+    "Kısa Devre Hesapları",
+    "Gerilim Düşümü",
+    "Aydınlatma ve iç tesisat Hesabı",
+    "Laboratuvarda şebeke çeşitleri uygulaması",
+    "Projelerin uygulamalı hazırlanması"
+   ],
+   "kod": "ELK4202"
   }
  ]
 }

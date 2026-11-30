@@ -1,6 +1,6 @@
 {
  "bolum": "makine",
- "okulSayisi": 39,
+ "okulSayisi": 49,
  "kaynaklar": [
   {
    "universite": "Adıyaman Üniversitesi",
@@ -16,6 +16,11 @@
    "universite": "Akdeniz Üniversitesi",
    "program": "Makine Mühendisliği",
    "kaynak": "https://obs.akdeniz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=37"
+  },
+  {
+   "universite": "Aksaray Üniversitesi",
+   "program": "MAKİNE MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.aksaray.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=201"
   },
   {
    "universite": "Amasya Üniversitesi",
@@ -78,14 +83,44 @@
    "kaynak": "https://obs.arel.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1174"
   },
   {
+   "universite": "İstanbul Sağlık ve Sosyal Bilimler Meslek Yüksekokulu",
+   "program": "Makine Mühendisliği",
+   "kaynak": "https://obs.istun.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=607001"
+  },
+  {
    "universite": "İstanbul Sağlık ve Teknoloji Üniversitesi",
    "program": "Makine Mühendisliği",
    "kaynak": "https://obs.istun.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=607001"
   },
   {
+   "universite": "Kafkas Üniversitesi",
+   "program": "Makine Mühendisliği",
+   "kaynak": "https://obs.kafkas.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=978"
+  },
+  {
+   "universite": "Kahramanmaraş İstiklal Üniversitesi",
+   "program": "MAKİNE MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.istiklal.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=10250"
+  },
+  {
    "universite": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "program": "Makine Mühendisliği",
    "kaynak": "https://obs.ksu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1108"
+  },
+  {
+   "universite": "Karamanoğlu Mehmetbey Üniversitesi",
+   "program": "MAKİNE MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.kmu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=12501"
+  },
+  {
+   "universite": "Kilis 7 Aralık Üniversitesi",
+   "program": "MAKİNE MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.kilis.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=9839"
+  },
+  {
+   "universite": "Kırşehir Ahi Evran Üniversitesi",
+   "program": "Makine Mühendisliği",
+   "kaynak": "https://obs.ahievran.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=7494"
   },
   {
    "universite": "KTO Karatay Üniversitesi",
@@ -106,6 +141,11 @@
    "universite": "Muş Alparslan Üniversitesi",
    "program": "Makine Mühendisliği",
    "kaynak": "https://obs.alparslan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5649"
+  },
+  {
+   "universite": "Necmettin Erbakan Üniversitesi",
+   "program": "MAKİNE MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.erbakan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=305000611"
   },
   {
    "universite": "OSTİM Teknik Üniversitesi",
@@ -168,6 +208,11 @@
    "kaynak": "https://ubys.hitit.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
   },
   {
+   "universite": "İzmir Demokrasi Üniversitesi",
+   "program": "Mühendislik Fakültesi - Makine Mühendisliği Bölümü / Makine Mühendisliği",
+   "kaynak": "https://ubys.idu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
    "universite": "Kastamonu Üniversitesi",
    "program": "Mühendislik ve Mimarlık Fakültesi Dekanlığı - Makine Mühendisliği Bölümü / Makine Mühendisliği ",
    "kaynak": "https://ubys.kastamonu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
@@ -181,6 +226,11 @@
    "universite": "Ondokuz Mayıs Üniversitesi",
    "program": "Mühendislik Fakültesi Dekanlığı - Makine Mühendisliği Bölümü / Makine Mühendisliği",
    "kaynak": "https://ubys.omu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Uşak Üniversitesi",
+   "program": "Makine Mühendisliği",
+   "kaynak": "https://obs.usak.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1747"
   },
   {
    "universite": "Yaşar Üniversitesi",
@@ -201,58 +251,58 @@
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 38
+   "okul": 47
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 36
+   "okul": 46
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 36
+   "okul": 46
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 34
+   "okul": 44
   },
   {
    "ortak": "matematik-2",
-   "okul": 33
-  },
-  {
-   "ortak": "fizik-1",
-   "okul": 32
+   "okul": 43
   },
   {
    "ortak": "matematik-1",
-   "okul": 32
+   "okul": 42
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 41
   },
   {
    "ortak": "lineer-cebir",
-   "okul": 17
+   "okul": 21
   },
   {
    "id": "makine-genel-kimya",
    "ad": "Genel Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 34,
+   "okul": 44,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Kimyanın mühendislikteki yeri ve önemi, Madde ve Kimya",
-    "Kimyanın temel kanunları, atom ve molekül ağırlığı, mol, Avogadro sayısı, kimyasal hesaplamalar",
-    "Semboller, Formüller ve Denklemler",
-    "Çözeltiler; çözelti, çözünürlük, çözünürlüğe etki eden etmenler",
-    "Konsantrasyon hesaplamaları (Molarite, normalite, %, molalite, ppm)",
-    "Sulu çözeltilerde denge; pH hesaplamaları",
-    "Asitler- Bazlar",
-    "Elektrokimya ve korozyon",
-    "Periyodik cetvel ve atomun yapısı",
-    "Metaller ve özellikleri",
-    "Kimyasal bağlar-I",
-    "Kimyasal bağlar-II",
-    "Değerlik kavramı ve redoks reaksiyonları",
-    "Tekrar"
+    "Maddenin Özellikleri ve Ölçümü Semboller, Formüller",
+    "Atomlar ve Atom Kuramı",
+    "Kimyasal Bileşikler",
+    "Kimyasal Tepkimeler",
+    "Reaksiyon Stokiyometrisi",
+    "Sulu Çözelti Tepkimelerine Giriş",
+    "Gazlar, Gazların Özellikleri,Gazların Kinetik Teorisi",
+    "Termokimya",
+    "Atomun Elektron Yapısı",
+    "Periyodik Çizelge ve Bazı Atom Özellikleri",
+    "Kimyasal Bağ1:Temel Kavramlar",
+    "Kimyasal Bağ2:Bağ Kuramları",
+    "Sıvılar, Katılar ve Moleküllerarası Kuvvetler",
+    "Çözeltiler ve Fiziksel Özellikler"
    ],
    "kod": "MAK1101"
   },
@@ -261,7 +311,7 @@
    "ad": "Makine Mühendisliğine Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 24,
+   "okul": 31,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Mühendisliğin tarihi, mühendislik nedir? Mühendislik, yaşam boyu öğrenme ve yaratıcı düşünce",
@@ -286,7 +336,7 @@
    "ad": "Teknik Resim",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 22,
+   "okul": 27,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Makine Mühendisliğinde Teknik Resmin Anlamı ve Teknik Resim Çizim Gereçleri",
@@ -311,7 +361,7 @@
    "ad": "Statik",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 34,
+   "okul": 43,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Vektörler",
@@ -336,7 +386,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 31,
+   "okul": 39,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Electrik Yüklerin Özellikleri, Elektrik Alan, Coulomb Yasası",
@@ -357,27 +407,27 @@
    "kod": "MAK1202"
   },
   {
-   "id": "makine-bilgisayar-programlama",
+   "id": "makine-bilgisayar-programlama-1",
    "ad": "Bilgisayar Programlama",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 24,
-   "zorunluOrani": 0.96,
+   "okul": 31,
+   "zorunluOrani": 0.94,
    "konuBasliklari": [
-    "Ders Tanıtımı ve Giriş",
-    "Algoritmalar",
-    "Python'da temel veri çeşitleri - 1",
-    "Python'da temel veri çeşitleri-2",
-    "Soru Çözümü",
-    "Seçimli Yapılar-1",
-    "Seçimli Yapılar - 2",
-    "Veri Yapıları - 1",
-    "Veri Yapıları - 2",
-    "Genel Tekrar",
-    "Döngüler - 1",
-    "Döngüler - 2",
-    "Fonksiyonlar - 1",
-    "Fonksiyonlar - 2"
+    "MATLAB arayüzü ve temel komutlar",
+    "Değişken tanımlama ve veri türleri",
+    "Matris işlemleri ve vektör kullanımı",
+    "Aritmetik ve mantıksal işlemler",
+    "Koşul ifadeleri ve kontrol yapıları",
+    "Döngüler: for ve while",
+    "Fonksiyon tanımlama ve kullanımı",
+    "Hata kontrolü ve yorum satırları",
+    "Dosya işlemleri ve veri girişi/çıkışı",
+    "Grafik çizme ve görselleştirme",
+    "Hesaplamalı uygulamalar: denklemler ve çözümler",
+    "Uygulama örnekleri ile pekiştirme",
+    "Proje çalışması: basit bir mühendislik problemi çözümü",
+    "Proje sunumları ve genel değerlendirme"
    ],
    "kod": "MAK1203"
   },
@@ -386,23 +436,23 @@
    "ad": "Bilgisayar Destekli Teknik Resim I",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 21,
+   "okul": 26,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Teknik resim-mühendislik ilişkisi, teknik resim ile aktarılan bilgiler",
-    "Çizim ortamının yapılandırılması, ortogonal projeksiyon ile bir geometrinin ifade edilmesi için kurallar",
-    "3B geoemtrilerin standart üç düzlem görünüşlerinin çizilmesi",
-    "Eksik ortogonal görünüşlerin çizilmesi",
-    "Kesit görünüşlerin çizilmesi",
-    "Ölçülendirme kuralları",
-    "Montajların çizilmesi",
-    "Makine elemanlarının çizim kuralları (civatalar, pullar, somunlar,miller, kamalar, rulmanlar, dişli çarklar)",
-    "Geometrik ve ölçü toleranslerı",
-    "3B modellemede komutlar, ve iş akışı",
-    "Tekil parçaların katı modellenmesi",
-    "Katı modellemede montaj",
-    "Standart makine elemanları ile çalışma",
-    "Katı modelden teknik resim üretme"
+    "Giriş, teknik resmin tanımı, çizim araç ve gereçleri tanıtımı, ölçekler, kâğıtlar vs",
+    "Geometrik çizimler",
+    "İzdüşüm, Görünüş çıkarma",
+    "Yardımcı ve Kesit görünüşler",
+    "Perspektif oluşturma",
+    "Ölçülendirme, toleranslar ve yüzey işleme işaretleri",
+    "Temel parça modelleme uygulamaları",
+    "Bilgisayarda çizim programına giriş ve kullanım seçeneklerinin tanıtımı",
+    "Çizim ekranını düzenlemek, temel çizim komutlarının tanıtımı",
+    "Bilgisayarda temel düzenleme komutlarının tanıtımı",
+    "Katman komutlarını kullanmak, ölçülendirme komutlarını kullanmak",
+    "Makine parçalarının yeterli görünüşlerde imalat resmini çizmek",
+    "Modellenen parçalarda kesit almak, ölçüleri, yüzey işaretlerini ve toleransları eklemek",
+    "Bilgisayarda yapım ve montaj resmi çizimi, yazıcı çıktısını alma"
    ],
    "kod": "MAK1204"
   },
@@ -411,7 +461,7 @@
    "ad": "Bilgisayar Destekli Teknik Resim II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 6,
+   "okul": 8,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Üç boyutlu çizim program komutları ve BDÇ yazılımını çalıştırma, Menü ve araç çubuklarını kullanma",
@@ -437,7 +487,7 @@
    "ad": "Termodinamik I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 37,
+   "okul": 47,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Basınç, sıcaklık ölçümleri ve ölçekleri, termodinamiğin O. yasası",
@@ -462,7 +512,7 @@
    "ad": "Mukavemet I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 35,
+   "okul": 45,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, gerilme hali",
@@ -487,7 +537,7 @@
    "ad": "Dinamik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 35,
+   "okul": 44,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Dinamikte temel kavramlar",
@@ -508,11 +558,36 @@
    "kod": "MAK2103"
   },
   {
+   "id": "makine-diferansiyel-denklemler",
+   "ad": "Diferansiyel Denklemler",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 35,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Temel kavramlar ve diferansiyel denklemlerin sınıflandırılması",
+    "Birinci mertebe denklemlerin çözümü: Değişkenlerine Ayrılabilir Diferansiyel Denklemler",
+    "Birinci mertebe denklemlerin çözümü: Homojen Diferansiyel denklemlerin çözümü",
+    "Homojene indirgenebilir diferansiyel denklemlerin çözümü",
+    "Tam diferansiyel denklemler",
+    "İntegral çarpanı yöntemi",
+    "Birinci mertebeden lineer diferansiyel denklemler",
+    "Bernoulli Diferansiyel denklemler",
+    "Riccati Diferansiyel denklemleri",
+    "Yüksek Mertebeden Sabit katsayılı diferansiyel denklemler",
+    "Yüksek mertebeden sabit katsayılı homojen olmayan diferansiyel denklemlerin Belirsiz katsayılar yöntemiyle",
+    "Yüksek mertebeden sabit katsayılı homojen olmayan diferansiyel denklemlerin Türev Operatörü yöntemiyle çözümü",
+    "Yüksek mertebeden sabit katsayılı homojen olmayan diferansiyel denklemlerin Sabitlerin Değişimi yöntemiyle",
+    "Diferansiyel denklemlerin sayısal çözümüne giriş"
+   ],
+   "kod": "MAK2104"
+  },
+  {
    "id": "makine-malzeme-bilimi-1",
    "ad": "Malzeme Bilimi",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 29,
+   "okul": 35,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Malzemelerin sınıflandırılması",
@@ -530,31 +605,6 @@
     "Malzemelerin mekanik özellikleri (çekme, darbe, sertlik deneyleri)",
     "Malzemelerin mekanik özellikleri (yorulma, sürünme, eğme ve burulma deneyleri)"
    ],
-   "kod": "MAK2104"
-  },
-  {
-   "id": "makine-diferansiyel-denklemler",
-   "ad": "Diferansiyel Denklemler",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 28,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Temel kavramlar ve diferansiyel denklemlerin sınıflandırılması",
-    "Birinci mertebe denklemlerin çözümü: Lineer denklemler",
-    "Birinci mertebe denklemlerin çözümü",
-    "Birinci mertebe denklemler için bilgisayar yöntemleri ve mühendislik uygulamaları",
-    "İkinci mertebe denklemler: Lineer bağımsızlık, sabit katsayılı homojen denklemler",
-    "İkinci mertebe homojen olmayan denklemler: Belirsiz katsayılar ve parametrelerin değişimi yöntemleri",
-    "İkinci mertebe Eulerdenklemi ve ikinci mertebe denklemler için bilgisayar uygulamaları",
-    "İkinci mertebe denklemlerin mühendislik uygulamaları",
-    "Yüksek mertebeli diferansiyel denklemler",
-    "Değişken katsayılı denklemler: Kuvvet serisi yöntemi",
-    "Lineer denklem sistemleri: Skaler yöntem",
-    "Lineer denklem sistemleri: Matris yöntemi",
-    "Laplace dönüşümü yöntemi",
-    "Diferansiyel denklemlerin sayısal çözümüne giriş"
-   ],
    "kod": "MAK2105"
   },
   {
@@ -562,7 +612,7 @@
    "ad": "Malzeme I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 11,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Mühendislikte malzeme biliminin yeri, önemi ve tarihçesi",
@@ -587,8 +637,8 @@
    "ad": "İstatistik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 0.83,
+   "okul": 8,
+   "zorunluOrani": 0.88,
    "konuBasliklari": [
     "İstatistiğin tanımı, veri türleri, veri toplama yöntemleri",
     "Merkezi eğilim ölçüleri, yayılım ölçüleri, veri görselleştirme",
@@ -612,8 +662,8 @@
    "ad": "Termodinamik II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 34,
-   "zorunluOrani": 0.94,
+   "okul": 43,
+   "zorunluOrani": 0.95,
    "konuBasliklari": [
     "Gaz akışkanlı güç çevrimleri, Carnot çevrimi",
     "Otto ve dizel çevrimleri",
@@ -637,8 +687,8 @@
    "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 31,
-   "zorunluOrani": 0.9,
+   "okul": 39,
+   "zorunluOrani": 0.92,
    "konuBasliklari": [
     "İş Sağlığı ve Güvenliği Kavramı-Tarihçesi-İlkeleri",
     "İş Sağlığı ve Güvenliği Mevzuatı",
@@ -658,36 +708,11 @@
    "kod": "MAK2202"
   },
   {
-   "id": "makine-mukavemet-2",
-   "ad": "Mukavemet II",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 29,
-   "zorunluOrani": 0.93,
-   "konuBasliklari": [
-    "Kirişlerin eğilmede analizi ve tasarımı",
-    "Kesme kuvveti ve eğilme momenti diyagramları",
-    "Yük, kesme ve eğilme momenti ilişkisi, prizmatik kirişlerin eğilmede tasarımı",
-    "Kirişlerde ve ince cidarlı elemanlarda kesme gerilmesi",
-    "Gerilme dönüşümleri, düzlem gerilme dönüşümleri, asal gerilmeler, maksimum kesme gerilmesi",
-    "Düzlem gerilme ve 3-B gerilme için mohr dairesi",
-    "Düzlem gerilmede sünek malzemeler için akma, gevrek malzemeler için kırılma kriterleri",
-    "Düzlem gerilmede sünek malzemeler için akma, gevrek malzemeler için kırılma kriterleri",
-    "Enine yüklemelerde kiriş deformasyonu",
-    "Elastik eğri, yük dağılımından direkt bulunuşu, statik belirsiz kirişler",
-    "Süperpozisyon metodu",
-    "Kolonlar, burkulma",
-    "Kolonlar, stabilite",
-    "Genel Tekrar"
-   ],
-   "kod": "MAK2203"
-  },
-  {
    "id": "makine-imalat-yontemleri-1",
    "ad": "İmal Usulleri I",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 28,
+   "okul": 37,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İmal Usullerine Giriş",
@@ -705,6 +730,31 @@
     "Metal işlemede kütle şekillendirme işlemleri-I",
     "Metal işlemede kütle şekillendirme işlemleri-II"
    ],
+   "kod": "MAK2203"
+  },
+  {
+   "id": "makine-mukavemet-2",
+   "ad": "Mukavemet II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 35,
+   "zorunluOrani": 0.94,
+   "konuBasliklari": [
+    "Kirişlerin eğilmede analizi ve tasarımı",
+    "Kesme kuvveti ve eğilme momenti diyagramları",
+    "Yük, kesme ve eğilme momenti ilişkisi, prizmatik kirişlerin eğilmede tasarımı",
+    "Kirişlerde ve ince cidarlı elemanlarda kesme gerilmesi",
+    "Gerilme dönüşümleri, düzlem gerilme dönüşümleri, asal gerilmeler, maksimum kesme gerilmesi",
+    "Düzlem gerilme ve 3-B gerilme için mohr dairesi",
+    "Düzlem gerilmede sünek malzemeler için akma, gevrek malzemeler için kırılma kriterleri",
+    "Düzlem gerilmede sünek malzemeler için akma, gevrek malzemeler için kırılma kriterleri",
+    "Enine yüklemelerde kiriş deformasyonu",
+    "Elastik eğri, yük dağılımından direkt bulunuşu, statik belirsiz kirişler",
+    "Süperpozisyon metodu",
+    "Kolonlar, burkulma",
+    "Kolonlar, stabilite",
+    "Genel Tekrar"
+   ],
    "kod": "MAK2204"
   },
   {
@@ -712,8 +762,8 @@
    "ad": "Sayısal Analiz",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 27,
-   "zorunluOrani": 0.93,
+   "okul": 34,
+   "zorunluOrani": 0.91,
    "konuBasliklari": [
     "Sayılar, Hatalar ve Bilgisayarlarda Doğruluk",
     "Sayıların Kayar-Nokta Şekli, Programlama Hataları, Nümerik Sonuçlarda Hatalar",
@@ -737,7 +787,7 @@
    "ad": "İş Sağlığı ve Güvenliği II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 21,
+   "okul": 28,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İşyeri ve Eklentileri Kavramı",
@@ -762,7 +812,7 @@
    "ad": "Mühendislik Matematiği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 16,
+   "okul": 20,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Üç boyutlu koordinat sistemleri, vektörler, scalar ve vektörel çarpım",
@@ -787,22 +837,23 @@
    "ad": "Ölçme Tekniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 15,
-   "zorunluOrani": 0.87,
+   "okul": 18,
+   "zorunluOrani": 0.89,
    "konuBasliklari": [
-    "Dersin tanıtımı, işleyiş tarzının aktarılması, Öğrenci önerilerinin ve beklentilerinin alınması",
-    "Ölçme Biliminin Kalite Kontroldeki Yeri ve Önemi, Ölçme Biliminin Tarifi",
-    "Üretimde Ölçme, Doğrusal Ölçümlerin Esasları, Boyut Ölçümü, Ölçme Hataları, Ölçme Metotları",
-    "Uzunluk Ölçü Aletleri, Kullanımı ve Bakımı, Bölüntülü Ölçü Aletleri; Kumpaslar",
-    "Kumpaslar, Mikrometreler",
-    "Komparatörler, Açısal Ölçme",
-    "Bölüntüsüz Ölçü Aletleri; Pergeller, Mastarlar",
-    "Pürüzlülük ölçülmesi, Toleranslar ve Geçmeler",
-    "Johnson Mastarları",
-    "Göstergeli ölçü aletleri, optik ölçü cihazları, vb",
-    "Strain Gaugeler ve kullanım alanları",
-    "Sıcaklığın Ölçülmesi, Kuvvet ölçülmesi",
-    "Basınç ölçülmesi, Tartı, Viskozite ölçülmesi, Yoğunluk ölçülmesi"
+    "Ölçme tekniğine giriş; Tanımlar",
+    "Ölçme tekniği ile ilgili Türk ve yabanci Standartların tanıtılması",
+    "Hata analizi",
+    "Ölçü ve kontrol aletlerinin (kumpas, mikrometre, gönyeler, komparatör",
+    "Basınç termometreleri ve Sıvılı termometrelerle ve bimetal termometreler yardımıyla sıcaklık ölçümü",
+    "Termo elemanlar (termo-couple) yardımıyla sıcaklık ölçümünün esasları ve uygulamaları",
+    "Doğrusal ve açısal konum ölçümü",
+    "Kuvvet ölçüm yöntemleri. Gerilme ölçer (strain-gage) kullanımına ait teorik esaslar",
+    "Gerilme ölçerin malzemeye tutturulması ve ölçme sistemi içerisinde kullanılması",
+    "Kuvvet ölçümünde kullanılan yük hücreleri",
+    "Hareketli millerde moment ölçümü",
+    "Dinamik sinyal ölçme esasları ve ölçüm sisteminin tanıtılması",
+    "Ivmemetrelerin tanıtılması, analog filtreleme ve analog-dijital çevrim esasları",
+    "Dönen millerde yakınlık sensörleri yardımıyla salgı ölçüme ve orbit eğrilerinin türetilmesi"
    ],
    "kod": "MAK2208"
   },
@@ -811,7 +862,7 @@
    "ad": "Olasılık ve İstatistik",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 14,
+   "okul": 17,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Faktöriyel, Sayma Yöntemleri, Permütasyon ve Kombinasyon",
@@ -836,8 +887,8 @@
    "ad": "Mühendislik Malzemeleri",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 13,
-   "zorunluOrani": 0.62,
+   "okul": 16,
+   "zorunluOrani": 0.56,
    "konuBasliklari": [
     "Mühendislik Malzemelerine giriş",
     "Metaller-Demir alaşımları",
@@ -860,23 +911,24 @@
    "ad": "Bilgisayar Destekli Tasarım",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 10,
-   "zorunluOrani": 0.7,
+   "okul": 15,
+   "zorunluOrani": 0.67,
    "konuBasliklari": [
-    "Bilgisayar destekli tasarıma giriş ve kullanılan paket programlarının tanıtımı",
-    "Autocad giriş ayarları ve çizim yöntemleri",
-    "Nesne kenetleme komutları",
-    "Çizim komutları",
-    "Çizim komutları",
-    "Nesne düzenleme komutları",
-    "Seçim işlemleri",
-    "Zoom ve Pan komutları",
-    "Yazı yazma ve düzenleme komutları",
-    "Tarama yapma ve düzenleme komutları",
-    "Ölçülendirme ve ölçülendirme ayarları",
-    "Katman ve blok oluşturma yöntemleri",
-    "İzometrik çizim",
-    "İzometrik çizim ve baskı alma ayarları"
+    "Genel kavramlar, Bilgisayar yazılımının ara yüzünün tanıtılması, Tasarım mantığı",
+    "2D Taslak (sketch) çizimin oluşturulması",
+    "Taslakta temel kesitlerin çizilmesi",
+    "2D Taslak çizim uygulamaları, Taslaktan Üç boyutlu Katıların meydana Getirilmesi",
+    "3D Nesne çizim uygulamaları",
+    "Yazılımda yüzey oluşturma özellikleri ve uygulama yapılması",
+    "Yazılımda levha oluşturma özellikleri ve uygulama yapılması",
+    "Parça montajının oluşturma özellikleri ve montaj",
+    "Montaj uygulamaları",
+    "Parça çizimi, Montaj oluşturma",
+    "Çizilen parçadan 2D görüntü oluşturma özellikleri",
+    "Çizilen 2D görüntülü parçadan kesit görünüş oluşturma",
+    "Kesit görünüş uygulama",
+    "Parçalara analizin yapılması mantığı",
+    "Dönem sonu sınavı"
    ],
    "kod": "MAK2211"
   },
@@ -885,7 +937,7 @@
    "ad": "Malzeme II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 7,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Malzeme kontrol ve muayenesi, muayene çeşitleri ve uygulanması",
@@ -910,7 +962,7 @@
    "ad": "Makine Elemanları I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 37,
+   "okul": 47,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Mukavemet Hesapları, Gerilme Hipotezleri, Malzemelerin Muk.Yorulma",
@@ -935,7 +987,7 @@
    "ad": "Akışkanlar Mekaniği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 34,
+   "okul": 44,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Akışkanlar mekaniğine giriş",
@@ -960,8 +1012,8 @@
    "ad": "Isı Transferi I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 34,
-   "zorunluOrani": 0.97,
+   "okul": 42,
+   "zorunluOrani": 0.98,
    "konuBasliklari": [
     "Isı Transferine Giriş ve Temel Kavramlar",
     "Isı Transfer Mekanizmaları",
@@ -985,8 +1037,8 @@
    "ad": "Mekanizma Tekniği",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 22,
-   "zorunluOrani": 0.86,
+   "okul": 29,
+   "zorunluOrani": 0.9,
    "konuBasliklari": [
     "Mekanizma Tekniğine giriş, Temel kavramlar, Eleman çiftleri",
     "Mekanizmaların sınıflandırılması, Kinematik zincirler, Serbestlik derecesi",
@@ -1010,8 +1062,8 @@
    "ad": "İmal Usulleri II",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 18,
-   "zorunluOrani": 0.94,
+   "okul": 23,
+   "zorunluOrani": 0.96,
    "konuBasliklari": [
     "Döküm yöntemlerine giriş ve sınıflandırma",
     "Kalıp ve model hazırlama teknikleri",
@@ -1031,11 +1083,36 @@
    "kod": "MAK3105"
   },
   {
+   "id": "makine-elektrik-elektronik-bilgisi",
+   "ad": "Elektrik Elektronik Bilgisi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 10,
+   "zorunluOrani": 0.9,
+   "konuBasliklari": [
+    "Giriş, temel birimler ve teoremleri",
+    "Doğru akım devrelerinde seri ve paralel bağlantıları",
+    "Doğru akım gözlü devreleri ve çözüm yöntemleri",
+    "Alternatif akım devreleri ve çözüm yöntemleri",
+    "Alternatif akım devrelerinde kompleks güç kavramı",
+    "Doğru akım makineleri ve temel prensipleri",
+    "Transformatörler ve temel prensipleri",
+    "Üç faz akım ve gerilim bağıntıları",
+    "Dönem içi sınavı",
+    "Elektronik devre elemanları ve çalışma prensipleri",
+    "Doğrultmaçlar ve basit doğru akım doğrultmaç devreleri",
+    "Mantık devreleri",
+    "Doğruluk tabloları ve lojik fonksiyonlar",
+    "Basit kumanda devreleri ve devre elemanları"
+   ],
+   "kod": "MAK3106"
+  },
+  {
    "id": "makine-makine-teorisi-1",
    "ad": "Makine Teorisi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 10,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Statik, Newton yasaları",
@@ -1053,31 +1130,6 @@
     "Volan Analizi",
     "Genel tekrar"
    ],
-   "kod": "MAK3106"
-  },
-  {
-   "id": "makine-elektrik-elektronik-bilgisi",
-   "ad": "Elektrik Elektronik Bilgisi",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.88,
-   "konuBasliklari": [
-    "Giriş, temel birimler ve teoremleri",
-    "Doğru akım devrelerinde seri ve paralel bağlantıları",
-    "Doğru akım gözlü devreleri ve çözüm yöntemleri",
-    "Alternatif akım devreleri ve çözüm yöntemleri",
-    "Alternatif akım devrelerinde kompleks güç kavramı",
-    "Doğru akım makineleri ve temel prensipleri",
-    "Transformatörler ve temel prensipleri",
-    "Üç faz akım ve gerilim bağıntıları",
-    "Dönem içi sınavı",
-    "Elektronik devre elemanları ve çalışma prensipleri",
-    "Doğrultmaçlar ve basit doğru akım doğrultmaç devreleri",
-    "Mantık devreleri",
-    "Doğruluk tabloları ve lojik fonksiyonlar",
-    "Basit kumanda devreleri ve devre elemanları"
-   ],
    "kod": "MAK3107"
   },
   {
@@ -1085,8 +1137,8 @@
    "ad": "Sistem Dinamiği ve Kontrol",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 0.67,
+   "okul": 8,
+   "zorunluOrani": 0.75,
    "konuBasliklari": [
     "Kontrol sistemlerine giriş; açık ve kapalı çevrim sistemler, örnekler",
     "Fiziksel sistemlerin diferansiyel denklemleri (mekanik, elektrik sistemler)",
@@ -1110,8 +1162,8 @@
    "ad": "Makine Elemanları II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 35,
-   "zorunluOrani": 0.91,
+   "okul": 44,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Vida çeşitleri, cıvatalar, somunlar, saplamalar, vidalı makine elemanlarının malzemeleri ve kaliteleri",
     "Vidalı makine elemanlarının yorulma dayanımları",
@@ -1135,8 +1187,8 @@
    "ad": "Akışkanlar Mekaniği II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 27,
-   "zorunluOrani": 0.63,
+   "okul": 33,
+   "zorunluOrani": 0.67,
    "konuBasliklari": [
     "Dersin hedef, içerik, öğretim şekli, değerlendirme yöntemlerinin tanıtılması",
     "Boyutlar ve birimler, Boyut analizi ve benzerlik",
@@ -1160,8 +1212,8 @@
    "ad": "Makine Dinamiği",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 24,
-   "zorunluOrani": 0.83,
+   "okul": 32,
+   "zorunluOrani": 0.88,
    "konuBasliklari": [
     "Dinamik analize giriş, Temel kavramlar, Newton kanunları",
     "Makinelerde Statik Kuvvet Analizi: Serbest cisim diyagramları ve bağ kuvvetleri",
@@ -1181,37 +1233,12 @@
    "kod": "MAK3203"
   },
   {
-   "id": "makine-kontrol-sistemleri-1",
-   "ad": "Otomatik Kontrol",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 19,
-   "zorunluOrani": 0.74,
-   "konuBasliklari": [
-    "Kontrol Sistemlerine Giriş, Doğrusallaştırma",
-    "Laplace Dönüşümü ve Özellikleri, Transfer Fonksiyonları, Blok Diyagramları ve İndirgenmesi",
-    "Sistem Dinamiğine Giriş; Elektriksel, Mekanik, Elektro-Mekanik, Isıl ve Akışkan Sistemler",
-    "Ve 2. Mertebe Sistemlerin Geçici Rejim Cevabı",
-    "Yüksek Mertebe Sistemlerin Geçici Rejim Cevabı, Baskın Kutup ve Kutup-Sıfır Sadeleşmesi",
-    "Dinamik Sistemlerin Kalıcı Rejim Cevabı, Routh Kararlılık Kriteri",
-    "Bozucu Reddi, Duyarlılık, Kontrol Sistemi Bileşenleri",
-    "Geri Beslemeli Kontrol; İki Konumlu Kontrol; P, PI, PD, PID Kontrol",
-    "PID Kontrolcü Tasarım Yöntemleri",
-    "PID Kontrolcü Tasarım Uygulamaları",
-    "Frekans Cevabı, Frekans Cevabı Yaklaşımı ile PID Kontrolcü Tasarımı",
-    "Kök Yer Eğrileri, Kök Yer Eğrileri ile PID Kontrolcü Tasarımı",
-    "Faz İlerlemeli, Faz Gerilemeli ve Faz İlerlemeli-Gerilemeli Kompanzatörler",
-    "Durum Uzayı Modeli ve Durum Geri Beslemeli Kontrolcü Tasarımı"
-   ],
-   "kod": "MAK3204"
-  },
-  {
    "id": "makine-muhendislik-ekonomisi",
    "ad": "Mühendislik Ekonomisi",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 16,
-   "zorunluOrani": 0.62,
+   "okul": 23,
+   "zorunluOrani": 0.48,
    "konuBasliklari": [
     "Giriş",
     "Mühendislik Ekonomisi, Karar Almadaki Rolü ve Prensipleri",
@@ -1228,6 +1255,31 @@
     "Proje sunumları ve değerlendirme II",
     "Proje sunumları ve değerlendirme III"
    ],
+   "kod": "MAK3204"
+  },
+  {
+   "id": "makine-kontrol-sistemleri-1",
+   "ad": "Otomatik Kontrol",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 22,
+   "zorunluOrani": 0.77,
+   "konuBasliklari": [
+    "Kontrol Sistemlerine Giriş, Doğrusallaştırma",
+    "Laplace Dönüşümü ve Özellikleri, Transfer Fonksiyonları, Blok Diyagramları ve İndirgenmesi",
+    "Sistem Dinamiğine Giriş; Elektriksel, Mekanik, Elektro-Mekanik, Isıl ve Akışkan Sistemler",
+    "Ve 2. Mertebe Sistemlerin Geçici Rejim Cevabı",
+    "Yüksek Mertebe Sistemlerin Geçici Rejim Cevabı, Baskın Kutup ve Kutup-Sıfır Sadeleşmesi",
+    "Dinamik Sistemlerin Kalıcı Rejim Cevabı, Routh Kararlılık Kriteri",
+    "Bozucu Reddi, Duyarlılık, Kontrol Sistemi Bileşenleri",
+    "Geri Beslemeli Kontrol; İki Konumlu Kontrol; P, PI, PD, PID Kontrol",
+    "PID Kontrolcü Tasarım Yöntemleri",
+    "PID Kontrolcü Tasarım Uygulamaları",
+    "Frekans Cevabı, Frekans Cevabı Yaklaşımı ile PID Kontrolcü Tasarımı",
+    "Kök Yer Eğrileri, Kök Yer Eğrileri ile PID Kontrolcü Tasarımı",
+    "Faz İlerlemeli, Faz Gerilemeli ve Faz İlerlemeli-Gerilemeli Kompanzatörler",
+    "Durum Uzayı Modeli ve Durum Geri Beslemeli Kontrolcü Tasarımı"
+   ],
    "kod": "MAK3205"
   },
   {
@@ -1235,8 +1287,8 @@
    "ad": "İçten Yanmalı Motorlar",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 14,
-   "zorunluOrani": 0.36,
+   "okul": 16,
+   "zorunluOrani": 0.38,
    "konuBasliklari": [
     "Giriş. Motorların sınıflandırılması",
     "Motorlarla ilgili temel kavramlar ve motorların çalışma prensipleri",
@@ -1260,8 +1312,8 @@
    "ad": "Isı Transferi II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 13,
-   "zorunluOrani": 0.69,
+   "okul": 15,
+   "zorunluOrani": 0.73,
    "konuBasliklari": [
     "Taşınımla Isı Transferinin Esasları I",
     "Taşınımla Isı Transferinin Esasları II",
@@ -1281,11 +1333,61 @@
    "kod": "MAK3207"
   },
   {
+   "id": "makine-motorlar",
+   "ad": "Motorlar",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 15,
+   "zorunluOrani": 0.27,
+   "konuBasliklari": [
+    "İçten yanmalı motor tipleri ve sınıflandırılması",
+    "Otto ve Diesel çevrimleri ve motorların teorik ısıl verimlerini hesaplanması",
+    "Yakıtlar",
+    "Otto ve diesel motorlarinda vuruntu ve önleme tedbirleri",
+    "Karbüratör",
+    "Diesel motorlarında püskürtme donanımı",
+    "Diesel motorlarında kullanılan yanma odaları",
+    "2 ve 4 zamanlı motorlarda süpürme",
+    "4 stroklu motor örnekleri",
+    "Kam milleri ve supaplar",
+    "Motor gömlekleri",
+    "Pistonlar, kompresyon ve yag segmanları",
+    "Yağlama",
+    "Eksoz emisyonları ve azaltma tedbirleri"
+   ],
+   "kod": "MAK3208"
+  },
+  {
+   "id": "makine-girisimcilik",
+   "ad": "Girişimcilik",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 10,
+   "zorunluOrani": 0.7,
+   "konuBasliklari": [
+    "Girişimcilik ile ilgili kavramlar",
+    "Girişimcilik kavramı ve kapsamı",
+    "Girişimciliğin gelişimi ve Türkiye boyutu",
+    "Girişimcilik kültürü ve özellikleri",
+    "Girişimcilik özelliklerinin sınanması",
+    "İş fikri geliştirme ve yaratıcılık egzersizleri",
+    "Sorumlu girişimcilik ve tecrübe paylaşımı",
+    "İşletme kavramı, işletme fonksiyonları, işletme türleri ve işletmelerin sınıflandırılması",
+    "İşletmenin kuruluşu, işletmelerin hukuki yapıları, işletmelerin mali ve hukuki sorumlulukları",
+    "İş planı kavramı",
+    "İş planının öğeleri",
+    "Atölye çalışmalarının girişimcilik açısından önemi",
+    "İş modeline yönelik atölye çalışmaları",
+    "İş planına yönelik atölye çalışmaları"
+   ],
+   "kod": "MAK3209"
+  },
+  {
    "id": "makine-yenilenebilir-enerji-kaynaklari",
    "ad": "Yenilenebilir Enerji Kaynakları",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 7,
+   "okul": 8,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "İş ve Enerji kavramları, Termodinamik Yasaları",
@@ -1303,15 +1405,15 @@
     "Biyokütle Enerjisi - 2",
     "Dalga ve Gel-git Enerjileri"
    ],
-   "kod": "MAK3208"
+   "kod": "MAK3210"
   },
   {
    "id": "makine-isil-sistem-tasarimi",
    "ad": "Isıl Sistem Tasarımı",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 0.14,
+   "okul": 8,
+   "zorunluOrani": 0.12,
    "konuBasliklari": [
     "Isıl sistemler, proje hazırlama teknikleri ve tasarım hakkında bilgilendirme",
     "İlgili derslerin temellerinin gözden geçirilmesi, proje gruplarının belirlenmesi, beyin fırtınası",
@@ -1328,41 +1430,6 @@
     "Proje çalışmaları",
     "Proje çalışmaları"
    ],
-   "kod": "MAK3209"
-  },
-  {
-   "id": "makine-ergonomi",
-   "ad": "Ergonomi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Ergonomi, temel kavramlar, amaçlar, yararları",
-    "İşbilim açısından insan, insan ve performans",
-    "Bedensel iş-statik iş-dinamik iş",
-    "İnsan ve enerji gereksinimi",
-    "Mental faaliyetler, yorulma ve mola",
-    "Çevresel faktörler (ortam sıcaklığı, gürültü, mekanik titreşimler, aydınlatma)",
-    "Antropometri",
-    "Uygulamalı antropometri",
-    "Mühendislik ve tasarımda insan faktörü",
-    "Mühendislik ve tasarımda insan faktörü",
-    "Konstrüksiyonda ergonomi,insan makine ilişkisi",
-    "Ergonomik el aletleri ve araçları, kazalar ve güvenlik",
-    "Ödev sunumları",
-    "Ödev sunumları"
-   ],
-   "kod": "MAK3210"
-  },
-  {
-   "id": "makine-enerji-ekonomisi-1",
-   "ad": "Enerji Ekonomisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [],
    "kod": "MAK3211"
   },
   {
@@ -1370,8 +1437,8 @@
    "ad": "Mekanik Titreşimler",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 23,
-   "zorunluOrani": 0.13,
+   "okul": 26,
+   "zorunluOrani": 0.12,
    "konuBasliklari": [
     "Mekanik titreşimlere giriş",
     "Titreşimlerin kinematiği",
@@ -1390,136 +1457,62 @@
    "kod": "MAK4101"
   },
   {
-   "id": "makine-buhar-kazanlari",
-   "ad": "Buhar Kazanlari",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 15,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Buhar ve termodinamiği",
-    "Buhar kazanlarının sınıflandırılması",
-    "Buhar kazanlarının elemanları",
-    "Ocak ve ızgaralar",
-    "Büyük su hacimli kazanlar, su borulu kazanlar",
-    "Akışkan yataklı kazanlar",
-    "Özel buhar kazanları, döküm kazanlar",
-    "Brülörler –Yakıtlar ve Yanma",
-    "Buhar kazanlarının yardımcı elemanları",
-    "Kazanlarda enerji verimliliği",
-    "Besleme suyu özellikleri ve yumuşatma yöntemleri",
-    "Buhar kazanlarının ısıl kayıpları ve ısıl verimleri",
-    "Buhar kazanlarının ısıl kayıpları ve ısıl verimleri"
-   ],
-   "kod": "MAK4102"
-  },
-  {
    "id": "makine-hidrolik-makineler",
    "ad": "Hidrolik Makineler",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 14,
+   "okul": 19,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Giriş ve Temel Kavramlar – Hidrolik makinelerinin sınıflandırılması",
-    "Süreklilik Denklemi, Bernoulli Denklemi ve Enerji Denklemi",
-    "Pompalarda Kayıplar, manometrik basma yüksekliği ve güç",
-    "Çark içerisindeki akış ve Euler denklemi",
-    "Pompa temel büyüklükleri ve karakteristik eğrileri",
-    "Türbinlerde enerji denklemi, kayıplar, net düşü ve Güç",
-    "Seri ve Paralel bağlı pompaların çalışma karekteristlikleri",
-    "Kavitasyon",
-    "Giriş-Çıkış hız üçgenleri",
-    "Boyut analizi, Benzerlik kanunları",
-    "Bir Santrifüj Pompanın Projelendirilmesi",
-    "Türbin türleri ve uygulama alanları",
-    "Türbin türleri ve uygulama alanları",
-    "Hidroelektrik santraller"
+    "HİDROLİK MAKİNALAR TEMEL KAVRAMLARI",
+    "Pelton türbinleri",
+    "Francis türbinleri",
+    "Kaplan Türbinleri",
+    "BENZEŞİM ve KAYIPLAR",
+    "TANIM EĞRİLERİ",
+    "KAVİTASYON",
+    "Enerji Türlerinin Birbirlerine Dönüşümleri",
+    "FAN DİZAYNI",
+    "Fan Dizaynı",
+    "Özgül enerjinin öğrenilmesi",
+    "Baraj Tasarım Parametreleri",
+    "Baraj İşletme ve Dizayn Hesapları",
+    "Pompa Karakteristik Eğrileri"
+   ],
+   "kod": "MAK4102"
+  },
+  {
+   "id": "makine-buhar-kazanlari",
+   "ad": "Buhar Kazanları",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 17,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Giriş (buhar kazanlarının tarihçesi ve tanımı)",
+    "Buhar kazanlarının sınıflandırılması",
+    "Buhar kazanlarının konstrüksiyonları",
+    "Buhar kazanlarında yardımcı elemanlar",
+    "Buhar kazanlarında ölçme ve kontrol",
+    "Termodinamik çevrimlerde buhar kazanlarının yeri",
+    "Ocaklar ve yakma sistemleri",
+    "Yakıtlar ve yanma",
+    "Kazanlarla ilgili yanma",
+    "Isıl kayıp ve ısıl verim hesapları",
+    "Yanma odasının boyutlandırılması, yanma odası sıcaklığının hesabı",
+    "Kazanlarda ısı geçişi ve ısıtma yüzeyinin boyutlandırılması",
+    "Genel uygulama",
+    "DÖNEM SONU SINAVI"
    ],
    "kod": "MAK4103"
-  },
-  {
-   "id": "makine-motorlar",
-   "ad": "Motorlar",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 11,
-   "zorunluOrani": 0.36,
-   "konuBasliklari": [
-    "GİRİŞ: Motorlar ile ilgili kavram ve tanımlar, Motorların sınıflandırılması",
-    "Motorların sabit ve hareketli parçaları, motor konstrüksiyon şekilleri",
-    "İki ve dört zamanlı, benzinli (Otto) ve dizel motorların çalışma prensipleri",
-    "Wankel, Stirlig ve diğer motorların çalışma prensipleri, aşırı doldurma",
-    "İdeal motor çevrimlerinin termodinamik analizi, otto ve dizel çevrimleri",
-    "Problem çözümü",
-    "Karma çevrim ve diğer çevrimlerin termodinamik analizi",
-    "Gerçek motor çevrimleri ve ideal çevrimlerden sapma nedenleri",
-    "Motorlarda yük ayarları, yakıt-hava karışım şekilleri",
-    "Benzin ve dizel motorlarda vuruntu, vuruntunun nedenleri",
-    "Motor yakıtlarının temel özellikleri, Yanma kimyası",
-    "Problem çözümü",
-    "Motorlarda teorik güç hesapları",
-    "Motor deneyleri, moment, yakıt, hava tüketimi, emisyon değerleri ölçümleri"
-   ],
-   "kod": "MAK4104"
-  },
-  {
-   "id": "makine-yakitlar-ve-yanma",
-   "ad": "Yakıtlar ve Yanma",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 10,
-   "zorunluOrani": 0.1,
-   "konuBasliklari": [
-    "Yanmanın Doğası, Yanma",
-    "Yakıt Çeşitleri, Gaz Yakıtlar, Sıvı Yakıtlar, Katı Yakıtlar",
-    "Yanma Termodinamiği, Yanma Stokiyometrisi, Reaksiyon Isısı, Formasyon Isısı ve Mutlak Entalpi",
-    "Kimyasal Denge, Adyabatik Alev Sıcaklığı",
-    "Yanmanın Kimyasal Kinetiği, Elemanter Reaksiyonlar, Zincir Reaksiyonları, Global Reaksiyonlar",
-    "Alev Kavramı, Laminer Önkarışımlı Alevler, Laminer Alev Hızı Üzerine Stokiyometri",
-    "Türbülanslı Ön Karışımlı Alevler, Difüzyon Alevleri",
-    "Gaz Yakıtlı Yanma Sistemlerinde Yanma, Enerji Dengesi ve Verim, Yakıcı Çeşitleri",
-    "Sıvı Yakıtların Yanması, Sprey Oluşumu ve Damlacık Davranışı, Yakıt Enjektörleri",
-    "Katı Yakıtların Yanma Mekanizmaları",
-    "Kirletici Emisyonlar, Kirleticilerin Etkileri, Emisyon İndeksleri",
-    "Önkarışımlı Ve Önkarışımsız Yanmada Emisyonlar",
-    "Yanma Teknolojilerinde Son Gelişmeler",
-    "Tekrar"
-   ],
-   "kod": "MAK4105"
-  },
-  {
-   "id": "makine-kompozit-malzemeler",
-   "ad": "Kompozit Malzemeler",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Giriş (tanım, uygulamalar)",
-    "Malzemeler (lifler, matriks termoset and termoplastik matriks)",
-    "Mekanik (fiber ve matriks birleşimi)",
-    "Kompozit tabaka (bir tabakanın elastik özellikleri, izotropik ve ortotropik tabakalar)",
-    "Kompozit tabaka (bir tabakanın elastik özellikleri, izotropik ve ortotropik tabakalar)",
-    "Rijitlik matrisi (tabakanın direngenlik matrisi, örnek problem)",
-    "Tabakalı yapılar (tabaka teorisi, iç tabakalar arası gerilmeler), Performans (test metotları",
-    "Eğilme özellikleri (Eğme deneyi, düzlem kayma özellikleri, tabakalar arası kayma özellikleri)",
-    "Yorulma (yorulma test metotları, çekme yorulması, eğme yorulması, çatlaklı numunenin yorulması)",
-    "Darbe özellikleri (Charpy, izod, serbest düşme darbe testleri, düşük enerjili darbe deneyleri",
-    "Isıl gerilmeler (ısıl genleşme katsayıları, ısıl iletkenlik, çevre etkileri, nem)",
-    "Kompozit üretimi (ısıl işlem, viskozite, boşluklar, kalıpta imalat, helisel sarma)",
-    "Hasar kriterleri (maksimum gerilme kriteri, maksimum birim uzama kriteri, Tsai-Wu kriteri)",
-    "Genel tekrar"
-   ],
-   "kod": "MAK4106"
   },
   {
    "id": "makine-sogutma-teknigi",
    "ad": "Soğutma Tekniği",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.11,
+   "okul": 13,
+   "zorunluOrani": 0.08,
    "konuBasliklari": [
     "Soğutmada temel bilgiler ve gıda maddelerinin depolanması yöntemleri",
     "Soğutma çevrimleri",
@@ -1536,172 +1529,64 @@
     "Soğutma yükü hesabı",
     "Bir model üzerinde uygulama"
    ],
-   "kod": "MAK4107"
+   "kod": "MAK4104"
   },
   {
-   "id": "makine-robotik",
-   "ad": "Robotik",
+   "id": "makine-yakitlar-ve-yanma",
+   "ad": "Yakıtlar ve Yanma",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Robot sistemleri ve uygulama alanları, yaygın robot düzenekleri",
-    "Matematik ile robot modellemenin temelleri, homojen koordinatlar ve dönüşümlerin matrislerle temsili",
-    "Yaygın robot düzenekleri için ileri ve geri kinematik",
-    "Robot işletim sistemi ara yüzleri ile farklı robotları programlama",
-    "İleri ve geri kinematiğin Denavit-Hartenberg temsili",
-    "Diferansiyel hareket analizi, ileri ve geri Jacobi hesabı",
-    "Dinamik analiz ve kuvvetler",
-    "Yol ve yörünge planlama, yüksek dereceden polinomlar ve geçiş noktaları ile yörünge planlama",
-    "Hareket, hız ve güç kontrolü, oran, toplam ve türev kontrolcüler",
-    "Görme tabanlı kontrol yöntemleri",
-    "Bulanık mantık tabanlı kontrol yöntemleri",
-    "Algılayıcılar: konum, hız, ivme, basınç, ışık ve yakınlık algılayıcıları, mesafe tarayıcılar",
-    "Uygulayıcılar: hidrolik ve pnömatik aygıtlar, elektrik motorları",
-    "Proje sunumları"
-   ],
-   "kod": "MAK4108"
-  },
-  {
-   "id": "makine-bilgisayar-destekli-imalat-1",
-   "ad": "Bilgisayar Destekli İmalat",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.11,
-   "konuBasliklari": [
-    "CNC Kontrollü Tezgahlara Giriş",
-    "CNC Tornada Alın İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
-    "CNC Tornada Profil İşleme",
-    "CNC Tornada Delik Açma, CNC Tornada Diş Açma ve İç Yüzey İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
-    "CNC Frezede Alın İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
-    "CNC Frezede Kaba İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
-    "CNC Frezede Finish İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
-    "CNC Frezede Post Processing (Yazılım) ve Uygulama I (Tezgah)",
-    "CNC Frezede Yüzey İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
-    "CNC Frezede Delik Delme ve Diş Açma Yöntemi İle Talaş Kaldırma (Yazılım)",
-    "CNC Freze uygulaması II (Tezgah)",
-    "Proses Planlama: Kesme kalıbı tasarım ve imalatı uygulaması (Bilgisayar Yazılımı)",
-    "CNC Freze uygulaması III (Tezgah)"
-   ],
-   "kod": "MAK4109"
-  },
-  {
-   "id": "makine-girisimcilik",
-   "ad": "Girişimcilik",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.57,
-   "konuBasliklari": [
-    "Girişimcilik ile ilgili kavramlar",
-    "Girişimcilik kavramı ve kapsamı",
-    "Girişimciliğin gelişimi ve Türkiye boyutu",
-    "Girişimcilik kültürü ve özellikleri",
-    "Girişimcilik özelliklerinin sınanması",
-    "İş fikri geliştirme ve yaratıcılık egzersizleri",
-    "Sorumlu girişimcilik ve tecrübe paylaşımı",
-    "İşletme kavramı, işletme fonksiyonları, işletme türleri ve işletmelerin sınıflandırılması",
-    "İşletmenin kuruluşu, işletmelerin hukuki yapıları, işletmelerin mali ve hukuki sorumlulukları",
-    "İş planı kavramı",
-    "İş planının öğeleri",
-    "Atölye çalışmalarının girişimcilik açısından önemi",
-    "İş modeline yönelik atölye çalışmaları",
-    "İş planına yönelik atölye çalışmaları"
-   ],
-   "kod": "MAK4110"
-  },
-  {
-   "id": "makine-isi-degistiricileri",
-   "ad": "Isı Değiştiricileri",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [],
-   "kod": "MAK4111"
-  },
-  {
-   "id": "makine-kirilma-mekanigine-giris",
-   "ad": "Kırılma Mekaniğine Giriş",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Giriş: tarihçe, temel kavramlar ve denklemler, mohr dairesi, hasar mekanizması tanımı",
-    "Lineer elastik kırılma mekaniği: elastik gerilme alanı, gerilme ve şekil değiştirme arasındaki ilişkiler",
-    "Enerji dengesi: Griffith gevrek kırılma teorisi, enerji dengesi yaklaşımı",
-    "Çatlak ucu plastik bölgesi",
-    "Lineer elastik kırılma mekaniğinin (LEKM) matematiksel modellenmesi",
-    "LEKM`nin Matematiksel Modellenmesi",
-    "Elastik-Plastik Kırılma Mekaniği (EPKM): J İntegrali, çatlak ucu açılması",
-    "Elastik-Plastik Kırılma Mekaniği (EPKM): J İntegrali, çatlak ucu açılması",
-    "Lineer Plastik Kırılma Mekaniğinin (LPKM) matematiksel modellenmesi",
-    "EPKM`nin Matematiksel Modellenmesi",
-    "Kırılma tokluğu standart test metodu, numune boyutları, numunelerin ön hazırlığı",
-    "Yorulma hasarı: Gerilme-Ömür, Sekil değiştirme-Ömür yaklaşımları",
-    "Yorulma çatlağı ilerlemesi, çatlak ucu plastik bölgesi",
-    "Kırılma mekaniğinin mühendislik yapılarına uygulanması"
-   ],
-   "kod": "MAK4112"
-  },
-  {
-   "id": "makine-hidrolik-pnomatik-sistemler",
-   "ad": "Hidrolik Pnömatik Sistemler",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 6,
-   "zorunluOrani": 0.17,
-   "konuBasliklari": [
-    "Dersin tanımı, tanışma ve ders hakkında genel bilgiler",
-    "Hidroliğin temel ilkeleri ve sistem elemanları",
-    "Yağ depoları ve hidrolik akışkanlar ve filtreler",
-    "Hidrolik pompalar ve motorlar",
-    "Yön kontrol valfleri ve temel özellikleri",
-    "Basınç ve akış kontrol valfleri",
-    "Hidrolik silindirler ve devre şeması oluşturma",
-    "Hidrolik ve Pnömatik sistemlerin karşılaştırılması Pnömatiğin temel ilkeleri",
-    "Pnömatik sistem elemanları ve kompresörler",
-    "Hava depoları ve bağlantı elemanları",
-    "Kurutucular, hava filtreleri ve şartlandırıcılar",
-    "Pnömatik valfler ve pnömatik devre oluşturma",
-    "Pnömatik silindirler ve vakum elemanları",
-    "Örnek devre çalışmaları"
-   ],
-   "kod": "MAK4113"
-  },
-  {
-   "id": "makine-transport-teknigi-1",
-   "ad": "Transport Tekniği",
-   "sinif": 4,
-   "donem": "Bahar",
    "okul": 13,
+   "zorunluOrani": 0.08,
+   "konuBasliklari": [
+    "Kimyasal reaksiyon ifadeleri, stokiometrik bağıntılar",
+    "Sonlu hızlı kimyasal reaksiyonlar, kimyasal denge",
+    "Yanma kinetiği, reaksiyon hızı, hız katsayıları, Arhenius modeli",
+    "Kompleks kimyasal reaksiyonlar ve disosiyasyon",
+    "Denge sabitlerinin ve bileşenlerin hesabı",
+    "Hidro karbon yakıtlar için yanma modeli",
+    "Alev sıcaklığı hesabı",
+    "Stokiyometri",
+    "Yakıt yanması örnekleri",
+    "Hassasiyet analizi; Kinetik eşitlikler",
+    "Reaksiyon sayısının indirgenmesi",
+    "Yarı denge durumu kabulü, oksijen-hidrojen",
+    "Hava-metan/diğer hidrokarbon yakıtlar için indirgeme modeleri",
+    "Tutuşma ve patlama teorileri, tutuşma sıcaklığı"
+   ],
+   "kod": "MAK4105"
+  },
+  {
+   "id": "makine-kompozit-malzemeler",
+   "ad": "Kompozit Malzemeler",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 12,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Giriş ve Temel Kavramlar",
-    "Halatlar, Zincirler, Tekerlekler ve Raylar",
-    "Frenler ve Kilit sistemleri",
-    "Yük Tutma Elemanları",
-    "Makine Grupları",
-    "Elektrik Donanımları",
-    "Kren Kiriş Düzenleri",
-    "Krenler",
-    "Sürekli Taşıyıcılar",
-    "Bandlı Konveyörler",
-    "Kepçeli Elevatörler",
-    "Sonsuz Vidalı Taşıyıcılar",
-    "Titreşimli Taşıyıcılar - Pnömatik Taşıyıcılar"
+    "Kompozitlere giriş",
+    "Kompozitlerin kullanım alanları",
+    "Kompozit malzemelerin avantajları ve dezavantajları",
+    "Temel kavramlar ve kompozitlerin sınıflandırması",
+    "Kompozitlerin temel yapı elemanları: Matris malzemeleri ve çeşitleri",
+    "Kompozitlerin temel yapı elemanları: Takviye malzemeleri ve çeşitleri",
+    "Bir tabakanın davranışı: 3-D uzayda gerilme-gerinme konsepti",
+    "Bir tabakanın makromekanik davranışı: Gerilme-gerinme ilişkileri, Gerilme-gerinme analizi",
+    "Mekanik özelliklerin mikromekanik ile bulunması",
+    "Mekanik özelliklerin deneylerle bulunması",
+    "Bir tabakanın makromekanik davranışı: Termal gerilme-gerinme ilişkileri",
+    "Ortotropik bir tabakanın iki boyutlu mukavemeti: Akma-kırılma teorileri",
+    "Kompozit malzemelerin üretim metotları, kompozit malzeme üretimi",
+    "Kompozit malzemeler için tahribatsız malzeme muayene metotları"
    ],
-   "kod": "MAK4201"
+   "kod": "MAK4106"
   },
   {
    "id": "makine-gaz-turbinleri",
    "ad": "Gaz Türbinleri",
    "sinif": 4,
-   "donem": "Bahar",
-   "okul": 9,
+   "donem": "Güz",
+   "okul": 12,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Gaz türbinlerinin çalışma prensibi",
@@ -1719,17 +1604,155 @@
     "Uçak motorları",
     "Uçak itki ve yönlendirme sistemleri"
    ],
-   "kod": "MAK4202"
+   "kod": "MAK4107"
+  },
+  {
+   "id": "makine-bilgisayar-destekli-imalat-1",
+   "ad": "Bilgisayar Destekli İmalat",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 12,
+   "zorunluOrani": 0.08,
+   "konuBasliklari": [
+    "CNC Kontrollü Tezgahlara Giriş",
+    "CNC Tornada Alın İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
+    "CNC Tornada Profil İşleme",
+    "CNC Tornada Delik Açma, CNC Tornada Diş Açma ve İç Yüzey İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
+    "CNC Frezede Alın İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
+    "CNC Frezede Kaba İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
+    "CNC Frezede Finish İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
+    "CNC Frezede Post Processing (Yazılım) ve Uygulama I (Tezgah)",
+    "CNC Frezede Yüzey İşleme Yöntemi İle Talaş Kaldırma (Yazılım)",
+    "CNC Frezede Delik Delme ve Diş Açma Yöntemi İle Talaş Kaldırma (Yazılım)",
+    "CNC Freze uygulaması II (Tezgah)",
+    "Proses Planlama: Kesme kalıbı tasarım ve imalatı uygulaması (Bilgisayar Yazılımı)",
+    "CNC Freze uygulaması III (Tezgah)"
+   ],
+   "kod": "MAK4108"
+  },
+  {
+   "id": "makine-robotik",
+   "ad": "Robotik",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 11,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Robotlar, genel bakış, uygulama alanları",
+    "Hartenberg-Denavit koordinat transformasyonu",
+    "Dönme matrisleri",
+    "Homojen transformasyon",
+    "İleri ve ters kinematik",
+    "İleri ve ters kinematik",
+    "Jacobian matrisi",
+    "Hız ve ivme analizleri",
+    "Hız ve ivme analizleri",
+    "Dinamik denklemler",
+    "Dinamik denklemler",
+    "Yörünge planlama",
+    "Kontrol",
+    "Dönem Sonu Sinavi"
+   ],
+   "kod": "MAK4109"
   },
   {
    "id": "makine-gaz-dinamigi",
    "ad": "Gaz Dinamiği",
    "sinif": 4,
-   "donem": "Bahar",
+   "donem": "Güz",
+   "okul": 11,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Termodinamik Temeller",
+    "Termodinamik Temeller",
+    "Mach sayısı",
+    "Genelleştirilmiş Gaz Dinamiği denklemi",
+    "İzantropik Akış",
+    "Adyabatik Akış",
+    "Adyabatik Akış",
+    "Adyabatik olmayan Akış",
+    "Adyabatik olmayan Akış",
+    "İzotermal Akış",
+    "İzotermal Akış",
+    "Normal Şok",
+    "Normal Şok",
+    "Dönem Sonu Sınavı"
+   ],
+   "kod": "MAK4110"
+  },
+  {
+   "id": "makine-kirilma-mekanigine-giris",
+   "ad": "Kırılma Mekaniğine Giriş",
+   "sinif": 4,
+   "donem": "Güz",
    "okul": 8,
    "zorunluOrani": 0.0,
-   "konuBasliklari": [],
-   "kod": "MAK4203"
+   "konuBasliklari": [
+    "Kırılma Mekaniği Kapsamında Tarihte Meydana Gelen Önemli Kırılma Olayları",
+    "Teorik Kırılma Mukavemeti ve Çatlak Tipleri",
+    "Merkezi Çatlak İçeren Çok Geniş Levhalarda Gerilmeler, Şekil Değişimleri ve Yer Değiştirmeler",
+    "Lineer Elastik Kırılma Mekaniği (LEFM) Temelleri",
+    "Elastik Plastik Gerilme Dağılımları ve Plastik Bölge Sınırı",
+    "Kirilma Enerji Dengesi",
+    "Kritik Gerilme Yoğunluk Faktörü ve Kırılma Tokluğu",
+    "Doğrusal Olmayan Kırılma Problemleri: J-İntegrali ve Çatlak Ucu Açılma Yer Değiştirmesi (CTOD)",
+    "Yorulma Çatlak İlerlemesi, Çatlak İlerlemesinde Çevresel Faktörler",
+    "Karışık Mod Elastik Kırılma ve Çatlak İlerleme Problemleri; analitik, sayısal ve deneysel yöntemler",
+    "Kırılma ve Yorulma Çatlak İlerleme Problemlerinin Sonlu Elemanlar Yöntemleri ile Analizleri",
+    "Nano/Mikro Ölçekli Simülasyon",
+    "Atomistik Kırılma Mekaniği",
+    "Atomistik Kırılma Simülasyonu"
+   ],
+   "kod": "MAK4111"
+  },
+  {
+   "id": "makine-isi-degistiricileri",
+   "ad": "Isı Değiştiricileri",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 8,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Giriş ve Isı Değiştiricilerinin Sınıflandırılması",
+    "Isı Değiştiricilerin Tipleri",
+    "Isı Değiştiricilerinin Boyutlandırma ve Değerlendirmesinde Temel Tasarım Metotları",
+    "Isı Değiştiricilerinin Boyutlandırma ve Değerlendirmesinde Temel Tasarım Metodları",
+    "Isı Değiştiricilerinde Basınç Düşümü ve Pompalama Gücü",
+    "Isı Değiştiricilerinde Basınç Düşümü ve Pompalama Gücü",
+    "Isı Değiştiricilerinin Isıl Tasarımı",
+    "Isı Değiştiricilerinin Isıl Tasarımı",
+    "Isı Değiştiricilerinin Isıl Tasarımı",
+    "Isı Değiştiricilerinin Isıl Tasarımı",
+    "Isı Değiştiricilerinin Mekanik Tasarımı",
+    "Isı Değiştiricilerinin Mekanik Tasarımı",
+    "Isı Değiştiricilerin Mekanik Tasarımı",
+    "Öğrenci Sözel Sunumları (Sunum)"
+   ],
+   "kod": "MAK4112"
+  },
+  {
+   "id": "makine-transport-teknigi-1",
+   "ad": "Transport Tekniği",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 16,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Giriş ve Temel Kavramlar",
+    "Halatlar, Zincirler, Tekerlekler ve Raylar",
+    "Frenler ve Kilit sistemleri",
+    "Yük Tutma Elemanları",
+    "Makine Grupları",
+    "Elektrik Donanımları",
+    "Kren Kiriş Düzenleri",
+    "Krenler",
+    "Sürekli Taşıyıcılar",
+    "Bandlı Konveyörler",
+    "Kepçeli Elevatörler",
+    "Sonsuz Vidalı Taşıyıcılar",
+    "Titreşimli Taşıyıcılar - Pnömatik Taşıyıcılar"
+   ],
+   "kod": "MAK4201"
   }
  ]
 }

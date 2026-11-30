@@ -1,6 +1,6 @@
 {
  "bolum": "insaat",
- "okulSayisi": 41,
+ "okulSayisi": 52,
  "kaynaklar": [
   {
    "universite": "Adıyaman Üniversitesi",
@@ -16,6 +16,11 @@
    "universite": "Alanya Alaaddin Keykubat Üniversitesi",
    "program": "İNŞAAT MÜHENDİSLİĞİ",
    "kaynak": "https://obs.alanya.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=10293"
+  },
+  {
+   "universite": "Ankara Yıldırım Beyazıt Üniversitesi",
+   "program": "İNŞAAT MÜHENDİSLİĞİ(TR)",
+   "kaynak": "https://obs.aybu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5933"
   },
   {
    "universite": "Avrasya Üniversitesi",
@@ -73,6 +78,11 @@
    "kaynak": "https://obs.harran.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=501"
   },
   {
+   "universite": "Hasan Kalyoncu Üniversitesi",
+   "program": "İnşaat Mühendisliği",
+   "kaynak": "https://obs.hku.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=94"
+  },
+  {
    "universite": "İnönü Üniversitesi",
    "program": "İnşaat Mühendisliği",
    "kaynak": "https://obs.inonu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=601"
@@ -108,6 +118,21 @@
    "kaynak": "https://obs.karabuk.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=419"
   },
   {
+   "universite": "Karamanoğlu Mehmetbey Üniversitesi",
+   "program": "İNŞAAT MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.kmu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=12486"
+  },
+  {
+   "universite": "Kilis 7 Aralık Üniversitesi",
+   "program": "İNŞAAT MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.kilis.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=9258"
+  },
+  {
+   "universite": "Kırşehir Ahi Evran Üniversitesi",
+   "program": "İnşaat Mühendisliği",
+   "kaynak": "https://obs.ahievran.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=7493"
+  },
+  {
    "universite": "KTO Karatay Üniversitesi",
    "program": "İnşaat Mühendisliği",
    "kaynak": "https://obs.karatay.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5661"
@@ -121,6 +146,16 @@
    "universite": "Mersin Üniversitesi",
    "program": "İNŞAAT MÜHENDİSLİĞİ",
    "kaynak": "https://obs.mersin.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1164"
+  },
+  {
+   "universite": "Necmettin Erbakan Üniversitesi",
+   "program": "İNŞAAT MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.erbakan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=305000610"
+  },
+  {
+   "universite": "Nuh Naci Yazgan Üniversitesi",
+   "program": "İnşaat Mühendisliği",
+   "kaynak": "https://obs.nny.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=5392"
   },
   {
    "universite": "Siirt Üniversitesi",
@@ -178,6 +213,11 @@
    "kaynak": "https://ubys.medeniyet.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
   },
   {
+   "universite": "İzmir Demokrasi Üniversitesi",
+   "program": "Mühendislik Fakültesi - İnşaat Mühendisliği Bölümü / İnşaat Mühendisliği",
+   "kaynak": "https://ubys.idu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
    "universite": "İzmir Yüksek Teknoloji Enstitüsü",
    "program": "Mühendislik Fakültesi Dekanlığı - İnşaat Mühendisliği Bölüm Başkanlığı / İNŞAAT MÜHENDİSLİĞİ ",
    "kaynak": "https://ubys.iyte.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
@@ -191,6 +231,21 @@
    "universite": "Munzur Üniversitesi",
    "program": "Mühendislik Fakültesi Dekanlığı - İnşaat Mühendisliği Bölümü / İNŞAAT MÜHENDİSLİĞİ Birinci Öğretim Lisans Anadal Programı",
    "kaynak": "https://ubys.munzur.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Nevşehir Hacı Bektaş Veli Üniversitesi",
+   "program": "Mühendislik Mimarlık Fakültesi - İnşaat Mühendisliği Bölümü / İnşaat Mühendisliği",
+   "kaynak": "https://ubys.nevsehir.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Ondokuz Mayıs Üniversitesi",
+   "program": "Mühendislik Fakültesi Dekanlığı - İnşaat Mühendisliği Bölümü / İnşaat Mühendisliği",
+   "kaynak": "https://ubys.omu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
+   "universite": "Uşak Üniversitesi",
+   "program": "İnşaat Mühendisliği",
+   "kaynak": "https://obs.usak.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1746"
   },
   {
    "universite": "Yaşar Üniversitesi",
@@ -211,42 +266,42 @@
  "dersler": [
   {
    "ortak": "turk-dili-2",
-   "okul": 36
+   "okul": 46
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 35
-  },
-  {
-   "ortak": "ataturk-ilkeleri-2",
-   "okul": 35
-  },
-  {
-   "ortak": "matematik-2",
-   "okul": 35
+   "okul": 45
   },
   {
    "ortak": "matematik-1",
-   "okul": 34
+   "okul": 44
+  },
+  {
+   "ortak": "ataturk-ilkeleri-2",
+   "okul": 44
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 44
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 33
+   "okul": 43
   },
   {
    "ortak": "fizik-1",
-   "okul": 32
+   "okul": 41
   },
   {
    "ortak": "lineer-cebir",
-   "okul": 22
+   "okul": 24
   },
   {
    "id": "insaat-genel-kimya",
    "ad": "Kimya",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 37,
+   "okul": 47,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimyasal araçlar: deney ve ölçme",
@@ -271,7 +326,7 @@
    "ad": "İnşaat Mühendisliğine Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 31,
+   "okul": 38,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Mühendisliğe Giriş",
@@ -296,7 +351,7 @@
    "ad": "Teknik Resim",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 22,
+   "okul": 27,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Teknik resme giriş, çizgi çeşitleri, çizim standartları, ölçek kavramı ve AutoCAD programının tanıtımı",
@@ -321,7 +376,7 @@
    "ad": "Statik",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 35,
+   "okul": 46,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş",
@@ -346,7 +401,7 @@
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 30,
+   "okul": 38,
    "zorunluOrani": 0.97,
    "konuBasliklari": [
     "Yük ve madde, Coulomb Yasası",
@@ -367,36 +422,11 @@
    "kod": "INS1202"
   },
   {
-   "id": "insaat-muhendislik-jeolojisi",
-   "ad": "Mühendislik Jeolojisi",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 25,
-   "zorunluOrani": 0.92,
-   "konuBasliklari": [
-    "Giriş; Jeolojinin tanımı-alt disiplinleri, İnşaat mühendisliği ile ilişkisi",
-    "Yerkürenin oluşumu, iç yapısı, bileşimi ve levha tektoniği",
-    "Yer kabuğunu oluşturan mineraller ve kayaç grupları",
-    "Kabuk Şekil Değiştirmeleri ve Ayrışma",
-    "Yeraltı araştırmaları ve Sondajlar",
-    "Yeraltı Suları ve Jeolojisi",
-    "Yüzey suları ve Kıyı süreçleri",
-    "Barajlar ve Rezervuar Jeolojisi",
-    "Tünel Jeolojisi",
-    "Kütle Hareketleri ve Heyelanlar",
-    "Doğal afetlere giriş, Depremler",
-    "Jeolojik Haritalar ve Kesitler",
-    "Enerji Kaynakları ve Jeoloji",
-    "Vaka Analizleri ve Genel Değerlendirme"
-   ],
-   "kod": "INS1203"
-  },
-  {
    "id": "insaat-bilgisayar-programlama",
    "ad": "Bilgisayar Programlama",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 25,
+   "okul": 31,
    "zorunluOrani": 0.84,
    "konuBasliklari": [
     "Derse Giriş, Matlab'da temel kavramlar",
@@ -414,7 +444,57 @@
     "Matlab'da Grafik işlemleri-I",
     "Matlab'da Grafik işlemleri-II"
    ],
+   "kod": "INS1203"
+  },
+  {
+   "id": "insaat-muhendislik-jeolojisi",
+   "ad": "Mühendislik Jeolojisi",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 29,
+   "zorunluOrani": 0.93,
+   "konuBasliklari": [
+    "Giriş; Jeolojinin tanımı-alt disiplinleri, İnşaat mühendisliği ile ilişkisi",
+    "Yerkürenin oluşumu, iç yapısı, bileşimi ve levha tektoniği",
+    "Yer kabuğunu oluşturan mineraller ve kayaç grupları",
+    "Kabuk Şekil Değiştirmeleri ve Ayrışma",
+    "Yeraltı araştırmaları ve Sondajlar",
+    "Yeraltı Suları ve Jeolojisi",
+    "Yüzey suları ve Kıyı süreçleri",
+    "Barajlar ve Rezervuar Jeolojisi",
+    "Tünel Jeolojisi",
+    "Kütle Hareketleri ve Heyelanlar",
+    "Doğal afetlere giriş, Depremler",
+    "Jeolojik Haritalar ve Kesitler",
+    "Enerji Kaynakları ve Jeoloji",
+    "Vaka Analizleri ve Genel Değerlendirme"
+   ],
    "kod": "INS1204"
+  },
+  {
+   "id": "insaat-bilgisayar-destekli-cizim-1",
+   "ad": "Bilgisayar Destekli Çizim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 12,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Giriş, tanışma ve dersin işlenişi ve değerlendirmesi hakkında bilgi verme",
+    "AutoCAD çizim ortamı ve menüler hakkında bilgi verme",
+    "Koordinat girişlerinden ortho modu, sezgisel ve kenetlenme araçları, Çizim komutları",
+    "Çizim ve düzenleme komutları Circle, Arc, Trim, Rotate, Divide, Measure, Point, Point style",
+    "Çizim ve düzenleme komutları; Polyline, Pedit, Copy, Move, Offset, Array",
+    "Plan çizme, Layer kullanarak çalışma. spline, ellipse, stretch",
+    "Kütüphane oluşturma, Block ve insert komutları. Çizim ve düzenleme komutları; extend komutu",
+    "Çizim ve düzenleme komutları; hatch, scale, stretch",
+    "Kat planı çizme",
+    "Ölçülendirme komutları",
+    "Merdiven dengelendirme ve çizimi",
+    "Çatı tanzimi ve çizimi",
+    "Yazdırma işlemi",
+    "Genel değerlendirme ve tekrar"
+   ],
+   "kod": "INS1205"
   },
   {
    "id": "insaat-bilgisayar-destekli-teknik-resim",
@@ -439,31 +519,6 @@
     "Autocad çizim programı ile çizim uygulamaları 2",
     "Autocad çizim programı ile çizim uygulamaları 3"
    ],
-   "kod": "INS1205"
-  },
-  {
-   "id": "insaat-bilgisayar-destekli-cizim-1",
-   "ad": "Bilgisayar Destekli Çizim",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 9,
-   "zorunluOrani": 0.78,
-   "konuBasliklari": [
-    "Bilgisayar Destekli Teknik Resme Giriş",
-    "AutoCAD Ara Yüzünün Tanıtımı; Temel İşlemler ve Çizim Komutları",
-    "Bağıl ve Mutlak Kartezyen Koordinat Sistemi, Polar Koordinat Sistemi; Uzay ve Koordinat Sistemleri (UCS, WCS)",
-    "İki Boyutlu Çizim Komutları ve Uygulamaları",
-    "Nesneleri Düzenleme Komutları",
-    "Nesneleri Düzenleme Komutları ve Uygulamalar",
-    "Ölçülendirme Komutları ve Uygulamaları, Plan Çizim Uygulamaları",
-    "Çizgiler, Renkler, Katmanlarla Çalışma ve Uygulamalar, Plan Çizim Uygulamaları",
-    "Blok Nesneleri, Group Oluşturma- Bozma, Alanları ve Mesafeleri Hesaplama",
-    "Verilen Plan Üzerinden Kesit- Görünüş Çizim Uygulamaları, Parametrik Çizim Kavramı",
-    "2 boyutlu perspektif çizimi ve 3 boyutlu çizime giriş; 3 boyutlu çizim komutları",
-    "Katı Modelleme Kavramı; Katı Model-Yüzeyli Modeler, Katı Modelleri Düzenleme Komutları",
-    "Çoklu Çizim Uygulamaları, Çizimi Kağıda Dökme",
-    "Çoklu Çizim Uygulamları, Diğer CAD programlarına veri aktarma, DXF, DXX veri dosyaları"
-   ],
    "kod": "INS1206"
   },
   {
@@ -471,7 +526,7 @@
    "ad": "Mukavemet I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 41,
+   "okul": 52,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş ve Temel İlkeler",
@@ -496,8 +551,8 @@
    "ad": "Dinamik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 34,
-   "zorunluOrani": 1.0,
+   "okul": 45,
+   "zorunluOrani": 0.98,
    "konuBasliklari": [
     "Maddesel Noktaların Kinematiği",
     "Maddesel Noktaların Doğrusal Hareketi",
@@ -521,8 +576,8 @@
    "ad": "Malzeme Bilimi",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 33,
-   "zorunluOrani": 1.0,
+   "okul": 44,
+   "zorunluOrani": 0.98,
    "konuBasliklari": [
     "Giriş",
     "Atomsal Bağ",
@@ -546,7 +601,7 @@
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 30,
+   "okul": 37,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Diferansiyel Denklemler, Tanımlar",
@@ -567,37 +622,136 @@
    "kod": "INS2104"
   },
   {
+   "id": "insaat-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 36,
+   "zorunluOrani": 0.97,
+   "konuBasliklari": [
+    "İş Sağlığı ve Güvenliği Kavramı-Tarihçesi-İlkeleri",
+    "İş Sağlığı ve Güvenliği Mevzuatı",
+    "Çalışanların Yasal Hak ve Sorumlulukları",
+    "İşyeri Ortamının Fiziksel Risk Etkenleri",
+    "İşyeri Ortamının Kimyasal Risk Etkenleri",
+    "İşyeri Ortamının Biyolojik Risk Etkenleri",
+    "İşyeri Ortamının Ergonomik Risk Etkenleri",
+    "İşyeri Ortamının Psiko-Sosyal Risk Etkenleri",
+    "İşyeri Ortamının Toz Etkenleri",
+    "Çalışanlarda Risk Grupları",
+    "Risk Yönetimi ve Değerlendirmesi",
+    "Çalışma Ortamı Gözetimi",
+    "Çalışanların Sağlık Gözetimi ve İSG Kurulu",
+    "İSGB - OSGB ve Acil Durum Planları"
+   ],
+   "kod": "INS2105"
+  },
+  {
    "id": "insaat-olasilik-ve-istatistik-1",
    "ad": "Olasılık ve İstatistik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 21,
+   "okul": 25,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "İstatistiğe Giriş: Temel Kavramlar, Frekans Dağılımları",
-    "Yer (Merkezi Eğilim) Ölçüleri: Ortalamalar, Medyan, Mod",
-    "Dağılım (Değişim) Ölçüleri: Değişim Aralığı, Bölenler",
-    "Ortalama Mutlak Sapma, Varyans, Standart Sapma, Varyasyon Katsayısı",
-    "Ortalamanın Standart Hatası, Çarpıklık Ölçüleri, Basıklık Ölçüleri",
-    "Olasılık Teorisi: Temel Kavramlar, Olasılık Yaklaşımları, Olasılık Özellikleri, Permütasyon",
-    "Kombinasyon, Şartlı Olasılık, Olasılık Kuralları, Bayes Teoremi",
-    "Olasılık Dağılımları: Kesikli Dağılımlar",
-    "Olasılık Dağılımları: Sürekli Dağılımlar",
-    "Olasılık Dağılımları: Normal Dağılım",
-    "Hipotez Testleri: Tek ve Çift Yönlü Hipotez Testleri",
-    "Hipotez Testleri: Tek ve Çift Yönlü Hipotez Testleri",
-    "Basit Doğrusal Regresyon ve Korelasyon Analizi",
-    "Eğrisel Basit Regresyonlar"
+    "İstatistiğe Giriş ve Betimleyici İstatistik",
+    "Olasılığın Temelleri (Küme Teorisi)",
+    "Koşullu olasılık, Bayes teoremi",
+    "İstatistiksel bağımsızlık, bağılılık kavramı",
+    "Ayrık Rastgele Değişkenler ve olasılık kütle ve dağılım fonksiyonları",
+    "Raslantı değişkenlerinin beklenen değeri ve varyansı",
+    "Raslantı değişkenlerinin varyansı ve kovaryansı",
+    "Bernoulli, Binom",
+    "Negatif binom, geometric ve Poisson raslantı değişkenleri ile uygulamaları",
+    "Sürekli rastgele değişkenlere giriş",
+    "Düzgün, ve üstel raslantı değişkenleri, bir raslantı değişkeninin fonksiyonun yoğunluk fonksiyonu",
+    "Gauss (normal) rastlantı değişkenleri ve uygulamaları.Örnekleme İstatistiğinin Dağılımları",
+    "Uygulamalar"
    ],
-   "kod": "INS2105"
+   "kod": "INS2106"
+  },
+  {
+   "id": "insaat-istatistik",
+   "ad": "İstatistik",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 15,
+   "zorunluOrani": 0.8,
+   "konuBasliklari": [
+    "İstatistiğe giriş ve İstatistiğin tanımı",
+    "Veri türleri ve Betimsel istatistikler",
+    "Verilerin sınıflandırılması ve grafiklerle gösterimi",
+    "Sınıflandırılmış verilerde betimsel istatistikler",
+    "Olasılığa giriş ve olasılık aksiyomları. Sayma problemleri",
+    "Örneklem dağılımları ve kitle ortalaması için güven aralıkları",
+    "İki kitle ortalaması farkı ve varyansları için güven aralıkları",
+    "Hipotez testlerine giriş. Tek örneklem kitle ortalaması ve oranı için hipotez testleri",
+    "İki örneklem kitle ortalamaları için hipotez testleri",
+    "İki örneklem oran testi ve varyansların homojenliği testleri",
+    "Çapraz tablolar ve uygulamaları",
+    "Doğrusal korelasyon ve sonuç çıkarımı. Basit doğrusal regresyon analizine giriş",
+    "Basit doğrusal regresyon analizi ve sonuç çıkarımı",
+    "Varyans analizi ve uygulamaları"
+   ],
+   "kod": "INS2107"
+  },
+  {
+   "id": "insaat-muhendislik-matematigi-1",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 13,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Giriş, Mühendislikte Matematiksel Yöntem Türleri, Matematiksel Modelleme",
+    "Adi diferansiyel denklemler ve mühendislik uygulamaları-I",
+    "Adi diferansiyel denklemler ve mühendislik uygulamaları-II",
+    "Adi diferansiyel denklemler ve mühendislik uygulamaları-III",
+    "Adi diferansiyel denklemler ve mühendislik uygulamaları-IV",
+    "Laplace dönüşümleri ve mühendislik uygulamaları-I",
+    "Laplace dönüşümleri ve mühendislik uygulamaları-II",
+    "Kuvvet Serileri-I",
+    "Kuvvet Serileri-II",
+    "Kuvvet Serileri-III",
+    "Fourier serileri-I",
+    "Fourier serileri-II",
+    "Fourier serileri-III",
+    "Fourier serileri-IV"
+   ],
+   "kod": "INS2108"
+  },
+  {
+   "id": "insaat-yapi-bilgisi",
+   "ad": "Yapı Bilgisi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 11,
+   "zorunluOrani": 0.36,
+   "konuBasliklari": [
+    "Dersin hedef, içerik, öğretim şekli, değerlendirme yöntemlerinin tanıtılması,. Yapının tanımı, Yapı çeşitleri",
+    "Yapı hakkında genel bilgiler ve yapı projesi çalışmaları",
+    "Zemin tanımı, Zemin Çeşitleri ve Zemin Etüdü Uygulamaları",
+    "Temeller, Temel Türleri, Drenaj ve Uygulamaları",
+    "Ankraj , Palplanş tanım ve uygulama yöntemleri",
+    "Duvarlar, Duvarlarda kullanılan malzemeler",
+    "Batardolar, Kazıklar ve uygulama yöntemleri",
+    "Döşemeler",
+    "Batardolar, Uygulama Yöntemleri ve Tekniği",
+    "Kolon ve Kirişlerin tanımı, uygulama alanları",
+    "Merdivenler",
+    "İnşaat Yapı Kaplama Malzemeleri ve Kullanım Alanları",
+    "Yalıtımlar",
+    "Genel Tekrar"
+   ],
+   "kod": "INS2109"
   },
   {
    "id": "insaat-yapi-elemanlari",
    "ad": "Yapı Elemanları",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 10,
-   "zorunluOrani": 0.6,
+   "okul": 11,
+   "zorunluOrani": 0.55,
    "konuBasliklari": [
     "Yapıların tanımı ve yapı sistemlerinin sınıflandırılması",
     "Bir yapının oluşturulma süreci",
@@ -614,38 +768,14 @@
     "Bacalar",
     "Merdiven dengelendirmesi ve çatı tanzimi"
    ],
-   "kod": "INS2106"
-  },
-  {
-   "id": "insaat-istatistik",
-   "ad": "İstatistik",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 10,
-   "zorunluOrani": 0.8,
-   "konuBasliklari": [
-    "İstatistiğe Giriş ve Temel Kavramlar",
-    "Veri Toplama ve Örnekleme",
-    "Verilerin Grafiksel Gösterimi",
-    "Merkezi Eğilim Ölçüleri",
-    "Dağılım Ölçüleri",
-    "Olasılık ve Temel Kurallar",
-    "Olasılık Dağılımları",
-    "Örnekleme Dağılımları ve Merkezi Limit Teoremi",
-    "Güven Aralıkları ve Parametre Tahmini",
-    "Hipotez Testleri",
-    "Korelasyon ve Regresyon Analizi",
-    "Bilgisayar Destekli İstatistiksel Analiz",
-    "İnşaat Mühendisliğinde İstatistik Uygulamaları"
-   ],
-   "kod": "INS2107"
+   "kod": "INS2110"
   },
   {
    "id": "insaat-yapi-malzemeleri-1",
-   "ad": "Yapı Malzemesi",
+   "ad": "Yapı Malzemeleri",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 39,
+   "okul": 50,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Doğal Taşlar, Agregalar ve Özellikleri",
@@ -670,7 +800,7 @@
    "ad": "Akışkanlar Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 38,
+   "okul": 48,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş ve Birim sistemleri, Akışkanların özellikleri",
@@ -695,7 +825,7 @@
    "ad": "Mukavemet II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 36,
+   "okul": 45,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Dairesel Millerin Burulması",
@@ -720,8 +850,8 @@
    "ad": "Mühendislik Ekonomisi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 30,
-   "zorunluOrani": 0.53,
+   "okul": 35,
+   "zorunluOrani": 0.54,
    "konuBasliklari": [
     "İçerik,Tanım ve Kavramlar",
     "Temel Kavramlar ve Değer Yönetimi",
@@ -741,27 +871,27 @@
    "kod": "INS2204"
   },
   {
-   "id": "insaat-is-sagligi-ve-guvenligi-1",
-   "ad": "İş Sağlığı ve Güvenliği I",
+   "id": "insaat-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 26,
-   "zorunluOrani": 0.96,
+   "okul": 29,
+   "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "İş Sağlığı ve Güvenliği Kavramı-Tarihçesi-İlkeleri",
-    "İş Sağlığı ve Güvenliği Mevzuatı",
-    "Çalışanların Yasal Hak ve Sorumlulukları",
-    "İşyeri Ortamının Fiziksel Risk Etkenleri",
-    "İşyeri Ortamının Kimyasal Risk Etkenleri",
-    "İşyeri Ortamının Biyolojik Risk Etkenleri",
-    "İşyeri Ortamının Ergonomik Risk Etkenleri",
-    "İşyeri Ortamının Psiko-Sosyal Risk Etkenleri",
-    "İşyeri Ortamının Toz Etkenleri",
-    "Çalışanlarda Risk Grupları",
-    "Risk Yönetimi ve Değerlendirmesi",
-    "Çalışma Ortamı Gözetimi",
-    "Çalışanların Sağlık Gözetimi ve İSG Kurulu",
-    "İSGB - OSGB ve Acil Durum Planları"
+    "Giriş, İSG Uzmanlığı",
+    "Güvenlik Kültürü ve İSG nin Tarihsel Gelişimi",
+    "Temel ergonomi kavramları",
+    "Ergonomi ve İş verimi",
+    "Gürültü",
+    "Titreşim",
+    "Termal Konfor, Aydınlatma, Radyasyon",
+    "Kapalı Alan Çalışmalarında İSG",
+    "İş Kazaları ve Meslek Hastalıkları 1",
+    "İş Kazaları ve Meslek Hastalıkları 2",
+    "Yüksekte Çalışmalarda İSG",
+    "İnşaat İşlerinde İSG 1",
+    "İnşaat İşlerinde İSG 2",
+    "İş Hayatında Etik"
    ],
    "kod": "INS2205"
   },
@@ -770,8 +900,8 @@
    "ad": "Topoğrafya",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 20,
-   "zorunluOrani": 0.9,
+   "okul": 26,
+   "zorunluOrani": 0.85,
    "konuBasliklari": [
     "Giriş, Ölçü Birimleri, Ölçek Kavramı",
     "Harita Üretim Yöntemleri ve Harita Kullanımı",
@@ -795,8 +925,8 @@
    "ad": "Sayısal Analiz",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 20,
-   "zorunluOrani": 0.9,
+   "okul": 23,
+   "zorunluOrani": 0.91,
    "konuBasliklari": [
     "Sayısal Çözümlemeye giriş",
     "Sayısal hesaplardaki yanlışlar",
@@ -816,37 +946,12 @@
    "kod": "INS2207"
   },
   {
-   "id": "insaat-is-sagligi-ve-guvenligi-2",
-   "ad": "İş Sağlığı ve Güvenliği II",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 20,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, İSG Uzmanlığı",
-    "Güvenlik Kültürü ve İSG nin Tarihsel Gelişimi",
-    "Temel ergonomi kavramları",
-    "Ergonomi ve İş verimi",
-    "Gürültü",
-    "Titreşim",
-    "Termal Konfor, Aydınlatma, Radyasyon",
-    "Kapalı Alan Çalışmalarında İSG",
-    "İş Kazaları ve Meslek Hastalıkları 1",
-    "İş Kazaları ve Meslek Hastalıkları 2",
-    "Yüksekte Çalışmalarda İSG",
-    "İnşaat İşlerinde İSG 1",
-    "İnşaat İşlerinde İSG 2",
-    "İş Hayatında Etik"
-   ],
-   "kod": "INS2208"
-  },
-  {
    "id": "insaat-olcme-bilgisi",
    "ad": "Ölçme Bilgisi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 15,
-   "zorunluOrani": 0.93,
+   "okul": 21,
+   "zorunluOrani": 0.86,
    "konuBasliklari": [
     "İmar bilgisi ve tapu sicil bilgisi genel tanımlar",
     "TAKS-KAKS bilgileri taban alanı ve inşaat kapalı alanı hesaplaması",
@@ -863,65 +968,65 @@
     "Arazi uygulaması - IV",
     "Arazi uygulaması - V"
    ],
-   "kod": "INS2209"
+   "kod": "INS2208"
   },
   {
-   "id": "insaat-muhendislik-matematigi-1",
-   "ad": "Mühendislik Matematiği",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 11,
-   "zorunluOrani": 0.91,
-   "konuBasliklari": [
-    "Giriş, Mühendislikte Matematiksel Yöntem Türleri, Matematiksel Modelleme",
-    "Adi diferansiyel denklemler ve mühendislik uygulamaları-I",
-    "Adi diferansiyel denklemler ve mühendislik uygulamaları-II",
-    "Adi diferansiyel denklemler ve mühendislik uygulamaları-III",
-    "Adi diferansiyel denklemler ve mühendislik uygulamaları-IV",
-    "Laplace dönüşümleri ve mühendislik uygulamaları-I",
-    "Laplace dönüşümleri ve mühendislik uygulamaları-II",
-    "Kuvvet Serileri-I",
-    "Kuvvet Serileri-II",
-    "Kuvvet Serileri-III",
-    "Fourier serileri-I",
-    "Fourier serileri-II",
-    "Fourier serileri-III",
-    "Fourier serileri-IV"
-   ],
-   "kod": "INS2210"
-  },
-  {
-   "id": "insaat-yapi-bilgisi",
-   "ad": "Yapı Bilgisi",
+   "id": "insaat-muhendislik-etigi",
+   "ad": "Mühendislik Etiği",
    "sinif": 2,
    "donem": "Bahar",
    "okul": 10,
-   "zorunluOrani": 0.4,
+   "zorunluOrani": 0.5,
    "konuBasliklari": [
-    "Dersin hedef, içerik, öğretim şekli, değerlendirme yöntemlerinin tanıtılması,. Yapının tanımı, Yapı çeşitleri",
-    "Yapı hakkında genel bilgiler ve yapı projesi çalışmaları",
-    "Zemin tanımı, Zemin Çeşitleri ve Zemin Etüdü Uygulamaları",
-    "Temeller, Temel Türleri, Drenaj ve Uygulamaları",
-    "Ankraj , Palplanş tanım ve uygulama yöntemleri",
-    "Duvarlar, Duvarlarda kullanılan malzemeler",
-    "Batardolar, Kazıklar ve uygulama yöntemleri",
-    "Döşemeler",
-    "Batardolar, Uygulama Yöntemleri ve Tekniği",
-    "Kolon ve Kirişlerin tanımı, uygulama alanları",
-    "Merdivenler",
-    "İnşaat Yapı Kaplama Malzemeleri ve Kullanım Alanları",
-    "Yalıtımlar",
-    "Genel Tekrar"
+    "Mühendislik etiğine giriş",
+    "Neden mühendislik etiği çalışıoruz? Niçin pofosyonel etik? Felsefe de etiğinin kökleri",
+    "Etik düşüncenin kısa tarihi",
+    "Mühendislik etiği: Ne? Neden? Nasıl? Ne zaman?",
+    "Mühendisliğin etik ikilemi",
+    "Etik problemlerin yeniden çözümü",
+    "Mühendislikte organizasyon",
+    "Mühendislikte sorumluluk",
+    "Mühendisliğin etik kodu",
+    "Mühendisler ve toplum",
+    "Profesyonel ve etik görev",
+    "Mühendisler ve çevre",
+    "İş hayatından örnekler",
+    "Sunumlar"
    ],
-   "kod": "INS2211"
+   "kod": "INS2209"
+  },
+  {
+   "id": "insaat-mimarlik-bilgisi",
+   "ad": "Mimarlık Bilgisi",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 10,
+   "zorunluOrani": 0.2,
+   "konuBasliklari": [
+    "Giriş, Mimarlığın tanımı ve kısa mimarlık tarihi",
+    "Mimarlık terimleri",
+    "Konutun ihtiyaç programının oluşturulması",
+    "Mimarı proje süreci, proje ölçekleri ve isimlendirmeler",
+    "Bina kurgusunu oluşturan bina bileşenleri, öğeleri ve bunların çizimleri",
+    "Mimarlıkta form, fonksiyon ve yapım teknolojileri",
+    "Mimarlıkta estetik ve strüktürel yapı",
+    "Taşıyıcı sistemler ve farklı taşıyıcı sistemler ile binanın buluşması",
+    "Farklı yapı türleri",
+    "Farklı yapı türlerine ait mimarı projeler",
+    "Mimarı projelerin okunması ve anlaşılması",
+    "Mimar ve mühendis arasında dil birliğinin ve uyumlu çalışmanın önemi",
+    "Gelecekte mimarlık ve yeşil yapılar-1",
+    "Gelecekte mimarlık ve yeşil yapılar-2"
+   ],
+   "kod": "INS2210"
   },
   {
    "id": "zemin-mekanigi",
    "ad": "Zemin Mekaniği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 40,
-   "zorunluOrani": 0.97,
+   "okul": 51,
+   "zorunluOrani": 0.98,
    "konuBasliklari": [
     "Zeminle İlgili Problemler ve Zeminlerin Oluşumu",
     "Zeminlerin Fiziksel Özellikleri",
@@ -941,11 +1046,36 @@
    "kod": "INS3101"
   },
   {
+   "id": "insaat-betonarme-1",
+   "ad": "Betonarme I",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 49,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Betonarmenin tarihsel gelişimi, betonarme yapılara ilişkin kanun standard ve yönetmelikler",
+    "Betonarmeyi oluşturan malzemeler",
+    "Beton ve donatının özellikleri",
+    "Yapılara etkiyen yükler ve deprem hasarları",
+    "Kesit Hesaplarına Giriş",
+    "Kirişlerin Yapısal Çözümlemesi",
+    "Kiriş kesitlerinin hesap ve tasarımı",
+    "Çift Donatılı Dikdörtgen Kesitler",
+    "Değişik geometrilerdeki kesitler",
+    "Kesme donatısız kirişler",
+    "Kesme donatılı kirişler",
+    "Kolonlar ve kolonlara yük aktarımı",
+    "Kısa kolonların hesap ve tasarımı",
+    "Kolonların kesme güvenliği ve kesme donatısının belirlenmesi"
+   ],
+   "kod": "INS3102"
+  },
+  {
    "id": "yapi-statigi",
    "ad": "Yapı Statiği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 37,
+   "okul": 48,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Taşıyıcı Sistemler, Tarihsel Perspektif",
@@ -963,15 +1093,15 @@
     "Katar yüklerinin etkisi",
     "Genel tekrar ve problem çözümü"
    ],
-   "kod": "INS3102"
+   "kod": "INS3103"
   },
   {
    "id": "insaat-hidrolik",
    "ad": "Hidrolik",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 33,
-   "zorunluOrani": 1.0,
+   "okul": 42,
+   "zorunluOrani": 0.98,
    "konuBasliklari": [
     "Giriş",
     "Borularda laminer ve türbülanslı akımlar",
@@ -988,31 +1118,6 @@
     "Açık kanalların boyutlandırılması ve tasarımı",
     "Genel tekrar"
    ],
-   "kod": "INS3103"
-  },
-  {
-   "id": "insaat-yapi-isletmesi-1",
-   "ad": "Yapı İşletmesi",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 14,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Yapı İşletmesine Giriş ve Temel Kavramlar",
-    "Yapma Çevrenin (Yapılaşmış Çevre/ Built-Environment) Tasarımı ve Türk İnşaat Sektörü Göstergeleri",
-    "İnşaat projelerinde örgütsel kalıplar ve uygun örgütsel kalıbın seçimi",
-    "İnşaat projelerinde proje teslim sistemleri ve uygun sistem seçimi",
-    "Projelerde Kalite Yönetimi",
-    "İnşaat projelerinde maliyet tahmini",
-    "İnşaat projelerinde risklerin belirlenmesi ve Risk Yönetimi",
-    "Proje İletişim Yönetimi",
-    "İnşaat projelerinde zaman, kaynaklar ve maliyetin bütünleşik planlama ve programlanması",
-    "İnşaat projelerinde yüklenici firmaların teklif hazırlama ve sunma süreci",
-    "İnşaat aşaması öncesindeki işlemler",
-    "İnşaat projelerinde şantiye planlaması ve mobilizasyon",
-    "Projedeki değişikliklerin idaresi değişiklik emirleri",
-    "Projenin tamamlanması geçici ve kesin kabul, gecikme tazminatları, eksik işler listesi"
-   ],
    "kod": "INS3104"
   },
   {
@@ -1020,8 +1125,8 @@
    "ad": "Ulaştırma I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 12,
-   "zorunluOrani": 0.92,
+   "okul": 18,
+   "zorunluOrani": 0.94,
    "konuBasliklari": [
     "Giriş, Genel hususlar, Tarihçe, Türkiye’de ulaşım sistemleri ve karayolu ağı ile ilgili genel bilgiler",
     "Yol Sınıfları, Ulaştırma Sistemleri, Karayolu elemanları ve bunların tanımlanması",
@@ -1041,12 +1146,37 @@
    "kod": "INS3105"
   },
   {
+   "id": "insaat-yapi-isletmesi-1",
+   "ad": "Yapı İşletmesi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 17,
+   "zorunluOrani": 0.94,
+   "konuBasliklari": [
+    "Yapı İşletmesine Giriş ve Temel Kavramlar",
+    "Yapma Çevrenin (Yapılaşmış Çevre/ Built-Environment) Tasarımı ve Türk İnşaat Sektörü Göstergeleri",
+    "İnşaat projelerinde örgütsel kalıplar ve uygun örgütsel kalıbın seçimi",
+    "İnşaat projelerinde proje teslim sistemleri ve uygun sistem seçimi",
+    "Projelerde Kalite Yönetimi",
+    "İnşaat projelerinde maliyet tahmini",
+    "İnşaat projelerinde risklerin belirlenmesi ve Risk Yönetimi",
+    "Proje İletişim Yönetimi",
+    "İnşaat projelerinde zaman, kaynaklar ve maliyetin bütünleşik planlama ve programlanması",
+    "İnşaat projelerinde yüklenici firmaların teklif hazırlama ve sunma süreci",
+    "İnşaat aşaması öncesindeki işlemler",
+    "İnşaat projelerinde şantiye planlaması ve mobilizasyon",
+    "Projedeki değişikliklerin idaresi değişiklik emirleri",
+    "Projenin tamamlanması geçici ve kesin kabul, gecikme tazminatları, eksik işler listesi"
+   ],
+   "kod": "INS3106"
+  },
+  {
    "id": "insaat-karayolu-muhendisligi",
    "ad": "Karayolu Mühendisliği",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 11,
-   "zorunluOrani": 1.0,
+   "okul": 14,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Giriş. Karayolu elemanlarıyla ilgili genel tanımlamalar",
     "Güzergah araştırması, Sıfır Poligonu",
@@ -1063,39 +1193,39 @@
     "Esnek ve Rijit üstyapılar, Kullanılan malzemeler, Uygulanan deneyler",
     "Altyapı, Drenaj"
    ],
-   "kod": "INS3106"
+   "kod": "INS3107"
   },
   {
-   "id": "insaat-muhendislik-etigi",
-   "ad": "Mühendislik Etiği",
+   "id": "insaat-santiye-teknigi",
+   "ad": "Şantiye Tekniği",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.43,
+   "okul": 9,
+   "zorunluOrani": 0.11,
    "konuBasliklari": [
-    "Mühendislik etiğine giriş",
-    "Neden mühendislik etiği çalışıoruz? Niçin pofosyonel etik? Felsefe de etiğinin kökleri",
-    "Etik düşüncenin kısa tarihi",
-    "Mühendislik etiği: Ne? Neden? Nasıl? Ne zaman?",
-    "Mühendisliğin etik ikilemi",
-    "Etik problemlerin yeniden çözümü",
-    "Mühendislikte organizasyon",
-    "Mühendislikte sorumluluk",
-    "Mühendisliğin etik kodu",
-    "Mühendisler ve toplum",
-    "Profesyonel ve etik görev",
-    "Mühendisler ve çevre",
-    "İş hayatından örnekler",
-    "Sunumlar"
+    "Yapı işletmesi ve şantiye tekniğine giriş, temel kavramlar",
+    "Şantiye organizasyonu ve teknik-idari yapı",
+    "İnşaat sektöründe yasal çerçeve ve temel mevzuat",
+    "Kamu ihale ve sözleşme süreçlerinin esasları",
+    "Arsa seçimi ve proje geliştirme süreci",
+    "İhale süreci ve ihale dokümanlarının hazırlanması",
+    "Yer teslimi ve iş programı planlama esasları",
+    "CPM ve PERT yöntemleri ile iş programı uygulamaları",
+    "Şantiye kuruluşu ve imalat öncesi hazırlık süreçleri",
+    "İş sağlığı ve güvenliği uygulamaları",
+    "İnşaat imalatları ve iş makineleri yönetimi",
+    "Metraj, keşif ve birim fiyat analizleri-I",
+    "Metraj, keşif ve birim fiyat analizleri-II",
+    "Hakediş, risk yönetimi ve kabul süreçleri"
    ],
-   "kod": "INS3107"
+   "kod": "INS3108"
   },
   {
    "id": "insaat-yapi-statigi-2",
    "ad": "Yapı Statiği II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 38,
+   "okul": 48,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Hiperstatik sistemler",
@@ -1116,62 +1246,12 @@
    "kod": "INS3201"
   },
   {
-   "id": "insaat-betonarme-1",
-   "ad": "Betonarme I",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 38,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Betonarmenin tarihsel gelişimi, betonarme yapılara ilişkin kanun standard ve yönetmelikler",
-    "Betonarmeyi oluşturan malzemeler",
-    "Beton ve donatının özellikleri",
-    "Yapılara etkiyen yükler ve deprem hasarları",
-    "Kesit Hesaplarına Giriş",
-    "Kirişlerin Yapısal Çözümlemesi",
-    "Kiriş kesitlerinin hesap ve tasarımı",
-    "Çift Donatılı Dikdörtgen Kesitler",
-    "Değişik geometrilerdeki kesitler",
-    "Kesme donatısız kirişler",
-    "Kesme donatılı kirişler",
-    "Kolonlar ve kolonlara yük aktarımı",
-    "Kısa kolonların hesap ve tasarımı",
-    "Kolonların kesme güvenliği ve kesme donatısının belirlenmesi"
-   ],
-   "kod": "INS3202"
-  },
-  {
-   "id": "insaat-hidroloji",
-   "ad": "Hidroloji",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 36,
-   "zorunluOrani": 0.75,
-   "konuBasliklari": [
-    "Hidrolojik çevirim 1",
-    "Hidrolojik çevirim 2 ve Lab",
-    "Yağış 1",
-    "Yağış 2",
-    "Buharlaşma",
-    "Terleme",
-    "Sızma 1",
-    "Sızma 2 ve Lab",
-    "Yeraltı suyu hidrolojisi",
-    "Yeraltı suyu hidroliği ve Lab",
-    "Yüzeysel sular",
-    "Akım ölçümü",
-    "Hidrograflar",
-    "Taşkın"
-   ],
-   "kod": "INS3203"
-  },
-  {
    "id": "insaat-betonarme-2",
    "ad": "Betonarme II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 35,
-   "zorunluOrani": 0.94,
+   "okul": 45,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Giriş, yapı elemanları, yükler, yük kombinasyonları",
     "Plak teorisi",
@@ -1188,15 +1268,15 @@
     "Kazık temeller",
     "İstinat duvarları, istinat duvarları tipleri, istinat duvarlarının tasarımı, donatı detayları"
    ],
-   "kod": "INS3204"
+   "kod": "INS3202"
   },
   {
    "id": "insaat-celik-yapilar-1",
    "ad": "Çelik Yapılar I",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 35,
-   "zorunluOrani": 0.97,
+   "okul": 45,
+   "zorunluOrani": 0.96,
    "konuBasliklari": [
     "Giriş, çelik yapılar ve çeliğin mekanik özellikleri, avantaj ve dezavantajlar",
     "Tasarım yöntemleri, yükler ve yük kombinasyonları",
@@ -1213,15 +1293,40 @@
     "Kaynaklı birleşimlerin hesabı ve tasarımı I",
     "Kaynaklı birleşimlerin hesabı ve tasarımı II"
    ],
-   "kod": "INS3205"
+   "kod": "INS3203"
+  },
+  {
+   "id": "insaat-hidroloji",
+   "ad": "Hidroloji",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 43,
+   "zorunluOrani": 0.79,
+   "konuBasliklari": [
+    "Hidrolojik çevirim 1",
+    "Hidrolojik çevirim 2 ve Lab",
+    "Yağış 1",
+    "Yağış 2",
+    "Buharlaşma",
+    "Terleme",
+    "Sızma 1",
+    "Sızma 2 ve Lab",
+    "Yeraltı suyu hidrolojisi",
+    "Yeraltı suyu hidroliği ve Lab",
+    "Yüzeysel sular",
+    "Akım ölçümü",
+    "Hidrograflar",
+    "Taşkın"
+   ],
+   "kod": "INS3204"
   },
   {
    "id": "insaat-zemin-mekanigi-2",
    "ad": "Zemin Mekaniği II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 24,
-   "zorunluOrani": 0.79,
+   "okul": 31,
+   "zorunluOrani": 0.84,
    "konuBasliklari": [
     "Geostatik ve sonradan oluşan gerilmeler",
     "Zeminlerde sıkışabilirlik ve oturma",
@@ -1238,15 +1343,15 @@
     "Zemindeki yatay gerilmeler",
     "Yanal zemin basınç teorileri"
    ],
-   "kod": "INS3206"
+   "kod": "INS3205"
   },
   {
    "id": "insaat-temel-insaati-1",
    "ad": "Temel İnşaatı",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 20,
-   "zorunluOrani": 1.0,
+   "okul": 24,
+   "zorunluOrani": 0.96,
    "konuBasliklari": [
     "Zemin araştırmaları",
     "Saha Deneyleri",
@@ -1263,30 +1368,55 @@
     "Kazık temeller",
     "Kazık taşıma gücünün tahmini"
    ],
+   "kod": "INS3206"
+  },
+  {
+   "id": "insaat-beton-teknolojisi",
+   "ad": "Beton Teknolojisi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 17,
+   "zorunluOrani": 0.12,
+   "konuBasliklari": [
+    "Yapı malzemesi olarak beton",
+    "Betonu oluşturan malzemeler",
+    "İşlenebilme ve kıvam",
+    "Segregasyon, terleme, priz süresi",
+    "Taze betonun üretimi",
+    "Taze beton deneyleri",
+    "Betonun bakımı",
+    "Sıcak hava ve soğuk hava koşullarında beton yapımı",
+    "Sertleşmiş betonun dayanıklılığı",
+    "Sülfat etkisi",
+    "Deniz suyunun etkisi",
+    "Asit etkisi",
+    "Karbonatlaşma",
+    "Alkali-agrega reaksiyonu"
+   ],
    "kod": "INS3207"
   },
   {
-   "id": "insaat-temel-muhendisligi-1",
-   "ad": "Temel Mühendisliği",
+   "id": "insaat-ulastirma-2",
+   "ad": "Ulaştırma II",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 16,
-   "zorunluOrani": 0.88,
+   "okul": 13,
+   "zorunluOrani": 0.92,
    "konuBasliklari": [
-    "Zemin Mekaniği Temel İlkeler",
-    "Zemin İncelemeleri (Sondaj, Spt, Cpt, Plt, Jeofizik Yöntemler)",
-    "Temellerin Tanıtılması, Ayırımı, Boyutlandırma İlkeleri",
-    "Zemin Emniyet Kavramı",
-    "Taşıma Gücüne Göre Boyutlandırma ve Analiz (Terzaghi)",
-    "Oturma Hesapları",
-    "Kilde Temel Boyutlandırma",
-    "Kumda Temel Boyutlandırma",
-    "Faklı geometrideki temellerin boyutlandırılması",
-    "Yayılı Temeller, İstinat Duvarı Boyutlandırma",
-    "Temel Çukurunda Güvenlik",
-    "Palplanş ve Ankrajlar",
-    "Kazıklı Temeller",
-    "Örnek problem çözümü"
+    "Demiryolunun Tanımı",
+    "Türkiye Demiryollarının Tarihçesi",
+    "Demiryolunun Temel Bileşenleri ve Etkileşimleri",
+    "Demiryollarının Sınıflandırılması",
+    "Demiryolu Arabalarının Özellikleri",
+    "Çekim Mekaniği",
+    "Geçki Standart Elemanlarının Tanımı",
+    "Geçki Standart Elemanlarının Geometrik Özellikleri",
+    "Eğimler, Kurbalar",
+    "Birleştirme Eğrileri",
+    "Geçki Araştırması",
+    "Katar hareketine giriş",
+    "Katar Hareket Genel Denklemi",
+    "Katar Hareket Uygulamaları"
    ],
    "kod": "INS3208"
   },
@@ -1316,6 +1446,56 @@
    "kod": "INS3209"
   },
   {
+   "id": "insaat-girisimcilik-1",
+   "ad": "Girişimcilik",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 11,
+   "zorunluOrani": 0.27,
+   "konuBasliklari": [
+    "Giriş ve girişimcilikle ilgili temel kavramlar",
+    "Girişimciliğin sosyal, ekonomik açıdan önemi",
+    "Girişimci olma süreci, Türkiye'de ve Dünyada girişimcilik ve tarihi",
+    "Yeni iş fikirleri, Risk Sermayesi ve Diğer Sermaye Bulma Yöntemleri",
+    "Girişimcilik Türleri ve Girişimcilik Kültürü",
+    "Başarılı Girişimcilik Öyküleri",
+    "Türkiye'de Girişimciliğin Özendirilmesi",
+    "Küçük İşletmelerin Yönetim Fonksiyonu ve Yeni Yönetim Yaklaşımları",
+    "Küçük İşletmelerin Üretim Fonksiyonu ve Üretim Teknikleri",
+    "Küçük İşletmelerin Pazarlama Yapısı, Sorunları ve Pazarlama Teknikleri",
+    "Küçük İşletmelerin İnsan Kaynakları ve Halkla İlişkiler Fonksiyonları",
+    "Küçük İşletmelerin Finansman Yapısı, Sorunları ve Finansman Teknikleri",
+    "Türkiye'de Küçük İşletmelerin Sorunları ve Çözüm Yolları",
+    "Genel Değerlendirme"
+   ],
+   "kod": "INS3210"
+  },
+  {
+   "id": "insaat-demiryolu-muhendisligi",
+   "ad": "Demiryolu Mühendisliği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 10,
+   "zorunluOrani": 0.2,
+   "konuBasliklari": [
+    "Ulaşım Sistemlerinin Genel Özellikleri ve Demiryolu Ulaşımı",
+    "Ülkemizde ve Dünyada Demiryolu Tarihçesi ve Gelişimi",
+    "Demiryolu Ulaşım Sisteminin Bileşenleri",
+    "Çeken ve Çekilen Demiryolu Araçlarının Türleri ve Özellikleri",
+    "Yuvarlanma Hareketi ve Genel Hareket Denkleminin Elde Edilmesi",
+    "Katar Hareketi Problemi",
+    "Demiryolu Geometrik Elemanlarının Özellikleri",
+    "Boyuna Eğim ve Kurp Yarıçapı Belirlenmesi",
+    "Demiryolu Üstyapı Türleri ve Özellikleri",
+    "Raylar ve Traverslerin Özellikleri",
+    "Enkesit Özellikleri ve Balast",
+    "Hızlı Tren ve Uygulamaları",
+    "Ülkemizde ve Dünyada Demiryolu Uygulamaları",
+    "Kent İçi Demiryolu Uygulamaları"
+   ],
+   "kod": "INS3211"
+  },
+  {
    "id": "insaat-toprak-isleri",
    "ad": "Toprak İşleri",
    "sinif": 3,
@@ -1338,64 +1518,64 @@
     "İş Süresi/Araç Sayısı",
     "Problemler/Uygulama (II. Derece Dengeleme ve İş Süresi/Araç Sayısı)"
    ],
-   "kod": "INS3210"
-  },
-  {
-   "id": "insaat-ulastirma-2",
-   "ad": "Ulaştırma II",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 9,
-   "zorunluOrani": 0.89,
-   "konuBasliklari": [
-    "Demiryolunun Tanımı",
-    "Türkiye Demiryollarının Tarihçesi",
-    "Demiryolunun Temel Bileşenleri ve Etkileşimleri",
-    "Demiryollarının Sınıflandırılması",
-    "Demiryolu Arabalarının Özellikleri",
-    "Çekim Mekaniği",
-    "Geçki Standart Elemanlarının Tanımı",
-    "Geçki Standart Elemanlarının Geometrik Özellikleri",
-    "Eğimler, Kurbalar",
-    "Birleştirme Eğrileri",
-    "Geçki Araştırması",
-    "Katar hareketine giriş",
-    "Katar Hareket Genel Denklemi",
-    "Katar Hareket Uygulamaları"
-   ],
-   "kod": "INS3211"
-  },
-  {
-   "id": "insaat-girisimcilik-1",
-   "ad": "Girişimcilik",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 9,
-   "zorunluOrani": 0.22,
-   "konuBasliklari": [
-    "Giriş ve girişimcilikle ilgili temel kavramlar",
-    "Girişimciliğin sosyal, ekonomik açıdan önemi",
-    "Girişimci olma süreci, Türkiye'de ve Dünyada girişimcilik ve tarihi",
-    "Yeni iş fikirleri, Risk Sermayesi ve Diğer Sermaye Bulma Yöntemleri",
-    "Girişimcilik Türleri ve Girişimcilik Kültürü",
-    "Başarılı Girişimcilik Öyküleri",
-    "Türkiye'de Girişimciliğin Özendirilmesi",
-    "Küçük İşletmelerin Yönetim Fonksiyonu ve Yeni Yönetim Yaklaşımları",
-    "Küçük İşletmelerin Üretim Fonksiyonu ve Üretim Teknikleri",
-    "Küçük İşletmelerin Pazarlama Yapısı, Sorunları ve Pazarlama Teknikleri",
-    "Küçük İşletmelerin İnsan Kaynakları ve Halkla İlişkiler Fonksiyonları",
-    "Küçük İşletmelerin Finansman Yapısı, Sorunları ve Finansman Teknikleri",
-    "Türkiye'de Küçük İşletmelerin Sorunları ve Çözüm Yolları",
-    "Genel Değerlendirme"
-   ],
    "kod": "INS3212"
+  },
+  {
+   "id": "insaat-ozel-betonlar",
+   "ad": "Özel Betonlar",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.12,
+   "konuBasliklari": [
+    "Ülkemizdeki beton teknolojisi",
+    "Yeni gelişen beton malzemeleri",
+    "Hafif betonlar",
+    "Hava katkılı betonlar",
+    "Yüksek dayanımlı betonlar",
+    "Püskürtme beton",
+    "Kendiliğinden yerleşen beton",
+    "Vakum betonu",
+    "Lifli betonlar",
+    "Ağır betonlar",
+    "Polimer beton",
+    "Su altı beton dökümü, yol ve hava alanı betonları",
+    "Prepakt beton",
+    "Genel tekrar"
+   ],
+   "kod": "INS3213"
+  },
+  {
+   "id": "insaat-cevre-geoteknigi",
+   "ad": "Çevre Geotekniği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Geoteknik, Çevre Geotekniği ve Uygulamaları",
+    "Katı Atık, Katı Atık Yönetimi, Katı Atıkların Çevreye Olan Etkileri",
+    "Yapı ve Çevre Arasındaki İlişkiler, Yapıların Çevreye Olan Etkileri",
+    "Çevre Etkileşim Sistemleri, Geoteknik Aktivitelerin Çevreye Olan Etkileri",
+    "Zemin Bileşenleri, Zemin Karakteristikleri, Zemin Sınıflandırılması, Zemin Modellemesi",
+    "Zemin İyileştirme Yöntemleri, Zemin İyileştirmesinin Çevre Geotekniği Uygulamalarındaki Amaçları",
+    "Uçucu Küller, Uçucu Küllerin İnşaat ve Geoteknik Mühendisliğindeki Uygulamaları",
+    "Kazı ve Dolgu Çalışmalarının Çevre Geotekniği Açısından Etkileri",
+    "Zemin Kirliliğinin Islahı",
+    "Atıkların Stabilizasyonu İçin Kullanılan Yöntemler",
+    "Katı Atık Deponi Alanlarının Geoteknik Tasarımı, Saha Tasarımında Yapılması Gereken Analizler",
+    "Depolama Sahalarındaki Elemanlar, Sahaların Hidrolik Geçirgenliği",
+    "Zemin Kirlenmesinin Önlenmesi",
+    "Taşkınlar ve Taşkınları Önlemek İçin Yapılan Geoteknik Uygulamalar"
+   ],
+   "kod": "INS3214"
   },
   {
    "id": "insaat-su-kaynaklari-1",
    "ad": "Su Kaynakları",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 26,
+   "okul": 32,
    "zorunluOrani": 0.69,
    "konuBasliklari": [
     "Dersin Tanıtımı, Giriş, Su Kaynakları",
@@ -1420,7 +1600,7 @@
    "ad": "Yapı Dinamiğine Giriş",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 24,
+   "okul": 29,
    "zorunluOrani": 0.21,
    "konuBasliklari": [
     "Dinamik problemin özellikleri, ayrıklaştırma yöntemi",
@@ -1441,27 +1621,27 @@
    "kod": "INS4102"
   },
   {
-   "id": "insaat-trafik-muhendisligi",
-   "ad": "Trafik Mühendisliği",
+   "id": "insaat-temel-muhendisligi-1",
+   "ad": "Temel Mühendisliği",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 16,
-   "zorunluOrani": 0.0,
+   "okul": 22,
+   "zorunluOrani": 0.86,
    "konuBasliklari": [
-    "Trafik ve değişimleri",
-    "Trafik elemanları ve aralarındaki ilişkiler",
-    "Trafik sayımları",
-    "Trafik ölçümleri ve etüdleri",
-    "Kavşak tipleri ve uygulamaları",
-    "Kavşak projelendirmesi",
-    "Sinyalizasyon türleri",
-    "Sinyalizasyon hesabı",
-    "Sinyalize kavşaklarda kapasite kontrolü",
-    "Otopark hesap metodu ve proje esasları",
-    "Trafik kazaları",
-    "Trafik kaza araştırması",
-    "Kaza yerinde ölçme-değerlendirme",
-    "Trafik kaza bilirkişi araştırmalarında çeşitli hesaplamalar"
+    "Zemin Mekaniği Temel İlkeler",
+    "Zemin İncelemeleri (Sondaj, Spt, Cpt, Plt, Jeofizik Yöntemler)",
+    "Temellerin Tanıtılması, Ayırımı, Boyutlandırma İlkeleri",
+    "Zemin Emniyet Kavramı",
+    "Taşıma Gücüne Göre Boyutlandırma ve Analiz (Terzaghi)",
+    "Oturma Hesapları",
+    "Kilde Temel Boyutlandırma",
+    "Kumda Temel Boyutlandırma",
+    "Faklı geometrideki temellerin boyutlandırılması",
+    "Yayılı Temeller, İstinat Duvarı Boyutlandırma",
+    "Temel Çukurunda Güvenlik",
+    "Palplanş ve Ankrajlar",
+    "Kazıklı Temeller",
+    "Örnek problem çözümü"
    ],
    "kod": "INS4103"
   },
@@ -1470,8 +1650,8 @@
    "ad": "Depreme Dayanıklı Yapı Tasarımı",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 15,
-   "zorunluOrani": 0.33,
+   "okul": 18,
+   "zorunluOrani": 0.28,
    "konuBasliklari": [
     "Giriş tanımlar ve TBDY-2018",
     "Temel Kavramlar-Depremlerin Oluşumu Tektonizma Faylar",
@@ -1491,29 +1671,79 @@
    "kod": "INS4104"
   },
   {
-   "id": "insaat-beton-teknolojisi",
-   "ad": "Beton Teknolojisi",
+   "id": "insaat-trafik-muhendisligi",
+   "ad": "Trafik Mühendisliği",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 13,
-   "zorunluOrani": 0.15,
+   "okul": 17,
+   "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Yapı malzemesi olarak beton",
-    "Betonu oluşturan malzemeler",
-    "İşlenebilme ve kıvam",
-    "Segregasyon, terleme, priz süresi",
-    "Taze betonun üretimi",
-    "Taze beton deneyleri",
-    "Betonun bakımı",
-    "Sıcak hava ve soğuk hava koşullarında beton yapımı",
-    "Sertleşmiş betonun dayanıklılığı",
-    "Sülfat etkisi",
-    "Deniz suyunun etkisi",
-    "Asit etkisi",
-    "Karbonatlaşma",
-    "Alkali-agrega reaksiyonu"
+    "Trafik ve değişimleri",
+    "Trafik elemanları ve aralarındaki ilişkiler",
+    "Trafik sayımları",
+    "Trafik ölçümleri ve etüdleri",
+    "Kavşak tipleri ve uygulamaları",
+    "Kavşak projelendirmesi",
+    "Sinyalizasyon türleri",
+    "Sinyalizasyon hesabı",
+    "Sinyalize kavşaklarda kapasite kontrolü",
+    "Otopark hesap metodu ve proje esasları",
+    "Trafik kazaları",
+    "Trafik kaza araştırması",
+    "Kaza yerinde ölçme-değerlendirme",
+    "Trafik kaza bilirkişi araştırmalarında çeşitli hesaplamalar"
    ],
    "kod": "INS4105"
+  },
+  {
+   "id": "insaat-barajlar",
+   "ad": "Barajlar",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 14,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Dersin hedef, içerik, öğretim şekli, değerlendirme yöntemlerinin tanıtılması Ders içeriğini inceleme",
+    "Barajların önemi ve hedefi, baraj nedir?",
+    "Baraj tipleri",
+    "Dolgu barajlar",
+    "Beton barajlar",
+    "Ağırlık barajlar",
+    "Toprak ve kaya dolgu barajlarda tasarım",
+    "Payandalı barajlar",
+    "Kemer barajlar",
+    "Silindirle sıkıştırılmış beton barajlar",
+    "Derivasyon yapıları",
+    "Dolusavak yapıları",
+    "Dipsavak yapıları",
+    "Örnek projeler"
+   ],
+   "kod": "INS4106"
+  },
+  {
+   "id": "insaat-deprem-muhendisligine-giris",
+   "ad": "Deprem Mühendisliğine Giriş",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 14,
+   "zorunluOrani": 0.14,
+   "konuBasliklari": [
+    "Deprem hareketi",
+    "Depremin şiddet ve büyüklüğü",
+    "Yeryüzünde ve ülkemizde faylar ve tektonik hareketler",
+    "Depremde oluşan dalgaların tipleri ve özellikleri",
+    "Deprem hareketinin ölçümü ve deprem spektrumları",
+    "Depremin odağının belirlenmesi",
+    "Zemin durumlarının deprem hareketine etkisi",
+    "Yapıların deprem etkisinde modellenmesi ve çözüm yöntemleri",
+    "Deprem etkisindeki yapılarda eşdeğer yük, mod birleştirme ve zaman tanım alanında hesap yöntemleri",
+    "Deprem etkisi altındaki yapıların tasarımındaki temel ilkeler",
+    "Süneklik, Süneklik katsayısı ve dayanım azaltma katsayısı",
+    "Yapısal düzensizlikler",
+    "Deprem etkisi altında yapısal hasarlar",
+    "Deprem etkisine karşı koruyucu sistemler"
+   ],
+   "kod": "INS4107"
   },
   {
    "id": "insaat-su-yapilari-1",
@@ -1538,32 +1768,57 @@
     "Su kaynakları ile ilgili örnekler ve uygulama sahaları",
     "Uygulama"
    ],
-   "kod": "INS4106"
+   "kod": "INS4108"
   },
   {
-   "id": "insaat-barajlar",
-   "ad": "Barajlar",
+   "id": "insaat-prefabrik-yapilar",
+   "ad": "Prefabrik Yapılar",
    "sinif": 4,
    "donem": "Güz",
    "okul": 12,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Dersin hedef, içerik, öğretim şekli, değerlendirme yöntemlerinin tanıtılması Ders içeriğini inceleme",
-    "Barajların önemi ve hedefi, baraj nedir?",
-    "Baraj tipleri",
-    "Dolgu barajlar",
-    "Beton barajlar",
-    "Ağırlık barajlar",
-    "Toprak ve kaya dolgu barajlarda tasarım",
-    "Payandalı barajlar",
-    "Kemer barajlar",
-    "Silindirle sıkıştırılmış beton barajlar",
-    "Derivasyon yapıları",
-    "Dolusavak yapıları",
-    "Dipsavak yapıları",
-    "Örnek projeler"
+    "Giriş, prefabrike eleman tanımı, avantaj ve dezavantajları, prefabrike yapı elemanları",
+    "Prefabrike taşıyıcı sistemler, duvarlar ve bağ kirişleri",
+    "Prefabrik eleman birleşim ve montaj detayları için öneriler",
+    "Kolon-temel birleşimleri",
+    "Kolon-kolon birleşimleri",
+    "Kolon-kiriş birleşimleri",
+    "Kiriş-kiriş birleşimleri",
+    "Ana kiriş-tali kiriş birleşimleri",
+    "Prefabrike döşemeler ve birleşim tasarımları",
+    "Prefabrike döşeme elemanların birleşim ve montaj detayları",
+    "Döşeme-döşeme birleşimleri",
+    "Döşeme-taşıyıcı duvar birleşimleri",
+    "Döşeme-yan duvar birleşimleri",
+    "Döşeme-kiriş birleşimleri"
    ],
-   "kod": "INS4107"
+   "kod": "INS4109"
+  },
+  {
+   "id": "insaat-celik-yapilar-2",
+   "ad": "Çelik Yapılar II",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 12,
+   "zorunluOrani": 0.08,
+   "konuBasliklari": [
+    "Giriş – Çelik Yapıların Tarihçesi / Çelik Yapıların Kullanılma Alanları",
+    "Kolon ve Kolon Ekleri",
+    "Kolon Ayakları – Merkezi Basınca Çalışan Kolon Ayakları, Mafsal Ayaklar",
+    "Ankastre Kolon Ayakları",
+    "Rijit Kolon Ankrajları",
+    "Kiriş Mesnetleri I",
+    "Kiriş Mesnetleri II",
+    "Ödevlerin Verilişi",
+    "Pandül Kolon Başları",
+    "Basit Kiriş Kolon Birleşimleri I",
+    "Basit Kiriş Kolon Birleşimleri II",
+    "Rijit Kolon - Kiriş Birleşimleri I",
+    "Rijit Kolon - Kiriş Birleşimleri II",
+    "Rijit Kolon - Kiriş Birleşimleri III"
+   ],
+   "kod": "INS4110"
   },
   {
    "id": "insaat-karayolu-tasarimi",
@@ -1587,32 +1842,7 @@
     "Kesin maliyet analizinin yapılması",
     "Temiz Teslim"
    ],
-   "kod": "INS4108"
-  },
-  {
-   "id": "insaat-prefabrik-yapilar",
-   "ad": "Prefabrik Yapılar",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 11,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Giriş, prefabrike eleman tanımı, avantaj ve dezavantajları, prefabrike yapı elemanları",
-    "Prefabrike taşıyıcı sistemler, duvarlar ve bağ kirişleri",
-    "Prefabrik eleman birleşim ve montaj detayları için öneriler",
-    "Kolon-temel birleşimleri",
-    "Kolon-kolon birleşimleri",
-    "Kolon-kiriş birleşimleri",
-    "Kiriş-kiriş birleşimleri",
-    "Ana kiriş-tali kiriş birleşimleri",
-    "Prefabrike döşemeler ve birleşim tasarımları",
-    "Prefabrike döşeme elemanların birleşim ve montaj detayları",
-    "Döşeme-döşeme birleşimleri",
-    "Döşeme-taşıyıcı duvar birleşimleri",
-    "Döşeme-yan duvar birleşimleri",
-    "Döşeme-kiriş birleşimleri"
-   ],
-   "kod": "INS4109"
+   "kod": "INS4111"
   },
   {
    "id": "insaat-yapi-statigi-3",
@@ -1637,32 +1867,57 @@
     "Matris yöntemler kullanan küçük bilgisayar programlarının tanıtımı ve kullanımı",
     "Uygulama-2"
    ],
-   "kod": "INS4110"
+   "kod": "INS4112"
   },
   {
-   "id": "insaat-celik-yapilar-2",
-   "ad": "Çelik Yapılar II",
+   "id": "insaat-su-temini-ve-cevre-sagligi-1",
+   "ad": "Su Temini ve Çevre Sağlığı",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 11,
+   "zorunluOrani": 0.36,
+   "konuBasliklari": [
+    "İnsan,su, çevre ilişkisi, tarihsel süreç ve günümüze bakış",
+    "Nüfus tahmin metotları",
+    "Akım karakteristikleri",
+    "Yerüstü ve yeraltı sularının alınması",
+    "Suların iletilmesi",
+    "Cazibeli iletim",
+    "İsale Hattı Teşkili",
+    "Terfili iletim",
+    "Suların biriktirilmesi ve su depoları",
+    "İçme suyu dağıtım şebekesi",
+    "Atıksu sistemleri",
+    "Kanal sistemlerinin hesabı",
+    "Yağmur suyu akımının hesabı",
+    "Arıtma Sistemleri"
+   ],
+   "kod": "INS4113"
+  },
+  {
+   "id": "insaat-betonarme-yapi-tasarimi",
+   "ad": "Betonarme Yapı Tasarımı",
    "sinif": 4,
    "donem": "Güz",
    "okul": 10,
-   "zorunluOrani": 0.0,
+   "zorunluOrani": 0.7,
    "konuBasliklari": [
-    "Giriş – Çelik Yapıların Tarihçesi / Çelik Yapıların Kullanılma Alanları",
-    "Kolon ve Kolon Ekleri",
-    "Kolon Ayakları – Merkezi Basınca Çalışan Kolon Ayakları, Mafsal Ayaklar",
-    "Ankastre Kolon Ayakları",
-    "Rijit Kolon Ankrajları",
-    "Kiriş Mesnetleri I",
-    "Kiriş Mesnetleri II",
-    "Ödevlerin Verilişi",
-    "Pandül Kolon Başları",
-    "Basit Kiriş Kolon Birleşimleri I",
-    "Basit Kiriş Kolon Birleşimleri II",
-    "Rijit Kolon - Kiriş Birleşimleri I",
-    "Rijit Kolon - Kiriş Birleşimleri II",
-    "Rijit Kolon - Kiriş Birleşimleri III"
+    "Mimari planın tanıtılması ve taşıyıcı sistem seçimi",
+    "Kalıp planı oluşturulması ve kalıp planı çizimi",
+    "Döşeme plaklarının oluşturulması ve dizaynı",
+    "Kirişlerin hesap yüklerinin bulunması",
+    "Kat kirişlerinin statik hesabı",
+    "Kat kirişlerinin statik hesabı (devam)",
+    "Türk deprem yönetmeliğine göre deprem kuvvetlerinin belirlenmesi",
+    "Deprem kuvvetine göre taşıyıcı sistem hesabı",
+    "Boyutlandırmaya esas kesit tesirlerinin bulunması",
+    "Kolonların betonarme hesabı",
+    "Temel sisteminin oluşturulması",
+    "Donatı planlarının çizimi ve detaylandırma",
+    "Proje maliyet hesabı",
+    "Proje teslimi ve değerlendirme"
    ],
-   "kod": "INS4111"
+   "kod": "INS4114"
   },
   {
    "id": "insaat-betonarme-3",
@@ -1687,32 +1942,82 @@
     "Kullanma yükleri altında davranış",
     "Kullanma yükleri altında davranış(devam)"
    ],
-   "kod": "INS4112"
+   "kod": "INS4115"
   },
   {
-   "id": "insaat-demiryolu-muhendisligi",
-   "ad": "Demiryolu Mühendisliği",
+   "id": "insaat-ileri-beton-teknolojisi",
+   "ad": "İleri Beton Teknolojisi",
    "sinif": 4,
    "donem": "Güz",
    "okul": 9,
-   "zorunluOrani": 0.22,
+   "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Ulaşım Sistemlerinin Genel Özellikleri ve Demiryolu Ulaşımı",
-    "Ülkemizde ve Dünyada Demiryolu Tarihçesi ve Gelişimi",
-    "Demiryolu Ulaşım Sisteminin Bileşenleri",
-    "Çeken ve Çekilen Demiryolu Araçlarının Türleri ve Özellikleri",
-    "Yuvarlanma Hareketi ve Genel Hareket Denkleminin Elde Edilmesi",
-    "Katar Hareketi Problemi",
-    "Demiryolu Geometrik Elemanlarının Özellikleri",
-    "Boyuna Eğim ve Kurp Yarıçapı Belirlenmesi",
-    "Demiryolu Üstyapı Türleri ve Özellikleri",
-    "Raylar ve Traverslerin Özellikleri",
-    "Enkesit Özellikleri ve Balast",
-    "Hızlı Tren ve Uygulamaları",
-    "Ülkemizde ve Dünyada Demiryolu Uygulamaları",
-    "Kent İçi Demiryolu Uygulamaları"
+    "Giriş",
+    "Beton bileşenleri ve özellikleri",
+    "Hazır beton teknolojisi",
+    "Sıcak ve soğuk havada beton üretimi",
+    "Püskürtme betonlar",
+    "Zararlı ortamlar ve betonun kalıcılığı",
+    "Beton katkıları ve lifler",
+    "Lifli betonlar",
+    "Yüksek dayanımlı betonlar",
+    "Hafif ve ağır betonlar",
+    "Kendiliğinden yerleşen betonlar",
+    "Reaktif pudra betonları ve SIFCON",
+    "Yol betonları ve silindirilmiş sıkıştırılmış beton",
+    "Geopolimer beton, yazdırılabilir 3D beton"
    ],
-   "kod": "INS4113"
+   "kod": "INS4116"
+  },
+  {
+   "id": "insaat-sonlu-elemanlar-yontemine-giris",
+   "ad": "Sonlu Elemanlar Yöntemine Giriş",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Temel kavramlar",
+    "Matris cebri ve varyasyon hesabı",
+    "Varyasyonel ve Galerkin formülasyonları",
+    "Varyasyonel ve Galerkin formülasyonları-devam",
+    "Düzlem elastisite",
+    "Plane elasticity-devam",
+    "Plak ve kabuklar hakkında özet bilgiler",
+    "Plak ve kabuklar hakkında özet bilgiler-devam",
+    "İzoparametrik koordinatlar",
+    "İzoparametrik koordinatlar-devam",
+    "Özel değer ve zamana bağlı problemler",
+    "Özel değer ve zamana bağlı problemler-devam",
+    "Programlama teknikleri ve mevcut paket programların tanıtımı",
+    "Programlama teknikleri ve mevcut paket programların tanıtımı-devam"
+   ],
+   "kod": "INS4117"
+  },
+  {
+   "id": "insaat-celik-yapi-tasarimi",
+   "ad": "Çelik Yapı Tasarımı",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Genel Prensipler",
+    "Çelik Yapıların Tanımı",
+    "Yükler, Yük Hesaplamaları",
+    "Rüzgar Yükü, Deprem",
+    "Aşık Tasarımı",
+    "Taşıyıcı sistem modellenmesi",
+    "Taşıyıcı sistem analizinin yapılması",
+    "Düzensizlik kontrollerinin yapılması",
+    "Taşıyıcı sistemi oluşturan yapı elemanlarının tasarımı (kiriş)",
+    "Taşıyıcı sistemi oluşturan yapı elemanlarının tasarımı (kolon)",
+    "Taşıyıcı sistemi oluşturan yapı elemanlarının tasarımı (birleşimler)",
+    "Kolon taban plakası hesabı",
+    "Temel tasarımı",
+    "Çizimlerin yapılması"
+   ],
+   "kod": "INS4118"
   },
   {
    "id": "insaat-ongerilmeli-beton",
@@ -1738,139 +2043,64 @@
     "Öngerilmeli Prefabrik Yapılar ve Deprem",
     "Bilgisayar Uygulamaları"
    ],
-   "kod": "INS4114"
+   "kod": "INS4119"
   },
   {
-   "id": "insaat-sonlu-elemanlar-yontemine-giris",
-   "ad": "Sonlu Elemanlar Yöntemine Giriş",
+   "id": "insaat-betonarme-yuksek-yapilar",
+   "ad": "Betonarme Yüksek Yapılar",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 9,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Temel kavramlar",
-    "Matris cebri ve varyasyon hesabı",
-    "Varyasyonel ve Galerkin formülasyonları",
-    "Varyasyonel ve Galerkin formülasyonları-devam",
-    "Düzlem elastisite",
-    "Plane elasticity-devam",
-    "Plak ve kabuklar hakkında özet bilgiler",
-    "Plak ve kabuklar hakkında özet bilgiler-devam",
-    "İzoparametrik koordinatlar",
-    "İzoparametrik koordinatlar-devam",
-    "Özel değer ve zamana bağlı problemler",
-    "Özel değer ve zamana bağlı problemler-devam",
-    "Programlama teknikleri ve mevcut paket programların tanıtımı",
-    "Programlama teknikleri ve mevcut paket programların tanıtımı-devam"
+    "Betonarme yüksek yapılara giriş ve tasarım felsefesi",
+    "Çok katlı yapılarda uygulanan taşıyıcı sistemler-I",
+    "Çok katlı yapılarda uygulanan taşıyıcı sistemler-II",
+    "Yüksek yapılarda düşey yük ve rüzgar yükü analizi",
+    "Yüksek yapılarda deprem yükü analizi",
+    "Eşdeğer deprem yükü yöntemi ve perde-çerçeve (karma) sistemler",
+    "Yüksek yapıların modal analizi",
+    "Yüksek yapılarda burulma etkisi",
+    "Yapıda sünekliğin sağlanması ve kapasite tasarımı",
+    "Perde duvarların depreme dayanıklı tasarımı",
+    "Boşluklu perdeler ve bağlantı kirişlerinin tasarımı",
+    "Yüksek yapılarda ileri analiz yöntemleri",
+    "Yüksek yapılarda performansa göre tasarım",
+    "Yüksek yapılarda sürdürülebilir betonun kullanımı ve entegrasyonu"
    ],
-   "kod": "INS4115"
+   "kod": "INS4120"
   },
   {
-   "id": "insaat-celik-yapi-tasarimi",
-   "ad": "Çelik Yapı Tasarımı",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Genel Prensipler",
-    "Çelik Yapıların Tanımı",
-    "Yükler, Yük Hesaplamaları",
-    "Rüzgar Yükü, Deprem",
-    "Aşık Tasarımı",
-    "Taşıyıcı sistem modellenmesi",
-    "Taşıyıcı sistem analizinin yapılması",
-    "Düzensizlik kontrollerinin yapılması",
-    "Taşıyıcı sistemi oluşturan yapı elemanlarının tasarımı (kiriş)",
-    "Taşıyıcı sistemi oluşturan yapı elemanlarının tasarımı (kolon)",
-    "Taşıyıcı sistemi oluşturan yapı elemanlarının tasarımı (birleşimler)",
-    "Kolon taban plakası hesabı",
-    "Temel tasarımı",
-    "Çizimlerin yapılması"
-   ],
-   "kod": "INS4116"
-  },
-  {
-   "id": "insaat-betonarme-yapi-tasarimi",
-   "ad": "Betonarme Yapı Tasarımı",
+   "id": "insaat-insaat-yonetimi",
+   "ad": "İnşaat Yönetimi",
    "sinif": 4,
    "donem": "Güz",
    "okul": 8,
    "zorunluOrani": 0.88,
    "konuBasliklari": [
-    "Mimari projenin tanıtımı, Yapısal düzen seçimi, Yapısal düzenin mimarlık tasarımı içinde oluşturulması",
-    "Betonarme döşemelerin ölü ve hareketli yüklere göre hesabı",
-    "Betonarme kolonların ve perdelerin ön tasarımı, Bina ağırlığının hesabı",
-    "Binanın doğal peryodunun belirlenmesi ve Eşdeğer Deprem Yükü yöntemine göre binaya etkiyen deprem yükünün",
-    "Döşemelerden, kirişlere yük aktarımının anlatımı ve kirişlerin taşıdığı yüklerinin hesap edilmesi",
-    "Taşıyıcı sistemin bilgisayarla modellenmesi ve binanın çözümü sırasında kullanılacak yükleme",
-    "SAP2000 programı kullanılarak binanın statik çözümünün yapılması",
-    "Yapının seçilen akslarının, düşey yüklere göre CROSS veya BİRO kullanılarak ve yatay yüklere göre de MUTO",
-    "Perdelerin betonarme hesabı",
-    "Kirişlerin betonarme hesabı",
-    "Kolonların betonarme hesabı",
-    "Sürekli temellerin betonarme hesabı",
-    "Merdivenlerin betonarme hesabı",
-    "Proje çiziminde dikkat edilmesi gereken maddelerin anlatımı"
+    "Giriş, Proje Yönetiminin Tanımı",
+    "Yapı işletmesinin temelleri",
+    "Proje Yönetim Organizasyonu",
+    "İş Programı ve Planlama Teknikleri, Kritik Yol Metodu",
+    "Kamu İhale Kanunu",
+    "Kamu İhale Mevzuatı ve Kamu İhale Kurumu",
+    "Kamu İhale Süreçleri",
+    "Kamu İhale Uygulamaları",
+    "Elektronik Kamu Alımları Platformu ve Elektronik İhale",
+    "Sözleşme Yönetimi",
+    "Sözleşme Yönetimi",
+    "İnşaat Sözleşmelerinin Hazırlanması",
+    "Maliyet ve Birim Fiyat Analizleri",
+    "Teknik Şartnameler"
    ],
-   "kod": "INS4117"
-  },
-  {
-   "id": "insaat-ileri-beton-teknolojisi",
-   "ad": "İleri Beton Teknolojisi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Giriş",
-    "Beton bileşenleri ve özellikleri",
-    "Hazır beton teknolojisi",
-    "Sıcak ve soğuk havada beton üretimi",
-    "Püskürtme betonlar",
-    "Zararlı ortamlar ve betonun kalıcılığı",
-    "Beton katkıları ve lifler",
-    "Lifli betonlar",
-    "Yüksek dayanımlı betonlar",
-    "Hafif ve ağır betonlar",
-    "Kendiliğinden yerleşen betonlar",
-    "Reaktif pudra betonları ve SIFCON",
-    "Yol betonları ve silindirilmiş sıkıştırılmış beton",
-    "Geopolimer beton, yazdırılabilir 3D beton"
-   ],
-   "kod": "INS4118"
-  },
-  {
-   "id": "insaat-kiyi-ve-liman-yapilari",
-   "ad": "Kıyı ve Liman Yapıları",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Giriş, Temel Kavramlar",
-    "Liman Tipleri ve Özellikleri",
-    "Yükler, Gemi Tipleri ve Yük Elleçleme Ekipmanları",
-    "Limanlarda Su Alanlarının Planlanması",
-    "Yanaşma ve Bağlama Yapıları",
-    "Açık Tip Deniz Yapıları",
-    "Kapalı Tip Deniz Yapıları",
-    "Yanaşma Yapıları Tasarım Esasları - Bölüm 1",
-    "Yıl içi sınavı",
-    "Yanaşma Yapıları Tasarım Esasları - Bölüm 2",
-    "Dalgakıranlar",
-    "Deniz Yapılarında Hasar Tipleri ve Nedenleri",
-    "Kazıklı Deniz Yapılarının Onarım Yöntemleri",
-    "Tersane Deniz Yapıları"
-   ],
-   "kod": "INS4119"
+   "kod": "INS4121"
   },
   {
    "id": "insaat-beton-yollar",
    "ad": "Beton Yollar",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 7,
+   "okul": 8,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
     "Giriş, üstyapı tipleri, üstyapı tipi seçim metodolojisi",
@@ -1888,81 +2118,32 @@
     "Beton yollarda bozulmalar, bakım ve onarım",
     "Beton yol yapım tekniğinde gelişmeler ve yeni teknolojiler"
    ],
-   "kod": "INS4120"
+   "kod": "INS4122"
   },
   {
-   "id": "insaat-yapi-muhendisliginde-bilgisayar-uygulamalari",
-   "ad": "Yapı Mühendisliğinde Bilgisayar Uygulamaları",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Paket program kullanımı, paket program kullanılmasında dikkat edilecek hususlar",
-    "Perdeli sistemler ve modellenmesi, sonlu elemanlar yöntemi (özet), matris yer değiştirme yöntemi (özet)",
-    "Serbestlik derecesi, rijit diyafram modeli, düğüm noktası ve elemanlar",
-    "SAP2000 programının grafik ekranı ve kısa açıklamalar, menüler, menülerde kullanılan sık komutlar",
-    "Komutlarla ilgili detaylı bilgiler ve kısa uygulamaları",
-    "Uygulama I: Düzlem çerçeve; farklı yükler altında çözüm",
-    "Uygulama II: Düzlem kat çerçevesi; en elverişsiz kesit tesirlerini verecek yük konumları, yük birleşimleri",
-    "Uygulama III: Düzlemsel kafes sistem",
-    "Uygulama IV: Uzaysal kafes sistem",
-    "Uygulama",
-    "Uygulama V: Uzaysal çerçeve sistem; statik ve dinamik yükler altında çözüm, sonuçların değerlendirilmesi",
-    "Uygulama VI: Kirişli-kirişsiz plak döşeme",
-    "Uygulama VII: 3 Boyutlu çok katlı yapıların modellenmesi, Statik ve dinamik yükler altında çözümü"
-   ],
-   "kod": "INS4121"
-  },
-  {
-   "id": "insaat-deprem-muhendisligine-giris",
-   "ad": "Deprem Mühendisliğine Giriş",
-   "sinif": 4,
-   "donem": "Bahar",
-   "okul": 12,
-   "zorunluOrani": 0.17,
-   "konuBasliklari": [
-    "Deprem hareketi",
-    "Depremin şiddet ve büyüklüğü",
-    "Yeryüzünde ve ülkemizde faylar ve tektonik hareketler",
-    "Depremde oluşan dalgaların tipleri ve özellikleri",
-    "Deprem hareketinin ölçümü ve deprem spektrumları",
-    "Depremin odağının belirlenmesi",
-    "Zemin durumlarının deprem hareketine etkisi",
-    "Yapıların deprem etkisinde modellenmesi ve çözüm yöntemleri",
-    "Deprem etkisindeki yapılarda eşdeğer yük, mod birleştirme ve zaman tanım alanında hesap yöntemleri",
-    "Deprem etkisi altındaki yapıların tasarımındaki temel ilkeler",
-    "Süneklik, Süneklik katsayısı ve dayanım azaltma katsayısı",
-    "Yapısal düzensizlikler",
-    "Deprem etkisi altında yapısal hasarlar",
-    "Deprem etkisine karşı koruyucu sistemler"
-   ],
-   "kod": "INS4201"
-  },
-  {
-   "id": "insaat-su-temini-ve-cevre-sagligi-1",
-   "ad": "Su Temini ve Çevre Sağlığı",
+   "id": "insaat-is-hukuku",
+   "ad": "İş Hukuku",
    "sinif": 4,
    "donem": "Bahar",
    "okul": 9,
-   "zorunluOrani": 0.33,
+   "zorunluOrani": 0.56,
    "konuBasliklari": [
-    "İnsan,su, çevre ilişkisi, tarihsel süreç ve günümüze bakış",
-    "Nüfus tahmin metotları",
-    "Akım karakteristikleri",
-    "Yerüstü ve yeraltı sularının alınması",
-    "Suların iletilmesi",
-    "Cazibeli iletim",
-    "İsale Hattı Teşkili",
-    "Terfili iletim",
-    "Suların biriktirilmesi ve su depoları",
-    "İçme suyu dağıtım şebekesi",
-    "Atıksu sistemleri",
-    "Kanal sistemlerinin hesabı",
-    "Yağmur suyu akımının hesabı",
-    "Arıtma Sistemleri"
+    "Hukukun temel kavram ve ilkeleri",
+    "Hukukun dalları",
+    "Hukukun kaynakları",
+    "İş hukukunun özellikleri, bireysel iş hukuku, toplu iş hukuku",
+    "İş hukukunun temel kavramları (işçi, işveren, işveren vekili)",
+    "İşyeri, İş Kanunu’nun uygulama alanı, stajyer",
+    "İşverenin borçları",
+    "İş sağlığı ve güvenliği",
+    "İş sağlığı ve güvenliği (2)",
+    "Ücret",
+    "İşçinin borçları",
+    "Esnek çalışma biçimleri",
+    "İş sözleşmesinin sona ermesi ve iş güvencesi",
+    "Kıdem tazminatı"
    ],
-   "kod": "INS4202"
+   "kod": "INS4201"
   }
  ]
 }

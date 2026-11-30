@@ -1,6 +1,6 @@
 {
  "bolum": "gida-muhendisligi",
- "okulSayisi": 27,
+ "okulSayisi": 31,
  "kaynaklar": [
   {
    "universite": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
@@ -53,14 +53,29 @@
    "kaynak": "https://obs.okan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=212001"
   },
   {
+   "universite": "Kafkas Üniversitesi",
+   "program": "Gıda Mühendisliği",
+   "kaynak": "https://obs.kafkas.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1078"
+  },
+  {
    "universite": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "program": "Gıda Mühendisliği",
    "kaynak": "https://obs.ksu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1710"
   },
   {
+   "universite": "Karamanoğlu Mehmetbey Üniversitesi",
+   "program": "GIDA MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.kmu.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=12325"
+  },
+  {
    "universite": "Mersin Üniversitesi",
    "program": "GIDA MÜHENDİSLİĞİ",
    "kaynak": "https://obs.mersin.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=312"
+  },
+  {
+   "universite": "Necmettin Erbakan Üniversitesi",
+   "program": "GIDA MÜHENDİSLİĞİ",
+   "kaynak": "https://obs.erbakan.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=305000608"
   },
   {
    "universite": "Siirt Üniversitesi",
@@ -128,6 +143,11 @@
    "kaynak": "https://ubys.omu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
   },
   {
+   "universite": "Uşak Üniversitesi",
+   "program": "Gıda Mühendisliği",
+   "kaynak": "https://obs.usak.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1745"
+  },
+  {
    "universite": "Yıldız Teknik Üniversitesi",
    "program": "Gıda Mühendisliği",
    "kaynak": "https://obs.yildiz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=39"
@@ -141,38 +161,38 @@
  "dersler": [
   {
    "ortak": "turk-dili-1",
-   "okul": 23
+   "okul": 27
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 22
+   "okul": 26
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 22
+   "okul": 26
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 21
+   "okul": 25
   },
   {
    "ortak": "matematik-1",
-   "okul": 19
+   "okul": 23
   },
   {
    "ortak": "matematik-2",
-   "okul": 19
+   "okul": 23
   },
   {
    "ortak": "fizik-1",
-   "okul": 16
+   "okul": 20
   },
   {
    "id": "gida-muhendisligi-genel-kimya-1",
    "ad": "Genel Kimya I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 24,
+   "okul": 28,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Kimyaya giriş",
@@ -197,7 +217,7 @@
    "ad": "Gıda Mühendisliğine Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 21,
+   "okul": 23,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Gıda - Besin İlişkisi",
@@ -222,7 +242,7 @@
    "ad": "Biyoloji",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 12,
+   "okul": 14,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Canlı kavramı",
@@ -297,7 +317,7 @@
    "ad": "Genel Biyoloji",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Hücrenin tanımı",
@@ -318,36 +338,11 @@
    "kod": "GDM1106"
   },
   {
-   "id": "gida-muhendisligi-genel-matematik-1",
-   "ad": "Genel Matematik I",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Belirsiz integral kavramı ve uygulamaları",
-    "İntegral alma yöntemleri ve uygulamaları",
-    "Belirli integral kavramı ve uygulamaları",
-    "İntegrallerin türevi ve ortalama değer teoremleri",
-    "Alan hesabı, iki eğri arasında kalan alanın hesabı",
-    "Hacim hesabı, eğri uzunluğu hesabı",
-    "Dönel yüzeylerin alanı, moment ve ağırlık merkezi, bazı limitlerin integral yardımıyla hesabı",
-    "Genelleştirilmiş integraller ve uygulamaları",
-    "Diziler, dizilerin yakınsaklığı Newton yöntemi",
-    "Seriler, pozitif terimli seriler için yakınsaklık testleri",
-    "Alterne seriler, mutlak ve şartlı yakınsaklık",
-    "Kuvvet serileri, Taylor serileri, Fourier serileri",
-    "Çok değişkenli fonksiyonlar, kısmi türevler",
-    "Çok katlı integraller"
-   ],
-   "kod": "GDM1107"
-  },
-  {
    "id": "gida-muhendisligi-organik-kimya",
    "ad": "Organik Kimya",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 23,
+   "okul": 26,
    "zorunluOrani": 0.96,
    "konuBasliklari": [
     "Bağlar ve Moleküler Yapılar",
@@ -368,78 +363,77 @@
    "kod": "GDM1201"
   },
   {
-   "id": "gida-muhendisligi-analitik-kimya",
-   "ad": "Analitik Kimya",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 22,
-   "zorunluOrani": 0.95,
-   "konuBasliklari": [
-    "Analitik Kimyaya Giriş ve Gıda Mühendisliğindeki Yeri",
-    "Analitik Ölçüm Araçları ve Yöntem Performans Kriterleri",
-    "Analitik Kimyada Stokiyometri ve Hesaplamalar",
-    "Kimyasal Analizlerde Hatalar, Doğruluk, Kesinlik ve Veri Güvenilirliği",
-    "Örnekleme, Standardizasyon ve Kalibrasyon İlkeleri",
-    "Sulu Çözeltiler ve Tampon Sistemler",
-    "Kimyasal Denge ve Analitik Ölçümlerde Önemi",
-    "Volumetrik Analizin Temel Prensipleri",
-    "Asit–Baz Titrasyonları ve Gıda Sistemlerindeki Uygulamaları",
-    "Zayıf ve Kuvvetli Asit–Baz Sistemleri ve Titrasyon Davranışı",
-    "Gravimetrik Analiz: Temel İlkeler ve Pratik Sınırlılıklar",
-    "Çöktürme Titrasyonları",
-    "Elektrokimyasal Analiz Yöntemlerine Giriş",
-    "Potansiyometri"
-   ],
-   "kod": "GDM1202"
-  },
-  {
    "id": "gida-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 13,
+   "okul": 17,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Elektrik yükü ve elektrik alan",
-    "Elektrik alan",
+    "Elektrik alanları",
     "Gauss yasası",
-    "Elektriksel potansiyel",
-    "Elektriksel potansiyel II",
+    "Elektriksel potansiyel - I",
+    "Elektriksel potansiyel - II",
     "Sığa ve dielektrikler",
     "Akım ve direnç",
     "Doğru akım devreleri",
-    "Doğru akım devreleri II",
     "Manyetik alanlar",
-    "Manyetik kuvvet",
-    "Manyetik alan kaynakları",
-    "Manyetik alan kaynakları II",
-    "Amper kanunu ve uygulaması",
-    "Son Sınav"
+    "Faraday kanunu",
+    "İndüktans",
+    "Alternatif akım devreleri",
+    "Elektromanyetik dalgalar - I",
+    "Elektromanyetik dalgalar - II",
+    "Genel tekrar"
    ],
-   "kod": "GDM1203"
+   "kod": "GDM1202"
   },
   {
    "id": "gida-muhendisligi-teknik-resim",
    "ad": "Teknik Resim",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 9,
+   "okul": 11,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Teknik resim temel kuralları ve temel çizim kavramları",
-    "Teknik resim çizim araç ve gereçlerinin tanıtılması",
-    "Teknik resim okuma uygulamaları",
-    "Teknik resim çizgi çeşitleri ve temel teknik resim kurallarına uygun çizgi çizme, geometrik çizimler",
-    "İzdüşümler ve görünüş çıkarma",
-    "Ölçülendirme ve ölçülendirme kuralları",
-    "Kesitler, kesit alma kuralları, kesit düzlemi tayini, kesit çeşitleri",
-    "Bilgisayar destekli tasarım kavramları",
-    "Bilgisayar çizim programına giriş",
-    "Bilgisayar çizim programında çizim oluşturma komutları",
-    "Bilgisayar çizim programında yapılan çizimlerin düzenlenmesi",
-    "Bilgisayar çizim programında antet oluşturma ve ölçülendirme",
-    "Bilgisayar çizim programında imalat parçalarının veya makine elemanlarının görünüşünü çıkarma",
-    "Bilgisayar çizim programında kesit alma"
+    "Teknik resme giriş: çizim araçları, standartlar ve çizgi çeşitleri",
+    "Elle geometrik çizimler, ölçek ve temel ölçülendirme",
+    "Dik izdüşüm ve ön–üst–yan görünüş ilkeleri",
+    "Elle üç görünüş çıkarma uygulamaları",
+    "Eksik görünüş tamamlama ve izometrik perspektif",
+    "Elle tam ve yarım kesit alma",
+    "Elle kademeli kesit ve bütünleşik çizim uygulaması",
+    "AutoCAD arayüzü, koordinat sistemi ve temel 2D komutları",
+    "AutoCAD 2D çizim: çizgi, çember, yay, çoklu çizgi",
+    "AutoCAD 2D düzenleme: taşı, kopyala, döndür, buda, uzat",
+    "Nesne yakalama, katmanlar ve çizgi özellikleri",
+    "AutoCAD ile 2D üç görünüş oluşturma ve ölçülendirme",
+    "AutoCAD ile 2D kesitler, tarama ve teknik çizim bütünlüğü",
+    "AutoCAD pafta düzeni, antet, ölçekli çıktı ve 2D çizim uygulaması"
+   ],
+   "kod": "GDM1203"
+  },
+  {
+   "id": "gida-muhendisligi-bilgisayar-programlama",
+   "ad": "Bilgisayar Programlama",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 9,
+   "zorunluOrani": 0.89,
+   "konuBasliklari": [
+    "Bilgisayar, program ve temel konular, algoritma kavramına giriş",
+    "Değişkenler ve Veri Tipleri",
+    "Operatörler, İfadeler ve Koşul Yapısı",
+    "Döngüler",
+    "Algoritma ile problem çözme, Problem çözümleri1 (algoritma yazma)",
+    "Problem çözümleri2 (algoritma yazma)",
+    "Akış Diyagramı nedir, tanımlar, ifadelere ait şekiller",
+    "Problemlere ait akış diyagramı çözümleri",
+    "Problemlere ait akış diyagramı çözümleri2",
+    "Python programlamaya giriş, kodlama ortamı, kod yazım kuralları",
+    "Python - veri tipleri, değişkenler, yazdırma fonksiyonu",
+    "Python - Karar yapısı, Döngüler",
+    "Python - Döngüler, örnek problemler",
+    "Python - Örnek soru çözümleri"
    ],
    "kod": "GDM1204"
   },
@@ -469,31 +463,6 @@
    "kod": "GDM1205"
   },
   {
-   "id": "gida-muhendisligi-bilgisayar-programlama",
-   "ad": "Bilgisayar Programlama",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 7,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Bilgisayar, program ve temel konular, algoritma kavramına giriş",
-    "Değişkenler ve Veri Tipleri",
-    "Operatörler, İfadeler ve Koşul Yapısı",
-    "Döngüler",
-    "Algoritma ile problem çözme, Problem çözümleri1 (algoritma yazma)",
-    "Problem çözümleri2 (algoritma yazma)",
-    "Akış Diyagramı nedir, tanımlar, ifadelere ait şekiller",
-    "Problemlere ait akış diyagramı çözümleri",
-    "Problemlere ait akış diyagramı çözümleri2",
-    "Python programlamaya giriş, kodlama ortamı, kod yazım kuralları",
-    "Python - veri tipleri, değişkenler, yazdırma fonksiyonu",
-    "Python - Karar yapısı, Döngüler",
-    "Python - Döngüler, örnek problemler",
-    "Python - Örnek soru çözümleri"
-   ],
-   "kod": "GDM1206"
-  },
-  {
    "id": "gida-muhendisligi-genel-fizik-2",
    "ad": "Genel Fizik II",
    "sinif": 1,
@@ -516,105 +485,30 @@
     "Alternatif Akım Devreleri",
     "Maxwell Denklemleri, Elektromanyetik Dalgalar"
    ],
-   "kod": "GDM1207"
+   "kod": "GDM1206"
   },
   {
-   "id": "gida-muhendisligi-bilgisayar-destekli-teknik-resim",
-   "ad": "Bilgisayar Destekli Teknik Resim",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Teknik Resim, Çizim Ekipmanları",
-    "AutoCAD Programına Giriş – Arayüz ve Temel Komutlar",
-    "Temel Görünüşlerin Çıkarılması – İz düşüm Metodu",
-    "Yardımcı Görünüşler – Özel Görünüşler",
-    "Kesit Görünüşler",
-    "Üç Boyutlu Geometrilerin Görünüşlerinin Çıkarılması",
-    "Ölçülendirme",
-    "SolidWorks Programına Giriş - Arayüz ve Temel Komutlar",
-    "Katı Modelleme Teknikleri - 1",
-    "Katı Modelleme Teknikleri - 2",
-    "Katı Modelleme Teknikleri - 3",
-    "Temel Görünüşlerin Çıkarılması",
-    "İmalat Resimlerinin Çıkarılması",
-    "Üç Görünüşten Perspektif Resimlerin Çıkarılması"
-   ],
-   "kod": "GDM1208"
-  },
-  {
-   "id": "gida-muhendisligi-bilgisayar-destekli-teknik-cizim",
-   "ad": "Bilgisayar Destekli Teknik Çizim",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Teknik resim ve CAD'e giriş",
-    "CAD ortamında çizim prensipleri",
-    "CAD ile temel çizim-Basit geometrik çizim- Ölçülendirme",
-    "CAD ortamında temel çizim-İleri geometrik çizimler",
-    "CAD ortamında görünüş çıkarma",
-    "CAD ortamında üç görünüş çizimi",
-    "CAD ortamında üç görünüş çizimi",
-    "CAD ortamında Kesit alma",
-    "CAD ortamında Kesit alma",
-    "CAD ortamında Kesit alma",
-    "CAD ortamında uygulamalar",
-    "CAD ortamında uygulamalar",
-    "CAD ortamında uygulamalar",
-    "CAD ortamında uygulamalar"
-   ],
-   "kod": "GDM1209"
-  },
-  {
-   "id": "gida-muhendisligi-genel-matematik-2",
-   "ad": "Genel Matematik II",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Belirsiz integral kavramı ve uygulamaları",
-    "İntegral alma yöntemleri ve uygulamaları",
-    "Belirli integral kavramı ve uygulamaları",
-    "İntegrallerin türevi ve ortalama değer teoremleri",
-    "Alan hesabı, iki eğri arasında kalan alanın hesabı",
-    "Hacim hesabı, eğri uzunluğu hesabı",
-    "Dönel yüzeylerin alanı, moment ve ağırlık merkezi, bazı limitlerin integral yardımıyla hesabı",
-    "Genelleştirilmiş integraller ve uygulamaları",
-    "Diziler, dizilerin yakınsaklığı Newton yöntemi",
-    "Seriler, pozitif terimli seriler için yakınsaklık testleri",
-    "Alterne seriler, mutlak ve şartlı yakınsaklık",
-    "Kuvvet serileri, Taylor serileri, Fourier serileri",
-    "Çok değişkenli fonksiyonlar, kısmi türevler",
-    "Çok katlı integraller"
-   ],
-   "kod": "GDM1210"
-  },
-  {
-   "id": "gida-muhendisligi-gida-kimyasi-1",
-   "ad": "Gıda Kimyası I",
+   "id": "gida-muhendisligi-analitik-kimya",
+   "ad": "Analitik Kimya",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 21,
-   "zorunluOrani": 1.0,
+   "okul": 26,
+   "zorunluOrani": 0.96,
    "konuBasliklari": [
-    "Gıda Bileşenleri, su ve su aktivitesi",
-    "Şekerlerin Sınıflandırılmaları ve konfigürasyonları",
-    "Mono, oligo ve polisakkaritler",
-    "Maillard tepkimesi, enzimatik esmerlesme",
-    "Amino asitlerin yapıları ve özellikleri",
-    "Proteinlerin yapıları ve özellikleri",
-    "Gıda bileşenlerinin fonksiyonel özellikleri",
-    "Lipitlerin sınıflandırılması ve kimyasal bileşimi, lipit hidrolizi ve oksidasyonu",
-    "Enzimler, doğal toksik maddeler ve kontaminantlar",
-    "Vitaminler, mineraller ve eser elementler",
-    "Vitamin kayıpları, pigmentlerin parçalanması",
-    "Fenolik bileşikler ve doğal renk maddeleri, doğal olarak gıdalarda bulunan lezzet maddeleri",
-    "Gıda katkı maddelerinin genel özellikleri",
-    "Genel Değerlendirme"
+    "Analitik Kimyaya Giriş ve Gıda Mühendisliğindeki Yeri",
+    "Analitik Ölçüm Araçları ve Yöntem Performans Kriterleri",
+    "Analitik Kimyada Stokiyometri ve Hesaplamalar",
+    "Kimyasal Analizlerde Hatalar, Doğruluk, Kesinlik ve Veri Güvenilirliği",
+    "Örnekleme, Standardizasyon ve Kalibrasyon İlkeleri",
+    "Sulu Çözeltiler ve Tampon Sistemler",
+    "Kimyasal Denge ve Analitik Ölçümlerde Önemi",
+    "Volumetrik Analizin Temel Prensipleri",
+    "Asit–Baz Titrasyonları ve Gıda Sistemlerindeki Uygulamaları",
+    "Zayıf ve Kuvvetli Asit–Baz Sistemleri ve Titrasyon Davranışı",
+    "Gravimetrik Analiz: Temel İlkeler ve Pratik Sınırlılıklar",
+    "Çöktürme Titrasyonları",
+    "Elektrokimyasal Analiz Yöntemlerine Giriş",
+    "Potansiyometri"
    ],
    "kod": "GDM2101"
   },
@@ -623,7 +517,7 @@
    "ad": "Genel Mikrobiyoloji",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 20,
+   "okul": 24,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Derse giriş",
@@ -644,35 +538,61 @@
    "kod": "GDM2102"
   },
   {
+   "id": "gida-muhendisligi-gida-kimyasi-1",
+   "ad": "Gıda Kimyası",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 23,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Gıda Bileşenleri, su ve su aktivitesi",
+    "Şekerlerin Sınıflandırılmaları ve konfigürasyonları",
+    "Mono, oligo ve polisakkaritler",
+    "Maillard tepkimesi, enzimatik esmerlesme",
+    "Amino asitlerin yapıları ve özellikleri",
+    "Proteinlerin yapıları ve özellikleri",
+    "Gıda bileşenlerinin fonksiyonel özellikleri",
+    "Lipitlerin sınıflandırılması ve kimyasal bileşimi, lipit hidrolizi ve oksidasyonu",
+    "Enzimler, doğal toksik maddeler ve kontaminantlar",
+    "Vitaminler, mineraller ve eser elementler",
+    "Vitamin kayıpları, pigmentlerin parçalanması",
+    "Fenolik bileşikler ve doğal renk maddeleri, doğal olarak gıdalarda bulunan lezzet maddeleri",
+    "Gıda katkı maddelerinin genel özellikleri",
+    "Genel Değerlendirme"
+   ],
+   "kod": "GDM2103"
+  },
+  {
    "id": "gida-muhendisligi-kutle-ve-enerji-denklikleri",
    "ad": "Kütle ve Enerji Denklikleri",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 19,
+   "okul": 22,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Ders İzlencesi, Kütleve Enerji Denklikleri Hakkında Bilgi, Dersin Gıda Mühendisliği Açısından Önemi",
-    "Ölçüler, birimler, temel kavramlar, hesaplamalarda interpolasyon kavramı",
-    "Konsantrasyon-kompozisyon Kavramı; Örnek Çözümlemeler",
-    "Devamlı-sürekli sistemler, Yarı devamlı-yarı kesikli sistemler, Kesikli sistemler , Çözümleme",
-    "İleri Geri Beslemeli sistemler, Çözümleme",
-    "Kimyasal Reaksiyonlarda kütle denkliği",
-    "Gaz Buhar İlişkileri",
-    "Rutubet Kavramı, Kuturma /Nemlendirme kavramları",
-    "Kurutma Hesapları",
-    "Enerji Denklikleri: temel kavramlar",
-    "Özgül ısısı ve entalpi tabloları",
-    "Faz Değişimi Söz Konusu Olmayan Durumlarda Entalpi Değişimi ve çözümlemeler",
-    "Faz Değişimi Söz Konusu Olan Durumlarda Entalpi Değişimi ve çözümlemeler"
+    "Birimler ve dönüşümleri",
+    "Kütle denkliğinde problem çözme tekniği, blok diagramların oluşturulması",
+    "Maddenin korunum prensibi, kararsız halde reaksiyonlu açık sistemler, kararsız halde fiziksel açık sistemler",
+    "Kütle Denkliklerinin Oluşturulması ve Çözümlemeler",
+    "Bileşen Denklikleri",
+    "Bağlı Bileşen Denklikleri",
+    "Kararlı Halde Bileşenlerin Oluşumu ve/veya Tüketiminin Gerçekleştiği Açık Sistemler",
+    "Recycle, By-Pass ve Silinimli Sistemler İçin Kütle denklikleri",
+    "Enerji Denkliği, Temel Prensipler, Entalpi, Spesifik Isı",
+    "Isı Denkliklerinin Oluşturulması ve Çözümlemeler",
+    "Kütle ve Enerji Denkliklerinin Endüstriyel Uygulama Alanları, ısı değiştiriciler",
+    "Evaporasyon",
+    "Psikrometri",
+    "Kurutma"
    ],
-   "kod": "GDM2103"
+   "kod": "GDM2104"
   },
   {
    "id": "gida-muhendisligi-diferansiyel-denklemler",
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 16,
+   "okul": 18,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İntegral eğrileri",
@@ -690,14 +610,14 @@
     "Diferansiyel denklem sistemleri",
     "Nonlineer ve kısmî diferansiyel denklemlere giriş"
    ],
-   "kod": "GDM2104"
+   "kod": "GDM2105"
   },
   {
    "id": "gida-muhendisligi-istatistik",
    "ad": "İstatistik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 10,
+   "okul": 11,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "İstatistiğe Giriş",
@@ -715,14 +635,14 @@
     "Parametrik Olmayan İstatistik Testleri",
     "Gıda Mühendisliğinde İstatistiksel Uygulamalar"
    ],
-   "kod": "GDM2105"
+   "kod": "GDM2106"
   },
   {
    "id": "gida-muhendisligi-muhendislik-matematigi",
    "ad": "Mühendislik Matematiği",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 7,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Matris cebiri I",
@@ -740,14 +660,14 @@
     "Özel fonksiyonlar I",
     "Özel fonksiyonlar II"
    ],
-   "kod": "GDM2106"
+   "kod": "GDM2107"
   },
   {
    "id": "gida-muhendisligi-muhendislik-termodinamigi",
    "ad": "Mühendislik Termodinamiği",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 5,
+   "okul": 6,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Temel Termodinamik Tanımlar",
@@ -765,14 +685,14 @@
     "Isı pompaları",
     "Genel tekrar"
    ],
-   "kod": "GDM2107"
+   "kod": "GDM2108"
   },
   {
    "id": "gida-muhendisligi-gida-mikrobiyolojisi-1",
    "ad": "Gıda Mikrobiyolojisi I",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 24,
+   "okul": 28,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Gıda mikrobiyolojisinin gelişimi",
@@ -797,7 +717,7 @@
    "ad": "Akışkanlar Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 23,
+   "okul": 27,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Ders izlencesi, Dersin gıda Mühendisliği için önemi,Temel kavramlar ve birim sistemleri",
@@ -822,8 +742,8 @@
    "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 18,
-   "zorunluOrani": 0.89,
+   "okul": 21,
+   "zorunluOrani": 0.9,
    "konuBasliklari": [
     "İş Sağlığı ve Güvenliğine Giriş ve İlgili Mevzuatlar",
     "Tehlike, Risk kavramları ve Risk değerlendirilmesi",
@@ -847,23 +767,23 @@
    "ad": "Termodinamik",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 17,
+   "okul": 20,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Termodinamiğin temel kavramları, birim sistemleri, özgül oylum, basınç, sıcaklık",
-    "Saf madde, saf maddenin halleri, PVT diyagramları, hal denklemleri",
-    "Düşünsel gaz, düşünsel gaz için durum denklemlerl, Sıkıştırabilirlik diyagramları",
-    "İş ve ısı, hareketli sınırda iş, özgül ve molar büyüklükler",
-    "Özgül ısı ve özellik denklemleri",
-    "Özellik denklemleri, evre geçişleri",
-    "Termodinamiğin İkinci Yasası, tersinir işlem, tersinmez işlem, Carnot döngüsü",
-    "Clausius Eşitsizliği, Entropi ve matematiksel ifadesi",
-    "Gerçek gazın entropi değişimleri",
-    "Reynolds aktarım kuramı, Termodinamiğin birinci ve ikinci yasalarının açık ve kapalı sistemlere uygulanması",
-    "Açık sistemlerin analizi, sürekli akış ve açık sistemler",
-    "Entropi kavramı, Termodinamiğin İkinci Yasası",
-    "Soğutma döngüsü, buharlaştırma-sıkıştırma döngüleri ve soğutucu akışkanlar",
-    "Soğutma döngüsü, buharlaştırma-sıkıştırma döngüleri ve soğutucu akışkanlar (devam)"
+    "Maddenin temel özellikleri",
+    "Gazların empirik özellikleri",
+    "Properties of real gases",
+    "Sıvı ve katıların bazı özellikleri",
+    "Isı, iş, iç enerji ve entalpi",
+    "Kapalı ve açık sistemler",
+    "Termodinamiğin sıfırıncı ve birinci yasası",
+    "Termodinamiğin ikinci yasası ve entropi",
+    "Entropi değişiminin hesaplanması",
+    "Termodinamiğin üçüncü yasası ve termodinamik çevrimler",
+    "Saf maddelerde denge",
+    "Kimyasal reaksiyonlarda denge",
+    "Buhar/sıvı dengesi",
+    "Isıl etkiler"
    ],
    "kod": "GDM2204"
   },
@@ -872,8 +792,8 @@
    "ad": "Gıda Biyokimyası",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 14,
-   "zorunluOrani": 0.93,
+   "okul": 16,
+   "zorunluOrani": 0.94,
    "konuBasliklari": [
     "Gıda biyokimyasına giriş",
     "Temel Kavramlar, Tanımlar ve etimoloji",
@@ -893,37 +813,12 @@
    "kod": "GDM2205"
   },
   {
-   "id": "gida-muhendisligi-is-sagligi-ve-guvenligi-2",
-   "ad": "İş Sağlığı ve Güvenliği II",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 13,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İş Kazaları ve Araştırma Teknikleri",
-    "Meslek Hastalıkları ve Korunma Prensipleri",
-    "Hijyen",
-    "Laboratuvar Çalışmalarında Güvenlik",
-    "Yüksekte Çalışma ve Güvelik",
-    "Elektrik Tehlikeleri",
-    "Yangın ve Yangından Korunma",
-    "Acil Durum, Tahliye ve Kurtarma",
-    "İlk Yardım",
-    "İş Ekipmanlarının Güvenli Kullanımı",
-    "ALANA ÖZGÜ İSG KONULARI (Basınçlı Kaplar)",
-    "ALANA ÖZGÜ İSG KONULARI (Kaldırma araçları)",
-    "ALANA ÖZGÜ İSG KONULARI (Metal ve Kaynak İşleri)",
-    "ALANA ÖZGÜ İSG KONULARI (Ekranlı Sistemlerle Çalışma)"
-   ],
-   "kod": "GDM2206"
-  },
-  {
    "id": "gida-muhendisligi-malzeme-bilimi",
    "ad": "Malzeme Bilgisi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.5,
+   "okul": 8,
+   "zorunluOrani": 0.38,
    "konuBasliklari": [
     "Gıda Mühendisliğinde Malzeme Bilimine Giriş",
     "Atomik Yapı ve Bağ Türleri",
@@ -940,39 +835,39 @@
     "Gelecek Trendler I",
     "Gelecek Trendler II"
    ],
-   "kod": "GDM2207"
+   "kod": "GDM2206"
   },
   {
    "id": "gida-muhendisligi-fizikokimya",
    "ad": "Fizikokimya",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 6,
+   "okul": 8,
    "zorunluOrani": 0.5,
    "konuBasliklari": [
-    "Fiziksel kimyanın amacı ve kapsamı, ideal gazlar",
-    "Gerçek Gazlara Giriş",
-    "Gerçek Gazlar ve Eşitlikleri",
-    "Sistem ve hal değişkenleri",
-    "Hal denklemleri ve özellikleri",
-    "Termodinamiğin 1. yasası",
-    "Termodinamiğin sıfırıncı ve birinci yasalarının fiziksel proseslere uygulanması",
-    "Termodinamiğin ikinci yasası adyabatik sistemler,tersiniz tersinmez sistemler",
-    "Termodinamiğin ikinci yasasının açık ve kapalı sistemlere uygulanması",
-    "Carnot çevrimi ve uygulamaları",
-    "Termodinamiğin üçüncü yasası, Gibbs ve Helmholtz serbest enerjileri",
-    "Termodinamiğin üçüncü yasalarının fiziksel proseslere uygulanması",
-    "Problem çözümleri-1",
-    "Problem çözümleri-2"
+    "Maddenin temel özellikleri",
+    "Gazların empirik özellikleri",
+    "Properties of real gases",
+    "Sıvı ve katıların bazı özellikleri",
+    "Isı, iş, iç enerji ve entalpi",
+    "Kapalı ve açık sistemler",
+    "Termodinamiğin sıfırıncı ve birinci yasası",
+    "Isıl etkiler",
+    "Termodinamiğin ikinci yasası ve entropi",
+    "Entropi değişiminin hesaplanması",
+    "Termodinamiğin üçüncü yasası ve termodinamik çevrimler",
+    "Saf maddelerde denge",
+    "Kimyasal reaksiyonlarda denge",
+    "Buhar/sıvı dengesi"
    ],
-   "kod": "GDM2208"
+   "kod": "GDM2207"
   },
   {
    "id": "gida-muhendisligi-enstrumental-gida-analizleri",
    "ad": "Enstrümental Gıda Analizleri",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 5,
+   "okul": 6,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Dersin Gerekçesi ve Önemi-Dersin Kural ve gerekleri",
@@ -990,65 +885,40 @@
     "Yüksek Basınç Sıvı Kromatografisi kolon ve dedektör sistemleri",
     "Kalitatif ve kantitatif analiz uygulama örnekleri"
    ],
-   "kod": "GDM2209"
-  },
-  {
-   "id": "gida-muhendisligi-gida-kimyasi-2",
-   "ad": "Gıda Kimyası II",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Lipidler, tanımı, sınıflandırılması",
-    "Gliserol ve yağ asitlerinin genel özellikleri, yağların kimyasal yapıları ve erime noktaları arasındaki ilişki",
-    "Lipidler; lipidlerin oksidasyon mekanizması",
-    "Türev lipidler, fonksiyonları ve özellikleri",
-    "Mineral maddeler; vitaminler; yağda çözünen vitaminler",
-    "Enzimler; enzim immobilizasyonu, mikroenkapsülasyon tekniği, enzimler ile gıda bozulmaları ilişkisi",
-    "Enzimlerin kataliz mekanizması, gıda sanayiinde en çok kullanılan enzimler",
-    "Fenolik bileşikler ve doğal renk maddeleri",
-    "Gıda kontaminantları",
-    "PCB ler ve Polisiklik Aromatik Hidrokarbonlar, Gıdalarda Pişirme sırasında oluşan toksik bileşikler",
-    "Aroma bileşenleri",
-    "Diğer gıda bileşenleri ile interaksiyon",
-    "Fenolik bileşikler",
-    "Genel değerlendirme"
-   ],
-   "kod": "GDM2210"
+   "kod": "GDM2208"
   },
   {
    "id": "gida-muhendisligi-enstrumental-analiz",
    "ad": "Enstrümental Analiz",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 4,
+   "okul": 5,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Enstrümantal analize giriş, analiz yöntemlerinin sınıflandırılması ve yöntem seçim kriterleri",
-    "Spektroskopik yöntemlere, Lambert-Beer yasası ve uygulamaları",
-    "Moleküller Spektroskopi, UV/VIS Spektrofotometre ve uygulamaları, Infrared Spektroskopiye giris, NIR",
-    "Atomik Absorpsiyon Spektroskopi, Alevli AAS-Grafit Fırınlı AAS ve uygulamaları",
-    "ICP-MS ve uygulamaları, Atomik spektroskopik yöntemlerin kullanıldığı gıda analizleri ve yöntemlerin",
-    "Kromatografik yöntemlerin dayandığı temel ilkeler TLC, Kolon Kromatografisi ve uygulamaları",
-    "HPLC ve HPLC türleri, IC ve uygulamaları, Laboratuar",
-    "LC-MS/MS ve uygulamaları",
-    "GC, GC-MS ve uygulamaları",
-    "Elektrokimyasal yöntemlerin dayandığı temel ilkeler",
-    "Elektroforez, Kapiler elektroforez ve uygulamaları",
-    "Termal Gravimetrik yöntemlerin dayandığı temel ilkeler TGA, DSC ve DTA ve uygulamaları",
-    "İleri Spektokopik-Kromatografik Cihazların Kombinasyonu Taramalı Elektron Mikroskopu",
-    "Konu Tekrarı"
+    "Giriş ve temel kavramlar",
+    "Spektroskopinin temelleri",
+    "Elektromanyetik ışıma, Optik sitemler ve bileşenleri",
+    "Spektroskopik yöntemler: Atomik ve moleküler absorpsiyon ve emisyon, UV-Görünür Bölge Spektrofotometri",
+    "Floresan spektrofotometre ve Kızılötesi Spektroskopisi",
+    "Raman spektroskopi ve Kütle spektrometri",
+    "Kromatografiye giriş",
+    "Kromatografi teorisi ve kromatografik teknikler",
+    "Sıvı kromatografi",
+    "Gaz kromatografi",
+    "Elektroforez teorisi, SDS-PAGE",
+    "Kapiler Elektroforez, İzoelektrik odaklanma, iki boyutlu jel elektroforezi",
+    "Termal analizler: DSC, TGA",
+    "Tekstürel ve reolojik analizler"
    ],
-   "kod": "GDM2211"
+   "kod": "GDM2209"
   },
   {
    "id": "gida-muhendisligi-isi-ve-kutle-transferi",
    "ad": "Isı ve Kütle Aktarımı",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 13,
-   "zorunluOrani": 0.92,
+   "okul": 17,
+   "zorunluOrani": 0.94,
    "konuBasliklari": [
     "Ders İzlencesi, Isı ve Kütle Aktarımı Kavramı, Dersin Gıda Mühendisliği açısından Önemi",
     "Isı Aktarım Mekanizmalarına Genel Bakış",
@@ -1063,42 +933,17 @@
     "Işınım ile Isı aktarımı",
     "Kütle aktarımınin temeli ve gıda sektöründeki önemi",
     "Kütle Aktarım temel mekanizmaları",
-    "Katı Sıvı ve Gazlarda Difüzyon, Fick Yasası"
+    "Katı Sıvı ve Gazlarda Düfüzyon, Fick Yasası"
    ],
    "kod": "GDM3101"
-  },
-  {
-   "id": "gida-muhendisligi-reaksiyon-kinetigi",
-   "ad": "Reaksiyon Kinetiği",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 13,
-   "zorunluOrani": 0.62,
-   "konuBasliklari": [
-    "Lineer regresyon analizi ve reaksiyon kinetiğinin tanımlanması",
-    "Kimyasal reaksiyon hızı ve reaksiyon dereceleri - I",
-    "Kimyasal reaksiyon hızı ve reaksiyon dereceleri - II",
-    "Reaksiyonların kinetik parametrelerin hesaplanması - I",
-    "Reaksiyonların kinetik parametrelerin hesaplanması - II",
-    "Yarı ömür süresi",
-    "Reaksiyonlar üzerine sıcaklığın etkisi, Arrhenius eşitliği, aktivasyon enerjisi - I",
-    "Reaksiyonlar üzerine sıcaklığın etkisi, Arrhenius eşitliği, aktivasyon enerjisi - II",
-    "Reaksiyon kinetiğinde D, z ve Q10 değerlerinin hesaplanması - I",
-    "Reaksiyon kinetiğinde D, z ve Q10 değerlerinin hesaplanması - II",
-    "Raf ömrü ve reaksiyon kinetiği",
-    "Mikroorganizma çoğalma ve ölüm kinetiği - I",
-    "Mikroorganizma çoğalma ve ölüm kinetiği - II",
-    "Enzim kinetiği"
-   ],
-   "kod": "GDM3102"
   },
   {
    "id": "gida-muhendisligi-gida-biyoteknolojisi",
    "ad": "Gıda Biyoteknolojisi",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 12,
-   "zorunluOrani": 0.58,
+   "okul": 16,
+   "zorunluOrani": 0.56,
    "konuBasliklari": [
     "Biyoteknolojiye giriş",
     "Biyoteknolojinin uygulama alanları ve elde edilen ürünler",
@@ -1115,30 +960,55 @@
     "Sekonder metabolitlerin üretimi",
     "Biyotransformasyonlar"
    ],
+   "kod": "GDM3102"
+  },
+  {
+   "id": "gida-muhendisligi-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 16,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş Kazaları ve Araştırma Teknikleri",
+    "Meslek Hastalıkları ve Korunma Prensipleri",
+    "Hijyen",
+    "Laboratuvar Çalışmalarında Güvenlik",
+    "Yüksekte Çalışma ve Güvelik",
+    "Elektrik Tehlikeleri",
+    "Yangın ve Yangından Korunma",
+    "Acil Durum, Tahliye ve Kurtarma",
+    "İlk Yardım",
+    "İş Ekipmanlarının Güvenli Kullanımı",
+    "ALANA ÖZGÜ İSG KONULARI (Basınçlı Kaplar)",
+    "ALANA ÖZGÜ İSG KONULARI (Kaldırma araçları)",
+    "ALANA ÖZGÜ İSG KONULARI (Metal ve Kaynak İşleri)",
+    "ALANA ÖZGÜ İSG KONULARI (Ekranlı Sistemlerle Çalışma)"
+   ],
    "kod": "GDM3103"
   },
   {
-   "id": "gida-muhendisligi-gida-ambalajlama",
-   "ad": "Gıda Ambalajlama",
+   "id": "gida-muhendisligi-reaksiyon-kinetigi",
+   "ad": "Reaksiyon Kinetiği",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.67,
+   "okul": 14,
+   "zorunluOrani": 0.64,
    "konuBasliklari": [
-    "Gıda paketlemesine giriş",
-    "Paketlemenin temelleri",
-    "Paketlemenin fonksiyonları",
-    "Paketleme materyalleri ve bileşenleri",
-    "Katı ve esnek paketleme",
-    "Paketleme tasarımı ve geliştirmesi",
-    "Gıda endüstrisinde paketleme",
-    "Farklı konteynırlarda paketleme",
-    "Tahılların paketlenmesi",
-    "Et ve et ürünlerinin paketlenmesi",
-    "Süt ürünlerinin paketlenemesi",
-    "Meyve ve sebzelerin paketlenmesi",
-    "Paketleme materyalinin sterilizasyonu",
-    "Paketlenmiş ürünlerin raf ömürleri"
+    "Lineer regresyon analizi ve reaksiyon kinetiğinin tanımlanması",
+    "Kimyasal reaksiyon hızı ve reaksiyon dereceleri - I",
+    "Kimyasal reaksiyon hızı ve reaksiyon dereceleri - II",
+    "Reaksiyonların kinetik parametrelerin hesaplanması - I",
+    "Reaksiyonların kinetik parametrelerin hesaplanması - II",
+    "Yarı ömür süresi",
+    "Reaksiyonlar üzerine sıcaklığın etkisi, Arrhenius eşitliği, aktivasyon enerjisi - I",
+    "Reaksiyonlar üzerine sıcaklığın etkisi, Arrhenius eşitliği, aktivasyon enerjisi - II",
+    "Reaksiyon kinetiğinde D, z ve Q10 değerlerinin hesaplanması - I",
+    "Reaksiyon kinetiğinde D, z ve Q10 değerlerinin hesaplanması - II",
+    "Raf ömrü ve reaksiyon kinetiği",
+    "Mikroorganizma çoğalma ve ölüm kinetiği - I",
+    "Mikroorganizma çoğalma ve ölüm kinetiği - II",
+    "Enzim kinetiği"
    ],
    "kod": "GDM3104"
   },
@@ -1147,23 +1017,23 @@
    "ad": "Beslenme İlkeleri",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 9,
-   "zorunluOrani": 0.33,
+   "okul": 12,
+   "zorunluOrani": 0.5,
    "konuBasliklari": [
-    "Gıda Bileşenlerinin beslenme açısından önemi",
-    "Beslenme ve sağlık ilişkisi",
-    "Gıdaların vücuttaki fonksiyonları",
-    "Karbonhidratlar ve beslenmedeki önemi",
-    "Yağlar ve beslenmedeki önemi",
-    "Proteinler ve beslenmedeki önemi",
-    "Besin öğelerinin metabolizması",
-    "Gıda işleme yöntemlerinin karbonhidratlar üzerine etkisi",
-    "Gıda işleme yöntemlerinin yağlar üzerine etkisi",
-    "Gıda işleme yöntemlerinin proteinler üzerine etkisi",
-    "Vitaminler, mineraller ve beslenmedeki önemi",
-    "Besin öğesi olmayan diğer sağlığa yararlı bileşikler",
-    "Oksidanlar, antioksidanlar ve sağlık",
-    "Gıdaların enerjisini azaltma uygulamaları"
+    "Gıda, beslenme ve sağlık: Terimler, tanımlar ve ilkeler",
+    "Temel besleyici ögeler: Karbonhidratlar",
+    "Temel besleyici ögeler: Lipitler",
+    "Temel besleyici ögeler: Proteinler",
+    "Temel besleyici ögeler: Vitaminler",
+    "Temel besleyici ögeler: Mineral maddeler",
+    "Temel besleyici ögeler: Su",
+    "Sindirim, emilim ve metabolizma",
+    "Fonksiyonel bileşenler ve sağlık",
+    "Toksik bileşenler ve sağlık",
+    "Gıda işleme tekniklerinin besleyicilik kalite üzerine etkileri",
+    "Özel grupların beslenmesi: Hamileler, bebekler, çocuklar ve gençler",
+    "Özel grupların beslenmesi: Yaşlılar ve hastalar",
+    "Gıda-beslenme-sağlık ilişkileri: Genel değerlendirme"
    ],
    "kod": "GDM3105"
   },
@@ -1172,7 +1042,7 @@
    "ad": "Gıda Mühendisliğinde Temel İşlemler I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 9,
+   "okul": 12,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Gıda işleme mühendisliğine giriş",
@@ -1191,6 +1061,82 @@
     "Gıda ekstrüzyonu"
    ],
    "kod": "GDM3106"
+  },
+  {
+   "id": "gida-muhendisligi-gida-ambalajlama",
+   "ad": "Gıda Ambalajlama",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 10,
+   "zorunluOrani": 0.7,
+   "konuBasliklari": [
+    "Gıda paketlemesine giriş",
+    "Paketlemenin temelleri",
+    "Paketlemenin fonksiyonları",
+    "Paketleme materyalleri ve bileşenleri",
+    "Katı ve esnek paketleme",
+    "Paketleme tasarımı ve geliştirmesi",
+    "Gıda endüstrisinde paketleme",
+    "Farklı konteynırlarda paketleme",
+    "Tahılların paketlenmesi",
+    "Et ve et ürünlerinin paketlenmesi",
+    "Süt ürünlerinin paketlenmesi",
+    "Meyve ve sebzelerin paketlenmesi",
+    "Paketleme materyalinin sterilizasyonu",
+    "Paketlenmiş ürünlerin raf ömürleri"
+   ],
+   "kod": "GDM3107"
+  },
+  {
+   "id": "gida-muhendisligi-muhendislik-ekonomisi",
+   "ad": "Mühendislik Ekonomisi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.78,
+   "konuBasliklari": [
+    "Mühendislik ekonomisine ilişkin temel kavramlar 1",
+    "Mühendislik ekonomisine ilişkin temel kavramlar 2",
+    "Mühendislik ekonomisine ilişkin temel kavramlar 3",
+    "Maliyet muhasebesi ile ilgili temel kavramlar 1",
+    "Maliyet muhasebesi ile ilgili temel kavramlar 2",
+    "Finansal yönetim ile ilgili temel kavramlar",
+    "Genel muhasebe ile ilgili temel kavramlar",
+    "Ekonomik karar vermede deterministik yöntemler",
+    "Enerji üretim maliyetinin muhasebesi 1",
+    "Enerji üretim maliyetinin muhasebesi 2",
+    "\"Lamda iterasyon yöntemi\" ve \"Gradyent yöntemi\" yardımıyla optimal güç dağılımı",
+    "Optimal güç dağılımında Lagrange çarpanları yöntemiyle hat kayıplarının dikkate alınması",
+    "Optimal güç dağılımında Lagrange çarpanları yöntemiyle aktif ve reaktif güçlerin birlikte dikkate alınması",
+    "Belirsizlik altında karar verme",
+    "Yarı yıl sonu Sınavı"
+   ],
+   "kod": "GDM3108"
+  },
+  {
+   "id": "gida-muhendisligi-gida-analizleri-1",
+   "ad": "Gıda Analizleri",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.89,
+   "konuBasliklari": [
+    "Giriş, gıda analizlerinin önemi, örnek alma, laboratuvar düzeni",
+    "Gıda analiz yöntemleri ve özellikleri, sularda mikrobiyolojik analiz için fiziksel ayırıma dayalı membran",
+    "Kuru madde tayini, refraktometre indisi ve briks tayini",
+    "Kül tayini",
+    "Mineral madde analizleri",
+    "Çözelti ve indikatör hazırlama",
+    "Molar, yüzde ve normal çözeltiler",
+    "Normal çözelti hazırlama, doğrulama ve ayarlama",
+    "Gıdalardaki asitlik tayini",
+    "Volumetrik ve potansiyometrik titrasyon, asit sayısı",
+    "SH ve pH tayini",
+    "Formol sayısı tayini",
+    "Laboratuvar uygulama sınavı",
+    "Deney tasarım raporu, Sularda sertlik tayini"
+   ],
+   "kod": "GDM3109"
   },
   {
    "id": "gida-muhendisligi-isi-transferi",
@@ -1215,33 +1161,7 @@
     "Isıl Işınımın Esasları",
     "Yüzeyler Arasında Işınımla Isı Transferi"
    ],
-   "kod": "GDM3107"
-  },
-  {
-   "id": "gida-muhendisligi-muhendislik-ekonomisi",
-   "ad": "Mühendislik Ekonomisi",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.75,
-   "konuBasliklari": [
-    "Mühendislik ekonomisine ilişkin temel kavramlar 1",
-    "Mühendislik ekonomisine ilişkin temel kavramlar 2",
-    "Mühendislik ekonomisine ilişkin temel kavramlar 3",
-    "Maliyet muhasebesi ile ilgili temel kavramlar 1",
-    "Maliyet muhasebesi ile ilgili temel kavramlar 2",
-    "Finansal yönetim ile ilgili temel kavramlar",
-    "Genel muhasebe ile ilgili temel kavramlar",
-    "Ekonomik karar vermede deterministik yöntemler",
-    "Enerji üretim maliyetinin muhasebesi 1",
-    "Enerji üretim maliyetinin muhasebesi 2",
-    "\"Lamda iterasyon yöntemi\" ve \"Gradyent yöntemi\" yardımıyla optimal güç dağılımı",
-    "Optimal güç dağılımında Lagrange çarpanları yöntemiyle hat kayıplarının dikkate alınması",
-    "Optimal güç dağılımında Lagrange çarpanları yöntemiyle aktif ve reaktif güçlerin birlikte dikkate alınması",
-    "Belirsizlik altında karar verme",
-    "Yarı yıl sonu Sınavı"
-   ],
-   "kod": "GDM3108"
+   "kod": "GDM3110"
   },
   {
    "id": "gida-muhendisligi-girisimcilik",
@@ -1266,32 +1186,7 @@
     "Türkiye'de Küçük İşletmelerin Sorunları ve Çözüm Yolları",
     "Genel Değerlendirme"
    ],
-   "kod": "GDM3109"
-  },
-  {
-   "id": "gida-muhendisligi-gida-analizleri-1",
-   "ad": "Gıda Analizleri",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.86,
-   "konuBasliklari": [
-    "Giriş, gıda analizlerinin önemi, örnek alma, laboratuvar düzeni",
-    "Gıda analiz yöntemleri ve özellikleri, sularda mikrobiyolojik analiz için fiziksel ayırıma dayalı membran",
-    "Kuru madde tayini, refraktometre indisi ve briks tayini",
-    "Kül tayini",
-    "Mineral madde analizleri",
-    "Çözelti ve indikatör hazırlama",
-    "Molar, yüzde ve normal çözeltiler",
-    "Normal çözelti hazırlama, doğrulama ve ayarlama",
-    "Gıdalardaki asitlik tayini",
-    "Volumetrik ve potansiyometrik titrasyon, asit sayısı",
-    "SH ve pH tayini",
-    "Formol sayısı tayini",
-    "Laboratuvar uygulama sınavı",
-    "Deney tasarım raporu, Sularda sertlik tayini"
-   ],
-   "kod": "GDM3110"
+   "kod": "GDM3111"
   },
   {
    "id": "gida-muhendisligi-kutle-transferi",
@@ -1315,31 +1210,6 @@
     "Tek kademeli ekstraksiyon prosesi - I",
     "Tek kademeli ekstraksiyon prosesi - II",
     "Tek kademeli ekstraksiyon prosesi - III"
-   ],
-   "kod": "GDM3111"
-  },
-  {
-   "id": "gida-muhendisligi-fermentasyon-teknolojisi",
-   "ad": "Fermentasyon Teknolojisi",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.4,
-   "konuBasliklari": [
-    "Fermente Gıdaların Tarihi",
-    "Fermentasyonda Rol Oynayan Mikroorganizmalar",
-    "Fermente gıdaların aroma bileşimi",
-    "Fermente süt ürünleri: peynir, kefir, kımız, yoğurt",
-    "Fermente et ürünleri: sucuk, fermente sosis",
-    "Turşu",
-    "Asetik Asit Fermantasyonu ve Sirke Üretimi",
-    "Sofralık Zeytin",
-    "Şarap",
-    "Bira",
-    "Ekmek",
-    "Tarhana, boza, şalgam suyu",
-    "Dünyada üretilen bazı fermente gıdalar",
-    "Probiyotik mikroorganizmalar"
    ],
    "kod": "GDM3112"
   },
@@ -1369,29 +1239,29 @@
    "kod": "GDM3113"
   },
   {
-   "id": "gida-muhendisligi-gida-muhendisligi-temel-islemleri-1",
-   "ad": "Gıda Mühendisliği Temel İşlemleri",
+   "id": "gida-muhendisligi-gida-katki-maddeleri",
+   "ad": "Gıda Katkı Maddeleri",
    "sinif": 3,
-   "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 1.0,
+   "donem": "Bahar",
+   "okul": 12,
+   "zorunluOrani": 0.42,
    "konuBasliklari": [
-    "Isıl işlemlerin tanımı, kapsamı ve ısıl işlemlerin hedefi",
-    "Mikroorganizmaların ısıl dirençlerinin belirlenmesi: D değeri, z değeri",
-    "Mikroorganizmaların ısıl dirençlerinin belirlenmesi",
-    "Teorik ısıl işlem koşullarının hesaplanması: Sayısal yöntem",
-    "Teorik ısıl işlem koşullarının hesaplanması: Formül yöntemi",
-    "Teorik ısıl işlem koşullarının hesaplanması: Formül yöntemi",
-    "Isıl işlem ekipmanları",
-    "Reaksiyon Kinetiği: Reaksiyon derecesinin belirlenmesi",
-    "Reaksiyon hız sabitlerinin hesaplanması ve aktivasyon enerjisinin belirlenmesi",
-    "Mekaniki soğutma sistemi ve sistemi oluşturan kısımlar",
-    "Refrijerantların basınç-entalpi diyagramlarının kullanılması",
-    "Bitkisel gıdaların solunum ısılarının belirlenmesi ve soğuma süresinin hesaplanması",
-    "Gıdaların donma noktasının hesaplanması",
-    "Gıdaların donma sürelerinin hesaplanması"
+    "Gıda Katkı Maddelerine Giriş",
+    "Günlük Gıda katkı maddesi alım miktarlarını belirlenmesi, kodeks okuma nasıl yapılır?",
+    "Güvenlik",
+    "Antioksidanlar",
+    "Asitlik Düzenleyicileri",
+    "Emülgatörler",
+    "Jelleştirici ajanlar, kıvam arttırıcılar, stabilizatörler",
+    "Koruyucular",
+    "Lezzet verici ajanlar",
+    "Gıda Renklendiricileri",
+    "Tatlandırıcılar",
+    "Topaklanmayı önleyiciler",
+    "Diğer katkı maddeleri",
+    "Popüler katkı maddeleri üzerine tartışmalar"
    ],
-   "kod": "GDM3114"
+   "kod": "GDM3201"
   },
   {
    "id": "gida-muhendisligi-yag-teknolojisi",
@@ -1416,32 +1286,32 @@
     "Margarin üretimi ve Türk Gıda Kodeksi Sürülebilir Yağlar/Margarin ve Yoğun Yağlar Tebliği",
     "Şorteningler"
    ],
-   "kod": "GDM3201"
+   "kod": "GDM3202"
   },
   {
-   "id": "gida-muhendisligi-gida-katki-maddeleri",
-   "ad": "Gıda Katkı Maddeleri",
+   "id": "gida-muhendisligi-gida-makine-ve-ekipmanlari",
+   "ad": "Gıda Makine ve Ekipmanları",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 11,
-   "zorunluOrani": 0.36,
+   "okul": 9,
+   "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Gıda Katkı Maddelerine Giriş",
-    "Günlük Gıda katkı maddesi alım miktarlarını belirlenmesi, kodeks okuma nasıl yapılır?",
-    "Güvenlik",
-    "Antioksidanlar",
-    "Asitlik Düzenleyicileri",
-    "Emülgatörler",
-    "Jelleştirici ajanlar, kıvam arttırıcılar, stabilizatörler",
-    "Koruyucular",
-    "Lezzet verici ajanlar",
-    "Gıda Renklendiricileri",
-    "Tatlandırıcılar",
-    "Topaklanmayı önleyiciler",
-    "Diğer katkı maddeleri",
-    "Popüler katkı maddeleri üzerine tartışmalar"
+    "Gıda işlemede ısı aktarım uygulamaları",
+    "Elektriksel ısıtma yöntemleri",
+    "Gıdaların ışınlama ile muhafazaları",
+    "Gıda endüstrisinde ultrason kullanımı",
+    "Yüksek Hidrostatik basınç uygulamaları",
+    "Gıda işlemede vakum impregnasyon uygulamaları",
+    "Ekstraksiyon",
+    "Filtrasyon",
+    "Presleme",
+    "Kristalizasyon",
+    "Distilasyon",
+    "Gıda sanayiinde kullanılan makinaların çalışma ilkeleri",
+    "Gıda Makine Ekipmanları çalışma prensipleri",
+    "Dönem sonu genel değerlendirme"
    ],
-   "kod": "GDM3202"
+   "kod": "GDM3203"
   },
   {
    "id": "gida-muhendisligi-sut-teknolojisi",
@@ -1466,32 +1336,57 @@
     "Otomasyon ve CIP",
     "Süt işletmesine teknik gezi"
    ],
-   "kod": "GDM3203"
+   "kod": "GDM3204"
   },
   {
-   "id": "gida-muhendisligi-gida-makine-ve-ekipmanlari",
-   "ad": "Gıda Makine ve Ekipmanları",
+   "id": "gida-muhendisligi-meyve-ve-sebze-isleme-teknolojisi-1",
+   "ad": "Meyve ve Sebze İşleme Teknolojisi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 9,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Meyve ve sebzelerin genel bileşimi ve farklılıkları",
+    "Lipidler, vitaminler, mineral maddeler, asitler, enzimler, fenolik maddeler, renk maddeleri",
+    "Lezzet ve bunu sağlayan unsurlar",
+    "Meyve ve sebzelerin bozulma nedenleri",
+    "Konserve üretiminde uygulanan ön işlemler, dolum, hava alma yöntemleri, konserve kaplarının doldurulmaları",
+    "Aseptik konservecilik",
+    "Konservelerin depolanması, çeşitli konserve üretimleri",
+    "Salça üretim teknolojisi",
+    "Reçel, marmelat ve jele üretim teknolojisi",
+    "Kurutma teknolojisi",
+    "Meyve suyu üretim teknolojisi",
+    "Sebze suyu üretim teknolojisi",
+    "Meyve ve sebze atıklarının değerlendirilmesi",
+    "Genel değerlendirme"
+   ],
+   "kod": "GDM3205"
+  },
+  {
+   "id": "gida-muhendisligi-ozel-gidalar-teknolojisi",
+   "ad": "Özel Gıdalar Teknolojisi",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 8,
-   "zorunluOrani": 0.0,
+   "zorunluOrani": 0.12,
    "konuBasliklari": [
-    "Gıda işlemede ısı aktarım uygulamaları",
-    "Elektriksel ısıtma yöntemleri",
-    "Gıdaların ışınlama ile muhafazaları",
-    "Gıda endüstrisinde ultrason kullanımı",
-    "Yüksek Hidrostatik basınç uygulamaları",
-    "Gıda işlemede vakum impregnasyon uygulamaları",
-    "Ekstraksiyon",
-    "Filtrasyon",
-    "Presleme",
-    "Kristalizasyon",
-    "Distilasyon",
-    "Gıda sanayiinde kullanılan makinaların çalışma ilkeleri",
-    "Gıda Makine Ekipmanları çalışma prensipleri",
-    "Dönem sonu genel değerlendirme"
+    "Türkiye’de şeker sanayinin kurulması ve gelişmesi",
+    "Şeker hammaddeleri ve şeker üretimi",
+    "Pancar şekeri üretimi",
+    "Şeker kamışı şekeri üretimi",
+    "Nişasta bazlı şeker üretimi",
+    "Kristal şeker üretimi",
+    "Şekerleme teknolojisi",
+    "Şekerleme çeşitleri ve özellikleri",
+    "Kakao işleme teknolojisi",
+    "Çikolata işleme teknolojisi",
+    "Kahve işleme teknolojisi",
+    "Çay işleme teknolojisi",
+    "Susam ve ürünleri işleme teknolojisi",
+    "Teknik Gezi"
    ],
-   "kod": "GDM3204"
+   "kod": "GDM3206"
   },
   {
    "id": "gida-muhendisligi-et-teknolojisi",
@@ -1516,7 +1411,57 @@
     "Et Ürünlerinde Kusurlar",
     "Et Sanayisinde Temizlik ve Dezenfeksiyon"
    ],
-   "kod": "GDM3205"
+   "kod": "GDM3207"
+  },
+  {
+   "id": "gida-muhendisligi-tahil-isleme-teknolojisi",
+   "ad": "Tahıl İşleme Teknolojisi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 7,
+   "zorunluOrani": 0.71,
+   "konuBasliklari": [
+    "Tahıllar: Sınıflandırma, üretim ve tüketim istatistikleri, beslenmedeki önemi",
+    "Tahıllar: Fiziksel ve biyokimyasal özellikleri, kalite kriterleri ve ölçümü",
+    "Kimyasal bileşenler: Karbonhidratlar ve fonksiyonları",
+    "Kimyasal bileşenleri: Proteinler ve fonksiyonları",
+    "Kimyasal bileşenleri: Lipitler, vitaminler, mineral maddeler ve fonksiyonları",
+    "Tahıl enzimleri ve fonksiyonları",
+    "Tahılların depolanması",
+    "Tahılların öğütülmesi",
+    "Ekmek üretim teknolojisi: Bileşenler",
+    "Ekmek üretim teknolojisi: İşleme teknolojileri",
+    "Makarna ve bulgur üretim teknolojileri",
+    "Bisküvi, kraker, gofret ve kek üretim teknolojileri",
+    "Kahvaltılık ve çerez tahıl üretim teknolojileri",
+    "Yaş öğütme: Nişasta ve gluten üretim teknolojileri"
+   ],
+   "kod": "GDM3208"
+  },
+  {
+   "id": "gida-muhendisligi-fonksiyonel-gidalar",
+   "ad": "Fonksiyonel Gıdalar",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 7,
+   "zorunluOrani": 0.14,
+   "konuBasliklari": [
+    "Fonksiyonel gıdalara giriş",
+    "Fonksiyonel gıdaların tarihçesi",
+    "Fonksiyonel gıdaların sınıflandırılması",
+    "Nutrasötikler ve tıbbi gıdalar",
+    "Probiyotikler",
+    "Prebiyotikler, sinbiyotikler ve postbiyotikler",
+    "Biyoaktif bileşenler",
+    "Fenolik bileşikler",
+    "Flavonoidler",
+    "Antosiyaninler",
+    "Terpenler ve terpenoidler",
+    "Karotenoidler",
+    "Karotenoidlerin fonksiyonel özellikleri",
+    "Biyoaktif karbonhidratlar ve diyet lifleri"
+   ],
+   "kod": "GDM3209"
   },
   {
    "id": "gida-muhendisligi-gida-mikrobiyolojisi-2",
@@ -1539,32 +1484,57 @@
     "Soğutarak ve Dondurarak gıdaların muhafazası",
     "Gıdaların muhafazasında diğer yöntemler"
    ],
-   "kod": "GDM3206"
+   "kod": "GDM3210"
   },
   {
-   "id": "gida-muhendisligi-fonksiyonel-gidalar",
-   "ad": "Fonksiyonel Gıdalar",
+   "id": "gida-muhendisligi-gida-muhendisliginde-temel-islemler-2",
+   "ad": "Gıda Mühendisliğinde Temel İşlemler II",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 7,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Dersin Tanıtımı: Kapsamı, Önemi, Kural ve Gerekleri Grafiksel integrasyon",
+    "Gıda Mühendisliğinde Buharlaştırma Süreçleri, Temel Kavramlar, Fiziksel Dayanaklar",
+    "Gıda Mühendisliğinde Buharlaştırma Süreçleri, Tek aşamalı sistemler",
+    "Gıda Mühendisliğinde Buharlaştırma Süreçleri, Çok aşamalı sistemler",
+    "Gıda Mühendisliğinde Buharlaştırma Süreçleri, Kütle Enerji denklikleri",
+    "Gıda Mühendisliğinde Ekstraksiyon İşlemleri, Temel Kavramlar, Fiziksel Kimyasal Dayanaklar, Tanımlar",
+    "Gıda Mühendisliğinde Ekstraksiyon İşlemleri, Tek Aşamalı Çok Aşamalı İşlemler, Ekipman ve Materyal Kullanımı",
+    "Gıda Mühendisliğinde Ekstraksiyon İşlemleri, Kütle Enerji denklikleri",
+    "Gıda Mühendisliğinde Damıtma İşlemleri",
+    "Gıda Mühendisliğinde Karıştırma İşlemleri",
+    "Gıda Mühendisliğinde Mekanik Ayırma İşlemleri, Filtrasyon, Filtrasyon teorisi",
+    "Gıda Mühendisliğinde Mekanik Ayırma İşlemleri, Santrifüj ve Sedimentasyon",
+    "Yenilikçi teknolojiler, Gıda Sanayinde Yüksek Hidrostatik Basınç Uygulamaları, Ohmik ısıtma PEF",
+    "Gıda mühendisliğinde üç boyutlu yazıcılar"
+   ],
+   "kod": "GDM3211"
+  },
+  {
+   "id": "gida-muhendisligi-fermentasyon-teknolojisi",
+   "ad": "Fermentasyon Teknolojisi",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 6,
-   "zorunluOrani": 0.17,
+   "zorunluOrani": 0.33,
    "konuBasliklari": [
-    "Fonksiyonel gıdalara giriş",
-    "Fonksiyonel gıdaların tarihçesi",
-    "Fonksiyonel gıdaların sınıflandırılması",
-    "Nutrasötikler ve tıbbi gıdalar",
-    "Probiyotikler",
-    "Prebiyotikler, sinbiyotikler ve postbiyotikler",
-    "Biyoaktif bileşenler",
-    "Fenolik bileşikler",
-    "Flavonoidler",
-    "Antosiyaninler",
-    "Terpenler ve terpenoidler",
-    "Karotenoidler",
-    "Karotenoidlerin fonksiyonel özellikleri",
-    "Biyoaktif karbonhidratlar ve diyet lifleri"
+    "Fermente Gıdaların Tarihi",
+    "Fermentasyonda Rol Oynayan Mikroorganizmalar",
+    "Fermente gıdaların aroma bileşimi",
+    "Fermente süt ürünleri: peynir, kefir, kımız, yoğurt",
+    "Fermente et ürünleri: sucuk, fermente sosis",
+    "Turşu",
+    "Asetik Asit Fermantasyonu ve Sirke Üretimi",
+    "Sofralık Zeytin",
+    "Şarap",
+    "Bira",
+    "Ekmek",
+    "Tarhana, boza, şalgam suyu",
+    "Dünyada üretilen bazı fermente gıdalar",
+    "Probiyotik mikroorganizmalar"
    ],
-   "kod": "GDM3207"
+   "kod": "GDM3212"
   },
   {
    "id": "gida-muhendisligi-gida-katki-maddeleri-ve-toksikoloji",
@@ -1589,32 +1559,32 @@
     "Mikrobiyal kaynaklı toksik bileşikler",
     "Pestisit ve veteriner ilaç kalıntıları"
    ],
-   "kod": "GDM3208"
+   "kod": "GDM3213"
   },
   {
-   "id": "gida-muhendisligi-gida-muhendisliginde-temel-islemler-2",
-   "ad": "Gıda Mühendisliğinde Temel İşlemler II",
+   "id": "gida-muhendisligi-enzim-bilimi-ve-teknolojisi",
+   "ad": "Enzim Bilimi ve Teknolojisi",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 6,
-   "zorunluOrani": 1.0,
+   "zorunluOrani": 0.17,
    "konuBasliklari": [
-    "Dersin Tanıtımı: Kapsamı, Önemi, Kural ve Gerekleri Grafiksel integrasyon",
-    "Gıda Mühendisliğinde Buharlaştırma Süreçleri, Temel Kavramlar, Fiziksel Dayanaklar",
-    "Gıda Mühendisliğinde Buharlaştırma Süreçleri, Tek aşamalı sistemler",
-    "Gıda Mühendisliğinde Buharlaştırma Süreçleri, Çok aşamalı sistemler",
-    "Gıda Mühendisliğinde Buharlaştırma Süreçleri, Kütle Enerji denklikleri",
-    "Gıda Mühendisliğinde Ekstraksiyon İşlemleri, Temel Kavramlar, Fiziksel Kimyasal Dayanaklar, Tanımlar",
-    "Gıda Mühendisliğinde Ekstraksiyon İşlemleri, Tek Aşamalı Çok Aşamalı İşlemler, Ekipman ve Materyal Kullanımı",
-    "Gıda Mühendisliğinde Ekstraksiyon İşlemleri, Kütle Enerji denklikleri",
-    "Gıda Mühendisliğinde Damıtma İşlemleri",
-    "Gıda Mühendisliğinde Karıştırma İşlemleri",
-    "Gıda Mühendisliğinde Mekanik Ayırma İşlemleri, Filtrasyon, Filtrasyon teorisi",
-    "Gıda Mühendisliğinde Mekanik Ayırma İşlemleri, Santrifüj ve Sedimentasyon",
-    "Yenilikçi teknolojiler, Gıda Sanayinde Yüksek Hidrostatik Basınç Uygulamaları, Ohmik ısıtma PEF",
-    "Gıda mühendisliğinde üç boyutlu yazıcılar"
+    "Giriş: Ders izlencesi, Enzimin tanımı, dersin gıda mühendisliği açısından önemi",
+    "Enzimlerin fonksiyonları",
+    "Enzimlerin özellikleri",
+    "Enzimlerin sınıflandırılması",
+    "Enzimlerin yapısı",
+    "Enzimlerin elde edilme yöntemleri",
+    "Örnek üretim prosesi, projelendirme",
+    "Enzim aktivitesi tayin yöntemleri",
+    "Enzim kinetiği",
+    "Endüstriyel enzim üretimi",
+    "Gıda sanayindeki önemli endüstriyel enzimler",
+    "Et ve Süt Sektöründeki enzimler ve önemi",
+    "Meyve sebze, içecek ve yağ sektöründeki enzimler ve önemi",
+    "Hububat ürünleri ve özel gıdalardaki enzimler ve önemi"
    ],
-   "kod": "GDM3209"
+   "kod": "GDM3214"
   },
   {
    "id": "gida-muhendisligi-temel-islemler-1",
@@ -1639,82 +1609,57 @@
     "Mekaniksel ayırma işlemleri – sedimentasyon, santrifüjleme",
     "Mekaniksel ayırma işlemleri – filtrasyon"
    ],
-   "kod": "GDM3210"
+   "kod": "GDM3215"
   },
   {
-   "id": "gida-muhendisligi-meyve-ve-sebze-isleme-teknolojisi-1",
-   "ad": "Meyve ve Sebze İşleme Teknolojisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.67,
-   "konuBasliklari": [
-    "Meyve ve sebzelerin genel bileşimi ve farklılıkları",
-    "Lipidler, vitaminler, mineral maddeler, asitler, enzimler, fenolik maddeler, renk maddeleri",
-    "Lezzet ve bunu sağlayan unsurlar",
-    "Meyve ve sebzelerin bozulma nedenleri",
-    "Konserve üretiminde uygulanan ön işlemler, dolum, hava alma yöntemleri, konserve kaplarının doldurulmaları",
-    "Aseptik konservecilik",
-    "Konservelerin depolanması, çeşitli konserve üretimleri",
-    "Salça üretim teknolojisi",
-    "Reçel, marmelat ve jele üretim teknolojisi",
-    "Kurutma teknolojisi",
-    "Meyve suyu üretim teknolojisi",
-    "Sebze suyu üretim teknolojisi",
-    "Meyve ve sebze atıklarının değerlendirilmesi",
-    "Genel değerlendirme"
-   ],
-   "kod": "GDM3211"
-  },
-  {
-   "id": "gida-muhendisligi-tahil-isleme-teknolojisi",
-   "ad": "Tahıl İşleme Teknolojisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.8,
-   "konuBasliklari": [
-    "Giriş, tahılın tanımı, Türkiye'de ve Dünya’da tahıl üretimi",
-    "Tahılların bileşimi; yağ, protein, karbonhidrat, mineral maddeler ve vitaminler",
-    "Tahılların fiziksel özellikleri, tahılın kalitesini ve raf ömrünü etkileyen faktörler",
-    "Buğdayın sınıflandırılması ve depolanması",
-    "Buğday kalite kriterleri",
-    "Un değirmenciliği ve un pasajları",
-    "Un kalite kriterleri",
-    "Ekmeğin ana ve yardımcı bileşenleri",
-    "Ekmek teknolojisi",
-    "Ekmek kalite kriterleri, ekmek hata ve hastalıkları",
-    "İrmik ve bulgur teknolojisi",
-    "Makarna teknolojisi",
-    "Makarna kalite kriterleri",
-    "Kraker ve kek teknolojisi"
-   ],
-   "kod": "GDM3212"
-  },
-  {
-   "id": "gida-muhendisligi-ozel-gidalar-teknolojisi",
-   "ad": "Özel Gıdalar Teknolojisi",
+   "id": "gida-muhendisligi-duyusal-analiz",
+   "ad": "Duyusal Analiz",
    "sinif": 3,
    "donem": "Bahar",
    "okul": 5,
    "zorunluOrani": 0.0,
    "konuBasliklari": [
-    "Özel gıdaların tanımı ve kapsamı",
-    "Şeker teknolojisi (şeker pancarı)",
-    "Şeker pancarının şekere işlenmesi",
-    "Şekerleme teknolojisi, şekerleme çeşitleri",
-    "Reçel ve benzeri ürünler, bal üretim teknikleri",
-    "Çay teknolojisi (Çay bitkisi, yaprağın işlenmesi, üretim)",
-    "Çay teknolojisi (siyah, yeşil çay ve bitki çayları üretim teknikleri)",
-    "Kahve ve kahve üretim teknolojisi",
-    "Hazır kahve üretim teknolojisi",
-    "Kakao, kakao çekirdeği, kakao yağı, kakao tozu",
-    "Çikolata, çikolata bileşimi ve tipleri, üretim aşamaları",
-    "Çikolatanın kalite kriterleri, çikolata kaplamaları ve tekniği",
-    "Tahin, tahin helvası, peynir helvası, köpük helva üretim teknolojileri",
-    "Pekmez, pestil, cezerye, pişmaniye üretim teknolojileri"
+    "Gıda kalitesi ve duyusal kalite karakteristikleri",
+    "Duyusal değerlendirme nedir",
+    "Duyusal değerlendirme laboratuvarı, ürün ve panel kontrolleri",
+    "Duyusal değerlendirmede panelist seçimi",
+    "Duyusal değerlendirmede panel büyüklüğünü etkileyen faktörler",
+    "Farklılık testleri ve değerlendirmesi-I",
+    "Farklılık testleri ve değerlendirmesi-II",
+    "Duyusal değerlendirmede kullanılan skalalar-I",
+    "Duyusal değerlendirmede kullanılan skalalar-II",
+    "Duyusal değerlendirmede kullanılan skalalar-III",
+    "Lezzet profili analizi",
+    "Doku profili analizi",
+    "Duyusal testlerin tüketici tercih çalışmalarında kullanımı-I",
+    "Duyusal testlerin tüketici tercih çalışmalarında kullanımı-II"
    ],
-   "kod": "GDM3213"
+   "kod": "GDM3216"
+  },
+  {
+   "id": "gida-muhendisligi-sut-ve-sut-urunleri-teknolojisi",
+   "ad": "Süt ve Süt Ürünleri Teknolojisi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 5,
+   "zorunluOrani": 0.8,
+   "konuBasliklari": [
+    "Sütün tanımı, bileşimi ve fiziksel özellikleri",
+    "Süt lipitleri ve sütün azotlu maddeleri",
+    "Sütün karbonhidratları ve mineral maddeleri",
+    "Sütteki enzimler, sütün minör bileşenleri ve süte bulaşan yabancı maddeler",
+    "Sütteki mikroorganizmalar",
+    "Sütün toplanması ve kabulü",
+    "Süte uygulanan teknolojik işlemler",
+    "Süte uygulanan ısıl işlemler",
+    "İçme sütü teknolojisi",
+    "Peynir teknolojisi",
+    "Fermente süt ürünleri teknolojisi",
+    "Tereyağı üretim teknolojisi",
+    "Süt tozu ve koyulaştırılmış sütler",
+    "Dondurma üretim teknolojisi"
+   ],
+   "kod": "GDM3217"
   },
   {
    "id": "gida-muhendisligi-biyoteknoloji",
@@ -1739,7 +1684,7 @@
     "Enzim Saflaştırma Metotları",
     "Gıda endüstrisi için önemli ürünler"
    ],
-   "kod": "GDM3214"
+   "kod": "GDM3218"
   },
   {
    "id": "gida-muhendisligi-gida-pazarlama",
@@ -1764,281 +1709,7 @@
     "Kırsal pazarlama ve Tarım -1",
     "Kırsal Pazarlama ve Tarım -2"
    ],
-   "kod": "GDM3215"
-  },
-  {
-   "id": "gida-muhendisligi-gida-muhafaza-teknikleri",
-   "ad": "Gıda Muhafaza Teknikleri",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Gıda muhafaza tekniklerine giriş",
-    "Gıda muhafaza yöntemlerinin tanımı ve sınıflandırılması",
-    "Isı işlemi uygulayarak gıdaların muhafazası - pastörizasyon, UHT sterilizasyon ve mikrodalga",
-    "Konserve üretim teknolojisi",
-    "Gıdaların soğutulması ve soğukta muhafazası",
-    "Gıdaların dondurulması ve donmuş muhafazası",
-    "Kurutma ve ışınlama teknolojisi",
-    "Antimikrobiyal doğal maddeler ve enzimler ve ambalajlarda kullanımı",
-    "Yüksek hidrostatik basınç uygulamaları",
-    "Kimyasal yöntemlerle gıdaların muhafazası - organik asit ve esterleri",
-    "Kimyasal yöntemlerle gıdaların muhafazası - nitrat ve nitrit, Dumanlama (tütsüleme) teknolojisi",
-    "Modifiye atmosfer paketleme (MAP) tekniği, Kontrollü atmosfer paketleme (CAP) tekniği",
-    "Vakum ambalajlama tekniği",
-    "Yenilebilir filmler"
-   ],
-   "kod": "GDM3216"
-  },
-  {
-   "id": "gida-muhendisligi-enzim-bilimi-ve-teknolojisi",
-   "ad": "Enzim Bilimi ve Teknolojisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.25,
-   "konuBasliklari": [
-    "Giriş: Ders izlencesi, Enzimin tanımı, dersin gıda mühendisliği açısından önemi",
-    "Enzimlerin fonksiyonları",
-    "Enzimlerin özellikleri",
-    "Enzimlerin sınıflandırılması",
-    "Enzimlerin yapısı",
-    "Enzimlerin elde edilme yöntemleri",
-    "Örnek üretim prosesi, projelendirme",
-    "Enzim aktivitesi tayin yöntemleri",
-    "Enzim kinetiği",
-    "Endüstriyel enzim üretimi",
-    "Gıda sanayindeki önemli endüstriyel enzimler",
-    "Et ve Süt Sektöründeki enzimler ve önemi",
-    "Meyve sebze, içecek ve yağ sektöründeki enzimler ve önemi",
-    "Hububat ürünleri ve özel gıdalardaki enzimler ve önemi"
-   ],
-   "kod": "GDM3217"
-  },
-  {
-   "id": "gida-muhendisligi-is-hukuku",
-   "ad": "İş Hukuku",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Hukuk",
-    "Hukuk düzeni",
-    "Çalışma hakkı",
-    "Çalışma örgütü",
-    "İş sözleşmesi ve bu sözleşmeden doğan borçlar",
-    "İş sözleşmesi ve bu sözleşmeden doğan borçlar",
-    "Sözleşmenin hukuken sona ermesi",
-    "Sözleşmenin hukuken sona ermesi",
-    "Çalışma ve dinlenme süreleri",
-    "Çalışma ve dinlenme süreleri",
-    "İzin ve tatil günleri",
-    "İş sağlığı ve güvenliği",
-    "İş sağlığı ve güvenliği",
-    "Genel Değerlendirme"
-   ],
-   "kod": "GDM3218"
-  },
-  {
-   "id": "gida-muhendisligi-meyve-ve-sebze-teknolojisi",
-   "ad": "Meyve ve Sebze Teknolojisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.75,
-   "konuBasliklari": [
-    "Meyve sebzelerin bileşimi -Örnek alma",
-    "Meyve sebzelerin bozulmaları -Örnek alma",
-    "Meyve sebzelere uygulanan ön işlemler -Örneklerin analize hazırlanması",
-    "Meyve sebzelerin dayandırılma yöntemleri -Toplam kurumadde tayini",
-    "Meyve sebzelerin soğukta muhafazası -Suda çözünür kurumadde tayini",
-    "Meyve sebzelerin dondurarak muhafazası -Asitlik tayini",
-    "Meyve sebzelerin dondurarak muhafazası -pH tayini",
-    "Konserve üretim teknolojisi -Tuz tayini",
-    "Konserve üretiminde ısıl işlemler -Renk tayini",
-    "Konservelerde bozulma -Sınav -HMF analizi",
-    "Salça üretim teknolojisi -Askorbik asit analizi",
-    "Reçel marmelat üretimi -Askorbik asit analizi",
-    "Meyve suyu üretim teknolojisi -Reçel üretimi",
-    "Meyve sebzelerin kurutarak muhafazası -Reçel üretimi"
-   ],
    "kod": "GDM3219"
-  },
-  {
-   "id": "gida-muhendisligi-ozel-gidalar",
-   "ad": "Özel Gıdalar",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Gıda teknolojisinin ana dalları dışında kalan ürün grupları",
-    "Şeker pancarından şeker üretimi-I",
-    "Şeker pancarından şeker üretimi-II",
-    "Kakao ve ürünleri üretimi teknolojisi-I",
-    "Kakao ve ürünleri üretimi teknolojisi-II",
-    "Çikolata üretim teknolojisi",
-    "Şekerleme üretim teknolojisi-I",
-    "Şekerleme üretim teknolojisi-II",
-    "Şekerleme üretim teknolojisi-III",
-    "Çay üretim teknolojisi-I",
-    "Çay üretim teknolojisi-II",
-    "Kahve üretim teknolojisi",
-    "Teknik gezi-I",
-    "Teknik gezi-II"
-   ],
-   "kod": "GDM3220"
-  },
-  {
-   "id": "gida-muhendisligi-gida-mevzuati",
-   "ad": "Gıda Mevzuatı",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Gıda ve gıda güvenliği, güvenli gıdaya erişim",
-    "Mevzuat okuma yöntemleri",
-    "5996 sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu",
-    "Yatay mevzuatlar (yönetmelikler)",
-    "Dikey mevzuatlar (tebliğler, prosedürler)",
-    "AB regülasyonları ile entegrasyon",
-    "Diğer resmi mevzuatlar",
-    "Resmi Kontrol Süreçleri-1 (Denetim, Numune Alma)",
-    "Resmi Kontrol Süreçleri-2 (İdari yaptırımlar, ihtiyati tedbirler)",
-    "Gıda mühendislerinin çalışma alanları",
-    "Özel sektörde ve kamuda gıda mühendisi",
-    "Çalıştırılması zorunlu personel, hak ve sorumlulukları",
-    "İşletmelerde proses değerlendirmeleri ve sektörel bazda üretim teknolojileri ve Seminer Sunumları",
-    "Kalite yönetim sistemlerine genel bakış ve Seminer Sunumları"
-   ],
-   "kod": "GDM3221"
-  },
-  {
-   "id": "gida-muhendisligi-duyusal-analiz",
-   "ad": "Duyusal Analiz",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Gıda kalitesi ve duyusal kalite karakteristikleri",
-    "Duyusal değerlendirme nedir",
-    "Duyusal değerlendirme laboratuvarı, ürün ve panel kontrolleri",
-    "Duyusal değerlendirmede panelist seçimi",
-    "Duyusal değerlendirmede panel büyüklüğünü etkileyen faktörler",
-    "Farklılık testleri ve değerlendirmesi-I",
-    "Farklılık testleri ve değerlendirmesi-II",
-    "Duyusal değerlendirmede kullanılan skalalar-I",
-    "Duyusal değerlendirmede kullanılan skalalar-II",
-    "Duyusal değerlendirmede kullanılan skalalar-III",
-    "Lezzet profili analizi",
-    "Doku profili analizi",
-    "Duyusal testlerin tüketici tercih çalışmalarında kullanımı-I",
-    "Duyusal testlerin tüketici tercih çalışmalarında kullanımı-II"
-   ],
-   "kod": "GDM3222"
-  },
-  {
-   "id": "gida-muhendisligi-gida-kalite-kontrol-ve-mevzuat",
-   "ad": "Gıda Kalite Kontrol ve Mevzuat",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kalitenin tanımı ve kapsamı",
-    "Kalite çemberleri",
-    "Kalitenin sınıflandırılması",
-    "Kalite güvenliği",
-    "Kalite güvence sistemleri",
-    "Kalite kontrol biriminin sorumlulukları",
-    "Kalite kontrol amacıyla yapılan analizler",
-    "HACCP",
-    "Gıda işletmeleri kaynaklı atık ve artıkların çevre ve toplum sağlığı üzerine etkileri ve ilgili mevzuat",
-    "Gıda mevzuatının temel prensipleri",
-    "Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu",
-    "Türk Gıda Kodeksi Yönetmelikleri",
-    "Gıda İşletmelerinin Kayıt ve Onay İşlemlerine Dair Yönetmelik",
-    "Gıda ve Yemin Resmi Kontrollerine Dair Yönetmelik"
-   ],
-   "kod": "GDM3223"
-  },
-  {
-   "id": "gida-muhendisligi-gidalarin-fiziksel-ozellikleri",
-   "ad": "Gıdaların Fiziksel Özellikleri",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Gıdaların fiziksel özelliklerine giriş",
-    "Boyut, şekil, hacim ve ilgili fiziksel özellikler",
-    "Gıdaların reolojik özellikleri",
-    "Gıdaların reolojik özelliklerinin ölçüm yöntemleri",
-    "Gıdaların tekstür özellikleri ve ölçüm yöntemleri",
-    "Gıdaların termal özellikleri-I",
-    "Gıdaların termal özellikleri-II",
-    "Gıdalarda renk ve renk ölçüm yöntemleri",
-    "Gıdaların dielektrik özellikleri ve ölçüm yöntemleri",
-    "Gıdaların su aktivitesi ve sorpsiyon özellikleri-I",
-    "Gıdaların su aktivitesi ve sorpsiyon özellikleri-II",
-    "Gıdaların yüzey özellikleri-I",
-    "Gıdaların yüzey özellikleri-II",
-    "Gıdaların yüzey özellikleri-III"
-   ],
-   "kod": "GDM3224"
-  },
-  {
-   "id": "gida-muhendisligi-meyve-sebze-teknolojisi",
-   "ad": "Meyve Sebze Teknolojisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Meyve ve sebzelerin fiziksel, kimyasal ve biyolojik özellikleri",
-    "Meyve ve sebzelerin muhafazasında uygulanan ön işlemler",
-    "Meyve ve sebzelerin dondurularak muhafazası",
-    "Konserve üretim teknolojisi",
-    "Konserve üretim teknolojisi",
-    "Salça üretim teknolojisi",
-    "Salça üretim teknolojisi",
-    "Reçel-marmelat üretim teknolojisi",
-    "Kurutma teknolojisi",
-    "Meyve suyu üretim teknolojisi",
-    "Meyve suyu üretim teknolojisi",
-    "Meyve sebze ve ürünlerinde kalite analizleri",
-    "Genel değerlendirme"
-   ],
-   "kod": "GDM3225"
-  },
-  {
-   "id": "gida-muhendisligi-gida-teknolojisi-1",
-   "ad": "Gıda Teknolojisi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.75,
-   "konuBasliklari": [
-    "Gıda üretim teknolojilerinin önemi ve tahıl işleme teknolojisine giriş",
-    "Öğütme teknolojisi",
-    "Öğütme teknolojisi",
-    "Ekmek teknolojisi",
-    "Makarna teknolojisi, bisküvi teknolojisi",
-    "Kahvaltılık tahıllar teknolojisi",
-    "Konserve teknolojisi",
-    "Konserve teknolojisi",
-    "Salça üretim teknolojisi",
-    "Meyve suyu teknolojisi",
-    "Reçel ve benzeri ürünler teknolojisi",
-    "Bitkisel yağ teknolojisi",
-    "Şeker teknolojisi",
-    "Son Sınav"
-   ],
-   "kod": "GDM3226"
   },
   {
    "id": "gida-muhendisligi-gida-muhendisliginde-tasarim-1",
@@ -2070,8 +1741,8 @@
    "ad": "Fermantasyon Teknolojisi",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.5,
+   "okul": 9,
+   "zorunluOrani": 0.44,
    "konuBasliklari": [
     "Fermantasyon teknolojisinin gıda endüstrisindeki yeri ve önemi",
     "Fermantasyonun tanımı",
@@ -2091,11 +1762,36 @@
    "kod": "GDM4102"
   },
   {
+   "id": "gida-muhendisligi-hazir-yemek-teknolojisi",
+   "ad": "Hazır Yemek Teknolojisi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 0.22,
+   "konuBasliklari": [
+    "Hazır Yemek Endüstrisi: Tarihsel Gelişim ve Sınıflandırılması (Yerinde Üretim, Taşınarak Yapılan Servis v.b)",
+    "Hazır Yemek Endüstrisinde Geleneksel ve Modern Uygulamalar",
+    "Toplu Beslenme Sistemi ve Yönetimi",
+    "Stratejik Planlama",
+    "Temel İşlemler ve Organizasyon",
+    "Prosesin Genel Tanımı, Bütçe Planlanması ve Kontrolü",
+    "Satın Alma, Depolama ve Tedarikçi Zinciri Yönetimi",
+    "Menü ve Üretim Planlaması ve Materyal Kontrolü",
+    "İş Gücü Planlaması, Personel Kriterlerinin Tanımı, Personel Eğitimi",
+    "Üretim/Servis Alanı Tasarım ve Donanım Prensipleri",
+    "İşçi Sağlığı ve Uygun Çalışma Koşullarının Sağlanması",
+    "Sanitasyon",
+    "Gıda Güvenliği Sistemi",
+    "Hazır Yemek ve Kalite Yönetim Sistemleri"
+   ],
+   "kod": "GDM4103"
+  },
+  {
    "id": "gida-muhendisligi-hububat-teknolojisi",
    "ad": "Hububat Teknolojisi",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 8,
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş",
@@ -2113,187 +1809,14 @@
     "Durum Ürünleri",
     "Kahvaltılık gevrekler"
    ],
-   "kod": "GDM4103"
-  },
-  {
-   "id": "gida-muhendisligi-hazir-yemek-teknolojisi",
-   "ad": "Hazır Yemek Teknolojisi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 0.29,
-   "konuBasliklari": [
-    "Hazır Yemek Endüstrisi: Tarihsel Gelişim ve Sınıflandırılması (Yerinde Üretim, Taşınarak Yapılan Servis v.b)",
-    "Hazır Yemek Endüstrisinde Geleneksel ve Modern Uygulamalar",
-    "Toplu Beslenme Sistemi ve Yönetimi",
-    "Stratejik Planlama",
-    "Temel İşlemler ve Organizasyon",
-    "Prosesin Genel Tanımı, Bütçe Planlanması ve Kontrolü",
-    "Satın Alma, Depolama ve Tedarikçi Zinciri Yönetimi",
-    "Menü ve Üretim Planlaması ve Materyal Kontrolü",
-    "İş Gücü Planlaması, Personel Kriterlerinin Tanımı, Personel Eğitimi",
-    "Üretim/Servis Alanı Tasarım ve Donanım Prensipleri",
-    "İşçi Sağlığı ve Uygun Çalışma Koşullarının Sağlanması",
-    "Sanitasyon",
-    "Gıda Güvenliği Sistemi",
-    "Hazır Yemek ve Kalite Yönetim Sistemleri"
-   ],
    "kod": "GDM4104"
-  },
-  {
-   "id": "gida-muhendisligi-beslenme",
-   "ad": "Beslenme",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.6,
-   "konuBasliklari": [
-    "Beslenme ve Sağlık",
-    "Gıdaların sindirimi ve emilimi, Gıda piramitleri, Temel gıda kompozisyonları",
-    "Proteinler",
-    "Karbonhidratlar",
-    "Yağlar",
-    "Vitaminler",
-    "Mineral maddeler",
-    "Metabolizma",
-    "Zayıflık-Şişmanlık",
-    "Yaşam boyu beslenme",
-    "Yaşam boyu egzersiz",
-    "Menü planlama",
-    "Gıda alerjileri"
-   ],
-   "kod": "GDM4105"
-  },
-  {
-   "id": "gida-muhendisligi-et-bilimi-ve-teknolojisi",
-   "ad": "Et Bilimi ve Teknolojisi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.8,
-   "konuBasliklari": [
-    "Giriş, etin tanımı, Türkiye'de ve Dünya’da et üretimi",
-    "Etin bileşimi; yağ, protein ve karbonhidrat, mineral maddeler ve vitaminler",
-    "Etin fiziksel özellikleri, etin kalitesini ve raf ömrünü etkileyen faktörler",
-    "Kesim, kas yapısı, kasın ete dönüşümü ve biyokimyasal değişiklikler",
-    "Etin sınıflandırılması ve kısımları",
-    "Et muhafaza teknikleri",
-    "Etin soğutulması ve dondurulması",
-    "Et ve ürünlerinin fiziksel, kimyasal ve mikrobiyolojik özellikleri",
-    "Sosis ve salam teknolojisi",
-    "Fermente et ürünleri ve sucuk teknolojisi",
-    "Pastırma teknolojisi",
-    "Kavurma teknolojisi",
-    "Balık etinin özellikleri",
-    "Balıkta muhafaza; tuzlama, soğutma, dondurma ve konserve etme"
-   ],
-   "kod": "GDM4106"
-  },
-  {
-   "id": "gida-muhendisligi-su-urunleri-isleme-teknolojisi",
-   "ad": "Su Ürünleri İşleme Teknolojisi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Su ürünleri işleme teknolojisine giriş",
-    "Su ürünlerinin sınıflandırılması ve bileşimi",
-    "Su ürünlerinde kalite ve bozulma",
-    "Su ürünlerinde mikrobiyolojik kalite ve gıda güvenliği",
-    "Deniz ve tatlı su balıkları",
-    "Kabuklu ve yumuşakça su ürünleri türleri",
-    "Soğutma ve buzla muhafaza",
-    "Dondurma ve çözündürme",
-    "Tuzlama, kurutma ve tütsüleme",
-    "Konserveleme teknolojisi",
-    "Marinasyon ve fermentasyon",
-    "Ambalajlama teknolojileri",
-    "Mevzuat ve izlenebilirlik",
-    "Sürdürülebilirlik ve güncel gelişmeler"
-   ],
-   "kod": "GDM4107"
-  },
-  {
-   "id": "gida-muhendisligi-sut-bilimi-ve-teknolojisi",
-   "ad": "Süt Bilimi ve Teknolojisi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 0.75,
-   "konuBasliklari": [
-    "Sütün tanımı ve bileşimi",
-    "Sütün bileşimi ve verimini etkileyen faktörler",
-    "Sütün fizikokimyasal özellikleri",
-    "Sütün fizikokimyasal özellikleri (devam)",
-    "Süt lipidlerinin önemi, özellikleri, sınıflandırılması ve bileşimi",
-    "Süt yağı globülleri, süt yağının kimyasal tepkimeleri ve stabilitesi",
-    "Sütün azotlu bileşenleri, kazeinin pıhtılaştırılma yöntemleri ve serum proteinleri",
-    "Sütün karbonhidratları",
-    "Laktozun kimyasal tepkimeleri ve fermantasyonu",
-    "Sütteki mineral maddeler",
-    "Sütteki minör bileşikler",
-    "Süte bulaşan yabancı maddeler",
-    "Süt fabrikalarında hijyen, sanitasyon (CIP) ve peynir altı suyu değerlendirme",
-    "Genel değerlendirme"
-   ],
-   "kod": "GDM4108"
-  },
-  {
-   "id": "gida-muhendisligi-gida-guvenligi",
-   "ad": "Gıda Güvenliği",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Gıdalardaki mikrobiyolojik, fiziksel ve kimyasal tehlikeler",
-    "Gıda kalite yaklaşımları",
-    "ISO 9000 ve diğer ISO serisi standartlar",
-    "HACCP, temel kavramlar, hazırlık aşaması, ön işlemler",
-    "Tehlike analizi",
-    "HACCP uygulanması Kayıtların tutulma kuralları",
-    "HACCP uygulama örnekleri",
-    "Risk analizi",
-    "Doğru Tarım Teknikleri GAP",
-    "Doğru Üretim Teknikleri GMP, cGMP",
-    "Tüketici sağlığını tehdit eden gıda güvenliğinin temel konuları",
-    "Pestisitler, mikotoksinler, ağır metaller, veteriner ilaç kalıntıları",
-    "Katkı maddeleri, dioksinler, doğal toksik bileşenler",
-    "Alerjenler, GDO"
-   ],
-   "kod": "GDM4109"
-  },
-  {
-   "id": "gida-muhendisligi-meyve-sebze-isleme-teknolojisi",
-   "ad": "Meyve Sebze İşleme Teknolojisi",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Meyve ve sebzelerin bileşiminde bulunan başlıca bileşenler -1",
-    "Meyve ve sebzelerin bileşiminde bulunan başlıca bileşenler-2",
-    "Meyve ve sebzelerin fonksiyonel nitelikleri-1",
-    "Meyve ve sebzelerin fonksiyonel nitelikleri-2",
-    "Meyve ve sebzelerdeki fenolik bileşikler",
-    "Enzimlerin meyve ve sebzelerdeki önemi-1",
-    "Enzimlerin meyve sebzelerdeki önemi-2",
-    "Meyve sebzelerin muhafaza yöntemleri-1",
-    "Meyve ve sebzelerin muhafaza yöntemleri-2",
-    "Meyve ve sebzelerin muhafaza yöntemleri-3",
-    "Meyve suyu üretimi",
-    "Salça ve ketçap üretimi",
-    "Reçel ve marmelat üretimi"
-   ],
-   "kod": "GDM4110"
   },
   {
    "id": "gida-muhendisligi-proses-dinamigi-ve-kontrolu",
    "ad": "Proses Kontrol",
    "sinif": 4,
-   "donem": "Bahar",
-   "okul": 8,
+   "donem": "Güz",
+   "okul": 9,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Proses kontrolün önemi ve temel kavramları",
@@ -2311,15 +1834,15 @@
     "Hareket organları",
     "SCADA sistemleri"
    ],
-   "kod": "GDM4201"
+   "kod": "GDM4105"
   },
   {
    "id": "gida-muhendisligi-peynir-teknolojisi",
    "ad": "Peynir Teknolojisi",
    "sinif": 4,
-   "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.17,
+   "donem": "Güz",
+   "okul": 7,
+   "zorunluOrani": 0.14,
    "konuBasliklari": [
     "Tarihsel görünüm Peynir üretimi ve tüketimi",
     "Peynirin besin değeri Peynirlerin sınıflandırılması",
@@ -2336,32 +1859,82 @@
     "Peynir kusurları",
     "Peynirde randıman ve ambalajlama"
    ],
-   "kod": "GDM4202"
+   "kod": "GDM4106"
   },
   {
-   "id": "gida-muhendisligi-bitkisel-yag-teknolojisi",
-   "ad": "Bitkisel Yağ Teknolojisi",
+   "id": "gida-muhendisligi-beslenme",
+   "ad": "Beslenme",
    "sinif": 4,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.75,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.5,
    "konuBasliklari": [
-    "Bitkisel yağların önemi",
-    "Yağlık tohumlar ve meyveler",
-    "Yağ kimyasına genel giriş",
-    "Yağ asitlerinin tanımlanması",
-    "Yağ asitleri kimyası",
-    "Trigliseritler ve kimyası",
-    "Minör bileşenler",
-    "Rafinasyona giriş",
-    "Kimyasal rafinasyon",
-    "Fiziksel rafinasyon",
-    "Mofiye yağ teknolojisi",
-    "Modifiye yağ teknolojisi",
-    "Zeytinyağı teknolojisi",
-    "Zeytinyağı teknolojisi"
+    "Derse giriş, beslenmenin önemi",
+    "Tüketicilerin gıdaya karşı tutumu, mevzuatlar",
+    "Beslenmede temel kavramlar",
+    "Beslenmenin tanımı",
+    "Karbonhidratlar, ikameler",
+    "Yağlar, ikameleri",
+    "Protein, ikameler, vitamin mineraller",
+    "Biyoaktif bileşenler, antioksidanlar",
+    "Besin öğesi metabolizması, biyoyararlılık",
+    "Gıda işlemenin besin öğeleri üzerine etkisi, yeme bozuklukları",
+    "Diğer beslenme bozuklukları",
+    "Özel beslenme düzenleri",
+    "Hastalıklarda beslenme",
+    "Toplu yemek sektöründe beslenme"
    ],
-   "kod": "GDM4203"
+   "kod": "GDM4107"
+  },
+  {
+   "id": "gida-muhendisligi-et-bilimi-ve-teknolojisi",
+   "ad": "Et Bilimi ve Teknolojisi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Giriş, etin tanımı, Türkiye'de ve Dünya’da et üretimi",
+    "Etin bileşimi; yağ, protein ve karbonhidrat, mineral maddeler ve vitaminler",
+    "Etin fiziksel özellikleri, etin kalitesini ve raf ömrünü etkileyen faktörler",
+    "Kesim, kas yapısı, kasın ete dönüşümü ve biyokimyasal değişiklikler",
+    "Etin sınıflandırılması ve kısımları",
+    "Et muhafaza teknikleri",
+    "Etin soğutulması ve dondurulması",
+    "Et ve ürünlerinin fiziksel, kimyasal ve mikrobiyolojik özellikleri",
+    "Sosis ve salam teknolojisi",
+    "Fermente et ürünleri ve sucuk teknolojisi",
+    "Pastırma teknolojisi",
+    "Kavurma teknolojisi",
+    "Balık etinin özellikleri",
+    "Balıkta muhafaza; tuzlama, soğutma, dondurma ve konserve etme"
+   ],
+   "kod": "GDM4108"
+  },
+  {
+   "id": "gida-muhendisligi-su-urunleri-isleme-teknolojisi",
+   "ad": "Su Ürünleri İşleme Teknolojisi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Su ürünleri işleme teknolojisine giriş",
+    "Su ürünlerinin sınıflandırılması ve bileşimi",
+    "Su ürünlerinde kalite ve bozulma",
+    "Su ürünlerinde mikrobiyolojik kalite ve gıda güvenliği",
+    "Deniz ve tatlı su balıkları",
+    "Kabuklu ve yumuşakça su ürünleri türleri",
+    "Soğutma ve buzla muhafaza",
+    "Dondurma ve çözündürme",
+    "Tuzlama, kurutma ve tütsüleme",
+    "Konserveleme teknolojisi",
+    "Marinasyon ve fermentasyon",
+    "Ambalajlama teknolojileri",
+    "Mevzuat ve izlenebilirlik",
+    "Sürdürülebilirlik ve güncel gelişmeler"
+   ],
+   "kod": "GDM4109"
   }
  ]
 }

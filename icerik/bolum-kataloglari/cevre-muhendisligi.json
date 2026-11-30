@@ -1,7 +1,17 @@
 {
  "bolum": "cevre-muhendisligi",
- "okulSayisi": 16,
+ "okulSayisi": 19,
  "kaynaklar": [
+  {
+   "universite": "Adıyaman Üniversitesi",
+   "program": "Çevre Mühendisliği",
+   "kaynak": "https://obs.adiyaman.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1000"
+  },
+  {
+   "universite": "Akdeniz Üniversitesi",
+   "program": "Çevre Mühendisliği",
+   "kaynak": "https://obs.akdeniz.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=36"
+  },
   {
    "universite": "Artvin Çoruh Üniversitesi",
    "program": "Çevre Mühendisliği",
@@ -68,6 +78,11 @@
    "kaynak": "https://ubys.munzur.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
   },
   {
+   "universite": "Nevşehir Hacı Bektaş Veli Üniversitesi",
+   "program": "Mühendislik Mimarlık Fakültesi - Çevre Mühendisliği Bölümü / Çevre Mühendisliği",
+   "kaynak": "https://ubys.nevsehir.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
+  },
+  {
    "universite": "Ondokuz Mayıs Üniversitesi",
    "program": "Mühendislik Fakültesi Dekanlığı - Çevre Mühendisliği Bölümü / Çevre Mühendisliği",
    "kaynak": "https://ubys.omu.edu.tr/AIS/OutcomeBasedLearning/Home/Index"
@@ -86,39 +101,39 @@
  "dersler": [
   {
    "ortak": "turk-dili-1",
-   "okul": 14
+   "okul": 17
   },
   {
    "ortak": "matematik-1",
-   "okul": 13
+   "okul": 16
   },
   {
    "ortak": "matematik-2",
-   "okul": 13
+   "okul": 16
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 13
+   "okul": 16
   },
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 12
+   "okul": 15
   },
   {
    "ortak": "fizik-1",
-   "okul": 12
+   "okul": 15
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 12
+   "okul": 15
   },
   {
    "id": "cevre-muhendisligi-genel-kimya-1",
    "ad": "Genel Kimya I",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 15,
-   "zorunluOrani": 1.0,
+   "okul": 18,
+   "zorunluOrani": 0.94,
    "konuBasliklari": [
     "Genel bilgilendirme, Maddenin özellikleri ve ölçümü",
     "Madde ve Ölçüm",
@@ -142,7 +157,7 @@
    "ad": "Çevre Mühendisliğine Giriş",
    "sinif": 1,
    "donem": "Güz",
-   "okul": 14,
+   "okul": 16,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Derse giriş",
@@ -161,31 +176,6 @@
     "Genel Tekrar"
    ],
    "kod": "CEV1102"
-  },
-  {
-   "id": "cevre-muhendisligi-teknik-resim",
-   "ad": "Teknik Resim",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 7,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, teknik resmin tanımı ve önemi",
-    "Teknik resim çizim araçları, resim kâğıtları, ölçekler",
-    "Yazı ve rakamlar, yazı uygulamaları, çizgi ve çeşitleri, çizgi uygulamaları",
-    "Geometrik çizimler, çokgen çizimleri",
-    "İzdüşümler; noktanın, doğrunun, düzlemlerin izdüşümleri",
-    "Görünüş çıkarma, parça konumunun tespiti, görünüş çeşitleri, görünüş sayısının tespiti",
-    "Uygulama",
-    "Tek görünüşlü, iki görünüşlü parçaların çizimi",
-    "Perspektifin tanımı, çeşitleri, basit geometrik cisimlerin perspektiflerinin çizilmesi",
-    "Kesit alma ve kuralları, Tam kesit, yarım kesit çizimleri",
-    "Kademeli kesit, kısmi kesit, döndürülmüş kesit çizimleri",
-    "Ölçülendirme kuralları, ölçülendirme uygulamaları, kesit ve perspektiflerin ölçülendirilmesi",
-    "Uygulama",
-    "Uygulama"
-   ],
-   "kod": "CEV1103"
   },
   {
    "id": "cevre-muhendisligi-temel-bilgi-teknolojileri",
@@ -210,7 +200,7 @@
     "Excel uygulamaları",
     "Bilimsel araştırma yöntemlerinin öğrenilmesi"
    ],
-   "kod": "CEV1104"
+   "kod": "CEV1103"
   },
   {
    "id": "cevre-muhendisligi-genel-fizik-1",
@@ -235,15 +225,15 @@
     "Katı Bir Cismin Sabit Bir Eksen Etrafında Dönmesi",
     "Açısal Momentum"
    ],
-   "kod": "CEV1105"
+   "kod": "CEV1104"
   },
   {
    "id": "cevre-muhendisligi-fizik-2",
    "ad": "Fizik II",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 10,
-   "zorunluOrani": 1.0,
+   "okul": 12,
+   "zorunluOrani": 0.92,
    "konuBasliklari": [
     "Elektrik yükleri, Coulomb yasası, elektrik alan, problemler",
     "Elektrik alan",
@@ -263,12 +253,61 @@
    "kod": "CEV1201"
   },
   {
+   "id": "cevre-muhendisligi-teknik-resim",
+   "ad": "Teknik Resim",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 8,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Teknik resim çiziminde kullanılan araç ve gereçlerin tanıtımı",
+    "Çizgi tipleri ve geometrik çizimler",
+    "İzdüşüm Kuralları (Görünüş Çıkarma)",
+    "Ölçülendirme ve Ölçek Kuralları",
+    "Kesit Görünüşler (Tam ve Yarım Kesit)",
+    "Kesit Görünüşler (Kademeli ve Döndürülmüş)",
+    "Bakış Açısı Çizimler (İzometrik)",
+    "Akış Diyagramları ve Simgeler (P&ID Giriş)",
+    "Süreç Akım Şeması (Flow Chart) Çizimi",
+    "Boru Bağlantıları ve Flanşlar",
+    "Topografik Çizimler ve Arazi Kesitleri",
+    "Kanalizasyon/Altyapı Boy Kesitleri",
+    "Genel Uygulama"
+   ],
+   "kod": "CEV1202"
+  },
+  {
+   "id": "cevre-muhendisligi-genel-kimya-2",
+   "ad": "Kimya II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 7,
+   "zorunluOrani": 0.86,
+   "konuBasliklari": [
+    "Termodinamik. Termodinamiğin 0. ve 1. yasaları. Hess yasası",
+    "Termodinamiğin 2. ve 3. yasaları. Entropi. Serbest enerji",
+    "Asitler ve bazlar. Asit baz tanımları. İyonik denge, pH ve pOH",
+    "Asit ve bazların iyonlaşma sabitleri. Hidroliz. Ortak iyon etkisi. Tampon çözeltiler",
+    "Gravimetrik ve volümetrik analiz. Eşdeğer kütle ve normalite. Denklem denkleştirme",
+    "Elektrokimya. Faraday yasası. Pil gösterimleri ve elektrot çeşitleri. Elektromotor kuvvet ve endüstriyel",
+    "Ametaller. Hidrojen, oksijen,karbon, azot, fosfor, kükürt.Halojenler: Flor, Klor, Brom, İyot, Astatin",
+    "Metaller; s-bloku metalleri, p-bloku metalleri. Çinko ailesi metalleri",
+    "Geçiş metalleri. Krom, mangan, demir, kobalt, nikel. Kompleks bileşikleri. Geçiş metallerinin reaksiyonları",
+    "Transition metals. Chromium, manganese, iron, kobalt",
+    "Bakır, gümüş, altın. Elde edilişleri ve kimyasal reaksiyonları",
+    "Çekirdek kimyası. Radyoaktiflik. Çekirdek reaksiyonları",
+    "Organik kimya",
+    "Polimerler ve biyokimya"
+   ],
+   "kod": "CEV1203"
+  },
+  {
    "id": "cevre-muhendisligi-cevre-ekolojisi",
    "ad": "Çevre Ekolojisi",
    "sinif": 1,
    "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.67,
+   "okul": 7,
+   "zorunluOrani": 0.71,
    "konuBasliklari": [
     "Ekoloji ve Genel Tanımı",
     "Ekosistemler",
@@ -285,7 +324,7 @@
     "Populasyon Ekolojisi",
     "Genel Tekrar"
    ],
-   "kod": "CEV1202"
+   "kod": "CEV1204"
   },
   {
    "id": "cevre-muhendisligi-bilgisayar-destekli-teknik-resim",
@@ -310,7 +349,7 @@
     "Prizmatik, Piramidik, Silindirik, konik ve küresel parça çizimleri",
     "Bağlama Elemanları"
    ],
-   "kod": "CEV1203"
+   "kod": "CEV1205"
   },
   {
    "id": "cevre-muhendisligi-bilgisayar-programlama-1",
@@ -335,32 +374,7 @@
     "Fonksiyon tanımı ve fonksiyon çağırımı",
     "Dosya giriş/çıkış işlemleri"
    ],
-   "kod": "CEV1204"
-  },
-  {
-   "id": "cevre-muhendisligi-genel-kimya-2",
-   "ad": "Kimya II",
-   "sinif": 1,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Termodinamik. Termodinamiğin 0. ve 1. yasaları. Hess yasası",
-    "Termodinamiğin 2. ve 3. yasaları. Entropi. Serbest enerji",
-    "Asitler ve bazlar. Asit baz tanımları. İyonik denge, pH ve pOH",
-    "Asit ve bazların iyonlaşma sabitleri. Hidroliz. Ortak iyon etkisi. Tampon çözeltiler",
-    "Gravimetrik ve volumetrik analiz. Eşdeğer kütle ve normalite. Denklem denkleştirme",
-    "Elektrokimya. Faraday yasası. Pil gösterimleri ve elektrot çeşitleri. Elektromotor kuvvet ve endüstriyel",
-    "Ametaller. Hidrojen, oksijen,karbon, azot, fosfor, kükürt.Halojenler: Flor, Klor, Brom, İyot, Astatin",
-    "Metaller; s-bloku metalleri, p-bloku metalleri. Çinko ailesi metalleri",
-    "Geçiş metalleri. Krom, mangan, demir, kobalt, nikel. Kompleks bileşikleri. Geçiş metallerinin reaksiyonları",
-    "Transition metals. Chromium, manganese, iron, cobalt",
-    "Bakır, gümüş, altın. Elde edilişleri ve kimyasal reaksiyonları",
-    "Çekirdek kimyası. Radyoaktiflik. Çekirdek reaksiyonları",
-    "Organik kimya",
-    "Polimerler ve biyokimya"
-   ],
-   "kod": "CEV1205"
+   "kod": "CEV1206"
   },
   {
    "id": "cevre-muhendisligi-statik-mukavemet",
@@ -385,7 +399,7 @@
     "Burulma zorlanması",
     "Uygulamalar"
    ],
-   "kod": "CEV1206"
+   "kod": "CEV1207"
   },
   {
    "id": "cevre-muhendisligi-genel-fizik-2",
@@ -410,14 +424,39 @@
     "Faraday Yasası",
     "İndüktans"
    ],
-   "kod": "CEV1207"
+   "kod": "CEV1208"
+  },
+  {
+   "id": "cevre-muhendisligi-cevre-mikrobiyolojisi-1",
+   "ad": "Çevre Mikrobiyolojisi",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 17,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Mikroorganizmaların Tanıtımı, Bakteriler",
+    "Virüsler, Funguslar, Mavi-Yeşil Algler, Parazitler",
+    "Mikroorganizmaların çevresel istekleri, beslenme tipleri, büyümeleri",
+    "Mikroorganizmaların doğadaki dağılımı",
+    "Su kirlenmesi ve Su Kaynaklı Hastalıklar",
+    "Gıda kirlenmesi ve Gıda Kaynaklı Hastalıklar",
+    "Mikrobiyal Kontrol ve Tanı Yöntemleri",
+    "Çevre Kirlenmesi ile Mücadele Yolları",
+    "Hava Kirliliği ve Mikroorganizmalar",
+    "Endüstriyel Mikrobiyoloji, Fermentasyon Yöntemleri ve Biyosentez",
+    "Mikroorganizmalardan Yararlanma, Besin ve Biyogaz",
+    "Biyotransformasyon, Biyoremediasyon ve Biyosensörler",
+    "Araştırma, Sunumlar ve Tartışmalar",
+    "Genel tekrar"
+   ],
+   "kod": "CEV2101"
   },
   {
    "id": "cevre-muhendisligi-cevre-kimyasi-1",
    "ad": "Çevre Kimyası I",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 13,
+   "okul": 15,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Laboratuvar güvenlik kuralları, cihaz tanıtımı",
@@ -435,31 +474,6 @@
     "Laboratuvar sınavı",
     "Ders Tekrarı"
    ],
-   "kod": "CEV2101"
-  },
-  {
-   "id": "cevre-muhendisligi-akiskanlar-mekanigi",
-   "ad": "Akışkanlar Mekaniği",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 12,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Temel kavramlar, Akışkanların Özellikleri",
-    "Boyutlar ve birimler",
-    "Akışkanların Statiği",
-    "Manometreler ve Uygulamaları",
-    "Düzlemsel yüzeylere gelen basınç kuvveti, Uygulamalar",
-    "Akışkanların Kinematiği",
-    "Bir Boyutlu Akımların Temel Denklemleri",
-    "İdeal akışkanların bir boyutlu akımları",
-    "Bernoulli Denkleminin Pratikteki Uygulamaları",
-    "İmpuls Momentum Denklemi ve uygulamaları",
-    "Boru dirseğine gelen kuvvet ve uygulamaları",
-    "Gerçek Akışkanların Bir Boyutlu Akımları",
-    "Su jeti",
-    "Uygulamalar"
-   ],
    "kod": "CEV2102"
   },
   {
@@ -467,8 +481,8 @@
    "ad": "Diferansiyel Denklemler",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 12,
-   "zorunluOrani": 1.0,
+   "okul": 14,
+   "zorunluOrani": 0.86,
    "konuBasliklari": [
     "Giriş, mühendislikte diferensiyel denklemler",
     "Birinci mertebe denklemler (Ayrıştırılabilir Denklemler, Homojen denklemler)",
@@ -488,12 +502,37 @@
    "kod": "CEV2103"
   },
   {
+   "id": "cevre-muhendisligi-akiskanlar-mekanigi",
+   "ad": "Akışkanlar Mekaniği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 14,
+   "zorunluOrani": 0.93,
+   "konuBasliklari": [
+    "Temel kavramlar, Akışkanların Özellikleri",
+    "Boyutlar ve birimler",
+    "Akışkanların Statiği",
+    "Manometreler ve Uygulamaları",
+    "Düzlemsel yüzeylere gelen basınç kuvveti, Uygulamalar",
+    "Akışkanların Kinematiği",
+    "Bir Boyutlu Akımların Temel Denklemleri",
+    "İdeal akışkanların bir boyutlu akımları",
+    "Bernoulli Denkleminin Pratikteki Uygulamaları",
+    "İmpuls Momentum Denklemi ve uygulamaları",
+    "Boru dirseğine gelen kuvvet ve uygulamaları",
+    "Gerçek Akışkanların Bir Boyutlu Akımları",
+    "Su jeti",
+    "Uygulamalar"
+   ],
+   "kod": "CEV2104"
+  },
+  {
    "id": "cevre-muhendisligi-istatistik",
    "ad": "İstatistik",
    "sinif": 2,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.88,
+   "okul": 9,
+   "zorunluOrani": 0.89,
    "konuBasliklari": [
     "Çevresel sorunlar ve istatistik",
     "İstatistik Tanımı ve Çevresel Veri",
@@ -510,7 +549,57 @@
     "Korelasyon Analizleri I",
     "Korelasyon Analizleri II"
    ],
-   "kod": "CEV2104"
+   "kod": "CEV2105"
+  },
+  {
+   "id": "cevre-muhendisligi-statik-ve-mukavemet",
+   "ad": "Statik ve Mukavemet",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 8,
+   "zorunluOrani": 0.88,
+   "konuBasliklari": [
+    "Giriş ve Temel İlkeler, Vektörler ve Kuvvetler",
+    "Maddesel noktaların statiği, Rijit cisimler, İç ve Dış Kuvvetler, Bir Noktaya göre moment",
+    "Rijit cisimlerin dengesi, İki boyutlu yapılarda çeşitli mesnet ve bağ tipleri, Düzlemsel yapı sistemleri",
+    "Ağırlık merkezi, Atalet momentleri",
+    "Çubuklardaki iç kuvvetler, normal kuvvet, kesme kuvveti ve eğilme momentinin çizimi",
+    "Kafes sistemin tanımı, Kafes sistemlerin çözüm yöntemleri (Düğüm noktaları yöntemi, kesim yöntemi)",
+    "Gerilme hali",
+    "Şekil değiştirme hali",
+    "Eksenel normal kuvvet",
+    "Kesme kuvveti",
+    "Burulma",
+    "Basit eğilme, Düz eğilme",
+    "Basit eğilme, eğik eğilme",
+    "Burkulma"
+   ],
+   "kod": "CEV2106"
+  },
+  {
+   "id": "cevre-muhendisligi-muhendislik-matematigi",
+   "ad": "Mühendislik Matematiği",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Genel tanımlar, türev tanımı ve basit uygulamaları",
+    "Mühendislikte alan ve hacim hesaplamalarında diferansiyel",
+    "Dif. Denk. Tanımı. Sınıflandırılması, mertebe ve çözüm türleri",
+    "Birinci mertebe Dif. Denk., Lineer Dif. Denk",
+    "Değişkenlere ayrılabilen Dif. Denk",
+    "Değişkenlere ayrılamayan Dif. Denk",
+    "Homojen, Homojen hale getirilebilen tiplerinin tanıtılması ve çözüm yöntemleri/",
+    "Tam Dif. Denk. ve çözüm yöntemleri",
+    "Yüksek mertebeden Dif. Denk.",
+    "İkinci Mertebeden Dif. Denk./İkinci Mertebeden Sabit Katsayılı Denklemlerin Özel ve Genel Çözüm Yöntemleri",
+    "Değişkenlere ayrılabilen Dif. Denk. ve çözüm yöntemleri",
+    "Euler Dif. Denk./ Dif. Denk. Sistemler",
+    "Riccati Dif. Denk / Dif. Denk. Sistemleri",
+    "Riccati Dif. Denk / Dif. Denk. Sistemleri"
+   ],
+   "kod": "CEV2107"
   },
   {
    "id": "cevre-muhendisligi-ekoloji",
@@ -535,32 +624,32 @@
     "Doğanın Korunması -Ekolojik Denge -Kirlenmenin Önlenmesi -Biyolojik Çeşitliliğin Korunması",
     "Çevresel Koruma ve Düzenlemede Yeni Yaklaşımlar -Çevre Hukuku -Çevre Politikası -Çevre Ekonomisi -Çevre"
    ],
-   "kod": "CEV2105"
+   "kod": "CEV2108"
   },
   {
-   "id": "cevre-muhendisligi-muhendislik-matematigi",
-   "ad": "Mühendislik Matematiği",
+   "id": "cevre-muhendisligi-olcme-bilgisi",
+   "ad": "Ölçme Bilgisi",
    "sinif": 2,
    "donem": "Güz",
    "okul": 5,
-   "zorunluOrani": 1.0,
+   "zorunluOrani": 0.6,
    "konuBasliklari": [
-    "Genel tanımlar, türev tanımı ve basit uygulamaları",
-    "Mühendislikte alan ve hacim hesaplamalarında diferansiyel",
-    "Dif. Denk. Tanımı. Sınıflandırılması, mertebe ve çözüm türleri",
-    "Birinci mertebe Dif. Denk., Lineer Dif. Denk",
-    "Değişkenlere ayrılabilen Dif. Denk",
-    "Değişkenlere ayrılamayan Dif. Denk",
-    "Homojen, Homojen hale getirilebilen tiplerinin tanıtılması ve çözüm yöntemleri/",
-    "Tam Dif. Denk. ve çözüm yöntemleri",
-    "Yüksek mertebeden Dif. Denk.",
-    "İkinci Mertebeden Dif. Denk./İkinci Mertebeden Sabit Katsayılı Denklemlerin Özel ve Genel Çözüm Yöntemleri",
-    "Değişkenlere ayrılabilen Dif. Denk. ve çözüm yöntemleri",
-    "Euler Dif. Denk./ Dif. Denk. Sistemler",
-    "Riccati Dif. Denk / Dif. Denk. Sistemleri",
-    "Riccati Dif. Denk / Dif. Denk. Sistemleri"
+    "Ölçme Bilgisinin Tanımı, Ölçü Birimleri, Ölçü Hataları",
+    "Basit Ölçü Aletleri",
+    "Yatay Uzunlukların Ölçülmesi. Eğik Ölçü Yöntemi. Yatay Ölçü Yöntemi. Hata Sınırları",
+    "Arazi Parçalarının Ölçülmesi. Bağlama Yöntemi",
+    "Dik koordinat Yöntemi. Kutupsal koordinat Yöntemi",
+    "Alan Hesapları. Doğal Değerlere Göre Alan Hesapları",
+    "Koordinatlara Göre Alan Hesapları. Grafik Hesap Şekli. Planimetre ile Alan Hesabı",
+    "Teodolit Yatay ve Düşey Açı Ölçümü. Teodolit Türleri",
+    "Yatay Açıların Ölçülmesi. Düşey Açıların Ölçülmesi",
+    "Poligon Ölçmeleri ve Hesapları. Temel Ödevler",
+    "Poligon Hesapları. Bağlı Poligon Hesabı",
+    "Kapalı Poligon Hesabı. Açık Poligon Hesabı",
+    "Nirengi",
+    "Takeometrik Alım"
    ],
-   "kod": "CEV2106"
+   "kod": "CEV2109"
   },
   {
    "id": "cevre-muhendisligi-muhendislik-mekanigi",
@@ -585,32 +674,7 @@
     "İş kuvvet alanı",
     "Potansiyel ve kinetik enerji. Titreşim"
    ],
-   "kod": "CEV2107"
-  },
-  {
-   "id": "cevre-muhendisligi-statik-ve-mukavemet",
-   "ad": "Statik ve Mukavemet",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, Kuvvet tarifi, Bileşen ve Bileşke Kavramları",
-    "Kuvvet ve Moment",
-    "Statik Denge ve Denge Denklemleri",
-    "Rijit Cismin Düzlemde Dengesi",
-    "Taşıyıcı Sistemler ve Mesnet Reaksiyonları_I",
-    "Taşıyıcı Sistemler ve Mesnet Reaksiyonları_II",
-    "Mukavemete Giriş",
-    "Kafes ve Çerçeve Sistemler",
-    "İç Kuvvetler ve Kesit Tesirleri_I",
-    "İç Kuvvetler ve Kesit Tesirleri_II",
-    "Normal Kuvvet ve Çekme - Basma Gerilmesi_I",
-    "Normal Kuvvet ve Çekme - Basma Gerilmesi_II",
-    "Kesme Kuvveti ve Kesme Gerilmesi",
-    "Eğilme Momenti ve Eğilme Gerilmesi"
-   ],
-   "kod": "CEV2108"
+   "kod": "CEV2110"
   },
   {
    "id": "cevre-muhendisligi-mikrobiyoloji",
@@ -635,89 +699,38 @@
     "Laboratuvar uygulama sınavı",
     "Genel Tekrar"
    ],
-   "kod": "CEV2109"
-  },
-  {
-   "id": "cevre-muhendisligi-olcme-bilgisi",
-   "ad": "Ölçme Bilgisi",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 0.67,
-   "konuBasliklari": [
-    "Ölçme Bilgisinin Tanımı, Ölçü Birimleri, Ölçü Hataları",
-    "Basit Ölçü Aletleri",
-    "Yatay Uzunlukların Ölçülmesi. Eğik Ölçü Yöntemi. Yatay Ölçü Yöntemi. Hata Sınırları",
-    "Arazi Parçalarının Ölçülmesi. Bağlama Yöntemi",
-    "Dik koordinat Yöntemi. Kutupsal koordinat Yöntemi",
-    "Alan Hesapları. Doğal Değerlere Göre Alan Hesapları",
-    "Koordinatlara Göre Alan Hesapları. Grafik Hesap Şekli. Planimetre ile Alan Hesabı",
-    "Teodolit Yatay ve Düşey Açı Ölçümü. Teodolit Türleri",
-    "Yatay Açıların Ölçülmesi. Düşey Açıların Ölçülmesi",
-    "Poligon Ölçmeleri ve Hesapları. Temel Ödevler",
-    "Poligon Hesapları. Bağlı Poligon Hesabı",
-    "Kapalı Poligon Hesabı. Açık Poligon Hesabı",
-    "Nirengi",
-    "Takeometrik Alım"
-   ],
-   "kod": "CEV2110"
-  },
-  {
-   "id": "cevre-muhendisligi-cevre-yonetimi",
-   "ad": "Çevre Yönetimi",
-   "sinif": 2,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 0.33,
-   "konuBasliklari": [
-    "Tanışma, ders içeriğinin tanıtımı, giriş, genel kavramlar (çevre, ekoloji, yönetim, hukuk,vb.)",
-    "Çevre Yönetimi kavramı ve kapsamı, Çevre-Ekonomi İlişkisi",
-    "Klasik çevre problemleri, modern çevre problemleri",
-    "Küresel Çevre Problemleri ve yönetim araçları",
-    "Kirlilik Kontrol Stratejileri",
-    "Çevre Yönetim Sistemleri ve standartları",
-    "Çevresel Etki Değerlendirmesi, rapor hazırlama süreçleri",
-    "Çevre Teknolojisindeki gelişmeler ve olası riskler",
-    "Türkiye’de çevresel problemler ve politikalar",
-    "Çevre Yönetiminde Ulusal ve uluslararası sözleşmeler",
-    "Öğrenci Sunumları",
-    "Öğrenci Sunumları",
-    "Öğrenci Sunumları",
-    "Öğrenci sunumları"
-   ],
    "kod": "CEV2111"
   },
   {
-   "id": "cevre-muhendisligi-cevre-mikrobiyolojisi-1",
-   "ad": "Çevre Mikrobiyolojisi",
+   "id": "cevre-muhendisligi-akiskanlar-mekanigi-ve-hidrolik",
+   "ad": "Akışkanlar Mekaniği ve Hidrolik",
    "sinif": 2,
-   "donem": "Bahar",
-   "okul": 14,
+   "donem": "Güz",
+   "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
-    "Mikroorganizmaların Tanıtımı, Bakteriler",
-    "Virüsler, Funguslar, Mavi-Yeşil Algler, Parazitler",
-    "Mikroorganizmaların çevresel istekleri, beslenme tipleri, büyümeleri",
-    "Mikroorganizmaların doğadaki dağılımı",
-    "Su kirlenmesi ve Su Kaynaklı Hastalıklar",
-    "Gıda kirlenmesi ve Gıda Kaynaklı Hastalıklar",
-    "Mikrobiyal Kontrol ve Tanı Yöntemleri",
-    "Çevre Kirlenmesi ile Mücadele Yolları",
-    "Hava Kirliliği ve Mikroorganizmalar",
-    "Endüstriyel Mikrobiyoloji, Fermentasyon Yöntemleri ve Biyosentez",
-    "Mikroorganizmalardan Yararlanma, Besin ve Biyogaz",
-    "Biyotransformasyon, Biyoremediasyon ve Biyosensörler",
-    "Araştırma, Sunumlar ve Tartışmalar",
-    "Genel tekrar"
+    "Akışkanların özellikleri",
+    "Akışkanların statiği-1",
+    "Akışkanların statiği-2",
+    "Akışkanların statiği-3",
+    "Akışkanların kinematiği",
+    "Akışkanların dinamiği-1",
+    "Akışkanların dinamiği-2",
+    "Akışkanların dinamiği-3",
+    "Akışkanların dinamiği-4",
+    "İdeal ve gerçek akışkanlar",
+    "Batık cisimlerin hidrodinamiği",
+    "Potansiyel akım teorisine giriş",
+    "Boyut analizi"
    ],
-   "kod": "CEV2201"
+   "kod": "CEV2112"
   },
   {
    "id": "cevre-muhendisligi-cevre-kimyasi-2",
    "ad": "Çevre Kimyası II",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 12,
+   "okul": 14,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Giriş, Parametre Tanımlamaları, Numune Alma ve Koruma",
@@ -735,15 +748,15 @@
     "Yağ ve Gres / Yağ ve Gres",
     "Enstrümantal Analiz: Kromotografik Analiz Yöntemleri / Enstrümantal Analiz: Kromotografik Analiz Yöntemleri"
    ],
-   "kod": "CEV2202"
+   "kod": "CEV2201"
   },
   {
    "id": "cevre-muhendisligi-hidrolik",
    "ad": "Hidrolik",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 12,
-   "zorunluOrani": 1.0,
+   "okul": 14,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "Giriş, Hidrolikte Kullanılan Temel Büyüklükler",
     "Boyutlar ve Birimler, Birim Sistemleri",
@@ -760,15 +773,15 @@
     "Kanal Akımları",
     "Su yüzeyinde Yerel Değişimler, Hidrolik Sıçrama"
    ],
-   "kod": "CEV2203"
+   "kod": "CEV2202"
   },
   {
    "id": "cevre-muhendisligi-malzeme-bilimi",
    "ad": "Malzeme Bilimi",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 10,
-   "zorunluOrani": 0.7,
+   "okul": 12,
+   "zorunluOrani": 0.67,
    "konuBasliklari": [
     "Malzeme Bilimine Giriş",
     "Atomik yapı,atomlarası bağlar ve özellikleri",
@@ -785,6 +798,31 @@
     "Kompozitler",
     "Kompozitler"
    ],
+   "kod": "CEV2203"
+  },
+  {
+   "id": "cevre-muhendisligi-termodinamik",
+   "ad": "Termodinamik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 10,
+   "zorunluOrani": 0.7,
+   "konuBasliklari": [
+    "Temel Kavramlar (Sistem, Hal, Özellik, İşlem, Hal ve Yol Fonksiyonları)",
+    "Temel Kavramlar (Kararlı Hal, Tekdüze, Denge, Enerjinin Biçimleri, Basınç, Sıcaklık)",
+    "Temel Kavramlar (Basınç, Sıcaklık)",
+    "Sıcaklık ve Termodinamiğin Sıfırıncı Yasası",
+    "İdeal Gaz Yasası, Gerçek Gazlar",
+    "Saf Maddenin Özellikleri (Saf Maddenin Faz Değişimi)",
+    "Saf Maddenin Özellikleri (Faz Değişimi için Özellik Diyagramları)",
+    "Saf Maddenin Özellikleri (Özellik Tabloları), Entalpi, Örnek Soru Çözümleri",
+    "İş, Kinetik Enerji ve İş, Kuvvetler (Korunumlu, Korunumsuz), Mekanik Enerjinin Korunumu",
+    "Genleşme/Sıkıştırma İşi",
+    "İzotermal Gaz Genleşmesi, Örnek Soru Çözümleri",
+    "Isı (Isı Geçişi, Isı Kapasitesi ve Özgül Isı), Termodinamiğin Birinci Yasası: Kapalı Sistemler",
+    "İç Enerji, Joule Serbest Genleşmesi, Örnek Soru Çözümleri",
+    "Joule-Thomson Deneyi (Entalpi)"
+   ],
    "kod": "CEV2204"
   },
   {
@@ -792,8 +830,8 @@
    "ad": "Hidroloji",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 8,
-   "zorunluOrani": 1.0,
+   "okul": 9,
+   "zorunluOrani": 0.89,
    "konuBasliklari": [
     "Hidrolojinin tarifi ve konusu",
     "Hidrolojik Devre",
@@ -813,27 +851,26 @@
    "kod": "CEV2205"
   },
   {
-   "id": "cevre-muhendisligi-termodinamik",
-   "ad": "Termodinamik",
+   "id": "cevre-muhendisligi-zemin-mekanigi",
+   "ad": "Zemin Mekaniği",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 8,
-   "zorunluOrani": 0.88,
+   "okul": 7,
+   "zorunluOrani": 0.43,
    "konuBasliklari": [
-    "Kullanılabilirlik, tersinmezlik II. Yasa verimi",
-    "İdeal çevrimler",
-    "Otto, Diesel ve karma çevrimler",
-    "Stirling ve Ericsson çevrimleri",
-    "Brayton çevrimi ve uygulamaları",
-    "Tepkili çevrim",
-    "Rankine çevrimi ve uygulamaları",
-    "Birleşik ısı güç üretimi",
-    "Isı pompaları",
-    "Soğutma makineleri",
-    "Buhar sıkıştırmalı soğutma çevrimleri",
-    "Gaz sıkıştırmalı soğutma çevrimleri",
-    "Soğurmalı soğutma sistemleri",
-    "Dönem Sonu Değerlendirmesi"
+    "Zemin Mekaniğine Giriş, Zeminlerin Oluşumu ve Zemin Mekaniği’nin Konusu",
+    "Zeminlerin Temel Fiziksel Özellikleri: Temel Fiziksel Özelliklerin Tanımı",
+    "Zeminlerin Temel Fiziksel Özellikleri: Temel Özelliklerin Belirlenmesi",
+    "Zeminlerin Temel Fiziksel Özellikleri: Temel Fiziksel Özellikle Arasındaki Bağlantılar",
+    "Zeminlerin Sınıflandırılması: Tane Çapı Dağılım Eğrisi",
+    "Zeminlerin Sınıflandırılması: Zemin Sınıflandırma Sistemleri",
+    "Zeminde su",
+    "Zeminlerin Geçirimliliği:Darcy Yasası",
+    "Zeminlerin Geçirimliliği:Geçirimlilik Katsayısının Belirlenmesi",
+    "Zeminlerin Geçirimliliği:Tabakalı Zeminlerin Geçirimlilik Katsayısı",
+    "Zeminde Su Akımları: Giriş",
+    "Zeminde Su Akımları: Akım Ağı",
+    "Yılsonu Sınavı"
    ],
    "kod": "CEV2206"
   },
@@ -863,26 +900,27 @@
    "kod": "CEV2207"
   },
   {
-   "id": "cevre-muhendisligi-zemin-mekanigi",
-   "ad": "Zemin Mekaniği",
+   "id": "cevre-muhendisligi-sayisal-analiz",
+   "ad": "Sayısal Analiz",
    "sinif": 2,
    "donem": "Bahar",
-   "okul": 6,
-   "zorunluOrani": 0.5,
+   "okul": 5,
+   "zorunluOrani": 0.4,
    "konuBasliklari": [
-    "Zemin Mekaniğine Giriş, Zeminlerin Oluşumu ve Zemin Mekaniği’nin Konusu",
-    "Zeminlerin Temel Fiziksel Özellikleri: Temel Fiziksel Özelliklerin Tanımı",
-    "Zeminlerin Temel Fiziksel Özellikleri: Temel Özelliklerin Belirlenmesi",
-    "Zeminlerin Temel Fiziksel Özellikleri: Temel Fiziksel Özellikle Arasındaki Bağlantılar",
-    "Zeminlerin Sınıflandırılması: Tane Çapı Dağılım Eğrisi",
-    "Zeminlerin Sınıflandırılması: Zemin Sınıflandırma Sistemleri",
-    "Zeminde su",
-    "Zeminlerin Geçirimliliği:Darcy Yasası",
-    "Zeminlerin Geçirimliliği:Geçirimlilik Katsayısının Belirlenmesi",
-    "Zeminlerin Geçirimliliği:Tabakalı Zeminlerin Geçirimlilik Katsayısı",
-    "Zeminde Su Akımları: Giriş",
-    "Zeminde Su Akımları: Akım Ağı",
-    "Yılsonu Sınavı"
+    "Sayısal yöntemlere giriş, hata hesabı, hata türleri",
+    "Sayısal hesaplamalar için kullanılacak MATLAB işlemleri",
+    "Lineer olmayan denklemlerin çözümü, grafik yöntemi",
+    "Kesme yöntemi ve programlanması",
+    "Newton yöntemi ve programlanması",
+    "Matris cebiri, lineer denklem sistemleri",
+    "Lineer denklem sistemlerinin sayısal çözümleri, Gauss eliminasyon metodu",
+    "Jacobi iterasyon metodu",
+    "İnterpolasyon, Lagrange interpolasyon polinomu",
+    "Sonlu farklar, Newton interpolasyon polinomu",
+    "Sayısal Türev",
+    "Sayısal integral",
+    "Adi diferansiyel denklemlerin sayısal çözümleri, Euler yöntemleri",
+    "Runge-Kutta yöntemleri"
    ],
    "kod": "CEV2208"
   },
@@ -937,6 +975,31 @@
    "kod": "CEV2210"
   },
   {
+   "id": "cevre-muhendisligi-cografi-bilgi-sistemleri",
+   "ad": "Coğrafi Bilgi Sistemleri",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Genel Kavramlar",
+    "Uydular",
+    "Algılama sistemleri ve uydu görüntülerini yorumlama teknikleri",
+    "Çevre problemlerinde uzaktan algılama tekniklerinin kullanılması",
+    "Coğrafi bilgi sistemleri (CBS)-1",
+    "Coğrafi bilgi sistemleri (CBS)-2",
+    "Coğrafi bilgi sistemleri (CBS)-3",
+    "Coğrafi bilgi sistemleri (CBS)-4",
+    "Tanımı,kullanımı ve uygulama alanları",
+    "CBS yazılımları-1",
+    "CBS yazılımları-2",
+    "Çevre problemlerinde CBS kullanımı",
+    "Türkiye ve Dünyadaki uygulamaları",
+    "Genel Tekrar"
+   ],
+   "kod": "CEV2211"
+  },
+  {
    "id": "cevre-muhendisligi-bilgisayar-destekli-tasarim",
    "ad": "Bilgisayar Destekli Tasarım",
    "sinif": 2,
@@ -959,7 +1022,7 @@
     "Endüstriyel Uygulama II (Televizyon Kumandası)",
     "Endüstriyel Uygulama III (Otomobil Jantı)"
    ],
-   "kod": "CEV2211"
+   "kod": "CEV2212"
   },
   {
    "id": "cevre-muhendisligi-temel-islemler-1",
@@ -983,31 +1046,6 @@
     "Karbon adsorpsiyonu",
     "Filtrasyon",
     "Membran Prosesler"
-   ],
-   "kod": "CEV2212"
-  },
-  {
-   "id": "cevre-muhendisligi-cografi-bilgi-sistemleri",
-   "ad": "Coğrafi Bilgi Sistemleri",
-   "sinif": 2,
-   "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Temel harita bilgileri ve CBS nin tarihsel gelişimi",
-    "Bilgi Sistemleri",
-    "Veri toplama teknikleri",
-    "Veri tabanı tasarımı",
-    "Ormancılıkta konumsal veriler",
-    "Veri yönetimi",
-    "Konumsal analizler",
-    "Harita tasarımı ve sunumu",
-    "CBS de sistem tasarımı",
-    "CBS yazılım-donanım ve organizasyonları",
-    "CBS Uygulamaları",
-    "Ormancılıkta CBS Uygulamaları",
-    "Orman Bilgi Sistemi",
-    "Türkiye Ulusal Coğrafi Bilgi Sistemi"
    ],
    "kod": "CEV2213"
   },
@@ -1041,8 +1079,8 @@
    "ad": "İş Sağlığı ve Güvenliği I",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 12,
-   "zorunluOrani": 1.0,
+   "okul": 14,
+   "zorunluOrani": 0.93,
    "konuBasliklari": [
     "İş Sağlığı ve Güvenliği Kavramı-Tarihçesi-İlkeleri",
     "İş Sağlığı ve Güvenliği Mevzuatı",
@@ -1060,6 +1098,31 @@
     "İSGB - OSGB ve Acil Durum Planları"
    ],
    "kod": "CEV3101"
+  },
+  {
+   "id": "cevre-muhendisligi-su-temini",
+   "ad": "Su Temini",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 9,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Su getirme tesislerinin projelendirilmesi ve genel durum",
+    "Çeşitli yöntemlerle gelecek nüfusun hesaplanması",
+    "Su ihtiyaçlarının belirlenmesi ve su temini ve su alma yapıları",
+    "Su haznelerinin görevleri ve tipleri ve Hazne yeri ve kotunun belirlenmesi ve Hazne hacminin hesaplanması",
+    "Pompa hesapları ve pompa merkezi boyutlandırılması",
+    "İçme suyu dağıtım şebekesi hidrolik hesapları",
+    "Ölünokta yöntemi ile şebeke boyutlandırılması",
+    "Çözüm yöntemleri",
+    "Düğüm noktalarının detaylandırılmaları ve çizimleri",
+    "Bir su getirme projesi içeriği ve açıklamaları",
+    "Proje ve çizim esasları",
+    "Uygulama ve örnek proje tanıtımı",
+    "Metraj ve keşifler",
+    "Şebeke işletimi ve benzeşimleri ile kalite kontrolü"
+   ],
+   "kod": "CEV3102"
   },
   {
    "id": "cevre-muhendisligi-hava-kirliligi-ve-kontrolu",
@@ -1084,31 +1147,6 @@
     "Küresel Isınma",
     "Toksik Hava Kirleticiler"
    ],
-   "kod": "CEV3102"
-  },
-  {
-   "id": "cevre-muhendisligi-su-temini",
-   "ad": "Su Temini",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Su getirme tesislerinin projelendirilmesi ve genel durum",
-    "Çeşitli yöntemlerle gelecek nüfusun hesaplanması",
-    "Su ihtiyaçlarının belirlenmesi ve su temini ve su alma yapıları",
-    "Su haznelerinin görevleri ve tipleri ve Hazne yeri ve kotunun belirlenmesi ve Hazne hacminin hesaplanması",
-    "Pompa hesapları ve pompa merkezi boyutlandırılması",
-    "İçme suyu dağıtım şebekesi hidrolik hesapları",
-    "Ölünokta yöntemi ile şebeke boyutlandırılması",
-    "Çözüm yöntemleri",
-    "Düğüm noktalarının detaylandırılmaları ve çizimleri",
-    "Bir su getirme projesi içeriği ve açıklamaları",
-    "Proje ve çizim esasları",
-    "Uygulama ve örnek proje tanıtımı",
-    "Metraj ve keşifler",
-    "Şebeke işletimi ve benzeşimleri ile kalite kontrolü"
-   ],
    "kod": "CEV3103"
   },
   {
@@ -1116,8 +1154,8 @@
    "ad": "Gürültü Kirliliği ve Kontrolü",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 5,
-   "zorunluOrani": 0.2,
+   "okul": 8,
+   "zorunluOrani": 0.25,
    "konuBasliklari": [
     "Ders Tanıtımı ve gürültü kirliliği önemi",
     "Ses ve Gürültü ve Gürültünün Etkileri-1",
@@ -1137,11 +1175,36 @@
    "kod": "CEV3104"
   },
   {
+   "id": "cevre-muhendisligi-kati-atik-yonetimi",
+   "ad": "Katı Atık Yönetimi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Katı atık tanımı ve yönetimi ile genel kavramlar",
+    "Katı atıkların fiziksel ve kimyasal özellikleri",
+    "Katı atıkların toplanması ve toplama yöntemleri",
+    "Evsel katı atıkların toplanması ve transferi",
+    "Katı atıkların bertarafı ve bertaraf yöntemleri",
+    "Düzenli depolama alanları, özellikleri ve tasarım kriterleri",
+    "Sızıntı suyu ve depo gazı için gerekli hesaplamalar",
+    "Kompostlama ve yasal mevzuat",
+    "Atık yakma prosesleri",
+    "Atık bertaraf tesisleri güncel uygulamalar, yasal yönetmelik",
+    "Atık minimizasyonu, kaynağında azaltım",
+    "Geri kazanma işlemleri ve uygulamaları",
+    "Geri dönüşüm ve ayırma işlemleri",
+    "Katı atık yönetmeliğinin incelenmesi"
+   ],
+   "kod": "CEV3105"
+  },
+  {
    "id": "cevre-muhendisligi-hava-kirliligi",
    "ad": "Hava Kirliliği",
    "sinif": 3,
    "donem": "Güz",
-   "okul": 4,
+   "okul": 6,
    "zorunluOrani": 1.0,
    "konuBasliklari": [
     "Atmosfer ve Hava Kirliliği ile ilgili temel bilgilendirme",
@@ -1159,7 +1222,33 @@
     "Hava kirliliği ölçüm teknikleri",
     "Dönem Sonu Sınavı"
    ],
-   "kod": "CEV3105"
+   "kod": "CEV3106"
+  },
+  {
+   "id": "cevre-muhendisligi-fiziksel-temel-islemler",
+   "ad": "Fiziksel Temel İşlemler",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Reaksiyon Kinetiği",
+    "Reaksiyon Dereceleri",
+    "Reaktörler-Kesikli",
+    "Reaktörler-Sürekli",
+    "Reaktörler-Tıpa akışlı",
+    "Izgaralar",
+    "Kum Tutucular",
+    "Çöktürme",
+    "Çöktürme",
+    "Koagülasyon",
+    "Flokülasyon",
+    "Havalandırma",
+    "Gaz Transferi",
+    "Flotasyon",
+    "Adsorpsiyon"
+   ],
+   "kod": "CEV3107"
   },
   {
    "id": "cevre-muhendisligi-cevre-muhendisliginde-temel-islemler-1",
@@ -1184,7 +1273,131 @@
     "Membran Prosesler",
     "Çökelme havuzlarının verimi"
    ],
-   "kod": "CEV3106"
+   "kod": "CEV3108"
+  },
+  {
+   "id": "cevre-muhendisligi-kimyasal-temel-islemler",
+   "ad": "Kimyasal Temel İşlemler",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Reaksiyon Kinetiği",
+    "Nötralizasyon İşlemleri",
+    "Redoksa Dayalı İşlemler I,II",
+    "Havalandırma-havayla sıyırma (Fe-Mn, amonyak, uçucu asit giderimi)",
+    "Dezenfeksiyon",
+    "Pıhtılaştırma – Yumaklaştırma",
+    "Kimyasal Çöktürme İşlemleri I",
+    "Kimyasal Çöktürme İşlemleri II",
+    "Sertlik Giderme İşlemleri / Suların Stabilizasyonu",
+    "İyon Değiştirme",
+    "Adsorbsiyon İşlemleri",
+    "İleri oksidasyon yöntemleri (Ozon, UV, Fenton, ultrasound)",
+    "Elektrokimyasal yöntemler( elektrokoagülasyon/flotasyon, elektrooksidasyon, elektrofenton, elektrodiyaliz)"
+   ],
+   "kod": "CEV3109"
+  },
+  {
+   "id": "cevre-muhendisligi-cevre-biyoteknolojisi",
+   "ad": "Çevre Biyoteknolojisi",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Biyoteknoloji uygulamalarına geneş bakış",
+    "Tehlikeli ve zararlı atıkların gideriminde biyoteknolojik prosesler",
+    "Biyodegredasyon ve enzimler",
+    "Organik maddeler ve biyodegredasyon",
+    "Biyodegredasyon kinetiği",
+    "Mikrobiyal reaksiyonlarda enerji",
+    "McCarty teoremleri",
+    "Mikrobiyal reaksiyonlar ve büyüme",
+    "Nitrifikasyon ve denitrifikasyon",
+    "Fermentasyon reaksiyonlarına uygulamalar",
+    "Metallarin giderilmesi",
+    "Sulfat indirgeme reaksiyonlar",
+    "Metan üretim reaksiyonları",
+    "Petrokimyasal atıkların parçalanma reaksiyonları"
+   ],
+   "kod": "CEV3110"
+  },
+  {
+   "id": "cevre-muhendisligi-kimyasal-prosesler",
+   "ad": "Kimyasal Prosesler",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Kimyasal Kavramlar",
+    "Kimyasal Proseslerin Tanımı Ve Önemi",
+    "Kimyasal Oksidasyonun Esasları",
+    "Kimyasal Oksidasyona Dayanan Prosesler",
+    "Kimyasal Oksidasyon Uygulamaları",
+    "Elektrokimyasal Korozyon Ve Kontrolu",
+    "Dezenfeksiyon",
+    "Kimyasal Çöktürmenin Esasları",
+    "Kimyasal Çöktürmeye Dayanan Prosesler",
+    "Kimyasal Çöktürme İle Metallerin Arıtılması",
+    "Kimyasal Çöktürme İle Fosfor Giderilmesi",
+    "İyon Değiştirme",
+    "Sularda Sertlik Ve Giderme Yöntemleri",
+    "Geliştirilmekte Olan Kimyasal Prosesler"
+   ],
+   "kod": "CEV3111"
+  },
+  {
+   "id": "cevre-muhendisligi-su-kalitesi-kontrolu",
+   "ad": "Su Kalitesi Kontrolü",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.33,
+   "konuBasliklari": [
+    "Temel Kavram Ve İlkeler, Çevre Kirlenmesinin Kaynakları Ve Yüzyılımızda Çevre Mühendisliği",
+    "Hidrolojik Çevrim, Suyun Fiziksel Ve Kimyasal Özellikleri Ve Kirletici Unsurlar",
+    "Suyu Kirleten Spesifik Kirleticiler, Toksik Maddeler, Pestisitler, Petrokimyasallar",
+    "Akarsuların Oksijen Kazanımı, Akarsuların Oksijen Tüketimi",
+    "Göllerin oluşumu ve tipleri, göllerde besin seviyesi ve göllere atık su deşarjı",
+    "Deniz suyunun fiziksel özellikleri, deniz suyunun kimyasal özellikleri",
+    "Yeraltı suyunun oluşumu, taşınım süreçleri",
+    "Su kalitesi yönetimi, standartlar ve ölçüm yöntemleri, içme sularının arıtımı ve atık suların arıtımı",
+    "Modellerin gelişimi, modellerin matematiksel yapısı ve modellerdeki temel ögeler",
+    "Kriter ve standartlar ve dünya ve ülkemizdeki kriterlerin karşılaştırılması",
+    "Yönetmeliğin kanuni dayanağı, yönetmeliğin temel ögeleri ve yönetmelikle ilgili yönergeler",
+    "Tesirlerin teşhis ve tespiti, alternatif projeler",
+    "İlgili yasa ve mevzuatlar, yürütücü kuruluşlar ve çevre mühendislerinin görev ve yetkileri",
+    "Dönemin genel değerlendirilmesi, anlaşılmayan konuların gözden geçirilmesi ve dersle ilgili özeleştiriler"
+   ],
+   "kod": "CEV3112"
+  },
+  {
+   "id": "cevre-muhendisligi-enerji-ve-cevre",
+   "ad": "Enerji ve Çevre",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Giriş, enerji kaynakları, enerji tüketimi",
+    "Sera gazı etkisi, küresel ısınma, asit yağmurları",
+    "Fosil enerji kaynakları ve çevresel etkileri - Kömür, petrol ve doğalgaz",
+    "Nükleer Enerji ve çevresel etkileri",
+    "Yenilenebilir Enerji Kaynakları (YEKA) 1 – Rüzgar ve güneş enerjileri",
+    "Yenilenebilir Enerji Kaynakları (YEKA) 2 – Hidrolik, jeotermal ve biyokütle enerjileri",
+    "YEKA'ların çevresel etkileri - Enerji kaynaklarının çevresel etki karşılaştırılması (Yaşam Döngü Analizi)",
+    "Ulaştırma modları ve çevresel etkileri",
+    "Yalıtımın çevre üzerindeki etkisi",
+    "Çevresel etki değerlendirmesi (ÇED) – Tanım, temel kavramlar",
+    "Enerji ve ÇED Yasası uygulamaları",
+    "Enerji ve çevre ekonomisi – teknolojik gelişmeler",
+    "Öğrenci sunumları",
+    "Öğrenci sunumları"
+   ],
+   "kod": "CEV3113"
   },
   {
    "id": "cevre-muhendisligi-kati-atiklar",
@@ -1210,32 +1423,7 @@
     "Seminer",
     "Dönem Sonu Sınavı"
    ],
-   "kod": "CEV3107"
-  },
-  {
-   "id": "cevre-muhendisligi-sayisal-analiz",
-   "ad": "Sayısal Analiz",
-   "sinif": 3,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 0.67,
-   "konuBasliklari": [
-    "Sayısal yöntemlere giriş, hata hesabı, hata türleri",
-    "Sayısal hesaplamalar için kullanılacak MATLAB işlemleri",
-    "Lineer olmayan denklemlerin çözümü, grafik yöntemi",
-    "Kesme yöntemi ve programlanması",
-    "Newton yöntemi ve programlanması",
-    "Matris cebiri, lineer denklem sistemleri",
-    "Lineer denklem sistemlerinin sayısal çözümleri, Gauss eliminasyon metodu",
-    "Jacobi iterasyon metodu",
-    "İnterpolasyon, Lagrange interpolasyon polinomu",
-    "Sonlu farklar, Newton interpolasyon polinomu",
-    "Sayısal Türev",
-    "Sayısal integral",
-    "Adi diferansiyel denklemlerin sayısal çözümleri, Euler yöntemleri",
-    "Runge-Kutta yöntemleri"
-   ],
-   "kod": "CEV3108"
+   "kod": "CEV3114"
   },
   {
    "id": "cevre-muhendisligi-is-sagligi-ve-guvenligi-2",
@@ -1263,6 +1451,81 @@
    "kod": "CEV3201"
   },
   {
+   "id": "cevre-muhendisligi-biyolojik-prosesler",
+   "ad": "Biyolojik Prosesler",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 7,
+   "zorunluOrani": 0.86,
+   "konuBasliklari": [
+    "Giriş, Atıksu ve Çamur Karakterizasyonu",
+    "Metabolik Süreçler",
+    "Mikroorganizmaların Çoğalma Stokiyometrisi",
+    "Mikroorganizmaların Çoğalma Kinetiği",
+    "Geri Devirsiz Aktif Çamur Sistemleri",
+    "Kinetik ve Stokiometrik Katsayıların Belirlenmesi",
+    "Geri Devirli Aktif Çamur Sistemleri",
+    "Karbon Gideren Aktif Çamur Sistemlerinin Tasarımı",
+    "Besi Maddesi Gideren Aktif Çamur Sistemleri-Azot giderimi",
+    "Besi Maddesi Gideren Aktif Çamur Sistemleri-Fosfor Giderimi",
+    "Bağlı büyüme prosesleri",
+    "Yapay sulak alanlar",
+    "Anaerobik Atıksu Arıtımı",
+    "Yenilikçi arıtma teknolojileri"
+   ],
+   "kod": "CEV3202"
+  },
+  {
+   "id": "cevre-muhendisligi-hava-kirliligi-kontrolu",
+   "ad": "Hava Kirliliği Kontrolü",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Giriş. Hava Kirliliği Kontrolu",
+    "Partiküllerin özellikleri",
+    "Çöktürme Odaları",
+    "Siklonlar",
+    "Islak Arıtıcılar",
+    "Islak Arıtıcılar",
+    "Elektrofiltreler",
+    "Torbalı filtreler",
+    "Absorpsiyon sistemleri",
+    "Adsorpsiyon sistemleri",
+    "Biofiltrasyon sistemleri",
+    "DeNOX sistemleri",
+    "DeNOX sistemleri",
+    "Yakma sistemleri"
+   ],
+   "kod": "CEV3203"
+  },
+  {
+   "id": "cevre-muhendisligi-muhendislik-etigi",
+   "ad": "Mühendislik Etiği",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 6,
+   "zorunluOrani": 0.83,
+   "konuBasliklari": [
+    "Mühendislik Etiğine Giriş",
+    "Eik ve Ahlak Kavramları",
+    "Evrensel değerler, altın kurallar, haklar ve özgürlükler, kişi eyleminin değerlendirilmesi",
+    "Etik Türleri ve Teorileri",
+    "Etik Kuralları ve Toplumsal Yozlaşma",
+    "Etik gerekçelendirme ve temellendirmeler, etiğin küresel ve evrensel boyutu",
+    "Mesleki Etik",
+    "Bilimsel mesleki etik standartlar, mühendislik uygulamalarının sosyal boyutu",
+    "Mühendislik Etiği",
+    "Mühendislik Etiği İlkeleri",
+    "Mesleğe ve meslekdaşlara karşı sorumluluk, işveren ve müşterilere karşı sorumluluk, kişisel sorumluluk",
+    "Mühendislik Etiği vaka örnekleri",
+    "Çevre Mühendisliğinde Etik Sorunlar",
+    "Mühendislik Etiğinde Uygulamalar"
+   ],
+   "kod": "CEV3204"
+  },
+  {
    "id": "cevre-muhendisligi-icme-sularinin-aritilmasi",
    "ad": "İçme Sularının Arıtılması",
    "sinif": 3,
@@ -1285,81 +1548,6 @@
     "Su arıtımı kaynaklı sorunlar",
     "Dağıtım şebekesi ve tesisat kaynaklı sorunlar"
    ],
-   "kod": "CEV3202"
-  },
-  {
-   "id": "cevre-muhendisligi-muhendislik-etigi",
-   "ad": "Mühendislik Etiği",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.8,
-   "konuBasliklari": [
-    "Mühendislik Etiğine Giriş",
-    "Eik ve Ahlak Kavramları",
-    "Evrensel değerler, altın kurallar, haklar ve özgürlükler, kişi eyleminin değerlendirilmesi",
-    "Etik Türleri ve Teorileri",
-    "Etik Kuralları ve Toplumsal Yozlaşma",
-    "Etik gerekçelendirme ve temellendirmeler, etiğin küresel ve evrensel boyutu",
-    "Mesleki Etik",
-    "Bilimsel mesleki etik standartlar, mühendislik uygulamalarının sosyal boyutu",
-    "Mühendislik Etiği",
-    "Mühendislik Etiği İlkeleri",
-    "Mesleğe ve meslekdaşlara karşı sorumluluk, işveren ve müşterilere karşı sorumluluk, kişisel sorumluluk",
-    "Mühendislik Etiği vaka örnekleri",
-    "Çevre Mühendisliğinde Etik Sorunlar",
-    "Mühendislik Etiğinde Uygulamalar"
-   ],
-   "kod": "CEV3203"
-  },
-  {
-   "id": "cevre-muhendisligi-hava-kirliligi-kontrolu",
-   "ad": "Hava Kirliliği Kontrolü",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 0.8,
-   "konuBasliklari": [
-    "Hava kirleticilerin temel kontrol yöntemleri",
-    "Hava kirleticilerin temel kontrol yöntemleri",
-    "Partikül madde kontrolü-Siglonlar",
-    "Partikül madde kontrolü-Siglonlar",
-    "Partikül madde kontrolü- Kumaş Torba Filtreler",
-    "Partikül madde kontrolü- Elektrostatik Çöktürücüler",
-    "Islak Bacalar",
-    "Hava Dağılım Modelleri-1",
-    "Hava Dağılım Modelleri-2",
-    "Yanma esnasında hava kirletici parametrelerin oluşumu, azaltılması teknolojileri",
-    "Yanma esnasında hava kirletici parametrelerin oluşumu, azaltılması teknolojileri",
-    "Yanma Analizi I",
-    "Yanma Analizi II",
-    "Yanma Analizi III"
-   ],
-   "kod": "CEV3204"
-  },
-  {
-   "id": "cevre-muhendisligi-biyolojik-prosesler",
-   "ad": "Biyolojik Prosesler",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, Atıksu ve Çamur Karakterizasyonu",
-    "Metabolik Süreçler",
-    "Mikroorganizmaların Çoğalma Stokiyometrisi",
-    "Mikroorganizmaların Çoğalma Kinetiği",
-    "Geri Devirsiz Aktif Çamur Sistemleri",
-    "Kinetik ve Stokiometrik Katsayıların Belirlenmesi",
-    "Geri Devirli Aktif Çamur Sistemleri",
-    "Karbon Gideren Aktif Çamur Sistemlerinin Tasarımı",
-    "Besi Maddesi Gideren Aktif Çamur Sistemleri-Azot giderimi",
-    "Besi Maddesi Gideren Aktif Çamur Sistemleri-Fosfor Giderimi",
-    "Bağlı büyüme prosesleri",
-    "Yapay sulak alanlar",
-    "Anaerobik Atıksu Arıtımı",
-    "Yenilikçi arıtma teknolojileri"
-   ],
    "kod": "CEV3205"
   },
   {
@@ -1367,58 +1555,33 @@
    "ad": "Toprak Kirliliği ve Kontrolü",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.75,
+   "okul": 5,
+   "zorunluOrani": 0.6,
    "konuBasliklari": [
-    "Toprağın yapısı, görevleri ve insanla olan karşılıklı ilişkileri",
-    "Yenilenebilir toprak çevrimlerini tanımlama",
-    "Toprak kirililiğine sebep olan yenilenemez çevrimler ve doğaya etkileri",
-    "Topraktaki kirlenme kaynakları ve neden olduğu ekolojik etkileri",
-    "Toprak kirliliği ve etkilediği canlı türleri",
-    "Toprak kirliliğinin doğal yollarla parçalanma mekanizmaları",
-    "Toprak kirliliğinde radyoaktivitenin tanımı ve sebepleri",
-    "Topraktan radyoaktif kirliliğin bertarafına yönelik kullanılan yöntemler",
-    "En çok bilinen toprak kirleticileri ve dünyaki yeni gelişmeler ve sonuçları",
-    "En çok bilinen toprak kirleticileri ve dünyaki yeni gelişmeler ve sonuçları II",
-    "En çok bilinen toprak kirleticileri ve dünyaki yeni gelişmeler ve sonuçları III",
-    "Endüstriyel kirleticilerin sınıflandırılması",
-    "Endüstriyel kirleticilerin sınıflandırılması II",
-    "Güncel literatür taraması ve kirleticilerin belirlenmesi"
+    "Toprağın özellikleri",
+    "Kirletici kaynakları",
+    "Tarım koruma ilaçları",
+    "Kirleticilerin topraktaki taşınımı ve dönüşümleri",
+    "Toprak suyu ve gazı",
+    "Toprak kirlenmesinin kontrolü-1",
+    "Toprak kirlenmesinin kontrolü-2",
+    "Yeraltı suyu ortamı ve akımı",
+    "Kirleticilerin taşınması ve akım engelleme",
+    "Biyotik ve abiyotik dönüşümler",
+    "İzleme kuyularının tasarımı",
+    "Numune alma teknikleri",
+    "Kirlenmiş zemin ıslahı",
+    "Genel Tekrar"
    ],
    "kod": "CEV3206"
-  },
-  {
-   "id": "cevre-muhendisligi-kati-atik-yonetimi",
-   "ad": "Katı Atık Yönetimi",
-   "sinif": 3,
-   "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Katı atık tanımı ve yönetimi ile genel kavramlar",
-    "Katı atıkların fiziksel ve kimyasal özellikleri",
-    "Katı atıkların toplanması ve toplama yöntemleri",
-    "Evsel katı atıkların toplanması ve transferi",
-    "Katı atıkların bertarafı ve bertaraf yöntemleri",
-    "Düzenli depolama alanları, özellikleri ve tasarım kriterleri",
-    "Sızıntı suyu ve depo gazı için gerekli hesaplamalar",
-    "Kompostlama ve yasal mevzuat",
-    "Atık yakma prosesleri",
-    "Atık bertaraf tesisleri güncel uygulamalar, yasal yönetmelik",
-    "Atık minimizasyonu, kaynağında azaltım",
-    "Geri kazanma işlemleri ve uygulamaları",
-    "Geri dönüşüm ve ayırma işlemleri",
-    "Katı atık yönetmeliğinin incelenmesi"
-   ],
-   "kod": "CEV3207"
   },
   {
    "id": "cevre-muhendisligi-toprak-ve-yeraltisuyu-kirliligi",
    "ad": "Toprak ve Yeraltısuyu Kirliliği",
    "sinif": 3,
    "donem": "Bahar",
-   "okul": 3,
-   "zorunluOrani": 1.0,
+   "okul": 4,
+   "zorunluOrani": 0.75,
    "konuBasliklari": [
     "Toprağın Özellikleri ve Önemi",
     "Toprağın Oluşumu ve Kirletici Kaynakları",
@@ -1435,17 +1598,92 @@
     "Kirlenmiş Zeminlerin Islahı",
     "Toprak ve Yeraltı Suyu İlişkisi"
    ],
-   "kod": "CEV3208"
+   "kod": "CEV3207"
   },
   {
    "id": "cevre-muhendisligi-atiksularin-uzaklastirilmasi",
    "ad": "Atıksuların Uzaklaştırılması",
    "sinif": 3,
    "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [],
+   "kod": "CEV3208"
+  },
+  {
+   "id": "cevre-muhendisligi-cevre-yonetimi",
+   "ad": "Çevre Yönetimi",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 4,
+   "zorunluOrani": 0.25,
+   "konuBasliklari": [
+    "Tanışma, ders içeriğinin tanıtımı, giriş, genel kavramlar (çevre, ekoloji, yönetim, hukuk,vb.)",
+    "Çevre Yönetimi kavramı ve kapsamı, Çevre-Ekonomi İlişkisi",
+    "Klasik çevre problemleri, modern çevre problemleri",
+    "Küresel Çevre Problemleri ve yönetim araçları",
+    "Kirlilik Kontrol Stratejileri",
+    "Çevre Yönetim Sistemleri ve standartları",
+    "Çevresel Etki Değerlendirmesi, rapor hazırlama süreçleri",
+    "Çevre Teknolojisindeki gelişmeler ve olası riskler",
+    "Türkiye’de çevresel problemler ve politikalar",
+    "Çevre Yönetiminde Ulusal ve uluslararası sözleşmeler",
+    "Öğrenci Sunumları",
+    "Öğrenci Sunumları",
+    "Öğrenci Sunumları",
+    "Öğrenci sunumları"
+   ],
+   "kod": "CEV3209"
+  },
+  {
+   "id": "cevre-muhendisligi-kanalizasyon",
+   "ad": "Kanalizasyon",
+   "sinif": 3,
+   "donem": "Bahar",
    "okul": 3,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [],
-   "kod": "CEV3209"
+   "konuBasliklari": [
+    "Dersin tanıtımı Kanalizasyona Giriş",
+    "Çevre sağlığı tesisleri ve özellikleri",
+    "Atıksu kaynakları ve miktar hesaplamaları",
+    "Atıksuların özellikleri ve arıtım standardları",
+    "Atıksuların toplanması ve genel tasarım esasları",
+    "Kanalizasyon sistemlerinin hesabı",
+    "Kanalizasyon sistemlerinin tasarımı",
+    "Kanal şebekelerinin işletme elemanları",
+    "Yağmur suyu akımının hesabı",
+    "Yağmursuyu sistemlerinin hesabı",
+    "Yağmursuyu sistemlerinin tasarımı",
+    "Atıksu ve Yağmur Suyu Sistemlerinin Projelendirilmesi",
+    "Atıksu ve Yağmur Suyu Sistemlerinin Projelendirilmesi",
+    "İlgili Mevzuat"
+   ],
+   "kod": "CEV3210"
+  },
+  {
+   "id": "cevre-muhendisligi-su-kirliligi-ve-kontrolu",
+   "ad": "Su Kirliliği ve Kontrolü",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Su Kalitesi ile ilgili Temel Bilgiler (Kalite-Kantite, Kriterler-Deşarj Standartları)",
+    "Su Kalitesi Kriterleri / Kirletici Parametreleri / Suyun Fiziksel Özellikleri",
+    "Su Kimyası: Çözünmüş oksijen – Alıcı ortama organik madde deşarjı, Gaz transferi / Havalandırma",
+    "Su Kimyası: Karbonat sistemi, Sıcaklığın / Alkalinitenin / pH’nın etkisi, Toksik maddeler",
+    "Su Kimyası: Nutrientler (Azot/Fosfor), Sıcaklığın / Debinin / Derinliğin / pH’nın nutrient dengesine etkisi",
+    "Kirletici Taşınımı : Moleküler difüzyon, Adveksiyon ve Türbülanslı Difüzyon, Ani ve Sürekli Deşarjlar",
+    "Reaktör kinetiği: Kütle Dengesi, Kararlı Hal Durumu",
+    "Sıfırıncı, Birinci, İkinci Dereceden Kinetikler",
+    "Reaktör Tipleri: Tam Karışımlı Reaktörler",
+    "Piston ve Dağınık Akışlı Reaktörler",
+    "Su Kütlesinin Modellenmesi: Akan Sistemlerin Modellenmesi",
+    "Durgun Sistemlerin Modellenmesi",
+    "Sediment Taşınım Modelleri",
+    "Genel Tekrar"
+   ],
+   "kod": "CEV3211"
   },
   {
    "id": "cevre-muhendisligi-cevre-muhendisliginde-temel-islemler-2",
@@ -1455,7 +1693,7 @@
    "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "CEV3210"
+   "kod": "CEV3212"
   },
   {
    "id": "cevre-muhendisligi-cevre-muhendisliginde-modelleme",
@@ -1465,15 +1703,15 @@
    "okul": 3,
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
-   "kod": "CEV3211"
+   "kod": "CEV3213"
   },
   {
    "id": "cevre-muhendisligi-cevre-hukuku",
    "ad": "Çevre Hukuku",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 8,
-   "zorunluOrani": 0.75,
+   "okul": 10,
+   "zorunluOrani": 0.7,
    "konuBasliklari": [
     "Giriş ve Çevre Hukukunun Temelleri",
     "Çevre Hukuku ve İnsan Hakları",
@@ -1491,6 +1729,31 @@
     "İklim Değişikliği ve Çevresel Etkiler"
    ],
    "kod": "CEV4101"
+  },
+  {
+   "id": "cevre-muhendisligi-cevresel-etki-degerlendirmesi",
+   "ad": "Çevresel Etki Değerlendirmesi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 6,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "ÇED Kavramı",
+    "ÇED Tanımı, ÇED Yönetmeliği",
+    "Tam kapsamlı ÇED Raporu basamakları",
+    "ÇED Yönetmeliğinin incelenmesi",
+    "Yönetmelikler ve ÇED Raporu İlişkisi",
+    "Su Kirliliği Kontrolü Yönetmeliği, Örnek ÇED Raporu İnceleme",
+    "Katı Atıkların Kontrolü Yönetmeliği, Örnek ÇED Raporu İnceleme",
+    "Tehlikeli Atıkların Kontrolü Yönetmeliği, Örnek ÇED Raporu İnceleme",
+    "Toprak Kirliliği Kontrolü Yönetmeliği",
+    "Hava Kalitesi Kontrolü Yönetmeliği",
+    "Tehlikeli Kimyasallar Yönetmeliği",
+    "Çevre Denetimi Yönetmeliği",
+    "ÇED Raporları Sunumu",
+    "ÇED Raporları Sunumu"
+   ],
+   "kod": "CEV4102"
   },
   {
    "id": "cevre-muhendisligi-muhendislik-ekonomisi",
@@ -1514,32 +1777,6 @@
     "Risk ve belirsizlik altında yatırım analizleri",
     "Önceki kazanımların gözden geçirilmesi, bilgi pekiştirme ve uygulamalı problem çözüm çalışmaları"
    ],
-   "kod": "CEV4102"
-  },
-  {
-   "id": "cevre-muhendisligi-endustriyel-kirlenme-kontrolu",
-   "ad": "Endüstriyel Kirlenme Kontrolü",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Endüstriyel kirlilik türleri ve kaynakları",
-    "Endüstriyel atık türleri ve kaynakları",
-    "Endüstriyel atıkları azaltım yöntemleri",
-    "Sıvı atık kaynakları ve kontrol yöntemleri",
-    "Gaz atık kaynakları ve kontrol yöntemleri",
-    "Gürültü kirliliği ve kontrol Yöntemleri",
-    "Kapalı ortam kirliliği",
-    "Alternatif arıtma yöntemleri",
-    "Membran arıtma yöntemleri",
-    "Endüstriyel işletmeler bazında kirlilik kaynakları ve kontrol yöntemleri",
-    "Tekstil Sektörü",
-    "Çimento sektörü v.b",
-    "Boya sektörü",
-    "Dönem sonu sınavı",
-    "Dönem sonu Sınavı"
-   ],
    "kod": "CEV4103"
   },
   {
@@ -1547,24 +1784,173 @@
    "ad": "Tehlikeli Atık Yönetimi",
    "sinif": 4,
    "donem": "Güz",
-   "okul": 4,
-   "zorunluOrani": 0.25,
+   "okul": 5,
+   "zorunluOrani": 0.4,
    "konuBasliklari": [
-    "Tehlikeli atıkların tanımı, tehlikeli atıkların toplanması",
-    "Atık kaynakları",
-    "Tehlikeli atık bertarafı",
-    "Tıbbi Atıklar",
-    "Atık yönetimi",
-    "Tehlikeli atık karakteristikleri",
-    "Tıbbi atık yönetimi",
-    "Tıbbi atıkların bertaraf edilmesi",
-    "Asbest, civa, petrol",
-    "Arsenik, polisiklik aromatik hidrokarbonlar",
-    "Kurşunlu bileşikler, Karbonmonoksit, Siyanür, Poliklorine bifenil, Pestisitler, DDT",
-    "Proses atıkları, Radyoaktif atıklar",
-    "Proses atıkları, Radyoaktif atıklar"
+    "Dersin tanıtımı Tehlikeli Atıklara Giriş",
+    "Tehlikeli Maddelerin Özellikleri ve Etkileri",
+    "Tehlikeli Atıkların Tanımlanması ve Sınıflandırılması",
+    "Tehlikeli Atıkların Yönetimi",
+    "Tehlikeli Atıkların Önlenmesi ve Azaltımı",
+    "Tehlikeli Atıkların Geri Kazanımı",
+    "Tehlikeli Atıkların Toplanması ve Taşınması",
+    "Tehlikeli Atıkların Bertarafı",
+    "Tehlikeli Atıkların Bertarafında Fizikokimyasal, Biyolojik ve Isıl Yöntemler",
+    "Katılaştırma ve Kararlılaştırma",
+    "Tehlikeli Atıkların Düzenli Depolanması",
+    "Tehlikeli Atık Mevzuatı",
+    "Özel Atıkların Yönetimi",
+    "Genel Tekrar"
    ],
    "kod": "CEV4104"
+  },
+  {
+   "id": "cevre-muhendisligi-endustriyel-kirlenme-kontrolu",
+   "ad": "Endüstriyel Kirlenme Kontrolü",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 5,
+   "zorunluOrani": 0.6,
+   "konuBasliklari": [
+    "Dersin Tanıtımı, Giriş",
+    "Endüstriyel İşlemler",
+    "Endüstriyel Kirlenme Problemleri ve Kontrol Yöntemleri",
+    "Endüstriyel Kirlenmenin Tespiti",
+    "Endüstriler için Su Hazırlanması",
+    "Endüstriyel Atıksu Alternatif Arıtma Yöntemleri",
+    "Membran Ayırma Teknolojileri",
+    "Çevre Yönetim Sistemi",
+    "Zararlı Atıklar",
+    "Endüstrilerde İç Ortam Hava Kirlenmesi",
+    "Endüstriyel Kirlenmenin Azaltılması",
+    "Ön Arıtma, Dengeleme ve Nötralizasyon",
+    "Endüstriyel Kirlenme Kontrolü Rapor Sunumları"
+   ],
+   "kod": "CEV4105"
+  },
+  {
+   "id": "cevre-muhendisligi-hava-kirliligi-modellemesi",
+   "ad": "Hava Kirliliği Modellemesi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Giriş. Hava kirliliği modellemesinin gerekliliği",
+    "Temel modelleme kavramları",
+    "Basit kutu modeli ve uygulamaları",
+    "Meteorolojik parametrelerin kirletici dağılımına etkisi",
+    "Gauss dispersiyon modelinin temel özellikleri",
+    "Gauss dispersiyon modelinin farklı durumlara uyarlanması",
+    "Bilgisayar destekli modellemeye geçiş",
+    "AERMET kullanımı",
+    "AERMOD kontrol seçeneklerinin kullanımı",
+    "AERMOD kaynak seçeneklerinin kullanımı",
+    "AERMOD alıcı ortam seçeneklerinin kullanımı",
+    "AERMOD çıktı seçeneklerinin kullanımı",
+    "Kirlilik haritalarının oluşturulması",
+    "Genel tekrar"
+   ],
+   "kod": "CEV4106"
+  },
+  {
+   "id": "cevre-muhendisligi-atiksularin-aritilmasi",
+   "ad": "Atıksuların Arıtılması",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 4,
+   "zorunluOrani": 0.75,
+   "konuBasliklari": [
+    "Atıksu Kalite Kriterleri ve Atıksu Standartları",
+    "Atıksu Analizleri ve Atıksu Arıtımı Açısından Değerlendirilmesi",
+    "Atıksu Akış Hızlarının Ölçülmesi",
+    "Izgaralar",
+    "Kum Tutucular",
+    "Dengeleme",
+    "Ön Çöktürme",
+    "Yüzdürme (Flotasyon) ve Yağ Ayırma",
+    "PH ve Nötralizasyon",
+    "Pıhtılaştırma ve Yumaklaştırma",
+    "Kimyasal Çöktürme",
+    "Aktif Çamur Prosesi",
+    "Klasik Aktif Çamur Prosesi Modifikasyonları",
+    "Atıksu Arıtımında Azot ve Fosfor Giderimi"
+   ],
+   "kod": "CEV4107"
+  },
+  {
+   "id": "cevre-muhendisligi-deniz-desarjlari",
+   "ad": "Deniz Deşarjları",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Atıksu arıtılması, bertarafı ve deniz deşarj sistemlerine giriş",
+    "Atıksuların yeniden kullanım alternatifleri",
+    "Deniz ortamının oşinografik özellikleri, termal tabakalaşma, tuzluluk, tuzluluk tabakalaşması, yoğunluk",
+    "Sığ ve derin deniz deşarj sistemleri, derin deniz deşarj sistemlerinin karakteristikleri",
+    "Derin deniz deşarj sistemlerinin standartları",
+    "Deniz deşarj sistemlerinin atıksu arıtma verimi ile entegrasyonu",
+    "Deşarj edilen atıksuların seyrelmesini etkileyen faktörler, T90, akıntı hızları",
+    "Yüzeye ulaşan ve tutsaklanan atıksu bulutları",
+    "Dağılım ve bakteriyel inaktivasyona bağlı seyrelmenin hesaplanması",
+    "Deniz deşarj sistemlerindeki hidrolik kayıplar, sürtünme kayıpları, yerel kayıplar, yoğunluğa bağlı kayıplar",
+    "Deniz deşarj tasarım yöntemlerinin uygulanması, Antalya ve Karadeniz deşarj sistemi örnekleri",
+    "Difüzör çeşitleri, deliklerden uniform debi dağılımının sağlanması, örnek çalışmalar",
+    "Difüzör hidroliği uygulamaları"
+   ],
+   "kod": "CEV4108"
+  },
+  {
+   "id": "cevre-muhendisligi-cevresel-modelleme",
+   "ad": "Çevresel Modelleme",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.67,
+   "konuBasliklari": [
+    "Modellemeye giriş",
+    "Modelleme ile ilgili temel kavramlar",
+    "Kütle ve akım dengesi",
+    "Su kalite modellemesinin esasları",
+    "Göllerde su kirliliği: Porsuk Baraj Gölü Uygulaması",
+    "Göllerde su kalite modellemesi: Porsuk Baraj Gölü Uygulaması",
+    "QUAL2K Nehir Su Kalite Modeli",
+    "QUAL2K Nehir Su Kalite Modeli",
+    "QUAL2K Nehir Su Kalite Modeli",
+    "QUAL2K Nehir Su Kalite Modeli",
+    "Model kalibrasyonu, doğrulama ve hata analizi",
+    "Atmosferik dispersiyon",
+    "Çevresel izleme",
+    "Tarımsal kaynaklı kirlilik"
+   ],
+   "kod": "CEV4109"
+  },
+  {
+   "id": "cevre-muhendisligi-aritma-tesislerinin-isletilmesi",
+   "ad": "Arıtma Tesislerinin İşletilmesi",
+   "sinif": 4,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Giriş, Arıtma tesislerinde işletme ve bakım problemleri",
+    "Ön Arıtma ünitelerinde (Izgaralar, elekler, öğütücüler, kum tutucular",
+    "Arıtma tesislerindeki personel ihtiyacı, personelin işletme esnasında dikkat etmesi gereken hususlar",
+    "Ön Çökeltim ve Yüzdürme, Fizikokimyasal Arıtmada çıkabilecek işletme ve bakım problemleri ve çözüm yolları",
+    "Aktif Çamur Sistemi, Aktif çamur sistemlerinde çıkabilecek işletme ve bakım problemleri ve çözüm yollarının",
+    "Aktif Çamur Sistemi, Aktif çamur sistemlerinde çıkabilecek işletme ve bakım problemleri ve çözüm yollarının",
+    "Damlatmalı Filtreler, Damlatmalı filtrelerde çıkabilecek işletme ve bakım problemleri ve çözüm yolları",
+    "Damlatmalı filtrelerde işletme ve bakım problemlerinin çözüm yolları",
+    "Biyodiskler, çıkabilecek işletme ve bakım problemleri ve çözüm yolları",
+    "Stabilizasyon Havuzları, çıkabilecek işletme ve bakım problemleri ve çözüm yolları, Proje Sunumları",
+    "Paket Arıtma ve Oksidasyon Hendekleri, çıkabilecek işletme ve bakım problemleri ve çözüm yolları",
+    "Tesis Ekonomisi, Proje Sunumları",
+    "Tesis Ekonomisi, Proje Sunuşları",
+    "Proje Sunuşlarının Tamamlanması"
+   ],
+   "kod": "CEV4110"
   },
   {
    "id": "cevre-muhendisligi-cevre-modellemesi",
@@ -1589,17 +1975,7 @@
     "Nehir ve göl ortamlarının modellenmesi",
     "Atmosferik taşınımın modellenmesi"
    ],
-   "kod": "CEV4105"
-  },
-  {
-   "id": "cevre-muhendisligi-atiksularin-aritilmasi",
-   "ad": "Atıksuların Arıtılması",
-   "sinif": 4,
-   "donem": "Güz",
-   "okul": 3,
-   "zorunluOrani": 0.67,
-   "konuBasliklari": [],
-   "kod": "CEV4106"
+   "kod": "CEV4111"
   },
   {
    "id": "cevre-muhendisligi-aktif-camur-mikrobiyolojisi",
@@ -1624,15 +2000,15 @@
     "Aktif Çamur Arıtma Sistemlerinde Filamentli Organizmaların Dışında Görülen Mikrobiyolojik Problemler",
     "Aktif Çamurun Mikrobiyolojik Çökelme Mekanizması"
    ],
-   "kod": "CEV4107"
+   "kod": "CEV4112"
   },
   {
    "id": "cevre-muhendisligi-cevresel-etki-degerlendirme",
    "ad": "Çevresel Etki Değerlendirme",
    "sinif": 4,
    "donem": "Bahar",
-   "okul": 5,
-   "zorunluOrani": 1.0,
+   "okul": 6,
+   "zorunluOrani": 0.83,
    "konuBasliklari": [
     "ÇED ve Türkiye de ÇED Uygulaması",
     "Çevresel Etki Değerlendirme Yönetmeliği",
@@ -1653,27 +2029,27 @@
    "kod": "CEV4201"
   },
   {
-   "id": "cevre-muhendisligi-cevresel-etki-degerlendirmesi",
-   "ad": "Çevresel Etki Değerlendirmesi",
+   "id": "cevre-muhendisligi-cevre-ekonomisi",
+   "ad": "Çevre Ekonomisi",
    "sinif": 4,
    "donem": "Bahar",
-   "okul": 4,
-   "zorunluOrani": 0.5,
+   "okul": 3,
+   "zorunluOrani": 0.67,
    "konuBasliklari": [
-    "ÇED Kavramı",
-    "ÇED Tanımı, ÇED Yönetmeliği",
-    "Tam kapsamlı ÇED Raporu basamakları",
-    "ÇED Yönetmeliğinin incelenmesi",
-    "Yönetmelikler ve ÇED Raporu İlişkisi",
-    "Su Kirliliği Kontrolü Yönetmeliği, Örnek ÇED Raporu İnceleme",
-    "Katı Atıkların Kontrolü Yönetmeliği, Örnek ÇED Raporu İnceleme",
-    "Tehlikeli Atıkların Kontrolü Yönetmeliği, Örnek ÇED Raporu İnceleme",
-    "Toprak Kirliliği Kontrolü Yönetmeliği",
-    "Hava Kalitesi Kontrolü Yönetmeliği",
-    "Tehlikeli Kimyasallar Yönetmeliği",
-    "Çevre Denetimi Yönetmeliği",
-    "ÇED Raporları Sunumu",
-    "ÇED Raporları Sunumu"
+    "İktisat kavramları",
+    "Kalkınmanın gayesi; Planlama süresi",
+    "Mühendislikte ekonomik modeller",
+    "Tek ve senelik ödemeler",
+    "Maliyet unsurları",
+    "Faydanın ölçülmesi; Fayda - maliyet analizi",
+    "Proje seçimi",
+    "Kirletme ücreti ve çeşitli ülkelerdeki uygulamalar",
+    "Çevre kirlenmesinin ekonomik analizi",
+    "Çevre sağlığı tesislerinin maliyeti",
+    "Fizibilite raporlarının hazırlanması",
+    "İhale dosyası hazırlanması",
+    "Yöneylem analizi",
+    "Genel tekrar"
    ],
    "kod": "CEV4202"
   }

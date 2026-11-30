@@ -1,6 +1,6 @@
 {
  "bolum": "nanoteknoloji-muhendisligi",
- "okulSayisi": 3,
+ "okulSayisi": 4,
  "kaynaklar": [
   {
    "universite": "İstanbul Gedik Üniversitesi",
@@ -16,24 +16,140 @@
    "universite": "Sivas Cumhuriyet Üniversitesi",
    "program": "NANOTEKNOLOJİ MÜHENDİSLİĞİ",
    "kaynak": "https://obs.cumhuriyet.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=124"
+  },
+  {
+   "universite": "Uşak Üniversitesi",
+   "program": "Nanoteknoloji Mühendisliği",
+   "kaynak": "https://obs.usak.edu.tr/oibs/bologna/progCourses.aspx?lang=tr&curSunit=1863"
   }
  ],
  "dersler": [
   {
    "ortak": "ataturk-ilkeleri-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "turk-dili-1",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "ataturk-ilkeleri-2",
-   "okul": 3
+   "okul": 4
   },
   {
    "ortak": "turk-dili-2",
-   "okul": 3
+   "okul": 4
+  },
+  {
+   "ortak": "fizik-1",
+   "okul": 2
+  },
+  {
+   "ortak": "matematik-1",
+   "okul": 2
+  },
+  {
+   "ortak": "matematik-2",
+   "okul": 2
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-genel-kimya-1",
+   "ad": "Kimya",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Madde, Maddenin özellikleri, Maddenin sınıflandırılması, Maddenin ölçülmesi (SI Metrik birimleri)",
+    "Problem Çözümünde Boyut Analizi, Sayıların Kullanılması, Bilimsel Gösterim, Anlamlı Sayılar",
+    "Atomlar ve Atom Kuramı, Dalton Atom Kuramı, Sabit Oranlar Yasası, Katlı Oranlar Yasası",
+    "Atom çekirdeği, Atom Kütlesi, Periyodik Çizelgeye Giriş, Mol Kavramı ve Avogadro Sayısı",
+    "Kimyasal bileşikler ve formülleri, Kaba ve Molekül Formülü, Bileşiklerin Yüzde Bileşimi",
+    "Kimyasal Bileşiklerin Adlandırılması, Yükseltgenme Basamakları",
+    "Kimyasal Tepkimeler, Kimyasal Eşitliklerin Denkleştirilmesi, Stokiyometri",
+    "Çözeltide kimyasal tepkimeler, Molarite, Çözeltilerin seyreltilmesi",
+    "Sınırlayıcı Bileşenin Belirlenmesi, Kuramsal Verim, Gerçek Verim ve Yüzde Verim",
+    "Sulu Çözelti Tepkimelerine Giriş, Sulu Çözeltilerin Doğası, Çökelme Tepkimeleri",
+    "Asit-Baz tepkimeleri, Asit-baz titrasyonu",
+    "Yükseltgenme-İndirgenme Tepkimeleri, Yükseltgenme-İndirgenme Eşitliklerinin Denkleştirilmesi",
+    "Gazların Özellikleri, Gaz Basıncı, Basit Gaz Yasaları, İdeal Gaz Denklemi, İdeal Gaz Denklemi Uygulamaları"
+   ],
+   "kod": "NAN1101"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-universite-hayatina-giris",
+   "ad": "Üniversite Hayatına Giriş",
+   "sinif": 1,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Tanışma ve Oryantasyon: Üniversite Değerleri ve Kültürü",
+    "Üniversite Yapısı: Fakülteler, Bölümler ve İdari Birimler",
+    "Kampüs Olanaklarının Etkin Kullanımı: Kütüphane, Bilgi İşlem, Sağlık ve Öğrenci İşleri",
+    "Zaman Yönetimi ve Etkili Çalışma Becerileri",
+    "Akademik Dürüstlük, Etik ve Sorumluluk",
+    "Üniversite Ortamında İletişim Becerileri ve Takım Çalışması",
+    "Araştırmaya Giriş ve Bilimsel Düşünme",
+    "Nanoteknolojiye Genel Bakış ve Nanoteknolojinin Önemi",
+    "Nanoteknoloji Mühendisliği Bölümünün Vizyonu ve Misyonu",
+    "Müfredatın İncelenmesi: Zorunlu ve Seçmeli Dersler",
+    "Laboratuvarlar, Araştırma Altyapısı ve Proje Tabanlı Öğrenme",
+    "Nanoteknolojinin Endüstri ve Araştırma Alanlarındaki Uygulamaları",
+    "Nanoteknoloji Alanında Kariyer Olanakları ve Lisansüstü Eğitim Yolları",
+    "Nanoteknoloji Alanından Konuk Konuşmacı / Mezun Söyleşisi"
+   ],
+   "kod": "NAN1102"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-bilgisayar-programlama",
+   "ad": "Programlamaya Giriş",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "MATLAB giriş, Masa üstü uygulaması",
+    "Değişkenler",
+    "Diziler ve Matrisler",
+    "Çok boyutlu diziler",
+    "Veri türleri ve işleçler",
+    "M-dosyaları",
+    "Koşullar",
+    "Döngüler",
+    "Sıralama algoritmaları",
+    "Şekil ve 3D grafik çizimi",
+    "Sayısal İmgeler ve Görüntü işleme",
+    "Giriş / Çıkış Tabloları ve Veri Dosyalarını Okuma / Yazma",
+    "Grafik arayüzü",
+    "Simulink’e Giriş"
+   ],
+   "kod": "NAN1201"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-fizik-2",
+   "ad": "Fizik II",
+   "sinif": 1,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Elektrik Yüklerin Özellikleri, Elektrik alanları, Coulomb Yasası",
+    "Elekrik Akısı, Gauss Yasası ve Uygulamaları",
+    "Elektrik Potansiyeli, Düzgün Bir Elektrik Alanında Potansiyel Farkları",
+    "Sığa, Kondansatörlerin Bağlanması, Yüklü Kondansatörlerde Depolanan Enerji, Dielektrikli Kondansatörler",
+    "Elektrik Akımı, Direnç ve Ohm Yasası, Elektrik Enerjisi ve Güç",
+    "Emk Kaynakları, Doğru Akım Devreleri, Kirchhoff Kuralları, RC Devreleri",
+    "Manyetik Alanlar, Düzgün Manyetik Alanda Yüklü Bir Parçacığın Hareketi",
+    "Biot Savart Yasası, İki Paralel İletken Arasındaki Manyetik Kuvvetler, Ampere Yasası",
+    "Faraday İndüksiyon Yasası, Hareketsel emk, Lenz Yasası",
+    "Öz İndüksiyon, RL Devreleri, Manyetik Alanda Depolanan Enerji",
+    "Alternatif Akım Devreleri",
+    "Yerdeğiştirme Akımı Genelleştirilmiş Ampere Yasası, Maxwell Denklemleri",
+    "Elektromanyetik Dalgalar",
+    "Genel Tekrar"
+   ],
+   "kod": "NAN1202"
   },
   {
    "id": "nanoteknoloji-muhendisligi-diferansiyel-denklemler",
@@ -59,6 +175,279 @@
     "Diferansiyel Denklemlerin Sayısal Çözümü"
    ],
    "kod": "NAN2101"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-malzeme-bilimi-1",
+   "ad": "Malzeme Bilimi I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Malzeme Bilimine Giriş: Malzeme türlerine genel bakış",
+    "Kristal Yapılar ve Kristalografi: Noktasal kusurlar, dislokasyonlar ve tane sınırları",
+    "Katılarda Kusurlar: Noktasal kusurlar, dislokasyonlar ve tane sınırları",
+    "Difüzyon Mekanizmaları: Fick’in Birinci ve İkinci Yasaları",
+    "Gerilme-şekil değiştirme davranışı",
+    "Dislokasyonlar ve Mukavemet Artırma Mekanizmaları: Kenar ve vida dislokasyonları",
+    "Hasar I: Kırılma Mekanizmaları: Sünek ve gevrek kırılma",
+    "Hasar II: Yorulma ve Sürünme: S-N eğrileri",
+    "Faz Diyagramlarına Giriş: Faz kuralı; tek bileşenli sistemler; faz diyagramlarının yorumlanması; denge fazları",
+    "İkili Faz Diyagramları: İkili izomorf ve ötektik sistemler",
+    "Demir-Karbon Faz Diyagramı: Sementit ve ferrit",
+    "Mikroyapıların Gelişimi: Soğuma hızlarının etkileri; mikroyapı-özellik ilişkileri; ısıl işlem kavramları",
+    "Faz Dönüşümleri: Çekirdeklenme ve büyüme; TTT ve CCT diyagramları; östenit ayrışması; dönüşüm kinetiği",
+    "Tekrar ve Problem Çözümü"
+   ],
+   "kod": "NAN2102"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-is-sagligi-ve-guvenligi-1",
+   "ad": "İş Sağlığı ve Güvenliği I",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 3,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş Sağlığı ve Güvenliği",
+    "Temel Kavramlar",
+    "İş Sağlığı ve Güvenliğinin Dünyada ve Türkiye'de Gelişimi",
+    "İş Sağlığı ve Güvenliği Mevzuatı",
+    "İSG Alanında Görev Alan Ulusal ve Uluslararası Kuruluşlar",
+    "İşyerinde İSG Organizasyonu",
+    "İşyeri Bina ve Eklentileri",
+    "Risk Etmenleri",
+    "Risk Analizi",
+    "İş Kazası",
+    "Meslek Hastalığı",
+    "Kişisel Koruyucu Donanımlar",
+    "Sağlık ve Güvenlik İşaretleri",
+    "Acil Durum Planlama"
+   ],
+   "kod": "NAN2103"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-olasilik-ve-istatistik",
+   "ad": "İstatistik ve Olasılık",
+   "sinif": 2,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İstatistiğe giriş, temel kavram ve tanımlar, veri türleri, verilerin sınıflandırılması",
+    "Frekans tablosu hazırlama, örnekleme yöntemleri",
+    "Yer Ölçüleri (Eğilim ölçüleri), Değişim Ölçüleri (dağılım ölçüleri)",
+    "Olasılık teorisi ve şans değişkenleri",
+    "Olasılık Dağılışları (üniform dağılım, Binomial dağılım, Poisson dağılımı, Gamma, Weibull)",
+    "Normal olasılık dağılışı, İstatistiksel yorumlama ve hipotez testleri",
+    "İstatistiksel yorumlama, hipotez testleri, Z ve t testleri",
+    "Deneme tasarımına giriş, varyans analizi",
+    "Varyans analizi, Tesadüf parselleri deneme tasarımı",
+    "Varyans analizi, tesadüf blokları deneme tasarımı, en küçük anlamlı fark testi",
+    "Değişkenler arası ilişkiler: Regresyon ve Korelasyon",
+    "Değişkenler arası ilişkiler: Regresyon ve Korelasyon (devam)",
+    "Parametrik olmayan testler, genel giriş",
+    "Genel tekrar, soru-cevap"
+   ],
+   "kod": "NAN2104"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-polimer-malzemeler",
+   "ad": "Polimer Malzemeler",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.5,
+   "konuBasliklari": [
+    "Giriş ve polimerlerin sınıflandırılması",
+    "Temel polimerizasyon reaksiyonları",
+    "Polimerlerin sentezi",
+    "Polimerizasyon derecesi ve molekül ağırlıkları",
+    "Polimerlerin kimyasal ve fiziksel yapıları ve özellikleri",
+    "Polimerlerin ısıl davranışları",
+    "Polimerlerin mekanik özellikleri",
+    "Polimerlerin mekanik özelliklerine çevresel etkiler",
+    "Amorf yapılı polimerler",
+    "Kristal yapılı polimerler",
+    "Çapraz bağlı polimerler",
+    "Ticari plastik ve kauçuk malzemeler",
+    "Polimerlerin şekillendirilmesi. Mühendislik polimerleri ve ileri polimer teknolojileri",
+    "Polimer Borular ve Polimerik Filmler"
+   ],
+   "kod": "NAN2201"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-muhendisler-icin-olasilik-ve-istatistik",
+   "ad": "Mühendisler için Olasılık ve İstatistik",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İstatistik Bilimine Giriş: Tarihçe, Konu, Sınıflandırma, Aşamalar ve İstatistiksel Tanımlar ve Kavramlar",
+    "Dağılımlar ve Sınıflandırma: Frekans ve Kümülatif Frekans Dağılımları",
+    "Merkezi Eğilim Ölçüleri",
+    "Merkezi Dağılım Ölçüleri",
+    "Rastgele Değişkenler ve Olasılık Dağılımları; Koşullu Olasılık ve Bayes Teoremi",
+    "Ayrık Olasılık Dağılımları (Binom, Poisson, Hipergeometrik)",
+    "Normal Dağılım",
+    "Örnekleme Teorisi",
+    "İstatistiksel Tahmin Teorisi",
+    "Güven Aralığı ve Güven Sınırları",
+    "İstatistiksel Karar Teorisi (Hipotez Testi)",
+    "Regresyon ve Korelasyon Analizi",
+    "Tek Yönlü Varyans Analizi (ANOVA)",
+    "İki Yönlü Varyans Analizi"
+   ],
+   "kod": "NAN2202"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-malzeme-bilimi-2",
+   "ad": "Malzeme Bilimi II",
+   "sinif": 2,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Kristal Yapılar ve Fazların Tekrarı: Birim hücreler, kristal sistemler, Miller indisleri",
+    "Seramik Yapılar ve Bağlanma: Seramik kristal yapıları",
+    "Seramiklerin Özellikleri: Mekanik davranış (kırılganlık, kırılma tokluğu)",
+    "Seramiklerin Uygulamaları ve İşlenmesi: Üretim yöntemleri (cam şekillendirme, sinterleme, toz presleme)",
+    "Polimer Yapıları: Polimerleşme mekanizmaları",
+    "Polimerlerin Özellikleri: Gerilme-gerinim davranışı",
+    "Polimerlerin Uygulamaları ve İşlenmesi: İşleme yöntemleri (ekstrüzyon, enjeksiyon kalıplama)",
+    "Kompozit Malzemelere Giriş: Türler (parçacık takviyeli, lif takviyeli, yapısal)",
+    "Kompozitlerin İşlenmesi ve Uygulamaları",
+    "Metallerin Korozyonu: Elektrokimyasal korozyon, galvanik seri, yerel korozyon türleri, önleme yöntemleri",
+    "Polimerlerin Bozunması: Çevresel bozunma, UV ve termal etkiler, biyobozunma",
+    "Malzeme Seçimi ve Tasarımı: Malzeme seçimi kriterleri",
+    "Sürdürülebilir Malzemeler ve Gelecek Eğilimleri: Çevre dostu malzemeler, yaşam döngüsü analizi"
+   ],
+   "kod": "NAN2203"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-isil-islemler",
+   "ad": "Isıl İşlemler",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Demir karbon alaşımları sınıflandırılması ve özellikleri.Çeliklerde alaşım elementleri , özelliklere etkileri",
+    "Demir karbon denge diyagramı, fazlar, dönüşüm ve kritik sıcaklıklar",
+    "Isıl işlem, malzemeden istenen özellikler, ısıl işlem çevrim diyagramı",
+    "Isıtma, bekletme, soğutma, amaçları, ortamları",
+    "Fırın atmosferleri, tavalama süresi, etkileri ve tuz banyoları, koruyucu atmosfer uygulamaları",
+    "Isıl işlemlerin sınıflandırılması, normalizasyon, ostenitleme, homojenleştirme, kaba tane tavlaması",
+    "Gerilim giderme, küreleştirme, yeniden kristalleştirme ve menevişleme işlemleri",
+    "Islah etme, martemperleme, ostemperleme, temper gevrekliği",
+    "Sertleşme kabiliyeti, kritik çap, jominy deneyi ve eğrisi",
+    "Yüzey sertleştirme, amacı, sınıflandırılması",
+    "Sementasyon, Nitrasyon",
+    "Çökelme sertleşmesi (Yaşlanma), elektron ışınlarıyla sertleştirme, soğuk deformasyon",
+    "Endüksiyonla ve alevle yüzey sertleştirme",
+    "Koruyucu yüzey kaplama. Isıl İşlem Hataları"
+   ],
+   "kod": "NAN3101"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-plastik-sekil-verme",
+   "ad": "Plastik Şekil Verme",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Plastik ve elastik şekil değişimine genel bakış",
+    "Plastik şekillendirme yöntemlerinin sınıflandırılması ve genel tanımlar",
+    "Dövme yöntemlerine giriş, elde dövme, kapalı kalıpta dövme, açık kalıpta dövme",
+    "Yatay (Yığma) Dövme, Hassas Dövme, Sıcak kalıpta dövme",
+    "Baskı (ISTAMPA) ile dövme, İzotermal dövme, Orbital (dönmeli) dövme",
+    "Sinter dövme, Radyal (yayılmalı) dövme, Dövme yöntemleriyle ilgili hesaplamalar",
+    "Haddeleme yöntemlerine genel bakış",
+    "Sıcak ve soğuk haddeleme yöntemleri",
+    "Termo-mekanik Haddeleme, Halka Haddeleme, Ovalama, Dikişsiz boru üretimi",
+    "Extrüzyon yöntemlerine genel bakış",
+    "Uygulama sıcaklığına göre, kalıp yönüe göre ve uygulama şekline göre extrüzyon işlemlerinin sınıflandırılması",
+    "Derin çekme kavramı ve uygulanması",
+    "Bükme işlemleri ve uygulanması",
+    "Sac yüzey şekillendirme işlemleri ve uygulanması"
+   ],
+   "kod": "NAN3102"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-is-sagligi-ve-guvenligi-2",
+   "ad": "İş Sağlığı ve Güvenliği II",
+   "sinif": 3,
+   "donem": "Güz",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "İş Sağlığı ve Güvenliği Temel Kavramlar",
+    "Ergonomi",
+    "Elle Taşıma",
+    "Ekranlı Araçlarla Çalışma",
+    "El Aletleri İle Çalışma",
+    "Ergonomik Risk Etmenleri",
+    "Fiziksel Risk Etmenleri",
+    "Fiziksel Risk Etmenleri",
+    "Kimyasal Risk Etmenleri",
+    "Kimyasal Risk Etmenleri",
+    "Biyolojik Risk Etmenleri",
+    "Psikososyal Risk Etmenleri",
+    "Tehlike Sınıfları",
+    "İş Kazaları - Meslek Hastalıkları"
+   ],
+   "kod": "NAN3103"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-tasinim-olaylari",
+   "ad": "Taşınım Olayları",
+   "sinif": 3,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 1.0,
+   "konuBasliklari": [
+    "Sistem, çevre, madde ve enerji etkileşimleri, enerji türleri, ısı ve iş kavramları",
+    "Taşınım Olaylarına Giriş",
+    "Temel Taşınım Mekanizmaları",
+    "Isı İletimi: Dört Yüzey Modu",
+    "Isı İletimi: Malzeme Özgül Uygulamaları",
+    "Taşınımla Isı Transferi – Zorlanmış ve Doğal Taşınım (Nusselt sayısı, Rayleigh ve Grashof sayıları",
+    "Işınımla Isı Transferi",
+    "Kütle Transferine Giriş",
+    "Kütle Transferi Uygulamaları",
+    "Momentum Taşınımı ve Akışkanlar",
+    "Laminer ve Türbülanslı Akış",
+    "Faz Değişimlerinde Taşınım Erime, Buharlaşma, Katılaşma Süreçlerinde Isı ve Kütle Transfer",
+    "Çoklu Taşınım Olayları ve Birlikte Taşınım (Birlikte Isı ve Kütle Transferi; Eşzamanlı Taşınım Örnekleri)"
+   ],
+   "kod": "NAN3201"
+  },
+  {
+   "id": "nanoteknoloji-muhendisligi-kaynak-teknolojisi",
+   "ad": "Kaynak Teknolojisi",
+   "sinif": 4,
+   "donem": "Bahar",
+   "okul": 2,
+   "zorunluOrani": 0.0,
+   "konuBasliklari": [
+    "Kaynağın tanımı ve sınıflandırılması",
+    "Ergitmeli kaynak yöntemleri, lehimleme",
+    "Ark kaynak ve oksigaz kaynak yönteminde kullanılan donanımlar",
+    "Ark ve alev oluşumu, arkın ve alevin ısıl değeri, Kaynak hatalarından ark üflemesi",
+    "Kaynak yöntemlerinde kullanılan ilave metaller, elektrodlar",
+    "MIG-MAG kaynağı",
+    "TIG kaynağı",
+    "Tozaltı Kaynağı",
+    "Direnç kaynağı",
+    "Termik kesme usülleri",
+    "Özel kaynak yöntemleri",
+    "Kaynak hazırlığı ve kaynak ağız tasarımları, Birleştirme tür ve pozisyonları",
+    "Kaynak Metalurjisi",
+    "Kaynakta alınacak iş güvenliği önlemleri"
+   ],
+   "kod": "NAN4201"
   }
  ]
 }

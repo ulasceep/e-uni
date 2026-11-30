@@ -14,14 +14,6 @@
    "okul": 1
   },
   {
-   "ortak": "ataturk-ilkeleri-1",
-   "okul": 1
-  },
-  {
-   "ortak": "ataturk-ilkeleri-2",
-   "okul": 1
-  },
-  {
    "ortak": "matematik-1",
    "okul": 1
   },
@@ -42,56 +34,6 @@
    "zorunluOrani": 1.0,
    "konuBasliklari": [],
    "kod": "ROS1101"
-  },
-  {
-   "id": "robotik-ve-otonom-sistemleri-muhendisligi-turk-dili-ve-kulturu-1",
-   "ad": "Türk Dili ve Kültürü I",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Dil-kültür ilişkisi",
-    "Dillerin sınıflandırılması",
-    "Ural-Altay dil grubunun özellikleri",
-    "Türkçe’nin ses bilgisi",
-    "Türkçe’de sözcük yapısı (Yapım ekleri-Çekim ekleri)",
-    "Türkçe’de sözcük türleri ve cümledeki görevleri",
-    "Türkçe’de cümle yapısı ve özellikleri",
-    "İmla kuralları ve noktalama bilgisi",
-    "Metin üzerinde imla-noktalama uygulamaları",
-    "Anlatım bozuklukları",
-    "Bir bilim dili olarak Türkçe",
-    "Edebi metinlerde dilin özelliklerinin incelenmesi",
-    "Edebi metinlerde dilin özelliklerinin incelenmesi",
-    "Atatürk’ün Türk Dili’nin gelişmesine katkıları"
-   ],
-   "kod": "ROS1102"
-  },
-  {
-   "id": "robotik-ve-otonom-sistemleri-muhendisligi-turk-dili-ve-kulturu-2",
-   "ad": "Türk Dili ve Kültürü II",
-   "sinif": 1,
-   "donem": "Güz",
-   "okul": 1,
-   "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Kompozisyon yazma planı",
-    "İmla ve noktalama kuralları",
-    "Anlatım bozuklukları",
-    "Anlatım biçimleri",
-    "Cümle analizleri",
-    "Metin analizleri",
-    "Kompozisyon uygulamaları",
-    "Sözlü kompozisyon türleri",
-    "Yazılı kompozisyon türleri",
-    "Bilimsel yazının özellikleri",
-    "Bilimsel yazı yazma teknikleri",
-    "Edebi metinlerin özellikleri",
-    "Türk ve Dünya edebiyatından metin örnekleri",
-    "Türk ve Dünya edebiyatından metin örnekleri"
-   ],
-   "kod": "ROS1103"
   },
   {
    "id": "robotik-ve-otonom-sistemleri-muhendisligi-robotik-ve-otonom-sistemleri-muhendisligine-giris",
@@ -116,11 +58,11 @@
     "Güncel Robotik Teknolojileri ve Gelecek Trendleri",
     "Genel Tekrar"
    ],
-   "kod": "ROS1104"
+   "kod": "ROS1102"
   },
   {
    "id": "robotik-ve-otonom-sistemleri-muhendisligi-bilgisayar-programlama-1",
-   "ad": "Bilgisayar Programlama I",
+   "ad": "Bilgisayar Programlama",
    "sinif": 1,
    "donem": "Güz",
    "okul": 1,
@@ -141,7 +83,7 @@
     "Kalıtım ve çokbiçimlilik",
     "Öğrenci proje sunumları"
    ],
-   "kod": "ROS1105"
+   "kod": "ROS1103"
   },
   {
    "id": "robotik-ve-otonom-sistemleri-muhendisligi-fizik-2",
