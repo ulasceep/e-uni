@@ -243,3 +243,94 @@ Ortalama değer teoremini kullanarak her x > 0 için ln(1 + x) < x olduğunu kan
 f(x) = x³ − 3x + 2 fonksiyonunun [−2, 2] aralığındaki mutlak maksimum ve minimum değerlerini bulunuz.
 = f′(x) = 3x² − 3 = 3(x − 1)(x + 1) ⇒ kritik noktalar x = −1 ve x = 1 (ikisi de aralıkta). Değerler: f(−2) = −8 + 6 + 2 = 0; f(−1) = −1 + 3 + 2 = 4; f(1) = 1 − 3 + 2 = 0; f(2) = 8 − 6 + 2 = 4. Mutlak maksimum 4 (x = −1 ve x = 2), mutlak minimum 0 (x = −2 ve x = 1). Puanlama: kritik noktalar 3, dört değerin hesabı 4, sonuçlar 3.
 > Uç noktalar unutulursa cevap eksik kalır: burada maksimum hem kritik noktada hem uçta alınıyor.
+
+## kolay
+
+? klasik
+f(x) = x² − 8x + 3 fonksiyonunun kritik noktasını bulunuz ve bu noktanın yerel maksimum mu minimum mu olduğunu belirleyiniz.
+= f′ = 2x − 8 = 0 ⇒ x = 4. x < 4'te f′ < 0, x > 4'te f′ > 0 ⇒ yerel minimum, f(4) = 16 − 32 + 3 = −13. Puanlama: kritik nokta 4, tür 4, değer 2.
+> İşaret − → + ise yerel minimum.
+
+? klasik
+f(x) = x³ − 12x fonksiyonunun artan ve azalan olduğu aralıkları bulunuz.
+= f′ = 3x² − 12 = 3(x − 2)(x + 2). (−∞, −2): +, (−2, 2): −, (2, ∞): +. Artan (−∞, −2) ∪ (2, ∞), azalan (−2, 2). Puanlama: türev ve kökler 4, işaret tablosu 4, aralıklar 2.
+> f′ > 0 artan, f′ < 0 azalan.
+
+? klasik
+f(x) = x² fonksiyonunun [−2, 3] aralığındaki mutlak maksimum ve minimum değerlerini bulunuz.
+= Kritik nokta x = 0: f(0) = 0. Uçlar: f(−2) = 4, f(3) = 9. Maksimum 9 (x = 3), minimum 0 (x = 0). Puanlama: kritik nokta 3, uç değerler 4, sonuç 3.
+> Kapalı aralık yönteminde uç noktalar mutlaka hesaplanır.
+
+? klasik
+f(x) = x² − 6x için [0, 6] aralığında Rolle teoreminin şartlarını kontrol ediniz ve c değerini bulunuz.
+= f polinom ⇒ sürekli ve türevlenebilir. f(0) = 0 = f(6). f′(c) = 2c − 6 = 0 ⇒ c = 3 ∈ (0, 6). Puanlama: şartlar 5, c 5.
+> Rolle: uç değerleri eşit pürüzsüz eğride yatay teğet vardır.
+
+? klasik
+f(x) = x² için [1, 3] aralığında ortalama değer teoremini sağlayan c'yi bulunuz.
+= Kiriş eğimi (9 − 1)/2 = 4. f′(c) = 2c = 4 ⇒ c = 2 ∈ (1, 3). Puanlama: kiriş eğimi 4, denklem 3, sonuç 3.
+> ODT: f′(c) = [f(b) − f(a)]/(b − a).
+
+? klasik
+f(x) = 2x³ − 3x² fonksiyonunun yerel ekstremum noktalarını ve değerlerini bulunuz.
+= f′ = 6x² − 6x = 6x(x − 1) = 0 ⇒ x = 0, 1. İşaret: (−∞,0) +, (0,1) −, (1,∞) +. x = 0'da yerel maks f(0) = 0; x = 1'de yerel min f(1) = −1. Puanlama: kritik noktalar 4, işaret 3, değerler 3.
+> Kritik noktalar f′ = 0 ve f′'nin tanımsız olduğu yerlerdir.
+
+## orta
+
+? klasik
+f(x) = x⁴ − 8x² fonksiyonunun [−1, 3] aralığındaki mutlak ekstremumlarını bulunuz.
+= f′ = 4x³ − 16x = 4x(x − 2)(x + 2) ⇒ aralıktaki kritik noktalar x = 0, x = 2 (x = −2 dışarıda). f(−1) = 1 − 8 = −7, f(0) = 0, f(2) = 16 − 32 = −16, f(3) = 81 − 72 = 9. Maksimum 9, minimum −16. Puanlama: kritik noktalar 3, aralık kontrolü 2, değerler 3, sonuç 2.
+> Aralık dışındaki kritik noktalar hesaba katılmaz.
+
+? klasik
+f(x) = x e^(−x) fonksiyonunun yerel ekstremumunu bulunuz.
+= f′ = e^(−x)(1 − x) = 0 ⇒ x = 1. x < 1'de f′ > 0, x > 1'de f′ < 0 ⇒ yerel maksimum f(1) = 1/e. Puanlama: türev 4, kritik nokta 2, tür 2, değer 2.
+> e^(−x) her zaman pozitif olduğundan işareti (1 − x) belirler.
+
+? klasik
+f(x) = x + 9/x (x > 0) fonksiyonunun en küçük değerini bulunuz ve bunun mutlak minimum olduğunu gerekçelendiriniz.
+= f′ = 1 − 9/x² = 0 ⇒ x = 3. 0 < x < 3'te f′ < 0, x > 3'te f′ > 0 ⇒ (0, ∞)'daki tek kritik nokta minimumdur, dolayısıyla mutlak minimum: f(3) = 6. Puanlama: türev 3, kritik nokta 2, gerekçe 3, değer 2.
+> Açık aralıkta tek yerel ekstremum varsa o mutlak ekstremumdur.
+
+? klasik
+f(x) = √x için [0, 4] aralığında ODT'yi sağlayan c'yi bulunuz.
+= Şartlar: [0, 4]'te sürekli, (0, 4)'te türevlenebilir. Kiriş eğimi (2 − 0)/4 = 1/2. f′(c) = 1/(2√c) = 1/2 ⇒ √c = 1 ⇒ c = 1. Puanlama: şartlar 3, eğim 3, c 4.
+> √x, x = 0'da türevlenemez ama ODT yalnızca açık aralıkta türevlenebilirlik ister.
+
+? klasik
+f(x) = sin x + cos x fonksiyonunun [0, 2π] aralığındaki mutlak maksimum ve minimum değerlerini bulunuz.
+= f′ = cos x − sin x = 0 ⇒ tan x = 1 ⇒ x = π/4, 5π/4. f(π/4) = √2, f(5π/4) = −√2, f(0) = f(2π) = 1. Maksimum √2, minimum −√2. Puanlama: kritik noktalar 4, değerler 4, sonuç 2.
+> Trigonometrik ekstremumlarda kritik noktalar periyot içinde tüm çözümler olarak alınır.
+
+? klasik
+x⁵ + x − 3 = 0 denkleminin tam olarak bir reel kökü olduğunu gösteriniz.
+= Varlık: f(x) = x⁵ + x − 3, f(1) = −1 < 0, f(2) = 31 > 0 ⇒ ADT ile (1, 2)'de kök var. Teklik: f′(x) = 5x⁴ + 1 > 0 ⇒ f kesin artan; iki kök olsaydı Rolle'ye göre arada f′ = 0 olurdu, çelişki. Puanlama: varlık 5, teklik 5.
+> Varlık için ADT, teklik için Rolle (ya da monotonluk) kullanılır.
+
+## zor
+
+? klasik
+f(x) = x^(2/3)(x − 5) fonksiyonunun kritik noktalarını (türevin sıfır ve tanımsız olduğu) bulunuz ve türlerini belirleyiniz.
+= f = x^(5/3) − 5x^(2/3) ⇒ f′ = (5/3)x^(2/3) − (10/3)x^(−1/3) = (5/3)x^(−1/3)(x − 2). f′ = 0 ⇒ x = 2; f′ tanımsız ⇒ x = 0. İşaret: x < 0: (−)(−) = + ; 0 < x < 2: (+)(−) = − ; x > 2: + . x = 0 yerel maks (f = 0), x = 2 yerel min (f = 2^(2/3)(−3) ≈ −4,76). Puanlama: türev 3, iki kritik nokta 3, işaret 2, türler 2.
+> Türevin tanımsız olduğu noktalar da kritik noktadır; sivri uçta ekstremum olabilir.
+
+? klasik
+f(x) = ax³ + bx² fonksiyonunun (1, 2) noktasında yerel ekstremumu varsa a ve b'yi bulunuz; ekstremumun türünü belirleyiniz.
+= f(1) = a + b = 2; f′(1) = 3a + 2b = 0 ⇒ a = −4, b = 6. f″ = 6ax + 2b ⇒ f″(1) = −24 + 12 = −12 < 0 ⇒ yerel maksimum. Puanlama: iki denklem 4, çözüm 3, tür 3.
+> Ekstremum noktası hem eğri üzerinde olmalı hem de türevi sıfırlamalıdır.
+
+? klasik
+ODT'yi kullanarak her x > 0 için eˣ > 1 + x olduğunu kanıtlayınız.
+= g(t) = eᵗ, [0, x]'te sürekli ve türevlenebilir. ODT: (eˣ − 1)/x = e^c, c ∈ (0, x). c > 0 ⇒ e^c > 1 ⇒ (eˣ − 1)/x > 1 ⇒ eˣ > 1 + x. Puanlama: fonksiyon ve şartlar 3, ODT eşitliği 3, eşitsizlik 4.
+> ODT, türev hakkındaki bilgiyi fonksiyon değerleri hakkında eşitsizliğe çevirir.
+
+? klasik
+f(x) = |x² − 4x| fonksiyonunun [0, 5] aralığındaki mutlak maksimum ve minimum değerlerini bulunuz.
+= x² − 4x = x(x − 4): [0, 4]'te ≤ 0, [4, 5]'te ≥ 0. Kritik noktalar: iç fonksiyonun türevi 2x − 4 = 0 ⇒ x = 2; köşe noktaları x = 0, x = 4. Değerler: f(0) = 0, f(2) = 4, f(4) = 0, f(5) = 5. Maksimum 5 (x = 5), minimum 0 (x = 0 ve x = 4). Puanlama: parçalara ayırma 3, kritik ve köşe noktaları 3, değerler 2, sonuç 2.
+> Mutlak değerli fonksiyonda içinin sıfırlandığı noktalar da kritik noktadır.
+
+? klasik
+f ve g, [0, 1]'de sürekli, (0, 1)'de türevlenebilir, f(0) = g(0) ve her x için f′(x) < g′(x) ise f(1) < g(1) olduğunu kanıtlayınız.
+= h = g − f tanımla: [0, 1]'de sürekli, (0, 1)'de türevlenebilir, h(0) = 0. ODT: h(1) − h(0) = h′(c) · 1 = g′(c) − f′(c) > 0 ⇒ h(1) > 0 ⇒ g(1) > f(1). Puanlama: yardımcı fonksiyon 3, şartlar 2, ODT 3, sonuç 2.
+> İki fonksiyonu karşılaştırmak için farklarını tek fonksiyon olarak incelemek etkilidir.
