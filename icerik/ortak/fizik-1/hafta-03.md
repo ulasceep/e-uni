@@ -1,0 +1,245 @@
+# 3. Hafta: İki ve Üç Boyutta Hareket
+
+## kolay
+
+? coktan
+Hava direnci yoksa eğik atılan bir cismin yatay hız bileşeni için ne söylenebilir?
+- Sürekli artar
+- Sürekli azalır
+* Sabit kalır
+- Tepe noktasında sıfırdır
+- Önce azalır sonra artar
+> Yatay yönde kuvvet (ivme) yoktur; vₓ = v₀ cos θ sabittir.
+
+? coktan
+Eğik atılan bir cismin tepe noktasındaki ivmesi nedir?
+- Sıfır
+* g, aşağı doğru
+- g, yukarı doğru
+- g cos θ
+- Yatay yönde g
+> İvme hareket boyunca aşağı doğru g'dir; tepe noktasında yalnızca vᵧ sıfırdır.
+
+? coktan
+Aynı seviyeye düşen eğik atışta en büyük menzil hangi atış açısında elde edilir? (hava direnci yok)
+- 30°
+* 45°
+- 60°
+- 90°
+- 15°
+> R = v₀² sin 2θ / g; sin 2θ en büyük (1) olduğunda 2θ = 90° ⇒ θ = 45°.
+
+? coktan
+Yarıçapı 50 m olan virajı 20 m/s sabit süratle dönen bir aracın merkezcil ivmesi nedir?
+- 2,5 m/s²
+* 8 m/s²
+- 0,4 m/s²
+- 40 m/s²
+- 1000 m/s²
+> a_m = v²/r = 400/50 = 8 m/s².
+
+? coktan
+Düzgün dairesel harekette merkezcil ivmenin yönü nedir?
+- Hız yönünde
+- Hıza zıt yönde
+* Çemberin merkezine doğru
+- Merkezden dışarı doğru
+- Ekseni boyunca
+> Hızın yönündeki değişim merkeze doğru bir ivme gerektirir.
+
+? coktan
+80 m yükseklikten yatay olarak atılan bir cisim kaç saniyede yere düşer? (g = 10 m/s²)
+- 2 s
+* 4 s
+- 8 s
+- 16 s
+- Atış hızına bağlıdır
+> Düşey ilk hız 0: 80 = ½ · 10 · t² ⇒ t = 4 s. Yatay hız süreyi etkilemez.
+
+? coktan
+r(t) = 2t² î + 3t ĵ (m, s) konum vektörüyle hareket eden cismin t = 1 s'deki sürati nedir?
+- 3 m/s
+- 4 m/s
+* 5 m/s
+- 7 m/s
+- 2 m/s
+> v = 4t î + 3 ĵ ⇒ t = 1'de 4î + 3ĵ ⇒ |v| = 5 m/s.
+
+? dy
+Düzgün dairesel hareket yapan cismin sürati sabit olduğu için ivmesi sıfırdır.
+= yanlış
+> Hızın yönü sürekli değiştiği için merkezcil ivme v²/r vardır.
+
+? dy
+Aynı yükseklikten aynı anda biri yatay atılan, diğeri serbest bırakılan iki cisim (hava direnci yok) yere aynı anda düşer.
+= doğru
+> Düşey hareketleri aynıdır (v₀ᵧ = 0, aᵧ = −g); yatay hız düşme süresini değiştirmez.
+
+? dy
+30° ve 60° ile aynı hızla atılan iki cismin menzilleri eşittir (aynı seviye, hava direnci yok).
+= doğru
+> sin(2·30°) = sin(2·60°) = √3/2. Tümler açılar aynı menzili verir.
+
+## orta
+
+? coktan
+20 m/s ile yatayla 30° açı yaparak atılan bir cismin çıkabileceği en büyük yükseklik nedir? (g = 10 m/s²)
+- 2,5 m
+* 5 m
+- 10 m
+- 15 m
+- 20 m
+> v₀ᵧ = 20 sin 30° = 10 m/s ⇒ H = v₀ᵧ²/(2g) = 100/20 = 5 m.
+
+? coktan
+Aynı cismin (20 m/s, 30°, g = 10 m/s²) menzili yaklaşık kaçtır?
+- 20 m
+* 34,6 m
+- 40 m
+- 17,3 m
+- 69,3 m
+> R = v₀² sin 2θ / g = 400 · sin 60° / 10 = 20√3 ≈ 34,6 m.
+
+? coktan
+80 m yükseklikten 15 m/s ile yatay atılan cisim, atıldığı noktadan yatay olarak ne kadar uzağa düşer? (g = 10 m/s²)
+- 30 m
+* 60 m
+- 80 m
+- 120 m
+- 45 m
+> t = 4 s ⇒ x = 15 · 4 = 60 m.
+
+? coktan
+Yarıçapı 2 m olan bir çemberde dakikada 30 tur atan bir cismin periyodu ve sürati nedir?
+* T = 2 s, v = 2π m/s
+- T = 0,5 s, v = 8π m/s
+- T = 2 s, v = π m/s
+- T = 30 s, v = 0,4π m/s
+- T = 1 s, v = 4π m/s
+> 30 tur/60 s ⇒ T = 2 s. v = 2πr/T = 4π/2 = 2π m/s ≈ 6,28 m/s.
+
+? coktan
+Bir nehir 3 m/s ile akıyor. Suya göre 4 m/s hızla akıntıya dik yönelen teknenin yere göre sürati nedir?
+- 1 m/s
+- 7 m/s
+* 5 m/s
+- 3,5 m/s
+- 12 m/s
+> Dik vektörler: √(4² + 3²) = 5 m/s.
+
+? coktan
+Aynı nehir 80 m genişliğindeyse tekne karşıya kaç saniyede geçer ve akıntı yönünde ne kadar sürüklenir?
+* 20 s, 60 m
+- 16 s, 48 m
+- 20 s, 80 m
+- 26,7 s, 80 m
+- 16 s, 60 m
+> Süre yalnız dik bileşene bağlı: 80/4 = 20 s. Sürüklenme 3 · 20 = 60 m.
+
+? coktan
+Bir cisim 50 m/s hızla yatayla 53° açıyla atılıyor (sin 53° = 0,8, cos 53° = 0,6, g = 10 m/s²). Havada kalma süresi nedir?
+- 4 s
+* 8 s
+- 6 s
+- 10 s
+- 5 s
+> v₀ᵧ = 50 · 0,8 = 40 m/s ⇒ T = 2 · 40 / 10 = 8 s.
+
+? coktan
+Düzgün dairesel harekette sürat iki katına çıkarılırsa (yarıçap aynı) merkezcil ivme nasıl değişir?
+- Değişmez
+- 2 katına çıkar
+* 4 katına çıkar
+- Yarıya iner
+- √2 katına çıkar
+> a_m = v²/r ⇒ v iki kat ⇒ a_m dört kat.
+
+? dy
+Eğik atışın tepe noktasında cismin hızı sıfırdır.
+= yanlış
+> Tepe noktasında yalnızca düşey bileşen sıfırdır; yatay bileşen v₀ cos θ devam eder.
+
+? klasik
+Yerden 30 m/s hızla ve yatayla 53° açıyla atılan bir topun (sin 53° = 0,8, cos 53° = 0,6, g = 10 m/s², hava direnci yok) (a) tepeye çıkış süresini, (b) maksimum yüksekliğini, (c) menzilini ve (d) tepe noktasındaki hızını bulunuz.
+= v₀ₓ = 30 · 0,6 = 18 m/s, v₀ᵧ = 30 · 0,8 = 24 m/s. (a) t_tepe = 24/10 = 2,4 s. (b) H = 24²/(2·10) = 576/20 = 28,8 m. (c) T = 4,8 s ⇒ R = 18 · 4,8 = 86,4 m. (d) Tepede vᵧ = 0 ⇒ v = vₓ = 18 m/s (yatay). Puanlama: bileşenler 2, (a) 2, (b) 2, (c) 2, (d) 2.
+> Önce hızı bileşenlere ayırmak tüm alt soruların anahtarıdır.
+
+## zor
+
+? coktan
+Yüksekliği 45 m olan bir uçurumdan 20 m/s ile yatay atılan cismin yere çarpma hızının büyüklüğü nedir? (g = 10 m/s²)
+- 30 m/s
+* √1300 m/s ≈ 36 m/s
+- 50 m/s
+- 20 m/s
+- 25 m/s
+> t = √(2·45/10) = 3 s ⇒ vᵧ = 30 m/s, vₓ = 20 m/s ⇒ v = √(400 + 900) = √1300 ≈ 36,1 m/s.
+
+? coktan
+Bir cismin menzili maksimum yüksekliğinin 4 katı ise atış açısı nedir? (aynı seviye)
+- 30°
+* 45°
+- 60°
+- 37°
+- 53°
+> R/H = (2 sin θ cos θ / g)/(sin²θ/(2g)) · v₀²/v₀² = 4 cos θ / sin θ = 4/tan θ. R = 4H ⇒ tan θ = 1 ⇒ θ = 45°.
+
+? coktan
+Bir cisim 40 m/s ile yatayla 30° açıyla, 35 m yükseklikteki bir binanın tepesinden atılıyor. Kaç saniye sonra yere düşer? (g = 10 m/s²)
+- 4 s
+* 2 + √11 s ≈ 5,3 s
+- 7 s
+- 6 s
+- 4,7 s
+> v₀ᵧ = 40 sin 30° = 20 m/s. Yer y = −35 m: −35 = 20t − 5t² ⇒ t² − 4t − 7 = 0 ⇒ t = 2 + √11 ≈ 5,3 s (negatif kök atılır).
+
+? coktan
+Sürati 10 m/s'den sabit hızla arttırılan bir araç yarıçapı 25 m olan bir virajda 2 m/s² teğetsel ivmeye sahip. Sürati 10 m/s olduğu anda toplam ivmesinin büyüklüğü nedir?
+- 2 m/s²
+- 4 m/s²
+* √20 m/s² ≈ 4,47 m/s²
+- 6 m/s²
+- 8 m/s²
+> a_r = v²/r = 100/25 = 4 m/s², a_t = 2 m/s² ⇒ a = √(16 + 4) = √20 ≈ 4,47 m/s².
+
+? coktan
+Rüzgârsız havada yağmur damlaları düşey olarak 8 m/s ile düşüyor. 6 m/s hızla giden bir araçtaki yolcu damlaları nasıl görür?
+* 10 m/s hızla, düşeyle tan⁻¹(3/4) ≈ 37° açı yaparak arkaya doğru eğik düşüyor
+- 8 m/s hızla düşey düşüyor
+- 14 m/s hızla öne doğru eğik düşüyor
+- 2 m/s hızla düşüyor
+- 10 m/s hızla öne doğru eğik düşüyor
+> v_damla/araç = v_damla − v_araç = (−6 î − 8 ĵ). Büyüklük 10 m/s; yolcuya göre geriye doğru eğik, düşeyle tan⁻¹(6/8) ≈ 37°.
+
+? coktan
+Akıntı hızı 3 m/s olan nehirde, suya göre hızı 5 m/s olan bir tekne karşı kıyıda tam karşıdaki noktaya varmak istiyor. Tekne akıntıya karşı nasıl yönelmeli ve nehri hangi hızla geçer?
+* Kıyıya dik doğrultuyla 37° açı yaparak akıntıya karşı yönelmeli; geçiş hızı 4 m/s
+- Dik yönelmeli; geçiş hızı 5 m/s
+- 53° akıntıya karşı; geçiş hızı 3 m/s
+- 37° akıntı yönünde; geçiş hızı 4 m/s
+- Bu mümkün değildir
+> Akıntıyı sıfırlamak için teknenin akıntıya karşı bileşeni 3 m/s olmalı: sin α = 3/5 ⇒ α ≈ 37°. Dik bileşen √(25 − 9) = 4 m/s.
+
+? coktan
+Konumu r(t) = (3 cos 2t) î + (3 sin 2t) ĵ (m, s) olan bir cismin merkezcil ivmesinin büyüklüğü nedir?
+- 3 m/s²
+- 6 m/s²
+* 12 m/s²
+- 18 m/s²
+- 2 m/s²
+> Yarıçap 3 m, ω = 2 rad/s çember hareketi. a = ω²r = 4 · 3 = 12 m/s². (İkinci türev: a = −4r ⇒ |a| = 12.)
+
+? dy
+Eğik atışta hava direnci ihmal edilirse cismin yörüngesi bir paraboldür.
+= doğru
+> x = v₀ cos θ t'den t çekilip y'de yerine konunca y = (tan θ)x − gx²/(2v₀² cos²θ) elde edilir: ikinci dereceden bir fonksiyon.
+
+? klasik
+Bir top yerden 25 m/s hızla atılıyor ve 30 m uzaklıktaki 10 m yüksekliğindeki bir duvarın hemen üstünden geçmesi isteniyor. Atış açısı θ için tan θ değerlerini bulmak üzere gerekli denklemi kurunuz ve çözünüz (g = 10 m/s²).
+= Yörünge denklemi: y = x tan θ − g x² / (2 v₀² cos²θ) ve 1/cos²θ = 1 + tan²θ. x = 30, y = 10: 10 = 30 tan θ − (10 · 900)/(2 · 625) (1 + tan²θ) = 30 tan θ − 7,2(1 + tan²θ). Düzenle: 7,2 tan²θ − 30 tan θ + 17,2 = 0 ⇒ tan θ = [30 ± √(900 − 495,36)]/14,4 = [30 ± 20,12]/14,4 ⇒ tan θ ≈ 3,48 (θ ≈ 74°) veya tan θ ≈ 0,686 (θ ≈ 34,5°). İki açı da topu duvarın tam tepesinden geçirir. Puanlama: yörünge denklemi 3, 1/cos² dönüşümü 2, ikinci derece denklem 3, iki çözüm ve yorum 2.
+> Bir hedefe ulaşan iki atış açısı vardır (düz ve yüksek atış); ikinci derece denklemin iki kökü bunları verir.
+
+? klasik
+Düzgün dairesel hareket yapan bir cismin merkezcil ivmesinin a = v²/r olduğunu, konum vektörü r(t) = r cos(ωt) î + r sin(ωt) ĵ alarak türev yoluyla gösteriniz.
+= v(t) = dr/dt = −rω sin(ωt) î + rω cos(ωt) ĵ ⇒ |v| = rω. a(t) = dv/dt = −rω² cos(ωt) î − rω² sin(ωt) ĵ = −ω² r(t). Yani ivme konum vektörüne zıt yönde (merkeze doğru) ve büyüklüğü |a| = ω²r. v = rω ⇒ ω = v/r ⇒ |a| = (v/r)² r = v²/r. Puanlama: hız türevi 3, ivme türevi 3, a = −ω²r yorumu 2, v²/r'ye dönüşüm 2.
+> a = −ω²r ifadesi ivmenin her an merkeze doğru olduğunu doğrudan gösterir.
