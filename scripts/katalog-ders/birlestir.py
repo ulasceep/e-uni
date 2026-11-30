@@ -54,6 +54,7 @@ ESANLAM = [
     (r"^elektromanyetik teori\b", "elektromanyetik alan teorisi"), (r"^sayisal sinyal isleme\b", "sayisal isaret isleme"),
     (r"^isaretler ve sistemler\b", "sinyaller ve sistemler"), (r"^lojik devreler\b", "sayisal devreler"), (r"^mantik devreleri\b", "sayisal devreler"),
     (r"^sayisal elektronik\b", "sayisal devreler"), (r"^yapi malzemesi\b", "yapi malzemeleri"), (r"^yapi dinamigine giris\b", "yapi dinamigi"),
+    (r"^ataturk ilk(eleri)? (ve )?inkilap (trh|tarihi)\b", "ataturk ilkeleri ve inkilap tarihi"), (r"^statik ve mukavemet\b", "statik ve mukavemet"),
     (r"\baktarimi\b", "transferi"), (r"\bkimyasal tepkime\b", "kimyasal reaksiyon"), (r"^proses kontrol(u)?\b", "proses dinamigi ve kontrolu"),
     (r"^malzeme bilgisi\b", "malzeme bilimi"), (r"^medikal goruntuleme\b", "tibbi goruntuleme sistemleri"), (r"^tibbi goruntuleme\b", "tibbi goruntuleme sistemleri"),
     (r"^tibbi goruntuleme sistemleri sistemleri\b", "tibbi goruntuleme sistemleri"), (r"^elektrik devre temelleri\b", "devre analizi"),
@@ -247,7 +248,7 @@ def birlestir(bolum, onek, esik):
             if re.search(ATLA, d["ad"], re.I) and not re.search(r"mühendisliğine giriş", d["ad"], re.I):
                 continue
             # İngilizce adlı ders (karma programlar): Türkçe karşılığı başka okullardan gelir
-            if not yalniz_ingilizce and INGILIZCE.search(d["ad"]) and not re.search(r"[çğıöşüÇĞİÖŞÜ]", d["ad"]):
+            if not yalniz_ingilizce and len(okullar) >= 3 and INGILIZCE.search(d["ad"]) and not re.search(r"[çğıöşüÇĞİÖŞÜ]", d["ad"]):
                 continue
             a = anahtar(d["ad"])
             # okulda "X 2" yoksa "X 1" ile "X" aynı derstir
