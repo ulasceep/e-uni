@@ -37,6 +37,11 @@ async function dersSorunu(dersler: string[], tanim: Tanim): Promise<string | nul
   return null;
 }
 
+/** "ortak" ders: tahmin edilen bölüm kimliklerinden yalnızca sistemde var olanlar kullanılır */
+function ortakSuz<T extends { ortak?: string | null; dersler: unknown[] }>(d: T, mevcut: Set<string>): T {
+  return d.ortak ? { ...d, dersler: (d.dersler as string[]).filter((id) => mevcut.has(id)) } : d;
+}
+
 // Yüklenebilecek (hatasız ve 14 haftası tam) dersleri ve atlananları listeler.
 // Yarım kalmış dersler atlanır, böylece taslak içerik öğrencilere görünmez.
 export async function hazirDersleriListele(): Promise<{ hazir: { klasor: string; dersler: string[]; soru: number; yeni: boolean }[]; atlanan: { klasor: string; neden: string }[] }> {
@@ -44,7 +49,7 @@ export async function hazirDersleriListele(): Promise<{ hazir: { klasor: string;
   const atlanan: { klasor: string; neden: string }[] = [];
   const mevcut = new Set((await tumDersler()).map((d) => d.id));
   for (const klasor of dersKlasorleri(kok())) {
-    const d = dersOku(klasor);
+    const d = ortakSuz(dersOku(klasor), mevcut);
     const ad = path.basename(klasor);
     if (d.hatalar.length) { atlanan.push({ klasor: ad, neden: `${d.hatalar.length} hata` }); continue; }
     if (d.uyarilar.length && !d.kismi) { atlanan.push({ klasor: ad, neden: "henüz tamamlanmadı" }); continue; }
@@ -68,7 +73,7 @@ export async function dersKlasorunuYukle(klasorAdi: string): Promise<YuklemeSonu
 async function klasoruYaz(klasorAdi: string): Promise<YuklemeSonucu["yuklenen"]> {
   const klasor = dersKlasorleri(kok()).find((k) => path.basename(k) === klasorAdi);
   if (!klasor) throw new Error(`İçerik klasörü bulunamadı: ${klasorAdi}`);
-  const d = dersOku(klasor);
+  const d = ortakSuz(dersOku(klasor), new Set((await tumDersler()).map((x) => x.id)));
   if (d.hatalar.length || (d.uyarilar.length && !d.kismi)) throw new Error(`${klasorAdi} yüklemeye hazır değil.`);
   const sorun = await dersSorunu(d.dersler as string[], d.tanim as Tanim);
   if (sorun) throw new Error(`${klasorAdi}: ${sorun}`);

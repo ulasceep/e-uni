@@ -92,6 +92,23 @@ export function dersKlasorleri(kok) {
   return sonuc.sort();
 }
 
+// Ortak dersler (Matematik I, Fizik I, Türk Dili…) her bölümde "<bölüm>-<ortak>" kimliğiyle bulunur.
+// ders.json'da "ortak": "matematik-1" yazılırsa içerik bu dersi alan tüm bölümlere uygulanır.
+const HER_BOLUMDE = ["turk-dili-1", "turk-dili-2", "ataturk-ilkeleri-1", "ataturk-ilkeleri-2"];
+const ELLE_BOLUMLER = ["bilgisayar", "elektrik-elektronik", "makine", "endustri", "insaat"];
+export function ortakDersKimlikleri(ortak) {
+  const idler = new Set();
+  let kataloglar = [];
+  try { kataloglar = JSON.parse(readFileSync(path.resolve(path.dirname(new URL(import.meta.url).pathname), "../../src/lib/bolumKataloglari.json"), "utf8")); }
+  catch { /* katalog yoksa yalnızca elle girilen bölümler */ }
+  for (const b of kataloglar) {
+    if (HER_BOLUMDE.includes(ortak) || b.dersler.some((d) => d.ortak === ortak)) idler.add(`${b.bolum}-${ortak}`);
+  }
+  // Elle girilen bölümler (katalogda olmayanlar); sistemde olmayan kimlikler yükleyicide elenir
+  for (const b of ELLE_BOLUMLER) if (!kataloglar.some((k) => k.bolum === b)) idler.add(`${b}-${ortak}`);
+  return [...idler].sort();
+}
+
 export function dersOku(klasor) {
   const hatalar = [];
   const uyarilar = [];
@@ -99,7 +116,8 @@ export function dersOku(klasor) {
   let ders;
   try { ders = JSON.parse(readFileSync(path.join(klasor, "ders.json"), "utf8")); }
   catch (e) { return { anahtar, hatalar: [`${klasor}/ders.json okunamadı: ${e.message}`], uyarilar, sorular: [], mufredat: [], dersler: [], tanim: null }; }
-  const dersler = Array.isArray(ders.dersler) ? ders.dersler : [];
+  const ortak = typeof ders.ortak === "string" && /^[a-z0-9-]{2,60}$/.test(ders.ortak) ? ders.ortak : null;
+  const dersler = ortak ? ortakDersKimlikleri(ortak) : Array.isArray(ders.dersler) ? ders.dersler : [];
   if (!dersler.length) hatalar.push(`${anahtar}: ders.json içinde "dersler" listesi boş`);
   for (const id of dersler) if (typeof id !== "string" || !/^[a-z0-9-]{2,80}$/.test(id)) hatalar.push(`${anahtar}: ders kimliği geçersiz: ${JSON.stringify(id)} (küçük harf, rakam ve tire)`);
 
@@ -170,5 +188,5 @@ export function dersOku(klasor) {
   // "kismi": true → yalnızca soruları hazır olan haftalar yayınlanır; eksik haftalar öğrenciye "yakında" görünür
   const kismi = ders.kismi === true;
   if (kismi && !sorular.length) hatalar.push(`${anahtar}: "kismi" ders için en az bir haftanın soruları hazır olmalı`);
-  return { anahtar, dersler, tanim, mufredat, sorular, hatalar, uyarilar, kismi };
+  return { anahtar, dersler, tanim, mufredat, sorular, hatalar, uyarilar, kismi, ortak };
 }

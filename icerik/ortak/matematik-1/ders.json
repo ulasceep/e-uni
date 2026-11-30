@@ -1,11 +1,5 @@
 {
-  "dersler": [
-    "bilgisayar-matematik-1",
-    "elektrik-elektronik-matematik-1",
-    "makine-matematik-1",
-    "endustri-matematik-1",
-    "insaat-matematik-1"
-  ],
+  "ortak": "matematik-1",
   "kismi": true,
   "mufredat": [
     {
