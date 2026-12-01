@@ -245,3 +245,17 @@ Bir 2'ye 1 MUX'un evrensel olduğunu (NOT, AND ve OR'u gerçekleyebildiğini) g�
 16 bitlik bir veri yolundan 4 kaynaktan birinin seçilmesi isteniyor. (a) 4'e 1 MUX'larla, (b) üç durumlu tamponlarla iki çözüm tasarlayınız; gereken bileşen sayılarını karşılaştırınız.
 = (a) Her bit için bir 4'e 1 MUX: 16 adet 4'e 1 MUX; seçme girişleri (S₁S₀) hepsine ortak. (b) Her kaynak için 16 adet üç durumlu tampon: 4 × 16 = 64 tampon + tamponların kontrolü için bir 2'den 4'e decoder. Tampon çözümünde kaynaklar fiziksel olarak tek bir ortak yolu paylaşır (ekleme kolay, kablolama az); MUX çözümünde her bit için ayrı seçim devresi bulunur. Puanlama: (a) 4, (b) 4, karşılaştırma 2.
 > Büyük sistemlerde ortak yol (bus) yapısı kablo sayısını azaltır.
+
+## orta
+
+? klasik
+Bir 3'ten 8'e decoder ile F₁(A, B, C) = Σm(0, 1, 2, 3, 4, 5, 6) ve F₂(A, B, C) = Σm(1, 3, 5, 7) fonksiyonlarını en ekonomik biçimde gerçekleyiniz.
+= F₁'in yedi minterimi var; tümleyeni F₁' = m7 tek minterimdir ⇒ F₁ = D₇' ⇒ yalnızca bir NOT (7 girişli OR yerine). F₂ = D₁ + D₃ + D₅ + D₇ (4 girişli OR); ayrıca F₂ = C olduğu fark edilirse hiç kapı gerekmez. Puanlama: F₁ 5, F₂ 3, gözlem 2.
+> Minterim sayısı yarıdan fazlaysa tümleyeni kullanmak ekonomiktir.
+
+## zor
+
+? klasik
+8 girişli öncelikli kodlayıcıda (I₇ en yüksek öncelik) x₁ çıkışının ifadesini türetiniz.
+= x₁ = 1 ⇔ en yüksek aktif istek 2, 3, 6 veya 7'dir. 7 veya 6 aktifse (daha yüksek öncelik yok): I₇ + I₆. 3 veya 2'nin en yüksek olması için 4–7 pasif olmalı: I₇'I₆'I₅'I₄'(I₃ + I₂). x₁ = I₇ + I₆ + I₇'I₆'I₅'I₄'(I₃ + I₂) = I₇ + I₆ + I₅'I₄'(I₃ + I₂) (x + x'y = x + y kuralı). Puanlama: koşulların belirlenmesi 5, sadeleştirme 5.
+> Kontrol: I₅ ve I₂ aktif ⇒ en yüksek 5 = 101 ⇒ x₁ = 0; ifade: 0 + 0 + 0 = 0 ✓.
