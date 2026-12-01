@@ -351,4 +351,4 @@ Kullanıcı adı ve şifre kontrolü yapan programı yazınız: kullanıcı adı
 ? klasik
 Kullanıcıdan alınan bir harfin sesli mi sessiz mi olduğunu (Türkçe sesli harfler: a, e, ı, i, o, ö, u, ü) in operatörüyle bulan programı yazınız; büyük harf girişini de doğru işleyiniz.
 = c = input().lower(); if len(c) != 1 or not c.isalpha(): print("Tek bir harf girin") elif c in "aeıioöuü": print("Sesli") else: print("Sessiz"). Puanlama: lower 2, in ile kontrol 4, geçersiz giriş 2, çıktılar 2.
-> in operatörü uzun bir c == "a" or c == "e" or … zincirinin yerine geçer. (Not: "I".lower() Türkçe "ı" değil "i" verir; Türkçe büyük harflerde dikkatli olunmalıdır.)
+> in operatörü, uzun bir c == "a" or c == "e" or c == "ı" … zinciri yazma ihtiyacını ortadan kaldırır. (Not: "I".lower() Türkçe "ı" değil "i" verir; Türkçe büyük harflerde dikkatli olunmalıdır.)
