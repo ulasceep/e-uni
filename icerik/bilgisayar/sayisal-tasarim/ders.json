@@ -1,0 +1,218 @@
+{
+  "dersler": [
+    "sayisal-tasarim"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Sayı Sistemleri ve Kodlar",
+      "altKonular": [
+        "İkili, sekizli, onaltılı sistemler ve dönüşümler",
+        "Kesirli sayıların dönüşümü",
+        "İşaretli sayılar: işaret-büyüklük, 1'e ve 2'ye tümleyen",
+        "İkili aritmetik ve taşma",
+        "BCD, Gray ve ASCII kodları, eşlik biti"
+      ],
+      "ogrenmeHedefleri": [
+        "Sayıları tabanlar arasında dönüştürebilmek",
+        "2'ye tümleyen aritmetiği yapıp taşmayı belirleyebilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Boole Cebri",
+      "altKonular": [
+        "Boole cebri aksiyomları",
+        "Temel teoremler ve De Morgan",
+        "Dualite ilkesi",
+        "Cebirsel sadeleştirme",
+        "Tümleyen fonksiyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Boole teoremleriyle ifade sadeleştirebilmek",
+        "De Morgan ile tümleyen alabilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Mantık Kapıları",
+      "altKonular": [
+        "AND, OR, NOT kapıları",
+        "NAND, NOR, XOR, XNOR",
+        "Doğruluk tablosu ve zamanlama diyagramı",
+        "Devreden ifade, ifadeden devre",
+        "Kapı gecikmesi ve entegre devreler"
+      ],
+      "ogrenmeHedefleri": [
+        "Kapı devresinden ifade ve doğruluk tablosu çıkarabilmek",
+        "İfadeyi kapılarla gerçekleyebilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Kanonik Biçimler",
+      "altKonular": [
+        "Minterim ve maksterim",
+        "Çarpımların toplamı (SOP) ve toplamların çarpımı (POS)",
+        "Σm ve ΠM gösterimleri, dönüşümler",
+        "Standart ve kanonik biçim farkı",
+        "Doğruluk tablosundan fonksiyon yazma"
+      ],
+      "ogrenmeHedefleri": [
+        "Fonksiyonu minterim ve maksterim biçiminde yazabilmek",
+        "SOP ve POS biçimleri arasında dönüşüm yapabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Karnaugh Haritaları",
+      "altKonular": [
+        "2, 3 ve 4 değişkenli haritalar",
+        "Gruplama kuralları ve asal implikantlar",
+        "Esas asal implikantlar",
+        "POS biçiminde sadeleştirme",
+        "Önemsiz (don't care) durumlar"
+      ],
+      "ogrenmeHedefleri": [
+        "4 değişkene kadar K-map ile en sade ifadeyi bulabilmek",
+        "Önemsiz durumları doğru kullanabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "NAND ve NOR ile Gerçekleme",
+      "altKonular": [
+        "Evrensel kapılar",
+        "İki seviyeli NAND gerçeklemesi",
+        "İki seviyeli NOR gerçeklemesi",
+        "Çok seviyeli devrelerin dönüştürülmesi",
+        "XOR fonksiyonu ve eşlik devreleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Fonksiyonu yalnızca NAND veya NOR ile gerçekleyebilmek",
+        "Çok seviyeli devreleri dönüştürebilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Kombinasyonel Devre Tasarımı",
+      "altKonular": [
+        "Tasarım adımları",
+        "Sözel problemden doğruluk tablosuna",
+        "Kod dönüştürücüler (BCD–Excess-3, ikili–Gray)",
+        "7 parçalı gösterge kod çözücüsü",
+        "Kombinasyonel devre analizi"
+      ],
+      "ogrenmeHedefleri": [
+        "Sözel problemi kombinasyonel devreye dönüştürebilmek",
+        "Kod dönüştürücü tasarlayabilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Aritmetik Devreler",
+      "altKonular": [
+        "Yarım ve tam toplayıcı",
+        "Dalgalı taşımalı toplayıcı",
+        "İleri bakışlı taşıma (carry lookahead)",
+        "2'ye tümleyen ile toplayıcı-çıkarıcı ve taşma",
+        "Büyüklük karşılaştırıcı"
+      ],
+      "ogrenmeHedefleri": [
+        "Toplayıcı ve çıkarıcı devreleri tasarlayıp analiz edebilmek",
+        "Taşma ve karşılaştırma devrelerini açıklayabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Kod Çözücüler, Kodlayıcılar ve Çoklayıcılar",
+      "altKonular": [
+        "Kod çözücü (decoder) ve fonksiyon gerçekleme",
+        "Kodlayıcı ve öncelikli kodlayıcı",
+        "Çoklayıcı (MUX) ve fonksiyon gerçekleme",
+        "Çoğullama çözücü (DEMUX)",
+        "Üç durumlu tamponlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Decoder ve MUX ile fonksiyon gerçekleyebilmek",
+        "Öncelikli kodlayıcıyı tasarlayabilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Tutucular ve Flip-Floplar",
+      "altKonular": [
+        "SR tutucu (NOR ve NAND)",
+        "Kapılı D tutucu",
+        "Kenar tetiklemeli D flip-flop",
+        "JK ve T flip-floplar",
+        "Karakteristik tablolar, denklemler ve uyarma tabloları"
+      ],
+      "ogrenmeHedefleri": [
+        "Tutucu ve flip-flop davranışını zamanlama diyagramıyla gösterebilmek",
+        "Flip-flop dönüşümleri yapabilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Senkron Ardışıl Devre Analizi",
+      "altKonular": [
+        "Ardışıl devre modeli",
+        "Durum denklemleri",
+        "Durum tablosu ve durum diyagramı",
+        "Mealy ve Moore modelleri",
+        "Zamanlama: kurulma ve tutma süreleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Ardışıl devreden durum tablosu ve diyagramı çıkarabilmek",
+        "Mealy ve Moore modellerini ayırt edebilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Ardışıl Devre Tasarımı",
+      "altKonular": [
+        "Sözel tanımdan durum diyagramına",
+        "Durum indirgeme",
+        "Durum atama",
+        "D, JK ve T ile tasarım",
+        "Dizi sezici tasarımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Dizi sezici gibi ardışıl devreleri tasarlayabilmek",
+        "Durum indirgeme ve atama yapabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Saklayıcılar ve Sayıcılar",
+      "altKonular": [
+        "Paralel yüklemeli saklayıcı",
+        "Kaydırmalı saklayıcılar",
+        "Asenkron (dalgalı) sayıcılar",
+        "Senkron ikili sayıcılar ve mod-N sayıcı",
+        "Halka ve Johnson sayıcılar"
+      ],
+      "ogrenmeHedefleri": [
+        "Senkron sayıcı tasarlayabilmek",
+        "Kaydırmalı saklayıcıların çalışmasını izleyebilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Bellek ve Programlanabilir Mantık",
+      "altKonular": [
+        "RAM yapısı ve adresleme",
+        "Bellek genişletme",
+        "ROM ile fonksiyon gerçekleme",
+        "PLA ve PAL",
+        "Final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Bellek organizasyonu ve genişletme hesabı yapabilmek",
+        "ROM/PLA ile fonksiyon gerçekleyebilmek"
+      ]
+    }
+  ]
+}
