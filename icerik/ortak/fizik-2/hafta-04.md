@@ -4,8 +4,8 @@
 
 ? coktan
 Elektrik potansiyelinin SI birimi olan volt neye eşittir?
-- N/C
 * J/C
+- N/C
 - C/J
 - N·m
 - C/m
@@ -23,8 +23,8 @@ Elektrik potansiyelinin SI birimi olan volt neye eşittir?
 ? coktan
 Elektrik alanı yönünde ilerledikçe potansiyel nasıl değişir?
 - Artar
-* Azalır
 - Değişmez
+* Azalır
 - Önce artar sonra azalır
 - Sıfır olur
 > ΔV = −∫ E · dl.
@@ -32,19 +32,19 @@ Elektrik alanı yönünde ilerledikçe potansiyel nasıl değişir?
 ? coktan
 1 elektronvolt kaç joule'dür?
 - 1 J
-* 1,602 × 10⁻¹⁹ J
 - 9,11 × 10⁻³¹ J
 - 6,24 × 10¹⁸ J
+* 1,602 × 10⁻¹⁹ J
 - 1,6 × 10⁻¹⁶ J
 > e × 1 V.
 
 ? coktan
 Bir yükü eşpotansiyel yüzey üzerinde bir noktadan diğerine taşımak için gereken iş nedir?
-* Sıfır
 - qV
 - qEd
 - Yola bağlı
 - Sonsuz
+* Sıfır
 > W = qΔV = 0.
 
 ? dy
@@ -86,8 +86,8 @@ Elektrik potansiyeli V(x, y) = 3x²y − y³ (volt, metre) ile veriliyor. (1, 2)
 
 ? coktan
 +2, +2 ve −3 nC yükleri kenarı 10 cm olan eşkenar üçgenin köşelerindeyse sistemin potansiyel enerjisi yaklaşık nedir?
-- +7,2 × 10⁻⁷ J
 * −7,2 × 10⁻⁷ J
+- +7,2 × 10⁻⁷ J
 - −3,6 × 10⁻⁷ J
 - 0
 - +1,8 × 10⁻⁶ J
@@ -115,18 +115,18 @@ V(x, y) = 3x²y − y³ için (1, 2)'deki alanın büyüklüğü nedir?
 R₁ = 2 cm ve R₂ = 6 cm yarıçaplı iletken küreler uzun bir telle bağlanıp toplam 8 nC verilirse büyük kürenin yükü nedir?
 - 2 nC
 - 4 nC
-* 6 nC
 - 8 nC
+* 6 nC
 - 7,2 nC
 > Eşit potansiyel ⇒ Q ∝ R.
 
 ? coktan
 5 MeV'lik bir alfa parçacığının altın çekirdeğine (Z = 79) en fazla yaklaşma uzaklığı yaklaşık nedir?
 - 4,6 × 10⁻¹⁰ m
-* 4,6 × 10⁻¹⁴ m
 - 4,6 × 10⁻¹⁸ m
 - 1,4 × 10⁻¹⁵ m
 - 2,3 × 10⁻¹⁴ m
+* 4,6 × 10⁻¹⁴ m
 > K = k(2e)(79e)/d.
 
 ? dy
@@ -168,8 +168,8 @@ Bir dipolü oluşturan ±q yükleri z ekseni üzerinde z = ±a/2'dedir. Dipolden
 
 ? coktan
 R yarıçaplı düzgün yüklü yalıtkan bir kürenin merkezindeki potansiyel, yüzeydeki potansiyelin kaç katıdır?
-- 1
 * 3/2
+- 1
 - 2
 - 1/2
 - 3
@@ -197,18 +197,18 @@ R yarıçaplı düzgün yüklü yalıtkan bir kürenin merkezindeki potansiyel, 
 Q yüklü R yarıçaplı düzgün yüklü kürenin (yalıtkan) içinde potansiyel nasıl değişir?
 - Sabittir
 - r ile doğrusal azalır
-* kQ(3R² − r²)/(2R³)
 - kQ/r
+* kQ(3R² − r²)/(2R³)
 - kQr²/R³
 > E = kQr/R³'ün integrali.
 
 ? coktan
 Potansiyeli V = 2x − 3y + z olan bir bölgede alan için hangisi doğrudur?
 - E = (2, −3, 1)
-* E = (−2, 3, −1), düzgün
 - E = 0
 - E konuma bağlıdır
 - E = (2, 3, 1)
+* E = (−2, 3, −1), düzgün
 > E = −∇V, sabit.
 
 ? dy

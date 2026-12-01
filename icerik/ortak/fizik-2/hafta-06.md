@@ -4,9 +4,9 @@
 
 ? coktan
 1 A'lik akımda bir kesitten saniyede yaklaşık kaç elektron geçer?
+* 6,24 × 10¹⁸
 - 1,6 × 10⁻¹⁹
 - 6,24 × 10¹²
-* 6,24 × 10¹⁸
 - 10⁶
 - 9,1 × 10³⁰
 > 1 C/s ÷ e.
@@ -23,8 +23,8 @@ Bir telin uzunluğu iki katına çıkarılır, kesit alanı aynı kalırsa diren
 ? coktan
 220 V'ta 1000 W güç çeken bir ısıtıcının direnci nedir?
 - 4,55 Ω
-* 48,4 Ω
 - 220 Ω
+* 48,4 Ω
 - 0,22 Ω
 - 1000 Ω
 > R = V²/P.
@@ -32,9 +32,9 @@ Bir telin uzunluğu iki katına çıkarılır, kesit alanı aynı kalırsa diren
 ? coktan
 Geleneksel akım yönü hangisidir?
 - Elektronların hareket yönü
-* Pozitif yüklerin hareket yönü
 - Her zaman negatif uçtan pozitif uca
 - Manyetik alan yönü
+* Pozitif yüklerin hareket yönü
 - Tanımsızdır
 > Metallerde elektronlar akıma zıt yönde hareket eder.
 
@@ -42,9 +42,9 @@ Geleneksel akım yönü hangisidir?
 1 kWh kaç joule'dür?
 - 1000 J
 - 3600 J
-* 3,6 × 10⁶ J
 - 3,6 × 10³ J
 - 10⁶ J
+* 3,6 × 10⁶ J
 > 1000 W × 3600 s.
 
 ? dy
@@ -86,9 +86,9 @@ Ohm yasasını ifade ediniz. Ohmik ve ohmik olmayan elemanların akım–gerilim
 
 ? coktan
 Bakırda (n = 8,5 × 10²⁸ m⁻³), çapı 2 mm telde 5 A akım için sürüklenme hızı yaklaşık nedir?
+* 1,2 × 10⁻⁴ m/s
 - 1,2 m/s
 - 1,2 × 10⁻² m/s
-* 1,2 × 10⁻⁴ m/s
 - 1,2 × 10⁻⁶ m/s
 - 3 × 10⁸ m/s
 > v_d = I/(neA).
@@ -114,9 +114,9 @@ Bir tel hacmi değişmeden iki katı uzunluğa çekilirse direnci kaç katına �
 ? coktan
 Aynı gücü ileten bir hatta gerilim 10 katına çıkarılırsa iletim kaybı nasıl değişir?
 - 10 kat azalır
-* 100 kat azalır
 - Değişmez
 - 10 kat artar
+* 100 kat azalır
 - 100 kat artar
 > I 10 kat azalır, P = I²R.
 
@@ -124,9 +124,9 @@ Aynı gücü ileten bir hatta gerilim 10 katına çıkarılırsa iletim kaybı n
 Hangi malzemede sıcaklık arttıkça özdirenç azalır?
 - Bakır
 - Alüminyum
-* Saf silisyum
 - Tungsten
 - Nikrom
+* Saf silisyum
 > Yarı iletkenlerde taşıyıcı sayısı sıcaklıkla artar.
 
 ? dy
@@ -163,9 +163,9 @@ Elektriksel gücün P = IV olduğunu, bir q yükünün V potansiyel farkından g
 
 ? coktan
 İletim hattı (R = 5 Ω) 10 MW'ı 20 kV ile taşırsa güç kaybı ne olur?
+* 1,25 MW
 - 12,5 kW
 - 125 kW
-* 1,25 MW
 - 5 MW
 - 500 W
 > I = 500 A, I²R.
@@ -173,8 +173,8 @@ Elektriksel gücün P = IV olduğunu, bir q yükünün V potansiyel farkından g
 ? coktan
 Akkor ampul ilk açıldığı anda çalışma akımının yaklaşık kaç katı akım çeker (R_soğuk = 20 Ω, R_sıcak = 243 Ω)?
 - 2
-- 5
 * 12
+- 5
 - 20
 - 1
 > Akım dirençle ters orantılı.
@@ -182,8 +182,8 @@ Akkor ampul ilk açıldığı anda çalışma akımının yaklaşık kaç katı 
 ? coktan
 Kesik koni biçimli bir iletkenin uç yarıçapları a ve b, uzunluğu L ise direnci nedir?
 - ρL/(πa²)
-* ρL/(πab)
 - ρL/(π(a + b)²)
+* ρL/(πab)
 - ρL(a + b)/(πab)
 - ρL/(π(b² − a²))
 > Dilimlerle integral: ∫ ρ dx/(πr(x)²).
@@ -192,18 +192,18 @@ Kesik koni biçimli bir iletkenin uç yarıçapları a ve b, uzunluğu L ise dir
 12 V, 50 Ah'lik bir akünün depoladığı enerji yaklaşık nedir?
 - 600 J
 - 60 kJ
-* 2,16 MJ
 - 21,6 MJ
+* 2,16 MJ
 - 50 kWh
 > 12 · 50 · 3600 J.
 
 ? coktan
 Bakır telde (ρ = 1,68 × 10⁻⁸ Ω·m) J = 1,59 × 10⁶ A/m² ise teldeki elektrik alanı yaklaşık nedir?
 - 2,7 V/m
-* 0,027 V/m
 - 270 V/m
 - 0
 - 1,59 V/m
+* 0,027 V/m
 > E = ρJ.
 
 ? dy

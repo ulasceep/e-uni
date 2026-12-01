@@ -4,17 +4,17 @@
 
 ? coktan
 Şebeke gerilimi 220 V (rms) ise tepe değeri yaklaşık nedir?
+* 311 V
 - 156 V
 - 220 V
-* 311 V
 - 440 V
 - 380 V
 > V_m = V_rms√2.
 
 ? coktan
 Bir bobinin indüktif reaktansı frekansla nasıl değişir?
-* Frekansla doğru orantılı artar
 - Frekansla ters orantılı azalır
+* Frekansla doğru orantılı artar
 - Frekanstan bağımsızdır
 - Frekansın karesiyle artar
 - Sıfırdır
@@ -32,19 +32,19 @@ Saf kondansatörlü AC devresinde gerilim ile akım arasındaki faz ilişkisi ne
 ? coktan
 Seri RLC devresinde rezonans koşulu hangisidir?
 - R = X_L
-* X_L = X_C
 - R = X_C
 - Z = 0
+* X_L = X_C
 - X_L = 0
 > Reaktanslar birbirini götürür.
 
 ? coktan
 İdeal bir transformatörde primer 1100, sekonder 60 sarımlıysa 220 V'luk primer gerilimi sekonderde kaç volt olur?
 - 6 V
-* 12 V
 - 24 V
 - 4033 V
 - 60 V
+* 12 V
 > V_s = V_p N_s/N_p.
 
 ? dy
@@ -86,8 +86,8 @@ AC'de etkin (rms) değer kavramını açıklayınız. v(t) = V_m sin ωt için V
 
 ? coktan
 R = 40 Ω, L = 0,3 H, C = 50 µF devresinin 50 Hz'deki empedansı yaklaşık nedir?
-- 40 Ω
 * 50,4 Ω
+- 40 Ω
 - 198 Ω
 - 30,5 Ω
 - 158 Ω
@@ -114,19 +114,19 @@ Seri RLC devresinde (220 V, R = 40 Ω, Z ≈ 50,4 Ω) güç faktörü yaklaşık
 ? coktan
 Seri RLC devresinde elemanlar üzerindeki rms gerilimlerin cebirsel toplamı kaynak geriliminden neden büyük olabilir?
 - Ölçü aletleri hatalıdır
-* Gerilimler farklı fazlardadır; vektörel olarak toplanırlar
 - Enerji korunmaz
 - Rezonans olmuştur
+* Gerilimler farklı fazlardadır; vektörel olarak toplanırlar
 - Direnç negatiftir
 > V_L ve V_C zıt fazlıdır.
 
 ? coktan
 Kalite faktörü Q = ω₀L/R büyük olan bir RLC devresinin rezonans eğrisi nasıldır?
 - Geniş ve basık
-* Dar ve sivri
 - Düz
 - İki tepeli
 - Rezonans yoktur
+* Dar ve sivri
 > Seçicilik artar.
 
 ? dy
@@ -163,9 +163,9 @@ Bir direnç (R = 30 Ω) ile bir kondansatör (C = 80 µF) seri bağlanıp 120 V 
 
 ? coktan
 Güç faktörü 0,7 olan 2 kW'lık motorun (220 V, 50 Hz) güç faktörünü 1'e çıkarmak için gereken paralel kondansatör yaklaşık nedir?
+* 134 µF
 - 13 µF
 - 67 µF
-* 134 µF
 - 268 µF
 - 1,34 mF
 > Q = P tan φ, C = Q/(V²ω).
@@ -182,8 +182,8 @@ L = 0,25 mH ile 1 MHz'e ayarlanmak için gereken sığa yaklaşık nedir?
 ? coktan
 Seri RLC devresinde frekans rezonans frekansının altına düşürülürse devre nasıl davranır?
 - İndüktif
-* Kapasitif (akım gerilimden önde)
 - Saf dirençli
+* Kapasitif (akım gerilimden önde)
 - Akım sıfır olur
 - Empedans azalır
 > Düşük frekansta X_C > X_L.
@@ -191,9 +191,9 @@ Seri RLC devresinde frekans rezonans frekansının altına düşürülürse devr
 ? coktan
 Kare dalga (±V₀) gerilimin rms değeri nedir?
 - V₀/√2
-* V₀
 - V₀/2
 - √2 V₀
+* V₀
 - 0
 > V² her an V₀²'dir.
 
@@ -201,9 +201,9 @@ Kare dalga (±V₀) gerilimin rms değeri nedir?
 Bir transformatörde sekondere bağlı R yükü primerden bakınca hangi direnç gibi görünür (N_p/N_s = n)?
 - R/n
 - nR
-* n²R
 - R/n²
 - R
+* n²R
 > Empedans dönüşümü: R' = (N_p/N_s)²R.
 
 ? dy

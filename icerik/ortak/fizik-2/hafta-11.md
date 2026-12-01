@@ -4,8 +4,8 @@
 
 ? coktan
 Manyetik akının SI birimi hangisidir?
-- Tesla
 * Weber
+- Tesla
 - Henry
 - Volt
 - Amper
@@ -23,8 +23,8 @@ Faraday yasasına göre indüklenen emk neyle orantılıdır?
 ? coktan
 Lenz yasası hangi korunum ilkesinin sonucudur?
 - Yükün korunumu
-* Enerjinin korunumu
 - Momentumun korunumu
+* Enerjinin korunumu
 - Kütlenin korunumu
 - Akının korunumu
 > Aksi hâlde enerji kendiliğinden artardı.
@@ -32,19 +32,19 @@ Lenz yasası hangi korunum ilkesinin sonucudur?
 ? coktan
 L = 0,5 m'lik çubuk B = 0,8 T'lik alanda 4 m/s hızla alana dik hareket ederse uçları arasındaki emk nedir?
 - 0,4 V
-* 1,6 V
 - 3,2 V
 - 6,4 V
+* 1,6 V
 - 0,1 V
 > ε = BLv.
 
 ? coktan
 Düzgün manyetik alanda sabit duran, alanı değişmeyen bir halkada indüklenen emk nedir?
-* Sıfır
 - BA
 - NBA
 - BLv
 - Alanın yönüne bağlı
+* Sıfır
 > Akı değişmez.
 
 ? dy
@@ -86,8 +86,8 @@ Kenar uzunluğu 10 cm, direnci 0,5 Ω olan kare bir tel halka, B = 0,6 T'lik dü
 
 ? coktan
 B(t) = 0,2 + 0,05t² T, N = 50, A = 0,04 m² ise t = 2 s'de emk nedir?
-- 0,2 V
 * 0,4 V
+- 0,2 V
 - 0,8 V
 - 4 V
 - 0,02 V
@@ -96,8 +96,8 @@ B(t) = 0,2 + 0,05t² T, N = 50, A = 0,04 m² ise t = 2 s'de emk nedir?
 ? coktan
 N = 100, A = 0,02 m², B = 0,5 T bobini 60 Hz'de dönerse en büyük emk yaklaşık nedir?
 - 60 V
-- 188 V
 * 377 V
+- 188 V
 - 6 V
 - 1 V
 > NBAω.
@@ -105,8 +105,8 @@ N = 100, A = 0,02 m², B = 0,5 T bobini 60 Hz'de dönerse en büyük emk yaklaş
 ? coktan
 L = 0,5 m'lik çubuk bir ucu etrafında 100 rad/s ile B = 0,4 T'lik alanda dönerse uçları arasındaki emk nedir?
 - 2,5 V
-* 5 V
 - 10 V
+* 5 V
 - 20 V
 - 1 V
 > BωL²/2.
@@ -114,19 +114,19 @@ L = 0,5 m'lik çubuk bir ucu etrafında 100 rad/s ile B = 0,4 T'lik alanda döne
 ? coktan
 Bakır bir borunun içine bırakılan güçlü bir mıknatıs neden yavaş düşer?
 - Hava direnci nedeniyle
-* Boruda indüklenen girdap akımlarının manyetik alanı düşüşe karşı koyduğu için
 - Bakır mıknatısı çektiği için (ferromanyetik)
 - Sürtünme nedeniyle
+* Boruda indüklenen girdap akımlarının manyetik alanı düşüşe karşı koyduğu için
 - Yerçekimi boruda azaldığı için
 > Lenz yasası ve girdap akımları.
 
 ? coktan
 Değişen manyetik alanın indüklediği elektrik alanı için hangisi doğrudur?
 - Korunumludur
-* Korunumlu değildir, kapalı alan çizgileri oluşturur
 - Yalnızca iletken içinde vardır
 - Yüklerden başlar
 - Sıfırdır
+* Korunumlu değildir, kapalı alan çizgileri oluşturur
 > ∮ E · dl = −dΦ/dt ≠ 0.
 
 ? dy
@@ -163,8 +163,8 @@ Bir indüksiyonlu ocakta bobin, tencerenin tabanında hızla değişen bir manye
 
 ? coktan
 Düşey raylarda (L = 25 cm, B = 0,5 T, R = 0,1 Ω) düşen 20 g'lık çubuğun limit hızı yaklaşık nedir?
-- 0,5 m/s
 * 1,25 m/s
+- 0,5 m/s
 - 2,5 m/s
 - 9,8 m/s
 - 12,5 m/s
@@ -182,8 +182,8 @@ Akımı artan bir telin yanındaki halkaya etkiyen net manyetik kuvvet hangi yö
 ? coktan
 Bobinden geçen toplam indüklenen yük için Q = NΔΦ/R bağıntısı neyi ölçmekte kullanılır?
 - Akımın frekansını
-* Manyetik alanın büyüklüğünü (akı ölçer / arama bobini)
 - Bobinin indüktansını
+* Manyetik alanın büyüklüğünü (akı ölçer / arama bobini)
 - Sıcaklığı
 - Direnci
 > Bobin alandan hızla çekilip geçen yük ölçülür.
@@ -191,9 +191,9 @@ Bobinden geçen toplam indüklenen yük için Q = NΔΦ/R bağıntısı neyi öl
 ? coktan
 Uzun bir selenoidin dışında, eksenden r uzaklıkta (r > R) indüklenen elektrik alanı r ile nasıl değişir?
 - r ile artar
-* 1/r ile azalır
 - Sabittir
 - Sıfırdır
+* 1/r ile azalır
 - 1/r² ile azalır
 > E = R²(dB/dt)/(2r).
 
@@ -201,9 +201,9 @@ Uzun bir selenoidin dışında, eksenden r uzaklıkta (r > R) indüklenen elektr
 Raylarda kayan çubuğa (B = 0,8 T, L = 0,5 m, R = 2 Ω) ilk hız v₀ verilip serbest bırakılırsa hız zamanla nasıl değişir?
 - Sabit kalır
 - Doğrusal azalır
-* Üstel olarak azalır
 - Salınır
 - Artar
+* Üstel olarak azalır
 > m dv/dt = −B²L²v/R.
 
 ? dy

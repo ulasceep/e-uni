@@ -4,8 +4,8 @@
 
 ? coktan
 Gauss yasasının matematiksel ifadesi hangisidir?
-- ∮ E · dA = Q ε₀
 * ∮ E · dA = Q_iç/ε₀
+- ∮ E · dA = Q ε₀
 - ∮ E · dl = Q/ε₀
 - E = kQ/r²
 - ∮ B · dA = 0
@@ -13,8 +13,8 @@ Gauss yasasının matematiksel ifadesi hangisidir?
 
 ? coktan
 4 nC'luk bir yükü çevreleyen kapalı yüzeyden geçen net elektrik akısı yaklaşık nedir?
-* 452 N·m²/C
 - 36 N·m²/C
+* 452 N·m²/C
 - 4,5 × 10⁻⁹ N·m²/C
 - 4520 N·m²/C
 - 0
@@ -23,8 +23,8 @@ Gauss yasasının matematiksel ifadesi hangisidir?
 ? coktan
 Elektrostatik dengedeki bir iletkenin içindeki elektrik alanı nedir?
 - En büyük değerindedir
-* Sıfırdır
 - Yüzeydekine eşittir
+* Sıfırdır
 - Yükle orantılıdır
 - Sonsuzdur
 > Aksi hâlde serbest yükler hareket ederdi.
@@ -33,18 +33,18 @@ Elektrostatik dengedeki bir iletkenin içindeki elektrik alanı nedir?
 Düzgün yüklü ince bir küresel kabuğun içindeki elektrik alanı nedir?
 - kQ/R²
 - kQ/r²
-* Sıfır
 - kQr/R³
+* Sıfır
 - σ/ε₀
 > Gauss yüzeyi içinde yük yoktur.
 
 ? coktan
 Küpün merkezine q yükü konursa küpün bir yüzünden geçen akı nedir?
 - q/ε₀
-* q/(6ε₀)
 - q/(8ε₀)
 - 6q/ε₀
 - 0
+* q/(6ε₀)
 > Simetriyle toplam akı altı yüze eşit bölünür.
 
 ? dy
@@ -86,8 +86,8 @@ Elektrostatik dengedeki iletkenlerin dört temel özelliğini yazınız. Fırtı
 
 ? coktan
 R = 10 cm, Q = 6 nC düzgün yüklü dolu kürenin merkezden 5 cm uzaktaki alanı nedir?
-- 5394 N/C
 * 2697 N/C
+- 5394 N/C
 - 1349 N/C
 - 0
 - 21.576 N/C
@@ -96,8 +96,8 @@ R = 10 cm, Q = 6 nC düzgün yüklü dolu kürenin merkezden 5 cm uzaktaki alan�
 ? coktan
 Yük, küpün bir köşesine konursa bu küpten geçen akı nedir?
 - q/ε₀
-- q/(6ε₀)
 * q/(8ε₀)
+- q/(6ε₀)
 - q/(24ε₀)
 - 0
 > Köşe sekiz küp tarafından paylaşılır.
@@ -114,9 +114,9 @@ Yük, küpün bir köşesine konursa bu küpten geçen akı nedir?
 ? coktan
 Hava yaklaşık 3 × 10⁶ N/C'de iletken olursa, yarıçapı 10 cm olan bir kürenin taşıyabileceği en büyük yük yaklaşık nedir?
 - 3,3 nC
-* 3,3 µC
 - 33 µC
 - 0,33 µC
+* 3,3 µC
 - 3,3 mC
 > Q = ER²/k.
 
@@ -124,9 +124,9 @@ Hava yaklaşık 3 × 10⁶ N/C'de iletken olursa, yarıçapı 10 cm olan bir kü
 Eş eksenli iki silindirden içtekinde +λ, dıştakinde −λ varsa dış silindirin dışındaki alan nedir?
 - 2kλ/r
 - 4kλ/r
-* 0
 - λ/ε₀
 - kλ/r
+* 0
 > Gauss yüzeyindeki net yük sıfırdır.
 
 ? dy
@@ -163,8 +163,8 @@ Dünya yüzeyinde ortalama ≈ 150 N/C'lik, aşağı yönlü bir elektrik alanı
 
 ? coktan
 Yük yoğunluğu ρ = Ar olan kürenin içinde (r < R) alan nasıl değişir?
-- r ile doğrusal
 * r² ile
+- r ile doğrusal
 - 1/r² ile
 - Sabit
 - 1/r ile
@@ -172,8 +172,8 @@ Yük yoğunluğu ρ = Ar olan kürenin içinde (r < R) alan nasıl değişir?
 
 ? coktan
 Düzgün alandaki (E, +x yönünde) R yarıçaplı yarım küre (tabanı x eksenine dik) yüzeyinden geçen akı nedir?
-* EπR²
 - 2EπR²
+* EπR²
 - 4EπR²
 - 0
 - EπR²/2
@@ -182,8 +182,8 @@ Düzgün alandaki (E, +x yönünde) R yarıçaplı yarım küre (tabanı x eksen
 ? coktan
 Sivri uçlu iletkenlerde yük neden uçlarda yoğunlaşır?
 - Uçlarda iletken daha incedir
-* Küçük eğrilik yarıçaplı bölgelerde yüzey yük yoğunluğu ve alan büyüktür
 - Uçlarda elektronlar durur
+* Küçük eğrilik yarıçaplı bölgelerde yüzey yük yoğunluğu ve alan büyüktür
 - Gauss yasası uçlarda geçersizdir
 - Yük uçlarda yok olur
 > İletken eşpotansiyeldir; V = kQ/R ⇒ σ ∝ 1/R.
@@ -191,19 +191,19 @@ Sivri uçlu iletkenlerde yük neden uçlarda yoğunlaşır?
 ? coktan
 Yalıtkan bir düzgün yüklü kürede (Q, R) alanın R/2'deki değerinin yüzeydeki değerine oranı nedir?
 - 1/4
-* 1/2
 - 1
 - 2
+* 1/2
 - 4
 > E ∝ r (içeride).
 
 ? coktan
 Sonsuz kalınlıkta d olan düzgün yüklü bir levhanın (ρ) orta düzleminden x uzaklıkta (|x| < d/2) alan nedir?
 - ρd/(2ε₀)
-* ρx/ε₀
 - ρ/(2ε₀)
 - 0
 - ρd/ε₀
+* ρx/ε₀
 > Hap kutusu: 2EA = ρ(2x)A/ε₀.
 
 ? dy

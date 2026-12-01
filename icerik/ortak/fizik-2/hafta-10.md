@@ -4,8 +4,8 @@
 
 ? coktan
 10 A akım taşıyan sonsuz uzun düz telin 5 cm uzaktaki manyetik alanı nedir?
-- 4 µT
 * 40 µT
+- 4 µT
 - 400 µT
 - 0,4 µT
 - 20 µT
@@ -13,8 +13,8 @@
 
 ? coktan
 Aynı yönde akım taşıyan iki paralel tel arasında nasıl bir kuvvet vardır?
-* Çekme
 - İtme
+* Çekme
 - Kuvvet yoktur
 - Tellere paralel
 - Akımların büyüklüğüne göre değişir
@@ -23,8 +23,8 @@ Aynı yönde akım taşıyan iki paralel tel arasında nasıl bir kuvvet vardır
 ? coktan
 İdeal bir selenoidin içindeki manyetik alan hangi ifadeyle verilir?
 - µ₀I/(2πr)
-* µ₀nI
 - µ₀I/(2R)
+* µ₀nI
 - µ₀NI/(2πr)
 - 0
 > n: birim uzunluktaki sarım sayısı.
@@ -32,19 +32,19 @@ Aynı yönde akım taşıyan iki paralel tel arasında nasıl bir kuvvet vardır
 ? coktan
 Ampère yasasının ifadesi hangisidir?
 - ∮ E · dA = Q/ε₀
-* ∮ B · dl = µ₀I_iç
 - ∮ B · dA = 0
 - ∮ E · dl = 0
+* ∮ B · dl = µ₀I_iç
 - F = qv × B
 > Kapalı yoldaki çizgi integrali.
 
 ? coktan
 Sonsuz düz telin manyetik alan çizgilerinin biçimi nedir?
 - Telden çıkan radyal doğrular
-* Teli çevreleyen eş merkezli çemberler
 - Tele paralel doğrular
 - Spiraller
 - Elipsler
+* Teli çevreleyen eş merkezli çemberler
 > Sağ el kuralı.
 
 ? dy
@@ -86,8 +86,8 @@ Ortalama yarıçapı 10 cm olan, 500 sarımlı bir toroidden 3 A akım geçmekte
 
 ? coktan
 R = 10 cm, I = 5 A'lik halkanın ekseninde merkezden 10 cm uzakta alan yaklaşık nedir?
-- 31,4 µT
 * 11,1 µT
+- 31,4 µT
 - 15,7 µT
 - 22,2 µT
 - 5,6 µT
@@ -96,8 +96,8 @@ R = 10 cm, I = 5 A'lik halkanın ekseninde merkezden 10 cm uzakta alan yaklaşı
 ? coktan
 Zıt yönde 10'ar A taşıyan, aralarında 10 cm olan iki paralel telin tam ortasındaki alan nedir?
 - 0
-- 40 µT
 * 80 µT
+- 40 µT
 - 20 µT
 - 160 µT
 > Ortada iki alan aynı yönde toplanır.
@@ -105,8 +105,8 @@ Zıt yönde 10'ar A taşıyan, aralarında 10 cm olan iki paralel telin tam orta
 ? coktan
 Yarıçapı a olan kalın bir telde akım düzgün dağılmışsa telin içinde (r < a) alan nasıl değişir?
 - Sabittir
-* r ile doğrusal artar
 - 1/r ile azalır
+* r ile doğrusal artar
 - r² ile artar
 - Sıfırdır
 > B = µ₀Ir/(2πa²).
@@ -114,19 +114,19 @@ Yarıçapı a olan kalın bir telde akım düzgün dağılmışsa telin içinde 
 ? coktan
 Kenarı a olan kare halkanın merkezindeki alan hangisidir?
 - µ₀I/(2a)
-* 2√2 µ₀I/(πa)
 - µ₀I/(πa)
 - 4µ₀I/(πa)
+* 2√2 µ₀I/(πa)
 - √2 µ₀I/(πa)
 > Dört kenarın her biri µ₀I√2/(2πa) katkı verir.
 
 ? coktan
 Helmholtz bobinlerinin temel özelliği nedir?
 - Alanı sıfırlarlar
-* Merkezleri arasında oldukça düzgün bir alan oluştururlar
 - Alanı yalnızca dışarıda oluştururlar
 - Alternatif akımla çalışmazlar
 - Tek sarımlıdırlar
+* Merkezleri arasında oldukça düzgün bir alan oluştururlar
 > Aralık yarıçapa eşitken ikinci türev sıfırlanır.
 
 ? dy
@@ -168,8 +168,8 @@ Dünya'nın manyetik alanının yatay bileşeni 2 × 10⁻⁵ T ve kuzeye yönl�
 
 ? coktan
 Paralel teller (10 cm arayla) aynı yönde 10 A ve 30 A taşıyorsa alanın sıfır olduğu nokta 10 A'lik telden ne kadar uzaktadır?
-- 5 cm
 * 2,5 cm
+- 5 cm
 - 7,5 cm
 - 3,3 cm
 - 15 cm (dışarıda)
@@ -186,9 +186,9 @@ N = 100, I = 1 A, R = 15 cm Helmholtz bobinlerinin merkezindeki alan yaklaşık 
 
 ? coktan
 Eş eksenli kabloda dış iletkenin dışındaki (r > c) alan nedir?
-* 0
 - µ₀I/(2πr)
 - 2µ₀I/(2πr)
+* 0
 - µ₀I/(2πc)
 - Sonsuz
 > Net akım sıfır.
@@ -196,9 +196,9 @@ Eş eksenli kabloda dış iletkenin dışındaki (r > c) alan nedir?
 ? coktan
 Kalın telde (yarıçap a) alanın, yüzeydeki değerinin yarısına eşit olduğu iki konum hangileridir?
 - a/4 ve 4a
-* a/2 ve 2a
 - a/√2 ve √2a
 - a/3 ve 3a
+* a/2 ve 2a
 - Yalnızca a/2
 > İçeride r/a = 1/2, dışarıda a/r = 1/2.
 
@@ -206,9 +206,9 @@ Kalın telde (yarıçap a) alanın, yüzeydeki değerinin yarısına eşit oldu�
 Paralel iki tel arasındaki kuvvet, akımlardan biri iki katına çıkıp aralık da iki katına çıkarılırsa nasıl değişir?
 - Dört katına çıkar
 - İki katına çıkar
-* Değişmez
 - Yarıya iner
 - Dörtte birine iner
+* Değişmez
 > F ∝ I₁I₂/d.
 
 ? dy

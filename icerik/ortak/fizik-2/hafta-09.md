@@ -4,8 +4,8 @@
 
 ? coktan
 Manyetik alanın SI birimi tesla (T) neye eşittir?
-- N/C
 * N/(A·m)
+- N/C
 - V/m
 - J/C
 - A/m
@@ -22,9 +22,9 @@ Manyetik alan içinde hareket eden yüke etkiyen kuvvet hızına göre nasıldı
 
 ? coktan
 Manyetik kuvvetin hareketli bir yük üzerinde yaptığı iş nedir?
-* Sıfır
 - qvB
 - Pozitif
+* Sıfır
 - Negatif
 - Hıza bağlı
 > Kuvvet hıza dik.
@@ -33,18 +33,18 @@ Manyetik kuvvetin hareketli bir yük üzerinde yaptığı iş nedir?
 Düzgün manyetik alanda alana dik hareket eden yüklü parçacığın yörüngesi nedir?
 - Doğru
 - Parabol
-* Çember
 - Elips
+* Çember
 - Hiperbol
 > Merkezcil kuvvet qvB.
 
 ? coktan
 Manyetik alana paralel hareket eden bir elektrona etkiyen manyetik kuvvet nedir?
-* Sıfır
 - evB
 - En büyük değerinde
 - evB/2
 - Sonsuz
+* Sıfır
 > sin 0° = 0.
 
 ? dy
@@ -86,8 +86,8 @@ Uzunluğu 0,5 m olan düz bir tel 4 A akım taşımakta ve B = 0,3 T'lik düzgü
 
 ? coktan
 Hız seçicide E = 10⁴ V/m, B = 0,05 T ise sapmadan geçen hız nedir?
-- 5 × 10² m/s
 * 2 × 10⁵ m/s
+- 5 × 10² m/s
 - 5 × 10⁵ m/s
 - 2 × 10³ m/s
 - 500 m/s
@@ -104,9 +104,9 @@ B = 1,5 T'lik siklotronda protonun dolanım frekansı yaklaşık nedir?
 
 ? coktan
 Düzgün manyetik alanda bulunan kapalı bir akım halkasına etkiyen net kuvvet nedir?
-* Sıfır
 - IAB
 - NIAB
+* Sıfır
 - μB
 - Halkanın şekline bağlı
 > Kenarlara etkiyen kuvvetler birbirini götürür (tork olabilir).
@@ -115,18 +115,18 @@ Düzgün manyetik alanda bulunan kapalı bir akım halkasına etkiyen net kuvvet
 Bakır şeritte (t = 0,1 mm, n = 8,5 × 10²⁸ m⁻³) I = 10 A, B = 1 T için Hall gerilimi yaklaşık nedir?
 - 7,3 V
 - 7,3 mV
-* 7,3 µV
 - 0,73 V
+* 7,3 µV
 - 73 nV
 > V_H = IB/(nqt).
 
 ? coktan
 Yarıçapı R olan yarım çember biçimli bir telden I akımı geçmektedir ve tel düzlemine dik düzgün B alanı vardır. Tele etkiyen net kuvvet nedir?
 - IπRB
-* 2IRB
 - IRB
 - 0
 - πIRB/2
+* 2IRB
 > Uçlarını birleştiren düz tel ile aynı.
 
 ? dy
@@ -163,8 +163,8 @@ Yarıçapı R olan yarım çember biçimli bir telden I akımı geçmekte; tel, 
 
 ? coktan
 B = 1,5 T, R = 0,5 m'lik siklotronda protonların en büyük kinetik enerjisi yaklaşık nedir?
-- 2,7 MeV
 * 27 MeV
+- 2,7 MeV
 - 270 MeV
 - 13 MeV
 - 54 MeV
@@ -182,8 +182,8 @@ Hall geriliminin işareti neyi belirlemeye yarar?
 ? coktan
 Bir proton ve bir alfa parçacığı (q = 2e, m ≈ 4mₚ) aynı potansiyel farkıyla hızlandırılıp aynı manyetik alana dik giriyor. Yarıçapların oranı r_α/r_p nedir?
 - 1
-* √2
 - 2
+* √2
 - 1/2
 - 4
 > r = √(2mV/q)/B ⇒ √(4/2).
@@ -192,18 +192,18 @@ Bir proton ve bir alfa parçacığı (q = 2e, m ≈ 4mₚ) aynı potansiyel fark
 Akım halkasını alanla μ ∥ B konumundan μ antiparalel konuma döndürmek için gereken iş nedir?
 - 0
 - μB
-* 2μB
 - μB/2
+* 2μB
 - −2μB
 > ΔU = μB − (−μB).
 
 ? coktan
 Elektron v = 2 × 10⁶ m/s, B ile 60°, B = 0,01 T ise sarmalın adımı yaklaşık nedir?
 - 1 mm
-* 3,6 mm
 - 7,1 mm
 - 0,98 mm
 - 6,2 mm
+* 3,6 mm
 > p = v cos 60° · 2πm/(eB).
 
 ? dy

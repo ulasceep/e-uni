@@ -4,8 +4,8 @@
 
 ? coktan
 Paralel levhalı bir kondansatörün levhaları arasındaki uzaklık iki katına çıkarılırsa sığa nasıl değişir?
-- İki katına çıkar
 * Yarıya iner
+- İki katına çıkar
 - Dört katına çıkar
 - Değişmez
 - Dörtte birine iner
@@ -24,17 +24,17 @@ Paralel levhalı bir kondansatörün levhaları arasındaki uzaklık iki katına
 Kondansatörde depolanan enerjinin ifadesi hangisi değildir?
 - Q²/(2C)
 - CV²/2
-- QV/2
 * CV
+- QV/2
 - Q²/(2C) ile eşdeğerleri
 > CV = Q (yük), enerji değil.
 
 ? coktan
 Paralel bağlı kondansatörlerde hangi büyüklük her kondansatör için aynıdır?
 - Yük
-* Gerilim
 - Enerji
 - Sığa
+* Gerilim
 - Hepsi
 > Uçları aynı iki noktaya bağlıdır.
 
@@ -42,9 +42,9 @@ Paralel bağlı kondansatörlerde hangi büyüklük her kondansatör için aynı
 Pil bağlıyken kondansatöre κ = 4 dielektrik konursa yük nasıl değişir?
 - Değişmez
 - 1/4'üne iner
-* 4 katına çıkar
 - 16 katına çıkar
 - 2 katına çıkar
+* 4 katına çıkar
 > V sabit, C 4 kat ⇒ Q 4 kat.
 
 ? dy
@@ -86,8 +86,8 @@ Paralel levhalı kondansatörde enerji yoğunluğunun u = (1/2)ε₀E² olduğun
 
 ? coktan
 C₁ = 2 µF ve C₂ = 3 µF seri, C₃ = 4 µF bunlara paralel; 10 V'ta C₁'in gerilimi nedir?
-- 4 V
 * 6 V
+- 4 V
 - 10 V
 - 5 V
 - 2 V
@@ -96,8 +96,8 @@ C₁ = 2 µF ve C₂ = 3 µF seri, C₃ = 4 µF bunlara paralel; 10 V'ta C₁'in
 ? coktan
 3 µF'lık 12 V'a yüklü kondansatör, boş 6 µF'lık kondansatöre paralel bağlanınca ortak gerilim nedir?
 - 12 V
-- 6 V
 * 4 V
+- 6 V
 - 8 V
 - 2 V
 > Yük korunur: 36 µC/9 µF.
@@ -105,8 +105,8 @@ C₁ = 2 µF ve C₂ = 3 µF seri, C₃ = 4 µF bunlara paralel; 10 V'ta C₁'in
 ? coktan
 Pil ayrılmış kondansatöre κ dielektrik konursa depolanan enerji nasıl değişir?
 - κ katına çıkar
-* 1/κ'ya iner
 - Değişmez
+* 1/κ'ya iner
 - κ² katına çıkar
 - Sıfır olur
 > Q sabit, U = Q²/(2C).
@@ -114,9 +114,9 @@ Pil ayrılmış kondansatöre κ dielektrik konursa depolanan enerji nasıl değ
 ? coktan
 Uzunluğu 1 m, iç yarıçapı 1 mm, dış yarıçapı 4 mm olan eş eksenli kablonun sığası yaklaşık nedir?
 - 4 pF
-* 40 pF
 - 400 pF
 - 4 nF
+* 40 pF
 - 1,8 pF
 > 2πε₀L/ln 4.
 
@@ -124,9 +124,9 @@ Uzunluğu 1 m, iç yarıçapı 1 mm, dış yarıçapı 4 mm olan eş eksenli kab
 Paralel levhalı kondansatörde aralığın yarısı (kalınlıkça) κ = 3 dielektrikle doldurulursa sığa nasıl değişir?
 - 3 katına
 - 2 katına
-* 1,5 katına
 - Değişmez
 - 4 katına
+* 1,5 katına
 > Seri iki kondansatör: 2κ/(κ + 1).
 
 ? dy
@@ -168,9 +168,9 @@ Dört özdeş C kondansatörü bir kare biçiminde bağlanmış, karenin karşı
 
 ? coktan
 32 µF'lık defibrilatör kondansatörü 5 kV'ta yaklaşık ne kadar enerji depolar?
+* 400 J
 - 40 J
 - 160 J
-* 400 J
 - 800 J
 - 80 kJ
 > CV²/2.
@@ -187,8 +187,8 @@ Dünya'yı yalnız bir iletken küre kabul edersek sığası yaklaşık nedir?
 ? coktan
 Pil ayrılmış bir kondansatöre dielektrik konurken dielektriğe etkiyen kuvvet için hangisi doğrudur?
 - Dielektrik dışarı itilir
-* Dielektrik içeri çekilir
 - Kuvvet yoktur
+* Dielektrik içeri çekilir
 - Kuvvet levhalara diktir ve dielektriği sıkıştırır
 - Kuvvetin yönü dielektriğin rengine bağlıdır
 > Enerji azalır ⇒ sistem dielektriği içeri çeker.
@@ -196,19 +196,19 @@ Pil ayrılmış bir kondansatöre dielektrik konurken dielektriğe etkiyen kuvve
 ? coktan
 Seri bağlı C₁ = 1 µF ve C₂ = 2 µF'lık kondansatörlerin delinme gerilimleri 100 V'tur. Seri grubun güvenle dayanabileceği en büyük toplam gerilim nedir?
 - 200 V
-* 150 V
 - 100 V
 - 300 V
+* 150 V
 - 50 V
 > Küçük sığalı olan büyük gerilim alır: V₁ = 2V/3 ≤ 100 ⇒ V ≤ 150.
 
 ? coktan
 Levha aralığı d olan kondansatörün arasına, levhalara paralel ve kalınlığı d/2 olan yüksüz bir metal levha konursa sığa nasıl değişir?
 - Değişmez
-* İki katına çıkar
 - Yarıya iner
 - Sonsuz olur
 - 1,5 katına çıkar
+* İki katına çıkar
 > Etkin aralık d/2 olur.
 
 ? dy

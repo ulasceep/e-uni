@@ -4,8 +4,8 @@
 
 ? coktan
 Coulomb sabiti k'nın yaklaşık değeri nedir?
-- 6,67 × 10⁻¹¹ N·m²/kg²
 * 8,99 × 10⁹ N·m²/C²
+- 6,67 × 10⁻¹¹ N·m²/kg²
 - 8,85 × 10⁻¹² C²/(N·m²)
 - 1,60 × 10⁻¹⁹ C
 - 9,8 N/kg
@@ -14,8 +14,8 @@ Coulomb sabiti k'nın yaklaşık değeri nedir?
 ? coktan
 İki noktasal yük arasındaki uzaklık iki katına çıkarılırsa aralarındaki elektrik kuvveti nasıl değişir?
 - İki katına çıkar
-- Yarıya iner
 * Dörtte birine iner
+- Yarıya iner
 - Dört katına çıkar
 - Değişmez
 > F ∝ 1/r².
@@ -23,8 +23,8 @@ Coulomb sabiti k'nın yaklaşık değeri nedir?
 ? coktan
 −1 µC yükte yaklaşık kaç fazla elektron vardır?
 - 6,24 × 10¹⁸
-* 6,24 × 10¹²
 - 1,6 × 10¹³
+* 6,24 × 10¹²
 - 1,6 × 10⁻¹³
 - 10⁶
 > 10⁻⁶ / 1,602 × 10⁻¹⁹.
@@ -32,19 +32,19 @@ Coulomb sabiti k'nın yaklaşık değeri nedir?
 ? coktan
 Özdeş iki iletken küreden birinin yükü +6 µC, diğerinin −2 µC'tur. Dokundurulup ayrılınca her birinin yükü ne olur?
 - +4 µC
-* +2 µC
 - +3 µC
 - −2 µC
+* +2 µC
 - 0
 > Toplam +4 µC eşit paylaşılır.
 
 ? coktan
 Aşağıdakilerden hangisi yükün kuantumlanmasını ifade eder?
 - Yük yoktan var edilemez
-* Her yük temel yükün tam sayı katıdır
 - Zıt yükler birbirini çeker
 - Yük iletkenlerde serbestçe hareket eder
 - Kuvvet uzaklığın karesiyle ters orantılıdır
+* Her yük temel yükün tam sayı katıdır
 > q = ne.
 
 ? dy
@@ -86,8 +86,8 @@ Aynı işaretli q₁ = +4 µC (x = 0) ve q₂ = +1 µC (x = 0,3 m) yükleri x ek
 
 ? coktan
 q₁ = +2 µC (x = 0), q₂ = −3 µC (x = 0,3 m), q₃ = +4 µC (x = 0,5 m) için q₃'e etkiyen net kuvvet yaklaşık nedir?
-- 2,98 N, +x
 * 2,41 N, −x
+- 2,98 N, +x
 - 0,29 N, +x
 - 2,70 N, −x
 - 0
@@ -96,8 +96,8 @@ q₁ = +2 µC (x = 0), q₂ = −3 µC (x = 0,3 m), q₃ = +4 µC (x = 0,5 m) i�
 ? coktan
 +4 µC (x = 0) ve +1 µC (x = 0,3 m) yükleri arasında net kuvvetin sıfır olduğu nokta neresidir?
 - x = 0,1 m
-- x = 0,15 m
 * x = 0,2 m
+- x = 0,15 m
 - x = 0,24 m
 - x = −0,3 m
 > 2/x = 1/(0,3 − x).
@@ -115,18 +115,18 @@ Kenarı 0,1 m olan karenin köşelerinde 2 µC'luk eşit yükler vardır. Bir k�
 Elektron ile proton arasındaki elektrik kuvvetinin kütle çekim kuvvetine oranı yaklaşık kaçtır?
 - 10⁹
 - 10²⁰
-* 10³⁹
 - 10⁻³⁹
+* 10³⁹
 - 1
 > ≈ 2,3 × 10³⁹.
 
 ? coktan
 Kenarı 0,5 m olan eşkenar üçgenin iki köşesinde +2 µC, üçüncüsünde −4 µC vardır. −4 µC'a etkiyen net kuvvet yaklaşık nedir?
 - 0,29 N
-* 0,50 N
 - 0,58 N
 - 0,14 N
 - 0
+* 0,50 N
 > 2 · 0,288 · cos 30°.
 
 ? dy
@@ -163,8 +163,8 @@ Q yükü iki parçaya bölünüyor: q ve Q − q. Parçalar belirli bir uzaklık
 
 ? coktan
 Asılı iki özdeş kürede (m = 30 g, L = 15 cm, θ = 5°) her kürenin yükü yaklaşık nedir?
-- 4,4 µC
 * 44 nC
+- 4,4 µC
 - 4,4 nC
 - 0,44 µC
 - 440 nC
@@ -173,8 +173,8 @@ Asılı iki özdeş kürede (m = 30 g, L = 15 cm, θ = 5°) her kürenin yükü 
 ? coktan
 +q ile −4q arasındaki uzaklık 1 m ise net kuvvetin sıfır olduğu nokta neresidir?
 - İkisinin ortasında
-- −4q'dan 1/3 m uzakta, aralarında
 * +q'dan 1 m uzakta, −4q'nun ters tarafında
+- −4q'dan 1/3 m uzakta, aralarında
 - −4q'dan 1 m uzakta, dışarıda
 - Böyle bir nokta yoktur
 > 1/d² = 4/(1 + d)² ⇒ d = 1.
@@ -191,19 +191,19 @@ Kütleleri 1 kg olan iki özdeş cisim arasındaki kütle çekimini elektrik itm
 ? coktan
 Bir yük Q iki parçaya bölünüp sabit uzaklıkta tutuluyorsa itme kuvveti hangi bölünmede en büyüktür?
 - Q/4 ve 3Q/4
-* Q/2 ve Q/2
 - Q/3 ve 2Q/3
 - Q ve 0
+* Q/2 ve Q/2
 - Bölünmeden bağımsızdır
 > q(Q − q) en büyük q = Q/2'de.
 
 ? coktan
 Yalnızca Coulomb kuvvetlerinin etkisi altındaki durgun yüklerden oluşan bir sistemin kararlı dengede olamayacağını söyleyen teorem hangisidir?
 - Gauss teoremi
-* Earnshaw teoremi
 - Stokes teoremi
 - Coulomb teoremi
 - Lenz yasası
+* Earnshaw teoremi
 > Elektrostatik alanda kararlı denge noktası yoktur.
 
 ? dy

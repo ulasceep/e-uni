@@ -4,8 +4,8 @@
 
 ? coktan
 Elektrik alanının SI birimi hangisidir?
-- C/N
 * N/C
+- C/N
 - N·m/C
 - C/m²
 - J/C²
@@ -23,8 +23,8 @@ Elektrik alanının SI birimi hangisidir?
 ? coktan
 Negatif bir yük elektrik alanına konursa kuvvet hangi yöndedir?
 - Alanla aynı yönde
-* Alana zıt yönde
 - Alana dik
+* Alana zıt yönde
 - Kuvvet yoktur
 - Alanın büyüklüğüne bağlı
 > F = qE, q < 0.
@@ -33,8 +33,8 @@ Negatif bir yük elektrik alanına konursa kuvvet hangi yöndedir?
 Sonsuz yüklü bir düzlemin elektrik alanı uzaklıkla nasıl değişir?
 - 1/r² ile azalır
 - 1/r ile azalır
-* Uzaklıktan bağımsızdır
 - r ile artar
+* Uzaklıktan bağımsızdır
 - 1/r³ ile azalır
 > E = σ/(2ε₀).
 
@@ -42,9 +42,9 @@ Sonsuz yüklü bir düzlemin elektrik alanı uzaklıkla nasıl değişir?
 Elektrik alan çizgileri için hangisi yanlıştır?
 - Pozitif yükten çıkar
 - Negatif yükte biter
-* Birbirini keser
 - Yoğunluk alan büyüklüğünü gösterir
 - Teğet alan yönünü verir
+* Birbirini keser
 > Bir noktada tek bir alan yönü olduğu için kesişmezler.
 
 ? dy
@@ -86,8 +86,8 @@ Sonsuz uzun düz bir telde λ = 5 nC/m çizgisel yük vardır. (a) Telden 10 cm 
 
 ? coktan
 Q = 10 nC, R = 10 cm halkanın ekseninde z = 20 cm'deki alan yaklaşık nedir?
-- 2250 N/C
 * 1608 N/C
+- 2250 N/C
 - 899 N/C
 - 4495 N/C
 - 0
@@ -96,8 +96,8 @@ Q = 10 nC, R = 10 cm halkanın ekseninde z = 20 cm'deki alan yaklaşık nedir?
 ? coktan
 Yüklü bir halkanın ekseni boyunca alanın en büyük olduğu uzaklık nedir?
 - z = 0
-- z = R
 * z = R/√2
+- z = R
 - z = 2R
 - z = √2 R
 > dE/dz = 0 ⇒ R² = 2z².
@@ -105,8 +105,8 @@ Yüklü bir halkanın ekseni boyunca alanın en büyük olduğu uzaklık nedir?
 ? coktan
 v₀ = 2 × 10⁷ m/s ile 5 cm uzunluğundaki levhalar arasına giren elektron E = 2000 N/C'de yaklaşık ne kadar sapar?
 - 0,1 mm
-* 1,1 mm
 - 11 mm
+* 1,1 mm
 - 0,01 mm
 - 5 mm
 > y = (eE/2m)(L/v₀)².
@@ -114,19 +114,19 @@ v₀ = 2 × 10⁷ m/s ile 5 cm uzunluğundaki levhalar arasına giren elektron E
 ? coktan
 Dipol eksenindeki uzak bir noktada alan büyüklüğü nasıl ifade edilir?
 - kp/r²
-* 2kp/r³
 - kp/r³
 - 2kp/r²
+* 2kp/r³
 - kq/r²
 > Dipol alanı 1/r³ ile azalır.
 
 ? coktan
 σ = 2 µC/m² yüzey yük yoğunluklu sonsuz düzlemin alanı yaklaşık nedir?
 - 2,26 × 10⁵ N/C
-* 1,13 × 10⁵ N/C
 - 5,6 × 10⁴ N/C
 - 1,8 × 10⁴ N/C
 - 2 × 10⁶ N/C
+* 1,13 × 10⁵ N/C
 > σ/(2ε₀).
 
 ? dy
@@ -163,9 +163,9 @@ x = 0'da +4 µC, x = 1 m'de −1 µC yük vardır. Elektrik alanının sıfır o
 
 ? coktan
 Sonsuz çizgisel yükün (λ > 0) çevresinde dairesel yörüngede dolanan elektronun hızı için hangisi doğrudur?
+* Yarıçaptan bağımsızdır
 - Yarıçapla artar
 - Yarıçapla azalır
-* Yarıçaptan bağımsızdır
 - Sıfırdır
 - Işık hızına eşittir
 > eE · r = 2keλ sabittir.
@@ -182,8 +182,8 @@ Diskin ekseninde z ≫ R iken alan neye yaklaşır?
 ? coktan
 Yarıçapı R olan yarım çember biçimli bir çubuk üzerine Q yükü düzgün dağılmışsa merkezdeki alanın büyüklüğü nedir?
 - kQ/R²
-* 2kQ/(πR²)
 - kQ/(πR²)
+* 2kQ/(πR²)
 - 0
 - 2kQ/R²
 > E = 2kλ/R, λ = Q/(πR).
@@ -191,9 +191,9 @@ Yarıçapı R olan yarım çember biçimli bir çubuk üzerine Q yükü düzgün
 ? coktan
 Düzgün alanda dipolün potansiyel enerjisinin en büyük olduğu yönelim hangisidir?
 - p, E ile aynı yönde
-* p, E'ye zıt yönde
 - p, E'ye dik
 - 45°
+* p, E'ye zıt yönde
 - Tüm yönelimlerde eşittir
 > U = −pE cos θ, θ = 180° ⇒ +pE.
 
@@ -201,9 +201,9 @@ Düzgün alanda dipolün potansiyel enerjisinin en büyük olduğu yönelim hang
 Paralel iki levha arasında düzgün E alanı vardır. Levhaya paralel giren elektronun yörüngesi nasıldır?
 - Doğrusal
 - Çembersel
-* Parabolik
 - Sarmal
 - Hiperbolik
+* Parabolik
 > Bir yönde sabit hız, diğerinde sabit ivme.
 
 ? dy

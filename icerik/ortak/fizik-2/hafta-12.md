@@ -4,9 +4,9 @@
 
 ? coktan
 İndüktansın SI birimi hangisidir?
+* Henry
 - Tesla
 - Weber
-* Henry
 - Farad
 - Ohm
 > 1 H = 1 V·s/A.
@@ -32,19 +32,19 @@ RL devresinin zaman sabiti nedir?
 ? coktan
 Bir bobinde depolanan manyetik enerji hangisidir?
 - LI
-* LI²/2
 - L²I/2
 - I²/(2L)
+* LI²/2
 - LI/2
 > U = (1/2)LI².
 
 ? coktan
 LC devresinin açısal salınım frekansı nedir?
 - √(LC)
-* 1/√(LC)
 - LC
 - 1/(LC)
 - √(L/C)
+* 1/√(LC)
 > ω = 1/√(LC).
 
 ? dy
@@ -86,8 +86,8 @@ L = 10 mH ve C = 1 µF'tan oluşan bir LC devresinde kondansatör başlangıçta
 
 ? coktan
 L = 10 mH, C = 1 µF LC devresinin frekansı yaklaşık nedir?
-- 159 Hz
 * 1,59 kHz
+- 159 Hz
 - 10 kHz
 - 15,9 kHz
 - 100 Hz
@@ -114,19 +114,19 @@ L = 10 mH, C = 1 µF LC devresinin frekansı yaklaşık nedir?
 ? coktan
 İndüktif bir devrede akım ani kesildiğinde neden kıvılcım oluşur?
 - Direnç sıfıra iner
-* dI/dt çok büyür ve bobin çok yüksek bir emk indükler
 - Kondansatör boşalır
 - Manyetik alan yok olmaz
+* dI/dt çok büyür ve bobin çok yüksek bir emk indükler
 - Pil kısa devre olur
 > ε = −L dI/dt.
 
 ? coktan
 LC devresinde bobin enerjisinin en büyük olduğu anda kondansatörün yükü nedir?
-* Sıfır
 - Q
 - Q/2
 - Q/√2
 - −Q
+* Sıfır
 > Tüm enerji manyetik alandadır.
 
 ? dy
@@ -168,8 +168,8 @@ Bir RL devresinde (L = 2 H, R = 10 Ω, ε = 20 V) anahtar kapatıldıktan sonra 
 
 ? coktan
 Dikdörtgen kesitli toroid (N = 500, h = 2 cm, a = 10 cm, b = 12 cm) indüktansı yaklaşık nedir?
-- 1,8 mH
 * 0,18 mH
+- 1,8 mH
 - 18 mH
 - 18 µH
 - 0,018 mH
@@ -187,8 +187,8 @@ Eş eksenli bir kablonun (b/a = 4) birim uzunluk başına indüktansı yaklaşı
 ? coktan
 LC devresinde elektrik ve manyetik enerjinin eşit olduğu anda kondansatörün yükü nedir?
 - Q/2
-* Q/√2
 - Q
+* Q/√2
 - 0
 - Q/4
 > q² = Q²/2.
@@ -196,19 +196,19 @@ LC devresinde elektrik ve manyetik enerjinin eşit olduğu anda kondansatörün 
 ? coktan
 Paralel R₂ ve L'nin R₁ ile seri bağlı olduğu devrede (R₁ = 4 Ω, R₂ = 12 Ω, L = 0,6 H) bobin akımının zaman sabiti nedir?
 - 0,15 s
-* 0,2 s
 - 0,05 s
 - 0,6 s
+* 0,2 s
 - 0,04 s
 > L/(R₁ ∥ R₂).
 
 ? coktan
 İki bobin seri bağlıdır ve aralarında karşılıklı indüktans M vardır; akıları birbirini destekleyecek şekilde bağlanırsa eşdeğer indüktans nedir?
 - L₁ + L₂
-* L₁ + L₂ + 2M
 - L₁ + L₂ − 2M
 - L₁L₂/(L₁ + L₂)
 - M
+* L₁ + L₂ + 2M
 > Her bobin diğerinin akısından da etkilenir.
 
 ? dy

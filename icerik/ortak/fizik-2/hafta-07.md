@@ -4,8 +4,8 @@
 
 ? coktan
 6 Ω ve 3 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç nedir?
-- 9 Ω
 * 2 Ω
+- 9 Ω
 - 4,5 Ω
 - 18 Ω
 - 0,5 Ω
@@ -23,8 +23,8 @@
 ? coktan
 Kirchhoff'un düğüm kuralı hangi korunum yasasına dayanır?
 - Enerjinin korunumu
-* Yükün korunumu
 - Momentumun korunumu
+* Yükün korunumu
 - Kütlenin korunumu
 - Açısal momentumun korunumu
 > Düğümde yük birikmez.
@@ -32,19 +32,19 @@ Kirchhoff'un düğüm kuralı hangi korunum yasasına dayanır?
 ? coktan
 Bir ampermetre devreye nasıl bağlanır ve direnci nasıl olmalıdır?
 - Paralel, çok büyük
-* Seri, çok küçük
 - Seri, çok büyük
 - Paralel, çok küçük
+* Seri, çok küçük
 - Fark etmez
 > Ölçülen akımı değiştirmemelidir.
 
 ? coktan
 Seri bağlı dirençlerde hangi büyüklük her dirençte aynıdır?
-* Akım
 - Gerilim
 - Güç
 - Direnç
 - Hiçbiri
+* Akım
 > Tek yol vardır.
 
 ? dy
@@ -86,8 +86,8 @@ Bir Wheatstone köprüsünde R₁ = 100 Ω, R₂ = 200 Ω, R₃ = 150 Ω'dur ve 
 
 ? coktan
 ε = 12 V, r = 0,5 Ω olan pilden dış dirence en büyük güç hangi R değerinde aktarılır?
-- 0
 * 0,5 Ω
+- 0
 - 1 Ω
 - 12 Ω
 - ∞
@@ -96,8 +96,8 @@ Bir Wheatstone köprüsünde R₁ = 100 Ω, R₂ = 200 Ω, R₃ = 150 Ω'dur ve 
 ? coktan
 12 özdeş R direncinden yapılmış bir küpün karşıt köşeleri arasındaki eşdeğer direnç nedir?
 - R
-- R/2
 * 5R/6
+- R/2
 - 3R/4
 - 12R
 > Simetriyle eşpotansiyel köşeler birleştirilir.
@@ -114,19 +114,19 @@ Galvanometre (50 Ω, 1 mA) 10 V'luk voltmetreye dönüştürülmek isteniyor; se
 ? coktan
 Kirchhoff çözümünde bir akım −0,27 A çıktıysa bunun anlamı nedir?
 - Çözüm hatalıdır
-* Akım varsayılan yönün tersine 0,27 A'dir
 - Akım sıfırdır
 - Direnç negatiftir
+* Akım varsayılan yönün tersine 0,27 A'dir
 - Pil bozuktur
 > Yön seçimi keyfidir; işaret gerçek yönü verir.
 
 ? coktan
 İki özdeş pil (ε = 1,5 V, r = 0,5 Ω) paralel bağlanırsa eşdeğer emk ve iç direnç nedir?
 - 3 V, 1 Ω
-* 1,5 V, 0,25 Ω
 - 1,5 V, 1 Ω
 - 3 V, 0,25 Ω
 - 0,75 V, 0,5 Ω
+* 1,5 V, 0,25 Ω
 > Emk aynı, iç dirençler paralel.
 
 ? dy
@@ -163,8 +163,8 @@ Kenar uzunluğu boyunca 12 özdeş R direncinden yapılmış bir küpte karşıt
 
 ? coktan
 ε₁ = 12 V, R₁ = 2 Ω; ε₂ = 6 V, R₃ = 6 Ω; ortak R₂ = 4 Ω devresinde ortak koldan geçen akım nedir?
-- 1,5 A
 * 21/11 A
+- 1,5 A
 - 24/11 A
 - 3/11 A
 - 2 A
@@ -173,8 +173,8 @@ Kenar uzunluğu boyunca 12 özdeş R direncinden yapılmış bir küpte karşıt
 ? coktan
 Akü (ε = 12,6 V, r = 0,02 Ω) 150 A verirken uç gerilimi nedir?
 - 12,6 V
-- 11,1 V
 * 9,6 V
+- 11,1 V
 - 3 V
 - 12 V
 > 12,6 − 3.
@@ -191,19 +191,19 @@ Sonsuz merdiven devresinde her basamakta seri R ve paralel R vardır. Giriş dir
 ? coktan
 Gerilim ölçerken voltmetrenin iç direnci ölçülen dirence yakınsa ne olur?
 - Ölçüm tam doğru olur
-* Ölçülen gerilim gerçek değerden küçük çıkar
 - Ölçülen gerilim büyük çıkar
 - Voltmetre yanar
+* Ölçülen gerilim gerçek değerden küçük çıkar
 - Etkisi yoktur
 > Paralel bağlanan voltmetre eşdeğer direnci düşürür (yükleme etkisi).
 
 ? coktan
 Şarj edilen bir pilde (ε = 12 V, r = 0,1 Ω) 5 A akım pile + uçtan giriyorsa uç gerilimi nedir?
 - 11,5 V
-* 12,5 V
 - 12 V
 - 17 V
 - 0,5 V
+* 12,5 V
 > V = ε + Ir.
 
 ? dy

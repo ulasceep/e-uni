@@ -4,8 +4,8 @@
 
 ? coktan
 R = 10 kΩ ve C = 100 µF olan bir RC devresinin zaman sabiti nedir?
-- 0,1 s
 * 1 s
+- 0,1 s
 - 10 s
 - 1 ms
 - 100 s
@@ -14,17 +14,17 @@ R = 10 kΩ ve C = 100 µF olan bir RC devresinin zaman sabiti nedir?
 ? coktan
 Dolan bir kondansatör t = τ anında son yükünün yaklaşık yüzde kaçına ulaşır?
 - %37
-- %50
 * %63
+- %50
 - %86
 - %99
 > 1 − e⁻¹ ≈ 0,632.
 
 ? coktan
 Anahtar kapandığı anda boş bir kondansatör devrede nasıl davranır?
-* Kısa devre gibi (üzerindeki gerilim sıfır)
 - Açık devre gibi
 - Sonsuz direnç gibi
+* Kısa devre gibi (üzerindeki gerilim sıfır)
 - Pil gibi
 - Hiç etkisi yoktur
 > Yük sıfır ⇒ V_C = 0.
@@ -32,19 +32,19 @@ Anahtar kapandığı anda boş bir kondansatör devrede nasıl davranır?
 ? coktan
 Boşalan bir RC devresinde akım zamanla nasıl değişir?
 - Doğrusal azalır
-* Üstel olarak azalır
 - Sabit kalır
 - Artar
+* Üstel olarak azalır
 - Salınır
 > I = I₀e^(−t/τ).
 
 ? coktan
 Uzun süre sonra (kararlı durumda) bir DC devresindeki kondansatörden geçen akım nedir?
-* Sıfır
 - ε/R
 - Maksimum
 - ε/(RC)
 - Sonsuz
+* Sıfır
 > Tamamen dolan kondansatör açık devre gibidir.
 
 ? dy
@@ -86,8 +86,8 @@ Bir RC dolma devresinde, kaynağın toplam verdiği enerjiyi, kondansatörde dep
 
 ? coktan
 C = 50 µF, 20 V'tan 4 kΩ üzerinden boşalan kondansatörün gerilimi kaç saniyede 5 V'a düşer?
-- 0,14 s
 * 0,28 s
+- 0,14 s
 - 0,2 s
 - 0,8 s
 - 0,05 s
@@ -96,8 +96,8 @@ C = 50 µF, 20 V'tan 4 kΩ üzerinden boşalan kondansatörün gerilimi kaç san
 ? coktan
 ε = 9 V, R₁ = 3 kΩ seri, C'ye paralel R₂ = 6 kΩ olan devrede C = 10 µF'ın zaman sabiti nedir?
 - 30 ms
-- 90 ms
 * 20 ms
+- 90 ms
 - 60 ms
 - 10 ms
 > R_th = 3 ∥ 6 = 2 kΩ.
@@ -105,8 +105,8 @@ C = 50 µF, 20 V'tan 4 kΩ üzerinden boşalan kondansatörün gerilimi kaç san
 ? coktan
 Yukarıdaki devrede (ε = 9 V, R₁ = 3 kΩ, R₂ = 6 kΩ ∥ C) kararlı durumda kondansatörün gerilimi nedir?
 - 9 V
-* 6 V
 - 3 V
+* 6 V
 - 0
 - 4,5 V
 > Gerilim bölücü: 9 · 6/9.
@@ -115,8 +115,8 @@ Yukarıdaki devrede (ε = 9 V, R₁ = 3 kΩ, R₂ = 6 kΩ ∥ C) kararlı durumd
 RC devresinde kondansatör gerilimi son değerinin %90'ına ne zaman ulaşır?
 - τ
 - 2τ
-* τ ln 10 ≈ 2,3τ
 - 5τ
+* τ ln 10 ≈ 2,3τ
 - τ ln 2
 > e^(−t/τ) = 0,1.
 
@@ -124,9 +124,9 @@ RC devresinde kondansatör gerilimi son değerinin %90'ına ne zaman ulaşır?
 Boşalan bir kondansatörde depolanan enerjinin zaman sabiti nedir?
 - 2τ
 - τ
-* τ/2
 - τ²
 - τ ln 2
+* τ/2
 > U ∝ q² ∝ e^(−2t/τ).
 
 ? dy
@@ -163,9 +163,9 @@ Bir otomobilin aralıklı silecek devresinde sileceğin her çalışmasından so
 
 ? coktan
 200 µF'lık kondansatör 300 V'tan 10 Ω üzerinden boşalırken enerjinin %95'i yaklaşık ne kadar sürede açığa çıkar?
+* 3 ms
 - 1 ms
 - 2 ms
-* 3 ms
 - 6 ms
 - 10 ms
 > t = (τ/2) ln 20, τ = 2 ms.
@@ -173,8 +173,8 @@ Bir otomobilin aralıklı silecek devresinde sileceğin her çalışmasından so
 ? coktan
 Aralıklı silecek devresinde (C = 470 µF, 12 V, eşik 8 V) 10 s bekleme için R yaklaşık ne olmalıdır?
 - 3,9 kΩ
-- 10 kΩ
 * 19,4 kΩ
+- 10 kΩ
 - 21,3 kΩ
 - 47 kΩ
 > t = RC ln 3.
@@ -182,8 +182,8 @@ Aralıklı silecek devresinde (C = 470 µF, 12 V, eşik 8 V) 10 s bekleme için 
 ? coktan
 Kalbin dakikada 72 kez uyarılması için (eşik 0,632ε) C = 10 µF ile R yaklaşık ne olmalıdır?
 - 8,3 kΩ
-* 83 kΩ
 - 830 kΩ
+* 83 kΩ
 - 120 kΩ
 - 60 kΩ
 > T = RC.
@@ -191,9 +191,9 @@ Kalbin dakikada 72 kez uyarılması için (eşik 0,632ε) C = 10 µF ile R yakla
 ? coktan
 Özdeş iki kondansatörden biri V₀'a doluyken R direnci üzerinden boş olana bağlanıyor. Kondansatörler arasındaki gerilim farkının zaman sabiti nedir?
 - RC
-* RC/2
 - 2RC
 - RC/4
+* RC/2
 - R/C
 > Seri iki C ⇒ C/2.
 
@@ -201,9 +201,9 @@ Kalbin dakikada 72 kez uyarılması için (eşik 0,632ε) C = 10 µF ile R yakla
 RC devresinde akımın başlangıç değerinin %1'ine düşmesi yaklaşık kaç τ sürer?
 - 1
 - 2,3
-* 4,6
 - 10
 - 100
+* 4,6
 > ln 100.
 
 ? dy
