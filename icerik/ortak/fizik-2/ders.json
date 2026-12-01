@@ -1,0 +1,286 @@
+{
+  "dersler": [
+    "adli-bilisim-muhendisligi-fizik-2",
+    "agac-isleri-endustri-muhendisligi-fizik-2",
+    "agac-isleri-endustri-muhendisligi-genel-fizik-2",
+    "bilisim-sistemleri-muhendisligi-fizik-2",
+    "bilisim-sistemleri-muhendisligi-genel-fizik-2",
+    "biyomedikal-muhendisligi-fizik-2",
+    "biyomuhendislik-fizik-2",
+    "biyosistem-muhendisligi-fizik-2",
+    "cevher-hazirlama-muhendisligi-fizik-2",
+    "cevre-muhendisligi-fizik-2",
+    "cevre-muhendisligi-genel-fizik-2",
+    "deniz-ulastirma-isletme-muhendisligi-fizik-2",
+    "elektrik-elektronik-fizik-2",
+    "elektrik-muhendisligi-fizik-2",
+    "elektronik-muhendisligi-fizik-2",
+    "elektronik-ve-haberlesme-muhendisligi-fizik-2",
+    "endustri-fizik-2",
+    "endustriyel-tasarim-muhendisligi-fizik-2",
+    "enerji-sistemleri-muhendisligi-fizik-2",
+    "enerji-sistemleri-muhendisligi-genel-fizik-2",
+    "fizik-muhendisligi-fizik-2",
+    "fizik-muhendisligi-genel-fizik-2",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-fizik-2",
+    "gemi-makineleri-isletme-muhendisligi-fizik-2",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-fizik-2",
+    "genetik-ve-biyomuhendislik-fizik-2",
+    "genetik-ve-biyomuhendislik-genel-fizik-2",
+    "gida-muhendisligi-fizik-2",
+    "gida-muhendisligi-genel-fizik-2",
+    "harita-muhendisligi-fizik-2",
+    "havacilik-ve-uzay-muhendisligi-fizik-2",
+    "iklim-bilimi-ve-meteoroloji-muhendisligi-fizik-2",
+    "imalat-muhendisligi-fizik-2",
+    "imalat-muhendisligi-genel-fizik-2",
+    "insaat-fizik-2",
+    "isletme-muhendisligi-fizik-2",
+    "jeofizik-muhendisligi-fizik-2",
+    "jeofizik-muhendisligi-genel-fizik-2",
+    "jeoloji-muhendisligi-fizik-2",
+    "jeoloji-muhendisligi-genel-fizik-2",
+    "kimya-muhendisligi-fizik-2",
+    "kimya-muhendisligi-genel-fizik-2",
+    "kontrol-ve-otomasyon-muhendisligi-fizik-2",
+    "maden-muhendisligi-fizik-2",
+    "makine-fizik-2",
+    "malzeme-bilimi-ve-muhendisligi-fizik-2",
+    "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-fizik-2",
+    "matematik-muhendisligi-fizik-2",
+    "mekatronik-muhendisligi-fizik-2",
+    "mekatronik-muhendisligi-genel-fizik-2",
+    "metalurji-ve-malzeme-muhendisligi-fizik-2",
+    "meteoroloji-muhendisligi-fizik-2",
+    "nanoteknoloji-muhendisligi-fizik-2",
+    "nanoteknoloji-muhendisligi-genel-fizik-2",
+    "nukleer-enerji-muhendisligi-fizik-2",
+    "otomotiv-muhendisligi-fizik-2",
+    "petrol-ve-dogalgaz-muhendisligi-fizik-2",
+    "polimer-malzeme-muhendisligi-fizik-2",
+    "rayli-sistemler-muhendisligi-genel-fizik-2",
+    "robotik-ve-otonom-sistemleri-muhendisligi-fizik-2",
+    "siber-guvenlik-muhendisligi-fizik-2",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-fizik-2",
+    "tekstil-muhendisligi-fizik-2",
+    "ucak-muhendisligi-fizik-2",
+    "uzay-muhendisligi-fizik-2",
+    "yapay-zeka-muhendisligi-fizik-2",
+    "yapay-zeka-ve-veri-muhendisligi-fizik-2",
+    "yazilim-muhendisligi-fizik-2",
+    "bilgisayar-fizik-2"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Elektrik yükü ve Coulomb yasası",
+      "altKonular": [
+        "Elektrik yükü, iletken ve yalıtkanlar",
+        "Yükün korunumu ve kuantumlanması",
+        "Coulomb yasası",
+        "Birden çok yükte süperpozisyon",
+        "Kuvvetlerin vektörel toplamı"
+      ],
+      "ogrenmeHedefleri": [
+        "Noktasal yükler arasındaki kuvvetleri vektörel olarak hesaplayabilmek",
+        "Denge problemlerini çözebilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Elektrik alanı",
+      "altKonular": [
+        "Elektrik alan tanımı",
+        "Noktasal yük ve yük sistemlerinin alanı",
+        "Elektrik dipol",
+        "Sürekli yük dağılımlarının alanı: çubuk, halka, disk",
+        "Alan çizgileri ve alanda yüklü parçacığın hareketi"
+      ],
+      "ogrenmeHedefleri": [
+        "Noktasal ve sürekli dağılımların elektrik alanını hesaplayabilmek",
+        "Düzgün alandaki yüklü parçacığın hareketini çözümleyebilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Gauss yasası",
+      "altKonular": [
+        "Elektrik akısı",
+        "Gauss yasası",
+        "Küresel simetri: yük küre ve kabuk",
+        "Silindirik simetri: çizgisel yük",
+        "Düzlemsel simetri ve iletkenler"
+      ],
+      "ogrenmeHedefleri": [
+        "Elektrik akısını hesaplayabilmek",
+        "Simetrik yük dağılımlarında Gauss yasasıyla alan bulabilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Elektrik potansiyeli",
+      "altKonular": [
+        "Potansiyel enerji ve potansiyel farkı",
+        "Noktasal yüklerin potansiyeli",
+        "Sürekli dağılımların potansiyeli",
+        "Alandan potansiyel, potansiyelden alan",
+        "Eşpotansiyel yüzeyler ve iletkenler"
+      ],
+      "ogrenmeHedefleri": [
+        "Potansiyel ve potansiyel enerji hesaplayabilmek",
+        "E = −∇V ilişkisini kullanabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Sığa ve dielektrikler",
+      "altKonular": [
+        "Sığa tanımı",
+        "Paralel levha, küresel ve silindirik kondansatör",
+        "Seri ve paralel bağlama",
+        "Kondansatörde depolanan enerji",
+        "Dielektrikler"
+      ],
+      "ogrenmeHedefleri": [
+        "Kondansatör devrelerinin eşdeğer sığasını ve yüklerini bulabilmek",
+        "Depolanan enerjiyi ve dielektrik etkisini hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Akım ve direnç",
+      "altKonular": [
+        "Elektrik akımı ve akım yoğunluğu",
+        "Sürüklenme hızı",
+        "Direnç, özdirenç ve Ohm yasası",
+        "Özdirencin sıcaklıkla değişimi",
+        "Elektriksel güç"
+      ],
+      "ogrenmeHedefleri": [
+        "Akım, sürüklenme hızı ve direnci hesaplayabilmek",
+        "Güç ve enerji tüketimi problemlerini çözebilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Doğru akım devreleri ve Kirchhoff kuralları",
+      "altKonular": [
+        "Elektromotor kuvvet ve iç direnç",
+        "Seri ve paralel dirençler",
+        "Kirchhoff akım ve gerilim kuralları",
+        "Çok halkalı devreler",
+        "Ampermetre ve voltmetre"
+      ],
+      "ogrenmeHedefleri": [
+        "Eşdeğer direnç ve devre akımlarını bulabilmek",
+        "Kirchhoff kurallarıyla çok halkalı devreleri çözebilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "RC devreleri",
+      "altKonular": [
+        "Kondansatörün dolması",
+        "Kondansatörün boşalması",
+        "Zaman sabiti",
+        "RC devresinde enerji",
+        "Uygulamalar"
+      ],
+      "ogrenmeHedefleri": [
+        "RC devresinde akım, yük ve gerilimin zamanla değişimini yazabilmek",
+        "Zaman sabitini yorumlayabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Manyetik alan ve manyetik kuvvet",
+      "altKonular": [
+        "Manyetik alan ve Lorentz kuvveti",
+        "Yüklü parçacığın çembersel hareketi",
+        "Hız seçici ve kütle spektrometresi",
+        "Akım taşıyan tele etkiyen kuvvet",
+        "Akım halkasına tork ve manyetik moment"
+      ],
+      "ogrenmeHedefleri": [
+        "Hareketli yüke ve akıma etkiyen manyetik kuvveti hesaplayabilmek",
+        "Çembersel hareket ve tork problemlerini çözebilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Akımın oluşturduğu manyetik alan: Biot-Savart ve Ampère yasaları",
+      "altKonular": [
+        "Biot-Savart yasası",
+        "Düz telin ve halkanın alanı",
+        "Paralel teller arasındaki kuvvet",
+        "Ampère yasası",
+        "Selenoid ve toroid"
+      ],
+      "ogrenmeHedefleri": [
+        "Biot-Savart yasasıyla manyetik alan hesaplayabilmek",
+        "Ampère yasasını simetrik akım dağılımlarına uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Faraday indüksiyon yasası",
+      "altKonular": [
+        "Manyetik akı",
+        "Faraday yasası",
+        "Lenz yasası",
+        "Hareketsel emk",
+        "İndüklenen elektrik alanı ve jeneratörler"
+      ],
+      "ogrenmeHedefleri": [
+        "İndüklenen emk ve akımı hesaplayabilmek",
+        "Lenz yasasıyla akım yönünü belirleyebilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "İndüktans ve RL devreleri",
+      "altKonular": [
+        "Öz indüktans",
+        "Karşılıklı indüktans",
+        "RL devreleri",
+        "Manyetik alanda depolanan enerji",
+        "LC salınımları"
+      ],
+      "ogrenmeHedefleri": [
+        "İndüktans ve RL devresinde akımın zamanla değişimini hesaplayabilmek",
+        "Manyetik enerji ve LC salınım frekansını bulabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Alternatif akım devreleri",
+      "altKonular": [
+        "AC kaynak, etkin değerler",
+        "Direnç, indüktör ve kondansatörde AC",
+        "RLC seri devresi ve empedans",
+        "Rezonans",
+        "AC'de güç ve transformatörler"
+      ],
+      "ogrenmeHedefleri": [
+        "Seri RLC devresinde empedans, akım ve faz açısını hesaplayabilmek",
+        "Rezonans frekansı, güç faktörü ve transformatör hesapları yapabilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Maxwell denklemleri ve elektromanyetik dalgalar",
+      "altKonular": [
+        "Yer değiştirme akımı",
+        "Maxwell denklemleri",
+        "Elektromanyetik dalgalar ve ışık hızı",
+        "Enerji, Poynting vektörü ve şiddet",
+        "Işınım basıncı ve elektromanyetik spektrum; final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Maxwell denklemlerinin fiziksel anlamını açıklayabilmek",
+        "Elektromanyetik dalgaların şiddeti, alanları ve ışınım basıncını hesaplayabilmek"
+      ]
+    }
+  ]
+}
