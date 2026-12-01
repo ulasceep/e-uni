@@ -1,0 +1,216 @@
+{
+  "ortak": "matematik-2",
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Diziler",
+      "altKonular": [
+        "Dizi tanımı ve genel terim",
+        "Dizilerin limiti ve yakınsaklık",
+        "Limit kuralları ve sıkıştırma teoremi",
+        "Monoton ve sınırlı diziler",
+        "Önemli limitler ve özyinelemeli diziler"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir dizinin yakınsaklığını inceleyip limitini bulabilmek",
+        "Monoton sınırlı dizi teoremini uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Sonsuz seriler ve yakınsaklık testleri",
+      "altKonular": [
+        "Kısmi toplamlar ve seri toplamı",
+        "Geometrik ve teleskopik seriler",
+        "n. terim (ıraksaklık) testi",
+        "İntegral testi ve p-serileri",
+        "Karşılaştırma, limit karşılaştırma, oran ve kök testleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Geometrik ve teleskopik serilerin toplamını bulabilmek",
+        "Uygun testi seçerek pozitif terimli serilerin yakınsaklığını belirleyebilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Alterne seriler ve mutlak yakınsaklık",
+      "altKonular": [
+        "Alterne seri testi (Leibniz)",
+        "Alterne serilerde hata tahmini",
+        "Mutlak ve koşullu yakınsaklık",
+        "Oran ve kök testinin mutlak yakınsaklığa uygulanması",
+        "Test seçme stratejisi"
+      ],
+      "ogrenmeHedefleri": [
+        "Alterne serilerin yakınsaklığını ve hata sınırını belirleyebilmek",
+        "Mutlak ve koşullu yakınsaklığı ayırt edebilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Kuvvet serileri",
+      "altKonular": [
+        "Kuvvet serisi tanımı",
+        "Yakınsaklık yarıçapı ve aralığı",
+        "Uç noktaların incelenmesi",
+        "Kuvvet serilerinin türev ve integrali",
+        "Fonksiyonların kuvvet serisi gösterimi"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir kuvvet serisinin yakınsaklık aralığını bulabilmek",
+        "Geometrik seriden türetilen kuvvet serisi açılımları yazabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Taylor ve Maclaurin serileri",
+      "altKonular": [
+        "Taylor ve Maclaurin serisi tanımı",
+        "eˣ, sin x, cos x, ln(1+x), (1+x)ᵏ açılımları",
+        "Taylor polinomları ve yaklaşık hesap",
+        "Taylor kalan terimi ve hata tahmini",
+        "Serilerle limit ve integral hesabı"
+      ],
+      "ogrenmeHedefleri": [
+        "Temel fonksiyonların Maclaurin serilerini yazıp kullanabilmek",
+        "Taylor polinomu ile yaklaşık değer ve hata sınırı hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Parametrik denklemler ve kutupsal koordinatlar",
+      "altKonular": [
+        "Parametrik eğriler ve parametrenin yok edilmesi",
+        "Parametrik eğrilerde teğet ve yay uzunluğu",
+        "Kutupsal koordinatlar ve dönüşümler",
+        "Kutupsal eğrilerin çizimi",
+        "Kutupsal koordinatlarda alan ve yay uzunluğu"
+      ],
+      "ogrenmeHedefleri": [
+        "Parametrik eğrilerin eğimini ve yay uzunluğunu hesaplayabilmek",
+        "Kutupsal eğrilerle sınırlı alanları bulabilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Uzayda vektörler, doğru ve düzlem",
+      "altKonular": [
+        "Üç boyutlu koordinat sistemi ve vektörler",
+        "Nokta çarpım ve izdüşüm",
+        "Vektörel çarpım ve alan, hacim",
+        "Uzayda doğru denklemleri",
+        "Düzlem denklemleri, uzaklık ve açı"
+      ],
+      "ogrenmeHedefleri": [
+        "Nokta ve vektörel çarpımı geometrik problemlere uygulayabilmek",
+        "Doğru ve düzlem denklemlerini yazıp aralarındaki ilişkileri inceleyebilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Çok değişkenli fonksiyonlar, limit ve süreklilik",
+      "altKonular": [
+        "İki ve üç değişkenli fonksiyonlar, tanım kümesi",
+        "Seviye eğrileri ve yüzeyleri",
+        "Çok değişkenli limit",
+        "Limitin olmadığını gösterme (iki yol testi)",
+        "Süreklilik"
+      ],
+      "ogrenmeHedefleri": [
+        "Çok değişkenli fonksiyonların tanım kümesini ve seviye eğrilerini belirleyebilmek",
+        "Limit varlığını inceleyip sürekliliği tartışabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Kısmi türevler ve zincir kuralı",
+      "altKonular": [
+        "Kısmi türev tanımı ve hesabı",
+        "Yüksek mertebeden kısmi türevler, Clairaut teoremi",
+        "Tam diferansiyel ve doğrusal yaklaşım",
+        "Çok değişkenli zincir kuralı",
+        "Kapalı fonksiyonların türevi"
+      ],
+      "ogrenmeHedefleri": [
+        "Kısmi türevleri ve tam diferansiyeli hesaplayabilmek",
+        "Çok değişkenli zincir kuralını ve kapalı türevi uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Yönlü türev, gradyan ve teğet düzlem",
+      "altKonular": [
+        "Yönlü türev",
+        "Gradyan vektörü ve özellikleri",
+        "En hızlı artış yönü",
+        "Seviye yüzeylerine teğet düzlem ve normal doğru",
+        "Uygulamalar"
+      ],
+      "ogrenmeHedefleri": [
+        "Yönlü türev ve gradyanı hesaplayıp yorumlayabilmek",
+        "Bir yüzeyin teğet düzlem ve normal doğru denklemlerini yazabilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Ekstremum problemleri ve Lagrange çarpanları",
+      "altKonular": [
+        "Kritik noktalar",
+        "İkinci türev testi (Hessian)",
+        "Kapalı ve sınırlı bölgede mutlak ekstremum",
+        "Lagrange çarpanları yöntemi",
+        "Optimizasyon uygulamaları"
+      ],
+      "ogrenmeHedefleri": [
+        "Kritik noktaları bulup ikinci türev testiyle sınıflandırabilmek",
+        "Kısıtlı optimizasyon problemlerini Lagrange çarpanlarıyla çözebilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "İki katlı integraller",
+      "altKonular": [
+        "Dikdörtgen bölgede iki katlı integral, Fubini teoremi",
+        "Genel bölgelerde iki katlı integral",
+        "İntegrasyon sırasının değiştirilmesi",
+        "Alan ve hacim hesabı",
+        "Ortalama değer ve kütle uygulamaları"
+      ],
+      "ogrenmeHedefleri": [
+        "Genel bölgelerde iki katlı integral hesaplayabilmek",
+        "İntegrasyon sırasını değiştirerek integralleri çözebilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Kutupsal koordinatlarda iki katlı integral",
+      "altKonular": [
+        "Kutupsal koordinatlara dönüşüm ve dA = r dr dθ",
+        "Daire, halka ve dilim bölgeleri",
+        "Kutupsal eğrilerle sınırlı bölgeler",
+        "Gauss integralinin hesabı",
+        "Hacim ve kütle uygulamaları"
+      ],
+      "ogrenmeHedefleri": [
+        "İki katlı integralleri kutupsal koordinatlara dönüştürebilmek",
+        "Dairesel simetrik bölgelerde alan ve hacim hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Üç katlı integraller",
+      "altKonular": [
+        "Kutu ve genel bölgelerde üç katlı integral",
+        "Hacim hesabı",
+        "Silindirik koordinatlar",
+        "Küresel koordinatlar",
+        "Kütle ve kütle merkezi; final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Uygun koordinat sistemini seçerek üç katlı integral hesaplayabilmek",
+        "Hacim ve kütle problemlerini çözebilmek"
+      ]
+    }
+  ]
+}
