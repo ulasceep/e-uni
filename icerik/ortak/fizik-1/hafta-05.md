@@ -6,24 +6,24 @@
 10 kg'lık bir kutu yatay zeminde duruyor (μₛ = 0,5, g = 10 m/s²). Kutuyu harekete geçirmek için gereken en küçük yatay kuvvet nedir?
 - 10 N
 - 25 N
-* 50 N
 - 100 N
+* 50 N
 - 5 N
 > Kaymaya başlamak için F = μₛN = 0,5 · 100 = 50 N.
 
 ? coktan
 Aynı kutuya (μₛ = 0,5, N = 100 N) 30 N yatay kuvvet uygulanıyor ve kutu hareket etmiyor. Statik sürtünme kuvveti nedir?
 - 50 N
-* 30 N
 - 0
 - 20 N
 - 80 N
+* 30 N
 > Kutu dengede: fₛ = uygulanan kuvvet = 30 N. μₛN yalnızca statik sürtünmenin en büyük değeridir.
 
 ? coktan
 Sürtünmesiz bir eğik düzlemden kayan cismin ivmesi nedir? (eğim açısı θ)
-- g
 * g sin θ
+- g
 - g cos θ
 - g tan θ
 - Kütleye bağlıdır
@@ -32,8 +32,8 @@ Sürtünmesiz bir eğik düzlemden kayan cismin ivmesi nedir? (eğim açısı θ
 ? coktan
 Eğim açısı θ olan düzlemde duran m kütleli cisme etki eden normal kuvvet nedir? (başka dik kuvvet yok)
 - mg
-- mg sin θ
 * mg cos θ
+- mg sin θ
 - mg tan θ
 - mg / cos θ
 > Eğime dik doğrultuda denge: N = mg cos θ.
@@ -50,19 +50,19 @@ Düz bir virajı dönen araca merkezcil kuvveti hangi kuvvet sağlar?
 ? coktan
 0,5 kg'lık bir taş 1 m'lik iple yatay düzlemde 4 m/s süratle döndürülüyor. İpteki gerilme nedir? (yer çekimi ihmal)
 - 2 N
-* 8 N
 - 4 N
 - 16 N
+* 8 N
 - 0,5 N
 > T = mv²/r = 0,5 · 16/1 = 8 N.
 
 ? coktan
 Düşen bir paraşütçü limit hıza ulaştığında ivmesi nedir?
-* Sıfır
 - g
 - g/2
 - 2g
 - Sürekli artar
+* Sıfır
 > Limit hızda direnç kuvveti ağırlığa eşittir; net kuvvet ve ivme sıfırdır.
 
 ? dy
@@ -84,8 +84,8 @@ Sürtünmesiz eğik düzlemde ağır ve hafif cisimler aynı ivmeyle kayar.
 
 ? coktan
 10 kg'lık kutu (μₖ = 0,3, g = 10 m/s²) yatay zeminde 60 N yatay kuvvetle çekilerek kayıyor. İvmesi nedir?
-- 6 m/s²
 * 3 m/s²
+- 6 m/s²
 - 4 m/s²
 - 1 m/s²
 - 0
@@ -103,8 +103,8 @@ Sürtünmesiz eğik düzlemde ağır ve hafif cisimler aynı ivmeyle kayar.
 ? coktan
 Bir cisim eğim açısı 30° olan düzlemde tam kaymak üzere ise statik sürtünme katsayısı nedir?
 - 0,5
-* 1/√3 ≈ 0,58
 - √3
+* 1/√3 ≈ 0,58
 - 0,87
 - 0,3
 > Kaymanın eşiğinde tan θ = μₛ ⇒ μₛ = tan 30° = 1/√3.
@@ -112,25 +112,25 @@ Bir cisim eğim açısı 30° olan düzlemde tam kaymak üzere ise statik sürt�
 ? coktan
 Yarıçapı 40 m olan düz virajda μₛ = 0,4 ise aracın kaymadan dönebileceği en büyük hız nedir? (g = 10 m/s²)
 - 4 m/s
-* 4√10 ≈ 12,6 m/s
 - 16 m/s
 - 20 m/s
+* 4√10 ≈ 12,6 m/s
 - 160 m/s
 > μₛmg = mv²/r ⇒ v = √(μₛgr) = √160 = 4√10 ≈ 12,6 m/s.
 
 ? coktan
 Yatay masadaki 4 kg'lık blok (masa ile arasında μₖ = 0,1), masanın kenarındaki makaradan geçen iple 1 kg'lık asılı kütleye bağlı (makara ve ip kütlesiz). Sistemin ivmesi nedir? (g = 10 m/s²)
 - 2 m/s²
-* 1,2 m/s²
 - 1 m/s²
 - 0,8 m/s²
 - 2,2 m/s²
+* 1,2 m/s²
 > a = (mg − μₖMg)/(M + m) = (10 − 4)/5 = 1,2 m/s².
 
 ? coktan
 Düşey bir çemberin tepe noktasından ipe bağlı taşın ip gevşemeden geçebilmesi için en küçük hız nedir? (r = 2,5 m, g = 10 m/s²)
-- 2,5 m/s
 * 5 m/s
+- 2,5 m/s
 - 25 m/s
 - 10 m/s
 - √2,5 m/s
@@ -148,8 +148,8 @@ Düşey bir çemberin tepe noktasından ipe bağlı taşın ip gevşemeden geçe
 ? coktan
 Kütlesi 1000 kg olan bir araç, yarıçapı 50 m olan tümsek bir köprünün tepesinden 10 m/s ile geçiyor. Yolun araca uyguladığı normal kuvvet nedir? (g = 10 m/s²)
 - 10 000 N
-* 8000 N
 - 12 000 N
+* 8000 N
 - 2000 N
 - 0
 > Tepede merkez aşağıda: mg − N = mv²/r ⇒ N = 10 000 − 1000 · 100/50 = 8000 N.
@@ -169,25 +169,25 @@ Kütlesi 5 kg olan bir kutu, yatayla 37° açı yapan pürüzlü bir eğik düzl
 ? coktan
 Sürtünmesiz eğimli bir virajın yarıçapı 90 m'dir. 30 m/s ile kaymadan dönülebilmesi için eğim açısının tanjantı ne olmalıdır? (g = 10 m/s²)
 - 0,5
-* 1
 - 2
 - 1/3
+* 1
 - 3
 > tan θ = v²/(rg) = 900/900 = 1 ⇒ θ = 45°.
 
 ? coktan
 Atwood makinesinde m₁ = 2 kg ve m₂ = 3 kg (g = 10 m/s²). İpteki gerilme nedir?
 - 20 N
-* 24 N
 - 30 N
 - 25 N
 - 50 N
+* 24 N
 > T = 2m₁m₂g/(m₁ + m₂) = 2 · 2 · 3 · 10/5 = 24 N.
 
 ? coktan
 Bir kamyonun kasasındaki sandık ile kasa arasında μₛ = 0,4 'tür. Sandığın kaymaması için kamyonun yatay yolda alabileceği en büyük ivme nedir? (g = 10 m/s²)
-- 2 m/s²
 * 4 m/s²
+- 2 m/s²
 - 10 m/s²
 - 0,4 m/s²
 - 8 m/s²
@@ -205,8 +205,8 @@ Kütlesi m olan bir kutu yatayla θ açısı yapan F kuvvetiyle yukarı doğru �
 ? coktan
 2 kg'lık bir taş 0,5 m uzunluğundaki iple düşey çemberde döndürülüyor. Taş en alt noktadan 5 m/s ile geçerken ipteki gerilme nedir? (g = 10 m/s²)
 - 100 N
-* 120 N
 - 80 N
+* 120 N
 - 20 N
 - 50 N
 > Altta merkez yukarıda: T − mg = mv²/r ⇒ T = 20 + 2 · 25/0,5 = 20 + 100 = 120 N.
@@ -214,9 +214,9 @@ Kütlesi m olan bir kutu yatayla θ açısı yapan F kuvvetiyle yukarı doğru �
 ? coktan
 Kütlesi 80 kg olan bir paraşütçüye R = 0,8v² (N; v m/s) hava direnci etki ediyor. Limit hızı nedir? (g = 10 m/s²)
 - 10 m/s
-* √1000 ≈ 31,6 m/s
 - 100 m/s
 - 1000 m/s
+* √1000 ≈ 31,6 m/s
 - 8 m/s
 > mg = 0,8 v² ⇒ v² = 800/0,8 = 1000 ⇒ v ≈ 31,6 m/s.
 
@@ -224,9 +224,9 @@ Kütlesi 80 kg olan bir paraşütçüye R = 0,8v² (N; v m/s) hava direnci etki 
 Üst üste duran iki blokta alttaki 4 kg, üstteki 1 kg; bloklar arasında μₛ = 0,5, zemin sürtünmesiz. Alttaki bloğa uygulanabilecek en büyük yatay kuvvet nedir ki üstteki kaymasın? (g = 10 m/s²)
 - 5 N
 - 20 N
-* 25 N
 - 50 N
 - 10 N
+* 25 N
 > Üstteki bloğun alabileceği en büyük ivme μₛg = 5 m/s². İkisi birlikte hareket ederse F = (4 + 1) · 5 = 25 N.
 
 ? dy

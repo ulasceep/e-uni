@@ -5,8 +5,8 @@
 ? coktan
 Bir koşucu x = 0'dan x = 100 m'ye koşup geri dönerek x = 40 m'de duruyor. Yer değiştirmesi ve aldığı yol nedir?
 - 40 m ve 40 m
-* 40 m ve 160 m
 - 160 m ve 40 m
+* 40 m ve 160 m
 - 100 m ve 160 m
 - −60 m ve 160 m
 > Yer değiştirme son − ilk konum = 40 m. Yol 100 + 60 = 160 m.
@@ -14,9 +14,9 @@ Bir koşucu x = 0'dan x = 100 m'ye koşup geri dönerek x = 40 m'de duruyor. Yer
 ? coktan
 Konum–zaman (x–t) grafiğinin eğimi neyi verir?
 - İvmeyi
-* Hızı
 - Yer değiştirmeyi
 - Kuvveti
+* Hızı
 - Alınan yolu
 > Eğim Δx/Δt'dir; bu da hızdır.
 
@@ -24,16 +24,16 @@ Konum–zaman (x–t) grafiğinin eğimi neyi verir?
 Durgun hâlden 2 m/s² sabit ivmeyle hızlanan bir aracın 5 s sonraki hızı nedir?
 - 2 m/s
 - 5 m/s
-* 10 m/s
 - 25 m/s
 - 7 m/s
+* 10 m/s
 > v = v₀ + at = 0 + 2·5 = 10 m/s.
 
 ? coktan
 Hız–zaman (v–t) grafiğinin altında kalan alan neyi verir?
+* Yer değiştirmeyi
 - İvmeyi
 - Hızı
-* Yer değiştirmeyi
 - Kuvveti
 - Gücü
 > v–t alanı ∫ v dt = Δx'tir.
@@ -50,8 +50,8 @@ Hız–zaman (v–t) grafiğinin altında kalan alan neyi verir?
 ? coktan
 Yukarı doğru atılan bir topun tepe noktasındaki ivmesi nedir? (yukarı pozitif)
 - 0
-* −g
 - +g
+* −g
 - −2g
 - Topun kütlesine bağlıdır
 > Hava direnci yoksa ivme hareket boyunca −g'dir; tepe noktasında yalnızca hız sıfırdır.
@@ -59,9 +59,9 @@ Yukarı doğru atılan bir topun tepe noktasındaki ivmesi nedir? (yukarı pozit
 ? coktan
 x(t) = 3t² − 2t + 1 (x metre, t saniye) ise t = 2 s'deki anlık hız nedir?
 - 8 m/s
-* 10 m/s
 - 12 m/s
 - 6 m/s
+* 10 m/s
 - 9 m/s
 > v = dx/dt = 6t − 2 ⇒ v(2) = 10 m/s.
 
@@ -85,16 +85,16 @@ Ortalama sürat, ortalama hızın büyüklüğüne her zaman eşittir.
 ? coktan
 20 m/s hızla giden bir araç 4 m/s² ile sabit yavaşlayarak duruyor. Durana kadar aldığı yol nedir?
 - 25 m
-* 50 m
 - 80 m
 - 100 m
 - 40 m
+* 50 m
 > v² = v₀² + 2aΔx ⇒ 0 = 400 − 8Δx ⇒ Δx = 50 m.
 
 ? coktan
 Bir top 20 m/s ile düşey yukarı atılıyor. Çıkabileceği en büyük yükseklik nedir? (g = 10 m/s²)
-- 10 m
 * 20 m
+- 10 m
 - 40 m
 - 2 m
 - 30 m
@@ -112,8 +112,8 @@ Aynı top (20 m/s ile yukarı atılan, g = 10 m/s²) atıldığı noktaya kaç s
 ? coktan
 Bir araç ilk 2 saatte 60 km/h, sonraki 1 saatte 90 km/h hızla aynı yönde gidiyor. Ortalama hızı nedir?
 - 75 km/h
-* 70 km/h
 - 80 km/h
+* 70 km/h
 - 65 km/h
 - 72 km/h
 > Toplam yol 120 + 90 = 210 km, süre 3 h ⇒ 70 km/h. (Hızların ortalaması alınmaz.)
@@ -121,25 +121,25 @@ Bir araç ilk 2 saatte 60 km/h, sonraki 1 saatte 90 km/h hızla aynı yönde gid
 ? coktan
 Durgun hâlden sabit ivmeyle 100 m yolu 10 s'de alan bir cismin ivmesi nedir?
 - 1 m/s²
-* 2 m/s²
 - 10 m/s²
 - 0,5 m/s²
+* 2 m/s²
 - 5 m/s²
 > 100 = ½ a · 100 ⇒ a = 2 m/s².
 
 ? coktan
 v–t grafiğinde hız 0'dan 4 s'de 12 m/s'ye düzgün artıyor. Bu sürede alınan yol nedir?
 - 12 m
-* 24 m
 - 48 m
 - 36 m
 - 3 m
+* 24 m
 > Üçgen alanı: ½ · 4 · 12 = 24 m.
 
 ? coktan
 Bir taş kuyuya bırakılıyor ve 2 s sonra suya çarptığı duyuluyor. Sesin yayılma süresi ihmal edilirse kuyunun derinliği nedir? (g = 9,8 m/s²)
-- 9,8 m
 * 19,6 m
+- 9,8 m
 - 39,2 m
 - 4,9 m
 - 29,4 m
@@ -169,8 +169,8 @@ Bir araç durgun hâlden 3 m/s² ile 8 s hızlanıyor, sonra 12 s sabit hızla g
 ? coktan
 Bir balon 5 m/s sabit hızla yükselirken 30 m yükseklikte balondan bir kum torbası bırakılıyor. Torba kaç saniyede yere düşer? (g = 10 m/s²)
 - 2 s
-* 3 s
 - 2,5 s
+* 3 s
 - √6 s
 - 4 s
 > Torbanın ilk hızı balonunki kadar yukarı: 5 m/s. 0 = 30 + 5t − 5t² ⇒ t² − t − 6 = 0 ⇒ t = 3 s.
@@ -178,9 +178,9 @@ Bir balon 5 m/s sabit hızla yükselirken 30 m yükseklikte balondan bir kum tor
 ? coktan
 İvmesi a(t) = 6t (m/s²), v(0) = 2 m/s ve x(0) = 0 olan bir cismin t = 2 s'deki konumu nedir?
 - 8 m
-* 12 m
 - 14 m
 - 16 m
+* 12 m
 - 10 m
 > v = 3t² + 2, x = t³ + 2t ⇒ x(2) = 8 + 4 = 12 m.
 
@@ -188,15 +188,15 @@ Bir balon 5 m/s sabit hızla yükselirken 30 m yükseklikte balondan bir kum tor
 Bir taş bir köprüden 10 m/s ile düşey aşağı atılıyor ve 2 s sonra suya çarpıyor. Köprünün sudan yüksekliği nedir? (g = 10 m/s²)
 - 20 m
 - 30 m
-* 40 m
 - 50 m
 - 60 m
+* 40 m
 > h = v₀t + ½gt² = 10·2 + 5·4 = 40 m.
 
 ? coktan
 Kırmızı ışıkta duran bir araç, yeşil yandığında 2 m/s² ile hızlanıyor. Aynı anda 10 m/s sabit hızla giden bir kamyon aracın yanından geçiyor. Araç kamyonu kaç saniye sonra yakalar?
-- 5 s
 * 10 s
+- 5 s
 - 20 s
 - 15 s
 - 7,5 s
@@ -214,18 +214,18 @@ Bir cisim yukarı atıldıktan 1 s ve 3 s sonra aynı yükseklikte bulunuyor. At
 ? coktan
 Sabit ivmeyle hızlanan bir araç ardışık iki 100 m'lik bölümü sırasıyla 10 s ve 5 s'de geçiyor. Aracın ivmesi nedir?
 - 1 m/s²
-* 4/3 m/s²
 - 2 m/s²
+* 4/3 m/s²
 - 2/3 m/s²
 - 3 m/s²
 > İlk bölüm: 100 = 10v₀ + 50a. Tamamı (200 m, 15 s): 200 = 15v₀ + 112,5a. İlkinden v₀ = 10 − 5a; yerine koy: 200 = 150 − 75a + 112,5a ⇒ a = 50/37,5 = 4/3 m/s².
 
 ? coktan
 Bir cismin hızı v(t) = 4 − 2t (m/s). 0–4 s arasında yer değiştirmesi ve aldığı yol nedir?
-* Yer değiştirme 0 m, yol 8 m
 - Yer değiştirme 8 m, yol 8 m
 - Yer değiştirme 0 m, yol 0 m
 - Yer değiştirme 4 m, yol 8 m
+* Yer değiştirme 0 m, yol 8 m
 - Yer değiştirme −8 m, yol 8 m
 > v = 0 ⇒ t = 2 s. 0–2 s: ∫(4 − 2t)dt = 4 m; 2–4 s: −4 m. Yer değiştirme 0, yol 4 + 4 = 8 m.
 

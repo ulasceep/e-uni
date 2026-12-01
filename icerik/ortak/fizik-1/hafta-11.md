@@ -5,25 +5,25 @@
 ? coktan
 Eylemsizlik momenti 2 kg·m² olan bir cisim 5 rad/s ile dönüyor. Açısal momentumu nedir?
 - 2,5 kg·m²/s
-* 10 kg·m²/s
 - 25 kg·m²/s
 - 50 kg·m²/s
+* 10 kg·m²/s
 - 7 kg·m²/s
 > L = Iω = 2 · 5 = 10 kg·m²/s.
 
 ? coktan
 0,5 kg'lık bir top 2 m yarıçaplı çemberde 4 m/s ile dönüyor. Merkeze göre açısal momentumu nedir?
 - 2 kg·m²/s
-* 4 kg·m²/s
 - 8 kg·m²/s
 - 16 kg·m²/s
 - 1 kg·m²/s
+* 4 kg·m²/s
 > L = mvr = 0,5 · 4 · 2 = 4 kg·m²/s.
 
 ? coktan
 Açısal momentumun korunması için gereken koşul nedir?
-- Net dış kuvvetin sıfır olması
 * Net dış torkun sıfır olması
+- Net dış kuvvetin sıfır olması
 - Kinetik enerjinin korunması
 - Cismin sabit hızla gitmesi
 - Eylemsizlik momentinin sabit olması
@@ -41,8 +41,8 @@ Dönen bir patenci kollarını kendine çektiğinde ne olur?
 ? coktan
 Açısal momentumun SI birimi nedir?
 - kg·m/s
-* kg·m²/s
 - N·m
+* kg·m²/s
 - J·s²
 - kg·m²/s²
 > L = Iω ⇒ kg·m² · rad/s = kg·m²/s.
@@ -50,19 +50,19 @@ Açısal momentumun SI birimi nedir?
 ? coktan
 I₁ = 4 kg·m², ω₁ = 2 rad/s olan patenci eylemsizlik momentini 1,6 kg·m²'ye düşürüyor. Yeni açısal hızı nedir?
 - 3,2 rad/s
-* 5 rad/s
 - 0,8 rad/s
 - 8 rad/s
+* 5 rad/s
 - 2 rad/s
 > ω₂ = I₁ω₁/I₂ = 8/1,6 = 5 rad/s.
 
 ? coktan
 Tork ile açısal momentum arasındaki ilişki hangisidir?
 - τ = L ω
-* τ = dL/dt
 - τ = L/I
 - τ = I dL/dt
 - τ = L²/2I
+* τ = dL/dt
 > Net dış tork, açısal momentumun zamanla değişim hızıdır.
 
 ? dy
@@ -104,8 +104,8 @@ Kepler'in ikinci yasasını açısal momentumun korunumuyla açıklayınız. Bir
 
 ? coktan
 Dönen bir disk (I₁ = 2 kg·m², ω₁ = 6 rad/s) üzerine durgun bir halka (I₂ = 1 kg·m²) bırakılıyor ve birlikte dönüyorlar. Ortak açısal hız nedir?
-- 3 rad/s
 * 4 rad/s
+- 3 rad/s
 - 6 rad/s
 - 2 rad/s
 - 12 rad/s
@@ -123,8 +123,8 @@ Aynı durumda kinetik enerji kaybı nedir?
 ? coktan
 Durgun bir platform (I = 200 kg·m², R = 2 m) kenarına teğet olarak 3 m/s ile atlayan 40 kg'lık çocukla birlikte dönmeye başlıyor. Ortak açısal hız nedir?
 - 0,6 rad/s
-* 0,67 rad/s
 - 1,2 rad/s
+* 0,67 rad/s
 - 0,3 rad/s
 - 1,5 rad/s
 > L = mvR = 240; I_top = 200 + 40 · 4 = 360 ⇒ ω = 240/360 ≈ 0,67 rad/s.
@@ -132,25 +132,25 @@ Durgun bir platform (I = 200 kg·m², R = 2 m) kenarına teğet olarak 3 m/s ile
 ? coktan
 Bir cismin açısal momentumu 2 s'de 10 kg·m²/s'den 30 kg·m²/s'ye çıkıyor. Ortalama net tork nedir?
 - 5 N·m
-* 10 N·m
 - 20 N·m
 - 40 N·m
+* 10 N·m
 - 15 N·m
 > τ = ΔL/Δt = 20/2 = 10 N·m.
 
 ? coktan
 Dönme kinetik enerjisi ile açısal momentum arasındaki ilişki hangisidir?
-* K = L²/(2I)
 - K = L/(2I)
 - K = IL²/2
 - K = 2L/I
 - K = L ω²
+* K = L²/(2I)
 > K = ½Iω² ve ω = L/I ⇒ K = L²/(2I).
 
 ? coktan
 Dönen bir sandalyede oturan öğrenci elindeki ağırlıkları dışarı uzatırsa ne olur?
-- Açısal hızı artar
 * Açısal hızı azalır
+- Açısal hızı artar
 - Açısal momentumu azalır
 - Açısal momentumu artar
 - Kinetik enerjisi artar
@@ -205,8 +205,8 @@ Dönen bir disk (I = 0,4 kg·m², ω = 10 rad/s) üzerine, eksenden 0,5 m uzağa
 ? coktan
 Bir uydu Dünya'ya en yakın noktada 8 km/s hızla 7000 km uzaklıktadır. En uzak noktası 14 000 km ise oradaki hızı nedir?
 - 2 km/s
-* 4 km/s
 - 8 km/s
+* 4 km/s
 - 16 km/s
 - 5,66 km/s
 > v₁r₁ = v₂r₂ ⇒ v₂ = 8 · 7000/14 000 = 4 km/s.
@@ -214,26 +214,26 @@ Bir uydu Dünya'ya en yakın noktada 8 km/s hızla 7000 km uzaklıktadır. En uz
 ? coktan
 Kütlesi M, yarıçapı R olan durgun bir dönme platformunun kenarında m kütleli bir kişi duruyor. Kişi platforma göre v hızıyla kenar boyunca yürümeye başlarsa platform nasıl hareket eder? (sürtünmesiz eksen)
 - Hareketsiz kalır
-* Ters yönde döner
 - Aynı yönde döner
 - Kişinin hızıyla döner
+* Ters yönde döner
 - Önce döner sonra durur
 > Toplam L sıfır kalmalı; kişinin açısal momentumunu dengelemek için platform zıt yönde döner.
 
 ? coktan
 Bir kişi dönen sandalyede (I_sandalye+kişi = 4 kg·m²) dönmeyen ve ekseni düşey olan bir tekerleği (I = 0,5 kg·m²) tutuyor. Tekerleği 20 rad/s ile döndürürse sandalye hangi açısal hızla döner?
 - 20 rad/s
-* 2,5 rad/s, zıt yönde
 - 2,5 rad/s, aynı yönde
 - 5 rad/s, zıt yönde
 - 0
+* 2,5 rad/s, zıt yönde
 > 0 = 0,5 · 20 + 4ω ⇒ ω = −2,5 rad/s.
 
 ? coktan
 Dönen bir buz patencisinin açısal hızı 3 katına çıkıyorsa kinetik enerjisi nasıl değişir?
+* 3 katına çıkar
 - Değişmez
 - √3 katına çıkar
-* 3 katına çıkar
 - 9 katına çıkar
 - 1/3'üne iner
 > L sabit ⇒ K = ½Lω ∝ ω ⇒ 3 kat.
@@ -241,8 +241,8 @@ Dönen bir buz patencisinin açısal hızı 3 katına çıkıyorsa kinetik enerj
 ? coktan
 Bir kütle ipin ucunda yatay düzlemde sürtünmesiz masada dönüyor; ip masadaki delikten geçip aşağı çekilerek yarıçap yarıya indiriliyor. Kütlenin sürati nasıl değişir?
 - Yarıya iner
-- Değişmez
 * İki katına çıkar
+- Değişmez
 - Dört katına çıkar
 - √2 katına çıkar
 > İpin kuvveti merkezi ⇒ L = mvr korunur ⇒ r yarıya inerse v iki katına çıkar.

@@ -14,26 +14,26 @@ Bir katı cismin statik dengede olması için hangi şartlar sağlanmalıdır?
 ? coktan
 Ortasından destekli bir tahterevallinin bir tarafında destekten 2 m uzakta 30 kg'lık çocuk oturuyor. 40 kg'lık çocuk dengeyi sağlamak için diğer tarafta destekten kaç m uzağa oturmalıdır?
 - 1 m
-* 1,5 m
 - 2 m
 - 2,67 m
+* 1,5 m
 - 1,2 m
 > 30 · 2 = 40 · x ⇒ x = 1,5 m.
 
 ? coktan
 Young modülünün SI birimi nedir?
 - N
-* Pa (N/m²)
 - N·m
 - Birimsiz
 - J/m
+* Pa (N/m²)
 > Young modülü gerilme/şekil değiştirme oranıdır; şekil değiştirme birimsiz olduğundan birimi gerilmeninkiyle aynıdır.
 
 ? coktan
 Kesit alanı 2 × 10⁻⁴ m² olan bir çubuğa 1000 N çekme kuvveti uygulanıyor. Gerilme nedir?
+* 5 × 10⁶ Pa
 - 2 × 10⁻¹ Pa
 - 5 × 10³ Pa
-* 5 × 10⁶ Pa
 - 2 × 10⁷ Pa
 - 5 × 10⁴ Pa
 > Gerilme = F/A = 1000/(2 × 10⁻⁴) = 5 × 10⁶ Pa.
@@ -50,18 +50,18 @@ Kesit alanı 2 × 10⁻⁴ m² olan bir çubuğa 1000 N çekme kuvveti uygulanı
 ? coktan
 Kütlesi ihmal edilen 4 m'lik bir kiriş iki ucundan destekleniyor; tam ortasına 200 N yük konuyor. Her bir destek kuvveti nedir?
 - 50 N
-* 100 N
 - 200 N
+* 100 N
 - 400 N
 - 150 N
 > Simetri nedeniyle yük iki desteğe eşit paylaşılır: 100 N.
 
 ? coktan
 Hafifçe itildiğinde eski konumuna geri dönen cismin dengesi hangi türdendir?
-* Kararlı
 - Kararsız
 - Nötr
 - Dinamik
+* Kararlı
 - Ötelenme
 > Kararlı dengede ağırlık merkezi en alçak konumdadır; küçük bir sapma onu yükseltir ve cisim geri döner.
 
@@ -110,16 +110,16 @@ Kararlı, kararsız ve nötr dengeyi tanımlayınız; her biri için günlük ha
 ? coktan
 Kayma modülü 10⁷ Pa olan 5 cm kalınlığındaki bir lastik bloğun 0,01 m²'lik üst yüzüne yüzeye paralel 500 N kuvvet uygulanıyor. Üst yüzün yanal kayması nedir?
 - 2,5 × 10⁻⁵ m
-* 2,5 × 10⁻⁴ m
 - 2,5 × 10⁻³ m
 - 5 × 10⁻⁴ m
 - 10⁻³ m
+* 2,5 × 10⁻⁴ m
 > Δx = F h/(A S) = 500 · 0,05/(0,01 · 10⁷) = 2,5 × 10⁻⁴ m.
 
 ? coktan
 Hacim modülü 2,2 × 10⁹ Pa olan suya 1,1 × 10⁷ Pa basınç artışı uygulanırsa hacmi yüzde kaç azalır?
-- %0,05
 * %0,5
+- %0,05
 - %5
 - %0,005
 - %2
@@ -128,8 +128,8 @@ Hacim modülü 2,2 × 10⁹ Pa olan suya 1,1 × 10⁷ Pa basınç artışı uygu
 ? coktan
 Aynı malzemeden ve aynı kalınlıkta iki telden biri diğerinin iki katı uzunluktadır. Aynı yük asıldığında uzun telin uzaması kısa telinkinin kaç katıdır?
 - 1/2
-- 1
 * 2
+- 1
 - 4
 - 1/4
 > ΔL = FL/(AY) ⇒ ΔL ∝ L.
@@ -146,19 +146,19 @@ Aynı uzunlukta ve aynı malzemeden iki telden birinin çapı diğerinin iki kat
 ? coktan
 5 m'lik, 200 N ağırlıklı düzgün bir merdiven sürtünmesiz bir duvara dayalı; alt ucu duvardan 3 m uzaktadır. Duvarın merdivene uyguladığı kuvvet nedir?
 - 50 N
-* 75 N
 - 100 N
 - 150 N
+* 75 N
 - 200 N
 > Üst uç 4 m yüksekte. Yere göre tork: N_d · 4 = 200 · 1,5 ⇒ N_d = 75 N.
 
 ? coktan
 Aynı merdivenin kaymaması için yer ile merdiven arasındaki en küçük statik sürtünme katsayısı nedir?
 - 0,25
-* 0,375
 - 0,5
 - 0,75
 - 0,6
+* 0,375
 > f = N_d = 75 N, N_yer = 200 N ⇒ μs ≥ 0,375.
 
 ? dy
@@ -210,8 +210,8 @@ Genişliği 1 m, yüksekliği 2 m ve ağırlığı 600 N olan düzgün bir dolap
 
 ? coktan
 Genişliği 0,8 m, yüksekliği 1,6 m, ağırlığı 400 N olan bir kutuyu üst kenarından yatay itip devirmek için gereken en küçük kuvvet (kaymıyor kabul ediniz) nedir?
-- 50 N
 * 100 N
+- 50 N
 - 200 N
 - 160 N
 - 400 N
@@ -238,9 +238,9 @@ Aynı boyutta çelik (Y = 2 × 10¹¹ Pa) ve alüminyum (Y = 7 × 10¹⁰ Pa) te
 ? coktan
 Aynı atlama tahtasında pimin tahtaya uyguladığı kuvvet nedir?
 - 2000 N yukarı
-* 2000 N aşağı
 - 800 N aşağı
 - 2800 N aşağı
+* 2000 N aşağı
 - 0
 > ΣFy: N_d − 200 − 600 + F_pim = 0 ⇒ F_pim = −2000 N (aşağı).
 
@@ -248,15 +248,15 @@ Aynı atlama tahtasında pimin tahtaya uyguladığı kuvvet nedir?
 Yarıçapı 0,4 m ve ağırlığı 300 N olan bir tekerlek 0,1 m yüksekliğindeki basamağa dayanıyor. Aksına uygulanan yatay kuvvetle tekerleği basamağa çıkarmak için gereken en küçük kuvvet yaklaşık kaçtır?
 - 100 N
 - 175 N
-* 265 N
 - 300 N
 - 400 N
+* 265 N
 > Basamak kenarına göre tork: F(R − h) = W√(R² − (R − h)²) ⇒ F · 0,3 = 300 · √0,07 ≈ 79,4 ⇒ F ≈ 265 N.
 
 ? coktan
 Sürtünmesiz duvara dayalı düzgün bir merdiven yerle 60° açı yapıyor. Kaymaması için gereken en küçük μs nedir?
-- 0,58
 * 0,29
+- 0,58
 - 0,5
 - 0,87
 - 0,17

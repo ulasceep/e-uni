@@ -4,9 +4,9 @@
 
 ? coktan
 20 N'luk yatay bir kuvvet bir kutuyu kuvvet doğrultusunda 5 m itiyor. Yapılan iş nedir?
+* 100 J
 - 4 J
 - 25 J
-* 100 J
 - 15 J
 - 0
 > W = F d = 20 · 5 = 100 J.
@@ -33,24 +33,24 @@ Kütlesi 2 kg, hızı 3 m/s olan bir cismin kinetik enerjisi nedir?
 Bir cismin hızı iki katına çıkarılırsa kinetik enerjisi nasıl değişir?
 - Değişmez
 - 2 katına çıkar
-* 4 katına çıkar
 - Yarıya iner
+* 4 katına çıkar
 - 8 katına çıkar
 > K ∝ v² ⇒ 2² = 4 kat.
 
 ? coktan
 Yatay zeminde kayan bir kutuya etki eden normal kuvvetin yaptığı iş nedir?
-* Sıfır
 - Pozitif
 - Negatif
 - mgd
 - μmgd
+* Sıfır
 > Normal kuvvet harekete diktir (θ = 90°) ⇒ W = 0.
 
 ? coktan
 Gücün birimi aşağıdakilerden hangisidir?
-- J
 * W (J/s)
+- J
 - N·s
 - kWh
 - N/m
@@ -59,8 +59,8 @@ Gücün birimi aşağıdakilerden hangisidir?
 ? coktan
 Yay sabiti 200 N/m olan bir yayı 0,1 m germek için gereken iş nedir?
 - 20 J
-- 2 J
 * 1 J
+- 2 J
 - 10 J
 - 0,5 J
 > W = ½kx² = ½ · 200 · 0,01 = 1 J.
@@ -85,8 +85,8 @@ Kinetik enerji negatif olabilir.
 ? coktan
 20 N'luk bir kuvvet yatayla 60° açı yaparak bir kutuyu yatayda 5 m çekiyor. Kuvvetin yaptığı iş nedir?
 - 100 J
-* 50 J
 - 86,6 J
+* 50 J
 - 25 J
 - 0
 > W = F d cos θ = 20 · 5 · 0,5 = 50 J.
@@ -94,9 +94,9 @@ Kinetik enerji negatif olabilir.
 ? coktan
 1000 kg'lık bir araç 20 m/s hızdayken frene basıyor; frenlerin oluşturduğu sürtünme kuvveti 5000 N. Durma mesafesi nedir?
 - 20 m
-* 40 m
 - 80 m
 - 4 m
+* 40 m
 - 400 m
 > W_net = ΔK ⇒ −5000 d = −½ · 1000 · 400 ⇒ d = 40 m.
 
@@ -104,15 +104,15 @@ Kinetik enerji negatif olabilir.
 Aynı araç 40 m/s ile giderken aynı fren kuvvetiyle durursa durma mesafesi kaç olur?
 - 40 m
 - 80 m
-* 160 m
 - 120 m
 - 60 m
+* 160 m
 > d ∝ v²; hız iki kat ⇒ mesafe dört kat: 160 m.
 
 ? coktan
 k = 200 N/m'lik yayı 0,1 m'den 0,2 m'ye germek için gereken ek iş nedir?
-- 1 J
 * 3 J
+- 1 J
 - 4 J
 - 2 J
 - 10 J
@@ -121,8 +121,8 @@ k = 200 N/m'lik yayı 0,1 m'den 0,2 m'ye germek için gereken ek iş nedir?
 ? coktan
 60 kg'lık bir kişi 4 m yüksekliğindeki merdiveni 8 s'de çıkıyor. Ortalama gücü nedir? (g = 10 m/s²)
 - 30 W
-- 240 W
 * 300 W
+- 240 W
 - 2400 W
 - 480 W
 > W = mgh = 2400 J ⇒ P = 2400/8 = 300 W.
@@ -140,18 +140,18 @@ Bir araç 25 m/s sabit hızla giderken 2000 N'luk toplam dirence karşı çalı�
 Bir cisme etki eden kuvvet F(x) = 3x² (N, x metre). Cisim x = 0'dan x = 2 m'ye giderken kuvvetin yaptığı iş nedir?
 - 4 J
 - 6 J
-* 8 J
 - 12 J
+* 8 J
 - 24 J
 > W = ∫₀² 3x² dx = [x³]₀² = 8 J.
 
 ? coktan
 2 kg'lık durgun bir cisme sürtünmesiz yüzeyde 16 J net iş yapılıyor. Cismin son hızı nedir?
 - 2 m/s
-* 4 m/s
 - 8 m/s
 - 16 m/s
 - √8 m/s
+* 4 m/s
 > W = ½mv² ⇒ 16 = v² ⇒ v = 4 m/s.
 
 ? dy
@@ -168,8 +168,8 @@ Kütlesi 5 kg olan bir kutu, yatayla 37° açı yapan 50 N'luk bir kuvvetle yata
 
 ? coktan
 Yay sabiti 800 N/m olan yay 0,1 m sıkıştırılıp 0,2 kg'lık bir topu sürtünmesiz yatay yüzeyde fırlatıyor. Topun hızı nedir?
-- 2 m/s
 * √40 ≈ 6,3 m/s
+- 2 m/s
 - 20 m/s
 - 4 m/s
 - 40 m/s
@@ -187,8 +187,8 @@ F–x grafiğinde kuvvet x = 0'da 0'dan x = 4 m'de 10 N'a doğrusal artıyor, so
 ? coktan
 0,5 kg'lık bir top 20 m/s ile düşey yukarı atılıyor ve 15 m yükselebiliyor (g = 10 m/s²). Hava direncinin yaptığı iş nedir?
 - 0
-* −25 J
 - −75 J
+* −25 J
 - −100 J
 - 25 J
 > ΔK = 0 − ½ · 0,5 · 400 = −100 J. Ağırlığın işi −mgh = −75 J. W_hava = ΔK − W_ağırlık = −100 + 75 = −25 J.
@@ -196,25 +196,25 @@ F–x grafiğinde kuvvet x = 0'da 0'dan x = 4 m'de 10 N'a doğrusal artıyor, so
 ? coktan
 1200 kg'lık bir araç durgun hâlden 8 s'de 20 m/s hıza ulaşıyor (sürtünme ihmal). Motorun ortalama gücü nedir?
 - 3 kW
-* 30 kW
 - 240 kW
 - 2,4 kW
+* 30 kW
 - 60 kW
 > ΔK = ½ · 1200 · 400 = 240 000 J ⇒ P = 240 000/8 = 30 000 W.
 
 ? coktan
 Bir cisme etki eden kuvvet F = (3î + 4ĵ) N, cismin yer değiştirmesi d = (2î − ĵ) m. Kuvvetin yaptığı iş nedir?
 - 10 J
-* 2 J
 - 6 J
 - −4 J
 - 14 J
+* 2 J
 > W = F · d = 3·2 + 4·(−1) = 6 − 4 = 2 J.
 
 ? coktan
 Sürtünmeli yatay yüzeyde (μₖ = 0,25) 10 m/s ile kaymaya başlayan bir blok durana kadar ne kadar yol alır? (g = 10 m/s²)
-- 10 m
 * 20 m
+- 10 m
 - 40 m
 - 5 m
 - 25 m
@@ -223,8 +223,8 @@ Sürtünmeli yatay yüzeyde (μₖ = 0,25) 10 m/s ile kaymaya başlayan bir blok
 ? coktan
 Bir motor 500 W sabit güçle 50 kg'lık bir yükü düşey olarak sabit hızla kaldırıyor. Yükün hızı nedir? (g = 10 m/s²)
 - 10 m/s
-- 0,1 m/s
 * 1 m/s
+- 0,1 m/s
 - 5 m/s
 - 2 m/s
 > Sabit hızda F = mg = 500 N ⇒ P = Fv ⇒ v = 500/500 = 1 m/s.

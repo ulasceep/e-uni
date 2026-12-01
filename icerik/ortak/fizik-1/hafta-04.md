@@ -22,26 +22,26 @@ Kütlesi 60 kg olan bir kişinin ağırlığı nedir? (g = 10 m/s²)
 
 ? coktan
 Sabit hızla düz bir yolda giden bir arabaya etki eden net kuvvet nedir?
-* Sıfır
 - Motor kuvvetine eşit
 - Ağırlığa eşit
 - Sürtünme kuvvetine eşit
+* Sıfır
 - Hız arttıkça artar
 > Sabit hız ⇒ ivme sıfır ⇒ ΣF = 0 (Newton'un birinci yasası).
 
 ? coktan
 Newton'un üçüncü yasasına göre etki–tepki kuvvetleri için hangisi doğrudur?
 - Aynı cisme etki eder ve birbirini dengeler
-* Farklı cisimlere etki eder, eşit büyüklükte ve zıt yönlüdür
 - Tepki kuvveti her zaman daha küçüktür
 - Yalnızca temas eden cisimler arasında olur
 - Aynı yönlüdür
+* Farklı cisimlere etki eder, eşit büyüklükte ve zıt yönlüdür
 > Etki–tepki çifti farklı cisimlere etki ettiği için birbirini dengelemez.
 
 ? coktan
 2 kg kütleli bir cisme +x yönünde 10 N, −x yönünde 4 N kuvvet etki ediyor. İvmesi nedir?
-- 7 m/s², +x
 * 3 m/s², +x
+- 7 m/s², +x
 - 5 m/s², +x
 - 2 m/s², −x
 - 14 m/s², +x
@@ -60,8 +60,8 @@ Newton'un üçüncü yasasına göre etki–tepki kuvvetleri için hangisi doğr
 Serbest cisim diyagramında aşağıdakilerden hangisi çizilmez?
 - Cismin ağırlığı
 - Yüzeyin cisme uyguladığı normal kuvvet
-- İpin cisme uyguladığı gerilme
 * Cismin yüzeye uyguladığı kuvvet
+- İpin cisme uyguladığı gerilme
 - Cisme etki eden sürtünme
 > SCD'de yalnızca cisme etki eden kuvvetler çizilir; cismin başka cisimlere uyguladığı kuvvetler çizilmez.
 
@@ -85,9 +85,9 @@ Masada duran bir kitabın ağırlığı ve masanın kitaba uyguladığı normal 
 ? coktan
 70 kg'lık bir kişi, yukarı doğru 2 m/s² ivmeyle hızlanan bir asansörde tartının üzerinde duruyor. Tartı kaç N gösterir? (g = 10 m/s²)
 - 700 N
-* 840 N
 - 560 N
 - 140 N
+* 840 N
 - 980 N
 > N − mg = ma ⇒ N = 70(10 + 2) = 840 N.
 
@@ -95,15 +95,15 @@ Masada duran bir kitabın ağırlığı ve masanın kitaba uyguladığı normal 
 Aynı kişi (70 kg), aşağı doğru 3 m/s² ivmeyle hızlanan asansörde tartıda kaç N görünür? (g = 10 m/s²)
 - 700 N
 - 910 N
-* 490 N
 - 210 N
 - 0
+* 490 N
 > mg − N = ma ⇒ N = 70(10 − 3) = 490 N.
 
 ? coktan
 Sürtünmesiz yatay düzlemde iple bağlı m₁ = 2 kg ve m₂ = 3 kg kutulardan m₂'ye 20 N yatay kuvvet uygulanıyor. İpteki gerilme nedir?
-- 20 N
 * 8 N
+- 20 N
 - 12 N
 - 4 N
 - 10 N
@@ -121,8 +121,8 @@ Sürtünmesiz yatay düzlemde iple bağlı m₁ = 2 kg ve m₂ = 3 kg kutulardan
 ? coktan
 Kütlesi 4 kg olan bir cisme F₁ = 6 N (+x) ve F₂ = 8 N (+y) kuvvetleri etki ediyor. İvmenin büyüklüğü nedir?
 - 3,5 m/s²
-* 2,5 m/s²
 - 14 m/s²
+* 2,5 m/s²
 - 0,5 m/s²
 - 10 m/s²
 > |ΣF| = √(36 + 64) = 10 N ⇒ a = 10/4 = 2,5 m/s².
@@ -130,19 +130,19 @@ Kütlesi 4 kg olan bir cisme F₁ = 6 N (+x) ve F₂ = 8 N (+y) kuvvetleri etki 
 ? coktan
 Durgun hâldeki 1000 kg'lık bir araç 5 s'de 20 m/s hıza ulaşıyor. Araca etki eden ortalama net kuvvet nedir?
 - 2000 N
-* 4000 N
 - 20 000 N
 - 5000 N
+* 4000 N
 - 100 000 N
 > a = 20/5 = 4 m/s² ⇒ F = 1000 · 4 = 4000 N.
 
 ? coktan
 Masada duran 2 kg'lık kitabın üzerine aşağı doğru 10 N kuvvetle bastırılıyor. Masanın kitaba uyguladığı normal kuvvet nedir? (g = 10 m/s²)
 - 20 N
-* 30 N
 - 10 N
 - 0
 - 2 N
+* 30 N
 > Denge: N = mg + F = 20 + 10 = 30 N. Normal kuvvet her zaman mg değildir.
 
 ? coktan
@@ -169,8 +169,8 @@ Kütlesi 1200 kg olan bir asansör kabini, halat gerilmesiyle hareket ediyor (g 
 ? coktan
 Sürtünmesiz yatay düzlemde birbirine temas eden m₁ = 3 kg ve m₂ = 1 kg kutulardan m₁'e 12 N yatay kuvvet uygulanıyor. m₁'in m₂'ye uyguladığı temas kuvveti nedir?
 - 12 N
-- 9 N
 * 3 N
+- 9 N
 - 4 N
 - 6 N
 > a = 12/4 = 3 m/s². m₂'yi itecek tek kuvvet temas kuvvetidir: F₁₂ = 1 · 3 = 3 N.
@@ -178,8 +178,8 @@ Sürtünmesiz yatay düzlemde birbirine temas eden m₁ = 3 kg ve m₂ = 1 kg ku
 ? coktan
 Aynı kutular yer değiştirirse (kuvvet 1 kg'lık kutuya uygulanırsa) temas kuvveti kaç olur?
 - 3 N
-* 9 N
 - 12 N
+* 9 N
 - 4 N
 - 6 N
 > a yine 3 m/s². Şimdi temas kuvveti 3 kg'lık kutuyu iter: 3 · 3 = 9 N.
@@ -187,25 +187,25 @@ Aynı kutular yer değiştirirse (kuvvet 1 kg'lık kutuya uygulanırsa) temas ku
 ? coktan
 Tavana asılı iki ipin uçlarındaki 10 kg'lık bir cisim dengede. İplerin her biri yatayla 30° açı yapıyor. Her ipteki gerilme nedir? (g = 10 m/s²)
 - 50 N
-* 100 N
 - 57,7 N
 - 200 N
+* 100 N
 - 86,6 N
 > Düşey denge: 2T sin 30° = mg ⇒ 2T · 0,5 = 100 ⇒ T = 100 N.
 
 ? coktan
 Kütlesi 2 kg olan bir cismin hızı v(t) = 3t² î + 4t ĵ (m/s). t = 1 s'de cisme etki eden net kuvvetin büyüklüğü nedir?
 - 10 N
-* 4√13 N ≈ 14,4 N
 - 20 N
 - 12 N
 - 8 N
+* 4√13 N ≈ 14,4 N
 > a = dv/dt = 6t î + 4 ĵ ⇒ a(1) = 6î + 4ĵ, |a| = √52 = 2√13 m/s². F = m|a| = 2 · 2√13 = 4√13 ≈ 14,4 N.
 
 ? coktan
 Bir makaradan geçen ipin uçlarında 3 kg ve 5 kg kütleler asılı (Atwood makinesi, makara ve ip kütlesiz, sürtünme yok). Sistemin ivmesi nedir? (g = 10 m/s²)
-- 5 m/s²
 * 2,5 m/s²
+- 5 m/s²
 - 1,25 m/s²
 - 10 m/s²
 - 2 m/s²
@@ -223,8 +223,8 @@ Aynı Atwood makinesinde ipteki gerilme nedir? (g = 10 m/s²)
 ? coktan
 Düşey düşen 0,5 kg'lık bir topa 2 N hava direnci etki ediyor. Topun ivmesi nedir? (g = 10 m/s²)
 - 10 m/s²
-* 6 m/s²
 - 4 m/s²
+* 6 m/s²
 - 14 m/s²
 - 2 m/s²
 > mg − f = ma ⇒ 5 − 2 = 0,5a ⇒ a = 6 m/s² (aşağı).

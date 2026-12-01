@@ -5,8 +5,8 @@
 ? coktan
 İki cisim arasındaki uzaklık iki katına çıkarılırsa aralarındaki kütle çekim kuvveti nasıl değişir?
 - İki katına çıkar
-- Yarıya iner
 * Dörtte birine iner
+- Yarıya iner
 - Dört katına çıkar
 - Değişmez
 > F ∝ 1/r² ⇒ (1/2)² = 1/4.
@@ -23,9 +23,9 @@
 ? coktan
 İki cismin kütleleri iki katına çıkarılır, uzaklık aynı kalırsa çekim kuvveti kaç katına çıkar?
 - 2
-* 4
 - 8
 - 1/2
+* 4
 - 1
 > F ∝ m₁m₂ ⇒ 2 · 2 = 4 kat.
 
@@ -33,16 +33,16 @@
 Dünya yüzeyinden bir Dünya yarıçapı yükseklikte g yaklaşık kaçtır?
 - 9,8 m/s²
 - 4,9 m/s²
-* 2,45 m/s²
 - 1,63 m/s²
 - 0
+* 2,45 m/s²
 > Merkezden uzaklık 2R ⇒ g = 9,8/4 ≈ 2,45 m/s².
 
 ? coktan
 Kepler'in üçüncü yasasına göre yörünge yarıçapı 4 katına çıkan bir gezegenin periyodu kaç katına çıkar?
+* 8
 - 4
 - 16
-* 8
 - 2
 - 64
 > T² ∝ r³ ⇒ T ∝ r^(3/2) = 4^(1,5) = 8.
@@ -110,9 +110,9 @@ Bir doğru üzerinde x = 0'da 2 kg, x = 1 m'de 1 kg ve x = 3 m'de 4 kg'lık küt
 ? coktan
 Dünya yüzeyine çok yakın dairesel yörüngedeki bir uydunun hızı yaklaşık nedir?
 - 11,2 km/s
-* 7,9 km/s
 - 3,1 km/s
 - 30 km/s
+* 7,9 km/s
 - 5,6 km/s
 > v = √(GM/R) = √(gR) ≈ 7,9 km/s.
 
@@ -120,16 +120,16 @@ Dünya yüzeyine çok yakın dairesel yörüngedeki bir uydunun hızı yaklaşı
 Dairesel yörüngedeki bir uydunun yörünge yarıçapı iki katına çıkarılırsa yörünge hızı nasıl değişir?
 - İki katına çıkar
 - Yarıya iner
-* 1/√2 katına iner
 - √2 katına çıkar
 - Değişmez
+* 1/√2 katına iner
 > v = √(GM/r) ⇒ v ∝ 1/√r.
 
 ? coktan
 Yer eşzamanlı (jeostasyoner) bir uydunun Dünya merkezine uzaklığı yaklaşık nedir?
+* 4,2 × 10⁷ m
 - 6,4 × 10⁶ m
 - 1,2 × 10⁷ m
-* 4,2 × 10⁷ m
 - 3,8 × 10⁸ m
 - 3,6 × 10⁶ m
 > r = (GMT²/4π²)^(1/3), T = 86 164 s ⇒ r ≈ 4,22 × 10⁷ m.
@@ -156,8 +156,8 @@ Dairesel yörüngedeki bir uydunun toplam mekanik enerjisi kinetik enerjisi cins
 Yörünge hızı v_y ve aynı uzaklıktan kurtulma hızı v_k arasındaki ilişki nedir?
 - v_k = v_y
 - v_k = 2v_y
-* v_k = √2 v_y
 - v_y = √2 v_k
+* v_k = √2 v_y
 - v_k = v_y/2
 > v_k = √(2GM/r), v_y = √(GM/r) ⇒ oran √2.
 
@@ -211,16 +211,16 @@ Everest'in zirvesinde (h = 8848 m) g'yi hesaplayınız (g₀ = 9,80 m/s²) ve de
 ? coktan
 Dünya yüzeyinden düşey olarak v = √(gR) hızıyla fırlatılan bir cisim (hava direnci yok) yüzeyden en fazla ne kadar yükselir?
 - R/2
-* R
 - 2R
 - R/4
 - Sonsuza gider
+* R
 > ½v² − GM/R = −GM/(R + h) ve v² = GM/R ⇒ −GM/(2R) = −GM/(R + h) ⇒ h = R.
 
 ? coktan
 Yarıçapı r olan dairesel yörüngedeki m kütleli bir uydu 2r yarıçaplı yörüngeye taşınıyor. Gereken enerji nedir?
-- GMm/(2r)
 * GMm/(4r)
+- GMm/(2r)
 - GMm/r
 - 2GMm/r
 - GMm/(8r)
@@ -229,8 +229,8 @@ Yarıçapı r olan dairesel yörüngedeki m kütleli bir uydu 2r yarıçaplı y�
 ? coktan
 Yoğunluğu Dünya'nınkiyle aynı, yarıçapı iki katı olan bir gezegenin yüzeyindeki g, Dünya'dakinin kaç katıdır?
 - 1/2
-- 1
 * 2
+- 1
 - 4
 - 8
 > g = GM/R² ve M = ρ(4/3)πR³ ⇒ g ∝ ρR ⇒ 2 kat.
@@ -238,8 +238,8 @@ Yoğunluğu Dünya'nınkiyle aynı, yarıçapı iki katı olan bir gezegenin yü
 ? coktan
 Kütlesi Dünya'nınkiyle aynı, yarıçapı yarısı olan bir gezegenin kurtulma hızı Dünya'nınkinin kaç katıdır?
 - 2
-* √2
 - 1/√2
+* √2
 - 4
 - 1
 > v_k ∝ √(M/R) ⇒ √2 kat.
@@ -248,18 +248,18 @@ Kütlesi Dünya'nınkiyle aynı, yarıçapı yarısı olan bir gezegenin kurtulm
 Mars'ın Güneş'e ortalama uzaklığı 1,52 AU ise Mars yılı yaklaşık kaç Dünya yılıdır?
 - 1,23
 - 1,52
-* 1,87
 - 2,31
+* 1,87
 - 3,51
 > T = r^(3/2) = 1,52^1,5 ≈ 1,87 yıl.
 
 ? coktan
 Homojen kabul edilen Dünya'nın içinde, merkezden R/2 uzaklıkta g ne kadardır?
 - g₀/4
-* g₀/2
 - g₀
 - 2g₀
 - 0
+* g₀/2
 > İçeride g(r) = g₀ r/R ⇒ g₀/2.
 
 ? dy

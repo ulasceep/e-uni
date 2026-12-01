@@ -6,15 +6,15 @@
 Hava direnci yoksa eğik atılan bir cismin yatay hız bileşeni için ne söylenebilir?
 - Sürekli artar
 - Sürekli azalır
-* Sabit kalır
 - Tepe noktasında sıfırdır
 - Önce azalır sonra artar
+* Sabit kalır
 > Yatay yönde kuvvet (ivme) yoktur; vₓ = v₀ cos θ sabittir.
 
 ? coktan
 Eğik atılan bir cismin tepe noktasındaki ivmesi nedir?
-- Sıfır
 * g, aşağı doğru
+- Sıfır
 - g, yukarı doğru
 - g cos θ
 - Yatay yönde g
@@ -32,8 +32,8 @@ Aynı seviyeye düşen eğik atışta en büyük menzil hangi atış açısında
 ? coktan
 Yarıçapı 50 m olan virajı 20 m/s sabit süratle dönen bir aracın merkezcil ivmesi nedir?
 - 2,5 m/s²
-* 8 m/s²
 - 0,4 m/s²
+* 8 m/s²
 - 40 m/s²
 - 1000 m/s²
 > a_m = v²/r = 400/50 = 8 m/s².
@@ -42,25 +42,25 @@ Yarıçapı 50 m olan virajı 20 m/s sabit süratle dönen bir aracın merkezcil
 Düzgün dairesel harekette merkezcil ivmenin yönü nedir?
 - Hız yönünde
 - Hıza zıt yönde
-* Çemberin merkezine doğru
 - Merkezden dışarı doğru
+* Çemberin merkezine doğru
 - Ekseni boyunca
 > Hızın yönündeki değişim merkeze doğru bir ivme gerektirir.
 
 ? coktan
 80 m yükseklikten yatay olarak atılan bir cisim kaç saniyede yere düşer? (g = 10 m/s²)
 - 2 s
-* 4 s
 - 8 s
 - 16 s
 - Atış hızına bağlıdır
+* 4 s
 > Düşey ilk hız 0: 80 = ½ · 10 · t² ⇒ t = 4 s. Yatay hız süreyi etkilemez.
 
 ? coktan
 r(t) = 2t² î + 3t ĵ (m, s) konum vektörüyle hareket eden cismin t = 1 s'deki sürati nedir?
+* 5 m/s
 - 3 m/s
 - 4 m/s
-* 5 m/s
 - 7 m/s
 - 2 m/s
 > v = 4t î + 3 ĵ ⇒ t = 1'de 4î + 3ĵ ⇒ |v| = 5 m/s.
@@ -94,8 +94,8 @@ Aynı yükseklikten aynı anda biri yatay atılan, diğeri serbest bırakılan i
 ? coktan
 Aynı cismin (20 m/s, 30°, g = 10 m/s²) menzili yaklaşık kaçtır?
 - 20 m
-* 34,6 m
 - 40 m
+* 34,6 m
 - 17,3 m
 - 69,3 m
 > R = v₀² sin 2θ / g = 400 · sin 60° / 10 = 20√3 ≈ 34,6 m.
@@ -103,34 +103,34 @@ Aynı cismin (20 m/s, 30°, g = 10 m/s²) menzili yaklaşık kaçtır?
 ? coktan
 80 m yükseklikten 15 m/s ile yatay atılan cisim, atıldığı noktadan yatay olarak ne kadar uzağa düşer? (g = 10 m/s²)
 - 30 m
-* 60 m
 - 80 m
 - 120 m
+* 60 m
 - 45 m
 > t = 4 s ⇒ x = 15 · 4 = 60 m.
 
 ? coktan
 Yarıçapı 2 m olan bir çemberde dakikada 30 tur atan bir cismin periyodu ve sürati nedir?
-* T = 2 s, v = 2π m/s
 - T = 0,5 s, v = 8π m/s
 - T = 2 s, v = π m/s
 - T = 30 s, v = 0,4π m/s
 - T = 1 s, v = 4π m/s
+* T = 2 s, v = 2π m/s
 > 30 tur/60 s ⇒ T = 2 s. v = 2πr/T = 4π/2 = 2π m/s ≈ 6,28 m/s.
 
 ? coktan
 Bir nehir 3 m/s ile akıyor. Suya göre 4 m/s hızla akıntıya dik yönelen teknenin yere göre sürati nedir?
+* 5 m/s
 - 1 m/s
 - 7 m/s
-* 5 m/s
 - 3,5 m/s
 - 12 m/s
 > Dik vektörler: √(4² + 3²) = 5 m/s.
 
 ? coktan
 Aynı nehir 80 m genişliğindeyse tekne karşıya kaç saniyede geçer ve akıntı yönünde ne kadar sürüklenir?
-* 20 s, 60 m
 - 16 s, 48 m
+* 20 s, 60 m
 - 20 s, 80 m
 - 26,7 s, 80 m
 - 16 s, 60 m
@@ -139,8 +139,8 @@ Aynı nehir 80 m genişliğindeyse tekne karşıya kaç saniyede geçer ve akın
 ? coktan
 Bir cisim 50 m/s hızla yatayla 53° açıyla atılıyor (sin 53° = 0,8, cos 53° = 0,6, g = 10 m/s²). Havada kalma süresi nedir?
 - 4 s
-* 8 s
 - 6 s
+* 8 s
 - 10 s
 - 5 s
 > v₀ᵧ = 50 · 0,8 = 40 m/s ⇒ T = 2 · 40 / 10 = 8 s.
@@ -149,8 +149,8 @@ Bir cisim 50 m/s hızla yatayla 53° açıyla atılıyor (sin 53° = 0,8, cos 53
 Düzgün dairesel harekette sürat iki katına çıkarılırsa (yarıçap aynı) merkezcil ivme nasıl değişir?
 - Değişmez
 - 2 katına çıkar
-* 4 katına çıkar
 - Yarıya iner
+* 4 katına çıkar
 - √2 katına çıkar
 > a_m = v²/r ⇒ v iki kat ⇒ a_m dört kat.
 
@@ -169,16 +169,16 @@ Yerden 30 m/s hızla ve yatayla 53° açıyla atılan bir topun (sin 53° = 0,8,
 ? coktan
 Yüksekliği 45 m olan bir uçurumdan 20 m/s ile yatay atılan cismin yere çarpma hızının büyüklüğü nedir? (g = 10 m/s²)
 - 30 m/s
-* √1300 m/s ≈ 36 m/s
 - 50 m/s
 - 20 m/s
 - 25 m/s
+* √1300 m/s ≈ 36 m/s
 > t = √(2·45/10) = 3 s ⇒ vᵧ = 30 m/s, vₓ = 20 m/s ⇒ v = √(400 + 900) = √1300 ≈ 36,1 m/s.
 
 ? coktan
 Bir cismin menzili maksimum yüksekliğinin 4 katı ise atış açısı nedir? (aynı seviye)
-- 30°
 * 45°
+- 30°
 - 60°
 - 37°
 - 53°
@@ -204,27 +204,27 @@ Sürati 10 m/s'den sabit hızla arttırılan bir araç yarıçapı 25 m olan bir
 
 ? coktan
 Rüzgârsız havada yağmur damlaları düşey olarak 8 m/s ile düşüyor. 6 m/s hızla giden bir araçtaki yolcu damlaları nasıl görür?
-* 10 m/s hızla, düşeyle tan⁻¹(3/4) ≈ 37° açı yaparak arkaya doğru eğik düşüyor
 - 8 m/s hızla düşey düşüyor
 - 14 m/s hızla öne doğru eğik düşüyor
 - 2 m/s hızla düşüyor
+* 10 m/s hızla, düşeyle tan⁻¹(3/4) ≈ 37° açı yaparak arkaya doğru eğik düşüyor
 - 10 m/s hızla öne doğru eğik düşüyor
 > v_damla/araç = v_damla − v_araç = (−6 î − 8 ĵ). Büyüklük 10 m/s; yolcuya göre geriye doğru eğik, düşeyle tan⁻¹(6/8) ≈ 37°.
 
 ? coktan
 Akıntı hızı 3 m/s olan nehirde, suya göre hızı 5 m/s olan bir tekne karşı kıyıda tam karşıdaki noktaya varmak istiyor. Tekne akıntıya karşı nasıl yönelmeli ve nehri hangi hızla geçer?
-* Kıyıya dik doğrultuyla 37° açı yaparak akıntıya karşı yönelmeli; geçiş hızı 4 m/s
 - Dik yönelmeli; geçiş hızı 5 m/s
 - 53° akıntıya karşı; geçiş hızı 3 m/s
 - 37° akıntı yönünde; geçiş hızı 4 m/s
 - Bu mümkün değildir
+* Kıyıya dik doğrultuyla 37° açı yaparak akıntıya karşı yönelmeli; geçiş hızı 4 m/s
 > Akıntıyı sıfırlamak için teknenin akıntıya karşı bileşeni 3 m/s olmalı: sin α = 3/5 ⇒ α ≈ 37°. Dik bileşen √(25 − 9) = 4 m/s.
 
 ? coktan
 Konumu r(t) = (3 cos 2t) î + (3 sin 2t) ĵ (m, s) olan bir cismin merkezcil ivmesinin büyüklüğü nedir?
+* 12 m/s²
 - 3 m/s²
 - 6 m/s²
-* 12 m/s²
 - 18 m/s²
 - 2 m/s²
 > Yarıçap 3 m, ω = 2 rad/s çember hareketi. a = ω²r = 4 · 3 = 12 m/s². (İkinci türev: a = −4r ⇒ |a| = 12.)

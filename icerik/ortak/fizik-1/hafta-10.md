@@ -5,16 +5,16 @@
 ? coktan
 Menteşeden 0,8 m uzaktaki kapı koluna kapıya dik 50 N kuvvet uygulanıyor. Torkun büyüklüğü nedir?
 - 62,5 N·m
-* 40 N·m
 - 50 N·m
 - 0,016 N·m
 - 400 N·m
+* 40 N·m
 > τ = rF = 0,8 · 50 = 40 N·m.
 
 ? coktan
 Aynı kuvvet (50 N) kapıyla 30° açı yapacak şekilde uygulanırsa tork nedir?
-- 40 N·m
 * 20 N·m
+- 40 N·m
 - 34,6 N·m
 - 0
 - 80 N·m
@@ -32,34 +32,34 @@ Dönme için Newton'un ikinci yasası hangisidir?
 ? coktan
 Eylemsizlik momenti 0,5 kg·m² olan bir diske 2 N·m net tork uygulanıyor. Açısal ivme nedir?
 - 1 rad/s²
-* 4 rad/s²
 - 0,25 rad/s²
+* 4 rad/s²
 - 2 rad/s²
 - 10 rad/s²
 > α = τ/I = 2/0,5 = 4 rad/s².
 
 ? coktan
 Kaymadan yuvarlanan bir tekerleğin zemine değen noktasının anlık hızı nedir?
-* Sıfır
 - v
 - 2v
 - v/2
+* Sıfır
 - Rω/2
 > Temas noktası, dönmeden gelen −Rω ve ötelemeden gelen +v hızlarının toplamıdır: v − Rω = 0.
 
 ? coktan
 Bir kuvvetin tork üretmemesi için hangisi yeterlidir?
 - Kuvvetin büyük olması
-* Kuvvetin etki çizgisinin dönme ekseninden geçmesi
 - Kuvvetin yatay olması
 - Kuvvetin cismin kütle merkezine uzak olması
 - Kuvvetin sabit olması
+* Kuvvetin etki çizgisinin dönme ekseninden geçmesi
 > Moment kolu sıfırsa (etki çizgisi eksenden geçerse) tork sıfırdır.
 
 ? coktan
 Torkun SI birimi aşağıdakilerden hangisidir?
-- N/m
 * N·m
+- N/m
 - J/s
 - kg·m²
 - rad/s²
@@ -119,34 +119,34 @@ Kütlesi 2 kg olan dolu disk makaraya sarılı ipin ucunda 1 kg kütle asılı. 
 ? coktan
 Aynı sistemde ipteki gerilme nedir?
 - 10 N
-* 5 N
 - 2,5 N
+* 5 N
 - 1 N
 - 7,5 N
 > mg − T = ma ⇒ T = 10 − 5 = 5 N (ya da T = ½Ma = 5 N).
 
 ? coktan
 Aynı yükseklikten kaymadan yuvarlanarak inen dolu küre, dolu silindir ve halkadan hangisi tabana önce ulaşır?
-* Dolu küre
 - Dolu silindir
 - Halka
 - Hepsi aynı anda
+* Dolu küre
 - Kütlesi büyük olan
 > v = √(2gh/(1 + c)); c en küçük olan (küre, 2/5) en hızlıdır.
 
 ? coktan
 1,8 m yüksekliğindeki bir eğik düzlemden kaymadan yuvarlanan dolu silindirin tabandaki hızı nedir? (g = 10 m/s²)
 - 6 m/s
-* √24 ≈ 4,9 m/s
 - √36 = 6 m/s
 - √18 ≈ 4,2 m/s
 - √12 ≈ 3,5 m/s
+* √24 ≈ 4,9 m/s
 > v = √(4gh/3) = √(4 · 10 · 1,8/3) = √24.
 
 ? coktan
 Bir çarkın üzerine 4 N·m sabit tork 5 tur boyunca uygulanıyor. Torkun yaptığı iş nedir?
-- 20 J
 * 40π ≈ 126 J
+- 20 J
 - 4 J
 - 20π ≈ 63 J
 - 10π J
@@ -206,34 +206,34 @@ Bir yo-yo (dolu disk kabul edilsin, kütle 0,2 kg, yarıçap 0,02 m) ipi tavana 
 ? coktan
 Kütlesi M ve yarıçapı R olan bir halka eğik düzlemden kaymadan yuvarlanıyor (eğim θ). İvmesi nedir?
 - g sin θ
-* (g sin θ)/2
 - (2/3)g sin θ
+* (g sin θ)/2
 - (5/7)g sin θ
 - (g sin θ)/3
 > a = g sin θ/(1 + c), halka için c = 1 ⇒ a = g sin θ/2.
 
 ? coktan
 Kaymadan yuvarlanan dolu bir küre için gerekli en küçük statik sürtünme katsayısı eğim açısı θ cinsinden nedir?
-* (2/7) tan θ
 - tan θ
 - (2/5) tan θ
 - (1/3) tan θ
+* (2/7) tan θ
 - (5/7) tan θ
 > a = (5/7)g sin θ; f = Mg sin θ − Ma = (2/7)Mg sin θ ≤ μₛMg cos θ ⇒ μₛ ≥ (2/7) tan θ.
 
 ? coktan
 Bir motor 1500 rpm'de 40 N·m tork üretiyor. Gücü yaklaşık nedir?
 - 60 kW
-* 6,3 kW
 - 1,2 kW
 - 60 W
 - 630 W
+* 6,3 kW
 > ω = 1500 · 2π/60 = 50π rad/s ⇒ P = 40 · 50π ≈ 6283 W.
 
 ? coktan
 Kütlesi 1 kg, yarıçapı 0,5 m olan bir halkaya kenarından teğet 2 N kuvvet uygulanarak sabit eksen etrafında döndürülüyor. 3 s sonra (durgun başlangıç) kinetik enerjisi nedir?
-- 9 J
 * 18 J
+- 9 J
 - 36 J
 - 4,5 J
 - 72 J
@@ -250,9 +250,9 @@ Kütlesiz kabul edilen bir makaradan geçen iple masadaki 3 kg'lık blok (sürt�
 
 ? coktan
 Bir çubuk ortasından geçen sabit eksen etrafında dönebiliyor. Çubuğun uçlarına zıt yönde, çubuğa dik F büyüklüğünde iki kuvvet uygulanıyor (kuvvet çifti). Net kuvvet ve net tork için hangisi doğrudur? (L çubuk boyu)
-* Net kuvvet sıfır, net tork F·L
 - Net kuvvet 2F, net tork sıfır
 - Net kuvvet sıfır, net tork sıfır
+* Net kuvvet sıfır, net tork F·L
 - Net kuvvet 2F, net tork F·L
 - Net kuvvet sıfır, net tork F·L/2
 > Zıt kuvvetler birbirini götürür; torklar aynı yönde toplanır: 2 · F · (L/2) = FL.

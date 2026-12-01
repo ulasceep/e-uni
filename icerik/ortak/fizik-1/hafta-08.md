@@ -5,8 +5,8 @@
 ? coktan
 Kütlesi 1000 kg olan bir araç 20 m/s hızla gidiyor. Momentumu nedir?
 - 50 kg·m/s
-- 2000 kg·m/s
 * 20 000 kg·m/s
+- 2000 kg·m/s
 - 200 000 kg·m/s
 - 10 000 kg·m/s
 > p = mv = 1000 · 20 = 20 000 kg·m/s.
@@ -14,8 +14,8 @@ Kütlesi 1000 kg olan bir araç 20 m/s hızla gidiyor. Momentumu nedir?
 ? coktan
 İtme (impuls) neye eşittir?
 - Kinetik enerjideki değişime
-* Momentumdaki değişime
 - Kuvvetin yaptığı işe
+* Momentumdaki değişime
 - Kuvvet × yer değiştirmeye
 - Gücün zamanla çarpımına
 > I = F Δt = Δp.
@@ -23,25 +23,25 @@ Kütlesi 1000 kg olan bir araç 20 m/s hızla gidiyor. Momentumu nedir?
 ? coktan
 Momentumun korunması için hangi koşul gereklidir?
 - Kinetik enerjinin korunması
-* Sisteme etki eden net dış kuvvetin sıfır olması
 - Cisimlerin aynı kütlede olması
 - Çarpışmanın esnek olması
+* Sisteme etki eden net dış kuvvetin sıfır olması
 - Sürtünmenin olmaması
 > Net dış kuvvet sıfırsa toplam momentum sabittir; çarpışma türü önemli değildir.
 
 ? coktan
 2 kg'lık bir cisim 6 m/s ile duran 1 kg'lık cisme çarpıp yapışıyor. Ortak hızları nedir?
 - 2 m/s
-* 4 m/s
 - 6 m/s
 - 3 m/s
 - 12 m/s
+* 4 m/s
 > 2 · 6 = 3V ⇒ V = 4 m/s.
 
 ? coktan
 Eşit kütleli iki bilardo topundan biri durgun diğerine kafa kafaya esnek çarpıyor. Çarpışmadan sonra ne olur?
-- İkisi de durur
 * Çarpan durur, duran top çarpanın hızıyla hareket eder
+- İkisi de durur
 - İkisi birlikte yarı hızla hareket eder
 - Çarpan geri döner
 - Duran top iki kat hızla fırlar
@@ -59,8 +59,8 @@ Eşit kütleli iki bilardo topundan biri durgun diğerine kafa kafaya esnek çar
 ? coktan
 x = 0'da 2 kg ve x = 3 m'de 4 kg kütle varsa kütle merkezi nerededir?
 - 1 m
-* 2 m
 - 1,5 m
+* 2 m
 - 2,5 m
 - 3 m
 > x_km = (2 · 0 + 4 · 3)/6 = 2 m.
@@ -111,24 +111,24 @@ Momentumu 12 kg·m/s ve kütlesi 3 kg olan bir cismin hızını ve kinetik enerj
 0,2 kg'lık bir top 10 m/s ile duvara çarpıp 8 m/s ile geri dönüyor; temas süresi 0,02 s. Ortalama kuvvetin büyüklüğü nedir?
 - 20 N
 - 100 N
-* 180 N
 - 360 N
+* 180 N
 - 18 N
 > Δp = 0,2(−8 − 10) = −3,6 ⇒ |F| = 3,6/0,02 = 180 N.
 
 ? coktan
 m₁ = 2 kg (6 m/s) durgun m₂ = 4 kg'a esnek olarak kafa kafaya çarpıyor. Çarpışmadan sonra m₁'in hızı nedir?
 - 0
-* −2 m/s
 - 2 m/s
 - 4 m/s
 - −4 m/s
+* −2 m/s
 > v₁′ = (m₁ − m₂)/(m₁ + m₂) · v₁ = (−2/6) · 6 = −2 m/s (geri döner).
 
 ? coktan
 Aynı çarpışmada m₂'nin son hızı nedir?
-- 2 m/s
 * 4 m/s
+- 2 m/s
 - 6 m/s
 - 3 m/s
 - 8 m/s
@@ -155,9 +155,9 @@ F–t grafiğinde kuvvet 0'dan 0,1 s'de 200 N'a doğrusal artıp 0,2 s'de tekrar
 ? coktan
 1000 kg'lık bir araç doğuya 20 m/s, 2000 kg'lık bir kamyon kuzeye 10 m/s ile gidiyor; kavşakta çarpışıp birleşiyorlar. Ortak hızın büyüklüğü nedir?
 - 10 m/s
-* yaklaşık 9,4 m/s
 - 15 m/s
 - 6,7 m/s
+* yaklaşık 9,4 m/s
 - 30 m/s
 > Pₓ = 20 000, Pᵧ = 20 000 ⇒ |P| = 20 000√2 ≈ 28 284 ⇒ V = 28 284/3000 ≈ 9,4 m/s (45°).
 
@@ -205,18 +205,18 @@ Durgun bir mermi patlayarak üç parçaya ayrılıyor: 1 kg'lık parça +x yön�
 
 ? coktan
 Kütlesi m olan bir top v hızıyla, kütlesi 3m olan durgun bir topa kafa kafaya esnek çarpıyor. Topların çarpışmadan sonraki hızları nedir?
-* Birinci −v/2, ikinci v/2
 - Birinci 0, ikinci v/3
 - Birinci v/2, ikinci v/2
 - Birinci −v, ikinci 0
 - Birinci −v/4, ikinci v/4
+* Birinci −v/2, ikinci v/2
 > v₁′ = (m − 3m)/(4m) v = −v/2; v₂′ = 2m/(4m) v = v/2.
 
 ? coktan
 Eşit kütleli iki top iki boyutta esnek çarpışıyor; biri başta durgun. Çarpışmadan sonra topların hız vektörleri arasındaki açı nedir (ikisi de hareket ediyorsa)?
+* 90°
 - 0°
 - 45°
-* 90°
 - 180°
 - 60°
 > Momentum: v = v₁′ + v₂′; enerji: v² = v₁′² + v₂′² ⇒ v₁′ · v₂′ = 0 ⇒ diktir.
@@ -224,8 +224,8 @@ Eşit kütleli iki top iki boyutta esnek çarpışıyor; biri başta durgun. Ça
 ? coktan
 Bir top 10 m/s ile ağır bir duvara esnek çarpıyor; duvar 2 m/s ile topa doğru hareket ediyor (duvarın kütlesi çok büyük). Topun geri dönüş hızı nedir?
 - 10 m/s
-- 12 m/s
 * 14 m/s
+- 12 m/s
 - 8 m/s
 - 20 m/s
 > Duvarın sisteminde top 12 m/s ile yaklaşıp 12 m/s ile uzaklaşır; yere göre 12 + 2 = 14 m/s.
@@ -233,8 +233,8 @@ Bir top 10 m/s ile ağır bir duvara esnek çarpıyor; duvar 2 m/s ile topa doğ
 ? coktan
 Sürtünmesiz yüzeydeki 4 kg'lık bloğa 0,1 s boyunca F(t) = 2000t (N) kuvveti uygulanıyor (blok başta durgun). Son hızı nedir?
 - 1,25 m/s
-* 2,5 m/s
 - 5 m/s
+* 2,5 m/s
 - 10 m/s
 - 0,25 m/s
 > I = ∫₀^0,1 2000t dt = 1000 · 0,01 = 10 N·s ⇒ v = 10/4 = 2,5 m/s.
@@ -242,19 +242,19 @@ Sürtünmesiz yüzeydeki 4 kg'lık bloğa 0,1 s boyunca F(t) = 2000t (N) kuvveti
 ? coktan
 Bir granat havada 10 m/s ile yatay giderken eşit kütleli iki parçaya ayrılıyor; bir parça hemen durgun düşüyor (yatay hızı 0). Diğer parçanın yatay hızı nedir?
 - 10 m/s
-* 20 m/s
 - 5 m/s
 - 0
+* 20 m/s
 - 15 m/s
 > 2m · 10 = m · 0 + m · v ⇒ v = 20 m/s.
 
 ? coktan
 Tam esnek olmayan bir çarpışmada m kütleli cisim v ile durgun M kütleli cisme çarpıyor. Kaybolan kinetik enerjinin ilk kinetik enerjiye oranı nedir?
 - m/(m + M)
-* M/(m + M)
 - M/m
 - 1/2
 - (M − m)/(m + M)
+* M/(m + M)
 > V = mv/(m + M). K_son/K_ilk = m/(m + M) ⇒ kayıp oranı 1 − m/(m + M) = M/(m + M).
 
 ? dy

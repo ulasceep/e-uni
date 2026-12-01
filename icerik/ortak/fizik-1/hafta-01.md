@@ -4,10 +4,10 @@
 
 ? coktan
 Aşağıdakilerden hangisi SI sisteminde temel büyüklüklerden biri DEĞİLDİR?
+* Kuvvet
 - Uzunluk
 - Kütle
 - Zaman
-* Kuvvet
 - Sıcaklık
 > Kuvvet türetilmiş bir büyüklüktür: 1 N = 1 kg·m/s². Uzunluk, kütle, zaman ve sıcaklık temel büyüklüklerdir.
 
@@ -23,8 +23,8 @@ Aşağıdakilerden hangisi SI sisteminde temel büyüklüklerden biri DEĞİLDİ
 ? coktan
 1 N (newton) aşağıdakilerden hangisine eşittir?
 - 1 kg·m/s
-* 1 kg·m/s²
 - 1 kg·m²/s²
+* 1 kg·m/s²
 - 1 kg/s²
 - 1 g·cm/s²
 > Newton'un ikinci yasası F = ma ⇒ kg · m/s².
@@ -32,9 +32,9 @@ Aşağıdakilerden hangisi SI sisteminde temel büyüklüklerden biri DEĞİLDİ
 ? coktan
 A = 3î + 4ĵ vektörünün büyüklüğü nedir?
 - 7
-* 5
 - 1
 - 25
+* 5
 - 12
 > |A| = √(3² + 4²) = √25 = 5.
 
@@ -42,15 +42,15 @@ A = 3î + 4ĵ vektörünün büyüklüğü nedir?
 Aşağıdakilerden hangisi vektörel bir büyüklüktür?
 - Kütle
 - Enerji
-* İvme
 - Zaman
 - Sürat
+* İvme
 > İvmenin hem büyüklüğü hem yönü vardır. Sürat (hızın büyüklüğü) skalerdir.
 
 ? coktan
 5 mm kaç metredir?
-- 5 × 10⁻²
 * 5 × 10⁻³
+- 5 × 10⁻²
 - 5 × 10⁻⁶
 - 5 × 10³
 - 0,5
@@ -85,8 +85,8 @@ A · B = 0 ise A ve B vektörleri birbirine diktir (ikisi de sıfırdan farklıy
 ? coktan
 A = 3î + 4ĵ ve B = î − 2ĵ ise |A + B| nedir?
 - 5
-* √20
 - √26
+* √20
 - 6
 - √10
 > A + B = 4î + 2ĵ ⇒ |A + B| = √(16 + 4) = √20 ≈ 4,47.
@@ -94,25 +94,25 @@ A = 3î + 4ĵ ve B = î − 2ĵ ise |A + B| nedir?
 ? coktan
 A = 2î + 3ĵ ve B = 4î − ĵ vektörlerinin skaler çarpımı A · B kaçtır?
 - 11
-* 5
 - 8
 - −3
+* 5
 - 14
 > A · B = 2·4 + 3·(−1) = 8 − 3 = 5.
 
 ? coktan
 Büyüklüğü 10 N olan ve +x ekseniyle 30° açı yapan bir kuvvetin bileşenleri nedir?
 - Fₓ = 5 N, Fᵧ = 8,66 N
-* Fₓ = 8,66 N, Fᵧ = 5 N
 - Fₓ = 10 N, Fᵧ = 0
 - Fₓ = 5 N, Fᵧ = 5 N
 - Fₓ = 7,07 N, Fᵧ = 7,07 N
+* Fₓ = 8,66 N, Fᵧ = 5 N
 > Fₓ = 10 cos 30° = 10 · (√3/2) ≈ 8,66 N, Fᵧ = 10 sin 30° = 5 N.
 
 ? coktan
 1 L kaç m³'tür?
-- 10⁻²
 * 10⁻³
+- 10⁻²
 - 10⁻⁶
 - 10³
 - 1
@@ -121,8 +121,8 @@ Büyüklüğü 10 N olan ve +x ekseniyle 30° açı yapan bir kuvvetin bileşenl
 ? coktan
 î × ĵ çapraz çarpımının sonucu nedir?
 - 0
-- 1
 * k̂
+- 1
 - −k̂
 - î + ĵ
 > Döngüsel sıra (î → ĵ → k̂) pozitiftir: î × ĵ = k̂.
@@ -130,8 +130,8 @@ Büyüklüğü 10 N olan ve +x ekseniyle 30° açı yapan bir kuvvetin bileşenl
 ? coktan
 Enerjinin boyutu aşağıdakilerden hangisidir?
 - [M][L][T]⁻²
-* [M][L]²[T]⁻²
 - [M][L]²[T]⁻¹
+* [M][L]²[T]⁻²
 - [M][L][T]⁻¹
 - [L]²[T]⁻²
 > Kinetik enerji ½mv² ⇒ [M][L/T]² = [M][L]²[T]⁻².
@@ -150,8 +150,8 @@ A = 3î − 2ĵ vektörünün +x ekseniyle yaptığı açı hangi çeyrektedir?
 - I. çeyrek
 - II. çeyrek
 - III. çeyrek
-* IV. çeyrek
 - y ekseni üzerinde
+* IV. çeyrek
 > Aₓ > 0 ve Aᵧ < 0 ⇒ vektör IV. çeyrektedir; θ = arctan(−2/3) ≈ −33,7°.
 
 ? dy
@@ -168,8 +168,8 @@ A = 4î + 3ĵ ve B = −2î + 5ĵ vektörleri veriliyor. (a) A + B ve A − B ve
 
 ? coktan
 A = 2î + 3ĵ ve B = î + 4ĵ ise A × B nedir?
-- 11k̂
 * 5k̂
+- 11k̂
 - −5k̂
 - 2î + 12ĵ
 - 14
@@ -186,9 +186,9 @@ Bir sarkacın periyodu T'nin ip uzunluğu L ve yer çekimi ivmesi g'ye T = k L�
 
 ? coktan
 x = A t³ + B t ifadesinde x metre, t saniye ise A ve B'nin birimleri nedir?
-* A: m/s³, B: m/s
 - A: m/s², B: m/s
 - A: m·s³, B: m·s
+* A: m/s³, B: m/s
 - A: m/s³, B: m/s²
 - A: s³/m, B: s/m
 > Her terim metre olmalı: A t³ ⇒ A = m/s³; B t ⇒ B = m/s.
@@ -197,8 +197,8 @@ x = A t³ + B t ifadesinde x metre, t saniye ise A ve B'nin birimleri nedir?
 A = î + 2ĵ − k̂ ve B = 2î − ĵ + 3k̂ vektörleri arasındaki açı için aşağıdakilerden hangisi doğrudur?
 - 0°'dir
 - 90°'dir
-* 90°'den büyüktür
 - 45°'dir
+* 90°'den büyüktür
 - 180°'dir
 > A · B = 2 − 2 − 3 = −3 < 0 ⇒ cos θ < 0 ⇒ θ > 90°. (|A| = √6, |B| = √14, cos θ = −3/√84 ≈ −0,33, θ ≈ 109°.)
 
@@ -207,8 +207,8 @@ Büyüklükleri 6 ve 8 birim olan iki vektörün bileşkesinin büyüklüğü a�
 - 2
 - 10
 - 14
-* 15
 - 7
+* 15
 > Bileşke |A − B| ile A + B arasında olmalıdır: 2 ≤ R ≤ 14. 15 bu aralığın dışındadır.
 
 ? coktan
@@ -223,8 +223,8 @@ A = 3î + 4ĵ vektörüne dik olan ve büyüklüğü 10 olan vektörlerden biri 
 ? coktan
 A = î + ĵ ve B = î − ĵ vektörlerinin oluşturduğu paralelkenarın alanı nedir?
 - 0
-- 1
 * 2
+- 1
 - √2
 - 4
 > Alan = |A × B| = |1·(−1) − 1·1| = |−2| = 2.

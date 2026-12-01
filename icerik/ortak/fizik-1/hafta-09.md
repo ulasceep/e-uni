@@ -4,8 +4,8 @@
 
 ? coktan
 Bir tam tur kaç radyandır?
-- π
 * 2π
+- π
 - 360
 - π/2
 - 1
@@ -14,8 +14,8 @@ Bir tam tur kaç radyandır?
 ? coktan
 Dakikada 60 devir yapan bir tekerleğin açısal hızı nedir?
 - 60 rad/s
-- 1 rad/s
 * 2π rad/s
+- 1 rad/s
 - π rad/s
 - 120π rad/s
 > 60 rpm = 1 tur/s ⇒ ω = 2π · 1 = 2π rad/s.
@@ -23,8 +23,8 @@ Dakikada 60 devir yapan bir tekerleğin açısal hızı nedir?
 ? coktan
 Yarıçapı 0,5 m olan bir tekerlek 8 rad/s açısal hızla dönüyor. Kenarındaki bir noktanın teğetsel hızı nedir?
 - 16 m/s
-* 4 m/s
 - 8 m/s
+* 4 m/s
 - 0,0625 m/s
 - 2 m/s
 > v = rω = 0,5 · 8 = 4 m/s.
@@ -32,35 +32,35 @@ Yarıçapı 0,5 m olan bir tekerlek 8 rad/s açısal hızla dönüyor. Kenarınd
 ? coktan
 Durgun hâlden 2 rad/s² sabit açısal ivmeyle dönmeye başlayan bir çarkın 5 s sonraki açısal hızı nedir?
 - 2,5 rad/s
-* 10 rad/s
 - 25 rad/s
 - 7 rad/s
+* 10 rad/s
 - 50 rad/s
 > ω = αt = 2 · 5 = 10 rad/s.
 
 ? coktan
 Dolu bir diskin merkezinden geçen simetri eksenine göre eylemsizlik momenti nedir?
 - MR²
-* ½MR²
 - (2/5)MR²
 - (1/3)MR²
 - 2MR²
+* ½MR²
 > Dolu disk/silindir için I = ½MR².
 
 ? coktan
 Eylemsizlik momenti aşağıdakilerden hangisine bağlı DEĞİLDİR?
+* Cismin açısal hızına
 - Cismin kütlesine
 - Kütlenin eksene göre dağılımına
 - Dönme ekseninin konumuna
-* Cismin açısal hızına
 - Cismin şekline
 > I = Σmr² yalnızca kütleye ve geometriye bağlıdır; açısal hızdan bağımsızdır.
 
 ? coktan
 I = 0,2 kg·m² ve ω = 10 rad/s olan bir cismin dönme kinetik enerjisi nedir?
 - 1 J
-- 2 J
 * 10 J
+- 2 J
 - 20 J
 - 100 J
 > K = ½Iω² = ½ · 0,2 · 100 = 10 J.
@@ -105,8 +105,8 @@ Kütlesi 4 kg ve yarıçapı 0,5 m olan dolu bir disk 20 rad/s ile dönüyor. Ey
 ? coktan
 600 rpm ile dönen bir disk 10 s'de düzgün yavaşlayarak duruyor. Bu sürede kaç tur atar?
 - 100 tur
-* 50 tur
 - 60 tur
+* 50 tur
 - 10 tur
 - 314 tur
 > ω₀ = 20π rad/s. θ = ½(ω₀ + 0)t = 100π rad = 50 tur.
@@ -114,25 +114,25 @@ Kütlesi 4 kg ve yarıçapı 0,5 m olan dolu bir disk 20 rad/s ile dönüyor. Ey
 ? coktan
 Kütlesi M, uzunluğu L olan ince bir çubuğun bir ucundan geçen dik eksene göre eylemsizlik momenti nedir?
 - (1/12)ML²
-* (1/3)ML²
 - ½ML²
 - ML²
+* (1/3)ML²
 - (1/4)ML²
 > Paralel eksen: (1/12)ML² + M(L/2)² = (1/3)ML².
 
 ? coktan
 Kütleleri ve yarıçapları eşit bir halka ve bir dolu disk aynı açısal hızla dönüyor. Kinetik enerjilerinin oranı K_halka/K_disk nedir?
 - 1
-* 2
 - 1/2
 - 4
 - 2/5
+* 2
 > I_halka = MR², I_disk = ½MR² ⇒ oran 2.
 
 ? coktan
 Bir tekerlek 10 rad/s'den 30 rad/s'ye 4 s'de düzgün olarak hızlanıyor. Açısal ivmesi ve bu sürede taradığı açı nedir?
-- 5 rad/s², 40 rad
 * 5 rad/s², 80 rad
+- 5 rad/s², 40 rad
 - 10 rad/s², 80 rad
 - 5 rad/s², 160 rad
 - 20 rad/s², 80 rad
@@ -201,26 +201,26 @@ Yarıçapı 0,2 m olan bir kasnağa sarılı ip, ucuna bağlı yük durgun hâld
 ? coktan
 L = 1,2 m'lik ince bir çubuk bir ucundan menteşeli ve yatay konumdan serbest bırakılıyor. Düşey konuma geldiğinde açısal hızı nedir? (g = 10 m/s²)
 - 2,5 rad/s
-* 5 rad/s
 - √10 rad/s
 - 10 rad/s
+* 5 rad/s
 - √50 rad/s
 > Mg(L/2) = ½(ML²/3)ω² ⇒ ω² = 3g/L = 25 ⇒ ω = 5 rad/s.
 
 ? coktan
 Aynı çubukta (L = 1,2 m, ω = 5 rad/s) serbest ucun düşey konumdaki hızı nedir?
 - 3 m/s
-* 6 m/s
 - 5 m/s
 - 12 m/s
 - 2,4 m/s
+* 6 m/s
 > v = ωL = 5 · 1,2 = 6 m/s. (Serbest düşen bir taşın aynı yükseklikten kazanacağı √(2gL) ≈ 4,9 m/s'den büyüktür.)
 
 ? coktan
 Kütlesi M, yarıçapı R olan dolu bir diskin kenarındaki bir noktadan geçen ve diske dik eksene göre eylemsizlik momenti nedir?
+* (3/2)MR²
 - ½MR²
 - MR²
-* (3/2)MR²
 - 2MR²
 - (5/2)MR²
 > Paralel eksen: ½MR² + MR² = (3/2)MR².
@@ -237,8 +237,8 @@ Bir tekerlek α = 4t (rad/s², t saniye) açısal ivmesiyle durgun hâlden dönm
 ? coktan
 İki dişli çark birbirine geçmiş halde dönüyor; küçüğün yarıçapı 5 cm, büyüğün 15 cm. Küçük çark 30 rad/s ile dönüyorsa büyüğün açısal hızı nedir?
 - 90 rad/s
-* 10 rad/s
 - 30 rad/s
+* 10 rad/s
 - 15 rad/s
 - 5 rad/s
 > Temas noktasında doğrusal hızlar eşit: 0,05 · 30 = 0,15ω ⇒ ω = 10 rad/s.
@@ -246,9 +246,9 @@ Bir tekerlek α = 4t (rad/s², t saniye) açısal ivmesiyle durgun hâlden dönm
 ? coktan
 Dünya'nın kendi ekseni etrafındaki açısal hızı yaklaşık nedir?
 - 2π rad/s
-* 7,3 × 10⁻⁵ rad/s
 - 1,16 × 10⁻⁵ rad/s
 - 0,26 rad/s
+* 7,3 × 10⁻⁵ rad/s
 - 4,2 × 10⁻³ rad/s
 > ω = 2π/T = 2π/86 400 ≈ 7,27 × 10⁻⁵ rad/s.
 

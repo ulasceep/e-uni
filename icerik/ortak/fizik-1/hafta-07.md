@@ -14,9 +14,9 @@
 ? coktan
 20 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı nedir? (g = 10 m/s², hava direnci yok)
 - 10 m/s
-* 20 m/s
 - 40 m/s
 - 200 m/s
+* 20 m/s
 - 14 m/s
 > mgh = ½mv² ⇒ v = √(2gh) = √400 = 20 m/s.
 
@@ -24,16 +24,16 @@
 Aşağıdakilerden hangisi korunumsuz bir kuvvettir?
 - Yer çekimi
 - Yay kuvveti
-* Kinetik sürtünme
 - Kütle çekimi
 - Elektrostatik kuvvet
+* Kinetik sürtünme
 > Sürtünmenin işi izlenen yola bağlıdır ve mekanik enerjiyi ısıya dönüştürür.
 
 ? coktan
 k = 200 N/m olan bir yay 0,1 m sıkıştırılmıştır. Yayda depolanan enerji nedir?
+* 1 J
 - 20 J
 - 2 J
-* 1 J
 - 10 J
 - 0,5 J
 > U = ½kx² = ½ · 200 · 0,01 = 1 J.
@@ -49,9 +49,9 @@ Sürtünmesiz bir rampanın 5 m yüksekliğindeki tepesinden durgun bırakılan 
 
 ? coktan
 Korunumlu bir kuvvetin kapalı bir yol boyunca yaptığı iş nedir?
-* Sıfır
 - Her zaman pozitif
 - Her zaman negatif
+* Sıfır
 - Yolun uzunluğuyla orantılı
 - Kütleye bağlı
 > Korunumlu kuvvetin işi yalnızca uç noktalara bağlıdır; başlangıca dönüldüğünde iş sıfırdır.
@@ -59,9 +59,9 @@ Korunumlu bir kuvvetin kapalı bir yol boyunca yaptığı iş nedir?
 ? coktan
 Mekanik enerji neyin toplamıdır?
 - İş ve güç
-* Kinetik ve potansiyel enerji
 - Kuvvet ve yer değiştirme
 - Momentum ve kinetik enerji
+* Kinetik ve potansiyel enerji
 - Isı ve iş
 > E = K + U.
 
@@ -110,16 +110,16 @@ Bir kutu 15 m/s hızla sürtünmesiz bir rampadan yukarı kaymaya başlıyor. Ku
 ? coktan
 2 kg'lık bir blok 8 m/s ile yatay zeminde kaymaya başlıyor; kinetik sürtünme kuvveti 4 N. Blok durana kadar ne kadar yol alır?
 - 8 m
-* 16 m
 - 32 m
 - 4 m
 - 64 m
+* 16 m
 > ½mv² = f · d ⇒ 64 = 4d ⇒ d = 16 m.
 
 ? coktan
 1 kg'lık bir cisim 3 m yüksekliğindeki pürüzlü rampadan durgun bırakılıyor ve tabana 6 m/s ile ulaşıyor. Sürtünmeyle ısıya dönüşen enerji nedir? (g = 10 m/s²)
-- 30 J
 * 12 J
+- 30 J
 - 18 J
 - 6 J
 - 0
@@ -137,28 +137,28 @@ k = 800 N/m'lik yay 0,1 m sıkıştırılıp 0,5 kg'lık bir cismi düşey yukar
 ? coktan
 Potansiyel enerji fonksiyonu U(x) = 3x² − 6x (J, x metre) olan bir parçacığa x = 2 m'de etki eden kuvvet nedir?
 - 6 N
-* −6 N
 - 0
+* −6 N
 - 12 N
 - −12 N
 > F = −dU/dx = −(6x − 6) ⇒ F(2) = −6 N.
 
 ? coktan
 Aynı U(x) = 3x² − 6x için denge noktası ve türü nedir?
-* x = 1 m, kararlı denge
 - x = 1 m, kararsız denge
 - x = 2 m, kararlı denge
 - x = 0, kararlı denge
+* x = 1 m, kararlı denge
 - Denge noktası yoktur
 > dU/dx = 6x − 6 = 0 ⇒ x = 1. d²U/dx² = 6 > 0 ⇒ minimum ⇒ kararlı.
 
 ? coktan
 Bir sarkaç topu en alt noktadan 4 m/s ile geçiyor. Çıkabileceği en büyük yükseklik (en alt noktaya göre) nedir? (g = 10 m/s²)
 - 0,4 m
-* 0,8 m
 - 1,6 m
 - 2 m
 - 0,2 m
+* 0,8 m
 > h = v²/(2g) = 16/20 = 0,8 m.
 
 ? dy
@@ -210,8 +210,8 @@ Bir cisim A noktasından B noktasına (B, A'dan 5 m aşağıda) iki farklı yold
 
 ? coktan
 Düşey bir çemberde (r = 2 m) tepe noktasından ip gevşemeden geçebilmesi için sarkaç topunun en alt noktada sahip olması gereken en küçük hız nedir? (g = 10 m/s²)
-- √20 m/s
 * 10 m/s
+- √20 m/s
 - √40 m/s
 - 20 m/s
 - √60 m/s
@@ -229,8 +229,8 @@ Bir blok 10 m/s ile μₖ = 0,2 olan yatay yüzeyde kaydıktan sonra k = 1000 N/
 ? coktan
 Kütlesi 0,1 kg olan bir bilye k = 400 N/m'lik bir yayla 5 cm sıkıştırılarak sürtünmesiz bir ilmek (loop) rayına fırlatılıyor. Bilye kaç m yüksekliğe çıkabilir? (g = 10 m/s²)
 - 0,25 m
-* 0,5 m
 - 1 m
+* 0,5 m
 - 2 m
 - 5 m
 > ½kx² = ½ · 400 · 0,0025 = 0,5 J = mgh = 0,1 · 10 · h ⇒ h = 0,5 m.
@@ -239,24 +239,24 @@ Kütlesi 0,1 kg olan bir bilye k = 400 N/m'lik bir yayla 5 cm sıkıştırılara
 U(x) = 4/x² − 2/x (x > 0) potansiyel enerji fonksiyonu için kararlı denge noktası nerededir?
 - x = 1
 - x = 2
-* x = 4
 - x = 0,5
+* x = 4
 - Kararlı denge yoktur
 > dU/dx = −8/x³ + 2/x² = (2x − 8)/x³ = 0 ⇒ x = 4. d²U/dx² = 24/x⁴ − 4/x³; x = 4'te 24/256 − 4/64 = 0,094 − 0,0625 > 0 ⇒ minimum ⇒ kararlı.
 
 ? coktan
 3 kg'lık bir blok 37° eğimli, μₖ = 0,25 olan düzlemden 10 m kayıyor (sin 37° = 0,6, cos 37° = 0,8, g = 10 m/s²). Durgun başladıysa sonundaki hızı nedir?
 - 10 m/s
-* √80 ≈ 8,9 m/s
 - √120 ≈ 11 m/s
 - 6 m/s
 - √40 ≈ 6,3 m/s
+* √80 ≈ 8,9 m/s
 > mg h = 3 · 10 · 6 = 180 J; sürtünme 0,25 · 24 · 10 = 60 J ⇒ K = 120 J = ½ · 3 · v² ⇒ v² = 80.
 
 ? coktan
 Bir cisim sürtünmesiz yüzeyde x = 0'da durgunken U(x) = 2x² − 8x + 10 (J) potansiyelinde serbest bırakılıyor (kütle 1 kg). Cismin en büyük hızı nedir?
-- 2 m/s
 * √16 = 4 m/s
+- 2 m/s
 - √8 ≈ 2,8 m/s
 - √20 ≈ 4,5 m/s
 - 0
