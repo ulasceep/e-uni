@@ -4,8 +4,8 @@
 
 ? coktan
 von Neumann mimarisinin temel özelliği hangisidir?
-- Komut ve veri için ayrı bellekler
 * Komutların ve verilerin aynı bellekte saklanması (depolanmış program)
+- Komut ve veri için ayrı bellekler
 - Belleğin olmaması
 - Yalnızca analog sinyal kullanılması
 - Her komut için ayrı işlemci
@@ -22,9 +22,9 @@ Bir sonraki çalıştırılacak komutun adresini tutan saklayıcı hangisidir?
 
 ? coktan
 İşlemcide aritmetik ve mantık işlemlerini yapan birim hangisidir?
-* ALU
 - Kontrol birimi
 - Önbellek
+* ALU
 - Veri yolu
 - Saat
 > Arithmetic Logic Unit.
@@ -33,8 +33,8 @@ Bir sonraki çalıştırılacak komutun adresini tutan saklayıcı hangisidir?
 Aşağıdaki bellek türlerinden hangisi en hızlıdır?
 - Ana bellek (DRAM)
 - SSD
-* Saklayıcılar
 - Sabit disk
+* Saklayıcılar
 - L3 önbellek
 > İşlemcinin içindeki en hızlı bellek.
 
@@ -42,9 +42,9 @@ Aşağıdaki bellek türlerinden hangisi en hızlıdır?
 32 bitlik bir adres yolu ile bayt adreslemeli olarak en fazla ne kadar bellek adreslenebilir?
 - 32 MiB
 - 1 GiB
-* 4 GiB
 - 16 GiB
 - 64 KiB
+* 4 GiB
 > 2³² bayt.
 
 ? dy
@@ -86,8 +86,8 @@ von Neumann darboğazını açıklayınız. Harvard mimarisinin bu soruna nasıl
 
 ? coktan
 Önbellekte isabet süresi 1 ns, ıska oranı %5 ve ıska cezası 100 ns ise ortalama bellek erişim süresi nedir?
-- 5 ns
 * 6 ns
+- 5 ns
 - 100 ns
 - 1,05 ns
 - 105 ns
@@ -96,8 +96,8 @@ von Neumann darboğazını açıklayınız. Harvard mimarisinin bu soruna nasıl
 ? coktan
 64 bit genişliğinde ve 100 MHz'de çalışan bir veri yolunun bant genişliği nedir?
 - 64 MB/s
-- 100 MB/s
 * 800 MB/s
+- 100 MB/s
 - 6400 MB/s
 - 6,4 GB/s
 > 8 B × 10⁸ /s.
@@ -105,8 +105,8 @@ von Neumann darboğazını açıklayınız. Harvard mimarisinin bu soruna nasıl
 ? coktan
 7200 devir/dakika dönen bir sabit diskin ortalama dönme gecikmesi yaklaşık kaç ms'dir?
 - 8,33
-* 4,17
 - 7,2
+* 4,17
 - 1,2
 - 0,5
 > Yarım tur: 0,5 × 60/7200 s.
@@ -115,8 +115,8 @@ von Neumann darboğazını açıklayınız. Harvard mimarisinin bu soruna nasıl
 Programın %40'lık bir kısmı 4 kat hızlandırılırsa Amdahl yasasına göre toplam hızlanma yaklaşık kaçtır?
 - 4
 - 1,6
-* 1,43
 - 2,5
+* 1,43
 - 1,1
 > 1/(0,6 + 0,1).
 
@@ -124,9 +124,9 @@ Programın %40'lık bir kısmı 4 kat hızlandırılırsa Amdahl yasasına göre
 İşlemciyi meşgul etmeden G/Ç birimi ile bellek arasında doğrudan veri aktarımı sağlayan yöntem hangisidir?
 - Yoklama (polling)
 - Kesme
-* DMA (doğrudan bellek erişimi)
 - Önbellek
 - Boru hattı
+* DMA (doğrudan bellek erişimi)
 > İşlemci yalnızca aktarımın başında ve sonunda devreye girer.
 
 ? dy
@@ -163,9 +163,9 @@ G/Ç birimleriyle iletişimde yoklama (polling), kesme (interrupt) ve DMA yönte
 
 ? coktan
 Bir programın %80'i paralelleştirilebiliyor ve 8 çekirdek kullanılıyor. Amdahl yasasına göre en fazla hızlanma nedir?
+* 3,33
 - 8
 - 6,4
-* 3,33
 - 5
 - 2
 > 1/(0,2 + 0,8/8) = 1/0,3.
@@ -191,19 +191,19 @@ Programın paralelleştirilebilen kısmı p = 0,9 ise çekirdek sayısı sonsuza
 ? coktan
 32 bitlik veri yolu 66 MHz'de çalışıyor ve her aktarım 2 saat çevrimi sürüyorsa bant genişliği nedir?
 - 264 MB/s
-* 132 MB/s
 - 66 MB/s
 - 528 MB/s
+* 132 MB/s
 - 33 MB/s
 > 4 B × 33·10⁶ aktarım/s.
 
 ? coktan
 CPI'si 1,5 olan bir işlemcide bir derleyici optimizasyonu komut sayısını %20 azaltıyor ama CPI'yi 1,8'e çıkarıyor. Yeni çalışma süresi eskisinin yüzde kaçıdır (frekans aynı)?
 - %80
-* %96
 - %120
 - %100
 - %72
+* %96
 > 0,8 × 1,8 / 1,5 = 0,96.
 
 ? dy

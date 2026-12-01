@@ -4,9 +4,9 @@
 
 ? coktan
 Assembly dilini makine diline çeviren program hangisidir?
+* Assembler
 - Derleyici
 - Yorumlayıcı
-* Assembler
 - Bağlayıcı
 - Ön işlemci
 > Simgesel komutlar birebir makine koduna dönüşür.
@@ -14,8 +14,8 @@ Assembly dilini makine diline çeviren program hangisidir?
 ? coktan
 Aşağıdakilerden hangisi genellikle yorumlanan bir dildir?
 - C
-- C++
 * Python
+- C++
 - Rust
 - Go
 > Python kaynak kodu yorumlayıcı tarafından çalıştırılır (önce bayt koda çevrilir).
@@ -23,8 +23,8 @@ Aşağıdakilerden hangisi genellikle yorumlanan bir dildir?
 ? coktan
 C'de `int x = 7 / 2;` ifadesinden sonra x'in değeri nedir?
 - 3,5
-* 3
 - 4
+* 3
 - 3,0
 - Hata verir
 > Tam sayı bölmesi kesirli kısmı atar.
@@ -33,8 +33,8 @@ C'de `int x = 7 / 2;` ifadesinden sonra x'in değeri nedir?
 Programın çalıştığı ama yanlış sonuç ürettiği hata türü hangisidir?
 - Sözdizimi hatası
 - Derleme hatası
-* Mantık hatası
 - Bağlama hatası
+* Mantık hatası
 - Çalışma zamanı hatası
 > Derleyici bu hatayı yakalayamaz.
 
@@ -42,9 +42,9 @@ Programın çalıştığı ama yanlış sonuç ürettiği hata türü hangisidir
 SQL hangi programlama paradigmasına örnektir?
 - Yordamsal
 - Nesne yönelimli
-* Bildirimsel
 - Mantıksal
 - Assembly
+* Bildirimsel
 > Ne istendiği yazılır, nasıl bulunacağı veritabanına bırakılır.
 
 ? dy
@@ -103,8 +103,8 @@ printf("%d %d\n", s, i);
 
 ? coktan
 Python'da `-7 // 2` ifadesinin değeri nedir?
-- −3
 * −4
+- −3
 - −3,5
 - 3
 - 4
@@ -122,8 +122,8 @@ C'de `int a = 5, b, c; b = a++; c = ++a;` sonrasında a, b, c nedir?
 ? coktan
 Python'da `x = [1, 2, 3]; y = x; y.append(4); print(x)` çıktısı nedir?
 - [1, 2, 3]
-* [1, 2, 3, 4]
 - [4]
+* [1, 2, 3, 4]
 - Hata
 - [1, 2, 3, [4]]
 > y ve x aynı listeyi gösterir.
@@ -131,9 +131,9 @@ Python'da `x = [1, 2, 3]; y = x; y.append(4); print(x)` çıktısı nedir?
 ? coktan
 Java kaynak kodu derlendiğinde ne üretilir?
 - Doğrudan x86 makine kodu
-* JVM'nin çalıştırdığı bayt kodu
 - Assembly kodu
 - C kodu
+* JVM'nin çalıştırdığı bayt kodu
 - HTML
 > .class dosyaları platformdan bağımsızdır.
 
@@ -141,9 +141,9 @@ Java kaynak kodu derlendiğinde ne üretilir?
 Tanımsız bir fonksiyon çağrıldığında (bildirimi var, tanımı hiçbir dosyada yok) C'de hata hangi aşamada görülür?
 - Ön işlemci
 - Derleme
-* Bağlama (linker)
 - Çalışma zamanı
 - Hiç görülmez
+* Bağlama (linker)
 > "undefined reference" bağlayıcı hatasıdır.
 
 ? dy
@@ -215,8 +215,8 @@ print("Gelecek yıl:", yas + 1)
 
 ? coktan
 C'de `unsigned char c = 250; c += 10;` işleminden sonra c'nin değeri nedir?
-- 260
 * 4
+- 260
 - 255
 - −6
 - 10
@@ -225,8 +225,8 @@ C'de `unsigned char c = 250; c += 10;` işleminden sonra c'nin değeri nedir?
 ? coktan
 Aşağıdaki C döngüsünden sonra t'nin değeri nedir? `int t = 0; for (int p = 0; p < 4; p++) for (int q = p; q < 4; q++) t += q;`
 - 16
-- 24
 * 20
+- 24
 - 10
 - 14
 > p = 0: 6, p = 1: 6, p = 2: 5, p = 3: 3.
@@ -234,8 +234,8 @@ Aşağıdaki C döngüsünden sonra t'nin değeri nedir? `int t = 0; for (int p 
 ? coktan
 Python'da `def f(l=[]): l.append(1); return len(l)` tanımından sonra `f()` iki kez çağrılırsa dönen değerler nedir?
 - 1, 1
-* 1, 2
 - 0, 1
+* 1, 2
 - 2, 2
 - Hata
 > Varsayılan liste bir kez oluşturulur ve çağrılar arasında paylaşılır.
@@ -245,17 +245,17 @@ Aşağıdakilerden hangisi nesne yönelimli programlamanın dört temel ilkesind
 - Kapsülleme
 - Kalıtım
 - Çok biçimlilik
-- Soyutlama
 * Özyineleme
+- Soyutlama
 > Özyineleme bir algoritma tekniğidir.
 
 ? coktan
 C'de `int arr[5] = {1, 2, 3};` tanımından sonra `arr[4]` nedir?
 - Tanımsız (çöp değer)
-* 0
 - 3
 - Derleme hatası
 - 1
+* 0
 > Başlatıcı listesi eksikse kalan elemanlar sıfırlanır.
 
 ? dy

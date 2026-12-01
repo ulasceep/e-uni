@@ -14,8 +14,8 @@ Etiketli verilerle (girdi ve doğru çıktı) eğitilen öğrenme türü hangisi
 ? coktan
 Müşterileri satın alma davranışlarına göre etiket kullanmadan gruplara ayırmak hangi görevdir?
 - Regresyon
-- Sınıflandırma
 * Kümeleme
+- Sınıflandırma
 - Pekiştirmeli öğrenme
 - Dijital imza
 > Denetimsiz öğrenmenin tipik görevidir.
@@ -23,8 +23,8 @@ Müşterileri satın alma davranışlarına göre etiket kullanmadan gruplara ay
 ? coktan
 Bir evin metrekaresinden fiyatını (sayısal değer) tahmin etmek hangi tür problemdir?
 - Sınıflandırma
-* Regresyon
 - Kümeleme
+* Regresyon
 - Arama
 - Sıralama
 > Çıktı sürekli bir sayıdır.
@@ -33,18 +33,18 @@ Bir evin metrekaresinden fiyatını (sayısal değer) tahmin etmek hangi tür pr
 Gmail, Outlook gibi tarayıcıdan kullanılan hazır e-posta hizmetleri hangi bulut modeline örnektir?
 - IaaS
 - PaaS
-* SaaS
 - On-premise
+* SaaS
 - Edge
 > Yazılım hizmet olarak sunulur.
 
 ? coktan
 TP = 40, FP = 10, FN = 20, TN = 130 olan bir sınıflandırıcının doğruluğu nedir?
 - 0,80
-* 0,85
 - 0,67
 - 0,93
 - 0,73
+* 0,85
 > (40 + 130) / 200.
 
 ? dy
@@ -86,8 +86,8 @@ Bir e-posta servisinde 1000 e-postanın 10'u spam'dir. Model A hiçbir e-postay�
 
 ? coktan
 Bir kanser tarama testinde en önemli ölçüt genellikle hangisidir?
-- Kesinlik
 * Duyarlılık
+- Kesinlik
 - Doğruluk
 - Özgüllük
 - Eğitim süresi
@@ -104,9 +104,9 @@ TP = 90, FP = 30, FN = 10, TN = 870 için kesinlik nedir?
 
 ? coktan
 w = (0,5; −0,4), b = 0,1 olan bir algılayıcıya x = (3, 1) girdisi verilirse (eşik: toplam > 0 ise 1) çıktı nedir?
-* 1
 - 0
 - −1
+* 1
 - 1,2
 - 0,5
 > 1,5 − 0,4 + 0,1 = 1,2 > 0.
@@ -114,9 +114,9 @@ w = (0,5; −0,4), b = 0,1 olan bir algılayıcıya x = (3, 1) girdisi verilirse
 ? coktan
 Eğitim doğruluğu %99, test doğruluğu %65 olan bir model için en olası durum hangisidir?
 - Eksik öğrenme
-* Aşırı öğrenme
 - Model mükemmeldir
 - Veri dengelidir
+* Aşırı öğrenme
 - Test verisi eğitimde kullanılmıştır
 > Model eğitim verisini ezberlemiştir.
 
@@ -124,9 +124,9 @@ Eğitim doğruluğu %99, test doğruluğu %65 olan bir model için en olası dur
 1000 sensör her 10 saniyede 100 baytlık ölçüm gönderirse günlük veri miktarı yaklaşık nedir?
 - 8,64 MB
 - 86,4 MB
-* 864 MB
 - 8,64 GB
 - 100 MB
+* 864 MB
 > 1000 · 100 · 8640.
 
 ? dy
@@ -168,9 +168,9 @@ Bir şirket geçmiş 10 yılın işe alım verileriyle özgeçmiş değerlendire
 
 ? coktan
 TP = 45, FP = 5, FN = 5, TN = 45 için F1 skoru nedir?
+* 0,90
 - 0,45
 - 0,50
-* 0,90
 - 0,95
 - 1,00
 > Kesinlik = duyarlılık = 0,9 ⇒ F1 = 0,9.
@@ -187,18 +187,18 @@ Kesinlik 0,8 ve duyarlılık 0,5 ise F1 yaklaşık kaçtır?
 ? coktan
 k-ortalamalar algoritmasında bir yinelemede yapılan iki adım hangisidir?
 - Eğitim ve test
-* Noktaları en yakın merkeze atama ve merkezleri küme ortalamasına güncelleme
 - Etiketleri tahmin etme ve ödül verme
+* Noktaları en yakın merkeze atama ve merkezleri küme ortalamasına güncelleme
 - Ağırlıkları rastgele seçme ve sıralama
 - Uzaklıkları toplama ve bölme
 > Atama → güncelleme, değişim kalmayana dek.
 
 ? coktan
 Bir modelin eşiği düşürüldüğünde hangisi beklenir?
-* Duyarlılık artar, kesinlik genellikle azalır
 - Kesinlik artar, duyarlılık azalır
 - İkisi de artar
 - İkisi de azalır
+* Duyarlılık artar, kesinlik genellikle azalır
 - Doğruluk her zaman artar
 > Daha fazla örnek pozitif denir: FN azalır, FP artar.
 
@@ -206,9 +206,9 @@ Bir modelin eşiği düşürüldüğünde hangisi beklenir?
 Büyük dil modellerinin gerçekte olmayan kaynakları güvenle uydurmasına ne ad verilir?
 - Aşırı öğrenme
 - Önyargı
-* Halüsinasyon
 - Kümeleme
 - Pekiştirme
+* Halüsinasyon
 > Çıktıların doğrulanması gerekir.
 
 ? dy

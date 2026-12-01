@@ -4,8 +4,8 @@
 
 ? coktan
 (11001101)₂ sayısının onlu karşılığı nedir?
-- 201
 * 205
+- 201
 - 213
 - 197
 - 225
@@ -32,9 +32,9 @@
 ? coktan
 1 KiB kaç bayttır?
 - 1000
-* 1024
 - 1048
 - 8192
+* 1024
 - 100
 > 2¹⁰.
 
@@ -42,9 +42,9 @@
 Unix dosya izni rwxr-xr-x hangi sekizli sayıyla gösterilir?
 - 644
 - 777
-* 755
 - 711
 - 555
+* 755
 > 111 101 101.
 
 ? dy
@@ -96,8 +96,8 @@ Web'de kullanılan #FF8800 renk kodunun kırmızı, yeşil ve mavi bileşenlerin
 ? coktan
 2 GiB'lık bir dosya 100 Mbit/s hızla yaklaşık kaç saniyede indirilir?
 - 20
-- 80
 * 172
+- 80
 - 1372
 - 2
 > 2 · 2³⁰ · 8 / 10⁸.
@@ -115,18 +115,18 @@ Web'de kullanılan #FF8800 renk kodunun kırmızı, yeşil ve mavi bileşenlerin
 0,1 onlu sayısının ikili gösterimi için doğru ifade hangisidir?
 - 0,1
 - 0,0001
-* Sonsuz tekrarlı bir kesirdir (0,000110011…)
 - 0,01
+* Sonsuz tekrarlı bir kesirdir (0,000110011…)
 - Tam olarak 0,0011
 > Paydası 2'nin kuvveti olmayan kesirler ikilide sonlu değildir.
 
 ? coktan
 1 TB'lık (10¹² B) bir disk yaklaşık kaç TiB'dir?
 - 1,1
-* 0,91
 - 1
 - 0,82
 - 1,024
+* 0,91
 > 10¹² / 2⁴⁰.
 
 ? dy
@@ -163,8 +163,8 @@ Bir üniversite 30.000 öğrenciye benzersiz kimlik kodu atayacaktır. (a) İkil
 
 ? coktan
 Bir sistemde 7F onaltılı sayısı 8 bitlik işaretsiz tam sayıdır. Buna 1 eklenince sonuç onaltılı olarak nedir?
-- 7G
 * 80
+- 7G
 - 70
 - 100
 - 7E
@@ -173,8 +173,8 @@ Bir sistemde 7F onaltılı sayısı 8 bitlik işaretsiz tam sayıdır. Buna 1 ek
 ? coktan
 Bir veri tabanında 2 milyon kayıt vardır ve her kayıt 512 bayttır. Toplam boyut yaklaşık nedir?
 - 1 GB
-- 512 MB
 * 1,024 GB (≈ 0,95 GiB)
+- 512 MB
 - 10 GB
 - 2 GB
 > 2·10⁶ · 512 = 1,024·10⁹ B.
@@ -182,8 +182,8 @@ Bir veri tabanında 2 milyon kayıt vardır ve her kayıt 512 bayttır. Toplam b
 ? coktan
 (1023)₁₀ sayısının ikili gösteriminde kaç tane 1 vardır?
 - 9
-* 10
 - 11
+* 10
 - 8
 - 1
 > 1023 = 2¹⁰ − 1 = 1111111111.
@@ -191,9 +191,9 @@ Bir veri tabanında 2 milyon kayıt vardır ve her kayıt 512 bayttır. Toplam b
 ? coktan
 Tabanı bilinmeyen bir sistemde (121)ᵣ = 49 ise r kaçtır?
 - 5
-* 6
 - 7
 - 8
+* 6
 - 4
 > r² + 2r + 1 = (r + 1)² = 49.
 
@@ -201,9 +201,9 @@ Tabanı bilinmeyen bir sistemde (121)ᵣ = 49 ise r kaçtır?
 Bir IPv6 adresi 128 bittir. Bu adres onaltılı olarak kaç basamakla yazılır?
 - 16
 - 64
-* 32
 - 128
 - 8
+* 32
 > 128 / 4.
 
 ? dy

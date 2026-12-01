@@ -4,9 +4,9 @@
 
 ? coktan
 Aşağıdakilerden hangisi bir sistem yazılımıdır?
+* Aygıt sürücüsü
 - Kelime işlemci
 - Web tarayıcı
-* Aygıt sürücüsü
 - Muhasebe programı
 - Oyun
 > Sürücüler donanımı işletim sistemine tanıtır.
@@ -33,18 +33,18 @@ G/Ç işleminin bitmesini bekleyen bir süreç hangi durumdadır?
 Aynı sürecin iş parçacıkları aşağıdakilerden hangisini paylaşır?
 - Yığın (stack)
 - Program sayacı
-* Kod ve veri bölümleri (adres alanı)
 - Saklayıcılar
+* Kod ve veri bölümleri (adres alanı)
 - Hiçbirini
 > Her iş parçacığının kendi yığını ve saklayıcıları vardır.
 
 ? coktan
 Ortalama bekleme süresini en aza indiren (kesintisiz) zamanlama algoritması hangisidir?
 - FCFS
-* SJF
 - Round Robin
 - Öncelik
 - Rastgele
+* SJF
 > Kısa işler önce çalışınca toplam bekleme azalır.
 
 ? dy
@@ -86,8 +86,8 @@ Süreç durum diyagramını (Yeni, Hazır, Çalışıyor, Bekliyor, Sonlandı) �
 
 ? coktan
 P1 (varış 0, süre 8), P2 (1, 4), P3 (2, 9), P4 (3, 5) için FCFS ortalama bekleme süresi nedir?
-- 7,75
 * 8,75
+- 7,75
 - 6,5
 - 10
 - 9,25
@@ -105,8 +105,8 @@ Zaman dilimi 10 ms, bağlam değiştirme süresi 1 ms olan RR sisteminde ek yük
 ? coktan
 Sayfa boyutu 1 KiB olan bir sistemde mantıksal adres 2500'ün sayfa numarası ve uzaklığı nedir?
 - 2 ve 500
-* 2 ve 452
 - 3 ve 452
+* 2 ve 452
 - 2 ve 476
 - 1 ve 1476
 > 2500 = 2 · 1024 + 452.
@@ -123,10 +123,10 @@ Bir C programında art arda üç kez `fork()` çağrılırsa toplam kaç süreç
 ? coktan
 Öncelik tabanlı zamanlamada düşük öncelikli süreçlerin hiç çalışamaması sorununa ve çözümüne ne ad verilir?
 - Kilitlenme – zaman aşımı
-* Açlık – yaşlandırma
 - Thrashing – sayfalama
 - Konvoy – FCFS
 - Yarış – kilit
+* Açlık – yaşlandırma
 > Bekleyen süreçlerin önceliği zamanla artırılır.
 
 ? dy
@@ -168,9 +168,9 @@ Bir sistemde her süreç zamanının %80'ini G/Ç bekleyerek geçirmektedir. Bel
 
 ? coktan
 P1 (0, 8), P2 (1, 4), P3 (2, 9), P4 (3, 5) için SRTF ortalama bekleme süresi nedir?
+* 6,5
 - 7,75
 - 8,75
-* 6,5
 - 5,25
 - 4,25
 > Beklemeler 9, 0, 15, 2.
@@ -178,8 +178,8 @@ P1 (0, 8), P2 (1, 4), P3 (2, 9), P4 (3, 5) için SRTF ortalama bekleme süresi n
 ? coktan
 Hepsi t = 0'da gelen P1 = 24, P2 = 3, P3 = 3 için RR (q = 4) ortalama bekleme süresi nedir?
 - 3
-- 4,67
 * 5,67
+- 4,67
 - 6,33
 - 17
 > Beklemeler 6, 4, 7.
@@ -187,8 +187,8 @@ Hepsi t = 0'da gelen P1 = 24, P2 = 3, P3 = 3 için RR (q = 4) ortalama bekleme s
 ? coktan
 Aşağıdakilerden hangisi mikroçekirdek mimarisinin bir özelliğidir?
 - Tüm sürücüler çekirdek kipinde çalışır
-* Dosya sistemi ve sürücüler kullanıcı kipinde ayrı süreçlerdir; mesajlaşma ek yükü vardır
 - Sistem çağrısı yoktur
+* Dosya sistemi ve sürücüler kullanıcı kipinde ayrı süreçlerdir; mesajlaşma ek yükü vardır
 - Yalnızca tek kullanıcılı sistemlerde kullanılır
 - Monolitikten her zaman hızlıdır
 > Güvenilirlik artar, hız bedeli ödenir.
@@ -197,8 +197,8 @@ Aşağıdakilerden hangisi mikroçekirdek mimarisinin bir özelliğidir?
 Sayfa hatalarının o kadar sık olması ki sistemin zamanının çoğunu sayfa taşımaya harcamasına ne denir?
 - Konvoy etkisi
 - Açlık
-* Thrashing
 - Kilitlenme
+* Thrashing
 - Parçalanma
 > Çoklu programlama düzeyi düşürülerek çözülür.
 
@@ -207,8 +207,8 @@ Bir C programında `for (i = 0; i < 3; i++) fork();` döngüsü çalışınca to
 - 3 süreç, 3 kez
 - 4 süreç, 4 kez
 - 6 süreç, 6 kez
-* 8 süreç, 8 kez
 - 7 süreç, 8 kez
+* 8 süreç, 8 kez
 > 2³ süreç; her biri printf'i bir kez çalıştırır.
 
 ? dy

@@ -4,8 +4,8 @@
 
 ? coktan
 Analitik Makine'yi tasarlayan ve modern bilgisayarın kavramsal atası olarak kabul edilen kişi kimdir?
-- Blaise Pascal
 * Charles Babbage
+- Blaise Pascal
 - Alan Turing
 - John von Neumann
 - Herman Hollerith
@@ -13,8 +13,8 @@ Analitik Makine'yi tasarlayan ve modern bilgisayarın kavramsal atası olarak ka
 
 ? coktan
 Analitik Makine için yazdığı algoritma nedeniyle ilk programcı olarak anılan kişi kimdir?
-* Ada Lovelace
 - Grace Hopper
+* Ada Lovelace
 - George Boole
 - Konrad Zuse
 - Claude Shannon
@@ -23,8 +23,8 @@ Analitik Makine için yazdığı algoritma nedeniyle ilk programcı olarak anıl
 ? coktan
 Birinci kuşak elektronik bilgisayarların temel anahtarlama elemanı hangisidir?
 - Transistör
-* Vakum tüpü
 - Tümleşik devre
+* Vakum tüpü
 - Mikroişlemci
 - Röle
 > ENIAC yaklaşık 18.000 vakum tüpü içeriyordu.
@@ -33,18 +33,18 @@ Birinci kuşak elektronik bilgisayarların temel anahtarlama elemanı hangisidir
 İlk ticari mikroişlemci olarak bilinen Intel 4004 hangi yıl piyasaya çıkmıştır?
 - 1958
 - 1965
-* 1971
 - 1981
+* 1971
 - 1947
 > 4 bitlik, yaklaşık 2300 transistörlü bir işlemcidir.
 
 ? coktan
 Moore yasası neyi ifade eder?
 - İşlemci hızının her yıl iki katına çıkmasını
-* Bir yongadaki transistör sayısının yaklaşık iki yılda bir iki katına çıkmasını
 - Bellek fiyatının yarıya inmesini
 - İnternet kullanıcılarının her yıl iki katına çıkmasını
 - Yazılım boyutunun her yıl iki katına çıkmasını
+* Bir yongadaki transistör sayısının yaklaşık iki yılda bir iki katına çıkmasını
 > 1965'te ortaya atıldı, 1975'te iki yıl olarak güncellendi.
 
 ? dy
@@ -86,8 +86,8 @@ George Boole ve Claude Shannon'ın çalışmaları arasındaki ilişkiyi açıkl
 
 ? coktan
 Depolanmış program (stored-program) kavramını 1945 tarihli EDVAC raporunda tanımlayan kişi kimdir?
-- Alan Turing
 * John von Neumann
+- Alan Turing
 - Charles Babbage
 - Claude Shannon
 - Herman Hollerith
@@ -105,8 +105,8 @@ Depolanmış program (stored-program) kavramını 1945 tarihli EDVAC raporunda t
 ? coktan
 Türkiye'ye 1960 yılında gelen ilk bilgisayar hangisidir ve hangi kuruma kurulmuştur?
 - IBM PC, ODTÜ
-* IBM 650, Karayolları Genel Müdürlüğü
 - ENIAC, İTÜ
+* IBM 650, Karayolları Genel Müdürlüğü
 - Zuse Z3, Devlet İstatistik Enstitüsü
 - UNIVAC, Türkiye Cumhuriyet Merkez Bankası
 > Karayolu projelerinin hesapları için kullanıldı.
@@ -114,9 +114,9 @@ Türkiye'ye 1960 yılında gelen ilk bilgisayar hangisidir ve hangi kuruma kurul
 ? coktan
 World Wide Web (WWW) kim tarafından ve nerede geliştirilmiştir?
 - Vint Cerf, ARPA
-* Tim Berners-Lee, CERN
 - Bill Gates, Microsoft
 - Steve Jobs, Apple
+* Tim Berners-Lee, CERN
 - Linus Torvalds, Helsinki Üniversitesi
 > 1989–1991 yılları arasında HTML, HTTP ve URL kavramlarıyla geliştirildi.
 
@@ -124,9 +124,9 @@ World Wide Web (WWW) kim tarafından ve nerede geliştirilmiştir?
 Bir Turing makinesi ikili sayıya 1 ekliyor: kafa en sağ bitten başlar; 1 okursa 0 yazıp sola gider, 0 veya boşluk okursa 1 yazıp durur. 1011 girişi için çıktı nedir?
 - 1010
 - 1111
-* 1100
 - 10000
 - 0100
+* 1100
 > Sağdaki iki 1 sıfırlanır, üçüncü bitteki 0 bir olur.
 
 ? dy
@@ -163,8 +163,8 @@ Leibniz'in ikili sayı sistemine ilgisi ile modern bilgisayarların ikili sistem
 
 ? coktan
 Turing'in 1936'da gösterdiği "durma problemi" sonucu neyi ifade eder?
-- Her programın sonlu sürede durduğunu
 * Herhangi bir programın herhangi bir girişle durup durmayacağına her durumda karar veren genel bir algoritmanın olamayacağını
+- Her programın sonlu sürede durduğunu
 - Bilgisayarların sonsuz belleğe ihtiyaç duyduğunu
 - Turing makinesinin gerçek bilgisayarlardan güçlü olduğunu
 - Programların derlenmesi gerektiğini
@@ -182,18 +182,18 @@ Bir yongada 2010'da 2 milyar transistör varsa, Moore yasasına göre 2022'de ya
 ? coktan
 q(x) = 2x² − 3x + 1 için x = 0, 1, 2, 3 değerlerinin ikinci farkı nedir?
 - 2
-* 4
 - 3
+* 4
 - 1
 - 6
 > 2! · a = 2 · 2 = 4.
 
 ? coktan
 Church–Turing tezi neyi öne sürer?
-* Etkin olarak hesaplanabilen her fonksiyonun bir Turing makinesiyle hesaplanabileceğini
 - Turing makinesinin her problemi çözebileceğini
 - Kuantum bilgisayarların Turing makinesinden güçlü olduğunu
 - Her algoritmanın polinom zamanda çalıştığını
+* Etkin olarak hesaplanabilen her fonksiyonun bir Turing makinesiyle hesaplanabileceğini
 - Bilgisayarların düşünebildiğini
 > İspatlanmış bir teorem değil, yaygın kabul gören bir tezdir.
 
@@ -201,9 +201,9 @@ Church–Turing tezi neyi öne sürer?
 ENIAC yaklaşık 150 kW güç tüketiyordu. Günde 10 saat çalıştığında 30 günde tüketilen enerji kaç kWh'tir?
 - 1500
 - 4500
-* 45.000
 - 150
 - 15.000
+* 45.000
 > 150 × 10 × 30.
 
 ? dy

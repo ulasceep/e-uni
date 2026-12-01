@@ -4,9 +4,9 @@
 
 ? coktan
 Hangi kapının çıkışı yalnızca iki girişi de 1 olduğunda 0'dır?
+* NAND
 - AND
 - OR
-* NAND
 - NOR
 - XOR
 > NAND = AND'in tersi.
@@ -14,8 +14,8 @@ Hangi kapının çıkışı yalnızca iki girişi de 1 olduğunda 0'dır?
 ? coktan
 A ⊕ B ifadesi hangi durumda 1'dir?
 - İki giriş de 1
-- İki giriş de 0
 * Girişler farklı
+- İki giriş de 0
 - En az bir giriş 1
 - Her zaman
 > Özel VEYA.
@@ -23,8 +23,8 @@ A ⊕ B ifadesi hangi durumda 1'dir?
 ? coktan
 De Morgan kuralına göre (A + B)' neye eşittir?
 - A' + B'
-* A'B'
 - AB
+* A'B'
 - A + B
 - (AB)'
 > VEYA'nın tersi, terslerin VE'sidir.
@@ -33,8 +33,8 @@ De Morgan kuralına göre (A + B)' neye eşittir?
 4 girişli bir mantık devresinin doğruluk tablosunda kaç satır bulunur?
 - 4
 - 8
-* 16
 - 32
+* 16
 - 64
 > 2⁴.
 
@@ -42,9 +42,9 @@ De Morgan kuralına göre (A + B)' neye eşittir?
 Yarım toplayıcının toplam (S) çıkışı hangi kapıyla elde edilir?
 - AND
 - OR
-* XOR
 - NAND
 - NOR
+* XOR
 > S = A ⊕ B, elde = AB.
 
 ? dy
@@ -86,17 +86,17 @@ F = (A + B)' · C devresini analiz ediniz: ifadenin doğruluk tablosunu çıkar�
 
 ? coktan
 AB + AB' + A'B ifadesinin en sade hâli nedir?
+* A + B
 - A
 - B
-* A + B
 - AB
 - A ⊕ B
 > A + A'B = A + B.
 
 ? coktan
 (A + B)(A + B') ifadesinin sadeleşmiş hâli nedir?
-* A
 - B
+* A
 - A + B
 - AB'
 - 1
@@ -105,8 +105,8 @@ AB + AB' + A'B ifadesinin en sade hâli nedir?
 ? coktan
 (AB + C')' ifadesinin De Morgan ile açılımı hangisidir?
 - A'B' + C
-* (A' + B')C
 - A'B'C
+* (A' + B')C
 - (A + B)C'
 - A' + B' + C
 > (AB)'·(C')' = (A' + B')C.
@@ -115,18 +115,18 @@ AB + AB' + A'B ifadesinin en sade hâli nedir?
 2 değişkenle kaç farklı Boole fonksiyonu tanımlanabilir?
 - 4
 - 8
-* 16
 - 32
+* 16
 - 256
 > 2^(2²).
 
 ? coktan
 Tam toplayıcıda A = 1, B = 1, Cᵢₙ = 1 için çıkışlar nedir?
 - S = 0, C = 1
-* S = 1, C = 1
 - S = 1, C = 0
 - S = 0, C = 0
 - S = 1, C = 2
+* S = 1, C = 1
 > 1 + 1 + 1 = 3 = (11)₂.
 
 ? dy
@@ -168,8 +168,8 @@ F = (AB + C')' ve G = (A(B + C))' ifadelerini De Morgan kurallarıyla tümleyen 
 
 ? coktan
 AB + A'C + BC ifadesinin en sade hâli nedir?
-- AB + BC
 * AB + A'C
+- AB + BC
 - A + C
 - BC
 - AB + C
@@ -197,18 +197,18 @@ AB + A'C + BC ifadesinin en sade hâli nedir?
 Yalnızca NOR kapıları kullanılarak bir AND kapısı en az kaç kapıyla kurulur?
 - 1
 - 2
-* 3
 - 4
+* 3
 - 5
 > AB = (A' + B')': iki NOT için 2 NOR + 1 NOR.
 
 ? coktan
 F(A,B,C) = A'B + AB' + AB + A'B'C ifadesinin en sade hâli nedir?
 - A + B
-* A + B + C
 - AB + C
 - A ⊕ B
 - 1
+* A + B + C
 > A'B + AB' + AB = A + B; (A + B) + (A + B)'C = A + B + C (X + X'Y = X + Y).
 
 ? dy

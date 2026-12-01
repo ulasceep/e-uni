@@ -4,8 +4,8 @@
 
 ? coktan
 IP adreslerine göre farklı ağlar arasında paket yönlendiren cihaz hangisidir?
-- Anahtar (switch)
 * Yönlendirici (router)
+- Anahtar (switch)
 - Göbek (hub)
 - Tekrarlayıcı
 - Modem
@@ -14,8 +14,8 @@ IP adreslerine göre farklı ağlar arasında paket yönlendiren cihaz hangisidi
 ? coktan
 OSI modelinde TCP ve UDP hangi katmanda yer alır?
 - Ağ
-- Veri bağı
 * Taşıma
+- Veri bağı
 - Oturum
 - Uygulama
 > 4. katman: uçtan uca iletim.
@@ -23,8 +23,8 @@ OSI modelinde TCP ve UDP hangi katmanda yer alır?
 ? coktan
 Alan adlarını IP adreslerine çeviren hizmet hangisidir?
 - DHCP
-* DNS
 - HTTP
+* DNS
 - ARP
 - FTP
 > Domain Name System.
@@ -32,9 +32,9 @@ Alan adlarını IP adreslerine çeviren hizmet hangisidir?
 ? coktan
 /24 önekli bir ağda kaç kullanılabilir host adresi vardır?
 - 256
-* 254
 - 255
 - 128
+* 254
 - 24
 > 2⁸ − 2.
 
@@ -43,8 +43,8 @@ HTTPS varsayılan olarak hangi portu kullanır?
 - 80
 - 21
 - 22
-* 443
 - 53
+* 443
 > HTTP 80, HTTPS 443.
 
 ? dy
@@ -91,8 +91,8 @@ Kapsülleme kavramını açıklayınız. Bir HTTP mesajı gönderilirken taşım
 
 ? coktan
 192.168.1.100/25 ve 192.168.1.130/25 adresleri için hangisi doğrudur?
-- Aynı ağdadırlar
 * Farklı ağlardadırlar; haberleşmek için yönlendirici gerekir
+- Aynı ağdadırlar
 - İkisi de yayın adresidir
 - Biri ağ adresidir
 - /25 geçersiz bir önektir
@@ -119,9 +119,9 @@ Kapsülleme kavramını açıklayınız. Bir HTTP mesajı gönderilirken taşım
 ? coktan
 1 MB'lık (10⁶ B) bir dosya 10 Mbit/s bağlantıyla yaklaşık kaç saniyede aktarılır (yalnızca iletim)?
 - 0,1
-* 0,8
 - 1
 - 8
+* 0,8
 - 10
 > 8 · 10⁶ / 10⁷.
 
@@ -129,9 +129,9 @@ Kapsülleme kavramını açıklayınız. Bir HTTP mesajı gönderilirken taşım
 Aynı yerel ağdaki bir cihazın IP adresinden MAC adresini bulan protokol hangisidir?
 - DNS
 - DHCP
-* ARP
 - ICMP
 - NAT
+* ARP
 > Address Resolution Protocol.
 
 ? dy
@@ -173,9 +173,9 @@ DHCP, DNS ve NAT'ın ev ağındaki rollerini açıklayınız. Bir evdeki 8 cihaz
 
 ? coktan
 200.10.5.99/28 adresinin yayın adresi nedir?
+* 200.10.5.111
 - 200.10.5.255
 - 200.10.5.103
-* 200.10.5.111
 - 200.10.5.127
 - 200.10.5.96
 > Blok 16: 96–111.
@@ -183,8 +183,8 @@ DHCP, DNS ve NAT'ın ev ağındaki rollerini açıklayınız. Bir evdeki 8 cihaz
 ? coktan
 100 Mbit/s bant genişliği ve 50 ms gidiş-dönüş süresi olan bir bağlantıda "yolda" olabilecek veri miktarı yaklaşık nedir?
 - 50 KB
-- 125 KB
 * 625 KB
+- 125 KB
 - 5 MB
 - 50 MB
 > 10⁸ · 0,05 = 5 · 10⁶ bit.
@@ -192,8 +192,8 @@ DHCP, DNS ve NAT'ın ev ağındaki rollerini açıklayınız. Bir evdeki 8 cihaz
 ? coktan
 10.20.30.40/12 adresinin ağ adresi nedir?
 - 10.0.0.0
-* 10.16.0.0
 - 10.20.0.0
+* 10.16.0.0
 - 10.20.30.0
 - 10.32.0.0
 > İkinci sekizlide blok 16: 16–31.
@@ -202,18 +202,18 @@ DHCP, DNS ve NAT'ın ev ağındaki rollerini açıklayınız. Bir evdeki 8 cihaz
 IPv6 adres uzayı IPv4'ün kaç katıdır?
 - 4
 - 2⁶⁴
-* 2⁹⁶
 - 2¹²⁸
+* 2⁹⁶
 - 96
 > 2¹²⁸ / 2³².
 
 ? coktan
 TCP'nin üçlü el sıkışmasındaki mesajların doğru sırası hangisidir?
 - ACK, SYN, SYN-ACK
-* SYN, SYN-ACK, ACK
 - SYN, ACK, FIN
 - SYN-ACK, SYN, ACK
 - FIN, ACK, SYN
+* SYN, SYN-ACK, ACK
 > İstemci SYN gönderir, sunucu SYN-ACK ile yanıtlar, istemci ACK ile onaylar.
 
 ? dy

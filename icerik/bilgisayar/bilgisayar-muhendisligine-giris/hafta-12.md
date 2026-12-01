@@ -4,9 +4,9 @@
 
 ? coktan
 Bir web sunucusunun DDoS saldırısıyla çökertilmesi CIA üçlüsünün hangi hedefini ihlal eder?
+* Erişilebilirlik
 - Gizlilik
 - Bütünlük
-* Erişilebilirlik
 - İnkâr edilemezlik
 - Kimlik doğrulama
 > Yetkili kullanıcılar hizmete ulaşamaz.
@@ -23,8 +23,8 @@ Kendi kendine ağ üzerinden yayılabilen, başka bir programa yapışmaya ihtiy
 ? coktan
 Sezar şifresinde kaydırma 3 ise "KHOOR" şifreli metninin düz metni nedir?
 - KILLS
-* HELLO
 - NEOOU
+* HELLO
 - HALLO
 - GDKKN
 > Her harf 3 geri kaydırılır.
@@ -32,9 +32,9 @@ Sezar şifresinde kaydırma 3 ise "KHOOR" şifreli metninin düz metni nedir?
 ? coktan
 Simetrik şifrelemenin temel sorunu nedir?
 - Çok yavaş olması
-* Anahtarın güvenli biçimde paylaşılması
 - Yalnızca metin şifreleyebilmesi
 - Açık anahtar gerektirmesi
+* Anahtarın güvenli biçimde paylaşılması
 - Bütünlük sağlayamaması
 > Aynı anahtar iki tarafta da bulunmalıdır.
 
@@ -43,8 +43,8 @@ Parolaların veritabanında saklanması için en doğru yöntem hangisidir?
 - Düz metin
 - Base64 kodlaması
 - Simetrik şifreleme, anahtar aynı sunucuda
-* Tuz eklenmiş yavaş özet fonksiyonu (bcrypt/Argon2)
 - Tuzsuz MD5
+* Tuz eklenmiş yavaş özet fonksiyonu (bcrypt/Argon2)
 > Özet tek yönlüdür; tuz hazır tabloları etkisiz kılar.
 
 ? dy
@@ -91,9 +91,9 @@ Parola uzayını tanımlayınız. Yalnızca küçük harflerden (26) oluşan 8 k
 
 ? coktan
 Asimetrik şifrelemede Ali'nin Ayşe'ye yalnızca Ayşe'nin okuyabileceği bir mesaj göndermesi için hangi anahtar kullanılır?
+* Ayşe'nin açık anahtarı
 - Ali'nin gizli anahtarı
 - Ali'nin açık anahtarı
-* Ayşe'nin açık anahtarı
 - Ayşe'nin gizli anahtarı
 - Ortak simetrik anahtar
 > Yalnızca Ayşe'nin gizli anahtarı çözebilir.
@@ -119,9 +119,9 @@ Parola özetlerine tuz (salt) eklenmesinin temel amacı nedir?
 ? coktan
 "Parola + telefona gelen kod" ile giriş hangi yönteme örnektir?
 - Tek faktörlü doğrulama
-* İki faktörlü doğrulama (bildiğin + sahip olduğun)
 - Biyometrik doğrulama
 - Yetkilendirme
+* İki faktörlü doğrulama (bildiğin + sahip olduğun)
 - Şifreleme
 > Farklı türden iki faktör kullanılır.
 
@@ -129,9 +129,9 @@ Parola özetlerine tuz (salt) eklenmesinin temel amacı nedir?
 Bir saldırganın halka açık bir Wi-Fi ağında kullanıcı ile site arasındaki trafiği dinleyip değiştirmesi hangi saldırıdır?
 - SQL enjeksiyonu
 - DDoS
-* Ortadaki adam (MITM)
 - Kaba kuvvet
 - Solucan
+* Ortadaki adam (MITM)
 > HTTPS ve VPN bu saldırıya karşı korur.
 
 ? dy
@@ -173,9 +173,9 @@ Bir sitenin veritabanı sızdırılmıştır ve parolalar tuzsuz SHA-256 özetle
 
 ? coktan
 56 bitlik bir anahtar saniyede 10¹² denemeyle en kötü durumda yaklaşık ne kadar sürede bulunur?
+* 20 saat
 - 1 saniye
 - 1 dakika
-* 20 saat
 - 2 yıl
 - 1000 yıl
 > 2⁵⁶ / 10¹² ≈ 7,2 · 10⁴ s.
@@ -183,8 +183,8 @@ Bir sitenin veritabanı sızdırılmıştır ve parolalar tuzsuz SHA-256 özetle
 ? coktan
 p = 5, q = 11, e = 3 olan RSA sisteminde gizli üs d kaçtır?
 - 7
-- 13
 * 27
+- 13
 - 37
 - 3
 > 3 · 27 = 81 ≡ 1 (mod 40).
@@ -192,8 +192,8 @@ p = 5, q = 11, e = 3 olan RSA sisteminde gizli üs d kaçtır?
 ? coktan
 Aynı anahtarla XOR'lanmış iki şifreli metin c₁ ve c₂ için c₁ ⊕ c₂ neye eşittir?
 - Anahtara
-* m₁ ⊕ m₂
 - 0
+* m₁ ⊕ m₂
 - m₁
 - k ⊕ m₁
 > Anahtar birbirini götürür.
@@ -201,9 +201,9 @@ Aynı anahtarla XOR'lanmış iki şifreli metin c₁ ve c₂ için c₁ ⊕ c₂
 ? coktan
 TLS (HTTPS) bağlantısında veri genellikle nasıl şifrelenir?
 - Tüm veri RSA ile şifrelenir
-* Asimetrik yöntemle simetrik oturum anahtarı paylaşılır, veri simetrik şifrelenir
 - Yalnızca özet fonksiyonu kullanılır
 - Şifreleme yapılmaz, yalnızca imza vardır
+* Asimetrik yöntemle simetrik oturum anahtarı paylaşılır, veri simetrik şifrelenir
 - Sezar şifresi kullanılır
 > Karma sistem: güvenli anahtar değişimi + hızlı şifreleme.
 
@@ -211,9 +211,9 @@ TLS (HTTPS) bağlantısında veri genellikle nasıl şifrelenir?
 4 haneli bir PIN'i (10⁴ olasılık) kilitleme olmadan saniyede 1 denemeyle kırmak en kötü durumda ne kadar sürer?
 - 1 dakika
 - 1 saat
-* Yaklaşık 2,8 saat
 - 1 gün
 - 1 hafta
+* Yaklaşık 2,8 saat
 > 10.000 s ≈ 2,78 saat; bu yüzden birkaç hatalı denemeden sonra kilitleme yapılır.
 
 ? dy

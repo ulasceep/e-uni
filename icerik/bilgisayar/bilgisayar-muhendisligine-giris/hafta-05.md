@@ -4,8 +4,8 @@
 
 ? coktan
 8 bitlik 2'ye tümleyen gösterimde temsil edilebilen sayı aralığı hangisidir?
-- −127 … 127
 * −128 … 127
+- −127 … 127
 - 0 … 255
 - −127 … 128
 - −256 … 255
@@ -14,8 +14,8 @@
 ? coktan
 −45 sayısının 8 bitlik 2'ye tümleyen gösterimi nedir?
 - 10101101
-- 11010010
 * 11010011
+- 11010010
 - 00101101
 - 11010100
 > 00101101 → ters çevir 11010010 → +1.
@@ -23,8 +23,8 @@
 ? coktan
 'A' karakterinin ASCII kodu 65 ise 'D' karakterinin kodu kaçtır?
 - 67
-* 68
 - 69
+* 68
 - 100
 - 72
 > Harfler ardışık kodlanır.
@@ -32,19 +32,19 @@
 ? coktan
 Türkçe 'ğ' karakteri UTF-8 ile kaç bayt yer kaplar?
 - 1
-* 2
 - 3
 - 4
+* 2
 - Karaktere göre değişmez, her zaman 1
 > U+011F, 0x80–0x7FF aralığındadır.
 
 ? coktan
 IEEE 754 tek duyarlıklı sayıda üs alanı kaç bittir?
 - 7
-* 8
 - 11
 - 23
 - 16
+* 8
 > 1 + 8 + 23 = 32.
 
 ? dy
@@ -81,8 +81,8 @@ CD kalitesinde ses 44,1 kHz örnekleme frekansı, 16 bit örnek ve 2 kanal (ster
 
 ? coktan
 8 bitlik 2'ye tümleyen gösterimde 100 + 50 işleminin sonucu nedir?
-- 150
 * −106
+- 150
 - 127
 - −128
 - 22
@@ -91,8 +91,8 @@ CD kalitesinde ses 44,1 kHz örnekleme frekansı, 16 bit örnek ve 2 kanal (ster
 ? coktan
 IEEE 754 tek duyarlıkta 0x41200000 hangi sayıyı gösterir?
 - 2,5
-- 5,0
 * 10,0
+- 5,0
 - 20,0
 - 1,25
 > 0 10000010 0100… = 1,01 × 2³.
@@ -109,19 +109,19 @@ IEEE 754 tek duyarlıkta 0x41200000 hangi sayıyı gösterir?
 ? coktan
 44,1 kHz örneklemeyle kaydedilen bir seste teorik olarak kaydedilebilecek en yüksek frekans yaklaşık kaçtır?
 - 44,1 kHz
-* 22,05 kHz
 - 88,2 kHz
 - 11 kHz
+* 22,05 kHz
 - 20 Hz
 > Nyquist: örnekleme frekansının yarısı.
 
 ? coktan
 8 bitlik −3 (11111101) sayısı işaret genişletmeyle 16 bite çevrilirse onaltılı karşılığı nedir?
 - 0x00FD
-* 0xFFFD
 - 0x80FD
 - 0xFD00
 - 0x8003
+* 0xFFFD
 > İşaret biti (1) sola kopyalanır.
 
 ? dy
@@ -163,8 +163,8 @@ Bir görüntü 1024 × 768 çözünürlüklüdür ve 256 renkli bir palet kullan
 
 ? coktan
 IEEE 754 tek duyarlıkta −0,75 sayısının onaltılı gösterimi nedir?
-- 0x3F400000
 * 0xBF400000
+- 0x3F400000
 - 0xBF000000
 - 0xC0400000
 - 0xBEC00000
@@ -192,18 +192,18 @@ IEEE 754 tek duyarlıkta −0,75 sayısının onaltılı gösterimi nedir?
 128 kbit/s MP3 dosyası CD kalitesine (1.411,2 kbit/s) göre yaklaşık kaç kat sıkıştırılmıştır?
 - 2
 - 5
-* 11
 - 44
+* 11
 - 128
 > 1411,2 / 128 ≈ 11.
 
 ? coktan
 1011001 verisine çift eşlik (even parity) biti eklendiğinde eşlik biti ne olur ve aktarımda iki bit birden bozulursa ne olur?
-* 0; iki bitlik hata fark edilemez
 - 1; iki bitlik hata düzeltilir
 - 0; iki bitlik hata düzeltilir
 - 1; iki bitlik hata fark edilir
 - 0; her hata fark edilir
+* 0; iki bitlik hata fark edilemez
 > Dört tane 1 var (çift); iki bit değişince 1 sayısının paritesi değişmez.
 
 ? dy

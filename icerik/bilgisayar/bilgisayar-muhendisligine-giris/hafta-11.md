@@ -4,8 +4,8 @@
 
 ? coktan
 Bir tablodaki her satırı benzersiz biçimde tanımlayan sütuna ne ad verilir?
-- Yabancı anahtar
 * Birincil anahtar
+- Yabancı anahtar
 - İndeks
 - Öznitelik
 - Etki alanı
@@ -24,27 +24,27 @@ SQL'de sonuçları azalan sırada sıralamak için hangi ifade kullanılır?
 Aşağıdakilerden hangisi bir toplama (aggregate) fonksiyonu değildir?
 - COUNT
 - AVG
+* LIKE
 - MAX
 - SUM
-* LIKE
 > LIKE bir desen karşılaştırma işlecidir.
 
 ? coktan
 Öğrenci ile ders arasındaki çoka çok (N–N) ilişki ilişkisel modelde nasıl gösterilir?
 - Öğrenci tablosuna ders sütunları eklenir
-* Her iki tablonun anahtarlarını içeren bir ara tabloyla
 - Tek bir tabloda birleştirilir
 - Yalnızca yabancı anahtar olmadan
+* Her iki tablonun anahtarlarını içeren bir ara tabloyla
 - Gösterilemez
 > Kayit(no, kod, notu) gibi.
 
 ? coktan
 "Havale sırasında bir hesaptan para düşüp diğerine eklenmezse işlem tamamen geri alınmalıdır" kuralı ACID'in hangi özelliğidir?
-* Atomiklik
 - Tutarlılık
 - Yalıtım
 - Kalıcılık
 - Bütünlük
+* Atomiklik
 > Hep ya da hiç.
 
 ? dy
@@ -86,8 +86,8 @@ Ogrenci(no, ad, bolum, sinif, gno) tablosu: (1, Ayşe, BM, 2, 3.40), (2, Mehmet,
 
 ? coktan
 WHERE ile HAVING arasındaki temel fark nedir?
-- İkisi aynıdır
 * WHERE gruplamadan önce satırları, HAVING gruplamadan sonra grupları süzer
+- İkisi aynıdır
 - HAVING yalnızca metin sütunlarında kullanılır
 - WHERE yalnızca JOIN ile kullanılır
 - HAVING sıralama yapar
@@ -96,8 +96,8 @@ WHERE ile HAVING arasındaki temel fark nedir?
 ? coktan
 6 satırlı Ogrenci ve 4 satırlı Ders tablosu JOIN koşulu olmadan `SELECT * FROM Ogrenci, Ders;` ile birleştirilirse kaç satır döner?
 - 6
-- 10
 * 24
+- 10
 - 4
 - 0
 > Kartezyen çarpım: 6 × 4.
@@ -105,8 +105,8 @@ WHERE ile HAVING arasındaki temel fark nedir?
 ? coktan
 `WHERE ad LIKE 'A%'` koşulu hangi adları seçer?
 - İçinde A geçen
-* A ile başlayan
 - A ile biten
+* A ile başlayan
 - Yalnızca "A"
 - İki harfli
 > % herhangi uzunlukta dizgiyi temsil eder.
@@ -114,19 +114,19 @@ WHERE ile HAVING arasındaki temel fark nedir?
 ? coktan
 Kayit tablosunda var olmayan bir öğrenci numarasıyla satır eklenmesini engelleyen kısıt hangisidir?
 - Birincil anahtar
-* Yabancı anahtar (başvuru bütünlüğü)
 - UNIQUE
 - CHECK
+* Yabancı anahtar (başvuru bütünlüğü)
 - DEFAULT
 > FK, Ogrenci.no'da bulunmayan değeri reddeder.
 
 ? coktan
 LEFT JOIN ile INNER JOIN arasındaki fark nedir?
 - Fark yoktur
-* LEFT JOIN soldaki tablonun eşleşmeyen satırlarını da (NULL ile) getirir
 - LEFT JOIN yalnızca eşleşmeyenleri getirir
 - INNER JOIN Kartezyen çarpım yapar
 - LEFT JOIN sağdaki tüm satırları getirir
+* LEFT JOIN soldaki tablonun eşleşmeyen satırlarını da (NULL ile) getirir
 > INNER yalnızca eşleşenleri getirir.
 
 ? dy
@@ -168,8 +168,8 @@ Ogrenci(no, ad, bolum, sinif, gno) tablosu için aşağıdaki işlemleri yapan S
 
 ? coktan
 Ogrenci tablosunda gno değerleri 3.40, 2.75, 3.85, 2.10, 3.10, 2.95 ise `SELECT COUNT(*) FROM Ogrenci WHERE gno > (SELECT AVG(gno) FROM Ogrenci);` kaç döndürür?
-- 2
 * 3
+- 2
 - 4
 - 6
 - 1
@@ -187,8 +187,8 @@ Kayit tablosunda 10 satır ve 4 farklı ders kodu varsa `SELECT COUNT(*), COUNT(
 ? coktan
 Hiç kaydı olmayan dersleri bulmak için en uygun yöntem hangisidir?
 - Ders INNER JOIN Kayit
-* Ders LEFT JOIN Kayit … WHERE Kayit.no IS NULL
 - Kayit LEFT JOIN Ders
+* Ders LEFT JOIN Kayit … WHERE Kayit.no IS NULL
 - Kartezyen çarpım
 - GROUP BY Ders.kod HAVING COUNT(*) > 0
 > Eşleşmeyen sol satırlarda sağ sütunlar NULL olur.
@@ -196,19 +196,19 @@ Hiç kaydı olmayan dersleri bulmak için en uygun yöntem hangisidir?
 ? coktan
 Bir SQL sorgusunun mantıksal işlenme sırası hangisidir?
 - SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY
-* FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY
 - WHERE, FROM, SELECT, ORDER BY
 - FROM, SELECT, WHERE, GROUP BY
+* FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY
 - ORDER BY, FROM, WHERE, SELECT
 > Bu yüzden SELECT'teki takma ad WHERE'de kullanılamaz.
 
 ? coktan
 Kullanıcı girdisini doğrudan SQL metnine ekleyen bir giriş formunda `' OR '1'='1` yazılması hangi saldırıya örnektir?
 - Kaba kuvvet
-* SQL enjeksiyonu
 - Oltalama
 - Hizmet engelleme
 - Ortadaki adam
+* SQL enjeksiyonu
 > Parametreli sorgular bu saldırıyı engeller.
 
 ? dy

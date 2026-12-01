@@ -4,8 +4,8 @@
 
 ? coktan
 Bir sistemin karmaşık ayrıntılarını gizleyip yalnızca o düzey için gerekli özelliklerini göstermeye ne ad verilir?
-- Modülerlik
 * Soyutlama
+- Modülerlik
 - Paralellik
 - Optimizasyon
 - Sanallaştırma
@@ -14,8 +14,8 @@ Bir sistemin karmaşık ayrıntılarını gizleyip yalnızca o düzey için gere
 ? coktan
 Aşağıdakilerden hangisi işlevsel olmayan bir gereksinimdir?
 - Kullanıcı şifresini değiştirebilmeli
-- Sistem fatura üretebilmeli
 * Sayfa yanıt süresi 200 ms'yi aşmamalı
+- Sistem fatura üretebilmeli
 - Yönetici kullanıcı silebilmeli
 - Ürün sepete eklenebilmeli
 > Performans, güvenilirlik, güvenlik gibi kalite özellikleri işlevsel olmayan gereksinimlerdir.
@@ -32,9 +32,9 @@ Sistem katmanlarında işletim sisteminin hemen altında yer alan katman hangisi
 ? coktan
 Bir otomobilin fren denetim birimindeki bilgisayar sistemi hangi alana örnektir?
 - Veritabanı sistemleri
-* Gömülü sistemler
 - Bulut bilişim
 - Web geliştirme
+* Gömülü sistemler
 - Bilgisayar grafiği
 > Belirli bir cihazın içine yerleştirilmiş, özel amaçlı bilgisayar.
 
@@ -42,9 +42,9 @@ Bir otomobilin fren denetim birimindeki bilgisayar sistemi hangi alana örnektir
 Mühendislik tasarım sürecinin ilk adımı hangisidir?
 - Prototip üretmek
 - Test etmek
-* Problemi tanımlayıp gereksinimleri belirlemek
 - Kod yazmak
 - Bakım yapmak
+* Problemi tanımlayıp gereksinimleri belirlemek
 > Neyin yapılacağı bilinmeden nasıl yapılacağı seçilemez.
 
 ? dy
@@ -86,8 +86,8 @@ Bilgisayar mühendisliğinin dört çalışma alanını seçerek her birinin kon
 
 ? coktan
 Bir tasarımda işlemci hızını artırmak genellikle güç tüketimini de artırır. Bu durum hangi kavramla açıklanır?
-- Soyutlama
 * Ödünleşim (trade-off)
+- Soyutlama
 - Modülerlik
 - Kapsülleme
 - Yineleme
@@ -105,8 +105,8 @@ Bir sistemin büyük parçalarını, birbirine iyi tanımlı arayüzlerle bağl�
 ? coktan
 FPGA ile özel tasarım tümleşik devre (ASIC) karşılaştırıldığında genellikle hangisi doğrudur?
 - FPGA daha hızlı ve az güç tüketir
-* FPGA daha esnek (yeniden programlanabilir), ASIC daha hızlı ve az güç tüketir
 - İkisi aynıdır
+* FPGA daha esnek (yeniden programlanabilir), ASIC daha hızlı ve az güç tüketir
 - ASIC yeniden programlanabilir
 - FPGA yalnızca yazılımdır
 > Esneklik ↔ performans ödünleşimi.
@@ -115,18 +115,18 @@ FPGA ile özel tasarım tümleşik devre (ASIC) karşılaştırıldığında gen
 Aşağıdakilerden hangisi mikromimari katmanının bir konusudur?
 - Python sözdizimi
 - Dosya sistemi
-* Önbellek ve boru hattı tasarımı
 - TCP protokolü
+* Önbellek ve boru hattı tasarımı
 - Transistörün fiziksel yapısı
 > Mikromimari, komut kümesinin donanımda nasıl gerçekleneceğidir.
 
 ? coktan
 "Sistem yılda en fazla 5 dakika erişilemez olabilir" ifadesi hangi tür gereksinimdir?
 - İşlevsel gereksinim
-* İşlevsel olmayan gereksinim (erişilebilirlik/güvenilirlik)
 - Kullanıcı arayüzü gereksinimi
 - Veri gereksinimi
 - Gereksinim değildir
+* İşlevsel olmayan gereksinim (erişilebilirlik/güvenilirlik)
 > Yaklaşık %99,999 erişilebilirlik hedefidir.
 
 ? dy
@@ -158,8 +158,8 @@ Modülerlik ilkesini açıklayınız. Bir e-ticaret sitesini en az dört modüle
 
 ? coktan
 Bir işletim sistemi yeni bir işlemci ailesine taşınırken uygulamaların yeniden derlenmeden çalışması isteniyor. Bunu sağlamanın en doğrudan yolu hangisidir?
-- Uygulamaların kaynak kodunu değiştirmek
 * İşlemciler arası aynı komut kümesi mimarisini (veya bir öykünücü katmanını) korumak
+- Uygulamaların kaynak kodunu değiştirmek
 - Mantık kapılarını değiştirmek
 - Transistör teknolojisini değiştirmek
 - Ağ protokolünü değiştirmek
@@ -177,8 +177,8 @@ Bir tıbbi cihazın yazılımında hatanın sonucu hayati olabilir. Tasarım sü
 ? coktan
 Bir sistemin erişilebilirliği %99,9 olarak hedefleniyor. Yılda (365 gün) en fazla kaç saat kesinti olabilir?
 - 0,876 saat
-* 8,76 saat
 - 87,6 saat
+* 8,76 saat
 - 3,65 saat
 - 1 saat
 > 8760 saat × 0,001.
@@ -186,9 +186,9 @@ Bir sistemin erişilebilirliği %99,9 olarak hedefleniyor. Yılda (365 gün) en 
 ? coktan
 Aşağıdakilerden hangisi bir katmanın gerçeklemesinin değişip arayüzünün korunduğu örnektir?
 - Python 2'den Python 3'e geçişte print ifadesinin fonksiyon olması
-* Aynı ARM komut kümesini çalıştıran daha hızlı yeni bir işlemci çekirdeği
 - Bir web sitesinin adres değiştirmesi
 - IPv4'ten IPv6'ya geçiş
+* Aynı ARM komut kümesini çalıştıran daha hızlı yeni bir işlemci çekirdeği
 - Yeni bir programlama dili öğrenmek
 > Yazılım değişmeden daha hızlı çalışır.
 
@@ -196,9 +196,9 @@ Aşağıdakilerden hangisi bir katmanın gerçeklemesinin değişip arayüzünü
 Bir işlemcide performansı %20 artıran ama güç tüketimini %50 artıran bir değişiklik, performans/güç oranını nasıl etkiler?
 - %20 artırır
 - Değiştirmez
-* Yaklaşık %20 azaltır (1,2/1,5 = 0,8)
 - %50 azaltır
 - %30 artırır
+* Yaklaşık %20 azaltır (1,2/1,5 = 0,8)
 > Mobil cihazlarda performans/watt kritik bir ölçüttür.
 
 ? dy

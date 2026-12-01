@@ -4,9 +4,9 @@
 
 ? coktan
 Akış diyagramında karar (koşul) adımı hangi şekille gösterilir?
+* Eşkenar dörtgen
 - Dikdörtgen
 - Oval
-* Eşkenar dörtgen
 - Paralelkenar
 - Daire
 > İki çıkışı vardır: Evet ve Hayır.
@@ -24,27 +24,27 @@ Algoritmanın "sonlu sayıda adımda bitmesi" özelliğine ne ad verilir?
 1000 elemanlı sıralı bir dizide ikili arama en kötü durumda kaç karşılaştırma yapar?
 - 1000
 - 500
-- 100
 * 10
+- 100
 - 32
 > ⌊log₂ 1000⌋ + 1 = 10.
 
 ? coktan
 3n² + 5n + 7 adım yapan bir algoritmanın karmaşıklığı nedir?
 - O(n)
-* O(n²)
 - O(3n²)
 - O(n³)
+* O(n²)
 - O(1)
 > Sabitler ve küçük dereceli terimler atılır.
 
 ? coktan
 İkili aramanın uygulanabilmesi için dizinin hangi özelliği taşıması gerekir?
 - Eleman sayısı çift olmalı
-* Sıralı olmalı
 - Tekrarlı eleman olmamalı
 - Elemanlar pozitif olmalı
 - Eleman sayısı 2'nin kuvveti olmalı
+* Sıralı olmalı
 > Ortadaki elemana göre yarıyı atmak sıralılık gerektirir.
 
 ? dy
@@ -99,8 +99,8 @@ Doğrusal arama ile ikili aramayı (a) ön koşul, (b) en kötü durum karşıla
 
 ? coktan
 [29, 10, 14, 37, 13] dizisine seçmeli sıralamanın 2. geçişinden sonra dizi nasıldır?
-- [10, 29, 14, 37, 13]
 * [10, 13, 14, 37, 29]
+- [10, 29, 14, 37, 13]
 - [10, 13, 14, 29, 37]
 - [10, 14, 29, 37, 13]
 - [10, 13, 29, 14, 37]
@@ -109,8 +109,8 @@ Doğrusal arama ile ikili aramayı (a) ön koşul, (b) en kötü durum karşıla
 ? coktan
 Aşağıdaki döngü n = 100 için kaç kez çalışır? `i ← 1; iken i < n: i ← 2i`
 - 100
-- 50
 * 7
+- 50
 - 6
 - 10
 > 1, 2, 4, …, 64 → 128'de durur: 7 tur.
@@ -118,8 +118,8 @@ Aşağıdaki döngü n = 100 için kaç kez çalışır? `i ← 1; iken i < n: i
 ? coktan
 `i = 1..n` için `j = i..n` iç içe döngüsünde iç gövde n = 10 için kaç kez çalışır?
 - 100
-* 55
 - 45
+* 55
 - 10
 - 50
 > n(n + 1)/2.
@@ -136,10 +136,10 @@ Aşağıdaki döngü n = 100 için kaç kez çalışır? `i ← 1; iken i < n: i
 ? coktan
 Hangi sıralama algoritması neredeyse sıralı dizilerde en hızlı çalışır?
 - Seçmeli
-* Araya sokma
 - Kabarcık (erken durmasız)
 - Rastgele
 - Hepsi aynı
+* Araya sokma
 > Her eleman birkaç kaydırmayla yerine oturur; O(n)'e yaklaşır.
 
 ? dy
@@ -191,8 +191,8 @@ Kabarcık sıralamasının (erken durmalı) en iyi durum karmaşıklığı nedir
 ? coktan
 10⁶ elemanlı sıralı bir dizide ikili arama en kötü durumda kaç karşılaştırma yapar?
 - 10
-- 19
 * 20
+- 19
 - 1000
 - 500.000
 > ⌊log₂ 10⁶⌋ + 1 = 20.
@@ -209,19 +209,19 @@ Bir algoritma n = 1000 için 1 saniye sürüyor ve O(n²) karmaşıklıktadır. 
 ? coktan
 Hangi büyüme sıralaması doğrudur (yavaştan hızlıya)?
 - n, log n, n², 2ⁿ
-* log n, n, n log n, n², 2ⁿ
 - log n, n log n, n, 2ⁿ, n²
 - 1, n², n, log n
+* log n, n, n log n, n², 2ⁿ
 - n log n, n, log n, 1
 > 2ⁿ en hızlı büyüyendir.
 
 ? coktan
 İkili arama hangi algoritma tasarım yaklaşımının örneğidir?
 - Açgözlü
-* Böl ve yönet
 - Dinamik programlama
 - Kaba kuvvet
 - Geri izleme
+* Böl ve yönet
 > Problemi her adımda yarıya böler.
 
 ? dy
