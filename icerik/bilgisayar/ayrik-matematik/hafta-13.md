@@ -6,15 +6,15 @@
 K₇ tam grafında kaç kenar vardır?
 - 7
 - 14
-* 21
 - 42
 - 49
+* 21
 > 7 · 6 / 2 = 21.
 
 ? coktan
 Dereceleri 3, 3, 2, 2, 2 olan bir grafta kaç kenar vardır?
-- 12
 * 6
+- 12
 - 5
 - 10
 - 24
@@ -32,8 +32,8 @@ K₃,₄ tam iki parçalı grafında kaç kenar vardır?
 ? coktan
 Bağlantılı bir çoklu grafın Euler devresine sahip olması için gerek ve yeter koşul hangisidir?
 - Tüm dereceler tek
-* Tüm dereceler çift
 - Tam iki tek dereceli düğüm
+* Tüm dereceler çift
 - Her derece ≥ n/2
 - Graf tam graf olmalı
 > Euler teoremi.
@@ -41,9 +41,9 @@ Bağlantılı bir çoklu grafın Euler devresine sahip olması için gerek ve ye
 ? coktan
 C₅ çevre grafının kromatik sayısı kaçtır?
 - 2
-* 3
 - 4
 - 5
+* 3
 - 1
 > Tek uzunlukta çevre 2 renkle boyanamaz.
 
@@ -88,15 +88,15 @@ Königsberg köprüleri probleminde 4 kara parçası ve 7 köprü vardır; kara 
 Aşağıdaki derece dizilerinden hangisi bir basit grafa aittir?
 - 3, 3, 3, 1
 - 4, 4, 4, 1, 1
-* 3, 2, 2, 2, 1
 - 5, 3, 3, 2, 1, 0
 - 3, 3, 3, 2
+* 3, 2, 2, 2, 1
 > Diğerleri ya tek toplam ya Havel-Hakimi ile çelişki verir.
 
 ? coktan
 Q₄ (4-küp) grafının kenar sayısı kaçtır?
-- 16
 * 32
+- 16
 - 64
 - 24
 - 8
@@ -124,8 +124,8 @@ Kₙ hangi n değerlerinde Euler devresine sahiptir (n ≥ 3)?
 C₄ çevre grafının komşuluk matrisi A ise A²'nin köşegen elemanları kaçtır?
 - 0
 - 1
-* 2
 - 4
+* 2
 - 3
 > Her düğümden 2 adımda kendine dönen 2 yürüyüş vardır (iki komşu üzerinden).
 
@@ -169,17 +169,17 @@ Bir bölümde 6 sınav (A–F) yapılacaktır. Ortak öğrencisi olan sınav çi
 ? coktan
 Basit, bağlantılı, düzlemsel ve üçgen içermeyen bir grafta 10 düğüm varsa en fazla kaç kenar olabilir?
 - 24
-* 16
 - 20
 - 18
 - 30
+* 16
 > e ≤ 2v − 4 = 16.
 
 ? coktan
 W₅ tekerlek grafının (C₅ + merkez) kromatik sayısı kaçtır?
+* 4
 - 2
 - 3
-* 4
 - 5
 - 6
 > C₅ için 3 renk, merkez hepsine komşu: +1.
@@ -205,9 +205,9 @@ n düğümlü bir G grafı ile tümleyeni Ḡ'nin kenar sayılarının toplamı 
 ? coktan
 Kesme düğümü (silinince graf bağlantısız olan düğüm) içeren bağlantılı bir graf için hangisi kesinlikle doğrudur?
 - Euler devresi yoktur
-* Hamilton devresi yoktur
 - İki parçalıdır
 - Düzlemsel değildir
+* Hamilton devresi yoktur
 - Kromatik sayısı 2'dir
 > Hamilton devresi bir düğümü silince bile bağlantılı bir yol olarak kalır.
 

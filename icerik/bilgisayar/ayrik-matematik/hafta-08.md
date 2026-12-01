@@ -15,17 +15,17 @@
 8 bitlik kaç farklı ikili dizi vardır?
 - 8
 - 16
-- 64
 * 256
+- 64
 - 512
 > 2⁸ = 256.
 
 ? coktan
 Bir kulüp başkanı 12 kız veya 15 erkek öğrenciden biri olarak seçilecektir. Kaç seçenek vardır?
-* 27
 - 180
 - 12
 - 15
+* 27
 - 3
 > Ayrık kümeler: toplama kuralı.
 
@@ -33,15 +33,15 @@ Bir kulüp başkanı 12 kız veya 15 erkek öğrenciden biri olarak seçilecekti
 Bir yılda 366 gün olabileceği düşünülürse, kaç kişilik bir grupta ikisinin aynı gün doğduğu garantidir?
 - 365
 - 366
-* 367
 - 183
 - 732
+* 367
 > Güvercin yuvası: 366 kutu, 367 nesne.
 
 ? coktan
 100 kişiden en az kaçının aynı ayda doğduğu garantidir?
-- 8
 * 9
+- 8
 - 10
 - 12
 - 7
@@ -112,8 +112,8 @@ Bir değişken adı 1 veya 2 karakter uzunluğundadır. İlk karakter bir harf (
 ? coktan
 1 ile başlayan veya 00 ile biten 8 bitlik kaç dizi vardır?
 - 192
-* 160
 - 128
+* 160
 - 96
 - 176
 > 2⁷ + 2⁶ − 2⁵ = 160.
@@ -121,9 +121,9 @@ Bir değişken adı 1 veya 2 karakter uzunluğundadır. İlk karakter bir harf (
 ? coktan
 Rakamları birbirinden farklı kaç tane 4 basamaklı sayı vardır?
 - 5040
-* 4536
 - 9000
 - 3024
+* 4536
 - 4032
 > 9 · 9 · 8 · 7.
 
@@ -131,16 +131,16 @@ Rakamları birbirinden farklı kaç tane 4 basamaklı sayı vardır?
 Rakamları birbirinden farklı kaç tane 3 basamaklı çift sayı vardır?
 - 360
 - 288
-* 328
 - 320
 - 450
+* 328
 > Son basamak 0: 72; son basamak 2, 4, 6, 8: 256.
 
 ? coktan
 4 bitlik ikili dizilerden kaç tanesi ardışık iki 1 içermez?
+* 8
 - 5
 - 7
-* 8
 - 9
 - 16
 > 0000, 0001, 0010, 0100, 0101, 1000, 1001, 1010.
@@ -148,8 +148,8 @@ Rakamları birbirinden farklı kaç tane 3 basamaklı çift sayı vardır?
 ? coktan
 5 farklı renkte bilyeden aynı renkten 4 bilye çekmeyi garantilemek için en az kaç bilye çekilmelidir?
 - 20
-- 15
 * 16
+- 15
 - 21
 - 5
 > k(r − 1) + 1 = 5 · 3 + 1.
@@ -157,8 +157,8 @@ Rakamları birbirinden farklı kaç tane 3 basamaklı çift sayı vardır?
 ? coktan
 {1, 2, …, 10} kümesinden en az kaç sayı seçilirse ikisinin ardışık olduğu garanti edilir?
 - 5
-* 6
 - 7
+* 6
 - 10
 - 4
 > Kutular {1,2}, {3,4}, …, {9,10}: 5 kutu.
@@ -213,9 +213,9 @@ Kayıpsız bir sıkıştırma algoritmasının her n bitlik dosyayı daha kısa 
 ? coktan
 Bir kenarı 2 birim olan kare içine 5 nokta yerleştiriliyor. Hangisi her zaman doğrudur?
 - İki nokta arası en az 2 birimdir
-* İki nokta arası en fazla √2 birim olan bir çift vardır
 - Tüm noktalar bir doğru üzerindedir
 - İki nokta arası en fazla 1 birim olan bir çift vardır
+* İki nokta arası en fazla √2 birim olan bir çift vardır
 - Hiçbir şey söylenemez
 > Kare 4 birim kareye bölünür; 5 noktadan ikisi aynı küçük karede, aradaki uzaklık en fazla köşegen √2.
 
@@ -223,15 +223,15 @@ Bir kenarı 2 birim olan kare içine 5 nokta yerleştiriliyor. Hangisi her zaman
 Bir seride ilk 3 galibiyeti alan takım kazanır (en fazla 5 maç). Seri kaç farklı biçimde (galibiyet sırasıyla) sonuçlanabilir?
 - 10
 - 32
-* 20
 - 16
 - 6
+* 20
 > 3 maçta 2, 4 maçta 6, 5 maçta 12.
 
 ? coktan
 1'den 200'e kadar sayılardan en az kaç tane seçilirse, birinin diğerini böldüğü iki sayı bulunması garanti edilir?
-- 100
 * 101
+- 100
 - 150
 - 200
 - 51
@@ -249,8 +249,8 @@ Bir seride ilk 3 galibiyeti alan takım kazanır (en fazla 5 maç). Seri kaç fa
 ? coktan
 50 kişilik bir sınıfta öğrenciler 1–10 arası tam puanlarla değerlendiriliyor. En az kaç öğrencinin aynı puanı aldığı garantidir?
 - 4
-* 5
 - 6
+* 5
 - 10
 - 50
 > ⌈50/10⌉ = 5.
@@ -258,9 +258,9 @@ Bir seride ilk 3 galibiyeti alan takım kazanır (en fazla 5 maç). Seri kaç fa
 ? coktan
 Bir şirkette çalışan kimlik kodu 2 büyük harf (26) ve ardından 4 rakamdan oluşuyor; iki harf birbirinden farklı olmalı ("AA" olamaz), rakamlar tekrar edebilir. Kaç kod üretilebilir?
 - 6.760.000
-* 6.500.000
 - 6.250.000
 - 6.760.026
+* 6.500.000
 - 650.000
 > Harfler: 26 · 25 = 650; rakamlar 10⁴ ⇒ 6.500.000.
 

@@ -6,15 +6,15 @@
 A = {1, 2, 3} kümesinin kuvvet kümesinin eleman sayısı kaçtır?
 - 3
 - 6
-* 8
 - 9
 - 4
+* 8
 > |P(A)| = 2³ = 8.
 
 ? coktan
 A = {1, 2, 3, 4, 5}, B = {4, 5, 6, 7} ise A ∩ B nedir?
-- {1, 2, 3}
 * {4, 5}
+- {1, 2, 3}
 - {1, 2, 3, 4, 5, 6, 7}
 - {6, 7}
 - ∅
@@ -22,8 +22,8 @@ A = {1, 2, 3, 4, 5}, B = {4, 5, 6, 7} ise A ∩ B nedir?
 
 ? coktan
 A = {1, 2, 3, 4, 5}, B = {4, 5, 6, 7} ise A − B nedir?
-* {1, 2, 3}
 - {6, 7}
+* {1, 2, 3}
 - {4, 5}
 - {1, 2, 3, 6, 7}
 - {1, 2, 3, 4, 5}
@@ -32,28 +32,28 @@ A = {1, 2, 3, 4, 5}, B = {4, 5, 6, 7} ise A − B nedir?
 ? coktan
 |A| = 3 ve |B| = 4 ise |A × B| kaçtır?
 - 7
-* 12
 - 81
+* 12
 - 64
 - 1
 > |A × B| = |A| · |B|.
 
 ? coktan
 |∅| ve |{∅}| değerleri sırasıyla nedir?
-* 0 ve 1
 - 0 ve 0
 - 1 ve 1
 - 1 ve 0
+* 0 ve 1
 - Tanımsız ve 1
 > {∅}, elemanı boş küme olan bir elemanlı kümedir.
 
 ? coktan
 De Morgan kuralına göre (A ∪ B)' neye eşittir?
 - A' ∪ B'
-* A' ∩ B'
 - A ∩ B
 - A − B
 - (A ∩ B)'
+* A' ∩ B'
 > Birleşimin tümleyeni, tümleyenlerin kesişimidir.
 
 ? dy
@@ -100,8 +100,8 @@ U = {1, 2, 3, 4, 5} evreninde kümeleri bit dizisiyle gösteriniz: A = {1, 3, 4}
 
 ? coktan
 1'den 100'e kadar (dâhil) 2 veya 3'e bölünen kaç sayı vardır?
-- 83
 * 67
+- 83
 - 50
 - 66
 - 33
@@ -118,9 +118,9 @@ A − B kümesi aşağıdakilerden hangisine eşittir?
 
 ? coktan
 A ∪ (A ∩ B) neye eşittir?
-* A
 - B
 - A ∩ B
+* A
 - A ∪ B
 - ∅
 > Yutma kuralı.
@@ -128,25 +128,25 @@ A ∪ (A ∩ B) neye eşittir?
 ? coktan
 P(∅) kümesi nedir?
 - ∅
-* {∅}
 - {∅, {∅}}
 - Tanımsız
+* {∅}
 - {0}
 > Boş kümenin tek alt kümesi kendisidir; 2⁰ = 1 eleman.
 
 ? coktan
 |A| = 10, |B| = 15, |A ∪ B| = 20 ise |A ∩ B| kaçtır?
 - 0
-* 5
 - 10
 - 25
 - 15
+* 5
 > 20 = 10 + 15 − |A ∩ B|.
 
 ? coktan
 A ⊆ B ise aşağıdakilerden hangisi her zaman doğrudur?
-- A ∪ B = A
 * A ∩ B = A
+- A ∪ B = A
 - B − A = ∅
 - A' ⊆ B'
 - A = B
@@ -202,8 +202,8 @@ Python'da A = {1, 2, 3, 4} ve B = {3, 4, 5} için A | B, A & B, A - B ve A ^ B i
 ? coktan
 1'den 1000'e kadar (dâhil) 2, 3 veya 5'ten en az birine bölünen kaç sayı vardır?
 - 700
-- 750
 * 734
+- 750
 - 766
 - 733
 > 500 + 333 + 200 − 166 − 100 − 66 + 33 = 734.
@@ -211,8 +211,8 @@ Python'da A = {1, 2, 3, 4} ve B = {3, 4, 5} için A | B, A & B, A - B ve A ^ B i
 ? coktan
 |A| = 5 ise A'nın en az 1 elemanlı kaç alt kümesi vardır?
 - 32
-* 31
 - 25
+* 31
 - 30
 - 16
 > 2⁵ − 1 (boş küme hariç).
@@ -221,8 +221,8 @@ Python'da A = {1, 2, 3, 4} ve B = {3, 4, 5} için A | B, A & B, A - B ve A ^ B i
 |A| = 4 ise P(A) × P(A) kümesinin eleman sayısı kaçtır?
 - 16
 - 64
-* 256
 - 32
+* 256
 - 8
 > |P(A)| = 16 ⇒ 16 · 16 = 256.
 
@@ -230,9 +230,9 @@ Python'da A = {1, 2, 3, 4} ve B = {3, 4, 5} için A | B, A & B, A - B ve A ^ B i
 Hangi özdeşlik YANLIŞTIR?
 - A − (B ∪ C) = (A − B) ∩ (A − C)
 - A − (B ∩ C) = (A − B) ∪ (A − C)
-* A − (B − C) = (A − B) − C
 - (A')' = A
 - A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)
+* A − (B − C) = (A − B) − C
 > A = B = C = {1}: A − (B − C) = {1}, (A − B) − C = ∅.
 
 ? coktan
@@ -247,8 +247,8 @@ Bir ankette 100 kişiden 60'ı çay, 50'si kahve, 30'u meyve suyu içiyor; 20'si
 ? coktan
 {x ∈ ℤ | x² < 10} kümesinin eleman sayısı kaçtır?
 - 3
-- 6
 * 7
+- 6
 - 4
 - 10
 > x ∈ {−3, −2, −1, 0, 1, 2, 3}.

@@ -5,8 +5,8 @@
 ? coktan
 A = {1, 2, 3}, B = {a, b} için aşağıdakilerden hangisi A'dan B'ye bir fonksiyondur?
 - {(1, a), (2, b)}
-* {(1, a), (2, a), (3, b)}
 - {(1, a), (1, b), (2, a), (3, b)}
+* {(1, a), (2, a), (3, b)}
 - {(1, a), (2, b), (4, a)}
 - {(a, 1), (b, 2)}
 > A'nın her elemanı tam bir elemana eşlenmelidir.
@@ -14,19 +14,19 @@ A = {1, 2, 3}, B = {a, b} için aşağıdakilerden hangisi A'dan B'ye bir fonksi
 ? coktan
 ⌊−3,7⌋ değeri nedir?
 - −3
-* −4
 - 3
 - 4
+* −4
 - −3,7
 > −3,7'den küçük veya eşit en büyük tam sayı −4'tür.
 
 ? coktan
 ⌈3,2⌉ değeri nedir?
 - 3
-* 4
 - 3,2
 - −3
 - 2
+* 4
 > 3,2'den büyük veya eşit en küçük tam sayı 4'tür.
 
 ? coktan
@@ -116,24 +116,24 @@ f: ℝ → ℝ, f(x) = x² için doğru ifade hangisidir?
 f: [0, ∞) → [0, ∞), f(x) = x² için doğru ifade hangisidir?
 - Yalnızca birebir
 - Yalnızca örten
-* Birebir-örten
 - Hiçbiri
 - Fonksiyon değil
+* Birebir-örten
 > Tanım ve değer kümesi değişince özellikler değişir; tersi √x'tir.
 
 ? coktan
 |A| = |B| = 5 ise A'dan B'ye kaç birebir-örten fonksiyon vardır?
+* 120
 - 25
 - 3125
-* 120
 - 5
 - 32
 > 5! = 120.
 
 ? coktan
 f(x) = (x + 2)/3 ise f⁻¹(x) nedir?
-* 3x − 2
 - 3x + 2
+* 3x − 2
 - (x − 2)/3
 - x/3 + 2
 - 2x − 3
@@ -152,8 +152,8 @@ f(x) = (x + 2)/3 ise f⁻¹(x) nedir?
 f(x) = ⌊x/2⌋ (ℤ → ℤ) için doğru ifade hangisidir?
 - Birebir-örten
 - Birebir, örten değil
-* Örten, birebir değil
 - Ne birebir ne örten
+* Örten, birebir değil
 - Fonksiyon değil
 > f(0) = f(1); her b için f(2b) = b.
 
@@ -208,15 +208,15 @@ f: {1, 2, 3, 4} → {a, b, c, d}, f(1) = b, f(2) = d, f(3) = a, f(4) = c fonksiy
 5 elemanlı bir kümeden 3 elemanlı bir kümeye kaç örten fonksiyon vardır?
 - 60
 - 243
-* 150
 - 125
 - 90
+* 150
 > 3⁵ − 3 · 2⁵ + 3 · 1⁵ = 243 − 96 + 3 = 150.
 
 ? coktan
 Her gerçek x için aşağıdakilerden hangisi her zaman doğrudur?
-- ⌊2x⌋ = 2⌊x⌋
 * ⌊−x⌋ = −⌈x⌉
+- ⌊2x⌋ = 2⌊x⌋
 - ⌈x⌉ = ⌊x⌋ + 1
 - ⌊x + y⌋ = ⌊x⌋ + ⌊y⌋
 - ⌈x/2⌉ = ⌊x/2⌋
@@ -224,8 +224,8 @@ Her gerçek x için aşağıdakilerden hangisi her zaman doğrudur?
 
 ? coktan
 f ∘ g birebir ise aşağıdakilerden hangisi kesinlikle doğrudur?
-* g birebirdir
 - f birebirdir
+* g birebirdir
 - f örtendir
 - g örtendir
 - f ve g birebir-örtendir
@@ -234,8 +234,8 @@ f ∘ g birebir ise aşağıdakilerden hangisi kesinlikle doğrudur?
 ? coktan
 |A| = 3 ve |B| = 2 için A'dan B'ye kaç fonksiyon örten değildir?
 - 6
-* 2
 - 8
+* 2
 - 0
 - 4
 > Toplam 2³ = 8, örten 8 − 2 = 6; örten olmayan sabit fonksiyonlar: 2.
@@ -244,8 +244,8 @@ f ∘ g birebir ise aşağıdakilerden hangisi kesinlikle doğrudur?
 f: ℤ × ℤ → ℤ, f(m, n) = m + n için doğru ifade hangisidir?
 - Birebir-örten
 - Birebir, örten değil
-* Örten, birebir değil
 - Ne birebir ne örten
+* Örten, birebir değil
 - Fonksiyon değil
 > f(k, 0) = k (örten); f(1, 0) = f(0, 1) (birebir değil).
 
@@ -253,9 +253,9 @@ f: ℤ × ℤ → ℤ, f(m, n) = m + n için doğru ifade hangisidir?
 n bitlik ikili dizilerden {0, 1}'e kaç fonksiyon (Boole fonksiyonu) tanımlanabilir?
 - 2ⁿ
 - n²
-* 2^(2ⁿ)
 - 2n
 - n!
+* 2^(2ⁿ)
 > Tanım kümesi 2ⁿ elemanlı, her elemana 2 seçenek.
 
 ? dy

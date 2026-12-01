@@ -5,16 +5,16 @@
 ? coktan
 aₙ = 2aₙ₋₁ + 3, a₀ = 1 bağıntısında a₃ kaçtır?
 - 13
-* 29
 - 61
 - 25
 - 31
+* 29
 > a₁ = 5, a₂ = 13, a₃ = 29.
 
 ? coktan
 aₙ = 5aₙ₋₁ − 6aₙ₋₂ bağıntısının karakteristik denklemi hangisidir?
-- r² + 5r − 6 = 0
 * r² − 5r + 6 = 0
+- r² + 5r − 6 = 0
 - r² − 6r + 5 = 0
 - r − 5 = 0
 - r² + 5r + 6 = 0
@@ -23,8 +23,8 @@ aₙ = 5aₙ₋₁ − 6aₙ₋₂ bağıntısının karakteristik denklemi hang
 ? coktan
 Hanoi kulelerinde 5 disk için en az kaç hamle gerekir?
 - 15
-- 25
 * 31
+- 25
 - 32
 - 63
 > Hₙ = 2ⁿ − 1.
@@ -42,8 +42,8 @@ Karakteristik denklemin kökleri r₁ = r₂ = 3 ise genel çözüm hangisidir?
 Aşağıdakilerden hangisi doğrusal homojen sabit katsayılı bir yineleme bağıntısıdır?
 - aₙ = aₙ₋₁² + 1
 - aₙ = n · aₙ₋₁
-* aₙ = 4aₙ₋₁ − 4aₙ₋₂
 - aₙ = 2aₙ₋₁ + 3
+* aₙ = 4aₙ₋₁ − 4aₙ₋₂
 - aₙ = aₙ₋₁ · aₙ₋₂
 > Kare, n'ye bağlı katsayı, sabit terim veya çarpım içermez.
 
@@ -86,17 +86,17 @@ aₙ = 4aₙ₋₁ − 4aₙ₋₂, a₀ = 1, a₁ = 4 bağıntısını çözün
 
 ? coktan
 aₙ = aₙ₋₁ + 2aₙ₋₂, a₀ = 2, a₁ = 7 bağıntısının çözümü hangisidir?
-* aₙ = 3 · 2ⁿ − (−1)ⁿ
 - aₙ = 2ⁿ + (−1)ⁿ
 - aₙ = 3 · 2ⁿ + (−1)ⁿ
 - aₙ = 2 · 3ⁿ − 1
 - aₙ = 7 · 2ⁿ − 5
+* aₙ = 3 · 2ⁿ − (−1)ⁿ
 > Kökler 2 ve −1; α = 3, β = −1.
 
 ? coktan
 Ardışık iki 1 içermeyen n uzunluğundaki bit dizilerinin sayısı aₙ için doğru bağıntı hangisidir?
-- aₙ = 2aₙ₋₁
 * aₙ = aₙ₋₁ + aₙ₋₂
+- aₙ = 2aₙ₋₁
 - aₙ = aₙ₋₁ + 1
 - aₙ = aₙ₋₁ · aₙ₋₂
 - aₙ = 2aₙ₋₁ − aₙ₋₂
@@ -105,8 +105,8 @@ Ardışık iki 1 içermeyen n uzunluğundaki bit dizilerinin sayısı aₙ için
 ? coktan
 aₙ = 3aₙ₋₁ + 4 bağıntısı için özel çözüm hangisidir?
 - aₙ = 4
-- aₙ = 3ⁿ
 * aₙ = −2
+- aₙ = 3ⁿ
 - aₙ = 2
 - aₙ = 4n
 > A = 3A + 4 ⇒ A = −2.
@@ -123,9 +123,9 @@ aₙ = 3aₙ₋₁ + 3ⁿ için özel çözüm hangi biçimde denenmelidir?
 ? coktan
 Bir merdiven her adımda 1 veya 2 basamak çıkılarak tırmanılıyor. 6 basamaklı merdiven kaç farklı biçimde çıkılır?
 - 8
-* 13
 - 21
 - 6
+* 13
 - 64
 > cₙ = cₙ₋₁ + cₙ₋₂, c₁ = 1, c₂ = 2 ⇒ 1, 2, 3, 5, 8, 13.
 
@@ -174,16 +174,16 @@ Genel konumdaki n doğrunun (hiçbir ikisi paralel değil, hiçbir üçü tek no
 ? coktan
 aₙ = 3aₙ₋₁ + 2ⁿ, a₀ = 1 bağıntısının çözümü hangisidir?
 - aₙ = 3ⁿ + 2ⁿ
-* aₙ = 3ⁿ⁺¹ − 2ⁿ⁺¹
 - aₙ = 2 · 3ⁿ − 2ⁿ
 - aₙ = 3ⁿ − 2ⁿ⁺¹
 - aₙ = 3ⁿ⁺¹ − 2ⁿ
+* aₙ = 3ⁿ⁺¹ − 2ⁿ⁺¹
 > Özel çözüm −2 · 2ⁿ, α = 3.
 
 ? coktan
 aₙ = aₙ₋₁ + 3 bağıntısının özel çözümü için hangi biçim denenmelidir?
-- A
 * An
+- A
 - A3ⁿ
 - An²
 - A + 3
@@ -201,8 +201,8 @@ Fibonacci dizisinin karakteristik denkleminin kökleri hangileridir?
 ? coktan
 Bir mesaj iletim sisteminde 1 birimlik ve 2 birimlik iki tür sinyal (2 birimlik sinyal 2 farklı türde) kullanılıyor. n birimlik mesaj sayısı mₙ için bağıntı hangisidir?
 - mₙ = mₙ₋₁ + mₙ₋₂
-* mₙ = mₙ₋₁ + 2mₙ₋₂
 - mₙ = 2mₙ₋₁ + mₙ₋₂
+* mₙ = mₙ₋₁ + 2mₙ₋₂
 - mₙ = 3mₙ₋₁
 - mₙ = mₙ₋₁ · mₙ₋₂
 > Son sinyal 1 birimlik (1 tür) veya 2 birimlik (2 tür).
@@ -211,8 +211,8 @@ Bir mesaj iletim sisteminde 1 birimlik ve 2 birimlik iki tür sinyal (2 birimlik
 T(n) = 2T(n/2) + n, T(1) = 1 (n, 2'nin kuvveti) bağıntısının çözümü hangisidir?
 - T(n) = n²
 - T(n) = 2n
-* T(n) = n log₂ n + n
 - T(n) = log₂ n
+* T(n) = n log₂ n + n
 - T(n) = n + log₂ n
 > n = 2ᵏ için T(2ᵏ)/2ᵏ = T(2ᵏ⁻¹)/2ᵏ⁻¹ + 1 ⇒ k + 1.
 

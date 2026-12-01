@@ -4,9 +4,9 @@
 
 ? coktan
 Aşağıdakilerden hangisi bir önermedir?
+* 2 + 3 = 7
 - Saat kaç?
 - Kapıyı kapat.
-* 2 + 3 = 7
 - x + 1 = 5
 - Ne güzel bir gün!
 > Önerme, doğru ya da yanlış olan bir bildirim cümlesidir; 2 + 3 = 7 yanlış bir önermedir.
@@ -14,8 +14,8 @@ Aşağıdakilerden hangisi bir önermedir?
 ? coktan
 p → q önermesi hangi durumda yanlıştır?
 - p yanlış, q doğru
-- p yanlış, q yanlış
 * p doğru, q yanlış
+- p yanlış, q yanlış
 - p doğru, q doğru
 - Hiçbir zaman
 > Koşullu önerme yalnızca "doğru ⇒ yanlış" durumunda yanlıştır.
@@ -23,8 +23,8 @@ p → q önermesi hangi durumda yanlıştır?
 ? coktan
 p ∧ q hangi durumda doğrudur?
 - En az biri doğruysa
-* İkisi de doğruysa
 - Tam olarak biri doğruysa
+* İkisi de doğruysa
 - İkisi de yanlışsa
 - p doğruysa
 > "Ve" bağlacı her iki önermenin de doğru olmasını ister.
@@ -33,18 +33,18 @@ p ∧ q hangi durumda doğrudur?
 3 önerme içeren bir ifadenin doğruluk tablosunda kaç satır vardır?
 - 3
 - 6
-* 8
 - 9
+* 8
 - 16
 > 2³ = 8.
 
 ? coktan
 ¬(p ∧ q) ifadesinin De Morgan kuralına göre denki hangisidir?
 - ¬p ∧ ¬q
-* ¬p ∨ ¬q
 - p ∨ q
 - ¬p ∧ q
 - p ∧ ¬q
+* ¬p ∨ ¬q
 > "Ve"nin değili, değillerin "veya"sıdır.
 
 ? coktan
@@ -101,8 +101,8 @@ p → q ≡ ¬p ∨ q denkliğini doğruluk tablosuyla gösteriniz.
 ? coktan
 p → q'nun karşıt tersi (contrapositive) hangisidir?
 - q → p
-- ¬p → ¬q
 * ¬q → ¬p
+- ¬p → ¬q
 - ¬q → p
 - p → ¬q
 > Karşıt ters asıl önermeye denktir.
@@ -110,8 +110,8 @@ p → q'nun karşıt tersi (contrapositive) hangisidir?
 ? coktan
 ¬(p → q) ifadesinin denki hangisidir?
 - ¬p → ¬q
-* p ∧ ¬q
 - ¬p ∨ q
+* p ∧ ¬q
 - ¬p ∧ q
 - p ∨ ¬q
 > ¬(¬p ∨ q) ≡ p ∧ ¬q.
@@ -120,24 +120,24 @@ p → q'nun karşıt tersi (contrapositive) hangisidir?
 (p ∨ q) ∧ ¬r ifadesi kaç satırda doğrudur (p, q, r)?
 - 1
 - 2
-* 3
 - 4
+* 3
 - 6
 > r yanlış olmalı (4 satır) ve p ∨ q doğru olmalı (bunların 3'ü).
 
 ? coktan
 [p ∧ (p → q)] → q ifadesi nedir?
-* Totoloji (modus ponens)
 - Çelişki
 - Olumsallık
 - p'ye denk
 - q'ya denk
+* Totoloji (modus ponens)
 > p ve "p ise q" doğruysa q da doğrudur.
 
 ? coktan
 p ⊕ q (özel veya) hangi durumda doğrudur?
-- İkisi de doğruysa
 * Tam olarak biri doğruysa
+- İkisi de doğruysa
 - İkisi de yanlışsa
 - En az biri doğruysa
 - Hiçbir zaman
@@ -145,8 +145,8 @@ p ⊕ q (özel veya) hangi durumda doğrudur?
 
 ? coktan
 p ∨ (p ∧ q) ifadesi neye denktir?
-* p
 - q
+* p
 - p ∧ q
 - p ∨ q
 - D (doğru)
@@ -192,8 +192,8 @@ p ↔ q ≡ (p → q) ∧ (q → p) denkliğini doğruluk tablosuyla gösteriniz
 ? coktan
 4 önermeli bir ifadenin doğruluk tablosunda kaç satır vardır?
 - 8
-* 16
 - 4
+* 16
 - 32
 - 12
 > 2⁴ = 16.
@@ -202,8 +202,8 @@ p ↔ q ≡ (p → q) ∧ (q → p) denkliğini doğruluk tablosuyla gösteriniz
 İki önermeli (p, q) birbirinden farklı kaç Boole fonksiyonu (doğruluk tablosu son sütunu) vardır?
 - 4
 - 8
-* 16
 - 2
+* 16
 - 32
 > 4 satırın her biri D veya Y: 2⁴ = 16.
 
@@ -212,14 +212,14 @@ Aşağıdakilerden hangisi bir totoloji DEĞİLDİR?
 - (p ∧ q) → p
 - p → (p ∨ q)
 - [(p ∨ q) ∧ ¬p] → q
-* (p → q) → (q → p)
 - (p → q) ↔ (¬q → ¬p)
+* (p → q) → (q → p)
 > p = Y, q = D için (D) → (Y) = Y.
 
 ? coktan
 C dilinde `!(a > 0 && b > 0)` ifadesinin De Morgan ile denki hangisidir?
-- a <= 0 && b <= 0
 * a <= 0 || b <= 0
+- a <= 0 && b <= 0
 - a < 0 || b < 0
 - !(a > 0) && b > 0
 - a > 0 || b > 0
@@ -236,9 +236,9 @@ p: "Sınavı geçtim", q: "Ödevi yaptım" olsun. "Ödevi yapmadıysam sınavı 
 
 ? coktan
 "p yalnızca q ise" (p only if q) ifadesinin sembolik karşılığı nedir?
-* p → q
 - q → p
 - p ↔ q
+* p → q
 - ¬p → q
 - p ∧ q
 > "Yalnızca … ise" gerek koşulu belirtir: p doğruysa q mutlaka doğrudur.

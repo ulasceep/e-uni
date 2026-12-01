@@ -4,26 +4,26 @@
 
 ? coktan
 ∀x P(x) ifadesi nasıl okunur?
-* Her x için P(x)
 - Bazı x'ler için P(x)
 - Hiçbir x için P(x)
 - Yalnızca bir x için P(x)
+* Her x için P(x)
 - P(x) yanlıştır
 > ∀ evrensel niceleyicidir.
 
 ? coktan
 ∃x P(x) ifadesinin doğru olması için ne yeterlidir?
 - Tüm x'ler için P(x)'in doğru olması
-* P(x)'i doğru yapan en az bir x bulunması
 - Hiçbir x için P(x)'in doğru olmaması
 - P(x)'in bir totoloji olması
 - Tanım kümesinin sonsuz olması
+* P(x)'i doğru yapan en az bir x bulunması
 > Varlıksal ifade için tek örnek yeterlidir.
 
 ? coktan
 ¬∀x P(x) ifadesinin denki hangisidir?
-- ∀x ¬P(x)
 * ∃x ¬P(x)
+- ∀x ¬P(x)
 - ∃x P(x)
 - ¬∃x P(x)
 - ∀x P(x)
@@ -31,8 +31,8 @@
 
 ? coktan
 Tanım kümesi tam sayılar olmak üzere ∀x (x² ≥ 0) ifadesi nedir?
-* Doğru
 - Yanlış
+* Doğru
 - Önerme değil
 - Tanım kümesine bağlı değil
 - Belirsiz
@@ -41,8 +41,8 @@ Tanım kümesi tam sayılar olmak üzere ∀x (x² ≥ 0) ifadesi nedir?
 ? coktan
 P(x): "x > 3" yüklemi için P(2) nedir?
 - Doğru
-* Yanlış
 - Önerme değil
+* Yanlış
 - Belirsiz
 - 3
 > 2 > 3 yanlıştır.
@@ -50,9 +50,9 @@ P(x): "x > 3" yüklemi için P(2) nedir?
 ? coktan
 "Her öğrenci ödevini yaptı" önermesinin değili hangisidir?
 - Hiçbir öğrenci ödevini yapmadı.
-* Ödevini yapmayan en az bir öğrenci var.
 - Bazı öğrenciler ödevini yaptı.
 - Her öğrenci ödevini yapmadı (hiçbiri).
+* Ödevini yapmayan en az bir öğrenci var.
 - Öğrenci yok.
 > ¬∀x P(x) ≡ ∃x ¬P(x).
 
@@ -95,17 +95,17 @@ Python'da `all()` ve `any()` fonksiyonlarının ∀ ve ∃ niceleyicileriyle ili
 
 ? coktan
 Tanım kümesi tam sayılar olmak üzere ∀x ∃y (x + y = 0) ifadesi nedir?
-* Doğru
 - Yanlış
 - Önerme değil
 - Yalnızca pozitifler için doğru
 - Belirsiz
+* Doğru
 > Her x için y = −x seçilebilir.
 
 ? coktan
 Aynı tanım kümesinde ∃y ∀x (x + y = 0) ifadesi nedir?
-- Doğru
 * Yanlış
+- Doğru
 - Önerme değil
 - y = 0 için doğru
 - Belirsiz
@@ -113,8 +113,8 @@ Aynı tanım kümesinde ∃y ∀x (x + y = 0) ifadesi nedir?
 
 ? coktan
 "Her pozitif x için x² > 0" önermesinin doğru sembolik gösterimi hangisidir?
-* ∀x (x > 0 → x² > 0)
 - ∀x (x > 0 ∧ x² > 0)
+* ∀x (x > 0 → x² > 0)
 - ∃x (x > 0 ∧ x² > 0)
 - ∃x (x > 0 → x² > 0)
 - ∀x (x² > 0 → x > 0)
@@ -123,8 +123,8 @@ Aynı tanım kümesinde ∃y ∀x (x + y = 0) ifadesi nedir?
 ? coktan
 ¬∃x (P(x) ∧ Q(x)) ifadesinin denki hangisidir?
 - ∃x (¬P(x) ∧ ¬Q(x))
-* ∀x (P(x) → ¬Q(x))
 - ∀x (P(x) ∧ ¬Q(x))
+* ∀x (P(x) → ¬Q(x))
 - ∃x (P(x) → Q(x))
 - ∀x (¬P(x) ∧ ¬Q(x))
 > ∀x ¬(P ∧ Q) ≡ ∀x (¬P ∨ ¬Q) ≡ ∀x (P → ¬Q).
@@ -132,19 +132,19 @@ Aynı tanım kümesinde ∃y ∀x (x + y = 0) ifadesi nedir?
 ? coktan
 A(x, y): "x, y'yi tanıyor" olmak üzere "Herkesin tanıdığı biri var" cümlesinin gösterimi hangisidir?
 - ∀x ∃y A(x, y)
-* ∃y ∀x A(x, y)
 - ∀x ∀y A(x, y)
 - ∃x ∃y A(x, y)
+* ∃y ∀x A(x, y)
 - ∀y ∃x A(x, y)
 > Tek bir y kişisi var ve herkes onu tanıyor.
 
 ? coktan
 Pozitif tam sayılarda ∃x ∀y (x ≤ y) ifadesi nedir?
-* Doğru (x = 1)
 - Yanlış
 - Önerme değil
 - Yalnızca sonlu kümelerde doğru
 - Belirsiz
+* Doğru (x = 1)
 > 1 tüm pozitif tam sayılardan küçük veya eşittir.
 
 ? dy
@@ -186,8 +186,8 @@ Kısıtlı niceleyicilerde neden ∀ ile "→", ∃ ile "∧" kullanıldığın�
 
 ? coktan
 Tanım kümesi gerçek sayılar olmak üzere ∀x ∃y (y² = x) ifadesi nedir?
-- Doğru
 * Yanlış (negatif x için y yok)
+- Doğru
 - Önerme değil
 - Yalnızca tam sayılarda doğru
 - Belirsiz
@@ -205,28 +205,28 @@ Tanım kümesi gerçek sayılar olmak üzere ∀x ∃y (y² = x) ifadesi nedir?
 ? coktan
 Bir f fonksiyonunun limitinin tanımında "∀ε > 0 ∃δ > 0 …" ifadesindeki niceleyici sırası değiştirilip "∃δ > 0 ∀ε > 0 …" yazılırsa ne olur?
 - Anlam değişmez
-* δ artık ε'a bağlı seçilemez; ifade çok daha güçlü (genellikle farklı) bir iddiaya dönüşür
 - İfade her zaman doğru olur
+* δ artık ε'a bağlı seçilemez; ifade çok daha güçlü (genellikle farklı) bir iddiaya dönüşür
 - İfade önerme olmaktan çıkar
 - Yalnızca sürekli fonksiyonlar için anlam değişir
 > ∀∃ sırası, ikinci değişkenin birincisine bağlı seçilmesine izin verir.
 
 ? coktan
 Tanım kümesi boş küme ise ∀x P(x) ve ∃x P(x) ifadelerinin değerleri nedir?
-* ∀ doğru, ∃ yanlış
 - İkisi de doğru
 - İkisi de yanlış
 - ∀ yanlış, ∃ doğru
+* ∀ doğru, ∃ yanlış
 - İkisi de önerme değil
 > Boş kümede karşı örnek de örnek de yoktur.
 
 ? coktan
 "Bir sayı asal ise ve 2'den büyükse tektir" önermesinin sembolik gösterimi hangisidir (A(x): asal, T(x): tek)?
 - ∃x (A(x) ∧ x > 2 ∧ T(x))
-* ∀x ((A(x) ∧ x > 2) → T(x))
 - ∀x (A(x) ∧ x > 2 ∧ T(x))
 - ∀x (T(x) → A(x) ∧ x > 2)
 - ∃x ((A(x) ∧ x > 2) → T(x))
+* ∀x ((A(x) ∧ x > 2) → T(x))
 > Genel bir kural evrensel niceleyici ve koşulla yazılır.
 
 ? coktan

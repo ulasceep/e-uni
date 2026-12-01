@@ -4,8 +4,8 @@
 
 ? coktan
 1 + 2 + 3 + … + 100 toplamı kaçtır?
-- 10000
 * 5050
+- 10000
 - 5000
 - 5100
 - 4950
@@ -13,8 +13,8 @@
 
 ? coktan
 3, 7, 11, 15, … aritmetik dizisinin genel terimi (a₀ = 3) hangisidir?
-* aₙ = 3 + 4n
 - aₙ = 4 + 3n
+* aₙ = 3 + 4n
 - aₙ = 3 · 4ⁿ
 - aₙ = 4n − 1
 - aₙ = n + 3
@@ -32,26 +32,26 @@
 ? coktan
 1, 3, 7, 15, 31, … dizisinin genel terimi (n ≥ 1) hangisidir?
 - 2n − 1
-* 2ⁿ − 1
 - n² − 1
 - 2ⁿ + 1
+* 2ⁿ − 1
 - 3n − 2
 > 2¹ − 1 = 1, 2² − 1 = 3, 2³ − 1 = 7.
 
 ? coktan
 Σₖ₌₃¹⁰ aₖ toplamında kaç terim vardır?
 - 7
-* 8
 - 10
 - 13
 - 9
+* 8
 > 10 − 3 + 1 = 8.
 
 ? coktan
 1 + 2 + 4 + … + 2¹⁰ toplamı kaçtır?
+* 2047
 - 1024
 - 2048
-* 2047
 - 1023
 - 2046
 > 2¹¹ − 1 = 2047.
@@ -130,33 +130,33 @@ Geometrik toplam formülünü (Σₖ₌₀ⁿ rᵏ = (rⁿ⁺¹ − 1)/(r − 1)
 Σₖ₌₀^∞ (1/3)ᵏ sonsuz toplamı kaçtır?
 - 1/3
 - 3
-* 3/2
 - 2/3
+* 3/2
 - Sonsuz
 > 1/(1 − 1/3) = 3/2.
 
 ? coktan
 İlk 20 tek pozitif tam sayının toplamı kaçtır?
 - 200
-* 400
 - 210
 - 420
 - 380
+* 400
 > Σ (2k − 1) = n² = 400.
 
 ? coktan
 Aşağıdaki kümelerden hangisi sayılamazdır?
+* (0, 1) aralığındaki gerçek sayılar
 - ℤ
 - ℚ
 - Çift doğal sayılar
-* (0, 1) aralığındaki gerçek sayılar
 - Sonlu karakter dizileri
 > Cantor'un köşegen yöntemiyle gösterilir.
 
 ? coktan
 Σₖ₌₁ⁿ (3k + 2) toplamının kapalı biçimi hangisidir?
-* (3n² + 7n)/2
 - 3n² + 2n
+* (3n² + 7n)/2
 - (3n² + 3n)/2
 - 3n(n + 1) + 2
 - (3n² + 7n)/3
@@ -212,8 +212,8 @@ Bir algoritma her adımda bir önceki adımın iki katı iş yapıyor: 1. adım 
 ? coktan
 Σₖ₌₁⁵⁰ 1/((2k − 1)(2k + 1)) toplamı kaçtır?
 - 1/2
-* 50/101
 - 100/101
+* 50/101
 - 49/99
 - 51/101
 > (1/2)(1 − 1/101) = 50/101.
@@ -222,8 +222,8 @@ Bir algoritma her adımda bir önceki adımın iki katı iş yapıyor: 1. adım 
 Σₖ₌₁⁵ k · 2ᵏ toplamı kaçtır?
 - 160
 - 200
-* 258
 - 310
+* 258
 - 128
 > 2 + 8 + 24 + 64 + 160 = 258.
 
@@ -231,16 +231,16 @@ Bir algoritma her adımda bir önceki adımın iki katı iş yapıyor: 1. adım 
 Σₖ₌₁ⁿ k(k + 1) toplamının kapalı biçimi hangisidir?
 - n(n + 1)/2
 - n²(n + 1)/2
-* n(n + 1)(n + 2)/3
 - n(n + 1)(2n + 1)/6
 - (n + 1)³/3
+* n(n + 1)(n + 2)/3
 > Σ k² + Σ k = n(n + 1)(2n + 1)/6 + n(n + 1)/2 = n(n + 1)(n + 2)/3.
 
 ? coktan
 Cantor'un köşegen yönteminin gösterdiği sonuç hangisidir?
+* (0, 1) aralığındaki gerçek sayılar listelenemez
 - ℚ sayılabilirdir
 - ℤ sayılabilirdir
-* (0, 1) aralığındaki gerçek sayılar listelenemez
 - Asal sayılar sonsuzdur
 - ℕ × ℕ sayılamazdır
 > Her listede olmayan bir sayı köşegenden kurulur.
@@ -257,8 +257,8 @@ Tüm bilgisayar programlarının kümesi ile ℕ'den {0, 1}'e tüm fonksiyonlar�
 ? coktan
 Σₖ₌₁¹⁰ 1/(k(k + 2)) toplamı kaçtır?
 - 10/12
-* 175/264
 - 1/2
+* 175/264
 - 3/4
 - 65/132
 > (1/2)(1 + 1/2 − 1/11 − 1/12) = 175/264.

@@ -7,14 +7,14 @@
 - 9
 - 8
 - 64
-* 512
 - 27
+* 512
 > 2^(3²) = 2⁹.
 
 ? coktan
 ℤ üzerindeki ≤ bağıntısı için hangisi YANLIŞTIR?
-- Yansıyandır
 * Simetriktir
+- Yansıyandır
 - Ters simetriktir
 - Geçişmelidir
 - Bir kısmi sıralamadır
@@ -22,8 +22,8 @@
 
 ? coktan
 Bir bağıntının matrisinde köşegenin tamamı 1 ise bağıntı hangi özelliğe sahiptir?
-* Yansıyan
 - Simetrik
+* Yansıyan
 - Ters simetrik
 - Geçişmeli
 - Fonksiyon
@@ -32,8 +32,8 @@ Bir bağıntının matrisinde köşegenin tamamı 1 ise bağıntı hangi özelli
 ? coktan
 Bağıntı matrisi M için M = Mᵀ olması hangi özelliği gösterir?
 - Yansıma
-* Simetri
 - Ters simetri
+* Simetri
 - Geçişme
 - Yansımasızlık
 > (i, j) ve (j, i) girdileri eşittir.
@@ -41,9 +41,9 @@ Bağıntı matrisi M için M = Mᵀ olması hangi özelliği gösterir?
 ? coktan
 R = {(1, 2), (2, 3), (3, 4)} ise R² nedir?
 - {(1, 2), (2, 3)}
-* {(1, 3), (2, 4)}
 - {(1, 4)}
 - {(1, 3), (2, 4), (1, 4)}
+* {(1, 3), (2, 4)}
 - ∅
 > İki adımda ulaşılanlar.
 
@@ -90,8 +90,8 @@ A = {1, 2, 3, 4} üzerinde R = {(1,1), (1,2), (2,1), (2,2), (3,4), (4,1), (4,4)}
 
 ? coktan
 |A| = 3 ise A üzerindeki simetrik bağıntıların sayısı kaçtır?
-- 512
 * 64
+- 512
 - 8
 - 216
 - 27
@@ -100,17 +100,17 @@ A = {1, 2, 3, 4} üzerinde R = {(1,1), (1,2), (2,1), (2,2), (3,4), (4,1), (4,4)}
 ? coktan
 R = {(1, 2), (2, 1), (2, 3)} bağıntısının (A = {1, 2, 3}) geçişmeli kapanışı kaç eleman içerir?
 - 3
+* 6
 - 4
 - 5
-* 6
 - 9
 > {(1,1), (1,2), (1,3), (2,1), (2,2), (2,3)}.
 
 ? coktan
 R ve S simetrik ise aşağıdakilerden hangisi her zaman simetriktir?
-* R ∩ S
 - R ∪ {(1, 2)}
 - S ∘ R
+* R ∩ S
 - R ∘ S
 - R × S
 > (a, b) ∈ R ∩ S ⇒ (b, a) her ikisinde de vardır. Bileşke simetrik olmayabilir.
@@ -118,9 +118,9 @@ R ve S simetrik ise aşağıdakilerden hangisi her zaman simetriktir?
 ? coktan
 Bir bağıntının yansımalı kapanışı nasıl elde edilir?
 - R ∪ R⁻¹
-* R ∪ {(a, a) | a ∈ A}
 - R ∪ R²
 - R ∩ R⁻¹
+* R ∪ {(a, a) | a ∈ A}
 - R ∘ R
 > Eksik döngüler eklenir.
 
@@ -165,34 +165,34 @@ R ⊆ A × B ve S ⊆ B × C bağıntıları için S ∘ R bileşkesini tanımla
 |A| = 3 ise A üzerindeki ters simetrik bağıntıların sayısı kaçtır?
 - 64
 - 27
-* 216
 - 512
 - 8
+* 216
 > Köşegen 2³; her {i, j} çifti için 3 seçenek (hiçbiri, yalnız (i,j), yalnız (j,i)): 3³.
 
 ? coktan
 R = {(1, 4), (2, 1), (2, 3), (3, 1), (4, 3)} (A = {1, 2, 3, 4}) bağıntısının geçişmeli kapanışında hangi çift YOKTUR?
+* (1, 2)
 - (1, 1)
 - (2, 4)
 - (4, 4)
-* (1, 2)
 - (3, 3)
 > 2'ye gelen ok yok; hiçbir düğümden 2'ye ulaşılamaz.
 
 ? coktan
 Warshall algoritmasının zaman karmaşıklığı nedir (n düğüm)?
 - O(n)
-- O(n²)
 * O(n³)
+- O(n²)
 - O(n⁴)
 - O(2ⁿ)
 > Üç iç içe döngü.
 
 ? coktan
 Bir R bağıntısı için "R geçişmelidir ⇔ R² ⊆ R" ifadesi için doğru olan hangisidir?
-* Her zaman doğrudur
 - Yalnızca simetrik bağıntılarda doğrudur
 - Yalnızca yansıyan bağıntılarda doğrudur
+* Her zaman doğrudur
 - Yanlıştır
 - Yalnızca sonlu kümelerde doğrudur
 > (a, c) ∈ R² ⇔ ∃b: (a, b), (b, c) ∈ R.
@@ -200,9 +200,9 @@ Bir R bağıntısı için "R geçişmelidir ⇔ R² ⊆ R" ifadesi için doğru 
 ? coktan
 R simetrik ve geçişmeli ise ve her a için (a, b) ∈ R olan bir b varsa, R için hangisi doğrudur?
 - Ters simetriktir
-* Yansıyandır
 - Boş bağıntıdır
 - Tümel bağıntıdır (A × A)
+* Yansıyandır
 - Fonksiyondur
 > (a, b) ∈ R ⇒ (b, a) ∈ R (simetri) ⇒ (a, a) ∈ R (geçişme).
 

@@ -4,17 +4,17 @@
 
 ? coktan
 Bir bağıntının denklik bağıntısı olması için hangi üç özelliğe sahip olması gerekir?
-* Yansıyan, simetrik, geçişmeli
 - Yansıyan, ters simetrik, geçişmeli
 - Simetrik, ters simetrik, geçişmeli
 - Yansıyan, simetrik, ters simetrik
 - Yalnızca geçişmeli
+* Yansıyan, simetrik, geçişmeli
 > Ters simetrik yerine simetrik olması kısmi sıralamadan ayıran özelliktir.
 
 ? coktan
 −17 sayısının mod 5'teki kalanı (0 ≤ r < 5) kaçtır?
-- 2
 * 3
+- 2
 - −2
 - 4
 - 1
@@ -32,8 +32,8 @@ Bir bağıntının denklik bağıntısı olması için hangi üç özelliğe sah
 ? coktan
 Aşağıdakilerden hangisi bir kısmi sıralamadır?
 - (ℤ, <)
-* (ℤ⁺, |)
 - (ℤ, ≡ mod 3)
+* (ℤ⁺, |)
 - (ℤ, ≠)
 - (İnsanlar, "arkadaştır")
 > | yansıyan, ters simetrik (ℤ⁺'da) ve geçişmelidir.
@@ -42,8 +42,8 @@ Aşağıdakilerden hangisi bir kısmi sıralamadır?
 (ℤ⁺, |) poset'inde {4, 6} kümesinin en küçük üst sınırı (lub) nedir?
 - 2
 - 24
-* 12
 - 6
+* 12
 - 10
 > ekok(4, 6) = 12.
 
@@ -83,15 +83,15 @@ Denklik bağıntısı ve kısmi sıralama tanımlarını karşılaştırınız; 
 ℤ üzerindeki "a R b ⇔ |a − b| ≤ 1" bağıntısı hangi özelliğe sahip DEĞİLDİR?
 - Yansıma
 - Simetri
-* Geçişme
 - Hiçbiri eksik değil
 - Yansıma ve simetri
+* Geçişme
 > 1 R 2, 2 R 3 ama |1 − 3| = 2.
 
 ? coktan
 ({2, 3, 4, 6, 8, 12}, |) poset'inin maksimal elemanları hangileridir?
-- Yalnızca 12
 * 8 ve 12
+- Yalnızca 12
 - 6, 8 ve 12
 - 2 ve 3
 - 4 ve 6
@@ -100,8 +100,8 @@ Denklik bağıntısı ve kısmi sıralama tanımlarını karşılaştırınız; 
 ? coktan
 4 elemanlı bir kümenin kaç farklı bölümlemesi vardır?
 - 5
-- 8
 * 15
+- 8
 - 16
 - 24
 > B₄ = 15.
@@ -117,10 +117,10 @@ Denklik bağıntısı ve kısmi sıralama tanımlarını karşılaştırınız; 
 
 ? coktan
 Sözlük sıralamasına göre (ℤ × ℤ üzerinde) hangisi doğrudur?
-* (1, 5) ≺ (2, 1)
 - (2, 1) ≺ (1, 5)
 - (3, 2) ≺ (3, 1)
 - (1, 1) ≺ (0, 9)
+* (1, 5) ≺ (2, 1)
 - (2, 2) ≺ (2, 2) kesin
 > İlk bileşen önce karşılaştırılır.
 
@@ -165,16 +165,16 @@ Bugün pazartesi ise 1000 gün sonra haftanın hangi günü olur? 5²⁰²⁵'in
 5 elemanlı bir küme üzerinde kaç farklı denklik bağıntısı vardır?
 - 15
 - 32
-* 52
 - 120
 - 25
+* 52
 > B₅ = 52.
 
 ? coktan
 ({1, 2, 3, 5, 6, 10, 15, 30}, |) Hasse diyagramında kaç kenar vardır?
+* 12
 - 8
 - 10
-* 12
 - 16
 - 19
 > Küp yapısı: 3 asal çarpan ⇒ 3 · 2² = 12 kenar.
@@ -190,9 +190,9 @@ Bugün pazartesi ise 1000 gün sonra haftanın hangi günü olur? 5²⁰²⁵'in
 
 ? coktan
 Bir A kümesi üzerinde R₁ ve R₂ denklik bağıntıları ise hangisi her zaman bir denklik bağıntısıdır?
-* R₁ ∩ R₂
 - R₁ ∪ R₂
 - R₁ − R₂
+* R₁ ∩ R₂
 - R₁ ∘ R₂'nin tümleyeni
 - R₁ △ R₂
 > Kesişim üç özelliği de korur; birleşim geçişmeliliği bozabilir.
@@ -201,8 +201,8 @@ Bir A kümesi üzerinde R₁ ve R₂ denklik bağıntıları ise hangisi her zam
 2¹⁰⁰ sayısının 13'e bölümünden kalan kaçtır?
 - 1
 - 9
-* 3
 - 12
+* 3
 - 4
 > 2¹² ≡ 1 (mod 13), 100 = 12 · 8 + 4, 2⁴ = 16 ≡ 3.
 

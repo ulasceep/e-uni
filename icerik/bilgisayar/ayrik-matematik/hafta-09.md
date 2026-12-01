@@ -5,10 +5,10 @@
 ? coktan
 10 kişilik bir kulüpte başkan, başkan yardımcısı ve sayman kaç farklı biçimde seçilebilir?
 - 120
-* 720
 - 1000
 - 30
 - 210
+* 720
 > Sıra (görev) önemli: P(10, 3) = 10 · 9 · 8.
 
 ? coktan
@@ -42,8 +42,8 @@ ANKARA kelimesinin harfleriyle kaç farklı 6 harfli dizilim yazılabilir?
 x + y + z = 10 denkleminin negatif olmayan tam sayı çözümlerinin sayısı kaçtır?
 - 36
 - 55
-* 66
 - 120
+* 66
 - 1000
 > C(12, 2) = 66.
 
@@ -88,15 +88,15 @@ Pascal üçgeninin ilk 6 satırını (n = 0'dan 5'e) yazınız ve C(n + 1, k) = 
 6 erkek ve 5 kadından en az 2 kadın içeren 4 kişilik kaç komite kurulabilir?
 - 150
 - 330
-* 215
 - 205
 - 225
+* 215
 > 150 + 60 + 5.
 
 ? coktan
 x + y + z = 10 denkleminin pozitif tam sayı çözümlerinin sayısı kaçtır?
-- 66
 * 36
+- 66
 - 45
 - 28
 - 55
@@ -124,8 +124,8 @@ x + y + z = 10 denkleminin pozitif tam sayı çözümlerinin sayısı kaçtır?
 Izgarada (0, 0)'dan (5, 3)'e yalnızca sağa ve yukarı birer adımla giden kaç yol vardır?
 - 15
 - 40
-* 56
 - 120
+* 56
 - 28
 > 8 adımdan 3'ü yukarı: C(8, 3).
 
@@ -174,16 +174,16 @@ ANKARA kelimesinin harfleriyle oluşturulan 6 harfli dizilimlerden (a) kaç tane
 ? coktan
 x + y + z = 10 denkleminin 0 ≤ x, y, z ≤ 4 koşulunu sağlayan tam sayı çözümlerinin sayısı kaçtır?
 - 3
-* 6
 - 15
 - 66
 - 9
+* 6
 > 66 − 3 · 21 + 3 · 1 = 6.
 
 ? coktan
 (x + 1/x²)⁹ açılımındaki sabit terim kaçtır?
-- 36
 * 84
+- 36
 - 126
 - 9
 - 1
@@ -201,8 +201,8 @@ x + y + z = 10 denkleminin 0 ≤ x, y, z ≤ 4 koşulunu sağlayan tam sayı ç�
 ? coktan
 Izgarada (0, 0)'dan (5, 3)'e sağ ve yukarı adımlarla giden yollardan kaç tanesi (2, 1) noktasından geçer?
 - 56
-* 30
 - 26
+* 30
 - 10
 - 15
 > C(3, 1) · C(5, 2) = 3 · 10.
@@ -211,8 +211,8 @@ Izgarada (0, 0)'dan (5, 3)'e sağ ve yukarı adımlarla giden yollardan kaç tan
 Dört zar atılıyor. Üst yüzlerin toplamının 12 olduğu sıralı sonuçların (z₁, z₂, z₃, z₄) sayısı, 1 ≤ zᵢ ≤ 6 için kaçtır?
 - 165
 - 85
-* 125
 - 120
+* 125
 - 56
 > yᵢ = zᵢ − 1: y₁ + … + y₄ = 8, yᵢ ≤ 5: C(11, 3) − 4 · C(5, 3) = 165 − 40 = 125.
 

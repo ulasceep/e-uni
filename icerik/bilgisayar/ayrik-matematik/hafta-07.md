@@ -4,27 +4,27 @@
 
 ? coktan
 Tümevarım ispatının iki adımı hangileridir?
-* Taban adımı ve tümevarım adımı
 - Varsayım ve çelişki
 - Örnek ve karşı örnek
 - Önerme ve karşıt ters
+* Taban adımı ve tümevarım adımı
 - Tanım ve sonuç
 > P(n₀) ve P(k) → P(k + 1).
 
 ? coktan
 Tümevarım adımında P(k)'nin doğru olduğu varsayımına ne ad verilir?
 - Taban adımı
-* Tümevarım hipotezi
 - Aksiyom
 - Lemma
 - Karşı örnek
+* Tümevarım hipotezi
 > Bu varsayım kullanılarak P(k + 1) gösterilir.
 
 ? coktan
 f(0) = 3, f(n + 1) = 2f(n) + 3 ise f(3) kaçtır?
+* 45
 - 21
 - 24
-* 45
 - 48
 - 93
 > f(1) = 9, f(2) = 21, f(3) = 45.
@@ -41,8 +41,8 @@ Fibonacci dizisinde (f₀ = 0, f₁ = 1) f₇ kaçtır?
 ? coktan
 "1 + 3 + 5 + … + (2n − 1) = n²" ispatında tümevarım adımında hangi eşitlik kullanılır?
 - k² + 2k = (k + 1)²
-* k² + (2k + 1) = (k + 1)²
 - k² + (2k − 1) = (k + 1)²
+* k² + (2k + 1) = (k + 1)²
 - k² + 1 = (k + 1)²
 - 2k² = (k + 1)²
 > (k + 1). tek sayı 2(k + 1) − 1 = 2k + 1'dir.
@@ -51,8 +51,8 @@ Fibonacci dizisinde (f₀ = 0, f₁ = 1) f₇ kaçtır?
 "n ≥ 5 için 2ⁿ > n²" önermesinin taban adımı hangisidir?
 - 2¹ > 1
 - 2⁴ > 16
-* 2⁵ = 32 > 25
 - 2⁰ > 0
+* 2⁵ = 32 > 25
 - 2³ > 9
 > n₀ = 5.
 
@@ -112,18 +112,18 @@ int toplam(int n) {
 ? coktan
 "Her n ≥ 0 için 6 | 7ⁿ − 1" ispatının tümevarım adımında hangi yazım kullanılır?
 - 7ᵏ⁺¹ − 1 = 7ᵏ − 1 + 7
-* 7ᵏ⁺¹ − 1 = 7(7ᵏ − 1) + 6
 - 7ᵏ⁺¹ − 1 = 6 · 7ᵏ
 - 7ᵏ⁺¹ − 1 = (7 − 1)ᵏ⁺¹
 - 7ᵏ⁺¹ − 1 = 7ᵏ + 6ᵏ
+* 7ᵏ⁺¹ − 1 = 7(7ᵏ − 1) + 6
 > Hipotezdeki ifade 7ᵏ − 1'i ortaya çıkarmak gerekir.
 
 ? coktan
 "2ⁿ > n²" önermesi aşağıdaki n değerlerinden hangisi için YANLIŞTIR?
+* n = 3
 - n = 1
 - n = 5
 - n = 6
-* n = 3
 - n = 10
 > 2³ = 8 < 9.
 
@@ -149,18 +149,18 @@ int toplam(int n) {
 3 ∈ S ve x, y ∈ S ⇒ x + y ∈ S şeklinde özyinelemeli tanımlanan S kümesi nedir?
 - Tüm pozitif tam sayılar
 - Tek sayılar
-* 3'ün pozitif katları
 - 3'ün kuvvetleri
+* 3'ün pozitif katları
 - {3}
 > 3, 6, 9, 12, …
 
 ? coktan
 "n ≥ 4 için n! > 2ⁿ" önermesinin tümevarım adımında kullanılan eşitsizlik hangisidir?
 - (k + 1)! = k! + 2ᵏ
-* (k + 1)! = (k + 1) · k! > (k + 1) · 2ᵏ > 2 · 2ᵏ
 - (k + 1)! < 2ᵏ⁺¹
 - k! > k²
 - 2ᵏ⁺¹ = 2ᵏ + 2
+* (k + 1)! = (k + 1) · k! > (k + 1) · 2ᵏ > 2 · 2ᵏ
 > k + 1 > 2 olduğundan son eşitsizlik sağlanır.
 
 ? dy
@@ -212,8 +212,8 @@ Dizgi uzunluğu özyinelemeli olarak ℓ(λ) = 0, ℓ(wa) = ℓ(w) + 1 şeklinde
 
 ? coktan
 Aşağıdaki hatalı "ispat"ın hatası nedir? "Her n atlık grupta tüm atlar aynı renktir. Taban n = 1 doğru. k atlık gruplarda doğru olsun; k + 1 atı ilk k ve son k olarak ikiye ayır; ortak atlar aynı rengi taşır."
-- Taban yanlış
 * k = 1'den k + 1 = 2'ye geçişte iki grubun ortak atı yoktur
+- Taban yanlış
 - Hipotez yanlış kurulmuş
 - Güçlü tümevarım gerekirdi
 - Hata yoktur
@@ -231,8 +231,8 @@ Her n ≥ 1 için Σᵢ₌₁ⁿ fᵢ² = fₙ · fₙ₊₁ (Fibonacci, f₁ = 
 ? coktan
 Güçlü tümevarımla ispatlanan "her n ≥ 1 için fₙ < 2ⁿ" (Fibonacci) önermesinde adımda hangi eşitsizlik kullanılır?
 - fₖ₊₁ = fₖ + 1 < 2ᵏ⁺¹
-* fₖ₊₁ = fₖ + fₖ₋₁ < 2ᵏ + 2ᵏ⁻¹ < 2ᵏ⁺¹
 - fₖ₊₁ = 2fₖ
+* fₖ₊₁ = fₖ + fₖ₋₁ < 2ᵏ + 2ᵏ⁻¹ < 2ᵏ⁺¹
 - fₖ₊₁ < fₖ · fₖ₋₁
 - fₖ₊₁ = fₖ²
 > İki önceki terim kullanıldığından güçlü tümevarım gerekir.
@@ -240,25 +240,25 @@ Güçlü tümevarımla ispatlanan "her n ≥ 1 için fₙ < 2ⁿ" (Fibonacci) ö
 ? coktan
 3 ve 5 kuruşluk pullarla ödenemeyen en büyük ücret kaçtır?
 - 4
-* 7
 - 8
 - 11
+* 7
 - 1
 > 8 = 3 + 5, 9 = 3 · 3, 10 = 5 + 5 ve sonra +3 ile hepsi.
 
 ? coktan
 Tam ikili ağaçta (her iç düğümün 2 çocuğu var) yaprak sayısı L ile iç düğüm sayısı I arasındaki ilişki (yapısal tümevarımla ispatlanır) hangisidir?
 - L = I
-* L = I + 1
 - L = 2I
 - L = I − 1
 - L = 2I + 1
+* L = I + 1
 > Tek düğüm: L = 1, I = 0. Birleştirme: L₁ + L₂ = (I₁ + 1) + (I₂ + 1) = (I₁ + I₂ + 1) + 1.
 
 ? coktan
 "Her n ≥ 1 için 5ⁿ − 1, 4'e bölünür" ispatında tümevarım adımı hangisidir?
-- 5ᵏ⁺¹ − 1 = 5ᵏ + 4
 * 5ᵏ⁺¹ − 1 = 5(5ᵏ − 1) + 4
+- 5ᵏ⁺¹ − 1 = 5ᵏ + 4
 - 5ᵏ⁺¹ − 1 = 4 · 5ᵏ
 - 5ᵏ⁺¹ − 1 = (5ᵏ − 1)²
 - 5ᵏ⁺¹ − 1 = 5ᵏ − 5

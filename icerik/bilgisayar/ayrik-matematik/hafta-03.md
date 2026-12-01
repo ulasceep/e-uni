@@ -4,8 +4,8 @@
 
 ? coktan
 Bir tam sayının çift olmasının tanımı hangisidir?
-* ∃k ∈ ℤ, n = 2k
 - ∃k ∈ ℤ, n = 2k + 1
+* ∃k ∈ ℤ, n = 2k
 - n > 2
 - n²'nin 4'e bölünmesi
 - n'nin son basamağının 2 olması
@@ -14,18 +14,18 @@ Bir tam sayının çift olmasının tanımı hangisidir?
 ? coktan
 p → q önermesini karşıt tersle ispatlamak için ne yapılır?
 - q varsayılıp p gösterilir
-* ¬q varsayılıp ¬p gösterilir
 - ¬p varsayılıp ¬q gösterilir
+* ¬q varsayılıp ¬p gösterilir
 - p ∧ ¬q'dan çelişki elde edilir
 - Bir örnek verilir
 > p → q ≡ ¬q → ¬p.
 
 ? coktan
 "p ve p → q öncüllerinden q sonucu" hangi çıkarım kuralıdır?
-* Modus ponens
 - Modus tollens
 - Hipotetik kıyas
 - Ayrık kıyas
+* Modus ponens
 - Sonucu doğrulama
 > En temel çıkarım kuralıdır.
 
@@ -33,15 +33,15 @@ p → q önermesini karşıt tersle ispatlamak için ne yapılır?
 "Her asal sayı tektir" iddiasını çürüten karşı örnek hangisidir?
 - 3
 - 9
-* 2
 - 1
 - 15
+* 2
 > 2 hem asal hem çifttir.
 
 ? coktan
 Olmayana ergi (çelişki) yönteminde ne yapılır?
-- Önerme doğrudan ispatlanır
 * İspatlanacak önermenin değili varsayılıp bir çelişkiye ulaşılır
+- Önerme doğrudan ispatlanır
 - Birkaç örnek denenir
 - Karşıt önerme ispatlanır
 - Tümevarım kullanılır
@@ -101,8 +101,8 @@ Teorem, lemma, sonuç (corollary) ve aksiyom kavramlarını açıklayınız.
 ? coktan
 "n² çift ise n çifttir" önermesini ispatlamak için en uygun yöntem hangisidir?
 - Doğrudan ispat
-* Karşıt tersle ispat (n tek ⇒ n² tek)
 - Karşı örnek
+* Karşıt tersle ispat (n tek ⇒ n² tek)
 - Tümevarım
 - Yapıcı varlık ispatı
 > Doğrudan yolda n² = 2k'dan n'ye geçmek zordur.
@@ -111,8 +111,8 @@ Teorem, lemma, sonuç (corollary) ve aksiyom kavramlarını açıklayınız.
 √2'nin irrasyonel olduğunun klasik ispatı hangi yöntemi kullanır?
 - Doğrudan ispat
 - Durum incelemesi
-* Olmayana ergi (çelişki)
 - Tümevarım
+* Olmayana ergi (çelişki)
 - Karşı örnek
 > √2 = a/b (sadeleşmiş) varsayımı a ve b'nin ikisinin de çift olduğu çelişkisine götürür.
 
@@ -120,15 +120,15 @@ Teorem, lemma, sonuç (corollary) ve aksiyom kavramlarını açıklayınız.
 "p ∨ q, ¬p ⇒ q" hangi çıkarım kuralıdır?
 - Modus ponens
 - Modus tollens
-* Ayrık kıyas
 - Hipotetik kıyas
 - Sadeleştirme
+* Ayrık kıyas
 > Seçeneklerden biri elenince diğeri kalır.
 
 ? coktan
 "¬p, p → q ⇒ ¬q" çıkarımı için doğru ifade hangisidir?
-- Geçerli bir çıkarımdır (modus tollens)
 * Geçersizdir (öncülü reddetme safsatası)
+- Geçerli bir çıkarımdır (modus tollens)
 - Hipotetik kıyastır
 - Ayrık kıyastır
 - Totolojidir
@@ -147,9 +147,9 @@ Teorem, lemma, sonuç (corollary) ve aksiyom kavramlarını açıklayınız.
 "2ⁿ − 1, n asal ise asaldır" iddiasının karşı örneği hangisidir?
 - n = 2
 - n = 3
+* n = 11
 - n = 5
 - n = 7
-* n = 11
 > 2¹¹ − 1 = 2047 = 23 · 89.
 
 ? dy
@@ -192,25 +192,25 @@ Aşağıdaki çıkarımların geçerli mi safsata mı olduğunu belirtiniz: (a) 
 ? coktan
 "a ve b tam sayılarıyla a · b çift ise a veya b çifttir" önermesini ispatlamak için en uygun yöntem hangisidir?
 - Doğrudan ispat
-* Karşıt tersle ispat (a ve b tek ise a · b tek)
 - Karşı örnek
 - Yapıcı varlık ispatı
+* Karşıt tersle ispat (a ve b tek ise a · b tek)
 - Tümevarım
 > Karşıt ters: ¬(a çift ∨ b çift) ≡ a tek ∧ b tek ⇒ a · b tek.
 
 ? coktan
 1729 sayısı neden önemli bir yapıcı varlık örneğidir?
-* İki farklı biçimde iki küpün toplamı olarak yazılabilen en küçük pozitif sayıdır (1³ + 12³ = 9³ + 10³)
 - En küçük asal sayıdır
 - Tam karedir
 - 2ⁿ − 1 biçiminde bir asaldır
 - Mükemmel sayıdır
+* İki farklı biçimde iki küpün toplamı olarak yazılabilen en küçük pozitif sayıdır (1³ + 12³ = 9³ + 10³)
 > Var olduğunu göstermek için örneği vermek yeterlidir.
 
 ? coktan
 Aşağıdaki "ispat"taki hata nedir? "a = b olsun. a² = ab ⇒ a² − b² = ab − b² ⇒ (a + b)(a − b) = b(a − b) ⇒ a + b = b ⇒ 2b = b ⇒ 2 = 1."
-- Çarpanlara ayırma yanlış
 * a − b = 0 olduğu hâlde her iki taraf (a − b)'ye bölünmüştür
+- Çarpanlara ayırma yanlış
 - a² = ab yanlış
 - 2b = b'den 2 = 1 doğru
 - Hata yoktur
@@ -228,8 +228,8 @@ Aşağıdaki "ispat"taki hata nedir? "a = b olsun. a² = ab ⇒ a² − b² = ab
 ? coktan
 "Hiçbir tam sayı hem çift hem tek değildir" önermesini ispatlamak için hangi yöntem doğaldır?
 - Karşı örnek
-* Olmayana ergi: n = 2k = 2m + 1 varsayılırsa 2(k − m) = 1 çelişkisi
 - Durum incelemesi
+* Olmayana ergi: n = 2k = 2m + 1 varsayılırsa 2(k − m) = 1 çelişkisi
 - Yapıcı varlık
 - Tümevarım
 > 1'in çift olmadığı bilinir.
@@ -237,9 +237,9 @@ Aşağıdaki "ispat"taki hata nedir? "a = b olsun. a² = ab ⇒ a² − b² = ab
 ? coktan
 "Bazı x için P(x)" önermesinin yapıcı olmayan (constructive olmayan) varlık ispatı ne demektir?
 - x'i açıkça bulup göstermek
-* x'in varlığını, x'i belirtmeden (ör. çelişkiyle) kanıtlamak
 - Tüm x'ler için P'yi ispatlamak
 - Karşı örnek bulmak
+* x'in varlığını, x'i belirtmeden (ör. çelişkiyle) kanıtlamak
 - Tümevarım kullanmak
 > Örneğin "√2^√2 ya rasyoneldir ya da (√2^√2)^√2 = 2 kullanılarak" gösterilen ispat.
 
