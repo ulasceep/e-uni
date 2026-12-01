@@ -1,0 +1,218 @@
+{
+  "dersler": [
+    "ayrik-matematik"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Önermeler Mantığı",
+      "altKonular": [
+        "Önerme ve doğruluk değeri",
+        "Bağlaçlar: değil, ve, veya, ise, ancak ve ancak",
+        "Doğruluk tabloları",
+        "Totoloji, çelişki, olumsallık",
+        "Mantıksal denklik ve De Morgan kuralları"
+      ],
+      "ogrenmeHedefleri": [
+        "Bileşik önermelerin doğruluk tablosunu kurabilmek",
+        "Mantıksal denklikleri kanıtlayabilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Yüklem Mantığı ve Niceleyiciler",
+      "altKonular": [
+        "Yüklem ve tanım kümesi",
+        "Evrensel ve varlıksal niceleyiciler",
+        "Niceleyicilerin değili",
+        "İç içe niceleyiciler",
+        "Türkçe cümleleri mantık diline çevirme"
+      ],
+      "ogrenmeHedefleri": [
+        "Niceleyicili ifadelerin doğruluğunu belirleyebilmek",
+        "Niceleyicili ifadelerin değilini alabilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "İspat Yöntemleri",
+      "altKonular": [
+        "Doğrudan ispat",
+        "Karşıt ters (kontrapozitif) ile ispat",
+        "Olmayana ergi (çelişki) ile ispat",
+        "Durum incelemesi",
+        "Karşı örnek ve çıkarım kuralları"
+      ],
+      "ogrenmeHedefleri": [
+        "Uygun ispat yöntemini seçebilmek",
+        "Basit önermeleri ispatlayabilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Kümeler ve Küme İşlemleri",
+      "altKonular": [
+        "Küme gösterimleri ve alt küme",
+        "Kuvvet kümesi ve kartezyen çarpım",
+        "Birleşim, kesişim, fark, tümleyen",
+        "Küme özdeşlikleri",
+        "İçerme-dışlama ilkesi (iki ve üç küme)"
+      ],
+      "ogrenmeHedefleri": [
+        "Küme işlemlerini yapabilmek",
+        "Küme özdeşliklerini kanıtlayabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Fonksiyonlar",
+      "altKonular": [
+        "Fonksiyon, tanım ve değer kümesi",
+        "Birebir, örten ve birebir-örten fonksiyonlar",
+        "Ters fonksiyon ve bileşke",
+        "Taban ve tavan fonksiyonları",
+        "Fonksiyon sayma"
+      ],
+      "ogrenmeHedefleri": [
+        "Fonksiyon türlerini belirleyebilmek",
+        "Bileşke ve ters fonksiyonu bulabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Diziler ve Toplamlar",
+      "altKonular": [
+        "Aritmetik ve geometrik diziler",
+        "Toplam (Σ) gösterimi",
+        "Sık kullanılan toplam formülleri",
+        "Teleskopik toplamlar",
+        "Sayılabilir ve sayılamaz kümeler"
+      ],
+      "ogrenmeHedefleri": [
+        "Toplam formüllerini uygulayabilmek",
+        "Dizilerin genel terimini bulabilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Matematiksel Tümevarım",
+      "altKonular": [
+        "Tümevarım ilkesi: taban ve tümevarım adımı",
+        "Toplam formüllerinin ispatı",
+        "Eşitsizlik ve bölünebilme ispatları",
+        "Güçlü tümevarım",
+        "Özyinelemeli tanımlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Tümevarımla ispat yazabilmek",
+        "Güçlü tümevarımı uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Sayma İlkeleri ve Güvercin Yuvası",
+      "altKonular": [
+        "Toplama ve çarpma kuralı",
+        "Çıkarma kuralı ve içerme-dışlama",
+        "Ağaç diyagramları",
+        "Güvercin yuvası ilkesi",
+        "Genelleştirilmiş güvercin yuvası"
+      ],
+      "ogrenmeHedefleri": [
+        "Sayma kurallarını uygulayabilmek",
+        "Güvercin yuvası ilkesiyle kanıt yapabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Permütasyon ve Kombinasyon",
+      "altKonular": [
+        "Permütasyon",
+        "Kombinasyon",
+        "Tekrarlı permütasyon ve kombinasyon",
+        "Binom teoremi ve Pascal üçgeni",
+        "Özdeş nesnelerin dağıtımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Sayma problemlerini doğru modelleyebilmek",
+        "Binom açılımı yapabilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Yineleme Bağıntıları",
+      "altKonular": [
+        "Yineleme bağıntısı ve başlangıç koşulları",
+        "Yineleme ile modelleme",
+        "Sabit katsayılı doğrusal homojen bağıntılar",
+        "Karakteristik denklem",
+        "Homojen olmayan bağıntılara giriş"
+      ],
+      "ogrenmeHedefleri": [
+        "Problemi yineleme bağıntısıyla modelleyebilmek",
+        "Doğrusal homojen bağıntıları çözebilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Bağıntılar ve Özellikleri",
+      "altKonular": [
+        "Bağıntı tanımı ve gösterimleri",
+        "Yansıma, simetri, ters simetri, geçişme",
+        "Bağıntıların bileşkesi",
+        "Bağıntı matrisleri ve yönlü graflar",
+        "Kapanışlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Bağıntı özelliklerini belirleyebilmek",
+        "Bağıntıları matris ve graf ile gösterebilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Denklik ve Sıralama Bağıntıları",
+      "altKonular": [
+        "Denklik bağıntısı ve denklik sınıfları",
+        "Bölümlemeler",
+        "Modüler denklik",
+        "Kısmi sıralama ve Hasse diyagramı",
+        "En büyük, en küçük, üst ve alt sınır"
+      ],
+      "ogrenmeHedefleri": [
+        "Denklik sınıflarını bulabilmek",
+        "Hasse diyagramı çizebilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Graf Teorisine Giriş",
+      "altKonular": [
+        "Graf türleri ve terminoloji",
+        "Derece ve el sıkışma teoremi",
+        "Özel graflar: tam, çevre, iki parçalı",
+        "Euler ve Hamilton yolları",
+        "Graf boyama ve düzlemsel graflar"
+      ],
+      "ogrenmeHedefleri": [
+        "Graf özelliklerini belirleyebilmek",
+        "Euler devresi koşullarını uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Ağaçlar",
+      "altKonular": [
+        "Ağaç tanımı ve özellikleri",
+        "Köklü ağaçlar ve m-li ağaçlar",
+        "Yayılan ağaçlar",
+        "En küçük yayılan ağaç: Kruskal ve Prim",
+        "Final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Ağaç özelliklerini kullanabilmek",
+        "En küçük yayılan ağacı bulabilmek"
+      ]
+    }
+  ]
+}
