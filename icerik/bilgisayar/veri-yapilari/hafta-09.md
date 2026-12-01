@@ -293,6 +293,6 @@ BST'de verilen bir düğümün inorder ardılını bulma kuralını iki durum i�
 > Inorder sıra 1 3 4 6 7 8 10 13 14 ile doğrulanabilir.
 
 ? klasik
-8, 3, 10, 1, 6, 14, 4, 7, 13 BST'sinden sırasıyla 1 (yaprak), 14 (tek çocuklu) ve 3 (iki çocuklu, ardılla) silindiğinde her adımdan sonra preorder sırasını yazınız.
-= Başlangıç preorder: 8 3 1 6 4 7 10 14 13. 1 silinir: 8 3 6 4 7 10 14 13. 14 silinir (çocuğu 13 yerine geçer): 8 3 6 4 7 10 13. 3 silinir: ardıl 4 (6'nın sol çocuğu); 3'ün yerine 4, 4 eski yerinden silinir: 8 4 6 7 10 13. Puanlama: her silme 3, sonuç 1.
-> İki çocuklu silmede ardıl, sağ alt ağaçta sola gidilebildiği kadar gidilerek bulunur.
+8, 3, 10, 1, 6, 14, 4, 7, 13 BST'sinden sırasıyla 1, 14 ve 3 silindiğinde (iki çocuklu durumda inorder ardılı kullanılarak) her adımdan sonra preorder sırasını yazınız ve her silmenin hangi durum olduğunu belirtiniz.
+= Başlangıç preorder: 8 3 1 6 4 7 10 14 13. 1 yapraktır, doğrudan silinir: 8 3 6 4 7 10 14 13. 14'ün tek çocuğu (13) vardır; 13 yerine geçer: 8 3 6 4 7 10 13. 3'ün sol çocuğu (1) silindiği için artık yalnızca sağ çocuğu (6) vardır; tek çocuklu durumdur, 6 yerine geçer: 8 6 4 7 10 13. Puanlama: her silme 3, durumların doğru belirlenmesi 1.
+> Önceki silmeler bir düğümün çocuk sayısını değiştirebilir; her silmede durum yeniden belirlenmelidir.
