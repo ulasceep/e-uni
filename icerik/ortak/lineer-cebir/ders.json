@@ -1,0 +1,216 @@
+{
+  "ortak": "lineer-cebir",
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Lineer denklem sistemleri ve Gauss eliminasyonu",
+      "altKonular": [
+        "Lineer denklem ve sistem kavramı",
+        "Genişletilmiş matris ve elementer satır işlemleri",
+        "Satır basamak ve indirgenmiş satır basamak biçim",
+        "Gauss ve Gauss–Jordan eliminasyonu",
+        "Çözüm sayısı: tek, sonsuz, çözümsüz; homojen sistemler"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir lineer sistemi Gauss eliminasyonuyla çözebilmek",
+        "Sistemin çözüm sayısını basamak biçiminden belirleyebilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Matrisler ve matris işlemleri",
+      "altKonular": [
+        "Matris türleri: kare, köşegen, birim, üçgen, simetrik",
+        "Toplama ve skalerle çarpma",
+        "Matris çarpımı ve özellikleri",
+        "Devrik (transpoze) ve izi",
+        "Ax = b gösterimi ve matris çarpımının yorumu"
+      ],
+      "ogrenmeHedefleri": [
+        "Matris işlemlerini doğru yapabilmek",
+        "Matris çarpımının değişmeli olmadığını ve özelliklerini kullanabilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Ters matris ve elementer matrisler",
+      "altKonular": [
+        "Ters matrisin tanımı ve tekliği",
+        "2×2 ters matris formülü",
+        "Elementer matrisler",
+        "Gauss–Jordan ile ters matris bulma",
+        "Tersinir matris teoremi ve Ax = b'nin çözümü"
+      ],
+      "ogrenmeHedefleri": [
+        "Ters matrisi satır işlemleriyle bulabilmek",
+        "Tersinirlik koşullarını ilişkilendirebilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Determinant ve özellikleri",
+      "altKonular": [
+        "2×2 ve 3×3 determinant, Sarrus kuralı",
+        "Kofaktör (Laplace) açılımı",
+        "Satır işlemlerinin determinanta etkisi",
+        "det(AB) = det A · det B, det(Aᵀ), det(A⁻¹)",
+        "Üçgen matrislerin determinantı"
+      ],
+      "ogrenmeHedefleri": [
+        "Determinantı kofaktör açılımı ve satır işlemleriyle hesaplayabilmek",
+        "Determinant özelliklerini uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Ek matris, Cramer kuralı ve determinant uygulamaları",
+      "altKonular": [
+        "Kofaktör matrisi ve ek (adjoint) matris",
+        "A⁻¹ = adj(A)/det A",
+        "Cramer kuralı",
+        "Alan ve hacim olarak determinant",
+        "Parametreli sistemlerin çözüm tartışması"
+      ],
+      "ogrenmeHedefleri": [
+        "Cramer kuralıyla sistem çözebilmek",
+        "Ek matrisle ters bulabilmek ve parametreye göre çözüm tartışabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Vektör uzayları ve alt uzaylar",
+      "altKonular": [
+        "ℝⁿ'de vektörler ve işlemler",
+        "Vektör uzayı aksiyomları",
+        "Örnek uzaylar: matrisler, polinomlar, fonksiyonlar",
+        "Alt uzay ve alt uzay testi",
+        "Alt uzayların kesişimi ve toplamı"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir kümenin vektör uzayı/alt uzay olup olmadığını gösterebilmek",
+        "Alt uzay testini uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Lineer birleşim, germe ve lineer bağımsızlık",
+      "altKonular": [
+        "Lineer birleşim",
+        "Germe (span) ve geren küme",
+        "Lineer bağımsızlık ve bağımlılık tanımı",
+        "Determinant ve rank ile bağımsızlık testi",
+        "Polinom ve fonksiyon kümelerinde bağımsızlık (Wronskiyen)"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir vektörün lineer birleşim olarak yazılıp yazılamayacağını belirleyebilmek",
+        "Kümelerin lineer bağımsızlığını test edebilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Taban ve boyut",
+      "altKonular": [
+        "Taban tanımı",
+        "Standart tabanlar",
+        "Boyut ve boyut teoremi",
+        "Kümeyi tabana genişletme/indirgeme",
+        "Koordinat vektörü"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir uzayın tabanını ve boyutunu bulabilmek",
+        "Bir vektörün verilen tabana göre koordinatlarını hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Satır, sütun ve sıfır uzayı; rank",
+      "altKonular": [
+        "Satır uzayı ve sütun uzayı",
+        "Sıfır uzayı (çekirdek)",
+        "Rank ve sıfırlık (nullity)",
+        "Rank–sıfırlık teoremi",
+        "Rank ile sistemlerin çözülebilirliği"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir matrisin dört temel uzayından satır, sütun ve sıfır uzayının tabanlarını bulabilmek",
+        "Rank–sıfırlık teoremini uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Lineer dönüşümler",
+      "altKonular": [
+        "Lineer dönüşümün tanımı ve testi",
+        "Örnekler: döndürme, yansıma, izdüşüm, türev",
+        "Çekirdek ve görüntü",
+        "Bire bir ve örten dönüşümler",
+        "Bileşke ve ters dönüşüm"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir fonksiyonun lineer olup olmadığını gösterebilmek",
+        "Çekirdek ve görüntü uzaylarını bulabilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Lineer dönüşümün matrisi ve taban değişimi",
+      "altKonular": [
+        "Standart matris",
+        "Verilen tabanlara göre dönüşüm matrisi",
+        "Geçiş (taban değiştirme) matrisi",
+        "Benzer matrisler: B = P⁻¹AP",
+        "Geometrik dönüşümlerin matrisleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Lineer dönüşümün matrisini farklı tabanlara göre yazabilmek",
+        "Taban değiştirme matrisini kullanabilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Özdeğer ve özvektörler",
+      "altKonular": [
+        "Özdeğer ve özvektör tanımı",
+        "Karakteristik denklem det(A − λI) = 0",
+        "Öz uzaylar",
+        "İz ve determinantla ilişki",
+        "Cebirsel ve geometrik katlılık"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir matrisin özdeğer ve özvektörlerini bulabilmek",
+        "Özdeğerlerin iz ve determinantla ilişkisini kullanabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Köşegenleştirme",
+      "altKonular": [
+        "Köşegenleştirilebilirlik koşulu",
+        "A = PDP⁻¹ yazımı",
+        "Matris kuvvetleri Aᵏ = PDᵏP⁻¹",
+        "Simetrik matrislerin dik köşegenleştirilmesi",
+        "Uygulamalar: yinelemeli diziler, Markov zincirleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir matrisi köşegenleştirebilmek",
+        "Köşegenleştirme ile matris kuvveti hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "İç çarpım uzayları, Gram–Schmidt ve final tekrarı",
+      "altKonular": [
+        "İç çarpım, norm, açı, Cauchy–Schwarz",
+        "Diklik ve dik tümleyen",
+        "Dik izdüşüm",
+        "Gram–Schmidt yöntemi ve QR ayrışımı",
+        "En küçük kareler ve dönem tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Gram–Schmidt ile ortonormal taban kurabilmek",
+        "Dik izdüşüm ve en küçük kareler çözümü bulabilmek"
+      ]
+    }
+  ]
+}
