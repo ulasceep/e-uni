@@ -1,0 +1,218 @@
+{
+  "dersler": [
+    "programlamaya-giris"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Algoritma Kavramı ve Akış Diyagramları",
+      "altKonular": [
+        "Problem çözme adımları",
+        "Algoritma ve özellikleri",
+        "Sözde kod (pseudocode)",
+        "Akış diyagramı sembolleri",
+        "Algoritma izleme (trace)"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir problemi adım adım algoritmaya dönüştürebilmek",
+        "Akış diyagramı çizip izleyebilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Programlama Ortamı ve İlk Program",
+      "altKonular": [
+        "Derleyici, bağlayıcı ve derleme süreci",
+        "C programının yapısı",
+        "main fonksiyonu ve #include",
+        "printf ile çıktı",
+        "Sözdizimi ve mantık hataları"
+      ],
+      "ogrenmeHedefleri": [
+        "İlk C programını yazıp derleyebilmek",
+        "Derleme hatalarını okuyabilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Değişkenler, Veri Tipleri ve Operatörler",
+      "altKonular": [
+        "Değişken tanımlama ve adlandırma",
+        "int, float, double, char",
+        "Aritmetik operatörler ve tam sayı bölmesi",
+        "Operatör önceliği",
+        "Tür dönüşümü (cast)"
+      ],
+      "ogrenmeHedefleri": [
+        "Uygun veri tipini seçebilmek",
+        "İfadelerin değerini öncelik kurallarıyla hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Girdi-Çıktı İşlemleri",
+      "altKonular": [
+        "printf biçim belirteçleri",
+        "scanf ve adres operatörü",
+        "Alan genişliği ve hassasiyet",
+        "Kaçış karakterleri",
+        "getchar ve putchar"
+      ],
+      "ogrenmeHedefleri": [
+        "Biçimli girdi/çıktı yapabilmek",
+        "scanf ile güvenli veri okuyabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Koşul Yapıları (if, switch)",
+      "altKonular": [
+        "İlişkisel ve mantıksal operatörler",
+        "if, if-else, else-if zinciri",
+        "İç içe if",
+        "switch-case ve break",
+        "Koşul operatörü (?:)"
+      ],
+      "ogrenmeHedefleri": [
+        "Karar yapılarıyla dallanan programlar yazabilmek",
+        "switch ile çok seçenekli yapı kurabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Döngüler (for, while, do-while)",
+      "altKonular": [
+        "while döngüsü",
+        "for döngüsü",
+        "do-while döngüsü",
+        "break ve continue",
+        "İç içe döngüler"
+      ],
+      "ogrenmeHedefleri": [
+        "Tekrarlı işlemleri döngüyle yazabilmek",
+        "Döngü izlemesi yapıp çıktıyı bulabilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Fonksiyonlar",
+      "altKonular": [
+        "Fonksiyon tanımı ve prototip",
+        "Parametre ve dönüş değeri",
+        "Değer ile çağırma",
+        "Yerel ve global değişkenler",
+        "static değişkenler ve kapsam"
+      ],
+      "ogrenmeHedefleri": [
+        "Problemi fonksiyonlara bölebilmek",
+        "Değer ile çağırmanın sonuçlarını açıklayabilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Özyinelemeli Fonksiyonlar",
+      "altKonular": [
+        "Özyineleme kavramı ve temel durum",
+        "Faktöriyel ve Fibonacci",
+        "Çağrı yığını",
+        "Özyineleme ile yineleme karşılaştırması",
+        "Özyinelemeli izleme"
+      ],
+      "ogrenmeHedefleri": [
+        "Özyinelemeli fonksiyon yazabilmek",
+        "Özyinelemeli çağrıları izleyebilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Diziler",
+      "altKonular": [
+        "Dizi tanımlama ve ilk değer verme",
+        "İndisleme ve sınırlar",
+        "Dizide toplam, en büyük, ortalama",
+        "Doğrusal arama",
+        "Kabarcık (bubble) sıralama"
+      ],
+      "ogrenmeHedefleri": [
+        "Dizilerle temel algoritmaları yazabilmek",
+        "Dizileri fonksiyona aktarabilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Çok Boyutlu Diziler",
+      "altKonular": [
+        "İki boyutlu dizi tanımı",
+        "Satır-sütun erişimi",
+        "Matris toplama ve çarpma",
+        "Matris devriği",
+        "Çok boyutlu diziyi fonksiyona aktarma"
+      ],
+      "ogrenmeHedefleri": [
+        "Matris işlemlerini kodlayabilmek",
+        "İç içe döngülerle 2B dizi gezebilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Karakter Dizileri (String)",
+      "altKonular": [
+        "Karakter dizisi ve '\\0'",
+        "String okuma ve yazma",
+        "strlen, strcpy, strcat, strcmp",
+        "Karakter işlemleri (ctype.h)",
+        "String algoritmaları"
+      ],
+      "ogrenmeHedefleri": [
+        "String fonksiyonlarını doğru kullanabilmek",
+        "Karakter karakter işlem yapabilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "İşaretçiler (Pointer)",
+      "altKonular": [
+        "Adres ve işaretçi kavramı",
+        "& ve * operatörleri",
+        "Adres ile çağırma (swap)",
+        "İşaretçi aritmetiği",
+        "Diziler ve işaretçiler"
+      ],
+      "ogrenmeHedefleri": [
+        "İşaretçilerle değişkenleri değiştirebilmek",
+        "İşaretçi ifadelerinin değerini bulabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Yapılar (struct)",
+      "altKonular": [
+        "struct tanımı ve erişim",
+        "typedef",
+        "Yapı dizileri",
+        "Yapıları fonksiyona aktarma",
+        "Yapı işaretçileri ve -> operatörü"
+      ],
+      "ogrenmeHedefleri": [
+        "İlişkili verileri yapılarla modelleyebilmek",
+        "Yapı dizileri üzerinde işlem yapabilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Dosya İşlemleri",
+      "altKonular": [
+        "FILE ve fopen/fclose",
+        "Dosya açma kipleri",
+        "fprintf ve fscanf",
+        "fgets ve fputs",
+        "Dosya sonu (EOF) kontrolü ve final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Metin dosyasına yazıp okuyabilmek",
+        "Dosya hatalarını kontrol edebilmek"
+      ]
+    }
+  ]
+}
