@@ -1,0 +1,259 @@
+# 7. Hafta: Uzayda Vektörler, Doğru ve Düzlem
+
+## kolay
+
+? coktan
+u = ⟨1, 2, −2⟩ vektörünün uzunluğu nedir?
+- 1
+- √5
+* 3
+- 5
+- 9
+> √(1 + 4 + 4).
+
+? coktan
+u = ⟨1, 2, −2⟩ ve v = ⟨3, 0, 4⟩ için u · v nedir?
+- 11
+* −5
+- 5
+- 0
+- −11
+> 3 + 0 − 8.
+
+? coktan
+İki vektörün vektörel çarpımının büyüklüğü neyi verir?
+- Aralarındaki açının kosinüsünü
+* Oluşturdukları paralelkenarın alanını
+- Paralelyüzün hacmini
+- İzdüşüm uzunluğunu
+- Toplamlarının uzunluğunu
+> |u × v| = |u||v| sin θ.
+
+? coktan
+Normali ⟨2, −1, 3⟩ olan ve (1, 0, 2) noktasından geçen düzlemin denklemi nedir?
+- 2x − y + 3z = 0
+* 2x − y + 3z = 8
+- x + 2z = 8
+- 2x − y + 3z = 5
+- x − 2y + 3z = 7
+> 2 · 1 − 0 + 3 · 2 = 8.
+
+? coktan
+u · v = 0 ise u ve v vektörleri için hangisi doğrudur (sıfırdan farklı)?
+- Paraleldir
+* Diktir
+- Eşittir
+- Zıt yönlüdür
+- Aynı uzunluktadır
+> cos θ = 0.
+
+? dy
+u × v vektörü hem u'ya hem v'ye diktir.
+= doğru
+> (u × v) · u = 0 ve (u × v) · v = 0.
+
+? klasik
+u = ⟨1, 2, −2⟩ ve v = ⟨3, 0, 4⟩ vektörleri için (a) aralarındaki açının kosinüsünü, (b) u'nun v üzerindeki skaler ve vektörel izdüşümünü, (c) u × v'yi ve u ile v'nin oluşturduğu paralelkenarın alanını bulunuz.
+= (a) |u| = 3, |v| = 5, u · v = −5 ⇒ cos θ = −1/3 (θ ≈ 109,5°). (b) comp_v u = −5/5 = −1; proj_v u = (−5/25)⟨3, 0, 4⟩ = ⟨−3/5, 0, −4/5⟩. (c) u × v = ⟨2 · 4 − (−2) · 0, (−2) · 3 − 1 · 4, 1 · 0 − 2 · 3⟩ = ⟨8, −10, −6⟩; alan = √(64 + 100 + 36) = √200 = 10√2. Puanlama: (a) 3, (b) 3, (c) 4.
+> Kontrol: (u × v) · u = 8 − 20 + 12 = 0 ✓.
+
+? klasik
+A(1, 0, 1), B(2, 3, 0), C(0, 1, 4) noktalarından geçen düzlemin denklemini bulunuz ve ABC üçgeninin alanını hesaplayınız.
+= AB = ⟨1, 3, −1⟩, AC = ⟨−1, 1, 3⟩. n = AB × AC = ⟨3 · 3 − (−1) · 1, (−1)(−1) − 1 · 3, 1 · 1 − 3 · (−1)⟩ = ⟨10, −2, 4⟩. Düzlem: 10(x − 1) − 2y + 4(z − 1) = 0 ⇒ 10x − 2y + 4z = 14 ⇒ 5x − y + 2z = 7. Alan = |n|/2 = √120/2 = √30 ≈ 5,48. Puanlama: vektörler 2, normal 3, denklem 3, alan 2.
+> Kontrol: B: 10 − 3 + 0 = 7 ✓, C: 0 − 1 + 8 = 7 ✓.
+
+? klasik
+P(1, 2, 3) noktasından geçen ve v = ⟨2, −1, 4⟩ doğrultusundaki doğrunun parametrik ve simetrik denklemlerini yazınız. Bu doğrunun x + y + z = 10 düzlemini kestiği noktayı bulunuz.
+= Parametrik: x = 1 + 2t, y = 2 − t, z = 3 + 4t. Simetrik: (x − 1)/2 = (y − 2)/(−1) = (z − 3)/4. Kesişim: (1 + 2t) + (2 − t) + (3 + 4t) = 10 ⇒ 6 + 5t = 10 ⇒ t = 4/5 ⇒ (13/5, 6/5, 31/5) = (2,6; 1,2; 6,2). Puanlama: iki denklem 2 + 2, kesişim 6.
+> Kontrol: 2,6 + 1,2 + 6,2 = 10 ✓.
+
+? klasik
+(1, 1, 1) noktasının 2x − y + 2z = 8 düzlemine uzaklığını bulunuz. Ayrıca 2x − y + 2z = 8 ile 2x − y + 2z = −1 paralel düzlemleri arasındaki uzaklığı hesaplayınız.
+= D = |2 · 1 − 1 + 2 · 1 − 8|/√(4 + 1 + 4) = |−5|/3 = 5/3. Paralel düzlemler: |8 − (−1)|/3 = 9/3 = 3. Puanlama: formül 2, nokta–düzlem 4, düzlem–düzlem 4.
+> Paralel düzlemler arası uzaklık için birindeki herhangi bir noktanın diğerine uzaklığı da alınabilir.
+
+? klasik
+a = ⟨1, 0, 2⟩, b = ⟨0, 1, 1⟩, c = ⟨2, 1, 0⟩ vektörlerinin oluşturduğu paralelyüzün hacmini karma çarpımla bulunuz. Bu üç vektör eş düzlemli midir? Aynı vektörlerin oluşturduğu dört yüzlünün hacmi nedir?
+= a · (b × c) = det[1 0 2; 0 1 1; 2 1 0] = 1(0 − 1) − 0(0 − 2) + 2(0 − 2) = −1 − 4 = −5 ⇒ V = 5. Sıfır olmadığı için eş düzlemli değildir. Dört yüzlü hacmi V/6 = 5/6. Puanlama: determinant 5, yorum 2, dört yüzlü 3.
+> İşaret, vektörlerin sağ el veya sol el sistemi oluşturduğunu gösterir.
+
+? klasik
+Bir kutu yatayla 30° açı yapan bir iple 50 N'luk kuvvetle yatay zemin üzerinde 8 m çekilmektedir. Yapılan işi hesaplayınız. Ayrıca F = ⟨3, 4, 0⟩ N kuvveti bir cismi (0, 0, 0)'dan (2, 1, 2) m noktasına götürdüğünde yapılan işi ve kuvvetin hareket doğrultusundaki bileşenini bulunuz.
+= W = |F||d| cos θ = 50 · 8 · cos 30° = 400 · √3/2 ≈ 346,4 J. İkinci: d = ⟨2, 1, 2⟩, W = F · d = 6 + 4 + 0 = 10 J; |d| = 3 ⇒ hareket doğrultusundaki bileşen comp_d F = 10/3 ≈ 3,33 N. Puanlama: birinci iş 4, ikinci iş 3, bileşen 3.
+> Yalnızca hareket doğrultusundaki kuvvet bileşeni iş yapar.
+
+? klasik
+x² + y² + z² − 4x + 6y − 2z = 2 denkleminin bir küre belirttiğini gösteriniz; merkezini ve yarıçapını bulunuz. Kürenin xy-düzlemiyle kesişiminin ne olduğunu belirleyiniz.
+= Tam kare: (x − 2)² − 4 + (y + 3)² − 9 + (z − 1)² − 1 = 2 ⇒ (x − 2)² + (y + 3)² + (z − 1)² = 16 ⇒ merkez (2, −3, 1), yarıçap 4. xy-düzlemi z = 0: (x − 2)² + (y + 3)² = 16 − 1 = 15 ⇒ merkezi (2, −3, 0), yarıçapı √15 olan çember. Puanlama: tam kare 4, merkez ve yarıçap 3, kesişim 3.
+> Merkezin düzleme uzaklığı (1) yarıçaptan küçük olduğu için kesişim bir çemberdir.
+
+## orta
+
+? coktan
+x + y + z = 1 ve x − y + 2z = 3 düzlemlerinin kesişim doğrusunun doğrultusu hangisidir?
+* ⟨3, −1, −2⟩
+- ⟨1, 1, 1⟩
+- ⟨1, −1, 2⟩
+- ⟨2, 0, 3⟩
+- ⟨−3, 1, −2⟩
+> n₁ × n₂.
+
+? coktan
+P(3, 2, 1) noktasının r = ⟨1, 0, 0⟩ + t⟨1, 2, 2⟩ doğrusuna uzaklığı nedir?
+- √17
+* √17/3
+- 3
+- 5/3
+- √5
+> |AP × v|/|v| = √17/3.
+
+? coktan
+x + y + z = 1 ve x − y + 2z = 3 düzlemleri arasındaki açının kosinüsü nedir?
+- 1/3
+* √2/3
+- 2/3
+- 0
+- 1/√6
+> 2/(√3 · √6).
+
+? coktan
+Karma çarpım a · (b × c) = 0 ise hangisi doğrudur?
+- Vektörler birbirine diktir
+* Vektörler eş düzlemlidir
+- Vektörlerin hepsi sıfırdır
+- Paralelyüzün hacmi 1'dir
+- a = b × c
+> Paralelyüzün hacmi sıfırdır.
+
+? coktan
+x = 1 + t, y = 2t, z = 3 − t doğrusu ile 2x + y + 4z = 5 düzlemi için hangisi doğrudur?
+- Dik keserler
+* Doğru düzleme paraleldir
+- Doğru düzlemin içindedir
+- Tek noktada keserler (t = 1)
+- Açıları 45°'dir
+> v · n = 2 + 2 − 4 = 0 ve P(1, 0, 3): 2 + 0 + 12 = 14 ≠ 5.
+
+? dy
+Uzayda kesişmeyen iki doğru mutlaka paraleldir.
+= yanlış
+> Aykırı doğrular ne paraleldir ne kesişir.
+
+? klasik
+x + y + z = 1 ve x − y + 2z = 3 düzlemlerinin kesişim doğrusunun parametrik denklemini bulunuz ve düzlemler arasındaki açıyı hesaplayınız.
+= Doğrultu n₁ × n₂ = ⟨1, 1, 1⟩ × ⟨1, −1, 2⟩ = ⟨1 · 2 − 1 · (−1), 1 · 1 − 1 · 2, 1 · (−1) − 1 · 1⟩ = ⟨3, −1, −2⟩. Ortak nokta: z = 0 ⇒ x + y = 1, x − y = 3 ⇒ x = 2, y = −1 ⇒ (2, −1, 0). Doğru: x = 2 + 3t, y = −1 − t, z = −2t. Açı: cos θ = |1 − 1 + 2|/(√3 √6) = 2/√18 = √2/3 ⇒ θ ≈ 61,9°. Puanlama: doğrultu 3, nokta 2, denklem 2, açı 3.
+> Kontrol: t = 1 ⇒ (5, −2, −2): 5 − 2 − 2 = 1 ✓, 5 + 2 − 4 = 3 ✓.
+
+? klasik
+L₁: r = ⟨1, 0, 0⟩ + t⟨1, 1, 0⟩ ve L₂: r = ⟨0, 0, 2⟩ + s⟨0, 1, 1⟩ doğrularının paralel, kesişen veya aykırı olduğunu belirleyiniz. Aralarındaki en kısa uzaklığı bulunuz.
+= Doğrultular ⟨1, 1, 0⟩ ve ⟨0, 1, 1⟩ paralel değil. Kesişim: 1 + t = 0, t = s, 0 = 2 + s ⇒ t = −1, s = −1 ⇒ üçüncü denklem 0 = 2 − 1 = 1 ✗ ⇒ kesişmez ⇒ aykırı. n = v₁ × v₂ = ⟨1, −1, 1⟩, PQ = ⟨0, 0, 2⟩ − ⟨1, 0, 0⟩ = ⟨−1, 0, 2⟩. D = |PQ · n|/|n| = |−1 + 0 + 2|/√3 = 1/√3 ≈ 0,577. Puanlama: konum analizi 4, normal 2, uzaklık 4.
+> Aykırı doğrular arası uzaklık, her ikisine dik olan doğrultudaki izdüşümdür.
+
+? klasik
+P(3, 2, 1) noktasının A(1, 0, 0) noktasından geçen v = ⟨1, 2, 2⟩ doğrultulu doğruya uzaklığını iki yolla bulunuz: (a) vektörel çarpım formülüyle, (b) doğru üzerindeki en yakın noktayı izdüşümle bularak.
+= (a) AP = ⟨2, 2, 1⟩, AP × v = ⟨2 · 2 − 1 · 2, 1 · 1 − 2 · 2, 2 · 2 − 2 · 1⟩ = ⟨2, −3, 2⟩, |AP × v| = √17, |v| = 3 ⇒ D = √17/3 ≈ 1,374. (b) t = (AP · v)/|v|² = (2 + 4 + 2)/9 = 8/9 ⇒ en yakın nokta Q = (17/9, 16/9, 16/9). PQ = ⟨17/9 − 3, 16/9 − 2, 16/9 − 1⟩ = ⟨−10/9, −2/9, 7/9⟩ ⇒ |PQ| = √(100 + 4 + 49)/9 = √153/9 = √17/3 ✓. Puanlama: (a) 5, (b) 5.
+> Kontrol: PQ · v = (−10 − 4 + 14)/9 = 0 (diklik) ✓.
+
+? klasik
+r = ⟨1, 2, 3⟩ + t⟨1, 0, 1⟩ doğrusunu ve Q(0, 1, 0) noktasını içeren düzlemin denklemini bulunuz.
+= P₀ = (1, 2, 3), P₀Q = ⟨−1, −1, −3⟩. n = v × P₀Q = ⟨1, 0, 1⟩ × ⟨−1, −1, −3⟩ = ⟨0 · (−3) − 1 · (−1), 1 · (−1) − 1 · (−3), 1 · (−1) − 0 · (−1)⟩ = ⟨1, 2, −1⟩. Düzlem: x + 2y − z = d; Q ⇒ 0 + 2 − 0 = 2 ⇒ x + 2y − z = 2. Kontrol P₀: 1 + 4 − 3 = 2 ✓; doğrultu: n · v = 1 − 1 = 0 ✓. Puanlama: vektörler 2, normal 4, denklem 2, kontrol 2.
+> Düzlemin normali, düzlemde bulunan iki bağımsız vektörün vektörel çarpımıdır.
+
+? klasik
+x = 1 + t, y = 2t, z = 3 − t doğrusu ile 2x + y + 4z = 5 ve x + y + z = 6 düzlemlerinin her birinin konumunu (kesişme, paralellik, içinde bulunma) inceleyiniz. Kesişme varsa noktayı ve doğru ile düzlem arasındaki açıyı bulunuz.
+= v = ⟨1, 2, −1⟩. (1) n = ⟨2, 1, 4⟩: v · n = 2 + 2 − 4 = 0 ⇒ paralel veya içinde; P(1, 0, 3): 2 + 0 + 12 = 14 ≠ 5 ⇒ paralel (kesişmez). (2) n = ⟨1, 1, 1⟩: v · n = 1 + 2 − 1 = 2 ≠ 0 ⇒ keser. (1 + t) + 2t + (3 − t) = 6 ⇒ 4 + 2t = 6 ⇒ t = 1 ⇒ (2, 2, 2). Açı: sin φ = |v · n|/(|v||n|) = 2/(√6 √3) = 2/√18 = √2/3 ⇒ φ ≈ 28,1°. Puanlama: (1) 4, (2) kesişim 3, açı 3.
+> Doğru–düzlem açısında sinüs kullanılır çünkü n, düzleme diktir.
+
+? klasik
+Bir İngiliz anahtarı somuna, merkezden 0,3 m uzaklıkta, anahtara dik olarak 40 N kuvvetle uygulanmaktadır. Anahtar x ekseni boyunca, kuvvet y yönündedir. Tork vektörünü r × F ile hesaplayınız. Kuvvet anahtarla 60° açı yaparsa torkun büyüklüğü ne olur?
+= r = ⟨0,3; 0; 0⟩, F = ⟨0; 40; 0⟩ ⇒ τ = r × F = ⟨0 · 0 − 0 · 40, 0 · 0 − 0,3 · 0, 0,3 · 40 − 0 · 0⟩ = ⟨0, 0, 12⟩ N·m (z yönünde, saat yönünün tersine dönme). 60°'de |τ| = |r||F| sin 60° = 0,3 · 40 · √3/2 ≈ 10,39 N·m. Puanlama: tork vektörü 6, açılı durum 4.
+> Kuvvet anahtara dik uygulandığında tork en büyüktür.
+
+## zor
+
+? coktan
+L₁: r = ⟨1, 0, 0⟩ + t⟨1, 1, 0⟩ ve L₂: r = ⟨0, 0, 2⟩ + s⟨0, 1, 1⟩ arasındaki en kısa uzaklık nedir?
+- 0
+* 1/√3
+- 1
+- √3
+- 2
+> |PQ · (v₁ × v₂)|/|v₁ × v₂| = 1/√3.
+
+? coktan
+A(1, 0, 1), B(2, 3, 0), C(0, 1, 4) üçgeninin alanı nedir?
+- √120
+* √30
+- 2√30
+- 15
+- √15
+> |AB × AC|/2 = √120/2.
+
+? coktan
+x = 1 + 2t, y = −t, z = 3t doğrusunun xz-düzlemini kestiği nokta hangisidir?
+* (1, 0, 0)
+- (3, −1, 3)
+- (0, 0, 0)
+- (1, 0, 3)
+- Kesmez
+> y = 0 ⇒ t = 0.
+
+? coktan
+u × (u × v) için hangisi her zaman doğrudur?
+- Sıfır vektörüdür
+* u'ya diktir
+- v'ye paraleldir
+- u × v'ye eşittir
+- Büyüklüğü |u|²|v|'dir
+> Her vektörel çarpım ilk çarpana diktir.
+
+? coktan
+2x − y + 2z = 4 düzlemine göre P(1, 1, 5) noktasının simetriği (yansıması) hangisidir?
+- (−3, 3, 1)
+* (−19/9, 23/9, 17/9)
+- (3, 0, 7)
+- (1, 1, −5)
+- (−1, 2, 3)
+> t = (2 − 1 + 10 − 4)/9 = 7/9; P' = P − 2t n = (1 − 28/9, 1 + 14/9, 5 − 28/9).
+
+? dy
+|u × v|² + (u · v)² = |u|²|v|² eşitliği her u, v için doğrudur.
+= doğru
+> sin²θ + cos²θ = 1 (Lagrange özdeşliği).
+
+? klasik
+P(1, 1, 5) noktasının 2x − y + 2z = 4 düzlemine göre yansımasını (simetriğini) ve düzlem üzerindeki dik izdüşümünü bulunuz.
+= Normal n = ⟨2, −1, 2⟩, |n|² = 9. P'den geçen dik doğru: (1 + 2t, 1 − t, 5 + 2t). Düzleme yazınca 2(1 + 2t) − (1 − t) + 2(5 + 2t) = 4 ⇒ 11 + 9t = 4 ⇒ t = −7/9. İzdüşüm H = (1 − 14/9, 1 + 7/9, 5 − 14/9) = (−5/9, 16/9, 31/9). Yansıma P' = 2H − P = (−10/9 − 1, 32/9 − 1, 62/9 − 5) = (−19/9, 23/9, 17/9). Kontrol: P'nin düzleme uzaklığı = |2 − 1 + 10 − 4|/3 = 7/3 ve |PH| = 7/9 · 3 = 7/3 ✓. Puanlama: dik doğru 2, t 3, izdüşüm 2, yansıma 3.
+> Yansıma, izdüşümün P'ye göre simetriğidir: P' = 2H − P.
+
+? klasik
+Lagrange özdeşliği |u × v|² = |u|²|v|² − (u · v)²'yi trigonometrik olarak ispatlayınız. u = ⟨1, 2, −2⟩, v = ⟨3, 0, 4⟩ için doğrulayınız. Bu özdeşlikten |u · v| ≤ |u||v| (Cauchy–Schwarz) eşitsizliğini çıkarınız.
+= |u × v|² = |u|²|v|² sin²θ = |u|²|v|²(1 − cos²θ) = |u|²|v|² − (|u||v| cos θ)² = |u|²|v|² − (u · v)². Doğrulama: |u × v|² = 200; |u|²|v|² − (u · v)² = 9 · 25 − 25 = 200 ✓. |u × v|² ≥ 0 ⇒ (u · v)² ≤ |u|²|v|² ⇒ |u · v| ≤ |u||v|; eşitlik u ∥ v iken. Puanlama: ispat 4, doğrulama 3, Cauchy–Schwarz 3.
+> Cauchy–Schwarz eşitsizliği cos θ'nın −1 ile 1 arasında kalmasını garanti eder.
+
+? klasik
+A(1, 2, 0), B(3, 0, 1), C(0, 4, 2), D(2, 1, 5) noktaları veriliyor. (a) Bu dört noktanın eş düzlemli olup olmadığını inceleyiniz. (b) ABCD dört yüzlüsünün hacmini bulunuz. (c) D noktasının ABC düzlemine uzaklığını hesaplayınız ve hacimle tutarlılığını kontrol ediniz.
+= AB = ⟨2, −2, 1⟩, AC = ⟨−1, 2, 2⟩, AD = ⟨1, −1, 5⟩. (a) AB · (AC × AD): AC × AD = ⟨2 · 5 − 2 · (−1), 2 · 1 − (−1) · 5, (−1)(−1) − 2 · 1⟩ = ⟨12, 7, −1⟩; AB · ⟨12, 7, −1⟩ = 24 − 14 − 1 = 9 ≠ 0 ⇒ eş düzlemli değil. (b) V = 9/6 = 3/2. (c) n = AB × AC = ⟨(−2)(2) − 1 · 2, 1 · (−1) − 2 · 2, 2 · 2 − (−2)(−1)⟩ = ⟨−6, −5, 2⟩, |n| = √65; uzaklık h = |AD · n|/|n| = |−6 + 5 + 10|/√65 = 9/√65. Taban alanı √65/2 ⇒ V = (1/3)(√65/2)(9/√65) = 3/2 ✓. Puanlama: (a) 4, (b) 2, (c) 4.
+> Dört yüzlünün hacmi: (taban alanı × yükseklik)/3 = |karma çarpım|/6.
+
+? klasik
+x + 2y + 2z = 3 ve 2x − y + z = 1 düzlemleri arasındaki açıyı ortalayan (iki düzlemden eşit uzaklıktaki noktaların oluşturduğu) iki açıortay düzleminin denklemlerini bulunuz.
+= Eşit uzaklık: |x + 2y + 2z − 3|/3 = |2x − y + z − 1|/√6. (1) (x + 2y + 2z − 3)/3 = (2x − y + z − 1)/√6; (2) (x + 2y + 2z − 3)/3 = −(2x − y + z − 1)/√6. √6 ile çarpınca: (1) (√6/3)(x + 2y + 2z − 3) − (2x − y + z − 1) = 0 ⇒ (√6/3 − 2)x + (2√6/3 + 1)y + (2√6/3 − 1)z + (1 − √6) = 0. (2) (√6/3 + 2)x + (2√6/3 − 1)y + (2√6/3 + 1)z − (1 + √6) = 0. Puanlama: eşit uzaklık koşulu 4, iki düzlem 3 + 3.
+> İki açıortay düzlemi birbirine diktir.
+
+? klasik
+Bir dron (0, 0, 100) m noktasından v = ⟨4, 3, −2⟩ m/s sabit hızla uçmaktadır. (a) Konumunu t'ye bağlı yazınız. (b) Dron hangi anda ve nerede yere (z = 0) iner? (c) (300, 200, 0) noktasındaki bir gözlemciye en yakın olduğu anı ve bu en kısa uzaklığı bulunuz (yere inene kadar).
+= (a) r(t) = ⟨4t, 3t, 100 − 2t⟩. (b) 100 − 2t = 0 ⇒ t = 50 s ⇒ (200, 150, 0). (c) Gözlemci G = (300, 200, 0); r(t) − G = ⟨4t − 300, 3t − 200, 100 − 2t⟩. En yakın an, (r − G) · v = 0: 4(4t − 300) + 3(3t − 200) − 2(100 − 2t) = 29t − 2000 = 0 ⇒ t ≈ 68,97 s > 50 ⇒ izin verilen aralıkta uzaklık azalmaya devam eder; en yakın an iniş anı t = 50: uzaklık = |⟨−100, −50, 0⟩| = √12500 ≈ 111,8 m. Puanlama: (a) 2, (b) 3, (c) 5.
+> Kısıtsız minimum aralık dışında kalınca en küçük değer aralığın ucunda gerçekleşir.
+
+? klasik
+u ve v birim vektörleri arasındaki açı θ'dır. (a) |u + v| ve |u − v|'yi θ cinsinden ifade ediniz. (b) u + v ile u − v'nin her zaman dik olduğunu gösteriniz. (c) θ = 60° için u + v ile u arasındaki açıyı bulunuz.
+= (a) |u + v|² = 1 + 1 + 2 cos θ ⇒ |u + v| = √(2 + 2 cos θ) = 2|cos(θ/2)|; |u − v| = √(2 − 2 cos θ) = 2 sin(θ/2). (b) (u + v) · (u − v) = |u|² − |v|² = 1 − 1 = 0 ⇒ dik (eşkenar dörtgenin köşegenleri). (c) (u + v) · u = 1 + cos 60° = 3/2; |u + v| = 2 cos 30° = √3 ⇒ cos α = (3/2)/√3 = √3/2 ⇒ α = 30° (açıortay). Puanlama: (a) 4, (b) 3, (c) 3.
+> İki birim vektörün toplamı aralarındaki açının açıortayı doğrultusundadır.
+
+## orta
+
+? klasik
+(2, −1, 3) ve (4, 0, 1) noktalarından geçen doğrunun parametrik ve simetrik denklemlerini yazınız. Bu doğrunun (a) xy-düzlemini kestiği noktayı, (b) r = ⟨0, 1, 2⟩ + s⟨−2, −1, 2⟩ doğrusuyla konumunu belirleyiniz.
+= Doğrultu v = ⟨2, 1, −2⟩. Parametrik: x = 2 + 2t, y = −1 + t, z = 3 − 2t. Simetrik: (x − 2)/2 = (y + 1)/1 = (z − 3)/(−2). (a) z = 0 ⇒ t = 3/2 ⇒ (5, 1/2, 0). (b) İkinci doğrunun doğrultusu ⟨−2, −1, 2⟩ = −v ⇒ paralel. Çakışık mı? (0, 1, 2) birinci doğruda mı: 2 + 2t = 0 ⇒ t = −1 ⇒ y = −2 ≠ 1 ⇒ değil ⇒ paralel ve farklı iki doğru. Puanlama: denklemler 3, (a) 3, (b) 4.
+> Doğrultular paralelse, bir doğrunun bir noktasının diğer doğruda olup olmadığına bakılarak çakışma kontrol edilir.
