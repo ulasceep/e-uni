@@ -4,8 +4,8 @@
 
 ? coktan
 Yarım toplayıcının toplam (S) ve elde (C) çıkışları hangileridir?
-* S = x ⊕ y, C = xy
 - S = x + y, C = xy
+* S = x ⊕ y, C = xy
 - S = xy, C = x ⊕ y
 - S = x ⊕ y, C = x + y
 - S = (x ⊕ y)', C = x'y'
@@ -14,8 +14,8 @@ Yarım toplayıcının toplam (S) ve elde (C) çıkışları hangileridir?
 ? coktan
 Tam toplayıcının elde çıkışı hangisidir?
 - x ⊕ y ⊕ z
-* xy + xz + yz
 - xyz
+* xy + xz + yz
 - x + y + z
 - xy ⊕ z
 > En az iki giriş 1 ise elde vardır (çoğunluk fonksiyonu).
@@ -23,25 +23,25 @@ Tam toplayıcının elde çıkışı hangisidir?
 ? coktan
 Bir tam toplayıcı kaç yarım toplayıcı ve hangi ek kapıyla kurulabilir?
 - 1 yarım toplayıcı + AND
-* 2 yarım toplayıcı + OR
 - 3 yarım toplayıcı
 - 2 yarım toplayıcı + XOR
+* 2 yarım toplayıcı + OR
 - 2 yarım toplayıcı + AND
 > C = C₁ + C₂.
 
 ? coktan
 İleri bakışlı taşımada "üretme" (generate) terimi Gᵢ nedir?
 - Aᵢ ⊕ Bᵢ
-* AᵢBᵢ
 - Aᵢ + Bᵢ
 - Cᵢ
 - AᵢBᵢCᵢ
+* AᵢBᵢ
 > Bu bit, gelen eldeden bağımsız olarak elde üretir.
 
 ? coktan
 Toplayıcı-çıkarıcı devresinde M = 1 olduğunda ne olur?
-- Toplama yapılır
 * B bitleri terslenir ve C₀ = 1 alınarak A − B hesaplanır
+- Toplama yapılır
 - A bitleri terslenir
 - Çıkış sıfırlanır
 - Taşma bayrağı 1 olur
@@ -96,18 +96,18 @@ Toplayıcı-çıkarıcı devresinin yapısını açıklayınız: M kontrol sinya
 ? coktan
 A = 1011, B = 0110 için Pᵢ = Aᵢ ⊕ Bᵢ değerleri (P₃P₂P₁P₀) nedir?
 - 0010
-* 1101
 - 1111
+* 1101
 - 0110
 - 1001
 > 1⊕0, 0⊕1, 1⊕1, 1⊕0.
 
 ? coktan
 BCD toplayıcıda düzeltme (6 ekleme) koşulu hangisidir (K: ikili toplayıcının eldesi)?
-* C = K + S₃S₂ + S₃S₁
 - C = K + S₃
 - C = S₃S₂S₁
 - C = K · S₃
+* C = K + S₃S₂ + S₃S₁
 - C = S₃ + S₂
 > Toplam > 9 ⇔ K = 1 veya 1010–1111.
 
@@ -115,15 +115,15 @@ BCD toplayıcıda düzeltme (6 ekleme) koşulu hangisidir (K: ikili toplayıcın
 Her tam toplayıcının elde yolu 2 kapı gecikmesi ise 16 bitlik dalgalı taşımalı toplayıcının en kötü elde gecikmesi yaklaşık kaç kapı gecikmesidir?
 - 4
 - 16
-* 32
 - 64
 - 8
+* 32
 > 2n = 32.
 
 ? coktan
 4 bitlik işaretli toplayıcıda 1101 (−3) + 1010 (−6) işleminde taşma var mıdır?
-- Hayır, sonuç −9
 * Evet, sonuç 0111 (+7) okunur
+- Hayır, sonuç −9
 - Hayır, sonuç 0111
 - Evet, sonuç 1001
 - Sonuç tanımsız
@@ -183,34 +183,34 @@ BCD toplayıcıda 8 + 7 ve 4 + 3 toplamlarını izleyiniz; düzeltme koşulunun 
 ? coktan
 İleri bakışlı toplayıcıda 4 bitlik bloğun "blok yayma" sinyali P* hangisidir?
 - P₃ + P₂ + P₁ + P₀
-* P₃P₂P₁P₀
 - G₃ + G₂ + G₁ + G₀
+* P₃P₂P₁P₀
 - P₃ ⊕ P₂ ⊕ P₁ ⊕ P₀
 - G₃P₃
 > Gelen elde ancak dört bit de yayıyorsa bloğu geçer.
 
 ? coktan
 Bir tam toplayıcıda C₁ = xy ve C₂ = (x ⊕ y)z iken C = C₁ + C₂ yerine C = C₁ ⊕ C₂ kullanılabilir mi?
-* Evet, çünkü C₁ ve C₂ aynı anda 1 olamaz
 - Hayır, sonuç farklı olur
 - Yalnızca z = 0 iken
 - Yalnızca x = y iken
+* Evet, çünkü C₁ ve C₂ aynı anda 1 olamaz
 - Hayır, XOR daha yavaştır
 > xy = 1 ise x ⊕ y = 0 ⇒ C₂ = 0.
 
 ? coktan
 n bitlik saf ileri bakışlı toplayıcıda Cₙ teriminin en büyük AND kapısının giriş sayısı kaçtır?
 - n
-* n + 1
 - 2n
 - n − 1
 - 2
+* n + 1
 > P_{n−1}…P₀C₀ terimi.
 
 ? coktan
 İki 4 bitlik BCD rakamını toplayan bir BCD toplayıcı en az kaç adet 4 bitlik ikili toplayıcı içerir?
-- 1
 * 2
+- 1
 - 3
 - 4
 - 0

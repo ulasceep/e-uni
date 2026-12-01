@@ -13,9 +13,9 @@ Karnaugh haritasında satır ve sütunlar hangi sırayla dizilir?
 
 ? coktan
 4 değişkenli bir K-map'te 8 hücreli bir grup kaç literal içerir?
-* 1
 - 2
 - 3
+* 1
 - 4
 - 8
 > n − k = 4 − 3.
@@ -24,8 +24,8 @@ Karnaugh haritasında satır ve sütunlar hangi sırayla dizilir?
 F(A, B, C) = Σm(1, 3, 5, 7) fonksiyonunun en sade hâli nedir?
 - A
 - B
-* C
 - AC
+* C
 - A + C
 > C = 1 olan tüm hücreler.
 
@@ -33,15 +33,15 @@ F(A, B, C) = Σm(1, 3, 5, 7) fonksiyonunun en sade hâli nedir?
 K-map'te grup boyutları için hangisi doğrudur?
 - Herhangi bir sayıda hücre olabilir
 - Yalnızca 2 veya 4 olabilir
-* 2'nin kuvveti (1, 2, 4, 8, …) olmalıdır
 - Tek sayı olmalıdır
 - En fazla 4 hücre olabilir
+* 2'nin kuvveti (1, 2, 4, 8, …) olmalıdır
 > Her birleştirme bir değişkeni eler.
 
 ? coktan
 F(A, B, C, D) = Σm(0, 2, 8, 10) fonksiyonunun en sade hâli nedir?
-- A'B'
 * B'D'
+- A'B'
 - C'D'
 - AB
 - A'C'
@@ -101,8 +101,8 @@ F(A, B, C, D) = Σm(0, 1, 2, 5, 6, 7, 8, 9, 10, 14) fonksiyonunun esas asal impl
 ? coktan
 F(A, B, C, D) = Σm(0, 1, 2, 5, 6, 7, 8, 9, 10, 14) fonksiyonunun en sade SOP biçimi hangisidir?
 - B'C' + B'D' + CD' + A'BD
-* B'C' + CD' + A'BD
 - B'D' + A'BD + A'C'D
+* B'C' + CD' + A'BD
 - B'C' + CD' + A'C'D + A'BC
 - B' + CD' + A'B
 > Esaslar + 5 ve 7'yi kapsayan A'BD.
@@ -110,26 +110,26 @@ F(A, B, C, D) = Σm(0, 1, 2, 5, 6, 7, 8, 9, 10, 14) fonksiyonunun en sade SOP bi
 ? coktan
 BCD girişli F = Σm(5, 6, 7, 8, 9) + d(10, 11, 12, 13, 14, 15) fonksiyonunun en sade hâli nedir?
 - AB'C' + A'BD + A'BC
-* A + BD + BC
 - A + B
 - A + BCD
+* A + BD + BC
 - AB + BC
 > d'ler 1 gibi kullanılarak büyük gruplar oluşturulur.
 
 ? coktan
 F(A, B, C, D) = Σm(0, 1, 2, 8, 9, 10) fonksiyonunun en sade POS biçimi hangisidir?
 - (B + C)(B + D)
-* B'(C' + D')
 - (B' + C')(B' + D)
 - B'C' + B'D'
 - (A + B')(C' + D')
+* B'(C' + D')
 > 0'lar: B = 1 olan tüm hücreler ve 3, 11 (CD = 11).
 
 ? coktan
 Önemsiz (d) durumlarla ilgili hangisi doğrudur?
+* İşe yarayanlar 1, diğerleri 0 kabul edilir
 - Hepsi 1 olarak alınmalıdır
 - Hepsi 0 olarak alınmalıdır
-* İşe yarayanlar 1, diğerleri 0 kabul edilir
 - Ayrı bir grup olarak alınmalıdır
 - K-map'te kullanılamaz
 > d'ler grupları büyütmeye yarıyorsa kullanılır.
@@ -178,8 +178,8 @@ F(A, B, C, D) = Σm(0, 1, 4, 5, 6, 7, 13, 15) fonksiyonunu K-map ile sadeleştir
 
 ? coktan
 F(A, B, C, D) = Σm(0, 2, 3, 4, 5, 7, 8, 10, 13, 15) fonksiyonunun esas asal implikantları hangileridir?
-* B'D' ve BD
 - A'C'D' ve BD
+* B'D' ve BD
 - B'D' ve A'B'C
 - Yalnızca BD
 - Esas implikant yoktur
@@ -197,9 +197,9 @@ F(A, B, C, D) = Σm(0, 2, 3, 4, 5, 7, 8, 10, 13, 15) fonksiyonunun en sade SOP b
 ? coktan
 Önemsiz durumlarla F = Σm(2, 3, 4, 5, 13, 15) + d(8, 9, 10, 11) fonksiyonunun en sade hâli hangisidir?
 - B'C + BC'D + AD
-* B'C + A'BC' + AD
 - A'B'C + A'BC' + ABD
 - C + B + AD
+* B'C + A'BC' + AD
 - B'C + BC'
 > 2, 3, 10, 11 ⇒ B'C; 4, 5 ⇒ A'BC'; 13, 15, 9, 11 ⇒ AD.
 
@@ -207,15 +207,15 @@ F(A, B, C, D) = Σm(0, 2, 3, 4, 5, 7, 8, 10, 13, 15) fonksiyonunun en sade SOP b
 4 değişkenli bir fonksiyonda tüm 1'ler dama tahtası deseninde (hiçbir iki 1 komşu değil) ise en sade SOP için hangisi doğrudur?
 - 1 terim yeter
 - 4 terim yeter
-* Her minterim ayrı terim olarak kalır (8 terim)
 - 2 terim yeter
 - K-map uygulanamaz
+* Her minterim ayrı terim olarak kalır (8 terim)
 > Örnek: A ⊕ B ⊕ C ⊕ D; sadeleşmez.
 
 ? coktan
 5 değişkenli bir fonksiyon için K-map nasıl kurulur?
-- Tek bir 8 × 4 harita, sarmasız
 * İki adet 4 değişkenli harita (E = 0 ve E = 1), aynı konumdaki hücreler komşu
+- Tek bir 8 × 4 harita, sarmasız
 - 5 adet 3 değişkenli harita
 - K-map 5 değişkende kullanılamaz
 - 32 × 1 harita

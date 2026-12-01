@@ -4,8 +4,8 @@
 
 ? coktan
 Moore modelinde çıkış neye bağlıdır?
-* Yalnızca mevcut duruma
 - Yalnızca girişlere
+* Yalnızca mevcut duruma
 - Mevcut duruma ve girişlere
 - Saat frekansına
 - Önceki çıkışa
@@ -14,8 +14,8 @@ Moore modelinde çıkış neye bağlıdır?
 ? coktan
 Mealy modelinde çıkışlar durum diyagramında nerede gösterilir?
 - Durum düğümünün içinde
-* Geçiş oklarının üzerinde (giriş/çıkış)
 - Ayrı bir tabloda
+* Geçiş oklarının üzerinde (giriş/çıkış)
 - Gösterilmez
 - Başlangıç durumunda
 > Çıkış hem duruma hem girişe bağlıdır.
@@ -24,24 +24,24 @@ Mealy modelinde çıkışlar durum diyagramında nerede gösterilir?
 3 flip-floplu bir senkron ardışıl devrede en fazla kaç durum olabilir?
 - 3
 - 6
-* 8
 - 9
+* 8
 - 16
 > 2³ = 8.
 
 ? coktan
 JK flip-floplu bir devrede durum denklemi hangi ifadeden elde edilir?
 - Q⁺ = J + K
-* Q⁺ = JQ' + K'Q
 - Q⁺ = J ⊕ K
 - Q⁺ = JK
 - Q⁺ = J'Q + KQ'
+* Q⁺ = JQ' + K'Q
 > JK karakteristik denklemi.
 
 ? coktan
 Flip-flop yayılma gecikmesi 4 ns, kombinasyonel gecikme 10 ns, kurulma süresi 2 ns ise en yüksek saat frekansı nedir?
-- 50 MHz
 * 62,5 MHz
+- 50 MHz
 - 100 MHz
 - 71,4 MHz
 - 83,3 MHz
@@ -87,17 +87,17 @@ Bir senkron devrede iki flip-flop arasında en uzun kombinasyonel yol 10 ns, en 
 ? coktan
 J_A = B, K_A = Bx', J_B = x', K_B = A ⊕ x olan devrede AB = 01 ve x = 0 iken sonraki durum nedir?
 - 01
-- 10
 * 11
+- 10
 - 00
 - 01 veya 10
 > J_A = 1, K_A = 1 ⇒ A terslenir (1); J_B = 1, K_B = 0 ⇒ B = 1.
 
 ? coktan
 D_A = A'x + Bx', D_B = A + x ve y = A'B olan devre için hangisi doğrudur?
-* Moore devresidir; AB = 01 durumunda y = 1
 - Mealy devresidir
 - AB = 00, x = 1 iken sonraki durum 01'dir
+* Moore devresidir; AB = 01 durumunda y = 1
 - y yalnızca x = 1'de 1'dir
 - Durum 10'dan çıkılamaz
 > Çıkış yalnızca A ve B'ye bağlıdır.
@@ -105,25 +105,25 @@ D_A = A'x + Bx', D_B = A + x ve y = A'B olan devre için hangisi doğrudur?
 ? coktan
 Bir durum tablosunda iki durum her giriş için aynı çıkışı ve aynı sonraki durumu veriyorsa bu durumlar için ne söylenir?
 - Geçersizdir
-* Eşdeğerdir ve birleştirilebilir
 - Başlangıç durumudur
 - Yarışa neden olur
+* Eşdeğerdir ve birleştirilebilir
 - Çıkış verir
 > Durum indirgeme (12. hafta).
 
 ? coktan
 T_A = Bx, T_B = x olan devre 00 durumundan x = 1, 1, 1, 0, 1 dizisi aldığında hangi durumda olur?
 - 01
-* 00
 - 11
 - 10
 - 01'de kalır
+* 00
 > 01, 10, 11, 11, 00.
 
 ? coktan
 Saat kayması (clock skew) için hangisi doğrudur?
-- Saat frekansını artırır
 * Saatin farklı flip-floplara farklı zamanlarda ulaşmasıdır ve zamanlama sınırlarını daraltır
+- Saat frekansını artırır
 - Flip-flopun yayılma gecikmesidir
 - Kombinasyonel gecikmenin diğer adıdır
 - Yalnızca asenkron devrelerde görülür
@@ -169,17 +169,17 @@ Bir durum diyagramında Mealy gösterimiyle S0 —1/0→ S1, S1 —1/0→ S2, S2
 ? coktan
 D_A = A ⊕ B ⊕ x, D_B = A olan bir devre 00 durumundan x = 1, 0, 0 aldığında hangi durumda olur?
 - 00
+* 01
 - 10
 - 11
-* 01
 - 10'da kalır
 > 00 → (D_A = 1, D_B = 0) 10 → (1 ⊕ 0 ⊕ 0 = 1, B = 1) 11 → (1 ⊕ 1 ⊕ 0 = 0, B = 1) 01.
 
 ? coktan
 Bir ardışıl devrede bir durum, başlangıç durumundan hiçbir giriş dizisiyle ulaşılamıyorsa bu durum için ne söylenir?
 - Eşdeğer durumdur
-* Ulaşılamayan durumdur; devrenin normal çalışmasını etkilemez ama güç açılışında oraya düşülebilir
 - Başlangıç durumudur
+* Ulaşılamayan durumdur; devrenin normal çalışmasını etkilemez ama güç açılışında oraya düşülebilir
 - Çıkışı her zaman 1'dir
 - Yasaktır ve devre çalışmaz
 > Kilitlenme (lock-up) olmaması için kullanılmayan durumların davranışı incelenir.
@@ -187,25 +187,25 @@ Bir ardışıl devrede bir durum, başlangıç durumundan hiçbir giriş dizisiy
 ? coktan
 Tutma koşulunun (t_pd + t_comb,min ≥ t_hold) sağlanmaması durumunda saat frekansını düşürmek sorunu çözer mi?
 - Evet, her zaman
-* Hayır, tutma koşulu saat periyodundan bağımsızdır
 - Yalnızca Mealy devrelerinde
 - Yalnızca T flip-floplarda
+* Hayır, tutma koşulu saat periyodundan bağımsızdır
 - Evet, ama yalnızca yarıya düşürülürse
 > Kısa yollara gecikme eklemek gerekir.
 
 ? coktan
 Bir Mealy devresinin çıkışı bir saat sonraki girişi etkilemeden kararlı hâle getirilmek isteniyor. Hangisi yapılabilir?
 - Çıkış XOR ile terslenir
-* Çıkış bir D flip-flopla örneklenir (senkronize Mealy, Moore benzeri davranış)
 - Saat durdurulur
 - Giriş sabitlenir
 - Flip-floplar JK yapılır
+* Çıkış bir D flip-flopla örneklenir (senkronize Mealy, Moore benzeri davranış)
 > Çıkıştaki geçici darbeler (glitch) filtrelenir, ama bir saat gecikme eklenir.
 
 ? coktan
 D_A = x'A + xB, D_B = xA' ve y = AB' olan bir devrede durum 10 ve x = 1 iken sonraki durum ve çıkış nedir?
-- 01 / 1
 * 00 / 1
+- 01 / 1
 - 11 / 0
 - 10 / 1
 - 00 / 0

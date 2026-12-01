@@ -4,8 +4,8 @@
 
 ? coktan
 (10110110)₂ sayısının onlu karşılığı nedir?
-- 172
 * 182
+- 172
 - 186
 - 214
 - 150
@@ -23,8 +23,8 @@
 ? coktan
 (1101011101)₂ sayısının onaltılı karşılığı nedir?
 - D75
-* 35D
 - 35B
+* 35D
 - 1AE
 - 2D5
 > 4'lü gruplar: 11 0101 1101.
@@ -33,18 +33,18 @@
 8 bitlik 2'ye tümleyen gösteriminde gösterilebilecek sayı aralığı hangisidir?
 - 0 … 255
 - −127 … +127
-* −128 … +127
 - −255 … +255
+* −128 … +127
 - −128 … +128
 > −2⁷ … 2⁷ − 1.
 
 ? coktan
 13 sayısının (1101) 4 bitlik Gray kodu karşılığı nedir?
 - 1101
-* 1011
 - 1110
 - 0111
 - 1001
+* 1011
 > g₃ = 1, g₂ = 1⊕1 = 0, g₁ = 1⊕0 = 1, g₀ = 0⊕1 = 1.
 
 ? coktan
@@ -96,8 +96,8 @@ Aşağıdaki sayıları onlu sisteme çeviriniz: (a) (10110110)₂ (b) (3A7)₁�
 ? coktan
 8 bitlik 2'ye tümleyen gösterimindeki 11010110 sayısının değeri nedir?
 - 214
-- −86
 * −42
+- −86
 - −41
 - −43
 > Tümleyen 00101010 = 42.
@@ -105,8 +105,8 @@ Aşağıdaki sayıları onlu sisteme çeviriniz: (a) (10110110)₂ (b) (3A7)₁�
 ? coktan
 8 bitlik 2'ye tümleyende 100 + 50 işlemi için doğru ifade hangisidir?
 - Sonuç 150'dir
-* Taşma olur, sonuç bitleri negatif bir sayı gösterir
 - Elde çıkar ama taşma yoktur
+* Taşma olur, sonuç bitleri negatif bir sayı gösterir
 - Sonuç 50'dir
 - İşlem tanımsızdır
 > 150 > 127; 10010110 = −106.
@@ -114,25 +114,25 @@ Aşağıdaki sayıları onlu sisteme çeviriniz: (a) (10110110)₂ (b) (3A7)₁�
 ? coktan
 4 bitlik 1011 (−5) sayısının 8 bite işaret genişletmesi hangisidir?
 - 00001011
-* 11111011
 - 10001011
 - 10110000
+* 11111011
 - 11110101
 > MSB (1) sola kopyalanır.
 
 ? coktan
 Gray kodundaki 1011 sayısının ikili karşılığı nedir?
 - 1110
-* 1101
 - 1011
 - 1001
 - 0110
+* 1101
 > b₃ = 1, b₂ = 1⊕0 = 1, b₁ = 1⊕1 = 0, b₀ = 0⊕1 = 1.
 
 ? coktan
 BCD toplamında 8 + 7 = 15 işleminde ikili toplam 1111 çıkar. Doğru BCD sonucu için ne yapılır?
-- Hiçbir şey
 * 0110 eklenir ve sonuç 0001 0101 olur
+- Hiçbir şey
 - 0011 eklenir
 - 1010 çıkarılır
 - Sonuç 1111 olarak bırakılır
@@ -187,18 +187,18 @@ n bitlik işaretsiz ve 2'ye tümleyen sayıların aralıklarını yazınız. 16 
 ? coktan
 2'ye tümleyen toplamada taşmanın donanımda sezilmesi için hangi ifade kullanılır?
 - Son elde = 1
-* İşaret bitine gelen elde ⊕ işaret bitinden çıkan elde
 - İki sayının MSB'lerinin AND'i
+* İşaret bitine gelen elde ⊕ işaret bitinden çıkan elde
 - Sonucun MSB'si
 - İki sayının XOR'u
 > Cₙ ⊕ Cₙ₋₁ = 1 ise taşma vardır.
 
 ? coktan
 (25,6875)₁₀ sayısının ikili karşılığı hangisidir?
-* 11001,1011
 - 11001,1101
 - 11011,1011
 - 11001,0111
+* 11001,1011
 - 10011,1011
 > 25 = 11001, 0,6875 = 0,1011.
 
@@ -206,15 +206,15 @@ n bitlik işaretsiz ve 2'ye tümleyen sayıların aralıklarını yazınız. 16 
 Çift eşlik biti kullanan bir sistemde gönderilen 8 bitlik kelimede iki bit hatalı alınırsa ne olur?
 - Hata sezilir ve düzeltilir
 - Hata sezilir ama düzeltilemez
-* Hata sezilemez
 - Eşlik biti 1 olur
 - Kelime tümüyle sıfırlanır
+* Hata sezilemez
 > İki bit değişirse 1 sayısının çift/teklik durumu değişmez.
 
 ? coktan
 Excess-3 kodunda 7 rakamı nasıl gösterilir?
-- 0111
 * 1010
+- 0111
 - 1001
 - 0100
 - 1011

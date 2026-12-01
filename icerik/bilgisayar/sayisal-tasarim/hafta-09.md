@@ -4,8 +4,8 @@
 
 ? coktan
 3'ten 8'e bir kod çözücünün (decoder) her çıkışı neye karşılık gelir?
-* Bir minterime
 - Bir maksterime
+* Bir minterime
 - Bir girişin tümleyenine
 - İki girişin XOR'una
 - Bir flip-flop çıkışına
@@ -14,8 +14,8 @@
 ? coktan
 4'e 1 MUX'ta kaç seçme girişi vardır?
 - 1
-* 2
 - 3
+* 2
 - 4
 - 8
 > 2² = 4 veri girişi.
@@ -23,26 +23,26 @@
 ? coktan
 2'ye 1 MUX'un çıkış ifadesi hangisidir?
 - Y = SI₀ + S'I₁
-* Y = S'I₀ + SI₁
 - Y = I₀ ⊕ I₁
 - Y = S(I₀ + I₁)
+* Y = S'I₀ + SI₁
 - Y = I₀I₁
 > S = 0 ⇒ I₀, S = 1 ⇒ I₁.
 
 ? coktan
 Öncelikli kodlayıcının sıradan kodlayıcıdan farkı nedir?
 - Daha fazla çıkışı vardır
-* Birden çok giriş aktifken en yüksek öncelikli girişin kodunu verir
 - Minterim üretir
 - Seçme girişleri vardır
 - Yalnızca bir giriş kabul eder
+* Birden çok giriş aktifken en yüksek öncelikli girişin kodunu verir
 > Ayrıca geçerli (V) çıkışı vardır.
 
 ? coktan
 Üç durumlu tamponun kontrol girişi pasif iken çıkışı hangi durumdadır?
+* Yüksek empedans (Z)
 - 0
 - 1
-* Yüksek empedans (Z)
 - Girişin tersi
 - Belirsiz
 > Çıkış hattan elektriksel olarak ayrılmış gibidir.
@@ -96,8 +96,8 @@ F(A, B, C) = Σm(0, 1, 3, 6, 7) 4'e 1 MUX ile (seçmeler A, B) gerçeklenirken v
 ? coktan
 4 girişli öncelikli kodlayıcıda (D₃ en yüksek öncelik) y çıkışının ifadesi hangisidir?
 - D₁ + D₃
-* D₃ + D₁D₂'
 - D₂ + D₃
+* D₃ + D₁D₂'
 - D₁D₃
 - D₀ + D₁
 > y = 1: D₃ aktif (11) veya D₂ pasifken D₁ aktif (01).
@@ -105,26 +105,26 @@ F(A, B, C) = Σm(0, 1, 3, 6, 7) 4'e 1 MUX ile (seçmeler A, B) gerçeklenirken v
 ? coktan
 4'ten 16'ya bir kod çözücü en az kaç adet enable'lı 3'ten 8'e kod çözücüyle kurulabilir?
 - 1
-* 2
 - 3
 - 4
+* 2
 - 8
 > En anlamlı bit iki decoder'ın enable'larını seçer (A ve A').
 
 ? coktan
 8'e 1 MUX ile 4 değişkenli bir fonksiyon gerçeklenirken veri girişlerine bağlanabilecek değerler hangileridir?
 - Yalnızca 0 ve 1
-* 0, 1, D ve D'
 - A, B, C, D
 - Yalnızca D
 - Herhangi bir fonksiyon
+* 0, 1, D ve D'
 > Seçmelere A, B, C; veri girişlerine son değişken veya sabitler.
 
 ? coktan
 Aktif-düşük çıkışlı bir 3'ten 8'e decoder (74138) ile F = Σm(1, 4, 6) gerçeklemek için hangi kapı kullanılır?
+* NAND
 - OR
 - AND
-* NAND
 - NOR
 - XOR
 > Seçilen çıkış 0 olduğundan F = (D₁' D₄' D₆')' = NAND.
@@ -178,8 +178,8 @@ F(A, B, C, D) = Σm(0, 4, 5, 7, 8, 9, 13, 15) fonksiyonu 8'e 1 MUX (seçmeler A,
 ? coktan
 Bir 3'ten 8'e decoder ile hem F₁ = Σm(1, 3, 5, 7) hem F₂ = Σm(0, 1, 2, 3, 4, 5, 6) gerçeklenecektir. F₂ için en ekonomik bağlantı hangisidir?
 - 7 girişli OR
-* D₇ çıkışına bir NOT (F₂ = D₇')
 - 7 girişli AND
+* D₇ çıkışına bir NOT (F₂ = D₇')
 - 7 girişli NAND
 - D₀ ile D₆'nın XOR'u
 > F₂' = m7 olduğundan F₂ = m7'.
@@ -187,9 +187,9 @@ Bir 3'ten 8'e decoder ile hem F₁ = Σm(1, 3, 5, 7) hem F₂ = Σm(0, 1, 2, 3, 
 ? coktan
 MUX kullanılarak bir XOR (A ⊕ B) en az nasıl gerçeklenir?
 - 4'e 1 MUX, seçmeler A, B, veri 1, 0, 0, 1
-* 2'ye 1 MUX, seçme A, I₀ = B, I₁ = B'
 - 2'ye 1 MUX, seçme A, I₀ = B', I₁ = B
 - 2'ye 1 MUX, seçme A, I₀ = 0, I₁ = 1
+* 2'ye 1 MUX, seçme A, I₀ = B, I₁ = B'
 - Gerçeklenemez
 > A = 0 ⇒ B, A = 1 ⇒ B'.
 
@@ -197,15 +197,15 @@ MUX kullanılarak bir XOR (A ⊕ B) en az nasıl gerçeklenir?
 8 girişli öncelikli kodlayıcıda (D₇ en yüksek öncelik) D₅, D₂ ve D₀ aynı anda aktifse çıkış kodu nedir?
 - 010
 - 000
-* 101
 - 111
 - 111 ve V = 0
+* 101
 > En yüksek öncelikli aktif giriş D₅.
 
 ? coktan
 Bir 4'e 1 MUX ile 3 değişkenli fonksiyon gerçeklenirken seçme girişlerine A ve C (B değil) bağlanırsa veri girişleri hangi değişken cinsinden yazılır?
-- A
 * B
+- A
 - C
 - A ve C
 - Sabitler

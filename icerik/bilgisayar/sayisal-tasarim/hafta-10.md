@@ -15,8 +15,8 @@ NOR kapılarıyla kurulan SR tutucuda S = 1, R = 0 uygulanırsa Q ne olur?
 NOR tabanlı SR tutucuda hangi giriş kombinasyonu yasaktır?
 - S = 0, R = 0
 - S = 0, R = 1
-- S = 1, R = 0
 * S = 1, R = 1
+- S = 1, R = 0
 - Hiçbiri
 > Q ve Q̄ ikisi birden 0 olur; tümleyen ilişkisi bozulur.
 
@@ -31,18 +31,18 @@ JK flip-flopta J = K = 1 iken saat kenarında ne olur?
 
 ? coktan
 D flip-flopun karakteristik denklemi hangisidir?
-* Q⁺ = D
 - Q⁺ = D'
 - Q⁺ = D ⊕ Q
 - Q⁺ = DQ
 - Q⁺ = D + Q
+* Q⁺ = D
 > Saat kenarında D değeri saklanır.
 
 ? coktan
 T flip-flopun karakteristik denklemi hangisidir?
+* Q⁺ = T ⊕ Q
 - Q⁺ = T
 - Q⁺ = TQ
-* Q⁺ = T ⊕ Q
 - Q⁺ = T + Q
 - Q⁺ = T'Q
 > T = 1 ise tersle, T = 0 ise koru.
@@ -104,10 +104,10 @@ D flip-flopla T flip-flop elde etmek için D girişine ne bağlanmalıdır?
 
 ? coktan
 JK flip-flopla D flip-flop elde etmek için hangi bağlantı yapılır?
-* J = D, K = D'
 - J = D, K = D
 - J = D', K = D
 - J = K = D
+* J = D, K = D'
 - J = 1, K = D
 > Q⁺ = DQ' + DQ = D.
 
@@ -116,14 +116,14 @@ NAND kapılarıyla kurulan S'R' tutucuda (aktif-düşük girişli) bellek (deği
 - S' = 0, R' = 0
 - S' = 0, R' = 1
 - S' = 1, R' = 0
-* S' = 1, R' = 1
 - Hiçbiri
+* S' = 1, R' = 1
 > NAND'da 1 girişi etkisizdir; 00 yasaktır.
 
 ? coktan
 Başlangıçta Q = 1 olan bir NOR SR tutucuya SR = 00, 01, 00, 10, 00 uygulanırsa Q dizisi nedir?
-- 1, 1, 0, 1, 0
 * 1, 0, 0, 1, 1
+- 1, 1, 0, 1, 0
 - 0, 0, 1, 1, 1
 - 1, 0, 1, 1, 0
 - 1, 0, 0, 0, 1
@@ -178,8 +178,8 @@ D flip-flopta D = Q' bağlanırsa devre nasıl davranır?
 ? coktan
 SR flip-flopu kullanarak JK flip-flop elde etmek için hangi bağlantılar yapılmalıdır?
 - S = J, R = K
-* S = JQ', R = KQ
 - S = J', R = K'
+* S = JQ', R = KQ
 - S = JQ, R = KQ'
 - S = J + Q, R = K + Q'
 > 11 girişinde Q = 0 iken yalnızca S, Q = 1 iken yalnızca R aktif olur.
@@ -188,25 +188,25 @@ SR flip-flopu kullanarak JK flip-flop elde etmek için hangi bağlantılar yapı
 T flip-flopla D flip-flop elde etmek için T girişine ne bağlanmalıdır?
 - D
 - D'
-* D ⊕ Q
 - DQ'
+* D ⊕ Q
 - D + Q
 > Q⁺ = T ⊕ Q = D ⊕ Q ⊕ Q = D.
 
 ? coktan
 Kurulma veya tutma süresi ihlal edildiğinde flip-flopta ortaya çıkabilecek durum hangisidir?
 - Kısa devre
-* Yarı kararlılık (metastability)
 - Kalıcı hasar
 - Q'nun hep 1 olması
 - Saat frekansının artması
+* Yarı kararlılık (metastability)
 > Çıkış bir süre 0 ile 1 arasında kararsız kalabilir.
 
 ? coktan
 Q⁺ = A'Q + AQ' (A bir giriş) karakteristik denklemine sahip flip-flop hangisidir?
+* T (T = A)
 - D (D = A)
 - JK (J = A, K = A')
-* T (T = A)
 - SR (S = A, R = A')
 - D (D = A')
 > A ⊕ Q: T flip-flop.

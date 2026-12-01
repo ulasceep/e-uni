@@ -4,8 +4,8 @@
 
 ? coktan
 4 flip-floplu bir halka (ring) sayıcının kaç durumu vardır?
-* 4
 - 8
+* 4
 - 16
 - 2
 - 5
@@ -14,8 +14,8 @@
 ? coktan
 4 flip-floplu bir Johnson sayıcının kaç durumu vardır?
 - 4
-* 8
 - 16
+* 8
 - 7
 - 15
 > n FF ⇒ 2n durum.
@@ -24,8 +24,8 @@
 4 bitlik asenkron ikili yukarı sayıcı en fazla hangi sayıya kadar sayar?
 - 4
 - 8
-* 15
 - 16
+* 15
 - 10
 > 2⁴ − 1.
 
@@ -33,15 +33,15 @@
 Senkron 4 bitlik ikili sayıcıda T flip-floplarla T₂ girişi nedir?
 - Q₂
 - Q₁
-* Q₀Q₁
 - Q₀ + Q₁
 - 1
+* Q₀Q₁
 > Bir bit, altındaki tüm bitler 1 olunca terslenir.
 
 ? coktan
 Seri girişten gelen veriyi paralel çıkışa dönüştüren saklayıcı türü hangisidir?
-- PISO
 * SIPO
+- PISO
 - PIPO
 - SISO
 - Halka sayıcı
@@ -96,8 +96,8 @@ Asenkron mod-10 (BCD) sayıcıda sıfırlama için CLR' girişine hangi ifade ba
 ? coktan
 Senkron mod-6 sayıcıda (A en anlamlı, JK) J_A ve K_A girişleri hangileridir?
 - J_A = B, K_A = C
-* J_A = BC, K_A = C
 - J_A = C, K_A = BC
+* J_A = BC, K_A = C
 - J_A = A'B, K_A = 1
 - J_A = BC, K_A = B
 > A, 011 → 100 geçişinde kurulur, 101 → 000'da sıfırlanır.
@@ -115,15 +115,15 @@ Evrensel kaydırmalı saklayıcıda (74194) seçme girişleri S₁S₀ = 11 oldu
 50 MHz'lik bir saatten 1 Hz elde etmek için bölücü sayıcı en az kaç bit olmalıdır?
 - 24
 - 25
-* 26
 - 32
 - 50
+* 26
 > 2²⁵ < 50·10⁶ ≤ 2²⁶.
 
 ? coktan
 Senkron sayıcının asenkron sayıcıya göre temel avantajı nedir?
-- Daha az flip-flop kullanır
 * Tüm çıkışlar aynı anda değişir; gecikme birikmez ve glitch oluşmaz
+- Daha az flip-flop kullanır
 - Daha az kapı kullanır
 - Saat gerektirmez
 - Daha fazla durumu vardır
@@ -187,25 +187,25 @@ Bir 3 bitlik halka sayıcı güç açılışında 000 veya 110 gibi geçersiz bi
 ? coktan
 Johnson sayıcıda (4 FF: Q₃Q₂Q₁Q₀, yeni bit Q₃'e girer) 1100 durumunu tek başına sezmek için hangi 2 girişli AND yeterlidir?
 - Q₃Q₂
-* Q₂Q₁'
 - Q₃Q₀'
 - Q₃'Q₂
+* Q₂Q₁'
 - Q₁'Q₀'
 > 8 durumda Q₂ = 1 ve Q₁ = 0 yalnızca 1100'de birlikte görülür.
 
 ? coktan
 Senkron 4 bitlik ikili sayıcıyı JK flip-floplarla tasarlarken J₃ ve K₃ girişleri ne olmalıdır?
 - J₃ = Q₃, K₃ = Q₃'
-* J₃ = K₃ = Q₀Q₁Q₂
 - J₃ = Q₂, K₃ = Q₂'
 - J₃ = 1, K₃ = Q₀Q₁Q₂
 - J₃ = K₃ = 1
+* J₃ = K₃ = Q₀Q₁Q₂
 > JK'da J = K = T.
 
 ? coktan
 Bir kaydırmalı saklayıcı 8 bitlik bir sayıyı sağa aritmetik kaydırma ile (işaret biti korunarak) kaydırırsa 11110100 (−12) ne olur?
-- 01111010
 * 11111010 (−6)
+- 01111010
 - 11101000
 - 01110100
 - 11110010

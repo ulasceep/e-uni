@@ -13,9 +13,9 @@ Boole cebrinde 1 + 1 işleminin sonucu nedir?
 
 ? coktan
 x + xy ifadesi neye eşittir?
-* x
 - y
 - xy
+* x
 - x + y
 - 1
 > Yutma kuralı: x(1 + y) = x.
@@ -23,9 +23,9 @@ x + xy ifadesi neye eşittir?
 ? coktan
 De Morgan kuralına göre (xy)' neye eşittir?
 - x'y'
-* x' + y'
 - x + y
 - (x + y)'
+* x' + y'
 - xy'
 > Çarpımın tümleyeni, tümleyenlerin toplamıdır.
 
@@ -33,15 +33,15 @@ De Morgan kuralına göre (xy)' neye eşittir?
 x + x'y ifadesinin sadeleşmiş hâli hangisidir?
 - x
 - y
-* x + y
 - xy
 - x'y
+* x + y
 > (x + x')(x + y) = x + y.
 
 ? coktan
 x + y + 1 ifadesinin duali hangisidir?
-- x'y'
 * xy · 0
+- x'y'
 - (x + y)'
 - x' + y' + 0
 - xy + 1
@@ -95,9 +95,9 @@ F = x'y'z + x'yz + xy' ifadesinin sadeleşmiş hâli hangisidir?
 
 ? coktan
 (x + y)(x' + z)(y + z) ifadesi neye eşittir?
-* (x + y)(x' + z)
 - (x + y)(y + z)
 - xz + x'y
+* (x + y)(x' + z)
 - x + z
 - y + z
 > Uzlaşma teoreminin dual biçimi.
@@ -105,9 +105,9 @@ F = x'y'z + x'yz + xy' ifadesinin sadeleşmiş hâli hangisidir?
 ? coktan
 F = x'yz' + x'y'z fonksiyonunun tümleyeni hangisidir?
 - xy'z + xyz'
-* x + y'z' + yz
 - x' + yz
 - x + y + z
+* x + y'z' + yz
 - (x + y)(x + z)
 > (x + y' + z)(x + y + z') = x + (y' + z)(y + z').
 
@@ -115,15 +115,15 @@ F = x'yz' + x'y'z fonksiyonunun tümleyeni hangisidir?
 A + A'B + A'B'C ifadesi neye eşittir?
 - A
 - A + B
-* A + B + C
 - ABC
 - A + BC
+* A + B + C
 > İki kez A + A'X = A + X kuralı.
 
 ? coktan
 ((AB)' + C)' ifadesinin sadeleşmiş hâli hangisidir?
-- A' + B' + C
 * ABC'
+- A' + B' + C
 - A'B'C
 - AB + C'
 - (A + B)C'
@@ -186,27 +186,27 @@ Aşağıdakilerden hangisi bir Boole özdeşliği DEĞİLDİR?
 
 ? coktan
 (A + B)'(A' + B')' ifadesinin değeri nedir?
-* 0
 - 1
 - A'B'
 - AB
+* 0
 - A ⊕ B
 > A'B' · AB = 0.
 
 ? coktan
 F = AB + A'C + BC' ifadesinde kaç literal vardır ve en sade hâli kaç literal içerir?
 - 6 ve 4
-* 6 ve 3
 - 5 ve 3
 - 6 ve 2
 - 4 ve 3
+* 6 ve 3
 > B + A'C: 3 literal.
 
 ? coktan
 n değişkenli kaç farklı Boole fonksiyonu vardır?
+* 2^(2ⁿ)
 - 2ⁿ
 - n²
-* 2^(2ⁿ)
 - n!
 - 2n
 > Doğruluk tablosunda 2ⁿ satır, her satır 0 veya 1.

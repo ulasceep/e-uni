@@ -4,8 +4,8 @@
 
 ? coktan
 Bir NOT kapısı yalnızca NAND kapısıyla nasıl elde edilir?
-* NAND'ın iki girişi birleştirilip aynı sinyal verilir
 - İki NAND seri bağlanır
+* NAND'ın iki girişi birleştirilip aynı sinyal verilir
 - NAND'ın bir girişi 0'a bağlanır
 - Mümkün değildir
 - Üç NAND gerekir
@@ -14,8 +14,8 @@ Bir NOT kapısı yalnızca NAND kapısıyla nasıl elde edilir?
 ? coktan
 x · y (AND) işlemi en az kaç NAND kapısıyla gerçeklenir?
 - 1
-* 2
 - 3
+* 2
 - 4
 - 5
 > NAND + NAND'dan yapılmış NOT.
@@ -24,24 +24,24 @@ x · y (AND) işlemi en az kaç NAND kapısıyla gerçeklenir?
 x + y (OR) işlemi en az kaç NAND kapısıyla gerçeklenir?
 - 1
 - 2
-* 3
 - 4
+* 3
 - 5
 > x', y' için iki NAND ve (x'y')' için bir NAND.
 
 ? coktan
 İki seviyeli AND-OR (SOP) devresi hangi iki seviyeli devreye doğrudan dönüşür?
 - NOR-NOR
-* NAND-NAND
 - OR-AND
 - XOR-XOR
 - NAND-NOR
+* NAND-NAND
 > F = AB + CD = ((AB)'(CD)')'.
 
 ? coktan
 De Morgan kuralına göre NAND kapısı hangisine eşdeğerdir?
-- Girişleri terslenmiş AND
 * Girişleri terslenmiş OR
+- Girişleri terslenmiş AND
 - Çıkışı terslenmiş OR
 - XOR
 - Girişleri terslenmiş NOR
@@ -105,25 +105,25 @@ XOR fonksiyonu en az kaç adet 2 girişli NAND kapısıyla gerçeklenir?
 ? coktan
 F(A, B, C) = Σm(1, 3, 5, 6, 7) fonksiyonunun en sade POS biçimi hangisidir (NOR-NOR gerçekleme için)?
 - (A + B)(A + C)
-* (A + C)(B + C)
 - (A + B + C)(B + C)
 - C(A + B)
+* (A + C)(B + C)
 - (A' + C)(B' + C)
 > 0'lar: 0, 2, 4.
 
 ? coktan
 NOR kapısı De Morgan kuralına göre hangisine eşdeğerdir?
 - Girişleri terslenmiş OR
-* Girişleri terslenmiş AND
 - Çıkışı terslenmiş AND
 - XNOR
 - Girişleri terslenmiş NAND
+* Girişleri terslenmiş AND
 > (x + y)' = x'y'.
 
 ? coktan
 SOP biçiminde verilen bir fonksiyonu iki seviyeli NOR-NOR devresiyle gerçeklemek için ilk adım ne olmalıdır?
-- Doğrudan her AND'i NOR yapmak
 * Fonksiyonun POS biçimini bulmak
+- Doğrudan her AND'i NOR yapmak
 - Tüm girişleri terslemek
 - XOR kapısı eklemek
 - Fonksiyonun dualini almak
@@ -183,8 +183,8 @@ F(A, B, C, D) = Σm(0, 2, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15) fonksiyonu en az k
 ? coktan
 Yalnızca 2 girişli NOR kapılarıyla 3 girişli bir NOR (A + B + C)' en az kaç kapıyla kurulur?
 - 2
-* 3
 - 4
+* 3
 - 5
 - 1
 > (A + B) için NOR + NOT (2 kapı), sonra NOR(A + B, C) (1 kapı).
@@ -193,24 +193,24 @@ Yalnızca 2 girişli NOR kapılarıyla 3 girişli bir NOR (A + B + C)' en az ka�
 F = A ⊕ B ⊕ C en az kaç adet 2 girişli NAND kapısıyla gerçeklenir?
 - 4
 - 6
-* 8
 - 10
+* 8
 - 12
 > Her XOR 4 NAND; iki XOR zincirlenir.
 
 ? coktan
 Bir devrede tüm AND kapıları NAND, tüm OR kapıları NOR ile değiştirildi. Bu yöntem için hangisi doğrudur?
 - Her zaman aynı fonksiyonu verir
-* Genelde farklı fonksiyon verir; kabarcıkların eşleştirilmesi gerekir
 - Yalnızca SOP devrelerde doğrudur
 - Yalnızca POS devrelerde doğrudur
 - Devre her zaman sabit 1 olur
+* Genelde farklı fonksiyon verir; kabarcıkların eşleştirilmesi gerekir
 > NAND-NAND dönüşümünde OR seviyesi de NAND olmalıdır.
 
 ? coktan
 F(A, B, C) = Σm(1, 2, 3, 5, 7) fonksiyonunun NAND-NAND gerçeklemesi için en sade SOP hangisidir?
-- C + AB'
 * C + A'B
+- C + AB'
 - A'C + BC
 - A + C
 - B + C

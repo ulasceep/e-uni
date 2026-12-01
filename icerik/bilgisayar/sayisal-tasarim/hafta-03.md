@@ -5,8 +5,8 @@
 ? coktan
 Girişleri farklı olduğunda 1, aynı olduğunda 0 çıkışı veren kapı hangisidir?
 - AND
-- OR
 * XOR
+- OR
 - XNOR
 - NAND
 > A ⊕ B = A'B + AB'.
@@ -23,26 +23,26 @@ Girişleri farklı olduğunda 1, aynı olduğunda 0 çıkışı veren kapı hang
 ? coktan
 Hangi kapılar evrensel kapı olarak adlandırılır?
 - AND ve OR
-* NAND ve NOR
 - XOR ve XNOR
 - NOT ve tampon
+* NAND ve NOR
 - AND ve NOT
 > Her Boole fonksiyonu yalnızca NAND veya yalnızca NOR ile gerçeklenebilir.
 
 ? coktan
 x ⊕ 1 ifadesi neye eşittir?
 - x
-* x'
 - 0
 - 1
 - x + 1
+* x'
 > XOR'un bir girişi 1 ise diğer giriş terslenir.
 
 ? coktan
 7404 entegresi hangi kapıları içerir?
+* 6 adet NOT
 - 4 adet 2 girişli NAND
 - 4 adet 2 girişli NOR
-* 6 adet NOT
 - 4 adet 2 girişli AND
 - 4 adet XOR
 > 7404: altılı tersleyici (hex inverter).
@@ -110,9 +110,9 @@ A ⊕ B ⊕ C ifadesi ne zaman 1 olur?
 ? coktan
 ((AB)'C)' ifadesi neye eşittir?
 - (ABC)'
-* AB + C'
 - A' + B' + C'
 - ABC
+* AB + C'
 - AB + C
 > De Morgan: (AB)'' + C' = AB + C'.
 
@@ -120,15 +120,15 @@ A ⊕ B ⊕ C ifadesi ne zaman 1 olur?
 Her kapının gecikmesi 10 ns olan bir devrede girişten çıkışa en uzun yolda bir NOT, bir AND ve bir OR kapısı varsa devrenin gecikmesi kaç ns'dir?
 - 10
 - 20
-* 30
 - 40
 - 15
+* 30
 > Kritik yol üzerindeki gecikmeler toplanır.
 
 ? coktan
 F = (AB + A'C)' fonksiyonu hangi giriş kombinasyonlarında 1 olur (ABC)?
-- 001, 011, 110, 111
 * 000, 010, 100, 101
+- 001, 011, 110, 111
 - 000, 001, 010, 011
 - 100, 101, 110, 111
 - 011, 110
@@ -183,8 +183,8 @@ Aşağıdakilerden hangisi her zaman 0'dır?
 ? coktan
 F = AB + A'C devresinde static-1 hazard'ı önlemek için hangi terim eklenmelidir?
 - AC
-* BC
 - A'B
+* BC
 - AB'
 - B'C'
 > Uzlaşma terimi BC, A değişirken çıkışı 1'de tutar.
@@ -193,25 +193,25 @@ F = AB + A'C devresinde static-1 hazard'ı önlemek için hangi terim eklenmelid
 Bir kapı çıkışının en fazla 10 kapı girişini sürebildiği belirtiliyor. Bu özelliğin adı nedir?
 - Gecikme
 - Güç tüketimi
-* Yelpaze çıkışı (fan-out)
 - Yelpaze girişi (fan-in)
+* Yelpaze çıkışı (fan-out)
 - Gürültü payı
 > Fan-out, bir çıkışın sürebileceği giriş sayısıdır.
 
 ? coktan
 A ⊕ B = C ise aşağıdakilerden hangisi her zaman doğrudur?
 - A = B ⊕ C'
-* A = B ⊕ C
 - A = BC
 - A = B + C
 - A = (B ⊕ C)'
+* A = B ⊕ C
 > Her iki tarafı B ile XOR'la: A = C ⊕ B.
 
 ? coktan
 Dört girişli bir XOR (A ⊕ B ⊕ C ⊕ D) en az kaç adet 2 girişli XOR kapısıyla gerçeklenir ve en iyi ağaç yapısında gecikme kaç kapı seviyesidir?
+* 3 kapı, 2 seviye
 - 4 kapı, 4 seviye
 - 3 kapı, 3 seviye
-* 3 kapı, 2 seviye
 - 2 kapı, 2 seviye
 - 4 kapı, 2 seviye
 > (A ⊕ B) ⊕ (C ⊕ D): 3 kapı, ağaç derinliği 2.

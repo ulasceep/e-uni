@@ -23,26 +23,26 @@
 ? coktan
 F(A, B, C) = Σm(1, 3, 5, 6, 7) ise F'nin maksterimlerin çarpımı biçimi hangisidir?
 - ΠM(1, 3, 5, 6, 7)
-* ΠM(0, 2, 4)
 - ΠM(0, 1, 2)
 - ΠM(2, 4, 6)
+* ΠM(0, 2, 4)
 - ΠM(0, 2, 4, 6)
 > Σm'de olmayan indisler.
 
 ? coktan
 mᵢ ile Mᵢ arasındaki ilişki hangisidir?
-* Mᵢ = mᵢ'
 - Mᵢ = mᵢ
 - Mᵢ = mᵢ₊₁
 - Mᵢ + mᵢ = 0
 - Mᵢ · mᵢ = 1
+* Mᵢ = mᵢ'
 > De Morgan ile minterimin tümleyeni aynı indisli maksterimdir.
 
 ? coktan
 4 değişkenli bir fonksiyonun kaç minterimi vardır?
+* 16
 - 4
 - 8
-* 16
 - 32
 - 256
 > 2⁴ = 16.
@@ -96,34 +96,34 @@ F = A + B'C ifadesinin kanonik SOP biçimi hangisidir?
 ? coktan
 F = (A + B)(B' + C) ifadesinin maksterim biçimi hangisidir?
 - ΠM(0, 1, 2, 3)
-* ΠM(0, 1, 2, 6)
 - ΠM(0, 2, 6)
+* ΠM(0, 1, 2, 6)
 - ΠM(3, 4, 5, 7)
 - ΠM(1, 2, 6)
 > (A + B): 0, 1; (B' + C): 2, 6.
 
 ? coktan
 F(A, B, C, D) = AB + C'D ifadesinin minterim indisleri hangileridir?
-* 1, 5, 9, 12, 13, 14, 15
 - 12, 13, 14, 15
 - 1, 5, 9, 13
 - 3, 7, 11, 12, 13, 14, 15
+* 1, 5, 9, 12, 13, 14, 15
 - 1, 5, 12, 13
 > AB: 12–15; C'D: xx01 ⇒ 1, 5, 9, 13.
 
 ? coktan
 F = A ⊕ B ⊕ C fonksiyonunun kanonik SOP gösterimi hangisidir?
 - Σm(0, 3, 5, 6)
-* Σm(1, 2, 4, 7)
 - Σm(1, 3, 5, 7)
 - Σm(3, 5, 6, 7)
 - Σm(0, 7)
+* Σm(1, 2, 4, 7)
 > Tek sayıda 1 içeren satırlar.
 
 ? coktan
 F(A, B, C) = ΠM(0, 1, 3, 4, 5) ise F = Σm(…) hangisidir?
-- Σm(0, 1, 3, 4, 5)
 * Σm(2, 6, 7)
+- Σm(0, 1, 3, 4, 5)
 - Σm(2, 6)
 - Σm(6, 7)
 - Σm(2, 3, 6, 7)
@@ -174,8 +174,8 @@ Bir fonksiyonun SOP biçimiyle AND-OR, POS biçimiyle OR-AND devresi kurulduğun
 ? coktan
 n değişkenli bir fonksiyonun hem Σm hem ΠM biçimindeki toplam terim sayısı (minterim + maksterim) kaçtır?
 - n
-- 2n
 * 2ⁿ
+- 2n
 - 2^(2ⁿ)
 - n²
 > Her satır ya minterim ya maksterim kümesindedir.
@@ -183,8 +183,8 @@ n değişkenli bir fonksiyonun hem Σm hem ΠM biçimindeki toplam terim sayıs�
 ? coktan
 F(A, B, C) = (A + C')B ifadesinin Σm gösterimi hangisidir?
 - Σm(2, 3, 6, 7)
-* Σm(2, 6, 7)
 - Σm(6, 7)
+* Σm(2, 6, 7)
 - Σm(3, 6, 7)
 - Σm(2, 6)
 > B = 1 ve (A = 1 veya C = 0): 010, 110, 111.
@@ -192,25 +192,25 @@ F(A, B, C) = (A + C')B ifadesinin Σm gösterimi hangisidir?
 ? coktan
 F(A, B, C, D) = A + BC'D ifadesinin kaç minterimi vardır?
 - 8
-* 9
 - 10
 - 7
+* 9
 - 16
 > A: 8 minterim (8–15); BC'D = 0101 = 5 ek minterim.
 
 ? coktan
 F = Σm(0, 2, 5, 7) ve G = ΠM(1, 3, 4, 6) (üç değişkenli) için doğru ifade hangisidir?
-* F = G
 - F = G'
 - F ve G'nin ortak minterimi yoktur
 - F = G'nin duali
 - F'nin 0'ları G'nin 1'leridir
+* F = G
 > ΠM(1, 3, 4, 6) = Σm(0, 2, 5, 7).
 
 ? coktan
 F(A, B, C) = Σm(1, 2, 4, 7) fonksiyonunun duali Fᴰ için doğru ifade hangisidir?
-- Fᴰ = Σm(0, 3, 5, 6)
 * Fᴰ = Σm(1, 2, 4, 7)
+- Fᴰ = Σm(0, 3, 5, 6)
 - Fᴰ = ΠM(1, 2, 4, 7)
 - Fᴰ = 0
 - Fᴰ = F'

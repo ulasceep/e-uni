@@ -4,8 +4,8 @@
 
 ? coktan
 Kombinasyonel devrenin tanımlayıcı özelliği hangisidir?
-* Çıkışlar yalnızca o anki girişlere bağlıdır
 - Çıkışlar önceki girişlere de bağlıdır
+* Çıkışlar yalnızca o anki girişlere bağlıdır
 - Saat sinyali gerektirir
 - Flip-flop içerir
 - Yalnızca NAND kapılarından oluşur
@@ -14,8 +14,8 @@ Kombinasyonel devrenin tanımlayıcı özelliği hangisidir?
 ? coktan
 BCD'den Excess-3 koduna dönüştürücüde en az anlamlı çıkış biti z için en sade ifade hangisidir?
 - D
-* D'
 - C ⊕ D
+* D'
 - CD
 - C'D'
 > Bir sayıya 3 eklenince son bit terslenir.
@@ -24,25 +24,25 @@ BCD'den Excess-3 koduna dönüştürücüde en az anlamlı çıkış biti z içi
 4 bitlik ikili sayıdan (B₃B₂B₁B₀) Gray koduna dönüştürücüde G₁ çıkışı hangisidir?
 - B₁
 - B₃ ⊕ B₁
-* B₂ ⊕ B₁
 - B₁ ⊕ B₀
+* B₂ ⊕ B₁
 - B₂B₁
 > Gᵢ = Bᵢ₊₁ ⊕ Bᵢ.
 
 ? coktan
 BCD girişli (ABCD) bir devrede geçersiz girişleri (10–15) sezen fonksiyon hangisidir?
 - A + B + C
-* AB + AC
 - AB'C'
 - A'BC
 - ABCD
+* AB + AC
 > 1010–1111: A = 1 ve (B = 1 veya C = 1).
 
 ? coktan
 Kombinasyonel tasarımda "oluşmayacak giriş" kombinasyonları doğruluk tablosunda nasıl gösterilir?
+* Önemsiz (d / X) olarak
 - 0 olarak
 - 1 olarak
-* Önemsiz (d / X) olarak
 - Tablodan çıkarılır
 - Negatif olarak
 > K-map'te işe yarıyorsa kullanılır.
@@ -96,8 +96,8 @@ BCD → Excess-3 dönüştürücüde y çıkışının (önemsiz durumlar kullan
 ? coktan
 BCD → Excess-3 dönüştürücüde en anlamlı çıkış w için en sade ifade hangisidir?
 - A + B
-* A + BC + BD
 - AB + CD
+* A + BC + BD
 - A + BCD
 - BC + BD
 > w = 1: girişler 5–9.
@@ -105,25 +105,25 @@ BCD → Excess-3 dönüştürücüde en anlamlı çıkış w için en sade ifade
 ? coktan
 2 bitlik çarpıcıda (A₁A₀ × B₁B₀) en anlamlı çarpım biti P₃ hangisidir?
 - A₁B₁
-* A₁A₀B₁B₀
 - A₁ ⊕ B₁
 - A₁B₁ + A₀B₀
+* A₁A₀B₁B₀
 - A₀B₀
 > Yalnızca 3 × 3 = 9 = 1001'de P₃ = 1.
 
 ? coktan
 7 parçalı göstergede (ortak katotlu, BCD girişli, d(10–15)) e parçası 0, 2, 6, 8 rakamlarında yanar. En sade ifadesi hangisidir?
 - B'D'
-* B'D' + CD'
 - CD' + BD'
 - D'
 - A + CD'
+* B'D' + CD'
 > 0, 2, 8 (+ d 10) ⇒ B'D'; 2, 6 (+ d 10, 14) ⇒ CD'.
 
 ? coktan
 BCD rakamın 9'a tümleyenini (9 − x) veren devrede en az anlamlı çıkış biti hangisidir?
-- D
 * D'
+- D
 - C ⊕ D
 - A + D
 - CD
@@ -174,17 +174,17 @@ Bir güvenlik sisteminde S (sistem kurulu), K (kapı açık), W (pencere açık)
 ? coktan
 4 bitlik bir sayı (ABCD) asal ise F = 1 olan devre için en sade SOP kaç terim içerir?
 - 2
-- 3
 * 4
+- 3
 - 5
 - 6
 > Asallar 2, 3, 5, 7, 11, 13; en sade biçim 4 terim içerir.
 
 ? coktan
 7 parçalı göstergede (BCD, d(10–15)) b parçası 5 ve 6 dışındaki tüm rakamlarda yanar. En sade ifadesi hangisidir?
-* B' + C'D' + CD
 - B' + CD
 - B + C'D'
+* B' + C'D' + CD
 - A + B'
 - B' + C ⊕ D
 > b' = BC'D + BCD' ⇒ b = B' + (C ⊕ D)'.
@@ -192,25 +192,25 @@ Bir güvenlik sisteminde S (sistem kurulu), K (kapı açık), W (pencere açık)
 ? coktan
 Excess-3 kodundan BCD'ye dönüştürücüde (geçersiz girişler 0, 1, 2, 13, 14, 15 önemsiz) en az anlamlı çıkış hangisidir?
 - D
-* D'
 - C ⊕ D
 - C'D'
+* D'
 - A + D
 > 3 çıkarmak son biti tersler.
 
 ? coktan
 2 bitlik çarpıcıda P₂ çıkışının en sade SOP ifadesi hangisidir?
 - A₁B₁
-* A₁A₀'B₁ + A₁B₁B₀'
 - A₁B₁ ⊕ A₀B₀
 - A₁A₀B₁
 - A₁B₁B₀
+* A₁A₀'B₁ + A₁B₁B₀'
 > P₂ = 1: 2 × 2 = 4, 2 × 3 = 6, 3 × 2 = 6.
 
 ? coktan
 İkili → Gray dönüştürücü 3 XOR ile yapılırken Gray → ikili dönüştürücünün gecikmesi neden daha büyüktür?
-- Daha fazla kapı gerektirdiği için
 * Çıkışlar zincirleme hesaplandığı için (Bᵢ = Bᵢ₊₁ ⊕ Gᵢ)
+- Daha fazla kapı gerektirdiği için
 - AND kapıları gerektiği için
 - Saat sinyali gerektiği için
 - Daha fazla giriş gerektiği için

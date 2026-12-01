@@ -24,24 +24,24 @@ Tek-sıcak (one-hot) durum atamasında 6 durum için kaç flip-flop kullanılır
 Ardışıl devre tasarımında kullanılmayan durum kodları K-map'te genellikle nasıl ele alınır?
 - 0 olarak
 - 1 olarak
-* Önemsiz (d) olarak
 - Başlangıç durumu olarak
+* Önemsiz (d) olarak
 - Tasarım dışı bırakılır, K-map'e yazılmaz
 > Sonra bu durumların davranışı ayrıca kontrol edilir.
 
 ? coktan
 İki durumun eşdeğer olması için hangi koşul gereklidir?
 - Aynı ikili koda sahip olmaları
-* Her giriş için aynı çıkışı vermeleri ve eşdeğer sonraki durumlara gitmeleri
 - Aynı başlangıç durumundan gelmeleri
 - Çıkışlarının farklı olması
 - Komşu kodlu olmaları
+* Her giriş için aynı çıkışı vermeleri ve eşdeğer sonraki durumlara gitmeleri
 > Eşdeğer durumlar birleştirilebilir.
 
 ? coktan
 Örtüşmeli "101" dizi sezicide (Mealy) S2 ("10" görüldü) durumunda 1 gelince hangi duruma gidilir?
-- S0
 * S1
+- S0
 - S2
 - S3
 - Başlangıca dönülüp çıkış 0 verilir
@@ -87,8 +87,8 @@ Durum atamada kullanılan üç sezgisel kuralı yazınız; tek-sıcak atamanın 
 ? coktan
 "101" Mealy sezicisinin (S0 = 00, S1 = 01, S2 = 10) JK flip-floplarla tasarımında K_A girişi nedir?
 - Bx'
-- x
 * 1
+- x
 - 0
 - B
 > A yalnızca S2'de 1'dir ve S2'den her girişte A = 0 olan duruma gidilir.
@@ -96,8 +96,8 @@ Durum atamada kullanılan üç sezgisel kuralı yazınız; tek-sıcak atamanın 
 ? coktan
 "011" Moore sezicisinde (S0 = 00, S1 = 01, S2 = 10, S3 = 11, çıkış S3'te) çıkış denklemi nedir?
 - y = Ax
-* y = AB
 - y = A'B
+* y = AB
 - y = Bx
 - y = A + B
 > Moore çıkışı yalnızca duruma bağlıdır: S3 = 11.
@@ -106,18 +106,18 @@ Durum atamada kullanılan üç sezgisel kuralı yazınız; tek-sıcak atamanın 
 2 bitlik yukarı/aşağı sayıcıda (x = 0 yukarı, x = 1 aşağı) T flip-floplarla T_A girişi nedir?
 - B
 - x
-* B ⊕ x
 - Bx
+* B ⊕ x
 - 1
 > Yukarıda B = 1, aşağıda B = 0 iken A terslenir.
 
 ? coktan
 Bir durum tablosunda e: x = 0 ⇒ a/0, x = 1 ⇒ f/1 ve g: x = 0 ⇒ a/0, x = 1 ⇒ f/1 satırları varsa ne yapılır?
 - İkisi de silinir
-* g silinir, tablodaki tüm g'ler e ile değiştirilir
 - Yeni bir durum eklenir
 - e'nin çıkışı değiştirilir
 - Hiçbir şey yapılmaz
+* g silinir, tablodaki tüm g'ler e ile değiştirilir
 > Aynı çıkış ve aynı sonraki durumlar ⇒ eşdeğer.
 
 ? coktan
@@ -169,8 +169,8 @@ x = 1 iken 0 → 1 → 2 → 0 … sayan, x = 0 iken duran mod-3 sayıcıyı (A 
 ? coktan
 "110" Mealy sezicisinin (S0 = 00, S1 = 01, S2 = 10) JK tasarımında K_B girişi nedir?
 - x
-- x'
 * 1
+- x'
 - A
 - 0
 > B yalnızca S1'de 1'dir; S1'den çıkışta B her zaman 0 olur.
@@ -178,8 +178,8 @@ x = 1 iken 0 → 1 → 2 → 0 … sayan, x = 0 iken duran mod-3 sayıcıyı (A 
 ? coktan
 Sıra 0 → 2 → 3 → 1 → 0 olan 2 bitlik bir sayıcının (girişsiz) D flip-flop denklemleri hangileridir?
 - D_A = A', D_B = B'
-* D_A = B', D_B = A
 - D_A = B, D_B = A'
+* D_A = B', D_B = A
 - D_A = A ⊕ B, D_B = A
 - D_A = A, D_B = B'
 > 00 → 10, 10 → 11, 11 → 01, 01 → 00.
@@ -188,25 +188,25 @@ Sıra 0 → 2 → 3 → 1 → 0 olan 2 bitlik bir sayıcının (girişsiz) D fli
 Bir dizi sezici "1001" dizisini örtüşmeli olarak sezecektir (Moore). En az kaç durum gerekir?
 - 3
 - 4
-* 5
 - 6
+* 5
 - 8
 > S0, "1", "10", "100", "1001" (çıkış).
 
 ? coktan
 Kullanılmayan bir durumdan normal çalışma döngüsüne hiçbir zaman dönülemiyorsa bu durumun adı nedir?
 - Eşdeğer durum
-* Kilitlenme (lock-up)
 - Yarış
 - Glitch
 - Metastabilite
+* Kilitlenme (lock-up)
 > Tasarımda kullanılmayan durumların sonraki durumları kontrol edilmelidir.
 
 ? coktan
 Mod-3 sayıcı (x = 1 sayar, 11 kullanılmıyor) T flip-floplarla tasarlanırsa T_B nedir?
+* A'x
 - x
 - Bx
-* A'x
 - A ⊕ x
 - 1
 > B, (00 → 01) ve (01 → 10) geçişlerinde değişir: A = 0, x = 1.
