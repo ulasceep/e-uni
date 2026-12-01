@@ -89,8 +89,10 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
         while (bas !== null) {
           const ek = bas ? ` – bölüm ${bas + 1}+` : "";
           setHazirDurum({ tur: "bilgi", mesaj: `${i + 1}/${hazir.length} yükleniyor: ${d.klasor} (${d.soru} soru)${ek}…` });
-          const r = await zamanli("/api/admin/icerik-yukle", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ klasor: d.klasor, bas }) });
-          if (!r.ok) return setHazirDurum({ tur: "hata", mesaj: `${i ? `${i} ders yüklendi. ` : ""}${r.j.hata}` });
+          const istek = () => zamanli("/api/admin/icerik-yukle", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ klasor: d.klasor, bas }) });
+          let r = await istek();
+          if (!r.ok) r = await istek(); // geçici bir aksaklıkta bir kez daha denenir (yazım tekrarlanabilir, güvenlidir)
+          if (!r.ok) return setHazirDurum({ tur: "hata", mesaj: `${i ? `${i} ders yüklendi. ` : ""}${d.klasor} (bölüm ${bas + 1}'den itibaren): ${r.j.hata}` });
           bas = typeof r.j.sonraki === "number" ? r.j.sonraki : null;
         }
         toplam += d.soru;

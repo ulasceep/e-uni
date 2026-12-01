@@ -63,7 +63,7 @@ export async function hazirDersleriListele(): Promise<{ hazir: { klasor: string;
 // Tek bir ders klasörünü (ör. "algoritmalar") veritabanına yazar. Tekrar çalıştırmak güvenlidir.
 // Ortak dersler onlarca bölüme yazıldığı için iş dilimlere bölünür: her çağrı en fazla DILIM ders yazar,
 // "sonraki" doluysa istemci aynı klasörü o başlangıçla tekrar çağırır (sunucusuz zaman sınırına takılmamak için).
-export const DILIM = 10;
+export const DILIM = 5;
 
 export async function dersKlasorunuYukle(klasorAdi: string, bas = 0): Promise<{ yuklenen: YuklemeSonucu["yuklenen"]; sonraki: number | null; toplam: number }> {
   // Ders listesi, müfredat ve soru sayıları önbellekte tutulur; yükleme yarıda kalsa bile temizlenir
@@ -110,7 +110,8 @@ async function klasoruYaz(klasorAdi: string, bas: number) {
     ornek_cevap: s.ornekCevap ?? "",
     aciklama: s.aciklama ?? "",
   }));
-  const idler = dilim.flatMap((dersId) => sorular.map((s) => dersId + s.ek));
+  // Silme/pasifleştirme kontrolü kimliğin ders öneki atılmış ekiyle yapılır (dilimdeki tüm kimliklerden çok daha kısa liste)
+  const ekler = sorular.map((s) => s.ek);
   const ozet = await db.begin(async (tx) => {
     await tx`insert into mufredatlar (ders_id, haftalar, kaynak)
              select x, ${tx.json(d.mufredat)}, 'editor' from unnest(${dilim}::text[]) as x
@@ -126,11 +127,11 @@ async function klasoruYaz(klasorAdi: string, bas: number) {
         siklar = excluded.siklar, dogru = excluded.dogru, ornek_cevap = excluded.ornek_cevap, aciklama = excluded.aciklama,
         kaynak = 'editor', aktif = true`;
     const silinen = await tx<{ ders_id: string }[]>`
-      delete from sorular s where s.ders_id = any(${dilim}::text[]) and s.kaynak = 'editor' and not (s.id = any(${idler}::text[]))
+      delete from sorular s where s.ders_id = any(${dilim}::text[]) and s.kaynak = 'editor' and not (substr(s.id, length(s.ders_id) + 1) = any(${ekler}::text[]))
         and not exists (select 1 from sinavlar x where s.id = any(x.soru_idleri)) returning ders_id`;
     const pasif = await tx<{ ders_id: string }[]>`
       update sorular set aktif = false where ders_id = any(${dilim}::text[]) and kaynak = 'editor'
-        and not (id = any(${idler}::text[])) and aktif returning ders_id`;
+        and not (substr(id, length(ders_id) + 1) = any(${ekler}::text[])) and aktif returning ders_id`;
     return { silinen, pasif };
   });
   const yuklenen = dilim.map((dersId) => ({
