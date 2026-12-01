@@ -1,0 +1,218 @@
+{
+  "dersler": [
+    "veri-yapilari"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Algoritma Analizi ve Big-O Gösterimi",
+      "altKonular": [
+        "Algoritma verimliliği ve işlem sayma",
+        "En iyi, ortalama ve en kötü durum",
+        "Big-O, Big-Omega ve Big-Theta",
+        "Döngülerin karmaşıklığı",
+        "Yaygın karmaşıklık sınıfları"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir kodun zaman karmaşıklığını bulabilmek",
+        "Algoritmaları büyüme hızına göre karşılaştırabilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Diziler ve Soyut Veri Tipleri",
+      "altKonular": [
+        "Soyut veri tipi (ADT) kavramı",
+        "Statik ve dinamik diziler",
+        "Dizide ekleme, silme, arama maliyeti",
+        "Dinamik dizi büyütme (amortize analiz)",
+        "C'de malloc, realloc, free"
+      ],
+      "ogrenmeHedefleri": [
+        "ADT ile gerçekleme farkını açıklayabilmek",
+        "Dizi işlemlerinin maliyetini hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Tek Yönlü Bağlı Listeler",
+      "altKonular": [
+        "Düğüm yapısı ve işaretçiler",
+        "Başa, sona ve araya ekleme",
+        "Silme ve arama",
+        "Listeyi gezme ve ters çevirme",
+        "Dizi ile bağlı liste karşılaştırması"
+      ],
+      "ogrenmeHedefleri": [
+        "Tek yönlü bağlı liste işlemlerini C ile yazabilmek",
+        "İşaretçi hatalarından kaçınabilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Çift Yönlü ve Dairesel Bağlı Listeler",
+      "altKonular": [
+        "Çift yönlü düğüm (önceki/sonraki)",
+        "Çift yönlü listede ekleme ve silme",
+        "Dairesel bağlı liste",
+        "Josephus problemi",
+        "Nöbetçi (sentinel) düğüm"
+      ],
+      "ogrenmeHedefleri": [
+        "Çift yönlü ve dairesel listeleri gerçekleyebilmek",
+        "Uygun liste türünü seçebilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Yığın (Stack) ve Uygulamaları",
+      "altKonular": [
+        "LIFO ilkesi, push/pop/peek",
+        "Dizi ve bağlı listeyle gerçekleme",
+        "Parantez dengesi kontrolü",
+        "İnfix, postfix, prefix gösterimleri",
+        "Postfix ifade değerlendirme"
+      ],
+      "ogrenmeHedefleri": [
+        "Yığını iki yöntemle gerçekleyebilmek",
+        "İfade dönüştürme ve değerlendirme yapabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Kuyruk (Queue) ve Uygulamaları",
+      "altKonular": [
+        "FIFO ilkesi, enqueue/dequeue",
+        "Dairesel dizi ile kuyruk",
+        "Bağlı listeyle kuyruk",
+        "Çift uçlu kuyruk (deque)",
+        "Kuyruk uygulamaları: zamanlama, BFS"
+      ],
+      "ogrenmeHedefleri": [
+        "Dairesel kuyruğu doğru gerçekleyebilmek",
+        "Dolu/boş koşullarını ayırt edebilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Özyineleme",
+      "altKonular": [
+        "Özyineleme ve çağrı yığını",
+        "Özyinelemeli bağıntılar ve karmaşıklık",
+        "Böl ve yönet",
+        "İkili arama ve hızlı üs",
+        "Özyinelemeyi yığınla yinelemeye çevirme"
+      ],
+      "ogrenmeHedefleri": [
+        "Özyinelemeli algoritmaların karmaşıklığını bulabilmek",
+        "Böl ve yönet yaklaşımını uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Ağaçlar ve İkili Ağaçlar",
+      "altKonular": [
+        "Ağaç terminolojisi: kök, yaprak, derinlik, yükseklik",
+        "İkili ağaç ve özellikleri",
+        "Dolu, tam ve mükemmel ikili ağaçlar",
+        "Preorder, inorder, postorder gezinme",
+        "Seviye sıralı gezinme"
+      ],
+      "ogrenmeHedefleri": [
+        "Ağaç kavramlarını tanımlayabilmek",
+        "Gezinme sıralarını bulabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "İkili Arama Ağaçları",
+      "altKonular": [
+        "BST özelliği",
+        "Arama, en küçük, en büyük",
+        "Ekleme",
+        "Silme: üç durum",
+        "BST karmaşıklığı ve dengesizlik"
+      ],
+      "ogrenmeHedefleri": [
+        "BST işlemlerini uygulayabilmek",
+        "Silme durumlarını ayırt edebilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Dengeli Ağaçlar: AVL Ağaçları",
+      "altKonular": [
+        "Denge faktörü",
+        "Tekli rotasyonlar (LL, RR)",
+        "Çiftli rotasyonlar (LR, RL)",
+        "AVL'de ekleme",
+        "AVL yüksekliği ve karmaşıklık"
+      ],
+      "ogrenmeHedefleri": [
+        "Denge faktörünü hesaplayabilmek",
+        "Doğru rotasyonu uygulayabilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Öncelik Kuyrukları ve Heap",
+      "altKonular": [
+        "Öncelik kuyruğu ADT",
+        "İkili heap ve dizi gösterimi",
+        "Ekleme (yukarı taşıma)",
+        "En küçüğü/en büyüğü silme (aşağı taşıma)",
+        "Heap oluşturma ve heap sort"
+      ],
+      "ogrenmeHedefleri": [
+        "Heap işlemlerini adım adım uygulayabilmek",
+        "Heap'in dizi gösterimini kullanabilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Hash Tabloları ve Çakışma Çözümü",
+      "altKonular": [
+        "Hash fonksiyonu",
+        "Çakışma kavramı",
+        "Zincirleme (chaining)",
+        "Açık adresleme: doğrusal ve karesel yoklama",
+        "Yük faktörü ve yeniden boyutlandırma"
+      ],
+      "ogrenmeHedefleri": [
+        "Hash tablosuna ekleme ve arama yapabilmek",
+        "Çakışma çözüm yöntemlerini karşılaştırabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Graflar ve Gösterimleri; BFS ve DFS",
+      "altKonular": [
+        "Graf terminolojisi",
+        "Komşuluk matrisi ve komşuluk listesi",
+        "Genişlik öncelikli arama (BFS)",
+        "Derinlik öncelikli arama (DFS)",
+        "Bağlantılılık ve topolojik sıralama"
+      ],
+      "ogrenmeHedefleri": [
+        "Grafı uygun yapıyla gösterebilmek",
+        "BFS ve DFS sırasını bulabilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Sıralama Algoritmaları",
+      "altKonular": [
+        "Kabarcık, seçmeli ve eklemeli sıralama",
+        "Birleştirmeli sıralama (merge sort)",
+        "Hızlı sıralama (quick sort)",
+        "Kararlılık ve yerinde sıralama",
+        "Karmaşıklık karşılaştırması ve final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Sıralama algoritmalarını adım adım uygulayabilmek",
+        "Algoritmaları karmaşıklık ve özelliklerine göre karşılaştırabilmek"
+      ]
+    }
+  ]
+}
