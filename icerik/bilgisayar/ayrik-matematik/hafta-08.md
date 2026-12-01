@@ -256,7 +256,7 @@ Bir seride ilk 3 galibiyeti alan takım kazanır (en fazla 5 maç). Seri kaç fa
 > ⌈50/10⌉ = 5.
 
 ? coktan
-Bir şirkette çalışan kimlik kodu 2 büyük harf (26) ve ardından 4 rakamdan oluşuyor; ancak kod "00" veya "AA" gibi aynı iki harfle başlayamaz. Kaç kod üretilebilir?
+Bir şirkette çalışan kimlik kodu 2 büyük harf (26) ve ardından 4 rakamdan oluşuyor; iki harf birbirinden farklı olmalı ("AA" olamaz), rakamlar tekrar edebilir. Kaç kod üretilebilir?
 - 6.760.000
 * 6.500.000
 - 6.250.000
