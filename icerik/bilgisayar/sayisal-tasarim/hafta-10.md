@@ -250,7 +250,7 @@ Bir D flip-flopta D = Q ⊕ X bağlantısı yapılıyor (X dış giriş). Bu dev
 
 ? klasik
 T flip-flopu kullanarak bir D flip-flop ve bir JK flip-flop gerçekleyiniz; T girişlerinin ifadelerini bulunuz.
-= T flip-flopta Q⁺ = T ⊕ Q ⇒ istenen Q⁺ için T = Q⁺ ⊕ Q. D: T = D ⊕ Q. JK: T = (JQ' + K'Q) ⊕ Q; Q = 0 ⇒ T = J; Q = 1 ⇒ T = K'  ⊕ 1 = K ⇒ T = JQ' + KQ. Puanlama: genel kural 2, D 3, JK 5.
+= T flip-flopta Q⁺ = T ⊕ Q ⇒ istenen Q⁺ için T = Q⁺ ⊕ Q. D: T = D ⊕ Q. JK: T = (JQ' + K'Q) ⊕ Q; Q = 0 ⇒ T = J; Q = 1 ⇒ T = K' ⊕ 1 = K ⇒ T = JQ' + KQ. Puanlama: genel kural 2, D 3, JK 5.
 > Kontrol (JK, J = K = 1): T = Q' + Q = 1 ⇒ tersleme ✓.
 
 ## zor
