@@ -4,8 +4,8 @@
 
 ? coktan
 `print(list(range(5)))` çıktısı nedir?
-- [1, 2, 3, 4, 5]
 * [0, 1, 2, 3, 4]
+- [1, 2, 3, 4, 5]
 - [0, 1, 2, 3, 4, 5]
 - [5]
 - [1, 2, 3, 4]
@@ -14,8 +14,8 @@
 ? coktan
 1'den 10'a kadar (10 dahil) sayıları üreten range ifadesi hangisidir?
 - range(10)
-- range(1, 10)
 * range(1, 11)
+- range(1, 10)
 - range(0, 10)
 - range(1, 10, 1)
 > Bitiş değeri dahil olmadığı için 11 yazılır.
@@ -23,8 +23,8 @@
 ? coktan
 Döngüden tamamen çıkmak için kullanılan deyim hangisidir?
 - continue
-* break
 - pass
+* break
 - return
 - exit
 > break içinde bulunduğu döngüyü sonlandırır.
@@ -33,24 +33,24 @@ Döngüden tamamen çıkmak için kullanılan deyim hangisidir?
 `print(sum(range(1, 101)))` çıktısı nedir?
 - 100
 - 4950
-* 5050
 - 10100
+* 5050
 - 5000
 > 1 + 2 + … + 100 = 5050.
 
 ? coktan
 `print(list(range(2, 10, 3)))` çıktısı nedir?
 - [2, 5, 8, 11]
-* [2, 5, 8]
 - [2, 3, 4, 5, 6, 7, 8, 9]
 - [3, 6, 9]
 - [2, 10, 3]
+* [2, 5, 8]
 > 2'den başlayıp 3'er artar; 10'a ulaşmadan durur.
 
 ? coktan
 Python'da gövdesi en az bir kez çalışacak döngü genellikle nasıl yazılır?
-- do-while
 * while True ve içinde koşullu break
+- do-while
 - for … until
 - repeat … until
 - loop
@@ -107,17 +107,17 @@ for i in range(1, 7):
     print(i, end=" ")
 ```
 - 1 2
-- 3 6
 * 1 2 4 5
+- 3 6
 - 1 2 3 4 5 6
 - 1 2 4 5 6
 > 3 ve 6'da continue ile print atlanır.
 
 ? coktan
 `for i in range(5): pass` döngüsünden sonra `print(i)` ne yazar?
-* 4
 - 5
 - 0
+* 4
 - NameError
 - None
 > Python'da döngü değişkeni son atanan değeri (4) korur.
@@ -130,25 +130,25 @@ for a in range(4):
         c += 1
 ```
 - 7
-* 12
 - 3
 - 16
+* 12
 - 4
 > 4 · 3 = 12.
 
 ? coktan
 `n = 1234; r = 0` başlangıcıyla `while n > 0: r = r * 10 + n % 10; n //= 10` sonrasında r kaçtır?
 - 1234
-* 4321
 - 10
 - 0
 - 1
+* 4321
 > Sayı ters çevrilir.
 
 ? coktan
 `print(list(range(10, 0, -3)))` çıktısı nedir?
-- [10, 7, 4, 1, -2]
 * [10, 7, 4, 1]
+- [10, 7, 4, 1, -2]
 - [10, 7, 4]
 - []
 - [9, 6, 3]
@@ -157,8 +157,8 @@ for a in range(4):
 ? coktan
 `k = 0; while k < 10: k += 3` sonrasında k kaçtır?
 - 9
-- 10
 * 12
+- 10
 - 3
 - 13
 > k: 0, 3, 6, 9 için koşul doğru; 12'de durur.
@@ -234,8 +234,8 @@ for i in range(1, 6):
 print(t)
 ```
 - 15
-* 35
 - 75
+* 35
 - 55
 - 25
 > Her i için 1'den i'ye toplanır: 1 + 3 + 6 + 10 + 15 = 35.
@@ -251,9 +251,9 @@ else:
 print(i)
 ```
 - bitti ve 1
-* 1
 - bitti ve 2
 - 2
+* 1
 - bitti
 > break ile çıkıldığı için else çalışmaz; i = 1.
 
@@ -261,15 +261,15 @@ print(i)
 `z = 10` için `while True: z -= 4; if z <= 0: break` sonrasında z kaçtır?
 - 2
 - 0
-* -2
 - 6
 - 10
+* -2
 > z: 6, 2, −2.
 
 ? coktan
 `i = 1; cnt = 0; while i <= 1000: i *= 2; cnt += 1` sonrasında cnt kaçtır?
-- 9
 * 10
+- 9
 - 11
 - 500
 - 1000
@@ -287,8 +287,8 @@ print(i)
 ? coktan
 `i = 10` atamasından sonra `for i in range(3): pass` çalıştırılıp `print(i)` yazılırsa çıktı nedir?
 - 10
-* 2
 - 3
+* 2
 - 0
 - NameError
 > for döngüsü i'ye sırayla 0, 1, 2 atar; dıştaki eski değerin üzerine yazar.

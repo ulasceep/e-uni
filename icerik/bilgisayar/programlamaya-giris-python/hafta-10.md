@@ -5,8 +5,8 @@
 ? coktan
 Aşağıdakilerden hangisi değiştirilemez (immutable) bir veri yapısıdır?
 - list
-* tuple
 - dict
+* tuple
 - set
 - Hepsi değiştirilebilir
 > Demetin elemanları oluşturulduktan sonra değiştirilemez.
@@ -14,25 +14,25 @@ Aşağıdakilerden hangisi değiştirilemez (immutable) bir veri yapısıdır?
 ? coktan
 `s = {3, 1, 3, 2}` için `len(s)` kaçtır?
 - 4
-* 3
 - 2
 - 1
+* 3
 - Hata
 > Kümeler tekrar eden elemanları tutmaz.
 
 ? coktan
 `d = {"ali": 70, "ayse": 90}` için `d["ayse"]` nedir?
 - "ayse"
-* 90
 - 70
 - KeyError
 - ("ayse", 90)
+* 90
 > Anahtarla karşılık gelen değere erişilir.
 
 ? coktan
 Boş bir küme nasıl oluşturulur?
-- {}
 * set()
+- {}
 - []
 - ()
 - set{}
@@ -101,9 +101,9 @@ list, tuple, set ve dict yapılarını sıralılık, değiştirilebilirlik ve te
 ? coktan
 `d = {"ali": 70}` için `print("ali" in d, 70 in d)` çıktısı nedir?
 - True True
-* True False
 - False True
 - False False
+* True False
 - KeyError
 > in sözlükte anahtarlarda arar.
 
@@ -115,16 +115,16 @@ for h in "banana":
     f[h] = f.get(h, 0) + 1
 ```
 - {'b': 1, 'a': 1, 'n': 1}
-* {'b': 1, 'a': 3, 'n': 2}
 - {'banana': 1}
 - {'a': 3}
 - KeyError
+* {'b': 1, 'a': 3, 'n': 2}
 > Her harfin kaç kez geçtiği sayılır.
 
 ? coktan
 `x, *y = [1, 2, 3, 4]` sonrasında y nedir?
-- 2
 * [2, 3, 4]
+- 2
 - (2, 3, 4)
 - [1, 2, 3, 4]
 - Hata
@@ -142,8 +142,8 @@ for h in "banana":
 ? coktan
 `notlar = {"ali": 70, "ayse": 90, "can": 50}` için `max(notlar, key=notlar.get)` nedir?
 - 90
-* 'ayse'
 - 'can'
+* 'ayse'
 - ('ayse', 90)
 - 'ali'
 > En büyük değere sahip anahtar döndürülür.
@@ -202,17 +202,17 @@ Bir sözlüğü notlara göre büyükten küçüğe sıralayıp "1. ayse 90" bi�
 ? coktan
 `d = {"ali": 70, "ayse": 90}; d["can"] = 50; d["ali"] = 75; del d["can"]; v = d.pop("ali")` sonrasında v ve d nedir?
 - 70 ve {'ayse': 90}
-* 75 ve {'ayse': 90}
 - 75 ve {'ayse': 90, 'can': 50}
 - 50 ve {'ali': 75, 'ayse': 90}
 - KeyError
+* 75 ve {'ayse': 90}
 > ali önce 75'e güncellenir, can silinir, ali çıkarılıp 75 döndürülür.
 
 ? coktan
 `A = {1, 2, 3, 4}; B = {3, 4, 5}` için `A ^ B` nedir?
+* {1, 2, 5}
 - {3, 4}
 - {1, 2, 3, 4, 5}
-* {1, 2, 5}
 - {1, 2}
 - {5}
 > Simetrik fark: yalnızca birinde bulunanlar.
@@ -229,8 +229,8 @@ Bir sözlüğü notlara göre büyükten küçüğe sıralayıp "1. ayse 90" bi�
 ? coktan
 `ogr = {"ad": "Ali", "notlar": [70, 80]}; ogr["notlar"].append(90)` sonrasında ogr nedir?
 - {'ad': 'Ali', 'notlar': [70, 80]}
-* {'ad': 'Ali', 'notlar': [70, 80, 90]}
 - {'ad': 'Ali', 'notlar': 90}
+* {'ad': 'Ali', 'notlar': [70, 80, 90]}
 - TypeError
 - {'ad': 'Ali', 'notlar': [70, 80], 90: None}
 > Sözlükteki liste değeri yerinde değiştirilir.
@@ -238,19 +238,19 @@ Bir sözlüğü notlara göre büyükten küçüğe sıralayıp "1. ayse 90" bi�
 ? coktan
 Bir listede bir elemanın olup olmadığını çok sayıda kez kontrol etmek gerekiyorsa listeyi kümeye çevirmenin avantajı nedir?
 - Bellek tasarrufu
-* Küme üyelik testi ortalama sabit zamanda, liste ise eleman sayısıyla orantılı zamanda yapılır
 - Sıranın korunması
 - Tekrarların saklanması
+* Küme üyelik testi ortalama sabit zamanda, liste ise eleman sayısıyla orantılı zamanda yapılır
 - Avantajı yoktur
 > Kümeler ve sözlükler hash tablosu kullanır.
 
 ? coktan
 `{1, 2} <= {1, 2, 3}` ve `{1, 2}.isdisjoint({3})` ifadelerinin değerleri nedir?
 - False True
-* True True
 - True False
 - False False
 - Hata
+* True True
 > İlki alt küme, ikincisi ortak eleman yok kontrolüdür.
 
 ? dy

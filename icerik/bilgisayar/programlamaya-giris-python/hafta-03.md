@@ -23,9 +23,9 @@ Python'da `print(7 / 2, 7 // 2, 7 % 2)` deyiminin çıktısı nedir?
 ? coktan
 `print(type(6 / 3))` deyiminin çıktısı nedir?
 - <class 'int'>
-* <class 'float'>
 - <class 'str'>
 - 2
+* <class 'float'>
 - <class 'bool'>
 > / her zaman float üretir: 2.0.
 
@@ -34,14 +34,14 @@ Aşağıdakilerden hangisi geçerli bir Python değişken adıdır?
 - 2sayi
 - ogrenci sayisi
 - for
-* ogrenci_sayisi
 - not-ort
+* ogrenci_sayisi
 > Harf/_ ile başlar, boşluk ve tire içermez, anahtar kelime olamaz.
 
 ? coktan
 `x = 5; x += 3; x *= 2` sonrasında x kaçtır?
-- 13
 * 16
+- 13
 - 10
 - 11
 - 8
@@ -108,8 +108,8 @@ print(x)
 ? coktan
 `print(-7 // 2, -7 % 2)` deyiminin çıktısı nedir?
 - -3 -1
-* -4 1
 - -3 1
+* -4 1
 - -4 -1
 - -3.5 1
 > // aşağıya yuvarlar (−4); kalan bölenin işaretini alır (1): (−4) · 2 + 1 = −7.
@@ -117,25 +117,25 @@ print(x)
 ? coktan
 `print(2 ** 3 ** 2)` deyiminin çıktısı nedir?
 - 64
-* 512
 - 36
 - 12
+* 512
 - 81
 > ** sağdan sola gruplanır: 2 ** 9 = 512.
 
 ? coktan
 `print(-2 ** 2)` deyiminin çıktısı nedir?
 - 4
-* -4
 - -2
 - 0
 - Hata
+* -4
 > ** tekli eksiden önce uygulanır: −(2²).
 
 ? coktan
 `print(int(3.99), int(-3.99))` çıktısı nedir?
-- 4 -4
 * 3 -3
+- 4 -4
 - 3 -4
 - 4 -3
 - 3.99 -3.99
@@ -153,8 +153,8 @@ print(x)
 ? coktan
 `print(0.1 + 0.2 == 0.3)` çıktısı nedir?
 - True
-* False
 - 0.3
+* False
 - TypeError
 - None
 > 0.1 + 0.2 = 0.30000000000000004; ondalıklı sayılar ikili sistemde tam gösterilemez.
@@ -209,25 +209,25 @@ Kilo (kg) ve boy (m) değerlerinden vücut kitle indeksini (VKİ = kilo / boy²)
 ? coktan
 `print(round(2.5), round(3.5))` çıktısı nedir?
 - 3 4
-* 2 4
 - 2 3
 - 3 3
+* 2 4
 - 2.5 3.5
 > Python yarımları en yakın çift sayıya yuvarlar ("banker's rounding").
 
 ? coktan
 `print(-17 // 5, -17 % 5)` çıktısı nedir?
 - -3 -2
-* -4 3
 - -3 2
 - -4 -3
 - -3.4 3
+* -4 3
 > −17 / 5 = −3.4 → aşağıya −4; kalan −17 − (−20) = 3.
 
 ? coktan
 `print(5 // 2 * 2.0)` çıktısı nedir?
-- 5.0
 * 4.0
+- 5.0
 - 4
 - 5
 - 2.5
@@ -245,8 +245,8 @@ Kilo (kg) ve boy (m) değerlerinden vücut kitle indeksini (VKİ = kilo / boy²)
 ? coktan
 `print(7.5 % 2, 7.0 // 2)` çıktısı nedir?
 - 1 3
-* 1.5 3.0
 - 1.5 3
+* 1.5 3.0
 - 3.75 3.5
 - TypeError
 > Python'da % ve // ondalıklı sayılarla da çalışır; sonuç float'tır.
@@ -254,9 +254,9 @@ Kilo (kg) ve boy (m) değerlerinden vücut kitle indeksini (VKİ = kilo / boy²)
 ? coktan
 `k = 10; k //= 3; k **= 2` sonrasında k kaçtır?
 - 11.11
-* 9
 - 100
 - 3
+* 9
 - 6
 > 10 // 3 = 3, 3 ** 2 = 9.
 

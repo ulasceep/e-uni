@@ -5,9 +5,9 @@
 ? coktan
 Python'da fonksiyon tanımlamak için kullanılan anahtar kelime hangisidir?
 - function
-* def
 - func
 - define
+* def
 - fn
 > def fonksiyon_adi(parametreler): biçiminde tanımlanır.
 
@@ -15,16 +15,16 @@ Python'da fonksiyon tanımlamak için kullanılan anahtar kelime hangisidir?
 `def kare(x): return x * x` için `kare(3) + kare(4)` kaçtır?
 - 7
 - 49
-* 25
 - 14
 - 12
+* 25
 > 9 + 16 = 25.
 
 ? coktan
 return deyimi olmayan bir fonksiyon ne döndürür?
+* None
 - 0
 - ""
-* None
 - False
 - Hata verir
 > Python'da değer döndürmeyen fonksiyon None döndürür.
@@ -41,8 +41,8 @@ return deyimi olmayan bir fonksiyon ne döndürür?
 ? coktan
 `def bol(a, b): return a // b, a % b` için `q, r = bol(17, 5)` sonrasında q ve r nedir?
 - 3.4 ve 2
-* 3 ve 2
 - 2 ve 3
+* 3 ve 2
 - 17 ve 5
 - Hata
 > Fonksiyon bir demet döndürür; değerler q ve r'ye açılır.
@@ -51,8 +51,8 @@ return deyimi olmayan bir fonksiyon ne döndürür?
 `def maks(a, b): return a if a > b else b` için `maks(maks(3, 9), maks(7, 2))` kaçtır?
 - 3
 - 7
-* 9
 - 2
+* 9
 - 16
 > İç çağrılar 9 ve 7 verir; maks(9, 7) = 9.
 
@@ -107,11 +107,11 @@ a = 5
 arttir(a)
 print(a)
 ```
-* 5
 - 6
 - None
 - 0
 - Hata
+* 5
 > int değiştirilemez; fonksiyon içindeki x += 1 yerel bir yeni değer oluşturur.
 
 ? coktan
@@ -123,8 +123,8 @@ l = [1, 2, 3]
 ekle(l)
 print(l)
 ```
-- [1, 2, 3]
 * [1, 2, 3, 4]
+- [1, 2, 3]
 - [4]
 - None
 - Hata
@@ -142,8 +142,8 @@ print(l)
 ? coktan
 `x = 1; def gdeg(): global x; x += 10` tanımından sonra `gdeg(); print(x)` çıktısı nedir?
 - 1
-* 11
 - 10
+* 11
 - None
 - NameError
 > global bildirimi sayesinde global x değişir.
@@ -151,19 +151,19 @@ print(l)
 ? coktan
 `def h(x): x = x * 2; return x + 1` için `h(h(3))` kaçtır?
 - 7
-* 15
 - 13
 - 14
+* 15
 - 9
 > h(3) = 7, h(7) = 15.
 
 ? coktan
 `def topla(*sayilar): return sum(sayilar)` için `topla(1, 2, 3)` ve `topla()` nedir?
 - 6 ve hata
-* 6 ve 0
 - 6 ve None
 - (1, 2, 3) ve ()
 - 3 ve 0
+* 6 ve 0
 > *sayilar değişken sayıda argümanı demet olarak toplar; boş demetin toplamı 0'dır.
 
 ? dy
@@ -241,8 +241,8 @@ def ff(n):
             return s
     return -1
 ```
-- 30
 * 12
+- 30
 - 6
 - -1
 - 20
@@ -251,8 +251,8 @@ def ff(n):
 ? coktan
 `def g(x): if x > 0: return 1` için `print(g(-3))` çıktısı nedir?
 - 0
-- -1
 * None
+- -1
 - Hata
 - 1
 > Hiçbir return çalışmadığında fonksiyon None döndürür.
@@ -270,8 +270,8 @@ b = inc()
 print(a, b, t)
 ```
 - 2 2 2
-* 2 4 4
 - 2 4 2
+* 2 4 4
 - 0 2 4
 - 4 4 4
 > Her çağrı global t'yi 2 artırır.
@@ -287,18 +287,18 @@ f()
 ```
 - 1 yazar
 - 2 yazar
-* UnboundLocalError oluşur
 - None yazar
+* UnboundLocalError oluşur
 - 1 ve 2 yazar
 > x fonksiyonda atandığı için tüm fonksiyon boyunca yerel kabul edilir; atamadan önce okunması hatadır.
 
 ? coktan
 `print((lambda x: x * 3)(4))` çıktısı nedir?
 - lambda
-* 12
 - 4
 - 7
 - 444
+* 12
 > lambda tek ifadelik isimsiz bir fonksiyon oluşturur ve hemen çağrılır.
 
 ? coktan

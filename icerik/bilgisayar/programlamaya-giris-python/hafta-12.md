@@ -5,26 +5,26 @@
 ? coktan
 `print([x * x for x in range(1, 6)])` çıktısı nedir?
 - [1, 2, 3, 4, 5]
-* [1, 4, 9, 16, 25]
 - [0, 1, 4, 9, 16]
 - [2, 4, 6, 8, 10]
+* [1, 4, 9, 16, 25]
 - 55
 > Her x için x * x hesaplanır.
 
 ? coktan
 `print([x for x in range(10) if x % 3 == 0])` çıktısı nedir?
 - [3, 6, 9]
-* [0, 3, 6, 9]
 - [0, 3, 6, 9, 12]
 - [1, 4, 7]
 - [3, 6]
+* [0, 3, 6, 9]
 > 0'dan 9'a kadar 3'e tam bölünenler.
 
 ? coktan
 `m = [[1, 2, 3], [4, 5, 6]]` için `m[1][0]` nedir?
+* 4
 - 1
 - 2
-* 4
 - 5
 - [4, 5, 6]
 > 1. satır [4, 5, 6], 0. sütun 4.
@@ -41,8 +41,8 @@
 ? coktan
 `print([c.upper() for c in "abc"])` çıktısı nedir?
 - "ABC"
-* ['A', 'B', 'C']
 - ['abc']
+* ['A', 'B', 'C']
 - ['ABC']
 - ('A', 'B', 'C')
 > Liste üreteci her karakter için büyük harfini listeye koyar.
@@ -50,9 +50,9 @@
 ? coktan
 `print(list(zip([1, 2, 3], "abc")))` çıktısı nedir?
 - [1, 2, 3, 'a', 'b', 'c']
-* [(1, 'a'), (2, 'b'), (3, 'c')]
 - [[1, 'a'], [2, 'b'], [3, 'c']]
 - {1: 'a', 2: 'b', 3: 'c'}
+* [(1, 'a'), (2, 'b'), (3, 'c')]
 - ['1a', '2b', '3c']
 > zip eş elemanlardan demetler oluşturur.
 
@@ -101,16 +101,16 @@ Bir cümledeki kelimelerin uzunluklarından oluşan listeyi liste üreteciyle ol
 ? coktan
 `print([x if x > 0 else 0 for x in [3, -1, 4, -5]])` çıktısı nedir?
 - [3, 4]
-* [3, 0, 4, 0]
 - [0, -1, 0, -5]
 - [3, -1, 4, -5]
 - SyntaxError
+* [3, 0, 4, 0]
 > Koşul ifadesi her eleman için bir değer seçer.
 
 ? coktan
 `bad = [[0] * 3] * 2; bad[0][0] = 1; print(bad)` çıktısı nedir?
-- [[1, 0, 0], [0, 0, 0]]
 * [[1, 0, 0], [1, 0, 0]]
+- [[1, 0, 0], [0, 0, 0]]
 - [[1, 1, 1], [0, 0, 0]]
 - [[0, 0, 0], [0, 0, 0]]
 - IndexError
@@ -128,8 +128,8 @@ Bir cümledeki kelimelerin uzunluklarından oluşan listeyi liste üreteciyle ol
 ? coktan
 `[[1, 2], [3, 4]] × [[5, 6], [7, 8]]` matris çarpımının sonucu nedir?
 - [[5, 12], [21, 32]]
-* [[19, 22], [43, 50]]
 - [[6, 8], [10, 12]]
+* [[19, 22], [43, 50]]
 - [[19, 43], [22, 50]]
 - [[23, 34], [31, 46]]
 > C[0][0] = 1·5 + 2·7 = 19 vb.
@@ -137,19 +137,19 @@ Bir cümledeki kelimelerin uzunluklarından oluşan listeyi liste üreteciyle ol
 ? coktan
 `print([(i, j) for i in range(2) for j in range(2)])` çıktısı nedir?
 - [(0, 0), (1, 1)]
-* [(0, 0), (0, 1), (1, 0), (1, 1)]
 - [(0, 0), (1, 0), (0, 1), (1, 1)]
 - [[0, 0], [1, 1]]
+* [(0, 0), (0, 1), (1, 0), (1, 1)]
 - [(0, 1), (1, 0)]
 > İki for iç içe döngü gibidir; önce dış (i) yazılır.
 
 ? coktan
 `m = [[1, 2, 3], [4, 5, 6]]` için `[list(r) for r in zip(*m)]` nedir?
 - [[1, 2, 3], [4, 5, 6]]
-* [[1, 4], [2, 5], [3, 6]]
 - [[1, 2], [3, 4], [5, 6]]
 - [[4, 5, 6], [1, 2, 3]]
 - [(1, 4), (2, 5), (3, 6)]
+* [[1, 4], [2, 5], [3, 6]]
 > zip(*m) matrisin devriğini verir.
 
 ? dy
@@ -196,8 +196,8 @@ Pascal üçgeninin ilk 5 satırını liste üreteciyle oluşturan kodu yazınız
 
 ? coktan
 `print([x for r in [[1, 2], [3]] for x in r])` çıktısı nedir?
-- [[1, 2], [3]]
 * [1, 2, 3]
+- [[1, 2], [3]]
 - [1, 2]
 - [3, 1, 2]
 - SyntaxError
@@ -206,8 +206,8 @@ Pascal üçgeninin ilk 5 satırını liste üreteciyle oluşturan kodu yazınız
 ? coktan
 `b = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]` için `[[b[2 - j][i] for j in range(3)] for i in range(3)]` sonucunun ilk satırı nedir?
 - [1, 2, 3]
-- [3, 6, 9]
 * [7, 4, 1]
+- [3, 6, 9]
 - [9, 8, 7]
 - [1, 4, 7]
 > Saat yönünde 90° döndürme.
@@ -215,8 +215,8 @@ Pascal üçgeninin ilk 5 satırını liste üreteciyle oluşturan kodu yazınız
 ? coktan
 `print([i * j for i in range(1, 4) for j in range(1, 4) if i < j])` çıktısı nedir?
 - [1, 2, 3, 2, 4, 6, 3, 6, 9]
-* [2, 3, 6]
 - [2, 3, 4, 6]
+* [2, 3, 6]
 - [1, 4, 9]
 - [6]
 > (1,2)=2, (1,3)=3, (2,3)=6.
@@ -224,19 +224,19 @@ Pascal üçgeninin ilk 5 satırını liste üreteciyle oluşturan kodu yazınız
 ? coktan
 `g = (x * x for x in range(4))` için `type(g).__name__` ve `sum(g)` nedir?
 - list 14
-* generator 14
 - tuple 14
 - generator 30
+* generator 14
 - list 30
 > Parantezli üreteç ifadesi bir generator nesnesidir; 0 + 1 + 4 + 9 = 14.
 
 ? coktan
 `print({x % 3 for x in range(10)})` çıktısı nedir?
 - [0, 1, 2, 0, 1, 2, 0, 1, 2, 0]
-* {0, 1, 2}
 - {0: 0, 1: 1, 2: 2}
 - (0, 1, 2)
 - {3}
+* {0, 1, 2}
 > Küme üreteci tekrarları atar.
 
 ? coktan

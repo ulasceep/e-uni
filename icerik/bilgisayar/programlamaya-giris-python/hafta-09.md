@@ -5,16 +5,16 @@
 ? coktan
 `L = [10, 20, 30, 40, 50]` için `L[-1]` nedir?
 - 10
-* 50
 - 40
 - IndexError
 - -1
+* 50
 > Negatif indis sondan sayar; −1 son elemandır.
 
 ? coktan
 `L = [10, 20, 30, 40, 50]` için `L[1:3]` nedir?
-- [10, 20, 30]
 * [20, 30]
+- [10, 20, 30]
 - [20, 30, 40]
 - [10, 20]
 - 20
@@ -32,8 +32,8 @@ Listenin sonuna eleman ekleyen metot hangisidir?
 ? coktan
 `print(len([3, 1, 4, 1, 5]))` çıktısı nedir?
 - 4
-* 5
 - 14
+* 5
 - 3
 - 1
 > Eleman sayısı 5'tir.
@@ -41,19 +41,19 @@ Listenin sonuna eleman ekleyen metot hangisidir?
 ? coktan
 `L = [10, 20, 30, 40, 50]` için `L[::-1]` nedir?
 - [10, 20, 30, 40, 50]
-* [50, 40, 30, 20, 10]
 - [50]
 - [10, 30, 50]
+* [50, 40, 30, 20, 10]
 - []
 > Adım −1 listeyi ters çevirir.
 
 ? coktan
 `m = [5, 3, 8, 1, 9]` için `print(max(m), min(m), sum(m))` çıktısı nedir?
 - 9 1 25
-* 9 1 26
 - 8 1 26
 - 9 3 26
 - 5 9 26
+* 9 1 26
 > 5 + 3 + 8 + 1 + 9 = 26.
 
 ? dy
@@ -100,8 +100,8 @@ Doğrusal arama yapan ara(L, x) fonksiyonunu yazınız: bulursa indisi, bulamazs
 
 ? coktan
 `b = [3, 1, 2]; c = b.sort(); print(b, c)` çıktısı nedir?
-- [1, 2, 3] [1, 2, 3]
 * [1, 2, 3] None
+- [1, 2, 3] [1, 2, 3]
 - [3, 1, 2] [1, 2, 3]
 - None None
 - [3, 1, 2] None
@@ -119,8 +119,8 @@ Doğrusal arama yapan ara(L, x) fonksiyonunu yazınız: bulursa indisi, bulamazs
 ? coktan
 `L = [1, 2, 3]; L.append([4, 5]); print(len(L))` çıktısı nedir?
 - 5
-* 4
 - 3
+* 4
 - 2
 - Hata
 > append listeyi tek bir eleman olarak ekler.
@@ -128,25 +128,25 @@ Doğrusal arama yapan ara(L, x) fonksiyonunu yazınız: bulursa indisi, bulamazs
 ? coktan
 `L = [10, 20, 30, 40, 50]; for i in range(1, 5): L[i] += L[i - 1]` sonrasında L nedir?
 - [10, 30, 50, 70, 90]
-* [10, 30, 60, 100, 150]
 - [10, 20, 30, 40, 50]
 - [30, 50, 70, 90, 50]
+* [10, 30, 60, 100, 150]
 - [10, 30, 60, 90, 120]
 > Önek toplamları.
 
 ? coktan
 [5, 1, 4, 2, 8] listesine kabarcık sıralamanın yalnızca ilk geçişi uygulanırsa sonuç nedir?
 - [1, 2, 4, 5, 8]
-* [1, 4, 2, 5, 8]
 - [1, 5, 4, 2, 8]
 - [1, 4, 5, 2, 8]
 - [5, 1, 4, 2, 8]
+* [1, 4, 2, 5, 8]
 > Her komşu çift karşılaştırılıp gerekirse takas edilir.
 
 ? coktan
 Sıralı [1, 3, 5, 7, 9, 11, 13, 15] listesinde ikili aramayla 11 aranıyor (mid = (lo + hi) // 2). Kaçıncı adımda bulunur?
-- 1
 * 2
+- 1
 - 3
 - 4
 - 6
@@ -196,8 +196,8 @@ Bir listeyi bir adım sola döndüren (ilk eleman sona geçen) kodu (a) dilimlem
 
 ? coktan
 `L = [10, 20, 30, 40, 50]; for i in range(1, 5): L[i] = L[i - 1]` sonrasında L nedir?
-* [10, 10, 10, 10, 10]
 - [10, 10, 20, 30, 40]
+* [10, 10, 10, 10, 10]
 - [20, 30, 40, 50, 50]
 - [10, 20, 30, 40, 50]
 - [0, 10, 20, 30, 40]
@@ -215,9 +215,9 @@ Bir listeyi bir adım sola döndüren (ilk eleman sona geçen) kodu (a) dilimlem
 ? coktan
 `L = [1, 2, 3]; L[1:2] = [7, 8]; del L[0]; print(L)` çıktısı nedir?
 - [7, 8]
-* [7, 8, 3]
 - [1, 7, 8, 3]
 - [2, 7, 8, 3]
+* [7, 8, 3]
 - [7, 3]
 > Dilim ataması [1, 7, 8, 3] yapar; del L[0] ilk elemanı siler.
 
@@ -225,16 +225,16 @@ Bir listeyi bir adım sola döndüren (ilk eleman sona geçen) kodu (a) dilimlem
 `s = [12, 35, 1, 10, 34, 1]` için `sorted(set(s))[-2]` nedir?
 - 1
 - 12
-* 34
 - 35
 - 10
+* 34
 > Tekrarlar atılıp sıralanır: [1, 10, 12, 34, 35]; sondan ikinci 34.
 
 ? coktan
 n elemanlı bir listede kabarcık sıralama (erken çıkışsız) kaç karşılaştırma yapar?
+* n(n − 1)/2
 - n
 - n − 1
-* n(n − 1)/2
 - n²
 - log₂n
 > (n − 1) + (n − 2) + … + 1.

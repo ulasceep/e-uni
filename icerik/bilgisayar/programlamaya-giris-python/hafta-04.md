@@ -5,17 +5,17 @@
 ? coktan
 Kullanıcıdan klavyeyle veri almak için kullanılan Python fonksiyonu hangisidir?
 - scanf
-* input
 - read
 - get
 - print
+* input
 > input kullanıcının yazdığı satırı döndürür.
 
 ? coktan
 `input()` fonksiyonu kullanıcı 25 yazdığında hangi tipte değer döndürür?
+* str
 - int
 - float
-* str
 - bool
 - Kullanıcının yazdığına göre değişir
 > input her zaman metin (str) döndürür: "25".
@@ -32,8 +32,8 @@ Kullanıcıdan tam sayı almak için doğru ifade hangisidir?
 ? coktan
 `print(f"[{3.14159:.2f}]")` deyiminin çıktısı nedir?
 - [3.14159]
-* [3.14]
 - [3.1]
+* [3.14]
 - [3.15]
 - [3]
 > .2f iki ondalık basamağa yuvarlar.
@@ -41,19 +41,19 @@ Kullanıcıdan tam sayı almak için doğru ifade hangisidir?
 ? coktan
 `ad = "Ali"; yas = 20; print(f"{ad} {yas + 1}")` çıktısı nedir?
 - {ad} {yas + 1}
-* Ali 21
 - Ali 20+1
 - Ali 201
+* Ali 21
 - Hata
 > f-string içindeki ifadeler hesaplanıp yerine yazılır.
 
 ? coktan
 `print("a", "b", sep="")` deyiminin çıktısı nedir?
 - a b
-* ab
 - a,b
 - "a""b"
 - a-b
+* ab
 > sep boş olduğu için değerler bitişik yazılır.
 
 ? dy
@@ -100,8 +100,8 @@ Kullanıcıdan Celsius sıcaklığı alıp Fahrenheit karşılığını bir onda
 
 ? coktan
 `print(f"[{3.14159:8.3f}]")` çıktısı nedir?
-- [3.142]
 * [   3.142]
+- [3.142]
 - [3.14159 ]
 - [3.142   ]
 - [00003.142]
@@ -119,8 +119,8 @@ Kullanıcıdan Celsius sıcaklığı alıp Fahrenheit karşılığını bir onda
 ? coktan
 Kullanıcının bir satıra "3 7" yazdığı durumda iki tam sayıyı okuyan doğru ifade hangisidir?
 - a, b = int(input())
-* a, b = map(int, input().split())
 - a, b = input().split(int)
+* a, b = map(int, input().split())
 - a = b = int(input())
 - a, b = int(input().split())
 > split() metni böler, map(int, …) her parçayı int'e çevirir.
@@ -128,9 +128,9 @@ Kullanıcının bir satıra "3 7" yazdığı durumda iki tam sayıyı okuyan do�
 ? coktan
 `print("1", "2", "3", sep=", ", end=".\n")` çıktısı nedir?
 - 1 2 3
-* 1, 2, 3.
 - 1,2,3.
 - 1, 2, 3
+* 1, 2, 3.
 - "1", "2", "3".
 > Değerler ", " ile ayrılır, sonuna "." ve yeni satır eklenir.
 
@@ -138,15 +138,15 @@ Kullanıcının bir satıra "3 7" yazdığı durumda iki tam sayıyı okuyan do�
 `print(f"[{12345:3d}]")` çıktısı nedir?
 - [123]
 - [345]
-* [12345]
 - [  12345]
 - ValueError
+* [12345]
 > Genişlik en az değerdir; sayı kesilmez.
 
 ? coktan
 `print(f"{9:02d}:{5:02d}")` çıktısı nedir?
-- 9:5
 * 09:05
+- 9:5
 - 92:52
 - 09:5
 - 9:05
@@ -226,25 +226,25 @@ Kullanıcı "4" girdiğinde `x = input(); print(x + 1)` ne yapar?
 ? coktan
 `x = 5; print(f"{x=}")` çıktısı nedir?
 - 5
-* x=5
 - {x=}
 - x = 5
+* x=5
 - SyntaxError
 > Python 3.8+ ile gelen = belirteci adı ve değeri birlikte yazar.
 
 ? coktan
 `print(f"{2.5:.0f}", f"{7/3:.3f}")` çıktısı nedir?
 - 3 2.333
-* 2 2.333
 - 2.5 2.333
 - 3 2.334
 - 2 2.33
+* 2 2.333
 > Python yarımları çift sayıya yuvarlar (2); 7/3 = 2.3333… → 2.333.
 
 ? coktan
 `print(len(f"{3.0:8.2f}"))` çıktısı nedir?
-- 4
 * 8
+- 4
 - 3
 - 6
 - 10
@@ -253,10 +253,10 @@ Kullanıcı "4" girdiğinde `x = input(); print(x + 1)` ne yapar?
 ? coktan
 Aşağıdakilerden hangisi "Ali 20" çıktısını vermez (ad = "Ali", yas = 20)?
 - print(f"{ad} {yas}")
+* print(ad + " " + yas)
 - print("{} {}".format(ad, yas))
 - print("%s %d" % (ad, yas))
 - print(ad, yas)
-* print(ad + " " + yas)
 > str ile int + ile birleştirilemez; TypeError verir.
 
 ? dy

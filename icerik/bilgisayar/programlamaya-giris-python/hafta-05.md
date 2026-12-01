@@ -5,8 +5,8 @@
 ? coktan
 Python'da iki değerin eşitliğini kontrol eden operatör hangisidir?
 - =
-* ==
 - ===
+* ==
 - eq
 - :=
 > = atama, == karşılaştırmadır.
@@ -14,19 +14,19 @@ Python'da iki değerin eşitliğini kontrol eden operatör hangisidir?
 ? coktan
 Python'da "değilse eğer" anlamına gelen anahtar kelime hangisidir?
 - else if
-* elif
 - elseif
 - ifelse
+* elif
 - otherwise
 > if-elif-else zinciri kurulur.
 
 ? coktan
 Python'da if satırının sonunda hangi karakter zorunludur?
 - ;
-* :
 - {
 - )
 - .
+* :
 > Koşuldan sonra iki nokta üst üste gelir, blok alt satırda girintili yazılır.
 
 ? coktan
@@ -51,8 +51,8 @@ Python'da if satırının sonunda hangi karakter zorunludur?
 Aşağıdakilerden hangisinin doğruluk değeri False'tur?
 - -1
 - "0"
-- [0]
 * ""
+- [0]
 - " "
 > Boş string yanlıştır; "0", " " ve [0] boş olmadığı için doğrudur.
 
@@ -109,25 +109,25 @@ else:
     print("M")
 ```
 - K
-* K ve L
 - K, L ve M
 - L
+* K ve L
 - K ve M
 > İki ayrı if vardır; ikisinin de koşulu doğrudur.
 
 ? coktan
 `print(3 < 2 < 1)` çıktısı nedir?
 - True
-* False
 - 1
 - 0
 - SyntaxError
+* False
 > Zincirleme: 3 < 2 and 2 < 1 → False. (C'de bu ifade 1 verirdi.)
 
 ? coktan
 `print(0 or 5, 3 and 0, 3 and 7)` çıktısı nedir?
-- True False True
 * 5 0 7
+- True False True
 - 5 3 7
 - 0 0 7
 - True 0 True
@@ -135,8 +135,8 @@ else:
 
 ? coktan
 `print(2 > 1 and 3 > 4 or 5 > 4)` çıktısı nedir?
-* True
 - False
+* True
 - None
 - 1
 - SyntaxError
@@ -152,8 +152,8 @@ if n > 5:
         print("D")
 ```
 - C
-* D
 - Hiçbir şey
+* D
 - C ve D
 - SyntaxError
 > else, girintisine göre iç if'e aittir; n > 10 yanlış olduğu için D yazılır.
@@ -161,9 +161,9 @@ if n > 5:
 ? coktan
 `print("Z" < "a", "abc" < "abd")` çıktısı nedir?
 - False True
-* True True
 - True False
 - False False
+* True True
 - TypeError
 > Karakter kodları karşılaştırılır: 'Z' (90) < 'a' (97).
 
@@ -232,16 +232,16 @@ print(False and f(), i)
 print(True or f(), i)
 ```
 - False 1 / True 2
-* False 0 / True 0
 - False 1 / True 1
 - None 0 / True 0
 - False 0 / True 1
+* False 0 / True 0
 > Kısa devre nedeniyle f() hiç çağrılmaz.
 
 ? coktan
 `print(bool([]), bool([0]), 3 == 3.0)` çıktısı nedir?
-- False False False
 * False True True
+- False False False
 - True True True
 - False True False
 - True False True
@@ -249,8 +249,8 @@ print(True or f(), i)
 
 ? coktan
 `print(1 < 5 > 3)` çıktısı nedir?
-* True
 - False
+* True
 - SyntaxError
 - 1
 - 3
@@ -268,8 +268,8 @@ match k:
         print("diger")
 ```
 - bir
-* iki-uc
 - iki-uc ve diger
+* iki-uc
 - diger
 - Hiçbir şey
 > | birden çok değeri gruplar; eşleşen ilk durum çalışır ve break gerekmez.
@@ -278,8 +278,8 @@ match k:
 `ad = "" ; kullanici = ad or "Misafir"; print(kullanici)` çıktısı nedir?
 - ""
 - False
-* Misafir
 - None
+* Misafir
 - True
 > Boş string yanlış olduğu için or ikinci değeri döndürür.
 
@@ -295,9 +295,9 @@ print(u)
 ```
 - 5
 - 10
-* 9
 - 4
 - 8
+* 9
 > u = 10 olur; ikinci if de doğrudur: 9.
 
 ? dy

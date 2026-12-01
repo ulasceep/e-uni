@@ -4,8 +4,8 @@
 
 ? coktan
 `s = "Merhaba"` için `s[1:4]` nedir?
-- "Mer"
 * "erh"
+- "Mer"
 - "erha"
 - "rha"
 - "e"
@@ -23,8 +23,8 @@
 ? coktan
 Bir string'in başındaki ve sonundaki boşlukları silen metot hangisidir?
 - trim
-* strip
 - clean
+* strip
 - remove
 - cut
 > "  ali  ".strip() → "ali".
@@ -33,24 +33,24 @@ Bir string'in başındaki ve sonundaki boşlukları silen metot hangisidir?
 `print("banana".count("a"))` çıktısı nedir?
 - 1
 - 2
-* 3
 - 6
+* 3
 - 0
 > b-a-n-a-n-a: üç a.
 
 ? coktan
 `print("-".join(["2024", "01", "05"]))` çıktısı nedir?
 - ['2024', '01', '05']
-* 2024-01-05
 - 2024 01 05
 - -2024-01-05
 - 20240105
+* 2024-01-05
 > join, listedeki string'leri araya ayırıcı koyarak birleştirir.
 
 ? coktan
 `print("bir iki uc".split())` çıktısı nedir?
-- "bir iki uc"
 * ['bir', 'iki', 'uc']
+- "bir iki uc"
 - ('bir', 'iki', 'uc')
 - ['b', 'i', 'r']
 - 3
@@ -110,8 +110,8 @@ find ve index metotlarının farkını "banana" örneğiyle açıklayınız: "n"
 ? coktan
 `print("a,b,,c".split(","))` çıktısı nedir?
 - ['a', 'b', 'c']
-* ['a', 'b', '', 'c']
 - ['a,b,,c']
+* ['a', 'b', '', 'c']
 - ['a', 'b', ',', 'c']
 - ['a', 'b', None, 'c']
 > Ardışık ayırıcılar arasında boş string oluşur.
@@ -119,25 +119,25 @@ find ve index metotlarının farkını "banana" örneğiyle açıklayınız: "n"
 ? coktan
 `print("Zeynep" < "ali", "10" < "9")` çıktısı nedir?
 - False False
-* True True
 - False True
 - True False
+* True True
 - TypeError
 > Karakter kodları karşılaştırılır: 'Z' (90) < 'a' (97); '1' (49) < '9' (57).
 
 ? coktan
 `print(len("  bir  iki uc  ".split()))` çıktısı nedir?
 - 5
-* 3
 - 7
 - 15
 - 2
+* 3
 > split() fazla boşlukları yok sayar.
 
 ? coktan
 `print(ord("a") - ord("A"), chr(66))` çıktısı nedir?
-- 26 B
 * 32 B
+- 26 B
 - 32 b
 - 1 C
 - 65 B
@@ -197,8 +197,8 @@ Bir cümledeki en uzun kelimeyi ve uzunluğunu bulan kodu yazınız. "Python ile
 ? coktan
 `s2 = "mississippi"` için `print(s2.count("ss"), s2.rfind("s"))` çıktısı nedir?
 - 4 7
-* 2 6
 - 2 7
+* 2 6
 - 4 6
 - 3 6
 > "ss" iki kez (çakışmasız); son "s" indis 6'dadır.
@@ -206,26 +206,26 @@ Bir cümledeki en uzun kelimeyi ve uzunluğunu bulan kodu yazınız. "Python ile
 ? coktan
 `print("a-b-c".split("-", 1))` çıktısı nedir?
 - ['a', 'b', 'c']
-* ['a', 'b-c']
 - ['a-b', 'c']
 - ['a']
+* ['a', 'b-c']
 - ['-']
 > En fazla bir kez bölünür.
 
 ? coktan
 `print("ab".center(6, "*"), "7".zfill(3))` çıktısı nedir?
 - ab**** 700
-* **ab** 007
 - ***ab* 007
 - **ab** 7
 - ab 007
+* **ab** 007
 > center ortalar ve dolgu karakteri ekler; zfill başa sıfır ekler.
 
 ? coktan
 Aşağıdakilerden hangisi s string'inin büyük harfli hâlini s'ye kalıcı olarak atar?
+* s = s.upper()
 - s.upper()
 - upper(s)
-* s = s.upper()
 - s[:] = s.upper()
 - s.upper() = s
 > Metot yeni string döndürür; atama gerekir.
@@ -242,8 +242,8 @@ Aşağıdakilerden hangisi s string'inin büyük harfli hâlini s'ye kalıcı ol
 ? coktan
 `print(str(123)[::-1], int(str(1200)[::-1]))` çıktısı nedir?
 - 321 2100
-* 321 21
 - 123 21
+* 321 21
 - 321 0021
 - Hata
 > "0021" int'e çevrilince baştaki sıfırlar düşer.

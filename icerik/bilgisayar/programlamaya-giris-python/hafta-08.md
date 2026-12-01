@@ -14,8 +14,8 @@
 ? coktan
 `def fakt(n): return 1 if n <= 1 else n * fakt(n - 1)` için fakt(5) kaçtır?
 - 24
-* 120
 - 15
+* 120
 - 720
 - 5
 > 5 · 4 · 3 · 2 · 1 = 120.
@@ -23,26 +23,26 @@
 ? coktan
 `def topla(n): return 0 if n == 0 else n + topla(n - 1)` için topla(10) kaçtır?
 - 45
-* 55
 - 10
 - 100
+* 55
 - 50
 > 10 + 9 + … + 1 = 55.
 
 ? coktan
 Temel durumu olmayan özyinelemeli bir fonksiyon Python'da çalıştırılınca ne olur?
 - Sonsuza kadar çalışır
-* Yaklaşık 1000 derinlikten sonra RecursionError oluşur
 - SyntaxError oluşur
 - None döndürür
 - 0 döndürür
+* Yaklaşık 1000 derinlikten sonra RecursionError oluşur
 > Python özyineleme derinliğini sınırlar (varsayılan 1000).
 
 ? coktan
 `def us(b, e): return 1 if e == 0 else b * us(b, e - 1)` için us(2, 5) kaçtır?
+* 32
 - 10
 - 25
-* 32
 - 16
 - 64
 > 2⁵ = 32.
@@ -129,24 +129,24 @@ def yaz(n):
 ```
 - 5 3 1
 - 1 3 5
-* 5 3 1 1 3 5
 - 5 3 1 3 5
+* 5 3 1 1 3 5
 - 5 4 3 2 1
 > İnişte 5 3 1, dönüşte 1 3 5.
 
 ? coktan
 `def ikili(n): return str(n) if n < 2 else ikili(n // 2) + str(n % 2)` için ikili(13) nedir?
 - "1011"
-* "1101"
 - "13"
 - "0110"
 - "1110"
+* "1101"
 > 13 = 8 + 4 + 1.
 
 ? coktan
 `def ters(s): return s if len(s) <= 1 else ters(s[1:]) + s[0]` için ters("abc") nedir?
-- "abc"
 * "cba"
+- "abc"
 - "bca"
 - "cab"
 - "a"
@@ -155,17 +155,17 @@ def yaz(n):
 ? coktan
 3 diskli Hanoi kulesinin çözümü en az kaç hamle gerektirir?
 - 3
-- 6
 * 7
+- 6
 - 8
 - 9
 > 2³ − 1 = 7.
 
 ? coktan
 `def f(n): return 0 if n <= 0 else n % 2 + f(n // 2)` için f(13) kaçtır?
-* 3
 - 4
 - 13
+* 3
 - 1
 - 6
 > 13 = 1101₂; fonksiyon 1 bitlerini sayar.
@@ -220,25 +220,25 @@ def topla(n):
 `def g(n): return 1 if n <= 1 else g(n - 1) + g(n - 2) + 1` için g(4) kaçtır?
 - 5
 - 7
-* 9
 - 11
+* 9
 - 15
 > g(2) = 3, g(3) = 5, g(4) = 9.
 
 ? coktan
 `def h(n): return n - 10 if n > 100 else h(h(n + 11))` için h(99) kaçtır?
 - 89
-* 91
 - 100
 - 99
 - 110
+* 91
 > McCarthy 91 fonksiyonu: n ≤ 100 için her zaman 91.
 
 ? coktan
 Hızlı üs fonksiyonunda (h = hus(b, e // 2); e tekse h * h * b, çiftse h * h) hus(2, 10) kaçtır?
+* 1024
 - 20
 - 100
-* 1024
 - 512
 - 2048
 > 2¹⁰ = 1024; e: 10 → 5 → 2 → 1 → 0.
@@ -265,8 +265,8 @@ def d(L):
 ? coktan
 `def say(n): return 0 if n == 0 else 1 + say(n // 10)` için say(98765) kaçtır?
 - 4
-* 5
 - 6
+* 5
 - 35
 - 98765
 > Her çağrı bir basamak atar; 5 basamak.
@@ -280,9 +280,9 @@ def perm(s):
     return [s[i] + p for i in range(len(s)) for p in perm(s[:i] + s[i+1:])]
 ```
 - 3
-* 6
 - 9
 - 27
+* 6
 - 1
 > 3! = 6: abc, acb, bac, bca, cab, cba.
 

@@ -5,26 +5,26 @@
 ? coktan
 Ekrana çıktı vermek için kullanılan Python fonksiyonu hangisidir?
 - echo
-* print
 - printf
 - write
+* print
 - cout
 > print verilen değerleri ekrana yazar.
 
 ? coktan
 Python'da tek satırlık yorum hangi karakterle başlar?
 - //
-* #
 - /*
 - --
 - %
+* #
 > # ile başlayan kısım yorumlanmaz.
 
 ? coktan
 Python'da kod bloklarını (ör. if'in gövdesi) belirleyen nedir?
+* Girinti (satır başındaki boşluklar)
 - Süslü parantezler { }
 - begin / end
-* Girinti (satır başındaki boşluklar)
 - Noktalı virgül
 - Köşeli parantez
 > Python bloklarını girintiyle belirler; standart 4 boşluktur.
@@ -41,8 +41,8 @@ Python'da kod bloklarını (ör. if'in gövdesi) belirleyen nedir?
 ? coktan
 Python programlarını satır satır okuyup çalıştıran programa ne denir?
 - Derleyici
-* Yorumlayıcı
 - Bağlayıcı
+* Yorumlayıcı
 - Yükleyici
 - Ön işlemci
 > Python yorumlanan bir dildir.
@@ -50,9 +50,9 @@ Python programlarını satır satır okuyup çalıştıran programa ne denir?
 ? coktan
 `print("3" + "4")` deyiminin çıktısı nedir?
 - 7
-* 34
 - 3 4
 - Hata
+* 34
 - "34"
 > İki string birleştirilir.
 
@@ -109,17 +109,17 @@ Aşağıdaki kod çalıştırılınca hangi hata alınır?
 ```python
 print("Merhaba"
 ```
-* SyntaxError
 - NameError
 - TypeError
 - ZeroDivisionError
 - Hata yok
+* SyntaxError
 > Kapanmayan parantez sözdizimi hatasıdır; program hiç çalışmaz.
 
 ? coktan
 `pritn("x")` satırı hangi hatayı verir?
-- SyntaxError
 * NameError
+- SyntaxError
 - TypeError
 - IndentationError
 - ValueError
@@ -128,8 +128,8 @@ print("Merhaba"
 ? coktan
 `print("a" + 5)` satırı hangi hatayı verir?
 - SyntaxError
-- NameError
 * TypeError
+- NameError
 - ValueError
 - Çıktı a5 olur
 > str ile int doğrudan birleştirilemez; str(5) gerekir.
@@ -137,8 +137,8 @@ print("Merhaba"
 ? coktan
 a = 4 ve b = 6 iken `print(a + b / 2)` ne yazar ve bu hangi tür hatadır (amaç ortalama ise)?
 - 5.0, hata yok
-* 7.0, mantık hatası
 - 5, sözdizimi hatası
+* 7.0, mantık hatası
 - 7, TypeError
 - Program çöker
 > Bölme önce yapılır: 4 + 3.0 = 7.0; program çalışır ama sonuç yanlıştır.
@@ -147,18 +147,18 @@ a = 4 ve b = 6 iken `print(a + b / 2)` ne yazar ve bu hangi tür hatadır (amaç
 `print(10 + 4 / 2)` deyiminin çıktısı nedir?
 - 7.0
 - 12
-* 12.0
 - 7
+* 12.0
 - 14.0
 > / her zaman float üretir: 10 + 2.0 = 12.0.
 
 ? coktan
 `print(1, 2, sep="")` deyiminin çıktısı nedir?
 - 1 2
-* 12
 - 1,2
 - 3
 - (1, 2)
+* 12
 > Ayırıcı boş dize olduğu için değerler bitişik yazılır.
 
 ? dy
@@ -235,8 +235,8 @@ print("Son")
 # print("gizli")
 print("Bitti")
 ```
-- Son / gizli / Bitti
 * Son / Bitti
+- Son / gizli / Bitti
 - Son
 - SyntaxError
 - gizli / Bitti
@@ -264,9 +264,9 @@ print("Bir")
 print("Iki"
 print("Uc")
 ```
-* Hiçbir şey yazılmaz; SyntaxError alınır
 - "Bir" yazılır, sonra hata
 - "Bir" ve "Iki" yazılır
+* Hiçbir şey yazılmaz; SyntaxError alınır
 - Üç satır yazılır
 - NameError
 > Sözdizimi hataları program çalışmadan önce tüm dosya okunurken yakalanır.
@@ -274,25 +274,25 @@ print("Uc")
 ? coktan
 `print("a" * 3, "b" * 2, sep="|")` deyiminin çıktısı nedir?
 - a3|b2
-* aaa|bb
 - aaa bb
 - a*3|b*2
+* aaa|bb
 - TypeError
 > String'in tam sayıyla çarpımı tekrar üretir.
 
 ? coktan
 `print(type(5), type(5.0), type("5"))` çıktısı hangisidir?
 - int float str
-* <class 'int'> <class 'float'> <class 'str'>
 - 5 5.0 5
 - <int> <float> <str>
 - TypeError
+* <class 'int'> <class 'float'> <class 'str'>
 > type() değerin sınıfını döndürür.
 
 ? coktan
 Etkileşimli kabukta `>>> 3 + 4` yazılıp Enter'a basılırsa ne olur?
-- Hiçbir şey olmaz; print gerekir
 * 7 ekrana yansır
+- Hiçbir şey olmaz; print gerekir
 - SyntaxError
 - 34 yazılır
 - Program dosyası oluşturulur

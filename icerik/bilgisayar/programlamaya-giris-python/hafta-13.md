@@ -14,8 +14,8 @@ Python'da bir modülü kullanmak için hangi anahtar kelime kullanılır?
 ? coktan
 `import math; print(math.sqrt(16))` çıktısı nedir?
 - 4
-* 4.0
 - 16
+* 4.0
 - 256
 - 8.0
 > math.sqrt her zaman float döndürür.
@@ -23,25 +23,25 @@ Python'da bir modülü kullanmak için hangi anahtar kelime kullanılır?
 ? coktan
 1 ile 6 arasında (ikisi de dahil) rastgele tam sayı üreten ifade hangisidir?
 - random.random(1, 6)
-* random.randint(1, 6)
 - random.range(1, 6)
 - random.choice(1, 6)
+* random.randint(1, 6)
 - math.random(6)
 > randint iki ucu da dahil eder.
 
 ? coktan
 `int("abc")` hangi hatayı verir?
 - TypeError
-* ValueError
 - NameError
 - IndexError
 - KeyError
+* ValueError
 > Tip doğru (str) ama değer tam sayıya çevrilemez.
 
 ? coktan
 Hata yakalamak için kullanılan yapı hangisidir?
-- if / else
 * try / except
+- if / else
 - catch / throw
 - error / handle
 - do / while
@@ -50,8 +50,8 @@ Hata yakalamak için kullanılan yapı hangisidir?
 ? coktan
 `[1, 2][5]` ifadesi hangi hatayı verir?
 - KeyError
-- ValueError
 * IndexError
+- ValueError
 - TypeError
 - ZeroDivisionError
 > Liste sınırı dışında indis.
@@ -113,8 +113,8 @@ finally:
     print("e")
 ```
 - a b c d e
-* a c e
 - a c d e
+* a c e
 - a b e
 - c e
 > Hata sonrası "b" atlanır; except ve finally çalışır, else çalışmaz.
@@ -122,26 +122,26 @@ finally:
 ? coktan
 Hata oluşmadığında `try → except → else → finally` yapısında hangi bloklar çalışır?
 - try ve except
-* try, else ve finally
 - try ve finally
 - yalnızca try
+* try, else ve finally
 - try, except ve finally
 > else yalnızca hata olmazsa çalışır.
 
 ? coktan
 `print(math.floor(-3.7), math.ceil(3.2), int(-3.7))` çıktısı nedir?
 - -3 3 -3
-* -4 4 -3
 - -4 3 -4
 - -3 4 -4
 - -4 4 -4
+* -4 4 -3
 > floor aşağı, ceil yukarı yuvarlar; int sıfıra doğru keser.
 
 ? coktan
 `math.sqrt(-1)` ne yapar?
+* ValueError: math domain error verir
 - 0 döndürür
 - 1j döndürür
-* ValueError: math domain error verir
 - None döndürür
 - -1 döndürür
 > Gerçel sayılarda negatifin karekökü tanımsızdır (karmaşık için cmath modülü).
@@ -165,8 +165,8 @@ def g():
 ? coktan
 Bir dosya doğrudan `python dosya.py` ile çalıştırıldığında `__name__` değişkeninin değeri nedir?
 - "dosya"
-* "__main__"
 - "dosya.py"
+* "__main__"
 - None
 - "main"
 > İçeri aktarıldığında ise modülün adı olur.
@@ -227,9 +227,9 @@ random modülüyle 1–49 arasından tekrarsız 6 sayı seçen bir piyango progr
 ? coktan
 `print(math.floor(-3.7), math.trunc(-3.7))` çıktısı nedir?
 - -3 -3
-* -4 -3
 - -4 -4
 - -3 -4
+* -4 -3
 - 3 3
 > floor −∞ yönüne, trunc sıfıra doğru yuvarlar.
 
@@ -247,10 +247,10 @@ else:
     print("tamam")
 ```
 - sayi degil
-* sifir
 - tamam
 - sifir ve tamam
 - inf
+* sifir
 > int("0") başarılı; 10 / 0 ZeroDivisionError verir.
 
 ? coktan
@@ -265,8 +265,8 @@ else:
 finally:
     print("e2")
 ```
-- a2 c2 e2
 * a2 d2 e2
+- a2 c2 e2
 - a2 e2
 - d2 e2
 - a2 c2 d2 e2
@@ -284,8 +284,8 @@ finally:
 ? coktan
 `except (ValueError, TypeError) as e:` yazımı ne anlama gelir?
 - Yalnızca ikisi birlikte oluşursa yakalar
-* ValueError veya TypeError'dan hangisi oluşursa yakalar
 - Sözdizimi hatasıdır
+* ValueError veya TypeError'dan hangisi oluşursa yakalar
 - Yalnızca ValueError'ı yakalar
 - Hataları yeniden fırlatır
 > Birden fazla hata türü demetle tek blokta yakalanabilir.
@@ -293,9 +293,9 @@ finally:
 ? coktan
 Bir hata except bloğunda yakalanmazsa ne olur?
 - Program sessizce devam eder
-* Hata dışarıdaki çağırana iletilir; hiçbir yerde yakalanmazsa program traceback ile durur
 - finally çalışmaz
 - else çalışır
+* Hata dışarıdaki çağırana iletilir; hiçbir yerde yakalanmazsa program traceback ile durur
 - Hata otomatik olarak düzeltilir
 > İstisnalar çağrı yığını boyunca yukarı doğru ilerler.
 
