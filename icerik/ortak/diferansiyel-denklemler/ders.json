@@ -1,0 +1,263 @@
+{
+  "dersler": [
+    "agac-isleri-endustri-muhendisligi-diferansiyel-denklemler",
+    "bilgisayar-diferansiyel-denklemler",
+    "bilisim-sistemleri-muhendisligi-diferansiyel-denklemler",
+    "biyomedikal-muhendisligi-diferansiyel-denklemler-1",
+    "biyomuhendislik-diferansiyel-denklemler",
+    "biyosistem-muhendisligi-diferansiyel-denklemler",
+    "cevre-muhendisligi-diferansiyel-denklemler",
+    "elektrik-elektronik-diferansiyel-denklemler",
+    "elektrik-muhendisligi-diferansiyel-denklemler",
+    "elektronik-muhendisligi-diferansiyel-denklemler",
+    "elektronik-ve-haberlesme-muhendisligi-diferansiyel-denklemler",
+    "endustri-diferansiyel-denklemler",
+    "endustriyel-tasarim-muhendisligi-diferansiyel-denklemler",
+    "enerji-sistemleri-muhendisligi-diferansiyel-denklemler",
+    "fizik-muhendisligi-diferansiyel-denklemler",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-diferansiyel-denklemler",
+    "genetik-ve-biyomuhendislik-diferansiyel-denklemler",
+    "gida-muhendisligi-diferansiyel-denklemler",
+    "harita-muhendisligi-diferansiyel-denklemler",
+    "havacilik-ve-uzay-muhendisligi-diferansiyel-denklemler",
+    "imalat-muhendisligi-diferansiyel-denklemler",
+    "insaat-diferansiyel-denklemler-1",
+    "jeofizik-muhendisligi-diferansiyel-denklemler",
+    "jeoloji-muhendisligi-diferansiyel-denklemler",
+    "kimya-muhendisligi-diferansiyel-denklemler",
+    "kontrol-ve-otomasyon-muhendisligi-diferansiyel-denklemler",
+    "maden-muhendisligi-diferansiyel-denklemler",
+    "makine-diferansiyel-denklemler",
+    "malzeme-bilimi-ve-muhendisligi-diferansiyel-denklemler",
+    "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-diferansiyel-denklemler",
+    "matematik-muhendisligi-diferansiyel-denklemler",
+    "mekatronik-muhendisligi-diferansiyel-denklemler",
+    "metalurji-ve-malzeme-muhendisligi-diferansiyel-denklemler",
+    "nanoteknoloji-muhendisligi-diferansiyel-denklemler",
+    "nukleer-enerji-muhendisligi-diferansiyel-denklemler",
+    "otomotiv-muhendisligi-diferansiyel-denklemler",
+    "petrol-ve-dogalgaz-muhendisligi-diferansiyel-denklemler",
+    "polimer-malzeme-muhendisligi-diferansiyel-denklemler",
+    "rayli-sistemler-muhendisligi-diferansiyel-denklemler",
+    "robotik-ve-otonom-sistemleri-muhendisligi-diferansiyel-denklemler",
+    "tekstil-muhendisligi-diferansiyel-denklemler",
+    "ucak-muhendisligi-diferansiyel-denklemler",
+    "uzay-muhendisligi-diferansiyel-denklemler",
+    "yapay-zeka-muhendisligi-diferansiyel-denklemler",
+    "yapay-zeka-ve-veri-muhendisligi-diferansiyel-denklemler",
+    "yazilim-muhendisligi-diferansiyel-denklemler"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Temel Kavramlar ve Sınıflandırma",
+      "altKonular": [
+        "Diferansiyel denklem, mertebe ve derece",
+        "Adi ve kısmi, doğrusal ve doğrusal olmayan denklemler",
+        "Çözüm kavramı: genel, özel ve tekil çözüm",
+        "Başlangıç değer problemi",
+        "Eğri ailesinden diferansiyel denklem elde etme"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir denklemin mertebe, derece ve doğrusallığını belirleyebilmek",
+        "Verilen fonksiyonun çözüm olduğunu doğrulayabilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Değişkenlerine Ayrılabilir Denklemler",
+      "altKonular": [
+        "Ayrılabilir denklem biçimi",
+        "Çözüm yöntemi ve integral alma",
+        "Başlangıç koşulu ile özel çözüm",
+        "Kayıp çözümler",
+        "ay + b biçimine indirgenebilen denklemler"
+      ],
+      "ogrenmeHedefleri": [
+        "Ayrılabilir denklemleri çözebilmek",
+        "Başlangıç değer problemlerini çözebilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Homojen Denklemler",
+      "altKonular": [
+        "Homojen fonksiyon ve derece",
+        "y = vx dönüşümü",
+        "Homojene indirgenebilen denklemler",
+        "Doğrusal kesirli denklemler",
+        "Uygulamalı örnekler"
+      ],
+      "ogrenmeHedefleri": [
+        "Homojen denklemi tanıyıp dönüşümle çözebilmek",
+        "İndirgenebilen denklemleri homojene çevirebilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Tam Diferansiyel Denklemler ve İntegrasyon Çarpanı",
+      "altKonular": [
+        "Tamlık koşulu",
+        "Potansiyel fonksiyonun bulunması",
+        "İntegrasyon çarpanı μ(x) ve μ(y)",
+        "Özel biçimli integrasyon çarpanları",
+        "Uygulamalar"
+      ],
+      "ogrenmeHedefleri": [
+        "Tamlık koşulunu kontrol edip tam denklemleri çözebilmek",
+        "İntegrasyon çarpanı bulabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Birinci Mertebeden Doğrusal Denklemler",
+      "altKonular": [
+        "Standart biçim y' + P(x)y = Q(x)",
+        "İntegrasyon çarpanı e^∫P dx",
+        "Genel ve özel çözüm",
+        "Süreksiz katsayılı örnekler",
+        "Çözümün varlık ve tekliği"
+      ],
+      "ogrenmeHedefleri": [
+        "Doğrusal denklemi standart biçime getirip çözebilmek",
+        "Varlık-teklik teoremini yorumlayabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Bernoulli ve Riccati Denklemleri",
+      "altKonular": [
+        "Bernoulli denklemi ve v = y^(1−n) dönüşümü",
+        "Riccati denklemi ve özel çözümle indirgeme",
+        "Clairaut denklemi",
+        "Tekil çözümler",
+        "Karma örnekler"
+      ],
+      "ogrenmeHedefleri": [
+        "Bernoulli denklemini doğrusala indirgeyebilmek",
+        "Bir özel çözümü bilinen Riccati denklemini çözebilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Birinci Mertebe Denklemlerin Uygulamaları",
+      "altKonular": [
+        "Nüfus artışı ve radyoaktif bozunma",
+        "Newton soğuma yasası",
+        "Karışım (tank) problemleri",
+        "RL ve RC devreleri",
+        "Dik yörüngeler"
+      ],
+      "ogrenmeHedefleri": [
+        "Fiziksel problemleri birinci mertebe denklemle modelleyebilmek",
+        "Modelin çözümünü yorumlayabilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Yüksek Mertebeden Doğrusal Denklemler: Temel Teori",
+      "altKonular": [
+        "n. mertebe doğrusal denklem",
+        "Süperpozisyon ilkesi",
+        "Doğrusal bağımsızlık ve Wronskiyen",
+        "Temel çözüm kümesi ve genel çözüm",
+        "Mertebe düşürme yöntemi"
+      ],
+      "ogrenmeHedefleri": [
+        "Wronskiyen ile doğrusal bağımsızlığı sınayabilmek",
+        "Mertebe düşürme ile ikinci çözümü bulabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Sabit Katsayılı Homojen Denklemler",
+      "altKonular": [
+        "Karakteristik denklem",
+        "Farklı gerçel kökler",
+        "Katlı kökler",
+        "Karmaşık kökler",
+        "Yüksek mertebeli denklemler ve Euler-Cauchy denklemi"
+      ],
+      "ogrenmeHedefleri": [
+        "Karakteristik denklemle genel çözümü yazabilmek",
+        "Euler-Cauchy denklemini çözebilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Belirsiz Katsayılar Yöntemi",
+      "altKonular": [
+        "Homojen olmayan denklem ve genel çözüm",
+        "Özel çözüm tahmini: polinom, üstel, trigonometrik",
+        "Rezonans durumu (kök çakışması)",
+        "Toplam biçimli sağ taraflar",
+        "Başlangıç değer problemleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Uygun özel çözüm biçimini seçebilmek",
+        "Homojen olmayan denklemi çözebilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Parametrelerin Değişimi Yöntemi",
+      "altKonular": [
+        "Yöntemin türetilmesi",
+        "Wronskiyen ile u1', u2' formülleri",
+        "Belirsiz katsayıların uygulanamadığı durumlar",
+        "Euler-Cauchy denklemine uygulama",
+        "Mekanik ve elektrik titreşimleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Parametrelerin değişimiyle özel çözüm bulabilmek",
+        "Yay-kütle ve RLC titreşimlerini yorumlayabilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Laplace Dönüşümü",
+      "altKonular": [
+        "Tanım ve varlık",
+        "Temel dönüşüm tablosu",
+        "Doğrusallık ve öteleme teoremleri",
+        "Türev ve integralin dönüşümü",
+        "Ters Laplace dönüşümü ve kısmi kesirler"
+      ],
+      "ogrenmeHedefleri": [
+        "Temel fonksiyonların Laplace dönüşümünü alabilmek",
+        "Kısmi kesirlerle ters dönüşüm bulabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Laplace Dönüşümü ile Başlangıç Değer Problemleri",
+      "altKonular": [
+        "Başlangıç değer problemlerinin çözümü",
+        "Birim basamak fonksiyonu ve ikinci öteleme",
+        "Dirac delta fonksiyonu",
+        "Konvolüsyon teoremi",
+        "Uygulamalar"
+      ],
+      "ogrenmeHedefleri": [
+        "Laplace ile BDP çözebilmek",
+        "Süreksiz ve darbe girişli problemleri çözebilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Doğrusal Diferansiyel Denklem Sistemleri",
+      "altKonular": [
+        "Sistemlere giriş ve yok etme yöntemi",
+        "Matris biçimi x' = Ax",
+        "Özdeğer-özvektör yöntemi",
+        "Karmaşık ve katlı özdeğerler",
+        "Final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Sabit katsayılı sistemleri özdeğerlerle çözebilmek",
+        "Laplace ile sistem çözebilmek"
+      ]
+    }
+  ]
+}
