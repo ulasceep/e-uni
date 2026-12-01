@@ -5,26 +5,26 @@
 ? coktan
 Soyut veri tipi (ADT) neyi tanımlar?
 - Verinin bellekteki adresini
-* Veriyi ve üzerinde yapılabilecek işlemleri, nasıl gerçekleştirildiğinden bağımsız olarak
 - Yalnızca bir C struct'ını
 - Programlama dilinin sözdizimini
+* Veriyi ve üzerinde yapılabilecek işlemleri, nasıl gerçekleştirildiğinden bağımsız olarak
 - Derleyicinin çalışma şeklini
 > ADT "ne" yapıldığını, veri yapısı "nasıl" yapıldığını belirler.
 
 ? coktan
 n elemanlı bir dizide i'nci elemana erişmenin karmaşıklığı nedir?
-* O(1)
 - O(log n)
 - O(n)
 - O(i)
 - O(n²)
+* O(1)
 > Adres = başlangıç + i · elemanBoyutu.
 
 ? coktan
 n elemanlı bir dizinin başına yeni eleman eklemenin karmaşıklığı nedir?
+* O(n)
 - O(1)
 - O(log n)
-* O(n)
 - O(n²)
 - O(n log n)
 > Tüm elemanlar bir sağa kaydırılmalıdır.
@@ -41,8 +41,8 @@ C'de dinamik olarak ayrılan belleği geri veren fonksiyon hangisidir?
 ? coktan
 malloc ile calloc arasındaki fark nedir?
 - malloc daha fazla bellek ayırır
-* calloc ayırdığı belleği sıfırlar, malloc sıfırlamaz
 - calloc yalnızca char için kullanılır
+* calloc ayırdığı belleği sıfırlar, malloc sıfırlamaz
 - malloc hata vermez
 - Fark yoktur
 > malloc'un ayırdığı bellek çöp değer içerir.
@@ -50,9 +50,9 @@ malloc ile calloc arasındaki fark nedir?
 ? coktan
 malloc bellek ayıramazsa ne döndürür?
 - 0 boyutlu dizi
-* NULL
 - -1
 - Program otomatik sonlanır
+* NULL
 - Rastgele adres
 > Dönüş değeri her zaman NULL'a karşı kontrol edilmelidir.
 
@@ -101,10 +101,10 @@ Bellek sızıntısı (memory leak) nedir? Bir örnek kod parçasıyla gösterip 
 ? coktan
 Kapasitesi 1'den başlayıp her dolduğunda iki katına çıkarılan dinamik diziye 1000 eleman eklenirse toplam kaç eleman kopyalaması yapılır?
 - 1000
-* 1023
 - 2000
 - 500500
 - 10
+* 1023
 > 1 + 2 + 4 + … + 512 = 1023.
 
 ? coktan
@@ -119,8 +119,8 @@ Dinamik dizide kapasiteyi her dolduğunda iki katına çıkarmanın sona ekleme 
 ? coktan
 Kapasite her dolduğunda yalnızca 10 artırılırsa (başlangıç 10), n ekleme için toplam kopyalama hangi mertebededir?
 - O(n)
-- O(n log n)
 * O(n²)
+- O(n log n)
 - O(log n)
 - O(1)
 > 10 + 20 + 30 + … ≈ n²/20 ⇒ O(n²).
@@ -128,8 +128,8 @@ Kapasite her dolduğunda yalnızca 10 artırılırsa (başlangıç 10), n ekleme
 ? coktan
 `int *p = calloc(3, sizeof(int));` sonrasında p[1] nedir?
 - Çöp değer
-* 0
 - 3
+* 0
 - NULL
 - 1
 > calloc belleği sıfırlar.
@@ -137,19 +137,19 @@ Kapasite her dolduğunda yalnızca 10 artırılırsa (başlangıç 10), n ekleme
 ? coktan
 Aşağıdaki realloc kullanımının riski nedir? `a = realloc(a, yeniBoyut);`
 - Hiçbir risk yoktur
-* realloc başarısız olursa NULL döner ve eski belleğin adresi kaybolur (sızıntı)
 - realloc veriyi her zaman siler
 - realloc yalnızca küçültme yapar
+* realloc başarısız olursa NULL döner ve eski belleğin adresi kaybolur (sızıntı)
 - Derleme hatası verir
 > Sonuç önce geçici bir işaretçiye alınıp kontrol edilmelidir.
 
 ? coktan
 Hangi işlem dizide O(1), bağlı listede O(n) maliyetlidir?
 - Başa ekleme
-* i'nci elemana erişim
 - Baştan silme
 - Sona ekleme (kuyruk işaretçisi varken)
 - Boş olup olmadığını kontrol
+* i'nci elemana erişim
 > Bağlı listede i'nci elemana ulaşmak için baştan gezmek gerekir.
 
 ? dy
@@ -203,8 +203,8 @@ int *f(void) {
     return a;
 }
 ```
-- Derlenmez
 * Yerel dizi fonksiyon bitince yok olur; dönen adres geçersizdir
+- Derlenmez
 - a[9] tanımsızdır
 - Döngü sınırı yanlıştır
 - Sorun yoktur
@@ -222,8 +222,8 @@ Kapasitesi 4 olan bir dinamik diziye 17 eleman ekleniyor (iki katına çıkarma)
 ? coktan
 Dinamik dizide eleman sayısı kapasitenin dörtte birine düştüğünde kapasiteyi yarıya indirmenin (yarıda değil) nedeni nedir?
 - Bellek hızını artırmak
-* Ekleme-silme sınırında art arda büyütme/küçültme salınımını (thrashing) önleyerek amortize O(1)'i korumak
 - Kopyalamayı tamamen önlemek
+* Ekleme-silme sınırında art arda büyütme/küçültme salınımını (thrashing) önleyerek amortize O(1)'i korumak
 - Dizinin sıralı kalmasını sağlamak
 - C standardı bunu gerektirir
 > Yarıda küçültülseydi tam sınırda ekle/sil art arda O(n) maliyet doğurabilirdi.
@@ -231,25 +231,25 @@ Dinamik dizide eleman sayısı kapasitenin dörtte birine düştüğünde kapasi
 ? coktan
 `int *p = malloc(5 * sizeof(int)); free(p); p[0] = 3;` için doğru ifade hangisidir?
 - p[0] = 3 güvenlidir
-* free edilmiş belleğe yazmak tanımsız davranıştır (use-after-free)
 - Derleme hatası olur
 - p otomatik NULL olduğu için çöker
+* free edilmiş belleğe yazmak tanımsız davranıştır (use-after-free)
 - Bellek yeniden ayrılır
 > free sonrası işaretçi kullanılmamalı, gerekirse NULL yapılmalıdır.
 
 ? coktan
 n elemanlı sıralı dizide ikili aramayla konum bulunup araya ekleme yapılırsa toplam karmaşıklık nedir?
 - O(log n)
-* O(n)
 - O(n log n)
 - O(1)
 - O(log² n)
+* O(n)
 > Arama O(log n) olsa da kaydırma O(n) sürer.
 
 ? coktan
 Bir 2B dizinin (int m[R][C]) m[i][j] elemanının adresi başlangıçtan kaç eleman sonradır?
-- j · R + i
 * i · C + j
+- j · R + i
 - i + j
 - i · R + j
 - (i + 1)(j + 1)

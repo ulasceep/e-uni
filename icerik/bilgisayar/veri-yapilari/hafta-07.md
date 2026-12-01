@@ -6,24 +6,24 @@
 T(n) = T(n − 1) + O(1) bağıntısının çözümü nedir?
 - O(1)
 - O(log n)
-* O(n)
 - O(n²)
+* O(n)
 - O(2ⁿ)
 > Açıldığında n tane sabit terim toplanır.
 
 ? coktan
 İkili aramanın yineleme bağıntısı hangisidir?
 - T(n) = 2T(n/2) + O(n)
-* T(n) = T(n/2) + O(1)
 - T(n) = T(n − 1) + O(1)
 - T(n) = 2T(n − 1) + O(1)
 - T(n) = T(n − 1) + O(n)
+* T(n) = T(n/2) + O(1)
 > Her adımda yarıya inilir ve sabit iş yapılır.
 
 ? coktan
 T(n) = 2T(n/2) + O(n) bağıntısının çözümü nedir?
-- O(n)
 * O(n log n)
+- O(n)
 - O(n²)
 - O(log n)
 - O(2ⁿ)
@@ -31,8 +31,8 @@ T(n) = 2T(n/2) + O(n) bağıntısının çözümü nedir?
 
 ? coktan
 Böl ve yönet yaklaşımının üç adımı hangileridir?
-* Böl, yönet (özyinelemeyle çöz), birleştir
 - Sırala, ara, yaz
+* Böl, yönet (özyinelemeyle çöz), birleştir
 - Oku, işle, yaz
 - Ekle, sil, güncelle
 - Böl, sırala, ara
@@ -42,17 +42,17 @@ Böl ve yönet yaklaşımının üç adımı hangileridir?
 Hanoi kulelerinin hamle sayısı için T(n) = 2T(n − 1) + 1 bağıntısının çözümü hangi mertebededir?
 - O(n)
 - O(n²)
-- O(n log n)
 * O(2ⁿ)
+- O(n log n)
 - O(log n)
 > T(n) = 2ⁿ − 1.
 
 ? coktan
 Derinliği d olan özyinelemeli bir fonksiyonun çağrı yığınında kullandığı ek bellek hangi mertebededir?
 - O(1)
-* O(d)
 - O(d²)
 - O(log d)
+* O(d)
 - O(2ᵈ)
 > Her seviye bir çerçeve kaplar.
 
@@ -102,15 +102,15 @@ Fibonacci'nin basit özyinelemeli sürümünde fib(6) için kaç çağrı yapıl
 T(n) = 2T(n/2) + n, T(1) = 1 için T(16) kaçtır?
 - 32
 - 64
-* 80
 - 96
 - 256
+* 80
 > n log₂n + n = 16 · 4 + 16 = 80.
 
 ? coktan
 {1, 3, 5, …, 31} (16 eleman) dizisinde özyinelemeli ikili aramayla 25 aranırsa fonksiyon toplam kaç kez çağrılır (mid = (lo + hi) / 2)?
-- 3
 * 4
+- 3
 - 5
 - 2
 - 16
@@ -119,8 +119,8 @@ T(n) = 2T(n/2) + n, T(1) = 1 için T(16) kaçtır?
 ? coktan
 Hızlı üs (h = us(b, e/2); tekse h·h·b, çiftse h·h) ile 2¹³ hesaplanırken kaç çağrı yapılır?
 - 13
-- 14
 * 5
+- 14
 - 4
 - 7
 > e: 13, 6, 3, 1, 0.
@@ -128,8 +128,8 @@ Hızlı üs (h = us(b, e/2); tekse h·h·b, çiftse h·h) ile 2¹³ hesaplanırk
 ? coktan
 Hızlı üs fonksiyonu `return us(b, e/2) * us(b, e/2);` (değeri saklamadan) yazılırsa karmaşıklık ne olur?
 - O(log e)
-* O(e)
 - O(e²)
+* O(e)
 - O(1)
 - O(2^e)
 > T(e) = 2T(e/2) + O(1) ⇒ O(e); hızlı üsün kazancı kaybolur.
@@ -138,8 +138,8 @@ Hızlı üs fonksiyonu `return us(b, e/2) * us(b, e/2);` (değeri saklamadan) ya
 Ana teoreme göre T(n) = 4T(n/2) + n bağıntısının çözümü nedir?
 - Θ(n)
 - Θ(n log n)
-* Θ(n²)
 - Θ(n³)
+* Θ(n²)
 - Θ(log n)
 > a = 4, b = 2, d = 1; log₂4 = 2 > 1 ⇒ Θ(n²).
 
@@ -147,9 +147,9 @@ Ana teoreme göre T(n) = 4T(n/2) + n bağıntısının çözümü nedir?
 1 veya 2 basamak atlayarak 5 basamaklı merdiven kaç farklı yolla çıkılabilir?
 - 5
 - 6
-* 8
 - 10
 - 13
+* 8
 > yol(n) = yol(n − 1) + yol(n − 2), yol(0) = yol(1) = 1 ⇒ 1, 1, 2, 3, 5, 8.
 
 ? dy
@@ -191,9 +191,9 @@ ebob fonksiyonunun özyinelemeli (kuyruk özyinelemeli) sürümünü yazıp dön
 
 ? coktan
 T(n) = T(n − 1) + n, T(1) = 1 için T(10) kaçtır?
+* 55
 - 10
 - 45
-* 55
 - 100
 - 1023
 > 1 + 2 + … + 10 = 55.
@@ -219,25 +219,25 @@ Ana teoreme göre T(n) = 8T(n/2) + n² bağıntısının çözümü nedir?
 ? coktan
 Strassen matris çarpımı T(n) = 7T(n/2) + Θ(n²) bağıntısına sahiptir. Çözümü nedir?
 - Θ(n³)
-* Θ(n^log₂7) ≈ Θ(n^2,81)
 - Θ(n² log n)
 - Θ(n²)
+* Θ(n^log₂7) ≈ Θ(n^2,81)
 - Θ(7ⁿ)
 > log₂7 ≈ 2,81 > 2.
 
 ? coktan
 10 basamaklı merdiven 1 veya 2 basamak atlanarak kaç yolla çıkılır?
 - 55
-* 89
 - 144
 - 34
 - 100
+* 89
 > Fibonacci dizisinin 11. terimi (yol(0) = yol(1) = 1).
 
 ? coktan
 Bir bağlı listeyi özyinelemeyle gezen fonksiyon 1 000 000 elemanlı listede çalıştırılırsa en olası sorun nedir?
-- Sonuç yanlış çıkar
 * Çağrı yığını taşar (stack overflow)
+- Sonuç yanlış çıkar
 - Bellek sızıntısı
 - Sonsuz döngü
 - Derleme hatası

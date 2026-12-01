@@ -4,8 +4,8 @@
 
 ? coktan
 Genişlik öncelikli arama (BFS) hangi yardımcı veri yapısını kullanır?
-* Kuyruk
 - Yığın
+* Kuyruk
 - Heap
 - Hash tablosu
 - İkili ağaç
@@ -14,8 +14,8 @@ Genişlik öncelikli arama (BFS) hangi yardımcı veri yapısını kullanır?
 ? coktan
 Derinlik öncelikli arama (DFS) tipik olarak hangi yapıyla gerçeklenir?
 - Kuyruk
-* Yığın (veya özyineleme)
 - Heap
+* Yığın (veya özyineleme)
 - Sıralı dizi
 - Hash tablosu
 > Son keşfedilen düğümden devam edilir (LIFO).
@@ -23,19 +23,19 @@ Derinlik öncelikli arama (DFS) tipik olarak hangi yapıyla gerçeklenir?
 ? coktan
 n düğümlü bir grafın komşuluk matrisi ne kadar bellek kullanır?
 - O(n)
-* O(n²)
 - O(n + m)
 - O(m)
+* O(n²)
 - O(log n)
 > n × n hücre.
 
 ? coktan
 Yönsüz bir grafta 7 kenar varsa düğümlerin dereceleri toplamı kaçtır?
 - 7
-* 14
 - 21
 - 49
 - 3,5
+* 14
 > Her kenar iki düğümün derecesine katkı yapar: 2m.
 
 ? coktan
@@ -101,8 +101,8 @@ BFS ve DFS'i kullandıkları yapı, ziyaret sırası ve tipik uygulamalar açıs
 ? coktan
 A–B, A–C, B–D, C–D, C–E, D–F, E–F grafında A'dan BFS ile (komşular alfabetik) F'nin A'ya uzaklığı kaçtır?
 - 2
-* 3
 - 4
+* 3
 - 1
 - 5
 > A → B → D → F veya A → C → E → F.
@@ -110,26 +110,26 @@ A–B, A–C, B–D, C–D, C–E, D–F, E–F grafında A'dan BFS ile (komşul
 ? coktan
 Aynı grafta A'dan özyinelemeli DFS (komşular alfabetik) sırası nedir?
 - A B C D E F
-* A B D C E F
 - A C E F D B
 - A B D F E C
+* A B D C E F
 - A C D B F E
 > A → B → D → C → E → F.
 
 ? coktan
 Komşuluk listesiyle temsil edilen bir grafta BFS'in karmaşıklığı nedir (n düğüm, m kenar)?
 - O(n²)
-* O(n + m)
 - O(n · m)
 - O(m log n)
 - O(n log n)
+* O(n + m)
 > Her düğüm ve kenar sabit sayıda kez işlenir.
 
 ? coktan
 10 düğümlü basit yönsüz bir grafta en fazla kaç kenar olabilir?
+* 45
 - 10
 - 90
-* 45
 - 100
 - 20
 > n(n − 1)/2 = 45.
@@ -137,17 +137,17 @@ Komşuluk listesiyle temsil edilen bir grafta BFS'in karmaşıklığı nedir (n 
 ? coktan
 DAG A → C, B → C, B → D, C → E, D → F, E → F için aşağıdakilerden hangisi geçerli bir topolojik sıra DEĞİLDİR?
 - A B C D E F
+* A C B D E F
 - B A D C E F
 - B D A C E F
-* A C B D E F
 - B A C E D F
 > C, B'den önce gelemez (B → C kenarı var).
 
 ? coktan
 Topolojik sıralama hangi graflarda tanımlıdır?
 - Tüm yönsüz graflarda
-* Yönlü döngüsüz graflarda (DAG)
 - Ağırlıklı graflarda
+* Yönlü döngüsüz graflarda (DAG)
 - Tam graflarda
 - Bağlantılı her grafta
 > Döngü varsa döngüdeki düğümler arasında tutarlı bir sıra kurulamaz.
@@ -192,9 +192,9 @@ Yönlü bir grafta döngü olup olmadığını DFS ile nasıl tespit edeceğiniz
 ? coktan
 Yönsüz bir grafın iki parçalı (bipartite) olup olmadığını kontrol etmek için hangi yöntem uygundur?
 - Topolojik sıralama
-* BFS ile düğümleri iki renge boyamak; aynı renkli komşu bulunursa iki parçalı değildir
 - Heap sort
 - Hash tablosu
+* BFS ile düğümleri iki renge boyamak; aynı renkli komşu bulunursa iki parçalı değildir
 - AVL dönmeleri
 > Tek uzunluklu döngü varsa iki parçalı değildir.
 
@@ -202,15 +202,15 @@ Yönsüz bir grafın iki parçalı (bipartite) olup olmadığını kontrol etmek
 n düğümlü bir grafta DFS özyinelemeli yapılırsa en kötü durumda ek bellek nedir?
 - O(1)
 - O(log n)
-* O(n)
 - O(n²)
 - O(m)
+* O(n)
 > Bir yol tüm düğümleri içerebilir; özyineleme derinliği n olur.
 
 ? coktan
 Komşuluk matrisiyle temsil edilen bir grafta BFS'in karmaşıklığı nedir?
-- O(n + m)
 * O(n²)
+- O(n + m)
 - O(m)
 - O(n log n)
 - O(n³)
@@ -227,9 +227,9 @@ Tam graf K₅'te (5 düğüm, her çift bağlı) kaç kenar vardır ve her düğ
 
 ? coktan
 Kahn algoritması uygulanırken hiçbir düğümün giriş derecesi 0 değilse ne sonucuna varılır?
-* Grafta döngü vardır
 - Graf boştur
 - Graf bağlantısızdır
+* Grafta döngü vardır
 - Topolojik sıra tektir
 - Graf yönsüzdür
 > Her DAG'da giriş derecesi 0 olan en az bir düğüm vardır.
@@ -237,9 +237,9 @@ Kahn algoritması uygulanırken hiçbir düğümün giriş derecesi 0 değilse n
 ? coktan
 Bir labirentte çıkışa giden EN KISA yolu bulmak için hangisi tercih edilir?
 - DFS
-* BFS
 - Topolojik sıralama
 - Rastgele yürüyüş
+* BFS
 - Heap sort
 > Her adımın maliyeti eşitse BFS en kısa yolu garanti eder; DFS herhangi bir yol bulur.
 

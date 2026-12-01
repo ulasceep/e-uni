@@ -4,26 +4,26 @@
 
 ? coktan
 Hash tablosunda ekleme ve aramanın ortalama karmaşıklığı nedir?
-* O(1)
 - O(log n)
 - O(n)
 - O(n log n)
+* O(1)
 - O(√n)
 > İyi bir hash fonksiyonu ve uygun yük faktörüyle sabit zamanlıdır.
 
 ? coktan
 h(k) = k mod 10 ile 43 anahtarı hangi indise yerleşir (çakışma yoksa)?
 - 4
-* 3
 - 43
 - 0
 - 1
+* 3
 > 43 mod 10 = 3.
 
 ? coktan
 İki farklı anahtarın aynı hash değerini almasına ne denir?
-- Taşma
 * Çakışma (collision)
+- Taşma
 - Kümelenme
 - Yeniden hash'leme
 - Dönme
@@ -31,8 +31,8 @@ h(k) = k mod 10 ile 43 anahtarı hangi indise yerleşir (çakışma yoksa)?
 
 ? coktan
 Her tablo hücresinde bir bağlı liste tutarak çakışmayı çözen yönteme ne denir?
-* Zincirleme (chaining)
 - Doğrusal yoklama
+* Zincirleme (chaining)
 - Karesel yoklama
 - Çift hash
 - Kova sıralaması
@@ -41,8 +41,8 @@ Her tablo hücresinde bir bağlı liste tutarak çakışmayı çözen yönteme n
 ? coktan
 Yük faktörü (α) nasıl tanımlanır?
 - m / n
-* n / m (eleman sayısı / tablo boyutu)
 - n · m
+* n / m (eleman sayısı / tablo boyutu)
 - n − m
 - log n / m
 > α büyüdükçe çakışmalar artar.
@@ -50,9 +50,9 @@ Yük faktörü (α) nasıl tanımlanır?
 ? coktan
 Hash tablosu boyutunun genellikle asal sayı seçilmesinin nedeni nedir?
 - Bellek tasarrufu
-* Anahtarların tabloya daha düzgün dağılmasını sağlamak
 - Hash fonksiyonunu hızlandırmak
 - Silmeyi kolaylaştırmak
+* Anahtarların tabloya daha düzgün dağılmasını sağlamak
 - Zorunlu bir standart olması
 > Örüntülü anahtarlar (ör. hep çift sayılar) asal modülde daha iyi dağılır.
 
@@ -101,25 +101,25 @@ Hash tablosunun dengeli BST'ye göre avantajlarını ve dezavantajlarını yazı
 ? coktan
 m = 10 tabloya 23, 43, 13, 27, 14, 9 karesel yoklamayla (h + i²) eklenirse 13 hangi indise yerleşir?
 - 5
-* 7
 - 4
 - 6
 - 8
+* 7
 > 13 → 3 dolu, 3 + 1 = 4 dolu, 3 + 4 = 7 boş.
 
 ? coktan
 m = 7 tabloya h(k) = k mod 7 ve doğrusal yoklamayla 50, 700, 76, 85, 92, 73, 101 eklenirse 92 hangi indise yerleşir?
+* 3
 - 1
 - 2
-* 3
 - 4
 - 5
 > 92 mod 7 = 1; 1 (50) ve 2 (85) dolu, 3 boş.
 
 ? coktan
 Doğrusal yoklamada dolu hücrelerin bitişik bloklar oluşturup yoklamaları uzatmasına ne denir?
-* Birincil kümelenme
 - İkincil kümelenme
+* Birincil kümelenme
 - Taşma
 - Yeniden boyutlandırma
 - Zincirleme
@@ -128,8 +128,8 @@ Doğrusal yoklamada dolu hücrelerin bitişik bloklar oluşturup yoklamaları uz
 ? coktan
 Açık adreslemede bir anahtar silinirken hücreyi doğrudan boş yapmanın sorunu nedir?
 - Bellek sızıntısı
-* Bu hücreden geçen yoklama zincirleri kopar; sonraki aramalar anahtarları bulamaz
 - Tablo küçülür
+* Bu hücreden geçen yoklama zincirleri kopar; sonraki aramalar anahtarları bulamaz
 - Hash fonksiyonu değişir
 - Sorun yoktur
 > Silinen hücre "silindi" olarak işaretlenmelidir.
@@ -137,9 +137,9 @@ Açık adreslemede bir anahtar silinirken hücreyi doğrudan boş yapmanın soru
 ? coktan
 Çift hash'te ikinci hash fonksiyonu h₂(k) için hangi koşul zorunludur?
 - h₂(k) = h₁(k) olmalıdır
-* h₂(k) hiçbir zaman 0 olmamalıdır
 - h₂(k) tablo boyutundan büyük olmalıdır
 - h₂(k) negatif olmalıdır
+* h₂(k) hiçbir zaman 0 olmamalıdır
 - Koşul yoktur
 > 0 olursa yoklama aynı hücrede döner durur.
 
@@ -147,9 +147,9 @@ Açık adreslemede bir anahtar silinirken hücreyi doğrudan boş yapmanın soru
 Tüm anahtarlar aynı indise düşerse zincirlemeli hash tablosunda aramanın karmaşıklığı nedir?
 - O(1)
 - O(log n)
-* O(n)
 - O(n²)
 - O(α)
+* O(n)
 > Tek bir uzun bağlı liste oluşur.
 
 ? dy
@@ -191,9 +191,9 @@ Açık adreslemede silme sorununu bir örnekle gösteriniz ve "silindi" (tombsto
 
 ? coktan
 m = 13, h₁(k) = k mod 13, h₂(k) = 7 − (k mod 7) olan çift hash tablosuna 18, 41, 22, 44 eklenirse 44 hangi indise yerleşir?
+* 10
 - 5
 - 6
-* 10
 - 9
 - 12
 > h₁(44) = 5 dolu (18); h₂(44) = 7 − 2 = 5; (5 + 5) mod 13 = 10 boş.
@@ -201,17 +201,17 @@ m = 13, h₁(k) = k mod 13, h₂(k) = 7 − (k mod 7) olan çift hash tablosuna 
 ? coktan
 Doğrusal yoklamalı tabloda yük faktörü 0,9 iken başarılı bir aramanın beklenen yoklama sayısı yaklaşık kaçtır (½(1 + 1/(1 − α)))?
 - 1,5
-- 2
 * 5,5
+- 2
 - 10
 - 50
 > ½(1 + 1/0,1) = 5,5.
 
 ? coktan
 Hash tablosunun boyutunu iki katına çıkararak yeniden boyutlandırmanın, ekleme başına amortize maliyeti nedir?
-* O(1)
 - O(log n)
 - O(n)
+* O(1)
 - O(n log n)
 - O(n²)
 > Tek bir yeniden boyutlandırma O(n) sürse de seyrek yapıldığı için ortalama sabittir.
@@ -219,26 +219,26 @@ Hash tablosunun boyutunu iki katına çıkararak yeniden boyutlandırmanın, ekl
 ? coktan
 m = 10 tabloda h(k) = k mod 10 ise ve tüm anahtarlar 10'un katlarıysa ne olur?
 - Anahtarlar düzgün dağılır
-* Tümü 0. indise düşer; performans O(n)'e iner
 - Tablo otomatik büyür
 - Hash fonksiyonu hata verir
+* Tümü 0. indise düşer; performans O(n)'e iner
 - Yalnızca çift indisler kullanılır
 > Bu, m'nin asal seçilmesinin önemini gösterir.
 
 ? coktan
 Karesel yoklamada m asal ve yük faktörü 0,5'ten küçükse ne garanti edilir?
 - Hiç çakışma olmayacağı
-* Yeni bir anahtar için mutlaka boş bir hücre bulunacağı
 - Tüm aramaların 1 yoklama süreceği
 - Tablonun sıralı kalacağı
 - İkincil kümelenmenin olmayacağı
+* Yeni bir anahtar için mutlaka boş bir hücre bulunacağı
 > İlk ⌈m/2⌉ yoklama farklı hücrelere düşer.
 
 ? coktan
 Bir dizide iki elemanın toplamı hedef değere eşit mi diye kontrol etmek için hash kümesi kullanmanın karmaşıklığı nedir?
+* O(n) ortalama
 - O(n²)
 - O(n log n)
-* O(n) ortalama
 - O(log n)
 - O(1)
 > Her eleman için (hedef − eleman) kümede aranır.

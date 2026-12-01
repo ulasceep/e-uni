@@ -14,34 +14,34 @@
 ? coktan
 Örnek ağacın (kök A; A'nın sol çocuğu B, sağ çocuğu C; B'nin çocukları D ve E; E'nin sol çocuğu G; C'nin sağ çocuğu F) yüksekliği (kenar sayısıyla) kaçtır?
 - 2
-* 3
 - 4
+* 3
 - 7
 - 1
 > En uzun yol A → B → E → G (3 kenar).
 
 ? coktan
 Örnek ağacın (kök A; A'nın sol çocuğu B, sağ çocuğu C; B'nin çocukları D ve E; E'nin sol çocuğu G; C'nin sağ çocuğu F) preorder gezinme sırası nedir?
-* A B D E G C F
 - D B G E A C F
 - D G E B F C A
 - A B C D E F G
+* A B D E G C F
 - A C F B E G D
 > Kök → sol → sağ.
 
 ? coktan
 İkili ağaçta bir düğümün en fazla kaç çocuğu olabilir?
 - 1
-* 2
 - 3
 - Sınırsız
 - log n
+* 2
 > Sol ve sağ çocuk.
 
 ? coktan
 n düğümlü bir ağaçta kaç kenar vardır?
-- n
 * n − 1
+- n
 - n + 1
 - 2n
 - n/2
@@ -101,8 +101,8 @@ Bir ikili ağaçtaki düğüm sayısını ve yaprak sayısını özyinelemeli ol
 ? coktan
 Preorder A B D E C F ve inorder D B E A C F verilen ikili ağacın postorder sırası nedir?
 - D B E F C A
-* D E B F C A
 - D E B C F A
+* D E B F C A
 - E D B F C A
 - A C F B E D
 > Kök A; sol alt ağaç B (D, E), sağ alt ağaç C (sağında F).
@@ -110,25 +110,25 @@ Preorder A B D E C F ve inorder D B E A C F verilen ikili ağacın postorder sı
 ? coktan
 Yüksekliği 4 olan bir ikili ağaçta en fazla kaç düğüm olabilir?
 - 15
-* 31
 - 16
 - 32
+* 31
 - 63
 > 2^(4+1) − 1 = 31.
 
 ? coktan
 Dolu bir ikili ağaçta 10 iç düğüm varsa kaç yaprak vardır?
 - 10
-* 11
 - 9
 - 20
 - 21
+* 11
 > Dolu ikili ağaçta yaprak = iç düğüm + 1.
 
 ? coktan
 Tam ikili ağacın 0'dan indisli dizi gösteriminde indis 4'teki düğümün sol çocuğu, sağ çocuğu ve ebeveyni hangi indislerdedir?
-- 8, 9, 2
 * 9, 10, 1
+- 8, 9, 2
 - 5, 6, 2
 - 9, 10, 2
 - 8, 10, 1
@@ -191,10 +191,10 @@ Tam ikili ağacın dizi gösterimini açıklayınız. [A, B, C, D, E, F] dizisiy
 
 ? coktan
 Postorder D E B F C A ve inorder D B E A C F verilen ağacın preorder sırası nedir?
-* A B D E C F
 - A C F B E D
 - D B E A C F
 - A B C D E F
+* A B D E C F
 - B D E A C F
 > Postorder'ın son elemanı köktür (A); inorder bölümlemesi aynı ağacı verir.
 
@@ -202,15 +202,15 @@ Postorder D E B F C A ve inorder D B E A C F verilen ağacın preorder sırası 
 n düğümlü bir ikili ağacın gezinmesinin özyinelemeli gerçeklemesinin en kötü durumdaki ek bellek kullanımı nedir?
 - O(1)
 - O(log n)
-* O(n)
 - O(n²)
 - O(n log n)
+* O(n)
 > Dejenere ağaçta özyineleme derinliği n'dir.
 
 ? coktan
 Tam ikili ağaçta n = 12 düğüm varsa yaprak sayısı kaçtır?
-- 5
 * 6
+- 5
 - 7
 - 4
 - 8
@@ -219,8 +219,8 @@ Tam ikili ağaçta n = 12 düğüm varsa yaprak sayısı kaçtır?
 ? coktan
 Bir ikili ağaçta iki düğümün en yakın ortak atasını (LCA) bulmanın genel ikili ağaçlardaki zaman karmaşıklığı nedir (ön işlem yok)?
 - O(1)
-- O(log n)
 * O(n)
+- O(log n)
 - O(n²)
 - O(n log n)
 > En kötü durumda tüm ağacın gezilmesi gerekir.
@@ -228,8 +228,8 @@ Bir ikili ağaçta iki düğümün en yakın ortak atasını (LCA) bulmanın gen
 ? coktan
 3 düğümlü kaç farklı ikili ağaç şekli vardır?
 - 3
-* 5
 - 6
+* 5
 - 8
 - 4
 > Catalan sayısı C₃ = 5.
@@ -237,9 +237,9 @@ Bir ikili ağaçta iki düğümün en yakın ortak atasını (LCA) bulmanın gen
 ? coktan
 Preorder gezinmeyi özyinelemesiz yapmak için hangi yapı kullanılır ve çocuklar hangi sırayla eklenir?
 - Kuyruk; önce sol
-* Yığın; önce sağ çocuk push edilir ki sol önce işlensin
 - Yığın; önce sol
 - Kuyruk; önce sağ
+* Yığın; önce sağ çocuk push edilir ki sol önce işlensin
 - Hash tablosu
 > Yığın LIFO olduğu için son eklenen (sol) önce çıkar.
 

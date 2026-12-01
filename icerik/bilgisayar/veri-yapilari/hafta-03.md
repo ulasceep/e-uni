@@ -13,9 +13,9 @@ Tek yönlü bağlı listede son düğümün sonraki alanı neyi gösterir?
 
 ? coktan
 Tek yönlü bağlı listenin başına eleman eklemenin karmaşıklığı nedir?
-* O(1)
 - O(log n)
 - O(n)
+* O(1)
 - O(n²)
 - O(n log n)
 > Yalnızca iki işaretçi güncellenir.
@@ -24,24 +24,24 @@ Tek yönlü bağlı listenin başına eleman eklemenin karmaşıklığı nedir?
 Tek yönlü bağlı listede i'nci elemana erişmenin karmaşıklığı nedir?
 - O(1)
 - O(log n)
-* O(n)
 - O(n²)
+* O(n)
 - O(i²)
 > Baştan başlayıp i düğüm gezilmelidir.
 
 ? coktan
 Boş bir bağlı liste nasıl anlaşılır?
 - bas->veri == 0
-* bas == NULL
 - bas->sonraki == NULL
 - uzunluk(bas) == 1
 - bas == 0xFFFF
+* bas == NULL
 > Hiç düğüm yoksa baş işaretçisi NULL'dır.
 
 ? coktan
 Boş bir listeye sırasıyla basaEkle(10), basaEkle(20), sonaEkle(30), basaEkle(40) uygulanırsa liste nasıl olur?
-- 10 20 30 40
 * 40 20 10 30
+- 10 20 30 40
 - 40 30 20 10
 - 20 10 40 30
 - 30 10 20 40
@@ -101,34 +101,34 @@ Listenin sonuna eleman ekleyen sonaEkle fonksiyonunu boş liste durumunu da ele 
 ? coktan
 `40 → 20 → 10 → 30` listesinden önce 20, sonra 40 silinirse liste nasıl olur?
 - 40 10 30
-* 10 30
 - 20 10 30
+* 10 30
 - 10 20 30
 - 30
 > 20 atlanır, sonra baş (40) silinir.
 
 ? coktan
 p düğümünden sonra yeni d düğümünü eklemenin doğru sırası hangisidir?
-* d->sonraki = p->sonraki; p->sonraki = d;
 - p->sonraki = d; d->sonraki = p->sonraki;
 - d->sonraki = p; p->sonraki = d;
 - p = d; d->sonraki = p;
+* d->sonraki = p->sonraki; p->sonraki = d;
 - d->sonraki = NULL; p->sonraki = d;
 > Ters sırada yazılırsa listenin geri kalanı kaybolur (d kendini gösterir).
 
 ? coktan
 Yavaş/hızlı işaretçi yöntemiyle 1 → 2 → 3 → 4 → 5 → 6 listesinde (hızlı iki adım; hızlı ve hızlı->sonraki NULL değilken) yavaş hangi düğümde durur?
 - 3
-* 4
 - 2
 - 5
 - 6
+* 4
 > Çift uzunlukta yöntem ikinci ortancayı verir.
 
 ? coktan
 Kuyruk (tail) işaretçisi tutulan tek yönlü listede son düğümü silmenin karmaşıklığı nedir?
-- O(1)
 * O(n)
+- O(1)
 - O(log n)
 - O(1), amortize
 - O(n²)
@@ -146,8 +146,8 @@ Tek yönlü listede silme fonksiyonu neden silinecek düğümün öncekini de ta
 ? coktan
 `10 → 30 → 50 → 60` listesi ters çevrilip yazdırılırsa çıktı nedir?
 - 10 30 50 60
-* 60 50 30 10
 - 60 10 30 50
+* 60 50 30 10
 - 30 10 60 50
 - 10 60 50 30
 > Bağlantıların yönü tersine çevrilir.
@@ -197,9 +197,9 @@ Bir bağlı listedeki çift değerlerin toplamını (a) döngüyle, (b) özyinel
 ? coktan
 Floyd'un döngü bulma algoritmasında yavaş bir, hızlı iki adım ilerler. Listede döngü varsa ne olur?
 - Hızlı işaretçi NULL'a ulaşır
-* İki işaretçi döngü içinde bir noktada karşılaşır
 - Yavaş işaretçi durur
 - Algoritma sonsuz döngüye girer
+* İki işaretçi döngü içinde bir noktada karşılaşır
 - Döngü tespit edilemez
 > Döngü yoksa hızlı NULL'a ulaşır; varsa sonunda yavaşı yakalar.
 
@@ -213,17 +213,17 @@ void f(Dugum *p) {
 }
 ```
 - 10 30 50
-* 50 30 10
 - 10
 - 50
 - 30 50 10
+* 50 30 10
 > Yazdırma özyinelemeli çağrıdan sonra yapıldığı için ters sırada çıkar.
 
 ? coktan
 64 bit bir sistemde `struct { int veri; struct Dugum *sonraki; }` düğümünün tipik boyutu nedir?
+* 16
 - 8
 - 12
-* 16
 - 4
 - 24
 > 4 (int) + 4 (hizalama dolgusu) + 8 (işaretçi).
@@ -239,9 +239,9 @@ void f(Dugum *p) {
 
 ? coktan
 Tek yönlü listede yalnızca silinecek düğümün işaretçisi verildiğinde (son düğüm değil) onu silmenin hilesi nedir?
-* Sonraki düğümün verisini bu düğüme kopyalayıp sonraki düğümü silmek
 - Baştan başlayıp öncekini bulmak (O(1))
 - Düğümü NULL yapmak
+* Sonraki düğümün verisini bu düğüme kopyalayıp sonraki düğümü silmek
 - free(p) çağırmak yeterli
 - Mümkün değildir
 > O(1)'dir ama son düğüm için çalışmaz.
@@ -249,9 +249,9 @@ Tek yönlü listede yalnızca silinecek düğümün işaretçisi verildiğinde (
 ? coktan
 Baş işaretçisi değer olarak alınıp fonksiyon içinde `bas = yeniDugum;` yapılırsa ne olur?
 - Çağırandaki liste güncellenir
-* Yalnızca yerel kopya değişir; çağırandaki baş işaretçisi değişmez
 - Derleme hatası
 - Bellek sızıntısı olmaz, liste silinir
+* Yalnızca yerel kopya değişir; çağırandaki baş işaretçisi değişmez
 - Program çöker
 > Baş değişecekse Dugum ** gönderilmeli veya yeni baş döndürülmelidir.
 

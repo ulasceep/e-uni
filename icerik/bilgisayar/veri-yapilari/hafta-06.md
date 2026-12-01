@@ -23,8 +23,8 @@ Boş bir kuyruğa enqueue 5, enqueue 3, dequeue, enqueue 7, enqueue 2, dequeue, 
 ? coktan
 Yazıcıya gönderilen belgelerin geliş sırasıyla yazdırılması için hangi yapı uygundur?
 - Yığın
-* Kuyruk
 - İkili arama ağacı
+* Kuyruk
 - Hash tablosu
 - Heap
 > İlk gelen ilk yazdırılır.
@@ -32,19 +32,19 @@ Yazıcıya gönderilen belgelerin geliş sırasıyla yazdırılması için hangi
 ? coktan
 Dairesel kuyrukta arka indisi nasıl ilerletilir (dizi boyutu N)?
 - arka = arka + 1
-* arka = (arka + 1) % N
 - arka = arka − 1
 - arka = N − arka
+* arka = (arka + 1) % N
 - arka = 0
 > Mod işlemi dizinin sonundan başa sarılmayı sağlar.
 
 ? coktan
 Kuyruğun her iki ucundan ekleme ve çıkarma yapılabilen türüne ne denir?
 - Öncelik kuyruğu
-* Deque (çift uçlu kuyruk)
 - Dairesel liste
 - Yığın
 - Ağaç
+* Deque (çift uçlu kuyruk)
 > Double-ended queue.
 
 ? coktan
@@ -110,34 +110,34 @@ N = 5 sayaçlı dairesel kuyruğa 10, 20, 30, 40 eklenip iki dequeue yapılıyor
 ? coktan
 Yukarıdaki kuyrukta (sayi = 5) bir enqueue daha yapılırsa ne olur?
 - Eleman 2. indise yazılır
-* Kuyruk dolu olduğu için eklenmez
 - En eski eleman silinir
+* Kuyruk dolu olduğu için eklenmez
 - Dizi büyür
 - arka −1 olur
 > sayi == N dolu koşuludur.
 
 ? coktan
 Bir hücre boş bırakılan dairesel kuyrukta (sayaçsız) "dolu" koşulu hangisidir (arka bir sonraki boş yeri gösterir)?
-* (arka + 1) % N == on
 - arka == on
 - arka == N − 1
 - on == 0
+* (arka + 1) % N == on
 - arka == −1
 > on == arka ise boştur; arkanın bir sonrası on ise doludur.
 
 ? coktan
 Bağlı liste kuyruğunda son eleman dequeue edilirken arka işaretçisi güncellenmezse ne olur?
 - Hiçbir şey
-* arka serbest bırakılmış düğümü gösterir; sonraki enqueue'da geçersiz belleğe yazılır
 - on otomatik NULL olmaz
 - Kuyruk iki kat büyür
 - Derleme hatası
+* arka serbest bırakılmış düğümü gösterir; sonraki enqueue'da geçersiz belleğe yazılır
 > Son eleman çıkınca hem on hem arka NULL olmalıdır.
 
 ? coktan
 A(5), B(2), C(4) süreçleri round-robin ile (quantum = 3) çalıştırılıyor. Hangi sırayla biterler?
-- A, B, C
 * B, A, C
+- A, B, C
 - B, C, A
 - C, B, A
 - A, C, B
@@ -145,8 +145,8 @@ A(5), B(2), C(4) süreçleri round-robin ile (quantum = 3) çalıştırılıyor.
 
 ? coktan
 İki yığınla kuyruk gerçeklendiğinde dequeue'nun amortize karmaşıklığı nedir?
-* O(1)
 - O(n)
+* O(1)
 - O(log n)
 - O(n²)
 - O(1), en kötü durumda da
@@ -192,8 +192,8 @@ Dairesel kuyrukta dolu/boş ayrımı için üç yöntemi karşılaştırınız: 
 ? coktan
 Bir hücre boş bırakılan N = 8'lik dairesel kuyrukta en fazla kaç eleman tutulabilir?
 - 8
-* 7
 - 6
+* 7
 - 9
 - 4
 > Dolu ile boşu ayırt etmek için bir hücre kullanılmaz.
@@ -201,25 +201,25 @@ Bir hücre boş bırakılan N = 8'lik dairesel kuyrukta en fazla kaç eleman tut
 ? coktan
 Sayaçlı dairesel kuyrukta on = 3, sayi = 4, N = 5 ise arka indisi kaçtır?
 - 7
-* 1
 - 2
 - 0
+* 1
 - 4
 > arka = (on + sayi − 1) % N = 6 % 5 = 1.
 
 ? coktan
 Kuyruktaki elemanları yalnızca bir yığın yardımıyla ters çevirmek için ne yapılır?
-* Tüm elemanlar dequeue edilip yığına push edilir, sonra yığından pop edilip kuyruğa enqueue edilir
 - Kuyruk iki kez dequeue edilir
 - Yığına gerek yoktur
 - Elemanlar önce sıralanır
 - Kuyruk dairesel yapılır
+* Tüm elemanlar dequeue edilip yığına push edilir, sonra yığından pop edilip kuyruğa enqueue edilir
 > Yığın sırayı tersine çevirir.
 
 ? coktan
 Bir kuyrukta k'inci elemana (önden) erişmenin karmaşıklığı nedir (yalnızca ADT işlemleri kullanılarak)?
-- O(1)
 * O(k)
+- O(1)
 - O(log k)
 - O(n²)
 - O(1), amortize
@@ -237,8 +237,8 @@ Python'da kuyruk için `list.pop(0)` yerine `collections.deque.popleft()` kullan
 ? coktan
 Üretici-tüketici probleminde (bir iş parçacığı veri üretir, diğeri tüketir) aradaki tampon için hangi yapı kullanılır?
 - Yığın
-* Sınırlı (dairesel) kuyruk
 - İkili ağaç
+* Sınırlı (dairesel) kuyruk
 - Hash tablosu
 - Sıralı dizi
 > Veriler üretildikleri sırayla tüketilir; tampon dolunca üretici bekler.

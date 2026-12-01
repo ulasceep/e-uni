@@ -4,17 +4,17 @@
 
 ? coktan
 İkili arama ağacında (BST) bir düğümün sol alt ağacındaki değerler için hangisi doğrudur?
-* Tümü düğümün değerinden küçüktür
 - Tümü düğümün değerinden büyüktür
 - Yalnızca sol çocuk küçüktür
 - Herhangi bir değer olabilir
 - Tümü eşittir
+* Tümü düğümün değerinden küçüktür
 > BST özelliği tüm alt ağaç için geçerlidir.
 
 ? coktan
 BST'nin hangi gezinmesi değerleri küçükten büyüğe sıralı verir?
-- Preorder
 * Inorder
+- Preorder
 - Postorder
 - Seviye sıralı
 - Hiçbiri
@@ -32,8 +32,8 @@ BST'de en küçük değer nerededir?
 ? coktan
 50, 30, 70, 20, 40, 60, 80 sırasıyla boş bir BST'ye eklenirse ağacın yüksekliği (kenar sayısı) kaçtır?
 - 1
-* 2
 - 3
+* 2
 - 6
 - 7
 > Mükemmel bir ağaç oluşur: kök 50, iki seviye altında yapraklar.
@@ -41,19 +41,19 @@ BST'de en küçük değer nerededir?
 ? coktan
 Dengeli bir BST'de arama işleminin karmaşıklığı nedir?
 - O(1)
-* O(log n)
 - O(n)
 - O(n log n)
+* O(log n)
 - O(n²)
 > Yükseklik ≈ log n olduğu için.
 
 ? coktan
 BST'ye yeni bir değer eklendiğinde bu değer ağaçta nereye yerleşir?
 - Her zaman köke
-* Arama yolunun sonunda yeni bir yaprak olarak
 - Her zaman en sola
 - Rastgele bir yere
 - Kökün yerine
+* Arama yolunun sonunda yeni bir yaprak olarak
 > Arama NULL'a ulaştığı yere eklenir.
 
 ? dy
@@ -95,8 +95,8 @@ BST'de silme işleminin üç durumunu açıklayınız ve her biri için ne yapı
 
 ? coktan
 50, 30, 70, 20, 40, 60, 80 BST'sinden önce 20, sonra 30, sonra 50 silinirse (iki çocuklu durumda inorder ardılı kullanılarak) son ağacın preorder sırası nedir?
-- 50 40 70 60 80
 * 60 40 70 80
+- 50 40 70 60 80
 - 40 60 70 80
 - 60 70 40 80
 - 70 40 60 80
@@ -124,18 +124,18 @@ BST'de silme işleminin üç durumunu açıklayınız ve her biri için ne yapı
 Dejenere (zincir hâline gelmiş) bir BST'de aramanın en kötü durum karmaşıklığı nedir?
 - O(1)
 - O(log n)
-* O(n)
 - O(n log n)
+* O(n)
 - O(√n)
 > Yükseklik n − 1'dir.
 
 ? coktan
 8, 3, 10, 1, 6, 14, 4, 7, 13 BST'sinde 4 ile 7'nin en yakın ortak atası (LCA) hangisidir?
 - 3
-* 6
 - 8
 - 4
 - 7
+* 6
 > 4 ve 7, 6'nın farklı alt ağaçlarındadır (6'nın sol çocuğu 4, sağ çocuğu 7).
 
 ? coktan
@@ -201,8 +201,8 @@ Ekleme sırasının BST yüksekliğine etkisini 1, 2, 3, 4, 5 ve 3, 1, 4, 2, 5 s
 ? coktan
 Aynı BST'de (8, 3, 10, 1, 6, 14, 4, 7, 13) 12'nin tabanı (12'den küçük veya eşit en büyük değer) nedir?
 - 8
-* 10
 - 13
+* 10
 - 14
 - 7
 > 10 ≤ 12 < 13.
@@ -210,26 +210,26 @@ Aynı BST'de (8, 3, 10, 1, 6, 14, 4, 7, 13) 12'nin tabanı (12'den küçük veya
 ? coktan
 3 farklı anahtarla kaç farklı BST oluşturulabilir?
 - 3
-* 5
 - 6
 - 8
+* 5
 - 1
 > Catalan sayısı C₃ = 5.
 
 ? coktan
 Postorder sırası 1 4 7 6 3 13 14 10 8 olan BST'nin kökü ve kökün sağ çocuğu nedir?
 - 1 ve 4
-* 8 ve 10
 - 8 ve 14
 - 10 ve 14
 - 3 ve 6
+* 8 ve 10
 > Postorder'ın son elemanı köktür; 8'den büyüklerin postorder'daki sonuncusu (10) sağ alt ağacın köküdür.
 
 ? coktan
 Bir BST'de n eleman sıralı biçimde (artan) eklenirse toplam ekleme maliyeti nedir?
+* O(n²)
 - O(n)
 - O(n log n)
-* O(n²)
 - O(log n)
 - O(1)
 > i'nci ekleme i − 1 karşılaştırma yapar: toplam ≈ n²/2.

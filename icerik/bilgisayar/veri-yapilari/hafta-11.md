@@ -23,8 +23,8 @@ Min-heap'te en küçük eleman nerededir?
 ? coktan
 0'dan indisli dizi gösteriminde indis i'deki düğümün sol çocuğu hangi indistedir?
 - 2i
-* 2i + 1
 - 2i + 2
+* 2i + 1
 - i + 1
 - (i − 1)/2
 > Sağ çocuk 2i + 2, ebeveyn ⌊(i − 1)/2⌋.
@@ -32,25 +32,25 @@ Min-heap'te en küçük eleman nerededir?
 ? coktan
 İkili heap'e eleman eklemenin karmaşıklığı nedir?
 - O(1)
-* O(log n)
 - O(n)
 - O(n log n)
+* O(log n)
 - O(√n)
 > En fazla ağacın yüksekliği kadar yukarı taşıma yapılır.
 
 ? coktan
 Min-heap'te en küçük elemana bakmanın (çıkarmadan) karmaşıklığı nedir?
-* O(1)
 - O(log n)
 - O(n)
 - O(n log n)
 - O(h)
+* O(1)
 > Kökteki elemandır: h[0].
 
 ? coktan
 Heap sort'un en kötü durum karmaşıklığı nedir?
-- O(n)
 * O(n log n)
+- O(n)
 - O(n²)
 - O(log n)
 - O(n²) ortalama, O(n log n) en iyi
@@ -110,34 +110,34 @@ Boş bir max-heap'e 5, 12, 3, 17, 8, 20, 1 sırasıyla eklenirse son dizi nedir?
 ? coktan
 [4, 10, 3, 5, 1] dizisinden build-heap ile max-heap oluşturulursa sonuç nedir?
 - [10, 4, 5, 3, 1]
-* [10, 5, 3, 4, 1]
 - [10, 5, 4, 3, 1]
+* [10, 5, 3, 4, 1]
 - [1, 3, 4, 5, 10]
 - [10, 4, 3, 5, 1]
 > Önce indis 1 (10, çocukları 5 ve 1: değişmez), sonra indis 0 (4 ↔ 10, sonra 4 ↔ 5).
 
 ? coktan
 n elemanlı bir diziden build-heap (aşağı taşımalarla) yöntemiyle heap oluşturmanın karmaşıklığı nedir?
-* O(n)
 - O(n log n)
 - O(log n)
 - O(n²)
+* O(n)
 - O(1)
 > Düğümlerin çoğu yapraklara yakın olduğundan toplam iş doğrusaldır.
 
 ? coktan
 Heap sort hakkında hangisi doğrudur?
 - Kararlıdır
-* Yerindedir (O(1) ek bellek) ve kararlı değildir
 - O(n) ek bellek gerektirir
 - En kötü durumda O(n²)'dir
 - Yalnızca tam sayılarla çalışır
+* Yerindedir (O(1) ek bellek) ve kararlı değildir
 > Takaslar eşit elemanların sırasını bozabilir.
 
 ? coktan
 [20, 12, 17, 5, 8, 3, 1] max-heap'inden en büyük eleman çıkarılırsa yeni dizi nedir?
-- [17, 12, 1, 5, 8, 3]
 * [17, 12, 3, 5, 8, 1]
+- [17, 12, 1, 5, 8, 3]
 - [12, 17, 3, 5, 8, 1]
 - [17, 8, 12, 5, 3, 1]
 - [1, 12, 17, 5, 8, 3]
@@ -145,8 +145,8 @@ Heap sort hakkında hangisi doğrudur?
 
 ? coktan
 Python'un heapq modülü varsayılan olarak hangi tür heap kullanır?
-* Min-heap
 - Max-heap
+* Min-heap
 - İkisi de
 - AVL
 - Fibonacci heap
@@ -197,43 +197,43 @@ Bir sayı akışında en büyük k elemanı (ör. k = 3) bulmak için min-heap'i
 ? coktan
 n = 10 elemanlı bir heap'in yüksekliği kaçtır?
 - 2
-* 3
 - 4
+* 3
 - 10
 - 5
 > ⌊log₂10⌋ = 3.
 
 ? coktan
 Min-heap'te herhangi bir anahtarın değeri azaltıldığında (decrease-key) hangi işlem uygulanır?
-* Yukarı taşıma
 - Aşağı taşıma
 - Build-heap
 - Dönme
+* Yukarı taşıma
 - Hiçbir işlem
 > Değer küçüldüğü için ebeveyninden küçük olabilir.
 
 ? coktan
 Heap'te rastgele bir elemanı (indisi bilinen) silmenin karmaşıklığı nedir?
 - O(1)
-* O(log n)
 - O(n)
 - O(n log n)
 - O(√n)
+* O(log n)
 > Son eleman o konuma taşınır ve gerekirse yukarı ya da aşağı taşıma yapılır.
 
 ? coktan
 Heap'te belirli bir değeri aramanın (indisi bilinmiyorsa) karmaşıklığı nedir?
+* O(n)
 - O(1)
 - O(log n)
-* O(n)
 - O(n log n)
 - O(h)
 > Heap arama için düzenlenmemiştir; tüm elemanlar taranabilir.
 
 ? coktan
 [2, 4, 3, 8, 5, 7] dizisi için doğru ifade hangisidir?
-* Bir min-heap'tir
 - Bir max-heap'tir
+* Bir min-heap'tir
 - Heap değildir
 - Sıralı olduğu için heap'tir
 - İkili arama ağacıdır
@@ -242,8 +242,8 @@ Heap'te belirli bir değeri aramanın (indisi bilinmiyorsa) karmaşıklığı ne
 ? coktan
 Bir veri akışının ortancasını (medyan) her yeni elemanda O(log n)'de güncellemek için hangi yapı kullanılır?
 - Tek bir min-heap
-* Bir max-heap (küçük yarı) ve bir min-heap (büyük yarı)
 - Sıralı dizi
+* Bir max-heap (küçük yarı) ve bir min-heap (büyük yarı)
 - Yığın
 - Hash tablosu
 > İki heap'in kökleri ortancayı verir; boyutlar dengeli tutulur.

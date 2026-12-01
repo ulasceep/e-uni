@@ -5,28 +5,28 @@
 ? coktan
 AVL ağacında her düğümün denge faktörü hangi değerleri alabilir?
 - Yalnızca 0
-* −1, 0, +1
 - −2 ile +2 arası
+* −1, 0, +1
 - Herhangi bir tam sayı
 - 0 ve 1
 > |DF| ≤ 1 AVL koşuludur.
 
 ? coktan
 Denge faktörü nasıl hesaplanır?
-* Sol alt ağacın yüksekliği − sağ alt ağacın yüksekliği
 - Sol düğüm sayısı − sağ düğüm sayısı
 - Düğümün derinliği − yüksekliği
 - Sol çocuk değeri − sağ çocuk değeri
+* Sol alt ağacın yüksekliği − sağ alt ağacın yüksekliği
 - Yaprak sayısı − iç düğüm sayısı
 > Yükseklik farkıdır (bazı kaynaklar sağ − sol kullanır; işaret yorumu değişir).
 
 ? coktan
 AVL ağacında arama, ekleme ve silmenin en kötü durum karmaşıklığı nedir?
 - O(1)
-* O(log n)
 - O(n)
 - O(n log n)
 - O(√n)
+* O(log n)
 > Yükseklik her zaman O(log n)'dir.
 
 ? coktan
@@ -40,8 +40,8 @@ Boş bir AVL ağacına 30, 20, 10 sırasıyla eklenirse hangi dönme yapılır?
 
 ? coktan
 Bir dönme işleminin karmaşıklığı nedir?
-* O(1)
 - O(log n)
+* O(1)
 - O(n)
 - O(h)
 - O(n log n)
@@ -50,8 +50,8 @@ Bir dönme işleminin karmaşıklığı nedir?
 ? coktan
 Boş bir AVL ağacına 10, 20, 30 eklendikten sonra kök hangisidir?
 - 10
-* 20
 - 30
+* 20
 - Ağaç zincir olarak kalır
 - Belirsiz
 > RR durumu sola dönmeyle düzeltilir; ortanca değer köke çıkar.
@@ -101,9 +101,9 @@ Düz BST ile AVL ağacını arama, ekleme ve silme karmaşıklıkları ile yer k
 ? coktan
 Boş bir AVL ağacına 10, 20, 30, 40, 50, 25 sırasıyla eklenirse son ağacın kökü nedir?
 - 20
-* 30
 - 40
 - 25
+* 30
 - 10
 > Son eklemede 20'de RL dönmesi yapılır ve 30 köke çıkar.
 
@@ -111,15 +111,15 @@ Boş bir AVL ağacına 10, 20, 30, 40, 50, 25 sırasıyla eklenirse son ağacın
 Aynı sırayla (10, 20, 30, 40, 50, 25) ekleme sırasında toplam kaç dengeleme (tekli veya çiftli) yapılır?
 - 1
 - 2
-* 3
 - 4
 - 6
+* 3
 > 30 eklenince RR (10), 50 eklenince RR (30), 25 eklenince RL (20).
 
 ? coktan
 Boş bir AVL ağacına 20, 4, 26, 3, 9, 15 eklenirse son eklemede hangi durum oluşur ve yeni kök ne olur?
-- LL, kök 4
 * LR, kök 9
+- LL, kök 4
 - RL, kök 15
 - RR, kök 26
 - Dönme yok, kök 20
@@ -136,9 +136,9 @@ Yüksekliği 3 olan bir AVL ağacında en az kaç düğüm bulunur?
 
 ? coktan
 AVL ağacına bir eklemeden sonra en fazla kaç dengeleme işlemi (tekli veya çiftli dönme) gerekir?
-* 1
 - 2
 - log n
+* 1
 - n
 - Sınırsız
 > Dengeleme, alt ağacın yüksekliğini eklemeden önceki hâline döndürür; üst atalar etkilenmez.
@@ -147,8 +147,8 @@ AVL ağacına bir eklemeden sonra en fazla kaç dengeleme işlemi (tekli veya ç
 1, 2, 3, 4, 5, 6, 7 sırayla boş bir AVL ağacına eklenirse kök ve yükseklik nedir?
 - 1 ve 6
 - 4 ve 3
-* 4 ve 2
 - 3 ve 2
+* 4 ve 2
 - 7 ve 2
 > Mükemmel bir ağaç oluşur: kök 4; 2 (1, 3); 6 (5, 7).
 
@@ -192,17 +192,17 @@ AVL ekleme fonksiyonunu dört durumu kontrol edecek şekilde C ile yazınız (sa
 ? coktan
 Yüksekliği 5 olan bir AVL ağacındaki en az düğüm sayısı kaçtır?
 - 12
-* 20
 - 31
 - 33
 - 16
+* 20
 > 1, 2, 4, 7, 12, 20.
 
 ? coktan
 1 000 000 düğümlü bir AVL ağacının yüksekliği en fazla yaklaşık kaçtır?
+* 28
 - 10
 - 20
-* 28
 - 1000
 - 500 000
 > h < 1,44 log₂(n + 2) ≈ 28,7.
@@ -219,8 +219,8 @@ Sağa dönmede (z'nin sol çocuğu y) y'nin sağ alt ağacı (T3) nereye taşın
 ? coktan
 Kırmızı-siyah ağaçların AVL ağaçlarına göre tipik avantajı nedir?
 - Daha kısa ağaç
-* Ekleme/silmede daha az dönme gerektirmesi
 - Daha hızlı arama
+* Ekleme/silmede daha az dönme gerektirmesi
 - Sıralı gezinme yapabilmesi
 - Daha az bellek kullanmaması
 > Daha gevşek denge, güncellemeleri ucuzlatır; AVL ise aramada biraz daha hızlıdır.
@@ -228,19 +228,19 @@ Kırmızı-siyah ağaçların AVL ağaçlarına göre tipik avantajı nedir?
 ? coktan
 Boş bir AVL ağacına 50, 40, 30, 20, 10 eklenirse son ağacın preorder sırası nedir?
 - 50 40 30 20 10
-* 40 20 10 30 50
 - 30 20 10 40 50
 - 40 30 20 10 50
+* 40 20 10 30 50
 - 20 10 40 30 50
 > 30 eklenince 50'de LL; 10 eklenince 30'da LL.
 
 ? coktan
 Veritabanı indekslerinde AVL yerine genellikle B+ ağacı kullanılmasının temel nedeni nedir?
 - B+ ağacı daha basittir
-* Düğüm başına çok anahtar tutarak disk erişim sayısını (ağaç yüksekliğini) çok küçük tutar
 - AVL silme desteklemez
 - B+ ağacı sıralı değildir
 - AVL'de arama O(n)'dir
+* Düğüm başına çok anahtar tutarak disk erişim sayısını (ağaç yüksekliğini) çok küçük tutar
 > Disk erişimi bellek erişiminden çok pahalıdır; düşük yükseklik kritik önemdedir.
 
 ? dy

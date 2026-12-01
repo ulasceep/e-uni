@@ -6,15 +6,15 @@
 Çift yönlü bağlı listede bir düğüm kaç işaretçi alanı içerir?
 - 0
 - 1
-* 2
 - 3
 - Değişken
+* 2
 > önceki ve sonraki işaretçileri.
 
 ? coktan
 Dairesel bağlı listede son düğümün sonraki alanı neyi gösterir?
-- NULL
 * İlk düğümü
+- NULL
 - Kendisini
 - Önceki düğümü
 - Rastgele adresi
@@ -31,9 +31,9 @@ Dairesel bağlı listede son düğümün sonraki alanı neyi gösterir?
 
 ? coktan
 Çift yönlü listede ilk düğümün onceki alanının değeri nedir (dairesel değilse)?
-* NULL
 - Son düğüm
 - Kendisi
+* NULL
 - İkinci düğüm
 - 0 değerli düğüm
 > Listenin başından önce düğüm yoktur.
@@ -41,9 +41,9 @@ Dairesel bağlı listede son düğümün sonraki alanı neyi gösterir?
 ? coktan
 Dairesel listede `while (p != NULL) p = p->sonraki;` döngüsü ne olur?
 - Bir tur atıp durur
-* Sonsuz döngüye girer
 - Hiç çalışmaz
 - Derleme hatası verir
+* Sonsuz döngüye girer
 - Son düğümde durur
 > Dairesel listede NULL yoktur.
 
@@ -51,9 +51,9 @@ Dairesel listede `while (p != NULL) p = p->sonraki;` döngüsü ne olur?
 İşletim sisteminde süreçlere sırayla zaman dilimi verilmesi (round-robin) için en uygun yapı hangisidir?
 - Yığın
 - İkili arama ağacı
-* Dairesel liste (veya dairesel kuyruk)
 - Hash tablosu
 - Sıralı dizi
+* Dairesel liste (veya dairesel kuyruk)
 > Son süreçten sonra başa dönülür.
 
 ? dy
@@ -100,17 +100,17 @@ Nöbetçi (kukla) düğüm nedir? Çift yönlü dairesel listede boş listenin n
 
 ? coktan
 10 ⇄ 20 ⇄ 30 çift yönlü listesinden 20 silinirse hangi işaretçiler güncellenmelidir?
+* 10'un sonrakisi ve 30'un öncekisi
 - Yalnızca 10'un sonrakisi
 - Yalnızca 30'un öncekisi
-* 10'un sonrakisi ve 30'un öncekisi
 - Baş işaretçisi
 - Hiçbiri
 > Her iki komşunun bağlantıları birbirine yönlendirilir.
 
 ? coktan
 Çift yönlü listede, işaretçisi verilen bir düğümü silmenin karmaşıklığı nedir?
-* O(1)
 - O(log n)
+* O(1)
 - O(n)
 - O(n²)
 - Silme yapılamaz
@@ -136,17 +136,17 @@ n = 7, k = 3 Josephus probleminde kazanan kimdir?
 
 ? coktan
 Son işaretçisi tutulan tek yönlü dairesel listede başa ekleme nasıl yapılır?
-* d->sonraki = son->sonraki; son->sonraki = d; (son değişmez)
 - d->sonraki = NULL; son = d;
 - son->sonraki = NULL;
 - bas = d; (son'a dokunulmaz, bağlantı yok)
 - Başa ekleme yapılamaz
+* d->sonraki = son->sonraki; son->sonraki = d; (son değişmez)
 > Yeni düğüm son ile eski baş arasına girer; son aynı kalır.
 
 ? coktan
 Yukarıdaki başa eklemeye ek olarak `son = d;` yapılırsa ne elde edilir?
-- Baştan silme
 * Sona ekleme
+- Baştan silme
 - Listeyi ters çevirme
 - Listeyi boşaltma
 - Hata
@@ -197,8 +197,8 @@ Son işaretçisi tutulan tek yönlü dairesel listede başa ekleme ve sona eklem
 ? coktan
 n = 10, k = 2 Josephus probleminde kazanan kimdir?
 - 1
-- 3
 * 5
+- 3
 - 9
 - 7
 > k = 2 için n = 2ᵐ + l ⇒ 2l + 1; 10 = 8 + 2 ⇒ 5.
@@ -206,8 +206,8 @@ n = 10, k = 2 Josephus probleminde kazanan kimdir?
 ? coktan
 Çift yönlü listede ekleme sırasında `p->sonraki->onceki = d;` satırı unutulursa ne olur?
 - Hiçbir sorun olmaz
-* İleri gezinme doğru çalışır ama geri gezinmede yeni düğüm atlanır
 - İleri gezinmede sonsuz döngü olur
+* İleri gezinme doğru çalışır ama geri gezinmede yeni düğüm atlanır
 - Liste boşalır
 - Derleme hatası
 > Geri yöndeki bağlantı eski düğümü göstermeye devam eder.
@@ -216,24 +216,24 @@ n = 10, k = 2 Josephus probleminde kazanan kimdir?
 64 bit bir sistemde int veri ve iki işaretçi içeren çift yönlü düğümün tipik boyutu nedir?
 - 12
 - 16
-* 24
 - 20
+* 24
 - 32
 > 4 (int) + 4 (dolgu) + 8 + 8.
 
 ? coktan
 XOR bağlı liste fikri neyi amaçlar?
 - Listeyi şifrelemeyi
-* Önceki ve sonraki adreslerin XOR'unu tek alanda tutarak çift yönlü gezmeyi tek işaretçi alanıyla sağlamayı
 - Silmeyi O(log n) yapmayı
 - Bellekte ardışıklık sağlamayı
 - Dairesel listeyi önlemeyi
+* Önceki ve sonraki adreslerin XOR'unu tek alanda tutarak çift yönlü gezmeyi tek işaretçi alanıyla sağlamayı
 > Bellek kazandırır ama kodu karmaşıklaştırır ve çöp toplayıcılı dillerde uygulanamaz.
 
 ? coktan
 Nöbetçi düğümlü çift yönlü dairesel bir listede liste boş olduğunda `nobetci->sonraki` neyi gösterir?
-- NULL
 * Nöbetçinin kendisini
+- NULL
 - Son elemanı
 - İlk elemanı
 - Tanımsızdır
@@ -242,8 +242,8 @@ Nöbetçi düğümlü çift yönlü dairesel bir listede liste boş olduğunda `
 ? coktan
 Bir müzik çalarda "önceki şarkı", "sonraki şarkı" ve "listeyi tekrarla" özellikleri için en uygun yapı hangisidir?
 - Tek yönlü liste
-- Yığın
 * Çift yönlü dairesel liste
+- Yığın
 - İkili ağaç
 - Hash tablosu
 > Her iki yönde gezinme ve sondan başa dönme gerekir.

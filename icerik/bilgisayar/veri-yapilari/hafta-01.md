@@ -4,8 +4,8 @@
 
 ? coktan
 T(n) = 3n² + 5n + 7 fonksiyonunun Big-O karmaşıklığı nedir?
-- O(n)
 * O(n²)
+- O(n)
 - O(3n²)
 - O(n³)
 - O(1)
@@ -13,8 +13,8 @@ T(n) = 3n² + 5n + 7 fonksiyonunun Big-O karmaşıklığı nedir?
 
 ? coktan
 n elemanlı bir dizide `a[i]` elemanına indisle erişmenin karmaşıklığı nedir?
-* O(1)
 - O(log n)
+* O(1)
 - O(n)
 - O(n²)
 - O(i)
@@ -23,8 +23,8 @@ n elemanlı bir dizide `a[i]` elemanına indisle erişmenin karmaşıklığı ne
 ? coktan
 Sıralı bir dizide ikili aramanın en kötü durum karmaşıklığı nedir?
 - O(1)
-* O(log n)
 - O(n)
+* O(log n)
 - O(n log n)
 - O(n²)
 > Her adımda arama aralığı yarıya iner.
@@ -33,8 +33,8 @@ Sıralı bir dizide ikili aramanın en kötü durum karmaşıklığı nedir?
 Aşağıdaki karmaşıklıklardan hangisi en hızlı büyür?
 - O(n²)
 - O(n log n)
-* O(2ⁿ)
 - O(n³)
+* O(2ⁿ)
 - O(n)
 > Üstel fonksiyon her polinomdan hızlı büyür.
 
@@ -42,16 +42,16 @@ Aşağıdaki karmaşıklıklardan hangisi en hızlı büyür?
 Sıralanmamış n elemanlı dizide doğrusal aramanın en kötü durum karmaşıklığı nedir?
 - O(1)
 - O(log n)
-* O(n)
 - O(n²)
 - O(n/2)
+* O(n)
 > Aranan eleman sonda veya yoksa n karşılaştırma yapılır.
 
 ? coktan
 İç içe iki döngü `for (i = 0; i < n; i++) for (j = 0; j < n; j++) x++;` için karmaşıklık nedir?
+* O(n²)
 - O(n)
 - O(2n)
-* O(n²)
 - O(log n)
 - O(n log n)
 > Gövde n · n kez çalışır.
@@ -116,18 +116,18 @@ Big-O, Big-Omega ve Big-Theta gösterimlerinin anlamlarını açıklayınız. T(
 ? coktan
 `for (i = 0; i < n; i++) for (j = 0; j < i; j++) x++;` için x++ tam olarak kaç kez çalışır?
 - n²
-* n(n − 1)/2
 - n(n + 1)/2
+* n(n − 1)/2
 - n log n
 - 2n
 > 0 + 1 + … + (n − 1) = n(n − 1)/2 ⇒ O(n²).
 
 ? coktan
 `for (i = 0; i < n; i++) for (j = 0; j < 10; j++) x++;` için karmaşıklık nedir?
-* O(n)
 - O(n²)
 - O(10n²)
 - O(log n)
+* O(n)
 - O(1)
 > İç döngü sabit (10) tur; toplam 10n ⇒ O(n).
 
@@ -135,15 +135,15 @@ Big-O, Big-Omega ve Big-Theta gösterimlerinin anlamlarını açıklayınız. T(
 `for (i = 0; i < n; i++) for (j = 1; j < n; j *= 2) x++;` için karmaşıklık nedir?
 - O(n)
 - O(n²)
-* O(n log n)
 - O(log² n)
 - O(log n)
+* O(n log n)
 > Dış döngü n, iç döngü log n tur.
 
 ? coktan
 Arka arkaya gelen bir O(n) döngüsü ile bir O(n²) iç içe döngü içeren programın toplam karmaşıklığı nedir?
-- O(n³)
 * O(n²)
+- O(n³)
 - O(n)
 - O(n + 1)
 - O(2n²)
@@ -152,8 +152,8 @@ Arka arkaya gelen bir O(n) döngüsü ile bir O(n²) iç içe döngü içeren pr
 ? coktan
 log₂n ile log₁₀n karmaşıklıkları için doğru ifade hangisidir?
 - log₂n daha yavaş büyür
-- log₁₀n daha karmaşıktır
 * İkisi de O(log n)'dir; yalnızca sabit çarpanla farklıdırlar
+- log₁₀n daha karmaşıktır
 - Karşılaştırılamaz
 - log₂n = O(n)
 > log₂n = log₁₀n / log₁₀2.
@@ -229,8 +229,8 @@ for (i = n; i > 0; i /= 2)
         x++;
 ```
 - O(n log n)
-* O(n)
 - O(log n)
+* O(n)
 - O(n²)
 - O(log² n)
 > n + n/2 + n/4 + … ≤ 2n ⇒ O(n).
@@ -238,9 +238,9 @@ for (i = n; i > 0; i /= 2)
 ? coktan
 n = 16 için yukarıdaki (i /= 2 dış, j < i iç) kodda x++ kaç kez çalışır?
 - 16
-* 31
 - 64
 - 32
+* 31
 - 80
 > 16 + 8 + 4 + 2 + 1 = 31.
 
@@ -249,15 +249,15 @@ Aşağıdaki fonksiyonların hangisi O(n²) DEĞİLDİR?
 - n²/2 + n
 - 5n² − 3n
 - n(n − 1)/2
-* n² log n
 - 100n² + 1000
+* n² log n
 > n² log n, n²'den hızlı büyür; O(n²) sınırına sığmaz.
 
 ? coktan
 `for (i = 1; i * i <= n; i++) x++;` döngüsünün karmaşıklığı nedir?
+* O(√n)
 - O(n)
 - O(log n)
-* O(√n)
 - O(n²)
 - O(1)
 > i, √n'e kadar artar.
@@ -265,8 +265,8 @@ Aşağıdaki fonksiyonların hangisi O(n²) DEĞİLDİR?
 ? coktan
 Bir algoritma n = 1000 için 1 saniye sürüyor ve O(n²) karmaşıklığında. n = 4000 için yaklaşık ne kadar sürer?
 - 4 saniye
-- 8 saniye
 * 16 saniye
+- 8 saniye
 - 64 saniye
 - 2 saniye
 > n 4 katına çıkınca n² 16 katına çıkar.
@@ -274,8 +274,8 @@ Bir algoritma n = 1000 için 1 saniye sürüyor ve O(n²) karmaşıklığında. 
 ? coktan
 Aynı soru O(n log n) algoritma için (n = 1000'de 1 s, n = 4000) sorulsa en yakın cevap hangisidir?
 - 4 saniye
-* ≈ 4,8 saniye
 - 16 saniye
+* ≈ 4,8 saniye
 - 1 saniye
 - 12 saniye
 > 4000 · log₂4000 / (1000 · log₂1000) ≈ 4 · 11,97 / 9,97 ≈ 4,8.

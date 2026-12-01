@@ -5,8 +5,8 @@
 ? coktan
 Yığın veri yapısı hangi ilkeyle çalışır?
 - FIFO (ilk giren ilk çıkar)
-* LIFO (son giren ilk çıkar)
 - Öncelik sırası
+* LIFO (son giren ilk çıkar)
 - Rastgele erişim
 - Sıralı erişim
 > Ekleme ve çıkarma aynı uçtan (tepeden) yapılır.
@@ -14,19 +14,19 @@ Yığın veri yapısı hangi ilkeyle çalışır?
 ? coktan
 Boş bir yığına sırasıyla push 5, push 3, pop, push 7, push 2, pop, push 9 uygulanırsa yığında (alttan üste) neler kalır?
 - 5 3 7
-* 5 7 9
 - 9 7 5
 - 5 3 7 2 9
+* 5 7 9
 - 7 9
 > pop'lar 3 ve 2'yi çıkarır.
 
 ? coktan
 Boş yığından pop yapılmaya çalışılması durumuna ne denir?
 - Overflow
-* Underflow
 - Deadlock
 - Segment
 - Collision
+* Underflow
 > Alt taşma; pop'tan önce boşluk kontrol edilmelidir.
 
 ? coktan
@@ -51,8 +51,8 @@ Dizi tabanlı yığında push, pop ve peek işlemlerinin karmaşıklığı nedir
 Aşağıdakilerden hangisi yığının tipik bir uygulaması DEĞİLDİR?
 - Fonksiyon çağrı yığını
 - Geri al (undo)
-- Parantez dengesi kontrolü
 * Yazıcı kuyruğunda belgeleri geliş sırasıyla yazdırmak
+- Parantez dengesi kontrolü
 - Postfix ifade değerlendirme
 > Geliş sırasıyla işleme FIFO'dur; kuyruk kullanılır.
 
@@ -101,25 +101,25 @@ Postfix ifadeleri yığınla değerlendiriniz: (a) 2 3 4 * + (b) 6 2 / 3 * (c) 2
 ? coktan
 `A + B * C − D` ifadesinin postfix karşılığı nedir?
 - A B C D * + −
-* A B C * + D −
 - A B + C * D −
 - A B C * D − +
+* A B C * + D −
 - + A − * B C D
 > + ve − aynı önceliktedir, soldan sağa: (A + B·C) − D.
 
 ? coktan
 `5 1 2 + 4 * + 3 −` postfix ifadesinin değeri nedir?
 - 12
-* 14
 - 17
 - 20
 - 9
+* 14
 > 1 + 2 = 3; 3 · 4 = 12; 5 + 12 = 17; 17 − 3 = 14.
 
 ? coktan
 `(A + B) * C` ifadesinin prefix karşılığı nedir?
-- + A B * C
 * * + A B C
+- + A B * C
 - A B + C *
 - * A + B C
 - + * A B C
@@ -127,8 +127,8 @@ Postfix ifadeleri yığınla değerlendiriniz: (a) 2 3 4 * + (b) 6 2 / 3 * (c) 2
 
 ? coktan
 Postfix değerlendirmede `8 2 −` için doğru işlem hangisidir?
-* 8 − 2 = 6
 - 2 − 8 = −6
+* 8 − 2 = 6
 - 8 + 2 = 10
 - 2 / 8
 - Hata
@@ -137,8 +137,8 @@ Postfix değerlendirmede `8 2 −` için doğru işlem hangisidir?
 ? coktan
 `(()` ifadesi parantez kontrolünde neden dengesizdir?
 - Kapanış eşleşmediği için
-* Sonda yığında açık bir ( kaldığı için
 - Yığın başta boş olduğu için
+* Sonda yığında açık bir ( kaldığı için
 - İfadede harf olmadığı için
 - Dengelidir
 > Tarama bitince yığın boş olmalıdır.
@@ -146,9 +146,9 @@ Postfix değerlendirmede `8 2 −` için doğru işlem hangisidir?
 ? coktan
 Infix → postfix dönüşümünde `(` simgesi geldiğinde ne yapılır?
 - Çıktıya yazılır
-* Yığına push edilir
 - Yok sayılır
 - Yığın boşaltılır
+* Yığına push edilir
 - Tepedeki operatör pop edilir
 > ( bir sınır işaretidir; ) gelene kadar yığında bekler.
 
@@ -197,16 +197,16 @@ Ondalık bir sayıyı ikili tabana çevirmek için yığının nasıl kullanıla
 ? coktan
 `A ^ B ^ C` ifadesinin (^ sağdan birleşir) postfix karşılığı nedir?
 - A B ^ C ^
-* A B C ^ ^
 - ^ ^ A B C
 - A ^ B C ^
 - A B C ^ ^ ^
+* A B C ^ ^
 > A ^ (B ^ C) olduğundan önce B C ^ yazılır.
 
 ? coktan
 `A + B * (C ^ D − E)` ifadesinin postfix karşılığı nedir?
-- A B C D E − ^ * +
 * A B C D ^ E − * +
+- A B C D E − ^ * +
 - A B + C D ^ E − *
 - A B C D E ^ − * +
 - A B C ^ D E − * +
@@ -224,8 +224,8 @@ Ondalık bir sayıyı ikili tabana çevirmek için yığının nasıl kullanıla
 ? coktan
 Dizi tabanlı yığında push işleminde `y->veri[y->tepe++] = x;` yazılırsa (tepe başta −1) ne olur?
 - Doğru çalışır
-* İlk push veri[−1]'e yazar; sınır dışı erişim olur
 - Yığın her zaman boş görünür
+* İlk push veri[−1]'e yazar; sınır dışı erişim olur
 - pop doğru çalışır
 - Derleme hatası
 > Önce artırılıp sonra yazılmalıdır: veri[++tepe] = x.
@@ -233,19 +233,19 @@ Dizi tabanlı yığında push işleminde `y->veri[y->tepe++] = x;` yazılırsa (
 ? coktan
 Tek bir dizide iki yığın verimli biçimde nasıl tutulur?
 - Diziyi ikiye bölüp her yığına yarısını vermek (en iyisi)
-* Birini dizinin başından, diğerini sonundan büyütmek; tepeler karşılaşınca dolu sayılır
 - İki yığını iç içe yazmak
 - Mümkün değildir
+* Birini dizinin başından, diğerini sonundan büyütmek; tepeler karşılaşınca dolu sayılır
 - Her elemana etiket koymak
 > Böylece toplam alan esnek biçimde paylaşılır.
 
 ? coktan
 Bir labirentte çıkışı bulmak için "geri izleme" (backtracking) yapılırken hangi yapı doğal olarak kullanılır?
-* Yığın
 - Kuyruk
 - Hash tablosu
 - Heap
 - Sıralı dizi
+* Yığın
 > Çıkmaz sokakta en son seçilen noktaya geri dönülür (LIFO); DFS'in temeli.
 
 ? dy
