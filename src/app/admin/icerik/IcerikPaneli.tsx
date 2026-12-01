@@ -84,9 +84,15 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
       const kaldirilan = es.j.kaldirilan as { mufredat: number; soru: number };
       let toplam = 0;
       for (const [i, d] of hazir.entries()) {
-        setHazirDurum({ tur: "bilgi", mesaj: `${i + 1}/${hazir.length} yükleniyor: ${d.klasor} (${d.soru} soru)…` });
-        const r = await zamanli("/api/admin/icerik-yukle", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ klasor: d.klasor }) });
-        if (!r.ok) return setHazirDurum({ tur: "hata", mesaj: `${toplam ? `${i} ders yüklendi. ` : ""}${r.j.hata}` });
+        // Ortak dersler onlarca bölüme yazılır; sunucu işi dilimlere böler, "sonraki" bitene kadar tekrar istenir
+        let bas: number | null = 0;
+        while (bas !== null) {
+          const ek = bas ? ` – bölüm ${bas + 1}+` : "";
+          setHazirDurum({ tur: "bilgi", mesaj: `${i + 1}/${hazir.length} yükleniyor: ${d.klasor} (${d.soru} soru)${ek}…` });
+          const r = await zamanli("/api/admin/icerik-yukle", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ klasor: d.klasor, bas }) });
+          if (!r.ok) return setHazirDurum({ tur: "hata", mesaj: `${i ? `${i} ders yüklendi. ` : ""}${r.j.hata}` });
+          bas = typeof r.j.sonraki === "number" ? r.j.sonraki : null;
+        }
         toplam += d.soru;
       }
       const atlanan = (liste.j.atlanan as { klasor: string; neden: string }[]).map((a) => `${a.klasor} (${a.neden})`).join(", ");

@@ -13,7 +13,7 @@ export async function GET() {
   return NextResponse.json(liste);
 }
 
-const Istek = z.union([z.object({ klasor: z.string().regex(/^[a-z0-9-]+$/) }), z.object({ islem: z.literal("eslestir") })]);
+const Istek = z.union([z.object({ klasor: z.string().regex(/^[a-z0-9-]+$/), bas: z.number().int().min(0).max(10_000).optional() }), z.object({ islem: z.literal("eslestir") })]);
 
 export async function POST(req: Request) {
   if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
@@ -29,10 +29,10 @@ export async function POST(req: Request) {
   }
   const klasor = istek.data.klasor;
   try {
-    const yuklenen = await dersKlasorunuYukle(klasor);
-    // Bu yüklemeyle yayına giren ders/video istekleri kapanır, isteyen öğrencilere haber gider
-    const istekKapanan = await yayinlananIstekleriKapat();
-    return NextResponse.json({ tamam: true, yuklenen, istekKapanan });
+    const { yuklenen, sonraki, toplam } = await dersKlasorunuYukle(klasor, istek.data.bas ?? 0);
+    // Klasörün son dilimi yazılınca, yayına giren ders/video istekleri kapanır ve isteyen öğrencilere haber gider
+    const istekKapanan = sonraki === null ? await yayinlananIstekleriKapat() : 0;
+    return NextResponse.json({ tamam: true, yuklenen, sonraki, toplam, istekKapanan });
   } catch (e) {
     console.error(e);
     const mesaj = e instanceof Error ? e.message : String(e);

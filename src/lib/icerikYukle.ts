@@ -61,16 +61,20 @@ export async function hazirDersleriListele(): Promise<{ hazir: { klasor: string;
 }
 
 // Tek bir ders klasörünü (ör. "algoritmalar") veritabanına yazar. Tekrar çalıştırmak güvenlidir.
-export async function dersKlasorunuYukle(klasorAdi: string): Promise<YuklemeSonucu["yuklenen"]> {
+// Ortak dersler onlarca bölüme yazıldığı için iş dilimlere bölünür: her çağrı en fazla DILIM ders yazar,
+// "sonraki" doluysa istemci aynı klasörü o başlangıçla tekrar çağırır (sunucusuz zaman sınırına takılmamak için).
+export const DILIM = 10;
+
+export async function dersKlasorunuYukle(klasorAdi: string, bas = 0): Promise<{ yuklenen: YuklemeSonucu["yuklenen"]; sonraki: number | null; toplam: number }> {
   // Ders listesi, müfredat ve soru sayıları önbellekte tutulur; yükleme yarıda kalsa bile temizlenir
   try {
-    return await klasoruYaz(klasorAdi);
+    return await klasoruYaz(klasorAdi, bas);
   } finally {
     onbellekTemizle();
   }
 }
 
-async function klasoruYaz(klasorAdi: string): Promise<YuklemeSonucu["yuklenen"]> {
+async function klasoruYaz(klasorAdi: string, bas: number) {
   const klasor = dersKlasorleri(kok()).find((k) => path.basename(k) === klasorAdi);
   if (!klasor) throw new Error(`İçerik klasörü bulunamadı: ${klasorAdi}`);
   const d = ortakSuz(dersOku(klasor), new Set((await tumDersler()).map((x) => x.id)));
@@ -78,57 +82,65 @@ async function klasoruYaz(klasorAdi: string): Promise<YuklemeSonucu["yuklenen"]>
   const sorun = await dersSorunu(d.dersler as string[], d.tanim as Tanim);
   if (sorun) throw new Error(`${klasorAdi}: ${sorun}`);
   const db = sql();
-  const yuklenen: YuklemeSonucu["yuklenen"] = [];
+  const tumIdler = d.dersler as string[];
   // Yeni ders: tanımdan oluşturulur (koddaki hazır dersler değişmez); konu başlıkları müfredattan alınır
   const tanim = d.tanim as Tanim;
-  if (tanim) {
-    const hazirDers = (await tumDersler()).find((x) => x.id === d.dersler[0]);
-    const kodda = hazirDers && !(await db`select 1 from ek_dersler where id = ${d.dersler[0]}`).length;
+  if (tanim && bas === 0) {
+    const hazirDers = (await tumDersler()).find((x) => x.id === tumIdler[0]);
+    const kodda = hazirDers && !(await db`select 1 from ek_dersler where id = ${tumIdler[0]}`).length;
     if (!kodda) {
       const basliklar = (d.mufredat as { baslik: string }[]).map((h) => h.baslik);
       await db`
         insert into ek_dersler (id, bolum_id, kod, ad, sinif, donem, konu_basliklari)
-        values (${d.dersler[0]}, ${tanim.bolum}, ${tanim.kod}, ${tanim.ad}, ${tanim.sinif}, ${tanim.donem}, ${basliklar}::text[])
+        values (${tumIdler[0]}, ${tanim.bolum}, ${tanim.kod}, ${tanim.ad}, ${tanim.sinif}, ${tanim.donem}, ${basliklar}::text[])
         on conflict (id) do update set bolum_id = excluded.bolum_id, kod = excluded.kod, ad = excluded.ad,
           sinif = excluded.sinif, donem = excluded.donem, konu_basliklari = excluded.konu_basliklari`;
     }
   }
-    for (const dersId of d.dersler as string[]) {
-      const satirlar = (d.sorular as AyrisanSoru[]).map((s) => ({
-        id: `${dersId}-h${String(s.hafta).padStart(2, "0")}-${s.zorluk}-${String(s.sira).padStart(2, "0")}`,
-        ders_id: dersId,
-        hafta: s.hafta,
-        zorluk: s.zorluk,
-        tip: s.tip,
-        metin: s.metin,
-        siklar: s.siklar ?? [],
-        dogru: Number(s.dogru),
-        ornek_cevap: s.ornekCevap ?? "",
-        aciklama: s.aciklama ?? "",
-      }));
-      const idler = satirlar.map((s) => s.id);
-      const ozet = await db.begin(async (tx) => {
-        await tx`insert into mufredatlar (ders_id, haftalar, kaynak) values (${dersId}, ${tx.json(d.mufredat)}, 'editor')
-                 on conflict (ders_id) do update set haftalar = excluded.haftalar, kaynak = 'editor', olusturulma = now()`;
-        // Tek sorguda toplu yazım (sunucusuz ortamda yüzlerce ayrı sorgu yavaş olur)
-        await tx`
-          insert into sorular (id, ders_id, hafta, zorluk, tip, metin, siklar, dogru, ornek_cevap, aciklama, kaynak, aktif)
-          select x.id, x.ders_id, x.hafta, x.zorluk, x.tip, x.metin, x.siklar, x.dogru, x.ornek_cevap, x.aciklama, 'editor', true
-          from jsonb_to_recordset(${tx.json(satirlar)}) as x(id text, ders_id text, hafta smallint, zorluk text, tip text, metin text,
-               siklar text[], dogru smallint, ornek_cevap text, aciklama text)
-          on conflict (id) do update set hafta = excluded.hafta, zorluk = excluded.zorluk, tip = excluded.tip, metin = excluded.metin,
-            siklar = excluded.siklar, dogru = excluded.dogru, ornek_cevap = excluded.ornek_cevap, aciklama = excluded.aciklama,
-            kaynak = 'editor', aktif = true`;
-        const silinen = await tx`
-          delete from sorular s where s.ders_id = ${dersId} and s.kaynak = 'editor' and not (s.id = any(${idler}::text[]))
-            and not exists (select 1 from sinavlar x where s.id = any(x.soru_idleri)) returning id`;
-        const pasif = await tx`
-          update sorular set aktif = false where ders_id = ${dersId} and kaynak = 'editor' and not (id = any(${idler}::text[])) and aktif returning id`;
-        return { silinen: silinen.length, pasif: pasif.length };
-      });
-      yuklenen.push({ dersId, soru: idler.length, ...ozet });
-    }
-  return yuklenen;
+  const dilim = tumIdler.slice(bas, bas + DILIM);
+  // Soru kimliği = ders kimliği + ek ("-h01-kolay-01"); soru metinleri bir kez gönderilir, dersler SQL'de çoğaltılır
+  const sorular = (d.sorular as AyrisanSoru[]).map((s) => ({
+    ek: `-h${String(s.hafta).padStart(2, "0")}-${s.zorluk}-${String(s.sira).padStart(2, "0")}`,
+    hafta: s.hafta,
+    zorluk: s.zorluk,
+    tip: s.tip,
+    metin: s.metin,
+    siklar: s.siklar ?? [],
+    dogru: Number(s.dogru),
+    ornek_cevap: s.ornekCevap ?? "",
+    aciklama: s.aciklama ?? "",
+  }));
+  const idler = dilim.flatMap((dersId) => sorular.map((s) => dersId + s.ek));
+  const ozet = await db.begin(async (tx) => {
+    await tx`insert into mufredatlar (ders_id, haftalar, kaynak)
+             select x, ${tx.json(d.mufredat)}, 'editor' from unnest(${dilim}::text[]) as x
+             on conflict (ders_id) do update set haftalar = excluded.haftalar, kaynak = 'editor', olusturulma = now()`;
+    // Tek sorguda toplu yazım (sunucusuz ortamda yüzlerce ayrı sorgu yavaş olur)
+    await tx`
+      insert into sorular (id, ders_id, hafta, zorluk, tip, metin, siklar, dogru, ornek_cevap, aciklama, kaynak, aktif)
+      select di || x.ek, di, x.hafta, x.zorluk, x.tip, x.metin, x.siklar, x.dogru, x.ornek_cevap, x.aciklama, 'editor', true
+      from jsonb_to_recordset(${tx.json(sorular)}) as x(ek text, hafta smallint, zorluk text, tip text, metin text,
+           siklar text[], dogru smallint, ornek_cevap text, aciklama text)
+      cross join unnest(${dilim}::text[]) as di
+      on conflict (id) do update set hafta = excluded.hafta, zorluk = excluded.zorluk, tip = excluded.tip, metin = excluded.metin,
+        siklar = excluded.siklar, dogru = excluded.dogru, ornek_cevap = excluded.ornek_cevap, aciklama = excluded.aciklama,
+        kaynak = 'editor', aktif = true`;
+    const silinen = await tx<{ ders_id: string }[]>`
+      delete from sorular s where s.ders_id = any(${dilim}::text[]) and s.kaynak = 'editor' and not (s.id = any(${idler}::text[]))
+        and not exists (select 1 from sinavlar x where s.id = any(x.soru_idleri)) returning ders_id`;
+    const pasif = await tx<{ ders_id: string }[]>`
+      update sorular set aktif = false where ders_id = any(${dilim}::text[]) and kaynak = 'editor'
+        and not (id = any(${idler}::text[])) and aktif returning ders_id`;
+    return { silinen, pasif };
+  });
+  const yuklenen = dilim.map((dersId) => ({
+    dersId,
+    soru: sorular.length,
+    silinen: ozet.silinen.filter((x) => x.ders_id === dersId).length,
+    pasif: ozet.pasif.filter((x) => x.ders_id === dersId).length,
+  }));
+  const sonraki = bas + DILIM < tumIdler.length ? bas + DILIM : null;
+  return { yuklenen, sonraki, toplam: tumIdler.length };
 }
 
 /**
