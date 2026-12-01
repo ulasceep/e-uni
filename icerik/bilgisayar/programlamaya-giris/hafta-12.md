@@ -5,25 +5,25 @@
 ? coktan
 İşaretçi (pointer) nedir?
 - Bir değişkenin değerini iki katına çıkaran fonksiyon
-* Bir değişkenin bellek adresini tutan değişken
 - Bir dizinin son elemanı
 - Bir döngü sayacı
+* Bir değişkenin bellek adresini tutan değişken
 - Bir veri tipi dönüşümü
 > İşaretçi, başka bir değişkenin adresini saklar.
 
 ? coktan
 x değişkeninin adresini veren operatör hangisidir?
 - *x
-* &x
 - #x
 - x&
 - @x
+* &x
 > & adres operatörüdür.
 
 ? coktan
 `int x = 10; int *p = &x; *p = 20;` sonrasında x kaçtır?
-- 10
 * 20
+- 10
 - Adres değeri
 - 0
 - Tanımsız
@@ -51,8 +51,8 @@ Hiçbir geçerli yeri göstermeyen bir işaretçiye atanması önerilen değer h
 İşaretçileri printf ile yazdırmak için kullanılan biçim belirteci hangisidir?
 - %d
 - %a
-* %p
 - %x zorunlu
+* %p
 - %s
 > %p adres (pointer) değerini yazdırır.
 
@@ -108,10 +108,10 @@ Bir bölme işleminin hem bölümünü hem kalanını döndüren `void bol(int a
 ? coktan
 `int v = 5; int *pv = &v; int w = *pv + 1; (*pv)++;` sonrasında v ve w nedir?
 - 5 ve 6
-* 6 ve 6
 - 6 ve 5
 - 7 ve 6
 - 5 ve 5
+* 6 ve 6
 > w = 5 + 1 = 6; sonra v 6 olur.
 
 ? coktan
@@ -135,8 +135,8 @@ Bir bölme işleminin hem bölümünü hem kalanını döndüren `void bol(int a
 ? coktan
 `int arr[5]; int *r = &arr[4];` için `r − &arr[1]` kaçtır?
 - 12
-* 3
 - 4
+* 3
 - 16
 - 1
 > İşaretçi farkı bayt değil eleman sayısıdır.
@@ -144,19 +144,19 @@ Bir bölme işleminin hem bölümünü hem kalanını döndüren `void bol(int a
 ? coktan
 `int m = 1, *pm = &m, **pp = &pm; **pp = 9;` sonrasında m kaçtır?
 - 1
-* 9
 - pm'nin adresi
 - 0
+* 9
 - Tanımsız
 > *pp = pm, **pp = *pm = m.
 
 ? coktan
 64 bit bir sistemde `sizeof(int*)` ve `sizeof(char*)` tipik olarak kaçtır?
 - 4 ve 1
-* 8 ve 8
 - 4 ve 4
 - 8 ve 1
 - 2 ve 2
+* 8 ve 8
 > İşaretçinin boyutu gösterdiği tipten bağımsızdır; adres genişliğine bağlıdır.
 
 ? dy
@@ -220,8 +220,8 @@ printf("%d %d\n", n1, n2);
 
 ? coktan
 `int e[3] = {1, 2, 3}; int *pe = e; int z = *++pe;` sonrasında z ve *pe nedir?
-- 1 ve 2
 * 2 ve 2
+- 1 ve 2
 - 2 ve 3
 - 1 ve 1
 - 3 ve 3
@@ -239,8 +239,8 @@ printf("%d %d\n", n1, n2);
 ? coktan
 `int A[3] = {2, 4, 6}; int *pa = A; *(pa + 1) = *pa + *(pa + 2);` sonrasında dizi nedir?
 - 2 4 6
-* 2 8 6
 - 8 4 6
+* 2 8 6
 - 2 4 8
 - 2 6 6
 > A[1] = A[0] + A[2] = 8.
@@ -249,24 +249,24 @@ printf("%d %d\n", n1, n2);
 Aşağıdakilerden hangisi "sarkan işaretçi" (dangling pointer) hatasına örnektir?
 - int *p = NULL;
 - int x; int *p = &x;
-* Fonksiyonun yerel değişkeninin adresini döndürmek: int *f(void) { int y = 5; return &y; }
 - int a[3]; int *p = a;
+* Fonksiyonun yerel değişkeninin adresini döndürmek: int *f(void) { int y = 5; return &y; }
 - int *p = &a[0];
 > Fonksiyon bitince y yok olur; dönen adres artık geçersiz bir bölgeyi gösterir.
 
 ? coktan
 `int s2[4] = {1, 2, 3, 4}; for (int *it = s2 + 3; it >= s2; it--) printf("%d ", *it);` çıktısı nedir?
 - 1 2 3 4
-* 4 3 2 1
 - 4 3 2
 - 3 2 1
 - Sonsuz döngü
+* 4 3 2 1
 > İşaretçi sondan başa ilerler.
 
 ? coktan
 `char str[] = "kedi"; char *cs = str; int len = 0; while (*cs++) len++;` sonrasında len kaçtır?
-- 5
 * 4
+- 5
 - 3
 - 0
 - Tanımsız

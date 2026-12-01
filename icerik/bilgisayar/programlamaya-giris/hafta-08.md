@@ -14,8 +14,8 @@
 ? coktan
 `long fakt(int n) { return n <= 1 ? 1 : n * fakt(n - 1); }` için fakt(5) kaçtır?
 - 24
-* 120
 - 15
+* 120
 - 720
 - 5
 > 5 · 4 · 3 · 2 · 1 = 120.
@@ -23,9 +23,9 @@
 ? coktan
 `int topla(int n) { return n == 0 ? 0 : n + topla(n - 1); }` için topla(10) kaçtır?
 - 45
-* 55
 - 10
 - 100
+* 55
 - 50
 > 10 + 9 + … + 1 + 0 = 55.
 
@@ -33,16 +33,16 @@
 `int us(int b, int e) { return e == 0 ? 1 : b * us(b, e - 1); }` için us(2, 5) kaçtır?
 - 10
 - 25
-* 32
 - 16
 - 64
+* 32
 > 2⁵ = 32.
 
 ? coktan
 Temel durumu olmayan özyinelemeli bir fonksiyon çağrıldığında genellikle ne olur?
+* Yığın taşması (stack overflow) ile program çöker
 - Derleme hatası
 - 0 döndürür
-* Yığın taşması (stack overflow) ile program çöker
 - Fonksiyon bir kez çalışır
 - Sonsuz döngüye girer ama bellek harcamaz
 > Her çağrı yığında yer kapladığından bellek tükenir.
@@ -120,24 +120,24 @@ void yaz(int n) {
 ```
 - 5 3 1
 - 1 3 5
-* 5 3 1 1 3 5
 - 5 3 1 3 5
+* 5 3 1 1 3 5
 - 5 4 3 2 1
 > İnişte 5 3 1, dönüşte 1 3 5 yazılır.
 
 ? coktan
 `void ikili(int n) { if (n > 1) ikili(n / 2); printf("%d", n % 2); }` için ikili(13) ne yazar?
 - 1011
-* 1101
 - 13
 - 0110
 - 1110
+* 1101
 > Önce n/2'ler için çağrı yapılır, kalanlar dönüşte en anlamlı basamaktan başlayarak yazılır.
 
 ? coktan
 `int ebob(int a, int b) { return b == 0 ? a : ebob(b, a % b); }` için ebob(252, 105) kaçtır?
-- 7
 * 21
+- 7
 - 42
 - 105
 - 3
@@ -146,17 +146,17 @@ void yaz(int n) {
 ? coktan
 3 diskli Hanoi kulesi probleminin çözümü en az kaç hamle gerektirir?
 - 3
-- 6
 * 7
+- 6
 - 8
 - 9
 > 2ⁿ − 1 = 7.
 
 ? coktan
 `int f(int n) { if (n <= 0) return 0; return n % 2 + f(n / 2); }` için f(13) kaçtır?
-* 3
 - 4
 - 13
+* 3
 - 1
 - 6
 > 13 = 1101₂; fonksiyon ikili gösterimdeki 1'leri sayar: 3.
@@ -212,8 +212,8 @@ int topla(int n) {
 `int g(int n) { if (n <= 1) return 1; return g(n - 1) + g(n - 2) + 1; }` için g(4) kaçtır?
 - 5
 - 7
-* 9
 - 11
+* 9
 - 15
 > g(0) = g(1) = 1, g(2) = 3, g(3) = 5, g(4) = 9.
 
@@ -226,16 +226,16 @@ int h(int n) {
 }
 ```
 - 89
-* 91
 - 100
 - 99
 - 110
+* 91
 > h(99) = h(h(110)) = h(100) = h(h(111)) = h(101) = 91. (Bu fonksiyon n ≤ 100 için her zaman 91 döndürür.)
 
 ? coktan
 `int q(int a, int b) { if (a < b) return 0; return 1 + q(a - b, b); }` için q(17, 5) neyi ve kaçı hesaplar?
-- Kalanı, 2
 * Tam sayı bölümünü, 3
+- Kalanı, 2
 - Çarpımı, 85
 - Farkı, 12
 - EBOB'u, 1
@@ -260,8 +260,8 @@ int pal(char *s, int i, int j) {
 }
 ```
 - 0 ve 0
-* 1 ve 0
 - 1 ve 1
+* 1 ve 0
 - 0 ve 1
 - Derleme hatası
 > "kayak" baştan ve sondan aynı okunur (palindrom); "kayik"te s[1] = 'a' ile s[3] = 'i' farklıdır.
@@ -269,9 +269,9 @@ int pal(char *s, int i, int j) {
 ? coktan
 Ackermann fonksiyonu A(0, n) = n + 1, A(m, 0) = A(m − 1, 1), A(m, n) = A(m − 1, A(m, n − 1)) ile tanımlanır. A(2, 3) kaçtır?
 - 7
-* 9
 - 11
 - 29
+* 9
 - 5
 > A(1, n) = n + 2 ve A(2, n) = 2n + 3 olduğundan A(2, 3) = 9.
 

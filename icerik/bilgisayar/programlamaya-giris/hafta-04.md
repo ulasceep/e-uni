@@ -5,17 +5,17 @@
 ? coktan
 `scanf("%d", &x);` deyiminde `&` işaretinin görevi nedir?
 - x'in değerini okur
-* x'in bellek adresini scanf'e verir
 - x'i sıfırlar
 - Mantıksal VE işlemidir
 - Değeri ekrana yazar
+* x'in bellek adresini scanf'e verir
 > scanf, okuduğu değeri yazabilmek için değişkenin adresine ihtiyaç duyar.
 
 ? coktan
 double tipindeki bir değişkeni scanf ile okumak için hangi belirteç kullanılır?
+* %lf
 - %d
 - %f
-* %lf
 - %c
 - %s
 > scanf'te float için %f, double için %lf kullanılır.
@@ -32,8 +32,8 @@ double tipindeki bir değişkeni scanf ile okumak için hangi belirteç kullanı
 ? coktan
 `printf("%d%%", 50);` deyiminin çıktısı nedir?
 - 50
-* 50%
 - 50%%
+* 50%
 - %50
 - 50 %
 > %% bir tane yüzde işareti yazdırır.
@@ -41,19 +41,19 @@ double tipindeki bir değişkeni scanf ile okumak için hangi belirteç kullanı
 ? coktan
 `printf("%f", 3.5);` deyiminin çıktısı nedir?
 - 3.5
-* 3.500000
 - 3.50
 - 3
+* 3.500000
 - 4
 > %f varsayılan olarak noktadan sonra 6 basamak yazar.
 
 ? coktan
 Tek bir karakteri ekrana yazdıran standart fonksiyon hangisidir?
 - getchar
-* putchar
 - scanf
 - puts
 - getc
+* putchar
 > putchar bir karakter yazar, getchar bir karakter okur.
 
 ? dy
@@ -105,8 +105,8 @@ getchar ve putchar fonksiyonlarını kullanarak kullanıcının girdiği tek bir
 
 ? coktan
 `printf("[%8.3f]", 3.14159);` deyiminin çıktısı nedir?
-- [3.142]
 * [   3.142]
+- [3.142]
 - [3.14159 ]
 - [3.142   ]
 - [00003.142]
@@ -115,8 +115,8 @@ getchar ve putchar fonksiyonlarını kullanarak kullanıcının girdiği tek bir
 ? coktan
 `printf("[%3d]", 12345);` deyiminin çıktısı nedir?
 - [123]
-- [345]
 * [12345]
+- [345]
 - [  12345]
 - Derleme hatası
 > Genişlik en az değerdir; sayı daha uzunsa kesilmeden tamamı yazılır.
@@ -133,25 +133,25 @@ getchar ve putchar fonksiyonlarını kullanarak kullanıcının girdiği tek bir
 ? coktan
 Kullanıcı "12/03/2025" girdiğinde gün, ay ve yılı ayrı değişkenlere okumak için hangi deyim doğrudur?
 - scanf("%d %d %d", &g, &a, &y);
-* scanf("%d/%d/%d", &g, &a, &y);
 - scanf("%s", tarih);
 - scanf("%d/%d/%d", g, a, y);
+* scanf("%d/%d/%d", &g, &a, &y);
 - scanf("%f/%f/%f", &g, &a, &y);
 > Biçim dizisindeki / karakterleri girdide aynen beklenir ve atlanır.
 
 ? coktan
 `printf("%c%c", 72, 105);` deyiminin çıktısı nedir?
 - 72105
-* Hi
 - HI
 - 72 105
 - hi
+* Hi
 > ASCII 72 = 'H', 105 = 'i'.
 
 ? coktan
 `int n = printf("abc\n");` sonrasında n kaçtır?
-- 3
 * 4
+- 3
 - 1
 - 0
 - 5
@@ -253,9 +253,9 @@ printf("m=%d x=%d", m, x);
 ? coktan
 `printf("%d\n", printf("Merhaba"));` deyiminin ekran çıktısı nedir?
 - 7Merhaba
-* Merhaba7
 - Merhaba
 - 7
+* Merhaba7
 - Merhaba 7
 > Önce içteki printf çalışır ve "Merhaba" yazıp 7 döndürür; sonra dıştaki printf 7 ve \n yazar.
 
@@ -263,15 +263,15 @@ printf("m=%d x=%d", m, x);
 Aşağıdakilerden hangisi kullanıcının girdiği bir ondalıklı sayıyı double değişkene doğru biçimde okur?
 - scanf("%f", &d);
 - scanf("%d", &d);
-* scanf("%lf", &d);
 - scanf("%lf", d);
 - scanf("%e", d);
+* scanf("%lf", &d);
 > double için %lf ve adres operatörü (&) gerekir.
 
 ? coktan
 Kullanıcı "5 X" girdiğinde `scanf("%d%c", &a, &c);` sonrasında c'nin değeri nedir?
-- 'X'
 * ' ' (boşluk)
+- 'X'
 - '\n'
 - '5'
 - Değişmez

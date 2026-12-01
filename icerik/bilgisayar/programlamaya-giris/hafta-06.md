@@ -4,8 +4,8 @@
 
 ? coktan
 `for (i = 0; i < 5; i++) printf("%d ", i);` deyiminin çıktısı nedir?
-- 1 2 3 4 5
 * 0 1 2 3 4
+- 1 2 3 4 5
 - 0 1 2 3 4 5
 - 1 2 3 4
 - 5
@@ -14,8 +14,8 @@
 ? coktan
 Gövdesi en az bir kez çalışması garanti olan döngü hangisidir?
 - for
-- while
 * do-while
+- while
 - Hiçbiri
 - Hepsi
 > do-while'da koşul turdan sonra kontrol edilir.
@@ -23,8 +23,8 @@ Gövdesi en az bir kez çalışması garanti olan döngü hangisidir?
 ? coktan
 Döngüden tamamen çıkmak için kullanılan deyim hangisidir?
 - continue
-* break
 - return 0
+* break
 - exit
 - skip
 > break içinde bulunduğu döngüyü sonlandırır.
@@ -33,24 +33,24 @@ Döngüden tamamen çıkmak için kullanılan deyim hangisidir?
 `s = 0; for (i = 1; i <= 100; i++) s += i;` sonrasında s kaçtır?
 - 100
 - 4950
-* 5050
 - 10100
+* 5050
 - 5000
 > 1 + 2 + … + 100 = 100 · 101 / 2 = 5050.
 
 ? coktan
 `for (i = 10; i > 0; i -= 3) printf("%d ", i);` deyiminin çıktısı nedir?
 - 10 7 4 1 -2
-* 10 7 4 1
 - 10 7 4
 - 9 6 3
 - 10 8 6 4 2
+* 10 7 4 1
 > i: 10, 7, 4, 1 için koşul doğru; −2'de durur.
 
 ? coktan
 `for (i = 0; i < 5; i++) { }` döngüsünden sonra i kaçtır?
-- 4
 * 5
+- 4
 - 0
 - 6
 - Tanımsız
@@ -132,9 +132,9 @@ for (i = 1; i <= 6; i++) {
 ? coktan
 `for (i = 0; i < 3; i++); printf("%d", i);` deyiminin çıktısı nedir?
 - 012
-* 3
 - 0 1 2
 - 333
+* 3
 - 2
 > Sondaki ; döngünün boş gövdesidir; printf döngüden sonra bir kez çalışır ve i = 3'tür.
 
@@ -146,16 +146,16 @@ for (a = 0; a < 4; a++)
         c++;
 ```
 - 7
-* 12
 - 3
 - 4
 - 16
+* 12
 > 4 · 3 = 12.
 
 ? coktan
 `int n = 1234, r = 0; while (n > 0) { r = r * 10 + n % 10; n /= 10; }` sonrasında r kaçtır?
-- 1234
 * 4321
+- 1234
 - 10
 - 0
 - 1
@@ -164,8 +164,8 @@ for (a = 0; a < 4; a++)
 ? coktan
 `int k = 0; while (k < 10) k += 3;` sonrasında k kaçtır?
 - 9
-- 10
 * 12
+- 10
 - 3
 - 13
 > k: 0, 3, 6, 9 için koşul doğru; 12 olunca durur.
@@ -245,8 +245,8 @@ for (i = 1; i <= 5; i++)
 printf("%d", sum);
 ```
 - 15
-* 35
 - 75
+* 35
 - 55
 - 25
 > Her i için 1'den i'ye toplanır: 1 + 3 + 6 + 10 + 15 = 35.
@@ -254,19 +254,19 @@ printf("%d", sum);
 ? coktan
 `i = 0; while (i++ < 5); printf("%d", i);` deyiminin çıktısı nedir?
 - 5
-* 6
 - 4
 - 0
+* 6
 - Sonsuz döngü
 > i = 5 iken 5 < 5 yanlıştır ama i++ yine de artırır: i = 6.
 
 ? coktan
 `i = 0; while (++i < 5); printf("%d", i);` deyiminin çıktısı nedir?
-* 5
 - 6
 - 4
 - 0
 - 1
+* 5
 > Önce artırılır, sonra karşılaştırılır: i = 5 olunca 5 < 5 yanlış ve döngü biter.
 
 ? coktan
@@ -279,8 +279,8 @@ for (i = 1; i <= 3; i++)
         printf("%d%d ", i, j);
     }
 ```
-- 11 12 13 21 22 23
 * 11 13 21 23
+- 11 12 13 21 22 23
 - 11 13 21 23 31 33
 - 11 21
 - 11 13
@@ -289,8 +289,8 @@ for (i = 1; i <= 3; i++)
 ? coktan
 `int z = 10; do { z -= 4; } while (z > 0); printf("%d", z);` çıktısı nedir?
 - 2
-- 0
 * -2
+- 0
 - 6
 - 10
 > z: 6, 2, −2; −2 > 0 yanlış olunca durur.
@@ -298,8 +298,8 @@ for (i = 1; i <= 3; i++)
 ? coktan
 `for (i = 1; i <= 1000; i *= 2) sayac++;` döngüsü (sayac = 0'dan başlayarak) kaç kez döner?
 - 9
-* 10
 - 11
+* 10
 - 500
 - 1000
 > i: 1, 2, 4, …, 512 (2⁰–2⁹) ⇒ 10 tur; 1024'te durur.

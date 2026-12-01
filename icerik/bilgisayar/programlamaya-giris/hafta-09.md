@@ -5,16 +5,16 @@
 ? coktan
 `int a[10];` olarak tanımlanan dizinin geçerli indisleri hangileridir?
 - 1–10
-* 0–9
 - 0–10
 - 1–9
 - −1–9
+* 0–9
 > İndisler 0'dan başlar; son indis n − 1'dir.
 
 ? coktan
 `int a[5] = {1, 2, 3};` tanımından sonra a[4] kaçtır?
-- 3
 * 0
+- 3
 - Çöp değer
 - 1
 - Derleme hatası
@@ -40,20 +40,20 @@
 
 ? coktan
 Sıralı olmayan bir dizide bir elemanı aramak için kullanılabilecek yöntem hangisidir?
-* Doğrusal arama
 - İkili arama
 - Yalnızca sıralama
 - Hiçbiri
+* Doğrusal arama
 - Özyineleme zorunludur
 > İkili arama sıralı dizi gerektirir; doğrusal arama her dizide çalışır.
 
 ? coktan
 `int e[6] = {2, 7, 1, 8, 2, 8}; int s = 0; for (int i = 0; i < 6; i += 2) s += e[i];` sonrasında s kaçtır?
 - 28
-* 5
 - 23
 - 10
 - 4
+* 5
 > Çift indisler: e[0] + e[2] + e[4] = 2 + 1 + 2 = 5.
 
 ? dy
@@ -100,8 +100,8 @@ Aşağıdaki dizi tanımlarının her birinden sonra dizinin içeriğini yazın�
 
 ? coktan
 `int f[5] = {1, 2, 3, 4, 5}; for (int i = 0; i < 5 / 2; i++) { int t = f[i]; f[i] = f[4 - i]; f[4 - i] = t; }` sonrasında dizi nedir?
-- 1 2 3 4 5
 * 5 4 3 2 1
+- 1 2 3 4 5
 - 5 2 3 4 1
 - 2 1 4 3 5
 - 5 4 3 4 5
@@ -119,8 +119,8 @@ Aşağıdaki dizi tanımlarının her birinden sonra dizinin içeriğini yazın�
 ? coktan
 `int h[5] = {10, 20, 30, 40, 50}; for (int i = 4; i > 0; i--) h[i] = h[i - 1];` sonrasında dizi nedir?
 - 10 10 10 10 10
-* 10 10 20 30 40
 - 20 30 40 50 50
+* 10 10 20 30 40
 - 0 10 20 30 40
 - 50 10 20 30 40
 > Sondan başa doğru her eleman bir sağa kayar; h[0] olduğu gibi kalır.
@@ -128,19 +128,19 @@ Aşağıdaki dizi tanımlarının her birinden sonra dizinin içeriğini yazın�
 ? coktan
 {5, 1, 4, 2, 8} dizisine kabarcık sıralamanın yalnızca ilk geçişi uygulanırsa dizi ne olur?
 - 1 2 4 5 8
-* 1 4 2 5 8
 - 1 5 4 2 8
 - 1 4 5 2 8
+* 1 4 2 5 8
 - 5 1 4 2 8
 > (5,1) takas, (5,4) takas, (5,2) takas, (5,8) takas yok.
 
 ? coktan
 8 elemanlı sıralı {1, 3, 5, 7, 9, 11, 13, 15} dizisinde ikili aramayla 11 aranıyor (mid = (lo + hi) / 2). Kaçıncı adımda bulunur?
 - 1
-* 2
 - 3
 - 4
 - 6
+* 2
 > 1. adım: mid = 3, a[3] = 7 < 11 ⇒ lo = 4. 2. adım: mid = 5, a[5] = 11 bulundu.
 
 ? coktan
@@ -149,8 +149,8 @@ Aşağıdaki fonksiyon çağrıldıktan sonra main'deki m dizisi nasıl olur?
 void sifirla(int a[], int n) { for (int i = 0; i < n; i++) a[i] = 0; }
 // main: int m[4] = {3, 1, 4, 1}; sifirla(m, 2);
 ```
-- 3 1 4 1
 * 0 0 4 1
+- 3 1 4 1
 - 0 0 0 0
 - 3 1 0 0
 - 0 1 4 1
@@ -200,8 +200,8 @@ Bir diziyi bir adım sola döndüren (ilk eleman sona geçen) kodu yazınız. {1
 
 ? coktan
 `int k[5] = {10, 20, 30, 40, 50}; for (int i = 1; i < 5; i++) k[i] = k[i - 1];` sonrasında dizi nedir?
-* 10 10 10 10 10
 - 10 10 20 30 40
+* 10 10 10 10 10
 - 20 30 40 50 50
 - 10 20 30 40 50
 - 0 10 20 30 40
@@ -219,26 +219,26 @@ Bir diziyi bir adım sola döndüren (ilk eleman sona geçen) kodu yazınız. {1
 ? coktan
 `int y[6] = {1, 2, 2, 3, 3, 3}; int u = 1; for (int i = 1; i < 6; i++) if (y[i] != y[i - 1]) u++;` sonrasında u neyi gösterir ve kaçtır?
 - Toplam eleman sayısı, 6
-* Sıralı dizideki farklı değer sayısı, 3
 - En sık geçen değer, 3
 - Tekrar sayısı, 3
+* Sıralı dizideki farklı değer sayısı, 3
 - Değerlerin toplamı, 14
 > Sıralı dizide değer değiştiğinde sayaç artar: 1, 2, 3 ⇒ 3 farklı değer.
 
 ? coktan
 `int a[5] = {1, 2, 3, 4, 5}; for (int i = 0; i <= 5; i++) printf("%d ", a[i]);` için doğru ifade hangisidir?
 - Çıktı 1 2 3 4 5'tir
-* Son turda a[5] okunur; bu sınır dışı erişimdir ve tanımsız davranıştır
 - Derleme hatası oluşur
 - Çıktı 1 2 3 4 5 0'dır
 - Program her zaman çöker
+* Son turda a[5] okunur; bu sınır dışı erişimdir ve tanımsız davranıştır
 > i <= 5 koşulu dizinin sonundan bir fazla eleman okur; değer öngörülemez.
 
 ? coktan
 n elemanlı bir dizide kabarcık sıralama (erken çıkışsız) toplam kaç karşılaştırma yapar?
+* n(n − 1)/2
 - n
 - n − 1
-* n(n − 1)/2
 - n²
 - log₂n
 > (n − 1) + (n − 2) + … + 1 = n(n − 1)/2.

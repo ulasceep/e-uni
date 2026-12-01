@@ -4,8 +4,8 @@
 
 ? coktan
 C'de bir karakter dizisinin (string) sonunu gösteren karakter hangisidir?
-- '\n'
 * '\0'
+- '\n'
 - ' '
 - EOF
 - '.'
@@ -33,24 +33,24 @@ C'de bir karakter dizisinin (string) sonunu gösteren karakter hangisidir?
 `char a[10]; strcpy(a, "kedi"); strcat(a, "ler");` sonrasında a nedir?
 - kedi
 - ler
-* kediler
 - lerkedi
+* kediler
 - kedi ler
 > strcat ikinci stringi birincinin sonuna ekler.
 
 ? coktan
 Bir karakteri büyük harfe çeviren ctype.h fonksiyonu hangisidir?
 - upper
-* toupper
 - isupper
 - strupr
 - capital
+* toupper
 > toupper harf değilse karakteri değiştirmeden döndürür.
 
 ? coktan
 `char g[] = "hello"; g[0] = 'j'; printf("%s", g);` çıktısı nedir?
-- hello
 * jello
+- hello
 - j
 - jhello
 - Derleme hatası
@@ -109,9 +109,9 @@ Bir string içinde belirli bir karakterin kaç kez geçtiğini sayan `int say(co
 
 ? coktan
 `strcmp("Zeynep", "ali")` için doğru ifade hangisidir?
-* Negatif bir değer döndürür; 'Z' (90) 'a'dan (97) küçüktür
 - Pozitif döndürür; Z alfabede sondadır
 - 0 döndürür
+* Negatif bir değer döndürür; 'Z' (90) 'a'dan (97) küçüktür
 - Uzunluklar karşılaştırılır
 - Derleme hatası
 > strcmp ASCII kodlarını karşılaştırır; büyük harfler küçüklerden önce gelir.
@@ -119,25 +119,25 @@ Bir string içinde belirli bir karakterin kaç kez geçtiğini sayan `int say(co
 ? coktan
 `char cmp1[] = "abc", cmp2[] = "abc"; printf("%d %d", cmp1 == cmp2, strcmp(cmp1, cmp2) == 0);` çıktısı nedir?
 - 1 1
-* 0 1
 - 1 0
 - 0 0
+* 0 1
 - Derleme hatası
 > == iki farklı dizinin adreslerini karşılaştırır (farklıdır); strcmp içerikleri karşılaştırır.
 
 ? coktan
 `char r[] = "Merhaba"; printf("%s", r + 3);` çıktısı nedir?
 - Mer
-* haba
 - rhaba
 - h
 - Merhaba3
+* haba
 > r + 3, 3 numaralı karakterin adresidir; yazdırma oradan başlar.
 
 ? coktan
 `char m[] = "12345"; int v = 0; for (int i = 0; m[i]; i++) v = v * 10 + (m[i] - '0');` sonrasında v + 1 kaçtır?
-- 123451
 * 12346
+- 123451
 - 6
 - 16
 - 50
@@ -197,8 +197,8 @@ Bir stringdeki rakamların toplamını bulan kodu yazınız. "a1b2c3" için sonu
 ? coktan
 `"ankara"[2]` ve `"ankara"[6]` ifadelerinin değerleri nedir?
 - 'n' ve 'a'
-* 'k' ve '\0' (0)
 - 'k' ve tanımsız
+* 'k' ve '\0' (0)
 - 'a' ve '\0'
 - Derleme hatası
 > String sabiti de bir dizidir; 6. indis sondaki null karakterdir.
@@ -207,24 +207,24 @@ Bir stringdeki rakamların toplamını bulan kodu yazınız. "a1b2c3" için sonu
 Sezar şifresiyle (3 kaydırma, küçük harfler için (c − 'a' + 3) % 26 + 'a') "xyz" ne olur?
 - bcd
 - yza
-* abc
 - {|}
+* abc
 - xyz
 > 23 + 3 = 26 % 26 = 0 → 'a'; mod işlemi alfabenin başına döndürür.
 
 ? coktan
 `printf("%d", (int)strlen("a\tb\n"));` çıktısı nedir?
 - 6
-* 4
 - 3
 - 5
 - 2
+* 4
 > Kaçış dizileri tek karakterdir: a, \t, b, \n.
 
 ? coktan
 `char sp[] = "a,b,,c";` stringi strtok(sp, ",") ile parçalanırsa kaç parça elde edilir?
-- 4
 * 3
+- 4
 - 5
 - 2
 - 6

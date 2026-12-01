@@ -6,25 +6,25 @@
 Her C programında bulunması gereken ve programın çalışmaya başladığı fonksiyon hangisidir?
 - printf
 - start
-* main
 - include
+* main
 - begin
 > Program main fonksiyonundan başlar.
 
 ? coktan
 printf fonksiyonunu kullanabilmek için programın başına hangi satır eklenir?
 - #include <math.h>
-* #include <stdio.h>
 - #include <stdlib.h>
 - #define printf
 - import stdio
+* #include <stdio.h>
 > printf'in bildirimi stdio.h (standart girdi-çıktı) başlık dosyasındadır.
 
 ? coktan
 C'de bir deyimin (komutun) sonuna hangi karakter konur?
+* ;
 - .
 - :
-* ;
 - ,
 - }
 > Her deyim noktalı virgülle biter.
@@ -54,8 +54,8 @@ printf("Toplam: %d\n", 2 * 3 + 1);
 ```
 - Toplam: 2 * 3 + 1
 - Toplam: 8
-* Toplam: 7
 - Toplam: %d
+* Toplam: 7
 - Toplam: 9
 > Önce çarpma yapılır: 6 + 1 = 7; %d yerine bu değer yazılır.
 
@@ -122,17 +122,17 @@ int main(void) {
     return 0;
 }
 ```
-* Sözdizimi (derleme) hatası
 - Mantık hatası
 - Çalışma zamanı hatası
 - Hata yoktur
 - Yalnızca uyarı
+* Sözdizimi (derleme) hatası
 > printf satırının sonunda ; eksik olduğundan derleyici hata verir (ayrıca #include eksiktir).
 
 ? coktan
 a = 4 ve b = 6 iken ortalamayı bulmak için `printf("%d", a + b / 2);` yazılmıştır. Ekrana ne yazılır ve hata türü nedir?
-- 5, hata yok
 * 7, mantık hatası
+- 5, hata yok
 - 5, sözdizimi hatası
 - 7, sözdizimi hatası
 - Program çöker
@@ -141,17 +141,17 @@ a = 4 ve b = 6 iken ortalamayı bulmak için `printf("%d", a + b / 2);` yazılm�
 ? coktan
 Nesne kodlarını kütüphane fonksiyonlarıyla birleştirerek çalıştırılabilir dosyayı oluşturan program hangisidir?
 - Ön işlemci
-- Derleyici
 * Bağlayıcı (linker)
+- Derleyici
 - Yükleyici
 - Hata ayıklayıcı
 > printf gibi kütüphane fonksiyonlarının kodu bağlama aşamasında eklenir.
 
 ? coktan
 `#include` satırını işleyen aşama hangisidir?
-* Ön işlemci
 - Derleyici
 - Bağlayıcı
+* Ön işlemci
 - Yükleyici
 - İşletim sistemi
 > # ile başlayan satırlar derlemeden önce ön işlemci tarafından işlenir.
@@ -162,9 +162,9 @@ Aşağıdaki kodun çıktısı nedir?
 printf("%d%d\n", 1, 2);
 ```
 - 1 2
-* 12
 - 3
 - %d%d
+* 12
 - 1,2
 > Biçim belirteçleri arasında boşluk olmadığı için değerler bitişik yazılır.
 
@@ -172,9 +172,9 @@ printf("%d%d\n", 1, 2);
 Programı çalışırken sıfıra bölme nedeniyle çöken bir kodda hangi tür hata vardır?
 - Sözdizimi hatası
 - Bağlama hatası
-* Çalışma zamanı hatası
 - Ön işlemci hatası
 - Mantık hatası
+* Çalışma zamanı hatası
 > Derleme başarılıdır; hata çalışma sırasında ortaya çıkar.
 
 ? dy
@@ -246,8 +246,8 @@ printf("Son\n");
 // printf("gizli2\n");
 printf("Bitti\n");
 ```
-- Son / gizli / gizli2 / Bitti
 * Son / Bitti
+- Son / gizli / gizli2 / Bitti
 - Son / gizli2 / Bitti
 - Derleme hatası
 - Son / gizli / Bitti
@@ -256,8 +256,8 @@ printf("Bitti\n");
 ? coktan
 `prinft("Merhaba");` (printf yanlış yazılmış) içeren bir program derlenince tipik olarak hangi aşamada hata oluşur?
 - Ön işlemci
-- Yalnızca derleme, program yine çalışır
 * Bağlama (linker): prinft tanımı bulunamaz
+- Yalnızca derleme, program yine çalışır
 - Çalışma zamanı
 - Hiçbir aşamada
 > Derleyici bildirim olmadığı için uyarı verir; prinft adında bir fonksiyonun kodu hiçbir kütüphanede olmadığından bağlayıcı "tanımsız başvuru" hatası verir.
@@ -268,8 +268,8 @@ Aşağıdaki kodun çıktısı nedir?
 printf("%d\n", 10 + 4 / 2);
 ```
 - 7
-* 12
 - 14
+* 12
 - 10
 - 2
 > 4 / 2 = 2 önce hesaplanır; 10 + 2 = 12.
@@ -289,17 +289,17 @@ Aşağıdaki printf deyiminin çıktısı nedir?
 printf("100\\2 = %d\n", 50);
 ```
 - 100\\2 = 50
-* 100\2 = 50
 - 1002 = 50
 - 100/2 = 50
 - Derleme hatası
+* 100\2 = 50
 > \\ kaçış dizisi tek bir ters eğik çizgi yazdırır.
 
 ? coktan
 Bir C programında main fonksiyonu hiç yazılmazsa ne olur?
+* Bağlama aşamasında "main için tanımsız başvuru" hatası alınır
 - Program çalışır ama çıktı vermez
 - Derleyici main'i otomatik ekler
-* Bağlama aşamasında "main için tanımsız başvuru" hatası alınır
 - Çalışma zamanında çöker
 - İlk fonksiyondan başlar
 > Başlangıç kodu main'i çağırır; bulunamazsa bağlayıcı hata verir.

@@ -5,9 +5,9 @@
 ? coktan
 Değer döndürmeyen bir fonksiyonun dönüş tipi ne olmalıdır?
 - int
-* void
 - null
 - empty
+* void
 - char
 > void "değer yok" anlamına gelir.
 
@@ -15,15 +15,15 @@ Değer döndürmeyen bir fonksiyonun dönüş tipi ne olmalıdır?
 `int kare(int x) { return x * x; }` için `kare(3) + kare(4)` ifadesinin değeri nedir?
 - 7
 - 49
-* 25
 - 14
 - 12
+* 25
 > 9 + 16 = 25.
 
 ? coktan
 Fonksiyon tanımındaki `int topla(int a, int b)` ifadesinde a ve b'ye ne ad verilir?
-- Argüman
 * Parametre
+- Argüman
 - Dönüş değeri
 - Global değişken
 - Prototip
@@ -41,8 +41,8 @@ Fonksiyon tanımındaki `int topla(int a, int b)` ifadesinde a ve b'ye ne ad ver
 ? coktan
 Fonksiyonun main'den sonra tanımlanması durumunda main'den önce yazılan `int maks(int a, int b);` satırına ne denir?
 - Tanım
-* Prototip (bildirim)
 - Makro
+* Prototip (bildirim)
 - Çağrı
 - Yorum
 > Prototip, derleyiciye fonksiyonun adını, dönüş tipini ve parametre tiplerini önceden bildirir.
@@ -51,8 +51,8 @@ Fonksiyonun main'den sonra tanımlanması durumunda main'den önce yazılan `int
 `int maks(int a, int b) { return a > b ? a : b; }` için `maks(maks(3, 9), maks(7, 2))` değeri nedir?
 - 3
 - 7
-* 9
 - 2
+* 9
 - 16
 > İç çağrılar önce: maks(3, 9) = 9, maks(7, 2) = 7; maks(9, 7) = 9.
 
@@ -108,11 +108,11 @@ int main(void) {
     printf("%d", a);
 }
 ```
-* 5
 - 6
 - 0
 - Tanımsız
 - Derleme hatası
+* 5
 > Değer ile çağırmada fonksiyon a'nın kopyasını değiştirir; a 5 kalır.
 
 ? coktan
@@ -125,9 +125,9 @@ int sayac(void) {
 }
 // sayac(); sayac(); printf("%d", sayac());
 ```
+* 3
 - 1
 - 0
-* 3
 - 2
 - Tanımsız
 > static değişken çağrılar arasında değerini korur: 1, 2, 3.
@@ -152,20 +152,20 @@ int sayac(void) {
 
 ? coktan
 Global x = 1 iken `void f(void) { int x = 5; printf("%d", x); }` çağrısından sonra main'de `printf("%d", x);` ne yazar?
-* 1
 - 5
 - 6
 - 0
+* 1
 - Derleme hatası
 > f içindeki x yerel bir değişkendir ve globali yalnızca f içinde gölgeler.
 
 ? coktan
 `int h(int x) { x = x * 2; return x + 1; }` için `int y = 4; int z = h(y);` sonrasında y ve z nedir?
 - y = 8, z = 9
-* y = 4, z = 9
 - y = 4, z = 5
 - y = 9, z = 9
 - y = 8, z = 8
+* y = 4, z = 9
 > y'nin kopyası 8 yapılır, 9 döndürülür; y 4 kalır.
 
 ? dy
@@ -231,8 +231,8 @@ Bir sayının basamaklarını ters çeviren `int ters(int n)` fonksiyonunu yazı
 
 ? coktan
 `int h(int x) { x = x * 2; return x + 1; }` için `h(h(3))` kaçtır?
-- 7
 * 15
+- 7
 - 13
 - 14
 - 9
@@ -241,8 +241,8 @@ Bir sayının basamaklarını ters çeviren `int ters(int n)` fonksiyonunu yazı
 ? coktan
 `int kare(int x) { return x * x; }` için `kare(kare(2))` kaçtır?
 - 4
-- 8
 * 16
+- 8
 - 32
 - 64
 > kare(2) = 4, kare(4) = 16.
@@ -261,8 +261,8 @@ int f(int n) {
 }
 ```
 - 30
-* 12
 - 6
+* 12
 - -1
 - 20
 > Çiftler toplanır: 2, 6, 12; 12 > 10 olunca return 12.
@@ -275,19 +275,19 @@ int f(int x) {
 }
 ```
 - f(−3) her zaman 0 döndürür
-* f(−3) çağrısının dönüş değeri tanımsızdır (çöp değer)
 - Derleyici kodu reddeder
 - f(−3) −1 döndürür
+* f(−3) çağrısının dönüş değeri tanımsızdır (çöp değer)
 - f(−3) programı sonlandırır
 > Bir yolda return yoksa dönen değer tanımsızdır; -Wall "control reaches end of non-void function" uyarısı verir.
 
 ? coktan
 `int ebob(int a, int b)` Öklid fonksiyonu için `ebob(ebob(12, 18), 30)` kaçtır?
 - 3
-* 6
 - 12
 - 2
 - 30
+* 6
 > ebob(12, 18) = 6, ebob(6, 30) = 6.
 
 ? coktan
@@ -301,8 +301,8 @@ int main(void) {
     printf("%d %d %d", a, b, t);
 }
 ```
-- 2 2 2
 * 2 4 4
+- 2 2 2
 - 2 4 2
 - 0 2 4
 - 4 4 4

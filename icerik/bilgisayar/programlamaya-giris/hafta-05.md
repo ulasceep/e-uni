@@ -5,34 +5,34 @@
 ? coktan
 C'de iki değerin eşit olup olmadığını kontrol eden operatör hangisidir?
 - =
-* ==
 - !=
+* ==
 - ===
 - :=
 > = atama, == karşılaştırma operatörüdür.
 
 ? coktan
 `int a = 5, b = 10;` için `a < b` ifadesinin değeri nedir?
-* 1
 - 0
 - 5
 - 10
+* 1
 - -1
 > Karşılaştırma doğruysa 1, yanlışsa 0 üretilir.
 
 ? coktan
 Aşağıdaki mantıksal operatörlerden hangisi "VE" anlamına gelir?
 - ||
-* &&
 - !
 - &
 - ==
+* &&
 > && iki koşulun da doğru olmasını ister.
 
 ? coktan
 C'de bir koşul ifadesinin değeri hangi durumda yanlış kabul edilir?
-- Negatif olduğunda
 * 0 olduğunda
+- Negatif olduğunda
 - 1 olduğunda
 - Çift sayı olduğunda
 - Hiçbir zaman
@@ -41,8 +41,8 @@ C'de bir koşul ifadesinin değeri hangi durumda yanlış kabul edilir?
 ? coktan
 switch yapısında hiçbir case eşleşmediğinde hangi bölüm çalışır?
 - İlk case
-- Son case
 * default
+- Son case
 - else
 - Hiçbiri, hata oluşur
 > default bölümü eşleşme olmadığında çalışır.
@@ -50,8 +50,8 @@ switch yapısında hiçbir case eşleşmediğinde hangi bölüm çalışır?
 ? coktan
 `int m = 8; int y = m > 5 ? m * 2 : m / 2;` sonrasında y kaçtır?
 - 4
-* 16
 - 8
+* 16
 - 10
 - 2
 > Koşul doğru olduğundan ilk değer (m · 2) seçilir.
@@ -108,8 +108,8 @@ printf(" %d", x);
 ```
 - A 5
 - B 5
-* B 0
 - A 0
+* B 0
 - Derleme hatası
 > x = 0 bir atamadır; ifadenin değeri 0 (yanlış) olduğundan else çalışır ve x artık 0'dır.
 
@@ -125,10 +125,10 @@ switch (k) {
 }
 ```
 - iki
-* iki uc
 - iki uc diger
 - bir iki uc
 - diger
+* iki uc
 > case 2'den başlanır; break olmadığından case 3 de çalışır, sonra break ile çıkılır.
 
 ? coktan
@@ -138,8 +138,8 @@ if (t > 10) printf("K");
 if (t > 5) printf("L");
 else printf("M");
 ```
-- K
 * KL
+- K
 - KLM
 - L
 - KM
@@ -147,8 +147,8 @@ else printf("M");
 
 ? coktan
 `2 > 1 && 3 > 4 || 5 > 4` ifadesinin değeri nedir?
-* 1
 - 0
+* 1
 - 2
 - 5
 - Derleme hatası
@@ -162,8 +162,8 @@ if (g > 50);
 printf("N");
 ```
 - Hiçbir şey
-* N
 - NN
+* N
 - Derleme hatası
 - 10
 > Koşuldan sonraki ; boş deyimdir; printf koşuldan bağımsız her zaman çalışır.
@@ -171,9 +171,9 @@ printf("N");
 ? coktan
 `printf("%d", 3 < 2 < 1);` deyiminin çıktısı nedir?
 - 0
-* 1
 - 3
 - Derleme hatası
+* 1
 - -1
 > Soldan sağa: 3 < 2 = 0, sonra 0 < 1 = 1. Matematikteki gibi değerlendirilmez.
 
@@ -248,10 +248,10 @@ switch (k) {
 }
 ```
 - diger
-* diger iki
 - bir diger iki
 - Hiçbir şey
 - Derleme hatası
+* diger iki
 > Eşleşme yok → default'a gidilir; break olmadığından alttaki case 2 de çalışır.
 
 ? coktan
@@ -260,8 +260,8 @@ Aşağıdaki kodun çıktısı nedir?
 double d = 0.1 + 0.2;
 printf("%d", d == 0.3);
 ```
-- 1
 * 0
+- 1
 - 0.3
 - Derleme hatası
 - Tanımsız
@@ -278,9 +278,9 @@ printf("%d", d == 0.3);
 
 ? coktan
 `int h = 1; int r = (h == 1) ? 10 : (h == 2) ? 20 : 30;` sonrasında r kaçtır?
-* 10
 - 20
 - 30
+* 10
 - 1
 - Derleme hatası
 > İç içe koşul operatörü sağdan gruplanır; h == 1 doğru olduğu için 10 seçilir.
@@ -292,10 +292,10 @@ int w = 5;
 if (w == 5 || w++) ;
 printf("%d", w);
 ```
-* 5
 - 6
 - 4
 - 0
+* 5
 - Derleme hatası
 > İlk koşul doğru olduğundan || kısa devre yapar; w++ çalışmaz.
 
@@ -309,9 +309,9 @@ printf("%d", u);
 ```
 - 5
 - 10
-* 9
 - 4
 - 8
+* 9
 > u = 10 olur; ikinci if de doğrudur: 10 − 1 = 9.
 
 ? dy

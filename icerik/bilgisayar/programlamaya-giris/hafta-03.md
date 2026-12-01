@@ -15,8 +15,8 @@
 Aşağıdakilerden hangisi geçerli bir C değişken adıdır?
 - 1sayi
 - ogrenci sayisi
-- int
 * _toplam2
+- int
 - not-ort
 > Değişken adı harf veya _ ile başlar; boşluk, tire içermez ve anahtar kelime olamaz.
 
@@ -24,24 +24,24 @@ Aşağıdakilerden hangisi geçerli bir C değişken adıdır?
 Ondalıklı bir sayıyı (ör. 3.75) saklamak için en uygun veri tipi hangisidir?
 - int
 - char
-* double
 - unsigned int
+* double
 - short
 > Ondalıklı sayılar float veya double ile saklanır; double daha hassastır.
 
 ? coktan
 `2 + 3 * 4 - 6 / 2` ifadesinin değeri nedir?
 - 7
-* 11
 - 17
 - 14
 - 8
+* 11
 > Önce çarpma ve bölme: 2 + 12 − 3 = 11.
 
 ? coktan
 `int x = 5; x += 3; x *= 2;` deyimlerinden sonra x kaçtır?
-- 13
 * 16
+- 13
 - 10
 - 11
 - 8
@@ -50,8 +50,8 @@ Ondalıklı bir sayıyı (ör. 3.75) saklamak için en uygun veri tipi hangisidi
 ? coktan
 Tek bir karakteri printf ile yazdırmak için hangi biçim belirteci kullanılır?
 - %d
-- %f
 * %c
+- %f
 - %s
 - %x
 > %c karakter, %d tam sayı, %f ondalıklı sayı, %s karakter dizisi içindir.
@@ -101,8 +101,8 @@ Bir öğrencinin üç sınav notu int değişkenlerde 70, 85 ve 90 olarak tutulu
 ? coktan
 `int a = 10, b = 3;` için `printf("%f", (float)(a / b));` çıktısı nedir?
 - 3.333333
-* 3.000000
 - 3
+* 3.000000
 - 3.33
 - 0.000000
 > Önce parantez içi tam sayı bölmesi yapılır (3), sonra float'a çevrilir.
@@ -110,9 +110,9 @@ Bir öğrencinin üç sınav notu int değişkenlerde 70, 85 ve 90 olarak tutulu
 ? coktan
 `int k = 3.7;` tanımından sonra k'nin değeri nedir?
 - 4
-* 3
 - 3.7
 - Derleme hatası
+* 3
 - 0
 > Ondalıklı değer int'e atanırken ondalık kısım atılır (yuvarlanmaz).
 
@@ -120,15 +120,15 @@ Bir öğrencinin üç sınav notu int değişkenlerde 70, 85 ve 90 olarak tutulu
 `printf("%c", 'A' + 2);` deyiminin çıktısı nedir?
 - 67
 - A2
-* C
 - B
 - 'A'+2
+* C
 > 'A' = 65, 65 + 2 = 67 = 'C'.
 
 ? coktan
 `17 % 5 * 2` ifadesinin değeri nedir?
-- 1
 * 4
+- 1
 - 7
 - 2
 - 0
@@ -146,8 +146,8 @@ Bir öğrencinin üç sınav notu int değişkenlerde 70, 85 ve 90 olarak tutulu
 ? coktan
 `float f = 1 / 3;` sonrasında `printf("%f", f);` ne yazar?
 - 0.333333
-* 0.000000
 - 0.330000
+* 0.000000
 - 1.000000
 - Derleme hatası
 > 1 / 3 iki int bölmesidir ve 0 verir; 0 sonra float'a atanır.
@@ -216,25 +216,25 @@ Kilogram cinsinden ağırlığı ve metre cinsinden boyu alınan bir kişinin v�
 ? coktan
 `printf("%d %d", -7 / 2, -7 % 2);` deyiminin çıktısı nedir?
 - -4 1
-* -3 -1
 - -3 1
 - -4 -1
+* -3 -1
 - -3.5 -1
 > C'de tam sayı bölmesi sıfıra doğru keser (−3); kalanın işareti bölünenle aynıdır (−1). (−3) · 2 + (−1) = −7.
 
 ? coktan
 `(2 + 3) * (4 - 6) / 2` ifadesinin değeri nedir?
 - 5
-* -5
 - -10
 - 0
 - -4
+* -5
 > 5 · (−2) = −10, −10 / 2 = −5.
 
 ? coktan
 `unsigned char uc = 255; uc = uc + 1;` sonrasında `printf("%d", uc);` ne yazar?
-- 256
 * 0
+- 256
 - 255
 - -1
 - Derleme hatası
@@ -252,8 +252,8 @@ Kilogram cinsinden ağırlığı ve metre cinsinden boyu alınan bir kişinin v�
 ? coktan
 `9 / 2 * 2 + 9 % 2` ifadesinin değeri nedir?
 - 8
-* 9
 - 10
+* 9
 - 9.5
 - 1
 > 9 / 2 = 4, 4 · 2 = 8, 9 % 2 = 1 ⇒ 9. Genel olarak (a / b) · b + a % b = a.
@@ -262,8 +262,8 @@ Kilogram cinsinden ağırlığı ve metre cinsinden boyu alınan bir kişinin v�
 Aşağıdakilerden hangisi C'de tanımsız davranışa yol açar?
 - x = x + 1;
 - y = x++;
-* x = x++ + ++x;
 - x += 2;
+* x = x++ + ++x;
 - y = (x > 3) ? 1 : 0;
 > Aynı değişkeni bir ifadede birden fazla kez değiştirmek tanımsız davranıştır; sonuç derleyiciye göre değişir.
 

@@ -14,8 +14,8 @@ Farklı veri tiplerindeki ilişkili verileri tek bir tip altında toplamak için
 ? coktan
 `struct Nokta p = {3, 4};` için p'nin x üyesine nasıl erişilir?
 - p->x
-* p.x
 - p[x]
+* p.x
 - p::x
 - x.p
 > Yapı değişkeninin üyesine nokta operatörüyle erişilir.
@@ -23,25 +23,25 @@ Farklı veri tiplerindeki ilişkili verileri tek bir tip altında toplamak için
 ? coktan
 Yapı işaretçisi `ps` ile bir üyeye erişmek için hangi operatör kullanılır?
 - .
-* ->
 - ::
 - *.
+* ->
 - &
 > ps->uye, (*ps).uye ile aynıdır.
 
 ? coktan
 `typedef struct { int pay, payda; } Kesir;` tanımından sonra bir değişken nasıl tanımlanır?
 - struct Kesir k;
-* Kesir k;
 - typedef k;
 - Kesir.k;
 - new Kesir k;
+* Kesir k;
 > typedef yapıya kısa bir tip adı verir.
 
 ? coktan
 Bir struct tanımının sonunda hangi karakter zorunludur?
-- :
 * ;
+- :
 - }
 - .
 - Hiçbiri
@@ -49,8 +49,8 @@ Bir struct tanımının sonunda hangi karakter zorunludur?
 
 ? coktan
 `struct Nokta p = {3, 4}; struct Nokta q = p; q.x = 100;` sonrasında p.x kaçtır?
-* 3
 - 100
+* 3
 - 4
 - 0
 - Tanımsız
@@ -104,9 +104,9 @@ Aşağıdaki kodun çıktısı nedir?
 void kaydir(struct Nokta n) { n.x += 10; }
 // main: struct Nokta p = {3, 4}; kaydir(p); printf("%d", p.x);
 ```
-* 3
 - 13
 - 10
+* 3
 - 4
 - Tanımsız
 > Yapı değer ile gönderildi; fonksiyon kopyayı değiştirdi.
@@ -114,25 +114,25 @@ void kaydir(struct Nokta n) { n.x += 10; }
 ? coktan
 `void kaydirP(struct Nokta *n) { n->x += 10; }` fonksiyonu `kaydirP(&p)` ile çağrılırsa (p.x = 3) p.x ne olur?
 - 3
-* 13
 - 10
 - 30
+* 13
 - Derleme hatası
 > Adres gönderildiği için fonksiyon asıl yapıyı değiştirir.
 
 ? coktan
 `Ogrenci *ps = &s[1];` iken `(*ps).no` yerine hangisi yazılabilir?
 - *ps.no
-* ps->no
 - ps.no
 - &ps->no
 - ps[no]
+* ps->no
 > *ps.no önce ps.no'yu dener ve hatalıdır; ps->no doğru kısaltmadır.
 
 ? coktan
 Kesir toplama fonksiyonu sadeleştirme yaparak 1/2 + 1/3 için ne döndürür?
-- 2/5
 * 5/6
+- 2/5
 - 2/6
 - 1/6
 - 5/5
@@ -141,8 +141,8 @@ Kesir toplama fonksiyonu sadeleştirme yaparak 1/2 + 1/3 için ne döndürür?
 ? coktan
 `typedef struct { int saat, dk; } Zaman;` ile 23:45'e 30 dakika ekleyen (24 saatlik) fonksiyon hangi sonucu vermelidir?
 - 23:75
-- 24:15
 * 00:15
+- 24:15
 - 00:75
 - 01:15
 > Toplam dakika 1455 → (1455 / 60) % 24 = 0 saat, 1455 % 60 = 15 dakika.
@@ -201,26 +201,26 @@ Bir yapı dizisindeki öğrencilerin ortalamasını ve ortalaması 70 ve üstü 
 ? coktan
 `struct { char c; int i; } x;` için tipik bir sistemde sizeof(x) kaçtır?
 - 5
-* 8
 - 4
 - 6
+* 8
 - 1
 > Derleyici int'i 4'ün katı adrese hizalamak için c'den sonra 3 dolgu baytı ekler.
 
 ? coktan
 `Ogrenci s[3]; Ogrenci *ps = s;` için `(ps + 2)->no` ifadesi neye eşittir?
 - s[0].no + 2
-* s[2].no
 - s.no[2]
 - ps->no + 2
 - Tanımsız
+* s[2].no
 > ps + 2, dizinin 2 numaralı elemanını gösterir.
 
 ? coktan
 Aşağıdakilerden hangisi geçersizdir (derleme hatası verir)?
+* if (a == b) …
 - struct Nokta a = {1, 2}, b = a;
 - a.x = b.x + 1;
-* if (a == b) …
 - struct Nokta *p = &a; p->y = 5;
 - struct Nokta d[2] = {{1, 2}, {3, 4}};
 > Yapılar == ile karşılaştırılamaz.
@@ -237,8 +237,8 @@ Bir yapı içinde dizi bulunuyorsa (char ad[20]) yapı ataması `t = s;` sonras�
 ? coktan
 `struct Nokta dizi[3] = {{0, 0}, {3, 4}, {6, 8}};` noktalarını sırayla birleştiren yolun toplam uzunluğu nedir?
 - 5
-* 10
 - 14
+* 10
 - 7
 - 12
 > (0,0)→(3,4): 5, (3,4)→(6,8): 5 ⇒ 10.
@@ -246,9 +246,9 @@ Bir yapı içinde dizi bulunuyorsa (char ad[20]) yapı ataması `t = s;` sonras�
 ? coktan
 Kendi tipinde bir üye içeren `struct Dugum { int veri; struct Dugum sonraki; };` tanımı için doğru ifade hangisidir?
 - Geçerlidir, bağlı liste böyle yapılır
-* Geçersizdir; yapı kendini içeremez, ama kendine işaretçi (struct Dugum *sonraki) içerebilir
 - Geçerlidir ama yavaştır
 - Yalnızca typedef ile geçerlidir
+* Geçersizdir; yapı kendini içeremez, ama kendine işaretçi (struct Dugum *sonraki) içerebilir
 - Geçersizdir; yapılar işaretçi içeremez
 > Kendini içeren yapının boyutu sonsuz olurdu; işaretçinin boyutu ise sabittir. Bağlı listeler bu yolla kurulur.
 

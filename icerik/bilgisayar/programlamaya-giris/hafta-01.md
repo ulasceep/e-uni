@@ -4,17 +4,17 @@
 
 ? coktan
 Akış diyagramında karar (koşul) adımı hangi sembolle gösterilir?
+* Eşkenar dörtgen (baklava)
 - Dikdörtgen
 - Oval
 - Paralelkenar
-* Eşkenar dörtgen (baklava)
 - Küçük daire
 > Karar sembolünden Evet/Hayır olmak üzere iki çıkış vardır.
 
 ? coktan
 Akış diyagramında veri okuma ve sonuç yazma hangi sembolle gösterilir?
-* Paralelkenar
 - Dikdörtgen
+* Paralelkenar
 - Oval
 - Eşkenar dörtgen
 - Altıgen
@@ -23,8 +23,8 @@ Akış diyagramında veri okuma ve sonuç yazma hangi sembolle gösterilir?
 ? coktan
 Bir algoritmanın belirli sayıda adımdan sonra mutlaka bitmesi hangi özelliğidir?
 - Kesinlik
-* Sonluluk
 - Etkinlik
+* Sonluluk
 - Genellik
 - Girdi
 > Sonsuza kadar süren bir adım dizisi algoritma sayılmaz.
@@ -32,25 +32,25 @@ Bir algoritmanın belirli sayıda adımdan sonra mutlaka bitmesi hangi özelliğ
 ? coktan
 a ← 5, b ← 3 iken sırasıyla a ← a + b ve b ← a − b işlemleri yapılıyor. Son durumda a ve b nedir?
 - a = 8, b = 3
-* a = 8, b = 5
 - a = 5, b = 3
 - a = 3, b = 5
+* a = 8, b = 5
 - a = 8, b = 2
 > a = 8 olur; sonra b = 8 − 3 = 5.
 
 ? coktan
 Sözde kodda "x ← x + 1" ifadesi ne anlama gelir?
 - x ile x + 1 eşit midir diye sorar
-* x'in değerini bir artırır
 - x'i sıfırlar
 - x'i ekrana yazar
 - Hata verir
+* x'in değerini bir artırır
 > ← atamadır: sağdaki x + 1 hesaplanır ve x'e yazılır.
 
 ? coktan
 Akış diyagramında başla ve bitir adımları hangi sembolle gösterilir?
-- Dikdörtgen
 * Oval (elips)
+- Dikdörtgen
 - Paralelkenar
 - Eşkenar dörtgen
 - Ok
@@ -110,8 +110,8 @@ toplam ← 0, i ← 1; i ≤ 5 olduğu sürece toplam ← toplam + i, i ← i + 
 ? coktan
 s ← 0, i ← 1; i ≤ 10 olduğu sürece s ← s + i, i ← i + 3. Döngü bitince s kaçtır?
 - 12
-* 22
 - 35
+* 22
 - 13
 - 18
 > i = 1, 4, 7, 10 değerlerini alır: 1 + 4 + 7 + 10 = 22.
@@ -120,24 +120,24 @@ s ← 0, i ← 1; i ≤ 10 olduğu sürece s ← s + i, i ← i + 3. Döngü bit
 f ← 1, i ← 1; i ≤ 4 olduğu sürece f ← f · i, i ← i + 1. Sonuçta f kaçtır?
 - 4
 - 10
-* 24
 - 120
+* 24
 - 6
 > f = 1 · 1 · 2 · 3 · 4 = 24 (4!).
 
 ? coktan
 x ← 20, sayac ← 0; x > 1 olduğu sürece x ← x div 2 (tam bölme), sayac ← sayac + 1. Sonuçta sayac kaçtır?
 - 3
-* 4
 - 5
 - 10
 - 2
+* 4
 > x: 20 → 10 → 5 → 2 → 1; dört kez bölünür.
 
 ? coktan
 s ← 1234, t ← 0; s > 0 olduğu sürece t ← t + s mod 10, s ← s div 10. Sonuçta t kaçtır?
-- 4
 * 10
+- 4
 - 1234
 - 24
 - 4321
@@ -202,8 +202,8 @@ Klavyeden girilen 10 sayının en büyüğünü bulan algoritmayı sözde kodla 
 ? coktan
 a ← 252, b ← 105; b ≠ 0 olduğu sürece k ← a mod b, a ← b, b ← k. Döngü kaç kez çalışır?
 - 2
-* 3
 - 4
+* 3
 - 5
 - 21
 > (252,105) → (105,42) → (42,21) → (21,0): üç tur.
@@ -211,25 +211,25 @@ a ← 252, b ← 105; b ≠ 0 olduğu sürece k ← a mod b, a ← b, b ← k. D
 ? coktan
 Onluk 13 sayısının ikili (2 tabanında) karşılığı nedir?
 - 1011
-* 1101
 - 1110
 - 1001
+* 1101
 - 1100
 > 13 = 8 + 4 + 1 ⇒ 1101.
 
 ? coktan
 5 elemanlı [5, 1, 4, 2, 8] dizisinde kabarcık sıralamanın ilk geçişi (komşu elemanları karşılaştırıp gerekirse takas etme) sonunda dizi nasıl olur?
 - [1, 2, 4, 5, 8]
-* [1, 4, 2, 5, 8]
 - [1, 5, 4, 2, 8]
 - [5, 1, 4, 2, 8]
 - [1, 4, 5, 2, 8]
+* [1, 4, 2, 5, 8]
 > (5,1) takas → (5,4) takas → (5,2) takas → (5,8) takas yok: [1, 4, 2, 5, 8].
 
 ? coktan
 i ← 1; i ≤ 100 olduğu sürece i ← i · 2 döngüsü kaç kez çalışır?
-- 6
 * 7
+- 6
 - 8
 - 50
 - 100
@@ -238,8 +238,8 @@ i ← 1; i ≤ 100 olduğu sürece i ← i · 2 döngüsü kaç kez çalışır?
 ? coktan
 Aşağıdakilerden hangisi bir algoritma olarak kabul edilemez?
 - Bir dizinin elemanlarını toplayan adımlar
-- İki sayının EBOB'unu bulan Öklid yöntemi
 * "Sayıyı 1 artır ve başa dön" adımlarından oluşan, hiçbir durma koşulu olmayan dizi
+- İki sayının EBOB'unu bulan Öklid yöntemi
 - Bir sayının tek/çift olduğunu söyleyen adımlar
 - 1'den 10'a kadar sayıları yazan adımlar
 > Durma koşulu olmayan adım dizisi sonluluk özelliğini sağlamaz.
@@ -247,8 +247,8 @@ Aşağıdakilerden hangisi bir algoritma olarak kabul edilemez?
 ? coktan
 x ← 1, y ← 1; 5 kez tekrarla: z ← x + y, x ← y, y ← z. Sonunda y kaçtır?
 - 8
-* 13
 - 21
+* 13
 - 5
 - 11
 > (x, y): (1,1) → (1,2) → (2,3) → (3,5) → (5,8) → (8,13); Fibonacci.

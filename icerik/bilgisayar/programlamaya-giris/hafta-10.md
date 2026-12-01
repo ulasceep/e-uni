@@ -6,17 +6,17 @@
 `int a[2][3] = {{1, 2, 3}, {4, 5, 6}};` için a[1][2] kaçtır?
 - 2
 - 3
-- 5
 * 6
+- 5
 - 4
 > 1 numaralı satır (ikinci satır) {4, 5, 6}, 2 numaralı sütun 6'dır.
 
 ? coktan
 `int m[4][5];` dizisinde toplam kaç eleman vardır?
 - 9
-* 20
 - 4
 - 5
+* 20
 - 30
 > 4 satır · 5 sütun = 20.
 
@@ -24,15 +24,15 @@
 `int b[3][3] = {1, 2, 3, 4, 5, 6, 7, 8, 9};` için b[1][1] kaçtır?
 - 2
 - 4
-* 5
 - 1
 - 9
+* 5
 > Satır satır doldurulur: ikinci satır {4, 5, 6}.
 
 ? coktan
 2B bir dizinin tüm elemanlarını gezmek için genellikle hangi yapı kullanılır?
-- Tek bir for döngüsü
 * İç içe iki döngü
+- Tek bir for döngüsü
 - switch
 - Özyineleme zorunludur
 - do-while yasaktır
@@ -41,8 +41,8 @@
 ? coktan
 3×3'lük bir matriste ana köşegen elemanları hangi koşulu sağlar?
 - i < j
-- i > j
 * i == j
+- i > j
 - i + j == 2
 - j == 0
 > Ana köşegen: a[0][0], a[1][1], a[2][2].
@@ -50,8 +50,8 @@
 ? coktan
 `int c[2][3] = {{1}, {4, 5}};` için c[0][2] ve c[1][1] nedir?
 - 1 ve 4
-* 0 ve 5
 - 0 ve 0
+* 0 ve 5
 - Çöp değer ve 5
 - 3 ve 5
 > Eksik elemanlar 0 olur: {1, 0, 0}, {4, 5, 0}.
@@ -101,26 +101,26 @@ Bir 3×4 matristeki en büyük elemanı ve bulunduğu satır-sütun konumunu bul
 ? coktan
 `{{1, 2}, {3, 4}} × {{5, 6}, {7, 8}}` matris çarpımının sonucu nedir?
 - {{5, 12}, {21, 32}}
-* {{19, 22}, {43, 50}}
 - {{6, 8}, {10, 12}}
 - {{23, 34}, {31, 46}}
+* {{19, 22}, {43, 50}}
 - {{19, 43}, {22, 50}}
 > C[0][0] = 1·5 + 2·7 = 19, C[0][1] = 1·6 + 2·8 = 22, C[1][0] = 3·5 + 4·7 = 43, C[1][1] = 3·6 + 4·8 = 50.
 
 ? coktan
 3×4'lük bir A matrisi ile çarpılabilmesi için B matrisinin boyutu ne olmalıdır (A × B)?
 - 3×4
-* 4×n (herhangi n)
 - n×3
 - 3×3
 - 4×3 olması zorunlu
+* 4×n (herhangi n)
 > A'nın sütun sayısı (4), B'nin satır sayısına eşit olmalıdır.
 
 ? coktan
 `int p[4][4]; for (i) for (j) p[i][j] = i * 4 + j;` için p[2][3] kaçtır?
+* 11
 - 9
 - 10
-* 11
 - 14
 - 5
 > 2 · 4 + 3 = 11.
@@ -137,8 +137,8 @@ Bir 3×4 matristeki en büyük elemanı ve bulunduğu satır-sütun konumunu bul
 ? coktan
 {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}} matrisinde köşegenin üstündeki (i < j) elemanların toplamı kaçtır?
 - 15
-* 11
 - 19
+* 11
 - 6
 - 45
 > a[0][1] + a[0][2] + a[1][2] = 2 + 3 + 6 = 11.
@@ -147,8 +147,8 @@ Bir 3×4 matristeki en büyük elemanı ve bulunduğu satır-sütun konumunu bul
 n×n iki matrisin standart algoritmayla çarpımında toplam kaç çarpma işlemi yapılır?
 - n
 - n²
-* n³
 - 2n
+* n³
 - n² + n
 > Sonuçtaki n² elemanın her biri için n çarpma yapılır.
 
@@ -197,17 +197,17 @@ Pascal üçgeninin ilk 5 satırını 2B dizi kullanarak oluşturan kodu yazını
 ? coktan
 `int q[2][3] = {{1, 2, 3}, {4, 5, 6}}; int *pp = &q[0][0];` için pp[4] kaçtır?
 - 4
-* 5
 - 3
 - 6
 - Tanımsız
+* 5
 > Satır satır yerleşimde 4. konum (0'dan) q[1][1] = 5'tir.
 
 ? coktan
 3×3 matris b = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}} için r[j][2 − i] = b[i][j] ile oluşturulan r matrisinin ilk satırı nedir?
+* 7 4 1
 - 1 2 3
 - 3 6 9
-* 7 4 1
 - 9 8 7
 - 1 4 7
 > Bu dönüşüm matrisi saat yönünde 90° döndürür: ilk satır 7 4 1.
@@ -215,8 +215,8 @@ Pascal üçgeninin ilk 5 satırını 2B dizi kullanarak oluşturan kodu yazını
 ? coktan
 `int d3[2][2][2] = {{{1, 2}, {3, 4}}, {{5, 6}, {7, 8}}};` için d3[1][0][1] kaçtır?
 - 2
-- 4
 * 6
+- 4
 - 7
 - 3
 > İkinci blok {{5, 6}, {7, 8}}, onun ilk satırı {5, 6}, ikinci elemanı 6.
@@ -224,8 +224,8 @@ Pascal üçgeninin ilk 5 satırını 2B dizi kullanarak oluşturan kodu yazını
 ? coktan
 `int a[3][4];` dizisinde a[2][1] elemanı bellekte dizinin başından itibaren kaçıncı int konumundadır (0'dan sayarak)?
 - 7
-* 9
 - 6
+* 9
 - 10
 - 3
 > i · sütunSayısı + j = 2 · 4 + 1 = 9.
@@ -233,19 +233,19 @@ Pascal üçgeninin ilk 5 satırını 2B dizi kullanarak oluşturan kodu yazını
 ? coktan
 Kare bir matrisi yerinde devirmek için iç döngü `for (j = 0; j < n; j++)` ile yazılırsa sonuç ne olur?
 - Doğru devrik elde edilir
-* Matris değişmeden kalır
 - Yalnızca köşegen değişir
 - Matris 90° döner
+* Matris değişmeden kalır
 - Program çöker
 > Her çift iki kez takas edildiği için değişiklikler geri alınır.
 
 ? coktan
 1000×1000'lik bir int matrisini satır satır gezmek, sütun sütun gezmekten genellikle daha hızlıdır. Bunun nedeni nedir?
 - Satır sayısının daha az olması
-* Satır satır gezinin bellekte ardışık adreslere erişmesi ve önbelleği (cache) verimli kullanması
 - Derleyicinin sütunları desteklememesi
 - int'in 4 bayt olması
 - Hiçbir fark yoktur
+* Satır satır gezinin bellekte ardışık adreslere erişmesi ve önbelleği (cache) verimli kullanması
 > Row-major yerleşimde aynı satırdaki elemanlar yan yanadır; önbelleğe birlikte yüklenirler.
 
 ? dy
