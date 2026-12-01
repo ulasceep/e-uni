@@ -1,10 +1,11 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { OTURUM_CEREZI } from "@/lib/supabase/ayar";
+import { ONIZLEME_CEREZI, onizlemeCerezi, onizlemeSifresi, sabitZamanliEsit } from "@/lib/onizleme";
 
 // Giriş gerektirmeyen sayfalar
 const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth", "/eposta-iptal", "/rehber"];
-const ACIK_API = ["/api/kayit", "/api/giris", "/api/giris/dogrula", "/api/giris/yeniden", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum", "/api/eposta-iptal"];
+const ACIK_API = ["/api/kayit", "/api/giris", "/api/giris/dogrula", "/api/giris/yeniden", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum", "/api/eposta-iptal", "/api/onizleme"];
 // Tarayıcının kendiliğinden (çerez/şifre olmadan) istediği dosyalar ve zamanlanmış görevler.
 // Zamanlanmış görevler kendi gizli anahtarıyla (CRON_SECRET) korunur.
 const HER_ZAMAN_ACIK = ["/manifest.webmanifest", "/sw.js", "/robots.txt", "/sitemap.xml", "/api/ziyaret"];
@@ -41,20 +42,6 @@ function sifreDogruMu(baslik: string | null, beklenen: string) {
   return sabitZamanliEsit(cozulen.slice(cozulen.indexOf(":") + 1), beklenen);
 }
 
-function sabitZamanliEsit(gelen: string, beklenen: string) {
-  if (gelen.length !== beklenen.length) return false;
-  let fark = 0;
-  for (let i = 0; i < gelen.length; i++) fark |= gelen.charCodeAt(i) ^ beklenen.charCodeAt(i);
-  return fark === 0;
-}
-
-/** Önizleme çerezi: şifrenin kendisi değil, şifreden türetilmiş özet saklanır */
-const ONIZLEME_CEREZI = "euni_onizleme";
-async function onizlemeCerezi(sifre: string) {
-  const ozet = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`e-uni-onizleme:${sifre}`));
-  return Array.from(new Uint8Array(ozet), (b) => b.toString(16).padStart(2, "0")).join("");
-}
-
 /** Önizleme şifre formu (marka renkleriyle, dış dosya gerektirmeyen tek sayfa) */
 function onizlemeFormu(hatali: boolean) {
   const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -65,11 +52,11 @@ h1{margin:0 0 6px;font-size:22px}p{margin:0 0 18px;color:#4b5683;font-size:14px}
 input{width:100%;box-sizing:border-box;padding:12px 14px;border:1.5px solid #cfd6f2;border-radius:12px;font-size:16px}
 button{margin-top:14px;width:100%;padding:12px;border:0;border-radius:12px;background:rgb(31,108,186);color:#fff;font-size:16px;font-weight:600}
 .h{color:#c0392b;font-size:14px;margin:10px 0 0}</style></head><body>
-<form method="post" action="/onizleme"><h1>e-üni ekip girişi</h1><p>Site açılmadan önce önizleme için şifreyi girin.</p>
+<form method="post" action="/api/onizleme"><h1>e-üni ekip girişi</h1><p>Site açılmadan önce önizleme için şifreyi girin.</p>
 <input type="password" name="sifre" autocomplete="current-password" placeholder="Önizleme şifresi" required autofocus>
 ${hatali ? '<p class="h">Şifre yanlış, tekrar deneyin.</p>' : ""}<button type="submit">Siteye gir</button></form></body></html>`;
   return new NextResponse(html, {
-    status: hatali ? 401 : 200,
+    status: 200,
     headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex", "cache-control": "no-store" },
   });
 }
@@ -114,25 +101,16 @@ export async function middleware(req: NextRequest) {
   }
   // Açılış öncesi mod: SITE_SIFRESI tanımlıysa ziyaretçiler "Çok yakında" sayfasını görür (şifre penceresi çıkmaz).
   // Ekip /onizleme adresinde şifreyi bir kez girer; tarayıcıya 30 günlük önizleme çerezi yazılır ve site tamamen açılır.
-  const siteSifresi = process.env.SITE_SIFRESI;
-  if (siteSifresi && req.nextUrl.pathname !== "/api/odeme/bildirim" && !herZamanAcikMi(req.nextUrl.pathname)) {
+  const siteSifresi = onizlemeSifresi();
+  const kapiDisi = ["/api/odeme/bildirim", "/api/onizleme"].includes(req.nextUrl.pathname);
+  if (siteSifresi && !kapiDisi && !herZamanAcikMi(req.nextUrl.pathname)) {
     const beklenenCerez = await onizlemeCerezi(siteSifresi);
     const cerezVar = req.cookies.get(ONIZLEME_CEREZI)?.value === beklenenCerez;
     const sifreVar = sifreDogruMu(req.headers.get("authorization"), siteSifresi);
     if (req.nextUrl.pathname === "/onizleme") {
       // Telefonlarda ve uygulama içi tarayıcılarda şifre penceresi çıkmayabildiği için basit bir şifre formu gösterilir.
-      let formSifresiDogru = false;
-      if (req.method === "POST") {
-        const site = req.headers.get("sec-fetch-site");
-        if (site && site !== "same-origin") return new NextResponse("İstek reddedildi.", { status: 403 });
-        const gelen = String((await req.formData().catch(() => null))?.get("sifre") ?? "");
-        formSifresiDogru = sabitZamanliEsit(gelen, siteSifresi);
-        if (!formSifresiDogru) {
-          await new Promise((r) => setTimeout(r, 800)); // tahmin denemelerini yavaşlatır
-          return onizlemeFormu(true);
-        }
-      }
-      if (!sifreVar && !cerezVar && !formSifresiDogru) return onizlemeFormu(false);
+      // Form /api/onizleme'ye gönderilir; şifre orada kontrol edilip çerez yazılır.
+      if (!sifreVar && !cerezVar) return onizlemeFormu(req.nextUrl.searchParams.get("hata") === "1");
       const ana = req.nextUrl.clone(); ana.pathname = "/"; ana.search = "";
       const y = NextResponse.redirect(ana, 303);
       y.cookies.set(ONIZLEME_CEREZI, beklenenCerez, { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production", path: "/", maxAge: 60 * 60 * 24 * 30 });
