@@ -250,3 +250,10 @@ Birleştirmeli sıralamanın (merge sort) adım sayısı T(n) = 2T(n/2) + n, T(1
 aₙ = 2aₙ₋₁ + n, a₀ = 1 bağıntısını çözünüz.
 = Homojen: α2ⁿ. f(n) = n (doğrusal), 1 kök değil ⇒ aₙ⁽ᵖ⁾ = An + B. Yerine: An + B = 2(A(n − 1) + B) + n = (2A + 1)n − 2A + 2B. Katsayılar: A = 2A + 1 ⇒ A = −1; B = −2A + 2B ⇒ B = 2A = −2. Özel: −n − 2. Genel: aₙ = α2ⁿ − n − 2. a₀ = 1 ⇒ α − 2 = 1 ⇒ α = 3. aₙ = 3 · 2ⁿ − n − 2. Kontrol: a₁ = 2 + 1 = 3 = 6 − 3 ✓; a₂ = 6 + 2 = 8 = 12 − 4 ✓. Puanlama: özel çözüm biçimi 2, katsayılar 4, sabit 2, kontrol 2.
 > Polinom f(n) için aynı dereceden genel polinom denenir.
+
+## orta
+
+? klasik
+aₙ = 6aₙ₋₁ − 9aₙ₋₂, a₀ = 1, a₁ = 6 bağıntısını çözünüz ve a₄'ü iki yoldan hesaplayınız.
+= r² − 6r + 9 = 0 ⇒ (r − 3)² = 0 ⇒ r = 3 (çift kat). aₙ = (α + βn)3ⁿ. a₀ = 1 ⇒ α = 1. a₁ = 6 ⇒ 3(1 + β) = 6 ⇒ β = 1. aₙ = (n + 1)3ⁿ. Bağıntıdan: a₂ = 36 − 9 = 27, a₃ = 162 − 54 = 108, a₄ = 648 − 243 = 405. Formülden: a₄ = 5 · 81 = 405 ✓. Puanlama: kök 3, genel çözüm 2, sabitler 2, kontrol 3.
+> Çakışık kökte genel çözüme n · rⁿ terimi eklenir.
