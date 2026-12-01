@@ -1,0 +1,218 @@
+{
+  "dersler": [
+    "programlamaya-giris-python"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Algoritma Kavramı ve Akış Diyagramları",
+      "altKonular": [
+        "Problem çözme adımları",
+        "Algoritma ve özellikleri",
+        "Sözde kod (pseudocode)",
+        "Akış diyagramı sembolleri",
+        "Algoritma izleme (trace)"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir problemi adım adım algoritmaya dönüştürebilmek",
+        "Akış diyagramı çizip izleyebilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Python Ortamı ve İlk Program",
+      "altKonular": [
+        "Yorumlayıcı ve derleyici farkı",
+        "Python kurulumu, IDLE ve etkileşimli kabuk",
+        "print fonksiyonu",
+        "Yorum satırları ve girinti",
+        "Sözdizimi, çalışma zamanı ve mantık hataları"
+      ],
+      "ogrenmeHedefleri": [
+        "İlk Python programını yazıp çalıştırabilmek",
+        "Hata mesajlarını okuyabilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Değişkenler, Veri Tipleri ve Operatörler",
+      "altKonular": [
+        "Değişken ve dinamik tipleme",
+        "int, float, str, bool",
+        "Aritmetik operatörler: /, //, %, **",
+        "Operatör önceliği",
+        "Tür dönüşümü: int(), float(), str()"
+      ],
+      "ogrenmeHedefleri": [
+        "Uygun veri tipini kullanabilmek",
+        "İfadelerin değerini öncelik kurallarıyla hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Girdi-Çıktı ve String Biçimlendirme",
+      "altKonular": [
+        "input ile veri alma",
+        "input'un str döndürmesi ve dönüşüm",
+        "print'te sep ve end",
+        "f-string ile biçimlendirme",
+        "Ondalık basamak ve hizalama"
+      ],
+      "ogrenmeHedefleri": [
+        "Kullanıcıdan veri alıp işleyebilmek",
+        "Biçimli çıktı üretebilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Koşul Yapıları (if, elif, else)",
+      "altKonular": [
+        "Karşılaştırma ve mantıksal operatörler (and, or, not)",
+        "if, elif, else",
+        "Girinti ve bloklar",
+        "İç içe koşullar",
+        "Koşul ifadesi (x if k else y) ve zincirleme karşılaştırma"
+      ],
+      "ogrenmeHedefleri": [
+        "Karar yapılarıyla dallanan programlar yazabilmek",
+        "Mantıksal ifadeleri değerlendirebilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Döngüler (while, for, range)",
+      "altKonular": [
+        "while döngüsü",
+        "for döngüsü ve range",
+        "break ve continue",
+        "Döngülerde else",
+        "İç içe döngüler"
+      ],
+      "ogrenmeHedefleri": [
+        "Tekrarlı işlemleri döngüyle yazabilmek",
+        "Döngü izlemesi yapıp çıktıyı bulabilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Fonksiyonlar",
+      "altKonular": [
+        "def ile fonksiyon tanımı",
+        "Parametre, argüman ve return",
+        "Varsayılan ve isimli parametreler",
+        "Birden fazla değer döndürme",
+        "Yerel ve global kapsam"
+      ],
+      "ogrenmeHedefleri": [
+        "Problemi fonksiyonlara bölebilmek",
+        "Kapsam kurallarını açıklayabilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Özyinelemeli Fonksiyonlar",
+      "altKonular": [
+        "Özyineleme kavramı ve temel durum",
+        "Faktöriyel ve Fibonacci",
+        "Çağrı yığını ve özyineleme sınırı",
+        "Özyineleme ile yineleme karşılaştırması",
+        "Özyinelemeli izleme"
+      ],
+      "ogrenmeHedefleri": [
+        "Özyinelemeli fonksiyon yazabilmek",
+        "Özyinelemeli çağrıları izleyebilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Listeler",
+      "altKonular": [
+        "Liste oluşturma ve indisleme",
+        "Negatif indis ve dilimleme",
+        "append, insert, remove, pop",
+        "Listede toplam, en büyük, arama",
+        "Sıralama: sort, sorted ve kabarcık sıralama"
+      ],
+      "ogrenmeHedefleri": [
+        "Listelerle temel algoritmaları yazabilmek",
+        "Liste metotlarını doğru kullanabilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Demetler, Kümeler ve Sözlükler",
+      "altKonular": [
+        "Demet (tuple) ve değişmezlik",
+        "Küme (set) ve küme işlemleri",
+        "Sözlük (dict): anahtar-değer",
+        "Sözlükte gezinme: keys, values, items",
+        "Frekans sayma"
+      ],
+      "ogrenmeHedefleri": [
+        "Uygun veri yapısını seçebilmek",
+        "Sözlükle sayma ve gruplama yapabilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "String İşlemleri",
+      "altKonular": [
+        "String indisleme ve dilimleme",
+        "String'lerin değişmezliği",
+        "upper, lower, strip, replace, find, count",
+        "split ve join",
+        "String algoritmaları: palindrom, sesli harf, ters çevirme"
+      ],
+      "ogrenmeHedefleri": [
+        "String metotlarını kullanabilmek",
+        "Metin işleyen programlar yazabilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Liste Üreteçleri ve İç İçe Listeler",
+      "altKonular": [
+        "Liste üreteci (list comprehension)",
+        "Koşullu liste üreteci",
+        "İç içe listeler ve matrisler",
+        "Matris toplama, devrik ve çarpma",
+        "Kopyalama: atama, copy ve [[0]*n]*m tuzağı"
+      ],
+      "ogrenmeHedefleri": [
+        "Liste üreteçleriyle kısa kod yazabilmek",
+        "Matris işlemlerini kodlayabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Modüller ve Hata Yönetimi",
+      "altKonular": [
+        "import ve math modülü",
+        "random modülü",
+        "Kendi modülünü yazmak",
+        "try, except, else, finally",
+        "Hata türleri: ValueError, ZeroDivisionError, IndexError, KeyError"
+      ],
+      "ogrenmeHedefleri": [
+        "Hazır modülleri kullanabilmek",
+        "Hataları yakalayıp güvenli programlar yazabilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Dosya İşlemleri",
+      "altKonular": [
+        "open ve dosya kipleri",
+        "with ile güvenli dosya kullanımı",
+        "read, readline, readlines ve satır satır okuma",
+        "write ile yazma",
+        "Dosyadan veri işleme ve final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Metin dosyasına yazıp okuyabilmek",
+        "Dosya verisini işleyen programlar yazabilmek"
+      ]
+    }
+  ]
+}

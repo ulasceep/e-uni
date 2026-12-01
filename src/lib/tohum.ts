@@ -42,8 +42,11 @@ const elleGirilen: Ders[] = [
   ...ortak("bilgisayar", "MAT"),
   ...universiteOrtak("bilgisayar"),
   // ---- 1. sınıf ----
-  d("bilgisayar", "programlamaya-giris", "BIL101", "Programlamaya Giriş", 1, "Güz",
+  d("bilgisayar", "programlamaya-giris", "BIL101", "Programlamaya Giriş (C)", 1, "Güz",
     ["Algoritma kavramı ve akış diyagramları", "Programlama ortamı ve ilk program", "Değişkenler, veri tipleri ve operatörler", "Girdi-çıktı işlemleri", "Koşul yapıları (if, switch)", "Döngüler (for, while, do-while)", "Fonksiyonlar", "Özyinelemeli fonksiyonlar", "Diziler", "Çok boyutlu diziler", "Karakter dizileri (string)", "İşaretçiler (pointer)", "Yapılar (struct)", "Dosya işlemleri"]),
+  // Aynı dersin Python ile okutulduğu okullar için ayrı seçenek; öğrenci okulunun diline göre seçer
+  d("bilgisayar", "programlamaya-giris-python", "BIL101", "Programlamaya Giriş (Python)", 1, "Güz",
+    ["Algoritma kavramı ve akış diyagramları", "Python ortamı ve ilk program", "Değişkenler, veri tipleri ve operatörler", "Girdi-çıktı ve string biçimlendirme", "Koşul yapıları (if, elif, else)", "Döngüler (while, for, range)", "Fonksiyonlar", "Özyinelemeli fonksiyonlar", "Listeler", "Demetler, kümeler ve sözlükler", "String işlemleri", "Liste üreteçleri ve iç içe listeler", "Modüller ve hata yönetimi", "Dosya işlemleri"]),
   d("bilgisayar", "bilgisayar-muhendisligine-giris", "BIL103", "Bilgisayar Mühendisliğine Giriş", 1, "Güz",
     ["Bilgisayar mühendisliği nedir, çalışma alanları", "Bilgisayarın tarihçesi", "Bilgisayar donanımının temel bileşenleri", "Sayı sistemleri ve dönüşümler", "Verinin temsili: tam sayılar, kayan nokta, karakterler", "Mantık kapıları ve Boole cebrine giriş", "Yazılım türleri ve işletim sistemlerine giriş", "Algoritma ve problem çözme", "Programlama dillerine genel bakış", "Bilgisayar ağları ve internete giriş", "Veritabanlarına giriş", "Bilgi güvenliğine giriş", "Yapay zekâ ve güncel teknolojiler", "Mühendislik etiği ve meslek hayatı"]),
   d("bilgisayar", "ileri-programlama", "BIL102", "İleri Programlama", 1, "Bahar",
