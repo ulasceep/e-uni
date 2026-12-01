@@ -4,17 +4,17 @@
 
 ? coktan
 Σ xⁿ/n! kuvvet serisinin yakınsaklık yarıçapı nedir?
+* ∞
 - 0
 - 1
 - e
-* ∞
 - 1/e
 > Oran 1/(n + 1) · |x| → 0 her x için.
 
 ? coktan
 Σ n! xⁿ serisi hangi x değerleri için yakınsaktır?
-* Yalnızca x = 0
 - |x| < 1
+* Yalnızca x = 0
 - Tüm x
 - |x| ≤ 1
 - x > 0
@@ -23,8 +23,8 @@
 ? coktan
 Σ xⁿ/n serisinin yakınsaklık aralığı nedir?
 - (−1, 1)
-* [−1, 1)
 - (−1, 1]
+* [−1, 1)
 - [−1, 1]
 - (−∞, ∞)
 > x = 1 harmonik (ıraksak), x = −1 alterne harmonik (yakınsak).
@@ -32,9 +32,9 @@
 ? coktan
 1/(1 + x²) fonksiyonunun x = 0 merkezli kuvvet serisi hangisidir?
 - Σ x²ⁿ
-* Σ (−1)ⁿ x²ⁿ
 - Σ (−1)ⁿ xⁿ
 - Σ x²ⁿ⁺¹
+* Σ (−1)ⁿ x²ⁿ
 - Σ (−1)ⁿ x²ⁿ⁺¹/(2n + 1)
 > u = −x² ile geometrik seri.
 
@@ -42,9 +42,9 @@
 Bir kuvvet serisinin türevi alındığında yakınsaklık yarıçapı için hangisi doğrudur?
 - Yarıya iner
 - İki katına çıkar
-* Değişmez
 - Sıfır olur
 - Sonsuz olur
+* Değişmez
 > Uç noktalardaki davranış değişebilir.
 
 ? dy
@@ -91,8 +91,8 @@ ln(1 + x) fonksiyonunun kuvvet serisini 1/(1 + t)'nin serisini 0'dan x'e integra
 
 ? coktan
 Σ (2x + 1)ⁿ/n² serisinin yakınsaklık aralığı nedir?
-- (−1, 0)
 * [−1, 0]
+- (−1, 0)
 - [−1/2, 1/2]
 - (−1, 1)
 - [0, 1]
@@ -110,8 +110,8 @@ ln(1 + x) fonksiyonunun kuvvet serisini 1/(1 + t)'nin serisini 0'dan x'e integra
 ? coktan
 Σ (−1)ⁿ xⁿ/√n serisinin yakınsaklık aralığı nedir?
 - [−1, 1)
-* (−1, 1]
 - [−1, 1]
+* (−1, 1]
 - (−1, 1)
 - (−∞, ∞)
 > x = 1: Σ (−1)ⁿ/√n yakınsak; x = −1: Σ 1/√n ıraksak.
@@ -120,18 +120,18 @@ ln(1 + x) fonksiyonunun kuvvet serisini 1/(1 + t)'nin serisini 0'dan x'e integra
 Σ 1/(n · 2ⁿ) serisinin toplamı nedir?
 - 1/2
 - 1
-* ln 2
 - 2
+* ln 2
 - e
 > −ln(1 − x) = Σ xⁿ/n, x = 1/2.
 
 ? coktan
 arctan x'in kuvvet serisinin x³ teriminin katsayısı nedir?
 - 1/3
-* −1/3
 - 1
 - −1
 - 1/6
+* −1/3
 > x − x³/3 + x⁵/5 − …
 
 ? dy
@@ -173,17 +173,17 @@ f(x) = Σ (n ≥ 1) xⁿ/n² fonksiyonu için f'(x) ve ∫₀ˣ f(t) dt serileri
 
 ? coktan
 Σ (n ≥ 1) (−1)ⁿ⁺¹/(n · 3ⁿ) serisinin toplamı nedir?
+* ln(4/3)
 - ln 3
 - ln(3/2)
-* ln(4/3)
 - 1/3
 - ln 2
 > ln(1 + x), x = 1/3.
 
 ? coktan
 Σ xⁿ/(n · 2ⁿ) serisinin yakınsaklık aralığı nedir?
-* [−2, 2)
 - (−2, 2]
+* [−2, 2)
 - (−2, 2)
 - [−1/2, 1/2)
 - [−2, 2]
@@ -192,8 +192,8 @@ f(x) = Σ (n ≥ 1) xⁿ/n² fonksiyonu için f'(x) ve ∫₀ˣ f(t) dt serileri
 ? coktan
 Σ cₙ xⁿ serisi x = −4'te yakınsak, x = 6'da ıraksak ise hangisi kesinlikle doğrudur?
 - R = 5
-* 4 ≤ R ≤ 6
 - R = 4
+* 4 ≤ R ≤ 6
 - R = 6
 - Seri x = 5'te yakınsar
 > Yakınsadığı nokta R'den büyük olamaz, ıraksadığı nokta iç nokta olamaz.
@@ -201,19 +201,19 @@ f(x) = Σ (n ≥ 1) xⁿ/n² fonksiyonu için f'(x) ve ∫₀ˣ f(t) dt serileri
 ? coktan
 Σ (n ≥ 0) (n + 1)xⁿ fonksiyonu hangisidir?
 - 1/(1 − x)
-* 1/(1 − x)²
 - x/(1 − x)²
 - ln(1 − x)
+* 1/(1 − x)²
 - 1/(1 + x)²
 > 1/(1 − x)'in türevi.
 
 ? coktan
 Σ (x − 1)ⁿ nⁿ serisinin yakınsaklık yarıçapı nedir?
-* 0
 - 1
 - e
 - 1/e
 - ∞
+* 0
 > n. kök n|x − 1| → ∞ (x ≠ 1).
 
 ? dy

@@ -4,8 +4,8 @@
 
 ? coktan
 x = 2 cos t, y = 3 sin t parametrik eğrisinin kartezyen denklemi nedir?
-- x² + y² = 6
 * x²/4 + y²/9 = 1
+- x² + y² = 6
 - x²/9 + y²/4 = 1
 - 3x + 2y = 6
 - x² − y² = 1
@@ -22,9 +22,9 @@ x = t², y = t³ − 3t eğrisinde dy/dx nedir?
 
 ? coktan
 Kutupsal (2, π/3) noktasının kartezyen koordinatları nedir?
-* (1, √3)
 - (√3, 1)
 - (2, π/3)
+* (1, √3)
 - (1, 2)
 - (−1, √3)
 > x = 2 cos 60°, y = 2 sin 60°.
@@ -32,19 +32,19 @@ Kutupsal (2, π/3) noktasının kartezyen koordinatları nedir?
 ? coktan
 Kutupsal koordinatlarda r = θ₁ ≤ θ ≤ θ₂ aralığındaki bir eğrinin sınırladığı alan formülü hangisidir?
 - ∫ r dθ
-* (1/2) ∫ r² dθ
 - ∫ r² dθ
 - (1/2) ∫ r dθ
+* (1/2) ∫ r² dθ
 - π ∫ r² dθ
 > Küçük daire diliminin alanı (1/2)r² dθ.
 
 ? coktan
 r = 4 sin θ kutupsal eğrisi hangisidir?
 - (2, 0) merkezli 2 yarıçaplı çember
-* (0, 2) merkezli 2 yarıçaplı çember
 - Orijin merkezli 4 yarıçaplı çember
 - Kardioid
 - Doğru
+* (0, 2) merkezli 2 yarıçaplı çember
 > x² + y² = 4y.
 
 ? dy
@@ -91,8 +91,8 @@ Kutupsal bir eğride teğet eğiminin dy/dx = (r' sin θ + r cos θ)/(r' cos θ 
 
 ? coktan
 r = 1 + cos θ kardioidinin alanı nedir?
-- π
 * 3π/2
+- π
 - 2π
 - 3π
 - π/2
@@ -101,8 +101,8 @@ r = 1 + cos θ kardioidinin alanı nedir?
 ? coktan
 Sikloidin bir kemerinin yay uzunluğu nedir?
 - 2πR
-- 4R
 * 8R
+- 4R
 - 3πR
 - 6R
 > ∫ 2R sin(t/2) dt = 8R.
@@ -119,19 +119,19 @@ r = cos 2θ gül eğrisinin kaç yaprağı vardır?
 ? coktan
 x = eᵗ cos t, y = eᵗ sin t eğrisinin 0 ≤ t ≤ π arasındaki yay uzunluğu nedir?
 - e^π − 1
-* √2(e^π − 1)
 - 2(e^π − 1)
 - √2 e^π
+* √2(e^π − 1)
 - π√2
 > √((dx/dt)² + (dy/dt)²) = √2 eᵗ.
 
 ? coktan
 r = 3 sin θ ile r = 1 + sin θ eğrilerinin (kutup dışındaki) kesişim açıları hangileridir?
-* π/6 ve 5π/6
 - π/3 ve 2π/3
 - π/4 ve 3π/4
 - 0 ve π
 - π/2
+* π/6 ve 5π/6
 > 3 sin θ = 1 + sin θ ⇒ sin θ = 1/2.
 
 ? dy
@@ -173,8 +173,8 @@ r = 1 + cos θ kardioidinin yay uzunluğunu hesaplayınız. (1 + cos θ = 2 cos�
 
 ? coktan
 x = t², y = t³ − 3t eğrisinin oluşturduğu ilmeğin (−√3 ≤ t ≤ √3) alanı nedir?
-- 12√3/5
 * 24√3/5
+- 12√3/5
 - 6√3
 - 4√3
 - 8
@@ -192,8 +192,8 @@ r = 2 cos θ içinde ve r = 1 dışında kalan alan nedir?
 ? coktan
 r = 1 + cos θ kardioidinin θ = π/3'teki teğeti için hangisi doğrudur?
 - Dikeydir
-* Yataydır
 - Eğimi 1'dir
+* Yataydır
 - Eğimi −1'dir
 - Tanımsızdır
 > dy/dθ = r' sin θ + r cos θ = 0.
@@ -202,18 +202,18 @@ r = 1 + cos θ kardioidinin θ = π/3'teki teğeti için hangisi doğrudur?
 r = 2/(1 − cos θ) eğrisi hangisidir?
 - Elips
 - Hiperbol
-* Parabol
 - Çember
+* Parabol
 - Doğru
 > Dışmerkezlik 1.
 
 ? coktan
 Kutupsal koordinatlarda (−2, π/4) noktası hangi noktayla aynıdır?
 - (2, π/4)
-* (2, 5π/4)
 - (−2, 5π/4)
 - (2, −π/4)
 - (2, 3π/4)
+* (2, 5π/4)
 > (−r, θ) = (r, θ + π).
 
 ? dy

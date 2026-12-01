@@ -4,8 +4,8 @@
 
 ? coktan
 ∫₁³ ∫₀² x²y dy dx integralinin değeri nedir?
-- 26/3
 * 52/3
+- 26/3
 - 13
 - 52
 - 8
@@ -23,8 +23,8 @@
 ? coktan
 Fubini teoremine göre dikdörtgen bölgede sürekli f için hangisi doğrudur?
 - İntegral sırası değişince sonuç değişir
-* İntegral sırası değiştirilebilir, sonuç aynıdır
 - Yalnızca x'e göre integral alınabilir
+* İntegral sırası değiştirilebilir, sonuç aynıdır
 - Sonuç her zaman sıfırdır
 - İntegral tanımsızdır
 > ∫∫ f dy dx = ∫∫ f dx dy.
@@ -33,18 +33,18 @@ Fubini teoremine göre dikdörtgen bölgede sürekli f için hangisi doğrudur?
 0 ≤ x ≤ 1, x² ≤ y ≤ x bölgesinin alanı nedir?
 - 1/2
 - 1/3
-* 1/6
 - 1/12
+* 1/6
 - 1
 > ∫₀¹ (x − x²) dx.
 
 ? coktan
 f(x, y) = xy fonksiyonunun [0, 2] × [0, 3] dikdörtgenindeki ortalama değeri nedir?
 - 3
-* 3/2
 - 9
 - 6
 - 1
+* 3/2
 > ∬ xy dA = 2 · 9/2 = 9; alan 6.
 
 ? dy
@@ -86,8 +86,8 @@ f(x, y) = x² + y² fonksiyonunun (0, 0), (1, 0), (1, 1) köşeli üçgen bölge
 
 ? coktan
 ∫₀¹ ∫_y^1 e^(x²) dx dy integralinin değeri nedir?
-- e − 1
 * (e − 1)/2
+- e − 1
 - e/2
 - 1/2
 - e² − 1
@@ -96,17 +96,17 @@ f(x, y) = x² + y² fonksiyonunun (0, 0), (1, 0), (1, 1) köşeli üçgen bölge
 ? coktan
 y = x ile y = x² − 2 arasındaki alan nedir?
 - 3
-- 4
 * 9/2
+- 4
 - 5
 - 7/2
 > ∫₋₁² (x − x² + 2) dx.
 
 ? coktan
 ∫₀² ∫_{x²}^{4} f(x, y) dy dx integralinin sırası değiştirilince hangisi elde edilir?
-* ∫₀⁴ ∫₀^{√y} f dx dy
 - ∫₀⁴ ∫_{√y}^{2} f dx dy
 - ∫₀² ∫₀^{y²} f dx dy
+* ∫₀⁴ ∫₀^{√y} f dx dy
 - ∫₀⁴ ∫₀^{y²} f dx dy
 - ∫₀² ∫_{√y}^{4} f dx dy
 > Bölge: 0 ≤ x ≤ √y, 0 ≤ y ≤ 4.
@@ -114,19 +114,19 @@ y = x ile y = x² − 2 arasındaki alan nedir?
 ? coktan
 Birinci bölgede z = 6 − 2x − 3y altındaki hacim nedir?
 - 3
-* 6
 - 9
 - 12
+* 6
 - 18
 > abc/6 = 3 · 2 · 6/6.
 
 ? coktan
 y = x² ve y = x arasındaki homojen levhanın kütle merkezinin y koordinatı nedir?
 - 1/2
-* 2/5
 - 1/3
 - 3/5
 - 1/4
+* 2/5
 > (1/A)∬ y dA = 6 · (1/15).
 
 ? dy
@@ -168,8 +168,8 @@ Köşeleri (0, 0), (2, 0), (0, 2) olan üçgen biçimli bir levhanın yoğunluğ
 
 ? coktan
 ∫₀^√π ∫_x^√π sin(y²) dy dx integralinin değeri nedir?
-- 0
 * 1
+- 0
 - 2
 - π
 - 1/2
@@ -187,8 +187,8 @@ Köşeleri (0, 0), (2, 0), (0, 2) olan üçgen biçimli bir levhanın yoğunluğ
 ? coktan
 ∫₀¹ ∫₀¹ x e^(xy) dy dx integralinin değeri nedir?
 - e − 1
-* e − 2
 - e
+* e − 2
 - 1
 - 2 − e
 > ∫₀¹ (eˣ − 1) dx.
@@ -197,18 +197,18 @@ Köşeleri (0, 0), (2, 0), (0, 2) olan üçgen biçimli bir levhanın yoğunluğ
 D = [−1, 1] × [−1, 1] üzerinde ∬ (x³y + 2) dA nedir?
 - 0
 - 4
-* 8
 - 2
+* 8
 - 16
 > x³y tek fonksiyon ⇒ katkısı 0; ∬ 2 dA = 2 · 4.
 
 ? coktan
 ∫₀¹ ∫₀^{√y} 1/(1 + y³) dx dy integralinin değeri nedir?
-* π/6
 - π/4
 - π/3
 - 1/3
 - ln 2
+* π/6
 > ∫₀¹ √y/(1 + y³) dy, u = y^(3/2).
 
 ? dy

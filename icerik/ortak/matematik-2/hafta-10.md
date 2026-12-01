@@ -23,8 +23,8 @@ Bir fonksiyonun bir noktada en hızlı arttığı yön hangisidir?
 ? coktan
 Yönlü türev D_u f hesaplanırken u vektörü için hangisi gereklidir?
 - Herhangi bir vektör olabilir
-* Birim vektör olmalıdır
 - ∇f'ye dik olmalıdır
+* Birim vektör olmalıdır
 - x eksenine paralel olmalıdır
 - Uzunluğu 2 olmalıdır
 > Aksi hâlde sonuç vektörün uzunluğuyla çarpılır.
@@ -32,19 +32,19 @@ Yönlü türev D_u f hesaplanırken u vektörü için hangisi gereklidir?
 ? coktan
 Gradyan vektörü seviye eğrisine göre nasıldır?
 - Paraleldir
-* Diktir
 - 45° açı yapar
 - Teğettir
+* Diktir
 - İlişkisizdir
 > Seviye eğrisi boyunca f değişmez.
 
 ? coktan
 F(x, y, z) = x² + y² + z² yüzeyinin (1, 2, 2) noktasındaki normal vektörü hangisidir?
 - ⟨1, 1, 1⟩
-* ⟨2, 4, 4⟩
 - ⟨1, 4, 4⟩
 - ⟨2, 2, 2⟩
 - ⟨0, 0, 1⟩
+* ⟨2, 4, 4⟩
 > ∇F = ⟨2x, 2y, 2z⟩.
 
 ? dy
@@ -91,8 +91,8 @@ f(x, y) = ln(x² + y²) fonksiyonunun (1, 1) noktasındaki gradyanını bulunuz.
 
 ? coktan
 f(x, y) = x eʸ + cos(xy) için (2, 0)'da ⟨3, −4⟩ yönündeki yönlü türev nedir?
-- 1
 * −1
+- 1
 - 5
 - −5
 - 11/5
@@ -109,9 +109,9 @@ T = 100 − x² − 2y² için (3, 1)'deki en büyük ısınma hızı nedir?
 
 ? coktan
 x²/4 + y² + z²/9 = 3 elipsoidinin (−2, 1, −3) noktasındaki teğet düzlemi hangisidir?
-* 3x − 6y + 2z = −18
 - −x + 2y − z = 7
 - 3x − 6y + 2z = 18
+* 3x − 6y + 2z = −18
 - x + y + z = −4
 - −2x + y − 3z = 3
 > ∇F = ⟨−1, 2, −2/3⟩.
@@ -119,19 +119,19 @@ x²/4 + y² + z²/9 = 3 elipsoidinin (−2, 1, −3) noktasındaki teğet düzle
 ? coktan
 f = xyz için (1, 2, 3)'teki en büyük yönlü türev nedir?
 - 6
-* 7
 - 11
 - √14
+* 7
 - 4/3
 > |⟨6, 3, 2⟩|.
 
 ? coktan
 f(x, y) = x² + 2y² için (2, 1)'de hangi yönde yönlü türev 0'dır?
 - ⟨1, 1⟩/√2
-* ⟨1, −1⟩/√2
 - ⟨2, 1⟩/√5
 - ⟨1, 0⟩
 - ⟨0, 1⟩
+* ⟨1, −1⟩/√2
 > ∇f = ⟨4, 4⟩'e dik yön.
 
 ? dy
@@ -178,8 +178,8 @@ xy + yz + zx = 11 yüzeyinin (1, 2, 3) noktasındaki teğet düzlemini ve normal
 
 ? coktan
 x² + y² + z² = 9 ve z = x² + y² − 3 yüzeyleri arasındaki (2, 1, 2)'deki açının kosinüsü nedir?
-- 1/2
 * 8√21/63
+- 1/2
 - 16/21
 - 2/3
 - 0
@@ -197,28 +197,28 @@ f(x, y) = x² − y²'nin (1, 1) noktasından geçen seviye eğrisi ile ∇f iç
 ? coktan
 z = f(x, y) yüzeyinin bir noktadaki teğet düzlemi yatay ise hangisi doğrudur?
 - f_x = f_y = 1
-* ∇f = 0
 - f = 0
+* ∇f = 0
 - f_xx = 0
 - Yüzey düzlemdir
 > Normal ⟨f_x, f_y, −1⟩ = ⟨0, 0, −1⟩.
 
 ? coktan
 Elektrik potansiyeli V(x, y, z) = 1/√(x² + y² + z²) ise E = −∇V alanı (1, 0, 0)'da nedir?
-* ⟨1, 0, 0⟩
 - ⟨−1, 0, 0⟩
 - ⟨0, 0, 0⟩
 - ⟨1/2, 0, 0⟩
+* ⟨1, 0, 0⟩
 - ⟨1, 1, 1⟩
 > ∇V = −⟨x, y, z⟩/r³.
 
 ? coktan
 f(x, y) = √(x² + y²)'nin (0, 0)'da yönlü türevi için hangisi doğrudur?
 - Tüm yönlerde 0'dır
-* Her yönde 1'dir ama gradyan yoktur (f orada türevlenemez)
 - Hiçbir yönde yoktur
 - Gradyan ⟨1, 1⟩'dir
 - Gradyan ⟨0, 0⟩'dır
+* Her yönde 1'dir ama gradyan yoktur (f orada türevlenemez)
 > D_u f = lim (f(hu) − 0)/h = 1 (h → 0⁺ tanımıyla); f_x(0, 0) ise yoktur.
 
 ? dy

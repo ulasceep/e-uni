@@ -4,8 +4,8 @@
 
 ? coktan
 Σ (n = 1'den ∞'a) 3 (2/5)ⁿ serisinin toplamı nedir?
-- 5
 * 2
+- 5
 - 3
 - 6/5
 - 5/3
@@ -23,8 +23,8 @@
 ? coktan
 Σ 1/(n(n + 1)) serisinin toplamı nedir?
 - 1/2
-* 1
 - 2
+* 1
 - ∞
 - ln 2
 > Teleskopik: 1 − 1/(n + 1) → 1.
@@ -32,9 +32,9 @@
 ? coktan
 Σ n/(2n + 1) serisi için hangisi doğrudur?
 - Yakınsar, toplamı 1/2
-* n. terim testine göre ıraksar
 - Oran testiyle yakınsar
 - p-serisidir
+* n. terim testine göre ıraksar
 - Teleskopiktir
 > Terimler 1/2'ye gider.
 
@@ -42,9 +42,9 @@
 0,272727… devirli ondalığının kesir karşılığı nedir?
 - 27/100
 - 27/90
-* 3/11
 - 2/7
 - 9/33
+* 3/11
 > 27/99 = 3/11.
 
 ? dy
@@ -91,8 +91,8 @@ Oran testini ifade ediniz. Σ 3ⁿ/n!, Σ n²/3ⁿ ve Σ n!/2ⁿ serilerine uygu
 
 ? coktan
 Σ n/(n² + 1) serisi için hangisi doğrudur?
-- Yakınsar (p = 2)
 * Iraksar (limit karşılaştırma, 1/n)
+- Yakınsar (p = 2)
 - Oran testi ρ < 1 verir
 - Toplamı 1'dir
 - Geometriktir
@@ -109,9 +109,9 @@ Oran testini ifade ediniz. Σ 3ⁿ/n!, Σ n²/3ⁿ ve Σ n!/2ⁿ serilerine uygu
 
 ? coktan
 Σ (n/(2n + 1))ⁿ serisine kök testi uygulanırsa sonuç nedir?
-* ρ = 1/2, yakınsak
 - ρ = 1, sonuç yok
 - ρ = 2, ıraksak
+* ρ = 1/2, yakınsak
 - ρ = 0, yakınsak
 - ρ = e, ıraksak
 > n. kök n/(2n + 1) → 1/2.
@@ -119,9 +119,9 @@ Oran testini ifade ediniz. Σ 3ⁿ/n!, Σ n²/3ⁿ ve Σ n!/2ⁿ serilerine uygu
 ? coktan
 Σ 1/(n ln n) (n ≥ 2) serisi için hangisi doğrudur?
 - p-serisi olarak yakınsar
-* İntegral testine göre ıraksar
 - Oran testiyle yakınsar
 - Karşılaştırmayla yakınsar
+* İntegral testine göre ıraksar
 - Toplamı 1/ln 2'dir
 > ∫ dx/(x ln x) = ln(ln x) → ∞.
 
@@ -129,9 +129,9 @@ Oran testini ifade ediniz. Σ 3ⁿ/n!, Σ n²/3ⁿ ve Σ n!/2ⁿ serilerine uygu
 Σ ln((n + 1)/n) serisi için hangisi doğrudur?
 - Terimler 0'a gittiği için yakınsar
 - Toplamı 1'dir
-* Kısmi toplamlar ln(n + 1) olduğundan ıraksar
 - Toplamı ln 2'dir
 - Geometriktir
+* Kısmi toplamlar ln(n + 1) olduğundan ıraksar
 > Teleskopik ama ıraksak.
 
 ? dy
@@ -173,8 +173,8 @@ Bir top 10 m yükseklikten bırakılmaktadır; her yere çarpışta düştüğü
 
 ? coktan
 Σ (1 − cos(1/n)) serisi için hangisi doğrudur?
-- n. terim testiyle ıraksar
 * 1/(2n²) ile limit karşılaştırmadan yakınsar
+- n. terim testiyle ıraksar
 - 1/n ile karşılaştırmadan ıraksar
 - Oran testi ρ = 1/2 verir
 - Toplamı 1'dir
@@ -192,18 +192,18 @@ Bir top 10 m yükseklikten bırakılmaktadır; her yere çarpışta düştüğü
 ? coktan
 Σ n/2ⁿ serisinin toplamı nedir?
 - 1
-* 2
 - 4
+* 2
 - 1/2
 - ∞
 > Σ n xⁿ = x/(1 − x)², x = 1/2.
 
 ? coktan
 Σ ln n / n² serisi için hangisi doğrudur?
-* Yakınsar (ör. 1/n^(3/2) ile karşılaştırma)
 - Iraksar (1/n ile karşılaştırma)
 - Oran testi ρ < 1 verir
 - n. terim testiyle ıraksar
+* Yakınsar (ör. 1/n^(3/2) ile karşılaştırma)
 - Kök testi ρ > 1 verir
 > ln n < n^(1/2) (büyük n) ⇒ aₙ < 1/n^(3/2).
 
@@ -211,9 +211,9 @@ Bir top 10 m yükseklikten bırakılmaktadır; her yere çarpışta düştüğü
 Hem Σ aₙ hem Σ bₙ ıraksaksa Σ (aₙ + bₙ) için hangisi kesinlikle doğrudur?
 - Iraksar
 - Yakınsar
-* Yakınsayabilir de ıraksayabilir de
 - Toplamı 0'dır
 - Geometriktir
+* Yakınsayabilir de ıraksayabilir de
 > aₙ = 1, bₙ = −1 ⇒ toplam seri 0'a yakınsar.
 
 ? dy

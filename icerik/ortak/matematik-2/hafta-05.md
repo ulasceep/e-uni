@@ -4,8 +4,8 @@
 
 ? coktan
 eˣ fonksiyonunun Maclaurin serisinde x³ teriminin katsayısı nedir?
-- 1/3
 * 1/6
+- 1/3
 - 1/2
 - 1/24
 - 3
@@ -33,8 +33,8 @@ lim (x→0) (sin x − x)/x³ değeri nedir?
 f(x) = cos 2x'in Maclaurin serisinde x² teriminin katsayısı nedir?
 - −1/2
 - −1
-* −2
 - −4
+* −2
 - 2
 > 1 − (2x)²/2 + …
 
@@ -42,9 +42,9 @@ f(x) = cos 2x'in Maclaurin serisinde x² teriminin katsayısı nedir?
 Σ (n ≥ 0) 1/n! serisinin toplamı nedir?
 - 1
 - 2
-* e
 - e − 1
 - ∞
+* e
 > eˣ, x = 1.
 
 ? dy
@@ -91,9 +91,9 @@ Taylor serilerini kullanarak aşağıdaki limitleri hesaplayınız: (a) lim (eˣ
 
 ? coktan
 f(x) = x³ e^(x²) için f⁽⁹⁾(0) nedir?
+* 60.480
 - 9!
 - 1/6
-* 60.480
 - 362.880
 - 0
 > x⁹ katsayısı 1/3! ⇒ f⁽⁹⁾(0) = 9!/6.
@@ -101,8 +101,8 @@ f(x) = x³ e^(x²) için f⁽⁹⁾(0) nedir?
 ? coktan
 lim (x→0) (e^(x²) − cos x)/x² değeri nedir?
 - 1/2
-- 1
 * 3/2
+- 1
 - 2
 - 0
 > (1 + x²) − (1 − x²/2) = (3/2)x².
@@ -120,8 +120,8 @@ lim (x→0) (e^(x²) − cos x)/x² değeri nedir?
 e'yi Maclaurin polinomuyla 10⁻⁴'ten küçük hatayla hesaplamak için en düşük derece hangisidir (|Rₙ| ≤ 3/(n + 1)!)?
 - 5
 - 6
-* 7
 - 8
+* 7
 - 10
 > 3/8! ≈ 7,4 · 10⁻⁵.
 
@@ -129,9 +129,9 @@ e'yi Maclaurin polinomuyla 10⁻⁴'ten küçük hatayla hesaplamak için en dü
 1/√(1 − x) binom serisinde x² teriminin katsayısı nedir?
 - 1/2
 - 1/8
-* 3/8
 - −1/8
 - 5/16
+* 3/8
 > (−1/2)(−3/2)/2 = 3/8.
 
 ? dy
@@ -173,8 +173,8 @@ Aşağıdaki sayısal serilerin toplamlarını Maclaurin serilerini tanıyarak b
 
 ? coktan
 lim (x→0) (x − sin x)/(x − tan x) değeri nedir?
-- 1/2
 * −1/2
+- 1/2
 - 1
 - −1
 - 0
@@ -192,8 +192,8 @@ f(x) = 1/(1 + x²) için f⁽¹⁰⁾(0) nedir?
 ? coktan
 ln x'in a = 2 merkezli Taylor serisinin yakınsaklık yarıçapı nedir?
 - 1
-* 2
 - e
+* 2
 - ∞
 - 1/2
 > ln x = ln 2 + ln(1 + (x − 2)/2) ⇒ |x − 2| < 2.
@@ -202,18 +202,18 @@ ln x'in a = 2 merkezli Taylor serisinin yakınsaklık yarıçapı nedir?
 f(x) = sin(x²) için f⁽⁶⁾(0) nedir?
 - 1
 - −1/6
-* −120
 - 120
+* −120
 - 0
 > x⁶ katsayısı −1/3! ⇒ f⁽⁶⁾(0) = −6!/6.
 
 ? coktan
 eˣ'in 4. dereceden Maclaurin polinomuyla e^0,5 hesaplanırsa Lagrange hata sınırı yaklaşık nedir (e^c < 2 alınız)?
 - 10⁻²
-* 5,2 · 10⁻⁴
 - 10⁻⁶
 - 2,6 · 10⁻³
 - 10⁻⁸
+* 5,2 · 10⁻⁴
 > 2 · 0,5⁵/5! = 2/3840 ≈ 5,2 · 10⁻⁴.
 
 ? dy

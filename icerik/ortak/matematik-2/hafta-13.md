@@ -4,8 +4,8 @@
 
 ? coktan
 Kutupsal koordinatlarda alan elemanı dA nedir?
-- dr dθ
 * r dr dθ
+- dr dθ
 - r² dr dθ
 - dθ/r
 - (1/2) r² dθ dr
@@ -23,8 +23,8 @@ x² + y² ≤ 9 diski kutupsal koordinatlarda nasıl ifade edilir?
 ? coktan
 ∬_{x²+y²≤4} (x² + y²) dA integralinin değeri nedir?
 - 4π
-* 8π
 - 16π
+* 8π
 - 2π
 - 32π
 > 2π ∫₀² r³ dr = 2π · 4.
@@ -32,19 +32,19 @@ x² + y² ≤ 9 diski kutupsal koordinatlarda nasıl ifade edilir?
 ? coktan
 x² + y² = 4 dairesinin birinci bölgede kalan çeyreği için θ aralığı nedir?
 - 0 ≤ θ ≤ π
-* 0 ≤ θ ≤ π/2
 - π/2 ≤ θ ≤ π
 - 0 ≤ θ ≤ 2π
+* 0 ≤ θ ≤ π/2
 - −π/2 ≤ θ ≤ π/2
 > x, y ≥ 0.
 
 ? coktan
 ∫_{−∞}^{∞} e^(−x²) dx integralinin değeri nedir?
 - π
-* √π
 - 1
 - 2π
 - √(2π)
+* √π
 > Gauss integrali.
 
 ? dy
@@ -86,8 +86,8 @@ Birinci bölgede 1 ≤ x² + y² ≤ 4 çeyrek halkası üzerinde ∬ x dA ve �
 
 ? coktan
 z = x² + y² ile z = 8 − x² − y² arasındaki hacim nedir?
-- 8π
 * 16π
+- 8π
 - 32π
 - 4π
 - 64π/3
@@ -95,8 +95,8 @@ z = x² + y² ile z = 8 − x² − y² arasındaki hacim nedir?
 
 ? coktan
 x² + (y − 1)² ≤ 1 diskinin kutupsal sınırları nedir?
-* 0 ≤ r ≤ 2 sin θ, 0 ≤ θ ≤ π
 - 0 ≤ r ≤ 1, 0 ≤ θ ≤ 2π
+* 0 ≤ r ≤ 2 sin θ, 0 ≤ θ ≤ π
 - 0 ≤ r ≤ 2 cos θ, −π/2 ≤ θ ≤ π/2
 - 1 ≤ r ≤ 2, 0 ≤ θ ≤ π
 - 0 ≤ r ≤ sin θ, 0 ≤ θ ≤ π
@@ -105,8 +105,8 @@ x² + (y − 1)² ≤ 1 diskinin kutupsal sınırları nedir?
 ? coktan
 z = √(x² + y²) konisi ile z = 2 düzlemi arasındaki hacim nedir?
 - 8π
-* 8π/3
 - 4π/3
+* 8π/3
 - 16π/3
 - 2π
 > ∫₀^(2π) ∫₀² (2 − r) r dr dθ.
@@ -114,19 +114,19 @@ z = √(x² + y²) konisi ile z = 2 düzlemi arasındaki hacim nedir?
 ? coktan
 Yarıçapı a olan homojen yarım dairenin (y ≥ 0) kütle merkezinin y koordinatı nedir?
 - a/2
-* 4a/(3π)
 - 2a/π
 - a/π
+* 4a/(3π)
 - 3a/(4π)
 > (2a³/3)/(πa²/2).
 
 ? coktan
 ∫₋₁¹ ∫₀^{√(1−x²)} dy dx kutupsal koordinatlarda hangisine eşittir?
 - ∫₀^(2π) ∫₀¹ r dr dθ
-* ∫₀^π ∫₀¹ r dr dθ
 - ∫₀^(π/2) ∫₀¹ r dr dθ
 - ∫₀^π ∫₀¹ dr dθ
 - ∫₋π^π ∫₀¹ r dr dθ
+* ∫₀^π ∫₀¹ r dr dθ
 > Üst yarım birim disk.
 
 ? dy
@@ -168,9 +168,9 @@ r = 1 + cos θ kardioidinin içinde ve r = 1 çemberinin dışında kalan bölge
 
 ? coktan
 Gauss integralinin hesabında I² = ∬_{ℝ²} e^(−(x²+y²)) dA'nın değeri nedir?
+* π
 - 1
 - 2π
-* π
 - π/2
 - √π
 > 2π · (1/2).
@@ -187,8 +187,8 @@ x² + y² + z² = 4 küresinin (x − 1)² + y² = 1 silindiri içinde kalan kı
 ? coktan
 ∫₀^∞ e^(−x²/2) dx integralinin değeri nedir?
 - √π
-* √(π/2)
 - √(2π)
+* √(π/2)
 - π/2
 - 1
 > x = √2 u ⇒ √2 · √π/2.
@@ -196,19 +196,19 @@ x² + y² + z² = 4 küresinin (x − 1)² + y² = 1 silindiri içinde kalan kı
 ? coktan
 z = √(x² + y²) konisinin üstünde, x² + y² + z² = 8 küresinin içindeki hacim nedir?
 - 8π/3
-* (32π/3)(√2 − 1)
 - 32π√2/3
 - 16π(√2 − 1)
+* (32π/3)(√2 − 1)
 - 8π(√2 − 1)
 > ∬ (√(8 − r²) − r) r dr dθ.
 
 ? coktan
 ∬_{1≤x²+y²≤4} ln(x² + y²) dA integralinin değeri nedir?
 - 8π ln 2
-* π(8 ln 2 − 3)
 - π(4 ln 2 − 3)
 - 3π
 - π ln 4
+* π(8 ln 2 − 3)
 > 2π ∫₁² 2 ln r · r dr.
 
 ? dy

@@ -4,9 +4,9 @@
 
 ? coktan
 aₙ = (3n² + 2n)/(5n² − 1) dizisinin limiti nedir?
+* 3/5
 - 0
 - 2/5
-* 3/5
 - 1
 - ∞
 > Pay ve paydayı n²'ye bölün.
@@ -14,9 +14,9 @@ aₙ = (3n² + 2n)/(5n² − 1) dizisinin limiti nedir?
 ? coktan
 aₙ = (1 + 2/n)ⁿ dizisinin limiti nedir?
 - 1
+* e²
 - 2
 - e
-* e²
 - ∞
 > (1 + x/n)ⁿ → eˣ.
 
@@ -32,19 +32,19 @@ Aşağıdaki dizilerden hangisi ıraksaktır?
 ? coktan
 aₙ = n^(1/n) dizisinin limiti nedir?
 - 0
-* 1
 - e
 - n
+* 1
 - ∞
 > ln aₙ = (ln n)/n → 0.
 
 ? coktan
 a₁ = 1, aₙ₊₁ = 2aₙ + 1 özyinelemeli dizisinin 4. terimi nedir?
 - 7
-* 15
 - 9
 - 31
 - 8
+* 15
 > 1, 3, 7, 15.
 
 ? dy
@@ -91,9 +91,9 @@ aₙ = n/(n² + 1) dizisinin monoton ve sınırlı olduğunu gösteriniz; limiti
 
 ? coktan
 aₙ = (1 − 1/n)^(2n) dizisinin limiti nedir?
+* e⁻²
 - 1
 - e²
-* e⁻²
 - e⁻¹
 - 0
 > (1 + x/n)ⁿ ile x = −1, üs 2n ⇒ (e⁻¹)².
@@ -118,20 +118,20 @@ a₁ = √2, aₙ₊₁ = √(2 + aₙ) dizisinin limiti nedir?
 
 ? coktan
 aₙ = n!/nⁿ dizisinin limiti nedir?
-* 0
 - 1
 - 1/e
 - e
+* 0
 - ∞
 > 0 < aₙ ≤ 1/n.
 
 ? coktan
 aₙ = n sin(1/n) dizisinin limiti nedir?
 - 0
-* 1
 - π
 - ∞
 - Yoktur
+* 1
 > x = 1/n ⇒ (sin x)/x → 1.
 
 ? dy
@@ -173,8 +173,8 @@ Büyüme sıralamasını (ln n ≪ nᵏ ≪ aⁿ ≪ n! ≪ nⁿ) kullanarak aş
 
 ? coktan
 aₙ = (n² + 1)^(1/n) dizisinin limiti nedir?
-- 0
 * 1
+- 0
 - e
 - 2
 - ∞
@@ -201,9 +201,9 @@ aₙ = (1 + 1/n)^(n²) dizisi için hangisi doğrudur?
 ? coktan
 aₙ₊₁ = 2aₙ, a₁ = 1 dizisi için L = 2L denkleminden L = 0 bulunması neden hatalıdır?
 - Denklem yanlış kurulmuştur
-* Dizinin limiti olmadığı için L = f(L) yöntemi uygulanamaz
 - L = 0 doğrudur
 - Tümevarım kullanılmamıştır
+* Dizinin limiti olmadığı için L = f(L) yöntemi uygulanamaz
 - L negatif olmalıdır
 > aₙ = 2ⁿ⁻¹ → ∞.
 
@@ -211,9 +211,9 @@ aₙ₊₁ = 2aₙ, a₁ = 1 dizisi için L = 2L denkleminden L = 0 bulunması n
 aₙ = (n!)^(1/n) dizisi için hangisi doğrudur?
 - 1'e yakınsar
 - e'ye yakınsar
-* ∞'a ıraksar
 - 0'a yakınsar
 - n/e'ye eşittir
+* ∞'a ıraksar
 > Stirling: (n!)^(1/n) ≈ n/e.
 
 ? dy

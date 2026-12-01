@@ -23,8 +23,8 @@ f(x, y) = e^(xy) için f_y nedir?
 ? coktan
 Clairaut teoremine göre, karışık kısmi türevler sürekli ise hangisi doğrudur?
 - f_xx = f_yy
-* f_xy = f_yx
 - f_x = f_y
+* f_xy = f_yx
 - f_xy = 0
 - f_xx + f_yy = 0
 > Türev alma sırası önemli değildir.
@@ -32,19 +32,19 @@ Clairaut teoremine göre, karışık kısmi türevler sürekli ise hangisi doğr
 ? coktan
 z = x² + y² yüzeyinin (1, 2, 5) noktasındaki teğet düzleminin denklemi nedir?
 - z = 2x + 4y
-* z = 2x + 4y − 5
 - z = x + 2y + 5
 - z − 5 = x + 2y
+* z = 2x + 4y − 5
 - z = 2x + 4y + 5
 > z − 5 = 2(x − 1) + 4(y − 2).
 
 ? coktan
 z = f(x, y), x = x(t), y = y(t) için dz/dt hangisidir?
 - f_x + f_y
-* f_x dx/dt + f_y dy/dt
 - f_x dy/dt + f_y dx/dt
 - (f_x)(f_y) dx/dt
 - f_xy dt
+* f_x dx/dt + f_y dy/dt
 > Çok değişkenli zincir kuralı.
 
 ? dy
@@ -91,17 +91,17 @@ u(x, y) = eˣ sin y ve v(x, y) = ln(x² + y²) fonksiyonlarının Laplace denkle
 
 ? coktan
 f(x, y) = x² + 3xy − y² fonksiyonunun (1, 2)'deki doğrusal yaklaşımıyla f(1,05; 1,9) yaklaşık kaçtır?
+* 3,5
 - 3,0
 - 3,3
-* 3,5
 - 3,7
 - 4,0
 > 3 + 8(0,05) + (−1)(−0,1) = 3,5.
 
 ? coktan
 x³ + y³ + z³ + 6xyz = 1 yüzeyi için ∂z/∂x nedir?
-* −(x² + 2yz)/(z² + 2xy)
 - −(y² + 2xz)/(z² + 2xy)
+* −(x² + 2yz)/(z² + 2xy)
 - (x² + 2yz)/(z² + 2xy)
 - −(z² + 2xy)/(x² + 2yz)
 - −3x²/(3z²)
@@ -119,19 +119,19 @@ Silindirin hacmi V = πr²h; r = 10 ve h = 25 cm iken r ve h'nin her biri 0,1 cm
 ? coktan
 u = sin(x − ct) fonksiyonu hangi denklemi sağlar?
 - u_t = c u_xx
-* u_tt = c² u_xx
 - u_xx + u_tt = 0
 - u_t = −u_x
+* u_tt = c² u_xx
 - u_tt = −c² u_xx
 > Dalga denklemi.
 
 ? coktan
 z = eˣ sin y, x = st², y = s²t için (s, t) = (1, 2)'de ∂z/∂s nedir?
 - 4e⁴ sin 2
-* 4e⁴(sin 2 + cos 2)
 - e⁴(sin 2 + cos 2)
 - 4e⁴ cos 2
 - 2e⁴(sin 2 + 2cos 2)
+* 4e⁴(sin 2 + cos 2)
 > z_x · t² + z_y · 2st.
 
 ? dy
@@ -173,8 +173,8 @@ f(x, y) = x³ + xy² fonksiyonunun 3. dereceden homojen olduğunu gösteriniz ve
 
 ? coktan
 xy + e^(xz) + z² = 2 yüzeyi üzerindeki (0, 1, 1) noktasında ∂z/∂x nedir?
-- 1
 * −1
+- 1
 - 0
 - 2
 - −2
@@ -183,17 +183,17 @@ xy + e^(xz) + z² = 2 yüzeyi üzerindeki (0, 1, 1) noktasında ∂z/∂x nedir?
 ? coktan
 w = √(x² + y² + z²) için w_xx + w_yy + w_zz nedir?
 - 0
-- 1/w
 * 2/w
+- 1/w
 - 3/w
 - w
 > Her terim (w² − x²)/w³; toplam 2w²/w³.
 
 ? coktan
 f(x, y) = xy/(x² + y²), f(0, 0) = 0 için f_x(0, 0) nedir?
-* 0
 - 1
 - 1/2
+* 0
 - Yoktur
 - ∞
 > f(h, 0) = 0 ⇒ türev 0.
@@ -201,19 +201,19 @@ f(x, y) = xy/(x² + y²), f(0, 0) = 0 için f_x(0, 0) nedir?
 ? coktan
 z = f(x, y), x = r cos θ, y = r sin θ için ∂z/∂θ hangisidir?
 - f_x cos θ + f_y sin θ
-* −f_x r sin θ + f_y r cos θ
 - f_x r cos θ + f_y r sin θ
 - −f_x sin θ + f_y cos θ
+* −f_x r sin θ + f_y r cos θ
 - r(f_x + f_y)
 > x_θ = −r sin θ, y_θ = r cos θ.
 
 ? coktan
 u = e^(−kt) sin(ax) fonksiyonunun u_t = u_xx ısı denklemini sağlaması için k ile a arasındaki ilişki nedir?
 - k = a
-* k = a²
 - k = −a²
 - k = 2a
 - k = 1/a
+* k = a²
 > u_t = −k u, u_xx = −a² u.
 
 ? dy

@@ -4,8 +4,8 @@
 
 ? coktan
 Σ (−1)ⁿ⁺¹/n (alterne harmonik seri) için hangisi doğrudur?
-- Mutlak yakınsaktır
 * Koşullu yakınsaktır
+- Mutlak yakınsaktır
 - Iraksaktır
 - Toplamı 1'dir
 - Geometriktir
@@ -13,8 +13,8 @@
 
 ? coktan
 Σ (−1)ⁿ/n² serisi için hangisi doğrudur?
-* Mutlak yakınsaktır
 - Koşullu yakınsaktır
+* Mutlak yakınsaktır
 - Iraksaktır
 - Alterne seri testi uygulanamaz
 - Toplamı 0'dır
@@ -23,8 +23,8 @@
 ? coktan
 Alterne seri testinin koşulları sağlanıyorsa Sₙ kısmi toplamının hatası için hangisi doğrudur?
 - |S − Sₙ| ≤ bₙ
-* |S − Sₙ| ≤ bₙ₊₁
 - |S − Sₙ| ≤ 1/n
+* |S − Sₙ| ≤ bₙ₊₁
 - |S − Sₙ| = bₙ₊₁
 - Hata tahmin edilemez
 > İlk atılan terim hatayı sınırlar.
@@ -33,18 +33,18 @@ Alterne seri testinin koşulları sağlanıyorsa Sₙ kısmi toplamının hatas�
 Σ (−1)ⁿ n/(n + 1) serisi için hangisi doğrudur?
 - Alterne seri testine göre yakınsar
 - Koşullu yakınsar
-* n. terim testine göre ıraksar
 - Mutlak yakınsar
+* n. terim testine göre ıraksar
 - Toplamı −1/2'dir
 > Terimlerin mutlak değeri 1'e gider.
 
 ? coktan
 Σ (−1)ⁿ/nᵖ serisi hangi p değerleri için koşullu yakınsaktır?
 - p > 1
-* 0 < p ≤ 1
 - p ≤ 0
 - p ≥ 2
 - Hiçbir p için
+* 0 < p ≤ 1
 > p > 1'de mutlak yakınsaktır.
 
 ? dy
@@ -91,8 +91,8 @@ Aşağıdaki serilerin mutlak yakınsaklığını oran testiyle inceleyiniz: (a)
 
 ? coktan
 Σ (−1)ⁿ⁺¹/n³ toplamını 0,001'den küçük hatayla bulmak için en az kaç terim gerekir?
-- 9
 * 10
+- 9
 - 11
 - 100
 - 1000
@@ -110,8 +110,8 @@ Aşağıdaki serilerin mutlak yakınsaklığını oran testiyle inceleyiniz: (a)
 ? coktan
 Σ (−1)ⁿ(√(n + 1) − √n) serisi için hangisi doğrudur?
 - Iraksak
-* Koşullu yakınsak
 - Mutlak yakınsak
+* Koşullu yakınsak
 - Toplamı 0
 - Terimleri 1'e gider
 > √(n + 1) − √n = 1/(√(n + 1) + √n) ~ 1/(2√n).
@@ -120,18 +120,18 @@ Aşağıdaki serilerin mutlak yakınsaklığını oran testiyle inceleyiniz: (a)
 Koşullu yakınsak bir serinin terimlerinin sırası değiştirilirse ne olabilir?
 - Toplam asla değişmez
 - Seri mutlaka ıraksar
-* Toplam değişebilir; uygun sıralamayla istenen her sayı elde edilebilir
 - Seri mutlak yakınsak olur
+* Toplam değişebilir; uygun sıralamayla istenen her sayı elde edilebilir
 - Terimler sıfıra gitmez
 > Riemann yeniden düzenleme teoremi.
 
 ? coktan
 Σ (−1)ⁿ/(2n + 1) (n ≥ 0) serisinin toplamı π/4'tür. İlk 5 terimin toplamıyla yapılan hata en fazla ne kadardır?
 - 1/9
-* 1/11
 - 1/13
 - 1/5
 - 0
+* 1/11
 > İlk atılan terim n = 5: 1/11.
 
 ? dy
@@ -173,8 +173,8 @@ arctan x = x − x³/3 + x⁵/5 − x⁷/7 + … (|x| ≤ 1) açılımı verilme
 
 ? coktan
 Σ (−1)ⁿ/(n ln n) (n ≥ 2) serisi için hangisi doğrudur?
-- Mutlak yakınsak
 * Koşullu yakınsak
+- Mutlak yakınsak
 - Iraksak
 - Oran testiyle mutlak yakınsak
 - Terimler sıfıra gitmez
@@ -182,8 +182,8 @@ arctan x = x − x³/3 + x⁵/5 − x⁷/7 + … (|x| ≤ 1) açılımı verilme
 
 ? coktan
 Σ (−1)ⁿ n!/nⁿ serisi için hangisi doğrudur?
-* Mutlak yakınsak (oran 1/e)
 - Koşullu yakınsak
+* Mutlak yakınsak (oran 1/e)
 - Iraksak
 - Oran testi sonuç vermez
 - Alterne test uygulanamaz
@@ -201,19 +201,19 @@ arctan x = x − x³/3 + x⁵/5 − x⁷/7 + … (|x| ≤ 1) açılımı verilme
 ? coktan
 1 − 1/2 + 1/3 − 1/4 + … = ln 2 iken terimler "iki pozitif, bir negatif" sırasıyla yeniden düzenlenirse (1 + 1/3 − 1/2 + 1/5 + 1/7 − 1/4 + …) toplam (3/2) ln 2 olur. Bu durum neyi gösterir?
 - Toplama hatası yapılmıştır
-* Koşullu yakınsak serilerde terim sırası toplamı etkiler
 - Seri aslında ıraksaktır
 - Mutlak yakınsak serilerde sıra önemlidir
+* Koşullu yakınsak serilerde terim sırası toplamı etkiler
 - ln 2 = 0'dır
 > Riemann yeniden düzenleme teoremi.
 
 ? coktan
 Σ (−1)ⁿ sin(1/n) serisi için hangisi doğrudur?
 - Mutlak yakınsak
-* Koşullu yakınsak
 - Iraksak
 - Terimler 1'e gider
 - Toplamı 0
+* Koşullu yakınsak
 > sin(1/n) azalan, → 0; Σ sin(1/n) ~ Σ 1/n ıraksak.
 
 ? dy

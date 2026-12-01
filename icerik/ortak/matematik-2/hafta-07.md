@@ -4,9 +4,9 @@
 
 ? coktan
 u = ⟨1, 2, −2⟩ vektörünün uzunluğu nedir?
+* 3
 - 1
 - √5
-* 3
 - 5
 - 9
 > √(1 + 4 + 4).
@@ -23,8 +23,8 @@ u = ⟨1, 2, −2⟩ ve v = ⟨3, 0, 4⟩ için u · v nedir?
 ? coktan
 İki vektörün vektörel çarpımının büyüklüğü neyi verir?
 - Aralarındaki açının kosinüsünü
-* Oluşturdukları paralelkenarın alanını
 - Paralelyüzün hacmini
+* Oluşturdukları paralelkenarın alanını
 - İzdüşüm uzunluğunu
 - Toplamlarının uzunluğunu
 > |u × v| = |u||v| sin θ.
@@ -32,19 +32,19 @@ u = ⟨1, 2, −2⟩ ve v = ⟨3, 0, 4⟩ için u · v nedir?
 ? coktan
 Normali ⟨2, −1, 3⟩ olan ve (1, 0, 2) noktasından geçen düzlemin denklemi nedir?
 - 2x − y + 3z = 0
-* 2x − y + 3z = 8
 - x + 2z = 8
 - 2x − y + 3z = 5
+* 2x − y + 3z = 8
 - x − 2y + 3z = 7
 > 2 · 1 − 0 + 3 · 2 = 8.
 
 ? coktan
 u · v = 0 ise u ve v vektörleri için hangisi doğrudur (sıfırdan farklı)?
 - Paraleldir
-* Diktir
 - Eşittir
 - Zıt yönlüdür
 - Aynı uzunluktadır
+* Diktir
 > cos θ = 0.
 
 ? dy
@@ -110,8 +110,8 @@ P(3, 2, 1) noktasının r = ⟨1, 0, 0⟩ + t⟨1, 2, 2⟩ doğrusuna uzaklığ�
 ? coktan
 x + y + z = 1 ve x − y + 2z = 3 düzlemleri arasındaki açının kosinüsü nedir?
 - 1/3
-* √2/3
 - 2/3
+* √2/3
 - 0
 - 1/√6
 > 2/(√3 · √6).
@@ -119,19 +119,19 @@ x + y + z = 1 ve x − y + 2z = 3 düzlemleri arasındaki açının kosinüsü n
 ? coktan
 Karma çarpım a · (b × c) = 0 ise hangisi doğrudur?
 - Vektörler birbirine diktir
-* Vektörler eş düzlemlidir
 - Vektörlerin hepsi sıfırdır
 - Paralelyüzün hacmi 1'dir
+* Vektörler eş düzlemlidir
 - a = b × c
 > Paralelyüzün hacmi sıfırdır.
 
 ? coktan
 x = 1 + t, y = 2t, z = 3 − t doğrusu ile 2x + y + 4z = 5 düzlemi için hangisi doğrudur?
 - Dik keserler
-* Doğru düzleme paraleldir
 - Doğru düzlemin içindedir
 - Tek noktada keserler (t = 1)
 - Açıları 45°'dir
+* Doğru düzleme paraleldir
 > v · n = 2 + 2 − 4 = 0 ve P(1, 0, 3): 2 + 0 + 12 = 14 ≠ 5.
 
 ? dy
@@ -173,8 +173,8 @@ Bir İngiliz anahtarı somuna, merkezden 0,3 m uzaklıkta, anahtara dik olarak 4
 
 ? coktan
 L₁: r = ⟨1, 0, 0⟩ + t⟨1, 1, 0⟩ ve L₂: r = ⟨0, 0, 2⟩ + s⟨0, 1, 1⟩ arasındaki en kısa uzaklık nedir?
-- 0
 * 1/√3
+- 0
 - 1
 - √3
 - 2
@@ -191,9 +191,9 @@ A(1, 0, 1), B(2, 3, 0), C(0, 1, 4) üçgeninin alanı nedir?
 
 ? coktan
 x = 1 + 2t, y = −t, z = 3t doğrusunun xz-düzlemini kestiği nokta hangisidir?
-* (1, 0, 0)
 - (3, −1, 3)
 - (0, 0, 0)
+* (1, 0, 0)
 - (1, 0, 3)
 - Kesmez
 > y = 0 ⇒ t = 0.
@@ -201,19 +201,19 @@ x = 1 + 2t, y = −t, z = 3t doğrusunun xz-düzlemini kestiği nokta hangisidir
 ? coktan
 u × (u × v) için hangisi her zaman doğrudur?
 - Sıfır vektörüdür
-* u'ya diktir
 - v'ye paraleldir
 - u × v'ye eşittir
+* u'ya diktir
 - Büyüklüğü |u|²|v|'dir
 > Her vektörel çarpım ilk çarpana diktir.
 
 ? coktan
 2x − y + 2z = 4 düzlemine göre P(1, 1, 5) noktasının simetriği (yansıması) hangisidir?
 - (−3, 3, 1)
-* (−19/9, 23/9, 17/9)
 - (3, 0, 7)
 - (1, 1, −5)
 - (−1, 2, 3)
+* (−19/9, 23/9, 17/9)
 > t = (2 − 1 + 10 − 4)/9 = 7/9; P' = P − 2t n = (1 − 28/9, 1 + 14/9, 5 − 28/9).
 
 ? dy

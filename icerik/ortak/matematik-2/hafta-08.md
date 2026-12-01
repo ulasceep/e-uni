@@ -4,8 +4,8 @@
 
 ? coktan
 f(x, y) = √(9 − x² − y²) fonksiyonunun tanım kümesi nedir?
-- x² + y² < 9
 * x² + y² ≤ 9
+- x² + y² < 9
 - x² + y² ≥ 9
 - |x| ≤ 3
 - Tüm düzlem
@@ -14,8 +14,8 @@ f(x, y) = √(9 − x² − y²) fonksiyonunun tanım kümesi nedir?
 ? coktan
 f(x, y) = x² + y² fonksiyonunun seviye eğrileri (k > 0) nelerdir?
 - Doğrular
-- Paraboller
 * Orijin merkezli çemberler
+- Paraboller
 - Hiperboller
 - Elipsler
 > x² + y² = k.
@@ -23,8 +23,8 @@ f(x, y) = x² + y² fonksiyonunun seviye eğrileri (k > 0) nelerdir?
 ? coktan
 lim (x, y)→(1, 2) (x²y + 3)/(x + y) değeri nedir?
 - 1
-* 5/3
 - 2
+* 5/3
 - 7/3
 - Yoktur
 > (2 + 3)/3.
@@ -32,9 +32,9 @@ lim (x, y)→(1, 2) (x²y + 3)/(x + y) değeri nedir?
 ? coktan
 f(x, y) = ln(x − y²) fonksiyonunun tanım kümesi hangisidir?
 - x ≥ y²
-* x > y²
 - x < y²
 - y > x²
+* x > y²
 - x > 0
 > Logaritmanın içi pozitif olmalıdır.
 
@@ -42,9 +42,9 @@ f(x, y) = ln(x − y²) fonksiyonunun tanım kümesi hangisidir?
 xy/(x² + y²) ifadesinin y = mx doğrusu boyunca (0, 0)'a yaklaşırken limiti nedir?
 - 0
 - 1
-* m/(1 + m²)
 - m
 - 1/2
+* m/(1 + m²)
 > mx²/(x²(1 + m²)).
 
 ? dy
@@ -109,9 +109,9 @@ x²y/(x⁴ + y²) ifadesinin y = x² eğrisi boyunca (0, 0)'a yaklaşırken limi
 
 ? coktan
 f(x, y) = x²y²/(x² + y²), f(0, 0) = 0 fonksiyonu için hangisi doğrudur?
-* Orijinde süreklidir
 - Orijinde süreksizdir; limit yok
 - Orijinde limit 1'dir
+* Orijinde süreklidir
 - Orijinde tanımsızdır
 - Yalnızca x ekseni boyunca süreklidir
 > Kutupsalda r² cos²θ sin²θ → 0.
@@ -120,18 +120,18 @@ f(x, y) = x²y²/(x² + y²), f(0, 0) = 0 fonksiyonu için hangisi doğrudur?
 f(x, y, z) = x² + y² + z² fonksiyonunun f = 4 seviye yüzeyi nedir?
 - Düzlem
 - Silindir
-* Yarıçapı 2 olan küre
 - Koni
+* Yarıçapı 2 olan küre
 - Paraboloit
 > x² + y² + z² = 4.
 
 ? coktan
 lim (x, y)→(0, 0) xy/√(x² + y²) değeri nedir?
-* 0
 - 1
 - 1/2
 - Yoktur
 - ∞
+* 0
 > r cos θ sin θ → 0.
 
 ? dy
@@ -173,8 +173,8 @@ Bir üretim fonksiyonu Q(L, K) = 10 L^(1/2) K^(1/2) (L: işgücü, K: sermaye) i
 
 ? coktan
 lim (x, y)→(0, 0) (x² + y²) ln(x² + y²) değeri nedir?
-- −∞
 * 0
+- −∞
 - 1
 - Yoktur
 - −1
@@ -200,10 +200,10 @@ f(x, y) = (x² − y²)/(x² + y²) için hangisi doğrudur?
 
 ? coktan
 f(x, y) = (x⁴ − y⁴)/(x² + y²) için lim (x, y)→(0, 0) f nedir?
-* 0
 - 1
 - −1
 - Yoktur
+* 0
 - 2
 > x² − y² olarak sadeleşir.
 
@@ -212,8 +212,8 @@ lim (x, y)→(0, 0) (sin x · sin y)/(x² + y²) için hangisi doğrudur?
 - 0'dır
 - 1'dir
 - 1/2'dir
-* Yoktur (y = x boyunca 1/2, y = 0 boyunca 0)
 - ∞'dur
+* Yoktur (y = x boyunca 1/2, y = 0 boyunca 0)
 > sin x sin y ≈ xy.
 
 ? dy

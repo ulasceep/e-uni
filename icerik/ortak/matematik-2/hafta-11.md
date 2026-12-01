@@ -14,8 +14,8 @@ f(x, y) = x² + y² − 2x − 6y + 14 fonksiyonunun kritik noktası nedir?
 ? coktan
 Bir kritik noktada D = f_xx f_yy − f_xy² < 0 ise nokta nedir?
 - Yerel minimum
-- Yerel maksimum
 * Eyer noktası
+- Yerel maksimum
 - Mutlak maksimum
 - Test sonuç vermez
 > İkinci türev testi.
@@ -23,8 +23,8 @@ Bir kritik noktada D = f_xx f_yy − f_xy² < 0 ise nokta nedir?
 ? coktan
 Kritik noktada D > 0 ve f_xx < 0 ise sonuç nedir?
 - Yerel minimum
-* Yerel maksimum
 - Eyer noktası
+* Yerel maksimum
 - Mutlak minimum
 - Sonuç yok
 > Her yönde aşağı bükey.
@@ -32,19 +32,19 @@ Kritik noktada D > 0 ve f_xx < 0 ise sonuç nedir?
 ? coktan
 Lagrange çarpanları yönteminde çözülen temel denklem hangisidir?
 - ∇f = 0
-* ∇f = λ∇g
 - ∇g = 0
 - f = λg
+* ∇f = λ∇g
 - ∇f · ∇g = 0
 > Gradyanlar paraleldir.
 
 ? coktan
 x² + y² = 8 çemberi üzerinde f = xy'nin en büyük değeri nedir?
 - 2
-* 4
 - 8
 - 16
 - 2√2
+* 4
 > (2, 2)'de.
 
 ? dy
@@ -86,8 +86,8 @@ Toplamı 30 olan üç pozitif sayının çarpımı en fazla kaç olabilir? Probl
 
 ? coktan
 f = x³ + y³ − 3xy'nin (1, 1) noktası için hangisi doğrudur?
-- Eyer noktası
 * Yerel minimum, f = −1
+- Eyer noktası
 - Yerel maksimum, f = 1
 - Kritik nokta değildir
 - Test sonuç vermez
@@ -95,8 +95,8 @@ f = x³ + y³ − 3xy'nin (1, 1) noktası için hangisi doğrudur?
 
 ? coktan
 x + 2y + 3z = 14 düzlemi üzerinde orijine en yakın nokta hangisidir?
-* (1, 2, 3)
 - (14, 0, 0)
+* (1, 2, 3)
 - (2, 3, 2)
 - (1, 1, 1)
 - (0, 7, 0)
@@ -115,18 +115,18 @@ f = xy(1 − x − y)'nin (1/3, 1/3) noktası için hangisi doğrudur?
 f = x² − 2xy + 2y'nin [0, 3] × [0, 2] dikdörtgenindeki mutlak maksimum değeri nedir?
 - 1
 - 4
-* 9
 - 6
+* 9
 - 12
 > (3, 0)'da 9.
 
 ? coktan
 f(x, y) = x⁴ + y⁴ için (0, 0)'da ikinci türev testi ne verir ve nokta nedir?
 - D > 0, minimum
-* D = 0 (sonuç yok); ama nokta mutlak minimumdur
 - D < 0, eyer
 - D > 0, maksimum
 - D = 0, eyer
+* D = 0 (sonuç yok); ama nokta mutlak minimumdur
 > f_xx = f_yy = f_xy = 0; f ≥ 0 = f(0, 0).
 
 ? dy
@@ -168,8 +168,8 @@ x²/4 + y² = 1 elipsi üzerinde f(x, y) = x + y fonksiyonunun en büyük ve en 
 
 ? coktan
 Toplamı 30 olan üç pozitif sayının çarpımının en büyük değeri nedir?
-- 900
 * 1000
+- 900
 - 1250
 - 750
 - 2700
@@ -186,9 +186,9 @@ Toplamı 30 olan üç pozitif sayının çarpımının en büyük değeri nedir?
 
 ? coktan
 f = 2x³ + xy² + 5x² + y² fonksiyonunun (−5/3, 0) kritik noktası için hangisi doğrudur?
-* Yerel maksimum
 - Yerel minimum
 - Eyer noktası
+* Yerel maksimum
 - Test sonuç vermez
 - Kritik nokta değildir
 > f_xx = −10, f_yy = 2x + 2 = −4/3, D = 40/3 > 0.
@@ -196,9 +196,9 @@ f = 2x³ + xy² + 5x² + y² fonksiyonunun (−5/3, 0) kritik noktası için han
 ? coktan
 Lagrange çarpanı λ'nın ekonomik/fiziksel yorumu nedir?
 - Fonksiyonun en büyük değeridir
-* Kısıt sabiti k bir birim artınca optimum değerin yaklaşık değişim miktarıdır
 - Kısıt fonksiyonunun gradyanıdır
 - Her zaman 1'dir
+* Kısıt sabiti k bir birim artınca optimum değerin yaklaşık değişim miktarıdır
 - Hessian determinantıdır
 > d(f*)/dk = λ.
 
@@ -206,9 +206,9 @@ Lagrange çarpanı λ'nın ekonomik/fiziksel yorumu nedir?
 x² + y² + z² = 3 küresi üzerinde f = x + y + z'nin en büyük değeri nedir?
 - 1
 - √3
-* 3
 - 9
 - 3√3
+* 3
 > (1, 1, 1)'de.
 
 ? dy
