@@ -4,9 +4,9 @@
 
 ? coktan
 y₁ = eˣ ve y₂ = e⁻ˣ fonksiyonlarının Wronskiyeni nedir?
+* −2
 - 0
 - 2
-* −2
 - e²ˣ
 - 1
 > eˣ(−e⁻ˣ) − e⁻ˣ(eˣ) = −2.
@@ -22,9 +22,9 @@ W(sin x, cos x) nedir?
 
 ? coktan
 Süperpozisyon ilkesi hangi denklemler için geçerlidir?
-* Doğrusal homojen denklemler
 - Tüm diferansiyel denklemler
 - Doğrusal olmayan denklemler
+* Doğrusal homojen denklemler
 - Yalnızca birinci mertebe denklemler
 - Homojen olmayan doğrusal denklemler
 > Çözümlerin doğrusal birleşimi yine çözümdür.
@@ -32,9 +32,9 @@ Süperpozisyon ilkesi hangi denklemler için geçerlidir?
 ? coktan
 İkinci mertebe doğrusal homojen bir denklemin genel çözümü kaç doğrusal bağımsız çözüm içerir?
 - 1
-* 2
 - 3
 - Sonsuz
+* 2
 - 0
 > n. mertebe için n.
 
@@ -42,9 +42,9 @@ Süperpozisyon ilkesi hangi denklemler için geçerlidir?
 Homojen olmayan doğrusal bir denklemin genel çözümünün yapısı hangisidir?
 - y = y_p
 - y = y_h
-* y = y_h + y_p
 - y = y_h · y_p
 - y = y_h − y_p
+* y = y_h + y_p
 > Homojen genel çözüm artı herhangi bir özel çözüm.
 
 ? dy
@@ -81,8 +81,8 @@ x²y'' + xy' − y = 0 (x > 0) denkleminin x ve 1/x çözümlerine sahip olduğu
 
 ? coktan
 1 + x, 1 − x ve x fonksiyonları için hangisi doğrudur?
-- Doğrusal bağımsızdır
 * Doğrusal bağımlıdır; Wronskiyenleri 0'dır
+- Doğrusal bağımsızdır
 - Wronskiyenleri 2'dir
 - Bir ikinci mertebe denklemin temel çözüm kümesidir
 - Wronskiyen tanımsızdır
@@ -109,19 +109,19 @@ x²y'' − 3xy' + 4y = 0'ın y₁ = x² çözümü biliniyorsa ikinci çözüm h
 ? coktan
 Abel formülüne göre y'' + (1/x)y' + y = 0'ın iki çözümünün Wronskiyeni hangi biçimdedir?
 - Cx
-* C/x
 - Ceˣ
 - Cx²
+* C/x
 - C
 > W = Ce^{−∫dx/x} = C/x.
 
 ? coktan
 xy'' − (x + 1)y' + y = 0 denkleminin bir çözümü eˣ ise ikinci bağımsız çözüm hangisidir?
 - xeˣ
-* x + 1
 - e⁻ˣ
 - x²
 - ln x
+* x + 1
 > Mertebe düşürme: eˣ ∫ xe⁻ˣ dx = −(x + 1).
 
 ? dy
@@ -163,9 +163,9 @@ Bir n. mertebe doğrusal BDP için varlık-teklik teoremini ifade ediniz. (x −
 
 ? coktan
 (1 − x²)y'' − 2xy' + 2y = 0 denkleminin y₁ = x çözümü verildiğinde ikinci çözüm hangisidir (|x| < 1)?
+* (x/2)ln((1 + x)/(1 − x)) − 1
 - x²
 - 1/x
-* (x/2)ln((1 + x)/(1 − x)) − 1
 - arctan x
 - √(1 − x²)
 > Mertebe düşürme: ∫ dx/(x²(1 − x²)).
@@ -182,8 +182,8 @@ y'' + P(x)y' + Q(x)y = 0'ın iki çözümünün Wronskiyeni W = x² ise P(x) ned
 ? coktan
 y₁ = x ve y₂ = x² aynı ikinci mertebe doğrusal homojen denklemin çözümleriyse bu denklem hangisidir?
 - y'' = 0
-* x²y'' − 2xy' + 2y = 0
 - y'' − 2y' + y = 0
+* x²y'' − 2xy' + 2y = 0
 - x²y'' + xy' − y = 0
 - xy'' − y' = 0
 > Wronskiyen x² ⇒ P = −2/x; y₁ = x'ten Q = 2/x².
@@ -191,19 +191,19 @@ y₁ = x ve y₂ = x² aynı ikinci mertebe doğrusal homojen denklemin çözüm
 ? coktan
 x² ve x|x| fonksiyonları (−1, 1)'de doğrusal bağımsızdır ama Wronskiyenleri özdeş sıfırdır. Bu durum neyi gösterir?
 - Wronskiyen teoremi yanlıştır
-* Bu fonksiyonlar (−1, 1)'de sürekli katsayılı aynı ikinci mertebe doğrusal homojen denklemin çözümleri olamaz
 - Fonksiyonlar bağımlıdır
 - Wronskiyen yanlış hesaplanmıştır
+* Bu fonksiyonlar (−1, 1)'de sürekli katsayılı aynı ikinci mertebe doğrusal homojen denklemin çözümleri olamaz
 - İkisi de y'' = 0'ın çözümüdür
 > Teorem yalnızca bir denklemin çözümleri için geçerlidir.
 
 ? coktan
 Üç fonksiyonun Wronskiyeni W(eˣ, e²ˣ, e³ˣ) nedir?
 - 6e⁶ˣ
-* 2e⁶ˣ
 - e⁶ˣ
 - 0
 - 12e⁶ˣ
+* 2e⁶ˣ
 > Vandermonde determinantı: (2 − 1)(3 − 1)(3 − 2)e⁶ˣ = 2e⁶ˣ.
 
 ? dy

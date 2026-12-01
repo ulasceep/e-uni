@@ -4,8 +4,8 @@
 
 ? coktan
 y' + y = 0, y(0) = 3 BDP'si Laplace ile çözülürken Y(s) nedir?
-- 3/s
 * 3/(s + 1)
+- 3/s
 - 3/(s − 1)
 - 1/(s + 3)
 - 3s/(s + 1)
@@ -32,19 +32,19 @@ L{δ(t − 2)} nedir?
 ? coktan
 Konvolüsyon teoremi hangisidir?
 - L{fg} = F(s)G(s)
-* L{f * g} = F(s)G(s)
 - L{f * g} = F(s) + G(s)
 - L{f + g} = F(s)G(s)
+* L{f * g} = F(s)G(s)
 - L{f * g} = F(s)/G(s)
 > (f * g)(t) = ∫₀ᵗ f(τ)g(t − τ)dτ.
 
 ? coktan
 L⁻¹{e^{−3s}/s²} nedir?
 - t − 3
-* (t − 3)u(t − 3)
 - t e^{−3t}
 - u(t − 3)
 - (t + 3)u(t)
+* (t − 3)u(t − 3)
 > İkinci öteleme: f(t) = t ⇒ f(t − 3)u(t − 3).
 
 ? dy
@@ -86,8 +86,8 @@ y'' + y = δ(t − π), y(0) = 0, y'(0) = 0 problemini çözünüz ve fiziksel y
 
 ? coktan
 y'' + 4y = 2 sin t, y(0) = 1, y'(0) = 0 probleminin çözümü hangisidir?
-- cos 2t + sin t
 * cos 2t + (2/3)sin t − (1/3)sin 2t
+- cos 2t + sin t
 - cos 2t + (1/3)sin t
 - (2/3)sin t − (1/3)sin 2t
 - cos t + sin 2t
@@ -105,8 +105,8 @@ L{(t − 2)²u(t − 2)} nedir?
 ? coktan
 L{t·u(t − 1)} nedir?
 - e^{−s}/s²
-* e^{−s}(1/s² + 1/s)
 - e^{−s}/s
+* e^{−s}(1/s² + 1/s)
 - 1/s² − e^{−s}/s
 - e^{−s}(1/s² − 1/s)
 > t = (t − 1) + 1.
@@ -114,19 +114,19 @@ L{t·u(t − 1)} nedir?
 ? coktan
 L⁻¹{1/(s² + 1)²} nedir?
 - t sin t
-* (sin t − t cos t)/2
 - (t cos t)/2
 - sin²t
+* (sin t − t cos t)/2
 - (sin t + t cos t)/2
 > sin t * sin t.
 
 ? coktan
 y(t) = t + ∫₀ᵗ sin(t − τ)y(τ)dτ integral denkleminin çözümü hangisidir?
 - y = t
-* y = t + t³/6
 - y = sin t
 - y = t + sin t
 - y = t²/2
+* y = t + t³/6
 > Y = (s² + 1)/s⁴.
 
 ? dy
@@ -168,8 +168,8 @@ L⁻¹{1/(s² + 1)²} ters dönüşümünü konvolüsyon teoremiyle bulunuz.
 
 ? coktan
 my'' + ky = F₀δ(t) (sıfır başlangıç koşulları) sisteminin yanıtı hangisidir (ω = √(k/m))?
-- F₀cos ωt
 * (F₀/(mω))sin ωt
+- F₀cos ωt
 - F₀ sin ωt
 - (F₀/k)(1 − cos ωt)
 - F₀t
@@ -187,8 +187,8 @@ y'' + 3y' + 2y = g(t) sisteminin (sıfır başlangıç koşullarıyla) birim dar
 ? coktan
 f(t) = sin t (0 ≤ t < π), 0 (t ≥ π) fonksiyonunun u ile yazılışı hangisidir?
 - sin t · u(t − π)
-* sin t − sin t · u(t − π) = sin t + sin(t − π)u(t − π)
 - sin t − u(t − π)
+* sin t − sin t · u(t − π) = sin t + sin(t − π)u(t − π)
 - sin(t − π)u(t − π)
 - sin t · (1 + u(t − π))
 > sin(t − π) = −sin t.
@@ -196,19 +196,19 @@ f(t) = sin t (0 ≤ t < π), 0 (t ≥ π) fonksiyonunun u ile yazılışı hangi
 ? coktan
 L{f(t)} için f(t) = t (0 ≤ t < 2), 2 (t ≥ 2) ise F(s) nedir?
 - 1/s² − e^{−2s}/s
-* (1 − e^{−2s})/s²
 - 1/s² + 2e^{−2s}/s
 - (1 + e^{−2s})/s²
+* (1 − e^{−2s})/s²
 - 2/s − 1/s²
 > f = t − (t − 2)u(t − 2).
 
 ? coktan
 x' = y, y' = −x, x(0) = 1, y(0) = 0 sistemi Laplace ile çözülürse X(s) nedir?
-* s/(s² + 1)
 - 1/(s² + 1)
 - s/(s² − 1)
 - 1/s
 - (s + 1)/(s² + 1)
+* s/(s² + 1)
 > sX − 1 = Y, sY = −X ⇒ X = s/(s² + 1).
 
 ? dy

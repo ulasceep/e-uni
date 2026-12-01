@@ -4,10 +4,10 @@
 
 ? coktan
 Aşağıdaki denklemlerden hangisi değişkenlerine ayrılabilir değildir?
+* y' = x + y
 - y' = xy
 - y' = eˣ⁻ʸ
 - y' = y cos x
-* y' = x + y
 - y' = (1 + y²)/(1 + x²)
 > x + y, g(x)h(y) çarpımı biçiminde yazılamaz.
 
@@ -23,8 +23,8 @@ y' = xy denkleminin genel çözümü nedir?
 ? coktan
 y' = y cos x, y(0) = 1 başlangıç değer probleminin çözümü nedir?
 - y = e^{cos x}
-* y = e^{sin x}
 - y = sin x + 1
+* y = e^{sin x}
 - y = cos x
 - y = e^{x}cos x
 > ln y = sin x + C, y(0) = 1 ⇒ C = 0.
@@ -32,19 +32,19 @@ y' = y cos x, y(0) = 1 başlangıç değer probleminin çözümü nedir?
 ? coktan
 y' = eˣ⁻ʸ denkleminin genel çözümü nedir?
 - y = eˣ + C
-* y = ln(eˣ + C)
 - y = x + C
 - y = Ceˣ
+* y = ln(eˣ + C)
 - y = ln(Cx)
 > eʸdy = eˣdx ⇒ eʸ = eˣ + C.
 
 ? coktan
 y' = 2x(y² + 1) denkleminin genel çözümü hangisidir?
 - y = x² + C
-* y = tan(x² + C)
 - y = arctan(x²) + C
 - y = Ce^{x²}
 - y = sin(x² + C)
+* y = tan(x² + C)
 > dy/(1 + y²) = 2x dx ⇒ arctan y = x² + C.
 
 ? dy
@@ -86,8 +86,8 @@ Radyoaktif bir maddenin bozunma hızı kalan miktarla orantılıdır (dN/dt = kN
 
 ? coktan
 y' = (y − 1)(y − 2) denkleminin sabit (denge) çözümleri hangileridir?
-- y = 0
 * y = 1 ve y = 2
+- y = 0
 - y = −1 ve y = −2
 - y = 3
 - Sabit çözüm yoktur
@@ -95,8 +95,8 @@ y' = (y − 1)(y − 2) denkleminin sabit (denge) çözümleri hangileridir?
 
 ? coktan
 y' = x e⁻ʸ, y(0) = 0 probleminin çözümü nedir?
-* y = ln(x²/2 + 1)
 - y = x²/2
+* y = ln(x²/2 + 1)
 - y = e^{x²/2} − 1
 - y = ln(x + 1)
 - y = ln(x²)
@@ -105,8 +105,8 @@ y' = x e⁻ʸ, y(0) = 0 probleminin çözümü nedir?
 ? coktan
 y' = x²y², y(0) = 1 probleminin çözümü nedir?
 - y = 1/(1 − x³)
-* y = 3/(3 − x³)
 - y = x³/3 + 1
+* y = 3/(3 − x³)
 - y = e^{x³/3}
 - y = 1/(1 + x³)
 > −1/y = x³/3 + C, C = −1.
@@ -114,19 +114,19 @@ y' = x²y², y(0) = 1 probleminin çözümü nedir?
 ? coktan
 y' = (x + y + 1)² denklemini ayrılabilir hâle getiren dönüşüm hangisidir?
 - y = vx
-* u = x + y + 1
 - u = y/x
 - v = y²
+* u = x + y + 1
 - u = xy
 > u' = 1 + y' = 1 + u².
 
 ? coktan
 Lojistik denklem y' = y(1 − y), y(0) = 1/2 probleminin çözümü nedir?
 - y = eˣ/2
-* y = 1/(1 + e⁻ˣ)
 - y = 1 − e⁻ˣ/2
 - y = 1/(2 − eˣ)
 - y = eˣ/(1 + eˣ)²
+* y = 1/(1 + e⁻ˣ)
 > Kısmi kesirle ln|y/(1 − y)| = x.
 
 ? dy
@@ -168,8 +168,8 @@ xy' = y ln y denklemini çözünüz (y > 0).
 
 ? coktan
 y' = 1/(x − y) denkleminin kapalı genel çözümü hangisidir?
-- x + y = C
 * ln|x − y − 1| − y = C
+- x + y = C
 - ln|x − y| = x + C
 - y = x − 1 + Ceˣ
 - (x − y)² = 2x + C
@@ -187,8 +187,8 @@ y' = √(1 − y²) denkleminin genel çözümü ve tekil çözümleri hangileri
 ? coktan
 Bir bakteri kültürü 2 saatte iki katına çıkıyor (dN/dt = kN). Kaç saatte 8 katına çıkar?
 - 4
-* 6
 - 8
+* 6
 - 16
 - 3
 > 8 = 2³: üç katlanma süresi.
@@ -196,9 +196,9 @@ Bir bakteri kültürü 2 saatte iki katına çıkıyor (dN/dt = kN). Kaç saatte
 ? coktan
 dy/dx = (x + 1)(y² + 1)/(xy) gibi bir denklemi ayırdıktan sonra elde edilen integral denklemi hangisidir?
 - ∫ y dy = ∫ (x + 1) dx
-* ∫ y/(y² + 1) dy = ∫ (x + 1)/x dx
 - ∫ (y² + 1) dy = ∫ x(x + 1) dx
 - ∫ dy/y = ∫ dx/x
+* ∫ y/(y² + 1) dy = ∫ (x + 1)/x dx
 - ∫ y dy/(y² + 1) = ∫ x dx
 > y/(y² + 1) dy = (1 + 1/x) dx.
 
@@ -206,9 +206,9 @@ dy/dx = (x + 1)(y² + 1)/(xy) gibi bir denklemi ayırdıktan sonra elde edilen i
 y' = ky (k sabit) denkleminde y(0) = 5 ve y(1) = 15 ise y(2) kaçtır?
 - 25
 - 30
-* 45
 - 75
 - 225
+* 45
 > y = 5·3ˣ.
 
 ? dy

@@ -4,8 +4,8 @@
 
 ? coktan
 L{e^{3t}} nedir?
-- 1/(s + 3)
 * 1/(s − 3)
+- 1/(s + 3)
 - 3/s
 - s/(s − 3)
 - 1/(s² − 9)
@@ -14,17 +14,17 @@ L{e^{3t}} nedir?
 ? coktan
 L{t²} nedir?
 - 1/s²
-- 2/s²
 * 2/s³
+- 2/s²
 - 1/s³
 - 6/s⁴
 > n!/sⁿ⁺¹.
 
 ? coktan
 L{sin 2t} nedir?
-* 2/(s² + 4)
 - s/(s² + 4)
 - 2/(s² − 4)
+* 2/(s² + 4)
 - 1/(s² + 4)
 - 4/(s² + 4)
 > b/(s² + b²).
@@ -32,19 +32,19 @@ L{sin 2t} nedir?
 ? coktan
 L{f'(t)} hangisidir?
 - sF(s)
-* sF(s) − f(0)
 - F(s) − f(0)
 - s²F(s) − f(0)
+* sF(s) − f(0)
 - F(s)/s
 > Türevin dönüşüm kuralı.
 
 ? coktan
 L⁻¹{1/(s − 2)} nedir?
 - e⁻²ᵗ
-* e²ᵗ
 - 2t
 - t²
 - sin 2t
+* e²ᵗ
 > Tablodan.
 
 ? dy
@@ -86,8 +86,8 @@ L{f''} = s²F(s) − sf(0) − f'(0) formülünü, L{f'} = sF(s) − f(0) formü
 
 ? coktan
 L{t sin t} nedir?
-- 1/(s² + 1)²
 * 2s/(s² + 1)²
+- 1/(s² + 1)²
 - s/(s² + 1)²
 - (s² − 1)/(s² + 1)²
 - 2/(s² + 1)²
@@ -105,8 +105,8 @@ L⁻¹{(s + 1)/(s² + 2s + 5)} nedir?
 ? coktan
 L⁻¹{1/(s²(s + 1))} nedir?
 - t + e⁻ᵗ
-* t − 1 + e⁻ᵗ
 - t² − e⁻ᵗ
+* t − 1 + e⁻ᵗ
 - 1 − e⁻ᵗ
 - t e⁻ᵗ
 > 1/s² − 1/s + 1/(s + 1).
@@ -114,9 +114,9 @@ L⁻¹{1/(s²(s + 1))} nedir?
 ? coktan
 L{∫₀ᵗ sin 2τ dτ} nedir?
 - 2/(s² + 4)
-* 2/(s(s² + 4))
 - 2s/(s² + 4)
 - 1/(s² + 4)
+* 2/(s(s² + 4))
 - s/(s² + 4)²
 > İntegralin dönüşümü F(s)/s.
 
@@ -124,9 +124,9 @@ L{∫₀ᵗ sin 2τ dτ} nedir?
 F(s) = (3s + 2)/(s² + 2s + 5) ise başlangıç değeri f(0⁺) nedir?
 - 0
 - 2
-* 3
 - 2/5
 - Tanımsız
+* 3
 > lim_{s→∞} sF(s) = 3.
 
 ? dy
@@ -168,8 +168,8 @@ Son değer teoremini (lim_{t→∞} f(t) = lim_{s→0} sF(s)) ifade ediniz; F(s)
 
 ? coktan
 L{sin t / t} nedir?
-- 1/s
 * arctan(1/s)
+- 1/s
 - ln(s² + 1)
 - 1/(s² + 1)
 - π/2 − s
@@ -187,8 +187,8 @@ L{cos²t} nedir?
 ? coktan
 L⁻¹{s/((s² + 1)(s² + 4))} nedir?
 - (cos t − cos 2t)
-* (cos t − cos 2t)/3
 - (sin t − sin 2t)/3
+* (cos t − cos 2t)/3
 - (cos 2t − cos t)/3
 - cos t cos 2t
 > s/((s² + 1)(s² + 4)) = (1/3)[s/(s² + 1) − s/(s² + 4)].
@@ -196,19 +196,19 @@ L⁻¹{s/((s² + 1)(s² + 4))} nedir?
 ? coktan
 L{e⁻²ᵗt³} nedir?
 - 3/(s + 2)⁴
-* 6/(s + 2)⁴
 - 6/(s − 2)⁴
 - 1/(s + 2)³
+* 6/(s + 2)⁴
 - 6/(s + 2)³
 > 3!/(s + 2)⁴.
 
 ? coktan
 L{sin 3t cos 3t} nedir?
 - 3/(s² + 9)
-* 3/(s² + 36)
 - 6/(s² + 36)
 - s/(s² + 36)
 - 9/(s² + 9)²
+* 3/(s² + 36)
 > sin 3t cos 3t = (1/2)sin 6t.
 
 ? dy

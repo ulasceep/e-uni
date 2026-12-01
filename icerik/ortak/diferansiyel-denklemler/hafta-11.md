@@ -32,19 +32,19 @@ Aşağıdaki denklemlerden hangisi için belirsiz katsayılar yöntemi uygulanam
 ? coktan
 Sönümsüz bir yay-kütle sisteminde (m = 1 kg, k = 4 N/m) doğal açısal frekans kaçtır?
 - 4 rad/s
-* 2 rad/s
 - 1/2 rad/s
 - 16 rad/s
+* 2 rad/s
 - π rad/s
 > ω₀ = √(k/m).
 
 ? coktan
 Seri RLC devresinde mekanik sistemdeki kütlenin (m) karşılığı hangisidir?
-* L (endüktans)
 - R (direnç)
 - C (kapasite)
 - 1/C
 - E (gerilim)
+* L (endüktans)
 > L q'' ↔ m y''.
 
 ? dy
@@ -86,8 +86,8 @@ Seri RLC devresinde L = 1 H, R = 2 Ω, C = 0,2 F ve kaynak yokken (E = 0) yük d
 
 ? coktan
 y'' − 2y' + y = eˣ/x (x > 0) denkleminin özel çözümü hangisidir (homojen terimler atılmış)?
-- eˣ ln x
 * xeˣ ln x
+- eˣ ln x
 - x²eˣ
 - eˣ/x
 - xeˣ
@@ -105,8 +105,8 @@ y'' + 4y = sec 2x denkleminin özel çözümü hangisidir?
 ? coktan
 my'' + cy' + ky = 0 sisteminde kritik sönüm katsayısı hangisidir?
 - √(mk)
-* 2√(mk)
 - 4mk
+* 2√(mk)
 - k/m
 - m/k
 > c² = 4mk.
@@ -114,19 +114,19 @@ my'' + cy' + ky = 0 sisteminde kritik sönüm katsayısı hangisidir?
 ? coktan
 x²y'' + xy' − y = x (x > 0) denkleminde y₁ = x, y₂ = 1/x verildiğinde parametrelerin değişimi için R(x) nedir?
 - x
-* 1/x
 - x²
 - 1
+* 1/x
 - 1/x²
 > Standart biçim: x²'ye bölünür.
 
 ? coktan
 y'' + y = csc x denkleminin özel çözümü hangisidir (0 < x < π)?
 - x sin x + cos x ln sin x
-* −x cos x + sin x ln(sin x)
 - x cos x − sin x ln sin x
 - cos x ln sin x
 - −x sin x
+* −x cos x + sin x ln(sin x)
 > u₁' = −1, u₂' = cot x.
 
 ? dy
@@ -187,8 +187,8 @@ Sönümlü zorlanmış titreşimde kalıcı genliğin en büyük olduğu zorlama
 ? coktan
 y'' + 2y' + y = e⁻ˣ ln x (x > 0) denkleminin özel çözümü hangisidir?
 - e⁻ˣ ln x
-* (x²e⁻ˣ/4)(2 ln x − 3)
 - xe⁻ˣ ln x
+* (x²e⁻ˣ/4)(2 ln x − 3)
 - x²e⁻ˣ ln x
 - e⁻ˣ(x ln x − x)
 > y₁ = e⁻ˣ, y₂ = xe⁻ˣ, W = e⁻²ˣ.
@@ -197,18 +197,18 @@ y'' + 2y' + y = e⁻ˣ ln x (x > 0) denkleminin özel çözümü hangisidir?
 Bir LC devresi (R = 0) doğal frekansına eşit frekansta E = E₀ sin ω₀t ile sürülürse akım için ne söylenebilir?
 - Sabit kalır
 - Söner
-* Genliği zamanla doğrusal artar (rezonans)
 - Sıfır olur
+* Genliği zamanla doğrusal artar (rezonans)
 - Frekansı iki katına çıkar
 > Sönümsüz rezonans.
 
 ? coktan
 Parametrelerin değişimi yönteminde u₁ ve u₂'nin integrallerine eklenen sabitler için ne söylenir?
 - Özel çözümü değiştirir
-* Homojen çözüme katıldıkları için ihmal edilebilir
 - Sıfır olmak zorundadır
 - Başlangıç koşulundan belirlenir ve gereklidir
 - Wronskiyene eşittir
+* Homojen çözüme katıldıkları için ihmal edilebilir
 > c₁y₁ + c₂y₂ terimleri ekler.
 
 ? dy

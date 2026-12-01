@@ -23,8 +23,8 @@ y'' + y = sin 2x denkleminde y_p tahmini hangisidir?
 ? coktan
 y'' − 3y' + 2y = 4x² için özel çözüm hangisidir?
 - y_p = 2x²
-* y_p = 2x² + 6x + 7
 - y_p = x² + 3x
+* y_p = 2x² + 6x + 7
 - y_p = 4x²
 - y_p = 2x² − 6x + 7
 > Katsayılar eşitlenerek A = 2, B = 6, C = 7.
@@ -32,9 +32,9 @@ y'' − 3y' + 2y = 4x² için özel çözüm hangisidir?
 ? coktan
 y'' − 3y' + 2y = eˣ denkleminde y_p tahmini neden Axeˣ olarak alınır?
 - Sağ taraf polinom olduğu için
-* eˣ homojen çözümde bulunduğu (r = 1 basit kök olduğu) için
 - r = 1 çift kök olduğu için
 - Sağ taraf sinüs olduğu için
+* eˣ homojen çözümde bulunduğu (r = 1 basit kök olduğu) için
 - Rastgele seçilir
 > Çakışmada x ile çarpılır.
 
@@ -42,9 +42,9 @@ y'' − 3y' + 2y = eˣ denkleminde y_p tahmini neden Axeˣ olarak alınır?
 Homojen olmayan bir BDP'de başlangıç koşulları neye uygulanır?
 - Yalnızca y_h'ye
 - Yalnızca y_p'ye
-* y = y_h + y_p toplamına
 - Karakteristik denkleme
 - Hiçbirine
+* y = y_h + y_p toplamına
 > Sabitler toplam çözümden belirlenir.
 
 ? dy
@@ -86,8 +86,8 @@ Aşağıdaki denklemler için y_p'nin biçimini yazınız (katsayıları bulmay�
 
 ? coktan
 y'' + y = sin x denkleminin özel çözümü hangisidir?
-- y_p = −(1/2) sin x
 * y_p = −(x/2) cos x
+- y_p = −(1/2) sin x
 - y_p = (x/2) sin x
 - y_p = x sin x
 - y_p = (1/2) cos x
@@ -96,8 +96,8 @@ y'' + y = sin x denkleminin özel çözümü hangisidir?
 ? coktan
 y'' − 2y' + y = eˣ denklemi için doğru tahmin hangisidir?
 - Aeˣ
-- Axeˣ
 * Ax²eˣ
+- Axeˣ
 - Ax³eˣ
 - (Ax + B)eˣ
 > r = 1 çift kök ⇒ x² ile çarpılır.
@@ -105,8 +105,8 @@ y'' − 2y' + y = eˣ denklemi için doğru tahmin hangisidir?
 ? coktan
 y'' + 4y = 3 cos 2x denkleminin özel çözümü hangisidir?
 - y_p = (3/4) cos 2x
-* y_p = (3x/4) sin 2x
 - y_p = (3x/4) cos 2x
+* y_p = (3x/4) sin 2x
 - y_p = −(3/4) sin 2x
 - y_p = 3x sin 2x
 > 4B = 3 ⇒ B = 3/4.
@@ -114,19 +114,19 @@ y'' + 4y = 3 cos 2x denkleminin özel çözümü hangisidir?
 ? coktan
 y'' + 2y' + 5y = 10 cos x denkleminin özel çözümü hangisidir?
 - y_p = 10 cos x
-* y_p = 2 cos x + sin x
 - y_p = cos x + 2 sin x
 - y_p = 2 cos x − sin x
+* y_p = 2 cos x + sin x
 - y_p = 5 cos x
 > 4A + 2B = 10 ve −2A + 4B = 0.
 
 ? coktan
 y''' − y' = 2x + 1 denklemi için doğru y_p tahmini hangisidir?
 - Ax + B
-* x(Ax + B)
 - x²(Ax + B)
 - Ax² + Bx + C
 - Aeˣ
+* x(Ax + B)
 > r = 0 basit kök (y_h'de sabit var).
 
 ? dy
@@ -168,9 +168,9 @@ y''' − y' = 2x + 1 denkleminin genel çözümünü bulunuz.
 
 ? coktan
 y'' + 4y = x sin 2x denklemi için doğru tahmin hangisidir?
+* x[(Ax + B)cos 2x + (Cx + D)sin 2x]
 - (Ax + B)sin 2x
 - (Ax + B)cos 2x + (Cx + D)sin 2x
-* x[(Ax + B)cos 2x + (Cx + D)sin 2x]
 - x²(A cos 2x + B sin 2x)
 - Ax sin 2x + Bx cos 2x
 > ±2i kök; polinom kısmı 1. derece.
@@ -186,9 +186,9 @@ y'' − 4y' + 4y = 6e²ˣ, y(0) = 1, y'(0) = 0 probleminin çözümü hangisidir
 
 ? coktan
 y'' + y = eˣ cos x denklemi için doğru tahmin hangisidir?
-* eˣ(A cos x + B sin x)
 - xeˣ(A cos x + B sin x)
 - A cos x + B sin x
+* eˣ(A cos x + B sin x)
 - Aeˣ cos x
 - x(A cos x + B sin x)
 > 1 ± i kök değildir (kökler ±i).
@@ -196,9 +196,9 @@ y'' + y = eˣ cos x denklemi için doğru tahmin hangisidir?
 ? coktan
 y⁽⁴⁾ − y = eˣ + cos x denklemi için doğru tahmin hangisidir?
 - Aeˣ + B cos x + C sin x
-* Axeˣ + x(B cos x + C sin x)
 - Ax²eˣ + x²(B cos x + C sin x)
 - Axeˣ + B cos x
+* Axeˣ + x(B cos x + C sin x)
 - Aeˣ + x(B cos x + C sin x)
 > Kökler ±1, ±i hepsi basit.
 
@@ -206,9 +206,9 @@ y⁽⁴⁾ − y = eˣ + cos x denklemi için doğru tahmin hangisidir?
 y'' + ω₀²y = F cos ωt denkleminde ω → ω₀ iken özel çözümün genliği için ne söylenir?
 - Sıfıra gider
 - Sabit kalır
-* F/(ω₀² − ω²) sonsuza gider (rezonans)
 - ω'dan bağımsızdır
 - Negatif olur
+* F/(ω₀² − ω²) sonsuza gider (rezonans)
 > y_p = F cos ωt/(ω₀² − ω²).
 
 ? dy

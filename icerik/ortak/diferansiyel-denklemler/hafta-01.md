@@ -4,8 +4,8 @@
 
 ? coktan
 (y'')³ + (y')⁵ + y = x denkleminin mertebesi ve derecesi nedir?
-- Mertebe 3, derece 2
 * Mertebe 2, derece 3
+- Mertebe 3, derece 2
 - Mertebe 5, derece 2
 - Mertebe 2, derece 5
 - Mertebe 1, derece 5
@@ -14,27 +14,27 @@
 ? coktan
 Aşağıdaki denklemlerden hangisi doğrusaldır?
 - yy' = x
+* y'' + x²y' + (sin x)y = eˣ
 - y'' + sin y = 0
 - (y')² = y
-* y'' + x²y' + (sin x)y = eˣ
 - y' = y²
 > y ve türevleri birinci kuvvette, katsayılar yalnızca x'e bağlı.
 
 ? coktan
 y' = 2x, y(0) = 3 başlangıç değer probleminin çözümü nedir?
 - y = 2x + 3
-* y = x² + 3
 - y = x² − 3
+* y = x² + 3
 - y = 3x²
 - y = x² + 3x
 > y = x² + C, y(0) = C = 3.
 
 ? coktan
 y = Cx² eğri ailesinin diferansiyel denklemi hangisidir?
-* xy' = 2y
 - y' = 2y
 - xy' = y
 - y' = 2Cx
+* xy' = 2y
 - x²y' = y
 > y' = 2Cx ve C = y/x².
 
@@ -42,9 +42,9 @@ y = Cx² eğri ailesinin diferansiyel denklemi hangisidir?
 3. mertebeden bir adi diferansiyel denklemin genel çözümü kaç keyfi sabit içerir?
 - 1
 - 2
-* 3
 - 6
 - 0
+* 3
 > n. mertebe ⇒ n keyfi sabit.
 
 ? dy
@@ -86,8 +86,8 @@ Başlangıç değer problemi ile sınır değer problemi arasındaki farkı aç�
 
 ? coktan
 √(1 + (y')²) = y'' denkleminin derecesi kaçtır?
-- 1
 * 2
+- 1
 - 3
 - 1/2
 - Tanımsız
@@ -105,8 +105,8 @@ y = C₁x + C₂x² eğri ailesinin diferansiyel denklemi hangisidir?
 ? coktan
 y = tan x fonksiyonu aşağıdaki denklemlerden hangisinin çözümüdür?
 - y' = 1 − y²
-* y' = 1 + y²
 - y' = y
+* y' = 1 + y²
 - y'' = y
 - y' = sec x
 > (tan x)' = sec²x = 1 + tan²x.
@@ -114,9 +114,9 @@ y = tan x fonksiyonu aşağıdaki denklemlerden hangisinin çözümüdür?
 ? coktan
 y'' + y' − 6y = 0 denkleminin y = e^{rx} biçimindeki çözümleri için r değerleri nelerdir?
 - 2 ve 3
-* 2 ve −3
 - −2 ve 3
 - 1 ve −6
+* 2 ve −3
 - 6 ve −1
 > r² + r − 6 = 0 ⇒ (r − 2)(r + 3) = 0.
 
@@ -124,9 +124,9 @@ y'' + y' − 6y = 0 denkleminin y = e^{rx} biçimindeki çözümleri için r de�
 y'' + sin(y') = 0 denkleminin derecesi için doğru ifade hangisidir?
 - 1
 - 2
-* Tanımsızdır (türev bakımından polinom değildir)
 - 0
 - Sonsuzdur
+* Tanımsızdır (türev bakımından polinom değildir)
 > Derece yalnızca türevlerde polinom olan denklemler için tanımlıdır.
 
 ? dy
@@ -163,9 +163,9 @@ y' = x + y denklemi için yön alanını yorumlayınız: izoklinleri belirleyini
 
 ? coktan
 x²y'' − 3xy' + 4y = 0 denkleminin çözümlerinden biri x² ise aşağıdakilerden hangisi de çözümdür?
+* x² ln x
 - x⁻²
 - x³
-* x² ln x
 - e²ˣ
 - x ln x
 > Euler-Cauchy denkleminde çift kök r = 2 ⇒ x² ve x² ln x.
@@ -182,8 +182,8 @@ x²y'' − 3xy' + 4y = 0 denkleminin çözümlerinden biri x² ise aşağıdakil
 ? coktan
 y' = y² denkleminin genel çözümü y = 1/(C − x) ise y = 0 çözümü için ne söylenir?
 - Genel çözümden C = 0 ile elde edilir
-* Genel çözümden hiçbir C ile elde edilemez; ayrı (tekil) bir çözümdür
 - Çözüm değildir
+* Genel çözümden hiçbir C ile elde edilemez; ayrı (tekil) bir çözümdür
 - Genel çözümün türevidir
 - Özel çözümdür
 > 1/(C − x) hiçbir C için özdeş olarak 0 olmaz.
@@ -191,9 +191,9 @@ y' = y² denkleminin genel çözümü y = 1/(C − x) ise y = 0 çözümü için
 ? coktan
 y = C₁ cos(2x + C₂) eğri ailesinin diferansiyel denklemi hangisidir?
 - y' + 2y = 0
-* y'' + 4y = 0
 - y'' − 4y = 0
 - y'' + 2y = 0
+* y'' + 4y = 0
 - (y')² + 4y² = 0
 > İki parametre; y'' = −4y.
 
@@ -201,9 +201,9 @@ y = C₁ cos(2x + C₂) eğri ailesinin diferansiyel denklemi hangisidir?
 y'' + y = 0, y(0) = 0, y(π) = 0 sınır değer probleminin kaç çözümü vardır?
 - Hiç
 - Bir (y = 0)
-* Sonsuz (y = C sin x)
 - İki
 - Üç
+* Sonsuz (y = C sin x)
 > Her C için C sin x koşulları sağlar.
 
 ? dy

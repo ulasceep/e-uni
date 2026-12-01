@@ -4,8 +4,8 @@
 
 ? coktan
 y' + P(x)y = Q(x) denkleminin integrasyon çarpanı hangisidir?
-- e^{∫Q dx}
 * e^{∫P dx}
+- e^{∫Q dx}
 - e^{−∫P dx}
 - P(x)
 - 1/P(x)
@@ -22,9 +22,9 @@ y' + 2y = e⁻ˣ denkleminin genel çözümü hangisidir?
 
 ? coktan
 xy' + y = x³ (x > 0) denkleminin integrasyon çarpanı hangisidir (standart biçimde)?
-* x
 - 1/x
 - x²
+* x
 - eˣ
 - ln x
 > P = 1/x ⇒ e^{ln x} = x.
@@ -32,19 +32,19 @@ xy' + y = x³ (x > 0) denkleminin integrasyon çarpanı hangisidir (standart bi�
 ? coktan
 y' − y = x, y(0) = 1 probleminin çözümü hangisidir?
 - y = eˣ − x
-* y = 2eˣ − x − 1
 - y = eˣ + x
 - y = 2eˣ + x − 1
+* y = 2eˣ − x − 1
 - y = e⁻ˣ − x
 > y = Ceˣ − x − 1, C = 2.
 
 ? coktan
 y' + y tan x = sec x denkleminin genel çözümü hangisidir?
 - y = cos x + C sin x
-* y = sin x + C cos x
 - y = tan x + C
 - y = sec x + C
 - y = C sec x
+* y = sin x + C cos x
 > μ = sec x.
 
 ? dy
@@ -86,8 +86,8 @@ y' + y = sin x, y(0) = 1 problemini çözünüz; çözümü geçici ve kalıcı 
 
 ? coktan
 (1 + x²)y' + 2xy = 4x³, y(0) = 1 probleminin çözümü hangisidir?
-- y = x⁴ + 1
 * y = (x⁴ + 1)/(x² + 1)
+- y = x⁴ + 1
 - y = x² + 1
 - y = 4x³/(1 + x²)
 - y = (x⁴ − 1)/(x² + 1)
@@ -105,8 +105,8 @@ y' + y = sin x, y(0) = 1 problemini çözünüz; çözümü geçici ve kalıcı 
 ? coktan
 xy' + 2y = 4x², y(1) = 2 probleminin çözümünün geçerli olduğu en geniş aralık hangisidir?
 - (−∞, ∞)
-* (0, ∞)
 - (−∞, 0)
+* (0, ∞)
 - (0, 1)
 - [1, ∞)
 > P = 2/x, x = 0'da süreksiz; x₀ = 1 > 0.
@@ -114,19 +114,19 @@ xy' + 2y = 4x², y(1) = 2 probleminin çözümünün geçerli olduğu en geniş 
 ? coktan
 y' − 3y = e³ˣ, y(0) = 2 probleminin çözümü hangisidir?
 - y = 3e³ˣ
-* y = (x + 2)e³ˣ
 - y = 2e³ˣ + eˣ
 - y = (2x + 1)e³ˣ
+* y = (x + 2)e³ˣ
 - y = e³ˣ + 1
 > (e⁻³ˣy)' = 1.
 
 ? coktan
 y' + y/(x + 1) = 2, y(0) = 1 probleminin çözümü hangisidir?
 - y = 2x + 1
-* y = x + 1
 - y = (x + 1)²
 - y = 1/(x + 1)
 - y = 2(x + 1)
+* y = x + 1
 > μ = x + 1 ⇒ (x + 1)y = (x + 1)².
 
 ? dy
@@ -168,8 +168,8 @@ Doğrusal bir denklemin genel çözümünün "homojen çözüm + özel çözüm"
 
 ? coktan
 y' + y/x = sin x / x (x > 0) denkleminin genel çözümü hangisidir?
-- y = sin x + C/x
 * y = (C − cos x)/x
+- y = sin x + C/x
 - y = (C + cos x)/x
 - y = x sin x + C
 - y = C x − cos x
@@ -186,9 +186,9 @@ y' = 1/(eʸ − x) denklemi için en uygun yöntem hangisidir?
 
 ? coktan
 y' + P(x)y = 0 denkleminin genel çözümü hangisidir?
-* y = Ce^{−∫P dx}
 - y = Ce^{∫P dx}
 - y = C∫P dx
+* y = Ce^{−∫P dx}
 - y = P(x) + C
 - y = C/P(x)
 > Ayrılabilir: dy/y = −P dx.
@@ -197,18 +197,18 @@ y' + P(x)y = 0 denkleminin genel çözümü hangisidir?
 y' + ay = b (a > 0, b sabit) denkleminin tüm çözümleri x → ∞ iken hangi değere yaklaşır?
 - 0
 - a
-* b/a
 - a/b
+* b/a
 - Sonsuz
 > y = b/a + Ce^{−ax}.
 
 ? coktan
 y' = 2y + x, y(0) = y₀ problemi için x ∈ ℝ'de çözümün varlığı ve tekliği için hangisi doğrudur?
 - Yalnızca x > 0 için
-* Her y₀ için tüm ℝ'de tek çözüm vardır
 - y₀ = 0 ise çözüm yoktur
 - Sonsuz çözüm vardır
 - Yalnızca bir aralıkta
+* Her y₀ için tüm ℝ'de tek çözüm vardır
 > P = −2, Q = x her yerde sürekli.
 
 ? dy

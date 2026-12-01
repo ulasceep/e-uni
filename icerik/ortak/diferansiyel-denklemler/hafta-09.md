@@ -23,8 +23,8 @@ y'' + 4y' + 4y = 0 denkleminin genel çözümü hangisidir?
 ? coktan
 y'' + 2y' + 5y = 0 denkleminin karakteristik kökleri hangileridir?
 - 1 ± 2i
-* −1 ± 2i
 - −1 ± 4i
+* −1 ± 2i
 - −2 ± i
 - 2 ± i
 > r = (−2 ± √(4 − 20))/2.
@@ -32,19 +32,19 @@ y'' + 2y' + 5y = 0 denkleminin karakteristik kökleri hangileridir?
 ? coktan
 y'' + 9y = 0 denkleminin genel çözümü hangisidir?
 - y = c₁e³ˣ + c₂e⁻³ˣ
-* y = c₁cos 3x + c₂sin 3x
 - y = c₁cos 9x + c₂sin 9x
 - y = (c₁ + c₂x)e³ˣ
+* y = c₁cos 3x + c₂sin 3x
 - y = c₁cosh 3x + c₂sinh 3x
 > r = ±3i.
 
 ? coktan
 Euler-Cauchy denklemi ax²y'' + bxy' + cy = 0 için hangi çözüm biçimi denenir?
 - y = e^{mx}
-* y = xᵐ
 - y = ln x
 - y = mx
 - y = e^{x}xᵐ
+* y = xᵐ
 > İndis denklemi am(m − 1) + bm + c = 0.
 
 ? dy
@@ -86,8 +86,8 @@ x²y'' − 2xy' − 4y = 0 (x > 0) Euler-Cauchy denklemini çözünüz.
 
 ? coktan
 y''' − 3y'' + 3y' − y = 0 denkleminin genel çözümü hangisidir?
-- y = c₁eˣ + c₂e²ˣ + c₃e³ˣ
 * y = (c₁ + c₂x + c₃x²)eˣ
+- y = c₁eˣ + c₂e²ˣ + c₃e³ˣ
 - y = (c₁ + c₂x)eˣ + c₃e⁻ˣ
 - y = c₁ + c₂eˣ + c₃e⁻ˣ
 - y = c₁eˣ
@@ -105,8 +105,8 @@ y⁽⁴⁾ − y = 0 denkleminin genel çözümü hangisidir?
 ? coktan
 x²y'' + 3xy' + y = 0 (x > 0) denkleminin genel çözümü hangisidir?
 - y = c₁x + c₂x³
-* y = (c₁ + c₂ln x)/x
 - y = c₁/x + c₂/x²
+* y = (c₁ + c₂ln x)/x
 - y = c₁cos(ln x) + c₂sin(ln x)
 - y = (c₁ + c₂x)eˣ
 > m² + 2m + 1 = 0 ⇒ m = −1 (çift).
@@ -114,19 +114,19 @@ x²y'' + 3xy' + y = 0 (x > 0) denkleminin genel çözümü hangisidir?
 ? coktan
 Karakteristik denklemin kökleri 2 ve −1 ± 3i olan üçüncü mertebe denklem hangisidir?
 - y''' − 6y' − 20y = 0
-* y''' + 6y' − 20y = 0
 - y''' + 2y'' + 10y' = 0
 - y''' − 2y'' + 10y' − 20y = 0
+* y''' + 6y' − 20y = 0
 - y''' + 6y'' − 20y = 0
 > (r − 2)(r² + 2r + 10) = r³ + 6r − 20.
 
 ? coktan
 y⁽⁴⁾ + 8y'' + 16y = 0 denkleminin genel çözümü hangisidir?
 - y = c₁cos 2x + c₂sin 2x
-* y = (c₁ + c₂x)cos 2x + (c₃ + c₄x)sin 2x
 - y = c₁cos 4x + c₂sin 4x + c₃ + c₄x
 - y = (c₁ + c₂x)e²ˣ + (c₃ + c₄x)e⁻²ˣ
 - y = c₁cos 2x + c₂sin 2x + c₃cos 4x + c₄sin 4x
+* y = (c₁ + c₂x)cos 2x + (c₃ + c₄x)sin 2x
 > (r² + 4)² = 0: ±2i çift katlı.
 
 ? dy
@@ -168,8 +168,8 @@ Bir yay-kütle sisteminde my'' + cy' + ky = 0 (m = 1, k = 4). c = 5, c = 4 ve c 
 
 ? coktan
 y''' + 8y = 0 denkleminin genel çözümü hangisidir?
-- y = c₁e⁻²ˣ + c₂cos 2x + c₃sin 2x
 * y = c₁e⁻²ˣ + eˣ(c₂cos √3x + c₃sin √3x)
+- y = c₁e⁻²ˣ + c₂cos 2x + c₃sin 2x
 - y = c₁e²ˣ + e⁻ˣ(c₂cos √3x + c₃sin √3x)
 - y = (c₁ + c₂x + c₃x²)e⁻²ˣ
 - y = c₁e⁻²ˣ + c₂e²ˣ + c₃
@@ -187,8 +187,8 @@ Genel çözümü y = c₁ + c₂x + c₃e²ˣ olan en düşük mertebeli sabit k
 ? coktan
 y'' + 6y' + 13y = 0, y(0) = 2, y'(0) = −2 probleminin çözümü hangisidir?
 - y = 2e⁻³ˣcos 2x
-* y = 2e⁻³ˣ(cos 2x + sin 2x)
 - y = e⁻³ˣ(2cos 2x − sin 2x)
+* y = 2e⁻³ˣ(cos 2x + sin 2x)
 - y = 2e³ˣ(cos 2x + sin 2x)
 - y = 2e⁻²ˣcos 3x
 > r = −3 ± 2i; −3c₁ + 2c₂ = −2 ⇒ c₂ = 2.
@@ -196,9 +196,9 @@ y'' + 6y' + 13y = 0, y(0) = 2, y'(0) = −2 probleminin çözümü hangisidir?
 ? coktan
 x³y''' + 2x²y'' − xy' + y = 0 denkleminde y = xᵐ için indis denklemi hangisidir?
 - m³ + 2m² − m + 1 = 0
-* m(m − 1)(m − 2) + 2m(m − 1) − m + 1 = 0
 - m(m − 1)(m − 2) − m + 1 = 0
 - m³ − m + 1 = 0
+* m(m − 1)(m − 2) + 2m(m − 1) − m + 1 = 0
 - (m − 1)³ = 0
 > x³y''' → m(m − 1)(m − 2)xᵐ.
 
@@ -206,9 +206,9 @@ x³y''' + 2x²y'' − xy' + y = 0 denkleminde y = xᵐ için indis denklemi hang
 y'' + ω²y = 0 (ω > 0) denkleminin çözümlerinin periyodu nedir?
 - ω
 - 1/ω
-* 2π/ω
 - πω
 - 2πω
+* 2π/ω
 > cos ωx'in periyodu.
 
 ? dy

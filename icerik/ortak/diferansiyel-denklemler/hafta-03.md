@@ -4,9 +4,9 @@
 
 ? coktan
 f(x, y) = x³ + xy² fonksiyonunun homojenlik derecesi kaçtır?
+* 3
 - 1
 - 2
-* 3
 - Homojen değildir
 - 0
 > f(tx, ty) = t³f(x, y).
@@ -24,27 +24,27 @@ Homojen bir birinci mertebe denklemde kullanılan standart dönüşüm hangisidi
 Aşağıdaki fonksiyonlardan hangisi homojen DEĞİLDİR?
 - x² + xy + y²
 - √(x² + y²)
-- (x + y)/(x − y)
 * x² + y
+- (x + y)/(x − y)
 - x³ − 3xy²
 > x² (derece 2) ile y (derece 1) aynı dereceden değil.
 
 ? coktan
 y' = (x + y)/x denkleminin genel çözümü nedir?
-* y = x ln|x| + Cx
 - y = x + C
 - y = Cx
 - y = x² + C
+* y = x ln|x| + Cx
 - y = ln|x| + C
 > xv' = 1 ⇒ v = ln|x| + C.
 
 ? coktan
 y' = y/x + tan(y/x) denkleminin genel çözümü hangisidir?
 - tan(y/x) = Cx
-* sin(y/x) = Cx
 - cos(y/x) = Cx
 - y = Cx tan x
 - y/x = ln|x| + C
+* sin(y/x) = Cx
 > cot v dv = dx/x ⇒ ln|sin v| = ln|x| + C.
 
 ? dy
@@ -86,8 +86,8 @@ y' = (y² + 2xy)/x², y(1) = 1 problemini çözünüz.
 
 ? coktan
 y' = (x + y − 3)/(x − y − 1) denkleminde homojen denkleme dönüşüm için kullanılan öteleme hangisidir?
-- x = X + 1, y = Y + 2
 * x = X + 2, y = Y + 1
+- x = X + 1, y = Y + 2
 - x = X − 2, y = Y − 1
 - x = X + 3, y = Y + 1
 - u = x + y
@@ -105,8 +105,8 @@ y' = (x + y + 1)/(2x + 2y − 1) denklemi için uygun dönüşüm hangisidir?
 ? coktan
 y' = (y − x)/(y + x) denkleminin kapalı genel çözümü hangisidir?
 - x² + y² = C
-* (1/2)ln(x² + y²) + arctan(y/x) = C
 - arctan(y/x) = ln x + C
+* (1/2)ln(x² + y²) + arctan(y/x) = C
 - ln(x² + y²) − arctan(y/x) = C
 - y = Cx
 > Kutupsal koordinatlarda r = Ce^{−θ}: logaritmik sarmal.
@@ -114,9 +114,9 @@ y' = (y − x)/(y + x) denkleminin kapalı genel çözümü hangisidir?
 ? coktan
 y' = (x² + y²)/(2xy) denkleminin genel çözümü hangisidir?
 - x² + y² = Cx
-* x² − y² = Cx
 - y² = Cx²
 - xy = C
+* x² − y² = Cx
 - x² − y² = C
 > x(1 − v²) = C.
 
@@ -124,9 +124,9 @@ y' = (x² + y²)/(2xy) denkleminin genel çözümü hangisidir?
 y' = (y + √(x² + y²))/x (x > 0) denkleminin genel çözümü hangisidir?
 - y = Cx
 - x² + y² = C
-* y + √(x² + y²) = Cx²
 - y − √(x² + y²) = Cx
 - √(x² + y²) = Cx
+* y + √(x² + y²) = Cx²
 > dv/√(1 + v²) = dx/x.
 
 ? dy
@@ -168,8 +168,8 @@ y = vx dönüşümünün neden işe yaradığını genel olarak gösteriniz: M(x
 
 ? coktan
 y' = (2x + y − 1)/(x − 2y + 3) denkleminde öteleme noktası (h, k) nedir?
-- (1, 1)
 * (−1/5, 7/5)
+- (1, 1)
 - (1, −1)
 - (0, 1)
 - (−1, 7)
@@ -187,8 +187,8 @@ x²y' = x² + xy + y² denkleminin genel çözümü hangisidir?
 ? coktan
 Homojen bir denklemde M(1, v) + vN(1, v) = 0 olan bir v₀ değeri varsa ne anlama gelir?
 - Çözüm yoktur
-* y = v₀x doğrusu bir çözümdür (ayırırken kaybolabilir)
 - Denklem tam denklemdir
+* y = v₀x doğrusu bir çözümdür (ayırırken kaybolabilir)
 - Denklem doğrusaldır
 - v₀ = 0 olmalıdır
 > dv/(F(v) − v) ifadesinde payda sıfırdır.
@@ -196,19 +196,19 @@ Homojen bir denklemde M(1, v) + vN(1, v) = 0 olan bir v₀ değeri varsa ne anla
 ? coktan
 y' = (y/x)² + y/x denkleminde y = vx sonrası elde edilen ayrılabilir denklem hangisidir?
 - dv/v = dx/x
-* dv/v² = dx/x
 - dv/(v² + v) = dx/x
 - v dv = dx/x
+* dv/v² = dx/x
 - dv = dx/x
 > xv' = v².
 
 ? coktan
 (x − y)dx + (x + y)dy = 0 denkleminin genel çözümü hangisidir?
 - x² + y² = C
-* ln(x² + y²) + 2 arctan(y/x) = C
 - arctan(y/x) = ln x
 - x² − 2xy − y² = C
 - xy = C
+* ln(x² + y²) + 2 arctan(y/x) = C
 > y' = (y − x)/(x + y): Örnek 6 ile aynı denklem.
 
 ? dy

@@ -4,8 +4,8 @@
 
 ? coktan
 M(x, y)dx + N(x, y)dy = 0 denkleminin tam olması için koşul hangisidir?
-- ∂M/∂x = ∂N/∂y
 * ∂M/∂y = ∂N/∂x
+- ∂M/∂x = ∂N/∂y
 - M = N
 - ∂M/∂x = −∂N/∂y
 - M·N = 0
@@ -13,8 +13,8 @@ M(x, y)dx + N(x, y)dy = 0 denkleminin tam olması için koşul hangisidir?
 
 ? coktan
 (2xy + 3)dx + (x² + 4y)dy = 0 denkleminin çözümü hangisidir?
-* x²y + 3x + 2y² = C
 - x²y + 3x = C
+* x²y + 3x + 2y² = C
 - x²y + 2y² = C
 - 2xy + 3x + 4y = C
 - x² + y² = C
@@ -23,8 +23,8 @@ M(x, y)dx + N(x, y)dy = 0 denkleminin tam olması için koşul hangisidir?
 ? coktan
 (2x + y)dx + (x + 2y)dy = 0, y(1) = 1 probleminin çözümü hangisidir?
 - x² + y² = 2
-* x² + xy + y² = 3
 - x² + 2xy + y² = 4
+* x² + xy + y² = 3
 - xy = 1
 - x² − xy + y² = 1
 > F(1, 1) = 1 + 1 + 1 = 3.
@@ -32,9 +32,9 @@ M(x, y)dx + N(x, y)dy = 0 denkleminin tam olması için koşul hangisidir?
 ? coktan
 (M_y − N_x)/N yalnızca x'e bağlıysa integrasyon çarpanı hangisidir?
 - μ = exp(∫ (N_x − M_y)/M dy)
-* μ = exp(∫ (M_y − N_x)/N dx)
 - μ = 1/(Mx + Ny)
 - μ = M·N
+* μ = exp(∫ (M_y − N_x)/N dx)
 - μ = x
 > μ(x) formülü.
 
@@ -43,8 +43,8 @@ y dx − x dy = 0 denklemi için aşağıdakilerden hangisi bir integrasyon çar
 - 1/x²
 - 1/y²
 - 1/(xy)
-* x
 - 1/(x² + y²)
+* x
 > x ile çarpınca xy dx − x² dy: M_y = x, N_x = −2x.
 
 ? dy
@@ -105,8 +105,8 @@ y dx + (2x − yeʸ)dy = 0 denklemi için integrasyon çarpanı hangisidir?
 ? coktan
 x dy − y dx = (x² + y²)dx denkleminin genel çözümü hangisidir?
 - y = x tan x + C
-* y = x tan(x + C)
 - arctan y = x + C
+* y = x tan(x + C)
 - y = Cx
 - x² + y² = C
 > (x dy − y dx)/(x² + y²) = d(arctan(y/x)) = dx.
@@ -115,18 +115,18 @@ x dy − y dx = (x² + y²)dx denkleminin genel çözümü hangisidir?
 (xy − 1)dx + (x² − xy)dy = 0 denklemi için μ(x) hangisidir?
 - x
 - x²
-* 1/x
 - 1/x²
+* 1/x
 - eˣ
 > (M_y − N_x)/N = (x − 2x + y)/(x(x − y)) = −1/x.
 
 ? coktan
 y² dx + (xy + 1)dy = 0 denklemi için integrasyon çarpanı hangisidir?
 - μ = y
-* μ = 1/y
 - μ = x
 - μ = 1/x
 - μ = y²
+* μ = 1/y
 > (N_x − M_y)/M = (y − 2y)/y² = −1/y.
 
 ? dy
@@ -187,8 +187,8 @@ x dy − y dx = (x² + y²)dx denklemini tanınan diferansiyel yardımıyla çö
 ? coktan
 Bir denklemde μ = xᵃyᵇ biçimli integrasyon çarpanı aranırken a ve b nasıl bulunur?
 - a = b alınır
-* Çarpılmış denklemin tamlık koşulunda xᵐyⁿ terimlerinin katsayıları eşitlenerek a ve b bulunur
 - a = 1, b = 0 alınır
+* Çarpılmış denklemin tamlık koşulunda xᵐyⁿ terimlerinin katsayıları eşitlenerek a ve b bulunur
 - Çarpan aranmaz
 - Denklem homojen olduğundan μ = 1
 > Doğrusal denklem sistemi elde edilir.
@@ -196,19 +196,19 @@ Bir denklemde μ = xᵃyᵇ biçimli integrasyon çarpanı aranırken a ve b nas
 ? coktan
 y(1 + xy)dx + x(1 − xy)dy = 0 denklemi y f(xy)dx + x g(xy)dy = 0 biçimindedir. Hangi çarpan kullanılır?
 - 1/(Mx + Ny)
-* 1/(Mx − Ny) = 1/(2x²y²)
 - 1/x
 - 1/y
+* 1/(Mx − Ny) = 1/(2x²y²)
 - xy
 > Mx − Ny = xy(1 + xy) − xy(1 − xy) = 2x²y².
 
 ? coktan
 Bir denklemin integrasyon çarpanı μ ise μ·g(F) (F potansiyel fonksiyon, g keyfi) için hangisi doğrudur?
 - Asla çarpan değildir
-* O da bir integrasyon çarpanıdır
 - Yalnızca g sabitse çarpandır
 - Denklemi tam olmaktan çıkarır
 - Çözümü değiştirir
+* O da bir integrasyon çarpanıdır
 > μ g(F)·(M dx + N dy) = g(F) dF = d(G(F)).
 
 ? dy

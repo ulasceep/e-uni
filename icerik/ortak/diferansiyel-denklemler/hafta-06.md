@@ -4,8 +4,8 @@
 
 ? coktan
 y' + P(x)y = Q(x)yⁿ biçimindeki Bernoulli denklemini doğrusala indirgeyen dönüşüm hangisidir?
-- v = yⁿ
 * v = y¹⁻ⁿ
+- v = yⁿ
 - v = y/x
 - v = yⁿ⁻¹
 - v = ln y
@@ -22,9 +22,9 @@ y' + y/x = xy² denkleminde n kaçtır ve hangi dönüşüm kullanılır?
 
 ? coktan
 Clairaut denklemi y = xy' + f(y')'nin genel çözümü hangisidir?
-* y = Cx + f(C)
 - y = Ceˣ + f(C)
 - y = f(x) + C
+* y = Cx + f(C)
 - y = Cx²
 - y = x f(C)
 > p' = 0 ⇒ p = C.
@@ -32,9 +32,9 @@ Clairaut denklemi y = xy' + f(y')'nin genel çözümü hangisidir?
 ? coktan
 Riccati denklemi y' = q₀ + q₁y + q₂y² için genel çözüm nasıl bulunur?
 - Her zaman ayrılabilirdir
-* Bir özel çözüm y₁ biliniyorsa y = y₁ + 1/v dönüşümüyle doğrusala indirgenir
 - İntegrasyon çarpanıyla doğrudan
 - y = vx dönüşümüyle
+* Bir özel çözüm y₁ biliniyorsa y = y₁ + 1/v dönüşümüyle doğrusala indirgenir
 - Genel çözüm yoktur
 > Elde edilen v denklemi doğrusaldır.
 
@@ -42,9 +42,9 @@ Riccati denklemi y' = q₀ + q₁y + q₂y² için genel çözüm nasıl bulunur
 y = xy' + (y')² denkleminin tekil çözümü hangisidir?
 - y = x²
 - y = 0
-* y = −x²/4
 - y = x²/4
 - y = −x
+* y = −x²/4
 > x + 2p = 0 ⇒ p = −x/2.
 
 ? dy
@@ -86,8 +86,8 @@ xy' + y = x²y², y(1) = 1 problemini çözünüz ve çözümün tanım aralığ
 
 ? coktan
 y' + y = xy³ denklemi için v = y⁻² dönüşümüyle elde edilen doğrusal denklem hangisidir?
-- v' + 2v = 2x
 * v' − 2v = −2x
+- v' + 2v = 2x
 - v' − v = x
 - v' + v = −x
 - v' − 2v = 2x
@@ -105,8 +105,8 @@ y' − y = eˣ√y denklemi için uygun dönüşüm hangisidir?
 ? coktan
 y = xy' + 1/y' Clairaut denkleminin tekil çözümü hangisidir?
 - y = 2x
-* y² = 4x
 - y = 1/x
+* y² = 4x
 - y = x²
 - xy = 1
 > x = 1/p² ve y = 2/p ⇒ y² = 4x.
@@ -114,19 +114,19 @@ y = xy' + 1/y' Clairaut denkleminin tekil çözümü hangisidir?
 ? coktan
 y' = y² − 2/x² Riccati denkleminin bir özel çözümü hangisidir?
 - y = x
-* y = 1/x
 - y = −2/x
 - y = x²
+* y = 1/x
 - y = 2/x
 > y₁' = −1/x² ve y₁² − 2/x² = −1/x².
 
 ? coktan
 Lojistik denklem P' = rP(1 − P/K) hangi türdendir?
 - Doğrusal
-* Bernoulli (n = 2) ve aynı zamanda ayrılabilir
 - Riccati, özel çözümü bilinmeyen
 - Clairaut
 - Tam
+* Bernoulli (n = 2) ve aynı zamanda ayrılabilir
 > P' − rP = −(r/K)P².
 
 ? dy
@@ -187,28 +187,28 @@ y = xy' − (y')³ Clairaut denkleminin tekil çözümü hangisidir?
 ? coktan
 Riccati denkleminin iki özel çözümü y₁ ve y₂ biliniyorsa genel çözüm hakkında ne söylenebilir?
 - Yine bir doğrusal denklem çözülmelidir
-* Genel çözüm yalnızca tek bir integral (∫q₂(y₁ − y₂)dx) hesaplanarak bulunur
 - Genel çözüm yoktur
+* Genel çözüm yalnızca tek bir integral (∫q₂(y₁ − y₂)dx) hesaplanarak bulunur
 - y = y₁ + y₂'dir
 - y = y₁y₂'dir
 > (y − y₁)/(y − y₂) = C exp(∫q₂(y₂ − y₁)dx).
 
 ? coktan
 Bernoulli denkleminde n < 0 iken y = 0 için ne söylenir?
-* Genellikle çözüm değildir (yⁿ, y = 0'da tanımsız)
 - Her zaman çözümdür
 - Tek çözümdür
 - Genel çözümde bulunur
+* Genellikle çözüm değildir (yⁿ, y = 0'da tanımsız)
 - Tekil çözümdür
 > yⁿ = 1/y^|n| y = 0'da tanımsızdır.
 
 ? coktan
 xy' − y = x³y² denklemi standart Bernoulli biçiminde (y' + P(x)y = Q(x)yⁿ) yazılınca P(x) nedir?
 - P = 1/x
-* P = −1/x
 - P = x
 - P = −x
 - P = x²
+* P = −1/x
 > y' − y/x = x²y².
 
 ? dy

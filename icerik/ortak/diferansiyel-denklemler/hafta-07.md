@@ -4,8 +4,8 @@
 
 ? coktan
 dN/dt = kN modelinde katlanma süresi hangisidir (k > 0)?
-- k ln 2
 * ln 2 / k
+- k ln 2
 - 2/k
 - e^k
 - k/2
@@ -32,19 +32,19 @@ Seri RC devresinin zaman sabiti nedir?
 ? coktan
 x² + y² = C çember ailesinin dik yörüngeleri hangileridir?
 - Eş merkezli çemberler
-* Orijinden geçen doğrular (y = kx)
 - Paraboller
 - Hiperboller
+* Orijinden geçen doğrular (y = kx)
 - Yatay doğrular
 > y' = −x/y ⇒ dik: y' = y/x.
 
 ? coktan
 m dv/dt = mg − kv modelinde limit (terminal) hız nedir?
 - mg
-* mg/k
 - k/(mg)
 - g/k
 - √(mg/k)
+* mg/k
 > v' = 0 ⇒ v = mg/k.
 
 ? dy
@@ -86,8 +86,8 @@ y = Cx² parabol ailesinin dik yörüngelerini bulunuz.
 
 ? coktan
 100 L suda 10 kg tuz bulunan bir tanka dakikada 4 L, litresinde 0,5 kg tuz içeren çözelti giriyor ve karışım dakikada 4 L çıkıyor. Doğru model hangisidir?
-- x' = 2 − 4x
 * x' = 2 − x/25
+- x' = 2 − 4x
 - x' = 0,5 − x/100
 - x' = 2 + x/25
 - x' = 4 − x/100
@@ -115,18 +115,18 @@ Seri RL devresinde L = 2 H, R = 10 Ω, E = 40 V, i(0) = 0 ise akımın son değe
 Bir maddenin yarı ömrü 10 gün ise 30 gün sonra başlangıç miktarının ne kadarı kalır?
 - 1/3
 - 1/4
-* 1/8
 - 1/6
+* 1/8
 - 1/30
 > 30 gün = 3 yarı ömür.
 
 ? coktan
 L = R = 1 olan seri RL devresine E = sin t uygulanıyor (i(0) = 0). Kalıcı (sürekli hâl) akım hangisidir?
 - sin t
-* (sin t − cos t)/2
 - (sin t + cos t)/2
 - e⁻ᵗ/2
 - cos t
+* (sin t − cos t)/2
 > Geçici terim e⁻ᵗ/2 söner.
 
 ? dy
@@ -168,8 +168,8 @@ Bir yatırımda para yıllık %5 sürekli bileşik faizle büyümekte ve ayrıca
 
 ? coktan
 Torricelli yasasına göre tabanında delik olan silindirik bir tanktaki su yüksekliği h için model dh/dt = −k√h ise tank boşalma süresi neye orantılıdır (h(0) = h₀)?
-- h₀
 * √h₀
+- h₀
 - h₀²
 - ln h₀
 - 1/h₀
@@ -178,8 +178,8 @@ Torricelli yasasına göre tabanında delik olan silindirik bir tanktaki su yük
 ? coktan
 Sabit hacimli bir karışım probleminde x' = a − bx (a, b > 0) ise uzun süreli miktar nedir?
 - a
-- b
 * a/b
+- b
 - b/a
 - 0
 > Denge noktası x = a/b.
@@ -187,8 +187,8 @@ Sabit hacimli bir karışım probleminde x' = a − bx (a, b > 0) ise uzun süre
 ? coktan
 y = C/x (xy = C hiperbolleri) ailesinin dik yörüngeleri hangileridir?
 - xy = K
-* x² − y² = K
 - x² + y² = K
+* x² − y² = K
 - y = Kx
 - y = Kx²
 > y' = −y/x ⇒ dik: y' = x/y.
@@ -197,18 +197,18 @@ y = C/x (xy = C hiperbolleri) ailesinin dik yörüngeleri hangileridir?
 Bir cisim limit hızının %90'ına ulaşmak için ne kadar süre gerekir (v = v_∞(1 − e^{−t/τ}))?
 - τ
 - 2τ
-* τ ln 10
 - 10τ
+* τ ln 10
 - τ/10
 > e^{−t/τ} = 0,1.
 
 ? coktan
 Nüfus modeli P' = kP yerine P' = kP − h (sabit hasat h) alınırsa ne olur?
 - Nüfus her zaman artar
-* Denge P = h/k'dır; başlangıç bunun altındaysa nüfus tükenir
 - Nüfus her zaman azalır
 - Model çözülemez
 - Denge yoktur
+* Denge P = h/k'dır; başlangıç bunun altındaysa nüfus tükenir
 > P = h/k + (P₀ − h/k)e^{kt}.
 
 ? dy
