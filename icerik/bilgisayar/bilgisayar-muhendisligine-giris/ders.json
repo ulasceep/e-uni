@@ -1,0 +1,218 @@
+{
+  "dersler": [
+    "bilgisayar-muhendisligine-giris"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Bilgisayar Mühendisliği ve Çalışma Alanları",
+      "altKonular": [
+        "Bilgisayar mühendisliği, bilgisayar bilimi ve yazılım mühendisliği farkı",
+        "Donanım, yazılım ve sistem katmanları",
+        "Başlıca çalışma alanları",
+        "Mühendislik tasarım süreci",
+        "Soyutlama kavramı"
+      ],
+      "ogrenmeHedefleri": [
+        "Bilgisayar mühendisliğinin kapsamını ve alt alanlarını açıklayabilmek",
+        "Soyutlama katmanlarını örneklerle anlatabilmek"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Bilgisayarın Tarihçesi",
+      "altKonular": [
+        "Mekanik hesap makineleri",
+        "Babbage ve Lovelace",
+        "Turing makinesi ve hesaplanabilirlik",
+        "Bilgisayar kuşakları: tüp, transistör, entegre devre, mikroişlemci",
+        "Moore yasası"
+      ],
+      "ogrenmeHedefleri": [
+        "Bilgisayar kuşaklarını teknolojileriyle eşleştirebilmek",
+        "Moore yasasıyla basit büyüme hesapları yapabilmek"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Donanımın Temel Bileşenleri",
+      "altKonular": [
+        "von Neumann mimarisi",
+        "İşlemci: ALU, kontrol birimi, saklayıcılar",
+        "Getir-çöz-yürüt döngüsü",
+        "Bellek hiyerarşisi: saklayıcı, önbellek, RAM, disk",
+        "Giriş/çıkış birimleri ve veri yolları"
+      ],
+      "ogrenmeHedefleri": [
+        "von Neumann mimarisinin bileşenlerini açıklayabilmek",
+        "Bellek hiyerarşisini hız ve maliyet açısından karşılaştırabilmek"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Sayı Sistemleri ve Dönüşümler",
+      "altKonular": [
+        "Konumsal sayı sistemleri",
+        "İkili, sekizli, onaltılı",
+        "Taban dönüşümleri",
+        "Kesirli sayıların dönüşümü",
+        "Bilgi miktarı birimleri: bit, bayt, KB-KiB"
+      ],
+      "ogrenmeHedefleri": [
+        "Tabanlar arası dönüşüm yapabilmek",
+        "Bellek ve dosya boyutu hesapları yapabilmek"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Verinin Temsili",
+      "altKonular": [
+        "İşaretsiz ve işaretli tam sayılar",
+        "2'ye tümleyen ve taşma",
+        "Kayan nokta: IEEE 754 tek duyarlık",
+        "Karakter kodlama: ASCII ve Unicode/UTF-8",
+        "Görüntü ve ses verisinin temsili"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir sayıyı 2'ye tümleyen ve IEEE 754 biçiminde yazabilmek",
+        "Karakter, görüntü ve ses verisinin boyutunu hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Mantık Kapıları ve Boole Cebrine Giriş",
+      "altKonular": [
+        "Boole değişkenleri ve işlemleri",
+        "Temel mantık kapıları",
+        "Doğruluk tabloları",
+        "Basit devre analizi",
+        "Yarım toplayıcı"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir mantık devresinin doğruluk tablosunu çıkarabilmek",
+        "Basit Boole ifadelerini sadeleştirebilmek"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Yazılım Türleri ve İşletim Sistemleri",
+      "altKonular": [
+        "Sistem yazılımı ve uygulama yazılımı",
+        "İşletim sisteminin görevleri",
+        "Süreç (process) ve iş parçacığı",
+        "Bellek ve dosya yönetimi",
+        "Çekirdek, kabuk ve sistem çağrıları"
+      ],
+      "ogrenmeHedefleri": [
+        "İşletim sisteminin temel görevlerini açıklayabilmek",
+        "Basit süreç zamanlama hesapları yapabilmek"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Algoritma ve Problem Çözme",
+      "altKonular": [
+        "Algoritma tanımı ve özellikleri",
+        "Akış diyagramı ve sözde kod",
+        "Temel algoritmalar: en büyük, toplam, arama",
+        "Sıralama algoritmalarına giriş",
+        "Algoritma verimliliği ve Big-O"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir problem için algoritma ve sözde kod yazabilmek",
+        "Basit algoritmaların adım sayısını karşılaştırabilmek"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Programlama Dillerine Genel Bakış",
+      "altKonular": [
+        "Makine dili, assembly ve yüksek seviyeli diller",
+        "Derleyici ve yorumlayıcı",
+        "Programlama paradigmaları",
+        "Değişken, veri tipi, kontrol yapıları",
+        "Hata türleri: sözdizimi, çalışma zamanı, mantık"
+      ],
+      "ogrenmeHedefleri": [
+        "Derleme ve yorumlama süreçlerini karşılaştırabilmek",
+        "Basit bir programın çıktısını izleyebilmek"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Bilgisayar Ağları ve İnternete Giriş",
+      "altKonular": [
+        "Ağ türleri ve topolojiler",
+        "OSI ve TCP/IP katmanları",
+        "IP adresleme ve alt ağ maskesi",
+        "DNS, HTTP ve temel protokoller",
+        "Bant genişliği ve gecikme hesabı"
+      ],
+      "ogrenmeHedefleri": [
+        "Katmanları ve protokolleri eşleştirebilmek",
+        "IP alt ağ ve aktarım süresi hesapları yapabilmek"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Veritabanlarına Giriş",
+      "altKonular": [
+        "Veri, bilgi ve veritabanı",
+        "İlişkisel model: tablo, satır, sütun, anahtar",
+        "Birincil ve yabancı anahtar",
+        "Temel SQL: SELECT, WHERE, ORDER BY",
+        "Toplama fonksiyonları ve JOIN'e giriş"
+      ],
+      "ogrenmeHedefleri": [
+        "İlişkisel model kavramlarını açıklayabilmek",
+        "Basit SQL sorguları yazıp sonuçlarını bulabilmek"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Bilgi Güvenliğine Giriş",
+      "altKonular": [
+        "Gizlilik, bütünlük, erişilebilirlik",
+        "Zararlı yazılım türleri ve sosyal mühendislik",
+        "Simetrik ve asimetrik şifreleme",
+        "Özet (hash) fonksiyonları ve parolalar",
+        "Kimlik doğrulama ve güvenli internet kullanımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Temel güvenlik kavramlarını açıklayabilmek",
+        "Basit şifreleme ve parola uzayı hesapları yapabilmek"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Yapay Zekâ ve Güncel Teknolojiler",
+      "altKonular": [
+        "Yapay zekâ, makine öğrenmesi, derin öğrenme",
+        "Denetimli, denetimsiz ve pekiştirmeli öğrenme",
+        "Basit bir sınıflandırıcı ve değerlendirme ölçütleri",
+        "Bulut bilişim ve nesnelerin interneti",
+        "Etik ve toplumsal etkiler"
+      ],
+      "ogrenmeHedefleri": [
+        "Makine öğrenmesi türlerini ayırt edebilmek",
+        "Doğruluk, kesinlik ve duyarlılık hesaplayabilmek"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Mühendislik Etiği ve Meslek Hayatı",
+      "altKonular": [
+        "Mühendislik etiği ilkeleri",
+        "Fikri mülkiyet, lisanslar ve açık kaynak",
+        "Kişisel verilerin korunması",
+        "Takım çalışması ve proje yönetimi",
+        "Final tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Etik ikilemleri ilkelere göre değerlendirebilmek",
+        "Yazılım lisanslarını ve KVKK ilkelerini açıklayabilmek"
+      ]
+    }
+  ]
+}
