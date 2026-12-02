@@ -222,7 +222,7 @@ Benzen (C₆H₆) için (a) karbon hibritleşmesini, (b) σ ve π sistemini, (c)
 
 ? klasik
 CO₂ molekülünde C ve O atomlarının hibritleşmesini belirtiniz. σ ve π bağlarını sayınız. İki π bağının birbirine göre yönelimini açıklayınız.
-= C: 2 grup ⇒ sp (doğrusal). Her O: 3 grup (1 bağ + 2 çift) ⇒ sp². 2σ (C sp – O sp²) ve 2π. C'nin hibritleşmemiş iki p orbitali (p_y ve p_z) birbirine diktir; bu yüzden bir π bağı bir O ile yz'nin bir düzleminde, diğeri öteki O ile buna dik düzlemde oluşur. Puanlama: hibritleşmeler 4, bağ sayıları 3, yönelim 3.
+= C: 2 grup ⇒ sp (doğrusal). Her O: 3 grup (1 bağ + 2 çift) ⇒ sp². 2σ (C sp – O sp²) ve 2π. C'nin hibritleşmemiş iki p orbitali (p_y ve p_z) birbirine diktir; bu yüzden bir π bağı bir O ile (örneğin) xy düzleminde, diğeri öteki O ile buna dik xz düzleminde oluşur. Puanlama: hibritleşmeler 4, bağ sayıları 3, yönelim 3.
 > Kümülen yapılarda ardışık π bağları birbirine diktir.
 
 ## orta
