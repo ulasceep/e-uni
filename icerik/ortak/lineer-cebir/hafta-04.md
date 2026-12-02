@@ -252,3 +252,17 @@ det A = 2 olan 4 × 4 bir A için A·adj(A) = det A · I eşitliğini kullanarak
 Determinant ile tersinirlik arasındaki ilişkiyi yazınız. [1 2 3; 2 4 7; 3 5 8] ve [1 2 3; 2 4 6; 3 5 8] matrislerinin tersinir olup olmadığını determinantla belirleyiniz.
 = A tersinir ⇔ det A ≠ 0. Birinci: 1·(32 − 35) − 2·(16 − 21) + 3·(10 − 12) = −3 + 10 − 6 = 1 ≠ 0 ⇒ tersinir. İkinci: R₂ = 2R₁ ⇒ det = 0 ⇒ tersinir değil. Puanlama: ilişki 3, birinci 4, ikinci 3.
 > Orantılı satır gördüğünüzde hesaplamaya gerek yoktur.
+
+## orta
+
+? klasik
+p(x) = det [1 − x  2; 3  2 − x] polinomunu açınız ve p(x) = 0 denklemini çözünüz. Bulduğunuz x değerlerinde A − xI matrisinin (A = [1 2; 3 2]) tersinir olup olmadığını yorumlayınız.
+= p(x) = (1 − x)(2 − x) − 6 = x² − 3x + 2 − 6 = x² − 3x − 4 = (x − 4)(x + 1). Kökler x = 4 ve x = −1. Bu değerlerde det(A − xI) = 0 ⇒ A − xI tersinir değildir; (A − xI)v = 0'ın sıfırdan farklı çözümü vardır. Örnek x = 4: A − 4I = [−3 2; 3 −2], v = (2, 3). Puanlama: polinom 4, kökler 3, yorum 3.
+> Bu x değerleri A'nın özdeğerleridir (12. hafta); v ise özvektördür.
+
+## zor
+
+? klasik
+A = [a b; c d] için det A'nın, A'nın sütunlarının oluşturduğu paralelkenarın işaretli alanı olduğunu gösteriniz (sütunlar (a, c) ve (b, d)). A = [3 1; 1 2] dönüşümü birim kareyi hangi alana sahip bir şekle götürür? Yarıçapı 1 olan daireyi hangi alana götürür?
+= Paralelkenar köşeleri 0, u = (a, c), v = (b, d), u + v. Alanı, (a + b)(c + d) boyutlu dikdörtgenden dört üçgen ve iki dikdörtgen çıkarılarak: (a + b)(c + d) − 2bc − ac − bd = ad − bc (b, c ≥ 0 ve ad > bc durumu için; genel durumda işaretli alan). Birim kare ⇒ |det A| = |6 − 1| = 5 birim². Lineer dönüşüm tüm alanları aynı oranla çarpar: daire alanı π ⇒ 5π birim² (elips). Puanlama: ispat 5, kare 2, daire 3.
+> Çok değişkenli integrallerde değişken değiştirmede Jacobien determinantı bu nedenle kullanılır.
