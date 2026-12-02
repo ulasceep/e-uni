@@ -1,0 +1,274 @@
+{
+  "dersler": [
+    "agac-isleri-endustri-muhendisligi-genel-kimya",
+    "biyomedikal-muhendisligi-genel-kimya-1",
+    "biyomuhendislik-genel-kimya-1",
+    "biyosistem-muhendisligi-genel-kimya-1",
+    "cevher-hazirlama-muhendisligi-genel-kimya",
+    "cevre-muhendisligi-genel-kimya-1",
+    "deniz-ulastirma-isletme-muhendisligi-genel-kimya",
+    "elektrik-elektronik-genel-kimya",
+    "elektrik-muhendisligi-genel-kimya",
+    "elektronik-muhendisligi-genel-kimya",
+    "elektronik-ve-haberlesme-muhendisligi-genel-kimya",
+    "endustri-genel-kimya",
+    "endustriyel-tasarim-muhendisligi-genel-kimya",
+    "enerji-sistemleri-muhendisligi-genel-kimya-1",
+    "fizik-muhendisligi-genel-kimya-1",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-genel-kimya",
+    "gemi-makineleri-isletme-muhendisligi-genel-kimya",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-genel-kimya",
+    "genetik-ve-biyomuhendislik-genel-kimya",
+    "gida-muhendisligi-genel-kimya-1",
+    "harita-muhendisligi-genel-kimya",
+    "havacilik-ve-uzay-muhendisligi-genel-kimya",
+    "iklim-bilimi-ve-meteoroloji-muhendisligi-genel-kimya",
+    "imalat-muhendisligi-genel-kimya",
+    "insaat-genel-kimya",
+    "isletme-muhendisligi-genel-kimya",
+    "jeofizik-muhendisligi-genel-kimya",
+    "jeoloji-muhendisligi-genel-kimya-1",
+    "kimya-muhendisligi-genel-kimya-1",
+    "kontrol-ve-otomasyon-muhendisligi-genel-kimya",
+    "maden-muhendisligi-genel-kimya-1",
+    "makine-genel-kimya",
+    "malzeme-bilimi-ve-muhendisligi-genel-kimya-1",
+    "malzeme-bilimi-ve-muhendisligi-muhendislik-kimyasi",
+    "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-genel-kimya",
+    "matematik-muhendisligi-genel-kimya",
+    "metalurji-ve-malzeme-muhendisligi-genel-kimya-1",
+    "meteoroloji-muhendisligi-genel-kimya",
+    "nanoteknoloji-muhendisligi-genel-kimya-1",
+    "nanoteknoloji-muhendisligi-muhendislik-kimyasi",
+    "nukleer-enerji-muhendisligi-genel-kimya",
+    "orman-endustrisi-muhendisligi-genel-kimya",
+    "orman-muhendisligi-genel-kimya",
+    "otomotiv-muhendisligi-genel-kimya",
+    "petrol-ve-dogalgaz-muhendisligi-genel-kimya-1",
+    "polimer-malzeme-muhendisligi-genel-kimya",
+    "rayli-sistemler-muhendisligi-genel-kimya",
+    "robotik-ve-otonom-sistemleri-muhendisligi-genel-kimya",
+    "su-urunleri-endustrisi-muhendisligi-genel-kimya",
+    "su-urunleri-muhendisligi-genel-kimya",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-genel-kimya",
+    "tekstil-muhendisligi-genel-kimya",
+    "ucak-muhendisligi-genel-kimya",
+    "uzay-muhendisligi-genel-kimya",
+    "yazilim-muhendisligi-genel-kimya",
+    "ziraat-muhendisligi-programlari-genel-kimya-1"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Madde, ölçme ve birimler",
+      "altKonular": [
+        "Maddenin sınıflandırılması ve özellikleri",
+        "SI birimleri ve ön ekler",
+        "Anlamlı rakamlar, doğruluk ve kesinlik",
+        "Boyut analizi (birim çevirme)",
+        "Yoğunluk ve yüzde bileşim"
+      ],
+      "ogrenmeHedefleri": [
+        "Maddeyi element, bileşik ve karışım olarak sınıflandırır",
+        "Ölçüm sonuçlarını doğru anlamlı rakamla verir",
+        "Boyut analiziyle birim çevirir"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Atomlar, atom kuramı ve mol",
+      "altKonular": [
+        "Kütlenin korunumu, sabit ve katlı oranlar",
+        "Atom altı parçacıklar, izotoplar",
+        "Ortalama atom kütlesi",
+        "Mol kavramı ve Avogadro sayısı",
+        "Mol–kütle–tanecik dönüşümleri"
+      ],
+      "ogrenmeHedefleri": [
+        "İzotop bolluklarından atom kütlesi hesaplar",
+        "Mol, kütle ve tanecik sayısı arasında dönüşüm yapar"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Kimyasal bileşikler ve formüller",
+      "altKonular": [
+        "Molekül ve iyonik bileşikler",
+        "Mol kütlesi ve yüzde bileşim",
+        "Kaba (en basit) ve molekül formülü",
+        "Yanma analizi",
+        "Bileşiklerin adlandırılması, yükseltgenme basamakları"
+      ],
+      "ogrenmeHedefleri": [
+        "Yüzde bileşimden formül bulur",
+        "Bileşikleri adlandırır ve formüllerini yazar"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Kimyasal tepkimeler ve stokiyometri",
+      "altKonular": [
+        "Denklem denkleştirme",
+        "Mol oranları ve stokiyometri",
+        "Sınırlayıcı bileşen",
+        "Kuramsal, gerçek ve yüzde verim",
+        "Ardışık tepkimeler"
+      ],
+      "ogrenmeHedefleri": [
+        "Denklemi denkleştirip stokiyometrik hesap yapar",
+        "Sınırlayıcı bileşeni ve verimi bulur"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Sulu çözelti tepkimeleri",
+      "altKonular": [
+        "Molarite ve seyreltme",
+        "Elektrolitler, çökelme tepkimeleri ve net iyon denklemi",
+        "Asit–baz tepkimeleri ve titrasyon",
+        "Yükseltgenme–indirgenme, yükseltgenme basamakları",
+        "Redoks denklemlerinin denkleştirilmesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Çözelti stokiyometrisi ve titrasyon hesabı yapar",
+        "Redoks tepkimelerini tanır ve denkleştirir"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Gazlar",
+      "altKonular": [
+        "Basınç ve birimleri",
+        "Boyle, Charles, Avogadro yasaları",
+        "İdeal gaz denklemi, mol kütlesi ve yoğunluk",
+        "Dalton kısmi basınçlar yasası, gaz stokiyometrisi",
+        "Kinetik molekül kuramı, efüzyon, gerçek gazlar"
+      ],
+      "ogrenmeHedefleri": [
+        "İdeal gaz denklemiyle hesap yapar",
+        "Kısmi basınç ve gaz stokiyometrisi problemlerini çözer"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Termokimya",
+      "altKonular": [
+        "Sistem, çevre, iş ve ısı",
+        "Isı kapasitesi ve kalorimetri",
+        "Birinci yasa, iç enerji ve entalpi",
+        "Hess yasası",
+        "Standart oluşum entalpileri"
+      ],
+      "ogrenmeHedefleri": [
+        "Kalorimetri hesabı yapar",
+        "Hess yasası ve oluşum entalpileriyle ΔH hesaplar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Atomun elektron yapısı",
+      "altKonular": [
+        "Elektromanyetik ışıma, dalga boyu ve frekans",
+        "Fotonlar, fotoelektrik olay",
+        "Bohr modeli ve hidrojen spektrumu",
+        "Dalga–parçacık ikiliği, belirsizlik",
+        "Kuantum sayıları ve orbitaller"
+      ],
+      "ogrenmeHedefleri": [
+        "Foton enerjisi ve hidrojen geçişlerini hesaplar",
+        "Kuantum sayılarını ve orbitalleri tanımlar"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Elektron dizilimi ve periyodik özellikler",
+      "altKonular": [
+        "Aufbau, Pauli, Hund kuralları",
+        "Elektron dizilimleri ve istisnalar",
+        "Etkin çekirdek yükü",
+        "Atom ve iyon yarıçapı",
+        "İyonlaşma enerjisi, elektron ilgisi, metalik özellik"
+      ],
+      "ogrenmeHedefleri": [
+        "Elektron dizilimlerini yazar",
+        "Periyodik eğilimleri açıklar"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Kimyasal bağ I: Lewis yapıları ve VSEPR",
+      "altKonular": [
+        "İyonik ve kovalent bağ, elektronegatiflik",
+        "Lewis yapıları ve formal yük",
+        "Rezonans ve oktet istisnaları",
+        "VSEPR ve molekül geometrisi",
+        "Bağ polarlığı ve dipol moment"
+      ],
+      "ogrenmeHedefleri": [
+        "Lewis yapısı çizip formal yük hesaplar",
+        "VSEPR ile geometri ve polarlığı belirler"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Kimyasal bağ II: hibritleşme ve MO",
+      "altKonular": [
+        "Değerlik bağ kuramı",
+        "Hibrit orbitaller (sp, sp², sp³, sp³d, sp³d²)",
+        "Sigma ve pi bağları",
+        "Molekül orbital kuramı, bağ derecesi",
+        "Bağ enerjileri ile ΔH tahmini"
+      ],
+      "ogrenmeHedefleri": [
+        "Hibritleşmeyi belirler",
+        "MO diyagramından bağ derecesi ve manyetik özellik bulur"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Moleküller arası kuvvetler, sıvılar ve katılar",
+      "altKonular": [
+        "Dispersiyon, dipol–dipol, hidrojen bağı",
+        "Buhar basıncı, kaynama noktası",
+        "Clausius–Clapeyron denklemi",
+        "Faz diyagramları, ısıtma eğrileri",
+        "Katı türleri ve kristal örgüler"
+      ],
+      "ogrenmeHedefleri": [
+        "Moleküller arası kuvvetleri karşılaştırır",
+        "Clausius–Clapeyron ve faz değişimi ısısı hesabı yapar"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Çözeltiler ve fiziksel özellikleri",
+      "altKonular": [
+        "Derişim birimleri: molalite, mol kesri, kütle yüzdesi",
+        "Çözünürlük, Henry yasası",
+        "Raoult yasası, buhar basıncı düşmesi",
+        "Kaynama noktası yükselmesi, donma noktası düşmesi",
+        "Ozmotik basınç, van 't Hoff faktörü"
+      ],
+      "ogrenmeHedefleri": [
+        "Derişim birimleri arasında dönüşüm yapar",
+        "Koligatif özellik hesaplarıyla mol kütlesi bulur"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Kimyasal kinetik ve dengeye giriş, final tekrarı",
+      "altKonular": [
+        "Tepkime hızı ve hız yasası",
+        "Birinci derece tepkimeler, yarılanma süresi",
+        "Arrhenius denklemi",
+        "Denge sabiti K ve tepkime oranı Q",
+        "Le Chatelier ilkesi ve dönem tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Hız yasası ve yarılanma süresi hesabı yapar",
+        "Denge derişimlerini bulur ve Le Chatelier ile yorumlar"
+      ]
+    }
+  ]
+}
