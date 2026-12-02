@@ -1,0 +1,262 @@
+{
+  "dersler": [
+    "agac-isleri-endustri-muhendisligi-malzeme-bilimi",
+    "agac-isleri-endustri-muhendisligi-muhendislik-malzemeleri",
+    "biyomedikal-muhendisligi-malzeme-bilimi",
+    "biyosistem-muhendisligi-malzeme-bilimi",
+    "cevre-muhendisligi-malzeme-bilimi",
+    "elektrik-elektronik-malzeme-bilimi",
+    "elektrik-muhendisligi-malzeme-bilimi",
+    "elektronik-muhendisligi-malzeme-bilimi",
+    "endustri-malzeme-bilimi",
+    "endustriyel-tasarim-muhendisligi-malzeme-bilimi",
+    "endustriyel-tasarim-muhendisligi-muhendislik-malzemeleri",
+    "enerji-sistemleri-muhendisligi-malzeme-bilimi",
+    "fizik-muhendisligi-malzeme-bilimi",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-malzeme-bilimi",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-malzeme-bilimi",
+    "genetik-ve-biyomuhendislik-malzeme-bilimi-ve-muhendisligi",
+    "gida-muhendisligi-malzeme-bilimi",
+    "havacilik-ve-uzay-muhendisligi-malzeme-bilimi",
+    "imalat-muhendisligi-malzeme-bilimi",
+    "imalat-muhendisligi-muhendislik-malzemeleri",
+    "insaat-malzeme-bilimi",
+    "isletme-muhendisligi-malzeme-bilimi",
+    "jeoloji-muhendisligi-malzeme-bilimi",
+    "kimya-muhendisligi-malzeme-bilimi",
+    "maden-muhendisligi-malzeme-bilimi",
+    "makine-malzeme-bilimi-1",
+    "makine-muhendislik-malzemeleri",
+    "malzeme-bilimi-ve-muhendisligi-malzeme-bilimi-1",
+    "malzeme-bilimi-ve-muhendisligi-malzeme-bilimi-ve-muhendisligi-1",
+    "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-malzeme-bilimi",
+    "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-muhendislik-malzemeleri",
+    "mekatronik-muhendisligi-malzeme-bilimi",
+    "metalurji-ve-malzeme-muhendisligi-malzeme-bilimi-1",
+    "nanoteknoloji-muhendisligi-malzeme-bilimi-1",
+    "nukleer-enerji-muhendisligi-malzeme-bilimi",
+    "orman-endustrisi-muhendisligi-malzeme-bilimi",
+    "otomotiv-muhendisligi-malzeme-bilimi",
+    "polimer-malzeme-muhendisligi-malzeme-bilimi",
+    "rayli-sistemler-muhendisligi-malzeme-bilimi",
+    "su-urunleri-muhendisligi-malzeme-bilimi",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-malzeme-bilimi",
+    "tekstil-muhendisligi-malzeme-bilimi",
+    "ucak-muhendisligi-malzeme-bilimi",
+    "uzay-muhendisligi-malzeme-bilimi",
+    "ziraat-muhendisligi-programlari-malzeme-bilimi"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Malzeme bilimine giriş, atom yapısı ve atomlar arası bağlar",
+      "altKonular": [
+        "Malzemelerin sınıflandırılması: metaller, seramikler, polimerler, kompozitler",
+        "Yapı–özellik–işleme–performans ilişkisi",
+        "Atom yapısı, elektron dizilimi, periyodik tablo",
+        "Birincil bağlar: iyonik, kovalent, metalik",
+        "İkincil bağlar ve bağ enerjisi–özellik ilişkisi"
+      ],
+      "ogrenmeHedefleri": [
+        "Malzeme sınıflarını ve tipik özelliklerini ayırt eder",
+        "Bağ türünü özelliklerle ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Kristal yapılar",
+      "altKonular": [
+        "Kristal kafes, birim hücre, yedi kristal sistemi",
+        "Kübik yapılar: BCC, FCC",
+        "HCP yapısı",
+        "Koordinasyon sayısı ve atomik dolgu faktörü",
+        "Teorik yoğunluk; çok biçimlilik; kristal ve amorf yapı"
+      ],
+      "ogrenmeHedefleri": [
+        "Birim hücre geometrisinden atom yarıçapı ve yoğunluk hesaplar",
+        "APF değerlerini karşılaştırır"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Kristalografik doğrultu ve düzlemler, X-ışını kırınımı",
+      "altKonular": [
+        "Nokta koordinatları",
+        "Doğrultu indisleri ve doğrultu aileleri",
+        "Düzlemler: Miller indisleri",
+        "Doğrusal ve düzlemsel atom yoğunluğu",
+        "X-ışını kırınımı ve Bragg yasası"
+      ],
+      "ogrenmeHedefleri": [
+        "Doğrultu ve düzlem indislerini belirler",
+        "Bragg yasasıyla düzlemler arası uzaklık ve kafes parametresi hesaplar"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Kristal kusurları",
+      "altKonular": [
+        "Noktasal kusurlar: boşluk, arayer atomu",
+        "Boşluk derişiminin sıcaklıkla değişimi",
+        "Katı çözeltiler ve Hume-Rothery kuralları",
+        "Bileşim hesabı: ağırlık ve atom yüzdesi",
+        "Çizgisel (dislokasyon), yüzeysel (tane sınırı) ve hacimsel kusurlar; tane boyutu"
+      ],
+      "ogrenmeHedefleri": [
+        "Denge boşluk sayısını hesaplar",
+        "Ağırlık ve atom yüzdesi dönüşümü yapar"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Difüzyon",
+      "altKonular": [
+        "Difüzyon mekanizmaları: boşluk ve arayer",
+        "Fick'in birinci yasası, kararlı hal difüzyonu",
+        "Fick'in ikinci yasası, kararsız difüzyon, hata fonksiyonu",
+        "Difüzyon katsayısının sıcaklığa bağlılığı (Arrhenius)",
+        "Uygulamalar: sementasyon, katkılama"
+      ],
+      "ogrenmeHedefleri": [
+        "Akı ve derişim profili hesaplar",
+        "Aktivasyon enerjisi ve D(T) hesaplar"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Mekanik özellikler I: elastik ve plastik davranış",
+      "altKonular": [
+        "Gerilme ve şekil değiştirme kavramları",
+        "Çekme deneyi, gerilme–şekil değiştirme eğrisi",
+        "Elastik davranış: Hooke yasası, Poisson oranı",
+        "Akma dayanımı, çekme dayanımı, süneklik, tokluk",
+        "Gerçek gerilme–gerçek şekil değiştirme; sertlik"
+      ],
+      "ogrenmeHedefleri": [
+        "Çekme deneyi verilerinden özellikleri hesaplar",
+        "Elastik şekil değişimi ve boyut değişimini bulur"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Dislokasyonlar ve mukavemet artırma mekanizmaları",
+      "altKonular": [
+        "Dislokasyonların hareketi ve kayma sistemleri",
+        "Kritik kayma gerilmesi (Schmid yasası)",
+        "Tane boyutunun küçültülmesi (Hall–Petch)",
+        "Katı çözelti sertleşmesi ve deformasyon sertleşmesi",
+        "Toparlanma, yeniden kristalleşme ve tane büyümesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Çözümlenmiş kayma gerilmesini hesaplar",
+        "Mukavemet artırma yöntemlerini açıklar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Hasar: kırılma, yorulma ve sürünme",
+      "altKonular": [
+        "Sünek ve gevrek kırılma",
+        "Kırılma mekaniği ilkeleri, kırılma tokluğu",
+        "Darbe deneyi ve sünek-gevrek geçiş",
+        "Yorulma: S-N eğrisi, yorulma ömrü",
+        "Sürünme ve sürünme deneyi"
+      ],
+      "ogrenmeHedefleri": [
+        "Kırılma tokluğuyla kritik çatlak boyu/gerilme hesaplar",
+        "Yorulma ve sürünme davranışını yorumlar"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Faz diyagramları",
+      "altKonular": [
+        "Faz, bileşen, çözünürlük sınırı, mikroyapı",
+        "İkili izomorf sistemler",
+        "Kaldıraç kuralı ve faz bileşimleri",
+        "İkili ötektik sistemler",
+        "Gibbs faz kuralı, ötektoid ve peritektik tepkimeler"
+      ],
+      "ogrenmeHedefleri": [
+        "Faz diyagramında faz miktarı ve bileşimini bulur",
+        "Ötektik sistemde mikroyapı gelişimini açıklar"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Demir–karbon sistemi ve faz dönüşümleri",
+      "altKonular": [
+        "Fe–Fe₃C faz diyagramı",
+        "Ötektoid altı ve üstü çelikler, perlit",
+        "Faz dönüşüm kinetiği",
+        "İzotermal dönüşüm (TTT) diyagramları",
+        "Beynit, martenzit, küreselleşmiş sementit; CCT"
+      ],
+      "ogrenmeHedefleri": [
+        "Çeliklerde faz ve mikroyapı oranlarını hesaplar",
+        "TTT diyagramından mikroyapı tahmin eder"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Isıl işlemler ve metal alaşımları",
+      "altKonular": [
+        "Tavlama, normalizasyon, su verme, temperleme",
+        "Sertleşebilirlik ve Jominy deneyi",
+        "Çökelme sertleşmesi",
+        "Demir esaslı alaşımlar: çelikler, paslanmaz çelikler, dökme demirler",
+        "Demir dışı alaşımlar: Al, Cu, Ti, Mg, Ni"
+      ],
+      "ogrenmeHedefleri": [
+        "Uygun ısıl işlemi seçer",
+        "Alaşım türlerini kullanım alanlarıyla eşleştirir"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Seramikler ve polimerler",
+      "altKonular": [
+        "Seramik kristal yapıları, silikatlar, cam",
+        "Seramiklerin mekanik özellikleri ve üretimi",
+        "Polimer molekülleri, molekül ağırlığı, polimerleşme derecesi",
+        "Termoplastik ve termoset; kristallik",
+        "Polimerlerin mekanik davranışı ve camsı geçiş"
+      ],
+      "ogrenmeHedefleri": [
+        "Seramik ve polimerlerin yapı–özellik ilişkisini açıklar",
+        "Polimerleşme derecesi ve molekül ağırlığı hesaplar"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Kompozitler ve korozyon",
+      "altKonular": [
+        "Parçacık takviyeli kompozitler",
+        "Lif takviyeli kompozitler: karışım kuralı",
+        "Boyuna ve enine elastisite modülü",
+        "Korozyonun elektrokimyası, galvanik seri",
+        "Korozyon türleri ve korunma yöntemleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Karışım kuralıyla kompozit özelliklerini hesaplar",
+        "Korozyon türlerini ve önlemlerini belirler"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Elektriksel, ısıl, manyetik ve optik özellikler; final tekrarı",
+      "altKonular": [
+        "Elektriksel iletkenlik, metaller, yarı iletkenler, yalıtkanlar",
+        "Isı kapasitesi, ısıl genleşme, ısıl iletkenlik, ısıl gerilmeler",
+        "Manyetik özellikler: dia-, para-, ferromanyetizma, histerezis",
+        "Optik özellikler: kırılma, yansıma, soğurma",
+        "Dönem tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "İletkenlik ve ısıl genleşme hesapları yapar",
+        "Fonksiyonel özellikleri malzeme seçimiyle ilişkilendirir"
+      ]
+    }
+  ]
+}
