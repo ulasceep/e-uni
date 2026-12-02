@@ -5,8 +5,8 @@
 ? coktan
 CH₄'teki karbonun hibritleşmesi nedir?
 - sp
-- sp²
 * sp³
+- sp²
 - sp³d
 - Hibritleşme yoktur
 > Dört elektron grubu.
@@ -14,8 +14,8 @@ CH₄'teki karbonun hibritleşmesi nedir?
 ? coktan
 İkili bir bağ hangi bağlardan oluşur?
 - İki σ bağı
-* Bir σ ve bir π bağı
 - İki π bağı
+* Bir σ ve bir π bağı
 - Bir σ ve iki π bağı
 - Yalnızca bir π bağı
 > İlk bağ her zaman σ'dır.
@@ -23,9 +23,9 @@ CH₄'teki karbonun hibritleşmesi nedir?
 ? coktan
 BF₃'teki bor atomunun hibritleşmesi nedir?
 - sp
-* sp²
 - sp³
 - sp³d
+* sp²
 - sp³d²
 > Üç elektron grubu, düzlem üçgen.
 
@@ -33,15 +33,15 @@ BF₃'teki bor atomunun hibritleşmesi nedir?
 H₂ molekülünün bağ derecesi kaçtır?
 - 0
 - 0,5
-* 1
 - 2
 - 3
+* 1
 > σ1s², karşıt bağ boş.
 
 ? coktan
 He₂ molekülü neden oluşmaz?
-- He soygaz olduğu için kimyasal bağ hiçbir zaman oluşturamaz
 * Bağ derecesi sıfırdır
+- He soygaz olduğu için kimyasal bağ hiçbir zaman oluşturamaz
 - He'nin p orbitali yoktur
 - Pauli ilkesi engeller
 - Hund kuralı ihlal edilir
@@ -50,8 +50,8 @@ He₂ molekülü neden oluşmaz?
 ? coktan
 Asetilende (C₂H₂) kaç π bağı vardır?
 - 0
-- 1
 * 2
+- 1
 - 3
 - 5
 > Üçlü bağ: 1σ + 2π.
@@ -59,8 +59,8 @@ Asetilende (C₂H₂) kaç π bağı vardır?
 ? coktan
 Hangisi paramanyetiktir?
 - N₂
-* O₂
 - F₂
+* O₂
 - C₂
 - H₂
 > O₂'de π*2p orbitallerinde iki eşleşmemiş elektron vardır.
@@ -104,26 +104,26 @@ Bağ entalpilerini kullanarak H₂(g) + Cl₂(g) → 2HCl(g) tepkimesinin ΔH'si
 
 ? coktan
 O₂⁺, O₂, O₂⁻ ve O₂²⁻ türlerinden hangisinin bağ uzunluğu en kısadır?
-* O₂⁺
 - O₂
 - O₂⁻
 - O₂²⁻
+* O₂⁺
 - Hepsi eşittir
 > En yüksek bağ derecesi (2,5).
 
 ? coktan
 HCN molekülünde kaç σ ve kaç π bağı vardır?
 - 3σ, 1π
-* 2σ, 2π
 - 1σ, 3π
 - 2σ, 1π
 - 4σ, 0π
+* 2σ, 2π
 > H–C (σ) ve C≡N (1σ + 2π).
 
 ? coktan
 N₂ ile N₂⁺ karşılaştırıldığında hangisi doğrudur?
-- N₂⁺'nın bağ derecesi daha büyüktür
 * N₂⁺'nın bağı daha zayıftır
+- N₂⁺'nın bağ derecesi daha büyüktür
 - İkisi de diyamanyetiktir
 - N₂⁺'da karşıt bağ elektronu eklenmiştir
 - Bağ uzunlukları aynıdır
@@ -178,8 +178,8 @@ Eten'in hidrojenlenmesi C₂H₄(g) + H₂(g) → C₂H₆(g) için ΔH'yi bağ 
 ? coktan
 C₂ molekülünün (s–p karışımlı sıra) bağ derecesi ve manyetik özelliği nedir?
 - 1, paramanyetik
-* 2, diyamanyetik
 - 2, paramanyetik
+* 2, diyamanyetik
 - 3, diyamanyetik
 - 1,5, paramanyetik
 > 8 değerlik e⁻: σ2s² σ*2s² π2p⁴.
@@ -188,8 +188,8 @@ C₂ molekülünün (s–p karışımlı sıra) bağ derecesi ve manyetik özell
 Benzende (C₆H₆) kaç σ bağı vardır?
 - 6
 - 9
-* 12
 - 15
+* 12
 - 18
 > 6 C–C + 6 C–H.
 

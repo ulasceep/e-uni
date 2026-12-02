@@ -6,16 +6,16 @@
 5,85 g NaCl (M = 58,44) suyla 250,0 mL'ye tamamlanıyor. Molarite kaçtır?
 - 0,100 M
 - 0,234 M
-* 0,400 M
 - 1,46 M
 - 0,0234 M
+* 0,400 M
 > 0,100 mol/0,2500 L.
 
 ? coktan
 0,150 M Al₂(SO₄)₃ çözeltisinde [SO₄²⁻] kaçtır?
+* 0,450 M
 - 0,150 M
 - 0,300 M
-* 0,450 M
 - 0,600 M
 - 0,050 M
 > Her formül biriminde 3 sülfat.
@@ -23,8 +23,8 @@
 ? coktan
 Aşağıdakilerden hangisi suda çözünmez?
 - NaNO₃
-- KCl
 * AgCl
+- KCl
 - NH₄Cl
 - Na₂SO₄
 > Ag⁺ klorürü istisnadır.
@@ -41,25 +41,25 @@ Hangisi zayıf elektrolittir?
 ? coktan
 Zn(k) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(k) tepkimesinde yükseltgen hangisidir?
 - Zn
-* Cu²⁺
 - Zn²⁺
 - Cu
+* Cu²⁺
 - Su
 > Cu²⁺ elektron alır (indirgenir), bu yüzden yükseltgendir.
 
 ? coktan
 12,0 M HCl'den 500 mL 0,600 M çözelti hazırlamak için kaç mL stok gerekir?
 - 12,0
-* 25,0
 - 50,0
 - 100
 - 6,00
+* 25,0
 > M₁V₁ = M₂V₂.
 
 ? coktan
 AgNO₃(aq) + NaCl(aq) tepkimesinin net iyon denklemi hangisidir?
-- Na⁺ + NO₃⁻ → NaNO₃
 * Ag⁺ + Cl⁻ → AgCl(k)
+- Na⁺ + NO₃⁻ → NaNO₃
 - AgNO₃ + Cl⁻ → AgCl + NO₃⁻
 - Ag + Cl → AgCl
 - H⁺ + OH⁻ → H₂O
@@ -105,8 +105,8 @@ Aşağıdaki türlerde yükseltgenme basamaklarını bulunuz ve tepkimede yükse
 ? coktan
 %37,0'lık HCl çözeltisinin (d = 1,19 g/mL) molaritesi yaklaşık kaçtır?
 - 6,0 M
-- 10,2 M
 * 12,1 M
+- 10,2 M
 - 37,0 M
 - 1,19 M
 > 1190 × 0,370/36,46.
@@ -114,8 +114,8 @@ Aşağıdaki türlerde yükseltgenme basamaklarını bulunuz ve tepkimede yükse
 ? coktan
 20,00 mL H₂SO₄, 32,40 mL 0,150 M NaOH ile nötürleşiyor. H₂SO₄ derişimi kaçtır?
 - 0,243 M
-* 0,122 M
 - 0,0608 M
+* 0,122 M
 - 0,150 M
 - 0,486 M
 > n(H₂SO₄) = n(NaOH)/2.
@@ -124,8 +124,8 @@ Aşağıdaki türlerde yükseltgenme basamaklarını bulunuz ve tepkimede yükse
 MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺ (asidik) denkleştirildiğinde Fe²⁺'nin katsayısı kaçtır (MnO₄⁻ katsayısı 1)?
 - 1
 - 3
-* 5
 - 8
+* 5
 - 4
 > Mn +7 → +2: 5 elektron.
 
@@ -133,9 +133,9 @@ MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺ (asidik) denkleştirildiğinde Fe²⁺
 100 mL 0,200 M NaCl ile 200 mL 0,100 M CaCl₂ karıştırılıyor. [Cl⁻] kaçtır?
 - 0,100 M
 - 0,150 M
-* 0,200 M
 - 0,300 M
 - 0,133 M
+* 0,200 M
 > (0,0200 + 0,0400) mol/0,300 L.
 
 ? dy
@@ -187,9 +187,9 @@ Bir mide ilacı tableti 0,500 g Mg(OH)₂ (M = 58,32) içeriyor. Bu tablet 0,100
 
 ? coktan
 0,500 g demir cevheri çözülüp tüm Fe Fe²⁺'ye indirgeniyor ve 24,0 mL 0,0200 M K₂Cr₂O₇ ile titre ediliyor. Cevherdeki Fe yüzdesi yaklaşık kaçtır?
+* 32,2
 - 5,4
 - 10,7
-* 32,2
 - 64,3
 - 16,1
 > n(Fe) = 6 × 0,0200 × 0,0240 = 2,88 × 10⁻³ mol × 55,85 = 0,161 g.

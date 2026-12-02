@@ -6,16 +6,16 @@
 Glikozun (C₆H₁₂O₆) kaba formülü nedir?
 - C₆H₁₂O₆
 - C₂H₄O₂
-* CH₂O
 - CHO
 - C₃H₆O₃
+* CH₂O
 > Alt indisler 6'ya bölünür.
 
 ? coktan
 Al³⁺ ve O²⁻ iyonlarından oluşan bileşiğin formülü nedir?
+* Al₂O₃
 - AlO
 - Al₃O₂
-* Al₂O₃
 - AlO₃
 - Al₂O
 > 2(+3) + 3(−2) = 0.
@@ -23,8 +23,8 @@ Al³⁺ ve O²⁻ iyonlarından oluşan bileşiğin formülü nedir?
 ? coktan
 H₂SO₄'te kükürdün yükseltgenme basamağı kaçtır?
 - +4
-- −2
 * +6
+- −2
 - +2
 - +8
 > 2(+1) + S + 4(−2) = 0.
@@ -42,25 +42,25 @@ FeCl₃ bileşiğinin adı nedir?
 N₂O₅ bileşiğinin adı nedir?
 - Azot oksit
 - Diazot tetraoksit
-* Diazot pentaoksit
 - Azot(V) oksit
+* Diazot pentaoksit
 - Nitrat
 > Molekül bileşiklerde Yunanca ön ekler kullanılır.
 
 ? coktan
 SO₄²⁻ iyonunun adı nedir?
 - Sülfit
-* Sülfat
 - Sülfür
 - Tiyosülfat
 - Persülfat
+* Sülfat
 > SO₃²⁻ sülfit, S²⁻ sülfürdür.
 
 ? coktan
 H₂SO₄'ün mol kütlesi yaklaşık kaçtır (H 1,008; S 32,06; O 16,00)?
+* 98,1
 - 49,0
 - 82,1
-* 98,1
 - 96,1
 - 100,1
 > 2,016 + 32,06 + 64,00.
@@ -110,8 +110,8 @@ Bir demir cevheri kütlece %80,0 Fe₂O₃ içeriyor. (a) Fe₂O₃'teki Fe yüz
 ? coktan
 Hangi gübre kütlece en fazla azot içerir?
 - NH₄NO₃
-- (NH₄)₂SO₄
 * NH₃
+- (NH₄)₂SO₄
 - (NH₂)₂CO
 - KNO₃
 > NH₃ %82,2 N içerir; diğerleri daha düşüktür.
@@ -129,8 +129,8 @@ Bir bileşiğin kaba formülü CH₂O ve mol kütlesi 180 g/mol ise molekül for
 Mol oranı C : H = 1 : 1,333 olan bir bileşiğin kaba formülü hangisidir?
 - CH
 - C₂H₃
-* C₃H₄
 - C₄H₅
+* C₃H₄
 - CH₂
 > 1,333 × 3 = 4.
 
@@ -138,9 +138,9 @@ Mol oranı C : H = 1 : 1,333 olan bir bileşiğin kaba formülü hangisidir?
 MgSO₄·7H₂O'nun kütlece yaklaşık yüzde kaçı sudur (M = 246,5 g/mol)?
 - %7
 - %25
-* %51
 - %70
 - %33
+* %51
 > 7 × 18,02/246,5.
 
 ? dy
@@ -187,9 +187,9 @@ Dört azotlu gübrenin kütlece azot yüzdelerini hesaplayınız: NH₃, NH₄NO
 
 ? coktan
 1,000 g C vitamini yakılınca 1,4994 g CO₂ ve 0,4091 g H₂O oluşuyor (yalnızca C, H, O içerir). Kaba formül nedir?
+* C₃H₄O₃
 - CH₂O
 - C₂H₃O₂
-* C₃H₄O₃
 - C₆H₈O₆
 - CHO
 > Mol oranı C : H : O = 0,03407 : 0,0454 : 0,03406 = 3 : 4 : 3.
@@ -197,8 +197,8 @@ Dört azotlu gübrenin kütlece azot yüzdelerini hesaplayınız: NH₃, NH₄NO
 ? coktan
 Na₂CO₃·xH₂O'nun 2,558 g'ı ısıtılınca 0,948 g Na₂CO₃ (M = 105,99) kalıyor. x kaçtır?
 - 5
-- 7
 * 10
+- 7
 - 2
 - 12
 > Su 1,610 g = 0,0894 mol; tuz 0,00894 mol.

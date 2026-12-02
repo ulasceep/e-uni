@@ -4,8 +4,8 @@
 
 ? coktan
 Ekzotermik bir tepkime için hangisi doğrudur?
-- ΔH > 0
 * ΔH < 0
+- ΔH > 0
 - Sistem ısı alır
 - Çevre soğur
 - q_sistem > 0
@@ -23,8 +23,8 @@ Suyun özgül ısısı 4,184 J/(g·°C) ise 100 g suyu 10 °C ısıtmak için ka
 ? coktan
 Bir gaz dışarıya karşı genleşirken iş yapıyorsa w'nin işareti nedir?
 - Pozitif
-* Negatif
 - Sıfır
+* Negatif
 - Sıcaklığa bağlı
 - Isıya eşit
 > w = −PΔV, ΔV > 0.
@@ -33,8 +33,8 @@ Bir gaz dışarıya karşı genleşirken iş yapıyorsa w'nin işareti nedir?
 Hangi maddenin standart oluşum entalpisi sıfırdır?
 - H₂O(s)
 - CO₂(g)
-* O₂(g)
 - O₃(g)
+* O₂(g)
 - C(elmas)
 > Elementin standart (en kararlı) hâli.
 
@@ -42,15 +42,15 @@ Hangi maddenin standart oluşum entalpisi sıfırdır?
 Bir termokimyasal denklem ters çevrilirse ΔH ne olur?
 - Değişmez
 - İki katına çıkar
-* İşareti değişir
 - Sıfır olur
 - Tersi alınır (1/ΔH)
+* İşareti değişir
 > Ters tepkime aynı miktarda ısıyı ters yönde aktarır.
 
 ? coktan
 Bomba kalorimetresinde doğrudan ölçülen büyüklük nedir?
-- ΔH
 * ΔU
+- ΔH
 - ΔS
 - w
 - ΔG
@@ -101,8 +101,8 @@ Standart oluşum entalpilerini kullanarak metanın yanma entalpisini bulunuz: CH
 ? coktan
 50,0 mL 1,00 M HCl ile 50,0 mL 1,00 M NaOH karıştırılınca sıcaklık 6,8 °C artıyor. ΔH_nöt yaklaşık kaçtır?
 - −2,8 kJ/mol
-- −28 kJ/mol
 * −57 kJ/mol
+- −28 kJ/mol
 - +57 kJ/mol
 - −114 kJ/mol
 > q = 100 × 4,184 × 6,8 = 2845 J; 0,0500 mol.
@@ -120,18 +120,18 @@ Propanın yanma entalpisi −2220 kJ/mol ise 1,00 kg propan yandığında yakla�
 CH₄ + 2O₂ → CO₂ + 2H₂O(s) tepkimesinde Δn_gaz kaçtır?
 - 0
 - +1
-* −2
 - −3
+* −2
 - +2
 > Gaz: 1 − 3 = −2 (su sıvı).
 
 ? coktan
 2Al + Fe₂O₃ → Al₂O₃ + 2Fe tepkimesinin ΔH°'si yaklaşık kaçtır (ΔH°_f: Fe₂O₃ −824,2; Al₂O₃ −1675,7 kJ/mol)?
 - −2500
-* −852
 - +852
 - −824
 - −1676
+* −852
 > −1675,7 − (−824,2).
 
 ? dy
@@ -183,8 +183,8 @@ Etanolün yanma entalpisini hesaplayınız: C₂H₅OH(s) + 3O₂ → 2CO₂ + 3
 
 ? coktan
 C + O₂ → CO₂ (−393,5), H₂ + ½O₂ → H₂O(s) (−285,8) ve C₂H₂ + 5/2 O₂ → 2CO₂ + H₂O(s) (−1299,6 kJ) verildiğine göre ΔH°_f(C₂H₂) kaçtır?
-- −226,8
 * +226,8
+- −226,8
 - −1979
 - +620
 - −620

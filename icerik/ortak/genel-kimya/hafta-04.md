@@ -14,26 +14,26 @@ C₃H₈ + a O₂ → b CO₂ + c H₂O denkleminde a kaçtır?
 ? coktan
 Bir denklem denkleştirilirken hangisi değiştirilemez?
 - Katsayılar
-* Alt indisler
 - Katsayıların sırası
 - Hâl gösterimleri
+* Alt indisler
 - Denklemin yazılış yönü
 > Alt indis değiştirmek maddenin kimliğini değiştirir.
 
 ? coktan
 N₂ + 3H₂ → 2NH₃ tepkimesinde 3,0 mol H₂ ile kaç mol NH₃ oluşur (N₂ aşırı)?
 - 1,0
-* 2,0
 - 3,0
 - 4,5
 - 6,0
+* 2,0
 > 3 mol H₂ → 2 mol NH₃.
 
 ? coktan
 Ürün miktarını belirleyen giren maddeye ne ad verilir?
+* Sınırlayıcı bileşen
 - Katalizör
 - Aşırı bileşen
-* Sınırlayıcı bileşen
 - Ara ürün
 - Çözücü
 > İlk tükenen madde.
@@ -41,8 +41,8 @@ N₂ + 3H₂ → 2NH₃ tepkimesinde 3,0 mol H₂ ile kaç mol NH₃ oluşur (N�
 ? coktan
 Kuramsal verimi 50,0 g olan bir tepkimede 40,0 g ürün elde edilirse yüzde verim kaçtır?
 - %40
-- %125
 * %80
+- %125
 - %90
 - %20
 > 40,0/50,0 × 100.
@@ -50,8 +50,8 @@ Kuramsal verimi 50,0 g olan bir tepkimede 40,0 g ürün elde edilirse yüzde ver
 ? coktan
 2H₂ + O₂ → 2H₂O tepkimesinde 4 mol H₂ ve 3 mol O₂ karıştırılıyor. Hangisi doğrudur?
 - H₂ aşırıdır
-* O₂ aşırıdır, 1 mol artar
 - İkisi de tamamen tükenir
+* O₂ aşırıdır, 1 mol artar
 - 6 mol su oluşur
 - O₂ sınırlayıcıdır
 > 4 mol H₂ için 2 mol O₂ yeter; 4 mol su oluşur.
@@ -102,25 +102,25 @@ N₂ + 3H₂ → 2NH₃ tepkimesinde 28,0 g N₂ ve 9,00 g H₂ kullanılıyor v
 1,00 L benzin (oktan varsayılsın, d = 0,703 g/mL, M = 114,2 g/mol) yanınca yaklaşık kaç kg CO₂ oluşur?
 - 0,70
 - 1,4
-* 2,2
 - 3,1
+* 2,2
 - 8,0
 > 703/114,2 = 6,16 mol oktan × 8 × 44,01 g ≈ 2,17 kg.
 
 ? coktan
 2Al + Fe₂O₃ → Al₂O₃ + 2Fe tepkimesinde 100 g Al ve 100 g Fe₂O₃ kullanılıyor. Sınırlayıcı bileşen hangisidir?
 - Al
-* Fe₂O₃
 - İkisi de aynı anda tükenir
 - Al₂O₃
 - Belirlenemez
+* Fe₂O₃
 > Al: 3,71/2 = 1,85; Fe₂O₃: 0,626/1 ⇒ Fe₂O₃ sınırlayıcı.
 
 ? coktan
 Üç basamaklı bir sentezde basamak verimleri %90, %80 ve %70 ise toplam verim yaklaşık kaçtır?
+* %50
 - %80
 - %70
-* %50
 - %240
 - %63
 > 0,90 × 0,80 × 0,70 = 0,504.
@@ -184,8 +184,8 @@ Ostwald sürecinde NO geri dönüştürülmezse 1,00 ton NH₃'ten en fazla kaç
 10,0 g'lık bir CaCO₃–MgCO₃ karışımı tamamen ayrıştırılınca 4,75 g CO₂ çıkıyor. Karışımdaki CaCO₃ yaklaşık kaç g'dır?
 - 4,3
 - 5,0
-* 5,7
 - 7,1
+* 5,7
 - 2,9
 > x/100,09 + (10 − x)/84,31 = 4,75/44,01 ⇒ x ≈ 5,71 g.
 

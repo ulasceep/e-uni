@@ -4,9 +4,9 @@
 
 ? coktan
 Aşağıdakilerden hangisi bir bileşiktir?
+* Su
 - Hava
 - Pirinç (alaşım)
-* Su
 - Oksijen gazı
 - Tuzlu su
 > Su, H ve O'nun sabit oranda kimyasal birleşimidir.
@@ -14,9 +14,9 @@ Aşağıdakilerden hangisi bir bileşiktir?
 ? coktan
 Aşağıdakilerden hangisi heterojen bir karışımdır?
 - Şekerli su
+* Beton
 - Hava
 - Sirke
-* Beton
 - Paslanmaz çelik
 > Betonda farklı bölgeler (çakıl, kum, çimento) gözle ayırt edilir.
 
@@ -33,25 +33,25 @@ Hangisi kimyasal bir değişimdir?
 0,004050 sayısında kaç anlamlı rakam vardır?
 - 2
 - 3
-* 4
 - 5
+* 4
 - 6
 > Baştaki sıfırlar sayılmaz; 4, 0, 5 ve sondaki 0 anlamlıdır.
 
 ? coktan
 1 mL aşağıdakilerden hangisine eşittir?
 - 1 dm³
-* 1 cm³
 - 1 m³
 - 10 cm³
 - 1 mm³
+* 1 cm³
 > 1 L = 1 dm³ = 1000 cm³.
 
 ? coktan
 25 °C kaç kelvindir?
+* 298,15 K
 - 248,15 K
 - 273,15 K
-* 298,15 K
 - 77 K
 - 25 K
 > T = t + 273,15.
@@ -59,8 +59,8 @@ Hangisi kimyasal bir değişimdir?
 ? coktan
 Hangisi intensif (madde miktarından bağımsız) bir özelliktir?
 - Kütle
-- Hacim
 * Yoğunluk
+- Hacim
 - Toplam ısı kapasitesi
 - Uzunluk
 > Yoğunluk, iki ekstensif büyüklüğün oranıdır ve miktara bağlı değildir.
@@ -68,8 +68,8 @@ Hangisi intensif (madde miktarından bağımsız) bir özelliktir?
 ? coktan
 "Mikro" ön eki hangi çarpana karşılık gelir?
 - 10⁻³
-* 10⁻⁶
 - 10⁻⁹
+* 10⁻⁶
 - 10⁻¹²
 - 10⁶
 > µ = 10⁻⁶.
@@ -125,25 +125,25 @@ Aşağıdaki işlemleri yapıp sonuçları doğru anlamlı rakamla veriniz: (a) 
 1,00 kg cıvanın (d = 13,6 g/cm³) hacmi yaklaşık kaç cm³'tür?
 - 13,6
 - 36,8
-* 73,5
 - 136
+* 73,5
 - 735
 > V = 1000/13,6.
 
 ? coktan
 25,0 g tuz 150,0 g suda çözülüyor. Çözeltideki tuzun kütle yüzdesi kaçtır?
 - %16,7
-* %14,3
 - %25,0
 - %12,5
 - %85,7
+* %14,3
 > 25,0/175,0 × 100; payda toplam kütledir.
 
 ? coktan
 Bir odanın boyutları 5,0 m × 4,0 m × 3,0 m ve havanın yoğunluğu 1,20 g/L ise odadaki havanın kütlesi kaç kg'dır?
+* 72
 - 7,2
 - 60
-* 72
 - 720
 - 0,072
 > V = 60 m³ = 60 000 L ⇒ 72 000 g.
@@ -151,8 +151,8 @@ Bir odanın boyutları 5,0 m × 4,0 m × 3,0 m ve havanın yoğunluğu 1,20 g/L 
 ? coktan
 Gerçek değeri 2,70 g/cm³ olan bir ölçüm 2,65 g/cm³ bulunmuştur. Yüzde hata yaklaşık kaçtır?
 - %0,05
-- %1,0
 * %1,9
+- %1,0
 - %5,0
 - %2,7
 > |2,65 − 2,70|/2,70 × 100.
@@ -212,8 +212,8 @@ Bir otomobil 100 km'de 6,5 L yakıt tüketiyor. Bunu mil/galon (ABD) cinsinden i
 100,0 g'lık bir altın–gümüş alaşımının hacmi 6,50 cm³'tür (Au 19,3; Ag 10,5 g/cm³; hacimler toplanır). Alaşımdaki altının kütlesi yaklaşık kaç g'dır?
 - 50
 - 60
-* 70
 - 80
+* 70
 - 90
 > m/19,3 + (100 − m)/10,5 = 6,50 ⇒ m ≈ 69,6 g.
 
@@ -221,9 +221,9 @@ Bir otomobil 100 km'de 6,5 L yakıt tüketiyor. Bunu mil/galon (ABD) cinsinden i
 Bir ışık yılı (ışığın 365,25 günde aldığı yol, c = 3,00 × 10⁸ m/s) yaklaşık kaç km'dir?
 - 9,5 × 10⁹
 - 9,5 × 10¹⁵
-* 9,5 × 10¹²
 - 2,6 × 10¹⁰
 - 1,1 × 10⁸
+* 9,5 × 10¹²
 > 3,00 × 10⁸ × 3,156 × 10⁷ s = 9,47 × 10¹⁵ m.
 
 ? dy

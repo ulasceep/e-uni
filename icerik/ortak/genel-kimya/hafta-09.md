@@ -4,8 +4,8 @@
 
 ? coktan
 Oksijenin (Z = 8) temel hâl elektron dizilimi hangisidir?
-- 1s² 2s² 2p²
 * 1s² 2s² 2p⁴
+- 1s² 2s² 2p²
 - 1s² 2s⁴ 2p²
 - 1s² 2p⁶
 - 1s² 2s² 2p⁶
@@ -14,8 +14,8 @@ Oksijenin (Z = 8) temel hâl elektron dizilimi hangisidir?
 ? coktan
 Hangi ilke bir orbitale en fazla iki zıt spinli elektron yerleşebileceğini söyler?
 - Aufbau
-- Hund
 * Pauli dışlama
+- Hund
 - Heisenberg
 - Bohr
 > Dört kuantum sayısı aynı olamaz.
@@ -23,8 +23,8 @@ Hangi ilke bir orbitale en fazla iki zıt spinli elektron yerleşebileceğini s�
 ? coktan
 Krom (Z = 24) atomunun elektron dizilimi hangisidir?
 - [Ar] 4s² 3d⁴
-* [Ar] 4s¹ 3d⁵
 - [Ar] 3d⁶
+* [Ar] 4s¹ 3d⁵
 - [Ar] 4s² 4p⁴
 - [Ar] 4s⁰ 3d⁶
 > Yarı dolu d alt kabuğu daha kararlıdır.
@@ -32,36 +32,36 @@ Krom (Z = 24) atomunun elektron dizilimi hangisidir?
 ? coktan
 Fe³⁺ iyonunun elektron dizilimi hangisidir (Fe: Z = 26)?
 - [Ar] 4s² 3d³
-* [Ar] 3d⁵
 - [Ar] 4s¹ 3d⁴
 - [Ar] 3d⁶
+* [Ar] 3d⁵
 - [Ar] 4s² 3d⁶
 > Önce 4s elektronları kopar.
 
 ? coktan
 Periyotta soldan sağa atom yarıçapı nasıl değişir?
 - Artar
-* Azalır
 - Değişmez
 - Önce artar sonra azalır
 - Düzensizdir
+* Azalır
 > Etkin çekirdek yükü artar.
 
 ? coktan
 Aşağıdakilerden hangisinin birinci iyonlaşma enerjisi en büyüktür?
+* Ar
 - Na
 - Mg
 - Al
 - Cl
-* Ar
 > Soygazlar en büyük IE'ye sahiptir.
 
 ? coktan
 Hangisi diyamanyetiktir?
 - O
+* Zn²⁺
 - N
 - Fe³⁺
-* Zn²⁺
 - Cu²⁺
 > Zn²⁺: [Ar] 3d¹⁰; eşleşmemiş elektron yok.
 
@@ -105,8 +105,8 @@ Mg'nin ardışık iyonlaşma enerjileri: IE₁ = 738, IE₂ = 1451, IE₃ = 7733
 ? coktan
 Slater kurallarına göre Na'nın 3s elektronuna etki eden Z_etkin kaçtır?
 - 1,0
-* 2,2
 - 6,8
+* 2,2
 - 8,8
 - 11
 > 11 − (8 × 0,85 + 2 × 1,00).
@@ -114,9 +114,9 @@ Slater kurallarına göre Na'nın 3s elektronuna etki eden Z_etkin kaçtır?
 ? coktan
 Hangi sıralama birinci iyonlaşma enerjisi için doğrudur?
 - B > Be > Li
-* Be > B > Li
 - Li > Be > B
 - B > Li > Be
+* Be > B > Li
 - Be > Li > B
 > B'nin 2p elektronu daha kolay kopar (istisna).
 
@@ -124,15 +124,15 @@ Hangi sıralama birinci iyonlaşma enerjisi için doğrudur?
 Ardışık iyonlaşma enerjileri 578, 1817, 2745, 11 577 kJ/mol olan element hangi gruptadır?
 - 1A
 - 2A
-* 3A
 - 4A
 - 5A
+* 3A
 > Üçüncüden sonra büyük sıçrama ⇒ 3 değerlik elektronu.
 
 ? coktan
 Hangisinin elektron ilgisi en büyüktür (en negatif)?
-- F
 * Cl
+- F
 - Br
 - O
 - Ne
@@ -178,17 +178,17 @@ Aşağıdaki türlerin elektron dizilimlerini yazıp para- veya diyamanyetik old
 ? coktan
 O²⁻, F⁻, Na⁺ ve Mg²⁺ izoelektronik iyonlarından hangisinin yarıçapı en küçüktür?
 - O²⁻
+* Mg²⁺
 - F⁻
 - Na⁺
-* Mg²⁺
 - Hepsi eşittir
 > 12 proton, 10 elektron: en büyük çekim.
 
 ? coktan
 Cu atomunun [Ar] 4s² 3d⁹ yerine [Ar] 4s¹ 3d¹⁰ diziliminde olmasının nedeni nedir?
 - 4s orbitali 3d'den yüksek enerjilidir
-* Tam dolu d alt kabuğu ek kararlılık sağlar
 - Pauli ilkesi 4s²'ye izin vermez
+* Tam dolu d alt kabuğu ek kararlılık sağlar
 - Hund kuralı ihlal edilir
 - Cu'nun proton sayısı tektir
 > 3d ve 4s enerjileri çok yakındır; d¹⁰ daha kararlıdır.

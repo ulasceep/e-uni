@@ -5,8 +5,8 @@
 ? coktan
 Molalitenin tanımı nedir?
 - Mol çözünen / L çözelti
-* Mol çözünen / kg çözücü
 - Mol çözünen / kg çözelti
+* Mol çözünen / kg çözücü
 - g çözünen / L çözelti
 - Mol çözünen / mol toplam
 > Sıcaklıktan bağımsız derişim birimi.
@@ -14,9 +14,9 @@ Molalitenin tanımı nedir?
 ? coktan
 Gazların sudaki çözünürlüğü sıcaklık artınca nasıl değişir?
 - Artar
-* Azalır
 - Değişmez
 - Önce artar sonra azalır
+* Azalır
 - Basınca bağlı olarak artar
 > Ilık gazozun gazı daha çabuk kaçar.
 
@@ -25,14 +25,14 @@ Aynı molalitede hangi çözeltinin donma noktası en düşüktür?
 - Glikoz
 - Sakaroz
 - NaCl
-* CaCl₂
 - Etanol
+* CaCl₂
 > i = 3 en fazla tanecik.
 
 ? coktan
 Henry yasasına göre bir gazın çözünürlüğü neyle doğru orantılıdır?
-- Sıcaklıkla
 * Gazın kısmi basıncıyla
+- Sıcaklıkla
 - Çözücünün hacmiyle
 - Gazın mol kütlesiyle
 - Çözeltinin yoğunluğuyla
@@ -51,8 +51,8 @@ Suyun donma noktası düşme sabiti 1,86 °C/m ise 0,50 m glikoz çözeltisi ka�
 Hangisi bir koligatif özellik değildir?
 - Buhar basıncı düşmesi
 - Kaynama noktası yükselmesi
-- Ozmotik basınç
 * Çözeltinin rengi
+- Ozmotik basınç
 - Donma noktası düşmesi
 > Renk çözünenin türüne bağlıdır.
 
@@ -97,24 +97,24 @@ O₂'nin 25 °C'de sudaki Henry sabiti 1,3 × 10⁻³ M/atm'dir. (a) Hava ile de
 %37,0'lık HCl (kütlece) çözeltisinin molalitesi yaklaşık kaçtır?
 - 10,1 m
 - 12,1 m
-* 16,1 m
 - 37,0 m
+* 16,1 m
 - 5,9 m
 > 1000 g çözeltide 10,15 mol HCl ve 0,630 kg su.
 
 ? coktan
 2,00 g bilinmeyen madde 25,0 g benzende (K_d = 5,12 °C/m) çözülünce donma noktası 2,40 °C düşüyor. Mol kütlesi yaklaşık kaçtır?
 - 85
-* 171
 - 256
 - 342
 - 427
+* 171
 > m = 0,469; n = 0,01172 mol.
 
 ? coktan
 25 °C'de 0,100 M sakaroz çözeltisinin ozmotik basıncı yaklaşık kaçtır?
-- 0,245 atm
 * 2,45 atm
+- 0,245 atm
 - 24,5 atm
 - 0,0821 atm
 - 4,90 atm
@@ -184,8 +184,8 @@ Deniz suyunun ozmotik basıncı yaklaşık 0,60 M NaCl'ye (i = 2) eşdeğer kabu
 Kütlece %20,0 etilen glikol (62,07 g/mol) içeren sulu çözeltinin donma noktası yaklaşık kaçtır (K_d = 1,86)?
 - −3,7 °C
 - −6,0 °C
-* −7,5 °C
 - −20 °C
+* −7,5 °C
 - −1,9 °C
 > 200 g/62,07 = 3,22 mol; 0,800 kg su ⇒ 4,03 m.
 

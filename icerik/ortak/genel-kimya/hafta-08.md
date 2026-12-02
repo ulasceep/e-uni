@@ -6,34 +6,34 @@
 Hangi ışıma türünün dalga boyu en kısadır?
 - Radyo dalgası
 - Mikrodalga
+* X-ışını
 - Kızılötesi
 - Görünür ışık
-* X-ışını
 > Enerji arttıkça dalga boyu kısalır.
 
 ? coktan
 Bir fotonun enerjisi dalga boyuyla nasıl ilişkilidir?
 - Doğru orantılı
-* Ters orantılı
 - Karesiyle orantılı
 - İlişkisizdir
+* Ters orantılı
 - Kareköküyle orantılı
 > E = hc/λ.
 
 ? coktan
 Fotoelektrik olayda ışığın şiddeti artırılırsa (frekans eşiğin üzerinde, sabit) ne olur?
 - Elektronların kinetik enerjisi artar
-* Kopan elektron sayısı artar
 - Eşik frekansı düşer
 - Hiçbir şey değişmez
 - Elektronlar daha yavaş çıkar
+* Kopan elektron sayısı artar
 > Şiddet foton sayısını belirler; elektron enerjisi frekansa bağlıdır.
 
 ? coktan
 n = 3 kabuğunda kaç orbital vardır?
+* 9
 - 3
 - 6
-* 9
 - 18
 - 5
 > n² = 9.
@@ -41,8 +41,8 @@ n = 3 kabuğunda kaç orbital vardır?
 ? coktan
 l = 2 olan bir alt kabuk hangi harfle gösterilir?
 - s
-- p
 * d
+- p
 - f
 - g
 > 0 → s, 1 → p, 2 → d, 3 → f.
@@ -51,17 +51,17 @@ l = 2 olan bir alt kabuk hangi harfle gösterilir?
 Aşağıdaki orbitallerden hangisi mevcut değildir?
 - 2s
 - 3d
-- 4f
 * 2d
+- 4f
 - 5p
 > n = 2 için l en fazla 1'dir.
 
 ? coktan
 Hidrojen atomunun görünür bölgedeki çizgileri (Balmer serisi) hangi düzeye inen geçişlerdir?
 - n = 1
-* n = 2
 - n = 3
 - n = 4
+* n = 2
 - n = ∞
 > Lyman (n = 1) morötesi, Paschen (n = 3) kızılötesidir.
 
@@ -111,16 +111,16 @@ Aşağıdaki kuantum sayısı takımlarının (n, l, m_l, m_s) geçerli olup olm
 Potasyumun iş fonksiyonu 3,68 × 10⁻¹⁹ J ise eşik dalga boyu yaklaşık kaçtır?
 - 320 nm
 - 440 nm
-* 540 nm
 - 650 nm
 - 760 nm
+* 540 nm
 > λ₀ = hc/φ.
 
 ? coktan
 Hidrojen atomunun iyonlaşma enerjisi yaklaşık kaç kJ/mol'dür?
+* 1312
 - 328
 - 656
-* 1312
 - 2624
 - 13,6
 > R_H × N_A.
@@ -189,8 +189,8 @@ Bir mikrodalga fırın 2,45 GHz frekansında çalışıyor. (a) Dalga boyunu, (b
 Cl₂ bağ enerjisi 242 kJ/mol ise bağı kırabilecek ışığın en uzun dalga boyu yaklaşık kaçtır?
 - 242 nm
 - 330 nm
-* 494 nm
 - 656 nm
+* 494 nm
 - 1240 nm
 > λ = hcN_A/E.
 
@@ -198,9 +198,9 @@ Cl₂ bağ enerjisi 242 kJ/mol ise bağı kırabilecek ışığın en uzun dalga
 He⁺ iyonunun (Z = 2) iyonlaşma enerjisi yaklaşık kaçtır? (Tek elektronlu türde E_n = −Z²R_H/n²)
 - 1312 kJ/mol
 - 2624 kJ/mol
-* 5249 kJ/mol
 - 656 kJ/mol
 - 3936 kJ/mol
+* 5249 kJ/mol
 > 4 × 1312.
 
 ? dy

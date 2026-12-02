@@ -6,16 +6,16 @@
 Hangi moleküller arası kuvvet tüm moleküllerde bulunur?
 - Hidrojen bağı
 - Dipol–dipol
-* Londra (dispersiyon)
 - İyon–dipol
 - Metalik bağ
+* Londra (dispersiyon)
 > Anlık dipoller her elektron bulutunda oluşur.
 
 ? coktan
 Aşağıdakilerden hangisi molekülleri arasında hidrojen bağı yapar?
+* NH₃
 - CH₄
 - H₂S
-* NH₃
 - HCl
 - CH₃Cl
 > H, N'ye bağlıdır.
@@ -23,8 +23,8 @@ Aşağıdakilerden hangisi molekülleri arasında hidrojen bağı yapar?
 ? coktan
 Halojenlerin kaynama noktaları F₂ < Cl₂ < Br₂ < I₂ sırasıyla artar. Nedeni nedir?
 - Hidrojen bağı artar
-- Dipol moment artar
 * Dispersiyon kuvvetleri molekül büyüklüğüyle artar
+- Dipol moment artar
 - İyonik karakter artar
 - Bağ enerjisi artar
 > Büyük elektron bulutu daha kolay kutuplaşır.
@@ -32,8 +32,8 @@ Halojenlerin kaynama noktaları F₂ < Cl₂ < Br₂ < I₂ sırasıyla artar. N
 ? coktan
 Normal kaynama noktası nedir?
 - Buhar basıncının 0 olduğu sıcaklık
-* Buhar basıncının 1 atm olduğu sıcaklık
 - Sıvının buharlaşmaya başladığı sıcaklık
+* Buhar basıncının 1 atm olduğu sıcaklık
 - Kritik sıcaklık
 - Üçlü nokta sıcaklığı
 > Buhar basıncı dış basınca eşit olunca kaynama gerçekleşir.
@@ -42,8 +42,8 @@ Normal kaynama noktası nedir?
 Elmas hangi tür katıdır?
 - Moleküler
 - İyonik
-* Kovalent ağ
 - Metalik
+* Kovalent ağ
 - Amorf moleküler
 > Her C dört C'ye kovalent bağlıdır.
 
@@ -51,15 +51,15 @@ Elmas hangi tür katıdır?
 Yüzey merkezli kübik (fcc) birim hücrede kaç atom vardır?
 - 1
 - 2
-* 4
 - 6
 - 8
+* 4
 > 8 × 1/8 + 6 × 1/2.
 
 ? coktan
 Kuru buz (katı CO₂) 1 atm'de ısıtıldığında ne olur?
-- Erir
 * Süblimleşir
+- Erir
 - Kaynar
 - Donar
 - Önce erir sonra kaynar
@@ -105,8 +105,8 @@ Bakır yüzey merkezli kübik (fcc) örgüde kristallenir ve birim hücre kenar�
 ? coktan
 Etanolün buhar basıncı 34,9 °C'de 100 mmHg, 63,5 °C'de 400 mmHg'dir. Buharlaşma entalpisi yaklaşık kaçtır?
 - 4,2 kJ/mol
-- 21 kJ/mol
 * 42 kJ/mol
+- 21 kJ/mol
 - 84 kJ/mol
 - 420 kJ/mol
 > ΔH = R ln(4)/(1/308,05 − 1/336,65).
@@ -114,8 +114,8 @@ Etanolün buhar basıncı 34,9 °C'de 100 mmHg, 63,5 °C'de 400 mmHg'dir. Buharl
 ? coktan
 Cisim merkezli kübik (bcc) örgüde doluluk oranı yaklaşık yüzde kaçtır?
 - 52
-* 68
 - 74
+* 68
 - 80
 - 100
 > π√3/8.
@@ -132,10 +132,10 @@ Aşağıdakilerin hangisinin kaynama noktası en yüksektir?
 ? coktan
 Su için katı–sıvı denge çizgisinin eğimi negatiftir. Bu ne anlama gelir?
 - Basınç artınca buzun erime noktası yükselir
-* Basınç artınca buzun erime noktası düşer
 - Su sıkıştırılamaz
 - Buz sudan yoğundur
 - Üçlü nokta yoktur
+* Basınç artınca buzun erime noktası düşer
 > Buz daha az yoğun olduğundan basınç sıvı fazı kayırır.
 
 ? dy
@@ -182,9 +182,9 @@ Aşağıdaki katıları sınıflandırıp erime noktası artan sırada diziniz v
 
 ? coktan
 λ = 154 pm X-ışını ile birinci derece (n = 1) kırınım 22,0°'de gözleniyor. Düzlemler arası uzaklık yaklaşık kaçtır?
+* 206 pm
 - 77 pm
 - 154 pm
-* 206 pm
 - 411 pm
 - 58 pm
 > d = λ/(2 sin θ).
@@ -192,8 +192,8 @@ Aşağıdaki katıları sınıflandırıp erime noktası artan sırada diziniz v
 ? coktan
 Altın fcc örgüdedir ve yoğunluğu 19,3 g/cm³'tür (M = 196,97). Birim hücre kenarı yaklaşık kaçtır?
 - 288 pm
-- 361 pm
 * 408 pm
+- 361 pm
 - 500 pm
 - 144 pm
 > a³ = 4M/(N_A·d).

@@ -4,9 +4,9 @@
 
 ? coktan
 Bir elementin kimliğini belirleyen nedir?
+* Proton sayısı
 - Nötron sayısı
 - Kütle numarası
-* Proton sayısı
 - Elektron sayısı
 - Atom hacmi
 > Z (atom numarası) elementi tanımlar.
@@ -14,8 +14,8 @@ Bir elementin kimliğini belirleyen nedir?
 ? coktan
 ⁵⁶Fe³⁺ iyonunda kaç elektron vardır (Z = 26)?
 - 26
-- 29
 * 23
+- 29
 - 30
 - 56
 > 26 − 3 = 23.
@@ -23,8 +23,8 @@ Bir elementin kimliğini belirleyen nedir?
 ? coktan
 İzotoplar için hangisi doğrudur?
 - Proton sayıları farklıdır
-* Nötron sayıları farklıdır
 - Elektron dizilimleri tamamen farklıdır
+* Nötron sayıları farklıdır
 - Farklı elementlerdir
 - Kimyasal özellikleri çok farklıdır
 > Aynı Z, farklı A.
@@ -33,25 +33,25 @@ Bir elementin kimliğini belirleyen nedir?
 Rutherford'un altın levha deneyinin temel sonucu nedir?
 - Elektronun yükü ölçülmüştür
 - Atom bölünemez
-* Atomun kütlesi ve pozitif yükü çok küçük bir çekirdekte toplanmıştır
 - Elektronlar çekirdekte bulunur
+* Atomun kütlesi ve pozitif yükü çok küçük bir çekirdekte toplanmıştır
 - Nötron keşfedilmiştir
 > Alfa taneciklerinin çok azının geri sekmesi küçük yoğun çekirdeği gösterir.
 
 ? coktan
 1 mol aşağıdakilerden hangisini içerir?
 - 6,022 × 10²² tanecik
-* 6,022 × 10²³ tanecik
 - 12 tanecik
 - 1 g madde
 - 22,4 tanecik
+* 6,022 × 10²³ tanecik
 > Avogadro sayısı.
 
 ? coktan
 2,50 mol suyun kütlesi kaç gramdır (M = 18,02 g/mol)?
+* 45,0
 - 7,21
 - 18,0
-* 45,0
 - 36,0
 - 90,1
 > 2,50 × 18,02.
@@ -59,17 +59,17 @@ Rutherford'un altın levha deneyinin temel sonucu nedir?
 ? coktan
 1 mol S₈ molekülünde kaç mol S atomu vardır?
 - 1
+* 8
 - 1/8
 - 6,022 × 10²³
-* 8
 - 32
 > Her molekülde 8 atom.
 
 ? coktan
 10,0 g CaCO₃ ısıtıldığında 5,60 g CaO oluşuyorsa açığa çıkan CO₂ kaç g'dır?
 - 5,60
-* 4,40
 - 10,0
+* 4,40
 - 15,6
 - 2,80
 > Kütlenin korunumu.
@@ -120,25 +120,25 @@ Kütlenin korunumu ve sabit oranlar yasası: 2,00 g magnezyum, oksijenle tamamen
 ³⁵Cl (34,97 u) ve ³⁷Cl (36,97 u) izotoplarından oluşan klorun ortalama kütlesi 35,45 u ise ³⁵Cl'nin bolluğu yaklaşık yüzde kaçtır?
 - 50
 - 65
-* 76
 - 85
+* 76
 - 24
 > (36,97 − 35,45)/(36,97 − 34,97) = 1,52/2 = 0,76.
 
 ? coktan
 Bir altın atomunun kütlesi yaklaşık kaç gramdır (M = 196,97 g/mol)?
 - 1,97 × 10⁻²¹
-* 3,27 × 10⁻²²
 - 1,19 × 10²⁶
 - 3,27 × 10⁻²⁴
 - 6,02 × 10⁻²³
+* 3,27 × 10⁻²²
 > 196,97/6,022 × 10²³.
 
 ? coktan
 1,00 cm³ bakırda (d = 8,96 g/cm³, M = 63,55 g/mol) yaklaşık kaç atom vardır?
+* 8,49 × 10²²
 - 1,41 × 10²¹
 - 6,02 × 10²³
-* 8,49 × 10²²
 - 5,40 × 10²⁴
 - 9,45 × 10²¹
 > 8,96/63,55 = 0,141 mol.
@@ -206,9 +206,9 @@ Bor (Ā = 10,81 u) ¹⁰B (10,0129 u) ve ¹¹B (11,0093 u) izotoplarından oluş
 ? coktan
 2,00 g S₈'de kaç S atomu vardır (M_S = 32,06 g/mol)?
 - 4,70 × 10²¹
-* 3,76 × 10²²
 - 6,02 × 10²³
 - 3,01 × 10²⁴
+* 3,76 × 10²²
 - 1,88 × 10²²
 > 2,00/32,06 = 0,0624 mol S atomu.
 

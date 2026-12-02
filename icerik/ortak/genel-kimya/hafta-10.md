@@ -4,27 +4,27 @@
 
 ? coktan
 CO₂ molekülünün geometrisi nedir?
-* Doğrusal
 - Bükük
 - Düzlem üçgen
 - Dörtyüzlü
+* Doğrusal
 - Üçgen piramit
 > İki elektron grubu, ortaklanmamış çift yok.
 
 ? coktan
 NH₃ molekülünün molekül geometrisi nedir?
 - Düzlem üçgen
-* Üçgen piramit
 - Dörtyüzlü
 - T şekli
 - Bükük
+* Üçgen piramit
 > 4 grup, 1 ortaklanmamış çift.
 
 ? coktan
 Su molekülündeki H–O–H bağ açısı yaklaşık kaçtır?
+* 104,5°
 - 90°
 - 109,5°
-* 104,5°
 - 120°
 - 180°
 > İki ortaklanmamış çift açıyı sıkıştırır.
@@ -32,9 +32,9 @@ Su molekülündeki H–O–H bağ açısı yaklaşık kaçtır?
 ? coktan
 Aşağıdaki bağlardan hangisi en polardır?
 - C–H
+* H–F
 - N–H
 - O–H
-* H–F
 - C–C
 > En büyük elektronegatiflik farkı.
 
@@ -50,9 +50,9 @@ Hangi molekülde merkez atom oktet kuralına uymaz (eksik oktet)?
 ? coktan
 SF₆ molekülünün geometrisi nedir?
 - Üçgen çift piramit
-* Sekizyüzlü
 - Kare düzlem
 - Dörtyüzlü
+* Sekizyüzlü
 - Kare piramit
 > 6 bağ grubu.
 
@@ -61,8 +61,8 @@ Hangisi apolar bir moleküldür?
 - H₂O
 - NH₃
 - SO₂
-* CCl₄
 - CHCl₃
+* CCl₄
 > Dörtyüzlü simetri dipolleri yok eder.
 
 ? dy
@@ -104,8 +104,8 @@ Aşağıdaki moleküllerin polar olup olmadığını geometri yardımıyla gerek
 
 ? coktan
 NO₃⁻ iyonunda N–O bağlarının ortalama bağ derecesi kaçtır?
-- 1
 * 4/3
+- 1
 - 3/2
 - 2
 - 5/3
@@ -114,8 +114,8 @@ NO₃⁻ iyonunda N–O bağlarının ortalama bağ derecesi kaçtır?
 ? coktan
 XeF₄ molekülünün geometrisi nedir?
 - Dörtyüzlü
-- Tahterevalli
 * Kare düzlem
+- Tahterevalli
 - Kare piramit
 - Sekizyüzlü
 > 6 grup (4 bağ + 2 çift); çiftler karşılıklı.
@@ -123,8 +123,8 @@ XeF₄ molekülünün geometrisi nedir?
 ? coktan
 SF₄ molekülünün geometrisi nedir?
 - Dörtyüzlü
-* Tahterevalli
 - Kare düzlem
+* Tahterevalli
 - T şekli
 - Üçgen piramit
 > 5 grup, 1 ortaklanmamış çift (ekvatoral konumda).
@@ -179,17 +179,17 @@ NaF, NaCl, MgO ve KCl'yi örgü enerjilerinin mutlak değerine göre büyükten 
 NaCl için Born–Haber verileri (kJ/mol): süblimleşme +107,3; IE +496; ½ bağ enerjisi +121,7; EA −349; ΔH°_f −411. Örgü enerjisi kaçtır?
 - −411
 - −576
-* −787
 - −1085
 - +787
+* −787
 > U = ΔH°_f − (diğer basamakların toplamı).
 
 ? coktan
 Hangi molekül hem polar bağlara hem de sıfır dipol momente sahiptir?
+* BF₃
 - NH₃
 - H₂O
 - CH₃Cl
-* BF₃
 - SO₂
 > Düzlem üçgen simetri.
 

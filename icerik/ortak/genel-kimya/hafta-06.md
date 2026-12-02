@@ -14,9 +14,9 @@
 ? coktan
 Sabit sıcaklıkta bir gazın basıncı üç katına çıkarılırsa hacmi ne olur?
 - 3 katına çıkar
-* 1/3'üne iner
 - Değişmez
 - 9 katına çıkar
+* 1/3'üne iner
 - 1/9'una iner
 > Boyle yasası: PV = sabit.
 
@@ -24,24 +24,24 @@ Sabit sıcaklıkta bir gazın basıncı üç katına çıkarılırsa hacmi ne ol
 Charles yasasında sıcaklık hangi birimle kullanılmalıdır?
 - °C
 - °F
-* K
 - Fark etmez
 - J
+* K
 > Hacim mutlak sıcaklıkla orantılıdır.
 
 ? coktan
 STP'de 1 mol ideal gazın hacmi yaklaşık kaç L'dir?
+* 22,4
 - 1,0
 - 8,31
 - 24,5
-* 22,4
 - 0,0821
 > 0 °C ve 1 atm.
 
 ? coktan
 Aynı sıcaklıkta hangi gazın molekülleri ortalama en hızlı hareket eder?
-* H₂
 - He
+* H₂
 - N₂
 - O₂
 - CO₂
@@ -50,8 +50,8 @@ Aynı sıcaklıkta hangi gazın molekülleri ortalama en hızlı hareket eder?
 ? coktan
 Bir karışımda O₂'nin mol kesri 0,21 ve toplam basınç 1,00 atm ise O₂'nin kısmi basıncı kaçtır?
 - 0,79 atm
-* 0,21 atm
 - 1,00 atm
+* 0,21 atm
 - 0,10 atm
 - 2,1 atm
 > P_A = x_A·P_t.
@@ -59,9 +59,9 @@ Bir karışımda O₂'nin mol kesri 0,21 ve toplam basınç 1,00 atm ise O₂'ni
 ? coktan
 Gazlar hangi koşullarda ideal davranışa en çok yaklaşır?
 - Yüksek basınç, düşük sıcaklık
-* Düşük basınç, yüksek sıcaklık
 - Yüksek basınç, yüksek sıcaklık
 - Düşük basınç, düşük sıcaklık
+* Düşük basınç, yüksek sıcaklık
 - Basınç ve sıcaklıktan bağımsızdır
 > Moleküller birbirinden uzak ve hızlıdır; hacim ve çekim ihmal edilebilir.
 
@@ -110,17 +110,17 @@ Bir otomobil lastiğinin basıncı 15 °C'de 2,20 atm ölçülüyor. Yolculuk so
 ? coktan
 STP'de yoğunluğu 1,25 g/L olan gazın mol kütlesi kaçtır?
 - 22,4
-* 28,0
 - 32,0
 - 44,0
 - 17,9
+* 28,0
 > M = d × 22,4.
 
 ? coktan
 Bir gaz, H₂'nin 0,355 katı hızla efüze oluyor. Mol kütlesi yaklaşık kaçtır?
+* 16,0
 - 5,7
 - 8,0
-* 16,0
 - 32,0
 - 44,0
 > M = 2,016/0,355².
@@ -128,8 +128,8 @@ Bir gaz, H₂'nin 0,355 katı hızla efüze oluyor. Mol kütlesi yaklaşık kaç
 ? coktan
 10,0 L propan tamamen yanınca (C₃H₈ + 5O₂ → …) aynı koşullarda kaç L O₂ tüketir?
 - 10,0
-- 30,0
 * 50,0
+- 30,0
 - 112
 - 5,00
 > Aynı T, P'de hacim oranı = katsayı oranı.
@@ -137,8 +137,8 @@ Bir gaz, H₂'nin 0,355 katı hızla efüze oluyor. Mol kütlesi yaklaşık kaç
 ? coktan
 25 °C ve 1,00 atm'de CO₂'nin yoğunluğu yaklaşık kaçtır?
 - 1,18 g/L
-* 1,80 g/L
 - 1,96 g/L
+* 1,80 g/L
 - 0,55 g/L
 - 44,0 g/L
 > d = PM/RT = 44,01/24,47.
@@ -194,18 +194,18 @@ Hava yastığında sodyum azit ayrışır: 2NaN₃(k) → 2Na(k) + 3N₂(g). 25 
 1,00 mol CO₂, 300 K'de 0,500 L'lik kapta (a = 3,59 L²·atm/mol², b = 0,0427 L/mol). Van der Waals basıncı yaklaşık kaçtır?
 - 49,2 atm
 - 53,8 atm
-* 39,5 atm
 - 14,4 atm
+* 39,5 atm
 - 63,6 atm
 > 24,62/0,4573 − 3,59/0,250.
 
 ? coktan
 2,00 L N₂ (1,00 atm) ile 3,00 L O₂ (2,00 atm) aynı sıcaklıkta birleştiriliyor (toplam 5,00 L). Toplam basınç kaçtır?
 - 3,00 atm
-* 1,60 atm
 - 1,50 atm
 - 1,20 atm
 - 0,40 atm
+* 1,60 atm
 > P(N₂) = 0,400, P(O₂) = 1,20.
 
 ? dy
