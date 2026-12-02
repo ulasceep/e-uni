@@ -1,0 +1,256 @@
+{
+  "dersler": [
+    "agac-isleri-endustri-muhendisligi-termodinamik",
+    "biyomedikal-muhendisligi-termodinamik",
+    "biyomuhendislik-termodinamik",
+    "biyosistem-muhendisligi-termodinamik",
+    "cevher-hazirlama-muhendisligi-termodinamik",
+    "cevre-muhendisligi-termodinamik",
+    "deniz-ulastirma-isletme-muhendisligi-termodinamik",
+    "endustri-termodinamik",
+    "endustriyel-tasarim-muhendisligi-termodinamik",
+    "enerji-sistemleri-muhendisligi-termodinamik-1",
+    "fizik-muhendisligi-termodinamik",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislik-termodinamigi-1",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-termodinamik",
+    "gemi-makineleri-isletme-muhendisligi-termodinamik",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-termodinamik",
+    "genetik-ve-biyomuhendislik-termodinamik",
+    "gida-muhendisligi-muhendislik-termodinamigi",
+    "gida-muhendisligi-termodinamik",
+    "havacilik-ve-uzay-muhendisligi-termodinamik",
+    "imalat-muhendisligi-termodinamik",
+    "isletme-muhendisligi-termodinamik",
+    "kimya-muhendisligi-termodinamik-1",
+    "maden-muhendisligi-termodinamik",
+    "malzeme-bilimi-ve-muhendisligi-termodinamik-1",
+    "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-termodinamik-1",
+    "mekatronik-muhendisligi-termodinamik",
+    "metalurji-ve-malzeme-muhendisligi-termodinamik-1",
+    "nanoteknoloji-muhendisligi-termodinamik-1",
+    "nukleer-enerji-muhendisligi-termodinamik",
+    "otomotiv-muhendisligi-termodinamik-1",
+    "petrol-ve-dogalgaz-muhendisligi-termodinamik",
+    "polimer-malzeme-muhendisligi-termodinamik",
+    "rayli-sistemler-muhendisligi-termodinamik-1",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-muhendislik-termodinamigi",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-termodinamik",
+    "tekstil-muhendisligi-termodinamik",
+    "termodinamik-1",
+    "ucak-muhendisligi-termodinamik",
+    "uzay-muhendisligi-termodinamik"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Temel kavramlar",
+      "altKonular": [
+        "Sistem, kontrol hacmi, çevre",
+        "Özellik, hal, denge, süreç ve çevrim",
+        "Birimler ve boyut tutarlılığı",
+        "Yoğunluk, özgül hacim, basınç ve manometreler",
+        "Sıcaklık ölçekleri ve sıfırıncı yasa"
+      ],
+      "ogrenmeHedefleri": [
+        "Sistem türlerini ayırt eder",
+        "Mutlak/gösterge basıncı ve manometre hesabı yapar"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Enerji, enerji aktarımı ve birinci yasa",
+      "altKonular": [
+        "Enerji biçimleri: kinetik, potansiyel, iç enerji",
+        "Isı ve iş ile enerji aktarımı",
+        "Mekanik iş türleri (mil, yay, elektrik işi)",
+        "Birinci yasa ve enerji dengesi",
+        "Enerji dönüşüm verimleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Enerji dengesini kurar",
+        "Motor, pompa ve santral verimlerini hesaplar"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Saf maddenin özellikleri",
+      "altKonular": [
+        "Saf madde ve fazları",
+        "Faz değişimi: sıkıştırılmış sıvı, doymuş karışım, kızgın buhar",
+        "T-v ve P-v diyagramları",
+        "Özellik tabloları ve kuruluk derecesi",
+        "Ara değer bulma (enterpolasyon)"
+      ],
+      "ogrenmeHedefleri": [
+        "Verilen iki özellikten hali belirler",
+        "Kuruluk derecesiyle karışım özelliklerini hesaplar"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "İdeal gaz ve gerçek gazlar",
+      "altKonular": [
+        "İdeal gaz hal denklemi",
+        "Gaz sabiti ve molar kütle",
+        "Su buharı ne zaman ideal gazdır",
+        "Sıkıştırılabilirlik faktörü ve indirgenmiş özellikler",
+        "Van der Waals ve diğer hal denklemleri"
+      ],
+      "ogrenmeHedefleri": [
+        "İdeal gaz denklemiyle hesap yapar",
+        "Sıkıştırılabilirlik faktörünü yorumlar"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Kapalı sistemlerin enerji analizi",
+      "altKonular": [
+        "Hareketli sınır işi",
+        "Sabit basınç, sabit sıcaklık ve politropik süreçler",
+        "Kapalı sistem enerji dengesi",
+        "Sabit basınçta entalpi ilişkisi",
+        "Çok adımlı süreçler"
+      ],
+      "ogrenmeHedefleri": [
+        "Sınır işini hesaplar",
+        "Kapalı sistemlerde birinci yasayı uygular"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Özgül ısılar; iç enerji ve entalpi",
+      "altKonular": [
+        "cv ve cp tanımları",
+        "İdeal gazlarda u, h ve özgül ısılar",
+        "cp − cv = R, k oranı",
+        "Katı ve sıvılar",
+        "Özgül ısı ile kapalı sistem problemleri"
+      ],
+      "ogrenmeHedefleri": [
+        "İdeal gazlarda Δu ve Δh hesaplar",
+        "Katı ve sıvılarda enerji değişimini bulur"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Kontrol hacimleri I: kütle ve enerji",
+      "altKonular": [
+        "Kütlenin korunumu, kütlesel ve hacimsel debi",
+        "Akış işi ve akan akışkanın enerjisi",
+        "Sürekli akış enerji denklemi",
+        "Lüleler ve difüzörler",
+        "Türbinler ve kompresörler"
+      ],
+      "ogrenmeHedefleri": [
+        "Sürekli akışta kütle ve enerji dengesini kurar",
+        "Lüle, türbin ve kompresör analizini yapar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Kontrol hacimleri II: diğer cihazlar ve zamana bağlı akış",
+      "altKonular": [
+        "Kısılma vanaları",
+        "Karışma odaları",
+        "Isı değiştiriciler",
+        "Boru ve kanal akışı",
+        "Zamana bağlı akış: tank doldurma ve boşaltma"
+      ],
+      "ogrenmeHedefleri": [
+        "Kısılma, karışma ve ısı değiştirici analizini yapar",
+        "Basit zamana bağlı akış problemlerini çözer"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Termodinamiğin ikinci yasası",
+      "altKonular": [
+        "İkinci yasanın gerekliliği, ısıl enerji depoları",
+        "Isı makineleri ve ısıl verim",
+        "Kelvin–Planck ifadesi",
+        "Soğutma makineleri, ısı pompaları ve COP",
+        "Clausius ifadesi ve sürekli devinim makineleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Isıl verim ve COP hesaplar",
+        "İkinci yasa ifadelerini uygular"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Tersinir süreçler ve Carnot çevrimi",
+      "altKonular": [
+        "Tersinir ve tersinmez süreçler",
+        "Tersinmezlik kaynakları",
+        "Carnot çevrimi ve Carnot ilkeleri",
+        "Termodinamik sıcaklık ölçeği",
+        "Carnot ısı makinesi, soğutucu ve ısı pompası"
+      ],
+      "ogrenmeHedefleri": [
+        "Carnot verimi ve COP sınırlarını hesaplar",
+        "Bir çevrimin olabilirliğini değerlendirir"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Entropi I",
+      "altKonular": [
+        "Clausius eşitsizliği ve entropi tanımı",
+        "Entropi artışı ilkesi",
+        "Saf maddelerin entropi değişimi",
+        "İzantropik süreçler",
+        "T-s ve h-s diyagramları"
+      ],
+      "ogrenmeHedefleri": [
+        "Tablolarla entropi değişimini bulur",
+        "Entropi üretimini hesaplar"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Entropi II: katı, sıvı ve ideal gazlar; izantropik verimler",
+      "altKonular": [
+        "Tds bağıntıları",
+        "Katı ve sıvılarda entropi değişimi",
+        "İdeal gazlarda entropi değişimi",
+        "İdeal gazlarda izantropik bağıntılar",
+        "Türbin, kompresör ve lülelerin izantropik verimleri"
+      ],
+      "ogrenmeHedefleri": [
+        "İdeal gaz entropi değişimini hesaplar",
+        "İzantropik verimle gerçek çıkış halini bulur"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Gaz akışkanlı güç çevrimleri",
+      "altKonular": [
+        "Hava standardı varsayımları",
+        "Otto çevrimi",
+        "Diesel çevrimi",
+        "Brayton çevrimi",
+        "Rejeneratörlü Brayton çevrimi"
+      ],
+      "ogrenmeHedefleri": [
+        "Otto ve Diesel çevrimlerinin verimini hesaplar",
+        "Brayton çevrimini analiz eder"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Buharlı güç ve soğutma çevrimleri, final tekrarı",
+      "altKonular": [
+        "Basit ideal Rankine çevrimi",
+        "Rankine verimini artırma yolları",
+        "Buhar sıkıştırmalı soğutma çevrimi",
+        "Isı pompası uygulamaları",
+        "Dönem tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Rankine çevrimini tablolarla analiz eder",
+        "Soğutma çevriminin COP'unu hesaplar"
+      ]
+    }
+  ]
+}
