@@ -1,0 +1,264 @@
+{
+  "dersler": [
+    "adli-bilisim-muhendisligi-olasilik-ve-istatistik",
+    "agac-isleri-endustri-muhendisligi-olasilik-ve-istatistik",
+    "bilgisayar-olasilik-istatistik",
+    "bilisim-sistemleri-muhendisligi-olasilik-ve-istatistik",
+    "bilisim-sistemleri-muhendisligi-olasilik-ve-istatistik-hesaplari",
+    "biyomedikal-muhendisligi-olasilik-ve-istatistik",
+    "biyomuhendislik-olasilik-ve-istatistik",
+    "cevher-hazirlama-muhendisligi-olasilik-ve-istatistik",
+    "cevre-muhendisligi-olasilik-ve-istatistik",
+    "elektrik-elektronik-olasilik-ve-istatistik",
+    "elektrik-muhendisligi-olasilik-ve-istatistik",
+    "elektronik-muhendisligi-olasilik-ve-istatistik",
+    "elektronik-ve-haberlesme-muhendisligi-olasilik-ve-istatistik",
+    "endustri-olasilik-ve-istatistik-1",
+    "endustriyel-tasarim-muhendisligi-olasilik-ve-istatistik",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-olasilik-ve-istatistik",
+    "gemi-makineleri-isletme-muhendisligi-olasilik-ve-istatistik",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-olasilik-ve-istatistik",
+    "genetik-ve-biyomuhendislik-olasilik-ve-istatistik-1",
+    "harita-muhendisligi-olasilik-ve-istatistik",
+    "iklim-bilimi-ve-meteoroloji-muhendisligi-olasilik-ve-istatistik",
+    "imalat-muhendisligi-olasilik-ve-istatistik",
+    "insaat-olasilik-ve-istatistik-1",
+    "isletme-muhendisligi-olasilik-ve-istatistik",
+    "jeofizik-muhendisligi-olasilik-ve-istatistik",
+    "kimya-muhendisligi-olasilik-ve-istatistik",
+    "kontrol-ve-otomasyon-muhendisligi-olasilik-ve-istatistik",
+    "makine-olasilik-ve-istatistik",
+    "malzeme-bilimi-ve-muhendisligi-muhendisler-icin-olasilik-ve-istatistik",
+    "malzeme-bilimi-ve-muhendisligi-olasilik-ve-istatistik",
+    "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-olasilik-ve-istatistik",
+    "mekatronik-muhendisligi-olasilik-ve-istatistik",
+    "metalurji-ve-malzeme-muhendisligi-olasilik-ve-istatistik",
+    "meteoroloji-muhendisligi-olasilik-ve-istatistik",
+    "nanoteknoloji-muhendisligi-muhendisler-icin-olasilik-ve-istatistik",
+    "nanoteknoloji-muhendisligi-olasilik-ve-istatistik",
+    "otomotiv-muhendisligi-olasilik-ve-istatistik",
+    "petrol-ve-dogalgaz-muhendisligi-olasilik-ve-istatistik",
+    "polimer-malzeme-muhendisligi-olasilik-ve-istatistik",
+    "rayli-sistemler-muhendisligi-olasilik-ve-istatistik",
+    "robotik-ve-otonom-sistemleri-muhendisligi-olasilik-ve-istatistik",
+    "siber-guvenlik-muhendisligi-olasilik-ve-istatistik",
+    "tekstil-muhendisligi-olasilik-ve-istatistik",
+    "yapay-zeka-muhendisligi-muhendisler-icin-olasilik-ve-istatistik",
+    "yapay-zeka-muhendisligi-olasilik-ve-istatistik",
+    "yapay-zeka-ve-veri-muhendisligi-olasilik-ve-istatistik",
+    "yazilim-muhendisligi-olasilik-ve-istatistik"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Veri ve tanımlayıcı istatistik",
+      "altKonular": [
+        "Veri türleri, anakütle ve örneklem",
+        "Frekans tablosu, histogram",
+        "Ortalama, medyan, mod",
+        "Varyans, standart sapma, değişim katsayısı",
+        "Çeyrekler, kutu grafiği, aykırı değer"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir veri setinin merkezi eğilim ve yayılım ölçülerini hesaplar",
+        "Kutu grafiği çizip aykırı değerleri belirler"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Olasılığın temelleri ve sayma",
+      "altKonular": [
+        "Örnek uzay ve olaylar",
+        "Küme işlemleri, Venn şeması",
+        "Olasılık aksiyomları ve temel kurallar",
+        "Çarpma ilkesi, permütasyon, kombinasyon",
+        "Eş olasılıklı örnek uzaylarda olasılık"
+      ],
+      "ogrenmeHedefleri": [
+        "Olayları küme diliyle ifade eder",
+        "Sayma teknikleriyle olasılık hesaplar"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Koşullu olasılık ve Bayes",
+      "altKonular": [
+        "Koşullu olasılık",
+        "Çarpma kuralı ve ağaç diyagramı",
+        "Bağımsız olaylar",
+        "Toplam olasılık teoremi",
+        "Bayes teoremi (tanı testleri, kalite kontrol)"
+      ],
+      "ogrenmeHedefleri": [
+        "Koşullu olasılık ve bağımsızlığı kullanır",
+        "Bayes teoremiyle sonsal olasılık hesaplar"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Kesikli rastgele değişkenler",
+      "altKonular": [
+        "Rastgele değişken kavramı",
+        "Olasılık kütle fonksiyonu",
+        "Birikimli dağılım fonksiyonu",
+        "Beklenen değer ve varyans",
+        "Doğrusal dönüşümler: E(aX+b), Var(aX+b)"
+      ],
+      "ogrenmeHedefleri": [
+        "OKF ve DF'yi kurar",
+        "Beklenen değer ve varyans hesaplar"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Kesikli dağılımlar",
+      "altKonular": [
+        "Bernoulli ve binom dağılımı",
+        "Geometrik dağılım",
+        "Hipergeometrik dağılım",
+        "Poisson dağılımı",
+        "Binomun Poisson yaklaşımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Uygun kesikli dağılımı seçer",
+        "Dağılım olasılıklarını, ortalama ve varyansını hesaplar"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Sürekli rastgele değişkenler",
+      "altKonular": [
+        "Olasılık yoğunluk fonksiyonu",
+        "Dağılım fonksiyonu ve yüzdelikler",
+        "Beklenen değer ve varyans (integral)",
+        "Düzgün dağılım",
+        "Üstel dağılım ve belleksizlik"
+      ],
+      "ogrenmeHedefleri": [
+        "OYF'den olasılık, ortalama ve varyans hesaplar",
+        "Düzgün ve üstel dağılımı uygular"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Normal dağılım",
+      "altKonular": [
+        "Normal dağılımın özellikleri",
+        "Standart normal ve z tablosu",
+        "Standartlaştırma ve yüzdelik bulma",
+        "Normal değişkenlerin doğrusal birleşimi",
+        "Binomun normal yaklaşımı (süreklilik düzeltmesi)"
+      ],
+      "ogrenmeHedefleri": [
+        "z tablosuyla normal olasılıkları hesaplar",
+        "Binomu normal ile yaklaşık hesaplar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Ortak dağılımlar, kovaryans ve korelasyon",
+      "altKonular": [
+        "Ortak olasılık tablosu ve marjinal dağılımlar",
+        "Koşullu dağılım",
+        "Bağımsız rastgele değişkenler",
+        "Kovaryans ve korelasyon katsayısı",
+        "Toplamın beklenen değeri ve varyansı"
+      ],
+      "ogrenmeHedefleri": [
+        "Ortak dağılımdan marjinal ve koşullu dağılım çıkarır",
+        "Kovaryans ve korelasyon hesaplar"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Örnekleme dağılımları ve merkezi limit teoremi",
+      "altKonular": [
+        "Örneklem ortalamasının dağılımı",
+        "Standart hata",
+        "Merkezi limit teoremi",
+        "Örneklem oranının dağılımı",
+        "t, ki-kare ve F dağılımlarına giriş"
+      ],
+      "ogrenmeHedefleri": [
+        "Örneklem ortalaması için olasılık hesaplar",
+        "Merkezi limit teoremini uygular"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Nokta kestirimi",
+      "altKonular": [
+        "Tahmin edici ve tahmin",
+        "Yansızlık, varyans, ortalama kare hata",
+        "Momentler yöntemi",
+        "En çok olabilirlik yöntemi",
+        "Örneklem varyansında n − 1"
+      ],
+      "ogrenmeHedefleri": [
+        "Tahmin edicilerin yansızlığını inceler",
+        "Moment ve en çok olabilirlik tahmini bulur"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Güven aralıkları",
+      "altKonular": [
+        "Güven aralığı kavramı ve yorumu",
+        "σ bilinirken ortalama için z aralığı",
+        "σ bilinmezken t aralığı",
+        "Oran için güven aralığı",
+        "Örneklem büyüklüğü belirleme"
+      ],
+      "ogrenmeHedefleri": [
+        "Ortalama ve oran için güven aralığı kurar ve yorumlar",
+        "Gerekli örneklem büyüklüğünü hesaplar"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Hipotez testleri",
+      "altKonular": [
+        "Sıfır ve alternatif hipotez",
+        "I. ve II. tip hata, anlamlılık düzeyi",
+        "Ortalama için z ve t testi",
+        "Oran için z testi",
+        "p-değeri ve güven aralığıyla ilişki"
+      ],
+      "ogrenmeHedefleri": [
+        "Tek örneklem testlerini kurar ve sonuçlandırır",
+        "p-değerini hesaplar ve yorumlar"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "İki örneklem testleri ve ki-kare testleri",
+      "altKonular": [
+        "İki ortalama farkı (bağımsız örneklemler)",
+        "Eşleştirilmiş t testi",
+        "İki oran farkı",
+        "Ki-kare uyum iyiliği testi",
+        "Ki-kare bağımsızlık testi"
+      ],
+      "ogrenmeHedefleri": [
+        "İki grubu karşılaştıran testleri uygular",
+        "Kategorik veride ki-kare testlerini yapar"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Basit doğrusal regresyon ve final tekrarı",
+      "altKonular": [
+        "Saçılım grafiği ve korelasyon",
+        "En küçük kareler regresyon doğrusu",
+        "Belirlilik katsayısı R²",
+        "Eğim için çıkarım",
+        "Dönem tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Regresyon doğrusunu bulur ve yorumlar",
+        "Dönemin tüm konularını sınav düzeyinde birleştirir"
+      ]
+    }
+  ]
+}
