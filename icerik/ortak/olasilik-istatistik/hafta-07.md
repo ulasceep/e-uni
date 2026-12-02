@@ -4,8 +4,8 @@
 
 ? coktan
 Z ~ N(0, 1) için P(Z < 1,5) yaklaşık kaçtır?
-- 0,8413
 * 0,9332
+- 0,8413
 - 0,9772
 - 0,0668
 - 0,8664
@@ -14,8 +14,8 @@ Z ~ N(0, 1) için P(Z < 1,5) yaklaşık kaçtır?
 ? coktan
 X ~ N(50, 10²) ise P(X < 65) kaçtır?
 - 0,8413
-- 0,0668
 * 0,9332
+- 0,0668
 - 0,9772
 - 0,6827
 > z = 1,5.
@@ -32,19 +32,19 @@ Normal dağılımda gözlemlerin yaklaşık yüzde kaçı μ ± 2σ aralığınd
 ? coktan
 Φ(−z) aşağıdakilerden hangisine eşittir?
 - −Φ(z)
-* 1 − Φ(z)
 - Φ(z) − 1
 - 1/Φ(z)
+* 1 − Φ(z)
 - Φ(z)
 > Simetri.
 
 ? coktan
 X ~ N(μ, σ²) ise Z = (X − μ)/σ'nın dağılımı nedir?
-* N(0, 1)
 - N(μ, 1)
 - N(0, σ²)
 - U(0, 1)
 - N(1, 0)
+* N(0, 1)
 > Standartlaştırma.
 
 ? dy
@@ -86,8 +86,8 @@ Bir paketleme makinesi paketleri N(μ, 5²) gram dolduruyor. Paketlerin yalnızc
 
 ? coktan
 X ~ N(70, 9) ve Y ~ N(80, 16) bağımsız ise X + Y'nin standart sapması kaçtır?
-- 7
 * 5
+- 7
 - 25
 - 150
 - 1
@@ -105,8 +105,8 @@ Aynı X ve Y için Y − X'in varyansı kaçtır?
 ? coktan
 B(100; 0,5) için P(X ≤ 55) normal yaklaşımla (süreklilik düzeltmeli) yaklaşık kaçtır?
 - 0,8413
-* 0,8643
 - 0,8849
+* 0,8643
 - 0,9332
 - 0,7257
 > Φ((55,5 − 50)/5) = Φ(1,1).
@@ -114,19 +114,19 @@ B(100; 0,5) için P(X ≤ 55) normal yaklaşımla (süreklilik düzeltmeli) yakl
 ? coktan
 Normal dağılımda IQR yaklaşık kaç σ'dır?
 - 1
-* 1,35
 - 2
 - 0,67
+* 1,35
 - 1,96
 > Q₃ − Q₁ = 2·0,6745σ.
 
 ? coktan
 B(n, p) için normal yaklaşım hangi koşulda uygundur?
 - n ≥ 5
-* np ≥ 5 ve n(1 − p) ≥ 5
 - p = 0,5
 - n ≤ 30
 - np ≤ 1
+* np ≥ 5 ve n(1 − p) ≥ 5
 > Dağılım yeterince simetrik olmalıdır.
 
 ? dy
@@ -168,8 +168,8 @@ Her biri N(5; 0,2²) kg olan bağımsız 4 paket bir kutuya konuyor. Kutunun top
 
 ? coktan
 X ~ N(μ, σ²) için P(X > μ + 1,645σ) kaçtır?
-- 0,10
 * 0,05
+- 0,10
 - 0,025
 - 0,01
 - 0,95
@@ -197,18 +197,18 @@ B(400; 0,1) için P(30 ≤ X ≤ 50) normal yaklaşımla yaklaşık kaçtır?
 X ~ N(0, σ²) ise E[|X|] nedir?
 - 0
 - σ
-* σ√(2/π)
 - σ²
+* σ√(2/π)
 - σ/2
 > Yarım normal dağılımın ortalaması ≈ 0,798σ.
 
 ? coktan
 X ~ N(10, 4) ise Y = 3 − 2X'in dağılımı nedir?
 - N(−17, 8)
-* N(−17, 16)
 - N(17, 16)
 - N(−17, −8)
 - N(23, 16)
+* N(−17, 16)
 > E = 3 − 20, Var = 4·4.
 
 ? dy

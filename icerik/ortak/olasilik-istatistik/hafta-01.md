@@ -4,8 +4,8 @@
 
 ? coktan
 11, 12, 14, 15, 15, 15, 18, 18, 20, 22 verisinin aritmetik ortalaması kaçtır?
-- 15
 * 16
+- 15
 - 15,5
 - 17
 - 18
@@ -14,8 +14,8 @@
 ? coktan
 3, 5, 7, 8, 12, 13, 14, 18, 21 verisinin medyanı kaçtır?
 - 8
-- 11,22
 * 12
+- 11,22
 - 13
 - 10
 > n = 9 tek, 5. değer.
@@ -23,8 +23,8 @@
 ? coktan
 2, 4, 4, 4, 5, 5, 7, 9 verisinin modu kaçtır?
 - 2
-* 4
 - 4,5
+* 4
 - 5
 - 9
 > 4 üç kez tekrar eder.
@@ -32,19 +32,19 @@
 ? coktan
 Aşağıdakilerden hangisi aykırı değerlere en az duyarlı merkezi eğilim ölçüsüdür?
 - Aritmetik ortalama
-* Medyan
 - Açıklık
 - Varyans
+* Medyan
 - Standart sapma
 > Medyan yalnızca sıraya bakar.
 
 ? coktan
 "Bir fabrikadaki arıza türü (elektrik, mekanik, yazılım)" hangi tür değişkendir?
-* Nitel (kategorik)
 - Nicel kesikli
 - Nicel sürekli
 - Oransal
 - Aralıklı sürekli
+* Nitel (kategorik)
 > Sayısal değil, sınıflardır.
 
 ? dy
@@ -86,8 +86,8 @@ x: 0, 1, 2, 3, 4 değerlerinin frekansları sırasıyla 4, 6, 5, 3, 2'dir (her b
 
 ? coktan
 Sağa çarpık (uzun sağ kuyruklu) bir dağılımda genellikle hangi sıralama görülür?
-- Ortalama < medyan < mod
 * Mod < medyan < ortalama
+- Ortalama < medyan < mod
 - Medyan < mod < ortalama
 - Hepsi eşit
 - Ortalama < mod < medyan
@@ -96,8 +96,8 @@ Sağa çarpık (uzun sağ kuyruklu) bir dağılımda genellikle hangi sıralama 
 ? coktan
 Q₁ = 62 ve Q₃ = 75 olan bir veride 1,5·IQR kuralına göre üst aykırı değer sınırı nedir?
 - 88
-- 90
 * 94,5
+- 90
 - 97,5
 - 81,5
 > 75 + 1,5·13.
@@ -114,19 +114,19 @@ Ortalaması 14, varyansı 10 olan bir veriye y = 3x + 5 dönüşümü uygulanır
 ? coktan
 Hangi ölçü verinin birimiyle aynı birime sahiptir?
 - Varyans
-* Standart sapma
 - Değişim katsayısı
 - Göreli frekans
+* Standart sapma
 - Varyansın karesi
 > s = √s².
 
 ? coktan
 Gruplanmış veride 0–10: 5, 10–20: 12, 20–30: 18, 30–40: 10, 40–50: 5 frekanslarıyla ortalama yaklaşık kaçtır?
 - 22
-* 24,6
 - 25
 - 26,4
 - 30
+* 24,6
 > Σmᵢfᵢ/n = 1230/50.
 
 ? dy
@@ -168,9 +168,9 @@ A makinesinin ürettiği millerin çapları ortalama 20 mm, s = 0,4 mm; B makine
 
 ? coktan
 Bir veride her değer 2 ile çarpılıp 3 çıkarılırsa IQR nasıl değişir?
+* 2 katına çıkar
 - Değişmez
 - 3 azalır
-* 2 katına çıkar
 - 4 katına çıkar
 - 2 katına çıkıp 3 azalır
 > Konum ölçüleri dönüşür, fark ölçülerinde sabit sadeleşir.
@@ -196,19 +196,19 @@ n = 5 gözlemin ortalaması 10'dur. Değerlerden biri 14 yerine yanlışlıkla 2
 ? coktan
 Bir veri setinin standart sapması 0 ise aşağıdakilerden hangisi kesinlikle doğrudur?
 - Ortalama 0'dır
-* Tüm değerler birbirine eşittir
 - Medyan 0'dır
 - n = 1'dir
+* Tüm değerler birbirine eşittir
 - Varyans tanımsızdır
 > Tüm sapma kareleri 0 olmalıdır.
 
 ? coktan
 Ortalama 50, standart sapma 5 olan çan biçimli bir dağılımda gözlemlerin yaklaşık %95'i hangi aralıktadır?
 - 45–55
-* 40–60
 - 35–65
 - 48–52
 - 30–70
+* 40–60
 > Ampirik kural: x̄ ± 2s.
 
 ? dy

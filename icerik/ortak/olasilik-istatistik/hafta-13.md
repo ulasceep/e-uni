@@ -4,8 +4,8 @@
 
 ? coktan
 Aynı 10 öğrencinin bir kurstan önce ve sonra aldığı puanları karşılaştırmak için hangi test uygundur?
-- Bağımsız iki örneklem t testi
 * Eşleştirilmiş t testi
+- Bağımsız iki örneklem t testi
 - Ki-kare bağımsızlık testi
 - Tek oran z testi
 - Varyans testi
@@ -33,8 +33,8 @@ Ki-kare uyum iyiliği testinde 6 kategori varsa (parametre tahmini yok) serbestl
 Bağımsızlık testinde satır toplamı 50, sütun toplamı 70, genel toplam 100 olan hücrenin beklenen frekansı kaçtır?
 - 50
 - 70
-* 35
 - 3500
+* 35
 - 15
 > 50·70/100.
 
@@ -42,9 +42,9 @@ Bağımsızlık testinde satır toplamı 50, sütun toplamı 70, genel toplam 10
 İki oran testinde H₀ altında standart hata hesaplanırken hangi oran kullanılır?
 - p̂₁
 - p̂₂
-* Birleştirilmiş oran p̄
 - 0,5
 - p̂₁ − p̂₂
+* Birleştirilmiş oran p̄
 > H₀: p₁ = p₂ = p.
 
 ? dy
@@ -86,8 +86,8 @@ Bağımsız iki örneklem ile eşleştirilmiş örneklem tasarımlarını karş�
 
 ? coktan
 İki bağımsız örneklem t testinde (eşit varyans) n₁ = 8 ve n₂ = 10 ise serbestlik derecesi kaçtır?
-- 18
 * 16
+- 18
 - 17
 - 9
 - 7
@@ -114,19 +114,19 @@ Gözlenen 80, 80, 40 ve beklenen 100, 60, 40 frekansları için ki-kare istatist
 ? coktan
 Birleştirilmiş varyans s_p² hangi varsayıma dayanır?
 - Örneklemler eşleştirilmiştir
-* İki anakütle varyansı eşittir
 - Örneklem büyüklükleri eşittir
 - Ortalamalar eşittir
+* İki anakütle varyansı eşittir
 - Veriler kategoriktir
 > σ₁² = σ₂².
 
 ? coktan
 Ki-kare istatistiği hangi durumda 0 olur?
 - Tüm gözlenen frekanslar 0 ise
-* Tüm gözlenen frekanslar beklenenlere eşitse
 - s.d. 0 ise
 - n çok büyükse
 - H₀ yanlışsa
+* Tüm gözlenen frekanslar beklenenlere eşitse
 > Σ(O − E)²/E = 0.
 
 ? dy
@@ -191,19 +191,19 @@ Poisson uyumu için ki-kare testinde 5 kategori varsa ve λ veriden tahmin edild
 ? coktan
 Varyansları çok farklı olan iki bağımsız örneklemde ortalama karşılaştırması için hangisi uygundur?
 - Birleştirilmiş t testi
-* Welch t testi
 - Eşleştirilmiş t testi
 - Ki-kare uyum testi
+* Welch t testi
 - z testi (n küçükken)
 > Eşit varyans varsayımı gerektirmez.
 
 ? coktan
 Bir ki-kare testinde bazı beklenen frekanslar 5'in altındaysa ne yapılabilir?
 - Test olduğu gibi uygulanır
-* Komşu kategoriler birleştirilir
 - Gözlenen frekanslar 5'e yükseltilir
 - s.d. artırılır
 - α büyütülür
+* Komşu kategoriler birleştirilir
 > Beklenen frekansları yükseltmek için.
 
 ? dy

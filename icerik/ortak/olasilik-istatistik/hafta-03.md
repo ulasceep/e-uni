@@ -4,9 +4,9 @@
 
 ? coktan
 P(A ∩ B) = 0,12 ve P(B) = 0,4 ise P(A | B) kaçtır?
+* 0,30
 - 0,048
 - 0,12
-* 0,30
 - 0,52
 - 0,40
 > 0,12 / 0,4.
@@ -14,8 +14,8 @@ P(A ∩ B) = 0,12 ve P(B) = 0,4 ise P(A | B) kaçtır?
 ? coktan
 A ve B bağımsız, P(A) = 0,4, P(B) = 0,5 ise P(A ∩ B) kaçtır?
 - 0,9
-- 0,1
 * 0,2
+- 0,1
 - 0,45
 - 0
 > Bağımsızlıkta çarpım.
@@ -31,10 +31,10 @@ Her biri 0,9 olasılıkla bağımsız çalışan 3 bileşen seri bağlanırsa si
 
 ? coktan
 Aynı 3 bileşen paralel bağlanırsa sistemin çalışma olasılığı nedir?
-* 0,999
 - 0,729
 - 0,9
 - 0,97
+* 0,999
 - 0,99
 > 1 − 0,1³.
 
@@ -42,9 +42,9 @@ Aynı 3 bileşen paralel bağlanırsa sistemin çalışma olasılığı nedir?
 İki zar atılıyor ve toplamın 8 olduğu biliniyor. En az bir zarın 6 olma olasılığı nedir?
 - 1/6
 - 11/36
-* 2/5
 - 1/3
 - 1/2
+* 2/5
 > (2, 6) ve (6, 2), 5 sonuç içinde.
 
 ? dy
@@ -86,8 +86,8 @@ Bağımsız üç atıcının hedefi vurma olasılıkları 0,5; 0,6; 0,7'dir. Her
 
 ? coktan
 P(A) = 0,5, P(B | A) = 0,4, P(B | Aᶜ) = 0,2 ise P(B) kaçtır?
-- 0,6
 * 0,3
+- 0,6
 - 0,2
 - 0,4
 - 0,1
@@ -96,8 +96,8 @@ P(A) = 0,5, P(B | A) = 0,4, P(B | Aᶜ) = 0,2 ise P(B) kaçtır?
 ? coktan
 Yukarıdaki verilerle P(A | B) kaçtır?
 - 0,4
-- 0,5
 * 2/3
+- 0,5
 - 1/3
 - 0,2
 > 0,2 / 0,3.
@@ -106,27 +106,27 @@ Yukarıdaki verilerle P(A | B) kaçtır?
 E-postaların %40'ı spam; "kazan" kelimesi spamlerin %30'unda, normal e-postaların %2'sinde geçiyor. Kelimeyi içeren e-postanın spam olma olasılığı nedir?
 - 0,30
 - 0,40
-- 0,75
 * 10/11
+- 0,75
 - 0,98
 > 0,12 / 0,132.
 
 ? coktan
 Bir sistemde bir bileşen (0,9) ile ardından iki paralel bileşen (her biri 0,9) seri bağlıdır. Sistem güvenilirliği nedir?
 - 0,729
-* 0,891
 - 0,99
 - 0,81
+* 0,891
 - 0,999
 > 0,9·(1 − 0,1²).
 
 ? coktan
 A ve B bağımsız, P(A) = 0,4, P(B) = 0,5 ise P(A ∪ B) kaçtır?
 - 0,9
-* 0,7
 - 0,2
 - 0,8
 - 0,6
+* 0,7
 > 0,4 + 0,5 − 0,2.
 
 ? dy
@@ -163,8 +163,8 @@ Bir üründe kusur oranı %5'tir. Bir kontrolör kusurlu ürünlerin %90'ını y
 
 ? coktan
 İki para atılıyor: A = "ilk tura", B = "ikinci tura", C = "ikisi aynı". Hangisi doğrudur?
-- A, B, C karşılıklı bağımsızdır
 * İkişer ikişer bağımsızdır ama üçü birlikte bağımsız değildir
+- A, B, C karşılıklı bağımsızdır
 - A ile C bağımlıdır
 - Hiçbir çift bağımsız değildir
 - A ile B bağımlıdır
@@ -172,8 +172,8 @@ Bir üründe kusur oranı %5'tir. Bir kontrolör kusurlu ürünlerin %90'ını y
 
 ? coktan
 İki zar: A = "ilk zar 6", B = "toplam 7". Hangisi doğrudur?
-* A ve B bağımsızdır
 - A ve B ayrıktır
+* A ve B bağımsızdır
 - P(A | B) = 1/36
 - P(B | A) = 0
 - P(A ∩ B) = 1/6
@@ -182,8 +182,8 @@ Bir üründe kusur oranı %5'tir. Bir kontrolör kusurlu ürünlerin %90'ını y
 ? coktan
 Üç kart var: iki yüzü kırmızı, iki yüzü siyah, bir yüzü kırmızı bir yüzü siyah. Rastgele kart çekiliyor, üst yüz kırmızı. Alt yüzün kırmızı olma olasılığı nedir?
 - 1/2
-* 2/3
 - 1/3
+* 2/3
 - 3/4
 - 1/4
 > 3 kırmızı yüzden 2'si kırmızı-kırmızı kartta.
@@ -192,18 +192,18 @@ Bir üründe kusur oranı %5'tir. Bir kontrolör kusurlu ürünlerin %90'ını y
 Tanı testinde yaygınlık %1, duyarlılık 0,95, yanlış pozitif oranı 0,10. İki bağımsız test de pozitifse hasta olma olasılığı yaklaşık kaçtır?
 - 0,09
 - 0,19
-* 0,48
 - 0,90
+* 0,48
 - 0,95
 > 0,01·0,95² / (0,01·0,95² + 0,99·0,01).
 
 ? coktan
 P(A | B) = P(A) ise aşağıdakilerden hangisi kesinlikle doğrudur?
 - A ⊂ B
-* P(B | A) = P(B) (P(A) > 0 iken)
 - A ve B ayrıktır
 - P(A) = P(B)
 - P(A ∪ B) = 1
+* P(B | A) = P(B) (P(A) > 0 iken)
 > Bağımsızlık simetriktir.
 
 ? dy

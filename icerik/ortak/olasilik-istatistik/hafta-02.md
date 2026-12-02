@@ -4,8 +4,8 @@
 
 ? coktan
 İki zar atılıyor. Toplamın 7 olma olasılığı nedir?
-- 1/12
 * 1/6
+- 1/12
 - 7/36
 - 5/36
 - 1/4
@@ -32,19 +32,19 @@
 ? coktan
 P(A) = 0,35 ise P(Aᶜ) kaçtır?
 - 0,35
-* 0,65
 - 0,70
 - 1,35
+* 0,65
 - 0
 > Tümleyen kuralı.
 
 ? coktan
 6 kişi yuvarlak bir masaya kaç farklı biçimde oturabilir (dönmeler aynı sayılır)?
 - 720
-* 120
 - 60
 - 36
 - 6
+* 120
 > (n − 1)!.
 
 ? dy
@@ -86,8 +86,8 @@ Bir kart destesinden (52 kart) bir kart çekiliyor. Kartın kupa veya papaz olma
 
 ? coktan
 Bir kutuda 12 parçanın 3'ü kusurlu. Rastgele 4 parça seçildiğinde hiç kusurlu olmaması olasılığı nedir?
-- 9/12
 * 14/55
+- 9/12
 - 41/55
 - 28/55
 - 1/4
@@ -96,8 +96,8 @@ Bir kutuda 12 parçanın 3'ü kusurlu. Rastgele 4 parça seçildiğinde hiç kus
 ? coktan
 4 zar atışında en az bir 6 gelme olasılığı yaklaşık kaçtır?
 - 0,33
-- 0,48
 * 0,52
+- 0,48
 - 0,67
 - 0,75
 > 1 − (5/6)⁴ ≈ 0,518.
@@ -105,8 +105,8 @@ Bir kutuda 12 parçanın 3'ü kusurlu. Rastgele 4 parça seçildiğinde hiç kus
 ? coktan
 1'den 100'e kadar olan sayılardan kaç tanesi 2, 3 veya 5'e bölünür?
 - 70
-* 74
 - 76
+* 74
 - 80
 - 68
 > 50 + 33 + 20 − 16 − 10 − 6 + 3.
@@ -114,19 +114,19 @@ Bir kutuda 12 parçanın 3'ü kusurlu. Rastgele 4 parça seçildiğinde hiç kus
 ? coktan
 8 uzunluğunda ve tam olarak 3 tane 1 içeren kaç ikili (0-1) dizi vardır?
 - 24
-* 56
 - 336
 - 256
+* 56
 - 40
 > 1'lerin yerleri seçilir: C(8, 3).
 
 ? coktan
 Üç zar atıldığında toplamın 10 olma olasılığı nedir?
 - 1/6
-* 1/8
 - 1/9
 - 5/36
 - 1/12
+* 1/8
 > 27 uygun sonuç / 216.
 
 ? dy
@@ -168,8 +168,8 @@ Bir rafa 4 farklı matematik ve 3 farklı fizik kitabı diziliyor. (a) Kaç fark
 
 ? coktan
 52 kartlık desteden 5 kart çekildiğinde tam olarak 2 as gelme olasılığı yaklaşık kaçtır?
-- 0,004
 * 0,040
+- 0,004
 - 0,10
 - 0,20
 - 0,40
@@ -177,8 +177,8 @@ Bir rafa 4 farklı matematik ve 3 farklı fizik kitabı diziliyor. (a) Kaç fark
 
 ? coktan
 P(A) = 0,5, P(B) = 0,4 ise P(A ∩ B)'nin alabileceği en küçük değer nedir?
-* 0
 - 0,1
+* 0
 - 0,2
 - 0,4
 - 0,9
@@ -197,8 +197,8 @@ P(A) = 0,7, P(B) = 0,6 ise P(A ∩ B) en az kaçtır?
 n kişilik bir gruptan en az 2 kişilik kaç alt komisyon kurulabilir?
 - 2ⁿ
 - 2ⁿ − 1
-* 2ⁿ − n − 1
 - n!
+* 2ⁿ − n − 1
 - C(n, 2)
 > Tüm alt kümelerden boş ve tek elemanlılar çıkar.
 
@@ -206,9 +206,9 @@ n kişilik bir gruptan en az 2 kişilik kaç alt komisyon kurulabilir?
 10 kişiden 5 kişilik komisyonda (6 erkek, 4 kadın) en az 2 kadın bulunma olasılığı nedir?
 - 1/2
 - 2/3
-* 31/42
 - 5/6
 - 11/42
+* 31/42
 > (60 + 120 + 6)/252 = 186/252.
 
 ? dy

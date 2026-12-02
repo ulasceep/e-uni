@@ -4,8 +4,8 @@
 
 ? coktan
 E[θ̂] = θ ise θ̂ için ne söylenir?
-- Tutarlıdır
 * Yansızdır
+- Tutarlıdır
 - Etkindir
 - En çok olabilirlik tahmin edicisidir
 - Yeterlidir
@@ -23,8 +23,8 @@ E[θ̂] = θ ise θ̂ için ne söylenir?
 ? coktan
 Poisson(λ) için λ'nın en çok olabilirlik tahmin edicisi nedir?
 - 1/x̄
-* x̄
 - s²
+* x̄
 - max xᵢ
 - x̄²
 > dℓ/dλ = 0 ⇒ λ̂ = x̄.
@@ -32,9 +32,9 @@ Poisson(λ) için λ'nın en çok olabilirlik tahmin edicisi nedir?
 ? coktan
 Üstel(λ) için λ'nın EÇO tahmin edicisi nedir?
 - x̄
-* 1/x̄
 - ln x̄
 - s
+* 1/x̄
 - n x̄
 > ℓ = n ln λ − λΣxᵢ.
 
@@ -42,9 +42,9 @@ Poisson(λ) için λ'nın en çok olabilirlik tahmin edicisi nedir?
 Ortalama kare hata OKH(θ̂) neye eşittir?
 - Var(θ̂)
 - Yan²
-* Var(θ̂) + Yan²
 - Var(θ̂) − Yan²
 - √Var(θ̂)
+* Var(θ̂) + Yan²
 > Ayrışım formülü.
 
 ? dy
@@ -86,8 +86,8 @@ X₁, …, Xₙ bağımsız, ortalaması μ ve varyansı σ². T₁ = X̄ ve T�
 
 ? coktan
 U(0, θ) için θ'nın en çok olabilirlik tahmin edicisi nedir?
-- 2x̄
 * max xᵢ
+- 2x̄
 - min xᵢ
 - x̄
 - max xᵢ − min xᵢ
@@ -105,8 +105,8 @@ Normal dağılımda σ²'nin EÇO tahmin edicisi nedir?
 ? coktan
 σ̂² = Σ(xᵢ − x̄)²/n için E[σ̂²] nedir?
 - σ²
-* (n − 1)σ²/n
 - nσ²/(n − 1)
+* (n − 1)σ²/n
 - σ²/n
 - σ
 > ((n − 1)/n)S².
@@ -114,19 +114,19 @@ Normal dağılımda σ²'nin EÇO tahmin edicisi nedir?
 ? coktan
 Geometrik(p) (ilk başarıya kadar deneme sayısı) verisi 3, 1, 4, 2, 5 için p'nin EÇO tahmini nedir?
 - 3
-* 1/3
 - 0,2
 - 0,5
+* 1/3
 - 15
 > p̂ = 1/x̄.
 
 ? coktan
 Var(T) = 0 olan bir tahmin edici için OKH neye eşittir?
 - 0
-* Yan²
 - Var(θ)
 - 1
 - θ²
+* Yan²
 > OKH = Var + Yan².
 
 ? dy
@@ -168,8 +168,8 @@ Bir tahmin edicinin OKH'sinin Var + Yan² olduğunu ispatlayınız. T = nX̄/(n 
 
 ? coktan
 θ̂ = max xᵢ (U(0, θ), n gözlem) için E[θ̂] nedir?
-- θ
 * nθ/(n + 1)
+- θ
 - θ/2
 - (n + 1)θ/n
 - θ/n
@@ -187,8 +187,8 @@ EÇO'nun değişmezlik özelliğine göre üstel modelde medyan ömür ln 2/λ'n
 ? coktan
 n → ∞ iken Var(θ̂) → 0 ve Yan → 0 olan tahmin ediciye ne denir?
 - Yansız
-* Tutarlı
 - Yeterli
+* Tutarlı
 - Etkin
 - Sağlam
 > OKH → 0 ⇒ tutarlılık.
@@ -196,19 +196,19 @@ n → ∞ iken Var(θ̂) → 0 ve Yan → 0 olan tahmin ediciye ne denir?
 ? coktan
 U(0, θ) için 2X̄'nin varyansı nedir?
 - θ²/12
-* θ²/(3n)
 - θ²/n
 - 4θ²/n
+* θ²/(3n)
 - θ²/(n + 2)
 > 4·θ²/(12n).
 
 ? coktan
 Poisson verisi için λ̂ = x̄'nin varyansı nedir?
 - λ
-* λ/n
 - λ²/n
 - 1/(nλ)
 - √(λ/n)
+* λ/n
 > Var(X)/n = λ/n.
 
 ? dy

@@ -13,8 +13,8 @@ I. tip hata nedir?
 
 ? coktan
 p-değeri 0,03 ve α = 0,05 ise karar nedir?
-* H₀ reddedilir
 - H₀ reddedilmez
+* H₀ reddedilir
 - H₁ reddedilir
 - Karar verilemez
 - α küçültülmelidir
@@ -23,8 +23,8 @@ p-değeri 0,03 ve α = 0,05 ise karar nedir?
 ? coktan
 α = 0,05 düzeyinde iki taraflı z testinde kritik değerler nedir?
 - ±1,645
-* ±1,96
 - ±2,326
+* ±1,96
 - ±2,576
 - ±1,282
 > Her kuyrukta 0,025.
@@ -32,9 +32,9 @@ p-değeri 0,03 ve α = 0,05 ise karar nedir?
 ? coktan
 "Yeni yöntem ortalama süreyi azaltır" iddiası için doğru hipotezler hangisidir (eski ortalama 30)?
 - H₀: μ < 30, H₁: μ = 30
-* H₀: μ = 30, H₁: μ < 30
 - H₀: μ = 30, H₁: μ ≠ 30
 - H₀: μ > 30, H₁: μ ≤ 30
+* H₀: μ = 30, H₁: μ < 30
 - H₀: μ = 30, H₁: μ > 30
 > İddia alternatif hipotezdir.
 
@@ -42,9 +42,9 @@ p-değeri 0,03 ve α = 0,05 ise karar nedir?
 Testin gücü neye eşittir?
 - α
 - β
-* 1 − β
 - 1 − α
 - p-değeri
+* 1 − β
 > H₁ doğruyken H₀'ı reddetme olasılığı.
 
 ? dy
@@ -86,9 +86,9 @@ p-değerinin tanımını yazınız. Bir testte z = 2,2 (iki taraflı) bulunduğu
 
 ? coktan
 n = 16, s = 4,8, x̄ = 52,3, H₀: μ = 50 için t istatistiği yaklaşık kaçtır?
+* 1,92
 - 0,48
 - 1,20
-* 1,92
 - 2,30
 - 7,67
 > 2,3/1,2.
@@ -114,19 +114,19 @@ Bir para 100 kez atılıyor ve 61 tura geliyor. İki taraflı oran testinin z is
 ? coktan
 n sabitken α = 0,05'ten α = 0,01'e geçilirse testin gücü nasıl değişir?
 - Artar
-* Azalır
 - Değişmez
 - 1 olur
+* Azalır
 - α'ya eşit olur
 > Red bölgesi daralır.
 
 ? coktan
 α = 0,05 iki taraflı testte H₀: μ = μ₀ reddedildiyse, μ için %95 güven aralığı hakkında ne söylenir?
 - μ₀'ı içerir
-* μ₀'ı içermez
 - 0'ı içerir
 - Genişliği sıfırdır
 - x̄'yi içermez
+* μ₀'ı içermez
 > Test–aralık ikiliği.
 
 ? dy
@@ -163,9 +163,9 @@ Normal anakütlede varyansın 16'dan büyük olduğu iddia ediliyor. n = 10, s²
 
 ? coktan
 z testi için tek taraflı, α = 0,05, güç 0,90, σ = 5, saptanacak fark δ = 2 ise gerekli n yaklaşık kaçtır?
+* 54
 - 27
 - 43
-* 54
 - 68
 - 100
 > ((1,645 + 1,282)·5/2)² ≈ 53,5.
@@ -191,9 +191,9 @@ Aynı veriyle iki taraflı test p = 0,08 verdiyse, aynı yöndeki tek taraflı t
 ? coktan
 Çok büyük bir örneklemde (n = 1 000 000) çok küçük bir fark bile anlamlı çıkabilir. Bu durumda dikkat edilmesi gereken nedir?
 - p-değeri her zaman yanlıştır
-* İstatistiksel anlamlılık pratik önem anlamına gelmez
 - α büyütülmelidir
 - t testi kullanılmalıdır
+* İstatistiksel anlamlılık pratik önem anlamına gelmez
 - Test geçersizdir
 > Etki büyüklüğü ayrıca değerlendirilmelidir.
 
@@ -201,9 +201,9 @@ Aynı veriyle iki taraflı test p = 0,08 verdiyse, aynı yöndeki tek taraflı t
 z testinde gerçek fark δ = 5, σ = 10, n = 25, α = 0,05 iki taraflı ise güç yaklaşık kaçtır?
 - 0,05
 - 0,50
-* 0,71
 - 0,90
 - 0,98
+* 0,71
 > 1 − Φ((3,92 − 5)/2) + Φ((−3,92 − 5)/2).
 
 ? dy

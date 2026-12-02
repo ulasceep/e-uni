@@ -4,8 +4,8 @@
 
 ? coktan
 f(x) = kx², 0 ≤ x ≤ 3 bir OYF ise k kaçtır?
-- 1/3
 * 1/9
+- 1/3
 - 1/27
 - 3
 - 1/18
@@ -14,8 +14,8 @@ f(x) = kx², 0 ≤ x ≤ 3 bir OYF ise k kaçtır?
 ? coktan
 Sürekli bir X için P(X = 2) kaçtır?
 - f(2)
-- F(2)
 * 0
+- F(2)
 - 1
 - Belirlenemez
 > Tek noktanın alanı sıfırdır.
@@ -23,8 +23,8 @@ Sürekli bir X için P(X = 2) kaçtır?
 ? coktan
 X ~ U(2, 10) ise E[X] kaçtır?
 - 4
-* 6
 - 8
+* 6
 - 5
 - 12
 > (a + b)/2.
@@ -33,18 +33,18 @@ X ~ U(2, 10) ise E[X] kaçtır?
 X ~ U(2, 10) ise Var(X) kaçtır?
 - 8
 - 64
-* 16/3
 - 4
+* 16/3
 - 2/3
 > (b − a)²/12 = 64/12.
 
 ? coktan
 Ortalaması 1000 saat olan üstel dağılımlı ömür için λ kaçtır?
-* 0,001
 - 1000
 - 0,01
 - 0,5
 - ln 2/1000
+* 0,001
 > E = 1/λ.
 
 ? dy
@@ -81,8 +81,8 @@ Bir dağılım fonksiyonu F(x) = 0 (x < 0); x³/27 (0 ≤ x ≤ 3); 1 (x > 3) ol
 
 ? coktan
 f(x) = 2x, 0 ≤ x ≤ 1 için E[X] kaçtır?
-- 1/2
 * 2/3
+- 1/2
 - 3/4
 - 1
 - 1/3
@@ -100,18 +100,18 @@ f(x) = 2x, 0 ≤ x ≤ 1 için E[X] kaçtır?
 ? coktan
 Saatte ortalama 5 müşterinin geldiği (Poisson) bir dükkânda iki müşteri arasındaki sürenin 15 dakikadan uzun olma olasılığı yaklaşık kaçtır?
 - 0,05
-* 0,29
 - 0,25
+* 0,29
 - 0,71
 - 0,37
 > e^(−5·0,25).
 
 ? coktan
 f(x) = c(2 − x), 0 ≤ x ≤ 2 ise c kaçtır?
-* 1/2
 - 1
 - 2
 - 1/4
+* 1/2
 - 3/2
 > Üçgenin alanı 2c = 1.
 
@@ -119,9 +119,9 @@ f(x) = c(2 − x), 0 ≤ x ≤ 2 ise c kaçtır?
 Ortalaması 2 olan üstel dağılımın 90. yüzdeliği yaklaşık kaçtır?
 - 1,39
 - 2,20
-* 4,61
 - 9,00
 - 0,21
+* 4,61
 > −2 ln 0,1.
 
 ? dy
@@ -163,8 +163,8 @@ Saatte ortalama 5 müşteri Poisson sürecine göre geliyor. (a) Ardışık iki 
 
 ? coktan
 f(x) = 3/x⁴, x ≥ 1 için E[X] kaçtır?
-- 1
 * 3/2
+- 1
 - 2
 - 3
 - Sonsuz
@@ -191,9 +191,9 @@ Ortalaması 100'er saat olan iki bağımsız üstel bileşen seri bağlıysa sis
 ? coktan
 F(x) = 1 − 1/x², x ≥ 1 ise medyan nedir?
 - 1
-* √2
 - 2
 - 1,5
+* √2
 - 4
 > 1/m² = 1/2.
 
@@ -201,9 +201,9 @@ F(x) = 1 − 1/x², x ≥ 1 ise medyan nedir?
 Üstel dağılımda σ/μ (değişim katsayısı) kaçtır?
 - 0
 - 1/2
-* 1
 - 2
 - λ
+* 1
 > σ = μ = 1/λ.
 
 ? dy

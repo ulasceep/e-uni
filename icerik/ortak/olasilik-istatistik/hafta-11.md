@@ -4,8 +4,8 @@
 
 ? coktan
 %95 güven düzeyi için z kritik değeri kaçtır?
-- 1,645
 * 1,96
+- 1,645
 - 2,326
 - 2,576
 - 1,282
@@ -23,8 +23,8 @@ Diğer her şey sabitken güven düzeyi %95'ten %99'a çıkarılırsa aralık na
 ? coktan
 Hata payını yarıya indirmek için örneklem büyüklüğü kaç katına çıkarılmalıdır?
 - 2
-* 4
 - √2
+* 4
 - 8
 - 1/2
 > E ∝ 1/√n.
@@ -32,19 +32,19 @@ Hata payını yarıya indirmek için örneklem büyüklüğü kaç katına çık
 ? coktan
 σ bilinmiyor ve anakütle normalse ortalama için güven aralığında hangi dağılım kullanılır?
 - Standart normal
-* t (n − 1 s.d.)
 - Ki-kare
 - F
+* t (n − 1 s.d.)
 - Poisson
 > s ile tahmin edilen σ.
 
 ? coktan
 x̄ = 72, σ = 8, n = 64 için %95 güven aralığı nedir?
 - (64; 80)
-* (70,04; 73,96)
 - (71; 73)
 - (69,42; 74,58)
 - (70,36; 73,64)
+* (70,04; 73,96)
 > 72 ± 1,96·1.
 
 ? dy
@@ -86,9 +86,9 @@ Bir seçim anketinde hata payının %95 güvenle en fazla ±3 puan olması isten
 
 ? coktan
 n = 16 için t₀,₀₂₅ kritik değeri kaçtır?
+* 2,131
 - 1,96
 - 2,120
-* 2,131
 - 2,145
 - 1,753
 > s.d. = 15.
@@ -96,8 +96,8 @@ n = 16 için t₀,₀₂₅ kritik değeri kaçtır?
 ? coktan
 Oran için örneklem büyüklüğü hesabında p bilinmiyorsa hangi değer kullanılır?
 - 0
-- 0,1
 * 0,5
+- 0,1
 - 1
 - p̂ = 0
 > En büyük p(1 − p).
@@ -105,8 +105,8 @@ Oran için örneklem büyüklüğü hesabında p bilinmiyorsa hangi değer kulla
 ? coktan
 n = 10, s² = 16 için σ² için %95 güven aralığı yaklaşık nedir? (χ²₀,₀₂₅;₉ = 19,023, χ²₀,₉₇₅;₉ = 2,700)
 - (12; 20)
-* (7,57; 53,33)
 - (8,4; 59,3)
+* (7,57; 53,33)
 - (1,6; 30)
 - (9,5; 22,5)
 > 144/19,023 ve 144/2,700.
@@ -114,19 +114,19 @@ n = 10, s² = 16 için σ² için %95 güven aralığı yaklaşık nedir? (χ²�
 ? coktan
 σ bilinirken x̄ = 250, σ = 12, n = 36 için %90 güven aralığının hata payı kaçtır?
 - 1,96
-* 3,29
 - 3,92
 - 4,94
+* 3,29
 - 2
 > 1,645·2.
 
 ? coktan
 Diğer her şey sabitken s küçülürse t güven aralığı nasıl değişir?
-* Daralır
 - Genişler
 - Değişmez
 - Merkezi kayar
 - t değeri değişir
+* Daralır
 > E = t·s/√n.
 
 ? dy
@@ -163,8 +163,8 @@ Bir ilacın tablet ağırlıkları için 5 ölçüm: 4,2; 3,9; 4,5; 4,1; 4,3 mg.
 
 ? coktan
 x̄ ± 1,96σ/√n aralığının %95 güven düzeyine sahip olması için hangi varsayım gereklidir?
-- Anakütlenin düzgün olması
 * Anakütlenin normal olması ya da n'nin yeterince büyük olması
+- Anakütlenin düzgün olması
 - n < 30 olması
 - σ'nın bilinmemesi
 - Verilerin pozitif olması
@@ -182,8 +182,8 @@ n = 16, x̄ = 52,3, s = 4,8 için μ'nün %95 alt güven sınırı yaklaşık ka
 ? coktan
 Güven düzeyi sabitken aralığın genişliği n = 100'den n = 400'e çıkınca kaç katına iner?
 - 1/4
-* 1/2
 - 1/√2
+* 1/2
 - 1/16
 - Değişmez
 > √4 = 2.
@@ -191,19 +191,19 @@ Güven düzeyi sabitken aralığın genişliği n = 100'den n = 400'e çıkınca
 ? coktan
 Oran güven aralığında p̂ = 0 veya 1 çıkarsa standart formül neden sorunludur?
 - Kritik değer tanımsızdır
-* SH sıfır çıkar ve aralık tek noktaya iner
 - p̂ negatif olur
 - n sonsuz olmalıdır
+* SH sıfır çıkar ve aralık tek noktaya iner
 - Aralık 1'i aşar
 > √(p̂(1 − p̂)/n) = 0.
 
 ? coktan
 Aynı veriyle kurulan %95 güven aralığı (a, b) ise iki taraflı α = 0,05 testinde H₀: μ = μ₀ ne zaman reddedilir?
-* μ₀ aralığın dışındaysa
 - μ₀ aralığın içindeyse
 - μ₀ = x̄ ise
 - Aralık 0'ı içeriyorsa
 - Her zaman
+* μ₀ aralığın dışındaysa
 > Aralık ile test ikiliği.
 
 ? dy

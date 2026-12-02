@@ -4,17 +4,17 @@
 
 ? coktan
 σ = 10 olan bir anakütleden n = 25'lik örneklem alınıyor. X̄'nin standart hatası kaçtır?
+* 2
 - 10
 - 0,4
-* 2
 - 4
 - 25
 > σ/√n.
 
 ? coktan
 E[X̄] neye eşittir?
-* μ
 - μ/n
+* μ
 - σ/√n
 - nμ
 - 0
@@ -23,8 +23,8 @@ E[X̄] neye eşittir?
 ? coktan
 Standart hatayı yarıya indirmek için örneklem büyüklüğü kaç katına çıkarılmalıdır?
 - 2
-* 4
 - √2
+* 4
 - 8
 - 1/2
 > SH ∝ 1/√n.
@@ -32,19 +32,19 @@ Standart hatayı yarıya indirmek için örneklem büyüklüğü kaç katına ç
 ? coktan
 Merkezi limit teoremine göre büyük n için X̄'nin dağılımı yaklaşık olarak nedir?
 - Anakütleyle aynı
-* Normal
 - Düzgün
 - Üstel
+* Normal
 - Poisson
 > Anakütlenin şeklinden bağımsız olarak.
 
 ? coktan
 p = 0,4 ve n = 100 için p̂'nin standart hatası yaklaşık kaçtır?
 - 0,024
-* 0,049
 - 0,4
 - 0,0024
 - 0,24
+* 0,049
 > √(0,24/100).
 
 ? dy
@@ -86,9 +86,9 @@ X̄'nin beklenen değerinin μ, varyansının σ²/n olduğunu (bağımsız göz
 
 ? coktan
 16 kişi, μ = 75 kg, σ = 12 kg. Toplam ağırlığın standart sapması kaçtır?
+* 48
 - 12
 - 3
-* 48
 - 192
 - 75
 > σ√n.
@@ -96,9 +96,9 @@ X̄'nin beklenen değerinin μ, varyansının σ²/n olduğunu (bağımsız göz
 ? coktan
 σ = 12 ve 0,95 olasılıkla |X̄ − μ| < 2 isteniyorsa en küçük n kaçtır?
 - 36
+* 139
 - 100
 - 138
-* 139
 - 144
 > (1,96·12/2)² = 138,3, yukarı yuvarla.
 
@@ -114,19 +114,19 @@ Serbestlik derecesi 9 olan t dağılımında t₀,₀₂₅ değeri kaçtır?
 ? coktan
 t dağılımı ile standart normal karşılaştırıldığında hangisi doğrudur?
 - t'nin kuyrukları daha incedir
-* t'nin kuyrukları daha kalındır
 - t sağa çarpıktır
 - t'nin ortalaması 1'dir
+* t'nin kuyrukları daha kalındır
 - Serbestlik derecesi arttıkça t normalden uzaklaşır
 > S'nin belirsizliği kuyrukları kalınlaştırır.
 
 ? coktan
 Normal anakütleden n = 10 için (n − 1)S²/σ² hangi dağılıma uyar?
 - t(9)
-* χ²(9)
 - N(0, 1)
 - F(9, 1)
 - χ²(10)
+* χ²(9)
 > Ki-kare, n − 1 serbestlik derecesi.
 
 ? dy
@@ -163,8 +163,8 @@ Bir ölçüm sürecinde σ = 12 biliniyor. Ortalamayı ±2 birim hassasiyetle %9
 
 ? coktan
 U(0, 1)'den bağımsız 48 sayının toplamı için P(toplam > 26) yaklaşık kaçtır?
-- 0,0228
 * 0,1587
+- 0,0228
 - 0,3085
 - 0,5
 - 0,0668
@@ -191,19 +191,19 @@ Anakütle normal, σ bilinmiyor ve n = 10 ise (X̄ − μ)/(S/√10) hangi dağ�
 ? coktan
 Anakütle büyüklüğü N = 500, n = 100 iken (iade etmeden) SH'ye uygulanan sonlu anakütle düzeltme çarpanı yaklaşık kaçtır?
 - 0,80
-* 0,895
 - 0,95
 - 1
+* 0,895
 - 0,64
 > √((N − n)/(N − 1)) = √(400/499).
 
 ? coktan
 Var(S²) için normal anakütlede hangisi doğrudur? (E[S²] = σ²)
 - S² yanlıdır
-* S² yansızdır
 - E[S] = σ'dır
 - Var(S²) = 0
 - S² ~ N(σ², 1)
+* S² yansızdır
 > E[S] genelde σ'dan küçüktür ama E[S²] = σ².
 
 ? dy

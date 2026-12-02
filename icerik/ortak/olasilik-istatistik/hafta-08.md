@@ -4,9 +4,9 @@
 
 ? coktan
 Ortak tabloda P(X = 0, Y = 0) = 0,1, P(X = 0, Y = 1) = 0,2 ise P(X = 0) kaçtır?
+* 0,3
 - 0,1
 - 0,2
-* 0,3
 - 0,02
 - 0,15
 > Marjinal: satır toplamı.
@@ -23,8 +23,8 @@ Cov(X, Y) aşağıdakilerden hangisine eşittir?
 ? coktan
 Korelasyon katsayısı ρ hangi aralıkta değer alır?
 - [0, 1]
-* [−1, 1]
 - (−∞, ∞)
+* [−1, 1]
 - [0, ∞)
 - [−1, 0]
 > Cauchy–Schwarz eşitsizliği.
@@ -33,8 +33,8 @@ Korelasyon katsayısı ρ hangi aralıkta değer alır?
 X ve Y bağımsız, Var(X) = 4, Var(Y) = 9 ise Var(X − Y) kaçtır?
 - −5
 - 5
-* 13
 - 36
+* 13
 - 1
 > Bağımsızlıkta varyanslar toplanır.
 
@@ -42,9 +42,9 @@ X ve Y bağımsız, Var(X) = 4, Var(Y) = 9 ise Var(X − Y) kaçtır?
 Cov(X, Y) = 3 ise Cov(2X, −Y) kaçtır?
 - 3
 - 6
-* −6
 - −3
 - 12
+* −6
 > Cov(aX, cY) = ac Cov(X, Y).
 
 ? dy
@@ -86,9 +86,9 @@ Kovaryans ve korelasyonun farkını açıklayınız. Bir veri setinde uzunluk cm
 
 ? coktan
 f(x, y) = kxy, 0 ≤ x, y ≤ 1 bir ortak yoğunluk ise k kaçtır?
+* 4
 - 1
 - 2
-* 4
 - 1/4
 - 8
 > ∬xy = 1/4.
@@ -104,9 +104,9 @@ f(x, y) = 2, 0 < y < x < 1 için f_X(x) nedir?
 
 ? coktan
 X ∈ {−1, 0, 1} eş olasılıklı ve Y = X² ise Cov(X, Y) kaçtır?
-* 0
 - 1/3
 - 2/3
+* 0
 - 1
 - −1/3
 > E[X³] = 0, E[X] = 0; ama X ve Y bağımlıdır.
@@ -115,18 +115,18 @@ X ∈ {−1, 0, 1} eş olasılıklı ve Y = X² ise Cov(X, Y) kaçtır?
 Y = −3X + 5 ise ρ(X, Y) kaçtır?
 - −3
 - 3
-* −1
 - 1
+* −1
 - 0
 > Negatif eğimli tam doğrusal ilişki.
 
 ? coktan
 f(x, y) = x + y, 0 ≤ x, y ≤ 1 için P(X + Y < 1) kaçtır?
 - 1/2
-* 1/3
 - 1/4
 - 2/3
 - 1/6
+* 1/3
 > ∫₀¹∫₀^(1−x) (x + y) dy dx.
 
 ? dy
@@ -178,8 +178,8 @@ Var(X) = Var(Y) = σ² ve ρ = −1 ise Var(X + Y) kaçtır?
 ? coktan
 X₁, …, Xₙ bağımsız ve her birinin varyansı σ² ise X̄'nin varyansı nedir?
 - σ²
-- nσ²
 * σ²/n
+- nσ²
 - σ/√n
 - σ²/n²
 > Var(ΣXᵢ/n) = nσ²/n².
@@ -187,8 +187,8 @@ X₁, …, Xₙ bağımsız ve her birinin varyansı σ² ise X̄'nin varyansı 
 ? coktan
 X ve Y bağımsız ise E[XY] için hangisi doğrudur?
 - E[X] + E[Y]
-* E[X]E[Y]
 - 0
+* E[X]E[Y]
 - E[X]/E[Y]
 - E[X²]E[Y²]
 > Bağımsızlığın sonucu.
@@ -206,9 +206,9 @@ X ve Y bağımsız ise E[XY] için hangisi doğrudur?
 Bir zar iki kez atılıyor; X₁ ilk zar, S = X₁ + X₂. ρ(X₁, S) kaçtır?
 - 0
 - 1/2
-* 1/√2
 - 1
 - 35/12
+* 1/√2
 > Cov = Var(X₁), σ_S = √2·σ.
 
 ? dy

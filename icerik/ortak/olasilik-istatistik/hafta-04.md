@@ -4,8 +4,8 @@
 
 ? coktan
 p(x) = cx, x = 1, 2, 3, 4 bir OKF ise c kaçtır?
-- 1/4
 * 1/10
+- 1/4
 - 1/24
 - 1/5
 - 1/16
@@ -14,8 +14,8 @@ p(x) = cx, x = 1, 2, 3, 4 bir OKF ise c kaçtır?
 ? coktan
 Üç para atışında X = tura sayısı ise P(X = 2) kaçtır?
 - 1/8
-- 1/4
 * 3/8
+- 1/4
 - 1/2
 - 2/3
 > C(3, 2)/8.
@@ -23,8 +23,8 @@ p(x) = cx, x = 1, 2, 3, 4 bir OKF ise c kaçtır?
 ? coktan
 E[X] = 4 ise E[3X − 2] kaçtır?
 - 12
-* 10
 - 14
+* 10
 - 4
 - 6
 > Doğrusallık.
@@ -41,10 +41,10 @@ Var(X) = 5 ise Var(−2X + 7) kaçtır?
 ? coktan
 Bir hilesiz zar için E[X] kaçtır?
 - 3
-* 3,5
 - 4
 - 21/5
 - 6
+* 3,5
 > (1 + … + 6)/6.
 
 ? dy
@@ -86,8 +86,8 @@ Bir DF şöyle veriliyor: F(x) = 0 (x < 0); 0,2 (0 ≤ x < 1); 0,5 (1 ≤ x < 2)
 
 ? coktan
 p(x) = c(x² + 1), x = 0, 1, 2, 3 bir OKF ise c kaçtır?
-- 1/14
 * 1/18
+- 1/14
 - 1/15
 - 1/10
 - 1/20
@@ -105,8 +105,8 @@ p(x) = c(x² + 1), x = 0, 1, 2, 3 bir OKF ise c kaçtır?
 ? coktan
 İki zarın büyüğü M için P(M = 4) kaçtır?
 - 1/6
-* 7/36
 - 4/36
+* 7/36
 - 9/36
 - 1/4
 > (2·4 − 1)/36.
@@ -114,19 +114,19 @@ p(x) = c(x² + 1), x = 0, 1, 2, 3 bir OKF ise c kaçtır?
 ? coktan
 Bir sigorta poliçesi 0,002 olasılıkla 50 000 TL, 0,01 olasılıkla 10 000 TL ödüyor, aksi hâlde ödeme yok. Beklenen ödeme kaç TL'dir?
 - 100
-* 200
 - 600
 - 60 000
+* 200
 - 120
 > 100 + 100.
 
 ? coktan
 E[X] = 2 ve E[X²] = 7 ise σ kaçtır?
 - 5
-* √3
 - 3
 - √7
 - 1
+* √3
 > Var = 7 − 4 = 3.
 
 ? dy
@@ -163,9 +163,9 @@ Bir kişinin 4 anahtarından yalnızca biri kapıyı açıyor. Anahtarları rast
 
 ? coktan
 X ∈ {1, …, n} üzerinde düzgün ise Var(X) nedir?
+* (n² − 1)/12
 - (n + 1)/2
 - n²/12
-* (n² − 1)/12
 - (n − 1)/2
 - n/12
 > n = 6 için 35/12.
@@ -182,8 +182,8 @@ Bir para tura gelene kadar ama en fazla 3 kez atılıyor; X = atış sayısı. E
 ? coktan
 E[(X − c)²]'yi en küçük yapan c değeri nedir?
 - Medyan
-* E[X]
 - Mod
+* E[X]
 - 0
 - √Var(X)
 > E[(X − c)²] = Var(X) + (E[X] − c)².
@@ -191,19 +191,19 @@ E[(X − c)²]'yi en küçük yapan c değeri nedir?
 ? coktan
 p(x) = c(x² + 1), x = 0, 1, 2, 3 için E[X] kaçtır?
 - 2
-* 7/3
 - 3/2
 - 5/2
+* 7/3
 - 14/9
 > (0 + 2 + 10 + 30)/18.
 
 ? coktan
 E[X] = 3 ve Var(X) = 2 ise E[X²] kaçtır?
 - 5
-* 11
 - 9
 - 7
 - 13
+* 11
 > Var + (E)².
 
 ? dy

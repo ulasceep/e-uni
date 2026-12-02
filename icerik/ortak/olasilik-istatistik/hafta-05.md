@@ -4,9 +4,9 @@
 
 ? coktan
 X ~ B(10; 0,2) ise E[X] kaçtır?
+* 2
 - 0,2
 - 1,6
-* 2
 - 5
 - 8
 > np.
@@ -23,8 +23,8 @@ X ~ B(10; 0,2) ise Var(X) kaçtır?
 ? coktan
 X ~ Poisson(4) ise Var(X) kaçtır?
 - 2
-* 4
 - 16
+* 4
 - 1/4
 - 8
 > Poisson'da E = Var = λ.
@@ -33,18 +33,18 @@ X ~ Poisson(4) ise Var(X) kaçtır?
 Başarı olasılığı 0,2 olan bağımsız denemelerde ilk başarıya kadar beklenen deneme sayısı kaçtır?
 - 2
 - 4
-* 5
 - 8
+* 5
 - 20
 > Geometrik: 1/p.
 
 ? coktan
 Bir saatte ortalama 2 çağrı gelen bir hatta 30 dakikadaki çağrı sayısı için λ kaçtır?
 - 0,5
-* 1
 - 2
 - 4
 - 30
+* 1
 > λ aralık uzunluğuyla orantılıdır.
 
 ? dy
@@ -86,9 +86,9 @@ Petrol arama kuyularında her sondajın başarı olasılığı 0,1 ve sondajlar 
 
 ? coktan
 X ~ Poisson(3) ise P(X = 2) yaklaşık kaçtır?
+* 0,224
 - 0,050
 - 0,149
-* 0,224
 - 0,423
 - 0,577
 > e⁻³·9/2.
@@ -114,19 +114,19 @@ Geometrik dağılımda p = 0,2 ise P(X > 4) kaçtır?
 ? coktan
 N = 20 parçanın 5'i kusurlu; iade etmeden 4 parça seçiliyor. Beklenen kusurlu sayısı kaçtır?
 - 0,5
-* 1
 - 1,25
 - 2
+* 1
 - 4
 > nK/N.
 
 ? coktan
 5 şıklı 10 soruluk testte tüm soruları rastgele işaretleyen bir öğrencinin doğru sayısının dağılımı nedir?
 - Poisson(2)
-* B(10; 0,2)
 - Geometrik(0,2)
 - Hipergeometrik(10, 5, 2)
 - B(5; 0,1)
+* B(10; 0,2)
 > Bağımsız, sabit p = 1/5 denemeler.
 
 ? dy
@@ -168,10 +168,10 @@ Bir kalite kontrol planında 20 parçalık örneklemde en çok 1 kusurlu varsa p
 
 ? coktan
 Bir partide kusur oranı %5 ise, en az bir kusurlu görme olasılığının en az 0,9 olması için kaç parça incelenmelidir (bağımsız)?
+* 45
 - 20
 - 30
 - 44
-* 45
 - 90
 > 1 − 0,95ⁿ ≥ 0,9 ⇒ n ≥ ln 0,1/ln 0,95 ≈ 44,9.
 
@@ -187,8 +187,8 @@ X ~ B(8; 0,3) için en olası (mod) değer hangisidir?
 ? coktan
 X ve Y bağımsız, X ~ Poisson(2), Y ~ Poisson(3) ise X + Y'nin dağılımı nedir?
 - Poisson(6)
-* Poisson(5)
 - Poisson(2,5)
+* Poisson(5)
 - B(5; 0,5)
 - Poisson(√13)
 > Bağımsız Poisson'lar toplanır.
@@ -197,18 +197,18 @@ X ve Y bağımsız, X ~ Poisson(2), Y ~ Poisson(3) ise X + Y'nin dağılımı ne
 N = 1000 parçanın 50'si kusurlu; 10 parça iade etmeden seçiliyor. Hiç kusurlu olmama olasılığı için binom yaklaşımı ne verir?
 - 0,05
 - 0,40
-* 0,60
 - 0,95
+* 0,60
 - 0,90
 > 0,95¹⁰ ≈ 0,599 (hipergeometrik ≈ 0,597).
 
 ? coktan
 Geometrik dağılımda (p) bir deney 3 kez başarısız olmuşsa, ilk başarı için en az 2 deneme daha gerekmesi olasılığı nedir?
 - p²
-* 1 − p
 - (1 − p)³
 - (1 − p)⁵
 - p(1 − p)
+* 1 − p
 > Belleksizlik: P(X > 1) = 1 − p.
 
 ? dy
