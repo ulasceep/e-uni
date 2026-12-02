@@ -4,8 +4,8 @@
 
 ? coktan
 Rank–sıfırlık teoremi m × n bir A için neyi söyler?
-- rank A + dim N(A) = m
 * rank A + dim N(A) = n
+- rank A + dim N(A) = m
 - rank A = dim N(A)
 - rank A · dim N(A) = n
 - rank A − dim N(A) = n
@@ -23,8 +23,8 @@ A 5 × 7 ve rank A = 4 ise dim N(A) kaçtır?
 ? coktan
 Ax = b'nin çözümü olması için gerek ve yeter koşul nedir?
 - b ∈ N(A)
-* b ∈ C(A)
 - b ∈ R(A)
+* b ∈ C(A)
 - b = 0
 - A kare
 > Ax, sütunların lineer birleşimidir.
@@ -32,19 +32,19 @@ Ax = b'nin çözümü olması için gerek ve yeter koşul nedir?
 ? coktan
 [1 2; 2 4; 3 6] matrisinin rankı kaçtır?
 - 0
-* 1
 - 2
 - 3
+* 1
 - 6
 > Tüm satırlar (1, 2)'nin katı.
 
 ? coktan
 İSBB'den sütun uzayının tabanı nasıl alınır?
 - İSBB'nin öncü sütunları
-* Öncü sütunlara karşılık gelen orijinal A sütunları
 - İSBB'nin sıfır olmayan satırları
 - A'nın tüm sütunları
 - Serbest değişkenlerin sütunları
+* Öncü sütunlara karşılık gelen orijinal A sütunları
 > Satır işlemleri sütun uzayını değiştirir, bağıntıları korur.
 
 ? dy
@@ -86,8 +86,8 @@ Satır işlemlerinin bir matrisin satır uzayını değiştirmediğini, sütun u
 
 ? coktan
 C = [1 2 1; 2 k 3; 3 6 k] matrisinin rankı hangi k değerlerinde 2'dir?
-- k = 0 ve k = 1
 * k = 3 ve k = 4
+- k = 0 ve k = 1
 - k = −3 ve k = −4
 - Yalnızca k = 4
 - Hiçbir k için
@@ -105,8 +105,8 @@ A 4 × 4 ve Ax = 0'ın aşikâr olmayan çözümü varsa rank A için ne söylen
 ? coktan
 rank A = rank Aᵀ eşitliği neyi ifade eder?
 - A simetriktir
-* Satır uzayı ve sütun uzayı aynı boyuttadır
 - A karedir
+* Satır uzayı ve sütun uzayı aynı boyuttadır
 - A tersinirdir
 - N(A) = N(Aᵀ)
 > Satır rankı = sütun rankı.
@@ -114,19 +114,19 @@ rank A = rank Aᵀ eşitliği neyi ifade eder?
 ? coktan
 A 3 × 5 bir matrisin rankı en fazla kaçtır?
 - 5
-* 3
 - 15
 - 2
+* 3
 - 8
 > rank ≤ min(m, n).
 
 ? coktan
 Ax = b'nin özel çözümü x_p ise genel çözüm kümesi nedir?
 - C(A)
-* x_p + N(A)
 - R(A)
 - N(Aᵀ)
 - {x_p}
+* x_p + N(A)
 > Çözüm kümesi sıfır uzayının kaydırılmışıdır.
 
 ? dy
@@ -163,8 +163,8 @@ A m × n ise rank(AᵀA) = rank A olduğunu N(AᵀA) = N(A) eşitliğini göster
 
 ? coktan
 A m × n, rank A = r ise sol sıfır uzayı N(Aᵀ)'nın boyutu nedir?
-- n − r
 * m − r
+- n − r
 - r
 - m + n − r
 - n
@@ -182,8 +182,8 @@ rank(AB) için hangisi her zaman doğrudur?
 ? coktan
 A 3 × 3 ve A² = 0 ise rank A en fazla kaçtır?
 - 0
-* 1
 - 2
+* 1
 - 3
 - Belirlenemez
 > C(A) ⊆ N(A) ⇒ r ≤ 3 − r.
@@ -191,19 +191,19 @@ A 3 × 3 ve A² = 0 ise rank A en fazla kaçtır?
 ? coktan
 uvᵀ (u, v sıfırdan farklı) dış çarpım matrisinin rankı kaçtır?
 - 0
-* 1
 - 2
 - n
+* 1
 - min(m, n)
 > Tüm sütunlar u'nun katı.
 
 ? coktan
 A ve B aynı boyutlu ise rank(A + B) için hangisi doğrudur?
 - rank(A + B) = rank A + rank B
-* rank(A + B) ≤ rank A + rank B
 - rank(A + B) ≥ rank A + rank B
 - rank(A + B) = max(rank A, rank B)
 - rank(A + B) = 0
+* rank(A + B) ≤ rank A + rank B
 > C(A + B) ⊆ C(A) + C(B).
 
 ? dy

@@ -4,8 +4,8 @@
 
 ? coktan
 Ek (adjoint) matris nasıl tanımlanır?
-- Kofaktör matrisinin kendisi
 * Kofaktör matrisinin devriği
+- Kofaktör matrisinin kendisi
 - Minör matrisinin devriği
 - A'nın devriği
 - A⁻¹'in devriği
@@ -23,8 +23,8 @@ A · adj(A) neye eşittir?
 ? coktan
 Cramer kuralında x₂ nasıl bulunur?
 - det A / det A₂
-* det A₂ / det A (A₂: 2. sütunu b ile değiştirilmiş A)
 - det A₂ · det A
+* det A₂ / det A (A₂: 2. sütunu b ile değiştirilmiş A)
 - A₂'nin 2. satırının toplamı
 - (A⁻¹)₂₂ · b₂
 > xᵢ = det Aᵢ / det A.
@@ -32,19 +32,19 @@ Cramer kuralında x₂ nasıl bulunur?
 ? coktan
 adj [2 1; 1 3] matrisi nedir?
 - [2 −1; −1 3]
-* [3 −1; −1 2]
 - [3 1; 1 2]
 - [−3 1; 1 −2]
+* [3 −1; −1 2]
 - [2 1; 1 3]
 > Köşegeni değiştir, diğerlerinin işaretini değiştir.
 
 ? coktan
 Homojen Ax = 0 sisteminin (A kare) aşikâr olmayan çözümü olması için gerek ve yeter koşul nedir?
 - det A = 1
-* det A = 0
 - det A ≠ 0
 - A simetrik
 - A köşegen
+* det A = 0
 > det ≠ 0 ise tek çözüm x = 0'dır.
 
 ? dy
@@ -81,8 +81,8 @@ Köşeleri (2, 1), (5, 3) ve (1, 6) olan üçgenin alanını determinant formül
 
 ? coktan
 det A = 3 olan 3 × 3 A için det(adj A) kaçtır?
-- 3
 * 9
+- 3
 - 27
 - 1/3
 - 1
@@ -100,8 +100,8 @@ x + y = 2, 2x + 3y = 5 sisteminde Cramer kuralıyla y kaçtır?
 ? coktan
 Köşeleri O(0, 0, 0), (1, 0, 0), (0, 2, 0), (1, 1, 3) olan dört yüzlünün hacmi nedir?
 - 6
-* 1
 - 3
+* 1
 - 2
 - 1/2
 > (1/6)|det| = 6/6.
@@ -109,19 +109,19 @@ Köşeleri O(0, 0, 0), (1, 0, 0), (0, 2, 0), (1, 1, 3) olan dört yüzlünün ha
 ? coktan
 (1, 1), (3, 5), (5, k) noktalarının doğrusal olması için k kaç olmalıdır?
 - 7
-* 9
 - 10
 - 11
+* 9
 - 8
 > Eğim 2: k = 5 + 2·2.
 
 ? coktan
 a x + y = 1, x + a y = 1 sisteminin tek çözümü olmaması için a ne olmalıdır?
 - a = 0
-* a = 1 veya a = −1
 - Yalnızca a = 1
 - a = 2
 - Her a için tek çözüm vardır
+* a = 1 veya a = −1
 > det = a² − 1 = 0.
 
 ? dy
@@ -163,8 +163,8 @@ Köşeleri O(0, 0, 0), A(1, 0, 0), B(0, 2, 0) ve C(1, 1, 3) olan dört yüzlün�
 
 ? coktan
 A 3 × 3 tersinir ise adj(adj A) neye eşittir?
-- A
 * (det A) · A
+- A
 - (det A)² · A
 - A⁻¹
 - adj A
@@ -182,8 +182,8 @@ Tam sayılı bir A matrisinin tersinin de tam sayılı olması için yeterli ko�
 ? coktan
 det [1 1 1; 2 3 a; 4 9 a²] = 0 olması için a hangi değerleri alır?
 - 0 ve 1
-* 2 ve 3
 - −2 ve −3
+* 2 ve 3
 - 1 ve 4
 - Yalnızca 3
 > Vandermonde: (3 − 2)(a − 2)(a − 3).
@@ -191,9 +191,9 @@ det [1 1 1; 2 3 a; 4 9 a²] = 0 olması için a hangi değerleri alır?
 ? coktan
 Cramer kuralıyla n × n bir sistemi çözmek için kaç determinant hesaplanır?
 - n
-* n + 1
 - 2n
 - n²
+* n + 1
 - 1
 > det A ve n tane det Aᵢ.
 
@@ -201,9 +201,9 @@ Cramer kuralıyla n × n bir sistemi çözmek için kaç determinant hesaplanır
 x + y + z = 3, 2x + 2y + 2z = 6, 3x + 3y + 3z = 9 sisteminin çözüm kümesinin boyutu (serbest parametre sayısı) kaçtır?
 - 0
 - 1
-* 2
 - 3
 - Çözüm yok
+* 2
 > Tek bağımsız denklem; iki serbest değişken.
 
 ? dy

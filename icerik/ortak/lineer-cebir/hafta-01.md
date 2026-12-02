@@ -4,9 +4,9 @@
 
 ? coktan
 Aşağıdaki denklemlerden hangisi lineerdir?
+* 3x − 2y + √5 z = 7
 - xy + z = 4
 - x² − y = 1
-* 3x − 2y + √5 z = 7
 - sin x + y = 0
 - √x + y = 2
 > Katsayıların irrasyonel olması sorun değildir; bilinmeyenler birinci kuvvettendir.
@@ -14,8 +14,8 @@ Aşağıdaki denklemlerden hangisi lineerdir?
 ? coktan
 Bir lineer denklem sisteminin çözüm sayısı aşağıdakilerden hangisi olamaz?
 - Hiç çözüm yok
-- Tek çözüm
 * Tam iki çözüm
+- Tek çözüm
 - Sonsuz çözüm
 - Homojen sistemde en az bir çözüm
 > İki çözüm varsa aralarındaki doğrunun her noktası da çözümdür ⇒ sonsuz.
@@ -24,8 +24,8 @@ Bir lineer denklem sisteminin çözüm sayısı aşağıdakilerden hangisi olama
 Aşağıdakilerden hangisi elementer satır işlemi değildir?
 - İki satırın yerini değiştirmek
 - Bir satırı 5 ile çarpmak
-- Bir satıra başka bir satırın 3 katını eklemek
 * Bir satırı 0 ile çarpmak
+- Bir satıra başka bir satırın 3 katını eklemek
 - Bir satırı −1/2 ile çarpmak
 > Sıfırla çarpmak bilgiyi yok eder; çözüm kümesini değiştirebilir.
 
@@ -33,8 +33,8 @@ Aşağıdakilerden hangisi elementer satır işlemi değildir?
 Genişletilmiş matrisin satır basamak biçiminde [0 0 0 | 5] satırı varsa sistem için ne söylenir?
 - Tek çözüm vardır
 - Sonsuz çözüm vardır
-* Çözüm yoktur
 - Homojendir
+* Çözüm yoktur
 - z = 5'tir
 > 0 = 5 çelişkisi.
 
@@ -42,9 +42,9 @@ Genişletilmiş matrisin satır basamak biçiminde [0 0 0 | 5] satırı varsa si
 Homojen bir sistem (Ax = 0) için hangisi her zaman doğrudur?
 - Çözümü yoktur
 - Tek çözümü vardır
-* En az bir çözümü (x = 0) vardır
 - Sonsuz çözümü vardır
 - Katsayı matrisi karedir
+* En az bir çözümü (x = 0) vardır
 > Aşikâr çözüm her zaman sağlar.
 
 ? dy
@@ -86,9 +86,9 @@ Kimyasal denklemi lineer sistem kurarak denkleştiriniz: a C₃H₈ + b O₂ →
 
 ? coktan
 x + 2y = 3 ve 2x + ay = b sisteminin sonsuz çözümü olması için (a, b) ne olmalıdır?
+* (4, 6)
 - (2, 3)
 - (4, 3)
-* (4, 6)
 - (2, 6)
 - (6, 4)
 > İkinci denklem birincinin 2 katı olmalı.
@@ -105,8 +105,8 @@ x + y + z = 0, x − y + 2z = 0, 2x + 3z = 0 homojen sistemi için hangisi doğr
 ? coktan
 3 denklem ve 5 bilinmeyenli homojen bir sistem için ne kesindir?
 - Tek çözüm
-* Sonsuz çözüm
 - Çözümsüz
+* Sonsuz çözüm
 - Katsayı matrisi tersinir
 - Yalnızca aşikâr çözüm
 > En fazla 3 öncü; en az 2 serbest değişken.
@@ -114,19 +114,19 @@ x + y + z = 0, x − y + 2z = 0, 2x + 3z = 0 homojen sistemi için hangisi doğr
 ? coktan
 y = ax² + bx + c parabolü (1, 2), (2, 3), (3, 6) noktalarından geçiyorsa a + b + c kaçtır?
 - 1
-* 2
 - 3
 - 6
+* 2
 - 0
 > (1, 2) noktası doğrudan a + b + c = 2 verir.
 
 ? coktan
 Genişletilmiş matrisin İSBB'si [1 0 −2 | 3; 0 1 4 | −1; 0 0 0 | 0] ise çözüm kümesi nedir?
 - (3, −1, 0) tek çözüm
-* (3 + 2t, −1 − 4t, t)
 - (3 − 2t, −1 + 4t, t)
 - Çözüm yok
 - (−2, 4, 1)
+* (3 + 2t, −1 − 4t, t)
 > x − 2z = 3, y + 4z = −1.
 
 ? dy
@@ -168,8 +168,8 @@ x₁ + 2x₂ − x₃ + x₄ = 0, 2x₁ + 4x₂ − x₃ + 3x₄ = 0 homojen sis
 
 ? coktan
 Ax = b sisteminin bir özel çözümü x_p ve Ax = 0'ın genel çözümü x_h ise Ax = b'nin genel çözümü nedir?
-- x_p · x_h
 * x_p + x_h
+- x_p · x_h
 - x_p − 2x_h
 - Yalnızca x_p
 - x_h
@@ -187,8 +187,8 @@ x − y + 2z = 3, 2x + y − z = 1, 3x + z = c sisteminin çözümü olması iç
 ? coktan
 Bir sistemin genişletilmiş matrisi 4 × 6 boyutundadır ve katsayı kısmında 3 öncü vardır. Sistem tutarlıysa kaç serbest değişken vardır?
 - 1
-* 2
 - 3
+* 2
 - 0
 - 6
 > 5 bilinmeyen − 3 öncü = 2.
@@ -197,18 +197,18 @@ Bir sistemin genişletilmiş matrisi 4 × 6 boyutundadır ve katsayı kısmında
 x + y + kz = 1, x + ky + z = 1, kx + y + z = 1 sistemi k = −2 için nasıldır?
 - Tek çözümlü
 - Sonsuz çözümlü
-* Çözümsüz
 - Homojen
+* Çözümsüz
 - x = y = z = 1 çözümdür
 > Toplam: (k + 2)(x + y + z) = 3 ⇒ 0 = 3.
 
 ? coktan
 İki farklı düzlemin oluşturduğu 2 denklem 3 bilinmeyenli sistemin çözüm sayısı ne olabilir?
 - Yalnızca tek çözüm
-* Sonsuz veya hiç
 - Tam iki
 - Yalnızca hiç
 - Yalnızca tek veya hiç
+* Sonsuz veya hiç
 > Kesişen düzlemler bir doğru (sonsuz), paralel düzlemler kesişmez.
 
 ? dy

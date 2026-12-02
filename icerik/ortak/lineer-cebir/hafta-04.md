@@ -4,8 +4,8 @@
 
 ? coktan
 det [3 1; 4 2] kaçtır?
-- 10
 * 2
+- 10
 - −2
 - 14
 - 5
@@ -23,8 +23,8 @@ det [3 1; 4 2] kaçtır?
 ? coktan
 Bir satıra başka bir satırın 5 katı eklenirse determinant nasıl değişir?
 - 5 ile çarpılır
-* Değişmez
 - İşaret değiştirir
+* Değişmez
 - 5 eklenir
 - 1/5 ile çarpılır
 > Bu işlem determinantı korur.
@@ -32,19 +32,19 @@ Bir satıra başka bir satırın 5 katı eklenirse determinant nasıl değişir?
 ? coktan
 Alt üçgen [2 0 0 0; 5 −1 0 0; 3 7 4 0; 1 2 9 3] matrisinin determinantı kaçtır?
 - 8
-* −24
 - 24
 - 0
+* −24
 - 41
 > Köşegen çarpımı: 2·(−1)·4·3.
 
 ? coktan
 3 × 3 kofaktör açılımında (2, 3) konumundaki kofaktörün işareti nedir?
 - +
-* −
 - Her zaman pozitif
 - Elemanın işaretiyle aynı
 - Belirsiz
+* −
 > (−1)²⁺³ = −1.
 
 ? dy
@@ -86,8 +86,8 @@ Bir matrisin iki satırı orantılıysa determinantının sıfır olduğunu sat�
 
 ? coktan
 det A = 3 ve det B = −2 olan 3 × 3 matrisler için det(AB⁻¹) kaçtır?
-- −6
 * −3/2
+- −6
 - 3/2
 - 1
 - 6
@@ -105,8 +105,8 @@ det [x 1 1; 1 x 1; 1 1 x] = 0 denkleminin kökleri nelerdir?
 ? coktan
 det [1 1 1; 2 3 5; 4 9 25] kaçtır?
 - 30
-* 6
 - −6
+* 6
 - 0
 - 12
 > Vandermonde: (3 − 2)(5 − 2)(5 − 3).
@@ -114,9 +114,9 @@ det [1 1 1; 2 3 5; 4 9 25] kaçtır?
 ? coktan
 Köşeleri (1, 1), (4, 2), (2, 5) olan üçgenin alanı nedir?
 - 11
-* 5,5
 - 7
 - 13
+* 5,5
 - 6,5
 > (1/2)|det [3 1; 1 4]| = 11/2.
 
@@ -124,9 +124,9 @@ Köşeleri (1, 1), (4, 2), (2, 5) olan üçgenin alanı nedir?
 Aşağıdakilerden hangisi genel olarak yanlıştır?
 - det(AB) = det(BA)
 - det(Aᵀ) = det A
-* det(A + B) = det A + det B
 - det(A⁻¹) = 1/det A
 - det(A²) = (det A)²
+* det(A + B) = det A + det B
 > Determinant toplamayı korumaz: det(I + I) = 2ⁿ ≠ 2.
 
 ? dy
@@ -168,8 +168,8 @@ A = [1 k 2; k 1 0; 2 0 1] matrisinin tüm gerçek k değerleri için tersinir ol
 
 ? coktan
 Köşegeni 2, alt ve üst yan köşegenleri 1, diğer elemanları 0 olan 4 × 4 matrisin determinantı kaçtır?
-- 4
 * 5
+- 4
 - 16
 - 8
 - 3
@@ -187,8 +187,8 @@ A 3 × 3 ters simetrik bir matrisse det A kaçtır?
 ? coktan
 A n × n ve A² = A (idempotent) ise det A hangi değerleri alabilir?
 - Yalnızca 1
-* 0 veya 1
 - 0, 1 veya −1
+* 0 veya 1
 - Yalnızca 0
 - Herhangi bir değer
 > (det A)² = det A.
@@ -196,9 +196,9 @@ A n × n ve A² = A (idempotent) ise det A hangi değerleri alabilir?
 ? coktan
 A ortogonal (AᵀA = I) ise det A kaç olabilir?
 - Yalnızca 1
-* 1 veya −1
 - 0
 - Herhangi bir pozitif sayı
+* 1 veya −1
 - ±2
 > (det A)² = 1.
 
@@ -206,9 +206,9 @@ A ortogonal (AᵀA = I) ise det A kaç olabilir?
 det A = 2 olan 4 × 4 A matrisinin ek matrisi (adj A) için det(adj A) kaçtır? (A·adj A = det A · I)
 - 2
 - 4
-* 8
 - 16
 - 1/2
+* 8
 > det A · det(adj A) = (det A)⁴ ⇒ det(adj A) = (det A)³.
 
 ? dy

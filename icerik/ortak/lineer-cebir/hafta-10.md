@@ -4,9 +4,9 @@
 
 ? coktan
 Aşağıdakilerden hangisi ℝ² → ℝ² lineer dönüşümdür?
+* T(x, y) = (2x − y, 3y)
 - T(x, y) = (x + 1, y)
 - T(x, y) = (x², y)
-* T(x, y) = (2x − y, 3y)
 - T(x, y) = (xy, x)
 - T(x, y) = (|x|, y)
 > Bileşenler x ve y'nin sabit katsayılı birinci dereceden ifadeleridir.
@@ -23,8 +23,8 @@ T(x, y) = (x + y, x − y, 2x) dönüşümünün standart matrisi nedir?
 ? coktan
 T lineer ise T(0) nedir?
 - Herhangi bir vektör
-* 0
 - T(1)
+* 0
 - 1
 - Tanımsız
 > T(0) = T(0·0) = 0·T(0) = 0.
@@ -32,19 +32,19 @@ T lineer ise T(0) nedir?
 ? coktan
 ℝ²'de x eksenine göre yansımanın matrisi nedir?
 - [0 1; 1 0]
-* [1 0; 0 −1]
 - [−1 0; 0 1]
 - [1 0; 0 0]
+* [1 0; 0 −1]
 - [0 −1; 1 0]
 > (x, y) ↦ (x, −y).
 
 ? coktan
 Lineer dönüşüm T'nin bire bir olması için gerek ve yeter koşul nedir?
 - Im T = W
-* ker T = {0}
 - dim V = dim W
 - T(0) = 0
 - T'nin matrisi simetrik
+* ker T = {0}
 > T(u) = T(v) ⇔ u − v ∈ ker T.
 
 ? dy
@@ -86,8 +86,8 @@ T(x, y) = (2x + y, x + y) dönüşümünün tersinir olduğunu gösterip ters d�
 
 ? coktan
 T(x, y, z) = (x + 2y − z, 2x + 4y + z, 3x + 6y) için dim ker T kaçtır?
-- 0
 * 1
+- 0
 - 2
 - 3
 - 4
@@ -105,8 +105,8 @@ T : ℝ⁵ → ℝ³ lineer dönüşümü için ne kesindir?
 ? coktan
 Önce y = x doğrusuna göre yansıma, sonra 90° döndürme uygulanırsa bileşkenin matrisi nedir?
 - [1 0; 0 −1]
-* [−1 0; 0 1]
 - [0 1; 1 0]
+* [−1 0; 0 1]
 - [0 −1; 1 0]
 - I
 > R·S = [0 −1; 1 0][0 1; 1 0].
@@ -114,19 +114,19 @@ T : ℝ⁵ → ℝ³ lineer dönüşümü için ne kesindir?
 ? coktan
 y = 2x doğrusuna dik izdüşümün matrisi nedir?
 - [1 2; 2 4]
-* (1/5)[1 2; 2 4]
 - (1/5)[4 −2; −2 1]
 - (1/3)[1 2; 2 4]
+* (1/5)[1 2; 2 4]
 - [1 0; 0 2]
 > uuᵀ/(uᵀu), u = (1, 2).
 
 ? coktan
 T(A) = Aᵀ (M₂ₓ₂ → M₂ₓ₂) için ker T nedir?
 - Simetrik matrisler
-* {0}
 - Ters simetrik matrisler
 - M₂ₓ₂
 - Köşegen matrisler
+* {0}
 > Aᵀ = 0 ⇔ A = 0.
 
 ? dy
@@ -163,8 +163,8 @@ T : M₂ₓ₂ → ℝ, T(A) = tr A dönüşümünün lineer olduğunu gösterin
 
 ? coktan
 dim V = 6, T : V → W ve dim Im T = 4 ise dim ker T kaçtır?
-- 4
 * 2
+- 4
 - 6
 - 10
 - 0
@@ -182,8 +182,8 @@ Hangi koşulda T : ℝⁿ → ℝᵐ (T(x) = Ax) örtendir?
 ? coktan
 P² = P olan bir izdüşüm matrisinin özdeğerleri hangileri olabilir?
 - Yalnızca 1
-* 0 veya 1
 - −1 veya 1
+* 0 veya 1
 - Yalnızca 0
 - Herhangi bir sayı
 > Pv = λv ⇒ λ²v = λv.
@@ -191,19 +191,19 @@ P² = P olan bir izdüşüm matrisinin özdeğerleri hangileri olabilir?
 ? coktan
 T(p) = xp(x), P₂ → P₃ için hangisi doğrudur?
 - Örtendir, bire bir değildir
-* Bire birdir, örten değildir
 - İzomorfizmdir
 - Lineer değildir
+* Bire birdir, örten değildir
 - Çekirdeği P₂'dir
 > Görüntü sabit terimi sıfır olan polinomlar.
 
 ? coktan
 İki lineer dönüşüm T₁ : ℝ³ → ℝ², T₂ : ℝ² → ℝ³ için T₁ ∘ T₂ : ℝ² → ℝ² ve T₂ ∘ T₁ : ℝ³ → ℝ³ ise hangisi kesindir?
 - T₁ ∘ T₂ tersinir değildir
-* T₂ ∘ T₁ tersinir değildir
 - İkisi de tersinirdir
 - İkisi de tersinir değildir
 - T₂ ∘ T₁ = I
+* T₂ ∘ T₁ tersinir değildir
 > T₂ ∘ T₁'in rankı en fazla 2 < 3.
 
 ? dy

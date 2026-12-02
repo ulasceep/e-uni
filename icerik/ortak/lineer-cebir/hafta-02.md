@@ -4,9 +4,9 @@
 
 ? coktan
 A matrisi 2 × 3, B matrisi 3 × 4 boyutluysa AB'nin boyutu nedir?
+* 2 × 4
 - 3 × 3
 - 2 × 3
-* 2 × 4
 - 4 × 2
 - Tanımsız
 > İç boyutlar (3) eşit; sonuç dış boyutlar.
@@ -23,8 +23,8 @@ A = [1 2; 3 4] için tr(A) kaçtır?
 ? coktan
 (AB)ᵀ aşağıdakilerden hangisine eşittir?
 - AᵀBᵀ
-* BᵀAᵀ
 - AB
+* BᵀAᵀ
 - BA
 - (BA)ᵀ
 > Devrik alırken sıra ters döner.
@@ -32,19 +32,19 @@ A = [1 2; 3 4] için tr(A) kaçtır?
 ? coktan
 Aᵀ = −A koşulunu sağlayan matrise ne denir?
 - Simetrik
-* Ters simetrik
 - Köşegen
 - Birim
+* Ters simetrik
 - Üst üçgen
 > Köşegeni sıfır olmak zorundadır.
 
 ? coktan
 diag(2, −1)¹⁰ matrisi nedir?
 - diag(20, −10)
-* diag(1024, 1)
 - diag(1024, −1)
 - diag(512, 1)
 - diag(100, 1)
+* diag(1024, 1)
 > Köşegen elemanların kuvveti alınır.
 
 ? dy
@@ -86,8 +86,8 @@ u = (1, 2, 3) ve v = (4, −1, 2) sütun vektörleri için uᵀv ve uvᵀ çarp�
 
 ? coktan
 A = [1 2; 2 4] ve B = [2 −4; −1 2] için AB nedir?
-- I
 * Sıfır matris
+- I
 - [2 4; 4 8]
 - A
 - [−6 −12; 3 6]
@@ -96,8 +96,8 @@ A = [1 2; 2 4] ve B = [2 −4; −1 2] için AB nedir?
 ? coktan
 [1 1; 0 1]⁵ matrisi nedir?
 - [1 1; 0 1]
-- [5 5; 0 5]
 * [1 5; 0 1]
+- [5 5; 0 5]
 - [1 25; 0 1]
 - [5 1; 0 5]
 > [1 1; 0 1]ⁿ = [1 n; 0 1].
@@ -105,8 +105,8 @@ A = [1 2; 2 4] ve B = [2 −4; −1 2] için AB nedir?
 ? coktan
 A ve B kare matrisler ise (A + B)² her zaman neye eşittir?
 - A² + 2AB + B²
-* A² + AB + BA + B²
 - A² + B²
+* A² + AB + BA + B²
 - A² + 2BA + B²
 - (A − B)² + 4AB
 > AB = BA değilse 2AB yazılamaz.
@@ -114,19 +114,19 @@ A ve B kare matrisler ise (A + B)² her zaman neye eşittir?
 ? coktan
 [1 2; 3 4] matrisinin (1, 1) vektörüyle çarpımı nedir?
 - (4, 6)
-* (3, 7)
 - (1, 2)
 - (2, 4)
+* (3, 7)
 - (4, 3)
 > Sütunların toplamı: (1, 3) + (2, 4).
 
 ? coktan
 M = [2 1; 0 3] matrisi aşağıdaki polinomlardan hangisinin köküdür (p(M) = 0)?
 - x² − 6x + 5
-* x² − 5x + 6
 - x² + 5x + 6
 - x² − 5x − 6
 - x² − 6
+* x² − 5x + 6
 > (M − 2I)(M − 3I) = 0.
 
 ? dy
@@ -173,8 +173,8 @@ Bir fabrika iki ürün (P₁, P₂) üretmektedir. Bir birim ürün için gereke
 
 ? coktan
 tr(AB) = tr(BA) özelliği için hangisi doğrudur?
-- Yalnızca A ve B kare ise geçerlidir
 * AB ve BA tanımlı olduğunda (boyutları farklı olsa bile) geçerlidir
+- Yalnızca A ve B kare ise geçerlidir
 - Yalnızca AB = BA ise geçerlidir
 - Hiçbir zaman genel olarak geçerli değildir
 - Yalnızca simetrik matrislerde geçerlidir
@@ -183,8 +183,8 @@ tr(AB) = tr(BA) özelliği için hangisi doğrudur?
 ? coktan
 X = [1 a; 0 1] ve Y = [1 0; b 1] matrisleri hangi koşulda değişmelidir (XY = YX)?
 - a = b
-- a + b = 0
 * ab = 0
+- a + b = 0
 - a = 1
 - Her a, b için
 > XY = [1 + ab  a; b  1], YX = [1  a; b  1 + ab].
@@ -201,19 +201,19 @@ X = [1 a; 0 1] ve Y = [1 0; b 1] matrisleri hangi koşulda değişmelidir (XY = 
 ? coktan
 (2, 0) vektörü saat yönünün tersine 30° döndürülürse hangi vektör elde edilir?
 - (1, √3)
-* (√3, 1)
 - (2, 1)
 - (√3, −1)
+* (√3, 1)
 - (1, 1)
 > R(30°)(2, 0) = (2 cos 30°, 2 sin 30°).
 
 ? coktan
 Kare A matrisi için A = S + K ayrışımında (S simetrik, K ters simetrik) S nedir?
 - AᵀA
-* (A + Aᵀ)/2
 - (A − Aᵀ)/2
 - A²
 - Aᵀ
+* (A + Aᵀ)/2
 > K = (A − Aᵀ)/2.
 
 ? dy

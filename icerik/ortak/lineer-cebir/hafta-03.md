@@ -4,8 +4,8 @@
 
 ? coktan
 A = [2 1; 5 3] matrisinin tersi nedir?
-- [3 1; 5 2]
 * [3 −1; −5 2]
+- [3 1; 5 2]
 - [−3 1; 5 −2]
 - [2 −1; −5 3]
 - [3 −5; −1 2]
@@ -32,19 +32,19 @@ A = [2 1; 5 3] matrisinin tersi nedir?
 ? coktan
 3 × 3 birim matriste R₂ → R₂ − 2R₁ işlemiyle elde edilen elementer matrisin tersi nedir?
 - [1 0 0; −2 1 0; 0 0 1]
-* [1 0 0; 2 1 0; 0 0 1]
 - [1 2 0; 0 1 0; 0 0 1]
 - [1 −2 0; 0 1 0; 0 0 1]
+* [1 0 0; 2 1 0; 0 0 1]
 - [−1 0 0; 2 1 0; 0 0 1]
 > Geri alan işlem: R₂ → R₂ + 2R₁.
 
 ? coktan
 diag(2, −1, 4) matrisinin tersi nedir?
 - diag(−2, 1, −4)
-* diag(1/2, −1, 1/4)
 - diag(1/2, 1, 1/4)
 - diag(4, −1, 2)
 - Tersi yoktur
+* diag(1/2, −1, 1/4)
 > Köşegen elemanların tersleri.
 
 ? dy
@@ -86,8 +86,8 @@ A = [3 7; 2 5] için A⁻¹'i bulunuz ve AX = [1 0; 4 2] matris denklemini çöz
 
 ? coktan
 A = [1 2; 3 4], B = [5 6; 7 8] için XA = B denkleminin çözümü nedir?
-- A⁻¹B
 * BA⁻¹
+- A⁻¹B
 - AB⁻¹
 - B⁻¹A
 - BA
@@ -96,8 +96,8 @@ A = [1 2; 3 4], B = [5 6; 7 8] için XA = B denkleminin çözümü nedir?
 ? coktan
 n × n A için aşağıdakilerden hangisi "A tersinirdir" ifadesine denk değildir?
 - Ax = 0'ın yalnızca aşikâr çözümü vardır
-- A'nın İSBB'si Iₙ'dir
 * A'nın tüm elemanları sıfırdan farklıdır
+- A'nın İSBB'si Iₙ'dir
 - Ax = b her b için tek çözümlüdür
 - A elementer matrislerin çarpımıdır
 > [0 1; 1 0] tersinirdir ama sıfır eleman içerir.
@@ -105,8 +105,8 @@ n × n A için aşağıdakilerden hangisi "A tersinirdir" ifadesine denk değild
 ? coktan
 [1 1 1; 0 1 1; 0 0 1] matrisinin tersi nedir?
 - [1 −1 −1; 0 1 −1; 0 0 1]
-* [1 −1 0; 0 1 −1; 0 0 1]
 - [1 0 0; −1 1 0; 0 −1 1]
+* [1 −1 0; 0 1 −1; 0 0 1]
 - [1 1 1; 0 1 1; 0 0 1]
 - [−1 1 0; 0 −1 1; 0 0 −1]
 > Kontrol: ilk satır × üçüncü sütun = 0 − 1 + 1 = 0.
@@ -114,19 +114,19 @@ n × n A için aşağıdakilerden hangisi "A tersinirdir" ifadesine denk değild
 ? coktan
 A tersinir ve c ≠ 0 ise (cA)⁻¹ nedir?
 - cA⁻¹
-* (1/c)A⁻¹
 - c⁻¹A
 - −cA⁻¹
+* (1/c)A⁻¹
 - c²A⁻¹
 > (cA)(A⁻¹/c) = I.
 
 ? coktan
 Ax = 0'ın aşikâr olmayan bir çözümü varsa A için ne söylenebilir?
 - Tersinirdir
-* Tersinir değildir
 - Simetriktir
 - Birim matristir
 - Determinantı 1'dir
+* Tersinir değildir
 > Tersinir olsaydı x = A⁻¹0 = 0 olurdu.
 
 ? dy
@@ -168,8 +168,8 @@ A = [1 2; 3 4] ve C = [2 0; 1 −1] için (AC)⁻¹'i iki yoldan hesaplayınız:
 
 ? coktan
 A tersinir ve A² = A ise A nedir?
-- 0
 * I
+- 0
 - −I
 - A = Aᵀ olan herhangi matris
 - Belirlenemez
@@ -178,8 +178,8 @@ A tersinir ve A² = A ise A nedir?
 ? coktan
 A ve B n × n, AB tersinir ise hangisi kesindir?
 - Yalnız A tersinir
-- Yalnız B tersinir
 * A ve B'nin ikisi de tersinir
+- Yalnız B tersinir
 - A = B⁻¹
 - A + B tersinir
 > det(AB) = det A · det B ≠ 0 ⇒ ikisi de sıfırdan farklı.
@@ -187,8 +187,8 @@ A ve B n × n, AB tersinir ise hangisi kesindir?
 ? coktan
 A tersinir ve simetrik ise A⁻¹ için ne söylenebilir?
 - Ters simetriktir
-* Simetriktir
 - Köşegendir
+* Simetriktir
 - Birim matristir
 - Hiçbir şey söylenemez
 > (A⁻¹)ᵀ = (Aᵀ)⁻¹ = A⁻¹.
@@ -196,19 +196,19 @@ A tersinir ve simetrik ise A⁻¹ için ne söylenebilir?
 ? coktan
 Üst üçgen tersinir bir matrisin tersi nasıldır?
 - Alt üçgen
-* Üst üçgen
 - Köşegen
 - Simetrik
+* Üst üçgen
 - Herhangi bir matris olabilir
 > Gauss–Jordan işlemleri üçgenliği korur.
 
 ? coktan
 A 3 × 3 ve A³ = 0 ise (I − A)⁻¹ nedir?
 - I − A
-* I + A + A²
 - I + A
 - (I − A)ᵀ
 - Ters yoktur
+* I + A + A²
 > (I − A)(I + A + A²) = I − A³ = I.
 
 ? dy

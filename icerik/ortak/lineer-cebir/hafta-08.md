@@ -4,8 +4,8 @@
 
 ? coktan
 P₃'ün (derecesi en fazla 3 olan polinomlar) boyutu kaçtır?
-- 3
 * 4
+- 3
 - 2
 - 6
 - Sonsuz
@@ -23,8 +23,8 @@ M₂ₓ₃ (2 × 3 matrisler) uzayının boyutu kaçtır?
 ? coktan
 Bir kümenin taban olması için gereken iki koşul nedir?
 - Sıfır içermesi ve sonlu olması
-* Lineer bağımsız olması ve uzayı germesi
 - Ortogonal olması ve birim uzunlukta olması
+* Lineer bağımsız olması ve uzayı germesi
 - Uzayı germesi ve sıfır içermesi
 - Bağımlı olması ve uzayı germesi
 > Taban = bağımsız geren küme.
@@ -32,9 +32,9 @@ Bir kümenin taban olması için gereken iki koşul nedir?
 ? coktan
 B = {(2, 1), (1, 3)} tabanına göre (7, 11) vektörünün koordinatları nedir?
 - (7, 11)
-* (2, 3)
 - (3, 2)
 - (1, 4)
+* (2, 3)
 - (4, 1)
 > 2(2, 1) + 3(1, 3) = (7, 11).
 
@@ -42,9 +42,9 @@ B = {(2, 1), (1, 3)} tabanına göre (7, 11) vektörünün koordinatları nedir?
 dim V = 4 ise V'de 3 vektörlü bir küme için ne kesindir?
 - Bağımlıdır
 - Bağımsızdır
-* V'yi geremez
 - Tabandır
 - V'yi gerer
+* V'yi geremez
 > Boyuttan az vektör germeye yetmez.
 
 ? dy
@@ -86,8 +86,8 @@ dim V = n olsun. Aşağıdaki ifadelerin doğru/yanlış olduğunu gerekçelendi
 
 ? coktan
 {(x, y, z) : x − 2y + z = 0} düzleminin boyutu kaçtır?
-- 1
 * 2
+- 1
 - 3
 - 0
 - 4
@@ -105,8 +105,8 @@ dim V = n olsun. Aşağıdaki ifadelerin doğru/yanlış olduğunu gerekçelendi
 ? coktan
 {(1, 1, 0), (1, 0, 1)} kümesini ℝ³'ün tabanına genişletmek için hangi vektör eklenebilir?
 - (2, 1, 1)
-* (0, 0, 1)
 - (0, 1, −1)
+* (0, 0, 1)
 - (3, 2, 1)
 - (1, 1, 0)
 > Diğerleri ilk iki vektörün birleşimidir; (0, 0, 1) ile det = −1.
@@ -114,19 +114,19 @@ dim V = n olsun. Aşağıdaki ifadelerin doğru/yanlış olduğunu gerekçelendi
 ? coktan
 A 3 × 5 bir matris ve Ax = 0'ın çözümünde 2 serbest değişken varsa N(A)'nın boyutu kaçtır?
 - 3
-* 2
 - 5
 - 1
+* 2
 - 0
 > Boyut = serbest değişken sayısı.
 
 ? coktan
 dim V = 5 ve W ⊆ V, dim W = 5 ise ne söylenir?
 - W ⊊ V
-* W = V
 - W = {0}
 - dim(V/W) = 5
 - W bağımlıdır
+* W = V
 > Aynı boyutlu alt uzay tüm uzaydır.
 
 ? dy
@@ -163,9 +163,9 @@ P₃'te W = {p : p(1) = 0} alt uzayının boyutunu bulunuz ve {x − 1, x² − 
 
 ? coktan
 U, W ⊆ ℝ⁵, dim U = 3, dim W = 4 ise dim(U ∩ W) en az kaçtır?
+* 2
 - 0
 - 1
-* 2
 - 3
 - 4
 > dim(U + W) ≤ 5 ⇒ 3 + 4 − dim(U ∩ W) ≤ 5.
@@ -191,19 +191,19 @@ Tüm polinomların uzayı P için hangisi doğrudur?
 ? coktan
 n × n simetrik matrislerin uzayının boyutu nedir?
 - n²
-* n(n + 1)/2
 - n(n − 1)/2
 - 2n
+* n(n + 1)/2
 - n
 > Köşegen ve üstü serbest.
 
 ? coktan
 B = {1, 1 + x, 1 + x + x²} tabanına göre koordinatları (1, 1, 1) olan polinom hangisidir?
 - 1 + x + x²
-* 3 + 2x + x²
 - 1 + 2x + 3x²
 - 3 + x + x²
 - 2 + 2x + x²
+* 3 + 2x + x²
 > 1 + (1 + x) + (1 + x + x²).
 
 ? dy

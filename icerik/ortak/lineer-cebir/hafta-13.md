@@ -4,8 +4,8 @@
 
 ? coktan
 n × n A matrisinin köşegenleştirilebilir olması için gerek ve yeter koşul nedir?
-- n farklı özdeğeri olması
 * n tane lineer bağımsız özvektörü olması
+- n farklı özdeğeri olması
 - Tersinir olması
 - Simetrik olması
 - det A ≠ 0 olması
@@ -32,19 +32,19 @@ Aşağıdaki matrislerden hangisi köşegenleştirilemez?
 ? coktan
 A = PDP⁻¹ köşegenleştirmesinde P'nin sütunları nedir?
 - Özdeğerler
-* Özvektörler
 - A'nın sütunları
 - A'nın satırları
+* Özvektörler
 - Standart taban vektörleri
 > D'nin köşegeni karşılık gelen özdeğerlerdir.
 
 ? coktan
 3 × 3 bir matrisin üç farklı özdeğeri varsa ne söylenebilir?
 - Tersinirdir
-* Köşegenleştirilebilirdir
 - Simetriktir
 - Ortogonaldir
 - Determinantı sıfırdır
+* Köşegenleştirilebilirdir
 > Farklı özdeğerlerin özvektörleri bağımsızdır.
 
 ? dy
@@ -86,8 +86,8 @@ Köşegen bir D matrisinin kuvvetlerinin kolay hesaplandığını açıklayını
 
 ? coktan
 [1 a; 0 1] matrisi hangi a değerleri için köşegenleştirilebilir?
-- Her a için
 * Yalnızca a = 0
+- Her a için
 - a ≠ 0
 - a = 1
 - Hiçbir a için
@@ -105,8 +105,8 @@ Köşegen bir D matrisinin kuvvetlerinin kolay hesaplandığını açıklayını
 ? coktan
 aₙ₊₁ = aₙ + 2aₙ₋₁ yinelemesinin matrisi [1 2; 1 0]'ın özdeğerleri nelerdir?
 - 1 ve 2
-* 2 ve −1
 - −2 ve 1
+* 2 ve −1
 - 3 ve 0
 - 1 ve −1
 > λ² − λ − 2 = 0.
@@ -114,19 +114,19 @@ aₙ₊₁ = aₙ + 2aₙ₋₁ yinelemesinin matrisi [1 2; 1 0]'ın özdeğerle
 ? coktan
 A köşegenleştirilebilir ve tüm özdeğerleri 1 veya −1 ise A² nedir?
 - A
-* I
 - −I
 - 0
+* I
 - 2A
 > D² = I ⇒ A² = PIP⁻¹ = I.
 
 ? coktan
 A = PDP⁻¹, D = diag(0,5; 1) ise Aᵏ, k → ∞ için neye yaklaşır?
 - 0
-* P diag(0, 1) P⁻¹
 - I
 - A
 - Iraksar
+* P diag(0, 1) P⁻¹
 > 0,5ᵏ → 0.
 
 ? dy
@@ -163,8 +163,8 @@ Bir sistem T = [0,9 0,2; 0,1 0,8] Markov matrisiyle gelişiyor. T'yi köşegenle
 
 ? coktan
 A köşegenleştirilebilirse Aᵀ için hangisi doğrudur?
-- Köşegenleştirilemez
 * Köşegenleştirilebilir
+- Köşegenleştirilemez
 - Aᵀ = A
 - Aynı özvektörlere sahiptir
 - Tekildir
@@ -182,8 +182,8 @@ A ve B aynı P ile köşegenleştirilebiliyorsa (A = PD₁P⁻¹, B = PD₂P⁻�
 ? coktan
 A² = A (idempotent) olan bir matrisin köşegenleştirilmiş hâli nasıldır?
 - Köşegenleştirilemez
-* Köşegeninde yalnız 0 ve 1 bulunan D
 - I
+* Köşegeninde yalnız 0 ve 1 bulunan D
 - 0
 - Köşegeninde ±1 bulunan D
 > İdempotentler köşegenleştirilebilir, özdeğerleri 0 ve 1.
@@ -191,19 +191,19 @@ A² = A (idempotent) olan bir matrisin köşegenleştirilmiş hâli nasıldır?
 ? coktan
 Fibonacci matrisi [1 1; 1 0]'ın büyük özdeğeri nedir?
 - 2
-* (1 + √5)/2
 - (1 − √5)/2
 - √5
+* (1 + √5)/2
 - 1
 > λ² − λ − 1 = 0; altın oran.
 
 ? coktan
 A nilpotent (A² = 0) ve A ≠ 0 ise hangisi doğrudur?
 - Köşegenleştirilebilir
-* Köşegenleştirilemez
 - Tersinirdir
 - Simetriktir
 - Özdeğeri 1'dir
+* Köşegenleştirilemez
 > Köşegenleştirilebilseydi D = 0 ⇒ A = 0.
 
 ? dy

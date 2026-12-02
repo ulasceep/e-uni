@@ -4,8 +4,8 @@
 
 ? coktan
 A = [4 1; 2 3] matrisinin özdeğerleri nelerdir?
-- 1 ve 6
 * 2 ve 5
+- 1 ve 6
 - 3 ve 4
 - −2 ve −5
 - 7 ve 10
@@ -23,8 +23,8 @@ A = [4 1; 2 3] matrisinin özdeğerleri nelerdir?
 ? coktan
 A tekil (det A = 0) ise aşağıdakilerden hangisi kesindir?
 - 1 özdeğerdir
-* 0 özdeğerdir
 - Tüm özdeğerler sıfırdır
+* 0 özdeğerdir
 - Özdeğer yoktur
 - −1 özdeğerdir
 > det A = özdeğerlerin çarpımı.
@@ -32,19 +32,19 @@ A tekil (det A = 0) ise aşağıdakilerden hangisi kesindir?
 ? coktan
 3 × 3 A'nın özdeğerleri 1, 2, 4 ise det A ve tr A nedir?
 - det 7, tr 8
-* det 8, tr 7
 - det 8, tr 8
 - det 7, tr 7
+* det 8, tr 7
 - det 1, tr 4
 > Çarpım 8, toplam 7.
 
 ? coktan
 v, A'nın λ = 3'e karşılık gelen özvektörü ise A²v nedir?
 - 3v
-* 9v
 - 6v
 - v
 - 0
+* 9v
 > A²v = λ²v.
 
 ? dy
@@ -86,8 +86,8 @@ A tersinir ve Av = λv (v ≠ 0) ise (a) λ ≠ 0 olduğunu, (b) A⁻¹v = (1/λ
 
 ? coktan
 [3 1; 0 3] matrisinde λ = 3'ün geometrik katlılığı kaçtır?
-- 0
 * 1
+- 0
 - 2
 - 3
 - 6
@@ -105,8 +105,8 @@ A tersinir ve Av = λv (v ≠ 0) ise (a) λ ≠ 0 olduğunu, (b) A⁻¹v = (1/λ
 ? coktan
 A'nın özdeğerleri 2 ve −3 ise A² + A'nın özdeğerleri nelerdir?
 - 4 ve 9
-* 6 ve 6
 - 2 ve −3
+* 6 ve 6
 - 6 ve −6
 - 4 ve −3
 > λ² + λ: 4 + 2 = 6, 9 − 3 = 6.
@@ -114,19 +114,19 @@ A'nın özdeğerleri 2 ve −3 ise A² + A'nın özdeğerleri nelerdir?
 ? coktan
 Cayley–Hamilton teoremine göre A = [4 1; 2 3] için hangisi doğrudur?
 - A² = 7A + 10I
-* A² − 7A + 10I = 0
 - A² = I
 - A² + 7A + 10I = 0
+* A² − 7A + 10I = 0
 - A² − 10A + 7I = 0
 > p(λ) = λ² − 7λ + 10.
 
 ? coktan
 A ve Aᵀ için hangisi her zaman doğrudur?
 - Aynı özvektörlere sahiptir
-* Aynı özdeğerlere sahiptir
 - Özdeğerleri ters işaretlidir
 - Özdeğerleri terstir
 - Hiçbir ilişki yoktur
+* Aynı özdeğerlere sahiptir
 > det(Aᵀ − λI) = det(A − λI)ᵀ.
 
 ? dy
@@ -163,8 +163,8 @@ A = [2 1 1; 1 2 1; 1 1 2] matrisinin özdeğerlerini, A − I'nın rankından ya
 
 ? coktan
 A nilpotent (Aᵏ = 0) ise özdeğerleri nelerdir?
-- Yalnızca 1
 * Yalnızca 0
+- Yalnızca 1
 - ±1
 - Herhangi bir sayı
 - Gerçek değil
@@ -182,8 +182,8 @@ A ortogonal (AᵀA = I) ve λ gerçek özdeğer ise λ nedir?
 ? coktan
 A ve B n × n ise AB ve BA için hangisi doğrudur?
 - Aynı özvektörlere sahiptir
-* Aynı özdeğerlere sahiptir
 - AB = BA
+* Aynı özdeğerlere sahiptir
 - Özdeğerleri terstir
 - İzleri farklıdır
 > Karakteristik polinomları aynıdır.
@@ -191,19 +191,19 @@ A ve B n × n ise AB ve BA için hangisi doğrudur?
 ? coktan
 3 × 3 A'nın özdeğerleri 1, 2, 3 ise det(A² − I) kaçtır?
 - 6
-* 0
 - 24
 - 36
+* 0
 - 48
 > A² − I'nın özdeğerleri 0, 3, 8.
 
 ? coktan
 Gerçek 3 × 3 bir matrisin kaç tane gerçek özdeğeri olmak zorundadır (katlılık sayılarak en az)?
 - 0
-* 1
 - 2
 - 3
 - Belirlenemez
+* 1
 > Tek dereceli gerçek polinomun en az bir gerçek kökü vardır.
 
 ? dy

@@ -4,8 +4,8 @@
 
 ? coktan
 Aşağıdakilerden hangisi ℝ³'ün bir alt uzayıdır?
-- {(x, y, z): x + y + z = 1}
 * {(x, y, z): 2x − y + 3z = 0}
+- {(x, y, z): x + y + z = 1}
 - {(x, y, z): x ≥ 0}
 - {(x, y, z): xyz = 0}
 - {(x, y, z): z = x²}
@@ -23,8 +23,8 @@ Bir kümenin alt uzay olmadığını en hızlı gösteren gözlem hangisidir?
 ? coktan
 P₂ (derecesi en fazla 2 olan polinomlar) için hangisi doğrudur?
 - x² + 1 ∉ P₂
-* 3 ∈ P₂
 - P₂ toplama altında kapalı değildir
+* 3 ∈ P₂
 - x³ ∈ P₂
 - Sıfır polinomu P₂'de değildir
 > Sabit polinomlar da derecesi ≤ 2 olanlardandır.
@@ -33,18 +33,18 @@ P₂ (derecesi en fazla 2 olan polinomlar) için hangisi doğrudur?
 Aşağıdakilerden hangisi M₂ₓ₂'nin alt uzayı değildir?
 - Simetrik 2 × 2 matrisler
 - Üst üçgen 2 × 2 matrisler
-* Tersinir 2 × 2 matrisler
 - İzi sıfır olan 2 × 2 matrisler
+* Tersinir 2 × 2 matrisler
 - Köşegen 2 × 2 matrisler
 > Sıfır matris tersinir değildir.
 
 ? coktan
 W₁ ve W₂, V'nin alt uzayları ise hangisi her zaman alt uzaydır?
 - W₁ ∪ W₂
-* W₁ ∩ W₂
 - W₁ \ W₂
 - V \ W₁
 - W₁'in tümleyeni
+* W₁ ∩ W₂
 > Kesişim kapalılığı korur.
 
 ? dy
@@ -86,8 +86,8 @@ Vektör uzayı aksiyomlarından yararlanarak her u ∈ V için 0·u = 0 ve (−1
 
 ? coktan
 İzi sıfır olan 2 × 2 matrislerin kümesi için hangisi doğrudur?
-- Sıfır matrisi içermez
 * M₂ₓ₂'nin alt uzayıdır
+- Sıfır matrisi içermez
 - Toplama altında kapalı değildir
 - Yalnızca köşegen matrisleri içerir
 - Skalerle çarpmada kapalı değildir
@@ -105,8 +105,8 @@ Vektör uzayı aksiyomlarından yararlanarak her u ∈ V için 0·u = 0 ve (−1
 ? coktan
 Hangisi C[0, 1]'in (sürekli fonksiyonlar) alt uzayıdır?
 - {f : f(0) = 1}
-* {f : f(0) = 0}
 - {f : f(x) ≥ 0}
+* {f : f(0) = 0}
 - {f : ∫₀¹ f(x) dx = 1}
 - {f : f(1) = f(0) + 1}
 > Lineer homojen koşul.
@@ -114,9 +114,9 @@ Hangisi C[0, 1]'in (sürekli fonksiyonlar) alt uzayıdır?
 ? coktan
 Pozitif gerçek sayılar kümesi ℝ⁺, x ⊕ y = xy ve c ⊙ x = xᶜ işlemleriyle vektör uzayıdır. Bu uzayda sıfır vektörü nedir?
 - 0
-* 1
 - e
 - −1
+* 1
 - Yoktur
 > x ⊕ 1 = x·1 = x.
 
@@ -125,8 +125,8 @@ Pozitif gerçek sayılar kümesi ℝ⁺, x ⊕ y = xy ve c ⊙ x = xᶜ işlemle
 - x ekseni
 - y ekseni
 - İki eksenin birleşimi
-* ℝ²
 - {0}
+* ℝ²
 > Her (a, b) = (a, 0) + (0, b).
 
 ? dy
@@ -163,9 +163,9 @@ Aşağıdakilerin F(ℝ) (tüm gerçek fonksiyonlar) içinde alt uzay olup olmad
 
 ? coktan
 ℝ² üzerinde olağan toplama ve c ⊙ (x, y) = (cx, 0) skaler çarpımı tanımlanırsa hangi aksiyom bozulur?
+* 1 ⊙ u = u
 - Toplamanın değişmeliliği
 - Sıfır vektörünün varlığı
-* 1 ⊙ u = u
 - c ⊙ (u + v) = c ⊙ u + c ⊙ v
 - Toplamaya göre kapalılık
 > 1 ⊙ (1, 1) = (1, 0) ≠ (1, 1).
@@ -192,18 +192,18 @@ W₁, W₂ alt uzayları için W₁ ∪ W₂ hangi durumda alt uzaydır?
 Hangisi Mₙₓₙ'nin alt uzayı değildir?
 - AB = BA sağlayan A'lar (sabit B için)
 - Aᵀ = −A sağlayanlar
-* A² = A sağlayanlar
 - tr A = 0 olanlar
+* A² = A sağlayanlar
 - Üst üçgen matrisler
 > I idempotent ama 2I değil: (2I)² = 4I ≠ 2I.
 
 ? coktan
 {(x, y, z): x + 2y − z = 0, 3x − y + z = 0} kümesi geometrik olarak nedir?
 - Bir düzlem
-* Orijinden geçen bir doğru
 - Bir nokta
 - ℝ³
 - Orijinden geçmeyen bir doğru
+* Orijinden geçen bir doğru
 > İki farklı düzlemin kesişimi; homojen.
 
 ? dy

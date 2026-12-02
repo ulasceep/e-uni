@@ -4,8 +4,8 @@
 
 ? coktan
 Türev dönüşümü D : P₂ → P₂'nin {1, x, x²} tabanına göre matrisi nedir?
-- [0 0 0; 1 0 0; 0 2 0]
 * [0 1 0; 0 0 2; 0 0 0]
+- [0 0 0; 1 0 0; 0 2 0]
 - [1 0 0; 0 2 0; 0 0 0]
 - [0 1 2; 0 0 0; 0 0 0]
 - [0 1 0; 0 0 1; 0 0 0]
@@ -32,19 +32,19 @@ P_{C←B} geçiş matrisinin sütunları nelerdir?
 ? coktan
 B = {(1, 2), (3, 5)} tabanından standart tabana geçiş matrisi P_{E←B} nedir?
 - [1 2; 3 5]
-* [1 3; 2 5]
 - [5 −3; −2 1]
 - [−5 3; 2 −1]
+* [1 3; 2 5]
 - I
 > Sütunlar B'nin vektörleri.
 
 ? coktan
 A standart matris, P = P_{E←B} ise T'nin B tabanındaki matrisi nedir?
 - PAP⁻¹
-* P⁻¹AP
 - AP
 - PA
 - Aᵀ
+* P⁻¹AP
 > [T]_B = P⁻¹AP.
 
 ? dy
@@ -86,8 +86,8 @@ P₁'de B = {1 + x, 1 − x} tabanının taban olduğunu gösteriniz ve p = 3 + 
 
 ? coktan
 I (birim matris) ile benzer olan matrisler hangileridir?
-- Tüm tersinir matrisler
 * Yalnızca I
+- Tüm tersinir matrisler
 - Tüm köşegen matrisler
 - İzi n olan matrisler
 - Determinantı 1 olan matrisler
@@ -105,8 +105,8 @@ I (birim matris) ile benzer olan matrisler hangileridir?
 ? coktan
 y = 2x doğrusuna göre yansıma için uygun bir taban B = {(1, 2), (−2, 1)} alınırsa [T]_B nedir?
 - I
-* diag(1, −1)
 - diag(1, 0)
+* diag(1, −1)
 - diag(−1, 1)
 - [0 1; 1 0]
 > Doğru üzerindeki vektör sabit, dik vektör ters döner.
@@ -114,19 +114,19 @@ y = 2x doğrusuna göre yansıma için uygun bir taban B = {(1, 2), (−2, 1)} a
 ? coktan
 P_{C←B} = [2 5; −1 −2] ise P_{B←C} nedir?
 - [2 −1; 5 −2]
-* [−2 −5; 1 2]
 - [−2 5; −1 2]
 - [2 5; −1 −2]
+* [−2 −5; 1 2]
 - [1 0; 0 1]
 > Ters matris; det = 1.
 
 ? coktan
 T(p) = p' + p dönüşümünün {1, x, x²} tabanına göre matrisi nedir?
 - [1 0 0; 1 1 0; 0 2 1]
-* [1 1 0; 0 1 2; 0 0 1]
 - [0 1 0; 0 0 2; 0 0 0]
 - [1 1 1; 0 1 2; 0 0 1]
 - I
+* [1 1 0; 0 1 2; 0 0 1]
 > T(1) = 1, T(x) = 1 + x, T(x²) = 2x + x².
 
 ? dy
@@ -163,8 +163,8 @@ M = [3 1; 0 2] ve Q = [1 2; 1 3] için N = Q⁻¹MQ'yu hesaplayınız. M ile N'n
 
 ? coktan
 A ~ B ise A² ve B² için hangisi doğrudur?
-- Benzer değildir
 * Benzerdir
+- Benzer değildir
 - Eşittir
 - A²B² = I
 - Yalnızca köşegense benzer
@@ -182,8 +182,8 @@ A ~ B ise A² ve B² için hangisi doğrudur?
 ? coktan
 A ve B benzerse ve A tersinirse hangisi doğrudur?
 - B tekildir
-* B tersinirdir ve A⁻¹ ~ B⁻¹
 - A⁻¹ = B
+* B tersinirdir ve A⁻¹ ~ B⁻¹
 - B = Aᵀ
 - B⁻¹ = A
 > B⁻¹ = P⁻¹A⁻¹P.
@@ -192,18 +192,18 @@ A ve B benzerse ve A tersinirse hangisi doğrudur?
 D : P₂ → P₂ türev matrisi [0 1 0; 0 0 2; 0 0 0] ise D³ nedir?
 - D
 - I
-* 0
 - 3D
+* 0
 - [0 0 2; 0 0 0; 0 0 0]
 > Üç kez türev P₂'yi sıfırlar.
 
 ? coktan
 [0 1; 0 0] ile [0 0; 0 0] matrisleri hakkında hangisi doğrudur?
 - Benzerdir
-* Benzer değildir (rankları farklı)
 - İkisi de tersinirdir
 - Eşittir
 - İzleri farklıdır
+* Benzer değildir (rankları farklı)
 > Rank benzerlik değişmezidir: 1 ≠ 0.
 
 ? dy

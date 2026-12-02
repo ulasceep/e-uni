@@ -4,8 +4,8 @@
 
 ? coktan
 {(1, 2), (2, 4)} kümesi için hangisi doğrudur?
-- Lineer bağımsızdır
 * Lineer bağımlıdır
+- Lineer bağımsızdır
 - ℝ²'yi gerer
 - Sıfır vektörünü içerir
 - Tek elemanlıdır
@@ -23,8 +23,8 @@
 ? coktan
 span{(1, 0, 0), (0, 1, 0)} geometrik olarak nedir?
 - x ekseni
-* xy düzlemi
 - ℝ³
+* xy düzlemi
 - Bir nokta
 - z ekseni
 > Tüm (a, b, 0) vektörleri.
@@ -32,19 +32,19 @@ span{(1, 0, 0), (0, 1, 0)} geometrik olarak nedir?
 ? coktan
 Sıfır vektörünü içeren bir küme için hangisi doğrudur?
 - Her zaman bağımsızdır
-* Her zaman bağımlıdır
 - Bağımsızlığı diğer vektörlere bağlıdır
 - Her zaman uzayı gerer
+* Her zaman bağımlıdır
 - Tek elemanlıysa bağımsızdır
 > 1·0 = 0 sıfır olmayan katsayılı bağıntıdır.
 
 ? coktan
 (2, 5, 3) vektörü (1, 1, 0) ve (0, 1, 1) cinsinden nasıl yazılır?
 - (1, 1, 0) + 3(0, 1, 1)
-* 2(1, 1, 0) + 3(0, 1, 1)
 - 3(1, 1, 0) + 2(0, 1, 1)
 - 2(1, 1, 0) + 5(0, 1, 1)
 - Yazılamaz
+* 2(1, 1, 0) + 3(0, 1, 1)
 > İlk bileşen a = 2, son bileşen b = 3.
 
 ? dy
@@ -86,9 +86,9 @@ Aşağıdaki kümelerin lineer bağımlı/bağımsız olduğunu hesap yapmadan g
 
 ? coktan
 (1, k, 0), (0, 1, k), (k, 0, 1) vektörleri hangi k için bağımlıdır?
+* k = −1
 - k = 0
 - k = 1
-* k = −1
 - k = ±1
 - Hiçbir k için
 > det = 1 + k³ = 0.
@@ -96,8 +96,8 @@ Aşağıdaki kümelerin lineer bağımlı/bağımsız olduğunu hesap yapmadan g
 ? coktan
 W(eˣ, e²ˣ, e³ˣ) Wronskiyeni nedir?
 - 0
-- e⁶ˣ
 * 2e⁶ˣ
+- e⁶ˣ
 - 6e⁶ˣ
 - 2eˣ
 > Sıfırdan farklı ⇒ bağımsız.
@@ -105,8 +105,8 @@ W(eˣ, e²ˣ, e³ˣ) Wronskiyeni nedir?
 ? coktan
 {sin²x, cos²x, 1} kümesi için hangisi doğrudur?
 - Bağımsızdır
-* Bağımlıdır; sin²x + cos²x − 1 = 0
 - Bağımsızdır; Wronskiyen 1'dir
+* Bağımlıdır; sin²x + cos²x − 1 = 0
 - Yalnızca x = 0'da bağımlıdır
 - Sonsuz boyutlu uzayı gerer
 > Bilinen özdeşlik bağımlılık bağıntısıdır.
@@ -114,19 +114,19 @@ W(eˣ, e²ˣ, e³ˣ) Wronskiyeni nedir?
 ? coktan
 span{v₁, v₂, v₃} = span{v₁, v₂} ise ne söylenebilir?
 - v₃ = 0
-* v₃, v₁ ve v₂'nin lineer birleşimidir
 - v₁, v₂, v₃ bağımsızdır
 - v₁ = v₂
+* v₃, v₁ ve v₂'nin lineer birleşimidir
 - v₃ ⊥ v₁
 > v₃ yeni bir yön eklemez.
 
 ? coktan
 A 4 × 6 bir matrisse sütunları için ne kesindir?
 - Bağımsızdır
-* Bağımlıdır
 - ℝ⁶'yı gerer
 - Hepsi sıfırdır
 - ℝ⁴'ü gerer
+* Bağımlıdır
 > ℝ⁴'te 6 vektör.
 
 ? dy
@@ -163,8 +163,8 @@ v₁ = (1, 0, 1), v₂ = (0, 1, 1), v₃ = (1, 1, 0) vektörlerinin ℝ³'ü ger
 
 ? coktan
 {v₁, v₂, v₃} bağımsız ise {v₁ + v₂, v₂ + v₃, v₃ + v₁} için ne söylenebilir?
-- Bağımlıdır
 * Bağımsızdır
+- Bağımlıdır
 - Sıfır vektörünü içerir
 - Bağımsızlığı belirlenemez
 - Yalnızca ℝ³'te bağımsızdır
@@ -191,19 +191,19 @@ W(1, x, x²) Wronskiyeni nedir?
 ? coktan
 f(x) = x ve g(x) = |x| fonksiyonları ℝ üzerinde için hangisi doğrudur?
 - Bağımlıdır
-* Bağımsızdır, ama W(f, g) = 0 her x ≠ 0'da
 - Wronskiyen sıfırdan farklıdır
 - g = −f
+* Bağımsızdır, ama W(f, g) = 0 her x ≠ 0'da
 - f ve g aynı fonksiyondur
 > x > 0'da g = f, x < 0'da g = −f; tek bir sabitle orantılı değil.
 
 ? coktan
 Lineer bağımsız {v₁, …, vₖ} kümesine bir v eklendiğinde küme bağımlı oluyorsa ne söylenebilir?
 - v = 0 olmalıdır
-* v ∈ span{v₁, …, vₖ}
 - v ⊥ vᵢ
 - k > n
 - v = v₁
+* v ∈ span{v₁, …, vₖ}
 > Bağıntıda v'nin katsayısı sıfır olamaz.
 
 ? dy
