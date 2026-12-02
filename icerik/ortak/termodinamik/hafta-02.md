@@ -15,8 +15,8 @@ Kapalı bir sistemin sınırından enerji hangi yollarla geçebilir?
 Sınırdan ısı geçişinin olmadığı süreç hangisidir?
 - İzotermal
 - İzobarik
-* Adyabatik
 - İzokorik
+* Adyabatik
 - Politropik
 > Adyabatik: Q = 0.
 
@@ -24,16 +24,16 @@ Sınırdan ısı geçişinin olmadığı süreç hangisidir?
 Aşağıdakilerden hangisi bir özelliktir?
 - Isı
 - İş
-* İç enerji
 - Mil işi
 - Elektrik işi
+* İç enerji
 > Isı ve iş yola bağlı aktarım biçimleridir; iç enerji hal özelliğidir.
 
 ? coktan
 1 kWh kaç kJ'dir?
+* 3600
 - 1000
 - 60
-* 3600
 - 860
 - 3,6
 > 1 kWh = 1000 J/s · 3600 s = 3600 kJ.
@@ -50,8 +50,8 @@ Bir çevrimde net iş çıkışı 30 kJ ise net ısı girişi kaç kJ'dir?
 ? coktan
 Mil işinin gücü hangi bağıntıyla bulunur?
 - T/ṅ
-* 2πṅT
 - ½kx²
+* 2πṅT
 - VIΔt
 - mgz
 > Ẇ = 2πṅT (ṅ devir/s).
@@ -112,25 +112,25 @@ Isı ve iş arasındaki benzerlik ve farkları yazınız.
 Rijit, durağan bir tankta karıştırıcı 0,2 kW güçle 30 dk çalışıyor, tank 150 kJ ısı kaybediyor. İç enerji değişimi kaç kJ'dir?
 - 360
 - 150
-* 210
 - 510
+* 210
 - −210
 > W_giriş = 0,2·1800 = 360 kJ; ΔU = 360 − 150 = 210 kJ.
 
 ? coktan
 Türbin verimi 0,85, jeneratör verimi 0,95 ise toplam verim yaklaşık kaçtır?
 - 0,90
-* 0,81
 - 0,85
 - 0,95
 - 1,80
+* 0,81
 > 0,85·0,95 = 0,8075.
 
 ? coktan
 Bir pompa 50 L/s suyun basıncını 300 kPa artırıyor; mil gücü 20 kW'tır. Pompa verimi nedir?
+* 0,75
 - 0,60
 - 0,67
-* 0,75
 - 0,80
 - 0,90
 > ΔĖ_mek = V̇ΔP = 0,05·300 = 15 kW; 15/20 = 0,75.
@@ -148,8 +148,8 @@ Bir fan 1,2 kg/s havayı 8 m/s hıza çıkarıyor ve 60 W elektrik tüketiyor. F
 Düz bir duvarda k = 0,8 W/m·K, A = 15 m², kalınlık 0,3 m ve sıcaklık farkı 20 K ise iletimle ısı geçişi kaç W'tır?
 - 80
 - 240
-- 400
 * 800
+- 400
 - 1600
 > Q̇ = kAΔT/L = 0,8·15·20/0,3 = 800 W.
 
@@ -209,8 +209,8 @@ Bir duvar 15 m² alanında, 0,3 m kalınlığındadır, k = 0,8 W/m·K; iç ve d
 Çapı 60 m olan bir rüzgâr türbinine 10 m/s hızla hava (ρ = 1,25 kg/m³) gelmektedir. Rüzgârın taşıdığı kinetik güç yaklaşık kaç kW'tır?
 - 177
 - 530
-* 1767
 - 3534
+* 1767
 - 5301
 > ṁ = ρVA = 1,25·10·π·30² ≈ 35 343 kg/s; ½ṁV² ≈ 1767 kW.
 
@@ -218,16 +218,16 @@ Bir duvar 15 m² alanında, 0,3 m kalınlığındadır, k = 0,8 W/m·K; iç ve d
 Net 300 MW elektrik üreten ve toplam verimi %38 olan bir santral ısıl değeri 28 MJ/kg olan kömür yakıyor. Kömür tüketimi yaklaşık kaç kg/s'dir?
 - 10,7
 - 18,4
-* 28,2
 - 38,0
 - 74,2
+* 28,2
 > 300/0,38 = 789,5 MW; 789,5/28 ≈ 28,2 kg/s.
 
 ? coktan
 Yüzey alanı 1,5 m², yayıcılığı 0,9 olan bir cismin yüzeyi 305 K, çevresi 290 K'dir. Işınımla net ısı kaybı yaklaşık kaç W'tır?
+* 121
 - 12
 - 65
-* 121
 - 245
 - 1150
 > Q̇ = εσA(T_s⁴ − T_ç⁴) = 0,9·5,67×10⁻⁸·1,5·(305⁴ − 290⁴) ≈ 121 W.

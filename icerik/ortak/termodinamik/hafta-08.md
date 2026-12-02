@@ -15,33 +15,33 @@ Adyabatik bir kısılma vanasında hangi özellik sabit kalır?
 İdeal bir gaz kısılma vanasından geçerken sıcaklığı nasıl değişir?
 - Artar
 - Azalır
-* Değişmez
 - Sıfıra iner
+* Değişmez
 - Basınçla orantılı artar
 > İdeal gazda h = h(T); h sabit ⇒ T sabit.
 
 ? coktan
 İki akışın karışmadan ısı alışverişi yaptığı cihaz hangisidir?
 - Karışma odası
-* Isı değiştirici
 - Kısılma vanası
 - Lüle
 - Türbin
+* Isı değiştirici
 > Örnek: kondenser, radyatör.
 
 ? coktan
 Buzdolaplarında basıncı düşürmek için kullanılan eleman hangisidir?
+* Kılcal boru (kısılma elemanı)
 - Kompresör
 - Kondenser
-* Kılcal boru (kısılma elemanı)
 - Türbin
 - Difüzör
 > Kısılma sonucunda soğutucu akışkanın sıcaklığı büyük ölçüde düşer.
 
 ? coktan
 Adyabatik bir karışma odasında iki akış karışıyor. Enerji dengesi hangisidir?
-* ṁ₁h₁ + ṁ₂h₂ = ṁ₃h₃
 - ṁ₁h₁ = ṁ₂h₂
+* ṁ₁h₁ + ṁ₂h₂ = ṁ₃h₃
 - h₁ + h₂ = h₃
 - ṁ₁ + ṁ₂ = h₃
 - ṁ₃h₃ = 0
@@ -106,9 +106,9 @@ Elektrikli bir su ısıtıcısında 0,1 kg/s su 15 °C'den 60 °C'ye ısıtılı
 ? coktan
 0,8 MPa'da doymuş sıvı R-134a (h = 95,47 kJ/kg) 0,12 MPa'ya kısılıyor (h_f = 22,49, h_fg = 214,48 kJ/kg). Çıkıştaki kuruluk derecesi yaklaşık kaçtır?
 - 0,105
-* 0,340
 - 0,445
 - 0,660
+* 0,340
 - 0,000
 > x = (95,47 − 22,49)/214,48 ≈ 0,340.
 
@@ -116,15 +116,15 @@ Elektrikli bir su ısıtıcısında 0,1 kg/s su 15 °C'den 60 °C'ye ısıtılı
 Bir kondenserde buhar 4479 kW ısı veriyor; soğutma suyu 20 °C'den 30 °C'ye ısınıyor (c = 4,18). Soğutma suyu debisi yaklaşık kaç kg/s'dir?
 - 10,7
 - 44,8
-* 107
 - 448
 - 1070
+* 107
 > 4479/(4,18·10) ≈ 107 kg/s.
 
 ? coktan
 Sıcak su 1 kg/s debiyle 80 °C'den 60 °C'ye soğurken 2 kg/s havayı 20 °C'den ısıtıyor (c_su = 4,18, c_p,hava = 1,005). Havanın çıkış sıcaklığı yaklaşık kaç °C'dir?
-- 41,6
 * 61,6
+- 41,6
 - 80,0
 - 100,6
 - 30,4
@@ -184,8 +184,8 @@ Sıcak su 1 kg/s debiyle bir ısı değiştiricide 80 °C'den 60 °C'ye soğuyar
 ? coktan
 Vakumlu, adyabatik bir tank, 1 MPa ve 300 °C'deki buhar hattından (h = 3051,6 kJ/kg) 1 MPa'ya kadar dolduruluyor. Tanktaki buharın son iç enerjisi kaç kJ/kg'dır?
 - 2793,7
-* 3051,6
 - 2583
+* 3051,6
 - 3263
 - 0
 > m₁ = 0 ⇒ u₂ = h_hat.
@@ -193,19 +193,19 @@ Vakumlu, adyabatik bir tank, 1 MPa ve 300 °C'deki buhar hattından (h = 3051,6 
 ? coktan
 0,2 m³'lük adyabatik bir tankta 100 kPa, 300 K hava vardır; tank 600 kPa, 300 K'deki hattan 600 kPa'ya dolduruluyor. Son sıcaklık yaklaşık kaç K'dir?
 - 300
-* 394
 - 420
 - 450
+* 394
 - 1800
 > m₂c_vT₂ − m₁c_vT₁ = (m₂ − m₁)c_pT_hat çözülürse T₂ ≈ 394 K.
 
 ? coktan
 Zamana bağlı akış analizinde kütle dengesi nasıl yazılır?
-* m_giriş − m_çıkış = m₂ − m₁
 - ṁ_giriş = ṁ_çıkış
 - m₂ = m₁
 - m_giriş = m₂
 - m_çıkış = m₁
+* m_giriş − m_çıkış = m₂ − m₁
 > Kontrol hacmindeki kütle değişimi net girişe eşittir.
 
 ? dy

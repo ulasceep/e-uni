@@ -5,16 +5,16 @@
 ? coktan
 Kütlesel debi hangi bağıntıyla bulunur?
 - ṁ = V/A
-* ṁ = ρVA
 - ṁ = PV/T
 - ṁ = VA/ρ
 - ṁ = ρ/VA
+* ṁ = ρVA
 > Yoğunluk × hız × kesit alanı.
 
 ? coktan
 Sürekli akışlı bir kontrol hacmi için hangisi doğrudur?
-- Kontrol hacmindeki kütle sürekli artar
 * Giren toplam kütle debisi çıkan toplam kütle debisine eşittir
+- Kontrol hacmindeki kütle sürekli artar
 - Hacimsel debi her zaman korunur
 - Akışkanın hızı her yerde aynıdır
 - Isı geçişi sıfırdır
@@ -31,9 +31,9 @@ Akış işi birim kütle için hangi ifadeyle verilir?
 
 ? coktan
 Lülenin temel işlevi nedir?
-* Akışkanın hızını artırmak
 - Akışkanın basıncını artırmak
 - İş üretmek
+* Akışkanın hızını artırmak
 - Isı aktarmak
 - Akışkanları karıştırmak
 > Basınç düşerken hız artar.
@@ -41,19 +41,19 @@ Lülenin temel işlevi nedir?
 ? coktan
 Akan bir akışkanın birim kütle başına toplam enerjisi hangisidir?
 - u + V²/2 + gz
-* h + V²/2 + gz
 - Pv + gz
 - h − Pv
+* h + V²/2 + gz
 - u + Pv
 > θ = h + ke + pe.
 
 ? coktan
 Kompresör için hangisi doğrudur?
 - İş üretir
-* İş tüketerek gazın basıncını artırır
 - Akışkanın hızını büyük ölçüde artırır
 - Sıvıların basıncını artırmak için kullanılır
 - Isı değiştiricidir
+* İş tüketerek gazın basıncını artırır
 > Sıvılar için pompa kullanılır.
 
 ? dy
@@ -105,9 +105,9 @@ Bir pompa 10 kg/s suyun basıncını 100 kPa'dan 2 MPa'ya çıkarıyor (v = 0,00
 
 ? coktan
 Hava bir difüzöre 10 °C ve 200 m/s hızla giriyor, ihmal edilebilir hızla çıkıyor (c_p = 1,005). Çıkış sıcaklığı yaklaşık kaç °C'dir?
+* 30
 - 10
 - 20
-* 30
 - 50
 - 210
 > T₂ = 283,15 + 200²/2010 ≈ 303,1 K ≈ 29,9 °C.
@@ -134,8 +134,8 @@ Bir buhar türbininde h₁ = 3248,3 kJ/kg ve h₂ = 2361,0 kJ/kg'dır. 5 MW gü�
 Lüle ve difüzörlerde genellikle hangi terimler ihmal edilir?
 - Entalpi değişimi
 - Kinetik enerji değişimi
-* İş ve ısı geçişi
 - Kütle debisi
+* İş ve ısı geçişi
 - Basınç değişimi
 > w = 0, q ≈ 0; kinetik enerji değişimi en önemli terimdir.
 
@@ -184,17 +184,17 @@ Bir gaz türbinine yanma gazları 3 kg/s debiyle 1300 K'de girip 800 K'de çık�
 ? coktan
 Hava bir lüleye 300 kPa, 200 °C ve 30 m/s ile girip 100 kPa'da 180 m/s ile çıkıyor (c_p = 1,005). Çıkış sıcaklığı yaklaşık kaç °C'dir?
 - 200
-* 184
 - 168
 - 214
 - 30
+* 184
 > T₂ = 473,15 − (180² − 30²)/2010 ≈ 457,5 K.
 
 ? coktan
 Aynı lülede giriş yoğunluğu 2,209 kg/m³, çıkış yoğunluğu 0,762 kg/m³ ise A₁/A₂ oranı yaklaşık kaçtır?
+* 2,07
 - 0,48
 - 1,00
-* 2,07
 - 6,00
 - 17,4
 > A₁/A₂ = ρ₂V₂/(ρ₁V₁) = 0,762·180/(2,209·30) ≈ 2,07.
@@ -202,8 +202,8 @@ Aynı lülede giriş yoğunluğu 2,209 kg/m³, çıkış yoğunluğu 0,762 kg/m�
 ? coktan
 Su buharı adyabatik bir lüleye 40 m/s hızla h₁ = 3231,7 kJ/kg ile girip h₂ = 3150 kJ/kg ile çıkıyor. Çıkış hızı yaklaşık kaç m/s'dir?
 - 81,7
-- 290
 * 406
+- 290
 - 571
 - 1640
 > V₂ = √(2·81 700 + 40²) ≈ 406 m/s.

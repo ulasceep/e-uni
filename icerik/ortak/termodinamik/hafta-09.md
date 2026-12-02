@@ -4,8 +4,8 @@
 
 ? coktan
 Bir ısı makinesinin ısıl verimi nasıl tanımlanır?
-- Q_L/Q_H
 * W_net/Q_H
+- Q_L/Q_H
 - Q_H/W_net
 - Q_L/W_net
 - W_net/Q_L
@@ -13,8 +13,8 @@ Bir ısı makinesinin ısıl verimi nasıl tanımlanır?
 
 ? coktan
 Bir soğutma makinesinin performans katsayısı (COP_R) hangisidir?
-* Q_L/W_net
 - Q_H/W_net
+* Q_L/W_net
 - W_net/Q_L
 - Q_L/Q_H
 - 1 − Q_L/Q_H
@@ -23,8 +23,8 @@ Bir soğutma makinesinin performans katsayısı (COP_R) hangisidir?
 ? coktan
 Aynı Q_H ve Q_L için COP_HP ile COP_R arasındaki ilişki nedir?
 - COP_HP = COP_R
-* COP_HP = COP_R + 1
 - COP_HP = COP_R − 1
+* COP_HP = COP_R + 1
 - COP_HP = 1/COP_R
 - COP_HP = 2·COP_R
 > Q_H = Q_L + W.
@@ -32,25 +32,25 @@ Aynı Q_H ve Q_L için COP_HP ile COP_R arasındaki ilişki nedir?
 ? coktan
 "Tek bir ısıl depodan ısı alıp tamamını işe dönüştüren çevrimsel bir cihaz yapılamaz" ifadesi kime aittir?
 - Clausius
-* Kelvin–Planck
 - Carnot
 - Joule
+* Kelvin–Planck
 - Boyle
 > İkinci yasanın Kelvin–Planck ifadesi.
 
 ? coktan
 Enerjiyi yoktan var ettiği iddia edilen makineye ne ad verilir?
-* Birinci tür sürekli devinim makinesi
 - İkinci tür sürekli devinim makinesi
 - Carnot makinesi
 - Isı pompası
 - Tersinir makine
+* Birinci tür sürekli devinim makinesi
 > Birinci yasayı ihlal eder.
 
 ? coktan
 Hangisi bir ısıl enerji deposu olarak kabul edilebilir?
-- Bir bardak çay
 * Okyanus
+- Bir bardak çay
 - Bir buz küpü
 - Bir pil
 - Bir yay
@@ -106,8 +106,8 @@ Isı makinesinin dört temel özelliğini yazınız ve bir buhar santralinde her
 ? coktan
 600 MW net güç üreten bir santralin ısıl verimi %40'tır. Kuyuya atılan ısı kaç MW'tır?
 - 240
-- 600
 * 900
+- 600
 - 1500
 - 360
 > Q̇_H = 1500 MW; Q̇_L = 1500 − 600 = 900 MW.
@@ -115,8 +115,8 @@ Isı makinesinin dört temel özelliğini yazınız ve bir buhar santralinde her
 ? coktan
 Bir ev 80 000 kJ/h ısı kaybediyor. COP'u 2,5 olan bir ısı pompası kaç kW elektrik çeker?
 - 2,5
-* 8,9
 - 22,2
+* 8,9
 - 32,0
 - 55,6
 > 22,2/2,5 ≈ 8,9 kW.
@@ -125,18 +125,18 @@ Bir ev 80 000 kJ/h ısı kaybediyor. COP'u 2,5 olan bir ısı pompası kaç kW e
 COP_R = 4 olan bir soğutucu aynı Q_H ve Q_L değerleriyle ısı pompası olarak kullanılsaydı COP_HP kaç olurdu?
 - 3
 - 4
-* 5
 - 0,25
+* 5
 - 8
 > COP_HP = COP_R + 1.
 
 ? coktan
 Bir mucit, 300 K'deki atmosferden ısı alıp tamamını işe çeviren çevrimsel bir motor icat ettiğini iddia ediyor. Bu iddia hangi yasayı ihlal eder?
 - Birinci yasa
-* İkinci yasa (Kelvin–Planck)
 - Sıfırıncı yasa
 - Kütlenin korunumu
 - Hiçbirini
+* İkinci yasa (Kelvin–Planck)
 > İkinci tür sürekli devinim makinesi.
 
 ? dy
@@ -183,8 +183,8 @@ Bir ısı makinesi 30 MW güç üretip 50 MW ısı atıyor. Aynı Q_H ile verim 
 
 ? coktan
 Kelvin–Planck ifadesini ihlal eden bir makine, normal bir buzdolabıyla birleştirilirse sonuç ne olur?
-- Hiçbir ihlal oluşmaz
 * Clausius ifadesini ihlal eden bir cihaz elde edilir
+- Hiçbir ihlal oluşmaz
 - Birinci yasa ihlal edilir
 - Carnot makinesi elde edilir
 - Verimi sıfır olan bir makine elde edilir
@@ -193,8 +193,8 @@ Kelvin–Planck ifadesini ihlal eden bir makine, normal bir buzdolabıyla birle�
 ? coktan
 Bir buzdolabı 5 kW ısı çekerken mutfağa 7 kW ısı atıyor. COP_R kaçtır?
 - 0,71
-- 1,4
 * 2,5
+- 1,4
 - 3,5
 - 5,0
 > W = 7 − 5 = 2 kW; COP_R = 5/2.
@@ -202,8 +202,8 @@ Bir buzdolabı 5 kW ısı çekerken mutfağa 7 kW ısı atıyor. COP_R kaçtır?
 ? coktan
 Bir mucit, 4 kW elektrikle 3 kW ısı çeken ve 8 kW ısı atan bir buzdolabı icat ettiğini söylüyor. İddia hakkında ne söylenebilir?
 - İkinci yasayı ihlal eder
-* Birinci yasayı ihlal eder
 - Her iki yasaya da uyar
+* Birinci yasayı ihlal eder
 - Yalnızca Clausius ifadesini ihlal eder
 - COP'u 2'dir
 > Q_H = Q_L + W = 7 kW olmalıdır; 8 kW enerji yaratmak demektir.

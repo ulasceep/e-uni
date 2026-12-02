@@ -5,10 +5,10 @@
 ? coktan
 Sıkıştırılamaz bir maddenin entropi değişimi hangi bağıntıyla bulunur?
 - c(T₂ − T₁)
-* c·ln(T₂/T₁)
 - c·ln(P₂/P₁)
 - R·ln(T₂/T₁)
 - c_p·ln(T₂/T₁) − R·ln(P₂/P₁)
+* c·ln(T₂/T₁)
 > ds = c dT/T.
 
 ? coktan
@@ -32,18 +32,18 @@ Sıkıştırılamaz bir maddenin entropi değişimi hangi bağıntıyla bulunur?
 ? coktan
 Türbinin izantropik verimi nasıl tanımlanır?
 - w_s/w_gerçek
-* w_gerçek/w_s
 - (h₂s − h₁)/(h₂a − h₁)
+* w_gerçek/w_s
 - V₂a/V₂s
 - T₂/T₁
 > Gerçek iş ideal işten küçüktür.
 
 ? coktan
 Kompresörün izantropik verimi nasıl tanımlanır?
-* w_s/w_gerçek
 - w_gerçek/w_s
 - (h₁ − h₂a)/(h₁ − h₂s)
 - T₂s/T₂a
+* w_s/w_gerçek
 - P₂/P₁
 > Gerçek kompresör izantropikten daha fazla iş ister.
 
@@ -51,9 +51,9 @@ Kompresörün izantropik verimi nasıl tanımlanır?
 Hava 100 kPa ve 300 K'den izantropik olarak 800 kPa'ya sıkıştırılıyor (k = 1,4). Son sıcaklık yaklaşık kaç K'dir?
 - 300
 - 420
-* 543
 - 2400
 - 604
+* 543
 > T₂ = 300·8^(0,4/1,4) ≈ 543 K.
 
 ? dy
@@ -105,8 +105,8 @@ Türbin, kompresör ve lüle için izantropik verim tanımlarını yazınız. Ne
 
 ? coktan
 1 kg 80 °C su ile 1 kg 20 °C su yalıtılmış kapta karışıyor (c = 4,18). Toplam entropi üretimi yaklaşık kaç kJ/K'dir?
-- 0
 * 0,036
+- 0
 - 0,371
 - 0,407
 - −0,036
@@ -115,8 +115,8 @@ Türbin, kompresör ve lüle için izantropik verim tanımlarını yazınız. Ne
 ? coktan
 Bir kompresörde izantropik iş 244,7 kJ/kg, verim 0,80'dir. Gerçek iş yaklaşık kaç kJ/kg'dır?
 - 195,8
-- 244,7
 * 305,8
+- 244,7
 - 440,5
 - 204,0
 > w_a = w_s/η.
@@ -124,8 +124,8 @@ Bir kompresörde izantropik iş 244,7 kJ/kg, verim 0,80'dir. Gerçek iş yaklaş
 ? coktan
 Hava lüleye 400 K'de ihmal edilebilir hızla girip izantropik olarak genleştiğinde 465 m/s hıza ulaşıyor. Lüle verimi 0,92 ise gerçek çıkış hızı yaklaşık kaç m/s'dir?
 - 428
-* 446
 - 465
+* 446
 - 505
 - 394
 > V₂a = √0,92·465 ≈ 446 m/s.
@@ -134,8 +134,8 @@ Hava lüleye 400 K'de ihmal edilebilir hızla girip izantropik olarak genleşti�
 Hava 100 kPa, 300 K'den 600 kPa, 550 K'ye sıkıştırılıyor (c_p = 1,005, R = 0,287). Entropi değişimi yaklaşık kaç kJ/kg·K'dir?
 - −0,095
 - 0
-* +0,095
 - +0,609
+* +0,095
 - −0,514
 > 1,005 ln(550/300) − 0,287 ln 6 ≈ 0,609 − 0,514.
 
@@ -184,16 +184,16 @@ Hava adyabatik bir lüleye 300 kPa ve 400 K'de ihmal edilebilir hızla girip 100
 ? coktan
 Bir hava kompresörüne 100 kPa, 300 K'de giren hava 800 kPa, 600 K'de çıkıyor (T₂s = 543,4 K, sabit c_p). İzantropik verim yaklaşık kaçtır?
 - 0,72
-* 0,81
 - 0,88
 - 0,91
 - 0,91'den büyük
+* 0,81
 > η = (543,4 − 300)/(600 − 300).
 
 ? coktan
 Bir hava kompresöründe 100 kPa, 300 K'den 800 kPa, 604,3 K'ye adyabatik sıkıştırmada entropi üretimi yaklaşık kaç kJ/kg·K'dir?
-- 0
 * 0,107
+- 0
 - 0,597
 - 0,704
 - −0,107

@@ -5,35 +5,35 @@
 ? coktan
 Otto çevriminde ısı girişi hangi koşulda gerçekleşir?
 - Sabit basınç
-* Sabit hacim
 - Sabit sıcaklık
+* Sabit hacim
 - Sabit entropi
 - Sabit entalpi
 > Buji ateşlemeli motorlarda yanma çok hızlıdır.
 
 ? coktan
 Diesel çevriminde ısı girişi hangi koşulda gerçekleşir?
-* Sabit basınç
 - Sabit hacim
 - Sabit sıcaklık
 - İzantropik
+* Sabit basınç
 - Politropik
 > Yakıt püskürtülürken piston hareket eder.
 
 ? coktan
 Soğuk hava standardı varsayımıyla Otto çevriminin verimi neye bağlıdır?
 - Yalnızca ısı girişine
-* Yalnızca sıkıştırma oranına (ve k'ya)
 - Yalnızca en yüksek sıcaklığa
 - Motor hacmine
 - Devir sayısına
+* Yalnızca sıkıştırma oranına (ve k'ya)
 > η = 1 − 1/r^(k−1).
 
 ? coktan
 Gaz türbinlerinin ideal çevrimi hangisidir?
+* Brayton
 - Otto
 - Diesel
-* Brayton
 - Rankine
 - Carnot
 > Kompresör, yanma odası, türbin.
@@ -50,8 +50,8 @@ Sıkıştırma oranı 8 olan ideal Otto çevriminin verimi yaklaşık kaçtır (
 ? coktan
 Brayton çevriminde geri iş oranı nedir?
 - w_net/q_giriş
-* w_kompresör/w_türbin
 - w_türbin/w_kompresör
+* w_kompresör/w_türbin
 - q_çıkış/q_giriş
 - P₂/P₁
 > Gaz türbinlerinde %40–80 arasındadır.
@@ -101,25 +101,25 @@ Otto çevriminin dört sürecini sırayla yazıp her süreçteki ısı ve iş et
 ? coktan
 r = 18 ve r_c = 2 olan ideal Diesel çevriminin verimi yaklaşık kaçtır (k = 1,4)?
 - %56,5
-* %63,2
 - %68,5
 - %44,8
+* %63,2
 - %72,0
 > η = 1 − (1/18^0,4)·(2^1,4 − 1)/(1,4·1).
 
 ? coktan
 İdeal Brayton çevriminde T₁ = 300 K, T₃ = 1300 K, r_p = 8 ise net iş yaklaşık kaç kJ/kg'dır?
 - 244,7
-* 340,6
 - 585,3
 - 760,3
 - 192,0
+* 340,6
 > w_T − w_K = 585,3 − 244,7.
 
 ? coktan
 Gaz türbinlerinde kompresör ve türbin verimlerinin çevrim verimine etkisi neden büyüktür?
-- Isı girişi küçük olduğu için
 * Geri iş oranı yüksek olduğu için
+- Isı girişi küçük olduğu için
 - Çalışma akışkanı sıvı olduğu için
 - Basınç oranı düşük olduğu için
 - Rejeneratör olduğu için
@@ -128,8 +128,8 @@ Gaz türbinlerinde kompresör ve türbin verimlerinin çevrim verimine etkisi ne
 ? coktan
 Rejeneratörlü Brayton çevriminde rejeneratör neyi azaltır?
 - Net işi
-- Kompresör işini
 * Yanma odasında gereken ısı girişini
+- Kompresör işini
 - Türbin işini
 - Basınç oranını
 > Egzozun ısısı kompresör çıkışındaki havaya aktarılır.
@@ -188,19 +188,19 @@ T₁ = 300 K, T₃ = 1300 K olan ideal Brayton çevriminde net işi en büyük y
 ? coktan
 İdeal rejeneratörlü Brayton çevriminde T₁ = 300 K, T₃ = 1300 K, r_p = 8 ise verim yaklaşık kaçtır?
 - %44,8
-* %58,2
 - %76,9
 - %35,6
+* %58,2
 - %27,4
 > η = 1 − (300/1300)·8^0,2857.
 
 ? coktan
 r = 16 olan ideal Diesel çevriminde T₁ = 300 K ve q_giriş = 1000 kJ/kg ise kesme oranı yaklaşık kaçtır?
 - 1,5
-* 2,09
 - 2,5
 - 3,0
 - 1,1
+* 2,09
 > T₂ ≈ 909,4 K; T₃ = T₂ + 1000/1,005 ≈ 1904,5 K; r_c = T₃/T₂ ≈ 2,09.
 
 ? dy

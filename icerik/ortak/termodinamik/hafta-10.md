@@ -6,27 +6,27 @@
 1000 K ve 300 K'deki depolar arasında çalışan bir Carnot ısı makinesinin verimi kaçtır?
 - %30
 - %43
-* %70
 - %100
+* %70
 - %77
 > η = 1 − 300/1000.
 
 ? coktan
 Carnot çevrimi hangi süreçlerden oluşur?
 - İki sabit basınç, iki sabit hacim
-* İki tersinir izotermal, iki tersinir adyabatik
 - İki izotermal, iki sabit hacim
 - İki adyabatik, iki sabit basınç
 - Dört izotermal
+* İki tersinir izotermal, iki tersinir adyabatik
 > Isı yalnızca izotermal süreçlerde alınır/verilir.
 
 ? coktan
 Aşağıdakilerden hangisi bir tersinmezlik kaynağı DEĞİLDİR?
+* Sonsuz yavaş, sürtünmesiz yarı-dengeli genleşme
 - Sürtünme
 - Sonlu sıcaklık farkıyla ısı geçişi
 - Serbest genleşme
 - İki gazın karışması
-* Sonsuz yavaş, sürtünmesiz yarı-dengeli genleşme
 > Bu tersinir sürecin tanımına yakındır.
 
 ? coktan
@@ -40,9 +40,9 @@ Tersinir bir ısı makinesi için Q_H/Q_L oranı neye eşittir?
 
 ? coktan
 Carnot buzdolabının COP'u hangi bağıntıyla verilir?
-* T_L/(T_H − T_L)
 - T_H/(T_H − T_L)
 - 1 − T_L/T_H
+* T_L/(T_H − T_L)
 - T_H/T_L
 - (T_H − T_L)/T_L
 > COP_R,tr = 1/(T_H/T_L − 1).
@@ -51,8 +51,8 @@ Carnot buzdolabının COP'u hangi bağıntıyla verilir?
 Carnot verimi hesaplanırken sıcaklıklar hangi birimde olmalıdır?
 - °C
 - °F
-* K
 - Fark etmez
+* K
 - J
 > Oranlar mutlak sıcaklıkla anlamlıdır.
 
@@ -107,16 +107,16 @@ Carnot ilkelerini yazınız.
 Bir mucit 800 K ve 300 K arasında çalışan, 1000 kJ ısı alıp 700 kJ iş üreten bir makine iddia ediyor. Bu iddia için ne söylenebilir?
 - Tersinirdir
 - Tersinmezdir ama mümkündür
-* İmkânsızdır
 - Birinci yasayı ihlal eder
 - Verimi %62,5'tir
+* İmkânsızdır
 > η = 0,70 > η_tr = 0,625.
 
 ? coktan
 Ev 21 °C'de, dış hava −5 °C'dedir. Isı pompasının en yüksek COP'u yaklaşık kaçtır?
+* 11,3
 - 0,91
 - 4,2
-* 11,3
 - 26
 - 1,09
 > 294,15/26 ≈ 11,3.
@@ -132,9 +132,9 @@ Jeotermal bir kaynak 140 °C'de, çevre 20 °C'dedir. Bu kaynaktan elde edilebil
 
 ? coktan
 Carnot verimini artırmak için hangisi yapılmalıdır?
-* T_H artırılmalı veya T_L azaltılmalı
 - T_H azaltılmalı
 - T_L artırılmalı
+* T_H artırılmalı veya T_L azaltılmalı
 - Çalışma akışkanı değiştirilmeli
 - Çevrim hızlandırılmalı
 > η = 1 − T_L/T_H.
@@ -184,9 +184,9 @@ Bir Carnot ısı makinesi 27 °C'deki göle 120 kJ ısı atıyor ve verimi %60't
 ? coktan
 1000 K ve 300 K arasında seri bağlı iki Carnot makinesi eşit verimle çalışıyor. Ara sıcaklık yaklaşık kaç K'dir?
 - 650
-* 548
 - 700
 - 500
+* 548
 - 400
 > T_ara/1000 = 300/T_ara ⇒ T_ara = √(300 000) ≈ 548 K.
 
@@ -194,16 +194,16 @@ Bir Carnot ısı makinesi 27 °C'deki göle 120 kJ ısı atıyor ve verimi %60't
 Bir mucit, 25 °C'lik ortamda −20 °C'yi COP = 6 ile koruyan bir dondurucu iddia ediyor. Doğru değerlendirme hangisidir?
 - Tersinirdir
 - Tersinmezdir, mümkündür
-* İmkânsızdır (COP_tr ≈ 5,63)
 - Birinci yasayı ihlal eder
 - Ek bilgi olmadan karar verilemez
+* İmkânsızdır (COP_tr ≈ 5,63)
 > COP_tr = 253,15/45 ≈ 5,63 < 6.
 
 ? coktan
 1000 K–300 K arasında çalışan bir Carnot makinesi, ürettiği işle 263 K'deki bir soğuk odayı 300 K'lik ortama karşı soğutan Carnot soğutucusunu çalıştırıyor. Makineye verilen her 1 kJ ısı için soğuk odadan yaklaşık kaç kJ ısı çekilir?
+* 5,0
 - 0,7
 - 1,0
-* 5,0
 - 7,1
 - 0,14
 > W = 0,7 kJ; COP_tr = 263,15/36,85 ≈ 7,14 ⇒ Q_L ≈ 5,0 kJ.

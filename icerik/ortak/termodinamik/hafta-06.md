@@ -13,9 +13,9 @@ Oda sıcaklığında hava için c_p ve c_v yaklaşık kaçtır (kJ/kg·K)?
 
 ? coktan
 İdeal gazlarda c_p ile c_v arasındaki bağıntı hangisidir?
-* c_p − c_v = R
 - c_p + c_v = R
 - c_p/c_v = R
+* c_p − c_v = R
 - c_p·c_v = R
 - c_p = c_v
 > k = c_p/c_v.
@@ -24,8 +24,8 @@ Oda sıcaklığında hava için c_p ve c_v yaklaşık kaçtır (kJ/kg·K)?
 Havanın özgül ısılar oranı k yaklaşık kaçtır?
 - 1,0
 - 1,2
-* 1,4
 - 1,67
+* 1,4
 - 2,0
 > 1,005/0,718 ≈ 1,4.
 
@@ -33,16 +33,16 @@ Havanın özgül ısılar oranı k yaklaşık kaçtır?
 İdeal bir gazın iç enerjisi neye bağlıdır?
 - Yalnızca basınca
 - Yalnızca hacme
-* Yalnızca sıcaklığa
 - Basınç ve hacme
 - Kütleye ve basınca
+* Yalnızca sıcaklığa
 > u = u(T) (Joule deneyi).
 
 ? coktan
 Sıkıştırılamaz maddeler (katı ve sıvılar) için hangisi doğrudur?
+* c_p = c_v = c
 - c_p > c_v
 - c_p < c_v
-* c_p = c_v = c
 - c_v = 0
 - c = R
 > Hacim değişmediği için iki özgül ısı eşittir.
@@ -106,34 +106,34 @@ Havanın molar kütlesi 28,97 kg/kmol'dür. c_p = 1,005 ve c_v = 0,718 kJ/kg·K 
 ? coktan
 5 kg demir (c = 0,45) 300 °C'de, 20 kg su (c = 4,18) 20 °C'de yalıtılmış kapta dengeye geliyor. Son sıcaklık yaklaşık kaç °C'dir?
 - 20,0
-* 27,3
 - 45,6
+* 27,3
 - 160
 - 33,8
 > 2,25(T − 300) + 83,6(T − 20) = 0 ⇒ T ≈ 27,3 °C.
 
 ? coktan
 Yalıtılmış rijit bir kapta ideal gaz, bölmenin diğer tarafındaki vakuma serbestçe genleşiyor. Sıcaklığı nasıl değişir?
-* Değişmez
 - Artar
 - Azalır
 - Hacimle orantılı azalır
+* Değişmez
 - Basınçla orantılı artar
 > Q = W = 0 ⇒ ΔU = 0 ⇒ ideal gazda T sabit.
 
 ? coktan
 Havanın 300 K'den 500 K'ye ısıtılmasında tablolardan Δu = 145,42 kJ/kg, sabit c_v = 0,718 ile 143,6 kJ/kg bulunuyor. Hata yaklaşık yüzde kaçtır?
 - 0,1
-* 1,3
 - 5
 - 10
 - 25
+* 1,3
 > (145,42 − 143,6)/145,42 ≈ %1,3.
 
 ? coktan
 Bir sıvının sabit sıcaklıkta basıncı artırıldığında entalpi değişimi hangi bağıntıyla bulunur?
-- cΔT
 * vΔP
+- cΔT
 - c_pΔT
 - RΔT
 - 0
@@ -184,8 +184,8 @@ Pistonlu bir silindirde 25 L hava 300 kPa ve 27 °C'dedir. İçerideki 120 V'luk
 ? coktan
 Yalıtılmış rijit bir tankta bölmenin bir yanında 1 kg hava 400 K'de, diğer yanında 2 kg hava 300 K'dedir. Bölme kaldırılırsa son sıcaklık kaç K olur?
 - 300
-- 350
 * 333,3
+- 350
 - 366,7
 - 400
 > Aynı c_v ile: T = (1·400 + 2·300)/3.
@@ -201,10 +201,10 @@ Yalıtılmış rijit bir tankta bölmenin bir yanında 1 kg hava 400 K'de, diğe
 
 ? coktan
 Politropik sıkıştırmada (ideal gaz) n < k ise ısı geçişi hangi yöndedir?
-* Sistemden çevreye
 - Çevreden sisteme
 - Sıfır
 - n'den bağımsız olarak çevreden sisteme
+* Sistemden çevreye
 - Belirlenemez
 > Adyabatikte n = k; n < k ise daha az ısınır, fazlalık atılır.
 

@@ -4,8 +4,8 @@
 
 ? coktan
 Sınırından kütle geçmeyen ancak ısı ve iş geçebilen sisteme ne ad verilir?
-- Açık sistem
 * Kapalı sistem
+- Açık sistem
 - Yalıtılmış sistem
 - Kontrol hacmi
 - Sürekli akışlı sistem
@@ -14,8 +14,8 @@ Sınırından kütle geçmeyen ancak ısı ve iş geçebilen sisteme ne ad veril
 ? coktan
 Aşağıdakilerden hangisi bir kontrol hacmi (açık sistem) olarak incelenir?
 - Kapalı bir kaptaki gaz
-- Pistonlu silindirde hapsedilmiş hava
 * Buhar türbini
+- Pistonlu silindirde hapsedilmiş hava
 - Kapağı kapalı termos
 - Mühürlü bir şişedeki su
 > Türbinden sürekli akışkan geçer; kütle sınırı aşar.
@@ -24,42 +24,42 @@ Aşağıdakilerden hangisi bir kontrol hacmi (açık sistem) olarak incelenir?
 Aşağıdakilerden hangisi yeğin (intensive) bir özelliktir?
 - Kütle
 - Hacim
-- Toplam iç enerji
 * Sıcaklık
+- Toplam iç enerji
 - Toplam entalpi
 > Yeğin özellikler sistemin büyüklüğünden bağımsızdır: T, P, ρ.
 
 ? coktan
 1 atm kaç kPa'dır?
 - 100
-* 101,325
 - 760
 - 1,013
+* 101,325
 - 10,33
 > 1 atm = 101,325 kPa = 760 mmHg.
 
 ? coktan
 Gösterge basıncı ile mutlak basınç arasındaki ilişki hangisidir?
-* P_mutlak = P_gösterge + P_atm
 - P_mutlak = P_gösterge − P_atm
 - P_mutlak = P_atm − P_gösterge
 - P_mutlak = P_gösterge·P_atm
 - P_mutlak = P_gösterge
+* P_mutlak = P_gösterge + P_atm
 > Gösterge basıncı atmosfere göre ölçülür.
 
 ? coktan
 25 °C kaç kelvindir?
+* 298,15
 - 248,15
 - 25
-* 298,15
 - 77
 - 536,67
 > T(K) = T(°C) + 273,15.
 
 ? coktan
 Termometrelerin dayanağı olan ilke hangisidir?
-* Sıfırıncı yasa
 - Birinci yasa
+* Sıfırıncı yasa
 - İkinci yasa
 - Üçüncü yasa
 - Kütlenin korunumu
@@ -139,25 +139,25 @@ Cıvalı bir manometrede seviye farkı 15 cm, atmosfer basıncı 96 kPa'dır (ρ
 Hidrolik bir krikoda büyük pistonun çapı küçük pistonun 10 katıdır. Kuvvet kazancı kaçtır?
 - 10
 - 20
-* 100
 - 1000
 - 3,16
+* 100
 > F₂/F₁ = A₂/A₁ = (D₂/D₁)² = 100.
 
 ? coktan
 Hangi sıcaklıkta Celsius ve Fahrenheit ölçekleri aynı değeri gösterir?
+* −40
 - 0
 - 32
 - 100
-* −40
 - −273,15
 > T = 1,8T + 32 ⇒ T = −40.
 
 ? coktan
 1 atm'lik basınç kaç metrelik su sütununa karşılık gelir (ρ = 1000 kg/m³)?
 - 0,76
-- 1,0
 * 10,3
+- 1,0
 - 76
 - 101
 > h = 101 325/(1000·9,81) ≈ 10,33 m.
@@ -166,8 +166,8 @@ Hangi sıcaklıkta Celsius ve Fahrenheit ölçekleri aynı değeri gösterir?
 Aşağıdakilerden hangisi yaygın (extensive) bir özelliktir?
 - Basınç
 - Yoğunluk
-- Özgül hacim
 * Hacim
+- Özgül hacim
 - Sıcaklık
 > Hacim kütleyle orantılıdır; özgül özellikler yeğindir.
 
@@ -227,8 +227,8 @@ Barometrede cıva sütunu 740 mm'dir (ρ_cıva = 13 570 kg/m³). Atmosfer basın
 Bir tankta 2 m yağ (SG = 0,8) 3 m su üzerinde durmaktadır; P_atm = 100 kPa. Tank tabanındaki mutlak basınç yaklaşık kaç kPa'dır?
 - 129,4
 - 149,1
-* 145,1
 - 115,7
+* 145,1
 - 105,0
 > 100 + 800·9,81·2/1000 + 1000·9,81·3/1000 = 100 + 15,7 + 29,4 ≈ 145,1 kPa.
 
@@ -236,16 +236,16 @@ Bir tankta 2 m yağ (SG = 0,8) 3 m su üzerinde durmaktadır; P_atm = 100 kPa. T
 Yeni bir X ölçeğinde suyun donma noktası −10 °X, kaynama noktası 140 °X'tir. 40 °C kaç °X'tir?
 - 40
 - 46
-* 50
 - 60
 - 70
+* 50
 > 100 °C ⇔ 150 °X ⇒ T_X = −10 + 1,5·40 = 50.
 
 ? coktan
 Bir sistemin hal değişiminde aşağıdakilerden hangisi yola bağlı DEĞİLDİR?
+* İç enerji değişimi
 - Yapılan iş
 - Aktarılan ısı
-* İç enerji değişimi
 - Sürtünme kaybı
 - Mil işi
 > İç enerji bir özelliktir; değişimi yalnızca ilk ve son hale bağlıdır.

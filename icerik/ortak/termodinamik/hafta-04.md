@@ -4,9 +4,9 @@
 
 ? coktan
 İdeal gaz denkleminde sıcaklık hangi birimde kullanılır?
+* K
 - °C
 - °F
-* K
 - Herhangi biri
 - kJ
 > Mutlak sıcaklık zorunludur.
@@ -23,8 +23,8 @@ Havanın gaz sabiti R yaklaşık kaç kJ/kg·K'dir?
 ? coktan
 Evrensel gaz sabiti R_u ile gaza özgü sabit R arasındaki ilişki hangisidir?
 - R = R_u·M
-* R = R_u/M
 - R = M/R_u
+* R = R_u/M
 - R = R_u + M
 - R = R_u
 > M molar kütledir.
@@ -32,9 +32,9 @@ Evrensel gaz sabiti R_u ile gaza özgü sabit R arasındaki ilişki hangisidir?
 ? coktan
 Gazlar hangi koşullarda ideal gaz gibi davranır?
 - Yüksek basınç, düşük sıcaklık
-* Düşük basınç, yüksek sıcaklık
 - Kritik nokta civarında
 - Doymuş buhar halinde
+* Düşük basınç, yüksek sıcaklık
 - Yalnızca 0 °C'de
 > Moleküller arası etkileşim zayıflar.
 
@@ -42,9 +42,9 @@ Gazlar hangi koşullarda ideal gaz gibi davranır?
 İdeal bir gaz için sıkıştırılabilirlik faktörü Z kaçtır?
 - 0
 - 0,5
-* 1
 - 2
 - Sonsuz
+* 1
 > Z = Pv/RT = 1.
 
 ? coktan
@@ -106,8 +106,8 @@ Pistonlu bir silindirde 0,2 m³ hava 150 kPa ve 27 °C'dedir. Hava sabit basın�
 ? coktan
 Bir lastikte mutlak basınç 25 °C'de 310 kPa'dır. Hacim sabit kalırsa 50 °C'de mutlak basınç yaklaşık kaç kPa olur?
 - 286
-- 310
 * 336
+- 310
 - 620
 - 360
 > P₂ = 310·323,15/298,15 ≈ 336 kPa.
@@ -115,8 +115,8 @@ Bir lastikte mutlak basınç 25 °C'de 310 kPa'dır. Hacim sabit kalırsa 50 °C
 ? coktan
 1 MPa ve 300 °C'deki su buharının tablo özgül hacmi 0,25799 m³/kg'dır. İdeal gaz denklemi (R = 0,4615) ile hata yaklaşık yüzde kaçtır?
 - 0,5
-* 2,5
 - 10
+* 2,5
 - 17,5
 - 35
 > v_ideal = 0,4615·573,15/1000 ≈ 0,2645; (0,2645 − 0,2580)/0,2580 ≈ %2,5.
@@ -124,19 +124,19 @@ Bir lastikte mutlak basınç 25 °C'de 310 kPa'dır. Hacim sabit kalırsa 50 °C
 ? coktan
 Bir gazın indirgenmiş basıncı nasıl tanımlanır?
 - P_kr/P
-* P/P_kr
 - P − P_kr
 - P·P_kr
+* P/P_kr
 - PV/RT
 > P_R = P/P_kr.
 
 ? coktan
 Van der Waals denklemindeki a/v² terimi neyi hesaba katar?
 - Moleküllerin hacmini
-* Moleküller arası çekim kuvvetlerini
 - Gazın kinetik enerjisini
 - Kritik sıcaklığı
 - Çarpışmaların esnekliğini
+* Moleküller arası çekim kuvvetlerini
 > b ise moleküllerin kapladığı hacmi temsil eder.
 
 ? dy
@@ -188,9 +188,9 @@ Bir kompresör 400 K ve 150 kPa'da 2 kg/s hava basmaktadır. Hacimsel debiyi bul
 
 ? coktan
 A tankı (1 m³, 400 kPa, 27 °C hava) ile B tankı (0,5 m³, 100 kPa, 77 °C hava) birleştiriliyor; son sıcaklık 25 °C. Son basınç yaklaşık kaç kPa'dır?
+* 293
 - 250
 - 300
-* 293
 - 350
 - 400
 > m_A ≈ 4,643, m_B ≈ 0,498 kg; P = 5,141·0,287·298,15/1,5 ≈ 293 kPa.
@@ -207,8 +207,8 @@ Azot için T_kr = 126,2 K, P_kr = 3,39 MPa'dır. 10 MPa ve 150 K'de T_R ve P_R y
 ? coktan
 Van der Waals sabiti b neyi temsil eder?
 - Moleküller arası çekim
-* Moleküllerin kendilerinin kapladığı hacim
 - Gazın molar kütlesi
+* Moleküllerin kendilerinin kapladığı hacim
 - Kritik basınç
 - Sıkıştırılabilirlik faktörü
 > v − b: moleküllerin hareket edebileceği hacim.

@@ -5,25 +5,25 @@
 ? coktan
 Hareketli sınır işi P-V diyagramında neye karşılık gelir?
 - Eğrinin eğimine
-* Süreç eğrisinin altındaki alana
 - Eğrinin uzunluğuna
 - Basınç eksenine olan uzaklığa
+* Süreç eğrisinin altındaki alana
 - Sıcaklık değişimine
 > W_b = ∫P dV.
 
 ? coktan
 Rijit bir tankta gerçekleşen bir süreçte sınır işi nedir?
-* Sıfır
 - PV
 - P(V₂ − V₁)
 - mRT
 - Q
+* Sıfır
 > Hacim değişmediği için dV = 0.
 
 ? coktan
 Sabit basınçta hacmi 0,2 m³'ten 0,5 m³'e çıkan bir gaz 300 kPa'dadır. Sınır işi kaç kJ'dir?
-- 60
 * 90
+- 60
 - 150
 - 210
 - 30
@@ -31,8 +31,8 @@ Sabit basınçta hacmi 0,2 m³'ten 0,5 m³'e çıkan bir gaz 300 kPa'dadır. Sı
 
 ? coktan
 Politropik süreçte (PVⁿ = C) n = 0 hangi süreci temsil eder?
-* Sabit basınç
 - Sabit hacim
+* Sabit basınç
 - İzotermal
 - Adyabatik
 - İzantropik
@@ -41,18 +41,18 @@ Politropik süreçte (PVⁿ = C) n = 0 hangi süreci temsil eder?
 ? coktan
 Sabit basınçlı yarı-dengeli bir süreçte (başka iş yok) ısı hangisine eşittir?
 - ΔU
-* ΔH
 - W_b
+* ΔH
 - PΔV
 - ΔKE
 > Q = ΔU + PΔV = ΔH.
 
 ? coktan
 Genleşen bir gazın yaptığı sınır işinin işareti nedir (sistem iş yapıyor)?
-* Pozitif (iş çıkışı)
 - Negatif (iş girişi)
 - Sıfır
 - Sıcaklığa bağlı
+* Pozitif (iş çıkışı)
 - Belirsiz
 > Genleşmede sistem çevreye iş yapar.
 
@@ -106,16 +106,16 @@ Politropik üs n'nin 0, 1, k ve ∞ değerleri hangi süreçlere karşılık gel
 ? coktan
 100 kPa'da 0,4 m³ ideal gaz izotermal olarak 0,1 m³'e sıkıştırılıyor. Sınır işi yaklaşık kaç kJ'dir?
 - −30,0
-* −55,5
 - −40,0
 - 55,5
 - −120
+* −55,5
 > W_b = P₁V₁ ln(V₂/V₁) = 40·ln 0,25 ≈ −55,5 kJ.
 
 ? coktan
 Rijit bir tanktaki suya 0 iş ile 50 kJ ısı veriliyor. İç enerji değişimi kaç kJ'dir?
-- 0
 * 50
+- 0
 - −50
 - 100
 - Tablosuz bulunamaz
@@ -132,9 +132,9 @@ Gaz 200 kPa, 0,05 m³ halinden PV^1,3 = C ile 0,2 m³'e genleşiyor. Son basın�
 
 ? coktan
 İzotermal genleşmede ideal gazın iç enerjisi nasıl değişir?
-* Değişmez
 - Artar
 - Azalır
+* Değişmez
 - Hacimle orantılı artar
 - Basınçla orantılı artar
 > İdeal gazda u yalnızca T'ye bağlıdır; Q = W.
@@ -189,19 +189,19 @@ Bir önceki sorudaki ısıtma (2 kg su buharı, 400 kPa, 200 °C → 300 °C, Δ
 ? coktan
 0,5 m³'lük rijit tankta 200 kPa, 250 °C'de su buharı vardır (v = 1,1989 m³/kg, u = 2731,4 kJ/kg). 100 °C'ye soğutulduğunda (u₂ ≈ 1915 kJ/kg) atılan ısı yaklaşık kaç kJ'dir?
 - 170
-* 340
 - 816
 - 408
+* 340
 - 1140
 > m ≈ 0,417 kg; Q = 0,417·(1915 − 2731,4) ≈ −340 kJ.
 
 ? coktan
 0,2 kg hava 100 kPa, 300 K'den PV^1,25 = C ile 800 kPa'ya sıkıştırılıyor. Son sıcaklık yaklaşık kaç K'dir?
 - 375
-* 455
 - 543
 - 600
 - 2400
+* 455
 > T₂ = T₁(P₂/P₁)^((n−1)/n) = 300·8^0,2 ≈ 455 K.
 
 ? coktan

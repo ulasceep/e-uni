@@ -24,24 +24,24 @@ Clausius eşitsizliği hangisidir?
 Tersinir ve adyabatik bir süreç için hangisi doğrudur?
 - Sıcaklık sabittir
 - Basınç sabittir
-* Entropi sabittir
 - Entalpi sabittir
+* Entropi sabittir
 - İç enerji sabittir
 > İzantropik süreç.
 
 ? coktan
 Yalıtılmış bir sistemde entropi üretimi için hangisi doğrudur?
-* S_üretim ≥ 0
 - S_üretim ≤ 0
 - S_üretim = 0 her zaman
 - S_üretim negatif olabilir
 - S_üretim kütleyle orantılıdır
+* S_üretim ≥ 0
 > Entropi artışı ilkesi.
 
 ? coktan
 İçten tersinir bir süreçte T-s diyagramında eğrinin altındaki alan neyi verir?
-- İşi
 * Isı geçişini
+- İşi
 - Entalpi değişimini
 - İç enerji değişimini
 - Basınç değişimini
@@ -50,8 +50,8 @@ Yalıtılmış bir sistemde entropi üretimi için hangisi doğrudur?
 ? coktan
 T-s diyagramında Carnot çevrimi hangi şekildedir?
 - Daire
-- Üçgen
 * Dikdörtgen
+- Üçgen
 - Elips
 - Yamuk
 > İki izotermal (yatay), iki izantropik (düşey) çizgi.
@@ -115,26 +115,26 @@ Bir ısı makinesi 600 K'den 1000 kJ alıp 300 K'ye 400 kJ atıyor. Clausius eş
 ? coktan
 150 °C'de 1 kg doymuş sıvı su doymuş buhara dönüşüyor (h_fg = 2113,7 kJ/kg). Entropi değişimi yaklaşık kaç kJ/kg·K'dir?
 - 14,09
-* 4,995
 - 2,114
 - 7,07
+* 4,995
 - 0,354
 > s_fg = h_fg/T = 2113,7/423,15.
 
 ? coktan
 Su buharı izantropik olarak genleşiyor; s₂ = 7,1292, s_f = 0,7549, s_fg = 7,2522 kJ/kg·K. Kuruluk derecesi yaklaşık kaçtır?
 - 0,983
-* 0,879
 - 0,754
 - 0,121
 - 1,000
+* 0,879
 > x = (7,1292 − 0,7549)/7,2522.
 
 ? coktan
 Bir adyabatik süreçte sistemin entropisi azalmışsa ne söylenebilir?
+* Süreç imkânsızdır
 - Süreç tersinirdir
 - Süreç tersinmezdir
-* Süreç imkânsızdır
 - Süreç izotermaldir
 - Süreç izobariktir
 > Adyabatik kapalı sistemde ΔS = S_üretim ≥ 0.
@@ -183,8 +183,8 @@ T-s diyagramında izotermal, izantropik, sabit basınç ve sabit hacim süreçle
 
 ? coktan
 Rijit, yalıtılmış bir kapta bulunan bir gaz karıştırıcıyla karıştırılıyor. Gazın entropisi için ne söylenebilir?
-* Artar
 - Azalır
+* Artar
 - Değişmez
 - Önce artar sonra azalır
 - Sıfır olur
@@ -193,8 +193,8 @@ Rijit, yalıtılmış bir kapta bulunan bir gaz karıştırıcıyla karıştır�
 ? coktan
 Bir sistem içten tersinir izotermal bir süreçte 300 K'de 600 kJ ısı veriyor. Sistemin entropi değişimi kaç kJ/K'dir?
 - +2
-* −2
 - −0,5
+* −2
 - 0
 - −180
 > ΔS = Q/T = −600/300.
@@ -203,8 +203,8 @@ Bir sistem içten tersinir izotermal bir süreçte 300 K'de 600 kJ ısı veriyor
 Bir süreç için S_üretim = −0,1 kJ/K bulunmuştur. Bu ne anlama gelir?
 - Süreç tersinirdir
 - Süreç tersinmezdir
-* Süreç gerçekleşemez
 - Hesap birimi yanlıştır
+* Süreç gerçekleşemez
 - Isı geçişi sıfırdır
 > Entropi üretimi negatif olamaz.
 

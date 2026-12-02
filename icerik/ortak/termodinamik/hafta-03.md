@@ -5,8 +5,8 @@
 ? coktan
 Doymuş sıvı–buhar karışımı bölgesinde sabit basınçta ısı verildiğinde sıcaklık nasıl değişir?
 - Artar
-- Azalır
 * Sabit kalır
+- Azalır
 - Önce artar sonra azalır
 - Sıfıra iner
 > Faz değişimi sırasında T = T_doy sabittir.
@@ -14,8 +14,8 @@ Doymuş sıvı–buhar karışımı bölgesinde sabit basınçta ısı verildiğ
 ? coktan
 Kuruluk derecesi x neyi ifade eder?
 - Sıvı kütlesinin buhar kütlesine oranı
-* Buhar kütlesinin toplam kütleye oranı
 - Buhar hacminin toplam hacme oranı
+* Buhar kütlesinin toplam kütleye oranı
 - Sıvı hacminin toplam hacme oranı
 - Basıncın kritik basınca oranı
 > x = m_g/m_toplam.
@@ -23,19 +23,19 @@ Kuruluk derecesi x neyi ifade eder?
 ? coktan
 Doymuş sıvı ve doymuş buhar eğrilerinin birleştiği noktaya ne ad verilir?
 - Üçlü nokta
-* Kritik nokta
 - Kaynama noktası
 - Çiğ noktası
+* Kritik nokta
 - Donma noktası
 > Kritik noktada h_fg = 0'dır.
 
 ? coktan
 Entalpinin tanımı hangisidir?
 - h = u − Pv
-* h = u + Pv
 - h = Pv
 - h = u/P
 - h = u·v
+* h = u + Pv
 > Entalpi, iç enerji ile akış enerjisinin toplamıdır.
 
 ? coktan
@@ -49,8 +49,8 @@ Verilen basınçta sıcaklığı doyma sıcaklığından düşük olan su hangi 
 
 ? coktan
 Basınç arttıkça suyun kaynama sıcaklığı nasıl değişir?
-* Artar
 - Azalır
+* Artar
 - Değişmez
 - Önce azalır sonra artar
 - Sıfır olur
@@ -106,8 +106,8 @@ Sıkıştırılmış sıvı, doymuş sıvı, doymuş buhar ve kızgın buhar hal
 ? coktan
 150 °C'de x = 0,6 olan doymuş su karışımının özgül hacmi yaklaşık kaçtır? (v_f = 0,001091, v_g = 0,39245 m³/kg)
 - 0,1570
-* 0,2359
 - 0,3925
+* 0,2359
 - 0,2355
 - 0,1574
 > v = v_f + x(v_g − v_f) = 0,001091 + 0,6·0,39136 ≈ 0,2359 m³/kg.
@@ -117,26 +117,26 @@ Sıkıştırılmış sıvı, doymuş sıvı, doymuş buhar ve kızgın buhar hal
 - Sıkıştırılmış sıvı
 - Doymuş sıvı
 - Doymuş karışım
-- Doymuş buhar
 * Kızgın buhar
+- Doymuş buhar
 > T > T_doy.
 
 ? coktan
 500 kPa ve 120 °C'deki su hangi haldedir? (500 kPa'da T_doy = 151,83 °C)
-* Sıkıştırılmış sıvı
 - Doymuş karışım
 - Doymuş buhar
 - Kızgın buhar
 - Doymuş sıvı
+* Sıkıştırılmış sıvı
 > T < T_doy.
 
 ? coktan
 1 MPa'da u = 2900 kJ/kg olan su hangi haldedir? (1 MPa'da u_f = 761,4, u_g = 2582,8 kJ/kg)
+* Kızgın buhar
 - Sıkıştırılmış sıvı
 - Doymuş karışım
 - Doymuş sıvı
 - Doymuş buhar
-* Kızgın buhar
 > u > u_g.
 
 ? coktan
@@ -203,8 +203,8 @@ Deniz seviyesinden yüksek bir şehirde atmosfer basıncı 79,5 kPa'dır (T_doy 
 ? coktan
 1 MPa ve 300 °C'deki su buharı (v = 0,25799 m³/kg) rijit bir tankta soğutuluyor. 100 kPa'ya düştüğünde kuruluk derecesi yaklaşık kaçtır? (100 kPa: v_f = 0,001043, v_g = 1,6939 m³/kg)
 - 0,0518
-* 0,152
 - 0,258
+* 0,152
 - 0,848
 - 1,00
 > v sabit: x = (0,25799 − 0,001043)/1,6929 ≈ 0,152.
@@ -213,18 +213,18 @@ Deniz seviyesinden yüksek bir şehirde atmosfer basıncı 79,5 kPa'dır (T_doy 
 Rijit tankta 0,1 m³ hacmin yarısı doymuş sıvı, yarısı doymuş buhardır (1 MPa: v_f = 0,001127, v_g = 0,19436 m³/kg). Kuruluk derecesi yaklaşık kaçtır?
 - 0,50
 - 0,994
-* 0,0058
 - 0,0254
+* 0,0058
 - 0,20
 > m_f = 0,05/0,001127 ≈ 44,4 kg, m_g = 0,05/0,19436 ≈ 0,257 kg ⇒ x ≈ 0,0058.
 
 ? coktan
 Hangi koşulda belirgin bir faz değişimi (kaynama) gözlenmez?
 - Üçlü nokta basıncında
-* Kritik basıncın üstündeki basınçlarda
 - Atmosfer basıncında
 - Vakumda
 - Doymuş sıvı halinde
+* Kritik basıncın üstündeki basınçlarda
 > Kritik üstü (süperkritik) bölgede sıvı ve buhar ayırt edilemez.
 
 ? dy
