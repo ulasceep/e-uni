@@ -256,5 +256,5 @@ Hidrojen atomunda n = 5 → n = 2 geçişinin dalga boyunu bulunuz ve rengini be
 
 ? klasik
 Hidrojen atomu temel hâldeyken (n = 1) 97,2 nm'lik bir foton soğuruyor. (a) Elektronun çıktığı düzeyi bulunuz. (b) Elektron bu düzeyden temel hâle dönerken kaç farklı dalga boyunda ışık yayılabilir (tüm olası basamaklı yollar)? (c) Bunlardan hangisi en uzun dalga boyludur?
-= (a) E = hc/λ = 2,045 × 10⁻¹⁸ J = R_H(1 − 1/n²) ⇒ 1/n² = 1 − 0,9385 = 0,0615 ⇒ n = 4. (b) Olası geçişler: 4→3, 4→2, 4→1, 3→2, 3→1, 2→1 ⇒ 6 farklı çizgi. (c) En küçük enerji farkı 4→3 ⇒ en uzun dalga boyu (1875 nm, kızılötesi). Puanlama: (a) 4, (b) 3, (c) 3.
+= (a) E = hc/λ = 2,044 × 10⁻¹⁸ J = R_H(1 − 1/n²) ⇒ 1/n² = 1 − 0,938 = 0,062 ⇒ n = 4. (b) Olası geçişler: 4→3, 4→2, 4→1, 3→2, 3→1, 2→1 ⇒ 6 farklı çizgi. (c) En küçük enerji farkı 4→3 ⇒ en uzun dalga boyu (1875 nm, kızılötesi). Puanlama: (a) 4, (b) 3, (c) 3.
 > n düzeyinden olası çizgi sayısı n(n − 1)/2.
