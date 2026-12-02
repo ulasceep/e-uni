@@ -72,9 +72,9 @@ Z < 1 ise gerçek gazın hacmi, aynı P ve T'deki ideal gaz hacminden küçükt�
 > Z = v_gerçek/v_ideal.
 
 ? dy
-İdeal gaz denkleminde gösterge basıncı kullanılabilir.
-= yanlış
-> Mutlak basınç kullanılmalıdır.
+Aynı P ve T'de bulunan, eşit hacimli iki farklı ideal gaz aynı sayıda mol içerir.
+= doğru
+> n = PV/(R_uT); gazın türüne bağlı değildir (Avogadro).
 
 ? klasik
 4 m × 5 m × 3 m boyutlarındaki bir odada 100 kPa ve 25 °C'de hava vardır (R = 0,287 kJ/kg·K). Odadaki havanın kütlesini bulunuz.
