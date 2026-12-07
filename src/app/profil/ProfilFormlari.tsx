@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import Ikon from "@/components/Ikon";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
 
@@ -33,8 +34,8 @@ export default function ProfilFormlari({ universite, bolumAdi, sinif, enFazlaSin
       }}>
         <p className="font-bold">Okul bilgileri</p>
         <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
-          <div><dt className="text-slate-500">Üniversite</dt><dd className="font-semibold">{universite} 🔒</dd></div>
-          <div><dt className="text-slate-500">Bölüm</dt><dd className="font-semibold">{bolumAdi} 🔒</dd></div>
+          <div><dt className="text-slate-500">Üniversite</dt><dd className="font-semibold">{universite} <Ikon ad="kilit" boyut={14} className="align-[-2px] text-slate-500" /></dd></div>
+          <div><dt className="text-slate-500">Bölüm</dt><dd className="font-semibold">{bolumAdi} <Ikon ad="kilit" boyut={14} className="align-[-2px] text-slate-500" /></dd></div>
         </dl>
         <div className="mt-4 flex flex-wrap items-end gap-3">
           <label className="text-sm font-semibold">Sınıf

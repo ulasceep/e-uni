@@ -3,12 +3,13 @@ import { sql } from "./db";
 import { bolumDersleri, tumDersler } from "./depo";
 import { ogrencininDersleri } from "./okulMufredati";
 import type { Profil } from "./uyelik";
+import type { IkonAdi } from "@/components/Ikon";
 
 export type KampusTuru = "soru" | "sinav" | "not";
-export const KAMPUS_TURLERI: Record<KampusTuru, { ad: string; cogul: string; ikon: string; renk: string; aciklama: string }> = {
-  soru: { ad: "Soru", cogul: "Sorular", ikon: "❓", renk: "bg-mavi-100 text-mavi-800", aciklama: "Takıldığın bir konuyu ya da soruyu sor" },
-  sinav: { ad: "Sınav deneyimi", cogul: "Sınav deneyimleri", ikon: "🎯", renk: "bg-seftali text-seftali-koyu", aciklama: "Sınavda neler çıktı, hoca nasıl sordu?" },
-  not: { ad: "Not / ipucu", cogul: "Notlar", ikon: "📝", renk: "bg-nane text-nane-koyu", aciklama: "Kendi notunu, özetini ya da ipucunu paylaş" },
+export const KAMPUS_TURLERI: Record<KampusTuru, { ad: string; cogul: string; ikon: IkonAdi; renk: string; aciklama: string }> = {
+  soru: { ad: "Soru", cogul: "Sorular", ikon: "soru", renk: "bg-mavi-100 text-mavi-800", aciklama: "Takıldığın bir konuyu ya da soruyu sor" },
+  sinav: { ad: "Sınav deneyimi", cogul: "Sınav deneyimleri", ikon: "hedef", renk: "bg-seftali text-seftali-koyu", aciklama: "Sınavda neler çıktı, hoca nasıl sordu?" },
+  not: { ad: "Not / ipucu", cogul: "Notlar", ikon: "belge", renk: "bg-nane text-nane-koyu", aciklama: "Kendi notunu, özetini ya da ipucunu paylaş" },
 };
 export const SINAV_ADLARI: Record<string, string> = { vize: "Vize", final: "Final", butunleme: "Bütünleme", quiz: "Quiz", odev: "Ödev / proje" };
 export const SORU_TIPLERI: Record<string, string> = { klasik: "Klasik", coktan: "Çoktan seçmeli", dy: "Doğru / Yanlış", bosluk: "Boşluk doldurma", uygulama: "Uygulama / kod" };

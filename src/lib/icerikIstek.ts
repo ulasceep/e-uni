@@ -121,7 +121,7 @@ async function isteyenlereHaberVer(liste: { id: string; tur: IstekTuru; ders_adi
   for (const r of liste) {
     const ogrenciler = await sql()<{ kullanici_id: string }[]>`select kullanici_id from icerik_istek_destekleri where istek_id = ${r.id}`;
     const m = {
-      baslik: r.tur === "ders" ? "İstediğin ders yayında 🎉" : "İstediğin video yayında 🎬",
+      baslik: r.tur === "ders" ? "İstediğin ders yayında" : "İstediğin video yayında",
       govde: r.tur === "ders" ? `${r.ders_adi} dersinin içerikleri eklendi.` : `${r.ders_adi} · ${r.hafta}. hafta konu anlatım videosu eklendi.`,
       href: istekAdresi(r), etiket: `istek-${r.id}`,
     };

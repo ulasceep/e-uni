@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
@@ -58,7 +59,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
       <p className="mt-3 text-sm font-semibold text-mavi-600">{bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <h1 className="baslik text-3xl sm:text-4xl">{bolum.ad}</h1>
-        {!admin && katalog.length > 0 && !secimYok && !(donemlik && !paketKilitli) && <Link href="/dersler/sec" className="btn-cerceve py-2 text-sm">{paketKilitli ? "🔒 Paket derslerim" : "✎ Derslerimi düzenle"}</Link>}
+        {!admin && katalog.length > 0 && !secimYok && !(donemlik && !paketKilitli) && <Link href="/dersler/sec" className="btn-cerceve py-2 text-sm">{paketKilitli ? "Paket derslerim" : "Derslerimi düzenle"}</Link>}
       </div>
       {donemlik && !paketKilitli && katalog.length > 0 && (
         <div className="mt-4 flex max-w-2xl flex-col gap-3 rounded-2xl border-2 border-marka-seftali/40 bg-seftali/50 p-4 sm:flex-row sm:items-center sm:justify-between">
@@ -74,13 +75,13 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
       )}
       {!erisimVarMi(oturum) && dersler.length > 0 && (
         <p className="mt-4 max-w-2xl rounded-2xl bg-nane/60 px-4 py-3 text-sm text-slate-700">
-          🎁 Her dersin <b>{UCRETSIZ_HAFTA}. haftası ücretsiz.</b> Tüm haftalar için <a href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</a>.
+          <Ikon ad="hediye" boyut={16} className="mr-1 align-[-3px] text-nane-koyu" />Her dersin <b>{UCRETSIZ_HAFTA}. haftası ücretsiz.</b> Tüm haftalar için <a href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</a>.
         </p>
       )}
 
       {katalog.length === 0 && (
         <div className="kart mt-8">
-          <p className="text-4xl" aria-hidden>📚</p>
+          <Ikon ad="kitap" boyut={32} className="text-mavi-600" />
           <h2 className="baslik mt-2 text-2xl">Bu bölümün dersleri isteğe göre hazırlanıyor</h2>
           <p className="mt-1 max-w-2xl text-slate-600">
             İhtiyacın olan dersin adını yaz ve “Dersi iste”ye bas. İsteğin bize ulaşır; dersi konu anlatımı ve sorularıyla hazırlayıp buraya yükleriz, hazır olunca sana haber veririz.
@@ -147,7 +148,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
                 <li key={i.anahtar} className="kart flex flex-col gap-3 p-4">
                   <span className="flex items-start justify-between gap-2">
                     <span className="font-semibold">{i.dersAdi}</span>
-                    <span className={`etiket shrink-0 ${i.durum === "yayinda" ? "bg-nane text-nane-koyu" : i.durum === "hazirlaniyor" ? "bg-lila text-lila-koyu" : "bg-limon text-limon-koyu"}`}>{DURUM_ADI[i.durum]}</span>
+                    <span className={`etiket shrink-0 ${i.durum === "yayinda" ? "bg-nane text-nane-koyu" : i.durum === "hazirlaniyor" ? "bg-mavi-100 text-mavi-700" : "bg-limon text-limon-koyu"}`}>{DURUM_ADI[i.durum]}</span>
                   </span>
                   {i.durum !== "yayinda" && <IstekDugmesi kucuk govde={{ tur: "ders", dersAdi: i.dersAdi }} istendi={i.benim} destek={i.destek} metin="Ben de istiyorum" />}
                 </li>

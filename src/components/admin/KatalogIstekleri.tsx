@@ -20,7 +20,7 @@ export default function KatalogIstekleri({ istekler }: { istekler: Istek[] }) {
           {istekler.map((i) => (
             <li key={i.tur + i.ad} className="flex flex-wrap items-center justify-between gap-2 py-2.5 text-sm">
               <span className="min-w-0">
-                <span className={`etiket mr-2 ${i.tur === "universite" ? "bg-lila text-lila-koyu" : "bg-nane text-nane-koyu"}`}>{i.tur === "universite" ? "Üniversite" : i.duzey === "onlisans" ? "Önlisans" : "Lisans"}</span>
+                <span className={`etiket mr-2 ${i.tur === "universite" ? "bg-mavi-100 text-mavi-700" : "bg-nane text-nane-koyu"}`}>{i.tur === "universite" ? "Üniversite" : i.duzey === "onlisans" ? "Önlisans" : "Lisans"}</span>
                 <b>{i.ad}</b>
                 <span className="text-slate-500"> · {i.ogrenci} öğrenci{i.universiteler.length ? ` · ${i.universiteler.slice(0, 2).join(", ")}${i.universiteler.length > 2 ? "…" : ""}` : ""}</span>
               </span>

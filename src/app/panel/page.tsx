@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
 import { bolumGetir, kullaniciSinavlari, tumDersler } from "@/lib/depo";
 import { toplamPuan } from "@/lib/sinav";
@@ -58,32 +59,32 @@ export default async function PanelSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <h1 className="baslik text-4xl">Merhaba{oturum.profil ? `, ${oturum.profil.ad}` : ""} 👋</h1>
+      <h1 className="baslik text-4xl">Merhaba{oturum.profil ? `, ${oturum.profil.ad}` : ""}</h1>
       <p className="mt-1 text-slate-600">{bolum?.ad}{oturum.profil ? ` · ${oturum.profil.sinif}. sınıf · ${oturum.profil.universite}` : ""}</p>
 
-      <Link href={siradakiAdim.href} className="group mt-6 flex flex-col gap-4 rounded-3xl bg-gradient-to-br from-[#1d5fa8] to-[#5b47c7] p-6 text-white shadow-kabarik transition hover:-translate-y-0.5 sm:flex-row sm:items-center sm:justify-between">
+      <Link href={siradakiAdim.href} className="group mt-6 flex flex-col gap-4 rounded-3xl bg-[#1b3558] p-6 text-white transition-colors hover:bg-[#213f68] sm:flex-row sm:items-center sm:justify-between">
         <span className="min-w-0">
-          <span className="block text-xs font-bold uppercase tracking-wider text-white/80">Sıradaki adımın · {siradakiAdim.ust}</span>
-          <span className="mt-1 block text-xl font-extrabold sm:text-2xl">{siradakiAdim.baslik}</span>
+          <span className="block text-xs font-semibold text-[#ffb08a]">Sıradaki adımın · {siradakiAdim.ust}</span>
+          <span className="mt-1 block text-xl font-bold sm:text-2xl">{siradakiAdim.baslik}</span>
           <span className="mt-1 block text-sm text-white/90">{siradakiAdim.aciklama}</span>
         </span>
-        <span className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-yuzey px-6 py-2.5 font-bold text-mavi-800 transition group-hover:translate-x-0.5 sm:self-auto">{siradakiAdim.dugme} →</span>
+        <span className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-yuzey px-6 py-2.5 font-semibold text-[#1b3558] sm:self-auto">{siradakiAdim.dugme} →</span>
       </Link>
 
       <div className="mt-8 grid gap-5 md:grid-cols-3">
         <div className={`kart border-none ${u.aktif || adminMi(oturum) ? "bg-nane" : "bg-limon"}`}>
           <p className="text-sm font-bold">Üyelik</p>
           {adminMi(oturum) ? (
-            <p className="mt-2 text-2xl font-extrabold text-nane-koyu">Yönetici</p>
+            <p className="mt-2 text-2xl font-bold text-nane-koyu">Yönetici</p>
           ) : u.aktif ? (
             <>
-              <p className="mt-2 text-2xl font-extrabold text-nane-koyu">{u.paketAd ?? "Aktif"}</p>
+              <p className="mt-2 text-2xl font-bold text-nane-koyu">{u.paketAd ?? "Aktif"}</p>
               <p className="text-sm text-nane-koyu">{new Date(u.bitis!).toLocaleDateString("tr-TR")} tarihine kadar · {kalanGun} gün kaldı</p>
               <Link href="/uyelik" className="mt-3 inline-block text-sm font-bold text-nane-koyu underline">Süreyi uzat</Link>
             </>
           ) : (
             <>
-              <p className="mt-2 text-2xl font-extrabold text-limon-koyu">Aktif değil</p>
+              <p className="mt-2 text-2xl font-bold text-limon-koyu">Aktif değil</p>
               <Link href="/uyelik" className="btn-ana mt-3 py-2 text-sm">Üyelik al</Link>
             </>
           )}
@@ -93,49 +94,49 @@ export default async function PanelSayfasi() {
         </div>
         <div className="kart">
           <p className="text-sm font-bold text-slate-500">Çözülen sınav</p>
-          <p className="mt-2 text-4xl font-extrabold">{biten.length}</p>
+          <p className="mt-2 text-4xl font-bold">{biten.length}</p>
         </div>
         <div className="kart">
           <p className="text-sm font-bold text-slate-500">Ortalama puan</p>
-          <p className="mt-2 text-4xl font-extrabold">{ortalama ?? "—"}</p>
+          <p className="mt-2 text-4xl font-bold">{ortalama ?? "—"}</p>
         </div>
       </div>
 
       {plan && defter && (
         <section className="mt-8 grid gap-4 md:grid-cols-3">
-          <Link href="/takvim" className="kart flex items-center gap-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
-            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-lila text-xl">🎯</span>
+          <Link href="/takvim" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="hedef" /></span>
             <span className="min-w-0">
               <span className="block text-sm font-bold text-slate-500">Sıradaki sınav</span>
               {siradaki ? (
                 <>
-                  <span className="block truncate font-extrabold">{siradaki.dersAdi} {SINAV_TURLERI[siradaki.tur].toLocaleLowerCase("tr-TR")}</span>
-                  <span className="block text-sm font-bold text-lila-koyu">{siradaki.kalanGun === 0 ? "Bugün!" : siradaki.kalanGun === 1 ? "Yarın" : `${siradaki.kalanGun} gün kaldı`}</span>
+                  <span className="block truncate font-bold">{siradaki.dersAdi} {SINAV_TURLERI[siradaki.tur].toLocaleLowerCase("tr-TR")}</span>
+                  <span className="block text-sm font-semibold text-seftali-koyu">{siradaki.kalanGun === 0 ? "Bugün" : siradaki.kalanGun === 1 ? "Yarın" : `${siradaki.kalanGun} gün kaldı`}</span>
                 </>
               ) : (
-                <span className="block font-extrabold text-mavi-600">Sınav tarihi ekle →</span>
+                <span className="block font-bold text-mavi-600">Sınav tarihi ekle →</span>
               )}
             </span>
           </Link>
-          <Link href="/takvim" className="kart flex items-center gap-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
-            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-mavi-100 text-xl">🗓️</span>
+          <Link href="/takvim" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="takvim" /></span>
             <span className="min-w-0">
               <span className="block text-sm font-bold text-slate-500">Bugünün planı</span>
               {plan.bugun.toplam ? (
                 <>
-                  <span className="block font-extrabold">{plan.bugun.tamam}/{plan.bugun.toplam} görev</span>
-                  <span className="block text-sm text-slate-600">{plan.bugun.dakika ? `~${plan.bugun.dakika} dk kaldı` : "Hepsi tamam 🎉"}</span>
+                  <span className="block font-bold">{plan.bugun.tamam}/{plan.bugun.toplam} görev</span>
+                  <span className="block text-sm text-slate-600">{plan.bugun.dakika ? `~${plan.bugun.dakika} dk kaldı` : "Hepsi tamam"}</span>
                 </>
               ) : (
-                <span className="block font-extrabold text-slate-600">Bugün görev yok</span>
+                <span className="block font-bold text-slate-600">Bugün görev yok</span>
               )}
             </span>
           </Link>
-          <Link href="/yanlislar" className="kart flex items-center gap-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
-            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-pembe text-xl font-extrabold text-pembe-koyu">✎</span>
+          <Link href="/yanlislar" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="kalem" /></span>
             <span className="min-w-0">
               <span className="block text-sm font-bold text-slate-500">Yanlış defteri</span>
-              <span className="block font-extrabold">{defter.acik} soru</span>
+              <span className="block font-bold">{defter.acik} soru</span>
               <span className={`block text-sm ${defter.zamaniGelen ? "font-bold text-limon-koyu" : "text-slate-600"}`}>{defter.zamaniGelen ? `${defter.zamaniGelen} tanesi tekrar bekliyor` : "Tekrar bekleyen yok"}</span>
             </span>
           </Link>
@@ -145,7 +146,7 @@ export default async function PanelSayfasi() {
       {analiz && (
         <section className="mt-10">
           <div className="flex items-end justify-between gap-3">
-            <h2 className="baslik text-2xl">✦ Asistanın önerileri</h2>
+            <h2 className="baslik text-2xl">Asistanın önerileri</h2>
             <Link href="/asistan" className="text-sm font-bold text-mavi-600 hover:underline">Tüm analiz →</Link>
           </div>
           <div className="mt-4"><OneriKartlari oneriler={analiz.oneriler} sinir={2} /></div>
@@ -186,7 +187,7 @@ export default async function PanelSayfasi() {
               return (
                 <li key={s.id}>
                   <Link href={bitti ? `/sinav/${s.id}/sonuc` : `/sinav/${s.id}`} className="kart flex items-center gap-4 p-4 transition hover:shadow-kabarik">
-                    <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl font-extrabold ${p === null ? "bg-mavi-50 text-mavi-700" : p >= 70 ? "bg-nane text-nane-koyu" : p >= 50 ? "bg-limon text-limon-koyu" : "bg-pembe text-pembe-koyu"}`}>
+                    <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl font-bold ${p === null ? "bg-mavi-50 text-mavi-700" : p >= 70 ? "bg-nane text-nane-koyu" : p >= 50 ? "bg-limon text-limon-koyu" : "bg-pembe text-pembe-koyu"}`}>
                       {p ?? "…"}
                     </span>
                     <span className="min-w-0 flex-1">

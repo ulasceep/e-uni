@@ -57,7 +57,6 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
     <html lang="tr" className={jakarta.variable} data-tema={tema}>
       <body className={`flex min-h-screen flex-col ${kullanici ? "alt-cubuk-boslugu" : ""}`}>
         <a href="#icerik" className="fixed left-3 top-3 z-[60] -translate-y-24 rounded-full bg-dugme px-4 py-2 text-sm font-bold text-white shadow-kabarik transition-transform focus:translate-y-0">İçeriğe geç</a>
-        <div aria-hidden className="arka-plan"><span /><span /><span /></div>
         <Suspense fallback={null}><GecisCubugu /></Suspense>
         <KaynakYakalayici />
         {!kullanici?.admin && <ZiyaretSayaci />}

@@ -22,7 +22,7 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
       <Link href="/admin/ogrenciler" className="text-sm font-bold text-mavi-600 hover:underline">← Öğrenciler</Link>
       <div className="grid gap-6 lg:grid-cols-[1fr_340px]">
         <div className="kart">
-          <h2 className="baslik text-2xl">{o.ad} {o.soyad} {o.rol === "admin" && <span className="etiket ml-1 align-middle bg-lila text-lila-koyu">Yönetici</span>}</h2>
+          <h2 className="baslik text-2xl">{o.ad} {o.soyad} {o.rol === "admin" && <span className="etiket ml-1 align-middle bg-mavi-100 text-mavi-700">Yönetici</span>}</h2>
           <dl className="mt-4 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
             {[["E-posta", o.eposta], ["Bölüm", bolum?.ad ?? o.bolum_id], ["Sınıf", `${o.sinif}. sınıf`], ["Üniversite", o.universite], ["Doğum yılı", o.dogum_yili ? String(o.dogum_yili) : "— (henüz satın almadı)"], ["Kayıt", o.olusturulma.toLocaleString("tr-TR")], ["Çözülen sınav", String(o.sinav_sayisi)], ["T.C. Kimlik", "Doğrulandı (saklanmaz)"]].map(([k, v]) => (
               <div key={k}><dt className="text-slate-500">{k}</dt><dd className="font-semibold">{v}</dd></div>
@@ -44,7 +44,7 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
                 <li key={i} className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-mavi-50 px-4 py-2">
                   <span className="font-semibold">{u.paket_ad}</span>
                   <span className="text-slate-600">{u.baslangic.toLocaleDateString("tr-TR")} → {u.bitis.toLocaleDateString("tr-TR")}</span>
-                  <span className={`etiket ${durum === "Aktif" ? "bg-nane text-nane-koyu" : durum === "Sırada" ? "bg-lila text-lila-koyu" : "bg-yuzey text-slate-500"}`}>{durum}</span>
+                  <span className={`etiket ${durum === "Aktif" ? "bg-nane text-nane-koyu" : durum === "Sırada" ? "bg-mavi-100 text-mavi-700" : "bg-yuzey text-slate-500"}`}>{durum}</span>
                 </li>
               );
             })}

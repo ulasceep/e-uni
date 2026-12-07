@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { dersGetir, mufredatGetir, sinavGetir } from "@/lib/depo";
@@ -14,9 +15,9 @@ export const metadata: Metadata = { title: "Sınav sonucu · e-üni", robots: { 
 const TIP_AD = { coktan: "Çoktan seçmeli", dy: "Doğru / Yanlış", klasik: "Klasik" } as const;
 
 function puanRengi(y: number) {
-  if (y >= 70) return { zemin: "bg-nane", yazi: "text-nane-koyu", mesaj: "Harika! Sınava hazırsın 🎉" };
-  if (y >= 50) return { zemin: "bg-limon", yazi: "text-limon-koyu", mesaj: "İyi gidiyor, eksik haftaları tekrar et 💪" };
-  return { zemin: "bg-pembe", yazi: "text-pembe-koyu", mesaj: "Biraz daha çalışma lazım, aşağıdaki açıklamalara göz at 📚" };
+  if (y >= 70) return { zemin: "bg-nane", yazi: "text-nane-koyu", mesaj: "Sınava hazırsın" };
+  if (y >= 50) return { zemin: "bg-limon", yazi: "text-limon-koyu", mesaj: "İyi gidiyor, eksik haftaları tekrar et" };
+  return { zemin: "bg-pembe", yazi: "text-pembe-koyu", mesaj: "Biraz daha çalışma lazım, aşağıdaki açıklamalara göz at" };
 }
 
 export default async function SonucSayfasi({ params }: { params: Promise<{ id: string }> }) {
@@ -58,16 +59,16 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
 
       <div className="mt-8 grid gap-6 md:grid-cols-[280px_1fr]">
         <div className={`kart flex flex-col items-center justify-center text-center ${renk.zemin} border-none`}>
-          <p className={`text-6xl font-extrabold tabular-nums ${renk.yazi}`}>{ozet.yuzde}</p>
+          <p className={`text-6xl font-bold tabular-nums ${renk.yazi}`}>{ozet.yuzde}</p>
           <p className={`text-sm font-bold ${renk.yazi}`}>/ 100 puan</p>
           <p className="mt-3 text-sm text-mavi-900">{renk.mesaj}</p>
         </div>
 
         <div className="kart">
           <div className="grid grid-cols-3 gap-3 text-center">
-            <div className="rounded-2xl bg-nane p-3"><p className="text-2xl font-extrabold text-nane-koyu">{ozet.dogru}</p><p className="text-xs text-nane-koyu">Doğru</p></div>
-            <div className="rounded-2xl bg-pembe p-3"><p className="text-2xl font-extrabold text-pembe-koyu">{ozet.yanlis}</p><p className="text-xs text-pembe-koyu">Yanlış / boş</p></div>
-            <div className="rounded-2xl bg-lila p-3"><p className="text-2xl font-extrabold text-lila-koyu">{sorular.filter((s) => s.tip === "klasik").length}</p><p className="text-xs text-lila-koyu">Klasik</p></div>
+            <div className="rounded-2xl bg-nane p-3"><p className="text-2xl font-bold text-nane-koyu">{ozet.dogru}</p><p className="text-xs text-nane-koyu">Doğru</p></div>
+            <div className="rounded-2xl bg-pembe p-3"><p className="text-2xl font-bold text-pembe-koyu">{ozet.yanlis}</p><p className="text-xs text-pembe-koyu">Yanlış / boş</p></div>
+            <div className="rounded-2xl bg-mavi-100 p-3"><p className="text-2xl font-bold text-mavi-700">{sorular.filter((s) => s.tip === "klasik").length}</p><p className="text-xs text-mavi-700">Klasik</p></div>
           </div>
           {haftalar.length > 0 && (
             <>
@@ -98,7 +99,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
 
       {ozet.yanlis > 0 && (
         <div className="mt-6 flex flex-wrap items-center gap-3 rounded-3xl bg-yuzey p-5 shadow-kart">
-          <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-pembe text-lg font-extrabold text-pembe-koyu">✎</span>
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-pembe text-pembe-koyu"><Ikon ad="kalem" /></span>
           <div className="min-w-0 flex-1">
             <p className="font-bold">{ozet.yanlis} soru yanlış defterine eklendi</p>
             <p className="text-sm text-slate-600">Bu sorular belli aralıklarla tekrar karşına çıkacak; art arda 2 kez doğru yapınca defterden çıkar.</p>
@@ -109,7 +110,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
 
       {zayif.length > 0 && (
         <div className="mt-6 rounded-3xl bg-yuzey p-5 shadow-kart">
-          <p className="font-bold">📌 Tekrar etmen gereken haftalar</p>
+          <p className="font-bold">Tekrar etmen gereken haftalar</p>
           <p className="mt-1 text-sm text-slate-600">{zayif.map((h) => `${h}. ${haftaAdi(h)}`).join(" · ")}</p>
           <Link href={`/testler?ders=${sinav.dersId}&haftalar=${zayif.join(",")}`} className="btn-cerceve mt-3 text-sm">Sadece bu haftalardan sınav ol</Link>
         </div>
@@ -118,7 +119,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
       {dersOnerileri.length > 0 && (
         <section className="mt-8">
           <div className="flex items-end justify-between gap-3">
-            <h2 className="baslik text-xl">✦ Asistan diyor ki</h2>
+            <h2 className="baslik text-xl">Asistanın önerileri</h2>
             <a href="/asistan" className="text-sm font-bold text-mavi-600 hover:underline">Tüm analiz →</a>
           </div>
           <div className="mt-3"><OneriKartlari oneriler={dersOnerileri} sinir={2} /></div>
@@ -167,7 +168,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
                     <SoruMetni metin={s.ornekCevap} className="mt-1 text-slate-700" />
                   </div>
                   {r?.geriBildirim && (
-                    <p className="rounded-2xl bg-lila p-3 md:col-span-2"><b className="text-lila-koyu">✦ AI geri bildirimi:</b> {r.geriBildirim}</p>
+                    <p className="rounded-2xl border-l-2 border-marka-seftali bg-mavi-50 p-3 md:col-span-2"><b className="font-semibold text-mavi-900">Asistanın geri bildirimi:</b> {r.geriBildirim}</p>
                   )}
                 </div>
               )}

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
 
@@ -102,7 +103,7 @@ export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad }: { 
             </label>
           </div>
           <p className="flex gap-3 rounded-2xl bg-nane/60 px-4 py-3 text-xs text-slate-700">
-            <span aria-hidden className="text-lg leading-none">🔒</span>
+            <Ikon ad="kilit" className="text-nane-koyu" />
             <span>
               <b className="text-nane-koyu">Numaran saklanmaz.</b> Yalnızca e-Devlet&apos;in (NVİ) resmi servisinde doğrulanır; sistemimizde numaranın
               kendisi değil, geri çevrilemeyen şifreli bir izi tutulur. Amaç her kimliğe tek üyelik açılmasıdır.
@@ -126,7 +127,7 @@ export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad }: { 
         <span>Üyeliğimin ödemeden hemen sonra açılmasını istiyorum. Dijital içerik hemen sunulduğu için <b>cayma hakkımın sona ereceğini</b> biliyor ve kabul ediyorum.</span>
       </label>
       {hata && <Uyari tur="hata">{hata}</Uyari>}
-      <button disabled={bekle || !sozlesme || !cayma} className="btn-ana w-full">{bekle ? (kimlikGerekli ? "Kimlik doğrulanıyor…" : "Hazırlanıyor…") : "Güvenli ödemeye geç 🔒"}</button>
+      <button disabled={bekle || !sozlesme || !cayma} className="btn-ana w-full">{bekle ? (kimlikGerekli ? "Kimlik doğrulanıyor…" : "Hazırlanıyor…") : "Güvenli ödemeye geç"}</button>
       <p className="text-center text-xs text-slate-500">Kart bilgilerin PayTR güvenli ödeme sayfasında girilir, bize ulaşmaz.</p>
     </form>
   );

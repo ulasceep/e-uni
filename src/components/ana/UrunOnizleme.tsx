@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Ikon from "./Ikon";
+import Ikon from "@/components/Ikon";
 
 /**
  * Ana sayfa kahraman alanındaki ürün önizlemesi: tarayıcı çerçevesinde platformun dört ana ekranı.

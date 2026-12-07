@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Ikon, { type IkonAdi } from "@/components/Ikon";
 import type { Metadata } from "next";
 import Planlar from "@/components/Planlar";
 import { bolumGetir } from "@/lib/depo";
@@ -16,12 +17,12 @@ export const metadata: Metadata = {
 };
 
 const kazanimlar = [
-  { ikon: "🗂", baslik: "Bölümüne özel içerik", metin: "Bölümünün dersleri hafta hafta müfredatıyla (dönemlik: seçtiğin 8 ders, yaz okulu: 4 ders, yıllık: tüm dersler).", renk: "bg-lila" },
-  { ikon: "✎", baslik: "Sınırsız örnek sınav", metin: "Haftaları, zorluğu, süreyi sen seç; gerçek sınav gibi çöz.", renk: "bg-nane" },
-  { ikon: "✦", baslik: "Kişisel asistan", metin: "Çözdüğün sorulara ve baktığın konulara göre zayıf yönlerini bulur, ne çalışman gerektiğini söyler.", renk: "bg-seftali" },
-  { ikon: "📈", baslik: "İlerleme takibi", metin: "Hangi haftada zayıfsın, ders ders başarı grafiğin.", renk: "bg-limon" },
-  { ikon: "❖", baslik: "e-üni Asistan ile kendi notların", metin: "Notunu, slaydını ya da defter fotoğrafını yükle; özet, ezber kartları ve örnek vize saniyeler içinde hazır (ayda 30 not).", renk: "bg-pembe" },
-  { ikon: "🔒", baslik: "Güvenli & kişisel", metin: "Üyelik kişiye özel; satın alırken kimlik e-Devlet (NVİ) ile doğrulanır.", renk: "bg-mavi-100" },
+  { ikon: "klasor" as IkonAdi, baslik: "Bölümüne özel içerik", metin: "Bölümünün dersleri hafta hafta müfredatıyla (dönemlik: seçtiğin 8 ders, yaz okulu: 4 ders, yıllık: tüm dersler)." },
+  { ikon: "kalem" as IkonAdi, baslik: "Sınırsız örnek sınav", metin: "Haftaları, zorluğu, süreyi sen seç; gerçek sınav gibi çöz." },
+  { ikon: "ampul" as IkonAdi, baslik: "Kişisel asistan", metin: "Çözdüğün sorulara ve baktığın konulara göre zayıf yönlerini bulur, ne çalışman gerektiğini söyler." },
+  { ikon: "grafik" as IkonAdi, baslik: "İlerleme takibi", metin: "Hangi haftada zayıfsın, ders ders başarı grafiğin." },
+  { ikon: "belge" as IkonAdi, baslik: "e-üni Asistan ile kendi notların", metin: "Notunu, slaydını ya da defter fotoğrafını yükle; özet, ezber kartları ve örnek vize saniyeler içinde hazır (ayda 30 not)." },
+  { ikon: "kilit" as IkonAdi, baslik: "Güvenli ve kişisel", metin: "Üyelik kişiye özel; satın alırken kimlik e-Devlet (NVİ) ile doğrulanır." },
 ];
 
 export default async function UyelikSayfasi({ searchParams }: { searchParams: Promise<{ gerekli?: string }> }) {
@@ -33,11 +34,9 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
 
   return (
     <div>
-      <section className="relative overflow-hidden bg-gradient-to-b from-mavi-100 to-mavi-50">
-        <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-lila blur-3xl" />
-        <div className="kapsayici relative py-14 text-center">
-          <span className="etiket bg-yuzey text-mavi-600 shadow-kart">Üyelik</span>
-          <h1 className="baslik mx-auto mt-4 max-w-2xl text-4xl sm:text-5xl">Üye ol, sınavlara <span className="text-mavi-600">hazır</span> gir.</h1>
+      <section>
+        <div className="kapsayici py-14 text-center">
+          <h1 className="baslik mx-auto max-w-2xl text-4xl sm:text-5xl">Üye ol, sınavlara <span className="fosfor">hazır</span> gir</h1>
           <p className="mx-auto mt-3 max-w-xl text-slate-600">Dönemlik paket seçtiğin 8 dersi, yıllık paket bölümünün tüm derslerini açar.</p>
           {gerekli && oturum && !oturum.uyelik.aktif && (
             <p className="mx-auto mt-6 max-w-md rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">Bu içeriğe erişmek için aktif bir üyelik gerekiyor.</p>
@@ -69,7 +68,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {kazanimlar.map((k) => (
             <div key={k.baslik} className="kart">
-              <span className={`grid h-12 w-12 place-items-center rounded-2xl text-xl ${k.renk}`}>{k.ikon}</span>
+              <span className="grid h-10 w-10 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad={k.ikon} /></span>
               <p className="mt-4 font-bold">{k.baslik}</p>
               <p className="mt-1 text-sm text-slate-600">{k.metin}</p>
             </div>

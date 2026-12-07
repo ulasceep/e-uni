@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Ikon from "@/components/Ikon";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import Yol from "@/components/Yol";
@@ -40,7 +41,7 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
 
       <article className="kart mt-4">
         <div className="flex flex-wrap items-center gap-2">
-          <span className={`etiket ${t.renk}`}>{t.ikon} {t.ad}</span>
+          <span className={`etiket ${t.renk}`}><Ikon ad={t.ikon} boyut={14} />{t.ad}</span>
           <Link href={`/kampus?ders=${g.dersId}`} className="text-xs font-semibold text-mavi-600 hover:underline">{g.dersAd}</Link>
           {g.cozuldu && <span className="etiket bg-nane text-nane-koyu">✓ Çözüldü</span>}
         </div>
@@ -49,7 +50,7 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
 
         {sinavBilgisi.length > 0 && (
           <dl className="mt-5 grid gap-3 rounded-2xl bg-seftali/40 p-4 text-sm sm:grid-cols-2">
-            {sinavBilgisi.map(([k, v]) => <div key={k} className={k === "Ağırlıklı konular" ? "sm:col-span-2" : ""}><dt className="text-xs font-bold uppercase tracking-wide text-seftali-koyu">{k}</dt><dd className="mt-0.5 font-semibold text-slate-700">{v}</dd></div>)}
+            {sinavBilgisi.map(([k, v]) => <div key={k} className={k === "Ağırlıklı konular" ? "sm:col-span-2" : ""}><dt className="text-xs font-bold text-seftali-koyu">{k}</dt><dd className="mt-0.5 font-semibold text-slate-700">{v}</dd></div>)}
           </dl>
         )}
         <p className="mt-5 whitespace-pre-line break-words leading-relaxed text-slate-700">{g.metin}</p>

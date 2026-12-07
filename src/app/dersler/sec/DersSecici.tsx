@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 
@@ -83,7 +84,7 @@ export default function DersSecici({ bolumId, dersler, baslangic, mod, sinir, do
                     <li key={d.id}>
                       <label className={`kart flex items-center gap-3 p-3.5 transition ${kilitli ? "" : "cursor-pointer"} ${secili.has(d.id) ? "border-mavi-300 ring-2 ring-mavi-200" : ""} ${pasif ? "opacity-50" : ""}`}>
                         {!kilitli && !kilitliDers && <input type="checkbox" checked={secili.has(d.id)} disabled={pasif} onChange={() => degistir(d.id)} className="h-5 w-5 shrink-0 accent-mavi-600" />}
-                        {(kilitli || kilitliDers) && <span aria-hidden className="text-lg">🔒</span>}
+                        {(kilitli || kilitliDers) && <Ikon ad="kilit" className="text-slate-500" />}
                         <span className="min-w-0 flex-1 font-semibold">{d.ad}</span>
                         {d.hazir ? <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>
                           : mod === "donemlik" && <span className="shrink-0 text-xs font-semibold text-slate-500">Hazırlanıyor</span>}

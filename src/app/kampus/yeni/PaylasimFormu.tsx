@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import Ikon, { type IkonAdi } from "@/components/Ikon";
 import { useState } from "react";
 import AramaliSecim from "@/components/AramaliSecim";
 import GorselYukleyici from "../GorselYukleyici";
@@ -13,7 +14,7 @@ const YER_TUTUCU: Record<string, [string, string]> = {
 
 export default function PaylasimFormu({ kanallar, ilkDers, ilkTur, turler, sinavlar, tipler, donemler }: {
   kanallar: { id: string; ad: string; etiket?: string }[]; ilkDers: string; ilkTur: string;
-  turler: { id: string; ad: string; ikon: string; aciklama: string }[]; sinavlar: [string, string][]; tipler: [string, string][]; donemler: string[];
+  turler: { id: string; ad: string; ikon: IkonAdi; aciklama: string }[]; sinavlar: [string, string][]; tipler: [string, string][]; donemler: string[];
 }) {
   const router = useRouter();
   const [tur, setTur] = useState(ilkTur);
@@ -48,7 +49,7 @@ export default function PaylasimFormu({ kanallar, ilkDers, ilkTur, turler, sinav
           {turler.map((t) => (
             <label key={t.id} className={`flex cursor-pointer items-start gap-3 rounded-2xl border-2 bg-yuzey p-4 transition ${tur === t.id ? "border-mavi-400 shadow-kart" : "border-mavi-100 hover:border-mavi-200"}`}>
               <input type="radio" name="tur" value={t.id} checked={tur === t.id} onChange={() => setTur(t.id)} className="sr-only" />
-              <span className="text-2xl" aria-hidden>{t.ikon}</span>
+              <Ikon ad={t.ikon} boyut={24} className="text-mavi-600" />
               <span><span className="block font-bold text-mavi-900">{t.ad}</span><span className="text-sm text-slate-500">{t.aciklama}</span></span>
             </label>
           ))}

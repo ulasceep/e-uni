@@ -15,13 +15,13 @@ export default function Planlar({ paketler, hedef, kapali = false }: { paketler:
         const ay = Math.round(p.gun / 30.4);
         const sinir = p.dersSiniri ?? (p.gun >= YILLIK_GUN ? null : DONEMLIK_DERS_SINIRI);
         return (
-          <div key={p.id} className={`kart relative flex flex-col ${p.oneCikan ? "border-2 border-mavi-400 shadow-kabarik" : ""}`}>
+          <div key={p.id} className={`kart relative flex flex-col ${p.oneCikan ? "border-2 border-mavi-400" : ""}`}>
             {(p.oneCikan || tasarruf > 0) && (
-              <span className="etiket absolute -top-3 left-6 bg-limon text-limon-koyu shadow-kart">{tasarruf > 0 ? `⭐ ${tlYaz(tasarruf)} tasarruf` : "⭐ Önerilen"}</span>
+              <span className="etiket absolute -top-3 left-6 bg-seftali text-seftali-koyu">{tasarruf > 0 ? `${tlYaz(tasarruf)} tasarruf` : "Önerilen"}</span>
             )}
             <p className="text-lg font-bold">{p.ad}</p>
             <p className="text-sm text-slate-500">{p.aciklama}</p>
-            <p className="mt-4"><span className="text-4xl font-extrabold tracking-tight">{tlYaz(p.fiyatKurus)}</span></p>
+            <p className="mt-4"><span className="text-4xl font-bold tracking-tight">{tlYaz(p.fiyatKurus)}</span></p>
             <p className="text-sm text-slate-500">{ay >= 1 ? `${ay} ay` : `${p.gun} gün`}{ay >= 2 ? ` · aylık ~${tlYaz(Math.round(p.fiyatKurus / ay))}` : ""}</p>
             <ul className="mt-5 flex-1 space-y-2 text-sm">
               {(p.tur === "ingilizce" ? ingilizceMaddeler : [sinir ? `Seçtiğin ${sinir} ders, tüm haftalar` : "Bölümündeki tüm dersler, tüm haftalar", ...ortak]).map((o) => (

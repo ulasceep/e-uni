@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Ikon from "@/components/Ikon";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { akisGetir, kampusNabzi, kanallar, KAMPUS_TURLERI, type KampusTuru } from "@/lib/kampus";
@@ -61,14 +62,13 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
     <div className="kapsayici py-8 sm:py-10">
       {/* ============ Kampüs kapağı ============ */}
       <section className="kart overflow-hidden p-0" aria-labelledby="kampus-baslik">
-        <div className="relative h-28 bg-gradient-to-br from-[#1d5fa8] via-[#2f6fd0] to-[#6a4fd6] sm:h-36">
-          <div aria-hidden className="nokta-izgara absolute inset-0 opacity-30" />
-          <p className="absolute right-4 top-4 rounded-full bg-white/15 px-3 py-1 text-xs font-bold text-white backdrop-blur">🏛 Yalnızca okulundaki öğrenciler görür</p>
+        <div className="relative h-28 bg-[#1b3558] sm:h-36">
+          <p className="absolute right-4 top-4 flex items-center gap-1.5 rounded-full border border-white/20 px-3 py-1 text-xs font-semibold text-white"><Ikon ad="kampus" boyut={16} />Yalnızca okulundaki öğrenciler görür</p>
         </div>
         <div className="relative px-5 pb-1 sm:px-8">
           {/* Yalnızca okul rozeti kapağın üstüne taşar; ad ve bölüm beyaz alanda kalır */}
           <div className="flex items-end justify-between gap-4">
-            <span aria-hidden className="-mt-10 grid h-20 w-20 shrink-0 place-items-center rounded-3xl border-4 border-yuzey bg-yuzey text-xl font-extrabold tracking-tight text-mavi-700 shadow-kabarik sm:-mt-12 sm:h-24 sm:w-24 sm:text-2xl">
+            <span aria-hidden className="-mt-10 grid h-20 w-20 shrink-0 place-items-center rounded-3xl border-4 border-yuzey bg-yuzey text-xl font-bold tracking-tight text-mavi-700 shadow-kabarik sm:-mt-12 sm:h-24 sm:w-24 sm:text-2xl">
               {okulKisaltmasi(profil.universite)}
             </span>
             <Link href={yeniHref()} className="btn-ana mt-3">＋ Paylaş</Link>
@@ -88,7 +88,7 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
           <nav aria-label="Paylaşım türü" className="-mx-1 mt-4 flex gap-6 overflow-x-auto px-1">
             <Link href={adres({ tur: undefined, sayfa: undefined })} aria-current={!tur ? "page" : undefined} className={sekme(!tur)}>Akış</Link>
             {(Object.keys(KAMPUS_TURLERI) as KampusTuru[]).map((t) => (
-              <Link key={t} href={adres({ tur: t, sayfa: undefined })} aria-current={tur === t ? "page" : undefined} className={sekme(tur === t)}>{KAMPUS_TURLERI[t].ikon} {KAMPUS_TURLERI[t].cogul}</Link>
+              <Link key={t} href={adres({ tur: t, sayfa: undefined })} aria-current={tur === t ? "page" : undefined} className={sekme(tur === t)}>{KAMPUS_TURLERI[t].cogul}</Link>
             ))}
           </nav>
         </div>
@@ -104,7 +104,7 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
           <details className="kart group hidden p-3 lg:block">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-2 rounded-xl px-3 py-2 hover:bg-mavi-50">
               <span className="min-w-0">
-                <span className="block text-xs font-bold uppercase tracking-wider text-slate-500">Kanallar</span>
+                <span className="block text-xs font-bold text-slate-500">Kanallar</span>
                 <span className="block truncate text-sm font-bold text-mavi-800"># {secili ? kanalAdi.get(secili.id) : dersId === "genel" ? "Bölüm geneli" : "Tüm dersler"}</span>
               </span>
               <span aria-hidden className="shrink-0 text-slate-500 transition group-open:rotate-180">▾</span>
@@ -138,7 +138,7 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
             </div>
             <div className="mt-3 flex flex-wrap gap-2 sm:pl-[52px]">
               {(Object.keys(KAMPUS_TURLERI) as KampusTuru[]).map((t) => (
-                <Link key={t} href={yeniHref(t)} className={`rounded-full px-3 py-1.5 text-xs font-bold transition hover:-translate-y-0.5 ${KAMPUS_TURLERI[t].renk}`}>{KAMPUS_TURLERI[t].ikon} {KAMPUS_TURLERI[t].ad}</Link>
+                <Link key={t} href={yeniHref(t)} className="inline-flex items-center gap-1.5 rounded-full border border-mavi-100 bg-yuzey px-3 py-1.5 text-xs font-semibold text-mavi-700 transition-colors hover:border-mavi-300"><Ikon ad={KAMPUS_TURLERI[t].ikon} boyut={16} />{KAMPUS_TURLERI[t].ad}</Link>
               ))}
             </div>
           </div>
@@ -153,7 +153,7 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
 
           {gonderiler.length === 0 ? (
             <div className="kart mt-3 text-center">
-              <p className="text-4xl" aria-hidden>🌱</p>
+              <Ikon ad="mesaj" boyut={32} className="mx-auto text-mavi-600" />
               <p className="mt-2 text-lg font-bold">Burada henüz paylaşım yok</p>
               <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">İlk paylaşımı sen yap; bir soru sor ya da son sınavının nasıl geçtiğini anlat.</p>
               <div className="mt-4 flex flex-wrap justify-center gap-2">
@@ -177,11 +177,11 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
         <aside className="min-w-0 space-y-4 lg:col-start-2 xl:col-start-auto" aria-label="Kampüsün nabzı">
           {nabiz && nabiz.enFaydali.length > 0 && (
             <div className="kart p-5">
-              <p className="font-bold text-mavi-900">⭐ En faydalı paylaşımlar</p>
+              <p className="font-bold text-mavi-900">En faydalı paylaşımlar</p>
               <ol className="mt-3 space-y-3">
                 {nabiz.enFaydali.map((g, i) => (
                   <li key={g.id} className="flex gap-3">
-                    <span aria-hidden className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-limon text-xs font-extrabold text-limon-koyu">{i + 1}</span>
+                    <span aria-hidden className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-mavi-50 text-xs font-semibold tabular-nums text-mavi-700">{i + 1}</span>
                     <span className="min-w-0">
                       <Link href={`/kampus/${g.id}`} className="line-clamp-2 text-sm font-semibold text-slate-800 hover:text-mavi-700 hover:underline">{g.baslik}</Link>
                       <span className="text-xs text-slate-500"><span aria-hidden className="text-amber-500">★</span> {g.ortalama.toLocaleString("tr-TR", { minimumFractionDigits: 1 })} ({g.sayi} puan) · {g.cevap} cevap</span>
@@ -193,7 +193,7 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
           )}
           {nabiz && nabiz.hareketli.length > 0 && (
             <div className="kart p-5">
-              <p className="font-bold text-mavi-900">🔥 Hareketli kanallar</p>
+              <p className="font-bold text-mavi-900">Hareketli kanallar</p>
               <ul className="mt-3 space-y-1">
                 {nabiz.hareketli.map((h) => (
                   <li key={h.dersId}>

@@ -76,7 +76,7 @@ export default function PaketYonetimi({ paketler }: { paketler: Paket[] }) {
                 <span className={`etiket ${p.aktif ? "bg-nane text-nane-koyu" : "bg-mavi-50 text-slate-500"}`}>{p.aktif ? "Satışta" : "Kapalı"}</span>
               </div>
             </div>
-            <p className="mt-3 text-3xl font-extrabold">{tl(p.fiyatKurus)}</p>
+            <p className="mt-3 text-3xl font-bold">{tl(p.fiyatKurus)}</p>
             <p className="text-sm text-slate-500">{p.gun} gün · sıra {p.sira}</p>
             <p className="mt-2 text-sm text-slate-600">{p.aciklama}</p>
             <button onClick={() => ac(p)} className="btn-cerceve mt-4 w-full py-2 text-sm">Düzenle</button>

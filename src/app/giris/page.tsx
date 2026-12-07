@@ -12,7 +12,7 @@ export default async function GirisSayfasi({ searchParams }: { searchParams: Pro
   const hedef = guvenliYol(sonra);
   if (await oturumGetir()) redirect(hedef);
   return (
-    <FormKutusu baslik="Tekrar hoş geldin 👋" alt="Hesabına giriş yap.">
+    <FormKutusu baslik="Giriş yap" alt="Hesabına giriş yap.">
       <GirisFormu sonra={hedef} hata={hata === "baglanti" ? "Bağlantı geçersiz veya süresi dolmuş." : hata === "profil" ? "Hesap profilin eksik. Destek ile iletişime geç." : neden === "cihaz" ? "Hesabına başka bir cihazdan giriş yapıldığı için bu cihazdaki oturumun kapatıldı. Hesabın aynı anda en fazla 2 cihazda açık kalabilir." : undefined} />
     </FormKutusu>
   );

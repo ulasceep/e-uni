@@ -33,7 +33,7 @@ export default async function DersSecSayfasi() {
         <p className="mt-2 text-slate-600">Paketin bu {secim?.length ?? 0} dersi kapsıyor; paket süresi bitene kadar değiştirilemez. Bölümünün tüm dersleri için <Link href="/uyelik" className="font-bold text-mavi-700 underline">yıllık paket</Link>.</p>
       ) : kilitli ? (
         <p className="mt-2 text-slate-600">
-          Paketinde <b>{sinir - (secim?.length ?? 0)} ders hakkın</b> daha var. Seçtiğin {secim?.length} ders (🔒) değiştirilemez; içeriği hazırlanan
+          Paketinde <b>{sinir - (secim?.length ?? 0)} ders hakkın</b> daha var. Seçtiğin {secim?.length} ders (kilitli) değiştirilemez; içeriği hazırlanan
           yeni derslerden ekleme yapabilirsin. Eklediğin dersler de paket süresince değiştirilemez.
         </p>
       ) : donemlik ? (

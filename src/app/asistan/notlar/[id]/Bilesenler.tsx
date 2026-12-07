@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import Ikon from "@/components/Ikon";
 import { useEffect, useState, type ReactNode } from "react";
 import type { NotVizeSorusu } from "@/lib/ai";
 
@@ -46,7 +47,7 @@ export function SilDugmesi({ id }: { id: string }) {
         const r = await fetch(`/api/notlar/${id}`, { method: "DELETE" });
         if (r.ok) { router.push("/asistan/notlar"); router.refresh(); } else setBekle(false);
       }}>
-      {bekle ? "Siliniyor…" : "🗑 Notu sil"}
+      {bekle ? "Siliniyor…" : "Notu sil"}
     </button>
   );
 }
@@ -75,13 +76,13 @@ export function NotCalisma({ id, ozet, kartlar, bilinen, vize, kavramlar }: {
   id: string; ozet: ReactNode; kartlar: { on: string; arka: string }[]; bilinen: number[]; vize: NotVizeSorusu[]; kavramlar: { terim: string; tanim: string }[];
 }) {
   const [sekme, setSekme] = useState<Sekme>("ozet");
-  const sekmeler: [Sekme, string][] = [["ozet", "📝 Özet"], ["kartlar", `🃏 Ezber kartları (${kartlar.length})`], ["vize", `✍️ Örnek vize (${vize.length})`], ["kavramlar", `🔑 Kavramlar (${kavramlar.length})`]];
+  const sekmeler: [Sekme, string][] = [["ozet", "Özet"], ["kartlar", `Ezber kartları (${kartlar.length})`], ["vize", `Örnek vize (${vize.length})`], ["kavramlar", `Kavramlar (${kavramlar.length})`]];
   return (
     <div className="mt-6">
       <div role="tablist" aria-label="Not içeriği" className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-2 pt-1">
         {sekmeler.map(([s, ad]) => (
           <button key={s} type="button" role="tab" aria-selected={sekme === s} onClick={() => setSekme(s)}
-            className={`shrink-0 rounded-full px-4 py-2 text-sm font-bold transition ${sekme === s ? "bg-dugme text-white shadow-kabarik" : "bg-yuzey text-slate-600 shadow-kart hover:text-mavi-700"}`}>
+            className={`shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition-colors ${sekme === s ? "bg-dugme text-white" : "border border-mavi-100 bg-yuzey text-slate-600 hover:text-mavi-700"}`}>
             {ad}
           </button>
         ))}
@@ -134,8 +135,8 @@ function Kartlar({ id, kartlar, bilinenIlk }: { id: string; kartlar: { on: strin
       </div>
       {!kart ? (
         <div className="kart mt-4 text-center">
-          <p className="text-4xl">🎉</p>
-          <p className="mt-2 font-bold">Tüm kartları biliyorsun!</p>
+          <Ikon ad="onay" boyut={32} className="mx-auto text-mavi-600" />
+          <p className="mt-2 font-bold">Tüm kartları biliyorsun</p>
           <button type="button" className="btn-cerceve mt-3 text-sm" onClick={() => setYalnizBilinmeyen(false)}>Tüm kartları göster</button>
         </div>
       ) : (
@@ -144,12 +145,12 @@ function Kartlar({ id, kartlar, bilinenIlk }: { id: string; kartlar: { on: strin
             className="mt-4 block w-full [perspective:1200px]">
             <span className={`relative block min-h-64 w-full transition-transform duration-500 [transform-style:preserve-3d] ${cevrik ? "[transform:rotateY(180deg)]" : ""}`}>
               <span className="absolute inset-0 flex flex-col items-center justify-center rounded-3xl bg-yuzey p-8 text-center shadow-kabarik [backface-visibility:hidden]">
-                <span className="text-xs font-bold uppercase tracking-wider text-mavi-600">Soru</span>
+                <span className="text-xs font-bold text-mavi-600">Soru</span>
                 <span className="mt-3 text-xl font-bold text-mavi-900">{kart.on}</span>
                 <span className="mt-6 text-xs text-slate-400">Cevabı görmek için dokun</span>
               </span>
-              <span className="absolute inset-0 flex flex-col items-center justify-center rounded-3xl bg-gradient-to-br from-mavi-500 to-mavi-700 p-8 text-center text-white shadow-kabarik [backface-visibility:hidden] [transform:rotateY(180deg)]">
-                <span className="text-xs font-bold uppercase tracking-wider text-mavi-100">Cevap</span>
+              <span className="absolute inset-0 flex flex-col items-center justify-center rounded-3xl bg-[#1b3558] p-8 text-center text-white shadow-kabarik [backface-visibility:hidden] [transform:rotateY(180deg)]">
+                <span className="text-xs font-semibold text-[#ffb08a]">Cevap</span>
                 <span className="mt-3 text-lg font-semibold">{kart.arka}</span>
               </span>
             </span>
@@ -208,7 +209,7 @@ function OrnekVize({ sorular }: { sorular: NotVizeSorusu[] }) {
                 {(acik[i] || bitti) && <p className="mt-3 whitespace-pre-line rounded-2xl bg-nane/60 px-4 py-3 text-sm text-slate-700">{s.ornekCevap}</p>}
               </div>
             )}
-            {bitti && s.aciklama && <p className="mt-3 rounded-2xl bg-mavi-50 px-4 py-2.5 text-sm text-slate-700">💡 {s.aciklama}</p>}
+            {bitti && s.aciklama && <p className="mt-3 rounded-2xl bg-mavi-50 px-4 py-2.5 text-sm text-slate-700"><b className="font-semibold text-mavi-900">Açıklama:</b> {s.aciklama}</p>}
           </div>
         );
       })}

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Ikon from "@/components/Ikon";
 import { notFound } from "next/navigation";
 import NotGosterici from "@/components/NotGosterici";
 import Yol from "@/components/Yol";
@@ -35,7 +36,7 @@ export default async function NotSayfasi({ params }: { params: Promise<{ id: str
 
       {n.durum === "hata" && (
         <div className="kart mx-auto mt-8 max-w-xl text-center">
-          <p className="text-4xl">😕</p>
+          <Ikon ad="uyari" boyut={32} className="mx-auto text-mavi-600" />
           <p className="mt-2 text-lg font-bold">Bu not hazırlanamadı</p>
           <p className="mt-1 text-sm text-slate-600">{n.hata ?? "Bilinmeyen bir sorun oluştu."}</p>
           <p className="mt-1 text-xs text-slate-400">Bu deneme aylık hakkından düşmedi.</p>

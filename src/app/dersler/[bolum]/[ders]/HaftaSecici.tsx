@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import { useEffect, useRef, useState } from "react";
 import type { MufredatHaftasi } from "@/lib/tipler";
 import DersVideolari from "@/components/DersVideosu";
@@ -38,7 +39,7 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, ucret
     <div>
       {ucretsizHafta !== null && (
         <p className="mb-4 rounded-2xl bg-nane/60 p-3 text-sm text-slate-700">
-          🎁 <b>{ucretsizHafta}. hafta ücretsiz.</b> Tüm haftalar için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>. Testleri <Link href="/testler" className="font-bold text-mavi-700 underline">Testler</Link> bölümünden çözebilirsin.
+          <Ikon ad="hediye" boyut={16} className="mr-1 align-[-3px] text-nane-koyu" /><b>{ucretsizHafta}. hafta ücretsiz.</b> Tüm haftalar için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>. Testleri <Link href="/testler" className="font-bold text-mavi-700 underline">Testler</Link> bölümünden çözebilirsin.
         </p>
       )}
       <ol className="space-y-3">
@@ -48,7 +49,7 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, ucret
             <li key={h.hafta} id={`hafta-${h.hafta}`} className="kart scroll-mt-24 p-0">
               <div className="flex items-center gap-3 p-3 sm:gap-4 sm:p-4">
                 <button onClick={() => ac(h.hafta)} aria-expanded={acik === h.hafta} className="flex min-w-0 flex-1 items-center gap-3 text-left sm:gap-4">
-                  <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-2xl text-sm font-extrabold ${kilitli(h.hafta) ? "bg-mavi-50 text-slate-500" : vize ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>
+                  <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl text-sm font-semibold tabular-nums ${kilitli(h.hafta) ? "bg-mavi-50 text-slate-500" : vize ? "bg-mavi-100 text-mavi-700" : "bg-seftali text-seftali-koyu"}`}>
                     {h.hafta}
                   </span>
                   <span className="min-w-0 flex-1">
@@ -58,11 +59,11 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, ucret
                     </span>
                     {(h.notVar || (h.videolar?.length ?? 0) > 0) && (
                       <span className="mt-0.5 block text-xs font-semibold text-slate-500">
-                        {[h.notVar && "📖 Ders notu", h.videolar?.length && "▶ Video"].filter(Boolean).join(" · ")}
+                        {[h.notVar && "Ders notu", h.videolar?.length && "Video"].filter(Boolean).join(" · ")}
                       </span>
                     )}
                   </span>
-                  <span className="shrink-0 text-slate-500" aria-hidden>{kilitli(h.hafta) ? "🔒" : acik === h.hafta ? "−" : "+"}</span>
+                  <span className="shrink-0 text-slate-500" aria-hidden>{kilitli(h.hafta) ? <Ikon ad="kilit" boyut={16} /> : acik === h.hafta ? "−" : "+"}</span>
                   {kilitli(h.hafta) && <span className="sr-only">(üyelikle açılır)</span>}
                 </button>
               </div>
@@ -76,7 +77,7 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, ucret
                   ) : (
                   <div className="flex flex-wrap gap-2 sm:col-span-2">
                     <Link href={`${dersHref}/hafta/${h.hafta}`} className={`${h.notVar ? "btn-ana" : "btn-cerceve"} px-5 py-2 text-sm`}>
-                      📖 {h.notVar ? "Ders notunu oku" : "Konu sayfası"}
+                      <Ikon ad="kitap" boyut={16} />{h.notVar ? "Ders notunu oku" : "Konu sayfası"}
                     </Link>
                   </div>
                   )}

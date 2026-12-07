@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import { notFound, redirect } from "next/navigation";
 import Yol from "@/components/Yol";
 import NotGosterici, { notBasliklari } from "@/components/NotGosterici";
@@ -48,7 +49,7 @@ export default async function DersNotu({ params }: P) {
       <OkumaKaydi dersId={ders.id} hafta={no} />
       <Yol parcalar={[{ ad: bolum.ad, href: `/dersler/${bolum.id}` }, { ad: ders.ad, href: dersHref }, { ad: `${no}. hafta` }]} />
       <div className="mt-4 flex items-start gap-4">
-        <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl text-xl font-extrabold ${no <= 7 ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>{no}</span>
+        <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl text-xl font-bold ${no <= 7 ? "bg-mavi-100 text-mavi-700" : "bg-seftali text-seftali-koyu"}`}>{no}</span>
         <div className="min-w-0">
           <p className="text-sm font-bold text-mavi-600">{ders.kod} · {no}. hafta · Ders notu</p>
           <h1 className="baslik text-3xl sm:text-4xl">{hafta.baslik}</h1>
@@ -62,14 +63,14 @@ export default async function DersNotu({ params }: P) {
           {videoYok && (
             <div className="mb-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-mavi-50 px-4 py-3">
               <p className="text-sm text-slate-700"><b className="text-mavi-900">Bu konunun videosu yok.</b> İstersen konu anlatım videosunu hazırlayalım.</p>
-              <IstekDugmesi kucuk govde={{ tur: "video", dersId: ders.id, hafta: no }} istendi={videoIstegi?.benim ?? false} destek={videoIstegi?.destek ?? 0} metin="🎬 Videosunu iste" />
+              <IstekDugmesi kucuk govde={{ tur: "video", dersId: ders.id, hafta: no }} istendi={videoIstegi?.benim ?? false} destek={videoIstegi?.destek ?? 0} metin="Videosunu iste" />
             </div>
           )}
           {hafta.not ? (
             <NotGosterici md={hafta.not} />
           ) : (
             <div className="py-6 text-center">
-              <p className="text-4xl">📝</p>
+              <Ikon ad="belge" boyut={32} className="mx-auto text-mavi-600" />
               <p className="mt-2 text-lg font-bold">Bu haftanın ders notu hazırlanıyor</p>
               <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Şimdilik konu başlıklarına göz atabilir{testVar ? ", haftanın testini çözebilirsin." : "sin."}</p>
               <ul className="mx-auto mt-5 max-w-md list-disc space-y-1 pl-6 text-left text-slate-700">{hafta.altKonular.map((a) => <li key={a}>{a}</li>)}</ul>
@@ -77,10 +78,10 @@ export default async function DersNotu({ params }: P) {
           )}
 
           {/* Okuma sonu: teste geçiş */}
-          <div className="mt-10 rounded-3xl bg-gradient-to-br from-mavi-500 to-lila-koyu p-6 text-white">
-            <p className="text-lg font-extrabold">Konuyu bitirdin mi?</p>
+          <div className="mt-10 rounded-3xl bg-[#1b3558] p-6 text-white">
+            <p className="text-lg font-bold">Konuyu bitirdin mi?</p>
             <p className="mt-1 text-sm text-white/85">{testVar ? "Öğrendiklerini bu haftanın sorularıyla hemen test et." : "Bu haftanın soruları çok yakında eklenecek."}</p>
-            {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="mt-4 inline-flex items-center gap-2 rounded-full bg-yuzey px-6 py-2.5 font-bold text-mavi-700 shadow-kabarik transition hover:-translate-y-0.5">Bu haftanın testini çöz →</Link>}
+            {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="mt-4 inline-flex items-center gap-2 rounded-full bg-yuzey px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-mavi-50">Bu haftanın testini çöz →</Link>}
           </div>
 
           <nav className="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Haftalar arası geçiş">
@@ -102,14 +103,14 @@ export default async function DersNotu({ params }: P) {
         <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
           {basliklar.length > 0 && (
             <div className="kart">
-              <p className="text-sm font-extrabold">Bu notta</p>
+              <p className="text-sm font-bold">Bu notta</p>
               <ol className="mt-2 space-y-1.5 text-sm">
                 {basliklar.map((b) => <li key={b.id}><a href={`#${b.id}`} className="text-slate-600 hover:text-mavi-700 hover:underline">{b.metin}</a></li>)}
               </ol>
             </div>
           )}
           <div className="kart">
-            <p className="text-sm font-extrabold">Öğrenme hedefleri</p>
+            <p className="text-sm font-bold">Öğrenme hedefleri</p>
             <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600">{hafta.ogrenmeHedefleri.map((o) => <li key={o}>{o}</li>)}</ul>
             {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="btn-ana mt-4 w-full text-sm">Testi çöz</Link>}
             <Link href={dersHref} className="btn-cerceve mt-2 w-full text-sm">Tüm haftalar</Link>

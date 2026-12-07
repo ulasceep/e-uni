@@ -32,9 +32,9 @@ export default function BildirimAyari({ pushHazir, cronHazir }: { pushHazir: boo
     <div className="kart">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="baslik text-lg">🔔 Telefon bildirimleri</p>
+          <p className="baslik text-lg">Telefon bildirimleri</p>
           <p className="mt-0.5 text-sm text-slate-600">
-            {hazir ? "Açık: öğrenciler her sabah 09:00'da sınav ve plan hatırlatması alır." : "Kapalı: öğrenciler bildirimleri yalnızca site içindeki 🔔 menüsünde görür."}
+            {hazir ? "Açık: öğrenciler her sabah 09:00'da sınav ve plan hatırlatması alır." : "Kapalı: öğrenciler bildirimleri yalnızca site içindeki zil menüsünde görür."}
           </p>
         </div>
         <span className={`etiket ${hazir ? "bg-nane text-nane-koyu" : "bg-limon text-limon-koyu"}`}>{hazir ? "Hazır" : "Kurulum gerekli"}</span>

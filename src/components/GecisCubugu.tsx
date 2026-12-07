@@ -38,7 +38,7 @@ export default function GecisCubugu() {
   return (
     <div aria-hidden className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-1 overflow-hidden">
       <div
-        className={`h-full rounded-r-full bg-gradient-to-r from-mavi-400 via-mavi-500 to-lila-koyu shadow-[0_0_10px_rgba(62,155,242,.7)] ${
+        className={`h-full rounded-r-full bg-mavi-500 ${
           durum === "yukleniyor" ? "animate-[gecis_8s_cubic-bezier(.1,.7,.2,1)_forwards]" : "w-full opacity-0 transition-opacity duration-300"
         }`}
       />

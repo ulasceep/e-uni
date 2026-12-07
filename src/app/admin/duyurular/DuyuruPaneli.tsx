@@ -6,7 +6,7 @@ import AramaliSecim from "@/components/AramaliSecim";
 
 type Sonuc = { push?: { gonderilen: number; bitti: boolean }; eposta?: { gonderilen: number; bitti: boolean; hata?: string } };
 type Gecmis = { id: string; baslik: string; metin: string; href: string | null; hedef: { universite?: string; bolumId?: string; uyelik?: string }; kanallar: string[]; sonuc: Sonuc; olusturulma: string };
-const KANAL_AD: Record<string, string> = { site: "🔔 Site içi", push: "📱 Telefon", eposta: "✉️ E-posta" };
+const KANAL_AD: Record<string, string> = { site: "Site içi", push: "Telefon", eposta: "E-posta" };
 
 async function istek(govde: unknown) {
   const r = await fetch("/api/admin/duyurular", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(govde) });
@@ -31,7 +31,7 @@ export default function DuyuruPaneli({ gecmis, universiteler, bolumler, pushHazi
   }, [hedef]);
 
   const kanalDegistir = (k: string) => setKanallar((l) => (l.includes(k) ? l.filter((x) => x !== k) : [...l, k]));
-  const ozet = (s: Sonuc) => [s.push && `📱 ${s.push.gonderilen}${s.push.bitti ? "" : " (devam ediyor)"}`, s.eposta && `✉️ ${s.eposta.gonderilen}${s.eposta.hata ? " (hata)" : s.eposta.bitti ? "" : " (devam ediyor)"}`].filter(Boolean).join(" · ");
+  const ozet = (s: Sonuc) => [s.push && `Telefon: ${s.push.gonderilen}${s.push.bitti ? "" : " (devam ediyor)"}`, s.eposta && `E-posta: ${s.eposta.gonderilen}${s.eposta.hata ? " (hata)" : s.eposta.bitti ? "" : " (devam ediyor)"}`].filter(Boolean).join(" · ");
 
   return (
     <div className="space-y-6">

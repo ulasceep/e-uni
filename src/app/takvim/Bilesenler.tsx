@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Ikon, { type IkonAdi } from "@/components/Ikon";
 import { useRouter } from "next/navigation";
 import { useMemo, useState, useTransition } from "react";
 
@@ -110,7 +111,7 @@ export function SinavEkleFormu({ dersler, bugun }: { dersler: DersSecenek[]; bug
         <legend className="text-sm font-semibold">Hangi haftalardan sorumlusun?</legend>
         <div className="mt-2 flex flex-wrap gap-2">
           {HAZIR.map((h) => (
-            <button key={h.ad} type="button" onClick={() => setSecili(new Set(h.l))} className="rounded-full bg-lila px-3 py-1 text-xs font-bold text-lila-koyu hover:brightness-95">{h.ad}</button>
+            <button key={h.ad} type="button" onClick={() => setSecili(new Set(h.l))} className="rounded-full bg-mavi-100 px-3 py-1 text-xs font-bold text-mavi-700 hover:brightness-95">{h.ad}</button>
           ))}
           {secili.size > 0 && <button type="button" onClick={() => setSecili(new Set())} className="rounded-full px-3 py-1 text-xs font-semibold text-slate-500 hover:text-mavi-600">Temizle</button>}
         </div>
@@ -123,7 +124,7 @@ export function SinavEkleFormu({ dersler, bugun }: { dersler: DersSecenek[]; bug
               aria-pressed={secili.has(h.hafta)}
               aria-label={`${h.hafta}. hafta: ${h.baslik}`}
               onClick={() => degistir(h.hafta)}
-              className={`h-10 rounded-2xl text-sm font-extrabold transition ${secili.has(h.hafta) ? "bg-dugme text-white shadow-kabarik" : "bg-mavi-50 text-mavi-700 hover:bg-mavi-100"}`}
+              className={`h-10 rounded-2xl text-sm font-bold transition ${secili.has(h.hafta) ? "bg-dugme text-white shadow-kabarik" : "bg-mavi-50 text-mavi-700 hover:bg-mavi-100"}`}
             >
               {h.hafta}
             </button>
@@ -158,12 +159,12 @@ export function SinavSilDugmesi({ id, ad }: { id: string; ad: string }) {
   );
 }
 
-const TIP_STIL = {
-  konu: { ikon: "❖", zemin: "bg-lila", yazi: "text-lila-koyu", etiket: "Konu" },
-  test: { ikon: "✎", zemin: "bg-mavi-100", yazi: "text-mavi-700", etiket: "Test" },
-  tekrar: { ikon: "↻", zemin: "bg-nane", yazi: "text-nane-koyu", etiket: "Tekrar" },
-  deneme: { ikon: "◎", zemin: "bg-seftali", yazi: "text-seftali-koyu", etiket: "Deneme" },
-  defter: { ikon: "!", zemin: "bg-limon", yazi: "text-limon-koyu", etiket: "Defter" },
+const TIP_STIL: Record<string, { ikon: IkonAdi; zemin: string; yazi: string; etiket: string }> = {
+  konu: { ikon: "kitap", zemin: "bg-mavi-100", yazi: "text-mavi-700", etiket: "Konu" },
+  test: { ikon: "kalem", zemin: "bg-mavi-100", yazi: "text-mavi-700", etiket: "Test" },
+  tekrar: { ikon: "yenile", zemin: "bg-nane", yazi: "text-nane-koyu", etiket: "Tekrar" },
+  deneme: { ikon: "hedef", zemin: "bg-seftali", yazi: "text-seftali-koyu", etiket: "Deneme" },
+  defter: { ikon: "uyari", zemin: "bg-limon", yazi: "text-limon-koyu", etiket: "Defter" },
 } as const;
 
 export type GorevGorunum = {
@@ -193,11 +194,11 @@ export function GorevSatiri({ g }: { g: GorevGorunum }) {
           setBekle(false);
           router.refresh();
         }}
-        className={`grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 text-sm font-extrabold transition ${tamam ? "border-nane-koyu bg-nane-koyu text-white" : "border-mavi-200 text-transparent hover:border-mavi-400"} disabled:cursor-default`}
+        className={`grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 text-sm font-bold transition ${tamam ? "border-nane-koyu bg-nane-koyu text-white" : "border-mavi-200 text-transparent hover:border-mavi-400"} disabled:cursor-default`}
       >
         ✓
       </button>
-      <span aria-hidden className={`hidden h-10 w-10 shrink-0 place-items-center rounded-2xl text-lg font-extrabold sm:grid ${s.zemin} ${s.yazi}`}>{s.ikon}</span>
+      <span aria-hidden className={`hidden h-10 w-10 shrink-0 place-items-center rounded-xl sm:grid ${s.zemin} ${s.yazi}`}><Ikon ad={s.ikon} /></span>
       <div className="min-w-0 flex-1">
         <p className={`font-bold ${tamam ? "line-through decoration-2" : ""}`}>{g.baslik}</p>
         <p className="truncate text-sm text-slate-600">

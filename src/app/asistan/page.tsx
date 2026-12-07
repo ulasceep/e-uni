@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Ikon from "@/components/Ikon";
 import Link from "next/link";
 import AsistanSohbet from "@/components/asistan/AsistanSohbet";
 import HaftaIzgarasi, { DurumLejant } from "@/components/asistan/HaftaIzgarasi";
@@ -32,20 +33,20 @@ export default async function AsistanSayfasi() {
   const kartlar = [
     { ad: "Çözülen soru", deger: a.toplamSoru, alt: `Son 7 gün: ${a.son7Gun}` },
     { ad: "Genel başarı", deger: a.genelOran === null ? "—" : `%${a.genelOran}`, alt: "Puanlanan tüm sorular" },
-    { ad: "Çalışma serisi", deger: `${a.seri} gün`, alt: a.seri ? "Seriyi bozma! 🔥" : "Bugün bir sınav çöz" },
+    { ad: "Çalışma serisi", deger: `${a.seri} gün`, alt: a.seri ? "Seriyi sürdür" : "Bugün bir sınav çöz" },
   ];
 
   return (
     <div className="kapsayici py-12">
       <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan" />
-      <span className="etiket bg-lila text-lila-koyu">✦ Kişisel asistan</span>
-      <h1 className="baslik mt-3 text-4xl">Merhaba {oturum.profil.ad}, işte durumun</h1>
+      <p className="text-sm font-semibold text-seftali-koyu">Kişisel asistan</p>
+      <h1 className="baslik mt-2 text-4xl">Merhaba {oturum.profil.ad}, işte durumun</h1>
       <p className="mt-1 text-slate-600">Çözdüğün sorulara ve baktığın konulara göre güçlü ve zayıf yönlerini çıkardım.</p>
 
-      <Link href="/asistan/notlar" className="mt-6 flex flex-wrap items-center gap-4 rounded-3xl bg-gradient-to-r from-lila to-mavi-100 p-5 transition hover:-translate-y-0.5 hover:shadow-kabarik">
-        <span aria-hidden className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-yuzey text-2xl shadow-kart">📄</span>
+      <Link href="/asistan/notlar" className="kart mt-6 flex flex-wrap items-center gap-4 p-5 transition-colors hover:border-mavi-300">
+        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="belge" boyut={24} /></span>
         <span className="min-w-0 flex-1">
-          <span className="block font-extrabold text-mavi-900">Yeni: Notlarını yükle, sınava hazır hale gelsin</span>
+          <span className="block font-bold text-mavi-900">Yeni: Notlarını yükle, sınava hazır hale gelsin</span>
           <span className="block text-sm text-slate-600">PDF, slayt ya da defter fotoğrafından özet, ezber kartları ve örnek vize.</span>
         </span>
         <span className="btn-ana shrink-0 py-2 text-sm">Not yükle →</span>
@@ -55,7 +56,7 @@ export default async function AsistanSayfasi() {
         {kartlar.map((k) => (
           <div key={k.ad} className="kart">
             <p className="text-sm font-bold text-slate-500">{k.ad}</p>
-            <p className="mt-1 text-3xl font-extrabold tabular-nums">{k.deger}</p>
+            <p className="mt-1 text-3xl font-bold tabular-nums">{k.deger}</p>
             <p className="text-xs text-slate-500">{k.alt}</p>
           </div>
         ))}
@@ -68,7 +69,7 @@ export default async function AsistanSayfasi() {
         </section>
         <aside className="space-y-6">
           {aiHazirMi() ? <AsistanSohbet /> : (
-            <div className="kart text-sm text-slate-600"><p className="font-bold text-mavi-900">✦ Asistana sor</p><p className="mt-1">Sohbet özelliği yakında açılacak. Öneriler ve analizler şimdiden çalışıyor.</p></div>
+            <div className="kart text-sm text-slate-600"><p className="font-bold text-mavi-900">Asistana sor</p><p className="mt-1">Sohbet özelliği yakında açılacak. Öneriler ve analizler şimdiden çalışıyor.</p></div>
           )}
           <div className="kart">
             <p className="font-bold">Zorluğa göre</p>

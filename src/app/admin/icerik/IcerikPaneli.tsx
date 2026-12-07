@@ -152,7 +152,7 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
       <h2 className="baslik text-2xl">İçerik</h2>
       {!aiHazir && (
         <p className="mt-4 rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">
-          ⚠ <b>ANTHROPIC_API_KEY</b> tanımlı değil. Başlıkları kaydedebilirsin ama AI müfredat üretimi çalışmaz.
+          <b>ANTHROPIC_API_KEY</b> tanımlı değil. Başlıkları kaydedebilirsin ama AI müfredat üretimi çalışmaz.
         </p>
       )}
 
@@ -195,7 +195,7 @@ export default function IcerikPaneli({ bolumler, dersler, aiMufredatli, aiHazir 
           <p className="mt-1 text-xs text-slate-600">{satirlar(basliklar).length} başlık</p>
           <div className="mt-4 flex flex-wrap gap-2">
             <button onClick={mufredatUret} disabled={isleniyor || !dersId || !aiHazir} className="btn-ana">
-              {isleniyor ? "Çalışıyor…" : "✦ AI ile müfredat üret"}
+              {isleniyor ? "Çalışıyor…" : "AI ile müfredat üret"}
             </button>
             <button onClick={basliklariKaydet} disabled={isleniyor || !dersId} className="btn-cerceve">Sadece başlıkları kaydet</button>
           </div>

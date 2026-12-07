@@ -5,7 +5,7 @@ import Planlar from "@/components/Planlar";
 import UrunOnizleme from "@/components/ana/UrunOnizleme";
 import UyelikKarsilastirma from "@/components/ana/UyelikKarsilastirma";
 import OgrenciYorumlari from "@/components/ana/OgrenciYorumlari";
-import Ikon, { type IkonAdi } from "@/components/ana/Ikon";
+import Ikon, { type IkonAdi } from "@/components/Ikon";
 import { katalogBolumleri, universiteler } from "@/lib/katalog";
 import { oturumGetir, tlYaz, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import { aktifPaketler, type Paket } from "@/lib/paketler";

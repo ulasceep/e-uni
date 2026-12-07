@@ -12,7 +12,7 @@ export default function KayitKaynaklari({ satirlar }: { satirlar: { kaynak: stri
         <p className="mt-3 text-sm text-slate-500">Son 30 günde kayıt yok.</p>
       ) : (
         <table className="mt-3 w-full text-sm">
-          <thead><tr className="text-left text-xs uppercase tracking-wide text-slate-500"><th className="py-1.5">Kaynak</th><th className="py-1.5 text-right">Kayıt</th><th className="py-1.5 text-right">Üye oldu</th></tr></thead>
+          <thead><tr className="text-left text-xs text-slate-500"><th className="py-1.5">Kaynak</th><th className="py-1.5 text-right">Kayıt</th><th className="py-1.5 text-right">Üye oldu</th></tr></thead>
           <tbody>
             {satirlar.map((s) => (
               <tr key={s.kaynak} className="border-t border-mavi-50">

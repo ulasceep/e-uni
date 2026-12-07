@@ -39,8 +39,8 @@
   /* Logo renkleri (marka): şeftali nokta, lacivert yazı */
   --marka-seftali: 240 138 93;
   --marka-laci: 27 53 88;
-  --golge-kart: 0 1px 2px rgba(27,53,88,.04), 0 8px 24px rgba(37,128,220,.08);
-  --golge-kabarik: 0 12px 32px rgba(37,128,220,.18);
+  --golge-kart: 0 1px 2px rgba(27,53,88,.04), 0 4px 16px rgba(27,53,88,.05);
+  --golge-kabarik: 0 8px 24px rgba(27,53,88,.12);
   color-scheme: light;
 }
 :root[data-tema="koyu"] {
@@ -74,7 +74,7 @@
   --marka-seftali: 255 158 115;
   --marka-laci: 231 241 255;
   --golge-kart: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
-  --golge-kabarik: 0 12px 32px rgba(62,155,242,.22);
+  --golge-kabarik: 0 8px 24px rgba(0,0,0,.35);
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -111,7 +111,7 @@
   --marka-seftali: 255 158 115;
   --marka-laci: 231 241 255;
     --golge-kart: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
-    --golge-kabarik: 0 12px 32px rgba(62,155,242,.22);
+    --golge-kabarik: 0 8px 24px rgba(0,0,0,.35);
     color-scheme: dark;
   }
 }
@@ -141,13 +141,13 @@ body {
 
 @layer components {
   .baslik {
-    @apply font-extrabold tracking-tight text-mavi-900;
+    @apply font-bold tracking-tight text-mavi-900;
   }
   .btn-ana {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-dugme px-6 py-2.5 font-semibold text-white shadow-kabarik transition hover:-translate-y-0.5 hover:bg-dugme-koyu focus:outline-none focus-visible:ring-4 focus-visible:ring-mavi-200 disabled:translate-y-0 disabled:opacity-50 disabled:shadow-none;
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-dugme px-6 py-2.5 font-semibold text-white transition-[background-color,transform] hover:bg-dugme-koyu active:scale-[.98] focus:outline-none focus-visible:ring-4 focus-visible:ring-mavi-200 disabled:opacity-50 disabled:active:scale-100;
   }
   .btn-cerceve {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-mavi-200 bg-yuzey px-6 py-2 font-semibold text-mavi-700 transition hover:border-mavi-400 hover:bg-mavi-50 disabled:opacity-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-mavi-200 bg-yuzey px-6 py-2 font-semibold text-mavi-700 transition-colors hover:border-mavi-400 hover:bg-mavi-50 disabled:opacity-50;
   }
   .kart {
     @apply rounded-3xl border border-mavi-100 bg-yuzey p-6 shadow-kart;
@@ -156,7 +156,7 @@ body {
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
   }
   .etiket {
-    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold;
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold;
   }
   .giris-alani {
     @apply block w-full rounded-2xl border-2 border-mavi-100 bg-yuzey px-4 py-2.5 font-normal text-mavi-900 outline-none transition focus:border-mavi-400 focus:ring-4 focus:ring-mavi-100;
@@ -170,22 +170,6 @@ body {
   40% { width: 75%; }
   100% { width: 95%; }
 }
-
-/* ============ Hareketli arka plan ============
-   Sayfanın arkasında yavaşça süzülen pastel ışık lekeleri. Yalnızca transform canlandırılır (akıcı, pil dostu);
-   bulanıklık filtresi yerine radyal geçiş kullanılır (telefonlarda hafif). */
-.arka-plan { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.arka-plan span {
-  position: absolute; width: 60vmax; height: 60vmax; border-radius: 9999px; opacity: .55;
-  will-change: transform;
-}
-.arka-plan span:nth-child(1) { left: -20vmax; top: -25vmax; background: radial-gradient(circle, rgb(var(--lila)) 0%, transparent 65%); animation: suzul-1 32s ease-in-out infinite alternate; }
-.arka-plan span:nth-child(2) { right: -25vmax; top: 10vh; background: radial-gradient(circle, rgb(var(--mavi-200)) 0%, transparent 65%); animation: suzul-2 38s ease-in-out infinite alternate; }
-.arka-plan span:nth-child(3) { left: 10vw; bottom: -35vmax; background: radial-gradient(circle, rgb(var(--nane)) 0%, transparent 65%); animation: suzul-3 44s ease-in-out infinite alternate; }
-:root[data-tema="koyu"] .arka-plan span { opacity: .8; }
-@keyframes suzul-1 { to { transform: translate(18vw, 14vh) scale(1.15); } }
-@keyframes suzul-2 { to { transform: translate(-16vw, 22vh) scale(.9); } }
-@keyframes suzul-3 { to { transform: translate(20vw, -18vh) scale(1.1); } }
 
 /* Noktalı ızgara deseni (kenarlara doğru kaybolur) */
 .nokta-izgara {
@@ -208,8 +192,6 @@ body {
   background-image: linear-gradient(transparent 62%, rgb(var(--marka-seftali) / .35) 62%, rgb(var(--marka-seftali) / .35) 92%, transparent 92%);
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
-/* Ana sayfada süzülen renk lekeleri gösterilmez (sakin zemin) */
-body:has(#kahraman-baslik) .arka-plan { display: none; }
 
 /* Yüzen kartlar */
 .yuzen { animation: yuz 7s ease-in-out infinite; }
@@ -218,10 +200,7 @@ body:has(#kahraman-baslik) .arka-plan { display: none; }
 @keyframes yuz { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
 
 /* Kaydırdıkça beliren bölümler (destekleyen tarayıcılarda; diğerlerinde içerik doğrudan görünür) */
-@supports (animation-timeline: view()) {
-  .belir { animation: belir linear both; animation-timeline: view(); animation-range: entry 0% cover 22%; }
-}
-@keyframes belir { from { opacity: 0; transform: translateY(28px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes belir { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
 /* Sayfa ilk açılışında içeriğin yumuşakça gelmesi */
 .giris-animasyonu { animation: belir .6s cubic-bezier(.2,.7,.2,1) both; }
@@ -233,7 +212,7 @@ body:has(#kahraman-baslik) .arka-plan { display: none; }
 
 /* Hareketi azalt tercihi: tüm süs animasyonları kapanır */
 @media (prefers-reduced-motion: reduce) {
-  .arka-plan span, .parlak-yazi, .yuzen, .yuzen-2, .yuzen-3, .belir, .giris-animasyonu, .giris-animasyonu-2, .giris-animasyonu-3 { animation: none !important; }
+  .parlak-yazi, .yuzen, .yuzen-2, .yuzen-3, .giris-animasyonu, .giris-animasyonu-2, .giris-animasyonu-3 { animation: none !important; }
   html { scroll-behavior: auto; }
 }
 

@@ -68,7 +68,7 @@ export default async function Ziyaretciler({ searchParams }: { searchParams: Pro
         {kartlar.map((k) => (
           <div key={k.ad} className="kart">
             <p className="text-sm font-bold text-slate-500">{k.ad}</p>
-            <p className="mt-1 text-3xl font-extrabold tabular-nums">{k.deger}</p>
+            <p className="mt-1 text-3xl font-bold tabular-nums">{k.deger}</p>
             <p className="mt-1 text-xs text-slate-500">{k.alt}</p>
           </div>
         ))}

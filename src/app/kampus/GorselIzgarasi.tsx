@@ -6,7 +6,7 @@ export default function GorselIzgarasi({ idler, kucuk = false }: { idler: string
       {idler.map((id, i) => (
         <a key={id} href={`/api/kampus/gorsel/${id}`} target="_blank" rel="noopener" className="block overflow-hidden rounded-2xl bg-mavi-50">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`/api/kampus/gorsel/${id}`} alt={`Fotoğraf ${i + 1}`} width={800} height={600} loading="lazy" className={`h-auto w-full object-cover transition hover:scale-[1.02] ${idler.length === 1 ? "max-h-[28rem]" : "aspect-square"}`} />
+          <img src={`/api/kampus/gorsel/${id}`} alt={`Fotoğraf ${i + 1}`} width={800} height={600} loading="lazy" className={`h-auto w-full object-cover transition ${idler.length === 1 ? "max-h-[28rem]" : "aspect-square"}`} />
         </a>
       ))}
     </div>

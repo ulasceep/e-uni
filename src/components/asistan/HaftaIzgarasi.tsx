@@ -33,7 +33,7 @@ export default function HaftaIzgarasi({ ders }: { ders: DersAnalizi }) {
             <Link
               href={`/testler?ders=${ders.dersId}&haftalar=${h.hafta}`}
               aria-label={`${h.hafta}. hafta ${h.baslik}: ${DURUM_ETIKET[h.durum]}${h.oran !== null ? `, %${h.oran}` : ""}, ${h.cozulen} soru`}
-              className={`flex aspect-square flex-col items-center justify-center rounded-xl text-xs font-bold transition hover:scale-105 ${STIL[h.durum].sinif}`}
+              className={`flex aspect-square flex-col items-center justify-center rounded-xl text-xs font-bold transition ${STIL[h.durum].sinif}`}
             >
               <span>{h.hafta}</span>
               <span aria-hidden className="text-[10px] leading-none">{STIL[h.durum].simge}</span>

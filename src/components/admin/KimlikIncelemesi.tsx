@@ -11,7 +11,7 @@ export default function KimlikIncelemesi({ liste }: { liste: { id: string; ad: s
   if (!liste.length) return null;
   return (
     <div className="kart border-2 border-limon-koyu/30">
-      <p className="font-bold">⚠ Kimliği elle kontrol edilmesi gereken kayıtlar</p>
+      <p className="font-bold">Kimliği elle kontrol edilmesi gereken kayıtlar</p>
       <p className="mt-1 text-sm text-slate-600">Bu öğrenciler kayıt olurken NVİ kimlik servisi yanıt veremedi; kayıtları açıldı. Gerekirse öğrenciden kimlik belgesi isteyip kontrol edebilirsin. Aynı TC ile ikinci kayıt yine de engellidir.</p>
       <ul className="mt-3 divide-y divide-mavi-100 text-sm">
         {liste.map((k) => (

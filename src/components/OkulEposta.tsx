@@ -43,7 +43,7 @@ export default function OkulEposta({ alanAdi, hazir }: { alanAdi: string | null;
         else setMesaj({ tur: "hata", m: j.hata ?? "Kod gönderilemedi." });
       } else {
         const { ok, j } = await istek({ islem: "dogrula", kod });
-        if (ok) { setMesaj({ tur: "ok", m: "Doğrulandı! Artık doğrulanmış öğrencisin." }); router.refresh(); }
+        if (ok) { setMesaj({ tur: "ok", m: "Doğrulandı. Artık doğrulanmış öğrencisin." }); router.refresh(); }
         else setMesaj({ tur: "hata", m: j.hata ?? "Doğrulanamadı." });
       }
       setBekle(false);

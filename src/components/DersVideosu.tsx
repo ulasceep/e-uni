@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Ikon from "@/components/Ikon";
 
 type Kaynak = { tur: "iframe"; src: string } | { tur: "video"; src: string } | { tur: "baglanti"; src: string };
 
@@ -36,7 +37,7 @@ export default function DersVideolari({ videolar }: { videolar: { baslik: string
   if (!videolar.length) return null;
   return (
     <div className="space-y-3">
-      <p className="font-semibold text-mavi-700">🎬 Konu anlatım videoları</p>
+      <p className="flex items-center gap-2 font-semibold text-mavi-700"><Ikon ad="video" />Konu anlatım videoları</p>
       {videolar.map((v, i) => {
         const k = videoKaynagi(v.url);
         if (k.tur === "baglanti") {
@@ -58,7 +59,7 @@ export default function DersVideolari({ videolar }: { videolar: { baslik: string
               </div>
             ) : (
               <button type="button" onClick={() => setAcik(i)} className="group flex w-full items-center gap-3 p-3 text-left transition hover:bg-mavi-50">
-                <span aria-hidden className="grid h-12 w-16 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-mavi-400 to-mavi-600 text-xl text-white shadow-kabarik transition group-hover:scale-105">▶</span>
+                <span aria-hidden className="grid h-12 w-16 shrink-0 place-items-center rounded-xl bg-dugme text-xl text-white transition-colors group-hover:bg-dugme-koyu">▶</span>
                 <span className="font-semibold">{v.baslik}</span>
                 <span className="ml-auto text-xs font-bold text-mavi-600">İzle</span>
               </button>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
 import Yol from "@/components/Yol";
 import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir, mufredatliDersIdleri, tumBolumler, tumDersler } from "@/lib/depo";
@@ -43,7 +44,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
           <p className="mt-4 max-w-2xl rounded-2xl bg-nane/60 px-4 py-3 text-sm text-slate-700">
             {oturum.uyelik.kapsam === "secili"
               ? <>Bu ders paketinde değil: {UCRETSIZ_HAFTA}. haftadan günde 3 sınav oluşturabilirsin. Tüm dersler için <Link href="/uyelik" className="font-bold text-mavi-700 underline">yıllık paket</Link>.</>
-              : <>🎁 Ücretsiz denemedesin: {UCRETSIZ_HAFTA}. haftadan günde 3 sınav oluşturabilirsin. Tüm haftalar ve sınırsız sınav için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>.</>}
+              : <><Ikon ad="hediye" boyut={16} className="mr-1 align-[-3px] text-nane-koyu" />Ücretsiz denemedesin: {UCRETSIZ_HAFTA}. haftadan günde 3 sınav oluşturabilirsin. Tüm haftalar ve sınırsız sınav için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>.</>}
           </p>
         )}
         <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi() && !ucretsiz} soruluHaftalar={soruluHaftalar} />
@@ -59,8 +60,8 @@ export default async function TestlerSayfasi({ searchParams }: P) {
 
   return (
     <div className="kapsayici py-12">
-      <span className="etiket bg-lila text-lila-koyu">✎ Örnek vize & final</span>
-      <h1 className="baslik mt-4 text-4xl">Hangi dersten sınav olacaksın?</h1>
+      <p className="text-sm font-semibold text-seftali-koyu">Örnek vize ve final</p>
+      <h1 className="baslik mt-2 text-4xl">Hangi dersten sınav olacaksın?</h1>
       <p className="mt-2 text-slate-600">Haftalık müfredatı hazır olan dersler aşağıda. Diğer dersler yakında eklenecek.</p>
 
       {ders && !mufredat && (
@@ -82,7 +83,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
                   .filter((d) => d.bolumId === b.id)
                   .map((d) => (
                     <li key={d.id}>
-                      <Link href={`/testler?ders=${d.id}`} className="kart block p-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
+                      <Link href={`/testler?ders=${d.id}`} className="kart block p-4 transition-colors hover:border-mavi-300">
                         <span className="block text-xs font-bold text-mavi-600">{d.kod}</span>
                         <span className="font-bold">{d.ad}</span>
                       </Link>

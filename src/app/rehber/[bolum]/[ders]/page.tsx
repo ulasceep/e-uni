@@ -56,7 +56,7 @@ export default async function RehberDers({ params }: P) {
               <ol className="mt-4 space-y-3">
                 {r.mufredat.haftalar.map((h) => (
                   <li key={h.hafta} className="flex gap-3">
-                    <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-xl text-sm font-extrabold ${h.hafta <= 7 ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>{h.hafta}</span>
+                    <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-xl text-sm font-bold ${h.hafta <= 7 ? "bg-mavi-100 text-mavi-700" : "bg-seftali text-seftali-koyu"}`}>{h.hafta}</span>
                     <span className="min-w-0">
                       <span className="block font-semibold">{h.baslik}</span>
                       {h.altKonular.length > 0 && <span className="block text-sm text-slate-500">{h.altKonular.join(" · ")}</span>}
@@ -90,7 +90,7 @@ export default async function RehberDers({ params }: P) {
         </div>
         <aside className="lg:sticky lg:top-24 lg:self-start">
           <div className="kart">
-            <p className="text-lg font-extrabold">Bu derse hazırlan</p>
+            <p className="text-lg font-bold">Bu derse hazırlan</p>
             <ul className="mt-3 space-y-1.5 text-sm text-slate-600">
               <li>✓ Hafta hafta konu anlatımı</li>
               <li>✓ Süreli örnek vize ve final</li>

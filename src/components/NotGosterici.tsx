@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Ikon from "@/components/Ikon";
 
 /**
  * Ders notlarını (Markdown alt kümesi) güvenli biçimde React öğelerine çevirir; ham HTML kullanılmaz.
@@ -72,7 +73,7 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
         if (!(ilkBaslikGizle && ilkH1)) ogeler.push(<h2 key={k()} className="baslik mt-8 text-3xl">{satirIci(metin)}</h2>);
         ilkH1 = false;
       } else if (d === 2) ogeler.push(<h2 key={k()} id={baslikId(metin)} className="baslik mt-10 scroll-mt-24 border-t border-mavi-100 pt-8 text-2xl first:mt-0 first:border-0 first:pt-0">{satirIci(metin)}</h2>);
-      else ogeler.push(<h3 key={k()} className="mt-6 text-lg font-extrabold text-mavi-800">{satirIci(metin)}</h3>);
+      else ogeler.push(<h3 key={k()} className="mt-6 text-lg font-bold text-mavi-800">{satirIci(metin)}</h3>);
       i++;
       continue;
     }
@@ -86,7 +87,8 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
       const uyari = metin.startsWith("⚠️");
       const ipucu = metin.startsWith("💡");
       const stil = uyari ? "border-seftali-koyu/30 bg-seftali text-seftali-koyu" : ipucu ? "border-nane-koyu/30 bg-nane text-nane-koyu" : "border-mavi-200 bg-mavi-50 text-mavi-800";
-      ogeler.push(<div key={k()} className={`my-4 rounded-2xl border-l-4 px-4 py-3 text-[15px] leading-relaxed ${stil}`}><span className="text-mavi-900">{satirIci(metin)}</span></div>);
+      const govde = metin.replace(/^(⚠️|💡)\s*/, "");
+      ogeler.push(<div key={k()} className={`my-4 flex gap-2.5 rounded-2xl border-l-4 px-4 py-3 text-[15px] leading-relaxed ${stil}`}>{(uyari || ipucu) && <Ikon ad={uyari ? "uyari" : "ampul"} className="mt-[3px]" />}<span className="text-mavi-900">{satirIci(govde)}</span></div>);
       continue;
     }
     // Tablo

@@ -45,7 +45,7 @@ export default async function GenelBakis() {
           const icerik = (
             <>
               <p className="text-sm font-bold text-slate-500">{k.ad}</p>
-              <p className="mt-1 text-3xl font-extrabold tabular-nums">{k.deger}</p>
+              <p className="mt-1 text-3xl font-bold tabular-nums">{k.deger}</p>
               <p className="mt-1 text-xs text-slate-500">{k.alt}</p>
             </>
           );
@@ -55,11 +55,11 @@ export default async function GenelBakis() {
 
       {(icerikIstek.n > 0 || process.env.EPOSTA_KODU_GECICI_KAPALI === "1" || s.bekleyen_odeme > 0 || !paytrHazirMi() || !aiHazirMi() || !ikiAdimAcikMi() || process.env.SITE_SIFRESI) && (
         <div className="space-y-2">
-          {icerikIstek.n > 0 && <p className="rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">📩 {icerikIstek.n} bekleyen ders/video isteği var. <Link href="/admin/istekler" className="font-bold underline">İstekleri aç</Link></p>}
-          {process.env.EPOSTA_KODU_GECICI_KAPALI === "1" && <p className="rounded-2xl bg-pembe px-4 py-2.5 text-sm text-pembe-koyu">⚠ E-posta kodu GEÇİCİ OLARAK KAPALI (EPOSTA_KODU_GECICI_KAPALI=1). Resend kurulunca Vercel&apos;den bu değişkeni silin.</p>}
-          {process.env.SITE_SIFRESI && <p className="rounded-2xl bg-lila px-4 py-2.5 text-sm text-lila-koyu">🔒 Açılış öncesi mod açık: ziyaretçiler “Çok yakında” sayfasını görüyor; ekip /onizleme adresinden şifreyle giriyor. Yayına alırken Vercel&apos;den SITE_SIFRESI değişkenini silin.</p>}
-          {!ikiAdimAcikMi() && <p className="rounded-2xl bg-pembe px-4 py-2.5 text-sm text-pembe-koyu">⚠ E-posta kodlu doğrulama KAPALI: e-posta gönderimi (Resend) kurulmadı. Kod gönderilemediği için giriş ve kayıt kapalı. Vercel&apos;e RESEND_API_KEY ve EPOSTA_GONDEREN eklenince açılır.</p>}
-          {s.bekleyen_odeme > 0 && <p className="rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">⚠ {s.bekleyen_odeme} ödeme 1 saatten uzun süredir sonuçlanmadı. <Link href="/admin/odemeler?durum=bekliyor" className="font-bold underline">İncele</Link></p>}
+          {icerikIstek.n > 0 && <p className="rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">{icerikIstek.n} bekleyen ders/video isteği var. <Link href="/admin/istekler" className="font-bold underline">İstekleri aç</Link></p>}
+          {process.env.EPOSTA_KODU_GECICI_KAPALI === "1" && <p className="rounded-2xl bg-pembe px-4 py-2.5 text-sm text-pembe-koyu">E-posta kodu GEÇİCİ OLARAK KAPALI (EPOSTA_KODU_GECICI_KAPALI=1). Resend kurulunca Vercel&apos;den bu değişkeni silin.</p>}
+          {process.env.SITE_SIFRESI && <p className="rounded-2xl bg-mavi-100 px-4 py-2.5 text-sm text-mavi-700">Açılış öncesi mod açık: ziyaretçiler “Çok yakında” sayfasını görüyor; ekip /onizleme adresinden şifreyle giriyor. Yayına alırken Vercel&apos;den SITE_SIFRESI değişkenini silin.</p>}
+          {!ikiAdimAcikMi() && <p className="rounded-2xl bg-pembe px-4 py-2.5 text-sm text-pembe-koyu">E-posta kodlu doğrulama KAPALI: e-posta gönderimi (Resend) kurulmadı. Kod gönderilemediği için giriş ve kayıt kapalı. Vercel&apos;e RESEND_API_KEY ve EPOSTA_GONDEREN eklenince açılır.</p>}
+          {s.bekleyen_odeme > 0 && <p className="rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">{s.bekleyen_odeme} ödeme 1 saatten uzun süredir sonuçlanmadı. <Link href="/admin/odemeler?durum=bekliyor" className="font-bold underline">İncele</Link></p>}
           {!paytrHazirMi() && <p className="rounded-2xl bg-mavi-100 px-4 py-2.5 text-sm text-mavi-700">ℹ PayTR yapılandırılmadı: online ödeme kapalı, öğrencilere Öğrenciler sekmesinden manuel üyelik verebilirsin.</p>}
           {!aiHazirMi() && <p className="rounded-2xl bg-mavi-100 px-4 py-2.5 text-sm text-mavi-700">ℹ AI anahtarı yok: sınavlar hazır soru havuzundan çalışır ve asistan önerileri çalışır; ancak klasik cevaplar puanlanmaz (öğrenci örnek cevapla karşılaştırır) ve asistan sohbeti kapalıdır.</p>}
         </div>

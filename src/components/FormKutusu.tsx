@@ -3,9 +3,7 @@ import Logo from "./Logo";
 
 export default function FormKutusu({ baslik, alt, children, genis = false }: { baslik: string; alt?: React.ReactNode; children: React.ReactNode; genis?: boolean }) {
   return (
-    <div className="relative overflow-hidden">
-      <div aria-hidden className="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-lila blur-3xl" />
-      <div aria-hidden className="pointer-events-none absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-nane blur-3xl" />
+    <div>
       <div className={`kapsayici relative py-12 ${genis ? "max-w-3xl" : "max-w-md"}`}>
         <div className="kart">
           <Link href="/" className="inline-block"><Logo /></Link>

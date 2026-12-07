@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import { useMemo, useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
 import KodAdimi from "@/components/KodAdimi";
@@ -99,8 +100,8 @@ export default function KayitFormu({ bolumler, universiteler }: {
   if (epostaGonderildi) {
     return (
       <div className="space-y-4 text-center">
-        <p className="text-5xl">📬</p>
-        <p className="text-lg font-bold">Neredeyse bitti!</p>
+        <Ikon ad="posta" boyut={40} className="mx-auto text-mavi-600" />
+        <p className="text-lg font-bold">Neredeyse bitti</p>
         <p className="text-slate-600"><b>{f.eposta}</b> adresine bir doğrulama bağlantısı gönderdik. Bağlantıya tıklayınca hesabın açılacak.</p>
         <Link href="/giris" className="btn-cerceve">Giriş sayfasına git</Link>
       </div>
@@ -109,7 +110,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
 
   return (
     <form onSubmit={gonder} className="grid gap-4 sm:grid-cols-2">
-      <p className="text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Kişisel bilgiler</p>
+      <p className="text-xs font-bold text-mavi-600 sm:col-span-2">Kişisel bilgiler</p>
       <label className="block text-sm font-bold">Ad
         <input autoComplete="given-name" required value={f.ad} onChange={d("ad")} className="giris-alani mt-1" />
       </label>
@@ -117,7 +118,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
         <input autoComplete="family-name" required value={f.soyad} onChange={d("soyad")} className="giris-alani mt-1" />
       </label>
 
-      <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Okul bilgileri</p>
+      <p className="mt-2 text-xs font-bold text-mavi-600 sm:col-span-2">Okul bilgileri</p>
       <div className="sm:col-span-2">
         {uniOzel ? (
           <label className="block text-sm font-bold">Üniversite <span className="font-normal text-slate-500">(tam adıyla yaz)</span>
@@ -181,9 +182,9 @@ export default function KayitFormu({ bolumler, universiteler }: {
         </select>
       </label>
       <div />
-      <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2">⚠ Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Kampüs&apos;te kendi üniversitenin öğrencileriyle buluşursun; dersler bu bölümün listesinden seçilir.</p>
+      <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2"><Ikon ad="uyari" boyut={14} className="mr-1 align-[-2px]" />Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Kampüs&apos;te kendi üniversitenin öğrencileriyle buluşursun; dersler bu bölümün listesinden seçilir.</p>
 
-      <p className="mt-2 text-xs font-bold uppercase tracking-wider text-mavi-600 sm:col-span-2">Hesap bilgileri</p>
+      <p className="mt-2 text-xs font-bold text-mavi-600 sm:col-span-2">Hesap bilgileri</p>
       <label className="block text-sm font-bold sm:col-span-2">E-posta
         <input type="email" spellCheck={false} autoCapitalize="none" autoComplete="email" required value={f.eposta} onChange={d("eposta")} className="giris-alani mt-1" />
       </label>

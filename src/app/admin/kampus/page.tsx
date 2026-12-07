@@ -14,14 +14,14 @@ export default async function KampusDenetimi() {
     <div className="space-y-6">
       <div className="grid gap-4 sm:grid-cols-3">
         {[["Gönderi", ozet.gonderi], ["Cevap", ozet.cevap], ["Şikayetli içerik", ozet.bekleyen]].map(([ad, d]) => (
-          <div key={ad} className="kart"><p className="text-sm font-bold text-slate-500">{ad}</p><p className="mt-1 text-3xl font-extrabold tabular-nums">{d}</p></div>
+          <div key={ad} className="kart"><p className="text-sm font-bold text-slate-500">{ad}</p><p className="mt-1 text-3xl font-bold tabular-nums">{d}</p></div>
         ))}
       </div>
       <section>
         <h2 className="baslik text-2xl">Şikayet edilen içerik</h2>
         <p className="mt-1 text-sm text-slate-500">3 farklı kişinin şikayet ettiği içerik otomatik gizlenir. Yersiz şikayetlerde <b>Yayınla</b>, kurala aykırıysa <b>Sil</b>.</p>
         {liste.length === 0 ? (
-          <p className="kart mt-4 text-center text-sm text-slate-500">Şikayet edilen içerik yok. 🎉</p>
+          <p className="kart mt-4 text-center text-sm text-slate-500">Şikayet edilen içerik yok</p>
         ) : (
           <ul className="mt-4 space-y-3">
             {liste.map((s) => (

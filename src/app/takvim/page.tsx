@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
 import { mufredatGetir, mufredatliDersIdleri, tumDersler } from "@/lib/depo";
 import { SINAV_TURLERI, planOlustur } from "@/lib/calismaPlani";
@@ -11,14 +12,13 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Sınav takvimi ve çalışma planı · e-üni", robots: { index: false } };
 
 function geriSayimStili(kalan: number) {
-  if (kalan <= 1) return { zemin: "bg-pembe", yazi: "text-pembe-koyu" };
-  if (kalan <= 3) return { zemin: "bg-seftali", yazi: "text-seftali-koyu" };
-  if (kalan <= 7) return { zemin: "bg-limon", yazi: "text-limon-koyu" };
-  return { zemin: "bg-lila", yazi: "text-lila-koyu" };
+  if (kalan <= 1) return { zemin: "border-pembe-koyu/40", yazi: "text-pembe-koyu" };
+  if (kalan <= 3) return { zemin: "border-seftali-koyu/40", yazi: "text-seftali-koyu" };
+  return { zemin: "border-mavi-100", yazi: "text-mavi-700" };
 }
 
 function kalanMetni(kalan: number) {
-  if (kalan === 0) return { sayi: "Bugün", alt: "başarılar!" };
+  if (kalan === 0) return { sayi: "Bugün", alt: "başarılar" };
   if (kalan === 1) return { sayi: "Yarın", alt: "son tekrar günü" };
   return { sayi: String(kalan), alt: "gün kaldı" };
 }
@@ -55,16 +55,16 @@ export default async function TakvimSayfasi() {
               const k = kalanMetni(s.kalanGun);
               const oran = s.ilerleme.toplam ? Math.round((s.ilerleme.tamam / s.ilerleme.toplam) * 100) : 0;
               return (
-                <li key={s.id} className={`relative overflow-hidden rounded-3xl p-5 shadow-kart ${st.zemin}`}>
+                <li key={s.id} className={`relative overflow-hidden rounded-3xl border bg-yuzey p-5 shadow-kart ${st.zemin}`}>
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
-                      <p className={`text-xs font-extrabold uppercase tracking-wide ${st.yazi}`}>{SINAV_TURLERI[s.tur]} · {s.dersKod}</p>
-                      <p className="mt-0.5 truncate text-lg font-extrabold text-mavi-900">{s.dersAdi}</p>
+                      <p className={`text-xs font-bold ${st.yazi}`}>{SINAV_TURLERI[s.tur]} · {s.dersKod}</p>
+                      <p className="mt-0.5 truncate text-lg font-bold text-mavi-900">{s.dersAdi}</p>
                     </div>
                     <SinavSilDugmesi id={s.id} ad={`${s.dersAdi} ${SINAV_TURLERI[s.tur]}`} />
                   </div>
                   <div className="mt-3 flex items-end gap-2">
-                    <span className={`text-5xl font-extrabold leading-none tabular-nums ${st.yazi}`}>{k.sayi}</span>
+                    <span className={`text-5xl font-bold leading-none tabular-nums ${st.yazi}`}>{k.sayi}</span>
                     <span className={`pb-1 text-sm font-bold ${st.yazi}`}>{k.alt}</span>
                   </div>
                   <p className="mt-2 text-sm text-mavi-900/80">
@@ -72,7 +72,7 @@ export default async function TakvimSayfasi() {
                   </p>
                   <div className="mt-3">
                     <div className="flex justify-between text-xs font-bold text-mavi-900/70"><span>Hazırlık</span><span>{s.ilerleme.tamam}/{s.ilerleme.toplam} görev</span></div>
-                    <div className="mt-1 h-2 overflow-hidden rounded-full bg-yuzey/70">
+                    <div className="mt-1 h-2 overflow-hidden rounded-full bg-mavi-50">
                       <div className="h-full rounded-full bg-mavi-500 transition-[width]" style={{ width: `${Math.max(oran, 3)}%` }} />
                     </div>
                   </div>
@@ -84,7 +84,7 @@ export default async function TakvimSayfasi() {
         <div className={plan.sinavlar.length ? "mt-5" : ""}>
           {plan.sinavlar.length === 0 && (
             <div className="kart mb-5 text-center">
-              <p className="text-4xl">🗓️</p>
+              <Ikon ad="takvim" boyut={32} className="mx-auto text-mavi-600" />
               <p className="mt-2 text-lg font-bold">Takviminde sınav yok</p>
               <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Vize ve final tarihlerini ekle; sınava kadar her gün ne çalışacağını planlayayım ve sınav yaklaştıkça hatırlatayım.</p>
             </div>
@@ -106,7 +106,7 @@ export default async function TakvimSayfasi() {
           </div>
           {plan.bugun.toplam > 0 && (
             <div className="mt-3 h-2.5 overflow-hidden rounded-full bg-yuzey shadow-kart">
-              <div className="h-full rounded-full bg-gradient-to-r from-mavi-400 to-nane-koyu transition-[width]" style={{ width: `${Math.max(bugunOrani, 2)}%` }} />
+              <div className="h-full rounded-full bg-mavi-500 transition-[width]" style={{ width: `${Math.max(bugunOrani, 2)}%` }} />
             </div>
           )}
           <ol className="mt-6 space-y-8">
@@ -115,12 +115,12 @@ export default async function TakvimSayfasi() {
               return (
                 <li key={g.gun} className="relative">
                   <div className="flex items-baseline gap-3">
-                    <p className={`text-lg font-extrabold ${buGun ? "text-mavi-600" : "text-mavi-900"}`}>{buGun ? "Bugün" : gunAdi(g.gun, { weekday: "long" })}</p>
+                    <p className={`text-lg font-bold ${buGun ? "text-mavi-600" : "text-mavi-900"}`}>{buGun ? "Bugün" : gunAdi(g.gun, { weekday: "long" })}</p>
                     <p className="text-sm text-slate-500">{gunAdi(g.gun, { day: "numeric", month: "long" })}</p>
                   </div>
                   {g.sinavlar.map((s) => (
-                    <p key={s.id} className="mt-2 flex items-center gap-2 rounded-2xl bg-[#1b3558] px-4 py-2.5 text-sm font-bold text-white">
-                      <span aria-hidden>🎯</span> {s.dersAdi} {SINAV_TURLERI[s.tur].toLocaleLowerCase("tr-TR")} sınavı · {trSaat(s.tarih)}
+                    <p key={s.id} className="mt-2 flex items-center gap-2 rounded-2xl bg-[#1b3558] px-4 py-2.5 text-sm font-semibold text-white">
+                      <Ikon ad="hedef" boyut={16} className="text-[#ffb08a]" /> {s.dersAdi} {SINAV_TURLERI[s.tur].toLocaleLowerCase("tr-TR")} sınavı · {trSaat(s.tarih)}
                     </p>
                   ))}
                   {g.gorevler.length > 0 ? (

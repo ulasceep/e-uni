@@ -23,7 +23,7 @@ export default async function Odemeler({ searchParams }: { searchParams: Promise
       <p className="mt-4 text-sm text-slate-500">{toplam} kayıt</p>
       <div className="mt-2 overflow-x-auto rounded-3xl bg-yuzey shadow-kart">
         <table className="w-full min-w-[720px] text-left text-sm">
-          <thead className="border-b border-mavi-100 text-xs uppercase tracking-wider text-slate-500">
+          <thead className="border-b border-mavi-100 text-xs text-slate-500">
             <tr><th className="px-4 py-3">Tarih</th><th className="px-4 py-3">Öğrenci</th><th className="px-4 py-3">Paket</th><th className="px-4 py-3 text-right">Tutar</th><th className="px-4 py-3">Yöntem</th><th className="px-4 py-3">Durum</th></tr>
           </thead>
           <tbody>

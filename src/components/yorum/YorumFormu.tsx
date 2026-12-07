@@ -30,7 +30,7 @@ export default function YorumFormu({ mevcut, ornekAd }: { mevcut: Mevcut; ornekA
     const j = await r.json().catch(() => ({}));
     setBekle(false);
     if (!r.ok) return setDurum({ tur: "hata", metin: j.hata ?? "Gönderilemedi." });
-    setDurum({ tur: "tamam", metin: "Teşekkürler! Yorumun onaydan sonra ana sayfada görünecek." });
+    setDurum({ tur: "tamam", metin: "Teşekkürler. Yorumun onaydan sonra ana sayfada görünecek." });
     setAcik(false); router.refresh();
   }
 

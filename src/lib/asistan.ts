@@ -135,7 +135,7 @@ function onerileriUret(a: Analiz): Oneri[] {
     `/testler?ders=${d.dersId}&haftalar=${haftalar.join(",")}${zorluk ? `&zorluk=${zorluk}` : ""}`;
 
   if (a.toplamSoru === 0 && a.dersler.length === 0) {
-    return [{ tur: "baslangic", oncelik: 100, baslik: "İlk sınavını çöz 🚀", aciklama: "Seni tanımam için birkaç soru çözmen yeterli. Bir dersin haftalarını seç, 10 soruluk kısa bir sınavla başla.", eylem: { etiket: "Derslerime git", href: "/dersler" } }];
+    return [{ tur: "baslangic", oncelik: 100, baslik: "İlk sınavını çöz", aciklama: "Seni tanımam için birkaç soru çözmen yeterli. Bir dersin haftalarını seç, 10 soruluk kısa bir sınavla başla.", eylem: { etiket: "Derslerime git", href: "/dersler" } }];
   }
 
   for (const d of a.dersler) {
@@ -193,7 +193,7 @@ function onerileriUret(a: Analiz): Oneri[] {
   }
 
   if (!o.length && a.genelOran !== null && a.genelOran >= 75) {
-    o.push({ tur: "tebrik", oncelik: 30, baslik: "Harika gidiyorsun 🎉", aciklama: `Genel başarın %${a.genelOran}. Zor seviyede karışık sınavlarla kendini sınamaya devam et.` });
+    o.push({ tur: "tebrik", oncelik: 30, baslik: "İyi gidiyorsun", aciklama: `Genel başarın %${a.genelOran}. Zor seviyede karışık sınavlarla kendini sınamaya devam et.` });
   }
   return o.sort((x, y) => y.oncelik - x.oncelik);
 }

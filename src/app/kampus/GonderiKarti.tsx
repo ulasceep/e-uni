@@ -1,9 +1,10 @@
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import { KAMPUS_TURLERI, SINAV_ADLARI, type KampusGonderi } from "@/lib/kampus";
 import { goreceliGun } from "@/lib/zaman";
 
 const AVATAR_RENKLERI = [
-  "bg-lila text-lila-koyu", "bg-nane text-nane-koyu", "bg-seftali text-seftali-koyu",
+  "bg-mavi-100 text-mavi-700", "bg-nane text-nane-koyu", "bg-seftali text-seftali-koyu",
   "bg-pembe text-pembe-koyu", "bg-mavi-100 text-mavi-800", "bg-limon text-limon-koyu",
 ];
 
@@ -13,7 +14,7 @@ export function Avatar({ ad, boyut = "orta" }: { ad: string; boyut?: "kucuk" | "
   for (const c of ad) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   const harfler = ad.split(/\s+/).filter(Boolean).slice(0, 2).map((p) => p[0]).join("").toLocaleUpperCase("tr-TR");
   const olcu = { kucuk: "h-7 w-7 text-[11px]", orta: "h-10 w-10 text-sm", buyuk: "h-12 w-12 text-base" }[boyut];
-  return <span aria-hidden className={`grid shrink-0 place-items-center rounded-full font-extrabold ${olcu} ${AVATAR_RENKLERI[h % AVATAR_RENKLERI.length]}`}>{harfler || "?"}</span>;
+  return <span aria-hidden className={`grid shrink-0 place-items-center rounded-full font-bold ${olcu} ${AVATAR_RENKLERI[h % AVATAR_RENKLERI.length]}`}>{harfler || "?"}</span>;
 }
 
 /** Yazar satırı (gönderi ayrıntısı ve cevaplarda) */
@@ -47,7 +48,7 @@ export default function GonderiKarti({ g }: { g: KampusGonderi }) {
             {g.yazar.sinif > 0 && <>{g.yazar.sinif}. sınıf · </>}{goreceliGun(g.olusturulma)} · <span className="font-semibold text-mavi-600"># {g.dersAd}</span>
           </p>
         </div>
-        <span className={`etiket shrink-0 ${t.renk}`}>{t.ikon} {t.ad}</span>
+        <span className={`etiket shrink-0 ${t.renk}`}><Ikon ad={t.ikon} boyut={14} />{t.ad}</span>
       </header>
 
       <div className="px-5 pb-4 pt-3">

@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import Ikon from "@/components/Ikon";
 import { useState } from "react";
 
 type Oturum = { id: string; cihaz: string; son: string; buCihaz: boolean };
@@ -21,7 +22,7 @@ export default function AcikOturumlar({ oturumlar, sinir, admin }: { oturumlar: 
         {oturumlar.map((o) => (
           <li key={o.id} className="flex items-center justify-between gap-3 py-2.5">
             <span className="flex items-center gap-2">
-              <span aria-hidden className="text-lg">{/iPhone|Android|iPad/.test(o.cihaz) ? "📱" : "💻"}</span>
+              <Ikon ad={/iPhone|Android|iPad/.test(o.cihaz) ? "telefon" : "bilgisayar"} className="text-slate-500" />
               <span><b>{o.cihaz}</b>{o.buCihaz && <span className="etiket ml-2 bg-nane text-nane-koyu">Bu cihaz</span>}</span>
             </span>
             <span className="text-xs text-slate-500">Son: {new Date(o.son).toLocaleString("tr-TR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Istanbul" })}</span>

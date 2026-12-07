@@ -37,7 +37,7 @@ export default async function RehberBolum({ params }: P) {
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
             {liste.map((d) => (
               <li key={d.id}>
-                <Link href={`/rehber/${r.bolum.id}/${d.id}`} className="kart block p-4 transition hover:-translate-y-0.5 hover:shadow-kabarik">
+                <Link href={`/rehber/${r.bolum.id}/${d.id}`} className="kart block p-4 transition-colors hover:border-mavi-300">
                   <span className="block text-xs font-semibold text-slate-500">{d.kod}</span>
                   <span className="font-bold">{d.ad}</span>
                   <span className="mt-1 block line-clamp-2 text-sm text-slate-600">{d.konuBasliklari.slice(0, 5).join(" · ")}{d.konuBasliklari.length > 5 ? " …" : ""}</span>
@@ -47,10 +47,10 @@ export default async function RehberBolum({ params }: P) {
           </ul>
         </section>
       ))}
-      <div className="mt-12 rounded-3xl bg-gradient-to-r from-[#2580dc] to-[#6a4fd6] p-8 text-white">
-        <p className="text-2xl font-extrabold">{r.bolum.ad} öğrencisi misin?</p>
+      <div className="mt-12 rounded-3xl bg-[#1b3558] p-8 text-white">
+        <p className="text-2xl font-bold">{r.bolum.ad} öğrencisi misin?</p>
         <p className="mt-1 text-white/85">Ücretsiz kayıt ol, her dersin ilk haftasının testlerini hemen çöz.</p>
-        <Link href="/kayit" className="mt-4 inline-flex rounded-full bg-white px-6 py-2.5 font-bold text-[#1d68b8]">Ücretsiz başla →</Link>
+        <Link href="/kayit" className="mt-4 inline-flex rounded-full bg-white px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-mavi-50">Ücretsiz başla →</Link>
       </div>
     </div>
   );

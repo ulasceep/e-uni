@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import Ikon from "@/components/Ikon";
 import { useState } from "react";
 import AramaliSecim from "@/components/AramaliSecim";
 import GorselYukleyici from "./GorselYukleyici";
@@ -62,7 +63,7 @@ export function YildizPuani({ hedefId, ortalama, sayi, benim, kendi, kucuk = fal
                 else setHata(j.hata ?? "Puan verilemedi.");
                 setBekle(false);
               }}
-              className={`${boyut} px-0.5 leading-none transition hover:scale-125 focus:outline-none focus-visible:scale-125 ${n <= gosterilen ? "text-amber-400" : "text-mavi-200"}`}>
+              className={`${boyut} px-0.5 leading-none transition focus:outline-none ${n <= gosterilen ? "text-amber-400" : "text-mavi-200"}`}>
               ★
             </button>
           ))}
@@ -85,7 +86,7 @@ export function SikayetDugmesi({ hedefId }: { hedefId: string }) {
   if (mesaj) return <span className="text-xs font-semibold text-slate-500">{mesaj}</span>;
   return (
     <span className="relative">
-      <button type="button" onClick={() => setAcik((a) => !a)} className="rounded-full px-2.5 py-1.5 text-xs font-semibold text-slate-400 transition hover:bg-pembe hover:text-pembe-koyu">⚑ Şikayet et</button>
+      <button type="button" onClick={() => setAcik((a) => !a)} className="rounded-full px-2.5 py-1.5 text-xs font-semibold text-slate-400 transition hover:bg-pembe hover:text-pembe-koyu"><Ikon ad="bayrak" boyut={14} className="mr-1 align-[-2px]" />Şikayet et</button>
       {acik && (
         <span className="absolute right-0 z-20 mt-1 block w-56 rounded-2xl border border-mavi-100 bg-yuzey p-1.5 shadow-kabarik">
           {NEDENLER.map(([k, ad]) => (
@@ -114,7 +115,7 @@ export function SilDugmesi({ hedefId, sonra }: { hedefId: string; sonra?: string
         if (!ok) { alert(j.hata ?? "Silinemedi."); setBekle(false); return; }
         if (sonra) router.push(sonra);
         router.refresh();
-      }}>{bekle ? "…" : "🗑 Sil"}</button>
+      }}>{bekle ? "…" : <><Ikon ad="cop" boyut={14} className="mr-1 align-[-2px]" />Sil</>}</button>
   );
 }
 

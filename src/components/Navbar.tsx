@@ -45,7 +45,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
     <>
       {!kullanici.uyelikAktif && !kullanici.admin && <Link href="/uyelik" onClick={() => setAcik(false)} className="btn-ana py-2 text-sm">Üyelik al</Link>}
       <Link href="/profil" onClick={() => setAcik(false)} aria-label="Hesabım" className={`flex items-center gap-2 rounded-full py-1 pl-1 pr-3 text-sm font-semibold transition ${aktif("/profil") ? "bg-mavi-100 text-mavi-700" : "text-slate-600 hover:bg-mavi-50"}`}>
-        <span className="grid h-8 w-8 place-items-center rounded-full bg-gradient-to-br from-mavi-300 to-lila-koyu text-xs font-extrabold text-white">{kullanici.ad.slice(0, 1).toLocaleUpperCase("tr-TR") || "?"}</span>
+        <span className="grid h-8 w-8 place-items-center rounded-full bg-mavi-600 text-xs font-semibold text-white">{kullanici.ad.slice(0, 1).toLocaleUpperCase("tr-TR") || "?"}</span>
         <span className="max-w-[8rem] truncate">{kullanici.ad}</span>
       </Link>
     </>

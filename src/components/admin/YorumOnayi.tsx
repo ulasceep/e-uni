@@ -17,7 +17,7 @@ export default function YorumOnayi({ liste }: { liste: Bekleyen[] }) {
   }
   return (
     <div className="kart">
-      <p className="font-bold">💬 Onay bekleyen öğrenci yorumları ({liste.length})</p>
+      <p className="font-bold">Onay bekleyen öğrenci yorumları ({liste.length})</p>
       <p className="mt-1 text-sm text-slate-600">Onayladığın yorumlar ana sayfadaki “Öğrenciler ne diyor?” alanında yayımlanır. Öğrenci yayın iznini vermiştir; metin değiştirilemez.</p>
       <ul className="mt-3 divide-y divide-mavi-100 text-sm">
         {liste.map((y) => (

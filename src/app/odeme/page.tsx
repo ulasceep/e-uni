@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation";
+import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { bolumGetir } from "@/lib/depo";
@@ -32,7 +33,7 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
           <OdemeFormu plan={p.id} hazir={paytrHazirMi()} kimlikGerekli={!(await kimlikVarMi(oturum.kullaniciId))} ad={oturum.profil.ad} soyad={oturum.profil.soyad} />
         ) : (
           <div className="kart text-center">
-            <p className="text-4xl">🛠️</p>
+            <Ikon ad="arac" boyut={32} className="mx-auto text-mavi-600" />
             <p className="mt-2 text-lg font-bold">Bölümün için satış henüz açılmadı</p>
             <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">{SATIS_KAPALI_MESAJI}</p>
             <Link href="/kampus" className="btn-ana mt-4">Kampüs&apos;e git</Link>
@@ -46,7 +47,7 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
             <div className="flex justify-between gap-2"><dt className="text-slate-500">Süre</dt><dd className="font-semibold">{p.gun} gün</dd></div>
           </dl>
           <div className="mt-4 flex items-end justify-between border-t border-mavi-100 pt-4">
-            <span className="font-bold">Toplam</span><span className="text-2xl font-extrabold">{tlYaz(p.fiyatKurus)}</span>
+            <span className="font-bold">Toplam</span><span className="text-2xl font-bold">{tlYaz(p.fiyatKurus)}</span>
           </div>
           <p className="mt-1 text-xs text-slate-500">KDV dahil</p>
           {mevcutBitis && (

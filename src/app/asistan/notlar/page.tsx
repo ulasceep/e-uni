@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Ikon from "@/components/Ikon";
 import Link from "next/link";
 import { aiHazirMi } from "@/lib/ai";
 import { bolumDersleri } from "@/lib/depo";
@@ -37,8 +38,8 @@ export default async function NotlarSayfasi({ searchParams }: { searchParams: Pr
   return (
     <div className="kapsayici py-12">
       <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan/notlar" />
-      <span className="etiket bg-lila text-lila-koyu">✦ e-üni Asistan</span>
-      <h1 className="baslik mt-3 text-4xl">Notlarını sınava hazır hale getir</h1>
+      <p className="text-sm font-semibold text-seftali-koyu">e-üni Asistan</p>
+      <h1 className="baslik mt-2 text-4xl">Notlarını sınava hazır hale getir</h1>
       <p className="mt-1 max-w-2xl text-slate-600">
         Kendi ders notunu, hocanın slaytını ya da defterinin fotoğrafını yükle; asistan senin için <b>özet</b>, <b>ezber kartları</b> ve
         hocanın sorabileceği tarzda <b>örnek vize</b> hazırlasın.
@@ -50,7 +51,7 @@ export default async function NotlarSayfasi({ searchParams }: { searchParams: Pr
             <NotYukle dersler={dersler.map((d) => ({ id: d.id, ad: `${d.kod} · ${d.ad}` }))} kalan={kullanim.kalan} />
           ) : (
             <div className="kart text-center">
-              <p className="text-4xl">🛠️</p>
+              <Ikon ad="arac" boyut={32} className="mx-auto text-mavi-600" />
               <p className="mt-2 text-lg font-bold">Not asistanı çok yakında açılıyor</p>
               <p className="mt-1 text-sm text-slate-600">Son hazırlıkları yapıyoruz. Bu sırada derslerine ve testlerine devam edebilirsin.</p>
             </div>
@@ -59,7 +60,7 @@ export default async function NotlarSayfasi({ searchParams }: { searchParams: Pr
         <aside className="space-y-4">
           <div className="kart">
             <p className="text-sm font-bold text-slate-500">Bu ayki hakkın</p>
-            <p className="mt-1 text-3xl font-extrabold tabular-nums">{kullanim.kalan} <span className="text-base font-semibold text-slate-400">/ {kullanim.sinir} not</span></p>
+            <p className="mt-1 text-3xl font-bold tabular-nums">{kullanim.kalan} <span className="text-base font-semibold text-slate-400">/ {kullanim.sinir} not</span></p>
             <div className="mt-3 h-2 overflow-hidden rounded-full bg-mavi-50">
               <div className="h-full rounded-full bg-mavi-500" style={{ width: `${(kullanim.kalan / kullanim.sinir) * 100}%` }} />
             </div>

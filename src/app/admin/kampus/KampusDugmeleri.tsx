@@ -16,7 +16,7 @@ export default function KampusDugmeleri({ hedefId }: { hedefId: string }) {
   return (
     <div className="flex gap-2">
       <button type="button" disabled={bekle} onClick={() => yap("yayinla")} className="btn-cerceve px-4 py-1.5 text-sm">✓ Yayınla</button>
-      <button type="button" disabled={bekle} onClick={() => yap("sil")} className="rounded-full bg-pembe px-4 py-1.5 text-sm font-bold text-pembe-koyu transition hover:brightness-95 disabled:opacity-50">🗑 Sil</button>
+      <button type="button" disabled={bekle} onClick={() => yap("sil")} className="rounded-full bg-pembe px-4 py-1.5 text-sm font-bold text-pembe-koyu transition hover:brightness-95 disabled:opacity-50">Sil</button>
     </div>
   );
 }

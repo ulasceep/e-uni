@@ -60,7 +60,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
         {mufredat ? (
           <>
             <div className="mb-4 flex gap-4 text-xs text-slate-600">
-              <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-lila-koyu" /> Vize dönemi</span>
+              <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-mavi-500" /> Vize dönemi</span>
               <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-seftali-koyu" /> Final dönemi</span>
             </div>
             <HaftaSecici dersId={ders.id} dersHref={`/dersler/${bolum.id}/${ders.id}`} haftalar={mufredat.haftalar.map(({ not, ...h }) => ({ ...h, notVar: Boolean(not) }))} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} ucretsizHafta={tamErisim ? null : UCRETSIZ_HAFTA} />
@@ -72,7 +72,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
               İhtiyacın varsa “Bu dersi iste”ye bas. İsteğin bize ulaşır; haftalık konu anlatımlarını, soruları ve örnek sınavları hazırlayıp yükleriz, hazır olunca sana haber veririz.
             </p>
             <div className="mt-5">
-              <IstekDugmesi govde={{ tur: "ders", dersId: ders.id }} istendi={istek?.benim ?? false} destek={istek?.destek ?? 0} metin="📩 Bu dersi iste" />
+              <IstekDugmesi govde={{ tur: "ders", dersId: ders.id }} istendi={istek?.benim ?? false} destek={istek?.destek ?? 0} metin="Bu dersi iste" />
             </div>
             <p className="mt-6 text-sm font-semibold text-mavi-700">Dersin konu başlıkları</p>
             <ul className="mt-2 flex flex-wrap gap-2">

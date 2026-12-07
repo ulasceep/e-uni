@@ -102,7 +102,7 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
               return (
                 <label key={h.hafta} className={`flex items-center gap-3 rounded-2xl border-2 px-3 py-2 text-sm transition ${!acik ? "cursor-not-allowed border-dashed border-mavi-100 opacity-60" : aktif ? "cursor-pointer border-mavi-300 bg-mavi-50" : "cursor-pointer border-mavi-100 hover:border-mavi-200"}`}>
                   <input type="checkbox" checked={aktif} disabled={!acik} onChange={() => haftaDegistir(h.hafta)} className="h-4 w-4 accent-mavi-500" />
-                  <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-xl text-xs font-extrabold ${h.hafta <= 7 ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>{h.hafta}</span>
+                  <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-xl text-xs font-bold ${h.hafta <= 7 ? "bg-mavi-100 text-mavi-700" : "bg-seftali text-seftali-koyu"}`}>{h.hafta}</span>
                   <span className="min-w-0 flex-1 font-semibold">{h.baslik}</span>
                   {!acik && <span className="etiket shrink-0 bg-mavi-50 text-slate-500">Sorular yakında</span>}
                 </label>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Ikon from "@/components/Ikon";
 
 type Mesaj = { rol: "ogrenci" | "asistan"; metin: string };
 const ORNEKLER = ["Vizeye 1 hafta kaldı, neye öncelik vermeliyim?", "En zayıf olduğum konu hangisi ve neden?", "Bana bu haftalık bir çalışma planı yap."];
@@ -39,7 +40,7 @@ export default function AsistanSohbet() {
   return (
     <div className="kart flex flex-col">
       <div className="flex items-center gap-3">
-        <span className="grid h-10 w-10 place-items-center rounded-2xl bg-gradient-to-br from-mavi-400 to-lila-koyu text-white">✦</span>
+        <span className="grid h-10 w-10 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="mesaj" /></span>
         <div><p className="font-bold">Asistana sor</p><p className="text-xs text-slate-500">Verilerine bakarak cevap verir{kalan !== null ? ` · bugün ${kalan} hakkın kaldı` : ""}</p></div>
       </div>
       <div className="mt-4 max-h-96 min-h-32 space-y-3 overflow-y-auto" aria-live="polite">

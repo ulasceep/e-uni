@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Ikon from "@/components/Ikon";
 
 /** Fotoğrafı tarayıcıda en uzun kenarı 1600 px olacak şekilde küçültür (yükleme hızı); sunucu ayrıca yeniden işler */
 async function kucult(dosya: File): Promise<Blob> {
@@ -56,7 +57,7 @@ export default function GorselYukleyici({ sinir, degisti }: { sinir: number; deg
         {Array.from({ length: bekleyen }, (_, i) => <span key={`b${i}`} className="grid h-20 w-20 animate-pulse place-items-center rounded-xl bg-mavi-50 text-xs text-slate-500">Yükleniyor…</span>)}
         {liste.length + bekleyen < sinir && (
           <button type="button" onClick={() => girdi.current?.click()} className="grid h-20 w-20 place-items-center rounded-xl border-2 border-dashed border-mavi-200 text-center text-xs font-bold text-mavi-600 transition hover:border-mavi-400 hover:bg-mavi-50">
-            📷<br />Fotoğraf
+            <span><Ikon ad="kamera" boyut={20} className="mx-auto" /><span className="mt-1 block">Fotoğraf</span></span>
           </button>
         )}
       </div>

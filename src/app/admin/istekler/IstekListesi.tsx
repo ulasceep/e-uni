@@ -9,7 +9,7 @@ type Satir = {
 };
 const DURUMLAR = [
   { id: "bekliyor", ad: "Bekliyor", renk: "bg-limon text-limon-koyu" },
-  { id: "hazirlaniyor", ad: "Hazırlanıyor", renk: "bg-lila text-lila-koyu" },
+  { id: "hazirlaniyor", ad: "Hazırlanıyor", renk: "bg-mavi-100 text-mavi-700" },
   { id: "yayinda", ad: "Yayında", renk: "bg-nane text-nane-koyu" },
   { id: "reddedildi", ad: "Reddedildi", renk: "bg-pembe text-pembe-koyu" },
 ] as const;

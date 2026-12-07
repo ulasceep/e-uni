@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
 import { mufredatGetir, sorulariGetir, tumDersler } from "@/lib/depo";
 import { uyelikGerekli } from "@/lib/uyelik";
@@ -102,22 +103,22 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
         <div className="kart border-none bg-limon">
           <p className="text-sm font-bold text-limon-koyu">Tekrar zamanı gelen</p>
-          <p className="mt-1 text-4xl font-extrabold text-limon-koyu tabular-nums">{zamaniGelen}</p>
+          <p className="mt-1 text-4xl font-bold text-limon-koyu tabular-nums">{zamaniGelen}</p>
         </div>
         <div className="kart border-none bg-pembe">
           <p className="text-sm font-bold text-pembe-koyu">Defterde</p>
-          <p className="mt-1 text-4xl font-extrabold text-pembe-koyu tabular-nums">{acik.length}</p>
+          <p className="mt-1 text-4xl font-bold text-pembe-koyu tabular-nums">{acik.length}</p>
         </div>
-        <Link href={goster === "ogrenilen" ? "/yanlislar" : "/yanlislar?goster=ogrenilen"} className="kart border-none bg-nane transition hover:-translate-y-0.5">
+        <Link href={goster === "ogrenilen" ? "/yanlislar" : "/yanlislar?goster=ogrenilen"} className="kart border-none bg-nane transition-colors">
           <p className="text-sm font-bold text-nane-koyu">Öğrenilen</p>
-          <p className="mt-1 text-4xl font-extrabold text-nane-koyu tabular-nums">{ogrenilen.length}</p>
+          <p className="mt-1 text-4xl font-bold text-nane-koyu tabular-nums">{ogrenilen.length}</p>
           <p className="mt-1 text-xs font-semibold text-nane-koyu">{goster === "ogrenilen" ? "← Açık sorulara dön" : "Listeyi gör →"}</p>
         </Link>
       </div>
 
       {acik.length === 0 && goster !== "ogrenilen" ? (
         <div className="kart mt-8 text-center">
-          <p className="text-4xl">🎯</p>
+          <Ikon ad="hedef" boyut={32} className="mx-auto text-mavi-600" />
           <p className="mt-2 text-lg font-bold">Defterin boş</p>
           <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Sınav çözdükçe yanlış yaptığın sorular buraya otomatik eklenir.</p>
           <Link href="/testler" className="btn-ana mt-4">Sınav çöz</Link>

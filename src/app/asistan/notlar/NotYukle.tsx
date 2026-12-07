@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import Ikon from "@/components/Ikon";
 import { useRef, useState } from "react";
 
 type Mod = "pdf" | "resim" | "metin";
@@ -8,9 +9,9 @@ type Ders = { id: string; ad: string };
 
 const MB = 1024 * 1024;
 const MODLAR: [Mod, string, string][] = [
-  ["pdf", "📄 PDF", "Ders notu, slayt ya da kitap bölümü (en fazla 30 sayfa)"],
-  ["resim", "📷 Fotoğraf", "Defter ya da tahta fotoğrafları (en fazla 10 adet)"],
-  ["metin", "✍️ Yazı", "Notunu yapıştır ya da yaz"],
+  ["pdf", "PDF", "Ders notu, slayt ya da kitap bölümü (en fazla 30 sayfa)"],
+  ["resim", "Fotoğraf", "Defter ya da tahta fotoğrafları (en fazla 10 adet)"],
+  ["metin", "Yazı", "Notunu yapıştır ya da yaz"],
 ];
 
 /** Fotoğrafı en uzun kenarı 1600 px olacak şekilde küçültür (yükleme hızı ve maliyet için) */
@@ -149,7 +150,7 @@ export default function NotYukle({ dersler, kalan }: { dersler: Ders[]; kalan: n
             <input ref={girdi} type="file" className="hidden" multiple={mod === "resim"}
               accept={mod === "pdf" ? "application/pdf,.pdf" : "image/*"}
               onChange={(e) => { if (e.target.files) dosyaEkle(e.target.files); e.target.value = ""; }} />
-            <p className="text-3xl">{mod === "pdf" ? "📄" : "📷"}</p>
+            <Ikon ad={mod === "pdf" ? "belge" : "kamera"} boyut={32} className="mx-auto text-mavi-600" />
             <p className="mt-1 text-sm text-slate-600">Dosyayı buraya sürükle ya da</p>
             <button type="button" disabled={kilitli} onClick={() => girdi.current?.click()} className="btn-cerceve mt-2 px-4 py-1.5 text-sm">
               {mod === "pdf" ? "PDF seç" : dosyalar.length ? "Fotoğraf ekle" : "Fotoğraf seç / çek"}
@@ -189,13 +190,13 @@ export default function NotYukle({ dersler, kalan }: { dersler: Ders[]; kalan: n
       {ilerleme ? (
         <div className="mt-5" aria-live="polite">
           <div className="h-3 overflow-hidden rounded-full bg-mavi-50">
-            <div className="h-full rounded-full bg-gradient-to-r from-mavi-400 to-mavi-600 transition-[width]" style={{ width: `${ilerleme.yuzde}%` }} />
+            <div className="h-full rounded-full bg-mavi-500 transition-[width]" style={{ width: `${ilerleme.yuzde}%` }} />
           </div>
           <p className="mt-2 text-center text-sm text-slate-600">{ilerleme.mesaj}</p>
         </div>
       ) : (
         <button type="button" disabled={!hazir || kalan <= 0} onClick={gonder} className="btn-ana mt-5 w-full py-3">
-          {kalan <= 0 ? "Bu ayki hakkın doldu" : "✦ Özet, kart ve örnek vize hazırla"}
+          {kalan <= 0 ? "Bu ayki hakkın doldu" : "Özet, kart ve örnek vize hazırla"}
         </button>
       )}
     </div>

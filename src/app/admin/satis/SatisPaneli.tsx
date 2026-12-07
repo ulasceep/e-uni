@@ -50,7 +50,7 @@ export default function SatisPaneli({ satirlar }: { satirlar: readonly Satir[] }
       </div>
       <div className="kart overflow-x-auto p-0">
         <table className="w-full min-w-[640px] text-sm">
-          <thead><tr className="border-b border-mavi-100 text-left text-xs uppercase tracking-wide text-slate-500">
+          <thead><tr className="border-b border-mavi-100 text-left text-xs text-slate-500">
             <th className="px-4 py-3">Bölüm</th><th className="px-4 py-3">Öğrenci</th><th className="px-4 py-3">İçerik</th><th className="px-4 py-3">Satış</th><th className="px-4 py-3">Ayar</th>
           </tr></thead>
           <tbody>

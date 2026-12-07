@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import Ikon from "@/components/Ikon";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { AcikSoru, Cevap } from "@/lib/tipler";
 import SoruMetni from "@/components/SoruMetni";
@@ -101,8 +102,8 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
           <p className="text-xs text-slate-500">{sorular.length - bosSayisi}/{sorular.length} cevaplandı</p>
         </div>
         <div className="flex items-center gap-3">
-          <span aria-live="off" className={`etiket text-sm tabular-nums ${az ? "animate-pulse bg-pembe text-pembe-koyu" : "bg-yuzey text-mavi-700 shadow-kart"}`}>
-            ⏱ {kalan === null ? "--:--" : sureYaz(kalan)}
+          <span aria-live="off" className={`etiket text-sm tabular-nums ${az ? "bg-pembe text-pembe-koyu" : "border border-mavi-100 bg-yuzey text-mavi-700"}`}>
+            <Ikon ad="saat" boyut={14} />{kalan === null ? "--:--" : sureYaz(kalan)}
           </span>
           <button onClick={() => setOnay(true)} disabled={gonderiliyor} className="btn-ana px-4 py-2 text-sm">Bitir</button>
         </div>
@@ -116,7 +117,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="etiket bg-mavi-100 text-mavi-700">Soru {aktif + 1} / {sorular.length}</span>
             <span className="etiket bg-mavi-50 text-slate-600">{TIP_AD[soru.tip]}</span>
-            <span className={`etiket ${soru.hafta <= 7 ? "bg-lila text-lila-koyu" : "bg-seftali text-seftali-koyu"}`}>{soru.hafta}. hafta</span>
+            <span className={`etiket ${soru.hafta <= 7 ? "bg-mavi-100 text-mavi-700" : "bg-seftali text-seftali-koyu"}`}>{soru.hafta}. hafta</span>
           </div>
           <SoruMetni metin={soru.metin} className="mt-4 text-lg font-semibold leading-relaxed" />
 

@@ -34,11 +34,11 @@ export default function UyelikKarsilastirma({ premiumFiyat }: { premiumFiyat?: s
           <tr className="border-b border-mavi-100">
             <th scope="col" className="p-4 text-sm font-bold text-slate-500 sm:p-5">Özellik</th>
             <th scope="col" className="w-[26%] p-4 text-center align-bottom sm:p-5">
-              <span className="block text-base font-extrabold">Ücretsiz</span>
+              <span className="block text-base font-bold">Ücretsiz</span>
               <span className="block text-xs font-semibold text-slate-500">0 ₺ · süresiz</span>
             </th>
             <th scope="col" className="w-[30%] bg-mavi-50 p-4 text-center align-bottom shadow-[inset_0_3px_0_rgb(var(--marka-seftali))] sm:p-5">
-              <span className="block text-base font-extrabold text-mavi-800">Premium</span>
+              <span className="block text-base font-bold text-mavi-800">Premium</span>
               <span className="block text-xs font-semibold text-slate-500">{premiumFiyat ?? "Dönemlik / yıllık"}</span>
             </th>
           </tr>

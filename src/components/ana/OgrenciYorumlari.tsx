@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Yorum } from "@/lib/yorumlar";
-import Ikon from "./Ikon";
+import Ikon from "@/components/Ikon";
 
 /**
  * "Öğrenciler ne diyor?" alanı. Yalnızca gerçek öğrencilerin, yayın izni verdiği ve yöneticinin onayladığı yorumlar

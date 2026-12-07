@@ -31,7 +31,7 @@ export default async function Ogrenciler({ searchParams }: { searchParams: Promi
       <p className="mt-4 text-sm text-slate-500">{toplam} öğrenci</p>
       <div className="mt-2 overflow-x-auto rounded-3xl bg-yuzey shadow-kart">
         <table className="w-full min-w-[720px] text-left text-sm">
-          <thead className="border-b border-mavi-100 text-xs uppercase tracking-wider text-slate-500">
+          <thead className="border-b border-mavi-100 text-xs text-slate-500">
             <tr><th className="px-4 py-3">Öğrenci</th><th className="px-4 py-3">Bölüm</th><th className="px-4 py-3">Üyelik</th><th className="px-4 py-3 text-right">Sınav</th><th className="px-4 py-3">Kayıt</th></tr>
           </thead>
           <tbody>
@@ -39,7 +39,7 @@ export default async function Ogrenciler({ searchParams }: { searchParams: Promi
               <tr key={o.id} className="border-b border-mavi-50 last:border-0 hover:bg-mavi-50/60">
                 <td className="px-4 py-3">
                   <Link href={`/admin/ogrenciler/${o.id}`} className="font-bold text-mavi-700 hover:underline">{o.ad} {o.soyad}</Link>
-                  {o.rol === "admin" && <span className="etiket ml-2 bg-lila text-lila-koyu">Yönetici</span>}
+                  {o.rol === "admin" && <span className="etiket ml-2 bg-mavi-100 text-mavi-700">Yönetici</span>}
                   <span className="block text-xs text-slate-500">{o.eposta}</span>
                 </td>
                 <td className="px-4 py-3"><span className="block">{bolumAd.get(o.bolum_id) ?? o.bolum_id}</span><span className="text-xs text-slate-500">{o.sinif}. sınıf · {o.universite}</span></td>
