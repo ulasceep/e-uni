@@ -1,0 +1,241 @@
+{
+  "dersler": [
+    "agac-isleri-endustri-muhendisligi-malzeme-mekanigi",
+    "biyosistem-muhendisligi-mukavemet",
+    "cevre-muhendisligi-mukavemet",
+    "endustriyel-tasarim-muhendisligi-mukavemet",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-mukavemet-1",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-mukavemet",
+    "havacilik-ve-uzay-muhendisligi-mukavemet",
+    "imalat-muhendisligi-mukavemet-1",
+    "insaat-mukavemet-1",
+    "jeofizik-muhendisligi-mukavemet",
+    "jeoloji-muhendisligi-mukavemet",
+    "maden-muhendisligi-mukavemet",
+    "mekatronik-muhendisligi-mukavemet",
+    "mukavemet",
+    "nanoteknoloji-muhendisligi-mukavemet",
+    "otomotiv-muhendisligi-mukavemet-1",
+    "petrol-ve-dogalgaz-muhendisligi-mukavemet",
+    "rayli-sistemler-muhendisligi-mukavemet-1",
+    "su-urunleri-endustrisi-muhendisligi-mukavemet",
+    "su-urunleri-muhendisligi-mukavemet",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-mukavemet",
+    "tekstil-muhendisligi-mukavemet",
+    "ucak-muhendisligi-mukavemet",
+    "uzay-muhendisligi-mukavemet-1"
+  ],
+  "kismi": true,
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Gerilme kavramı",
+      "altKonular": [
+        "Mukavemetin amacı, iç kuvvetler ve kesim yöntemi",
+        "Normal gerilme, ortalama gerilme",
+        "Kayma gerilmesi: tek ve çift tesirli kayma",
+        "Yatak (ezilme) gerilmesi",
+        "Emniyet katsayısı ve emniyetli tasarım"
+      ],
+      "ogrenmeHedefleri": [
+        "Eksenel yüklü elemanlarda normal ve kayma gerilmelerini hesaplar",
+        "Emniyet katsayısıyla boyutlandırma yapar"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Şekil değiştirme ve malzeme davranışı",
+      "altKonular": [
+        "Normal ve kayma şekil değiştirmesi",
+        "Gerilme–şekil değiştirme diyagramı, sünek ve gevrek davranış",
+        "Hooke yasası, elastisite modülü",
+        "Poisson oranı, genelleştirilmiş Hooke yasası",
+        "Kayma modülü ve E–G–ν ilişkisi"
+      ],
+      "ogrenmeHedefleri": [
+        "Şekil değiştirmeyi yerdeğiştirmeden hesaplar",
+        "Hooke yasasını üç eksenli duruma uygular"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Eksenel yükleme",
+      "altKonular": [
+        "Eksenel yüklü çubukta uzama δ = PL/(AE)",
+        "Kademeli ve değişken kesitli çubuklar",
+        "Statikçe belirsiz (hiperstatik) eksenel problemler",
+        "Isıl gerilmeler ve ısıl şekil değiştirme",
+        "Saint-Venant ilkesi ve gerilme yığılması"
+      ],
+      "ogrenmeHedefleri": [
+        "Eksenel elemanlarda uzama hesaplar",
+        "Uygunluk denklemiyle hiperstatik problemleri çözer"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Burulma I: dairesel miller",
+      "altKonular": [
+        "Dairesel millerde burulma varsayımları",
+        "Kayma gerilmesi τ = Tρ/J, kutupsal atalet momenti",
+        "Dönme açısı φ = TL/(GJ)",
+        "Kademeli miller ve dişli sistemleri",
+        "Güç iletimi: P = Tω"
+      ],
+      "ogrenmeHedefleri": [
+        "Dolu ve içi boş millerde gerilme ve dönme açısını hesaplar",
+        "Güç iletim millerini boyutlandırır"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Burulma II",
+      "altKonular": [
+        "Statikçe belirsiz burulma problemleri",
+        "Burulmada gerilme yığılması",
+        "Dairesel olmayan kesitlerin burulması",
+        "İnce cidarlı kapalı kesitler: kayma akışı, Bredt formülü",
+        "Burulmada elastoplastik davranışa giriş"
+      ],
+      "ogrenmeHedefleri": [
+        "Hiperstatik mil problemlerini çözer",
+        "İnce cidarlı kesitlerde kayma akışını hesaplar"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Kesme kuvveti ve eğilme momenti diyagramları",
+      "altKonular": [
+        "Kiriş tipleri, mesnetler ve yükler",
+        "İç kuvvetler: kesme kuvveti ve eğilme momenti, işaret kabulü",
+        "Kesim yöntemiyle V ve M denklemleri",
+        "Yük, kesme ve moment arasındaki diferansiyel bağıntılar",
+        "Alan yöntemiyle diyagram çizimi"
+      ],
+      "ogrenmeHedefleri": [
+        "Kirişlerin V ve M diyagramlarını çizer",
+        "En büyük momentin yerini ve değerini bulur"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Eğilme gerilmeleri",
+      "altKonular": [
+        "Saf eğilme varsayımları, tarafsız eksen",
+        "Eğilme formülü σ = My/I",
+        "Alan atalet momenti ve paralel eksen teoremi",
+        "Kesit modülü S = I/c, kiriş boyutlandırma",
+        "Profil seçimi (I, kutu, dikdörtgen kesitler)"
+      ],
+      "ogrenmeHedefleri": [
+        "Kesitlerin atalet momentini hesaplar",
+        "Eğilme gerilmesine göre kiriş boyutlandırır"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Eğilmenin özel durumları",
+      "altKonular": [
+        "Kompozit (iki malzemeli) kirişler, dönüştürülmüş kesit",
+        "Betonarme kirişlere giriş",
+        "Eksantrik eksenel yükleme: eksenel + eğilme",
+        "Eğik (simetrik olmayan) eğilme",
+        "Eğri eksenli çubuklara giriş"
+      ],
+      "ogrenmeHedefleri": [
+        "Dönüştürülmüş kesit yöntemini uygular",
+        "Birleşik eksenel ve eğilme gerilmelerini süperpozisyonla bulur"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Kirişlerde kayma gerilmeleri",
+      "altKonular": [
+        "Enine kesme ve yatay kayma",
+        "Kayma formülü τ = VQ/(It)",
+        "Dikdörtgen kesitte kayma dağılımı, τ_max = 1,5V/A",
+        "I profillerde kayma gerilmesi",
+        "Kayma akışı, birleştirme elemanları (cıvata, çivi, kaynak)"
+      ],
+      "ogrenmeHedefleri": [
+        "Kiriş kesitlerinde kayma gerilmesi dağılımını hesaplar",
+        "Yapma kesitlerde bağlantı aralığını belirler"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Gerilme dönüşümleri",
+      "altKonular": [
+        "Düzlem gerilme durumu",
+        "Eğik düzlemde gerilmeler, dönüşüm denklemleri",
+        "Asal gerilmeler ve en büyük kayma gerilmesi",
+        "Mohr çemberi",
+        "Şekil değiştirme dönüşümüne ve gerinim ölçerlere giriş"
+      ],
+      "ogrenmeHedefleri": [
+        "Asal gerilmeleri ve doğrultularını bulur",
+        "Mohr çemberini kurar ve yorumlar"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Basınçlı kaplar ve birleşik yüklemeler",
+      "altKonular": [
+        "İnce cidarlı silindirik basınçlı kaplar: çevresel ve boyuna gerilme",
+        "Küresel basınçlı kaplar",
+        "Birleşik yüklemeler: eksenel + burulma + eğilme",
+        "Kritik noktada gerilme durumu",
+        "Akma ölçütleri: Tresca ve von Mises"
+      ],
+      "ogrenmeHedefleri": [
+        "Basınçlı kap gerilmelerini hesaplar",
+        "Birleşik yüklü elemanlarda akma ölçütüyle emniyet kontrolü yapar"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Kirişlerde sehim I",
+      "altKonular": [
+        "Elastik eğri, moment–eğrilik ilişkisi",
+        "Elastik eğrinin diferansiyel denklemi EIv″ = M",
+        "Çift integrasyon yöntemi ve sınır koşulları",
+        "Süreklilik koşulları, tekillik fonksiyonları",
+        "Standart sehim formülleri"
+      ],
+      "ogrenmeHedefleri": [
+        "İntegrasyonla kiriş sehim ve eğimini bulur",
+        "Sınır ve süreklilik koşullarını uygular"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Kirişlerde sehim II ve hiperstatik kirişler",
+      "altKonular": [
+        "Süperpozisyon yöntemiyle sehim",
+        "Moment–alan yöntemine giriş",
+        "Statikçe belirsiz kirişler: fazla mesnet tepkisi",
+        "Süperpozisyonla hiperstatik çözüm",
+        "Sehim sınırları ve kullanılabilirlik"
+      ],
+      "ogrenmeHedefleri": [
+        "Süperpozisyonla sehim hesaplar",
+        "Hiperstatik kirişlerde mesnet tepkilerini bulur"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Kolonların burkulması ve dönem tekrarı",
+      "altKonular": [
+        "Kararlılık ve kritik yük kavramı",
+        "Euler burkulma yükü P_cr = π²EI/(KL)²",
+        "Mesnet koşulları ve etkin boy, narinlik oranı",
+        "Kritik gerilme, kısa/orta/uzun kolonlar",
+        "Dönem tekrarı"
+      ],
+      "ogrenmeHedefleri": [
+        "Farklı mesnet koşullarında kritik burkulma yükünü hesaplar",
+        "Dönem konularını birleşik problemlerde kullanır"
+      ]
+    }
+  ]
+}
