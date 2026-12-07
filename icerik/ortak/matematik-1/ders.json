@@ -1,4 +1,5 @@
 {
+  "ekDersler": ["agac-isleri-endustri-muhendisligi-genel-matematik-1", "bilisim-sistemleri-muhendisligi-genel-matematik-1", "cevre-muhendisligi-genel-matematik-1", "elektronik-muhendisligi-calculus-1", "jeofizik-muhendisligi-genel-matematik-1", "kimya-muhendisligi-genel-matematik-1", "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-calculus-1", "mekatronik-muhendisligi-genel-matematik-1", "nanoteknoloji-muhendisligi-genel-matematik-1", "optik-ve-akustik-muhendisligi-calculus-1", "orman-endustrisi-muhendisligi-matematik", "orman-muhendisligi-genel-matematik", "orman-muhendisligi-matematik", "robotik-ve-otonom-sistemleri-muhendisligi-calculus-1"],
   "ortak": "matematik-1",
   "mufredat": [
     {

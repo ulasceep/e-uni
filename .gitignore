@@ -48,3 +48,4 @@ demo/
 /tanitim/
 __pycache__/
 marka/instagram/reels/.*.html
+.claude/worktrees/

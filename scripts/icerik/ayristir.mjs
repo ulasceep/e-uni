@@ -124,7 +124,9 @@ export function ortakDersKimlikleri(ortak) {
 /** ders.json'daki "ortak" ya da "dersler" alanından içeriğin uygulanacağı ders kimlikleri */
 export function dersKimlikleri(ders) {
   const ortak = typeof ders.ortak === "string" && /^[a-z0-9-]{2,60}$/.test(ders.ortak) ? ders.ortak : null;
-  const dersler = ortak ? ortakDersKimlikleri(ortak) : Array.isArray(ders.dersler) ? ders.dersler : [];
+  // "ekDersler": katalogda farklı adla geçen aynı ders (ör. "Genel Fizik I" → fizik-1)
+  const ek = ortak && Array.isArray(ders.ekDersler) ? ders.ekDersler : [];
+  const dersler = ortak ? [...new Set([...ortakDersKimlikleri(ortak), ...ek])] : Array.isArray(ders.dersler) ? ders.dersler : [];
   return { ortak, dersler };
 }
 

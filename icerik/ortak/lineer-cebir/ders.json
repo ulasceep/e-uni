@@ -1,4 +1,5 @@
 {
+  "ekDersler": ["elektrik-muhendisligi-lineer-cebir-ve-uygulamalari", "elektronik-muhendisligi-lineer-cebir-ve-uygulamalari", "kontrol-ve-otomasyon-muhendisligi-lineer-cebir-ve-uygulamalari", "malzeme-bilimi-ve-muhendisligi-lineer-cebir-ile-muhendislik-uygulamalari", "nanoteknoloji-muhendisligi-lineer-cebir-ile-muhendislik-uygulamalari", "robotik-ve-otonom-sistemleri-muhendisligi-lineer-cebir-ve-uygulamalari", "yapay-zeka-muhendisligi-lineer-cebir-ile-muhendislik-uygulamalari"],
   "ortak": "lineer-cebir",
   "mufredat": [
     {

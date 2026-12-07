@@ -1,4 +1,5 @@
 {
+  "ekDersler": ["agac-isleri-endustri-muhendisligi-genel-fizik-1", "bilisim-sistemleri-muhendisligi-genel-fizik-1", "cevre-muhendisligi-genel-fizik-1", "enerji-sistemleri-muhendisligi-genel-fizik-1", "fizik-muhendisligi-genel-fizik-1", "gida-muhendisligi-genel-fizik-1", "imalat-muhendisligi-genel-fizik-1", "jeofizik-muhendisligi-genel-fizik-1", "jeoloji-muhendisligi-genel-fizik-1", "kimya-muhendisligi-genel-fizik-1", "malzeme-bilimi-ve-muhendisligi-genel-fizik-1", "mekatronik-muhendisligi-genel-fizik-1", "nanoteknoloji-muhendisligi-genel-fizik-1", "orman-endustrisi-muhendisligi-genel-fizik", "orman-muhendisligi-genel-fizik", "rayli-sistemler-muhendisligi-genel-fizik-1", "su-urunleri-endustrisi-muhendisligi-genel-fizik", "su-urunleri-muhendisligi-fizik", "ziraat-muhendisligi-programlari-fizik"],
   "ortak": "fizik-1",
   "mufredat": [
     {

@@ -1,7 +1,5 @@
 {
-  "dersler": [
-    "programlamaya-giris"
-  ],
+  "dersler": ["programlamaya-giris", "genetik-ve-biyomuhendislik-bilgisayar-programlama", "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-bilgisayar-programlama", "mekatronik-muhendisligi-bilgisayar-programlama-1"],
   "mufredat": [
     {
       "hafta": 1,
