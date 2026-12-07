@@ -14,6 +14,7 @@ Bu dosya her oturumda otomatik okunur.
 - Marka: lacivert/mavi/şeftali paleti, logo ve Plus Jakarta Sans korunur.
 - Sahte öğrenci yorumu, uydurma sayı veya başarı istatistiği **asla** üretme.
 - `.env.local` ve gizli anahtarlar commit edilmez; anahtarlar sohbette istenmez.
+- Arayüz cilası: `.claude/skills/unslop` (heydamir/unslop, CC BY 4.0). Kullanırken marka paleti (lacivert/mavi/şeftali), logo ve Plus Jakarta Sans **değiştirilmez**; kullanıcı onayı olmadan düzenleme yapılmaz, beğenilmezse geri alınır.
 - Instagram işleri: `.claude/skills/ig-*` ve `marka/instagram/voice.md`. Videolar: `marka/video` (Remotion).
 
 ---
