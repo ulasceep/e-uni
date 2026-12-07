@@ -1,7 +1,5 @@
 {
-  "dersler": [
-    "veri-yapilari"
-  ],
+  "dersler": ["veri-yapilari", "adli-bilisim-muhendisligi-veri-yapilari", "bilisim-sistemleri-muhendisligi-veri-yapilari", "matematik-muhendisligi-veri-yapilari", "mekatronik-muhendisligi-veri-yapilari", "yapay-zeka-muhendisligi-veri-yapilari", "yapay-zeka-ve-veri-muhendisligi-veri-yapilari", "yazilim-muhendisligi-veri-yapilari-1"],
   "mufredat": [
     {
       "hafta": 1,

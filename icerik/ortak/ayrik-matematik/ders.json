@@ -1,7 +1,5 @@
 {
-  "dersler": [
-    "ayrik-matematik"
-  ],
+  "dersler": ["ayrik-matematik", "bilisim-sistemleri-muhendisligi-ayrik-matematik", "kontrol-ve-otomasyon-muhendisligi-ayrik-matematik", "matematik-muhendisligi-ayrik-matematik", "yapay-zeka-muhendisligi-ayrik-hesaplama-yapilari", "yapay-zeka-muhendisligi-ayrik-matematik", "yapay-zeka-ve-veri-muhendisligi-ayrik-matematik", "yazilim-muhendisligi-ayrik-matematik"],
   "mufredat": [
     {
       "hafta": 1,

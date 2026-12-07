@@ -1,7 +1,5 @@
 {
-  "dersler": [
-    "sayisal-tasarim"
-  ],
+  "dersler": ["sayisal-tasarim", "bilisim-sistemleri-muhendisligi-sayisal-devreler", "biyomedikal-muhendisligi-sayisal-devreler", "elektrik-elektronik-sayisal-devreler-1", "elektrik-elektronik-sayisal-tasarim-1", "elektrik-muhendisligi-sayisal-devreler", "elektronik-muhendisligi-sayisal-devreler", "elektronik-ve-haberlesme-muhendisligi-sayisal-devreler", "mekatronik-muhendisligi-sayisal-devreler", "yazilim-muhendisligi-sayisal-tasarim"],
   "mufredat": [
     {
       "hafta": 1,

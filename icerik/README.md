@@ -15,7 +15,7 @@ icerik/
   ortak/matematik-1/          ← birden çok bölümde aynı olan ders
     ders.json
     hafta-01.md … hafta-14.md
-  bilgisayar/veri-yapilari/
+  bilgisayar/programlamaya-giris/
     ders.json
     hafta-01.md … hafta-14.md
 ```
