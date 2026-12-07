@@ -1,0 +1,286 @@
+{
+  "dersler": [
+    "agac-isleri-endustri-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "bilisim-sistemleri-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "biyomedikal-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "biyomuhendislik-is-sagligi-ve-guvenligi-1",
+    "biyosistem-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "cevre-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "deniz-ulastirma-isletme-muhendisligi-is-sagligi-ve-guvenligi",
+    "elektrik-elektronik-is-sagligi-ve-guvenligi-1",
+    "elektrik-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "elektronik-muhendisligi-is-sagligi-ve-guvenligi",
+    "elektronik-ve-haberlesme-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "endustri-is-sagligi-ve-guvenligi-1",
+    "endustriyel-tasarim-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "enerji-sistemleri-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "fizik-muhendisligi-is-sagligi-ve-guvenligi",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "genetik-ve-biyomuhendislik-is-sagligi-ve-guvenligi-1",
+    "gida-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "harita-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "havacilik-ve-uzay-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "imalat-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "insaat-is-sagligi-ve-guvenligi-1",
+    "jeofizik-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "jeoloji-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "kimya-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "kontrol-ve-otomasyon-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "maden-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "makine-is-sagligi-ve-guvenligi-1",
+    "malzeme-bilimi-ve-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "matematik-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "mekatronik-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "metalurji-ve-malzeme-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "nanoteknoloji-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "orman-endustrisi-muhendisligi-is-sagligi-ve-guvenligi",
+    "orman-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "otomotiv-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "petrol-ve-dogalgaz-muhendisligi-is-sagligi-ve-guvenligi",
+    "polimer-malzeme-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "rayli-sistemler-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "su-urunleri-endustrisi-muhendisligi-is-sagligi-ve-guvenligi",
+    "su-urunleri-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "tekstil-muhendisligi-is-sagligi-ve-guvenligi",
+    "ucak-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "yapay-zeka-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "yapay-zeka-ve-veri-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "yazilim-muhendisligi-is-sagligi-ve-guvenligi-1",
+    "ziraat-muhendisligi-programlari-is-sagligi-ve-guvenligi-1"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "İş sağlığı ve güvenliğine giriş: temel kavramlar, tarihçe ve güvenlik kültürü",
+      "altKonular": [
+        "İş sağlığı ve güvenliğinin tanımı, amacı ve önemi",
+        "Tehlike, risk, iş kazası, meslek hastalığı, ramak kala kavramları",
+        "Dünyada ve Türkiye'de İSG'nin tarihsel gelişimi",
+        "Güvenlik kültürü ve İSG'de etik ilkeler"
+      ],
+      "ogrenmeHedefleri": [
+        "İSG'nin temel kavramlarını doğru tanımlar ve birbirinden ayırt eder",
+        "Tehlike ile risk arasındaki farkı örneklerle açıklar",
+        "İSG'nin tarihsel gelişimindeki dönüm noktalarını sıralar",
+        "Güvenlik kültürünün bileşenlerini ve önemini açıklar"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "İş hukuku ve İSG mevzuatı",
+      "altKonular": [
+        "İş hukukunun temel ilkeleri ve İSG'nin yeri",
+        "Anayasa, 4857 sayılı İş Kanunu ve 5510 sayılı Kanun'da İSG",
+        "6331 sayılı İş Sağlığı ve Güvenliği Kanunu'nun yapısı ve kapsamı",
+        "İkincil mevzuat: yönetmelikler ve tebliğler",
+        "Uluslararası kuruluşlar ve sözleşmeler (ILO, WHO, AB direktifleri)"
+      ],
+      "ogrenmeHedefleri": [
+        "Mevzuat hiyerarşisini ve İSG mevzuatının kaynaklarını açıklar",
+        "6331 sayılı Kanun'un kapsamını ve istisnalarını belirtir",
+        "ILO ve AB'nin Türk İSG mevzuatına etkisini değerlendirir"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "İşveren ve çalışanların hak ve yükümlülükleri",
+      "altKonular": [
+        "İşverenin genel yükümlülüğü ve risklerden korunma ilkeleri",
+        "Çalışanların bilgilendirilmesi, eğitimi ve katılımı",
+        "Çalışan temsilcisi ve destek elemanı",
+        "Çalışanların yükümlülükleri ve çalışmaktan kaçınma hakkı",
+        "Denetim, işin durdurulması ve idari yaptırımlar"
+      ],
+      "ogrenmeHedefleri": [
+        "İşverenin 6331 sayılı Kanun'daki temel yükümlülüklerini sıralar",
+        "Risklerden korunma ilkelerini öncelik sırasıyla uygular",
+        "Çalışmaktan kaçınma hakkının koşullarını ve işleyişini açıklar",
+        "Eğitim sürelerini ve tekrar sıklıklarını tehlike sınıfına göre belirler"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "İSG hizmetlerinin örgütlenmesi ve İSG kurulları",
+      "altKonular": [
+        "İşyerlerinin tehlike sınıfları ve NACE kodları",
+        "İş güvenliği uzmanı, işyeri hekimi ve diğer sağlık personeli",
+        "OSGB, İSGB ve İSG-KATİP sistemi",
+        "İş sağlığı ve güvenliği kurulu: kuruluş, üyeler, toplantı sıklığı",
+        "Birden fazla işverenin bulunduğu işyerleri; belge, kayıt ve raporlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir işyerinin tehlike sınıfının nasıl belirlendiğini açıklar",
+        "İSG profesyonellerinin görev ve yetkilerini karşılaştırır",
+        "İSG kurulunun kurulma koşullarını ve çalışma esaslarını açıklar",
+        "İşyerinde tutulması gereken temel İSG kayıtlarını sayar"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Risk değerlendirmesi I: kavramlar, süreç ve kontrol hiyerarşisi",
+      "altKonular": [
+        "Risk yönetimi ve risk değerlendirmesi kavramları",
+        "Risk değerlendirmesi ekibi ve yönetmelik esasları",
+        "Risk değerlendirmesi aşamaları: tehlikelerin tanımlanması, analiz, kontrol",
+        "Kontrol hiyerarşisi: eliminasyon, ikame, mühendislik, idari önlemler, KKD",
+        "Yenileme süreleri ve dokümantasyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Risk değerlendirmesi sürecini adım adım uygular",
+        "Kontrol önlemlerini hiyerarşiye göre sıralar",
+        "Risk değerlendirmesinin yenilenmesini gerektiren durumları belirtir"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Risk değerlendirmesi II: yöntemler ve uygulamalar",
+      "altKonular": [
+        "Nitel, yarı nicel ve nicel yöntemler",
+        "5×5 L tipi matris yöntemi",
+        "Fine-Kinney yöntemi",
+        "Kontrol listeleri, ön tehlike analizi ve HAZOP",
+        "FMEA, hata ağacı ve olay ağacı analizleri"
+      ],
+      "ogrenmeHedefleri": [
+        "L tipi matris ve Fine-Kinney ile risk skoru hesaplar ve yorumlar",
+        "Proses ve sistem özelliklerine uygun risk analiz yöntemini seçer",
+        "Hata ağacında olasılık hesabı yapar"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "İş kazaları, meslek hastalıkları ve sağlık gözetimi",
+      "altKonular": [
+        "İş kazasının hukuki ve teknik tanımı (6331 ve 5510)",
+        "Kaza nedenleri: güvensiz hareket ve güvensiz durum; kaza teorileri",
+        "Kaza araştırması ve kök neden analizi",
+        "Bildirim yükümlülükleri ve kaza istatistikleri (sıklık ve ağırlık oranı)",
+        "Meslek hastalıkları ve sağlık gözetimi"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir olayın iş kazası sayılıp sayılmayacağını mevzuata göre değerlendirir",
+        "Kaza teorilerini karşılaştırır",
+        "Kaza sıklık ve ağırlık oranlarını hesaplar",
+        "Başlıca meslek hastalıklarını ve sağlık gözetiminin amacını açıklar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Fiziksel risk etmenleri I: gürültü ve titreşim",
+      "altKonular": [
+        "Sesin fiziksel özellikleri, desibel ve A ağırlıklandırma",
+        "Gürültünün işitme ve genel sağlık üzerindeki etkileri",
+        "Gürültü Yönetmeliği: eylem ve sınır değerleri",
+        "Desibel toplama ve günlük maruziyet hesabı",
+        "Titreşim: el-kol ve bütün vücut titreşimi, korunma yöntemleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Birden fazla gürültü kaynağının toplam düzeyini hesaplar",
+        "Günlük gürültü maruziyetini sınır değerlerle karşılaştırır",
+        "Gürültü ve titreşim için kontrol önlemlerini önerir"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Fiziksel risk etmenleri II: termal ortam, aydınlatma, radyasyon ve elektrik",
+      "altKonular": [
+        "Termal konfor ve sıcak/soğuk ortamlarda çalışma",
+        "Aydınlatma: nicelikler, gereksinimler ve kötü aydınlatmanın sonuçları",
+        "İyonlaştırıcı ve iyonlaştırıcı olmayan radyasyon",
+        "Elektrik akımının insan vücuduna etkileri",
+        "Elektrik kazalarına karşı korunma: topraklama, kaçak akım rölesi, yalıtım"
+      ],
+      "ogrenmeHedefleri": [
+        "Termal stresin etkilerini ve önlemlerini açıklar",
+        "Radyasyondan korunmanın zaman-mesafe-zırhlama ilkesini uygular",
+        "Elektrik çarpmasını etkileyen faktörleri ve korunma yöntemlerini açıklar"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Kimyasal risk etmenleri ve tozlar",
+      "altKonular": [
+        "Kimyasalların vücuda giriş yolları ve etkileri",
+        "Sınıflandırma ve etiketleme: GHS/CLP piktogramları",
+        "Güvenlik bilgi formu (GBF) ve maruziyet sınır değerleri",
+        "Tozlar ve pnömokonyozlar; kanserojen ve mutajen maddeler",
+        "Patlayıcı ortamlar ve kimyasal risklerin kontrolü"
+      ],
+      "ogrenmeHedefleri": [
+        "Kimyasal maddelerin tehlike piktogramlarını yorumlar",
+        "GBF'nin bölümlerinden gerekli bilgiyi bulur",
+        "Zaman ağırlıklı ortalama maruziyeti hesaplar",
+        "Kimyasal ve toz risklerine uygun kontrol önlemlerini seçer"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Biyolojik ve psikososyal risk etmenleri; özel politika gerektiren gruplar",
+      "altKonular": [
+        "Biyolojik etkenler ve risk grupları",
+        "Biyolojik risklere karşı korunma",
+        "Psikososyal riskler: iş stresi, tükenmişlik, mobbing",
+        "Vardiyalı ve gece çalışması",
+        "Özel politika gerektiren gruplar: genç, gebe ve emziren, yaşlı, engelli çalışanlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Biyolojik etkenlerin risk gruplarını ayırt eder",
+        "Psikososyal risk kaynaklarını ve sonuçlarını açıklar",
+        "Vardiyalı çalışmanın sağlık etkilerini ve düzenleme ilkelerini açıklar",
+        "Özel risk gruplarına yönelik koruyucu düzenlemeleri belirtir"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Ergonomi ve ekranlı araçlarla çalışma",
+      "altKonular": [
+        "Ergonominin tanımı, amacı ve kapsamı",
+        "Kas-iskelet sistemi rahatsızlıkları ve risk faktörleri",
+        "Elle taşıma işleri ve NIOSH kaldırma denklemi",
+        "Ekranlı araçlarla çalışma ve ofis ergonomisi",
+        "Ergonomik değerlendirme yöntemleri: REBA, RULA, OWAS"
+      ],
+      "ogrenmeHedefleri": [
+        "Kas-iskelet sistemi risk faktörlerini tanımlar",
+        "NIOSH denklemiyle önerilen ağırlık sınırını ve kaldırma indeksini hesaplar",
+        "Ekranlı araçla çalışma istasyonunu ergonomik ilkelere göre düzenler"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Kişisel koruyucu donanımlar, güvenlik işaretleri ve iş ekipmanı güvenliği",
+      "altKonular": [
+        "KKD'nin tanımı, seçimi ve kullanım ilkeleri",
+        "KKD türleri: baş, göz-yüz, kulak, solunum, el, ayak, düşmeye karşı koruma",
+        "Güvenlik ve sağlık işaretleri: renkler ve biçimler",
+        "İş ekipmanlarının güvenli kullanımı ve makine koruyucuları",
+        "Kilitleme-etiketleme ve periyodik kontroller"
+      ],
+      "ogrenmeHedefleri": [
+        "KKD'nin kontrol hiyerarşisindeki yerini açıklar",
+        "Tehlikeye uygun KKD'yi seçer",
+        "Güvenlik işaretlerinin anlamlarını renk ve biçimden çıkarır",
+        "Bakım ve onarımda enerji izolasyonunu planlar"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Acil durum yönetimi, yangın, ilk yardım ve İSG yönetim sistemleri",
+      "altKonular": [
+        "Acil durum planı, destek elemanları ve tatbikat",
+        "Yangının kimyası, yangın sınıfları ve söndürücüler",
+        "Tahliye ve kurtarma",
+        "İlk yardımın temel ilkeleri ve işyerinde ilk yardım örgütlenmesi",
+        "İSG yönetim sistemleri: ISO 45001 ve PUKÖ döngüsü"
+      ],
+      "ogrenmeHedefleri": [
+        "İşyeri için acil durum planının bileşenlerini belirler",
+        "Yangın sınıfına uygun söndürücüyü seçer",
+        "İlk yardımın öncelikli adımlarını sıralar",
+        "ISO 45001'in yapısını ve PUKÖ döngüsünü açıklar"
+      ]
+    }
+  ]
+}

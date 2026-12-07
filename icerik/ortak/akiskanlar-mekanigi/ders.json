@@ -1,0 +1,271 @@
+{
+  "dersler": [
+    "akiskanlar-mekanigi",
+    "biyomedikal-muhendisligi-akiskanlar-mekanigi",
+    "biyomuhendislik-akiskanlar-mekanigi",
+    "biyosistem-muhendisligi-akiskanlar-mekanigi",
+    "cevre-muhendisligi-akiskanlar-mekanigi",
+    "endustriyel-tasarim-muhendisligi-akiskanlar-mekanigi",
+    "enerji-sistemleri-muhendisligi-akiskanlar-mekanigi-1",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-akiskanlar-mekanigi",
+    "gemi-makineleri-isletme-muhendisligi-akiskanlar-mekanigi",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-akiskanlar-mekanigi",
+    "genetik-ve-biyomuhendislik-akiskanlar-mekanigi",
+    "gida-muhendisligi-akiskanlar-mekanigi",
+    "havacilik-ve-uzay-muhendisligi-akiskanlar-mekanigi",
+    "iklim-bilimi-ve-meteoroloji-muhendisligi-akiskanlar-mekanigi",
+    "imalat-muhendisligi-akiskanlar-mekanigi",
+    "kimya-muhendisligi-akiskanlar-mekanigi",
+    "maden-muhendisligi-akiskanlar-mekanigi",
+    "makine-akiskanlar-mekanigi-1",
+    "mekatronik-muhendisligi-akiskanlar-mekanigi",
+    "meteoroloji-muhendisligi-akiskanlar-mekanigi",
+    "nukleer-enerji-muhendisligi-akiskanlar-mekanigi",
+    "otomotiv-muhendisligi-akiskanlar-mekanigi-1",
+    "petrol-ve-dogalgaz-muhendisligi-akiskanlar-mekanigi",
+    "polimer-malzeme-muhendisligi-akiskanlar-mekanigi",
+    "rayli-sistemler-muhendisligi-akiskanlar-mekanigi-1",
+    "su-urunleri-endustrisi-muhendisligi-akiskanlar-mekanigi",
+    "su-urunleri-muhendisligi-akiskanlar-mekanigi",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-akiskanlar-mekanigi",
+    "tekstil-muhendisligi-akiskanlar-mekanigi",
+    "ucak-muhendisligi-akiskanlar-mekanigi",
+    "uzay-muhendisligi-akiskanlar-mekanigi",
+    "ziraat-muhendisligi-programlari-akiskanlar-mekanigi"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Giriş, temel kavramlar ve boyutlar",
+      "altKonular": [
+        "Akışkanın tanımı: katı ile akışkan arasındaki fark, kayma gerilmesi",
+        "Süreklilik (kontinuum) yaklaşımı ve Knudsen sayısı",
+        "Akışların sınıflandırılması: viskoz/viskoz olmayan, iç/dış, sıkıştırılabilir/sıkıştırılamaz, laminer/türbülanslı, daimi/daimi olmayan",
+        "Boyutlar, birim sistemleri (SI) ve boyutsal homojenlik",
+        "Mühendislik problem çözme adımları ve anlamlı basamak"
+      ],
+      "ogrenmeHedefleri": [
+        "Akışkanı katıdan kayma gerilmesine verdiği tepkiyle ayırt eder",
+        "Akışları temel ölçütlere göre sınıflandırır",
+        "Bir denklemin boyutsal tutarlılığını sınar ve birim dönüşümü yapar"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Akışkanların özellikleri",
+      "altKonular": [
+        "Yoğunluk, özgül ağırlık, bağıl yoğunluk ve özgül hacim",
+        "İdeal gaz denklemi",
+        "Viskozite, Newton'un viskozite yasası, dinamik ve kinematik viskozite",
+        "Newton tipi olmayan akışkanlar",
+        "Sıkıştırılabilirlik, hacimsel elastisite modülü ve ses hızı",
+        "Yüzey gerilimi, kılcallık, buhar basıncı ve kavitasyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Yoğunluk, özgül ağırlık ve bağıl yoğunluk arasında dönüşüm yapar",
+        "Newton'un viskozite yasasıyla kayma gerilmesi ve viskoz kuvvet hesaplar",
+        "Kılcal yükselme ve damla içi basınç farkını hesaplar",
+        "Kavitasyon riskini buhar basıncıyla ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Basınç ve akışkan statiği",
+      "altKonular": [
+        "Bir noktada basınç ve Pascal ilkesi",
+        "Hidrostatik temel denklem: dP/dz = −ρg",
+        "Mutlak, gösterge ve vakum basıncı",
+        "Barometre ve atmosfer basıncı",
+        "U-borulu, diferansiyel ve eğik manometreler",
+        "Hidrolik kaldıraç"
+      ],
+      "ogrenmeHedefleri": [
+        "Derinlikle basınç değişimini hesaplar",
+        "Mutlak ve gösterge basıncı arasında dönüşüm yapar",
+        "Çok akışkanlı manometre problemlerini adım adım çözer"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Batık düzlem yüzeylere etkiyen hidrostatik kuvvetler",
+      "altKonular": [
+        "Bileşke basınç kuvveti: F_R = P_C·A",
+        "Basınç merkezi ve alan atalet momenti",
+        "Düşey, yatay ve eğik yüzeyler",
+        "Basınç prizması yöntemi",
+        "Kapaklar, barajlar ve savaklar"
+      ],
+      "ogrenmeHedefleri": [
+        "Düzlem bir yüzeye etkiyen bileşke kuvveti hesaplar",
+        "Basınç merkezinin yerini bulur",
+        "Kapak ve barajlarda moment dengesi kurar"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Eğri yüzeyler, kaldırma kuvveti ve kararlılık",
+      "altKonular": [
+        "Eğri yüzeylerde yatay ve düşey kuvvet bileşenleri",
+        "Arşimet ilkesi ve kaldırma kuvveti",
+        "Yüzen ve batık cisimler",
+        "Batık cisimlerin kararlılığı",
+        "Yüzen cisimlerin kararlılığı ve metasantr yüksekliği"
+      ],
+      "ogrenmeHedefleri": [
+        "Eğri yüzeye etkiyen kuvveti bileşenleriyle hesaplar",
+        "Kaldırma kuvveti ve batma oranını hesaplar",
+        "Metasantr yüksekliğiyle kararlılığı değerlendirir"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Rijit cisim hareketindeki akışkanlar",
+      "altKonular": [
+        "Rijit cisim hareketinin genel denklemi",
+        "Doğrusal ivmelenen kaplar ve serbest yüzey eğimi",
+        "Silindirik kapta dönme hareketi",
+        "Dönen kapta serbest yüzey paraboloidi",
+        "Basınç dağılımı ve taşma problemleri"
+      ],
+      "ogrenmeHedefleri": [
+        "İvmelenen kapta serbest yüzey eğimini ve basıncı hesaplar",
+        "Dönen kapta serbest yüzey şeklini ve basınç dağılımını bulur"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Akışkan kinematiği",
+      "altKonular": [
+        "Lagrange ve Euler tanımlamaları",
+        "Hız ve ivme alanı, malzeme türevi",
+        "Akım çizgisi, yörünge çizgisi, iz çizgisi ve zaman çizgisi",
+        "Dönme, vortisite (çevrinti) ve dönümsüz akış",
+        "Şekil değiştirme hızları",
+        "Reynolds taşınım teoremi"
+      ],
+      "ogrenmeHedefleri": [
+        "Malzeme türevi ile parçacık ivmesini hesaplar",
+        "Akım çizgisi denklemini elde eder",
+        "Vortisiteyi hesaplayıp akışın dönümlü olup olmadığını belirler",
+        "Reynolds taşınım teoreminin anlamını açıklar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Kütle korunumu ve Bernoulli denklemi",
+      "altKonular": [
+        "Kütlesel ve hacimsel debi, ortalama hız",
+        "Kontrol hacmi için kütle korunumu",
+        "Akım çizgisi boyunca Euler denklemi",
+        "Bernoulli denklemi ve varsayımları",
+        "Statik, dinamik ve durma basıncı; enerji ve hidrolik eğim çizgileri"
+      ],
+      "ogrenmeHedefleri": [
+        "Kütle korunumunu daimi ve daimi olmayan akışlara uygular",
+        "Bernoulli denkleminin geçerlilik koşullarını sayar",
+        "Bernoulli ile basınç, hız ve yükseklik ilişkisini kurar"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Bernoulli uygulamaları ve enerji denklemi",
+      "altKonular": [
+        "Pitot tüpü ve hız ölçümü",
+        "Venturimetre ve orifis ile debi ölçümü",
+        "Tank boşalması ve Torricelli bağıntısı",
+        "Sifonlar ve kavitasyon",
+        "Mekanik enerji denklemi: pompa ve türbin yükü, yük kaybı",
+        "Kinetik enerji düzeltme katsayısı ve verimler"
+      ],
+      "ogrenmeHedefleri": [
+        "Pitot tüpü ve venturimetre ile hız ve debi hesaplar",
+        "Tank boşalma süresini bulur",
+        "Pompa ve türbinli sistemlerde enerji denklemini uygular"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Momentum analizi",
+      "altKonular": [
+        "Kontrol hacmi için Newton'un ikinci yasası",
+        "Doğrusal momentum denklemi",
+        "Momentum akısı düzeltme katsayısı",
+        "Jet kuvvetleri, sabit ve hareketli kanatçıklar",
+        "Dirsek ve redüksiyonlara etkiyen kuvvetler",
+        "Açısal momentum denklemi ve dönen fıskiyeler"
+      ],
+      "ogrenmeHedefleri": [
+        "Doğrusal momentum denklemini kontrol hacmine uygular",
+        "Jetin plaka ve kanatçığa uyguladığı kuvveti hesaplar",
+        "Boru dirseklerine gelen ankraj kuvvetini bulur",
+        "Açısal momentumla tork ve güç hesaplar"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Akışkan akışının diferansiyel analizi",
+      "altKonular": [
+        "Diferansiyel süreklilik denklemi",
+        "Akım fonksiyonu",
+        "Cauchy hareket denklemi",
+        "Navier–Stokes denklemleri",
+        "Tam çözümler: Couette akışı ve paralel plakalar arası basınç sürücülü akış",
+        "Hagen–Poiseuille boru akışı"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir hız alanının sürekliliği sağlayıp sağlamadığını sınar",
+        "Akım fonksiyonundan hız bileşenlerini bulur",
+        "Basit akışlar için Navier–Stokes denklemlerini sadeleştirip çözer"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Boyut analizi ve benzerlik",
+      "altKonular": [
+        "Boyutsal homojenlik ve boyutsuzlaştırma",
+        "Tekrarlanan değişkenler yöntemi ve Buckingham Pi teoremi",
+        "Önemli boyutsuz sayılar: Reynolds, Froude, Euler, Mach, Weber",
+        "Geometrik, kinematik ve dinamik benzerlik",
+        "Model deneyleri ve eksik benzerlik"
+      ],
+      "ogrenmeHedefleri": [
+        "Buckingham Pi teoremiyle boyutsuz grupları türetir",
+        "Boyutsuz sayıların fiziksel anlamını açıklar",
+        "Model ve prototip arasında ölçekleme yapar"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Borularda akış",
+      "altKonular": [
+        "Laminer ve türbülanslı akış, kritik Reynolds sayısı",
+        "Giriş bölgesi ve tam gelişmiş akış",
+        "Laminer boru akışında hız profili ve basınç düşüşü",
+        "Darcy–Weisbach denklemi, Moody diyagramı ve Colebrook bağıntısı",
+        "Yerel kayıplar",
+        "Seri ve paralel boru sistemleri, pompa seçimi"
+      ],
+      "ogrenmeHedefleri": [
+        "Akış rejimini Reynolds sayısıyla belirler",
+        "Sürtünme katsayısı ve yük kaybını hesaplar",
+        "Boru sistemlerinde gerekli pompa gücünü bulur"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Dış akış: sürükleme, kaldırma ve sınır tabakası",
+      "altKonular": [
+        "Sürükleme ve kaldırma kuvvetleri, katsayılar",
+        "Sürtünme ve basınç sürüklemesi, akış ayrılması",
+        "Düz levha üzerinde laminer ve türbülanslı sınır tabakası",
+        "Silindir ve küre etrafında akış, Stokes yasası, limit hız",
+        "Kanat profillerinde kaldırma ve tutunma kaybı"
+      ],
+      "ogrenmeHedefleri": [
+        "Sürükleme ve kaldırma kuvvetlerini katsayılarla hesaplar",
+        "Düz levhada sınır tabakası kalınlığı ve sürtünme kuvvetini bulur",
+        "Küresel parçacıkların limit hızını hesaplar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "dersler": [
+    "adli-bilisim-muhendisligi-sayisal-analiz",
+    "agac-isleri-endustri-muhendisligi-sayisal-analiz",
+    "bilisim-sistemleri-muhendisligi-sayisal-analiz",
+    "biyomedikal-muhendisligi-sayisal-analiz",
+    "cevher-hazirlama-muhendisligi-sayisal-analiz",
+    "cevre-muhendisligi-sayisal-analiz",
+    "elektrik-elektronik-sayisal-analiz",
+    "elektrik-muhendisligi-sayisal-analiz",
+    "elektronik-muhendisligi-sayisal-analiz",
+    "endustri-sayisal-analiz",
+    "enerji-sistemleri-muhendisligi-sayisal-analiz",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislikte-sayisal-analiz",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-sayisal-analiz",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-sayisal-analiz",
+    "harita-muhendisligi-sayisal-analiz",
+    "havacilik-ve-uzay-muhendisligi-sayisal-analiz",
+    "iklim-bilimi-ve-meteoroloji-muhendisligi-sayisal-analiz",
+    "insaat-sayisal-analiz",
+    "isletme-muhendisligi-sayisal-analiz",
+    "jeofizik-muhendisligi-sayisal-analiz",
+    "kimya-muhendisligi-sayisal-analiz",
+    "kontrol-ve-otomasyon-muhendisligi-sayisal-analiz",
+    "makine-sayisal-analiz",
+    "malzeme-bilimi-ve-muhendisligi-sayisal-analiz",
+    "matematik-muhendisligi-sayisal-analiz-1",
+    "mekatronik-muhendisligi-sayisal-analiz",
+    "metalurji-ve-malzeme-muhendisligi-sayisal-analiz",
+    "meteoroloji-muhendisligi-sayisal-analiz",
+    "otomotiv-muhendisligi-sayisal-analiz",
+    "petrol-ve-dogalgaz-muhendisligi-sayisal-analiz",
+    "rayli-sistemler-muhendisligi-sayisal-analiz",
+    "tekstil-muhendisligi-sayisal-analiz",
+    "ucak-muhendisligi-sayisal-analiz",
+    "uzay-muhendisligi-sayisal-analiz",
+    "yapay-zeka-muhendisligi-sayisal-analiz",
+    "yapay-zeka-ve-veri-muhendisligi-sayisal-analiz",
+    "yazilim-muhendisligi-sayisal-analiz"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Sayısal analize giriş ve hata kavramı",
+      "altKonular": [
+        "Matematiksel model ve sayısal çözüm fikri",
+        "Mutlak, bağıl ve yaklaşık bağıl hata",
+        "Anlamlı basamak ve durdurma ölçütü (Scarborough)",
+        "Yuvarlama ve kesme hataları",
+        "Bilgisayarda sayı gösterimi: tamsayılar, kayan nokta, IEEE 754, makine epsilonu"
+      ],
+      "ogrenmeHedefleri": [
+        "Gerçek ve yaklaşık bağıl hatayı hesaplar",
+        "Kayan nokta gösteriminin sınırlarını ve yuvarlama hatasının kaynağını açıklar",
+        "Anlamlı basamak sayısına göre durdurma ölçütü belirler"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Taylor serisi, kesme hatası ve hata yayılımı",
+      "altKonular": [
+        "Taylor serisi ve kalan terim",
+        "Kesme hatasının mertebesi O(hⁿ)",
+        "Toplam hata: kesme ve yuvarlama dengesi",
+        "Fonksiyonlarda hata yayılımı (birinci mertebe analiz)",
+        "Koşul sayısı, kararlılık ve anlamlı basamak kaybı"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir fonksiyonu Taylor polinomuyla yaklaşık hesaplar ve kalan terimi sınırlar",
+        "Ölçüm belirsizliklerinin bir formüle nasıl yayıldığını hesaplar",
+        "Kötü koşullu problemleri ve yakın sayıların çıkarılmasını tanır"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Doğrusal olmayan denklemler I: kapalı yöntemler",
+      "altKonular": [
+        "Kök kavramı ve grafik yöntem",
+        "Ara değer teoremi ve kök aralığının belirlenmesi",
+        "İkiye bölme (bisection) yöntemi ve gereken iterasyon sayısı",
+        "Regula falsi (yanlış konum) yöntemi",
+        "Kapalı yöntemlerin avantaj ve sınırlılıkları"
+      ],
+      "ogrenmeHedefleri": [
+        "İkiye bölme ve regula falsi yöntemleriyle iterasyon tablosu oluşturur",
+        "Belirli bir hata için gereken iterasyon sayısını önceden hesaplar",
+        "Kapalı yöntemlerin yakınsama davranışını karşılaştırır"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Doğrusal olmayan denklemler II: açık yöntemler",
+      "altKonular": [
+        "Sabit nokta iterasyonu ve yakınsama koşulu |g'(x)|<1",
+        "Newton-Raphson yöntemi",
+        "Sekant yöntemi",
+        "Yakınsama mertebesi: doğrusal, süperdoğrusal, karesel",
+        "Açık yöntemlerin başarısız olduğu durumlar ve katlı kökler"
+      ],
+      "ogrenmeHedefleri": [
+        "Sabit nokta, Newton-Raphson ve sekant iterasyonlarını uygular",
+        "Bir g(x) dönüşümünün yakınsayıp yakınsamayacağını önceden değerlendirir",
+        "Yöntemleri yakınsama hızı ve maliyet açısından karşılaştırır"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Polinom kökleri ve doğrusal olmayan denklem sistemleri",
+      "altKonular": [
+        "Polinomların Horner yöntemiyle hesaplanması ve sentetik bölme",
+        "Polinom indirgeme (deflation)",
+        "Newton yöntemiyle polinom kökleri; Müller ve Bairstow yöntemlerine genel bakış",
+        "Doğrusal olmayan denklem sistemleri: Jacobi matrisi",
+        "Çok değişkenli Newton-Raphson ve sabit nokta iterasyonu"
+      ],
+      "ogrenmeHedefleri": [
+        "Horner yöntemiyle polinom ve türevini verimli hesaplar",
+        "İki bilinmeyenli doğrusal olmayan sistemde Newton adımı atar",
+        "İndirgemenin yuvarlama hatasına etkisini açıklar"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Lineer denklem sistemleri I: Gauss eliminasyonu",
+      "altKonular": [
+        "Matris gösterimi, Cramer kuralı ve küçük sistemler",
+        "Gauss eliminasyonu: ileri eliminasyon ve geri yerine koyma",
+        "Kısmi pivotlama ve ölçekleme",
+        "Gauss-Jordan yöntemi ve matris tersi",
+        "İşlem sayısı ve determinant hesabı"
+      ],
+      "ogrenmeHedefleri": [
+        "Gauss eliminasyonunu pivotlamalı olarak uygular",
+        "Gauss-Jordan ile matris tersini bulur",
+        "Pivotlamanın neden gerekli olduğunu sayısal örnekle açıklar"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Lineer denklem sistemleri II: LU ayrıştırma ve koşul",
+      "altKonular": [
+        "LU ayrıştırma: Doolittle ve Crout",
+        "LU ile çok sağ taraflı çözüm",
+        "Cholesky ayrıştırması (simetrik pozitif tanımlı matrisler)",
+        "Üç köşegenli sistemler: Thomas algoritması",
+        "Vektör/matris normları ve koşul sayısı"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir matrisin LU ayrıştırmasını bulur ve sistemi ileri/geri yerine koyma ile çözer",
+        "Üç köşegenli sistemi Thomas algoritmasıyla çözer",
+        "Koşul sayısından çözümdeki olası hata büyümesini yorumlar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Lineer denklem sistemleri III: iteratif yöntemler",
+      "altKonular": [
+        "Jacobi yöntemi",
+        "Gauss-Seidel yöntemi",
+        "Köşegen baskınlık ve yakınsama koşulu",
+        "Gevşetme (SOR) yöntemi",
+        "Durdurma ölçütleri ve doğrudan yöntemlerle karşılaştırma"
+      ],
+      "ogrenmeHedefleri": [
+        "Jacobi ve Gauss-Seidel iterasyonlarını tablo halinde uygular",
+        "Köşegen baskınlığı kontrol eder ve gerekirse denklemleri yeniden sıralar",
+        "İteratif yöntemlerin uygun olduğu problem türlerini belirler"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "İnterpolasyon I: Lagrange ve Newton bölünmüş farklar",
+      "altKonular": [
+        "İnterpolasyon problemi ve tekliği",
+        "Doğrusal ve karesel interpolasyon",
+        "Lagrange interpolasyon polinomu",
+        "Newton bölünmüş farklar tablosu ve polinomu",
+        "İnterpolasyon hatası ve ekstrapolasyon tehlikesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Verilen noktalardan Lagrange ve Newton polinomlarını kurar",
+        "Bölünmüş farklar tablosunu oluşturur ve yeni nokta ekler",
+        "İnterpolasyon hatasını tahmin eder"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "İnterpolasyon II: sonlu farklar ve spline",
+      "altKonular": [
+        "İleri, geri ve merkezi farklar",
+        "Newton ileri ve geri fark interpolasyon formülleri",
+        "Runge olgusu ve yüksek dereceli polinomların sakıncası",
+        "Doğrusal ve karesel spline",
+        "Kübik spline: doğal uç koşulları"
+      ],
+      "ogrenmeHedefleri": [
+        "Eşit aralıklı verilerde fark tablosu oluşturur ve Newton ileri fark formülünü uygular",
+        "Doğal kübik spline katsayılarını küçük veri için hesaplar",
+        "Spline ile tek polinom interpolasyonunu karşılaştırır"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Eğri uydurma: en küçük kareler regresyonu",
+      "altKonular": [
+        "Regresyon ile interpolasyon farkı",
+        "Doğrusal en küçük kareler: normal denklemler",
+        "Hata ölçüleri: Sr, St, standart hata, belirlilik katsayısı r²",
+        "Doğrusallaştırma: üstel, kuvvet ve doyum modelleri",
+        "Polinom regresyonu ve çoklu doğrusal regresyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Veriye doğrusal ve karesel en küçük kareler modeli uydurur",
+        "Uyumun kalitesini r² ve standart hata ile değerlendirir",
+        "Doğrusal olmayan modelleri dönüşümle doğrusallaştırır"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Sayısal türev",
+      "altKonular": [
+        "Sonlu fark formülleri: ileri, geri, merkezi",
+        "Taylor serisinden hata mertebesinin türetilmesi",
+        "Yüksek doğruluklu ve ikinci türev formülleri",
+        "Adım büyüklüğü seçimi: kesme ve yuvarlama dengesi",
+        "Richardson dışkestirimi; eşit aralıklı olmayan veride türev"
+      ],
+      "ogrenmeHedefleri": [
+        "Verilen veriden uygun formülle birinci ve ikinci türevi hesaplar",
+        "Formüllerin hata mertebesini Taylor serisiyle gösterir",
+        "Richardson dışkestirimiyle doğruluğu artırır"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Sayısal integral",
+      "altKonular": [
+        "Newton-Cotes formülleri",
+        "Yamuk kuralı: tek ve bileşik",
+        "Simpson 1/3 ve 3/8 kuralları",
+        "Hata terimleri ve gereken alt aralık sayısı",
+        "Romberg integrasyonu ve Gauss-Legendre kuadratürü"
+      ],
+      "ogrenmeHedefleri": [
+        "Bileşik yamuk ve Simpson kurallarıyla integral hesaplar",
+        "Belirli bir doğruluk için alt aralık sayısını tahmin eder",
+        "Romberg tablosu ve iki noktalı Gauss kuadratürünü uygular"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Adi diferansiyel denklemlerin sayısal çözümü",
+      "altKonular": [
+        "Başlangıç değer problemi ve adım mantığı",
+        "Euler yöntemi: yerel ve global hata",
+        "Heun (düzeltilmiş Euler) ve orta nokta yöntemleri",
+        "Dördüncü mertebe Runge-Kutta (RK4)",
+        "ADD sistemleri, yüksek mertebeli denklemler ve çok adımlı yöntemlere giriş"
+      ],
+      "ogrenmeHedefleri": [
+        "Euler, Heun ve RK4 yöntemleriyle adım adım çözüm tablosu oluşturur",
+        "Yöntemlerin hata mertebelerini ve adım büyüklüğü etkisini yorumlar",
+        "İkinci mertebe ADD'yi birinci mertebe sisteme dönüştürüp çözer"
+      ]
+    }
+  ]
+}
