@@ -236,5 +236,5 @@ Küresel bir depo (çap 10 m) 1,2 MPa iç basınçla gaz depolayacaktır; σ_em 
 
 ? klasik
 Bir silindirik tanka (r = 500 mm, t = 10 mm) hem 2 MPa iç basınç hem de 400 kN eksenel çekme kuvveti uygulanıyor. Gerilmeleri ve σ_y = 250 MPa için von Mises güvenlik katsayısını bulunuz.
-= σ_çevre = pr/t = **100 MPa**. Basınçtan boyuna gerilme pr/(2t) = 50 MPa; eksenel kuvvetten P/(2πrt) = 400 000/(2π·500·10) ≈ 12,7 MPa ⇒ σ_boy ≈ **62,7 MPa**. σ_eş = √(100² − 100·62,7 + 62,7²) ≈ **88,1 MPa** ⇒ **n ≈ 2,84**. Puanlama: çevresel 1, boyuna (iki katkı) 3, von Mises 2, n 1.
+= σ_çevre = pr/t = **100 MPa**. Basınçtan boyuna gerilme pr/(2t) = 50 MPa; eksenel kuvvetten P/(2πrt) = 400 000/(2π·500·10) ≈ 12,7 MPa ⇒ σ_boy ≈ **62,7 MPa**. σ_eş = √(100² − 100·62,7 + 62,7²) ≈ **87,5 MPa** ⇒ **n ≈ 2,86**. Puanlama: çevresel 1, boyuna (iki katkı) 3, von Mises 2, n 1.
 > Süperpozisyon her gerilme bileşeni için ayrı uygulanır.
