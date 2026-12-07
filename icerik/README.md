@@ -21,7 +21,10 @@ icerik/
 ```
 
 `ders.json`: hangi derslere uygulanacağı (`dersler`) ve 14 haftalık müfredat.
-Ortak derslerde `dersler` listesine tüm bölümlerin ders kimlikleri yazılır; içerik hepsine birden yüklenir.
+Ortak derslerde (`icerik/ortak/`) `dersler` listesine ya da `"ortak"` alanına göre bölüm dersleri belirlenir.
+İçerik veritabanına **bir kez** yazılır (`ortak-<klasör>`); bütün bölümler bu tek kopyayı okur.
+Hangi bölüm dersinin hangi ortak içeriği okuduğu `src/lib/ortakIcerik.json` dosyasındadır;
+`npm run build` öncesinde kendiliğinden yenilenir (elle: `node scripts/icerik/ortak-harita.mjs`).
 
 ### Sistemde olmayan yeni bir ders
 

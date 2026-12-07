@@ -4,6 +4,7 @@ import { sql } from "./db";
 import { onbellekli, onbellekTemizle } from "./onbellek";
 import type { Bolum, Ders, Fakulte, Mufredat, MufredatHaftasi, Sinav, Soru } from "./tipler";
 import { bolumler, dersler, fakulteler } from "./tohum";
+import ortakHarita from "./ortakIcerik.json";
 
 /**
  * Veri katmanı: koddaki hazır içerik (tohum) + Supabase Postgres'teki eklemeler.
@@ -73,24 +74,51 @@ export async function konuBasliklariniGuncelle(dersId: string, basliklar: string
   onbellekTemizle("dersler");
 }
 
+// ---- Ortak içerik ----
+// Matematik I gibi ortak derslerin müfredatı ve soruları veritabanında tek kopyadır ("ortak-matematik-1");
+// her bölümdeki ders (ör. "makine-matematik-1") içeriğini bu kopyadan okur. Harita: scripts/icerik/ortak-harita.mjs
+const ORTAK = ortakHarita as Record<string, string>;
+const PAYLASANLAR = new Map<string, string[]>();
+for (const [dersId, icerikId] of Object.entries(ORTAK)) PAYLASANLAR.set(icerikId, [...(PAYLASANLAR.get(icerikId) ?? []), dersId]);
+
+/** Dersin içeriğinin veritabanındaki kimliği (ortak derslerde tek kopya, diğerlerinde dersin kendisi) */
+export function icerikKimligi(dersId: string): string {
+  return ORTAK[dersId] ?? dersId;
+}
+
+/** İçerik kimliklerini ders kimliklerine açar (ortak kopya → onu kullanan bütün bölüm dersleri) */
+function derslereAc(icerikIdleri: Iterable<string>): Set<string> {
+  const sonuc = new Set<string>();
+  for (const id of icerikIdleri) {
+    const paylasan = PAYLASANLAR.get(id);
+    if (paylasan) for (const d of paylasan) sonuc.add(d);
+    else if (!ORTAK[id]) sonuc.add(id); // ortak derse bağlı bölüm dersinin eski kendi kopyası sayılmaz
+  }
+  return sonuc;
+}
+
 // ---- Müfredat ----
 export const mufredatGetir = cache(async function mufredatGetir(dersId: string): Promise<Mufredat | undefined> {
-  const [m] = await onbellekli(`mufredat:${dersId}`, () => sql()<{ haftalar: MufredatHaftasi[]; kaynak: "ai" | "ornek"; olusturulma: Date }[]>`
-    select haftalar, kaynak, olusturulma from mufredatlar where ders_id = ${dersId}`);
+  const icerikId = icerikKimligi(dersId);
+  const [m] = await onbellekli(`mufredat:${icerikId}`, () => sql()<{ haftalar: MufredatHaftasi[]; kaynak: "ai" | "ornek"; olusturulma: Date }[]>`
+    select haftalar, kaynak, olusturulma from mufredatlar where ders_id = ${icerikId}`);
   // Önbellekteki nesne istekler arasında paylaşıldığı için kopyası verilir
   return m ? { dersId, haftalar: structuredClone(m.haftalar), kaynak: m.kaynak, olusturulma: m.olusturulma.toISOString() } : undefined;
 });
 
 /** Dersin hangi haftasında kaç aktif soru var (kısmi yayınlanan derslerde "sorular yakında" göstermek için) */
 export const haftaSoruSayilari = cache(async function haftaSoruSayilari(dersId: string): Promise<Map<number, number>> {
-  const satirlar = await onbellekli(`soruSayisi:${dersId}`, () => sql()<{ hafta: number; n: number }[]>`
-    select hafta, count(*)::int as n from sorular where ders_id = ${dersId} and aktif group by hafta`);
+  const icerikId = icerikKimligi(dersId);
+  const satirlar = await onbellekli(`soruSayisi:${icerikId}`, () => sql()<{ hafta: number; n: number }[]>`
+    select hafta, count(*)::int as n from sorular where ders_id = ${icerikId} and aktif group by hafta`);
   return new Map(satirlar.map((r) => [r.hafta, r.n]));
 });
 
 export async function mufredatKaynaklari(): Promise<Map<string, string>> {
   const satirlar = await sql()<{ ders_id: string; kaynak: string }[]>`select ders_id, kaynak from mufredatlar`;
-  return new Map(satirlar.map((s) => [s.ders_id, s.kaynak]));
+  const harita = new Map<string, string>();
+  for (const s of satirlar) for (const d of derslereAc([s.ders_id])) harita.set(d, s.kaynak);
+  return harita;
 }
 
 /** En az bir dersinin müfredatı yayında olan bölümler ("içerik hazır") */
@@ -105,7 +133,7 @@ export async function tamDersIdleri(): Promise<Set<string>> {
     select m.ders_id from mufredatlar m
     where jsonb_array_length(m.haftalar) > 0
       and (select count(distinct s.hafta) from sorular s where s.ders_id = m.ders_id and s.aktif) >= jsonb_array_length(m.haftalar)`);
-  return new Set(satirlar.map((s) => s.ders_id));
+  return derslereAc(satirlar.map((s) => s.ders_id));
 }
 
 /** Satışa hazır bölümler: en az bir dersi baştan sona hazır olanlar */
@@ -116,7 +144,7 @@ export async function satisaHazirBolumIdleri(): Promise<Set<string>> {
 
 export async function mufredatliDersIdleri(): Promise<Set<string>> {
   const satirlar = await onbellekli("mufredatli", () => sql()<{ ders_id: string }[]>`select ders_id from mufredatlar`);
-  return new Set(satirlar.map((s) => s.ders_id));
+  return derslereAc(satirlar.map((s) => s.ders_id));
 }
 
 export async function mufredatKaydet(m: Mufredat): Promise<void> {
@@ -138,12 +166,14 @@ const soruCevir = (s: SoruSatiri): Soru => ({
   siklar: s.siklar, dogru: s.dogru, ornekCevap: s.ornek_cevap, aciklama: s.aciklama, kaynak: s.kaynak,
 });
 
+/** Dersin aktif soruları; ortak derslerde tek kopyadan gelir, dersId yine istenen bölüm dersi olarak döner */
 export async function dersSorulari(dersId: string, haftalar?: number[]): Promise<Soru[]> {
   const db = sql();
+  const icerikId = icerikKimligi(dersId);
   const satirlar = haftalar
-    ? await db<SoruSatiri[]>`select * from sorular where aktif and ders_id = ${dersId} and hafta = any(${haftalar}::smallint[])`
-    : await db<SoruSatiri[]>`select * from sorular where aktif and ders_id = ${dersId}`;
-  return satirlar.map(soruCevir);
+    ? await db<SoruSatiri[]>`select * from sorular where aktif and ders_id = ${icerikId} and hafta = any(${haftalar}::smallint[])`
+    : await db<SoruSatiri[]>`select * from sorular where aktif and ders_id = ${icerikId}`;
+  return satirlar.map((s) => ({ ...soruCevir(s), dersId }));
 }
 
 export async function sorulariGetir(idler: string[]): Promise<Soru[]> {

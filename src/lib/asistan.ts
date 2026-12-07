@@ -84,7 +84,7 @@ export const analizEt = cache(async function analizEt(kullaniciId: string): Prom
       const soru = soruHarita.get(r.soruId);
       if (!soru) continue;
       const skor = r.puan / 10;
-      const k = `${soru.dersId}|${soru.hafta}`;
+      const k = `${s.dersId}|${soru.hafta}`;
       skorlar.set(k, [...(skorlar.get(k) ?? []), skor]);
       zorlukSkor[soru.zorluk].push(skor);
       tipSkor[soru.tip].push(skor);

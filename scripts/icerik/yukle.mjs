@@ -42,7 +42,8 @@ try {
         on conflict (id) do update set bolum_id = excluded.bolum_id, kod = excluded.kod, ad = excluded.ad,
           sinif = excluded.sinif, donem = excluded.donem, konu_basliklari = excluded.konu_basliklari`;
     }
-    for (const dersId of d.dersler) {
+    // icerik/ortak/ dersleri tek kopya yazılır ("ortak-<klasör>"); bölümler onu src/lib/ortakIcerik.json ile okur
+    for (const dersId of d.icerikId ? [d.icerikId] : d.dersler) {
       await sql.begin(async (tx) => {
         await tx`insert into mufredatlar (ders_id, haftalar, kaynak) values (${dersId}, ${tx.json(d.mufredat)}, 'editor')
                  on conflict (ders_id) do update set haftalar = excluded.haftalar, kaynak = 'editor', olusturulma = now()`;
@@ -64,6 +65,12 @@ try {
           update sorular set aktif = false where ders_id = ${dersId} and kaynak = 'editor' and not (id = any(${idler}::text[])) and aktif returning id`;
         console.log(`✓ ${dersId}: ${idler.length} soru yüklendi${silinen.length ? `, ${silinen.length} silindi` : ""}${pasif.length ? `, ${pasif.length} pasifleştirildi` : ""}`);
       });
+    }
+    if (d.icerikId) {
+      // Bölümlere tek tek yazılmış eski kopyalar yayından kalkar
+      await sql`delete from mufredatlar where ders_id = any(${d.dersler}::text[]) and kaynak = 'editor'`;
+      await sql`update sorular set aktif = false where ders_id = any(${d.dersler}::text[]) and kaynak = 'editor' and aktif`;
+      console.log(`  → ${d.dersler.length} bölüm dersi bu ortak içeriği kullanıyor`);
     }
   }
 } finally {

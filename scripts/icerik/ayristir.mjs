@@ -121,6 +121,18 @@ export function ortakDersKimlikleri(ortak) {
   return [...idler].sort();
 }
 
+/** ders.json'daki "ortak" ya da "dersler" alanından içeriğin uygulanacağı ders kimlikleri */
+export function dersKimlikleri(ders) {
+  const ortak = typeof ders.ortak === "string" && /^[a-z0-9-]{2,60}$/.test(ders.ortak) ? ders.ortak : null;
+  const dersler = ortak ? ortakDersKimlikleri(ortak) : Array.isArray(ders.dersler) ? ders.dersler : [];
+  return { ortak, dersler };
+}
+
+/** icerik/ortak/<klasör> → "ortak-<klasör>" (tek kopya içerik kimliği); diğer klasörler için null */
+export function ortakIcerikKimligi(klasor) {
+  return path.basename(path.dirname(klasor)) === "ortak" ? `ortak-${path.basename(klasor)}` : null;
+}
+
 export function dersOku(klasor) {
   const hatalar = [];
   const uyarilar = [];
@@ -128,8 +140,9 @@ export function dersOku(klasor) {
   let ders;
   try { ders = JSON.parse(readFileSync(path.join(klasor, "ders.json"), "utf8")); }
   catch (e) { return { anahtar, hatalar: [`${klasor}/ders.json okunamadı: ${e.message}`], uyarilar, sorular: [], mufredat: [], dersler: [], tanim: null }; }
-  const ortak = typeof ders.ortak === "string" && /^[a-z0-9-]{2,60}$/.test(ders.ortak) ? ders.ortak : null;
-  const dersler = ortak ? ortakDersKimlikleri(ortak) : Array.isArray(ders.dersler) ? ders.dersler : [];
+  const { ortak, dersler } = dersKimlikleri(ders);
+  // icerik/ortak/ altındaki dersler veritabanına bir kez yazılır; bölümlerdeki dersler bu tek kopyayı okur
+  const icerikId = ortakIcerikKimligi(klasor);
   if (!dersler.length) hatalar.push(`${anahtar}: ders.json içinde "dersler" listesi boş`);
   for (const id of dersler) if (typeof id !== "string" || !/^[a-z0-9-]{2,80}$/.test(id)) hatalar.push(`${anahtar}: ders kimliği geçersiz: ${JSON.stringify(id)} (küçük harf, rakam ve tire)`);
 
@@ -206,5 +219,5 @@ export function dersOku(klasor) {
   const klasik = sorular.filter((s) => s.tip === "klasik").length;
   if (!kismi && klasik < EN_AZ_KLASIK) uyarilar.push(`${anahtar}: ders genelinde ${klasik}/${EN_AZ_KLASIK} klasik soru`);
   if (kismi && !sorular.length) hatalar.push(`${anahtar}: "kismi" ders için en az bir haftanın soruları hazır olmalı`);
-  return { anahtar, dersler, tanim, mufredat, sorular, hatalar, uyarilar, kismi, ortak, bilgiler };
+  return { anahtar, dersler, icerikId, tanim, mufredat, sorular, hatalar, uyarilar, kismi, ortak, bilgiler };
 }

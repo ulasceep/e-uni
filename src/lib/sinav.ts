@@ -1,7 +1,7 @@
 import "server-only";
 import { randomUUID } from "crypto";
 import { aiHazirMi, klasikPuanla, soruUret } from "./ai";
-import { dersGetir, dersSorulari, mufredatGetir, sorulariEkle, sorulariGetir } from "./depo";
+import { dersGetir, dersSorulari, icerikKimligi, mufredatGetir, sorulariEkle, sorulariGetir } from "./depo";
 import type { AcikSoru, Cevap, Sinav, Soru, SoruSonucu, SoruTipi, Zorluk } from "./tipler";
 
 export const SORU_SAYILARI = [10, 20, 30] as const;
@@ -79,7 +79,7 @@ export async function sinavOlustur(istek: SinavIstegi): Promise<Sinav> {
         const hafta = mufredat.haftalar.find((m) => m.hafta === h)!;
         const zorluk: Zorluk = istek.zorluk === "karisik" ? ZORLUK_DONGU[(i + tur) % 3] : istek.zorluk;
         const taslaklar = await soruUret(ders, hafta, zorluk);
-        const yeni: Soru[] = taslaklar.map((t) => ({ ...t, id: randomUUID(), dersId: ders.id, hafta: h, zorluk, kaynak: "ai" }));
+        const yeni: Soru[] = taslaklar.map((t) => ({ ...t, id: randomUUID(), dersId: icerikKimligi(ders.id), hafta: h, zorluk, kaynak: "ai" }));
         await sorulariEkle(yeni);
         return yeni;
       });
@@ -149,7 +149,8 @@ export function acikSoru(s: Soru): AcikSoru {
 }
 
 export async function sinavSorulari(sinav: Sinav): Promise<Soru[]> {
-  return sorulariGetir(sinav.soruIdleri);
+  // Ortak derslerin soruları tek kopyadır; sınavın dersi (öğrencinin bölüm dersi) esas alınır
+  return (await sorulariGetir(sinav.soruIdleri)).map((s) => ({ ...s, dersId: sinav.dersId }));
 }
 
 /** Cevapları puanlar. Klasik sorular AI ile (yoksa puansız) değerlendirilir. */

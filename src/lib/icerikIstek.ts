@@ -2,6 +2,7 @@ import "server-only";
 import { sql } from "./db";
 import { kullaniciyaGonder } from "./push";
 import { epostaGonder, epostaHazirMi, sablon } from "./eposta";
+import ortakHarita from "./ortakIcerik.json";
 
 /**
  * Öğrencilerin ders ve video istekleri.
@@ -135,10 +136,14 @@ async function isteyenlereHaberVer(liste: { id: string; tur: IstekTuru; ders_adi
  */
 export async function yayinlananIstekleriKapat(): Promise<number> {
   const db = sql();
+  // Ortak derslerin müfredatı tek kopyadır ("ortak-matematik-1"); bölüm dersinin isteği o kopyayla eşleşir
+  const ortak = Object.entries(ortakHarita as Record<string, string>);
   const kapanan = await db<{ id: string; tur: IstekTuru; ders_adi: string; hafta: number | null; bolum_id: string; ders_id: string | null }[]>`
     update icerik_istekleri i set durum = 'yayinda', guncelleme = now()
     from mufredatlar m
-    where i.ders_id = m.ders_id and i.durum in ('bekliyor', 'hazirlaniyor')
+    where m.ders_id = coalesce((select x.icerik from unnest(${ortak.map((e) => e[0])}::text[], ${ortak.map((e) => e[1])}::text[]) as x(ders, icerik)
+                                where x.ders = i.ders_id), i.ders_id)
+      and i.durum in ('bekliyor', 'hazirlaniyor')
       and (
         i.tur = 'ders'
         or (i.tur = 'video' and exists (

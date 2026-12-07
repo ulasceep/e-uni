@@ -44,8 +44,9 @@ function ortakSuz<T extends { ortak?: string | null; dersler: unknown[] }>(d: T,
 
 // Yüklenebilecek (hatasız ve 14 haftası tam) dersleri ve atlananları listeler.
 // Yarım kalmış dersler atlanır, böylece taslak içerik öğrencilere görünmez.
-export async function hazirDersleriListele(): Promise<{ hazir: { klasor: string; dersler: string[]; soru: number; yeni: boolean }[]; atlanan: { klasor: string; neden: string }[] }> {
-  const hazir: { klasor: string; dersler: string[]; soru: number; yeni: boolean }[] = [];
+type HazirDers = { klasor: string; dersler: string[]; icerikId: string | null; soru: number; yeni: boolean };
+export async function hazirDersleriListele(): Promise<{ hazir: HazirDers[]; atlanan: { klasor: string; neden: string }[] }> {
+  const hazir: HazirDers[] = [];
   const atlanan: { klasor: string; neden: string }[] = [];
   const mevcut = new Set((await tumDersler()).map((d) => d.id));
   for (const klasor of dersKlasorleri(kok())) {
@@ -53,15 +54,17 @@ export async function hazirDersleriListele(): Promise<{ hazir: { klasor: string;
     const ad = path.basename(klasor);
     if (d.hatalar.length) { atlanan.push({ klasor: ad, neden: `${d.hatalar.length} hata` }); continue; }
     if (d.uyarilar.length && !d.kismi) { atlanan.push({ klasor: ad, neden: "henüz tamamlanmadı" }); continue; }
-    const sorun = await dersSorunu(d.dersler as string[], d.tanim as Tanim);
+    // Ortak içerik tek kopya yazılır; sistemde olmayan bölüm dersleri onu okumaz, sorun değildir
+    const sorun = d.icerikId ? null : await dersSorunu(d.dersler as string[], d.tanim as Tanim);
     if (sorun) { atlanan.push({ klasor: ad, neden: sorun }); continue; }
-    hazir.push({ klasor: ad, dersler: d.dersler as string[], soru: d.sorular.length, yeni: (d.dersler as string[]).some((id) => !mevcut.has(id)) });
+    hazir.push({ klasor: ad, dersler: d.dersler as string[], icerikId: d.icerikId ?? null, soru: d.sorular.length, yeni: !d.icerikId && (d.dersler as string[]).some((id) => !mevcut.has(id)) });
   }
   return { hazir, atlanan };
 }
 
 // Tek bir ders klasörünü (ör. "algoritmalar") veritabanına yazar. Tekrar çalıştırmak güvenlidir.
-// Ortak dersler onlarca bölüme yazıldığı için iş dilimlere bölünür: her çağrı en fazla DILIM ders yazar,
+// icerik/ortak/ altındaki dersler tek kopya ("ortak-<klasör>") yazılır, bütün bölümler onu okur.
+// Birden çok derse kopyalanan diğer içerikler dilimlere bölünür: her çağrı en fazla DILIM ders yazar,
 // "sonraki" doluysa istemci aynı klasörü o başlangıçla tekrar çağırır (sunucusuz zaman sınırına takılmamak için).
 export const DILIM = 5;
 
@@ -79,10 +82,11 @@ async function klasoruYaz(klasorAdi: string, bas: number) {
   if (!klasor) throw new Error(`İçerik klasörü bulunamadı: ${klasorAdi}`);
   const d = ortakSuz(dersOku(klasor), new Set((await tumDersler()).map((x) => x.id)));
   if (d.hatalar.length || (d.uyarilar.length && !d.kismi)) throw new Error(`${klasorAdi} yüklemeye hazır değil.`);
-  const sorun = await dersSorunu(d.dersler as string[], d.tanim as Tanim);
+  const icerikId = (d.icerikId as string | null) ?? null;
+  const sorun = icerikId ? null : await dersSorunu(d.dersler as string[], d.tanim as Tanim);
   if (sorun) throw new Error(`${klasorAdi}: ${sorun}`);
   const db = sql();
-  const tumIdler = d.dersler as string[];
+  const tumIdler = icerikId ? [icerikId] : (d.dersler as string[]);
   // Yeni ders: tanımdan oluşturulur (koddaki hazır dersler değişmez); konu başlıkları müfredattan alınır
   const tanim = d.tanim as Tanim;
   if (tanim && bas === 0) {
@@ -132,6 +136,12 @@ async function klasoruYaz(klasorAdi: string, bas: number) {
     const pasif = await tx<{ ders_id: string }[]>`
       update sorular set aktif = false where ders_id = any(${dilim}::text[]) and kaynak = 'editor'
         and not (substr(id, length(ders_id) + 1) = any(${ekler}::text[])) and aktif returning ders_id`;
+    // Ortak içerik tek kopyaya geçince bölümlere tek tek yazılmış eski kopyalar yayından kalkar
+    if (icerikId) {
+      const eskiler = d.dersler as string[];
+      await tx`delete from mufredatlar where ders_id = any(${eskiler}::text[]) and kaynak = 'editor'`;
+      await tx`update sorular set aktif = false where ders_id = any(${eskiler}::text[]) and kaynak = 'editor' and aktif`;
+    }
     return { silinen, pasif };
   });
   const yuklenen = dilim.map((dersId) => ({
@@ -151,7 +161,7 @@ async function klasoruYaz(klasorAdi: string, bas: number) {
  */
 export async function eskiIcerigiKaldir(): Promise<{ mufredat: number; soru: number; dersler: string[] }> {
   const { hazir } = await hazirDersleriListele();
-  const korunacak = hazir.flatMap((h) => h.dersler);
+  const korunacak = hazir.flatMap((h) => (h.icerikId ? [h.icerikId] : h.dersler));
   const db = sql();
   try {
     return await db.begin(async (tx) => {
