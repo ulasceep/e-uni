@@ -1,0 +1,253 @@
+{
+  "dersler": [
+    "agac-isleri-endustri-muhendisligi-statik",
+    "biyomedikal-muhendisligi-muhendislik-mekanigi",
+    "biyosistem-muhendisligi-statik",
+    "cevre-muhendisligi-muhendislik-mekanigi",
+    "endustri-muhendislik-mekanigi",
+    "endustriyel-tasarim-muhendisligi-statik",
+    "enerji-sistemleri-muhendisligi-muhendislik-mekanigi-1",
+    "enerji-sistemleri-muhendisligi-statik",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-muhendislik-mekanigi",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-statik",
+    "gemi-makineleri-isletme-muhendisligi-muhendislik-mekanigi",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-statik",
+    "harita-muhendisligi-muhendislik-mekanigi",
+    "havacilik-ve-uzay-muhendisligi-statik",
+    "imalat-muhendisligi-muhendislik-mekanigi",
+    "imalat-muhendisligi-statik",
+    "insaat-statik",
+    "jeofizik-muhendisligi-muhendislik-mekanigi",
+    "jeoloji-muhendisligi-muhendislik-mekanigi",
+    "kimya-muhendisligi-muhendislik-mekanigi",
+    "maden-muhendisligi-muhendislik-mekanigi",
+    "malzeme-bilimi-ve-muhendisligi-statik",
+    "mekatronik-muhendisligi-muhendislik-mekanigi-1",
+    "mekatronik-muhendisligi-statik",
+    "otomotiv-muhendisligi-statik",
+    "petrol-ve-dogalgaz-muhendisligi-muhendislik-mekanigi",
+    "polimer-malzeme-muhendisligi-muhendislik-mekanigi",
+    "rayli-sistemler-muhendisligi-statik",
+    "statik",
+    "su-urunleri-endustrisi-muhendisligi-muhendislik-mekanigi",
+    "su-urunleri-muhendisligi-muhendislik-mekanigi",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-muhendislik-mekanigi-1",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-statik",
+    "tekstil-muhendisligi-statik",
+    "ucak-muhendisligi-statik",
+    "uzay-muhendisligi-statik",
+    "ziraat-muhendisligi-programlari-muhendislik-mekanigi"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Giriş, temel kavramlar ve düzlemde kuvvet vektörleri",
+      "altKonular": [
+        "Mekaniğin bölümleri, Newton yasaları ve idealleştirmeler",
+        "SI birimleri, kütle ve ağırlık",
+        "Skaler ve vektör büyüklükler, vektör toplama (paralelkenar ve üçgen kuralı)",
+        "Sinüs ve kosinüs teoremleriyle bileşke",
+        "Kuvvetin dik bileşenleri ve düzlemde bileşke"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir kuvveti dik ve dik olmayan doğrultularda bileşenlerine ayırır",
+        "Düzlemsel kuvvet sistemlerinin bileşkesini büyüklük ve yönüyle bulur"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Uzayda kuvvet vektörleri ve skaler çarpım",
+      "altKonular": [
+        "Kartezyen vektörler ve birim vektör",
+        "Doğrultman kosinüsleri ve doğrultu açıları",
+        "Konum vektörü ve bir doğru boyunca yönelen kuvvet",
+        "Uzayda kuvvetlerin bileşkesi",
+        "Skaler çarpım: iki vektör arasındaki açı ve izdüşüm"
+      ],
+      "ogrenmeHedefleri": [
+        "Uzaydaki bir kuvveti kartezyen biçimde yazar",
+        "Skaler çarpımla açı ve izdüşüm bileşenlerini hesaplar"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Maddesel noktanın (parçacığın) dengesi",
+      "altKonular": [
+        "Denge koşulu ve Newton'un birinci yasası",
+        "Serbest cisim diyagramı (SCD) çizimi",
+        "Kablolar, makaralar ve lineer yaylar",
+        "Düzlemde parçacık dengesi",
+        "Uzayda parçacık dengesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir parçacığın serbest cisim diyagramını doğru çizer",
+        "Düzlem ve uzay parçacık denge problemlerinde bilinmeyen kuvvetleri bulur"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Kuvvetin momenti ve kuvvet çifti",
+      "altKonular": [
+        "Bir noktaya göre moment: skaler yaklaşım",
+        "Vektörel çarpım ve moment vektörü M = r × F",
+        "Varignon teoremi",
+        "Bir eksene göre moment ve karma üçlü çarpım",
+        "Kuvvet çifti (kupl) ve çift momenti"
+      ],
+      "ogrenmeHedefleri": [
+        "Düzlem ve uzayda bir kuvvetin noktaya ve eksene göre momentini hesaplar",
+        "Kuvvet çiftinin serbest vektör olduğunu açıklar ve çift momentlerini toplar"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Eşdeğer kuvvet sistemleri",
+      "altKonular": [
+        "Bir kuvvetin başka bir noktaya taşınması: kuvvet-çift sistemi",
+        "Bir kuvvet sisteminin bir noktaya indirgenmesi",
+        "Düzlemde tek bileşke kuvvete indirgeme",
+        "Paralel kuvvet sistemleri ve burgu (wrench) kavramı",
+        "Basit yayılı yüklerin tek kuvvete indirgenmesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir kuvvet sistemini eşdeğer kuvvet-çift sistemine dönüştürür",
+        "Yayılı yüklerin bileşkesini ve etki noktasını bulur"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Rijit cisim dengesi (düzlemde)",
+      "altKonular": [
+        "Düzlemde mesnet tipleri ve mesnet tepkileri",
+        "Rijit cisim için serbest cisim diyagramı",
+        "Üç denge denklemi ve çözüm stratejisi",
+        "İki kuvvet ve üç kuvvet elemanları",
+        "Statikçe belirlilik ve uygun olmayan mesnetlenme"
+      ],
+      "ogrenmeHedefleri": [
+        "Mesnet tiplerine göre tepki bileşenlerini belirler",
+        "Düzlemsel rijit cisimlerde mesnet tepkilerini denge denklemleriyle hesaplar"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Rijit cisim dengesi (uzayda)",
+      "altKonular": [
+        "Uzayda mesnet tipleri: küresel mafsal, menteşe, yatak, ankastre",
+        "Uzayda serbest cisim diyagramı",
+        "Altı skaler denge denklemi",
+        "Eksene göre moment denklemiyle bilinmeyen eleme",
+        "Uzay problemlerinde statikçe belirlilik"
+      ],
+      "ogrenmeHedefleri": [
+        "Uzaydaki mesnetlerin tepkilerini doğru gösterir",
+        "Üç boyutlu denge problemlerini vektörel olarak çözer"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Kafes sistemler",
+      "altKonular": [
+        "Basit kafes, düğüm ve eleman varsayımları",
+        "Statikçe belirlilik: m + r = 2j",
+        "Düğüm noktası yöntemi",
+        "Sıfır kuvvet elemanları",
+        "Kesim (Ritter) yöntemi"
+      ],
+      "ogrenmeHedefleri": [
+        "Düğüm yöntemiyle kafes eleman kuvvetlerini çekme/basınç olarak bulur",
+        "Kesim yöntemiyle seçilen elemanların kuvvetlerini doğrudan hesaplar"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Çerçeveler, makineler ve üç mafsallı sistemler",
+      "altKonular": [
+        "Çok kuvvet elemanları ve çerçeveler",
+        "Elemanlara ayırma ve etki-tepki ilkesi",
+        "Üç mafsallı çerçeve ve kemerler",
+        "Makineler: kerpeten, pense, kaldıraç mekanizmaları",
+        "Gerber kirişlerine giriş"
+      ],
+      "ogrenmeHedefleri": [
+        "Çerçeveyi elemanlarına ayırarak mafsal kuvvetlerini bulur",
+        "Bir makinenin giriş ve çıkış kuvvetleri arasındaki ilişkiyi kurar"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Ağırlık merkezi, kütle merkezi ve sentroid",
+      "altKonular": [
+        "Ağırlık merkezi ve kütle merkezi tanımı",
+        "İntegrasyonla alan ve çizgi sentroidi",
+        "Bileşik cisim ve alanların sentroidi",
+        "Pappus-Guldinus teoremleri",
+        "Yayılı yükün bileşkesi ve sentroid ilişkisi"
+      ],
+      "ogrenmeHedefleri": [
+        "İntegral ve bileşik parçalar yöntemiyle sentroid hesaplar",
+        "Pappus-Guldinus teoremleriyle dönel yüzey alanı ve hacim bulur"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Kirişlerde iç kuvvetler: kesme kuvveti ve eğilme momenti",
+      "altKonular": [
+        "İç kuvvetler: normal kuvvet, kesme kuvveti, eğilme momenti",
+        "İşaret kuralı ve kesim yöntemi",
+        "Kesme kuvveti ve eğilme momenti diyagramları",
+        "Yük, kesme ve moment arasındaki diferansiyel bağıntılar",
+        "Kablolara giriş: tekil yüklü kablolar"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir kirişin herhangi bir kesitindeki iç kuvvetleri hesaplar",
+        "Tekil, yayılı ve moment yükleri için V ve M diyagramlarını çizer"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Sürtünme",
+      "altKonular": [
+        "Kuru (Coulomb) sürtünme yasaları",
+        "Statik ve kinetik sürtünme katsayısı, sürtünme açısı",
+        "Kayma ve devrilme durumları",
+        "Kamalar ve vida sürtünmesine giriş",
+        "Kayış-kasnak (halat) sürtünmesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Kayma ve devrilme durumlarını ayırt ederek denge analizi yapar",
+        "Kama ve kayış sürtünmesi problemlerini çözer"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Alan ve kütle atalet momentleri",
+      "altKonular": [
+        "Alan atalet momenti tanımı ve integrasyonla hesap",
+        "Polar atalet momenti ve atalet yarıçapı",
+        "Paralel eksen (Steiner) teoremi",
+        "Bileşik alanların atalet momentleri",
+        "Çarpım atalet momenti ve kütle atalet momentine giriş"
+      ],
+      "ogrenmeHedefleri": [
+        "Temel şekillerin ve bileşik kesitlerin atalet momentlerini hesaplar",
+        "Paralel eksen teoremini doğru uygular"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Virtüel iş ve denge kararlılığı, genel tekrar",
+      "altKonular": [
+        "Virtüel yer değiştirme ve virtüel iş",
+        "Virtüel iş ilkesi ve bağlı cisim sistemleri",
+        "Potansiyel enerji ve denge",
+        "Denge kararlılığı",
+        "Dönem geneli tekrar ve problem çözme stratejileri"
+      ],
+      "ogrenmeHedefleri": [
+        "Virtüel iş ilkesiyle tek serbestlik dereceli mekanizmaların dengesini bulur",
+        "Potansiyel enerjiyle denge konumunu ve kararlılığını belirler"
+      ]
+    }
+  ]
+}
