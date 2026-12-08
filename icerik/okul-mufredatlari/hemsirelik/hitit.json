@@ -1,0 +1,269 @@
+{
+ "universite": "Hitit Üniversitesi",
+ "bolum": "hemsirelik",
+ "program": "Hemşirelik",
+ "kaynak": "https://ubys.hitit.edu.tr/AIS/OutcomeBasedLearning/Home/Index",
+ "plan": "2017 HEMŞİRELİK BÖLÜMÜ FORMASYONLU",
+ "erisim": "2026-12-08",
+ "dersler": [
+  {
+   "yy": 1,
+   "kod": "3510107",
+   "ad": "Histoloji",
+   "tur": "Z",
+   "havuz": "hemsirelik-histoloji"
+  },
+  {
+   "yy": 1,
+   "kod": "3510113",
+   "ad": "Mikrobiyoloji - Parazitoloji",
+   "tur": "Z",
+   "havuz": "hemsirelik-mikrobiyoloji-parazitoloji"
+  },
+  {
+   "yy": 1,
+   "kod": "3510119",
+   "ad": "Anatomi",
+   "tur": "Z",
+   "havuz": "hemsirelik-anatomi"
+  },
+  {
+   "yy": 1,
+   "kod": "3510121",
+   "ad": "Beslenme",
+   "tur": "Z",
+   "havuz": "hemsirelik-beslenme"
+  },
+  {
+   "yy": 1,
+   "kod": "3510123",
+   "ad": "Biyokimya",
+   "tur": "Z",
+   "havuz": "hemsirelik-biyokimya"
+  },
+  {
+   "yy": 1,
+   "kod": "8010111",
+   "ad": "Türk Dili-I",
+   "tur": "Z",
+   "havuz": "hemsirelik-turk-dili-1"
+  },
+  {
+   "yy": 1,
+   "kod": "8010131",
+   "ad": "Yabancı Dil-I",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 1,
+   "kod": "8010141",
+   "ad": "Temel Bilgi Teknolojileri",
+   "tur": "Z",
+   "havuz": "hemsirelik-temel-bilgi-teknolojileri"
+  },
+  {
+   "yy": 2,
+   "kod": "3510104",
+   "ad": "Fizyoloji",
+   "tur": "Z",
+   "havuz": "hemsirelik-fizyoloji"
+  },
+  {
+   "yy": 2,
+   "kod": "3510108",
+   "ad": "Hemşirelikte Kişilerarası İlişkiler",
+   "tur": "Z",
+   "havuz": "hemsirelik-hemsirelikte-kisilerarasi-iliskiler"
+  },
+  {
+   "yy": 2,
+   "kod": "3510118",
+   "ad": "Hemşirelik Esasları",
+   "tur": "Z",
+   "havuz": "hemsirelik-hemsirelik-esaslari"
+  },
+  {
+   "yy": 2,
+   "kod": "8010112",
+   "ad": "Türk Dili-II",
+   "tur": "Z",
+   "havuz": "hemsirelik-turk-dili-2"
+  },
+  {
+   "yy": 2,
+   "kod": "8010132",
+   "ad": "Yabancı Dil-II",
+   "tur": "Z",
+   "havuz": null
+  },
+  {
+   "yy": 2,
+   "kod": "9010034",
+   "ad": "Kariyer Planlama",
+   "tur": "Z",
+   "havuz": "hemsirelik-kariyer-planlama"
+  },
+  {
+   "yy": 3,
+   "kod": "3510203",
+   "ad": "Patoloji",
+   "tur": "Z",
+   "havuz": "hemsirelik-patoloji"
+  },
+  {
+   "yy": 3,
+   "kod": "3510205",
+   "ad": "Farmakoloji",
+   "tur": "Z",
+   "havuz": "hemsirelik-farmakoloji"
+  },
+  {
+   "yy": 3,
+   "kod": "3510219",
+   "ad": "Psikoloji",
+   "tur": "Z",
+   "havuz": "hemsirelik-psikoloji"
+  },
+  {
+   "yy": 3,
+   "kod": "3510221",
+   "ad": "İç Hastalıkları Hemşireliği",
+   "tur": "Z",
+   "havuz": "hemsirelik-ic-hastaliklari-hemsireligi"
+  },
+  {
+   "yy": 3,
+   "kod": "8010121",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi-I",
+   "tur": "Z",
+   "havuz": "hemsirelik-ataturk-ilkeleri-1"
+  },
+  {
+   "yy": 4,
+   "kod": "3510210",
+   "ad": "Cerrahi Hastalıklar Hemşireliği",
+   "tur": "Z",
+   "havuz": "hemsirelik-cerrahi-hastaliklar-hemsireligi"
+  },
+  {
+   "yy": 4,
+   "kod": "3510218",
+   "ad": "Sağlık İçin Sosyal Bilimler",
+   "tur": "Z",
+   "havuz": "hemsirelik-saglik-icin-sosyal-bilimler"
+  },
+  {
+   "yy": 4,
+   "kod": "3510228",
+   "ad": "Bulaşıcı Hastalıklar Hemşireliği",
+   "tur": "Z",
+   "havuz": "hemsirelik-bulasici-hastaliklar-hemsireligi"
+  },
+  {
+   "yy": 4,
+   "kod": "8010122",
+   "ad": "Atatürk İlkeleri ve İnkılap Tarihi-II",
+   "tur": "Z",
+   "havuz": "hemsirelik-ataturk-ilkeleri-2"
+  },
+  {
+   "yy": 5,
+   "kod": "3510309",
+   "ad": "Doğum ve Kadın Hastalıkları Hemşireliği",
+   "tur": "Z",
+   "havuz": "hemsirelik-dogum-ve-kadin-hastaliklari-hemsireligi"
+  },
+  {
+   "yy": 5,
+   "kod": "3510313",
+   "ad": "Biyoistatistik",
+   "tur": "Z",
+   "havuz": "hemsirelik-biyoistatistik"
+  },
+  {
+   "yy": 5,
+   "kod": "3510315",
+   "ad": "Sağlığı Koruma ve Geliştirme",
+   "tur": "Z",
+   "havuz": "hemsirelik-sagligi-koruma-ve-gelistirme"
+  },
+  {
+   "yy": 6,
+   "kod": "3510312",
+   "ad": "Çocuk Sağlığı ve Hastalıkları Hemşireliği",
+   "tur": "Z",
+   "havuz": "hemsirelik-cocuk-sagligi-ve-hastaliklari-hemsireligi"
+  },
+  {
+   "yy": 6,
+   "kod": "3510316",
+   "ad": "Hemşirelikte Araştırma",
+   "tur": "Z",
+   "havuz": "hemsirelik-hemsirelikte-arastirma"
+  },
+  {
+   "yy": 6,
+   "kod": "3510318",
+   "ad": "Hemşirelikte Etik",
+   "tur": "Z",
+   "havuz": "hemsirelik-hemsirelikte-etik"
+  },
+  {
+   "yy": 6,
+   "kod": "3510320",
+   "ad": "İlk ve Acil Yardım",
+   "tur": "Z",
+   "havuz": "hemsirelik-ilk-ve-acil-yardim"
+  },
+  {
+   "yy": 7,
+   "kod": "3510409",
+   "ad": "Ruh Sağlığı ve Hastalıkları Hemşireliği",
+   "tur": "Z",
+   "havuz": "hemsirelik-ruh-sagligi-ve-hastaliklari-hemsireligi"
+  },
+  {
+   "yy": 7,
+   "kod": "3510425",
+   "ad": "Sağlık Ekonomisi ve Sağlık Hizmetlerinde Kalite Yönetimi",
+   "tur": "Z",
+   "havuz": "hemsirelik-saglik-ekonomisi-ve-kalite-yonetimi"
+  },
+  {
+   "yy": 7,
+   "kod": "3510427",
+   "ad": "Hemşirelikte Öğretim",
+   "tur": "Z",
+   "havuz": "hemsirelik-hemsirelikte-ogretim"
+  },
+  {
+   "yy": 8,
+   "kod": "3510408",
+   "ad": "Halk Sağlığı Hemşireliği",
+   "tur": "Z",
+   "havuz": "hemsirelik-halk-sagligi-hemsireligi"
+  },
+  {
+   "yy": 8,
+   "kod": "3510414",
+   "ad": "Hemşirelikte Yönetim",
+   "tur": "Z",
+   "havuz": "hemsirelik-hemsirelikte-yonetim"
+  },
+  {
+   "yy": 8,
+   "kod": "3510420",
+   "ad": "Sağlık Politikaları ve Hemşirelik",
+   "tur": "Z",
+   "havuz": "hemsirelik-saglik-politikalari-ve-hemsirelik"
+  },
+  {
+   "yy": 8,
+   "kod": "3510422",
+   "ad": "İş Sağlığı ve Güvenliği",
+   "tur": "Z",
+   "havuz": "hemsirelik-is-sagligi-ve-guvenligi"
+  }
+ ]
+}

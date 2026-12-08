@@ -34,13 +34,20 @@ const katalog = fs.readFileSync(path.join(KOK, "src/lib/katalog.ts"), "utf8");
 const universiteler = new Set([...katalog.matchAll(/\{ ad: "([^"]+)", grup: "(?:turkiye|kktc|yurtdisi)"/g)].map((m) => m[1]));
 const bolumler = new Set([...katalog.matchAll(/\{ id: "([^"]+)", fakulteId:/g)].map((m) => m[1]));
 const tohum = fs.readFileSync(path.join(KOK, "src/lib/tohum.ts"), "utf8");
+const kataloglar = JSON.parse(fs.readFileSync(path.join(KOK, "src/lib/bolumKataloglari.json"), "utf8"));
 const ortakIdler = [...tohum.matchAll(/d\(b, `\$\{b\}-([a-z0-9-]+)`/g)].map((m) => m[1]);
 function havuzIdleri(bolum) {
   const ozel = [...tohum.matchAll(new RegExp(`d\\("${bolum}", "([^"]+)"`, "g"))].map((m) => m[1]);
   const ortakVar = new RegExp(`\\.\\.\\.ortak\\("${bolum}"`).test(tohum);
   const uniOrtakVar = new RegExp(`\\.\\.\\.universiteOrtak\\("${bolum}"`).test(tohum);
   const ortak = ortakIdler.filter((id) => (["turk-dili-1", "turk-dili-2", "ataturk-ilkeleri-1", "ataturk-ilkeleri-2"].includes(id) ? uniOrtakVar : ortakVar)).map((id) => `${bolum}-${id}`);
-  return new Set([...ozel, ...ortak]);
+  // Araştırmayla üretilen bölüm kataloğundaki dersler (icerik/bolum-kataloglari)
+  // (katalogdaki bölümlerde Türk Dili ve Atatürk İlkeleri her zaman, diğer ortak dersler listelendiyse bulunur)
+  const katalog = kataloglar.find((k) => k.bolum === bolum);
+  const katalogDersleri = katalog
+    ? [...["turk-dili-1", "turk-dili-2", "ataturk-ilkeleri-1", "ataturk-ilkeleri-2"].map((s) => `${bolum}-${s}`), ...katalog.dersler.map((d) => d.id ?? `${bolum}-${d.ortak}`)]
+    : [];
+  return new Set([...ozel, ...ortak, ...katalogDersleri]);
 }
 
 const hatalar = [];
