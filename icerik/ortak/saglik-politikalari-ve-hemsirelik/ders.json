@@ -1,0 +1,274 @@
+{
+  "dersler": [
+    "hemsirelik-saglik-politikalari-ve-hemsirelik"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Sağlık Politikası Çeşitleri (Kamu Anlayışı)",
+      "altKonular": [
+        "Sağlık politikası kavramı ve kapsamı",
+        "Sağlığın kamusal bir hak ve kamu hizmeti olarak ele alınması",
+        "Kamu anlayışında devletin rolü ve sorumluluğu",
+        "Sağlık hizmetlerinin vergi ve kamu kaynaklarıyla finansmanı",
+        "Sağlık hizmetlerinde eşitlik, ulaşılabilirlik ve süreklilik ilkeleri",
+        "Kamu anlayışının güçlü ve zayıf yönleri",
+        "Kamu anlayışında hemşirelik hizmetlerinin yeri"
+      ],
+      "ogrenmeHedefleri": [
+        "Sağlık politikası kavramını ve kapsamını tanımlar.",
+        "Kamu anlayışının temel ilke ve özelliklerini açıklar.",
+        "Kamu anlayışının toplum açısından önemini değerlendirir.",
+        "Kamu anlayışının olumlu ve eksik yönleri arasında bağlantı kurar."
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Sağlık Politikası Çeşitleri (Piyasa Anlayışı)",
+      "altKonular": [
+        "Sağlığın piyasa malı olarak değerlendirilmesi",
+        "Sağlık hizmetlerinde arz, talep ve rekabet",
+        "Özel sektörün ve özel sigortacılığın rolü",
+        "Cepten ödeme ve katkı payı uygulamaları",
+        "Piyasa aksaklıkları: bilgi asimetrisi ve talep yaratma",
+        "Piyasa anlayışının eşitlik ve erişim üzerindeki etkileri",
+        "Piyasa anlayışının hemşirelik hizmetlerine yansımaları"
+      ],
+      "ogrenmeHedefleri": [
+        "Piyasa anlayışının temel varsayımlarını ve özelliklerini açıklar.",
+        "Sağlık hizmetlerinde piyasa aksaklıklarını örneklerle tartışır.",
+        "Piyasa anlayışının olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "Piyasa anlayışının toplum sağlığı ve hemşirelik üzerindeki etkilerini analiz eder."
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Sağlık Politikası Çeşitleri (Koruyucu Anlayış)",
+      "altKonular": [
+        "Koruyucu sağlık hizmeti kavramı",
+        "Birincil, ikincil ve üçüncül korumanın düzeyleri",
+        "Sağlığın geliştirilmesi ve sağlık eğitimi",
+        "Bağışıklama ve tarama programları",
+        "Çevre sağlığı ve sosyal belirleyiciler",
+        "Koruyucu anlayışın maliyet etkililiği",
+        "Koruyucu anlayışta hemşirenin rolü"
+      ],
+      "ogrenmeHedefleri": [
+        "Koruyucu anlayışın temel ilke ve düzeylerini açıklar.",
+        "Koruyucu hizmetlerin toplum sağlığı açısından önemini kavrar.",
+        "Koruyucu anlayışın olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "Koruyucu sağlık politikalarında hemşireliğin önemini değerlendirir."
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Sağlık Politikası Çeşitleri (Tedavici Anlayış)",
+      "altKonular": [
+        "Tedavi edici sağlık hizmeti kavramı",
+        "Hastane merkezli ve hekim merkezli sağlık sistemi",
+        "Biyomedikal model ve teknolojiye dayalı hizmet sunumu",
+        "Tedavici anlayışın maliyet yükü",
+        "Koruyucu ve tedavici anlayışın karşılaştırılması",
+        "Tedavici anlayışın olumlu ve eksik yönleri",
+        "Tedavici anlayışta hemşirelik bakımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Tedavici anlayışın temel özelliklerini açıklar.",
+        "Tedavici ve koruyucu anlayışı karşılaştırarak ayrımları belirtir.",
+        "Tedavici anlayışın olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "Tedavici anlayışın hemşirelik mesleğine etkilerini analiz eder."
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "İngiltere Sağlık Politikaları",
+      "altKonular": [
+        "Beveridge Raporu ve Ulusal Sağlık Hizmeti'nin (NHS) kuruluşu",
+        "NHS'in vergiyle finansmanı ve genel ilkeleri",
+        "Genel pratisyenlerin (GP) kapı bekçisi rolü",
+        "Birinci, ikinci ve üçüncü basamak organizasyonu",
+        "1990'lardan itibaren iç piyasa ve reformlar",
+        "Bekleme süreleri ve erişim sorunları",
+        "İngiltere'de hemşirelik ve hemşire politika katılımı"
+      ],
+      "ogrenmeHedefleri": [
+        "İngiltere sağlık sisteminin yapısını ve finansmanını açıklar.",
+        "NHS modelinin olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "İngiltere'deki reformların sağlık hizmetlerine etkisini tartışır.",
+        "İngiltere'de hemşireliğin sağlık politikalarındaki yerini kavrar."
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Birleşik Devletler Sağlık Politikaları",
+      "altKonular": [
+        "ABD sağlık sisteminin genel yapısı",
+        "Özel sigorta ve işveren temelli sigortacılık",
+        "Medicare ve Medicaid programları",
+        "Yönetilen bakım (managed care) uygulamaları",
+        "Sigortasız nüfus ve erişim eşitsizlikleri",
+        "Uygun Fiyatlı Bakım Yasası (Obamacare)",
+        "ABD'de sağlık harcamaları ve hemşirelik"
+      ],
+      "ogrenmeHedefleri": [
+        "ABD sağlık sisteminin piyasa ağırlıklı yapısını açıklar.",
+        "Medicare ve Medicaid programlarının amacını ve kapsamını ayırt eder.",
+        "ABD modelinin olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "ABD'deki politikaların toplum sağlığı ve hemşirelik üzerindeki etkilerini tartışır."
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Avrupa Birliği Sağlık Politikaları",
+      "altKonular": [
+        "AB'nin sağlık alanındaki yetki ve sorumlulukları",
+        "Avrupa Birliği anlaşmaları ve halk sağlığı politikası",
+        "Sağlık sistemi modelleri: Bismarck ve Beveridge",
+        "Hastaların ve sağlık çalışanlarının serbest dolaşımı",
+        "Sağlık hizmetlerinde sınır ötesi hizmet",
+        "Hemşirelik eğitiminin uyumlaştırılması ve mesleki tanınma",
+        "Türkiye'nin AB uyum süreci ve sağlık"
+      ],
+      "ogrenmeHedefleri": [
+        "AB'nin sağlık politikasındaki yetki alanlarını açıklar.",
+        "AB ülkelerindeki farklı sağlık sistemi modellerini karşılaştırır.",
+        "AB politikalarının olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "AB politikalarının hemşirelik eğitimi ve mesleğine etkilerini analiz eder."
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Küba Sağlık Politikaları",
+      "altKonular": [
+        "Küba sağlık sisteminin tarihsel gelişimi",
+        "Devlet sorumluluğunda ücretsiz ve evrensel hizmet",
+        "Aile hekimi ve hemşire modeli ile topluma dayalı birinci basamak",
+        "Koruyucu sağlık hizmetlerine ağırlık verilmesi",
+        "Sağlık insan gücü yetiştirilmesi ve eğitimi",
+        "Uluslararası sağlık yardımları",
+        "Küba modelinin olumlu ve eksik yönleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Küba sağlık sisteminin temel özelliklerini açıklar.",
+        "Koruyucu ve toplum temelli yaklaşımın önemini kavrar.",
+        "Küba modelinin olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "Küba'da hemşireliğin birinci basamaktaki rolünü tartışır."
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Türkiye'de Sağlık Politikaları ve Hemşirelik",
+      "altKonular": [
+        "Cumhuriyet öncesi ve sonrası sağlık hizmetleri",
+        "Refik Saydam ve Sağlık ve Sosyal Yardım Bakanlığı dönemi",
+        "1961 Sosyalleştirme Yasası (224 sayılı Kanun)",
+        "Sağlık ocağı ve sağlık evi modeli",
+        "Sosyal güvenlik kurumları (SSK, Bağ-Kur, Emekli Sandığı) ve parçalı yapı",
+        "Hemşirelik mesleğinin tarihsel gelişimi ve yasal düzenlemeler",
+        "Sosyalleştirme dönemi hemşirelik hizmetleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Türkiye'de sağlık politikalarının tarihsel gelişimini açıklar.",
+        "Sağlığın sosyalleştirilmesi modelinin ilkelerini kavrar.",
+        "Dönemin politikalarının olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "Politika değişikliklerinin hemşirelik mesleğine etkilerini analiz eder."
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Sağlıkta Dönüşüm Sonrası Sağlık Politikaları ve Hemşirelik",
+      "altKonular": [
+        "Sağlıkta Dönüşüm Programı'nın amaç ve bileşenleri",
+        "Genel Sağlık Sigortası ve Sosyal Güvenlik Kurumu",
+        "Sağlık hizmetlerinin finansmanı ve katkı payı",
+        "Performansa dayalı ödeme ve döner sermaye uygulamaları",
+        "Kamu hastane birlikleri ve özel sektörün payı",
+        "Hasta hakları ve memnuniyeti",
+        "Dönüşümün hemşirelik çalışma koşullarına etkileri"
+      ],
+      "ogrenmeHedefleri": [
+        "Sağlıkta Dönüşüm Programı'nın bileşenlerini açıklar.",
+        "Programın olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "Dönüşümün toplum sağlığına etkilerini tartışır.",
+        "Dönüşüm sonrası politikaların hemşirelik mesleğine etkilerini analiz eder."
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Aile Hekimliği ve Hemşirelik",
+      "altKonular": [
+        "Aile hekimliği modelinin ilkeleri",
+        "Türkiye'de aile hekimliğine geçiş süreci",
+        "Aile sağlığı merkezleri ve toplum sağlığı merkezleri",
+        "Aile hekimliğinde ödeme sistemi",
+        "Aile hekimliğinde koruyucu ve temel sağlık hizmetleri",
+        "Aile sağlığı hemşiresinin görev ve sorumlulukları",
+        "Aile hekimliği uygulamasının sorunları ve çözüm önerileri"
+      ],
+      "ogrenmeHedefleri": [
+        "Aile hekimliği modelinin ilkelerini açıklar.",
+        "Aile hekimliği uygulamasının olumlu ve eksik yönleri arasında bağlantı kurar.",
+        "Aile sağlığı hemşiresinin rol ve sorumluluklarını kavrar.",
+        "Aile hekimliğinin toplum sağlığına etkilerini tartışır."
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Türkiye'de Hemşireliğin Gündemi",
+      "altKonular": [
+        "Hemşirelik Kanunu ve mesleğin yasal çerçevesi",
+        "Hemşirelik yönetmeliği ve görev, yetki, sorumluluklar",
+        "Hemşire istihdamı ve hemşire sayısı sorunları",
+        "Çalışma koşulları, vardiya ve iş yükü",
+        "Özlük hakları ve ücretlendirme",
+        "Mesleki örgütlenme: meslek örgütleri ve sendikalar",
+        "Hemşirelerin politika sürecine katılımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Hemşireliğin Türkiye'deki güncel sorunlarını tanımlar.",
+        "Hemşirelik mesleğinin yasal çerçevesini açıklar.",
+        "Mesleki örgütlenmenin politika sürecindeki önemini kavrar.",
+        "Sağlık politikalarının geliştirilmesinde hemşireliğin önemini değerlendirir."
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Türkiye'de Hemşireliğin Gündemi (devamı)",
+      "altKonular": [
+        "Hemşirelik eğitiminin yapısı ve eğitim düzeyleri",
+        "Lisansüstü eğitim ve uzmanlaşma",
+        "Hemşirelikte ileri uygulama ve klinik uzmanlık tartışmaları",
+        "Hemşirelikte mesleki saygınlık ve toplumsal algı",
+        "Hemşirelerde iş doyumu, tükenmişlik ve şiddet",
+        "Hasta güvenliği ve bakım kalitesi",
+        "Hemşire göçü ve yurt dışına çalışmaya gitme"
+      ],
+      "ogrenmeHedefleri": [
+        "Hemşirelik eğitiminin Türkiye'deki yapısını ve sorunlarını açıklar.",
+        "Hemşirelerin karşılaştığı sorunların bakım kalitesine etkisini tartışır.",
+        "Hemşire göçü ve istihdam sorunlarını sağlık politikalarıyla ilişkilendirir.",
+        "Sağlık politikalarındaki değişikliklerin hemşireliğe etkilerini analiz eder."
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Türkiye'de Hemşireliğin Gündemi (devamı)",
+      "altKonular": [
+        "Hemşirelik gündem maddelerinin genel değerlendirmesi",
+        "Sağlık politikası geliştirme sürecinde hemşirenin rolü",
+        "Kanıta dayalı politika önerileri geliştirme",
+        "Savunuculuk ve lobicilik stratejileri",
+        "Uluslararası örneklerden çıkarılacak dersler",
+        "Ulusal sağlık politikalarının uygulanma ilkeleri",
+        "Dönem genel değerlendirmesi ve tartışma"
+      ],
+      "ogrenmeHedefleri": [
+        "Ulusal sağlık politikalarının nasıl uygulanması gerektiğini analiz eder.",
+        "Sağlık politikası sürecinde hemşireliğin rolünü ve önemini kavrar.",
+        "Dünyadaki sağlık politikası uygulamalarından çıkarım yapar.",
+        "Sağlık politikalarının toplum sağlığının geliştirilmesine etkilerini tartışır."
+      ]
+    }
+  ],
+  "kismi": true
+}
