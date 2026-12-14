@@ -26,7 +26,9 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
   const eslesir = (href: string) => yol === href || yol.startsWith(href + "/");
   const aktif = (href: string) => eslesir(href) || (GRUPLAR[href] ?? []).some(eslesir);
 
-  const linkler = kullanici
+  // Üye olmayan öğrenci: paketler ve ücretsiz 1. hafta için Derslerim
+  const uye = Boolean(kullanici && (kullanici.uyelikAktif || kullanici.admin));
+  const linkler = kullanici && uye
     ? [
         { href: "/panel", ad: "Bugün" },
         { href: "/dersler", ad: "Derslerim" },
@@ -34,14 +36,15 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
         { href: "/kampus", ad: "Kampüs" },
         ...(kullanici.admin ? [{ href: "/admin", ad: "Yönetim" }] : []),
       ]
-    : [{ href: "/rehber", ad: "Ders rehberi" }, { href: "/uyelik", ad: "Üyelik" }];
+    : kullanici
+      ? [{ href: "/uyelik", ad: "Paketler" }, { href: "/dersler", ad: "Derslerim" }]
+      : [{ href: "/uyelik", ad: "Paketler" }];
 
   const linkSinif = (href: string, mobil = false) =>
     `${mobil ? "block rounded-2xl px-4 py-2.5" : "rounded-full px-3.5 py-2 text-[15px]"} font-semibold transition ${aktif(href) ? "bg-mavi-100 text-mavi-700 shadow-[inset_0_-2px_0_rgb(var(--marka-seftali))]" : "text-slate-600 hover:bg-mavi-50 hover:text-mavi-700"}`;
 
   const sag = kullanici ? (
     <>
-      {!kullanici.uyelikAktif && !kullanici.admin && <Link href="/uyelik" onClick={() => setAcik(false)} className="btn-ana py-2 text-sm">Üyelik al</Link>}
       <Link href="/profil" onClick={() => setAcik(false)} aria-label="Hesabım" className={`flex items-center gap-2 rounded-full py-1 pl-1 pr-3 text-sm font-semibold transition ${aktif("/profil") ? "bg-mavi-100 text-mavi-700" : "text-slate-600 hover:bg-mavi-50"}`}>
         <span className="grid h-8 w-8 place-items-center rounded-full bg-mavi-600 text-xs font-semibold text-white">{kullanici.ad.slice(0, 1).toLocaleUpperCase("tr-TR") || "?"}</span>
         <span className="max-w-[8rem] truncate">{kullanici.ad}</span>
@@ -56,7 +59,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
 
   return (
     <>
-    {kullanici && !altCubukGizliMi(yol) && (
+    {kullanici && uye && !altCubukGizliMi(yol) && (
       <nav aria-label="Hızlı geçiş" className="fixed inset-x-0 bottom-0 z-40 border-t border-mavi-100 bg-yuzey/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md xl:hidden">
         <ul className="mx-auto flex max-w-lg justify-around">
           {ALT_SEKMELER.map((s) => {
@@ -80,7 +83,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
     <header className="sticky top-0 z-40 border-b border-mavi-100 bg-yuzey/80 backdrop-blur-md">
         <div aria-hidden className="marka-serit" />
       <nav className="kapsayici flex h-16 items-center justify-between">
-        <Link href={kullanici ? "/panel" : "/"} aria-label={kullanici ? "e-üni · Ana sayfam" : "e-üni · Ana sayfa"}><Logo /></Link>
+        <Link href={uye ? "/panel" : kullanici ? "/uyelik" : "/"} aria-label={uye ? "e-üni · Ana sayfam" : "e-üni · Ana sayfa"}><Logo /></Link>
         <div className="hidden items-center gap-1 xl:flex">
           <ul className="flex items-center gap-0.5">
             {linkler.map((l) => <li key={l.href}><Link href={l.href} className={linkSinif(l.href)}>{l.ad}</Link></li>)}

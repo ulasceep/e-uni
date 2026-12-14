@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import Yol from "@/components/Yol";
 import { gonderiGetir, GIZLEME_ESIGI, KAMPUS_TURLERI, SINAV_ADLARI, SORU_TIPLERI } from "@/lib/kampus";
-import { adminMi, girisGerekli } from "@/lib/uyelik";
+import { adminMi, uyelikGerekli } from "@/lib/uyelik";
 import { CevapFormu, EnIyiDugmesi, SikayetDugmesi, SilDugmesi, YildizPuani } from "../Bilesenler";
 import { YazarSatiri } from "../GonderiKarti";
 import GorselIzgarasi from "../GorselIzgarasi";
@@ -14,7 +14,7 @@ export const metadata: Metadata = { title: "Kampüs · e-üni" };
 
 export default async function GonderiSayfasi({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const o = await girisGerekli(`/kampus/${id}`);
+  const o = await uyelikGerekli(`/kampus/${id}`);
   if (!o.profil) redirect("/giris?hata=profil");
   const admin = adminMi(o);
   const veri = await gonderiGetir(id, o.kullaniciId, o.profil);

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { akisGetir, kampusNabzi, kanallar, KAMPUS_TURLERI, type KampusTuru } from "@/lib/kampus";
 import { bolumGetir } from "@/lib/depo";
-import { girisGerekli } from "@/lib/uyelik";
+import { uyelikGerekli } from "@/lib/uyelik";
 import { DersSecici } from "./Bilesenler";
 import GonderiKarti, { Avatar } from "./GonderiKarti";
 
@@ -21,7 +21,7 @@ function okulKisaltmasi(ad: string): string {
 }
 
 export default async function KampusSayfasi({ searchParams }: { searchParams: Promise<Parametre> }) {
-  const o = await girisGerekli("/kampus");
+  const o = await uyelikGerekli("/kampus");
   if (!o.profil) redirect("/giris?hata=profil");
   const profil = o.profil;
   const q = await searchParams;

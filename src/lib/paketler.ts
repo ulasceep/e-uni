@@ -4,9 +4,12 @@ import { sql } from "./db";
 /**
  * dersSiniri: paketin açtığı en fazla ders sayısı (boş: süreye göre, 300+ gün tüm dersler, daha kısası 8 ders)
  * satisAylari: yalnızca bu aylarda (1-12, Türkiye saati) satılır (boş: her zaman), ör. Yaz Okulu [6, 7, 8]
- * tur: "bolum" = bölüm dersleri üyeliği · "ingilizce" = İngilizce hazırlık (bölüm derslerini açmaz, ayrı süre işler)
+ * tur: "bolum" = bölüm dersleri üyeliği · "ingilizce" / "ales" / "kpss" = sınav hazırlık (bölüm derslerini açmaz, her biri ayrı süre işler)
  */
-export type PaketTuru = "bolum" | "ingilizce";
+export type PaketTuru = "bolum" | "ingilizce" | "ales" | "kpss";
+const TURLER: PaketTuru[] = ["bolum", "ingilizce", "ales", "kpss"];
+/** Bölüm dışı paket türlerinin görünen adı */
+export const TUR_ADI: Record<Exclude<PaketTuru, "bolum">, string> = { ingilizce: "İngilizce Hazırlık", ales: "ALES", kpss: "KPSS" };
 export type Paket = {
   id: string; ad: string; aciklama: string; fiyatKurus: number; gun: number; aktif: boolean; oneCikan: boolean; sira: number;
   dersSiniri: number | null; satisAylari: number[] | null; tur: PaketTuru;
@@ -15,7 +18,7 @@ type Satir = { id: string; ad: string; aciklama: string; fiyat_kurus: number; gu
 const cevir = (p: Satir): Paket => ({
   id: p.id, ad: p.ad, aciklama: p.aciklama, fiyatKurus: p.fiyat_kurus, gun: p.gun, aktif: p.aktif, oneCikan: p.one_cikan, sira: p.sira,
   dersSiniri: p.ders_siniri ?? null, satisAylari: p.satis_aylari?.length ? p.satis_aylari : null,
-  tur: p.tur === "ingilizce" ? "ingilizce" : "bolum",
+  tur: TURLER.includes(p.tur as PaketTuru) ? (p.tur as PaketTuru) : "bolum",
 });
 
 /** Paket şu an satın alınabilir mi (aktif ve satış ayı içinde) */

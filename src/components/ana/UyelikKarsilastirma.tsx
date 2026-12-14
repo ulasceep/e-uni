@@ -16,7 +16,7 @@ const SATIRLAR: { ozellik: string; aciklama?: string; ucretsiz: Hucre; premium: 
   { ozellik: "Sınav takvimi ve günlük çalışma planı", ucretsiz: false, premium: true },
   { ozellik: "Kişisel asistan", aciklama: "Zayıf konu analizi, öneriler ve sohbet", ucretsiz: false, premium: true },
   { ozellik: "Kendi notundan özet, ezber kartı ve örnek vize", ucretsiz: false, premium: `Ayda ${AYLIK_NOT_SINIRI} not` },
-  { ozellik: "Kampüs: okulundaki öğrencilerle soru-cevap", ucretsiz: true, premium: true },
+  { ozellik: "Kampüs: okulundaki öğrencilerle soru-cevap", ucretsiz: false, premium: true },
 ];
 
 function Deger({ d, premium }: { d: Hucre; premium?: boolean }) {

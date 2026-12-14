@@ -37,7 +37,6 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
       <section>
         <div className="kapsayici py-14 text-center">
           <h1 className="baslik mx-auto max-w-2xl text-4xl sm:text-5xl">Üye ol, sınavlara <span className="fosfor">hazır</span> gir</h1>
-          <p className="mx-auto mt-3 max-w-xl text-slate-600">Dönemlik paket seçtiğin 8 dersi, yıllık paket bölümünün tüm derslerini açar.</p>
           {gerekli && oturum && !oturum.uyelik.aktif && (
             <p className="mx-auto mt-6 max-w-md rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">Bu içeriğe erişmek için aktif bir üyelik gerekiyor.</p>
           )}
@@ -49,8 +48,8 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
         </div>
       </section>
 
-      <section className="kapsayici max-w-4xl py-12">
-        {bolum && <p className="mb-6 text-center text-sm text-slate-600">Üyeliğin <b>{bolum.ad}</b> bölümünü kapsar.</p>}
+      <section className="kapsayici max-w-5xl py-12">
+        {bolum && <p className="mb-6 text-center text-sm text-slate-600">Bölüm paketleri <b>{bolum.ad}</b> bölümünü kapsar.</p>}
         {bolum && !satisAcik && (
           <p className="mx-auto mb-8 max-w-2xl rounded-2xl bg-limon px-5 py-3 text-sm text-limon-koyu">ℹ <b>{bolum.ad}</b>: {SATIS_KAPALI_MESAJI}</p>
         )}

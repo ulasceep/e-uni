@@ -1,3 +1,4 @@
+import { redirect } from "next/navigation";
 import Link from "next/link";
 import Ikon from "@/components/Ikon";
 import AltMenu, { BUGUN_MENUSU } from "@/components/AltMenu";
@@ -30,6 +31,8 @@ export const metadata: Metadata = { title: "Bugün · e-üni" };
 export default async function PanelSayfasi() {
   const oturum = await girisGerekli("/panel");
   const erisim = erisimVarMi(oturum);
+  // Üye olmayan öğrenci yalnızca paketleri (ve derslerin 1. haftasını) görür
+  if (!erisim) redirect("/uyelik");
   const [sinavlar, dersler, bolum, analiz, plan, defter, yorum, secim, sonNot] = await Promise.all([
     kullaniciSinavlari(oturum.kullaniciId, 100),
     tumDersler(),
@@ -69,7 +72,6 @@ export default async function PanelSayfasi() {
     : !erisim && !adminMi(oturum) ? { ust: "Ücretsiz deneme", baslik: "Derslerinin 1. haftasını ücretsiz çalış", aciklama: "Konu anlatımını oku, haftanın testini çöz; beğenirsen üyeliğe geç.", href: bolumHref, dugme: "Derslerime git" }
     : plan && plan.sinavlar.length === 0 ? { ust: "Planını kuralım", baslik: "Sınav tarihlerini ekle", aciklama: "Vize ve finallerine göre her gün ne çalışacağını senin için planlayalım.", href: "/takvim", dugme: "Tarih ekle" }
     : { ust: "Çalışmaya devam", baslik: "Kısa bir test çöz", aciklama: "Haftalarını seç, zorluğu belirle; anında puan ve açıklama.", href: "/testler", dugme: "Test oluştur" };
-  const kalanGun = u.bitis ? Math.max(0, Math.ceil((new Date(u.bitis).getTime() - Date.now()) / 86_400_000)) : 0;
 
   return (
     <div className="kapsayici py-12">
@@ -134,37 +136,6 @@ export default async function PanelSayfasi() {
           </Link>
         </section>
       )}
-
-      <div className="mt-8 grid gap-5 md:grid-cols-3">
-        <div className={`kart border-none ${u.aktif || adminMi(oturum) ? "bg-nane" : "bg-limon"}`}>
-          <p className="text-sm font-bold">Üyelik</p>
-          {adminMi(oturum) ? (
-            <p className="mt-2 text-2xl font-bold text-nane-koyu">Yönetici</p>
-          ) : u.aktif ? (
-            <>
-              <p className="mt-2 text-2xl font-bold text-nane-koyu">{u.paketAd ?? "Aktif"}</p>
-              <p className="text-sm text-nane-koyu">{new Date(u.bitis!).toLocaleDateString("tr-TR")} tarihine kadar · {kalanGun} gün kaldı</p>
-              <Link href="/uyelik" className="mt-3 inline-block text-sm font-bold text-nane-koyu underline">Süreyi uzat</Link>
-            </>
-          ) : (
-            <>
-              <p className="mt-2 text-2xl font-bold text-limon-koyu">Aktif değil</p>
-              <Link href="/uyelik" className="btn-ana mt-3 py-2 text-sm">Üyelik al</Link>
-            </>
-          )}
-          {u.ingilizceBitis && (
-            <p className="mt-3 border-t border-black/5 pt-3 text-sm"><b>İngilizce Hazırlık</b> · {new Date(u.ingilizceBitis).toLocaleDateString("tr-TR")} tarihine kadar. İçerikler hazırlanıyor.</p>
-          )}
-        </div>
-        <div className="kart">
-          <p className="text-sm font-bold text-slate-500">Çözülen sınav</p>
-          <p className="mt-2 text-4xl font-bold">{biten.length}</p>
-        </div>
-        <div className="kart">
-          <p className="text-sm font-bold text-slate-500">Ortalama puan</p>
-          <p className="mt-2 text-4xl font-bold">{ortalama ?? "—"}</p>
-        </div>
-      </div>
 
       {analiz && (
         <section className="mt-10">

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import Yol from "@/components/Yol";
 import { kanallar, KAMPUS_TURLERI, SINAV_ADLARI, SORU_TIPLERI } from "@/lib/kampus";
-import { girisGerekli } from "@/lib/uyelik";
+import { uyelikGerekli } from "@/lib/uyelik";
 import PaylasimFormu from "./PaylasimFormu";
 
 export const metadata: Metadata = { title: "Paylaş · Kampüs · e-üni" };
@@ -24,7 +24,7 @@ function donemler(): string[] {
 }
 
 export default async function YeniPaylasim({ searchParams }: { searchParams: Promise<{ ders?: string; tur?: string }> }) {
-  const o = await girisGerekli("/kampus/yeni");
+  const o = await uyelikGerekli("/kampus/yeni");
   if (!o.profil) redirect("/giris?hata=profil");
   const q = await searchParams;
   const liste = await kanallar(o.profil);

@@ -1,12 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import SoruMetni from "@/components/SoruMetni";
 
 export type AraSoru = { metin: string; siklar: string[]; dogru: number; aciklama: string };
 type Adim = { tur: "sayfa"; no: number } | { tur: "soru"; no: number };
 
-const GORUNUM = "not-gorunum";
 const SORU_ARALIGI = 3; // her 3 sayfada bir "Anladın mı?" sorusu
 
 function oku(anahtar: string): string | null {
@@ -18,16 +18,17 @@ function yaz(anahtar: string, deger: string) {
 
 /**
  * Ders notunu kitap gibi sayfa sayfa gösterir: kaydırma / ok tuşlarıyla geçiş, ilerleme çubuğu,
- * kalınan sayfayı hatırlama ve sayfalar arasında kısa "Anladın mı?" soruları. İsteyen öğrenci
- * tek dokunuşla notun tamamını tek sayfada görür.
+ * kalınan sayfayı hatırlama ve sayfalar arasında kısa "Anladın mı?" soruları. Son sayfada
+ * ileri düğmesi bir sonraki haftaya geçer.
  */
-export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorular, son }: {
+export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorular, son, sonrakiHafta }: {
   anahtar: string;
   sayfalar: ReactNode[];
   basliklar: string[];
   idler: string[][];
   sorular: AraSoru[];
   son: ReactNode;
+  sonrakiHafta?: { href: string; baslik: string };
 }) {
   // Sayfa ve soru adımları sırayla dizilir
   const adimlar: Adim[] = [];
@@ -38,7 +39,6 @@ export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorula
   });
   const toplam = adimlar.length;
 
-  const [tumu, setTumu] = useState(false);
   const [adim, setAdim] = useState(0);
   const [hazir, setHazir] = useState(false);
   const kutu = useRef<HTMLDivElement>(null);
@@ -46,7 +46,6 @@ export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorula
 
   // Kayıtlı görünüm ve kalınan yer (ya da adresteki #başlık)
   useEffect(() => {
-    setTumu(oku(GORUNUM) === "tumu");
     const hedef = window.location.hash.slice(1);
     const sayfa = hedef ? idler.findIndex((l) => l.includes(decodeURIComponent(hedef))) : -1;
     const kayitli = Number(oku(konumAnahtari));
@@ -65,7 +64,6 @@ export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorula
 
   // Yan menüdeki "Bu notta" bağlantıları ilgili sayfayı açar
   useEffect(() => {
-    if (tumu) return;
     const degisti = () => {
       const hedef = decodeURIComponent(window.location.hash.slice(1));
       const sayfa = idler.findIndex((l) => l.includes(hedef));
@@ -74,11 +72,10 @@ export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorula
     window.addEventListener("hashchange", degisti);
     return () => window.removeEventListener("hashchange", degisti);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [tumu, git]);
+  }, [git]);
 
   // Klavye: sağ/sol ok
   useEffect(() => {
-    if (tumu) return;
     const tus = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement;
       if (el.closest("input, textarea, select, [contenteditable=true]") || e.altKey || e.ctrlKey || e.metaKey) return;
@@ -87,7 +84,7 @@ export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorula
     };
     window.addEventListener("keydown", tus);
     return () => window.removeEventListener("keydown", tus);
-  }, [tumu, adim, git]);
+  }, [adim, git]);
 
   // Dokunmatik kaydırma
   const bas = useRef<{ x: number; y: number } | null>(null);
@@ -102,24 +99,11 @@ export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorula
     if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) git(adim + (dx < 0 ? 1 : -1));
   };
 
-  const gorunumDegistir = (yeni: boolean) => { setTumu(yeni); yaz(GORUNUM, yeni ? "tumu" : "sayfa"); };
-
-  const gecis = (
-    <div className="flex items-center justify-between gap-3 text-sm">
-      <p className="font-semibold text-slate-600">{tumu ? `${sayfalar.length} bölüm` : `Sayfa ${Math.min(adim + 1, toplam)} / ${toplam}`}</p>
-      <button type="button" onClick={() => gorunumDegistir(!tumu)} className="rounded-full px-3 py-1.5 font-semibold text-mavi-700 hover:bg-mavi-50">
-        {tumu ? "Sayfa sayfa oku" : "Tümünü tek sayfada göster"}
-      </button>
-    </div>
-  );
-
-  if (tumu) return (<div>{gecis}<div className="mt-6">{sayfalar}</div>{son}</div>);
-
   const a = adimlar[adim] ?? adimlar[0];
   const sonSayfa = adim === toplam - 1;
   return (
     <div ref={kutu} className="scroll-mt-24" onTouchStart={dokunBasla} onTouchEnd={dokunBit}>
-      {gecis}
+      <p className="text-sm font-semibold text-slate-600">Sayfa {Math.min(adim + 1, toplam)} / {toplam}</p>
       <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-mavi-50" role="progressbar" aria-label="Okuma ilerlemesi" aria-valuemin={1} aria-valuemax={toplam} aria-valuenow={adim + 1}>
         <div className="h-full rounded-full bg-mavi-600 transition-[width] duration-300" style={{ width: `${((adim + 1) / toplam) * 100}%` }} />
       </div>
@@ -134,10 +118,14 @@ export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorula
         <button type="button" onClick={() => git(adim - 1)} disabled={adim === 0} className="btn-cerceve min-w-0 text-sm disabled:invisible">
           ← Önceki
         </button>
-        {!sonSayfa && (
+        {!sonSayfa ? (
           <button type="button" onClick={() => git(adim + 1)} className="btn-ana min-w-0 text-sm">
             <span className="truncate">Sonraki{adimlar[adim + 1]?.tur === "sayfa" ? `: ${basliklar[adimlar[adim + 1].no]}` : ": kısa soru"}</span> →
           </button>
+        ) : sonrakiHafta && (
+          <Link href={sonrakiHafta.href} className="btn-cerceve min-w-0 text-sm">
+            <span className="truncate">Sonraki hafta: {sonrakiHafta.baslik}</span> →
+          </Link>
         )}
       </nav>
       <p className="mt-3 hidden text-center text-xs text-slate-500 sm:block">İpucu: klavyedeki ← → oklarıyla da geçebilirsin.</p>

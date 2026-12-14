@@ -60,7 +60,7 @@ const OZELLIKLER: Ozellik[] = [
     baslik: "Okulunun ders planı, hafta hafta",
     metin: "Üniversiteni ve bölümünü seçtiğinde dersler sınıfına ve dönemine göre önüne gelir. Her hafta, hocanın işlediği sırayla konu anlatımı ve çözümlü örneklerle hazır.",
     maddeler: ["Sınıf ve döneme göre bölümünün bütün dersleri", "Haftalık konu anlatımı, öğrenme hedefleri ve örnek çözümler", "Eksik ders ya da video için tek tıkla istek"],
-    link: { href: "/rehber", yazi: "Dersleri keşfet" },
+    link: { href: "/uyelik", yazi: "Paketleri gör" },
     gorsel: (
       <div className="text-sm">
         <div className="flex items-center justify-between">
@@ -84,7 +84,7 @@ const OZELLIKLER: Ozellik[] = [
     baslik: "Test çöz, puanını anında gör",
     metin: "Haftaları, zorluğu ve süreyi sen seç. Örnek vize ve finaller gerçek sınav gibi süreli; bitirdiğinde her sorunun çözümünü ve hangi haftada zorlandığını görürsün.",
     maddeler: ["Hafta hafta testler: kolay, orta, zor ya da karışık", "Süreli örnek vize ve final denemeleri", "Her soru için adım adım çözüm açıklaması"],
-    link: { href: "/rehber", yazi: "Örnek soruları gör" },
+    link: { href: "/uyelik", yazi: "Paketleri gör" },
     gorsel: (
       <div className="rounded-xl border border-mavi-100 bg-yuzey p-4 text-sm">
         <div className="flex items-center justify-between text-xs font-semibold"><span className="text-slate-500">Sonuç · Matematik I vize provası</span><span className="text-sm tabular-nums text-mavi-900">%80</span></div>
@@ -137,7 +137,7 @@ const DIGER: { ikon: IkonAdi; baslik: string; metin: string }[] = [
 ];
 
 const SSS: [string, string][] = [
-  ["Ücretsiz hesapla neler yapabilirim?", `Kayıt ücretsizdir. Bölümündeki her dersin ${UCRETSIZ_HAFTA}. haftasının konu anlatımını okuyabilir, o haftadan günde birkaç test çözebilir ve Kampüs'ü kullanabilirsin. Kart bilgisi istenmez.`],
+  ["Ücretsiz hesapla neler yapabilirim?", `Kayıt ücretsizdir. Bölümündeki her dersin ${UCRETSIZ_HAFTA}. haftasının konu anlatımını okuyabilir, o haftadan günde birkaç test çözebilirsin. Kart bilgisi istenmez.`],
   ["Dönemlik ve yıllık paket farkı nedir?", "Dönemlik paket, dönem başında seçtiğin 8 dersi tüm haftalarıyla açar; seçim dönem boyunca değişmez. Yıllık paket bölümünün tüm derslerini açar ve dönem başına daha ucuzdur. Yaz aylarında (Haziran-Ağustos) 4 derslik Yaz Okulu paketi de satılır."],
   ["Premium üyelik neleri açar?", "Açılan derslerin tüm haftalarının konu anlatımı ve testleri, sınırsız sınav, örnek vize ve final, yanlış defteri, sınav takvimi ve günlük plan, kişisel asistan ve kendi notlarından özet/örnek vize hazırlama."],
   ["Benim okulumun dersleri var mı?", "Kayıtta üniversiteni ve bölümünü seçersin; dersler bölümüne göre gelir. İçeriği henüz hazır olmayan bir ders için istek bırakabilirsin, hazır olunca haber veririz."],
@@ -187,7 +187,7 @@ export default async function AnaSayfa() {
             </p>
             <div className="giris-animasyonu-3 mt-8 flex flex-col gap-3 sm:flex-row">
               <Link href={basla} className="btn-ana px-7 py-3 text-base">{anaCta} <span aria-hidden>→</span></Link>
-              <Link href="/rehber" className="btn-cerceve px-7 py-3 text-base">Dersleri keşfet</Link>
+              <Link href="/uyelik" className="btn-cerceve px-7 py-3 text-base">Paketleri gör</Link>
             </div>
             {!girisli && <p className="giris-animasyonu-3 mt-3 text-sm text-slate-500">Kart bilgisi gerekmez · Her dersin {UCRETSIZ_HAFTA}. haftası ücretsiz</p>}
             <dl className="giris-animasyonu-3 mt-10 flex flex-wrap gap-x-8 gap-y-4">
@@ -314,7 +314,7 @@ export default async function AnaSayfa() {
             <p className="mx-auto mt-3 max-w-xl text-slate-600">Bölümünü seç, ilk haftanın konu anlatımını oku ve ilk testini çöz. Birkaç dakikanı alır.</p>
             <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
               <Link href={basla} className="btn-ana px-7 py-3 text-base">{anaCta} <span aria-hidden>→</span></Link>
-              <Link href="/rehber" className="btn-cerceve px-7 py-3 text-base">Dersleri keşfet</Link>
+              <Link href="/uyelik" className="btn-cerceve px-7 py-3 text-base">Paketleri gör</Link>
             </div>
           </div>
         </section>

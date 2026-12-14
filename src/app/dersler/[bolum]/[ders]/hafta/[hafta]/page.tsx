@@ -94,6 +94,7 @@ export default async function DersNotu({ params }: P) {
               idler={sayfalar.map((sf) => sf.idler)}
               sorular={araSorular}
               son={okumaSonu}
+              sonrakiHafta={sonraki && { href: haftaHref(sonraki.hafta), baslik: `${sonraki.hafta}. ${sonraki.baslik}` }}
             />
           ) : (
             <>
@@ -107,7 +108,7 @@ export default async function DersNotu({ params }: P) {
             </>
           )}
 
-          <nav className="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Haftalar arası geçiş">
+          {!hafta.not && <nav className="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Haftalar arası geçiş">
             {onceki ? (
               <Link href={haftaHref(onceki.hafta)} className="rounded-2xl border border-mavi-100 p-4 transition hover:border-mavi-300 hover:bg-mavi-50">
                 <span className="text-xs font-bold text-slate-500">← Önceki hafta</span>
@@ -120,7 +121,7 @@ export default async function DersNotu({ params }: P) {
                 <span className="mt-0.5 block font-bold">{sonraki.hafta}. {sonraki.baslik}</span>
               </Link>
             )}
-          </nav>
+          </nav>}
         </article>
 
         <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">

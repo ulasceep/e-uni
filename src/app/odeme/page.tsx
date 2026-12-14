@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { bolumGetir } from "@/lib/depo";
 import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
-import { paketGetir, satista } from "@/lib/paketler";
+import { paketGetir, satista, TUR_ADI } from "@/lib/paketler";
 import { kimlikVarMi } from "@/lib/kimlik";
 import { paytrHazirMi } from "@/lib/paytr";
 import { girisGerekli, tlYaz } from "@/lib/uyelik";
@@ -20,10 +20,10 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
   const oturum = await girisGerekli(`/odeme?plan=${p.id}`);
   if (!oturum.profil) redirect("/giris?hata=profil");
   const bolum = await bolumGetir(oturum.profil.bolumId);
-  // İngilizce Hazırlık bölümden bağımsız satılır (bölüm satış ayarı uygulanmaz)
-  const ingilizce = p.tur === "ingilizce";
-  const satisAcik = ingilizce || oturum.profil.rol === "admin" || (bolum ? (await satisAcikMi(bolum.id)).acik : false);
-  const mevcutBitis = ingilizce ? oturum.uyelik.ingilizceBitis : oturum.uyelik.aktif ? oturum.uyelik.bitis : null;
+  // İngilizce/ALES/KPSS bölümden bağımsız satılır (bölüm satış ayarı uygulanmaz)
+  const ekTur = p.tur === "bolum" ? null : p.tur;
+  const satisAcik = Boolean(ekTur) || oturum.profil.rol === "admin" || (bolum ? (await satisAcikMi(bolum.id)).acik : false);
+  const mevcutBitis = ekTur ? (oturum.uyelik.ekBitis[ekTur] ?? null) : oturum.uyelik.aktif ? oturum.uyelik.bitis : null;
 
   return (
     <div className="kapsayici max-w-4xl py-12">
@@ -36,14 +36,14 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
             <Ikon ad="arac" boyut={32} className="mx-auto text-mavi-600" />
             <p className="mt-2 text-lg font-bold">Bölümün için satış henüz açılmadı</p>
             <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">{SATIS_KAPALI_MESAJI}</p>
-            <Link href="/kampus" className="btn-ana mt-4">Kampüs&apos;e git</Link>
+            <Link href="/dersler" className="btn-ana mt-4">Derslerime git</Link>
           </div>
         )}
         <aside className="kart h-fit">
           <p className="font-bold">Sipariş özeti</p>
           <dl className="mt-3 space-y-1.5 text-sm">
             <div className="flex justify-between gap-2"><dt className="text-slate-500">Paket</dt><dd className="text-right font-semibold">{p.ad}</dd></div>
-            <div className="flex justify-between gap-2"><dt className="text-slate-500">{ingilizce ? "Kapsam" : "Bölüm"}</dt><dd className="text-right font-semibold">{ingilizce ? "İngilizce hazırlık" : bolum?.ad}</dd></div>
+            {!ekTur && <div className="flex justify-between gap-2"><dt className="text-slate-500">Bölüm</dt><dd className="text-right font-semibold">{bolum?.ad}</dd></div>}
             <div className="flex justify-between gap-2"><dt className="text-slate-500">Süre</dt><dd className="font-semibold">{p.gun} gün</dd></div>
           </dl>
           <div className="mt-4 flex items-end justify-between border-t border-mavi-100 pt-4">
@@ -51,7 +51,7 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
           </div>
           <p className="mt-1 text-xs text-slate-500">KDV dahil</p>
           {mevcutBitis && (
-            <p className="mt-3 rounded-2xl bg-nane px-3 py-2 text-xs text-nane-koyu">Mevcut {ingilizce ? "İngilizce Hazırlık " : ""}üyeliğin {new Date(mevcutBitis).toLocaleDateString("tr-TR")} tarihinde bitiyor; bu paket onun ardına eklenecek.</p>
+            <p className="mt-3 rounded-2xl bg-nane px-3 py-2 text-xs text-nane-koyu">Mevcut {ekTur ? `${TUR_ADI[ekTur]} ` : ""}üyeliğin {new Date(mevcutBitis).toLocaleDateString("tr-TR")} tarihinde bitiyor; bu paket onun ardına eklenecek.</p>
           )}
         </aside>
       </div>

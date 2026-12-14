@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import { bolumGetir, dersGetir, mufredatGetir } from "@/lib/depo";
-import { adminMi, bolumErisimi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
+import { bolumErisimi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import { dersErisimi, paketDersleriKilitli } from "@/lib/dersErisimi";
 import Link from "next/link";
 import HaftaSecici from "./HaftaSecici";
@@ -51,11 +51,6 @@ export default async function DersSayfasi({ params, searchParams }: P) {
           <p className="text-sm font-semibold text-mavi-600">{ders.sinif}. Sınıf · {ders.donem}</p>
           <h1 className="baslik text-3xl sm:text-4xl">{ders.ad}</h1>
         </div>
-        {mufredat && adminMi(oturum) && (
-          <p className="text-xs text-slate-600">
-            {mufredat.kaynak === "ai" ? "AI ile oluşturuldu" : mufredat.kaynak === "editor" ? "Editör tarafından hazırlandı" : "Örnek müfredat"} · {new Date(mufredat.olusturulma).toLocaleDateString("tr-TR")}
-          </p>
-        )}
       </div>
 
       {paketDisi && (
