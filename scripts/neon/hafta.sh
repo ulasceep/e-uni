@@ -8,13 +8,9 @@ BK=$(cd "$1" && pwd); BOLUM=$(cat $BK/ad.txt); shift
 mkdir -p $N/is $N/log
 AGY="$HOME/.local/bin/agy --model gemini-4-neon-high --sandbox --print-timeout 2400s"
 AGYD="$HOME/.local/bin/agy --model claude-opus-5-5-high --sandbox --print-timeout 2400s"
-# Yazar seçimi: Neon'un 5 saatlik kotası varsa Neon yazar + Opus denetler; yoksa Opus yazar + Sonnet denetler
-GK=$($HOME/.local/bin/agy usage 2>/dev/null | awk -F'\t' '/^Gemini Models/ && /Five Hour/{gsub("%","",$3); print $3}')
-if [ "${GK:-0}" -lt 10 ]; then
-  AGY="$HOME/.local/bin/agy --model claude-opus-5-5-high --sandbox --print-timeout 2400s"
-  AGYD="$HOME/.local/bin/agy --model claude-sonnet-5-5-high --sandbox --print-timeout 2400s"
-  YAZAR="Opus (denetim Sonnet)"
-else YAZAR="Neon (denetim Opus)"; fi
+# Model seçimi: Neon yazar, Opus denetler. Gereken kota yoksa çık (kod 3 → kuyruk durur, kota yenilenince devam)
+kota(){ $HOME/.local/bin/agy usage 2>/dev/null | awk -F'\t' -v m="$1" '$0 ~ "^"m && /Five Hour/{gsub("%","",$3); print $3}'; }
+GK=$(kota Gemini); CK=$(kota Claude)
 # Neon dosya yazmaz; çıktıyı ===DOSYA: ad=== işaretleriyle verir, ayir.py dosyalara böler
 AYIR="python3 $S/ayir.py"
 J=$(realpath "$1"); NN=$(printf %02d $((10#$2)))
@@ -24,7 +20,13 @@ AD=$(python3 -c "import json;print(json.load(open('$J'))['ad'])")
 KONU=$(python3 -c "import json;print(json.load(open('$J'))['haftalar'][$((10#$NN))-1])")
 D=$N/is/$SLUG-$NN; L=$N/log/$SLUG-$NN.log
 log(){ echo "[$(date +%H:%M:%S)] $*" >> $L; }
-rm -rf $D; mkdir -p $D; : > $L
+# Önceki denemeden yazılmış (denetlenmemiş) taslak varsa yeniden yazdırma, yalnızca denetle
+[ -f $D/TASLAK ] || rm -rf $D; mkdir -p $D; : > $L
+[ -f $D/TASLAK ] || [ "${GK:-0}" -ge 10 ] || { log "Neon kotası dolu, bekleniyor"; exit 3; }
+YAZAR="Neon (denetim Opus)"
+# Taslağı Opus yazdıysa denetçi Neon olur (kimse kendi yazdığını denetlemez)
+if [ -f $D/YAZAN-OPUS ]; then AGYD="$AGY"; YAZAR="Opus taslağı (denetim Neon)"; KK=$GK; else KK=$CK; fi
+[ "${KK:-0}" -ge 10 ] || { log "denetçi modelin kotası dolu, bekleniyor"; exit 3; }
 cp $BK/YAZIM.md $D/; cp $R/icerik/README.md $D/BICIM.md; cp $J $D/DERS.json
 log "başladı: $AD $NN ($KONU) — yazar: $YAZAR"
 
@@ -70,11 +72,14 @@ $(cat $D/BICIM.md)
 $(cat $D/MUFREDAT-HAFTA.json)
 === ONCEKI-SORULAR.txt ===
 $(cat $D/ONCEKI-SORULAR.txt)"
+if [ ! -f $D/TASLAK ]; then
 (cd $D && $AGY -p "$GOREVYAZ
 $EK
 $MALZEME" > $D/yaz.txt 2>&1); log "yazım bitti (çıkış $?)"
 $AYIR $D/yaz.txt $D >> $L 2>&1
 [ -s $D/not-$NN.md ] && [ -s $D/hafta-$NN.md ] || { log "HATA: dosyalar yazılmadı"; tail -5 $D/yaz.txt >> $L; exit 1; }
+touch $D/TASLAK
+else log "kayıtlı taslak kullanılıyor (yeniden yazılmadı)"; fi
 
 DENETLE="Sen bağımsız ve titiz bir $BOLUM eğitimi denetçisisin. Aşağıdaki not-$NN.md ve hafta-$NN.md dosyalarını YAZIM.md'ye göre satır satır denetle ve bulduğun her sorunu düzelt: (1) tıbbi/bilimsel yanlış ya da güncel olmayan bilgi, (2) çoktan seçmelide birden fazla savunulabilir şık ya da yanlış işaretlenmiş doğru cevap, (3) açıklama (>) ile cevabın çelişmesi, (4) notta işlenmeyen bilginin sorulması, (5) sayısal sonuçlar (adım adım yeniden hesapla), (6) anlaşılırlık: uzun ve karmaşık cümleleri sadeleştir, açıklanmamış terimi açıkla, (7) uydurma istatistik, kaynak, madde numarası. Doğru şıkların harf dağılımı dengeli değilse şık sırasını değiştir. Biçimi bozma. Dosyaların DÜZELTİLMİŞ TAMAMINI ver (kısaltma yapma), ardından ===RAPOR=== satırından sonra yaptığın düzeltmeleri kısaca listele."
 (cd $D && $AGYD -p "$DENETLE
@@ -88,7 +93,9 @@ $(cat $D/BICIM.md)
 $(cat $D/not-$NN.md)
 === hafta-$NN.md ===
 $(cat $D/hafta-$NN.md)" > $D/denetim.txt 2>&1); log "denetim bitti (çıkış $?)"
-$AYIR $D/denetim.txt $D >> $L 2>&1
+DA=$($AYIR $D/denetim.txt $D 2>&1); echo "$DA" >> $L
+# Denetimden geçmeyen hafta asla yüklenmez
+echo "$DA" | grep -q "not-$NN.md" && echo "$DA" | grep -q "hafta-$NN.md" || { log "HATA: denetim yapılamadı, taslak saklandı"; tail -3 $D/denetim.txt >> $L; exit 1; }
 
 
 # Biçim denetimi ve yükleme (sırayla)

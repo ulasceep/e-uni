@@ -7,7 +7,8 @@ S=$(cd "$(dirname "$0")" && pwd); R=$(cd "$S/../.." && pwd); N=$R/.neon
 K=$(python3 -c "import json;print(json.load(open('$2'))['klasor'])"); NN=$(printf %02d $3)
 [ -e $R/$K/hafta-$NN.md ] && exit 0
 mkdir $N/is/.al-$(basename $K)-$NN 2>/dev/null || exit 0     # aynı haftayı iki işçi almasın
-bash $S/hafta.sh "$1" "$2" "$3" >/dev/null 2>&1
+bash $S/hafta.sh "$1" "$2" "$3" >/dev/null 2>&1; KOD=$?
+[ $KOD -eq 3 ] && touch $N/DUR      # kota dolu: kuyruğu durdur
 rmdir $N/is/.al-$(basename $K)-$NN
 # kota bitti mi? Claude kotası da bittiyse kuyruğu durdur
 if grep -q RESOURCE_EXHAUSTED $N/log/$(basename $K)-$NN.log; then

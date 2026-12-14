@@ -8,7 +8,9 @@ Ders notlarını ve soruları yapay zekâya yazdırıp denetletir, biçim kontro
 3. `npm run icerik:kontrol` + klasik ≥ 20 kontrolü. Hata varsa denetçi düzeltir (en fazla 3 deneme).
 4. Geçerse commit + push. 14. hafta tamamlanınca ders.json'daki `kismi` kaldırılır.
 
-Yazar seçimi otomatik: Neon'un 5 saatlik kotası varsa **Neon yazar, Opus denetler**; bittiyse **Opus yazar, Sonnet denetler**.
+Modeller: **Neon yazar, Opus denetler.** Denetimden geçmeyen hafta asla yüklenmez; yazılmış ama denetlenememiş taslak
+saklanır ve bir sonraki turda yeniden yazdırılmadan yalnızca denetlenir. Gereken modelin kotası dolunca kuyruk durur
+(çıkış kodu 3); aynı komutla yeniden başlatılır.
 Yeni bir dersin ilk haftasında önce 14 haftalık müfredat (ders.json) yazılır.
 
 ## Gerekenler
