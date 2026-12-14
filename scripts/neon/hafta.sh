@@ -9,13 +9,14 @@ mkdir -p $N/is $N/log $N/durum
 source $S/model.sh
 
 # Görev başına model adayları (soldaki önce denenir; kota yoksa sıradakine geçilir)
-YAZARLAR=${YAZARLAR_ZORLA:-"A:gemini-4-neon-high C:opus"}   # Claude ekibi: YAZARLAR_ZORLA="C:opus"
+YAZARLAR=${YAZARLAR_ZORLA:-"A:gemini-4-neon-high C:sonnet"}   # Claude ekibi: YAZARLAR_ZORLA="C:sonnet"
 MUFREDATCI="A:gemini-4-neon-medium C:sonnet"
 DUZELTICI="B:claude-sonnet-5-5-low A:gemini-4-neon-low C:sonnet"
-denetciler(){  # yazarla aynı model kendi yazdığını denetlemez
+denetciler(){  # yazarla aynı model kendi yazdığını denetlemez; denetim yama olduğu için Opus ucuzdur
   case $1 in
-    A:*) echo "B:claude-opus-5-5-high C:opus C:sonnet" ;;
-    *)   echo "A:gemini-4-neon-high B:claude-sonnet-5-5-high C:sonnet" ;;
+    A:*)                 echo "B:claude-opus-5-5-high C:opus C:sonnet" ;;
+    *sonnet*)            echo "B:claude-opus-5-5-high C:opus A:gemini-4-neon-high" ;;
+    *)                   echo "A:gemini-4-neon-high B:claude-sonnet-5-5-high C:sonnet" ;;
   esac
 }
 

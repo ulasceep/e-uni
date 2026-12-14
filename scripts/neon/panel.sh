@@ -10,6 +10,12 @@ k={}
 for l in open(f"{N}/kota.txt"):
     p=l.rstrip('\n').split('\t')
     if len(p)>=3: k[('A' if p[0].startswith('Gemini') else 'B')+('5s' if 'Five' in p[1] else 'hafta')]={"kalan":int(p[2].rstrip('%') or 0),"yenilenme":p[3] if len(p)>3 else ""}
+import datetime
+try:
+    cj=json.load(open(f"{N}/kota/C.json"))
+    for key,w in (("C5s","five_hour"),("Chafta","seven_day")):
+        x=cj.get(w,{}); k[key]={"kalan":round(100-100*x.get("utilization",0)),"yenilenme":datetime.datetime.utcfromtimestamp(x.get("resetsAt",0)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+except Exception: pass
 havuz={}
 for h in "ABC":
     f=f"{N}/kota/{h}"; kap=os.path.exists(f) and now<int(open(f).read().strip() or 0)
