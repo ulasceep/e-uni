@@ -1,0 +1,263 @@
+{
+  "dersler": [
+    "hemsirelik-hemsirelik-esaslari"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "İnsan ve Temel İnsan Gereksinimleri, Sağlık Kavramı, Hastalık Kavramı, Hemşirelik ve Bakım Kavramı",
+      "altKonular": [
+        "İnsan kavramı, bütüncül yaklaşım ve insanın boyutları (fizyolojik, psikolojik, sosyokültürel, gelişimsel, spiritüel)",
+        "Maslow'un Temel İnsan Gereksinimleri Hiyerarşisi ve hemşirelik bakımındaki öncelik belirleme ilkeleri",
+        "Sağlık kavramı, Dünya Sağlık Örgütü tanımı, sağlığı etkileyen faktörler ve sağlığı geliştirme modelleri",
+        "Hastalık kavramı, akut ve kronik hastalıklar, hastalık davranışları ve hastalığın birey ile aile üzerindeki etkileri",
+        "Hemşirelik mesleğinin tanımı, tarihçesi, felsefesi, etik ilkeleri ve çağdaş hemşirelik rolleri",
+        "Bakım kavramı, bakım kuramları ve sağlık ekibi içinde hemşirenin bağımsız, yarı bağımlı ve bağımlı işlevleri"
+      ],
+      "ogrenmeHedefleri": [
+        "İnsan, sağlık, hastalık, hemşirelik ve bakım kavramlarına ilişkin temel kuram ve ilkeleri açıklar.",
+        "Maslow'un temel insan gereksinimleri hiyerarşisini kullanarak bireyin bakım önceliklerini sıralar.",
+        "Sağlığı etkileyen faktörler ile akut ve kronik hastalık süreçlerinin birey ve aile üzerindeki etkilerini değerlendirir.",
+        "Sağlık ekibinin bir üyesi olarak sağlıklı ve hasta bireyin bakımında hemşirenin rollerini ve mesleki sorumluluklarını açıklar."
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Enfeksiyon Kontrolü ve Hemşirenin Rolü",
+      "altKonular": [
+        "Enfeksiyon zinciri (etken, kaynak, çıkış kapısı, bulaşma yolları, giriş kapısı, duyarlı konak) ve zincirin kırılması",
+        "Sağlık hizmeti ilişkili enfeksiyonlar (SHİE), risk faktörleri ve vücudun doğal savunma mekanizmaları",
+        "Tıbbi asepsi ve cerrahi asepsi ilkeleri, el hijyeni (DSÖ 5 endikasyon) ve kişisel koruyucu ekipman kullanımı",
+        "Sterilizasyon, dezenfeksiyon, dekontaminasyon yöntemleri ve tıbbi atık yönetimi",
+        "Standart önlemler ve bulaşma yoluna yönelik izolasyon önlemleri (temas, damlacık, solunum)",
+        "Enfeksiyon kontrolünde sürveyans, çalışan güvenliği (kesici-delici alet yaralanmalarından korunma) ve hemşirenin rolleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Enfeksiyon zincirini ve sağlık hizmeti ilişkili enfeksiyonların oluşum mekanizmalarını açıklar.",
+        "Tıbbi ve cerrahi asepsi ilkeleri doğrultusunda el hijyeni, steril eldiven giyme ve kişisel koruyucu ekipman kullanımını uygular.",
+        "Standart önlemler ile temas, damlacık ve solunum izolasyon önlemlerine göre hemşirelik bakımını planlar.",
+        "Enfeksiyon kontrolü, tıbbi atık yönetimi ve çalışan güvenliğinde hemşirenin rol ve sorumluluklarını açıklar."
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Yaşam Bulguları",
+      "altKonular": [
+        "Yaşam bulgularının tanımı, ölçüm endikasyonları ve ölçüm sonuçlarını etkileyen faktörler",
+        "Vücut sıcaklığı: termoregülasyon mekanizmaları, ölçüm bölgeleri, yöntemleri ve ateş ile hipotermi yönetimi",
+        "Nabız: fizyolojisi, nabız noktaları, hız, ritim, dolgunluk özellikleri ve apikal-radyal nabız değerlendirmesi",
+        "Solunum: ventilasyon mekanizması, solunum hızı, derinliği, ritmi ve anormal solunum tipleri",
+        "Kan basıncı: sistolik ve diyastolik basınç fizyolojisi, ölçüm teknikleri, hata kaynakları, hipertansiyon ve ortostatik hipotansiyon",
+        "Beşinci yaşam bulgusu olarak ağrı değerlendirmesi, oksijen satürasyonu (SpO2) ölçümü ve yaşam bulgularının kaydedilmesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Vücut sıcaklığı, nabız, solunum, kan basıncı, oksijen satürasyonu ve ağrı fizyolojisine ilişkin temel ilkeleri açıklar.",
+        "Yaşam bulgularını doğru teknik ve uygun araçlarla ölçerek normal ve anormal değerleri ayırt eder.",
+        "Yaşam bulgularındaki sapmalara yönelik uygun hemşirelik girişimlerini planlar ve uygular.",
+        "Yaşam bulgularını eksiksiz kaydederek sağlık ekibi ile etkili iletişim kurar."
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Hareket Gereksinimi",
+      "altKonular": [
+        "Hareket fizyolojisi, kas-iskelet ve sinir sisteminin hareket üzerindeki rolü ve hareketi etkileyen faktörler",
+        "Doğru vücut mekaniği ilkeleri, ergonomi ve hemşirenin kendini kas-iskelet yaralanmalarından koruması",
+        "Hareketsizliğin (immobilizasyonun) tüm vücut sistemleri üzerindeki fizyolojik ve psikososyal etkileri",
+        "Hasta pozisyonları (Fowler, supine, prone, lateral, Sims, Trendelenburg, litotomi) ve pozisyon değiştirme ilkeleri",
+        "Hasta taşıma, transfer teknikleri ve yardımcı yürüme araçlarının (baston, koltuk değneği, yürüteç) güvenli kullanımı",
+        "Aktif ve pasif eklem açıklığı (ROM) egzersizleri, antiembolik çorap uygulamaları ve hareketsiz hastada hemşirelik süreci"
+      ],
+      "ogrenmeHedefleri": [
+        "Hareket gereksinimi, vücut mekaniği ilkeleri ve hareketsizliğin vücut sistemleri üzerindeki etkilerini açıklar.",
+        "Doğru vücut mekaniği ilkelerini kullanarak hastaya güvenli pozisyon verme ve transfer işlemlerini uygular.",
+        "Hareketsizliğe bağlı komplikasyonları (basınç yaralanması, derin ven trombozu, kontraktür) önlemeye yönelik hemşirelik bakımını planlar.",
+        "Bireyin hareket düzeyine uygun aktif/pasif eklem açıklığı egzersizleri ve yardımcı araç kullanımına ilişkin bilgileri sentezler."
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Hijyen Gereksinimi",
+      "altKonular": [
+        "Hijyen kavramı, deri ve eklerinin yapısı, işlevleri ve bireysel hijyen alışkanlıklarını etkileyen faktörler",
+        "Deri bütünlüğünün değerlendirilmesi, basınç yaralanması risk değerlendirmesi (Braden ölçeği) ve önleme stratejileri",
+        "Vücut temizliği uygulamaları: tam ve kısmi yatak banyosu, sırt masajı, perine bakımı ve saç yıkama",
+        "Ağız, göz, kulak, burun, el, ayak ve tırnak bakımı ilkeleri ile özel hasta gruplarında (diyabetik, bilinçsiz) hijyen",
+        "Hasta yatağı yapımı (boş yatak, hasta içinde yatak, ameliyat yatağı) ve yatak takımlarının hijyenik yönetimi",
+        "Öz bakım eksikliği olan bireylerde mahremiyetin korunması ve hijyen gereksinimine yönelik hemşirelik süreci"
+      ],
+      "ogrenmeHedefleri": [
+        "Deri ve mukoz membranların yapısını, hijyen gereksinimini etkileyen faktörleri ve basınç yaralanması risklerini açıklar.",
+        "Bireyin mahremiyetini ve güvenliğini gözeterek yatak banyosu, ağız, perine, saç, el-ayak bakımı ve yatak yapımı uygulamalarını uygular.",
+        "Bilinçsiz, bağımlı veya diyabetik gibi özel gereksinimli hastalarda hijyen bakımına ilişkin bilgileri sentezler.",
+        "Öz bakım eksikliği yaşayan bireyler için hemşirelik süreci doğrultusunda bireyselleştirilmiş hijyen bakımı planlar."
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "İlaçlar ve Uygulama Yöntemleri",
+      "altKonular": [
+        "İlaçların adlandırılması, farmakokinetik (emilim, dağılım, metabolizma, atılım) ve farmakodinamik temel kavramlar",
+        "İlaç istem türleri, güvenli ilaç uygulamasında doğru ilkeleri (10 doğru kuralı), ilaç hatalarının önlenmesi ve yasal sorumluluklar",
+        "İlaç doz hesaplamaları, ölçüm sistemleri, ilaçların saklanması ve narkotik ilaç yönetimi",
+        "Oral, sublingual, bukkal ve enteral tüp yoluyla ilaç uygulama ilkeleri ve teknikleri",
+        "Topikal, oftalmik, otik, nazal, inhalasyon, rektal ve vajinal yoldan ilaç uygulamaları",
+        "Parenteral ilaç uygulamaları: ampul ve flakondan ilaç çekme, intradermal (ID), subkütan (SC), intramüsküler (IM) ve Z-tekniği enjeksiyonlar",
+        "İntravenöz (IV) ilaç uygulamaları (bolus, aralıklı infüzyon, sürekli infüzyon), komplikasyonlar ve anafilaksi yönetimi"
+      ],
+      "ogrenmeHedefleri": [
+        "İlaçların farmakokinetik ve farmakodinamik ilkeleri ile güvenli ilaç uygulamasında doğru kurallarını açıklar.",
+        "İlaç istemlerini doğru yorumlayarak ilaç doz ve infüzyon hızı hesaplamalarını hatasız yapar.",
+        "Enteral, topikal, mukozal ve parenteral (ID, SC, IM, IV) yollarla ilaç uygulama yöntemlerini asepsi ve güvenlik ilkelerine göre uygular.",
+        "İlaç uygulamalarına bağlı yan etkileri, alerjik reaksiyonları ve enjeksiyon komplikasyonlarını izleyerek uygun hemşirelik girişimlerini planlar.",
+        "İlaç hatalarının önlenmesinde ve hasta eğitiminde sağlık ekibinin üyesi olarak hemşirenin etik ve yasal sorumluluklarını açıklar."
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Sıvı Gereksinimi",
+      "altKonular": [
+        "Vücut sıvılarının dağılımı, sıvı-elektrolit dengesi mekanizmaları (osmoz, difüzyon, filtrasyon, aktif taşıma) ve asit-baz dengesine giriş",
+        "Sıvı hacmi eksiklikleri (dehidratasyon, hipovolemi), sıvı hacmi fazlalıkları (ödem, hipervolemi) ve temel elektrolit dengesizlikleri",
+        "Aldığı-çıkardığı sıvı takibi (AÇT), günlük kilo izlemi ve sıvı dengesinin klinik değerlendirmesi",
+        "İntravenöz (IV) sıvı tedavisi ilkeleri, kristaloid (izotonik, hipotonik, hipertonik) ve kolloid solüsyonlar",
+        "Periferik intravenöz kateterizasyon, damar yolu bakımı, infüzyon hızı hesaplama ve IV tedavi komplikasyonları (infiltrasyon, ekstravazasyon, flebit, hava embolisi)",
+        "Kan ve kan bileşenleri transfüzyonu ilkeleri, transfüzyon reaksiyonlarının izlemi ve sıvı gereksinimine yönelik hemşirelik süreci"
+      ],
+      "ogrenmeHedefleri": [
+        "Vücutta sıvı-elektrolit dengesinin düzenlenme mekanizmalarını ve sıvı dengesizliklerinin klinik belirtilerini açıklar.",
+        "Aldığı-çıkardığı sıvı takibini doğru biçimde yaparak bireyin hidrasyon durumunu değerlendirir.",
+        "İntravenöz solüsyon türleri, periferik damar yolu açma, infüzyon hızı ayarlama ve kan transfüzyonu ilkelerine ilişkin bilgileri sentezler.",
+        "İntravenöz sıvı tedavisi ve transfüzyon komplikasyonlarını önlemeye ve yönetmeye yönelik hemşirelik bakımını planlar ve uygular."
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Solunum ve Beslenme Gereksinimi",
+      "altKonular": [
+        "Solunum sistemi fizyolojisi (ventilasyon, perfüzyon, difüzyon), oksijenasyonu etkileyen faktörler ve hipoksi belirtileri",
+        "Solunum gereksinimini destekleyen hemşirelik girişimleri: derin solunum ve öksürme egzersizleri, spirometri, postüral drenaj ve aspirasyon",
+        "Oksijen tedavisi sistemleri (nazal kanül, basit, rezervuarlı ve Ventüri maske), nebülizatör uygulamaları ve oksijen güvenliği",
+        "Yapay hava yolları (orofaringeal/nazofaringeal airway, endotrakeal tüp, trakeostomi) ve temel bakım ilkeleri",
+        "Beslenme fizyolojisi, makro ve mikro besin ögeleri, yaşam dönemlerine göre beslenme ve beslenme durumunun değerlendirilmesi (BKİ, malnütrisyon taraması)",
+        "Oral beslenmeye yardımcı olma, disfaji ve aspirasyon önlemleri ile terapötik diyet türleri",
+        "Enteral beslenme (nazogastrik/nazoenterik tüp yerleştirme, PEG bakımı, beslenme yöntemleri) ve total parenteral nütrisyon (TPN) ilkeleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Oksijenasyon ve beslenme fizyolojisi ile bu gereksinimleri etkileyen faktörleri açıklar.",
+        "Solunum sıkıntısı ve hipoksi bulgularını değerlendirerek oksijen tedavisi, solunum egzersizleri ve hava yolu açıklığını sağlamaya yönelik uygulamaları planlar.",
+        "Bireyin beslenme durumunu değerlendirerek malnütrisyon ve aspirasyon riskine karşı uygun hemşirelik girişimlerini sentezler.",
+        "Nazogastrik tüp uygulaması, enteral beslenme ve parenteral beslenme sürecinde komplikasyonları önlemeye yönelik hemşirelik bakımını uygular.",
+        "Solunum ve beslenme gereksinimi bozulan bireylerin bakımında hemşirelik sürecini kullanır."
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Üriner ve Bağırsak Boşaltım Gereksinimi",
+      "altKonular": [
+        "Üriner sistem fizyolojisi, idrarın özellikleri, üriner boşaltımı etkileyen faktörler ve yaygın üriner sorunlar (inkontinans, retansiyon, üriner sistem enfeksiyonu)",
+        "Üriner boşaltımın desteklenmesi, sürgü ve ördek kullanımı, idrar örneği alma yöntemleri ve mesane eğitimi",
+        "Üriner kateterizasyon (geçici ve kalıcı Foley kateter), kateter bakımı, mesane irrigasyonu ve kateter ilişkili enfeksiyonların önlenmesi",
+        "Gastrointestinal boşaltım fizyolojisi, bağırsak boşaltımını etkileyen faktörler ve yaygın sorunlar (konstipasyon, diyare, fekal impaksiyon, inkontinans, flatulans)",
+        "Bağırsak boşaltımını kolaylaştıran uygulamalar: diyet ve sıvı düzenlemesi, rektal tüp, lavman çeşitleri ve uygulaması, gaita örneği alma",
+        "Üriner ve intestinal stomaların (kolostomi, ileostomi, ürostomi) bakımı ve boşaltım gereksiniminde hemşirelik süreci"
+      ],
+      "ogrenmeHedefleri": [
+        "Üriner ve bağırsak boşaltım fizyolojisi ile boşaltım sorunlarının nedenlerini ve belirtilerini açıklar.",
+        "İdrar ve gaita örneği alma, sürgü/ördek verme, üriner kateterizasyon ve lavman uygulamalarını asepsi ve mahremiyet ilkelerine uygun olarak planlar ve uygular.",
+        "Üriner retansiyon, inkontinans, konstipasyon, diyare ve stoma bakımına yönelik hemşirelik bilgilerini sentezler.",
+        "Boşaltım gereksiniminde değişim yaşayan bireylerin bakımında hemşirelik sürecini uygular."
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Perioperatif Hemşirelik Bakımı",
+      "altKonular": [
+        "Cerrahi sınıflandırmalar (acil, elektif, tanısal, tedavi edici, palyatif), cerrahi risk faktörleri ve perioperatif dönem kavramı",
+        "Preoperatif (ameliyat öncesi) değerlendirme: fiziksel ve psikososyal hazırlık, aydınlatılmış onam, açlık süresi, deri ve bağırsak hazırlığı",
+        "Preoperatif hasta eğitimi (derin solunum, öksürme, dönme ve bacak egzersizleri) ve ameliyathaneye güvenli transfer",
+        "İntraoperatif (ameliyat sırası) dönem: ameliyathane ortamı, cerrahi ekip üyeleri (steril ve steril olmayan hemşire rolleri), anestezi türleri ve hasta güvenliği",
+        "Postoperatif (ameliyat sonrası) bakım: ayılma ünitesi (PACU) ve klinik izlemi, yaşam bulguları, hava yolu, sıvı-elektrolit ve ağrı yönetimi",
+        "Postoperatif komplikasyonların (kanama, şok, atelektazi, DVT, yara yeri enfeksiyonu, paralitik ileus) önlenmesi, cerrahi yara ve dren bakımı ile taburculuk eğitimi"
+      ],
+      "ogrenmeHedefleri": [
+        "Preoperatif, intraoperatif ve postoperatif dönemlerdeki temel kavramları ve cerrahi ekip içinde hemşirenin rollerini açıklar.",
+        "Ameliyat öncesi fiziksel, psikolojik ve yasal hazırlık ile hasta eğitimini sistematik olarak planlar.",
+        "Ameliyat sonrası dönemde erken ve geç komplikasyonları önlemeye, yara ve dren bakımını sürdürmeye yönelik hemşirelik bilgilerini sentezler.",
+        "Cerrahi girişim geçiren bireyin kabulünden taburculuğuna kadar olan bakım sürecini hemşirelik süreci doğrultusunda uygular."
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Sıcak ve Soğuk Uygulamalar",
+      "altKonular": [
+        "Sıcak ve soğuk uygulamaların fizyolojik etkileri (vazodilatasyon, vazokonstriksiyon, metabolik hız, kapiller geçirgenlik, kas tonusu, ağrı iletimi) ve ribaund fenomeni",
+        "Sıcak ve soğuk uygulamaların endikasyonları, kontrendikasyonları ve riskli hasta grupları (yaşlılar, diyabetikler, duyu kaybı ve periferik damar hastalığı olanlar)",
+        "Kuru ve nemli sıcak uygulama yöntemleri: sıcak su torbası (termofor), ısıtma lambası, sıcak kompres, oturma banyosu ve ılık su banyoları",
+        "Kuru ve nemli soğuk uygulama yöntemleri: buz torbası, soğuk jel paketi, soğuk kompres ve ılık/soğuk sünger banyosu",
+        "Sıcak ve soğuk uygulamalarda sıcaklık sınırları, uygulama süresi, deri bütünlüğünün izlenmesi ve yanık ile doku hasarını önleme ilkeleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Sıcak ve soğuk uygulamaların vücut üzerindeki lokal ve sistemik fizyolojik etkileri ile ribaund fenomenini açıklar.",
+        "Sıcak ve soğuk uygulamaların endikasyonlarını, kontrendikasyonlarını ve doku hasarı açısından riskli bireyleri ayırt eder.",
+        "Kuru ve nemli sıcak-soğuk uygulama yöntemlerini doğru sıcaklık, süre ve güvenlik önlemlerine uyarak uygular.",
+        "Uygulama öncesi, sırası ve sonrasında bireyin deri bütünlüğünü ve yanıtını değerlendirerek bakım sürecini planlar."
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Uyku ve Dinlenme Gereksinimi",
+      "altKonular": [
+        "Uyku ve dinlenme kavramları, sirkadiyen ritim ve uyku fizyolojisi (NREM evreleri ve REM uykusu döngüsü)",
+        "Yaşam dönemlerine göre uyku gereksinimi ve uyku kalitesini etkileyen fizyolojik, psikolojik, çevresel ve farmakolojik faktörler",
+        "Yaygın uyku bozuklukları: insomni, uyku apnesi, narkolepsi, uyku yoksunluğu, parasomniler ve huzursuz bacak sendromu",
+        "Uyku örüntüsünün değerlendirilmesi (uyku öyküsü, uyku günlüğü, uyku ölçekleri) ve hastane ortamında uykunun bozulma nedenleri",
+        "Uyku hijyeni, farmakolojik olmayan uyku destekleyici girişimler (gevşeme teknikleri, çevre düzenlemesi, rutin oluşturma) ve uyku gereksiniminde hemşirelik süreci"
+      ],
+      "ogrenmeHedefleri": [
+        "Uyku döngüsünün fizyolojisini, sirkadiyen ritmi ve uyku gereksinimini etkileyen faktörleri açıklar.",
+        "Yaygın uyku bozukluklarını ve uyku yoksunluğunun bireyin fiziksel ve ruhsal sağlığı üzerindeki etkilerini ayırt eder.",
+        "Hastane ortamında uykuyu engelleyen faktörleri azaltmaya ve uyku hijyenini sağlamaya yönelik bakım uygulamalarını sentezler.",
+        "Uyku örüntüsünde rahatsızlık yaşayan bireyler için hemşirelik süreci doğrultusunda bireyselleştirilmiş bakım planlar."
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Birey ve Hastane Ortamı, Hasta Güvenliği",
+      "altKonular": [
+        "Bireyin sağlık bakım kurumuna kabulü, oryantasyonu, klinik içi transferi ve taburculuk planlaması süreci",
+        "Terapötik ve güvenli hastane ortamının fiziksel özellikleri (ısı, ışık, havalandırma, gürültü kontrolü, oda düzeni ve çağrı sistemi)",
+        "Hasta güvenliği kavramı, güvenlik kültürü, uluslararası hasta güvenliği hedefleri ve tıbbi hataların sınıflandırılması",
+        "Düşme risk değerlendirmesi (İtaki ve Morse ölçekleri), düşmeleri önleme girişimleri ve fiziksel tespit (kısıtlama) kullanım ilkeleri ile alternatifleri",
+        "Hasta kimlik doğrulaması, güvenli iletişim (SBAR), ilaç ve cerrahi güvenliği ile hastane içi acil durum kodları (mavi, pembe, beyaz, kırmızı kod)",
+        "Güvenli bakım ortamı sağlamada olay bildirimi ve sağlık ekibi içinde hemşirenin savunuculuk rolü"
+      ],
+      "ogrenmeHedefleri": [
+        "Bireyin hastaneye kabulünden taburculuğuna kadar olan süreçte güvenli bakım ortamı oluşturma ilkelerini açıklar.",
+        "Uluslararası hasta güvenliği hedefleri doğrultusunda kimlik doğrulama, düşme önleme ve güvenli iletişim uygulamalarını planlar.",
+        "Düşme, yanık, zehirlenme ve tıbbi hata risklerini değerlendirerek bireye özgü güvenlik önlemlerini sentezler.",
+        "Hasta güvenliği kültürünün geliştirilmesinde ve acil durum yönetiminde hemşirenin rol ve sorumluluklarını açıklar."
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Sağlığın Değerlendirilmesi, Hemşirelik Süreci",
+      "altKonular": [
+        "Sağlığın değerlendirilmesi: kapsamlı ve odaklanmış sağlık öyküsü alma, terapötik görüşme teknikleri ve öznel ile nesnel veri toplama",
+        "Fizik muayene yöntemleri (inspeksiyon, palpasyon, perküsyon, oskültasyon) ve baştan ayağa sistematik fiziksel değerlendirme",
+        "Hemşirelik sürecinin tanımı, özellikleri, eleştirel düşünme ve klinik karar verme ile ilişkisi",
+        "Hemşirelik sürecinin aşamaları: tanılama (veri toplama, doğrulama, örgütleme) ve NANDA-I hemşirelik tanılarının oluşturulması",
+        "Bakımın planlanması (öncelik belirleme, beklenen sonuçlar ve hemşirelik girişimleri), uygulanması ve değerlendirilmesi",
+        "Hemşirelik bakım planı hazırlama, hemşirelik kayıt sistemleri ve kanıta dayalı hemşirelik bakımında hemşirelik sürecinin önemi"
+      ],
+      "ogrenmeHedefleri": [
+        "Sağlık öyküsü alma ve fizik muayene tekniklerini kullanarak bireyin sağlık durumunu sistematik olarak değerlendirir.",
+        "Hemşirelik sürecinin aşamalarını (tanılama, tanı koyma, planlama, uygulama, değerlendirme) ve eleştirel düşünmedeki yerini açıklar.",
+        "Toplanan verilerden yola çıkarak NANDA-I taksonomisine uygun hemşirelik tanılarını belirler ve bireyselleştirilmiş bakım planı oluşturur.",
+        "Sağlıklı ve hasta bireyin bakımında hemşirelik sürecini bütüncül biçimde uygular ve bakım sonuçlarını değerlendirir.",
+        "Mesleki otonomi, bakım kalitesi ve hasta güvenliği açısından hemşirelik bakımında hemşirelik sürecinin kullanılmasının önemini tartışır."
+      ]
+    }
+  ],
+  "kismi": true
+}
