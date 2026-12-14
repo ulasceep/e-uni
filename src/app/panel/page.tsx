@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Ikon from "@/components/Ikon";
+import AltMenu, { BUGUN_MENUSU } from "@/components/AltMenu";
 import type { Metadata } from "next";
 import { bolumGetir, kullaniciSinavlari, tumDersler } from "@/lib/depo";
 import { toplamPuan } from "@/lib/sinav";
@@ -13,14 +14,23 @@ import YorumFormu from "@/components/yorum/YorumFormu";
 import { dersSecimi } from "@/lib/okulMufredati";
 import { paketDersleriKilitli } from "@/lib/dersErisimi";
 import { kendiYorumum, kisaAd, YORUM_ICIN_SINAV } from "@/lib/yorumlar";
+import { sql } from "@/lib/db";
+import { GorevSatiri } from "@/app/takvim/Bilesenler";
+
+/** Öğrencinin en son açtığı ders notu (kaldığı yerden devam için) */
+async function sonOkunanNot(kullaniciId: string): Promise<{ dersId: string; hafta: number } | null> {
+  const [r] = await sql()<{ ders_id: string; hafta: number }[]>`
+    select ders_id, hafta from konu_goruntulemeler where kullanici_id = ${kullaniciId} and tur = 'not' order by son desc limit 1`.catch(() => []);
+  return r ? { dersId: r.ders_id, hafta: r.hafta } : null;
+}
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Ana sayfam · e-üni" };
+export const metadata: Metadata = { title: "Bugün · e-üni" };
 
 export default async function PanelSayfasi() {
   const oturum = await girisGerekli("/panel");
   const erisim = erisimVarMi(oturum);
-  const [sinavlar, dersler, bolum, analiz, plan, defter, yorum, secim] = await Promise.all([
+  const [sinavlar, dersler, bolum, analiz, plan, defter, yorum, secim, sonNot] = await Promise.all([
     kullaniciSinavlari(oturum.kullaniciId, 100),
     tumDersler(),
     oturum.profil ? bolumGetir(oturum.profil.bolumId) : undefined,
@@ -30,6 +40,7 @@ export default async function PanelSayfasi() {
     erisim ? defterOzeti(oturum.kullaniciId).catch(() => null) : null,
     kendiYorumum(oturum.kullaniciId),
     oturum.profil && !adminMi(oturum) ? dersSecimi(oturum.kullaniciId) : null,
+    sonOkunanNot(oturum.kullaniciId),
   ]);
   const siradaki = plan?.sinavlar[0];
   const dersAdi = new Map(dersler.map((d) => [d.id, d]));
@@ -45,6 +56,8 @@ export default async function PanelSayfasi() {
   // "Sıradaki adımın": öğrencinin şu an yapması gereken tek şey (karar yorgunluğu olmasın)
   const yarim = sinavlar.find((s) => s.durum !== "bitti" && new Date(s.bitis).getTime() > Date.now());
   const bugunGorev = plan?.gunler.find((g) => g.gun === trGun())?.gorevler.find((g) => !g.tamam);
+  const sonNotDers = sonNot ? dersAdi.get(sonNot.dersId) : undefined;
+  const bugunGorevleri = plan?.gunler.find((g) => g.gun === trGun())?.gorevler ?? [];
   const bolumHref = oturum.profil ? `/dersler/${oturum.profil.bolumId}` : "/dersler";
   const paketSecimiBekliyor = Boolean(oturum.profil) && !adminMi(oturum) && u.kapsam === "secili" && !(await paketDersleriKilitli(oturum));
   const siradakiAdim: { ust: string; baslik: string; aciklama: string; href: string; dugme: string } =
@@ -52,6 +65,7 @@ export default async function PanelSayfasi() {
     : paketSecimiBekliyor ? { ust: u.paketAd ?? "Paketin", baslik: `Paketinin ${u.dersSiniri} dersini seç`, aciklama: "Bu dönem aldığın dersleri seçip onayla; seçtiğin dersler tamamen açılır.", href: "/dersler/sec", dugme: "Derslerimi seç" }
     : oturum.profil && !adminMi(oturum) && secim === null ? { ust: "Hoş geldin", baslik: "Derslerini seç", aciklama: "Bu dönem aldığın dersleri işaretle; testler, plan ve Kampüs sana göre gelsin.", href: "/dersler/sec", dugme: "Derslerimi seç" }
     : bugunGorev ? { ust: "Bugünün sıradaki görevi", baslik: bugunGorev.baslik, aciklama: `${bugunGorev.dersAdi} · ~${bugunGorev.sureDk} dk · ${bugunGorev.aciklama}`, href: bugunGorev.href, dugme: "Başla" }
+    : sonNot && sonNotDers ? { ust: "Kaldığın yerden devam", baslik: `${sonNotDers.ad} · ${sonNot.hafta}. hafta`, aciklama: "Notu kaldığın sayfadan oku, sonra haftanın testini çöz.", href: `/dersler/${sonNotDers.bolumId}/${sonNotDers.id}/hafta/${sonNot.hafta}`, dugme: "Devam et" }
     : !erisim && !adminMi(oturum) ? { ust: "Ücretsiz deneme", baslik: "Derslerinin 1. haftasını ücretsiz çalış", aciklama: "Konu anlatımını oku, haftanın testini çöz; beğenirsen üyeliğe geç.", href: bolumHref, dugme: "Derslerime git" }
     : plan && plan.sinavlar.length === 0 ? { ust: "Planını kuralım", baslik: "Sınav tarihlerini ekle", aciklama: "Vize ve finallerine göre her gün ne çalışacağını senin için planlayalım.", href: "/takvim", dugme: "Tarih ekle" }
     : { ust: "Çalışmaya devam", baslik: "Kısa bir test çöz", aciklama: "Haftalarını seç, zorluğu belirle; anında puan ve açıklama.", href: "/testler", dugme: "Test oluştur" };
@@ -59,17 +73,67 @@ export default async function PanelSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <h1 className="baslik text-4xl">Merhaba{oturum.profil ? `, ${oturum.profil.ad}` : ""}</h1>
-      <p className="mt-1 text-slate-600">{bolum?.ad}{oturum.profil ? ` · ${oturum.profil.sinif}. sınıf · ${oturum.profil.universite}` : ""}</p>
+      <AltMenu ogeler={BUGUN_MENUSU} aktif="/panel" />
+      <h1 className="baslik text-4xl">Bugün</h1>
+      <p className="mt-1 text-slate-600">{new Date().toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Istanbul" })}{oturum.profil ? ` · ${oturum.profil.ad} · ${bolum?.ad ?? ""}` : ""}</p>
 
       <Link href={siradakiAdim.href} className="group mt-6 flex flex-col gap-4 rounded-3xl bg-[#1b3558] p-6 text-white transition-colors hover:bg-[#213f68] sm:flex-row sm:items-center sm:justify-between">
         <span className="min-w-0">
-          <span className="block text-xs font-semibold text-[#ffb08a]">Sıradaki adımın · {siradakiAdim.ust}</span>
+          <span className="block text-xs font-semibold text-[#ffb08a]">Bugün ne çalışayım? · {siradakiAdim.ust}</span>
           <span className="mt-1 block text-xl font-bold sm:text-2xl">{siradakiAdim.baslik}</span>
           <span className="mt-1 block text-sm text-white/90">{siradakiAdim.aciklama}</span>
         </span>
         <span className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-yuzey px-6 py-2.5 font-semibold text-[#1b3558] sm:self-auto">{siradakiAdim.dugme} →</span>
       </Link>
+
+      {bugunGorevleri.length > 0 && (
+        <section className="mt-8">
+          <div className="flex items-end justify-between gap-3">
+            <h2 className="baslik text-2xl">Bugünün planı</h2>
+            <Link href="/takvim" className="text-sm font-bold text-mavi-600 hover:underline">Tüm plan ve sınav tarihleri →</Link>
+          </div>
+          <ul className="mt-4 space-y-2">
+            {bugunGorevleri.slice(0, 5).map((x) => (
+              <GorevSatiri key={x.anahtar} g={{ anahtar: x.anahtar, tip: x.tip, baslik: x.baslik, aciklama: x.aciklama, dersAdi: x.dersAdi, href: x.href, sureDk: x.sureDk, tamam: x.tamam, otomatik: x.otomatik, bugun: true }} />
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {plan && defter && (
+        <section className="mt-8 grid gap-4 md:grid-cols-3">
+          <Link href="/takvim" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="hedef" /></span>
+            <span className="min-w-0">
+              <span className="block text-sm font-bold text-slate-500">Sıradaki sınav</span>
+              {siradaki ? (
+                <>
+                  <span className="block truncate font-bold">{siradaki.dersAdi} {SINAV_TURLERI[siradaki.tur].toLocaleLowerCase("tr-TR")}</span>
+                  <span className="block text-sm font-semibold text-seftali-koyu">{siradaki.kalanGun === 0 ? "Bugün" : siradaki.kalanGun === 1 ? "Yarın" : `${siradaki.kalanGun} gün kaldı`}</span>
+                </>
+              ) : (
+                <span className="block font-bold text-mavi-600">Sınav tarihi ekle →</span>
+              )}
+            </span>
+          </Link>
+          <Link href="/testler" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="onay" /></span>
+            <span className="min-w-0">
+              <span className="block text-sm font-bold text-slate-500">Test çöz</span>
+              <span className="block font-bold">Yeni test oluştur</span>
+              <span className="block text-sm text-slate-600">{biten.length ? `${biten.length} sınav çözdün · ort. ${ortalama}` : "Haftanı ve zorluğu seç"}</span>
+            </span>
+          </Link>
+          <Link href="/yanlislar" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="kalem" /></span>
+            <span className="min-w-0">
+              <span className="block text-sm font-bold text-slate-500">Yanlış defteri</span>
+              <span className="block font-bold">{defter.acik} soru</span>
+              <span className={`block text-sm ${defter.zamaniGelen ? "font-bold text-limon-koyu" : "text-slate-600"}`}>{defter.zamaniGelen ? `${defter.zamaniGelen} tanesi tekrar bekliyor` : "Tekrar bekleyen yok"}</span>
+            </span>
+          </Link>
+        </section>
+      )}
 
       <div className="mt-8 grid gap-5 md:grid-cols-3">
         <div className={`kart border-none ${u.aktif || adminMi(oturum) ? "bg-nane" : "bg-limon"}`}>
@@ -101,47 +165,6 @@ export default async function PanelSayfasi() {
           <p className="mt-2 text-4xl font-bold">{ortalama ?? "—"}</p>
         </div>
       </div>
-
-      {plan && defter && (
-        <section className="mt-8 grid gap-4 md:grid-cols-3">
-          <Link href="/takvim" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="hedef" /></span>
-            <span className="min-w-0">
-              <span className="block text-sm font-bold text-slate-500">Sıradaki sınav</span>
-              {siradaki ? (
-                <>
-                  <span className="block truncate font-bold">{siradaki.dersAdi} {SINAV_TURLERI[siradaki.tur].toLocaleLowerCase("tr-TR")}</span>
-                  <span className="block text-sm font-semibold text-seftali-koyu">{siradaki.kalanGun === 0 ? "Bugün" : siradaki.kalanGun === 1 ? "Yarın" : `${siradaki.kalanGun} gün kaldı`}</span>
-                </>
-              ) : (
-                <span className="block font-bold text-mavi-600">Sınav tarihi ekle →</span>
-              )}
-            </span>
-          </Link>
-          <Link href="/takvim" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="takvim" /></span>
-            <span className="min-w-0">
-              <span className="block text-sm font-bold text-slate-500">Bugünün planı</span>
-              {plan.bugun.toplam ? (
-                <>
-                  <span className="block font-bold">{plan.bugun.tamam}/{plan.bugun.toplam} görev</span>
-                  <span className="block text-sm text-slate-600">{plan.bugun.dakika ? `~${plan.bugun.dakika} dk kaldı` : "Hepsi tamam"}</span>
-                </>
-              ) : (
-                <span className="block font-bold text-slate-600">Bugün görev yok</span>
-              )}
-            </span>
-          </Link>
-          <Link href="/yanlislar" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="kalem" /></span>
-            <span className="min-w-0">
-              <span className="block text-sm font-bold text-slate-500">Yanlış defteri</span>
-              <span className="block font-bold">{defter.acik} soru</span>
-              <span className={`block text-sm ${defter.zamaniGelen ? "font-bold text-limon-koyu" : "text-slate-600"}`}>{defter.zamaniGelen ? `${defter.zamaniGelen} tanesi tekrar bekliyor` : "Tekrar bekleyen yok"}</span>
-            </span>
-          </Link>
-        </section>
-      )}
 
       {analiz && (
         <section className="mt-10">

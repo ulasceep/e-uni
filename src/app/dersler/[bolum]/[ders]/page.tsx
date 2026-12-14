@@ -7,6 +7,19 @@ import Link from "next/link";
 import HaftaSecici from "./HaftaSecici";
 import IstekDugmesi from "@/components/IstekDugmesi";
 import { bolumIstekleri, istekAnahtari } from "@/lib/icerikIstek";
+import { analizEt } from "@/lib/asistan";
+import { sql } from "@/lib/db";
+
+/** Öğrencinin bu dersteki haftalık ilerlemesi: notu açtığı haftalar ve test başarısı */
+async function haftaIlerlemesi(kullaniciId: string, dersId: string) {
+  const [okunan, analiz] = await Promise.all([
+    sql()<{ hafta: number }[]>`select hafta from konu_goruntulemeler where kullanici_id = ${kullaniciId} and ders_id = ${dersId} and tur = 'not'`.catch(() => []),
+    analizEt(kullaniciId).catch(() => null),
+  ]);
+  const okunanlar = new Set(okunan.map((r) => r.hafta));
+  const test = new Map((analiz?.dersler.find((d) => d.dersId === dersId)?.haftalar ?? []).map((h) => [h.hafta, { oran: h.oran, cozulen: h.cozulen }]));
+  return (hafta: number) => ({ okundu: okunanlar.has(hafta), oran: test.get(hafta)?.oran ?? null, cozulen: test.get(hafta)?.cozulen ?? 0 });
+}
 
 export const dynamic = "force-dynamic";
 
@@ -24,7 +37,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
   const [bolum, ders] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id)) notFound();
   // Öğrencinin okulunda bu dersin kodu ve adı (okul planı eklenmişse)
-  const [mufredat, istekler, tamErisim] = await Promise.all([mufredatGetir(ders.id), bolumIstekleri(bolum.id, oturum.kullaniciId), dersErisimi(oturum, ders.id)]);
+  const [mufredat, istekler, tamErisim, ilerleme] = await Promise.all([mufredatGetir(ders.id), bolumIstekleri(bolum.id, oturum.kullaniciId), dersErisimi(oturum, ders.id), haftaIlerlemesi(oturum.kullaniciId, ders.id)]);
   // Dönemlik üye ama bu ders paketinde değil (ya da paket dersleri henüz seçilmedi)
   const paketDisi = !tamErisim && oturum.uyelik.kapsam === "secili";
   const paketSecildi = paketDisi && (await paketDersleriKilitli(oturum));
@@ -59,11 +72,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
       <div className="mt-8">
         {mufredat ? (
           <>
-            <div className="mb-4 flex gap-4 text-xs text-slate-600">
-              <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-mavi-500" /> Vize dönemi</span>
-              <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-seftali-koyu" /> Final dönemi</span>
-            </div>
-            <HaftaSecici dersId={ders.id} dersHref={`/dersler/${bolum.id}/${ders.id}`} haftalar={mufredat.haftalar.map(({ not, ...h }) => ({ ...h, notVar: Boolean(not) }))} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} ucretsizHafta={tamErisim ? null : UCRETSIZ_HAFTA} />
+            <HaftaSecici dersId={ders.id} dersHref={`/dersler/${bolum.id}/${ders.id}`} haftalar={mufredat.haftalar.map(({ not, ...h }) => ({ ...h, notVar: Boolean(not), ...ilerleme(h.hafta) }))} ilkAcik={mufredat.haftalar.some((h) => h.hafta === istenenHafta) ? istenenHafta : undefined} ucretsizHafta={tamErisim ? null : UCRETSIZ_HAFTA} />
           </>
         ) : (
           <div className="kart">

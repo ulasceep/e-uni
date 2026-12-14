@@ -10,6 +10,16 @@ export const ASISTAN_MENUSU: AltMenuOgesi[] = [
   { href: "/asistan/notlar", ad: "Not asistanı", ikon: "belge" },
 ];
 
+export const BUGUN_MENUSU: AltMenuOgesi[] = [
+  { href: "/panel", ad: "Bugün", ikon: "gunes" },
+  { href: "/takvim", ad: "Sınav takvimi ve plan", ikon: "takvim" },
+];
+
+export const DERS_MENUSU: AltMenuOgesi[] = [
+  { href: "/dersler", ad: "Derslerim", ikon: "kitap" },
+  { href: "/testler", ad: "Test çöz", ikon: "onay" },
+];
+
 /** Bölüm içi sekme çubuğu (sunucuda çizilir; etkin sekmeyi sayfa bildirir) */
 export default function AltMenu({ ogeler, aktif }: { ogeler: AltMenuOgesi[]; aktif: string }) {
   return (

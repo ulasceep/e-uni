@@ -2,6 +2,7 @@ import Link from "next/link";
 import Ikon from "@/components/Ikon";
 import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
+import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
 import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
 import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import { bolumIstekleri, DURUM_ADI, istekAnahtari } from "@/lib/icerikIstek";
@@ -56,6 +57,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   return (
     <div className="kapsayici pb-12 pt-6 sm:pt-12">
       {adminMi(oturum) && <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }]} />}
+      {!admin && <AltMenu ogeler={DERS_MENUSU} aktif="/dersler" />}
       <p className="mt-3 text-sm font-semibold text-mavi-600">{bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <h1 className="baslik text-3xl sm:text-4xl">{bolum.ad}</h1>

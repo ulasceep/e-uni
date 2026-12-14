@@ -1,4 +1,5 @@
 import Link from "next/link";
+import AltMenu, { BUGUN_MENUSU } from "@/components/AltMenu";
 import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
 import { mufredatGetir, mufredatliDersIdleri, tumDersler } from "@/lib/depo";
@@ -38,6 +39,7 @@ export default async function TakvimSayfasi() {
 
   return (
     <div className="kapsayici py-12">
+      <AltMenu ogeler={BUGUN_MENUSU} aktif="/takvim" />
       <p className="text-sm font-bold text-mavi-600">Çalışma araçları</p>
       <div className="flex flex-wrap items-end justify-between gap-4">
         <h1 className="baslik text-4xl">Sınav takvimi ve çalışma planı</h1>
