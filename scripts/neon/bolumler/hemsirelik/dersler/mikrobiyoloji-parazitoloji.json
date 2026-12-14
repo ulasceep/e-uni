@@ -1,0 +1,33 @@
+{
+ "ad": "Mikrobiyoloji - Parazitoloji",
+ "kod": "3510113",
+ "yy": 1,
+ "akts": 6.0,
+ "haftalar": [
+  "Mikrobiyolojiye giriş",
+  "Mikroorganizmaların sınıflandırılması, genel özellikleri",
+  "Bakterilerin yapısı, üreme özellikleri, besi yerleri",
+  "Bakterilerin metabolizmaları, normal mikrop florası",
+  "Mikroorganizma-konak arası ilişkiler",
+  "Enfeksiyon ve bulaşma yolları, sterilizasyon ve dezenfeksiyon",
+  "Antibakteriyel ajanların etki mekanizmaları",
+  "İmmunolojiye giriş, antijen-antikor reaksiyonları",
+  "Gram pozitif bakteriler ve yaptıkları hastalıklar",
+  "Gram negatif bakteriler ve yaptıkları hastalıklar",
+  "Virüsler hakkında genel bilgi, bazı önemli viral hastalıklar",
+  "Maya ve küf mantarlarının tanıtılması",
+  "Parazitolojiye giriş, protozoolar, nematodlar, sestodlar, trematodlar",
+  "Salgınlarda enfeksiyon kontrolü"
+ ],
+ "ciktilar": [
+  "Mikrobiyolojinin kapsamını kavrar.",
+  "Mikroorganizmaların yapısını kavrar.",
+  "Mikroorganizmaların yaptıkları hastalıklara karşı bilinç geliştirir",
+  "Hastalıklara karşı korunmada immün sistemin önemini kavrar",
+  "Mikroorganizmaların özellikleri kavrar."
+ ],
+ "dersler": [
+  "hemsirelik-mikrobiyoloji-parazitoloji"
+ ],
+ "klasor": "icerik/ortak/mikrobiyoloji-parazitoloji"
+}

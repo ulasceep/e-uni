@@ -49,3 +49,6 @@ demo/
 __pycache__/
 marka/instagram/reels/.*.html
 .claude/worktrees/
+
+# İçerik üretim hattı çalışma dosyaları
+/.neon/

@@ -1,0 +1,33 @@
+{
+ "ad": "Sağlığı Koruma ve Geliştirme",
+ "kod": "3510315",
+ "yy": 5,
+ "akts": 3.0,
+ "haftalar": [
+  "Sağlığı Koruma ve Geliştirme Kavramları",
+  "Sağlığı geliştirme konusunda dönüm noktaları",
+  "Sağlık davranışı ve sağlık eğitimi",
+  "Obezite ve kronik hastalıklarla mücadele",
+  "(Hitit sayfasında boş) Sağlıklı beslenme",
+  "Fiziksel aktivite",
+  "Stres yönetimi",
+  "Sağlıklı Uyku ve dinlenme",
+  "Tütün ve madde bağımlılığını önleme",
+  "Kanserde erken tanı ve tarama programları",
+  "Ruh sağlığının geliştirilmesi",
+  "Sağlığı Geliştirmede Ülke Uygulamaları",
+  "Sağlığı Geliştiren Ortamlar",
+  "Sağlığı geliştirme amacıyla Sağlık Bakanlığınca yürütülen çalışmalar"
+ ],
+ "ciktilar": [
+  "Bireye olumlu sağlık davranışı kazandırmada davranış değişim sürecini bilir.",
+  "Sağlıklı yaşam biçimi davranışlarını sıralar.",
+  "Yaşam dönemlerine göre sağlığı korumaya yönelik uygulamaları açıklar.",
+  "Davranış değişim sürecinin aşamalarını açıklar.",
+  "Bireye yönelik olarak; egzersiz ve fiziksel iyilik, beslenme ve kilo kontrolü ve sigara bırakma konularında sağlığı geliştirme eğitimi planlar."
+ ],
+ "dersler": [
+  "hemsirelik-sagligi-koruma-ve-gelistirme"
+ ],
+ "klasor": "icerik/ortak/sagligi-koruma-ve-gelistirme"
+}

@@ -1,0 +1,33 @@
+{
+ "ad": "Hemşirelikte Yönetim",
+ "kod": "3510414",
+ "yy": 8,
+ "akts": 6.0,
+ "haftalar": [
+  "Genel Sağlık Sistemi ve Hastanelerin Organizasyon Yapısı-Sağlık Politikaları",
+  "Sağlık ve Hemşirelikle İlgili Yasal Düzenlemeler-Hemşirelik Hizmetlerinin Yönetim ve Organizasyonu",
+  "Organizasyon teorileri ve ilkeleri",
+  "Yönetimle İlgili Kavramlar-Yönetim süreci",
+  "Kalite Yönetimi-Kalite ile ilişkili kavramlar-Kalite Yönetim süreci-Hemşirelik Hizmetlerinde Kalite Yönetimi Uygulamaları",
+  "İletişim- Çatışma Yönetimi-Toplantı ve Zaman Yönetimi",
+  "Management of the Care Unit-Patient Classification",
+  "Problem Çözme- Karar Verme",
+  "Değişim-Motivasyon",
+  "Güç, Otorite, Etkileme-Hemşirelik ve Liderlik",
+  "İnsan Kaynakları Yönetimi ve İş Analizi",
+  "Ekip Oluşturma ve Motivasyon",
+  "Kariyer Yönetimi",
+  "Performans Değerlendirme"
+ ],
+ "ciktilar": [
+  "Hemşirelikte yönetim kavramlarını tanımlar.",
+  "Sorun çözme ve karar verme mekanizmalarını dener.",
+  "Hemşire insan gücünü planlar.",
+  "Takım çalışması tasarlar.",
+  "İş doyumunu artıran ve azaltan faktörleri analiz eder."
+ ],
+ "dersler": [
+  "hemsirelik-hemsirelikte-yonetim"
+ ],
+ "klasor": "icerik/ortak/hemsirelikte-yonetim"
+}

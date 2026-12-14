@@ -1,0 +1,33 @@
+{
+ "ad": "Doğum ve Kadın Hastalıkları Hemşireliği",
+ "kod": "3510309",
+ "yy": 5,
+ "akts": 16.0,
+ "haftalar": [
+  "Doğum, kadın sağlığı hemşireliğine giriş, Üreme sisteminin anatomisi, Üreme siteminin Fizyolojisi",
+  "Gebeliğin fizyolojisi, Gebelikte annenin fizyolojisi,",
+  "Doğum öncesi bakım, Gebelikte beslenme,",
+  "Fetal sağlığın değerlendirilmesi, Riskli gebelikler,",
+  "Doğum eylemi",
+  "Doğum eyleminde annenin bakımı, Riskli doğum eylemi,",
+  "Yenidoğan fizyolojisi, Özel bakım gerektiren yenidoğan,",
+  "Doğum sonu dönem, Doğum sonu döneme uyum ve değerlendirme,",
+  "Laktasyon, Doğum sonu dönemde riskli durumlar,",
+  "Gebeliğin psiko-sosyal ve kültürel boyutu",
+  "Üreme siklusu anomalileri, Kadın hayatının devreleri,",
+  "Aile planlaması İnfertilite,",
+  "Üreme organlarının yapısal ve fonksiyonel bozuklukları, Bening jinekolojik kanserler, Jinekolojik kanserler,",
+  "Jinekolojide tanı ve tedavi yöntemleri"
+ ],
+ "ciktilar": [
+  "•\tKadın sağlığı sorunlarını, kadın sağlığını etkileyen faktörleri (politik, ekonomik, kültürel, fizyopatolojik) tanımlar.",
+  "Üreme organların fizyolojisini açıklar.",
+  "Doğum eyleminin mekanizmasını tartışır.",
+  "Kontraseptif yöntemleri karşılaştırır.",
+  "Kadın üreme sistemi kanserlerinin belirti ve bulgularını ayırt eder."
+ ],
+ "dersler": [
+  "hemsirelik-dogum-ve-kadin-hastaliklari-hemsireligi"
+ ],
+ "klasor": "icerik/ortak/dogum-ve-kadin-hastaliklari-hemsireligi"
+}

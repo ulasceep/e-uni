@@ -1,0 +1,34 @@
+{
+ "ad": "Temel Bilgi Teknolojileri",
+ "kod": "8010141",
+ "yy": 1,
+ "akts": 3.0,
+ "haftalar": [
+  "Bilgisayara Giriş, Tarihçesi, Kapasite Birimleri",
+  "Donanım ve Yazılım",
+  "İşletim Sistemleri ve İşletim Sistemi Bileşenleri",
+  "Sunu Hazırlamaya Giriş",
+  "Sunu hazırlama",
+  "Kelime İşlemciler",
+  "Kelime İşlemcide Temel İşlemler",
+  "Kelime İşlemci Uygulamaları",
+  "Elektronik Hesap Tablosuna Giriş",
+  "Elektronik Hesap Tablosunda Temel İşlemler",
+  "Elektronik Hesap Tablosunda Hücre, Satır, Sütun Uygulamalar",
+  "Elektronik Hesap Tablosunda Formül Uygulamaları",
+  "İnternet ve İnternet Servisleri",
+  "E-Posta-Kişisel İletişim Yönetimi, Sosyal Ağlar"
+ ],
+ "ciktilar": [
+  "Çağımızın vazgeçilmez bilgi iletişim cihazlarını en iyi şekilde kullanır",
+  "Yazılımlar konusunda bilgilenir, İşletim sistemleri hakkında bilgilenir.",
+  "Bilgisayar ve çevre bileşenlerini en iyi şekilde öğrenir",
+  "Ofis programlarını etkin ve yeterli seviyede kullanır.",
+  "İnterneti etkin bir şekilde kullanarak bilgiye ulaşır.",
+  "Etkili sunum hazırlayabilir, mesajlaşma yapar ve sosyal ağları kullanır."
+ ],
+ "dersler": [
+  "hemsirelik-temel-bilgi-teknolojileri"
+ ],
+ "klasor": "icerik/ortak/temel-bilgi-teknolojileri"
+}

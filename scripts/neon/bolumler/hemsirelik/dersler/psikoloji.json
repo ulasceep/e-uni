@@ -1,0 +1,33 @@
+{
+ "ad": "Psikoloji",
+ "kod": "3510219",
+ "yy": 3,
+ "akts": 3.0,
+ "haftalar": [
+  "Psikolojinin Tanımı ve Kapsamı",
+  "Psikolojide Kullanılan Araştırma Teknikleri",
+  "Öğrenme",
+  "Algılama",
+  "Bebeklik Dönemi",
+  "Çocukluk Dönemi",
+  "Duyum ve algılama.",
+  "Genç Yetişkinlik",
+  "Orta Yaş ve Yaşlılık Dönemi",
+  "Savunma Mekanizmaları",
+  "Normal ve Anormal Davranışlar",
+  "Zeka",
+  "Kişilik",
+  "Güdülenme"
+ ],
+ "ciktilar": [
+  "Temel psikolojik kavramları bilir.",
+  "Temel psikolojik becerileri bilir.",
+  "Kendi davranışlarının ve diğerlerinin davranışlarının nedenlerini analiz eder.",
+  "İnsanın gelişim dönemlerine özgü psikosoyal özelliklerini açıklar.",
+  "Bireyi, biyo-psiko-sosyal- kültürel- spiritüel yönü ile bütüncü bir bakış açısıyla değerlendirir."
+ ],
+ "dersler": [
+  "hemsirelik-psikoloji"
+ ],
+ "klasor": "icerik/ortak/psikoloji"
+}

@@ -1,0 +1,33 @@
+{
+ "ad": "Halk Sağlığı Hemşireliği",
+ "kod": "3510408",
+ "yy": 8,
+ "akts": 16.0,
+ "haftalar": [
+  "Halk Sağlığının Gelişimi ve Sağlığı Geliştirmede Sistematik Korunma Düzeyleri",
+  "Türkiye’de Sağlık Hizmetleri Örgütlenmesi",
+  "Sağlık Hizmetlerinin Sosyalleştirilmesi",
+  "Temel Sağlık Hizmetleri",
+  "Türkiye’de Mevcut Birinci Basamak Sağlık hizmetlerinin Yapılanması",
+  "Çeşitli Ülkelerde Sağlık Sistemleri",
+  "Sağlık Düzeyi Göstergeleri",
+  "Bağışıklama ve Bağışıklamada Genel İlkeler",
+  "Ana-Çocuk Sağlığı Sorunları ve Risk Yaklaşımı",
+  "Aile Planlaması Yöntemleri ve Danışmanlık",
+  "Birinci Basamakta Periyodik Sağlık Muayeneleri",
+  "Seçilmiş Kronik Hastalıkların Birinci Basamakta Yönetimi",
+  "Toplumda Beslenme  ve Çevre Sağlığı Sorunları",
+  "Meslek Hastalıkları ve İş Kazaları"
+ ],
+ "ciktilar": [
+  "Sağlık, halk sağlığı, sosyal hekimlik, koruyucu hekimlik, toplum hekimliği vb. kavramların tanımlarını yapabilir",
+  "Dünyada ve ülkemizde halk sağlığının önemini, korunmasını, geliştirilmesini tartışır.",
+  "Birinci basamak koruyucu, tedavi edici ve rehabilite edici sağlık hizmetlerini tanımlar.",
+  "Hizmet verdiği bölgedeki toplumun özelliklerine göre sağlık risklerini değerlendirir.",
+  "Yaşamın tüm evrelerinde (fetüs, bebek, çocuk, adölesan, erişkin ve yaşlılık dönemlerinde) sağlam ya da hasta bireye uygun sağlık bakımını hemşirelik faaliyetleri çerçevesinde verir."
+ ],
+ "dersler": [
+  "hemsirelik-halk-sagligi-hemsireligi"
+ ],
+ "klasor": "icerik/ortak/halk-sagligi-hemsireligi"
+}

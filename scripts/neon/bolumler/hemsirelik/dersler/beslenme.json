@@ -1,0 +1,33 @@
+{
+ "ad": "Beslenme",
+ "kod": "3510121",
+ "yy": 1,
+ "akts": 3.0,
+ "haftalar": [
+  "Beslenme ve Sağlık",
+  "Besin Ögeleri",
+  "Besin grupları",
+  "Yeterli ve dengeli beslenme prensipleri",
+  "Toplumda beslenme sorunlarının nedenleri ve çözüm önerileri",
+  "Gebe ve emziren anne beslenmesi",
+  "Bebek ve çocuk beslenmesi",
+  "Şişmanlık, Zayıflık, Malnutrisyon",
+  "İşçi beslenmesi",
+  "Yaşlılık ve beslenme",
+  "Kalp- damar hastalıkları ve beslenme ilişkisi",
+  "Diabetes mellitus ve beslenme ilişkisi",
+  "Hipertansiyon ve beslenme ilişkisi",
+  "Kanser ve beslenme ilişkisi"
+ ],
+ "ciktilar": [
+  "Beslenmenin bir bilim olduğunu ve bu bilimin; besin ögelerini, besin bileşimlerini, besin özelliklerini ve birey veya toplum için beslenme durumlarını incelediğini bilir.",
+  "Beslenmekteki amacımızın, yeterli ve dengeli beslenme olacağını bilir.",
+  "Başlıca besin öğelerini gruplandırarak görevlerini tanımlar.",
+  "Riskli gruplarda beslenmesinin önemini kavrar.",
+  "Besin ve kronik hastalıklar arasındaki ilişkiyi tanımlar"
+ ],
+ "dersler": [
+  "hemsirelik-beslenme"
+ ],
+ "klasor": "icerik/ortak/beslenme"
+}

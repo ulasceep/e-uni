@@ -1,0 +1,33 @@
+{
+ "ad": "İlk ve Acil Yardım",
+ "kod": "3510320",
+ "yy": 6,
+ "akts": 2.0,
+ "haftalar": [
+  "İlkyardıma Giriş",
+  "Yasal sorumluluk",
+  "Kazazedenin Değerlendirilmesi.",
+  "Yeniden Canlandırma (CPR)",
+  "Yeniden Canlandırmada Acil Bakım",
+  "Kanamalar",
+  "Kanama kontrolü",
+  "Şok",
+  "Şokta ilkyardım",
+  "Travmalar",
+  "Travmalarda acil bakım",
+  "Çevresel aciller",
+  "Çevresel acillerde bakım",
+  "Medikal aciller"
+ ],
+ "ciktilar": [
+  "İlkyardımın önemini açıklar.",
+  "Kazazedeyi analiz eder",
+  "Yaşamı tehdit eden kanama ve şok vb. acil haller durumunda müdahale alanlarını açıklar",
+  "Yaşamı tehdit eden kanama ve şok vb. acil haller durumunda hemşirelik bakımını planlar.",
+  "Hemşirelik bakım planına ilişkin girişimleri uygular."
+ ],
+ "dersler": [
+  "hemsirelik-ilk-ve-acil-yardim"
+ ],
+ "klasor": "icerik/ortak/ilk-ve-acil-yardim"
+}

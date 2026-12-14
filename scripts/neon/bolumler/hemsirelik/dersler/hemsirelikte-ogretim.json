@@ -1,0 +1,34 @@
+{
+ "ad": "Hemşirelikte Öğretim",
+ "kod": "3510427",
+ "yy": 7,
+ "akts": 6.0,
+ "haftalar": [
+  "Hemşirelikte öğretime giriş",
+  "Sağlık tanımı",
+  "Öğretim ve eğitim",
+  "Öğrenme için uygun ortam oluşturma",
+  "Hizmet içi eğitim",
+  "Öğretme kuramları",
+  "Sağlık eğitimi",
+  "Sağlığı geliştirme",
+  "Yetişkin eğitimi",
+  "Eğitim yöntemleri",
+  "Eğitim araçları",
+  "Plan ve program geliştirme",
+  "Etkili sunum teknikleri",
+  "Değerlendirme türleri"
+ ],
+ "ciktilar": [
+  "Sağlık hizmetlerinde hemşirenin eğitimci rolünü, eğitim ve öğretimle ilgili temel kavramları açıklar.",
+  "Öğrenme alanlarını, öğrenme kuramlarını ve öğrenme stillerini açıklar.",
+  "Pedagojik ve androgojik yaklaşımların temel özelliklerini karşılaştırır.",
+  "Öğrenmeyi etkileyen faktörleri değerlendirerek öğrenmeye uygun eğitim ortamını belirler.",
+  "Eğitim sürecinde etkili iletişim ve sunum tekniklerini kullanır.",
+  "Eğitimde kullanılan araç, gereç ve materyalleri özelliklerine ve kullanım amaçlarına göre seçer."
+ ],
+ "dersler": [
+  "hemsirelik-hemsirelikte-ogretim"
+ ],
+ "klasor": "icerik/ortak/hemsirelikte-ogretim"
+}

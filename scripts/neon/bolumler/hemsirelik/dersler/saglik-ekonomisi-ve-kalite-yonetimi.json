@@ -1,0 +1,33 @@
+{
+ "ad": "Sağlık Ekonomisi ve Sağlık Hizmetlerinde Kalite Yönetimi",
+ "kod": "3510425",
+ "yy": 7,
+ "akts": 2.0,
+ "haftalar": [
+  "Sağlık Ekonomisi ve Temel Kavramlar",
+  "Sağlık Ekonomisi Tarihsel Gelişimi, Sağlık Hizmetleri Piyasası ve Özellikleri",
+  "Sağlık Hizmetlerinin Temel Özellikleri",
+  "Sağlık Piyasasını Rekabetçi Piyasadan Ayıran Özellikler",
+  "Sağlık Hizmetleri Ekonomik Analiz Yöntemleri",
+  "Sağlık Hizmetleri Ekonomik Analiz Yöntemleri",
+  "Hayatın Kalitesi Ve Ölçülmesi",
+  "Hizmet Sektörüne Genel Bir Bakış, Hizmetlerin Sınıflandırılması",
+  "Sağlık Hizmetlerinin Tanımı, Sağlık Hizmetlerinde Kalite",
+  "Sağlık Hizmetlerini Diğer Hizmetlerden Ayıran Özellikler",
+  "Sağlık Hizmetlerinin Sınıflandırılması, Koruyucu Sağlık Hizmetleri, Tedavi Hizmetleri, Rehabilitasyon Hizmetleri",
+  "Sağlık Hizmetlerinde Talep ve Arz, Sağlık Hizmetlerinin Kullanımını Etkileyen Faktörler",
+  "İlk Basamak, Evde-Ayakta Tedavi Hizmetleri, İkinci Basamak Tedavi Hizmetleri, Üçüncü Basamak Tedavi Hizmetleri",
+  "Sağlık Hizmetlerinde Kalite ölçüm Yöntemleri"
+ ],
+ "ciktilar": [
+  "Sağlık ekonomisi ve temel kavramlarını bilir.",
+  "Sağlık Hizmetleri sunumunda kalitenin artırılmasının gerektiğini bilir.",
+  "Kalite ölçüm ve analiz yöntemlerini bilir.",
+  "Ekonomik bir değer olarak sağlık hizmetlerinin tüketiminin ölçülme yöntemlerini bilir.",
+  "Ekonomik bir değer olarak sağlık hizmetlerinin karşılaştırma yöntemlerini bilir."
+ ],
+ "dersler": [
+  "hemsirelik-saglik-ekonomisi-ve-kalite-yonetimi"
+ ],
+ "klasor": "icerik/ortak/saglik-ekonomisi-ve-kalite-yonetimi"
+}

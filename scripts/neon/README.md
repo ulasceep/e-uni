@@ -1,0 +1,34 @@
+# İçerik üretim hattı (Antigravity: Gemini Neon + Claude)
+
+Ders notlarını ve soruları yapay zekâya yazdırıp denetletir, biçim kontrolünden geçeni siteye yükler.
+
+## Her hafta için akış
+1. **Yazar** not-NN.md (konu anlatımı) ve hafta-NN.md (kolay/orta/zor + ≥20 klasik soru) yazar.
+2. **Bağımsız denetçi** (başka model) tıbbi/bilimsel doğruluğu, şıkları, açıklamaları denetler ve düzeltir.
+3. `npm run icerik:kontrol` + klasik ≥ 20 kontrolü. Hata varsa denetçi düzeltir (en fazla 3 deneme).
+4. Geçerse commit + push. 14. hafta tamamlanınca ders.json'daki `kismi` kaldırılır.
+
+Yazar seçimi otomatik: Neon'un 5 saatlik kotası varsa **Neon yazar, Opus denetler**; bittiyse **Opus yazar, Sonnet denetler**.
+Yeni bir dersin ilk haftasında önce 14 haftalık müfredat (ders.json) yazılır.
+
+## Gerekenler
+- Antigravity CLI (`~/.local/bin/agy`), Google hesabıyla giriş yapılmış.
+- Ağda `antigravity.google` erişimi.
+
+## Kullanım
+```bash
+bash scripts/neon/kuyruk.sh scripts/neon/bolumler/hemsirelik 4     # 4 paralel işçi, 95 dk'lık tur
+bash scripts/neon/durum.sh                                         # ilerleme + kota
+touch .neon/DUR                                                    # durdur (süren haftalar biter)
+bash scripts/neon/hafta.sh scripts/neon/bolumler/hemsirelik scripts/neon/bolumler/hemsirelik/dersler/anatomi.json 9   # tek hafta
+```
+Kuyruk yalnızca eksik haftaları alır; yarıda kalırsa aynı komutla kaldığı yerden devam eder.
+İki kota da biterse kendini durdurur. Yüklemeden sonra Yönetim → İçerik → "İçeriği eşitle".
+
+## Yeni bölüm eklemek
+`scripts/neon/bolumler/<bolum>/` altına:
+- `ad.txt`: bölüm adı (commit mesajı ve denetçi için)
+- `YAZIM.md`: o bölüme göre yazım kılavuzu
+- `dersler/*.json`: her ders için `{ad, kod, yy, akts, haftalar[14], ciktilar, dersler, klasor}`
+
+Çalışma dosyaları ve günlükler `.neon/` altındadır (depoya girmez).

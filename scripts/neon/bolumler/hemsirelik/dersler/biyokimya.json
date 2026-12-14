@@ -1,0 +1,32 @@
+{
+ "ad": "Biyokimya",
+ "kod": "3510123",
+ "yy": 1,
+ "akts": 3.0,
+ "haftalar": [
+  "Biyokimyaya Giriş-Yaşam Ortamı ve Su",
+  "Aminoasitler, Peptitler ve Proteinler",
+  "Proteinlerin üç boyutlu yapısı ve işlevi",
+  "Enzimler",
+  "Enzim Kinetiği",
+  "Karbonhidratlar",
+  "Karbonhidratların işlevi",
+  "Nükleik Asitler",
+  "Nükleotitler ve işlevleri",
+  "DNA Temelli Bilgi Teknolojileri",
+  "Genom ve proteom",
+  "Lipitler",
+  "Lipidlerin fonksiyonları",
+  "Vitaminler"
+ ],
+ "ciktilar": [
+  "Yaşamı mümkün kılan moleküllerin temel kimyasal özelliklerini ve bu özelliklerin belirli makromoleküler yapılar ve işlevlerle nasıl ilişkili olduğunu anlamak.",
+  "Proteinler, karbonhidratlar, nükleik asitler, lipidler ve biyolojik zarlar kavranacaktır.",
+  "Enzimlerin ve makromoleküler komplekslerin etki biçimleri tartışılacaktır.",
+  "Biyomoleküllerin yapısı, işlevi ve reaksiyonları ile metabolizmadaki"
+ ],
+ "dersler": [
+  "hemsirelik-biyokimya"
+ ],
+ "klasor": "icerik/ortak/biyokimya"
+}

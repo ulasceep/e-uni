@@ -1,0 +1,33 @@
+{
+ "ad": "Fizyoloji",
+ "kod": "3510104",
+ "yy": 2,
+ "akts": 4.0,
+ "haftalar": [
+  "Fizyolojiye giriş ve temel kavramlar",
+  "Homeostasis kavramını ve fizyolojik düzenleme mekanizmaları",
+  "Hücre fizyolojisi.",
+  "Sinir fizyolojisi",
+  "Kas fizyolojisi.",
+  "Kan fizyolojisi",
+  "Dolaşım sistemi fizyolojisi",
+  "Solunum sistemi fizyolojisi",
+  "Sindirim sistemi metabolizma fizyolojisi",
+  "Endokrin sistem fizyolojisi",
+  "Boşaltım sistemi fizyolojisi",
+  "Duyu sistemi fizyolojisi.",
+  "Merkezi sinir sistemi fizyolojisi",
+  "Bağışıklık sistemi fizyolojisi"
+ ],
+ "ciktilar": [
+  "Organizmanın bölümlerini (hücre-doku-organ-sistem) listeler.",
+  "Bu bölümler arasındaki iletişimi ve bir bütün olarak organizmanın çevreyle olan ilişkisini açıklar.",
+  "Yaşamın başlangıcından itibaren gelişimi sağlayan fiziksel etkenleri tanımlar.",
+  "Yaşamın başlangıcından itibaren gelişimi sağlayan kimyasal etkenleri tanımlar.",
+  "Canlılığı sürdüren çeşitli özellik ve mekanizmaları açıklar."
+ ],
+ "dersler": [
+  "hemsirelik-fizyoloji"
+ ],
+ "klasor": "icerik/ortak/fizyoloji"
+}

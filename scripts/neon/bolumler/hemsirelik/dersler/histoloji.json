@@ -1,0 +1,33 @@
+{
+ "ad": "Histoloji",
+ "kod": "3510107",
+ "yy": 1,
+ "akts": 3.0,
+ "haftalar": [
+  "Histolojiye giriş",
+  "Hücre sınıflandırılması, genel özellikleri",
+  "İnsandaki farklı hücre tiplerinin ortak yapısal özellikleri",
+  "Hücre zarı, çekirdek, sitoplazma ve organeller",
+  "Hücre zarı, çekirdek, sitoplazma ve organeller(devamı)",
+  "Doku sınıflandırması, genel özellikleri",
+  "Doku sınıflandırması, genel özellikleri(devamı)",
+  "Epitel dokusu sınıflandırılması ve özellikleri",
+  "Bağ doku histolojisi",
+  "Kanı oluşturan  hücreler ve ekstrasellüler matriks özellikleri",
+  "Kıkırdak doku tipleri ve özellikleri",
+  "Kemik dokusu",
+  "Kas dokunun sınıflandırılması ve özellikleri",
+  "Sinir dokusu"
+ ],
+ "ciktilar": [
+  "Histolojnin kapsamını kavrar.",
+  "İnsandaki farklı hücre tiplerinin ortak yapısal özelliklerini kavrar.",
+  "Hücre zarı, çekirdek, sitoplazma ve organeller ışık ve elektron mikroskobu düzeyinde inceler.",
+  "Histolojik özellikleri kavrar.",
+  "Hücreleri sınıflandırır"
+ ],
+ "dersler": [
+  "hemsirelik-histoloji"
+ ],
+ "klasor": "icerik/ortak/histoloji"
+}

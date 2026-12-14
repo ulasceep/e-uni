@@ -1,0 +1,33 @@
+{
+ "ad": "Kariyer Planlama",
+ "kod": "9010034",
+ "yy": 2,
+ "akts": 2.0,
+ "haftalar": [
+  "Kariyer planlama dersi nedir? Kariyer merkezi nedir? Kariyer merkezinin yarar sağlayacağı konular nelerdir?  Kariyer Merkezlerinden nasıl faydalanılır?",
+  "Zekâ ve kişilik nedir? Zekâ ve kişiliğin kariyer ile bağlantısı nedir?",
+  "Bilgi, beceri, yetenek, yetkinlik kavramları nelerdir? Bu kavramların kariyer ile bağlantısı nedir?",
+  "İnce beceriler ve teknik beceriler nedir? Öğrencilerin neden bu becerilere ihtiyacı var?",
+  "Kariyer ve kariyer ile ilişkili kavramların açıklanması.",
+  "Üniversite hayatı boyunca öğrencilerin kariyerlerine katkı sağlamak için yapabilecekleri faaliyetlerin açıklanması. (Akademik, sosyal, sanatsal ve sportif etkinlikler)",
+  "Ulusal sivil toplum kuruluşları faaliyetleri ve gönüllü çalışma olanakları. Sivil toplum kuruluşu çalışanlarından öğrencilere üniversite hayatlarını nasıl geçirmeleri gerektiği konusunda tavsiyeler",
+  "Uluslararası sivil toplum kuruluşları faaliyetleri ve gönüllü çalışma olanakları. Sivil toplum kuruluşu çalışanlarından öğrencilere üniversite hayatlarını nasıl geçirmeleri gerektiği konusunda tavsiyeler",
+  "Kamu sektörü çalışanlarından kariyer hikâyeleri hakkında bilgilendirme ve öğrencilere üniversite hayatlarını nasıl geçirmeleri gerektiği konusunda tavsiyeler",
+  "Özel sektör çalışanlarından kariyer hikâyeleri hakkında bilgilendirme ve öğrencilere üniversite hayatlarını nasıl geçirmeleri gerektiği konusunda tavsiyeler",
+  "Akademisyenlerin kariyer hikâyeleri hakkında bilgilendirme ve öğrencilere üniversite hayatlarını nasıl geçirmeleri gerektiği konusunda tavsiyeler",
+  "Girişimcilerin kariyer hikâyeleri hakkında bilgilendirme ve öğrencilere üniversite hayatlarını nasıl geçirmeleri gerektiği konusunda tavsiyeler",
+  "Yetenek Kapısı nedir? Öğrenciler için faydası nedir? Yetenek kapısının kullanımı nasıldır? Özgeçmiş nasıl olmalıdır?",
+  "Bu derste öğrenciler Cumhurbaşkanlığı İnsan Kaynakları Ofisi tarafından hazırlanmış olan değerleme formu ile dersi değerlendirecektir."
+ ],
+ "ciktilar": [
+  "Zekâ, kişilik, bilgi, beceri, yetenek ve yetkinlik gibi kavramları tanımlar.",
+  "Zekâ, kişilik, bilgi, beceri, yetenek ve yetkinlik gibi kavramların kariyer ile olan bağlantısını açıklar.",
+  "Kamu sektörü, özel sektör, akademi, sivil toplum kuruluşları gibi sektörleri tanıyarak sektörler arası farklılıkları açıklar.",
+  "Uluslararası değişim programlarının kişisel gelişime ve akademik hayata sağlayacağı katkıları tartışır.",
+  "İstihdam alanları hakkında bilgi sahibi olur."
+ ],
+ "dersler": [
+  "hemsirelik-kariyer-planlama"
+ ],
+ "klasor": "icerik/ortak/kariyer-planlama"
+}

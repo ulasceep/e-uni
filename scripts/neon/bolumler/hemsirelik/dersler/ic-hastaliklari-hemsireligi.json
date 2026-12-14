@@ -1,0 +1,34 @@
+{
+ "ad": "İç Hastalıkları Hemşireliği",
+ "kod": "3510221",
+ "yy": 3,
+ "akts": 16.0,
+ "haftalar": [
+  "İç Hastalıkları Hemşireliğinde Temel Kavramlar",
+  "(Hitit sayfasında boş) Sıvı-elektrolit dengesi ve bozukluklarında hemşirelik bakımı",
+  "Solunum Sistemi Hastalıkları ve Solunum Sistemi Hastalıkları Olan Bireylerin Bakımı",
+  "Kardiyovasküler Sistemi Hastalıkları ve Kardiyovasküler Sistemi Hastalıkları Olan Bireylerin Bakımı",
+  "Böbrek Hastalıkları ve Böbrek Hastalıkları Olan Bireylerin Bakımı",
+  "Sinir Sistemi Hastalıkları ve Sinir Sistemi Hastalıkları Olan Bireylerin Bakımı",
+  "Gastrointestinal Sistem Hastalıkları ve GİS Hastalıkları Olan Bireylerin Bakımı",
+  "Bağışıklık Sistemi Hastalıkları ve Bağışıklık Sistemi Hastalıkları Olan Bireylerin Bakımı",
+  "Endokrin Sistemi Hastalıkları ve Endokrin Sistemi Hastalıkları Olan Bireylerin Bakımı",
+  "Kas, Eklem ve Bağ Dokusu Hastalıkları ve Kas, Eklem ve Bağ Dokusu Hastalıkları Olan Bireylerin Bakımı",
+  "Kan Hastalıkları ve Kan Hastalıkları Olan Bireylerin Bakımı",
+  "Onkoloji ve Onkolojik Sorunu Olan Bireylerin Bakımı",
+  "Metabolizma Hastalıkları ve Metabolizma Hastalığı Olan Bireylerin Bakımı",
+  "Geriatrik Gruplarda Gerontoloji"
+ ],
+ "ciktilar": [
+  "İç hastalıklarının temel kavramlarını açıklar",
+  "Dahili bilimler hastalıklarının etiyolojisi, belirti ve bulgularını sıralar",
+  "Akut ve kronik durumlarda hasta gereksinimlerini belirler.",
+  "Hastanın hemşirelik bakımı için bütüncül bir şekilde veri toplar ve hemşirelik bakım sorunlarını belirler.",
+  "Hasta ve ailenin katılımını sağlayacak şekilde hasta eğitimini planlar.",
+  "Bütüncül yaklaşımla bakım, tedavi ve rehabilitasyon uygulamalarını tartışır."
+ ],
+ "dersler": [
+  "hemsirelik-ic-hastaliklari-hemsireligi"
+ ],
+ "klasor": "icerik/ortak/ic-hastaliklari-hemsireligi"
+}

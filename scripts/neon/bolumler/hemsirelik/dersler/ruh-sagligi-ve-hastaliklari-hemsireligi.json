@@ -1,0 +1,33 @@
+{
+ "ad": "Ruh Sağlığı ve Hastalıkları Hemşireliği",
+ "kod": "3510409",
+ "yy": 7,
+ "akts": 16.0,
+ "haftalar": [
+  "Ruh sağlığı ve psikiyatri hemşireliğinin tarihçesi, tanımı, amacı, felsefesi, kavramsal çerçevesi, rolleri ve uygulama standartları.",
+  "İnsan ve davranışları, ruh sağlığı kavramı ve kültür.  Ortam tedavisi (terapötik ortam).",
+  "Psikiyatri hastalıklarında genel belirtiler ve sınıflandırılması",
+  "Ruh sağlığı ve psikiyatri hemşireliğinde terapötik iletişim ilke ve teknikleri",
+  "Kişilik gelişimi, insan gelişiminin sekiz evresi.",
+  "Psikofizyolojik bozukluğu olan bireyler ve hemşirelik yaklaşımı.",
+  "Anksiyete, somatoform ve dissosyatif bozukluğu olan bireyler ve hemşirelik yaklaşımı.",
+  "Organik mental bozukluğu olan bireyler ve hemşirelik yaklaşımı.",
+  "Çocuk ve ergenlerde görülen ruhsal bozukluklar ve hemşirelik yaklaşımı.",
+  "Seksüel bozukluğu olan bireyler ve hemşirelik yaklaşımı.",
+  "Ruh sağlığı ve psikiyatri alanında uygulanan tedavi yöntemleri ve hemşirenin sorumlulukları.",
+  "Dünyada ve ülkemizde toplum ruh sağlığı hizmetleri, psikiyatride rehabilitasyon.",
+  "Psikiyatride yasal yönler, hasta hakları ve etik konular.",
+  "Krize müdahale. Uyku bozukluğu olan bireyler ve hemşirelik yaklaşımı."
+ ],
+ "ciktilar": [
+  "Psikiyatri hemşireliğinin tanımı, amacı, felsefesi, ekip içindeki işlevleri (rolleri), standartları ve tarihsel gelişim sürecini tanımlar.",
+  "Ruhsal bozukluğu olan bireylere özel hemşirelik girişim ve becerilerini kullanır.",
+  "Psikiyatride önemli olan yasal konular ve etik konu/sorunları tanımlayabilir ve etik ilkelere uygun davranışlar gösterir.",
+  "Toplumda yaşayan bireylerin ruh sağlığını koruma, iyileştirme ve rehabilite etme aşamalarında gerekli hemşirelik girişimlerini yürütür.",
+  "Ruhsal yönden risk taşıyan bireylerin farkına varabilir ve gerekli girişimleri uygular."
+ ],
+ "dersler": [
+  "hemsirelik-ruh-sagligi-ve-hastaliklari-hemsireligi"
+ ],
+ "klasor": "icerik/ortak/ruh-sagligi-ve-hastaliklari-hemsireligi"
+}

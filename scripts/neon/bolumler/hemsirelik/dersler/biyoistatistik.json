@@ -1,0 +1,34 @@
+{
+ "ad": "Biyoistatistik",
+ "kod": "3510313",
+ "yy": 5,
+ "akts": 5.0,
+ "haftalar": [
+  "Biyoistatistik Temel kavramlar: Kitle, Örneklem ve Örnekleme vb.",
+  "Verilerin özetlenmesi sınıflandırılması ve grafik gösterimler.",
+  "Merkezi Eğilim Ölçüleri.",
+  "Yayılım ve Dağılım Ölçüleri.",
+  "Olasılık Dağılımları; Binom, Poisson ve Normal Dağılım.",
+  "Normallik Testleri: Ki-Kare Uygunluk ve Kolmogrov-Simirnov Testleri.",
+  "Hipotez Testi Temel Kavramları, Tek örneklem testleri, Örnekleme Yöntemleri ve Örneklem sayısı hesaplama.",
+  "Bağımsız iki örneğin karşılaştırılmalar: Bağımsız iki örneklem t testi ve Mann-Whitney U testi.",
+  "Bağımsız k grubun karşılaştırılması: Tek yönlü ANOVA ve Kruskal Wallis testi.",
+  "Bağımlı iki örneklem t testi ve Ki-Kare bağımsızlık testi.",
+  "Korelasyon ve regresyon Analizi.",
+  "Ki-Kare  Analizi",
+  "Kohort ve Vaka Kontrol Çalışmalarının analizleri.",
+  "Yaşam Analizleri: Yaşam tablosu yöntemi ve Kaplan Mailer yöntemi ve Cox Regresyon."
+ ],
+ "ciktilar": [
+  "İstatistik ve olasılıkla ile ilgili temel kavram ve hesaplamaları bilir.",
+  "Örnekleme yöntemlerini bilir ve örneklem sayısı hesaplar.",
+  "Veriye uygun olan istatistiksel analiz yöntemini belirler.",
+  "Parametrik ve Parametrik olmayan istatistik ve biyoistatistik yöntemleri bilir.",
+  "SPSS paket programını kullanarak veri analiz yapar.",
+  "Analizler sonucunda elde ettiği istatistik çıktılarını yorumlar."
+ ],
+ "dersler": [
+  "hemsirelik-biyoistatistik"
+ ],
+ "klasor": "icerik/ortak/biyoistatistik"
+}

@@ -1,0 +1,33 @@
+{
+ "ad": "Çocuk Sağlığı ve Hastalıkları Hemşireliği",
+ "kod": "3510312",
+ "yy": 6,
+ "akts": 16.0,
+ "haftalar": [
+  "Dünyada ve Ülkemizde Çocuk Sağlığının Durumu",
+  "Pediatri Hemşireliğinde Temel Kavramlar, Aşılama",
+  "Büyüme – Gelişme, Büyüme- Gelişme Bozuklukları, Beslenme",
+  "Solunum Sistemindeki Değişiklikler ve Hemşirelik Bakımı",
+  "Sindirim Sistemindeki Değişiklikler ve Hemşirelik Bakımı",
+  "Üriner Sistemdeki Değişiklikler ve Hemşirelik Bakımı",
+  "Yenidoğanların Sınıflandırılması: Normal Yenidoğan, Preterm, Postterm",
+  "YenidoğanlarınDahili Sorunları",
+  "Yenidoğanların Cerrahi Sorunları, Endokrin Sistemdeki Değişiklikler ve Hemşirelik Bakımı",
+  "Sinir Sistemindeki Değişiklikler ve Hemşirelik Bakımı",
+  "Hemotolojik Sistemdeki Değişiklikler ve Hemşirelik Bakımı",
+  "Pediatrik Onkoloji ve Hemşirelik Bakımı",
+  "Kas – İskelet Sistemindeki Değişiklikler",
+  "Hemşirelik Bakımı, Hemşirelik Bakım Planı, Fiziksel Ölçümler, Materyal Toplama, Vital Belirtilerin Ölçümü, İlaç Uygulama."
+ ],
+ "ciktilar": [
+  "Çocuk sağlığını ve hastalıkları tanımlar.",
+  "Çocuk sağlığının korunması, sürdürülmesi ve geliştirilmesine yönelik yaklaşımları açıklar.",
+  "Yaş dönemlerine göre çocuk sağlığını ve sağlıktan sapma durumlarını açıklar.",
+  "Yaşlara göre çocuğun büyüme-gelişmesini değerlendirir.",
+  "Çocuğun yaş dönemi özelliklerine uygun hemşirelik girişimlerini planlar ve uygular."
+ ],
+ "dersler": [
+  "hemsirelik-cocuk-sagligi-ve-hastaliklari-hemsireligi"
+ ],
+ "klasor": "icerik/ortak/cocuk-sagligi-ve-hastaliklari-hemsireligi"
+}

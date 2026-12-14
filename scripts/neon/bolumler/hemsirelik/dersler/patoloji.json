@@ -1,0 +1,34 @@
+{
+ "ad": "Patoloji",
+ "kod": "3510203",
+ "yy": 3,
+ "akts": 2.0,
+ "haftalar": [
+  "Hücrenin tanımı ve hücre adaptasyonu",
+  "Strese hücresel yanıt : Temel kavramlar, adaptasyon mekanizmaları",
+  "Protein, yağ, Karbonhidrat ve pigment metabolizması metabolizması bozuklukları sonrası görülen hücre dejenerasyonları",
+  "Hücre zedelenmesi ve hücre ölümünün nedenleri ve mekanizmaları, Hücre zedelenmesi ve hücre ölümünün morfolojisi",
+  "Akut inflamasyon",
+  "Kronik İnflamasyon",
+  "Doku tamiri, primer ve sekonder yara iyileşmesi",
+  "Hemodinamik bozukluklar (ödem, hiperemi, konjesyon ve hemoraji)",
+  "Tromboembolik hastalık , infaktüs ve şok",
+  "Neoplazi 1: Hücre büyüme ve diferansiyasyon bozuklukları, kanser etyopatogenezi, karsinogenez)",
+  "Neoplazi 2 : Adlandırma, benign ve malign tümörlerin özellikleri, malign tümörlerde derecelendirme, evreleme )",
+  "Neoplazi 3: (Kanserin laboratuvar tanısı ve Klinik modeller)",
+  "İnfeksiyöz hastalıkların patolojisi",
+  "İnfeksiyöz hastalıkların patolojisi"
+ ],
+ "ciktilar": [
+  "İncinmiş hücre ve dokuda meydana gelen yapısal değişiklikleri ve adaptasyon mekanizmalarını tanımlayabilecektir",
+  "Patoloji ve sitopatolojinin tanımını ve sağlık sistemindeki işlevini tanımlayabilecektir.",
+  "İnflamasyonun genel özelliklerini, tiplerini, morfolojik bulgularını, sistemik etkilerini, doku tamiri ve yara iyileşmesinin mekanizmalarını açıklayabilecektir",
+  "Hemodinamik bozuklukların, tromboembolik hastalıkların, Infarktüs ve sokun patogenezi ile morfolojik bulgularını açıklayabilecektir",
+  "Kanserin etyolojisini, moleküler temelini, nomenklatürünü, benign ve malign tümörlerin özelliklerini açıklayabilecektir",
+  "Infeksiyöz etken kategorilerini ve infeksiyöz hastalıkların patogenezini açıklayabilecektir"
+ ],
+ "dersler": [
+  "hemsirelik-patoloji"
+ ],
+ "klasor": "icerik/ortak/patoloji"
+}

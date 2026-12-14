@@ -1,0 +1,33 @@
+{
+ "ad": "Cerrahi Hastalıklar Hemşireliği",
+ "kod": "3510210",
+ "yy": 4,
+ "akts": 16.0,
+ "haftalar": [
+  "Cerrahi ve cerrahi hemşireliği",
+  "Sıvı-elektrolit ve asit baz dengesizlikleri",
+  "Yara ve yanıkta hemşirelik bakımı",
+  "Cerrahi aseptik teknikler ve hastane infeksiyonlarında hemşirenin rolü",
+  "Şok ve çoğul organ yetmezliği sendromunda hemşirelik bakımı",
+  "Ameliyat öncesi-sırası ve sonrası hemşirelik bakımı",
+  "Ürogenital sistem cerrahisi ve hemşirelik bakımı",
+  "Kardiyovasküler sistem cerrahisi ve hemşirelik bakımı",
+  "Sinir sistemi cerrahisi ve hemşirelik bakımı",
+  "Gastrointestinal sistemi cerrahisi ve hemşirelik bakımı",
+  "Solunum sistemi cerrahisi ve hemşirelik bakımı",
+  "Ortopedi hastalıkları cerrahisi ve hemşirelik bakımı",
+  "Endokrin sistem cerrahisi ve hemşirelik bakımı",
+  "Göz, kulak burun boğaz cerrahisi geçiren birey ve hemşirelik bakımı"
+ ],
+ "ciktilar": [
+  "Cerrahi hastasının genel sağlık durumunu ve farklı sistemlere ilişkin hastalıklarda gereksinimlerini, ilgili fizyolojik ve patofizyolojik süreçleri göz önünde bulundurarak tanımlar",
+  "Cerrahi hastasının gereksinimlerinin karşılanmasında öncelikleri belirler.",
+  "Cerrahi hastasının bakım sürecinde öncelikli gereksinimlerine göre bakım planını planlar.",
+  "Cerrahi hastasının ameliyat öncesi, sırası ve sonrası dönemlerde uygulanan hemşirelik bakımını düzenler.",
+  "Cerrahi hastasının bakım sürecinde öncelikli gereksinimlerine göre bakım planını uygular."
+ ],
+ "dersler": [
+  "hemsirelik-cerrahi-hastaliklar-hemsireligi"
+ ],
+ "klasor": "icerik/ortak/cerrahi-hastaliklar-hemsireligi"
+}

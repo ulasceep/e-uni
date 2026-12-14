@@ -1,0 +1,34 @@
+{
+ "ad": "Sağlık Politikaları ve Hemşirelik",
+ "kod": "3510420",
+ "yy": 8,
+ "akts": 2.0,
+ "haftalar": [
+  "Sağlık Politikası Çeşitleri (Kamu Anlayışı)",
+  "Sağlık Politikası Çeşitleri (Piyasa Anlayışı)",
+  "Sağlık Politikası Çeşitleri (Koruyucu Anlayış)",
+  "Sağlık Politikası Çeşitleri (Tedavici Anlayış)",
+  "İngiltere Sağlık Politikaları",
+  "Birleşik Devletler Sağlık Politikaları",
+  "Avrupa Birliği Sağlık Politikaları",
+  "Küba Sağlık Politikaları",
+  "Türkiye’de Sağlık Politikaları ve Hemşirelik",
+  "Sağlıkta Dönüşüm sonrası Sağlık Politikaları ve Hemşirelik",
+  "Aile Hekimliği ve Hemşirelik",
+  "Türkiye’de Hemşireliğin Gündemi",
+  "Türkiye’de Hemşireliğin Gündemi",
+  "Türkiye’de Hemşireliğin Gündemi"
+ ],
+ "ciktilar": [
+  "Sağlık Politikalarının dünyadaki uygulamalarını, çeşitlerini ve toplum açısından önemini anlayabilir.",
+  "Sağlık Politikalarının olumlu ve eksik yönleri arasında bağlantı kurabilir.",
+  "Ulusal Sağlık Politikalarının nasıl uygulanması gerektiğini analiz edebilir.",
+  "Sağlık Politikalarında yaşanan değişikliklerin hemşirelik mesleğine etkilerini analiz edebilir.",
+  "Sağlık politikalarının geliştirilmesi konusunda hemşireliğin önemini kavrar.",
+  "Sağlık politikalarının toplum sağlının geliştirilmesi üzerine etkilerini tartışır"
+ ],
+ "dersler": [
+  "hemsirelik-saglik-politikalari-ve-hemsirelik"
+ ],
+ "klasor": "icerik/ortak/saglik-politikalari-ve-hemsirelik"
+}

@@ -1,0 +1,33 @@
+{
+ "ad": "Hemşirelikte Araştırma",
+ "kod": "3510316",
+ "yy": 6,
+ "akts": 4.0,
+ "haftalar": [
+  "Hemşirelik disiplini, bilim ve araştırma",
+  "Hemşirelik araştırmalarında etik",
+  "Bilimsel araştırmaların planlanması",
+  "Nitel araştırmalar",
+  "Nicel araştırmalar",
+  "Veri toplama yöntemleri",
+  "Evren ve örnekleme",
+  "Veri denetimi",
+  "Bilimsel araştırmalarda tabloların oluşturulması",
+  "Bilimsel araştırmalarda grafiklerin oluşturulması",
+  "Literatür tarama",
+  "Araştırma raporlarının hazırlanması",
+  "Orijinal araştırma örneklerinin incelenmesi",
+  "Derleme araştırma örneklerinin incelenmesi"
+ ],
+ "ciktilar": [
+  "Bilimsel araştırma sürecini açıklar.",
+  "Bilimsel araştırma yöntemlerini ve istatistiksel teknikleri kullanarak sağlık alanında araştırma yapar.",
+  "Bilimsel araştırmaları yorumlar.",
+  "Araştırmanın giriş, genel bilgiler ve yöntem bölümünü yazılı hazırlar.",
+  "Araştırmanın ön uygulamasını yapar."
+ ],
+ "dersler": [
+  "hemsirelik-hemsirelikte-arastirma"
+ ],
+ "klasor": "icerik/ortak/hemsirelikte-arastirma"
+}

@@ -1,0 +1,33 @@
+{
+ "ad": "Hemşirelikte Kişilerarası İlişkiler",
+ "kod": "3510108",
+ "yy": 2,
+ "akts": 2.0,
+ "haftalar": [
+  "Hemşire-hasta ilişkisinin ögeleri, hemşire hasta etkileşiminin çeşitleri",
+  "İnsan-insana ilişki ve mesleki ilişki",
+  "İletişim ve çeşitleri",
+  "İletişimi etkileyen değişkenler",
+  "Sözcüklerin özel ve genel anlamaları",
+  "Sözsüz mesajlar ve anlamların sözlü paylaşılması",
+  "Hastanın ilk iletişimi ve hemşire olarak dikkat edilmesi gereken ipuçları",
+  "Hemşire-hasta ilişkisinde iletişimin amaçları",
+  "Empati ve hastanın davranışını anlamak",
+  "Empati basamakları",
+  "Yapıcı ve yıkıcı tepkiler: sen dili- ben dili",
+  "Yardım edici (terapötik) ilişkinin temel ögeleri",
+  "Hemşire-hasta iletişimini kolaylaştıran (tedavi edici) teknikler",
+  "İletişimi engelleyen tedavi edici olmayan teknikler"
+ ],
+ "ciktilar": [
+  "İletişimi ve çeşitlerini tanımlar.",
+  "Hasta-hemşire ilişkisinde iletişimin önemini açıklar.",
+  "İletişimi etkileyen faktörleri sınıflandırır.",
+  "İletişimi engelleyen tedavi edici olmayan teknikleri analiz eder.",
+  "Tedavi edici iletişim tekniklerini uygular."
+ ],
+ "dersler": [
+  "hemsirelik-hemsirelikte-kisilerarasi-iliskiler"
+ ],
+ "klasor": "icerik/ortak/hemsirelikte-kisilerarasi-iliskiler"
+}

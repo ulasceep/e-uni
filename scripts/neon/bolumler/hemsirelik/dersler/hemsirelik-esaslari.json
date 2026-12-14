@@ -1,0 +1,34 @@
+{
+ "ad": "Hemşirelik Esasları",
+ "kod": "3510118",
+ "yy": 2,
+ "akts": 17.0,
+ "haftalar": [
+  "İnsan ve temel insan gereksinimleri, Sağlık Kavramı, Hastalık Kavramı, Hemşirelik ve Bakım Kavramı",
+  "Enfeksiyon Kontrolü ve Hemşirenin Rolü",
+  "Yaşam Bulguları",
+  "Hareket Gereksinimi",
+  "Hijyen Gereksinimi",
+  "İlaçlar ve Uygulama Yöntemleri",
+  "Sıvı gereksinimi",
+  "Solunum ve Beslenme Gereksinimi",
+  "Üriner ve Bağırsak Boşaltım Gereksinimi",
+  "Perioperatif hemşirelik bakımı",
+  "Sıcak soğuk uygulamalar",
+  "Uyku Ve Dinlenme Gereksinimi",
+  "Birey ve Hastane Ortamı, Hasta güvenliği,",
+  "Sağlığın değerlendirilmesi, Hemşirelik Süreci"
+ ],
+ "ciktilar": [
+  "Hemşirelik bakımına ilişkin temel kavram, ilke ve yöntemleri açıklar.",
+  "Sağlık ekibinin üyesi olarak sağlıklı/hasta bireyin bakımında hemşirenin rollerini açıklar.",
+  "Temel insan gereksinimleri doğrultusunda sağlıklı / hasta bireye verilecek bakım uygulamalarına ilişkin bilgileri sentezler.",
+  "Bireyin sağlık bakım ortamına kabulünden taburculuğuna kadar olan süreçte hemşirelik bakım uygulamalarını planlar.",
+  "Hemşirelik sürecini kullanarak sağlıklı/hasta bireyin bakım sürecini uygular.",
+  "Hemşirelik bakımında hemşirelik sürecinin kullanılmasının önemini tartışır."
+ ],
+ "dersler": [
+  "hemsirelik-hemsirelik-esaslari"
+ ],
+ "klasor": "icerik/ortak/hemsirelik-esaslari"
+}

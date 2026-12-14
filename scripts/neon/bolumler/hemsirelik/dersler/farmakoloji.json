@@ -1,0 +1,34 @@
+{
+ "ad": "Farmakoloji",
+ "kod": "3510205",
+ "yy": 3,
+ "akts": 3.0,
+ "haftalar": [
+  "İlaçların emilimi, dağılımı ve atılımı",
+  "Gastrointestinal Sistem İlaçları",
+  "Non-Streoid Analjezik Antienflamatuar İlaçlar",
+  "Kemoterapotik İlaçlar",
+  "Kemoterapotik İlaçlar",
+  "Kemoterapotik İlaçlar",
+  "Santral Sinir Sistemi İlaçları",
+  "Kardiyovasküler Sistem İlaçları",
+  "Kardiyovasküler Sistem İlaçları",
+  "Diüretik İlaçlar",
+  "Solunum Sistemine Etkili İlaçlar",
+  "Endokrin Sistem İlaçları",
+  "Endokrin Sistem İlaçları",
+  "Opiod Analjezikler ve Anestezikler"
+ ],
+ "ciktilar": [
+  "Öğrenci ilaç gruplarını, etki ve yan etkilerini, nasıl kullanıldıklarını bilir",
+  "Farmakoloji ile ilgili temel kavramları tanımlar.",
+  "İlaçların uygulama yollarını sıralar.",
+  "İlacın vücuda girdikten sonra geçirdiği absorpsiyon, dağılım, metabolizma ve itrah aşamalarının bilip bu bilgilerin pratik önemini açıklar.",
+  "İlaç etki mekanizmalarını yorumlar.",
+  "İlaç etkileşimleri ile ilaçların advers ve toksik etkilerini ayırt eder."
+ ],
+ "dersler": [
+  "hemsirelik-farmakoloji"
+ ],
+ "klasor": "icerik/ortak/farmakoloji"
+}

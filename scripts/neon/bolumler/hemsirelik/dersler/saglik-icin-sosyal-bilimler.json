@@ -1,0 +1,33 @@
+{
+ "ad": "Sağlık İçin Sosyal Bilimler",
+ "kod": "3510218",
+ "yy": 4,
+ "akts": 4.0,
+ "haftalar": [
+  "Toplumsal bir bilim olarak sosyoloji",
+  "Sosyolojik yaklaşımlar",
+  "İnsan ve toplum",
+  "Toplumsal yapı",
+  "Toplumsal kurumlar",
+  "Toplumsal değişme",
+  "Toplumsal hareketlilik",
+  "Sosyolojinin konusu olarak sağlık",
+  "Kültür ve sağlık",
+  "Sağlık ve eşitsizlikler",
+  "Göç ve kültür",
+  "Modern toplumun sağlık sorunları",
+  "Sağlık hizmetlerindeki sorunlar",
+  "Popüler söylem kültürü ve sağlık"
+ ],
+ "ciktilar": [
+  "İçinde bulunduğu toplumun kültürel yapısı ve değerlerini açıklar.",
+  "Sağlık ve hastalığın bireyler ve toplum üzerindeki etkilerini sosyolojik kavramlarla değerlendirir.",
+  "Toplumsal cinsiyet, sınıf, etnik köken gibi faktörlerin sağlık üzerindeki etkilerini kavrayabilir ve bu eşitsizlikleri analiz eder.",
+  "Farklı sağlık sistemlerini ve politikalarını sosyolojik bir çerçevede karşılaştırabilir ve eleştirel bir bakış açısı gelişir.",
+  "Toplumların sağlık davranışlarını şekillendiren normları analiz ederek bireylerin sağlıkla ilgili tutum ve davranışlarını daha iyi ayırt eder."
+ ],
+ "dersler": [
+  "hemsirelik-saglik-icin-sosyal-bilimler"
+ ],
+ "klasor": "icerik/ortak/saglik-icin-sosyal-bilimler"
+}

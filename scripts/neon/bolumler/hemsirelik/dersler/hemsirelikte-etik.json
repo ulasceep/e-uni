@@ -1,0 +1,33 @@
+{
+ "ad": "Hemşirelikte Etik",
+ "kod": "3510318",
+ "yy": 6,
+ "akts": 2.0,
+ "haftalar": [
+  "Deontolojide Temel Kavramlar",
+  "Yönetmelikler ve Deontoloji Tüzüğü",
+  "Sağlık Mesleklerinin Tarihi Gelişimi ve Deontolojisi",
+  "İnsan Hakları ve Hasta Hakları",
+  "Uygulamalarda İnsan Hakları ve Hasta Hakları",
+  "Etik Kavramlar",
+  "Etik İlkeler",
+  "Tıpta Etik Tartışmaya Yol Açabilen Durumlar",
+  "Tıpta Etik Tartışmaya Yol Açabilen Durumların Çözüm Önerileri",
+  "Mesleklere Özgü Etik Konular",
+  "İletişim ve İletişimde Yaşanan Etik Sorunlar",
+  "Sağlık Çalışanlarının Hakları",
+  "Hastaların Sorumlulukları",
+  "İlgili Tüzük ve Yönetmelikler"
+ ],
+ "ciktilar": [
+  "Etik ile ilgili temel kavramları belirler.",
+  "Hemşirelik mesleğinin tarihini ve etik değerlerini açıklar.",
+  "Mesleği etik sorumluluk anlayışı içinde insan haklarına saygı göstererek hemşirelik bakım planı tasarlar.",
+  "Etik karar verme becerisini ile problem çözer.",
+  "Etik problemlerin özelliklerini açıklar."
+ ],
+ "dersler": [
+  "hemsirelik-hemsirelikte-etik"
+ ],
+ "klasor": "icerik/ortak/hemsirelikte-etik"
+}

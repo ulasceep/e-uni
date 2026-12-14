@@ -1,0 +1,33 @@
+{
+ "ad": "Anatomi",
+ "kod": "3510119",
+ "yy": 1,
+ "akts": 7.0,
+ "haftalar": [
+  "Genel anatomi bilgisi",
+  "Terminoloji",
+  "İskelet sistemi",
+  "Kas sistemi",
+  "Eklem sistemi",
+  "Solunum sistemi",
+  "Dolaşım sistemi",
+  "Sindirim sistemi",
+  "Boşaltım sistemi",
+  "Üreme sistemi(kadın)",
+  "Üreme sistemi(erkek",
+  "Endokrin sistemi",
+  "Sinir sistemi",
+  "Duyu organları"
+ ],
+ "ciktilar": [
+  "Tüm sistemlere ait yapıların morfolojisini tanımlar.",
+  "Organların fonksiyonlarını tanımlar.",
+  "Klinik çalışma sırasında anatomik yapıları saptayabilecek düzeyde bilgi sahibi olur.",
+  "Alanında elde ettiği bilgileri analiz ve sentez yapma becerisine sahip olur.",
+  "Öğrendiği bilgileri kullanarak araştırma sonuçlarını yorumlar"
+ ],
+ "dersler": [
+  "hemsirelik-anatomi"
+ ],
+ "klasor": "icerik/ortak/anatomi"
+}

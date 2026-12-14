@@ -1,0 +1,34 @@
+{
+ "ad": "İş Sağlığı ve Güvenliği",
+ "kod": "3510422",
+ "yy": 8,
+ "akts": 2.0,
+ "haftalar": [
+  "İş güvenliğinin tanımı, iş güvenliğinin önemi, İş güvenliğinin amacı",
+  "Meslek hastalığı,",
+  "İş yeri düzeni bakımından işçi sağlığı,",
+  "El aletleri bakımından işçi sağlığı",
+  "Kaza ve yaralanma",
+  "İş kazasını meydana getiren nedenler",
+  "Binalarda güvenliği tehdit edici unsurlar, sıhhi tesisatlar, elektrik tesisatları,",
+  "Isıtma ve havalandırma tesisatları",
+  "Çeşitli meslek alanlarındaki tipik iş kazaları,  azaların iş gücüne ve ekonomiye etkileri",
+  "Ortak güvenlik önlemleri, genel güvenlik, kişi güvenliği, tezgâh ve cihaz güvenliği",
+  "Koruyucu kıyafetler, koruyucu araçlar, makinelere takılan koruyucu aparatlar",
+  "Güvenlik renkleri, kaza raporları",
+  "İş kazalarında yapılacak hukuki işlemler",
+  "İş güvenliği mevzuatı"
+ ],
+ "ciktilar": [
+  "İş güvenliğinin tanımını yapar.",
+  "İş Kazasını Meydana Getiren Nedenleri sıralar",
+  "Kazaların İş Gücüne ve Ekonomiye Etkilerini açıklar.",
+  "İş Kazalarında Yapılacak Hukuki İşlemleri bilir.",
+  "Ortak Güvenlik Önlemlerini sıralar.",
+  "İş Güvenliği Mevzuatını bilir."
+ ],
+ "dersler": [
+  "hemsirelik-is-sagligi-ve-guvenligi"
+ ],
+ "klasor": "icerik/ortak/is-sagligi-ve-guvenligi"
+}

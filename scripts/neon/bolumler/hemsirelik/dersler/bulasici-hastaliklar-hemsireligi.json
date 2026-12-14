@@ -1,0 +1,33 @@
+{
+ "ad": "Bulaşıcı Hastalıklar Hemşireliği",
+ "kod": "3510228",
+ "yy": 4,
+ "akts": 2.0,
+ "haftalar": [
+  "Bulaşıcı hastalıkların tanımı, önemi ve tarihçesi",
+  "Bulaşıcı hastalıkların bildirimi ve sürveyans",
+  "Bulaşıcı hastalıklarla ilgili terimler, izolasyon ve önlemler",
+  "Enfeksiyon etkenlerinin özellikleri ve enfeksiyon tipleri",
+  "Enfeksiyon zinciri",
+  "Solunum ve damlacık yoluyla bulaşan hastalıklar ve hemşirelik bakımları",
+  "Sindirim sistemi yoluyla bulaşan hastalıklar ve hemşirelik bakımları",
+  "Deri ve mukoza teması yoluyla bulaşan hastalıklar ve hemşirelik bakımları",
+  "Zoonotik yolla bulaşan hastalıklar ve hemşirelik bakımları",
+  "Vektörel yolla bulaşan hastalıklar ve hemşirelik bakımları",
+  "Kan yoluyla bulaşan hastalıklar ve hemşirelik bakımları",
+  "Cinsel yolla bulaşan hastalıklar ve hemşirelik bakımları",
+  "Nozokomiyal enfeksiyonlar ve hemşirelik bakımı",
+  "Bulaşıcı hastalıklarda savunma ve bağışıklama"
+ ],
+ "ciktilar": [
+  "Enfeksiyon kavramını bilir ve bulaşıcı hastalıkların genel özelliklerine ilişkin bilgileri tanımlar.",
+  "Bulaşıcı hastalıkları bilir ve bulaşma yollarına ilişkin bilgileri kavrar.",
+  "Bulaşıcı hastalıkların korunma ve kontrol yöntemlerine karşı bilinç geliştirir.",
+  "Hastalıklara karşı korunmada immün sistemin önemini kavrar.",
+  "Bulaşıcı hastalıklarda hemşirelik bakımını bilir ve nasıl uygulayacağını kavrar."
+ ],
+ "dersler": [
+  "hemsirelik-bulasici-hastaliklar-hemsireligi"
+ ],
+ "klasor": "icerik/ortak/bulasici-hastaliklar-hemsireligi"
+}
