@@ -44,6 +44,57 @@ export function notBasliklari(md: string): { id: string; metin: string }[] {
     .map((metin) => ({ id: baslikId(metin), metin }));
 }
 
+export type NotSayfasi = { md: string; baslik: string; idler: string[] };
+
+/**
+ * Notu "sayfa sayfa" okuma için ## başlıklarından böler. Başlıktan önceki giriş ilk bölüme eklenir;
+ * çok uzun bölüm ### başlıklarından ikiye-üçe ayrılır (her parça "(devam)" başlığıyla gösterilir).
+ */
+export function notSayfalari(md: string, enUzun = 6000): NotSayfasi[] {
+  const satirlar = md.replace(/\r\n/g, "\n").split("\n");
+  const bolumler: { baslik: string; satirlar: string[] }[] = [];
+  let giris: string[] = [];
+  let kodIcinde = false;
+  for (const s of satirlar) {
+    if (s.trim().startsWith("```")) kodIcinde = !kodIcinde;
+    if (!kodIcinde && /^## /.test(s)) bolumler.push({ baslik: s.slice(3).trim(), satirlar: [s] });
+    else if (bolumler.length) bolumler[bolumler.length - 1].satirlar.push(s);
+    else giris.push(s);
+  }
+  // İlk # başlığı sayfada zaten gösteriliyor; geri kalan giriş metni varsa ilk bölüme katılır
+  giris = giris.filter((s) => !/^# /.test(s));
+  if (!bolumler.length) return [{ md, baslik: "Ders notu", idler: [] }];
+  if (giris.some((s) => s.trim())) bolumler[0].satirlar = [...giris, "", ...bolumler[0].satirlar];
+
+  const sayfalar: NotSayfasi[] = [];
+  for (const b of bolumler) {
+    const id = baslikId(b.baslik);
+    const metin = b.satirlar.join("\n");
+    if (metin.length <= enUzun) { sayfalar.push({ md: metin, baslik: b.baslik, idler: [id] }); continue; }
+    // ### başlıklarında böl, parçaları enUzun'u aşmayacak şekilde birleştir
+    const parcalar: string[][] = [[]];
+    let kod = false;
+    for (const s of b.satirlar) {
+      if (s.trim().startsWith("```")) kod = !kod;
+      if (!kod && /^### /.test(s) && parcalar[parcalar.length - 1].length) parcalar.push([]);
+      parcalar[parcalar.length - 1].push(s);
+    }
+    let birikim: string[] = [];
+    const grup: string[][] = [];
+    for (const p of parcalar) {
+      if (birikim.length && [...birikim, ...p].join("\n").length > enUzun) { grup.push(birikim); birikim = []; }
+      birikim = [...birikim, ...p];
+    }
+    if (birikim.length) grup.push(birikim);
+    grup.forEach((g, i) => sayfalar.push({
+      md: i === 0 ? g.join("\n") : [`## ${b.baslik} (devam)`, ...g].join("\n"),
+      baslik: i === 0 ? b.baslik : `${b.baslik} (devam)`,
+      idler: i === 0 ? [id] : [],
+    }));
+  }
+  return sayfalar;
+}
+
 export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string; ilkBaslikGizle?: boolean }) {
   anahtarSayaci = 0;
   const satirlar = md.replace(/\r\n/g, "\n").split("\n");

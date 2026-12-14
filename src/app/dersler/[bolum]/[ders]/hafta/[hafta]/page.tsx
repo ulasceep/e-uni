@@ -2,9 +2,10 @@ import Link from "next/link";
 import Ikon from "@/components/Ikon";
 import { notFound, redirect } from "next/navigation";
 import Yol from "@/components/Yol";
-import NotGosterici, { notBasliklari } from "@/components/NotGosterici";
+import NotGosterici, { notBasliklari, notSayfalari } from "@/components/NotGosterici";
+import SayfaliNot, { type AraSoru } from "./SayfaliNot";
 import DersVideolari from "@/components/DersVideosu";
-import { bolumGetir, dersGetir, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
+import { bolumGetir, dersGetir, dersSorulari, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
 import { bolumErisimi, profilGerekli } from "@/lib/uyelik";
 import { dersHaftaErisimi } from "@/lib/dersErisimi";
@@ -37,12 +38,31 @@ export default async function DersNotu({ params }: P) {
   const sonraki = mufredat.haftalar.find((h) => h.hafta === no + 1);
   const testVar = aiHazirMi() || (sayilar.get(no) ?? 0) > 0;
   const basliklar = hafta.not ? notBasliklari(hafta.not) : [];
+  const sayfalar = hafta.not ? notSayfalari(hafta.not) : [];
+  // Sayfalar arasına serpiştirilen "Anladın mı?" soruları: haftanın kolay test soruları (her 3 sayfada bir)
+  const araSoruSayisi = Math.floor((sayfalar.length - 1) / 3);
+  const araSorular: AraSoru[] = araSoruSayisi > 0
+    ? (await dersSorulari(ders.id, [no]))
+        .filter((s) => s.zorluk === "kolay" && s.tip !== "klasik")
+        .sort((x, y) => (x.id < y.id ? -1 : 1))
+        .slice(0, araSoruSayisi)
+        .map((s) => ({ metin: s.metin, siklar: s.siklar, dogru: s.dogru, aciklama: s.aciklama }))
+    : [];
   const dersHref = `/dersler/${bolum.id}/${ders.id}`;
   const haftaHref = (h: number) => `${dersHref}/hafta/${h}`;
   const videoYok = !hafta.videolar?.length;
   const videoIstegi = videoYok
     ? (await bolumIstekleri(bolum.id, oturum.kullaniciId)).find((i) => i.anahtar === istekAnahtari({ tur: "video", bolumId: bolum.id, dersId: ders.id, dersAdi: ders.ad, hafta: no }))
     : undefined;
+
+  // Okuma sonu: teste geçiş (sayfalı okumada yalnızca son sayfada görünür)
+  const okumaSonu = (
+            <div className="mt-10 rounded-3xl bg-[#1b3558] p-6 text-white">
+              <p className="text-lg font-bold">Konuyu bitirdin mi?</p>
+              <p className="mt-1 text-sm text-white/85">{testVar ? "Öğrendiklerini bu haftanın sorularıyla hemen test et." : "Bu haftanın soruları çok yakında eklenecek."}</p>
+              {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="mt-4 inline-flex items-center gap-2 rounded-full bg-yuzey px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-mavi-50">Bu haftanın testini çöz →</Link>}
+            </div>
+          );
 
   return (
     <div className="kapsayici py-10">
@@ -67,22 +87,25 @@ export default async function DersNotu({ params }: P) {
             </div>
           )}
           {hafta.not ? (
-            <NotGosterici md={hafta.not} />
+            <SayfaliNot
+              anahtar={`${ders.id}:${no}`}
+              sayfalar={sayfalar.map((sf) => <NotGosterici key={sf.baslik} md={sf.md} />)}
+              basliklar={sayfalar.map((sf) => sf.baslik)}
+              idler={sayfalar.map((sf) => sf.idler)}
+              sorular={araSorular}
+              son={okumaSonu}
+            />
           ) : (
-            <div className="py-6 text-center">
-              <Ikon ad="belge" boyut={32} className="mx-auto text-mavi-600" />
-              <p className="mt-2 text-lg font-bold">Bu haftanın ders notu hazırlanıyor</p>
-              <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Şimdilik konu başlıklarına göz atabilir{testVar ? ", haftanın testini çözebilirsin." : "sin."}</p>
-              <ul className="mx-auto mt-5 max-w-md list-disc space-y-1 pl-6 text-left text-slate-700">{hafta.altKonular.map((a) => <li key={a}>{a}</li>)}</ul>
-            </div>
+            <>
+              <div className="py-6 text-center">
+                <Ikon ad="belge" boyut={32} className="mx-auto text-mavi-600" />
+                <p className="mt-2 text-lg font-bold">Bu haftanın ders notu hazırlanıyor</p>
+                <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Şimdilik konu başlıklarına göz atabilir{testVar ? ", haftanın testini çözebilirsin." : "sin."}</p>
+                <ul className="mx-auto mt-5 max-w-md list-disc space-y-1 pl-6 text-left text-slate-700">{hafta.altKonular.map((a) => <li key={a}>{a}</li>)}</ul>
+              </div>
+              {okumaSonu}
+            </>
           )}
-
-          {/* Okuma sonu: teste geçiş */}
-          <div className="mt-10 rounded-3xl bg-[#1b3558] p-6 text-white">
-            <p className="text-lg font-bold">Konuyu bitirdin mi?</p>
-            <p className="mt-1 text-sm text-white/85">{testVar ? "Öğrendiklerini bu haftanın sorularıyla hemen test et." : "Bu haftanın soruları çok yakında eklenecek."}</p>
-            {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="mt-4 inline-flex items-center gap-2 rounded-full bg-yuzey px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-mavi-50">Bu haftanın testini çöz →</Link>}
-          </div>
 
           <nav className="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Haftalar arası geçiş">
             {onceki ? (
