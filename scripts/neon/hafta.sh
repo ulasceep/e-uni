@@ -23,6 +23,7 @@ J=$(realpath "$2"); NN=$(printf %02d $((10#$3)))
 oku(){ python3 -c "import json;d=json.load(open('$J'));print($1)"; }
 KL=$(oku "d['klasor']"); SLUG=$(basename $KL); AD=$(oku "d['ad']"); KONU=$(oku "d['haftalar'][$((10#$NN))-1]")
 D=$N/is/$SLUG-$NN; L=$N/log/$SLUG-$NN.log
+MD=$N/mufredat/$SLUG.json; mkdir -p $N/mufredat   # yeni dersin müfredatı ilk hafta yüklenene kadar depo dışında bekler
 log(){ echo "[$(date +%H:%M:%S)] $*" >> $L; }
 BAS=$(date +%s)
 durum(){  # panel için anlık durum: aşama + model
@@ -41,7 +42,7 @@ log "başladı: $AD $NN ($KONU)"; durum "basladi"
 # --- Yeni ders: önce 14 haftalık müfredat (ders başına bir kez) ---
 (
   flock 8
-  if [ ! -f $R/$KL/ders.json ]; then
+  if [ ! -f $R/$KL/ders.json ] && [ ! -f $MD ]; then
     durum "mufredat"
     M=$N/is/$SLUG-mufredat; rm -rf $M; mkdir -p $M
     cat > $M/istem.txt <<EOF
@@ -51,7 +52,7 @@ $(cat $J)
 EOF
     cagir "$MUFREDATCI" $M/istem.txt $M/cikti.txt || exit 3
     log "müfredat: $KULLANILAN"
-    python3 - $J $M/cikti.txt $R/$KL/ders.json <<'PY' >> $L 2>&1
+    python3 - $J $M/cikti.txt $MD <<'PY' >> $L 2>&1
 import json,sys,os
 d=json.load(open(sys.argv[1])); t=open(sys.argv[2]).read(); m=json.loads(t[t.find('['):t.rfind(']')+1])
 assert len(m)==14 and all(x['hafta']==i+1 and x['baslik'] and 4<=len(x['altKonular'])<=8 and 3<=len(x['ogrenmeHedefleri'])<=5 for i,x in enumerate(m)), "müfredat biçimi hatalı"
@@ -62,8 +63,9 @@ PY
   fi
 ) 8>$N/is/.$SLUG.kilit
 case $? in 3) log "müfredat için kota yok"; durum "kota-bekliyor"; exit 3;; esac
-[ -f $R/$KL/ders.json ] || { log "HATA: müfredat oluşturulamadı"; durum "basarisiz"; exit 1; }
-python3 -c "import json;print(json.dumps(json.load(open('$R/$KL/ders.json'))['mufredat'][$((10#$NN))-1],ensure_ascii=False,indent=1))" > $D/MUFREDAT-HAFTA.json
+[ -f $R/$KL/ders.json ] && MDY=$R/$KL/ders.json || MDY=$MD
+[ -f $MDY ] || { log "HATA: müfredat oluşturulamadı"; durum "basarisiz"; exit 1; }
+python3 -c "import json;print(json.dumps(json.load(open('$MDY'))['mufredat'][$((10#$NN))-1],ensure_ascii=False,indent=1))" > $D/MUFREDAT-HAFTA.json
 # Aynı dersin diğer haftalarındaki soru kökleri (tekrar olmasın)
 for f in $R/$KL/hafta-*.md; do [ -f "$f" ] && [ "$(basename $f)" != "hafta-$NN.md" ] && awk '/^\? /{getline; print FILENAME": "$0}' $f; done | sed "s#$R/$KL/##" > $D/ONCEKI-SORULAR.txt
 
@@ -132,6 +134,7 @@ for deneme in 1 2 3; do
   durum "kontrol"
   (
     flock 9
+    [ -f $R/$KL/ders.json ] || { mkdir -p $R/$KL; cp $MD $R/$KL/ders.json; }
     cp $D/not-$NN.md $D/hafta-$NN.md $R/$KL/
     cd $R
     K=$(grep -c '^? klasik' $KL/hafta-$NN.md)
@@ -149,6 +152,7 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" -- $KL src/lib/ortakIce
       echo TAMAM > $D/sonuc; exit 0
     fi
     rm -f $KL/not-$NN.md $KL/hafta-$NN.md
+    git ls-files --error-unmatch $KL/ders.json >/dev/null 2>&1 || rm -rf $KL   # ilk hafta geçmediyse boş ders depoya girmesin
     echo "$OUT" > $D/hatalar.txt; [ "$K" -lt 20 ] && echo "hafta-$NN.md içinde $K klasik soru var, en az 20 olmalı (eksik klasik soruları uygun bölümlere ekle)" >> $D/hatalar.txt
     exit 1
   ) 9>$N/is/.git.kilit
