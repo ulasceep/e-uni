@@ -1,0 +1,278 @@
+{
+  "dersler": [
+    "hemsirelik-histoloji"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Histolojiye giriş",
+      "altKonular": [
+        "Histolojinin tanımı, kapsamı ve tarihçesi",
+        "Ölçü birimleri, büyütme ve ayırma gücü",
+        "Işık mikroskobu türleri ve elektron mikroskobu",
+        "Doku takibi: fiksasyon, dehidratasyon, şeffaflandırma, gömme, kesit",
+        "Hematoksilen-eozin boyama, asidofili ve bazofili",
+        "Özel boyalar, histokimya ve immünohistokimya",
+        "Biyopsi örneğinin hemşire tarafından hazırlanması ve gönderilmesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Histolojinin kapsamını ve sağlık bilimlerindeki yerini açıklar",
+        "Işık ve elektron mikroskobunun ayırma gücü ve kullanım alanlarını karşılaştırır",
+        "Rutin doku takibinin basamaklarını sırasıyla açıklar",
+        "Hematoksilen-eozin boyamada bazofilik ve asidofilik yapıları ayırt eder",
+        "Biyopsi örneğini fiksasyon ve etiketleme kurallarına uygun gönderir"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Hücre sınıflandırılması, genel özellikleri",
+      "altKonular": [
+        "Hücre kuramı ve hücrenin temel işlevleri",
+        "Prokaryot ve ökaryot hücreler",
+        "Biçim, büyüklük ve çekirdek sayısına göre hücreler",
+        "Bölünme yeteneğine göre labil, stabil ve kalıcı hücreler",
+        "Hücre döngüsü, mitoz ve mayozun genel özellikleri",
+        "Kök hücreler ve farklılaşma",
+        "Hücresel uyum, apoptoz ve nekroz"
+      ],
+      "ogrenmeHedefleri": [
+        "Hücreleri biçim, büyüklük, çekirdek sayısı ve bölünme yeteneğine göre sınıflandırır",
+        "Prokaryot ve ökaryot hücre arasındaki farkları sayar",
+        "Kök hücre türlerini farklılaşma potansiyeline göre ayırt eder",
+        "Hücresel uyum mekanizmalarını ve hücre ölümü türlerini klinik örneklerle açıklar"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "İnsandaki farklı hücre tiplerinin ortak yapısal özellikleri",
+      "altKonular": [
+        "Ökaryot hücrenin genel planı: zar, sitoplazma, çekirdek",
+        "Zarlı ve zarsız organeller, sitozol ve inklüzyonlar",
+        "Hücre iskeleti: mikrotübüller, aktin filamentleri, ara filamentler",
+        "Sentrozom, sentriyoller ve hücre yüzeyi uzantılarına giriş",
+        "Protein salgılayan, steroid salgılayan ve iyon taşıyan hücrelerin yapısı",
+        "Emici, fagositik, kasılabilen ve uyarı ileten hücreler",
+        "Yapı-işlev ilişkisinin ışık mikroskobunda okunması"
+      ],
+      "ogrenmeHedefleri": [
+        "İnsan hücrelerinin ortak yapısal bileşenlerini sayar",
+        "Hücre iskeleti elemanlarını çap, yapı ve işlev yönünden karşılaştırır",
+        "Ara filament türlerinin hangi hücrede bulunduğunu ve tanısal önemini açıklar",
+        "Özelleşmiş hücrelerin yapısından işlevini çıkarır"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Hücre zarı, çekirdek, sitoplazma ve organeller",
+      "altKonular": [
+        "Plazma zarının akıcı mozaik modeli ve elektron mikroskobik görünümü",
+        "Zar lipitleri, zar proteinleri ve glikokaliks",
+        "Pasif ve aktif taşıma, osmoz ve klinik önemi",
+        "Endositoz, ekzositoz ve reseptör aracılı alım",
+        "Çekirdek zarfı ve çekirdek porları",
+        "Kromatin, kromozom, çekirdekçik ve Barr cisimciği"
+      ],
+      "ogrenmeHedefleri": [
+        "Plazma zarının yapısını ışık ve elektron mikroskobu düzeyinde açıklar",
+        "Zar taşıma mekanizmalarını enerji gereksinimine göre sınıflandırır",
+        "İzotonik, hipotonik ve hipertonik çözeltilerin hücreye etkisini yorumlar",
+        "Çekirdeğin bileşenlerini ve işlevlerini açıklar"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Hücre zarı, çekirdek, sitoplazma ve organeller (devamı)",
+      "altKonular": [
+        "Ribozomlar ve granüllü endoplazmik retikulum",
+        "Düz endoplazmik retikulum",
+        "Golgi kompleksi ve salgı yolu",
+        "Lizozomlar, endozomlar, otofaji ve proteazom",
+        "Peroksizomlar",
+        "Mitokondri ve mitokondriyal kalıtım",
+        "Organel hastalıklarına klinik örnekler"
+      ],
+      "ogrenmeHedefleri": [
+        "Organellerin ışık ve elektron mikroskobu görünümünü tanımlar",
+        "Salgı proteininin sentezden ekzositoza kadar izlediği yolu sıralar",
+        "Organellerin işlevlerini karşılaştırmalı olarak açıklar",
+        "Lizozomal depo hastalıkları ve mitokondri hastalıklarının yapısal temelini açıklar"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Doku sınıflandırması, genel özellikleri",
+      "altKonular": [
+        "Doku kavramı ve dört temel doku",
+        "Germ yaprakları ve dokuların embriyolojik kökeni",
+        "Mezenkim ve farklılaşma",
+        "Dört temel dokunun karşılaştırmalı genel özellikleri",
+        "Organın yapısı: parankim ve stroma",
+        "Dokuların damarlanması ve sinir desteği",
+        "Tümörlerin doku kökenine göre adlandırılması"
+      ],
+      "ogrenmeHedefleri": [
+        "Dört temel dokuyu tanımlar ve genel özelliklerini karşılaştırır",
+        "Dokuları embriyolojik kökenleriyle eşleştirir",
+        "Bir organda parankim ve stromayı ayırt eder",
+        "Tümör adlandırmasıyla doku kökeni arasındaki ilişkiyi kurar"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Doku sınıflandırması, genel özellikleri (devamı)",
+      "altKonular": [
+        "Hücre dışı matriks bileşenlerine genel bakış",
+        "Bazal membran: bazal lamina ve retiküler lamina",
+        "Hücreler arası bağlantı kompleksleri",
+        "Hücre-matriks bağlantıları ve adezyon molekülleri",
+        "Dokuların yenilenme yeteneği: rejenerasyon ve fibrozis",
+        "Yara iyileşmesinin evreleri, primer ve sekonder iyileşme",
+        "Yara iyileşmesini etkileyen etmenler ve hemşirelik bakımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Hücre dışı matriksin bileşenlerini ve dokulara göre farklılığını açıklar",
+        "Hücre bağlantılarını yapı ve işlev yönünden sınıflandırır",
+        "Dokuları yenilenme yeteneğine göre karşılaştırır",
+        "Yara iyileşmesinin evrelerini doku düzeyinde açıklar ve hemşirelik girişimleriyle ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Epitel dokusu sınıflandırılması ve özellikleri",
+      "altKonular": [
+        "Epitel dokusunun genel özellikleri ve polaritesi",
+        "Örtü epitellerinin sınıflandırılması ve vücuttaki örnekleri",
+        "Değişici epitel ve yalancı çok katlı epitel",
+        "Apikal yüzey özelleşmeleri: mikrovillus, stereosilyum, silyum",
+        "Bez epiteli: ekzokrin ve endokrin bezler",
+        "Salgılama mekanizmaları ve salgı türleri",
+        "Epitelin yenilenmesi, metaplazi ve klinik bağlantılar"
+      ],
+      "ogrenmeHedefleri": [
+        "Örtü epitellerini katman sayısı ve yüzey hücresi biçimine göre sınıflandırır",
+        "Epitel tiplerini vücuttaki yerleriyle eşleştirir",
+        "Apikal yüzey özelleşmelerini yapı ve işlev yönünden ayırt eder",
+        "Bezleri yapı, salgı ürünü ve salgılama mekanizmasına göre sınıflandırır",
+        "Epitel değişikliklerinin klinik önemini açıklar"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Bağ doku histolojisi",
+      "altKonular": [
+        "Bağ dokunun genel özellikleri ve işlevleri",
+        "Bağ doku hücreleri: fibroblast, makrofaj, mast hücresi, plazma hücresi, yağ hücresi",
+        "Kollajen, retiküler ve elastik lifler",
+        "Temel madde: glikozaminoglikanlar, proteoglikanlar, glikoproteinler",
+        "Bağ doku türleri: gevşek, sıkı düzensiz, sıkı düzenli",
+        "Yağ dokusu: beyaz ve kahverengi yağ dokusu",
+        "Retiküler ve mukoid bağ doku, ödem ve kollajen hastalıkları"
+      ],
+      "ogrenmeHedefleri": [
+        "Bağ doku hücrelerini yapı ve işlevlerine göre tanımlar",
+        "Bağ doku liflerini ve kollajen tiplerini bulunduğu yerlerle eşleştirir",
+        "Bağ doku türlerini sınıflandırır ve vücuttaki örneklerini verir",
+        "Ödem, skorbüt ve kalıtsal bağ doku hastalıklarının yapısal temelini açıklar"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Kanı oluşturan hücreler ve ekstrasellüler matriks özellikleri",
+      "altKonular": [
+        "Özelleşmiş bağ doku olarak kan, plazma ve serum",
+        "Eritrositlerin yapısı, hemoglobin ve eritrosit indeksleri",
+        "Granüllü lökositler: nötrofil, eozinofil, bazofil",
+        "Granülsüz lökositler: lenfosit ve monosit",
+        "Trombositler ve pıhtılaşmadaki rolü",
+        "Hematopoez ve kemik iliği",
+        "Tam kan sayımı yorumu ve hemşirelik bağlantısı"
+      ],
+      "ogrenmeHedefleri": [
+        "Kanın hücresel ve hücre dışı bileşenlerini açıklar",
+        "Kan hücrelerini periferik yaymadaki görünümlerine göre ayırt eder",
+        "Kan hücrelerinin yaklaşık normal değerlerini ve işlevlerini bilir",
+        "Hematopoez basamaklarını sıralar",
+        "Tam kan sayımındaki temel sapmaları hemşirelik girişimleriyle ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Kıkırdak doku tipleri ve özellikleri",
+      "altKonular": [
+        "Kıkırdak dokunun genel özellikleri",
+        "Kondroblast, kondrosit, lakuna ve izojen gruplar",
+        "Kıkırdak matriksi ve perikondriyum",
+        "Hiyalin kıkırdak",
+        "Elastik kıkırdak",
+        "Fibröz kıkırdak ve intervertebral disk",
+        "Kıkırdağın büyümesi, beslenmesi, onarımı ve yaşlanması"
+      ],
+      "ogrenmeHedefleri": [
+        "Kıkırdak dokunun yapısal özelliklerini açıklar",
+        "Üç kıkırdak tipini matriks, lif ve perikondriyum yönünden karşılaştırır",
+        "Kıkırdak tiplerini vücuttaki yerleriyle eşleştirir",
+        "Kıkırdağın onarım yeteneğinin sınırlı olmasının nedenlerini açıklar"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Kemik dokusu",
+      "altKonular": [
+        "Kemik matriksi: organik ve inorganik bileşenler",
+        "Kemik hücreleri: osteoprogenitör hücre, osteoblast, osteosit, osteoklast",
+        "Kompakt ve süngerimsi kemik, osteon yapısı",
+        "Periost ve endost",
+        "İntramembranöz ve endokondral kemikleşme, epifiz plağı",
+        "Kemiğin yeniden yapılanması ve hormonal denetim",
+        "Kırık iyileşmesi, osteoporoz, raşitizm ve hemşirelik bakımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Kemik hücrelerinin yapı ve işlevlerini açıklar",
+        "Kompakt kemiğin osteon düzenini tanımlar",
+        "Kemikleşme türlerini ve epifiz plağının zonlarını sıralar",
+        "Kemik metabolizmasını düzenleyen hormon ve vitaminleri açıklar",
+        "Kırık iyileşmesi ve kemik hastalıklarında hemşirelik girişimlerini doku düzeyindeki değişikliklerle ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Kas dokunun sınıflandırılması ve özellikleri",
+      "altKonular": [
+        "Kas dokusunun genel özellikleri ve terminolojisi",
+        "İskelet kası: bağ doku kılıfları, kas lifi, miyofibril",
+        "Sarkomer, bantlar ve kayan filamentler modeli",
+        "T tübülleri, sarkoplazmik retikulum ve nöromüsküler kavşak",
+        "Kas lifi tipleri ve rejenerasyon",
+        "Kalp kası ve interkalar diskler",
+        "Düz kas ve üç kas tipinin karşılaştırılması"
+      ],
+      "ogrenmeHedefleri": [
+        "Üç kas tipini yapı, yerleşim ve denetim yönünden karşılaştırır",
+        "Sarkomerin bantlarını ve kasılmada değişen bölgeleri açıklar",
+        "Uyarılma-kasılma eşleşmesinin yapısal temelini açıklar",
+        "Kas tiplerinin rejenerasyon yeteneğini klinik durumlarla ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Sinir dokusu",
+      "altKonular": [
+        "Sinir dokusunun genel özellikleri ve gelişimi",
+        "Nöronun yapısı: gövde, Nissl cisimcikleri, dendrit, akson",
+        "Nöronların sınıflandırılması",
+        "Sinapslar ve aksonal taşıma",
+        "Merkezi ve periferik sinir sistemi glia hücreleri",
+        "Miyelin, Ranvier boğumları ve periferik sinirin yapısı",
+        "Gri ve ak madde, kan-beyin bariyeri, sinir hasarı ve rejenerasyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Nöronun bölümlerini ve nöron tiplerini açıklar",
+        "Glia hücrelerini yerleşim ve işlevlerine göre ayırt eder",
+        "Miyelinleşmeyi merkezi ve periferik sinir sisteminde karşılaştırır",
+        "Periferik sinirin bağ doku kılıflarını sıralar",
+        "Sinir hasarından sonraki dejenerasyon ve rejenerasyonu açıklar"
+      ]
+    }
+  ],
+  "kismi": true
+}

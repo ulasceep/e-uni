@@ -1,0 +1,260 @@
+{
+  "dersler": [
+    "hemsirelik-biyokimya"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Biyokimyaya giriş - yaşam ortamı ve su",
+      "altKonular": [
+        "Biyokimyanın konusu, canlıyı oluşturan elementler ve fonksiyonel gruplar",
+        "Hücre yapısı ve biyomoleküllerin düzenlenişi (monomer-polimer ilişkisi)",
+        "Kovalent olmayan etkileşimler: hidrojen bağı, iyonik, van der Waals, hidrofobik etkileşim",
+        "Suyun yapısı ve çözücü özellikleri; ozmoz ve vücut sıvı bölmeleri",
+        "Suyun iyonlaşması, pH, pKa ve Henderson-Hasselbalch eşitliği",
+        "Tampon sistemleri, kanın pH'ı, asidoz ve alkaloz"
+      ],
+      "ogrenmeHedefleri": [
+        "Canlıyı oluşturan temel elementleri, fonksiyonel grupları ve biyomolekül sınıflarını sayar",
+        "Suyun yapısını yaşam için önemli özellikleriyle ilişkilendirir",
+        "pH, pKa ve tampon kavramlarını açıklar; Henderson-Hasselbalch eşitliğiyle basit hesap yapar",
+        "Bikarbonat tamponunun kan pH'ını korumadaki rolünü ve asit-baz bozukluklarının temelini açıklar"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Aminoasitler, peptitler ve proteinler",
+      "altKonular": [
+        "Aminoasitlerin genel yapısı ve stereokimyası (L-aminoasitler)",
+        "Yan zincire göre 20 standart aminoasidin sınıflandırılması; esansiyel aminoasitler",
+        "Aminoasitlerin iyonlaşması, zwitteriyon, titrasyon eğrisi ve izoelektrik nokta",
+        "Peptit bağı, peptitlerin adlandırılması ve biyolojik önemli peptitler",
+        "Proteinlerin sınıflandırılması (basit, bileşik, fibröz, globüler) ve işlevleri",
+        "Proteinlerin ayrılması ve analizi: diyaliz, kromatografi, elektroforez; plazma proteinleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Aminoasitleri yan zincirlerine göre sınıflandırır ve esansiyel aminoasitleri sayar",
+        "Bir aminoasidin izoelektrik noktasını hesaplar ve ortam pH'ına göre net yükünü belirler",
+        "Peptit bağının oluşumunu ve özelliklerini açıklar",
+        "Proteinlerin ayrılmasında kullanılan temel yöntemlerin ilkesini açıklar"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Proteinlerin üç boyutlu yapısı ve işlevi",
+      "altKonular": [
+        "Birincil, ikincil, üçüncül ve dördüncül yapı; yapıyı koruyan bağlar",
+        "Alfa heliks, beta tabaka ve beta dönüşler",
+        "Fibröz proteinler: keratin, kolajen; kolajen sentezinde C vitamini",
+        "Denatürasyon, katlanma ve şaperonlar; yanlış katlanma hastalıkları",
+        "Miyoglobin ve hemoglobin: oksijen bağlama eğrileri, kooperatiflik",
+        "Bohr etkisi, 2,3-BPG, karbon monoksit, HbF, orak hücre anemisi ve HbA1c"
+      ],
+      "ogrenmeHedefleri": [
+        "Protein yapı düzeylerini ve her düzeyi koruyan bağları açıklar",
+        "Fibröz ve globüler proteinlerin yapı-işlev ilişkisini örneklerle açıklar",
+        "Hemoglobinin oksijen bağlamasını etkileyen etkenleri yorumlar",
+        "Protein yapısındaki bozuklukları klinik tablolarla ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Enzimler",
+      "altKonular": [
+        "Enzimin tanımı, özellikleri ve katalizdeki rolü; aktivasyon enerjisi",
+        "Apoenzim, holoenzim, kofaktör, koenzim ve prostetik grup",
+        "Enzimlerin adlandırılması ve uluslararası sınıflandırma (EC)",
+        "Aktif bölge, kilit-anahtar ve indüklenmiş uyum modelleri; kataliz mekanizmaları",
+        "Enzim etkinliğinin düzenlenmesi: zimojenler, allosteri, kovalent değişiklik",
+        "İzoenzimler ve klinik tanıda kullanılan serum enzimleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Enzimlerin reaksiyon hızını nasıl artırdığını açıklar",
+        "Enzimleri sınıflandırır ve kofaktör-koenzim kavramlarını ayırt eder",
+        "Enzim etkinliğinin düzenlenme yollarını örneklerle açıklar",
+        "Serum enzim düzeylerindeki değişiklikleri doku hasarıyla ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Enzim kinetiği",
+      "altKonular": [
+        "Reaksiyon hızı ve hızı etkileyen etkenler (substrat, enzim, sıcaklık, pH)",
+        "Michaelis-Menten eşitliği; Km ve Vmax kavramları",
+        "Dönüşüm sayısı (kcat) ve katalitik etkinlik",
+        "Lineweaver-Burk (çift ters) grafiği",
+        "Geri dönüşümlü inhibisyon: yarışmalı, yarışmasız ve yarı yarışmalı (unkompetitif)",
+        "Geri dönüşümsüz inhibisyon ve enzim inhibitörü ilaçlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Michaelis-Menten eşitliğini kullanarak reaksiyon hızını hesaplar",
+        "Km ve Vmax değerlerini enzimin substrata ilgisi ve kapasitesiyle ilişkilendirir",
+        "İnhibisyon türlerini kinetik parametreler üzerindeki etkilerine göre ayırt eder",
+        "Enzim inhibitörü ilaçların etki mekanizmasını açıklar"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Karbonhidratlar",
+      "altKonular": [
+        "Karbonhidratların tanımı ve sınıflandırılması",
+        "Monosakkaritler: aldoz-ketoz, trioz-heksoz, D/L serileri",
+        "İzomerlik: enantiyomer, epimer, anomer; halkalı yapılar ve mutarotasyon",
+        "Monosakkarit türevleri: şeker alkolleri, amino şekerler, uronik asitler, deoksi şekerler",
+        "Glikozit bağı ve disakkaritler (maltoz, laktoz, sükroz); indirgeyici şeker",
+        "Kan glukozu ve karbonhidratlarla ilgili temel laboratuvar kavramları"
+      ],
+      "ogrenmeHedefleri": [
+        "Monosakkaritleri karbon sayısına ve fonksiyonel gruba göre sınıflandırır",
+        "İzomerlik türlerini örneklerle ayırt eder",
+        "Disakkaritlerin yapısını, glikozit bağını ve indirgeyici özelliğini açıklar",
+        "Karbonhidrat kimyasını kan glukozu ölçümü gibi klinik uygulamalarla ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Karbonhidratların işlevi",
+      "altKonular": [
+        "Depo polisakkaritleri: nişasta ve glikojen",
+        "Yapısal polisakkaritler: selüloz, kitin; diyet lifi",
+        "Glikozaminoglikanlar, proteoglikanlar ve glikoproteinler",
+        "Hücre yüzeyi karbonhidratları, kan grubu antijenleri ve lektinler",
+        "Karbonhidratların sindirimi ve emilimi; laktoz intoleransı",
+        "Glukoz metabolizmasına genel bakış ve kan glukozunun düzenlenmesi; hipoglisemi"
+      ],
+      "ogrenmeHedefleri": [
+        "Depo ve yapısal polisakkaritleri yapı ve işlev yönünden karşılaştırır",
+        "Glikokonjugatların hücre tanıma ve doku yapısındaki rolünü açıklar",
+        "Karbonhidratların sindirim ve emilim basamaklarını sıralar",
+        "Kan glukozunun hormonal düzenlenmesini ve hipoglisemide yapılacakları açıklar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Nükleik asitler",
+      "altKonular": [
+        "Nükleotidin yapısı: azotlu baz, pentoz, fosfat; nükleozit ve nükleotit",
+        "Pürin ve pirimidin bazları; fosfodiester bağı ve 5'-3' yönü",
+        "DNA çift sarmalı: baz eşleşmesi, Chargaff kuralları, B-, A- ve Z-DNA",
+        "DNA'nın denatürasyonu, erime sıcaklığı ve hiperkromik etki",
+        "RNA türleri ve yapısal özellikleri",
+        "Kromatin, nükleozom ve genetik bilginin akışı (santral dogma)"
+      ],
+      "ogrenmeHedefleri": [
+        "Nükleozit, nükleotit ve nükleik asit yapılarını ayırt eder",
+        "DNA çift sarmalının yapısal özelliklerini ve baz eşleşme kurallarını açıklar",
+        "DNA ile RNA'yı yapı ve işlev bakımından karşılaştırır",
+        "Chargaff kurallarını kullanarak baz bileşimi hesaplar"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Nükleotitler ve işlevleri",
+      "altKonular": [
+        "ATP ve diğer nükleozit trifosfatların enerji taşıyıcı rolü",
+        "Koenzimlerin yapısındaki nükleotitler (NAD, FAD, koenzim A)",
+        "Hücre içi haberciler: cAMP ve cGMP",
+        "Pürin ve pirimidin sentezi: de novo ve kurtarma yolları",
+        "Pürin yıkımı, ürik asit, gut ve Lesch-Nyhan sendromu",
+        "Nükleotit metabolizmasını hedefleyen ilaçlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Nükleotitlerin enerji, koenzim ve sinyal iletimindeki işlevlerini açıklar",
+        "cAMP aracılı sinyal yolunun temel basamaklarını sıralar",
+        "Pürin yıkımı ile gut hastalığı arasındaki ilişkiyi açıklar",
+        "Nükleotit metabolizmasını etkileyen ilaçların mekanizmasını açıklar"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "DNA temelli bilgi teknolojileri",
+      "altKonular": [
+        "Rekombinant DNA teknolojisinin ilkeleri; restriksiyon enzimleri ve DNA ligaz",
+        "Klonlama vektörleri ve DNA klonlama basamakları; cDNA",
+        "Polimeraz zincir reaksiyonu (PCR), ters transkripsiyon PCR ve gerçek zamanlı PCR",
+        "Jel elektroforezi ve blotlama teknikleri (Southern, Northern, Western)",
+        "DNA dizileme ve genom düzenleme (CRISPR-Cas9)",
+        "Tıpta uygulamalar: rekombinant ilaçlar, aşılar, moleküler tanı, adli tıp, gen tedavisi"
+      ],
+      "ogrenmeHedefleri": [
+        "Rekombinant DNA teknolojisinin basamaklarını sıralar",
+        "PCR'nin ilkesini ve basamaklarını açıklar; kopya sayısı hesaplar",
+        "Blotlama tekniklerini hedef molekülüne göre ayırt eder",
+        "DNA teknolojilerinin tanı ve tedavideki uygulamalarını örneklendirir"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Genom ve proteom",
+      "altKonular": [
+        "Genom kavramı ve insan genomunun genel özellikleri; İnsan Genom Projesi",
+        "Gen yapısı: ekzon, intron, düzenleyici bölgeler; tekrarlı diziler",
+        "Gen ifadesi: transkripsiyon, işlenme, translasyon ve genetik kod",
+        "Genetik çeşitlilik: mutasyonlar ve tek nükleotit polimorfizmleri",
+        "Transkriptom, proteom ve proteomik yöntemler; translasyon sonrası değişiklikler",
+        "Epigenetik, mitokondriyal genom ve kişiselleştirilmiş tıp (farmakogenomik)"
+      ],
+      "ogrenmeHedefleri": [
+        "Genom, transkriptom ve proteom kavramlarını ayırt eder",
+        "Gen ifadesinin basamaklarını ve genetik kodun özelliklerini açıklar",
+        "Mutasyon türlerinin protein üzerindeki etkisini yorumlar",
+        "Farmakogenomik ve genetik bilginin gizliliğinin sağlık hizmetindeki önemini açıklar"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Lipitler",
+      "altKonular": [
+        "Lipitlerin tanımı ve sınıflandırılması",
+        "Yağ asitleri: doymuş, doymamış, cis-trans; omega-3 ve omega-6; esansiyel yağ asitleri",
+        "Triaçilgliseroller ve sabunlaşma",
+        "Gliserofosfolipitler ve sfingolipitler",
+        "Steroitler ve kolesterolün yapısı",
+        "Lipit depo hastalıkları; mumlar ve izoprenoitler"
+      ],
+      "ogrenmeHedefleri": [
+        "Lipitleri yapısal özelliklerine göre sınıflandırır",
+        "Yağ asitlerinin yapısını adlandırır ve fiziksel özelliklerle ilişkilendirir",
+        "Zar lipitlerinin amfipatik yapısını açıklar",
+        "Sfingolipit depo hastalıklarını eksik enzimle ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Lipidlerin fonksiyonları",
+      "altKonular": [
+        "Enerji deposu olarak triaçilgliseroller; yağların sindirimi ve emilimi",
+        "Biyolojik zarlar: akışkan mozaik modeli, zar akışkanlığı, zar taşıma",
+        "Lipoproteinler ve lipit profili; ateroskleroz",
+        "Sinyal lipitleri: eikosanoitler ve NSAİİ'lerin etki mekanizması",
+        "Kolesterol türevleri: steroit hormonlar, safra asitleri, D vitamini",
+        "Akciğer sürfaktanı, keton cisimleri ve lipitlerin diğer işlevleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Lipitlerin enerji, yapı ve sinyal işlevlerini açıklar",
+        "Akışkan mozaik modelini ve zar akışkanlığını etkileyen etkenleri açıklar",
+        "Lipoprotein sınıflarını yapı ve işlev yönünden karşılaştırır ve lipit profilini yorumlar",
+        "Eikosanoit sentezini ve bu yolu etkileyen ilaçları açıklar"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Vitaminler",
+      "altKonular": [
+        "Vitaminlerin tanımı ve sınıflandırılması (suda ve yağda çözünenler)",
+        "B grubu vitaminleri: koenzim biçimleri, işlevleri ve eksiklik tabloları",
+        "Folat ve B12 vitamini; megaloblastik anemi ve nöral tüp defekti",
+        "C vitamini ve kolajen sentezi; skorbüt",
+        "Yağda çözünen vitaminler: A, D, E, K",
+        "Vitamin eksikliği ve fazlalığında hemşirelik yaklaşımı; ilaç-vitamin etkileşimleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Vitaminleri çözünürlüklerine göre sınıflandırır ve koenzim biçimlerini eşleştirir",
+        "Vitamin eksikliklerinin klinik bulgularını biyokimyasal işlevle ilişkilendirir",
+        "Yağda çözünen vitaminlerin birikme ve toksisite riskini açıklar",
+        "Risk gruplarında vitamin eksikliğinin önlenmesine yönelik hasta eğitimini planlar"
+      ]
+    }
+  ],
+  "kismi": true
+}

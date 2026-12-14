@@ -1,0 +1,264 @@
+{
+  "dersler": [
+    "hemsirelik-anatomi"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Genel anatomi bilgisi",
+      "altKonular": [
+        "Anatominin tanımı, tarihçesi ve alt dalları (sistematik, topografik, yüzey, klinik anatomi)",
+        "Anatomik pozisyon ve vücudun temel düzlemleri",
+        "Vücudun organizasyon düzeyleri: hücre, doku, organ, sistem",
+        "Temel dokular: epitel, bağ, kas ve sinir dokusu",
+        "Vücut boşlukları, seröz zarlar ve abdomenin bölgeleri",
+        "Vücut sistemlerine genel bakış ve hemşirelik uygulamalarında anatominin yeri"
+      ],
+      "ogrenmeHedefleri": [
+        "Anatominin alt dallarını ve hemşirelik uygulamasındaki önemini açıklar",
+        "Anatomik pozisyonu ve temel düzlemleri tanımlar",
+        "Dört temel doku tipini yapı ve görev açısından karşılaştırır",
+        "Vücut boşluklarını, seröz zarları ve abdomenin dokuz bölgesini sayar"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Terminoloji",
+      "altKonular": [
+        "Anatomik terminolojinin kökeni ve Terminologia Anatomica",
+        "Yön ve konum terimleri (superior-inferior, anterior-posterior, medial-lateral, proksimal-distal, yüzeyel-derin)",
+        "Hareket terimleri (fleksiyon, ekstansiyon, abduksiyon, addüksiyon, rotasyon, pronasyon, supinasyon vb.)",
+        "Vücut bölgelerinin anatomik adları",
+        "Sık kullanılan ön ek, kök ve son ekler",
+        "Klinik kayıt ve hasta pozisyonlarında terminolojinin kullanımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Yön ve konum terimlerini doğru kullanarak yapıların birbirine göre yerini tarif eder",
+        "Eklem hareketlerini anatomik terimlerle adlandırır",
+        "Vücut bölgelerinin anatomik adlarını sayar",
+        "Ön ek ve son eklerden yararlanarak tıbbi terimlerin anlamını çözümler"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "İskelet sistemi",
+      "altKonular": [
+        "Kemik dokusunun yapısı, kemiklerin sınıflandırılması ve kemikleşme",
+        "Kafatası (cranium): nörokranium ve viserokranium kemikleri, fontaneller",
+        "Columna vertebralis: omur bölgeleri, tipik omur yapısı ve eğrilikler",
+        "Göğüs kafesi: sternum ve kaburgalar",
+        "Üst ve alt ekstremite kemikleri",
+        "Pelvis ve kadın-erkek pelvis farkları",
+        "Klinik önem: kırık bölgeleri, kemik iliği aspirasyonu, intraosseöz yol, kemik çıkıntıları ve bası yarası"
+      ],
+      "ogrenmeHedefleri": [
+        "Kemiklerin yapısını ve sınıflandırmasını açıklar",
+        "Aksiyel ve apendiküler iskelet kemiklerini sayar ve konumlarını tarif eder",
+        "Omurga bölgelerini ve omur özelliklerini karşılaştırır",
+        "İskelet sistemine ilişkin hemşirelik açısından önemli işaret noktalarını belirler"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Kas sistemi",
+      "altKonular": [
+        "Kas dokusu tipleri ve iskelet kasının yapısı",
+        "Kasların kökeni, yapışma yeri, adlandırılması ve işlevsel grupları",
+        "Baş-boyun ve gövde kasları, solunum kasları ve diyafram",
+        "Üst ekstremite kasları ve rotator manşet",
+        "Alt ekstremite kasları ve gluteal bölge",
+        "Kas içi enjeksiyon bölgeleri: deltoid, ventrogluteal, dorsogluteal, vastus lateralis",
+        "Karın ön duvarı kasları, rektus kılıfı ve inguinal kanal"
+      ],
+      "ogrenmeHedefleri": [
+        "Üç kas dokusu tipini karşılaştırır",
+        "Başlıca kas gruplarının yerini, sinirini ve işlevini açıklar",
+        "Kas içi enjeksiyon bölgelerini anatomik işaret noktalarıyla belirler",
+        "Enjeksiyonda zarar görebilecek sinir ve damarları sayar"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Eklem sistemi",
+      "altKonular": [
+        "Eklemlerin yapısal ve işlevsel sınıflandırılması",
+        "Sinovyal eklemin yapısı ve tipleri",
+        "Omuz, dirsek ve el bileği eklemleri",
+        "Kalça, diz ve ayak bileği eklemleri",
+        "Temporomandibüler eklem ve omurlar arası eklemler",
+        "Klinik önem: çıkıklar, bağ yaralanmaları, eklem hareket açıklığı egzersizleri ve pozisyon verme"
+      ],
+      "ogrenmeHedefleri": [
+        "Eklemleri yapı ve hareket özelliklerine göre sınıflandırır",
+        "Sinovyal eklemin bölümlerini açıklar",
+        "Büyük eklemlerin bağlarını ve hareketlerini tarif eder",
+        "Eklem anatomisini hasta pozisyonu ve hareket açıklığı uygulamalarıyla ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Solunum sistemi",
+      "altKonular": [
+        "Üst solunum yolları: burun, paranazal sinüsler, farinks, larinks",
+        "Alt solunum yolları: trakea, bronş ağacı, alveoller",
+        "Akciğerlerin lobları, segmentleri ve plevra",
+        "Mediastenin bölümleri",
+        "Solunum mekaniğinin anatomik temeli ve akciğerlerin damar-sinirleri",
+        "Klinik önem: aspirasyon, trakeostomi, entübasyon, torasentez ve göğüs tüpü uygulama yerleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Üst ve alt solunum yollarının yapısını sırasıyla tarif eder",
+        "Akciğer loblarını, fissürlerini ve plevrayı açıklar",
+        "Sağ ana bronşun klinik önemini yorumlar",
+        "Solunum sistemiyle ilgili hemşirelik girişimlerinin anatomik dayanaklarını açıklar"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Dolaşım sistemi",
+      "altKonular": [
+        "Kalbin konumu, perikard, odacıklar ve kapaklar",
+        "Kalbin iletim sistemi ve koroner damarlar",
+        "Büyük ve küçük dolaşım; aorta ve dalları",
+        "Başlıca venler, portal sistem ve fetal dolaşım",
+        "Lenfatik sistem, lenf düğümleri ve dalak",
+        "Klinik önem: nabız noktaları, kan alma ve damar yolu bölgeleri, santral venöz kateter, kan basıncı ölçümü"
+      ],
+      "ogrenmeHedefleri": [
+        "Kalbin yapısını, kapaklarını ve iletim sistemini açıklar",
+        "Arter ve ven sistemlerinin ana dallarını sayar",
+        "Nabız alma noktalarını ve venöz girişim bölgelerini anatomik olarak belirler",
+        "Lenfatik sistemin yapısını ve klinik önemini açıklar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Sindirim sistemi",
+      "altKonular": [
+        "Ağız boşluğu, dişler, dil ve tükürük bezleri",
+        "Farinks, özofagus ve mide",
+        "İnce bağırsak ve kalın bağırsak bölümleri",
+        "Karaciğer, safra yolları ve pankreas",
+        "Periton ve periton boşluğu",
+        "Klinik önem: nazogastrik sonda yolu ve uzunluk ölçümü, stoma, lavman ve rektal uygulamaların anatomisi"
+      ],
+      "ogrenmeHedefleri": [
+        "Sindirim kanalının bölümlerini sırasıyla tarif eder",
+        "Sindirim bezlerinin yapısını ve kanal sistemlerini açıklar",
+        "Periton ilişkilerine göre organları sınıflandırır",
+        "Nazogastrik sonda ve rektal girişimlerin anatomik temelini açıklar"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Boşaltım sistemi",
+      "altKonular": [
+        "Böbreklerin konumu, komşulukları ve kılıfları",
+        "Böbreğin iç yapısı ve nefron",
+        "Böbreğin damarları ve sinirleri",
+        "Üreter ve fizyolojik darlıkları",
+        "Mesane ve kadın-erkek üretrası",
+        "Klinik önem: üriner kateterizasyon anatomisi, kostovertebral açı, glob vezikale ve suprapubik girişim"
+      ],
+      "ogrenmeHedefleri": [
+        "Böbreklerin konumunu, komşuluklarını ve iç yapısını açıklar",
+        "Nefronun bölümlerini ve kan dolaşımını tarif eder",
+        "Üreterin darlıklarını ve mesanenin yapısını açıklar",
+        "Kadın ve erkek üretrasını karşılaştırarak kateterizasyonun anatomik temelini açıklar"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Üreme sistemi (kadın)",
+      "altKonular": [
+        "Overler ve tuba uterina",
+        "Uterusun bölümleri, duvar katmanları, pozisyonu ve bağları",
+        "Vajina ve dış genital organlar (vulva)",
+        "Perine ve pelvis tabanı",
+        "Meme bezinin anatomisi ve lenf drenajı",
+        "Klinik önem: Douglas boşluğu, epizyotomi, servikal smear, meme kendi muayenesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Kadın iç ve dış genital organlarını tarif eder",
+        "Uterusun bölümlerini, bağlarını ve damarlarını açıklar",
+        "Pelvis tabanı ve perinenin yapısını açıklar",
+        "Meme anatomisini ve lenf drenajını klinik uygulamalarla ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Üreme sistemi (erkek)",
+      "altKonular": [
+        "Testis, skrotum ve epididimis",
+        "Duktus deferens, funikulus spermatikus ve inguinal kanal ilişkisi",
+        "Vezikula seminalis, ejakülatör kanal ve prostat",
+        "Bulboüretral bezler ve semen",
+        "Penisin yapısı ve erkek üretrasının bölümleri",
+        "Klinik önem: testis kendi muayenesi, inmemiş testis, prostat büyümesi ve kateterizasyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Erkek iç ve dış genital organlarını tarif eder",
+        "Spermin testisten dışarıya izlediği yolu sırasıyla açıklar",
+        "Prostatın bölgelerini ve üretrayla ilişkisini açıklar",
+        "Erkek üreme sistemine ilişkin hemşirelik uygulamalarının anatomik temelini açıklar"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Endokrin sistemi",
+      "altKonular": [
+        "Endokrin sistemin genel özellikleri ve hormonların sınıflandırılması",
+        "Hipotalamus ve hipofiz bezi",
+        "Tiroid ve paratiroid bezleri",
+        "Böbreküstü bezleri",
+        "Pankreas adacıkları, gonadlar, epifiz ve timus",
+        "Klinik önem: tiroidektomi sonrası izlem, insülin enjeksiyon bölgeleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Endokrin bezlerin konumunu ve komşuluklarını tarif eder",
+        "Hipotalamus-hipofiz ilişkisini açıklar",
+        "Başlıca bezlerin salgıladığı hormonları ve hedeflerini sayar",
+        "Endokrin bezlere ilişkin cerrahi ve tedavi girişimlerinin anatomik risklerini açıklar"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Sinir sistemi",
+      "altKonular": [
+        "Sinir dokusu, nöron ve glia hücreleri",
+        "Beyin: serebrum lobları, diensefalon, beyin sapı ve serebellum",
+        "Meninksler, ventriküller ve beyin omurilik sıvısı",
+        "Omurilik ve spinal sinirler, pleksuslar",
+        "Kraniyal sinirler ve otonom sinir sistemi",
+        "Beynin kan desteği ve Willis poligonu",
+        "Klinik önem: lomber ponksiyon, dermatomlar, Glasgow koma skalası ile ilişkili yapılar"
+      ],
+      "ogrenmeHedefleri": [
+        "Merkezi ve periferik sinir sisteminin bölümlerini açıklar",
+        "Beyin loblarının ve işlevsel alanlarının yerini tarif eder",
+        "Kraniyal sinirleri sayar ve işlevlerini açıklar",
+        "Lomber ponksiyon ve nörolojik değerlendirmenin anatomik temelini açıklar"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Duyu organları",
+      "altKonular": [
+        "Göz küresinin tabakaları ve iç yapıları",
+        "Gözün yardımcı yapıları ve gözyaşı sistemi",
+        "Görme yolu",
+        "Kulak: dış, orta ve iç kulak; işitme ve denge yolları",
+        "Koku ve tat duyusu",
+        "Deri ve ekleri",
+        "Klinik önem: göz damlası uygulama, kulak yıkama ve kulak damlası uygulamada kulak kepçesinin çekilme yönü, bası yarası"
+      ],
+      "ogrenmeHedefleri": [
+        "Göz ve kulağın bölümlerini ve işlevlerini açıklar",
+        "Görme ve işitme yollarını sırasıyla tarif eder",
+        "Koku, tat ve deri duyusunun anatomik temelini açıklar",
+        "Duyu organlarına yönelik hemşirelik uygulamalarının anatomik gerekçesini açıklar"
+      ]
+    }
+  ],
+  "kismi": true
+}

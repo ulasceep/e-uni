@@ -1,0 +1,262 @@
+{
+  "dersler": [
+    "hemsirelik-beslenme"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Beslenme ve Sağlık",
+      "altKonular": [
+        "Beslenme biliminin tanımı ve temel kavramlar (besin, besin ögesi, yeterli ve dengeli beslenme)",
+        "Besin ögelerinin vücuttaki işlevleri: enerji, yapım-onarım, düzenleme",
+        "Enerji birimleri ve makro besin ögelerinin enerji değerleri",
+        "Beslenme-sağlık ilişkisi: yetersiz, dengesiz ve aşırı beslenme",
+        "Beslenme durumunun değerlendirilmesi: ABCD yaklaşımı",
+        "Hemşirenin beslenme ile ilgili rolleri ve beslenme bakımı süreci"
+      ],
+      "ogrenmeHedefleri": [
+        "Beslenmenin besin ögelerini, besin bileşimini ve birey/toplumun beslenme durumunu inceleyen bir bilim olduğunu açıklar.",
+        "Karbonhidrat, protein, yağ ve alkolün enerji değerlerini kullanarak bir besinin enerjisini hesaplar.",
+        "Yetersiz, dengesiz ve aşırı beslenmenin sağlık üzerindeki sonuçlarını örneklerle tartışır.",
+        "Beslenme durumunun antropometrik, biyokimyasal, klinik ve diyet yöntemleriyle nasıl değerlendirildiğini açıklar.",
+        "Hemşirenin beslenme bakımındaki rollerini ve beslenmeyle ilgili hemşirelik tanılarını tanımlar."
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Besin Ögeleri",
+      "altKonular": [
+        "Karbonhidratlar: sınıflandırma, görevler, posa (diyet lifi), glisemik indeks",
+        "Proteinler: amino asitler, protein kalitesi, gereksinim ve azot dengesi",
+        "Yağlar: yağ asitleri, kolesterol, omega-3/omega-6, trans yağlar",
+        "Yağda eriyen vitaminler (A, D, E, K): görevler, kaynaklar, yetersizlik ve fazlalık",
+        "Suda eriyen vitaminler (B grubu, C): görevler, kaynaklar, yetersizlik tabloları",
+        "Mineraller (kalsiyum, demir, iyot, çinko, sodyum, potasyum, flor) ve su"
+      ],
+      "ogrenmeHedefleri": [
+        "Başlıca besin ögelerini sınıflandırarak vücuttaki görevlerini tanımlar.",
+        "Vitamin ve mineral yetersizliklerinin klinik bulgularını ilgili besin ögesiyle eşleştirir.",
+        "Demir emilimini artıran ve azaltan etmenleri açıklar.",
+        "Su dengesini ve günlük sıvı gereksinimini hesaplar."
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Besin Grupları",
+      "altKonular": [
+        "Besin gruplandırmasının amacı ve Türkiye'de kullanılan dört besin grubu",
+        "Süt ve süt ürünleri grubu",
+        "Et, tavuk, balık, yumurta, kurubaklagil ve yağlı tohumlar grubu",
+        "Sebze ve meyveler grubu",
+        "Ekmek ve tahıllar grubu",
+        "Yağlar, şeker ve tatlılar; besin grupları arasında değişim ve porsiyon kavramı",
+        "Besin hazırlama, pişirme ve saklamada besin ögesi kayıpları"
+      ],
+      "ogrenmeHedefleri": [
+        "Besin gruplarını ve her grubun sağladığı başlıca besin ögelerini sayar.",
+        "Bir grubun yerine başka grubun neden konamayacağını besin ögesi içeriğiyle açıklar.",
+        "Besinlerin hazırlanması, pişirilmesi ve saklanması sırasında besin ögesi kayıplarını azaltan yöntemleri uygular.",
+        "Günlük menüyü besin gruplarına göre değerlendirir."
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Yeterli ve Dengeli Beslenme Prensipleri",
+      "altKonular": [
+        "Yeterli ve dengeli beslenmenin tanımı",
+        "Enerji harcamasının bileşenleri: bazal metabolizma, fiziksel aktivite, besinlerin termik etkisi",
+        "Bazal metabolizma hızı ve günlük enerji gereksiniminin hesaplanması",
+        "Enerjinin makro besin ögelerine dağılımı ve önerilen aralıklar",
+        "Öğün planlama ilkeleri, öğün atlama ve sağlıklı tabak modeli",
+        "Sağlıklı beslenme için genel öneriler (tuz, şeker, yağ, posa, su)"
+      ],
+      "ogrenmeHedefleri": [
+        "Yeterli ve dengeli beslenmenin amacını ve ilkelerini açıklar.",
+        "Mifflin-St Jeor denklemi ve fiziksel aktivite düzeyiyle günlük enerji gereksinimini hesaplar.",
+        "Bir diyetin enerjisinin yüzde kaçının karbonhidrat, protein ve yağdan geldiğini hesaplar.",
+        "Bireye yaşına ve durumuna uygun öğün planlama önerileri verir."
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Toplumda Beslenme Sorunlarının Nedenleri ve Çözüm Önerileri",
+      "altKonular": [
+        "Toplumsal beslenme sorunlarının temel ve aracı nedenleri",
+        "Ekonomik, eğitimsel, kültürel ve çevresel etmenler; besin güvencesi",
+        "Enfeksiyon-malnütrisyon kısır döngüsü",
+        "Başlıca toplumsal beslenme sorunları: protein-enerji malnütrisyonu, demir, iyot, D vitamini yetersizlikleri, obezite",
+        "Besin güvenliği ve besin kaynaklı hastalıklar",
+        "Çözüm önerileri: beslenme eğitimi, zenginleştirme, destek programları, politikalar; hemşirenin rolü"
+      ],
+      "ogrenmeHedefleri": [
+        "Toplumda görülen beslenme sorunlarının nedenlerini sınıflandırır.",
+        "Enfeksiyon ve malnütrisyon arasındaki karşılıklı ilişkiyi açıklar.",
+        "Başlıca mikro besin ögesi yetersizliklerinin risk gruplarını ve önleme yollarını tanımlar.",
+        "Beslenme sorunlarına yönelik bireysel ve toplumsal çözüm önerileri geliştirir."
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Gebe ve Emziren Anne Beslenmesi",
+      "altKonular": [
+        "Gebelikte fizyolojik değişiklikler ve beslenmenin önemi",
+        "Gebelikte enerji, protein ve mikro besin ögesi gereksinimleri (folat, demir, iyot, kalsiyum, D vitamini)",
+        "Gebelikte önerilen ağırlık kazanımı",
+        "Gebelikte sık görülen beslenme sorunları: bulantı-kusma, kabızlık, mide yanması, anemi, gestasyonel diyabet",
+        "Gebelikte besin güvenliği ve kaçınılması gerekenler",
+        "Emzirme döneminde beslenme ve süt üretimi"
+      ],
+      "ogrenmeHedefleri": [
+        "Gebelik ve emzirme dönemlerinde artan besin ögesi gereksinimlerini açıklar.",
+        "Gebelik öncesi BKİ'ye göre önerilen ağırlık kazanımını belirler.",
+        "Gebelikte sık görülen beslenme sorunlarına yönelik hemşirelik girişimlerini planlar.",
+        "Gebe ve emziren kadına besin güvenliği ve takviyeler konusunda eğitim verir."
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Bebek ve Çocuk Beslenmesi",
+      "altKonular": [
+        "Anne sütünün bileşimi ve yararları; kolostrum",
+        "Emzirme yönetimi, yalnızca anne sütü ile beslenme ve emzirmenin sürdürülmesi",
+        "Tamamlayıcı beslenme: başlama zamanı, ilkeleri, ilk besinler",
+        "Bir yaş altında verilmemesi gerekenler; vitamin ve demir desteği",
+        "Büyümenin izlenmesi: büyüme eğrileri ve z-skorları",
+        "Okul öncesi, okul çağı ve adolesan beslenmesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Anne sütünün bebek ve anne için yararlarını açıklar.",
+        "Tamamlayıcı beslenmeye başlama zamanını ve ilkelerini uygular.",
+        "Büyüme göstergelerini (boya göre ağırlık, yaşa göre boy) yorumlar.",
+        "Çocukluk ve ergenlik dönemine özgü beslenme sorunlarına yönelik eğitim planlar."
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Şişmanlık, Zayıflık, Malnütrisyon",
+      "altKonular": [
+        "Şişmanlığın (obezite) tanımı, nedenleri ve sınıflandırılması",
+        "Beden kütle indeksi, bel çevresi ve bel/kalça oranı",
+        "Obezitenin sağlık riskleri ve tedavisinde beslenme, fiziksel aktivite, davranış değişikliği",
+        "Zayıflık: nedenleri ve beslenme tedavisi",
+        "Malnütrisyon: marasmus, kwashiorkor, hastane malnütrisyonu",
+        "Beslenme taraması (NRS-2002, MUST, MNA) ve yeniden beslenme sendromu"
+      ],
+      "ogrenmeHedefleri": [
+        "BKİ'yi hesaplayarak DSÖ sınıflamasına göre yorumlar.",
+        "Obezite ve zayıflık tedavisinde beslenme ilkelerini açıklar.",
+        "Marasmus ile kwashiorkoru karşılaştırır.",
+        "Malnütrisyon riskini tarama araçlarıyla belirler ve yeniden beslenme sendromunu önlemeye yönelik hemşirelik girişimlerini sıralar."
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "İşçi Beslenmesi",
+      "altKonular": [
+        "İşçi beslenmesinin önemi: verimlilik, iş kazaları ve sağlık",
+        "İşin türüne ve ağırlığına göre enerji gereksinimi; fiziksel aktivite düzeyi",
+        "Sıcak ve soğuk ortamda çalışanların beslenmesi; sıvı-elektrolit dengesi",
+        "Vardiyalı ve gece çalışanların beslenmesi",
+        "Kimyasal maruziyet ile beslenme ilişkisi",
+        "Toplu beslenme hizmetleri ve iş yerinde besin güvenliği"
+      ],
+      "ogrenmeHedefleri": [
+        "İşçi beslenmesinin iş sağlığı ve verimlilikle ilişkisini açıklar.",
+        "İşin ağırlığına göre günlük enerji gereksinimini hesaplar.",
+        "Sıcak ortam ve vardiyalı çalışma koşullarına özgü beslenme önerilerini sıralar.",
+        "İş yeri toplu beslenme hizmetlerinde besin güvenliğine yönelik önlemleri tanımlar."
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Yaşlılık ve Beslenme",
+      "altKonular": [
+        "Yaşlanmayla ortaya çıkan ve beslenmeyi etkileyen fizyolojik değişiklikler",
+        "Yaşlılıkta enerji, protein, sıvı ve mikro besin ögesi gereksinimleri",
+        "Sarkopeni, osteoporoz ve beslenme",
+        "Yaşlılarda malnütrisyon, dehidratasyon ve tarama (MNA)",
+        "Disfaji, ağız-diş sorunları, ilaç-besin etkileşimleri",
+        "Yaşlı bireyde beslenme bakımı ve hemşirelik girişimleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Yaşlanmaya bağlı değişikliklerin beslenme üzerindeki etkilerini açıklar.",
+        "Yaşlılarda artan protein, D vitamini, B12 ve sıvı gereksinimlerinin gerekçesini tartışır.",
+        "Yaşlı bireyde malnütrisyon ve dehidratasyon risklerini tanır.",
+        "Disfajisi olan yaşlıda güvenli beslenme girişimlerini planlar."
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Kalp-Damar Hastalıkları ve Beslenme İlişkisi",
+      "altKonular": [
+        "Ateroskleroz ve kalp-damar hastalıkları için beslenmeyle ilişkili risk etmenleri",
+        "Kan lipitleri ve diyet yağlarının etkisi (doymuş, trans, tekli ve çoklu doymamış yağ asitleri)",
+        "Kolesterolü düşürmede posa, bitki sterolleri ve omega-3 yağ asitleri",
+        "Akdeniz tipi beslenme ve kalp sağlığı",
+        "Kalp yetmezliğinde beslenme: sodyum ve sıvı yönetimi",
+        "Hasta eğitimi ve hemşirelik girişimleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Diyet yağlarının kan lipitleri üzerindeki etkilerini karşılaştırır.",
+        "Kalp-damar hastalıklarını önlemede ve tedavisinde beslenme ilkelerini sıralar.",
+        "Akdeniz tipi beslenmenin özelliklerini açıklar.",
+        "Kalp hastası bireye yönelik beslenme eğitimini planlar."
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Diabetes Mellitus ve Beslenme İlişkisi",
+      "altKonular": [
+        "Diyabetin tanımı, sınıflandırılması ve tanı ölçütleri",
+        "Diyabette tıbbi beslenme tedavisinin amaçları",
+        "Karbonhidrat miktarı, karbonhidrat sayımı, glisemik indeks ve glisemik yük",
+        "Öğün düzeni, insülin-besin uyumu ve tabak modeli",
+        "Hipoglisemi ve hasta günlerinde beslenme yönetimi",
+        "Gebelik diyabeti, egzersiz ve hasta eğitimi"
+      ],
+      "ogrenmeHedefleri": [
+        "Diyabet tanı ölçütlerini ve tıbbi beslenme tedavisinin amaçlarını açıklar.",
+        "Bir öğündeki karbonhidrat miktarını hesaplayarak karbonhidrat değişimine çevirir.",
+        "Hipoglisemiyi tanır ve 15-15 kuralına göre müdahale eder.",
+        "Diyabetli bireye beslenme eğitimi verir."
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Hipertansiyon ve Beslenme İlişkisi",
+      "altKonular": [
+        "Hipertansiyonun tanımı ve beslenmeyle ilişkili risk etmenleri",
+        "Sodyum ve tuz: gizli tuz kaynakları, tuz-sodyum dönüşümü",
+        "Potasyum, kalsiyum, magnezyum ve kan basıncı",
+        "DASH beslenme modeli",
+        "Ağırlık kaybı, alkol, fiziksel aktivite ve yaşam tarzı değişiklikleri",
+        "Tuz kısıtlamasında hasta eğitimi ve hemşirelik girişimleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Hipertansiyonu önlemede ve kontrolde beslenmenin rolünü açıklar.",
+        "Tuz ve sodyum miktarları arasında dönüşüm yapar.",
+        "DASH beslenme modelinin özelliklerini sıralar.",
+        "Hipertansif bireye tuz kısıtlaması ve yaşam tarzı değişikliği eğitimi planlar."
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Kanser ve Beslenme İlişkisi",
+      "altKonular": [
+        "Beslenmeyle ilişkili kanser risk etmenleri (işlenmiş et, alkol, obezite, tuz, küf toksinleri)",
+        "Koruyucu beslenme etmenleri ve kanseri önlemeye yönelik öneriler",
+        "Kanser hastasında malnütrisyon ve kanser kaşeksisi",
+        "Tedaviye bağlı beslenme sorunları: bulantı-kusma, mukozit, tat değişikliği, iştahsızlık",
+        "Kanser hastasında beslenme desteği (oral, enteral, parenteral)",
+        "Hemşirelik girişimleri ve hasta-aile eğitimi"
+      ],
+      "ogrenmeHedefleri": [
+        "Kanser gelişiminde rol oynayan beslenme etmenlerini ve koruyucu etmenleri açıklar.",
+        "Kanser kaşeksisinin özelliklerini tanımlar.",
+        "Kemoterapi ve radyoterapiye bağlı beslenme sorunlarına yönelik girişimleri planlar.",
+        "Kanser hastası ve ailesine beslenme eğitimi verir."
+      ]
+    }
+  ],
+  "kismi": true
+}

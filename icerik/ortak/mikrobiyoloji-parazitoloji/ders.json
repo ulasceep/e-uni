@@ -1,0 +1,286 @@
+{
+  "dersler": [
+    "hemsirelik-mikrobiyoloji-parazitoloji"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Mikrobiyolojiye giriş",
+      "altKonular": [
+        "Mikrobiyolojinin tanımı, alt dalları ve hemşirelikteki önemi",
+        "Mikrobiyolojinin tarihçesi: Leeuwenhoek, Pasteur, Koch, Lister, Semmelweis, Jenner, Fleming",
+        "Koch postülaları ve sınırlılıkları",
+        "Mikroorganizmaların boyutları ve ölçü birimleri",
+        "Mikroskop türleri: ışık, karanlık alan, faz kontrast, floresan ve elektron mikroskobu",
+        "Boyama yöntemleri: basit boyama, Gram boyama, Ehrlich-Ziehl-Neelsen boyama"
+      ],
+      "ogrenmeHedefleri": [
+        "Mikrobiyolojinin kapsamını ve alt dallarını açıklar.",
+        "Mikrobiyolojinin gelişimine katkı veren bilim insanlarını ve katkılarını eşleştirir.",
+        "Koch postülalarını sıralar ve sınırlılıklarını tartışır.",
+        "Mikroskop türlerini ve boyama yöntemlerini kullanım amaçlarına göre karşılaştırır.",
+        "Mikrobiyoloji bilgisinin hemşirelik uygulamalarındaki yerini örneklerle açıklar."
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Mikroorganizmaların sınıflandırılması, genel özellikleri",
+      "altKonular": [
+        "Prokaryot ve ökaryot hücre karşılaştırması",
+        "Üç domain sistemi ve taksonomik basamaklar",
+        "Bilimsel adlandırma (binominal sistem) kuralları",
+        "Bakterilerin şekil ve dizilimlerine göre sınıflandırılması",
+        "Arkeler, mantarlar, protozoonlar ve helmintlerin genel özellikleri",
+        "Virüsler, viroidler ve prionlar",
+        "Özel bakteri grupları: Rickettsia, Chlamydia, Mycoplasma, spiroketler"
+      ],
+      "ogrenmeHedefleri": [
+        "Prokaryot ve ökaryot hücreleri yapısal özelliklerine göre karşılaştırır.",
+        "Mikroorganizmaları ana gruplarına göre sınıflandırır.",
+        "Bakteri adlarını bilimsel adlandırma kurallarına uygun yazar.",
+        "Bakterileri morfolojik özelliklerine göre tanımlar.",
+        "Virüs, prion ve viroidlerin hücresel mikroorganizmalardan farkını açıklar."
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Bakterilerin yapısı, üreme özellikleri, besi yerleri",
+      "altKonular": [
+        "Hücre duvarı: peptidoglikan, Gram pozitif ve Gram negatif duvar farkları, lipopolisakkarit",
+        "Sitoplazma zarı, ribozomlar, nükleoid ve plazmidler",
+        "Kapsül, biyofilm, flagella ve pili",
+        "Endospor yapısı ve önemi",
+        "İkiye bölünme, generasyon süresi ve üreme eğrisi",
+        "Üremeyi etkileyen faktörler: sıcaklık, pH, oksijen, ozmotik basınç",
+        "Besi yerlerinin sınıflandırılması, hemoliz tipleri ve taşıma besiyerleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Bakteri hücresinin yapılarını ve işlevlerini açıklar.",
+        "Gram pozitif ve Gram negatif hücre duvarlarını karşılaştırır ve klinik önemini ilişkilendirir.",
+        "Bakteriyel üreme eğrisinin evrelerini açıklar ve generasyon süresiyle hesaplama yapar.",
+        "Besi yerlerini amaçlarına göre sınıflandırır ve örnekler verir.",
+        "Klinik örneklerin alınması ve taşınmasında besiyeri seçiminin önemini açıklar."
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Bakterilerin metabolizmaları, normal mikrop florası",
+      "altKonular": [
+        "Katabolizma, anabolizma ve enerji üretimi",
+        "Aerobik solunum, anaerobik solunum ve fermantasyon",
+        "Oksijen gereksinimine göre bakteri grupları ve koruyucu enzimler",
+        "Tanıda kullanılan biyokimyasal testler: katalaz, koagülaz, oksidaz, üreaz, laktoz fermantasyonu",
+        "Vücut bölgelerine göre normal flora ve steril bölgeler",
+        "Normal floranın yararları ve zararları",
+        "Antibiyotik kullanımı ve floranın bozulması: Clostridioides difficile ve kandidiyaz"
+      ],
+      "ogrenmeHedefleri": [
+        "Bakterilerin enerji elde etme yollarını karşılaştırır.",
+        "Bakterileri oksijen gereksinimlerine göre sınıflandırır.",
+        "Temel biyokimyasal testlerin tanıdaki amacını açıklar.",
+        "Vücut bölgelerinin normal flora üyelerini ve steril bölgeleri sayar.",
+        "Normal floranın korunmasına yönelik hemşirelik uygulamalarını açıklar."
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Mikroorganizma-konak arası ilişkiler",
+      "altKonular": [
+        "Simbiyoz türleri: mutualizm, kommensalizm, parazitizm",
+        "Kolonizasyon, enfeksiyon ve hastalık kavramları",
+        "Patojenite, virülans, primer ve fırsatçı patojenler",
+        "Virülans faktörleri: adezyon, invazyon, enzimler, kapsül",
+        "Ekzotoksin ve endotoksin karşılaştırması, toksoid",
+        "Konak savunma bariyerleri ve konak duyarlılığını artıran durumlar",
+        "Enfeksiyon hastalığının evreleri ve taşıyıcılık"
+      ],
+      "ogrenmeHedefleri": [
+        "Mikroorganizma-konak ilişkisi türlerini tanımlar.",
+        "Patojenite ve virülans kavramlarını ayırt eder.",
+        "Başlıca virülans faktörlerini ve etki mekanizmalarını açıklar.",
+        "Ekzotoksin ve endotoksini karşılaştırır.",
+        "Konak duyarlılığını artıran durumları belirler ve hemşirelik girişimleriyle ilişkilendirir."
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Enfeksiyon ve bulaşma yolları, sterilizasyon ve dezenfeksiyon",
+      "altKonular": [
+        "Enfeksiyon zincirinin halkaları",
+        "Bulaşma yolları: temas, damlacık, hava yolu, ortak araç, vektör, dikey bulaş",
+        "Temizlik, dekontaminasyon, dezenfeksiyon, antisepsi, asepsi ve sterilizasyon tanımları",
+        "Spaulding sınıflaması",
+        "Fiziksel sterilizasyon yöntemleri: buhar, kuru ısı, filtrasyon, radyasyon",
+        "Kimyasal yöntemler, dezenfektan ve antiseptikler, düşük sıcaklık sterilizasyonu",
+        "Sterilizasyonun kontrolü ve el hijyeni"
+      ],
+      "ogrenmeHedefleri": [
+        "Enfeksiyon zincirini açıklar ve her halkaya yönelik kırma yollarını örnekler.",
+        "Bulaşma yollarını ayırt eder ve hastalık örnekleriyle eşleştirir.",
+        "Sterilizasyon, dezenfeksiyon ve antisepsi kavramlarını ayırt eder.",
+        "Tıbbi aletleri Spaulding sınıflamasına göre işleme yöntemiyle eşleştirir.",
+        "Sterilizasyon kontrol yöntemlerini ve el hijyeni endikasyonlarını açıklar."
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Antibakteriyel ajanların etki mekanizmaları",
+      "altKonular": [
+        "Antibiyotik, kemoterapötik, bakterisidal ve bakteriyostatik kavramları, spektrum",
+        "Hücre duvarı sentezini inhibe edenler: beta-laktamlar ve glikopeptitler",
+        "Hücre zarına etki edenler",
+        "Protein sentezini inhibe edenler: 30S ve 50S hedefli ajanlar",
+        "Nükleik asit ve folat sentezini inhibe edenler",
+        "Antibiyotik direnç mekanizmaları ve önemli dirençli bakteriler",
+        "Duyarlılık testleri, akılcı antibiyotik kullanımı ve hemşirelik sorumlulukları"
+      ],
+      "ogrenmeHedefleri": [
+        "Antibakteriyel ajanları etki mekanizmalarına göre sınıflandırır.",
+        "Başlıca antibiyotik gruplarının hedef yapılarını açıklar.",
+        "Antibiyotik direnç mekanizmalarını ve önemli dirençli bakterileri açıklar.",
+        "Akılcı antibiyotik kullanımının ilkelerini açıklar.",
+        "Antibiyotik uygulamasında hemşirelik sorumluluklarını ve izlenecek yan etkileri belirler."
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "İmmunolojiye giriş, antijen-antikor reaksiyonları",
+      "altKonular": [
+        "Doğal ve edinsel bağışıklık",
+        "İmmün sistemin hücreleri ve organları",
+        "Antijen, immünojen, hapten, epitop ve MHC molekülleri",
+        "Antikor yapısı ve immünoglobulin sınıfları",
+        "Primer ve sekonder immün yanıt, kompleman sistemi",
+        "Aktif ve pasif bağışıklık, aşı türleri",
+        "Antijen-antikor reaksiyonları: aglütinasyon, presipitasyon, ELISA, immünofloresan, nötralizasyon",
+        "Aşırı duyarlılık reaksiyonları"
+      ],
+      "ogrenmeHedefleri": [
+        "Doğal ve edinsel bağışıklığın bileşenlerini karşılaştırır.",
+        "İmmünoglobulin sınıflarını yapı ve işlevlerine göre ayırt eder.",
+        "Primer ve sekonder immün yanıtı açıklar ve serolojik tanıyla ilişkilendirir.",
+        "Aktif ve pasif bağışıklık türlerini örneklerle açıklar.",
+        "Antijen-antikor reaksiyonlarını ve aşırı duyarlılık tiplerini açıklar."
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Gram pozitif bakteriler ve yaptıkları hastalıklar",
+      "altKonular": [
+        "Stafilokoklar: S. aureus, MRSA, S. epidermidis, S. saprophyticus",
+        "Streptokoklar: S. pyogenes, S. agalactiae, S. pneumoniae, viridans streptokoklar",
+        "Enterokoklar ve vankomisine dirençli enterokok",
+        "Sporlu Gram pozitif basiller: Bacillus ve Clostridium türleri",
+        "Corynebacterium diphtheriae ve Listeria monocytogenes",
+        "Mikobakteriler: tüberküloz ve lepra"
+      ],
+      "ogrenmeHedefleri": [
+        "Gram pozitif kok ve basilleri temel ayırt edici özelliklerine göre sınıflandırır.",
+        "Stafilokok ve streptokok enfeksiyonlarını ve komplikasyonlarını açıklar.",
+        "Clostridium türlerinin toksin aracılı hastalıklarını açıklar.",
+        "Tüberkülozun bulaşı, tanısı ve korunma önlemlerini açıklar.",
+        "Gram pozitif bakteri enfeksiyonlarında hemşirelik bakımı ve izolasyon önlemlerini belirler."
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Gram negatif bakteriler ve yaptıkları hastalıklar",
+      "altKonular": [
+        "Neisseria türleri: meningokok ve gonokok",
+        "Enterobacterales: Escherichia coli, Klebsiella, Proteus, Salmonella, Shigella",
+        "Vibrio, Campylobacter ve Helicobacter pylori",
+        "Fermentatif olmayan basiller: Pseudomonas aeruginosa, Acinetobacter baumannii",
+        "Haemophilus, Bordetella, Legionella ve Brucella",
+        "Spiroketler: Treponema, Leptospira, Borrelia; Chlamydia ve Rickettsia"
+      ],
+      "ogrenmeHedefleri": [
+        "Gram negatif bakterileri temel özelliklerine göre gruplandırır.",
+        "Gram negatif bakterilerin neden olduğu başlıca hastalıkları ve bulaş yollarını açıklar.",
+        "Sağlık hizmeti ilişkili enfeksiyonlarda önemli Gram negatif bakterileri tanımlar.",
+        "Zoonotik ve cinsel yolla bulaşan bakteriyel enfeksiyonları açıklar.",
+        "Gram negatif bakteri enfeksiyonlarında hemşirelik bakımı ve korunma önlemlerini belirler."
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Virüsler hakkında genel bilgi, bazı önemli viral hastalıklar",
+      "altKonular": [
+        "Virüsün yapısı: nükleik asit, kapsid, zarf, simetri",
+        "Viral replikasyonun basamakları, litik ve latent enfeksiyon",
+        "Viral tanı yöntemleri ve antiviral ilaçların genel ilkeleri",
+        "Solunum yolu virüsleri: influenza, SARS-CoV-2, kızamık, kabakulak, kızamıkçık",
+        "Herpesvirüsler: HSV, VZV, EBV, CMV",
+        "Hepatit virüsleri ve serolojik belirteçler",
+        "HIV, kuduz, rotavirüs, norovirüs, HPV ve Kırım-Kongo kanamalı ateşi"
+      ],
+      "ogrenmeHedefleri": [
+        "Virüslerin yapısal özelliklerini ve hücresel mikroorganizmalardan farkını açıklar.",
+        "Viral replikasyon basamaklarını sıralar.",
+        "Önemli viral hastalıkların bulaş yollarını ve klinik özelliklerini açıklar.",
+        "Hepatit B serolojik belirteçlerini yorumlar.",
+        "Viral enfeksiyonlardan korunmada aşı, izolasyon ve maruziyet sonrası yaklaşımları açıklar."
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Maya ve küf mantarlarının tanıtılması",
+      "altKonular": [
+        "Mantarların genel özellikleri: hücre duvarı, ergosterol, beslenme",
+        "Maya, küf ve dimorfik mantarlar",
+        "Mantarlarda üreme ve sporlar",
+        "Yüzeyel, kutanöz, subkutan ve sistemik mikozlar",
+        "Fırsatçı mantarlar: Candida, Aspergillus, Cryptococcus, Mucorales, Pneumocystis",
+        "Mantar enfeksiyonlarının tanısı, mikotoksinler",
+        "Antifungal ilaçların etki mekanizmaları ve hemşirelik yaklaşımı"
+      ],
+      "ogrenmeHedefleri": [
+        "Mantarların genel özelliklerini ve bakterilerden farkını açıklar.",
+        "Maya, küf ve dimorfik mantarları ayırt eder.",
+        "Mikozları tutulan dokuya göre sınıflandırır ve örnekler verir.",
+        "Fırsatçı mantar enfeksiyonlarının risk faktörlerini açıklar.",
+        "Mantar enfeksiyonlarında tanı yöntemlerini ve korunmaya yönelik hemşirelik girişimlerini açıklar."
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Parazitolojiye giriş, protozoolar, nematodlar, sestodlar, trematodlar",
+      "altKonular": [
+        "Parazitolojide temel kavramlar: kesin konak, ara konak, vektör, rezervuar",
+        "Bağırsak ve ürogenital protozoonlar: Entamoeba, Giardia, Trichomonas, Cryptosporidium",
+        "Kan ve doku protozoonları: Plasmodium, Leishmania, Toxoplasma",
+        "Nematodlar: Enterobius, Ascaris, Trichuris, kancalı kurtlar, Strongyloides, Trichinella",
+        "Sestodlar: Taenia türleri, Echinococcus granulosus, Hymenolepis nana",
+        "Trematodlar: Fasciola hepatica ve Schistosoma",
+        "Ektoparazitler, parazit tanı yöntemleri ve korunma"
+      ],
+      "ogrenmeHedefleri": [
+        "Parazitolojinin temel kavramlarını tanımlar.",
+        "Protozoon ve helmintleri gruplarına göre sınıflandırır.",
+        "Önemli parazitlerin bulaş yollarını, yaşam döngülerini ve klinik tablolarını açıklar.",
+        "Parazit enfeksiyonlarında tanı için örnek alma ilkelerini açıklar.",
+        "Paraziter hastalıklardan korunmaya yönelik hemşirelik girişimlerini ve hasta eğitimini planlar."
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Salgınlarda enfeksiyon kontrolü",
+      "altKonular": [
+        "Epidemiyolojik kavramlar: sporadik, endemik, epidemik, pandemik",
+        "Sağlık hizmeti ilişkili enfeksiyonlar ve risk faktörleri",
+        "Salgın incelemesinin basamakları ve epidemik eğri",
+        "Standart önlemler ve bulaşa dayalı izolasyon önlemleri",
+        "Kişisel koruyucu ekipmanın giyilme ve çıkarılma sırası",
+        "Sürveyans, enfeksiyon kontrol komitesi ve enfeksiyon kontrol hemşiresi",
+        "Kesici-delici alet yaralanmaları ve sağlık çalışanlarının korunması"
+      ],
+      "ogrenmeHedefleri": [
+        "Salgınla ilgili epidemiyolojik kavramları tanımlar.",
+        "Salgın inceleme basamaklarını sıralar ve epidemik eğriyi yorumlar.",
+        "Standart ve bulaşa dayalı önlemleri hastalık örnekleriyle eşleştirir.",
+        "Sağlık hizmeti ilişkili enfeksiyonları önlemeye yönelik hemşirelik girişimlerini açıklar.",
+        "Kesici-delici yaralanma sonrası yapılması gerekenleri açıklar."
+      ]
+    }
+  ],
+  "kismi": true
+}

@@ -1,0 +1,283 @@
+{
+  "dersler": [
+    "hemsirelik-fizyoloji"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Fizyolojiye Giriş ve Temel Kavramlar",
+      "altKonular": [
+        "Fizyolojinin tanımı, alt dalları ve hemşirelikteki yeri",
+        "Organizasyon düzeyleri: hücre, doku, organ, sistem, organizma",
+        "Vücudun kimyasal yapısı: su, elektrolitler, organik moleküller",
+        "Vücut sıvı bölmeleri ve iç ortam (milieu intérieur)",
+        "Hücre içi ve hücre dışı sıvının bileşimi",
+        "Ölçü birimleri: mol, mEq, osmolarite, pH",
+        "Gelişimi ve canlılığı etkileyen fiziksel ve kimyasal etkenler"
+      ],
+      "ogrenmeHedefleri": [
+        "Organizmanın hücre-doku-organ-sistem düzeylerini listeler.",
+        "Vücut sıvı bölmelerini ve yaklaşık hacimlerini açıklar.",
+        "Hücre içi ve dışı sıvının iyon bileşimini karşılaştırır.",
+        "Canlılığı etkileyen fiziksel ve kimyasal etkenleri tanımlar."
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Homeostazis Kavramı ve Fizyolojik Düzenleme Mekanizmaları",
+      "altKonular": [
+        "Homeostazis tanımı ve kontrol sisteminin bileşenleri",
+        "Negatif ve pozitif geri bildirim, ileri besleme",
+        "Sinirsel ve hormonal düzenlemenin karşılaştırılması",
+        "Vücut sıcaklığının düzenlenmesi ve ateş",
+        "Kan glukozu ve kan basıncının düzenlenmesine örnekler",
+        "Asit-baz dengesi: tamponlar, solunum ve böbrek düzenlemesi",
+        "Arter kan gazı yorumunun temelleri",
+        "Homeostazis bozulması ve hemşirelik açısından önemi"
+      ],
+      "ogrenmeHedefleri": [
+        "Homeostatik kontrol sisteminin bileşenlerini açıklar.",
+        "Negatif ve pozitif geri bildirim örneklerini ayırt eder.",
+        "Vücut sıcaklığının düzenlenmesini ve ateş mekanizmasını açıklar.",
+        "Asit-baz bozukluklarını kan gazı değerleriyle sınıflandırır."
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Hücre Fizyolojisi",
+      "altKonular": [
+        "Hücre zarının yapısı ve işlevleri",
+        "Hücre organelleri ve görevleri",
+        "Pasif taşıma: basit ve kolaylaştırılmış difüzyon, osmoz",
+        "Tonisite ve intravenöz sıvıların hücreye etkisi",
+        "Aktif taşıma: Na+/K+ pompası, ikincil aktif taşıma",
+        "Vezikülar taşıma: endositoz ve ekzositoz",
+        "Hücreler arası iletişim, reseptörler ve ikinci haberciler",
+        "Hücre döngüsü ve apoptoz"
+      ],
+      "ogrenmeHedefleri": [
+        "Hücre zarının yapısını ve organellerin görevlerini açıklar.",
+        "Zar taşıma mekanizmalarını enerji gereksinimine göre sınıflandırır.",
+        "İzotonik, hipotonik ve hipertonik sıvıların hücreye etkisini açıklar.",
+        "Hücreler arası sinyal iletim yollarını tanımlar."
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Sinir Fizyolojisi",
+      "altKonular": [
+        "Nöron ve glia hücrelerinin yapısı ve işlevi",
+        "Dinlenim zar potansiyeli",
+        "Aksiyon potansiyeli: evreleri, eşik, refrakter dönem",
+        "İmpuls iletimi, miyelin ve sinir lifi tipleri",
+        "Sinaps: kimyasal ve elektriksel sinaps, EPSP ve IPSP",
+        "Nörotransmitterler ve reseptörleri",
+        "Otonom sinir sistemi: sempatik ve parasempatik etkiler"
+      ],
+      "ogrenmeHedefleri": [
+        "Dinlenim zar potansiyelinin oluşumunu açıklar.",
+        "Aksiyon potansiyelinin evrelerini iyon hareketleriyle açıklar.",
+        "Sinaptik iletimi ve başlıca nörotransmitterleri tanımlar.",
+        "Sempatik ve parasempatik sistemin organlara etkisini karşılaştırır."
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Kas Fizyolojisi",
+      "altKonular": [
+        "İskelet kasının yapısı: sarkomer, aktin ve miyozin",
+        "Nöromüsküler kavşak ve uyarı iletimi",
+        "Uyarılma-kasılma eşleşmesi ve kayan filamentler kuramı",
+        "Motor ünite, sumasyon ve tetanus",
+        "Kas kasılmasının enerji kaynakları ve kas yorgunluğu",
+        "Kas lifi tipleri ve kasılma türleri",
+        "Düz kas ve kalp kası fizyolojisi",
+        "Kas fizyolojisinin klinik bağlantıları"
+      ],
+      "ogrenmeHedefleri": [
+        "Sarkomerin yapısını ve kayan filamentler kuramını açıklar.",
+        "Nöromüsküler kavşakta uyarı iletimini ve uyarılma-kasılma eşleşmesini açıklar.",
+        "İskelet, düz ve kalp kasını karşılaştırır.",
+        "Kas fizyolojisi bozukluklarının klinik bulgularını ilişkilendirir."
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Kan Fizyolojisi",
+      "altKonular": [
+        "Kanın bileşimi, işlevleri ve plazma proteinleri",
+        "Eritrositler, hemoglobin ve eritropoez",
+        "Demir, B12 vitamini ve folat metabolizması; anemiler",
+        "Lökositler ve lökosit formülü",
+        "Trombositler ve hemostaz",
+        "Pıhtılaşma kaskadı, fibrinoliz ve antikoagülanlar",
+        "Kan grupları (ABO ve Rh) ve transfüzyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Kanın bileşenlerini ve normal değerlerini açıklar.",
+        "Eritropoezi ve anemi türlerini ilişkilendirir.",
+        "Hemostazın evrelerini ve pıhtılaşma testlerini açıklar.",
+        "ABO ve Rh kan grubu sistemlerini ve transfüzyon uyumunu açıklar."
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Dolaşım Sistemi Fizyolojisi",
+      "altKonular": [
+        "Kalbin iletim sistemi ve kalp kasında aksiyon potansiyeli",
+        "Elektrokardiyogramın (EKG) dalgaları",
+        "Kalp döngüsü ve kalp sesleri",
+        "Kalp debisi: atım hacmi, ön yük, ard yük, kasılabilirlik",
+        "Hemodinamik: basınç, akım, direnç; arter kan basıncı",
+        "Kapiller değişim, Starling kuvvetleri ve ödem",
+        "Kan basıncının kısa ve uzun dönem düzenlenmesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Kalbin iletim sistemini ve EKG dalgalarını açıklar.",
+        "Kalp döngüsünün evrelerini kalp sesleriyle ilişkilendirir.",
+        "Kalp debisini ve ortalama arter basıncını hesaplar.",
+        "Kan basıncının düzenlenme mekanizmalarını açıklar."
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Solunum Sistemi Fizyolojisi",
+      "altKonular": [
+        "Solunum sisteminin işlevsel yapısı",
+        "Solunum mekaniği, basınçlar, kompliyans ve sürfaktan",
+        "Akciğer hacim ve kapasiteleri",
+        "Alveoler ventilasyon ve ölü boşluk",
+        "Gaz değişimi ve ventilasyon-perfüzyon oranı",
+        "Oksijenin taşınması ve oksihemoglobin ayrışma eğrisi",
+        "Karbondioksitin taşınması",
+        "Solunumun düzenlenmesi ve hipoksi türleri"
+      ],
+      "ogrenmeHedefleri": [
+        "İnspirasyon ve ekspirasyonun mekanizmasını açıklar.",
+        "Akciğer hacim ve kapasitelerini tanımlar, alveoler ventilasyonu hesaplar.",
+        "Oksijen ve karbondioksitin kanda taşınmasını açıklar.",
+        "Solunumun sinirsel ve kimyasal düzenlenmesini açıklar."
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "Sindirim Sistemi ve Metabolizma Fizyolojisi",
+      "altKonular": [
+        "Sindirim kanalının yapısı, enterik sinir sistemi ve motilite",
+        "Yutma, mide salgısı ve mide boşalması",
+        "Pankreas salgısı, safra ve karaciğerin işlevleri",
+        "Karbonhidrat, protein ve yağların sindirimi ve emilimi",
+        "Kalın bağırsak işlevleri ve defekasyon",
+        "Gastrointestinal hormonlar",
+        "Enerji metabolizması, bazal metabolizma hızı ve beden kitle indeksi",
+        "Tokluk ve açlık döneminde metabolizma"
+      ],
+      "ogrenmeHedefleri": [
+        "Sindirim kanalının motilite ve salgı işlevlerini açıklar.",
+        "Besin öğelerinin sindirim ve emilim yollarını açıklar.",
+        "Gastrointestinal hormonların etkilerini karşılaştırır.",
+        "Enerji dengesini ve açlık-tokluk metabolizmasını açıklar."
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Endokrin Sistem Fizyolojisi",
+      "altKonular": [
+        "Hormonların sınıflandırılması ve etki mekanizmaları",
+        "Hipotalamus-hipofiz ekseni",
+        "Büyüme hormonu ve prolaktin; arka hipofiz hormonları",
+        "Tiroit hormonları",
+        "Böbrek üstü bezi: kortizol, aldosteron, katekolaminler",
+        "Pankreas hormonları ve kan glukozunun düzenlenmesi",
+        "Kalsiyum dengesi: parathormon, kalsitonin, D vitamini",
+        "Endokrin bozuklukların fizyolojik temeli"
+      ],
+      "ogrenmeHedefleri": [
+        "Hormonları kimyasal yapısına ve etki mekanizmasına göre sınıflandırır.",
+        "Hipotalamus-hipofiz-hedef bez eksenlerini ve geri bildirimi açıklar.",
+        "Kan glukozu ve kalsiyumun hormonal düzenlenmesini açıklar.",
+        "Hormon fazlalığı ve eksikliğinin klinik bulgularını ilişkilendirir."
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Boşaltım Sistemi Fizyolojisi",
+      "altKonular": [
+        "Böbreğin işlevleri ve nefronun yapısı",
+        "Glomerüler filtrasyon ve filtrasyon hızını belirleyen etkenler",
+        "Tübüler geri emilim ve salgılama",
+        "Klirens kavramı ve böbrek işlev testleri",
+        "İdrarın yoğunlaştırılması: zıt akım mekanizması ve ADH",
+        "Sodyum, potasyum ve su dengesinin düzenlenmesi",
+        "Böbreğin asit-baz dengesindeki rolü",
+        "Mesane fizyolojisi ve miksiyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Nefronun bölümlerini ve işlevlerini açıklar.",
+        "Glomerüler filtrasyonu ve klirensi hesaplar.",
+        "İdrarın yoğunlaştırılması ve sıvı-elektrolit dengesini açıklar.",
+        "Miksiyon refleksini ve idrarın normal özelliklerini açıklar."
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Duyu Sistemi Fizyolojisi",
+      "altKonular": [
+        "Duyu reseptörleri, reseptör potansiyeli ve adaptasyon",
+        "Somatik duyular: dokunma, pozisyon, sıcaklık",
+        "Ağrı fizyolojisi ve ağrının kontrolü",
+        "Görme fizyolojisi: optik, retina, görme yolu",
+        "İşitme fizyolojisi",
+        "Denge (vestibüler) sistemi",
+        "Tat ve koku duyuları"
+      ],
+      "ogrenmeHedefleri": [
+        "Duyu reseptörlerini sınıflandırır ve adaptasyonu açıklar.",
+        "Ağrının iletimini ve kapı kontrol kuramını açıklar.",
+        "Görme, işitme ve denge mekanizmalarını açıklar.",
+        "Tat ve koku duyularının algılanmasını açıklar."
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Merkezi Sinir Sistemi Fizyolojisi",
+      "altKonular": [
+        "Merkezi sinir sisteminin bölümleri ve koruyucu yapıları",
+        "Beyin omurilik sıvısı ve kan-beyin bariyeri",
+        "Omurilik refleksleri",
+        "Motor korteks, piramidal yol ve üst-alt motor nöron",
+        "Beyincik ve bazal gangliyonlar",
+        "Hipotalamus ve limbik sistem",
+        "Uyku, EEG ve bilinç",
+        "Öğrenme, bellek ve dil"
+      ],
+      "ogrenmeHedefleri": [
+        "Merkezi sinir sisteminin bölümlerini ve işlevlerini açıklar.",
+        "Omurilik reflekslerini ve motor yolları açıklar.",
+        "Üst ve alt motor nöron lezyonlarını ayırt eder.",
+        "Uyku, bilinç ve bellek mekanizmalarını açıklar."
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Bağışıklık Sistemi Fizyolojisi",
+      "altKonular": [
+        "Bağışıklık sisteminin organları ve hücreleri",
+        "Doğal bağışıklık: bariyerler, fagositoz, NK hücreleri, kompleman",
+        "İnflamasyon ve ateş",
+        "Edinsel bağışıklık: antijen, MHC ve antijen sunumu",
+        "T lenfositler ve hücresel bağışıklık",
+        "B lenfositler, antikor sınıfları ve hümoral bağışıklık",
+        "Aktif ve pasif bağışıklık, aşıların fizyolojik temeli",
+        "Aşırı duyarlılık reaksiyonları ve bağışıklık yetmezliği"
+      ],
+      "ogrenmeHedefleri": [
+        "Doğal ve edinsel bağışıklığı karşılaştırır.",
+        "İnflamasyonun evrelerini ve belirtilerini açıklar.",
+        "Antikor sınıflarını ve işlevlerini açıklar.",
+        "Aktif-pasif bağışıklığı ve aşırı duyarlılık tiplerini açıklar."
+      ]
+    }
+  ],
+  "kismi": true
+}
