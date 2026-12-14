@@ -1,69 +1,84 @@
 #!/bin/bash
-# Bir dersin bir haftasını yazar: yazar model → bağımsız denetçi model → icerik:kontrol → commit + push
+# Bir dersin bir haftasını üretir: yazar → bağımsız denetçi (yama) → icerik:kontrol → commit + push
 # Kullanım: bash scripts/neon/hafta.sh <bolum-klasoru> <ders.json> <hafta-no>
-#   örnek: bash scripts/neon/hafta.sh scripts/neon/bolumler/hemsirelik scripts/neon/bolumler/hemsirelik/dersler/anatomi.json 9
+# Çıkış: 0 yüklendi, 1 başarısız, 3 uygun model kotası yok (kuyruk durur)
 set -uo pipefail
 S=$(cd "$(dirname "$0")" && pwd); R=$(cd "$S/../.." && pwd); N=$R/.neon
-BK=$(cd "$1" && pwd); BOLUM=$(cat $BK/ad.txt); shift
-mkdir -p $N/is $N/log
-AGY="$HOME/.local/bin/agy --model gemini-4-neon-high --sandbox --print-timeout 2400s"
-AGYD="$HOME/.local/bin/agy --model claude-opus-5-5-high --sandbox --print-timeout 2400s"
-# Model seçimi: Neon yazar, Opus denetler. Gereken kota yoksa çık (kod 3 → kuyruk durur, kota yenilenince devam)
-kota(){ $HOME/.local/bin/agy usage 2>/dev/null | awk -F'\t' -v m="$1" '$0 ~ "^"m && /Five Hour/{gsub("%","",$3); print $3}'; }
-GK=$(kota Gemini); CK=$(kota Claude)
-# Neon dosya yazmaz; çıktıyı ===DOSYA: ad=== işaretleriyle verir, ayir.py dosyalara böler
-AYIR="python3 $S/ayir.py"
-J=$(realpath "$1"); NN=$(printf %02d $((10#$2)))
-KL=$(python3 -c "import json;print(json.load(open('$J'))['klasor'])")
-SLUG=$(basename $KL)
-AD=$(python3 -c "import json;print(json.load(open('$J'))['ad'])")
-KONU=$(python3 -c "import json;print(json.load(open('$J'))['haftalar'][$((10#$NN))-1])")
+BK=$(cd "$1" && pwd); BOLUM=$(cat $BK/ad.txt)
+mkdir -p $N/is $N/log $N/durum
+source $S/model.sh
+
+# Görev başına model adayları (soldaki önce denenir; kota yoksa sıradakine geçilir)
+YAZARLAR="A:gemini-4-neon-high C:opus"
+MUFREDATCI="A:gemini-4-neon-medium C:sonnet"
+DUZELTICI="B:claude-sonnet-5-5-low A:gemini-4-neon-low C:sonnet"
+denetciler(){  # yazarla aynı model kendi yazdığını denetlemez
+  case $1 in
+    A:*) echo "B:claude-opus-5-5-high C:opus C:sonnet" ;;
+    *)   echo "A:gemini-4-neon-high B:claude-sonnet-5-5-high C:sonnet" ;;
+  esac
+}
+
+J=$(realpath "$2"); NN=$(printf %02d $((10#$3)))
+oku(){ python3 -c "import json;d=json.load(open('$J'));print($1)"; }
+KL=$(oku "d['klasor']"); SLUG=$(basename $KL); AD=$(oku "d['ad']"); KONU=$(oku "d['haftalar'][$((10#$NN))-1]")
 D=$N/is/$SLUG-$NN; L=$N/log/$SLUG-$NN.log
 log(){ echo "[$(date +%H:%M:%S)] $*" >> $L; }
-# Önceki denemeden yazılmış (denetlenmemiş) taslak varsa yeniden yazdırma, yalnızca denetle
-[ -f $D/TASLAK ] || rm -rf $D; mkdir -p $D; : > $L
-[ -f $D/TASLAK ] || [ "${GK:-0}" -ge 10 ] || { log "Neon kotası dolu, bekleniyor"; exit 3; }
-YAZAR="Neon (denetim Opus)"
-# Taslağı Opus yazdıysa denetçi Neon olur (kimse kendi yazdığını denetlemez)
-if [ -f $D/YAZAN-OPUS ]; then AGYD="$AGY"; YAZAR="Opus taslağı (denetim Neon)"; KK=$GK; else KK=$CK; fi
-[ "${KK:-0}" -ge 10 ] || { log "denetçi modelin kotası dolu, bekleniyor"; exit 3; }
-cp $BK/YAZIM.md $D/; cp $R/icerik/README.md $D/BICIM.md; cp $J $D/DERS.json
-log "başladı: $AD $NN ($KONU) — yazar: $YAZAR"
+BAS=$(date +%s)
+durum(){  # panel için anlık durum: aşama + model
+  python3 - "$N/durum/$SLUG-$NN.json" "$1" "${2:-}" <<PY
+import json,sys,time
+json.dump({"ders":"""$AD""","slug":"$SLUG","hafta":int("$NN"),"konu":"""$KONU""","asama":sys.argv[2],
+ "model":sys.argv[3],"baslangic":$BAS,"guncel":int(time.time())},open(sys.argv[1],"w"),ensure_ascii=False)
+PY
+}
 
-# Yeni ders: önce müfredat (ders başına bir kez, kilitle)
+# Yazılmış ama denetlenmemiş taslak varsa yeniden yazdırma
+[ -f $D/TASLAK ] || rm -rf $D; mkdir -p $D; : > $L
+cp $BK/YAZIM.md $D/; cp $R/icerik/README.md $D/BICIM.md
+log "başladı: $AD $NN ($KONU)"; durum "basladi"
+
+# --- Yeni ders: önce 14 haftalık müfredat (ders başına bir kez) ---
 (
   flock 8
   if [ ! -f $R/$KL/ders.json ]; then
-    M=$N/is/$SLUG-mufredat; rm -rf $M; mkdir -p $M; cp $BK/YAZIM.md $J $M/; mv $M/$(basename $J) $M/DERS.json
-    (cd $M && $AGY -p "Aşağıdaki DERS bilgisindeki ders için 14 haftalık müfredatı yaz. Biçim: JSON dizi, 14 öğe, her öğe {\"hafta\": n, \"baslik\": \"...\", \"altKonular\": [4-8 madde], \"ogrenmeHedefleri\": [3-5 madde]}. baslik DERS.json'daki haftalar listesinin o haftasıyla aynı konu olsun (yazım düzeltilebilir, anlam değişmez; '(devamı)' ise 'Konu (devamı)' yaz). ogrenmeHedefleri DERS.json'daki ciktilar ile uyumlu olsun. Yerleşik ders kitabı bilgisine sadık kal. Yanıtın YALNIZCA geçerli JSON dizisi olsun, başka hiçbir metin yazma.
+    durum "mufredat"
+    M=$N/is/$SLUG-mufredat; rm -rf $M; mkdir -p $M
+    cat > $M/istem.txt <<EOF
+Aşağıdaki DERS bilgisindeki ders için 14 haftalık müfredatı yaz. Biçim: JSON dizi, 14 öğe, her öğe {"hafta": n, "baslik": "...", "altKonular": [4-8 madde], "ogrenmeHedefleri": [3-5 madde]}. baslik DERS'teki haftalar listesinin o haftasıyla aynı konu olsun (yazım düzeltilebilir, anlam değişmez; '(devamı)' ise 'Konu (devamı)' yaz). ogrenmeHedefleri DERS'teki ciktilar ile uyumlu olsun. Yerleşik ders kitabı bilgisine sadık kal. Yanıtın YALNIZCA geçerli JSON dizisi olsun, başka hiçbir metin yazma.
 DERS:
-$(cat $J)" > $M/cikti.txt 2>&1)
-    python3 -c "
-import re,sys;t=open('$M/cikti.txt').read();a=t.find('[');b=t.rfind(']');open('$M/mufredat.json','w').write(t[a:b+1])"
-    python3 - $J $M/mufredat.json $R/$KL/ders.json <<'EOF' >> $L 2>&1
+$(cat $J)
+EOF
+    cagir "$MUFREDATCI" $M/istem.txt $M/cikti.txt || exit 3
+    log "müfredat: $KULLANILAN"
+    python3 - $J $M/cikti.txt $R/$KL/ders.json <<'PY' >> $L 2>&1
 import json,sys,os
-d=json.load(open(sys.argv[1])); m=json.load(open(sys.argv[2]))
+d=json.load(open(sys.argv[1])); t=open(sys.argv[2]).read(); m=json.loads(t[t.find('['):t.rfind(']')+1])
 assert len(m)==14 and all(x['hafta']==i+1 and x['baslik'] and 4<=len(x['altKonular'])<=8 and 3<=len(x['ogrenmeHedefleri'])<=5 for i,x in enumerate(m)), "müfredat biçimi hatalı"
 os.makedirs(os.path.dirname(sys.argv[3]),exist_ok=True)
 json.dump({"dersler":d["dersler"],"mufredat":m,"kismi":True},open(sys.argv[3],'w'),ensure_ascii=False,indent=2)
 print("müfredat yazıldı")
-EOF
+PY
   fi
 ) 8>$N/is/.$SLUG.kilit
-[ -f $R/$KL/ders.json ] || { log "HATA: müfredat oluşturulamadı"; exit 1; }
-python3 -c "
-import json;m=json.load(open('$R/$KL/ders.json'))['mufredat'][$((10#$NN))-1];print(json.dumps(m,ensure_ascii=False,indent=1))" > $D/MUFREDAT-HAFTA.json
-# Aynı dersin önceki soruları (tekrar olmasın)
+case $? in 3) log "müfredat için kota yok"; durum "kota-bekliyor"; exit 3;; esac
+[ -f $R/$KL/ders.json ] || { log "HATA: müfredat oluşturulamadı"; durum "basarisiz"; exit 1; }
+python3 -c "import json;print(json.dumps(json.load(open('$R/$KL/ders.json'))['mufredat'][$((10#$NN))-1],ensure_ascii=False,indent=1))" > $D/MUFREDAT-HAFTA.json
+# Aynı dersin diğer haftalarındaki soru kökleri (tekrar olmasın)
 for f in $R/$KL/hafta-*.md; do [ -f "$f" ] && [ "$(basename $f)" != "hafta-$NN.md" ] && awk '/^\? /{getline; print FILENAME": "$0}' $f; done | sed "s#$R/$KL/##" > $D/ONCEKI-SORULAR.txt
 
-GOREVYAZ="Aşağıdaki YAZIM.md kılavuzunu baştan sona oku ve birebir uygula; biçim için aşağıdaki BICIM.md'ye bak. Ders: $AD. Hafta: $((10#$NN)). Konu: $KONU. Bu haftanın müfredatı MUFREDAT-HAFTA.json dosyasında (altKonular ve ogrenmeHedefleri'nin hepsini işle). İki dosya yaz: not-$NN.md (2500-4000 kelime, anlaşılır ve eksiksiz ders notu) ve hafta-$NN.md (# $((10#$NN)). Hafta: başlık; ## kolay, ## orta, ## zor; her bölümde en az 8 coktan/dy sorusu; toplam en az 20 klasik soru bölümlere dağıtılmış). ONCEKI-SORULAR.txt'deki soruları tekrar etme. Sayısal her sonucu adım adım yeniden hesaplayarak doğrula."
-EK="Yanıtını şu biçimde ver, başka hiçbir şey yazma:
+# --- 1) Yazım ---
+if [ ! -f $D/TASLAK ]; then
+  durum "yazim" "$(echo $YAZARLAR | cut -d' ' -f1)"
+  cat > $D/istem-yaz.txt <<EOF
+Aşağıdaki YAZIM.md kılavuzunu baştan sona oku ve birebir uygula; biçim için BICIM.md'ye bak. Ders: $AD. Hafta: $((10#$NN)). Konu: $KONU. Bu haftanın müfredatı MUFREDAT-HAFTA.json'da (altKonular ve ogrenmeHedefleri'nin hepsini işle). İki dosya yaz: not-$NN.md (2500-4000 kelime, öğrencinin anlayacağı, eksiksiz ders notu) ve hafta-$NN.md (# $((10#$NN)). Hafta: başlık; ## kolay, ## orta, ## zor; her bölümde en az 8 coktan/dy sorusu; toplam en az 20 klasik soru bölümlere dağıtılmış). ONCEKI-SORULAR.txt'deki soruları tekrar etme. Sayısal her sonucu adım adım yeniden hesaplayarak doğrula.
+Yanıtını şu biçimde ver, başka hiçbir şey yazma:
 ===DOSYA: not-$NN.md===
 (notun tamamı)
 ===DOSYA: hafta-$NN.md===
 (soru dosyasının tamamı)
-===SON==="
-MALZEME="
+===SON===
+
 === YAZIM.md ===
 $(cat $D/YAZIM.md)
 === BICIM.md ===
@@ -71,35 +86,50 @@ $(cat $D/BICIM.md)
 === MUFREDAT-HAFTA.json ===
 $(cat $D/MUFREDAT-HAFTA.json)
 === ONCEKI-SORULAR.txt ===
-$(cat $D/ONCEKI-SORULAR.txt)"
-if [ ! -f $D/TASLAK ]; then
-(cd $D && $AGY -p "$GOREVYAZ
-$EK
-$MALZEME" > $D/yaz.txt 2>&1); log "yazım bitti (çıkış $?)"
-$AYIR $D/yaz.txt $D >> $L 2>&1
-[ -s $D/not-$NN.md ] && [ -s $D/hafta-$NN.md ] || { log "HATA: dosyalar yazılmadı"; tail -5 $D/yaz.txt >> $L; exit 1; }
-touch $D/TASLAK
-else log "kayıtlı taslak kullanılıyor (yeniden yazılmadı)"; fi
+$(cat $D/ONCEKI-SORULAR.txt)
+EOF
+  cagir "$YAZARLAR" $D/istem-yaz.txt $D/yaz.txt || { log "yazım için kota yok"; durum "kota-bekliyor"; exit 3; }
+  log "yazım bitti: $KULLANILAN"
+  python3 $S/ayir.py $D/yaz.txt $D >> $L 2>&1
+  [ -s $D/not-$NN.md ] && [ -s $D/hafta-$NN.md ] || { log "HATA: dosyalar yazılmadı"; tail -5 $D/yaz.txt >> $L; durum "basarisiz"; exit 1; }
+  echo "$KULLANILAN" > $D/YAZAN; touch $D/TASLAK
+else
+  log "kayıtlı taslak kullanılıyor ($(cat $D/YAZAN 2>/dev/null))"
+fi
 
-DENETLE="Sen bağımsız ve titiz bir $BOLUM eğitimi denetçisisin. Aşağıdaki not-$NN.md ve hafta-$NN.md dosyalarını YAZIM.md'ye göre satır satır denetle ve bulduğun her sorunu düzelt: (1) tıbbi/bilimsel yanlış ya da güncel olmayan bilgi, (2) çoktan seçmelide birden fazla savunulabilir şık ya da yanlış işaretlenmiş doğru cevap, (3) açıklama (>) ile cevabın çelişmesi, (4) notta işlenmeyen bilginin sorulması, (5) sayısal sonuçlar (adım adım yeniden hesapla), (6) anlaşılırlık: uzun ve karmaşık cümleleri sadeleştir, açıklanmamış terimi açıkla, (7) uydurma istatistik, kaynak, madde numarası. Doğru şıkların harf dağılımı dengeli değilse şık sırasını değiştir. Biçimi bozma. Dosyaların DÜZELTİLMİŞ TAMAMINI ver (kısaltma yapma), ardından ===RAPOR=== satırından sonra yaptığın düzeltmeleri kısaca listele."
-(cd $D && $AGYD -p "$DENETLE
-${EK/===SON===/===RAPOR===
-(düzeltme listesi)}
-=== YAZIM.md ===
-$(cat $D/YAZIM.md)
+# --- 2) Bağımsız denetim: yalnızca düzeltme yamaları (az token) ---
+DENETCI=$(denetciler "$(cat $D/YAZAN 2>/dev/null || echo A:)")
+durum "denetim" "$(echo $DENETCI | cut -d' ' -f1)"
+cat > $D/istem-denet.txt <<EOF
+Sen bağımsız ve titiz bir $BOLUM eğitimi denetçisisin. Aşağıdaki not-$NN.md ve hafta-$NN.md dosyalarını satır satır denetle:
+(1) bilimsel/tıbbi yanlış ya da güncel olmayan bilgi, (2) çoktan seçmelide birden fazla savunulabilir şık ya da yanlış işaretlenmiş doğru cevap, (3) açıklama (>) ile cevabın çelişmesi, (4) notta işlenmeyen bilginin sorulması, (5) sayısal sonuçlar (adım adım yeniden hesapla), (6) anlaşılırlık: öğrencinin anlamakta zorlanacağı uzun/karmaşık cümle, açıklanmamış terim, (7) uydurma istatistik, kaynak, madde numarası, (8) müfredattaki (MUFREDAT-HAFTA.json) bir alt konunun eksik kalması, (9) doğru şıkların harf dağılımının dengesiz olması.
+DOSYALARI YENİDEN YAZMA. Yalnızca düzeltilecek yerler için yama ver:
+===YAMA: <dosya-adı>===
+<<<<ESKİ
+(dosyadan BİREBİR kopyalanmış, dosyada yalnızca bir kez geçen 1-8 satır)
+====
+(yerine gelecek metin)
+>>>>
+Bir yamada birden çok <<<<ESKİ blok olabilir. Eksik alt konu için ilgili bölümün son satırını ESKİ olarak alıp yeni paragrafı ekle. Biçimi (BICIM.md) bozma.
+En sonda ===RAPOR=== satırından sonra yaptığın düzeltmeleri kısaca listele; sorun yoksa yalnızca "===RAPOR===\nSorun bulunmadı" yaz. ===RAPOR=== satırı ZORUNLU.
+
+=== MUFREDAT-HAFTA.json ===
+$(cat $D/MUFREDAT-HAFTA.json)
 === BICIM.md ===
 $(cat $D/BICIM.md)
 === not-$NN.md ===
 $(cat $D/not-$NN.md)
 === hafta-$NN.md ===
-$(cat $D/hafta-$NN.md)" > $D/denetim.txt 2>&1); log "denetim bitti (çıkış $?)"
-DA=$($AYIR $D/denetim.txt $D 2>&1); echo "$DA" >> $L
-# Denetimden geçmeyen hafta asla yüklenmez
-echo "$DA" | grep -q "not-$NN.md" && echo "$DA" | grep -q "hafta-$NN.md" || { log "HATA: denetim yapılamadı, taslak saklandı"; tail -3 $D/denetim.txt >> $L; exit 1; }
+$(cat $D/hafta-$NN.md)
+EOF
+cagir "$DENETCI" $D/istem-denet.txt $D/denetim.txt || { log "denetim için kota yok, taslak saklandı"; durum "kota-bekliyor"; exit 3; }
+DA=$(python3 $S/yama.py $D/denetim.txt $D 2>&1); log "denetim ($KULLANILAN): $DA"
+# Denetimi tamamlanmayan hafta asla yüklenmez
+echo "$DA" | grep -q "RAPOR VAR" || { log "HATA: denetim tamamlanmadı, taslak saklandı"; tail -3 $D/denetim.txt >> $L; durum "basarisiz"; exit 1; }
 
-
-# Biçim denetimi ve yükleme (sırayla)
+# --- 3) Biçim denetimi ve yükleme (sırayla, en fazla 3 deneme) ---
 for deneme in 1 2 3; do
+  durum "kontrol"
   (
     flock 9
     cp $D/not-$NN.md $D/hafta-$NN.md $R/$KL/
@@ -118,27 +148,33 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" -- $KL src/lib/ortakIce
       for i in 1 2 3 4; do git push -q origin main 2>/dev/null && break; sleep $((i*5)); git pull -q --rebase origin main; done
       echo TAMAM > $D/sonuc; exit 0
     fi
-    # başarısız: dosyaları geri al, hatayı Neon'a ver
     rm -f $KL/not-$NN.md $KL/hafta-$NN.md
-    echo "$OUT" > $D/hatalar.txt; [ "$K" -lt 20 ] && echo "hafta-$NN.md içinde $K klasik soru var, en az 20 olmalı" >> $D/hatalar.txt
+    echo "$OUT" > $D/hatalar.txt; [ "$K" -lt 20 ] && echo "hafta-$NN.md içinde $K klasik soru var, en az 20 olmalı (eksik klasik soruları uygun bölümlere ekle)" >> $D/hatalar.txt
     exit 1
   ) 9>$N/is/.git.kilit
-  [ -f $D/sonuc ] && { log "YÜKLENDİ"; exit 0; }
+  [ -f $D/sonuc ] && { log "YÜKLENDİ ($(( ($(date +%s)-BAS)/60 )) dk)"; durum "yuklendi"; exit 0; }
   log "kontrol hatası (deneme $deneme): $(head -c 600 $D/hatalar.txt)"
   [ $deneme -eq 3 ] && break
-  (cd $D && $AGYD -p "Aşağıdaki hafta-$NN.md dosyasında biçim denetleyicisi şu hataları verdi (satır numaraları dosyadaki konumu gösterir; 'aynı soru iki kez' hatasında bu haftadaki soruyu ONCEKI-SORULAR'dakilerden farklı yeni bir soruyla değiştir). BICIM.md kurallarına göre yalnızca bu hataları düzelt ve dosyanın tamamını ver (aşağıdaki kopyada satır numaraları yalnızca bilgi içindir; çıktıya satır numarası YAZMA).
+  durum "duzeltme" "$(echo $DUZELTICI | cut -d' ' -f1)"
+  cat > $D/istem-duzelt.txt <<EOF
+Aşağıdaki hafta-$NN.md dosyasında biçim denetleyicisi şu hataları verdi (satır numaraları konumu gösterir; 'aynı soru iki kez' hatasında bu haftadaki soruyu ONCEKI-SORULAR'dakilerden farklı yeni bir soruyla değiştir). BICIM.md kurallarına göre YALNIZCA bu hataları düzelt. Dosyayı yeniden yazma; yama ver:
+===YAMA: hafta-$NN.md===
+<<<<ESKİ
+(dosyadan BİREBİR, satır numarası OLMADAN, dosyada bir kez geçen metin)
+====
+(yeni metin)
+>>>>
+En sonda ===RAPOR=== satırı ZORUNLU.
 HATALAR:
 $(cat $D/hatalar.txt)
-Yanıt biçimi (başka bir şey yazma):
-===DOSYA: hafta-$NN.md===
-(dosyanın tamamı)
-===SON===
 === BICIM.md ===
 $(cat $D/BICIM.md)
 === ONCEKI-SORULAR.txt ===
 $(cat $D/ONCEKI-SORULAR.txt)
-=== hafta-$NN.md ===
-$(cat -n $D/hafta-$NN.md)" > $D/duzelt$deneme.txt 2>&1)
-  $AYIR $D/duzelt$deneme.txt $D >> $L 2>&1
+=== hafta-$NN.md (satır numaralı kopya) ===
+$(cat -n $D/hafta-$NN.md)
+EOF
+  cagir "$DUZELTICI" $D/istem-duzelt.txt $D/duzelt$deneme.txt || { log "düzeltme için kota yok"; durum "kota-bekliyor"; exit 3; }
+  log "düzeltme ($KULLANILAN): $(python3 $S/yama.py $D/duzelt$deneme.txt $D 2>&1 | head -1)"
 done
-log "BAŞARISIZ"; exit 1
+log "BAŞARISIZ"; durum "basarisiz"; exit 1
