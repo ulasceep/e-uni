@@ -9,7 +9,7 @@ mkdir -p $N/is $N/log $N/durum
 source $S/model.sh
 
 # Görev başına model adayları (soldaki önce denenir; kota yoksa sıradakine geçilir)
-YAZARLAR="A:gemini-4-neon-high C:opus"
+YAZARLAR=${YAZARLAR_ZORLA:-"A:gemini-4-neon-high C:opus"}   # Claude ekibi: YAZARLAR_ZORLA="C:opus"
 MUFREDATCI="A:gemini-4-neon-medium C:sonnet"
 DUZELTICI="B:claude-sonnet-5-5-low A:gemini-4-neon-low C:sonnet"
 denetciler(){  # yazarla aynı model kendi yazdığını denetlemez
@@ -28,7 +28,7 @@ BAS=$(date +%s)
 durum(){  # panel için anlık durum: aşama + model
   python3 - "$N/durum/$SLUG-$NN.json" "$1" "${2:-}" <<PY
 import json,sys,time
-json.dump({"ders":"""$AD""","slug":"$SLUG","hafta":int("$NN"),"konu":"""$KONU""","asama":sys.argv[2],
+json.dump({"ekip":"${EKIP:-Ana ekip}","ders":"""$AD""","slug":"$SLUG","hafta":int("$NN"),"konu":"""$KONU""","asama":sys.argv[2],
  "model":sys.argv[3],"baslangic":$BAS,"guncel":int(time.time())},open(sys.argv[1],"w"),ensure_ascii=False)
 PY
 }

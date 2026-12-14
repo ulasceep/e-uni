@@ -34,3 +34,7 @@ Kuyruk yalnızca eksik haftaları alır; yarıda kalırsa aynı komutla kaldığ
 - `dersler/*.json`: her ders için `{ad, kod, yy, akts, haftalar[14], ciktilar, dersler, klasor}`
 
 Çalışma dosyaları ve günlükler `.neon/` altındadır (depoya girmez).
+
+## Betikleri güncellerken
+Çalışan işler betiği satır satır okur. Bir betiği yerinde düzenlemek (aynı dosyaya yazmak) çalışan işleri bozar.
+Her zaman yeni dosyaya yazıp `mv` ile değiştirin: `cp hafta.sh h.yeni && (düzenle h.yeni) && mv h.yeni hafta.sh`.
