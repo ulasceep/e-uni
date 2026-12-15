@@ -11,6 +11,8 @@ const SEKMELER = [
   { href: "/admin/paketler", ad: "Paketler" },
   { href: "/admin/icerik", ad: "İçerik" },
   { href: "/admin/istekler", ad: "İstekler" },
+  { href: "/admin/hatalar", ad: "Soru hataları" },
+  { href: "/admin/bekleme", ad: "Bekleme listesi" },
   { href: "/admin/satis", ad: "Satış" },
   { href: "/admin/duyurular", ad: "Duyurular" },
   { href: "/admin/ayarlar", ad: "Ayarlar" },

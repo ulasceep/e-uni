@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Ikon, { type IkonAdi } from "@/components/Ikon";
 import Logo from "@/components/Logo";
+import { katalogBolumleri, universiteler } from "@/lib/katalog";
+import BeklemeFormu from "./BeklemeFormu";
 
 export const metadata: Metadata = {
   title: "e-üni · Çok yakında açılıyoruz",
@@ -50,6 +52,11 @@ export default function Yakinda() {
           </svg>
           Instagram&apos;da takip et · @euni.app
         </a>
+
+        <BeklemeFormu
+          universiteler={universiteler.filter((u) => u.grup !== "yurtdisi").map((u) => ({ deger: u.ad, ad: u.ad })).sort((a, b) => a.ad.localeCompare(b.ad, "tr"))}
+          bolumler={katalogBolumleri.map((b) => ({ deger: b.id, ad: b.ad, etiket: b.duzey === "onlisans" ? "Önlisans" : "Lisans" })).sort((a, b) => a.ad.localeCompare(b.ad, "tr"))}
+        />
 
         <ul className="mt-12 grid w-full gap-3 text-left sm:grid-cols-2">
           {OZELLIKLER.map(([simge, baslik, metin]) => (

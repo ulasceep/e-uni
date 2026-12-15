@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { dersGetir, mufredatGetir, sinavGetir } from "@/lib/depo";
 import { sinavSorulari, toplamPuan } from "@/lib/sinav";
 import SoruMetni from "@/components/SoruMetni";
+import HataBildir from "@/components/HataBildir";
 import { erisimVarMi, girisGerekli } from "@/lib/uyelik";
 import { analizEt } from "@/lib/asistan";
 import OneriKartlari from "@/components/asistan/OneriKartlari";
@@ -173,6 +174,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
                 </div>
               )}
               <div className="mt-3 rounded-2xl bg-mavi-50 p-3 text-sm"><b className="text-mavi-700">Açıklama:</b> <SoruMetni metin={s.aciklama} className="inline" /></div>
+              <HataBildir soruId={s.id} />
             </li>
           );
         })}

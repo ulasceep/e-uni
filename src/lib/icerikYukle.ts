@@ -1,4 +1,5 @@
 import "server-only";
+import { createHash } from "node:crypto";
 import path from "node:path";
 // Komut satırındaki yükleyiciyle (scripts/icerik/yukle.mjs) aynı ayrıştırıcı kullanılır.
 import { dersKlasorleri, dersOku } from "../../scripts/icerik/ayristir.mjs";
@@ -174,4 +175,32 @@ export async function eskiIcerigiKaldir(): Promise<{ mufredat: number; soru: num
   } finally {
     onbellekTemizle();
   }
+}
+
+/**
+ * Otomatik eşitleme (Vercel Cron / yayın sonrası): yalnızca içeriği değişen dersleri yükler.
+ * Her klasörün ayrıştırılmış hâlinin özeti icerik_eslesme tablosunda tutulur; süre dolarsa kalan dersler sonraki çağrıya kalır.
+ */
+export async function otomatikEsitle(sureMs = 45_000): Promise<{ yuklenen: string[]; kalan: number; kaldirilan: number }> {
+  const baslangic = Date.now();
+  const db = sql();
+  const { hazir } = await hazirDersleriListele();
+  const kayitli = new Map((await db<{ klasor: string; ozet: string }[]>`select klasor, ozet from icerik_eslesme`).map((r) => [r.klasor, r.ozet]));
+  const ozetle = (klasorAdi: string) => {
+    const klasor = dersKlasorleri(kok()).find((k) => path.basename(k) === klasorAdi)!;
+    const d = dersOku(klasor);
+    return createHash("sha256").update(JSON.stringify([d.dersler, d.icerikId, d.tanim, d.mufredat, d.sorular])).digest("hex");
+  };
+  const degisen = hazir.map((h) => ({ klasor: h.klasor, ozet: ozetle(h.klasor) })).filter((h) => kayitli.get(h.klasor) !== h.ozet);
+  const yuklenen: string[] = [];
+  for (const h of degisen) {
+    if (Date.now() - baslangic > sureMs) break;
+    let bas: number | null = 0;
+    while (bas !== null) bas = (await dersKlasorunuYukle(h.klasor, bas)).sonraki;
+    await db`insert into icerik_eslesme (klasor, ozet) values (${h.klasor}, ${h.ozet})
+             on conflict (klasor) do update set ozet = excluded.ozet, guncelleme = now()`;
+    yuklenen.push(h.klasor);
+  }
+  const kaldirilan = yuklenen.length === degisen.length ? (await eskiIcerigiKaldir()).mufredat : 0;
+  return { yuklenen, kalan: degisen.length - yuklenen.length, kaldirilan };
 }

@@ -36,6 +36,7 @@ const nextConfig: NextConfig = {
   // Vercel'in bu dosyaları paketlemesi için açıkça belirtilir.
   outputFileTracingIncludes: {
     "/api/admin/icerik-yukle": ["./icerik/**/*"],
+    "/api/cron/icerik": ["./icerik/**/*"],
   },
   async headers() {
     return [

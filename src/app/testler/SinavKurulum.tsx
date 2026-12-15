@@ -64,6 +64,12 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
   const haftaDegistir = (h: number) => setSecili((s) => { const y = new Set(s); if (y.has(h)) y.delete(h); else y.add(h); return y; });
   const tipDegistir = (t: string) => setTipler((l) => (l.includes(t) ? (l.length > 1 ? l.filter((x) => x !== t) : l) : [...l, t]));
 
+  // Tek tıkla prova: gerçek sınav gibi karışık zorluk, 30 soru, 60 dakika, bütün soru tipleri
+  const prova = (l: number[]) => {
+    setSecili(new Set(l.filter((h) => haftalar.some((x) => x.hafta === h) && secilebilir(h))));
+    setZorluk("karisik"); setSayi(30); setSure(60); setTipler(["coktan", "dy", "klasik"]);
+  };
+
   async function baslat() {
     setHata("");
     if (!secili.size) return setHata("En az bir hafta seç.");
@@ -86,6 +92,14 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
   return (
     <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_340px]">
       <div className="kart space-y-6">
+        <div className="rounded-2xl bg-seftali p-4">
+          <p className="text-sm font-bold text-mavi-900">Sınav provası</p>
+          <p className="mt-0.5 text-xs text-slate-600">Gerçek sınav gibi: karışık zorluk, 30 soru, 60 dakika. Sonunda hangi haftalara dönmen gerektiğini görürsün.</p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <button type="button" onClick={() => prova([1, 2, 3, 4, 5, 6, 7])} className="btn-cerceve text-sm">Vize provası (1-7)</button>
+            <button type="button" onClick={() => prova([8, 9, 10, 11, 12, 13, 14])} className="btn-cerceve text-sm">Final provası (8-14)</button>
+          </div>
+        </div>
         <fieldset>
           <legend className="text-sm font-bold">Sınav kapsamı (haftalar)</legend>
           <div className="mt-2 flex flex-wrap gap-2">
