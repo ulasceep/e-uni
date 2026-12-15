@@ -30,7 +30,7 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
       <h1 className="baslik text-4xl">Ödeme</h1>
       <div className="mt-8 grid gap-6 md:grid-cols-[1fr_300px]">
         {satisAcik ? (
-          <OdemeFormu plan={p.id} hazir={paytrHazirMi()} kimlikGerekli={!(await kimlikVarMi(oturum.kullaniciId))} ad={oturum.profil.ad} soyad={oturum.profil.soyad} />
+          <OdemeFormu plan={p.id} hazir={paytrHazirMi()} kimlikGerekli={!(await kimlikVarMi(oturum.kullaniciId))} ad={oturum.profil.ad} soyad={oturum.profil.soyad} fiyatKurus={p.fiyatKurus} />
         ) : (
           <div className="kart text-center">
             <Ikon ad="arac" boyut={32} className="mx-auto text-mavi-600" />
@@ -49,7 +49,7 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
           <div className="mt-4 flex items-end justify-between border-t border-mavi-100 pt-4">
             <span className="font-bold">Toplam</span><span className="text-2xl font-bold">{tlYaz(p.fiyatKurus)}</span>
           </div>
-          <p className="mt-1 text-xs text-slate-500">KDV dahil</p>
+          <p className="mt-1 text-xs text-slate-500">KDV dahil · indirim kodun varsa formda uygulanır</p>
           {mevcutBitis && (
             <p className="mt-3 rounded-2xl bg-nane px-3 py-2 text-xs text-nane-koyu">Mevcut {ekTur ? `${TUR_ADI[ekTur]} ` : ""}üyeliğin {new Date(mevcutBitis).toLocaleDateString("tr-TR")} tarihinde bitiyor; bu paket onun ardına eklenecek.</p>
           )}

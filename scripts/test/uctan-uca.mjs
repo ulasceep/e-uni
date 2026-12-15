@@ -1,0 +1,168 @@
+// OTOMATİK UÇTAN UCA TESTLER (yalnızca yerel, sahte servislerle).
+// Doğrudan çalıştırma yerine: npm run test  (scripts/test/calistir.sh sunucuyu ve sahte servisleri kendisi açar)
+import { createRequire } from "node:module";
+import { createHmac } from "node:crypto";
+import postgres from "postgres";
+const require = createRequire(import.meta.url);
+const { request } = require("playwright");
+
+const SITE = process.env.TEST_URL ?? "http://localhost:3199";
+const RESEND = "http://localhost:54403";
+const sql = postgres(process.env.DATABASE_URL ?? "postgres://postgres:postgres@localhost:5432/euni");
+const PAYTR_KEY = process.env.PAYTR_MERCHANT_KEY, PAYTR_SALT = process.env.PAYTR_MERCHANT_SALT;
+
+let gecen = 0, kalan = 0;
+async function test(ad, fn) {
+  try { await fn(); gecen++; console.log(`  ✔ ${ad}`); }
+  catch (e) { kalan++; console.log(`  ✘ ${ad}\n      ${e.message}`); }
+}
+function esit(gercek, beklenen, ne) { if (gercek !== beklenen) throw new Error(`${ne}: beklenen ${JSON.stringify(beklenen)}, gelen ${JSON.stringify(gercek)}`); }
+function dogru(kosul, ne) { if (!kosul) throw new Error(ne); }
+/** Her koşuda farklı, algoritmaya uygun T.C. kimlik no (her kimlikle tek hesap kuralı nedeniyle) */
+function tcUret() {
+  const d = [1 + Math.floor(Math.random() * 9), ...Array.from({ length: 8 }, () => Math.floor(Math.random() * 10))];
+  d.push((((d[0] + d[2] + d[4] + d[6] + d[8]) * 7 - (d[1] + d[3] + d[5] + d[7])) % 10 + 10) % 10);
+  d.push(d.reduce((a, b) => a + b, 0) % 10);
+  return d.join("");
+}
+const bekle = (ms) => new Promise((r) => setTimeout(r, ms));
+const epostalar = async () => (await (await fetch(`${RESEND}/son`)).json());
+async function sonEposta(kime, konuIcerir, deneme = 20) {
+  for (let i = 0; i < deneme; i++) {
+    const e = (await epostalar()).reverse().find((x) => x.to?.[0] === kime && (!konuIcerir || x.subject.includes(konuIcerir)));
+    if (e) return e;
+    await bekle(250);
+  }
+  return null;
+}
+
+const no = Date.now();
+const eposta = `test${no}@ornek.com`;
+const sifre = "testsifre123";
+const kayitVerisi = { ad: "Test", soyad: "Öğrenci", eposta, sifre, universite: "Hitit Üniversitesi", bolumId: "hemsirelik", sinif: 1, kvkk: true };
+const ctx = await request.newContext({ baseURL: SITE, maxRedirects: 0 });
+const anonim = await request.newContext({ baseURL: SITE, maxRedirects: 0 });
+// Önceki koşulardan kalan hız sayaçları testleri engellemesin
+await sql`delete from hiz_sayaclari where anahtar like 'hata-eposta%' or anahtar like 'bekleme%'`;
+
+console.log("\nGiriş ve kayıt");
+await test("Giriş yapmadan panel açılmaz, girişe yönlendirir", async () => {
+  const r = await anonim.get("/panel");
+  dogru([302, 303, 307, 308].includes(r.status()), `durum ${r.status()}`);
+  dogru((r.headers().location ?? "").includes("/giris"), `yönlendirme: ${r.headers().location}`);
+});
+await test("Kayıt: e-postaya kod gider, yanlış kod reddedilir, doğru kodla hesap açılır", async () => {
+  let r = await ctx.post("/api/kayit", { data: kayitVerisi });
+  esit((await r.json()).durum, "kod", "ilk adım");
+  const e = await sonEposta(eposta, "kod");
+  dogru(e, "doğrulama e-postası gelmedi");
+  const kod = e.text.match(/\b\d{6}\b/)[0];
+  r = await ctx.post("/api/kayit", { data: { ...kayitVerisi, kod: kod === "000000" ? "111111" : "000000" } });
+  dogru(!r.ok(), "yanlış kod kabul edildi");
+  r = await ctx.post("/api/kayit", { data: { ...kayitVerisi, kod } });
+  esit(r.status(), 200, "doğru kod");
+  // Oturum açık ama üyelik yok: panel girişe değil paketlere yönlendirir
+  r = await ctx.get("/panel");
+  dogru((r.headers().location ?? "").includes("/uyelik"), `kayıttan sonra yönlendirme: ${r.headers().location}`);
+});
+
+console.log("\nBekleme listesi");
+await test("Geçerli kayıt alınır, hatalı e-posta reddedilir", async () => {
+  let r = await anonim.post("/api/bekleme", { data: { eposta: `bekle${no}@ornek.com`, universite: "Hitit Üniversitesi", bolum: "hemsirelik", izin: true } });
+  esit(r.status(), 200, "geçerli kayıt");
+  r = await anonim.post("/api/bekleme", { data: { eposta: "yanlis", universite: "Hitit Üniversitesi", bolum: "hemsirelik", izin: true } });
+  esit(r.status(), 400, "hatalı e-posta");
+});
+
+console.log("\nİndirim kodu ve ödeme");
+const KOD = `TEST${String(no).slice(-6)}`;
+await sql`insert into indirim_kodlari (kod, oran, aciklama) values (${KOD}, 20, 'otomatik test')`;
+await sql`insert into bolum_satis (bolum_id, acik) values ('hemsirelik', true) on conflict (bolum_id) do update set acik = true`;
+const [paket] = await sql`select id, fiyat_kurus from paketler where id = 'yil'`;
+let siparisNo;
+await test("Kod önizlemesi %20 indirimi doğru hesaplar, olmayan kod reddedilir", async () => {
+  let r = await ctx.post("/api/odeme/kod", { data: { plan: "yil", kod: KOD.toLowerCase() } });
+  const j = await r.json();
+  esit(r.status(), 200, "önizleme");
+  esit(j.odenecekKurus, Math.round(paket.fiyat_kurus * 0.8), "ödenecek tutar");
+  r = await ctx.post("/api/odeme/kod", { data: { plan: "yil", kod: "YOKBOYLEKOD" } });
+  esit(r.status(), 400, "olmayan kod");
+});
+await test("Ödeme indirimli tutarla başlar", async () => {
+  const r = await ctx.post("/api/odeme/baslat", { data: {
+    plan: "yil", telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true, kod: KOD,
+    kimlik: { tc: tcUret(), ad: "Test", soyad: "Öğrenci", dogumYili: 2004, yabanci: false },
+  } });
+  const j = await r.json();
+  esit(r.status(), 200, `başlatma (${j.hata ?? ""})`);
+  siparisNo = j.siparisNo;
+  const [o] = await sql`select tutar_kurus, indirim_kodu, indirim_kurus from odemeler where merchant_oid = ${siparisNo}`;
+  esit(o.tutar_kurus, Math.round(paket.fiyat_kurus * 0.8), "kayıtlı tutar");
+  esit(o.indirim_kodu, KOD, "kayıtlı kod");
+});
+const paytrBildirimi = (oid, tutar, hash) => anonim.post("/api/odeme/bildirim", { form: { merchant_oid: oid, status: "success", total_amount: String(tutar), hash } });
+await test("Sahte imzalı ödeme bildirimi reddedilir", async () => {
+  const r = await paytrBildirimi(siparisNo, 1, "sahte");
+  esit(r.status(), 400, "sahte bildirim");
+});
+await test("PayTR onayı üyeliği açar ve makbuz e-postası gönderir", async () => {
+  dogru(siparisNo, "ödeme başlatılamadığı için atlandı");
+  const [o] = await sql`select tutar_kurus from odemeler where merchant_oid = ${siparisNo}`;
+  const hash = createHmac("sha256", PAYTR_KEY).update(siparisNo + PAYTR_SALT + "success" + o.tutar_kurus).digest("base64");
+  const r = await paytrBildirimi(siparisNo, o.tutar_kurus, hash);
+  esit(await r.text(), "OK", "bildirim yanıtı");
+  const [u] = await sql`select count(*)::int as n from uyelikler where odeme_oid = ${siparisNo}`;
+  esit(u.n, 1, "üyelik satırı");
+  const e = await sonEposta(eposta, "makbuz");
+  dogru(e, "makbuz e-postası gelmedi");
+  dogru(e.text.includes(siparisNo) && e.text.includes(KOD), "makbuzda sipariş no / indirim yok");
+  esit((await ctx.get("/panel")).status(), 200, "üyelikle panel");
+});
+await test("Aynı öğrenci aynı kodu ikinci kez kullanamaz", async () => {
+  const r = await ctx.post("/api/odeme/kod", { data: { plan: "yil", kod: KOD } });
+  esit(r.status(), 400, "ikinci kullanım");
+});
+
+console.log("\nSınav ve yanlış defteri");
+// Katalogdaki ders kimliği ve soruların saklandığı ortak içerik kimliği
+const dersId = "hemsirelik-histoloji", icerikId = "ortak-histoloji";
+await test("Sınav oluşturulur ve bitirilince yanlışlar deftere girer", async () => {
+  let r = await ctx.post("/api/sinav", { data: { dersId, haftalar: [1], zorluk: "kolay", sayi: 10, sureDk: 30, tipler: ["coktan", "dy"] } });
+  const j = await r.json();
+  esit(r.status(), 200, `sınav oluşturma (${j.hata ?? ""})`);
+  const [s] = await sql`select soru_idleri from sinavlar where id = ${j.id}`;
+  const dogrular = new Map((await sql`select id, dogru, siklar from sorular where id = any(${s.soru_idleri})`).map((x) => [x.id, x]));
+  // Hepsini yanlış cevapla
+  const cevaplar = s.soru_idleri.map((id) => ({ soruId: id, secim: (dogrular.get(id).dogru + 1) % dogrular.get(id).siklar.length }));
+  r = await ctx.post(`/api/sinav/${j.id}/bitir`, { data: { cevaplar } });
+  esit(r.status(), 200, "sınav bitirme");
+  const [{ n }] = await sql`select count(*)::int as n from yanlis_defteri y join auth.users u on u.id = y.kullanici_id where u.email = ${eposta}`;
+  esit(n, s.soru_idleri.length, "defterdeki soru sayısı");
+});
+await test("Not sonu kontrol soruları deftere işlenir", async () => {
+  const sorular = await sql`select id, dogru from sorular where ders_id = ${icerikId} and hafta = 2 and tip = 'coktan' order by id limit 3`;
+  dogru(sorular.length === 3, "2. haftada soru yok");
+  const r = await ctx.post("/api/yanlislar/kontrol", { data: { cevaplar: sorular.map((q) => ({ soruId: q.id, secim: (q.dogru + 1) % 5 })) } });
+  esit((await r.json()).yanlis, 3, "yanlış sayısı");
+});
+
+console.log("\nHata takibi ve zamanlanmış görevler");
+await test("Sunucu hatasında yöneticiye tek e-posta gider (tekrarında gitmez)", async () => {
+  const once = (await epostalar()).filter((e) => e.to?.[0] === "hata@ornek.com").length;
+  esit((await ctx.get("/api/deneme-hata")).status(), 500, "hata rotası");
+  await bekle(1500);
+  esit((await ctx.get("/api/deneme-hata")).status(), 500, "hata rotası (2)");
+  await bekle(1500);
+  const sonra = (await epostalar()).filter((e) => e.to?.[0] === "hata@ornek.com");
+  esit(sonra.length - once, 1, "hata e-postası sayısı");
+  dogru(sonra.at(-1).subject.includes("Deneme hatası"), "konu");
+});
+await test("Zamanlanmış görev gizli anahtarsız çalışmaz", async () => {
+  esit((await anonim.get("/api/cron/icerik")).status(), 401, "anahtarsız");
+  esit((await anonim.get("/api/cron/hatirlatma", { headers: { authorization: "Bearer yanlis" } })).status(), 401, "yanlış anahtar");
+});
+
+await sql`delete from indirim_kodlari where kod = ${KOD}`;
+await sql.end();
+console.log(`\n${gecen} test geçti, ${kalan} test başarısız.\n`);
+process.exit(kalan ? 1 : 0);

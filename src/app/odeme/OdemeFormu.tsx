@@ -8,7 +8,9 @@ import { Uyari } from "@/components/FormKutusu";
 const AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
 
 /** kimlikGerekli: ilk satın alma; T.C. Kimlik (NVİ) doğrulaması burada yapılır (kayıtta istenmez) */
-export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad }: { plan: string; hazir: boolean; kimlikGerekli: boolean; ad: string; soyad: string }) {
+const tl = (kurus: number) => (kurus / 100).toLocaleString("tr-TR", { maximumFractionDigits: 2 }) + " ₺";
+
+export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad, fiyatKurus }: { plan: string; hazir: boolean; kimlikGerekli: boolean; ad: string; soyad: string; fiyatKurus: number }) {
   const yil = new Date().getFullYear();
   const [k, setK] = useState({ tc: "", ad, soyad, dogumYili: "", dogumGun: "", dogumAy: "" });
   const [yabanci, setYabanci] = useState(false);
@@ -19,6 +21,18 @@ export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad }: { 
   const [token, setToken] = useState("");
   const [hata, setHata] = useState("");
   const [bekle, setBekle] = useState(false);
+  const [kodGirdi, setKodGirdi] = useState("");
+  const [indirim, setIndirim] = useState<{ kod: string; indirimKurus: number; odenecekKurus: number } | null>(null);
+  const [kodHata, setKodHata] = useState("");
+
+  async function koduUygula() {
+    setKodHata("");
+    if (!kodGirdi.trim()) return;
+    const r = await fetch("/api/odeme/kod", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ plan, kod: kodGirdi }) }).catch(() => null);
+    const j = await r?.json().catch(() => null);
+    if (!r?.ok || !j) { setIndirim(null); return setKodHata(j?.hata ?? "Kod kontrol edilemedi."); }
+    setIndirim(j);
+  }
 
   async function gonder(e: React.FormEvent) {
     e.preventDefault();
@@ -31,7 +45,7 @@ export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad }: { 
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
-        plan, telefon: telefon.replace(/[\s()-]/g, ""), adres, sozlesme, cayma,
+        plan, telefon: telefon.replace(/[\s()-]/g, ""), adres, sozlesme, cayma, kod: indirim?.kod,
         ...(kimlikGerekli ? { kimlik: {
           tc: k.tc, ad: k.ad, soyad: k.soyad, dogumYili: Number(k.dogumYili), yabanci,
           ...(yabanci ? { dogumGun: Number(k.dogumGun), dogumAy: Number(k.dogumAy) } : {}),
@@ -126,6 +140,23 @@ export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad }: { 
         <input type="checkbox" checked={cayma} onChange={(e) => setCayma(e.target.checked)} className="mt-1 h-4 w-4 accent-mavi-500" />
         <span>Üyeliğimin ödemeden hemen sonra açılmasını istiyorum. Dijital içerik hemen sunulduğu için <b>cayma hakkımın sona ereceğini</b> biliyor ve kabul ediyorum.</span>
       </label>
+      <div className="border-t border-mavi-100 pt-4">
+        <label htmlFor="indirim-kodu" className="block text-sm font-bold">İndirim kodu <span className="font-normal text-slate-500">(varsa)</span></label>
+        <div className="mt-1 flex gap-2">
+          <input id="indirim-kodu" value={kodGirdi} onChange={(e) => { setKodGirdi(e.target.value); if (indirim) setIndirim(null); }}
+            onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); koduUygula(); } }}
+            autoComplete="off" autoCapitalize="characters" maxLength={40} className="giris-alani" />
+          <button type="button" onClick={koduUygula} disabled={!kodGirdi.trim()} className="btn-cerceve shrink-0 text-sm disabled:opacity-50">Uygula</button>
+        </div>
+        {kodHata && <p className="mt-1 text-sm text-seftali-koyu" role="alert">{kodHata}</p>}
+        {indirim && (
+          <dl className="mt-3 space-y-1 rounded-2xl bg-nane/60 px-4 py-3 text-sm" role="status">
+            <div className="flex justify-between"><dt>Paket fiyatı</dt><dd className="tabular-nums">{tl(fiyatKurus)}</dd></div>
+            <div className="flex justify-between text-nane-koyu"><dt>İndirim ({indirim.kod})</dt><dd className="tabular-nums">−{tl(indirim.indirimKurus)}</dd></div>
+            <div className="flex justify-between font-bold"><dt>Ödenecek</dt><dd className="tabular-nums">{tl(indirim.odenecekKurus)}</dd></div>
+          </dl>
+        )}
+      </div>
       {hata && <Uyari tur="hata">{hata}</Uyari>}
       <button disabled={bekle || !sozlesme || !cayma} className="btn-ana w-full">{bekle ? (kimlikGerekli ? "Kimlik doğrulanıyor…" : "Hazırlanıyor…") : "Güvenli ödemeye geç"}</button>
       <p className="text-center text-xs text-slate-500">Kart bilgilerin PayTR güvenli ödeme sayfasında girilir, bize ulaşmaz.</p>

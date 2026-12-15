@@ -1,5 +1,6 @@
 import { sql } from "@/lib/db";
 import { bildirimDogrula } from "@/lib/paytr";
+import { makbuzGonder } from "@/lib/makbuz";
 
 /**
  * PayTR Bildirim URL'i (PayTR Mağaza Paneli > Ayarlar > Bildirim URL).
@@ -20,7 +21,9 @@ export async function POST(req: Request) {
 
   const ham = db.json(Object.fromEntries([...(f?.entries() ?? [])].filter(([k]) => k !== "hash").map(([k, v]) => [k, String(v)])));
   if (alanlar.status === "success" && Number(alanlar.total_amount) >= odeme.tutar_kurus) {
-    await db`select odeme_onayla(${alanlar.merchant_oid}, ${ham})`;
+    const [{ onaylandi }] = await db<{ onaylandi: boolean }[]>`select odeme_onayla(${alanlar.merchant_oid}, ${ham}) as onaylandi`;
+    // Makbuz e-postası; gönderilemese de ödeme onayı geçerlidir (PayTR'a yine "OK" dönülür)
+    if (onaylandi) await makbuzGonder(alanlar.merchant_oid, new URL(req.url).origin).catch((e) => console.error("makbuz e-postası:", e));
   } else {
     await db`update odemeler set durum = 'basarisiz', ham_bildirim = ${ham}, tamamlanma = now()
              where merchant_oid = ${alanlar.merchant_oid} and durum = 'bekliyor'`;

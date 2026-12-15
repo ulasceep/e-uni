@@ -9,7 +9,8 @@
     "start": "next start",
     "lint": "next lint",
     "icerik:kontrol": "node scripts/icerik/yukle.mjs --kontrol",
-    "icerik:yukle": "node scripts/icerik/yukle.mjs"
+    "icerik:yukle": "node scripts/icerik/yukle.mjs",
+    "test": "bash scripts/test/calistir.sh"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.13.0",
