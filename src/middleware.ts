@@ -8,7 +8,7 @@ const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifrem
 const ACIK_API = ["/api/kayit", "/api/giris", "/api/giris/dogrula", "/api/giris/yeniden", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum", "/api/eposta-iptal", "/api/onizleme"];
 // Tarayıcının kendiliğinden (çerez/şifre olmadan) istediği dosyalar ve zamanlanmış görevler.
 // Zamanlanmış görevler kendi gizli anahtarıyla (CRON_SECRET) korunur.
-const HER_ZAMAN_ACIK = ["/manifest.webmanifest", "/sw.js", "/robots.txt", "/sitemap.xml", "/api/ziyaret", "/api/bekleme"];
+const HER_ZAMAN_ACIK = ["/manifest.webmanifest", "/sw.js", "/robots.txt", "/sitemap.xml", "/api/ziyaret", "/api/bekleme", "/api/bekleme-iptal"];
 const herZamanAcikMi = (yol: string) => HER_ZAMAN_ACIK.includes(yol) || yol.startsWith("/api/cron/");
 
 function acikMi(yol: string) {

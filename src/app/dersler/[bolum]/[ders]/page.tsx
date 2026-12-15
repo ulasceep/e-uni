@@ -51,6 +51,9 @@ export default async function DersSayfasi({ params, searchParams }: P) {
           <p className="text-sm font-semibold text-mavi-600">{ders.sinif}. Sınıf · {ders.donem}</p>
           <h1 className="baslik text-3xl sm:text-4xl">{ders.ad}</h1>
         </div>
+        {mufredat?.haftalar.some((h) => h.not) && (
+          <Link href={`/dersler/${bolum.id}/${ders.id}/son-bir-saat`} className="btn-cerceve py-2 text-sm">Sınavdan önceki son 1 saat</Link>
+        )}
       </div>
 
       {paketDisi && (

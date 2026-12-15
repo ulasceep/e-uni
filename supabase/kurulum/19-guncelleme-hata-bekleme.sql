@@ -34,4 +34,6 @@ create table if not exists public.icerik_eslesme (
 );
 alter table public.icerik_eslesme enable row level security;
 revoke all on public.icerik_eslesme from anon, authenticated;
+-- Açılış e-postası: listedeki kişiye haber verildiği zaman (ikinci gönderimde atlanır)
+alter table public.bekleme_listesi add column if not exists haber_verildi timestamptz;
 select 'tamam' as sonuc;

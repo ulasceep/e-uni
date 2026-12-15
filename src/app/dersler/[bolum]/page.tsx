@@ -81,6 +81,16 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
         </p>
       )}
 
+      {(bolum.id === "hemsirelik" || bolum.id === "ebelik") && (
+        <Link href="/alistirma/doz-hesaplama" className="mt-4 flex max-w-2xl items-center justify-between gap-3 rounded-2xl border border-mavi-100 bg-yuzey p-4 transition hover:border-mavi-300 hover:bg-mavi-50">
+          <span>
+            <b className="block text-mavi-900">İlaç dozu hesaplama alıştırması</b>
+            <span className="text-sm text-slate-600">Damla hızı, pompa, tablet, mg/kg, flakon: sınırsız soru, adım adım çözüm</span>
+          </span>
+          <span aria-hidden className="font-bold text-mavi-700">→</span>
+        </Link>
+      )}
+
       {katalog.length === 0 && (
         <div className="kart mt-8">
           <Ikon ad="kitap" boyut={32} className="text-mavi-600" />

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { sql } from "@/lib/db";
 import { katalogBolumleri } from "@/lib/katalog";
+import AcilisEpostasi from "./AcilisEpostasi";
 
 export const metadata: Metadata = { title: "Bekleme listesi · Yönetim · e-üni", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -13,9 +14,10 @@ export default async function BeklemeSayfasi() {
     db<{ bolum: string; sayi: number }[]>`select bolum, count(*)::int as sayi from bekleme_listesi group by bolum order by sayi desc, bolum limit 50`,
     db<{ universite: string; sayi: number }[]>`select universite, count(*)::int as sayi from bekleme_listesi group by universite order by sayi desc, universite limit 50`,
     db<{ eposta: string; universite: string; bolum: string; olusturulma: Date }[]>`select eposta, universite, bolum, olusturulma from bekleme_listesi order by olusturulma desc limit 500`,
+    db<{ sayi: number }[]>`select count(*)::int as sayi from bekleme_listesi where haber_verildi is null`,
   ]).catch(() => null);
   if (!veri) return <p className="kart text-sm text-pembe-koyu">Tablo bulunamadı. Supabase SQL Editor&apos;da <b>19-guncelleme-hata-bekleme.sql</b> dosyasını çalıştırın.</p>;
-  const [bolumler, universiteler, kayitlar] = veri;
+  const [bolumler, universiteler, kayitlar, [{ sayi: bekleyen }]] = veri;
   const toplam = bolumler.reduce((t, b) => t + b.sayi, 0);
   const Tablo = ({ baslik, satirlar }: { baslik: string; satirlar: { ad: string; sayi: number }[] }) => (
     <div className="kart">
@@ -38,6 +40,7 @@ export default async function BeklemeSayfasi() {
           açılışta bu adreslere duyuru gönderilir (yalnızca açılış duyurusu için izin verdiler).
         </p>
       </div>
+      <AcilisEpostasi bekleyen={bekleyen} />
       <div className="grid gap-6 lg:grid-cols-2">
         <Tablo baslik="En çok beklenen bölümler" satirlar={bolumler.map((b) => ({ ad: bolumAdi.get(b.bolum) ?? b.bolum, sayi: b.sayi }))} />
         <Tablo baslik="Üniversiteler" satirlar={universiteler.map((u) => ({ ad: u.universite, sayi: u.sayi }))} />

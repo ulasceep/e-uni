@@ -225,3 +225,10 @@ body {
 ::selection { background: rgb(var(--marka-seftali) / .28); }
 /* Logodaki gibi: lacivert → mavi → gök → şeftali ince şerit (üst menünün üstünde) */
 .marka-serit { height: 3px; background: linear-gradient(90deg, rgb(var(--mavi-900)) 0%, rgb(var(--mavi-600)) 35%, rgb(var(--mavi-500)) 70%, rgb(var(--marka-seftali)) 100%); }
+
+/* Yazdırma ("Son 1 saat" sayfası): menü, alt çubuk ve site altı kâğıda basılmaz */
+@media print {
+  header.sticky, footer, nav[aria-label="Hızlı geçiş"], .marka-serit, .yazdirmada-gizle { display: none !important; }
+  body.alt-cubuk-boslugu { padding-bottom: 0; }
+  .kart { box-shadow: none !important; break-inside: avoid-page; }
+}

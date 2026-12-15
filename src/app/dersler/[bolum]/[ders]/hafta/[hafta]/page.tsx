@@ -10,6 +10,7 @@ import { aiHazirMi } from "@/lib/ai";
 import { bolumErisimi, profilGerekli } from "@/lib/uyelik";
 import { dersHaftaErisimi } from "@/lib/dersErisimi";
 import OkumaKaydi from "./OkumaKaydi";
+import SonKontrol, { type KontrolSorusu } from "./SonKontrol";
 import IstekDugmesi from "@/components/IstekDugmesi";
 import { bolumIstekleri, istekAnahtari } from "@/lib/icerikIstek";
 
@@ -40,14 +41,18 @@ export default async function DersNotu({ params }: P) {
   const basliklar = hafta.not ? notBasliklari(hafta.not) : [];
   const sayfalar = hafta.not ? notSayfalari(hafta.not) : [];
   // Sayfalar arasına serpiştirilen "Anladın mı?" soruları: haftanın kolay test soruları (her 3 sayfada bir)
+  // Not sonunda da 3 soruluk "Anladın mı?" kontrolü: ara sorulardan sonra kalan kolay (yetmezse orta) sorular
   const araSoruSayisi = Math.floor((sayfalar.length - 1) / 3);
-  const araSorular: AraSoru[] = araSoruSayisi > 0
+  const SIRA = { kolay: 0, orta: 1, zor: 2 } as const;
+  const havuz = hafta.not
     ? (await dersSorulari(ders.id, [no]))
-        .filter((s) => s.zorluk === "kolay" && s.tip !== "klasik")
-        .sort((x, y) => (x.id < y.id ? -1 : 1))
-        .slice(0, araSoruSayisi)
-        .map((s) => ({ metin: s.metin, siklar: s.siklar, dogru: s.dogru, aciklama: s.aciklama }))
+        .filter((s) => s.zorluk !== "zor" && s.tip !== "klasik")
+        .sort((x, y) => SIRA[x.zorluk] - SIRA[y.zorluk] || (x.id < y.id ? -1 : 1))
     : [];
+  const araSorular: AraSoru[] = havuz.filter((s) => s.zorluk === "kolay").slice(0, araSoruSayisi)
+    .map((s) => ({ metin: s.metin, siklar: s.siklar, dogru: s.dogru, aciklama: s.aciklama }));
+  const kontrolSorulari: KontrolSorusu[] = havuz.slice(araSorular.length, araSorular.length + 3)
+    .map((s) => ({ id: s.id, metin: s.metin, siklar: s.siklar, dogru: s.dogru, aciklama: s.aciklama }));
   const dersHref = `/dersler/${bolum.id}/${ders.id}`;
   const haftaHref = (h: number) => `${dersHref}/hafta/${h}`;
   const videoYok = !hafta.videolar?.length;
@@ -57,11 +62,14 @@ export default async function DersNotu({ params }: P) {
 
   // Okuma sonu: teste geçiş (sayfalı okumada yalnızca son sayfada görünür)
   const okumaSonu = (
+            <>
+            {kontrolSorulari.length === 3 && <SonKontrol sorular={kontrolSorulari} />}
             <div className="mt-10 rounded-3xl bg-[#1b3558] p-6 text-white">
               <p className="text-lg font-bold">Konuyu bitirdin mi?</p>
               <p className="mt-1 text-sm text-white/85">{testVar ? "Öğrendiklerini bu haftanın sorularıyla hemen test et." : "Bu haftanın soruları çok yakında eklenecek."}</p>
               {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="mt-4 inline-flex items-center gap-2 rounded-full bg-yuzey px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-mavi-50">Bu haftanın testini çöz →</Link>}
             </div>
+            </>
           );
 
   return (
