@@ -20,16 +20,18 @@ const SEKMELER = [
   { href: "/admin/kampus", ad: "Kampüs" },
 ];
 
+/** Geniş ekranda solda dikey menü, telefonda üstte yana kayan sekmeler */
 export default function AdminSekmeler() {
   const yol = usePathname();
+  const aktifMi = (href: string) => (href === "/admin" ? yol === "/admin" : yol.startsWith(href));
   return (
-    <nav className="mt-5 -mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0" aria-label="Yönetim bölümleri">
-      <ul className="flex w-max gap-1 rounded-full bg-yuzey p-1 shadow-kart">
+    <nav className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0 lg:sticky lg:top-24 lg:overflow-visible" aria-label="Yönetim bölümleri">
+      <ul className="flex w-max gap-1 rounded-full bg-yuzey p-1 shadow-kart lg:w-full lg:flex-col lg:rounded-2xl lg:p-2">
         {SEKMELER.map((s) => {
-          const aktif = s.href === "/admin" ? yol === "/admin" : yol.startsWith(s.href);
+          const aktif = aktifMi(s.href);
           return (
             <li key={s.href}>
-              <Link href={s.href} aria-current={aktif ? "page" : undefined} className={`block whitespace-nowrap rounded-full px-4 py-2 text-sm font-bold transition ${aktif ? "bg-dugme text-white" : "text-slate-600 hover:bg-mavi-50"}`}>
+              <Link href={s.href} aria-current={aktif ? "page" : undefined} className={`block whitespace-nowrap rounded-full px-4 py-2 text-sm font-bold transition lg:rounded-xl lg:px-3 ${aktif ? "bg-dugme text-white" : "text-slate-600 hover:bg-mavi-50"}`}>
                 {s.ad}
               </Link>
             </li>
