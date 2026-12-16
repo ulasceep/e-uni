@@ -44,7 +44,7 @@ export default function BeklemeFormu({ universiteler, bolumler }: { universitele
       </label>
       <label className="flex items-start gap-2 text-sm text-slate-600">
         <input type="checkbox" required checked={f.izin} onChange={(e) => setF((x) => ({ ...x, izin: e.target.checked }))} className="mt-0.5 h-4 w-4 accent-mavi-500" />
-        <span>Açılış duyurusu için bu e-posta adresime yalnızca e-üni&apos;den e-posta gönderilmesine izin veriyorum. Bilgilerim başka amaçla kullanılmaz.</span>
+        <span>Açılış duyurusu için bu e-posta adresime yalnızca e-üni&apos;den e-posta gönderilmesine izin veriyorum. Bilgilerim başka amaçla kullanılmaz. <a href="/kvkk" target="_blank" className="font-semibold underline">Aydınlatma metni</a></span>
       </label>
       <button type="submit" disabled={durum === "gonderiliyor"} className="btn-ana w-full">{durum === "gonderiliyor" ? "Kaydediliyor…" : "Listeye katıl"}</button>
       {hata && <p role="alert" className="rounded-2xl bg-pembe px-3 py-2 text-sm text-pembe-koyu">{hata}</p>}

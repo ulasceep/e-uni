@@ -16,6 +16,7 @@ import { dersSecimi } from "@/lib/okulMufredati";
 import { paketDersleriKilitli } from "@/lib/dersErisimi";
 import { kendiYorumum, kisaAd, YORUM_ICIN_SINAV } from "@/lib/yorumlar";
 import { sql } from "@/lib/db";
+import { kimlikVarMi } from "@/lib/kimlik";
 import { GorevSatiri } from "@/app/takvim/Bilesenler";
 
 /** Öğrencinin en son açtığı ders notu (kaldığı yerden devam için) */
@@ -197,8 +198,8 @@ export default async function PanelSayfasi() {
         )}
       </section>
 
-      {/* Gerçek öğrenci yorumu: siteyi kullanmış (sınav bitirmiş) öğrenciden istenir */}
-      {oturum.profil && !adminMi(oturum) && (yorum || biten.length >= YORUM_ICIN_SINAV) && (
+      {/* Gerçek öğrenci yorumu: kimliği doğrulanmış ve siteyi kullanmış (sınav bitirmiş) öğrenciden istenir */}
+      {oturum.profil && !adminMi(oturum) && (yorum || biten.length >= YORUM_ICIN_SINAV) && (await kimlikVarMi(oturum.kullaniciId)) && (
         <YorumFormu
           mevcut={yorum && { metin: yorum.metin, puan: yorum.puan, durum: yorum.durum }}
           ornekAd={{ kisa: kisaAd(oturum.profil.ad, oturum.profil.soyad), ilk: oturum.profil.ad.trim().split(/\s+/)[0] }}

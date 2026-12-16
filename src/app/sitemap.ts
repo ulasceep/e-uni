@@ -5,6 +5,8 @@ import { rehberAdresleri, siteAdresi } from "@/lib/rehber";
 export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  // Açılış öncesi (önizleme) modunda site haritası boş: robots.txt de her şeyi kapatıyor
+  if (process.env.SITE_SIFRESI || process.env.SITE_KAPALI === "1") return [];
   const site = siteAdresi();
   const rehber = await rehberAdresleri().catch(() => []);
   return [

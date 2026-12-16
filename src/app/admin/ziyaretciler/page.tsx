@@ -6,7 +6,7 @@ import { ziyaretRaporu } from "@/lib/ziyaretler";
 export const metadata: Metadata = { title: "Ziyaretçiler · Yönetim · e-üni", robots: { index: false } };
 
 const ARALIKLAR = [7, 30, 90];
-const yuzde = (a: number, b: number) => (b ? `%${Math.round((a / b) * 100)}` : "—");
+const yuzde = (a: number, b: number) => (b ? `%${Math.min(100, Math.round((a / b) * 100))}` : "—");
 
 /** Basit yatay çubuklu liste (en büyüğe göre oranlı) */
 function Liste({ baslik, satirlar }: { baslik: string; satirlar: { ad: string; deger: number; ek?: string }[] }) {
@@ -90,7 +90,7 @@ export default async function Ziyaretciler({ searchParams }: { searchParams: Pro
         </ol>
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-3">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-3">
         <Liste baslik="En çok açılan sayfalar" satirlar={r.sayfalar.map((s) => ({ ad: s.yol, deger: s.ziyaretci, ek: `· ${s.goruntuleme} görüntüleme` }))} />
         <Liste baslik="Nereden geldiler" satirlar={r.kaynaklar.map((k) => ({ ad: k.kaynak, deger: k.ziyaretci }))} />
         <Liste baslik="Cihaz" satirlar={r.cihazlar.map((c) => ({ ad: c.cihaz, deger: c.ziyaretci, ek: yuzde(c.ziyaretci, ozet.ziyaretci) }))} />

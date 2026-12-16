@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import type { IndirimKodu } from "@/lib/indirim";
+import { tlOku } from "@/lib/tlOku";
 
 const tl = (kurus: number) => (kurus / 100).toLocaleString("tr-TR", { maximumFractionDigits: 2 }) + " ₺";
 const BOS = { kod: "", tur: "oran" as "oran" | "tutar", deger: "", paketler: [] as string[], sonTarih: "", kullanimSiniri: "", aciklama: "" };
@@ -24,7 +25,7 @@ export default function IndirimPaneli({ kodlar, paketler }: { kodlar: IndirimKod
     e.preventDefault();
     setBekle(true);
     const hata = await istek({
-      islem: "ekle", kod: f.kod, tur: f.tur, deger: Number(f.deger.replace(",", ".")), paketler: f.paketler,
+      islem: "ekle", kod: f.kod, tur: f.tur, deger: tlOku(f.deger), paketler: f.paketler,
       sonTarih: f.sonTarih || null, kullanimSiniri: f.kullanimSiniri ? Number(f.kullanimSiniri) : null, aciklama: f.aciklama,
     });
     setBekle(false);

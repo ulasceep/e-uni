@@ -3,6 +3,7 @@ import { tumBolumler, tumDersler } from "@/lib/depo";
 import { tlYaz } from "@/lib/uyelik";
 import { HOCA_PAY_ORANI, canliFiyatKurus, hocaHakedisleri, iadeBekleyenler, tarihSaat, tumHocalar, yonetimCanliDersler } from "@/lib/canliDers";
 import CanliYonetimi from "./CanliYonetimi";
+import DersIptalButonu from "./DersIptalButonu";
 
 export const metadata: Metadata = { title: "Canlı dersler · Yönetim · e-üni", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -27,7 +28,7 @@ export default async function CanliYonetimSayfasi() {
         hocalar={hocalar.map((h) => ({
           id: h.kullaniciId, ad: `${h.unvan} ${h.ad} ${h.soyad}`.trim(), eposta: h.eposta, kurum: h.kurum, kurumEposta: h.kurumEposta,
           bolum: bolumAdi.get(h.bolumId) ?? h.bolumId, yokProfil: h.yokProfil, ozgecmis: h.ozgecmis, durum: h.durum, not: h.yonetimNotu ?? "",
-          tarih: new Date(h.basvuru).toLocaleDateString("tr-TR", { day: "numeric", month: "long" }),
+          tarih: new Date(h.basvuru).toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "long" }),
         }))}
       />
 
@@ -53,13 +54,13 @@ export default async function CanliYonetimSayfasi() {
       {iadeler.length > 0 && (
         <section className="kart overflow-x-auto">
           <h2 className="text-lg font-bold">İade bekleyenler</h2>
-          <p className="mt-1 text-sm text-slate-600">İptal edilen derslere ödeme yapan öğrenciler. İadeyi PayTR panelinden sipariş numarasıyla yap.</p>
+          <p className="mt-1 text-sm text-slate-600">İptal edilen derslere ya da aynı derse iki kez ödeme yapan öğrenciler. İadeyi PayTR panelinden sipariş numarasıyla yap.</p>
           <table className="mt-4 w-full min-w-[560px] text-left text-sm">
             <thead className="text-slate-500"><tr><th className="py-2 font-medium">Öğrenci</th><th className="font-medium">Ders</th><th className="font-medium">Sipariş no</th><th className="text-right font-medium">Tutar</th></tr></thead>
             <tbody>
               {iadeler.map((i, n) => (
                 <tr key={n} className="border-t border-mavi-100">
-                  <td className="py-2">{i.ogrenci}<span className="block text-xs text-slate-500">{i.eposta}</span></td><td>{i.ders}</td>
+                  <td className="py-2">{i.ogrenci}<span className="block text-xs text-slate-500">{i.eposta}</span></td><td>{i.ders}<span className="block text-xs text-slate-500">{i.neden}</span></td>
                   <td className="font-mono text-xs">{i.siparisNo ?? "—"}</td><td className="text-right tabular-nums">{tlYaz(i.tutarKurus)}</td>
                 </tr>
               ))}
@@ -81,7 +82,7 @@ export default async function CanliYonetimSayfasi() {
                     <td className="py-2">{tarihSaat(d.baslangic)}</td>
                     <td><a href={`/canli/${d.id}`} className="font-semibold hover:underline">{d.baslik}</a><span className="block text-xs text-slate-500">{dersAdi.get(d.dersId)} · {bolumAdi.get(d.bolumId)}</span></td>
                     <td>{d.hocaAdi}</td>
-                    <td>{d.durum === "iptal" ? "İptal" : bitti ? "Bitti" : "Yayında"}</td>
+                    <td>{d.durum === "iptal" ? "İptal" : bitti ? "Bitti" : "Yayında"}{d.durum === "yayinda" && new Date(d.baslangic).getTime() > simdi && <span className="block"><DersIptalButonu id={d.id} baslik={d.baslik} /></span>}</td>
                     <td className="text-right tabular-nums">{d.katilimci} / {d.kapasite}</td>
                     <td className="text-right tabular-nums">{tlYaz(d.gelirKurus)}</td>
                   </tr>

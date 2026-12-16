@@ -5,7 +5,7 @@ import { CEVAP_GORSEL_SINIRI, GONDERI_GORSEL_SINIRI, gorselleriBagla, cevapEkle,
 import { adminMi, oturumGetir } from "@/lib/uyelik";
 import { tumDersler } from "@/lib/depo";
 
-const kimlik = z.string().regex(/^[0-9a-f-]{36}$/);
+const kimlik = z.string().uuid();
 const temiz = (en: number, az = 1) => z.string().trim().min(az).max(en).transform((s) => s.replace(/\r\n/g, "\n").replace(/\n{4,}/g, "\n\n\n"));
 
 const Istek = z.discriminatedUnion("islem", [
@@ -58,7 +58,7 @@ export async function POST(req: Request) {
 
   switch (d.islem) {
     case "gonderi": {
-      if (!(await hizSiniri("kampus-gonderi", id, admin ? 1000 : 10, 86400))) return hata("Bugün en fazla 10 paylaşım yapabilirsin.", 429);
+      if (!(await hizSiniri("kampus-gonderi-gun", id, admin ? 1000 : 10, 86400))) return hata("Bugün en fazla 10 paylaşım yapabilirsin.", 429);
       if (uygunsuzMu(`${d.baslik} ${d.metin} ${d.ek.hoca ?? ""} ${d.ek.konular ?? ""}`)) return hata(UYGUNSUZ);
       const izinli = admin ? ["genel", ...(await tumDersler()).map((x) => x.id)] : (await kanallar(o.profil)).map((k) => k.id);
       if (!izinli.includes(d.dersId)) return hata("Bu derse paylaşım yapamazsın.");
@@ -69,7 +69,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ id: gonderiId });
     }
     case "cevap": {
-      if (!(await hizSiniri("kampus-cevap", id, admin ? 1000 : 60, 86400))) return hata("Bugünlük cevap sınırına ulaştın.", 429);
+      if (!(await hizSiniri("kampus-cevap-gun", id, admin ? 1000 : 60, 86400))) return hata("Bugünlük cevap sınırına ulaştın.", 429);
       if (uygunsuzMu(d.metin)) return hata(UYGUNSUZ);
       const cevapId = await cevapEkle(id, d.gonderiId, d.metin, o.profil);
       if (!cevapId) return hata("Gönderi bulunamadı.", 404);
@@ -77,12 +77,12 @@ export async function POST(req: Request) {
       return NextResponse.json({ id: cevapId });
     }
     case "puan": {
-      if (!(await hizSiniri("kampus-puan", id, 300, 86400))) return hata(COK_DENEME, 429);
+      if (!(await hizSiniri("kampus-puan-gun", id, 300, 86400))) return hata(COK_DENEME, 429);
       const r = await puanVer(id, o.profil, d.hedefId, d.puan);
       return typeof r === "string" ? hata(r) : NextResponse.json(r);
     }
     case "sikayet": {
-      if (!(await hizSiniri("kampus-sikayet", id, 30, 86400))) return hata(COK_DENEME, 429);
+      if (!(await hizSiniri("kampus-sikayet-gun", id, 30, 86400))) return hata(COK_DENEME, 429);
       const r = await sikayetEt(id, o.profil, d.hedefId, d.neden);
       return r ? hata(r) : NextResponse.json({ tamam: true });
     }

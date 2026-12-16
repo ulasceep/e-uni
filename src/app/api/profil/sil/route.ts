@@ -17,6 +17,9 @@ export async function POST(req: Request) {
     const [{ n }] = await sql()<{ n: number }[]>`select count(*)::int as n from profiller where rol = 'admin'`;
     if (n <= 1) return NextResponse.json({ hata: "Son yönetici hesabı silinemez. Önce başka birini yönetici yap." }, { status: 400 });
   }
+  // Ödemesi alınmış canlı dersi olan hoca kendi kendine silinemez (öğrenci kayıtları ve hak ediş kaybolmasın)
+  const [ucretli] = await sql()`select 1 from canli_dersler c join canli_katilimlar k on k.canli_ders_id = c.id where c.hoca_id = ${o.kullaniciId} limit 1`.catch(() => []);
+  if (ucretli) return NextResponse.json({ hata: "Hoca hesabında öğrencilerin ödeme yaptığı dersler var. Hesabını kapatmak için bize yaz; iade ve hak ediş işlemlerini birlikte tamamlayalım." }, { status: 400 });
   if (!(await hizSinirlari([["sifre-dogrula", o.kullaniciId, 5, 900], ["sifre-dogrula-ip", istemciIp(req), 20, 900]]))) {
     return NextResponse.json({ hata: COK_DENEME }, { status: 429 });
   }

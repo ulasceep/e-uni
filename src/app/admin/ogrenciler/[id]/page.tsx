@@ -24,7 +24,7 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
         <div className="kart">
           <h2 className="baslik text-2xl">{o.ad} {o.soyad} {o.rol === "admin" && <span className="etiket ml-1 align-middle bg-mavi-100 text-mavi-700">Yönetici</span>}</h2>
           <dl className="mt-4 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
-            {[["E-posta", o.eposta], ["Bölüm", bolum?.ad ?? o.bolum_id], ["Sınıf", `${o.sinif}. sınıf`], ["Üniversite", o.universite], ["Doğum yılı", o.dogum_yili ? String(o.dogum_yili) : "— (henüz satın almadı)"], ["Kayıt", o.olusturulma.toLocaleString("tr-TR")], ["Çözülen sınav", String(o.sinav_sayisi)], ["T.C. Kimlik", "Doğrulandı (saklanmaz)"]].map(([k, v]) => (
+            {[["E-posta", o.eposta], ["Bölüm", bolum?.ad ?? o.bolum_id], ["Sınıf", `${o.sinif}. sınıf`], ["Üniversite", o.universite], ["Doğum yılı", o.dogum_yili ? String(o.dogum_yili) : "— (henüz satın almadı)"], ["Kayıt", o.olusturulma.toLocaleString("tr-TR", { timeZone: "Europe/Istanbul" })], ["Çözülen sınav", String(o.sinav_sayisi)], ["Kimlik", !o.kimlikli ? "Doğrulanmadı (ilk satın almada yapılır)" : o.kimlik_inceleme ? "İncelemede" : o.yabanci ? "Yabancı uyruklu, doğrulandı (saklanmaz)" : "T.C. doğrulandı (saklanmaz)"]].map(([k, v]) => (
               <div key={k}><dt className="text-slate-500">{k}</dt><dd className="font-semibold">{v}</dd></div>
             ))}
           </dl>
@@ -43,7 +43,7 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
               return (
                 <li key={i} className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-mavi-50 px-4 py-2">
                   <span className="font-semibold">{u.paket_ad}</span>
-                  <span className="text-slate-600">{u.baslangic.toLocaleDateString("tr-TR")} → {u.bitis.toLocaleDateString("tr-TR")}</span>
+                  <span className="text-slate-600">{u.baslangic.toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul" })} → {u.bitis.toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul" })}</span>
                   <span className={`etiket ${durum === "Aktif" ? "bg-nane text-nane-koyu" : durum === "Sırada" ? "bg-mavi-100 text-mavi-700" : "bg-yuzey text-slate-500"}`}>{durum}</span>
                 </li>
               );
@@ -59,7 +59,7 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
             {o.odemeler.map((p) => (
               <li key={p.merchant_oid} className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-mavi-50 px-4 py-2">
                 <span><b>{p.paket_ad}</b> · {tlYaz(p.tutar_kurus)} · {p.saglayici === "manuel" ? "Manuel" : "PayTR"}</span>
-                <span className="text-slate-500">{p.olusturulma.toLocaleString("tr-TR")}</span>
+                <span className="text-slate-500">{p.olusturulma.toLocaleString("tr-TR", { timeZone: "Europe/Istanbul" })}</span>
                 <span className={`etiket ${DURUM[p.durum]}`}>{p.durum}</span>
               </li>
             ))}

@@ -39,7 +39,8 @@ export async function POST(req: Request) {
     });
   } else {
     // Aktif ve ileri tarihli üyelikleri şimdi bitir (iade vb. durumlar için)
-    await db`update uyelikler set bitis = greatest(baslangic + interval '1 second', now())
+    // Sırada bekleyen (başlangıcı ileride) üyelik de geçmişe çekilir; yoksa o gün kısa süreliğine aktifleşirdi
+    await db`update uyelikler set baslangic = least(baslangic, now() - interval '1 second'), bitis = now()
              where kullanici_id = ${s.data.kullaniciId} and bitis > now()`;
   }
   return NextResponse.json({ tamam: true });

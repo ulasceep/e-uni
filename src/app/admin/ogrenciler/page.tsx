@@ -43,9 +43,9 @@ export default async function Ogrenciler({ searchParams }: { searchParams: Promi
                   <span className="block text-xs text-slate-500">{o.eposta}</span>
                 </td>
                 <td className="px-4 py-3"><span className="block">{bolumAd.get(o.bolum_id) ?? o.bolum_id}</span><span className="text-xs text-slate-500">{o.sinif}. sınıf · {o.universite}</span></td>
-                <td className="px-4 py-3">{o.aktif ? <span className="etiket bg-nane text-nane-koyu">✓ {o.uyelik_bitis!.toLocaleDateString("tr-TR")}</span> : <span className="etiket bg-mavi-50 text-slate-500">Yok</span>}</td>
+                <td className="px-4 py-3">{o.aktif ? <span className="etiket bg-nane text-nane-koyu">✓ {o.uyelik_bitis!.toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul" })}</span> : <span className="etiket bg-mavi-50 text-slate-500">Yok</span>}</td>
                 <td className="px-4 py-3 text-right tabular-nums">{o.sinav_sayisi}</td>
-                <td className="px-4 py-3 text-slate-500">{o.olusturulma.toLocaleDateString("tr-TR")}</td>
+                <td className="px-4 py-3 text-slate-500">{o.olusturulma.toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul" })}</td>
               </tr>
             ))}
             {satirlar.length === 0 && <tr><td colSpan={5} className="px-4 py-10 text-center text-slate-500">Öğrenci bulunamadı.</td></tr>}

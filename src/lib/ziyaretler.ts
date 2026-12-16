@@ -28,7 +28,7 @@ export async function ziyaretRaporu(gun: number) {
           (select count(distinct (gun, ziyaretci))::int from ziyaretler where gun >= ${bas} and yol = '/kayit') as kayit_sayfasi,
           (select count(*)::int from profiller where rol = 'ogrenci' and (olusturulma at time zone 'Europe/Istanbul')::date >= ${bas}) as kayit,
           (select count(distinct (gun, ziyaretci))::int from ziyaretler where gun >= ${bas} and yol = '/odeme') as odeme_sayfasi,
-          (select count(distinct kullanici_id)::int from odemeler where durum = 'basarili' and (olusturulma at time zone 'Europe/Istanbul')::date >= ${bas}) as odeme`,
+          (select count(distinct kullanici_id)::int from odemeler where durum = 'basarili' and saglayici = 'paytr' and canli_ders_id is null and (olusturulma at time zone 'Europe/Istanbul')::date >= ${bas}) as odeme`,
       db<{ yol: string; goruntuleme: number; ziyaretci: number }[]>`
         select yol, count(*)::int as goruntuleme, count(distinct (gun, ziyaretci))::int as ziyaretci
         from ziyaretler where gun >= ${bas} group by yol order by ziyaretci desc, goruntuleme desc limit 15`,

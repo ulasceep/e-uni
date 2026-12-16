@@ -18,9 +18,11 @@ export default async function CanliDersSayfasi({ params }: { params: Promise<{ i
   const oturum = await profilGerekli(`/canli/${id}`);
   const d = await canliDersGetir(id);
   const hocaMi = d?.hocaId === oturum.kullaniciId;
-  if (!d || (!adminMi(oturum) && !hocaMi && (!d.hocaOnayli || d.bolumId !== oturum.profil.bolumId))) notFound();
-
+  if (!d) notFound();
   const [ders, kayitli, fiyat] = await Promise.all([dersGetir(d.dersId), katildiMi(d.id, oturum.kullaniciId), canliFiyatKurus()]);
+  // Kayıtlı öğrenci, hoca sonradan durdurulsa da dersin sayfasını (iptal/iade bilgisini) görür
+  if (!adminMi(oturum) && !hocaMi && !kayitli && (!d.hocaOnayli || d.bolumId !== oturum.profil.bolumId)) notFound();
+
   const gorebilir = kayitli || hocaMi || adminMi(oturum);
   const engel = gorebilir ? null : await kayitEngeli(oturum, d);
   const bas = new Date(d.baslangic).getTime();
@@ -84,7 +86,7 @@ export default async function CanliDersSayfasi({ params }: { params: Promise<{ i
           )}
         </div>
 
-        <aside className="kart h-fit">
+        <aside className="kart order-first h-fit md:order-none">
           <dl className="space-y-3 text-sm">
             <div><dt className="text-slate-500">Tarih</dt><dd className="font-semibold">{tarihSaat(d.baslangic)}</dd></div>
             <div><dt className="text-slate-500">Süre</dt><dd className="font-semibold">{d.sureDk} dakika</dd></div>

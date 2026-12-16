@@ -27,7 +27,7 @@ export default async function HatalarSayfasi() {
       {satirlar === null ? (
         <p className="kart text-sm text-pembe-koyu">Tablo bulunamadı. Supabase SQL Editor&apos;da <b>19-guncelleme-hata-bekleme.sql</b> dosyasını çalıştırın.</p>
       ) : (
-        <HataListesi satirlar={satirlar.map((r) => ({ ...r, son: new Date(r.son).toLocaleDateString("tr-TR", { day: "numeric", month: "long" }) }))} />
+        <HataListesi satirlar={satirlar.map((r) => ({ ...r, son: new Date(r.son).toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "long" }) }))} />
       )}
     </div>
   );

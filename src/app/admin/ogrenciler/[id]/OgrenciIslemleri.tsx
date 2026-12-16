@@ -11,7 +11,7 @@ export default function OgrenciIslemleri({ kullaniciId, rol, aktif, paketler, ok
 }) {
   const router = useRouter();
   const [duzelt, setDuzelt] = useState<null | { universite: string; bolumId: string; sinif: string }>(null);
-  const [paket, setPaket] = useState(paketler[0]?.id ?? "");
+  const [paket, setPaket] = useState("");
   const [durum, setDurum] = useState<{ tur: "hata" | "basari"; m: string } | null>(null);
   const [bekle, setBekle] = useState(false);
 
@@ -33,6 +33,7 @@ export default function OgrenciIslemleri({ kullaniciId, rol, aktif, paketler, ok
         <p className="text-xs text-slate-500">Havale/EFT ödemeleri için. Mevcut üyeliğin sonuna eklenir.</p>
         <div className="mt-2 flex gap-2">
           <select value={paket} onChange={(e) => setPaket(e.target.value)} className="giris-alani" aria-label="Paket">
+            <option value="">Paket seç</option>
             {paketler.map((p) => <option key={p.id} value={p.id}>{p.ad}</option>)}
           </select>
           <button disabled={bekle || !paket} onClick={() => istek("/api/admin/uyelik", { kullaniciId, paket }, (j) => `Üyelik tanımlandı. Bitiş: ${new Date(j.bitis!).toLocaleDateString("tr-TR")}`)} className="btn-ana shrink-0 px-4 py-2 text-sm">Ver</button>

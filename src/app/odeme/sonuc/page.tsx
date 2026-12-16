@@ -9,15 +9,16 @@ export const metadata = { title: "Ödeme sonucu · e-üni", robots: { index: fal
 
 export default async function OdemeSonuc({ searchParams }: { searchParams: Promise<{ durum?: string; siparis?: string }> }) {
   const { durum, siparis } = await searchParams;
-  const oturum = await girisGerekli("/panel");
+  const oturum = await girisGerekli(`/odeme/sonuc?${new URLSearchParams({ ...(durum ? { durum } : {}), ...(siparis ? { siparis } : {}) })}`);
   const [odeme] = siparis
     ? await sql()<{ durum: string; canli_ders_id: string | null }[]>`select durum, canli_ders_id from odemeler where merchant_oid = ${siparis} and kullanici_id = ${oturum.kullaniciId}`
     : [];
   const gercek = odeme?.durum;
   const canli = odeme?.canli_ders_id ?? null;
 
-  const icerik =
-    gercek === "basarili"
+  const icerik = !odeme
+    ? { ikon: "uyari" as IkonAdi, baslik: "Sipariş bulunamadı", metin: "Bu sipariş hesabında görünmüyor. Ödeme yaptıysan sipariş numaranla bize yaz, hemen kontrol edelim.", renk: "bg-pembe text-pembe-koyu" }
+    : gercek === "basarili"
       ? { ikon: "onay" as IkonAdi, baslik: "Ödemen alındı", metin: canli ? "Canlı derse kaydın tamam. Ders bağlantısı, ders başlamadan 30 dakika önce ders sayfasında açılır." : "Üyeliğin aktif. Hemen çalışmaya başlayabilirsin.", renk: "bg-nane text-nane-koyu" }
       : gercek === "basarisiz" || (durum === "hata" && gercek !== "bekliyor")
         ? { ikon: "uyari" as IkonAdi, baslik: "Ödeme tamamlanamadı", metin: "Kartından çekim yapılmadı. Bilgilerini kontrol edip tekrar deneyebilirsin.", renk: "bg-pembe text-pembe-koyu" }

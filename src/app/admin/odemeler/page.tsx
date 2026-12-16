@@ -39,7 +39,7 @@ export default async function Odemeler({ searchParams }: { searchParams: Promise
           <tbody>
             {satirlar.map((o) => (
               <tr key={o.merchant_oid} className="border-b border-mavi-50 last:border-0">
-                <td className="px-4 py-3 text-slate-500">{o.olusturulma.toLocaleString("tr-TR", { dateStyle: "short", timeStyle: "short" })}<span className="block font-mono text-[10px]">{o.merchant_oid}</span></td>
+                <td className="px-4 py-3 text-slate-500">{o.olusturulma.toLocaleString("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "short", timeStyle: "short" })}<span className="block font-mono text-[10px]">{o.merchant_oid}</span></td>
                 <td className="px-4 py-3">{o.kullanici_id ? <Link href={`/admin/ogrenciler/${o.kullanici_id}`} className="font-bold text-mavi-700 hover:underline">{o.ad_soyad}</Link> : <span className="text-slate-400">Silinmiş hesap</span>}<span className="block text-xs text-slate-500">{o.eposta}</span></td>
                 <td className="px-4 py-3">{o.paket_ad}</td>
                 <td className="px-4 py-3 text-right font-semibold tabular-nums">{tlYaz(o.tutar_kurus)}</td>

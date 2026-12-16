@@ -32,7 +32,7 @@ export async function POST(req: Request) {
   const sonuc = Istek.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) {
     const alan = sonuc.error.issues[0]?.path[0];
-    return NextResponse.json({ hata: alan === "telefon" ? "Geçerli bir cep telefonu gir (05xx…)." : alan === "adres" ? "Fatura adresini eksiksiz yaz." : alan === "sozlesme" ? "Mesafeli satış sözleşmesini onaylamalısın." : alan === "cayma" ? "İçeriğin hemen açılmasını ve cayma hakkıyla ilgili bilgilendirmeyi onaylamalısın." : alan === "kimlik" ? "Kimlik bilgilerini kontrol et." : "Formu kontrol et." }, { status: 400 });
+    return NextResponse.json({ hata: alan === "telefon" ? "Geçerli bir cep telefonu gir (05xx…)." : alan === "adres" ? "Fatura adresini eksiksiz yaz." : alan === "sozlesme" ? "Mesafeli satış sözleşmesini onaylamalısın." : alan === "cayma" ? "Cayma hakkıyla ilgili bilgilendirmeyi onaylamalısın." : alan === "kimlik" ? "Kimlik bilgilerini kontrol et." : "Formu kontrol et." }, { status: 400 });
   }
   const { plan, canli, telefon, adres, kimlik, kod } = sonuc.data;
   if (!plan === !canli) return NextResponse.json({ hata: "Formu kontrol et." }, { status: 400 });
@@ -80,9 +80,19 @@ export async function POST(req: Request) {
   if (n >= 5) return NextResponse.json({ hata: "Çok fazla ödeme denemesi yaptın, biraz sonra tekrar dene." }, { status: 429 });
 
   const siparisNo = siparisNoUret();
-  await db`insert into odemeler (merchant_oid, kullanici_id, plan, paket_ad, gun, tutar_kurus) values (${siparisNo}, ${oturum.kullaniciId}, ${p?.id ?? null}, ${urunAd}, ${p?.gun ?? 0}, ${tutarKurus})`;
-  if (canliDers) await db`update odemeler set canli_ders_id = ${canliDers.id} where merchant_oid = ${siparisNo}`;
-  if (indirim) await db`update odemeler set indirim_kodu = ${indirim.kod}, indirim_kurus = ${indirim.indirimKurus} where merchant_oid = ${siparisNo}`;
+  // Çift tıklama / iki sekme: aynı ürün için az önce açılmış ödeme varsa ikincisi açılmaz (kilitle, yarışsız)
+  const acildi = await db.begin(async (tx) => {
+    await tx`select pg_advisory_xact_lock(hashtext(${"odeme:" + oturum.kullaniciId}))`;
+    const [acik] = await tx`select 1 from odemeler where kullanici_id = ${oturum.kullaniciId} and durum = 'bekliyor'
+      and olusturulma > now() - interval '2 minutes'
+      and (${canliDers ? tx`canli_ders_id = ${canliDers.id}` : tx`plan = ${p!.id} and canli_ders_id is null`})`;
+    if (acik) return false;
+    await tx`insert into odemeler (merchant_oid, kullanici_id, plan, paket_ad, gun, tutar_kurus, canli_ders_id, indirim_kodu, indirim_kurus)
+      values (${siparisNo}, ${oturum.kullaniciId}, ${p?.id ?? null}, ${urunAd}, ${p?.gun ?? 0}, ${tutarKurus}, ${canliDers?.id ?? null},
+              ${indirim?.kod ?? null}, ${indirim?.indirimKurus ?? 0})`;
+    return true;
+  });
+  if (!acildi) return NextResponse.json({ hata: "Bu ürün için az önce bir ödeme başlattın. Ödeme penceresini kapattıysan 2 dakika sonra tekrar deneyebilirsin." }, { status: 429 });
   // Cayma hakkı onayının zamanı (güncelleme SQL'i 16 kurulmadıysa ödeme yine de başlar)
   await db`update odemeler set cayma_onay = now() where merchant_oid = ${siparisNo}`.catch((e) => console.error("cayma_onay:", e));
 

@@ -169,6 +169,13 @@ await test("Davet indirimi ikinci üyelikte uygulanmaz", async () => {
   esit(o.indirim_kodu, null, "indirim işareti");
   esit(o.tutar_kurus, paket.fiyat_kurus, "tutar");
 });
+await test("Aynı ürüne art arda ikinci ödeme başlatılamaz", async () => {
+  const r = await ctx2.post("/api/odeme/baslat", { data: { plan: "yil", telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true } });
+  esit(r.status(), 429, "ikinci başlatma");
+});
+await test("Sıfırlama bağlantısı olmadan oturumla şifre değiştirilemez", async () => {
+  esit((await ctx2.post("/api/sifre-yenile", { data: { sifre: "yeniSifre999" } })).status(), 401, "izinsiz şifre yenileme");
+});
 await test("Yönetici ödemeleri Excel'e indirir, öğrenci indiremez", async () => {
   esit((await ctx.get("/api/admin/odemeler/indir")).status(), 403, "öğrenci");
   await sql`update profiller set rol = 'admin' where id = (select id from auth.users where email = ${eposta})`;
@@ -236,6 +243,7 @@ await test("Bağlantı yalnızca dersten 30 dk önce açılır; iptalde iade lis
   dogru((await (await ctx2.get(`/canli/${canliId}`)).text()).includes(BAGLANTI), "10 dk kala bağlantı görünmeli");
   esit((await ctx3.patch("/api/hoca/ders", { data: { id: canliId, iptal: true } })).status(), 200, "iptal");
   dogru((await (await ctx.get("/admin/canli")).text()).includes(canliSiparis), "iade listesinde sipariş yok");
+  dogru(await sonEposta(eposta2, "iptal"), "öğrenciye iptal e-postası gitmedi");
 });
 
 console.log("\nSınav ve yanlış defteri");

@@ -22,9 +22,13 @@ export async function indirimHesapla(hamKod: string, paket: { id: string; fiyatK
   if (!k || !k.aktif) return { hata: "Bu indirim kodu geçerli değil." };
   if (k.son_tarih && k.son_tarih < new Date()) return { hata: "Bu indirim kodunun süresi dolmuş." };
   if (k.paketler?.length && !k.paketler.includes(paket.id)) return { hata: "Bu kod seçtiğin pakette geçerli değil." };
+  // Sonuçlanmamış (son 30 dk) başka ödemeler de sınırdan sayılır: sınırlı kod aynı anda birçok ödemede kullanılamasın.
+  // Kişinin kendi yarım kalan ödemesi "kullandın" sayılmaz (pencereyi kapatıp yeniden deneyebilsin).
   const [{ toplam, benim }] = await db<{ toplam: number; benim: number }[]>`
-    select count(*)::int as toplam, count(*) filter (where kullanici_id = ${kullaniciId})::int as benim
-    from odemeler where indirim_kodu = ${kod} and durum = 'basarili'`;
+    select count(*) filter (where durum = 'basarili' or kullanici_id <> ${kullaniciId})::int as toplam,
+      count(*) filter (where durum = 'basarili' and kullanici_id = ${kullaniciId})::int as benim
+    from odemeler where indirim_kodu = ${kod}
+      and (durum = 'basarili' or (durum = 'bekliyor' and olusturulma > now() - interval '30 minutes'))`;
   if (benim > 0) return { hata: "Bu kodu daha önce kullandın." };
   if (k.kullanim_siniri && toplam >= k.kullanim_siniri) return { hata: "Bu kodun kullanım sınırı doldu." };
   const ham = k.oran ? Math.round((paket.fiyatKurus * k.oran) / 100) : k.tutar_kurus!;

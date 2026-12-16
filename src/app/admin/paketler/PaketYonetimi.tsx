@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
 import type { Paket } from "@/lib/paketler";
+import { tlOku } from "@/lib/tlOku";
 
 type Form = { id: string; ad: string; aciklama: string; fiyatTL: string; gun: string; aktif: boolean; oneCikan: boolean; sira: string };
 const bos: Form = { id: "", ad: "", aciklama: "", fiyatTL: "", gun: "", aktif: true, oneCikan: false, sira: "0" };
@@ -24,7 +25,7 @@ export default function PaketYonetimi({ paketler }: { paketler: Paket[] }) {
     const r = await fetch("/api/admin/paketler", {
       method: yeni ? "POST" : "PUT",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ ...f, fiyatTL: Number(f.fiyatTL.replace(",", ".")), gun: Number(f.gun), sira: Number(f.sira) }),
+      body: JSON.stringify({ ...f, fiyatTL: tlOku(f.fiyatTL), gun: Number(f.gun), sira: Number(f.sira) }),
     });
     const j = await r.json().catch(() => ({}));
     if (!r.ok) return setDurum({ tur: "hata", m: j.hata ?? "Kaydedilemedi." });

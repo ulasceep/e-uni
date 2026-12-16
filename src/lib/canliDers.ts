@@ -1,6 +1,7 @@
 import "server-only";
 import { sql } from "./db";
 import { adminMi, erisimVarMi, type Oturum } from "./uyelik";
+import { epostaHazirMi, sablon, topluGonder } from "./eposta";
 
 /** Canlı dersler: yalnızca yönetimin onayladığı akademisyenler ders açar; paketi olan öğrenci tek fiyatla kaydolur. */
 export const UNVANLAR = ["Prof. Dr.", "Doç. Dr.", "Dr. Öğr. Üyesi", "Öğr. Gör. Dr.", "Öğr. Gör.", "Arş. Gör. Dr.", "Arş. Gör."] as const;
@@ -81,9 +82,19 @@ export async function hocaBasvur(kullaniciId: string, b: { unvan: string; kurum:
   return r.count > 0;
 }
 
+/** Durdurulan hocanın henüz başlamamış dersleri iptal edilir (ödeme yapanlar iade listesine düşer) */
 export async function hocaKarar(kullaniciId: string, durum: Exclude<HocaDurumu, "bekliyor">, not: string | null): Promise<boolean> {
-  const r = await sql()`update hocalar set durum = ${durum}, yonetim_notu = ${not}, karar = now() where kullanici_id = ${kullaniciId}`;
-  return r.count > 0;
+  const iptaller: string[] = [];
+  const tamam = await sql().begin(async (tx) => {
+    const r = await tx`update hocalar set durum = ${durum}, yonetim_notu = ${not}, karar = now() where kullanici_id = ${kullaniciId}`;
+    if (r.count > 0 && durum === "durduruldu") {
+      const x = await tx<{ id: string }[]>`update canli_dersler set durum = 'iptal' where hoca_id = ${kullaniciId} and durum = 'yayinda' and baslangic > now() returning id`;
+      iptaller.push(...x.map((d) => d.id));
+    }
+    return r.count > 0;
+  });
+  for (const id of iptaller) await iptalEpostasi(id);
+  return tamam;
 }
 
 // ---- Dersler ----
@@ -120,8 +131,9 @@ export async function katildiMi(dersId: string, kullaniciId: string): Promise<bo
 export async function doluYer(dersId: string, haricKullanici: string): Promise<number> {
   const [r] = await sql()<{ n: number }[]>`
     select (select count(*)::int from canli_katilimlar where canli_ders_id = ${dersId})
-      + (select count(*)::int from odemeler where canli_ders_id = ${dersId} and durum = 'bekliyor'
-           and kullanici_id <> ${haricKullanici} and olusturulma > now() - interval '30 minutes') as n`;
+      + (select count(distinct o.kullanici_id)::int from odemeler o where o.canli_ders_id = ${dersId} and o.durum = 'bekliyor'
+           and o.kullanici_id <> ${haricKullanici} and o.olusturulma > now() - interval '30 minutes'
+           and not exists (select 1 from canli_katilimlar k where k.canli_ders_id = ${dersId} and k.kullanici_id = o.kullanici_id)) as n`;
   return r.n;
 }
 
@@ -143,12 +155,39 @@ export async function canliDersOlustur(hocaId: string, d: { bolumId: string; der
 
 /** Hoca kendi dersinin bağlantısını değiştirir ya da dersi iptal eder (bitmiş ders değişmez) */
 export async function canliDersGuncelle(hocaId: string, id: string, d: { baglanti?: string; iptal?: boolean }): Promise<boolean> {
-  const db = sql();
-  const r = d.iptal
-    ? await db`update canli_dersler set durum = 'iptal' where id = ${id} and hoca_id = ${hocaId} and durum = 'yayinda' and baslangic > now()`
-    : await db`update canli_dersler set baglanti = ${d.baglanti!} where id = ${id} and hoca_id = ${hocaId} and durum = 'yayinda'
+  if (d.iptal) return dersIptal(id, hocaId);
+  const r = await sql()`update canli_dersler set baglanti = ${d.baglanti!} where id = ${id} and hoca_id = ${hocaId} and durum = 'yayinda'
                  and baslangic + make_interval(mins => sure_dk) > now()`;
   return r.count > 0;
+}
+
+/** Henüz başlamamış dersi iptal eder (hocaId verilmezse yönetim iptali) ve kayıtlı öğrencilere e-posta gönderir */
+export async function dersIptal(id: string, hocaId: string | null): Promise<boolean> {
+  const r = hocaId
+    ? await sql()`update canli_dersler set durum = 'iptal' where id = ${id} and hoca_id = ${hocaId} and durum = 'yayinda' and baslangic > now()`
+    : await sql()`update canli_dersler set durum = 'iptal' where id = ${id} and durum = 'yayinda' and baslangic > now()`;
+  if (r.count > 0) await iptalEpostasi(id);
+  return r.count > 0;
+}
+
+/** İptal edilen derse kayıtlı öğrencilere bilgi e-postası; e-posta kapalıysa ya da gönderilemezse sessizce geçer */
+async function iptalEpostasi(id: string): Promise<void> {
+  if (!epostaHazirMi()) return;
+  try {
+    const [d] = await sql()<{ baslik: string; baslangic: Date }[]>`select baslik, baslangic from canli_dersler where id = ${id}`;
+    const kisiler = await sql()<{ email: string }[]>`
+      select u.email from canli_katilimlar k join auth.users u on u.id = k.kullanici_id where k.canli_ders_id = ${id} and u.email is not null`;
+    if (!d || !kisiler.length) return;
+    const site = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/$/, "");
+    const icerik = sablon({
+      baslik: "Canlı dersin iptal edildi",
+      metin: `${tarihSaat(d.baslangic.toISOString())} tarihli "${d.baslik}" canlı dersi iptal edildi.\n\nÖdediğin ücret iade edilecek; iade birkaç iş günü içinde kartına yansır. Sorun olursa bu e-postayı yanıtlayabilirsin.`,
+      dugme: site ? { ad: "Diğer canlı dersler", href: `${site}/canli` } : undefined,
+    });
+    await topluGonder(kisiler.map((k) => ({ kime: k.email, konu: `Canlı ders iptal edildi: ${d.baslik}`, ...icerik })));
+  } catch (e) {
+    console.error("İptal e-postası gönderilemedi", e);
+  }
 }
 
 // ---- Yönetim ----
@@ -175,16 +214,26 @@ export async function hocaHakedisleri(): Promise<{ ay: string; hocaId: string; h
   return r.map((x) => ({ ay: x.ay, hocaId: x.hoca_id, hocaAdi: `${x.unvan} ${x.ad ?? ""} ${x.soyad ?? ""}`.trim(), ders: x.ders, katilim: x.katilim, gelirKurus: x.gelir, payKurus: x.pay }));
 }
 
-/** İptal edilen derslere ödeme yapmış öğrenciler (iade PayTR panelinden elle yapılır) */
-export async function iadeBekleyenler(): Promise<{ siparisNo: string | null; ogrenci: string; eposta: string; ders: string; tutarKurus: number }[]> {
-  const r = await sql()<{ odeme_oid: string | null; ad: string | null; soyad: string | null; email: string | null; baslik: string; tutar_kurus: number }[]>`
-    select k.odeme_oid, p.ad, p.soyad, u.email, c.baslik, k.tutar_kurus
-    from canli_katilimlar k join canli_dersler c on c.id = k.canli_ders_id
-      left join profiller p on p.id = k.kullanici_id left join auth.users u on u.id = k.kullanici_id
-      left join odemeler o on o.merchant_oid = k.odeme_oid
-    where c.durum = 'iptal' and k.tutar_kurus > 0 and coalesce(o.durum, 'basarili') = 'basarili'
-    order by c.baslangic desc limit 200`;
-  return r.map((x) => ({ siparisNo: x.odeme_oid, ogrenci: `${x.ad ?? ""} ${x.soyad ?? ""}`.trim(), eposta: x.email ?? "", ders: x.baslik, tutarKurus: x.tutar_kurus }));
+/**
+ * İade edilmesi gereken canlı ders ödemeleri (iade PayTR panelinden elle yapılır):
+ * iptal edilen derslere yapılan ödemeler + aynı derse ikinci kez yapılmış (katılıma bağlanmamış) başarılı ödemeler
+ */
+export async function iadeBekleyenler(): Promise<{ siparisNo: string | null; ogrenci: string; eposta: string; ders: string; tutarKurus: number; neden: string }[]> {
+  const r = await sql()<{ odeme_oid: string | null; ad: string | null; soyad: string | null; email: string | null; baslik: string; tutar_kurus: number; neden: string }[]>`
+    select * from (
+      select k.odeme_oid, p.ad, p.soyad, u.email, c.baslik, k.tutar_kurus, 'Ders iptal edildi' as neden, c.baslangic
+      from canli_katilimlar k join canli_dersler c on c.id = k.canli_ders_id
+        left join profiller p on p.id = k.kullanici_id left join auth.users u on u.id = k.kullanici_id
+        left join odemeler o on o.merchant_oid = k.odeme_oid
+      where c.durum = 'iptal' and k.tutar_kurus > 0 and coalesce(o.durum, 'basarili') = 'basarili'
+      union all
+      select o.merchant_oid, p.ad, p.soyad, u.email, c.baslik, o.tutar_kurus, 'Aynı derse ikinci ödeme' as neden, c.baslangic
+      from odemeler o join canli_dersler c on c.id = o.canli_ders_id
+        left join profiller p on p.id = o.kullanici_id left join auth.users u on u.id = o.kullanici_id
+      where o.durum = 'basarili' and o.tutar_kurus > 0
+        and not exists (select 1 from canli_katilimlar k where k.odeme_oid = o.merchant_oid)
+    ) x order by baslangic desc limit 200`;
+  return r.map((x) => ({ siparisNo: x.odeme_oid, ogrenci: `${x.ad ?? ""} ${x.soyad ?? ""}`.trim(), eposta: x.email ?? "", ders: x.baslik, tutarKurus: x.tutar_kurus, neden: x.neden }));
 }
 
 /** Öğrenci bu derse kaydolabilir mi? Engel varsa nedenini döndürür (sayfa ve ödeme başlatma aynı kuralı kullanır). */

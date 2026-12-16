@@ -9,11 +9,11 @@ export async function genelIstatistik() {
     select
       (select count(*)::int from profiller) as ogrenci,
       (select count(distinct kullanici_id)::int from uyelikler where baslangic <= now() and bitis > now()) as aktif_uye,
-      (select count(*)::int from profiller where olusturulma >= current_date) as bugun_kayit,
+      (select count(*)::int from profiller where olusturulma >= date_trunc('day', (now() at time zone 'Europe/Istanbul')) at time zone 'Europe/Istanbul') as bugun_kayit,
       (select count(*)::int from profiller where olusturulma >= now() - interval '7 days') as hafta_kayit,
-      (select coalesce(sum(tutar_kurus), 0)::int from odemeler where durum = 'basarili' and saglayici = 'paytr' and tamamlanma >= date_trunc('month', now())) as gelir_ay,
+      (select coalesce(sum(tutar_kurus), 0)::int from odemeler where durum = 'basarili' and saglayici = 'paytr' and tamamlanma >= date_trunc('month', (now() at time zone 'Europe/Istanbul')) at time zone 'Europe/Istanbul') as gelir_ay,
       (select coalesce(sum(tutar_kurus), 0)::int from odemeler where durum = 'basarili' and saglayici = 'paytr') as gelir_toplam,
-      (select count(*)::int from sinavlar where baslangic >= current_date) as sinav_bugun,
+      (select count(*)::int from sinavlar where baslangic >= date_trunc('day', (now() at time zone 'Europe/Istanbul')) at time zone 'Europe/Istanbul') as sinav_bugun,
       (select count(*)::int from sinavlar) as sinav_toplam,
       (select count(*)::int from odemeler where durum = 'bekliyor' and olusturulma < now() - interval '1 hour') as bekleyen_odeme`;
   return r;
@@ -22,9 +22,9 @@ export async function genelIstatistik() {
 export async function gunlukKayitlar(gun = 30) {
   return sql()<{ gun: string; kayit: number; sinav: number }[]>`
     select to_char(g, 'YYYY-MM-DD') as gun,
-      (select count(*)::int from profiller where olusturulma::date = g::date) as kayit,
-      (select count(*)::int from sinavlar where baslangic::date = g::date) as sinav
-    from generate_series(current_date - (${gun}::int - 1), current_date, interval '1 day') g order by g`;
+      (select count(*)::int from profiller where (olusturulma at time zone 'Europe/Istanbul')::date = g::date) as kayit,
+      (select count(*)::int from sinavlar where (baslangic at time zone 'Europe/Istanbul')::date = g::date) as sinav
+    from generate_series((now() at time zone 'Europe/Istanbul')::date - (${gun}::int - 1), (now() at time zone 'Europe/Istanbul')::date, interval '1 day') g order by g`;
 }
 
 export type OgrenciSatiri = {
@@ -55,8 +55,8 @@ export async function ogrenciler(p: { arama?: string; durum?: "aktif" | "pasif" 
 export async function ogrenciDetay(id: string) {
   if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
   const db = sql();
-  const [o] = await db<(OgrenciSatiri & { dogum_yili: number | null })[]>`
-    select pr.id, pr.ad, pr.soyad, u.email as eposta, pr.universite, pr.bolum_id, pr.sinif, pr.rol, pr.olusturulma, pr.dogum_yili,
+  const [o] = await db<(OgrenciSatiri & { dogum_yili: number | null; kimlikli: boolean; yabanci: boolean; kimlik_inceleme: boolean })[]>`
+    select pr.id, pr.ad, pr.soyad, u.email as eposta, pr.universite, pr.bolum_id, pr.sinif, pr.rol, pr.olusturulma, pr.dogum_yili, pr.tc_ozet is not null as kimlikli, pr.yabanci, pr.kimlik_inceleme,
       (select max(bitis) from uyelikler m where m.kullanici_id = pr.id) as uyelik_bitis,
       exists (select 1 from uyelikler m where m.kullanici_id = pr.id and m.baslangic <= now() and m.bitis > now()) as aktif,
       (select count(*)::int from sinavlar s where s.kullanici_id = pr.id) as sinav_sayisi

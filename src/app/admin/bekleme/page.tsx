@@ -53,7 +53,7 @@ export default async function BeklemeSayfasi() {
             {kayitlar.map((k) => (
               <tr key={k.eposta}>
                 <td className="py-1.5 pr-3">{k.eposta}</td><td className="pr-3">{k.universite}</td><td className="pr-3">{bolumAdi.get(k.bolum) ?? k.bolum}</td>
-                <td className="whitespace-nowrap tabular-nums text-slate-500">{new Date(k.olusturulma).toLocaleDateString("tr-TR")}</td>
+                <td className="whitespace-nowrap tabular-nums text-slate-500">{new Date(k.olusturulma).toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul" })}</td>
               </tr>
             ))}
           </tbody>

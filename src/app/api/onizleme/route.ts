@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { hizSiniri, istemciIp } from "@/lib/hizSiniri";
 import { ONIZLEME_CEREZI, onizlemeCerezi, onizlemeSifresi, sabitZamanliEsit } from "@/lib/onizleme";
 
 export const dynamic = "force-dynamic";
@@ -10,6 +11,7 @@ export async function POST(req: NextRequest) {
   if (!sifre) return NextResponse.redirect(hedef("/"), 303);
   const form = await req.formData().catch(() => null);
   const gelen = String(form?.get("sifre") ?? "").trim();
+  if (!(await hizSiniri("onizleme", istemciIp(req), 10, 900))) return NextResponse.redirect(hedef("/onizleme?hata=1"), 303);
   if (!sabitZamanliEsit(gelen, sifre)) {
     await new Promise((r) => setTimeout(r, 800)); // tahmin denemelerini yavaşlatır
     return NextResponse.redirect(hedef("/onizleme?hata=1"), 303);

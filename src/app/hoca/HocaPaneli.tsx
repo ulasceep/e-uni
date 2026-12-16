@@ -29,7 +29,8 @@ export default function HocaPaneli({ dersler, liste }: { dersler: { id: string; 
   async function olustur(e: React.FormEvent) {
     e.preventDefault();
     setHata(""); setMesaj("");
-    const bas = new Date(f.tarih);
+    // Saat Türkiye saatiyle girilir (hoca yurt dışında olsa da), Türkiye'de yaz saati yok: +03:00
+    const bas = new Date(`${f.tarih}:00+03:00`);
     if (Number.isNaN(bas.getTime())) return setHata("Tarih ve saati seç.");
     setBekle(true);
     const h = await istek("POST", { ...f, baslangic: bas.toISOString(), sureDk: Number(f.sureDk), kapasite: Number(f.kapasite) });
@@ -74,7 +75,7 @@ export default function HocaPaneli({ dersler, liste }: { dersler: { id: string; 
           <textarea maxLength={1000} rows={3} value={f.aciklama} onChange={alan("aciklama")} placeholder="Hangi konular işlenecek, öğrenci derse ne hazırlayıp gelmeli?" className="giris-alani mt-1" />
         </label>
         <div className="grid gap-4 sm:grid-cols-3">
-          <label className="block text-sm font-bold">Tarih ve saat
+          <label className="block text-sm font-bold">Tarih ve saat <span className="font-normal text-slate-500">(TR saati)</span>
             <input type="datetime-local" required value={f.tarih} onChange={alan("tarih")} className="giris-alani mt-1" />
           </label>
           <label className="block text-sm font-bold">Süre

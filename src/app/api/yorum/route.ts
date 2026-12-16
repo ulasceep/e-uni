@@ -24,8 +24,9 @@ export async function POST(req: Request) {
   if (!s.success) return NextResponse.json({ hata: s.error.issues[0]?.message ?? "Geçersiz istek." }, { status: 400 });
 
   const db = sql();
-  const [p] = await db<{ kimlik_inceleme: boolean }[]>`select kimlik_inceleme from profiller where id = ${o.kullaniciId}`;
-  if (p?.kimlik_inceleme) return NextResponse.json({ hata: "Kimlik doğrulaman tamamlanınca yorum bırakabilirsin." }, { status: 403 });
+  // Yorumlar "Doğrulanmış öğrenci" rozetiyle yayınlanır: T.C. kimliği (NVİ) doğrulanmamış hesap yorum bırakamaz
+  const [p] = await db<{ kimlik_inceleme: boolean; tc_ozet: string | null }[]>`select kimlik_inceleme, tc_ozet from profiller where id = ${o.kullaniciId}`;
+  if (!p || p.kimlik_inceleme || !p.tc_ozet) return NextResponse.json({ hata: "Yorum bırakmak için kimliğinin doğrulanmış olması gerekiyor (ilk paket alımında yapılır)." }, { status: 403 });
   if ((await bitenSinavSayisi(o.kullaniciId)) < YORUM_ICIN_SINAV) {
     return NextResponse.json({ hata: "Yorum bırakmak için önce en az bir sınav çözmelisin." }, { status: 403 });
   }

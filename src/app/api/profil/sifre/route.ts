@@ -3,7 +3,7 @@ import { z } from "zod";
 import { supabaseSunucu } from "@/lib/supabase/sunucu";
 import { COK_DENEME, hizSinirlari, istemciIp } from "@/lib/hizSiniri";
 import { oturumGetir } from "@/lib/uyelik";
-import { belirtectenOturum, digerOturumlariKapat } from "@/lib/oturumlar";
+import { belirtectenOturum, digerOturumlariKapat, oturumOnayla } from "@/lib/oturumlar";
 
 const Istek = z.object({ eski: z.string().min(1).max(72), yeni: z.string().min(8).max(72) });
 
@@ -23,7 +23,11 @@ export async function POST(req: Request) {
   const { error } = await supabase.auth.updateUser({ password: s.data.yeni });
   if (error) return NextResponse.json({ hata: error.code === "weak_password" ? "Şifre çok zayıf." : "Şifre güncellenemedi." }, { status: 400 });
   // Güvenlik: şifre değişince bu cihaz dışındaki tüm oturumlar kapanır
+  // Şifre doğrulaması yeni bir oturum açtı (çerez ona geçti): onu bu cihaz olarak onayla, eskileri kapat
   const sid = belirtectenOturum(giris.session?.access_token);
-  if (sid) await digerOturumlariKapat(o.kullaniciId, sid).catch((e) => console.error("oturum kapatma:", e));
+  if (sid) {
+    await oturumOnayla(o.kullaniciId, sid, req.headers.get("user-agent"));
+    await digerOturumlariKapat(o.kullaniciId, sid).catch((e) => console.error("oturum kapatma:", e));
+  }
   return NextResponse.json({ tamam: true });
 }

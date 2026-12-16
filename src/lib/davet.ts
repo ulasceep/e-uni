@@ -43,7 +43,7 @@ export async function davetIndirimi(kullaniciId: string, paket: { tur: string; f
   const [r] = await sql()<{ uygun: boolean }[]>`
     select p.davet_eden is not null and not exists (
       select 1 from odemeler o left join paketler k on k.id = o.plan
-      where o.kullanici_id = p.id and o.durum = 'basarili' and coalesce(k.tur, 'bolum') = 'bolum') as uygun
+      where o.kullanici_id = p.id and o.durum = 'basarili' and o.canli_ders_id is null and coalesce(k.tur, 'bolum') = 'bolum') as uygun
     from profiller p where p.id = ${kullaniciId}`;
   if (!r?.uygun) return 0;
   return Math.max(0, Math.min(Math.round((paket.fiyatKurus * DAVET_ORAN) / 100), paket.fiyatKurus - EN_AZ_KURUS));

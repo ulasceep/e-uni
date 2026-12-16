@@ -13,7 +13,7 @@ export default async function IsteklerSayfasi() {
     id: i.id, tur: i.tur, dersAdi: i.dersAdi, hafta: i.hafta, durum: i.durum, destek: i.destek, universiteler: i.universiteler,
     bolumAdi: bolumAdi.get(i.bolumId) ?? i.bolumId,
     dersHref: i.dersId ? (i.tur === "video" && i.hafta ? `/dersler/${i.bolumId}/${i.dersId}/hafta/${i.hafta}` : `/dersler/${i.bolumId}/${i.dersId}`) : `/dersler/${i.bolumId}`,
-    tarih: new Date(i.olusturulma).toLocaleDateString("tr-TR", { day: "numeric", month: "long" }),
+    tarih: new Date(i.olusturulma).toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "long" }),
   }));
   return (
     <div className="space-y-6">

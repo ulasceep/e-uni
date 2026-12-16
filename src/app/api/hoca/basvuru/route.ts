@@ -30,6 +30,6 @@ export async function POST(req: Request) {
   }
   if (!(await bolumGetir(s.data.bolumId))) return NextResponse.json({ hata: "Bölüm bulunamadı." }, { status: 400 });
   if (!(await hizSiniri("hoca-basvuru", oturum.kullaniciId, 5, 3600))) return NextResponse.json({ hata: COK_DENEME }, { status: 429 });
-  if (!(await hocaBasvur(oturum.kullaniciId, s.data))) return NextResponse.json({ hata: "Başvurun zaten onaylanmış." }, { status: 409 });
+  if (!(await hocaBasvur(oturum.kullaniciId, s.data))) return NextResponse.json({ hata: "Başvurun zaten onaylanmış ya da hoca hesabın durdurulmuş. Bilgi için bize yaz." }, { status: 409 });
   return NextResponse.json({ tamam: true });
 }

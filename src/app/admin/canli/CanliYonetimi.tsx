@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
+import { tlOku } from "@/lib/tlOku";
 
 type Hoca = {
   id: string; ad: string; eposta: string; kurum: string; kurumEposta: string; bolum: string; yokProfil: string; ozgecmis: string;
@@ -24,7 +25,7 @@ export default function CanliYonetimi({ fiyatTl, payOrani, hocalar }: { fiyatTl:
 
   async function fiyatKaydet(e: React.FormEvent) {
     e.preventDefault();
-    const tl = Number(fiyat.replace(",", "."));
+    const tl = tlOku(fiyat);
     const h = await istek({ islem: "fiyat", tl });
     setMesaj(h ? { tur: "hata", metin: h } : { tur: "basari", metin: "Fiyat kaydedildi. Yeni kayıtlar bu fiyattan alınır." });
     if (!h) router.refresh();
@@ -37,7 +38,7 @@ export default function CanliYonetimi({ fiyatTl, payOrani, hocalar }: { fiyatTl:
     router.refresh();
   }
 
-  const tl = Number(fiyat.replace(",", "."));
+  const tl = tlOku(fiyat);
   return (
     <>
       <section className="kart">

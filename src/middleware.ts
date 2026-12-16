@@ -102,7 +102,8 @@ export async function middleware(req: NextRequest) {
   // Açılış öncesi mod: SITE_SIFRESI tanımlıysa ziyaretçiler "Çok yakında" sayfasını görür (şifre penceresi çıkmaz).
   // Ekip /onizleme adresinde şifreyi bir kez girer; tarayıcıya 30 günlük önizleme çerezi yazılır ve site tamamen açılır.
   const siteSifresi = onizlemeSifresi();
-  const kapiDisi = ["/api/odeme/bildirim", "/api/onizleme"].includes(req.nextUrl.pathname);
+  // KVKK aydınlatma metni, "Çok yakında" sayfasındaki bekleme listesi formu için önizlemede de açık kalır
+  const kapiDisi = ["/api/odeme/bildirim", "/api/onizleme", "/kvkk"].includes(req.nextUrl.pathname);
   if (siteSifresi && !kapiDisi && !herZamanAcikMi(req.nextUrl.pathname)) {
     const beklenenCerez = await onizlemeCerezi(siteSifresi);
     const cerezVar = req.cookies.get(ONIZLEME_CEREZI)?.value === beklenenCerez;
@@ -120,6 +121,12 @@ export async function middleware(req: NextRequest) {
       if (req.nextUrl.pathname.startsWith("/api/")) return NextResponse.json({ hata: "Çok yakında açılıyoruz." }, { status: 503 });
       return yakindaSayfasi(req);
     }
+  }
+
+  // Site açıkken eski önizleme / "çok yakında" bağlantıları ana sayfaya gider
+  if (!siteSifresi && ["/onizleme", "/yakinda"].includes(req.nextUrl.pathname)) {
+    const ana = req.nextUrl.clone(); ana.pathname = "/"; ana.search = "";
+    return NextResponse.redirect(ana);
   }
 
   let yanit = NextResponse.next({ request: req });

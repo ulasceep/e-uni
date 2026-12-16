@@ -61,10 +61,10 @@ export async function bildirimleriHesapla(oturum: Oturum): Promise<Bildirim[]> {
       baslik: `${bekleyen.n} bekleyen ders/video isteği`, aciklama: "Öğrencilerin istediği içerikleri gör.", href: "/admin/istekler",
     });
   }
-  // Kaydolunan canlı dersler: 24 saat kala hatırlatma, iptal edilirse haber
+  // Kaydolunan canlı dersler: 24 saat kala hatırlatma; iptal edilirse ders saati geçene kadar haber
   for (const d of await katildigimDersler(oturum.kullaniciId).catch(() => [])) {
     const kalanDk = (new Date(d.baslangic).getTime() - Date.now()) / 60_000;
-    if (kalanDk > 24 * 60 || kalanDk + d.sureDk < 0) continue;
+    if (kalanDk + d.sureDk < 0 || (d.durum !== "iptal" && kalanDk > 24 * 60)) continue;
     liste.push(d.durum === "iptal"
       ? { id: `canli-iptal-${d.id}`, tur: "canli", aciliyet: "orta", baslik: `Canlı ders iptal edildi: ${d.baslik}`, aciklama: "Ödediğin ücret iade edilecek.", href: `/canli/${d.id}` }
       : {
