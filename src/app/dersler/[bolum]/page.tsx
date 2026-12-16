@@ -46,7 +46,6 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   const yazilanIstekler = istekler.filter((i) => i.tur === "ders" && !i.dersId);
 
   // İçeriği hazır dersler: uzun dönem listesinde aranmasın diye en üstte kısayol olarak gösterilir
-  const hazirDersler = dersler.filter((d) => hazir.has(d.id));
 
   const gruplar = new Map<string, typeof dersler>();
   for (const d of dersler) {
@@ -100,21 +99,6 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
           </p>
           <div className="mt-5 max-w-2xl"><DersIstekFormu /></div>
         </div>
-      )}
-
-      {hazirDersler.length > 0 && (
-        <section className="mt-6" aria-labelledby="hazir-baslik">
-          <h2 id="hazir-baslik" className="text-sm font-bold text-slate-600">Çalışmaya hazır dersler</h2>
-          <ul className="mt-2 flex gap-2 overflow-x-auto pb-1">
-            {hazirDersler.map((d) => (
-              <li key={d.id} className="shrink-0">
-                <Link href={`/dersler/${bolum.id}/${d.id}`} className="flex items-center gap-2 rounded-2xl bg-dugme px-4 py-2.5 font-bold text-white shadow-kabarik transition hover:bg-dugme-koyu">
-                  {d.ad} <span aria-hidden>→</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
       )}
 
       {[...gruplar.entries()].map(([grup, liste]) => (
