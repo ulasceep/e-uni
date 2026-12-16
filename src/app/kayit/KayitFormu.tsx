@@ -14,9 +14,11 @@ import { enFazlaSinif } from "@/lib/sinif";
 type BolumSecenegi = { id: string; ad: string; duzey: "lisans" | "onlisans"; hazir: boolean };
 const GRUP_AD = { turkiye: "", kktc: "KKTC", yurtdisi: "Yurt dışı" } as const;
 
-export default function KayitFormu({ bolumler, universiteler }: {
-  bolumler: BolumSecenegi[]; universiteler: { ad: string; grup: "turkiye" | "kktc" | "yurtdisi" }[];
+/** tur "hoca": akademisyen hesabı (sınıf sorulmaz, kayıttan sonra hoca başvurusuna gider) */
+export default function KayitFormu({ bolumler, universiteler, tur = "ogrenci" }: {
+  bolumler: BolumSecenegi[]; universiteler: { ad: string; grup: "turkiye" | "kktc" | "yurtdisi" }[]; tur?: "ogrenci" | "hoca";
 }) {
+  const hoca = tur === "hoca";
   const [f, setF] = useState({ ad: "", soyad: "", eposta: "", sifre: "", sifre2: "", universite: "", bolumId: "", sinif: "", kvkk: false, epostaIzni: false });
   const [hata, setHata] = useState("");
   const [bekle, setBekle] = useState(false);
@@ -63,7 +65,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
       body: JSON.stringify({
         ad: f.ad, soyad: f.soyad, eposta: f.eposta, sifre: f.sifre,
         kaynak: kaynakAl() ?? undefined, epostaIzni: f.epostaIzni,
-        universite: f.universite.trim(), universiteOzel: uniOzel, sinif: Number(f.sinif), kvkk: f.kvkk,
+        universite: f.universite.trim(), universiteOzel: uniOzel, sinif: hoca ? 1 : Number(f.sinif), kvkk: f.kvkk,
         bolumId: bolumOzel ? `diger-${bolumOzel.duzey}` : f.bolumId, bolumOzelAd: bolumOzel?.ad.trim(),
         ...(kod ? { kod } : {}),
       }),
@@ -74,7 +76,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
 
   function sonuc(j: { durum?: string; eposta?: string; bekleme?: number }) {
     if (j.durum === "kod") setKodAdimi({ maskeli: j.eposta ?? f.eposta, bekleme: j.bekleme ?? 60 });
-    else if (j.durum === "giris") window.location.assign("/uyelik");
+    else if (j.durum === "giris") window.location.assign(hoca ? "/hoca" : "/uyelik");
     else setEpostaGonderildi(true);
   }
 
@@ -118,7 +120,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
         <input autoComplete="family-name" required value={f.soyad} onChange={d("soyad")} className="giris-alani mt-1" />
       </label>
 
-      <p className="mt-2 text-xs font-bold text-mavi-600 sm:col-span-2">Okul bilgileri</p>
+      <p className="mt-2 text-xs font-bold text-mavi-600 sm:col-span-2">{hoca ? "Kurum bilgileri" : "Okul bilgileri"}</p>
       <div className="sm:col-span-2">
         {uniOzel ? (
           <label className="block text-sm font-bold">Üniversite <span className="font-normal text-slate-500">(tam adıyla yaz)</span>
@@ -126,7 +128,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
           </label>
         ) : (
           <AramaliSecim
-            etiket="Üniversite"
+            etiket={hoca ? "Görev yaptığın üniversite" : "Üniversite"}
             zorunlu
             deger={f.universite}
             degistir={(v) => setF({ ...f, universite: v })}
@@ -157,7 +159,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
           </div>
         ) : (
         <AramaliSecim
-          etiket="Bölüm / program"
+          etiket={hoca ? "Ders vereceğin bölüm" : "Bölüm / program"}
           zorunlu
           deger={f.bolumId}
           degistir={(v) => setF({ ...f, bolumId: v, sinif: "" })}
@@ -171,10 +173,13 @@ export default function KayitFormu({ bolumler, universiteler }: {
         {bolumOzel && (
           <button type="button" onClick={() => { setBolumOzel(null); setF({ ...f, bolumId: "", sinif: "" }); }} className="mt-1.5 text-xs font-bold text-mavi-600 hover:underline">← Listeden seç</button>
         )}
-        {seciliBolum && !seciliBolum.hazir && (
+        {!hoca && seciliBolum && !seciliBolum.hazir && (
           <p className="mt-2 rounded-2xl bg-mavi-50 px-4 py-2.5 text-xs text-mavi-700">ℹ Bu bölümün ders içerikleri hazırlanıyor. Kayıt olabilirsin; içerikler eklendikçe hesabında görünecek.</p>
         )}
       </div>
+      {hoca ? (
+        <p className="rounded-2xl bg-mavi-50 px-4 py-2.5 text-xs text-mavi-700 sm:col-span-2">Hesabın açılınca seni hoca başvuru formuna götüreceğiz. Unvanını ve YÖK Akademik profilini orada gireceksin; ekibimiz onaylayınca canlı ders açabilirsin.</p>
+      ) : (<>
       <label className="block text-sm font-bold">Sınıf
         <select required value={f.sinif} onChange={d("sinif")} className="giris-alani mt-1">
           <option value="">Seç…</option>
@@ -183,6 +188,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
       </label>
       <div />
       <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2"><Ikon ad="uyari" boyut={14} className="mr-1 align-[-2px]" />Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Kampüs&apos;te kendi üniversitenin öğrencileriyle buluşursun; dersler bu bölümün listesinden seçilir.</p>
+      </>)}
 
       <p className="mt-2 text-xs font-bold text-mavi-600 sm:col-span-2">Hesap bilgileri</p>
       <label className="block text-sm font-bold sm:col-span-2">E-posta
@@ -206,7 +212,7 @@ export default function KayitFormu({ bolumler, universiteler }: {
       </label>
 
       {hata && <div className="sm:col-span-2"><Uyari tur="hata">{hata}</Uyari></div>}
-      <button disabled={bekle} className="btn-ana sm:col-span-2">{bekle ? "Kaydediliyor…" : "Üye ol"}</button>
+      <button disabled={bekle} className="btn-ana sm:col-span-2">{bekle ? "Kaydediliyor…" : hoca ? "Hesabı aç ve başvuruya geç" : "Üye ol"}</button>
       <p className="text-center text-sm text-slate-600 sm:col-span-2">Zaten hesabın var mı? <Link href="/giris" className="font-bold text-mavi-600 hover:underline">Giriş yap</Link></p>
     </form>
   );

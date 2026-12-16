@@ -73,7 +73,7 @@ export default async function HocaSayfasi() {
             )}
             <HocaBasvuruFormu unvanlar={UNVANLAR} bolumler={(await tumBolumler()).map((b) => ({ id: b.id, ad: b.ad })).sort((a, b) => a.ad.localeCompare(b.ad, "tr"))}
               ilk={hoca ? { unvan: hoca.unvan, kurum: hoca.kurum, bolumId: hoca.bolumId, kurumEposta: hoca.kurumEposta, yokProfil: hoca.yokProfil, ozgecmis: hoca.ozgecmis }
-                : { unvan: "", kurum: "", bolumId: oturum.profil.bolumId, kurumEposta: "", yokProfil: "", ozgecmis: "" }} />
+                : { unvan: "", kurum: oturum.profil.universite, bolumId: oturum.profil.bolumId, kurumEposta: "", yokProfil: "", ozgecmis: "" }} />
           </>
         )}
       </div>

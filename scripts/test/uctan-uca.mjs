@@ -51,6 +51,10 @@ await test("Giriş yapmadan panel açılmaz, girişe yönlendirir", async () => 
   dogru([302, 303, 307, 308].includes(r.status()), `durum ${r.status()}`);
   dogru((r.headers().location ?? "").includes("/giris"), `yönlendirme: ${r.headers().location}`);
 });
+await test("Üye ol sayfası öğrenci ve akademisyen seçeneği sunar", async () => {
+  const metin = await (await anonim.get("/kayit")).text();
+  dogru(metin.includes("Öğrenciyim") && metin.includes("Akademisyenim"), "seçenekler yok");
+});
 await test("Kayıt: e-postaya kod gider, yanlış kod reddedilir, doğru kodla hesap açılır", async () => {
   let r = await ctx.post("/api/kayit", { data: kayitVerisi });
   esit((await r.json()).durum, "kod", "ilk adım");
