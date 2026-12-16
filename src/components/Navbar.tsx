@@ -22,7 +22,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
   const [acik, setAcik] = useState(false);
   const yol = usePathname();
   // Bir başlığın altında toplanan sayfalar da o başlığı etkin gösterir
-  const GRUPLAR: Record<string, string[]> = { "/panel": ["/takvim"], "/dersler": ["/notlar", "/testler"], "/asistan": ["/yanlislar"] };
+  const GRUPLAR: Record<string, string[]> = { "/panel": ["/takvim"], "/dersler": ["/notlar", "/testler", "/canli", "/hoca"], "/asistan": ["/yanlislar"] };
   const eslesir = (href: string) => yol === href || yol.startsWith(href + "/");
   const aktif = (href: string) => eslesir(href) || (GRUPLAR[href] ?? []).some(eslesir);
 

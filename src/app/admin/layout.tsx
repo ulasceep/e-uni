@@ -10,7 +10,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
       <div className="flex flex-wrap items-end justify-between gap-3">
         <h1 className="baslik text-4xl">Yönetim</h1>
       </div>
-      <div className="mt-6 grid gap-6 lg:grid-cols-[210px_minmax(0,1fr)] lg:items-start lg:gap-8">
+      <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[210px_minmax(0,1fr)] lg:items-start lg:gap-8">
         <aside><AdminSekmeler /></aside>
         <div className="min-w-0">{children}</div>
       </div>

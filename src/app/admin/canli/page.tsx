@@ -1,0 +1,96 @@
+import type { Metadata } from "next";
+import { tumBolumler, tumDersler } from "@/lib/depo";
+import { tlYaz } from "@/lib/uyelik";
+import { HOCA_PAY_ORANI, canliFiyatKurus, hocaHakedisleri, iadeBekleyenler, tarihSaat, tumHocalar, yonetimCanliDersler } from "@/lib/canliDers";
+import CanliYonetimi from "./CanliYonetimi";
+
+export const metadata: Metadata = { title: "Canlı dersler · Yönetim · e-üni", robots: { index: false } };
+export const dynamic = "force-dynamic";
+
+const ayAdi = (ay: string) => new Date(`${ay}-15T12:00:00Z`).toLocaleDateString("tr-TR", { month: "long", year: "numeric" });
+
+export default async function CanliYonetimSayfasi() {
+  const hocalar = await tumHocalar().catch(() => null);
+  if (!hocalar) return <p className="kart text-sm text-pembe-koyu">Tablo bulunamadı. Supabase SQL Editor&apos;da <b>22-guncelleme-canli-ders.sql</b> dosyasını çalıştırın.</p>;
+  const [fiyat, dersler, hakedis, iadeler, bolumler, katalog] = await Promise.all([
+    canliFiyatKurus(), yonetimCanliDersler(), hocaHakedisleri(), iadeBekleyenler(), tumBolumler(), tumDersler(),
+  ]);
+  const bolumAdi = new Map(bolumler.map((b) => [b.id, b.ad]));
+  const dersAdi = new Map(katalog.map((d) => [d.id, d.ad]));
+  const simdi = Date.now();
+
+  return (
+    <div className="space-y-6">
+      <CanliYonetimi
+        fiyatTl={fiyat / 100}
+        payOrani={HOCA_PAY_ORANI}
+        hocalar={hocalar.map((h) => ({
+          id: h.kullaniciId, ad: `${h.unvan} ${h.ad} ${h.soyad}`.trim(), eposta: h.eposta, kurum: h.kurum, kurumEposta: h.kurumEposta,
+          bolum: bolumAdi.get(h.bolumId) ?? h.bolumId, yokProfil: h.yokProfil, ozgecmis: h.ozgecmis, durum: h.durum, not: h.yonetimNotu ?? "",
+          tarih: new Date(h.basvuru).toLocaleDateString("tr-TR", { day: "numeric", month: "long" }),
+        }))}
+      />
+
+      <section className="kart overflow-x-auto">
+        <h2 className="text-lg font-bold">Hoca hakedişleri</h2>
+        <p className="mt-1 text-sm text-slate-600">Ders tarihine göre ay ay; iptal edilen dersler hariç. Ödemeyi hocaya elle yaparsın.</p>
+        {hakedis.length ? (
+          <table className="mt-4 w-full min-w-[560px] text-left text-sm">
+            <thead className="text-slate-500"><tr><th className="py-2 font-medium">Ay</th><th className="font-medium">Hoca</th><th className="text-right font-medium">Ders</th><th className="text-right font-medium">Katılım</th><th className="text-right font-medium">Gelir</th><th className="text-right font-medium">Hocaya</th></tr></thead>
+            <tbody>
+              {hakedis.map((h) => (
+                <tr key={h.ay + h.hocaId} className="border-t border-mavi-100">
+                  <td className="py-2">{ayAdi(h.ay)}</td><td>{h.hocaAdi}</td>
+                  <td className="text-right tabular-nums">{h.ders}</td><td className="text-right tabular-nums">{h.katilim}</td>
+                  <td className="text-right tabular-nums">{tlYaz(h.gelirKurus)}</td><td className="text-right font-semibold tabular-nums">{tlYaz(h.payKurus)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        ) : <p className="mt-3 text-sm text-slate-500">Henüz ücretli katılım yok.</p>}
+      </section>
+
+      {iadeler.length > 0 && (
+        <section className="kart overflow-x-auto">
+          <h2 className="text-lg font-bold">İade bekleyenler</h2>
+          <p className="mt-1 text-sm text-slate-600">İptal edilen derslere ödeme yapan öğrenciler. İadeyi PayTR panelinden sipariş numarasıyla yap.</p>
+          <table className="mt-4 w-full min-w-[560px] text-left text-sm">
+            <thead className="text-slate-500"><tr><th className="py-2 font-medium">Öğrenci</th><th className="font-medium">Ders</th><th className="font-medium">Sipariş no</th><th className="text-right font-medium">Tutar</th></tr></thead>
+            <tbody>
+              {iadeler.map((i, n) => (
+                <tr key={n} className="border-t border-mavi-100">
+                  <td className="py-2">{i.ogrenci}<span className="block text-xs text-slate-500">{i.eposta}</span></td><td>{i.ders}</td>
+                  <td className="font-mono text-xs">{i.siparisNo ?? "—"}</td><td className="text-right tabular-nums">{tlYaz(i.tutarKurus)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
+
+      <section className="kart overflow-x-auto">
+        <h2 className="text-lg font-bold">Dersler</h2>
+        {dersler.length ? (
+          <table className="mt-4 w-full min-w-[720px] text-left text-sm">
+            <thead className="text-slate-500"><tr><th className="py-2 font-medium">Tarih</th><th className="font-medium">Ders</th><th className="font-medium">Hoca</th><th className="font-medium">Durum</th><th className="text-right font-medium">Katılım</th><th className="text-right font-medium">Gelir</th></tr></thead>
+            <tbody>
+              {dersler.map((d) => {
+                const bitti = new Date(d.baslangic).getTime() + d.sureDk * 60_000 < simdi;
+                return (
+                  <tr key={d.id} className="border-t border-mavi-100 align-top">
+                    <td className="py-2">{tarihSaat(d.baslangic)}</td>
+                    <td><a href={`/canli/${d.id}`} className="font-semibold hover:underline">{d.baslik}</a><span className="block text-xs text-slate-500">{dersAdi.get(d.dersId)} · {bolumAdi.get(d.bolumId)}</span></td>
+                    <td>{d.hocaAdi}</td>
+                    <td>{d.durum === "iptal" ? "İptal" : bitti ? "Bitti" : "Yayında"}</td>
+                    <td className="text-right tabular-nums">{d.katilimci} / {d.kapasite}</td>
+                    <td className="text-right tabular-nums">{tlYaz(d.gelirKurus)}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        ) : <p className="mt-3 text-sm text-slate-500">Henüz canlı ders açılmadı.</p>}
+      </section>
+    </div>
+  );
+}

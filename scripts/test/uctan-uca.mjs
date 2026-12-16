@@ -175,6 +175,65 @@ await test("Yönetici ödemeleri Excel'e indirir, öğrenci indiremez", async ()
   dogru(metin.includes(siparis2) && metin.includes("\"DAVET\""), "davet ödemesi listede yok");
 });
 
+console.log("\nCanlı dersler");
+const eposta3 = `test${no}h@ornek.com`;
+const kayit3 = { ...kayitVerisi, ad: "Hoca", soyad: "Deneme", eposta: eposta3 };
+const ctx3 = await request.newContext({ baseURL: SITE, maxRedirects: 0 });
+const basvuru = { unvan: "Dr. Öğr. Üyesi", kurum: "Hitit Üniversitesi", bolumId: "hemsirelik", kurumEposta: "hoca@hitit.edu.tr", yokProfil: "https://akademik.yok.gov.tr/AkademikArama/deneme", ozgecmis: "Histoloji ve embriyoloji alanında 10 yıllık ders deneyimi." };
+const BAGLANTI = `https://meet.google.com/test-${no}`;
+const canliDers = { dersId: "hemsirelik-histoloji", baslik: "Vize öncesi histoloji tekrarı", aciklama: "", sureDk: 60, kapasite: 20, baglanti: BAGLANTI };
+let canliId, canliSiparis;
+await test("Akademisyen başvurur; onaydan önce ders açamaz", async () => {
+  await ctx3.post("/api/kayit", { data: kayit3 });
+  const e = await sonEposta(eposta3, "kod");
+  dogru(e, "hoca kayıt kodu gelmedi");
+  esit((await ctx3.post("/api/kayit", { data: { ...kayit3, kod: e.text.match(/\b\d{6}\b/)[0] } })).status(), 200, "hoca kaydı");
+  esit((await ctx3.post("/api/hoca/basvuru", { data: { ...basvuru, yokProfil: "https://ornek.com/profil" } })).status(), 400, "YÖK dışı bağlantı");
+  esit((await ctx3.post("/api/hoca/basvuru", { data: basvuru })).status(), 200, "başvuru");
+  const r = await ctx3.post("/api/hoca/ders", { data: { ...canliDers, baslangic: new Date(Date.now() + 2 * 3600e3).toISOString() } });
+  esit(r.status(), 403, "onaysız ders açma");
+});
+await test("Yönetici onaylar ve fiyatı belirler; hoca ders açar", async () => {
+  const [{ id: hocaId }] = await sql`select id from auth.users where email = ${eposta3}`;
+  esit((await ctx2.post("/api/admin/canli", { data: { islem: "fiyat", tl: 150 } })).status(), 401, "öğrenci fiyat belirleyemez");
+  esit((await ctx.post("/api/admin/canli", { data: { islem: "fiyat", tl: 150 } })).status(), 200, "fiyat");
+  esit((await ctx.post("/api/admin/canli", { data: { islem: "karar", kullaniciId: hocaId, durum: "onayli", not: null } })).status(), 200, "onay");
+  esit((await ctx3.post("/api/hoca/ders", { data: { ...canliDers, baslangic: new Date(Date.now() + 10 * 60e3).toISOString() } })).status(), 400, "çok yakın tarih");
+  const r = await ctx3.post("/api/hoca/ders", { data: { ...canliDers, baslangic: new Date(Date.now() + 2 * 3600e3).toISOString() } });
+  const j = await r.json();
+  esit(r.status(), 200, `ders açma (${j.hata ?? ""})`);
+  canliId = j.id;
+});
+await test("Paketli öğrenci 150 ₺ öder, kaydolur; hocaya %70 ayrılır", async () => {
+  dogru(canliId, "ders açılamadığı için atlandı");
+  const sayfa = await (await ctx2.get(`/canli/${canliId}`)).text();
+  dogru(sayfa.includes(canliDers.baslik) && !sayfa.includes(BAGLANTI), "kayıtsız öğrenci bağlantıyı görmemeli");
+  const r = await ctx2.post("/api/odeme/baslat", { data: { canli: canliId, telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true } });
+  const j = await r.json();
+  esit(r.status(), 200, `başlatma (${j.hata ?? ""})`);
+  canliSiparis = j.siparisNo;
+  const [o] = await sql`select tutar_kurus, canli_ders_id, plan from odemeler where merchant_oid = ${canliSiparis}`;
+  esit(o.tutar_kurus, 15000, "tutar");
+  esit(o.canli_ders_id, canliId, "ders bağı");
+  const hash = createHmac("sha256", PAYTR_KEY).update(canliSiparis + PAYTR_SALT + "success" + o.tutar_kurus).digest("base64");
+  esit(await (await paytrBildirimi(canliSiparis, o.tutar_kurus, hash)).text(), "OK", "bildirim");
+  const [k] = await sql`select tutar_kurus, hoca_pay_kurus from canli_katilimlar where odeme_oid = ${canliSiparis}`;
+  esit(k?.hoca_pay_kurus, 10500, "hoca payı");
+  const [{ n }] = await sql`select count(*)::int as n from uyelikler where odeme_oid = ${canliSiparis}`;
+  esit(n, 0, "canlı ders üyelik açmamalı");
+  const tekrar = await ctx2.post("/api/odeme/baslat", { data: { canli: canliId, telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true } });
+  esit(tekrar.status(), 400, "ikinci kayıt");
+  esit((await ctx3.post("/api/odeme/baslat", { data: { canli: canliId, telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true } })).status(), 400, "hoca kendi dersine");
+});
+await test("Bağlantı yalnızca dersten 30 dk önce açılır; iptalde iade listesine düşer", async () => {
+  dogru(canliSiparis, "ödeme yapılamadığı için atlandı");
+  dogru(!(await (await ctx2.get(`/canli/${canliId}`)).text()).includes(BAGLANTI), "2 saat kala bağlantı görünmemeli");
+  await sql`update canli_dersler set baslangic = now() + interval '10 minutes' where id = ${canliId}`;
+  dogru((await (await ctx2.get(`/canli/${canliId}`)).text()).includes(BAGLANTI), "10 dk kala bağlantı görünmeli");
+  esit((await ctx3.patch("/api/hoca/ders", { data: { id: canliId, iptal: true } })).status(), 200, "iptal");
+  dogru((await (await ctx.get("/admin/canli")).text()).includes(canliSiparis), "iade listesinde sipariş yok");
+});
+
 console.log("\nSınav ve yanlış defteri");
 // Katalogdaki ders kimliği ve soruların saklandığı ortak içerik kimliği
 const dersId = "hemsirelik-histoloji", icerikId = "ortak-histoloji";

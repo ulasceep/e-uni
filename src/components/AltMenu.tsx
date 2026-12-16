@@ -18,6 +18,7 @@ export const BUGUN_MENUSU: AltMenuOgesi[] = [
 export const DERS_MENUSU: AltMenuOgesi[] = [
   { href: "/dersler", ad: "Derslerim", ikon: "kitap" },
   { href: "/testler", ad: "Test çöz", ikon: "onay" },
+  { href: "/canli", ad: "Canlı dersler", ikon: "video" },
 ];
 
 /**

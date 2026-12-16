@@ -7,10 +7,10 @@ import { Uyari } from "@/components/FormKutusu";
 
 const AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
 
-/** kimlikGerekli: ilk satın alma; T.C. Kimlik (NVİ) doğrulaması burada yapılır (kayıtta istenmez) */
+/** kimlikGerekli: ilk satın alma; T.C. Kimlik (NVİ) doğrulaması burada yapılır (kayıtta istenmez). canli: paket yerine canlı ders kaydı */
 const tl = (kurus: number) => (kurus / 100).toLocaleString("tr-TR", { maximumFractionDigits: 2 }) + " ₺";
 
-export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad, fiyatKurus, davetKurus = 0 }: { plan: string; hazir: boolean; kimlikGerekli: boolean; ad: string; soyad: string; fiyatKurus: number; davetKurus?: number }) {
+export default function OdemeFormu({ plan, canli, hazir, kimlikGerekli, ad, soyad, fiyatKurus, davetKurus = 0 }: { plan?: string; canli?: string; hazir: boolean; kimlikGerekli: boolean; ad: string; soyad: string; fiyatKurus: number; davetKurus?: number }) {
   const yil = new Date().getFullYear();
   const [k, setK] = useState({ tc: "", ad, soyad, dogumYili: "", dogumGun: "", dogumAy: "" });
   const [yabanci, setYabanci] = useState(false);
@@ -45,7 +45,7 @@ export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad, fiya
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
-        plan, telefon: telefon.replace(/[\s()-]/g, ""), adres, sozlesme, cayma, kod: indirim?.kod,
+        ...(canli ? { canli } : { plan }), telefon: telefon.replace(/[\s()-]/g, ""), adres, sozlesme, cayma, kod: indirim?.kod,
         ...(kimlikGerekli ? { kimlik: {
           tc: k.tc, ad: k.ad, soyad: k.soyad, dogumYili: Number(k.dogumYili), yabanci,
           ...(yabanci ? { dogumGun: Number(k.dogumGun), dogumAy: Number(k.dogumAy) } : {}),
@@ -138,9 +138,11 @@ export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad, fiya
       </label>
       <label className="flex items-start gap-3 text-sm">
         <input type="checkbox" checked={cayma} onChange={(e) => setCayma(e.target.checked)} className="mt-1 h-4 w-4 accent-mavi-500" />
-        <span>Üyeliğimin ödemeden hemen sonra açılmasını istiyorum. Dijital içerik hemen sunulduğu için <b>cayma hakkımın sona ereceğini</b> biliyor ve kabul ediyorum.</span>
+        {canli
+          ? <span>Ders belirtilen saatte başladığında <b>cayma hakkımın sona ereceğini</b> biliyorum. Ders başlamadan önce vazgeçersem ya da ders iptal edilirse ücretin iade edileceğini biliyorum.</span>
+          : <span>Üyeliğimin ödemeden hemen sonra açılmasını istiyorum. Dijital içerik hemen sunulduğu için <b>cayma hakkımın sona ereceğini</b> biliyor ve kabul ediyorum.</span>}
       </label>
-      <div className="border-t border-mavi-100 pt-4">
+      {!canli && <div className="border-t border-mavi-100 pt-4">
         <label htmlFor="indirim-kodu" className="block text-sm font-bold">İndirim kodu <span className="font-normal text-slate-500">(varsa)</span></label>
         <div className="mt-1 flex gap-2">
           <input id="indirim-kodu" value={kodGirdi} onChange={(e) => { setKodGirdi(e.target.value); if (indirim) setIndirim(null); }}
@@ -157,7 +159,7 @@ export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad, fiya
           </dl>
         )}
         {!indirim && davetKurus > 0 && <p className="mt-1 text-xs text-slate-500">Bir indirim kodu uygularsan davet indirimi yerine o geçerli olur.</p>}
-      </div>
+      </div>}
       {hata && <Uyari tur="hata">{hata}</Uyari>}
       <button disabled={bekle || !sozlesme || !cayma} className="btn-ana w-full">{bekle ? (kimlikGerekli ? "Kimlik doğrulanıyor…" : "Hazırlanıyor…") : "Güvenli ödemeye geç"}</button>
       <p className="text-center text-xs text-slate-500">Kart bilgilerin PayTR güvenli ödeme sayfasında girilir, bize ulaşmaz.</p>

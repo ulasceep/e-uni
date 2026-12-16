@@ -7,7 +7,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 type Bildirim = { id: string; tur: string; aciliyet: "yuksek" | "orta" | "bilgi"; baslik: string; aciklama: string; href: string };
 
-const IKON: Record<string, IkonAdi> = { sinav: "hedef", plan: "takvim", defter: "kalem", uyelik: "kumsaati", oneri: "ampul", kampus: "mesaj", duyuru: "duyuru", istek: "gelen" };
+const IKON: Record<string, IkonAdi> = { sinav: "hedef", plan: "takvim", defter: "kalem", uyelik: "kumsaati", oneri: "ampul", kampus: "mesaj", duyuru: "duyuru", istek: "gelen", canli: "video" };
 const RENK = { yuksek: "bg-pembe text-pembe-koyu", orta: "bg-limon text-limon-koyu", bilgi: "bg-mavi-100 text-mavi-700" } as const;
 
 /** Menüdeki zil: sınav geri sayımı, günün planı ve tekrar zamanı gelen yanlışlar */
