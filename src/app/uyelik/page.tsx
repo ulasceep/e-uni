@@ -42,7 +42,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
           )}
           {oturum?.uyelik.aktif && oturum.uyelik.bitis && (
             <p className="mx-auto mt-6 max-w-md rounded-2xl bg-nane px-4 py-2.5 text-sm text-nane-koyu">
-              Üyeliğin <b>{new Date(oturum.uyelik.bitis).toLocaleDateString("tr-TR")}</b> tarihine kadar aktif. Yeni alım mevcut sürenin sonuna eklenir.
+              Üyeliğin <b>{new Date(oturum.uyelik.bitis).toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul" })}</b> tarihine kadar aktif. Yeni alım mevcut sürenin sonuna eklenir.
             </p>
           )}
         </div>

@@ -52,7 +52,7 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
           </div>
           <p className="mt-1 text-xs text-slate-500">KDV dahil · indirimler formda uygulanır</p>
           {mevcutBitis && (
-            <p className="mt-3 rounded-2xl bg-nane px-3 py-2 text-xs text-nane-koyu">Mevcut {ekTur ? `${TUR_ADI[ekTur]} ` : ""}üyeliğin {new Date(mevcutBitis).toLocaleDateString("tr-TR")} tarihinde bitiyor; bu paket onun ardına eklenecek.</p>
+            <p className="mt-3 rounded-2xl bg-nane px-3 py-2 text-xs text-nane-koyu">Mevcut {ekTur ? `${TUR_ADI[ekTur]} ` : ""}üyeliğin {new Date(mevcutBitis).toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul" })} tarihinde bitiyor; bu paket onun ardına eklenecek.</p>
           )}
         </aside>
       </div>

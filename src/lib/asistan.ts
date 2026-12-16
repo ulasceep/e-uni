@@ -1,7 +1,8 @@
 import "server-only";
 import { cache } from "react";
 import { sql } from "./db";
-import { dersGetir, kullaniciSinavlari, mufredatGetir, sorulariGetir } from "./depo";
+import { dersGetir, haftaSoruSayilari, kullaniciSinavlari, mufredatGetir, sorulariGetir } from "./depo";
+import { aiHazirMi } from "./ai";
 import type { Soru, SoruTipi, Zorluk } from "./tipler";
 
 export type HaftaDurumu = "guclu" | "gelisiyor" | "zayif" | "veri-az" | "baslanmadi";
@@ -124,11 +125,16 @@ export const analizEt = cache(async function analizEt(kullaniciId: string): Prom
     dersler,
     oneriler: [],
   };
-  analiz.oneriler = onerileriUret(analiz);
+  // Test önerisi yalnızca sorusu hazır haftalar için (yapay zekâ kapalıyken boş haftaya test önerilmez)
+  const soruluHafta = new Set<string>();
+  if (!aiHazirMi()) {
+    for (const d of analiz.dersler) for (const [h, n] of await haftaSoruSayilari(d.dersId)) if (n > 0) soruluHafta.add(`${d.dersId}:${h}`);
+  }
+  analiz.oneriler = onerileriUret(analiz, aiHazirMi() ? null : soruluHafta);
   return analiz;
 });
 
-function onerileriUret(a: Analiz): Oneri[] {
+function onerileriUret(a: Analiz, soruluHafta: Set<string> | null): Oneri[] {
   const o: Oneri[] = [];
   const dersLink = (d: DersAnalizi) => `/dersler/${d.bolumId}/${d.dersId}`;
   const testLink = (d: DersAnalizi, haftalar: number[], zorluk?: Zorluk) =>
@@ -159,7 +165,7 @@ function onerileriUret(a: Analiz): Oneri[] {
           aciklama: `%${h.oran} ile iyi yoldasın. Orta ve zor sorularla %75'in üstüne çık.`,
           eylem: { etiket: "Orta seviye test", href: testLink(d, [h.hafta], "orta") },
         });
-      } else if (h.cozulen === 0 && h.goruntuleme > 0) {
+      } else if (h.cozulen === 0 && h.goruntuleme > 0 && (!soruluHafta || soruluHafta.has(`${d.dersId}:${h.hafta}`))) {
         o.push({
           tur: "test-et", oncelik: 55, baslik: `Konuya baktın, şimdi kendini dene: ${ad}`,
           aciklama: `Bu haftanın konusuna ${h.goruntuleme} kez baktın ama hiç soru çözmedin. Okuduklarını kısa bir testle kalıcı hale getir.`,

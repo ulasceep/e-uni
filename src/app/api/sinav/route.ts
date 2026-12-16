@@ -1,3 +1,4 @@
+import { hizSiniri } from "@/lib/hizSiniri";
 import { NextResponse } from "next/server";
 import Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
@@ -33,7 +34,8 @@ export async function POST(req: Request) {
     if (sonuc.data.haftalar.some((h) => h !== UCRETSIZ_HAFTA)) {
       return NextResponse.json({ hata: `Ücretsiz denemede yalnızca ${UCRETSIZ_HAFTA}. haftadan sınav oluşturabilirsin. Tüm haftalar için üyelik gerekiyor.` }, { status: 402 });
     }
-    if ((await sonSinavSayisi(oturum.kullaniciId, 24 * 60)) >= GUNLUK_UCRETSIZ_SINAV) {
+    // Sayaç atomik artar: aynı anda gönderilen isteklerle sınır aşılamaz
+    if ((await sonSinavSayisi(oturum.kullaniciId, 24 * 60)) >= GUNLUK_UCRETSIZ_SINAV || !(await hizSiniri("ucretsiz-sinav", oturum.kullaniciId, GUNLUK_UCRETSIZ_SINAV, 86400))) {
       return NextResponse.json({ hata: `Ücretsiz denemede günde ${GUNLUK_UCRETSIZ_SINAV} sınav oluşturabilirsin. Sınırsız sınav için üyelik al.` }, { status: 402 });
     }
   }

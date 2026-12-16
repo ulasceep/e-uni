@@ -7,7 +7,7 @@ import SoruMetni from "@/components/SoruMetni";
 export type KontrolSorusu = { id: string; metin: string; siklar: string[]; dogru: number; aciklama: string };
 
 /** Not sonunda 3 kısa soru: anında doğru/yanlış, bitince yanlışlar yanlış defterine yazılır */
-export default function SonKontrol({ sorular }: { sorular: KontrolSorusu[] }) {
+export default function SonKontrol({ dersId, sorular }: { dersId: string; sorular: KontrolSorusu[] }) {
   const [secimler, setSecimler] = useState<(number | null)[]>(() => sorular.map(() => null));
   const [durum, setDurum] = useState<"bekliyor" | "kaydedildi" | "hata">("bekliyor");
   const dogruSayisi = sorular.filter((q, i) => secimler[i] === q.dogru).length;
@@ -18,7 +18,7 @@ export default function SonKontrol({ sorular }: { sorular: KontrolSorusu[] }) {
     if (yeni.every((x) => x !== null)) {
       const r = await fetch("/api/yanlislar/kontrol", {
         method: "POST", headers: { "content-type": "application/json" },
-        body: JSON.stringify({ cevaplar: sorular.map((q, j) => ({ soruId: q.id, secim: yeni[j] })) }),
+        body: JSON.stringify({ dersId, cevaplar: sorular.map((q, j) => ({ soruId: q.id, secim: yeni[j] })) }),
       }).catch(() => null);
       setDurum(r?.ok ? "kaydedildi" : "hata");
     }

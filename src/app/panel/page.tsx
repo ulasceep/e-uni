@@ -187,7 +187,7 @@ export default async function PanelSayfasi() {
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="block truncate font-bold">{dersAdi.get(s.dersId)?.ad ?? s.dersId}</span>
-                      <span className="text-sm text-slate-500">{new Date(s.baslangic).toLocaleString("tr-TR", { dateStyle: "medium", timeStyle: "short" })} · {s.soruIdleri.length} soru · Hafta {s.haftalar.join(", ")}</span>
+                      <span className="text-sm text-slate-500">{new Date(s.baslangic).toLocaleString("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" })} · {s.soruIdleri.length} soru · Hafta {s.haftalar.join(", ")}</span>
                     </span>
                     {!bitti && <span className="etiket bg-limon text-limon-koyu">Devam ediyor</span>}
                   </Link>

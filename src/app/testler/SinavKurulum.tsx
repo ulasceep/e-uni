@@ -47,8 +47,10 @@ function SecimGrubu<T extends string | number>({ baslik, secenekler, secili, sec
   );
 }
 
-export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslangicZorluk, aiHazir, soruluHaftalar = null }: {
+export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslangicZorluk, aiHazir, soruluHaftalar = null, ucretsizHafta = null }: {
   dersId: string; haftalar: { hafta: number; baslik: string }[]; baslangicSecimi: number[]; baslangicZorluk: string; aiHazir: boolean;
+  /** Ücretsiz denemede açık tek hafta; diğer haftalar "Üyelikle açılır" görünür */
+  ucretsizHafta?: number | null;
   soruluHaftalar?: number[] | null; // null: her hafta seçilebilir
 }) {
   const secilebilir = (h: number) => !soruluHaftalar || soruluHaftalar.includes(h);
@@ -118,7 +120,7 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
                   <input type="checkbox" checked={aktif} disabled={!acik} onChange={() => haftaDegistir(h.hafta)} className="h-4 w-4 accent-mavi-500" />
                   <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-xl text-xs font-bold ${h.hafta <= 7 ? "bg-mavi-100 text-mavi-700" : "bg-seftali text-seftali-koyu"}`}>{h.hafta}</span>
                   <span className="min-w-0 flex-1 font-semibold">{h.baslik}</span>
-                  {!acik && <span className="etiket shrink-0 bg-mavi-50 text-slate-500">Sorular yakında</span>}
+                  {!acik && <span className="etiket shrink-0 bg-mavi-50 text-slate-500">{ucretsizHafta !== null && h.hafta !== ucretsizHafta ? "Üyelikle açılır" : "Sorular yakında"}</span>}
                 </label>
               );
             })}
@@ -147,7 +149,7 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
             ))}
           </dl>
           {!aiHazir && (
-            <p className="mt-4 rounded-2xl bg-limon px-3 py-2 text-xs text-limon-koyu">AI bağlı değil: sadece hazır soru havuzu kullanılır, klasik cevaplar puanlanmaz.</p>
+            <p className="mt-4 rounded-2xl bg-limon px-3 py-2 text-xs text-limon-koyu">{ucretsizHafta !== null ? "Ücretsiz denemede hazır sorular kullanılır; klasik cevapların puanlanması üyelikle açılır." : "Şu an hazır soru havuzu kullanılır; klasik cevaplar otomatik puanlanmaz."}</p>
           )}
           <button onClick={baslat} disabled={yukleniyor} className="btn-ana mt-5 w-full">
             {yukleniyor ? "Hazırlanıyor…" : "Sınavı başlat →"}

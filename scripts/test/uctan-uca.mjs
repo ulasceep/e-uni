@@ -265,8 +265,10 @@ await test("Sınav oluşturulur ve bitirilince yanlışlar deftere girer", async
 await test("Not sonu kontrol soruları deftere işlenir", async () => {
   const sorular = await sql`select id, dogru from sorular where ders_id = ${icerikId} and hafta = 2 and tip = 'coktan' order by id limit 3`;
   dogru(sorular.length === 3, "2. haftada soru yok");
-  const r = await ctx.post("/api/yanlislar/kontrol", { data: { cevaplar: sorular.map((q) => ({ soruId: q.id, secim: (q.dogru + 1) % 5 })) } });
+  const r = await ctx.post("/api/yanlislar/kontrol", { data: { dersId, cevaplar: sorular.map((q) => ({ soruId: q.id, secim: (q.dogru + 1) % 5 })) } });
   esit((await r.json()).yanlis, 3, "yanlış sayısı");
+  const [k] = await sql`select ders_id from yanlis_defteri where soru_id = ${sorular[0].id} and kullanici_id = (select id from auth.users where email = ${eposta})`;
+  esit(k?.ders_id, dersId, "defterdeki ders kimliği (katalog)");
 });
 
 console.log("\nHata takibi ve zamanlanmış görevler");

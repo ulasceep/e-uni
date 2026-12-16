@@ -214,9 +214,9 @@ body {
 @keyframes belir { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
 /* Sayfa ilk açılışında içeriğin yumuşakça gelmesi */
-.giris-animasyonu { animation: belir .6s cubic-bezier(.2,.7,.2,1) both; }
-.giris-animasyonu-2 { animation: belir .6s .12s cubic-bezier(.2,.7,.2,1) both; }
-.giris-animasyonu-3 { animation: belir .6s .24s cubic-bezier(.2,.7,.2,1) both; }
+.giris-animasyonu { animation: belir .6s cubic-bezier(.2,.7,.2,1) backwards; }
+.giris-animasyonu-2 { animation: belir .6s .12s cubic-bezier(.2,.7,.2,1) backwards; }
+.giris-animasyonu-3 { animation: belir .6s .24s cubic-bezier(.2,.7,.2,1) backwards; }
 
 /* Ekranın altında kalan ana sayfa bölümleri görünene kadar çizilmez (ilk açılış hızlanır) */
 .ertele-ciz > section { content-visibility: auto; contain-intrinsic-size: auto 720px; }

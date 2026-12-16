@@ -118,7 +118,7 @@ export async function sinavOlustur(istek: SinavIstegi): Promise<Sinav> {
     throw new SinavHatasi(
       aiHazirMi()
         ? "Soru üretilemedi. Lütfen biraz sonra tekrar deneyin."
-        : "Bu haftalar için soru havuzu boş ve AI bağlı değil. Yöneticinin ANTHROPIC_API_KEY tanımlaması gerekiyor.",
+        : "Seçtiğin haftaların soruları henüz hazır değil. Soruları hazır olan haftaları seçebilirsin.",
     );
   }
   if (secilen.size < istek.sayi) notlar.push(`Havuzda ${secilen.size} uygun soru bulundu (${istek.sayi} istendi).`);

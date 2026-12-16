@@ -48,7 +48,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
               : <><Ikon ad="hediye" boyut={16} className="mr-1 align-[-3px] text-nane-koyu" />Ücretsiz denemedesin: {UCRETSIZ_HAFTA}. haftadan günde 3 sınav oluşturabilirsin. Tüm haftalar ve sınırsız sınav için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>.</>}
           </p>
         )}
-        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi() && !ucretsiz} soruluHaftalar={soruluHaftalar} />
+        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi() && !ucretsiz} soruluHaftalar={soruluHaftalar} ucretsizHafta={ucretsiz ? UCRETSIZ_HAFTA : null} />
       </div>
     );
   }

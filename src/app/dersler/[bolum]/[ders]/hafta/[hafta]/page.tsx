@@ -7,8 +7,8 @@ import SayfaliNot, { type AraSoru } from "./SayfaliNot";
 import DersVideolari from "@/components/DersVideosu";
 import { bolumGetir, dersGetir, dersSorulari, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
-import { bolumErisimi, profilGerekli } from "@/lib/uyelik";
-import { dersHaftaErisimi } from "@/lib/dersErisimi";
+import { bolumErisimi, profilGerekli, erisimVarMi } from "@/lib/uyelik";
+import { dersHaftaErisimi, paketDersleriKilitli } from "@/lib/dersErisimi";
 import OkumaKaydi from "./OkumaKaydi";
 import SonKontrol, { type KontrolSorusu } from "./SonKontrol";
 import IstekDugmesi from "@/components/IstekDugmesi";
@@ -29,12 +29,16 @@ export default async function DersNotu({ params }: P) {
   const { bolum: bolumId, ders: dersId, hafta: haftaMetni } = await params;
   const no = Number(haftaMetni);
   const oturum = await profilGerekli(`/dersler/${bolumId}/${dersId}/hafta/${haftaMetni}`);
-  // Üyeliği olmayan (ya da dersi dönemlik paketinde olmayan) öğrenci yalnızca ücretsiz deneme haftasını okuyabilir
-  if (!(await dersHaftaErisimi(oturum, dersId, no))) redirect("/uyelik?gerekli=1");
   const [bolum, ders, mufredat, sayilar] = await Promise.all([bolumGetir(bolumId), dersGetir(dersId), mufredatGetir(dersId), haftaSoruSayilari(dersId)]);
   if (!bolum || !ders || ders.bolumId !== bolum.id || !bolumErisimi(oturum, bolum.id) || !mufredat) notFound();
   const hafta = mufredat.haftalar.find((h) => h.hafta === no);
   if (!hafta) notFound();
+  // Üyeliği olmayan (ya da dersi dönemlik paketinde olmayan) öğrenci yalnızca ücretsiz deneme haftasını okuyabilir.
+  // Paketi olan öğrenci satın alma sayfasına değil, ders seçimine (seçimi bitmişse ders sayfasına) döner.
+  if (!(await dersHaftaErisimi(oturum, dersId, no))) {
+    if (!erisimVarMi(oturum)) redirect("/uyelik?gerekli=1");
+    redirect((await paketDersleriKilitli(oturum)) ? `/dersler/${bolumId}/${dersId}` : "/dersler/sec");
+  }
   const onceki = mufredat.haftalar.find((h) => h.hafta === no - 1);
   const sonraki = mufredat.haftalar.find((h) => h.hafta === no + 1);
   const testVar = aiHazirMi() || (sayilar.get(no) ?? 0) > 0;
@@ -63,7 +67,7 @@ export default async function DersNotu({ params }: P) {
   // Okuma sonu: teste geçiş (sayfalı okumada yalnızca son sayfada görünür)
   const okumaSonu = (
             <>
-            {kontrolSorulari.length === 3 && <SonKontrol sorular={kontrolSorulari} />}
+            {kontrolSorulari.length === 3 && <SonKontrol dersId={ders.id} sorular={kontrolSorulari} />}
             <div className="mt-10 rounded-3xl bg-[#1b3558] p-6 text-white">
               <p className="text-lg font-bold">Konuyu bitirdin mi?</p>
               <p className="mt-1 text-sm text-white/85">{testVar ? "Öğrendiklerini bu haftanın sorularıyla hemen test et." : "Bu haftanın soruları çok yakında eklenecek."}</p>
