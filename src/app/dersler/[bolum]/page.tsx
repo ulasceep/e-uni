@@ -57,7 +57,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   return (
     <div className="kapsayici pb-12 pt-6 sm:pt-12">
       {adminMi(oturum) && <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }]} />}
-      {!admin && <AltMenu ogeler={DERS_MENUSU} aktif="/dersler" />}
+      <AltMenu ogeler={admin ? [] : DERS_MENUSU} aktif="/dersler">
       <p className="mt-3 text-sm font-semibold text-mavi-600">{bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <h1 className="baslik text-3xl sm:text-4xl">{bolum.ad}</h1>
@@ -169,6 +169,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
           )}
         </section>
       )}
+      </AltMenu>
     </div>
   );
 }

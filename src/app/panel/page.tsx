@@ -75,7 +75,7 @@ export default async function PanelSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={BUGUN_MENUSU} aktif="/panel" />
+      <AltMenu ogeler={BUGUN_MENUSU} aktif="/panel">
       <h1 className="baslik text-4xl">Bugün</h1>
       <p className="mt-1 text-slate-600">{new Date().toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Istanbul" })}{oturum.profil ? ` · ${oturum.profil.ad} · ${bolum?.ad ?? ""}` : ""}</p>
 
@@ -204,6 +204,7 @@ export default async function PanelSayfasi() {
           ornekAd={{ kisa: kisaAd(oturum.profil.ad, oturum.profil.soyad), ilk: oturum.profil.ad.trim().split(/\s+/)[0] }}
         />
       )}
+      </AltMenu>
     </div>
   );
 }

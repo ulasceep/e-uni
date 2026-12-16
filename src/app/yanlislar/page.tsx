@@ -92,7 +92,7 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={ASISTAN_MENUSU} aktif="/yanlislar" />
+      <AltMenu ogeler={ASISTAN_MENUSU} aktif="/yanlislar">
       <p className="text-sm font-bold text-mavi-600">Çalışma araçları</p>
       <h1 className="baslik text-4xl">Yanlış defteri</h1>
       <p className="mt-2 max-w-2xl text-slate-600">
@@ -181,6 +181,7 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
         </>
       )}
       {goster === "ogrenilen" && ogrenilen.length === 0 && <p className="mt-8 text-slate-600">Henüz öğrenilmiş soru yok. Tekrar sınavlarını çözdükçe burası dolacak.</p>}
+      </AltMenu>
     </div>
   );
 }

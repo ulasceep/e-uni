@@ -37,7 +37,7 @@ export default async function NotlarSayfasi({ searchParams }: { searchParams: Pr
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan/notlar" />
+      <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan/notlar">
       <p className="text-sm font-semibold text-seftali-koyu">e-üni Asistan</p>
       <h1 className="baslik mt-2 text-4xl">Notlarını sınava hazır hale getir</h1>
       <p className="mt-1 max-w-2xl text-slate-600">
@@ -113,6 +113,7 @@ export default async function NotlarSayfasi({ searchParams }: { searchParams: Pr
           </ul>
         )}
       </section>
+      </AltMenu>
     </div>
   );
 }

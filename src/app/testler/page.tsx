@@ -61,7 +61,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={DERS_MENUSU} aktif="/testler" />
+      <AltMenu ogeler={DERS_MENUSU} aktif="/testler">
       <p className="text-sm font-semibold text-seftali-koyu">Örnek vize ve final</p>
       <h1 className="baslik mt-2 text-4xl">Hangi dersten sınav olacaksın?</h1>
       <p className="mt-2 text-slate-600">Haftalık müfredatı hazır olan dersler aşağıda. Diğer dersler yakında eklenecek.</p>
@@ -95,6 +95,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
             </section>
           ))
       )}
+      </AltMenu>
     </div>
   );
 }

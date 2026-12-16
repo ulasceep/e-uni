@@ -39,7 +39,7 @@ export default async function TakvimSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={BUGUN_MENUSU} aktif="/takvim" />
+      <AltMenu ogeler={BUGUN_MENUSU} aktif="/takvim">
       <p className="text-sm font-bold text-mavi-600">Çalışma araçları</p>
       <div className="flex flex-wrap items-end justify-between gap-4">
         <h1 className="baslik text-4xl">Sınav takvimi ve çalışma planı</h1>
@@ -153,6 +153,7 @@ export default async function TakvimSayfasi() {
           <Link href="/yanlislar" className="mt-3 inline-block text-sm font-bold text-mavi-600 hover:underline">Yanlış defterine git →</Link>
         </div>
       </section>
+      </AltMenu>
     </div>
   );
 }

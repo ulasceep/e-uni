@@ -38,7 +38,7 @@ export default async function AsistanSayfasi() {
 
   return (
     <div className="kapsayici py-12">
-      <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan" />
+      <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan">
       <p className="text-sm font-semibold text-seftali-koyu">Kişisel asistan</p>
       <h1 className="baslik mt-2 text-4xl">Merhaba {oturum.profil.ad}, işte durumun</h1>
       <p className="mt-1 text-slate-600">Çözdüğün sorulara ve baktığın konulara göre güçlü ve zayıf yönlerini çıkardım.</p>
@@ -91,6 +91,7 @@ export default async function AsistanSayfasi() {
           <div className="mt-4 grid gap-5 md:grid-cols-2">{a.dersler.map((d) => <HaftaIzgarasi key={d.dersId} ders={d} />)}</div>
         </section>
       )}
+      </AltMenu>
     </div>
   );
 }
