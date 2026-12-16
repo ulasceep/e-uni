@@ -167,7 +167,7 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
       while (i < satirlar.length && /^\s*([-*]|\d+\.)\s+/.test(satirlar[i])) maddeler.push(satirlar[i++].replace(/^\s*([-*]|\d+\.)\s+/, ""));
       const Liste = sirali ? "ol" : "ul";
       ogeler.push(
-        <Liste key={k()} start={baslangic !== 1 ? baslangic : undefined} className={`my-4 space-y-1.5 pl-6 leading-relaxed text-slate-700 ${sirali ? "list-decimal" : "list-disc"} marker:text-mavi-400`}>
+        <Liste key={k()} start={baslangic !== 1 ? baslangic : undefined} className={`my-4 space-y-1.5 pl-6 leading-[1.8] text-slate-700 ${sirali ? "list-decimal" : "list-disc"} marker:text-mavi-400`}>
           {maddeler.map((m) => <li key={k()}>{satirIci(m)}</li>)}
         </Liste>,
       );
@@ -177,7 +177,7 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
     const p: string[] = [];
     while (i < satirlar.length && satirlar[i].trim() && !/^(#{1,4}\s|>|```|\s*([-*]|\d+\.)\s|\|)/.test(satirlar[i])) p.push(satirlar[i++].trim());
     if (!p.length) { p.push(s.trim()); i++; }
-    ogeler.push(<p key={k()} className="my-3 leading-relaxed text-slate-700">{satirIci(p.join(" "))}</p>);
+    ogeler.push(<p key={k()} className="my-3 leading-[1.8] text-slate-700">{satirIci(p.join(" "))}</p>);
   }
-  return <div className="text-[16px]">{ogeler}</div>;
+  return <div className="max-w-[68ch] text-[17px]">{ogeler}</div>;
 }

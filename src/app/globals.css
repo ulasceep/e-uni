@@ -44,23 +44,23 @@
   color-scheme: light;
 }
 :root[data-tema="koyu"] {
-  --mavi-50: 10 17 31;
-  --mavi-100: 26 41 66;
-  --mavi-200: 37 58 92;
+  --mavi-50: 22 28 39;
+  --mavi-100: 45 54 70;
+  --mavi-200: 58 70 90;
   --mavi-300: 56 90 136;
   --mavi-400: 84 152 233;
-  --mavi-500: 62 155 242;
-  --mavi-600: 96 172 246;
-  --mavi-700: 145 199 251;
-  --mavi-800: 186 220 253;
-  --mavi-900: 231 241 255;
+  --mavi-500: 92 156 222;
+  --mavi-600: 116 168 226;
+  --mavi-700: 150 190 232;
+  --mavi-800: 190 208 230;
+  --mavi-900: 222 228 237;
   --slate-300: 71 85 105;
   --slate-400: 134 147 166;
   --slate-500: 150 164 186;
-  --slate-600: 192 202 217;
-  --slate-700: 222 229 238;
-  --slate-800: 241 245 249;
-  --yuzey: 17 27 46;
+  --slate-600: 180 190 205;
+  --slate-700: 206 213 224;
+  --slate-800: 222 228 237;
+  --yuzey: 31 38 51;
   --lila: 44 36 86;
   --lila-koyu: 196 182 255;
   --nane: 15 57 45;
@@ -72,30 +72,32 @@
   --pembe: 70 24 46;
   --pembe-koyu: 249 168 212;
   --marka-seftali: 255 158 115;
-  --marka-laci: 231 241 255;
+  --marka-laci: 222 228 237;
   --golge-kart: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
   --golge-kabarik: 0 8px 24px rgba(0,0,0,.35);
+  --dugme: 44 98 156;
+  --dugme-koyu: 37 84 136;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   :root[data-tema="sistem"] {
-    --mavi-50: 10 17 31;
-    --mavi-100: 26 41 66;
-    --mavi-200: 37 58 92;
+    --mavi-50: 22 28 39;
+    --mavi-100: 45 54 70;
+    --mavi-200: 58 70 90;
     --mavi-300: 56 90 136;
     --mavi-400: 84 152 233;
-    --mavi-500: 62 155 242;
-    --mavi-600: 96 172 246;
-    --mavi-700: 145 199 251;
-    --mavi-800: 186 220 253;
-    --mavi-900: 231 241 255;
+    --mavi-500: 92 156 222;
+    --mavi-600: 116 168 226;
+    --mavi-700: 150 190 232;
+    --mavi-800: 190 208 230;
+    --mavi-900: 222 228 237;
     --slate-300: 71 85 105;
     --slate-400: 134 147 166;
     --slate-500: 150 164 186;
-    --slate-600: 192 202 217;
-    --slate-700: 222 229 238;
-    --slate-800: 241 245 249;
-    --yuzey: 17 27 46;
+    --slate-600: 180 190 205;
+    --slate-700: 206 213 224;
+    --slate-800: 222 228 237;
+    --yuzey: 31 38 51;
     --lila: 44 36 86;
     --lila-koyu: 196 182 255;
     --nane: 15 57 45;
@@ -107,11 +109,13 @@
     --pembe: 70 24 46;
     --pembe-koyu: 249 168 212;
     --marka-seftali: 255 158 115;
-    --marka-laci: 231 241 255;
+    --marka-laci: 222 228 237;
   --marka-seftali: 255 158 115;
-  --marka-laci: 231 241 255;
+  --marka-laci: 222 228 237;
     --golge-kart: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
     --golge-kabarik: 0 8px 24px rgba(0,0,0,.35);
+    --dugme: 44 98 156;
+    --dugme-koyu: 37 84 136;
     color-scheme: dark;
   }
 }
@@ -232,3 +236,8 @@ body {
   body.alt-cubuk-boslugu { padding-bottom: 0; }
   .kart { box-shadow: none !important; break-inside: avoid-page; }
 }
+
+/* Göz yorgunluğunu azaltmak için: başlıklar dışında kalın yazı bir kademe hafif */
+:where(:not(h1, h2, h3)).font-bold { font-weight: 600; }
+:where(:not(h1, h2, h3)).font-semibold { font-weight: 500; }
+b, strong { font-weight: 600; }

@@ -85,7 +85,7 @@ export default async function PanelSayfasi() {
           <span className="mt-1 block text-xl font-bold sm:text-2xl">{siradakiAdim.baslik}</span>
           <span className="mt-1 block text-sm text-white/90">{siradakiAdim.aciklama}</span>
         </span>
-        <span className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-yuzey px-6 py-2.5 font-semibold text-[#1b3558] sm:self-auto">{siradakiAdim.dugme} →</span>
+        <span className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-white px-6 py-2.5 font-semibold text-[#1b3558] sm:self-auto">{siradakiAdim.dugme} →</span>
       </Link>
 
       {bugunGorevleri.length > 0 && (
