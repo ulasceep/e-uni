@@ -36,7 +36,7 @@ export default async function Footer() {
       {kunye.length > 0 && (
         <p className="kapsayici pb-4 text-center text-xs text-slate-500">{kunye.join(" · ")}{a.kep ? ` · KEP: ${a.kep}` : ""}</p>
       )}
-      <div className="border-t border-mavi-100 py-4 text-center text-xs text-slate-400">
+      <div className="border-t border-mavi-100 px-4 py-4 text-center text-xs text-slate-400">
         © {new Date().getFullYear()} e-üni · AI içerikleri hata içerebilir, resmi kaynaklarla doğrulayın.
       </div>
     </footer>

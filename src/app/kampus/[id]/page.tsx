@@ -45,7 +45,7 @@ export default async function GonderiSayfasi({ params }: { params: Promise<{ id:
           <Link href={`/kampus?ders=${g.dersId}`} className="text-xs font-semibold text-mavi-600 hover:underline">{g.dersAd}</Link>
           {g.cozuldu && <span className="etiket bg-nane text-nane-koyu">✓ Çözüldü</span>}
         </div>
-        <h1 className="baslik mt-3 text-2xl sm:text-3xl">{g.baslik}</h1>
+        <h1 className="baslik mt-3 text-2xl [overflow-wrap:anywhere] sm:text-3xl">{g.baslik}</h1>
         <div className="mt-2"><YazarSatiri ad={g.yazar.ad} sinif={g.yazar.sinif} tarih={g.olusturulma} dogrulanmis={g.yazar.dogrulanmis} /></div>
 
         {sinavBilgisi.length > 0 && (

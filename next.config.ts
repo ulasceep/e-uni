@@ -41,6 +41,8 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:yol*", headers: guvenlikBasliklari },
+      // Kullanıcı fotoğrafları en sıkı politikayla sunulur (aynı anahtarlı sonraki kural öncekini ezer)
+      { source: "/api/kampus/gorsel/:id", headers: [{ key: "Content-Security-Policy", value: "default-src 'none'; sandbox" }] },
       // Service worker her zaman güncel sürümle gelsin
       { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache, no-store, must-revalidate" }, { key: "Service-Worker-Allowed", value: "/" }] },
     ];

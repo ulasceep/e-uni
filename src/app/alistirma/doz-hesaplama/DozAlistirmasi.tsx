@@ -38,7 +38,7 @@ export default function DozAlistirmasi() {
         <div className="flex flex-wrap gap-2" role="group" aria-label="Soru türü">
           {[{ tur: null, ad: "Karışık" }, ...DOZ_TURLERI].map((t) => (
             <button key={t.ad} type="button" aria-pressed={tur === t.tur} onClick={() => { setTur(t.tur); yeni(t.tur); }}
-              className={`rounded-full px-3.5 py-1.5 text-sm font-semibold transition ${tur === t.tur ? "bg-mavi-700 text-white" : "bg-mavi-50 text-mavi-800 hover:bg-mavi-100"}`}>
+              className={`rounded-full px-3.5 py-1.5 text-sm font-semibold transition ${tur === t.tur ? "bg-dugme text-white" : "bg-mavi-50 text-mavi-800 hover:bg-mavi-100"}`}>
               {t.ad}
             </button>
           ))}

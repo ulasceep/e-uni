@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { COK_DENEME, hizSiniri } from "@/lib/hizSiniri";
 import { CEVAP_GORSEL_SINIRI, GONDERI_GORSEL_SINIRI, gorselleriBagla, cevapEkle, enIyiSec, gonderiOlustur, icerikSil, kanallar, puanVer, sikayetEt, uygunsuzMu, SINAV_ADLARI, SORU_TIPLERI } from "@/lib/kampus";
-import { adminMi, oturumGetir } from "@/lib/uyelik";
+import { adminMi, erisimVarMi, oturumGetir } from "@/lib/uyelik";
 import { tumDersler } from "@/lib/depo";
 
 const kimlik = z.string().uuid();
@@ -38,6 +38,8 @@ const UYGUNSUZ = "Paylaşımında uygunsuz bir ifade var. Lütfen saygılı bir 
 export async function POST(req: Request) {
   const o = await oturumGetir();
   if (!o?.profil) return hata("Giriş yapmalısın.", 401);
+  // Sayfa gibi API de aktif paket ister (yönetici her zaman girer)
+  if (!erisimVarMi(o)) return hata("Kampüs paketi olan öğrencilere açık.", 403);
   const s = Istek.safeParse(await req.json().catch(() => null));
   if (!s.success) {
     const alan = s.error.issues[0]?.path[0];

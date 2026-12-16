@@ -44,7 +44,16 @@ export default function BildirimZili() {
     return () => { document.removeEventListener("mousedown", disari); document.removeEventListener("keydown", tus); };
   }, [acik]);
 
-  const sayi = (liste ?? []).filter((b) => b.aciliyet !== "bilgi").length;
+  // Zil açılınca o anki bildirimler "görüldü" sayılır; sayı yalnızca yeni (ya da içeriği değişmiş) bildirimleri gösterir
+  const [gorulen, setGorulen] = useState<string[]>([]);
+  useEffect(() => { try { setGorulen(JSON.parse(localStorage.getItem("zil-gorulen") ?? "[]")); } catch { /* tarayıcı izin vermezse sayı her zaman görünür */ } }, []);
+  useEffect(() => {
+    if (!acik || !liste) return;
+    const idler = liste.map((b) => b.id);
+    setGorulen(idler);
+    try { localStorage.setItem("zil-gorulen", JSON.stringify(idler)); } catch { /* yok say */ }
+  }, [acik, liste]);
+  const sayi = (liste ?? []).filter((b) => b.aciliyet !== "bilgi" && !gorulen.includes(b.id)).length;
 
   return (
     <div ref={kutu} className="relative">
@@ -60,7 +69,7 @@ export default function BildirimZili() {
           <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
         </svg>
         {sayi > 0 && (
-          <span className="absolute -right-0.5 -top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-pembe-koyu px-1 text-[11px] font-bold text-white ring-2 ring-yuzey">
+          <span className="absolute -right-0.5 -top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-dugme px-1 text-[11px] font-bold text-white ring-2 ring-yuzey">
             {sayi > 9 ? "9+" : sayi}
           </span>
         )}
@@ -83,8 +92,8 @@ export default function BildirimZili() {
                   <Link href={b.href} onClick={() => setAcik(false)} className="flex gap-3 rounded-2xl p-3 transition hover:bg-mavi-50">
                     <span aria-hidden className={`grid h-9 w-9 shrink-0 place-items-center rounded-xl ${RENK[b.aciliyet]}`}><Ikon ad={IKON[b.tur] ?? "zil"} /></span>
                     <span className="min-w-0">
-                      <span className="block text-sm font-bold leading-snug">{b.baslik}</span>
-                      <span className="mt-0.5 block text-xs text-slate-600">{b.aciklama}</span>
+                      <span className="block text-sm font-bold leading-snug [overflow-wrap:anywhere]">{b.baslik}</span>
+                      <span className="mt-0.5 block text-xs text-slate-600 [overflow-wrap:anywhere]">{b.aciklama}</span>
                     </span>
                   </Link>
                 </li>

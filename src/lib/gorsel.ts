@@ -34,19 +34,21 @@ export function jpegMetaSil(b: Buffer): Buffer {
 export async function gorselIsle(girdi: Buffer): Promise<IslenmisGorsel> {
   const tur = gorselTuru(girdi);
   if (!tur) throw new GorselHatasi("Yalnızca JPG, PNG ya da WEBP fotoğraf yükleyebilirsin.");
+  // Yedek yol yalnızca görsel kütüphanesi hiç yüklenemediğinde; kütüphane dosyayı açamıyorsa dosya bozuk/sahtedir
+  let sharp: typeof import("sharp").default;
+  try { sharp = (await import("sharp")).default; } catch (e) {
+    if (tur !== "image/jpeg") throw new GorselHatasi("Bu fotoğraf işlenemedi. JPG olarak yüklemeyi dene.");
+    console.error("sharp kullanılamadı, JPEG üst verisi elle siliniyor:", (e as Error).message);
+    return { veri: jpegMetaSil(girdi), mime: "image/jpeg", genislik: null, yukseklik: null };
+  }
   try {
-    const sharp = (await import("sharp")).default;
     const { data, info } = await sharp(girdi, { limitInputPixels: 50_000_000 })
       .rotate()
       .resize({ width: 1600, height: 1600, fit: "inside", withoutEnlargement: true })
       .jpeg({ quality: 82, mozjpeg: true })
       .toBuffer({ resolveWithObject: true });
     return { veri: data, mime: "image/jpeg", genislik: info.width, yukseklik: info.height };
-  } catch (e) {
-    if (e instanceof GorselHatasi) throw e;
-    // Görsel kütüphanesi yüklenemediyse: yalnızca JPEG kabul edilir ve üst verisi elle silinir
-    if (tur !== "image/jpeg") throw new GorselHatasi("Bu fotoğraf işlenemedi. JPG olarak yüklemeyi dene.");
-    console.error("sharp kullanılamadı, JPEG üst verisi elle siliniyor:", (e as Error).message);
-    return { veri: jpegMetaSil(girdi), mime: "image/jpeg", genislik: null, yukseklik: null };
+  } catch {
+    throw new GorselHatasi("Bu fotoğraf açılamadı; dosya bozuk olabilir. Başka bir fotoğraf dene.");
   }
 }

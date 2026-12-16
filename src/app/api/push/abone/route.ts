@@ -4,7 +4,13 @@ import { aboneKaydet, aboneSil, pushHazirMi } from "@/lib/push";
 import { oturumGetir } from "@/lib/uyelik";
 
 const Abonelik = z.object({
-  endpoint: z.string().url().max(1000).refine((u) => u.startsWith("https://"), "https gerekli"),
+  // Yalnızca tarayıcıların bilinen bildirim servislerine izin verilir (sunucunun rastgele adrese istek atması engellenir)
+  endpoint: z.string().url().max(1000).refine((u) => {
+    try {
+      const { protocol, hostname: h } = new URL(u);
+      return protocol === "https:" && (h === "fcm.googleapis.com" || h === "updates.push.services.mozilla.com" || h.endsWith(".push.apple.com") || h.endsWith(".notify.windows.com"));
+    } catch { return false; }
+  }, "Bilinmeyen bildirim servisi"),
   keys: z.object({ p256dh: z.string().min(10).max(200), auth: z.string().min(8).max(100) }),
 });
 

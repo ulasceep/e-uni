@@ -165,20 +165,20 @@ export async function cevapEkle(kullaniciId: string, gonderiId: string, metin: s
   });
 }
 
-type Hedef = { tur: "gonderi" | "cevap"; kullaniciId: string; gonderiId: string; universite: string };
+type Hedef = { tur: "gonderi" | "cevap"; kullaniciId: string; gonderiId: string; universite: string; gizli: boolean };
 async function hedefBul(id: string): Promise<Hedef | null> {
   const db = sql();
-  const [g] = await db<{ kullanici_id: string; universite: string }[]>`select kullanici_id, universite from kampus_gonderiler where id = ${id}`;
-  if (g) return { tur: "gonderi", kullaniciId: g.kullanici_id, gonderiId: id, universite: g.universite };
-  const [c] = await db<{ kullanici_id: string; gonderi_id: string; universite: string }[]>`
-    select c.kullanici_id, c.gonderi_id, g.universite from kampus_cevaplar c join kampus_gonderiler g on g.id = c.gonderi_id where c.id = ${id}`;
-  return c ? { tur: "cevap", kullaniciId: c.kullanici_id, gonderiId: c.gonderi_id, universite: c.universite } : null;
+  const [g] = await db<{ kullanici_id: string; universite: string; gizli: boolean }[]>`select kullanici_id, universite, gizli from kampus_gonderiler where id = ${id}`;
+  if (g) return { tur: "gonderi", kullaniciId: g.kullanici_id, gonderiId: id, universite: g.universite, gizli: g.gizli };
+  const [c] = await db<{ kullanici_id: string; gonderi_id: string; universite: string; gizli: boolean }[]>`
+    select c.kullanici_id, c.gonderi_id, g.universite, (c.gizli or g.gizli) as gizli from kampus_cevaplar c join kampus_gonderiler g on g.id = c.gonderi_id where c.id = ${id}`;
+  return c ? { tur: "cevap", kullaniciId: c.kullanici_id, gonderiId: c.gonderi_id, universite: c.universite, gizli: c.gizli } : null;
 }
 
 /** 1-5 yıldız puan verir ya da verdiği puanı değiştirir. Güncel özeti döndürür. */
 export async function puanVer(kullaniciId: string, profil: Profil, hedefId: string, puan: number): Promise<Puan | string> {
   const h = await hedefBul(hedefId);
-  if (!h || (profil.rol !== "admin" && h.universite !== profil.universite)) return "İçerik bulunamadı.";
+  if (!h || (profil.rol !== "admin" && (h.universite !== profil.universite || h.gizli))) return "İçerik bulunamadı.";
   if (h.kullaniciId === kullaniciId) return "Kendi paylaşımına puan veremezsin.";
   return sql().begin(async (tx) => {
     const [eski] = await tx<{ puan: number }[]>`select puan from kampus_puanlar where kullanici_id = ${kullaniciId} and hedef_id = ${hedefId} for update`;
