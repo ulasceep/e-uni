@@ -3,6 +3,7 @@ import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
 import { sql } from "@/lib/db";
 import { kodDuzelt } from "@/lib/indirim";
+import { DAVET_ETIKETI } from "@/lib/davet";
 
 const Istek = z.discriminatedUnion("islem", [
   z.object({
@@ -29,6 +30,7 @@ export async function POST(req: Request) {
     await db`update indirim_kodlari set aktif = ${d.aktif} where kod = ${d.kod}`;
     return NextResponse.json({ tamam: true });
   }
+  if (d.kod === DAVET_ETIKETI) return NextResponse.json({ hata: "Bu ad arkadaş davetleri için ayrıldı, başka bir kod yaz." }, { status: 400 });
   if (d.tur === "oran" && (!Number.isInteger(d.deger) || d.deger > 90)) return NextResponse.json({ hata: "İndirim oranı 1 ile 90 arasında tam sayı olmalı." }, { status: 400 });
   const oran = d.tur === "oran" ? d.deger : null;
   const tutarKurus = d.tur === "tutar" ? Math.round(d.deger * 100) : null;

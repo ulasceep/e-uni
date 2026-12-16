@@ -10,7 +10,7 @@ const AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz",
 /** kimlikGerekli: ilk satın alma; T.C. Kimlik (NVİ) doğrulaması burada yapılır (kayıtta istenmez) */
 const tl = (kurus: number) => (kurus / 100).toLocaleString("tr-TR", { maximumFractionDigits: 2 }) + " ₺";
 
-export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad, fiyatKurus }: { plan: string; hazir: boolean; kimlikGerekli: boolean; ad: string; soyad: string; fiyatKurus: number }) {
+export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad, fiyatKurus, davetKurus = 0 }: { plan: string; hazir: boolean; kimlikGerekli: boolean; ad: string; soyad: string; fiyatKurus: number; davetKurus?: number }) {
   const yil = new Date().getFullYear();
   const [k, setK] = useState({ tc: "", ad, soyad, dogumYili: "", dogumGun: "", dogumAy: "" });
   const [yabanci, setYabanci] = useState(false);
@@ -149,13 +149,14 @@ export default function OdemeFormu({ plan, hazir, kimlikGerekli, ad, soyad, fiya
           <button type="button" onClick={koduUygula} disabled={!kodGirdi.trim()} className="btn-cerceve shrink-0 text-sm disabled:opacity-50">Uygula</button>
         </div>
         {kodHata && <p className="mt-1 text-sm text-seftali-koyu" role="alert">{kodHata}</p>}
-        {indirim && (
+        {(indirim || davetKurus > 0) && (
           <dl className="mt-3 space-y-1 rounded-2xl bg-nane/60 px-4 py-3 text-sm" role="status">
             <div className="flex justify-between"><dt>Paket fiyatı</dt><dd className="tabular-nums">{tl(fiyatKurus)}</dd></div>
-            <div className="flex justify-between text-nane-koyu"><dt>İndirim ({indirim.kod})</dt><dd className="tabular-nums">−{tl(indirim.indirimKurus)}</dd></div>
-            <div className="flex justify-between font-bold"><dt>Ödenecek</dt><dd className="tabular-nums">{tl(indirim.odenecekKurus)}</dd></div>
+            <div className="flex justify-between text-nane-koyu"><dt>{indirim ? `İndirim (${indirim.kod})` : "Arkadaş daveti indirimi"}</dt><dd className="tabular-nums">−{tl(indirim?.indirimKurus ?? davetKurus)}</dd></div>
+            <div className="flex justify-between font-bold"><dt>Ödenecek</dt><dd className="tabular-nums">{tl(indirim?.odenecekKurus ?? fiyatKurus - davetKurus)}</dd></div>
           </dl>
         )}
+        {!indirim && davetKurus > 0 && <p className="mt-1 text-xs text-slate-500">Bir indirim kodu uygularsan davet indirimi yerine o geçerli olur.</p>}
       </div>
       {hata && <Uyari tur="hata">{hata}</Uyari>}
       <button disabled={bekle || !sozlesme || !cayma} className="btn-ana w-full">{bekle ? (kimlikGerekli ? "Kimlik doğrulanıyor…" : "Hazırlanıyor…") : "Güvenli ödemeye geç"}</button>

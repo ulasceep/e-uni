@@ -123,6 +123,58 @@ await test("Aynı öğrenci aynı kodu ikinci kez kullanamaz", async () => {
   esit(r.status(), 400, "ikinci kullanım");
 });
 
+console.log("\nArkadaşını getir");
+const eposta2 = `test${no}b@ornek.com`;
+const kayit2 = { ...kayitVerisi, ad: "Davetli", eposta: eposta2 };
+const ctx2 = await request.newContext({ baseURL: SITE, maxRedirects: 0 });
+let davetKodu, siparis2;
+await test("Davet bağlantısıyla kaydolan arkadaş davet edene bağlanır", async () => {
+  esit((await ctx.get("/profil")).status(), 200, "Hesabım sayfası");
+  [{ davet_kodu: davetKodu }] = await sql`select p.davet_kodu from profiller p join auth.users u on u.id = p.id where u.email = ${eposta}`;
+  dogru(/^[A-Z2-9]{6}$/.test(davetKodu ?? ""), `davet kodu: ${davetKodu}`);
+  const veri = { ...kayit2, kaynak: { davet: davetKodu.toLowerCase() } };
+  await ctx2.post("/api/kayit", { data: veri });
+  const e = await sonEposta(eposta2, "kod");
+  dogru(e, "doğrulama e-postası gelmedi");
+  esit((await ctx2.post("/api/kayit", { data: { ...veri, kod: e.text.match(/\b\d{6}\b/)[0] } })).status(), 200, "kayıt");
+  const [p] = await sql`select (select email from auth.users where id = p.davet_eden) as eden from profiller p join auth.users u on u.id = p.id where u.email = ${eposta2}`;
+  esit(p?.eden, eposta, "davet eden");
+});
+await test("Arkadaş %10 indirimle öder, davet edenin üyeliğine 30 gün eklenir", async () => {
+  const r = await ctx2.post("/api/odeme/baslat", { data: {
+    plan: "yil", telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true,
+    kimlik: { tc: tcUret(), ad: "Davetli", soyad: "Öğrenci", dogumYili: 2004, yabanci: false },
+  } });
+  const j = await r.json();
+  esit(r.status(), 200, `başlatma (${j.hata ?? ""})`);
+  siparis2 = j.siparisNo;
+  const [o] = await sql`select tutar_kurus, indirim_kodu from odemeler where merchant_oid = ${siparis2}`;
+  esit(o.indirim_kodu, "DAVET", "indirim işareti");
+  esit(o.tutar_kurus, paket.fiyat_kurus - Math.round(paket.fiyat_kurus * 0.1), "indirimli tutar");
+  const [once] = await sql`select max(bitis) as b from uyelikler u join auth.users a on a.id = u.kullanici_id where a.email = ${eposta}`;
+  const hash = createHmac("sha256", PAYTR_KEY).update(siparis2 + PAYTR_SALT + "success" + o.tutar_kurus).digest("base64");
+  esit(await (await paytrBildirimi(siparis2, o.tutar_kurus, hash)).text(), "OK", "bildirim");
+  const [sonra] = await sql`select max(bitis) as b from uyelikler u join auth.users a on a.id = u.kullanici_id where a.email = ${eposta}`;
+  esit(Math.round((sonra.b - once.b) / 86400000), 30, "eklenen gün");
+});
+await test("Davet indirimi ikinci üyelikte uygulanmaz", async () => {
+  const r = await ctx2.post("/api/odeme/baslat", { data: { plan: "yil", telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true } });
+  const j = await r.json();
+  esit(r.status(), 200, `başlatma (${j.hata ?? ""})`);
+  const [o] = await sql`select tutar_kurus, indirim_kodu from odemeler where merchant_oid = ${j.siparisNo}`;
+  esit(o.indirim_kodu, null, "indirim işareti");
+  esit(o.tutar_kurus, paket.fiyat_kurus, "tutar");
+});
+await test("Yönetici ödemeleri Excel'e indirir, öğrenci indiremez", async () => {
+  esit((await ctx.get("/api/admin/odemeler/indir")).status(), 403, "öğrenci");
+  await sql`update profiller set rol = 'admin' where id = (select id from auth.users where email = ${eposta})`;
+  const r = await ctx.get("/api/admin/odemeler/indir?durum=basarili");
+  esit(r.status(), 200, "yönetici");
+  const metin = await r.text();
+  dogru(metin.startsWith("\uFEFF\"Tarih\";"), "başlık satırı");
+  dogru(metin.includes(siparis2) && metin.includes("\"DAVET\""), "davet ödemesi listede yok");
+});
+
 console.log("\nSınav ve yanlış defteri");
 // Katalogdaki ders kimliği ve soruların saklandığı ortak içerik kimliği
 const dersId = "hemsirelik-histoloji", icerikId = "ortak-histoloji";

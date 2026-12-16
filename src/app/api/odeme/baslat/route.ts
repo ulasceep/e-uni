@@ -8,6 +8,7 @@ import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
 import { KimlikGirdisi, kimlikBagla, kimlikVarMi } from "@/lib/kimlik";
 import { COK_DENEME, hizSinirlari } from "@/lib/hizSiniri";
 import { indirimHesapla } from "@/lib/indirim";
+import { DAVET_ETIKETI, davetIndirimi } from "@/lib/davet";
 
 const Istek = z.object({
   plan: z.string().min(1).max(40),
@@ -53,6 +54,10 @@ export async function POST(req: Request) {
     const r = await indirimHesapla(kod, p, oturum.kullaniciId);
     if ("hata" in r) return NextResponse.json({ hata: r.hata }, { status: 400 });
     indirim = r;
+  } else {
+    // Arkadaş davetiyle gelen öğrencinin ilk bölüm üyeliği (kodla birleşmez; kod girilirse kod geçerlidir)
+    const davetKurus = await davetIndirimi(oturum.kullaniciId, p).catch(() => 0);
+    if (davetKurus > 0) indirim = { kod: DAVET_ETIKETI, indirimKurus: davetKurus };
   }
   const tutarKurus = p.fiyatKurus - (indirim?.indirimKurus ?? 0);
   const db = sql();

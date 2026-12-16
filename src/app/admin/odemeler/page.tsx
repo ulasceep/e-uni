@@ -13,6 +13,7 @@ export default async function Odemeler({ searchParams }: { searchParams: Promise
   const sayfa = Math.max(1, Number(s) || 1);
   const d = durum && durum in DURUM ? durum : undefined;
   const { satirlar, toplam } = await odemeler({ durum: d, sayfa, boyut: BOYUT });
+  const buAy = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Istanbul" }).slice(0, 7);
   return (
     <div>
       <div className="flex flex-wrap gap-1">
@@ -20,7 +21,16 @@ export default async function Odemeler({ searchParams }: { searchParams: Promise
           <Link key={ad} href={k ? `/admin/odemeler?durum=${k}` : "/admin/odemeler"} className={`rounded-full px-3 py-1.5 text-xs font-bold ${d === k ? "bg-dugme text-white" : "bg-yuzey text-slate-600 shadow-kart hover:bg-mavi-50"}`}>{ad}</Link>
         ))}
       </div>
-      <p className="mt-4 text-sm text-slate-500">{toplam} kayıt</p>
+      <div className="mt-4 flex flex-wrap items-end justify-between gap-3">
+        <p className="text-sm text-slate-500">{toplam} kayıt</p>
+        <form action="/api/admin/odemeler/indir" method="get" className="flex flex-wrap items-end gap-2">
+          {d && <input type="hidden" name="durum" value={d} />}
+          <label className="text-xs font-bold text-slate-600">Ay
+            <input type="month" name="ay" defaultValue={buAy} className="giris-alani mt-1 py-1.5 text-sm" />
+          </label>
+          <button className="btn-cerceve py-2 text-sm">Excel indir</button>
+        </form>
+      </div>
       <div className="mt-2 overflow-x-auto rounded-3xl bg-yuzey shadow-kart">
         <table className="w-full min-w-[720px] text-left text-sm">
           <thead className="border-b border-mavi-100 text-xs text-slate-500">

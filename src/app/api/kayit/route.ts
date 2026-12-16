@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { davetBagla } from "@/lib/davet";
 import { z } from "zod";
 import { sql } from "@/lib/db";
 import { bolumGetir } from "@/lib/depo";
@@ -28,7 +29,7 @@ const Kayit = z.object({
   // Kayıt kaynağı (reklam / elçi bağlantısı); yalnızca istatistik için
   kaynak: z.object({
     kaynak: z.string().max(100).optional(), ortam: z.string().max(100).optional(), kampanya: z.string().max(100).optional(),
-    ref: z.string().max(100).optional(), yonlendiren: z.string().max(100).optional(), giris: z.string().max(100).optional(),
+    ref: z.string().max(100).optional(), davet: z.string().max(20).optional(), yonlendiren: z.string().max(100).optional(), giris: z.string().max(100).optional(),
   }).optional(),
   bolumOzelAd: z.string().trim().max(120).optional(),
   // 2. adım: e-postaya gelen 6 haneli kod (e-posta doğrulaması açıkken zorunlu)
@@ -131,6 +132,7 @@ async function kayitIsle(req: Request) {
     // (Güncelleme SQL'i henüz kurulmamışsa kayıt yine de tamamlanır.)
     if (v.epostaIzni) await db`update profiller set eposta_izni = now() where id = ${kullaniciId}`.catch((e) => console.error("eposta izni:", e));
     if (v.kaynak && Object.keys(v.kaynak).length) await db`update profiller set kaynak = ${db.json(v.kaynak)} where id = ${kullaniciId}`.catch((e) => console.error("kaynak:", e));
+    if (v.kaynak?.davet) await davetBagla(kullaniciId, v.kaynak.davet).catch((e) => console.error("davet:", e));
     if (ozelBolum) await db`update profiller set bolum_ozel_ad = ${v.bolumOzelAd!} where id = ${kullaniciId}`.catch((e) => console.error("bolum_ozel_ad:", e));
     if (v.universiteOzel && universiteSorunu(v.universite, false)) await istekKaydet(db, kullaniciId, { tur: "universite", ad: v.universite }).catch((e) => console.error("katalog isteği:", e));
     if (ozelBolum) await istekKaydet(db, kullaniciId, { tur: "bolum", ad: v.bolumOzelAd!, duzey: bolum.duzey, universite: v.universite }).catch((e) => console.error("katalog isteği:", e));
