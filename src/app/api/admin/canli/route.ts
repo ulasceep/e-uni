@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
-import { canliFiyatKaydet, dersIptal, hocaKarar } from "@/lib/canliDers";
+import { canliFiyatKaydet, dersIptal, hocaKarar, iadeIsaretle } from "@/lib/canliDers";
 
 const Istek = z.discriminatedUnion("islem", [
   z.object({ islem: z.literal("fiyat"), tl: z.number().min(1).max(100_000) }),
@@ -12,6 +12,7 @@ const Istek = z.discriminatedUnion("islem", [
     not: z.string().trim().max(500).nullable(),
   }),
   z.object({ islem: z.literal("dersIptal"), id: z.string().uuid() }),
+  z.object({ islem: z.literal("iade"), siparisNo: z.string().min(1).max(64) }),
 ]);
 
 /** Yönetici canlı ders fiyatını belirler, hoca başvurularını onaylar/reddeder ya da hocayı durdurur, tek bir dersi iptal eder */
@@ -22,6 +23,10 @@ export async function POST(req: Request) {
   const d = s.data;
   if (d.islem === "fiyat") {
     await canliFiyatKaydet(Math.round(d.tl * 100));
+    return NextResponse.json({ tamam: true });
+  }
+  if (d.islem === "iade") {
+    if (!(await iadeIsaretle(d.siparisNo))) return NextResponse.json({ hata: "Ödeme bulunamadı ya da zaten işaretli (Güncelleme 23 kurulu olmalı)." }, { status: 400 });
     return NextResponse.json({ tamam: true });
   }
   if (d.islem === "dersIptal") {

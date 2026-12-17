@@ -65,7 +65,7 @@ export default function KayitFormu({ bolumler, universiteler, tur = "ogrenci" }:
       body: JSON.stringify({
         ad: f.ad, soyad: f.soyad, eposta: f.eposta, sifre: f.sifre,
         kaynak: kaynakAl() ?? undefined, epostaIzni: f.epostaIzni,
-        universite: f.universite.trim(), universiteOzel: uniOzel, sinif: hoca ? 1 : Number(f.sinif), kvkk: f.kvkk,
+        universite: f.universite.trim(), universiteOzel: uniOzel, sinif: hoca ? 1 : Number(f.sinif), kvkk: f.kvkk, tur: hoca ? "hoca" : "ogrenci",
         bolumId: bolumOzel ? `diger-${bolumOzel.duzey}` : f.bolumId, bolumOzelAd: bolumOzel?.ad.trim(),
         ...(kod ? { kod } : {}),
       }),
@@ -76,7 +76,7 @@ export default function KayitFormu({ bolumler, universiteler, tur = "ogrenci" }:
 
   function sonuc(j: { durum?: string; eposta?: string; bekleme?: number }) {
     if (j.durum === "kod") setKodAdimi({ maskeli: j.eposta ?? f.eposta, bekleme: j.bekleme ?? 60 });
-    else if (j.durum === "giris") window.location.assign(hoca ? "/hoca" : "/uyelik");
+    else if (j.durum === "giris") window.location.assign(hoca ? "/hoca" : "/panel");
     else setEpostaGonderildi(true);
   }
 
@@ -177,9 +177,10 @@ export default function KayitFormu({ bolumler, universiteler, tur = "ogrenci" }:
           <p className="mt-2 rounded-2xl bg-mavi-50 px-4 py-2.5 text-xs text-mavi-700">ℹ Bu bölümün ders içerikleri hazırlanıyor. Kayıt olabilirsin; içerikler eklendikçe hesabında görünecek.</p>
         )}
       </div>
-      {hoca ? (
+      {hoca ? (<>
         <p className="rounded-2xl bg-mavi-50 px-4 py-2.5 text-xs text-mavi-700 sm:col-span-2">Hesabın açılınca seni hoca başvuru formuna götüreceğiz. Unvanını ve YÖK Akademik profilini orada gireceksin; ekibimiz onaylayınca canlı ders açabilirsin.</p>
-      ) : (<>
+        <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2"><Ikon ad="uyari" boyut={14} className="mr-1 align-[-2px]" />Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Canlı derslerini bu bölümün öğrencilerine açarsın.</p>
+      </>) : (<>
       <label className="block text-sm font-bold">Sınıf
         <select required value={f.sinif} onChange={d("sinif")} className="giris-alani mt-1">
           <option value="">Seç…</option>

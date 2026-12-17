@@ -71,6 +71,14 @@ export async function tumHocalar(): Promise<Hoca[]> {
 }
 
 /** Yeni başvuru ya da reddedilen başvurunun yenilenmesi (onaylı hocanın bilgileri buradan değişmez) */
+/** Akademisyen hesabı mı (Akademisyenim ile kaydolmuş ya da hoca başvurusu yapmış) */
+export async function hocaHesabiMi(kullaniciId: string): Promise<boolean> {
+  const [h] = await sql()`select 1 from hocalar where kullanici_id = ${kullaniciId}`;
+  if (h) return true;
+  const [p] = await sql()<{ hoca: boolean }[]>`select hesap_turu = 'hoca' as hoca from profiller where id = ${kullaniciId}`.catch(() => []);
+  return Boolean(p?.hoca);
+}
+
 export async function hocaBasvur(kullaniciId: string, b: { unvan: string; kurum: string; bolumId: string; kurumEposta: string; yokProfil: string; ozgecmis: string }): Promise<boolean> {
   const r = await sql()`
     insert into hocalar (kullanici_id, unvan, kurum, bolum_id, kurum_eposta, yok_profil, ozgecmis)
@@ -79,6 +87,7 @@ export async function hocaBasvur(kullaniciId: string, b: { unvan: string; kurum:
       kurum_eposta = excluded.kurum_eposta, yok_profil = excluded.yok_profil, ozgecmis = excluded.ozgecmis,
       durum = 'bekliyor', yonetim_notu = null, basvuru = now(), karar = null
     where hocalar.durum in ('bekliyor', 'reddedildi')`;
+  await sql()`update profiller set hesap_turu = 'hoca' where id = ${kullaniciId}`.catch(() => undefined);
   return r.count > 0;
 }
 
@@ -219,21 +228,41 @@ export async function hocaHakedisleri(): Promise<{ ay: string; hocaId: string; h
  * iptal edilen derslere yapılan ödemeler + aynı derse ikinci kez yapılmış (katılıma bağlanmamış) başarılı ödemeler
  */
 export async function iadeBekleyenler(): Promise<{ siparisNo: string | null; ogrenci: string; eposta: string; ders: string; tutarKurus: number; neden: string }[]> {
-  const r = await sql()<{ odeme_oid: string | null; ad: string | null; soyad: string | null; email: string | null; baslik: string; tutar_kurus: number; neden: string }[]>`
+  const db = sql();
+  // İade edildi diye işaretlenen ödemeler listeden çıkar (SQL 23 kurulmadıysa işaret yok sayılır)
+  const iadesiz = (await iadeKolonuVar()) ? db`o.iade_tarihi is null` : db`true`;
+  const r = await db<{ odeme_oid: string | null; ad: string | null; soyad: string | null; email: string | null; baslik: string; tutar_kurus: number; neden: string }[]>`
     select * from (
       select k.odeme_oid, p.ad, p.soyad, u.email, c.baslik, k.tutar_kurus, 'Ders iptal edildi' as neden, c.baslangic
       from canli_katilimlar k join canli_dersler c on c.id = k.canli_ders_id
         left join profiller p on p.id = k.kullanici_id left join auth.users u on u.id = k.kullanici_id
         left join odemeler o on o.merchant_oid = k.odeme_oid
-      where c.durum = 'iptal' and k.tutar_kurus > 0 and coalesce(o.durum, 'basarili') = 'basarili'
+      where c.durum = 'iptal' and k.tutar_kurus > 0 and coalesce(o.durum, 'basarili') = 'basarili' and (o.merchant_oid is null or ${iadesiz})
       union all
       select o.merchant_oid, p.ad, p.soyad, u.email, c.baslik, o.tutar_kurus, 'Aynı derse ikinci ödeme' as neden, c.baslangic
       from odemeler o join canli_dersler c on c.id = o.canli_ders_id
         left join profiller p on p.id = o.kullanici_id left join auth.users u on u.id = o.kullanici_id
-      where o.durum = 'basarili' and o.tutar_kurus > 0
+      where o.durum = 'basarili' and o.tutar_kurus > 0 and ${iadesiz}
         and not exists (select 1 from canli_katilimlar k where k.odeme_oid = o.merchant_oid)
     ) x order by baslangic desc limit 200`;
   return r.map((x) => ({ siparisNo: x.odeme_oid, ogrenci: `${x.ad ?? ""} ${x.soyad ?? ""}`.trim(), eposta: x.email ?? "", ders: x.baslik, tutarKurus: x.tutar_kurus, neden: x.neden }));
+}
+
+let iadeKolonu = false;
+/** odemeler.iade_tarihi sütunu kurulu mu (SQL 23); kurulduysa bir kez öğrenilip hatırlanır */
+export async function iadeKolonuVar(): Promise<boolean> {
+  if (iadeKolonu) return true;
+  const [r] = await sql()<{ var: boolean }[]>`
+    select exists (select 1 from information_schema.columns where table_schema = 'public' and table_name = 'odemeler' and column_name = 'iade_tarihi') as var`;
+  iadeKolonu = Boolean(r?.var);
+  return iadeKolonu;
+}
+
+/** Yönetici kartına iadeyi yaptıktan sonra ödemeyi "İade edildi" diye işaretler (gelirden düşer, listeden çıkar) */
+export async function iadeIsaretle(siparisNo: string): Promise<boolean> {
+  if (!(await iadeKolonuVar())) return false;
+  const r = await sql()`update odemeler set iade_tarihi = now() where merchant_oid = ${siparisNo} and durum = 'basarili' and iade_tarihi is null`;
+  return r.count > 0;
 }
 
 /** Öğrenci bu derse kaydolabilir mi? Engel varsa nedenini döndürür (sayfa ve ödeme başlatma aynı kuralı kullanır). */

@@ -62,7 +62,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         {!kullanici?.admin && <ZiyaretSayaci />}
         <Navbar kullanici={kullanici} />
         <main id="icerik" tabIndex={-1} className="flex-1 outline-none">{children}</main>
-        <Footer />
+        <Footer girisli={Boolean(kullanici)} />
       </body>
     </html>
   );

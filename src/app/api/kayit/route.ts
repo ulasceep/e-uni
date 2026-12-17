@@ -22,6 +22,8 @@ const Kayit = z.object({
   bolumId: z.string().min(1),
   sinif: z.number().int().min(1).max(6),
   kvkk: z.literal(true),
+  // Akademisyen hesabı (Üye ol › Akademisyenim): girişte hoca paneline gider
+  tur: z.enum(["ogrenci", "hoca"]).default("ogrenci"),
   // "Listede yok" seçenekleri: öğrenci adını kendisi yazar, yönetici kataloğa ekler
   universiteOzel: z.boolean().default(false),
   // Ticari elektronik ileti (duyuru/kampanya e-postası) onayı; isteğe bağlı
@@ -130,6 +132,7 @@ async function kayitIsle(req: Request) {
       values (${kullaniciId}, ${v.ad}, ${v.soyad}, ${v.universite}, ${v.bolumId}, ${v.sinif}, now())`;
     // Listede olmayan üniversite / bölüm yöneticinin listesine düşer; kayıt bekletilmez.
     // (Güncelleme SQL'i henüz kurulmamışsa kayıt yine de tamamlanır.)
+    if (v.tur === "hoca") await db`update profiller set hesap_turu = 'hoca' where id = ${kullaniciId}`.catch((e) => console.error("hesap_turu:", e));
     if (v.epostaIzni) await db`update profiller set eposta_izni = now() where id = ${kullaniciId}`.catch((e) => console.error("eposta izni:", e));
     if (v.kaynak && Object.keys(v.kaynak).length) await db`update profiller set kaynak = ${db.json(v.kaynak)} where id = ${kullaniciId}`.catch((e) => console.error("kaynak:", e));
     if (v.kaynak?.davet) await davetBagla(kullaniciId, v.kaynak.davet).catch((e) => console.error("davet:", e));

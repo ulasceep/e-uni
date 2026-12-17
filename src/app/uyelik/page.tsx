@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import Planlar from "@/components/Planlar";
 import { bolumGetir } from "@/lib/depo";
 import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
-import { oturumGetir } from "@/lib/uyelik";
+import { GUNLUK_UCRETSIZ_SINAV, UCRETSIZ_HAFTA, oturumGetir } from "@/lib/uyelik";
 import { aktifPaketler } from "@/lib/paketler";
 import UyelikKarsilastirma from "@/components/ana/UyelikKarsilastirma";
 
@@ -39,6 +39,13 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
           <h1 className="baslik mx-auto max-w-2xl text-4xl sm:text-5xl">Üye ol, sınavlara <span className="fosfor">hazır</span> gir</h1>
           {gerekli && oturum && !oturum.uyelik.aktif && (
             <p className="mx-auto mt-6 max-w-md rounded-2xl bg-limon px-4 py-2.5 text-sm text-limon-koyu">Bu içeriğe erişmek için aktif bir üyelik gerekiyor.</p>
+          )}
+          {/* Üyeliği olmayan öğrenciye ücretsiz deneme hatırlatılır (panel yerine bu sayfayı görür) */}
+          {oturum?.profil && !oturum.uyelik.aktif && oturum.profil.rol !== "admin" && (
+            <div className="mx-auto mt-6 flex max-w-xl flex-col items-center gap-3 rounded-3xl border border-mavi-100 bg-yuzey px-5 py-4 text-sm sm:flex-row sm:text-left">
+              <p className="flex-1 text-slate-600"><b className="text-slate-800">Ücretsiz deneme açık:</b> derslerinin {UCRETSIZ_HAFTA}. haftasını okuyabilir, günde {GUNLUK_UCRETSIZ_SINAV} test çözebilirsin.</p>
+              <Link href={`/dersler/${oturum.profil.bolumId}`} className="btn-cerceve shrink-0 text-sm">Derslerime git</Link>
+            </div>
           )}
           {oturum?.uyelik.aktif && oturum.uyelik.bitis && (
             <p className="mx-auto mt-6 max-w-md rounded-2xl bg-nane px-4 py-2.5 text-sm text-nane-koyu">

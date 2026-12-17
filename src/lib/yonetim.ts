@@ -1,8 +1,12 @@
 import "server-only";
 import { sql } from "./db";
+import { iadeKolonuVar } from "./canliDers";
 
 export async function genelIstatistik() {
-  const [r] = await sql()<{
+  const db = sql();
+  // İade edilen ödemeler gelirden düşer (SQL 23 kurulmadıysa filtre uygulanmaz)
+  const iadesiz = (await iadeKolonuVar()) ? db`and iade_tarihi is null` : db``;
+  const [r] = await db<{
     ogrenci: number; aktif_uye: number; bugun_kayit: number; hafta_kayit: number; gelir_ay: number; gelir_toplam: number;
     sinav_bugun: number; sinav_toplam: number; bekleyen_odeme: number;
   }[]>`
@@ -11,8 +15,8 @@ export async function genelIstatistik() {
       (select count(distinct kullanici_id)::int from uyelikler where baslangic <= now() and bitis > now()) as aktif_uye,
       (select count(*)::int from profiller where olusturulma >= date_trunc('day', (now() at time zone 'Europe/Istanbul')) at time zone 'Europe/Istanbul') as bugun_kayit,
       (select count(*)::int from profiller where olusturulma >= now() - interval '7 days') as hafta_kayit,
-      (select coalesce(sum(tutar_kurus), 0)::int from odemeler where durum = 'basarili' and saglayici = 'paytr' and tamamlanma >= date_trunc('month', (now() at time zone 'Europe/Istanbul')) at time zone 'Europe/Istanbul') as gelir_ay,
-      (select coalesce(sum(tutar_kurus), 0)::int from odemeler where durum = 'basarili' and saglayici = 'paytr') as gelir_toplam,
+      (select coalesce(sum(tutar_kurus), 0)::int from odemeler where durum = 'basarili' and saglayici = 'paytr' ${iadesiz} and tamamlanma >= date_trunc('month', (now() at time zone 'Europe/Istanbul')) at time zone 'Europe/Istanbul') as gelir_ay,
+      (select coalesce(sum(tutar_kurus), 0)::int from odemeler where durum = 'basarili' and saglayici = 'paytr' ${iadesiz}) as gelir_toplam,
       (select count(*)::int from sinavlar where baslangic >= date_trunc('day', (now() at time zone 'Europe/Istanbul')) at time zone 'Europe/Istanbul') as sinav_bugun,
       (select count(*)::int from sinavlar) as sinav_toplam,
       (select count(*)::int from odemeler where durum = 'bekliyor' and olusturulma < now() - interval '1 hour') as bekleyen_odeme`;

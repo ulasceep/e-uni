@@ -51,3 +51,10 @@ export async function ayarlariKaydet(degerler: Partial<SiteAyarlari>): Promise<v
 
 /** Boş alan yasal metinde köşeli parantezle görünür (yöneticinin fark etmesi için) */
 export const goster = (deger: string, yerTutucu: string) => deger.trim() || `[${yerTutucu}]`;
+
+/** Örnek/deneme değeri gibi görünen alanlar (canlıya çıkmadan gerçek bilgiyle değiştirilmeli) */
+export async function ornekGibiAyarlar(): Promise<string[]> {
+  const a = await siteAyarlari();
+  const ornek = /ornek\.com|example\.|alanadi|000 00 00|xxx|ali veli|deneme|test|1234567890/i;
+  return AYAR_ALANLARI.filter((x) => x.anahtar !== "iade" && a[x.anahtar].trim() && ornek.test(a[x.anahtar])).map((x) => x.ad);
+}

@@ -17,6 +17,7 @@ import { paketDersleriKilitli } from "@/lib/dersErisimi";
 import { kendiYorumum, kisaAd, YORUM_ICIN_SINAV } from "@/lib/yorumlar";
 import { sql } from "@/lib/db";
 import { kimlikVarMi } from "@/lib/kimlik";
+import { hocaHesabiMi } from "@/lib/canliDers";
 import { GorevSatiri } from "@/app/takvim/Bilesenler";
 
 /** Öğrencinin en son açtığı ders notu (kaldığı yerden devam için) */
@@ -32,8 +33,8 @@ export const metadata: Metadata = { title: "Bugün · e-üni" };
 export default async function PanelSayfasi() {
   const oturum = await girisGerekli("/panel");
   const erisim = erisimVarMi(oturum);
-  // Üye olmayan öğrenci yalnızca paketleri (ve derslerin 1. haftasını) görür
-  if (!erisim) redirect("/uyelik");
+  // Akademisyen hesabı (öğrenci paketi yoksa) hoca paneline gider; üyeliği olmayan öğrenci ücretsiz deneme kartıyla paneli görür
+  if (!erisim && !adminMi(oturum) && (await hocaHesabiMi(oturum.kullaniciId))) redirect("/hoca");
   const [sinavlar, dersler, bolum, analiz, plan, defter, yorum, secim, sonNot] = await Promise.all([
     kullaniciSinavlari(oturum.kullaniciId, 100),
     tumDersler(),
@@ -67,6 +68,7 @@ export default async function PanelSayfasi() {
   const siradakiAdim: { ust: string; baslik: string; aciklama: string; href: string; dugme: string } =
     yarim ? { ust: "Yarım kalan sınav", baslik: `${dersAdi.get(yarim.dersId)?.ad ?? "Sınav"} · ${yarim.soruIdleri.length} soru`, aciklama: "Süre dolmadan kaldığın yerden devam et.", href: `/sinav/${yarim.id}`, dugme: "Sınava dön" }
     : paketSecimiBekliyor ? { ust: u.paketAd ?? "Paketin", baslik: `Paketinin ${u.dersSiniri} dersini seç`, aciklama: "Bu dönem aldığın dersleri seçip onayla; seçtiğin dersler tamamen açılır.", href: "/dersler/sec", dugme: "Derslerimi seç" }
+    : oturum.profil && !adminMi(oturum) && secim === null && !erisim ? { ust: "Ücretsiz deneme", baslik: "Derslerini seç, 1. haftalarını ücretsiz çalış", aciklama: "Bu dönem aldığın dersleri işaretle; her dersin ilk haftasının notunu oku ve testini çöz.", href: "/dersler/sec", dugme: "Derslerimi seç" }
     : oturum.profil && !adminMi(oturum) && secim === null ? { ust: "Hoş geldin", baslik: "Derslerini seç", aciklama: "Bu dönem aldığın dersleri işaretle; testler, plan ve Kampüs sana göre gelsin.", href: "/dersler/sec", dugme: "Derslerimi seç" }
     : bugunGorev ? { ust: "Bugünün sıradaki görevi", baslik: bugunGorev.baslik, aciklama: `${bugunGorev.dersAdi} · ~${bugunGorev.sureDk} dk · ${bugunGorev.aciklama}`, href: bugunGorev.href, dugme: "Başla" }
     : sonNot && sonNotDers ? { ust: "Kaldığın yerden devam", baslik: `${sonNotDers.ad} · ${sonNot.hafta}. hafta`, aciklama: "Notu kaldığın sayfadan oku, sonra haftanın testini çöz.", href: `/dersler/${sonNotDers.bolumId}/${sonNotDers.id}/hafta/${sonNot.hafta}`, dugme: "Devam et" }

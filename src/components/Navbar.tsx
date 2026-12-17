@@ -37,7 +37,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
         ...(kullanici.admin ? [{ href: "/admin", ad: "Yönetim" }] : []),
       ]
     : kullanici
-      ? [{ href: "/uyelik", ad: "Paketler" }, { href: "/dersler", ad: "Derslerim" }]
+      ? [{ href: "/panel", ad: "Bugün" }, { href: "/dersler", ad: "Derslerim" }, { href: "/uyelik", ad: "Paketler" }]
       : [{ href: "/uyelik", ad: "Paketler" }];
 
   const linkSinif = (href: string, mobil = false) =>
@@ -83,7 +83,7 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
     <header className="sticky top-0 z-40 border-b border-mavi-100 bg-yuzey/80 backdrop-blur-md">
         <div aria-hidden className="marka-serit" />
       <nav className="kapsayici flex h-16 items-center justify-between">
-        <Link href={uye ? "/panel" : kullanici ? "/uyelik" : "/"} aria-label={uye ? "e-üni · Ana sayfam" : "e-üni · Ana sayfa"}><Logo /></Link>
+        <Link href={kullanici ? "/panel" : "/"} aria-label={kullanici ? "e-üni · Ana sayfam" : "e-üni · Ana sayfa"}><Logo /></Link>
         <div className="hidden items-center gap-1 xl:flex">
           <ul className="flex items-center gap-0.5">
             {linkler.map((l) => <li key={l.href}><Link href={l.href} className={linkSinif(l.href)}>{l.ad}</Link></li>)}

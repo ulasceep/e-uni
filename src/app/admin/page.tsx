@@ -14,6 +14,7 @@ import { acikIstekler } from "@/lib/katalogIstek";
 import KatalogIstekleri from "@/components/admin/KatalogIstekleri";
 import KimlikIncelemesi from "@/components/admin/KimlikIncelemesi";
 import { sql } from "@/lib/db";
+import { eksikAyarlar, ornekGibiAyarlar } from "@/lib/siteAyarlari";
 import { bugunkuZiyaretci } from "@/lib/ziyaretler";
 import { bekleyenIstekSayisi } from "@/lib/icerikIstek";
 import { bekleyenYorumlar } from "@/lib/yorumlar";
@@ -22,13 +23,15 @@ import YorumOnayi from "@/components/admin/YorumOnayi";
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
 export default async function GenelBakis() {
-  const [s, gunluk, ai, istekler, kimlik, kaynaklar, icerikIstek, yorumlar, ziyaretci] = await Promise.all([
+  const [s, gunluk, ai, istekler, kimlik, kaynaklar, icerikIstek, yorumlar, ziyaretci, eksikKunye, ornekKunye] = await Promise.all([
     genelIstatistik(), gunlukKayitlar(30), notMaliyeti().catch(() => null), acikIstekler().catch(() => []),
     sql()<{ id: string; ad: string; universite: string }[]>`select id, ad || ' ' || soyad as ad, universite from profiller where kimlik_inceleme order by ad limit 50`.catch(() => []),
     kayitKaynaklari(30).catch(() => []),
     bekleyenIstekSayisi(),
     bekleyenYorumlar(),
     bugunkuZiyaretci(),
+    eksikAyarlar(),
+    ornekGibiAyarlar(),
   ]);
   const kartlar = [
     ...(ziyaretci !== null ? [{ ad: "Bugün ziyaretçi", deger: ziyaretci, alt: "Ayrıntı: Ziyaretçiler sekmesi", href: "/admin/ziyaretciler" }] : []),
@@ -52,6 +55,15 @@ export default async function GenelBakis() {
           return k.href ? <Link key={k.ad} href={k.href} className="kart transition hover:shadow-kabarik">{icerik}</Link> : <div key={k.ad} className="kart">{icerik}</div>;
         })}
       </div>
+
+      {(eksikKunye.length > 0 || ornekKunye.length > 0) && (
+        <p className="rounded-2xl bg-pembe px-4 py-2.5 text-sm text-pembe-koyu">
+          Site altında ve sözleşmelerde görünen şirket bilgileri kontrol edilmeli
+          {eksikKunye.length > 0 && <> · Boş: <b>{eksikKunye.join(", ")}</b></>}
+          {ornekKunye.length > 0 && <> · Örnek değer gibi görünüyor: <b>{ornekKunye.join(", ")}</b></>}
+          . <Link href="/admin/ayarlar" className="font-bold underline">Ayarları aç</Link>
+        </p>
+      )}
 
       {(icerikIstek.n > 0 || process.env.EPOSTA_KODU_GECICI_KAPALI === "1" || s.bekleyen_odeme > 0 || !paytrHazirMi() || !aiHazirMi() || !ikiAdimAcikMi() || process.env.SITE_SIFRESI) && (
         <div className="space-y-2">

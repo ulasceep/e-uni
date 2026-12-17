@@ -65,9 +65,10 @@ await test("Kayıt: e-postaya kod gider, yanlış kod reddedilir, doğru kodla h
   dogru(!r.ok(), "yanlış kod kabul edildi");
   r = await ctx.post("/api/kayit", { data: { ...kayitVerisi, kod } });
   esit(r.status(), 200, "doğru kod");
-  // Oturum açık ama üyelik yok: panel girişe değil paketlere yönlendirir
+  // Oturum açık ama üyelik yok: panel açılır ve ücretsiz denemeyi tanıtır
   r = await ctx.get("/panel");
-  dogru((r.headers().location ?? "").includes("/uyelik"), `kayıttan sonra yönlendirme: ${r.headers().location}`);
+  esit(r.status(), 200, `üyeliksiz panel (${r.headers().location ?? ""})`);
+  dogru((await r.text()).includes("Ücretsiz deneme"), "panelde ücretsiz deneme kartı yok");
 });
 
 console.log("\nBekleme listesi");
@@ -198,7 +199,10 @@ await test("Akademisyen başvurur; onaydan önce ders açamaz", async () => {
   await ctx3.post("/api/kayit", { data: kayit3 });
   const e = await sonEposta(eposta3, "kod");
   dogru(e, "hoca kayıt kodu gelmedi");
-  esit((await ctx3.post("/api/kayit", { data: { ...kayit3, kod: e.text.match(/\b\d{6}\b/)[0] } })).status(), 200, "hoca kaydı");
+  esit((await ctx3.post("/api/kayit", { data: { ...kayit3, tur: "hoca", kod: e.text.match(/\b\d{6}\b/)[0] } })).status(), 200, "hoca kaydı");
+  const [p] = await sql`select hesap_turu from profiller p join auth.users u on u.id = p.id where u.email = ${eposta3}`;
+  esit(p?.hesap_turu, "hoca", "hesap türü");
+  dogru(((await ctx3.get("/panel")).headers().location ?? "").includes("/hoca"), "hoca girişte hoca paneline gitmeli");
   esit((await ctx3.post("/api/hoca/basvuru", { data: { ...basvuru, yokProfil: "https://ornek.com/profil" } })).status(), 400, "YÖK dışı bağlantı");
   esit((await ctx3.post("/api/hoca/basvuru", { data: basvuru })).status(), 200, "başvuru");
   const r = await ctx3.post("/api/hoca/ders", { data: { ...canliDers, baslangic: new Date(Date.now() + 2 * 3600e3).toISOString() } });
@@ -244,6 +248,8 @@ await test("Bağlantı yalnızca dersten 30 dk önce açılır; iptalde iade lis
   esit((await ctx3.patch("/api/hoca/ders", { data: { id: canliId, iptal: true } })).status(), 200, "iptal");
   dogru((await (await ctx.get("/admin/canli")).text()).includes(canliSiparis), "iade listesinde sipariş yok");
   dogru(await sonEposta(eposta2, "iptal"), "öğrenciye iptal e-postası gitmedi");
+  esit((await ctx.post("/api/admin/canli", { data: { islem: "iade", siparisNo: canliSiparis } })).status(), 200, "iade işareti");
+  dogru(!(await (await ctx.get("/admin/canli")).text()).includes(canliSiparis), "iade edilen sipariş listede kalmamalı");
 });
 
 console.log("\nSınav ve yanlış defteri");

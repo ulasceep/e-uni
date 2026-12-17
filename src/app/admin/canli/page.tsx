@@ -4,6 +4,7 @@ import { tlYaz } from "@/lib/uyelik";
 import { HOCA_PAY_ORANI, canliFiyatKurus, hocaHakedisleri, iadeBekleyenler, tarihSaat, tumHocalar, yonetimCanliDersler } from "@/lib/canliDers";
 import CanliYonetimi from "./CanliYonetimi";
 import DersIptalButonu from "./DersIptalButonu";
+import IadeButonu from "./IadeButonu";
 
 export const metadata: Metadata = { title: "Canlı dersler · Yönetim · e-üni", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -54,14 +55,15 @@ export default async function CanliYonetimSayfasi() {
       {iadeler.length > 0 && (
         <section className="kart overflow-x-auto">
           <h2 className="text-lg font-bold">İade bekleyenler</h2>
-          <p className="mt-1 text-sm text-slate-600">İptal edilen derslere ya da aynı derse iki kez ödeme yapan öğrenciler. İadeyi PayTR panelinden sipariş numarasıyla yap.</p>
-          <table className="mt-4 w-full min-w-[560px] text-left text-sm">
-            <thead className="text-slate-500"><tr><th className="py-2 font-medium">Öğrenci</th><th className="font-medium">Ders</th><th className="font-medium">Sipariş no</th><th className="text-right font-medium">Tutar</th></tr></thead>
+          <p className="mt-1 text-sm text-slate-600">İptal edilen derslere ya da aynı derse iki kez ödeme yapan öğrenciler. İadeyi PayTR panelinden sipariş numarasıyla yap, sonra &quot;İade edildi&quot;ye bas: kayıt listeden çıkar ve gelirden düşülür.</p>
+          <table className="mt-4 w-full min-w-[640px] text-left text-sm">
+            <thead className="text-slate-500"><tr><th className="py-2 font-medium">Öğrenci</th><th className="font-medium">Ders</th><th className="font-medium">Sipariş no</th><th className="text-right font-medium">Tutar</th><th /></tr></thead>
             <tbody>
               {iadeler.map((i, n) => (
                 <tr key={n} className="border-t border-mavi-100">
                   <td className="py-2">{i.ogrenci}<span className="block text-xs text-slate-500">{i.eposta}</span></td><td>{i.ders}<span className="block text-xs text-slate-500">{i.neden}</span></td>
                   <td className="font-mono text-xs">{i.siparisNo ?? "—"}</td><td className="text-right tabular-nums">{tlYaz(i.tutarKurus)}</td>
+                  <td className="pl-3 text-right">{i.siparisNo && <IadeButonu siparisNo={i.siparisNo} />}</td>
                 </tr>
               ))}
             </tbody>

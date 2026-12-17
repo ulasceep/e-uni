@@ -2,7 +2,7 @@ import Link from "next/link";
 import Logo from "./Logo";
 import { siteAyarlari } from "@/lib/siteAyarlari";
 
-export default async function Footer() {
+export default async function Footer({ girisli }: { girisli: boolean }) {
   const a = await siteAyarlari();
   // E-ticaret künyesi (6563 sayılı Kanun): satıcı bilgileri
   const kunye = [a.unvan, a.adres, a.vergiDairesi && a.vergiNo ? `${a.vergiDairesi} V.D. ${a.vergiNo}` : "", a.mersis ? `MERSİS ${a.mersis}` : "", a.etbis ? `ETBİS ${a.etbis}` : ""].filter(Boolean);
@@ -27,9 +27,14 @@ export default async function Footer() {
         <div>
           <p className="font-bold">Hesap</p>
           <ul className="mt-2 space-y-1.5 text-sm text-slate-600">
-            <li><Link href="/kayit" className="hover:text-mavi-600">Üye Ol</Link></li>
-            <li><Link href="/giris" className="hover:text-mavi-600">Giriş Yap</Link></li>
-            <li><Link href="/panel" className="hover:text-mavi-600">Ana sayfam</Link></li>
+            {girisli ? (<>
+              <li><Link href="/panel" className="hover:text-mavi-600">Ana sayfam</Link></li>
+              <li><Link href="/profil" className="hover:text-mavi-600">Hesabım</Link></li>
+              <li><Link href="/uyelik" className="hover:text-mavi-600">Paketler</Link></li>
+            </>) : (<>
+              <li><Link href="/kayit" className="hover:text-mavi-600">Üye Ol</Link></li>
+              <li><Link href="/giris" className="hover:text-mavi-600">Giriş Yap</Link></li>
+            </>)}
           </ul>
         </div>
       </div>
