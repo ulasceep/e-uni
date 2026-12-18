@@ -1,10 +1,10 @@
 import "@fontsource/plus-jakarta-sans/500.css";
 import "@fontsource/plus-jakarta-sans/700.css";
 import "@fontsource/plus-jakarta-sans/800.css";
-import { AbsoluteFill, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Mete, MeteKafa } from "./Mete";
 
-// "Final sabahı" — 1080x1920, 30 fps, 32 sn. Sessiz; müzik Instagram'da eklenir.
+// "Final sabahı" — 1080x1920, 30 fps, ~36 sn. Seslendirme: public/final-sabahi-ses.mp3 (ElevenLabs, Dilara)
 const LACI = "#1b3558";
 const MAVI = "#1f6cba";
 const SEFTALI = "#f08a5d";
@@ -41,7 +41,7 @@ const YatakOdasi = () => {
   const sallan = k < 70 ? Math.sin(k * 2.2) * 8 : 0;
   const kalk = interpolate(k, [60, 85], [0, 1], sinir);
   return (
-    <Sahne uzunluk={120} arka="#dceeff">
+    <Sahne uzunluk={100} arka="#dceeff">
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
         <g transform="translate(540 1200) scale(1.12) translate(-585 -1150)">
         {/* pencere, sabah güneşi */}
@@ -87,7 +87,7 @@ const Sokak = () => {
   const kay = k * 9;
   const binalar = [0, 1, 2, 3, 4, 5, 6, 7];
   return (
-    <Sahne uzunluk={120} arka="#cfe6ff">
+    <Sahne uzunluk={115} arka="#cfe6ff">
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
         <circle cx={860} cy={640} r={70} fill="#ffe3a3" />
         {binalar.map((i) => {
@@ -124,7 +124,7 @@ const Sokak = () => {
 const Otobus = () => {
   const k = useCurrentFrame();
   const sars = Math.sin(k * 0.8) * 3;
-  const balon = spring({ frame: k - 30, fps: 30, config: { damping: 12 } });
+  const balon = spring({ frame: k - 60, fps: 30, config: { damping: 12 } });
   return (
     <Sahne uzunluk={120} arka="#ffe9dc">
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
@@ -165,7 +165,7 @@ const Salon = () => {
   const kagit = interpolate(k, [40, 70], [-400, 0], sinir);
   const ibre = k * 6;
   return (
-    <Sahne uzunluk={120} arka="#eaf2fb">
+    <Sahne uzunluk={95} arka="#eaf2fb">
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
         <rect x={140} y={560} width={800} height={340} rx={20} fill="#2f5a46" stroke="#c8a77d" strokeWidth={18} />
         <text x={540} y={760} textAnchor="middle" fontFamily={YAZI} fontWeight={700} fontSize={64} fill="#e8f3ec">MAT I · FİNAL</text>
@@ -198,10 +198,10 @@ const Salon = () => {
 // 5) Kâğıt yakın plan: 3. soru
 const Soru = () => {
   const k = useCurrentFrame();
-  const z = interpolate(k, [0, 120], [1, 1.12], sinir);
-  const kafa = spring({ frame: k - 55, fps: 30, config: { damping: 12 } });
+  const z = interpolate(k, [0, 156], [1, 1.12], sinir);
+  const kafa = spring({ frame: k - 85, fps: 30, config: { damping: 12 } });
   return (
-    <Sahne uzunluk={120} arka="#dfe9f5">
+    <Sahne uzunluk={156} arka="#dfe9f5">
       <div style={{ position: "absolute", left: 90, right: 90, top: 560, height: 820, background: "#fff", borderRadius: 24, boxShadow: "0 20px 50px rgba(27,53,88,0.15)", padding: 60, fontFamily: YAZI, transform: `scale(${z}) rotate(-1.5deg)` }}>
         <div style={{ fontSize: 34, color: "#7b8da3", fontWeight: 700 }}>MATEMATİK I · FİNAL SINAVI</div>
         <div style={{ height: 4, background: "#e3ebf5", margin: "24px 0 40px" }} />
@@ -222,7 +222,7 @@ const Soru = () => {
           <MeteKafa ifade="panik" kare={k} terler />
         </g>
       </svg>
-      <Yazi metin="Ve 3. soru..." />
+      <Yazi metin="Ve 3. soru..." basla={80} />
     </Sahne>
   );
 };
@@ -230,9 +230,9 @@ const Soru = () => {
 // 6) Dönüm noktası: Mete gülümsüyor, geri dönüş
 const Donum = () => {
   const k = useCurrentFrame();
-  const telefon = spring({ frame: k - 40, fps: 30, config: { damping: 14 } });
+  const telefon = spring({ frame: k - 55, fps: 30, config: { damping: 14 } });
   return (
-    <Sahne uzunluk={150} arka="#fff4ec">
+    <Sahne uzunluk={145} arka="#fff4ec">
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
         <g transform="translate(540 840) scale(2.3)">
           <circle r={88} fill="#ffe1cf" />
@@ -250,7 +250,7 @@ const Donum = () => {
         </div>
       </div>
       <Yazi metin="Mete gülümsedi." />
-      <Yazi metin="Çünkü bu soruyu daha önce yanlış yapmıştı." basla={40} y={430} />
+      <Yazi metin="Çünkü bu soruyu daha önce yanlış yapmıştı." basla={55} y={430} />
     </Sahne>
   );
 };
@@ -259,9 +259,9 @@ const Donum = () => {
 const Cozum = () => {
   const k = useCurrentFrame();
   const yaz = interpolate(k, [10, 50], [0, 1], sinir);
-  const tik = spring({ frame: k - 55, fps: 30, config: { damping: 10 } });
+  const tik = spring({ frame: k - 68, fps: 30, config: { damping: 10 } });
   return (
-    <Sahne uzunluk={90} arka="#dfe9f5">
+    <Sahne uzunluk={115} arka="#dfe9f5">
       <div style={{ position: "absolute", left: 90, right: 90, top: 700, height: 520, background: "#fff", borderRadius: 24, padding: 60, fontFamily: "Georgia, serif", color: LACI, boxShadow: "0 20px 50px rgba(27,53,88,0.15)" }}>
         <div style={{ fontSize: 50, fontWeight: 700, fontFamily: YAZI }}>3)</div>
         <div style={{ fontSize: 58, marginTop: 30, clipPath: `inset(0 ${(1 - yaz) * 100}% 0 0)` }}>0/0 → L'Hôpital → 0/0 →</div>
@@ -280,13 +280,13 @@ const Kapanis = () => {
   const logo = spring({ frame: k, fps, config: { damping: 13 } });
   const a = (b: number) => interpolate(k, [b, b + 15], [0, 1], sinir);
   return (
-    <Sahne uzunluk={150} arka="#f3f9ff">
+    <Sahne uzunluk={230} arka="#f3f9ff">
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 420, fontFamily: YAZI, textAlign: "center" }}>
         <Img src={staticFile("e-uni-logo.svg")} style={{ width: 640, transform: `scale(${logo})` }} />
         <div style={{ fontSize: 58, fontWeight: 800, color: LACI, marginTop: 80, padding: "0 90px", lineHeight: 1.25, opacity: a(20) }}>
           Yanlışların deftere düşer, zamanı gelince yeniden sorulur.
         </div>
-        <div style={{ marginTop: 70, display: "flex", flexDirection: "column", gap: 24, alignItems: "center", opacity: a(45) }}>
+        <div style={{ marginTop: 70, display: "flex", flexDirection: "column", gap: 24, alignItems: "center", opacity: a(128) }}>
           <div style={{ background: SEFTALI, color: "#fff", borderRadius: 999, padding: "22px 48px", fontSize: 46, fontWeight: 700 }}>Her dersin 1. haftası ücretsiz</div>
           <div style={{ fontSize: 44, color: MAVI, fontWeight: 700, marginTop: 10 }}>Link profilde</div>
         </div>
@@ -295,15 +295,16 @@ const Kapanis = () => {
   );
 };
 
-const SAHNELER: [React.FC, number][] = [
-  [YatakOdasi, 120],
-  [Sokak, 120],
-  [Otobus, 120],
-  [Salon, 120],
-  [Soru, 120],
-  [Donum, 150],
-  [Cozum, 90],
-  [Kapanis, 150],
+// [bileşen, uzunluk (kare), ses parçası: başlangıç sn, bitiş sn, sahne içinde gecikme (kare)]
+const SAHNELER: [React.FC, number, number, number, number][] = [
+  [YatakOdasi, 100, 0, 2.45, 9],
+  [Sokak, 115, 2.45, 5.8, 6],
+  [Otobus, 120, 5.8, 9.2, 6],
+  [Salon, 95, 9.2, 11.4, 6],
+  [Soru, 156, 11.4, 15.9, 3],
+  [Donum, 145, 15.9, 19.75, 15],
+  [Cozum, 115, 19.75, 23.2, 3],
+  [Kapanis, 230, 23.2, 29.88, 6],
 ];
 export const FINAL_SABAHI_SURE = SAHNELER.reduce((t, [, u]) => t + u, 0);
 
@@ -311,10 +312,13 @@ export const FinalSabahi = () => {
   let bas = 0;
   return (
     <AbsoluteFill style={{ background: "#f3f9ff" }}>
-      {SAHNELER.map(([S, u], i) => {
+      {SAHNELER.map(([S, u, sesBas, sesSon, gecikme], i) => {
         const el = (
           <Sequence key={i} from={bas} durationInFrames={u}>
             <S />
+            <Sequence from={gecikme}>
+              <Audio src={staticFile("final-sabahi-ses.mp3")} trimBefore={Math.round(sesBas * 30)} trimAfter={Math.round(sesSon * 30)} />
+            </Sequence>
           </Sequence>
         );
         bas += u;
