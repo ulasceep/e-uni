@@ -53,3 +53,31 @@ Metinler videodaki sahnelere göre saniye saniye ayarlandı. Rahat bir hızla (s
 | 2,6 / 7,6 / 12,6 / 17,6 / 22,6 | "Bir!" · "İki!" · "Üç!" · "Dört!" · "Son soru!" |
 | her sorunun 3,5. saniyesi | "Cevap!" |
 | 27,8–30,5 | Kaç tane bildin? Yoruma yaz. |
+
+## 10 · Final sabahı (çizgi film, 33 sn)
+Ton: ilk yarı hafif telaşlı, 3. soruda bir an sus, "Mete gülümsedi"den sonra rahat ve sıcak.
+
+| Saniye | Sahne | Metin |
+|---|---|---|
+| 0–4 | Çalar saat | Bu Mete. Bugün Matematik Bir finali. |
+| 4–8 | Sokakta koşu | Yedi kırk. Otobüs kalkmak üzere. Koş Mete! |
+| 8–12 | Otobüs | Aklında tek bir soru var: Ya o limit çıkarsa? |
+| 12–16 | Sınav salonu | Dokuz. Sınav başladı. |
+| 16–20 | 3. soru | Birinci soru tamam. İkinci tamam. Ve üçüncü soru… |
+| 20,7–25 | Gülümseme | Mete gülümsedi. Çünkü bu soruyu daha önce yanlış yapmıştı. |
+| 25–28 | Çözüm | e-üni ona tekrar sormuştu. Bu sefer biliyordu. |
+| 28–33 | Kapanış | Yanlışların deftere düşer, zamanı gelince yeniden sorulur. İlk hafta ücretsiz, link profilde. |
+
+ElevenLabs'e tek parça yapıştırılacak metin (Dilara sesi). `<break>` etiketleri sahne aralarındaki susmalardır:
+
+```
+Bu Mete. Bugün Matematik Bir finali. <break time="1.2s" />
+Yedi kırk. Otobüs kalkmak üzere. Koş Mete! <break time="1.0s" />
+Aklında tek bir soru var: Ya o limit çıkarsa? <break time="1.0s" />
+Dokuz. Sınav başladı. <break time="1.8s" />
+Birinci soru tamam. İkinci tamam. Ve üçüncü soru... <break time="1.5s" />
+Mete gülümsedi. <break time="0.4s" /> Çünkü bu soruyu daha önce yanlış yapmıştı. <break time="0.5s" />
+e üni ona tekrar sormuştu. Bu sefer biliyordu. <break time="0.6s" />
+Yanlışların deftere düşer, zamanı gelince yeniden sorulur. İlk hafta ücretsiz, link profilde.
+```
+Not: ElevenLabs'te "e-üni" yanlış okunursa "e üni" yaz (yukarıdaki gibi). "Matematik I" yerine "Matematik Bir" yazıldı.
