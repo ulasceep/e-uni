@@ -3,10 +3,10 @@ import "@fontsource/plus-jakarta-sans/700.css";
 import "@fontsource/plus-jakarta-sans/800.css";
 import "@fontsource/caveat/500.css";
 import "@fontsource/caveat/700.css";
-import { AbsoluteFill, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, Easing } from "remotion";
+import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, Easing } from "remotion";
 import { DENIZ, EMRE, GOREVLI, Kafa, Kisi, ULAS, ZEYNEP, Zarf } from "./Karakter";
 
-// "Sakın açma" — 1080x1920, 30 fps, 45 sn. Marka: lacivert #1b3558, mavi #1f6cba, şeftali #f08a5d
+// "Sakın açma" — 1080x1920, 30 fps, ~55 sn. Seslendirme: public/sakin-acma-ses.mp3 (ElevenLabs, Dilara). Marka: lacivert #1b3558, mavi #1f6cba, şeftali #f08a5d
 const LACI = "#1b3558";
 const MAVI = "#1f6cba";
 const SEFTALI = "#f08a5d";
@@ -86,7 +86,7 @@ const KapiAlti = ({ uzunluk = 100 }: { uzunluk?: number }) => {
         <DijitalSaat saat="03:12" x={540} y={170} />
       </svg>
       <Vinyet guc={0.7} />
-      <Yazi metin="Gece 03:12. Kapının altından bir zarf girdi." basla={40} koyu y={1650} />
+      <Yazi metin="Gece 03:12. Kapının altından bir zarf girdi." basla={15} koyu y={1650} />
     </Sahne>
   );
 };
@@ -95,8 +95,8 @@ const KapiAlti = ({ uzunluk = 100 }: { uzunluk?: number }) => {
 const Uyanis = ({ uzunluk = 125 }: { uzunluk?: number }) => {
   const k = useCurrentFrame();
   const kalk = interpolate(k, [10, 30], [0, 1], yumusak);
-  const yakin = k >= 55;
-  const z = spring({ frame: k - 55, fps: 30, config: { damping: 18 } });
+  const yakin = k >= 75;
+  const z = spring({ frame: k - 75, fps: 30, config: { damping: 18 } });
   return (
     <Sahne uzunluk={uzunluk} arka="#121b31">
       {!yakin ? (
@@ -349,7 +349,7 @@ const Acilis = ({ uzunluk = 100 }: { uzunluk?: number }) => {
         <ellipse cx={780} cy={1390} rx={34} ry={44} fill={ULAS.ten} opacity={0.95} />
       </svg>
       <Vinyet guc={0.75} />
-      <Yazi metin="O gece, aynı saatte, dayanamadı." basla={20} koyu y={230} />
+      <Yazi metin="O gece, aynı saatte, dayanamadı." basla={6} koyu y={230} />
     </Sahne>
   );
 };
@@ -367,15 +367,15 @@ const NOT_SATIRLARI = [
 ];
 const Not = ({ uzunluk = 280 }: { uzunluk?: number }) => {
   const k = useCurrentFrame();
-  const satirSure = 27;
+  const bas = [13, 90, 129, 168, 204, 256, 285, 318, 354];
   const zoom = interpolate(k, [0, uzunluk], [1, 1.1], sinir);
-  const imza = interpolate(k, [NOT_SATIRLARI.length * satirSure + 10, NOT_SATIRLARI.length * satirSure + 40], [0, 1], sinir);
+  const imza = interpolate(k, [bas[8], bas[8] + 25], [0, 1], sinir);
   return (
     <Sahne uzunluk={uzunluk} arka="#24180f">
       <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 35%, rgba(255,214,150,.35) 0%, rgba(0,0,0,0) 65%)" }} />
       <div style={{ position: "absolute", left: 80, right: 80, top: 330, bottom: 300, background: "#fffdf6", borderRadius: 8, boxShadow: "0 30px 60px rgba(0,0,0,.45)", transform: `rotate(-1.5deg) scale(${zoom})`, padding: "80px 70px", backgroundImage: "repeating-linear-gradient(#fffdf6 0 78px, #dfe7f2 78px 81px)", backgroundPosition: "0 52px" }}>
         {NOT_SATIRLARI.map((s, i) => {
-          const a = interpolate(k, [i * satirSure + 6, i * satirSure + satirSure], [0, 100], sinir);
+          const a = interpolate(k, [bas[i], bas[i] + Math.min(30, bas[i + 1] - bas[i])], [0, 100], sinir);
           const vurgu = s === "Sen kalma.";
           return (
             <div key={i} style={{ fontFamily: EL, fontWeight: 700, fontSize: vurgu ? 92 : 70, lineHeight: "81px", color: vurgu ? "#c2412d" : "#22314f", clipPath: `inset(0 ${100 - a}% 0 0)`, whiteSpace: "nowrap", marginTop: vurgu ? 20 : 0 }}>
@@ -410,7 +410,7 @@ const Takvim = ({ uzunluk = 100 }: { uzunluk?: number }) => {
           <ellipse cx={0} cy={232} rx={250} ry={56} fill="none" stroke="#c2412d" strokeWidth={6} strokeDasharray={1200} strokeDashoffset={1200 * (1 - daire)} />
         </g>
         <g transform="translate(540 1470) scale(2.2)">
-          <Kafa g={ULAS} ifade={k < 45 ? "saskin" : "gulumse"} kare={k} />
+          <Kafa g={ULAS} ifade={k < 75 ? "saskin" : "gulumse"} kare={k} />
         </g>
         <rect x={300} y={1600} width={480} height={400} rx={120} fill={ULAS.ust} />
       </svg>
@@ -445,10 +445,10 @@ const Tanitim = ({ uzunluk = 125 }: { uzunluk?: number }) => {
             ))}
           </div>
         </div>
-        <div style={{ marginTop: 56, fontSize: 46, fontWeight: 800, color: LACI, textAlign: "center", padding: "0 90px", lineHeight: 1.25, opacity: g(55) }}>
+        <div style={{ marginTop: 56, fontSize: 46, fontWeight: 800, color: LACI, textAlign: "center", padding: "0 90px", lineHeight: 1.25, opacity: g(10) }}>
           Sınav tarihini gir, her gün ne çalışacağın hazır.
         </div>
-        <div style={{ marginTop: 30, background: SEFTALI, color: "#fff", borderRadius: 999, padding: "18px 42px", fontSize: 40, fontWeight: 700, opacity: g(75) }}>Her dersin 1. haftası ücretsiz · Link profilde</div>
+        <div style={{ marginTop: 30, background: SEFTALI, color: "#fff", borderRadius: 999, padding: "18px 42px", fontSize: 40, fontWeight: 700, opacity: g(120) }}>Her dersin 1. haftası ücretsiz · Link profilde</div>
       </AbsoluteFill>
     </Sahne>
   );
@@ -489,17 +489,18 @@ const BirYilSonra = ({ uzunluk = 125 }: { uzunluk?: number }) => {
   );
 };
 
-const SAHNELER: [React.FC<{ uzunluk?: number }>, number][] = [
-  [KapiAlti, 100],
-  [Uyanis, 125],
-  [Supheliler, 150],
-  [ErtesiGun, 150],
-  [Kantin, 150],
-  [Acilis, 100],
-  [Not, 280],
-  [Takvim, 100],
-  [Tanitim, 125],
-  [BirYilSonra, 125],
+// [bileşen, uzunluk (kare), ses: başlangıç sn, bitiş sn, sahne içi gecikme (kare)]
+const SAHNELER: [React.FC<{ uzunluk?: number }>, number, number, number, number][] = [
+  [KapiAlti, 135, 0, 3.85, 12],
+  [Uyanis, 170, 3.85, 8.7, 10],
+  [Supheliler, 145, 8.7, 12.55, 6],
+  [ErtesiGun, 135, 12.55, 16.45, 6],
+  [Kantin, 132, 16.45, 20.4, 6],
+  [Acilis, 108, 20.4, 23.4, 6],
+  [Not, 372, 23.4, 35.2, 6],
+  [Takvim, 122, 35.2, 38.8, 6],
+  [Tanitim, 200, 38.8, 44.95, 6],
+  [BirYilSonra, 150, 44.95, 48.51, 10],
 ];
 export const SAKIN_ACMA_SURE = SAHNELER.reduce((t, [, u]) => t + u, 0);
 
@@ -507,10 +508,13 @@ export const SakinAcma = () => {
   let bas = 0;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {SAHNELER.map(([S, u], i) => {
+      {SAHNELER.map(([S, u, sesBas, sesSon, gecikme], i) => {
         const el = (
           <Sequence key={i} from={bas} durationInFrames={u}>
             <S uzunluk={u} />
+            <Sequence from={gecikme}>
+              <Audio src={staticFile("sakin-acma-ses.mp3")} trimBefore={Math.round(sesBas * 30)} trimAfter={Math.round(sesSon * 30)} />
+            </Sequence>
           </Sequence>
         );
         bas += u;
