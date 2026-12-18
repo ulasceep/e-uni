@@ -81,3 +81,34 @@ e üni ona tekrar sormuştu. Bu sefer biliyordu. <break time="0.6s" />
 Yanlışların deftere düşer, zamanı gelince yeniden sorulur. İlk hafta ücretsiz, link profilde.
 ```
 Not: ElevenLabs'te "e-üni" yanlış okunursa "e üni" yaz (yukarıdaki gibi). "Matematik I" yerine "Matematik Bir" yazıldı.
+
+## 11 · Sakın açma (çizgi film, 45 sn)
+Ton: gizemli ve fısıltıya yakın başla; not kısmında yavaş ve sıcak; sonda sakin.
+Video seslendirmeye göre yeniden ayarlanacak; aşağıdaki saniyeler yaklaşıktır.
+
+| Saniye | Sahne | Metin |
+|---|---|---|
+| 0–3,3 | Kapının altı | Gece üçü on iki geçe, kapının altından bir zarf girdi. |
+| 3,3–7,5 | Ulaş uyanıyor, zarf | Üstünde Ulaş'ın adı vardı. Ve iki kelime: Sakın açma. |
+| 7,5–12,5 | Şüpheliler panosu | Ulaş bütün gece aynı şeyi düşündü: Kim bıraktı? |
+| 12,5–17,5 | Ertesi gün | Ertesi gün zarf hiç yanından ayrılmadı. Derste bile. |
+| 17,5–22,5 | Kantin | Herkesin bir tahmini vardı. Ama kimse açmasını söylemedi. |
+| 22,5–25,8 | Gece, zarf açılıyor | O gece, aynı saatte, dayanamadı. |
+| 25,8–35 | Not | Sakın açma dedim, yine de açtın. Ben de her şeyi son geceye bırakan biriydim. Bu odada kaldım. Matematik Bir'den de kaldım. Sen kalma. Hafta hafta çalış, yanlışlarını sakla. |
+| 35–38,3 | Takvim | Ulaş'ın on dört haftası vardı. Ve artık bir planı. |
+| 38,3–42,5 | e-üni | Sınav tarihini gir, her gün ne çalışacağın hazır olsun. İlk hafta ücretsiz, link profilde. |
+| 42,5–45 | Bir yıl sonra | Bir yıl sonra. Gece üçü on iki geçe. |
+
+ElevenLabs metni (Dilara):
+```
+Gece üçü on iki geçe, kapının altından bir zarf girdi.
+Üstünde Ulaş'ın adı vardı. Ve iki kelime: Sakın açma.
+Ulaş bütün gece aynı şeyi düşündü: Kim bıraktı?
+Ertesi gün zarf hiç yanından ayrılmadı. Derste bile.
+Herkesin bir tahmini vardı. Ama kimse açmasını söylemedi.
+O gece, aynı saatte, dayanamadı.
+Sakın açma dedim, yine de açtın. Ben de her şeyi son geceye bırakan biriydim. Bu odada kaldım. Matematik Bir'den de kaldım. Sen kalma. Hafta hafta çalış, yanlışlarını sakla.
+Ulaş'ın on dört haftası vardı. Ve artık bir planı.
+Sınav tarihini gir, her gün ne çalışacağın hazır olsun. İlk hafta ücretsiz, link profilde.
+Bir yıl sonra. Gece üçü on iki geçe.
+```
