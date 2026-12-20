@@ -4,7 +4,7 @@ import { OTURUM_CEREZI } from "@/lib/supabase/ayar";
 import { ONIZLEME_CEREZI, onizlemeCerezi, onizlemeSifresi, sabitZamanliEsit } from "@/lib/onizleme";
 
 // Giriş gerektirmeyen sayfalar
-const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth", "/eposta-iptal", "/rehber"];
+const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth", "/eposta-iptal", "/rehber", "/akademisyen"];
 const ACIK_API = ["/api/kayit", "/api/giris", "/api/giris/dogrula", "/api/giris/yeniden", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum", "/api/eposta-iptal", "/api/onizleme"];
 // Tarayıcının kendiliğinden (çerez/şifre olmadan) istediği dosyalar ve zamanlanmış görevler.
 // Zamanlanmış görevler kendi gizli anahtarıyla (CRON_SECRET) korunur.

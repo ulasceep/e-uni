@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
+import { yonetimKaydi } from "@/lib/yonetimKaydi";
 import { sql } from "@/lib/db";
 import { kodDuzelt } from "@/lib/indirim";
 import { DAVET_ETIKETI } from "@/lib/davet";
@@ -21,13 +22,15 @@ const Istek = z.discriminatedUnion("islem", [
 
 /** Yönetici indirim kodu ekler ya da açıp kapatır (kullanılmış kod silinmez, kapatılır) */
 export async function POST(req: Request) {
-  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
+  const yonetici = await adminDogrula();
+  if (!yonetici) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
   const s = Istek.safeParse(await req.json().catch(() => null));
   if (!s.success) return NextResponse.json({ hata: s.error.issues[0]?.path.includes("kod") ? "Kod 3-30 karakter olmalı; yalnızca harf, rakam ve tire." : "Formu kontrol et." }, { status: 400 });
   const d = s.data;
   const db = sql();
   if (d.islem === "durum") {
     await db`update indirim_kodlari set aktif = ${d.aktif} where kod = ${d.kod}`;
+    await yonetimKaydi(yonetici, "indirim-durum", d.kod, { aktif: d.aktif });
     return NextResponse.json({ tamam: true });
   }
   if (d.kod === DAVET_ETIKETI) return NextResponse.json({ hata: "Bu ad arkadaş davetleri için ayrıldı, başka bir kod yaz." }, { status: 400 });
@@ -41,5 +44,6 @@ export async function POST(req: Request) {
     values (${d.kod}, ${oran}, ${tutarKurus}, ${d.paketler.length ? d.paketler : null}, ${sonTarih}, ${d.kullanimSiniri}, ${d.aciklama || null})
     on conflict (kod) do nothing returning kod`;
   if (!eklendi.length) return NextResponse.json({ hata: "Bu kod zaten var." }, { status: 409 });
+  await yonetimKaydi(yonetici, "indirim-ekle", d.kod, { tur: d.tur, deger: d.deger });
   return NextResponse.json({ tamam: true });
 }

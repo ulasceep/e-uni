@@ -18,6 +18,7 @@ const SEKMELER = [
   { href: "/admin/canli", ad: "Canlı dersler" },
   { href: "/admin/duyurular", ad: "Duyurular" },
   { href: "/admin/ayarlar", ad: "Ayarlar" },
+  { href: "/admin/kayitlar", ad: "İşlem kaydı" },
   { href: "/admin/kampus", ad: "Kampüs" },
 ];
 

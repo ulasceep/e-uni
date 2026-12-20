@@ -51,6 +51,12 @@ await test("Giriş yapmadan panel açılmaz, girişe yönlendirir", async () => 
   dogru([302, 303, 307, 308].includes(r.status()), `durum ${r.status()}`);
   dogru((r.headers().location ?? "").includes("/giris"), `yönlendirme: ${r.headers().location}`);
 });
+await test("Akademisyen tanıtım sayfası herkese açık", async () => {
+  const r = await anonim.get("/akademisyen");
+  esit(r.status(), 200, "akademisyen sayfası");
+  const m = await r.text();
+  dogru(m.includes("%70") && m.includes("/kayit?tur=hoca"), "pay oranı ya da başvuru bağlantısı yok");
+});
 await test("Üye ol sayfası öğrenci ve akademisyen seçeneği sunar", async () => {
   const metin = await (await anonim.get("/kayit")).text();
   dogru(metin.includes("Öğrenciyim") && metin.includes("Akademisyenim"), "seçenekler yok");
@@ -252,6 +258,46 @@ await test("Bağlantı yalnızca dersten 30 dk önce açılır; iptalde iade lis
   dogru(!(await (await ctx.get("/admin/canli")).text()).includes(canliSiparis), "iade edilen sipariş listede kalmamalı");
 });
 
+await test("İade işareti yönetim kaydına ve ödemeler sayfasındaki iade süzgecine düşer", async () => {
+  dogru(canliSiparis, "ödeme yapılamadığı için atlandı");
+  const [{ n }] = await sql`select count(*)::int as n from yonetim_kayitlari where islem = 'iade' and hedef = ${canliSiparis}`;
+  esit(n, 1, "iade kaydı");
+  const sayfa = await (await ctx.get("/admin/odemeler?durum=iade")).text();
+  dogru(sayfa.includes(canliSiparis) && sayfa.includes("İade edildi"), "iade süzgecinde sipariş yok");
+  const kayitlar = await ctx.get("/admin/kayitlar?islem=iade");
+  esit(kayitlar.status(), 200, "işlem kaydı sayfası");
+  dogru((await kayitlar.text()).includes(canliSiparis), "işlem kaydı sayfasında sipariş yok");
+  esit((await ctx2.get("/admin/kayitlar")).status() === 200, false, "öğrenci işlem kaydını açamaz");
+});
+let canliId2;
+await test("Ders 24 saat içindeyse hatırlatma e-postası bir kez gider", async () => {
+  const r = await ctx3.post("/api/hoca/ders", { data: { ...canliDers, baslik: "Final öncesi histoloji soru çözümü", baslangic: new Date(Date.now() + 3 * 3600e3).toISOString() } });
+  canliId2 = (await r.json()).id;
+  esit(r.status(), 200, "ikinci ders");
+  const b = await ctx2.post("/api/odeme/baslat", { data: { canli: canliId2, telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true } });
+  const sip = (await b.json()).siparisNo;
+  const hash = createHmac("sha256", PAYTR_KEY).update(sip + PAYTR_SALT + "success" + 15000).digest("base64");
+  esit(await (await paytrBildirimi(sip, 15000, hash)).text(), "OK", "bildirim");
+  const c = await anonim.get("/api/cron/hatirlatma", { headers: { authorization: "Bearer test-cron" } });
+  esit(c.status(), 200, "cron");
+  dogru((await c.json()).canli?.eposta >= 1, "hatırlatma sayısı");
+  const e = await sonEposta(eposta2, "Hatırlatma");
+  dogru(e && e.text.includes("calendar.google.com"), "takvim bağlantılı hatırlatma gelmedi");
+  const tekrar = await (await anonim.get("/api/cron/hatirlatma", { headers: { authorization: "Bearer test-cron" } })).json();
+  esit(tekrar.canli?.ders ?? 0, 0, "ikinci çalıştırmada tekrar gönderim");
+});
+await test("Yönetici hocaya ödemeyi işaretler; hoca panelinde ödendi görünür", async () => {
+  dogru(canliId2, "ders açılamadığı için atlandı");
+  const [{ id: hocaId }] = await sql`select id from auth.users where email = ${eposta3}`;
+  const [{ ay }] = await sql`select to_char(baslangic at time zone 'Europe/Istanbul', 'YYYY-MM') as ay from canli_dersler where id = ${canliId2}`;
+  esit((await ctx2.post("/api/admin/canli", { data: { islem: "hocaOdeme", hocaId, ay, aciklama: "" } })).status(), 401, "öğrenci işaretleyemez");
+  esit((await ctx.post("/api/admin/canli", { data: { islem: "hocaOdeme", hocaId, ay, aciklama: "Dekont 123" } })).status(), 200, "ödeme işareti");
+  const [o] = await sql`select coalesce(sum(tutar_kurus), 0)::int as n from hoca_odemeleri where hoca_id = ${hocaId} and ay = ${ay}`;
+  esit(o.n, 10500, "ödenen tutar (iade edilen kayıt hariç)");
+  esit((await ctx.post("/api/admin/canli", { data: { islem: "hocaOdeme", hocaId, ay, aciklama: "" } })).status(), 400, "mükerrer ödeme");
+  dogru((await (await ctx3.get("/hoca")).text()).includes("Ödendi"), "hoca panelinde ödendi yok");
+});
+
 console.log("\nSınav ve yanlış defteri");
 // Katalogdaki ders kimliği ve soruların saklandığı ortak içerik kimliği
 const dersId = "hemsirelik-histoloji", icerikId = "ortak-histoloji";
@@ -263,8 +309,17 @@ await test("Sınav oluşturulur ve bitirilince yanlışlar deftere girer", async
   const dogrular = new Map((await sql`select id, dogru, siklar from sorular where id = any(${s.soru_idleri})`).map((x) => [x.id, x]));
   // Hepsini yanlış cevapla
   const cevaplar = s.soru_idleri.map((id) => ({ soruId: id, secim: (dogrular.get(id).dogru + 1) % dogrular.get(id).siklar.length }));
+  // Sınav sırasında cevaplar sunucuya taslak olarak kaydedilir ve geri okunur
+  const taslak = Object.fromEntries(cevaplar.slice(0, 3).map((c) => [c.soruId, c]));
+  esit((await ctx.put(`/api/sinav/${j.id}/taslak`, { data: { cevaplar: { ...taslak, sahte: { soruId: "sahte", secim: 1 } } } })).status(), 200, "taslak kaydı");
+  esit((await ctx2.get(`/api/sinav/${j.id}/taslak`)).status(), 404, "başkasının taslağı");
+  const geri = await (await ctx.get(`/api/sinav/${j.id}/taslak`)).json();
+  esit(Object.keys(geri.cevaplar ?? {}).length, 3, "taslaktaki cevap sayısı (geçersiz soru atılır)");
   r = await ctx.post(`/api/sinav/${j.id}/bitir`, { data: { cevaplar } });
   esit(r.status(), 200, "sınav bitirme");
+  const [{ t }] = await sql`select count(*)::int as t from sinav_taslaklari where sinav_id = ${j.id}`;
+  esit(t, 0, "bitince taslak silinmeli");
+  esit((await ctx.put(`/api/sinav/${j.id}/taslak`, { data: { cevaplar: taslak } })).status(), 409, "bitmiş sınava taslak");
   const [{ n }] = await sql`select count(*)::int as n from yanlis_defteri y join auth.users u on u.id = y.kullanici_id where u.email = ${eposta}`;
   esit(n, s.soru_idleri.length, "defterdeki soru sayısı");
 });

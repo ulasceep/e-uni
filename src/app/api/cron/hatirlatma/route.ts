@@ -6,6 +6,7 @@ import { sahipsizGorselleriSil } from "@/lib/kampus";
 import { notTemizligi } from "@/lib/notAsistani";
 import { kullaniciOturumu } from "@/lib/uyelik";
 import { trGun } from "@/lib/zaman";
+import { canliHatirlatmalariGonder } from "@/lib/canliDers";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -18,7 +19,10 @@ export async function GET(req: Request) {
   const temizlik = await notTemizligi().catch((e) => { console.error("Not temizliği:", e); return null; });
   await hizSayaclariniTemizle().catch(() => 0);
   await sahipsizGorselleriSil().catch((e) => console.error("Sahipsiz fotoğraf temizliği:", e));
-  if (!pushHazirMi()) return NextResponse.json({ atlandi: "Bildirim anahtarları tanımlı değil.", temizlik });
+  // Önümüzdeki 24 saatte başlayacak canlı dersler için e-posta + telefon bildirimi (her öğrenciye bir kez)
+  const site = (process.env.NEXT_PUBLIC_SITE_URL || new URL(req.url).origin).replace(/\/$/, "");
+  const canli = await canliHatirlatmalariGonder(site).catch((e) => { console.error("Canlı ders hatırlatması:", e); return null; });
+  if (!pushHazirMi()) return NextResponse.json({ atlandi: "Bildirim anahtarları tanımlı değil.", temizlik, canli });
 
   const bugun = trGun();
   const baslangic = Date.now();
@@ -45,5 +49,5 @@ export async function GET(req: Request) {
       if (Date.now() - baslangic > 45_000) break;
     }
   }
-  return NextResponse.json({ tamam: true, kullanici, gonderilen, sessiz, temizlik });
+  return NextResponse.json({ tamam: true, kullanici, gonderilen, sessiz, temizlik, canli });
 }

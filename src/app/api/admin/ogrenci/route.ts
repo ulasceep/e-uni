@@ -1,8 +1,8 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
+import { yonetimKaydi } from "@/lib/yonetimKaydi";
 import { sql } from "@/lib/db";
-import { oturumGetir } from "@/lib/uyelik";
 import { bolumGetir } from "@/lib/depo";
 
 // Öğrencinin rolünü değiştirir veya üyeliğini sonlandırır
@@ -17,16 +17,17 @@ const Istek = z.discriminatedUnion("islem", [
 ]);
 
 export async function POST(req: Request) {
-  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 403 });
+  const yonetici = await adminDogrula();
+  if (!yonetici) return NextResponse.json({ hata: "Yetkisiz." }, { status: 403 });
   const s = Istek.safeParse(await req.json().catch(() => null));
   if (!s.success) return NextResponse.json({ hata: "Geçersiz istek." }, { status: 400 });
   const db = sql();
   if (s.data.islem === "rol") {
-    const ben = await oturumGetir();
-    if (ben?.kullaniciId === s.data.kullaniciId && s.data.rol !== "admin") {
+    if (yonetici.kullaniciId === s.data.kullaniciId && s.data.rol !== "admin") {
       return NextResponse.json({ hata: "Kendi yönetici yetkini kaldıramazsın." }, { status: 400 });
     }
     await db`update profiller set rol = ${s.data.rol} where id = ${s.data.kullaniciId}`;
+    await yonetimKaydi(yonetici, "rol", s.data.kullaniciId, { rol: s.data.rol });
   } else if (s.data.islem === "okul") {
     const d = s.data;
     if (!(await bolumGetir(d.bolumId))) return NextResponse.json({ hata: "Bölüm bulunamadı." }, { status: 400 });
@@ -37,11 +38,13 @@ export async function POST(req: Request) {
                  bolum_ozel_ad = case when ${d.bolumId} like 'diger-%' then bolum_ozel_ad else null end
                where id = ${d.kullaniciId}`;
     });
+    await yonetimKaydi(yonetici, "okul-duzelt", d.kullaniciId, { universite: d.universite, bolumId: d.bolumId, sinif: d.sinif });
   } else {
     // Aktif ve ileri tarihli üyelikleri şimdi bitir (iade vb. durumlar için)
     // Sırada bekleyen (başlangıcı ileride) üyelik de geçmişe çekilir; yoksa o gün kısa süreliğine aktifleşirdi
     await db`update uyelikler set baslangic = least(baslangic, now() - interval '1 second'), bitis = now()
              where kullanici_id = ${s.data.kullaniciId} and bitis > now()`;
+    await yonetimKaydi(yonetici, "uyelik-bitir", s.data.kullaniciId);
   }
   return NextResponse.json({ tamam: true });
 }

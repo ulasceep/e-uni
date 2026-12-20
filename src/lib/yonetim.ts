@@ -78,14 +78,32 @@ export type OdemeSatiri = {
   eposta: string | null; ad_soyad: string | null;
 };
 
+/** durum: basarili | bekliyor | basarisiz | iade (iade edildi diye işaretlenenler) */
 export async function odemeler(p: { durum?: string; sayfa: number; boyut: number }) {
-  const satirlar = await sql()<(OdemeSatiri & { kullanici_id: string | null; toplam: number })[]>`
-    select o.merchant_oid, o.paket_ad, o.tutar_kurus, o.durum, o.saglayici, o.olusturulma, o.kullanici_id,
+  const db = sql();
+  const iadeVar = await iadeKolonuVar();
+  const iadeSutunu = iadeVar ? db`o.iade_tarihi` : db`null::timestamptz`;
+  const filtre = p.durum === "iade" ? (iadeVar ? db`o.iade_tarihi is not null` : db`false`) : p.durum ? db`o.durum = ${p.durum}` : db`true`;
+  const satirlar = await db<(OdemeSatiri & { kullanici_id: string | null; iade_tarihi: Date | null; toplam: number })[]>`
+    select o.merchant_oid, o.paket_ad, o.tutar_kurus, o.durum, o.saglayici, o.olusturulma, o.kullanici_id, ${iadeSutunu} as iade_tarihi,
       u.email as eposta, pr.ad || ' ' || pr.soyad as ad_soyad, count(*) over ()::int as toplam
     from odemeler o left join auth.users u on u.id = o.kullanici_id left join profiller pr on pr.id = o.kullanici_id
-    where (${p.durum ?? null}::text is null or o.durum = ${p.durum ?? null})
+    where ${filtre}
     order by o.olusturulma desc limit ${p.boyut} offset ${(p.sayfa - 1) * p.boyut}`;
   return { satirlar, toplam: satirlar[0]?.toplam ?? 0 };
+}
+
+export type OdemeOzeti = { adet: number; brutKurus: number; iadeAdet: number; iadeKurus: number; netKurus: number };
+/** Başarılı ödemelerin toplamı, iade edilenler ve net gelir; ay verilirse (YYYY-AA, Türkiye saati) yalnızca o ay */
+export async function odemeOzeti(ay?: string): Promise<OdemeOzeti> {
+  const db = sql();
+  const iade = (await iadeKolonuVar()) ? db`o.iade_tarihi is not null` : db`false`;
+  const [r] = await db<{ adet: number; brut: number; iade_adet: number; iade: number }[]>`
+    select count(*)::int as adet, coalesce(sum(o.tutar_kurus), 0)::bigint::int as brut,
+      count(*) filter (where ${iade})::int as iade_adet, coalesce(sum(o.tutar_kurus) filter (where ${iade}), 0)::bigint::int as iade
+    from odemeler o
+    where o.durum = 'basarili' and (${ay ?? null}::text is null or to_char(o.olusturulma at time zone 'Europe/Istanbul', 'YYYY-MM') = ${ay ?? null})`;
+  return { adet: r.adet, brutKurus: r.brut, iadeAdet: r.iade_adet, iadeKurus: r.iade, netKurus: r.brut - r.iade };
 }
 
 /** Son N günde kayıtların geldiği kaynaklar ve bunlardan kaçının ücretli üye olduğu */

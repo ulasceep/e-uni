@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
+import { yonetimKaydi } from "@/lib/yonetimKaydi";
 import { bolumGetir, dersEkle, konuBasliklariniGuncelle, dersGetir } from "@/lib/depo";
 
 const slug = (s: string) =>
@@ -19,7 +20,8 @@ const YeniDers = z.object({
 const Guncelle = z.object({ dersId: z.string().min(1), konuBasliklari: z.array(z.string().trim().min(1)).min(1).max(60) });
 
 export async function POST(req: Request) {
-  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
+  const yonetici = await adminDogrula();
+  if (!yonetici) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
   const sonuc = YeniDers.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) return NextResponse.json({ hata: "Eksik veya hatalı alan var." }, { status: 400 });
   const v = sonuc.data;
@@ -30,14 +32,17 @@ export async function POST(req: Request) {
   } catch (e) {
     return NextResponse.json({ hata: (e as Error).message }, { status: 409 });
   }
+  await yonetimKaydi(yonetici, "ders-ekle", id, { ad: v.ad, bolumId: v.bolumId });
   return NextResponse.json({ tamam: true, id });
 }
 
 export async function PUT(req: Request) {
-  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
+  const yonetici = await adminDogrula();
+  if (!yonetici) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
   const sonuc = Guncelle.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) return NextResponse.json({ hata: "En az bir konu başlığı girin." }, { status: 400 });
   if (!(await dersGetir(sonuc.data.dersId))) return NextResponse.json({ hata: "Ders bulunamadı." }, { status: 404 });
   await konuBasliklariniGuncelle(sonuc.data.dersId, sonuc.data.konuBasliklari);
+  await yonetimKaydi(yonetici, "konu-basliklari", sonuc.data.dersId, { adet: sonuc.data.konuBasliklari.length });
   return NextResponse.json({ tamam: true });
 }

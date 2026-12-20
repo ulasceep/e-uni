@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
+import { yonetimKaydi } from "@/lib/yonetimKaydi";
 import { sql } from "@/lib/db";
 import { paketGetir } from "@/lib/paketler";
 import { siparisNoUret } from "@/lib/paytr";
@@ -13,7 +14,8 @@ const Istek = z.object({
 });
 
 export async function POST(req: Request) {
-  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 403 });
+  const yonetici = await adminDogrula();
+  if (!yonetici) return NextResponse.json({ hata: "Yetkisiz." }, { status: 403 });
   const sonuc = Istek.safeParse(await req.json().catch(() => null));
   if (!sonuc.success || (!sonuc.data.kullaniciId && !sonuc.data.eposta)) return NextResponse.json({ hata: "Öğrenci ve paket gerekli." }, { status: 400 });
   const { kullaniciId, eposta, paket } = sonuc.data;
@@ -31,5 +33,6 @@ export async function POST(req: Request) {
     await tx`select odeme_onayla(${oid}, ${tx.json({ manuel: true })})`;
   });
   const [{ bitis }] = await db<{ bitis: Date }[]>`select bitis from uyelikler where odeme_oid = ${oid}`;
+  await yonetimKaydi(yonetici, "uyelik-tanimla", k.id, { paket: p.id, siparisNo: oid });
   return NextResponse.json({ tamam: true, bitis: bitis.toISOString() });
 }

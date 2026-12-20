@@ -2,6 +2,7 @@ import "server-only";
 import { sql } from "./db";
 import { adminMi, erisimVarMi, type Oturum } from "./uyelik";
 import { epostaHazirMi, sablon, topluGonder } from "./eposta";
+import { kullaniciyaGonder, pushHazirMi } from "./push";
 
 /** Canlı dersler: yalnızca yönetimin onayladığı akademisyenler ders açar; paketi olan öğrenci tek fiyatla kaydolur. */
 export const UNVANLAR = ["Prof. Dr.", "Doç. Dr.", "Dr. Öğr. Üyesi", "Öğr. Gör. Dr.", "Öğr. Gör.", "Arş. Gör. Dr.", "Arş. Gör."] as const;
@@ -210,17 +211,64 @@ export async function yonetimCanliDersler(): Promise<YonetimCanliDers[]> {
     from (${dersSecimi(db)}) x order by x.baslangic desc limit 200`).map((d) => ({ ...dersCevir(d), gelirKurus: d.gelir_kurus, payKurus: d.pay_kurus }));
 }
 
-/** Ay ay (Türkiye saati, ders tarihine göre) her hocaya ödenecek pay; iptal edilen derslerin ödemeleri iade edileceği için sayılmaz */
-export async function hocaHakedisleri(): Promise<{ ay: string; hocaId: string; hocaAdi: string; ders: number; katilim: number; gelirKurus: number; payKurus: number }[]> {
-  const r = await sql()<{ ay: string; hoca_id: string; unvan: string; ad: string | null; soyad: string | null; ders: number; katilim: number; gelir: number; pay: number }[]>`
-    select to_char(c.baslangic at time zone 'Europe/Istanbul', 'YYYY-MM') as ay, c.hoca_id, h.unvan, p.ad, p.soyad,
-      count(distinct c.id)::int as ders, count(k.kullanici_id)::int as katilim,
-      coalesce(sum(k.tutar_kurus), 0)::int as gelir, coalesce(sum(k.hoca_pay_kurus), 0)::int as pay
-    from canli_dersler c join hocalar h on h.kullanici_id = c.hoca_id left join profiller p on p.id = c.hoca_id
-      join canli_katilimlar k on k.canli_ders_id = c.id
-    where c.durum = 'yayinda'
-    group by 1, 2, 3, 4, 5 order by 1 desc, pay desc limit 200`;
-  return r.map((x) => ({ ay: x.ay, hocaId: x.hoca_id, hocaAdi: `${x.unvan} ${x.ad ?? ""} ${x.soyad ?? ""}`.trim(), ders: x.ders, katilim: x.katilim, gelirKurus: x.gelir, payKurus: x.pay }));
+export type Hakedis = { ay: string; hocaId: string; hocaAdi: string; ders: number; katilim: number; gelirKurus: number; payKurus: number; odenenKurus: number; kalanKurus: number; sonOdeme: string | null };
+
+/**
+ * Ay ay (Türkiye saati, ders tarihine göre) her hocanın payı ve ona yapılan ödemeler.
+ * İptal edilen derslerin ödemeleri ve iade edildi diye işaretlenen ödemeler sayılmaz. hocaId verilirse yalnızca o hoca.
+ */
+export async function hocaHakedisleri(hocaId?: string): Promise<Hakedis[]> {
+  const db = sql();
+  const iadesiz = (await iadeKolonuVar()) ? db`o.iade_tarihi is null` : db`true`;
+  const odemeVar = await hocaOdemeTablosuVar();
+  const r = await db<{ ay: string; hoca_id: string; unvan: string; ad: string | null; soyad: string | null; ders: number; katilim: number; gelir: number; pay: number; odenen: number; son_odeme: Date | null }[]>`
+    select x.*,
+      ${odemeVar ? db`(select coalesce(sum(tutar_kurus), 0)::int from hoca_odemeleri ho where ho.hoca_id = x.hoca_id and ho.ay = x.ay)` : db`0`} as odenen,
+      ${odemeVar ? db`(select max(odeme_tarihi) from hoca_odemeleri ho where ho.hoca_id = x.hoca_id and ho.ay = x.ay)` : db`null::timestamptz`} as son_odeme
+    from (
+      select to_char(c.baslangic at time zone 'Europe/Istanbul', 'YYYY-MM') as ay, c.hoca_id, h.unvan, p.ad, p.soyad,
+        count(distinct c.id)::int as ders, count(k.kullanici_id)::int as katilim,
+        coalesce(sum(k.tutar_kurus), 0)::int as gelir, coalesce(sum(k.hoca_pay_kurus), 0)::int as pay
+      from canli_dersler c join hocalar h on h.kullanici_id = c.hoca_id left join profiller p on p.id = c.hoca_id
+        join canli_katilimlar k on k.canli_ders_id = c.id
+        left join odemeler o on o.merchant_oid = k.odeme_oid
+      where c.durum = 'yayinda' and (o.merchant_oid is null or ${iadesiz})
+        and (${hocaId ?? null}::uuid is null or c.hoca_id = ${hocaId ?? null})
+      group by 1, 2, 3, 4, 5
+    ) x order by x.ay desc, x.pay desc limit 200`;
+  return r.map((x) => ({
+    ay: x.ay, hocaId: x.hoca_id, hocaAdi: `${x.unvan} ${x.ad ?? ""} ${x.soyad ?? ""}`.trim(), ders: x.ders, katilim: x.katilim,
+    gelirKurus: x.gelir, payKurus: x.pay, odenenKurus: x.odenen, kalanKurus: Math.max(0, x.pay - x.odenen), sonOdeme: x.son_odeme?.toISOString() ?? null,
+  }));
+}
+
+let hocaOdemeTablosu = false;
+/** hoca_odemeleri tablosu kurulu mu (SQL 24) */
+async function hocaOdemeTablosuVar(): Promise<boolean> {
+  if (hocaOdemeTablosu) return true;
+  const [r] = await sql()<{ var: boolean }[]>`select to_regclass('public.hoca_odemeleri') is not null as var`;
+  hocaOdemeTablosu = Boolean(r?.var);
+  return hocaOdemeTablosu;
+}
+
+/**
+ * Yönetici hocaya o ayın kalan payını ödediğini işaretler. Tutar sunucuda hesaplanır (ekrandaki eski bir sayı yazılmaz).
+ * Ödenen tutarı döndürür; ödenecek bir şey yoksa ya da tablo kurulmamışsa null.
+ */
+export async function hocaOdemeIsaretle(isleyen: string, hocaId: string, ay: string, aciklama: string): Promise<number | null> {
+  if (!(await hocaOdemeTablosuVar())) return null;
+  const [h] = (await hocaHakedisleri(hocaId)).filter((x) => x.ay === ay);
+  if (!h || h.kalanKurus <= 0) return null;
+  return sql().begin(async (tx) => {
+    // Aynı hoca için iki yönetici aynı anda basarsa ikinci kayıt mükerrer olmasın
+    await tx`select pg_advisory_xact_lock(hashtext(${"hoca-odeme:" + hocaId}))`;
+    const [o] = await tx<{ n: number }[]>`select coalesce(sum(tutar_kurus), 0)::int as n from hoca_odemeleri where hoca_id = ${hocaId} and ay = ${ay}`;
+    const kalan = h.payKurus - o.n;
+    if (kalan <= 0) return null;
+    await tx`insert into hoca_odemeleri (hoca_id, hoca_adi, ay, tutar_kurus, aciklama, isleyen)
+             values (${hocaId}, ${h.hocaAdi}, ${ay}, ${kalan}, ${aciklama}, ${isleyen})`;
+    return kalan;
+  });
 }
 
 /**
@@ -283,6 +331,62 @@ export async function kayitEngeli(o: Oturum, d: CanliDers | null): Promise<strin
 export function baglantiAcikMi(d: Pick<CanliDers, "baslangic" | "sureDk" | "durum">, an = Date.now()): boolean {
   const bas = new Date(d.baslangic).getTime();
   return d.durum === "yayinda" && an >= bas - BAGLANTI_ONCE_DK * 60_000 && an < bas + d.sureDk * 60_000;
+}
+
+// ---- Hatırlatma ----
+/** Hatırlatma bu kadar saat içinde başlayacak derslere gönderilir (zamanlanmış görev günde bir kez çalışır) */
+export const HATIRLATMA_SAAT = 24;
+
+/** Google Takvim'e ekleme bağlantısı (öğrenci tek tıkla takvimine ekler) */
+export function takvimBaglantisi(d: { baslik: string; baslangic: Date; sureDk: number; sayfa: string }): string {
+  const z = (t: Date) => t.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const bit = new Date(d.baslangic.getTime() + d.sureDk * 60_000);
+  const q = new URLSearchParams({ action: "TEMPLATE", text: `e-üni canlı ders: ${d.baslik}`, dates: `${z(d.baslangic)}/${z(bit)}`, details: `Ders bağlantısı başlamadan ${BAGLANTI_ONCE_DK} dakika önce burada açılır: ${d.sayfa}` });
+  return `https://calendar.google.com/calendar/render?${q}`;
+}
+
+/**
+ * Önümüzdeki HATIRLATMA_SAAT içinde başlayacak derslere kayıtlı ve henüz hatırlatılmamış öğrencilere e-posta (ve izin verdiyse
+ * telefon bildirimi) gönderir. Her öğrenciye her ders için bir kez gider. E-posta ve bildirim kapalıysa hiçbir şey işaretlenmez.
+ */
+export async function canliHatirlatmalariGonder(site: string): Promise<{ ders: number; eposta: number; push: number } | null> {
+  const gonderici = { eposta: epostaHazirMi(), push: pushHazirMi() };
+  if (!gonderici.eposta && !gonderici.push) return null;
+  const [kolon] = await sql()<{ var: boolean }[]>`
+    select exists (select 1 from information_schema.columns where table_schema = 'public' and table_name = 'canli_katilimlar' and column_name = 'hatirlatma') as var`;
+  if (!kolon?.var) return null;
+  const satirlar = await sql()<{ ders_id: string; baslik: string; baslangic: Date; sure_dk: number; hoca: string; kullanici_id: string; email: string | null; ad: string | null }[]>`
+    select c.id as ders_id, c.baslik, c.baslangic, c.sure_dk, trim(h.unvan || ' ' || coalesce(hp.ad, '') || ' ' || coalesce(hp.soyad, '')) as hoca,
+      k.kullanici_id, u.email, p.ad
+    from canli_katilimlar k join canli_dersler c on c.id = k.canli_ders_id join hocalar h on h.kullanici_id = c.hoca_id
+      left join profiller hp on hp.id = c.hoca_id left join profiller p on p.id = k.kullanici_id left join auth.users u on u.id = k.kullanici_id
+    where k.hatirlatma is null and c.durum = 'yayinda' and h.durum = 'onayli' and k.kullanici_id is not null
+      and c.baslangic > now() and c.baslangic <= now() + make_interval(hours => ${HATIRLATMA_SAAT})
+    order by c.baslangic limit 2000`;
+  if (!satirlar.length) return { ders: 0, eposta: 0, push: 0 };
+  let eposta = 0, push = 0;
+  const epostalar = [];
+  for (const x of satirlar) {
+    const sayfa = `${site}/canli/${x.ders_id}`;
+    const zaman = tarihSaat(x.baslangic.toISOString());
+    if (gonderici.eposta && x.email) {
+      const icerik = sablon({
+        baslik: "Canlı dersin yaklaşıyor",
+        metin: `${x.ad ? `Merhaba ${x.ad},\n\n` : ""}"${x.baslik}" canlı dersin ${zaman} başlıyor (${x.sure_dk} dakika). Dersi ${x.hoca} anlatacak.\n\nDers bağlantısı başlamadan ${BAGLANTI_ONCE_DK} dakika önce ders sayfanda açılır.\n\nTakvimine eklemek için: ${takvimBaglantisi({ baslik: x.baslik, baslangic: x.baslangic, sureDk: x.sure_dk, sayfa })}`,
+        dugme: { ad: "Ders sayfasına git", href: sayfa },
+      });
+      epostalar.push({ kime: x.email, konu: `Hatırlatma: ${x.baslik} · ${zaman}`, ...icerik });
+    }
+    if (gonderici.push) {
+      push += await kullaniciyaGonder(x.kullanici_id, { baslik: "Canlı dersin yaklaşıyor", govde: `${x.baslik} · ${zaman}`, href: `/canli/${x.ders_id}`, etiket: `canli-${x.ders_id}` }).catch(() => 0);
+    }
+  }
+  if (epostalar.length) eposta = await topluGonder(epostalar).catch((e) => { console.error("Hatırlatma e-postası gönderilemedi", e); return 0; });
+  // Gönderim denendi: aynı öğrenciye ikinci kez gitmesin (e-posta sağlayıcısı hata verdiyse işaretlenmez, ertesi çalışmada yeniden denenir)
+  if (!gonderici.eposta || eposta > 0 || !epostalar.length) {
+    for (const x of satirlar) await sql()`update canli_katilimlar set hatirlatma = now() where canli_ders_id = ${x.ders_id} and kullanici_id = ${x.kullanici_id}`;
+  }
+  return { ders: new Set(satirlar.map((x) => x.ders_id)).size, eposta, push };
 }
 
 export const tarihSaat = (iso: string) =>

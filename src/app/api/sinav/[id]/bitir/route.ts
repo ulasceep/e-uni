@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { sinavBitir, sinavGetir } from "@/lib/depo";
+import { sql } from "@/lib/db";
 import { puanla, sinavSorulari } from "@/lib/sinav";
 import { defteriGuncelle } from "@/lib/yanlisDefteri";
 import { erisimVarMi, oturumGetir } from "@/lib/uyelik";
@@ -28,6 +29,8 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
   const cevaplar = sonuc.data.cevaplar.filter((c) => gecerliIdler.has(c.soruId));
   const { sonuclar, not } = await puanla(sinav, cevaplar, erisimVarMi(oturum));
   const bitirildi = await sinavBitir(id, { cevaplar, sonuclar, gecTeslimToleransMs: 2 * 60_000, ekNot: not });
+  // Teslim edilen sınavın taslağı silinir (tablo yoksa önemsiz)
+  await sql()`delete from sinav_taslaklari where sinav_id = ${id}`.catch(() => undefined);
   // Yanlış defteri güncellenir; bir hata sınav teslimini bozmaz
   if (bitirildi) {
     try {

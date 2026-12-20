@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
+import { yonetimKaydi } from "@/lib/yonetimKaydi";
 import { paketKaydet } from "@/lib/paketler";
 
 const Paket = z.object({
@@ -15,7 +16,8 @@ const Paket = z.object({
 });
 
 async function kaydet(req: Request, yeni: boolean) {
-  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 403 });
+  const yonetici = await adminDogrula();
+  if (!yonetici) return NextResponse.json({ hata: "Yetkisiz." }, { status: 403 });
   const s = Paket.safeParse(await req.json().catch(() => null));
   if (!s.success) {
     const alan = s.error.issues[0]?.path[0];
@@ -25,6 +27,7 @@ async function kaydet(req: Request, yeni: boolean) {
   const { fiyatTL, ...p } = s.data;
   try {
     await paketKaydet({ ...p, fiyatKurus: Math.round(fiyatTL * 100) }, yeni);
+    await yonetimKaydi(yonetici, yeni ? "paket-ekle" : "paket-guncelle", p.id, { ad: p.ad, fiyatTL, gun: p.gun, aktif: p.aktif });
   } catch (e) {
     return NextResponse.json({ hata: (e as Error).message }, { status: 409 });
   }

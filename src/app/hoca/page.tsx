@@ -3,7 +3,7 @@ import Ikon from "@/components/Ikon";
 import { bolumDersleri, bolumGetir, tumBolumler } from "@/lib/depo";
 import { profilGerekli, tlYaz } from "@/lib/uyelik";
 import { siteAyarlari } from "@/lib/siteAyarlari";
-import { HOCA_PAY_ORANI, UNVANLAR, canliFiyatKurus, hocaDersleri, hocaGetir, tarihSaat } from "@/lib/canliDers";
+import { HOCA_PAY_ORANI, UNVANLAR, canliFiyatKurus, hocaDersleri, hocaGetir, hocaHakedisleri, tarihSaat } from "@/lib/canliDers";
 import HocaBasvuruFormu from "./HocaBasvuruFormu";
 import HocaPaneli, { type HocaDersi } from "./HocaPaneli";
 
@@ -15,7 +15,7 @@ export default async function HocaSayfasi() {
   const hoca = await hocaGetir(oturum.kullaniciId);
 
   if (hoca?.durum === "onayli") {
-    const [dersler, liste, bolum] = await Promise.all([bolumDersleri(hoca.bolumId), hocaDersleri(hoca.kullaniciId), bolumGetir(hoca.bolumId)]);
+    const [dersler, liste, bolum, hakedis] = await Promise.all([bolumDersleri(hoca.bolumId), hocaDersleri(hoca.kullaniciId), bolumGetir(hoca.bolumId), hocaHakedisleri(hoca.kullaniciId).catch(() => [])]);
     const dersAdi = new Map(dersler.map((d) => [d.id, d.ad]));
     const simdi = Date.now();
     const satirlar: HocaDersi[] = liste.map((d) => {
@@ -26,15 +26,37 @@ export default async function HocaSayfasi() {
         asama: bas > simdi ? "yaklasan" : bas + d.sureDk * 60_000 > simdi ? "suruyor" : "bitti",
       };
     });
-    const toplamPay = liste.filter((d) => d.durum === "yayinda").reduce((t, d) => t + d.payKurus, 0);
+    const toplamPay = hakedis.reduce((t, h) => t + h.payKurus, 0);
+    const odenen = hakedis.reduce((t, h) => t + h.odenenKurus, 0);
+    const ayAdi = (ay: string) => new Date(`${ay}-15T12:00:00Z`).toLocaleDateString("tr-TR", { month: "long", year: "numeric" });
     return (
       <div className="kapsayici max-w-4xl py-12">
         <h1 className="baslik text-4xl">Hoca paneli</h1>
         <p className="mt-2 text-slate-600">{hoca.unvan} {hoca.ad} {hoca.soyad} · {bolum?.ad}</p>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2">
-          <div className="kart"><p className="text-sm text-slate-500">Toplam payın</p><p className="mt-1 text-2xl font-bold tabular-nums">{tlYaz(toplamPay)}</p><p className="text-xs text-slate-500">Ders ücretinin %{HOCA_PAY_ORANI}&apos;i · iptal edilen dersler hariç</p></div>
-          <div className="kart"><p className="text-sm text-slate-500">Açtığın ders</p><p className="mt-1 text-2xl font-bold tabular-nums">{liste.filter((d) => d.durum === "yayinda").length}</p><p className="text-xs text-slate-500">Ödemeler ay sonunda hesaplanır</p></div>
+        <div className="mt-6 grid gap-4 sm:grid-cols-3">
+          <div className="kart"><p className="text-sm text-slate-500">Toplam payın</p><p className="mt-1 text-2xl font-bold tabular-nums">{tlYaz(toplamPay)}</p><p className="text-xs text-slate-500">Ders ücretinin %{HOCA_PAY_ORANI}&apos;i · iptal ve iadeler hariç</p></div>
+          <div className="kart"><p className="text-sm text-slate-500">Sana ödenen</p><p className="mt-1 text-2xl font-bold tabular-nums">{tlYaz(odenen)}</p><p className="text-xs text-slate-500">Banka havalesiyle</p></div>
+          <div className="kart"><p className="text-sm text-slate-500">Ödenmeyi bekleyen</p><p className="mt-1 text-2xl font-bold tabular-nums">{tlYaz(Math.max(0, toplamPay - odenen))}</p><p className="text-xs text-slate-500">Ödemeler ay sonunda yapılır</p></div>
         </div>
+        {hakedis.length > 0 && (
+          <section className="kart mt-4 overflow-x-auto">
+            <h2 className="text-lg font-bold">Aylık hakediş</h2>
+            <table className="mt-3 w-full min-w-[480px] text-left text-sm">
+              <thead className="text-slate-500"><tr><th className="py-2 font-medium">Ay</th><th className="text-right font-medium">Ders</th><th className="text-right font-medium">Katılım</th><th className="text-right font-medium">Payın</th><th className="pl-3 text-right font-medium">Durum</th></tr></thead>
+              <tbody>
+                {hakedis.map((h) => (
+                  <tr key={h.ay} className="border-t border-mavi-100">
+                    <td className="py-2">{ayAdi(h.ay)}</td><td className="text-right tabular-nums">{h.ders}</td><td className="text-right tabular-nums">{h.katilim}</td>
+                    <td className="text-right font-semibold tabular-nums">{tlYaz(h.payKurus)}</td>
+                    <td className="pl-3 text-right">{h.kalanKurus > 0
+                      ? <span className="etiket bg-limon text-limon-koyu">{h.odenenKurus > 0 ? `${tlYaz(h.kalanKurus)} bekliyor` : "Bekliyor"}</span>
+                      : <span className="etiket bg-nane text-nane-koyu">Ödendi</span>}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+        )}
         <div className="mt-8"><HocaPaneli dersler={dersler.map((d) => ({ id: d.id, ad: d.ad }))} liste={satirlar} /></div>
       </div>
     );

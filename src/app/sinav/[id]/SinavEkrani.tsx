@@ -27,19 +27,86 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
   const [hata, setHata] = useState("");
   const gonderildi = useRef(false);
   const kayma = useRef(0);
+  // Kayıt durumu: cevaplar hem cihazda hem sunucuda saklanır (sayfa kapanırsa ya da başka cihazdan açılırsa kaldığı yerden devam)
+  const [kayit, setKayit] = useState<"bos" | "kaydediliyor" | "kaydedildi" | "cihazda">("bos");
+  const hazir = useRef(false);
+  const kirli = useRef(false);
+  const sonCevaplar = useRef(cevaplar);
+  sonCevaplar.current = cevaplar;
+  const taslakAdresi = `/api/sinav/${sinavId}/taslak`;
 
-  // Yenilemede cevaplar kaybolmasın
+  // Açılışta cihazdaki ve sunucudaki taslaktan hangisi yeniyse o yüklenir
   useEffect(() => {
     kayma.current = new Date(sunucuZamani).getTime() - Date.now();
+    let yerel: { t: number; c: Record<string, Cevap> } | null = null;
     try {
       const k = localStorage.getItem(depoAnahtari);
-      if (k) setCevaplar(JSON.parse(k));
+      if (k) {
+        const v = JSON.parse(k);
+        yerel = v && typeof v === "object" && "c" in v ? v : { t: 0, c: v };
+      }
     } catch {}
-  }, [depoAnahtari, sunucuZamani]);
+    if (yerel) setCevaplar(yerel.c);
+    let iptal = false;
+    fetch(taslakAdresi, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j: { cevaplar: Record<string, Cevap> | null; guncelleme: string | null } | null) => {
+        if (iptal) return;
+        if (j?.cevaplar && j.guncelleme && new Date(j.guncelleme).getTime() > (yerel?.t ?? 0)) {
+          setCevaplar(j.cevaplar);
+          setKayit("kaydedildi");
+        } else if (yerel && Object.keys(yerel.c).length) kirli.current = true; // cihazdaki daha yeni: sunucuya gönderilsin
+      })
+      .catch(() => undefined)
+      .finally(() => { if (!iptal) hazir.current = true; });
+    return () => { iptal = true; };
+  }, [depoAnahtari, sunucuZamani, taslakAdresi]);
 
+  const sunucuyaKaydet = useCallback(async () => {
+    if (!kirli.current || gonderildi.current) return;
+    kirli.current = false;
+    setKayit("kaydediliyor");
+    try {
+      const r = await fetch(taslakAdresi, { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ cevaplar: sonCevaplar.current }) });
+      if (!r.ok) throw new Error();
+      setKayit("kaydedildi");
+    } catch {
+      kirli.current = true;
+      setKayit("cihazda");
+    }
+  }, [taslakAdresi]);
+
+  // Her değişiklik hemen cihaza, birkaç saniye içinde sunucuya yazılır
   useEffect(() => {
-    try { localStorage.setItem(depoAnahtari, JSON.stringify(cevaplar)); } catch {}
-  }, [cevaplar, depoAnahtari]);
+    if (!hazir.current) return;
+    try { localStorage.setItem(depoAnahtari, JSON.stringify({ t: Date.now(), c: cevaplar })); } catch {}
+    kirli.current = true;
+    const z = setTimeout(sunucuyaKaydet, 2500);
+    return () => clearTimeout(z);
+  }, [cevaplar, depoAnahtari, sunucuyaKaydet]);
+
+  // Bağlantı gelince ya da 20 saniyede bir bekleyen kayıt yeniden denenir; sayfa kapanırken son hâl gönderilir
+  useEffect(() => {
+    const z = setInterval(sunucuyaKaydet, 20_000);
+    const cevrimici = () => sunucuyaKaydet();
+    const kapanis = () => {
+      if (!kirli.current || gonderildi.current) return;
+      try {
+        navigator.sendBeacon(taslakAdresi, new Blob([JSON.stringify({ cevaplar: sonCevaplar.current })], { type: "application/json" }));
+        kirli.current = false;
+      } catch {}
+    };
+    const gorunurluk = () => { if (document.visibilityState === "hidden") kapanis(); };
+    window.addEventListener("online", cevrimici);
+    window.addEventListener("pagehide", kapanis);
+    document.addEventListener("visibilitychange", gorunurluk);
+    return () => {
+      clearInterval(z);
+      window.removeEventListener("online", cevrimici);
+      window.removeEventListener("pagehide", kapanis);
+      document.removeEventListener("visibilitychange", gorunurluk);
+    };
+  }, [sunucuyaKaydet, taslakAdresi]);
 
   const teslimEt = useCallback(async () => {
     if (gonderildi.current) return;
@@ -99,7 +166,14 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
       <div className="sticky top-16 z-30 -mx-4 mb-6 flex items-center justify-between gap-4 border-b border-mavi-100 bg-mavi-50/90 px-4 py-3 backdrop-blur sm:mx-0 sm:rounded-2xl sm:border">
         <div className="min-w-0">
           <p className="truncate text-sm font-bold">{dersAdi}</p>
-          <p className="text-xs text-slate-500">{sorular.length - bosSayisi}/{sorular.length} cevaplandı</p>
+          <p className="text-xs text-slate-500">
+            {sorular.length - bosSayisi}/{sorular.length} cevaplandı
+            {kayit !== "bos" && (
+              <span aria-live="polite" className={kayit === "cihazda" ? "text-limon-koyu" : ""}>
+                {" · "}{kayit === "kaydediliyor" ? "Kaydediliyor…" : kayit === "kaydedildi" ? "Kaydedildi" : "Bu cihazda saklandı, bağlantı gelince kaydedilecek"}
+              </span>
+            )}
+          </p>
         </div>
         <div className="flex items-center gap-3">
           <span aria-live="off" className={`etiket text-sm tabular-nums ${az ? "bg-pembe text-pembe-koyu" : "border border-mavi-100 bg-yuzey text-mavi-700"}`}>

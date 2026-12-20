@@ -1,8 +1,8 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { adminDogrula } from "@/lib/admin";
+import { yonetimKaydi } from "@/lib/yonetimKaydi";
 import { duyuruGonder, duyuruOlustur, hedefSayilari } from "@/lib/duyurular";
-import { oturumGetir } from "@/lib/uyelik";
 
 export const maxDuration = 60;
 
@@ -26,15 +26,16 @@ const Istek = z.discriminatedUnion("islem", [
 ]);
 
 export async function POST(req: Request) {
-  if (!(await adminDogrula())) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
+  const yonetici = await adminDogrula();
+  if (!yonetici) return NextResponse.json({ hata: "Yetkisiz." }, { status: 401 });
   const s = Istek.safeParse(await req.json().catch(() => null));
   if (!s.success) return NextResponse.json({ hata: s.error.issues[0]?.path.includes("href") ? "Bağlantı / ile başlayan bir site sayfası ya da https:// adresi olmalı." : "Formu kontrol et." }, { status: 400 });
   const site = new URL(req.url).origin;
   const d = s.data;
   if (d.islem === "onizle") return NextResponse.json(await hedefSayilari(d.hedef));
   if (d.islem === "devam") return NextResponse.json({ sonuc: await duyuruGonder(d.id, 45_000, site) });
-  const o = await oturumGetir();
-  const id = await duyuruOlustur(o!.kullaniciId, { baslik: d.baslik, metin: d.metin, href: d.href || null, hedef: d.hedef, kanallar: d.kanallar });
+  const id = await duyuruOlustur(yonetici.kullaniciId, { baslik: d.baslik, metin: d.metin, href: d.href || null, hedef: d.hedef, kanallar: d.kanallar });
+  await yonetimKaydi(yonetici, "duyuru", d.baslik, { id, kanallar: d.kanallar, hedef: d.hedef });
   const sonuc = await duyuruGonder(id, 45_000, site);
   return NextResponse.json({ id, sonuc });
 }
