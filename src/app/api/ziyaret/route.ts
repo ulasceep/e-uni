@@ -2,6 +2,7 @@ import { createHmac } from "node:crypto";
 import { z } from "zod";
 import { sql } from "@/lib/db";
 import { hizSiniri, istemciIp } from "@/lib/hizSiniri";
+import { ONIZLEME_CEREZI, onizlemeCerezi, onizlemeSifresi } from "@/lib/onizleme";
 
 const Istek = z.object({
   yol: z.string().startsWith("/").max(200),
@@ -18,6 +19,11 @@ const bos = () => new Response(null, { status: 204 });
 export async function POST(req: Request) {
   const ua = req.headers.get("user-agent") ?? "";
   if (!ua || BOT.test(ua)) return bos();
+  // Vercel'in deneme (preview) adresleri aynı veritabanını kullanır; oradaki gezinmeler sayılmaz
+  if (process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production") return bos();
+  // Açılış öncesi modda önizleme çerezi olan ekip üyeleri gerçek ziyaretçi değildir
+  const sifre = onizlemeSifresi();
+  if (sifre && req.headers.get("cookie")?.includes(`${ONIZLEME_CEREZI}=${await onizlemeCerezi(sifre)}`)) return bos();
   const s = Istek.safeParse(await req.json().catch(() => null));
   if (!s.success) return bos();
   const ip = istemciIp(req);

@@ -8,6 +8,7 @@ import KodAdimi from "@/components/KodAdimi";
 import AramaliSecim from "@/components/AramaliSecim";
 import { kaynakAl } from "@/lib/kaynakIstemci";
 import { enFazlaSinif } from "@/lib/sinif";
+import SifreAlani from "@/components/SifreAlani";
 
 
 
@@ -196,10 +197,10 @@ export default function KayitFormu({ bolumler, universiteler, tur = "ogrenci" }:
         <input type="email" spellCheck={false} autoCapitalize="none" autoComplete="email" required value={f.eposta} onChange={d("eposta")} className="giris-alani mt-1" />
       </label>
       <label className="block text-sm font-bold">Şifre <span className="font-normal text-slate-500">(en az 8 karakter)</span>
-        <input type="password" autoComplete="new-password" minLength={8} required value={f.sifre} onChange={d("sifre")} className="giris-alani mt-1" />
+        <SifreAlani autoComplete="new-password" minLength={8} required value={f.sifre} onChange={d("sifre")} className="mt-1" />
       </label>
       <label className="block text-sm font-bold">Şifre (tekrar)
-        <input type="password" autoComplete="new-password" minLength={8} required value={f.sifre2} onChange={d("sifre2")} className="giris-alani mt-1" />
+        <SifreAlani autoComplete="new-password" minLength={8} required value={f.sifre2} onChange={d("sifre2")} className="mt-1" />
       </label>
 
       <label className="flex items-start gap-3 text-sm sm:col-span-2">

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
 import KodAdimi from "@/components/KodAdimi";
+import SifreAlani from "@/components/SifreAlani";
 
 const JSON_BASLIK = { "content-type": "application/json" };
 
@@ -63,7 +64,7 @@ export default function GirisFormu({ sonra, hata: ilkHata }: { sonra: string; ha
         <input type="email" name="email" spellCheck={false} autoCapitalize="none" autoComplete="email" required value={eposta} onChange={(e) => setEposta(e.target.value)} className="giris-alani mt-1" />
       </label>
       <label className="block text-sm font-bold">Şifre
-        <input type="password" name="password" autoComplete="current-password" required value={sifre} onChange={(e) => setSifre(e.target.value)} className="giris-alani mt-1" />
+        <SifreAlani name="password" autoComplete="current-password" required value={sifre} onChange={(e) => setSifre(e.target.value)} className="mt-1" />
       </label>
       <div className="text-right text-sm"><Link href="/sifremi-unuttum" className="font-semibold text-mavi-600 hover:underline">Şifremi unuttum</Link></div>
       {hata && <Uyari tur="hata">{hata}</Uyari>}

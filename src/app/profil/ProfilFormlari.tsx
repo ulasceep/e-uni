@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import Ikon from "@/components/Ikon";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
+import SifreAlani from "@/components/SifreAlani";
 
 type Durum = { tur: "hata" | "basari"; m: string } | null;
 
@@ -57,9 +58,9 @@ export default function ProfilFormlari({ universite, bolumAdi, sinif, enFazlaSin
         if (r.ok) setSifre({ eski: "", yeni: "", yeni2: "" });
       }}>
         <p className="font-bold sm:col-span-3">Şifre değiştir</p>
-        <label className="text-sm font-semibold">Mevcut şifre<input type="password" autoComplete="current-password" required value={sifre.eski} onChange={(e) => setSifre({ ...sifre, eski: e.target.value })} className="giris-alani mt-1" /></label>
-        <label className="text-sm font-semibold">Yeni şifre<input type="password" autoComplete="new-password" minLength={8} required value={sifre.yeni} onChange={(e) => setSifre({ ...sifre, yeni: e.target.value })} className="giris-alani mt-1" /></label>
-        <label className="text-sm font-semibold">Yeni şifre (tekrar)<input type="password" autoComplete="new-password" minLength={8} required value={sifre.yeni2} onChange={(e) => setSifre({ ...sifre, yeni2: e.target.value })} className="giris-alani mt-1" /></label>
+        <label className="text-sm font-semibold">Mevcut şifre<SifreAlani autoComplete="current-password" required value={sifre.eski} onChange={(e) => setSifre({ ...sifre, eski: e.target.value })} className="mt-1" /></label>
+        <label className="text-sm font-semibold">Yeni şifre<SifreAlani autoComplete="new-password" minLength={8} required value={sifre.yeni} onChange={(e) => setSifre({ ...sifre, yeni: e.target.value })} className="mt-1" /></label>
+        <label className="text-sm font-semibold">Yeni şifre (tekrar)<SifreAlani autoComplete="new-password" minLength={8} required value={sifre.yeni2} onChange={(e) => setSifre({ ...sifre, yeni2: e.target.value })} className="mt-1" /></label>
         <div className="sm:col-span-3"><button className="btn-ana py-2">Şifreyi değiştir</button></div>
         {sifreDurum && <div className="sm:col-span-3"><Uyari tur={sifreDurum.tur}>{sifreDurum.m}</Uyari></div>}
       </form>
@@ -76,7 +77,7 @@ export default function ProfilFormlari({ universite, bolumAdi, sinif, enFazlaSin
             if (r.ok) return window.location.assign("/");
             setSilDurum({ tur: "hata", m: r.hata ?? "Silinemedi." });
           }}>
-            <label className="text-sm font-semibold">Şifren<input type="password" autoComplete="current-password" required value={sil.sifre} onChange={(e) => setSil({ ...sil, sifre: e.target.value })} className="giris-alani mt-1" /></label>
+            <label className="text-sm font-semibold">Şifren<SifreAlani autoComplete="current-password" required value={sil.sifre} onChange={(e) => setSil({ ...sil, sifre: e.target.value })} className="mt-1" /></label>
             <label className="text-sm font-semibold">Onaylamak için <b>SİL</b> yaz<input required value={sil.onay} onChange={(e) => setSil({ ...sil, onay: e.target.value })} className="giris-alani mt-1" /></label>
             <div className="flex gap-2 sm:col-span-2">
               <button className="btn-ana bg-pembe-koyu py-2 hover:bg-pembe-koyu/90">Kalıcı olarak sil</button>
