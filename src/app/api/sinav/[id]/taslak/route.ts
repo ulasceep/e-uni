@@ -3,6 +3,7 @@ import { z } from "zod";
 import { sql } from "@/lib/db";
 import { sinavGetir } from "@/lib/depo";
 import { hizSiniri } from "@/lib/hizSiniri";
+import { EN_FAZLA_SORU } from "@/lib/sinav";
 import { oturumGetir } from "@/lib/uyelik";
 
 // Sınav sırasında cevaplar sunucuda da saklanır: sayfa kapanır ya da başka cihazdan açılırsa kaldığı yerden devam edilir.
@@ -11,7 +12,7 @@ import { oturumGetir } from "@/lib/uyelik";
 const Cevaplar = z.record(
   z.string().min(1).max(200),
   z.object({ soruId: z.string().min(1).max(200), secim: z.number().int().min(0).max(4).optional(), metin: z.string().max(5000).optional() }),
-).refine((x) => Object.keys(x).length <= 30, "cok");
+).refine((x) => Object.keys(x).length <= EN_FAZLA_SORU, "cok");
 const Istek = z.object({ cevaplar: Cevaplar });
 
 async function sinavim(id: string) {

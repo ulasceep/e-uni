@@ -3,9 +3,11 @@ import Ikon from "@/components/Ikon";
 import Link from "next/link";
 import AsistanSohbet from "@/components/asistan/AsistanSohbet";
 import HaftaIzgarasi, { DurumLejant } from "@/components/asistan/HaftaIzgarasi";
+import EksikKonular from "@/components/asistan/EksikKonular";
 import OneriKartlari from "@/components/asistan/OneriKartlari";
 import { aiHazirMi } from "@/lib/ai";
 import { analizEt } from "@/lib/asistan";
+import { eksikKonular } from "@/lib/eksikKonu";
 import type { SoruTipi, Zorluk } from "@/lib/tipler";
 import { uyelikGerekli } from "@/lib/uyelik";
 import AltMenu, { ASISTAN_MENUSU } from "@/components/AltMenu";
@@ -30,6 +32,7 @@ function OranSatiri({ ad, oran, cozulen }: { ad: string; oran: number | null; co
 export default async function AsistanSayfasi() {
   const oturum = await uyelikGerekli("/asistan");
   const a = await analizEt(oturum.kullaniciId);
+  const eksikler = await eksikKonular(a, oturum);
   const kartlar = [
     { ad: "Çözülen soru", deger: a.toplamSoru, alt: `Son 7 gün: ${a.son7Gun}` },
     { ad: "Genel başarı", deger: a.genelOran === null ? "—" : `%${a.genelOran}`, alt: "Puanlanan tüm sorular" },
@@ -64,6 +67,7 @@ export default async function AsistanSayfasi() {
 
       <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_380px]">
         <section>
+          {eksikler.length > 0 && <div className="mb-10"><EksikKonular liste={eksikler} /></div>}
           <h2 className="baslik text-2xl">Sana önerilerim</h2>
           <div className="mt-4"><OneriKartlari oneriler={a.oneriler} sinir={6} /></div>
         </section>

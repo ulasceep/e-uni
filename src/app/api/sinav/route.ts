@@ -3,12 +3,13 @@ import { NextResponse } from "next/server";
 import Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
 import { dersGetir, sinavKaydet, sonSinavSayisi } from "@/lib/depo";
-import { SinavHatasi, SORU_SAYILARI, SURELER, TIPLER, ZORLUKLAR, sinavOlustur } from "@/lib/sinav";
+import { EN_FAZLA_SORU, SinavHatasi, SORU_SAYILARI, SURELER, TIPLER, ZORLUKLAR, sinavOlustur } from "@/lib/sinav";
 import { GUNLUK_UCRETSIZ_SINAV, UCRETSIZ_HAFTA, adminMi, bolumErisimi, oturumGetir } from "@/lib/uyelik";
 import { dersErisimi } from "@/lib/dersErisimi";
 
 export const maxDuration = 300;
 
+const Adet = z.number().int().min(0).max(EN_FAZLA_SORU);
 const Istek = z.object({
   dersId: z.string().min(1),
   haftalar: z.array(z.number().int().min(1).max(14)).min(1).max(14),
@@ -16,6 +17,7 @@ const Istek = z.object({
   sayi: z.number().int().refine((n) => (SORU_SAYILARI as readonly number[]).includes(n)),
   sureDk: z.number().int().refine((n) => (SURELER as readonly number[]).includes(n)),
   tipler: z.array(z.enum(TIPLER)).min(1),
+  tarz: z.object({ dagilim: z.object({ coktan: Adet, dy: Adet, klasik: Adet }), agirlikli: z.array(z.number().int().min(1).max(14)).max(14) }).optional(),
 });
 
 export async function POST(req: Request) {
@@ -23,6 +25,10 @@ export async function POST(req: Request) {
   if (!oturum?.profil) return NextResponse.json({ hata: "Giriş yapmalısın." }, { status: 401 });
   const sonuc = Istek.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) return NextResponse.json({ hata: "Sınav ayarları geçersiz." }, { status: 400 });
+
+  const { tarz } = sonuc.data;
+  const tarzSayisi = tarz ? tarz.dagilim.coktan + tarz.dagilim.dy + tarz.dagilim.klasik : null;
+  if (tarzSayisi !== null && (tarzSayisi < 1 || tarzSayisi > EN_FAZLA_SORU)) return NextResponse.json({ hata: `Toplam soru sayısı 1 ile ${EN_FAZLA_SORU} arasında olmalı.` }, { status: 400 });
 
   const ders = await dersGetir(sonuc.data.dersId);
   if (!ders || !bolumErisimi({ ...oturum, profil: oturum.profil }, ders.bolumId)) {
@@ -45,7 +51,7 @@ export async function POST(req: Request) {
   }
 
   try {
-    const sinav = await sinavOlustur({ ...sonuc.data, kullaniciId: oturum.kullaniciId, aiKullan: !ucretsiz });
+    const sinav = await sinavOlustur({ ...sonuc.data, sayi: tarzSayisi ?? sonuc.data.sayi, kullaniciId: oturum.kullaniciId, aiKullan: !ucretsiz });
     await sinavKaydet(sinav);
     return NextResponse.json({ id: sinav.id });
   } catch (e) {

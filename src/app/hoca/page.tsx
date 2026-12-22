@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Ikon from "@/components/Ikon";
 import { bolumDersleri, bolumGetir, tumBolumler } from "@/lib/depo";
 import { profilGerekli, tlYaz } from "@/lib/uyelik";
@@ -57,6 +58,14 @@ export default async function HocaSayfasi() {
             </table>
           </section>
         )}
+        <Link href="/hoca/icerik" className="kart mt-8 flex flex-wrap items-center gap-4 p-5 transition-colors hover:border-mavi-300">
+          <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad="onay" boyut={24} /></span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold text-mavi-900">Ders notlarını kontrol et</span>
+            <span className="block text-sm text-slate-600">Bölümünün notlarını oku; doğruysa onayla, hata varsa düzeltme iste.</span>
+          </span>
+          <span className="btn-cerceve shrink-0 py-2 text-sm">Notlara git →</span>
+        </Link>
         <div className="mt-8"><HocaPaneli dersler={dersler.map((d) => ({ id: d.id, ad: d.ad }))} liste={satirlar} /></div>
       </div>
     );

@@ -5,6 +5,7 @@ import { hizSayaclariniTemizle } from "@/lib/hizSiniri";
 import { sahipsizGorselleriSil } from "@/lib/kampus";
 import { notTemizligi } from "@/lib/notAsistani";
 import { kullaniciOturumu } from "@/lib/uyelik";
+import { soruOlcumleriniGuncelle } from "@/lib/soruKalitesi";
 import { trGun } from "@/lib/zaman";
 import { canliHatirlatmalariGonder } from "@/lib/canliDers";
 
@@ -19,6 +20,7 @@ export async function GET(req: Request) {
   const temizlik = await notTemizligi().catch((e) => { console.error("Not temizliği:", e); return null; });
   await hizSayaclariniTemizle().catch(() => 0);
   await sahipsizGorselleriSil().catch((e) => console.error("Sahipsiz fotoğraf temizliği:", e));
+  await soruOlcumleriniGuncelle().catch((e) => console.error("Soru ölçümleri:", e));
   // Önümüzdeki 24 saatte başlayacak canlı dersler için e-posta + telefon bildirimi (her öğrenciye bir kez)
   const site = (process.env.NEXT_PUBLIC_SITE_URL || new URL(req.url).origin).replace(/\/$/, "");
   const canli = await canliHatirlatmalariGonder(site).catch((e) => { console.error("Canlı ders hatırlatması:", e); return null; });

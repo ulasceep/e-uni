@@ -8,6 +8,7 @@ import { adminMi, bolumErisimi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyel
 import { dersErisimi } from "@/lib/dersErisimi";
 import { ogrencininDersleri } from "@/lib/okulMufredati";
 import { aiHazirMi } from "@/lib/ai";
+import { tarzGetir } from "@/lib/hocaTarzi";
 import SinavKurulum from "./SinavKurulum";
 
 export const dynamic = "force-dynamic";
@@ -27,6 +28,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
     : [undefined, undefined, undefined];
 
   if (ders && mufredat && sayilar) {
+    const tarz = await tarzGetir(oturum.kullaniciId, ders.id, oturum.profil.universite);
     // AI yoksa yalnızca soru havuzu dolu haftalar seçilebilir
     // Ücretsiz denemede yalnızca deneme haftası (ve yalnızca hazır sorular; yapay zeka kullanılmaz)
     const soruluHaftalar = aiHazirMi() && !ucretsiz ? null : mufredat.haftalar.map((h) => h.hafta)
@@ -48,7 +50,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
               : <><Ikon ad="hediye" boyut={16} className="mr-1 align-[-3px] text-nane-koyu" />Ücretsiz denemedesin: {UCRETSIZ_HAFTA}. haftadan günde 3 sınav oluşturabilirsin. Tüm haftalar ve sınırsız sınav için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>.</>}
           </p>
         )}
-        <SinavKurulum dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi() && !ucretsiz} soruluHaftalar={soruluHaftalar} ucretsizHafta={ucretsiz ? UCRETSIZ_HAFTA : null} />
+        <SinavKurulum tarz={tarz} dersId={ders.id} haftalar={mufredat.haftalar.map((h) => ({ hafta: h.hafta, baslik: h.baslik }))} baslangicSecimi={secili} baslangicZorluk={zorluk && ["kolay", "orta", "zor", "karisik"].includes(zorluk) ? zorluk : "orta"} aiHazir={aiHazirMi() && !ucretsiz} soruluHaftalar={soruluHaftalar} ucretsizHafta={ucretsiz ? UCRETSIZ_HAFTA : null} />
       </div>
     );
   }

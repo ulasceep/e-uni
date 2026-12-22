@@ -372,6 +372,98 @@ await test("Gerçek not yalnızca geçmiş sınava girilir; tahmin sınavdan son
   dogru(r.tahmin !== null && r.tahmin < 40, `hepsi yanlış çözülen haftanın tahmini düşük olmalı (gelen ${r.tahmin})`);
 });
 
+console.log("\nÖzgün özellikler: eksik konu, hocanın tarzı, soru ölçümü, akademisyen onayı, çözüm kontrolü");
+/** Bitmiş sınav kaydı: sorular = [{ id, dogru }] */
+async function bitmisSinav(kim, ders, hafta, sorular) {
+  const cevaplar = sorular.map((q) => ({ soruId: q.id, secim: 0 }));
+  const sonuclar = sorular.map((q) => ({ soruId: q.id, dogruMu: q.dogru, puan: q.dogru ? 10 : 0 }));
+  await sql`insert into sinavlar (id, kullanici_id, ders_id, haftalar, zorluk, sure_dk, soru_idleri, baslangic, bitis, durum, teslim, cevaplar, sonuclar)
+    values (gen_random_uuid(), ${kim}, ${ders}, ${[hafta]}::smallint[], 'kolay', 30, ${sorular.map((q) => q.id)}::text[], now(), now() + interval '30 minutes', 'bitti', now(), ${sql.json(cevaplar)}, ${sql.json(sonuclar)})`;
+}
+const cron = () => anonim.get("/api/cron/hatirlatma", { headers: { authorization: "Bearer test-cron" } });
+await test("Zayıf konunun kökündeki eksik konu bulunur ve oraya yönlendirilir", async () => {
+  const [{ id: kim }] = await sql`select id from auth.users where email = ${eposta}`;
+  // Histoloji haritası: 3. hafta → 2. hafta → 1. hafta; üçü de zayıf olunca kök 1. haftadır
+  for (const h of [2, 3]) {
+    const q = await sql`select id from sorular where ders_id = ${icerikId} and hafta = ${h} and tip = 'coktan' order by id limit 5`;
+    await bitmisSinav(kim, dersId, h, q.map((x) => ({ id: x.id, dogru: false })));
+  }
+  const html = await (await ctx.get("/asistan")).text();
+  const bolum = html.split("Takılmanın asıl nedeni")[1]?.split("Sana önerilerim")[0] ?? "";
+  dogru(bolum.includes(`/dersler/hemsirelik/${dersId}/hafta/1"`), "kök konu 1. hafta değil");
+  dogru(!bolum.includes(`/dersler/hemsirelik/${dersId}/hafta/2"`), "ara konu kök sanıldı");
+});
+await test("Sınav, girilen hoca tarzındaki soru dağılımıyla hazırlanır; geçersiz dağılım reddedilir", async () => {
+  esit((await ctx.put("/api/hoca-tarzi", { data: { dersId, coktan: 0, dy: 0, klasik: 0, agirlikli: [] } })).status(), 400, "boş tarz");
+  esit((await ctx.put("/api/hoca-tarzi", { data: { dersId, coktan: 6, dy: 3, klasik: 2, agirlikli: [2] } })).status(), 200, "tarz kaydı");
+  dogru((await (await ctx.get(`/testler?ders=${dersId}`)).text()).includes("Bu tarzda hazırla"), "kayıtlı tarz görünmüyor");
+  const govde = { dersId, haftalar: [1, 2, 3], zorluk: "karisik", sayi: 10, sureDk: 30, tipler: ["coktan"] };
+  esit((await ctx.post("/api/sinav", { data: { ...govde, tarz: { dagilim: { coktan: 30, dy: 11, klasik: 0 }, agirlikli: [] } } })).status(), 400, "41 soru");
+  const r = await ctx.post("/api/sinav", { data: { ...govde, tarz: { dagilim: { coktan: 6, dy: 3, klasik: 2 }, agirlikli: [2] } } });
+  const j = await r.json();
+  esit(r.status(), 200, `sınav (${j.hata ?? ""})`);
+  const t = Object.fromEntries((await sql`select s.tip, count(*)::int as n from sinavlar x join sorular s on s.id = any(x.soru_idleri) where x.id = ${j.id} group by 1`).map((x) => [x.tip, x.n]));
+  esit(JSON.stringify([t.coktan, t.dy, t.klasik]), "[6,3,2]", "soru dağılımı");
+});
+await test("İyi öğrencilerin yanlış yaptığı soru havuzdan çıkar; yönetici geri koyabilir", async () => {
+  // Az sorulu bir havuz: 4. haftanın d/y soruları. İlk soru ters çalışıyor (iyi öğrenci yanlış yapıyor).
+  const q = (await sql`select id from sorular where aktif and ders_id = ${icerikId} and hafta = 4 and tip = 'dy' order by id limit 6`).map((x) => x.id);
+  esit(q.length, 6, "4. hafta d/y soruları");
+  await sql`delete from soru_olcumleri where soru_id = any(${q}::text[])`;
+  const kisiler = (await sql`insert into auth.users (email) select 'olcum' || g || '-' || ${String(no)} || '@ornek.com' from generate_series(1, 32) g returning id`).map((x) => x.id);
+  await sql`insert into profiller (id, ad, soyad, universite, bolum_id, sinif, kvkk_onay) select unnest(${kisiler}::uuid[]), 'Ölçüm', 'Test', 'Hitit Üniversitesi', 'hemsirelik', 1, now()`;
+  try {
+    for (const [i, kim] of kisiler.entries()) { const iyi = i % 2 === 0; await bitmisSinav(kim, dersId, 4, q.map((id, k) => ({ id, dogru: k === 0 ? !iyi : iyi || k === 1 }))); }
+    esit((await cron()).status(), 200, "gece görevi");
+    const [o] = await sql`select n, basari, ayirt from soru_olcumleri where soru_id = ${q[0]}`;
+    dogru(o?.n >= 32 && o.ayirt < -0.5, `ölçüm beklenmedik (${JSON.stringify(o)})`);
+    const sinavda = async () => {
+      const [{ n }] = await sql`select count(*)::int as n from sorular where aktif and ders_id = ${icerikId} and hafta = 4 and tip = 'dy'`;
+      const j = await (await ctx.post("/api/sinav", { data: { dersId, haftalar: [4], zorluk: "karisik", sayi: 10, sureDk: 30, tipler: ["dy"], tarz: { dagilim: { coktan: 0, dy: Math.min(n, 40), klasik: 0 }, agirlikli: [] } } })).json();
+      return (await sql`select soru_idleri from sinavlar where id = ${j.id}`)[0].soru_idleri.includes(q[0]);
+    };
+    esit(await sinavda(), false, "şüpheli soru sınava girdi");
+    dogru((await (await ctx.get("/admin/hatalar")).text()).includes(q[0]), "yönetim listesinde yok");
+    esit((await ctx2.post("/api/admin/soru-karari", { data: { soruId: q[0], karar: "dogru" } })).status(), 401, "öğrenci kararı");
+    esit((await ctx.post("/api/admin/soru-karari", { data: { soruId: q[0], karar: "dogru" } })).status(), 200, "yönetici kararı");
+    esit(await sinavda(), true, "geri konan soru sınavda yok");
+  } finally {
+    await sql`delete from auth.users where id = any(${kisiler}::uuid[])`;
+    await sql`delete from soru_olcumleri where soru_id = any(${q}::text[])`;
+  }
+});
+await test("Hoca notu onaylar, öğrenci rozeti görür; not değişince ya da düzeltme istenince rozet kalkar", async () => {
+  const sayfa = async () => (await (await ctx.get(`/dersler/hemsirelik/${dersId}/hafta/5`)).text()).includes("Bu notu akademisyen kontrol etti");
+  const [{ id: hocaId }] = await sql`select id from auth.users where email = ${eposta3}`;
+  await sql`delete from hafta_onaylari where icerik_id = ${icerikId} and hafta = 5`;
+  esit(await sayfa(), false, "onaysız haftada rozet");
+  esit((await ctx2.post("/api/hoca/onay", { data: { islem: "onay", dersId, hafta: 5, adGoster: true } })).status(), 403, "öğrenci onayı");
+  dogru((await (await ctx3.get(`/hoca/icerik?ders=${dersId}&hafta=5`)).text()).includes("Notun tamamını okudum"), "hocanın not sayfası");
+  esit((await ctx3.post("/api/hoca/onay", { data: { islem: "onay", dersId, hafta: 5, adGoster: false } })).status(), 200, "onay");
+  esit(await sayfa(), true, "rozet yok");
+  await sql`update hafta_onaylari set ozet = 'eski-not' where hoca_id = ${hocaId}`;
+  esit(await sayfa(), false, "not değişince rozet");
+  await ctx3.post("/api/hoca/onay", { data: { islem: "onay", dersId, hafta: 5, adGoster: true } });
+  const metin = `Üçüncü başlıktaki tanım eksik ${no}`;
+  esit((await ctx3.post("/api/hoca/onay", { data: { islem: "duzeltme", dersId, hafta: 5, aciklama: metin } })).status(), 200, "düzeltme isteği");
+  esit(await sayfa(), false, "düzeltme istenince rozet");
+  dogru((await (await ctx.get("/admin/hatalar")).text()).includes(metin), "düzeltme yönetimde yok");
+});
+await test("Kâğıt çözüm fotoğrafı satır satır kontrol edilir; bozuk dosya ve başkasının sorusu reddedilir", async () => {
+  const [{ id: soruId }] = await sql`select s.id from sinavlar x join auth.users u on u.id = x.kullanici_id join sorular s on s.id = any(x.soru_idleri) where u.email = ${eposta} and x.durum = 'bitti' and s.tip = 'coktan' limit 1`;
+  const foto = await require("sharp")({ create: { width: 200, height: 120, channels: 3, background: "#fff" } }).jpeg().toBuffer();
+  const gonder = (c, buffer) => c.post("/api/cozum", { multipart: { soruId, dosya: { name: "c.jpg", mimeType: "image/jpeg", buffer } } });
+  esit((await gonder(anonim, foto)).status(), 401, "girişsiz");
+  esit((await gonder(ctx, Buffer.from("fotoğraf değil"))).status(), 400, "bozuk dosya");
+  dogru([402, 404].includes((await gonder(ctx2, foto)).status()), "başka öğrenci kontrol ettirebildi");
+  const r = await gonder(ctx, foto);
+  const j = await r.json();
+  esit(r.status(), 200, `kontrol (${j.hata ?? ""})`);
+  esit(j.satirlar[1].durum, "hatali", "ikinci satır");
+  esit((await ctx2.patch("/api/cozum", { data: { id: j.id, dogru: false } })).status(), 404, "başkasının kaydı");
+  esit((await ctx.patch("/api/cozum", { data: { id: j.id, dogru: false } })).status(), 200, "okuma geri bildirimi");
+});
+
 console.log("\nHata takibi ve zamanlanmış görevler");
 await test("Sunucu hatasında yöneticiye tek e-posta gider (tekrarında gitmez)", async () => {
   const once = (await epostalar()).filter((e) => e.to?.[0] === "hata@ornek.com").length;

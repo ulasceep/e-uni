@@ -5,6 +5,7 @@ import { dersGetir, dersSorulari, icerikKimligi, mufredatGetir, sorulariEkle, so
 import type { AcikSoru, Cevap, Sinav, Soru, SoruSonucu, SoruTipi, Zorluk } from "./tipler";
 
 export const SORU_SAYILARI = [10, 20, 30] as const;
+export const EN_FAZLA_SORU = 40;
 export const SURELER = [30, 60, 90] as const;
 export const ZORLUKLAR = ["kolay", "orta", "zor", "karisik"] as const;
 export const TIPLER = ["coktan", "dy", "klasik"] as const;
@@ -46,6 +47,8 @@ export type SinavIstegi = {
   sayi: number;
   sureDk: number;
   tipler: SoruTipi[];
+  /** Hocanın sınav tarzı: tip başına soru sayısı ve iki kat ağırlık verilen haftalar (sayi ve tipler buradan gelir) */
+  tarz?: { dagilim: Record<SoruTipi, number>; agirlikli: number[] };
   /** false: yalnızca hazır soru havuzu kullanılır (ücretsiz denemede yapay zeka maliyeti oluşmaz) */
   aiKullan?: boolean;
 };
@@ -59,13 +62,20 @@ export async function sinavOlustur(istek: SinavIstegi): Promise<Sinav> {
   const haftalar = [...new Set(istek.haftalar)].filter((h) => mufredat.haftalar.some((m) => m.hafta === h)).sort((a, b) => a - b);
   if (!haftalar.length) throw new SinavHatasi("Geçerli en az bir hafta seçin.");
 
-  const uygun = (s: Soru, hafta: number, zorlukKatı: boolean) =>
-    s.hafta === hafta && istek.tipler.includes(s.tip) && (istek.zorluk === "karisik" || !zorlukKatı || s.zorluk === istek.zorluk);
+  const uygun = (s: Soru, hafta: number, zorlukKatı: boolean, tipler: SoruTipi[]) =>
+    s.hafta === hafta && tipler.includes(s.tip) && (istek.zorluk === "karisik" || !zorlukKatı || s.zorluk === istek.zorluk);
 
-  // Haftalara soru kotası dağıt
-  const kota = new Map<number, number>();
-  const sirali = karistir(haftalar);
-  sirali.forEach((h, i) => kota.set(h, Math.floor(istek.sayi / haftalar.length) + (i < istek.sayi % haftalar.length ? 1 : 0)));
+  // Haftalara soru kotası dağıt (ağırlıklı hafta iki pay alır)
+  const kotaDagit = (sayi: number) => {
+    const paylar = karistir([...haftalar, ...haftalar.filter((h) => istek.tarz?.agirlikli.includes(h))]);
+    const kota = new Map<number, number>();
+    for (let i = 0; i < sayi; i++) kota.set(paylar[i % paylar.length], (kota.get(paylar[i % paylar.length]) ?? 0) + 1);
+    return kota;
+  };
+  // Hocanın tarzında her soru tipi ayrı, normal sınavda seçili tipler birlikte seçilir
+  const gruplar = istek.tarz
+    ? TIPLER.filter((t) => istek.tarz!.dagilim[t] > 0).map((t) => ({ tipler: [t] as SoruTipi[], sayi: istek.tarz!.dagilim[t], kota: kotaDagit(istek.tarz!.dagilim[t]) }))
+    : [{ tipler: istek.tipler, sayi: istek.sayi, kota: kotaDagit(istek.sayi) }];
 
   let havuz = await dersSorulari(ders.id, haftalar);
   const notlar: string[] = [];
@@ -73,7 +83,7 @@ export async function sinavOlustur(istek: SinavIstegi): Promise<Sinav> {
   // Eksik haftalar için AI ile havuzu doldur
   if (aiHazirMi() && istek.aiKullan !== false) {
     for (let tur = 0; tur < 2; tur++) {
-      const eksik = haftalar.filter((h) => havuz.filter((s) => uygun(s, h, true)).length < (kota.get(h) ?? 0));
+      const eksik = haftalar.filter((h) => gruplar.some((g) => havuz.filter((s) => uygun(s, h, true, g.tipler)).length < (g.kota.get(h) ?? 0)));
       if (!eksik.length) break;
       const isler = eksik.map((h, i) => async () => {
         const hafta = mufredat.haftalar.find((m) => m.hafta === h)!;
@@ -106,13 +116,14 @@ export async function sinavOlustur(istek: SinavIstegi): Promise<Sinav> {
     }
     return alinan;
   };
-  for (const h of haftalar) sec(havuz.filter((s) => uygun(s, h, true)), kota.get(h) ?? 0);
-  if (secilen.size < istek.sayi) sec(havuz.filter((s) => haftalar.some((h) => uygun(s, h, true))), istek.sayi - secilen.size);
-  if (secilen.size < istek.sayi && istek.zorluk !== "karisik") {
-    const once = secilen.size;
-    sec(havuz.filter((s) => haftalar.some((h) => uygun(s, h, false))), istek.sayi - secilen.size);
-    if (secilen.size > once) notlar.push("Seçilen zorlukta yeterli soru olmadığı için farklı zorluktan sorular eklendi.");
+  let esnetildi = false;
+  for (const g of gruplar) {
+    let kalan = g.sayi;
+    for (const h of haftalar) kalan -= sec(havuz.filter((s) => uygun(s, h, true, g.tipler)), g.kota.get(h) ?? 0);
+    if (kalan > 0) kalan -= sec(havuz.filter((s) => haftalar.some((h) => uygun(s, h, true, g.tipler))), kalan);
+    if (kalan > 0 && istek.zorluk !== "karisik" && sec(havuz.filter((s) => haftalar.some((h) => uygun(s, h, false, g.tipler))), kalan) > 0) esnetildi = true;
   }
+  if (esnetildi) notlar.push("Seçilen zorlukta yeterli soru olmadığı için farklı zorluktan sorular eklendi.");
 
   if (secilen.size === 0) {
     throw new SinavHatasi(

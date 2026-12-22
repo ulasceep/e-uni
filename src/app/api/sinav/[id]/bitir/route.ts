@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { sinavBitir, sinavGetir } from "@/lib/depo";
 import { sql } from "@/lib/db";
-import { puanla, sinavSorulari } from "@/lib/sinav";
+import { EN_FAZLA_SORU, puanla, sinavSorulari } from "@/lib/sinav";
 import { defteriGuncelle } from "@/lib/yanlisDefteri";
 import { erisimVarMi, oturumGetir } from "@/lib/uyelik";
 
@@ -11,7 +11,7 @@ export const maxDuration = 300;
 const Istek = z.object({
   cevaplar: z
     .array(z.object({ soruId: z.string().min(1), secim: z.number().int().min(0).max(4).optional(), metin: z.string().max(5000).optional() }))
-    .max(30),
+    .max(EN_FAZLA_SORU),
 });
 
 export async function POST(req: Request, { params }: { params: Promise<{ id: string }> }) {

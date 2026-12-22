@@ -8,7 +8,11 @@ import SoruMetni from "@/components/SoruMetni";
 import HataBildir from "@/components/HataBildir";
 import { erisimVarMi, girisGerekli } from "@/lib/uyelik";
 import { analizEt } from "@/lib/asistan";
+import EksikKonular from "@/components/asistan/EksikKonular";
 import OneriKartlari from "@/components/asistan/OneriKartlari";
+import { aiHazirMi } from "@/lib/ai";
+import CozumKontrolu from "./CozumKontrolu";
+import { eksikKonular } from "@/lib/eksikKonu";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Sınav sonucu · e-üni", robots: { index: false } };
@@ -32,6 +36,8 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
     dersGetir(sinav.dersId), sinavSorulari(sinav), mufredatGetir(sinav.dersId),
     erisimVarMi(oturum) ? analizEt(oturum.kullaniciId) : null,
   ]);
+  const eksikler = analiz && oturum.profil ? await eksikKonular(analiz, { ...oturum, profil: oturum.profil }, sinav.dersId) : [];
+  const cozumAcik = analiz !== null && aiHazirMi();
   // Bu dersle ilgili asistan önerileri
   const dersOnerileri = (analiz?.oneriler ?? []).filter((o) => o.eylem?.href.includes(`ders=${sinav.dersId}`) || (ders ? o.baslik.includes(ders.ad) : false));
   const sonucHarita = new Map(sinav.sonuclar.map((s) => [s.soruId, s]));
@@ -117,6 +123,8 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
         </div>
       )}
 
+      {eksikler.length > 0 && <div className="mt-8"><EksikKonular liste={eksikler.slice(0, 2)} /></div>}
+
       {dersOnerileri.length > 0 && (
         <section className="mt-8">
           <div className="flex items-end justify-between gap-3">
@@ -174,6 +182,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
                 </div>
               )}
               <div className="mt-3 rounded-2xl bg-mavi-50 p-3 text-sm"><b className="text-mavi-700">Açıklama:</b> <SoruMetni metin={s.aciklama} className="inline" /></div>
+              {cozumAcik && s.tip !== "dy" && (s.tip === "klasik" || !r?.dogruMu) && <CozumKontrolu soruId={s.id} />}
               <HataBildir soruId={s.id} />
             </li>
           );

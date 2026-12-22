@@ -7,6 +7,7 @@ import SayfaliNot, { type AraSoru } from "./SayfaliNot";
 import DersVideolari from "@/components/DersVideosu";
 import { bolumGetir, dersGetir, dersSorulari, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
+import { haftaOnaylari } from "@/lib/haftaOnayi";
 import { bolumErisimi, profilGerekli, erisimVarMi } from "@/lib/uyelik";
 import { dersHaftaErisimi, paketDersleriKilitli } from "@/lib/dersErisimi";
 import OkumaKaydi from "./OkumaKaydi";
@@ -39,6 +40,8 @@ export default async function DersNotu({ params }: P) {
     if (!erisimVarMi(oturum)) redirect("/uyelik?gerekli=1");
     redirect((await paketDersleriKilitli(oturum)) ? `/dersler/${bolumId}/${dersId}` : "/dersler/sec");
   }
+  const onaylar = hafta.not ? await haftaOnaylari(ders.id, no, hafta.not) : [];
+  const onaylayan = onaylar.flatMap((o) => (o.ad ? [o.ad] : [])).join("; ");
   const onceki = mufredat.haftalar.find((h) => h.hafta === no - 1);
   const sonraki = mufredat.haftalar.find((h) => h.hafta === no + 1);
   const testVar = aiHazirMi() || (sayilar.get(no) ?? 0) > 0;
@@ -85,6 +88,12 @@ export default async function DersNotu({ params }: P) {
         <div className="min-w-0">
           <p className="text-sm font-bold text-mavi-600">{ders.kod} · {no}. hafta · Ders notu</p>
           <h1 className="baslik text-3xl sm:text-4xl">{hafta.baslik}</h1>
+          {onaylar.length > 0 && (
+            <p className="mt-2 flex items-start gap-1.5 text-sm text-nane-koyu">
+              <Ikon ad="onay" boyut={16} className="mt-0.5 shrink-0" />
+              <span><b className="font-semibold">Bu notu akademisyen kontrol etti</b>{onaylayan && `: ${onaylayan}`}</span>
+            </p>
+          )}
         </div>
       </div>
 

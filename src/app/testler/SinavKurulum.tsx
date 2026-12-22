@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import HocaTarzi, { type TarzSecimi } from "./HocaTarzi";
 
 type Secenek<T> = { deger: T; ad: string; alt?: string };
 
@@ -47,7 +48,8 @@ function SecimGrubu<T extends string | number>({ baslik, secenekler, secili, sec
   );
 }
 
-export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslangicZorluk, aiHazir, soruluHaftalar = null, ucretsizHafta = null }: {
+export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslangicZorluk, aiHazir, soruluHaftalar = null, ucretsizHafta = null, tarz: ilkTarz }: {
+  tarz: (TarzSecimi & { kaynak: "kendin" | "okul"; kisi: number }) | null;
   dersId: string; haftalar: { hafta: number; baslik: string }[]; baslangicSecimi: number[]; baslangicZorluk: string; aiHazir: boolean;
   /** Ücretsiz denemede açık tek hafta; diğer haftalar "Üyelikle açılır" görünür */
   ucretsizHafta?: number | null;
@@ -60,6 +62,8 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
   const [sayi, setSayi] = useState(10);
   const [sure, setSure] = useState(30);
   const [tipler, setTipler] = useState<string[]>(["coktan", "dy"]);
+  const [tarz, setTarz] = useState<TarzSecimi | null>(null); // dolu: sınav hocanın tarzında hazırlanır
+  const tarzSayisi = tarz ? tarz.coktan + tarz.dy + tarz.klasik : 0;
   const [yukleniyor, setYukleniyor] = useState(false);
   const [hata, setHata] = useState("");
 
@@ -68,6 +72,7 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
 
   // Tek tıkla prova: gerçek sınav gibi karışık zorluk, 30 soru, 60 dakika, bütün soru tipleri
   const prova = (l: number[]) => {
+    setTarz(null);
     setSecili(new Set(l.filter((h) => haftalar.some((x) => x.hafta === h) && secilebilir(h))));
     setZorluk("karisik"); setSayi(30); setSure(60); setTipler(["coktan", "dy", "klasik"]);
   };
@@ -80,7 +85,7 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
       const r = await fetch("/api/sinav", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ dersId, haftalar: [...secili], zorluk, sayi, sureDk: sure, tipler }),
+        body: JSON.stringify({ dersId, haftalar: [...secili], zorluk, sayi, sureDk: sure, tipler, tarz: tarz ? { dagilim: { coktan: tarz.coktan, dy: tarz.dy, klasik: tarz.klasik }, agirlikli: tarz.agirlikli } : undefined }),
       });
       const j = await r.json().catch(() => ({ hata: "Sunucu yanıtı okunamadı." }));
       if (!r.ok) throw new Error(j.hata ?? "Sınav oluşturulamadı.");
@@ -102,6 +107,7 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
             <button type="button" onClick={() => prova([8, 9, 10, 11, 12, 13, 14])} className="btn-cerceve text-sm">Final provası (8-14)</button>
           </div>
         </div>
+        <HocaTarzi dersId={dersId} ilk={ilkTarz} haftalar={haftalar} etkin={tarz !== null} kullan={setTarz} />
         <fieldset>
           <legend className="text-sm font-bold">Sınav kapsamı (haftalar)</legend>
           <div className="mt-2 flex flex-wrap gap-2">
@@ -127,9 +133,9 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
           </div>
         </fieldset>
         <SecimGrubu baslik="Zorluk" secenekler={ZORLUKLAR} secili={[zorluk]} sec={setZorluk} />
-        <SecimGrubu baslik="Soru tipleri" secenekler={TIPLER} secili={tipler} sec={tipDegistir} coklu />
+        {!tarz && <SecimGrubu baslik="Soru tipleri" secenekler={TIPLER} secili={tipler} sec={tipDegistir} coklu />}
         <div className="grid gap-6 sm:grid-cols-2">
-          <SecimGrubu baslik="Soru sayısı" secenekler={SAYILAR} secili={[sayi]} sec={setSayi} />
+          {!tarz && <SecimGrubu baslik="Soru sayısı" secenekler={SAYILAR} secili={[sayi]} sec={setSayi} />}
           <SecimGrubu baslik="Süre" secenekler={SURELER} secili={[sure]} sec={setSure} />
         </div>
       </div>
@@ -141,9 +147,9 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
             {[
               ["Haftalar", secili.size ? [...secili].sort((a, b) => a - b).join(", ") : "—"],
               ["Zorluk", ZORLUKLAR.find((z) => z.deger === zorluk)?.ad],
-              ["Soru", `${sayi} soru`],
+              ["Soru", `${tarz ? tarzSayisi : sayi} soru`],
               ["Süre", `${sure} dakika`],
-              ["Tipler", tipler.map((t) => TIPLER.find((x) => x.deger === t)?.ad).join(", ")],
+              ["Tipler", tarz ? "Hocanın tarzı" : tipler.map((t) => TIPLER.find((x) => x.deger === t)?.ad).join(", ")],
             ].map(([k, v]) => (
               <div key={k} className="flex justify-between gap-3"><dt className="text-slate-500">{k}</dt><dd className="text-right font-semibold">{v}</dd></div>
             ))}

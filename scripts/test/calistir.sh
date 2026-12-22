@@ -9,6 +9,7 @@ export DATABASE_URL="${DATABASE_URL:-postgres://postgres:postgres@localhost:5432
 export PAYTR_MERCHANT_ID=test PAYTR_MERCHANT_KEY=test-anahtar PAYTR_MERCHANT_SALT=test-tuz PAYTR_API_URL=http://localhost:54401/
 export RESEND_API_URL=http://localhost:54403 RESEND_API_KEY=re_test EPOSTA_GONDEREN="e-üni <test@ornek.com>"
 export NVI_SERVIS_URL=http://localhost:54400 NVI_YABANCI_SERVIS_URL=http://localhost:54400 NVI_ARACI_ANAHTAR=
+export ANTHROPIC_BASE_URL=http://localhost:54402 ANTHROPIC_API_KEY=sk-ant-test SAHTE_AI_GECIKME=50
 export CRON_SECRET=test-cron TEST_HATA_ROTASI=1 HATA_EPOSTA=hata@ornek.com SITE_SIFRESI= SITE_KAPALI=
 
 (service postgresql start >/dev/null 2>&1 || true)

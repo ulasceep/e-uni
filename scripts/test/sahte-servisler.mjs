@@ -139,7 +139,10 @@ http.createServer(async (req, res) => {
   console.log("Anthropic istegi:", g.model, "bloklar:", turler, "pdf baslik:", pdfOk);
   await new Promise((r) => setTimeout(r, Number(process.env.SAHTE_AI_GECIKME ?? 3000)));
   const uygun = !/UYGUNSUZ/.test(metin);
-  const cikti = uygun ? {
+  const cikti = metin.startsWith("<cozum_kontrolu>") ? {
+    okunabilir: true, neden: "", sonuc: "Yöntemin doğru, işaret hatası sonucu değiştirmiş.", ipucu: "İkinci satırda eksi işaretine yeniden bak.",
+    satirlar: [{ metin: "∫ 2x dx = x² + C", durum: "dogru", aciklama: "" }, { metin: "x² + C = −x²", durum: "hatali", aciklama: "İşaret değişmiş ve integral sabiti kaybolmuş." }],
+  } : uygun ? {
     uygun: true, neden: "", baslik: "Türev Kuralları",
     ozet: "## Türev nedir?\n\nBir fonksiyonun **anlık değişim hızıdır**.\n\n### Temel kurallar\n\n- Kuvvet kuralı: (xⁿ)′ = n·xⁿ⁻¹\n- Çarpım kuralı: (f·g)′ = f′g + fg′\n\n| Fonksiyon | Türevi |\n|---|---|\n| sin x | cos x |\n| eˣ | eˣ |\n\n> 💡 Zincir kuralını bileşke fonksiyonlarda unutma.",
     kavramlar: [{ terim: "Türev", tanim: "Anlık değişim hızı." }, { terim: "Zincir kuralı", tanim: "(f∘g)′ = f′(g)·g′" }],

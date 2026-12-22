@@ -2,6 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { sql } from "./db";
 import { onbellekli, onbellekTemizle } from "./onbellek";
+import { olcumleriUygula } from "./soruKalitesi";
 import type { Bolum, Ders, Fakulte, Mufredat, MufredatHaftasi, Sinav, Soru } from "./tipler";
 import { bolumler, dersler, fakulteler } from "./tohum";
 import ortakHarita from "./ortakIcerik.json";
@@ -173,7 +174,8 @@ export async function dersSorulari(dersId: string, haftalar?: number[]): Promise
   const satirlar = haftalar
     ? await db<SoruSatiri[]>`select * from sorular where aktif and ders_id = ${icerikId} and hafta = any(${haftalar}::smallint[])`
     : await db<SoruSatiri[]>`select * from sorular where aktif and ders_id = ${icerikId}`;
-  return satirlar.map((s) => ({ ...soruCevir(s), dersId }));
+  // Ölçümde şüpheli çıkan sorular yeni sınavlara girmez, zorluk gerçek cevaplardan gelir
+  return olcumleriUygula(satirlar.map((s) => ({ ...soruCevir(s), dersId })));
 }
 
 export async function sorulariGetir(idler: string[]): Promise<Soru[]> {
