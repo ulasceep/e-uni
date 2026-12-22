@@ -1,5 +1,6 @@
 "use client";
 
+import Zengin from "@/components/Formul";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import SoruMetni from "@/components/SoruMetni";
@@ -148,7 +149,7 @@ function AraSoruKarti({ soru, devam }: { soru: AraSoru; devam: () => void }) {
             : dogru ? "border-nane-koyu/40 bg-nane text-nane-koyu" : i === secim ? "border-seftali-koyu/40 bg-seftali text-seftali-koyu" : "border-mavi-100 bg-yuzey opacity-60";
           return (
             <button key={i} type="button" disabled={cevaplandi} onClick={() => setSecim(i)} className={`rounded-2xl border px-4 py-3 text-left transition ${stil}`}>
-              {soru.siklar.length === 5 && <b className="mr-2">{"ABCDE"[i]})</b>}{s}
+              {soru.siklar.length === 5 && <b className="mr-2">{"ABCDE"[i]})</b>}<Zengin metin={s} />
             </button>
           );
         })}
@@ -156,7 +157,7 @@ function AraSoruKarti({ soru, devam }: { soru: AraSoru; devam: () => void }) {
       {cevaplandi && (
         <div className="mt-5">
           <p className="font-bold">{secim === soru.dogru ? "Doğru." : "Bu sefer olmadı."}</p>
-          {soru.aciklama && <SoruMetni metin={soru.aciklama} className="mt-1 text-sm text-slate-700" />}
+          {soru.aciklama && <SoruMetni adimli metin={soru.aciklama} className="mt-1 text-sm text-slate-700" />}
         </div>
       )}
       <div className="mt-6 flex justify-end">

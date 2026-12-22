@@ -1,5 +1,6 @@
 "use client";
 
+import Zengin from "@/components/Formul";
 import Link from "next/link";
 import { useState } from "react";
 import SoruMetni from "@/components/SoruMetni";
@@ -42,7 +43,7 @@ export default function SonKontrol({ dersId, sorular }: { dersId?: string; sorul
                     : k === q.dogru ? "border-nane-koyu/40 bg-nane text-nane-koyu" : k === secim ? "border-seftali-koyu/40 bg-seftali text-seftali-koyu" : "border-mavi-100 bg-yuzey opacity-60";
                   return (
                     <button key={k} type="button" disabled={cevaplandi} onClick={() => sec(i, k)} className={`rounded-2xl border px-4 py-2.5 text-left text-sm transition ${stil}`}>
-                      {q.siklar.length === 5 && <b className="mr-2">{"ABCDE"[k]})</b>}{s}
+                      {q.siklar.length === 5 && <b className="mr-2">{"ABCDE"[k]})</b>}<Zengin metin={s} />
                     </button>
                   );
                 })}
@@ -50,7 +51,7 @@ export default function SonKontrol({ dersId, sorular }: { dersId?: string; sorul
               {cevaplandi && (
                 <div className="mt-3 text-sm">
                   <p className="font-bold">{secim === q.dogru ? "Doğru." : "Bu sefer olmadı."}</p>
-                  {q.aciklama && <SoruMetni metin={q.aciklama} className="mt-1 text-slate-700" />}
+                  {q.aciklama && <SoruMetni adimli metin={q.aciklama} className="mt-1 text-slate-700" />}
                 </div>
               )}
             </li>

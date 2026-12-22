@@ -1,3 +1,4 @@
+import Zengin from "@/components/Formul";
 import Link from "next/link";
 import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
@@ -16,9 +17,9 @@ export const metadata: Metadata = { title: "Yanlış defteri · e-üni", robots:
 const TIP_AD = { coktan: "Çoktan seçmeli", dy: "Doğru / Yanlış", klasik: "Klasik" } as const;
 
 function DogruCevap({ s }: { s: Soru }) {
-  if (s.tip === "klasik") return <SoruMetni metin={s.ornekCevap} className="mt-1 text-slate-700" />;
+  if (s.tip === "klasik") return <SoruMetni adimli metin={s.ornekCevap} className="mt-1 text-slate-700" />;
   const harf = s.tip === "dy" ? (s.dogru === 0 ? "D" : "Y") : String.fromCharCode(65 + s.dogru);
-  return <p className="mt-1 font-semibold text-slate-800">{harf}) {s.siklar[s.dogru]}</p>;
+  return <p className="mt-1 font-semibold text-slate-800">{harf}) <Zengin metin={s.siklar[s.dogru]} /></p>;
 }
 
 function SoruKarti({ d, s, haftaAdi }: { d: DefterSatiri; s: Soru; haftaAdi: string }) {
@@ -53,7 +54,7 @@ function SoruKarti({ d, s, haftaAdi }: { d: DefterSatiri; s: Soru; haftaAdi: str
           </div>
           <div className="rounded-2xl bg-mavi-50 p-3">
             <p className="font-bold text-mavi-700">Açıklama</p>
-            <SoruMetni metin={s.aciklama} className="mt-1 text-slate-700" />
+            <SoruMetni adimli metin={s.aciklama} className="mt-1 text-slate-700" />
           </div>
         </div>
       </details>

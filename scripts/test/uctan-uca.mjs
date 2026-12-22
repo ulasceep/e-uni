@@ -449,6 +449,12 @@ await test("Hoca notu onaylar, öğrenci rozeti görür; not değişince ya da d
   esit(await sayfa(), false, "düzeltme istenince rozet");
   dogru((await (await ctx.get("/admin/hatalar")).text()).includes(metin), "düzeltme yönetimde yok");
 });
+await test("Ders notunda formüller matematik olarak, işlem zinciri beyaz tahtada adım adım çizilir", async () => {
+  const h = await (await ctx.get("/dersler/bilgisayar/bilgisayar-diferansiyel-denklemler/hafta/2")).text();
+  dogru(h.includes("<mfrac>") || h.includes("mfrac"), "kesir çizilmedi");
+  dogru(h.includes("tahta-soru") && h.includes("tahta-sonuc"), "beyaz tahta yok");
+});
+
 await test("Kâğıt çözüm fotoğrafı satır satır kontrol edilir; bozuk dosya ve başkasının sorusu reddedilir", async () => {
   const [{ id: soruId }] = await sql`select s.id from sinavlar x join auth.users u on u.id = x.kullanici_id join sorular s on s.id = any(x.soru_idleri) where u.email = ${eposta} and x.durum = 'bitti' and s.tip = 'coktan' limit 1`;
   const foto = await require("sharp")({ create: { width: 200, height: 120, channels: 3, background: "#fff" } }).jpeg().toBuffer();

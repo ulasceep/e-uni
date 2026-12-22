@@ -1,3 +1,4 @@
+import Zengin from "@/components/Formul";
 import Link from "next/link";
 import Ikon from "@/components/Ikon";
 import { notFound, redirect } from "next/navigation";
@@ -159,7 +160,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
                     const secildi = c?.secim === j;
                     return (
                       <li key={j} className={`flex items-center gap-2 rounded-2xl border-2 px-3 py-2 ${dogru ? "border-nane-koyu/30 bg-nane font-semibold" : secildi ? "border-pembe-koyu/30 bg-pembe" : "border-mavi-50"}`}>
-                        <span className="font-bold">{s.tip === "dy" ? (j === 0 ? "D" : "Y") : String.fromCharCode(65 + j)})</span> {sik}
+                        <span className="font-bold">{s.tip === "dy" ? (j === 0 ? "D" : "Y") : String.fromCharCode(65 + j)})</span> <span><Zengin metin={sik} /></span>
                         {dogru && <span className="ml-auto text-nane-koyu">✓</span>}
                         {secildi && !dogru && <span className="ml-auto text-pembe-koyu">senin cevabın</span>}
                       </li>
@@ -174,14 +175,14 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
                   </div>
                   <div className="rounded-2xl bg-nane p-3">
                     <p className="font-bold text-nane-koyu">Örnek cevap</p>
-                    <SoruMetni metin={s.ornekCevap} className="mt-1 text-slate-700" />
+                    <SoruMetni adimli metin={s.ornekCevap} className="mt-1 text-slate-700" />
                   </div>
                   {r?.geriBildirim && (
                     <p className="rounded-2xl border-l-2 border-marka-seftali bg-mavi-50 p-3 md:col-span-2"><b className="font-semibold text-mavi-900">Asistanın geri bildirimi:</b> {r.geriBildirim}</p>
                   )}
                 </div>
               )}
-              <div className="mt-3 rounded-2xl bg-mavi-50 p-3 text-sm"><b className="text-mavi-700">Açıklama:</b> <SoruMetni metin={s.aciklama} className="inline" /></div>
+              <div className="mt-3 rounded-2xl bg-mavi-50 p-3 text-sm"><b className="text-mavi-700">Açıklama:</b> <SoruMetni adimli metin={s.aciklama} /></div>
               {cozumAcik && s.tip !== "dy" && (s.tip === "klasik" || !r?.dogruMu) && <CozumKontrolu soruId={s.id} />}
               <HataBildir soruId={s.id} />
             </li>

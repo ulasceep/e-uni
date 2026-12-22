@@ -1,5 +1,6 @@
 "use client";
 
+import Zengin from "@/components/Formul";
 import { useRouter } from "next/navigation";
 import Ikon from "@/components/Ikon";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -219,7 +220,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
                     <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-bold ${secili ? "bg-dugme text-white" : "bg-mavi-50 text-mavi-700"}`}>
                       {soru.tip === "dy" ? (i === 0 ? "D" : "Y") : String.fromCharCode(65 + i)}
                     </span>
-                    <span className="whitespace-pre-line">{sik}</span>
+                    <span className="whitespace-pre-line"><Zengin metin={sik} /></span>
                   </button>
                 );
               })}

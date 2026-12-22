@@ -15,6 +15,7 @@ Bu dosya her oturumda otomatik okunur.
 - Sahte öğrenci yorumu, uydurma sayı veya başarı istatistiği **asla** üretme.
 - `.env.local` ve gizli anahtarlar commit edilmez; anahtarlar sohbette istenmez.
 - Arayüz cilası: `.claude/skills/unslop` (heydamir/unslop, CC BY 4.0). Kullanırken marka paleti (lacivert/mavi/şeftali), logo ve Plus Jakarta Sans **değiştirilmez**; kullanıcı onayı olmadan düzenleme yapılmaz, beğenilmezse geri alınır.
+- Ders içeriğinde formül ve çözüm asla tek paragrafa sıkıştırılmaz: adım adım, ```` ```tahta ```` bloğuyla yazılır (kural: `icerik/README.md` → "Formül ve çözüm yazımı"). Gösterim: `src/lib/formul.ts` + `src/components/Formul.tsx`.
 - Instagram işleri: `.claude/skills/ig-*` ve `marka/instagram/voice.md`. Videolar: `marka/video` (Remotion).
 
 ---

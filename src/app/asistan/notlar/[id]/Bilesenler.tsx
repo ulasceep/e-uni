@@ -1,5 +1,6 @@
 "use client";
 
+import Zengin from "@/components/Formul";
 import { useRouter } from "next/navigation";
 import Ikon from "@/components/Ikon";
 import { useEffect, useState, type ReactNode } from "react";
@@ -146,12 +147,12 @@ function Kartlar({ id, kartlar, bilinenIlk }: { id: string; kartlar: { on: strin
             <span className={`relative block min-h-64 w-full transition-transform duration-500 [transform-style:preserve-3d] ${cevrik ? "[transform:rotateY(180deg)]" : ""}`}>
               <span className="absolute inset-0 flex flex-col items-center justify-center rounded-3xl bg-yuzey p-8 text-center shadow-kabarik [backface-visibility:hidden]">
                 <span className="text-xs font-bold text-mavi-600">Soru</span>
-                <span className="mt-3 text-xl font-bold text-mavi-900">{kart.on}</span>
+                <span className="mt-3 text-xl font-bold text-mavi-900"><Zengin metin={kart.on} /></span>
                 <span className="mt-6 text-xs text-slate-400">Cevabı görmek için dokun</span>
               </span>
               <span className="absolute inset-0 flex flex-col items-center justify-center rounded-3xl bg-[#1b3558] p-8 text-center text-white shadow-kabarik [backface-visibility:hidden] [transform:rotateY(180deg)]">
                 <span className="text-xs font-semibold text-[#ffb08a]">Cevap</span>
-                <span className="mt-3 text-lg font-semibold">{kart.arka}</span>
+                <span className="mt-3 text-lg font-semibold"><Zengin metin={kart.arka} /></span>
               </span>
             </span>
           </button>
@@ -185,7 +186,7 @@ function OrnekVize({ sorular }: { sorular: NotVizeSorusu[] }) {
         return (
           <div key={i} className="kart">
             <p className="text-xs font-bold text-mavi-600">Soru {i + 1} · {s.tip === "coktan" ? "Çoktan seçmeli" : s.tip === "dy" ? "Doğru / Yanlış" : "Klasik"}</p>
-            <p className="mt-2 whitespace-pre-line font-semibold text-mavi-900">{s.metin}</p>
+            <p className="mt-2 whitespace-pre-line font-semibold text-mavi-900"><Zengin metin={s.metin} /></p>
             {s.tip !== "klasik" ? (
               <div className="mt-3 grid gap-2">
                 {s.siklar.map((sik, j) => {
@@ -196,7 +197,7 @@ function OrnekVize({ sorular }: { sorular: NotVizeSorusu[] }) {
                     <button key={j} type="button" disabled={bitti} onClick={() => setCevaplar((c) => ({ ...c, [i]: j }))}
                       className={`flex items-start gap-3 rounded-2xl border-2 px-4 py-2.5 text-left text-sm transition ${renk}`}>
                       <span className="font-bold text-mavi-700">{s.tip === "coktan" ? String.fromCharCode(65 + j) + ")" : ""}</span>
-                      <span>{sik}</span>
+                      <span><Zengin metin={sik} /></span>
                     </button>
                   );
                 })}
@@ -209,7 +210,7 @@ function OrnekVize({ sorular }: { sorular: NotVizeSorusu[] }) {
                 {(acik[i] || bitti) && <p className="mt-3 whitespace-pre-line rounded-2xl bg-nane/60 px-4 py-3 text-sm text-slate-700">{s.ornekCevap}</p>}
               </div>
             )}
-            {bitti && s.aciklama && <p className="mt-3 rounded-2xl bg-mavi-50 px-4 py-2.5 text-sm text-slate-700"><b className="font-semibold text-mavi-900">Açıklama:</b> {s.aciklama}</p>}
+            {bitti && s.aciklama && <p className="mt-3 rounded-2xl bg-mavi-50 px-4 py-2.5 text-sm text-slate-700"><b className="font-semibold text-mavi-900">Açıklama:</b> <Zengin metin={s.aciklama} /></p>}
           </div>
         );
       })}

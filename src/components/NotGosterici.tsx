@@ -1,31 +1,18 @@
 import type { ReactNode } from "react";
 import Ikon from "@/components/Ikon";
+import Zengin, { AdimliMetin, ElleTahta } from "@/components/Formul";
 
 /**
  * Ders notlarını (Markdown alt kümesi) güvenli biçimde React öğelerine çevirir; ham HTML kullanılmaz.
  * Desteklenen: # başlıklar, paragraf, **kalın**, *italik*, `kod`, ``` kod bloğu ```, - / 1. listeler,
- * | tablo |, > not kutusu (💡 ipucu, ⚠️ uyarı), --- ayraç.
+ * | tablo |, > not kutusu (💡 ipucu, ⚠️ uyarı), --- ayraç, ```tahta (adım adım çözüm).
+ * Formüller kendiliğinden okunur matematiğe, uzun işlem zincirleri beyaz tahtaya çevrilir (lib/formul.ts).
  */
 
 let anahtarSayaci = 0;
 const k = () => `n${anahtarSayaci++}`;
 
-function satirIci(metin: string): ReactNode[] {
-  const parcalar: ReactNode[] = [];
-  // Sıra önemli: kod > kalın > italik
-  const desen = /(`[^`]+`)|(\*\*[^*]+\*\*)|(\*[^*\s][^*]*\*)/g;
-  let son = 0;
-  for (const m of metin.matchAll(desen)) {
-    if (m.index! > son) parcalar.push(metin.slice(son, m.index));
-    const t = m[0];
-    if (t.startsWith("`")) parcalar.push(<code key={k()} className="rounded-md bg-mavi-50 px-1.5 py-0.5 font-mono text-[0.9em] text-mavi-800">{t.slice(1, -1)}</code>);
-    else if (t.startsWith("**")) parcalar.push(<strong key={k()} className="font-bold text-mavi-900">{t.slice(2, -2)}</strong>);
-    else parcalar.push(<em key={k()}>{t.slice(1, -1)}</em>);
-    son = m.index! + t.length;
-  }
-  if (son < metin.length) parcalar.push(metin.slice(son));
-  return parcalar;
-}
+const satirIci = (metin: string) => <Zengin metin={metin} />;
 
 /** Tablo satırını hücrelere böler; \| kaçışı hücre içinde dikey çizgi olarak kalır */
 function hucreler(satir: string): string[] {
@@ -109,9 +96,11 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
     // Kod bloğu
     if (s.trim().startsWith("```")) {
       const kod: string[] = [];
+      const tahta = s.trim().match(/^```tahta\s*(.*)$/);
       i++;
       while (i < satirlar.length && !satirlar[i].trim().startsWith("```")) kod.push(satirlar[i++]);
       i++;
+      if (tahta) { ogeler.push(<ElleTahta key={k()} baslik={tahta[1]} satirlar={kod} />); continue; }
       ogeler.push(<pre key={k()} tabIndex={0} aria-label="Kod örneği" className="my-4 overflow-x-auto focus-visible:ring-4 focus-visible:ring-mavi-200 outline-none rounded-2xl bg-[#1b3558] px-4 py-3 font-mono text-sm leading-relaxed text-[#f3f9ff]"><code>{kod.join("\n")}</code></pre>);
       continue;
     }
@@ -168,7 +157,7 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
       const Liste = sirali ? "ol" : "ul";
       ogeler.push(
         <Liste key={k()} start={baslangic !== 1 ? baslangic : undefined} className={`my-4 space-y-1.5 pl-6 leading-[1.8] text-slate-700 ${sirali ? "list-decimal" : "list-disc"} marker:text-mavi-400`}>
-          {maddeler.map((m) => <li key={k()}>{satirIci(m)}</li>)}
+          {maddeler.map((m) => <li key={k()}><AdimliMetin metin={m} /></li>)}
         </Liste>,
       );
       continue;
@@ -177,7 +166,9 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
     const p: string[] = [];
     while (i < satirlar.length && satirlar[i].trim() && !/^(#{1,4}\s|>|```|\s*([-*]|\d+\.)\s|\|)/.test(satirlar[i])) p.push(satirlar[i++].trim());
     if (!p.length) { p.push(s.trim()); i++; }
-    ogeler.push(<p key={k()} className="my-3 leading-[1.8] text-slate-700">{satirIci(p.join(" "))}</p>);
+    // Kısa kesilmiş satır bilinçli alt satırdır (alt alta yazılmış işlemler); diğerleri yalnızca metin kaydırmasıdır
+    const metin = p.reduce((o, x, n) => (n === 0 ? x : `${o}${p[n - 1].length + x.split(" ")[0].length < 90 ? "\n" : " "}${x}`), "");
+    ogeler.push(<div key={k()} className="my-3 leading-[1.8] text-slate-700"><AdimliMetin metin={metin} /></div>);
   }
   return <div className="max-w-[68ch] text-[17px]">{ogeler}</div>;
 }

@@ -1,5 +1,8 @@
+import Zengin, { AdimliMetin } from "@/components/Formul";
+
 // Soru/açıklama metnini gösterir; ``` ile açılan blokları kod olarak çizer.
-export default function SoruMetni({ metin, className = "" }: { metin: string; className?: string }) {
+// adimli: çözüm ve açıklamalarda işlem zincirini beyaz tahtada satır satır gösterir.
+export default function SoruMetni({ metin, className = "", adimli = false }: { metin: string; className?: string; adimli?: boolean }) {
   const parcalar = metin.split(/```[a-zA-Z0-9+#-]*\n?/);
   return (
     <div className={className}>
@@ -9,7 +12,7 @@ export default function SoruMetni({ metin, className = "" }: { metin: string; cl
             <code>{p.replace(/\n$/, "")}</code>
           </pre>
         ) : (
-          p.trim() && <p key={i} className="whitespace-pre-line">{p.trim()}</p>
+          p.trim() && <div key={i} className="whitespace-pre-line">{adimli ? <AdimliMetin metin={p.trim()} /> : <Zengin metin={p.trim()} />}</div>
         ),
       )}
     </div>

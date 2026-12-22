@@ -1,5 +1,6 @@
 "use client";
 
+import Zengin from "@/components/Formul";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import type { SupheliSoru } from "@/lib/soruKalitesi";
@@ -42,8 +43,8 @@ export default function SupheliSorular({ satirlar }: { satirlar: SupheliSoru[] |
                   <code className="text-slate-400">{s.soru_id}</code>
                 </p>
                 <p className="font-semibold">{s.metin}</p>
-                <p className="text-slate-600">Kayıtlı doğru cevap: <b className="font-semibold">{s.siklar[s.dogru]}</b></p>
-                <p className="text-slate-600">{s.aciklama}</p>
+                <p className="text-slate-600">Kayıtlı doğru cevap: <b className="font-semibold"><Zengin metin={s.siklar[s.dogru]} /></b></p>
+                <p className="text-slate-600"><Zengin metin={s.aciklama} /></p>
               </div>
               <div className="flex shrink-0 flex-wrap gap-2">
                 <button type="button" disabled={bekle === s.soru_id} onClick={() => karar(s.soru_id, "dogru")} className="btn-cerceve text-sm">Soru doğru, geri koy</button>

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -11,6 +12,8 @@ import { cookies, headers } from "next/headers";
 import { adminMi, oturumGetir } from "@/lib/uyelik";
 
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin", "latin-ext"], variable: "--font-jakarta", display: "swap" });
+// Formüller için STIX Two Math (küçültülmüş); yalnızca formül olan sayfada iner
+const matematik = localFont({ src: "../fonts/euni-matematik.woff2", variable: "--font-matematik", display: "swap", preload: false, adjustFontFallback: false });
 
 const siteAdresi = process.env.NEXT_PUBLIC_SITE_URL
   ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
@@ -46,7 +49,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   // Site açılış öncesi moddaysa (middleware "Çok yakında" sayfasına yönlendirdi) menü ve alt bilgi gösterilmez
   if ((await headers()).get("x-euni-yakinda") === "1") {
     return (
-      <html lang="tr" className={jakarta.variable} data-tema={tema}>
+      <html lang="tr" className={`${jakarta.variable} ${matematik.variable}`} data-tema={tema}>
         <body className="min-h-screen"><ZiyaretSayaci /><main id="icerik">{children}</main></body>
       </html>
     );
@@ -54,7 +57,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   const o = await oturumGetir().catch(() => null);
   const kullanici = o ? { ad: o.profil?.ad ?? "", admin: adminMi(o), uyelikAktif: o.uyelik.aktif } : null;
   return (
-    <html lang="tr" className={jakarta.variable} data-tema={tema}>
+    <html lang="tr" className={`${jakarta.variable} ${matematik.variable}`} data-tema={tema}>
       <body className={`flex min-h-screen flex-col ${kullanici ? "alt-cubuk-boslugu" : ""}`}>
         <a href="#icerik" className="fixed left-3 top-3 z-[60] -translate-y-24 rounded-full bg-dugme px-4 py-2 text-sm font-bold text-white shadow-kabarik transition-transform focus:translate-y-0">İçeriğe geç</a>
         <Suspense fallback={null}><GecisCubugu /></Suspense>

@@ -14,34 +14,99 @@ dy/dx = **g(x) · h(y)** biçiminde yazılabilen denklem ayrılabilirdir. Eşde�
 
 ## 2. Çözüm yöntemi
 
-1. dy/h(y) = g(x)dx biçimine getir (h(y) ≠ 0 varsayılarak).
-2. İki tarafı integralle: ∫ dy/h(y) = ∫ g(x) dx + C.
-3. Mümkünse y'yi yalnız bırak (açık çözüm); değilse kapalı çözümü bırak.
-4. **h(y) = 0** yapan sabit değerleri ayrıca kontrol et (kayıp çözümler).
+Amaç, y'li her şeyi bir tarafa, x'li her şeyi diğer tarafa toplamaktır. Böylece iki taraf ayrı ayrı integrallenebilir.
 
-**Örnek 1**: y' = xy. dy/y = x dx ⇒ ln|y| = x²/2 + C₁ ⇒ |y| = e^{C₁}e^{x²/2} ⇒ **y = Ce^{x²/2}** (C = ±e^{C₁}; y = 0
-de C = 0 ile kapsanır).
+```tahta Yöntem
+y'leri sola, x'leri sağa topla (h(y) ≠ 0 varsayarak) :: dy/h(y) = g(x) dx
+İki tarafın integralini al; sabiti tek tarafa yazmak yeter :: ∫ dy/h(y) = ∫ g(x) dx + C
+Mümkünse y'yi yalnız bırak (açık çözüm); olmuyorsa böyle bırak (kapalı çözüm) :: y = …
+Böldüğün ifadeyi sıfır yapan y değerlerini ayrıca kontrol et (kayıp çözümler) :: h(y) = 0
+```
 
-**Örnek 2**: y' = eˣ⁻ʸ. eʸdy = eˣdx ⇒ eʸ = eˣ + C ⇒ **y = ln(eˣ + C)**.
+```tahta Örnek 1
+Soru :: y' = xy
+y' yerine dy/dx yaz :: dy/dx = xy
+İki tarafı y'ye böl, dx ile çarp: y'ler solda, x'ler sağda :: dy/y = x dx
+İki tarafın integralini al :: ln|y| = x²/2 + C₁
+Logaritmadan kurtulmak için iki tarafı e'nin üssü yap :: |y| = e^{C₁} · e^{x²/2}
+±e^{C₁} de bir sabittir, ona kısaca C de :: C = ±e^{C₁}
+Sonuç :: y = Ce^{x²/2}
+Başta y'ye böldüğümüz için y = 0'ı ayrıca kontrol ederiz: o da çözümdür ve C = 0 yazınca bu formülden çıkar.
+```
 
-**Örnek 3**: y' = (1 + y²)/(1 + x²). dy/(1 + y²) = dx/(1 + x²) ⇒ **arctan y = arctan x + C** ⇒ y = tan(arctan x + C).
+```tahta Örnek 2
+Soru :: y' = eˣ⁻ʸ
+Üstteki farkı çarpım olarak yaz :: dy/dx = eˣ · e⁻ʸ
+İki tarafı eʸ ile çarp, dx'i sağa al :: eʸ dy = eˣ dx
+İki tarafın integralini al :: eʸ = eˣ + C
+Sonuç: iki tarafın doğal logaritmasını al :: y = ln(eˣ + C)
+```
 
-**Örnek 4**: y' = 2x(y² + 1) ⇒ arctan y = x² + C ⇒ **y = tan(x² + C)**.
+```tahta Örnek 3
+Soru :: y' = (1 + y²)/(1 + x²)
+y'li ifadeyi sola al, x'li ifadeyi sağda bırak :: dy/(1 + y²) = dx/(1 + x²)
+İki taraf da bilinen arctan integralidir :: arctan y = arctan x + C
+Sonuç: iki tarafın tanjantını al :: y = tan(arctan x + C)
+```
 
-**Örnek 5** (kısmi kesir): y' = (y − 1)(y − 2).
-dy/((y − 1)(y − 2)) = dx; 1/((y − 1)(y − 2)) = 1/(y − 2) − 1/(y − 1) ⇒ ln|(y − 2)/(y − 1)| = x + C ⇒ (y − 2)/(y − 1) = Keˣ.
-Sabit çözümler: **y = 1** ve **y = 2** (h(y) = 0). y = 2, K = 0 ile kapsanır; y = 1 hiçbir K ile elde edilemez (kayıp çözüm).
+```tahta Örnek 4
+Soru :: y' = 2x(y² + 1)
+y² + 1 ile böl, dx ile çarp :: dy/(y² + 1) = 2x dx
+İki tarafın integralini al :: arctan y = x² + C
+Sonuç: iki tarafın tanjantını al :: y = tan(x² + C)
+```
+
+```tahta Örnek 5 (kısmi kesir)
+Soru :: y' = (y − 1)(y − 2)
+y'li çarpanları sola al :: dy/((y − 1)(y − 2)) = dx
+Soldaki kesri iki basit kesre ayır (kısmi kesir) :: 1/((y − 1)(y − 2)) = 1/(y − 2) − 1/(y − 1)
+İki tarafın integralini al; logaritmaların farkı, bölümün logaritmasıdır :: ln|(y − 2)/(y − 1)| = x + C
+Sonuç: iki tarafı e'nin üssü yap (K, e üssü C'den gelen sabit) :: (y − 2)/(y − 1) = Keˣ
+Kayıp çözüm kontrolü: böldüğümüz ifadeyi sıfır yapan değerler :: y = 1, y = 2
+y = 2, K = 0 yazınca formülden çıkar. y = 1 ise hiçbir K ile elde edilemez; bu yüzden cevaba **ayrıca** yazılır.
+```
+
 
 ## 3. Başlangıç değer problemleri
 
-**Örnek 6**: y' = y cos x, y(0) = 1. ln|y| = sin x + C ⇒ y = Ke^{sin x}; y(0) = K = 1 ⇒ **y = e^{sin x}**.
+Başlangıç koşulu, genel çözümdeki C sabitinin hangi sayı olduğunu söyler. Önce genel çözümü bul, sonra koşulu yerine koy.
 
-**Örnek 7**: y' = x/y, y(0) = 2. y dy = x dx ⇒ y²/2 = x²/2 + C ⇒ y² − x² = 2C; y(0) = 2 ⇒ 4 = 2C ⇒ y² = x² + 4 ⇒
-**y = √(x² + 4)** (y(0) = 2 > 0 olduğundan pozitif kök).
+```tahta Örnek 6
+Soru :: y' = y cos x, y(0) = 1
+Değişkenleri ayır :: dy/y = cos x dx
+İntegral al :: ln|y| = sin x + C
+y'yi yalnız bırak :: y = Ke^{sin x}
+Koşulu yerine koy: x = 0 iken y = 1 ve sin 0 = 0 :: 1 = K · e^0 = K
+Sonuç :: y = e^{sin x}
+```
 
-**Örnek 8**: y' = −2xy², y(0) = 1. −dy/y² = 2x dx ⇒ 1/y = x² + C; y(0) = 1 ⇒ C = 1 ⇒ **y = 1/(x² + 1)**.
+```tahta Örnek 7
+Soru :: y' = x/y, y(0) = 2
+Değişkenleri ayır :: y dy = x dx
+İntegral al :: y²/2 = x²/2 + C
+2 ile çarp, düzenle :: y² = x² + 2C
+Koşulu yerine koy: x = 0 iken y = 2 :: 4 = 0 + 2C
+Yani 2C yerine 4 yaz :: y² = x² + 4
+Sonuç: y(0) = 2 pozitif olduğu için pozitif kökü al :: y = √(x² + 4)
+```
 
-**Örnek 9**: y' = 3x²(1 + y), y(0) = 1. ln|1 + y| = x³ + C ⇒ 1 + y = Ke^{x³}; y(0) = 1 ⇒ K = 2 ⇒ **y = 2e^{x³} − 1**.
+```tahta Örnek 8
+Soru :: y' = −2xy², y(0) = 1
+Değişkenleri ayır :: −dy/y² = 2x dx
+İntegral al :: 1/y = x² + C
+Koşulu yerine koy: x = 0 iken y = 1 :: 1 = 0 + C
+Sonuç: C = 1 yaz, iki tarafı ters çevir :: y = 1/(x² + 1)
+```
+
+```tahta Örnek 9
+Soru :: y' = 3x²(1 + y), y(0) = 1
+Değişkenleri ayır :: dy/(1 + y) = 3x² dx
+İntegral al :: ln|1 + y| = x³ + C
+İki tarafı e'nin üssü yap :: 1 + y = Ke^{x³}
+Koşulu yerine koy: x = 0 iken y = 1 :: 1 + 1 = K · e^0 = K
+Sonuç: K = 2 yaz, 1'i karşıya at :: y = 2e^{x³} − 1
+```
+
 
 > ⚠️ Kök alırken işaret başlangıç koşuluna göre seçilir; mutlak değerler sabitin içine alınırken C'nin işareti serbest bırakılır.
 
@@ -53,17 +118,50 @@ h(y) ile bölme yapıldığında h(y₀) = 0 olan **sabit çözümler y = y₀**
 
 ## 5. y' = f(ax + by + c) biçimi
 
-**u = ax + by + c** dönüşümü: u' = a + by' = a + b f(u) ⇒ **ayrılabilir**: du/(a + b f(u)) = dx.
+Sağ tarafta x ile y hep aynı ax + by + c kalıbı içinde geçiyorsa bu kalıba **u** adını veririz. Denklem u cinsinden ayrılabilir olur.
 
-**Örnek 10**: y' = (x + y + 1)². u = x + y + 1 ⇒ u' = 1 + u² ⇒ arctan u = x + C ⇒ u = tan(x + C) ⇒
-**y = tan(x + C) − x − 1**.
+```tahta Dönüşüm
+Kalıba u de :: u = ax + by + c
+İki tarafın x'e göre türevini al :: u' = a + by'
+y' yerine f(u) yaz :: u' = a + b f(u)
+Sonuç: artık değişkenlerine ayrılabilir :: du/(a + b f(u)) = dx
+```
 
-**Örnek 11**: y' = 1/(x − y). u = x − y ⇒ u' = 1 − y' = 1 − 1/u = (u − 1)/u ⇒ u du/(u − 1) = dx ⇒ [1 + 1/(u − 1)]du = dx ⇒ u + ln|u − 1| = x + C ⇒ x − y + ln|x − y − 1| = x + C ⇒ **ln|x − y − 1| − y = C** (kapalı çözüm).
+```tahta Örnek 10
+Soru :: y' = (x + y + 1)²
+Parantezin içine u de :: u = x + y + 1
+Türevini al, y' yerine u² yaz :: u' = 1 + y' = 1 + u²
+Değişkenleri ayır :: du/(1 + u²) = dx
+İntegral al :: arctan u = x + C
+u'yu yalnız bırak :: u = tan(x + C)
+Sonuç: u yerine x + y + 1 yaz, y'yi çek :: y = tan(x + C) − x − 1
+```
+
+```tahta Örnek 11
+Soru :: y' = 1/(x − y)
+Paydaya u de :: u = x − y
+Türevini al, y' yerine 1/u yaz :: u' = 1 − y' = 1 − 1/u
+Payda eşitle :: u' = (u − 1)/u
+Değişkenleri ayır :: (u/(u − 1)) du = dx
+Soldaki kesri böl: pay, paydadan 1 fazladır :: (1 + 1/(u − 1)) du = dx
+İntegral al :: u + ln|u − 1| = x + C
+u yerine x − y yaz :: x − y + ln|x − y − 1| = x + C
+Sonuç: x'ler sadeleşir; y yalnız bırakılamaz, kapalı çözümdür :: ln|x − y − 1| − y = C
+```
+
 
 ## 6. Bir uygulama: üstel büyüme/bozunma
 
-dN/dt = kN ⇒ N(t) = N₀e^{kt}. k > 0 büyüme, k < 0 bozunma. **Yarı ömür**: T = ln 2 / |k|.
-Örnek: Bir maddenin yarı ömrü 10 gün ise k = −ln 2/10; 30 gün sonra kalan oran e^{−3 ln 2} = 1/8.
+Değişim hızı, o andaki miktarla orantılıysa denklem şudur: dN/dt = kN. Çözümü N(t) = N₀e^{kt} olur. k > 0 ise büyüme, k < 0 ise bozunma vardır.
+**Yarı ömür**, miktarın yarıya inmesi için geçen süredir: T = (ln 2)/|k|.
+
+```tahta Örnek 12
+Yarı ömrü 10 gün olan bir maddenin 30 gün sonra ne kadarı kalır?
+Yarı ömürden k'yi bul (bozunma olduğu için eksi) :: k = −(ln 2)/10
+30 günü yerine koy :: N(30)/N₀ = e^{30k} = e^{−3 ln 2}
+Sonuç :: N(30)/N₀ = 1/8
+Kontrol: 30 gün 3 yarı ömür eder; her birinde yarıya iner: 1/2 · 1/2 · 1/2 = 1/8.
+```
 
 ## Sınavda nasıl çıkar?
 

@@ -44,8 +44,28 @@ Bölüm kimlikleri: `bilgisayar`, `elektrik-elektronik`, `makine`, `endustri`, `
 
 Her haftanın konu anlatımı `not-01.md` … `not-14.md` dosyalarına Markdown olarak yazılır (isteğe bağlı).
 Desteklenenler: `#`/`##`/`###` başlıklar, **kalın**, *italik*, `kod`, ``` kod blokları, `-` ve `1.` listeler,
-`| tablo |` (hücre içinde dikey çizgi için `\|`), `> 💡 ipucu` ve `> ⚠️ uyarı` kutuları, `---` ayraç. HTML kullanılmaz.
+`| tablo |` (hücre içinde dikey çizgi için `\|`), `> 💡 ipucu` ve `> ⚠️ uyarı` kutuları, `---` ayraç ve ```` ```tahta ```` (adım adım çözüm, aşağıda). HTML kullanılmaz.
 `##` başlıkları sayfanın yanındaki "Bu notta" içindekiler listesine eklenir.
+
+### Formül ve çözüm yazımı (zorunlu)
+
+Formüller düz metin olarak yazılır (`(1 + y²)/(1 + x²)`, `√(x² + 4)`, `e^{x²/2}`, `∫₀¹ x dx`, `[1 2; 3 4]`); site bunları kesir, kök,
+üs ve matris olarak kendisi çizer. **Birden çok adımı olan hiçbir çözüm tek paragrafa sıkıştırılmaz**; beyaz tahta bloğuyla yazılır:
+
+````
+```tahta Örnek 1
+Soru :: y' = xy
+Değişkenleri ayır: y'ler solda, x'ler sağda :: dy/y = x dx
+İki tarafın integralini al :: ln|y| = x²/2 + C₁
+Sonuç: iki tarafı e'nin üssü yap :: y = Ce^{x²/2}
+y = 0 da çözümdür; C = 0 yazınca bu formülden çıkar.
+```
+````
+
+- Her satır tek adımdır: `ne yapıldığı ve nedeni :: formül`. Adım atlanmaz; öğrenci bir satırdan ötekine nasıl geçildiğini görmelidir.
+- `Soru ::` verilen denklem ya da veriler, `Sonuç ::` vurgulanan son satırdır. `::` olmayan satır düz açıklamadır.
+- Pay ya da payda birden çok terimse parantez kullanılır: `1/(2x)`. `1/2x` ve `sin x/2` belirsizdir, yazılmaz.
+- Tek kısa formül cümle içinde kalabilir. Soru açıklaması (`>`) ve örnek cevapta (`=`) adımlar ` ⇒ ` ile ayrılır; site bunları alt alta dizer.
 
 ### Kısmi yayın (bazı haftaları hazır ders)
 

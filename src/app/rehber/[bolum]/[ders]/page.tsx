@@ -1,3 +1,4 @@
+import Zengin from "@/components/Formul";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -76,11 +77,11 @@ export default async function RehberDers({ params }: P) {
                     <p className="text-xs font-bold text-mavi-600">Soru {i + 1}</p>
                     <SoruMetni metin={s.metin} className="mt-1 font-semibold" />
                     <ul className="mt-2 space-y-1 text-sm">
-                      {s.siklar.map((sik, j) => <li key={j} className="rounded-xl border border-mavi-100 px-3 py-1.5"><b className="mr-2 text-mavi-700">{s.tip === "coktan" ? String.fromCharCode(65 + j) + ")" : ""}</b>{sik}</li>)}
+                      {s.siklar.map((sik, j) => <li key={j} className="rounded-xl border border-mavi-100 px-3 py-1.5"><b className="mr-2 text-mavi-700">{s.tip === "coktan" ? String.fromCharCode(65 + j) + ")" : ""}</b><Zengin metin={sik} /></li>)}
                     </ul>
                     <details className="mt-2 text-sm">
                       <summary className="cursor-pointer font-bold text-mavi-600">Cevabı gör</summary>
-                      <p className="mt-1 rounded-xl bg-nane/60 px-3 py-2">Doğru cevap: <b>{s.siklar[s.dogru]}</b>{s.aciklama ? <><br />{s.aciklama}</> : null}</p>
+                      <div className="mt-1 rounded-xl bg-nane/60 px-3 py-2">Doğru cevap: <b><Zengin metin={s.siklar[s.dogru]} /></b>{s.aciklama && <SoruMetni adimli metin={s.aciklama} />}</div>
                     </details>
                   </li>
                 ))}
