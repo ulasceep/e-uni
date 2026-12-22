@@ -22,7 +22,7 @@ export default function TemaSecici() {
   return (
     <div className="kart mt-6">
       <p className="font-bold">Görünüm</p>
-      <p className="mt-1 text-sm text-slate-500">Sitenin renk temasını seç. Bu cihazda hatırlanır.</p>
+      
       <div role="radiogroup" aria-label="Tema" className="mt-4 grid gap-3 sm:grid-cols-3">
         {SECENEKLER.map((s) => (
           <button key={s.id} type="button" role="radio" aria-checked={tema === s.id} onClick={() => sec(s.id)}

@@ -44,8 +44,8 @@ export default async function DersSecSayfasi() {
         </p>
       ) : (
         <p className="mt-2 text-slate-600">
-          {bolum?.ad} dersleri. Aldığın ve çalışmak istediğin dersleri işaretle; istediğin zaman değiştirebilirsin.
-          {secim === null && " Okulunun planına göre önerdiklerimizi işaretledik, kontrol et."}
+          {bolum?.ad} dersleri. Aldıklarını işaretle; sonra değiştirebilirsin.
+          {secim === null && " Önerilenler işaretli."}
         </p>
       )}
       <DersSecici
@@ -58,7 +58,7 @@ export default async function DersSecSayfasi() {
         mod={kilitli && !eklenebilir ? "kilitli" : donemlik ? "donemlik" : "serbest"}
         sabit={kilitli ? (secim ?? []) : []}
         sinir={sinir}
-        donemNotu={okul.size ? "Dönemler okulunun ders planına göre." : "Dönemler çoğu okulun planına göre; okulunda farklı dönemde olabilir, arama kutusunu kullan."}
+        donemNotu={okul.size ? "Dönemler okulunun ders planına göre." : "Dönemi okulunda farklıysa arama kutusunu kullan."}
       />
     </div>
   );

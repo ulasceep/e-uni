@@ -52,7 +52,7 @@ export default async function DersSayfasi({ params, searchParams }: P) {
           <h1 className="baslik text-3xl sm:text-4xl">{ders.ad}</h1>
         </div>
         {mufredat?.haftalar.some((h) => h.not) && (
-          <Link href={`/dersler/${bolum.id}/${ders.id}/son-bir-saat`} className="btn-cerceve py-2 text-sm">Sınavdan önceki son 1 saat</Link>
+          <Link href={`/dersler/${bolum.id}/${ders.id}/son-bir-saat`} className="btn-cerceve py-2 text-sm">Son 1 saat özeti</Link>
         )}
       </div>
 
@@ -60,8 +60,8 @@ export default async function DersSayfasi({ params, searchParams }: P) {
         <div className="mt-6 flex max-w-3xl flex-col gap-3 rounded-2xl border-2 border-marka-seftali/40 bg-seftali/50 p-4 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-slate-700">
             {paketSecildi
-              ? <>Bu ders <b>paketindeki {oturum.uyelik.dersSiniri} dersten biri değil</b>; yalnızca {UCRETSIZ_HAFTA}. haftası açık. Bölümünün tüm dersleri için yıllık pakete geçebilirsin.</>
-              : <>Paketin <b>seçeceğin {oturum.uyelik.dersSiniri} dersi</b> açar. Derslerini seçip onaylayınca bu dersler tamamen açılır.</>}
+              ? <>Bu ders paketinde yok; yalnızca {UCRETSIZ_HAFTA}. haftası açık.</>
+              : <>Paketinin {oturum.uyelik.dersSiniri} dersini seç; hepsi tamamen açılır.</>}
           </p>
           <Link href={paketSecildi ? "/uyelik" : "/dersler/sec"} className="btn-ana shrink-0 py-2 text-sm">{paketSecildi ? "Paketleri incele" : "Derslerimi seç"}</Link>
         </div>
@@ -74,14 +74,12 @@ export default async function DersSayfasi({ params, searchParams }: P) {
           </>
         ) : (
           <div className="kart">
-            <h2 className="baslik text-2xl">Bu dersin içerikleri henüz hazırlanmadı</h2>
-            <p className="mt-1 max-w-2xl text-slate-600">
-              İhtiyacın varsa “Bu dersi iste”ye bas. İsteğin bize ulaşır; haftalık konu anlatımlarını, soruları ve örnek sınavları hazırlayıp yükleriz, hazır olunca sana haber veririz.
-            </p>
+            <h2 className="baslik text-2xl">Bu ders henüz hazır değil</h2>
+            <p className="mt-1 text-slate-600">İste, hazır olunca haber verelim.</p>
             <div className="mt-5">
               <IstekDugmesi govde={{ tur: "ders", dersId: ders.id }} istendi={istek?.benim ?? false} destek={istek?.destek ?? 0} metin="Bu dersi iste" />
             </div>
-            <p className="mt-6 text-sm font-semibold text-mavi-700">Dersin konu başlıkları</p>
+            <p className="mt-6 text-sm font-semibold text-mavi-700">Konular</p>
             <ul className="mt-2 flex flex-wrap gap-2">
               {ders.konuBasliklari.map((k) => <li key={k} className="rounded-full bg-mavi-100 px-3 py-1 text-sm text-mavi-800">{k}</li>)}
             </ul>

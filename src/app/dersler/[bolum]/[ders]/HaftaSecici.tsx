@@ -47,7 +47,7 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, ucret
     <div>
       <div className="mb-6 flex flex-wrap items-center gap-x-6 gap-y-2 rounded-2xl border border-mavi-100 bg-yuzey p-4">
         <div className="min-w-[10rem] flex-1">
-          <p className="text-sm font-semibold text-slate-600">{okunan}/{haftalar.length} haftanın notunu açtın{ortalama !== null ? ` · testlerde ort. %${ortalama}` : ""}</p>
+          <p className="text-sm font-semibold text-slate-600">{okunan}/{haftalar.length} hafta{ortalama !== null ? ` · test ortalaman %${ortalama}` : ""}</p>
           <div className="mt-2 h-2 overflow-hidden rounded-full bg-mavi-50" role="progressbar" aria-label="Ders ilerlemesi" aria-valuemin={0} aria-valuemax={haftalar.length} aria-valuenow={okunan}>
             <div className="h-full rounded-full bg-mavi-600" style={{ width: `${(okunan / Math.max(1, haftalar.length)) * 100}%` }} />
           </div>
@@ -60,7 +60,7 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, ucret
       </div>
       {ucretsizHafta !== null && (
         <p className="mb-4 rounded-2xl bg-nane/60 p-3 text-sm text-slate-700">
-          <Ikon ad="hediye" boyut={16} className="mr-1 align-[-3px] text-nane-koyu" /><b>{ucretsizHafta}. hafta ücretsiz.</b> Tüm haftalar için <Link href="/uyelik" className="font-bold text-mavi-700 underline">üyelik</Link>. Testleri <Link href="/testler" className="font-bold text-mavi-700 underline">Testler</Link> bölümünden çözebilirsin.
+          <Ikon ad="hediye" boyut={16} className="mr-1 align-[-3px] text-nane-koyu" /><b>{ucretsizHafta}. hafta ücretsiz.</b> <Link href="/uyelik" className="font-bold text-mavi-700 underline">Hepsini aç</Link>
         </p>
       )}
       <ol className="relative space-y-3 before:absolute before:bottom-6 before:left-[1.94rem] before:top-6 before:w-0.5 before:bg-mavi-100 sm:before:left-[2.19rem]">
@@ -82,7 +82,7 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, ucret
                     </span>
                     <span className="mt-0.5 flex flex-wrap gap-x-2 text-xs font-semibold text-slate-500">
                       {siradaki === h.hafta && <span className="text-mavi-700">Sıradaki</span>}
-                      {h.notVar && <span>{h.okundu ? "Not okundu" : "Ders notu"}</span>}
+                      {h.notVar && h.okundu && <span>Okundu</span>}
                       {(h.videolar?.length ?? 0) > 0 && <span>Video</span>}
                       {h.cozulen > 0 && h.oran !== null && <span className={h.oran >= 75 ? "text-nane-koyu" : h.oran >= 50 ? "text-limon-koyu" : "text-pembe-koyu"}>Test %{h.oran} · {h.cozulen} soru</span>}
                     </span>
@@ -95,7 +95,7 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, ucret
                 <div className="grid gap-4 border-t border-mavi-100 p-4 text-sm sm:grid-cols-2">
                   {kilitli(h.hafta) ? (
                   <div className="flex flex-wrap items-center gap-3 rounded-2xl bg-mavi-50 p-3 sm:col-span-2">
-                    <span className="text-sm text-slate-600">Bu haftanın konu anlatımı üyelikle açılır. {ucretsizHafta}. hafta ücretsiz.</span>
+                    <span className="text-sm text-slate-600">Üyelikle açılır.</span>
                     <Link href="/uyelik" className="btn-ana px-4 py-1.5 text-sm">Üyeliği incele</Link>
                   </div>
                   ) : (
@@ -105,14 +105,7 @@ export default function HaftaSecici({ dersId, dersHref, haftalar, ilkAcik, ucret
                     </Link>
                   </div>
                   )}
-                  <div>
-                    <p className="font-semibold text-mavi-700">Alt konular</p>
-                    <ul className="mt-1 list-disc pl-5 text-slate-600">{h.altKonular.map((k) => <li key={k}>{k}</li>)}</ul>
-                  </div>
-                  <div>
-                    <p className="font-semibold text-mavi-700">Öğrenme hedefleri</p>
-                    <ul className="mt-1 list-disc pl-5 text-slate-600">{h.ogrenmeHedefleri.map((k) => <li key={k}>{k}</li>)}</ul>
-                  </div>
+                  <ul className="list-disc gap-x-8 pl-5 text-slate-600 sm:col-span-2 sm:columns-2">{h.altKonular.map((k) => <li key={k}>{k}</li>)}</ul>
                   {h.videolar && h.videolar.length > 0 && (
                     <div className="sm:col-span-2"><DersVideolari videolar={h.videolar} /></div>
                   )}

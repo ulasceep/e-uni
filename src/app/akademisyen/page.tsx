@@ -13,23 +13,23 @@ export const metadata: Metadata = {
 };
 
 const ADIMLAR: { baslik: string; metin: string }[] = [
-  { baslik: "Hesabını aç", metin: "Akademisyen hesabı oluştur; görev yaptığın üniversiteyi ve ders vereceğin bölümü seç." },
-  { baslik: "Başvurunu gönder", metin: "Unvanını, kurum e-postanı ve YÖK Akademik profil bağlantını gir. Kısa bir özgeçmiş yaz; öğrenciler bunu ders sayfasında görür." },
-  { baslik: "Onayı bekle", metin: "Ekibimiz unvanını ve kurumunu YÖK Akademik profilinden kontrol eder. Onaylanınca e-posta ile haber veririz." },
-  { baslik: "İlk dersini aç", metin: "Panelinden dersi, konuyu, tarihi, süreyi ve kontenjanı seç; kendi toplantı bağlantını ekle. Ders bölümündeki öğrencilere görünür." },
+  { baslik: "Hesabını aç", metin: "Üniversiteni ve bölümünü seç." },
+  { baslik: "Başvurunu gönder", metin: "Unvanını, kurum e-postanı ve YÖK Akademik bağlantını gir." },
+  { baslik: "Onayı bekle", metin: "YÖK Akademik profilini kontrol eder, e-posta ile haber veririz." },
+  { baslik: "İlk dersini aç", metin: "Konuyu, tarihi ve kontenjanı seç; toplantı bağlantını ekle." },
 ];
 
 const OZELLIKLER: { ikon: IkonAdi; baslik: string; metin: string }[] = [
-  { ikon: "takvim", baslik: "Saatini sen seçersin", metin: "Ne zaman ders açacağına sen karar verirsin. Süreyi ve kontenjanı her ders için ayrı belirlersin." },
-  { ikon: "video", baslik: "Kendi bağlantın", metin: "Zoom, Google Meet ya da alıştığın araç. Bağlantıyı yalnızca kayıt olan öğrenciler, ders başlamadan 30 dakika önce görür." },
-  { ikon: "kampus", baslik: "Kendi bölümün", metin: "Derslerin, kayıt sırasında seçtiğin bölümün öğrencilerine gösterilir. Konuya hâkim olduğun öğrencilerle buluşursun." },
-  { ikon: "zil", baslik: "Hatırlatmalar bizden", metin: "Kayıt olan öğrencilere ders öncesi e-posta ve bildirim gönderilir; takvimlerine eklemeleri için bağlantı verilir." },
-  { ikon: "grafik", baslik: "Şeffaf hakediş", metin: "Panelinde ay ay ders sayısını, katılımı, payını ve sana yapılan ödemeleri görürsün. İade edilen kayıtlar ayrıca düşülür." },
-  { ikon: "kimlik", baslik: "Doğrulanmış unvan", metin: "Her akademisyen YÖK Akademik profiliyle doğrulanır. Öğrenciler kiminle ders yaptığını bilir." },
+  { ikon: "takvim", baslik: "Saatini sen seçersin", metin: "Süre ve kontenjan da sana ait." },
+  { ikon: "video", baslik: "Kendi bağlantın", metin: "Zoom, Meet ya da alıştığın araç. Yalnızca kayıtlı öğrenci görür." },
+  { ikon: "kampus", baslik: "Kendi bölümün", metin: "Dersin seçtiğin bölümün öğrencilerine görünür." },
+  { ikon: "zil", baslik: "Hatırlatmalar bizden", metin: "Öğrenciye e-posta ve bildirim gider." },
+  { ikon: "grafik", baslik: "Şeffaf hakediş", metin: "Payını ve ödemelerini ay ay görürsün." },
+  { ikon: "kimlik", baslik: "Doğrulanmış unvan", metin: "Her akademisyen YÖK Akademik ile doğrulanır." },
 ];
 
 const SORULAR: { s: string; c: string }[] = [
-  { s: "Ders ücretini kim belirliyor?", c: "Tüm canlı dersler için tek bir ücret uygulanır ve bunu e-üni belirler. Böylece öğrenci için fiyat karşılaştırması yerine ders içeriği öne çıkar. Ücretin %" + HOCA_PAY_ORANI + "'i sana, kalanı ödeme altyapısı, duyuru ve platform giderleri için e-üni'ye kalır." },
+  { s: "Ders ücretini kim belirliyor?", c: "e-üni. Bütün canlı derslerin ücreti aynıdır. Ücretin %" + HOCA_PAY_ORANI + "'i sana, kalanı ödeme altyapısı, duyuru ve platform giderleri için e-üni'ye kalır." },
   { s: "Ödemeler ne zaman yapılır?", c: "Hakedişin ay ay hesaplanır. Ay kapandıktan sonra banka havalesiyle ödenir ve panelinde “Ödendi” olarak görünür." },
   { s: "Ders iptal olursa ne olur?", c: "Dersi panelinden iptal edebilirsin. Kayıtlı öğrencilere haber verilir ve ödedikleri ücret iade edilir; iade edilen kayıtlar hakedişine yansımaz." },
   { s: "Kurum izni gerekiyor mu?", c: "Kurumundan alınması gereken izinler (dış görev, ek iş izni gibi) senin sorumluluğundadır. Başvuru sırasında bunu onaylaman istenir." },
@@ -46,9 +46,8 @@ export default async function Akademisyen() {
     <div className="kapsayici py-12 sm:py-16">
       <section className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr]">
         <div>
-          <p className="text-sm font-semibold text-seftali-koyu">Akademisyenler için</p>
-          <h1 className="baslik mt-2 text-4xl sm:text-5xl">Bölümündeki öğrencilere sınav öncesi canlı ders ver</h1>
-          <p className="mt-4 max-w-xl text-lg text-slate-600">Saatini sen seç, kendi Zoom veya Meet bağlantını kullan. Kayıt, ödeme ve hatırlatmaları biz yönetelim; ders ücretinin %{HOCA_PAY_ORANI}&apos;i senin.</p>
+          <h1 className="baslik text-4xl sm:text-5xl">Bölümündeki öğrencilere sınav öncesi canlı ders ver</h1>
+          <p className="mt-4 max-w-xl text-lg text-slate-600">Saati sen seç. Kayıt, ödeme ve hatırlatma bizde.</p>
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link href={cta} className="btn-ana px-7 py-3 text-base">{ctaYazi} <span aria-hidden>→</span></Link>
             <a href="#nasil" className="btn-cerceve px-7 py-3 text-base">Nasıl çalışır</a>
@@ -87,7 +86,7 @@ export default async function Akademisyen() {
       </section>
 
       <section className="mt-20" aria-labelledby="neden-baslik">
-        <h2 id="neden-baslik" className="baslik text-3xl">Sen derse odaklan, gerisi bizde</h2>
+        <h2 id="neden-baslik" className="baslik text-3xl">Neler hazır</h2>
         <ul className="mt-8 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
           {OZELLIKLER.map((o) => (
             <li key={o.baslik} className="flex gap-4">
@@ -114,14 +113,6 @@ export default async function Akademisyen() {
             </details>
           ))}
         </div>
-      </section>
-
-      <section className="kart mt-20 flex flex-col items-start justify-between gap-6 bg-mavi-50 sm:flex-row sm:items-center">
-        <div>
-          <p className="text-xl font-bold">Başvuru birkaç dakika sürer</p>
-          <p className="mt-1 text-sm text-slate-600">YÖK Akademik profil bağlantını ve kurum e-postanı hazır tut.</p>
-        </div>
-        <Link href={cta} className="btn-ana shrink-0 px-7 py-3">{ctaYazi}</Link>
       </section>
     </div>
   );

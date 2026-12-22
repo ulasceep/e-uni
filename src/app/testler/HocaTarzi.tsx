@@ -35,7 +35,7 @@ export default function HocaTarzi({ dersId, ilk, haftalar, etkin, kullan }: {
       <p className="mt-0.5 text-xs text-slate-600">
         {kayitli && !acik
           ? <>{ozet}{t.agirlikli.length > 0 && `; ağırlık: ${t.agirlikli.join(", ")}. hafta`}{ilk?.kaynak === "okul" && !etkin && ` (okulundan ${ilk.kisi} öğrencinin girdiği ortalama; hocan farklı olabilir)`}</>
-          : "Hocan kaç soru, hangi tipte sorar? Gir, sınavın o düzende hazırlansın."}
+          : "Hocan kaç soru, hangi tipte soruyor?"}
       </p>
       {acik && (
         <div className="mt-3 space-y-4">

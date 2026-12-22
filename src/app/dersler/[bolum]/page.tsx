@@ -64,13 +64,13 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
       </div>
       {donemlik && !paketKilitli && katalog.length > 0 && (
         <div className="mt-4 flex max-w-2xl flex-col gap-3 rounded-2xl border-2 border-marka-seftali/40 bg-seftali/50 p-4 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm text-slate-700"><b>Paketinin {oturum.uyelik.dersSiniri} dersini seç.</b> Bu dönem aldığın dersleri seçip onayladığında o dersler tamamen açılır.</p>
+          <p className="text-sm text-slate-700"><b>Paketinin {oturum.uyelik.dersSiniri} dersini seç.</b> Seçtiğin dersler tamamen açılır.</p>
           <Link href="/dersler/sec" className="btn-ana shrink-0 py-2 text-sm">Derslerimi seç</Link>
         </div>
       )}
       {secimYok && !donemlik && (
         <div className="mt-4 flex max-w-2xl flex-col gap-3 rounded-2xl border-2 border-marka-seftali/40 bg-seftali/50 p-4 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm text-slate-700"><b>Derslerini seç.</b> Şimdilik okulunun planına göre önerdiğimiz dersleri görüyorsun; aldığın dersleri işaretle, liste tam sana göre olsun.</p>
+          <p className="text-sm text-slate-700"><b>Derslerini seç.</b> Bunlar okulunun planına göre öneriler. Aldığın dersleri işaretle.</p>
           <Link href="/dersler/sec" className="btn-ana shrink-0 py-2 text-sm">Derslerimi seç</Link>
         </div>
       )}
@@ -84,7 +84,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
         <Link href="/alistirma/doz-hesaplama" className="mt-4 flex max-w-2xl items-center justify-between gap-3 rounded-2xl border border-mavi-100 bg-yuzey p-4 transition hover:border-mavi-300 hover:bg-mavi-50">
           <span>
             <b className="block text-mavi-900">İlaç dozu hesaplama alıştırması</b>
-            <span className="text-sm text-slate-600">Damla hızı, pompa, tablet, mg/kg, flakon: sınırsız soru, adım adım çözüm</span>
+            <span className="text-sm text-slate-600">Sınırsız soru, adım adım çözüm</span>
           </span>
           <span aria-hidden className="font-bold text-mavi-700">→</span>
         </Link>
@@ -95,7 +95,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
           <Ikon ad="kitap" boyut={32} className="text-mavi-600" />
           <h2 className="baslik mt-2 text-2xl">Bu bölümün dersleri isteğe göre hazırlanıyor</h2>
           <p className="mt-1 max-w-2xl text-slate-600">
-            İhtiyacın olan dersin adını yaz ve “Dersi iste”ye bas. İsteğin bize ulaşır; dersi konu anlatımı ve sorularıyla hazırlayıp buraya yükleriz, hazır olunca sana haber veririz.
+            Adını yaz; hazırlayınca haber verelim.
           </p>
           <div className="mt-5 max-w-2xl"><DersIstekFormu /></div>
         </div>

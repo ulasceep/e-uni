@@ -51,7 +51,7 @@ export default async function SonBirSaat({ params, searchParams }: P) {
         <div>
           <p className="text-sm font-bold text-mavi-600">{ders.ad} · {ARALIKLAR[aralik].ad}</p>
           <h1 className="baslik text-3xl sm:text-4xl">Sınavdan önceki son 1 saat</h1>
-          <p className="mt-2 max-w-2xl text-slate-600">Her haftanın özeti, sınavda dikkat edilecekler ve sık yapılan hatalar tek sayfada. Konuyu yeniden öğrenmek için değil, son tekrar için.</p>
+          <p className="mt-2 max-w-2xl text-slate-600">Son tekrar için özetler ve sık yapılan hatalar.</p>
         </div>
         <YazdirDugmesi />
       </div>

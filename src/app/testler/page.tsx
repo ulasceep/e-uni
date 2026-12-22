@@ -42,7 +42,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
         <Yol parcalar={[{ ad: "Testler", href: "/testler" }, { ad: bolum?.ad ?? "", href: `/dersler/${ders.bolumId}` }, { ad: ders.ad, href: `/dersler/${ders.bolumId}/${ders.id}` }, { ad: "Sınav oluştur" }]} />
         <p className="mt-3 text-sm font-bold text-mavi-600">{ders.kod}</p>
         <h1 className="baslik text-4xl">{ders.ad} · Örnek Sınav</h1>
-        <p className="mt-2 text-slate-600">Kapsamı ve ayarları seç, gerçek sınav gibi süreli çöz.</p>
+        <p className="mt-2 text-slate-600">Haftaları seç, süreli çöz.</p>
         {ucretsiz && (
           <p className="mt-4 max-w-2xl rounded-2xl bg-nane/60 px-4 py-3 text-sm text-slate-700">
             {oturum.uyelik.kapsam === "secili"
@@ -66,7 +66,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
       <AltMenu ogeler={DERS_MENUSU} aktif="/testler">
       <p className="text-sm font-semibold text-seftali-koyu">Örnek vize ve final</p>
       <h1 className="baslik mt-2 text-4xl">Hangi dersten sınav olacaksın?</h1>
-      <p className="mt-2 text-slate-600">Haftalık müfredatı hazır olan dersler aşağıda. Diğer dersler yakında eklenecek.</p>
+      
 
       {ders && !mufredat && (
         <p className="mt-6 rounded-2xl bg-limon px-4 py-3 text-sm text-limon-koyu">

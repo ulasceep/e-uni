@@ -32,7 +32,6 @@ export default async function OrnekDers() {
     <div className="kapsayici max-w-4xl py-10">
       <p className="text-sm font-bold text-mavi-600">Örnek ders · Matematik I · {HAFTA}. hafta</p>
       <h1 className="baslik mt-1 text-3xl sm:text-4xl">{hafta.baslik}</h1>
-      <p className="mt-3 max-w-2xl text-slate-600">Üye olmadan bir haftayı dene. Notu sayfa sayfa oku, sonunda kısa soruları çöz.</p>
       <article className="kart mt-8 min-w-0 p-6 sm:p-10">
         <SayfaliNot
           anahtar={`ornek:${ICERIK}:${HAFTA}`}

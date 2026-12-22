@@ -1,6 +1,6 @@
 import "server-only";
 import type { Analiz } from "./asistan";
-import { acikDersler } from "./dersErisimi";
+import { acikDersler, dersHaftaErisimi } from "./dersErisimi";
 import { bolumDersleri, haftaSoruSayilari, icerikKimligi, mufredatGetir } from "./depo";
 import { kokBul } from "./kokBul";
 import onkosulHaritasi from "./onkosullar.json";
@@ -60,4 +60,18 @@ export async function eksikKonular(analiz: Analiz, oturum: Oturum & { profil: { 
       zincir: await Promise.all(g.zincir.map(bilgi)),
     };
   }));
+}
+
+/** Haftanın ön koşul konularından öğrencinin açabildikleri ("Takıldım" düğmesi buraya yönlendirir) */
+export async function onkosulKonulari(oturum: Oturum & { profil: { bolumId: string } }, ders: Ders, hafta: number): Promise<{ ad: string; href: string }[]> {
+  const kendi = icerikKimligi(ders.id);
+  const liste = await bolumDersleri(oturum.profil.bolumId);
+  const konular = await Promise.all((ONKOSULLAR[`${kendi}:${hafta}`] ?? []).slice(0, 2).map(async (dugum) => {
+    const i = dugum.lastIndexOf(":"), icerik = dugum.slice(0, i), h = Number(dugum.slice(i + 1));
+    const d = icerik === kendi ? ders : liste.find((x) => icerikKimligi(x.id) === icerik);
+    if (!d || !(await dersHaftaErisimi(oturum, d.id, h))) return null;
+    const konu = (await mufredatGetir(d.id))?.haftalar.find((x) => x.hafta === h);
+    return konu?.not ? { ad: konu.baslik, href: `/dersler/${d.bolumId}/${d.id}/hafta/${h}` } : null;
+  }));
+  return konular.filter((x) => x !== null);
 }

@@ -141,7 +141,7 @@ function onerileriUret(a: Analiz, soruluHafta: Set<string> | null): Oneri[] {
     `/testler?ders=${d.dersId}&haftalar=${haftalar.join(",")}${zorluk ? `&zorluk=${zorluk}` : ""}`;
 
   if (a.toplamSoru === 0 && a.dersler.length === 0) {
-    return [{ tur: "baslangic", oncelik: 100, baslik: "İlk sınavını çöz", aciklama: "Seni tanımam için birkaç soru çözmen yeterli. Bir dersin haftalarını seç, 10 soruluk kısa bir sınavla başla.", eylem: { etiket: "Derslerime git", href: "/dersler" } }];
+    return [{ tur: "baslangic", oncelik: 100, baslik: "İlk sınavını çöz", aciklama: "10 soruluk kısa bir sınav yeter.", eylem: { etiket: "Derslerime git", href: "/dersler" } }];
   }
 
   for (const d of a.dersler) {
@@ -150,25 +150,25 @@ function onerileriUret(a: Analiz, soruluHafta: Set<string> | null): Oneri[] {
       if (h.durum === "zayif") {
         o.push({
           tur: "zayif", oncelik: 90 + (50 - (h.oran ?? 0)) / 5 + Math.min(h.cozulen, 20) / 4, baslik: `Zayıf konu: ${ad}`,
-          aciklama: `Bu haftanın sorularında başarın %${h.oran} (${h.cozulen} soru).${h.goruntuleme === 0 ? " Konu içeriğine henüz hiç bakmadın; önce konuyu gözden geçir." : ""} Ardından kolay sorularla temeli sağlamlaştır.`,
+          aciklama: `Başarın %${h.oran} (${h.cozulen} soru).${h.goruntuleme === 0 ? " Konuya henüz bakmadın." : ""}`,
           eylem: h.goruntuleme === 0 ? { etiket: "Konuya bak", href: dersLink(d) } : { etiket: "Kolay 10 soru çöz", href: testLink(d, [h.hafta], "kolay") },
         });
       } else if (h.sonOran !== null && h.oncekiOran !== null && h.sonOran <= h.oncekiOran - 20) {
         o.push({
           tur: "dusus", oncelik: 80, baslik: `Düşüş var: ${ad}`,
-          aciklama: `Son sorularda başarın %${h.oncekiOran} → %${h.sonOran} düştü. Unutmaya başlamış olabilirsin, kısa bir tekrar iyi gelir.`,
+          aciklama: `Başarın %${h.oncekiOran} iken %${h.sonOran} oldu.`,
           eylem: { etiket: "Tekrar testi", href: testLink(d, [h.hafta]) },
         });
       } else if (h.durum === "gelisiyor") {
         o.push({
           tur: "pekistir", oncelik: 60 + (75 - (h.oran ?? 0)) / 5, baslik: `Pekiştir: ${ad}`,
-          aciklama: `%${h.oran} ile iyi yoldasın. Orta ve zor sorularla %75'in üstüne çık.`,
+          aciklama: `Başarın %${h.oran}. Sırada orta ve zor sorular var.`,
           eylem: { etiket: "Orta seviye test", href: testLink(d, [h.hafta], "orta") },
         });
       } else if (h.cozulen === 0 && h.goruntuleme > 0 && (!soruluHafta || soruluHafta.has(`${d.dersId}:${h.hafta}`))) {
         o.push({
-          tur: "test-et", oncelik: 55, baslik: `Konuya baktın, şimdi kendini dene: ${ad}`,
-          aciklama: `Bu haftanın konusuna ${h.goruntuleme} kez baktın ama hiç soru çözmedin. Okuduklarını kısa bir testle kalıcı hale getir.`,
+          tur: "test-et", oncelik: 55, baslik: `Kendini dene: ${ad}`,
+          aciklama: "Konuyu okudun, henüz soru çözmedin.",
           eylem: { etiket: "Bu haftadan test", href: testLink(d, [h.hafta]) },
         });
       }
@@ -177,29 +177,29 @@ function onerileriUret(a: Analiz, soruluHafta: Set<string> | null): Oneri[] {
     const vizeBos = d.haftalar.filter((h) => h.hafta <= 7 && h.durum === "baslanmadi").map((h) => h.hafta);
     const finalBos = d.haftalar.filter((h) => h.hafta > 7 && h.durum === "baslanmadi").map((h) => h.hafta);
     if (d.cozulen > 0 && vizeBos.length) {
-      o.push({ tur: "baslanmadi", oncelik: 50, baslik: `${d.ad}: vize konularında boşluk`, aciklama: `${vizeBos.join(", ")}. haftalara hiç çalışmadın. Vizede bunlardan da soru gelebilir.`, eylem: { etiket: "Bu haftalardan sınav", href: testLink(d, vizeBos) } });
+      o.push({ tur: "baslanmadi", oncelik: 50, baslik: `${d.ad}: vize konuların eksik`, aciklama: `${vizeBos.join(", ")}. haftalara çalışmadın.`, eylem: { etiket: "Bu haftalardan sınav", href: testLink(d, vizeBos) } });
     } else if (d.cozulen > 0 && finalBos.length && finalBos.length < 7) {
-      o.push({ tur: "baslanmadi", oncelik: 40, baslik: `${d.ad}: final konularında boşluk`, aciklama: `${finalBos.join(", ")}. haftalara henüz çalışmadın.`, eylem: { etiket: "Bu haftalardan sınav", href: testLink(d, finalBos) } });
+      o.push({ tur: "baslanmadi", oncelik: 40, baslik: `${d.ad}: final konuların eksik`, aciklama: `${finalBos.join(", ")}. haftalara çalışmadın.`, eylem: { etiket: "Bu haftalardan sınav", href: testLink(d, finalBos) } });
     }
   }
 
   const { kolay, zor } = a.zorluk;
   if (kolay.oran !== null && zor.oran !== null && kolay.cozulen >= 5 && zor.cozulen >= 5 && kolay.oran - zor.oran >= 30) {
-    o.push({ tur: "zorluk", oncelik: 65, baslik: "Zor sorularda zorlanıyorsun", aciklama: `Kolay sorularda %${kolay.oran}, zor sorularda %${zor.oran}. Temelin sağlam; çok adımlı sorularda çözümü adım adım yazmayı dene ve açıklamaları dikkatle oku.` });
+    o.push({ tur: "zorluk", oncelik: 65, baslik: "Zor sorularda zorlanıyorsun", aciklama: `Kolay sorularda %${kolay.oran}, zor sorularda %${zor.oran}. Çözümü kâğıda adım adım yaz.` });
   } else if (kolay.oran !== null && kolay.cozulen >= 5 && kolay.oran < 60) {
-    o.push({ tur: "zorluk", oncelik: 75, baslik: "Temel kavramlarda eksik var", aciklama: `Kolay sorularda bile başarın %${kolay.oran}. Zor sorulara geçmeden önce konu tanımlarını ve temel kuralları tekrar et.` });
+    o.push({ tur: "zorluk", oncelik: 75, baslik: "Temel kavramlarda eksik var", aciklama: `Kolay sorularda başarın %${kolay.oran}. Önce konu notlarına dön.` });
   }
   const tipler = (Object.keys(a.tip) as SoruTipi[]).filter((t) => a.tip[t].cozulen >= 4 && a.tip[t].oran !== null);
   if (tipler.length >= 2) {
     const sirali = tipler.sort((x, y) => a.tip[x].oran! - a.tip[y].oran!);
     const [en, iyi] = [sirali[0], sirali[sirali.length - 1]];
     if (a.tip[iyi].oran! - a.tip[en].oran! >= 25) {
-      o.push({ tur: "tip", oncelik: 58, baslik: `${buyukHarf(TIP_AD[en])} sorularda daha zayıfsın`, aciklama: `${buyukHarf(TIP_AD[iyi])} sorularda %${a.tip[iyi].oran}, ${TIP_AD[en]} sorularda %${a.tip[en].oran}.${en === "klasik" ? " Sonuç sayfasındaki örnek cevapları inceleyip anahtar kavramları cevabına eklemeyi alışkanlık edin." : en === "dy" ? " Doğru/yanlış ifadelerde 'her zaman', 'asla' gibi kelimelere dikkat et." : ""}` });
+      o.push({ tur: "tip", oncelik: 58, baslik: `${buyukHarf(TIP_AD[en])} sorularda daha zayıfsın`, aciklama: `${buyukHarf(TIP_AD[iyi])} sorularda %${a.tip[iyi].oran}, ${TIP_AD[en]} sorularda %${a.tip[en].oran}.${en === "klasik" ? " Örnek cevaplardaki anahtar kavramlara bak." : en === "dy" ? " “Her zaman” ve “asla” geçen ifadelere dikkat et." : ""}` });
     }
   }
 
   if (!o.length && a.genelOran !== null && a.genelOran >= 75) {
-    o.push({ tur: "tebrik", oncelik: 30, baslik: "İyi gidiyorsun", aciklama: `Genel başarın %${a.genelOran}. Zor seviyede karışık sınavlarla kendini sınamaya devam et.` });
+    o.push({ tur: "tebrik", oncelik: 30, baslik: "İyi gidiyorsun", aciklama: `Genel başarın %${a.genelOran}. Sırada zor karışık sınavlar var.` });
   }
   return o.sort((x, y) => y.oncelik - x.oncelik);
 }

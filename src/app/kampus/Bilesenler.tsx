@@ -148,7 +148,7 @@ export function CevapFormu({ gonderiId }: { gonderiId: string }) {
     }}>
       <label htmlFor="cevap" className="font-bold">Cevap yaz</label>
       <textarea id="cevap" value={metin} onChange={(e) => setMetin(e.target.value.slice(0, 3000))} rows={4} required minLength={2}
-        placeholder="Açıklayıcı ve saygılı bir cevap yaz. Çözüm adımlarını göstermek herkese yardımcı olur." className="giris-alani mt-2 resize-y" />
+        placeholder="Çözüm adımlarını da yaz." className="giris-alani mt-2 resize-y" />
       <div className="mt-3"><GorselYukleyici key={anahtar} sinir={2} degisti={setGorseller} /></div>
       {hata && <p role="alert" className="mt-2 text-sm text-pembe-koyu">{hata}</p>}
       <div className="mt-3 flex items-center justify-between gap-3">

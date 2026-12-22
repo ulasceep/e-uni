@@ -94,12 +94,8 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
   return (
     <div className="kapsayici py-12">
       <AltMenu ogeler={ASISTAN_MENUSU} aktif="/yanlislar">
-      <p className="text-sm font-bold text-mavi-600">Çalışma araçları</p>
       <h1 className="baslik text-4xl">Yanlış defteri</h1>
-      <p className="mt-2 max-w-2xl text-slate-600">
-        Yanlış yaptığın ve boş bıraktığın sorular burada toplanır. Her soru belli aralıklarla tekrar karşına çıkar;
-        art arda {OGRENME_ESIGI} kez doğru yaptığında öğrenilmiş sayılır ve defterden çıkar.
-      </p>
+      <p className="mt-1 text-slate-600">Art arda {OGRENME_ESIGI} kez doğru yaptığın soru defterden çıkar.</p>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
         <div className="kart border-none bg-limon">
@@ -121,7 +117,7 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
         <div className="kart mt-8 text-center">
           <Ikon ad="hedef" boyut={32} className="mx-auto text-mavi-600" />
           <p className="mt-2 text-lg font-bold">Defterin boş</p>
-          <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Sınav çözdükçe yanlış yaptığın sorular buraya otomatik eklenir.</p>
+          <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Yanlış yaptığın sorular buraya düşer.</p>
           <Link href="/testler" className="btn-ana mt-4">Sınav çöz</Link>
         </div>
       ) : goster !== "ogrenilen" ? (
@@ -181,7 +177,7 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
           )}
         </>
       )}
-      {goster === "ogrenilen" && ogrenilen.length === 0 && <p className="mt-8 text-slate-600">Henüz öğrenilmiş soru yok. Tekrar sınavlarını çözdükçe burası dolacak.</p>}
+      {goster === "ogrenilen" && ogrenilen.length === 0 && <p className="mt-8 text-slate-600">Henüz öğrenilmiş soru yok.</p>}
       </AltMenu>
     </div>
   );

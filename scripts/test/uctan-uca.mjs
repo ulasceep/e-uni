@@ -452,7 +452,23 @@ await test("Hoca notu onaylar, öğrenci rozeti görür; not değişince ya da d
 await test("Ders notunda formüller matematik olarak, işlem zinciri beyaz tahtada adım adım çizilir", async () => {
   const h = await (await ctx.get("/dersler/bilgisayar/bilgisayar-diferansiyel-denklemler/hafta/2")).text();
   dogru(h.includes("<mfrac>") || h.includes("mfrac"), "kesir çizilmedi");
-  dogru(h.includes("tahta-soru") && h.includes("tahta-sonuc"), "beyaz tahta yok");
+  // Sonraki sayfaların tahtaları sayfa verisinde satır türleriyle gelir
+  dogru(/tur\\?":\\?"soru/.test(h) && /tur\\?":\\?"sonuc/.test(h), "beyaz tahta yok");
+});
+await test("Canlı Tahta: çözüm kapalı gelir; Takıldım yalnızca notta yazan adımı bir kez kaydeder", async () => {
+  const ders = "bilgisayar-diferansiyel-denklemler";
+  const h = await (await ctx.get("/")).text();
+  dogru(h.includes("Sıradaki adım ne?") && h.includes("tahta-gizli"), "çözüm baştan açık");
+  dogru(/kapali\\?":true/.test(await (await ctx.get(`/dersler/bilgisayar/${ders}/hafta/2`)).text()), "notta örnek kapalı gelmiyor");
+  const [{ id: kisi }] = await sql`select id from auth.users where email = ${eposta}`;
+  const yolla = (c, adim, hafta = 2) => c.post("/api/takildim", { data: { dersId: ders, hafta, adim } });
+  const adim = "İki tarafın integralini al";
+  esit((await yolla(anonim, adim)).status(), 401, "girişsiz");
+  esit((await yolla(ctx, "notta olmayan uydurma adım")).status(), 404, "uydurma adım");
+  esit((await yolla(ctx, adim)).status(), 200, "kayıt");
+  esit((await yolla(ctx, adim)).status(), 200, "ikinci kez");
+  esit((await sql`select 1 from adim_takilmalari where kullanici_id = ${kisi} and adim = ${adim}`).length, 1, "kayıt sayısı");
+  dogru((await (await ctx.get("/admin/hatalar")).text()).includes(adim), "yönetimde yok");
 });
 
 await test("Kâğıt çözüm fotoğrafı satır satır kontrol edilir; bozuk dosya ve başkasının sorusu reddedilir", async () => {

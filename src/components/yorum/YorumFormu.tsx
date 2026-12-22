@@ -45,7 +45,7 @@ export default function YorumFormu({ mevcut, ornekAd }: { mevcut: Mevcut; ornekA
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h2 id="yorum-baslik" className="text-lg font-bold">e-üni hakkında ne düşünüyorsun?</h2>
-          <p className="mt-1 text-sm text-slate-600">Yorumun, izin verirsen ve onaylanırsa ana sayfada adının baş harfleriyle görünür. Yorum metni değiştirilmez.</p>
+          <p className="mt-1 text-sm text-slate-600">İzin verirsen ve onaylanırsa ana sayfada görünür.</p>
         </div>
         {mevcut && <span className={`etiket ${DURUM[mevcut.durum].renk}`}>{DURUM[mevcut.durum].yazi}</span>}
       </div>

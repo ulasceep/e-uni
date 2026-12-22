@@ -179,8 +179,8 @@ export default function KayitFormu({ bolumler, universiteler, tur = "ogrenci" }:
         )}
       </div>
       {hoca ? (<>
-        <p className="rounded-2xl bg-mavi-50 px-4 py-2.5 text-xs text-mavi-700 sm:col-span-2">Hesabın açılınca seni hoca başvuru formuna götüreceğiz. Unvanını ve YÖK Akademik profilini orada gireceksin; ekibimiz onaylayınca canlı ders açabilirsin.</p>
-        <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2"><Ikon ad="uyari" boyut={14} className="mr-1 align-[-2px]" />Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Canlı derslerini bu bölümün öğrencilerine açarsın.</p>
+        <p className="rounded-2xl bg-mavi-50 px-4 py-2.5 text-xs text-mavi-700 sm:col-span-2">Sonraki adımda unvanını ve YÖK Akademik profilini gireceksin.</p>
+        <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2"><Ikon ad="uyari" boyut={14} className="mr-1 align-[-2px]" />Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez.</p>
       </>) : (<>
       <label className="block text-sm font-bold">Sınıf
         <select required value={f.sinif} onChange={d("sinif")} className="giris-alani mt-1">
@@ -189,7 +189,7 @@ export default function KayitFormu({ bolumler, universiteler, tur = "ogrenci" }:
         </select>
       </label>
       <div />
-      <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2"><Ikon ad="uyari" boyut={14} className="mr-1 align-[-2px]" />Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez. Kampüs&apos;te kendi üniversitenin öğrencileriyle buluşursun; dersler bu bölümün listesinden seçilir.</p>
+      <p className="rounded-2xl bg-limon px-4 py-2.5 text-xs text-limon-koyu sm:col-span-2"><Ikon ad="uyari" boyut={14} className="mr-1 align-[-2px]" />Üniversite ve bölüm seçimi <b>sadece bir kez</b> yapılır ve sonradan değiştirilemez.</p>
       </>)}
 
       <p className="mt-2 text-xs font-bold text-mavi-600 sm:col-span-2">Hesap bilgileri</p>

@@ -16,7 +16,7 @@ export default function AcikOturumlar({ oturumlar, sinir, admin }: { oturumlar: 
     <div className="kart mt-6">
       <p className="font-bold">Açık oturumlar</p>
       <p className="mt-1 text-sm text-slate-500">
-        {admin ? "Yönetici hesabında cihaz sınırı yoktur." : `Hesabın aynı anda en fazla ${sinir} cihazda açık kalabilir. Yeni bir cihazdan giriş yapılınca en eski oturum kapanır.`}
+        {admin ? "Yönetici hesabında cihaz sınırı yoktur." : `En fazla ${sinir} cihaz. Yenisi girince en eskisi kapanır.`}
       </p>
       <ul className="mt-3 divide-y divide-mavi-100 text-sm">
         {oturumlar.map((o) => (

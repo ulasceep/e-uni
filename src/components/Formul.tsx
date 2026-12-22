@@ -1,5 +1,7 @@
 import { createElement, Fragment, type ReactNode } from "react";
 import { adimliCoz, ayristir, bol, isaretle, KOD_BAS, kodMu, nedenAyir, satirlar, tahtaSatiri, type Adim, type Dugum, type Parca } from "@/lib/formul";
+import CanliTahta from "@/components/CanliTahta";
+import TahtaSatiri, { adimMi, numaralar, type Satir } from "@/components/TahtaSatiri";
 
 /** Formül düğümlerini tarayıcının kendi matematik dizgisiyle (MathML) çizer; kütüphane ve ham HTML yok. */
 const m = (ad: string, ozellik: Record<string, string> | null, ...ic: ReactNode[]) => createElement(ad, ozellik, ...ic);
@@ -117,26 +119,15 @@ export default function Zengin({ metin }: { metin: string }) {
 
 /* ---------- Beyaz tahta ---------- */
 
-type Satir = { aciklama?: ReactNode; govde: ReactNode[][]; tur: "soru" | "adim" | "sonuc" | "yazi" | "puan"; ok?: boolean };
-
-function Tahta({ baslik, satirlar: ss }: { baslik?: ReactNode; satirlar: Satir[] }) {
-  const numarali = ss.filter((x) => x.tur === "adim" || x.tur === "sonuc").length > 1;
-  let no = 0;
+function Tahta({ baslik, satirlar: ss, canli }: { baslik?: ReactNode; satirlar: Satir[]; canli?: boolean }) {
+  // Açıklamalı en az üç farklı adımı olan çözüm Canlı Tahta olur; sorusu tahtada yazılıysa çözüm kapalı gelir
+  if (new Set(ss.flatMap((x) => (adimMi(x) && x.anahtar ? [x.anahtar] : []))).size >= 3)
+    return <CanliTahta baslik={baslik} satirlar={ss} kapali={ss[0].tur === "soru"} canli={canli} />;
+  const nolar = numaralar(ss);
   return (
     <div className="tahta">
       {baslik && <p className="tahta-baslik">{baslik}</p>}
-      {ss.map((x, i) => {
-        const sayi = numarali && (x.tur === "adim" || x.tur === "sonuc") ? ++no : null;
-        return (
-          <div key={i} className={`tahta-satir tahta-${x.tur}`}>
-            {sayi && <span className="tahta-no">{sayi}</span>}
-            <div className="min-w-0 flex-1">
-              {x.aciklama && <p className="tahta-aciklama">{x.aciklama}</p>}
-              <div className="tahta-govde">{x.govde.map((g, k) => <div key={k} className={k ? "pl-6" : undefined}>{g}</div>)}</div>
-            </div>
-          </div>
-        );
-      })}
+      {ss.map((x, i) => <TahtaSatiri key={i} x={x} no={nolar[i]} />)}
     </div>
   );
 }
@@ -148,6 +139,7 @@ function adimSatiri(a: Adim, ilkSoru: boolean, kodlar: string[], neden?: string)
   const sonuc = a.tur === "islem" && /^\ue000[^\ue001]*[=≈][^\ue001]*\ue001/.test(a.s);
   return {
     aciklama: neden && <Zengin metin={neden} />,
+    anahtar: neden || undefined,
     tur: ilkSoru ? "soru" : a.tur === "islem" ? (sonuc ? "sonuc" : "adim") : a.tur,
     govde: a.tur === "islem" ? satirlar(nokta(a.s)).map((p) => parcalariCiz(p, kodlar)) : [parcalariCiz(bol(a.s), kodlar)],
   };
@@ -162,10 +154,11 @@ export function AdimliMetin({ metin }: { metin: string }) {
     : <Tahta key={i} baslik={b.baslik && parcalariCiz([{ t: "yazi", s: b.baslik }], kodlar)} satirlar={b.adimlar.map((a, k) => adimSatiri(a, k === 0 && b.adimlar.length > 1 && !!b.baslik?.startsWith("Örnek"), kodlar, a.tur === "islem" ? nedenler[n++] : undefined))} />)}</>;
 }
 
-/** Elle yazılan tahta: her satır "açıklama :: formül"; "Soru ::" ve "Sonuç ::" özel satırlardır */
-export function ElleTahta({ baslik, satirlar: ss }: { baslik: string; satirlar: string[] }) {
+/** Elle yazılan tahta: her satır "açıklama :: formül"; "Soru ::" ve "Sonuç ::" özel satırlardır. canli: ilk soru hazır açılır */
+export function ElleTahta({ baslik, satirlar: ss, canli }: { baslik: string; satirlar: string[]; canli?: boolean }) {
   return (
     <Tahta
+      canli={canli}
       baslik={baslik && <Zengin metin={baslik} />}
       satirlar={ss.filter((x) => x.trim()).map((x): Satir => {
         const k = x.indexOf("::");
@@ -174,7 +167,9 @@ export function ElleTahta({ baslik, satirlar: ss }: { baslik: string; satirlar: 
         const soru = ad === "Soru", sonuc = ad.startsWith("Sonuç");
         return {
           tur: soru ? "soru" : sonuc ? "sonuc" : k < 0 ? "yazi" : "adim",
-          aciklama: ad && !soru ? <Zengin metin={ad} /> : undefined,
+          // "Sonuç:" yazısı Canlı Tahta'da son adımı ele vermesin; satır zaten renkli
+          aciklama: ad && !soru ? <Zengin metin={ad.replace(/^Sonuç:\s*(.)/, (_, h: string) => h.toLocaleUpperCase("tr-TR"))} /> : undefined,
+          anahtar: ad && !soru ? ad : undefined,
           govde: ham ? (k < 0 ? [parcalariCiz(bol(s), kodlar)] : tahtaSatiri(s).map((p) => parcalariCiz(p, kodlar))) : [],
         };
       })}

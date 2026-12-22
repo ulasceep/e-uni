@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Ikon, { type IkonAdi } from "@/components/Ikon";
 import type { Metadata } from "next";
 import Planlar from "@/components/Planlar";
 import { bolumGetir } from "@/lib/depo";
@@ -15,15 +14,6 @@ export const metadata: Metadata = {
   description: "Ücretsiz hesap ile Premium üyelik karşılaştırması ve dönemlik/yıllık paket fiyatları. Her dersin ilk haftası ücretsiz.",
   alternates: { canonical: "/uyelik" },
 };
-
-const kazanimlar = [
-  { ikon: "klasor" as IkonAdi, baslik: "Bölümüne özel içerik", metin: "Bölümünün dersleri hafta hafta müfredatıyla (dönemlik: seçtiğin 8 ders, yaz okulu: 4 ders, yıllık: tüm dersler)." },
-  { ikon: "kalem" as IkonAdi, baslik: "Sınırsız örnek sınav", metin: "Haftaları, zorluğu, süreyi sen seç; gerçek sınav gibi çöz." },
-  { ikon: "ampul" as IkonAdi, baslik: "Kişisel asistan", metin: "Çözdüğün sorulara ve baktığın konulara göre zayıf yönlerini bulur, ne çalışman gerektiğini söyler." },
-  { ikon: "grafik" as IkonAdi, baslik: "İlerleme takibi", metin: "Hangi haftada zayıfsın, ders ders başarı grafiğin." },
-  { ikon: "belge" as IkonAdi, baslik: "e-üni Asistan ile kendi notların", metin: "Notunu, slaydını ya da defter fotoğrafını yükle; özet, ezber kartları ve örnek vize saniyeler içinde hazır (ayda 30 not)." },
-  { ikon: "kilit" as IkonAdi, baslik: "Güvenli ve kişisel", metin: "Üyelik kişiye özel; satın alırken kimlik e-Devlet (NVİ) ile doğrulanır." },
-];
 
 export default async function UyelikSayfasi({ searchParams }: { searchParams: Promise<{ gerekli?: string }> }) {
   const { gerekli } = await searchParams;
@@ -65,21 +55,8 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
       </section>
 
       <section className="kapsayici max-w-5xl py-8" aria-labelledby="karsilastirma-baslik">
-        <h2 id="karsilastirma-baslik" className="baslik text-center text-3xl">Ücretsiz ve Premium karşılaştırması</h2>
+        <h2 id="karsilastirma-baslik" className="baslik text-center text-3xl">Ücretsiz mi, Premium mu?</h2>
         <div className="mt-8"><UyelikKarsilastirma /></div>
-      </section>
-
-      <section className="kapsayici py-8">
-        <h2 className="baslik text-center text-3xl">Üyelikle neler kazanırsın?</h2>
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {kazanimlar.map((k) => (
-            <div key={k.baslik} className="kart">
-              <span className="grid h-10 w-10 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad={k.ikon} /></span>
-              <p className="mt-4 font-bold">{k.baslik}</p>
-              <p className="mt-1 text-sm text-slate-600">{k.metin}</p>
-            </div>
-          ))}
-        </div>
       </section>
 
       <section className="kapsayici max-w-3xl py-12">
@@ -87,9 +64,9 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
         <div className="mt-6 space-y-3">
           {[
             ["Bölümümü sonradan değiştirebilir miyim?", "Hayır. Bölüm kayıt sırasında bir kez seçilir ve üyeliğin o bölümün derslerini kapsar."],
-            ["Neden T.C. Kimlik No istiyorsunuz?", "Kayıt için kimlik istemiyoruz. Üyelik satın alırken her kimliğe tek üyelik açılması için kimliğin NVİ üzerinden bir kez doğrulanır. Numaranın kendisi saklanmaz, yalnızca şifreli bir özeti tutulur."],
-            ["Ödeme nasıl alınıyor?", "Ödemeler PayTR güvenli ödeme altyapısıyla kredi/banka kartıyla alınır; kart bilgilerin bize ulaşmaz."],
-            ["Üyeliğim bitince ne olur?", "Geçmiş sınav sonuçlarını görmeye devam edersin; yeni sınav ve içerik için üyeliğini yenilemen gerekir."],
+            ["Neden T.C. Kimlik No istiyorsunuz?", "Her kimliğe tek üyelik açılsın diye, yalnızca satın alırken NVİ üzerinden bir kez doğrulanır. Numaran saklanmaz, şifreli bir özeti tutulur."],
+            ["Ödeme nasıl alınıyor?", "PayTR ile, kredi ya da banka kartıyla. Kart bilgilerin bize ulaşmaz."],
+            ["Üyeliğim bitince ne olur?", "Eski sonuçlarını görürsün; yeni sınav ve içerik için yenilemen gerekir."],
           ].map(([s, c]) => (
             <details key={s} className="kart group p-5">
               <summary className="cursor-pointer list-none font-bold">{s}<span className="float-right text-mavi-600 group-open:rotate-45 transition">+</span></summary>

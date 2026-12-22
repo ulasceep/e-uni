@@ -104,8 +104,8 @@ export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorula
   const sonSayfa = adim === toplam - 1;
   return (
     <div ref={kutu} className="scroll-mt-24" onTouchStart={dokunBasla} onTouchEnd={dokunBit}>
-      <p className="text-sm font-semibold text-slate-600">Sayfa {Math.min(adim + 1, toplam)} / {toplam}</p>
-      <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-mavi-50" role="progressbar" aria-label="Okuma ilerlemesi" aria-valuemin={1} aria-valuemax={toplam} aria-valuenow={adim + 1}>
+      <p className="sr-only">Sayfa {Math.min(adim + 1, toplam)} / {toplam}</p>
+      <div className="h-1.5 overflow-hidden rounded-full bg-mavi-50" role="progressbar" aria-label="Okuma ilerlemesi" aria-valuemin={1} aria-valuemax={toplam} aria-valuenow={adim + 1}>
         <div className="h-full rounded-full bg-mavi-600 transition-[width] duration-300" style={{ width: `${((adim + 1) / toplam) * 100}%` }} />
       </div>
 
@@ -129,7 +129,6 @@ export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorula
           </Link>
         )}
       </nav>
-      <p className="mt-3 hidden text-center text-xs text-slate-500 sm:block">İpucu: klavyedeki ← → oklarıyla da geçebilirsin.</p>
     </div>
   );
 }
@@ -139,7 +138,7 @@ function AraSoruKarti({ soru, devam }: { soru: AraSoru; devam: () => void }) {
   const cevaplandi = secim !== null;
   return (
     <div className="rounded-3xl border border-mavi-100 bg-mavi-50/60 p-5 sm:p-8">
-      <p className="text-sm font-bold text-mavi-600">Anladın mı? · Kısa soru</p>
+      <p className="text-sm font-bold text-mavi-600">Anladın mı?</p>
       <SoruMetni metin={soru.metin} className="mt-2 text-lg font-semibold text-mavi-900" />
       <div className="mt-5 grid gap-2">
         {soru.siklar.map((s, i) => {

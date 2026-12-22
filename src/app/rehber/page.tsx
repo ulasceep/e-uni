@@ -13,9 +13,8 @@ export default async function Rehber() {
   const gruplar = await rehberBolumleri();
   return (
     <div className="kapsayici py-12">
-      <p className="text-sm font-semibold text-seftali-koyu">Ders rehberi</p>
-      <h1 className="baslik mt-2 text-4xl sm:text-5xl">Bölüm bölüm dersler ve konular</h1>
-      <p className="mt-3 max-w-2xl text-lg text-slate-600">Bölümünü seç; derslerin konu başlıklarına, haftalık müfredatına ve örnek sınav sorularına göz at.</p>
+      <h1 className="baslik text-4xl sm:text-5xl">Bölüm bölüm dersler ve konular</h1>
+      <p className="mt-3 max-w-2xl text-lg text-slate-600">Bölümünü seç; konulara ve örnek sorulara bak.</p>
       <div className="mt-10 space-y-10">
         {gruplar.map((g) => (
           <section key={g.alan.id}>
@@ -35,7 +34,7 @@ export default async function Rehber() {
       </div>
       <div className="kart mt-12 text-center">
         <p className="text-lg font-bold">Bölümün listede yok mu?</p>
-        <p className="mt-1 text-sm text-slate-600">Ücretsiz kayıt ol; bölümünün dersleri eklendikçe haber verelim. Bu sırada okulundaki öğrencilerle Kampüs&apos;te yardımlaşabilirsin.</p>
+        <p className="mt-1 text-sm text-slate-600">Kayıt ol, dersleri eklenince haber verelim.</p>
         <Link href="/kayit" className="btn-ana mt-4">Ücretsiz kayıt ol</Link>
       </div>
     </div>

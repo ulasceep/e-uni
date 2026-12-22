@@ -3,13 +3,13 @@ import { tasarrufHesapla, type Paket } from "@/lib/paketler";
 import KpssSecici from "./KpssSecici";
 import { DONEMLIK_DERS_SINIRI, tlYaz, YILLIK_GUN } from "@/lib/uyelik";
 
-const ortak = ["Konu anlatımı, notlar ve videolar", "Sınırsız test, örnek vize ve final", "Yanlış defteri ve günlük çalışma planı", "Kişisel asistan", "Kendi notundan özet ve örnek vize"];
+const ortak = ["Sınırsız test, örnek vize ve final", "Yanlış defteri ve günlük plan", "Kişisel asistan"];
 // Bölüm dışı paketler: bölüm derslerinden ayrı; içerikler kademeli ekleniyor (olmayan bir şey vaat edilmez)
-const ayri = "Bölüm derslerinden ayrı, kendi başına bir paket";
-const kademeli = "İçerikler kademeli olarak ekleniyor";
+const ayri = "Bölüm derslerinden ayrı paket";
+const kademeli = "İçerikler kademeli ekleniyor";
 const ekMaddeler = {
-  ingilizce: ["Hazırlık okulu sınavlarına yönelik içerik", ayri, kademeli],
-  ales: ["ALES'e yönelik içerik", ayri, kademeli],
+  ingilizce: ["Hazırlık okulu sınavları için", ayri, kademeli],
+  ales: ["ALES için içerik", ayri, kademeli],
   kpss: ["Ön Lisans, Lisans ya da Ortaöğretim", ayri, kademeli],
 };
 const KPSS_SIRASI = ["kpss-onlisans", "kpss-lisans", "kpss-ortaogretim"];

@@ -110,7 +110,7 @@ export default async function SonucSayfasi({ params }: { params: Promise<{ id: s
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-pembe text-pembe-koyu"><Ikon ad="kalem" /></span>
           <div className="min-w-0 flex-1">
             <p className="font-bold">{ozet.yanlis} soru yanlış defterine eklendi</p>
-            <p className="text-sm text-slate-600">Bu sorular belli aralıklarla tekrar karşına çıkacak; art arda 2 kez doğru yapınca defterden çıkar.</p>
+            <p className="text-sm text-slate-600">Zamanı gelince yeniden sorulacak.</p>
           </div>
           <Link href={`/yanlislar?ders=${sinav.dersId}`} className="btn-cerceve px-4 py-1.5 text-sm">Yanlış defteri →</Link>
         </div>

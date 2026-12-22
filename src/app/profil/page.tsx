@@ -47,7 +47,7 @@ export default async function ProfilSayfasi() {
             <div key={k}><dt className="text-slate-500">{k}</dt><dd className="font-semibold">{v}</dd></div>
           ))}
         </dl>
-        <p className="mt-3 text-xs text-slate-500">Kimlik bilgileri değiştirilemez. Hata varsa destek ile iletişime geç.</p>
+        <p className="mt-3 text-xs text-slate-500">Değiştirilemez. Hata varsa bize yaz.</p>
       </div>
       {davet && <DavetKarti {...davet} oran={DAVET_ORAN} odulGun={DAVET_ODUL_GUN} />}
       <TemaSecici />

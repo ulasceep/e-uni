@@ -18,7 +18,7 @@ const STIL: Record<Oneri["tur"], { ikon: IkonAdi; zemin: string; yazi: string }>
 
 export default function OneriKartlari({ oneriler, sinir }: { oneriler: Oneri[]; sinir?: number }) {
   const liste = sinir ? oneriler.slice(0, sinir) : oneriler;
-  if (!liste.length) return <p className="text-sm text-slate-600">Şu an önerim yok. Biraz daha soru çözdükçe seni daha iyi tanıyacağım.</p>;
+  if (!liste.length) return <p className="text-sm text-slate-600">Soru çözdükçe öneriler burada görünecek.</p>;
   return (
     <ul className="space-y-3">
       {liste.map((o, i) => {

@@ -30,7 +30,7 @@ export default async function RehberBolum({ params }: P) {
       <Yol parcalar={[{ ad: "Ders rehberi", href: "/rehber" }, { ad: r.bolum.ad }]} />
       <p className="mt-4 text-sm font-semibold text-mavi-600">{r.bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
       <h1 className="baslik text-4xl">{r.bolum.ad} dersleri</h1>
-      <p className="mt-2 max-w-2xl text-slate-600">Derslerin konu başlıkları ve haftalık müfredatı. Bir derse tıklayıp örnek sorulara göz at.</p>
+      <p className="mt-2 max-w-2xl text-slate-600">Derse tıkla, konulara ve örnek sorulara bak.</p>
       {[...gruplar.entries()].map(([grup, liste]) => (
         <section key={grup} className="mt-10">
           <h2 className="baslik border-b-2 border-mavi-100 pb-2 text-xl">{grup}</h2>
@@ -49,7 +49,7 @@ export default async function RehberBolum({ params }: P) {
       ))}
       <div className="mt-12 rounded-3xl bg-[#1b3558] p-8 text-white">
         <p className="text-2xl font-bold">{r.bolum.ad} öğrencisi misin?</p>
-        <p className="mt-1 text-white/85">Ücretsiz kayıt ol, her dersin ilk haftasının testlerini hemen çöz.</p>
+        <p className="mt-1 text-white/85">Her dersin ilk haftası ücretsiz.</p>
         <Link href="/kayit" className="mt-4 inline-flex rounded-full bg-white px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-mavi-50">Ücretsiz başla →</Link>
       </div>
     </div>

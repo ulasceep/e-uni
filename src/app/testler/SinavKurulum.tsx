@@ -101,7 +101,7 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
       <div className="kart space-y-6">
         <div className="rounded-2xl bg-seftali p-4">
           <p className="text-sm font-bold text-mavi-900">Sınav provası</p>
-          <p className="mt-0.5 text-xs text-slate-600">Gerçek sınav gibi: karışık zorluk, 30 soru, 60 dakika. Sonunda hangi haftalara dönmen gerektiğini görürsün.</p>
+          <p className="mt-0.5 text-xs text-slate-600">30 soru, 60 dakika, karışık zorluk.</p>
           <div className="mt-3 flex flex-wrap gap-2">
             <button type="button" onClick={() => prova([1, 2, 3, 4, 5, 6, 7])} className="btn-cerceve text-sm">Vize provası (1-7)</button>
             <button type="button" onClick={() => prova([8, 9, 10, 11, 12, 13, 14])} className="btn-cerceve text-sm">Final provası (8-14)</button>
@@ -155,7 +155,7 @@ export default function SinavKurulum({ dersId, haftalar, baslangicSecimi, baslan
             ))}
           </dl>
           {!aiHazir && (
-            <p className="mt-4 rounded-2xl bg-limon px-3 py-2 text-xs text-limon-koyu">{ucretsizHafta !== null ? "Ücretsiz denemede hazır sorular kullanılır; klasik cevapların puanlanması üyelikle açılır." : "Şu an hazır soru havuzu kullanılır; klasik cevaplar otomatik puanlanmaz."}</p>
+            <p className="mt-4 rounded-2xl bg-limon px-3 py-2 text-xs text-limon-koyu">{ucretsizHafta !== null ? "Klasik cevapların puanlanması üyelikle açılır." : "Klasik cevaplar otomatik puanlanmaz."}</p>
           )}
           <button onClick={baslat} disabled={yukleniyor} className="btn-ana mt-5 w-full">
             {yukleniyor ? "Hazırlanıyor…" : "Sınavı başlat →"}

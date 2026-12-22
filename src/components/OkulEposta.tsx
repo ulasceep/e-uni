@@ -23,7 +23,7 @@ export default function OkulEposta({ alanAdi, hazir }: { alanAdi: string | null;
         <div>
           <p className="font-bold">Okul e-postası</p>
           <p className="mt-1 text-sm text-nane-koyu"><b>✓ Doğrulanmış öğrenci</b> · {alanAdi}</p>
-          <p className="text-xs text-slate-500">Kampüs&apos;te adının yanında rozet görünür. Adresin değil, yalnızca okulunun alan adı saklanır.</p>
+          <p className="text-xs text-slate-500">Kampüs&apos;te rozetin görünür. Adresin saklanmaz, yalnızca okulunun alan adı tutulur.</p>
         </div>
         <button type="button" className="text-sm font-semibold text-slate-500 hover:text-pembe-koyu" onClick={async () => {
           if (!confirm("Okul e-postası doğrulaması kaldırılsın mı?")) return;
@@ -49,7 +49,7 @@ export default function OkulEposta({ alanAdi, hazir }: { alanAdi: string | null;
       setBekle(false);
     }}>
       <p className="font-bold">Okul e-postanı doğrula <span className="etiket ml-1 bg-nane text-nane-koyu">✓ rozet</span></p>
-      <p className="mt-1 text-sm text-slate-500">Üniversitenin verdiği .edu.tr adresini doğrula; Kampüs&apos;te adının yanında “doğrulanmış öğrenci” rozeti görünsün.</p>
+      <p className="mt-1 text-sm text-slate-500">.edu.tr adresini doğrula, Kampüs&apos;te rozetin görünsün.</p>
       <div className="mt-3 flex flex-wrap gap-2">
         {asama === "eposta" ? (
           <input type="email" spellCheck={false} autoCapitalize="none" autoComplete="off" name="okul-eposta" required value={eposta} onChange={(e) => setEposta(e.target.value)} placeholder="ad.soyad@ogr.universite.edu.tr" aria-label="Okul e-postası" className="giris-alani min-w-0 flex-1" />

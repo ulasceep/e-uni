@@ -10,6 +10,8 @@ import { aiHazirMi } from "@/lib/ai";
 import { haftaOnaylari } from "@/lib/haftaOnayi";
 import { bolumErisimi, profilGerekli, erisimVarMi } from "@/lib/uyelik";
 import { dersHaftaErisimi, paketDersleriKilitli } from "@/lib/dersErisimi";
+import { TakildimSaglayici } from "@/components/CanliTahta";
+import { onkosulKonulari } from "@/lib/eksikKonu";
 import OkumaKaydi from "./OkumaKaydi";
 import SonKontrol, { type KontrolSorusu } from "./SonKontrol";
 import IstekDugmesi from "@/components/IstekDugmesi";
@@ -67,15 +69,18 @@ export default async function DersNotu({ params }: P) {
     ? (await bolumIstekleri(bolum.id, oturum.kullaniciId)).find((i) => i.anahtar === istekAnahtari({ tur: "video", bolumId: bolum.id, dersId: ders.id, dersAdi: ders.ad, hafta: no }))
     : undefined;
 
+  const onkosullar = hafta.not ? await onkosulKonulari(oturum, ders, no) : [];
+
   // Okuma sonu: teste geçiş (sayfalı okumada yalnızca son sayfada görünür)
   const okumaSonu = (
             <>
             {kontrolSorulari.length === 3 && <SonKontrol dersId={ders.id} sorular={kontrolSorulari} />}
-            <div className="mt-10 rounded-3xl bg-[#1b3558] p-6 text-white">
-              <p className="text-lg font-bold">Konuyu bitirdin mi?</p>
-              <p className="mt-1 text-sm text-white/85">{testVar ? "Öğrendiklerini bu haftanın sorularıyla hemen test et." : "Bu haftanın soruları çok yakında eklenecek."}</p>
-              {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="mt-4 inline-flex items-center gap-2 rounded-full bg-yuzey px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-mavi-50">Bu haftanın testini çöz →</Link>}
-            </div>
+            {testVar && (
+              <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-3xl bg-[#1b3558] p-6 text-white">
+                <p className="text-lg font-bold">Konuyu bitirdin</p>
+                <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="rounded-full bg-white px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-[#e8f2fd]">Testini çöz</Link>
+              </div>
+            )}
             </>
           );
 
@@ -83,10 +88,9 @@ export default async function DersNotu({ params }: P) {
     <div className="kapsayici py-10">
       <OkumaKaydi dersId={ders.id} hafta={no} />
       <Yol parcalar={[{ ad: bolum.ad, href: `/dersler/${bolum.id}` }, { ad: ders.ad, href: dersHref }, { ad: `${no}. hafta` }]} />
-      <div className="mt-4 flex items-start gap-4">
+      <div className="mt-4 flex items-center gap-4">
         <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl text-xl font-bold ${no <= 7 ? "bg-mavi-100 text-mavi-700" : "bg-seftali text-seftali-koyu"}`}>{no}</span>
         <div className="min-w-0">
-          <p className="text-sm font-bold text-mavi-600">{ders.kod} · {no}. hafta · Ders notu</p>
           <h1 className="baslik text-3xl sm:text-4xl">{hafta.baslik}</h1>
           {onaylar.length > 0 && (
             <p className="mt-2 flex items-start gap-1.5 text-sm text-nane-koyu">
@@ -101,13 +105,8 @@ export default async function DersNotu({ params }: P) {
         <article className="kart min-w-0 p-6 sm:p-10">
           {/* Video notun başında: önce izle, sonra oku */}
           {hafta.videolar && hafta.videolar.length > 0 && <div className="mb-8 border-b border-mavi-100 pb-8"><DersVideolari videolar={hafta.videolar} /></div>}
-          {videoYok && (
-            <div className="mb-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-mavi-50 px-4 py-3">
-              <p className="text-sm text-slate-700"><b className="text-mavi-900">Bu konunun videosu yok.</b> İstersen konu anlatım videosunu hazırlayalım.</p>
-              <IstekDugmesi kucuk govde={{ tur: "video", dersId: ders.id, hafta: no }} istendi={videoIstegi?.benim ?? false} destek={videoIstegi?.destek ?? 0} metin="Videosunu iste" />
-            </div>
-          )}
           {hafta.not ? (
+            <TakildimSaglayici dersId={ders.id} hafta={no} onkosullar={onkosullar}>
             <SayfaliNot
               anahtar={`${ders.id}:${no}`}
               sayfalar={sayfalar.map((sf) => <NotGosterici key={sf.baslik} md={sf.md} />)}
@@ -117,12 +116,12 @@ export default async function DersNotu({ params }: P) {
               son={okumaSonu}
               sonrakiHafta={sonraki && { href: haftaHref(sonraki.hafta), baslik: `${sonraki.hafta}. ${sonraki.baslik}` }}
             />
+            </TakildimSaglayici>
           ) : (
             <>
               <div className="py-6 text-center">
                 <Ikon ad="belge" boyut={32} className="mx-auto text-mavi-600" />
                 <p className="mt-2 text-lg font-bold">Bu haftanın ders notu hazırlanıyor</p>
-                <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Şimdilik konu başlıklarına göz atabilir{testVar ? ", haftanın testini çözebilirsin." : "sin."}</p>
                 <ul className="mx-auto mt-5 max-w-md list-disc space-y-1 pl-6 text-left text-slate-700">{hafta.altKonular.map((a) => <li key={a}>{a}</li>)}</ul>
               </div>
               {okumaSonu}
@@ -154,12 +153,10 @@ export default async function DersNotu({ params }: P) {
               </ol>
             </div>
           )}
-          <div className="kart">
-            <p className="text-sm font-bold">Öğrenme hedefleri</p>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600">{hafta.ogrenmeHedefleri.map((o) => <li key={o}>{o}</li>)}</ul>
-            {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="btn-ana mt-4 w-full text-sm">Testi çöz</Link>}
-            <Link href={dersHref} className="btn-cerceve mt-2 w-full text-sm">Tüm haftalar</Link>
-            {hafta.not && <Link href={`/icerik-ilkeleri?adres=${encodeURIComponent(`${ders.ad}, ${no}. hafta`)}#bildir`} className="mt-4 block text-center text-xs font-semibold text-slate-500 hover:text-mavi-700 hover:underline">Bu notta hata var</Link>}
+          {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="btn-ana w-full">Testi çöz</Link>}
+          <div className="flex flex-col items-center gap-3">
+            {videoYok && <IstekDugmesi kucuk govde={{ tur: "video", dersId: ders.id, hafta: no }} istendi={videoIstegi?.benim ?? false} destek={videoIstegi?.destek ?? 0} metin="Video iste" />}
+            {hafta.not && <Link href={`/icerik-ilkeleri?adres=${encodeURIComponent(`${ders.ad}, ${no}. hafta`)}#bildir`} className="text-xs font-semibold text-slate-500 hover:text-mavi-700 hover:underline">Hata bildir</Link>}
           </div>
         </aside>
       </div>

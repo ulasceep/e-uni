@@ -28,7 +28,7 @@ export default function SonKontrol({ dersId, sorular }: { dersId?: string; sorul
   return (
     <section className="mt-10 rounded-3xl border border-mavi-100 bg-mavi-50/60 p-5 sm:p-8" aria-label="Anladın mı?">
       <p className="text-sm font-bold text-mavi-600">Anladın mı? · {sorular.length} kısa soru</p>
-      <p className="mt-1 text-sm text-slate-600">Notu bitirdin; şimdi hatırlayıp hatırlamadığına bak.{dersId && " Yanlış yaptıkların yanlış defterine eklenir."}</p>
+      <p className="mt-1 text-sm text-slate-600">Üç kısa soru.{dersId && " Yanlış yaptıkların yanlış defterine eklenir."}</p>
       <ol className="mt-6 space-y-8">
         {sorular.map((q, i) => {
           const secim = secimler[i];
@@ -62,7 +62,7 @@ export default function SonKontrol({ dersId, sorular }: { dersId?: string; sorul
         <div className="mt-8 rounded-2xl bg-yuzey p-4">
           <p className="font-bold">{dogruSayisi} / {sorular.length} doğru</p>
           <p className="mt-1 text-sm text-slate-600">
-            {durum === "hata" ? "Sonuç kaydedilemedi; yanlış defterine eklenmedi." : dogruSayisi === sorular.length ? "Bu haftayı iyi kavramışsın." : !dersId ? "Üye olduğunda yanlışların deftere eklenir ve birkaç gün içinde yeniden sorulur." : durum === "kaydedildi" ? "Yanlış yaptığın sorular yanlış defterine eklendi; birkaç gün içinde yeniden sorulacak." : "Kaydediliyor…"}
+            {durum === "hata" ? "Sonuç kaydedilemedi; yanlış defterine eklenmedi." : dogruSayisi === sorular.length ? "Bu haftayı iyi kavramışsın." : !dersId ? "Üye olunca yanlışların deftere eklenir." : durum === "kaydedildi" ? "Yanlış yaptığın sorular yanlış defterine eklendi; birkaç gün içinde yeniden sorulacak." : "Kaydediliyor…"}
           </p>
           {durum === "kaydedildi" && dogruSayisi < sorular.length && <Link href="/yanlislar" className="mt-3 inline-block text-sm font-semibold text-mavi-700 underline">Yanlış defterine git</Link>}
         </div>

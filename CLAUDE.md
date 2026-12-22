@@ -20,6 +20,8 @@ Bu dosya her oturumda otomatik okunur.
   - Her adımın üstünde ne yapıldığını ve nedenini anlatan kısa bir satır bulunur: ```` ```tahta ```` bloğunda `açıklama :: formül`, diğer metinde sondaki `{{neden: … ¦ …}}`. Açıklamasız içerik yayınlanmaz; eksikleri `scripts/neon/neden.mjs` tamamlar.
   - Tahta temaya uyar: aydınlık temada beyaz tahta siyah yazı, karanlık temada siyah tahta beyaz yazı (`--tahta-*`, `globals.css`).
   - Ayrıntı: `icerik/README.md` → "Formül ve çözüm yazımı". Gösterim: `src/lib/formul.ts` + `src/components/Formul.tsx`.
+- **Sade arayüz (kullanıcı istedi: "her yerden yazı fırlıyor, sadeleştir").** Ekrana açıklama paragrafı, üst başlık etiketi, ipucu ve tekrar eden bilgi eklenmez; bir ekranda tek ana düğme olur, ikincil bilgi `details` içinde kapalı durur. Yasal metinler kısaltılmaz.
+- Canlı Tahta (`src/components/CanliTahta.tsx`): en az üç açıklamalı adımı olan çözümde kendiliğinden çalışır; seçenekler adım açıklamalarından gelir.
 - Instagram işleri: `.claude/skills/ig-*` ve `marka/instagram/voice.md`. Videolar: `marka/video` (Remotion).
 
 ---

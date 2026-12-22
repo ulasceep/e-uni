@@ -10,7 +10,7 @@ export default function EpostaIzni({ ilk }: { ilk: boolean }) {
     <div className="kart mt-6 flex flex-wrap items-center justify-between gap-4">
       <div className="min-w-0">
         <p className="font-bold">E-posta ile duyurular</p>
-        <p className="mt-1 text-sm text-slate-500">Kampanya, indirim ve yeni içerik duyuruları. Şifre sıfırlama gibi hesap e-postaları bu ayardan etkilenmez.</p>
+        <p className="mt-1 text-sm text-slate-500">Kampanya, indirim ve yeni içerik.</p>
       </div>
       <button type="button" role="switch" aria-checked={izin} aria-label="E-posta ile duyurular" disabled={bekle}
         onClick={async () => {

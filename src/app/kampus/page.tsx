@@ -63,7 +63,7 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
       {/* ============ Kampüs kapağı ============ */}
       <section className="kart overflow-hidden p-0" aria-labelledby="kampus-baslik">
         <div className="relative h-28 bg-[#1b3558] sm:h-36">
-          <p className="absolute right-4 top-4 flex items-center gap-1.5 rounded-full border border-white/20 px-3 py-1 text-xs font-semibold text-white"><Ikon ad="kampus" boyut={16} />Yalnızca okulundaki öğrenciler görür</p>
+          <p className="absolute right-4 top-4 flex items-center gap-1.5 rounded-full border border-white/20 px-3 py-1 text-xs font-semibold text-white"><Ikon ad="kampus" boyut={16} />Yalnızca okulun görür</p>
         </div>
         <div className="relative px-5 pb-1 sm:px-8">
           {/* Yalnızca okul rozeti kapağın üstüne taşar; ad ve bölüm beyaz alanda kalır */}
@@ -81,7 +81,6 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
             <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm text-slate-600">
               <span><b className="text-slate-800">{nabiz.uye}</b> öğrenci</span>
               <span><b className="text-slate-800">{nabiz.paylasim}</b> paylaşım</span>
-              <span><b className="text-slate-800">{nabiz.katilan}</b> kişi katkı verdi</span>
               {nabiz.buHafta > 0 && <span className="font-semibold text-seftali-koyu">Bu hafta {nabiz.buHafta} yeni paylaşım</span>}
             </p>
           )}
@@ -121,7 +120,7 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
                 </li>
               ))}
             </ul>
-            {liste.length <= 1 && <p className="px-3 pt-2 text-xs text-slate-500">Bölümünün ders listesi hazırlanıyor; şimdilik bölüm genelinde paylaşım yapabilirsin.</p>}
+            {liste.length <= 1 && <p className="px-3 pt-2 text-xs text-slate-500">Ders listesi hazırlanıyor.</p>}
             </nav>
           </details>
         </aside>
@@ -155,7 +154,6 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
             <div className="kart mt-3 text-center">
               <Ikon ad="mesaj" boyut={32} className="mx-auto text-mavi-600" />
               <p className="mt-2 text-lg font-bold">Burada henüz paylaşım yok</p>
-              <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">İlk paylaşımı sen yap; bir soru sor ya da son sınavının nasıl geçtiğini anlat.</p>
               <div className="mt-4 flex flex-wrap justify-center gap-2">
                 <Link href={yeniHref()} className="btn-ana py-2 text-sm">＋ İlk paylaşımı yap</Link>
               </div>
@@ -206,14 +204,13 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
               </ul>
             </div>
           )}
-          <details className="kart p-5 text-sm text-slate-600" open={!nabiz || nabiz.paylasim < 5}>
+          <details className="kart p-5 text-sm text-slate-600">
             <summary className="cursor-pointer font-bold text-mavi-900">Kampüs kuralları</summary>
             <ul className="mt-2 list-disc space-y-1 pl-5">
               <li>Saygılı ol; hakaret ve kaba dil kaldırılır.</li>
-              <li>Hocalar hakkında kişisel yorum değil, sınavın nasıl olduğunu paylaş.</li>
-              <li>Paylaşımları yıldızla puanla; en faydalılar öne çıksın.</li>
+              <li>Hocayı değil, sınavı anlat.</li>
               <li>Sınav sırasında paylaşım yapmak kopyadır.</li>
-              <li>Hocanın slaytını, kitap sayfalarını paylaşma; kendi notunu paylaş.</li>
+              <li>Hocanın slaytını ya da kitap sayfası paylaşma.</li>
             </ul>
           </details>
         </aside>

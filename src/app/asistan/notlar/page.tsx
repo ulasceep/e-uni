@@ -38,12 +38,8 @@ export default async function NotlarSayfasi({ searchParams }: { searchParams: Pr
   return (
     <div className="kapsayici py-12">
       <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan/notlar">
-      <p className="text-sm font-semibold text-seftali-koyu">e-üni Asistan</p>
-      <h1 className="baslik mt-2 text-4xl">Notlarını sınava hazır hale getir</h1>
-      <p className="mt-1 max-w-2xl text-slate-600">
-        Kendi ders notunu, hocanın slaytını ya da defterinin fotoğrafını yükle; asistan senin için <b>özet</b>, <b>ezber kartları</b> ve
-        hocanın sorabileceği tarzda <b>örnek vize</b> hazırlasın.
-      </p>
+      <h1 className="baslik text-4xl">Not asistanı</h1>
+      <p className="mt-1 text-slate-600">Notunu yükle; özet, ezber kartı ve örnek vize al.</p>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_380px]">
         <section>
@@ -64,15 +60,7 @@ export default async function NotlarSayfasi({ searchParams }: { searchParams: Pr
             <div className="mt-3 h-2 overflow-hidden rounded-full bg-mavi-50">
               <div className="h-full rounded-full bg-mavi-500" style={{ width: `${(kullanim.kalan / kullanim.sinir) * 100}%` }} />
             </div>
-            <p className="mt-2 text-xs text-slate-500">Hakkın her ayın 1&apos;inde yenilenir. Hata veren yüklemeler hakkından düşmez.</p>
-          </div>
-          <div className="kart text-sm text-slate-600">
-            <p className="font-bold text-mavi-900">İpuçları</p>
-            <ul className="mt-2 list-disc space-y-1 pl-5">
-              <li>Her konuyu ayrı not olarak yüklersen kartlar ve sorular daha odaklı olur.</li>
-              <li>Fotoğrafları aydınlık ortamda, sayfayı düz tutarak çek.</li>
-              <li>Ders seçersen asistan notunu o dersin konularıyla ilişkilendirir.</li>
-            </ul>
+            <p className="mt-2 text-xs text-slate-500">Her ayın 1&apos;inde yenilenir.</p>
           </div>
         </aside>
       </div>
@@ -90,7 +78,7 @@ export default async function NotlarSayfasi({ searchParams }: { searchParams: Pr
           </nav>
         )}
         {notlar.length === 0 ? (
-          <p className="kart mt-4 text-center text-sm text-slate-500">Henüz not yüklemedin. İlk notunu yukarıdan yükleyebilirsin.</p>
+          <p className="kart mt-4 text-center text-sm text-slate-500">Henüz not yüklemedin.</p>
         ) : (
           <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {gosterilen.map((n) => {

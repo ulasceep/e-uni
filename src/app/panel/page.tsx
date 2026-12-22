@@ -3,7 +3,7 @@ import Link from "next/link";
 import Ikon from "@/components/Ikon";
 import AltMenu, { BUGUN_MENUSU } from "@/components/AltMenu";
 import type { Metadata } from "next";
-import { bolumGetir, kullaniciSinavlari, tumDersler } from "@/lib/depo";
+import { kullaniciSinavlari, tumDersler } from "@/lib/depo";
 import { toplamPuan } from "@/lib/sinav";
 import { adminMi, erisimVarMi, girisGerekli } from "@/lib/uyelik";
 import { analizEt } from "@/lib/asistan";
@@ -37,10 +37,9 @@ export default async function PanelSayfasi() {
   const erisim = erisimVarMi(oturum);
   // Akademisyen hesabı (öğrenci paketi yoksa) hoca paneline gider; üyeliği olmayan öğrenci ücretsiz deneme kartıyla paneli görür
   if (!erisim && !adminMi(oturum) && (await hocaHesabiMi(oturum.kullaniciId))) redirect("/hoca");
-  const [sinavlar, dersler, bolum, analiz, plan, defter, yorum, secim, sonNot] = await Promise.all([
+  const [sinavlar, dersler, analiz, plan, defter, yorum, secim, sonNot] = await Promise.all([
     kullaniciSinavlari(oturum.kullaniciId, 100),
     tumDersler(),
-    oturum.profil ? bolumGetir(oturum.profil.bolumId) : undefined,
     erisim ? analizEt(oturum.kullaniciId) : null,
     // Güncelleme tabloları yoksa (SQL çalıştırılmadıysa) bu kartlar gizlenir, panel yine açılır
     erisim ? planOlustur(oturum.kullaniciId).catch(() => null) : null,
@@ -58,9 +57,6 @@ export default async function PanelSayfasi() {
   const puanlar = biten.map((s) => ({ s, p: toplamPuan(s.sonuclar!).yuzde }));
   const ortalama = puanlar.length ? Math.round(puanlar.reduce((t, x) => t + x.p, 0) / puanlar.length) : null;
 
-  const dersBazli = new Map<string, number[]>();
-  for (const { s, p } of puanlar) dersBazli.set(s.dersId, [...(dersBazli.get(s.dersId) ?? []), p]);
-
   const u = oturum.uyelik;
 
   // "Sıradaki adımın": öğrencinin şu an yapması gereken tek şey (karar yorgunluğu olmasın)
@@ -71,27 +67,27 @@ export default async function PanelSayfasi() {
   const bolumHref = oturum.profil ? `/dersler/${oturum.profil.bolumId}` : "/dersler";
   const paketSecimiBekliyor = Boolean(oturum.profil) && !adminMi(oturum) && u.kapsam === "secili" && !(await paketDersleriKilitli(oturum));
   const siradakiAdim: { ust: string; baslik: string; aciklama: string; href: string; dugme: string } =
-    yarim ? { ust: "Yarım kalan sınav", baslik: `${dersAdi.get(yarim.dersId)?.ad ?? "Sınav"} · ${yarim.soruIdleri.length} soru`, aciklama: "Süre dolmadan kaldığın yerden devam et.", href: `/sinav/${yarim.id}`, dugme: "Sınava dön" }
-    : paketSecimiBekliyor ? { ust: u.paketAd ?? "Paketin", baslik: `Paketinin ${u.dersSiniri} dersini seç`, aciklama: "Bu dönem aldığın dersleri seçip onayla; seçtiğin dersler tamamen açılır.", href: "/dersler/sec", dugme: "Derslerimi seç" }
-    : oturum.profil && !adminMi(oturum) && secim === null && !erisim ? { ust: "Ücretsiz deneme", baslik: "Derslerini seç, 1. haftalarını ücretsiz çalış", aciklama: "Bu dönem aldığın dersleri işaretle; her dersin ilk haftasının notunu oku ve testini çöz.", href: "/dersler/sec", dugme: "Derslerimi seç" }
-    : oturum.profil && !adminMi(oturum) && secim === null ? { ust: "Hoş geldin", baslik: "Derslerini seç", aciklama: "Bu dönem aldığın dersleri işaretle; testler, plan ve Kampüs sana göre gelsin.", href: "/dersler/sec", dugme: "Derslerimi seç" }
-    : bugunGorev ? { ust: "Bugünün sıradaki görevi", baslik: bugunGorev.baslik, aciklama: `${bugunGorev.dersAdi} · ~${bugunGorev.sureDk} dk · ${bugunGorev.aciklama}`, href: bugunGorev.href, dugme: "Başla" }
-    : sonNot && sonNotDers ? { ust: "Kaldığın yerden devam", baslik: `${sonNotDers.ad} · ${sonNot.hafta}. hafta`, aciklama: "Notu kaldığın sayfadan oku, sonra haftanın testini çöz.", href: `/dersler/${sonNotDers.bolumId}/${sonNotDers.id}/hafta/${sonNot.hafta}`, dugme: "Devam et" }
-    : !erisim && !adminMi(oturum) ? { ust: "Ücretsiz deneme", baslik: "Derslerinin 1. haftasını ücretsiz çalış", aciklama: "Konu anlatımını oku, haftanın testini çöz; beğenirsen üyeliğe geç.", href: bolumHref, dugme: "Derslerime git" }
-    : plan && plan.sinavlar.length === 0 ? { ust: "Planını kuralım", baslik: "Sınav tarihlerini ekle", aciklama: "Vize ve finallerine göre her gün ne çalışacağını senin için planlayalım.", href: "/takvim", dugme: "Tarih ekle" }
-    : { ust: "Çalışmaya devam", baslik: "Kısa bir test çöz", aciklama: "Haftalarını seç, zorluğu belirle; anında puan ve açıklama.", href: "/testler", dugme: "Test oluştur" };
+    yarim ? { ust: "Yarım kalan sınav", baslik: `${dersAdi.get(yarim.dersId)?.ad ?? "Sınav"} · ${yarim.soruIdleri.length} soru`, aciklama: "", href: `/sinav/${yarim.id}`, dugme: "Sınava dön" }
+    : paketSecimiBekliyor ? { ust: u.paketAd ?? "Paketin", baslik: `Paketinin ${u.dersSiniri} dersini seç`, aciklama: "", href: "/dersler/sec", dugme: "Derslerimi seç" }
+    : oturum.profil && !adminMi(oturum) && secim === null && !erisim ? { ust: "Ücretsiz deneme", baslik: "Derslerini seç, 1. haftalarını ücretsiz çalış", aciklama: "", href: "/dersler/sec", dugme: "Derslerimi seç" }
+    : oturum.profil && !adminMi(oturum) && secim === null ? { ust: "Hoş geldin", baslik: "Derslerini seç", aciklama: "", href: "/dersler/sec", dugme: "Derslerimi seç" }
+    : bugunGorev ? { ust: "Bugünün sıradaki görevi", baslik: bugunGorev.baslik, aciklama: `${bugunGorev.dersAdi} · ~${bugunGorev.sureDk} dk`, href: bugunGorev.href, dugme: "Başla" }
+    : sonNot && sonNotDers ? { ust: "Kaldığın yerden devam", baslik: `${sonNotDers.ad} · ${sonNot.hafta}. hafta`, aciklama: "", href: `/dersler/${sonNotDers.bolumId}/${sonNotDers.id}/hafta/${sonNot.hafta}`, dugme: "Devam et" }
+    : !erisim && !adminMi(oturum) ? { ust: "Ücretsiz deneme", baslik: "Derslerinin 1. haftasını ücretsiz çalış", aciklama: "", href: bolumHref, dugme: "Derslerime git" }
+    : plan && plan.sinavlar.length === 0 ? { ust: "Planını kuralım", baslik: "Sınav tarihlerini ekle", aciklama: "Her gün ne çalışacağın hazır olsun.", href: "/takvim", dugme: "Tarih ekle" }
+    : { ust: "Çalışmaya devam", baslik: "Kısa bir test çöz", aciklama: "", href: "/testler", dugme: "Test oluştur" };
 
   return (
     <div className="kapsayici py-12">
       <AltMenu ogeler={BUGUN_MENUSU} aktif="/panel">
       <h1 className="baslik text-4xl">Bugün</h1>
-      <p className="mt-1 text-slate-600">{new Date().toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Istanbul" })}{oturum.profil ? ` · ${oturum.profil.ad} · ${bolum?.ad ?? ""}` : ""}</p>
+      <p className="mt-1 text-slate-600">{new Date().toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Istanbul" })}</p>
 
       <Link href={siradakiAdim.href} className="group mt-6 flex flex-col gap-4 rounded-3xl bg-[#1b3558] p-6 text-white transition-colors hover:bg-[#213f68] sm:flex-row sm:items-center sm:justify-between">
         <span className="min-w-0">
-          <span className="block text-xs font-semibold text-[#ffb08a]">Bugün ne çalışayım? · {siradakiAdim.ust}</span>
+          <span className="block text-xs font-semibold text-[#ffb08a]">{siradakiAdim.ust}</span>
           <span className="mt-1 block text-xl font-bold sm:text-2xl">{siradakiAdim.baslik}</span>
-          <span className="mt-1 block text-sm text-white/90">{siradakiAdim.aciklama}</span>
+          {siradakiAdim.aciklama && <span className="mt-1 block text-sm text-white/90">{siradakiAdim.aciklama}</span>}
         </span>
         <span className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-white px-6 py-2.5 font-semibold text-[#1b3558] sm:self-auto">{siradakiAdim.dugme} →</span>
       </Link>
@@ -100,7 +96,7 @@ export default async function PanelSayfasi() {
         <section className="mt-8">
           <div className="flex items-end justify-between gap-3">
             <h2 className="baslik text-2xl">Bugünün planı</h2>
-            <Link href="/takvim" className="text-sm font-bold text-mavi-600 hover:underline">Tüm plan ve sınav tarihleri →</Link>
+            <Link href="/takvim" className="text-sm font-bold text-mavi-600 hover:underline">Tümü →</Link>
           </div>
           <ul className="mt-4 space-y-2">
             {bugunGorevleri.slice(0, 5).map((x) => (
@@ -131,7 +127,7 @@ export default async function PanelSayfasi() {
             <span className="min-w-0">
               <span className="block text-sm font-bold text-slate-500">Test çöz</span>
               <span className="block font-bold">Yeni test oluştur</span>
-              <span className="block text-sm text-slate-600">{biten.length ? `${biten.length} sınav çözdün · ort. ${ortalama}` : "Haftanı ve zorluğu seç"}</span>
+              {biten.length > 0 && <span className="block text-sm text-slate-600">Ortalaman {ortalama}</span>}
             </span>
           </Link>
           <Link href="/yanlislar" className="kart flex items-center gap-4 transition-colors hover:border-mavi-300">
@@ -139,7 +135,7 @@ export default async function PanelSayfasi() {
             <span className="min-w-0">
               <span className="block text-sm font-bold text-slate-500">Yanlış defteri</span>
               <span className="block font-bold">{defter.acik} soru</span>
-              <span className={`block text-sm ${defter.zamaniGelen ? "font-bold text-limon-koyu" : "text-slate-600"}`}>{defter.zamaniGelen ? `${defter.zamaniGelen} tanesi tekrar bekliyor` : "Tekrar bekleyen yok"}</span>
+              {defter.zamaniGelen > 0 && <span className="block text-sm font-bold text-limon-koyu">{defter.zamaniGelen} tekrar bekliyor</span>}
             </span>
           </Link>
         </section>
@@ -148,29 +144,10 @@ export default async function PanelSayfasi() {
       {analiz && (
         <section className="mt-10">
           <div className="flex items-end justify-between gap-3">
-            <h2 className="baslik text-2xl">Asistanın önerileri</h2>
+            <h2 className="baslik text-2xl">Önerilen</h2>
             <Link href="/asistan" className="text-sm font-bold text-mavi-600 hover:underline">Tüm analiz →</Link>
           </div>
           <div className="mt-4"><OneriKartlari oneriler={analiz.oneriler} sinir={2} /></div>
-        </section>
-      )}
-
-      {dersBazli.size > 0 && (
-        <section className="mt-10">
-          <h2 className="baslik text-2xl">Ders bazında</h2>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {[...dersBazli.entries()].map(([id, l]) => {
-              const ort = Math.round(l.reduce((a, b) => a + b, 0) / l.length);
-              return (
-                <li key={id} className="kart p-4">
-                  <div className="flex justify-between gap-2 text-sm"><span className="font-bold">{dersAdi.get(id)?.ad ?? id}</span><span className="tabular-nums">%{ort} · {l.length} sınav</span></div>
-                  <div className="mt-2 h-2 overflow-hidden rounded-full bg-mavi-50">
-                    <div className={`h-full rounded-full ${ort >= 70 ? "bg-nane-koyu" : ort >= 50 ? "bg-limon-koyu" : "bg-pembe-koyu"}`} style={{ width: `${Math.max(ort, 3)}%` }} />
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
         </section>
       )}
 
@@ -183,7 +160,7 @@ export default async function PanelSayfasi() {
           <p className="mt-4 text-slate-600">Henüz sınav çözmedin.</p>
         ) : (
           <ul className="mt-4 space-y-2">
-            {sinavlar.slice(0, 20).map((s) => {
+            {sinavlar.slice(0, 4).map((s) => {
               const bitti = s.durum === "bitti" && s.sonuclar;
               const p = bitti ? toplamPuan(s.sonuclar!).yuzde : null;
               return (

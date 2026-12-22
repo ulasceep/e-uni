@@ -1,20 +1,18 @@
-import Link from "next/link";
 import type { Yorum } from "@/lib/yorumlar";
-import Ikon from "@/components/Ikon";
 
 /**
  * "Öğrenciler ne diyor?" alanı. Yalnızca gerçek öğrencilerin, yayın izni verdiği ve yöneticinin onayladığı yorumlar
- * gösterilir (bkz. lib/yorumlar.ts). Henüz yorum yoksa boş durum gösterilir; yer tutucu/örnek yorum asla gösterilmez.
+ * gösterilir (bkz. lib/yorumlar.ts). Henüz yorum yoksa alan hiç görünmez; yer tutucu/örnek yorum asla gösterilmez.
  */
-export default function OgrenciYorumlari({ yorumlar, girisli }: { yorumlar: Yorum[]; girisli: boolean }) {
+export default function OgrenciYorumlari({ yorumlar }: { yorumlar: Yorum[] }) {
+  if (!yorumlar.length) return null;
   return (
     <section className="kapsayici py-20" aria-labelledby="yorumlar-baslik">
       <div className="mx-auto max-w-2xl text-center">
         <h2 id="yorumlar-baslik" className="baslik font-bold text-3xl sm:text-5xl">Öğrenciler ne diyor?</h2>
-        <p className="mt-3 text-slate-600">Burada yalnızca kimliği doğrulanmış, e-üni&apos;de sınav çözmüş öğrencilerin kendi yazdığı yorumlar yer alır. Yorumlar düzenlenmez.</p>
+        <p className="mt-3 text-slate-600">Kimliği doğrulanmış öğrencilerin kendi yazdıkları.</p>
       </div>
 
-      {yorumlar.length ? (
         <ul className="mt-12 flex flex-wrap justify-center gap-5">
           {yorumlar.map((y) => (
             <li key={y.kullaniciId} className="kart flex w-full flex-col md:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.84rem)]">
@@ -30,14 +28,6 @@ export default function OgrenciYorumlari({ yorumlar, girisli }: { yorumlar: Yoru
             </li>
           ))}
         </ul>
-      ) : (
-        <div className="mx-auto mt-10 max-w-2xl rounded-3xl border border-dashed border-mavi-200 bg-yuzey p-8 text-center">
-          <Ikon ad="mesaj" boyut={24} className="mx-auto text-mavi-600" />
-          <p className="mt-3 text-lg font-semibold">İlk yorumlar açılışla birlikte burada olacak</p>
-          <p className="mt-2 text-sm text-slate-600">Uydurma yorum kullanmıyoruz. e-üni&apos;yi kullanan öğrenciler, ilk sınavlarını çözdükten sonra panellerinden yorum bırakabilir; izin verdikleri ve onaylanan yorumlar burada yayımlanır.</p>
-          <Link href={girisli ? "/panel#yorum-baslik" : "/kayit"} className="btn-cerceve mt-5">{girisli ? "Yorumunu bırak" : "Ücretsiz dene, yorumunu sen yaz"}</Link>
-        </div>
-      )}
     </section>
   );
 }

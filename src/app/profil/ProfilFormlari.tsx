@@ -46,7 +46,7 @@ export default function ProfilFormlari({ universite, bolumAdi, sinif, enFazlaSin
           </label>
           <button disabled={Number(okul.sinif) === sinif} className="btn-ana py-2">Sınıfımı güncelle</button>
         </div>
-        <p className="mt-3 text-xs text-slate-500">Üniversite ve bölüm kayıtta bir kez seçilir, sonradan değiştirilemez. Sınıfını yeni öğretim yılında ileri alabilirsin. Yanlış bir bilgi varsa destek ile iletişime geç.</p>
+        <p className="mt-3 text-xs text-slate-500">Üniversite ve bölüm değiştirilemez. Yanlışlık varsa bize yaz.</p>
         {okulDurum && <div className="mt-3"><Uyari tur={okulDurum.tur}>{okulDurum.m}</Uyari></div>}
       </form>
 

@@ -6,7 +6,7 @@ export default function EksikKonular({ liste }: { liste: EksikKonu[] }) {
   return (
     <section>
       <h2 className="baslik text-2xl">Takılmanın asıl nedeni</h2>
-      <p className="mt-1 text-sm text-slate-600">Zorlandığın konular önceki konulara dayanır. Aşağıdaki eksikleri kapatmak sonrakileri de kolaylaştırır.</p>
+      <p className="mt-1 text-sm text-slate-600">Önce bunları kapat; sonraki konular kolaylaşır.</p>
       <ul className="mt-4 space-y-3">
         {liste.map((e) => (
           <li key={e.kok.konuHref} className="kart p-5">

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import AltMenu, { BUGUN_MENUSU } from "@/components/AltMenu";
 import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
@@ -45,12 +44,11 @@ export default async function TakvimSayfasi() {
   return (
     <div className="kapsayici py-12">
       <AltMenu ogeler={BUGUN_MENUSU} aktif="/takvim">
-      <p className="text-sm font-bold text-mavi-600">Çalışma araçları</p>
       <div className="flex flex-wrap items-end justify-between gap-4">
         <h1 className="baslik text-4xl">Sınav takvimi ve çalışma planı</h1>
       </div>
       <p className="mt-2 max-w-2xl text-slate-600">
-        Sınavlarını ekle; zayıf olduğun haftaları öne alan günlük bir plan hazırlayayım. Test çözdükçe ve konulara baktıkça görevler kendiliğinden tamamlanır.
+        Sınavını ekle, günlük planın hazır olsun.
       </p>
 
       {notsuz.length > 0 && (
@@ -92,10 +90,10 @@ export default async function TakvimSayfasi() {
                     {t ? (
                       <>
                         <p className="flex items-baseline justify-between gap-2"><span className="font-bold">Tahmini notun</span><span><b className="text-xl tabular-nums text-mavi-700">{t.puan}</b> <span className="tabular-nums text-slate-500">({t.alt}–{t.ust})</span></span></p>
-                        {t.oncelik.kazanc > 0 && <p className="mt-1 text-slate-600">En çok {t.oncelik.hafta}. hafta kazandırır: iyi öğrenirsen yaklaşık +{t.oncelik.kazanc} puan.</p>}
+                        {t.oncelik.kazanc > 0 && <p className="mt-1 text-slate-600">En çok {t.oncelik.hafta}. hafta kazandırır: yaklaşık +{t.oncelik.kazanc} puan.</p>}
                       </>
                     ) : (
-                      <p className="text-slate-600">Bu haftalardan {TAHMIN_ICIN_SORU} soru çözünce not tahminini göreceksin.</p>
+                      <p className="text-slate-600">Not tahmini için {TAHMIN_ICIN_SORU} soru çöz.</p>
                     )}
                   </div>
                 </li>
@@ -108,8 +106,7 @@ export default async function TakvimSayfasi() {
             <div className="kart mb-5 text-center">
               <Ikon ad="takvim" boyut={32} className="mx-auto text-mavi-600" />
               <p className="mt-2 text-lg font-bold">Takviminde sınav yok</p>
-              <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">Vize ve final tarihlerini ekle; sınava kadar her gün ne çalışacağını planlayayım ve sınav yaklaştıkça hatırlatayım.</p>
-            </div>
+                          </div>
           )}
           <SinavEkleFormu dersler={secenekDersler} bugun={bugun} />
         </div>
@@ -161,19 +158,14 @@ export default async function TakvimSayfasi() {
         </section>
       )}
 
-      <section className="mt-12 max-w-2xl">
-        <div className="kart">
-          <p className="baslik text-lg">Plan nasıl hazırlanıyor?</p>
-          <ul className="mt-2 space-y-1.5 text-sm text-slate-600">
-            <li>• Zorlandığın ve henüz başlamadığın haftalar öne alınır; önce konu, sonra test.</li>
-            <li>• İyi olduğun haftalar sona doğru hızlı tekrarla pekiştirilir.</li>
-            <li>• Not tahmini, çözdüğün sorulardan hesaplanır: eski cevapların etkisi zamanla azalır, şansla doğru yapma payı düşülür. Kesin sonuç değildir; sınavdan sonra notunu girersen tahmin gelişir.</li>
-            <li>• Sınavdan önceki son gün tüm konulardan genel deneme çözersin.</li>
-            <li>• Yapamadığın görevler bir sonraki güne kayar; plan her gün yeniden hesaplanır.</li>
-          </ul>
-          <Link href="/yanlislar" className="mt-3 inline-block text-sm font-bold text-mavi-600 hover:underline">Yanlış defterine git →</Link>
-        </div>
-      </section>
+      <details className="mt-12 max-w-2xl text-sm text-slate-600">
+        <summary className="cursor-pointer font-bold text-mavi-700">Plan ve tahmin nasıl hazırlanıyor?</summary>
+        <ul className="mt-2 list-disc space-y-1.5 pl-5">
+          <li>Zorlandığın ve başlamadığın haftalar öne alınır, iyi olduklarını sona doğru tekrar edersin.</li>
+          <li>Yapamadığın görev ertesi güne kayar.</li>
+          <li>Not tahmini çözdüğün sorulardan hesaplanır, kesin sonuç değildir.</li>
+        </ul>
+      </details>
       </AltMenu>
     </div>
   );
