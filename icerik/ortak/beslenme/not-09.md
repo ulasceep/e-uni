@@ -81,14 +81,14 @@ Burada iki yöntemi kullanacağız.
 
 **Çözümlü örnek 1 (ağır iş):** 35 yaşında, 75 kg, 175 cm boyunda bir inşaat işçisi (FAD 2,1).
 
-- BMH = (10 × 75) + (6,25 × 175) − (5 × 35) + 5
-- BMH = 750 + 1093,75 − 175 + 5 = 1673,75 kkal
-- Günlük enerji = 1673,75 × 2,1 = 3514,9 ≈ 3515 kkal
+- BMH = (10 × 75) + (6,25 × 175) − (5 × 35) + 5 {{neden: Erkekler için Mifflin-St Jeor denklemine ağırlık, boy ve yaşı yerleştir}}
+- BMH = 750 + 1093,75 − 175 + 5 = 1673,75 kkal {{neden: Çarpımları tamamlayıp terimleri toplayarak BMH değerini bul}}
+- Günlük enerji = 1673,75 × 2,1 = 3514,9 ≈ 3515 kkal {{neden: BMH değerini fiziksel aktivite katsayısıyla çarpıp tam sayıya yuvarla}}
 
 **Çözümlü örnek 2 (hafif iş):** 28 yaşında, 60 kg, 165 cm boyunda bir büro çalışanı kadın (FAD 1,5).
 
-- BMH = 600 + 1031,25 − 140 − 161 = 1330,25 kkal
-- Günlük enerji = 1330,25 × 1,5 = 1995,4 ≈ 1995 kkal
+- BMH = 600 + 1031,25 − 140 − 161 = 1330,25 kkal {{neden: Kadınlar için Mifflin-St Jeor terimlerini toplayıp BMH değerini bul}}
+- Günlük enerji = 1330,25 × 1,5 = 1995,4 ≈ 1995 kkal {{neden: BMH değerini fiziksel aktivite katsayısıyla çarpıp tam sayıya yuvarla}}
 
 **Çözümlü örnek 3 (pratik yöntem):** 80 kg, orta derecede aktif (FAD 1,8) bir erkek fabrika işçisi.
 

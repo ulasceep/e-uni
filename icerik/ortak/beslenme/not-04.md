@@ -72,7 +72,7 @@ Yetişkinde BMH yaklaşık olarak:
 - Erkekte **1 kkal/kg/saat** → BMH ≈ ağırlık × 24
 - Kadında **0,9 kkal/kg/saat** → BMH ≈ ağırlık × 0,9 × 24
 
-Örnek: 70 kg erkek → 70 × 24 = **1680 kkal/gün**. 60 kg kadın → 60 × 0,9 × 24 = **1296 kkal/gün**.
+Örnek: 70 kg erkek → 70 × 24 = **1680 kkal/gün**. 60 kg kadın → 60 × 0,9 × 24 = **1296 kkal/gün**. {{neden: Pratik yöntemde erkek ağırlığını günlük bazal katsayıyla çarp ¦ Kadınlarda erkek katsayısına ek olarak cinsiyet düzeltme katsayısı uygula}}
 
 ### Mifflin-St Jeor denklemi
 
@@ -87,7 +87,7 @@ Yetişkinlerde dinlenme enerji harcamasını tahmin etmek için yaygın kullanı
 
 30 yaşında, 60 kg, 165 cm boyunda, masa başı çalışan ve haftada birkaç kez yürüyüş yapan kadın (FAD 1,6):
 
-- BMH = 10 × 60 + 6,25 × 165 − 5 × 30 − 161
+- BMH = 10 × 60 + 6,25 × 165 − 5 × 30 − 161 {{neden: Kadınlar için Mifflin-St Jeor denklemine ağırlık, boy ve yaşı yerleştir}}
 - = 600 + 1031,25 − 150 − 161 = **1320,25 kkal**
 - Toplam enerji = 1320,25 × 1,6 ≈ **2112 kkal/gün**
 
@@ -95,14 +95,14 @@ Yetişkinlerde dinlenme enerji harcamasını tahmin etmek için yaygın kullanı
 
 40 yaşında, 80 kg, 180 cm boyunda, ayakta ve hareketli çalışan erkek (FAD 1,75):
 
-- BMH = 800 + 1125 − 200 + 5 = **1730 kkal**
+- BMH = 800 + 1125 − 200 + 5 = **1730 kkal** {{neden: Erkekler için Mifflin-St Jeor terimlerini toplayıp bazal metabolizma hızını bul}}
 - Toplam enerji = 1730 × 1,75 = **3027,5 kkal/gün**
 
 ### Çözümlü örnek 3
 
 25 yaşında, 70 kg, 175 cm, hareketsiz erkek (FAD 1,5):
 
-- BMH = 700 + 1093,75 − 125 + 5 = **1673,75 kkal**
+- BMH = 700 + 1093,75 − 125 + 5 = **1673,75 kkal** {{neden: Erkekler için Mifflin-St Jeor terimlerini toplayıp bazal metabolizma hızını bul}}
 - Toplam = 1673,75 × 1,5 ≈ **2511 kkal/gün**
 
 > ⚠️ Mifflin-St Jeor denkleminde boy **santimetre**, ağırlık **kilogram** cinsinden yazılır. Boyu metre olarak (1,65) yazmak sık yapılan bir hatadır ve sonucu yüzlerce kilokalori düşürür. Ayrıca kadın formülünde −161'i unutmayın.
@@ -142,8 +142,8 @@ Aynı diyette:
 
 Bir bireyin günlük alımı: 300 g karbonhidrat, 90 g protein, 80 g yağ.
 
-- Enerji = 300×4 + 90×4 + 80×9 = 1200 + 360 + 720 = **2280 kkal**
-- Karbonhidrat: 1200/2280 ≈ **%52,6**; protein: 360/2280 ≈ **%15,8**; yağ: 720/2280 ≈ **%31,6**.
+- Enerji = 300×4 + 90×4 + 80×9 = 1200 + 360 + 720 = **2280 kkal** {{neden: Karbonhidrat, protein ve yağ gramlarını enerji katsayılarıyla çarpıp topla}}
+- Karbonhidrat: 1200/2280 ≈ **%52,6**; protein: 360/2280 ≈ **%15,8**; yağ: 720/2280 ≈ **%31,6**. {{neden: Karbonhidrat enerjisini toplam enerjiye bölerek yüzde payını bul ¦ Protein enerjisini toplam enerjiye bölerek yüzde payını bul ¦ Yağ enerjisini toplam enerjiye bölerek yüzde payını bul}}
 - Yorum: Dağılım önerilen aralıklardadır. Enerji yeterliliği, bireyin gereksinimi ve ağırlık değişimiyle karşılaştırılarak değerlendirilir.
 
 > ⚠️ Yüzde hesaplarında gram oranı değil, **enerji oranı** kullanılır. "80 g yağ / 470 g toplam = %17" hesabı yanlıştır; yağ gram başına 9 kkal verdiği için enerji payı çok daha yüksektir.
@@ -206,7 +206,7 @@ Etikette genellikle 100 g veya 100 mL ve/veya porsiyon başına enerji, yağ, do
 **Vaka**: 22 yaşında üniversite öğrencisi kadın, 55 kg, 160 cm. Sabah kahvaltı yapmadan derse geldiğini, öğleye kadar yalnızca kahve içtiğini, akşamları ise "acıktığı için" fast food ve tatlı tükettiğini anlatıyor. Ağırlığını korumak istiyor; düzenli egzersiz yapmıyor (FAD 1,4).
 
 - BKİ = 55 / 1,6² ≈ **21,5 kg/m²** (normal).
-- BMH (Mifflin) = 550 + 1000 − 100 − 161 = **1289 kkal**; toplam ≈ 1289 × 1,4 ≈ **1805 kkal/gün**.
+- BMH (Mifflin) = 550 + 1000 − 100 − 161 = **1289 kkal**; toplam ≈ 1289 × 1,4 ≈ **1805 kkal/gün**. {{neden: Kadınlar için Mifflin-St Jeor terimlerini toplayıp BMH değerini bul ¦ BMH değerini fiziksel aktivite katsayısıyla çarparak günlük enerjiyi bul}}
 - Sorunlar: Kahvaltı atlama, uzun açlık süresi, akşam aşırı yeme, sebze-meyve ve süt grubunun yetersizliği, hareketsizlik.
 
 **Hemşirelik tanısı**: *Sağlığı geliştirmeye hazır beslenme* (bireyin değişim isteğine dayanarak) veya beslenme düzeninde bozukluk varsa *Etkisiz sağlık yönetimi*.

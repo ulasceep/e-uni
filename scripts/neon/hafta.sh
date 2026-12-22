@@ -130,6 +130,11 @@ DA=$(python3 $S/yama.py $D/denetim.txt $D 2>&1); log "denetim ($KULLANILAN): $DA
 # Denetimi tamamlanmayan hafta asla yüklenmez
 echo "$DA" | grep -q "RAPOR VAR" || { log "HATA: denetim tamamlanmadı, taslak saklandı"; tail -3 $D/denetim.txt >> $L; durum "basarisiz"; exit 1; }
 
+# --- 2b) Beyaz tahtadaki her adıma "ne yapıldı, neden" satırı (zorunlu yazım kuralı; ::'li tahtalara dokunmaz) ---
+durum "aciklama" "A:gemini-4-neon-low"
+(cd $R && node --no-warnings $S/neden.mjs 2 $D/not-$NN.md $D/hafta-$NN.md) >> $L 2>&1
+case $? in 0) ;; 3) log "adım açıklaması için kota yok, taslak saklandı"; durum "kota-bekliyor"; exit 3;; *) log "HATA: adım açıklamaları eksik, taslak saklandı"; durum "basarisiz"; exit 1;; esac
+
 # --- 3) Biçim denetimi ve yükleme (sırayla, en fazla 3 deneme) ---
 for deneme in 1 2 3; do
   durum "kontrol"

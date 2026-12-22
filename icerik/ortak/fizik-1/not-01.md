@@ -36,13 +36,13 @@ Dönüşüm çarpanını, istenmeyen birimi **sadeleştirecek** şekilde yaz ve 
 
 72 km/h kaç m/s'dir?
 
-72 km/h × (1000 m / 1 km) × (1 h / 3600 s) = **20 m/s**
+72 km/h × (1000 m / 1 km) × (1 h / 3600 s) = **20 m/s** {{neden: Kilometre ve saati birim çarpanlarıyla metre ve saniyeye çevir}}
 
 > 💡 Kısa yol: km/h'den m/s'ye geçmek için **3,6'ya böl**; m/s'den km/h'ye geçmek için **3,6 ile çarp**.
 
 ### Alan ve hacimde dikkat
 
-1 m = 100 cm ise 1 m² = 100² cm² = **10⁴ cm²** ve 1 m³ = **10⁶ cm³**. Ayrıca 1 L = 1000 cm³ = 10⁻³ m³.
+1 m = 100 cm ise 1 m² = 100² cm² = **10⁴ cm²** ve 1 m³ = **10⁶ cm³**. Ayrıca 1 L = 1000 cm³ = 10⁻³ m³. {{neden: Alan için dönüşüm oranının karesini, hacim için küpünü al ¦ }}
 
 > ⚠️ Kare ve küp birimlerde dönüşüm çarpanının da karesi ya da küpü alınır. 1 m² = 100 cm² yazmak çok sık yapılan bir hatadır.
 
@@ -61,13 +61,13 @@ Her büyüklüğün **boyutu** temel büyüklükler cinsinden yazılır: uzunluk
 
 ### Örnek
 
-x = v₀t + ½at² denklemi: [L] = [L/T][T] + [L/T²][T²] = [L] + [L] ✓
+x = v₀t + ½at² denklemi: [L] = [L/T][T] + [L/T²][T²] = [L] + [L] ✓ {{neden: Her terimin boyutunu yazıp T boyutlarını sadeleştirerek boyut tutarlılığını doğrula}}
 
 ### Örnek: formül türetme
 
 Sarkacın periyodu T'nin yalnızca ip uzunluğu L ve yer çekimi ivmesi g'ye bağlı olduğunu varsayalım: T = k Lᵃ gᵇ
 
-[T] = [L]ᵃ [L T⁻²]ᵇ ⇒ L için: a + b = 0, T için: −2b = 1 ⇒ b = −1/2, a = 1/2 ⇒ **T ∝ √(L/g)**
+[T] = [L]ᵃ [L T⁻²]ᵇ ⇒ L için: a + b = 0, T için: −2b = 1 ⇒ b = −1/2, a = 1/2 ⇒ **T ∝ √(L/g)** {{neden: Periyot boyutunu uzunluk ve yerçekimi ivmesi boyutlarının bilinmeyen kuvvetleriyle eşle ¦ İki taraftaki L ve T üslerini birbirine eşitle ¦ İkinci denklemden b değerini bulup ilk denklemde yerine koyarak a değerini belirle ¦ Bulunan a ve b üslerini yerine yazıp kesirli kuvveti köke çevir}}
 
 > ⚠️ Boyut analizi boyutsuz sabitleri (2π gibi) bulamaz; yalnızca büyüklüklerin nasıl bir araya geldiğini gösterir.
 
@@ -99,7 +99,7 @@ Bileşen bileşen toplanır: A + B = (Aₓ + Bₓ) î + (Aᵧ + Bᵧ) ĵ
 
 ### Örnek
 
-A = 3î + 4ĵ, B = 1î − 2ĵ ⇒ A + B = 4î + 2ĵ, |A + B| = √(16 + 4) = **√20 ≈ 4,47**
+A = 3î + 4ĵ, B = 1î − 2ĵ ⇒ A + B = 4î + 2ĵ, |A + B| = √(16 + 4) = **√20 ≈ 4,47** {{neden:  ¦ Aynı yönlü bileşenleri topla, ardından Pisagor bağıntısıyla bileşke büyüklüğünü bul}}
 
 |A| = √(9 + 16) = **5** (3-4-5 üçgeni)
 
@@ -110,12 +110,12 @@ A = 3î + 4ĵ, B = 1î − 2ĵ ⇒ A + B = 4î + 2ĵ, |A + B| = √(16 + 4) = **
 **A · B = AB cos θ = AₓBₓ + AᵧBᵧ + A_zB_z**
 
 - Sonuç bir **skalerdir**.
-- A · B = 0 ⇒ vektörler **diktir** (θ = 90°).
+- A · B = 0 ⇒ vektörler **diktir** (θ = 90°). {{neden:  ¦ Kosinüsün sıfır olması aradaki açının dik olduğunu gösterir}}
 - İş (W = F · d) skaler çarpımla tanımlanır.
 
 ### Örnek
 
-A = 3î + 4ĵ, B = 4î − 3ĵ ⇒ A · B = 12 − 12 = **0** ⇒ A ⟂ B
+A = 3î + 4ĵ, B = 4î − 3ĵ ⇒ A · B = 12 − 12 = **0** ⇒ A ⟂ B {{neden:  ¦ Karşılıklı aynı yönlü bileşenleri çarpıp toplayarak skaler çarpımı al ¦ Skaler çarpım sıfır çıktığı için iki vektör birbirine diktir}}
 
 ## 7. Vektörel (çapraz) çarpım
 
@@ -128,11 +128,11 @@ A = 3î + 4ĵ, B = 4î − 3ĵ ⇒ A · B = 12 − 12 = **0** ⇒ A ⟂ B
 
 Determinant ile:
 
-A × B = (AᵧB_z − A_zBᵧ) î − (AₓB_z − A_zBₓ) ĵ + (AₓBᵧ − AᵧBₓ) k̂
+A × B = (AᵧB_z − A_zBᵧ) î − (AₓB_z − A_zBₓ) ĵ + (AₓBᵧ − AᵧBₓ) k̂ {{neden: Birim vektörlerle kurulan determinantı birinci satıra göre aç}}
 
 ### Örnek
 
-A = 2î + 3ĵ, B = î + 4ĵ ⇒ A × B = (2·4 − 3·1) k̂ = **5k̂**
+A = 2î + 3ĵ, B = î + 4ĵ ⇒ A × B = (2·4 − 3·1) k̂ = **5k̂** {{neden:  ¦ Yalnızca x ve y bileşenleri olduğundan çapraz çarpım formülündeki k̂ terimini uygula}}
 
 > 💡 |A × B|, A ve B'nin oluşturduğu paralelkenarın alanıdır.
 

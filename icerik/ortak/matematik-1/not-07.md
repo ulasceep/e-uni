@@ -22,7 +22,7 @@ Bütün şartları yaz, **kesişimini** al.
 - (f ∘ g)(x) = f(g(x)): önce g, sonra f uygulanır. Tanım kümesi: g'nin tanım kümesinde olup g(x)'i f'nin tanım kümesine düşüren x'ler.
 - Ters fonksiyon: y = f(x)'te x'i yalnız bırak, x ile y'nin yerini değiştir. Yalnızca **birebir** fonksiyonların tersi vardır.
 
-**Tek / çift:** f(−x) = f(x) ⇒ çift (y eksenine simetrik); f(−x) = −f(x) ⇒ tek (orijine simetrik).
+**Tek / çift:** f(−x) = f(x) ⇒ çift (y eksenine simetrik); f(−x) = −f(x) ⇒ tek (orijine simetrik). {{neden: Çift fonksiyon olma koşulunu verir ¦ İkinci eşitlik tek fonksiyon olma koşulunu verir ¦ }}
 
 **Logaritma ve üstel:** ln(ab) = ln a + ln b, ln(aʳ) = r ln a, e^(ln x) = x. Üstel ifade **hiçbir zaman sıfır ya da negatif olmaz**.
 
@@ -51,7 +51,7 @@ Bütün şartları yaz, **kesişimini** al.
 - x → ±∞ rasyonel: dereceleri karşılaştır. ∞ − ∞ köklü ifade ⇒ eşlenik.
 - x → −∞ iken √(x²) = −x.
 
-**Süreklilik:** f(a) tanımlı + limit var + limit = f(a). Parametre sorusu ⇒ sınır noktasında iki parçayı eşitle.
+**Süreklilik:** f(a) tanımlı + limit var + limit = f(a). Parametre sorusu ⇒ sınır noktasında iki parçayı eşitle. {{neden:  ¦ Süreklilik tanımı gereği tek taraflı limitler aynı olmalı}}
 
 **Ara değer teoremi:** [a, b]'de **sürekli** ve f(a), f(b) **zıt işaretli** ⇒ (a, b)'de en az bir kök.
 
@@ -76,7 +76,7 @@ Bütün şartları yaz, **kesişimini** al.
 - Kapalı türev: her y teriminin türevine y′ ekle; xy için çarpım kuralı; sonra y′ = …
 - Ters fonksiyon: (f⁻¹)′(b) = 1/f′(a), burada f(a) = b.
 - Logaritmik türev: xˣ gibi ifadelerde ln al, sonra türev.
-- (arcsin x)′ = 1/√(1 − x²), (arctan x)′ = 1/(1 + x²).
+- (arcsin x)′ = 1/√(1 − x²), (arctan x)′ = 1/(1 + x²). {{neden: Ters trigonometrik fonksiyonların temel türev kuralları}}
 
 ## Vizede en sık çıkan 8 soru tipi
 

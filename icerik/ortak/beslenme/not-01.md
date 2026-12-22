@@ -94,7 +94,7 @@ Bir ürünün etiketinde 1 porsiyon için **10 g karbonhidrat, 6 g protein, 3 g 
 
 Bir atıştırmalık: 30 g karbonhidrat, 6 g protein, 10 g yağ.
 
-- Enerji = 30×4 + 6×4 + 10×9 = 120 + 24 + 90 = **234 kkal**
+- Enerji = 30×4 + 6×4 + 10×9 = 120 + 24 + 90 = **234 kkal** {{neden: Karbonhidrat, protein ve yağ gramlarını enerji katsayılarıyla çarpıp topla}}
 - Yağdan gelen enerji = 90 kkal → 90/234 × 100 ≈ **%38,5**
 
 Bu ürün, ağırlıkça yalnızca 10 g yağ içermesine karşın enerjisinin üçte birinden fazlasını yağdan sağlar.

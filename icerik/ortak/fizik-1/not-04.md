@@ -34,7 +34,7 @@ Mekanikte sık karşılaşılan kuvvetler: ağırlık (W), normal kuvvet (N), ip
 
 ### Örnek: iki kuvvet
 
-2 kg'lık cisme +x yönünde 10 N, −x yönünde 4 N etki ediyor: ΣF = 6 N ⇒ a = **3 m/s²** (+x).
+2 kg'lık cisme +x yönünde 10 N, −x yönünde 4 N etki ediyor: ΣF = 6 N ⇒ a = **3 m/s²** (+x). {{neden: Zıt yönlü kuvvetleri çıkararak net kuvveti bul ¦ Newton'un ikinci yasasıyla net kuvveti kütleye böl}}
 
 ## 4. Ağırlık ve normal kuvvet
 
@@ -47,7 +47,7 @@ Mekanikte sık karşılaşılan kuvvetler: ağırlık (W), normal kuvvet (N), ip
 
 70 kg'lık bir kişi, yukarı 2 m/s² ivmeyle hızlanan asansördeki tartıda duruyor (g = 10 m/s²):
 
-N − mg = ma ⇒ N = m(g + a) = 70 · 12 = **840 N** (tartı kişiyi daha ağır gösterir)
+N − mg = ma ⇒ N = m(g + a) = 70 · 12 = **840 N** (tartı kişiyi daha ağır gösterir) {{neden: Yukarı ivmelenen asansörde düşey kuvvetlere Newton'un ikinci yasasını uygula ¦ Ağırlığı karşıya atıp m parantezine al ve verilenleri yerine koy}}
 
 | Asansörün durumu | Tartının gösterdiği |
 |---|---|

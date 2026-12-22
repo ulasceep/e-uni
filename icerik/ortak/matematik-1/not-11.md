@@ -19,7 +19,7 @@ n büyüdükçe dikdörtgenler incelir ve toplam gerçek alana yaklaşır:
 
 f(x) = x², [0, 2], n = 4, **sağ uçlar**: Δx = 0,5, noktalar 0,5 · 1 · 1,5 · 2
 
-R₄ = 0,5 · (0,25 + 1 + 2,25 + 4) = 0,5 · 7,5 = **3,75**
+R₄ = 0,5 · (0,25 + 1 + 2,25 + 4) = 0,5 · 7,5 = **3,75** {{neden: Sağ Riemann toplamında aralık genişliğiyle sağ uçtaki fonksiyon değerlerinin toplamını çarp}}
 
 Gerçek değer 8/3 ≈ 2,67'dir. Artan bir fonksiyonda sağ uçlar alanı **fazla**, sol uçlar **eksik** tahmin eder.
 
@@ -57,25 +57,25 @@ f sürekli ise **F(x) = ∫ₐˣ f(t) dt** fonksiyonu için **F′(x) = f(x)**'t
 
 Üst sınır x'in bir fonksiyonuysa zincir kuralı eklenir:
 
-**d/dx ∫ₐ^g(x) f(t) dt = f(g(x)) · g′(x)**
+**d/dx ∫ₐ^g(x) f(t) dt = f(g(x)) · g′(x)** {{neden: Analizin Temel Teoremi ve zincir kuralıyla üst sınırı yerine koyup türeviyle çarp}}
 
 ### Örnekler
 
-- d/dx ∫₀ˣ √(1 + t³) dt = √(1 + x³)
-- d/dx ∫₁^(x²) sin t dt = sin(x²) · 2x
+- d/dx ∫₀ˣ √(1 + t³) dt = √(1 + x³) {{neden: Analizin Temel Teoremi gereği integrantta t yerine üst sınır x'i yaz}}
+- d/dx ∫₁^(x²) sin t dt = sin(x²) · 2x {{neden: Üst sınırı t yerine yaz ve zincir kuralıyla üst sınırın türeviyle çarp}}
 - d/dx ∫ₓ⁵ eᵗ² dt = −eˣ² (sınırlar ters, işaret değişir)
 
 ### İkinci kısım: belirli integralin hesabı
 
 F, f'nin herhangi bir ters türevi ise:
 
-**∫ₐᵇ f(x) dx = F(b) − F(a) = [F(x)]ₐᵇ**
+**∫ₐᵇ f(x) dx = F(b) − F(a) = [F(x)]ₐᵇ** {{neden: Ters türev F'yi bulup üst sınırdaki değerden alt sınırdaki değeri çıkar}}
 
 ### Örnekler
 
-- ∫₀² x² dx = [x³/3]₀² = 8/3 − 0 = **8/3**
-- ∫₀^π sin x dx = [−cos x]₀^π = −(−1) − (−1) = **2**
-- ∫₁^e (1/x) dx = [ln x]₁^e = 1 − 0 = **1**
+- ∫₀² x² dx = [x³/3]₀² = 8/3 − 0 = **8/3** {{neden: Kuvvet kuralıyla ters türevi al, sınırları yerleştirip farkını al}}
+- ∫₀^π sin x dx = [−cos x]₀^π = −(−1) − (−1) = **2** {{neden: Sinüsün ters türevini al, üst ve alt sınırları yerleştirip farkını al}}
+- ∫₁^e (1/x) dx = [ln x]₁^e = 1 − 0 = **1** {{neden: Ters türev olarak doğal logaritmayı al, sınırları yerleştirip farkını al}}
 
 > ⚠️ F(b) − F(a) sırası önemlidir: **üst sınır eksi alt sınır**. Ayrıca integrand aralıkta süreksizse (ör. 1/x², [−1, 1]) teorem doğrudan uygulanamaz.
 
@@ -85,9 +85,9 @@ u = g(x) dönüşümünde **sınırları da dönüştür**: x = a ⇒ u = g(a), 
 
 ### Örnek
 
-∫₀¹ 2x(x² + 1)³ dx: u = x² + 1, du = 2x dx; x = 0 ⇒ u = 1, x = 1 ⇒ u = 2
+∫₀¹ 2x(x² + 1)³ dx: u = x² + 1, du = 2x dx; x = 0 ⇒ u = 1, x = 1 ⇒ u = 2 {{neden: Parantez içini u seçip türev alarak du diferansiyelini yaz ¦  ¦ Alt sınırı u ifadesinde yerine koyarak yeni alt sınırı bul ¦ Üst sınırı u ifadesinde yerine koyarak yeni üst sınırı bul}}
 
-= ∫₁² u³ du = [u⁴/4]₁² = 4 − 1/4 = **15/4**
+= ∫₁² u³ du = [u⁴/4]₁² = 4 − 1/4 = **15/4** {{neden: İntegrali u ve yeni sınırlarla yaz, ters türevde sınırları yerleştirip farkını al}}
 
 > ⚠️ Sınırları değiştirdikten sonra eski sınırlara (x'in değerlerine) **dönme**. Ya sınırları dönüştür ya da x'e geri dön; ikisini karıştırma.
 

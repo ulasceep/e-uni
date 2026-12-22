@@ -39,11 +39,11 @@ Mekanik enerji: **E = K + U**
 
 Yalnızca korunumlu kuvvetler iş yapıyorsa:
 
-**K₁ + U₁ = K₂ + U₂** ⇒ **½mv₁² + mgh₁ = ½mv₂² + mgh₂**
+**K₁ + U₁ = K₂ + U₂** ⇒ **½mv₁² + mgh₁ = ½mv₂² + mgh₂** {{neden: Mekanik enerjinin korunumu yasasını uygula ¦ Kinetik ve yerçekimi potansiyel enerji ifadelerini yerine yaz}}
 
 ### Örnek: serbest düşme
 
-20 m yükseklikten bırakılan cismin yere çarpma hızı (g = 10 m/s²): mgh = ½mv² ⇒ v = √(2gh) = **20 m/s** (kütleden bağımsız).
+20 m yükseklikten bırakılan cismin yere çarpma hızı (g = 10 m/s²): mgh = ½mv² ⇒ v = √(2gh) = **20 m/s** (kütleden bağımsız). {{neden: Başlangıçtaki potansiyel enerjiyi yerdeki kinetik enerjiye eşitle ¦ İki taraftan kütleyi sadeleştirip hızı yalnız bırak}}
 
 ### Örnek: sürtünmesiz rampa
 
@@ -53,7 +53,7 @@ Cisim 5 m yüksekliğindeki sürtünmesiz rampanın tepesinden durgun bırakıl�
 
 k = 800 N/m'lik yay 0,1 m sıkıştırılıp 0,5 kg'lık cismi düşey yukarı fırlatıyor (g = 10 m/s²):
 
-½kx² = mgh ⇒ 4 = 5h ⇒ **h = 0,8 m** (yay serbest kaldığı noktaya göre, sıkışma payı ihmal edilirse)
+½kx² = mgh ⇒ 4 = 5h ⇒ **h = 0,8 m** (yay serbest kaldığı noktaya göre, sıkışma payı ihmal edilirse) {{neden: Yaydaki esneklik potansiyel enerjisini yerçekimi potansiyel enerjisine eşitle ¦ Verilen kütle, yay sabiti ve sıkışma değerlerini yerine yaz}}
 
 ### Örnek: sarkaç
 
@@ -65,13 +65,13 @@ L = 2 m'lik sarkaç, ip yatay konumdan bırakılıyor: en alt noktada h = L ⇒ 
 
 Korunumsuz kuvvetler varsa mekanik enerji korunmaz; kayıp, korunumsuz kuvvetlerin işine eşittir:
 
-**E₂ = E₁ + W_korunumsuz** ⇒ sürtünmede **E₂ = E₁ − f · d**
+**E₂ = E₁ + W_korunumsuz** ⇒ sürtünmede **E₂ = E₁ − f · d** {{neden: Korunumsuz kuvvetlerin işini ilk mekanik enerjiye ekle ¦ Sürtünme kuvvetinin yaptığı negatif işi yerine yaz}}
 
 Kaybolan mekanik enerji yok olmaz: **iç enerjiye (ısı)** dönüşür. Toplam enerji her zaman korunur.
 
 ### Örnek
 
-2 kg'lık blok 8 m/s ile kaymaya başlıyor; fₖ = 4 N. Durana kadar yol: ½ · 2 · 64 = 4 · d ⇒ **d = 16 m**.
+2 kg'lık blok 8 m/s ile kaymaya başlıyor; fₖ = 4 N. Durana kadar yol: ½ · 2 · 64 = 4 · d ⇒ **d = 16 m**. {{neden: Başlangıç kinetik enerjisini sürtünmenin yaptığı işe eşitle ¦ İki tarafı sürtünme kuvvetine bölerek yolu yalnız bırak}}
 
 ### Örnek: sürtünmeli rampa
 
@@ -88,7 +88,7 @@ Tek boyutta: **F(x) = −dU/dx**
 
 ### Örnek
 
-U(x) = ½kx² ⇒ F = −kx (Hooke yasası). x = 0 minimum ⇒ kararlı denge.
+U(x) = ½kx² ⇒ F = −kx (Hooke yasası). x = 0 minimum ⇒ kararlı denge. {{neden:  ¦ Potansiyel enerjinin konuma göre türevinin eksilisini al ¦ Potansiyel enerjinin en küçük değerini aldığı noktayı belirle ¦ Minimum potansiyel enerji noktası kararlı dengeyi gösterir}}
 
 ## Vize öncesi özet (1–7. haftalar)
 

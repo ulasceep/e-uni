@@ -51,7 +51,7 @@ Hata ölçüsü **MSE** = (1/n) Σ (y − ŷ)².
 - **F1** = 2 · K · D / (K + D)
 - **Özgüllük** = TN / (TN + FP)
 
-**Örnek**: TP = 40, FP = 10, FN = 20, TN = 130 (200 örnek) ⇒ doğruluk 0,85, kesinlik 0,80, duyarlılık 0,667, F1 ≈ 0,727.
+**Örnek**: TP = 40, FP = 10, FN = 20, TN = 130 (200 örnek) ⇒ doğruluk 0,85, kesinlik 0,80, duyarlılık 0,667, F1 ≈ 0,727. {{neden:  ¦ Karmaşıklık matrisi değerlerini ilgili değerlendirme ölçütü tanımlarında yerine koy}}
 
 > ⚠️ **Dengesiz veri**: 1000 e-postanın 10'u spam olsun; "hiçbiri spam değil" diyen model **%99 doğruluk** alır ama duyarlılığı **0**'dır.
 > Bu yüzden doğruluk tek başına yanıltıcıdır.

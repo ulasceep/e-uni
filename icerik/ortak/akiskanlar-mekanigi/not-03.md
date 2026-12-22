@@ -40,9 +40,9 @@ Durgun bir akışkandan dx, dy, dz boyutlarında küçük bir dikdörtgen eleman
 etkiyen kuvvetler yalnızca yüzeylerdeki basınç kuvvetleri ve ağırlıktır. Yatay yönlerde başka kuvvet olmadığından basınç yatay
 olarak değişmez: ∂P/∂x = ∂P/∂y = 0. Düşey yönde:
 
-P·dx dy − (P + (∂P/∂z)dz)·dx dy − ρg·dx dy dz = 0 ⇒
+P·dx dy − (P + (∂P/∂z)dz)·dx dy − ρg·dx dy dz = 0 ⇒ {{neden: Akışkan elemanına etkiyen düşey basınç ve ağırlık kuvvetlerini dengele}}
 
-**dP/dz = −ρg = −γ**
+**dP/dz = −ρg = −γ** {{neden: Denge denklemini eleman hacmine bölüp sadeleştir}}
 
 Eksi işareti, yukarı çıktıkça basıncın azaldığını gösterir. Sabit yoğunluklu bir akışkanda (sıvılar) integral alınırsa:
 
@@ -65,7 +65,7 @@ atmosfer basıncı 101,325 kPa ise mutlak basınç ≈ **199,4 kPa** olur.
 
 Birbirine karışmayan birden fazla sıvı üst üste duruyorsa her katman için ρgh ayrı hesaplanıp toplanır:
 
-**P_taban = P₀ + ρ₁gh₁ + ρ₂gh₂ + …**
+**P_taban = P₀ + ρ₁gh₁ + ρ₂gh₂ + …** {{neden: Üst yüzey basıncına her katmanın hidrostatik basıncını ekle}}
 
 ### 2.2 Gazlarda basınç değişimi
 
@@ -73,7 +73,7 @@ Gazların yoğunluğu küçük olduğundan birkaç metre yükseklik farkında ba
 her yerde aynı kabul edilir. Ancak atmosfer gibi büyük yükseklik farklarında yoğunluğun değişimi dikkate alınmalıdır.
 İdeal gaz ρ = P/(RT) ile dP/dz = −Pg/(RT) olur. **İzotermal** atmosfer kabulüyle:
 
-**P = P₀·exp(−gz/(RT))**
+**P = P₀·exp(−gz/(RT))** {{neden: İzotermal ideal gazda hidrostatik denklemin integralini al}}
 
 **Örnek:** Deniz seviyesinde 101,325 kPa ve T = 288 K sabit kabulüyle 1000 m yükseklikte P = 101,325·exp(−9,81·1000/(287·288)) ≈ **90,0 kPa**.
 Gerçek atmosferde sıcaklık yükseklikle azaldığından (troposferde yaklaşık 6,5 K/km) standart atmosfer tabloları kullanılır.
@@ -83,7 +83,7 @@ Gerçek atmosferde sıcaklık yükseklikle azaldığından (troposferde yaklaş�
 Kapalı bir kaptaki durgun akışkanın bir noktasına uygulanan basınç artışı akışkanın her noktasına aynen iletilir. Hidrolik
 kaldıraç (kriko, hidrolik fren, pres) bu ilkeye dayanır: iki piston aynı yükseklikte ise P₁ = P₂ ⇒ F₁/A₁ = F₂/A₂ ⇒
 
-**F₂ / F₁ = A₂ / A₁**
+**F₂ / F₁ = A₂ / A₁** {{neden: İki pistondaki basınçları Pascal ilkesiyle eşitle}}
 
 Alan oranına **ideal mekanik kazanç** denir. Kuvvet artar ama büyük piston daha az yol alır; iş (F·s) korunur.
 
@@ -95,10 +95,10 @@ F₂ = 400·(10/2)² = **10 000 N** kaldırılabilir.
 **Barometre** atmosfer basıncını ölçer. Torricelli barometresinde bir ucu kapalı, cıvayla doldurulmuş tüp cıva kabına ters çevrilir.
 Tüpün üstünde neredeyse vakum oluşur (cıvanın buhar basıncı çok küçüktür). Kaptaki serbest yüzeyden h yüksekliğindeki sütun için:
 
-**P_atm = ρgh**
+**P_atm = ρgh** {{neden: Atmosfer basıncını sıvı sütununun hidrostatik basıncına eşitle}}
 
-- 760 mm cıva sütunu (ρ = 13 600 kg/m³): P_atm = 13 600·9,81·0,76 ≈ **101,4 kPa**. Standart atmosfer 760 mmHg = 101,325 kPa'dır.
-- Su barometresi yapılsaydı gereken sütun h = 101 325/(1000·9,81) ≈ **10,3 m** olurdu. Cıvanın tercih edilme nedeni yüksek yoğunluğudur.
+- 760 mm cıva sütunu (ρ = 13 600 kg/m³): P_atm = 13 600·9,81·0,76 ≈ **101,4 kPa**. Standart atmosfer 760 mmHg = 101,325 kPa'dır. {{neden: Cıva yüksekliğini metreye çevirip hidrostatik basınç formülüne koy}}
+- Su barometresi yapılsaydı gereken sütun h = 101 325/(1000·9,81) ≈ **10,3 m** olurdu. Cıvanın tercih edilme nedeni yüksek yoğunluğudur. {{neden: Atmosfer basıncını suyun özgül ağırlığına böl}}
 - Tüp kesit alanı sonucu etkilemez; yalnızca kılcal etkileri azaltmak için yeterince geniş olmalıdır.
 
 Barometreyle yükseklik ölçülebilir: bir binanın tabanında 755 mmHg, çatısında 720 mmHg okunuyorsa ve hava yoğunluğu 1,18 kg/m³
@@ -113,7 +113,7 @@ ise ρ_hava·g·H = ρ_Hg·g·Δh ⇒ H = (0,035·13 600)/1,18 ≈ **403 m**.
 **Bir noktadan başlanır; aynı akışkan içinde aşağı inildikçe ρgh eklenir, yukarı çıkıldıkça ρgh çıkarılır; bitiş noktasına
 ulaşıldığında basınç oraya eşitlenir.**
 
-P₁ + ρ₁gh₁ − ρ₂gh₂ + ρ₃gh₃ − … = P_son
+P₁ + ρ₁gh₁ − ρ₂gh₂ + ρ₃gh₃ − … = P_son {{neden: Aşağı inerken basınç ekle, yukarı çıkarken çıkar}}
 
 Dikkat edilecek noktalar:
 - Aynı akışkan içinde aynı yatay seviyedeki noktalar aynı basınçtadır; farklı akışkanlarda bu geçerli değildir.
@@ -125,7 +125,7 @@ Dikkat edilecek noktalar:
 Bir tanktaki gaz basıncını ölçmek için U-borunun bir kolu tanka bağlanır, diğer kolu atmosfere açıktır. Manometre sıvısının
 yoğunluğu ρ ve iki kol arasındaki seviye farkı h ise:
 
-**P_gaz = P_atm + ρgh**
+**P_gaz = P_atm + ρgh** {{neden: Aynı seviyedeki basınçları eşitleyip gaz basıncını yaz}}
 
 **Örnek:** Manometre sıvısının bağıl yoğunluğu 0,9, seviye farkı 40 cm, atmosfer basıncı 98 kPa ise
 P = 98 + 900·9,81·0,4/1000 ≈ **101,5 kPa** (mutlak).
@@ -135,18 +135,18 @@ P = 98 + 900·9,81·0,4/1000 ≈ **101,5 kPa** (mutlak).
 Bir su borusundaki A noktası manometreye bağlı olsun. A'dan başlayarak suyun içinde h_w = 0,3 m aşağı, cıva içinde h_Hg = 0,25 m yukarı,
 yağ (SG = 0,85) içinde h_yağ = 0,4 m yukarı çıkılıp atmosfere açık uca ulaşılıyor (P_atm = 100 kPa):
 
-P_A + ρ_w g h_w − ρ_Hg g h_Hg − ρ_yağ g h_yağ = P_atm
+P_A + ρ_w g h_w − ρ_Hg g h_Hg − ρ_yağ g h_yağ = P_atm {{neden: A noktasından atmosfere kadar manometre boyunca basınçları topla}}
 
-P_A = 100 − 1000·9,81·0,3/1000 + 13 600·9,81·0,25/1000 + 850·9,81·0,4/1000 ≈ 100 − 2,94 + 33,35 + 3,34 ≈ **133,7 kPa**
+P_A = 100 − 1000·9,81·0,3/1000 + 13 600·9,81·0,25/1000 + 850·9,81·0,4/1000 ≈ 100 − 2,94 + 33,35 + 3,34 ≈ **133,7 kPa** {{neden: P_A'yı yalnız bırak, terimleri kilopaskala çevirip topla}}
 
 ### 5.4 Diferansiyel manometre
 
 İki nokta arasındaki basınç farkını ölçer. Örneğin su taşıyan bir borunun iki kesiti arasına bağlanmış cıvalı U-boru,
 seviye farkı h ve iki nokta aynı yükseklikte ise:
 
-**P₁ − P₂ = (ρ_Hg − ρ_su)·g·h**
+**P₁ − P₂ = (ρ_Hg − ρ_su)·g·h** {{neden: İki nokta arasındaki manometre denklemini sadeleştir}}
 
-**Örnek:** h = 20 cm ⇒ P₁ − P₂ = (13 600 − 1000)·9,81·0,2 ≈ **24,7 kPa**.
+**Örnek:** h = 20 cm ⇒ P₁ − P₂ = (13 600 − 1000)·9,81·0,2 ≈ **24,7 kPa**. {{neden:  ¦ Yüksekliği metreye çevirip diferansiyel manometre formülüne koy}}
 
 > ⚠️ Diferansiyel manometrede borudaki akışkanın sütun katkısını ihmal etmek en yaygın hatadır. Sonuçtaki (ρ_m − ρ_akışkan)
 > terimi bu katkıdan gelir. Ölçülen akışkan gaz ise ρ_akışkan ihmal edilebilir.
@@ -181,8 +181,8 @@ aşağı inildiğinde cıva arayüzüne ulaşılıyor; diğer koldaki cıva yüz
 
 Çözüm adımları:
 1. Diğer koldaki cıva yüzeyi A'nın 0,4 − 0,2 = 0,2 m altındadır. Buradan B'ye kadar su içinde 0,2 + 0,5 = 0,7 m çıkılır.
-2. Denklem: P_A + ρ_w g(0,4) − ρ_Hg g(0,2) − ρ_w g(0,7) = P_B.
-3. P_A − P_B = ρ_Hg g(0,2) + ρ_w g(0,3) = 26 683 + 2943 ≈ **29,6 kPa**.
+2. Denklem: P_A + ρ_w g(0,4) − ρ_Hg g(0,2) − ρ_w g(0,7) = P_B. {{neden: A'dan B'ye inerken ekle, çıkarken çıkar}}
+3. P_A − P_B = ρ_Hg g(0,2) + ρ_w g(0,3) = 26 683 + 2943 ≈ **29,6 kPa**. {{neden: P_B'yi sola, su terimlerini birleştirip sağa al}}
 
 Bu örnekte borular aynı seviyede olsaydı sonuç (ρ_Hg − ρ_w)g(0,2) ≈ 24,7 kPa olurdu. Kot farkının ihmal edilmesi yaklaşık
 5 kPa'lık bir hata doğururdu.
@@ -203,7 +203,7 @@ Kapalı bir tankta en üstte gösterge basıncı 25 kPa olan hava, altında 1 m 
 Troposferde (yaklaşık 11 km'ye kadar) sıcaklık doğrusal olarak azalır: T = T₀ − Bz (T₀ = 288,15 K, B = 0,0065 K/m).
 Hidrostatik denklem ideal gaz bağıntısıyla birleştirilirse:
 
-dP/P = −(g/R)·dz/(T₀ − Bz) ⇒ **P = P₀(1 − Bz/T₀)^(g/RB)**
+dP/P = −(g/R)·dz/(T₀ − Bz) ⇒ **P = P₀(1 − Bz/T₀)^(g/RB)** {{neden: Değişkenleri ayırıp sıcaklığı yükseklik fonksiyonu olarak yaz ¦ İki tarafın integralini alıp üstel biçimde düzenle}}
 
 Hava için g/(RB) = 9,81/(287·0,0065) ≈ 5,26. 5000 m'de P ≈ 101,325·(0,8872)^5,26 ≈ **54,0 kPa** bulunur. Aynı yükseklik için
 izotermal (288 K) model 56,0 kPa verir. Fark, soğuyan havanın daha yoğun olması ve basıncın daha hızlı düşmesinden kaynaklanır.
@@ -218,7 +218,7 @@ P ≈ **51,5 kPa** (sabit yoğunlukla 49,1 kPa).
 
 Deniz suyunun yoğunluğu 1025 kg/m³ ve sabit kabul edilsin. 1000 m derinlikteki gösterge basıncı
 
-P_g = ρgh = 1025·9,81·1000 ≈ **10,06 MPa**
+P_g = ρgh = 1025·9,81·1000 ≈ **10,06 MPa** {{neden: Deniz suyu yoğunluğu ve derinliği hidrostatik formüle yerleştir}}
 
 Mutlak basınç, 101,325 kPa atmosfer basıncı eklenerek ≈ **10,16 MPa** bulunur. Her 10 m derinlik yaklaşık bir atmosfer ekler; bu nedenle derin deniz araçlarının gövdeleri çok dayanıklı yapılır. Gerçekte suyun sıkıştırılabilirliği yoğunluğu derinlikle biraz artırır; ancak bu etki bu derinlikte yüzde birin altındadır.
 

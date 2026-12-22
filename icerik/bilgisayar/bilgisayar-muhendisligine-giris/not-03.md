@@ -40,11 +40,11 @@ Beş temel birim: **giriş**, **çıkış**, **bellek**, **aritmetik-mantık bir
 
 **CPU zamanı = Komut sayısı × CPI / Saat frekansı** (CPI: komut başına ortalama saat çevrimi).
 
-Örnek: 2 · 10⁹ komut, CPI = 1,5, 3 GHz ⇒ 2·10⁹ · 1,5 / 3·10⁹ = **1 s**.
+Örnek: 2 · 10⁹ komut, CPI = 1,5, 3 GHz ⇒ 2·10⁹ · 1,5 / 3·10⁹ = **1 s**. {{neden:  ¦ Komut sayısıyla CPI çarpımını saat frekansına böl}}
 
-- **MIPS** = f/(CPI · 10⁶): 3 GHz, CPI 1,5 ⇒ 2000 MIPS. (Farklı komut kümelerini karşılaştırmada yanıltıcıdır.)
+- **MIPS** = f/(CPI · 10⁶): 3 GHz, CPI 1,5 ⇒ 2000 MIPS. (Farklı komut kümelerini karşılaştırmada yanıltıcıdır.) {{neden:  ¦ Saat frekansını CPI ve milyon ölçeği çarpımına böl}}
 - **Amdahl yasası**: programın p kesri s kat hızlandırılırsa toplam hızlanma **S = 1/((1 − p) + p/s)**.
-  p = 0,4, s = 4 ⇒ S = 1/(0,6 + 0,1) ≈ 1,43. Hızlandırılamayan kısım toplam kazancı sınırlar.
+  p = 0,4, s = 4 ⇒ S = 1/(0,6 + 0,1) ≈ 1,43. Hızlandırılamayan kısım toplam kazancı sınırlar. {{neden:  ¦ Amdahl yasasında seri pay ile hızlandırılmış paralel payı toplayıp tersini al}}
 
 ## 5. Bellek hiyerarşisi
 
@@ -67,14 +67,14 @@ Yukarı çıktıkça **hız ve bit başı maliyet artar**, kapasite azalır.
 
 - **Adres yolu** n bit ⇒ **2ⁿ** adreslenebilir konum. 16 bit ⇒ 65.536 (64 KiB, bayt adreslemeli); 32 bit ⇒ 4 GiB.
 - **Veri yolu** genişliği: bir seferde aktarılan bit sayısı.
-- **Bant genişliği** = (veri yolu genişliği / 8) × frekans. 64 bit, 100 MHz ⇒ 8 B × 10⁸ /s = **800 MB/s**.
+- **Bant genişliği** = (veri yolu genişliği / 8) × frekans. 64 bit, 100 MHz ⇒ 8 B × 10⁸ /s = **800 MB/s**. {{neden:  ¦ Veri yolu genişliğini bayta çevirip saat frekansıyla çarp}}
 - **Kontrol yolu**: okuma/yazma, kesme sinyalleri.
 
 ## 7. Giriş/çıkış ve depolama
 
 - Giriş: klavye, fare, algılayıcı; çıkış: ekran, yazıcı, eyleyici.
 - G/Ç yöntemleri: **yoklama** (polling), **kesme** (interrupt), **DMA** (işlemciyi meşgul etmeden doğrudan bellek aktarımı).
-- **HDD erişim süresi** = arama süresi + dönme gecikmesi + aktarım. 7200 dev/dk ⇒ bir tur 8,33 ms, ortalama dönme gecikmesi ≈ **4,17 ms**.
+- **HDD erişim süresi** = arama süresi + dönme gecikmesi + aktarım. 7200 dev/dk ⇒ bir tur 8,33 ms, ortalama dönme gecikmesi ≈ **4,17 ms**. {{neden:  ¦ Dakikadaki devirden tam tur süresini bulup yarısını ortalama gecikme al}}
 
 ## Sınavda nasıl çıkar?
 

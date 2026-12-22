@@ -26,16 +26,16 @@ Her ikisinin analizi aynı ilkeye dayanır: **yapı elemanlarına ayrılır, her
 
 **Tüm yapı**: Zemin düzgün olduğundan B ve C'de yalnızca düşey tepkiler vardır. İp ve A mafsalı iç kuvvettir.
 
-- ΣM_B = 0: 3·C_y − 800·(−0,375 + 1,5) = 0 ⇒ C_y = 800·1,125/3 = **300 N**
-- ΣF_y = 0: **B_y = 500 N**
+- ΣM_B = 0: 3·C_y − 800·(−0,375 + 1,5) = 0 ⇒ C_y = 800·1,125/3 = **300 N** {{neden: Tüm merdivende B noktasına göre moment alarak B_y tepkisini ele ¦ Yük momentini karşıya atıp C_y koluna bölerek tepkiyi çek}}
+- ΣF_y = 0: **B_y = 500 N** {{neden: Toplam ağırlıktan bulunan C_y tepkisini çıkararak B_y tepkisini bul}}
 
 **AC kolu** (yükü olmayan kol): Kuvvetler: C_y = 300 N (C'de), ip kuvveti T (E'de, sola doğru, D'ye yönelik), A'daki mafsal kuvveti (A_x, A_y).
 
-- ΣM_A = 0 (A'ya göre): C'deki tepkinin kolu yatay uzaklık 1,5 m: C_y·1,5 → saat yönünün tersine +450 N·m. İp, E'de (0,75; 2) noktasına −x yönünde etkir; A'ya göre momenti −(y_E − y_A)·(−T) = −(2 − 4)(−T) = −2T. Denklem: 450 − 2T = 0 ⇒ **T = 225 N**.
-- ΣF_x = 0: −225 + A_x,AC = 0 ⇒ AC'ye A'da etkiyen yatay kuvvet **225 N (+x)**.
-- ΣF_y = 0: 300 + A_y,AC = 0 ⇒ AC'ye A'da etkiyen düşey kuvvet **300 N aşağı**.
+- ΣM_A = 0 (A'ya göre): C'deki tepkinin kolu yatay uzaklık 1,5 m: C_y·1,5 → saat yönünün tersine +450 N·m. İp, E'de (0,75; 2) noktasına −x yönünde etkir; A'ya göre momenti −(y_E − y_A)·(−T) = −(2 − 4)(−T) = −2T. Denklem: 450 − 2T = 0 ⇒ **T = 225 N**. {{neden: AC kolunda C_y ve T kuvvetlerinin A momentlerini toplayıp sıfıra eşitle ¦ Moment denkleminden T ip gerilmesini çek}}
+- ΣF_x = 0: −225 + A_x,AC = 0 ⇒ AC'ye A'da etkiyen yatay kuvvet **225 N (+x)**. {{neden: AC kolunda ip gerilmesiyle yatay kuvvet dengesini yaz ¦ Denklemden A mafsalındaki yatay bileşeni çek}}
+- ΣF_y = 0: 300 + A_y,AC = 0 ⇒ AC'ye A'da etkiyen düşey kuvvet **300 N aşağı**. {{neden: AC kolunda C_y tepkisiyle düşey kuvvet dengesini yaz ¦ Denklemden A mafsalındaki düşey bileşeni çek; eksi işareti aşağı yönü gösterir}}
 
-**AB kolu (sağlama)**: Etki-tepki ilkesiyle AB'ye A'da (−225; +300) N etkir. ΣF_x: T − 225 = 0 ✓. ΣF_y: 500 − 800 + 300 = 0 ✓.
+**AB kolu (sağlama)**: Etki-tepki ilkesiyle AB'ye A'da (−225; +300) N etkir. ΣF_x: T − 225 = 0 ✓. ΣF_y: 500 − 800 + 300 = 0 ✓. {{neden: AB kolunda etki-tepkiyle aktarılan yatay kuvvetlerin dengesini doğrula ¦ AB kolunda mesnet, yük ve mafsal düşey kuvvetlerinin dengesini doğrula}}
 
 İp olmasaydı ayaklar açılırdı (düzgün zemin yatay kuvvet veremez); ip, merdivenin açılmasını önleyen kuvveti sağlar.
 
@@ -51,9 +51,9 @@ AB ve BC elemanları B(3, 4) m'de birbirine, A(0, 0) ve C(6, 0) m'de zemine mafs
 
 **Gözlem**: BC elemanı yüksüzdür ve yalnızca B ile C'den kuvvet alır: bir **iki kuvvet elemanıdır**. Dolayısıyla C tepkisi CB doğrultusundadır: (−3, 4) yönünde.
 
-**Tüm yapı**, A'ya göre moment: C tepkisini F_C·(−3, 4)/5 olarak yazalım. C(6, 0) noktasında: M = x·F_y − y·F_x = 6·(0,8F_C) = 4,8F_C. Yük: 1,5·(−12) = −18. 4,8F_C − 18 = 0 ⇒ F_C = 3,75 kN. Bileşenler: **C_x = −2,25 kN, C_y = 3,0 kN**.
+**Tüm yapı**, A'ya göre moment: C tepkisini F_C·(−3, 4)/5 olarak yazalım. C(6, 0) noktasında: M = x·F_y − y·F_x = 6·(0,8F_C) = 4,8F_C. Yük: 1,5·(−12) = −18. 4,8F_C − 18 = 0 ⇒ F_C = 3,75 kN. Bileşenler: **C_x = −2,25 kN, C_y = 3,0 kN**. {{neden: C noktasında y sıfır olduğundan yalnızca yatay kol ile F_y bileşenini çarp ¦ Düşey yükü A noktasına yatay uzaklığıyla çarparak momentini yaz ¦ C tepkisi ve dış yükün A momentlerini toplayıp sıfıra eşitle ¦ Moment denkleminden F_C tepki büyüklüğünü çek ¦ F_C büyüklüğünü doğrultu birim vektörüyle çarparak C_x ve C_y bileşenlerini bul}}
 
-ΣF_x: A_x − 2,25 = 0 ⇒ **A_x = 2,25 kN**; ΣF_y: A_y + 3 − 12 = 0 ⇒ **A_y = 9 kN**.
+ΣF_x: A_x − 2,25 = 0 ⇒ **A_x = 2,25 kN**; ΣF_y: A_y + 3 − 12 = 0 ⇒ **A_y = 9 kN**. {{neden: Tüm yapıda C_x tepkisiyle yatay kuvvet dengesini yaz ¦ Yatay denge denkleminden A_x tepkisini çek ¦ Tüm yapıda C_y tepkisi ve dış yükle düşey dengeyi yaz ¦ Düşey denge denkleminden A_y tepkisini çek}}
 
 B mafsalında BC'nin AB'ye uyguladığı kuvvet, C tepkisine eşittir (BC iki kuvvet elemanı): AB'ye etkiyen **B kuvveti = (−2,25; 3,0) kN**.
 
@@ -61,7 +61,7 @@ Yatay itkinin (2,25 kN) varlığı, üç mafsallı sistemin tipik özelliğidir:
 
 ### Simetrik yük durumu
 
-Aynı çerçevenin her iki elemanının ortasına 12'şer kN yük konursa simetriden A_y = C_y = 12 kN olur. B mafsalında düşey kuvvet simetri nedeniyle sıfırdır; yalnızca yatay kuvvet vardır. AB parçasında B'ye göre moment: A_y·3 − A_x·4 − 12·1,5 = 0 ⇒ 36 − 4A_x − 18 = 0 ⇒ **A_x = 4,5 kN**.
+Aynı çerçevenin her iki elemanının ortasına 12'şer kN yük konursa simetriden A_y = C_y = 12 kN olur. B mafsalında düşey kuvvet simetri nedeniyle sıfırdır; yalnızca yatay kuvvet vardır. AB parçasında B'ye göre moment: A_y·3 − A_x·4 − 12·1,5 = 0 ⇒ 36 − 4A_x − 18 = 0 ⇒ **A_x = 4,5 kN**. {{neden: B mafsalındaki kuvvetleri elemek için AB parçasında B noktasına göre moment al ¦ Simetriden bilinen A_y değerini yerine koyup çarpımları yaz ¦ Sabit terimleri birleştirip katsayıya bölerek A_x tepkisini çek}}
 
 ### Çözümlü örnek 2b: üç mafsallı portal çerçeve
 
@@ -69,9 +69,9 @@ Bir portal çerçeve iki L biçimli parçadan oluşur. Sol parça AB: A(0, 0) ze
 
 **Gözlem**: BC parçası L biçimli olsa da üzerinde yük yoktur ve yalnızca B ile C'den kuvvet alır; yine bir **iki kuvvet elemanıdır**. Kuvvet, B ile C'yi birleştiren doğru (eleman ekseni değil!) boyuncadır: yön (−3, 4)/5.
 
-**Tüm yapı**, A'ya göre moment (C tepkisi F_C(−0,6; 0,8)): 6·0,8F_C − 6·1,5 − 3·4 = 0 ⇒ 4,8F_C = 21 ⇒ F_C = 4,375 kN. **C_x = −2,625 kN, C_y = 3,5 kN**.
+**Tüm yapı**, A'ya göre moment (C tepkisi F_C(−0,6; 0,8)): 6·0,8F_C − 6·1,5 − 3·4 = 0 ⇒ 4,8F_C = 21 ⇒ F_C = 4,375 kN. **C_x = −2,625 kN, C_y = 3,5 kN**. {{neden: A tepkilerini elemek için C ve dış yüklerin A momentlerini sıfıra eşitle ¦ Dış yük momentlerini toplayıp eşitliğin karşı tarafına al ¦ İki tarafı katsayıya bölerek F_C büyüklüğünü çek ¦ F_C büyüklüğünü birim vektör bileşenleriyle çarparak C_x ve C_y tepkilerini bul}}
 
-ΣF_x: A_x + 3 − 2,625 = 0 ⇒ **A_x = −0,375 kN** (sola); ΣF_y: A_y + 3,5 − 6 = 0 ⇒ **A_y = 2,5 kN**.
+ΣF_x: A_x + 3 − 2,625 = 0 ⇒ **A_x = −0,375 kN** (sola); ΣF_y: A_y + 3,5 − 6 = 0 ⇒ **A_y = 2,5 kN**. {{neden: Yatay dış yük ve C_x tepkisiyle yatay kuvvet dengesini yaz ¦ Denklemden A_x tepkisini çek; eksi işareti sola yöneldiğini gösterir ¦ Düşey dış yük ve C_y tepkisiyle düşey kuvvet dengesini yaz ¦ Düşey denge denkleminden A_y tepkisini çek}}
 
 **Sağlama (AB parçası, B'ye göre moment)**: AB'ye B'de (−2,625; 3,5) etkir. A'nın B'ye göre konumu (−3, −4): A tepkilerinin momenti (−3)(2,5) − (−4)(−0,375) = −7,5 − 1,5 = −9; yayılı yük (−1,5; 0) konumunda: (−1,5)(−6) = +9; rüzgâr (−3, 0) konumunda yatay: −(0)(3) = 0. Toplam 0 ✓.
 
@@ -85,9 +85,9 @@ Yatay ABC kirişi A(0, 0)'da duvara mafsallıdır; B(2, 0) m noktasından duvard
 
 **Kiriş ABC**: BD iki kuvvet elemanıdır; kirişe D'den B'ye doğru (basınç varsayımı) F(0,7071; 0,7071) uygular.
 
-- ΣM_A: 2·0,7071F − 4·1 = 0 ⇒ **F = 2,83 kN (basınç)**
-- ΣF_x: A_x + 2 − 1 = 0 ⇒ **A_x = −1 kN**
-- ΣF_y: A_y + 2 − 1 = 0 ⇒ **A_y = −1 kN**
+- ΣM_A: 2·0,7071F − 4·1 = 0 ⇒ **F = 2,83 kN (basınç)** {{neden: A noktasına göre çubuk kuvveti ve yükün momentlerini sıfıra eşitle ¦ Moment denkleminden F çubuk kuvvetini çek}}
+- ΣF_x: A_x + 2 − 1 = 0 ⇒ **A_x = −1 kN** {{neden: Çubuğun yatay bileşeni ve yatay yükle x dengesini yaz ¦ Yatay denge denkleminden A_x tepkisini çek}}
+- ΣF_y: A_y + 2 − 1 = 0 ⇒ **A_y = −1 kN** {{neden: Çubuğun düşey bileşeni ve düşey yükle y dengesini yaz ¦ Düşey denge denkleminden A_y tepkisini çek}}
 
 A mafsalı kirişi sol aşağıya çeker; yani mafsal kirişin duvardan uzaklaşmasını ve yukarı kalkmasını önler.
 
@@ -101,11 +101,11 @@ Makinelerde amaç genellikle **çıkış kuvvetini** (örneğin penseyle sıkıl
 
 Bir pensenin sapları, mafsaldan 120 mm uzakta P = 100 N'luk kuvvetle sıkılıyor. Çeneler, mafsalın diğer tarafında mafsaldan 30 mm uzaklıkta bir teli kavrıyor. Tele uygulanan kuvveti ve mafsal kuvvetini bulunuz (kuvvetler saplara ve çenelere dik kabul edilecektir).
 
-**Çözüm**: Tek bir kolu (sap + çene) ayıralım. Mafsal O'ya göre moment: 100·120 = F·30 ⇒ **F = 400 N**. Mekanik avantaj 4'tür. Kola etkiyen kuvvetler: sapta 100 N (bir yönde), çenede tel tepkisi 400 N (aynı yönde, çünkü mafsalın öbür tarafındadır), mafsalda bunları dengeleyen **500 N**.
+**Çözüm**: Tek bir kolu (sap + çene) ayıralım. Mafsal O'ya göre moment: 100·120 = F·30 ⇒ **F = 400 N**. Mekanik avantaj 4'tür. Kola etkiyen kuvvetler: sapta 100 N (bir yönde), çenede tel tepkisi 400 N (aynı yönde, çünkü mafsalın öbür tarafındadır), mafsalda bunları dengeleyen **500 N**. {{neden: Sap kuvveti ile tel tepkisinin O mafsalına göre momentlerini eşitle ¦ İki tarafı çene koluna bölerek F kesme kuvvetini çek}}
 
 ### Çözümlü örnek 4: fren pedalı
 
-Bir fren pedalı O noktasında mafsallıdır. Sürücü, O'dan 0,30 m uzaklıkta pedala dik 300 N'luk kuvvet uygular. Fren itme çubuğu pedala O'dan 0,06 m uzaklıkta ve pedal koluna dik bağlıdır. O'ya göre moment: 300·0,30 = F·0,06 ⇒ **F = 1500 N**. Mekanik avantaj 5'tir.
+Bir fren pedalı O noktasında mafsallıdır. Sürücü, O'dan 0,30 m uzaklıkta pedala dik 300 N'luk kuvvet uygular. Fren itme çubuğu pedala O'dan 0,06 m uzaklıkta ve pedal koluna dik bağlıdır. O'ya göre moment: 300·0,30 = F·0,06 ⇒ **F = 1500 N**. Mekanik avantaj 5'tir. {{neden: Pedal kuvveti ile itme çubuğu tepkisinin O momentlerini eşitle ¦ İki tarafı çubuk koluna bölerek F kuvvetini çek}}
 
 Makinelerde birden çok eleman varsa (örneğin bileşik kesiciler veya kollu krikolar) her eleman ayrı ayrı incelenir; bir elemanın çıkışı diğerinin girişi olur. Toplam mekanik avantaj, ara oranların çarpımıdır.
 
@@ -123,10 +123,10 @@ Bir Gerber kirişinde A (x = 0) sabit mafsal, C (x = 6 m) kayıcı mesnet, D (x 
 
 **Taşıyan parça ACD**: Yükler: x = 3'te 10 kN, D'de (x = 8) DE'den aktarılan 4 kN aşağı.
 
-- ΣM_A: 6C − 10·3 − 4·8 = 0 ⇒ **C = 10,33 kN**
+- ΣM_A: 6C − 10·3 − 4·8 = 0 ⇒ **C = 10,33 kN** {{neden: A mesnedine göre C tepkisi ve dış yüklerin momentlerini sıfıra eşitle ¦ Moment denkleminden C mesnet tepkisini çek}}
 - ΣF_y: **A = 14 − 10,33 = 3,67 kN**
 
-Toplam sağlama: 3,67 + 10,33 + 4 = 18 kN = 10 + 8 ✓.
+Toplam sağlama: 3,67 + 10,33 + 4 = 18 kN = 10 + 8 ✓. {{neden: Tüm mesnet tepkilerinin toplamını dış yüklerin toplamıyla karşılaştırarak doğrula}}
 
 ## 7. Çerçeve analizinde stratejiler
 

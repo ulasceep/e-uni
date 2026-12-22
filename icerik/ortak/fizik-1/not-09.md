@@ -29,8 +29,8 @@ Doğrusal hareketle tam benzerlik:
 
 Bir çark durgun hâlden 2 rad/s² ile 5 s hızlanıyor:
 
-- ω = 2 · 5 = **10 rad/s**
-- θ = ½ · 2 · 25 = **25 rad** ⇒ 25/(2π) ≈ **3,98 tur**
+- ω = 2 · 5 = **10 rad/s** {{neden: Sabit açısal ivme bağıntısında α ile t değerlerini çarp}}
+- θ = ½ · 2 · 25 = **25 rad** ⇒ 25/(2π) ≈ **3,98 tur** {{neden: Sabit açısal ivmeli konum denkleminde α ve t değerlerini yerine koy ¦ Radyanı tur sayısına çevirmek için bir turun radyan değerine böl}}
 
 ### Örnek: yavaşlayan disk
 
@@ -43,7 +43,7 @@ Eksenden r uzaklıktaki bir nokta için:
 - **Yay uzunluğu:** s = rθ
 - **Teğetsel hız:** v = rω
 - **Teğetsel ivme:** aₜ = rα
-- **Merkezcil ivme:** a_r = v²/r = **ω²r**
+- **Merkezcil ivme:** a_r = v²/r = **ω²r** {{neden: Merkezcil ivme formülünde teğetsel hız yerine açısal hız ifadesini yaz}}
 - Toplam ivme: a = √(aₜ² + a_r²)
 
 ### Örnek
@@ -83,7 +83,7 @@ Kütle merkezinden geçen eksene paralel, d uzaklıktaki eksene göre:
 
 **I = I_km + M d²**
 
-Örnek: L uzunluklu çubuk, uç ekseni: I = (1/12)ML² + M(L/2)² = **(1/3)ML²** ✓
+Örnek: L uzunluklu çubuk, uç ekseni: I = (1/12)ML² + M(L/2)² = **(1/3)ML²** ✓ {{neden: Paralel eksen teoreminde kütle merkezi eylemsizlik momentini ve uç mesafesini yerine koy}}
 
 ## 6. Dönme kinetik enerjisi
 
@@ -93,13 +93,13 @@ Yuvarlanan cisimde toplam: K = ½Mv² + ½Iω² (gelecek hafta).
 
 ### Örnek
 
-I = 0,2 kg·m², ω = 10 rad/s ⇒ K = ½ · 0,2 · 100 = **10 J**.
+I = 0,2 kg·m², ω = 10 rad/s ⇒ K = ½ · 0,2 · 100 = **10 J**. {{neden:  ¦ Dönme kinetik enerjisi formülünde I ve ω değerlerini yerine koy}}
 
 ### Örnek: düşen çubuk
 
 L = 1,2 m'lik çubuk bir ucundan menteşeli, yatay konumdan bırakılıyor (g = 10 m/s²). Kütle merkezi L/2 = 0,6 m alçalır:
 
-Mg(L/2) = ½ · (1/3)ML² · ω² ⇒ ω² = 3g/L = 25 ⇒ **ω = 5 rad/s** (düşey konumda)
+Mg(L/2) = ½ · (1/3)ML² · ω² ⇒ ω² = 3g/L = 25 ⇒ **ω = 5 rad/s** (düşey konumda) {{neden: Enerji korunumuyla kütle merkezinin potansiyel enerjisini dönme kinetik enerjisine eşitle ¦ Ortak çarpanları sadeleştirip ω² terimini yalnız bırak ve verilenleri yerine koy ¦ İki tarafın karekökünü alarak açısal hızı bul}}
 
 ## Sınavda nasıl çıkar?
 

@@ -12,7 +12,7 @@ Bir F kuvveti cismi d kadar yer değiştirdiğinde yaptığı iş:
 
 - İş **skalerdir**, birimi **joule** (J = N·m).
 - **θ < 90°** ⇒ W > 0 (kuvvet hareketi destekler)
-- **θ = 90°** ⇒ W = 0 (kuvvet harekete diktir)
+- **θ = 90°** ⇒ W = 0 (kuvvet harekete diktir) {{neden:  ¦ Dik açının kosinüsü sıfır olduğundan yapılan iş sıfırlanır}}
 - **θ > 90°** ⇒ W < 0 (kuvvet harekete karşı koyar; ör. sürtünme)
 
 ### Örnek
@@ -46,7 +46,7 @@ Hooke yasası: **F_yay = −kx** (k: yay sabiti, N/m; x: denge konumundan uzama/
 
 ### Örnek
 
-k = 200 N/m olan yayı 0,1 m germek için gereken iş: ½ · 200 · 0,01 = **1 J**. 0,1 m'den 0,2 m'ye germek için: ½ · 200 · (0,04 − 0,01) = **3 J**.
+k = 200 N/m olan yayı 0,1 m germek için gereken iş: ½ · 200 · 0,01 = **1 J**. 0,1 m'den 0,2 m'ye germek için: ½ · 200 · (0,04 − 0,01) = **3 J**. {{neden: Yay iş bağıntısına k ve ilk uzama değerlerini yerleştir ¦ İki konum arası iş için uzamaların kareleri farkını al}}
 
 > 💡 Yayı aynı miktar daha germek, uzama arttıkça daha fazla iş ister: iş uzamanın **karesiyle** artar.
 
@@ -59,7 +59,7 @@ k = 200 N/m olan yayı 0,1 m germek için gereken iş: ½ · 200 · 0,01 = **1 J
 
 ## 4. İş–kinetik enerji teoremi
 
-**W_net = ΔK = ½ m v_s² − ½ m v_i²**
+**W_net = ΔK = ½ m v_s² − ½ m v_i²** {{neden: Net işi son ve ilk kinetik enerji farkı biçiminde yaz}}
 
 Net kuvvetin yaptığı iş, kinetik enerjideki değişime eşittir. Bu teorem Newton'un ikinci yasasından türetilir ve **yörüngeden bağımsızdır**.
 
@@ -67,7 +67,7 @@ Net kuvvetin yaptığı iş, kinetik enerjideki değişime eşittir. Bu teorem N
 
 1000 kg'lık araç 20 m/s'den durana kadar fren yapıyor; sürtünme kuvveti 5000 N:
 
-W_net = −5000 · d = 0 − ½ · 1000 · 400 ⇒ **d = 40 m**
+W_net = −5000 · d = 0 − ½ · 1000 · 400 ⇒ **d = 40 m** {{neden: İş-kinetik enerji teoreminde fren işini kinetik enerji değişimine eşitle ¦ İki tarafı fren kuvvetine bölerek d değerini yalnız bırak}}
 
 Hız iki katına çıksaydı (40 m/s) fren mesafesi **dört katına** (160 m) çıkardı.
 
@@ -75,7 +75,7 @@ Hız iki katına çıksaydı (40 m/s) fren mesafesi **dört katına** (160 m) ç
 
 k = 800 N/m'lik yay 0,1 m sıkıştırılıp 0,2 kg'lık topu sürtünmesiz yüzeyde fırlatıyor:
 
-½kx² = ½mv² ⇒ 4 J = 0,1v² ⇒ **v = √40 ≈ 6,3 m/s**
+½kx² = ½mv² ⇒ 4 J = 0,1v² ⇒ **v = √40 ≈ 6,3 m/s** {{neden: Yaydaki esneklik enerjisini cismin kazandığı kinetik enerjiye eşitle ¦ Verilen k, x ve m değerlerini eşitlikte yerine koy ¦ v kareyi yalnız bırakıp iki tarafın karekökünü al}}
 
 > ⚠️ İş–enerji teoreminde **net** iş kullanılır. Yalnızca uygulanan kuvvetin işini alıp sürtünmenin (negatif) işini unutmak sık yapılan hatadır.
 
@@ -90,7 +90,7 @@ Birimi **watt** (W = J/s). 1 beygirgücü (hp) ≈ 746 W. Enerji faturalarındak
 
 ### Örnek
 
-60 kg'lık bir kişi 4 m yüksekliğindeki merdiveni 8 s'de çıkıyor (g = 10 m/s²): W = mgh = 2400 J ⇒ P = **300 W**.
+60 kg'lık bir kişi 4 m yüksekliğindeki merdiveni 8 s'de çıkıyor (g = 10 m/s²): W = mgh = 2400 J ⇒ P = **300 W**. {{neden: Yerçekimine karşı yapılan işi kütle, yerçekimi ivmesi ve yükseklikten yaz ¦ Yapılan işi çıkış süresine bölerek gücü elde et}}
 
 ### Örnek
 

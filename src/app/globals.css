@@ -41,6 +41,7 @@
   --marka-laci: 27 53 88;
   --golge-kart: 0 1px 2px rgba(27,53,88,.04), 0 4px 16px rgba(27,53,88,.05);
   --golge-kabarik: 0 8px 24px rgba(27,53,88,.12);
+  --tahta-zemin: #fff; --tahta-yazi: #111; --tahta-soluk: #4a5563; --tahta-kenar: #c9d8e8; --tahta-cizgi: #e3ebf4; --tahta-soru: #e9f1fa; --tahta-sonuc: #fdeee4; --tahta-vurgu: #1f5f9e;
   color-scheme: light;
 }
 :root[data-tema="koyu"] {
@@ -77,6 +78,7 @@
   --golge-kabarik: 0 8px 24px rgba(0,0,0,.35);
   --dugme: 44 98 156;
   --dugme-koyu: 37 84 136;
+  --tahta-zemin: #0a0b0d; --tahta-yazi: #fff; --tahta-soluk: #b9c4d2; --tahta-kenar: #3a4658; --tahta-cizgi: #232a34; --tahta-soru: #16212f; --tahta-sonuc: #38200f; --tahta-vurgu: #8fc3f7;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -116,6 +118,7 @@
     --golge-kabarik: 0 8px 24px rgba(0,0,0,.35);
     --dugme: 44 98 156;
     --dugme-koyu: 37 84 136;
+    --tahta-zemin: #0a0b0d; --tahta-yazi: #fff; --tahta-soluk: #b9c4d2; --tahta-kenar: #3a4658; --tahta-cizgi: #232a34; --tahta-soru: #16212f; --tahta-sonuc: #38200f; --tahta-vurgu: #8fc3f7;
     color-scheme: dark;
   }
 }
@@ -240,26 +243,24 @@ body {
 /* ---- Formüller ---- */
 math { font-family: var(--font-matematik), "STIX Two Math", "Cambria Math", math; font-size: 1.08em; font-weight: 400; }
 
-/* Beyaz tahta: koyu modda da beyaz kalır, bu yüzden renkleri sabittir */
+/* Tahta: aydınlık temada beyaz tahta siyah yazı, karanlık temada siyah tahta beyaz yazı (renkler: --tahta-*) */
 .tahta {
-  margin: 1rem 0; padding: .25rem 0; border: 2px solid #c9d8e8; border-radius: 1rem;
-  background: #fbfdff; color: #17304d; font-weight: 400; line-height: 1.6; overflow: hidden;
+  margin: 1rem 0; padding: .25rem 0; border: 2px solid var(--tahta-kenar); border-radius: 1rem;
+  background: var(--tahta-zemin); color: var(--tahta-yazi); font-weight: 400; line-height: 1.6; overflow: hidden;
 }
-:root[data-tema="koyu"] .tahta { background: #eef3f9; border-color: #8aa3bf; }
 .tahta strong { color: inherit; }
-.tahta code { background: #e3edf8; color: #17304d; }
-.tahta-baslik { padding: .5rem 1rem .25rem; font-size: .9em; font-weight: 700; color: #1f5f9e; }
+.tahta code { background: var(--tahta-soru); color: inherit; }
+.tahta-baslik { padding: .5rem 1rem .25rem; font-size: .9em; font-weight: 700; color: var(--tahta-vurgu); }
 .tahta-satir { display: flex; align-items: center; gap: .75rem; padding: .5rem 1rem; }
-.tahta-satir + .tahta-satir { border-top: 1px solid #e3ebf4; }
-.tahta-no { flex: none; width: 1.5rem; height: 1.5rem; border-radius: 999px; background: #dfeaf6; color: #1f5f9e; font-size: .75rem; font-weight: 700; line-height: 1.5rem; text-align: center; }
-.tahta-aciklama { font-size: .85em; color: #48617c; }
+.tahta-satir + .tahta-satir { border-top: 1px solid var(--tahta-cizgi); }
+.tahta-no { flex: none; width: 1.5rem; height: 1.5rem; border-radius: 999px; background: var(--tahta-soru); color: var(--tahta-vurgu); font-size: .75rem; font-weight: 700; line-height: 1.5rem; text-align: center; }
+.tahta-aciklama, .tahta-puan { font-size: .85em; color: var(--tahta-soluk); }
 .tahta-govde { overflow-x: auto; overflow-y: hidden; }
 .tahta-govde > div { padding: .15rem 0; }
 .tahta-govde math { font-size: 1.2em; }
-.tahta-soru { background: #e9f1fa; }
-.tahta-sonuc { background: #fdeee4; }
+.tahta-soru { background: var(--tahta-soru); }
+.tahta-sonuc { background: var(--tahta-sonuc); }
 .tahta-sonuc .tahta-no { background: #b4532a; color: #fff; }
-.tahta-puan { font-size: .85em; color: #48617c; }
 @media (min-width: 640px) { .tahta-satir, .tahta-baslik { padding-left: 1.25rem; padding-right: 1.25rem; } }
 
 /* Yazdırma ("Son 1 saat" sayfası): menü, alt çubuk ve site altı kâğıda basılmaz */
@@ -268,6 +269,7 @@ math { font-family: var(--font-matematik), "STIX Two Math", "Cambria Math", math
   body.alt-cubuk-boslugu { padding-bottom: 0; }
   .kart { box-shadow: none !important; break-inside: avoid-page; }
   .tahta-satir { break-inside: avoid; }
+  :root .tahta { --tahta-zemin: #fff; --tahta-yazi: #111; --tahta-soluk: #4a5563; --tahta-kenar: #c9d8e8; --tahta-cizgi: #e3ebf4; --tahta-soru: #e9f1fa; --tahta-sonuc: #fdeee4; --tahta-vurgu: #1f5f9e; }
 }
 
 /* Göz yorgunluğunu azaltmak için: başlıklar dışında kalın yazı bir kademe hafif */

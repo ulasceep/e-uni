@@ -22,12 +22,12 @@ Kritik noktada **D = f_xx f_yy − (f_xy)²** (Hessian determinantı):
 
 **Örnek**: f = x³ + y³ − 3xy. f_x = 3x² − 3y = 0, f_y = 3y² − 3x = 0 ⇒ y = x² ve x = y² ⇒ x⁴ = x ⇒ (0, 0), (1, 1).
 f_xx = 6x, f_yy = 6y, f_xy = −3.
-- (0, 0): D = 0 − 9 = −9 < 0 ⇒ **eyer**.
-- (1, 1): D = 36 − 9 = 27 > 0, f_xx = 6 > 0 ⇒ **yerel minimum**, f = −1.
+- (0, 0): D = 0 − 9 = −9 < 0 ⇒ **eyer**. {{neden: Kritik noktada diskriminant değerini ikinci türevlerden oluştur ¦ Diskriminant negatif olduğundan nokta eyer noktasıdır}}
+- (1, 1): D = 36 − 9 = 27 > 0, f_xx = 6 > 0 ⇒ **yerel minimum**, f = −1. {{neden: Diskriminantı ve f_xx işaretini bu noktada değerlendir ¦ Diskriminant ve f_xx pozitif olduğundan yerel minimum çıkar}}
 
-**Örnek**: f = x⁴ + y⁴ − 4xy + 1 ⇒ (0, 0) eyer; (1, 1) ve (−1, −1) yerel minimum (f = −1).
+**Örnek**: f = x⁴ + y⁴ − 4xy + 1 ⇒ (0, 0) eyer; (1, 1) ve (−1, −1) yerel minimum (f = −1). {{neden:  ¦ Kritik noktaları belirleyip ikinci türev testiyle sınıflandır}}
 
-**Örnek**: f = xy(1 − x − y) ⇒ (0, 0), (1, 0), (0, 1) eyer; (1/3, 1/3) yerel maksimum (f = 1/27).
+**Örnek**: f = xy(1 − x − y) ⇒ (0, 0), (1, 0), (0, 1) eyer; (1/3, 1/3) yerel maksimum (f = 1/27). {{neden:  ¦ Kısmi türevleri sıfırlayıp kritik noktaları ikinci türev testiyle sınıflandır}}
 
 ## 3. Mutlak ekstremum (kapalı ve sınırlı bölge)
 
@@ -51,14 +51,14 @@ g(x, y) = k kısıtı altında f'nin ekstremumları: **∇f = λ∇g** ve **g = 
 Geometrik anlam: ekstremum noktasında f'nin seviye eğrisi kısıt eğrisine **teğettir** (gradyanlar paraleldir).
 
 **Örnek**: x² + y² = 8 çemberinde f = xy. y = 2λx, x = 2λy ⇒ x² = y² ⇒ (±2, ±2).
-f(2, 2) = f(−2, −2) = **4 (maks.)**, f(2, −2) = f(−2, 2) = **−4 (min.)**.
+f(2, 2) = f(−2, −2) = **4 (maks.)**, f(2, −2) = f(−2, 2) = **−4 (min.)**. {{neden:  ¦ Lagrange çarpanı koşuluyla gradyanları orantılı olarak eşitle ¦ İki denklemden λ çarpanını yok et ¦ Elde edilen bağıntıyı çember kısıtında yerine koy ¦ Aday noktalarda fonksiyonu değerlendirip maksimum ve minimumu seç}}
 
 **Örnek (üç değişken)**: x + 2y + 3z = 14 düzleminde orijine en yakın nokta: f = x² + y² + z², 2x = λ, 2y = 2λ, 2z = 3λ
 ⇒ (x, y, z) = (λ/2, λ, 3λ/2), 14 = 7λ ⇒ λ = 2 ⇒ **(1, 2, 3)**, uzaklık √14 (nokta–düzlem formülüyle aynı).
 
 **Örnek (kutu)**: üstü açık kutunun yüzey alanı xy + 2xz + 2yz = 12 m² iken en büyük hacim V = xyz: çözüm **x = y = 2, z = 1, V = 4 m³**.
 
-**İki kısıt**: ∇f = λ∇g + μ∇h, g = k₁, h = k₂.
+**İki kısıt**: ∇f = λ∇g + μ∇h, g = k₁, h = k₂. {{neden: İki kısıt için iki çarpanlı Lagrange sistemini kur}}
 
 > ⚠️ Lagrange yöntemi yalnızca aday noktaları verir; maksimum mu minimum mu olduğu, adaylardaki f değerleri karşılaştırılarak (kısıt kümesi kapalı ve sınırlıysa) belirlenir.
 

@@ -50,7 +50,7 @@ noktasında yoğunluk, hız, basınç gibi özellikleri tanımlı olan **sürekl
 Yaklaşımın geçerliliği, moleküllerin **ortalama serbest yolu** (λ, bir molekülün iki çarpışma arasında aldığı ortalama yol)
 ile problemin **karakteristik uzunluğu** (L) karşılaştırılarak değerlendirilir. Bu oran **Knudsen sayısıdır**:
 
-**Kn = λ / L**
+**Kn = λ / L** {{neden: Knudsen sayısını ortalama serbest yol ve karakteristik uzunluk oranıyla tanımla}}
 
 - Deniz seviyesindeki havada λ ≈ 6,8×10⁻⁸ m (yaklaşık 68 nm) mertebesindedir. L = 1 m olan bir taşıt için Kn ≈ 6,8×10⁻⁸; süreklilik kabulü rahatlıkla geçerlidir.
 - Kn çok küçükken (yaygın kullanılan sınır Kn < 0,01) süreklilik yaklaşımı geçerlidir.
@@ -162,7 +162,7 @@ Eski kaynaklarda görülen **kilogram-kuvvet** (kgf), 1 kg kütlenin standart ye
 
 ### 6.3 Sık kullanılan dönüşümler
 
-- 1 km/h = 1/3,6 m/s ⇒ 72 km/h = **20 m/s**.
+- 1 km/h = 1/3,6 m/s ⇒ 72 km/h = **20 m/s**. {{neden:  ¦ Hızı dönüşüm katsayısına bölerek metre bölü saniyeye çevir}}
 - 1 bar = 10⁵ Pa = 100 kPa; 1 atm = 101,325 kPa.
 - 1 L = 10⁻³ m³; 1 L/s = 3,6 m³/h.
 - 1 kWh = 3,6 MJ.
@@ -176,8 +176,8 @@ SI önekleri: k (10³), M (10⁶), G (10⁹), m (10⁻³), μ (10⁻⁶), n (10�
 bağıntının biçimini tahmin etmek (12. hafta, boyut analizi) için güçlü bir araçtır.
 
 Örnek: 8. haftada göreceğimiz Bernoulli denklemi **P/ρ + V²/2 + gz = sabit** biçimindedir. Terimleri inceleyelim:
-- P/ρ: (N/m²)/(kg/m³) = (kg·m⁻¹·s⁻²)/(kg·m⁻³) = **m²/s²**
-- V²/2: (m/s)² = **m²/s²**
+- P/ρ: (N/m²)/(kg/m³) = (kg·m⁻¹·s⁻²)/(kg·m⁻³) = **m²/s²** {{neden: Newton birimini temel SI birimlerine açıp sadeleştir}}
+- V²/2: (m/s)² = **m²/s²** {{neden: Hız biriminin karesini al, boyutsuz katsayıyı yok say}}
 - gz: (m/s²)·m = **m²/s²**
 
 Üç terim de birim kütle başına enerji (J/kg = m²/s²) boyutundadır; denklem boyutsal olarak homojendir.
@@ -211,7 +211,7 @@ verilen bir sıvının kütlesi 3,16875 kg değil, üç anlamlı basamakla **3,1
 
 Alanı 0,5 m² olan ince bir levha, yağ tabakası üzerinde 20 N'luk teğetsel kuvvetle çekiliyor. Yağa etkiyen ortalama kayma gerilmesi:
 
-τ = F_t / A = 20 / 0,5 = **40 Pa**.
+τ = F_t / A = 20 / 0,5 = **40 Pa**. {{neden: Teğetsel kuvveti yüzey alanına bölerek kayma gerilmesini bul}}
 
 ### Örnek 2: Birim dönüşümü ve debi
 

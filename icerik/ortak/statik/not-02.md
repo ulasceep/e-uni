@@ -12,47 +12,47 @@ Eksen yönündeki birim vektörler **i**, **j** ve **k** ile gösterilir. Bunlar
 
 Bir A vektörü üç dik bileşenin toplamı olarak yazılır:
 
-**A = A_x i + A_y j + A_z k**
+**A = A_x i + A_y j + A_z k** {{neden: Vektörü eksen birim vektörlerinin doğrusal bileşimi olarak yaz}}
 
 Büyüklük, Pisagor bağıntısının iki kez uygulanmasıyla bulunur:
 
-**A = √(A_x² + A_y² + A_z²)**
+**A = √(A_x² + A_y² + A_z²)** {{neden: Üç boyutlu Pisagor bağıntısıyla vektörün büyüklüğünü tanımla}}
 
-Örnek: F = (3 i + 4 j + 12 k) N ⇒ F = √(9 + 16 + 144) = 13 N.
+Örnek: F = (3 i + 4 j + 12 k) N ⇒ F = √(9 + 16 + 144) = 13 N. {{neden:  ¦ Bileşenlerin kareleri toplamının karekökünü alarak F büyüklüğünü bul}}
 
 ### Toplama ve çıkarma
 
 Kartezyen vektörler bileşen bileşen toplanır: R = A + B = (A_x + B_x) i + (A_y + B_y) j + (A_z + B_z) k. Uzayda ortak noktalı bir kuvvet sisteminin bileşkesi:
 
-**R = ΣF = (ΣF_x) i + (ΣF_y) j + (ΣF_z) k**
+**R = ΣF = (ΣF_x) i + (ΣF_y) j + (ΣF_z) k** {{neden: Aynı eksendeki bileşenleri kendi aralarında toplayarak bileşkeyi kur}}
 
-Örnek: F₁ = (100 i + 200 j − 50 k) N ve F₂ = (−50 i + 100 j + 150 k) N ⇒ R = (50 i + 300 j + 100 k) N, R = √(50² + 300² + 100²) = 320,2 N.
+Örnek: F₁ = (100 i + 200 j − 50 k) N ve F₂ = (−50 i + 100 j + 150 k) N ⇒ R = (50 i + 300 j + 100 k) N, R = √(50² + 300² + 100²) = 320,2 N. {{neden:  ¦ Karşılıklı bileşenleri topla, sonra kareler toplamının kareköküyle büyüklüğü bul}}
 
 ## 3. Doğrultman kosinüsleri
 
 Bir vektörün yönü, pozitif x, y ve z eksenleriyle yaptığı **α, β, γ** açılarıyla tanımlanır (0° ≤ α, β, γ ≤ 180°). Bu açıların kosinüslerine **doğrultman kosinüsleri** denir:
 
-**cos α = A_x/A, cos β = A_y/A, cos γ = A_z/A**
+**cos α = A_x/A, cos β = A_y/A, cos γ = A_z/A** {{neden: Her bileşeni vektör büyüklüğüne bölerek doğrultman kosinüslerini tanımla}}
 
 A'nın yönündeki birim vektör u_A = A/A şu şekilde yazılır:
 
-**u_A = cos α i + cos β j + cos γ k**
+**u_A = cos α i + cos β j + cos γ k** {{neden: Doğrultman kosinüsleriyle birim vektörü ifade et}}
 
 Birim vektörün büyüklüğü 1 olduğundan, temel özdeşlik ortaya çıkar:
 
-**cos²α + cos²β + cos²γ = 1**
+**cos²α + cos²β + cos²γ = 1** {{neden: Birim vektörün büyüklüğünden doğrultman kosinüsleri özdeşliği}}
 
 Bu bağıntı, üç açıdan ikisi biliniyorsa üçüncüsünün bulunmasını sağlar. Dikkat: kosinüsün karesi verildiği için iki çözüm çıkar (cos γ = ±…); hangisinin doğru olduğu problemin geometrisinden (kuvvet yukarı mı, aşağı mı?) anlaşılır.
 
-Önemli bir sonuç: üç açı birden 60° olamaz, çünkü 3·(0,5)² = 0,75 ≠ 1. Üç eşit açı için cos α = 1/√3 ⇒ α = β = γ = **54,7°** olur; bu, (1, 1, 1) doğrultusudur (küpün köşegeni).
+Önemli bir sonuç: üç açı birden 60° olamaz, çünkü 3·(0,5)² = 0,75 ≠ 1. Üç eşit açı için cos α = 1/√3 ⇒ α = β = γ = **54,7°** olur; bu, (1, 1, 1) doğrultusudur (küpün köşegeni). {{neden: Eşit açıları doğrultman kosinüsleri özdeşliğinde yerine koyup kök al ¦ Ters kosinüs alarak ortak doğrultu açısını bul}}
 
 ### Çözümlü örnek 1
 
 500 N'luk bir kuvvet x ekseniyle α = 60°, y ekseniyle β = 45° açı yapmaktadır ve z bileşeni pozitiftir. Kuvveti kartezyen biçimde yazınız.
 
-**Çözüm**: cos²γ = 1 − cos²60° − cos²45° = 1 − 0,25 − 0,5 = 0,25 ⇒ cos γ = ±0,5. z bileşeni pozitif olduğundan γ = 60°.
+**Çözüm**: cos²γ = 1 − cos²60° − cos²45° = 1 − 0,25 − 0,5 = 0,25 ⇒ cos γ = ±0,5. z bileşeni pozitif olduğundan γ = 60°. {{neden: Doğrultman kosinüsleri özdeşliğinden cos²γ terimini yalnız bırak ¦ Karekök al, pozitif z yönü için artı işareti seçip ters kosinüs al}}
 
-F = 500(cos 60° i + cos 45° j + cos 60° k) = **(250 i + 353,6 j + 250 k) N**.
+F = 500(cos 60° i + cos 45° j + cos 60° k) = **(250 i + 353,6 j + 250 k) N**. {{neden: Kuvvet büyüklüğünü doğrultman kosinüsleriyle oluşturulan birim vektörle çarp}}
 
 ## 4. Yatay ve düşey açılarla verilen kuvvet
 
@@ -65,7 +65,7 @@ Mühendislik çizimlerinde yön çoğu zaman iki açıyla verilir: kuvvetin dü�
 
 800 N'luk bir kuvvet düşeyle 30° açı yapmaktadır; yatay düzlemdeki izdüşümü x ekseninden y eksenine doğru 40° açı yapmaktadır. Bileşenleri bulunuz.
 
-**Çözüm**: F_z = 800 cos 30° = **692,8 N**; F_yatay = 800 sin 30° = 400 N. F_x = 400 cos 40° = **306,4 N**; F_y = 400 sin 40° = **257,1 N**.
+**Çözüm**: F_z = 800 cos 30° = **692,8 N**; F_yatay = 800 sin 30° = 400 N. F_x = 400 cos 40° = **306,4 N**; F_y = 400 sin 40° = **257,1 N**. {{neden: Kuvveti z ekseniyle yaptığı açının kosinüsüyle z eksenine izdüşür ¦ Önce xy düzlemine izdüşür, sonra bunu x eksenine ayır ¦ Yatay bileşenin sinüs bileşeniyle F_y değerini bul}}
 
 Sağlama: √(306,4² + 257,1² + 692,8²) = 800 N.
 
@@ -73,13 +73,13 @@ Sağlama: √(306,4² + 257,1² + 692,8²) = 800 N.
 
 **Konum vektörü** r, bir noktanın başka bir noktaya göre yerini verir. A(x_A, y_A, z_A) noktasından B(x_B, y_B, z_B) noktasına çizilen konum vektörü:
 
-**r_AB = (x_B − x_A) i + (y_B − y_A) j + (z_B − z_A) k**
+**r_AB = (x_B − x_A) i + (y_B − y_A) j + (z_B − z_A) k** {{neden: Uç nokta koordinatlarından başlangıç noktasını çıkararak konum vektörünü kur}}
 
-Kural: "**uç eksi kuyruk**". Örnek: A(1, 2, 3), B(4, 6, 3) ⇒ r_AB = (3 i + 4 j + 0 k) m, uzunluk 5 m.
+Kural: "**uç eksi kuyruk**". Örnek: A(1, 2, 3), B(4, 6, 3) ⇒ r_AB = (3 i + 4 j + 0 k) m, uzunluk 5 m. {{neden:  ¦ B koordinatlarından A koordinatlarını çıkar ve Pisagorla uzunluğu bul}}
 
 Kablolar, halatlar ve iki kuvvet elemanları kuvveti kendi doğrultuları boyunca iletir. Bu nedenle bir kablodaki F kuvveti şöyle yazılır:
 
-**F = F·u_AB = F·(r_AB / r_AB)**
+**F = F·u_AB = F·(r_AB / r_AB)** {{neden: Kuvvet büyüklüğünü doğrultu birim vektörüyle çarp}}
 
 Bu, statiğin en sık kullanılan formüllerinden biridir. Kablo kuvveti her zaman **cisimden uzağa, kablonun bağlandığı noktaya doğru** yönelir (kablo çeker, itmez).
 
@@ -87,9 +87,9 @@ Bu, statiğin en sık kullanılan formüllerinden biridir. Kablo kuvveti her zam
 
 Bir direğin tepesi A(0, 0, 12) m noktasındadır. Tepeden zemindeki B(3, −4, 0) m noktasına bir kablo gerilmiştir; kablo kuvveti 1300 N'dur. Kablonun A noktasına uyguladığı kuvveti kartezyen biçimde yazınız.
 
-**Çözüm**: r_AB = (3 − 0) i + (−4 − 0) j + (0 − 12) k = (3 i − 4 j − 12 k) m; r_AB = √(9 + 16 + 144) = 13 m.
+**Çözüm**: r_AB = (3 − 0) i + (−4 − 0) j + (0 − 12) k = (3 i − 4 j − 12 k) m; r_AB = √(9 + 16 + 144) = 13 m. {{neden: Uç eksi kuyruk kuralıyla r_AB konum vektörünü oluştur ¦ Konum vektörünün bileşen kareleri toplamından uzunluğu bul}}
 
-F = 1300·(3 i − 4 j − 12 k)/13 = **(300 i − 400 j − 1200 k) N**.
+F = 1300·(3 i − 4 j − 12 k)/13 = **(300 i − 400 j − 1200 k) N**. {{neden: Kuvvet büyüklüğünü r_AB birim vektörüyle çarpıp Kartezyen biçime geç}}
 
 ### Çözümlü örnek 4: iki kablonun bileşkesi
 
@@ -99,23 +99,23 @@ Bir direğin tepesi A(0, 0, 6) m'dir. AB kablosu B(2, −3, 0) m noktasına bağ
 r_AC = (−3 i + 2 j − 6 k), uzunluk 7 m ⇒ F_AC = 420/7·(−3, 2, −6) = (−180 i + 120 j − 360 k) N.
 
 R = (20 i − 180 j − 960 k) N; R = √(20² + 180² + 960²) = **976,9 N**.
-Doğrultu açıları: α = arccos(20/976,9) = 88,8°, β = arccos(−180/976,9) = 100,6°, γ = arccos(−960/976,9) = 169,3°.
+Doğrultu açıları: α = arccos(20/976,9) = 88,8°, β = arccos(−180/976,9) = 100,6°, γ = arccos(−960/976,9) = 169,3°. {{neden: F_AB ve F_AC kuvvetlerinin karşılıklı eksen bileşenlerini topla ¦ Bileşke bileşenlerinin kareleri toplamının karekökünü al ¦ Her bileşeni R büyüklüğüne bölüp ters kosinüs al}}
 
 ## 6. Skaler (nokta) çarpım
 
 İki vektörün skaler çarpımı bir **skalerdir**:
 
-**A · B = A·B·cos θ** (0° ≤ θ ≤ 180°)
+**A · B = A·B·cos θ** (0° ≤ θ ≤ 180°) {{neden: İki vektörün skaler çarpımının geometrik tanımı}}
 
 Kartezyen bileşenlerle:
 
-**A · B = A_x B_x + A_y B_y + A_z B_z**
+**A · B = A_x B_x + A_y B_y + A_z B_z** {{neden: Skaler çarpımın Kartezyen bileşenlerle ifadesi}}
 
 Özellikler: değişme (A·B = B·A), skalerle çarpma ve dağılma geçerlidir. Birim vektörler için i·i = j·j = k·k = 1 ve i·j = j·k = k·i = 0.
 
 Skaler çarpımın statikteki üç kullanımı:
 
-1. **İki vektör (veya iki doğru) arasındaki açı**: θ = arccos[(A·B)/(A·B)]. Skaler çarpım sıfırsa vektörler diktir. Örnek: A = (2, 3, −1), B = (4, −1, 5) ⇒ A·B = 8 − 3 − 5 = 0 ⇒ A ⊥ B.
+1. **İki vektör (veya iki doğru) arasındaki açı**: θ = arccos[(A·B)/(A·B)]. Skaler çarpım sıfırsa vektörler diktir. Örnek: A = (2, 3, −1), B = (4, −1, 5) ⇒ A·B = 8 − 3 − 5 = 0 ⇒ A ⊥ B. {{neden:  ¦ Karşılıklı bileşenleri çarpıp toplayarak skaler çarpımı bul ¦ Skaler çarpım sıfır çıktığından vektörler birbirine diktir}}
 2. **Bir vektörün bir doğruya paralel bileşeni (izdüşümü)**: u doğrunun birim vektörü ise **A_∥ = A · u**. Vektör biçiminde **A_∥ = (A·u) u**.
 3. **Doğruya dik bileşen**: **A_⊥ = A − A_∥** veya büyüklük olarak **A_⊥ = √(A² − A_∥²)**.
 
@@ -125,7 +125,7 @@ Skaler çarpımın statikteki üç kullanımı:
 
 Örnek 4'teki AB ve AC kabloları arasındaki açıyı bulunuz.
 
-**Çözüm**: r_AB · r_AC = (2)(−3) + (−3)(2) + (−6)(−6) = −6 − 6 + 36 = 24. cos θ = 24/(7·7) = 0,4898 ⇒ **θ = 60,7°**.
+**Çözüm**: r_AB · r_AC = (2)(−3) + (−3)(2) + (−6)(−6) = −6 − 6 + 36 = 24. cos θ = 24/(7·7) = 0,4898 ⇒ **θ = 60,7°**. {{neden: İki konum vektörünün karşılıklı bileşenlerini çarpıp topla ¦ Skaler çarpımı iki vektörün uzunlukları çarpımına böl ¦ Ters kosinüs alarak kablolar arasındaki açıyı bul}}
 
 ### Çözümlü örnek 6: izdüşüm
 
@@ -135,7 +135,7 @@ Skaler çarpımın statikteki üç kullanımı:
 F_∥ = F·u = (300·2 + (−400)(−2) + (−1200)(−1))/3 = (600 + 800 + 1200)/3 = **866,7 N**.
 F_⊥ = √(1300² − 866,7²) = **969,0 N**.
 F ile OA arasındaki açı: arccos(866,7/1300) = **48,2°**.
-Vektör biçiminde F_∥ = 866,7·u = (577,8 i − 577,8 j − 288,9 k) N, F_⊥ = F − F_∥ = (−277,8 i + 177,8 j − 911,1 k) N.
+Vektör biçiminde F_∥ = 866,7·u = (577,8 i − 577,8 j − 288,9 k) N, F_⊥ = F − F_∥ = (−277,8 i + 177,8 j − 911,1 k) N. {{neden: Koordinatlardan r_OA konum vektörünü ve Pisagorla uzunluğunu yaz ¦ Konum vektörünü kendi uzunluğuna bölerek birim vektörü bul ¦ Paralel bileşenin F büyüklüğüne oranının ters kosinüsünü al}}
 
 > 💡 İzdüşüm alırken mutlaka **birim** vektör kullanın. Konum vektörünün kendisiyle çarpmak, sonucu uzunluk kadar büyütür.
 
@@ -149,11 +149,11 @@ A·B = A(B cos θ) ifadesi, "A'nın büyüklüğü çarpı B'nin A üzerindeki i
 
 Bir direğin tepesi A(0, 0, 8) m'dir. Tepeye iki kablo bağlıdır: AB kablosu B(6, 0, 0) m noktasına, AC kablosu C(0, −6, 0) m noktasına gider. Tepeye ayrıca yatay bir F = (−300 i + 450 j) N kuvveti etkimektedir (örneğin bir iletim hattının çekmesi). İki kablodaki kuvvetler, tepedeki üç kuvvetin bileşkesi düşey olacak biçimde ayarlanacaktır. Kablo kuvvetlerini ve bileşkeyi bulunuz.
 
-**Çözüm**: r_AB = (6, 0, −8), uzunluk 10 m ⇒ u_AB = (0,6; 0; −0,8). r_AC = (0, −6, −8), uzunluk 10 m ⇒ u_AC = (0; −0,6; −0,8).
+**Çözüm**: r_AB = (6, 0, −8), uzunluk 10 m ⇒ u_AB = (0,6; 0; −0,8). r_AC = (0, −6, −8), uzunluk 10 m ⇒ u_AC = (0; −0,6; −0,8). {{neden: Koordinat farkından r_AB konum vektörünü ve uzunluğunu yaz ¦ r_AB vektörünü uzunluğuna bölerek birim vektöre geç ¦ Koordinat farkından r_AC konum vektörünü ve uzunluğunu yaz ¦ r_AC vektörünü uzunluğuna bölerek birim vektöre geç}}
 
 R_x = 0: 0,6 T_AB − 300 = 0 ⇒ **T_AB = 500 N**.
 R_y = 0: −0,6 T_AC + 450 = 0 ⇒ **T_AC = 750 N**.
-R_z = −0,8·500 − 0,8·750 = **−1000 N**.
+R_z = −0,8·500 − 0,8·750 = **−1000 N**. {{neden: x yönündeki bileşkeyi sıfıra eşitleyerek T_AB denklemini kur ¦ x denkleminden T_AB gerilmesini yalnız bırak ¦ y yönündeki bileşkeyi sıfıra eşitleyerek T_AC denklemini kur ¦ y denkleminden T_AC gerilmesini yalnız bırak ¦ Bulunan gerilmeleri z bileşen toplamında yerine koy}}
 
 Bileşke 1000 N'dur ve düşey aşağı yönelir; yani direk yalnızca eksenel basınç taşır, eğilmez. Gergi halatlarının tasarımındaki amaç tam olarak budur.
 
@@ -161,7 +161,7 @@ Bileşke 1000 N'dur ve düşey aşağı yönelir; yani direk yalnızca eksenel b
 
 F = (2 i + 3 j + 6 k) kN kuvvetinin xy düzlemiyle yaptığı açıyı bulunuz.
 
-**Çözüm**: Kuvvetin bir düzlemle yaptığı açı, o düzlemin normaliyle yaptığı açının tümleyenidir. xy düzleminin normali k'dır: cos γ = 6/7 ⇒ γ = 31,0°. Düzlemle yapılan açı 90° − 31,0° = **59,0°**. Aynı sonuç, kuvvetin yatay izdüşümünün büyüklüğü √(2² + 3²) = 3,606 kN ile düşey bileşen 6 kN arasındaki oranla da bulunur: arctan(6/3,606) = 59,0°.
+**Çözüm**: Kuvvetin bir düzlemle yaptığı açı, o düzlemin normaliyle yaptığı açının tümleyenidir. xy düzleminin normali k'dır: cos γ = 6/7 ⇒ γ = 31,0°. Düzlemle yapılan açı 90° − 31,0° = **59,0°**. Aynı sonuç, kuvvetin yatay izdüşümünün büyüklüğü √(2² + 3²) = 3,606 kN ile düşey bileşen 6 kN arasındaki oranla da bulunur: arctan(6/3,606) = 59,0°. {{neden: cos γ değerinin ters kosinüsünü alarak γ açısını bul ¦ Düzlem açısı normal açısının tümleyeni olduğundan dik açıdan çıkar}}
 
 ### Vektör cebiri için kısa hatırlatma
 

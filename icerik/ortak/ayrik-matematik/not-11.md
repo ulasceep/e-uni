@@ -57,13 +57,13 @@ A'dan B'ye bir **bağıntı** R ⊆ A × B. (a, b) ∈ R yerine **a R b** yazıl
 
 ## 3. Bağıntılarla işlemler ve bileşke
 
-Bağıntılar küme olduğundan ∪, ∩, −, tümleyen uygulanır. **Ters**: R⁻¹ = {(b, a) | (a, b) ∈ R}.
+Bağıntılar küme olduğundan ∪, ∩, −, tümleyen uygulanır. **Ters**: R⁻¹ = {(b, a) | (a, b) ∈ R}. {{neden: Her sıralı ikilideki bileşenlerin yerini değiştir}}
 
 **Bileşke**: R ⊆ A × B, S ⊆ B × C için **S ∘ R** = {(a, c) | ∃b: (a, b) ∈ R ∧ (b, c) ∈ S}. (Önce R, sonra S.)
 
 **Kuvvetler**: R¹ = R, Rⁿ⁺¹ = Rⁿ ∘ R. Rⁿ: "n adımda ulaşılabilir".
 
-Örnek: R = {(1,2), (2,3), (3,4)} ⇒ R² = {(1,3), (2,4)}, R³ = {(1,4)}, R⁴ = ∅.
+Örnek: R = {(1,2), (2,3), (3,4)} ⇒ R² = {(1,3), (2,4)}, R³ = {(1,4)}, R⁴ = ∅. {{neden:  ¦ Ortak ara eleman üzerinden ikilileri art arda bileştir}}
 
 **Matrisle**: M_{S∘R} = M_R ⊙ M_S (Boole çarpımı: toplama yerine OR, çarpma yerine AND).
 
@@ -73,13 +73,13 @@ Bağıntılar küme olduğundan ∪, ∩, −, tümleyen uygulanır. **Ters**: R
 
 R'yi istenen özelliğe sahip **en küçük** üst bağıntıya genişletmek:
 
-- **Yansımalı kapanış**: R ∪ Δ, Δ = {(a, a) | a ∈ A}.
+- **Yansımalı kapanış**: R ∪ Δ, Δ = {(a, a) | a ∈ A}. {{neden: Bağıntıya eksik olan tüm köşegen ikililerini ekle}}
 - **Simetrik kapanış**: R ∪ R⁻¹.
 - **Geçişmeli kapanış**: R* = R ∪ R² ∪ R³ ∪ … ∪ Rⁿ (|A| = n yeterli). Grafta: "a'dan b'ye yol varsa".
 
-Örnek: R = {(1,2), (2,3), (3,4)} ⇒ R* = {(1,2), (1,3), (1,4), (2,3), (2,4), (3,4)}.
+Örnek: R = {(1,2), (2,3), (3,4)} ⇒ R* = {(1,2), (1,3), (1,4), (2,3), (2,4), (3,4)}. {{neden:  ¦ R ve tüm pozitif kuvvetlerinin birleşimini al}}
 
-Örnek: R = {(1,2), (2,1), (2,3)} ⇒ R² = {(1,1), (1,3), (2,2)} ⇒ R* = {(1,1), (1,2), (1,3), (2,1), (2,2), (2,3)}.
+Örnek: R = {(1,2), (2,1), (2,3)} ⇒ R² = {(1,1), (1,3), (2,2)} ⇒ R* = {(1,1), (1,2), (1,3), (2,1), (2,2), (2,3)}. {{neden:  ¦ R bağıntısını kendisiyle bileştirerek iki adımlı yolları bul ¦ R ve kuvvetlerini birleştirerek geçişmeli kapanışı oluştur}}
 
 **Warshall algoritması** (O(n³)):
 

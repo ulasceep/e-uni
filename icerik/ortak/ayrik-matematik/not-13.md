@@ -76,9 +76,9 @@ gösterilmelidir.
 Königsberg köprüleri: 4 bölge, dereceler 3, 3, 3, 5 ⇒ 4 tek ⇒ ne devre ne yol. Kₙ Euler devresine sahiptir ⇔ n tek.
 
 **Hamilton devresi**: her **düğümden** tam bir kez geçip başa dönen devre. Genel bir "ancak ve ancak" koşulu bilinmez (NP-tam).
-- **Dirac**: n ≥ 3 ve her deg(v) ≥ n/2 ⇒ Hamilton devresi var.
-- **Ore**: n ≥ 3 ve komşu olmayan her u, v için deg(u) + deg(v) ≥ n ⇒ var.
-- Kₙ (n ≥ 3) Hamilton'dur. K_{m,n} Hamilton devresine sahiptir ⇔ m = n ≥ 2.
+- **Dirac**: n ≥ 3 ve her deg(v) ≥ n/2 ⇒ Hamilton devresi var. {{neden:  ¦ Dirac teoreminin yeter koşulu sağlandığından sonuca var}}
+- **Ore**: n ≥ 3 ve komşu olmayan her u, v için deg(u) + deg(v) ≥ n ⇒ var. {{neden:  ¦ Ore teoreminin yeter koşulu sağlandığından Hamilton devresi vardır}}
+- Kₙ (n ≥ 3) Hamilton'dur. K_{m,n} Hamilton devresine sahiptir ⇔ m = n ≥ 2. {{neden:  ¦ İki parçalı grafta devre iki küme arasında sırayla gider}}
 - Kesme düğümü olan graf Hamilton devresine sahip olamaz.
 
 ## 7. Düzlemsel graflar
@@ -86,8 +86,8 @@ Königsberg köprüleri: 4 bölge, dereceler 3, 3, 3, 5 ⇒ 4 tek ⇒ ne devre n
 Kenarları kesişmeden düzleme çizilebilen graf. **Euler formülü** (bağlantılı düzlemsel): **v − e + f = 2** (f: bölge sayısı, dış bölge dahil).
 
 Sonuçlar (basit, bağlantılı, v ≥ 3):
-- **e ≤ 3v − 6**. K₅: e = 10 > 3 · 5 − 6 = 9 ⇒ **düzlemsel değil**.
-- Üçgen içermiyorsa **e ≤ 2v − 4**. K₃,₃: e = 9 > 2 · 6 − 4 = 8 ⇒ **düzlemsel değil**.
+- **e ≤ 3v − 6**. K₅: e = 10 > 3 · 5 − 6 = 9 ⇒ **düzlemsel değil**. {{neden:  ¦ K₅ kenar ve düğüm sayılarını eşitsizlikte yerine koy ¦ Düzlemsellik eşitsizliği bozulduğundan graf düzlemsel olamaz}}
+- Üçgen içermiyorsa **e ≤ 2v − 4**. K₃,₃: e = 9 > 2 · 6 − 4 = 8 ⇒ **düzlemsel değil**. {{neden:  ¦ Üçgensiz K₃,₃ grafının verilerini eşitsizlikte yerine koy ¦ Üçgensiz düzlemsellik sınırı aşıldığından graf düzlemsel olamaz}}
 - Derecesi ≤ 5 olan bir düğüm vardır.
 - **Kuratowski**: Graf düzlemseldir ⇔ K₅ veya K₃,₃'ün alt bölünmesini içermez.
 

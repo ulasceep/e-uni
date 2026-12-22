@@ -8,14 +8,14 @@ terimli seriler için **karşılaştırma, limit karşılaştırma, oran ve kök
 
 Σ aₙ serisinin **kısmi toplamları** Sₙ = a₁ + … + aₙ. lim Sₙ = S (sonlu) ise seri **yakınsak**, toplamı S; aksi hâlde **ıraksak**.
 
-**Geometrik seri**: Σ (n = 0'dan) a rⁿ = a/(1 − r), |r| < 1; |r| ≥ 1 ise ıraksak.
-- Σ (n ≥ 1) 3 (2/5)ⁿ = (6/5)/(1 − 2/5) = **2** (ilk terim / (1 − oran)).
-- 0,272727… = 27/100 + 27/10⁴ + … = (27/100)/(1 − 1/100) = 27/99 = 3/11.
+**Geometrik seri**: Σ (n = 0'dan) a rⁿ = a/(1 − r), |r| < 1; |r| ≥ 1 ise ıraksak. {{neden:  ¦ Genel terim sıfıra gitmediğinden seri yakınsamaz}}
+- Σ (n ≥ 1) 3 (2/5)ⁿ = (6/5)/(1 − 2/5) = **2** (ilk terim / (1 − oran)). {{neden: İlk terim ve ortak oranı belirleyip geometrik seri formülünü uygula}}
+- 0,272727… = 27/100 + 27/10⁴ + … = (27/100)/(1 − 1/100) = 27/99 = 3/11. {{neden: Devirli ondalığı geometrik seri olarak yazıp toplam formülünü uygula}}
 
 **Teleskopik seri**: terimler kısmi kesirlerle birbirini götürür.
 Σ 1/(n(n + 1)) = Σ (1/n − 1/(n + 1)) ⇒ Sₙ = 1 − 1/(n + 1) → **1**.
 Σ 1/(n(n + 2)) = (1/2) Σ (1/n − 1/(n + 2)) ⇒ (1/2)(1 + 1/2) = **3/4**.
-Σ ln((n + 1)/n) = ln(n + 1) → ∞ ⇒ ıraksak (terimler 0'a gitse de!).
+Σ ln((n + 1)/n) = ln(n + 1) → ∞ ⇒ ıraksak (terimler 0'a gitse de!). {{neden: Genel terimi basit kesirlere ayır ¦ Ardışık terimleri sadeleştirip kısmi toplamın limitini al ¦ Genel terimi basit kesirlere ayır ¦ Ara terimler sadeleşince kalan başlangıç terimlerinin toplamını al ¦ Logaritmanın bölüm özelliğini kullanıp teleskopik toplamın limitini al ¦ Kısmi toplamlar dizisi sonsuza gittiğinden seri ıraksaktır}}
 
 Özellikler: yakınsak serilerde toplam ve sabitle çarpım terim terim yapılır; sonlu sayıda terimi değiştirmek yakınsaklığı değiştirmez (toplamı değiştirir).
 
@@ -30,8 +30,8 @@ terimli seriler için **karşılaştırma, limit karşılaştırma, oran ve kök
 
 f(x) sürekli, pozitif ve azalan, aₙ = f(n) ise Σ aₙ ile ∫₁^∞ f(x) dx birlikte yakınsar veya ıraksar.
 
-- Σ 1/(n ln n): ∫ dx/(x ln x) = ln(ln x) → ∞ ⇒ ıraksak. Σ 1/(n ln² n): ∫₂^∞ = 1/ln 2 ⇒ yakınsak.
-- **p-serisi**: Σ 1/nᵖ yakınsak ⇔ **p > 1**. (Σ 1/n² = π²/6; Σ 1/√n ıraksak.)
+- Σ 1/(n ln n): ∫ dx/(x ln x) = ln(ln x) → ∞ ⇒ ıraksak. Σ 1/(n ln² n): ∫₂^∞ = 1/ln 2 ⇒ yakınsak. {{neden: Karşılık gelen genelleştirilmiş integrali değişken değiştirerek değerlendir ¦ İntegral ıraksak olduğundan integral testiyle seri de ıraksaktır ¦ Karşılık gelen genelleştirilmiş integrali değişken değiştirerek değerlendir ¦ İntegral yakınsak olduğundan integral testiyle seri de yakınsaktır}}
+- **p-serisi**: Σ 1/nᵖ yakınsak ⇔ **p > 1**. (Σ 1/n² = π²/6; Σ 1/√n ıraksak.) {{neden:  ¦ Üs p değerini birle karşılaştırarak yakınsaklığı belirle}}
 - **Kalan tahmini**: Rₙ = S − Sₙ için ∫ₙ₊₁^∞ f ≤ Rₙ ≤ ∫ₙ^∞ f. Σ 1/n²'de R₁₀ ∈ [1/11, 1/10].
 
 ## 4. Karşılaştırma testleri (pozitif terimli)
@@ -49,8 +49,8 @@ Karşılaştırılacak bₙ, aₙ'nin **baskın terimleri** alınarak seçilir:
 ρ = lim |aₙ₊₁/aₙ| (oran) veya ρ = lim |aₙ|^(1/n) (kök):
 **ρ < 1 yakınsak**, **ρ > 1 (veya ∞) ıraksak**, **ρ = 1 test sonuç vermez**.
 
-- Oran: faktöriyel ve üsteller için. Σ 3ⁿ/n!: ρ = lim 3/(n + 1) = 0 ⇒ yakınsak. Σ n!/nⁿ: ρ = 1/e ⇒ yakınsak. Σ n²/3ⁿ: ρ = 1/3.
-- Kök: n. kuvvetli ifadeler için. Σ (n/(2n + 1))ⁿ: ρ = 1/2 ⇒ yakınsak. Σ (1 + 1/n)^(−n²): ρ = 1/e ⇒ yakınsak.
+- Oran: faktöriyel ve üsteller için. Σ 3ⁿ/n!: ρ = lim 3/(n + 1) = 0 ⇒ yakınsak. Σ n!/nⁿ: ρ = 1/e ⇒ yakınsak. Σ n²/3ⁿ: ρ = 1/3. {{neden: Ardışık terimlerin oranını sadeleştirip limitini al ¦ Oran limiti birden küçük olduğundan seri yakınsaktır ¦ Ardışık terimlerin oranını düzenleyip temel e limitini uygula ¦ Oran limiti birden küçük olduğundan seri yakınsaktır ¦ Ardışık terimlerin oranının limitini al}}
+- Kök: n. kuvvetli ifadeler için. Σ (n/(2n + 1))ⁿ: ρ = 1/2 ⇒ yakınsak. Σ (1 + 1/n)^(−n²): ρ = 1/e ⇒ yakınsak. {{neden: Genel terimin n dereceden kökünün limitini al ¦ Kök limiti birden küçük olduğundan seri yakınsaktır ¦ Genel terimin n dereceden kökünü alıp temel e limitini uygula ¦ Kök limiti birden küçük olduğundan seri yakınsaktır}}
 - p-serilerinde (Σ 1/n, Σ 1/n²) oran ve kök testi ρ = 1 verir: işe yaramaz.
 
 ## 6. Hangi test?

@@ -62,10 +62,10 @@ Daire her çapına göre simetrik olduğundan I_x = I_y ve J_O = I_x + I_y bağ�
 
 y = x² eğrisi, x ekseni ve x = 2 doğrusu arasındaki alanın eksenlere göre atalet momentleri:
 
-- I_y için düşey şerit uygundur: şeridin bütün noktaları y ekseninden aynı x uzaklığındadır. dA = y dx = x² dx ⇒ I_y = ∫₀² x²·x² dx = 32/5 = **6,4** (birim⁴).
-- I_x için düşey şeritte noktaların y uzaklıkları farklıdır. Şeridin kendisi, tabanı x ekseninde olan dx genişliğinde ve y yüksekliğinde bir dikdörtgendir; tabanına göre atalet momenti dx·y³/3'tür. I_x = ∫₀² (x²)³/3 dx = 2⁷/21 = **6,10** (birim⁴).
+- I_y için düşey şerit uygundur: şeridin bütün noktaları y ekseninden aynı x uzaklığındadır. dA = y dx = x² dx ⇒ I_y = ∫₀² x²·x² dx = 32/5 = **6,4** (birim⁴). {{neden: Düşey şeridin alan elemanında y yerine eğri denklemini koy ¦ I_y tanımında y eksenine uzaklığın karesiyle dA çarpımının integralini al}}
+- I_x için düşey şeritte noktaların y uzaklıkları farklıdır. Şeridin kendisi, tabanı x ekseninde olan dx genişliğinde ve y yüksekliğinde bir dikdörtgendir; tabanına göre atalet momenti dx·y³/3'tür. I_x = ∫₀² (x²)³/3 dx = 2⁷/21 = **6,10** (birim⁴). {{neden: Şeridin tabana göre atalet momentinde y yerine eğri denklemini koyup integralini al}}
 
-Alan A = 8/3 olduğundan k_y = √(6,4/2,667) = 1,55 ve k_x = √(6,10/2,667) = 1,51 bulunur.
+Alan A = 8/3 olduğundan k_y = √(6,4/2,667) = 1,55 ve k_x = √(6,10/2,667) = 1,51 bulunur. {{neden: Atalet yarıçapı tanımı gereği her atalet momentini alana bölüp karekökünü al}}
 
 ### Sık kullanılan sonuçlar
 
@@ -90,7 +90,7 @@ Polar moment için de aynı yapı geçerlidir: J_O = J_C + A d².
 
 Teoremden çıkan önemli sonuç: **Paralel eksenler ailesinde atalet momenti en küçük değerini sentroidden geçen eksende alır.** Teorem yalnızca biri sentroidden geçen iki paralel eksen arasında uygulanır; sentroidden geçmeyen iki eksen arasında doğrudan geçiş yapılmaz, önce sentroide inilir.
 
-Sağlama: Dikdörtgen için I_taban = bh³/12 + bh·(h/2)² = bh³/12 + bh³/4 = bh³/3.
+Sağlama: Dikdörtgen için I_taban = bh³/12 + bh·(h/2)² = bh³/12 + bh³/4 = bh³/3. {{neden: Ağırlık merkezinden tabana uzaklık için paralel eksen teoremini uygula}}
 
 > ⚠️ En sık hata, Steiner terimini çıkarmak gereken yerde eklemek ya da sentroidden geçmeyen bir eksenden başlayarak A d² eklemektir. Önce sentroide göre değeri bulun, sonra istenen eksene taşıyın.
 
@@ -112,19 +112,19 @@ Kesitler çoğunlukla dikdörtgen, daire gibi basit parçalardan oluşur. Adıml
 | Başlık | 4000 | 200·20³/12 = 133 333 | 190 − 142,6 = 47,4 | 8 975 061 |
 | Gövde | 3600 | 20·180³/12 = 9 720 000 | 142,6 − 90 = 52,6 | 9 972 307 |
 
-I_x' = 133 333 + 8 975 061 + 9 720 000 + 9 972 307 = **28,8·10⁶ mm⁴**.
+I_x' = 133 333 + 8 975 061 + 9 720 000 + 9 972 307 = **28,8·10⁶ mm⁴**. {{neden: İki parçanın kendi atalet momentleri ile paralel eksen terimlerini topla}}
 
-Düşey simetri eksenine göre: I_y = 20·200³/12 + 180·20³/12 = 13,33·10⁶ + 0,12·10⁶ = **13,45·10⁶ mm⁴**.
+Düşey simetri eksenine göre: I_y = 20·200³/12 + 180·20³/12 = 13,33·10⁶ + 0,12·10⁶ = **13,45·10⁶ mm⁴**. {{neden: İki parçanın ağırlık merkezi simetri ekseninde olduğundan paralel eksen terimi eklemeden topla}}
 
-Atalet yarıçapları: k_x = √(28,8·10⁶/7600) = 61,6 mm; k_y = 42,1 mm.
+Atalet yarıçapları: k_x = √(28,8·10⁶/7600) = 61,6 mm; k_y = 42,1 mm. {{neden: I_x' değerini toplam alana bölüp karekökünü al ¦ I_y değerini toplam alana bölüp karekökünü al}}
 
 ### Çözümlü örnek 2: Simetrik I kesit
 
 Bir I kesit iki adet 150 mm × 20 mm başlık ve 10 mm kalınlığında, 260 mm yüksekliğinde bir gövdeden oluşur; toplam yükseklik 300 mm'dir. Simetriden sentroid ortadadır (alttan 150 mm).
 
 - Gövde: 10·260³/12 = 14,65·10⁶ mm⁴.
-- Her başlık: 150·20³/12 = 0,1·10⁶ mm⁴ ve A d² = 3000·140² = 58,8·10⁶ mm⁴.
-- I_x' = 14,65 + 2·(0,1 + 58,8) = **132,4·10⁶ mm⁴**.
+- Her başlık: 150·20³/12 = 0,1·10⁶ mm⁴ ve A d² = 3000·140² = 58,8·10⁶ mm⁴. {{neden: Başlığın kendi atalet momentini ve kesit merkezine göre paralel eksen terimini yaz}}
+- I_x' = 14,65 + 2·(0,1 + 58,8) = **132,4·10⁶ mm⁴**. {{neden: Gövde atalet momentine simetrik iki başlığın toplam katkısını ekle}}
 
 Toplam alanın yalnızca yüzde 70'i başlıklarda olduğu hâlde atalet momentinin yaklaşık yüzde 89'u başlıklardan gelir. Bu, malzemeyi eksenden uzağa koymanın etkisini açıkça gösterir.
 
@@ -134,9 +134,9 @@ Alternatif yol: Dış dikdörtgen 150 × 300'den, gövdenin iki yanındaki 70 ×
 
 Dış yarıçapı 50 mm, iç yarıçapı 40 mm olan bir boru:
 
-- I = π(50⁴ − 40⁴)/4 = **2,90·10⁶ mm⁴**
-- J = 2I = **5,80·10⁶ mm⁴**
-- k = √(I/A) = √((R² + r²)/4) = **32,0 mm**
+- I = π(50⁴ − 40⁴)/4 = **2,90·10⁶ mm⁴** {{neden: Dış dairenin atalet momentinden iç boşluğun atalet momentini çıkar}}
+- J = 2I = **5,80·10⁶ mm⁴** {{neden: Dairesel simetride I_x ve I_y eşit olduğundan polar momenti iki kat al}}
+- k = √(I/A) = √((R² + r²)/4) = **32,0 mm** {{neden: I ve A ifadelerinde ortak terimleri sadeleştirip karekök al}}
 
 Aynı alanlı dolu bir milin yarıçapı √(50² − 40²) = 30 mm olur ve I = π·30⁴/4 = 0,64·10⁶ mm⁴ verir. Boru, aynı malzeme miktarıyla yaklaşık 4,5 kat daha rijittir.
 
@@ -144,14 +144,14 @@ Aynı alanlı dolu bir milin yarıçapı √(50² − 40²) = 30 mm olur ve I = 
 
 200 mm genişliğinde ve 300 mm yüksekliğinde dikdörtgen bir kesitte, merkezi alt kenardan 225 mm yukarıda ve düşey simetri ekseni üzerinde olan 50 mm yarıçaplı dairesel bir boşluk vardır.
 
-Sentroid (alttan): Dikdörtgen 60 000 mm² (y = 150), delik −7854 mm² (y = 225). ȳ = (9 000 000 − 1 767 146)/52 146 = **138,7 mm**.
+Sentroid (alttan): Dikdörtgen 60 000 mm² (y = 150), delik −7854 mm² (y = 225). ȳ = (9 000 000 − 1 767 146)/52 146 = **138,7 mm**. {{neden: Delik alanını negatif alarak parçaların alan ve ağırlık merkezlerini listele ¦ Alan momentleri farkını net alana bölerek ȳ koordinatını belirle}}
 
 | Parça | I_kendi (mm⁴) | d (mm) | A d² (mm⁴) |
 |---|---|---|---|
 | Dikdörtgen | 200·300³/12 = 450,0·10⁶ | 11,3 | 7,66·10⁶ |
 | Delik (çıkarılır) | π·50⁴/4 = 4,91·10⁶ | 86,3 | 58,49·10⁶ |
 
-I_x' = (450,0 + 7,66) − (4,91 + 58,49) = **394,3·10⁶ mm⁴**.
+I_x' = (450,0 + 7,66) − (4,91 + 58,49) = **394,3·10⁶ mm⁴**. {{neden: Dikdörtgenin taşınmış atalet momentinden deliğin taşınmış atalet momentini çıkar}}
 
 Deliğin hem kendi atalet momenti hem de Steiner terimi çıkarılır. Delik sentroidden uzakta olduğu için kaybın çoğu Steiner teriminden gelir. Aynı delik sentroidin üzerinde olsaydı yalnızca 4,91·10⁶ mm⁴ kaybedilirdi. Mühendislikte kesitlere açılan tesisat delikleri bu nedenle tarafsız eksene yakın yerleştirilir.
 
@@ -188,9 +188,9 @@ Asal eksenlerde çarpım atalet momenti sıfırdır.
 
 Bir L kesit, 120 mm × 20 mm yatay kol (x: 0–120, y: 0–20) ile bunun sol ucunun üstüne oturan 20 mm × 100 mm düşey koldan (x: 0–20, y: 20–120) oluşur. A = 4400 mm²; sentroid (37,3; 37,3) mm.
 
-- I_x' = I_y' = **5,67·10⁶ mm⁴**.
-- Yatay kol: A d_x d_y = 2400·(60 − 37,3)·(10 − 37,3) = −1,49·10⁶; düşey kol: 2000·(10 − 37,3)·(70 − 37,3) = −1,78·10⁶. Parçaların kendi I_xy'leri simetri nedeniyle sıfırdır. **I_xy = −3,27·10⁶ mm⁴**.
-- I_x = I_y olduğundan 2θ_p = 90°, θ_p = **45°**. Asal momentler: 5,67 ± 3,27 ⇒ **I_maks = 8,95·10⁶ mm⁴**, **I_min = 2,40·10⁶ mm⁴**.
+- I_x' = I_y' = **5,67·10⁶ mm⁴**. {{neden: Kollar eşit olduğundan iki eksene göre atalet momentleri eşittir}}
+- Yatay kol: A d_x d_y = 2400·(60 − 37,3)·(10 − 37,3) = −1,49·10⁶; düşey kol: 2000·(10 − 37,3)·(70 − 37,3) = −1,78·10⁶. Parçaların kendi I_xy'leri simetri nedeniyle sıfırdır. **I_xy = −3,27·10⁶ mm⁴**. {{neden: Yatay kolun çarpım atalet momenti için paralel eksen terimini yaz ¦ Düşey kolun çarpım atalet momenti için paralel eksen terimini yaz ¦ İki kolun paralel eksen katkılarını topla}}
+- I_x = I_y olduğundan 2θ_p = 90°, θ_p = **45°**. Asal momentler: 5,67 ± 3,27 ⇒ **I_maks = 8,95·10⁶ mm⁴**, **I_min = 2,40·10⁶ mm⁴**. {{neden: Asal eksen formülünde payda sıfır olduğundan 2θ_p dik açıdır; ikiye böl ¦ I_x ve I_y eşit olduğundan ortalama değere I_xy büyüklüğünü ekleyip çıkar ¦ Artı ve eksi durumları ayırarak en büyük ve en küçük asal momentleri yaz}}
 
 Eşit kollu L kesit y = x doğrusuna göre simetriktir; bu simetri ekseni ve ona dik eksen asal eksenlerdir.
 

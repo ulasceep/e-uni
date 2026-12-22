@@ -82,9 +82,9 @@ y = x² eğrisi, x ekseni ve x = 2 m doğrusu arasındaki alanın sentroidini bu
 
 Düşey şerit: dA = x² dx.
 
-- A = ∫₀² x² dx = 8/3 = 2,667 m²
-- Q_y = ∫₀² x·x² dx = x⁴/4 |₀² = 4 m³ ⇒ x̄ = 4/(8/3) = **1,5 m**
-- Q_x = ∫₀² (x²/2)·x² dx = x⁵/10 |₀² = 3,2 m³ ⇒ ȳ = 3,2/(8/3) = **1,2 m**
+- A = ∫₀² x² dx = 8/3 = 2,667 m² {{neden: Parabol denkleminin sınırlar arasında belirli integralini alarak A alanını bul}}
+- Q_y = ∫₀² x·x² dx = x⁴/4 |₀² = 4 m³ ⇒ x̄ = 4/(8/3) = **1,5 m** {{neden: Düşey şerit alanını x uzaklığıyla çarpıp integre ederek Q_y statik momentini bul ¦ Q_y statik momentini toplam A alanına bölerek x̄ koordinatını bul}}
+- Q_x = ∫₀² (x²/2)·x² dx = x⁵/10 |₀² = 3,2 m³ ⇒ ȳ = 3,2/(8/3) = **1,2 m** {{neden: Düşey şeridin orta yüksekliğini alanıyla çarpıp integre ederek Q_x momentini bul ¦ Q_x statik momentini toplam A alanına bölerek ȳ koordinatını bul}}
 
 Sağlama: Tablodaki formül x̄ = 3a/4 = 3·2/4 = 1,5 m ve ȳ = 3h/10 = 3·4/10 = 1,2 m verir.
 
@@ -140,8 +140,8 @@ Sentroid, başlığa yakındır çünkü alanın yarıdan fazlası başlıktadı
 | Delik | −1256,6 | 90 | 50 |
 | Toplam | 8343,4 | | |
 
-- x̄ = (9600·60 − 1256,6·90)/8343,4 = (576 000 − 113 097)/8343,4 = **55,5 mm**
-- ȳ = (9600·40 − 1256,6·50)/8343,4 = (384 000 − 62 832)/8343,4 = **38,5 mm**
+- x̄ = (9600·60 − 1256,6·90)/8343,4 = (576 000 − 113 097)/8343,4 = **55,5 mm** {{neden: Delik alanının momentini levhadan çıkarıp net alana bölerek x̄ koordinatını bul}}
+- ȳ = (9600·40 − 1256,6·50)/8343,4 = (384 000 − 62 832)/8343,4 = **38,5 mm** {{neden: Delik alanının x ekseni momentini levhadan çıkarıp net alana bölerek ȳ koordinatını bul}}
 
 Delik sağ üst bölgede olduğu için sentroid levhanın merkezinden (60, 40) sol alta doğru kaymıştır. Bu, sonucu sezgisel olarak sınamanın iyi bir yoludur.
 
@@ -149,9 +149,9 @@ Delik sağ üst bölgede olduğu için sentroid levhanın merkezinden (60, 40) s
 
 İnce, homojen bir tel orijinde bükülmüştür: bir kolu x ekseni boyunca 0,6 m, diğer kolu y ekseni boyunca 0,4 m uzanır.
 
-- L = 0,6 + 0,4 = 1,0 m
-- x̄ = (0,6·0,3 + 0,4·0)/1,0 = **0,18 m**
-- ȳ = (0,6·0 + 0,4·0,2)/1,0 = **0,08 m**
+- L = 0,6 + 0,4 = 1,0 m {{neden: İki doğru parçanın uzunluklarını toplayarak toplam tel uzunluğunu bul}}
+- x̄ = (0,6·0,3 + 0,4·0)/1,0 = **0,18 m** {{neden: Parça uzunluklarıyla orta nokta x koordinatlarını çarpıp toplam uzunluğa böl}}
+- ȳ = (0,6·0 + 0,4·0,2)/1,0 = **0,08 m** {{neden: Parça uzunluklarıyla orta nokta y koordinatlarını çarpıp toplam uzunluğa böl}}
 
 Sentroid (0,18; 0,08) noktasında, yani telin üzerinde değil, iki kol arasındaki boşluktadır. Bu, sentroidin malzeme üzerinde olmak zorunda olmadığını gösterir.
 
@@ -165,7 +165,7 @@ Dolu, homojen bir parça 0,1 m yarıçaplı ve 0,3 m yüksekliğinde bir silindi
 | Yarım küre | 2π·0,1³/3 = 0,002094 | 0,3 + 3·0,1/8 = 0,3375 |
 | Toplam | 0,011519 | |
 
-z̄ = (0,009425·0,15 + 0,002094·0,3375)/0,011519 = **0,184 m**.
+z̄ = (0,009425·0,15 + 0,002094·0,3375)/0,011519 = **0,184 m**. {{neden: Silindir ve yarım küre hacimlerini kendi z̄ merkezleriyle çarpıp toplam hacme böl}}
 
 ## 7. Pappus-Guldinus teoremleri
 
@@ -182,14 +182,14 @@ Kısaca: üretilen büyüklük = (sentroidin aldığı yol) × (döndürülen b�
 
 Yarıçapı r = 0,05 m olan bir daire, merkezi eksenden R = 0,2 m uzakta olacak biçimde tam döndürülüyor.
 
-- Hacim: V = 2π·R·(πr²) = 2π·0,2·π·0,05² = **0,00987 m³**
-- Yüzey: A = 2π·R·(2πr) = 2π·0,2·2π·0,05 = **0,395 m²**
+- Hacim: V = 2π·R·(πr²) = 2π·0,2·π·0,05² = **0,00987 m³** {{neden: Pappus-Guldinus teoremiyle kesit alanını merkezinin döndüğü çevreyle çarp}}
+- Yüzey: A = 2π·R·(2πr) = 2π·0,2·2π·0,05 = **0,395 m²** {{neden: Pappus-Guldinus teoremiyle kesit çevresini merkezinin döndüğü yol uzunluğuyla çarp}}
 
 ### Çözümlü örnek 7: Koni hacmi ile sağlama
 
 Dik kenarları r = 0,3 m (yatay) ve h = 0,6 m (düşey) olan bir dik üçgen, düşey kenarı etrafında döndürülürse bir koni oluşur. Üçgenin alanı 0,09 m², sentroidinin eksene uzaklığı r/3 = 0,1 m'dir.
 
-V = 2π·0,1·0,09 = **0,0565 m³**. Bu, πr²h/3 = π·0,09·0,6/3 = 0,0565 m³ formülüyle aynıdır.
+V = 2π·0,1·0,09 = **0,0565 m³**. Bu, πr²h/3 = π·0,09·0,6/3 = 0,0565 m³ formülüyle aynıdır. {{neden: Pappus-Guldinus teoremiyle üçgen alanını ağırlık merkezinin dönüş çevresiyle çarp ¦ Standart koni hacim formülüyle aynı sonucu elde ederek doğrula}}
 
 ## 8. Yayılı yükler ve sentroid
 
@@ -204,11 +204,11 @@ Böylece yayılı yük problemi bir alan sentroidi problemine dönüşür. Dikd�
 
 Bir kiriş parçasına w(x) = 4 + 2x (kN/m, x metre) yayılı yükü 0 ≤ x ≤ 3 m aralığında etkiyor. Yük x = 0'da 4 kN/m, x = 3 m'de 10 kN/m'dir.
 
-- R = ∫₀³ (4 + 2x) dx = 12 + 9 = **21 kN**
-- ∫₀³ x(4 + 2x) dx = 2·9 + (2/3)·27 = 18 + 18 = 36 kN·m
-- x̄ = 36/21 = **1,714 m**
+- R = ∫₀³ (4 + 2x) dx = 12 + 9 = **21 kN** {{neden: Yayılı yük fonksiyonunu kiriş boyunca integre ederek R bileşke kuvvetini bul}}
+- ∫₀³ x(4 + 2x) dx = 2·9 + (2/3)·27 = 18 + 18 = 36 kN·m {{neden: Yayılı yükü x koluyla çarpıp integre ederek toplam yük momentini bul}}
+- x̄ = 36/21 = **1,714 m** {{neden: Toplam yük momentini R bileşke kuvvetine bölerek etki noktasını bul}}
 
-Parçalara ayırarak sağlama: dikdörtgen 4·3 = 12 kN (x = 1,5 m), üçgen ½·6·3 = 9 kN (x = 2 m). x̄ = (12·1,5 + 9·2)/21 = 36/21 = 1,714 m.
+Parçalara ayırarak sağlama: dikdörtgen 4·3 = 12 kN (x = 1,5 m), üçgen ½·6·3 = 9 kN (x = 2 m). x̄ = (12·1,5 + 9·2)/21 = 36/21 = 1,714 m. {{neden: Yamuk yükü dikdörtgen ve üçgen parçalara ayırarak alan ve merkezlerini yaz ¦ İki parçanın moment toplamını bileşke yüke bölerek x̄ değerini doğrula}}
 
 ## 9. Farklı malzemeli cisimlerde kütle merkezi
 

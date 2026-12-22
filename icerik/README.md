@@ -65,6 +65,10 @@ y = 0 da çözümdür; C = 0 yazınca bu formülden çıkar.
 - Her satır tek adımdır: `ne yapıldığı ve nedeni :: formül`. Adım atlanmaz; öğrenci bir satırdan ötekine nasıl geçildiğini görmelidir.
 - `Soru ::` verilen denklem ya da veriler, `Sonuç ::` vurgulanan son satırdır. `::` olmayan satır düz açıklamadır.
 - Pay ya da payda birden çok terimse parantez kullanılır: `1/(2x)`. `1/2x` ve `sin x/2` belirsizdir, yazılmaz.
+- `{{neden: 1. adım ¦ 2. adım}}`: tahta bloğu dışındaki işlemlerin (paragraf, liste maddesi, `=` ve `>` satırları) adım açıklamalarıdır; metnin
+  en sonunda durur, site her birini kendi adımının üstüne yazar. Elle sayılmaz: `node --no-warnings scripts/neon/neden.mjs 4 <dosya>` ekler.
+  Metni sonradan değiştirirseniz bu bölümü silip komutu yeniden çalıştırın (adım sayısı tutmazsa açıklamalar gösterilmez, test de uyarır).
+- Tahta aydınlık temada beyaz zemin siyah yazı, karanlık temada siyah zemin beyaz yazıdır; renk yazılmaz, site ayarlar.
 - Tek kısa formül cümle içinde kalabilir. Soru açıklaması (`>`) ve örnek cevapta (`=`) adımlar ` ⇒ ` ile ayrılır; site bunları alt alta dizer.
 
 ### Kısmi yayın (bazı haftaları hazır ders)

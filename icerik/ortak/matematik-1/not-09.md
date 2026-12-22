@@ -15,14 +15,14 @@ Grafiğin **bükülme yönünün değiştiği** noktadır: f″ işaret değişt
 
 ### Örnek
 
-f(x) = x³ − 3x² + 2 ⇒ f′ = 3x² − 6x ⇒ f″ = 6x − 6
+f(x) = x³ − 3x² + 2 ⇒ f′ = 3x² − 6x ⇒ f″ = 6x − 6 {{neden:  ¦ Polinomun her terimine kuvvet kuralıyla türev al ¦ İkinci türev için f′ ifadesine kuvvet kuralı uygula}}
 
 | Aralık | (−∞, 1) | (1, ∞) |
 |---|---|---|
 | f″ | − | + |
 | Grafik | ∩ aşağı bükük | ∪ yukarı bükük |
 
-x = 1'de işaret değişiyor ⇒ büküm noktası **(1, f(1)) = (1, 0)**.
+x = 1'de işaret değişiyor ⇒ büküm noktası **(1, f(1)) = (1, 0)**. {{neden: İkinci türev f″ bu noktada işaret değiştirir ¦ Büküm noktasının ordinatını bulmak için değeri f fonksiyonunda yerine koy}}
 
 > ⚠️ f″(c) = 0 olması büküm noktası garantisi vermez. f(x) = x⁴ için f″(0) = 0 ama f″ hep ≥ 0 olduğundan (işaret değişmiyor) büküm noktası yoktur.
 
@@ -38,17 +38,17 @@ c kritik nokta ve **f′(c) = 0** ise:
 
 ### Örnek
 
-f(x) = x³ − 3x ⇒ f′ = 3x² − 3 = 0 ⇒ x = ±1, f″ = 6x.
+f(x) = x³ − 3x ⇒ f′ = 3x² − 3 = 0 ⇒ x = ±1, f″ = 6x. {{neden:  ¦ Kritik noktalar için f türevini alıp sıfıra eşitle ¦ Denklemi çözüp kritik noktaları ve ikinci türevi belirle}}
 
-- f″(1) = 6 > 0 ⇒ x = 1'de **yerel minimum** f(1) = −2
-- f″(−1) = −6 < 0 ⇒ x = −1'de **yerel maksimum** f(−1) = 2
+- f″(1) = 6 > 0 ⇒ x = 1'de **yerel minimum** f(1) = −2 {{neden: Kritik noktayı ikinci türevde yerine koyup işaretine bak ¦ İkinci türev pozitif olduğundan yerel minimum oluşur, değeri f ile bul}}
+- f″(−1) = −6 < 0 ⇒ x = −1'de **yerel maksimum** f(−1) = 2 {{neden: Diğer kritik noktayı ikinci türevde yerine koyup işaretine bak ¦ İkinci türev negatif olduğundan yerel maksimum oluşur, değeri f ile bul}}
 
 ## 3. Eğri çizimi
 
 Bir fonksiyonun grafiğini çizmek için şu adımları **sırayla** uygula:
 
 1. **Tanım kümesi**
-2. **Eksen kesimleri:** x = 0 ⇒ y kesimi; f(x) = 0 ⇒ x kesimleri
+2. **Eksen kesimleri:** x = 0 ⇒ y kesimi; f(x) = 0 ⇒ x kesimleri {{neden: y ekseni kesimi için x yerine sıfır yaz ¦ x ekseni kesimleri için fonksiyonu sıfıra eşitle ¦ }}
 3. **Simetri:** tek/çift mi, periyodik mi?
 4. **Asimptotlar:** düşey, yatay, eğik
 5. **f′:** kritik noktalar, artan/azalan aralıkları, yerel ekstremumlar
@@ -59,10 +59,10 @@ Bir fonksiyonun grafiğini çizmek için şu adımları **sırayla** uygula:
 
 1. Tanım kümesi ℝ (payda hiç sıfır olmaz)
 2. Kesimler: (0, 0)
-3. f(−x) = −f(x) ⇒ **tek** (orijine simetrik)
-4. x → ±∞ ⇒ f → 0 ⇒ yatay asimptot **y = 0**; düşey yok
-5. f′ = (1 − x²)/(x² + 1)² ⇒ x = ±1. (−1, 1)'de artan, dışında azalan. Maks (1, 1/2), min (−1, −1/2)
-6. f″ = 2x(x² − 3)/(x² + 1)³ ⇒ büküm noktaları x = 0, ±√3
+3. f(−x) = −f(x) ⇒ **tek** (orijine simetrik) {{neden: Simetri testi için fonksiyonda x yerine ters işaretlisini yaz ¦ Tek fonksiyon tanımı sağlandığı için grafik orijine simetriktir}}
+4. x → ±∞ ⇒ f → 0 ⇒ yatay asimptot **y = 0**; düşey yok {{neden: Yatay asimptot için sonsuzdaki limit davranışını incele ¦ Paydanın derecesi paydan büyük olduğundan limit sıfıra gider ¦ Sonlu limit yatay asimptot verir, payda sıfır olmadığından düşey asimptot yok}}
+5. f′ = (1 − x²)/(x² + 1)² ⇒ x = ±1. (−1, 1)'de artan, dışında azalan. Maks (1, 1/2), min (−1, −1/2) {{neden: Bölümün türevi kuralını uygulayarak birinci türevi al ¦ Kritik noktalar için türevin payını sıfıra eşitle}}
+6. f″ = 2x(x² − 3)/(x² + 1)³ ⇒ büküm noktaları x = 0, ±√3 {{neden: Birinci türeve bölüm kuralı uygulayıp ortak çarpanları sadeleştir ¦ İkinci türevin payını sıfıra eşitleyip işaret değiştiren kökleri al}}
 
 ## 4. L'Hospital kuralı
 
@@ -72,8 +72,8 @@ lim f(x)/g(x) limiti **0/0** ya da **∞/∞** belirsizliğindeyse:
 
 ### Örnekler
 
-- lim (x → 0) (eˣ − 1)/x → 0/0 ⇒ lim eˣ/1 = **1**
-- lim (x → ∞) x²/eˣ → ∞/∞ ⇒ lim 2x/eˣ → ∞/∞ ⇒ lim 2/eˣ = **0** (kural tekrar uygulanabilir)
+- lim (x → 0) (eˣ − 1)/x → 0/0 ⇒ lim eˣ/1 = **1** {{neden: Doğrudan yerine koyunca sıfır bölü sıfır belirsizliği çıkar ¦ L'Hospital kuralıyla pay ve paydanın ayrı ayrı türevini al}}
+- lim (x → ∞) x²/eˣ → ∞/∞ ⇒ lim 2x/eˣ → ∞/∞ ⇒ lim 2/eˣ = **0** (kural tekrar uygulanabilir) {{neden: Sonsuza giderken sonsuz bölü sonsuz belirsizliği oluşur ¦ L'Hospital kuralı uygula, belirsizlik hâlâ sürer ¦ L'Hospital kuralını bir kez daha uygulayıp limiti al}}
 - lim (x → 0) (x − sin x)/x³ → 0/0 ⇒ (1 − cos x)/(3x²) ⇒ sin x/(6x) ⇒ **1/6**
 
 > ⚠️ **Bölüm kuralı değildir!** Pay ve paydanın türevleri **ayrı ayrı** alınır: f′/g′, (f/g)′ değil.
@@ -89,11 +89,11 @@ lim f(x)/g(x) limiti **0/0** ya da **∞/∞** belirsizliğindeyse:
 
 ### Örnek: 0 · ∞
 
-lim (x → 0⁺) x ln x = lim ln x / (1/x) → −∞/∞ ⇒ lim (1/x)/(−1/x²) = lim (−x) = **0**
+lim (x → 0⁺) x ln x = lim ln x / (1/x) → −∞/∞ ⇒ lim (1/x)/(−1/x²) = lim (−x) = **0** {{neden: Çarpımı kesre çevirerek L'Hospital uygulanabilir belirsizlik biçimine getir ¦ Pay ve paydanın türevini alıp kesri sadeleştirerek limite geç}}
 
 ### Örnek: 1^∞
 
-lim (x → ∞) (1 + 1/x)ˣ: ln y = x ln(1 + 1/x) = ln(1 + 1/x)/(1/x) → 0/0 ⇒ L'Hospital ⇒ 1. Dolayısıyla y → **e**.
+lim (x → ∞) (1 + 1/x)ˣ: ln y = x ln(1 + 1/x) = ln(1 + 1/x)/(1/x) → 0/0 ⇒ L'Hospital ⇒ 1. Dolayısıyla y → **e**. {{neden: Üssü indirmek için doğal logaritma al ve kesir biçiminde yaz ¦ Pay ve paydanın ayrı ayrı türevini alıp sadeleştir ¦ Logaritmanın limitinden y değerine geçmek için üstel fonksiyonu uygula}}
 
 ## 5. Optimizasyon problemleri
 
@@ -111,18 +111,18 @@ lim (x → ∞) (1 + 1/x)ˣ: ln y = x ln(1 + 1/x) = ln(1 + 1/x)/(1/x) → 0/0 �
 
 Çevresi 40 m olan dikdörtgenin en büyük alanı?
 
-- Kenarlar x ve y: 2x + 2y = 40 ⇒ y = 20 − x
-- Alan A(x) = x(20 − x) = 20x − x², 0 < x < 20
-- A′(x) = 20 − 2x = 0 ⇒ x = 10, A″ = −2 < 0 ⇒ maksimum
-- y = 10 ⇒ **kare**, alan **100 m²**
+- Kenarlar x ve y: 2x + 2y = 40 ⇒ y = 20 − x {{neden: Dikdörtgenin çevre kısıtını kenarlar cinsinden yaz ¦ Tek değişkene geçmek için y değişkenini yalnız bırak}}
+- Alan A(x) = x(20 − x) = 20x − x², 0 < x < 20 {{neden: Alan formülünde y yerine eşdeğerini yazıp tanım aralığını belirle}}
+- A′(x) = 20 − 2x = 0 ⇒ x = 10, A″ = −2 < 0 ⇒ maksimum {{neden: Kritik nokta için alan fonksiyonunun türevini sıfıra eşitle ¦ Denklemden x değerini bul ve ikinci türevin işaretine bak ¦ İkinci türev negatif olduğundan kritik nokta maksimum verir}}
+- y = 10 ⇒ **kare**, alan **100 m²** {{neden: Bulunan x değerini çevre bağıntısında yerine koy ¦ Kenarlar eşit çıktığı için şekil karedir, kenarları çarpıp alanı bul}}
 
 ### Örnek: üstü açık kutu
 
 Kenarı 12 cm olan kare kartonun köşelerinden x cm'lik kareler kesilip kenarlar katlanıyor. Hacim en fazla kaç olur?
 
-- V(x) = x(12 − 2x)², 0 < x < 6
-- V′(x) = (12 − 2x)² − 4x(12 − 2x) = (12 − 2x)(12 − 6x) = 0 ⇒ x = 2 (x = 6 aralık dışında)
-- V(2) = 2 · 8² = **128 cm³**
+- V(x) = x(12 − 2x)², 0 < x < 6 {{neden: Kutu hacmini yükseklik ile taban alanı çarpımı olarak yaz}}
+- V′(x) = (12 − 2x)² − 4x(12 − 2x) = (12 − 2x)(12 − 6x) = 0 ⇒ x = 2 (x = 6 aralık dışında) {{neden: Çarpım ve zincir kurallarıyla türev al, ortak paranteze alıp sıfıra eşitle ¦ Çarpanları sıfırlayan köklerden yalnızca tanım aralığındaki geçerli değeri seç}}
+- V(2) = 2 · 8² = **128 cm³** {{neden: En büyük hacim için kritik x değerini V fonksiyonunda yerine koy}}
 
 > 💡 Optimizasyonda puanın yarısı **doğru fonksiyonu kurmaktan** gelir. Türev almadan önce formülü ve kısıtı açıkça yaz.
 

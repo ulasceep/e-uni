@@ -32,13 +32,13 @@ R(x) = P(x) / Q(x) (P ve Q polinom). **Payda sıfır olamaz**, tanım kümesi Q(
 - **Düşey asimptot:** Paydayı sıfır yapıp payı sıfır yapmayan x değerleri.
 - **Delik (kaldırılabilir nokta):** Pay ve paydayı birlikte sıfırlayan, sadeleşen çarpan.
 - **Yatay asimptot** (dereceleri karşılaştır, m = pay derecesi, n = payda derecesi):
-  - m < n → y = 0
+  - m < n → y = 0 {{neden: Payın derecesi paydanınkinden küçük olduğundan yatay asimptot x eksenidir}}
   - m = n → y = (baş katsayılar oranı)
   - m = n + 1 → yatay yok, **eğik asimptot** var (polinom bölmesiyle bulunur)
 
 ### Örnek
 
-R(x) = (x² − 1) / (x² − x) = (x − 1)(x + 1) / [x(x − 1)]
+R(x) = (x² − 1) / (x² − x) = (x − 1)(x + 1) / [x(x − 1)] {{neden: Payı iki kare farkıyla, paydayı ortak x paranteziyle çarpanlarına ayır}}
 
 - x = 1'de pay ve payda birlikte sıfır → **delik** (sadeleşir: (x + 1)/x).
 - x = 0'da yalnız payda sıfır → **düşey asimptot x = 0**.
@@ -75,7 +75,7 @@ f(x) = aˣ (a > 0, a ≠ 1). En önemlisi **eˣ** (e ≈ 2,71828).
 
 ### Örnek: üstel denklem
 
-3 · e^(2x) = 12 ⇒ e^(2x) = 4 ⇒ 2x = ln 4 ⇒ **x = ln 2** (çünkü ln 4 = 2 ln 2).
+3 · e^(2x) = 12 ⇒ e^(2x) = 4 ⇒ 2x = ln 4 ⇒ **x = ln 2** (çünkü ln 4 = 2 ln 2). {{neden:  ¦ Üstel terimi yalnız bırakmak için iki tarafı katsayıya böl ¦ Üssü aşağı indirmek için iki tarafın doğal logaritmasını al ¦ İki tarafı x'in katsayısına böl}}
 
 > ⚠️ ln(x + y) ≠ ln x + ln y ve ln x / ln y ≠ ln(x/y). Bu iki hata sınavlarda puan kaybettiren klasiklerdir.
 
@@ -117,7 +117,7 @@ sin x tüm ℝ'de birebir olmadığı için tersini alabilmek adına tanım küm
 
 - arcsin(1/2) = π/6 (çünkü sin(π/6) = 1/2 ve π/6 ∈ [−π/2, π/2]).
 - arccos(−1/2) = **2π/3** (π − π/3; değer kümesi [0, π] olduğu için negatif açı yazılmaz).
-- arctan(1) = π/4.
+- arctan(1) = π/4. {{neden: Tanjantı bire eşit olan esas aralıktaki açıyı seç}}
 
 > ⚠️ arcsin(sin x) = x **yalnızca** x ∈ [−π/2, π/2] iken doğrudur. Örneğin arcsin(sin(5π/6)) = π/6, 5π/6 değil.
 

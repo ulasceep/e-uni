@@ -510,3 +510,31 @@ export function tahtaSatiri(s: string): Parca[][] {
   if (p.some((x) => x.t === "formul") || /\p{L}{3,}/u.test(s) || OZEL.test(s) || !ayristir(s)) return satirlar(s);
   return [[{ t: "formul", s }]];
 }
+
+/* ---------- Metin işaretleri ve adım nedenleri ---------- */
+
+export const KOD_BAS = 0xe010;
+/** `kod`, **kalın** ve *italik* işaretlerini tek karakterlik yer tutuculara çevirir */
+export function isaretle(metin: string): { s: string; kodlar: string[] } {
+  const kodlar: string[] = [];
+  const s = metin
+    .replace(/`([^`]+)`/g, (_, k: string) => String.fromCharCode(KOD_BAS + kodlar.push(k) - 1))
+    .replace(/\*\*([^*]+)\*\*/g, "\ue000$1\ue001")
+    .replace(/(?<![\p{L}\d)\]])\*([^*\s][^*]*)\*(?![\p{L}\d(])/gu, "\ue002$1\ue003");
+  return { s, kodlar };
+}
+
+/** Metnin sonundaki {{neden: 1. adımın nedeni ¦ 2. adımın nedeni}} bölümünü ayırır (icerik/README.md) */
+export function nedenAyir(metin: string): { govde: string; nedenler: string[] } {
+  const m = metin.match(/\s*\{\{neden:([^{}]*)\}\}\s*$/);
+  return m ? { govde: metin.slice(0, m.index), nedenler: m[1].split("¦").map((x) => x.trim()) } : { govde: metin, nedenler: [] };
+}
+
+/** Metni paragraf/tahta bloklarına böler; neden sayısı adım sayısını tutmazsa (metin sonradan değişmişse) nedenler gösterilmez */
+export function adimliCoz(metin: string): { bloklar: Blok[]; kodlar: string[]; nedenler: string[]; adimSayisi: number } {
+  const { govde, nedenler } = nedenAyir(metin);
+  const { s, kodlar } = isaretle(govde);
+  const bloklar = adimlar(s);
+  const adimSayisi = bloklar.reduce((n, b) => n + (b.t === "tahta" ? b.adimlar.filter((a) => a.tur === "islem").length : 0), 0);
+  return { bloklar, kodlar, nedenler: nedenler.length === adimSayisi ? nedenler : [], adimSayisi };
+}

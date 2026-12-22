@@ -22,11 +22,11 @@ Kütleleri m₁ ve m₂ olan, aralarında r uzaklığı bulunan iki cisim birbir
 
 ## 2. Yüzeyde ve yükseklikte g
 
-Yüzeyde mg = GMm/R² ⇒ **g = GM/R²**
+Yüzeyde mg = GMm/R² ⇒ **g = GM/R²** {{neden: Ağırlığı yüzeydeki evrensel çekim kuvvetine eşitle ¦ İki taraftan cismin kütlesi m'yi sadeleştir}}
 
 Dünya için (M = 5,97 × 10²⁴ kg, R = 6,37 × 10⁶ m): g ≈ **9,81 m/s²**
 
-Yüzeyden h yükseklikte: **g(h) = GM/(R + h)² = g₀ · R²/(R + h)²**
+Yüzeyden h yükseklikte: **g(h) = GM/(R + h)² = g₀ · R²/(R + h)²** {{neden: Merkezden uzaklığı al ve yüzey ivmesi ifadesini yerine koy}}
 
 | Yükseklik | g (m/s²) |
 |---|---|
@@ -56,7 +56,7 @@ Yüzeye yakın mgh yaklaşımı büyük yüksekliklerde geçersizdir. Genel ifad
 
 Bir cismin gezegenden **sonsuza** kaçabilmesi (orada K ≥ 0) için gereken en küçük fırlatma hızı:
 
-½ m v² − GMm/R = 0 ⇒ **v_k = √(2GM/R)**
+½ m v² − GMm/R = 0 ⇒ **v_k = √(2GM/R)** {{neden: Sonsuzda durmak için toplam mekanik enerjiyi sıfıra eşitle ¦ Kütleyi sadeleştirip hızı yalnız bırak}}
 
 - Dünya: ≈ **11,2 km/s**; Ay: ≈ 2,4 km/s.
 - Fırlatılan cismin **kütlesine bağlı değildir**.
@@ -67,7 +67,7 @@ Bir cismin gezegenden **sonsuza** kaçabilmesi (orada K ≥ 0) için gereken en 
 Kütle çekimi merkezcil kuvveti sağlar: GMm/r² = mv²/r
 
 - **Yörünge hızı: v = √(GM/r)** (yüzeye çok yakın: √(gR) ≈ 7,9 km/s)
-- **Periyot: T = 2πr/v = 2π √(r³/GM)**
+- **Periyot: T = 2πr/v = 2π √(r³/GM)** {{neden: Yörünge çevresini hıza böl ve yörünge hızı ifadesini yerine koy}}
 - Uydunun kütlesine bağlı değildir; yörünge yükseldikçe hız **azalır**, periyot **artar**.
 
 ### Enerjiler
@@ -80,7 +80,7 @@ Kütle çekimi merkezcil kuvveti sağlar: GMm/r² = mv²/r
 
 ### Örnek: 600 km yükseklikte uydu
 
-r = 6,97 × 10⁶ m ⇒ v = √(GM/r) ≈ **7,56 km/s**, T ≈ **96,6 dakika**
+r = 6,97 × 10⁶ m ⇒ v = √(GM/r) ≈ **7,56 km/s**, T ≈ **96,6 dakika** {{neden: Dünya yarıçapına uydu yüksekliğini ekle ¦ Bulunan yörünge yarıçapını hız ve periyot formüllerinde yerine koy}}
 
 ### Yer eşzamanlı (jeostasyoner) yörünge
 
@@ -93,7 +93,7 @@ ve haberleşme uyduları buradadır.
 2. **Alanlar yasası**: Güneş'ten gezegene çizilen doğru **eşit zamanlarda eşit alanlar** tarar (açısal momentumun korunumu; geçen hafta).
 3. **Periyotlar yasası**: **T² ∝ r³** (dairesel için T² = 4π² r³ / (GM)).
 
-Örnek: Mars'ın yörünge yarıçapı 1,52 AU ⇒ T = 1,52^(3/2) ≈ **1,87 yıl**.
+Örnek: Mars'ın yörünge yarıçapı 1,52 AU ⇒ T = 1,52^(3/2) ≈ **1,87 yıl**. {{neden:  ¦ Kepler'in üçüncü yasasını Dünya birimleriyle uygula}}
 
 Dünya'nın yörüngesinden (r = 1,496 × 10¹¹ m, T = 1 yıl) Güneş'in kütlesi bulunabilir: M = 4π²r³/(GT²) ≈ **2 × 10³⁰ kg**.
 

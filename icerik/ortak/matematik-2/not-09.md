@@ -11,20 +11,20 @@ Gösterimler: f_x = ∂f/∂x = ∂z/∂x = D₁f.
 
 **Hesap**: diğer değişkenler sabit sayı gibi düşünülür.
 f = x³y² − 4xy + y³ ⇒ f_x = 3x²y² − 4y, f_y = 2x³y − 4x + 3y².
-g = e^(xy) sin y ⇒ g_x = y e^(xy) sin y, g_y = e^(xy)(x sin y + cos y).
+g = e^(xy) sin y ⇒ g_x = y e^(xy) sin y, g_y = e^(xy)(x sin y + cos y). {{neden:  ¦ Diğer değişkeni sabit tutup her terimin kuvvet türevini al ¦  ¦ x için zincir, y için çarpım kuralıyla kısmi türev al}}
 
 **Geometrik anlam**: f_x(a, b), z = f(x, y) yüzeyinin y = b düzlemiyle kesişen eğrisinin (a, b)'deki eğimidir.
 
 ## 2. Yüksek mertebeden kısmi türevler
 
-f_xx, f_yy, f_xy = (f_x)_y, f_yx. Yukarıdaki f için: f_xx = 6xy², f_yy = 2x³ + 6y, f_xy = f_yx = 6x²y − 4.
+f_xx, f_yy, f_xy = (f_x)_y, f_yx. Yukarıdaki f için: f_xx = 6xy², f_yy = 2x³ + 6y, f_xy = f_yx = 6x²y − 4. {{neden:  ¦ İlk kısmi türevlerin tekrar x ve y'ye göre türevini al}}
 
 **Clairaut (Schwarz) teoremi**: f_xy ve f_yx bir noktanın komşuluğunda sürekli ise **f_xy = f_yx**.
 
 **Kısmi diferansiyel denklemler**:
-- **Laplace**: u_xx + u_yy = 0. u = ln(x² + y²) ve u = eˣ sin y bu denklemi sağlar (harmonik fonksiyonlar).
-- **Isı**: u_t = k u_xx. u = e^(−t) sin x (k = 1) sağlar.
-- **Dalga**: u_tt = c² u_xx. u = sin(x − ct) sağlar.
+- **Laplace**: u_xx + u_yy = 0. u = ln(x² + y²) ve u = eˣ sin y bu denklemi sağlar (harmonik fonksiyonlar). {{neden:  ¦ İkinci kısmi türevleri alıp toplamın sıfırlandığını doğrula}}
+- **Isı**: u_t = k u_xx. u = e^(−t) sin x (k = 1) sağlar. {{neden:  ¦ u_t ve u_xx türevlerini alıp eşitliği doğrula}}
+- **Dalga**: u_tt = c² u_xx. u = sin(x − ct) sağlar. {{neden:  ¦ Zincir kuralıyla u_tt ve u_xx alıp eşitliği doğrula}}
 
 ## 3. Tam diferansiyel ve doğrusal yaklaşım
 
@@ -44,7 +44,7 @@ Silindir V = πr²h, r = 10, h = 25, dr = dh = 0,1 cm: dV = 2πrh dr + πr² dh 
 ## 4. Zincir kuralı
 
 **Durum 1**: z = f(x, y), x = x(t), y = y(t) ⇒ **dz/dt = f_x dx/dt + f_y dy/dt**.
-z = x²y, x = cos t, y = sin t ⇒ dz/dt = 2xy(−sin t) + x² cos t = cos t(1 − 3 sin²t); t = π/4'te −√2/4.
+z = x²y, x = cos t, y = sin t ⇒ dz/dt = 2xy(−sin t) + x² cos t = cos t(1 − 3 sin²t); t = π/4'te −√2/4. {{neden:  ¦ Çok değişkenli zincir kuralıyla t'ye göre türev yaz ¦  ¦ Kısmi ve parametrik türevleri zincir kuralında yerine koyup sadeleştir ¦ Bulunan türev ifadesinde verilen t değerini yerine yaz}}
 
 **Durum 2**: z = f(x, y), x = x(s, t), y = y(s, t) ⇒ ∂z/∂s = f_x ∂x/∂s + f_y ∂y/∂s, ∂z/∂t = f_x ∂x/∂t + f_y ∂y/∂t.
 z = eˣ sin y, x = st², y = s²t ⇒ ∂z/∂s = eˣ sin y · t² + eˣ cos y · 2st; (s, t) = (1, 2): 4e⁴(sin 2 + cos 2).
@@ -53,10 +53,10 @@ z = eˣ sin y, x = st², y = s²t ⇒ ∂z/∂s = eˣ sin y · t² + eˣ cos y �
 
 ## 5. Kapalı fonksiyonların türevi
 
-F(x, y) = 0 ⇒ **dy/dx = −F_x/F_y**. x²y + y³ = 10, (1, 2): F_x = 2xy = 4, F_y = x² + 3y² = 13 ⇒ dy/dx = −4/13.
+F(x, y) = 0 ⇒ **dy/dx = −F_x/F_y**. x²y + y³ = 10, (1, 2): F_x = 2xy = 4, F_y = x² + 3y² = 13 ⇒ dy/dx = −4/13. {{neden:  ¦ Kapalı fonksiyon türev formülünü zincir kuralından yaz ¦ F_x ve F_y kısmi türevlerini verilen noktada değerlendir ¦ Elde edilen kısmi türevleri kapalı türev formülüne yerleştir}}
 
 F(x, y, z) = 0 ⇒ **∂z/∂x = −F_x/F_z**, **∂z/∂y = −F_y/F_z**.
-x³ + y³ + z³ + 6xyz = 1 ⇒ ∂z/∂x = −(3x² + 6yz)/(3z² + 6xy) = −(x² + 2yz)/(z² + 2xy).
+x³ + y³ + z³ + 6xyz = 1 ⇒ ∂z/∂x = −(3x² + 6yz)/(3z² + 6xy) = −(x² + 2yz)/(z² + 2xy). {{neden:  ¦ Üç değişkenli kapalı fonksiyon türev formüllerini yaz ¦  ¦ F_x ve F_z türevlerini oranlayıp ortak çarpanla sadeleştir}}
 
 ## Sınavda nasıl çıkar?
 

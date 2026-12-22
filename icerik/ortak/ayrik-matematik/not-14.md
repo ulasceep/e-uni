@@ -18,7 +18,7 @@ n düğümlü bir T grafı için aşağıdakiler **eşdeğerdir**:
 
 - n ≥ 2 düğümlü her ağaçta en az **2 yaprak** (derece 1) vardır.
 - k bileşenli n düğümlü ormanda **n − k** kenar vardır.
-- Ağaç iki parçalıdır ⇒ χ = 2 (n ≥ 2); düzlemseldir (f = 1).
+- Ağaç iki parçalıdır ⇒ χ = 2 (n ≥ 2); düzlemseldir (f = 1). {{neden:  ¦ İki parçalı grafların kromatik sayısı ikidir ¦ Çevre içermediği için tek dış yüzü vardır}}
 
 **Örnek**: Bir ağaçta derece 3 olan 4, derece 2 olan 3 düğüm var, diğerleri yaprak. Kaç yaprak vardır?
 L yaprak: n = 7 + L, Σ deg = 12 + 6 + L = 2(n − 1) = 2(6 + L) ⇒ 18 + L = 12 + 2L ⇒ **L = 6**.
@@ -45,9 +45,9 @@ i iç düğüm, l yaprak, n toplam düğüm:
 (Kökü hariç her düğüm bir iç düğümün çocuğudur: n = mi + 1.)
 
 **Örnekler**:
-- Tam 3-lü ağaç, 10 iç düğüm ⇒ n = 31, l = 21.
+- Tam 3-lü ağaç, 10 iç düğüm ⇒ n = 31, l = 21. {{neden:  ¦ Tam m-li ağaçta düğüm ve yaprak formüllerini uygula}}
 - Zincir mektup: her alan 4 kişiye gönderiyor ya da hiç göndermiyor; 100 kişi göndermiş ⇒ toplam 401 kişi, 301 kişi göndermemiş.
-- Tek eleme turnuvası, 64 takım: ikili ağaç, l = 64 ⇒ i = 63 maç.
+- Tek eleme turnuvası, 64 takım: ikili ağaç, l = 64 ⇒ i = 63 maç. {{neden:  ¦ Tam ikili ağaçta iç düğüm sayısını yapraktan bir eksik al}}
 
 **Yükseklik sınırları**: Yüksekliği h olan m-li ağaçta en fazla **mʰ** yaprak ⇒ l yapraklı m-li ağaç için **h ≥ ⌈log_m l⌉**.
 İkili ağaçta en fazla 2ʰ⁺¹ − 1 düğüm. (Karşılaştırmalı sıralamanın Ω(n log n) alt sınırı buradan gelir: n! yapraklı karar ağacı.)

@@ -30,8 +30,8 @@ c, f'nin tanım kümesinde ve **f′(c) = 0** ya da **f′(c) tanımsız** ise c
 
 f(x) = x³ − 3x² + 1, [−1, 4]:
 
-- f′(x) = 3x² − 6x = 3x(x − 2) = 0 ⇒ x = 0, x = 2
-- f(−1) = −3, f(0) = 1, f(2) = −3, f(4) = 17
+- f′(x) = 3x² − 6x = 3x(x − 2) = 0 ⇒ x = 0, x = 2 {{neden: Kritik noktaları bulmak için türevi al, çarpanlarına ayır ve sıfıra eşitle ¦ Her çarpanı sıfır yapan kritik x değerlerini belirle}}
+- f(−1) = −3, f(0) = 1, f(2) = −3, f(4) = 17 {{neden: Uç noktaları ve kritik noktaları f fonksiyonunda yerine koy}}
 - Mutlak maksimum **17** (x = 4), mutlak minimum **−3** (x = −1 ve x = 2)
 
 ## 2. Rolle teoremi
@@ -42,13 +42,13 @@ Geometrik anlamı: Uçları aynı yükseklikte olan pürüzsüz bir eğride en a
 
 ### Örnek
 
-f(x) = x² − 4x, [0, 4]: f(0) = 0 = f(4). f′(c) = 2c − 4 = 0 ⇒ **c = 2** ∈ (0, 4) ✓
+f(x) = x² − 4x, [0, 4]: f(0) = 0 = f(4). f′(c) = 2c − 4 = 0 ⇒ **c = 2** ∈ (0, 4) ✓ {{neden: Rolle teoremi için uç noktalarda f değerlerinin eşitliğini doğrula ¦ Türevi al ve c noktasında sıfıra eşitle ¦ Denklemden c değerini çöz ve açık aralıkta olduğunu doğrula}}
 
 ## 3. Ortalama değer teoremi (ODT)
 
 f, [a, b]'de **sürekli** ve (a, b)'de **türevlenebilir** ise, (a, b) içinde
 
-**f′(c) = [f(b) − f(a)] / (b − a)**
+**f′(c) = [f(b) − f(a)] / (b − a)** {{neden: Teğet eğiminin uç noktaların kiriş eğimine eşit olduğunu veren ODT bağıntısı}}
 
 olan en az bir c vardır.
 
@@ -56,7 +56,7 @@ Geometrik anlamı: Uç noktaları birleştiren **kirişe paralel** en az bir te�
 
 ### Örnek
 
-f(x) = x³, [0, 3]: kiriş eğimi = (27 − 0)/3 = 9. f′(c) = 3c² = 9 ⇒ c = √3 (≈ 1,73 ∈ (0, 3)) ✓
+f(x) = x³, [0, 3]: kiriş eğimi = (27 − 0)/3 = 9. f′(c) = 3c² = 9 ⇒ c = √3 (≈ 1,73 ∈ (0, 3)) ✓ {{neden: Uç nokta değerlerini ODT formülünün sağ tarafında yerine koy ¦ Kuvvet kuralıyla türevi al ve kiriş eğimine eşitle ¦ Aralık içinde kalan pozitif c kökünü seç ve doğrula}}
 
 > 💡 Rolle teoremi, ODT'nin f(a) = f(b) olduğu özel halidir (kiriş eğimi 0).
 
@@ -74,7 +74,7 @@ Bir aralıkta:
 
 ### Örnek
 
-f(x) = x³ − 12x ⇒ f′(x) = 3x² − 12 = 3(x − 2)(x + 2)
+f(x) = x³ − 12x ⇒ f′(x) = 3x² − 12 = 3(x − 2)(x + 2) {{neden:  ¦ Türevi al, ortak çarpan ve iki kare farkıyla çarpanlara ayır}}
 
 | Aralık | (−∞, −2) | (−2, 2) | (2, ∞) |
 |---|---|---|---|
@@ -91,11 +91,11 @@ c kritik nokta olsun. c'den geçerken f′'nin işareti:
 | − → + | yerel **minimum** |
 | değişmiyor | ekstremum **yok** |
 
-Yukarıdaki örnekte: x = −2'de + → − ⇒ **yerel maksimum** f(−2) = 16; x = 2'de − → + ⇒ **yerel minimum** f(2) = −16.
+Yukarıdaki örnekte: x = −2'de + → − ⇒ **yerel maksimum** f(−2) = 16; x = 2'de − → + ⇒ **yerel minimum** f(2) = −16. {{neden: Türevin işareti artıdan eksiye döndüğünden fonksiyon artanlıktan azalanlığa geçer ¦ Birinci türev testiyle yerel maksimumu saptayıp x değerini f'de yerine koy ¦ Türevin işareti eksiden artıya döndüğünden fonksiyon azalanlıktan artanlığa geçer ¦ Birinci türev testiyle yerel minimumu saptayıp x değerini f'de yerine koy}}
 
 ### Örnek: türevin tanımsız olduğu kritik nokta
 
-f(x) = x^(2/3) ⇒ f′(x) = 2/(3x^(1/3)). x = 0'da f′ tanımsız (kritik nokta). x < 0'da f′ < 0, x > 0'da f′ > 0 ⇒ x = 0'da **yerel (ve mutlak) minimum**.
+f(x) = x^(2/3) ⇒ f′(x) = 2/(3x^(1/3)). x = 0'da f′ tanımsız (kritik nokta). x < 0'da f′ < 0, x > 0'da f′ > 0 ⇒ x = 0'da **yerel (ve mutlak) minimum**. {{neden:  ¦ Kuvvet kuralıyla türevi al ve negatif üssü paydaya yaz ¦ Payda sıfır olduğundan türev tanımsızdır; tanım gereği kritik noktadır ¦ Sıfırın solunda ve sağında küpkökün işaretine göre f′ işaretini incele ¦ Türev eksiden artıya döndüğünden birinci türev testiyle minimuma karar ver}}
 
 > ⚠️ Kritik noktaları ararken yalnızca f′ = 0'ı değil, **f′'nin tanımsız olduğu** noktaları da kontrol et (sivri uçlar, köşeler).
 

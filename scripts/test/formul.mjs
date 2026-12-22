@@ -1,7 +1,8 @@
 // Formül ayrıştırıcı denetimi: belirli örnekler + bütün ders notlarında rakam ya da ilişki işareti kaybı olmaması.
 import assert from "node:assert/strict";
 import { globSync, readFileSync } from "node:fs";
-import { adimlar, ayristir, bol, kodMu, satirlar } from "../../src/lib/formul.ts";
+import { adimlar, adimliCoz, ayristir, bol, kodMu, satirlar } from "../../src/lib/formul.ts";
+import { birimler } from "../icerik/adimli.mjs";
 
 const yaz = (ds) => ds.map((d) => (d.bosluk ? " " : "") + tek(d)).join("");
 const tek = (d) => {
@@ -44,4 +45,12 @@ for (const f of globSync("icerik/**/*-[0-9][0-9].md")) {
     for (const x of p) if (x.t === "formul") { n++; assert.equal(say(yaz(ayristir(x.s))), say(x.s), `${f}: ${x.s}`); }
   }
 }
+// Adım açıklamaları: her {{neden: …}} kendi metnindeki adım sayısını tutmalı ve metnin içinde görünmemeli
+let neden = 0;
+for (const f of globSync("icerik/**/{not,hafta}-[0-9][0-9].md")) {
+  const md = readFileSync(f, "utf8"), b = birimler(f, md).filter((x) => x.metin.includes("{{neden:"));
+  assert.equal(b.length, md.split("{{neden:").length - 1, `${f}: {{neden: …}} metnin sonunda değil`);
+  for (const x of b) { assert.ok(adimliCoz(x.metin).nedenler.length, `${f}:${x.son + 1} açıklama sayısı adım sayısını tutmuyor`); neden++; }
+}
+console.log(`  ✓ Adım açıklamaları: ${neden} çözümde sayılar tutuyor`);
 console.log(`  ✓ Formül ayrıştırıcı: ${n} formülde eksik ya da değişen işaret yok`);

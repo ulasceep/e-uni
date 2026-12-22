@@ -255,7 +255,7 @@ NG sonda beslenme, ilaç verme, **mide dekompresyonu** (midedeki gaz ve sıvın�
 **Uzunluk ölçümü (NEX ve NEMU):** Klasik **NEX yöntemi**, burun ucu (**N**ose) – kulak memesi (**E**ar) – **ksifoid çıkıntı** (**X**iphoid, göğüs kemiğinin alt ucu) mesafesidir (erişkinde genellikle 45-55 cm). Güncel kaynaklar, sondanın kardiada kalmayıp mide gövdesine tam inmesi için NEX'e ksifoid–göbek arasının yarısını ekleyen **NEMU (Nose–Ear–Mid-Umbilicus) yöntemini** önerir.
 
 **Çözümlü örnek:** Burun ucu–kulak memesi **14 cm**, kulak memesi–ksifoid **38 cm**, ksifoid–göbek **12 cm** ölçülen hastada:
-- NEX = 14 + 38 = **52 cm**.
+- NEX = 14 + 38 = **52 cm**. {{neden: Burun-kulak memesi ile kulak memesi-ksifoid uzunluklarını topla}}
 - Ksifoid–göbek yarısı = 12 / 2 = **6 cm** → NEMU = 52 + 6 = **58 cm**.
 
 **Pozisyon ve doğrulama:** Hasta **Yüksek Fowler (60°-90°)** (başın dikleştirildiği oturur pozisyon) pozisyonuna alınır. Altın standart doğrulama **radyografidir (X-ray)**. Yatak başı yardımcı yöntem mide içeriği aspirasyonuyla **pH ölçümüdür** (açlık mide pH'sı genellikle **≤ 5,0-5,5**; solunum salgısı pH ≥ 6).

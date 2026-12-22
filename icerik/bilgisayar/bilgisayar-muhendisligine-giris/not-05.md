@@ -19,8 +19,8 @@ görüntü ve sesin bilgisayarda nasıl temsil edildiğini ve bu temsillerin sı
 n bit 2'ye tümleyen aralığı: **−2ⁿ⁻¹ … 2ⁿ⁻¹ − 1** (16 bit: −32.768 … 32.767).
 
 - **Negatifini alma**: bitleri ters çevir, 1 ekle.
-- **Okuma**: en soldaki bitin ağırlığı −2ⁿ⁻¹'dir: 11010011 = −128 + 64 + 16 + 2 + 1 = −45.
-- **Çıkarma = toplama**: 25 − 40 = 00011001 + 11011000 = 11110001 = −15. Donanımda ayrı bir çıkarıcıya gerek kalmaz.
+- **Okuma**: en soldaki bitin ağırlığı −2ⁿ⁻¹'dir: 11010011 = −128 + 64 + 16 + 2 + 1 = −45. {{neden: İkiye tümleyen gösterimde işaret bitini negatif ağırlıkla, diğerlerini pozitif ağırlıkla topla}}
+- **Çıkarma = toplama**: 25 − 40 = 00011001 + 11011000 = 11110001 = −15. Donanımda ayrı bir çıkarıcıya gerek kalmaz. {{neden: Çıkan sayının ikiye tümleyenini alıp eksilenle ikili topla}}
 - **İşaret genişletme**: 8 bitlik −3 (11111101) 16 bite işaret biti kopyalanarak genişler: 11111111 11111101 = 0xFFFD.
 
 > ⚠️ **Taşma (overflow)**: iki pozitifin toplamı negatif ya da iki negatifin toplamı pozitif çıkarsa sonuç yanlıştır.
@@ -36,7 +36,7 @@ Değer = (−1)ˢ × 1,kesir × 2^(üs − 127)
 **Örnek**: −5,75 = −101,11₂ = −1,0111 × 2² ⇒ s = 1, üs = 2 + 127 = 129 = 10000001, kesir = 0111000…
 ⇒ 1 10000001 01110000000000000000000 = **0xC0B80000**.
 
-**Ters yönde**: 0x41200000 = 0 10000010 0100… ⇒ 1,01₂ × 2³ = 1010₂ = **10,0**.
+**Ters yönde**: 0x41200000 = 0 10000010 0100… ⇒ 1,01₂ × 2³ = 1010₂ = **10,0**. {{neden: Onaltılı kodu ikiliye açıp işaret, üs ve kesir alanlarına ayır ¦ Üsten yanlılık değerini çıkar, örtük biri ekleyip onlu değere çevir}}
 
 - Özel değerler: üs tamamen 0 ⇒ sıfır/alt normal sayılar; üs tamamen 1 ⇒ ±∞ (kesir 0) veya NaN.
 - Duyarlık: 24 bitlik anlamlı kısım ⇒ yaklaşık 7 onlu basamak. 16.777.217 (2²⁴ + 1) tek duyarlıkta tam saklanamaz.
@@ -63,10 +63,10 @@ Değer = (−1)ˢ × 1,kesir × 2^(üs − 127)
 
 **Bit eşlem (bitmap) görüntü**: boyut = genişlik × yükseklik × renk derinliği.
 - 800 × 600, 8 bit gri ⇒ 480.000 B. 24 bit renkli ⇒ 1.440.000 B.
-- **Palet**: 256 renkli palet ⇒ piksel başına 8 bit + palet tablosu 256 × 3 = 768 B.
+- **Palet**: 256 renkli palet ⇒ piksel başına 8 bit + palet tablosu 256 × 3 = 768 B. {{neden:  ¦ Renk indisi bit genişliğini ve RGB palet tablosu boyutunu belirle}}
 
 **Ses**: boyut = örnekleme frekansı × bit derinliği × kanal sayısı × süre.
-- CD kalitesi: 44,1 kHz, 16 bit, stereo ⇒ 44.100 · 16 · 2 = **1.411,2 kbit/s**; 3 dakika ⇒ 31,75 MB.
+- CD kalitesi: 44,1 kHz, 16 bit, stereo ⇒ 44.100 · 16 · 2 = **1.411,2 kbit/s**; 3 dakika ⇒ 31,75 MB. {{neden:  ¦ Örnekleme hızı, bit derinliği ve kanal sayısını çarparak bit hızını elde et ¦ Bit hızını saniye cinsinden süreyle çarpıp megabayta çevir}}
 - **Nyquist**: f Hz'e kadar sesi kaydetmek için en az 2f örnekleme gerekir (insan kulağı ~20 kHz ⇒ 44,1 kHz).
 
 ## 5. Hata denetimi (giriş)

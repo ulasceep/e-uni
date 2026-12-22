@@ -233,8 +233,8 @@ Zayıflığın nedenleri dört grupta toplanır:
 4. **Diğer:** Bazı ilaçların yan etkileri (bulantı, tat değişikliği), sigara ve alkol, genetik yapı.
 
 **Çözümlü örnek 5:** 45 kg, 165 cm boyunda bir öğrenci.
-1. 1,65 × 1,65 = 2,7225.
-2. 45 / 2,7225 = 16,53 kg/m².
+1. 1,65 × 1,65 = 2,7225. {{neden: BKİ paydası için metre cinsinden boyun karesini al}}
+2. 45 / 2,7225 = 16,53 kg/m². {{neden: Vücut ağırlığını boyun karesine bölerek BKİ değerini bul}}
 3. 16,0–16,99 aralığında: **orta derecede zayıf**.
 
 ### Zayıflıkta beslenme tedavisi

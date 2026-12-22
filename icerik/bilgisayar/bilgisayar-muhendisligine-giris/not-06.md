@@ -45,9 +45,9 @@ Değişkenler yalnızca 0 (yanlış) veya 1 (doğru) değerini alır.
 | **De Morgan** | (AB)' = A' + B' | (A + B)' = A'B' |
 | Çift tümleyen | (A')' = A | |
 
-Ek kullanışlı özdeşlikler: A + A'B = A + B; AB + AB' = A; **konsensüs** AB + A'C + BC = AB + A'C.
+Ek kullanışlı özdeşlikler: A + A'B = A + B; AB + AB' = A; **konsensüs** AB + A'C + BC = AB + A'C. {{neden: Dağılma ve tümleyen özellikleriyle A' çarpanını sadeleştir ¦ Ortak A çarpanına alıp B ile tümleyeninin toplamını sadeleştir ¦ BC terimini A ve tümleyeniyle genişletip mevcut terimlerin içinde yut}}
 
-**Örnek sadeleştirme**: F = AB + AB' + A'B = A(B + B') + A'B = A + A'B = **A + B**.
+**Örnek sadeleştirme**: F = AB + AB' + A'B = A(B + B') + A'B = A + A'B = **A + B**. {{neden: Ortak çarpan, tümleyen toplamı ve dağılma özelliğini sırayla uygula}}
 
 ## 4. Doğruluk tablosu ↔ ifade
 
@@ -56,7 +56,7 @@ n girişli devrenin doğruluk tablosunda **2ⁿ satır** vardır. n değişkenle
 **Tablodan ifade (çarpımlar toplamı)**: F = 1 olan her satır için bir çarpım (minterim) yazılır, hepsi toplanır.
 Örnek: F(A,B,C) yalnızca 011, 101, 110, 111 satırlarında 1 ⇒ F = A'BC + AB'C + ABC' + ABC = **AB + AC + BC** (çoğunluk fonksiyonu).
 
-**Devre analizi**: girişten çıkışa doğru her kapının çıkışı yazılır. Örneğin F = (A + B)'C ⇒ yalnızca A = 0, B = 0, C = 1 için F = 1.
+**Devre analizi**: girişten çıkışa doğru her kapının çıkışı yazılır. Örneğin F = (A + B)'C ⇒ yalnızca A = 0, B = 0, C = 1 için F = 1. {{neden:  ¦ Çarpımın bir olması için C'yi bir, parantez içini sıfır seç}}
 
 ## 5. Toplayıcılar
 

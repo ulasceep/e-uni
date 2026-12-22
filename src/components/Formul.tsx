@@ -1,5 +1,5 @@
 import { createElement, Fragment, type ReactNode } from "react";
-import { adimlar, ayristir, bol, kodMu, satirlar, tahtaSatiri, type Adim, type Dugum, type Parca } from "@/lib/formul";
+import { adimliCoz, ayristir, bol, isaretle, KOD_BAS, kodMu, nedenAyir, satirlar, tahtaSatiri, type Adim, type Dugum, type Parca } from "@/lib/formul";
 
 /** Formül düğümlerini tarayıcının kendi matematik dizgisiyle (MathML) çizer; kütüphane ve ham HTML yok. */
 const m = (ad: string, ozellik: Record<string, string> | null, ...ic: ReactNode[]) => createElement(ad, ozellik, ...ic);
@@ -89,17 +89,6 @@ export function Formul({ s }: { s: string }) {
 
 /* ---------- Metin içi biçimler ---------- */
 
-const KOD_BAS = 0xe010;
-/** `kod`, **kalın** ve *italik* işaretlerini tek karakterlik yer tutuculara çevirir */
-function isaretle(metin: string): { s: string; kodlar: string[] } {
-  const kodlar: string[] = [];
-  const s = metin
-    .replace(/`([^`]+)`/g, (_, k: string) => String.fromCharCode(KOD_BAS + kodlar.push(k) - 1))
-    .replace(/\*\*([^*]+)\*\*/g, "\ue000$1\ue001")
-    .replace(/(?<![\p{L}\d)\]])\*([^*\s][^*]*)\*(?![\p{L}\d(])/gu, "\ue002$1\ue003");
-  return { s, kodlar };
-}
-
 function parcalariCiz(parcalar: Parca[], kodlar: string[]): ReactNode[] {
   const cik: ReactNode[] = [];
   let kalin = false, egikYazi = false, n = 0;
@@ -122,7 +111,7 @@ function parcalariCiz(parcalar: Parca[], kodlar: string[]): ReactNode[] {
 
 /** Tek satırlık metin: kalın, italik, kod ve formüller */
 export default function Zengin({ metin }: { metin: string }) {
-  const { s, kodlar } = isaretle(metin);
+  const { s, kodlar } = isaretle(nedenAyir(metin).govde);
   return <>{parcalariCiz(kodMu(s) ? [{ t: "yazi", s }] : bol(s), kodlar)}</>;
 }
 
@@ -154,10 +143,11 @@ function Tahta({ baslik, satirlar: ss }: { baslik?: ReactNode; satirlar: Satir[]
 
 const nokta = (s: string) => s.replace(/[.;]\s*(\ue001?)$/, "$1");
 
-function adimSatiri(a: Adim, ilkSoru: boolean, kodlar: string[]): Satir {
+function adimSatiri(a: Adim, ilkSoru: boolean, kodlar: string[], neden?: string): Satir {
   // Kalın bırakılmış formül o çözümün sonucudur
   const sonuc = a.tur === "islem" && /^\ue000[^\ue001]*[=≈][^\ue001]*\ue001/.test(a.s);
   return {
+    aciklama: neden && <Zengin metin={neden} />,
     tur: ilkSoru ? "soru" : a.tur === "islem" ? (sonuc ? "sonuc" : "adim") : a.tur,
     govde: a.tur === "islem" ? satirlar(nokta(a.s)).map((p) => parcalariCiz(p, kodlar)) : [parcalariCiz(bol(a.s), kodlar)],
   };
@@ -165,10 +155,11 @@ function adimSatiri(a: Adim, ilkSoru: boolean, kodlar: string[]): Satir {
 
 /** Paragraf: işlem zinciri varsa beyaz tahtada adım adım, yoksa normal yazı */
 export function AdimliMetin({ metin }: { metin: string }) {
-  const { s, kodlar } = isaretle(metin);
-  return <>{adimlar(s).map((b, i) => b.t === "paragraf"
+  const { bloklar, kodlar, nedenler } = adimliCoz(metin);
+  let n = 0;
+  return <>{bloklar.map((b, i) => b.t === "paragraf"
     ? <p key={i} className={i ? "mt-2" : undefined}>{parcalariCiz(kodMu(b.s) ? [{ t: "yazi", s: b.s }] : bol(b.s), kodlar)}</p>
-    : <Tahta key={i} baslik={b.baslik && parcalariCiz([{ t: "yazi", s: b.baslik }], kodlar)} satirlar={b.adimlar.map((a, k) => adimSatiri(a, k === 0 && b.adimlar.length > 1 && !!b.baslik?.startsWith("Örnek"), kodlar))} />)}</>;
+    : <Tahta key={i} baslik={b.baslik && parcalariCiz([{ t: "yazi", s: b.baslik }], kodlar)} satirlar={b.adimlar.map((a, k) => adimSatiri(a, k === 0 && b.adimlar.length > 1 && !!b.baslik?.startsWith("Örnek"), kodlar, a.tur === "islem" ? nedenler[n++] : undefined))} />)}</>;
 }
 
 /** Elle yazılan tahta: her satır "açıklama :: formül"; "Soru ::" ve "Sonuç ::" özel satırlardır */

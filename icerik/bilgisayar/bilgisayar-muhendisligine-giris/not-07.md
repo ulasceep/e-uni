@@ -42,7 +42,7 @@ yığın ve saklayıcıları vardır ⇒ oluşturma ve geçiş daha ucuzdur.
 **Bağlam değiştirme (context switch)**: işlemci bir süreçten diğerine geçerken PCB kaydedilir/yüklenir; bu süre boşa harcanır.
 Zaman dilimi q = 10 ms, geçiş 1 ms ise ek yük = 1/11 ≈ **%9,1**.
 
-`fork()` çağrısı sürecin kopyasını oluşturur: art arda 3 `fork()` ⇒ 2³ = **8 süreç** (7 yeni).
+`fork()` çağrısı sürecin kopyasını oluşturur: art arda 3 `fork()` ⇒ 2³ = **8 süreç** (7 yeni). {{neden:  ¦ Her çağrı mevcut süreç sayısını ikiye katlar}}
 
 ## 4. Süreç zamanlama (CPU scheduling)
 
@@ -62,7 +62,7 @@ Dönüş süresi = bitiş − varış; **bekleme = dönüş − işlem süresi**
 **Örnek 1** (hepsi t = 0'da): P1 = 24, P2 = 3, P3 = 3.
 - FCFS (P1, P2, P3): beklemeler 0, 24, 27 ⇒ ortalama **17**.
 - SJF (P2, P3, P1): 0, 3, 6 ⇒ ortalama **3**.
-- RR (q = 4): P1 0–4, P2 4–7, P3 7–10, P1 10–30 ⇒ beklemeler P1 6, P2 4, P3 7 ⇒ ortalama **5,67**.
+- RR (q = 4): P1 0–4, P2 4–7, P3 7–10, P1 10–30 ⇒ beklemeler P1 6, P2 4, P3 7 ⇒ ortalama **5,67**. {{neden: Her sürece zaman dilimi kadar sırayla işlemci ver ¦ Her sürecin toplam bekleme süresini zaman çizelgesinden topla ¦ Üç sürecin bekleme sürelerinin aritmetik ortalamasını al}}
 
 **Örnek 2** (varış, süre): P1 (0, 8), P2 (1, 4), P3 (2, 9), P4 (3, 5).
 - FCFS: 0–8 P1, 8–12 P2, 12–21 P3, 21–26 P4 ⇒ beklemeler 0, 7, 10, 18 ⇒ **8,75**.
@@ -73,11 +73,11 @@ Dönüş süresi = bitiş − varış; **bekleme = dönüş − işlem süresi**
 
 - **Sanal bellek**: her süreç kendi büyük adres uzayını görür; kullanılmayan kısımlar diskte tutulur.
 - **Sayfalama (paging)**: mantıksal bellek eşit boyutlu **sayfalara**, fiziksel bellek **çerçevelere** bölünür; **sayfa tablosu** eşleme yapar.
-  Mantıksal adres = (sayfa no, uzaklık). Sayfa 1 KiB, adres 2500 ⇒ sayfa 2, uzaklık 452; sayfa 2 → çerçeve 5 ⇒ fiziksel 5 · 1024 + 452 = **5572**.
+  Mantıksal adres = (sayfa no, uzaklık). Sayfa 1 KiB, adres 2500 ⇒ sayfa 2, uzaklık 452; sayfa 2 → çerçeve 5 ⇒ fiziksel 5 · 1024 + 452 = **5572**. {{neden:  ¦ Adresi sayfa boyutuna bölerek bölümle sayfayı, kalanla uzaklığı belirle ¦ Çerçeve numarasını sayfa boyutuyla çarpıp uzaklığı ekle}}
 - 32 bit adres, 4 KiB sayfa ⇒ 2²⁰ sayfa; girdi 4 B ⇒ sayfa tablosu **4 MiB**.
 - **Sayfa hatası**: istenen sayfa bellekte değilse diskten getirilir (yavaş). Çok sık olursa **thrashing**.
 - **Çoklu programlama** ile işlemci kullanımı: her süreç zamanın p kesrinde G/Ç bekliyorsa n süreçle kullanım ≈ **1 − pⁿ**
-  (p = 0,8, n = 4 ⇒ %59).
+  (p = 0,8, n = 4 ⇒ %59). {{neden: Tüm süreçlerin bekleme olasılığını birden çıkararak CPU kullanım oranını elde et}}
 
 ## 6. Dosya yönetimi
 

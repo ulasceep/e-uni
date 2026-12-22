@@ -61,7 +61,7 @@ TBT'nin beş temel amacı vardır:
 Bu gerçekçi ilk hedef kan şekerinde ve tansiyonda anlamlı düzelme sağlar.
 
 **Çözümlü örnek (BKİ ve karbonhidrat hedefi):** **Beden kütle indeksi (BKİ) = ağırlık (kg) / boy² (m²)** formülüyle hesaplanır. Sınıflar: 25–29,9 fazla kilo, 30–34,9 sınıf I obezite, 35–39,9 sınıf II obezite, ≥ 40 sınıf III obezite. 90 kg ağırlığında ve 170 cm boyunda bir hasta için:
-- BKİ = 90 / (1,70 × 1,70) = 90 / 2,89 ≈ **31,1 kg/m²** (sınıf I obezite)
+- BKİ = 90 / (1,70 × 1,70) = 90 / 2,89 ≈ **31,1 kg/m²** (sınıf I obezite) {{neden: Vücut ağırlığını boyun karesine bölüp BKİ sınıfını belirle}}
 - Planlanan diyet 1600 kkal, enerjinin %50'si karbonhidrattan: KH enerjisi = 1600 × 0,50 = **800 kkal**
 - **1 g karbonhidrat = 4 kkal** olduğundan 800 / 4 = **200 g KH**. Bu da 200 / 15 ≈ **13,3 KH değişimi** eder (değişim kavramı için bkz. Bölüm 3).
 
@@ -112,12 +112,12 @@ Karbonhidrat sayımı üç düzeyde uygulanır:
    - **İnsülin Duyarlılık Faktörü (İDF / Düzeltme Faktörü):** 1 ünite insülinin kan glukozunu düşürdüğü mg/dL miktarı (örneğin 50 mg/dL).
 
 **Çözümlü Örnek 1 (Öğün KH ve değişim):** Öğlede 1 kepçe mercimek çorbası (15 g), 6 yemek kaşığı bulgur pilavı (2 × 15 = 30 g), ızgara tavuk (0 g), 1 kase yoğurt (10 g) ve 1 porsiyon salata (5 g) yiyen hastada:
-- Toplam KH = 15 + 30 + 0 + 10 + 5 = **60 g KH**
+- Toplam KH = 15 + 30 + 0 + 10 + 5 = **60 g KH** {{neden: Öğündeki tüm besinlerin karbonhidrat miktarlarını topla}}
 - KH değişimi = 60 / 15 = **4 karbonhidrat değişimi**
 
 **Çözümlü Örnek 2 (İleri düzey bolus):** Bu 60 g karbonhidratlı öğünü yiyecek Tip 1 diyabetlide İKO **1:15**, İDF **50 mg/dL**, hedef glukoz **120 mg/dL** ve yemek öncesi glukoz **220 mg/dL** ise:
 1. Öğün insülini = 60 / 15 = **4 ünite**
-2. Düzeltme insülini = (220 − 120) / 50 = 100 / 50 = **2 ünite**
+2. Düzeltme insülini = (220 − 120) / 50 = 100 / 50 = **2 ünite** {{neden: Mevcut ve hedef kan şekeri farkını insülin duyarlılık faktörüne böl}}
 3. Toplam hızlı etkili insülin = 4 + 2 = **6 ünite**
 İKO ve İDF'yi belirlemek hekimin görevidir; hemşire doğru uygulamayı öğretir ve denetler.
 

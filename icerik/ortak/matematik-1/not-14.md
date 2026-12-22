@@ -17,15 +17,15 @@ Notun sonunda ise 8–13. haftaları (final konuları) tek sayfada özetleyen bi
 
 ### Örnek
 
-y = x ile y = x² arasındaki alan: kesişim x² = x ⇒ x = 0, 1. (0, 1)'de x ≥ x² (ör. x = 1/2: 1/2 > 1/4)
+y = x ile y = x² arasındaki alan: kesişim x² = x ⇒ x = 0, 1. (0, 1)'de x ≥ x² (ör. x = 1/2: 1/2 > 1/4) {{neden: İntegral sınırlarını belirlemek için iki eğriyi birbirine eşitle ¦ x parantezine alıp çarpanlara ayırarak kökleri çıkar ¦ Aralıktan test noktası seçip hangi eğrinin üstte kaldığını belirle}}
 
-A = ∫₀¹ (x − x²) dx = 1/2 − 1/3 = **1/6**
+A = ∫₀¹ (x − x²) dx = 1/2 − 1/3 = **1/6** {{neden: Üstteki eğriden alttakini çıkarıp kuvvet kuralıyla belirli integrali al}}
 
 ### Eğriler aralıkta yer değiştiriyorsa
 
 Alan **her zaman pozitiftir**: A = ∫ₐᵇ |f(x) − g(x)| dx. Kesişim noktalarında aralığı bölüp her parçada üst − alt al.
 
-Örnek: y = sin x ile x ekseni arasında [0, 2π]: ∫₀^π sin x dx + ∫_π^{2π} (−sin x) dx = 2 + 2 = **4** (doğrudan ∫₀^{2π} sin x dx = 0 alan değildir).
+Örnek: y = sin x ile x ekseni arasında [0, 2π]: ∫₀^π sin x dx + ∫_π^{2π} (−sin x) dx = 2 + 2 = **4** (doğrudan ∫₀^{2π} sin x dx = 0 alan değildir). {{neden: x eksenini kestiği yerde integrali böl, alttaki parçayı eksiyle çarp}}
 
 ### y'ye göre integral
 
@@ -39,26 +39,26 @@ Eğriler x = h(y) biçiminde daha kolay yazılıyorsa: **A = ∫_c^d [sağdaki �
 
 y = f(x) eğrisi ve x ekseni arasındaki bölge x ekseni etrafında döndürülürse:
 
-**V = π ∫ₐᵇ [f(x)]² dx**
+**V = π ∫ₐᵇ [f(x)]² dx** {{neden: Yarıçapı f(x) olan ince dairesel disklerin hacimlerini topla}}
 
 ### Pul (halka) yöntemi
 
 İki eğri arasındaki bölge döndürülürse (R dış, r iç yarıçap):
 
-**V = π ∫ₐᵇ (R² − r²) dx**
+**V = π ∫ₐᵇ (R² − r²) dx** {{neden: Dış yarıçaplı diskten iç boşluğun disk alanını çıkarıp integral al}}
 
 ### Kabuk yöntemi (y ekseni etrafında)
 
 Bölge **y ekseni** etrafında döndürülürse (silindirik kabuklar):
 
-**V = 2π ∫ₐᵇ x · f(x) dx**
+**V = 2π ∫ₐᵇ x · f(x) dx** {{neden: Yarıçapı x, yüksekliği f(x) olan ince silindirik kabukların hacimlerini topla}}
 
 ### Örnekler
 
 - y = √x, [0, 4], x ekseni etrafında (disk): V = π ∫₀⁴ x dx = **8π**
-- y = x² ve y = x arasındaki bölge, x ekseni etrafında (pul): V = π ∫₀¹ (x² − x⁴) dx = π(1/3 − 1/5) = **2π/15**
+- y = x² ve y = x arasındaki bölge, x ekseni etrafında (pul): V = π ∫₀¹ (x² − x⁴) dx = π(1/3 − 1/5) = **2π/15** {{neden: Üstteki eğriyi dış, alttakini iç yarıçap alıp pul yöntemini uygula}}
 - y = x², [0, 1], x ekseni ile arasındaki bölge, y ekseni etrafında (kabuk): V = 2π ∫₀¹ x · x² dx = **π/2**
-- Küre (r yarıçap): y = √(r² − x²), [−r, r], disk ⇒ V = π ∫₋ᵣʳ (r² − x²) dx = **(4/3)πr³** ✓
+- Küre (r yarıçap): y = √(r² − x²), [−r, r], disk ⇒ V = π ∫₋ᵣʳ (r² − x²) dx = **(4/3)πr³** ✓ {{neden: Üst yarım çemberi x ekseni etrafında döndürerek küreyi modelle ¦ Disk yönteminde y ifadesinin karesini alıp terim terim integral al}}
 
 > 💡 Dönme ekseni **dikdörtgen şeride dik** ise disk/pul, **paralel** ise kabuk yöntemi daha kolaydır.
 
@@ -66,11 +66,11 @@ Bölge **y ekseni** etrafında döndürülürse (silindirik kabuklar):
 
 y = f(x) eğrisinin [a, b]'deki uzunluğu:
 
-**L = ∫ₐᵇ √(1 + [f′(x)]²) dx**
+**L = ∫ₐᵇ √(1 + [f′(x)]²) dx** {{neden: Sonsuz küçük yay parçalarını Pisagor bağıntısıyla yazıp aralıkta topla}}
 
 ### Örnek
 
-y = (2/3)x^(3/2), [0, 3]: f′(x) = √x ⇒ L = ∫₀³ √(1 + x) dx = [(2/3)(1 + x)^(3/2)]₀³ = (2/3)(8 − 1) = **14/3**
+y = (2/3)x^(3/2), [0, 3]: f′(x) = √x ⇒ L = ∫₀³ √(1 + x) dx = [(2/3)(1 + x)^(3/2)]₀³ = (2/3)(8 − 1) = **14/3** {{neden: Yay uzunluğu formülünde kullanmak için kuvvet kuralıyla türev al ¦ Türevin karesini formüle yerleştir, kuvvet kuralıyla integral alıp sınırları koy}}
 
 > ⚠️ Yay uzunluğu integrallerinin çoğu kapalı biçimde hesaplanamaz; sınavlarda kök içinin tam kare olduğu (ya da 1 + x gibi basit) örnekler sorulur.
 

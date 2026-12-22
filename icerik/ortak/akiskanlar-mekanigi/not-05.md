@@ -47,13 +47,13 @@ Yarıçapı R = 2 m, genişliği b = 3 m olan çeyrek daire biçimli bir kapak s
 kapağın üst (iç bükey) tarafındadır.
 - Düşey izdüşüm: 2 m × 3 m dikdörtgen, ağırlık merkezi 1 m derinde. F_H = 9810·1·6 = **58,9 kN**.
 - Kapağın üstündeki su hacmi (çeyrek daire × genişlik): (π·2²/4)·3 = 3π m³. F_V = 9810·3π ≈ **92,5 kN** (aşağı).
-- F_R = √(58,86² + 92,46²) ≈ **109,6 kN**; tan α = 92,46/58,86 ⇒ α ≈ **57,5°**. Kuvvet daire merkezinden geçer.
+- F_R = √(58,86² + 92,46²) ≈ **109,6 kN**; tan α = 92,46/58,86 ⇒ α ≈ **57,5°**. Kuvvet daire merkezinden geçer. {{neden: Yatay ve düşey bileşenlerin kareleri toplamının karekökünü al ¦ Düşey bileşeni yatay bileşene bölerek eğimi bul ¦ Arktanjant alarak bileşke kuvvetin açısını bul}}
 
 ### Örnek 2: Suyu bir tarafta tutan silindir
 
 Çapı 2 m, boyu 1 m olan bir silindir, bir tarafında silindirin tepesine kadar su olacak biçimde yatay duruyor.
 Islanan yüzey yarım silindirdir.
-- F_H: düşey izdüşüm 2 m × 1 m, ağırlık merkezi 1 m derinde ⇒ F_H = 9810·1·2 = **19,6 kN**.
+- F_H: düşey izdüşüm 2 m × 1 m, ağırlık merkezi 1 m derinde ⇒ F_H = 9810·1·2 = **19,6 kN**. {{neden:  ¦ İzdüşüm alanını ağırlık merkezi basıncıyla çarp}}
 - F_V: alt çeyrekte su yüzeyin üstünde, üst çeyrekte yüzeyin altında. Net etki yarım dairelik hacmin ağırlığı kadar yukarı yönlü kuvvettir:
   F_V = 9810·(π·1²/2)·1 ≈ **15,4 kN** (yukarı).
 
@@ -65,7 +65,7 @@ Herhangi bir şekil için aynı sonuç, eğri yüzey bileşenleri ya da cismin y
 
 **Arşimet ilkesi:** Akışkana batırılmış bir cisme etkiyen kaldırma kuvveti, cismin yerini değiştirdiği akışkanın ağırlığına eşittir:
 
-**F_B = ρ_akışkan·g·V_batık**
+**F_B = ρ_akışkan·g·V_batık** {{neden: Kaldırma kuvvetini taşırılan akışkanın ağırlığı olarak yaz}}
 
 Kuvvet, batık hacmin ağırlık merkezinden geçer; bu noktaya **kaldırma merkezi (B)** denir.
 
@@ -75,7 +75,7 @@ Kuvvet, batık hacmin ağırlık merkezinden geçer; bu noktaya **kaldırma merk
 ### 2.1 Yüzen, askıda kalan ve batan cisimler
 
 Ortalama yoğunluğu ρ_c olan ve yalnızca kendi ağırlığı ile kaldırma kuvvetinin etkidiği bir cisim için:
-- ρ_c < ρ_akışkan: cisim **yüzer**; denge durumunda ağırlık = kaldırma kuvveti ⇒ **V_batık / V_toplam = ρ_c / ρ_akışkan**.
+- ρ_c < ρ_akışkan: cisim **yüzer**; denge durumunda ağırlık = kaldırma kuvveti ⇒ **V_batık / V_toplam = ρ_c / ρ_akışkan**. {{neden:  ¦ Ağırlık ve kaldırma kuvveti eşitliğinden hacim oranını çek}}
 - ρ_c = ρ_akışkan: cisim **askıda** kalır (nötr yüzerlik, denizaltının hedeflediği durum).
 - ρ_c > ρ_akışkan: cisim **batar**.
 
@@ -136,8 +136,8 @@ Düzeltici moment küçük θ için yaklaşık **M_düz = W·GM·sin θ**'dır.
 
 Boyu 10 m, genişliği 4 m olan dikdörtgen kesitli bir mavna 1 m su çekiyor (draft); ağırlık merkezi omurgadan 1,5 m yüksekte.
 - Kaldırma merkezi batık hacmin ortasında: KB = 0,5 m.
-- BM = (L B³/12)/(L B T) = B²/(12T) = 16/12 ≈ **1,333 m**.
-- KM = KB + BM ≈ 1,833 m; GM = KM − KG = 1,833 − 1,5 ≈ **0,333 m > 0** ⇒ mavna kararlıdır.
+- BM = (L B³/12)/(L B T) = B²/(12T) = 16/12 ≈ **1,333 m**. {{neden: Su hattı atalet momentini batık hacme bölüp sadeleştir}}
+- KM = KB + BM ≈ 1,833 m; GM = KM − KG = 1,833 − 1,5 ≈ **0,333 m > 0** ⇒ mavna kararlıdır. {{neden: Kaldırma merkezi yüksekliğine metasantr yarıçapını ekle ¦ Metasantrın tabandan yüksekliği KM'den ağırlık merkezi yüksekliği KG'yi çıkar ¦ GM pozitif olduğu için kararlılık koşulu sağlanır}}
 - Mavnanın kütlesi = yerini değiştirdiği su kütlesi = 10·4·1·1000 = **40 000 kg**.
 
 Bu örnek, geniş ve sığ gövdelerin neden kararlı olduğunu gösterir: BM ∝ B², genişlik artınca metasantr hızla yükselir.
@@ -154,8 +154,8 @@ geminin yattığı açı θ ölçülür. Moment dengesi w·x = W·GM·tan θ ⇒
 
 Boyu L, çapı D olan dolu ve homojen bir silindirin bağıl yoğunluğu s olsun. Ekseni düşey olarak yüzerken draft T = sL'dir.
 - KB = T/2 (batık silindirin ortası), KG = L/2 (silindirin ortası).
-- Su hattı dairedir: I = πD⁴/64; V_batık = πD²T/4 ⇒ BM = D²/(16T).
-- **GM = T/2 + D²/(16T) − L/2.**
+- Su hattı dairedir: I = πD⁴/64; V_batık = πD²T/4 ⇒ BM = D²/(16T). {{neden:  ¦ Daire kesit alanını su çekimi T ile çarp ¦ Atalet momentini batık hacme bölüp sadeleştir}}
+- **GM = T/2 + D²/(16T) − L/2.** {{neden: KB ve BM toplamından ağırlık merkezi yüksekliği KG'yi çıkar}}
 
 L = 1 m, D = 0,6 m, s = 0,6 için T = 0,6 m ve GM = 0,3 + 0,0375 − 0,5 ≈ **−0,16 m**: silindir dik duramaz, yan yatar.
 GM = 0 koşulundan kararlılık için gereken en küçük çap D² = 8T(L − T) ⇒ D ≈ **1,39 m** bulunur. Bu sonuç, kütüklerin ve
@@ -169,7 +169,7 @@ Kenarı 0,2 m, yoğunluğu 900 kg/m³ olan küp bir blok, su üzerinde duran kal
 Bloğun su içindeki yüksekliği x, yağ içindeki yüksekliği 0,2 − x olsun. Kaldırma kuvveti her sıvının yerini değiştirdiği hacimden
 ayrı hesaplanır:
 
-900·0,2 = 1000·x + 800·(0,2 − x) ⇒ 180 = 160 + 200x ⇒ **x = 0,1 m**.
+900·0,2 = 1000·x + 800·(0,2 − x) ⇒ 180 = 160 + 200x ⇒ **x = 0,1 m**. {{neden: Blok ağırlığını iki sıvının kaldırma kuvvetleri toplamına eşitle ¦ Parantezi açıp benzer terimleri topla ¦ Bilinmeyen batma derinliği x'i yalnız bırak}}
 
 Blok yarısı suda, yarısı yağda olacak biçimde tamamen sıvıların içindedir. Yalnızca su olsaydı batma derinliği 0,18 m olurdu.
 
@@ -205,7 +205,7 @@ Hacmi 0,5 m³, yoğunluğu 2400 kg/m³ olan beton blok vinçle suyun içinde yav
 
 Tabanı 4 m × 2 m olan dikdörtgen prizma biçimli bir dubanın kütlesi 2000 kg'dır. Tatlı suda yüzerken batma derinliği (su çekimi) d, ağırlığın kaldırma kuvvetine eşitliğinden bulunur:
 
-m g = ρ g (4·2·d) ⇒ d = 2000/(1000·8) = **0,25 m**
+m g = ρ g (4·2·d) ⇒ d = 2000/(1000·8) = **0,25 m** {{neden: Dubanın ağırlığını batık hacmin kaldırma kuvvetine eşitle ¦ g'leri sadeleştirip su çekimi d'yi yalnız bırak}}
 
 Dubaya 500 kg yük konulursa d = 2500/8000 ≈ **0,313 m** olur; yani her 100 kg yük su çekimini 1,25 cm artırır. Su çekimi duba yüksekliğine yaklaştıkça güverteye su gelir; tasarımda yeterli serbest borda bırakılır.
 

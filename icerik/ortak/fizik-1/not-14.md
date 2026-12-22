@@ -8,11 +8,11 @@ değineceğiz. En sonda dönem boyunca öğrendiklerimizi **final tekrarı** ola
 
 Geri çağırıcı kuvvet denge noktasından uzaklıkla **doğru orantılı** ve **zıt yönlüyse** hareket BHH'dir:
 
-**F = −k x** ⇒ m d²x/dt² = −k x ⇒ **d²x/dt² = −ω² x**, ω = √(k/m)
+**F = −k x** ⇒ m d²x/dt² = −k x ⇒ **d²x/dt² = −ω² x**, ω = √(k/m) {{neden: Geri çağırıcı kuvveti Hooke yasasıyla yaz ¦ Newton'un ikinci yasasında ivmeyi konumun ikinci türeviyle yaz ¦ İki tarafı m kütlesine böl ve açısal frekansı tanımla}}
 
 Çözüm:
 
-**x(t) = A cos(ωt + φ)**
+**x(t) = A cos(ωt + φ)** {{neden: Diferansiyel denklemin genel konum çözümünü kosinüs fonksiyonuyla yaz}}
 
 | Büyüklük | Anlamı |
 |---|---|
@@ -22,8 +22,8 @@ Geri çağırıcı kuvvet denge noktasından uzaklıkla **doğru orantılı** ve
 | T = 2π/ω | Periyot (s) |
 | f = 1/T = ω/2π | Frekans (Hz) |
 
-- Hız: v(t) = −Aω sin(ωt + φ) ⇒ **v_max = Aω** (denge noktasında)
-- İvme: a(t) = −Aω² cos(ωt + φ) = **−ω² x** ⇒ **a_max = Aω²** (uç noktalarda)
+- Hız: v(t) = −Aω sin(ωt + φ) ⇒ **v_max = Aω** (denge noktasında) {{neden: Konum fonksiyonunun zamana göre türevini zincir kuralıyla al ¦ Sinüsün en büyük mutlak değerini alarak maksimum hızı yaz}}
+- İvme: a(t) = −Aω² cos(ωt + φ) = **−ω² x** ⇒ **a_max = Aω²** (uç noktalarda) {{neden: Hızın zamana göre türevini al ve konum ifadesini yerine koy ¦ Kosinüsün en büyük mutlak değerini alarak maksimum ivmeyi yaz}}
 - Herhangi bir konumdaki hız: **v = ω √(A² − x²)**
 
 > ⚠️ Periyot **genliğe bağlı değildir**. Büyük genlikle salınan yay, küçük genliklisiyle aynı sürede bir tur atar (sadece daha hızlı gider).
@@ -34,7 +34,7 @@ x(0) = x₀, v(0) = v₀ ise: **A = √(x₀² + (v₀/ω)²)**, **tan φ = −v
 
 ## 2. Yay–kütle sistemi
 
-**ω = √(k/m)**, **T = 2π √(m/k)**
+**ω = √(k/m)**, **T = 2π √(m/k)** {{neden: Açısal frekans tanımından periyot bağıntısını çıkar}}
 
 - Kütle 4 katına çıkarsa periyot 2 katına çıkar.
 - **Düşey** yay–kütle: yerçekimi yalnızca denge noktasını kaydırır (mg = k·Δl); periyot yine 2π√(m/k).
@@ -42,7 +42,7 @@ x(0) = x₀, v(0) = v₀ ise: **A = √(x₀² + (v₀/ω)²)**, **tan φ = −v
 
 ### Örnek
 
-k = 200 N/m, m = 2 kg ⇒ ω = 10 rad/s, T ≈ **0,628 s**, f ≈ 1,59 Hz.
+k = 200 N/m, m = 2 kg ⇒ ω = 10 rad/s, T ≈ **0,628 s**, f ≈ 1,59 Hz. {{neden:  ¦ Verilen k ve m değerlerini açısal frekans, periyot ve frekans bağıntılarında yerine koy}}
 
 ## 3. BHH'de enerji
 
@@ -56,7 +56,7 @@ k = 200 N/m, m = 2 kg ⇒ ω = 10 rad/s, T ≈ **0,628 s**, f ≈ 1,59 Hz.
 
 ### Basit sarkaç (küçük açılar, θ ≲ 15°)
 
-Geri çağırıcı kuvvet −mg sin θ ≈ −mg θ ⇒ **T = 2π √(L/g)**
+Geri çağırıcı kuvvet −mg sin θ ≈ −mg θ ⇒ **T = 2π √(L/g)** {{neden: Küçük açılar için sin θ yerine radyan cinsinden θ yaklaşımını kullan ¦ Etkin yay sabitini yerine koyarak basit harmonik periyot bağıntısını yaz}}
 
 - **Kütleye ve (küçük) genliğe bağlı değildir.**
 - T = 2 s için L ≈ 0,99 m ("saniye sarkacı").

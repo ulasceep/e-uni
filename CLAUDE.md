@@ -15,7 +15,11 @@ Bu dosya her oturumda otomatik okunur.
 - Sahte öğrenci yorumu, uydurma sayı veya başarı istatistiği **asla** üretme.
 - `.env.local` ve gizli anahtarlar commit edilmez; anahtarlar sohbette istenmez.
 - Arayüz cilası: `.claude/skills/unslop` (heydamir/unslop, CC BY 4.0). Kullanırken marka paleti (lacivert/mavi/şeftali), logo ve Plus Jakarta Sans **değiştirilmez**; kullanıcı onayı olmadan düzenleme yapılmaz, beğenilmezse geri alınır.
-- Ders içeriğinde formül ve çözüm asla tek paragrafa sıkıştırılmaz: adım adım, ```` ```tahta ```` bloğuyla yazılır (kural: `icerik/README.md` → "Formül ve çözüm yazımı"). Gösterim: `src/lib/formul.ts` + `src/components/Formul.tsx`.
+- **Değişmez yazım kuralı (kullanıcı onayladı: "bu yazımı asla unutma, benimse").** Yazılan ve düzeltilen her derste, her notta ve her soru çözümünde uygulanır:
+  - Formül ve çözüm asla tek paragrafa sıkıştırılmaz; tahtada, her satırda tek adım olarak yazılır.
+  - Her adımın üstünde ne yapıldığını ve nedenini anlatan kısa bir satır bulunur: ```` ```tahta ```` bloğunda `açıklama :: formül`, diğer metinde sondaki `{{neden: … ¦ …}}`. Açıklamasız içerik yayınlanmaz; eksikleri `scripts/neon/neden.mjs` tamamlar.
+  - Tahta temaya uyar: aydınlık temada beyaz tahta siyah yazı, karanlık temada siyah tahta beyaz yazı (`--tahta-*`, `globals.css`).
+  - Ayrıntı: `icerik/README.md` → "Formül ve çözüm yazımı". Gösterim: `src/lib/formul.ts` + `src/components/Formul.tsx`.
 - Instagram işleri: `.claude/skills/ig-*` ve `marka/instagram/voice.md`. Videolar: `marka/video` (Remotion).
 
 ---

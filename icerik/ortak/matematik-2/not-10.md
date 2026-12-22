@@ -7,13 +7,13 @@ en hızlı tırmanırız? Bu hafta **yönlü türevi**, **gradyan vektörünü**
 ## 1. Gradyan
 
 ∇f(x, y) = ⟨f_x, f_y⟩; üç değişkende ∇f = ⟨f_x, f_y, f_z⟩.
-f = x²y + 3xy² ⇒ ∇f = ⟨2xy + 3y², x² + 6xy⟩; (1, 2)'de **⟨16, 13⟩**.
+f = x²y + 3xy² ⇒ ∇f = ⟨2xy + 3y², x² + 6xy⟩; (1, 2)'de **⟨16, 13⟩**. {{neden:  ¦  ¦  ¦ Kısmi türevlerden gradyanı oluşturup verilen noktada değerlendir}}
 
 ## 2. Yönlü türev
 
 u **birim** vektörü yönünde: **D_u f = ∇f · u** = |∇f| cos θ.
-- f = x²y + 3xy², (1, 2), u = ⟨3/5, 4/5⟩ ⇒ D_u f = (48 + 52)/5 = **20**.
-- Yön birim değilse önce normalleştirilir: v = ⟨3, −4⟩ ⇒ u = v/5.
+- f = x²y + 3xy², (1, 2), u = ⟨3/5, 4/5⟩ ⇒ D_u f = (48 + 52)/5 = **20**. {{neden:  ¦ Gradyan vektörü ile birim yön vektörünün nokta çarpımını al}}
+- Yön birim değilse önce normalleştirilir: v = ⟨3, −4⟩ ⇒ u = v/5. {{neden:  ¦ Vektörü kendi uzunluğuna bölerek birim vektör elde et}}
 - Açıyla verilirse u = ⟨cos θ, sin θ⟩.
 
 ## 3. Gradyanın özellikleri
@@ -26,7 +26,7 @@ u **birim** vektörü yönünde: **D_u f = ∇f · u** = |∇f| cos θ.
 **Örnek**: T(x, y) = 100 − x² − 2y² sıcaklığında (3, 1)'deki bir böcek en hızlı ısınmak için ∇T = ⟨−6, −4⟩ yönünde gitmelidir
 (merkeze doğru); ısınma hızı 2√13 ≈ 7,2 °/birim.
 
-**Isı arayan yol**: dx/dt ∝ T_x, dy/dt ∝ T_y. T = 100 − x² − 2y² için dy/dx = 2y/x ⇒ y = Cx²: (3, 1)'den başlayan yol y = x²/9.
+**Isı arayan yol**: dx/dt ∝ T_x, dy/dt ∝ T_y. T = 100 − x² − 2y² için dy/dx = 2y/x ⇒ y = Cx²: (3, 1)'den başlayan yol y = x²/9. {{neden: En hızlı artış yönü gradyan doğrultusundadır ¦ T_y ve T_x kısmi türevlerini oranlayarak diferansiyel denklem kur ¦ Değişkenleri ayırıp integral al, başlangıç noktasıyla sabiti belirle}}
 
 ## 4. Teğet düzlem ve normal doğru
 

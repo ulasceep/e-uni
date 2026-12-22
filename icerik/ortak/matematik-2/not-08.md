@@ -41,20 +41,20 @@ lim (x, y)→(a, b) f(x, y) = L: (x, y), (a, b)'ye **her yoldan** yaklaşırken 
 ### Limitin olmadığını gösterme (iki yol testi)
 
 Farklı yollardan farklı değerler çıkarsa **limit yoktur**.
-- xy/(x² + y²): y = mx ⇒ m/(1 + m²) — m'ye bağlı ⇒ **yok**.
-- (x² − y²)/(x² + y²): x ekseni (y = 0) ⇒ 1, y ekseni ⇒ −1 ⇒ yok.
-- x²y/(x⁴ + y²): her doğru y = mx boyunca 0, ama **y = x² boyunca 1/2** ⇒ yok.
+- xy/(x² + y²): y = mx ⇒ m/(1 + m²) — m'ye bağlı ⇒ **yok**. {{neden: Orijinden geçen farklı eğimli doğrular boyunca yaklaş ¦ Verilen yolu yerine koyup x karesini sadeleştir ¦ Limit seçilen yola bağlı değiştiğinden limit mevcut değildir}}
+- (x² − y²)/(x² + y²): x ekseni (y = 0) ⇒ 1, y ekseni ⇒ −1 ⇒ yok. {{neden:  ¦ x ekseninde limiti al, sonra y eksenini dene ¦ x sıfırken sadeleştirip y ekseni boyunca limiti al ¦ İki yoldaki limitler farklı olduğundan limit mevcut değil}}
+- x²y/(x⁴ + y²): her doğru y = mx boyunca 0, ama **y = x² boyunca 1/2** ⇒ yok. {{neden: Doğrular ve parabol boyunca yaklaşarak limitleri karşılaştır ¦ Farklı yollarda farklı değerler çıktığından limit yok}}
   Tüm doğrular boyunca aynı limit çıkması, limitin varlığını **kanıtlamaz**.
 
 ### Limitin varlığını gösterme
 
-**Sıkıştırma**: |x²y/(x² + y²)| ≤ |y| (çünkü x² ≤ x² + y²) → 0 ⇒ limit 0.
+**Sıkıştırma**: |x²y/(x² + y²)| ≤ |y| (çünkü x² ≤ x² + y²) → 0 ⇒ limit 0. {{neden: Sıkıştırma teoremiyle ifadeyi üstten sınırla ¦ Üst sınır sıfıra gittiğinden limit sıfır çıkar}}
 
 **Kutupsal koordinatlar**: x = r cos θ, y = r sin θ; r → 0 iken ifade θ'dan bağımsız biçimde 0'a gidiyorsa limit 0.
-- (x³ + y³)/(x² + y²) = r(cos³θ + sin³θ), |·| ≤ 2r → 0.
-- xy/√(x² + y²) = r cos θ sin θ → 0.
-- sin(x² + y²)/(x² + y²) = sin(r²)/r² → 1.
-- (x² + y²) ln(x² + y²) = r² ln r² → 0.
+- (x³ + y³)/(x² + y²) = r(cos³θ + sin³θ), |·| ≤ 2r → 0. {{neden: Kutupsal koordinatlara geçip trigonometrik ifadeyi üstten sınırla}}
+- xy/√(x² + y²) = r cos θ sin θ → 0. {{neden: Kutupsal dönüşümle r sıfıra giderken limiti al}}
+- sin(x² + y²)/(x² + y²) = sin(r²)/r² → 1. {{neden: Kutupsala geçip temel trigonometrik limiti uygula}}
+- (x² + y²) ln(x² + y²) = r² ln r² → 0. {{neden: Kutupsal dönüşüm yapıp L'Hôpital kuralıyla limiti al}}
 
 > ⚠️ Kutupsal yöntemde sınır θ'ya bağlı kalmamalıdır: x²y/(x⁴ + y²) kutupsalda r cos²θ sin θ/(r² cos⁴θ + sin²θ) olur; sin θ ≈ 0 iken payda da küçülür, sınırlama yapılamaz.
 
@@ -64,9 +64,9 @@ f, (a, b)'de **sürekli** ⇔ lim (x, y)→(a, b) f(x, y) = f(a, b). Polinomlar,
 fonksiyonların toplamı, çarpımı ve bileşkesi süreklidir (e^(xy), sin(x² + y), ln(1 + x² + y²)).
 
 **Parçalı tanımlı örnekler** (f(0, 0) = 0):
-- f = xy/(x² + y²): limit yok ⇒ (0, 0)'da **süreksiz**.
-- f = x²y²/(x² + y²): kutupsalda r² cos²θ sin²θ → 0 = f(0, 0) ⇒ **sürekli**.
-- f = 3x²y/(x² + y²): |f| ≤ 3|y| → 0 ⇒ sürekli.
+- f = xy/(x² + y²): limit yok ⇒ (0, 0)'da **süreksiz**. {{neden: Farklı yollardan yaklaşınca limitin olmadığını gör ¦ Limit olmadığı için süreklilik koşulu bozulur}}
+- f = x²y²/(x² + y²): kutupsalda r² cos²θ sin²θ → 0 = f(0, 0) ⇒ **sürekli**. {{neden: Kutupsal koordinatlarla limitin fonksiyon değerine eşitliğini göster ¦ Limit fonksiyon değerine eşit olduğundan süreklidir}}
+- f = 3x²y/(x² + y²): |f| ≤ 3|y| → 0 ⇒ sürekli. {{neden: Sıkıştırma teoremiyle orijindeki limitin sıfır olduğunu göster ¦ Limit fonksiyon değerine eşit olduğundan süreklidir}}
 
 ## Sınavda nasıl çıkar?
 

@@ -188,9 +188,9 @@ Tek yüzdeki sürtünme kuvveti F = 0,00266·½·1000·0,5²·0,15 ≈ **0,050 N
 
 ### Örnek 13: Sürükleme krizinin etkisi
 
-Çapı 22 cm olan bir top havada 20 m/s hızla gidiyor. Re = 20·0,22/1,5×10⁻⁵ ≈ 2,9×10⁵ olup sürükleme krizi bölgesindedir. Ön alan A = π·0,22²/4 ≈ 0,038 m².
+Çapı 22 cm olan bir top havada 20 m/s hızla gidiyor. Re = 20·0,22/1,5×10⁻⁵ ≈ 2,9×10⁵ olup sürükleme krizi bölgesindedir. Ön alan A = π·0,22²/4 ≈ 0,038 m². {{neden: Hız, çap ve hava kinematik viskozitesiyle Reynolds sayısını belirle ¦ Kürenin akışa dik daire kesit alanını çap cinsinden yaz}}
 
-C_D = 0,47 ise F_D = ½·1,2·400·0,47·0,038 ≈ 4,3 N; C_D = 0,2 ise F_D ≈ **1,8 N**
+C_D = 0,47 ise F_D = ½·1,2·400·0,47·0,038 ≈ 4,3 N; C_D = 0,2 ise F_D ≈ **1,8 N** {{neden: Sürükleme kuvveti bağıntısında hava yoğunluğu, hız karesi ve alanı yerine koy ¦ Sürükleme krizi sonrası düşen C_D değeriyle F_D kuvvetini yeniden belirle}}
 
 Yüzey dokusu ya da dikişler sınır tabakasını erken türbülanslı yaparsa sürükleme yarıdan fazla azalabilir; bu da topun hızını ve yörüngesini belirgin biçimde etkiler.
 
@@ -211,7 +211,7 @@ Yüzey dokusu ya da dikişler sınır tabakasını erken türbülanslı yaparsa 
 - Sürükleme = sürtünme sürüklemesi + basınç sürüklemesi. Akım çizgisel biçim basınç sürüklemesini azaltır.
 - Düz levhada sınır tabakası Re_x ≈ 5×10⁵'te türbülanslı olur. Laminer: δ/x = 4,91/√Re_x, C_f = 1,328/√Re_L; türbülanslı: δ/x ≈ 0,38/Re_x^0,2, C_f ≈ 0,074/Re_L^0,2.
 - Ters basınç gradyanı akış ayrılmasına yol açar; türbülanslı sınır tabakası ayrılmaya daha dayanıklıdır (sürükleme krizi, golf topu).
-- Stokes yasası (Re ≲ 1): F_D = 3πμVD, C_D = 24/Re; limit hız V = (ρ_s − ρ)gD²/(18μ).
+- Stokes yasası (Re ≲ 1): F_D = 3πμVD, C_D = 24/Re; limit hız V = (ρ_s − ρ)gD²/(18μ). {{neden:  ¦ Ağırlık, kaldırma ve Stokes sürükleme kuvvetlerini dengeleyerek V değerini çek}}
 - Kaldırma hücum açısıyla artar; tutunma kaybında düşer. V_min = √(2W/(ρC_L,maks A)).
 - Sabit C_D'de sürükleme V² ile, sürükleme gücü V³ ile artar.
 

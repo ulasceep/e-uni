@@ -27,9 +27,9 @@ Burada N normal kuvvet, μs **statik sürtünme katsayısı**, μk **kinetik sü
 
 50 kg kütleli bir blok yatay bir zemin üzerindedir; μs = 0,3, μk = 0,25. Bloğa (a) 100 N, (b) 200 N yatay kuvvet uygulanıyor.
 
-- W = N = 50·9,81 = 490,5 N; F_maks = 0,3·490,5 = 147,2 N.
+- W = N = 50·9,81 = 490,5 N; F_maks = 0,3·490,5 = 147,2 N. {{neden: Kütleyi yerçekimi ivmesiyle çarp; yatay yüzeyde N ağırlığa eşittir ¦ En büyük statik sürtünme için μs ile N değerini çarp}}
 - (a) P = 100 N < 147,2 N: blok hareket etmez, **F = 100 N**.
-- (b) P = 200 N > 147,2 N: blok kayar, **F = μk·N = 0,25·490,5 = 122,6 N**.
+- (b) P = 200 N > 147,2 N: blok kayar, **F = μk·N = 0,25·490,5 = 122,6 N**. {{neden: Uygulanan kuvvet en büyük statik sürtünmeyi aştığı için kinetik sürtünme formülünü kullan}}
 
 ## 2. Sürtünme açısı
 
@@ -46,7 +46,7 @@ Bu tanımın önemli bir sonucu şudur: Ağırlığı dışında kuvvet etkimeye
 
 20 kg kütleli bir blok 25° eğimli bir düzlem üzerindedir; μs = 0,3.
 
-- φs = tan⁻¹ 0,3 = 16,7° < 25°; blok kendi başına duramaz, aşağı kayar.
+- φs = tan⁻¹ 0,3 = 16,7° < 25°; blok kendi başına duramaz, aşağı kayar. {{neden: Statik sürtünme açısını μs değerinden belirle ve eğim açısıyla karşılaştır}}
 - Kaymayı önlemek için eğim boyunca yukarı doğru gereken en küçük kuvvet (sürtünme yukarı yönde, eşikte): P = W(sin 25° − μs cos 25°) = 196,2·(0,4226 − 0,2719) = **29,6 N**.
 - Bloğu yukarı doğru harekete geçirmek için gereken kuvvet (sürtünme aşağı yönde): P = W(sin 25° + μs cos 25°) = 196,2·(0,4226 + 0,2719) = **136,3 N**.
 
@@ -70,8 +70,8 @@ Ağırlığı 600 N olan bir sandık yatay zeminde, yatayla α açısı yapan bi
 ```
 
 - α = 0 (yatay çekiş): P = 0,35·600 = **210 N**.
-- α = 30°: P = 210/(0,866 + 0,175) = **201,7 N**. İp yukarı doğru çektiği için normal kuvvet, dolayısıyla sürtünme azalır.
-- Paydayı en büyük yapan açı α = φs = tan⁻¹ 0,35 = 19,3°'dir; bu açıda **P_min = W sin φs = 198,2 N** olur.
+- α = 30°: P = 210/(0,866 + 0,175) = **201,7 N**. İp yukarı doğru çektiği için normal kuvvet, dolayısıyla sürtünme azalır. {{neden: Denge denkleminden çıkan P ifadesinde α açısını yerine koy}}
+- Paydayı en büyük yapan açı α = φs = tan⁻¹ 0,35 = 19,3°'dir; bu açıda **P_min = W sin φs = 198,2 N** olur. {{neden: P ifadesinin paydasının α'ya göre türevini sıfırlayarak en uygun açıyı belirle ¦ En uygun açıyı P ifadesine koyarak en küçük çekme kuvvetini belirle}}
 
 Sonuç: Bir cismi yatay zeminde en az kuvvetle sürüklemek için ip, yatayla sürtünme açısı kadar eğik tutulmalıdır.
 
@@ -79,9 +79,9 @@ Sonuç: Bir cismi yatay zeminde en az kuvvetle sürüklemek için ip, yatayla s�
 
 8 kg kütleli A bloğu, 12 kg kütleli B bloğunun üzerindedir; A yatay bir iple duvara bağlıdır. A ile B arasında μs = 0,25, B ile zemin arasında μs = 0,3'tür. B'yi sağa çekmek için gereken yatay kuvvet nedir?
 
-- A–B yüzeyi: N = 8·9,81 = 78,48 N; B'ye etkiyen sürtünme sola, 0,25·78,48 = 19,62 N.
-- B–zemin yüzeyi: N = 20·9,81 = 196,2 N; sürtünme sola, 0,3·196,2 = 58,86 N.
-- P = 19,62 + 58,86 = **78,48 N**.
+- A–B yüzeyi: N = 8·9,81 = 78,48 N; B'ye etkiyen sürtünme sola, 0,25·78,48 = 19,62 N. {{neden: Üst bloğun düşey dengesinden temas yüzeyindeki normal kuvveti belirle ¦ Kayma eşiğinde üst yüzeydeki sürtünmeyi μs ile N çarpımından belirle}}
+- B–zemin yüzeyi: N = 20·9,81 = 196,2 N; sürtünme sola, 0,3·196,2 = 58,86 N. {{neden: İki bloğun toplam ağırlığından zemin normal kuvvetini belirle ¦ Kayma eşiğinde zemin sürtünmesini μs ile N çarpımından belirle}}
+- P = 19,62 + 58,86 = **78,48 N**. {{neden: Alt bloğun yatay kuvvet dengesinde iki sürtünme kuvvetini topla}}
 
 Zemindeki normal kuvvet iki bloğun toplam ağırlığıdır; A'nın ağırlığı B üzerinden zemine aktarılır.
 
@@ -91,8 +91,8 @@ Zemindeki normal kuvvet iki bloğun toplam ağırlığıdır; A'nın ağırlığ
 
 Yüksek bir sandığı yatay kuvvetle ittiğimizde sandık ya kayar ya da ön alt kenarı etrafında devrilir. Hangisinin önce olacağını bulmak için iki durum ayrı ayrı incelenir:
 
-- **Kayma**: F = μs·N ⇒ P_kayma = μs·W (kuvvet yataysa).
-- **Devrilme**: Devrilme eşiğinde normal kuvvet ön kenara toplanır. Ön kenara göre moment: P·h = W·(b/2) ⇒ P_devrilme = W·b/(2h). Burada b sandığın genişliği, h kuvvetin uygulandığı yüksekliktir.
+- **Kayma**: F = μs·N ⇒ P_kayma = μs·W (kuvvet yataysa). {{neden: Kayma eşiğinde en büyük statik sürtünme tanımını yaz ¦ Yatay ve düşey dengeden F yerine P, N yerine W yaz}}
+- **Devrilme**: Devrilme eşiğinde normal kuvvet ön kenara toplanır. Ön kenara göre moment: P·h = W·(b/2) ⇒ P_devrilme = W·b/(2h). Burada b sandığın genişliği, h kuvvetin uygulandığı yüksekliktir. {{neden: Devrilme eşiğinde ön kenara göre devirici ve tutucu momentleri eşitle ¦ Moment denkleminden P_devrilme kuvvetini çek}}
 
 Gerçekleşen durum, **daha küçük kuvvet** gerektiren durumdur.
 
@@ -100,12 +100,12 @@ Gerçekleşen durum, **daha küçük kuvvet** gerektiren durumdur.
 
 80 kg kütleli, 1 m genişliğinde ve 2 m yüksekliğinde homojen bir sandık yatay zemin üzerindedir (μs = 0,4). Sandığa zeminden 1,5 m yükseklikte yatay bir P kuvveti uygulanıyor.
 
-- W = 784,8 N.
+- W = 784,8 N. {{neden: Sandığın kütlesini yerçekimi ivmesiyle çarparak ağırlığı belirle}}
 - Kayma: P = 0,4·784,8 = 313,9 N.
-- Devrilme: P·1,5 = 784,8·0,5 ⇒ P = 261,6 N.
+- Devrilme: P·1,5 = 784,8·0,5 ⇒ P = 261,6 N. {{neden: Ön kenara göre devrilme moment dengesini yaz ¦ Moment denkleminden devrilme kuvveti P değerini çek}}
 - 261,6 < 313,9 olduğundan **sandık 261,6 N'da devrilir**.
 
-İki durumun aynı kuvvette gerçekleştiği yükseklik: μs·W·h = W·b/2 ⇒ h = b/(2μs) = 1/(0,8) = **1,25 m**. Kuvvet 1,25 m'nin altından uygulanırsa sandık kayar, üstünden uygulanırsa devrilir.
+İki durumun aynı kuvvette gerçekleştiği yükseklik: μs·W·h = W·b/2 ⇒ h = b/(2μs) = 1/(0,8) = **1,25 m**. Kuvvet 1,25 m'nin altından uygulanırsa sandık kayar, üstünden uygulanırsa devrilir. {{neden: Devrilme moment denkleminde P yerine kayma kuvvetini koy ¦ İki taraftan W değerini sadeleştirip h yüksekliğini çek}}
 
 ## 5. Merdiven problemi
 
@@ -113,8 +113,8 @@ Bir duvara dayalı merdiven, sürtünmeli dengenin klasik örneğidir. 5 m uzunl
 
 - Duvar yalnızca yatay N_B uygular; zemin N_A (düşey) ve F_A (yatay, duvara doğru) uygular.
 - ΣF_y: N_A = 200 N. ΣF_x: F_A = N_B.
-- A'ya göre moment: N_B·4 = 200·1,5 ⇒ N_B = 75 N.
-- F_A = 75 N ≤ μs·200 ⇒ **μs ≥ 0,375**.
+- A'ya göre moment: N_B·4 = 200·1,5 ⇒ N_B = 75 N. {{neden: A noktasına göre moment dengesini yaz; A tepkileri moment üretmez ¦ Moment denkleminden duvar tepkisi N_B değerini çek}}
+- F_A = 75 N ≤ μs·200 ⇒ **μs ≥ 0,375**. {{neden: Yatay dengeden F_A değerini alıp statik sürtünme sınırıyla karşılaştır ¦ Eşitsizlikten en küçük statik sürtünme katsayısı μs değerini çek}}
 
 Merdiven duvara ne kadar dik dayanırsa (taban duvara ne kadar yakınsa) gereken sürtünme o kadar azalır.
 
@@ -137,7 +137,7 @@ Blok için: Kamanın blok üzerindeki normal kuvveti N₁ yüzeye diktir ve yuka
 ΣF_y: N₁ cos 10° − 0,3 N₁ sin 10° − 5 − 0,3 N₂ = 0
 ```
 
-Çözüm: **N₁ = 6,31 kN**, **N₂ = 2,96 kN**.
+Çözüm: **N₁ = 6,31 kN**, **N₂ = 2,96 kN**. {{neden: Üst bloğun yatay ve düşey denge denklemlerini birlikte çöz}}
 
 Kama için: Bloğun kamaya uyguladığı kuvvetler N₁ ve sürtünmenin tersidir; zemin yukarı N₃ ve sola 0,3N₃ uygular.
 
@@ -146,7 +146,7 @@ Kama için: Bloğun kamaya uyguladığı kuvvetler N₁ ve sürtünmenin tersidi
 ΣF_x: P = N₁ sin 10° + 0,3 N₁ cos 10° + 0,3 N₃ = 4,73 kN
 ```
 
-**P = 4,73 kN**. Beş kilonewtonluk bir yükü yaklaşık aynı büyüklükte bir kuvvetle kaldırmak verimsiz görünebilir; bunun nedeni üç yüzeydeki sürtünmedir. Buna karşılık, kama yüksek sürtünme sayesinde P kaldırıldığında geri kaçmaz.
+**P = 4,73 kN**. Beş kilonewtonluk bir yükü yaklaşık aynı büyüklükte bir kuvvetle kaldırmak verimsiz görünebilir; bunun nedeni üç yüzeydeki sürtünmedir. Buna karşılık, kama yüksek sürtünme sayesinde P kaldırıldığında geri kaçmaz. {{neden: Bulunan normal kuvvetleri kamanın denge denklemlerine koyarak P değerini çek}}
 
 **Kendinden kilitlenme**: P kaldırıldığında kama kendiliğinden geri çıkmıyorsa kama **kendinden kilitlidir**. Bu, sürtünme açısının kama açısına göre yeterince büyük olduğu durumlarda olur. Kendinden kilitli bir kamayı çıkarmak için ters yönde bir çekme kuvveti gerekir.
 
@@ -163,15 +163,15 @@ Eksenel W yükü taşıyan kare dişli bir vidada:
 - **Yükü kaldırmak** için gereken moment: M = W·r·tan(θ + φs)
 - **Yükü indirmek** için gereken moment (φs > θ ise): M' = W·r·tan(φs − θ)
 - φs > θ ise vida **kendinden kilitlidir**: moment kaldırılınca yük kendiliğinden inmez.
-- φs < θ ise yük kendiliğinden iner; tutmak için M'' = W·r·tan(θ − φs) gerekir.
+- φs < θ ise yük kendiliğinden iner; tutmak için M'' = W·r·tan(θ − φs) gerekir. {{neden:  ¦ Aşağı kaymayı önlemek için eğik düzlem dengesinden tutma momentini yaz}}
 
 ### Çözümlü örnek 7: Vidalı kriko
 
 Kare dişli bir krikonun ortalama yarıçapı 20 mm, ilerlemesi 6 mm, μs = 0,2'dir; kriko 10 kN yük taşıyor.
 
-- θ = tan⁻¹(6/(2π·20)) = 2,73°; φs = tan⁻¹ 0,2 = 11,31°.
-- Kaldırma: M = 10 000·0,02·tan(14,04°) = **50,0 N·m**.
-- İndirme: M' = 10 000·0,02·tan(8,58°) = **30,2 N·m**.
+- θ = tan⁻¹(6/(2π·20)) = 2,73°; φs = tan⁻¹ 0,2 = 11,31°. {{neden: Vida hatvesini ortalama çevreye bölüp arktanjantıyla helis açısı θ değerini belirle ¦ Statik sürtünme katsayısının arktanjantından φs sürtünme açısını belirle}}
+- Kaldırma: M = 10 000·0,02·tan(14,04°) = **50,0 N·m**. {{neden: Kaldırma momenti formülünde θ ile φs açılarını toplayıp yerine koy}}
+- İndirme: M' = 10 000·0,02·tan(8,58°) = **30,2 N·m**. {{neden: Kendiliğinden kilitli vidada indirme momenti için φs ile θ farkını kullan}}
 - φs > θ olduğundan **kriko kendinden kilitlidir**.
 
 ## 8. Kayış ve halat sürtünmesi
@@ -188,7 +188,7 @@ Burada T₂ hareket yönündeki (gergin) taraf, T₁ gevşek taraf, β kayışı
 
 Bir halat sabit bir direğe yarım tur (β = π) sarılmıştır; μs = 0,25. Bir uçtan 200 N ile tutan kişi, diğer uçta en fazla ne kadar yükü tutabilir?
 
-- T₂ = 200·e^(0,25π) = 200·2,193 = **438,7 N**.
+- T₂ = 200·e^(0,25π) = 200·2,193 = **438,7 N**. {{neden: Kayış-halat sürtünme bağıntısında μs ve sarım açısını yerine koy}}
 - Halat bir buçuk tur (β = 3π) sarılırsa T₂ = 200·e^(0,75π) = **2110 N** olur.
 
 Temas açısındaki doğrusal artış, tutulabilen yükte üstel bir artış sağlar. Gemicilerin halatı babaya birkaç tur sarmalarının nedeni budur.

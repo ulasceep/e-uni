@@ -9,10 +9,10 @@ son bölümde dönemin tamamını **final tekrarı** olarak özetliyoruz.
 **Kutu**: B = [a, b] × [c, d] × [p, q] ⇒ ∭_B f dV = ∫∫∫ f dz dy dx (Fubini; sıra değiştirilebilir).
 ∭_{[0,1]×[0,2]×[0,3]} xyz dV = (1/2)(2)(9/2) = **9/2**.
 
-**Genel bölge** (z-basit): E = {(x, y) ∈ D, u₁(x, y) ≤ z ≤ u₂(x, y)} ⇒ ∬_D [∫_{u₁}^{u₂} f dz] dA.
+**Genel bölge** (z-basit): E = {(x, y) ∈ D, u₁(x, y) ≤ z ≤ u₂(x, y)} ⇒ ∬_D [∫_{u₁}^{u₂} f dz] dA. {{neden:  ¦ Önce z sınırları arasında, sonra taban izdüşümünde integral al}}
 
 **Örnek (dört yüzlü)**: x, y, z ≥ 0, x + y + z ≤ 1:
-V = ∫₀¹ ∫₀^(1−x) ∫₀^(1−x−y) dz dy dx = **1/6**; ∭ z dV = 1/24 ⇒ z̄ = **1/4**.
+V = ∫₀¹ ∫₀^(1−x) ∫₀^(1−x−y) dz dy dx = **1/6**; ∭ z dV = 1/24 ⇒ z̄ = **1/4**. {{neden:  ¦ Düzlem eşitsizliğinden z, y, x sınırlarını sırayla yazıp hacmi al ¦ Aynı sınırlar üzerinde z ağırlıklı üçlü integrali değerlendir ¦ z momentini toplam hacme bölerek ağırlık merkezini belirle}}
 
 **Sınırları bulma**: (1) z'nin alt ve üst yüzeyini bul, (2) bu yüzeylerin kesişiminin xy-düzlemine izdüşümü D'yi verir, (3) D'yi iki katlı integral gibi yaz.
 
@@ -20,10 +20,10 @@ V = ∫₀¹ ∫₀^(1−x) ∫₀^(1−x−y) dz dy dx = **1/6**; ∭ z dV = 1/
 
 ## 2. Silindirik koordinatlar
 
-x = r cos θ, y = r sin θ, z = z; **dV = r dz dr dθ**. Silindir, koni, paraboloit ve z eksenine göre simetrik katılar için.
+x = r cos θ, y = r sin θ, z = z; **dV = r dz dr dθ**. Silindir, koni, paraboloit ve z eksenine göre simetrik katılar için. {{neden:  ¦ Silindirik koordinatlarda hacim elemanı r Jakobiyen çarpanını içerir}}
 
-- z = x² + y² ile z = 4 arası: ∫₀^(2π) ∫₀² ∫_{r²}^{4} r dz dr dθ = **8π**; ∭ z dV = 64π/3 ⇒ z̄ = **8/3**.
-- Yarıçapı 2, yüksekliği 3 olan silindirde ∭ (x² + y²) dV = ∫∫∫ r² · r dz dr dθ = **24π**.
+- z = x² + y² ile z = 4 arası: ∫₀^(2π) ∫₀² ∫_{r²}^{4} r dz dr dθ = **8π**; ∭ z dV = 64π/3 ⇒ z̄ = **8/3**. {{neden: Yüzeyleri silindirik koordinatlara çevirip ardışık hacim integralini al ¦ Aynı silindirik sınırlarla z moment integralini değerlendir ¦ z momentini toplam hacme bölerek kütle merkezini belirle}}
+- Yarıçapı 2, yüksekliği 3 olan silindirde ∭ (x² + y²) dV = ∫∫∫ r² · r dz dr dθ = **24π**. {{neden: Silindirik koordinatlarda sabit sınırlarla ayrılabilir integralleri değerlendir}}
 - z = √(x² + y²) konisi ile z = 2 arası: ∫₀^(2π) ∫₀² ∫_r^2 r dz dr dθ = **8π/3**.
 
 ## 3. Küresel koordinatlar
@@ -32,9 +32,9 @@ x = ρ sin φ cos θ, y = ρ sin φ sin θ, z = ρ cos φ; ρ ≥ 0, 0 ≤ φ �
 **dV = ρ² sin φ dρ dφ dθ**. Küre, küre kabuğu, koni (φ = sabit) içeren katılar için.
 
 - Yarıçapı 3 olan küre: ∫₀^(2π) ∫₀^π ∫₀³ ρ² sin φ dρ dφ dθ = **36π** (= (4/3)π · 27).
-- Birim kürede ∭ (x² + y² + z²) dV = ∫∫∫ ρ⁴ sin φ = **4π/5**.
-- ∭_{birim küre} e^((x²+y²+z²)^(3/2)) dV = **4π(e − 1)/3**.
-- "Dondurma külahı" (z ≥ √(x² + y²), x² + y² + z² ≤ 8): φ ≤ π/4, ρ ≤ 2√2 ⇒ V = **(32π/3)(√2 − 1)** (13. haftadakiyle aynı, çok daha kısa).
+- Birim kürede ∭ (x² + y² + z²) dV = ∫∫∫ ρ⁴ sin φ = **4π/5**. {{neden: Küresel koordinatlara geçip ayrılabilir üçlü integrali değerlendir}}
+- ∭_{birim küre} e^((x²+y²+z²)^(3/2)) dV = **4π(e − 1)/3**. {{neden: Küresele geçip değişken dönüşümüyle üstel integrali değerlendir}}
+- "Dondurma külahı" (z ≥ √(x² + y²), x² + y² + z² ≤ 8): φ ≤ π/4, ρ ≤ 2√2 ⇒ V = **(32π/3)(√2 − 1)** (13. haftadakiyle aynı, çok daha kısa). {{neden: Koni ve küre eşitsizliklerini küresel açı ve yarıçap sınırlarına çevir ¦ Sabit küresel sınırlarla hacim elemanını üç değişkende integre et}}
 - Yarıçapı a olan homojen yarım kürenin (z ≥ 0) kütle merkezi: **z̄ = 3a/8**.
 - 1 ≤ ρ ≤ 2 küre kabuğunun hacmi 28π/3.
 

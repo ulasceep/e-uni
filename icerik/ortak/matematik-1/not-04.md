@@ -17,14 +17,14 @@ f(x) = x + 1 (x < 2) ve f(x) = 5 − x (x ≥ 2)
 
 - Soldan: lim (x → 2⁻) (x + 1) = 3
 - Sağdan: lim (x → 2⁺) (5 − x) = 3
-- İkisi eşit ⇒ lim (x → 2) f(x) = **3**
+- İkisi eşit ⇒ lim (x → 2) f(x) = **3** {{neden: Sağdan ve soldan limitleri karşılaştır ¦ Sağ ve sol limit eşit olduğundan limit bu ortak değerdir}}
 
 ### Örnek: mutlak değer
 
 lim (x → 0) |x|/x:
 
-- x > 0 iken |x| = x ⇒ sağdan limit **1**
-- x < 0 iken |x| = −x ⇒ soldan limit **−1**
+- x > 0 iken |x| = x ⇒ sağdan limit **1** {{neden: Pozitif x için mutlak değer tanımını uygula ¦ Mutlak değer yerine x yazıp sadeleştirerek limiti al}}
+- x < 0 iken |x| = −x ⇒ soldan limit **−1** {{neden: Negatif x için mutlak değer tanımını uygula ¦ Mutlak değer yerine eksilisini koyup sadeleştirerek limiti al}}
 - Farklı ⇒ **limit yoktur**.
 
 > 💡 Mutlak değer, tam sayı (taban) fonksiyonu ⌊x⌋ ve parçalı fonksiyonlarda sınır noktasında **her zaman** iki tarafı ayrı hesapla.
@@ -46,7 +46,7 @@ lim (x → 0) 1/x² = **+∞** (her iki tarafta payda pozitif).
 
 x → ±∞ iken rasyonel fonksiyonlarda **pay ve paydayı paydanın en büyük üslü x'ine böl**:
 
-lim (x → ∞) (3x² − x)/(2x² + 5) = lim (3 − 1/x)/(2 + 5/x²) = **3/2**
+lim (x → ∞) (3x² − x)/(2x² + 5) = lim (3 − 1/x)/(2 + 5/x²) = **3/2** {{neden: Pay ve paydayı en yüksek x kuvvetine böl, sonsuzda sıfırlanan terimleri at}}
 
 Kısa yol (m = pay derecesi, n = payda derecesi):
 
@@ -60,7 +60,7 @@ Kısa yol (m = pay derecesi, n = payda derecesi):
 
 lim (x → ∞) (√(x² + 4x) − x): ∞ − ∞ belirsizliği ⇒ eşlenikle çarp:
 
-= lim 4x / (√(x² + 4x) + x) = lim 4 / (√(1 + 4/x) + 1) = **2**
+= lim 4x / (√(x² + 4x) + x) = lim 4 / (√(1 + 4/x) + 1) = **2** {{neden: Eşlenikle çarpıp pay ve paydayı x'e böl, sonra sonsuzda limiti al}}
 
 > ⚠️ x → −∞ iken √(x²) = |x| = **−x**'tir. Kökten x çıkarırken işareti unutma.
 
@@ -76,8 +76,8 @@ lim (x → ∞) (√(x² + 4x) − x): ∞ − ∞ belirsizliği ⇒ eşlenikle 
 
 f(x) = (2x² + 3)/(x − 1)
 
-- x = 1'de payda 0, pay 5 ⇒ **düşey asimptot x = 1**
-- Pay derecesi bir fazla ⇒ eğik asimptot: polinom bölmesi 2x² + 3 = (x − 1)(2x + 2) + 5 ⇒ **y = 2x + 2**
+- x = 1'de payda 0, pay 5 ⇒ **düşey asimptot x = 1** {{neden: Paydayı sıfırlayan noktada payın sıfırdan farklı olduğunu kontrol et ¦ Pay sıfırdan farklı ve payda sıfır olduğundan limit sonsuza gider}}
+- Pay derecesi bir fazla ⇒ eğik asimptot: polinom bölmesi 2x² + 3 = (x − 1)(2x + 2) + 5 ⇒ **y = 2x + 2** {{neden: Pay ve payda polinomlarının derecelerini karşılaştır ¦ Payı paydaya bölerek ifadeyi bölüm ve kalan olarak ayır ¦ Sonsuzda kalan terimi sıfıra gittiğinden bölüm doğrusu eğik asimptot olur}}
 
 ## 5. Süreklilik
 
@@ -100,7 +100,7 @@ f fonksiyonu x = a'da **süreklidir** ⇔ şu üç koşul birlikte sağlanır:
 
 f(x) = x² + k (x < 1) ve f(x) = 3x − 1 (x ≥ 1) fonksiyonunun sürekli olması için:
 
-soldan limit = 1 + k, sağdan limit = f(1) = 2 ⇒ 1 + k = 2 ⇒ **k = 1**
+soldan limit = 1 + k, sağdan limit = f(1) = 2 ⇒ 1 + k = 2 ⇒ **k = 1** {{neden: Sınır noktasında sağdan, soldan limitleri ve fonksiyon değerini belirle ¦ Süreklilik koşulu gereği soldan ve sağdan limitleri eşitle ¦ Kurulan doğrusal denklemden k bilinmeyenini yalnız bırak}}
 
 > 💡 Parçalı fonksiyonda süreklilik sorusu = sınır noktasında **iki parçanın değerlerini eşitle**.
 
@@ -112,7 +112,7 @@ f, **[a, b] kapalı aralığında sürekli** ve N sayısı f(a) ile f(b) arasın
 
 ### Örnek
 
-f(x) = x³ + x − 1 için f(0) = −1 < 0, f(1) = 1 > 0. f polinom olduğundan süreklidir ⇒ (0, 1) aralığında **en az bir kök vardır**.
+f(x) = x³ + x − 1 için f(0) = −1 < 0, f(1) = 1 > 0. f polinom olduğundan süreklidir ⇒ (0, 1) aralığında **en az bir kök vardır**. {{neden: Uç noktalarda zıt işaretlilik ve aralıkta süreklilik koşullarını doğrula ¦ Ara değer teoremini uygula: sürekli fonksiyon zıt işaretler arasında sıfırlanır}}
 
 > ⚠️ ADT kökün **var olduğunu** söyler, **kaç tane** olduğunu ya da **nerede** olduğunu söylemez. Süreklilik şartı olmadan teorem uygulanamaz:
 > 1/x için f(−1) = −1, f(1) = 1 ama arada kök yoktur, çünkü x = 0'da süreksizdir.

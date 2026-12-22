@@ -14,7 +14,7 @@ esnek ve esnek olmayan çarpışmaları ve çok parçacıklı sistemlerin **küt
 
 ### Örnek
 
-1000 kg'lık araç 20 m/s ⇒ p = 20 000 kg·m/s. 0,15 kg'lık beyzbol topu 40 m/s ⇒ p = 6 kg·m/s.
+1000 kg'lık araç 20 m/s ⇒ p = 20 000 kg·m/s. 0,15 kg'lık beyzbol topu 40 m/s ⇒ p = 6 kg·m/s. {{neden:  ¦ Kütle ile hızı çarp, momentum tanımını uygula ¦  ¦ Topun kütlesi ile hızını çarp, momentum tanımını uygula}}
 
 ## 2. İtme (impuls) ve momentum teoremi
 
@@ -28,7 +28,7 @@ esnek ve esnek olmayan çarpışmaları ve çok parçacıklı sistemlerin **küt
 
 0,2 kg'lık top 10 m/s ile duvara çarpıp 8 m/s ile geri dönüyor; temas süresi 0,02 s:
 
-Δp = m(v_s − v_i) = 0,2(−8 − 10) = −3,6 kg·m/s ⇒ F_ort = Δp/Δt = **−180 N** (duvardan dışarı doğru)
+Δp = m(v_s − v_i) = 0,2(−8 − 10) = −3,6 kg·m/s ⇒ F_ort = Δp/Δt = **−180 N** (duvardan dışarı doğru) {{neden: Ters yöndeki son hızı eksi alarak momentum değişimini yaz ¦ Ortalama kuvvet için momentum değişimini etkileşim süresine böl}}
 
 > ⚠️ Geri dönen cisimde hızların işaretleri zıttır; Δp hesabında **işaretleri** mutlaka koru. 10 − 8 yazmak yanlıştır.
 
@@ -36,7 +36,7 @@ esnek ve esnek olmayan çarpışmaları ve çok parçacıklı sistemlerin **küt
 
 Sisteme etki eden **net dış kuvvet sıfırsa** toplam momentum sabittir:
 
-**Σ p_ilk = Σ p_son** ⇒ m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′
+**Σ p_ilk = Σ p_son** ⇒ m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′ {{neden: Dış kuvvet yoksa toplam momentum korunur ¦ İki cismin çarpışma öncesi ve sonrası momentumlarını aç}}
 
 - İç kuvvetler (çarpışma kuvvetleri, patlama) momentumu değiştirmez.
 - Momentum **vektördür**: iki boyutta x ve y bileşenleri ayrı ayrı korunur.
@@ -45,7 +45,7 @@ Sisteme etki eden **net dış kuvvet sıfırsa** toplam momentum sabittir:
 
 4 kg'lık tüfekten 0,01 kg'lık mermi 400 m/s ile çıkıyor (başta durgun):
 
-0 = 0,01 · 400 + 4 · V ⇒ V = **−1 m/s** (tüfek geri teper)
+0 = 0,01 · 400 + 4 · V ⇒ V = **−1 m/s** (tüfek geri teper) {{neden: Başlangıç momentumu sıfır olduğundan son momentumlar toplamını sıfıra eşitle ¦ Eşitlikten tüfeğin geri tepme hızı V'yi yalnız bırak}}
 
 ## 4. Çarpışma türleri
 
@@ -63,12 +63,12 @@ Cisimler birlikte hareket eder: **m₁v₁ + m₂v₂ = (m₁ + m₂)V**
 
 ### Tek boyutta esnek çarpışma (m₂ başta durgun)
 
-- **v₁′ = (m₁ − m₂)/(m₁ + m₂) · v₁**
-- **v₂′ = 2m₁/(m₁ + m₂) · v₁**
+- **v₁′ = (m₁ − m₂)/(m₁ + m₂) · v₁** {{neden: Momentum ve kinetik enerji korunumunu birlikte çözerek v₁′ ifadesini elde et}}
+- **v₂′ = 2m₁/(m₁ + m₂) · v₁** {{neden: Momentum ve kinetik enerji korunumundan durgun cismin son hızını yaz}}
 
 Özel durumlar:
 
-- Eşit kütleler: hızlar **yer değiştirir** (v₁′ = 0, v₂′ = v₁) ⇒ bilardo.
+- Eşit kütleler: hızlar **yer değiştirir** (v₁′ = 0, v₂′ = v₁) ⇒ bilardo. {{neden: Esnek çarpışma formüllerinde kütleleri eşit al ¦ }}
 - m₁ ≫ m₂: hafif cisim ≈ 2v₁ ile fırlar.
 - m₁ ≪ m₂: hafif cisim ≈ −v₁ ile geri döner (duvara çarpan top).
 
@@ -79,8 +79,8 @@ Cisimler birlikte hareket eder: **m₁v₁ + m₂v₂ = (m₁ + m₂)V**
 m kütleli mermi v ile asılı M bloğuna saplanıp onunla h kadar yükselir:
 
 1. Çarpışma (momentum): mv = (m + M)V
-2. Yükselme (enerji): ½(m + M)V² = (m + M)gh ⇒ V = √(2gh)
-3. **v = (m + M)/m · √(2gh)**
+2. Yükselme (enerji): ½(m + M)V² = (m + M)gh ⇒ V = √(2gh) {{neden: Çarpışma sonrası kinetik enerjiyi maksimum yükseklikteki potansiyel enerjiye eşitle ¦ Ortak kütleleri sadeleştirip iki tarafın karekökünü al}}
+3. **v = (m + M)/m · √(2gh)** {{neden: Çarpışmadaki momentum korunumunda V yerine yükselme hızını koy}}
 
 > ⚠️ Çarpışma anında enerji **korunmaz**; ikisini tek denklemde birleştirmek (½mv² = (m + M)gh) yanlış sonuç verir.
 
@@ -88,12 +88,12 @@ m kütleli mermi v ile asılı M bloğuna saplanıp onunla h kadar yükselir:
 
 x ve y için iki ayrı korunum denklemi:
 
-- m₁v₁ₓ + m₂v₂ₓ = m₁v₁ₓ′ + m₂v₂ₓ′
-- m₁v₁ᵧ + m₂v₂ᵧ = m₁v₁ᵧ′ + m₂v₂ᵧ′
+- m₁v₁ₓ + m₂v₂ₓ = m₁v₁ₓ′ + m₂v₂ₓ′ {{neden: Momentum korunumunu yatay eksen bileşenleri için yaz}}
+- m₁v₁ᵧ + m₂v₂ᵧ = m₁v₁ᵧ′ + m₂v₂ᵧ′ {{neden: Momentum korunumunu düşey eksen bileşenleri için yaz}}
 
 Örnek: 1000 kg'lık araç doğuya 20 m/s, 2000 kg'lık kamyon kuzeye 10 m/s; kavşakta çarpışıp yapışıyorlar:
 
-Pₓ = 20 000, Pᵧ = 20 000 ⇒ V = √(2) · 20 000/3000 ≈ **9,4 m/s**, kuzeydoğu yönünde (45°).
+Pₓ = 20 000, Pᵧ = 20 000 ⇒ V = √(2) · 20 000/3000 ≈ **9,4 m/s**, kuzeydoğu yönünde (45°). {{neden:  ¦ Dik bileşenlerden bileşke momentumu Pisagor ile bulup toplam kütleye böl}}
 
 ## 6. Kütle merkezi
 

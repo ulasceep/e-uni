@@ -8,7 +8,7 @@ Dönme için Newton'un ikinci yasasını (τ = Iα) yazacak, makaralı sistemler
 
 Bir kuvvetin bir eksen etrafında döndürme etkisi:
 
-**τ = r F sin φ** (φ: r ile F arasındaki açı) ⇒ vektörel olarak **τ = r × F**
+**τ = r F sin φ** (φ: r ile F arasındaki açı) ⇒ vektörel olarak **τ = r × F** {{neden:  ¦ r ve F vektörlerinin çapraz çarpım tanımını kullan}}
 
 - Birimi N·m (enerji birimi joule ile karıştırılmaz).
 - **Moment kolu** d = r sin φ: eksenden kuvvetin etki çizgisine olan **dik uzaklık** ⇒ τ = F d.
@@ -34,7 +34,7 @@ Kapı kolundan (menteşeye 0,8 m) 50 N kuvvet kapıya dik uygulanıyor: τ = 0,8
 
 ### Örnek
 
-I = 0,5 kg·m²'lik disk kenarına (R = 0,2 m) teğet 10 N kuvvet: τ = 2 N·m ⇒ α = **4 rad/s²**.
+I = 0,5 kg·m²'lik disk kenarına (R = 0,2 m) teğet 10 N kuvvet: τ = 2 N·m ⇒ α = **4 rad/s²**. {{neden: Teğet kuvvet dik etki ettiğinden R ile kuvveti çarp ¦ Dönme için Newton'un ikinci yasasında τ değerini I'ya böl}}
 
 ## 3. Makara ve dönen cisim sistemleri
 
@@ -52,8 +52,8 @@ Makara kütlesi ihmal edilmiyorsa **ipin iki tarafındaki gerilmeler farklıdır
 Kütlesi M = 2 kg, yarıçapı R olan dolu disk makaraya sarılı ipin ucunda m = 1 kg kütle var (g = 10 m/s²):
 
 - Kütle: mg − T = ma
-- Makara: TR = ½MR² · (a/R) ⇒ T = ½Ma = a
-- Topla: mg = (m + ½M)a ⇒ a = 10/2 = **5 m/s²**, T = **5 N**
+- Makara: TR = ½MR² · (a/R) ⇒ T = ½Ma = a {{neden: Makara için τ, disk eylemsizlik momenti ve α bağıntılarını yaz ¦ İki taraftan R'leri sadeleştir ve verilen M değerini yerine koy}}
+- Topla: mg = (m + ½M)a ⇒ a = 10/2 = **5 m/s²**, T = **5 N** {{neden: Kütle ve makara denklemlerini taraf tarafa toplayarak T'yi yok et ¦ Verilen kütlelerle a'yı çekip makara denkleminde yerine koy}}
 
 > ⚠️ Makara kütlesiz kabul edilirse a = g çıkar (serbest düşme). Makaranın eylemsizliği ivmeyi azaltır: **a = mg/(m + I/R²)**.
 
@@ -67,7 +67,7 @@ Kaymadan yuvarlanan cisim için: **v_km = R ω**, **a_km = R α**
 
 ### Eğik düzlemden yuvarlanma (h yüksekliğinden, durgun başlangıç)
 
-Mgh = ½Mv² + ½(cMR²)(v/R)² ⇒ **v = √(2gh/(1 + c))** (I = cMR²)
+Mgh = ½Mv² + ½(cMR²)(v/R)² ⇒ **v = √(2gh/(1 + c))** (I = cMR²) {{neden: Mekanik enerji korunumunda öteleme ve dönme kinetik enerjilerini topla ¦ M ve R'leri sadeleştirip ortak çarpanla v'yi yalnız bırak}}
 
 | Cisim | c | v (h'den sonra) |
 |---|---|---|

@@ -13,7 +13,7 @@ tahminini**, **mutlak** ve **koşullu** yakınsaklığı ve bir seri için **tes
 ise seri **yakınsaktır**.
 
 - Σ (−1)ⁿ⁺¹/n: 1/n azalan, → 0 ⇒ yakınsak (toplam ln 2).
-- Σ (−1)ⁿ ln n/n: f(x) = ln x/x, f'(x) = (1 − ln x)/x² < 0 (x > e) ⇒ n ≥ 3'ten itibaren azalan; → 0 ⇒ yakınsak.
+- Σ (−1)ⁿ ln n/n: f(x) = ln x/x, f'(x) = (1 − ln x)/x² < 0 (x > e) ⇒ n ≥ 3'ten itibaren azalan; → 0 ⇒ yakınsak. {{neden: Pozitif kısmı sürekli fonksiyona genişletip bölüm kuralıyla türev al ¦ Türev işaretiyle azalanlığı ve L'Hôpital ile sıfır limitini gör ¦ Leibniz alterne seri testinin koşulları sağlandığından seri yakınsaktır}}
 - Σ (−1)ⁿ n/(n + 1): bₙ → 1 ≠ 0 ⇒ n. terim testinden **ıraksak** (alterne test uygulanamaz).
 
 > ⚠️ İki koşuldan biri sağlanmazsa test "ıraksak" demez; yalnızca n. terim testi ıraksaklık gösterir.
@@ -29,7 +29,7 @@ ve hata, ilk atılan terimle **aynı işaretlidir**.
 **Örnek**: Σ (−1)ⁿ⁺¹/n! = 1 − 1/e ≈ 0,63212. Hatanın 0,001'den küçük olması için bₙ₊₁ = 1/(n + 1)! < 0,001:
 1/6! ≈ 0,00139 (yetmez), 1/7! ≈ 0,000198 ✓ ⇒ **6 terim** yeterli: S₆ ≈ 0,63194 (gerçek hata 0,00018).
 
-**Örnek**: Σ (−1)ⁿ⁺¹/n³ için 1/(n + 1)³ < 0,001 ⇒ n + 1 ≥ 11 ⇒ **10 terim**.
+**Örnek**: Σ (−1)ⁿ⁺¹/n³ için 1/(n + 1)³ < 0,001 ⇒ n + 1 ≥ 11 ⇒ **10 terim**. {{neden: Alterne seri hata sınırını ilk ihmal edilen terimle kur ¦ İki tarafın küpkökünü alıp en küçük tam sayıyı seç ¦ Eşitsizlikten n değerini çekerek gereken terim sayısını belirle}}
 
 ## 3. Mutlak ve koşullu yakınsaklık
 

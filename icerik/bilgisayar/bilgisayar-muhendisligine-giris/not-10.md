@@ -41,7 +41,7 @@ UDP bağlantısız, hızlı, garanti yok; canlı yayın, oyun, DNS sorguları.
 
 ## 3. IP adresleme ve alt ağ
 
-**IPv4**: 32 bit, dört onlu sekizli (192.168.10.77) ⇒ 2³² ≈ 4,3 milyar adres. **IPv6**: 128 bit ⇒ 2¹²⁸ ≈ 3,4 · 10³⁸.
+**IPv4**: 32 bit, dört onlu sekizli (192.168.10.77) ⇒ 2³² ≈ 4,3 milyar adres. **IPv6**: 128 bit ⇒ 2¹²⁸ ≈ 3,4 · 10³⁸. {{neden:  ¦ Toplam bit sayısı kadar ikinin kuvvetini alarak adres uzayını belirle ¦  ¦ Bit sayısını ikinin üssü yaparak toplam adres sayısını elde et}}
 
 **CIDR /n**: ilk n bit ağ, kalan 32 − n bit ana bilgisayar (host). Kullanılabilir host sayısı **2^(32 − n) − 2** (ağ adresi ve yayın adresi
 çıkarılır).
@@ -72,10 +72,10 @@ Ağ adresi **192.168.10.64**, yayın **192.168.10.127**, kullanılabilir **.65 �
 
 ## 5. Bant genişliği ve gecikme
 
-- **İletim (aktarım) gecikmesi** = L / R (paket boyutu / bağlantı hızı). 1500 B, 100 Mbit/s ⇒ 12.000 / 10⁸ = **120 µs**.
-- **Yayılma gecikmesi** = d / v (mesafe / sinyal hızı ≈ 2 · 10⁸ m/s). 2000 km ⇒ **10 ms**.
+- **İletim (aktarım) gecikmesi** = L / R (paket boyutu / bağlantı hızı). 1500 B, 100 Mbit/s ⇒ 12.000 / 10⁸ = **120 µs**. {{neden:  ¦ Paket boyutunu bite çevirip bağlantı hızına böl}}
+- **Yayılma gecikmesi** = d / v (mesafe / sinyal hızı ≈ 2 · 10⁸ m/s). 2000 km ⇒ **10 ms**. {{neden:  ¦ Mesafeyi metreye çevirip sinyal yayılma hızına böl}}
 - **Toplam** ≈ iletim + yayılma + kuyruk + işleme. Depola-ilet ile k bağlantıdan geçen paket: k · L/R + toplam yayılma.
-- **Dosya aktarımı**: 1 MB, 10 Mbit/s ⇒ 8 · 10⁶ / 10⁷ = **0,8 s**.
+- **Dosya aktarımı**: 1 MB, 10 Mbit/s ⇒ 8 · 10⁶ / 10⁷ = **0,8 s**. {{neden:  ¦ Dosya boyutunu bite çevirip bağlantı hızına böl}}
 - **Verim (throughput)**: yol üzerindeki en yavaş bağlantı (darboğaz) belirler.
 - **Bant genişliği × gecikme**: 100 Mbit/s × 50 ms = 5 Mbit = 625 KB "yolda" veri.
 

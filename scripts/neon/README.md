@@ -5,6 +5,7 @@ Ders notlarını ve soruları yapay zekâya yazdırıp denetletir, biçim kontro
 ## Her hafta için akış
 1. **Yazar** not-NN.md (konu anlatımı) ve hafta-NN.md (kolay/orta/zor + ≥20 klasik soru) yazar.
 2. **Bağımsız denetçi** (başka model) tıbbi/bilimsel doğruluğu, şıkları, açıklamaları denetler ve düzeltir.
+   Ardından `neden.mjs` tahtadaki her işlem adımına "ne yapıldı, neden" satırını ekler (zorunlu; formüllere dokunmaz).
 3. `npm run icerik:kontrol` + klasik ≥ 20 kontrolü. Hata varsa denetçi düzeltir (en fazla 3 deneme).
 4. Geçerse commit + push. 14. hafta tamamlanınca ders.json'daki `kismi` kaldırılır.
 

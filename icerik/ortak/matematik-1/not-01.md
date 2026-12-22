@@ -33,13 +33,13 @@ Eşitsizliklerde denklemlerdeki gibi işlem yapılır, **tek bir istisnayla**:
 
 **Örnek:** 3x − 5 ≤ 7 eşitsizliğini çözün.
 
-3x ≤ 12 ⇒ x ≤ 4. Çözüm kümesi: **(−∞, 4]**.
+3x ≤ 12 ⇒ x ≤ 4. Çözüm kümesi: **(−∞, 4]**. {{neden:  ¦ İki tarafı pozitif katsayıya böl, yön korunur; sonucu aralık biçiminde yaz}}
 
 ### İkinci dereceden eşitsizlik (işaret tablosu)
 
 **Örnek:** x² − x − 6 > 0 eşitsizliğini çözün.
 
-1. Kökleri bulun: x² − x − 6 = (x − 3)(x + 2) = 0 ⇒ x = −2, x = 3.
+1. Kökleri bulun: x² − x − 6 = (x − 3)(x + 2) = 0 ⇒ x = −2, x = 3. {{neden: İkinci dereceden ifadeyi çarpanlarına ayırıp sıfıra eşitle ¦ Her çarpanı ayrı ayrı sıfıra eşitleyerek kökleri bul}}
 2. Sayı doğrusunu köklerle üç bölgeye ayırın ve her bölgede işareti inceleyin:
 
 | Bölge | x + 2 | x − 3 | Çarpım |
@@ -64,7 +64,7 @@ Mutlak değer, bir sayının sıfıra uzaklığıdır: |x| = x (x ≥ 0 ise), |x
 
 **Örnek 1:** |x − 2| < 3 ⇒ −3 < x − 2 < 3 ⇒ −1 < x < 5. Çözüm: **(−1, 5)**.
 
-**Örnek 2:** |2x − 1| ≥ 5 ⇒ 2x − 1 ≥ 5 veya 2x − 1 ≤ −5 ⇒ x ≥ 3 veya x ≤ −2. Çözüm: **(−∞, −2] ∪ [3, ∞)**.
+**Örnek 2:** |2x − 1| ≥ 5 ⇒ 2x − 1 ≥ 5 veya 2x − 1 ≤ −5 ⇒ x ≥ 3 veya x ≤ −2. Çözüm: **(−∞, −2] ∪ [3, ∞)**. {{neden:  ¦ Mutlak değerin büyük-eşit kuralıyla eşitsizliği iki duruma ayır ¦ Her iki eşitsizlikte x'i yalnız bırak ve aralıkların birleşimini yaz}}
 
 > ⚠️ Sık yapılan hata: |x| > 3 eşitsizliğini "−3 < x < 3" diye çözmek. "Büyüktür" durumunda çözüm iki parçalıdır: x < −3 veya x > 3.
 
@@ -85,15 +85,15 @@ Gerçel sayılarda üç yasak durumu kontrol edin:
 3. **Logaritmanın içi pozitif olmalı:** f(x) = ln(x² − 4x) için x(x − 4) > 0 → (−∞, 0) ∪ (4, ∞).
 
 **Örnek:** f(x) = √(4 − x²) için tanım ve değer kümesi.
-4 − x² ≥ 0 ⇒ −2 ≤ x ≤ 2, yani tanım kümesi **[−2, 2]**. 4 − x² en fazla 4 olduğundan √ en fazla 2'dir ve en az 0'dır: değer kümesi **[0, 2]**. (Bu, yarıçapı 2 olan çemberin üst yarısıdır.)
+4 − x² ≥ 0 ⇒ −2 ≤ x ≤ 2, yani tanım kümesi **[−2, 2]**. 4 − x² en fazla 4 olduğundan √ en fazla 2'dir ve en az 0'dır: değer kümesi **[0, 2]**. (Bu, yarıçapı 2 olan çemberin üst yarısıdır.) {{neden:  ¦ Karekökün gerçel olması için kök içini sıfırdan büyük-eşit yap ¦ İkinci dereceden eşitsizliği çözerek x'in alabileceği kapalı aralığı belirle}}
 
 ## 5. Bileşke fonksiyon
 
 (f ∘ g)(x) = f(g(x)): **önce g, sonra f** uygulanır.
 
 **Örnek:** f(x) = 2x + 1, g(x) = x² ise
-- (f ∘ g)(2) = f(g(2)) = f(4) = 9
-- (g ∘ f)(2) = g(f(2)) = g(5) = 25
+- (f ∘ g)(2) = f(g(2)) = f(4) = 9 {{neden: Bileşke tanımını uygula: önce içteki g değerini bul, sonra f içine yaz}}
+- (g ∘ f)(2) = g(f(2)) = g(5) = 25 {{neden: Bileşke tanımını uygula: önce içteki f değerini bul, sonra g içine yaz}}
 
 > ⚠️ Genellikle f ∘ g ≠ g ∘ f. Bileşkenin tanım kümesi, g'nin tanım kümesinde olup g(x) değeri f'nin tanım kümesine düşen x'lerdir. Örnek: f(x) = √x, g(x) = x − 1 ⇒ (f ∘ g)(x) = √(x − 1), tanım kümesi [1, ∞).
 
@@ -123,7 +123,7 @@ f fonksiyonu **birebir** ise (farklı x'ler farklı y'lere gider), tersi f⁻¹ 
 
 **Örnek:** f(x) = (2x + 3)/(x − 1)
 
-y(x − 1) = 2x + 3 ⇒ yx − y = 2x + 3 ⇒ x(y − 2) = y + 3 ⇒ x = (y + 3)/(y − 2)
+y(x − 1) = 2x + 3 ⇒ yx − y = 2x + 3 ⇒ x(y − 2) = y + 3 ⇒ x = (y + 3)/(y − 2) {{neden: f(x) yerine y yazıp iki tarafı payda ile çarp ¦ Sol tarafta y'yi parantez içine dağıt ¦ x'li terimleri solda toplayıp ortak x parantezine al ¦ İki tarafı x'in katsayısına bölerek x'i yalnız bırak}}
 
 Dolayısıyla **f⁻¹(x) = (x + 3)/(x − 2)**. f'nin değer kümesi, f⁻¹'in tanım kümesidir: ℝ ∖ {2}.
 
@@ -155,11 +155,11 @@ Bazı fonksiyonlar tanım kümesinin farklı parçalarında farklı kurallarla v
 
 - f(−3): −3 < 1 olduğundan ilk kural: −3 + 2 = **−1**
 - f(1): 1 ≥ 1 olduğundan ikinci kural: 1² = **1**
-- f(2): 2² = **4**
+- f(2): 2² = **4** {{neden: Girdi değerinin düştüğü aralığa karşılık gelen parçadaki kuralı uygula}}
 
 > 💡 Önce x'in hangi parçaya düştüğüne bak; sınır noktası (burada x = 1) yalnızca "≤" ya da "≥" yazan parçaya aittir.
 
-Değer kümesini bulmak için her parçanın değerlerini ayrı ayrı bulup birleştir: x < 1 iken x + 2 < 3, yani (−∞, 3); x ≥ 1 iken x² ≥ 1, yani [1, ∞). Birleşim (−∞, 3) ∪ [1, ∞) = **ℝ**.
+Değer kümesini bulmak için her parçanın değerlerini ayrı ayrı bulup birleştir: x < 1 iken x + 2 < 3, yani (−∞, 3); x ≥ 1 iken x² ≥ 1, yani [1, ∞). Birleşim (−∞, 3) ∪ [1, ∞) = **ℝ**. {{neden: Pozitif aralıkta kare fonksiyonu artan olduğundan ikinci parçanın görüntü aralığını belirle ¦ İki parçanın örtüşen görüntü aralıklarını birleştirerek tüm değer kümesini yaz}}
 
 ## Özet
 

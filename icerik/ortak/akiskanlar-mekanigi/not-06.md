@@ -11,13 +11,13 @@ içerecek biçimde genelleştiriyor; doğrusal ivmelenen ve dönen kaplardaki ba
 Akışkandan dx, dy, dz boyutlarında küçük bir eleman alalım. Akışkan katı gibi hareket ettiği için elemana yalnızca **basınç kuvvetleri**
 ve **ağırlık** etkir. Newton'un ikinci yasası δm·a = ΣF uygulanırsa, birim hacim için:
 
-**−∇P + ρg⃗ = ρa⃗**
+**−∇P + ρg⃗ = ρa⃗** {{neden: Birim hacimdeki basınç ve ağırlık kuvvetlerini Newton yasasına yaz}}
 
 z eksenini düşey yukarı alıp g⃗ = −g k⃗ yazarsak bileşenler:
 
-- ∂P/∂x = −ρa_x
-- ∂P/∂y = −ρa_y
-- ∂P/∂z = −ρ(g + a_z)
+- ∂P/∂x = −ρa_x {{neden: Vektör denkleminin x ekseni bileşenini yaz}}
+- ∂P/∂y = −ρa_y {{neden: Vektör denkleminin y ekseni bileşenini yaz}}
+- ∂P/∂z = −ρ(g + a_z) {{neden: Vektör denkleminin düşey z ekseni bileşenini yaz}}
 
 Özel durumlar:
 - **Durgun akışkan** (a = 0): ∂P/∂z = −ρg; geçen haftalarda kullandığımız hidrostatik denklem.
@@ -30,7 +30,7 @@ Bu denklemler Euler hareket denkleminin viskoz terimler sıfırken aldığı bi�
 
 Bir kabın x–z düzleminde sabit ivmeyle (a_x, a_z) hareket ettiğini düşünelim. Basıncın tam diferansiyeli:
 
-dP = (∂P/∂x)dx + (∂P/∂z)dz = −ρa_x dx − ρ(g + a_z) dz
+dP = (∂P/∂x)dx + (∂P/∂z)dz = −ρa_x dx − ρ(g + a_z) dz {{neden: Basıncın tam diferansiyelinde kısmi türevleri yerine koy}}
 
 ### 2.1 Basınç dağılımı
 
@@ -42,7 +42,7 @@ dP = (∂P/∂x)dx + (∂P/∂z)dz = −ρa_x dx − ρ(g + a_z) dz
 
 Sabit basınç yüzeylerinde dP = 0 ⇒
 
-**dz/dx = −a_x / (g + a_z)**  ⇒  serbest yüzeyin eğimi  **tan θ = a_x / (g + a_z)**
+**dz/dx = −a_x / (g + a_z)**  ⇒  serbest yüzeyin eğimi  **tan θ = a_x / (g + a_z)** {{neden: Sabit basınç yüzeyinde dP'yi sıfıra eşitleyip eğimi çek ¦ Eğimin büyüklüğünü yatayla yapılan açının tanjantına eşitle}}
 
 Sabit basınç yüzeyleri, serbest yüzey de dahil, birbirine paralel eğik düzlemlerdir. Serbest yüzey, etkin yerçekimi vektörüne
 (g⃗ − a⃗) diktir.
@@ -53,10 +53,10 @@ kabın arka ucunda sıvı Δz = (L/2)tan θ kadar yükselir, ön ucunda aynı mi
 ### Örnek 1: Kamyondaki su tankı
 
 Boyu 3 m, yüksekliği 1,5 m olan açık bir tank 1 m yüksekliğe kadar suyla doludur ve yatay yolda a_x = 3 m/s² ile hızlanıyor.
-- tan θ = 3/9,81 ≈ 0,306 ⇒ θ ≈ **17,0°**.
-- Arka uçta yükselme: Δz = 1,5·0,306 ≈ **0,459 m** ⇒ arkada su yüksekliği ≈ 1,459 m (< 1,5 m, taşmaz); önde ≈ 0,541 m.
+- tan θ = 3/9,81 ≈ 0,306 ⇒ θ ≈ **17,0°**. {{neden: Yatay ivmeyi yerçekimi ivmesine böl ¦ Arktanjant alarak serbest yüzey açısını bul}}
+- Arka uçta yükselme: Δz = 1,5·0,306 ≈ **0,459 m** ⇒ arkada su yüksekliği ≈ 1,459 m (< 1,5 m, taşmaz); önde ≈ 0,541 m. {{neden: Tankın yarı uzunluğunu yüzey eğimiyle çarp ¦ Başlangıç yüksekliğine Δz'yi arkada ekle, önde çıkar}}
 - Taban basınçları (gösterge): arkada ρg·1,459 ≈ **14,3 kPa**, önde ρg·0,541 ≈ **5,3 kPa**. Bu basınç farkı, suyu hızlandıran net yatay kuvveti sağlar.
-- Taşmanın başlayacağı ivme: Δz = 0,5 m ⇒ tan θ = 0,5/1,5 ⇒ a_x = 9,81/3 ≈ **3,27 m/s²**.
+- Taşmanın başlayacağı ivme: Δz = 0,5 m ⇒ tan θ = 0,5/1,5 ⇒ a_x = 9,81/3 ≈ **3,27 m/s²**. {{neden:  ¦ İzin verilen yükselmeyi tankın yarı uzunluğuna böl ¦ Bulunan eğimi yerçekimi ivmesiyle çarp}}
 
 Bu sonuç, tanker kamyonlarının neden bölmeli yapıldığını da açıklar: bölmeler her bölmenin L'sini kısaltarak sıvı yüzeyinin
 yükselmesini ve sıvının çalkalanmasını azaltır.
@@ -79,13 +79,13 @@ hareket eder ve merkezcil ivmesi **a_r = −rω²** (merkeze doğru) olur; a_θ 
 
 Silindirik koordinatlarda genel denklem:
 
-- ∂P/∂r = ρrω²
-- ∂P/∂θ = 0
-- ∂P/∂z = −ρg
+- ∂P/∂r = ρrω² {{neden: Radyal basınç gradyanını merkezcil ivmeyle ilişkilendir}}
+- ∂P/∂θ = 0 {{neden: Eksenel simetri nedeniyle teğetsel basınç değişimini sıfır al}}
+- ∂P/∂z = −ρg {{neden: Düşeyde ivme olmadığından hidrostatik basınç gradyanını yaz}}
 
 ### 3.1 Basınç dağılımı
 
-dP = ρrω² dr − ρg dz ⇒ integral: **P = P₀ + (ρω²/2) r² − ρg(z − z₀)**
+dP = ρrω² dr − ρg dz ⇒ integral: **P = P₀ + (ρω²/2) r² − ρg(z − z₀)** {{neden: Basıncın tam diferansiyelinde radyal ve düşey türevleri yerine koy ¦ İki tarafın integralini referans noktasından itibaren al}}
 
 Basınç dışa doğru (r arttıkça) artar, yukarı doğru azalır.
 

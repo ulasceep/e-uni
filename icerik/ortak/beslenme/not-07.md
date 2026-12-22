@@ -210,7 +210,7 @@ Yalnızca anne sütüyle beslenen bebeğe **ek su verilmez**; anne sütü sıcak
 - İkinci 10 kg için **50 mL/kg**
 - 20 kg'ın üzerindeki her kg için **20 mL/kg**
 
-Örnek: 15 kg çocuk → 10 × 100 + 5 × 50 = 1000 + 250 = **1250 mL/gün**. 25 kg çocuk → 1000 + 500 + 5 × 20 = **1600 mL/gün**.
+Örnek: 15 kg çocuk → 10 × 100 + 5 × 50 = 1000 + 250 = **1250 mL/gün**. 25 kg çocuk → 1000 + 500 + 5 × 20 = **1600 mL/gün**. {{neden: Holliday-Segar kuralıyla ilk dilim ve kalan ağırlığın sıvısını topla ¦ Holliday-Segar kuralında üç ağırlık diliminin sıvı gereksinimlerini topla}}
 
 ## 9. Hemşirelik süreci ve vaka
 

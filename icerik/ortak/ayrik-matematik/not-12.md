@@ -17,8 +17,8 @@ R, A üzerinde **yansıyan, simetrik ve geçişmeli** ise **denklik bağıntıs�
 
 **İspat şablonu (mod n)**:
 - Yansıma: a − a = 0 = n · 0.
-- Simetri: a − b = nk ⇒ b − a = n(−k).
-- Geçişme: a − b = nk, b − c = nm ⇒ a − c = n(k + m).
+- Simetri: a − b = nk ⇒ b − a = n(−k). {{neden: Bölünebilme tanımını a ve b farkı için yaz ¦ Eşitliğin iki tarafını eksi ile çarp}}
+- Geçişme: a − b = nk, b − c = nm ⇒ a − c = n(k + m). {{neden: İki denkliği bölünebilme tanımıyla denklem olarak yaz ¦ İki denklemi taraf tarafa toplayıp b terimini yok et}}
 
 ## 2. Denklik sınıfları ve bölümlemeler
 
@@ -42,14 +42,14 @@ R, A üzerinde **yansıyan, simetrik ve geçişmeli** ise **denklik bağıntıs�
 
 a ≡ b (mod n) ⇔ a ve b'nin n'ye bölümünden kalanlar aynı.
 
-- mod 3 sınıfları: [0] = {…, −3, 0, 3, 6, …}, [1] = {…, −2, 1, 4, …}, [2] = {…, −1, 2, 5, …}. ℤ₃ = {[0], [1], [2]}.
-- −17 mod 5 = 3 (çünkü −17 = 5 · (−4) + 3). Kalan her zaman 0 ≤ r < n.
+- mod 3 sınıfları: [0] = {…, −3, 0, 3, 6, …}, [1] = {…, −2, 1, 4, …}, [2] = {…, −1, 2, 5, …}. ℤ₃ = {[0], [1], [2]}. {{neden: Aynı kalanı veren tam sayıları denklik sınıflarında topla ¦ Tüm denklik sınıflarını bölüm kümesi olarak yaz}}
+- −17 mod 5 = 3 (çünkü −17 = 5 · (−4) + 3). Kalan her zaman 0 ≤ r < n. {{neden: Bölme algoritmasını negatif sayıya pozitif kalanla uygula ¦ }}
 
 **Aritmetik**: a ≡ b ve c ≡ d (mod n) ⇒ a + c ≡ b + d, a · c ≡ b · d, aᵏ ≡ bᵏ (mod n).
 
 Uygulamalar:
-- 7¹⁰⁰ mod 5: 7 ≡ 2, 2⁴ = 16 ≡ 1 ⇒ 2¹⁰⁰ = (2⁴)²⁵ ≡ 1.
-- 3²⁰²⁶ mod 7: 3⁶ ≡ 1 (Fermat), 2026 = 6 · 337 + 4 ⇒ 3⁴ = 81 ≡ 4.
+- 7¹⁰⁰ mod 5: 7 ≡ 2, 2⁴ = 16 ≡ 1 ⇒ 2¹⁰⁰ = (2⁴)²⁵ ≡ 1. {{neden: Tabanı modüle göre indirge ve bire denk kuvvet bul ¦ Üssü dördün katı şeklinde ayırıp denkliği yerine koy}}
+- 3²⁰²⁶ mod 7: 3⁶ ≡ 1 (Fermat), 2026 = 6 · 337 + 4 ⇒ 3⁴ = 81 ≡ 4. {{neden: Fermat küçük teoremini uygula ve üssü modül eksi bire böl ¦ Bire denk kısmı atıp kalan kuvveti modülde indirge}}
 - 9'a bölünebilme: 10 ≡ 1 (mod 9) ⇒ sayı ≡ rakamları toplamı (mod 9).
 - Hash: h(k) = k mod m aynı kovaya düşen anahtarlar bir denklik sınıfıdır.
 

@@ -6,13 +6,13 @@
 
 Bir rijit cismin dengede olması için yalnızca ötelenmemesi değil, **dönmemesi** de gerekir. Bu nedenle iki vektör koşulu birlikte sağlanmalıdır:
 
-**ΣF = 0** ve **ΣM_O = 0**
+**ΣF = 0** ve **ΣM_O = 0** {{neden: Rijit cisim dengesi için kuvvet ve moment toplamları sıfırdır}}
 
 Burada O herhangi bir noktadır. Geçen hafta gördüğümüz gibi her kuvvet sistemi bir noktada F_R ve (M_R)_O'ya indirgenebilir; denge, bu ikisinin de sıfır olması demektir.
 
 Düzlemde (kuvvetler xy düzleminde) bu koşullar üç skaler denkleme iner:
 
-**ΣF_x = 0, ΣF_y = 0, ΣM_O = 0**
+**ΣF_x = 0, ΣF_y = 0, ΣM_O = 0** {{neden: Düzlemsel rijit cisim için üç skaler denge denklemi}}
 
 Yani düzlemde tek bir rijit cisim için **en fazla üç bilinmeyen** bulunabilir.
 
@@ -59,11 +59,11 @@ Eğik bir yüzeyde duran kayıcı mesnedin tepkisi **eğik yüzeye diktir**; dü
 
 **SCD**: A'da A_x, A_y; B'de B_y. Yayılı yükün eşdeğeri 3·3 = 9 kN, x = 4,5 m'de.
 
-- ΣF_x = 0: **A_x = 0**
-- ΣM_A = 0: B_y·6 − 12·2 − 9·4,5 = 0 ⇒ B_y = (24 + 40,5)/6 = **10,75 kN**
-- ΣF_y = 0: A_y + 10,75 − 12 − 9 = 0 ⇒ **A_y = 10,25 kN**
+- ΣF_x = 0: **A_x = 0** {{neden: Başka yatay dış yük olmadığından A_x tepkisi sıfırdır}}
+- ΣM_A = 0: B_y·6 − 12·2 − 9·4,5 = 0 ⇒ B_y = (24 + 40,5)/6 = **10,75 kN** {{neden: A noktasına göre moment toplamını sıfıra eşitle ¦ Moment denkleminden B_y mesnet tepkisini yalnız bırak}}
+- ΣF_y = 0: A_y + 10,75 − 12 − 9 = 0 ⇒ **A_y = 10,25 kN** {{neden: Bulunan B_y ile düşey kuvvetler toplamını sıfıra eşitle ¦ Düşey denge denkleminden A_y tepkisini yalnız bırak}}
 
-**Sağlama** (ΣM_B = 0): −A_y·6 + 12·4 + 9·1,5 = −61,5 + 48 + 13,5 = 0 ✓.
+**Sağlama** (ΣM_B = 0): −A_y·6 + 12·4 + 9·1,5 = −61,5 + 48 + 13,5 = 0 ✓. {{neden: B noktasına göre moment alıp sonucun sıfır olduğunu doğrula}}
 
 ### Çözümlü örnek 2: konsol kiriş
 
@@ -71,9 +71,9 @@ Eğik bir yüzeyde duran kayıcı mesnedin tepkisi **eğik yüzeye diktir**; dü
 
 **Çözüm**: Yayılı yük 8 kN, x = 2 m'de.
 
-- ΣF_x = 0: A_x = 0
-- ΣF_y = 0: A_y = 8 + 5 = **13 kN**
-- ΣM_A = 0: M_A − 8·2 − 5·4 − 6 = 0 ⇒ **M_A = 42 kN·m** (saat yönünün tersine)
+- ΣF_x = 0: A_x = 0 {{neden: Yatay dış yük olmadığından ankastre yatay tepkisi sıfırdır}}
+- ΣF_y = 0: A_y = 8 + 5 = **13 kN** {{neden: Düşey kuvvet dengesinden A_y tepkisini aşağı yüklere eşitle}}
+- ΣM_A = 0: M_A − 8·2 − 5·4 − 6 = 0 ⇒ **M_A = 42 kN·m** (saat yönünün tersine) {{neden: Ankastre A noktasına göre moment toplamını sıfıra eşitle ¦ Moment denkleminden M_A ankastre momentini yalnız bırak}}
 
 Çiftin kiriş üzerindeki yeri önemsizdir (serbest vektör); ama işareti önemlidir.
 
@@ -81,11 +81,11 @@ Eğik bir yüzeyde duran kayıcı mesnedin tepkisi **eğik yüzeye diktir**; dü
 
 5 m uzunluğundaki yatay AB kirişi A'da sabit mafsalla, B'de 30° eğimli bir yüzeyde duran kayıcı mesnetle taşınmaktadır. B'deki tepki, yüzeye dik olduğundan düşeyle 30° açı yapar ve sola yatıktır: B = B(−sin 30° i + cos 30° j). Kirişe x = 3 m'de, yatayla 60° açı yapan ve sol aşağıya yönelen 10 kN'luk bir kuvvet etkimektedir. Tepkileri bulunuz.
 
-**Çözüm**: Yük: F = 10(cos 240° i + sin 240° j) = (−5 i − 8,660 j) kN.
+**Çözüm**: Yük: F = 10(cos 240° i + sin 240° j) = (−5 i − 8,660 j) kN. {{neden: Eğik yükü açısının kosinüs ve sinüsüyle dik bileşenlerine ayır}}
 
-- ΣM_A = 0: B cos 30°·5 − 8,660·3 = 0 ⇒ B = 25,98/4,330 = **6,0 kN**
-- ΣF_x = 0: A_x − 6,0 sin 30° − 5 = 0 ⇒ **A_x = 8,0 kN**
-- ΣF_y = 0: A_y + 6,0 cos 30° − 8,660 = 0 ⇒ **A_y = 3,46 kN**
+- ΣM_A = 0: B cos 30°·5 − 8,660·3 = 0 ⇒ B = 25,98/4,330 = **6,0 kN** {{neden: A noktasına göre moment toplamını sıfıra eşitle ¦ Moment denkleminden B mesnet tepkisini yalnız bırak}}
+- ΣF_x = 0: A_x − 6,0 sin 30° − 5 = 0 ⇒ **A_x = 8,0 kN** {{neden: Bulunan B ile yatay kuvvetler toplamını sıfıra eşitle ¦ Yatay denge denkleminden A_x tepkisini yalnız bırak}}
+- ΣF_y = 0: A_y + 6,0 cos 30° − 8,660 = 0 ⇒ **A_y = 3,46 kN** {{neden: Bulunan B ile düşey kuvvetler toplamını sıfıra eşitle ¦ Düşey denge denkleminden A_y tepkisini yalnız bırak}}
 
 ### Çözümlü örnek 4: kabloyla tutulan kol
 
@@ -93,9 +93,9 @@ Eğik bir yüzeyde duran kayıcı mesnedin tepkisi **eğik yüzeye diktir**; dü
 
 **Çözüm**: Kablo B'den C'ye: (−4, 3)/5 ⇒ T(−0,8 i + 0,6 j).
 
-- ΣM_A = 0: 0,6T·4 − 2·4 − 0,5·2 = 0 ⇒ 2,4T = 9 ⇒ **T = 3,75 kN**
-- ΣF_x = 0: A_x − 0,8·3,75 = 0 ⇒ **A_x = 3,0 kN** (duvardan dışarı doğru, kola basınç)
-- ΣF_y = 0: A_y + 0,6·3,75 − 2,5 = 0 ⇒ **A_y = 0,25 kN**
+- ΣM_A = 0: 0,6T·4 − 2·4 − 0,5·2 = 0 ⇒ 2,4T = 9 ⇒ **T = 3,75 kN** {{neden: A noktasına göre moment toplamını sıfıra eşitle ¦ Çarpımları düzenleyip bilinen terimleri karşı tarafa geçir ¦ Katsayıya bölerek T kablo gerilmesini yalnız bırak}}
+- ΣF_x = 0: A_x − 0,8·3,75 = 0 ⇒ **A_x = 3,0 kN** (duvardan dışarı doğru, kola basınç) {{neden: Bulunan T ile yatay kuvvetler toplamını sıfıra eşitle ¦ Yatay denklemden A_x tepkisini yalnız bırak}}
+- ΣF_y = 0: A_y + 0,6·3,75 − 2,5 = 0 ⇒ **A_y = 0,25 kN** {{neden: Bulunan T ile düşey kuvvetler toplamını sıfıra eşitle ¦ Düşey denklemden A_y tepkisini yalnız bırak}}
 
 Kablonun yatay bileşeni kolu duvara doğru bastırır; bu nedenle mafsal tepkisinin yatay bileşeni büyüktür.
 
@@ -115,9 +115,9 @@ Sonuç: Her iki ucundan mafsallı, arada yük almayan ağırlıksız bir çubuk,
 
 **Çözüm**: BC iki kuvvet elemanıdır; kirişe C'den B'ye doğru (basınç varsayımıyla) etki eder: yön (cos 60°, sin 60°) = (0,5; 0,866).
 
-- ΣM_A = 0: 0,866·F_BC·3 − 6·1,5 = 0 ⇒ **F_BC = 3,46 kN** (basınç)
-- ΣF_x = 0: A_x + 0,5·3,46 = 0 ⇒ **A_x = −1,73 kN** (yani 1,73 kN sola)
-- ΣF_y = 0: A_y + 3,0 − 6 = 0 ⇒ **A_y = 3,0 kN**
+- ΣM_A = 0: 0,866·F_BC·3 − 6·1,5 = 0 ⇒ **F_BC = 3,46 kN** (basınç) {{neden: A noktasına göre moment toplamını sıfıra eşitle ¦ Moment denkleminden F_BC dikme kuvvetini yalnız bırak}}
+- ΣF_x = 0: A_x + 0,5·3,46 = 0 ⇒ **A_x = −1,73 kN** (yani 1,73 kN sola) {{neden: Bulunan F_BC ile yatay kuvvetler toplamını sıfıra eşitle ¦ Yatay denklemden A_x tepkisini yalnız bırak}}
+- ΣF_y = 0: A_y + 3,0 − 6 = 0 ⇒ **A_y = 3,0 kN** {{neden: F_BC düşey bileşeniyle düşey kuvvetler toplamını sıfıra eşitle ¦ Düşey denklemden A_y tepkisini yalnız bırak}}
 
 ### Üç kuvvet elemanı
 
@@ -131,9 +131,9 @@ Bu özellik, bilinmeyen bir mafsal tepkisinin **doğrultusunu** grafik olarak bu
 
 **Çözüm**: A'yı orijin alalım; duvar x = −2,5 m'dedir. Merdivenin ağırlık merkezi (−1,25; 3), kişi (−1,667; 4) m'dedir. Bilinmeyenler: duvar tepkisi N_B (yatay, duvardan dışarı, +x), zemin tepkisi N_A (düşey), ip kuvveti T (yatay, −x).
 
-- ΣM_A = 0: −6N_B + 250·1,25 + 750·1,667 = 0 ⇒ 6N_B = 312,5 + 1250 ⇒ **N_B = 260,4 N**
-- ΣF_y = 0: **N_A = 250 + 750 = 1000 N**
-- ΣF_x = 0: N_B − T = 0 ⇒ **T = 260,4 N**
+- ΣM_A = 0: −6N_B + 250·1,25 + 750·1,667 = 0 ⇒ 6N_B = 312,5 + 1250 ⇒ **N_B = 260,4 N** {{neden: A noktasına göre moment toplamını sıfıra eşitle ¦ Çarpımları düzenleyip N_B terimini karşı tarafa geçir ¦ Katsayıya bölerek N_B duvar tepkisini yalnız bırak}}
+- ΣF_y = 0: **N_A = 250 + 750 = 1000 N** {{neden: Düşey kuvvet dengesinden N_A tepki kuvvetini çek}}
+- ΣF_x = 0: N_B − T = 0 ⇒ **T = 260,4 N** {{neden: Yatay kuvvetlerin toplamını sıfıra eşitle ¦ Önceden bulunan N_B değerini yerine koyup T gerilmesini çek}}
 
 Kişi yukarı çıktıkça ağırlığının A'ya göre kolu büyür; duvar tepkisi ve dolayısıyla ip kuvveti artar. Sürtünmeli zeminde ip yerine sürtünme kuvveti bu görevi üstlenir (12. hafta).
 
@@ -143,7 +143,7 @@ Bir mobil vincin ön tekerlekleri A'da (x = 0), arka tekerlekleri B'de (x = −3
 
 **Çözüm**: Devrilme ön tekerlekler (A) etrafında olur. Devrilmenin eşiğinde arka tekerlekler yerden kalkar: **B_y = 0**. A'ya göre moment:
 
-P·5 − 40·1,5 − 10·4 = 0 ⇒ **P_max = 20 kN**.
+P·5 − 40·1,5 − 10·4 = 0 ⇒ **P_max = 20 kN**. {{neden: Devrilme noktasına göre moment toplamını sıfıra eşitle ¦ Moment denkleminden en büyük P_max yükünü çek}}
 
 Bu durumda A tepkisi 40 + 10 + 20 = 70 kN olur. Yük yokken geriye devrilme de kontrol edilmelidir: B'ye göre vincin ağırlığı 40·1,5 = 60 kN·m öne, karşı ağırlık 10·1 = 10 kN·m geriye döndürür; A tepkisi pozitif kalır, geriye devrilme olmaz.
 

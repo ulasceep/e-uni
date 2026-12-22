@@ -32,11 +32,11 @@ Ters işlem de mümkündür: bir noktadaki F kuvveti ve M çifti, F'ye dik doğr
 Bir rijit cisme etkiyen F₁, F₂, … kuvvetleri ve M₁, M₂, … çiftleri, keyfi bir O noktasında tek bir kuvvet ve tek bir çifte indirgenebilir:
 
 **F_R = ΣF**
-**(M_R)_O = ΣM_O = Σ(r × F) + ΣM**
+**(M_R)_O = ΣM_O = Σ(r × F) + ΣM** {{neden: Sistemdeki tüm kuvvetleri vektörel toplayarak bileşke kuvveti yaz ¦ Kuvvetlerin O noktasına göre momentleriyle serbest kuvvet çiftlerini topla}}
 
 Düzlemde:
 
-- F_Rx = ΣF_x, F_Ry = ΣF_y
+- F_Rx = ΣF_x, F_Ry = ΣF_y {{neden: Düzlemde kuvvet vektörlerini x ve y bileşenlerine ayırıp ayrı ayrı topla}}
 - (M_R)_O = ΣM_O (skaler, saat yönünün tersi pozitif)
 
 F_R, O'nun seçiminden bağımsızdır; (M_R)_O ise O'ya bağlıdır. Farklı bir A noktasına geçiş: **(M_R)_A = (M_R)_O + r_AO × F_R**.
@@ -45,16 +45,16 @@ F_R, O'nun seçiminden bağımsızdır; (M_R)_O ise O'ya bağlıdır. Farklı bi
 
 Bir makine parçasına iki kuvvet ve bir çift etkiyor: A(1, 0, 2) m noktasında F₁ = 250 j N, B(0, 2, 1) m noktasında F₂ = (−150 i + 100 k) N ve M = 80 k N·m'lik bir çift. Sistemi (a) orijin O'da, (b) C(1, 0, 0) m noktasında kuvvet-çift sistemine indirgeyiniz.
 
-**Çözüm**: (a) F_R = F₁ + F₂ = **(−150 i + 250 j + 100 k) N**, F_R = 308,2 N.
+**Çözüm**: (a) F_R = F₁ + F₂ = **(−150 i + 250 j + 100 k) N**, F_R = 308,2 N. {{neden: Aynı eksen bileşenlerini topla, kareler toplamının kareköküyle büyüklüğü belirle}}
 
 Momentler:
-- r_OA × F₁ = (1, 0, 2) × (0, 250, 0) = (0·0 − 2·250) i − (1·0 − 2·0) j + (1·250 − 0) k = (−500, 0, 250) N·m
-- r_OB × F₂ = (0, 2, 1) × (−150, 0, 100) = (2·100 − 0) i − (0·100 − 1·(−150)) j + (0 − 2·(−150)) k = (200, −150, 300) N·m
+- r_OA × F₁ = (1, 0, 2) × (0, 250, 0) = (0·0 − 2·250) i − (1·0 − 2·0) j + (1·250 − 0) k = (−500, 0, 250) N·m {{neden: F₁ kuvvetinin O noktasına göre momentini vektörel çarpımın determinant açılımıyla yaz}}
+- r_OB × F₂ = (0, 2, 1) × (−150, 0, 100) = (2·100 − 0) i − (0·100 − 1·(−150)) j + (0 − 2·(−150)) k = (200, −150, 300) N·m {{neden: F₂ kuvvetinin O noktasına göre momentini vektörel çarpımın determinant açılımıyla yaz}}
 - Çift: (0, 0, 80) N·m
 
 (M_R)_O = **(−300 i − 150 j + 630 k) N·m**, büyüklük 713,7 N·m.
 
-(b) r_CO = O − C = (−1, 0, 0). r_CO × F_R = (−1, 0, 0) × (−150, 250, 100) = (0, 100, −250) N·m. (M_R)_C = (−300, −150, 630) + (0, 100, −250) = **(−300 i − 50 j + 380 k) N·m**. Kuvvet aynı kalır.
+(b) r_CO = O − C = (−1, 0, 0). r_CO × F_R = (−1, 0, 0) × (−150, 250, 100) = (0, 100, −250) N·m. (M_R)_C = (−300, −150, 630) + (0, 100, −250) = **(−300 i − 50 j + 380 k) N·m**. Kuvvet aynı kalır. {{neden: C noktasından O noktasına giden göreli konum vektörünü koordinat farkıyla yaz ¦ O noktasındaki bileşke kuvvetin C noktasına göre ek momentini vektörel çarpımla al ¦ O noktasındaki bileşke momente bu taşıma momentini ekleyerek C noktasına indirge}}
 
 Bu sonucu doğrudan C'ye göre momentler alarak da kontrol edebilirsiniz; geçiş formülü yalnızca hesap tekrarından kurtarır. Burada F_R·(M_R)_O = 45 000 − 37 500 + 63 000 ≠ 0 olduğu için F_R ile moment dik değildir; sistem tek bir kuvvete indirgenemez, en basit hâli bir burgudur (6. bölüm).
 
@@ -70,7 +70,7 @@ Kuvvet-çift sistemi daha da basitleştirilebilir mi? **F_R ile (M_R)_O birbirin
 
 F_R = (F_Rx, F_Ry) ve (M_R)_O biliniyorsa, bileşkenin etki doğrusu üzerindeki bir (x, y) noktası şu koşulu sağlar:
 
-**x·F_Ry − y·F_Rx = (M_R)_O**
+**x·F_Ry − y·F_Rx = (M_R)_O** {{neden: Bileşke kuvvetin O noktasına göre momentini sistemin bileşke momentine eşitle}}
 
 Bileşkenin **x eksenini kestiği nokta** (y = 0): x = (M_R)_O / F_Ry. Bileşke tamamen düşey ise (F_Rx = 0) bu bağıntı doğrudan "bileşkenin x konumu" olur.
 
@@ -79,9 +79,9 @@ Bileşkenin **x eksenini kestiği nokta** (y = 0): x = (M_R)_O / F_Ry. Bileşke 
 x ekseni boyunca uzanan bir kirişe şu yükler etkiyor: x = 1 m'de 200 N aşağı, x = 3 m'de 300 N aşağı, x = 4 m'de 150 N yukarı ve 400 N·m'lik saat yönünün tersine bir çift. Sistemi (a) O'da (x = 0) kuvvet-çift sistemine, (b) tek bir bileşke kuvvete indirgeyiniz.
 
 **Çözüm**: (a) F_R = −200 − 300 + 150 = **−350 N** (350 N aşağı).
-(M_R)_O = −200·1 − 300·3 + 150·4 + 400 = −200 − 900 + 600 + 400 = **−100 N·m** (saat yönünde).
+(M_R)_O = −200·1 − 300·3 + 150·4 + 400 = −200 − 900 + 600 + 400 = **−100 N·m** (saat yönünde). {{neden: Yukarı yönü pozitif seçerek tüm düşey kuvvetleri işaretleriyle cebirsel topla ¦ Saat yönü tersini pozitif alarak kuvvet momentleriyle serbest momenti O noktasında topla}}
 
-(b) Tek kuvvet 350 N aşağı; konumu x için −350·x = −100 ⇒ **x = 0,286 m**. Bileşke O'nun sağında olduğu için O'ya göre saat yönünde moment oluşturur; işaret tutarlıdır.
+(b) Tek kuvvet 350 N aşağı; konumu x için −350·x = −100 ⇒ **x = 0,286 m**. Bileşke O'nun sağında olduğu için O'ya göre saat yönünde moment oluşturur; işaret tutarlıdır. {{neden: Bileşke kuvvetin x konumundaki O momentini sistemin bileşke momentine eşitle ¦ Eşitliği F_R katsayısına bölerek x konumunu yalnız bırak}}
 
 ### Çözümlü örnek 3: düzlemde genel kuvvetler
 
@@ -89,11 +89,11 @@ Bir levhaya şu kuvvetler etkiyor: (2, 0) m'de F₁ = (−600 j) N, (0, 3) m'de 
 
 **Çözüm**: F_R = (400 − 200) i + (−600 − 300) j = (200 i − 900 j) N; F_R = **922,0 N**, +x ekseninden 282,5° (dördüncü çeyrek).
 (M_R)_O = Σ(xF_y − yF_x):
-- F₁: 2·(−600) − 0 = −1200
-- F₂: 0 − 3·400 = −1200
-- F₃: 4·(−300) − 2·(−200) = −1200 + 400 = −800
+- F₁: 2·(−600) − 0 = −1200 {{neden: F₁ kuvvetinin koordinat ve bileşenlerini moment formülünde yerine koy}}
+- F₂: 0 − 3·400 = −1200 {{neden: F₂ kuvvetinin koordinat ve bileşenlerini moment formülünde yerine koy}}
+- F₃: 4·(−300) − 2·(−200) = −1200 + 400 = −800 {{neden: F₃ kuvvetinin koordinat ve bileşenlerini moment formülünde yerine koyup işaretleri düzenle}}
 Toplam **−3200 N·m**.
-x ekseninde (y = 0): x·(−900) = −3200 ⇒ **x = 3,556 m**.
+x ekseninde (y = 0): x·(−900) = −3200 ⇒ **x = 3,556 m**. {{neden: x ekseni üzerindeki y koşulunu etki doğrusu denkleminde yerine koy ¦ Eşitliği F_Ry katsayısına bölerek x kesişim noktasını yalnız bırak}}
 
 ## 5. Uzayda paralel kuvvetler
 
@@ -126,7 +126,7 @@ M_⊥, F_R'yi uygun bir P noktasına kaydırarak yok edilir; geriye **F_R ve ona
 
 Bir sistem O'da F_R = 200 i N ve (M_R)_O = (300 i + 400 j − 600 k) N·m'ye indirgenmiştir. Eşdeğer burguyu bulunuz.
 
-**Çözüm**: u_R = i. M_∥ = 300 i N·m; M_⊥ = (400 j − 600 k) N·m. Burgu ekseni P(0, y, z) noktasından geçsin: r_OP × F_R = M_⊥ olmalı. (0, y, z) × (200, 0, 0) = (0, 200z, −200y). Eşitlersek 200z = 400 ⇒ z = 2 m; −200y = −600 ⇒ y = 3 m.
+**Çözüm**: u_R = i. M_∥ = 300 i N·m; M_⊥ = (400 j − 600 k) N·m. Burgu ekseni P(0, y, z) noktasından geçsin: r_OP × F_R = M_⊥ olmalı. (0, y, z) × (200, 0, 0) = (0, 200z, −200y). Eşitlersek 200z = 400 ⇒ z = 2 m; −200y = −600 ⇒ y = 3 m. {{neden: Bileşke kuvvet yönündeki birim vektörü belirleyip momenti paralel ve dik bileşenlere ayır ¦ Burgu eksenindeki P noktasının konum vektörüyle F_R kuvvetini vektörel çarp ¦ Elde edilen vektörle M_⊥ momentinin j bileşenlerini birbirine eşitle ¦ Eşitliği z katsayısına bölerek z koordinatını yalnız bırak ¦ Elde edilen vektörle M_⊥ momentinin k bileşenlerini birbirine eşitle ¦ Eşitliği y katsayısına bölerek y koordinatını yalnız bırak}}
 
 Burgu: **200 N'luk kuvvet ve 300 N·m'lik paralel çift; eksen (0, 3, 2) m noktasından geçer ve x eksenine paraleldir**; adım 300/200 = 1,5 m.
 
@@ -138,7 +138,7 @@ Kirişlere etkiyen kar, toprak, su ve kendi ağırlık yükleri genellikle uzunl
 
 Bu kuvvet, yük diyagramının **alan merkezinden (sentroidinden)** geçer:
 
-**x̄ = ∫ x·w(x) dx / ∫ w(x) dx**
+**x̄ = ∫ x·w(x) dx / ∫ w(x) dx** {{neden: Yayılı yükün moment integralini toplam yük integraline bölerek etki merkezini tanımla}}
 
 Sık kullanılan biçimler:
 
@@ -149,7 +149,7 @@ Sık kullanılan biçimler:
 | Yamuk w₁'den w₂'ye | (w₁ + w₂)L/2 | Dikdörtgen + üçgen olarak bölünür |
 | Parabolik, w = w₀(x/L)² | w₀L/3 | x = 3L/4 |
 
-Tablodaki parabolik satır integral tanımının doğrudan uygulamasıdır: w = w₀(x/L)² için F_R = ∫₀ᴸ w₀x²/L² dx = w₀L/3; ∫₀ᴸ x·w dx = w₀L²/4; x̄ = (w₀L²/4)/(w₀L/3) = **3L/4**. Yük, büyük ucuna yakın yoğunlaştığı için bileşke de o uca yaklaşır. Aynı yol, tabloda olmayan herhangi bir w(x) için de izlenir.
+Tablodaki parabolik satır integral tanımının doğrudan uygulamasıdır: w = w₀(x/L)² için F_R = ∫₀ᴸ w₀x²/L² dx = w₀L/3; ∫₀ᴸ x·w dx = w₀L²/4; x̄ = (w₀L²/4)/(w₀L/3) = **3L/4**. Yük, büyük ucuna yakın yoğunlaştığı için bileşke de o uca yaklaşır. Aynı yol, tabloda olmayan herhangi bir w(x) için de izlenir. {{neden: Parabolik w ifadesini x ile çarpıp üs kuralıyla kiriş boyunca integre et ¦ Moment integralini F_R toplam yüküne bölüp ortak w₀ ve L çarpanlarını sadeleştir}}
 
 Bina cephesine etkiyen rüzgâr, baraj gövdesine etkiyen su basıncı ya da istinat duvarına etkiyen toprak itkisi gibi yükler derinlik veya yükseklikle doğrusal değişir ve üçgen yayılı yük olarak modellenir. Örneğin derinliği h olan suyun bir duvarın 1 m genişliğine uyguladığı basınç yükü, yüzeyde sıfır, tabanda ρgh olan üçgen bir dağılımdır; bileşkesi ρgh²/2'dir ve tabandan h/3 yukarıdan geçer.
 

@@ -26,7 +26,7 @@ mühendislik hesaplarında nasıl kullanıldıklarını örneklerle görüyoruz.
 
 Sıvıların yoğunluğu basınçla çok az, sıcaklıkla biraz daha fazla değişir. Gazların yoğunluğu ise basınç ve sıcaklıkla güçlü biçimde değişir.
 
-**Örnek:** 5 L hacmindeki bir sıvının kütlesi 4,5 kg ise ρ = 4,5/0,005 = **900 kg/m³**; γ = 900·9,81 = **8829 N/m³**; SG = **0,9**.
+**Örnek:** 5 L hacmindeki bir sıvının kütlesi 4,5 kg ise ρ = 4,5/0,005 = **900 kg/m³**; γ = 900·9,81 = **8829 N/m³**; SG = **0,9**. {{neden: Litreyi metreküpe çevirip kütleyi hacme böl ¦ Yoğunluğu yerçekimi ivmesiyle çarpıp özgül ağırlığı bul ¦ Sıvı yoğunluğunu suyun yoğunluğuna oranla}}
 
 ## 2. İdeal gaz denklemi
 
@@ -37,7 +37,7 @@ Düşük basınç ve yüksek sıcaklıkta gazlar **ideal gaz** gibi davranır:
 - P mutlak basınç, T mutlak sıcaklık (K), R gazın özel gaz sabitidir: R = R_u / M (R_u = 8,314 kJ/kmol·K).
 - Hava için **R = 0,287 kJ/kg·K = 287 J/kg·K**.
 
-**Örnek:** 200 kPa ve 300 K'deki havanın yoğunluğu ρ = P/(RT) = 200/(0,287·300) ≈ **2,32 kg/m³**.
+**Örnek:** 200 kPa ve 300 K'deki havanın yoğunluğu ρ = P/(RT) = 200/(0,287·300) ≈ **2,32 kg/m³**. {{neden: İdeal gaz denkleminden ρ'yu çekip verilenleri yerine koy}}
 
 **Örnek (lastik basıncı):** 0,025 m³ hacimli bir lastikte gösterge basıncı 210 kPa, atmosfer basıncı 100 kPa, sıcaklık 25 °C'dir.
 Lastik güneşte 50 °C'ye ısınıyor ve hacmi sabit kalıyor. Mutlak basınç 310 kPa'dır. V ve m sabit olduğundan P₂/P₁ = T₂/T₁:
@@ -56,14 +56,14 @@ doğrusaldır: u(y) = V·y/h.
 Akışkan elemanının şekil değiştirme hızı **du/dy** ile ölçülür. **Newton tipi akışkanlarda** kayma gerilmesi şekil
 değiştirme hızıyla doğru orantılıdır:
 
-**τ = μ · du/dy**
+**τ = μ · du/dy** {{neden: Kayma gerilmesini viskozite ve hız gradyanı çarpımıyla yaz}}
 
 Orantı katsayısı **μ dinamik (mutlak) viskozitedir**; birimi **Pa·s = kg/(m·s)** (eski birim: 1 poise = 0,1 Pa·s).
 Su, hava, benzin ve yağların çoğu Newton tipi akışkandır.
 
 Doğrusal profilde du/dy = V/h olduğundan levhayı çekmek için gereken kuvvet:
 
-**F = τA = μ·A·V / h**
+**F = τA = μ·A·V / h** {{neden: Doğrusal hız profilinde kayma gerilmesini alanla çarp}}
 
 **Örnek:** Alanı 0,5 m² olan bir levha, kalınlığı 2 mm olan yağ tabakası (μ = 0,8 Pa·s) üzerinde 2 m/s hızla çekiliyor.
 τ = 0,8·2/0,002 = **800 Pa**; F = 800·0,5 = **400 N**.
@@ -86,19 +86,19 @@ Dinamik viskozitenin yoğunluğa oranına **kinematik viskozite** denir: **ν = 
 Yarıçapı R, boyu L olan bir iç silindir, ince bir ℓ aralığıyla dış silindirin içinde ω açısal hızıyla dönüyor. Aralık ince
 olduğundan hız profili doğrusal kabul edilir: τ = μ·ωR/ℓ. Tork T = τ·(2πRL)·R olur:
 
-**T = 2πR³ωLμ / ℓ**
+**T = 2πR³ωLμ / ℓ** {{neden: Silindir yüzeyindeki viskoz kuvveti yarıçapla çarpıp torku yaz}}
 
 Ölçülen tork ve hızdan viskozite hesaplanabilir: μ = Tℓ/(2πR³ωL).
 
 **Örnek:** R = 5 cm, L = 30 cm, ℓ = 1 mm, n = 300 dev/dk, μ = 0,1 Pa·s.
-ω = 2π·300/60 ≈ 31,42 rad/s; T = 2π·0,05³·31,42·0,3·0,1/0,001 ≈ **0,740 N·m**; harcanan güç Ẇ = Tω ≈ **23,3 W**.
+ω = 2π·300/60 ≈ 31,42 rad/s; T = 2π·0,05³·31,42·0,3·0,1/0,001 ≈ **0,740 N·m**; harcanan güç Ẇ = Tω ≈ **23,3 W**. {{neden:  ¦ Devir sayısını radyan bölü saniyeye çevir ¦ Uzunlukları metreye çevirip viskozimetre tork formülüne yerleştir ¦ Torku açısal hızla çarpıp mekanik gücü bul}}
 
 ### 3.5 Eğik düzlemde yağ filmi üzerinde kayan blok
 
 Kütlesi 15 kg olan bir blok, 20° eğimli bir yüzeyde 0,4 mm kalınlığında yağ filmi (μ = 0,4 Pa·s) üzerinde kayıyor; temas
 alanı 0,2 m × 0,2 m. Blok sabit hıza (limit hıza) ulaştığında ağırlığın eğim yönündeki bileşeni viskoz kuvvete eşit olur:
 
-mg·sin 20° = μ·A·V/h ⇒ 15·9,81·0,342 ≈ 50,3 N = 0,4·0,04·V/0,0004 ⇒ **V ≈ 1,26 m/s**.
+mg·sin 20° = μ·A·V/h ⇒ 15·9,81·0,342 ≈ 50,3 N = 0,4·0,04·V/0,0004 ⇒ **V ≈ 1,26 m/s**. {{neden: Ağırlığın eğik düzlem bileşenini viskoz kuvvete eşitle ¦ Verilen değerleri SI birimlerinde yerine koy ¦ Denklemden sabit kayma hızı V'yi yalnız bırak}}
 
 ## 4. Newton tipi olmayan akışkanlar
 
@@ -120,7 +120,7 @@ Kuvvet yasası (power-law) modeli: **τ = K (du/dy)ⁿ**. n < 1 kayma ile incele
 
 Akışkanın basınç değişimine karşı hacim (yoğunluk) değişimi **hacimsel elastisite modülü** (sıkıştırılabilirlik katsayısı) κ ile ölçülür:
 
-**κ = −v (∂P/∂v)_T = ρ (∂P/∂ρ)_T** ⇒ yaklaşık olarak **ΔP ≈ −κ·ΔV/V = κ·Δρ/ρ**
+**κ = −v (∂P/∂v)_T = ρ (∂P/∂ρ)_T** ⇒ yaklaşık olarak **ΔP ≈ −κ·ΔV/V = κ·Δρ/ρ** {{neden: Hacimsel elastisite modülünü sabit sıcaklık türeviyle tanımla ¦ Küçük değişimler için diferansiyelleri sonlu farklarla değiştir}}
 
 κ basınç birimindedir. Büyük κ, sıkıştırılması zor bir akışkan demektir. Su için κ ≈ 2,2×10⁹ Pa (2,2 GPa) mertebesindedir.
 
@@ -137,7 +137,7 @@ sıvıların neden pratikte sıkıştırılamaz kabul edildiğini gösterir. Ter
 
 Küçük bir basınç dalgasının akışkan içinde yayılma hızı **ses hızıdır**: c² = (∂P/∂ρ)_s.
 - İdeal gaz: **c = √(kRT)**. Hava, 300 K: c = √(1,4·287·300) ≈ **347 m/s**.
-- Sıvılar: **c = √(κ/ρ)**. Su: c = √(2,2×10⁹/1000) ≈ **1483 m/s**.
+- Sıvılar: **c = √(κ/ρ)**. Su: c = √(2,2×10⁹/1000) ≈ **1483 m/s**. {{neden:  ¦ Suyun elastisite modülü ve yoğunluğunu yerine koy}}
 
 Ses hızı gazlarda yalnızca sıcaklığa bağlıdır; 250 K'deki havada c ≈ 317 m/s'dir. Mach sayısı Ma = V/c bu hızla tanımlanır.
 
@@ -165,13 +165,13 @@ Sıvının bir katı yüzeyle yaptığı **temas açısı** (ıslatma açısı) 
 Yarıçapı R olan bir kılcal tüpte yükselen sıvı sütununun ağırlığı yüzey gerilimi kuvvetinin düşey bileşeniyle dengelenir:
 ρg(πR²h) = 2πRσ_s cos φ ⇒
 
-**h = 2σ_s cos φ / (ρgR)**
+**h = 2σ_s cos φ / (ρgR)** {{neden: Yüzey gerilimi kuvvetini sıvı sütunu ağırlığına eşitleyip h'yi çek}}
 
 **Örnek:** Çapı 1 mm olan temiz bir cam tüp suya daldırılıyor (σ_s = 0,073 N/m, φ = 0°).
-h = 2·0,073/(1000·9,81·0,0005) ≈ **0,0298 m ≈ 3,0 cm**. Çap yarıya inerse yükseklik iki katına çıkar (≈ 6,0 cm).
+h = 2·0,073/(1000·9,81·0,0005) ≈ **0,0298 m ≈ 3,0 cm**. Çap yarıya inerse yükseklik iki katına çıkar (≈ 6,0 cm). {{neden: Yarıçapı metreye çevirip kılcal yükselme formülüne yerleştir}}
 
 **Örnek:** Aynı tüp cıvaya daldırılırsa (σ_s = 0,44 N/m, φ = 140°, ρ = 13 600 kg/m³):
-h = 2·0,44·cos 140°/(13 600·9,81·0,0005) ≈ **−0,0101 m**; cıva yaklaşık 1 cm alçalır.
+h = 2·0,44·cos 140°/(13 600·9,81·0,0005) ≈ **−0,0101 m**; cıva yaklaşık 1 cm alçalır. {{neden:  ¦ Cıva verilerini kılcal yükselme formülünde yerine koy}}
 
 > 💡 Kılcal etki manometre ve barometre okumalarında hata kaynağıdır. Bu nedenle ölçüm tüpleri yeterince geniş seçilir.
 
@@ -214,7 +214,7 @@ Bu örnek, tablolarda kinematik viskozite verildiğinde kuvvet hesabı için mut
 
 Yarıçapı 0,5 mm olan bir su damlasının (σ_s = 0,073 N/m) içindeki basınç, dışındaki basınçtan ne kadar fazladır? Damlanın tek bir yüzeyi vardır; yarım damlaya kuvvet dengesi uygulanırsa ΔP·πR² = σ_s·2πR, yani
 
-ΔP = 2σ_s/R = 2·0,073/0,0005 = **292 Pa**
+ΔP = 2σ_s/R = 2·0,073/0,0005 = **292 Pa** {{neden: Damla basınç farkı formülünde yarıçapı metreye çevirip yerleştir}}
 
 Sabun köpüğünde ise iç ve dış olmak üzere iki yüzey bulunur; bu nedenle ΔP = 4σ_s/R olur. σ_s = 0,025 N/m ve R = 2 cm için ΔP = 4·0,025/0,02 = **5 Pa**. Küçük damlalarda basınç farkının büyük olması, çok küçük kabarcıkların ve sis damlacıklarının davranışını açıklar.
 

@@ -56,7 +56,7 @@ Bu, yöntemin en büyük üstünlüğüdür: Denklemde yalnızca **iş yapan kuv
 
 Bir kaldıraç O mafsalı etrafında döner. Mafsalın bir yanında 0,4 m uzakta 600 N yük, diğer yanında 1,2 m uzakta P kuvveti vardır. Kaldıraca küçük bir δθ dönmesi verilirse yük 0,4δθ yükselir, P'nin uygulama noktası 1,2δθ alçalır:
 
-δU = P·1,2δθ − 600·0,4δθ = 0 ⇒ **P = 200 N**.
+δU = P·1,2δθ − 600·0,4δθ = 0 ⇒ **P = 200 N**. {{neden: Virtüel iş ilkesi gereği kuvvetlerin virtüel işleri toplamını sıfıra eşitle ¦ Ortak δθ çarpanını sadeleştirip P kuvvetini çek}}
 
 Mafsal tepkisi hareket etmeyen bir noktaya etkidiği için denklemde yer almaz. Sonuç, moment dengesiyle bulunacak sonuçla aynıdır.
 
@@ -68,13 +68,13 @@ Konumlar (A orijin): y_B = L sin θ, x_C = 2L cos θ.
 
 Virtüel yer değiştirmeler: δy_B = L cos θ δθ, δx_C = −2L sin θ δθ.
 
-İşler: W aşağı yönde, y_B yukarı pozitif ⇒ δU_W = −W δy_B. P, −x yönünde ⇒ δU_P = −P δx_C.
+İşler: W aşağı yönde, y_B yukarı pozitif ⇒ δU_W = −W δy_B. P, −x yönünde ⇒ δU_P = −P δx_C. {{neden:  ¦ Kuvvet ve yer değiştirme zıt yönlü olduğundan işi negatif yaz ¦  ¦ Kuvvet ve pozitif x yönü zıt olduğundan işi negatif yaz}}
 
 ```
 δU = −W L cos θ δθ + 2 P L sin θ δθ = 0   ⇒   P = W / (2 tan θ)
 ```
 
-θ = 30° için **P = 400/(2·0,577) = 346,4 N**.
+θ = 30° için **P = 400/(2·0,577) = 346,4 N**. {{neden: Virtüel iş denkleminden elde edilen P ifadesinde θ açısını yerine koy}}
 
 Aynı problem denge denklemleriyle çözülseydi iki çubuğun ayrı ayrı SCD'si, B mafsalındaki iki bileşen ve A'daki tepkiler hesaba girerdi. Virtüel iş ilkesi tek bir denklemle sonuca ulaştı. Sonuç ayrıca θ küçüldükçe gereken P'nin büyüdüğünü gösterir: makas kriko çok kapalıyken kaldırmaya başlamak zordur.
 
@@ -84,13 +84,13 @@ Bir palangada hareketli alt makara bloğu dört ip parçasıyla asılıdır ve b
 
 Yük δy kadar yükselirse dört ip parçasının her biri δy kadar kısalmalıdır. İp uzamadığı için bu toplam kısalma serbest uçtan çekilir: serbest uç 4δy kadar hareket eder.
 
-δU = P·4δy − 2000·δy = 0 ⇒ **P = 500 N**.
+δU = P·4δy − 2000·δy = 0 ⇒ **P = 500 N**. {{neden: Kuvvet ve yükün virtüel işleri toplamını sıfıra eşitle ¦ Ortak δy çarpanını sadeleştirip P kuvvetini çek}}
 
 Sonuç, ip parçalarındaki gerilmelerin eşit olduğunu düşünerek de bulunabilir; ancak virtüel iş yöntemi makara mafsallarındaki tepkileri hiç hesaba katmadan doğrudan sonuca ulaşır. Aynı zamanda önemli bir genel sonucu gösterir: ideal bir makinede **kuvvetten kazanılan, yoldan kaybedilir**. Mekanik avantaj 4 ise giriş noktası çıkış noktasından 4 kat daha fazla yol alır. Gerçek sistemlerde sürtünme nedeniyle gereken kuvvet bundan biraz büyüktür; bu fark verim kavramıyla ifade edilir.
 
 ### Mesnet tepkisinin bulunması
 
-Virtüel iş ilkesi tepki kuvvetlerini de bulabilir. Bunun için istenen tepkinin kısıtı kaldırılır ve tepki bir dış kuvvet gibi gösterilir; sistem bir mekanizmaya dönüşür. Örneğin 6 m açıklıklı basit kirişte (A sabit mafsal, B kayıcı mesnet) x = 2 m'de 12 kN yük varsa, B mesnedini kaldırıp kirişi A etrafında δθ döndürelim: B, 6δθ yukarı; yük noktası 2δθ yukarı hareket eder. δU = B·6δθ − 12·2δθ = 0 ⇒ B = 4 kN. Bu yaklaşım Gerber kirişlerinde ve çok parçalı sistemlerde özellikle hızlıdır.
+Virtüel iş ilkesi tepki kuvvetlerini de bulabilir. Bunun için istenen tepkinin kısıtı kaldırılır ve tepki bir dış kuvvet gibi gösterilir; sistem bir mekanizmaya dönüşür. Örneğin 6 m açıklıklı basit kirişte (A sabit mafsal, B kayıcı mesnet) x = 2 m'de 12 kN yük varsa, B mesnedini kaldırıp kirişi A etrafında δθ döndürelim: B, 6δθ yukarı; yük noktası 2δθ yukarı hareket eder. δU = B·6δθ − 12·2δθ = 0 ⇒ B = 4 kN. Bu yaklaşım Gerber kirişlerinde ve çok parçalı sistemlerde özellikle hızlıdır. {{neden: Kaldırılan B tepkisi ile dış yükün virtüel işlerini toplayıp sıfıra eşitle ¦ Ortak δθ çarpanını sadeleştirip B mesnet tepkisini çek}}
 
 ## 4. Korunumlu kuvvetler ve potansiyel enerji
 
@@ -135,12 +135,12 @@ dV/dθ = −W (L/2) sin θ + k L² sin θ cos θ = sin θ (k L² cos θ − W L/
 Denge konumları:
 
 - **θ = 0** (düşey konum).
-- cos θ = W/(2kL) = 200/300 ⇒ **θ = 48,2°**.
+- cos θ = W/(2kL) = 200/300 ⇒ **θ = 48,2°**. {{neden: Potansiyel enerjinin birinci türevini sıfırlayan denge denkleminden cos θ değerini çek ¦ Arkkosinüs alarak denge açısı θ değerini belirle}}
 
 Kararlılık: d²V/dθ² = −W(L/2) cos θ + kL² cos 2θ.
 
-- θ = 0'da: −100 + 150 = **50 > 0 ⇒ kararlı**.
-- θ = 48,2°'de: −100·0,667 + 150·(−0,111) = **−83,3 < 0 ⇒ kararsız**.
+- θ = 0'da: −100 + 150 = **50 > 0 ⇒ kararlı**. {{neden: Denge açısını potansiyel enerjinin ikinci türevinde yerine koy ¦ İkinci türev pozitif olduğundan potansiyel enerji minimumdur ve denge kararlıdır}}
+- θ = 48,2°'de: −100·0,667 + 150·(−0,111) = **−83,3 < 0 ⇒ kararsız**. {{neden: Denge açısını potansiyel enerjinin ikinci türevinde yerine koy ¦ İkinci türev negatif olduğundan potansiyel enerji maksimumdur ve denge kararsızdır}}
 
 θ = 0 konumunun kararlı olma koşulu kL² > WL/2, yani **k > W/(2L) = 100 N/m**'dir. Bu sınıra **kritik yay sabiti** denir. Yay bundan yumuşaksa çubuk düşey konumda duramaz ve devrilir. Bu basit model, kolonların burkulması ve yapıların devrilme kararlılığı için temel fikri verir.
 
@@ -148,7 +148,7 @@ Kararlılık: d²V/dθ² = −W(L/2) cos θ + kL² cos 2θ.
 
 Bir yayın (k) ucuna W ağırlığı asılıdır. Yayın serbest ucundan aşağı doğru ölçülen uzaması y olsun. Ağırlığın potansiyel enerjisi −W y (aşağı inince azalır), yayınki ½k y²'dir:
 
-V = −W y + ½ k y²; dV/dy = −W + k y = 0 ⇒ y = W/k. d²V/dy² = k > 0 olduğundan denge **kararlıdır**. Sonuç, yay kuvvetinin ağırlığa eşit olması koşuluyla aynıdır.
+V = −W y + ½ k y²; dV/dy = −W + k y = 0 ⇒ y = W/k. d²V/dy² = k > 0 olduğundan denge **kararlıdır**. Sonuç, yay kuvvetinin ağırlığa eşit olması koşuluyla aynıdır. {{neden: Kütleçekim ve yay potansiyel enerjilerini toplayarak toplam potansiyel enerjiyi yaz ¦ Denge konumunu bulmak için potansiyel enerjinin y'ye göre türevini sıfıra eşitle ¦ Türev denkleminden y denge uzamasını çek ¦ }}
 
 ## 6. Virtüel iş yönteminin sınırları
 

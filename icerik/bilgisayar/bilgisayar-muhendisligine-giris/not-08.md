@@ -41,11 +41,11 @@ YAZ enb
 ## 3. Temel algoritmalar
 
 - **Toplam/ortalama**: toplam ← 0; her eleman için toplam ← toplam + x.
-- **Öklid (EBOB)**: EBOB(a, b) = EBOB(b, a mod b), b = 0 ise a. EBOB(252, 105): 252 mod 105 = 42 → 105 mod 42 = 21 → 42 mod 21 = 0 ⇒ **21**.
+- **Öklid (EBOB)**: EBOB(a, b) = EBOB(b, a mod b), b = 0 ise a. EBOB(252, 105): 252 mod 105 = 42 → 105 mod 42 = 21 → 42 mod 21 = 0 ⇒ **21**. {{neden: Kalan sıfır olana kadar böleni kalana bölerek Öklid algoritmasını yinele ¦ Sıfırdan önceki son kalanı EBOB olarak al}}
 - **Doğrusal arama**: baştan sona tek tek bak. En kötü n, ortalama (n + 1)/2 karşılaştırma. Sıralı olma şartı yok.
 - **İkili arama** (sıralı dizi): ortadaki elemana bak, yarısını at. En kötü **⌊log₂ n⌋ + 1** karşılaştırma (1000 eleman ⇒ 10; 10⁶ ⇒ 20).
 
-İkili arama örneği: [3, 8, 12, 17, 23, 31, 42, 56, 64, 77, 85, 91] dizisinde 64: orta = 5 (31) < 64 ⇒ sağ yarı [6..11], orta = 8 (64) ⇒ **2 adımda** bulundu.
+İkili arama örneği: [3, 8, 12, 17, 23, 31, 42, 56, 64, 77, 85, 91] dizisinde 64: orta = 5 (31) < 64 ⇒ sağ yarı [6..11], orta = 8 (64) ⇒ **2 adımda** bulundu. {{neden: Ortadaki elemanı aranan değerle karşılaştır ¦ Aranan değer büyük olduğu için sağ yarıda yeni ortayı kontrol et ¦ Ortadaki eleman aranan değere eşit olduğundan aramayı sonlandır}}
 
 ## 4. Sıralamaya giriş
 

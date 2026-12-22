@@ -19,17 +19,17 @@ Bir koşucu x = 0'dan x = 100 m'ye gidip x = 40 m'ye geri dönüyor.
 
 ## 2. Hız
 
-- **Ortalama hız:** **v_ort = Δx / Δt** (vektör)
+- **Ortalama hız:** **v_ort = Δx / Δt** (vektör) {{neden: Yer değiştirmeyi geçen süreye böl}}
 - **Ortalama sürat:** toplam yol / toplam süre (skaler)
 - **Anlık hız:** **v = dx/dt** (konum–zaman grafiğinde teğetin eğimi)
 
 ### Örnek
 
-x(t) = 3t² − 2t + 1 (m, s) ⇒ v(t) = dx/dt = **6t − 2** ⇒ v(2) = 10 m/s
+x(t) = 3t² − 2t + 1 (m, s) ⇒ v(t) = dx/dt = **6t − 2** ⇒ v(2) = 10 m/s {{neden:  ¦ Konum fonksiyonunun t'ye göre türevini al ¦ Hız ifadesinde t yerine verilen süreyi koy}}
 
 ## 3. İvme
 
-- **Ortalama ivme:** a_ort = Δv / Δt
+- **Ortalama ivme:** a_ort = Δv / Δt {{neden: Hız değişimini geçen süreye böl}}
 - **Anlık ivme:** **a = dv/dt = d²x/dt²** (hız–zaman grafiğinde eğim)
 
 Yukarıdaki örnekte a = dv/dt = **6 m/s²** (sabit).
@@ -64,9 +64,9 @@ a sabitse dört temel denklem (t = 0'da konum x₀, hız v₀):
 
 Bir araç 20 m/s hızla giderken frene basıyor ve 4 m/s² ile sabit yavaşlıyor. Durana kadar ne kadar yol alır?
 
-v = 0, v₀ = 20 m/s, a = −4 m/s², Δx = ? (t sorulmuyor) ⇒ v² = v₀² + 2aΔx
+v = 0, v₀ = 20 m/s, a = −4 m/s², Δx = ? (t sorulmuyor) ⇒ v² = v₀² + 2aΔx {{neden:  ¦ Süre sorulmadığından zamansız hız denklemini seç}}
 
-0 = 400 − 8Δx ⇒ **Δx = 50 m**. Süre: 0 = 20 − 4t ⇒ t = 5 s.
+0 = 400 − 8Δx ⇒ **Δx = 50 m**. Süre: 0 = 20 − 4t ⇒ t = 5 s. {{neden: Verilen değerleri zamansız hız denkleminde yerine koy ¦ Denklemden Δx değerini yalnız bırak ¦ Verilenleri sabit ivmeli hız denkleminde yerine koy ¦ Denklemden t süresini yalnız bırak}}
 
 ## 6. Serbest düşme
 
@@ -80,13 +80,13 @@ Hava direnci ihmal edilirse yere yakın her cisim aynı ivmeyle düşer: **a = �
 
 Bir top 20 m/s ile yukarı atılıyor (g = 10 m/s²).
 
-- Tepeye çıkış süresi: 0 = 20 − 10t ⇒ **t = 2 s**
-- Maksimum yükseklik: 0 = 400 − 20h ⇒ **h = 20 m**
+- Tepeye çıkış süresi: 0 = 20 − 10t ⇒ **t = 2 s** {{neden: Tepe noktasında hızı sıfır alıp hız denklemine yaz ¦ Denklemden t süresini yalnız bırak}}
+- Maksimum yükseklik: 0 = 400 − 20h ⇒ **h = 20 m** {{neden: Tepe noktasında hızı sıfır alıp zamansız denkleme yaz ¦ Denklemden h yüksekliğini yalnız bırak}}
 - Havada kalma süresi: **4 s**
 
 ### Örnek
 
-Bir taş 45 m yükseklikten serbest bırakılıyor (g = 10 m/s²): 45 = ½ · 10 · t² ⇒ **t = 3 s**, çarpma hızı v = gt = **30 m/s**.
+Bir taş 45 m yükseklikten serbest bırakılıyor (g = 10 m/s²): 45 = ½ · 10 · t² ⇒ **t = 3 s**, çarpma hızı v = gt = **30 m/s**. {{neden: İlk hızı sıfır alıp serbest düşme konum denklemine yaz ¦ Süreyi çekip serbest düşme hız denkleminde yerine koy}}
 
 > ⚠️ Tepe noktasında hız sıfırdır ama **ivme sıfır değildir**; ivme hareket boyunca −g'dir. "Tepede ivme sıfır" cevabı klasik yanlıştır.
 
@@ -94,12 +94,12 @@ Bir taş 45 m yükseklikten serbest bırakılıyor (g = 10 m/s²): 45 = ½ · 10
 
 İvme sabit değilse denklemler kullanılamaz; kalkülüs kullanılır:
 
-- v(t) = dx/dt, a(t) = dv/dt
-- v(t) = v₀ + ∫₀ᵗ a(t′) dt′, x(t) = x₀ + ∫₀ᵗ v(t′) dt′
+- v(t) = dx/dt, a(t) = dv/dt {{neden: Anlık hız konumun, anlık ivme hızın zamana göre türevidir}}
+- v(t) = v₀ + ∫₀ᵗ a(t′) dt′, x(t) = x₀ + ∫₀ᵗ v(t′) dt′ {{neden: İvmeden hıza ve hızdan konuma integral alarak geç}}
 
 ### Örnek
 
-a(t) = 6t (m/s²), v(0) = 2 m/s, x(0) = 0 ⇒ v(t) = 3t² + 2, x(t) = t³ + 2t ⇒ x(2) = **12 m**
+a(t) = 6t (m/s²), v(0) = 2 m/s, x(0) = 0 ⇒ v(t) = 3t² + 2, x(t) = t³ + 2t ⇒ x(2) = **12 m** {{neden:  ¦ Sırayla integral alıp başlangıç koşullarıyla sabitleri belirle ¦ Konum fonksiyonunda t yerine verilen süreyi koy}}
 
 ## Sınavda nasıl çıkar?
 
