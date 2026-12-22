@@ -1,4 +1,4 @@
--- e-üni GÜNCELLEME 25 (anketler, içerik/telif bildirimi, sınav notu tahmini, başvuru dosyası).
+-- e-üni GÜNCELLEME 25 (anketler, içerik/telif bildirimi, sınav notu tahmini).
 -- Supabase > SQL Editor'da bir kez çalıştırın. Tekrar çalıştırmak sorun çıkarmaz.
 
 -- 1) Anketler: bekleme (fiyat ve alışkanlık, isimsiz), ornek (örnek ders, isimsiz), memnuniyet (üye, kişi başına bir kez)
@@ -33,15 +33,7 @@ create index if not exists icerik_bildirimleri_durum on public.icerik_bildirimle
 alter table public.sinav_takvimi add column if not exists gercek_not smallint check (gercek_not between 0 and 100);
 alter table public.sinav_takvimi add column if not exists tahmin_puan smallint check (tahmin_puan between 0 and 100);
 
--- 5) Yönetim > Başvuru paneli: destek başvurusunun doldurulan metinleri ve bütçe kalemleri
-create table if not exists public.basvuru_dosyasi (
-  anahtar text primary key check (char_length(anahtar) <= 40),
-  deger text not null default '' check (char_length(deger) <= 20000),
-  guncelleme timestamptz not null default now()
-);
-
 alter table public.anketler enable row level security;
 alter table public.icerik_bildirimleri enable row level security;
-alter table public.basvuru_dosyasi enable row level security;
-revoke all on public.anketler, public.icerik_bildirimleri, public.basvuru_dosyasi from anon, authenticated;
+revoke all on public.anketler, public.icerik_bildirimleri from anon, authenticated;
 select 'tamam' as sonuc;

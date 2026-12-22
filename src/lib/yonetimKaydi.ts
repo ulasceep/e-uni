@@ -33,7 +33,6 @@ export const ISLEM_ADLARI: Record<string, string> = {
   "satis-ayar": "Bölüm satış ayarını değiştirdi",
   "soru-hata": "Soru hata bildirimini güncelledi",
   "icerik-bildirimi": "İçerik/telif bildirimini sonuçlandırdı",
-  "basvuru": "Başvuru dosyasını güncelledi",
   "yorum": "Öğrenci yorumunu onayladı/reddetti",
   "vapid-uret": "Yeni bildirim anahtarı üretti",
   "odeme-indir": "Ödeme listesini indirdi",

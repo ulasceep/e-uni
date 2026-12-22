@@ -352,13 +352,9 @@ await test("Telif bildirimi iletişim bilgisi ister ve yönetimde kapatılır; �
   esit((await anonim.post("/api/icerik-bildirimi", { data: { tur: "telif", aciklama: metin, ad: "Yazar", eposta: "yazar@ornek.com" } })).status(), 200, "telif bildirimi");
   const [b] = await sql`select id from icerik_bildirimleri where aciklama = ${metin}`;
   esit((await ctx2.post("/api/admin/icerik-bildirimi", { data: { id: b.id, durum: "kapali" } })).status(), 401, "öğrenci kapatması");
-  esit((await ctx2.post("/api/admin/basvuru", { data: { anahtar: "telif", deger: "x" } })).status(), 401, "öğrencinin başvuru kaydı");
   dogru((await (await ctx.get("/admin/hatalar")).text()).includes(metin), "yönetimde görünmüyor");
   esit((await ctx.post("/api/admin/icerik-bildirimi", { data: { id: b.id, durum: "kapali" } })).status(), 200, "yönetici kapatması");
   dogru((await (await ctx.get("/admin/rapor")).text()).includes("Ödeme isteği"), "kanıt raporu açılmadı");
-  esit((await ctx.post("/api/admin/basvuru", { data: { anahtar: "butce", kalemler: [{ ad: "Sunucu", gerekce: "12 ay", tutar: 12000 }] } })).status(), 200, "bütçe kaydı");
-  esit((await ctx.post("/api/admin/basvuru", { data: { anahtar: "uydurma", deger: "x" } })).status(), 400, "bilinmeyen alan");
-  dogru((await (await ctx.get("/admin/basvuru")).text()).includes("BİGG başvuru paneli"), "başvuru paneli açılmadı");
 });
 await test("Gerçek not yalnızca geçmiş sınava girilir; tahmin sınavdan sonraki cevapları saymaz", async () => {
   const [{ id: kim }] = await sql`select id from auth.users where email = ${eposta}`;
