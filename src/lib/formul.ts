@@ -527,7 +527,7 @@ export function isaretle(metin: string): { s: string; kodlar: string[] } {
 /** Metnin sonundaki {{neden: 1. adımın nedeni ¦ 2. adımın nedeni}} bölümünü ayırır (icerik/README.md) */
 export function nedenAyir(metin: string): { govde: string; nedenler: string[] } {
   const m = metin.match(/\s*\{\{neden:([^{}]*)\}\}\s*$/);
-  return m ? { govde: metin.slice(0, m.index), nedenler: m[1].split("¦").map((x) => x.trim()) } : { govde: metin, nedenler: [] };
+  return m ? { govde: metin.slice(0, m.index), nedenler: m[1].trim() === "-" ? [] : m[1].split("¦").map((x) => x.trim()) } : { govde: metin, nedenler: [] };
 }
 
 /** Metni paragraf/tahta bloklarına böler; neden sayısı adım sayısını tutmazsa (metin sonradan değişmişse) nedenler gösterilmez */

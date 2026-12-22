@@ -31,17 +31,17 @@ u **birim** vektörü yönünde: **D_u f = ∇f · u** = |∇f| cos θ.
 ## 4. Teğet düzlem ve normal doğru
 
 **F(x, y, z) = k seviye yüzeyi**, P(x₀, y₀, z₀) noktasında: normal ∇F(P).
-- Teğet düzlem: F_x(P)(x − x₀) + F_y(P)(y − y₀) + F_z(P)(z − z₀) = 0.
+- Teğet düzlem: F_x(P)(x − x₀) + F_y(P)(y − y₀) + F_z(P)(z − z₀) = 0. {{neden: -}}
 - Normal doğru: (x, y, z) = P + t ∇F(P).
 
 **Örnek (elipsoit)**: x²/4 + y² + z²/9 = 3, P(−2, 1, −3): ∇F = ⟨x/2, 2y, 2z/9⟩ = ⟨−1, 2, −2/3⟩
-⇒ teğet düzlem **3x − 6y + 2z = −18**; normal doğru x = −2 − t, y = 1 + 2t, z = −3 − (2/3)t.
+⇒ teğet düzlem **3x − 6y + 2z = −18**; normal doğru x = −2 − t, y = 1 + 2t, z = −3 − (2/3)t. {{neden: Yüzeyin gradyanını alıp verilen noktada normal vektörü elde et ¦ Normal vektör ve noktayla teğet düzlem denklemini yazıp tam sayılara genişlet ¦ Gradyanı doğrultu vektörü alarak noktadan geçen parametrik doğruyu yaz}}
 
 **z = f(x, y) grafiği** için F = f(x, y) − z ⇒ z − z₀ = f_x(x − x₀) + f_y(y − y₀) (9. haftadaki formül).
-z = 4 − x² − y², (1, 1, 2): z − 2 = −2(x − 1) − 2(y − 1).
+z = 4 − x² − y², (1, 1, 2): z − 2 = −2(x − 1) − 2(y − 1). {{neden: Açık yüzey denklemini kapalı F biçimine getir ¦ Kapalı yüzeyin teğet düzlem formülünde F'nin kısmi türevlerini yerine koy ¦ Kısmi türevleri verilen noktada alıp teğet düzlem denklemine yaz}}
 
 **İki yüzey arası açı**: normallerin arasındaki açı. x² + y² + z² = 9 ve z = x² + y² − 3, (2, 1, 2):
-n₁ = ⟨4, 2, 4⟩, n₂ = ⟨4, 2, −1⟩ ⇒ cos θ = 16/(6√21) = 8√21/63 ≈ 0,58.
+n₁ = ⟨4, 2, 4⟩, n₂ = ⟨4, 2, −1⟩ ⇒ cos θ = 16/(6√21) = 8√21/63 ≈ 0,58. {{neden: Her iki yüzeyin gradyanını alıp ortak noktada normal vektörleri bul ¦ İki normal vektör arasındaki açının kosinüsünü nokta çarpımla bul}}
 
 **İki yüzeyin kesişim eğrisinin teğeti**: n₁ × n₂ doğrultusundadır.
 

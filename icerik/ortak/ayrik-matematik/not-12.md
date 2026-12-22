@@ -33,10 +33,10 @@ R, A üzerinde **yansıyan, simetrik ve geçişmeli** ise **denklik bağıntıs�
 - Bölümleme → denklik: "aynı parçada olmak".
 
 Örnek: A = {1, 2, 3, 4, 5, 6}, bölümleme {{1, 2}, {3}, {4, 5, 6}} ⇒ R = {(1,1), (1,2), (2,1), (2,2), (3,3), (4,4), (4,5), (4,6),
-(5,4), (5,5), (5,6), (6,4), (6,5), (6,6)}: 2² + 1² + 3² = 14 çift.
+(5,4), (5,5), (5,6), (6,4), (6,5), (6,6)}: 2² + 1² + 3² = 14 çift. {{neden:  ¦ Her bloğun kendisiyle kartezyen çarpımını alıp birleştir}}
 
 **Sayma**: n elemanlı kümenin bölümleme (= denklik bağıntısı) sayısı **Bell sayısı** Bₙ: 1, 1, 2, 5, 15, 52, 203 (B₀ … B₆).
-3 elemanlı küme: {abc}, {a}{bc}, {b}{ac}, {c}{ab}, {a}{b}{c} ⇒ 5.
+3 elemanlı küme: {abc}, {a}{bc}, {b}{ac}, {c}{ab}, {a}{b}{c} ⇒ 5. {{neden: Kümenin tüm olası ayrık bölümlemelerini listele ¦ Listelenen bölümlemeleri sayarak Bell sayısını bul}}
 
 ## 3. Modüler denklik
 

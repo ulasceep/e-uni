@@ -8,7 +8,7 @@ ve serilerle **limit ve integral** hesabını öğreniyoruz.
 
 f, x = a'da her mertebeden türevlenebilir ise **Taylor serisi**:
 
-f(x) = Σ (n ≥ 0) f⁽ⁿ⁾(a)/n! · (x − a)ⁿ = f(a) + f'(a)(x − a) + f''(a)/2! (x − a)² + …
+f(x) = Σ (n ≥ 0) f⁽ⁿ⁾(a)/n! · (x − a)ⁿ = f(a) + f'(a)(x − a) + f''(a)/2! (x − a)² + … {{neden: -}}
 
 a = 0 ise **Maclaurin serisi**. Bir fonksiyonun kuvvet serisi gösterimi varsa **tektir** ve Taylor serisidir: cₙ = f⁽ⁿ⁾(a)/n!.
 
@@ -43,7 +43,7 @@ n. dereceden Taylor polinomu Tₙ(x) = Σ (k ≤ n) f⁽ᵏ⁾(a)/k! (x − a)�
 
 **Örnek**: √x, a = 4: T₂(x) = 2 + (x − 4)/4 − (x − 4)²/64. √4,1 ≈ 2 + 0,025 − 0,00015625 = **2,0248438** (gerçek 2,0248457). {{neden: Merkez noktada ilk iki türevi alıp Taylor polinomunu kur ¦ İstenen noktayı ikinci derece Taylor polinomunda yerine koy}}
 
-**Taylor kalan terimi (Lagrange)**: Rₙ(x) = f⁽ⁿ⁺¹⁾(c)/(n + 1)! · (x − a)ⁿ⁺¹ (c, a ile x arasında). |f⁽ⁿ⁺¹⁾| ≤ M ise
+**Taylor kalan terimi (Lagrange)**: Rₙ(x) = f⁽ⁿ⁺¹⁾(c)/(n + 1)! · (x − a)ⁿ⁺¹ (c, a ile x arasında). |f⁽ⁿ⁺¹⁾| ≤ M ise {{neden: -}}
 
 **|Rₙ(x)| ≤ M |x − a|ⁿ⁺¹/(n + 1)!** {{neden: Lagrange kalan teriminde türevi üst sınır M ile değiştir}}
 

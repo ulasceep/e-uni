@@ -55,7 +55,7 @@ Büyüme sıralaması: ln n ≪ nᵏ ≪ aⁿ ≪ n! ≪ nⁿ.
 
 ## 4. Monoton ve sınırlı diziler
 
-- **Artan**: aₙ₊₁ ≥ aₙ; **azalan**: aₙ₊₁ ≤ aₙ (monoton). Kontrol: aₙ₊₁ − aₙ'nin işareti, aₙ₊₁/aₙ ile 1'in karşılaştırılması veya f'(x)'in işareti.
+- **Artan**: aₙ₊₁ ≥ aₙ; **azalan**: aₙ₊₁ ≤ aₙ (monoton). Kontrol: aₙ₊₁ − aₙ'nin işareti, aₙ₊₁/aₙ ile 1'in karşılaştırılması veya f'(x)'in işareti. {{neden: -}}
 - **Sınırlı**: her n için m ≤ aₙ ≤ M.
 - **Monoton yakınsaklık teoremi**: monoton ve sınırlı her dizi yakınsaktır.
 - Yakınsak her dizi sınırlıdır; tersi doğru değildir: (−1)ⁿ sınırlı ama ıraksaktır.
@@ -67,7 +67,7 @@ Büyüme sıralaması: ln n ≪ nᵏ ≪ aⁿ ≪ n! ≪ nⁿ.
 Adımlar: (1) tümevarımla sınırlı olduğunu, (2) monoton olduğunu göster, (3) limit L varsa L = f(L) denklemini çöz.
 
 **Örnek**: a₁ = √2, aₙ₊₁ = √(2 + aₙ). Tümevarımla aₙ < 2 ve aₙ₊₁ > aₙ ⇒ yakınsak. L = √(2 + L) ⇒ L² − L − 2 = 0 ⇒ L = 2
-(L = −1 reddedilir, çünkü aₙ > 0).
+(L = −1 reddedilir, çünkü aₙ > 0). {{neden:  ¦ Dizinin üstten sınırlı ve artan olduğunu tümevarımla göster ¦ Monoton yakınsaklık teoremiyle dizinin yakınsak olduğuna karar ver ¦ Özyineleme bağıntısında iki tarafın limitini alarak L denklemini yaz ¦ İki tarafın karesini al ve terimleri tek tarafta topla ¦ Denklemi çarpanlarına ayırıp pozitif terimli dizi için uygun kökü seç}}
 
 **Örnek**: a₁ = 2, aₙ₊₁ = (aₙ + 3/aₙ)/2 (Newton yöntemi) ⇒ L = (L + 3/L)/2 ⇒ L² = 3 ⇒ L = √3; a₃ ≈ 1,7321 (çok hızlı yakınsar). {{neden:  ¦ Özyineleme bağıntısında iki tarafın limitini al ¦ Paydadan kurtulup terimleri düzenleyerek L karesini yalnız bırak ¦ Terimler pozitif olduğundan denklemin pozitif karekökünü al ¦ Özyineleme formülünü art arda uygulayarak ilk terimleri bul}}
 

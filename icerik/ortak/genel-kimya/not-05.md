@@ -15,7 +15,7 @@ Kimyasal tepkimelerin çoğu suda gerçekleşir: su arıtma, maden liçi, galvan
 (Güvenlik kuralı: **asit suya eklenir**, tersi yapılmaz.)
 
 **Derişik çözeltilerde molarite:** %37,0'lık HCl (d = 1,19 g/mL) için 1 L'de 1190 × 0,370 = 440 g HCl bulunur.
-440/36,46 = **12,1 M**.
+440/36,46 = **12,1 M**. {{neden: Çözelti kütlesini yoğunluktan bulup kütlece yüzdeyle çarp ¦ Litredeki HCl kütlesini mol kütlesine bölerek molariteyi bul}}
 
 ## 2. Elektrolitler ve iyon derişimleri
 
@@ -62,7 +62,7 @@ fenolftalein) gözlenir.
 
 **Örnek 2 (iki protonlu asit):** H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. 20,00 mL H₂SO₄ için 32,40 mL 0,150 M NaOH harcanıyor.
 - n(NaOH) = 4,86 × 10⁻³ mol.
-- n(H₂SO₄) = 2,43 × 10⁻³ mol ⇒ **0,1215 M**.
+- n(H₂SO₄) = 2,43 × 10⁻³ mol ⇒ **0,1215 M**. {{neden:  ¦ Mol sayısını çözelti hacmine bölerek molariteyi elde et}}
 
 ## 5. Yükseltgenme–indirgenme (redoks)
 
@@ -89,7 +89,7 @@ fenolftalein) gözlenir.
 
 **Redoks titrasyonu:** 25,00 mL Fe²⁺ çözeltisi, 22,50 mL 0,0200 M KMnO₄ ile tepkimeye giriyor.
 - n(MnO₄⁻) = 4,50 × 10⁻⁴ mol.
-- n(Fe²⁺) = 5 × 4,50 × 10⁻⁴ = 2,25 × 10⁻³ mol ⇒ **0,0900 M**.
+- n(Fe²⁺) = 5 × 4,50 × 10⁻⁴ = 2,25 × 10⁻³ mol ⇒ **0,0900 M**. {{neden: Redoks stokiyometrisindeki katsayı oranıyla Fe²⁺ mol sayısını bul ¦ Fe²⁺ mol sayısını çözelti hacmine bölerek molariteyi elde et}}
 
 ## Sınavda nasıl çıkar?
 

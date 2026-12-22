@@ -23,7 +23,7 @@ Mekanikte sık karşılaşılan kuvvetler: ağırlık (W), normal kuvvet (N), ip
 
 ## 3. Newton'un ikinci yasası
 
-**ΣF = m a**
+**ΣF = m a** {{neden: -}}
 
 - İvme net kuvvetle **aynı yöndedir**.
 - Bileşenlerle: ΣFₓ = m aₓ, ΣFᵧ = m aᵧ.

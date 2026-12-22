@@ -10,7 +10,7 @@ Doğrusal elastik ve küçük şekil değiştirmeli bir kirişte **birden çok y
 oluşturduğu sehimlerin toplamıdır**. Tablolardaki (12. hafta) temel durumlar birleştirilir.
 
 Örnek: 6 m basit kiriş (EI = 2×10¹³ N·mm²), 10 kN/m düzgün yük + ortada 20 kN:
-v = 5wL⁴/(384EI) + PL³/(48EI) = 8,44 + 4,50 = **12,94 mm**.
+v = 5wL⁴/(384EI) + PL³/(48EI) = 8,44 + 4,50 = **12,94 mm**. {{neden: Düzgün yük ve tekil yükün orta sehimlerini topla}}
 
 İpuçları:
 - **Rijit uzatma**: yüksüz bir bölüm doğru olarak kalır; uç sehimi = kendi sehim + eğim × uzunluk.
@@ -30,7 +30,7 @@ momentidir**: **t_B/A = ∫(M/EI)·x̄_B dx** (x̄_B: alan ağırlık merkezinin
 Örnek (konsol, uçta P): ankastrede teğet yatay. M/EI üçgen: alan = −PL²/(2EI) ⇒ θ_uç = PL²/(2EI). Ağırlık merkezi
 uçtan 2L/3 ⇒ v_uç = (PL²/2EI)(2L/3) = **PL³/(3EI)** ✓.
 Yöntem, ankastre konsollarda ve simetrik kirişlerde (ortada teğet yatay) özellikle hızlıdır. Parabol alanları:
-yarı-parabol (tepe teğet) alanı bh/3, ağırlık merkezi uçtan b/4.
+yarı-parabol (tepe teğet) alanı bh/3, ağırlık merkezi uçtan b/4. {{neden: Üçgen diyagramın alanını taban ve yükseklikten bul ¦ Birinci moment–alan teoremiyle uçtaki eğim değişimini al ¦ Üçgenin ağırlık merkezinin serbest uca uzaklığını belirle ¦ İkinci moment–alan teoremiyle alanı uzaklıkla çarp}}
 
 ## 3. Hiperstatik kirişler
 
@@ -48,7 +48,7 @@ Bilinmeyen tepki sayısı denge denklemi sayısından (düzlemde 3) fazlaysa kir
 Gereksiz: B mesnet tepkisi R_B. Konsolun uç sehimi wL⁴/(8EI) aşağı; R_B'nin sehimi R_BL³/(3EI) yukarı.
 wL⁴/(8EI) = R_BL³/(3EI) ⇒ **R_B = 3wL/8**, R_A = 5wL/8, **M_A = wL²/8**.
 Sayısal (w = 10 kN/m, L = 6 m): R_B = 22,5 kN, M_A = 45 kN·m; açıklıkta en büyük pozitif moment 9wL²/128 ≈ 25,3 kN·m
-(basit mesnetten 3L/8 = 2,25 m uzakta).
+(basit mesnetten 3L/8 = 2,25 m uzakta). {{neden: B mesnedinde toplam sehimin sıfır olma uyumluluk koşulunu yaz ¦ Önce R_B'yi çek, sonra statik dengeyle R_A ve M_A'yı bul ¦ Verilen w ve L değerlerini bulunan tepki formüllerine koy}}
 
 **Standart sonuçlar:**
 | Kiriş | Uç momenti | Açıklık momenti | En büyük sehim |

@@ -9,7 +9,7 @@ belirleyin" sorusu neredeyse kesin çıkar.
 
 A'dan B'ye bir **bağıntı** R ⊆ A × B. (a, b) ∈ R yerine **a R b** yazılır. A üzerinde bağıntı: R ⊆ A × A.
 
-- |A| = n ise A üzerindeki bağıntı sayısı: 2^(n²) (A × A'nın her alt kümesi). n = 3 ⇒ 512.
+- |A| = n ise A üzerindeki bağıntı sayısı: 2^(n²) (A × A'nın her alt kümesi). n = 3 ⇒ 512. {{neden:  ¦ Bağıntı sayısı formülünde n yerine değeri yaz}}
 - Her fonksiyon bir bağıntıdır; tersi doğru değildir.
 
 **Örnek**: A = {1, 2, 3, 4}, R = {(a, b) | a, b'yi böler} = {(1,1), (1,2), (1,3), (1,4), (2,2), (2,4), (3,3), (4,4)}.
@@ -46,14 +46,14 @@ A'dan B'ye bir **bağıntı** R ⊆ A × B. (a, b) ∈ R yerine **a R b** yazıl
 > ⚠️ **Boş bağıntı** simetrik, ters simetrik ve geçişmelidir (koşullar boş yere doğru); A ≠ ∅ ise yansıyan değildir.
 > ⚠️ Yansıma için **her** a için (a, a) gerekir; tek bir eksik bozar.
 
-**Vize tipi örnek**: A = {1, 2, 3, 4}, R = {(1,1), (1,2), (2,1), (2,2), (3,4), (4,1), (4,4)}:
+**Vize tipi örnek**: A = {1, 2, 3, 4}, R = {(1,1), (1,2), (2,1), (2,2), (3,4), (4,1), (4,4)}: {{neden: -}}
 - Yansıyan değil: (3, 3) ∉ R.
 - Simetrik değil: (3, 4) ∈ R ama (4, 3) ∉ R.
 - Ters simetrik değil: (1, 2) ve (2, 1) ∈ R, 1 ≠ 2.
 - Geçişmeli değil: (3, 4), (4, 1) ∈ R ama (3, 1) ∉ R.
 
 **Sayılar** (|A| = n): yansıyan 2^(n² − n); simetrik 2^(n(n + 1)/2); ters simetrik 2ⁿ · 3^(n(n − 1)/2); hem yansıyan hem simetrik 2^(n(n − 1)/2).
-(n = 3: 64, 64, 216, 8.)
+(n = 3: 64, 64, 216, 8.) {{neden: Köşegen elemanları sabit tutulur, kalan ikililer serbestçe seçilir ¦ Köşegen ve üst üçgen seçimleri alt üçgeni belirler ¦ Köşegen serbest, her farklı çift için üç seçenek var ¦ Köşegen zorunlu, yalnızca üst üçgendeki ikililer serbest seçilir ¦ Formüllerde n yerine verilen eleman sayısını koy}}
 
 ## 3. Bağıntılarla işlemler ve bileşke
 

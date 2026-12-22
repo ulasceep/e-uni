@@ -139,10 +139,10 @@ Bakteriler **ikiye bölünme** (binary fission) ile çoğalır: Kromozom kopyala
 
 **Çözümlü örnek 1:** Generasyon süresi 20 dakika olan bir bakteriden başlangıçta 100 hücre var. Uygun koşullarda 2 saat sonra kaç hücre olur?
 - n = 120 dk / 20 dk = 6 generasyon
-- N = 100 × 2⁶ = 100 × 64 = **6400 hücre**
+- N = 100 × 2⁶ = 100 × 64 = **6400 hücre** {{neden: İkiye bölünme formülünde başlangıç hücre sayısını ve generasyon sayısını yerine koy}}
 
 **Çözümlü örnek 2:** Tek bir bakteri, generasyon süresi 30 dakika ise 5 saatte kaç hücreye ulaşır?
-- n = 300 / 30 = 10
+- n = 300 / 30 = 10 {{neden: Toplam süreyi generasyon süresine bölerek generasyon sayısını belirle}}
 - N = 1 × 2¹⁰ = **1024 hücre**
 
 > 💡 Bu hesaplar, oda sıcaklığında bekletilen bir örnekte ya da uygunsuz saklanan bir gıdada bakteri sayısının kısa sürede ne kadar artabileceğini gösterir.

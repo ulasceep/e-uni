@@ -9,7 +9,7 @@ topluyoruz.
 - **Kelime (word)**: bir adreste saklanan bit grubu; **kelime uzunluğu** m bit.
 - **Adres**: k adres hattı ⇒ **2ᵏ kelime**. Kapasite: **2ᵏ × m** bit.
 - Örnek: 1K × 8 bellek ⇒ 1024 kelime, 10 adres hattı, 8 veri hattı, 8192 bit.
-- 64K × 16 ⇒ 16 adres hattı, 16 veri hattı, 2²⁰ bit = 1 Mbit = 128 KB.
+- 64K × 16 ⇒ 16 adres hattı, 16 veri hattı, 2²⁰ bit = 1 Mbit = 128 KB. {{neden:  ¦ Sözcük sayısından adres hattını ve çarpımdan toplam kapasiteyi çıkar}}
 
 Kontrol sinyalleri: **CS / EN** (yonga seçimi), **R/W'** (okuma/yazma).
 
@@ -32,7 +32,7 @@ Kontrol sinyalleri: **CS / EN** (yonga seçimi), **R/W'** (okuma/yazma).
 - **Kelime sayısını artırma** (adres genişletme): ek adres bitleri bir decoder ile yonga seçimi (CS) üretir.
   1K × 8 yongalardan 4K × 8 ⇒ 4 yonga, 12 adres hattı; en üst 2 bit 2 × 4 decoder ile CS'leri seçer.
 - Genel: (A × B) bellek, (a × b) yongalardan ⇒ (A/a) · (B/b) yonga.
-  Örnek: 256 × 4 yongalardan 2K × 8 ⇒ (2048/256) · (8/4) = 8 · 2 = **16 yonga**; 11 adres hattı, 3 × 8 decoder.
+  Örnek: 256 × 4 yongalardan 2K × 8 ⇒ (2048/256) · (8/4) = 8 · 2 = **16 yonga**; 11 adres hattı, 3 × 8 decoder. {{neden:  ¦ Sözcük sayısı ve genişlik oranlarını çarpıp yonga sayısını ve kod çözücüyü belirle}}
 
 ## 4. ROM ile kombinasyonel devre
 
@@ -55,7 +55,7 @@ ROM = sabit bir **decoder (AND dizisi)** + programlanabilir **OR dizisi**. k gir
 - **PAL**: daha hızlı ve ucuz, ama terimler paylaşılamaz; her çıkışın terim sayısı sınırlıdır.
 
 **PLA örneği**: F₁ = AB' + AC + A'BC', F₂ = (AC + BC)'. F₂' = AC + BC ⇒ AC terimi paylaşılır.
-Çarpım terimleri: AB', AC, BC, A'BC' ⇒ 4 terim; F₂ çıkışında tümleme.
+Çarpım terimleri: AB', AC, BC, A'BC' ⇒ 4 terim; F₂ çıkışında tümleme. {{neden:  ¦ Çarpım terimini ortak kullanmak için F₂ fonksiyonunun tümleyenini al ¦  ¦ F₁ ve F₂' içindeki benzersiz çarpım terimlerini listele ¦ Programlanabilir çıkış katında F₂' ifadesini tekrar tümle}}
 
 **Programlama tablosu** (PLA): her çarpım terimi için girişlerin durumu (1 = düz, 0 = tümlenmiş, – = yok) ve her çıkışa bağlı olup
 olmadığı (1/–) yazılır.

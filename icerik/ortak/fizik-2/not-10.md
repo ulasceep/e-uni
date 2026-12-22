@@ -8,7 +8,7 @@ simetrik durumlarda kolaylık sağlayan **Ampère yasasını** ve **selenoid ile
 
 I akımı taşıyan dl elemanının r uzaklıktaki alanı:
 
-**dB = (µ₀/4π) I dl × r̂ / r²**, µ₀ = 4π × 10⁻⁷ T·m/A.
+**dB = (µ₀/4π) I dl × r̂ / r²**, µ₀ = 4π × 10⁻⁷ T·m/A. {{neden: -}}
 
 Alan hem dl'ye hem r̂'ye diktir; yönü **sağ el kuralıyla** bulunur (başparmak akım yönünde, parmaklar alan çizgilerinin dönüş yönünde).
 
@@ -23,9 +23,9 @@ Alan hem dl'ye hem r̂'ye diktir; yönü **sağ el kuralıyla** bulunur (başpar
 | θ açılı çember yayının merkezi | B = µ₀Iθ/(4πR) |
 
 - Düz tel, 10 A, 5 cm ⇒ **40 µT** (Dünya'nın alanıyla aynı mertebe). Telin çevresinde alan çizgileri eş merkezli çemberlerdir.
-- Halka R = 10 cm, I = 5 A: merkezde 31,4 µT; 50 sarımla 1,57 mT; eksende z = 10 cm'de 11,1 µT.
-- Yarım çember (θ = π), R = 5 cm, I = 4 A ⇒ B = µ₀I/(4R) ≈ 25,1 µT.
-- Kare halka (kenar a): merkezde B = 2√2 µ₀I/(πa); a = 20 cm, I = 5 A ⇒ 28,3 µT.
+- Halka R = 10 cm, I = 5 A: merkezde 31,4 µT; 50 sarımla 1,57 mT; eksende z = 10 cm'de 11,1 µT. {{neden: Merkez alan formülünü uygula, çok sarımlı halka için sarım sayısıyla çarp ¦ Verileri akım halkasının eksenindeki manyetik alan formülünde yerine koy}}
+- Yarım çember (θ = π), R = 5 cm, I = 4 A ⇒ B = µ₀I/(4R) ≈ 25,1 µT. {{neden:  ¦ Tam halka alanının yarısını alıp akım ve yarıçapı yerine koy}}
+- Kare halka (kenar a): merkezde B = 2√2 µ₀I/(πa); a = 20 cm, I = 5 A ⇒ 28,3 µT. {{neden:  ¦  ¦ Kenar uzunluğu ve akımı kare halka merkez alanı formülünde yerine koy}}
 - Uzakta halka bir **manyetik dipol** gibi davranır: eksende B ≈ µ₀µ/(2πz³).
 
 ## 3. Paralel teller arasındaki kuvvet
@@ -40,15 +40,15 @@ Birim uzunluk başına: **F/L = µ₀I₁I₂/(2πd)**. **Aynı yönlü** akıml
 **∮ B · dl = µ₀ I_iç** (kapalı yol boyunca; içinden geçen net akım).
 
 Gauss yasasının manyetik karşılığıdır; **simetrik** akım dağılımlarında kullanışlıdır.
-- Düz tel: çember yol ⇒ B · 2πr = µ₀I ✓.
-- **Kalın tel** (yarıçap a, düzgün akım): içeride B = µ₀Ir/(2πa²) (r ile doğrusal), dışarıda µ₀I/(2πr). a = 2 mm, I = 10 A, r = 1 mm ⇒ 0,5 mT.
-- **Eş eksenli kablo**: iç ve dış iletkenlerde zıt akımlar ⇒ dışarıda B = 0 (ekranlama).
+- Düz tel: çember yol ⇒ B · 2πr = µ₀I ✓. {{neden:  ¦ Simetri gereği sabit B'yi çember çevresiyle çarpıp Ampère yasasına eşitle}}
+- **Kalın tel** (yarıçap a, düzgün akım): içeride B = µ₀Ir/(2πa²) (r ile doğrusal), dışarıda µ₀I/(2πr). a = 2 mm, I = 10 A, r = 1 mm ⇒ 0,5 mT. {{neden:  ¦ r yarıçapı telin içinde olduğundan kalın tel içi alan formülünü uygula}}
+- **Eş eksenli kablo**: iç ve dış iletkenlerde zıt akımlar ⇒ dışarıda B = 0 (ekranlama). {{neden:  ¦ Dış Ampère çevriminin sardığı net akım sıfır olduğundan dış alan sıfırlanır}}
 
 ## 5. Selenoid ve toroid
 
-- **İdeal selenoid** (birim uzunlukta n sarım): içeride **B = µ₀nI** (düzgün), dışarıda ≈ 0. n = 1000 /m, I = 2 A ⇒ **2,51 mT**.
-- **Toroid** (N sarım, ortalama yarıçap r): içeride B = µ₀NI/(2πr), dışarıda 0. N = 500, I = 3 A, r = 10 cm ⇒ 3 mT.
-- **Helmholtz bobinleri** (aralık = yarıçap): merkezde düzgün alan B = (4/5)^(3/2) µ₀NI/R. N = 100, I = 1 A, R = 15 cm ⇒ 0,60 mT.
+- **İdeal selenoid** (birim uzunlukta n sarım): içeride **B = µ₀nI** (düzgün), dışarıda ≈ 0. n = 1000 /m, I = 2 A ⇒ **2,51 mT**. {{neden:  ¦ Birim uzunluktaki sarım sayısı ve akımı selenoid formülünde yerine koy}}
+- **Toroid** (N sarım, ortalama yarıçap r): içeride B = µ₀NI/(2πr), dışarıda 0. N = 500, I = 3 A, r = 10 cm ⇒ 3 mT. {{neden:  ¦  ¦ Sarım sayısı, akım ve ortalama yarıçapı toroid formülünde yerine koy}}
+- **Helmholtz bobinleri** (aralık = yarıçap): merkezde düzgün alan B = (4/5)^(3/2) µ₀NI/R. N = 100, I = 1 A, R = 15 cm ⇒ 0,60 mT. {{neden:  ¦ Sarım sayısı, akım ve yarıçapı Helmholtz bobini formülünde yerine koy}}
 
 **Uygulamalar**: elektromıknatıslar, MR cihazının süperiletken selenoidi (~1,5–3 T), röleler, hoparlörler, manyetik kilitler.
 

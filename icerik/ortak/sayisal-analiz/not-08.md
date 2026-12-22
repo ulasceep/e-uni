@@ -11,14 +11,14 @@ durdurulacaklarını öğreneceğiz.
 
 Ax = b sisteminin i. denklemi xᵢ için çözülür:
 
-**xᵢ = (bᵢ − Σⱼ≠ᵢ aᵢⱼxⱼ)/aᵢᵢ**
+**xᵢ = (bᵢ − Σⱼ≠ᵢ aᵢⱼxⱼ)/aᵢᵢ** {{neden: Her denklemden kendi köşegen bilinmeyenini yalnız bırak}}
 
 Sağ taraftaki xⱼ'lere eldeki tahminler konarak yeni xᵢ hesaplanır. Köşegen elemanları sıfırdan farklı olmalıdır (gerekirse
 denklemler yeniden sıralanır). 3×3 sistem için:
 
 x₁ = (b₁ − a₁₂x₂ − a₁₃x₃)/a₁₁
 x₂ = (b₂ − a₂₁x₁ − a₂₃x₃)/a₂₂
-x₃ = (b₃ − a₃₁x₁ − a₃₂x₂)/a₃₃
+x₃ = (b₃ − a₃₁x₁ − a₃₂x₂)/a₃₃ {{neden: İlk denklemden x₁ bilinmeyenini yalnız bırak ¦ İkinci denklemden x₂ bilinmeyenini yalnız bırak ¦ Üçüncü denklemden x₃ bilinmeyenini yalnız bırak}}
 
 İki yöntem, sağ tarafta **hangi** tahminlerin kullanıldığıyla ayrılır.
 
@@ -26,7 +26,7 @@ x₃ = (b₃ − a₃₁x₁ − a₃₂x₂)/a₃₃
 
 Jacobi yönteminde bir iterasyonun bütün yeni değerleri **yalnızca önceki iterasyonun değerleriyle** hesaplanır:
 
-**xᵢ⁽ᵏ⁺¹⁾ = (bᵢ − Σⱼ≠ᵢ aᵢⱼxⱼ⁽ᵏ⁾)/aᵢᵢ**
+**xᵢ⁽ᵏ⁺¹⁾ = (bᵢ − Σⱼ≠ᵢ aᵢⱼxⱼ⁽ᵏ⁾)/aᵢᵢ** {{neden: Yeni adımdaki tüm bilinmeyenleri yalnızca önceki adım değerleriyle güncelle}}
 
 Yeni değerler ayrı bir dizide tutulur ve iterasyon sonunda eski dizinin yerine geçer. Bütün bileşenler birbirinden
 bağımsız hesaplandığından yöntem **paralel hesaplamaya** çok uygundur.
@@ -35,19 +35,19 @@ bağımsız hesaplandığından yöntem **paralel hesaplamaya** çok uygundur.
 
 3x₁ − 0,1x₂ − 0,2x₃ = 7,85
 0,1x₁ + 7x₂ − 0,3x₃ = −19,3
-0,3x₁ − 0,2x₂ + 10x₃ = 71,4
+0,3x₁ − 0,2x₂ + 10x₃ = 71,4 {{neden: -}}
 
 Gerçek çözüm (3; −2,5; 7). Başlangıç x⁽⁰⁾ = (0, 0, 0).
 
 1. iterasyon:
-- x₁ = (7,85 + 0 + 0)/3 = 2,616667
-- x₂ = (−19,3 − 0 + 0)/7 = −2,757143
-- x₃ = (71,4 − 0 + 0)/10 = 7,14
+- x₁ = (7,85 + 0 + 0)/3 = 2,616667 {{neden: Başlangıç tahminlerini ilk denkleme koyarak x₁ değerini güncelle}}
+- x₂ = (−19,3 − 0 + 0)/7 = −2,757143 {{neden: Başlangıç tahminlerini ikinci denkleme koyarak x₂ değerini güncelle}}
+- x₃ = (71,4 − 0 + 0)/10 = 7,14 {{neden: Başlangıç tahminlerini üçüncü denkleme koyarak x₃ değerini güncelle}}
 
 2. iterasyon (yalnızca 1. iterasyonun değerleriyle):
-- x₁ = (7,85 + 0,1·(−2,757143) + 0,2·7,14)/3 = 3,000762
-- x₂ = (−19,3 − 0,1·2,616667 + 0,3·7,14)/7 = −2,488524
-- x₃ = (71,4 − 0,3·2,616667 + 0,2·(−2,757143))/10 = 7,006357
+- x₁ = (7,85 + 0,1·(−2,757143) + 0,2·7,14)/3 = 3,000762 {{neden: İlk iterasyon değerlerini kullanarak yeni x₁ değerini bul}}
+- x₂ = (−19,3 − 0,1·2,616667 + 0,3·7,14)/7 = −2,488524 {{neden: İlk iterasyon değerlerini kullanarak yeni x₂ değerini bul}}
+- x₃ = (71,4 − 0,3·2,616667 + 0,2·(−2,757143))/10 = 7,006357 {{neden: İlk iterasyon değerlerini kullanarak yeni x₃ değerini bul}}
 
 | k | x₁ | x₂ | x₃ | max \|εₐ\| (%) |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ Gerçek çözüm (3; −2,5; 7). Başlangıç x⁽⁰⁾ = (0, 0, 0).
 
 Gauss-Seidel yönteminde, bir bileşen hesaplanır hesaplanmaz **hemen kullanılır**:
 
-**xᵢ⁽ᵏ⁺¹⁾ = (bᵢ − Σⱼ<ᵢ aᵢⱼxⱼ⁽ᵏ⁺¹⁾ − Σⱼ>ᵢ aᵢⱼxⱼ⁽ᵏ⁾)/aᵢᵢ**
+**xᵢ⁽ᵏ⁺¹⁾ = (bᵢ − Σⱼ<ᵢ aᵢⱼxⱼ⁽ᵏ⁺¹⁾ − Σⱼ>ᵢ aᵢⱼxⱼ⁽ᵏ⁾)/aᵢᵢ** {{neden: Yeni bulunan değerleri beklemeden aynı iterasyonda hemen kullan}}
 
 Yalnızca tek bir dizi yeterlidir (bellek tasarrufu) ve genellikle Jacobi'den daha hızlı yakınsar, çünkü elde edilen en güncel
 bilgiyi kullanır.
@@ -68,9 +68,9 @@ bilgiyi kullanır.
 ### Aynı örnek
 
 1. iterasyon:
-- x₁ = (7,85 + 0 + 0)/3 = 2,616667
-- x₂ = (−19,3 − 0,1·**2,616667** + 0)/7 = −2,794524
-- x₃ = (71,4 − 0,3·**2,616667** + 0,2·(**−2,794524**))/10 = 7,005610
+- x₁ = (7,85 + 0 + 0)/3 = 2,616667 {{neden: Başlangıç tahminleriyle ilk denklemden x₁ değerini bul}}
+- x₂ = (−19,3 − 0,1·**2,616667** + 0)/7 = −2,794524 {{neden: Az önce bulunan güncel x₁ değerini hemen yerine koy}}
+- x₃ = (71,4 − 0,3·**2,616667** + 0,2·(**−2,794524**))/10 = 7,005610 {{neden: Güncel x₁ ve x₂ değerlerini üçüncü denklemde hemen kullan}}
 
 | k | x₁ | x₂ | x₃ | max \|εₐ\| (%) |
 |---|---|---|---|---|
@@ -119,7 +119,7 @@ Jacobi'den yaklaşık **iki kat hızlıdır**: aynı doğruluk için yarı sayı
 
 Gauss-Seidel'in bulduğu yeni değer, eski değerle ağırlıklı ortalaması alınarak "abartılabilir" ya da "frenlenebilir":
 
-**xᵢ_yeni = ω·xᵢ_GS + (1 − ω)·xᵢ_eski**
+**xᵢ_yeni = ω·xᵢ_GS + (1 − ω)·xᵢ_eski** {{neden: Gauss-Seidel sonucu ile eski değerin ω ağırlıklı ortalamasını al}}
 
 - ω = 1: Gauss-Seidel.
 - 0 < ω < 1: **alt gevşetme (under-relaxation)**. Salınımlı ya da ıraksama eğilimli sistemleri dengeler.
@@ -133,12 +133,12 @@ azaltabilir.
 
 ### Çözümlü örnek
 
-4x₁ − x₂ = 2; −x₁ + 4x₂ − x₃ = 4; −x₂ + 4x₃ = 10 (çözüm (1, 2, 3)), ω = 1,1, x⁽⁰⁾ = 0:
+4x₁ − x₂ = 2; −x₁ + 4x₂ − x₃ = 4; −x₂ + 4x₃ = 10 (çözüm (1, 2, 3)), ω = 1,1, x⁽⁰⁾ = 0: {{neden: -}}
 
 1. iterasyon:
-- x₁_GS = 2/4 = 0,5 ⇒ x₁ = 1,1·0,5 + (−0,1)·0 = 0,55
-- x₂_GS = (4 + 0,55)/4 = 1,1375 ⇒ x₂ = 1,1·1,1375 = 1,25125
-- x₃_GS = (10 + 1,25125)/4 = 2,8128125 ⇒ x₃ = 1,1·2,8128125 = 3,094094
+- x₁_GS = 2/4 = 0,5 ⇒ x₁ = 1,1·0,5 + (−0,1)·0 = 0,55 {{neden: Başlangıç değerleriyle ilk Gauss-Seidel tahminini bul ¦ Gevşetme formülüyle x₁ değerini ω katsayısıyla güncelle}}
+- x₂_GS = (4 + 0,55)/4 = 1,1375 ⇒ x₂ = 1,1·1,1375 = 1,25125 {{neden: Güncel x₁ değerini kullanarak x₂ için Gauss-Seidel tahmini bul ¦ Gevşetme formülüyle x₂ değerini ω katsayısıyla güncelle}}
+- x₃_GS = (10 + 1,25125)/4 = 2,8128125 ⇒ x₃ = 1,1·2,8128125 = 3,094094 {{neden: Güncel x₂ değerini kullanarak x₃ için Gauss-Seidel tahmini bul ¦ Gevşetme formülüyle x₃ değerini ω katsayısıyla güncelle}}
 
 | k | x₁ | x₂ | x₃ |
 |---|---|---|---|
@@ -185,7 +185,7 @@ Kenarları sabit sıcaklıkta tutulan ince bir kare plakada kararlı sıcaklık 
 (∂²T/∂x² + ∂²T/∂y² = 0) verilir. Plaka bir ızgaraya bölünüp türevler sonlu farklarla yazılınca her iç düğümün sıcaklığı
 **dört komşusunun ortalaması** olur:
 
-Tᵢ,ⱼ = (Tᵢ₊₁,ⱼ + Tᵢ₋₁,ⱼ + Tᵢ,ⱼ₊₁ + Tᵢ,ⱼ₋₁)/4
+Tᵢ,ⱼ = (Tᵢ₊₁,ⱼ + Tᵢ₋₁,ⱼ + Tᵢ,ⱼ₊₁ + Tᵢ,ⱼ₋₁)/4 {{neden: İç düğüm sıcaklığını dört komşusunun aritmetik ortalaması olarak yaz}}
 
 Bu denklemler Gauss-Seidel ile çözüldüğünde yönteme mühendislikte **Liebmann yöntemi** denir. Matris doğal olarak köşegen
 baskındır (köşegen 4, komşular −1), dolayısıyla yakınsama garantilidir.
@@ -193,7 +193,7 @@ baskındır (köşegen 4, komşular −1), dolayısıyla yakınsama garantilidir
 Örnek: üst kenar 100, sol kenar 75, sağ kenar 50, alt kenar 0 derecede tutulan plakada 2×2 iç düğüm olsun: sol üst a,
 sağ üst b, sol alt c, sağ alt d. Denklemler:
 
-a = (100 + 75 + b + c)/4; b = (100 + 50 + a + d)/4; c = (0 + 75 + a + d)/4; d = (0 + 50 + b + c)/4
+a = (100 + 75 + b + c)/4; b = (100 + 50 + a + d)/4; c = (0 + 75 + a + d)/4; d = (0 + 50 + b + c)/4 {{neden: Dört komşu sıcaklık ortalamasını a düğümü için yaz ¦ Dört komşu sıcaklık ortalamasını b düğümü için yaz ¦ Dört komşu sıcaklık ortalamasını c düğümü için yaz ¦ Dört komşu sıcaklık ortalamasını d düğümü için yaz}}
 
 Sıfır başlangıçla Gauss-Seidel:
 
@@ -229,7 +229,7 @@ Gauss-Seidel uygulamasıdır. Yakınsama, doğrusal durumda olduğu gibi denklem
 - **Gauss-Seidel**: yeni değer hesaplanınca hemen kullanılır; tek dizi; genellikle yaklaşık iki kat hızlı.
 - **Kesin köşegen baskınlık** (|aᵢᵢ| > Σ|aᵢⱼ|) yakınsama için yeterli koşuldur; gerekirse denklemler yeniden sıralanır.
   Gerekli ve yeterli koşul ρ(T) < 1.
-- **SOR**: x = ωx_GS + (1 − ω)x_eski; 0 < ω < 2; ω > 1 hızlandırır, ω < 1 dengeler.
+- **SOR**: x = ωx_GS + (1 − ω)x_eski; 0 < ω < 2; ω > 1 hızlandırır, ω < 1 dengeler. {{neden: -}}
 - Durdurma: bileşenlerin en büyük εₐ'sı, norm ya da artık ölçütü ve iterasyon sınırı.
 - Büyük ve seyrek sistemlerde iteratif yöntemler, küçük ve yoğun sistemlerde doğrudan yöntemler tercih edilir.
 

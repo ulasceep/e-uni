@@ -120,7 +120,7 @@ dönüşüm: **mg/m³ = ppm × M / 24,45** (M: molekül kütlesi, g/mol).
 
 ### 6.2. Zaman ağırlıklı ortalama hesabı
 
-**TWA = (C₁T₁ + C₂T₂ + … + CₙTₙ) / 8**
+**TWA = (C₁T₁ + C₂T₂ + … + CₙTₙ) / 8** {{neden: Derişim ile süre çarpımlarının toplamını standart iş gününe böl}}
 
 **Örnek 1.** Bir çalışan günde 2 saat 100 ppm, 4 saat 50 ppm ve 2 saat 0 ppm konsantrasyonda bir solvent buharına maruz kalmaktadır:
 TWA = (2 × 100 + 4 × 50 + 2 × 0) / 8 = 400 / 8 = **50 ppm.** Sınır değeri (varsayımsal olarak) 50 ppm olan bir madde için maruziyet sınırda

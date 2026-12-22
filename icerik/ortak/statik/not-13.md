@@ -230,7 +230,7 @@ Bu değerlerin atalet yarıçapları da yorumlanabilir: Çubuğun ucundan geçen
 ## Özet
 
 - Alan atalet momenti I_x = ∫ y² dA, I_y = ∫ x² dA; birimi uzunluk⁴'tür ve her zaman pozitiftir.
-- Polar moment J_O = I_x + I_y; atalet yarıçapı k = √(I/A).
+- Polar moment J_O = I_x + I_y; atalet yarıçapı k = √(I/A). {{neden: -}}
 - Dikdörtgen için sentroid ekseninde bh³/12, tabanda bh³/3; daire için πr⁴/4.
 - Paralel eksen teoremi I = I_c + A d²; en küçük değer sentroid eksenindedir.
 - Bileşik kesitlerde önce sentroid bulunur, sonra her parça Steiner ile taşınır ve toplanır; delikler çıkarılır.

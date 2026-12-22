@@ -31,7 +31,7 @@ Her x için ayrı bir sayı serisidir; seri x = a'da her zaman yakınsar (toplam
 | Σ n! xⁿ | 0 | yalnızca {0} |
 
 **Örnek**: Σ (x − 2)ⁿ/(n 3ⁿ). Oran: |x − 2|/3 · n/(n + 1) → |x − 2|/3 < 1 ⇒ −1 < x < 5, R = 3.
-x = 5: Σ 1/n ıraksak. x = −1: Σ (−1)ⁿ/n koşullu yakınsak ⇒ **[−1, 5)**.
+x = 5: Σ 1/n ıraksak. x = −1: Σ (−1)ⁿ/n koşullu yakınsak ⇒ **[−1, 5)**. {{neden:  ¦ Oran testini uygula ve limitin birden küçük olma koşulunu yaz ¦ Mutlak değer eşitsizliğini çözerek açık yakınsaklık aralığını ve yarıçapı bul ¦ Sağ uç noktayı seride yerine koyup harmonik seriyi incele ¦ Sol uç noktayı yerine koyup alterne harmonik seriyi incele ¦ Yakınsak olan uç noktayı dahil ederek yakınsaklık aralığını yaz}}
 
 **Örnek**: Σ x²ⁿ/9ⁿ = Σ (x²/9)ⁿ: x²/9 < 1 ⇒ |x| < 3; x = ±3'te Σ 1 ıraksak ⇒ (−3, 3). {{neden: Ortak üs altında toplayıp geometrik seri yakınsaklık koşulunu yaz ¦ Paydadan kurtulup iki tarafın karekökünü al ¦ Uç noktaları seriye koy, genel terim sıfıra gitmez ¦ Her iki uç nokta ıraksak olduğundan açık aralığı yaz}}
 

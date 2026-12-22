@@ -26,15 +26,15 @@ Sınıflandırma: **%0,008 C'ye kadar demir**, **%0,008–2,14 C çelik**, **%2,
 
 **Perlit**: ötektoid dönüşümde oluşan, ferrit ve sementitin ardışık ince **lamelleri**. Karbonun kısa mesafelerde
 difüzyonuyla oluşur. Perlit içinde: W_α = (6,70 − 0,76)/(6,70 − 0,022) ≈ **0,89**, W_Fe₃C ≈ **0,11** (lamel kalınlık
-oranı yaklaşık 8:1).
+oranı yaklaşık 8:1). {{neden: Ötektoid bileşiminde ferrit ve sementit sınırlarıyla kaldıraç kuralını uygula}}
 
 - **Ötektoid çelik (%0,76 C)**: tamamen perlit.
 - **Ötektoid altı (< %0,76 C)**: 727 °C üstünde α + γ bölgesinde **ötektoid öncesi (proötektoid) ferrit**, eski östenit tane
   sınırlarında oluşur; kalan γ, 727 °C'de perlite dönüşür. Yapı: ferrit + perlit.
-  - Örnek %0,40 C: W_α' = (0,76 − 0,40)/(0,76 − 0,022) ≈ **0,49**, W_perlit ≈ **0,51**.
-  - Toplam ferrit (727 °C hemen altı): (6,70 − 0,40)/(6,70 − 0,022) ≈ **0,94**; toplam Fe₃C ≈ 0,06.
+  - Örnek %0,40 C: W_α' = (0,76 − 0,40)/(0,76 − 0,022) ≈ **0,49**, W_perlit ≈ **0,51**. {{neden: Ötektoid sıcaklığının hemen üstünde kaldıraç kuralını uygula}}
+  - Toplam ferrit (727 °C hemen altı): (6,70 − 0,40)/(6,70 − 0,022) ≈ **0,94**; toplam Fe₃C ≈ 0,06. {{neden: Ferrit ve sementit sınır bileşimleriyle kaldıraç kuralını uygula ¦ Toplam ferrit kesrini birden çıkar}}
 - **Ötektoid üstü (> %0,76 C)**: γ + Fe₃C bölgesinde **proötektoid sementit** tane sınırlarında oluşur; yapı sementit + perlit.
-  - Örnek %1,2 C: W_Fe₃C' = (1,2 − 0,76)/(6,70 − 0,76) ≈ **0,074**, W_perlit ≈ **0,93**.
+  - Örnek %1,2 C: W_Fe₃C' = (1,2 − 0,76)/(6,70 − 0,76) ≈ **0,074**, W_perlit ≈ **0,93**. {{neden: Ötektoid ve sementit bileşimleri arasında kaldıraç kuralını uygula}}
 
 Kaldıraç kuralını uygularken: proötektoid faz oranı için bağ çizgisi **ötektoid sıcaklığın hemen üstünde** (α–γ ya da
 γ–Fe₃C), toplam faz oranı için **hemen altında** (α–Fe₃C) alınır.
@@ -46,7 +46,7 @@ Katı hal dönüşümleri anında olmaz: **çekirdeklenme** ve **büyüme** gere
 - **Avrami denklemi**: dönüşmüş oran **y = 1 − exp(−k·tⁿ)**. Eğri S biçimlidir: başta yavaş (çekirdeklenme), ortada hızlı,
   sonda yavaş.
 - Dönüşüm hızı genellikle **r = 1/t₀,₅** (yarısının dönüştüğü süre) ile tanımlanır.
-  Örnek: n = 2,5, t₀,₅ = 100 s ⇒ k = ln2/100^2,5 ≈ 6,9×10⁻⁶; %90 dönüşüm için t = (ln10/k)^(1/n) ≈ **162 s**.
+  Örnek: n = 2,5, t₀,₅ = 100 s ⇒ k = ln2/100^2,5 ≈ 6,9×10⁻⁶; %90 dönüşüm için t = (ln10/k)^(1/n) ≈ **162 s**. {{neden:  ¦ Avrami denkleminde yarılanma süresini yazıp k sabitini çek ¦ Avrami denkleminde dönüşüm oranını yazıp t değerini çek}}
 - Sıcaklığın etkisi: dönüşüm sıcaklığının hemen altında **itici güç** (aşırı soğuma) azdır, çekirdeklenme yavaş; çok düşük
   sıcaklıkta da **difüzyon** yavaştır. Bu yüzden hız ara bir sıcaklıkta en yüksektir ⇒ TTT diyagramındaki "**burun**".
 

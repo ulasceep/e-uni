@@ -58,7 +58,7 @@ V vektör uzayının, aynı işlemlerle kendisi de vektör uzayı olan alt küme
 - ℝ³'te **orijinden geçen** doğrular ve düzlemler alt uzaydır: {(x, y, z): 2x − y + 3z = 0} ✓.
 - **Ax = 0'ın çözüm kümesi** (sıfır uzayı) ℝⁿ'nin alt uzayıdır. Ax = b (b ≠ 0) çözüm kümesi **değildir**.
 - Simetrik n × n matrisler Mₙₓₙ'nin alt uzayıdır; tersinir matrisler **değildir** (0 tersinir değil; I + (−I) = 0).
-- {p ∈ P₂ : p(1) = 0} alt uzaydır; {p ∈ P₂ : p(1) = 1} değildir.
+- {p ∈ P₂ : p(1) = 0} alt uzaydır; {p ∈ P₂ : p(1) = 1} değildir. {{neden: Sıfır polinomunu içerir ve toplama ile skaler çarpmaya kapalıdır ¦ Sıfır polinomunu içermediğinden alt uzay koşulunu sağlamaz}}
 - {(x, y): xy = 0} (iki eksenin birleşimi) alt uzay değildir: (1, 0) + (0, 1) = (1, 1) dışarıda.
 - {(x, y): y = x²} değildir: (1, 1) ∈, ama 2·(1, 1) = (2, 2) ∉.
 

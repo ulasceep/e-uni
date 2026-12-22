@@ -8,21 +8,21 @@ teleskopik toplamları ve sonsuz kümelerin "büyüklüğünü" (sayılabilirlik
 
 **Dizi**, tam sayıların bir alt kümesinden (genelde ℕ) bir kümeye fonksiyondur: a₀, a₁, a₂, … (aₙ: n. terim).
 
-- **Aritmetik dizi**: aₙ = a + n·d (ardışık fark sabit d). 3, 7, 11, 15, … (a = 3, d = 4).
-- **Geometrik dizi**: aₙ = a·rⁿ (ardışık oran sabit r). 3, 6, 12, 24, … (a = 3, r = 2).
+- **Aritmetik dizi**: aₙ = a + n·d (ardışık fark sabit d). 3, 7, 11, 15, … (a = 3, d = 4). {{neden: -}}
+- **Geometrik dizi**: aₙ = a·rⁿ (ardışık oran sabit r). 3, 6, 12, 24, … (a = 3, r = 2). {{neden: -}}
 - Diğer: aₙ = n², aₙ = n!, Fibonacci (fₙ = fₙ₋₁ + fₙ₋₂ — 10. hafta).
 
-**Örüntü bulma**: 1, 3, 7, 15, 31, … → aₙ = 2ⁿ − 1 (n ≥ 1). 2, 5, 10, 17, 26 → aₙ = n² + 1.
+**Örüntü bulma**: 1, 3, 7, 15, 31, … → aₙ = 2ⁿ − 1 (n ≥ 1). 2, 5, 10, 17, 26 → aₙ = n² + 1. {{neden: Terimleri ikinin kuvvetlerinden bir eksik olarak yaz ¦ Terimleri tam karelerden bir fazla olarak yaz}}
 
 ## 2. Σ (toplam) gösterimi
 
 Σₖ₌ₘⁿ aₖ = aₘ + aₘ₊₁ + … + aₙ. k: indis (adı önemsiz), m: alt sınır, n: üst sınır. Terim sayısı: n − m + 1.
 
 Kurallar:
-- Σ (aₖ + bₖ) = Σ aₖ + Σ bₖ; Σ c·aₖ = c·Σ aₖ.
-- Σₖ₌₁ⁿ c = n·c.
+- Σ (aₖ + bₖ) = Σ aₖ + Σ bₖ; Σ c·aₖ = c·Σ aₖ. {{neden: Toplam sembolü toplama işlemi üzerine dağılır ¦ Sabit çarpan toplam sembolünün dışına alınır}}
+- Σₖ₌₁ⁿ c = n·c. {{neden: Sabit terimi terim sayısı kadar topla}}
 - İndis kaydırma: Σₖ₌₁ⁿ aₖ = Σⱼ₌₀ⁿ⁻¹ aⱼ₊₁ (j = k − 1).
-- **İç içe toplam**: Σᵢ₌₁³ Σⱼ₌₁⁴ i·j = (Σ i)(Σ j) = 6 · 10 = 60.
+- **İç içe toplam**: Σᵢ₌₁³ Σⱼ₌₁⁴ i·j = (Σ i)(Σ j) = 6 · 10 = 60. {{neden: Bağımsız indisli çarpımı iki ayrı toplamın çarpımı olarak ayır}}
 
 > ⚠️ Σ (aₖ · bₖ) ≠ (Σ aₖ)(Σ bₖ). Çarpımın toplamı toplamların çarpımı değildir.
 
@@ -39,9 +39,9 @@ Kurallar:
 
 **Aritmetik toplam**: (terim sayısı) × (ilk + son)/2. 3 + 7 + … + 199: terim sayısı (199 − 3)/4 + 1 = 50, toplam 50 · 202/2 = 5050.
 
-**Gauss hilesi**: S = 1 + 2 + … + n; S = n + … + 1; toplayınca 2S = n(n + 1).
+**Gauss hilesi**: S = 1 + 2 + … + n; S = n + … + 1; toplayınca 2S = n(n + 1). {{neden:  ¦ Aynı toplamı tersten yaz ¦ Alt alta toplayınca aynı toplamı veren n çift oluşur}}
 
-**Geometrik toplam türetme**: S = 1 + r + … + rⁿ; rS = r + … + rⁿ⁺¹; rS − S = rⁿ⁺¹ − 1.
+**Geometrik toplam türetme**: S = 1 + r + … + rⁿ; rS = r + … + rⁿ⁺¹; rS − S = rⁿ⁺¹ − 1. {{neden:  ¦ İki tarafı ortak oran r ile çarp ¦ İki eşitliği çıkarınca ara terimler birbirini götürür}}
 
 **Algoritma bağlantısı**:
 ```c
@@ -55,9 +55,9 @@ for (i = 1; i <= n; i++)
 Σₖ₌₁ⁿ (aₖ − aₖ₋₁) = aₙ − a₀ (ara terimler birbirini götürür).
 
 **Örnek**: Σₖ₌₁ⁿ 1/(k(k + 1)). Kısmi kesirler: 1/(k(k + 1)) = 1/k − 1/(k + 1).
-Toplam = (1 − 1/2) + (1/2 − 1/3) + … + (1/n − 1/(n + 1)) = 1 − 1/(n + 1) = n/(n + 1). n = 100 → 100/101.
+Toplam = (1 − 1/2) + (1/2 − 1/3) + … + (1/n − 1/(n + 1)) = 1 − 1/(n + 1) = n/(n + 1). n = 100 → 100/101. {{neden:  ¦  ¦ Ardışık ara terimler birbirini götürür, ilk ve son terim kalır ¦ Bulunan genel formülde n yerine değeri yaz}}
 
-**Örnek**: Σₖ₌₁ⁿ 1/((2k − 1)(2k + 1)) = (1/2) Σ (1/(2k − 1) − 1/(2k + 1)) = (1/2)(1 − 1/(2n + 1)) = n/(2n + 1). n = 50 → 50/101.
+**Örnek**: Σₖ₌₁ⁿ 1/((2k − 1)(2k + 1)) = (1/2) Σ (1/(2k − 1) − 1/(2k + 1)) = (1/2)(1 − 1/(2n + 1)) = n/(2n + 1). n = 50 → 50/101. {{neden: Kısmi kesirlere ayırıp teleskopik sadeleştirme uygula ¦ Genel formülde n yerine değeri koy}}
 
 ## 5. Sayılabilir ve sayılamaz kümeler
 

@@ -116,7 +116,7 @@ void hanoi(int n, char kay, char hedef, char yard) {
 // hanoi(2, 'A', 'C', 'B') → A->B A->C B->C
 ```
 
-Hamle sayısı: H(n) = 2H(n − 1) + 1 ⇒ **H(n) = 2ⁿ − 1** (4 disk: 15 hamle).
+Hamle sayısı: H(n) = 2H(n − 1) + 1 ⇒ **H(n) = 2ⁿ − 1** (4 disk: 15 hamle). {{neden: Üstteki diskleri yardımcı çubuğa, tabanı hedefe, üsttekileri tekrar hedefe taşı ¦ Özyinelemeli bağıntı açılarak kapalı biçime indirgenir}}
 
 ## 7. Özyineleme mi yineleme mi?
 

@@ -138,7 +138,7 @@ Yetişkin erkekte toplam vücut suyu vücut ağırlığının yaklaşık **%60**
 - **Hücre içi sıvı (HİS)**: toplam vücut suyunun yaklaşık **2/3**'ü. Başlıca katyon **K⁺**, başlıca anyonlar fosfat ve proteinler.
 - **Hücre dışı sıvı (HDS)**: yaklaşık **1/3**. Başlıca katyon **Na⁺**, başlıca anyonlar **Cl⁻** ve **HCO₃⁻**. HDS'nin yaklaşık 3/4'ü interstisyel sıvı, 1/4'ü plazmadır.
 
-**Çözümlü örnek**: 70 kg yetişkin erkek. Toplam vücut suyu = 70 × 0,60 = **42 L**. HİS = 42 × 2/3 = **28 L**; HDS = **14 L**; bunun interstisyel kısmı 14 × 3/4 = **10,5 L**, plazma 14 × 1/4 = **3,5 L**.
+**Çözümlü örnek**: 70 kg yetişkin erkek. Toplam vücut suyu = 70 × 0,60 = **42 L**. HİS = 42 × 2/3 = **28 L**; HDS = **14 L**; bunun interstisyel kısmı 14 × 3/4 = **10,5 L**, plazma 14 × 1/4 = **3,5 L**. {{neden: Yetişkin erkekte vücut ağırlığını toplam su oranıyla çarp ¦ Toplam vücut suyunu hücre içi sıvı oranıyla çarp ¦ Toplam vücut suyundan hücre içi sıvıyı çıkar ¦ Hücre dışı sıvıyı interstisyel ve plazma oranlarıyla çarp}}
 
 > 💡 Sodyum-potasyum pompası (Na⁺/K⁺-ATPaz) her döngüde 3 Na⁺'u hücre dışına, 2 K⁺'u hücre içine taşır ve ATP harcar. Hücre içi-dışı iyon farkının sürmesi bu pompaya bağlıdır.
 
@@ -148,7 +148,7 @@ Su çok az da olsa iyonlaşır:
 
 H₂O ⇌ H⁺ + OH⁻ (gerçekte H⁺, su molekülüne bağlanarak hidronyum iyonu H₃O⁺ oluşturur)
 
-- **Suyun iyonlaşma sabiti (Kw)**: 25 °C'de **Kw = [H⁺][OH⁻] = 1,0 × 10⁻¹⁴ M²**.
+- **Suyun iyonlaşma sabiti (Kw)**: 25 °C'de **Kw = [H⁺][OH⁻] = 1,0 × 10⁻¹⁴ M²**. {{neden: -}}
 - Saf suda [H⁺] = [OH⁻] = **10⁻⁷ M**; çözelti nötrdür.
 - **pH = −log[H⁺]**. pH ölçeği logaritmiktir: **1 birimlik pH farkı, H⁺ derişiminde 10 kat farka** karşılık gelir.
 - pH + pOH = 14 (25 °C'de).
@@ -159,7 +159,7 @@ H₂O ⇌ H⁺ + OH⁻ (gerçekte H⁺, su molekülüne bağlanarak hidronyum iy
 | 7 | Nötr | Saf su (25 °C) |
 | > 7 | Bazik (alkali) | Kan (7,35-7,45), pankreas salgısı (bikarbonattan zengin, yaklaşık 8) |
 
-**Çözümlü örnek**: [H⁺] = 1 × 10⁻³ M olan bir çözeltinin pH'ı = −log(10⁻³) = **3**; pOH = 14 − 3 = **11**.
+**Çözümlü örnek**: [H⁺] = 1 × 10⁻³ M olan bir çözeltinin pH'ı = −log(10⁻³) = **3**; pOH = 14 − 3 = **11**. {{neden: Hidrojen iyonu derişiminin eksi logaritmasını alarak pH tanımını uygula ¦ pH ile pOH toplamı sabitinden pH değerini çıkar}}
 
 **Çözümlü örnek**: Kan pH'ı 7,4 iken [H⁺] = 10⁻⁷'⁴ M ≈ **40 nmol/L**. pH 7,1'e düştüğünde [H⁺] ≈ **79 nmol/L**, yani yaklaşık **2 katına** çıkar. Küçük görünen pH değişikliği aslında büyük bir H⁺ değişikliğidir.
 
@@ -177,7 +177,7 @@ H₂O ⇌ H⁺ + OH⁻ (gerçekte H⁺, su molekülüne bağlanarak hidronyum iy
 
 Sonuçlar:
 - [A⁻] = [HA] olduğunda log 1 = 0 ve **pH = pKa**. Yani pKa, asidin yarısının iyonlaştığı pH'tır.
-- [A⁻]/[HA] = 10 ise pH = pKa + 1; [A⁻]/[HA] = 0,1 ise pH = pKa − 1.
+- [A⁻]/[HA] = 10 ise pH = pKa + 1; [A⁻]/[HA] = 0,1 ise pH = pKa − 1. {{neden: Henderson-Hasselbalch eşitliğinde baz-asit oranının logaritmasını pKa değerine ekle ¦ Oran birden küçük olduğundan logaritma negatif çıkar ve pKa değerinden düşülür}}
 
 **Çözümlü örnek**: Asetik asidin pKa'sı 4,76'dır. Asetat/asetik asit oranı 10 olan çözeltinin pH'ı = 4,76 + log 10 = **5,76**. Oran 0,1 olsaydı pH = **3,76** olurdu.
 
@@ -210,11 +210,11 @@ CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻
 
 Burada 6,1 bu sistemin görünür pKa'sı, HCO₃⁻ mmol/L, PaCO₂ mmHg, 0,03 ise CO₂'nin plazmadaki çözünürlük katsayısıdır (mmol/L/mmHg).
 
-**Çözümlü örnek (normal)**: HCO₃⁻ = 24 mmol/L, PaCO₂ = 40 mmHg. 0,03 × 40 = 1,2; 24/1,2 = **20**; log 20 ≈ 1,30; pH = 6,1 + 1,30 = **7,40**.
+**Çözümlü örnek (normal)**: HCO₃⁻ = 24 mmol/L, PaCO₂ = 40 mmHg. 0,03 × 40 = 1,2; 24/1,2 = **20**; log 20 ≈ 1,30; pH = 6,1 + 1,30 = **7,40**. {{neden:  ¦ PaCO₂ değerini çözünürlük katsayısıyla çarparak çözünmüş CO₂ derişimine çevir ¦ Bikarbonat derişimini çözünmüş CO₂ derişimine böl ¦ Henderson-Hasselbalch eşitliği için bikarbonat-CO₂ oranının onluk logaritmasını al ¦ Bikarbonat tamponunun pKa değerine elde edilen logaritmayı ekle}}
 
 > 💡 Bikarbonat/çözünmüş CO₂ oranı **20/1** korunduğu sürece pH 7,4 civarında kalır. pH'ı belirleyen tek tek değerler değil, bu **orandır**.
 
-**Çözümlü örnek (metabolik asidoz)**: HCO₃⁻ = 12 mmol/L, PaCO₂ = 40 mmHg. 12/1,2 = 10; log 10 = 1; pH = **7,1**.
+**Çözümlü örnek (metabolik asidoz)**: HCO₃⁻ = 12 mmol/L, PaCO₂ = 40 mmHg. 12/1,2 = 10; log 10 = 1; pH = **7,1**. {{neden:  ¦ Bikarbonat derişimini çözünmüş CO₂ derişimine böl ¦ Henderson-Hasselbalch eşitliği için oranın onluk logaritmasını al ¦ Bikarbonat tamponunun pKa değerine logaritma sonucunu ekle}}
 
 ### Asit-baz bozuklukları (temel çerçeve)
 
@@ -231,7 +231,7 @@ Normal arter kanı (yaklaşık değerler): **pH 7,35-7,45**, **PaCO₂ 35-45 mmH
 
 > ⚠️ Kusmada mideden HCl kaybedildiği için **metabolik alkaloz**, ishalde bağırsaktan HCO₃⁻ kaybedildiği için **metabolik asidoz** gelişir. İkisini karıştırmak sık yapılan bir hatadır.
 
-**Çözümlü örnek (solunumsal asidoz)**: HCO₃⁻ 24 mmol/L, PaCO₂ 60 mmHg. 0,03 × 60 = 1,8; 24/1,8 ≈ 13,3; log 13,3 ≈ 1,12; pH ≈ **7,22**. CO₂ birikimi pH'ı düşürmüştür.
+**Çözümlü örnek (solunumsal asidoz)**: HCO₃⁻ 24 mmol/L, PaCO₂ 60 mmHg. 0,03 × 60 = 1,8; 24/1,8 ≈ 13,3; log 13,3 ≈ 1,12; pH ≈ **7,22**. CO₂ birikimi pH'ı düşürmüştür. {{neden: PaCO₂ değerini çözünürlük katsayısıyla çarparak çözünmüş CO₂ derişimine çevir ¦ Bikarbonat derişimini çözünmüş CO₂ derişimine böl ¦ Henderson-Hasselbalch eşitliği için bikarbonat-CO₂ oranının onluk logaritmasını al ¦ Bikarbonat tamponunun pKa değerine elde edilen logaritmayı ekle}}
 
 ## 8. Klinik bağlantı ve hemşirelik açısından önemi
 

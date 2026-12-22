@@ -42,22 +42,22 @@ Her kuralın iki biçimi vardır: biri diğerinin **duali**dir (+ ↔ ·, 0 ↔ 
 
 Örnek (sadeleştirme kuralının ispatı): x + x'y = (x + x')(x + y) (dağılma) = 1 · (x + y) = x + y.
 
-Örnek (uzlaşma): xy + x'z + yz = xy + x'z + yz(x + x') = xy + x'z + xyz + x'yz = xy(1 + z) + x'z(1 + y) = xy + x'z.
+Örnek (uzlaşma): xy + x'z + yz = xy + x'z + yz(x + x') = xy + x'z + xyz + x'yz = xy(1 + z) + x'z(1 + y) = xy + x'z. {{neden: yz terimini tümleyen toplamıyla çarpıp dağılma ve baskınlıkla sadeleştir}}
 
 ## 3. De Morgan ve tümleyen fonksiyon
 
-Genel De Morgan: (x₁ + x₂ + … + xₙ)' = x₁'x₂'…xₙ'; (x₁x₂…xₙ)' = x₁' + x₂' + … + xₙ'.
+Genel De Morgan: (x₁ + x₂ + … + xₙ)' = x₁'x₂'…xₙ'; (x₁x₂…xₙ)' = x₁' + x₂' + … + xₙ'. {{neden: Toplamın tümleyeninde her terimi tümleyip toplama yerine çarpma yaz ¦ Çarpımın tümleyeninde her terimi tümleyip çarpma yerine toplama yaz}}
 
 **Tümleyen almanın kısa yolu**: dualini al ve her değişkeni tersle (+ ↔ ·, x ↔ x').
 
 Örnek: F = x'yz' + x'y'z ⇒ F' = (x + y' + z)(x + y + z').
-Sadeleştirince: F' = x + (y' + z)(y + z') = x + y'z' + yz.
+Sadeleştirince: F' = x + (y' + z)(y + z') = x + y'z' + yz. {{neden:  ¦ De Morgan kuralıyla çarpımları toplama, toplamları çarpıma çevirip tümle ¦ İkinci dağılma kuralıyla x parantezine alıp kalan çarpımı aç}}
 
 > ⚠️ Tümleyen alırken parantezleri korumak gerekir: (x'yz')' = x + y' + z — bir çarpım terimi bir toplam olur.
 
 ## 4. Dualite ilkesi
 
-Bir Boole özdeşliği doğruysa **duali de doğrudur**. Örnek: x + xy = x doğru ⇒ x(x + y) = x doğru.
+Bir Boole özdeşliği doğruysa **duali de doğrudur**. Örnek: x + xy = x doğru ⇒ x(x + y) = x doğru. {{neden:  ¦ Toplama ile çarpma işlemlerini yer değiştirerek dual özdeşliği yaz}}
 
 > ⚠️ Dual, tümleyen değildir: x + y'nin duali xy, tümleyeni x'y'.
 
@@ -68,29 +68,29 @@ uzlaşma kurallarını ara.
 
 **Örnek 1**: F = AB + A(B + C) + B(B + C)
 = AB + AB + AC + BB + BC = AB + AC + B + BC (x + x = x, BB = B)
-= B(A + 1 + C) + AC = **B + AC**.
+= B(A + 1 + C) + AC = **B + AC**. {{neden:  ¦ Parantezleri dağıtıp eşgüçlü kurallarla tekrar eden terimleri sadeleştir ¦ B parantezine alıp baskınlık kuralıyla parantezi bire indirge}}
 
-**Örnek 2**: F = xyz + x'y + xyz' = xy(z + z') + x'y = xy + x'y = **y**.
+**Örnek 2**: F = xyz + x'y + xyz' = xy(z + z') + x'y = xy + x'y = **y**. {{neden: Ortak paranteze alıp tümleyen toplamı kuralını ardışık uygula}}
 
-**Örnek 3**: F = x'y'z + x'yz + xy' = x'z(y' + y) + xy' = **x'z + xy'**.
+**Örnek 3**: F = x'y'z + x'yz + xy' = x'z(y' + y) + xy' = **x'z + xy'**. {{neden: İlk iki terimi ortak paranteze alıp tümleyen toplamını sadeleştir}}
 
-**Örnek 4**: F = A + A'B + A'B'C = (A + B) + A'B'C (sadeleştirme) = A + B + B'C (A + A'X = A + X) = **A + B + C**.
+**Örnek 4**: F = A + A'B + A'B'C = (A + B) + A'B'C (sadeleştirme) = A + B + B'C (A + A'X = A + X) = **A + B + C**. {{neden: Sadeleştirme kuralını A ve B terimleri üzerinde ardışık uygula}}
 
-**Örnek 5**: F = (A + B)(A + C) = A + BC (ikinci dağılma).
+**Örnek 5**: F = (A + B)(A + C) = A + BC (ikinci dağılma). {{neden: -}}
 
-**Örnek 6**: F = ((AB)' + C)' = (AB)'' · C' = **ABC'** (De Morgan).
+**Örnek 6**: F = ((AB)' + C)' = (AB)'' · C' = **ABC'** (De Morgan). {{neden: De Morgan ve çift tümleme kurallarıyla dış tümleyeni kaldır}}
 
-**Örnek 7**: F = (x + y)(x' + z)(y + z) = **(x + y)(x' + z)** (uzlaşma duali).
+**Örnek 7**: F = (x + y)(x' + z)(y + z) = **(x + y)(x' + z)** (uzlaşma duali). {{neden: Uzlaşma teoreminin dualiyle gereksiz toplam terimini at}}
 
 **Örnek 8**: F = xy + x'z + yz' = xy + yz' + x'z. Uzlaşmadan (x'z ve yz' terimleriyle x'y eklenebilir) xy + x'y = y ⇒ y + x'z + yz' =
-y + x'z ⇒ **y + x'z**.
+y + x'z ⇒ **y + x'z**. {{neden: Terimlerin sırasını uzlaşma uygulanacak biçimde yeniden düzenle ¦ Uzlaşma terimini ekleyip y ortak paranteziyle sadeleştir ¦ Yutma kuralıyla y içeren gereksiz çarpım terimini at ¦ }}
 
 **Literal sayısı**: Örnek 1'de 7 literal (AB, A, B, C, B, B, C) → 3 literal (B, A, C).
 
 ## 6. Doğruluk tablosuyla doğrulama
 
 Her sadeleştirme sonucu birkaç girişle kontrol edilmelidir. Örnek 1 için A = 1, B = 0, C = 1: AB + A(B + C) + B(B + C) = 0 + 1 + 0 = 1;
-B + AC = 0 + 1 = 1 ✓.
+B + AC = 0 + 1 = 1 ✓. {{neden: Seçilen giriş değerlerini başlangıç ifadesinde yerine koy ¦ Aynı girişleri sade ifadede deneyip sonuçların eşitliğini doğrula}}
 
 ## Sınavda nasıl çıkar?
 

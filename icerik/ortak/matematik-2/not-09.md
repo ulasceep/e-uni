@@ -7,7 +7,7 @@ değişken yönündeki değişim hızı **kısmi türevle** ölçülür. Bu haft
 ## 1. Kısmi türev
 
 f_x(a, b) = lim (h→0) [f(a + h, b) − f(a, b)]/h: y sabit tutularak x'e göre türev. Benzer şekilde f_y.
-Gösterimler: f_x = ∂f/∂x = ∂z/∂x = D₁f.
+Gösterimler: f_x = ∂f/∂x = ∂z/∂x = D₁f. {{neden: -}}
 
 **Hesap**: diğer değişkenler sabit sayı gibi düşünülür.
 f = x³y² − 4xy + y³ ⇒ f_x = 3x²y² − 4y, f_y = 2x³y − 4x + 3y².
@@ -29,17 +29,17 @@ f_xx, f_yy, f_xy = (f_x)_y, f_yx. Yukarıdaki f için: f_xx = 6xy², f_yy = 2x³
 ## 3. Tam diferansiyel ve doğrusal yaklaşım
 
 **Teğet düzlem** (z = f(x, y), (a, b)'de): z − f(a, b) = f_x(a, b)(x − a) + f_y(a, b)(y − b).
-z = x² + y², (1, 2): z − 5 = 2(x − 1) + 4(y − 2).
+z = x² + y², (1, 2): z − 5 = 2(x − 1) + 4(y − 2). {{neden:  ¦ Kısmi türevleri ve fonksiyon değerini noktada bulup teğet düzlem formülüne yaz}}
 
 **Doğrusal yaklaşım**: f(x, y) ≈ L(x, y) = f(a, b) + f_x(a, b)(x − a) + f_y(a, b)(y − b).
-√(x² + y²) için (3, 4): f = 5, f_x = 3/5, f_y = 4/5 ⇒ √(3,02² + 3,97²) ≈ 5 + 0,6 · 0,02 + 0,8 · (−0,03) = **4,988** (gerçek 4,98812).
+√(x² + y²) için (3, 4): f = 5, f_x = 3/5, f_y = 4/5 ⇒ √(3,02² + 3,97²) ≈ 5 + 0,6 · 0,02 + 0,8 · (−0,03) = **4,988** (gerçek 4,98812). {{neden:  ¦ Seçilen referans noktasında fonksiyon değerini ve kısmi türevleri al ¦ Değerleri ve koordinat farklarını doğrusal yaklaşım formülünde yerine koy}}
 
 **Tam diferansiyel**: dz = f_x dx + f_y dy. Δz ≈ dz.
 Silindir V = πr²h, r = 10, h = 25, dr = dh = 0,1 cm: dV = 2πrh dr + πr² dh = 50π + 10π = **60π ≈ 188,5 cm³** (gerçek ΔV ≈ 189,9).
-**Bağıl hata**: dV/V = 2 dr/r + dh/h.
+**Bağıl hata**: dV/V = 2 dr/r + dh/h. {{neden:  ¦  ¦ Hacmin kısmi türevlerini tam diferansiyel formülünde yerine koy ¦ Tam diferansiyel ifadesini silindir hacmine bölerek sadeleştir}}
 
 **Türevlenebilirlik**: f_x, f_y'nin var olması yetmez. f_x ve f_y (a, b) civarında sürekli ise f orada türevlenebilirdir (ve süreklidir).
-Örnek: xy/(x² + y²), f(0, 0) = 0 için f_x(0, 0) = f_y(0, 0) = 0 ama fonksiyon orijinde süreksizdir!
+Örnek: xy/(x² + y²), f(0, 0) = 0 için f_x(0, 0) = f_y(0, 0) = 0 ama fonksiyon orijinde süreksizdir! {{neden: -}}
 
 ## 4. Zincir kuralı
 
@@ -47,7 +47,7 @@ Silindir V = πr²h, r = 10, h = 25, dr = dh = 0,1 cm: dV = 2πrh dr + πr² dh 
 z = x²y, x = cos t, y = sin t ⇒ dz/dt = 2xy(−sin t) + x² cos t = cos t(1 − 3 sin²t); t = π/4'te −√2/4. {{neden:  ¦ Çok değişkenli zincir kuralıyla t'ye göre türev yaz ¦  ¦ Kısmi ve parametrik türevleri zincir kuralında yerine koyup sadeleştir ¦ Bulunan türev ifadesinde verilen t değerini yerine yaz}}
 
 **Durum 2**: z = f(x, y), x = x(s, t), y = y(s, t) ⇒ ∂z/∂s = f_x ∂x/∂s + f_y ∂y/∂s, ∂z/∂t = f_x ∂x/∂t + f_y ∂y/∂t.
-z = eˣ sin y, x = st², y = s²t ⇒ ∂z/∂s = eˣ sin y · t² + eˣ cos y · 2st; (s, t) = (1, 2): 4e⁴(sin 2 + cos 2).
+z = eˣ sin y, x = st², y = s²t ⇒ ∂z/∂s = eˣ sin y · t² + eˣ cos y · 2st; (s, t) = (1, 2): 4e⁴(sin 2 + cos 2). {{neden:  ¦ Çok değişkenli zincir kuralını her ara değişken üzerinden toplayarak yaz ¦  ¦ Kısmi türevleri alıp s değişkenine göre zincir kuralında yerine koy ¦ Verilen s ve t değerlerinden x ile y değerlerini bulup türevde yerine koy}}
 
 **Ağaç diyagramı**: bağımlı değişkenden bağımsız değişkenlere giden her yol bir çarpım terimidir; terimler toplanır.
 

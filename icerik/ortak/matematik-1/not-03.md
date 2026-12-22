@@ -83,8 +83,8 @@ x → 0 iken −x² → 0 ve x² → 0 olduğundan limit **0**'dır.
 
 Kalkülüste en çok kullanılan iki limit (x radyan):
 
-- **lim (x → 0) sin x / x = 1**
-- **lim (x → 0) (1 − cos x) / x = 0**
+- **lim (x → 0) sin x / x = 1** {{neden: -}}
+- **lim (x → 0) (1 − cos x) / x = 0** {{neden: -}}
 
 Bunlardan türeyen kullanışlı sonuçlar:
 

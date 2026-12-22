@@ -196,11 +196,11 @@ Ateşli hastada girişimler ve gerekçeleri:
 
 **pH = 6,1 + log [HCO₃⁻ / (0,03 × PaCO₂)]**
 
-Normal değerlerle: HCO₃⁻ = 24 mEq/L, PaCO₂ = 40 mmHg → 0,03 × 40 = 1,2; 24/1,2 = 20; log 20 ≈ 1,3; pH ≈ 6,1 + 1,3 = **7,40**.
+Normal değerlerle: HCO₃⁻ = 24 mEq/L, PaCO₂ = 40 mmHg → 0,03 × 40 = 1,2; 24/1,2 = 20; log 20 ≈ 1,3; pH ≈ 6,1 + 1,3 = **7,40**. {{neden: PaCO₂ değerini çözünürlük katsayısıyla çarpıp çözünmüş CO₂ derişimini belirle ¦ Bikarbonat derişimini çözünmüş karbondioksit derişimine böl ¦ Henderson-Hasselbalch denklemine göre oranın onluk logaritmasını al ¦ Karbonik asidin pKa değeriyle logaritma sonucunu topla}}
 
 Buradan çıkan temel ilke: pH, **HCO₃⁻/CO₂ oranına** bağlıdır (normalde 20/1). HCO₃⁻ artarsa veya PaCO₂ azalırsa pH yükselir; HCO₃⁻ azalırsa veya PaCO₂ artarsa pH düşer.
 
-Çözümlü örnek: HCO₃⁻ 24 mEq/L iken PaCO₂ 60 mmHg'ye çıkarsa: 0,03 × 60 = 1,8; 24/1,8 ≈ 13,3; log 13,3 ≈ 1,12; pH ≈ **7,22** (asidemi).
+Çözümlü örnek: HCO₃⁻ 24 mEq/L iken PaCO₂ 60 mmHg'ye çıkarsa: 0,03 × 60 = 1,8; 24/1,8 ≈ 13,3; log 13,3 ≈ 1,12; pH ≈ **7,22** (asidemi). {{neden: Bikarbonat derişimini yeni çözünmüş karbondioksit derişimine böl ¦ Bulunan bikarbonat-karbondioksit oranının onluk logaritmasını al ¦ Logaritma sonucunu pKa değeriyle toplayıp normal aralıkla karşılaştır}}
 
 ### 7.4. Dört temel asit-baz bozukluğu
 

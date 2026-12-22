@@ -23,8 +23,8 @@ sonunda işlemciler oluşur. Bu hafta temel ve türetilmiş kapıları, doğrulu
 | XNOR | (A ⊕ B)' = AB + A'B' | 1 0 0 1 | Girişler eşitse 1 (eşitlik kapısı) |
 
 **XOR özellikleri**:
-- x ⊕ 0 = x, x ⊕ 1 = x', x ⊕ x = 0, x ⊕ x' = 1.
-- Değişmeli ve birleşmeli: A ⊕ B ⊕ C = 1 ⇔ **tek sayıda** giriş 1 ⇒ **tek eşlik** üretici/denetleyici.
+- x ⊕ 0 = x, x ⊕ 1 = x', x ⊕ x = 0, x ⊕ x' = 1. {{neden: XOR işleminin temel özdeşliklerini tanımla}}
+- Değişmeli ve birleşmeli: A ⊕ B ⊕ C = 1 ⇔ **tek sayıda** giriş 1 ⇒ **tek eşlik** üretici/denetleyici. {{neden:  ¦ Tek sayıda birde çıkış vermesi eşlik devresi olarak kullanılmasını sağlar}}
 - **Kontrollü tersleyici**: B ⊕ K, K = 0 ise B, K = 1 ise B' (toplayıcı-çıkarıcıda kullanılır, 8. hafta).
 
 **Çok girişli kapılar**: AND/OR/NAND/NOR çok girişli olabilir. Dikkat: 3 girişli NAND = (ABC)', ama ((AB)'C)' ≠ (ABC)'
@@ -36,13 +36,13 @@ Girişten çıkışa doğru her kapının çıkışını yaz.
 
 **Örnek**: G1 = NAND(A, B), G2 = XOR(B, C), F = NOR(G1, G2).
 F = ((AB)' + (B ⊕ C))' = AB · (B ⊕ C)' = AB(BC + B'C') = ABC.
-Yani bu devre yalnızca A = B = C = 1'de 1 verir (3 girişli AND'e eşdeğer).
+Yani bu devre yalnızca A = B = C = 1'de 1 verir (3 girişli AND'e eşdeğer). {{neden:  ¦ De Morgan uygulayıp XNOR açılımını dağıtarak sadeleştir}}
 
-**Örnek**: F = NOR(A, B) OR (NOT B AND C) = (A + B)' + B'C = A'B' + B'C = B'(A' + C).
+**Örnek**: F = NOR(A, B) OR (NOT B AND C) = (A + B)' + B'C = A'B' + B'C = B'(A' + C). {{neden: Kapıları Boole ifadesine çevir, De Morgan uygula ve ortak paranteze al}}
 
 ## 4. Sentez: ifadeden devreye
 
-F = AB + A'C: 1 NOT (A'), 2 AND (AB, A'C), 1 OR ⇒ **iki seviyeli** (AND-OR) devre (NOT girişte sayılmaz).
+F = AB + A'C: 1 NOT (A'), 2 AND (AB, A'C), 1 OR ⇒ **iki seviyeli** (AND-OR) devre (NOT girişte sayılmaz). {{neden: İfadedeki her işlem için gereken temel mantık kapılarını say ¦ }}
 
 - **Kapı sayısı** ve **giriş (literal) sayısı** maliyet ölçüsüdür. AB + A'C: 3 kapı (NOT hariç), 6 kapı girişi.
 - Sadeleştirme (Boole cebri, K-map) maliyeti düşürür.
@@ -51,7 +51,7 @@ F = AB + A'C: 1 NOT (A'), 2 AND (AB, A'C), 1 OR ⇒ **iki seviyeli** (AND-OR) de
 
 Girişlerin zaman içindeki değişimine göre çıkışın dalga biçimi. Her zaman aralığında doğruluk tablosu uygulanır.
 
-Örnek (her aralık birim süre): A = 0 0 1 1 0 1, B = 0 1 0 1 1 1 ⇒ AND: 0 0 0 1 0 1; OR: 0 1 1 1 1 1; XOR: 0 1 1 0 1 0.
+Örnek (her aralık birim süre): A = 0 0 1 1 0 1, B = 0 1 0 1 1 1 ⇒ AND: 0 0 0 1 0 1; OR: 0 1 1 1 1 1; XOR: 0 1 1 0 1 0. {{neden:  ¦ Her zaman dilimindeki A ve B bitlerine kapı kurallarını uygula}}
 
 ## 6. Kapı gecikmesi
 

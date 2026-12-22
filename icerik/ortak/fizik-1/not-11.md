@@ -22,7 +22,7 @@ Bir orijine göre r konumunda, p momentumuna sahip parçacık için:
 
 Sabit bir eksen etrafında dönen katı cisim için:
 
-**L = I ω**
+**L = I ω** {{neden: -}}
 
 | Doğrusal | Dönme |
 |---|---|
@@ -36,7 +36,7 @@ I = 2 kg·m², ω = 5 rad/s ⇒ L = **10 kg·m²/s**. {{neden:  ¦ Verilen eylem
 
 ## 3. Tork ve açısal momentum
 
-**Στ_dış = dL/dt**
+**Στ_dış = dL/dt** {{neden: -}}
 
 - Net dış tork açısal momentumu değiştirir; doğrusal hareketteki ΣF = dp/dt'nin karşılığıdır.
 - Sabit tork için: **τ Δt = ΔL**

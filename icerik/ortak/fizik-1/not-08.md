@@ -112,6 +112,6 @@ x = 0'da 2 kg, x = 3 m'de 4 kg: x_km = (0 + 12)/6 = **2 m**.
 - Çarpışma, patlama, geri tepme ⇒ **momentum korunumu** (net dış kuvvet sıfır ya da çok kısa süre).
 - "Yapışıyor / birlikte hareket ediyor" ⇒ tam esnek olmayan; enerji kaybını ayrıca hesapla.
 - "Esnek" ⇒ momentum + kinetik enerji (ya da yaklaşma hızı = uzaklaşma hızı).
-- Kuvvet ve süre sorusu ⇒ itme: F Δt = Δp; işaretlere dikkat.
+- Kuvvet ve süre sorusu ⇒ itme: F Δt = Δp; işaretlere dikkat. {{neden: -}}
 - Balistik sarkaç ⇒ önce momentum, sonra enerji.
 - İki boyut ⇒ x ve y ayrı ayrı.

@@ -117,7 +117,7 @@ int yukseklik(Dugum *k) {                     // boş ağaç −1, tek düğüm 
 }
 ```
 
-Hepsi T(n) = T(sol) + T(sağ) + O(1) ⇒ **O(n)**.
+Hepsi T(n) = T(sol) + T(sağ) + O(1) ⇒ **O(n)**. {{neden: Her düğümü tam bir kez ziyaret eden özyineleme bağıntısını kur ¦ Toplam iş düğüm sayısıyla orantılı olduğu için doğrusal karmaşıklığı yaz}}
 
 ## 6. İfade ağacı
 

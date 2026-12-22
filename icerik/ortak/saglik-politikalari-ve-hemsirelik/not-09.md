@@ -156,7 +156,7 @@ Rakamlar kitaptan kitaba biraz değişebilir. Bu yüzden nüfus sayılarına de�
 Planlama mantığını görmek için varsayımsal bir hesap yapalım. Bir ilçenin kırsal nüfusu 12 000 olsun. Planlayıcıların her sağlık evinin yaklaşık 2 000 kişiye hizmet vermesini hedeflediğini varsayalım.
 
 1. Gereken sağlık evi sayısı = toplam nüfus / bir sağlık evinin kapsadığı nüfus.
-2. 12 000 / 2 000 = 6.
+2. 12 000 / 2 000 = 6. {{neden: -}}
 3. Bu ilçede 6 sağlık evi gerekir.
 
 Bu örnekteki 2 000 gerçek bir yasal sınır değil, hesabı göstermek için seçilmiş bir varsayımdır. Önemli olan, sağlık hizmetinin **nüfusa göre planlandığını** görmektir. Sosyalleştirme "kim gelirse bakarız" değil, "bölgedeki herkesten sorumluyuz" der.

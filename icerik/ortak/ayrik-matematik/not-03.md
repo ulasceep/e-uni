@@ -33,9 +33,9 @@ ispatları ve **karşı örnekle çürütme**.
 p'yi doğru varsay, tanımlar ve bilinen sonuçlarla q'ya ulaş.
 
 **Teorem**: n tek ise n² tektir.
-**İspat**: n tek ⇒ n = 2k + 1. n² = 4k² + 4k + 1 = 2(2k² + 2k) + 1 ⇒ n² tektir. ∎
+**İspat**: n tek ⇒ n = 2k + 1. n² = 4k² + 4k + 1 = 2(2k² + 2k) + 1 ⇒ n² tektir. ∎ {{neden:  ¦ Tek sayı tanımını yaz ¦ Kareyi aç ve çift kat artı bir biçiminde düzenle ¦ Tek sayı tanımına ulaştığın için sonucu yaz}}
 
-**Teorem**: İki çift sayının toplamı çifttir. a = 2k, b = 2m ⇒ a + b = 2(k + m). ∎
+**Teorem**: İki çift sayının toplamı çifttir. a = 2k, b = 2m ⇒ a + b = 2(k + m). ∎ {{neden: Çift sayı tanımını iki sayı için yaz ¦ Taraf tarafa toplayıp ortak çarpan parantezine al}}
 
 ## 4. Karşıt tersle (kontrapozitif) ispat
 
@@ -44,7 +44,7 @@ p → q ≡ ¬q → ¬p olduğundan ¬q'yu varsayıp ¬p'ye ulaşmak yeterlidir.
 **Teorem**: n² çift ise n çifttir.
 **İspat** (karşıt ters): n çift değilse (tek ise) n² tektir (yukarıda ispatlandı) ⇒ n² çift değildir. ∎
 
-**Teorem**: 3n + 2 tek ise n tektir. Karşıt ters: n çift ⇒ n = 2k ⇒ 3n + 2 = 6k + 2 = 2(3k + 1) çift. ∎
+**Teorem**: 3n + 2 tek ise n tektir. Karşıt ters: n çift ⇒ n = 2k ⇒ 3n + 2 = 6k + 2 = 2(3k + 1) çift. ∎ {{neden: Karşıt tersin hipotezini varsay ¦ Çift sayı tanımını yaz ¦ n yerine koyup çift sayı biçiminde çarpanlara ayır}}
 
 ## 5. Olmayana ergi (çelişki ile ispat)
 
@@ -52,7 +52,7 @@ p'yi ispatlamak için ¬p'yi varsay ve bir **çelişkiye** (r ∧ ¬r) ulaş.
 
 **Teorem**: √2 rasyonel değildir.
 **İspat**: √2 = a/b, a ve b ortak böleni olmayan tam sayılar olsun. 2 = a²/b² ⇒ a² = 2b² ⇒ a² çift ⇒ a çift (yukarıdaki teorem),
-a = 2c ⇒ 4c² = 2b² ⇒ b² = 2c² ⇒ b çift. a ve b'nin ikisi de çift: "ortak böleni yok" varsayımıyla çelişki. ∎
+a = 2c ⇒ 4c² = 2b² ⇒ b² = 2c² ⇒ b çift. a ve b'nin ikisi de çift: "ortak böleni yok" varsayımıyla çelişki. ∎ {{neden: İki tarafın karesini al ¦ İki tarafı payda ile çarp ¦ Çift sayı tanımından bu sonuca var ¦ Önceki teoremden a çift çıkar, tanımını yaz ¦ a yerine yazıp karesini al ¦ İki tarafı sadeleştir}}
 
 **Teorem** (Öklid): Sonsuz sayıda asal vardır.
 **İspat**: Sonlu olsun: p₁, …, pₙ. N = p₁·p₂·…·pₙ + 1. N hiçbir pᵢ'ye bölünmez (kalan 1). O hâlde N ya asaldır ya da listede olmayan
@@ -63,8 +63,8 @@ bir asala bölünür — çelişki. ∎ (Not: N'nin kendisi asal olmak zorunda d
 Olası tüm durumlar ayrı ayrı incelenir.
 
 **Teorem**: Her n tam sayısı için n² + n çifttir.
-- n çift: n = 2k ⇒ n² + n = 4k² + 2k = 2(2k² + k).
-- n tek: n = 2k + 1 ⇒ n² + n = (2k + 1)(2k + 2) = 2(2k + 1)(k + 1). ∎
+- n çift: n = 2k ⇒ n² + n = 4k² + 2k = 2(2k² + k). {{neden: Çift sayı tanımını yaz ¦ Yerine koyup çift sayı biçiminde paranteze al}}
+- n tek: n = 2k + 1 ⇒ n² + n = (2k + 1)(2k + 2) = 2(2k + 1)(k + 1). ∎ {{neden: Tek sayı tanımını yaz ¦ Ortak çarpan parantezine alıp çift olduğunu göster}}
 (Alternatif: n² + n = n(n + 1), ardışık iki sayının biri çifttir.)
 
 **Teorem**: Her tam sayının karesi 4'e bölündüğünde kalan 0 veya 1'dir. (n = 2k ⇒ 4k²; n = 2k + 1 ⇒ 4(k² + k) + 1.)

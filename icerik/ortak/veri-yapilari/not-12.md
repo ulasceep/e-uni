@@ -56,7 +56,7 @@ Eleman sayısı m'yi geçemez.
 
 ### Doğrusal yoklama (linear probing)
 
-hᵢ(k) = (h(k) + i) mod m, i = 0, 1, 2, …
+hᵢ(k) = (h(k) + i) mod m, i = 0, 1, 2, … {{neden: Çakışma durumunda tablo içinde birer birer ilerleyerek boş göz ara}}
 
 Aynı örnek (m = 10): 23 → 3; 43 → 3 dolu → 4; 13 → 3, 4 dolu → 5; 27 → 7; 14 → 4, 5 dolu → 6; 9 → 9.
 
@@ -68,7 +68,7 @@ Sorun: **birincil kümelenme (primary clustering)** — dolu hücreler bitişik 
 
 ### Karesel yoklama (quadratic probing)
 
-hᵢ(k) = (h(k) + i²) mod m
+hᵢ(k) = (h(k) + i²) mod m {{neden: Çakışma durumunda karesel kayma uygulayarak birincil kümelenmeyi azalt}}
 
 Aynı örnek: 13 → 3, 4 (3 + 1), 7 (3 + 4) → 7; 27 → 7 dolu → 8; 14 → 4 dolu → 5.
 
@@ -82,7 +82,7 @@ az doluysa boş yer bulunması garantilidir.
 ### Çift hash (double hashing)
 
 hᵢ(k) = (h₁(k) + i · h₂(k)) mod m; örneğin h₂(k) = R − (k mod R), R < m asal. h₂(k) **asla 0 olmamalıdır**.
-Adım boyu anahtara bağlı olduğu için kümelenme en azdır.
+Adım boyu anahtara bağlı olduğu için kümelenme en azdır. {{neden: Çakışma durumunda ikinci hash fonksiyonunun belirlediği sabit adımla ilerle ¦ Sıfır adım döngüsünü önlemek için asal tabanlı ikinci hash seç}}
 
 ### Açık adreslemede silme
 

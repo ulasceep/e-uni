@@ -8,7 +8,7 @@ tahminini**, **mutlak** ve **koşullu** yakınsaklığı ve bir seri için **tes
 
 Σ (−1)ⁿ⁺¹ bₙ, bₙ > 0. Eğer
 1. bₙ₊₁ ≤ bₙ (bir noktadan sonra **azalan**) ve
-2. lim bₙ = 0
+2. lim bₙ = 0 {{neden: -}}
 
 ise seri **yakınsaktır**.
 
@@ -27,7 +27,7 @@ Alterne seri testinin koşulları sağlanıyorsa, S toplamı ile Sₙ kısmi top
 ve hata, ilk atılan terimle **aynı işaretlidir**.
 
 **Örnek**: Σ (−1)ⁿ⁺¹/n! = 1 − 1/e ≈ 0,63212. Hatanın 0,001'den küçük olması için bₙ₊₁ = 1/(n + 1)! < 0,001:
-1/6! ≈ 0,00139 (yetmez), 1/7! ≈ 0,000198 ✓ ⇒ **6 terim** yeterli: S₆ ≈ 0,63194 (gerçek hata 0,00018).
+1/6! ≈ 0,00139 (yetmez), 1/7! ≈ 0,000198 ✓ ⇒ **6 terim** yeterli: S₆ ≈ 0,63194 (gerçek hata 0,00018). {{neden:  ¦ Alterne seri hata sınırını kullanarak ilk uygun n değerini dene ¦ İlk altı terimin kısmi toplamıyla yaklaşık değeri bul}}
 
 **Örnek**: Σ (−1)ⁿ⁺¹/n³ için 1/(n + 1)³ < 0,001 ⇒ n + 1 ≥ 11 ⇒ **10 terim**. {{neden: Alterne seri hata sınırını ilk ihmal edilen terimle kur ¦ İki tarafın küpkökünü alıp en küçük tam sayıyı seç ¦ Eşitsizlikten n değerini çekerek gereken terim sayısını belirle}}
 
@@ -52,7 +52,7 @@ Koşullu yakınsak serilerde ise **Riemann teoremi**: terimler yeniden sıralana
 ## 4. Oran ve kök testi (genel seriler)
 
 Oran/kök testi |aₙ| ile uygulanır: ρ < 1 ⇒ **mutlak yakınsak**; ρ > 1 ⇒ **ıraksak** (terimler 0'a gitmez); ρ = 1 sonuç yok.
-Σ (−1)ⁿ n²/2ⁿ: ρ = 1/2 ⇒ mutlak yakınsak. Σ (−3)ⁿ/n!: ρ = 0 ⇒ mutlak yakınsak.
+Σ (−1)ⁿ n²/2ⁿ: ρ = 1/2 ⇒ mutlak yakınsak. Σ (−3)ⁿ/n!: ρ = 0 ⇒ mutlak yakınsak. {{neden:  ¦  ¦  ¦ Genel terime oran veya kök testini uygula ¦ Limit birden küçük çıktığı için mutlak yakınsaklığa karar ver ¦ Faktöriyelli genel terime oran testini uygula ¦ Limit birden küçük çıktığı için mutlak yakınsaklığa karar ver}}
 
 ## 5. Test seçme stratejisi
 

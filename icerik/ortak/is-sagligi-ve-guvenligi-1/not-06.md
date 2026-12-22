@@ -213,7 +213,7 @@ saptanabilirlik puanı düşer ve RPN azalır.
 **mantık kapıları** ile geriye doğru dallandıran tümdengelimsel bir yöntemdir. En alttaki olaylara **temel olaylar** denir.
 
 - **VE kapısı**: Üst olayın gerçekleşmesi için alt olayların **hepsinin** birlikte gerçekleşmesi gerekir. Bağımsız olaylar için:
-  **P = P₁ × P₂ × …**
+  **P = P₁ × P₂ × …** {{neden: VE kapısı için bağımsız olayların olasılıklarını çarp}}
 - **VEYA kapısı**: Alt olaylardan **herhangi birinin** gerçekleşmesi yeterlidir. Bağımsız olaylar için:
   **P = 1 − (1 − P₁)(1 − P₂)…** Olasılıklar küçükse yaklaşık olarak **P ≈ P₁ + P₂ + …** alınabilir.
 
@@ -221,7 +221,7 @@ saptanabilirlik puanı düşer ve RPN azalır.
 varsayılsın: basıncın yükselmesi **VE** emniyet ventilinin açılmaması.
 
 - Basıncın yükselmesi: basınç kontrol vanası arızası (P = 0,1) **VEYA** operatör hatası (P = 0,05).
-  P(basınç yükselmesi) = 1 − (1 − 0,1)(1 − 0,05) = 1 − 0,9 × 0,95 = 1 − 0,855 = **0,145**
+  P(basınç yükselmesi) = 1 − (1 − 0,1)(1 − 0,05) = 1 − 0,9 × 0,95 = 1 − 0,855 = **0,145** {{neden: VEYA kapısı için tümleyen olasılıkların çarpımını birden çıkar}}
 - Emniyet ventilinin açılmaması: P = 0,02
 - P(patlama) = 0,145 × 0,02 = **0,0029**
 

@@ -44,7 +44,7 @@ Toplam değişkenlik iki parçaya ayrılır: **SST = SSR + SSE**.
 - **SSR = b₁·Sxy**: doğrunun açıkladığı kısım.
 - **SSE = Σeᵢ²**: açıklanamayan kısım.
 
-**Belirlilik katsayısı: R² = SSR/SST = 1 − SSE/SST.** Basit regresyonda **R² = r²** olur.
+**Belirlilik katsayısı: R² = SSR/SST = 1 − SSE/SST.** Basit regresyonda **R² = r²** olur. {{neden: -}}
 
 **Örnek 1 (devam).**
 - SSR = 0,6·6 = 3,6 ve SSE = 2,4.
@@ -55,11 +55,11 @@ Toplam değişkenlik iki parçaya ayrılır: **SST = SSR + SSE**.
 
 **Varsayımlar:** εᵢ hataları bağımsızdır, ortalamaları 0'dır, varyansları σ² ile sabittir ve normal dağılır.
 
-**σ² kestirimi:** **s² = SSE/(n − 2)**. Paydada n − 2 vardır, çünkü iki parametre (b₀ ve b₁) tahmin edilmiştir.
+**σ² kestirimi:** **s² = SSE/(n − 2)**. Paydada n − 2 vardır, çünkü iki parametre (b₀ ve b₁) tahmin edilmiştir. {{neden: -}}
 
 **Eğimin standart hatası:** **SH(b₁) = s/√Sxx**.
 
-**Test:** H₀: β₁ = 0 (doğrusal ilişki yok). Test istatistiği **T = b₁/SH(b₁)**, serbestlik derecesi n − 2.
+**Test:** H₀: β₁ = 0 (doğrusal ilişki yok). Test istatistiği **T = b₁/SH(b₁)**, serbestlik derecesi n − 2. {{neden: -}}
 
 **Güven aralığı:** **b₁ ± t_{α/2; n−2}·SH(b₁)**.
 

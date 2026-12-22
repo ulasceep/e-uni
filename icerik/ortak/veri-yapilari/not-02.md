@@ -21,7 +21,7 @@ Aynı ADT farklı yapılarla gerçeklenebilir; seçim, hangi işlemin daha sık 
 
 ## 2. Dizi: özellikler
 
-- Elemanlar bellekte **ardışık** tutulur ⇒ `a[i]` adresi = başlangıç + i · elemanBoyutu ⇒ **rastgele erişim O(1)**.
+- Elemanlar bellekte **ardışık** tutulur ⇒ `a[i]` adresi = başlangıç + i · elemanBoyutu ⇒ **rastgele erişim O(1)**. {{neden:  ¦ Ardışık yerleşimden yararlanarak i. elemanın bellek adresini doğrudan belirle ¦ Adres doğrudan hesaplandığı için sabit zamanlı erişim sağlanır}}
 - Statik dizide boyut derleme zamanında sabittir (`int a[100];`).
 - Önbellek dostudur: ardışık erişim çok hızlıdır.
 

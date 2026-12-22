@@ -52,9 +52,9 @@ karşımıza çıkar: korozyon, yakıtlar, malzeme seçimi, su arıtma ve pil te
 **Hacim:** 1 L = 1 dm³ = 1000 cm³ ve 1 mL = 1 cm³.
 
 **Sıcaklık:**
-- **T(K) = t(°C) + 273,15**
-- **t(°F) = 1,8·t(°C) + 32**
-- Örnek: 98,6 °F = 37,0 °C = 310,2 K.
+- **T(K) = t(°C) + 273,15** {{neden: -}}
+- **t(°F) = 1,8·t(°C) + 32** {{neden: -}}
+- Örnek: 98,6 °F = 37,0 °C = 310,2 K. {{neden: Sıcaklık dönüşüm bağıntılarını sırayla uygula}}
 - −40 °C ile −40 °F aynı sıcaklıktır.
 
 ## 4. Doğruluk, kesinlik ve anlamlı rakamlar
@@ -86,7 +86,7 @@ karşımıza çıkar: korozyon, yakıtlar, malzeme seçimi, su arıtma ve pil te
 
 ## 6. Yoğunluk ve yüzde bileşim
 
-**d = m/V**. Katı ve sıvılar için g/cm³, gazlar için g/L kullanılır.
+**d = m/V**. Katı ve sıvılar için g/cm³, gazlar için g/L kullanılır. {{neden: -}}
 
 | Madde | Yoğunluk (g/cm³) |
 |---|---|
@@ -99,7 +99,7 @@ karşımıza çıkar: korozyon, yakıtlar, malzeme seçimi, su arıtma ve pil te
 
 **Örnek 1.** Ölçüleri 2,50 × 3,00 × 4,00 cm olan 81,0 g'lık bir blok için d = 81,0/30,0 = **2,70 g/cm³**. Blok büyük olasılıkla alüminyumdur.
 
-**Örnek 2.** 1,00 kg cıvanın hacmi: V = 1000 g / 13,6 g/cm³ = **73,5 cm³**.
+**Örnek 2.** 1,00 kg cıvanın hacmi: V = 1000 g / 13,6 g/cm³ = **73,5 cm³**. {{neden: Kütleyi grama çevirip yoğunluk tanımından hacmi çek}}
 
 **Kütle yüzdesi** = (bileşenin kütlesi / toplam kütle) × 100.
 Örnek: 25,0 g tuz 150,0 g suda çözülürse tuzun kütle yüzdesi 25,0/175,0 × 100 = **%14,3** olur.

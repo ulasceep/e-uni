@@ -23,7 +23,7 @@ Kapı kolundan (menteşeye 0,8 m) 50 N kuvvet kapıya dik uygulanıyor: τ = 0,8
 
 ## 2. Dönme için Newton'un ikinci yasası
 
-**Στ = I α**
+**Στ = I α** {{neden: -}}
 
 | Doğrusal | Dönme |
 |---|---|
@@ -81,7 +81,7 @@ Mgh = ½Mv² + ½(cMR²)(v/R)² ⇒ **v = √(2gh/(1 + c))** (I = cMR²) {{neden
 ## 5. Dönmede iş ve güç
 
 - Sabit torkun işi: **W = τ Δθ**
-- İş–enerji teoremi: **W_net = ΔK_dönme = ½Iω₂² − ½Iω₁²**
+- İş–enerji teoremi: **W_net = ΔK_dönme = ½Iω₂² − ½Iω₁²** {{neden: -}}
 - Güç: **P = τ ω**
 
 ### Örnek
@@ -94,4 +94,4 @@ Bir motor 3000 rpm'de (100π rad/s) 50 N·m tork üretiyor: P = 50 · 100π ≈ 
 - Makara kütleli sistem: her kütleye ΣF = ma, makaraya Στ = Iα, a = Rα; gerilmeler farklı.
 - Yuvarlanma: K = ½Mv² + ½Iω², v = Rω; enerji korunumu ile hız.
 - Hangi cisim önce iner? c küçük olan.
-- Güç: P = τω; iş: W = τΔθ.
+- Güç: P = τω; iş: W = τΔθ. {{neden: -}}

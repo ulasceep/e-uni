@@ -23,7 +23,7 @@ bağların doğasında ve moleküllerin üç boyutlu şeklinde yatar. Bu hafta *
 | Na⁺(g) + Cl⁻(g) → NaCl(k), örgü enerjisi | **U** |
 | Toplam: Na(k) + ½Cl₂(g) → NaCl(k) | ΔH°_f = −411 |
 
-Hess yasasıyla U = −411 − 107,3 − 496 − 121,7 + 349 = **−787 kJ/mol**.
+Hess yasasıyla U = −411 − 107,3 − 496 − 121,7 + 349 = **−787 kJ/mol**. {{neden: Born-Haber çevriminden Hess yasasıyla örgü enerjisini çek}}
 
 ## 2. Kovalent bağ ve elektronegatiflik
 
@@ -40,7 +40,7 @@ ve güçlenir: C–C 154 pm, C=C 134 pm, C≡C 120 pm.
 - \> 1,7–2,0: büyük ölçüde iyonik.
 
 **Dipol moment: μ = Q·r** (birimi debye, 1 D = 3,336 × 10⁻³⁰ C·m).
-Örnek: HCl için ölçülen μ = 1,08 D. Tam iyonik olsaydı (r = 127 pm) μ = 6,10 D olurdu ⇒ **%18 iyonik karakter**.
+Örnek: HCl için ölçülen μ = 1,08 D. Tam iyonik olsaydı (r = 127 pm) μ = 6,10 D olurdu ⇒ **%18 iyonik karakter**. {{neden:  ¦  ¦ Ölçülen dipol momenti tam iyonik dipol momente bölüp yüzdeye çevir}}
 
 ## 3. Lewis yapıları
 
@@ -55,7 +55,7 @@ ve güçlenir: C–C 154 pm, C=C 134 pm, C≡C 120 pm.
 **Formal yük: FY = (değerlik e⁻) − (bağ yapmamış e⁻) − ½(bağ e⁻).**
 - En iyi yapıda formal yükler sıfıra en yakındır.
 - Negatif formal yük, elektronegatif atomda bulunmalıdır.
-- Örnek CO₂: O=C=O yapısında tüm FY = 0; O≡C–O yapısında FY'ler +1, 0, −1 olur. İlk yapı tercih edilir.
+- Örnek CO₂: O=C=O yapısında tüm FY = 0; O≡C–O yapısında FY'ler +1, 0, −1 olur. İlk yapı tercih edilir. {{neden: -}}
 
 **Rezonans:** tek bir Lewis yapısı yeterli olmadığında birden fazla yapı yazılır. Gerçek molekül bu yapıların ortalamasıdır.
 Örnek: NO₃⁻ ve O₃. NO₃⁻'te üç N–O bağının hepsi eşittir ve bağ derecesi 4/3'tür.

@@ -45,7 +45,7 @@ Burada T_nw doğal yaş termometre sıcaklığı, T_g küre termometre sıcaklı
 yüksek ağırlık verilmesi, **nemin** ısı stresindeki büyük payını yansıtır: nemli ortamda ter buharlaşamaz ve vücut soğuyamaz.
 
 **Örnek 1.** Bir dökümhanede T_nw = 26 °C, T_g = 40 °C ölçülmüştür. WBGT = 0,7 × 26 + 0,3 × 40 = 18,2 + 12 = **30,2 °C.** Bu değer, iş
-yükü ve çalışanın iklime alışma durumuna göre referans değerlerle karşılaştırılır; ağır işte çalışma-dinlenme süreleri düzenlenmelidir.
+yükü ve çalışanın iklime alışma durumuna göre referans değerlerle karşılaştırılır; ağır işte çalışma-dinlenme süreleri düzenlenmelidir. {{neden:  ¦ Güneş yükü olmayan iç ortam WBGT formülüne T_nw ve T_g değerlerini yerleştir}}
 
 **Önlemler:**
 
@@ -80,7 +80,7 @@ içecekler, eşli çalışma ve eğitim.
 
 Noktasal bir kaynağın dik olarak aydınlattığı bir yüzeydeki aydınlık düzeyi **ters kare kanunu** ile bulunur:
 
-**E = I / d²**
+**E = I / d²** {{neden: Ters kare yasasıyla ışık şiddetini uzaklığın karesine böl}}
 
 **Örnek 2.** Işık şiddeti 1000 cd olan bir lamba, 2 m uzaklıktaki tezgâhı dik olarak aydınlatmaktadır: E = 1000 / 2² = **250 lx.** Lamba
 4 m yüksekliğe taşınırsa aydınlık düzeyi dörtte birine (62,5 lx) düşer.

@@ -30,11 +30,11 @@ Durumlar: **S0** (başlangıç / yararlı bir şey yok), **S1** (son giriş 1), 
 
 Atama: S0 = 00, S1 = 01, S2 = 10, 11 kullanılmıyor (d). Değişkenler A, B, x.
 
-**D flip-flop ile**: D_A = 1 yalnızca (S1, x = 0) ⇒ **D_A = Bx'**; D_B = 1 ⇒ x = 1 olan tüm geçişler ⇒ **D_B = x**; **y = Ax**.
+**D flip-flop ile**: D_A = 1 yalnızca (S1, x = 0) ⇒ **D_A = Bx'**; D_B = 1 ⇒ x = 1 olan tüm geçişler ⇒ **D_B = x**; **y = Ax**. {{neden: D_A için aktif geçiş koşulunu durum tablosundan oku ¦ Koşulu durum bitleri ve girişle Boole ifadesine çevir ¦  ¦ D_B için aktif tüm geçişleri durum tablosundan belirle ¦ Koşul yalnız girişe bağlı olduğundan ifadeyi sadeleştir ¦ Çıkışın aktif olduğu geçişi durum ve girişle yaz}}
 
 **JK flip-flop ile** (uyarma tablosundan): **J_A = Bx', K_A = 1, J_B = x, K_B = x'**.
 
-İzleme: x = 1 0 1 0 1 1 ⇒ y = 0 0 1 0 1 0.
+İzleme: x = 1 0 1 0 1 1 ⇒ y = 0 0 1 0 1 0. {{neden:  ¦ Her giriş bitinde örtüşmeli hedef dizi yakalandığında çıkışı yükselt}}
 
 ## 3. Örnek 2 — "011" dizi sezici (Moore)
 
@@ -47,7 +47,7 @@ Durumlar: S0 (hiç), S1 ("0"), S2 ("01"), S3 ("011", **çıkış 1**).
 | S2 (0) | S1 | S3 |
 | S3 (1) | S1 | S0 |
 
-Atama S0 = 00, S1 = 01, S2 = 10, S3 = 11; çıkış **y = AB**.
+Atama S0 = 00, S1 = 01, S2 = 10, S3 = 11; çıkış **y = AB**. {{neden:  ¦ Yalnız S3 durumunda yüksek olan Moore çıkışını yaz}}
 - D ile: **D_A = A'Bx + AB'x** = x(A ⊕ B), **D_B = x' + AB'**.
 - JK ile: **J_A = Bx, K_A = B + x', J_B = A + x', K_B = x**.
 
@@ -56,7 +56,7 @@ Atama S0 = 00, S1 = 01, S2 = 10, S3 = 11; çıkış **y = AB**.
 ## 4. Örnek 3 — 2 bitlik yukarı/aşağı sayıcı
 
 x = 0 ⇒ yukarı (00 → 01 → 10 → 11 → 00), x = 1 ⇒ aşağı.
-T flip-flop ile: B her saatte terslenir ⇒ **T_B = 1**; A, yukarı sayarken B = 1, aşağı sayarken B = 0 iken terslenir ⇒ **T_A = B ⊕ x**.
+T flip-flop ile: B her saatte terslenir ⇒ **T_B = 1**; A, yukarı sayarken B = 1, aşağı sayarken B = 0 iken terslenir ⇒ **T_A = B ⊕ x**. {{neden:  ¦  ¦  ¦  ¦ Her saat darbesinde durum değiştirmek için T girişini aktif tut ¦  ¦ Terslenme koşullarını XOR kapısıyla tek ifadede birleştir}}
 
 ## 5. Durum indirgeme
 
@@ -78,7 +78,7 @@ diğeriyle değiştir; değişiklik kalmayana kadar tekrarla.
 | g | a / 0 | f / 1 |
 
 - e ve g eşdeğer (a/0, f/1) ⇒ g yerine e.
-- f: e/0, f/1 = d: e/0, f/1 ⇒ f yerine d.
+- f: e/0, f/1 = d: e/0, f/1 ⇒ f yerine d. {{neden: Aynı sonraki durum ve çıkışlara sahip denk durumları belirle ¦ Denk durumlardan birini kaldırıp tabloda diğerini kullan}}
 - Kalan: a, b, c, d, e (7 → 5 durum; 3 FF yine gerekir ama denklemler sadeleşir).
 
 **İmplikasyon tablosu** yöntemi büyük tablolarda sistematik çözüm verir.

@@ -8,7 +8,7 @@ evrensel çekim yasasını, g'nin yükseklikle değişimini, çekim potansiyel e
 
 Kütleleri m₁ ve m₂ olan, aralarında r uzaklığı bulunan iki cisim birbirini çeker:
 
-**F = G m₁ m₂ / r²**, G = 6,67 × 10⁻¹¹ N·m²/kg²
+**F = G m₁ m₂ / r²**, G = 6,67 × 10⁻¹¹ N·m²/kg² {{neden: -}}
 
 - Kuvvet **her zaman çekicidir** ve iki cismi birleştiren doğru boyuncadır.
 - Etki–tepki çiftidir: Dünya elmayı ne kadar çekerse elma da Dünya'yı o kadar çeker.
@@ -44,7 +44,7 @@ Yüzeyden h yükseklikte: **g(h) = GM/(R + h)² = g₀ · R²/(R + h)²** {{nede
 
 Yüzeye yakın mgh yaklaşımı büyük yüksekliklerde geçersizdir. Genel ifade (sonsuzda sıfır kabul edilerek):
 
-**U = −G M m / r**
+**U = −G M m / r** {{neden: -}}
 
 - Her zaman **negatiftir**; cisim yaklaştıkça daha da negatif olur.
 - Kütle çekimi korunumlu kuvvettir: **K + U = sabit**.
@@ -85,7 +85,7 @@ r = 6,97 × 10⁶ m ⇒ v = √(GM/r) ≈ **7,56 km/s**, T ≈ **96,6 dakika** {
 ### Yer eşzamanlı (jeostasyoner) yörünge
 
 T = 1 yıldız günü (86 164 s) ⇒ r = (GMT²/4π²)^(1/3) ≈ **4,22 × 10⁷ m** ⇒ yüzeyden ≈ **35 800 km**. Ekvator üzerinde gökyüzünde sabit durur; TV
-ve haberleşme uyduları buradadır.
+ve haberleşme uyduları buradadır. {{neden: Dünya ile eşzamanlı dönmesi için periyodu bir yıldız günü al ¦ Periyot formülünden yörünge yarıçapı r'yi çek ¦ Yörünge yarıçapından Dünya yarıçapını çıkar}}
 
 ## 6. Kepler yasaları
 

@@ -139,7 +139,7 @@ R = √(67,14² + 106,07²) = **125,5 N**; θ = arctan(106,07/67,14) = **57,7°*
 F₁ = 600 N, +x ekseniyle 60° yapıyor. F₂ kuvveti +x ekseniyle 135° açı yapmaktadır. Bileşkenin düşey (+y yönünde) olması için F₂ ne olmalıdır? Bileşke ne olur?
 
 **Çözüm**: Bileşke düşey ise R_x = 0: 600 cos 60° + F₂ cos 135° = 0 ⇒ 300 = 0,7071 F₂ ⇒ **F₂ = 424,3 N**.
-R = R_y = 600 sin 60° + 424,3 sin 135° = 519,6 + 300,0 = **819,6 N**.
+R = R_y = 600 sin 60° + 424,3 sin 135° = 519,6 + 300,0 = **819,6 N**. {{neden: Yatay bileşenlerin toplamını sıfıra eşitle ¦ Kosinüs değerlerini yazıp F₂ terimini karşıya at ¦ İki tarafı F₂ katsayısına bölerek F₂ değerini bul ¦ Bulunan F₂ ile düşey bileşenleri toplayarak bileşkeyi bul}}
 
 ### Çözümlü örnek 5: en küçük kuvvet
 
@@ -185,9 +185,9 @@ Statikte başarı, büyük ölçüde düzenli bir çalışma alışkanlığına 
 
 ## Özet
 
-- Statik, a = 0 olan cisimleri inceler; temel ilke Newton'un birinci yasasıdır: ΣF = 0.
+- Statik, a = 0 olan cisimleri inceler; temel ilke Newton'un birinci yasasıdır: ΣF = 0. {{neden: -}}
 - Parçacık, rijit cisim ve tekil kuvvet; problemleri basitleştiren idealleştirmelerdir.
-- Kuvvetin SI birimi newtondur (1 N = 1 kg·m/s²); ağırlık W = mg'dir.
+- Kuvvetin SI birimi newtondur (1 N = 1 kg·m/s²); ağırlık W = mg'dir. {{neden: -}}
 - Vektörler paralelkenar (veya üçgen) kuralıyla toplanır; iki kuvvet için R² = F₁² + F₂² + 2F₁F₂cos θ.
 - Sinüs teoremi, dik olmayan doğrultulardaki bileşenleri ve bileşkenin yönünü bulmakta kullanılır.
 - Dik bileşenler: F_x = F cos θ, F_y = F sin θ. Ortak noktalı kuvvetlerin bileşkesi R_x = ΣF_x, R_y = ΣF_y.

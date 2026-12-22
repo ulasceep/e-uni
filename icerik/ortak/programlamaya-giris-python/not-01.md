@@ -86,7 +86,7 @@ Değişkenlerin her adımdaki değerini bir tabloda takip ederiz. Örnek: `s ←
 | 3. tur | 10 | 12 |
 | 4. tur | 13 | 22 |
 
-i = 13 olunca koşul yanlış olur; çıktı **s = 22**.
+i = 13 olunca koşul yanlış olur; çıktı **s = 22**. {{neden: Koşul sağlanmayınca döngü sona erer ¦ Döngü bittikten sonra biriken s değeri yazdırılır}}
 
 ### Değer takası (swap)
 

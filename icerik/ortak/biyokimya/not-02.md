@@ -92,9 +92,9 @@ Glisin asidik ortamdan başlanarak bazla titre edildiğinde eğride iki **düzl�
 - Yan zinciri iyonlaşmayan aminoasitlerde: **pI = (pK₁ + pK₂) / 2**.
   Glisin: (2,34 + 9,60) / 2 = **5,97**.
 - **Asidik aminoasitlerde** pI, iki asidik grubun (α-karboksil ve yan zincir karboksili) pKa ortalamasıdır.
-  Aspartat: (1,88 + 3,65) / 2 ≈ **2,77**. Glutamat: (2,19 + 4,25) / 2 = **3,22**.
+  Aspartat: (1,88 + 3,65) / 2 ≈ **2,77**. Glutamat: (2,19 + 4,25) / 2 = **3,22**. {{neden: Asidik aminoasit için iki asidik pKa değerinin ortalamasını al ¦ Asidik aminoasit için iki asidik pKa değerinin ortalamasını al}}
 - **Bazik aminoasitlerde** pI, iki bazik grubun (α-amino ve yan zincir) pKa ortalamasıdır.
-  Lizin: (8,95 + 10,53) / 2 = **9,74**. Histidin: (6,00 + 9,17) / 2 ≈ **7,59**.
+  Lizin: (8,95 + 10,53) / 2 = **9,74**. Histidin: (6,00 + 9,17) / 2 ≈ **7,59**. {{neden: Bazik aminoasit için iki bazik pKa değerinin ortalamasını al ¦ Bazik aminoasit için iki bazik pKa değerinin ortalamasını al}}
 
 > 💡 Kural: pI'ı hesaplarken **net yükü sıfır olan biçimin iki yanındaki** iki pKa değerinin ortalaması alınır.
 

@@ -36,7 +36,7 @@ Seviye eğrileri sık ise fonksiyon hızlı değişir (dik yamaç).
 lim (x, y)→(a, b) f(x, y) = L: (x, y), (a, b)'ye **her yoldan** yaklaşırken f, L'ye yaklaşır.
 
 **Polinom ve rasyonel fonksiyonlarda** payda ≠ 0 ise yerine koyma: lim (1, 2) (x²y + 3)/(x + y) = 5/3.
-**Sadeleştirme**: lim (2, 2) (x² − y²)/(x − y) = lim (x + y) = 4; lim (1, 1) (x − y)/(√x − √y) = lim (√x + √y) = 2.
+**Sadeleştirme**: lim (2, 2) (x² − y²)/(x − y) = lim (x + y) = 4; lim (1, 1) (x − y)/(√x − √y) = lim (√x + √y) = 2. {{neden: Payı iki kare farkıyla çarpanlarına ayırıp sadeleştir, sonra noktayı yerine koy ¦ Payı kareköklerin iki kare farkı olarak açıp sadeleştir, sonra yerine koy}}
 
 ### Limitin olmadığını gösterme (iki yol testi)
 

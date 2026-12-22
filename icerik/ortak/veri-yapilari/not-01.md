@@ -37,7 +37,7 @@ Genellikle **en kötü durum** verilir: algoritmanın garanti ettiği sınırdı
 - **Big-Omega (Ω)**: Alt sınır. "En az bu hızda büyür."
 - **Big-Theta (Θ)**: Hem üst hem alt sınır; tam büyüme hızı.
 
-Örnek: T(n) = 3n² + 5n + 7 için **O(n²)** (ayrıca Ω(n²), Θ(n²)). Kanıt: n ≥ 1 için 3n² + 5n + 7 ≤ 3n² + 5n² + 7n² = 15n² (c = 15, n₀ = 1).
+Örnek: T(n) = 3n² + 5n + 7 için **O(n²)** (ayrıca Ω(n²), Θ(n²)). Kanıt: n ≥ 1 için 3n² + 5n + 7 ≤ 3n² + 5n² + 7n² = 15n² (c = 15, n₀ = 1). {{neden: Baskın terim n² olduğu için asimptotik sınıfı belirle ¦ Alt dereceli terimleri n² ile üstten sınırlayarak Big-O tanımını doğrula}}
 
 ### Sadeleştirme kuralları
 

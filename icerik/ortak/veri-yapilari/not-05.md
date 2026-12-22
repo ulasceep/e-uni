@@ -132,7 +132,7 @@ for her simge:
 sonuç = pop()
 ```
 
-`5 1 2 + 4 * + 3 −`: 1 + 2 = 3; 3 · 4 = 12; 5 + 12 = 17; 17 − 3 = **14**.
+`5 1 2 + 4 * + 3 −`: 1 + 2 = 3; 3 · 4 = 12; 5 + 12 = 17; 17 − 3 = **14**. {{neden: Yığına atılan son iki sayıyı ilk toplama işleciyle topla ¦ Çıkan sonucu sonraki sayı ile çarpma işleci kullanarak çarp ¦ Yığında bekleyen sayıyı bu çarpım sonucuyla topla ¦ Son olarak yığındaki değerden son sayıyı çıkar}}
 
 > ⚠️ Çıkarma ve bölmede sıra önemlidir: `8 2 −` → 8 − 2 = 6 (ilk çıkan 2 sağ işlenendir).
 

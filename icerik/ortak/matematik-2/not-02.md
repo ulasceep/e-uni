@@ -37,7 +37,7 @@ f(x) sürekli, pozitif ve azalan, aₙ = f(n) ise Σ aₙ ile ∫₁^∞ f(x) dx
 ## 4. Karşılaştırma testleri (pozitif terimli)
 
 **Doğrudan karşılaştırma**: 0 ≤ aₙ ≤ bₙ. Σ bₙ yakınsak ⇒ Σ aₙ yakınsak; Σ aₙ ıraksak ⇒ Σ bₙ ıraksak.
-Σ sin²n/n² ≤ Σ 1/n² ⇒ yakınsak. Σ ln n / n ≥ Σ 1/n (n ≥ 3) ⇒ ıraksak.
+Σ sin²n/n² ≤ Σ 1/n² ⇒ yakınsak. Σ ln n / n ≥ Σ 1/n (n ≥ 3) ⇒ ıraksak. {{neden:  ¦  ¦ Büyük seri yakınsaksa küçük seri de yakınsaktır ¦ Küçük seri ıraksaksa büyük seri de ıraksaktır ¦ Paydaki kareyi üstten sınırlayarak p-serisiyle karşılaştır ¦ Karşılaştırılan p-serisi yakınsak olduğu için doğrudan karşılaştırma uygula ¦ Logaritmayı alttan sınırlayarak harmonik seriyle karşılaştır ¦ Harmonik seri ıraksak olduğu için doğrudan karşılaştırma uygula}}
 
 **Limit karşılaştırma**: aₙ, bₙ > 0 ve lim aₙ/bₙ = c, 0 < c < ∞ ise ikisi birlikte yakınsar/ıraksar.
 Karşılaştırılacak bₙ, aₙ'nin **baskın terimleri** alınarak seçilir:
@@ -47,7 +47,7 @@ Karşılaştırılacak bₙ, aₙ'nin **baskın terimleri** alınarak seçilir:
 ## 5. Oran ve kök testleri
 
 ρ = lim |aₙ₊₁/aₙ| (oran) veya ρ = lim |aₙ|^(1/n) (kök):
-**ρ < 1 yakınsak**, **ρ > 1 (veya ∞) ıraksak**, **ρ = 1 test sonuç vermez**.
+**ρ < 1 yakınsak**, **ρ > 1 (veya ∞) ıraksak**, **ρ = 1 test sonuç vermez**. {{neden: -}}
 
 - Oran: faktöriyel ve üsteller için. Σ 3ⁿ/n!: ρ = lim 3/(n + 1) = 0 ⇒ yakınsak. Σ n!/nⁿ: ρ = 1/e ⇒ yakınsak. Σ n²/3ⁿ: ρ = 1/3. {{neden: Ardışık terimlerin oranını sadeleştirip limitini al ¦ Oran limiti birden küçük olduğundan seri yakınsaktır ¦ Ardışık terimlerin oranını düzenleyip temel e limitini uygula ¦ Oran limiti birden küçük olduğundan seri yakınsaktır ¦ Ardışık terimlerin oranının limitini al}}
 - Kök: n. kuvvetli ifadeler için. Σ (n/(2n + 1))ⁿ: ρ = 1/2 ⇒ yakınsak. Σ (1 + 1/n)^(−n²): ρ = 1/e ⇒ yakınsak. {{neden: Genel terimin n dereceden kökünün limitini al ¦ Kök limiti birden küçük olduğundan seri yakınsaktır ¦ Genel terimin n dereceden kökünü alıp temel e limitini uygula ¦ Kök limiti birden küçük olduğundan seri yakınsaktır}}

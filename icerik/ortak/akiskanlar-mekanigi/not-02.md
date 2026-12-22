@@ -7,7 +7,7 @@ mühendislik hesaplarında nasıl kullanıldıklarını örneklerle görüyoruz.
 
 ## 1. Yoğunluk, özgül ağırlık ve bağıl yoğunluk
 
-**Yoğunluk** birim hacmin kütlesidir: **ρ = m / V** (kg/m³). Tersi **özgül hacimdir**: v = 1/ρ (m³/kg).
+**Yoğunluk** birim hacmin kütlesidir: **ρ = m / V** (kg/m³). Tersi **özgül hacimdir**: v = 1/ρ (m³/kg). {{neden: -}}
 
 **Özgül ağırlık** birim hacmin ağırlığıdır: **γ = ρg** (N/m³).
 
@@ -35,13 +35,13 @@ Düşük basınç ve yüksek sıcaklıkta gazlar **ideal gaz** gibi davranır:
 **P = ρRT**  ya da  **PV = mRT**
 
 - P mutlak basınç, T mutlak sıcaklık (K), R gazın özel gaz sabitidir: R = R_u / M (R_u = 8,314 kJ/kmol·K).
-- Hava için **R = 0,287 kJ/kg·K = 287 J/kg·K**.
+- Hava için **R = 0,287 kJ/kg·K = 287 J/kg·K**. {{neden: -}}
 
 **Örnek:** 200 kPa ve 300 K'deki havanın yoğunluğu ρ = P/(RT) = 200/(0,287·300) ≈ **2,32 kg/m³**. {{neden: İdeal gaz denkleminden ρ'yu çekip verilenleri yerine koy}}
 
 **Örnek (lastik basıncı):** 0,025 m³ hacimli bir lastikte gösterge basıncı 210 kPa, atmosfer basıncı 100 kPa, sıcaklık 25 °C'dir.
 Lastik güneşte 50 °C'ye ısınıyor ve hacmi sabit kalıyor. Mutlak basınç 310 kPa'dır. V ve m sabit olduğundan P₂/P₁ = T₂/T₁:
-P₂ = 310·323/298 ≈ 336 kPa (mutlak) ⇒ gösterge basıncı ≈ **236 kPa**. Lastikteki hava kütlesi m = PV/(RT) = 310·0,025/(0,287·298) ≈ 0,0906 kg.
+P₂ = 310·323/298 ≈ 336 kPa (mutlak) ⇒ gösterge basıncı ≈ **236 kPa**. Lastikteki hava kütlesi m = PV/(RT) = 310·0,025/(0,287·298) ≈ 0,0906 kg. {{neden: Sıcaklıkları Kelvine çevirip ideal gaz oranından P₂'yi çek ¦ Mutlak basınçtan atmosfer basıncını çıkar ¦ İdeal gaz denkleminden ilk durum verileriyle kütleyi çek}}
 
 > ⚠️ İdeal gaz denkleminde **mutlak basınç** ve **Kelvin** sıcaklık kullanılır. Gösterge basıncı ya da °C kullanmak en sık yapılan hatadır.
 
@@ -66,12 +66,12 @@ Doğrusal profilde du/dy = V/h olduğundan levhayı çekmek için gereken kuvvet
 **F = τA = μ·A·V / h** {{neden: Doğrusal hız profilinde kayma gerilmesini alanla çarp}}
 
 **Örnek:** Alanı 0,5 m² olan bir levha, kalınlığı 2 mm olan yağ tabakası (μ = 0,8 Pa·s) üzerinde 2 m/s hızla çekiliyor.
-τ = 0,8·2/0,002 = **800 Pa**; F = 800·0,5 = **400 N**.
+τ = 0,8·2/0,002 = **800 Pa**; F = 800·0,5 = **400 N**. {{neden: Kalınlığı metreye çevirip Newton viskozite yasasını uygula ¦ Kayma gerilmesini levha alanıyla çarpıp kuvveti bul}}
 
 ### 3.2 Kinematik viskozite
 
 Dinamik viskozitenin yoğunluğa oranına **kinematik viskozite** denir: **ν = μ / ρ** (m²/s). Eski birim: 1 stokes = 10⁻⁴ m²/s.
-20 °C su için μ ≈ 1,0×10⁻³ Pa·s, ν ≈ 1,0×10⁻⁶ m²/s; hava için μ ≈ 1,8×10⁻⁵ Pa·s, ν ≈ 1,5×10⁻⁵ m²/s.
+20 °C su için μ ≈ 1,0×10⁻³ Pa·s, ν ≈ 1,0×10⁻⁶ m²/s; hava için μ ≈ 1,8×10⁻⁵ Pa·s, ν ≈ 1,5×10⁻⁵ m²/s. {{neden: -}}
 
 İlginç bir sonuç: havanın dinamik viskozitesi sudan çok küçük olmasına rağmen kinematik viskozitesi daha büyüktür, çünkü yoğunluğu çok küçüktür.
 
@@ -195,13 +195,13 @@ olduğundan **kavitasyon** oluşur. Bunu önlemek için pompa daha alçağa yerl
 
 Bir levha, iki sabit levha arasında; bir tarafta 1 mm, diğer tarafta 2 mm kalınlığında yağ (μ = 0,5 Pa·s) bulunacak şekilde
 1 m/s hızla çekiliyor. Levhanın alanı 0,5 m². Her iki yüzeydeki viskoz kuvvetler toplanır:
-F = μAV/h₁ + μAV/h₂ = 0,5·0,5·1/0,001 + 0,5·0,5·1/0,002 = 250 + 125 = **375 N**.
+F = μAV/h₁ + μAV/h₂ = 0,5·0,5·1/0,001 + 0,5·0,5·1/0,002 = 250 + 125 = **375 N**. {{neden: Kalınlıkları metreye çevirip iki yüzeyin kuvvetlerini topla}}
 
 ### Örnek B: Kaymalı yatakta sürtünme gücü
 
 Çapı 5 cm, boyu 10 cm olan bir mil, radyal boşluğu 0,1 mm olan kaymalı yatakta 1800 dev/dk ile dönüyor; yağın viskozitesi 0,08 Pa·s.
 ω = 188,5 rad/s; çevresel hız V = ωR ≈ 4,71 m/s; τ = μV/c ≈ 0,08·4,71/0,0001 ≈ 3770 Pa;
-kuvvet F = τ·πDL ≈ 59,2 N; tork T = F·R ≈ 1,48 N·m; kayıp güç Ẇ = Tω ≈ **279 W**.
+kuvvet F = τ·πDL ≈ 59,2 N; tork T = F·R ≈ 1,48 N·m; kayıp güç Ẇ = Tω ≈ **279 W**. {{neden: Devir sayısını radyan bölü saniyeye çevir ¦ Açısal hızı mil yarıçapıyla çarp ¦ Boşluğu metreye çevirip kayma gerilmesini bul ¦ Kayma gerilmesini silindir yan alanıyla çarp ¦ Viskoz kuvveti mil yarıçapıyla çarp ¦ Torku açısal hızla çarp}}
 
 ### Örnek C: Özelliklerin birlikte kullanılması
 
@@ -229,12 +229,12 @@ Sabun köpüğünde ise iç ve dış olmak üzere iki yüzey bulunur; bu nedenle
 
 ## Özet
 
-- ρ = m/V, γ = ρg, SG = ρ/ρ_su; ideal gazda P = ρRT (mutlak P ve T).
-- Newton tipi akışkanda τ = μ du/dy; ince filmde F = μAV/h. Kinematik viskozite ν = μ/ρ.
+- ρ = m/V, γ = ρg, SG = ρ/ρ_su; ideal gazda P = ρRT (mutlak P ve T). {{neden: -}}
+- Newton tipi akışkanda τ = μ du/dy; ince filmde F = μAV/h. Kinematik viskozite ν = μ/ρ. {{neden: -}}
 - Sıvıların viskozitesi sıcaklıkla azalır, gazlarınki artar.
 - Newton tipi olmayan akışkanlar: kayma ile incelen, kalınlaşan, Bingham plastiği; τ = K(du/dy)ⁿ.
 - κ ≈ ΔP/(Δρ/ρ); su için çok büyüktür. Ses hızı: gazda √(kRT), sıvıda √(κ/ρ).
-- Damlada ΔP = 2σ_s/R, köpükte 4σ_s/R; kılcal yükselme h = 2σ_s cos φ/(ρgR).
+- Damlada ΔP = 2σ_s/R, köpükte 4σ_s/R; kılcal yükselme h = 2σ_s cos φ/(ρgR). {{neden: -}}
 - Yerel basınç buhar basıncının altına inerse kavitasyon oluşur.
 
 ## Sınavda nasıl çıkar?

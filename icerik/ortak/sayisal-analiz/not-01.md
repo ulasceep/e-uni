@@ -15,13 +15,13 @@ Bir **matematiksel model**, fiziksel bir sistemin davranışını denklemlerle i
 
 Klasik örnek, havada düşen bir paraşütçüdür. Newton'un ikinci yasası ve hızla orantılı hava direnci kullanılırsa
 
-dv/dt = g − (c/m)·v
+dv/dt = g − (c/m)·v {{neden: Serbest düşüş hareketinin diferansiyel denklemini kur}}
 
 denklemi elde edilir. Burada v hız, g yerçekimi ivmesi, c sürükleme katsayısı, m kütledir. Bu denklemin analitik
 çözümü v(t) = (g·m/c)·(1 − e^(−c·t/m)) biçimindedir. Ancak hava direnci hızın karesiyle orantılı alınırsa ya da c
 zamanla değişirse kapalı çözüm bulmak zorlaşır. Sayısal yaklaşımda türev bir **sonlu fark** ile değiştirilir:
 
-dv/dt ≈ (v(tᵢ₊₁) − v(tᵢ)) / (tᵢ₊₁ − tᵢ)
+dv/dt ≈ (v(tᵢ₊₁) − v(tᵢ)) / (tᵢ₊₁ − tᵢ) {{neden: Türevi ileri sonlu fark yaklaşımıyla değiştir}}
 
 ve buradan v(tᵢ₊₁) = v(tᵢ) + [g − (c/m)·v(tᵢ)]·Δt elde edilir. Bu, 14. haftada göreceğimiz **Euler yöntemidir**. Adım
 Δt küçüldükçe sayısal çözüm analitik çözüme yaklaşır, fakat hesap sayısı artar. Sayısal analizin temel ödünleşimi budur:
@@ -88,7 +88,7 @@ bilimsel gösterim kullanılır: 4,53×10⁴ (3 anlamlı), 4,5300×10⁴ (5 anla
 
 Scarborough (1966), sonucun **en az n anlamlı basamağa** kadar doğru olmasını garanti etmek için şu ölçütü önermiştir:
 
-**εₛ = (0,5 × 10^(2−n)) %**
+**εₛ = (0,5 × 10^(2−n)) %** {{neden: Scarborough ölçütüyle yüzde hata sınırını tanımla}}
 
 | İstenen anlamlı basamak n | εₛ |
 |---|---|
@@ -101,10 +101,10 @@ Scarborough (1966), sonucun **en az n anlamlı basamağa** kadar doğru olmasın
 
 Üstel fonksiyonun Maclaurin serisi:
 
-e^x = 1 + x + x²/2! + x³/3! + x⁴/4! + …
+e^x = 1 + x + x²/2! + x³/3! + x⁴/4! + … {{neden: Üstel fonksiyonun Maclaurin serisi açılımını yaz}}
 
 e^0,5 değerini **3 anlamlı basamak** doğrulukla hesaplayalım. Ölçüt: εₛ = 0,5×10^(2−3) = %0,05. Gerçek değer
-e^0,5 = 1,6487212707 (karşılaştırma için kullanılacak).
+e^0,5 = 1,6487212707 (karşılaştırma için kullanılacak). {{neden: Anlamlı basamak sayısını Scarborough formülünde yerine koy ¦ }}
 
 | Terim sayısı | Sonuç | εₜ (%) | εₐ (%) |
 |---|---|---|---|
@@ -117,7 +117,7 @@ e^0,5 = 1,6487212707 (karşılaştırma için kullanılacak).
 
 İkinci satırda εₐ = (1,5 − 1)/1,5 × 100 = %33,3 bulunur. Altıncı terim eklendiğinde |εₐ| = %0,0158 < %0,05 olur ve
 iterasyon durur. Sonuç **1,648698**'dir ve gerçek değerle en az 3 anlamlı basamak (aslında 5) uyuşur. Tablodan şu
-gözlem çıkar: εₐ her zaman εₜ'den biraz büyüktür; bu, ölçütü **güvenli tarafta** bırakır.
+gözlem çıkar: εₐ her zaman εₜ'den biraz büyüktür; bu, ölçütü **güvenli tarafta** bırakır. {{neden: Ardışık iki tahminle yaklaşık bağıl hatayı belirle}}
 
 ## 4. Hata kaynakları
 
@@ -144,13 +144,13 @@ azalır ama yuvarlama hatası büyür; ikisinin toplamını en küçük yapan bi
 Bilgisayar sayıları **ikili (binary)** sistemde, yani yalnızca 0 ve 1 ile saklar. Onluk tabandaki bir tamsayı, 2'ye
 art arda bölünüp kalanlar sondan başa okunarak ikiliye çevrilir:
 
-13 → 13/2 = 6 kalan 1; 6/2 = 3 kalan 0; 3/2 = 1 kalan 1; 1/2 = 0 kalan 1 ⇒ **13₁₀ = 1101₂**.
+13 → 13/2 = 6 kalan 1; 6/2 = 3 kalan 0; 3/2 = 1 kalan 1; 1/2 = 0 kalan 1 ⇒ **13₁₀ = 1101₂**. {{neden: Sayıyı tabana bölüp ilk kalanı kaydet ¦ Bölümü tekrar ikiye bölüp kalanı yaz ¦ Yeni bölümü ikiye bölüp kalanı kaydet ¦ Bölüm sıfır olana dek bölmeyi sürdür ¦ Kalanları sondan başa sıralayarak ikili sayıyı oluştur}}
 
-Kontrol: 1·2³ + 1·2² + 0·2¹ + 1·2⁰ = 8 + 4 + 0 + 1 = 13.
+Kontrol: 1·2³ + 1·2² + 0·2¹ + 1·2⁰ = 8 + 4 + 0 + 1 = 13. {{neden: Basamak değerlerini ikinin kuvvetleriyle çarpıp topla}}
 
 Kesirli kısım için 2 ile art arda çarpılır ve tam kısımlar baştan sona okunur:
 
-0,625 → 0,625·2 = 1,25 (1); 0,25·2 = 0,5 (0); 0,5·2 = 1,0 (1) ⇒ **0,625₁₀ = 0,101₂**.
+0,625 → 0,625·2 = 1,25 (1); 0,25·2 = 0,5 (0); 0,5·2 = 1,0 (1) ⇒ **0,625₁₀ = 0,101₂**. {{neden: Ondalık kısmı ikiyle çarpıp tam kısmı al ¦ Kalan ondalık kısmı tekrar ikiyle çarp ¦ Ondalık kısım sıfırlanana dek çarpmayı sürdür ¦ Tam kısımları sırayla yazarak ikili kesri oluştur}}
 
 0,1 ise ikili tabanda **sonsuz devirli** bir kesirdir: 0,1₁₀ = 0,0001100110011…₂. Bu yüzden bilgisayar 0,1'i tam olarak
 saklayamaz. Pek çok dilde 0,1 + 0,2 işleminin 0,30000000000000004 vermesi ve "0,1 + 0,2 == 0,3" karşılaştırmasının
@@ -175,7 +175,7 @@ Tamsayılar aralık içinde **tam** saklanır, yuvarlama hatası yoktur.
 
 Gerçel sayılar bilimsel gösterime benzer biçimde saklanır:
 
-**x = ± m × b^e**
+**x = ± m × b^e** {{neden: Sayıyı mantis, taban ve üs biçiminde göster}}
 
 Burada m **mantis** (anlamlı kısım), b taban, e **üs**tür. Mantis **normalize** edilir: onluk tabanda 1 ≤ m < 10 (ya da
 0,1 ≤ m < 1 kuralı), ikili tabanda baştaki basamak her zaman 1 olacak biçimde. İkili tabanda baştaki 1 her zaman var
@@ -193,8 +193,8 @@ Değer şu formülle çözülür: x = (−1)^s × 1,f × 2^(E − bias).
 **Örnek 2.** −6,25 sayısını tek duyarlıkta yazalım.
 
 1. İşaret negatif: s = 1.
-2. 6,25 = 110,01₂ = 1,1001₂ × 2².
-3. Saklanan üs: E = 2 + 127 = 129 = 10000001₂.
+2. 6,25 = 110,01₂ = 1,1001₂ × 2². {{neden: Onluk sayıyı ikiliye çevirip virgülü kaydırarak normalize et}}
+3. Saklanan üs: E = 2 + 127 = 129 = 10000001₂. {{neden: Gerçek üsse tek duyarlık bias değerini ekle}}
 4. Kesir (gizli bit hariç): 1001 ardından 19 sıfır.
 5. Bit dizisi: 1 | 10000001 | 10010000000000000000000 ⇒ onaltılık **C0C80000**.
 
@@ -237,7 +237,7 @@ birimdir ve işaret değişebildiği için birikme daha yavaştır. Kesmede bağ
 
 Üç anlamlı basamaklı onluk bir makine düşünelim (her ara sonuç 3 basamağa yuvarlanıyor):
 
-- 1,23×10³ + 4,56×10⁰ = 1230 + 4,56 = 1234,56 → **1,23×10³**. Küçük sayının katkısı tamamen kaybolmuştur. Büyük ve
+- 1,23×10³ + 4,56×10⁰ = 1230 + 4,56 = 1234,56 → **1,23×10³**. Küçük sayının katkısı tamamen kaybolmuştur. Büyük ve {{neden: Üsleri eşitleyip topladıktan sonra anlamlı basamak sayısına yuvarla}}
   küçük sayıların toplanması bu tür kayıplara yol açar.
 - 0,1 değerini tek duyarlıkla 10 000 kez toplamak tam 1000 yerine yaklaşık 999,9029 verir. Her toplamada küçük bir
   yuvarlama hatası yapılır ve hata **birikir**. Çözüm: çift duyarlık kullanmak ya da küçük sayıları önce toplamak
@@ -267,7 +267,7 @@ mutlak hata |x − x_eski| ölçütü kullanılmalıdır; aksi halde sıfıra b�
 ## 8. İkinci çözümlü örnek: cos(0,3) ve durdurma ölçütü
 
 cos x = 1 − x²/2! + x⁴/4! − x⁶/6! + … serisiyle cos(0,3)'ü **4 anlamlı basamak** doğrulukla hesaplayalım.
-εₛ = 0,5×10^(2−4) = %0,005. Gerçek değer 0,9553364891.
+εₛ = 0,5×10^(2−4) = %0,005. Gerçek değer 0,9553364891. {{neden: İstenen anlamlı basamak için Scarborough sınırını belirle}}
 
 | Terim | Sonuç | εₜ (%) | εₐ (%) |
 |---|---|---|---|
@@ -288,7 +288,7 @@ Alterne (işaret değiştiren) serilerde kesme hatası, atılan ilk terimin mutl
   εₐ = (yeni − eski)/yeni × %100.
 - n anlamlı basamak doğruluk için durdurma ölçütü **εₛ = 0,5×10^(2−n) %** (Scarborough).
 - Hata kaynakları: yuvarlama, kesme, model, veri belirsizliği ve kaba hatalar.
-- IEEE 754 tek duyarlık: 1+8+23 bit, bias 127, ε ≈ 1,19×10⁻⁷; çift duyarlık: 1+11+52 bit, bias 1023, ε ≈ 2,22×10⁻¹⁶.
+- IEEE 754 tek duyarlık: 1+8+23 bit, bias 127, ε ≈ 1,19×10⁻⁷; çift duyarlık: 1+11+52 bit, bias 1023, ε ≈ 2,22×10⁻¹⁶. {{neden: -}}
 - 0,1 gibi onluk kesirler ikili tabanda tam temsil edilemez; kayan nokta sayıları eşitlikle karşılaştırılmaz.
 - Kesmede bağıl hata sınırı ε_mak, yuvarlamada ε_mak/2'dir. Büyük ile küçük sayıyı toplamak ve yakın sayıları çıkarmak
   anlamlı basamak kaybına yol açar.

@@ -92,7 +92,7 @@ Kuvvet kuralı yalnızca tam sayı üsler için değil, **her gerçel üs** içi
 
 "Payın türevi çarpı payda, eksi pay çarpı paydanın türevi; bölü paydanın karesi."
 
-**Örnek:** f(x) = (x² + 1) / (x − 1)
+**Örnek:** f(x) = (x² + 1) / (x − 1) {{neden: -}}
 
 f′(x) = [2x · (x − 1) − (x² + 1) · 1] / (x − 1)² = (2x² − 2x − x² − 1) / (x − 1)² = **(x² − 2x − 1) / (x − 1)²** {{neden: Bölüm kuralını uygula, paydaki parantezleri aç ve benzer terimleri topla}}
 
@@ -135,16 +135,16 @@ normal eğimi = −1 / f′(x₀)      (f′(x₀) ≠ 0)
 ```
 
 **Örnek:** f(x) = x² − 4x, x = 3. Nokta (3, −3), teğet eğimi f′(3) = 2, normal eğimi −1/2.
-Normal: y + 3 = −(1/2)(x − 3) ⇒ **y = −x/2 − 3/2**.
+Normal: y + 3 = −(1/2)(x − 3) ⇒ **y = −x/2 − 3/2**. {{neden:  ¦ Normal eğimi, diklikten dolayı teğet eğiminin negatif tersidir ¦ Nokta ve normal eğimini doğru denklemine yerleştir ¦ Parantezi aç ve y terimini yalnız bırak}}
 
 > ⚠️ Teğet yatay ise (f′(x₀) = 0) normal düşeydir: denklemi x = x₀ olur.
 
 ## 8. En sık yapılan hatalar
 
-1. **(f · g)′ = f′ · g′ sanmak.** Doğrusu: f′ · g + f · g′.
+1. **(f · g)′ = f′ · g′ sanmak.** Doğrusu: f′ · g + f · g′. {{neden: -}}
 2. **Bölüm kuralında sırayı ters yazmak.** Doğrusu: f′ · g − f · g′ (önce payın türevi).
-3. **Üstel fonksiyona kuvvet kuralı uygulamak.** (eˣ)′ = x · eˣ⁻¹ yanlıştır; doğrusu (eˣ)′ = eˣ. Kuvvet kuralı yalnızca **taban değişken, üs sabit** iken geçerlidir.
-4. **(cos x)′ işaretini unutmak.** (cos x)′ = −sin x.
+3. **Üstel fonksiyona kuvvet kuralı uygulamak.** (eˣ)′ = x · eˣ⁻¹ yanlıştır; doğrusu (eˣ)′ = eˣ. Kuvvet kuralı yalnızca **taban değişken, üs sabit** iken geçerlidir. {{neden: -}}
+4. **(cos x)′ işaretini unutmak.** (cos x)′ = −sin x. {{neden: -}}
 5. **Sabitin türevini sıfır yazmamak.** (π²)′ = 0, (ln 5)′ = 0; bunlar sayıdır.
 
 ## 9. Sınav tarzı çözümlü sorular
@@ -170,7 +170,7 @@ y = (2x + 1) / (x² + 3) eğrisinin x = 1 noktasındaki teğet doğrusunu bulunu
 - Türev = anlık değişim hızı = teğetin eğimi; tanımı f′(x) = lim (h → 0) [f(x + h) − f(x)] / h.
 - Türevlenebilir ⇒ sürekli; sürekli ⇏ türevlenebilir (|x| örneği).
 - Kuvvet: (xⁿ)′ = n · xⁿ⁻¹ · Çarpım: f′g + fg′ · Bölüm: (f′g − fg′) / g².
-- (sin x)′ = cos x, (cos x)′ = −sin x, (eˣ)′ = eˣ, (ln x)′ = 1/x.
+- (sin x)′ = cos x, (cos x)′ = −sin x, (eˣ)′ = eˣ, (ln x)′ = 1/x. {{neden: -}}
 - İkinci türev = değişim hızının değişim hızı (konum → hız → ivme); normal doğrusunun eğimi −1 / f′(x₀).
 
 **Gelecek hafta:** iç içe (bileşke) fonksiyonların türevi için **zincir kuralı** ve kapalı türev.

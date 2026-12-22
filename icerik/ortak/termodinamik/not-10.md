@@ -37,22 +37,22 @@ Bu ölçek maddeden bağımsızdır ve ideal gaz ölçeğiyle aynıdır.
 
 ## 5. Carnot ısı makinesi, soğutucu ve ısı pompası
 
-- **η_tr = η_Carnot = 1 − T_L/T_H** (sıcaklıklar **K**!).
-- **COP_R,tr = 1/(T_H/T_L − 1) = T_L/(T_H − T_L)**.
-- **COP_HP,tr = 1/(1 − T_L/T_H) = T_H/(T_H − T_L)**.
+- **η_tr = η_Carnot = 1 − T_L/T_H** (sıcaklıklar **K**!). {{neden: Tersinir çevrimde ısı oranı yerine mutlak sıcaklık oranını yaz}}
+- **COP_R,tr = 1/(T_H/T_L − 1) = T_L/(T_H − T_L)**. {{neden: Pay ve paydayı T_L ile çarparak sadeleştir}}
+- **COP_HP,tr = 1/(1 − T_L/T_H) = T_H/(T_H − T_L)**. {{neden: Pay ve paydayı T_H ile çarparak sadeleştir}}
 
 Bir çevrimin değerlendirilmesi (ısı makinesi):
 - η < η_tr ⇒ **tersinmez** (gerçek, mümkün),
-- η = η_tr ⇒ tersinir (ideal),
+- η = η_tr ⇒ tersinir (ideal), {{neden:  ¦ Carnot sınırına ulaşan makine tersinmezlik içermez}}
 - η > η_tr ⇒ **imkânsız**.
 Soğutucu ve ısı pompası için COP ile aynı karşılaştırma yapılır.
 
 Örnekler:
 - 1000 K ile 300 K arasında: η_tr = **%70**. 500 kJ alırsa en fazla 350 kJ iş.
-- Jeotermal kaynak 140 °C, çevre 20 °C ⇒ η_tr ≈ **%29**. Okyanus ısıl enerjisi 25 °C/5 °C ⇒ ≈ **%6,7**.
-- Buzdolabı −5 °C iç, 25 °C mutfak ⇒ COP_R,tr ≈ **8,94**.
-- Isı pompası 21 °C ev, −5 °C dış hava ⇒ COP_HP,tr ≈ **11,3**; ev 30 kW kaybediyorsa en az ≈ **2,65 kW** iş.
-- İddia: −20 °C'yi 25 °C'lik ortamda COP = 6 ile koruyan dondurucu ⇒ COP_tr = 253,15/45 ≈ 5,63 < 6 ⇒ **imkânsız**.
+- Jeotermal kaynak 140 °C, çevre 20 °C ⇒ η_tr ≈ **%29**. Okyanus ısıl enerjisi 25 °C/5 °C ⇒ ≈ **%6,7**. {{neden:  ¦ Sıcaklıkları Kelvin'e çevirip Carnot verim formülüne koy ¦  ¦ Sıcaklıkları Kelvin'e çevirip Carnot verim formülüne koy}}
+- Buzdolabı −5 °C iç, 25 °C mutfak ⇒ COP_R,tr ≈ **8,94**. {{neden:  ¦ Sıcaklıkları Kelvin'e çevirip tersinir soğutucu formülüne koy}}
+- Isı pompası 21 °C ev, −5 °C dış hava ⇒ COP_HP,tr ≈ **11,3**; ev 30 kW kaybediyorsa en az ≈ **2,65 kW** iş. {{neden:  ¦ Sıcaklıkları Kelvin'e çevirip tersinir ısı pompası formülüne koy}}
+- İddia: −20 °C'yi 25 °C'lik ortamda COP = 6 ile koruyan dondurucu ⇒ COP_tr = 253,15/45 ≈ 5,63 < 6 ⇒ **imkânsız**. {{neden:  ¦ Tersinir COP üst sınırını Kelvin sıcaklıklarla belirleyip iddia edilenle karşılaştır ¦ Carnot sınırını aşan çevrim ikinci yasaya aykırıdır}}
 
 **Enerjinin niteliği**: aynı ısının yüksek sıcaklıkta olanı daha fazla işe dönüştürülebilir. T_H'yi artırmak verimi T_L'yi
 aynı miktar düşürmekten daha az etkiler; ancak T_L çevre sıcaklığının altına indirilemez.

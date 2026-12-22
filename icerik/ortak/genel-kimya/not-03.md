@@ -15,7 +15,7 @@ bulmayı, **yanma analizini**, **yükseltgenme basamaklarını** ve **adlandırm
 
 ## 2. Mol kütlesi ve yüzde bileşim
 
-**Mol kütlesi** formüldeki atom kütlelerinin toplamıdır: M(H₂SO₄) = 2(1,008) + 32,06 + 4(16,00) = **98,07 g/mol**.
+**Mol kütlesi** formüldeki atom kütlelerinin toplamıdır: M(H₂SO₄) = 2(1,008) + 32,06 + 4(16,00) = **98,07 g/mol**. {{neden: -}}
 
 **Kütle yüzdesi** = (formüldeki atom sayısı × atom kütlesi)/M × 100.
 Glikoz (M = 180,16 g/mol) için: C: 72,07/180,16 = **%40,00**, H: **%6,71**, O: **%53,29**.
@@ -34,24 +34,24 @@ Glikoz (M = 180,16 g/mol) için: C: 72,07/180,16 = **%40,00**, H: **%6,71**, O: 
 
 **Örnek (nikotin):** %74,0 C, %8,7 H, %17,3 N.
 - Moller: C 6,16; H 8,63; N 1,235.
-- En küçüğe bölününce oran ≈ 5 : 7 : 1 ⇒ kaba formül **C₅H₇N** (81,1 g/mol).
-- M = 162 g/mol verilmişse n = 2 ⇒ molekül formülü **C₁₀H₁₄N₂**.
+- En küçüğe bölününce oran ≈ 5 : 7 : 1 ⇒ kaba formül **C₅H₇N** (81,1 g/mol). {{neden:  ¦ Tam sayı oranlarını alt indis yap, atom kütlelerini topla}}
+- M = 162 g/mol verilmişse n = 2 ⇒ molekül formülü **C₁₀H₁₄N₂**. {{neden: Verilen mol kütlesini kaba formül kütlesine bölerek kat sayısını bul ¦ Kaba formüldeki tüm alt indisleri n ile çarp}}
 
 ## 4. Yanma analizi
 
 C, H ve O içeren bir bileşik yakılır. Bütün C, CO₂'ye; bütün H, H₂O'ya dönüşür.
-- m_C = m(CO₂) × 12,01/44,01
-- m_H = m(H₂O) × 2,016/18,02
+- m_C = m(CO₂) × 12,01/44,01 {{neden: CO₂ kütlesini karbonun CO₂ içindeki kütle kesriyle çarp}}
+- m_H = m(H₂O) × 2,016/18,02 {{neden: H₂O kütlesini hidrojenin su içindeki kütle kesriyle çarp}}
 - m_O = m(örnek) − m_C − m_H (O farktan bulunur).
 
 **Örnek (C vitamini):** 1,000 g örnek yakılınca 1,4994 g CO₂ ve 0,4091 g H₂O oluşuyor.
 - Kütleler: m_C = 0,4092 g, m_H = 0,0458 g, m_O = 0,5450 g.
 - Moller: C 0,03407; H 0,0454; O 0,03406. Oran 1 : 1,333 : 1 ⇒ ×3 ⇒ kaba formül **C₃H₄O₃** (88,06 g/mol).
-- M = 176 g/mol ⇒ molekül formülü **C₆H₈O₆**.
+- M = 176 g/mol ⇒ molekül formülü **C₆H₈O₆**. {{neden:  ¦ Mol kütlesini kaba formül kütlesine bölüp alt indisleri genişlet}}
 
 **Hidratlar:** 2,500 g CuSO₄·xH₂O ısıtılınca 1,598 g susuz CuSO₄ kalıyor.
-- Su = 0,902 g = 0,05007 mol; CuSO₄ = 1,598/159,6 = 0,01001 mol.
-- x = 0,05007/0,01001 = **5** ⇒ CuSO₄·5H₂O.
+- Su = 0,902 g = 0,05007 mol; CuSO₄ = 1,598/159,6 = 0,01001 mol. {{neden: Su kütlesini suyun mol kütlesine böl ¦ Susuz tuz kütlesini mol kütlesine böl}}
+- x = 0,05007/0,01001 = **5** ⇒ CuSO₄·5H₂O. {{neden: Suyun mol sayısını susuz tuzun mol sayısına oranla ¦ Bulunan mol oranını hidrat suyunun katsayısı olarak yaz}}
 
 ## 5. Yükseltgenme basamakları
 
@@ -64,7 +64,7 @@ C, H ve O içeren bir bileşik yakılır. Bütün C, CO₂'ye; bütün H, H₂O'
 - Nötr bileşikte toplam 0; çok atomlu iyonda toplam iyon yükü.
 
 **Örnekler:**
-- H₂SO₄'te S: 2(+1) + S + 4(−2) = 0 ⇒ **+6**.
+- H₂SO₄'te S: 2(+1) + S + 4(−2) = 0 ⇒ **+6**. {{neden: Nötr molekülde yükseltgenme basamakları toplamını sıfıra eşitle ¦ Denklemden S atomunun yükseltgenme basamağını çek}}
 - K₂Cr₂O₇'de Cr: **+6**.
 - KMnO₄'te Mn: **+7**.
 - NH₄⁺'te N: **−3**.

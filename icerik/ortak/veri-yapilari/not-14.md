@@ -45,7 +45,7 @@ for (int i = 1; i < n; i++) {
 
 Böl-yönet: diziyi ikiye böl, iki yarıyı özyinelemeyle sırala, iki sıralı yarıyı **birleştir** (merge).
 
-T(n) = 2T(n/2) + O(n) ⇒ **O(n log n)** her durumda.
+T(n) = 2T(n/2) + O(n) ⇒ **O(n log n)** her durumda. {{neden: Diziyi ikiye bölüp doğrusal zamanda birleştirerek yineleme bağıntısını kur ¦ Ana Teorem eşitlik durumundan her durum için karmaşıklığı elde et}}
 
 [38, 27, 43, 3, 9, 82, 10]:
 

@@ -86,7 +86,7 @@ Düşey şerit: dA = x² dx.
 - Q_y = ∫₀² x·x² dx = x⁴/4 |₀² = 4 m³ ⇒ x̄ = 4/(8/3) = **1,5 m** {{neden: Düşey şerit alanını x uzaklığıyla çarpıp integre ederek Q_y statik momentini bul ¦ Q_y statik momentini toplam A alanına bölerek x̄ koordinatını bul}}
 - Q_x = ∫₀² (x²/2)·x² dx = x⁵/10 |₀² = 3,2 m³ ⇒ ȳ = 3,2/(8/3) = **1,2 m** {{neden: Düşey şeridin orta yüksekliğini alanıyla çarpıp integre ederek Q_x momentini bul ¦ Q_x statik momentini toplam A alanına bölerek ȳ koordinatını bul}}
 
-Sağlama: Tablodaki formül x̄ = 3a/4 = 3·2/4 = 1,5 m ve ȳ = 3h/10 = 3·4/10 = 1,2 m verir.
+Sağlama: Tablodaki formül x̄ = 3a/4 = 3·2/4 = 1,5 m ve ȳ = 3h/10 = 3·4/10 = 1,2 m verir. {{neden: -}}
 
 Yorum: Alanın büyük kısmı sağ tarafta toplandığı için x̄, aralığın ortasından (1 m) sağa kaymıştır; aynı nedenle ȳ, en büyük yüksekliğin (4 m) yarısından küçüktür.
 

@@ -22,7 +22,7 @@ ve mikroişlemci. Bu hafta bu gelişmeleri **kronolojik olarak** ve "hangi fikir
 **Fark yöntemi** (Babbage'ın Fark Makinesi'nin ilkesi): n. dereceden bir polinomun eşit aralıklı değerlerinin n. farkları sabittir;
 bu yüzden tablo yalnızca **toplama** işlemiyle üretilebilir.
 Örnek: p(x) = x² + x + 41 ⇒ değerler 41, 43, 47, 53, 61, … birinci farklar 2, 4, 6, 8, … ikinci farklar hep 2.
-Sonraki değer: 61 + (8 + 2) = 71.
+Sonraki değer: 61 + (8 + 2) = 71. {{neden:  ¦ Sabit ikinci farkı son birinci farka ekleyip sonraki polinom değerini üret}}
 
 ## 2. Kuramsal temeller
 
@@ -58,10 +58,10 @@ yazıp durur. 1011 → 1100; 111 → 1000.
 
 **Gordon Moore** (1965; 1975'te güncelledi): bir yongadaki transistör sayısı yaklaşık **iki yılda bir iki katına** çıkar.
 
-**N(t) = N₀ · 2^{(t − t₀)/2}**.
+**N(t) = N₀ · 2^{(t − t₀)/2}**. {{neden: -}}
 
 Örnek: Intel 4004 (1971) ~2300 transistör ⇒ 2021'de 2300 · 2²⁵ ≈ **7,7 · 10¹⁰** (77 milyar) — gerçek en büyük yongaların mertebesiyle
-uyumlu. 1 milyar transistöre ulaşma: 2 · log₂(10⁹/2300) ≈ 37,5 yıl ⇒ yaklaşık 2008.
+uyumlu. 1 milyar transistöre ulaşma: 2 · log₂(10⁹/2300) ≈ 37,5 yıl ⇒ yaklaşık 2008. {{neden:  ¦ Geçen süreyi iki yıllık dönemlere bölüp Moore yasasında yerine koy ¦ Üstel denklemi t için çözmek üzere ikilik logaritma al ¦ Bulunan süreyi başlangıç yılına ekle}}
 
 > ⚠️ Moore yasası bir doğa yasası değil, sektörel bir gözlem ve yol haritasıdır; fiziksel sınırlar nedeniyle son yıllarda yavaşlamıştır.
 

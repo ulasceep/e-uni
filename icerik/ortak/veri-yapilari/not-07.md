@@ -23,7 +23,7 @@ int topla(int a[], int n) {            // T(n) = T(n − 1) + c
 }
 ```
 
-Açarak çözme: T(n) = T(n − 1) + c = T(n − 2) + 2c = … = T(0) + n·c ⇒ **O(n)**.
+Açarak çözme: T(n) = T(n − 1) + c = T(n − 2) + 2c = … = T(0) + n·c ⇒ **O(n)**. {{neden: Yineleme bağıntısını taban duruma ulaşana kadar art arda yerine koy ¦ Sabit katsayı ve T(0) terimini atarak doğrusal karmaşıklığı yaz}}
 
 ## 3. Sık görülen bağıntılar
 
@@ -41,7 +41,7 @@ Açarak çözme: T(n) = T(n − 1) + c = T(n − 2) + 2c = … = T(0) + n·c ⇒
 ### Örnek: T(n) = 2T(n/2) + n, T(1) = 1
 
 Özyineleme ağacı: her seviyede toplam iş n, seviye sayısı log₂n + 1 ⇒ T(n) = n log₂n + n ⇒ **O(n log n)**.
-n = 8 için T = 8 · 3 + 8 = 32; n = 16 için 16 · 4 + 16 = 80.
+n = 8 için T = 8 · 3 + 8 = 32; n = 16 için 16 · 4 + 16 = 80. {{neden: Her seviyedeki işi özyineleme ağacının toplam seviye sayısıyla çarp ¦ Baskın terimi seçerek asimptotik karmaşıklığı belirle ¦ Elde edilen kapalı formülde n değerini yerine koy ¦ Aynı kapalı formülde yeni n değerini yerine koy}}
 
 ### Ana teorem (Master Theorem) — basit hâli
 
@@ -53,9 +53,9 @@ T(n) = a·T(n/b) + Θ(nᵈ) için (a ≥ 1, b > 1):
 | d = log_b a | Θ(nᵈ log n) |
 | d < log_b a | Θ(n^(log_b a)) |
 
-- Merge sort: a = 2, b = 2, d = 1 → log₂2 = 1 = d ⇒ Θ(n log n).
-- İkili arama: a = 1, b = 2, d = 0 → log₂1 = 0 = d ⇒ Θ(log n).
-- T(n) = 2T(n/2) + 1: d = 0 < 1 ⇒ Θ(n).
+- Merge sort: a = 2, b = 2, d = 1 → log₂2 = 1 = d ⇒ Θ(n log n). {{neden: Ana teorem parametrelerini belirleyip log_b(a) ile d değerini karşılaştır ¦ Eşitlik durumu geçerli olduğu için Ana Teorem kuralını uygula}}
+- İkili arama: a = 1, b = 2, d = 0 → log₂1 = 0 = d ⇒ Θ(log n). {{neden: Ana teorem parametrelerini belirleyip log_b(a) ile d değerini karşılaştır ¦ Eşitlik durumu geçerli olduğu için Ana Teorem kuralını uygula}}
+- T(n) = 2T(n/2) + 1: d = 0 < 1 ⇒ Θ(n). {{neden: Birleştirme maliyeti derecesini log_b(a) değeriyle karşılaştır ¦ d küçük olduğu için Ana Teorem yaprak baskın durumunu uygula}}
 
 ## 4. Böl ve yönet (divide and conquer)
 
@@ -75,7 +75,7 @@ int ara(int a[], int lo, int hi, int x) {
 }
 ```
 
-T(n) = T(n/2) + O(1) ⇒ O(log n). 16 elemanlı {1, 3, 5, …, 31} dizisinde 25 dört çağrıda bulunur; olmayan 4 için beş çağrıdan sonra −1 döner.
+T(n) = T(n/2) + O(1) ⇒ O(log n). 16 elemanlı {1, 3, 5, …, 31} dizisinde 25 dört çağrıda bulunur; olmayan 4 için beş çağrıdan sonra −1 döner. {{neden: Her adımda arama aralığı yarıya indiği için yineleme bağıntısını kur ¦ Ana Teorem veya açarak çözmeyle logaritmik karmaşıklığı elde et}}
 
 ### En büyük eleman (böl ve yönet)
 
@@ -88,7 +88,7 @@ int enb(int a[], int l, int r) {
 }
 ```
 
-T(n) = 2T(n/2) + O(1) ⇒ O(n) — doğrusal aramayla aynı, ama paralel çalıştırmaya uygundur.
+T(n) = 2T(n/2) + O(1) ⇒ O(n) — doğrusal aramayla aynı, ama paralel çalıştırmaya uygundur. {{neden: Diziyi iki yarıya bölüp sonuçları sabit zamanda karşılaştırarak bağıntıyı kur ¦ Ana Teorem yaprak baskın durumuyla doğrusal karmaşıklığı bul}}
 
 ### Hızlı üs
 
@@ -100,7 +100,7 @@ long us(long b, int e) {
 }
 ```
 
-T(e) = T(e/2) + O(1) ⇒ O(log e). 2¹³ için yalnızca 5 çağrı (e: 13, 6, 3, 1, 0); basit yöntem 14 çağrı yapar.
+T(e) = T(e/2) + O(1) ⇒ O(log e). 2¹³ için yalnızca 5 çağrı (e: 13, 6, 3, 1, 0); basit yöntem 14 çağrı yapar. {{neden: Her çağrıda üs yarıya düştüğü için yineleme bağıntısını kur ¦ Üssün yarılanmasından logaritmik çağrı sayısını elde et}}
 
 > ⚠️ `us(b, e/2) * us(b, e/2)` yazmak (h'yi saklamadan) T(e) = 2T(e/2) + O(1) = O(e) yapar; kazanç kaybolur.
 

@@ -39,7 +39,7 @@ Karbonhidratlar yeryüzünde en bol bulunan biyomoleküllerdir. İnsan beslenmes
 ### Kiral karbon ve D/L serileri
 
 - Dihidroksiaseton dışındaki tüm monosakkaritler en az bir **kiral (asimetrik) karbon** taşır ve bu nedenle stereoizomer biçimlerde bulunur.
-- **n kiral merkezi** olan bir molekülün **2ⁿ stereoizomeri** vardır. Aldoheksozların 4 kiral karbonu vardır: 2⁴ = **16 stereoizomer** (8 D, 8 L). Ketoheksozların 3 kiral karbonu vardır: 2³ = **8 stereoizomer**.
+- **n kiral merkezi** olan bir molekülün **2ⁿ stereoizomeri** vardır. Aldoheksozların 4 kiral karbonu vardır: 2⁴ = **16 stereoizomer** (8 D, 8 L). Ketoheksozların 3 kiral karbonu vardır: 2³ = **8 stereoizomer**. {{neden: Kiral karbon sayısını üstel stereoizomer kuralında üs olarak yaz ¦ Kiral karbon sayısını üstel stereoizomer kuralında üs olarak yaz}}
 - **D ve L** gösterimi, karbonil grubundan **en uzaktaki kiral karbona** (heksozlarda C5) göre verilir. Fischer gösteriminde bu karbondaki –OH **sağda** ise şeker **D**, **solda** ise **L** serisindendir. Başvuru molekülü gliseraldehittir.
 - Canlılardaki şekerlerin çoğu **D-biçimindedir** (D-glukoz, D-fruktoz, D-riboz). Aminoasitlerde ise L-biçim baskındır.
 
@@ -139,7 +139,7 @@ Yaygın kabul gören tanı ölçütleri (Amerikan Diyabet Derneği ve benzeri k�
 | Rastgele glukoz (klasik belirtilerle birlikte) | | | **≥ 200 mg/dL** |
 
 - **Hipoglisemi**: kan glukozu **< 70 mg/dL** düzeyi genellikle uyarı sınırı olarak kabul edilir.
-- **Birim dönüşümü**: glukoz için mg/dL ÷ 18 ≈ mmol/L (glukozun molekül kütlesi 180 g/mol). Örnek: 126 mg/dL ÷ 18 = **7,0 mmol/L**; 99 mg/dL ÷ 18 = **5,5 mmol/L**.
+- **Birim dönüşümü**: glukoz için mg/dL ÷ 18 ≈ mmol/L (glukozun molekül kütlesi 180 g/mol). Örnek: 126 mg/dL ÷ 18 = **7,0 mmol/L**; 99 mg/dL ÷ 18 = **5,5 mmol/L**. {{neden:  ¦ Glukoz değerini dönüşüm katsayısına bölerek mmol/L birimine çevir ¦ Glukoz değerini dönüşüm katsayısına bölerek mmol/L birimine çevir}}
 - **Böbrek eşiği**: kan glukozu yaklaşık **180 mg/dL**'yi aştığında böbrek tübüllerinin geri emilim kapasitesi aşılır ve glukoz idrara çıkar (**glukozüri**). Glukoz ozmotik olarak suyu da beraberinde götürür; diyabette poliüri ve susuzluk bu yüzden görülür.
 
 > ⚠️ Kılcal (parmak ucu) kan ile venöz plazma glukozu arasında küçük farklar olabilir ve glukometreler tanı koymak için değil izlem için kullanılır. Tanı, laboratuvarda ölçülen venöz plazma değerleriyle konur.
@@ -188,7 +188,7 @@ Glukoz ve diğer indirgeyici şekerler, açık zincir biçimlerindeki karbonil g
 
 **Örnek 3 - Birim dönüşümü.** Glukometre 3,5 mmol/L gösteriyor. 3,5 × 18 = **63 mg/dL**; bu değer 70 mg/dL'nin altında olduğundan hipoglisemi uyarı aralığındadır ve hastanın belirtileri değerlendirilerek kurum protokolüne göre hemen girişim yapılmalıdır.
 
-**Örnek 4 - Dekstroz miktarı.** 250 mL %5 dekstroz çözeltisinde 250 × 0,05 = **12,5 g** dekstroz bulunur; enerji değeri yaklaşık 12,5 × 3,4 = **42,5 kcal**'dir.
+**Örnek 4 - Dekstroz miktarı.** 250 mL %5 dekstroz çözeltisinde 250 × 0,05 = **12,5 g** dekstroz bulunur; enerji değeri yaklaşık 12,5 × 3,4 = **42,5 kcal**'dir. {{neden: Çözelti hacmini ağırlık-hacim yüzde oranıyla çarparak dekstroz kütlesini bul ¦ Dekstroz kütlesini gram başına enerji katsayısıyla çarp}}
 
 > ⚠️ Sınavda sık yapılan hata: "Tüm disakkaritler indirgeyicidir" ya da "Ketozlar indirgeyici değildir" demek. İndirgeyici özelliği belirleyen, şekerin aldoz veya ketoz olması değil, **serbest bir anomerik karbon** bulunup bulunmamasıdır.
 

@@ -38,12 +38,12 @@ Giriş: BCD rakamı ABCD (0–9), çıkış: wxyz = ABCD + 3. Girişler 10–15 
 | 1001 (9) | 1100 |
 
 K-map sonuçları (d(10–15) ile):
-- **w = A + BC + BD**
-- **x = B'C + B'D + BC'D'**
-- **y = CD + C'D'** = (C ⊕ D)'
-- **z = D'**
+- **w = A + BC + BD** {{neden: Doğruluk tablosundan w çıkışı için Karnaugh sadeleştirmesi yap}}
+- **x = B'C + B'D + BC'D'** {{neden: Doğruluk tablosundan x çıkışı için Karnaugh sadeleştirmesi yap}}
+- **y = CD + C'D'** = (C ⊕ D)' {{neden: Karnaugh sonucunu XNOR özdeşliğiyle daha kompakt yaz}}
+- **z = D'** {{neden: Doğruluk tablosundan z çıkışının D'nin tümleyeni olduğunu gör}}
 
-Ortak terim kullanımı: x = B'(C + D) + B(C + D)' ⇒ x = B ⊕ (C + D); w = A + B(C + D). (C + D) bir kez üretilip paylaşılır.
+Ortak terim kullanımı: x = B'(C + D) + B(C + D)' ⇒ x = B ⊕ (C + D); w = A + B(C + D). (C + D) bir kez üretilip paylaşılır. {{neden: De Morgan ile ortak paranteze alarak paylaşılan alt ifadeyi çıkar ¦ XOR tanımını uygulayarak ifadeyi tek kapıya indirge ¦ B ortak parantezine alarak aynı alt ifadeyi w için de kullan}}
 
 ## 4. İkili → Gray ve Gray → ikili
 
@@ -67,17 +67,17 @@ Parçalar a (üst), b (sağ üst), c (sağ alt), d (alt), e (sol alt), f (sol ü
 ## 6. 2 bitlik çarpıcı
 
 A = A₁A₀, B = B₁B₀, çarpım P = P₃P₂P₁P₀ (en büyük 3 · 3 = 9 = 1001).
-- **P₀ = A₀B₀**
+- **P₀ = A₀B₀** {{neden: En düşük anlamlı çarpım bitini doğrudan AND kapısıyla üret}}
 - **P₁ = A₁B₀ ⊕ A₀B₁** (kısmi çarpımların toplamı; yarım toplayıcı toplamı)
-- **P₂ = A₁B₁ ⊕ (A₁B₀ · A₀B₁)** (elde)
-- **P₃ = A₁A₀B₁B₀**
+- **P₂ = A₁B₁ ⊕ (A₁B₀ · A₀B₁)** (elde) {{neden: Kısmi çarpımla önceki basamaktan gelen eldeyi XOR ile topla}}
+- **P₃ = A₁A₀B₁B₀** {{neden: En yüksek bit yalnızca önceki basamaktan gelen eldeyle bir olur}}
 
 Dizi çarpıcı: 4 AND (kısmi çarpımlar) + 2 yarım toplayıcı.
 
 ## 7. Diğer sözel örnekler
 
-- **4 bitlik sayı asal mı?** (2, 3, 5, 7, 11, 13) ⇒ F = A'B'C + B'CD + A'BD + BC'D (veya eşdeğer bir çözüm).
-- **Oylama devresi**: 3 kişiden çoğunluk ⇒ M = AB + AC + BC.
+- **4 bitlik sayı asal mı?** (2, 3, 5, 7, 11, 13) ⇒ F = A'B'C + B'CD + A'BD + BC'D (veya eşdeğer bir çözüm). {{neden:  ¦ Asal minterimleri Karnaugh haritasında gruplayarak SOP ifadesini çıkar}}
+- **Oylama devresi**: 3 kişiden çoğunluk ⇒ M = AB + AC + BC. {{neden:  ¦ En az iki girişin bir olduğu tüm ikili çarpımları topla}}
 - **Güvenlik sistemi**: kapı açık (K) ve sistem kurulu (S) ve gece (N) veya pencere açık (W) ve S ⇒ Alarm = S(KN + W).
 
 > 💡 Sözel problemde "ve/veya/değil" ifadelerini önce doğruluk tablosuna dökmek, doğrudan ifade yazmaktan daha güvenlidir.

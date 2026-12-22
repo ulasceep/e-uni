@@ -81,7 +81,7 @@ F, f'nin herhangi bir ters türevi ise:
 
 ## 5. Belirli integralde değişken değiştirme
 
-u = g(x) dönüşümünde **sınırları da dönüştür**: x = a ⇒ u = g(a), x = b ⇒ u = g(b). Böylece sonunda x'e geri dönmeye gerek kalmaz.
+u = g(x) dönüşümünde **sınırları da dönüştür**: x = a ⇒ u = g(a), x = b ⇒ u = g(b). Böylece sonunda x'e geri dönmeye gerek kalmaz. {{neden: -}}
 
 ### Örnek
 

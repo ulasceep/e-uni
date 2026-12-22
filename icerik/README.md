@@ -68,6 +68,7 @@ y = 0 da çözümdür; C = 0 yazınca bu formülden çıkar.
 - `{{neden: 1. adım ¦ 2. adım}}`: tahta bloğu dışındaki işlemlerin (paragraf, liste maddesi, `=` ve `>` satırları) adım açıklamalarıdır; metnin
   en sonunda durur, site her birini kendi adımının üstüne yazar. Elle sayılmaz: `node --no-warnings scripts/neon/neden.mjs 4 <dosya>` ekler.
   Metni sonradan değiştirirseniz bu bölümü silip komutu yeniden çalıştırın (adım sayısı tutmazsa açıklamalar gösterilmez, test de uyarır).
+- `{{neden: -}}`: bakıldı, metin kendini zaten açıklıyor demektir; ekranda görünmez.
 - Tahta aydınlık temada beyaz zemin siyah yazı, karanlık temada siyah zemin beyaz yazıdır; renk yazılmaz, site ayarlar.
 - Tek kısa formül cümle içinde kalabilir. Soru açıklaması (`>`) ve örnek cevapta (`=`) adımlar ` ⇒ ` ile ayrılır; site bunları alt alta dizer.
 

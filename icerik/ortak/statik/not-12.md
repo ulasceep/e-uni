@@ -56,7 +56,7 @@ Bu tanımın önemli bir sonucu şudur: Ağırlığı dışında kuvvet etkimeye
 
 Sürtünme problemleri üç türe ayrılır:
 
-1. **Hareket eşiği bilinmiyor, kuvvetler verilmiş**: Cismin dengede olup olmadığı sorulur. Denge varsayılarak F bulunur ve F ≤ μs·N kontrol edilir. Sağlanmıyorsa cisim kayar ve F = μk·N olur.
+1. **Hareket eşiği bilinmiyor, kuvvetler verilmiş**: Cismin dengede olup olmadığı sorulur. Denge varsayılarak F bulunur ve F ≤ μs·N kontrol edilir. Sağlanmıyorsa cisim kayar ve F = μk·N olur. {{neden: -}}
 2. **Bütün temas yüzeylerinde kayma eşiği**: Bütün yüzeylerde F = μs·N yazılır; bilinmeyen sayısı denge denklemleri ile bu bağıntıların toplamına eşittir.
 3. **Kayma eşiği yalnızca bazı yüzeylerde**: Hangi yüzeyde önce kayma olacağı bilinmez. Olası her kayma (veya devrilme) biçimi ayrı ayrı varsayılır ve gereken en küçük kuvveti veren durum gerçek durumdur.
 

@@ -29,12 +29,12 @@ Bir noktada (bileşim C₀, sıcaklık T) hangi fazlar var, bileşimleri ve oran
 2. **İki faz bölgesinde**: noktadan yatay bir **bağ çizgisi (tie line)** çizilir. Çizginin faz sınırlarını kestiği noktalar
    faz bileşimlerini verir: C_L (sıvı) ve C_α (katı).
 3. **Kaldıraç kuralı** (ağırlık oranları):
-   - **W_L = (C_α − C₀)/(C_α − C_L)**
-   - **W_α = (C₀ − C_L)/(C_α − C_L)**
+   - **W_L = (C_α − C₀)/(C_α − C_L)** {{neden: -}}
+   - **W_α = (C₀ − C_L)/(C_α − C_L)** {{neden: -}}
    - W_L + W_α = 1. Bir fazın oranı, bağ çizgisinin **karşı** kolunun uzunluğuyla orantılıdır.
 
 Örnek (Cu–Ni): C₀ = %35 Ni, 1250 °C'de C_L = %31,5 Ni, C_α = %42,5 Ni ⇒
-W_L = (42,5 − 35)/(42,5 − 31,5) = **0,68**, W_α = **0,32**.
+W_L = (42,5 − 35)/(42,5 − 31,5) = **0,68**, W_α = **0,32**. {{neden:  ¦ Kaldıraç kuralıyla W_L değerini yaz, birden çıkararak W_α değerini elde et}}
 
 Denge dışı (hızlı) soğumada katının merkezi ile kenarı arasında bileşim farkı oluşur: **çekirdekli (cored) yapı**. Isıtınca
 tane sınırları erken erir; homojenleştirme tavı ile giderilir.
@@ -51,13 +51,13 @@ Bileşenler katıda **sınırlı** çözünür; iki katı çözelti (α ve β) v
   - **Ötektik altı/üstü** bileşimlerde: önce **birincil (proötektik)** α (ya da β) katılaşır; ötektik sıcaklıkta kalan sıvı
     ötektik yapıya dönüşür.
 - Pb–Sn örneği (ötektik 183 °C, α sınırı %18,3 Sn, ötektik %61,9 Sn, β sınırı %97,8 Sn), C₀ = %40 Sn:
-  - Ötektiğin hemen üstünde: W_α' (birincil) = (61,9 − 40)/(61,9 − 18,3) = **0,50**; W_L = 0,50. Bu sıvı ötektiğe dönüşür.
-  - Ötektiğin hemen altında toplam α: (97,8 − 40)/(97,8 − 18,3) = **0,73**; ötektik içindeki α = 0,73 − 0,50 = **0,22**.
+  - Ötektiğin hemen üstünde: W_α' (birincil) = (61,9 − 40)/(61,9 − 18,3) = **0,50**; W_L = 0,50. Bu sıvı ötektiğe dönüşür. {{neden: Ötektik bileşimi ile maksimum çözünürlük arasında kaldıraç kuralını uygula ¦ Toplam kütle kesri bir olduğundan W_α' değerini birden çıkar}}
+  - Ötektiğin hemen altında toplam α: (97,8 − 40)/(97,8 − 18,3) = **0,73**; ötektik içindeki α = 0,73 − 0,50 = **0,22**. {{neden: İki katı fazın sınır bileşimleri arasında kaldıraç kuralını uygula ¦ Toplam α kesrinden birincil α' kesrini çıkar}}
 
 ## 5. Gibbs faz kuralı ve diğer değişmez tepkimeler
 
 **Gibbs faz kuralı**: **P + F = C + N**. P: faz sayısı, F: serbestlik derecesi, C: bileşen sayısı, N: bileşim dışı
-değişken sayısı (sıcaklık ve basınç ⇒ 2; basınç sabitse 1).
+değişken sayısı (sıcaklık ve basınç ⇒ 2; basınç sabitse 1). {{neden: -}}
 
 İkili sistemde basınç sabit: F = C − P + 1 = 3 − P.
 - Tek faz bölgesi: F = 2 (sıcaklık ve bileşim bağımsız değiştirilebilir).

@@ -53,7 +53,7 @@ Atriyumların repolarizasyonu, aynı anda oluşan büyük QRS kompleksi içinde 
 **Kalp hızının EKG'den hesaplanması** (standart kâğıt hızı 25 mm/s; bir küçük kare 0,04 s, bir büyük kare 0,20 s):
 
 - Düzenli ritimde: **Kalp hızı = 300 / iki R dalgası arasındaki büyük kare sayısı** veya **1500 / küçük kare sayısı**.
-- Örnek: R-R arası 4 büyük kare → 300/4 = **75/dk**. R-R arası 20 küçük kare → 1500/20 = **75/dk**.
+- Örnek: R-R arası 4 büyük kare → 300/4 = **75/dk**. R-R arası 20 küçük kare → 1500/20 = **75/dk**. {{neden: Dakikadaki büyük kare sayısını R-R aralığındaki büyük kare sayısına böl ¦ Dakikadaki küçük kare sayısını R-R aralığındaki küçük kare sayısına böl}}
 
 Elektrolitler ve EKG: **Hiperkalemide** sivri, uzun T dalgaları görülür; ilerledikçe QRS genişler ve ölümcül ritim bozuklukları gelişebilir. **Hipokalemide** T dalgası düzleşir ve **U dalgası** belirginleşir.
 
@@ -93,7 +93,7 @@ Sol kalp için döngünün evreleri:
 
 - **Atım hacmi (AH, SV)** = DSH − SSH. Örnek: 120 − 50 = **70 mL**.
 - **Ejeksiyon fraksiyonu (EF)** = AH / DSH. Örnek: 70/120 ≈ **%58**. Normal EF yaklaşık %55-70'tir; kalp yetersizliğinin değerlendirilmesinde kullanılır.
-- **Kalp debisi (KD, CO)** = **Kalp hızı × Atım hacmi**. Örnek: 75/dk × 70 mL = 5.250 mL/dk ≈ **5,25 L/dk**. Dinlenen yetişkinde yaklaşık 5 L/dk'dır; ağır egzersizde birkaç katına çıkabilir.
+- **Kalp debisi (KD, CO)** = **Kalp hızı × Atım hacmi**. Örnek: 75/dk × 70 mL = 5.250 mL/dk ≈ **5,25 L/dk**. Dinlenen yetişkinde yaklaşık 5 L/dk'dır; ağır egzersizde birkaç katına çıkabilir. {{neden: Kalp hızıyla atım hacmini çarpıp sonucu mililitreden litreye çevir}}
 - **Kalp indeksi** = KD / vücut yüzey alanı; kişiler arası karşılaştırma için kullanılır.
 
 ### 2.4. Atım hacmini belirleyen etkenler
@@ -120,7 +120,7 @@ Kalp hızı da debiyi etkiler; ancak çok yüksek kalp hızlarında diyastol kı
 - **Sistolik basınç**: ventrikül kasılmasıyla arterde ulaşılan en yüksek basınç.
 - **Diyastolik basınç**: diyastolde arterde ölçülen en düşük basınç; arterlerin elastik geri çekilmesiyle korunur.
 - **Nabız basıncı** = sistolik − diyastolik. Atım hacmi ve arterlerin esnekliğiyle ilişkilidir; yaşlanmayla arterler sertleştikçe nabız basıncı genişler.
-- **Ortalama arter basıncı (OAB, MAP)**: döngü boyunca ortalama basınç; diyastol daha uzun sürdüğü için diyastolik basınca daha yakındır. **OAB ≈ Diyastolik + (Nabız basıncı / 3)**. Örnek: 120/80 mmHg → 80 + 40/3 ≈ **93 mmHg**. 150/90 mmHg → 90 + 60/3 = **110 mmHg**. Organ perfüzyonunun sürdürülmesi için yetişkinde OAB'nin genellikle yaklaşık 60-65 mmHg'nin üzerinde tutulması hedeflenir.
+- **Ortalama arter basıncı (OAB, MAP)**: döngü boyunca ortalama basınç; diyastol daha uzun sürdüğü için diyastolik basınca daha yakındır. **OAB ≈ Diyastolik + (Nabız basıncı / 3)**. Örnek: 120/80 mmHg → 80 + 40/3 ≈ **93 mmHg**. 150/90 mmHg → 90 + 60/3 = **110 mmHg**. Organ perfüzyonunun sürdürülmesi için yetişkinde OAB'nin genellikle yaklaşık 60-65 mmHg'nin üzerinde tutulması hedeflenir. {{neden: Nabız basıncının üçte birini diyastolik basınca ekle ¦ Aynı OAB yaklaşımını yeni sistolik ve diyastolik değerlere uygula}}
 - **Temel denklem**: **OAB ≈ Kalp debisi × Toplam periferik direnç**. Kan basıncını değiştiren her etken bu iki bileşenden birini değiştirir.
 
 Yetişkinde kan basıncı sınıflaması kılavuzlara göre farklılık gösterir. Avrupa kılavuzları muayenehanede tekrarlanan ölçümlerde **140/90 mmHg ve üzerini** hipertansiyon olarak tanımlar; bazı Amerikan kılavuzları ise 130/80 mmHg ve üzerini hipertansiyon kabul eder. 120/80 mmHg'nin altı her iki yaklaşımda da istenen düzeydir.
@@ -240,7 +240,7 @@ Hipovolemik şokta kompansasyon bulguları: sempatik uyarıya bağlı **taşikar
 - Ventrikül AP'sinde Ca²⁺ girişine bağlı plato, uzun refrakter dönem sağlar.
 - EKG: P atriyal depolarizasyon, PR 0,12-0,20 s, QRS ventriküler depolarizasyon (< 0,12 s), T ventriküler repolarizasyon. Kalp hızı = 300/büyük kare.
 - S1 AV kapakların, S2 semilunar kapakların kapanmasıdır.
-- AH = DSH − SSH; EF = AH/DSH (normal yaklaşık %55-70); KD = KH × AH (yaklaşık 5 L/dk).
+- AH = DSH − SSH; EF = AH/DSH (normal yaklaşık %55-70); KD = KH × AH (yaklaşık 5 L/dk). {{neden: Atım hacmi diyastol sonu hacimden sistol sonu hacmin çıkarılmasıyla tanımlanır ¦ Ejeksiyon fraksiyonu atım hacminin diyastol sonu hacme oranıdır ¦ Kalp debisi kalp hızıyla atım hacminin çarpımıyla tanımlanır}}
 - Atım hacmini ön yük (Frank-Starling), ard yük ve kasılabilirlik belirler.
 - Direnç yarıçapın dördüncü kuvvetiyle ters orantılıdır; arteriyoller direnç, venler kapasitans damarlarıdır; kapillerlerde akım en yavaştır.
 - OAB ≈ Diyastolik + Nabız basıncı/3; OAB ≈ KD × Toplam periferik direnç.

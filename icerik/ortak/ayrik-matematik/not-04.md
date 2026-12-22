@@ -6,10 +6,10 @@ tipi, bit maskeleri ve olasılık hesapları hep küme işlemleridir. Bu hafta k
 
 ## 1. Küme ve gösterimler
 
-**Küme**: iyi tanımlanmış, birbirinden farklı nesnelerin topluluğu. Sıra ve tekrar önemsizdir: {1, 2, 3} = {3, 1, 2} = {1, 1, 2, 3}.
+**Küme**: iyi tanımlanmış, birbirinden farklı nesnelerin topluluğu. Sıra ve tekrar önemsizdir: {1, 2, 3} = {3, 1, 2} = {1, 1, 2, 3}. {{neden: -}}
 
-- **Liste yöntemi**: A = {1, 2, 3, 4}.
-- **Ortak özellik yöntemi**: A = {x ∈ ℤ | 1 ≤ x ≤ 4}.
+- **Liste yöntemi**: A = {1, 2, 3, 4}. {{neden: -}}
+- **Ortak özellik yöntemi**: A = {x ∈ ℤ | 1 ≤ x ≤ 4}. {{neden: -}}
 - **Özel kümeler**: ℕ (doğal), ℤ (tam), ℚ (rasyonel), ℝ (gerçek) sayılar; **∅** boş küme.
 - **Eleman**: 2 ∈ A, 5 ∉ A. **Eleman sayısı (kardinalite)**: |A| = 4.
 
@@ -26,13 +26,13 @@ tipi, bit maskeleri ve olasılık hesapları hep küme işlemleridir. Bu hafta k
 
 ## 3. Kuvvet kümesi ve kartezyen çarpım
 
-**Kuvvet kümesi** P(A): A'nın tüm alt kümelerinin kümesi. |A| = n ⇒ |P(A)| = 2ⁿ.
+**Kuvvet kümesi** P(A): A'nın tüm alt kümelerinin kümesi. |A| = n ⇒ |P(A)| = 2ⁿ. {{neden:  ¦ Her eleman için alt kümede olma veya olmama seçimi vardır}}
 
-P({a, b}) = {∅, {a}, {b}, {a, b}} (4 eleman). P(∅) = {∅} (1 eleman).
+P({a, b}) = {∅, {a}, {b}, {a, b}} (4 eleman). P(∅) = {∅} (1 eleman). {{neden: Kümenin tüm alt kümelerini listele ¦ Boş kümenin tek alt kümesi kendisidir}}
 
-**Kartezyen çarpım**: A × B = {(a, b) | a ∈ A, b ∈ B}. **Sıralı ikililer**: (a, b) ≠ (b, a) (a ≠ b ise).
+**Kartezyen çarpım**: A × B = {(a, b) | a ∈ A, b ∈ B}. **Sıralı ikililer**: (a, b) ≠ (b, a) (a ≠ b ise). {{neden: -}}
 
-- A = {1, 2}, B = {x, y, z} ⇒ A × B = {(1,x), (1,y), (1,z), (2,x), (2,y), (2,z)}; |A × B| = |A| · |B| = 6.
+- A = {1, 2}, B = {x, y, z} ⇒ A × B = {(1,x), (1,y), (1,z), (2,x), (2,y), (2,z)}; |A × B| = |A| · |B| = 6. {{neden:  ¦ A ve B elemanlarından tüm sıralı ikilileri oluştur ¦ Eleman sayılarını çarp}}
 - Genelde A × B ≠ B × A. A × ∅ = ∅.
 
 ## 4. Küme işlemleri
@@ -48,7 +48,7 @@ U evrensel küme olsun.
 | Simetrik fark A △ B | (A − B) ∪ (B − A) | `A ^ B` |
 
 Örnek: U = {1, …, 10}, A = {1, 2, 3, 4, 5}, B = {4, 5, 6, 7}:
-A ∪ B = {1, …, 7}, A ∩ B = {4, 5}, A − B = {1, 2, 3}, B − A = {6, 7}, A △ B = {1, 2, 3, 6, 7}, A' = {6, 7, 8, 9, 10}.
+A ∪ B = {1, …, 7}, A ∩ B = {4, 5}, A − B = {1, 2, 3}, B − A = {6, 7}, A △ B = {1, 2, 3, 6, 7}, A' = {6, 7, 8, 9, 10}. {{neden:  ¦ Birleşim, kesişim, fark, simetrik fark ve tümleyen tanımlarını uygula}}
 
 - A ∩ B = ∅ ise A ve B **ayrık**tır.
 - Bilgisayarda küme ↔ **bit dizisi**: U = {1..5}, A = {1, 3, 4} → 10110. ∪ = OR, ∩ = AND, tümleyen = NOT.
@@ -74,13 +74,13 @@ A ∪ B = {1, …, 7}, A ∩ B = {4, 5}, A − B = {1, 2, 3}, B − A = {6, 7}, 
 
 ## 6. İçerme-dışlama ilkesi
 
-**İki küme**: |A ∪ B| = |A| + |B| − |A ∩ B|.
+**İki küme**: |A ∪ B| = |A| + |B| − |A ∩ B|. {{neden: İki kez sayılan kesişimi toplamdan çıkar}}
 
-**Üç küme**: |A ∪ B ∪ C| = |A| + |B| + |C| − |A ∩ B| − |A ∩ C| − |B ∩ C| + |A ∩ B ∩ C|.
+**Üç küme**: |A ∪ B ∪ C| = |A| + |B| + |C| − |A ∩ B| − |A ∩ C| − |B ∩ C| + |A ∩ B ∩ C|. {{neden: İkili kesişimleri çıkarıp üçlü kesişimi geri ekle}}
 
-**Örnek 1**: 1–100 arasında 2 veya 3'e bölünen sayı: |A₂| = 50, |A₃| = 33, |A₆| = 16 ⇒ 50 + 33 − 16 = **67**.
+**Örnek 1**: 1–100 arasında 2 veya 3'e bölünen sayı: |A₂| = 50, |A₃| = 33, |A₆| = 16 ⇒ 50 + 33 − 16 = **67**. {{neden: Her kümenin eleman sayısını tam bölme ile bul ¦ İki küme için içerme-dışlama ilkesini uygula}}
 
-**Örnek 2**: 1–100 arasında 2, 3 veya 5'e bölünen sayı: 50 + 33 + 20 − 16 − 10 − 6 + 3 = **74**. Hiçbirine bölünmeyen: 100 − 74 = 26.
+**Örnek 2**: 1–100 arasında 2, 3 veya 5'e bölünen sayı: 50 + 33 + 20 − 16 − 10 − 6 + 3 = **74**. Hiçbirine bölünmeyen: 100 − 74 = 26. {{neden: Üç küme için içerme-dışlama ilkesini uygula ¦ Evrensel kümeden birleşimin eleman sayısını çıkar}}
 
 **Örnek 3**: 40 öğrencilik sınıfta 25'i Python, 18'i C biliyor, 7'si ikisini de biliyor. En az birini bilen 25 + 18 − 7 = 36,
 hiçbirini bilmeyen 4 öğrenci.

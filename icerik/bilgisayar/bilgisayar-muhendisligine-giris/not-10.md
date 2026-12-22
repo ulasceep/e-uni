@@ -55,10 +55,10 @@ UDP bağlantısız, hızlı, garanti yok; canlı yayın, oyun, DNS sorguları.
 | /28 | 255.255.255.240 | 14 |
 
 **Örnek**: 192.168.10.77/26. Blok boyutu 2⁶ = 64 ⇒ bloklar 0, 64, 128, 192. 77 ⇒ 64'lük blokta.
-Ağ adresi **192.168.10.64**, yayın **192.168.10.127**, kullanılabilir **.65 – .126** (62 host).
+Ağ adresi **192.168.10.64**, yayın **192.168.10.127**, kullanılabilir **.65 – .126** (62 host). {{neden: Kalan host bitlerinin sayısı kadar ikinin kuvvetiyle blok boyutunu belirle ¦ Sıfırdan başlayıp blok boyutu kadar artırarak alt ağ sınırlarını listele ¦ Verilen son sekizlinin düştüğü alt ağ aralığını belirle}}
 
 **Alt ağlara bölme**: 172.16.0.0/16 ağını 8 alt ağa bölmek için 3 bit ödünç alınır ⇒ /19; her biri 2¹³ − 2 = 8190 host
-(172.16.0.0, 172.16.32.0, 172.16.64.0, …).
+(172.16.0.0, 172.16.32.0, 172.16.64.0, …). {{neden: Alt ağ sayısının ikilik logaritması kadar biti ağ önekine ekle ¦ Yeni öneki yaz, kalan host adreslerinden ağ ve yayın adreslerini çıkar}}
 
 İki cihaz ancak **aynı ağ adresine** sahipse yönlendiricisiz doğrudan haberleşir: 192.168.1.100/25 (ağ .0) ile 192.168.1.130/25 (ağ .128) farklı ağlardadır.
 

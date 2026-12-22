@@ -74,7 +74,7 @@ lim (x → ∞) (√(x² + 4x) − x): ∞ − ∞ belirsizliği ⇒ eşlenikle 
 
 ### Örnek
 
-f(x) = (2x² + 3)/(x − 1)
+f(x) = (2x² + 3)/(x − 1) {{neden: -}}
 
 - x = 1'de payda 0, pay 5 ⇒ **düşey asimptot x = 1** {{neden: Paydayı sıfırlayan noktada payın sıfırdan farklı olduğunu kontrol et ¦ Pay sıfırdan farklı ve payda sıfır olduğundan limit sonsuza gider}}
 - Pay derecesi bir fazla ⇒ eğik asimptot: polinom bölmesi 2x² + 3 = (x − 1)(2x + 2) + 5 ⇒ **y = 2x + 2** {{neden: Pay ve payda polinomlarının derecelerini karşılaştır ¦ Payı paydaya bölerek ifadeyi bölüm ve kalan olarak ayır ¦ Sonsuzda kalan terimi sıfıra gittiğinden bölüm doğrusu eğik asimptot olur}}
@@ -85,7 +85,7 @@ f fonksiyonu x = a'da **süreklidir** ⇔ şu üç koşul birlikte sağlanır:
 
 1. f(a) tanımlıdır.
 2. lim (x → a) f(x) vardır.
-3. lim (x → a) f(x) = f(a).
+3. lim (x → a) f(x) = f(a). {{neden: -}}
 
 ### Süreksizlik türleri
 

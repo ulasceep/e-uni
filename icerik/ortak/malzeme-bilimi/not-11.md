@@ -58,7 +58,7 @@ Bazı alaşımlarda (Al–Cu, Al–Mg–Si, Cu–Be, bazı Ni ve Ti alaşımlar�
 - Örnek: perçin için 2017 Al alaşımı su verildikten sonra soğukta saklanır (doğal yaşlanma geciktirilir), takıldıktan sonra
   oda sıcaklığında sertleşir.
 - Hesap örneği (verilen değerlerle): %4 Cu'lu alaşım oda sıcaklığında α (%0,5 Cu) ve θ (CuAl₂, %53 Cu) içerirse
-  W_θ = (4 − 0,5)/(53 − 0,5) ≈ **0,067**.
+  W_θ = (4 − 0,5)/(53 − 0,5) ≈ **0,067**. {{neden: Faz sınır bileşimleriyle kaldıraç kuralını uygula}}
 
 ## 5. Demir esaslı alaşımlar
 
@@ -86,7 +86,7 @@ Bazı alaşımlarda (Al–Cu, Al–Mg–Si, Cu–Be, bazı Ni ve Ti alaşımlar�
 | **Refrakter metaller** (Nb, Mo, W, Ta) | çok yüksek erime sıcaklığı | flaman, fırın parçası |
 
 **Özgül dayanım** (dayanım/yoğunluk) hafiflik gereken yerlerde seçim ölçütüdür. Örnek: 900 MPa'lık Ti alaşımı (4,5 g/cm³)
-⇒ 200; 1000 MPa'lık çelik (7,85) ⇒ ≈ 127; 500 MPa'lık Al alaşımı (2,8) ⇒ ≈ 179 MPa·cm³/g.
+⇒ 200; 1000 MPa'lık çelik (7,85) ⇒ ≈ 127; 500 MPa'lık Al alaşımı (2,8) ⇒ ≈ 179 MPa·cm³/g. {{neden:  ¦ Ti dayanımını yoğunluğuna böl ¦ Çelik dayanımını yoğunluğuna böl ¦ Al alaşımı dayanımını yoğunluğuna böl}}
 
 ## Özet
 

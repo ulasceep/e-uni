@@ -28,7 +28,7 @@ c, f'nin tanım kümesinde ve **f′(c) = 0** ya da **f′(c) tanımsız** ise c
 
 ### Örnek
 
-f(x) = x³ − 3x² + 1, [−1, 4]:
+f(x) = x³ − 3x² + 1, [−1, 4]: {{neden: -}}
 
 - f′(x) = 3x² − 6x = 3x(x − 2) = 0 ⇒ x = 0, x = 2 {{neden: Kritik noktaları bulmak için türevi al, çarpanlarına ayır ve sıfıra eşitle ¦ Her çarpanı sıfır yapan kritik x değerlerini belirle}}
 - f(−1) = −3, f(0) = 1, f(2) = −3, f(4) = 17 {{neden: Uç noktaları ve kritik noktaları f fonksiyonunda yerine koy}}

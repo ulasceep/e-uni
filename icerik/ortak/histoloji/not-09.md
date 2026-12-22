@@ -427,10 +427,10 @@ Kısaca: Retiküler bağ doku kan yapıcı ve lenfoid organların ağ iskeletidi
 **Net filtrasyon basıncı** = (kapiller hidrostatik − doku hidrostatik) − (plazma onkotik − doku onkotik)
 
 **Çözümlü örnek (basitleştirilmiş değerlerle):** Doku hidrostatik basıncı 0 mmHg, plazma onkotik basıncı 25 mmHg, doku onkotik basıncı 3 mmHg olsun.
-1. Kapillerin arteriyel ucu (hidrostatik 35 mmHg): (35 − 0) − (25 − 3) = 35 − 22 = **+13 mmHg**. Pozitif değer sıvının dokuya çıktığını gösterir.
-2. Kapillerin venöz ucu (hidrostatik 15 mmHg): (15 − 0) − (25 − 3) = 15 − 22 = **−7 mmHg**. Negatif değer sıvının damara geri döndüğünü gösterir.
+1. Kapillerin arteriyel ucu (hidrostatik 35 mmHg): (35 − 0) − (25 − 3) = 35 − 22 = **+13 mmHg**. Pozitif değer sıvının dokuya çıktığını gösterir. {{neden: Starling denkleminde hidrostatik basınç farkından onkotik basınç farkını çıkar}}
+2. Kapillerin venöz ucu (hidrostatik 15 mmHg): (15 − 0) − (25 − 3) = 15 − 22 = **−7 mmHg**. Negatif değer sıvının damara geri döndüğünü gösterir. {{neden: Venöz uçtaki düşük hidrostatik basınçtan net onkotik basıncı çıkar}}
 3. Dokuda kalan az miktardaki fazla sıvıyı ve proteinleri **lenf kapillerleri** toplar.
-4. Şimdi hastanın albümini düşsün ve plazma onkotik basıncı 15 mmHg'ye insin. Arteriyel uç: 35 − (15 − 3) = **+23 mmHg**. Venöz uç: 15 − (15 − 3) = **+3 mmHg**.
+4. Şimdi hastanın albümini düşsün ve plazma onkotik basıncı 15 mmHg'ye insin. Arteriyel uç: 35 − (15 − 3) = **+23 mmHg**. Venöz uç: 15 − (15 − 3) = **+3 mmHg**. {{neden: Düşen plazma onkotik basıncını Starling denkleminde yerine koy ¦ Düşen plazma onkotik basıncı ile venöz hidrostatik basıncı Starling denkleminde yerine koy}}
 5. Artık venöz uçta bile sıvı dışarı çıkar. Geri emilim olmaz ve **ödem gelişir**.
 
 **Ödemin nedenleri:**

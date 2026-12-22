@@ -6,16 +6,16 @@ formülleriyle**, **kofaktör açılımıyla** ve **satır işlemleriyle** hesap
 
 ## 1. 2 × 2 ve 3 × 3 determinant
 
-- **2 × 2**: det [a b; c d] = **ad − bc**. Örnek: det [3 1; 4 2] = 6 − 4 = 2.
+- **2 × 2**: det [a b; c d] = **ad − bc**. Örnek: det [3 1; 4 2] = 6 − 4 = 2. {{neden:  ¦ Köşegen çarpımlarının farkı kuralını verilen matrise uygula}}
 - **3 × 3 (Sarrus kuralı)**: ilk iki sütunu sağa tekrar yaz; sağa inen üç köşegenin çarpımlarını topla, sola inenleri çıkar.
-  A = [2 −1 3; 1 4 0; 5 2 1]: (2·4·1 + (−1)·0·5 + 3·1·2) − (3·4·5 + 2·0·2 + (−1)·1·1) = (8 + 0 + 6) − (60 + 0 − 1) = **−45**.
+  A = [2 −1 3; 1 4 0; 5 2 1]: (2·4·1 + (−1)·0·5 + 3·1·2) − (3·4·5 + 2·0·2 + (−1)·1·1) = (8 + 0 + 6) − (60 + 0 − 1) = **−45**. {{neden: Sarrus kuralıyla sağ ve sol köşegen çarpımlarının farkını al}}
 - **Uyarı**: Sarrus kuralı yalnızca 3 × 3 için geçerlidir; 4 × 4'e uygulanmaz!
 
 ## 2. Kofaktör (Laplace) açılımı
 
 - **Minör** Mᵢⱼ: i. satır ve j. sütun silinince kalan matrisin determinantı.
-- **Kofaktör** Cᵢⱼ = **(−1)ⁱ⁺ʲ Mᵢⱼ**. İşaret deseni: [+ − +; − + −; + − +].
-- **Herhangi bir satır veya sütun boyunca**: det A = aᵢ₁Cᵢ₁ + aᵢ₂Cᵢ₂ + … + aᵢₙCᵢₙ.
+- **Kofaktör** Cᵢⱼ = **(−1)ⁱ⁺ʲ Mᵢⱼ**. İşaret deseni: [+ − +; − + −; + − +]. {{neden: -}}
+- **Herhangi bir satır veya sütun boyunca**: det A = aᵢ₁Cᵢ₁ + aᵢ₂Cᵢ₂ + … + aᵢₙCᵢₙ. {{neden: -}}
 - **Strateji**: en çok sıfır içeren satırı/sütunu seç.
 
 **Örnek**: [1 2 0; 0 3 1; 2 0 4], 1. satır: 1·(12 − 0) − 2·(0 − 2) + 0 = **16**.
@@ -33,12 +33,12 @@ formülleriyle**, **kofaktör açılımıyla** ve **satır işlemleriyle** hesap
 
 ## 4. Temel özellikler
 
-- **Üçgen (ve köşegen) matris**: det = köşegen elemanlarının çarpımı. det [2 0 0 0; 5 −1 0 0; 3 7 4 0; 1 2 9 3] = 2·(−1)·4·3 = −24.
-- **det(Aᵀ) = det A** ⇒ satırlar için söylenen her şey sütunlar için de geçerlidir.
+- **Üçgen (ve köşegen) matris**: det = köşegen elemanlarının çarpımı. det [2 0 0 0; 5 −1 0 0; 3 7 4 0; 1 2 9 3] = 2·(−1)·4·3 = −24. {{neden: Alt üçgen matrisin determinantını ana köşegen elemanlarını çarparak bul}}
+- **det(Aᵀ) = det A** ⇒ satırlar için söylenen her şey sütunlar için de geçerlidir. {{neden: -}}
 - **det(AB) = det A · det B** (ama det(A + B) ≠ det A + det B genel olarak!).
-- **det(A⁻¹) = 1/det A**; **det(cA) = cⁿ det A** (n × n). A 3 × 3, det A = −45 ⇒ det(2A) = 8·(−45) = −360.
+- **det(A⁻¹) = 1/det A**; **det(cA) = cⁿ det A** (n × n). A 3 × 3, det A = −45 ⇒ det(2A) = 8·(−45) = −360. {{neden:  ¦  ¦  ¦ Skaler çarpımın determinant kuralını üçüncü mertebe matrise uygula}}
 - Bir satırı (sütunu) sıfır olan, iki satırı eşit veya **orantılı** olan matrisin determinantı **0**'dır.
-  Örnek: [1 2 3 4; 2 3 4 5; 3 4 5 6; 1 1 1 2]'de R₃ = 2R₂ − R₁ ⇒ det = 0.
+  Örnek: [1 2 3 4; 2 3 4 5; 3 4 5 6; 1 1 1 2]'de R₃ = 2R₂ − R₁ ⇒ det = 0. {{neden: Satırlar arasında lineer bağımlılık ilişkisi bulunduğunu fark et ¦ Satırları lineer bağımlı olan matrisin determinantı sıfırdır}}
 - **det A ≠ 0 ⇔ A tersinir** (tersinir matris teoremine eklenir).
 
 ## 5. Özel determinantlar
@@ -52,7 +52,7 @@ formülleriyle**, **kofaktör açılımıyla** ve **satır işlemleriyle** hesap
 
 - 2 × 2: sütun vektörlerinin oluşturduğu **paralelkenarın alanı** = |det|.
 - 3 × 3: üç vektörün oluşturduğu **paralelyüzün hacmi** = |det| (= |u · (v × w)|).
-- İşaret yönelimi gösterir: negatif ⇒ dönüşüm "aynalama" içerir. det = 0 ⇒ alan/hacim çöker (boyut düşer).
+- İşaret yönelimi gösterir: negatif ⇒ dönüşüm "aynalama" içerir. det = 0 ⇒ alan/hacim çöker (boyut düşer). {{neden: -}}
 
 ## Sınavda nasıl çıkar?
 

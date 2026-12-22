@@ -12,7 +12,7 @@ düzleminin serbest yüzeyi kestiği çizgiyi O ekseni (x ekseni) olarak alalım
 tanımlayalım. Yüzey üzerindeki herhangi bir noktanın derinliği **h = y sin θ**'dır.
 
 Yüzeyin her noktasında basınç **P = P₀ + ρgh = P₀ + ρg·y·sin θ** olur. Basınç derinlikle doğrusal arttığından yüzey üzerindeki
-basınç dağılımı üniform değildir. Bu dağılımın etkisini tek bir bileşke kuvvetle ve onun etki noktasıyla temsil edeceğiz.
+basınç dağılımı üniform değildir. Bu dağılımın etkisini tek bir bileşke kuvvetle ve onun etki noktasıyla temsil edeceğiz. {{neden: Derinliği eğik eksen koordinatı y cinsinden yaz}}
 
 ## 2. Bileşke kuvvetin büyüklüğü
 
@@ -204,7 +204,7 @@ Kapalı bir tankta sıvı yüzeyine P₀,g gösterge basıncı etkiyorsa, yüzey
 
 ## Özet
 
-- Düzlem yüzeye etkiyen bileşke kuvvet F_R = P_C·A = (P₀ + ρg h_C)A; açık kapta F_R = ρg h_C A.
+- Düzlem yüzeye etkiyen bileşke kuvvet F_R = P_C·A = (P₀ + ρg h_C)A; açık kapta F_R = ρg h_C A. {{neden: -}}
 - Basınç merkezi y_P = y_C + I_xx,C/(y_C A); daima ağırlık merkezinin altındadır ve derinlik arttıkça ona yaklaşır.
 - Dikdörtgen yüzeylerde basınç prizması: kuvvet = prizma hacmi, etki çizgisi prizmanın ağırlık merkezinden geçer. Yüzeye kadar uzanan düşey duvarda F = ρgbh²/2, tabandan h/3.
 - Kapak problemlerinde menteşe veya dayanak noktasına göre moment dengesi kurulur.

@@ -46,7 +46,7 @@ dizilimlerini, **etkin çekirdek yükünü** ve periyodik eğilimleri (**atom ya
 
 ## 3. Etkin çekirdek yükü
 
-**Z_etkin = Z − S**. Burada S, iç elektronların **perdeleme** sabitidir.
+**Z_etkin = Z − S**. Burada S, iç elektronların **perdeleme** sabitidir. {{neden: -}}
 
 **Slater kuralları (s, p elektronları için):**
 - Aynı (ns, np) gruptaki her diğer elektron 0,35 perdeler (1s için 0,30).

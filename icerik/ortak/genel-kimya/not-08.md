@@ -6,7 +6,7 @@ elektronların **kuantumlu** enerji düzeylerinde bulunmasıdır. Bu hafta **ele
 
 ## 1. Elektromanyetik ışıma
 
-Işık bir dalgadır: **c = λν**. Burada c = 3,00 × 10⁸ m/s, λ dalga boyu (m) ve ν frekanstır (Hz = s⁻¹).
+Işık bir dalgadır: **c = λν**. Burada c = 3,00 × 10⁸ m/s, λ dalga boyu (m) ve ν frekanstır (Hz = s⁻¹). {{neden: -}}
 
 **Spektrum:** radyo > mikrodalga > kızılötesi > **görünür (400–700 nm)** > morötesi > X-ışını > gama.
 Dalga boyu soldan sağa kısalır, enerji ise artar.
@@ -22,13 +22,13 @@ Dalga boyu soldan sağa kısalır, enerji ise artar.
 **Örnek:** 500 nm'lik bir foton E = 3,97 × 10⁻¹⁹ J taşır. 1 mol foton (N_A tane) **239 kJ** eder.
 
 **Fotoelektrik olay (Einstein):** metal yüzeye düşen ışık, foton enerjisi **iş fonksiyonunu** (φ) aşarsa elektron koparır.
-**E_k = hν − φ**.
+**E_k = hν − φ**. {{neden: -}}
 - Eşik frekansın altında, ışık şiddeti ne kadar yüksek olursa olsun elektron kopmaz.
 - Şiddet yalnızca kopan elektron **sayısını** artırır; elektronların enerjisini değil.
 
 **Örnek (potasyum, φ = 3,68 × 10⁻¹⁹ J):**
 - Eşik dalga boyu λ₀ = hc/φ = **540 nm**.
-- 400 nm ışıkta E_k = 4,97 − 3,68 = **1,29 × 10⁻¹⁹ J**. Elektronun hızı v = √(2E_k/m) = **5,31 × 10⁵ m/s**.
+- 400 nm ışıkta E_k = 4,97 − 3,68 = **1,29 × 10⁻¹⁹ J**. Elektronun hızı v = √(2E_k/m) = **5,31 × 10⁵ m/s**. {{neden: Foton enerjisinden metalin iş fonksiyonunu çıkar ¦ Kinetik enerji bağıntısından elektronun hızını çek}}
 
 ## 3. Hidrojen spektrumu ve Bohr modeli
 
@@ -45,7 +45,7 @@ bulunur ve bu yörüngelerin enerjileri **E_n = −R_H/n²** ile verilir (R_H = 
 
 **İyonlaşma enerjisi** (n = 1 → ∞): R_H × N_A = **1312 kJ/mol**.
 
-**Bohr yarıçapı:** r_n = 0,0529 n² nm.
+**Bohr yarıçapı:** r_n = 0,0529 n² nm. {{neden: -}}
 
 **Sınırlılık:** Bohr modeli yalnızca tek elektronlu türlerde (H, He⁺, Li²⁺) doğru sonuç verir.
 
@@ -58,7 +58,7 @@ bulunur ve bu yörüngelerin enerjileri **E_n = −R_H/n²** ile verilir (R_H = 
 
 **Heisenberg belirsizlik ilkesi:** **Δx·Δp ≥ h/(4π)**. Elektronun konumu atom boyutunda (10⁻¹⁰ m) biliniyorsa
 Δv ≥ **5,8 × 10⁵ m/s** olur. Bu yüzden elektron için kesin yörünge kavramı anlamsızdır; yerine **olasılık bulutu (orbital)**
-kullanılır.
+kullanılır. {{neden: -}}
 
 ## 5. Kuantum sayıları ve orbitaller
 

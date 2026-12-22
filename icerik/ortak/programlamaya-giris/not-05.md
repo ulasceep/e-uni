@@ -97,7 +97,7 @@ if (n > 5)
 ```
 
 `else` **en yakın eşleşmemiş if**'e bağlanır (girintiye bakılmaz). n = 7 ise "D" yazılır; n = 3 ise hiçbir şey yazılmaz.
-Karışıklığı önlemek için süslü parantez kullanın.
+Karışıklığı önlemek için süslü parantez kullanın. {{neden:  ¦ Dış koşul sağlanmadığı için içteki else dalı da çalışmaz}}
 
 ## 6. switch-case
 

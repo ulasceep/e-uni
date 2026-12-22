@@ -18,16 +18,16 @@ x = f(t), y = g(t), t ∈ [α, β]. t çoğu zaman zamandır; eğrinin bir **yö
 **dy/dx = (dy/dt)/(dx/dt)** (dx/dt ≠ 0).
 **d²y/dx² = [d/dt (dy/dx)] / (dx/dt)**. {{neden: Zincir kuralıyla parametrik birinci türev formülünü yaz ¦ Birinci türeve tekrar parametrik zincir kuralını uygula}}
 
-- Yatay teğet: dy/dt = 0, dx/dt ≠ 0. Dikey teğet: dx/dt = 0, dy/dt ≠ 0.
+- Yatay teğet: dy/dt = 0, dx/dt ≠ 0. Dikey teğet: dx/dt = 0, dy/dt ≠ 0. {{neden: -}}
 
 **Örnek**: x = t², y = t³ − 3t ⇒ dy/dx = (3t² − 3)/(2t).
 Yatay teğet t = ±1 ⇒ (1, −2) ve (1, 2); dikey teğet t = 0 ⇒ (0, 0).
 d²y/dx² = [3(t² + 1)/(2t²)] / (2t) = 3(t² + 1)/(4t³). t = 2'de (4, 2): eğim 9/4, d²y/dx² = 15/32 > 0 (yukarı bükey).
-Bu eğri t = ±√3'te (3, 0) noktasından iki kez geçer ve bir **ilmek** oluşturur.
+Bu eğri t = ±√3'te (3, 0) noktasından iki kez geçer ve bir **ilmek** oluşturur. {{neden:  ¦ Parametrik türev kuralıyla y'nin t'ye türevini x'in t'ye türevine böl ¦ Payı sıfır yapan t değerlerini bul ¦ Bulunan t değerlerini denklemde yerine koy, sonra paydayı sıfırla ¦ Dikey teğet parametresini x ve y denklemlerinde yerine koy ¦ Birinci türevin t'ye göre türevini dx/dt ifadesine böl ¦ Verilen t değerini nokta, birinci türev ve ikinci türevde yerine koy}}
 
 ## 3. Yay uzunluğu ve alan (parametrik)
 
-**L = ∫ √((dx/dt)² + (dy/dt)²) dt**
+**L = ∫ √((dx/dt)² + (dy/dt)²) dt** {{neden: -}}
 
 - x = t³, y = (3/2)t², 0 ≤ t ≤ 1: √(9t⁴ + 9t²) = 3t√(t² + 1) ⇒ L = [(t² + 1)^(3/2)]₀¹ = **2√2 − 1**. {{neden: Türevlerin karelerini toplayıp ortak çarpanı kök dışına çıkar ¦ Değişken değiştirme ile belirli integrali değerlendir}}
 - x = eᵗ cos t, y = eᵗ sin t, 0 ≤ t ≤ π: √(2e²ᵗ) ⇒ L = √2(e^π − 1). {{neden: Çarpım türevi alıp kareleri trigonometrik özdeşlikle sadeleştir ¦ Kökten çıkarılan üstel fonksiyonun belirli integralini al}}
@@ -37,9 +37,9 @@ Bu eğri t = ±√3'te (3, 0) noktasından iki kez geçer ve bir **ilmek** oluş
 
 ## 4. Kutupsal koordinatlar
 
-Nokta (r, θ): x = r cos θ, y = r sin θ; r² = x² + y², tan θ = y/x (çeyrek bölgeye dikkat).
+Nokta (r, θ): x = r cos θ, y = r sin θ; r² = x² + y², tan θ = y/x (çeyrek bölgeye dikkat). {{neden: -}}
 - (2, π/3) ⇒ (1, √3). (−1, 1) ⇒ (√2, 3π/4).
-- Bir noktanın sonsuz kutupsal gösterimi vardır: (r, θ) = (r, θ + 2π) = (−r, θ + π).
+- Bir noktanın sonsuz kutupsal gösterimi vardır: (r, θ) = (r, θ + 2π) = (−r, θ + π). {{neden: -}}
 
 **Dönüşüm örnekleri**:
 - r = 4 sin θ ⇒ r² = 4r sin θ ⇒ x² + y² = 4y ⇒ x² + (y − 2)² = 4 (çember). {{neden:  ¦ İki tarafı r ile çarp ¦ Kutupsal dönüşüm bağıntılarını yerine koy ¦ Terimleri toplayıp y cinsinden tam kareye tamamla}}
@@ -52,7 +52,7 @@ Nokta (r, θ): x = r cos θ, y = r sin θ; r² = x² + y², tan θ = y/x (çeyre
 **Eğim**: dy/dx = (r' sin θ + r cos θ)/(r' cos θ − r sin θ).
 Kardioid r = 1 + cos θ, θ = π/2: r = 1, r' = −1 ⇒ eğim = (−1 + 0)/(0 − 1) = 1; θ = π/3'te eğim 0 (yatay teğet). {{neden: Çarpım kuralıyla parametrik türev formülünü kutupsal koordinatlara uygula ¦ Verilen açıda r fonksiyonunu ve türevini değerlendir ¦ Bulunan değerleri kutupsal eğim formülünde yerine koy ¦ Eğim formülünün payını sıfırlayan açıyı belirle}}
 
-**Alan**: **A = (1/2) ∫ r² dθ**.
+**Alan**: **A = (1/2) ∫ r² dθ**. {{neden: -}}
 - Kardioid r = 1 + cos θ: (1/2)∫₀^(2π) (1 + cos θ)² dθ = **3π/2**.
 - r = cos 2θ'nın bir yaprağı (−π/4 ≤ θ ≤ π/4): π/8 (dört yaprak toplamı π/2).
 - **İki eğri arası**: A = (1/2)∫ (r_dış² − r_iç²) dθ. r = 3 sin θ içinde, r = 1 + sin θ dışında: kesişim sin θ = 1/2 ⇒ θ ∈ [π/6, 5π/6], A = **π**. {{neden:  ¦ İki eğrinin r ifadelerini eşitleyerek kesişim denklemini kur ¦ Kesişim açılarını belirleyip iki eğri arası alan integralini al}}

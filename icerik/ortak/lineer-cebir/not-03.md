@@ -20,7 +20,7 @@ A = [a b; c d], **ad − bc ≠ 0** ise **A⁻¹ = (1/(ad − bc)) [d −b; −c
 ("Köşegeni yer değiştir, diğerlerinin işaretini değiştir, determinanta böl.")
 
 **Örnek**: A = [2 1; 5 3] ⇒ ad − bc = 1 ⇒ A⁻¹ = [3 −1; −5 2].
-2x + y = 4, 5x + 3y = 11 ⇒ x = A⁻¹b = [3 −1; −5 2](4, 11) = **(1, 2)**.
+2x + y = 4, 5x + 3y = 11 ⇒ x = A⁻¹b = [3 −1; −5 2](4, 11) = **(1, 2)**. {{neden:  ¦ Kare matrisin tersinirliğini kontrol etmek için determinantı belirle ¦ Köşegeni yer değiştirip diğerlerinin işaretini çevirerek tersi yaz ¦  ¦ Sistemi matris biçimine alıp ters matrisle soldan çarp}}
 
 ## 3. Elementer matrisler
 
@@ -37,14 +37,14 @@ Her elementer matris tersinirdir ve tersi de elementer matristir (işlemi geri a
 
 **A tersinir ⇔ A elementer matrislerin çarpımıdır.**
 **Örnek**: A = [1 2; 3 7]: R₂ − 3R₁ (E₁ = [1 0; −3 1]), R₁ − 2R₂ (E₂ = [1 −2; 0 1]) ⇒ E₂E₁A = I ⇒
-A⁻¹ = E₂E₁ = [7 −2; −3 1] ve A = E₁⁻¹E₂⁻¹ = [1 0; 3 1][1 2; 0 1].
+A⁻¹ = E₂E₁ = [7 −2; −3 1] ve A = E₁⁻¹E₂⁻¹ = [1 0; 3 1][1 2; 0 1]. {{neden: A matrisini birim matrise indirgeyen satır işlemlerinin elementer matrislerini yaz ¦ Satır işlemlerini soldan elementer matris çarpımı olarak ifade et ¦ Tersinirlikten A tersini ve A matrisinin elementer çarpanlarını çıkar}}
 
 ## 4. Gauss–Jordan ile ters bulma
 
 **[A | I]** matrisini satır işlemleriyle **[I | A⁻¹]** biçimine getir. Sol tarafta sıfır satırı çıkarsa A **tersinir değildir**.
 
 **Örnek**: A = [1 2 3; 2 5 3; 1 0 8]:
-[A | I] → … → [I | A⁻¹], **A⁻¹ = [−40 16 9; 13 −5 −3; 5 −2 −1]**. Kontrol: ilk satır × ilk sütun: −40 + 32 + 9 = 1 ✓.
+[A | I] → … → [I | A⁻¹], **A⁻¹ = [−40 16 9; 13 −5 −3; 5 −2 −1]**. Kontrol: ilk satır × ilk sütun: −40 + 32 + 9 = 1 ✓. {{neden:  ¦ Genişletilmiş matrisi satır işlemleriyle indirgeyerek sağ bloktan tersi oku ¦ Matris ile tersinin çarpımının birim matris verdiğini denetle}}
 
 **Tekil örnek**: [1 2 1; 2 4 3; 3 6 4] ⇒ İSBB [1 2 0; 0 0 1; 0 0 0], sıfır satırı ⇒ ters yok.
 
@@ -61,8 +61,8 @@ n × n A için aşağıdakiler **denktir** (biri doğruysa hepsi doğru):
 
 ## 6. Matris denklemleri
 
-- AX = B ⇒ **X = A⁻¹B** (soldan çarp); XA = B ⇒ **X = BA⁻¹** (sağdan çarp). İkisi genelde farklıdır!
-  A = [1 2; 3 4], B = [5 6; 7 8]: A⁻¹B = [−3 −4; 4 5], BA⁻¹ = [−1 2; −2 3].
+- AX = B ⇒ **X = A⁻¹B** (soldan çarp); XA = B ⇒ **X = BA⁻¹** (sağdan çarp). İkisi genelde farklıdır! {{neden:  ¦ X matrisini yalnız bırakmak için denklemi soldan A tersiyle çarp ¦  ¦ X matrisini yalnız bırakmak için denklemi sağdan A tersiyle çarp}}
+  A = [1 2; 3 4], B = [5 6; 7 8]: A⁻¹B = [−3 −4; 4 5], BA⁻¹ = [−1 2; −2 3]. {{neden: A tersini bulup B ile soldan ve sağdan ayrı ayrı çarp}}
 - Aynı A ile birçok b için Ax = b çözülecekse A⁻¹'i bir kez hesaplamak işe yarar; tek sistem için eliminasyon daha ucuzdur.
 
 ## Sınavda nasıl çıkar?

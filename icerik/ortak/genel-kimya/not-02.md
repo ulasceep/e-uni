@@ -54,10 +54,10 @@ Periyodik tablodaki değer, izotop kütlelerinin **doğal bolluklarla ağırlık
 **Ā = Σ (kesirsel bolluk × izotop kütlesi)**.
 
 **Örnek (klor):** ³⁵Cl (34,96885 u, %75,78) ve ³⁷Cl (36,96590 u, %24,22) için
-Ā = 0,7578·34,96885 + 0,2422·36,96590 = **35,45 u**.
+Ā = 0,7578·34,96885 + 0,2422·36,96590 = **35,45 u**. {{neden: İzotop kütlelerini bolluk kesirleriyle çarpıp topla}}
 
 **Ters problem (bor):** Ā = 10,81 u; ¹⁰B için 10,0129 u, ¹¹B için 11,0093 u.
-¹⁰B kesri x ise 10,0129x + 11,0093(1 − x) = 10,81 ⇒ x ≈ **0,200** (%20,0 ¹⁰B).
+¹⁰B kesri x ise 10,0129x + 11,0093(1 − x) = 10,81 ⇒ x ≈ **0,200** (%20,0 ¹⁰B). {{neden:  ¦ Bolluk kesirleri toplamından ortalama atom kütlesi denklemini kur ¦ Denklemden x değerini çöz ve yüzdeye çevir}}
 
 ## 4. Mol ve Avogadro sayısı
 
@@ -66,8 +66,8 @@ Periyodik tablodaki değer, izotop kütlelerinin **doğal bolluklarla ağırlık
 **Mol kütlesi (M)** sayıca atom kütlesine eşittir, ancak birimi g/mol'dür. Örnekler: M(Fe) = 55,85 g/mol, M(H₂O) = 18,02 g/mol.
 
 **Dönüşüm zinciri:** kütle (g) ⇄ mol ⇄ tanecik sayısı.
-- **n = m/M**
-- **N = n·N_A**
+- **n = m/M** {{neden: -}}
+- **N = n·N_A** {{neden: -}}
 
 **Örnekler:**
 - 10,0 g Fe = 10,0/55,85 = **0,179 mol** = 0,179 × 6,022 × 10²³ = **1,08 × 10²³ atom**.

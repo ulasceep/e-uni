@@ -21,7 +21,7 @@ n düğümlü bir T grafı için aşağıdakiler **eşdeğerdir**:
 - Ağaç iki parçalıdır ⇒ χ = 2 (n ≥ 2); düzlemseldir (f = 1). {{neden:  ¦ İki parçalı grafların kromatik sayısı ikidir ¦ Çevre içermediği için tek dış yüzü vardır}}
 
 **Örnek**: Bir ağaçta derece 3 olan 4, derece 2 olan 3 düğüm var, diğerleri yaprak. Kaç yaprak vardır?
-L yaprak: n = 7 + L, Σ deg = 12 + 6 + L = 2(n − 1) = 2(6 + L) ⇒ 18 + L = 12 + 2L ⇒ **L = 6**.
+L yaprak: n = 7 + L, Σ deg = 12 + 6 + L = 2(n − 1) = 2(6 + L) ⇒ 18 + L = 12 + 2L ⇒ **L = 6**. {{neden: Ağaçta derece toplamını kenar sayısının iki katına eşitle ¦ Parantezi aç ve sabit terimleri topla ¦ Denklemi L için çöz}}
 
 ## 2. Köklü ağaçlar ve terminoloji
 
@@ -50,7 +50,7 @@ i iç düğüm, l yaprak, n toplam düğüm:
 - Tek eleme turnuvası, 64 takım: ikili ağaç, l = 64 ⇒ i = 63 maç. {{neden:  ¦ Tam ikili ağaçta iç düğüm sayısını yapraktan bir eksik al}}
 
 **Yükseklik sınırları**: Yüksekliği h olan m-li ağaçta en fazla **mʰ** yaprak ⇒ l yapraklı m-li ağaç için **h ≥ ⌈log_m l⌉**.
-İkili ağaçta en fazla 2ʰ⁺¹ − 1 düğüm. (Karşılaştırmalı sıralamanın Ω(n log n) alt sınırı buradan gelir: n! yapraklı karar ağacı.)
+İkili ağaçta en fazla 2ʰ⁺¹ − 1 düğüm. (Karşılaştırmalı sıralamanın Ω(n log n) alt sınırı buradan gelir: n! yapraklı karar ağacı.) {{neden:  ¦ Eşitsizliğin iki tarafının m tabanında logaritmasını alıp yukarı yuvarla}}
 
 ## 4. Ağaç gezinmeleri (kısa tekrar)
 
@@ -79,7 +79,7 @@ Ağırlıklı bağlantılı grafta toplam ağırlığı en küçük yayılan ağ
 **Örnek**: Kenarlar A–B 4, A–C 2, B–C 5, B–D 10, C–E 3, E–D 4, D–F 11, E–F 8.
 
 Kruskal: A–C (2) ✓, C–E (3) ✓, A–B (4) ✓, E–D (4) ✓, B–C (5) ✗ çevre (A–B–C), E–F (8) ✓ → 5 kenar, dur.
-**Toplam: 2 + 3 + 4 + 4 + 8 = 21.**
+**Toplam: 2 + 3 + 4 + 4 + 8 = 21.** {{neden: Çevre oluşturmadan seçilen kenarların ağırlıklarını topla}}
 
 Prim (A'dan): A–C 2 → C–E 3 → A–B 4 → E–D 4 → E–F 8. Aynı ağaç, toplam 21.
 

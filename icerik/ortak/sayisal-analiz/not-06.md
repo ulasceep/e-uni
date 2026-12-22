@@ -29,7 +29,7 @@ değişimlere çok duyarlıdır.
 **Cramer kuralı**: xᵢ = det Aᵢ / det A; Aᵢ, A'nın i. sütunu b ile değiştirilerek elde edilir.
 
 Örnek: 3x₁ + 2x₂ = 18, −x₁ + 2x₂ = 2. det A = 3·2 − 2·(−1) = 8. x₁ = (18·2 − 2·2)/8 = 32/8 = **4**,
-x₂ = (3·2 − 18·(−1))/8 = 24/8 = **3**.
+x₂ = (3·2 − 18·(−1))/8 = 24/8 = **3**. {{neden:  ¦ Katsayılar matrisinin determinantını al ¦ Sütunları sağ tarafla değiştirip Cramer kuralıyla x₁ ve x₂'yi yaz}}
 
 Cramer kuralı 2-3 bilinmeyen için pratiktir, ancak determinantları kofaktör açılımıyla hesaplamanın maliyeti n! ile
 büyür; n = 20 için bile kullanılamaz. Büyük sistemler için Gauss eliminasyonu gerekir.
@@ -48,20 +48,20 @@ başka satırdan çıkarmak, iki satırın yerini değiştirmek.
 
 k. adımda (k = 1, …, n − 1) **pivot** aₖₖ'dir. k'nin altındaki her i satırı için **çarpan**
 
-**mᵢₖ = aᵢₖ / aₖₖ**
+**mᵢₖ = aᵢₖ / aₖₖ** {{neden: Eliminasyon çarpanı için ilgili elemanı pivot elemana böl}}
 
 hesaplanır ve i. satırdan mᵢₖ × (k. satır) çıkarılır: aᵢⱼ ← aᵢⱼ − mᵢₖaₖⱼ, bᵢ ← bᵢ − mᵢₖbₖ. Böylece k. sütunda pivotun
 altı sıfırlanır.
 
 ### Geri yerine koyma
 
-xₙ = bₙ/aₙₙ; i = n − 1, …, 1 için **xᵢ = (bᵢ − Σⱼ₌ᵢ₊₁ⁿ aᵢⱼxⱼ)/aᵢᵢ**
+xₙ = bₙ/aₙₙ; i = n − 1, …, 1 için **xᵢ = (bᵢ − Σⱼ₌ᵢ₊₁ⁿ aᵢⱼxⱼ)/aᵢᵢ** {{neden: Son sağ tarafı köşegen elemanına bölerek xₙ değerini çek ¦ Bulunan bilinmeyenleri üst satırlara yerleştirip sırayla geri çöz}}
 
 ### Çözümlü örnek 1
 
 2x₁ + x₂ − x₃ = 8
 −3x₁ − x₂ + 2x₃ = −11
-−2x₁ + x₂ + 2x₃ = −3
+−2x₁ + x₂ + 2x₃ = −3 {{neden: -}}
 
 Genişletilmiş matris:
 
@@ -71,14 +71,14 @@ Genişletilmiş matris:
 | S2 | −3 | −1 | 2 | −11 |
 | S3 | −2 | 1 | 2 | −3 |
 
-**Adım 1** (pivot a₁₁ = 2): m₂₁ = −3/2 = −1,5; m₃₁ = −2/2 = −1.
+**Adım 1** (pivot a₁₁ = 2): m₂₁ = −3/2 = −1,5; m₃₁ = −2/2 = −1. {{neden: İkinci satırın ilk elemanını pivota bölerek çarpanı belirle ¦ Üçüncü satırın ilk elemanını pivota bölerek çarpanı belirle}}
 
-- S2 ← S2 − (−1,5)S1 = [0; 0,5; 0,5 | 1]
-- S3 ← S3 − (−1)S1 = [0; 2; 1 | 5]
+- S2 ← S2 − (−1,5)S1 = [0; 0,5; 0,5 | 1] {{neden: -}}
+- S3 ← S3 − (−1)S1 = [0; 2; 1 | 5] {{neden: -}}
 
 **Adım 2** (pivot a₂₂ = 0,5): m₃₂ = 2/0,5 = 4.
 
-- S3 ← S3 − 4·S2 = [0; 0; −1 | 1]
+- S3 ← S3 − 4·S2 = [0; 0; −1 | 1] {{neden: -}}
 
 Üst üçgen sistem:
 
@@ -88,25 +88,25 @@ Genişletilmiş matris:
 | S2 | 0 | 0,5 | 0,5 | 1 |
 | S3 | 0 | 0 | −1 | 1 |
 
-Geri yerine koyma: x₃ = 1/(−1) = **−1**; x₂ = (1 − 0,5·(−1))/0,5 = **3**; x₁ = (8 − 1·3 − (−1)·(−1))/2 = (8 − 3 − 1)/2 = **2**.
+Geri yerine koyma: x₃ = 1/(−1) = **−1**; x₂ = (1 − 0,5·(−1))/0,5 = **3**; x₁ = (8 − 1·3 − (−1)·(−1))/2 = (8 − 3 − 1)/2 = **2**. {{neden: Üçüncü denklemden x₃ değerini doğrudan çek ¦ Bulunan x₃ değerini ikinci denklemde yerine koyup x₂ değerini çöz ¦ Bulunan x₂ ve x₃ değerlerini ilk denklemde yerine koy}}
 
-Kontrol: 2·2 + 3 − (−1) = 8 ✓; üçüncü denklem: −4 + 3 + 2·(−1) = −3 ✓.
+Kontrol: 2·2 + 3 − (−1) = 8 ✓; üçüncü denklem: −4 + 3 + 2·(−1) = −3 ✓. {{neden: Bulunan çözümü ilk denklemde yerine koyarak doğrula ¦ Bulunan çözümü üçüncü denklemde yerine koyarak doğrula}}
 
 ### Çözümlü örnek 2 (ondalıklı katsayılar)
 
 3x₁ − 0,1x₂ − 0,2x₃ = 7,85
 0,1x₁ + 7x₂ − 0,3x₃ = −19,3
-0,3x₁ − 0,2x₂ + 10x₃ = 71,4
+0,3x₁ − 0,2x₂ + 10x₃ = 71,4 {{neden: -}}
 
-m₂₁ = 0,1/3 = 0,0333333; m₃₁ = 0,3/3 = 0,1. Eliminasyondan sonra:
+m₂₁ = 0,1/3 = 0,0333333; m₃₁ = 0,3/3 = 0,1. Eliminasyondan sonra: {{neden: İkinci satırın ilk katsayısını pivota bölerek m₂₁ çarpanını bul ¦ Üçüncü satırın ilk katsayısını pivota bölerek m₃₁ çarpanını bul}}
 
 - S2: [0; 7,003333; −0,293333 | −19,561667]
 - S3: [0; −0,19; 10,02 | 70,615]
 
-m₃₂ = −0,19/7,003333 = −0,0271300. S3: [0; 0; 10,012042 | 70,084293].
+m₃₂ = −0,19/7,003333 = −0,0271300. S3: [0; 0; 10,012042 | 70,084293]. {{neden: Güncellenmiş üçüncü satırdaki x₂ katsayısını yeni pivota böl ¦ İkinci satırı m₃₂ ile çarpıp üçüncü satırdan çıkararak x₂ terimini sıfırla}}
 
 Geri yerine koyma: x₃ = 70,084293/10,012042 = **7,000**; x₂ = (−19,561667 + 0,293333·7)/7,003333 = **−2,500**;
-x₁ = (7,85 + 0,1·(−2,5) + 0,2·7)/3 = **3,000**. Çözüm (3; −2,5; 7).
+x₁ = (7,85 + 0,1·(−2,5) + 0,2·7)/3 = **3,000**. Çözüm (3; −2,5; 7). {{neden: Üçüncü denklemden x₃ değerini doğrudan çek ¦ Bulunan x₃ değerini ikinci denklemde yerine koyup x₂ değerini çöz ¦ Bulunan x₂ ve x₃ değerlerini ilk denklemde yerine koy}}
 
 ## 4. İşlem sayısı
 
@@ -130,7 +130,7 @@ gözlem 7. haftada LU ayrıştırmasını motive edecektir: aynı A ile farklı 
 
 Pivot sıfırsa çarpan tanımsızdır. Örnek:
 
-2x₂ + x₃ = 5; x₁ + x₂ + x₃ = 6; 2x₁ + x₂ + 3x₃ = 13
+2x₂ + x₃ = 5; x₁ + x₂ + x₃ = 6; 2x₁ + x₂ + 3x₃ = 13 {{neden: -}}
 
 a₁₁ = 0 olduğundan doğrudan başlanamaz. Satırların yeri değiştirilir (pivotlama). En büyük |aᵢ₁| = 2 olan 3. satır üste
 alınırsa eliminasyon sorunsuz ilerler ve çözüm x = (7/3; 4/3; 7/3) bulunur.
@@ -140,11 +140,11 @@ alınırsa eliminasyon sorunsuz ilerler ve çözüm x = (7/3; 4/3; 7/3) bulunur.
 Pivot sıfır değil ama çok küçükse çarpanlar çok büyür ve yuvarlama hataları büyütülür. Örnek:
 
 0,0003x₁ + 3,0000x₂ = 2,0001
-1,0000x₁ + 1,0000x₂ = 1,0000
+1,0000x₁ + 1,0000x₂ = 1,0000 {{neden: -}}
 
 Gerçek çözüm x₁ = 1/3, x₂ = 2/3. Pivotlamadan eliminasyon yapılırsa m₂₁ = 1/0,0003 ≈ 3333 olur ve x₂ = 2/3 bulunur;
 ancak x₁ = (2,0001 − 3x₂)/0,0003 formülünde yakın iki sayı çıkarılır. x₂ farklı anlamlı basamak sayılarına yuvarlanarak
-yerine konursa:
+yerine konursa: {{neden:  ¦ Küçük pivota bölme çok büyük eliminasyon çarpanı üretir}}
 
 | x₂ (anlamlı basamak) | x₁ = (2,0001 − 3x₂)/0,0003 | x₁ bağıl hatası |
 |---|---|---|
@@ -196,7 +196,7 @@ olup Gauss eliminasyonundan (≈ 2n³/3) yaklaşık %50 fazladır. Bu yüzden te
 **matris tersi** hesabında kullanışlıdır: [A | I] genişletilmiş matrisine Gauss-Jordan uygulanır ve sonuçta [I | A⁻¹]
 elde edilir.
 
-**Örnek.** A = [[4, 7], [2, 6]].
+**Örnek.** A = [[4, 7], [2, 6]]. {{neden: -}}
 
 | | | | | |
 |---|---|---|---|---|
@@ -207,7 +207,7 @@ elde edilir.
 | S2 ← S2/2,5 | 0 | 1 | −0,2 | 0,4 |
 | S1 ← S1 − 1,75S2 | 1 | 0 | 0,6 | −0,7 |
 
-A⁻¹ = [[0,6; −0,7], [−0,2; 0,4]]. Kontrol: 2×2 için A⁻¹ = (1/det A)[[d, −b], [−c, a]] = (1/10)[[6, −7], [−2, 4]] ✓.
+A⁻¹ = [[0,6; −0,7], [−0,2; 0,4]]. Kontrol: 2×2 için A⁻¹ = (1/det A)[[d, −b], [−c, a]] = (1/10)[[6, −7], [−2, 4]] ✓. {{neden: Gauss-Jordan eliminasyonu sonrası sağ blokta elde edilen ters matris ¦ Klasik ters matris formülüyle sonucu doğrula}}
 
 Uyarı: Ax = b sistemini x = A⁻¹b ile çözmek, Gauss eliminasyonundan **daha pahalı ve daha az doğrudur**. Ters matris
 ancak kendisine gerçekten ihtiyaç olduğunda hesaplanmalıdır (örneğin A⁻¹'in elemanlarının fiziksel bir anlamı varsa ya da
@@ -245,7 +245,7 @@ küçük) matris tekil ya da tekile çok yakındır; program bunu kullanıcıya 
 Üç göz akımı I₁, I₂, I₃ olan bir dirençli devrede Kirchhoff gerilim yasası her göz için bir denklem verir. Dirençler
 ve kaynaklar yerine konunca örneğin
 
-4I₁ − 2I₂ + I₃ = 11; −2I₁ + 4I₂ − 2I₃ = −16; I₁ − 2I₂ + 4I₃ = 17
+4I₁ − 2I₂ + I₃ = 11; −2I₁ + 4I₂ − 2I₃ = −16; I₁ − 2I₂ + 4I₃ = 17 {{neden: -}}
 
 sistemi elde edilir. m₂₁ = −0,5, m₃₁ = 0,25 ile birinci adım, m₃₂ = −0,5 ile ikinci adım yapılırsa üst üçgen köşegen
 4, 3, 3 olur ve geri yerine koymayla I₃ = 3, I₂ = −2, I₁ = 1 A bulunur. Negatif işaret, ikinci göz akımının varsayılan
@@ -265,7 +265,7 @@ Kötü koşulun bir göstergesi de **artığın (residual)** yanıltıcı biçim
 
 ## Özet
 
-- Ax = b; det A ≠ 0 ise tek çözüm. Cramer kuralı yalnızca çok küçük sistemlerde pratiktir.
+- Ax = b; det A ≠ 0 ise tek çözüm. Cramer kuralı yalnızca çok küçük sistemlerde pratiktir. {{neden: -}}
 - **Gauss eliminasyonu**: mᵢₖ = aᵢₖ/aₖₖ ile ileri eliminasyon (≈ 2n³/3 flop) ve geri yerine koyma (≈ n² flop).
 - **Sıfır ya da küçük pivot** hatayı büyütür; **kısmi pivotlama** her adımda sütundaki en büyük mutlak değerli elemanı
   pivot yapar, |mᵢₖ| ≤ 1 sağlar. Ölçekli pivotlama farklı büyüklükteki denklemler için kullanılır.

@@ -6,10 +6,10 @@ değiştirilmesini** ve alan, hacim, ortalama değer, kütle ve kütle merkezi u
 
 ## 1. Tanım ve Fubini teoremi
 
-D = [a, b] × [c, d] dikdörtgeni küçük dikdörtgenlere bölünür; ∬ f dA = lim Σ f(xᵢ*, yⱼ*) ΔA (Riemann toplamı).
+D = [a, b] × [c, d] dikdörtgeni küçük dikdörtgenlere bölünür; ∬ f dA = lim Σ f(xᵢ*, yⱼ*) ΔA (Riemann toplamı). {{neden: -}}
 
 **Fubini teoremi**: f sürekli ise ∬_R f dA = ∫ₐᵇ ∫_c^d f(x, y) dy dx = ∫_c^d ∫ₐᵇ f(x, y) dx dy.
-İçteki integralde diğer değişken **sabit** tutulur (kısmi integral).
+İçteki integralde diğer değişken **sabit** tutulur (kısmi integral). {{neden: -}}
 
 - ∫₁³ ∫₀² x²y dy dx = ∫₁³ x² · 2 dx = 2 · 26/3 = **52/3**. {{neden: Önce x sabitken y'ye, sonra x'e göre integral al}}
 - ∫₀^(π/2) ∫₀^(π/2) sin(x + y) dx dy = **2**. {{neden: İçte x'e, dışta y'ye göre ardışık trigonometrik integral al}}
@@ -20,7 +20,7 @@ D = [a, b] × [c, d] dikdörtgeni küçük dikdörtgenlere bölünür; ∬ f dA 
 ## 2. Genel bölgeler
 
 **Tip I** (dikey şeritler): D = {a ≤ x ≤ b, g₁(x) ≤ y ≤ g₂(x)} ⇒ ∫ₐᵇ ∫_{g₁(x)}^{g₂(x)} f dy dx.
-**Tip II** (yatay şeritler): D = {c ≤ y ≤ d, h₁(y) ≤ x ≤ h₂(y)} ⇒ ∫_c^d ∫_{h₁(y)}^{h₂(y)} f dx dy.
+**Tip II** (yatay şeritler): D = {c ≤ y ≤ d, h₁(y) ≤ x ≤ h₂(y)} ⇒ ∫_c^d ∫_{h₁(y)}^{h₂(y)} f dx dy. {{neden:  ¦ Önce y değişkenine, sonra x değişkenine göre tekrarlı integrali yaz ¦  ¦ Önce x değişkenine, sonra y değişkenine göre tekrarlı integrali yaz}}
 
 **Örnek**: y = x² ile y = x arasındaki bölge (0 ≤ x ≤ 1): ∬ xy dA = ∫₀¹ ∫_{x²}^{x} xy dy dx = ∫₀¹ (x³ − x⁵)/2 dx = **1/24**. {{neden: Tip I sınırlarını yazıp önce y, sonra x integrali al}}
 

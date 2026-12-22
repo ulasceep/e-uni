@@ -9,7 +9,7 @@ grafik yöntem, ikiye bölme (bisection) ve regula falsi (yanlış konum).
 ## 1. Kök kavramı ve grafik yöntem
 
 Her denklem f(x) = 0 biçimine getirilebilir. Örneğin e^(−x) = x denklemi f(x) = e^(−x) − x = 0 olarak yazılır. Kök,
-y = f(x) grafiğinin x eksenini kestiği noktadır.
+y = f(x) grafiğinin x eksenini kestiği noktadır. {{neden:  ¦ Tüm terimleri bir tarafa toplayıp f(x) oluştur ¦ }}
 
 **Grafik yöntem** en basit yaklaşımdır: fonksiyon çizilir ve eksenin kesildiği yer okunur. Kaba bir tahmin (genellikle
 1-2 anlamlı basamak) verir, ancak çok değerlidir:
@@ -77,7 +77,7 @@ sonra aralık Δx⁰/2ⁿ olur. n. iterasyonda hesaplanan orta nokta cₙ bu yen
 içindedir; bu yüzden **|kök − cₙ| ≤ Δx⁰/2ⁿ** sağlanır. Bir sonraki orta nokta kullanılırsa sınır yarıya iner. Yaygın
 kullanılan biçim, aralığın genişliğinin istenen mutlak hata E_ad'nin altına inmesini şart koşar:
 
-**Δx⁰/2ⁿ ≤ E_ad ⇒ n ≥ log₂(Δx⁰/E_ad) = ln(Δx⁰/E_ad)/ln 2**
+**Δx⁰/2ⁿ ≤ E_ad ⇒ n ≥ log₂(Δx⁰/E_ad) = ln(Δx⁰/E_ad)/ln 2** {{neden: İkiye bölme hata sınırını hedeflenen toleransla kısıtla ¦ İki tarafın logaritmasını alarak iterasyon sayısı n'yi çek}}
 
 | Δx⁰ | E_ad | log₂(Δx⁰/E_ad) | n |
 |---|---|---|---|
@@ -110,7 +110,7 @@ katıldığından kök, |f|'si küçük olan uca daha yakın aranır.
 
 Benzer üçgenlerden:
 
-f(a)/(c − a) = f(b)/(c − b) ⇒ **c = b − f(b)(a − b)/(f(a) − f(b))**
+f(a)/(c − a) = f(b)/(c − b) ⇒ **c = b − f(b)(a − b)/(f(a) − f(b))** {{neden: Benzer üçgenlerden kirişin x eksenini kestiği oranı kur ¦ Eşitlikten yeni kök tahmini c'yi yalnız bırak}}
 
 Eşdeğer biçim: c = [a·f(b) − b·f(a)]/[f(b) − f(a)]. Aralığın güncellenmesi ikiye bölmedeki gibidir.
 
@@ -126,7 +126,7 @@ Eşdeğer biçim: c = [a·f(b) − b·f(a)]/[f(b) − f(a)]. Aralığın güncel
 | 4 | 0 | 0,567703 | 1 | −0,000877 | 0,567206 | −0,000098 | 0,0877 |
 | 5 | 0 | 0,567206 | 1 | −0,000098 | 0,567150 | −0,000011 | 0,0098 |
 
-İlk adımın hesabı: c = 1 − (−0,632121)(0 − 1)/(1 − (−0,632121)) = 1 − 0,632121/1,632121 = 0,612700.
+İlk adımın hesabı: c = 1 − (−0,632121)(0 − 1)/(1 − (−0,632121)) = 1 − 0,632121/1,632121 = 0,612700. {{neden: Aralık uç değerlerini regula falsi formülünde yerine koy}}
 
 Karşılaştırma için aynı problemde ikiye bölme 7. iterasyonda 0,570312 değerinde ve εₐ = %1,37'dedir. Regula falsi 5
 iterasyonda 0,567150'ye (gerçek hata 7×10⁻⁶) ulaşmıştır.
@@ -220,7 +220,7 @@ Pratikte şu ölçütlerden biri ya da birkaçı birlikte kullanılır:
 2. **Mutlak yaklaşık hata**: |c_yeni − c_eski| < E.
 3. **Fonksiyon değeri**: |f(c)| < δ. Fonksiyon kök yakınında çok yatıksa (küçük eğim) |f(c)| küçük olduğu halde c kökten
    uzak olabilir; çok dikse tersi olabilir. Bu yüzden tek başına güvenilir değildir.
-4. **İterasyon sınırı**: i ≥ i_maks.
+4. **İterasyon sınırı**: i ≥ i_maks. {{neden: Sonsuz döngüyü önlemek için üst adım sınırını denetle}}
 
 ## 7. Mühendislik uygulaması
 
@@ -249,7 +249,7 @@ Sınavda ya da programlamada hata yapmamak için şu adımlar izlenmelidir:
 
 - Kök, f(x) = 0'ı sağlayan x'tir. Grafik yöntem ve artımlı arama, kök sayısı ve başlangıç aralığı için kullanılır.
 - f sürekli ve f(a)f(b) < 0 ise (a, b)'de en az bir kök vardır. Çift katlı kökler ve süreksizlikler kapalı yöntemleri yanıltır.
-- **İkiye bölme**: c = (a + b)/2; her zaman yakınsar; n ≥ log₂(Δx⁰/E_ad) iterasyonla istenen hataya ulaşılır; her 3,3
+- **İkiye bölme**: c = (a + b)/2; her zaman yakınsar; n ≥ log₂(Δx⁰/E_ad) iterasyonla istenen hataya ulaşılır; her 3,3 {{neden: -}}
   iterasyon bir ondalık basamak kazandırır.
 - **Regula falsi**: c = b − f(b)(a − b)/(f(a) − f(b)); genellikle ikiye bölmeden hızlıdır, ama bir uç takılı kalırsa
   (f eğri ise) çok yavaşlayabilir. Değiştirilmiş regula falsi bu sorunu giderir.

@@ -7,11 +7,11 @@ denklemleri tam hâle getiren **integrasyon çarpanını** ve özel biçimli ça
 
 ## 1. Tam diferansiyel ve tamlık koşulu
 
-M(x, y)dx + N(x, y)dy = 0, bir F için **F_x = M, F_y = N** ise **tamdır**; çözüm **F(x, y) = C**.
+M(x, y)dx + N(x, y)dy = 0, bir F için **F_x = M, F_y = N** ise **tamdır**; çözüm **F(x, y) = C**. {{neden: -}}
 
 **Tamlık koşulu** (M, N ve kısmi türevleri sürekli, bölge basit bağlantılı):
 
-**∂M/∂y = ∂N/∂x**
+**∂M/∂y = ∂N/∂x** {{neden: -}}
 
 (Gerekçe: F_xy = F_yx karışık türevlerin eşitliği.)
 
@@ -25,13 +25,13 @@ M(x, y)dx + N(x, y)dy = 0, bir F için **F_x = M, F_y = N** ise **tamdır**; ç�
 
 **Örnek 1**: (2xy + 3)dx + (x² + 4y)dy = 0. M_y = 2x = N_x ✓.
 F = ∫(2xy + 3)dx = x²y + 3x + g(y); F_y = x² + g'(y) = x² + 4y ⇒ g' = 4y ⇒ g = 2y².
-**x²y + 3x + 2y² = C**.
+**x²y + 3x + 2y² = C**. {{neden:  ¦ Kısmi türevlerle tamlık koşulunu doğrula ¦ M ifadesinin x değişkenine göre integralini al ¦ F fonksiyonunun y türevini N ifadesine eşitle ¦ İki taraftaki ortak terimleri sadeleştir ¦ y değişkenine göre integral alarak g fonksiyonunu bul ¦ g fonksiyonunu yerine koyup genel çözümü yaz}}
 
 **Örnek 2**: (y cos x + 2xeʸ)dx + (sin x + x²eʸ − 1)dy = 0. M_y = cos x + 2xeʸ = N_x ✓.
-F = y sin x + x²eʸ + g(y); F_y = sin x + x²eʸ + g' ⇒ g' = −1 ⇒ **y sin x + x²eʸ − y = C**.
+F = y sin x + x²eʸ + g(y); F_y = sin x + x²eʸ + g' ⇒ g' = −1 ⇒ **y sin x + x²eʸ − y = C**. {{neden:  ¦ Kısmi türevlerle tamlık koşulunu doğrula ¦ M ifadesinin x değişkenine göre integralini al ¦ F fonksiyonunun y değişkenine göre türevini al ¦ Türevi N ifadesine eşitleyip ortak terimleri sadeleştir ¦ İntegralle g fonksiyonunu bulup genel çözümü yaz}}
 
 **Örnek 3** (BDP): (2x + y)dx + (x + 2y)dy = 0, y(1) = 1. M_y = 1 = N_x. F = x² + xy + y² ⇒ C = 3 ⇒
-**x² + xy + y² = 3**.
+**x² + xy + y² = 3**. {{neden:  ¦ Kısmi türevlerle tamlık koşulunu doğrula ¦ M ve N ifadelerinden integralle potansiyel F fonksiyonunu bul ¦ Başlangıç koşulunu yerine koyarak C sabitini bul ¦ Bulunan C değerini çözümde yerine yaz}}
 
 > ⚠️ Sık hata: g(y) bulunurken x içeren terimler kalıyorsa ya tamlık yanlış kontrol edilmiştir ya da integralde hata vardır.
 
@@ -42,24 +42,24 @@ Tam olmayan bir denklemi bir μ(x, y) ile çarpınca tam hâle geliyorsa μ'ye *
 
 **Yalnızca x'e bağlı çarpan**: (M_y − N_x)/N yalnızca x'e bağlıysa
 
-**μ(x) = exp(∫ (M_y − N_x)/N dx)**.
+**μ(x) = exp(∫ (M_y − N_x)/N dx)**. {{neden: -}}
 
 **Yalnızca y'ye bağlı çarpan**: (N_x − M_y)/M yalnızca y'ye bağlıysa
 
-**μ(y) = exp(∫ (N_x − M_y)/M dy)**.
+**μ(y) = exp(∫ (N_x − M_y)/M dy)**. {{neden: -}}
 
 **Örnek 4**: (3xy + y²)dx + (x² + xy)dy = 0. M_y = 3x + 2y, N_x = 2x + y; M_y − N_x = x + y;
 (M_y − N_x)/N = (x + y)/(x(x + y)) = 1/x ⇒ **μ = x**.
-Çarpınca: (3x²y + xy²)dx + (x³ + x²y)dy = 0 (tam). F = x³y + x²y²/2 = C.
+Çarpınca: (3x²y + xy²)dx + (x³ + x²y)dy = 0 (tam). F = x³y + x²y²/2 = C. {{neden:  ¦ Tamlık kontrolü için kısmi türevleri al ¦ İntegrasyon çarpanı için kısmi türevlerin farkını al ¦ Farkı N ifadesine bölerek yalnızca x cinsinden yaz ¦ İntegrasyon çarpanı formülünü uygula ¦ Denklemi integrasyon çarpanıyla çarpıp tam duruma getir ¦ Tam denklemi çözerek genel çözümü yaz}}
 
 **Örnek 5**: y dx + (2x − yeʸ)dy = 0. M_y = 1, N_x = 2; (N_x − M_y)/M = 1/y ⇒ **μ = y**.
-y²dx + (2xy − y²eʸ)dy = 0 ⇒ F = xy² − ∫y²eʸdy = **xy² − (y² − 2y + 2)eʸ = C**.
+y²dx + (2xy − y²eʸ)dy = 0 ⇒ F = xy² − ∫y²eʸdy = **xy² − (y² − 2y + 2)eʸ = C**. {{neden:  ¦ Tamlık kontrolü için kısmi türevleri al ¦ Kısmi türev farkını M ifadesine böl ¦ İntegrasyon çarpanı formülünü uygula ¦ Denklemi integrasyon çarpanıyla çarpıp tam duruma getir ¦ Kısmi integrasyonla potansiyel fonksiyonu bulup çözümü yaz}}
 
 **Örnek 6**: (x² + y² + x)dx + xy dy = 0. M_y = 2y, N_x = y; (M_y − N_x)/N = y/(xy) = 1/x ⇒ μ = x ⇒
-**x⁴/4 + x³/3 + x²y²/2 = C**.
+**x⁴/4 + x³/3 + x²y²/2 = C**. {{neden:  ¦ Tamlık kontrolü için kısmi türevleri al ¦ Kısmi türev farkını N ifadesine böl ¦ İntegrasyon çarpanı formülünü uygula ¦ Denklemi μ ile çarpıp tam denklem olarak çöz}}
 
 **Örnek 7**: (xy − 1)dx + (x² − xy)dy = 0. M_y = x, N_x = 2x − y; (M_y − N_x)/N = (−x + y)/(x(x − y)) = −1/x ⇒ μ = 1/x ⇒
-(y − 1/x)dx + (x − y)dy = 0 ⇒ **xy − y²/2 − ln|x| = C**.
+(y − 1/x)dx + (x − y)dy = 0 ⇒ **xy − y²/2 − ln|x| = C**. {{neden:  ¦ Tamlık kontrolü için kısmi türevleri al ¦ Kısmi türev farkını N ifadesine böl ¦ İntegrasyon çarpanı formülünü uygula ¦ Denklemi integrasyon çarpanıyla çarpıp tam duruma getir ¦ Tam denklemi çözerek genel çözümü yaz}}
 
 ## 4. Gruplama ile integrasyon çarpanı (tanınan diferansiyeller)
 
@@ -72,9 +72,9 @@ y²dx + (2xy − y²eʸ)dy = 0 ⇒ F = xy² − ∫y²eʸdy = **xy² − (y² �
 | (x dx + y dy)/(x² + y²) | d((1/2)ln(x² + y²)) |
 | (x dy − y dx)/(xy) | d(ln|y/x|) |
 
-**Örnek 8**: y dx − x dy = 0. μ = 1/x², 1/y², 1/(xy) hepsi çarpandır: d(−y/x) = 0 ⇒ **y = Cx**. (İntegrasyon çarpanı tek değildir.)
+**Örnek 8**: y dx − x dy = 0. μ = 1/x², 1/y², 1/(xy) hepsi çarpandır: d(−y/x) = 0 ⇒ **y = Cx**. (İntegrasyon çarpanı tek değildir.) {{neden:  ¦ Bölüm türevi biçimine getirmek için integrasyon çarpanıyla çarp ¦ İki tarafın integralini alıp y değişkenini yalnız bırak}}
 
-**Örnek 9**: x dy − y dx = (x² + y²)dx ⇒ (x dy − y dx)/(x² + y²) = dx ⇒ arctan(y/x) = x + C ⇒ **y = x tan(x + C)**.
+**Örnek 9**: x dy − y dx = (x² + y²)dx ⇒ (x dy − y dx)/(x² + y²) = dx ⇒ arctan(y/x) = x + C ⇒ **y = x tan(x + C)**. {{neden:  ¦ Arktanjant diferansiyeli elde etmek için sağdaki çarpana böl ¦ Tanınan diferansiyeli kullanarak iki tarafın integralini al ¦ İki tarafın tanjantını alıp y değişkenini yalnız bırak}}
 
 ## 5. Diğer özel çarpanlar
 

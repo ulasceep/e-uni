@@ -30,11 +30,11 @@ Bir hattın iki ucundaki iki kabarcık (iki ters çevirme) birbirini yok eder.
 2. Her çarpım terimi için bir NAND, terimleri birleştirmek için çıkışta bir NAND.
 3. Tek literal terimleri (ör. + C) çıkış NAND'ına **tümlenmiş** olarak gir (C').
 
-Gerekçe: F = AB + CD = ((AB)'(CD)')' (çift tümleme + De Morgan).
+Gerekçe: F = AB + CD = ((AB)'(CD)')' (çift tümleme + De Morgan). {{neden: -}}
 
 **Örnek**: F = AB' + A'C + B'C' ⇒ 3 giriş NAND'ı ((AB')', (A'C)', (B'C')') + 1 çıkış NAND'ı = 4 NAND (tümleyenler hazırsa).
 
-**Tek literal örneği**: F = AB + C ⇒ F = ((AB)' · C')' ⇒ 1 NAND (AB) + C' + çıkış NAND'ı.
+**Tek literal örneği**: F = AB + C ⇒ F = ((AB)' · C')' ⇒ 1 NAND (AB) + C' + çıkış NAND'ı. {{neden:  ¦ Çift tümleme ve De Morgan ile ifadeyi NAND yapısına dönüştür ¦ İki seviyeli NAND devresinde tek literali tümlenmiş giriş olarak bağla}}
 
 ## 4. İki seviyeli NOR gerçeklemesi (POS → NOR-NOR)
 
@@ -42,15 +42,15 @@ Gerekçe: F = AB + CD = ((AB)'(CD)')' (çift tümleme + De Morgan).
 2. Her toplam terimi için bir NOR, çıkışta bir NOR.
 3. Tek literal terimler çıkış NOR'una tümlenmiş girer.
 
-Gerekçe: F = (A + B)(C + D) = ((A + B)' + (C + D)')'.
+Gerekçe: F = (A + B)(C + D) = ((A + B)' + (C + D)')'. {{neden: Çift tümleme ve De Morgan ile POS ifadesini NOR yapısına çevir}}
 
-**Örnek**: F = (A + B')(B + C)(A' + C') ⇒ 3 NOR + 1 çıkış NOR.
+**Örnek**: F = (A + B')(B + C)(A' + C') ⇒ 3 NOR + 1 çıkış NOR. {{neden:  ¦ Her toplam terimini bir NOR kapısı ve çıkış NOR'u ile kur}}
 
 > 💡 SOP biçimindeki bir fonksiyonu NOR ile kurmak için önce POS'a çevir (K-map'te 0'lar); POS biçimini NAND ile kurmak için SOP'ye çevir.
 
 ## 5. Diğer iki seviyeli biçimler
 
-- AND-OR (SOP) = NAND-NAND. OR-AND (POS) = NOR-NOR.
+- AND-OR (SOP) = NAND-NAND. OR-AND (POS) = NOR-NOR. {{neden: İki seviyeli SOP devresi doğrudan NAND kapılarıyla eşdeğer kurulur ¦ İki seviyeli POS devresi doğrudan NOR kapılarıyla eşdeğer kurulur}}
 - **NOR-OR, NAND-AND** (dejenere olmayan diğer biçimler): AND-OR-INVERT (AOI): F = (AB + CD)' — F' SOP'si ile kurulur.
 
 ## 6. Çok seviyeli devrelerin dönüştürülmesi
@@ -59,17 +59,17 @@ Yöntem (NAND için):
 1. AND'leri NAND sembolüyle, OR'ları "girişleri kabarcıklı OR" (yine NAND) sembolüyle değiştir.
 2. Kabarcıkların eşleşmediği hatlara bir **NOT** (tek girişli NAND) ekle veya giriş literalini tümle.
 
-**Örnek**: F = A(CD + B) + BC'.
+**Örnek**: F = A(CD + B) + BC'. {{neden: -}}
 - Seviyeler: AND(C, D) → OR(·, B) → AND(A, ·) → OR(·, BC').
 - N1 = (CD)'. OR seviyesi "kabarcıklı OR" olarak NAND olur; diğer girişi B olan bu NAND'a **B'** girilir:
-  N2 = (N1 · B')' = CD + B.
-- N3 = (A · N2)'. N4 = (B · C')'. Çıkış: F = (N3 · N4)' = A(CD + B) + BC'.
+  N2 = (N1 · B')' = CD + B. {{neden: De Morgan kuralıyla ara NAND çıkışının toplam terimine eşitliğini göster}}
+- N3 = (A · N2)'. N4 = (B · C')'. Çıkış: F = (N3 · N4)' = A(CD + B) + BC'. {{neden: Üst daldaki çarpımı bir NAND kapısıyla üret ¦ Alt daldaki çarpımı ayrı bir NAND kapısıyla üret ¦ İki ara NAND çıkışını son NAND ile birleştirip De Morgan'la doğrula}}
 - Toplam **5 NAND** (B' ve C' hazır kabul edilirse). Doğruluk tablosuyla 16 girişin hepsinde orijinal devreyle aynı çıkış verir.
 
 ## 7. XOR ve eşlik devreleri
 
 - XOR 4 NAND ile: G1 = (AB)', G2 = (A G1)', G3 = (B G1)', F = (G2 G3)' = A ⊕ B.
-- 3 bit tek eşlik üretici: P = A ⊕ B ⊕ C; alıcıda C = A ⊕ B ⊕ C ⊕ P (C = 1 ⇒ hata).
+- 3 bit tek eşlik üretici: P = A ⊕ B ⊕ C; alıcıda C = A ⊕ B ⊕ C ⊕ P (C = 1 ⇒ hata). {{neden:  ¦ Veri bitleri ile eşlik bitini XOR'layarak tek bitlik hatayı yakala}}
 - XOR'un K-map'i dama tahtası desenlidir; SOP ile pahalı, XOR kapısıyla ucuzdur.
 
 ## Sınavda nasıl çıkar?

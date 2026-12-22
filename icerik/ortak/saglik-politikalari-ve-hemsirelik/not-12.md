@@ -208,8 +208,8 @@ Son madde önemlidir. Bir hemşire vaktinin bir kısmını kâğıt işine harc�
 Bir ilçenin nüfusu 250.000, ilçede çalışan hemşire sayısı 550 olsun.
 
 1. Formül: (hemşire sayısı ÷ nüfus) × 1000
-2. 550 ÷ 250.000 = 0,0022
-3. 0,0022 × 1000 = 2,2
+2. 550 ÷ 250.000 = 0,0022 {{neden: -}}
+3. 0,0022 × 1000 = 2,2 {{neden: Ondalık oranı binde değerine çevir}}
 
 Sonuç: 1000 kişiye 2,2 hemşire düşer.
 
@@ -225,8 +225,8 @@ Dikkat edersen gece aynı hastalara bakan hemşire sayısı yarıdan da azdır. 
 Bir hastanede yıl içinde ortalama 80 hemşire çalışmış, 12 hemşire ayrılmış.
 
 1. Formül: (ayrılan ÷ ortalama çalışan) × 100
-2. 12 ÷ 80 = 0,15
-3. 0,15 × 100 = %15
+2. 12 ÷ 80 = 0,15 {{neden: -}}
+3. 0,15 × 100 = %15 {{neden: Ondalık oranı yüzde değerine çevir}}
 
 Sonuç: Yıllık devir hızı %15'tir.
 

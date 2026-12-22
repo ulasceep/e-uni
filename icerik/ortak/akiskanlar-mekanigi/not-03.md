@@ -102,7 +102,7 @@ Tüpün üstünde neredeyse vakum oluşur (cıvanın buhar basıncı çok küç�
 - Tüp kesit alanı sonucu etkilemez; yalnızca kılcal etkileri azaltmak için yeterince geniş olmalıdır.
 
 Barometreyle yükseklik ölçülebilir: bir binanın tabanında 755 mmHg, çatısında 720 mmHg okunuyorsa ve hava yoğunluğu 1,18 kg/m³
-ise ρ_hava·g·H = ρ_Hg·g·Δh ⇒ H = (0,035·13 600)/1,18 ≈ **403 m**.
+ise ρ_hava·g·H = ρ_Hg·g·Δh ⇒ H = (0,035·13 600)/1,18 ≈ **403 m**. {{neden: Hava ve cıva sütunu basınç eşitliğinden g'leri sadeleştirip H'yi çek}}
 
 ## 5. Manometreler
 
@@ -167,7 +167,7 @@ düşey yükseklik h = L·sin θ'dır. Böylece küçük bir h, daha uzun ve dah
 ## 7. Çözümlü örnek: tank ve manometre
 
 Kapalı bir tankın üst kısmında basınçlı hava, altında 2 m derinliğinde su vardır. Tankın tabanındaki gösterge 50 kPa okuyor.
-Üstteki havanın gösterge basıncı nedir? Taban basıncı P_taban = P_hava + ρgh ⇒ P_hava = 50 − 1000·9,81·2/1000 = 50 − 19,62 = **30,38 kPa** (gösterge).
+Üstteki havanın gösterge basıncı nedir? Taban basıncı P_taban = P_hava + ρgh ⇒ P_hava = 50 − 1000·9,81·2/1000 = 50 − 19,62 = **30,38 kPa** (gösterge). {{neden:  ¦ Taban basıncından su sütununun kilopaskal basıncını çıkar}}
 
 Aynı tanktaki havaya bağlı cıvalı açık bir U-boru manometrede (hava sütununun katkısı ihmal) seviye farkı ne olur?
 h = P_hava/(ρ_Hg g) = 30 380/(13 600·9,81) ≈ **0,228 m**.
@@ -180,7 +180,7 @@ Su taşıyan iki boru (A ve B) arasına cıvalı bir U-boru bağlanmıştır. B 
 aşağı inildiğinde cıva arayüzüne ulaşılıyor; diğer koldaki cıva yüzeyi bu arayüzden 0,2 m yukarıdadır.
 
 Çözüm adımları:
-1. Diğer koldaki cıva yüzeyi A'nın 0,4 − 0,2 = 0,2 m altındadır. Buradan B'ye kadar su içinde 0,2 + 0,5 = 0,7 m çıkılır.
+1. Diğer koldaki cıva yüzeyi A'nın 0,4 − 0,2 = 0,2 m altındadır. Buradan B'ye kadar su içinde 0,2 + 0,5 = 0,7 m çıkılır. {{neden: -}}
 2. Denklem: P_A + ρ_w g(0,4) − ρ_Hg g(0,2) − ρ_w g(0,7) = P_B. {{neden: A'dan B'ye inerken ekle, çıkarken çıkar}}
 3. P_A − P_B = ρ_Hg g(0,2) + ρ_w g(0,3) = 26 683 + 2943 ≈ **29,6 kPa**. {{neden: P_B'yi sola, su terimlerini birleştirip sağa al}}
 
@@ -206,7 +206,7 @@ Hidrostatik denklem ideal gaz bağıntısıyla birleştirilirse:
 dP/P = −(g/R)·dz/(T₀ − Bz) ⇒ **P = P₀(1 − Bz/T₀)^(g/RB)** {{neden: Değişkenleri ayırıp sıcaklığı yükseklik fonksiyonu olarak yaz ¦ İki tarafın integralini alıp üstel biçimde düzenle}}
 
 Hava için g/(RB) = 9,81/(287·0,0065) ≈ 5,26. 5000 m'de P ≈ 101,325·(0,8872)^5,26 ≈ **54,0 kPa** bulunur. Aynı yükseklik için
-izotermal (288 K) model 56,0 kPa verir. Fark, soğuyan havanın daha yoğun olması ve basıncın daha hızlı düşmesinden kaynaklanır.
+izotermal (288 K) model 56,0 kPa verir. Fark, soğuyan havanın daha yoğun olması ve basıncın daha hızlı düşmesinden kaynaklanır. {{neden: Hava sabitlerini yerine koyarak üs katsayısını bul ¦ Yüksekliği ve üs katsayısını basınç bağıntısında yerine koy}}
 
 ### Örnek 4: Değişken yoğunluklu sıvı
 
@@ -232,8 +232,8 @@ Mutlak basınç, 101,325 kPa atmosfer basıncı eklenerek ≈ **10,16 MPa** bulu
 ## Özet
 
 - Basınç P = F/A, skalerdir; durgun akışkanda bir noktada her yönde eşittir.
-- P_gösterge = P_mutlak − P_atm; P_vakum = P_atm − P_mutlak.
-- Hidrostatik denklem dP/dz = −ρg; sıvıda P = P₀ + ρgh. Basınç kabın şekline bağlı değildir.
+- P_gösterge = P_mutlak − P_atm; P_vakum = P_atm − P_mutlak. {{neden: -}}
+- Hidrostatik denklem dP/dz = −ρg; sıvıda P = P₀ + ρgh. Basınç kabın şekline bağlı değildir. {{neden: -}}
 - Atmosferde izotermal kabulle P = P₀ exp(−gz/RT).
 - Hidrolik kaldıraçta F₂/F₁ = A₂/A₁.
 - Barometrede P_atm = ρ_Hg g h; 760 mmHg ≈ 101,3 kPa, su sütunu ≈ 10,3 m.

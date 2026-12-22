@@ -105,6 +105,6 @@ a(t) = 6t (m/s²), v(0) = 2 m/s, x(0) = 0 ⇒ v(t) = 3t² + 2, x(t) = t³ + 2t �
 
 - Önce **pozitif yönü** seç ve tüm büyüklükleri işaretleriyle yaz.
 - Sabit ivmeli harekette bilinenleri listeleyip uygun denklemi seç.
-- Serbest düşmede a = −g; tepe noktasında v = 0.
+- Serbest düşmede a = −g; tepe noktasında v = 0. {{neden: -}}
 - Grafik sorularında: x–t eğimi hız, v–t eğimi ivme, v–t alanı yer değiştirme.
 - İvme zamana bağlıysa türev/integral kullan; sabit ivme denklemlerini kullanma.

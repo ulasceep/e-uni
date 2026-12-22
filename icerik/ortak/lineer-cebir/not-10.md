@@ -22,11 +22,11 @@ Her m × n A için **T(x) = Ax** lineerdir. Tersine, **ℝⁿ → ℝᵐ her lin
 
 **Standart matris**: A = [T(e₁) T(e₂) … T(eₙ)] — sütunlar, standart taban vektörlerinin görüntüleri.
 
-**Örnek**: T(x, y) = (x + y, x − y, 2x) ⇒ T(e₁) = (1, 1, 2), T(e₂) = (1, −1, 0) ⇒ A = [1 1; 1 −1; 2 0].
+**Örnek**: T(x, y) = (x + y, x − y, 2x) ⇒ T(e₁) = (1, 1, 2), T(e₂) = (1, −1, 0) ⇒ A = [1 1; 1 −1; 2 0]. {{neden:  ¦ Standart taban vektörlerinin dönüşüm altındaki görüntülerini bul ¦ Bulunan görüntü vektörlerini standart matrisin sütunları olarak yerleştir}}
 
 **Değerlerden dönüşüm bulma**: T(1, 1) = (3, 1), T(1, −1) = (1, 5) ise (4, 2) = 3(1, 1) + 1(1, −1) ⇒ T(4, 2) = 3(3, 1) + (1, 5) = (10, 8).
 Standart matris: A = [3 1; 1 5][1 1; 1 −1]⁻¹ = [2 1; 3 −2].
-**Bir lineer dönüşüm, bir tabanın görüntüleriyle tamamen belirlenir.**
+**Bir lineer dönüşüm, bir tabanın görüntüleriyle tamamen belirlenir.** {{neden: Hedef vektörü görüntüleri bilinen vektörlerin lineer birleşimi olarak yaz ¦ Dönüşümün lineerliğini kullanarak görüntüyü doğrusal birleşimle bul ¦ Görüntü matrisini girdi vektörlerinin matris tersiyle sağdan çarp}}
 
 ## 3. Geometrik dönüşümler (ℝ²)
 
@@ -40,7 +40,7 @@ Standart matris: A = [3 1; 1 5][1 1; 1 −1]⁻¹ = [2 1; 3 −2].
 | k katlı ölçekleme | kI |
 | Yatay kayma (shear) | [1 k; 0 1] |
 
-Örnek: y = 2x doğrusuna izdüşüm P = (1/5)[1 2; 2 4]; P(3, 1) = (1, 2).
+Örnek: y = 2x doğrusuna izdüşüm P = (1/5)[1 2; 2 4]; P(3, 1) = (1, 2). {{neden:  ¦ İzdüşüm matrisini verilen vektörle çarparak görüntüyü bul}}
 
 ## 4. Diğer uzaylarda örnekler
 
@@ -54,26 +54,26 @@ Standart matris: A = [3 1; 1 5][1 1; 1 −1]⁻¹ = [2 1; 3 −2].
 - **Boyut teoremi**: **dim ker T + dim Im T = dim V** (rank–sıfırlığın genel hâli).
 
 **Örnek**: T(x, y, z) = (x + 2y − z, 2x + 4y + z, 3x + 6y). A'nın rankı 2:
-ker T = span{(−2, 1, 0)} (bir doğru), Im T = span{(1, 2, 3), (−1, 1, 0)} = {x + y − z = 0} düzlemi. 1 + 2 = 3 ✓.
+ker T = span{(−2, 1, 0)} (bir doğru), Im T = span{(1, 2, 3), (−1, 1, 0)} = {x + y − z = 0} düzlemi. 1 + 2 = 3 ✓. {{neden:  ¦ Çekirdek ve görüntü boyutlarının toplamını rank-sıfırlık teoremiyle doğrula}}
 
-**Türev** D : P₃ → P₂: ker D = sabitler (boyut 1), Im D = P₂ (boyut 3); 1 + 3 = 4 ✓.
+**Türev** D : P₃ → P₂: ker D = sabitler (boyut 1), Im D = P₂ (boyut 3); 1 + 3 = 4 ✓. {{neden:  ¦ Çekirdek ve görüntü boyutlarının toplamının tanım kümesi boyutunu verdiğini doğrula}}
 
 ## 6. Bire bir, örten, izomorfizm
 
-- **Bire bir** (injektif): T(u) = T(v) ⇒ u = v ⇔ **ker T = {0}**.
-- **Örten** (sürjektif): Im T = W ⇔ dim Im T = dim W.
+- **Bire bir** (injektif): T(u) = T(v) ⇒ u = v ⇔ **ker T = {0}**. {{neden: -}}
+- **Örten** (sürjektif): Im T = W ⇔ dim Im T = dim W. {{neden: -}}
 - **İzomorfizm**: bire bir ve örten. dim V = dim W = n ise bire bir ⇔ örten ⇔ izomorfizm.
 - Her n boyutlu uzay ℝⁿ'e izomorftur (koordinat dönüşümü v ↦ [v]_B).
 - dim V > dim W ⇒ T bire bir olamaz; dim V < dim W ⇒ örten olamaz.
 
-Örnek: T(x, y) = (x + y, x − y, 2x): ker = {0} ⇒ bire bir; ama ℝ² → ℝ³, görüntü 2 boyutlu ⇒ örten değil.
+Örnek: T(x, y) = (x + y, x − y, 2x): ker = {0} ⇒ bire bir; ama ℝ² → ℝ³, görüntü 2 boyutlu ⇒ örten değil. {{neden:  ¦ Çekirdek yalnızca sıfır olduğundan bire birdir, görüntü boyutunu karşılaştır ¦ Görüntü boyutu hedef uzayın boyutundan küçük olduğundan örten değildir}}
 
 ## 7. Bileşke ve ters dönüşüm
 
 - **(T₂ ∘ T₁)(x) = T₂(T₁(x))**, matrisi **A₂A₁** (sağdan sola!).
   Örnek: önce y = x'e göre yansıma S, sonra 90° döndürme R: RS = [−1 0; 0 1] (y eksenine göre yansıma); SR = [1 0; 0 −1] — **sıra önemli**.
 - T tersinir (izomorfizm) ⇔ A tersinir; **T⁻¹'in matrisi A⁻¹**.
-  T(x, y) = (2x + y, x + y) ⇒ T⁻¹(x, y) = (x − y, −x + 2y).
+  T(x, y) = (2x + y, x + y) ⇒ T⁻¹(x, y) = (x − y, −x + 2y). {{neden:  ¦ Dönüşümün standart matrisinin tersini alarak ters dönüşümü yaz}}
 
 ## Sınavda nasıl çıkar?
 

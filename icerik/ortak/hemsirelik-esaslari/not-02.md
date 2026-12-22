@@ -177,8 +177,8 @@ Ticari **sodyum hipoklorit (çamaşır suyu)** genellikle %5'liktir; bu oran yak
 **Soru:** %5'lik çamaşır suyuyla (a) 1.000 mL 1/10'luk ve (b) 1.000 mL 1/100'lük çözelti nasıl hazırlanır?
 
 **Çözüm:**
-1. **1/10'luk çözelti (1.000 mL):** Çamaşır suyu = 1.000 / 10 = **100 mL**; soğuk su = 1.000 - 100 = **900 mL**. Aktif klor düzeyi: 50.000 / 10 = **5.000 ppm**.
-2. **1/100'lük çözelti (1.000 mL):** Çamaşır suyu = 1.000 / 100 = **10 mL**; soğuk su = 1.000 - 10 = **990 mL**. Aktif klor düzeyi: 50.000 / 100 = **500 ppm**.
+1. **1/10'luk çözelti (1.000 mL):** Çamaşır suyu = 1.000 / 10 = **100 mL**; soğuk su = 1.000 - 100 = **900 mL**. Aktif klor düzeyi: 50.000 / 10 = **5.000 ppm**. {{neden: Toplam hacmi seyreltme faktörüne bölerek gereken çamaşır suyu miktarını belirle ¦ Toplam hacimden çamaşır suyu hacmini çıkararak eklenecek su miktarını belirle ¦ Başlangıç klor derişimini seyreltme faktörüne böl}}
+2. **1/100'lük çözelti (1.000 mL):** Çamaşır suyu = 1.000 / 100 = **10 mL**; soğuk su = 1.000 - 10 = **990 mL**. Aktif klor düzeyi: 50.000 / 100 = **500 ppm**. {{neden: Toplam hacmi seyreltme faktörüne bölerek gereken çamaşır suyu miktarını belirle ¦ Toplam hacimden çamaşır suyu hacmini çıkararak eklenecek su miktarını belirle ¦ Başlangıç klor derişimini seyreltme faktörüne böl}}
 
 Çözelti günlük taze ve soğuk suyla hazırlanır; amonyak veya asitli temizleyicilerle kesinlikle karıştırılmaz (zehirli klor gazı çıkar).
 

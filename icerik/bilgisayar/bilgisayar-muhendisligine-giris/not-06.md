@@ -54,7 +54,7 @@ Ek kullanışlı özdeşlikler: A + A'B = A + B; AB + AB' = A; **konsensüs** AB
 n girişli devrenin doğruluk tablosunda **2ⁿ satır** vardır. n değişkenle **2^(2ⁿ)** farklı Boole fonksiyonu tanımlanabilir (n = 2 ⇒ 16).
 
 **Tablodan ifade (çarpımlar toplamı)**: F = 1 olan her satır için bir çarpım (minterim) yazılır, hepsi toplanır.
-Örnek: F(A,B,C) yalnızca 011, 101, 110, 111 satırlarında 1 ⇒ F = A'BC + AB'C + ABC' + ABC = **AB + AC + BC** (çoğunluk fonksiyonu).
+Örnek: F(A,B,C) yalnızca 011, 101, 110, 111 satırlarında 1 ⇒ F = A'BC + AB'C + ABC' + ABC = **AB + AC + BC** (çoğunluk fonksiyonu). {{neden:  ¦ Çıkışı bir olan satırların minterimlerini toplayıp Boole cebriyle sadeleştir}}
 
 **Devre analizi**: girişten çıkışa doğru her kapının çıkışı yazılır. Örneğin F = (A + B)'C ⇒ yalnızca A = 0, B = 0, C = 1 için F = 1. {{neden:  ¦ Çarpımın bir olması için C'yi bir, parantez içini sıfır seç}}
 

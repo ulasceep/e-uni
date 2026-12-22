@@ -7,7 +7,7 @@ döngü tespiti, **topolojik sıralama**) öğreneceğiz.
 
 ## 1. Terminoloji
 
-**G = (V, E)**: V düğümler (köşeler), E kenarlar. |V| = n, |E| = m.
+**G = (V, E)**: V düğümler (köşeler), E kenarlar. |V| = n, |E| = m. {{neden: -}}
 
 | Terim | Anlamı |
 |---|---|

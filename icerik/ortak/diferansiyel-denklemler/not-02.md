@@ -7,7 +7,7 @@ indirgenmesini öğreneceğiz.
 
 ## 1. Tanım
 
-dy/dx = **g(x) · h(y)** biçiminde yazılabilen denklem ayrılabilirdir. Eşdeğer biçim: M(x)dx + N(y)dy = 0.
+dy/dx = **g(x) · h(y)** biçiminde yazılabilen denklem ayrılabilirdir. Eşdeğer biçim: M(x)dx + N(y)dy = 0. {{neden: -}}
 
 - Ayrılabilir: y' = xy, y' = eˣ⁻ʸ = eˣ · e⁻ʸ, y' = (1 + y²)/(1 + x²), y' = y cos x.
 - Ayrılabilir değil: y' = x + y, y' = sin(xy) (çarpım biçimine ayrılamaz).
@@ -114,7 +114,7 @@ Sonuç: K = 2 yaz, 1'i karşıya at :: y = 2e^{x³} − 1
 
 h(y) ile bölme yapıldığında h(y₀) = 0 olan **sabit çözümler y = y₀** kaybolabilir. Her zaman ayrıca kontrol edilmelidir.
 - y' = y²: ayırma ile y = −1/(x + C); ama **y = 0** da çözümdür ve bu aileden gelmez.
-- y' = √y: 2√y = x + C ⇒ y = (x + C)²/4 (x + C ≥ 0); **y = 0** tekil çözümdür.
+- y' = √y: 2√y = x + C ⇒ y = (x + C)²/4 (x + C ≥ 0); **y = 0** tekil çözümdür. {{neden: Değişkenleri ayırıp iki tarafın integralini al ¦ İki tarafın karesini alarak y değişkenini yalnız bırak ¦ Ayırırken sıfıra bölme nedeniyle kaybolan çözümü ekle}}
 
 ## 5. y' = f(ax + by + c) biçimi
 
@@ -153,7 +153,7 @@ Sonuç: x'ler sadeleşir; y yalnız bırakılamaz, kapalı çözümdür :: ln|x 
 ## 6. Bir uygulama: üstel büyüme/bozunma
 
 Değişim hızı, o andaki miktarla orantılıysa denklem şudur: dN/dt = kN. Çözümü N(t) = N₀e^{kt} olur. k > 0 ise büyüme, k < 0 ise bozunma vardır.
-**Yarı ömür**, miktarın yarıya inmesi için geçen süredir: T = (ln 2)/|k|.
+**Yarı ömür**, miktarın yarıya inmesi için geçen süredir: T = (ln 2)/|k|. {{neden: Değişkenleri ayırıp integral alarak genel çözümü bul ¦ }}
 
 ```tahta Örnek 12
 Yarı ömrü 10 gün olan bir maddenin 30 gün sonra ne kadarı kalır?

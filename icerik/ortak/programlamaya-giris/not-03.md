@@ -80,10 +80,10 @@ Saniyeyi saat-dakika-saniyeye çevirme (3725 s): `3725 / 3600` = 1 saat, `3725 %
 
 Örnekler:
 
-- `2 + 3 * 4 - 6 / 2` = 2 + 12 − 3 = **11**
+- `2 + 3 * 4 - 6 / 2` = 2 + 12 − 3 = **11** {{neden: Önce çarpma ve bölme, sonra soldan sağa toplama ve çıkarma yapılır}}
 - `10 - 4 - 3` = (10 − 4) − 3 = **3** (soldan sağa)
 - `17 % 5 * 2` = 2 · 2 = **4** (aynı öncelik, soldan sağa)
-- `(2 + 3) * (4 - 6) / 2` = 5 · (−2) / 2 = **−5**
+- `(2 + 3) * (4 - 6) / 2` = 5 · (−2) / 2 = **−5** {{neden: Önce parantez içleri, sonra soldan sağa çarpma ve bölme yapılır}}
 
 ## 5. Atama ve bileşik atama
 

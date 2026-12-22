@@ -64,12 +64,12 @@ yükselmesini ve sıvının çalkalanmasını azaltır.
 ### Örnek 2: Asansördeki kova
 
 Yukarı doğru 2 m/s² ile ivmelenen bir asansördeki kovada 1 m derinlikteki gösterge basıncı P = ρ(g + a_z)h = 1000·11,81·1 = **11,81 kPa**'dır.
-Durgun hâldeki 9,81 kPa'ya göre yaklaşık %20 daha büyüktür. Asansör aşağı doğru 2 m/s² ile ivmelenseydi P = 1000·7,81·1 = 7,81 kPa olurdu.
+Durgun hâldeki 9,81 kPa'ya göre yaklaşık %20 daha büyüktür. Asansör aşağı doğru 2 m/s² ile ivmelenseydi P = 1000·7,81·1 = 7,81 kPa olurdu. {{neden: Etkin yerçekimi ivmesi için g'den aşağı ivmeyi çıkar}}
 
 ### Örnek 3: Eğik ivme
 
 Bir kap yatayla 30° açı yapan bir rampada, rampa boyunca yukarı doğru 4 m/s² ile ivmeleniyor. Bileşenler a_x = 4 cos 30° ≈ 3,464 m/s²,
-a_z = 4 sin 30° = 2 m/s². Serbest yüzeyin yatayla yaptığı açı tan θ = 3,464/(9,81 + 2) ≈ 0,293 ⇒ θ ≈ **16,3°**.
+a_z = 4 sin 30° = 2 m/s². Serbest yüzeyin yatayla yaptığı açı tan θ = 3,464/(9,81 + 2) ≈ 0,293 ⇒ θ ≈ **16,3°**. {{neden: Rampa ivmesini yatay ve düşey bileşenlerine ayır ¦ Yatay ivmeyi etkin düşey ivmeye böl ¦ Arktanjant alarak eğim açısını bul}}
 
 ## 3. Dönen silindirik kap
 
@@ -92,14 +92,14 @@ Basınç dışa doğru (r arttıkça) artar, yukarı doğru azalır.
 ### 3.2 Serbest yüzey şekli
 
 Serbest yüzeyde P = P_atm ⇒ dz/dr = rω²/g ⇒ **z_s = z_s0 + ω²r²/(2g)**: serbest yüzey bir **dönel paraboloittir**.
-Merkezden kenara yükseklik farkı:
+Merkezden kenara yükseklik farkı: {{neden:  ¦ Eşbasınç yüzeyinde basınç diferansiyelini sıfırlayarak eğimi çek ¦ Eğim ifadesinin r değişkenine göre integralini al}}
 
-**Δz = ω²R²/(2g)**
+**Δz = ω²R²/(2g)** {{neden: Kenar ile merkez yüksekliklerini çıkararak farkı yaz}}
 
 Paraboloidin hacmi, aynı taban ve yükseklikteki silindirin hacminin yarısıdır. Sıvı hacmi korunduğundan (kap taşmıyorsa),
 başlangıçtaki yükseklik h₀ ise:
 
-**z_s(r) = h₀ − (ω²/(4g))(R² − 2r²)**
+**z_s(r) = h₀ − (ω²/(4g))(R² − 2r²)** {{neden: Sıvı hacminin korunumundan merkez yüksekliğini bulup z_s0 yerine yaz}}
 
 - Merkezde sıvı ω²R²/(4g) kadar **alçalır**, kenarda aynı miktar **yükselir**.
 - r = R/√2 ≈ 0,707R'de yüzey başlangıç yüksekliğinde kalır.
@@ -107,15 +107,15 @@ başlangıçtaki yükseklik h₀ ise:
 ### Örnek 4: Dönen silindir
 
 Yarıçapı 20 cm olan silindirik bir kapta su 40 cm yüksekliğindedir ve kap 120 dev/dk ile döndürülüyor.
-- ω = 2π·120/60 ≈ 12,57 rad/s.
-- Δz = ω²R²/(2g) = 157,9·0,04/19,62 ≈ **0,322 m**.
-- Merkezde yükseklik: 0,40 − 0,161 ≈ **0,239 m**; kenarda: 0,40 + 0,161 ≈ **0,561 m**. Kabın taşmaması için yüksekliği en az 0,561 m olmalıdır.
+- ω = 2π·120/60 ≈ 12,57 rad/s. {{neden: Devir sayısını açısal hıza çevir}}
+- Δz = ω²R²/(2g) = 157,9·0,04/19,62 ≈ **0,322 m**. {{neden: Dönen kap yükseklik farkı bağıntısında verileri yerine koy}}
+- Merkezde yükseklik: 0,40 − 0,161 ≈ **0,239 m**; kenarda: 0,40 + 0,161 ≈ **0,561 m**. Kabın taşmaması için yüksekliği en az 0,561 m olmalıdır. {{neden: Başlangıç yüksekliğinden toplam farkın yarısını çıkar ¦ Başlangıç yüksekliğine toplam farkın yarısını ekle}}
 - Taban basıncının merkez ile kenar arasındaki farkı: ρω²R²/2 = 1000·157,9·0,04/2 ≈ **3,16 kPa** (= ρgΔz ile aynı).
 
 ### Örnek 5: Merkezde tabanın açığa çıkması
 
 Aynı kapta su yüzeyi merkezde tabana değdiğinde ω²R²/(4g) = h₀ olur ⇒ ω = √(4gh₀)/R = √(4·9,81·0,4)/0,2 ≈ **19,8 rad/s** ≈ **189 dev/dk**.
-Bu hesap, kenarda taşma olmadığı (kap yüksekliğinin en az 2h₀ olduğu) varsayımıyla geçerlidir.
+Bu hesap, kenarda taşma olmadığı (kap yüksekliğinin en az 2h₀ olduğu) varsayımıyla geçerlidir. {{neden: Merkezdeki alçalmayı başlangıç yüksekliğine eşitle ¦ Eşitlikten ω değerini çekip devir sayısına çevir}}
 
 ## 4. Uygulamalar
 
@@ -147,7 +147,7 @@ F = ∫₀ᴿ (ρω²r²/2)·2πr dr = **πρω²R⁴/4**.
 
 Boyu 6 m, yüksekliği 2 m olan açık bir tankta 1,5 m su vardır. Kamyon 90 km/h (25 m/s) hızdan 8 s'de düzgün yavaşlayarak duruyor.
 - İvmenin büyüklüğü a = 25/8 = 3,125 m/s², yönü geriye doğrudur; bu nedenle su **öne** yığılır.
-- tan θ = 3,125/9,81 ≈ 0,319. Taşma yokmuş gibi hesaplanan yükselme (L/2)tan θ = 3·0,319 ≈ 0,956 m.
+- tan θ = 3,125/9,81 ≈ 0,319. Taşma yokmuş gibi hesaplanan yükselme (L/2)tan θ = 3·0,319 ≈ 0,956 m. {{neden: Serbest yüzey eğimini yatay ivmenin yerçekimine oranından bul ¦ Yarı uzunluk ile yüzey eğimini çarp}}
 - Boşluk yalnızca 0,5 m olduğundan su **taşar**. Taşmaması için tank en az 1,5 + 0,956 ≈ **2,46 m** yüksekliğinde olmalı ya da tank
   iki bölmeye ayrılmalıdır. Tank 3 m'lik iki bölmeye ayrılırsa her bölmede yükselme 1,5·0,319 ≈ 0,48 m olur ve taşma önlenir.
 
@@ -163,8 +163,8 @@ birim genişlik için 0,5·1·1,635 ≈ 0,818 m²; başlangıçta 1,6 m² olduğ
 
 Genişliği 1 m, boyu 3 m olan tankta 1 m su varken tank 3 m/s² ile hızlanıyor (Örnek 1'deki tank). Arka duvarda su 1,459 m,
 ön duvarda 0,541 m yüksekliğindedir. Düşey doğrultuda a_z = 0 olduğundan duvarlardaki basınç dağılımı hidrostatiktir:
-- F_arka = ρgbh²/2 = 9810·1,459²/2 ≈ **10 437 N**
-- F_ön = 9810·0,541²/2 ≈ **1437 N**
+- F_arka = ρgbh²/2 = 9810·1,459²/2 ≈ **10 437 N** {{neden: Arka duvardaki hidrostatik kuvvet bağıntısında verileri yerine koy}}
+- F_ön = 9810·0,541²/2 ≈ **1437 N** {{neden: Ön duvardaki hidrostatik kuvvet bağıntısında verileri yerine koy}}
 
 Fark 9000 N'dur ve suyun kütlesi (3000 kg) ile ivmenin (3 m/s²) çarpımına tam olarak eşittir. Bu, rijit cisim hareketi
 çözümünün Newton'un ikinci yasasıyla tutarlı olduğunu gösteren güzel bir denetimdir.
@@ -185,15 +185,15 @@ taban açığa çıkmadığından hacim korunumu formülünün kullanılması ge
 
 Çapı 8 cm olan bir fincandaki kahve, otomobil 3 m/s² ile hızlanırken taşmamalıdır. Serbest yüzeyin eğimi
 
-tan θ = a_x/g = 3/9,81 ≈ 0,306 ⇒ θ ≈ **17,0°**
+tan θ = a_x/g = 3/9,81 ≈ 0,306 ⇒ θ ≈ **17,0°** {{neden: Doğrusal ivmelenen sıvıda yüzey eğimi bağıntısını uygula ¦ Eğim değerinin ters tanjantını alarak açıyı bul}}
 
 Hacim korunduğundan yüzey fincanın merkezi etrafında döner; arka duvardaki yükselme Δz = (D/2)·tan θ = 0,04·0,306 ≈ **1,22 cm** olur. Kahve seviyesi ağzın en az 1,22 cm altında değilse taşma başlar. Frenleme sırasında ivme ters döndüğünden yüzey bu kez öne doğru eğilir.
 
 ### Örnek 12: Laboratuvar karıştırıcısında yüzey çukuru
 
-Yarıçapı 10 cm olan silindirik bir kap 300 dev/dk ile kendi ekseni etrafında dönüyor. ω = 300·2π/60 ≈ 31,4 rad/s. Merkez ile duvar arasındaki serbest yüzey yükseklik farkı
+Yarıçapı 10 cm olan silindirik bir kap 300 dev/dk ile kendi ekseni etrafında dönüyor. ω = 300·2π/60 ≈ 31,4 rad/s. Merkez ile duvar arasındaki serbest yüzey yükseklik farkı {{neden: Devir sayısını açısal hıza çevir}}
 
-Δz = ω²R²/(2g) = 31,4²·0,1²/19,62 ≈ **0,503 m**
+Δz = ω²R²/(2g) = 31,4²·0,1²/19,62 ≈ **0,503 m** {{neden: Dönen kap yükseklik farkı bağıntısında verileri yerine koy}}
 
 Durgun su seviyesine göre duvardaki yükselme ve merkezdeki alçalma bunun yarısı kadar, yaklaşık 0,25 m'dir. Kabın taşmaması için durgun seviyenin üstünde en az 0,25 m boşluk bulunmalı; merkezde tabanın açığa çıkmaması için de durgun su yüksekliği en az 0,25 m olmalıdır.
 
@@ -201,9 +201,9 @@ Durgun su seviyesine göre duvardaki yükselme ve merkezdeki alçalma bunun yar�
 
 1 m su bulunan bir kova, aşağı yönde 4 m/s² ivmeyle hareket eden asansördedir. Düşey yönde rijit cisim hareketi için ∂P/∂z = −ρ(g + a_z) yazılır; a_z = −4 m/s² olduğundan
 
-P_taban = ρ(g + a_z)h = 1000·(9,81 − 4)·1 ≈ **5,81 kPa** (gösterge)
+P_taban = ρ(g + a_z)h = 1000·(9,81 − 4)·1 ≈ **5,81 kPa** (gösterge) {{neden: Düşey ivmeli hidrostatik basınç bağıntısında aşağı ivmeyi eksi al}}
 
-Asansör yukarı yönde 4 m/s² ile ivmelenseydi P_taban = 1000·13,81·1 ≈ 13,8 kPa olurdu. Serbest düşmede (a_z = −g) kap içindeki basınç her yerde yüzey basıncına eşit olur; hidrostatik basınç farkı ortadan kalkar.
+Asansör yukarı yönde 4 m/s² ile ivmelenseydi P_taban = 1000·13,81·1 ≈ 13,8 kPa olurdu. Serbest düşmede (a_z = −g) kap içindeki basınç her yerde yüzey basıncına eşit olur; hidrostatik basınç farkı ortadan kalkar. {{neden: Yukarı ivmede yerçekimi ile ivmeyi toplayarak basıncı bul}}
 
 Bu örnek, rijit cisim hareketinde etkin yerçekimi ivmesinin g yerine (g + a_z) olduğunu ve hidrostatik bağıntıların bu düzeltmeyle aynen kullanılabileceğini gösterir.
 
@@ -217,9 +217,9 @@ Bu örnek, rijit cisim hareketinde etkin yerçekimi ivmesinin g yerine (g + a_z)
 ## Özet
 
 - Rijit cisim hareketinde kayma gerilmesi yoktur: −∇P + ρg⃗ = ρa⃗.
-- Doğrusal ivmede P = P₀ − ρa_x x − ρ(g + a_z)z; serbest yüzey düzlemdir, tan θ = a_x/(g + a_z).
+- Doğrusal ivmede P = P₀ − ρa_x x − ρ(g + a_z)z; serbest yüzey düzlemdir, tan θ = a_x/(g + a_z). {{neden: -}}
 - Serbest düşmede sıvı içindeki basınç üniformdur.
-- Dönen kapta P = P₀ + ρω²r²/2 − ρgz; serbest yüzey paraboloittir, Δz = ω²R²/(2g); merkez ve kenar başlangıç seviyesinden ω²R²/(4g) kadar sapar.
+- Dönen kapta P = P₀ + ρω²r²/2 − ρgz; serbest yüzey paraboloittir, Δz = ω²R²/(2g); merkez ve kenar başlangıç seviyesinden ω²R²/(4g) kadar sapar. {{neden: -}}
 - Paraboloidin hacmi çevreleyen silindirin yarısıdır.
 
 ## Sınavda nasıl çıkar?

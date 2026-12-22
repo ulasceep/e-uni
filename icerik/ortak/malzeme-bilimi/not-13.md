@@ -26,13 +26,13 @@ Büyük parçacıklı kompozitlerde elastisite modülü iki sınır arasında ka
 
 - **Kritik lif boyu**: l_c = σ*_f·d/(2τ_c) (σ*_f: lif dayanımı, d: çap, τ_c: lif–matris bağ ya da matris kayma dayanımı).
   Lif boyu l ≥ 15l_c ise **sürekli** kabul edilir ve yük etkin aktarılır; l < l_c ise lif tam yüklenemez.
-  Örnek: σ*_f = 2500 MPa, d = 10 µm, τ_c = 12,5 MPa ⇒ l_c = 2500·0,01/25 = **1 mm**.
+  Örnek: σ*_f = 2500 MPa, d = 10 µm, τ_c = 12,5 MPa ⇒ l_c = 2500·0,01/25 = **1 mm**. {{neden:  ¦  ¦ Çapı milimetreye çevirip kritik lif boyu formülüne yerleştir}}
 - **Sürekli, yönlenmiş lifler — boyuna yükleme (izogerinim)**: lif ve matrisin gerinimi eşit:
   - **E_cl = E_m(1 − V_f) + E_fV_f** (karışım kuralı, üst sınır)
   - Lif/matris yük oranı: **F_f/F_m = E_fV_f/(E_mV_m)**
 - **Enine yükleme (izogerilme)**: gerilmeler eşit:
-  - **E_ct = E_mE_f/(V_mE_f + V_fE_m)**
-- Örnek (cam lif/polyester): E_f = 69, E_m = 3,4 GPa, V_f = 0,4 ⇒ E_cl ≈ **29,6 GPa**, E_ct ≈ **5,5 GPa**,
+  - **E_ct = E_mE_f/(V_mE_f + V_fE_m)** {{neden: İzogerilme koşuluyla enine elastisite modülü bağıntısını yaz}}
+- Örnek (cam lif/polyester): E_f = 69, E_m = 3,4 GPa, V_f = 0,4 ⇒ E_cl ≈ **29,6 GPa**, E_ct ≈ **5,5 GPa**, {{neden:  ¦ Verilen modül ve hacim kesirlerini boyuna ve enine formüllere yerleştir}}
   F_f/F_m ≈ **13,5** (yükün ~%93'ü lifte).
 - **Boyuna çekme dayanımı**: σ*_cl = σ′_m(1 − V_f) + σ*_fV_f (σ′_m: lifin kırıldığı gerinimde matristeki gerilme).
   Enine dayanım çok düşüktür ve matrise/arayüze bağlıdır ⇒ yüklerin farklı yönlerden geldiği yerlerde **çapraz katlı
@@ -49,13 +49,13 @@ Metal korozyonu bir **elektrokimyasal** süreçtir:
 - **Standart elektrot potansiyelleri** (H₂ referansına göre, 25 °C, 1 M): Au (+1,42) ... Cu (+0,340) ... H (0) ...
   Ni (−0,250) ... Fe (−0,440) ... Zn (−0,763) ... Al (−1,662) ... Mg (−2,363). Daha negatif olan metal **anot** olur.
   - Örnek hücre Cu–Zn: E° = 0,340 − (−0,763) = **1,103 V**, Zn korozyona uğrar.
-  - Nernst denklemi: ΔV = (V₂° − V₁°) − (0,0592/n)·log([M₁ⁿ⁺]/[M₂ⁿ⁺]).
+  - Nernst denklemi: ΔV = (V₂° − V₁°) − (0,0592/n)·log([M₁ⁿ⁺]/[M₂ⁿ⁺]). {{neden: -}}
 - **Galvanik seri**: deniz suyu gibi gerçek ortamlarda ölçülen sıralama; standart seriden farklı olabilir (ör. pasif
   paslanmaz çelik daha soylu davranır).
 - **Faraday yasası**: çözünen kütle **w = ItM/(nF)** (F = 96 485 C/mol). Örnek: 1 A akımla bir yılda yaklaşık
   **9,1 kg demir** çözünür.
-- **Korozyon hızı (penetrasyon)**: CPR = K·W/(ρAt); W mg, ρ g/cm³, A cm², t saat için K = 87,6 ⇒ mm/yıl.
-  Örnek: 645 cm² çelik levha (ρ = 7,9) 4 yılda 485 g kaybetmiş ⇒ CPR ≈ **0,24 mm/yıl**.
+- **Korozyon hızı (penetrasyon)**: CPR = K·W/(ρAt); W mg, ρ g/cm³, A cm², t saat için K = 87,6 ⇒ mm/yıl. {{neden: Kütle kaybından yıllık korozyon penetrasyon hızını tanımla ¦  ¦ Bu birim seçimiyle korozyon hızı milimetre bölü yıl cinsinden çıkar}}
+  Örnek: 645 cm² çelik levha (ρ = 7,9) 4 yılda 485 g kaybetmiş ⇒ CPR ≈ **0,24 mm/yıl**. {{neden:  ¦ Kütle kaybını miligrama, süreyi saate çevirip CPR formülüne yerleştir}}
 - **Pasivasyon**: Cr, Ni, Ti, Al gibi metallerin yüzeyinde ince, yapışık oksit tabakasıyla korozyonun çok yavaşlaması.
 
 ## 5. Korozyon türleri
@@ -86,7 +86,7 @@ Metal korozyonu bir **elektrokimyasal** süreçtir:
 ## Özet
 
 - Kompozit = matris + takviye; özellikler oran, biçim, yön ve dağılıma bağlı.
-- Boyuna: E_cl = E_mV_m + E_fV_f (izogerinim); enine: E_ct = E_mE_f/(V_mE_f + V_fE_m) (izogerilme); l_c = σ*_f d/(2τ_c).
+- Boyuna: E_cl = E_mV_m + E_fV_f (izogerinim); enine: E_ct = E_mE_f/(V_mE_f + V_fE_m) (izogerilme); l_c = σ*_f d/(2τ_c). {{neden:  ¦  ¦ Kritik lif boyu bağıntısını yaz}}
 - Korozyon elektrokimyasaldır: anot yükseltgenir, katot indirgenir; daha negatif potansiyelli metal anottur.
 - Faraday: w = ItM/(nF); CPR = 87,6W/(ρAt) mm/yıl.
 - Sekiz korozyon türü; korunma: malzeme, ortam, tasarım, kaplama, katodik koruma.

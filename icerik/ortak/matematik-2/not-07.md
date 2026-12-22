@@ -13,24 +13,24 @@ Küre: (x − a)² + (y − b)² + (z − c)² = r².
 ## 2. Nokta (skaler) çarpım
 
 u · v = u₁v₁ + u₂v₂ + u₃v₃ = |u||v| cos θ.
-- u · v = 0 ⇔ **dik**. u · u = |u|².
+- u · v = 0 ⇔ **dik**. u · u = |u|². {{neden: -}}
 - **İzdüşüm**: comp_v u = (u · v)/|v| (skaler), proj_v u = ((u · v)/|v|²) v (vektör).
 - **İş**: W = F · d. F = ⟨3, 4, 0⟩ N, d = ⟨2, 1, 2⟩ m ⇒ W = 10 J. {{neden:  ¦ Kuvvet ile yer değiştirmenin karşılıklı bileşenlerini çarpıp topla}}
 
 **Örnek**: u = ⟨1, 2, −2⟩, v = ⟨3, 0, 4⟩: |u| = 3, |v| = 5, u · v = −5 ⇒ cos θ = −1/3 (θ ≈ 109,5°);
-comp_v u = −1, proj_v u = ⟨−3/5, 0, −4/5⟩.
+comp_v u = −1, proj_v u = ⟨−3/5, 0, −4/5⟩. {{neden: Bileşenleri kullanarak vektör uzunluklarını ve nokta çarpımı yaz ¦ Nokta çarpımı uzunlukların çarpımına bölerek aradaki açının kosinüsünü elde et ¦ Skaler ve vektörel izdüşüm formüllerini v vektörü doğrultusunda uygula}}
 
 ## 3. Vektörel çarpım
 
 u × v = |i j k; u₁ u₂ u₃; v₁ v₂ v₃| (determinant).
 - u × v hem u'ya hem v'ye **diktir**; yönü sağ el kuralıyla; |u × v| = |u||v| sin θ = **paralelkenar alanı**.
-- v × u = −(u × v); u ∥ v ⇔ u × v = 0.
-- **Üçgen alanı** = (1/2)|AB × AC|. **Tork** τ = r × F.
+- v × u = −(u × v); u ∥ v ⇔ u × v = 0. {{neden: -}}
+- **Üçgen alanı** = (1/2)|AB × AC|. **Tork** τ = r × F. {{neden: -}}
 
 **Örnek**: u × v = ⟨1, 2, −2⟩ × ⟨3, 0, 4⟩ = ⟨8, −10, −6⟩, |u × v| = 10√2. {{neden: Determinantla vektörel çarpımı kurup bileşen karelerinden uzunluğu bul}}
 
 **Karma (üçlü) çarpım**: a · (b × c) = det[a; b; c] ⇒ **paralelyüz hacmi** = |a · (b × c)|; 0 ise vektörler **eş düzlemlidir**.
-a = ⟨1, 0, 2⟩, b = ⟨0, 1, 1⟩, c = ⟨2, 1, 0⟩ ⇒ det = −5 ⇒ V = 5.
+a = ⟨1, 0, 2⟩, b = ⟨0, 1, 1⟩, c = ⟨2, 1, 0⟩ ⇒ det = −5 ⇒ V = 5. {{neden:  ¦  ¦  ¦ Üç vektörü satır yapıp determinantı aç ¦ Hacim için determinantın mutlak değerini al}}
 
 ## 4. Doğrular
 
@@ -42,7 +42,7 @@ P₀(x₀, y₀, z₀)'dan geçen, v = ⟨a, b, c⟩ doğrultulu doğru:
 
 ## 5. Düzlemler
 
-P₀'dan geçen, normali n = ⟨a, b, c⟩ olan düzlem: a(x − x₀) + b(y − y₀) + c(z − z₀) = 0 ⇔ ax + by + cz = d.
+P₀'dan geçen, normali n = ⟨a, b, c⟩ olan düzlem: a(x − x₀) + b(y − y₀) + c(z − z₀) = 0 ⇔ ax + by + cz = d. {{neden: -}}
 
 **Üç noktadan düzlem**: n = AB × AC. A(1, 0, 1), B(2, 3, 0), C(0, 1, 4): n = ⟨10, −2, 4⟩ ⇒ **5x − y + 2z = 7**; üçgen alanı √30. {{neden:  ¦ AB ve AC vektörlerini kurup vektörel çarpımla normali bul ¦ Normali sadeleştirip A noktasıyla düzlem denklemini yaz}}
 

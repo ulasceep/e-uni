@@ -87,7 +87,7 @@ Sarkacın periyodu T'nin yalnızca ip uzunluğu L ve yer çekimi ivmesi g'ye ba�
 
 xy düzleminde, x ekseniyle θ açısı yapan A vektörü:
 
-- **Aₓ = A cos θ**, **Aᵧ = A sin θ**
+- **Aₓ = A cos θ**, **Aᵧ = A sin θ** {{neden: -}}
 - Büyüklük: **A = √(Aₓ² + Aᵧ²)**
 - Yön: **tan θ = Aᵧ / Aₓ** (bileşenlerin işaretine göre doğru çeyreği seç)
 
@@ -107,7 +107,7 @@ A = 3î + 4ĵ, B = 1î − 2ĵ ⇒ A + B = 4î + 2ĵ, |A + B| = √(16 + 4) = **
 
 ## 6. Skaler (nokta) çarpım
 
-**A · B = AB cos θ = AₓBₓ + AᵧBᵧ + A_zB_z**
+**A · B = AB cos θ = AₓBₓ + AᵧBᵧ + A_zB_z** {{neden: -}}
 
 - Sonuç bir **skalerdir**.
 - A · B = 0 ⇒ vektörler **diktir** (θ = 90°). {{neden:  ¦ Kosinüsün sıfır olması aradaki açının dik olduğunu gösterir}}

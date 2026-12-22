@@ -24,14 +24,14 @@ biri "bu devrenin durum tablosunu ve diyagramını çıkarın"dır.
 
 1. Flip-flop giriş denklemlerini devreden yaz.
 2. Karakteristik denklemi kullanarak durum denklemlerini çıkar:
-   D: Q⁺ = D; JK: Q⁺ = JQ' + K'Q; T: Q⁺ = T ⊕ Q.
+   D: Q⁺ = D; JK: Q⁺ = JQ' + K'Q; T: Q⁺ = T ⊕ Q. {{neden: D flip-flopta sonraki durum doğrudan D girişine eşittir ¦ JK flip-flopun karakteristik denklemini sonraki durum için yaz ¦ T flip-flopun karakteristik denklemini sonraki durum için yaz}}
 3. **Durum tablosu**: mevcut durum + giriş → sonraki durum + çıkış.
 4. **Durum diyagramı** çiz.
 5. Gerekirse belirli bir giriş dizisi için durumları ve çıkışları izle; devrenin işlevini yorumla.
 
 ## 4. Örnek 1 — D flip-floplu Mealy devresi
 
-Giriş denklemleri: D_A = Ax + Bx, D_B = A'x; çıkış y = (A + B)x'.
+Giriş denklemleri: D_A = Ax + Bx, D_B = A'x; çıkış y = (A + B)x'. {{neden: -}}
 
 | AB | x = 0: A⁺B⁺ / y | x = 1: A⁺B⁺ / y |
 |---|---|---|
@@ -47,9 +47,9 @@ Yorum: x = 0 geldiğinde devre hep 00'a döner; x = 1'ler arka arkaya geldikçe 
 
 ## 5. Örnek 2 — JK flip-floplu devre
 
-J_A = B, K_A = Bx', J_B = x', K_B = A ⊕ x.
+J_A = B, K_A = Bx', J_B = x', K_B = A ⊕ x. {{neden: -}}
 
-Durum denklemleri: A⁺ = J_A A' + K_A' A = BA' + (Bx')'A; B⁺ = x'B' + (A ⊕ x)'B.
+Durum denklemleri: A⁺ = J_A A' + K_A' A = BA' + (Bx')'A; B⁺ = x'B' + (A ⊕ x)'B. {{neden: JK karakteristik denklemine J_A ve K_A girişlerini yerleştir ¦ Aynı karakteristik denkleme J_B ve K_B ifadelerini yerleştir}}
 
 | AB | x = 0 | x = 1 |
 |---|---|---|
@@ -76,11 +76,11 @@ Yorum: x = 1 iken 2 bitlik **yukarı sayıcı**, x = 0 iken durur; y = 1 sayıc�
 
 ## 7. Zamanlama
 
-- **En küçük saat periyodu**: T ≥ t_pd(FF) + t_comb(max) + t_setup.
-- **Tutma koşulu**: t_pd(FF) + t_comb(min) ≥ t_hold.
+- **En küçük saat periyodu**: T ≥ t_pd(FF) + t_comb(max) + t_setup. {{neden: Kritik yoldaki yayılma ve kurulum gecikmelerini topla}}
+- **Tutma koşulu**: t_pd(FF) + t_comb(min) ≥ t_hold. {{neden: En kısa yol gecikmesinin tutma süresinden küçük olmamasını sağla}}
 - **Saat kayması (skew)** bu sınırları daraltır.
 
-Örnek: t_pd = 4 ns, t_comb = 10 ns, t_setup = 2 ns ⇒ T_min = 16 ns ⇒ f_max = 62,5 MHz.
+Örnek: t_pd = 4 ns, t_comb = 10 ns, t_setup = 2 ns ⇒ T_min = 16 ns ⇒ f_max = 62,5 MHz. {{neden:  ¦ En küçük periyot için gecikme sürelerini topla ¦ En büyük frekansı bulmak için periyodun tersini al}}
 
 ## 8. Durum indirgemeye ön bakış
 

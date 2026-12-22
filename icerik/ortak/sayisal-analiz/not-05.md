@@ -10,7 +10,7 @@ yönteminin çok değişkenli biçimiyle çözeceğiz.
 
 n. dereceden bir polinom:
 
-**pₙ(x) = a₀xⁿ + a₁xⁿ⁻¹ + … + aₙ₋₁x + aₙ**
+**pₙ(x) = a₀xⁿ + a₁xⁿ⁻¹ + … + aₙ₋₁x + aₙ** {{neden: Genel n. derece polinomun standart biçimini yaz}}
 
 Bilinmesi gereken özellikler:
 
@@ -27,9 +27,9 @@ Bir polinomun köklerini aramaya başlamadan önce iki basit araç, nerede arama
 Pozitif gerçel köklerin sayısı ya V'dir ya da V'den bir çift sayı eksiğidir (V, V − 2, …). Negatif kökler için aynı kural
 p(−x)'e uygulanır.
 
-- p(x) = x³ − 6x² + 11x − 6: işaretler +, −, +, − ⇒ V = 3 ⇒ 3 ya da 1 pozitif kök. p(−x) = −x³ − 6x² − 11x − 6: işaret
+- p(x) = x³ − 6x² + 11x − 6: işaretler +, −, +, − ⇒ V = 3 ⇒ 3 ya da 1 pozitif kök. p(−x) = −x³ − 6x² − 11x − 6: işaret {{neden: Terimlerin işaretlerini sırayla listele ¦ Ardışık terimler arasındaki işaret değişimlerini say ¦ Descartes işaret kuralıyla olası pozitif kök sayısını belirle ¦ Negatif kökler için x yerine −x koyup işaretlere bak}}
   değişimi yok ⇒ negatif kök yok. Gerçekte kökler 1, 2, 3'tür.
-- p(x) = x³ − 13x − 12: işaretler +, −, − ⇒ V = 1 ⇒ tam olarak 1 pozitif kök. p(−x) = −x³ + 13x − 12: −, +, − ⇒ 2 ya da 0
+- p(x) = x³ − 13x − 12: işaretler +, −, − ⇒ V = 1 ⇒ tam olarak 1 pozitif kök. p(−x) = −x³ + 13x − 12: −, +, − ⇒ 2 ya da 0 {{neden: Sıfır olmayan terimlerin işaretlerini sırayla yaz ¦ İşaret değişim sayısını belirle ¦ Descartes kuralıyla kesin pozitif kök sayısını çıkar ¦ Negatif kökler için p(−x) işaretlerini listele ¦ Descartes kuralıyla olası negatif kök sayısını belirle}}
   negatif kök. Gerçekte kökler 4, −1, −3'tür.
 
 **Cauchy sınırı.** a₀ ≠ 0 olmak üzere bütün kökler (karmaşık olanlar dahil) şu diskin içindedir:
@@ -47,16 +47,16 @@ bölme ya da Newton yöntemi güvenle başlatılabilir.
 p(x) = 2x⁴ − 3x³ + x² − 5x + 7 polinomunu x = 2'de doğrudan hesaplamak, her kuvvet ayrı ayrı alınırsa çok sayıda çarpma
 gerektirir. **Horner yöntemi** polinomu iç içe yazar:
 
-p(x) = (((2x − 3)x + 1)x − 5)x + 7
+p(x) = (((2x − 3)x + 1)x − 5)x + 7 {{neden: Polinomu ortak x parantezleriyle iç içe yaz}}
 
 n. dereceden polinom için yalnızca **n çarpma ve n toplama** yapılır. Bu hem hızlıdır hem de yuvarlama hatasını azaltır.
 Algoritma:
 
-b₀ = a₀; **bₖ = aₖ + x·bₖ₋₁** (k = 1, …, n); p(x) = bₙ
+b₀ = a₀; **bₖ = aₖ + x·bₖ₋₁** (k = 1, …, n); p(x) = bₙ {{neden: Horner yinelemesini baş katsayıyla başlat ¦ Önceki değeri x ile çarpıp sıradaki katsayıyı ekle ¦ Son yineleme değerini polinom sonucu olarak al}}
 
 ### Çözümlü örnek
 
-p(x) = 2x⁴ − 3x³ + x² − 5x + 7, x = 2:
+p(x) = 2x⁴ − 3x³ + x² − 5x + 7, x = 2: {{neden: -}}
 
 | k | aₖ | x·bₖ₋₁ | bₖ |
 |---|---|---|---|
@@ -66,13 +66,13 @@ p(x) = 2x⁴ − 3x³ + x² − 5x + 7, x = 2:
 | 3 | −5 | 6 | 1 |
 | 4 | 7 | 2 | **9** |
 
-p(2) = 9. Kontrol: 32 − 24 + 4 − 10 + 7 = 9.
+p(2) = 9. Kontrol: 32 − 24 + 4 − 10 + 7 = 9. {{neden: Horner şemasının son elemanını sonuç olarak al ¦ Doğrudan x yerine koyarak sonucu doğrula}}
 
 ### Sentetik bölme
 
 Horner tablosunun ara değerleri b₀, …, bₙ₋₁, p(x)'in (x − t)'ye bölümünün katsayılarıdır; bₙ ise kalandır:
 
-**p(x) = (x − t)·q(x) + bₙ**, q(x) = b₀xⁿ⁻¹ + b₁xⁿ⁻² + … + bₙ₋₁
+**p(x) = (x − t)·q(x) + bₙ**, q(x) = b₀xⁿ⁻¹ + b₁xⁿ⁻² + … + bₙ₋₁ {{neden: Horner katsayılarıyla bölüm polinomu q ve kalanı yaz}}
 
 Örnekte q(x) = 2x³ + x² + 3x + 1, kalan 9'dur. Kalan p(t)'ye eşittir (kalan teoremi).
 
@@ -81,9 +81,9 @@ Horner tablosunun ara değerleri b₀, …, bₙ₋₁, p(x)'in (x − t)'ye bö
 p(x) = (x − t)q(x) + bₙ ifadesinin türevi alınırsa p′(t) = q(t) bulunur. Yani b katsayılarına (son kalan hariç) bir kez
 daha Horner uygulanırsa türev elde edilir:
 
-c₀ = b₀; cₖ = bₖ + t·cₖ₋₁ (k = 1, …, n − 1); **p′(t) = cₙ₋₁**
+c₀ = b₀; cₖ = bₖ + t·cₖ₋₁ (k = 1, …, n − 1); **p′(t) = cₙ₋₁** {{neden: İkinci Horner geçişini ilk bölüm katsayısıyla başlat ¦ Bölüm polinomu katsayılarına Horner yinelemesini uygula ¦ İkinci geçişin son değerini türev olarak al}}
 
-Örnekte b = [2, 1, 3, 1]: c = [2, 5, 13, **27**] ⇒ p′(2) = 27. Kontrol: p′(x) = 8x³ − 9x² + 2x − 5 ⇒ 64 − 36 + 4 − 5 = 27.
+Örnekte b = [2, 1, 3, 1]: c = [2, 5, 13, **27**] ⇒ p′(2) = 27. Kontrol: p′(x) = 8x³ − 9x² + 2x − 5 ⇒ 64 − 36 + 4 − 5 = 27. {{neden: Bölüm katsayılarına ikinci Horner geçişini uygula ¦ Son c elemanını türev değeri olarak al ¦ Doğrulama için polinomun analitik türevini al ¦ Türevde x değerini yerine koyarak doğrula}}
 
 ## 3. Newton-Raphson ile polinom kökü (Birge-Vieta)
 
@@ -91,7 +91,7 @@ Horner ile p ve p′ birlikte, ucuz biçimde hesaplanabildiği için Newton yön
 
 **xᵢ₊₁ = xᵢ − p(xᵢ)/p′(xᵢ)**, p ve p′ iki Horner geçişiyle.
 
-**Örnek.** p(x) = x³ − 2x − 5, x₀ = 2.
+**Örnek.** p(x) = x³ − 2x − 5, x₀ = 2. {{neden: -}}
 
 | i | xᵢ | b (Horner) | p(xᵢ) | c | p′(xᵢ) | xᵢ₊₁ |
 |---|---|---|---|---|---|---|
@@ -107,7 +107,7 @@ Bir kök r bulunduğunda p(x) = (x − r)q(x) olduğundan kalan kökler **q(x)'i
 Bu işleme **indirgeme** denir ve katsayılar doğrudan Horner tablosundan okunur.
 
 **Örnek.** p(x) = x³ − 6x² + 11x − 6, r = 1 bir köktür. Horner: b = [1, −5, 6, 0] ⇒ kalan 0 ve q(x) = x² − 5x + 6 = (x − 2)(x − 3).
-Kökler 1, 2, 3.
+Kökler 1, 2, 3. {{neden:  ¦ Bilinen kökle sentetik bölme yaparak katsayıları indirge ¦ İndirgenmiş ikinci derece polinomu çarpanlarına ayır}}
 
 ### İndirgemede yuvarlama hatası
 
@@ -125,20 +125,20 @@ yöntemi gerçel başlangıçtan **karmaşık köklere** de ulaşabilir.
 
 x₀, x₁, x₂ noktaları için:
 
-h₀ = x₁ − x₀, h₁ = x₂ − x₁, δ₀ = [f(x₁) − f(x₀)]/h₀, δ₁ = [f(x₂) − f(x₁)]/h₁
+h₀ = x₁ − x₀, h₁ = x₂ − x₁, δ₀ = [f(x₁) − f(x₀)]/h₀, δ₁ = [f(x₂) − f(x₁)]/h₁ {{neden: Üç noktadan adım aralıklarını ve bölünmüş farkları yaz}}
 
-a = (δ₁ − δ₀)/(h₁ + h₀), b = a·h₁ + δ₁, c = f(x₂)
+a = (δ₁ − δ₀)/(h₁ + h₀), b = a·h₁ + δ₁, c = f(x₂) {{neden: Üç noktadan geçen parabolün katsayılarını tanımla}}
 
 **x₃ = x₂ − 2c / (b ± √(b² − 4ac))**; paydadaki işaret, paydanın mutlak değerini büyük yapacak biçimde (b ile aynı
 işaret) seçilir.
 
-**Örnek.** f(x) = x³ − 13x − 12 (kökler −3, −1, 4), x₀ = 4,5; x₁ = 5,5; x₂ = 5.
+**Örnek.** f(x) = x³ − 13x − 12 (kökler −3, −1, 4), x₀ = 4,5; x₁ = 5,5; x₂ = 5. {{neden: -}}
 
-- f(4,5) = 20,625; f(5,5) = 82,875; f(5) = 48.
-- h₀ = 1, h₁ = −0,5; δ₀ = 62,25; δ₁ = 69,75.
-- a = (69,75 − 62,25)/0,5 = 15; b = 15·(−0,5) + 69,75 = 62,25; c = 48.
-- √(62,25² − 4·15·48) = √995,06 ≈ 31,545; payda 62,25 + 31,545 = 93,795.
-- x₃ = 5 − 96/93,795 = **3,976487**.
+- f(4,5) = 20,625; f(5,5) = 82,875; f(5) = 48. {{neden: Fonksiyonu x₀ noktasında değerlendir ¦ Fonksiyonu x₁ noktasında değerlendir ¦ Fonksiyonu x₂ noktasında değerlendir}}
+- h₀ = 1, h₁ = −0,5; δ₀ = 62,25; δ₁ = 69,75. {{neden: Ardışık başlangıç noktalarının farkından h₀ ve h₁ yaz ¦ İlk aralıktaki bölünmüş farkı değerlendir ¦ İkinci aralıktaki bölünmüş farkı değerlendir}}
+- a = (69,75 − 62,25)/0,5 = 15; b = 15·(−0,5) + 69,75 = 62,25; c = 48. {{neden: Bölünmüş farklarla parabolün baş katsayısı a'yı belirle ¦ Parabol katsayısı b formülünde değerleri yerine koy ¦ Parabol katsayısı c olarak f(x₂) değerini al}}
+- √(62,25² − 4·15·48) = √995,06 ≈ 31,545; payda 62,25 + 31,545 = 93,795. {{neden: Parabol kök formülü için diskriminant karekökünü al ¦ Paydayı büyütmek için b ile aynı işareti seç}}
+- x₃ = 5 − 96/93,795 = **3,976487**. {{neden: Müller kök formülüyle yeni yaklaşım x₃ değerini yaz}}
 
 Sonraki adımlar 4,001050 ve 4,000001 verir. Müller yönteminin yakınsama mertebesi yaklaşık **1,84**'tür.
 
@@ -158,7 +158,7 @@ hesaplar.
 İki bilinmeyenli örnek:
 
 u(x, y) = x² + xy − 10 = 0
-v(x, y) = y + 3xy² − 57 = 0
+v(x, y) = y + 3xy² − 57 = 0 {{neden: -}}
 
 Çözüm x = 2, y = 3'tür. Grafik olarak iki eğrinin kesişim noktası aranır. Tek denklemdeki yöntemler doğrudan
 genellenebilir.
@@ -168,18 +168,18 @@ genellenebilir.
 u ve v'yi (xᵢ, yᵢ) etrafında birinci mertebe Taylor serisine açıp sıfıra eşitleriz:
 
 u(xᵢ₊₁, yᵢ₊₁) ≈ uᵢ + (∂u/∂x)Δx + (∂u/∂y)Δy = 0
-v(xᵢ₊₁, yᵢ₊₁) ≈ vᵢ + (∂v/∂x)Δx + (∂v/∂y)Δy = 0
+v(xᵢ₊₁, yᵢ₊₁) ≈ vᵢ + (∂v/∂x)Δx + (∂v/∂y)Δy = 0 {{neden: İlk denklemi birinci derece Taylor serisiyle doğrusallaştır ¦ İkinci denklemi birinci derece Taylor serisiyle doğrusallaştır}}
 
 Matris biçiminde: **J·Δ = −F**, burada **Jacobi matrisi**
 
-J = [[∂u/∂x, ∂u/∂y], [∂v/∂x, ∂v/∂y]]
+J = [[∂u/∂x, ∂u/∂y], [∂v/∂x, ∂v/∂y]] {{neden: Kısmi türevlerden Jakobiyen matrisi J'yi oluştur}}
 
 ve F = [u, v]ᵀ'dir. Her adımda bu **doğrusal** sistem çözülür ve xᵢ₊₁ = xᵢ + Δx, yᵢ₊₁ = yᵢ + Δy alınır. İki bilinmeyen
 için Cramer kuralıyla açık formül:
 
-**Δx = (−u·∂v/∂y + v·∂u/∂y)/det J**, **Δy = (−v·∂u/∂x + u·∂v/∂x)/det J**
+**Δx = (−u·∂v/∂y + v·∂u/∂y)/det J**, **Δy = (−v·∂u/∂x + u·∂v/∂x)/det J** {{neden: Doğrusal sistemi Cramer kuralıyla çözüp Δx ve Δy'yi yaz}}
 
-det J = (∂u/∂x)(∂v/∂y) − (∂u/∂y)(∂v/∂x).
+det J = (∂u/∂x)(∂v/∂y) − (∂u/∂y)(∂v/∂x). {{neden: Jakobiyen matrisinin determinantını yaz}}
 
 ### Çözümlü örnek
 
@@ -187,10 +187,10 @@ Başlangıç (x₀, y₀) = (1,5; 3,5). Kısmi türevler: ∂u/∂x = 2x + y, �
 
 **1. iterasyon:**
 
-- u = 2,25 + 5,25 − 10 = −2,5; v = 3,5 + 3·1,5·12,25 − 57 = 1,625.
-- J = [[6,5; 1,5], [36,75; 32,5]]; det J = 6,5·32,5 − 1,5·36,75 = 211,25 − 55,125 = 156,125.
-- Δx = (2,5·32,5 + 1,625·1,5)/156,125 = (81,25 + 2,4375)/156,125 = 0,536029.
-- Δy = (−1,625·6,5 − 2,5·36,75)/156,125 = (−10,5625 − 91,875)/156,125 = −0,656125.
+- u = 2,25 + 5,25 − 10 = −2,5; v = 3,5 + 3·1,5·12,25 − 57 = 1,625. {{neden: Başlangıç noktasını u denkleminde yerine koy ¦ Başlangıç noktasını v denkleminde yerine koy}}
+- J = [[6,5; 1,5], [36,75; 32,5]]; det J = 6,5·32,5 − 1,5·36,75 = 211,25 − 55,125 = 156,125. {{neden: Kısmi türevleri başlangıç noktasında değerlendirip J'yi oluştur ¦ Jakobiyen matrisinin determinantını al}}
+- Δx = (2,5·32,5 + 1,625·1,5)/156,125 = (81,25 + 2,4375)/156,125 = 0,536029. {{neden: Cramer formülünde değerleri yerine koyup Δx adımını belirle}}
+- Δy = (−1,625·6,5 − 2,5·36,75)/156,125 = (−10,5625 − 91,875)/156,125 = −0,656125. {{neden: Cramer formülünde değerleri yerine koyup Δy adımını belirle}}
 - (x₁, y₁) = (**2,036029; 2,843875**).
 
 | i | x | y | \|u\| | \|v\| |
@@ -218,15 +218,15 @@ Sabit nokta yönteminin başarısı büyük ölçüde dönüşümün seçimine b
 ### İkinci çözümlü örnek: çember ve hiperbol
 
 x² + y² = 4 ve xy = 1 eğrilerinin birinci bölgedeki kesişimini bulalım. u = x² + y² − 4, v = xy − 1;
-J = [[2x, 2y], [y, x]]. Grafikten (2; 0,5) iyi bir başlangıçtır.
+J = [[2x, 2y], [y, x]]. Grafikten (2; 0,5) iyi bir başlangıçtır. {{neden:  ¦ Denklemleri sıfıra eşitlenecek biçimde u ve v olarak yaz ¦ u ve v'nin kısmi türevlerinden Jakobiyen matrisini kur}}
 
-- **1. iterasyon**: u = 0,25, v = 0; J = [[4, 1], [0,5; 2]], det J = 7,5. Δx = (−0,25·2 + 0·1)/7,5 = −0,066667;
-  Δy = (−0·4 + 0,25·0,5)/7,5 = 0,016667 ⇒ (1,933333; 0,516667).
-- **2. iterasyon**: u = 0,004722, v = −0,001111; det J = 6,941667 ⇒ (1,931853; 0,517637).
+- **1. iterasyon**: u = 0,25, v = 0; J = [[4, 1], [0,5; 2]], det J = 7,5. Δx = (−0,25·2 + 0·1)/7,5 = −0,066667; {{neden: Başlangıç noktasında u, v, J ve det J değerlerini al ¦ Cramer formülüyle ilk iterasyonun Δx düzeltmesini belirle}}
+  Δy = (−0·4 + 0,25·0,5)/7,5 = 0,016667 ⇒ (1,933333; 0,516667). {{neden: Cramer formülüyle ilk iterasyonun Δy düzeltmesini belirle ¦ Başlangıç noktasına Δx ve Δy ekleyip tahmini güncelle}}
+- **2. iterasyon**: u = 0,004722, v = −0,001111; det J = 6,941667 ⇒ (1,931853; 0,517637). {{neden: Güncel noktada u ve v değerlerini değerlendir ¦ Güncel noktadaki Jakobiyen determinantını değerlendir ¦ Yeni düzeltmeleri ekleyerek ikinci iterasyon tahminini elde et}}
 - **3. iterasyon**: (1,931852; 0,517638).
 
 Analitik kontrol: x = 1/y konulursa y⁴ − 4y² + 1 = 0 ⇒ y² = 2 − √3 ⇒ y = 0,517638, x = 1,931852. İki iterasyonda 6
-anlamlı basamak elde edilmiştir.
+anlamlı basamak elde edilmiştir. {{neden: İkinci denklemden x'i çekip ilk denklemde yerine koy ¦ İkinci derece kök formülüyle y² değerini çek ¦ Karekökten y'yi, ardından hiperbol denkleminden x'i belirle}}
 
 ### Başlangıç tahmini
 

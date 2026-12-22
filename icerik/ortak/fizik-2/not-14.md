@@ -10,10 +10,10 @@ mikrodalga, röntgen — hepsi **elektromanyetik dalgadır**. Bu hafta **yer de�
 Ampère yasası dolan bir kondansatörde çelişki verir: teli çevreleyen yüzeyden akım geçer, levhalar arasından geçen yüzeyden geçmez.
 Maxwell'in çözümü: değişen elektrik akısı da manyetik alan üretir:
 
-**I_d = ε₀ dΦ_E/dt** (yer değiştirme akımı). **Ampère–Maxwell yasası**: ∮ B · dl = µ₀(I + ε₀ dΦ_E/dt).
+**I_d = ε₀ dΦ_E/dt** (yer değiştirme akımı). **Ampère–Maxwell yasası**: ∮ B · dl = µ₀(I + ε₀ dΦ_E/dt). {{neden: -}}
 
 Kondansatör 2 A ile doluyorsa levhalar arasındaki I_d de 2 A'dir. Dairesel levhalar (R = 5 cm) arasında, eksenden r = 3 cm'de
-B = µ₀I_d r/(2πR²) ≈ **4,8 µT**; levhaların dışında r = 8 cm'de B = µ₀I/(2πr) = 5,0 µT.
+B = µ₀I_d r/(2πR²) ≈ **4,8 µT**; levhaların dışında r = 8 cm'de B = µ₀I/(2πr) = 5,0 µT. {{neden: Levhalar içinde Ampère–Maxwell yasasını dairesel yola uygula ¦ Levhalar dışında tüm yer değiştirme akımını kapsayan çevrime uygula}}
 
 ## 2. Maxwell denklemleri
 
@@ -32,18 +32,18 @@ Boşlukta Maxwell denklemlerinden dalga denklemi çıkar; hız **c = 1/√(µ₀
 
 Özellikler:
 - **Enine** dalgalar: E ⊥ B ⊥ yayılma yönü. Yayılma yönü **E × B** yönündedir.
-- **E = cB** (her an). E_maks = 300 V/m ⇒ B_maks = 1,0 µT.
-- Ortam gerektirmez; boşlukta yayılır. **c = fλ**.
+- **E = cB** (her an). E_maks = 300 V/m ⇒ B_maks = 1,0 µT. {{neden: Elektromanyetik dalgada anlık elektrik ve manyetik alan bağıntısını yaz ¦  ¦ E_maks değerini ışık hızı c'ye bölerek B_maks'ı bul}}
+- Ortam gerektirmez; boşlukta yayılır. **c = fλ**. {{neden: Dalga hızı, frekans ve dalga boyu bağıntısını yaz}}
 
 ## 4. Enerji, Poynting vektörü, ışınım basıncı
 
 - Enerji yoğunluğu: u = (1/2)ε₀E² + B²/(2µ₀); EM dalgada iki kısım **eşittir**.
 - **Poynting vektörü** S = (1/µ₀) E × B: birim alandan birim zamanda geçen enerji (W/m²).
-- **Şiddet** (ortalama): **I = E_maks²/(2µ₀c) = cε₀E_rms²**. E_maks = 300 V/m ⇒ I ≈ 119 W/m².
-- **Noktasal kaynak**: I = P/(4πr²). 100 W'lık lamba 2 m'de ≈ 2 W/m² (E_maks ≈ 39 V/m). 50 kW radyo vericisi 10 km'de ≈ 40 µW/m².
-- Güneş ışığı (Dünya'da) ≈ 1361 W/m² ⇒ E_maks ≈ 1013 V/m, B_maks ≈ 3,4 µT.
+- **Şiddet** (ortalama): **I = E_maks²/(2µ₀c) = cε₀E_rms²**. E_maks = 300 V/m ⇒ I ≈ 119 W/m². {{neden:  ¦  ¦ Verilen E_maks değerini ortalama şiddet ifadesinde yerine koy}}
+- **Noktasal kaynak**: I = P/(4πr²). 100 W'lık lamba 2 m'de ≈ 2 W/m² (E_maks ≈ 39 V/m). 50 kW radyo vericisi 10 km'de ≈ 40 µW/m². {{neden: Gücü küre yüzey alanına bölerek şiddeti yaz ¦ Güç ve uzaklıktan şiddeti, şiddetten de E_maks'ı belirle}}
+- Güneş ışığı (Dünya'da) ≈ 1361 W/m² ⇒ E_maks ≈ 1013 V/m, B_maks ≈ 3,4 µT. {{neden:  ¦ Şiddet bağıntısından E_maks'ı, E ve B bağıntısından B_maks'ı çıkar}}
 - **Işınım basıncı**: tam soğuran yüzeyde **P = I/c**, tam yansıtanda **2I/c**. Güneş ışığı yansıtıcı 1 m²'lik yelkene ≈ 9 µN (güneş yelkenli uzay araçları).
-- 5 mW'lık lazer, 1 mm çaplı demet: I ≈ 6400 W/m² (Güneş'ten ≈ 5 kat yoğun) ⇒ göze tehlikeli.
+- 5 mW'lık lazer, 1 mm çaplı demet: I ≈ 6400 W/m² (Güneş'ten ≈ 5 kat yoğun) ⇒ göze tehlikeli. {{neden: Lazer gücünü dairesel demet kesit alanına bölerek şiddeti bul ¦ }}
 
 ## 5. Elektromanyetik spektrum
 

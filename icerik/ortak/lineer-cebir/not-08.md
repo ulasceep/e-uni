@@ -31,41 +31,41 @@ Sonsuz boyutlu uzaylar da vardır: tüm polinomlar P, C[a, b].
 Sonuçlar (dim V = n):
 - n'den fazla vektör ⇒ **bağımlı**; n'den az vektör ⇒ V'yi **geremez**.
 - **Tam n vektör** için: bağımsız ⇔ gerer ⇔ taban (**ikisinden birini kontrol etmek yeter**).
-- W ⊆ V alt uzay ⇒ dim W ≤ dim V; eşitlik ⇔ W = V.
+- W ⊆ V alt uzay ⇒ dim W ≤ dim V; eşitlik ⇔ W = V. {{neden: -}}
 
 **ℝⁿ'de n vektör taban mı?** ⇔ **det [v₁ … vₙ] ≠ 0**.
-Örnek: (1, 1, 0), (0, 1, 1), (1, 0, 1): det = 2 ⇒ ℝ³'ün tabanı.
+Örnek: (1, 1, 0), (0, 1, 1), (1, 0, 1): det = 2 ⇒ ℝ³'ün tabanı. {{neden:  ¦ Vektörleri matrise yerleştirip determinantın sıfırdan farklı olduğunu gör ¦ Boyut kadar bağımsız vektör uzay için taban oluşturur}}
 
 ## 4. Taban bulma yöntemleri
 
 **(a) Bir kümenin gerdiği uzay için**: vektörleri **satır** olarak yaz, satır basamak biçime getir; sıfır olmayan satırlar tabandır
 (veya vektörleri **sütun** yaz; **öncü sütunlara karşılık gelen özgün vektörler** tabandır).
-Örnek: (1, 2, 0, 1), (2, 4, 1, 3), (3, 6, 1, 4), (1, 2, 1, 2): v₃ = v₁ + v₂, v₄ = v₂ − v₁ ⇒ taban {v₁, v₂}, boyut 2.
+Örnek: (1, 2, 0, 1), (2, 4, 1, 3), (3, 6, 1, 4), (1, 2, 1, 2): v₃ = v₁ + v₂, v₄ = v₂ − v₁ ⇒ taban {v₁, v₂}, boyut 2. {{neden: Son iki vektörün ilk ikisinin lineer birleşimi olduğunu belirle ¦ Bağımlı vektörleri çıkarınca kalan bağımsız vektörler tabanı verir}}
 
 **(b) Denklemlerle verilen alt uzay için**: homojen sistemi çöz, **serbest değişkenlere sırayla 1 (diğerlerine 0)** ver.
 Örnek: W = {(x, y, z, w): x + y + z + w = 0} ⇒ x = −y − z − w ⇒ taban (−1, 1, 0, 0), (−1, 0, 1, 0), (−1, 0, 0, 1); **dim W = 3**.
-Genel kural: **boyut = serbest değişken sayısı**.
+Genel kural: **boyut = serbest değişken sayısı**. {{neden:  ¦ Denklemden temel değişkeni serbest değişkenler cinsinden yalnız bırak ¦ Serbest değişkenlere sırayla bir ve sıfır vererek taban vektörlerini yaz}}
 
 **(c) Bağımsız kümeyi tabana genişletme**: {(1, 1, 0), (1, 0, 1)}'e eklenecek vektörü, det ≠ 0 olacak şekilde seç: (0, 0, 1) ⇒ det = −1 ✓.
-(Standart taban vektörlerinden uygun olanı denemek pratiktir.)
+(Standart taban vektörlerinden uygun olanı denemek pratiktir.) {{neden:  ¦ Oluşan matrisin determinantı sıfır olmadığından seçim tabanı tamamlar}}
 
 **(d) Geren kümeyi tabana indirgeme**: bağımlı (gereksiz) vektörleri çıkar.
 
 ## 5. Koordinat vektörü
 
 B = {v₁, …, vₙ} **sıralı** taban, v = c₁v₁ + … + cₙvₙ ise **[v]_B = (c₁, …, cₙ)**.
-Bulmak için [v₁ … vₙ]c = v sistemini çöz.
+Bulmak için [v₁ … vₙ]c = v sistemini çöz. {{neden: -}}
 
-- ℝ²: B = {(2, 1), (1, 3)}, v = (7, 11) ⇒ [v]_B = **(2, 3)** (2(2, 1) + 3(1, 3) = (7, 11)).
-- ℝ³: B = {(1, 1, 0), (0, 1, 1), (1, 0, 1)}, v = (3, 5, 4) ⇒ [v]_B = **(2, 3, 1)**.
-- P₂: B = {1, 1 + x, 1 + x + x²}, p = 2 + 3x + 5x² ⇒ [p]_B = **(−1, −2, 5)**.
+- ℝ²: B = {(2, 1), (1, 3)}, v = (7, 11) ⇒ [v]_B = **(2, 3)** (2(2, 1) + 3(1, 3) = (7, 11)). {{neden:  ¦ Vektörü taban elemanlarının lineer birleşimi olarak yazıp katsayıları oku}}
+- ℝ³: B = {(1, 1, 0), (0, 1, 1), (1, 0, 1)}, v = (3, 5, 4) ⇒ [v]_B = **(2, 3, 1)**. {{neden:  ¦ Taban vektörleriyle kurulan lineer sistemi çözerek koordinatları bul}}
+- P₂: B = {1, 1 + x, 1 + x + x²}, p = 2 + 3x + 5x² ⇒ [p]_B = **(−1, −2, 5)**. {{neden:  ¦ Polinomu taban polinomlarının lineer birleşimi yazıp katsayıları eşitle}}
 
 Koordinatlar sayesinde **her n boyutlu uzay ℝⁿ gibi davranır**: polinom/matris problemleri ℝⁿ'deki sistemlere dönüşür.
 
 ## 6. Alt uzay boyutları — örnekler
 
 - 2 × 2 simetrik matrisler: [a b; b c] ⇒ boyut 3. 3 × 3 üst üçgen matrisler: boyut 6. İzi 0 olan 2 × 2 matrisler: boyut 3.
-- {p ∈ P₃ : p(1) = 0}: a₀ + a₁ + a₂ + a₃ = 0 ⇒ boyut 3, taban {x − 1, x² − 1, x³ − 1}.
+- {p ∈ P₃ : p(1) = 0}: a₀ + a₁ + a₂ + a₃ = 0 ⇒ boyut 3, taban {x − 1, x² − 1, x³ − 1}. {{neden: Koşulu genel polinomun katsayıları cinsinden denklem olarak yaz ¦ Bir katsayıyı diğerleri cinsinden yazıp serbest katsayılarla tabanı oluştur}}
 - ℝ³'ün alt uzayları boyuta göre: 0 (orijin), 1 (doğru), 2 (düzlem), 3 (ℝ³).
 
 ## Sınavda nasıl çıkar?

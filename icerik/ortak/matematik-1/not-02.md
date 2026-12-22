@@ -48,7 +48,7 @@ R(x) = (x² − 1) / (x² − x) = (x − 1)(x + 1) / [x(x − 1)] {{neden: Pay�
 
 ## 3. Üstel fonksiyonlar
 
-f(x) = aˣ (a > 0, a ≠ 1). En önemlisi **eˣ** (e ≈ 2,71828).
+f(x) = aˣ (a > 0, a ≠ 1). En önemlisi **eˣ** (e ≈ 2,71828). {{neden: -}}
 
 - Tanım kümesi ℝ, değer kümesi **(0, ∞)**: üstel fonksiyon **asla sıfır ya da negatif olmaz**.
 - Her zaman **(0, 1)** noktasından geçer (a⁰ = 1).
@@ -98,7 +98,7 @@ Mutlaka bilinmesi gereken değerler:
 | cos x | 1 | √3/2 | √2/2 | 1/2 | 0 |
 | tan x | 0 | √3/3 | 1 | √3 | tanımsız |
 
-Temel özdeşlikler: sin²x + cos²x = 1, 1 + tan²x = sec²x, sin 2x = 2 sin x cos x, cos 2x = cos²x − sin²x = 1 − 2 sin²x.
+Temel özdeşlikler: sin²x + cos²x = 1, 1 + tan²x = sec²x, sin 2x = 2 sin x cos x, cos 2x = cos²x − sin²x = 1 − 2 sin²x. {{neden: -}}
 
 - sin x **tek** fonksiyondur (sin(−x) = −sin x), cos x **çift** fonksiyondur (cos(−x) = cos x).
 - y = A sin(Bx) için **genlik |A|**, **periyot 2π / |B|**.

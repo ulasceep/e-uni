@@ -50,7 +50,7 @@ let neden = 0;
 for (const f of globSync("icerik/**/{not,hafta}-[0-9][0-9].md")) {
   const md = readFileSync(f, "utf8"), b = birimler(f, md).filter((x) => x.metin.includes("{{neden:"));
   assert.equal(b.length, md.split("{{neden:").length - 1, `${f}: {{neden: …}} metnin sonunda değil`);
-  for (const x of b) { assert.ok(adimliCoz(x.metin).nedenler.length, `${f}:${x.son + 1} açıklama sayısı adım sayısını tutmuyor`); neden++; }
+  for (const x of b) { assert.ok(x.metin.endsWith("{{neden: -}}") || adimliCoz(x.metin).nedenler.length, `${f}:${x.son + 1} açıklama sayısı adım sayısını tutmuyor`); neden++; }
 }
 console.log(`  ✓ Adım açıklamaları: ${neden} çözümde sayılar tutuyor`);
 console.log(`  ✓ Formül ayrıştırıcı: ${n} formülde eksik ya da değişen işaret yok`);

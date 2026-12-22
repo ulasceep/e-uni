@@ -49,14 +49,14 @@ Kulağın duyarlılığı frekansa göre değiştiği için ölçümlerde **ağ�
 
 Birden fazla kaynağın oluşturduğu toplam ses düzeyi şöyle hesaplanır:
 
-**L_toplam = 10 log₁₀ (10^(L₁/10) + 10^(L₂/10) + …)**
+**L_toplam = 10 log₁₀ (10^(L₁/10) + 10^(L₂/10) + …)** {{neden: Ses düzeylerini logaritmik toplam formülüyle birleştir}}
 
 **Örnek 1.** İki makinenin her biri 85 dB(A) gürültü üretmektedir.
-L = 10 log (10^8,5 + 10^8,5) = 10 log (2 × 10^8,5) = 85 + 10 log 2 ≈ **88 dB(A)**.
+L = 10 log (10^8,5 + 10^8,5) = 10 log (2 × 10^8,5) = 85 + 10 log 2 ≈ **88 dB(A)**. {{neden: İki eşit kaynağı desibel toplama formülüne yerleştirip çarpım logaritmasını ayır}}
 
 **Örnek 2.** 90 dB(A) ve 80 dB(A) düzeyindeki iki kaynak: L = 10 log (10^9 + 10^8) = 10 log (1,1 × 10^9) ≈ **90,4 dB(A)**.
 10 dB daha düşük kaynak toplam düzeye yalnızca yaklaşık 0,4 dB ekler. Bu nedenle gürültü azaltmada **en gürültülü kaynaktan
-başlamak** gerekir: 80 dB'lik makineyi tamamen susturmak toplamı yalnızca 0,4 dB düşürür.
+başlamak** gerekir: 80 dB'lik makineyi tamamen susturmak toplamı yalnızca 0,4 dB düşürür. {{neden: İki kaynağı desibel toplama formülüne yerleştirip ortak üs parantezine al}}
 
 **Örnek 3.** Aynı düzeyde **n** kaynak varsa: L = L₁ + 10 log n. Örneğin dört adet 88 dB(A) kaynak ≈ 88 + 6 = **94 dB(A)**;
 on adet 90 dB(A) kaynak = 90 + 10 = **100 dB(A)**.
@@ -72,19 +72,19 @@ Kapalı ortamlarda yansımalar nedeniyle azalma daha az olur.
 Çalışanın maruziyeti, sekiz saatlik bir iş gününe normalize edilmiş **günlük gürültü maruziyet düzeyi** (L_EX,8h) ile ifade edilir.
 Tek bir düzeyde T saat maruziyet için:
 
-**L_EX,8h = L_Aeq,T + 10 log₁₀ (T / 8)**
+**L_EX,8h = L_Aeq,T + 10 log₁₀ (T / 8)** {{neden: Maruziyet süresini standart iş gününe oranlayarak eşdeğer düzeyi düzelt}}
 
 Farklı düzeylerde farklı sürelerle maruziyet varsa:
 
-**L_EX,8h = 10 log₁₀ [ (1/8) Σ Tᵢ × 10^(Lᵢ/10) ]**
+**L_EX,8h = 10 log₁₀ [ (1/8) Σ Tᵢ × 10^(Lᵢ/10) ]** {{neden: Farklı süre ve düzeyleri zaman ağırlıklı enerji ortalamasıyla birleştir}}
 
 Bu hesaplama **eşit enerji ilkesine** dayanır: düzey 3 dB arttığında aynı enerjiye ulaşmak için süre yarıya iner.
 
 **Örnek 4.** Bir çalışan 91 dB(A) gürültüde günde 2 saat çalışmakta, günün geri kalanında gürültüye maruz kalmamaktadır.
-L_EX,8h = 91 + 10 log (2/8) = 91 − 6 ≈ **85 dB(A)**.
+L_EX,8h = 91 + 10 log (2/8) = 91 − 6 ≈ **85 dB(A)**. {{neden: Gürültü düzeyi ve süreyi günlük maruziyet formülüne yerleştir}}
 
 **Örnek 5.** Bir çalışan günde 2 saat 90 dB(A), 6 saat 80 dB(A) gürültüde çalışmaktadır.
-L_EX,8h = 10 log [(2 × 10^9 + 6 × 10^8) / 8] = 10 log (3,25 × 10^8) ≈ **85,1 dB(A)**.
+L_EX,8h = 10 log [(2 × 10^9 + 6 × 10^8) / 8] = 10 log (3,25 × 10^8) ≈ **85,1 dB(A)**. {{neden: İki dönemdeki süre ve düzeyleri çoklu maruziyet formülüne yerleştir}}
 
 **Örnek 6.** 94 dB(A) düzeyindeki bir ortamda, günlük maruziyetin 85 dB(A)'yı aşmaması için izin verilebilecek süre:
 T = 8 / 10^((94 − 85)/10) = 8 / 10^0,9 ≈ **1 saat.**
@@ -206,7 +206,7 @@ edilir.
 Titreşim büyüklüğü **ivme** (m/s²) ile ifade edilir. Günlük maruziyet, sekiz saatlik referans süreye normalize edilmiş **A(8)** değeri
 ile değerlendirilir:
 
-**A(8) = a × √(T / 8)**
+**A(8) = a × √(T / 8)** {{neden: Titreşim ivmesini maruziyet süresinin iş gününe oranının kareköküyle ölçeklendir}}
 
 Burada a, frekans ağırlıklı titreşim ivmesi (m/s²), T günlük maruziyet süresidir (saat).
 
@@ -231,7 +231,7 @@ Eylem değeri aşıldığında işveren, titreşim maruziyetini ve bundan kaynak
 hiçbir şekilde aşılmamalıdır.
 
 **Örnek 7.** Titreşim ivmesi 5 m/s² olan bir kırıcıyla günde 2 saat çalışılıyor:
-A(8) = 5 × √(2/8) = 5 × 0,5 = **2,5 m/s²** → eylem değerine eşit; önlem programı gereklidir.
+A(8) = 5 × √(2/8) = 5 × 0,5 = **2,5 m/s²** → eylem değerine eşit; önlem programı gereklidir. {{neden: İvme ve süreyi günlük titreşim maruziyet formülüne yerleştirip eylem değeriyle karşılaştır}}
 
 **Örnek 8.** 8 m/s² ivmeli bir aletle günde 1 saat çalışma: A(8) = 8 × √(1/8) ≈ **2,83 m/s²** → eylem değeri aşılmıştır.
 

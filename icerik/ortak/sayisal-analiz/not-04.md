@@ -11,13 +11,13 @@ Newton-Raphson, sekant yöntemi ve katlı kökler konularını işleyeceğiz.
 f(x) = 0 denklemi cebirsel olarak **x = g(x)** biçimine getirilir. Bu denklemi sağlayan x'e g'nin **sabit noktası**
 denir ve f'nin köküdür. İterasyon:
 
-**xᵢ₊₁ = g(xᵢ)**
+**xᵢ₊₁ = g(xᵢ)** {{neden: Bir önceki tahmini g fonksiyonuna verip güncelle}}
 
 Aynı denklem birçok farklı g ile yazılabilir. Örneğin x³ − x − 2 = 0:
 
-- x = x³ − 2 ⇒ g₁(x) = x³ − 2
-- x = (x + 2)^(1/3) ⇒ g₂(x) = ∛(x + 2)
-- x = 2/(x² − 1) ⇒ g₃(x) = 2/(x² − 1)
+- x = x³ − 2 ⇒ g₁(x) = x³ − 2 {{neden: Denklemden bir x terimini solda yalnız bırak ¦ Sağ tarafı ilk iterasyon fonksiyonu g₁ olarak tanımla}}
+- x = (x + 2)^(1/3) ⇒ g₂(x) = ∛(x + 2) {{neden: Küp terimini yalnız bırakıp her iki tarafın küpkökünü al ¦ Sağ tarafı ikinci iterasyon fonksiyonu g₂ olarak tanımla}}
+- x = 2/(x² − 1) ⇒ g₃(x) = 2/(x² − 1) {{neden: Ortak x parantezine alıp çarpanı paydaya geçir ¦ Sağ tarafı üçüncü iterasyon fonksiyonu g₃ olarak tanımla}}
 
 Bunların hepsi aynı köke sahiptir, ama yakınsama davranışları çok farklıdır.
 
@@ -45,7 +45,7 @@ g(x) = e^(−x), x₀ = 0. Gerçek kök 0,5671433.
 
 Kök r ise r = g(r) ve xᵢ₊₁ = g(xᵢ). Çıkararak ve ortalama değer teoremini kullanarak:
 
-xᵢ₊₁ − r = g(xᵢ) − g(r) = g′(ξ)(xᵢ − r) ⇒ **Eᵢ₊₁ = g′(ξ)·Eᵢ**
+xᵢ₊₁ − r = g(xᵢ) − g(r) = g′(ξ)(xᵢ − r) ⇒ **Eᵢ₊₁ = g′(ξ)·Eᵢ** {{neden: Ortalama değer teoremini g fonksiyonuna uygula ¦ Kökten sapmaları hata terimi E biçiminde yaz}}
 
 Buradan:
 
@@ -59,8 +59,8 @@ yaklaşık 0,57 ile çarpılır. Tablo bu öngörüyle birebir uyuşmaktadır.
 
 x³ − x − 2 için kök r ≈ 1,5214'te:
 
-- g₁′(x) = 3x² ⇒ g₁′(1,52) ≈ 6,94 > 1: **ıraksar**. x₀ = 1,5'ten: 1,375; 0,5996; −1,7844; −7,6819…
-- g₂′(x) = (1/3)(x + 2)^(−2/3) ⇒ g₂′(1,52) ≈ 0,144 < 1: **hızlı yakınsar**. x₀ = 1,5'ten: 1,518294; 1,520935; 1,521316;
+- g₁′(x) = 3x² ⇒ g₁′(1,52) ≈ 6,94 > 1: **ıraksar**. x₀ = 1,5'ten: 1,375; 0,5996; −1,7844; −7,6819… {{neden: Yakınsama testi için g₁ fonksiyonunun türevini al ¦ Türevin mutlak değeri birden büyük olduğu için ıraksar ¦ Başlangıç değerinden g₁ iterasyonlarını sırayla uygula}}
+- g₂′(x) = (1/3)(x + 2)^(−2/3) ⇒ g₂′(1,52) ≈ 0,144 < 1: **hızlı yakınsar**. x₀ = 1,5'ten: 1,518294; 1,520935; 1,521316; {{neden: Yakınsama testi için g₂ fonksiyonunun türevini al ¦ Türevin mutlak değeri birden küçük olduğu için yakınsar ¦ Başlangıç değerinden g₂ iterasyonlarını sırayla uygula}}
   1,521370; 1,521378.
 
 Grafik yorumu: y = x doğrusu ile y = g(x) eğrisinin kesişimi aranır. Örümcek ağı (cobweb) diyagramında eğri y = x'ten
@@ -71,13 +71,13 @@ daha yatıksa (|eğim| < 1) adımlar kesişime doğru sarmal ya da merdiven şek
 En yaygın kullanılan kök bulma yöntemidir. xᵢ noktasında fonksiyona **teğet** çizilir ve teğetin x eksenini kestiği
 nokta yeni tahmin olur. Teğetin eğimi:
 
-f′(xᵢ) = (f(xᵢ) − 0)/(xᵢ − xᵢ₊₁) ⇒ **xᵢ₊₁ = xᵢ − f(xᵢ)/f′(xᵢ)**
+f′(xᵢ) = (f(xᵢ) − 0)/(xᵢ − xᵢ₊₁) ⇒ **xᵢ₊₁ = xᵢ − f(xᵢ)/f′(xᵢ)** {{neden: Teğet doğrusunun eğimini f′(xᵢ) ile eşleştir ¦ Eğim eşitliğinden yeni tahmin xᵢ₊₁ değerini çek}}
 
-Aynı formül Taylor serisinden de çıkar: f(xᵢ₊₁) ≈ f(xᵢ) + f′(xᵢ)(xᵢ₊₁ − xᵢ) = 0.
+Aynı formül Taylor serisinden de çıkar: f(xᵢ₊₁) ≈ f(xᵢ) + f′(xᵢ)(xᵢ₊₁ − xᵢ) = 0. {{neden: Birinci derece Taylor yaklaşımını sıfıra eşitle}}
 
 ### Çözümlü örnek: e^(−x) − x = 0, x₀ = 0
 
-f′(x) = −e^(−x) − 1.
+f′(x) = −e^(−x) − 1. {{neden: Newton-Raphson adımı için f fonksiyonunun türevini al}}
 
 | i | xᵢ | f(xᵢ) | f′(xᵢ) | xᵢ₊₁ | εₜ (%) |
 |---|---|---|---|---|---|
@@ -93,16 +93,16 @@ Gerçek hatanın üsleri dikkat çekicidir: %11,8 → %0,147 → %2,2×10⁻⁵ 
 
 Taylor serisi ikinci mertebe terimle yazılıp kök r'de değerlendirilirse:
 
-**Eᵢ₊₁ ≈ −[f″(r)/(2f′(r))]·Eᵢ²**
+**Eᵢ₊₁ ≈ −[f″(r)/(2f′(r))]·Eᵢ²** {{neden: Taylor açılımıyla Newton-Raphson hata ilişkisini yaz}}
 
 Hata bir önceki hatanın **karesiyle** orantılıdır: Newton-Raphson **karesel (ikinci mertebe)** yakınsar. Örnekte
 f″(r)/(2f′(r)) = e^(−r)/(2(−e^(−r) − 1)) ≈ 0,567/(2·(−1,567)) ≈ −0,181; E₁ = 0,0671 ⇒ E₂ ≈ 0,181·0,0671² ≈ 0,00082,
-gerçekte E₂ = 0,000832. Uyum mükemmeldir.
+gerçekte E₂ = 0,000832. Uyum mükemmeldir. {{neden: Kök değerinde birinci ve ikinci türev oranını değerlendir ¦  ¦ Karesel yakınsama formülüyle sonraki hatayı kestir}}
 
 ### Karekök algoritması
 
 f(x) = x² − a için Newton formülü: xᵢ₊₁ = xᵢ − (xᵢ² − a)/(2xᵢ) = **(xᵢ + a/xᵢ)/2**. Bu, Babil yöntemi olarak bilinen
-eski karekök algoritmasıdır. √5 için x₀ = 2: 2,25 → 2,236111 → 2,2360680 (gerçek 2,2360680). Üç adımda 8 basamak.
+eski karekök algoritmasıdır. √5 için x₀ = 2: 2,25 → 2,236111 → 2,2360680 (gerçek 2,2360680). Üç adımda 8 basamak. {{neden: Newton formülünde f ve f′ yerine koyup sadeleştir}}
 
 ### Newton-Raphson'un tuzakları
 
@@ -122,11 +122,11 @@ başlangıç noktası seçer ya da birkaç ikiye bölme adımıyla başlar (hibr
 
 Türev bulmak zor ya da pahalıysa f′(xᵢ), son iki noktadan geçen **kirişin eğimiyle** yaklaşık hesaplanır:
 
-f′(xᵢ) ≈ [f(xᵢ₋₁) − f(xᵢ)]/(xᵢ₋₁ − xᵢ)
+f′(xᵢ) ≈ [f(xᵢ₋₁) − f(xᵢ)]/(xᵢ₋₁ − xᵢ) {{neden: Türevi geri sonlu fark yaklaşımıyla değiştir}}
 
 Newton formülüne konursa:
 
-**xᵢ₊₁ = xᵢ − f(xᵢ)(xᵢ₋₁ − xᵢ)/(f(xᵢ₋₁) − f(xᵢ))**
+**xᵢ₊₁ = xᵢ − f(xᵢ)(xᵢ₋₁ − xᵢ)/(f(xᵢ₋₁) − f(xᵢ))** {{neden: Türev yaklaşımını Newton-Raphson formülünde yerine koy}}
 
 Formül regula falsiyle aynı görünür, ama önemli bir fark vardır: sekant yönteminde iki noktanın **kökü hapsetmesi
 gerekmez** ve her adımda **en eski nokta atılır** (işaret kontrolü yoktur). Bu yüzden genellikle daha hızlıdır, ancak
@@ -150,7 +150,7 @@ sekant toplamda daha ucuz olabilir.
 
 İki başlangıç noktası yerine, küçük bir bağıl pertürbasyon δ ile türev yaklaşık alınır:
 
-**xᵢ₊₁ = xᵢ − δxᵢ·f(xᵢ)/[f(xᵢ + δxᵢ) − f(xᵢ)]**
+**xᵢ₊₁ = xᵢ − δxᵢ·f(xᵢ)/[f(xᵢ + δxᵢ) − f(xᵢ)]** {{neden: Küçük δxᵢ pertürbasyonuyla ileri fark türevini yerine koy}}
 
 e^(−x) − x için x₀ = 1, δ = 0,01: 0,537263 → 0,567010 → 0,567143. δ çok büyükse türev yaklaşımı kötüleşir, çok küçükse
 yakın sayıların çıkarılmasından yuvarlama hatası büyür.
@@ -159,7 +159,7 @@ yakın sayıların çıkarılmasından yuvarlama hatası büyür.
 
 Bir yöntemin **yakınsama mertebesi p** ve **asimptotik hata sabiti C**:
 
-**|Eᵢ₊₁| ≈ C·|Eᵢ|ᵖ**
+**|Eᵢ₊₁| ≈ C·|Eᵢ|ᵖ** {{neden: Yakınsama mertebesi p için asimptotik hata ilişkisini yaz}}
 
 | Yöntem | Mertebe p | Not |
 |---|---|---|
@@ -184,11 +184,11 @@ f(x) = (x − 1)²(x − 3) fonksiyonunun x = 1'de **çift katlı** kökü vard�
 
 **Değiştirilmiş Newton yöntemleri**:
 
-- Kökün katlılığı m biliniyorsa: **xᵢ₊₁ = xᵢ − m·f(xᵢ)/f′(xᵢ)**. Örnekte m = 2 ile x₀ = 0'dan: 0,857143; 0,995392;
+- Kökün katlılığı m biliniyorsa: **xᵢ₊₁ = xᵢ − m·f(xᵢ)/f′(xᵢ)**. Örnekte m = 2 ile x₀ = 0'dan: 0,857143; 0,995392; {{neden: Karesel yakınsamayı korumak için adımı katlılık m ile çarp ¦ Değiştirilmiş Newton formülünü başlangıç noktasından uygula}}
   0,999995. Karesel yakınsama geri gelir.
 - m bilinmiyorsa u(x) = f(x)/f′(x) fonksiyonu tanımlanır; u'nun tüm kökleri basittir ve f ile aynıdır. Newton u'ya
   uygulanırsa:
-  **xᵢ₊₁ = xᵢ − f(xᵢ)f′(xᵢ)/([f′(xᵢ)]² − f(xᵢ)f″(xᵢ))**
+  **xᵢ₊₁ = xᵢ − f(xᵢ)f′(xᵢ)/([f′(xᵢ)]² − f(xᵢ)f″(xᵢ))** {{neden: Newton-Raphson yöntemini f/f′ oranına uygula}}
 
 ## 6. Yöntemlerin karşılaştırılması
 
@@ -205,7 +205,7 @@ Pratik yazılımlar (ör. Brent yöntemi) bu yöntemleri birleştirir: kök bir 
 
 ## 7. Ek çözümlü örnek: x³ − x − 2 = 0, Newton-Raphson
 
-x₀ = 1,5; f′(x) = 3x² − 1.
+x₀ = 1,5; f′(x) = 3x² − 1. {{neden:  ¦ Newton-Raphson adımı için polinomun türevini al}}
 
 | i | xᵢ | f(xᵢ) | f′(xᵢ) | xᵢ₊₁ | εₐ (%) |
 |---|---|---|---|---|---|
@@ -219,12 +219,12 @@ x₀ = 1,5; f′(x) = 3x² − 1.
 
 Borulardaki türbülanslı akışta Darcy sürtünme katsayısı f, Colebrook denklemiyle verilir:
 
-1/√f = −2·log₁₀( (ε/D)/3,7 + 2,51/(Re·√f) )
+1/√f = −2·log₁₀( (ε/D)/3,7 + 2,51/(Re·√f) ) {{neden: -}}
 
 f her iki tarafta da göründüğü için kapalı çözüm yoktur. x = 1/√f değişkeni tanımlanırsa denklem doğrudan bir sabit
 nokta biçimine dönüşür:
 
-**x = g(x) = −2·log₁₀( (ε/D)/3,7 + 2,51x/Re )**
+**x = g(x) = −2·log₁₀( (ε/D)/3,7 + 2,51x/Re )** {{neden: Sabit nokta iterasyonu için ters karekök yerine x yaz}}
 
 Re = 10⁵ ve bağıl pürüzlülük ε/D = 10⁻⁴ için x₀ = 5 ile başlayalım:
 
@@ -248,12 +248,12 @@ Swamee-Jain) elde edilen başlangıç tahmini ile Newton adımı kullanılır.
 
 ## Özet
 
-- **Sabit nokta**: x = g(x), xᵢ₊₁ = g(xᵢ); kök çevresinde **|g′| < 1** ise yakınsar, hata oranı |g′(r)|; g′ < 0 salınım,
+- **Sabit nokta**: x = g(x), xᵢ₊₁ = g(xᵢ); kök çevresinde **|g′| < 1** ise yakınsar, hata oranı |g′(r)|; g′ < 0 salınım, {{neden: -}}
   g′ > 0 monoton yaklaşım.
-- **Newton-Raphson**: xᵢ₊₁ = xᵢ − f(xᵢ)/f′(xᵢ); basit kökte **karesel** yakınsar: Eᵢ₊₁ ≈ −f″/(2f′)·Eᵢ². f′ ≈ 0, salınım,
+- **Newton-Raphson**: xᵢ₊₁ = xᵢ − f(xᵢ)/f′(xᵢ); basit kökte **karesel** yakınsar: Eᵢ₊₁ ≈ −f″/(2f′)·Eᵢ². f′ ≈ 0, salınım, {{neden: -}}
   ıraksama ve türev gereksinimi zayıf yanlarıdır.
 - **Sekant**: türev yerine son iki noktanın kirişi; mertebe ≈ 1,618; adım başına tek f hesabı; kökün hapsedilmesi gerekmez.
-- **Değiştirilmiş sekant**: f′ ≈ [f(x + δx) − f(x)]/(δx).
+- **Değiştirilmiş sekant**: f′ ≈ [f(x + δx) − f(x)]/(δx). {{neden: -}}
 - **Katlı kökte** Newton doğrusala düşer; m biliniyorsa x − m·f/f′, bilinmiyorsa u = f/f′ ile düzeltilir.
 - Açık yöntemler hızlı ama garantisizdir; kapalı yöntemler yavaş ama güvenlidir; pratikte hibrit yöntemler kullanılır.
 

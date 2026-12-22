@@ -11,7 +11,7 @@ interpolasyon polinomunu iki farklı biçimde yazmayı öğreneceğiz: **Lagrang
 n + 1 nokta (x₀, f₀), (x₁, f₁), …, (xₙ, fₙ) verilsin; xᵢ'ler birbirinden farklı olsun. Bu noktaların hepsinden geçen
 **en fazla n. dereceden tek bir polinom** vardır:
 
-pₙ(x) = a₀ + a₁x + … + aₙxⁿ, pₙ(xᵢ) = fᵢ (i = 0, …, n)
+pₙ(x) = a₀ + a₁x + … + aₙxⁿ, pₙ(xᵢ) = fᵢ (i = 0, …, n) {{neden: Tüm veri noktalarından geçen tek n. derece polinomu tanımla}}
 
 Teklik sonucu önemlidir: Lagrange, Newton ya da katsayıları doğrudan çözmek, hepsi **aynı polinomu** farklı biçimlerde
 yazar. Katsayıları doğrudan bulmak n + 1 bilinmeyenli bir lineer sistem (Vandermonde sistemi) çözmeyi gerektirir; bu
@@ -26,13 +26,13 @@ hızla gerçek fonksiyondan uzaklaşabilir.
 
 İki nokta arasından geçen doğru:
 
-**f₁(x) = f(x₀) + [(f(x₁) − f(x₀))/(x₁ − x₀)]·(x − x₀)**
+**f₁(x) = f(x₀) + [(f(x₁) − f(x₀))/(x₁ − x₀)]·(x − x₀)** {{neden: İki nokta arasındaki doğru eğimini kullanarak doğrusal yaklaşımı kur}}
 
 Köşeli parantez içindeki ifade, iki nokta arasındaki eğimdir (birinci bölünmüş fark).
 
 **Örnek.** ln 1 = 0 ve ln 4 = 1,386294 kullanarak ln 2'yi tahmin edelim:
 
-f₁(2) = 0 + (1,386294 − 0)/(4 − 1)·(2 − 1) = **0,462098**
+f₁(2) = 0 + (1,386294 − 0)/(4 − 1)·(2 − 1) = **0,462098** {{neden: Verilen uç değerleri doğrusal interpolasyon formülünde yerine koy}}
 
 Gerçek değer ln 2 = 0,693147; bağıl hata %33,3. Aralık daha dar seçilseydi (ör. ln 1 ve ln 3) hata azalırdı.
 ln x içbükey (konkav) bir fonksiyon olduğundan doğru, eğrinin altında kalır ve tahmin düşük çıkar.
@@ -41,35 +41,35 @@ ln x içbükey (konkav) bir fonksiyon olduğundan doğru, eğrinin altında kal�
 
 Üç nokta kullanılırsa eğrilik de hesaba katılır. Newton biçiminde:
 
-f₂(x) = b₀ + b₁(x − x₀) + b₂(x − x₀)(x − x₁)
+f₂(x) = b₀ + b₁(x − x₀) + b₂(x − x₀)(x − x₁) {{neden: İkinci derece Newton biçiminde karesel interpolasyon polinomunu yaz}}
 
-x = x₀ konarak b₀ = f(x₀); x = x₁ konarak b₁ = [f(x₁) − f(x₀)]/(x₁ − x₀); x = x₂ konarak
+x = x₀ konarak b₀ = f(x₀); x = x₁ konarak b₁ = [f(x₁) − f(x₀)]/(x₁ − x₀); x = x₂ konarak {{neden: -}}
 
-b₂ = { [f(x₂) − f(x₁)]/(x₂ − x₁) − [f(x₁) − f(x₀)]/(x₁ − x₀) } / (x₂ − x₀)
+b₂ = { [f(x₂) − f(x₁)]/(x₂ − x₁) − [f(x₁) − f(x₀)]/(x₁ − x₀) } / (x₂ − x₀) {{neden: İki ardışık eğim arasındaki farkı aralığa bölerek b₂ katsayısını çek}}
 
 bulunur. b₂, birinci farkların farkıdır ve eğriliği temsil eder.
 
-**Örnek.** x₀ = 1, x₁ = 4, x₂ = 6 (ln 6 = 1,791759):
+**Örnek.** x₀ = 1, x₁ = 4, x₂ = 6 (ln 6 = 1,791759): {{neden: -}}
 
-- b₀ = 0
-- b₁ = 0,462098
-- b₂ = [(1,791759 − 1,386294)/2 − 0,462098]/(6 − 1) = (0,202733 − 0,462098)/5 = −0,051873
+- b₀ = 0 {{neden: İlk noktanın fonksiyon değerini b₀ katsayısı olarak al}}
+- b₁ = 0,462098 {{neden: Önceki doğrusal eğimi b₁ katsayısı olarak kullan}}
+- b₂ = [(1,791759 − 1,386294)/2 − 0,462098]/(6 − 1) = (0,202733 − 0,462098)/5 = −0,051873 {{neden: İkinci bölünmüş fark formülünde değerleri yerine koyarak b₂ katsayısını bul}}
 
 f₂(2) = 0 + 0,462098·1 − 0,051873·(1)(−2) = **0,565844**. Bağıl hata %18,4'e indi. Eğrilik terimi tahmini gerçek değere
-doğru yukarı çekmiştir.
+doğru yukarı çekmiştir. {{neden: Bulunan b₀, b₁, b₂ katsayılarını karesel polinomda yerine koy}}
 
 ## 4. Newton bölünmüş farklar
 
 Yukarıdaki yapı genelleştirilir. **Bölünmüş farklar** özyinelemeli olarak tanımlanır:
 
-- f[xᵢ] = f(xᵢ)
-- f[xᵢ, xⱼ] = (f[xᵢ] − f[xⱼ])/(xᵢ − xⱼ)
-- f[xᵢ, xⱼ, xₖ] = (f[xᵢ, xⱼ] − f[xⱼ, xₖ])/(xᵢ − xₖ)
-- f[xₙ, …, x₀] = (f[xₙ, …, x₁] − f[xₙ₋₁, …, x₀])/(xₙ − x₀)
+- f[xᵢ] = f(xᵢ) {{neden: Sıfırıncı bölünmüş fark doğrudan fonksiyon değerine eşittir}}
+- f[xᵢ, xⱼ] = (f[xᵢ] − f[xⱼ])/(xᵢ − xⱼ) {{neden: İki nokta arasındaki fonksiyon farkını x farkına böl}}
+- f[xᵢ, xⱼ, xₖ] = (f[xᵢ, xⱼ] − f[xⱼ, xₖ])/(xᵢ − xₖ) {{neden: Ardışık birinci bölünmüş farkların farkını uç x farkına böl}}
+- f[xₙ, …, x₀] = (f[xₙ, …, x₁] − f[xₙ₋₁, …, x₀])/(xₙ − x₀) {{neden: Önceki mertebe farkların farkını en uç x değerleri farkına böl}}
 
 **Newton interpolasyon polinomu**:
 
-**fₙ(x) = f[x₀] + f[x₁, x₀](x − x₀) + f[x₂, x₁, x₀](x − x₀)(x − x₁) + … + f[xₙ, …, x₀](x − x₀)…(x − xₙ₋₁)**
+**fₙ(x) = f[x₀] + f[x₁, x₀](x − x₀) + f[x₂, x₁, x₀](x − x₀)(x − x₁) + … + f[xₙ, …, x₀](x − x₀)…(x − xₙ₋₁)** {{neden: Bölünmüş farkları katsayı alarak genel Newton polinomunu kur}}
 
 ### Bölünmüş farklar tablosu
 
@@ -83,9 +83,9 @@ Yukarıdaki yapı genelleştirilir. **Bölünmüş farklar** özyinelemeli olara
 | 3 | 5 | 1,6094379 | | | |
 
 Tablonun ilk satırı polinomun katsayılarıdır. Örneğin 2. fark sütununun ikinci elemanı:
-f[x₃, x₂, x₁] = (0,1823216 − 0,2027326)/(5 − 4) = −0,0204110. 3. fark: (−0,0204110 − (−0,0518731))/(5 − 1) = 0,0078655.
+f[x₃, x₂, x₁] = (0,1823216 − 0,2027326)/(5 − 4) = −0,0204110. 3. fark: (−0,0204110 − (−0,0518731))/(5 − 1) = 0,0078655. {{neden: Ardışık birinci farkların farkını ilgili uç x farkına böl ¦ İkinci farkların farkını en uç x değerleri farkına böl}}
 
-f₃(2) = 0 + 0,4620981(1) − 0,0518731(1)(−2) + 0,0078655(1)(−2)(−4) = 0,4620981 + 0,1037462 + 0,0629240 = **0,6287686**
+f₃(2) = 0 + 0,4620981(1) − 0,0518731(1)(−2) + 0,0078655(1)(−2)(−4) = 0,4620981 + 0,1037462 + 0,0629240 = **0,6287686** {{neden: Tablonun ilk satırındaki katsayıları üçüncü derece Newton polinomunda yerine koy}}
 
 Bağıl hata %9,3. Her yeni nokta tahmini iyileştirmiştir: 0,462 → 0,566 → 0,629.
 
@@ -101,26 +101,26 @@ Bağıl hata %9,3. Her yeni nokta tahmini iyileştirmiştir: 0,462 → 0,566 →
 
 Lagrange biçiminde polinom, verilen fᵢ değerlerinin ağırlıklı toplamıdır:
 
-**fₙ(x) = Σᵢ₌₀ⁿ Lᵢ(x)·f(xᵢ)**, **Lᵢ(x) = Πⱼ≠ᵢ (x − xⱼ)/(xᵢ − xⱼ)**
+**fₙ(x) = Σᵢ₌₀ⁿ Lᵢ(x)·f(xᵢ)**, **Lᵢ(x) = Πⱼ≠ᵢ (x − xⱼ)/(xᵢ − xⱼ)** {{neden: Her veri noktasını kendi Lagrange temel polinomuyla ağırlıklandırıp topla}}
 
 Her Lᵢ(x) bir **temel polinomdur**: x = xᵢ'de 1, diğer bütün düğümlerde 0 değerini alır. Bu yüzden toplam, her düğümde
 tam olarak fᵢ'yi verir. Ayrıca ΣLᵢ(x) = 1'dir (sabit fonksiyon kesin olarak interpole edilir).
 
 ### Doğrusal ve karesel Lagrange
 
-- Doğrusal: f₁(x) = [(x − x₁)/(x₀ − x₁)]f(x₀) + [(x − x₀)/(x₁ − x₀)]f(x₁)
-- Karesel: f₂(x) = [(x − x₁)(x − x₂)]/[(x₀ − x₁)(x₀ − x₂)]·f₀ + [(x − x₀)(x − x₂)]/[(x₁ − x₀)(x₁ − x₂)]·f₁ + [(x − x₀)(x − x₁)]/[(x₂ − x₀)(x₂ − x₁)]·f₂
+- Doğrusal: f₁(x) = [(x − x₁)/(x₀ − x₁)]f(x₀) + [(x − x₀)/(x₁ − x₀)]f(x₁) {{neden: İki nokta için Lagrange toplamını açık biçimde yaz}}
+- Karesel: f₂(x) = [(x − x₁)(x − x₂)]/[(x₀ − x₁)(x₀ − x₂)]·f₀ + [(x − x₀)(x − x₂)]/[(x₁ − x₀)(x₁ − x₂)]·f₁ + [(x − x₀)(x − x₁)]/[(x₂ − x₀)(x₂ − x₁)]·f₂ {{neden: Üç nokta için Lagrange toplamını açık biçimde yaz}}
 
 ### Çözümlü örnek
 
 (1, 2), (2, 3), (4, 11) noktalarından geçen polinomun x = 3'teki değeri:
 
-- L₀(3) = (3 − 2)(3 − 4)/[(1 − 2)(1 − 4)] = (1)(−1)/(3) = −1/3
-- L₁(3) = (3 − 1)(3 − 4)/[(2 − 1)(2 − 4)] = (2)(−1)/(−2) = 1
-- L₂(3) = (3 − 1)(3 − 2)/[(4 − 1)(4 − 2)] = 2/6 = 1/3
+- L₀(3) = (3 − 2)(3 − 4)/[(1 − 2)(1 − 4)] = (1)(−1)/(3) = −1/3 {{neden: İlk temel polinom L₀ için diğer düğümleri çarpanlara yerleştir}}
+- L₁(3) = (3 − 1)(3 − 4)/[(2 − 1)(2 − 4)] = (2)(−1)/(−2) = 1 {{neden: İkinci temel polinom L₁ için diğer düğümleri çarpanlara yerleştir}}
+- L₂(3) = (3 − 1)(3 − 2)/[(4 − 1)(4 − 2)] = 2/6 = 1/3 {{neden: Üçüncü temel polinom L₂ için diğer düğümleri çarpanlara yerleştir}}
 
 f₂(3) = (−1/3)·2 + 1·3 + (1/3)·11 = −0,6667 + 3 + 3,6667 = **6**. Kontrol: L₀ + L₁ + L₂ = 1 ✓. Polinomun kendisi
-x² − 2x + 3'tür ve gerçekten 9 − 6 + 3 = 6 verir.
+x² − 2x + 3'tür ve gerçekten 9 − 6 + 3 = 6 verir. {{neden: Lagrange ağırlıklarını ilgili fonksiyon değerleriyle çarpıp topla ¦ Temel polinomların toplamının bir ettiğini kontrol et ¦ }}
 
 Aynı ln 2 örneğinde (x = 1, 4, 6, 5) Lagrange katsayıları L = (0,4; 2,0; 0,6; −2,0) olup
 0,4·0 + 2·1,386294 + 0,6·1,791759 − 2·1,609438 = **0,628769** verir; Newton ile aynı sonuç (teklik).
@@ -142,7 +142,7 @@ hesaplanıp yeniden kullanılacaksa ve sayısal integral/türev formüllerinin t
 
 f yeterince türevlenebilir ise n. dereceden interpolasyon polinomunun hatası:
 
-**Rₙ(x) = f(x) − fₙ(x) = [f⁽ⁿ⁺¹⁾(ξ)/(n + 1)!]·(x − x₀)(x − x₁)…(x − xₙ)**
+**Rₙ(x) = f(x) − fₙ(x) = [f⁽ⁿ⁺¹⁾(ξ)/(n + 1)!]·(x − x₀)(x − x₁)…(x − xₙ)** {{neden: İnterpolasyon kesme hatasını yüksek türev ve düğüm çarpımıyla ifade et}}
 
 ξ, veri noktaları ve x'i içeren aralıkta bir noktadır. Bu formül Taylor kalanına benzer. Pratik sonuçlar:
 
@@ -155,16 +155,16 @@ f yeterince türevlenebilir ise n. dereceden interpolasyon polinomunun hatası:
 
 Eşit aralık h ile doğrusal interpolasyonda |(x − x₀)(x − x₁)| en fazla h²/4'tür (orta noktada), dolayısıyla
 
-**|R₁| ≤ (h²/8)·max|f″|**
+**|R₁| ≤ (h²/8)·max|f″|** {{neden: Aralık ortasındaki en büyük çarpım değerinden doğrusal hata sınırını yaz}}
 
 Örnek: sin x tablosu h = 0,1 aralıkla verilmişse |f″| ≤ 1 ⇒ |R₁| ≤ 0,01/8 = 0,00125. Doğrusal interpolasyon en az iki
-ondalık doğru sonuç verir.
+ondalık doğru sonuç verir. {{neden: Sinüsün ikinci türevinin mutlak değerce en fazla bir olduğunu kullan ¦ Adım boyu h ve türev sınırını doğrusal hata formülüne koy}}
 
 ### Hata tahmini olarak sonraki terim
 
 f⁽ⁿ⁺¹⁾ bilinmiyorsa, bir ek veri noktası (xₙ₊₁) kullanılarak:
 
-**Rₙ ≈ f[xₙ₊₁, xₙ, …, x₀]·(x − x₀)(x − x₁)…(x − xₙ)**
+**Rₙ ≈ f[xₙ₊₁, xₙ, …, x₀]·(x − x₀)(x − x₁)…(x − xₙ)** {{neden: Bilinmeyen türev yerine bir sonraki bölünmüş farkı kullanarak hatayı kestir}}
 
 ln 2 örneğinde f₂(2) = 0,565844'ün hatası, 5'teki ek noktayla: R₂ ≈ 0,0078655·(1)(−2)(−4) = 0,062924. Gerçek hata
 0,693147 − 0,565844 = 0,127303'tür; tahmin aynı mertebeyi doğru göstermiştir.
@@ -175,13 +175,13 @@ Bazen polinomun kendisine değil, yalnızca **tek bir noktadaki değerine** ihti
 düşük dereceli interpolasyonları adım adım birleştirerek doğrudan hesaplar. P_{i,…,j}(x), xᵢ…xⱼ düğümlerinden geçen
 polinomun x'teki değeri olsun. Başlangıçta Pᵢ = fᵢ ve
 
-**P_{i,…,j}(x) = [(x − xⱼ)·P_{i,…,j−1}(x) − (x − xᵢ)·P_{i+1,…,j}(x)] / (xᵢ − xⱼ)**
+**P_{i,…,j}(x) = [(x − xⱼ)·P_{i,…,j−1}(x) − (x − xᵢ)·P_{i+1,…,j}(x)] / (xᵢ − xⱼ)** {{neden: İki alt derece polinomu özyinelemeli birleştirerek üst derece değeri bul}}
 
 ln 2 örneğinde (x₀ = 1, x₁ = 4, x₂ = 6; x = 2):
 
-- P₀₁ = [(2 − 4)·0 − (2 − 1)·1,386294]/(1 − 4) = 0,462098
-- P₁₂ = [(2 − 6)·1,386294 − (2 − 4)·1,791759]/(4 − 6) = (−5,545177 + 3,583519)/(−2) = 0,980829
-- P₀₁₂ = [(2 − 6)·0,462098 − (2 − 1)·0,980829]/(1 − 6) = (−1,848392 − 0,980829)/(−5) = **0,565844**
+- P₀₁ = [(2 − 4)·0 − (2 − 1)·1,386294]/(1 − 4) = 0,462098 {{neden: İlk iki nokta için Neville özyineleme formülünü uygula}}
+- P₁₂ = [(2 − 6)·1,386294 − (2 − 4)·1,791759]/(4 − 6) = (−5,545177 + 3,583519)/(−2) = 0,980829 {{neden: İkinci ve üçüncü nokta için Neville özyineleme formülünü uygula}}
+- P₀₁₂ = [(2 − 6)·0,462098 − (2 − 1)·0,980829]/(1 − 6) = (−1,848392 − 0,980829)/(−5) = **0,565844** {{neden: -}}
 
 Sonuç Newton biçimiyle aynıdır. Tablodaki ara değerler (0,462 ve 0,981) farklı alt düğüm kümelerinin tahminleridir;
 aralarındaki fark, tahminin güvenilirliği hakkında fikir verir. Burada iki doğrusal tahmin birbirinden çok farklıdır, bu da
@@ -210,7 +210,7 @@ Bir gazın yoğunluğu 300 K'de 0,616; 400 K'de 0,525; 500 K'de 0,457 kg/m³'tü
 
 - Doğrusal (300-400): 0,616 + (0,525 − 0,616)/100·50 = **0,5705 kg/m³**
 - Karesel: bölünmüş farklar f[x₁, x₀] = −0,00091, f[x₂, x₁] = −0,00068, f[x₂, x₁, x₀] = 1,15×10⁻⁶;
-  f₂(350) = 0,5705 + 1,15×10⁻⁶·(50)(−50) = 0,5705 − 0,002875 = **0,567625 kg/m³**
+  f₂(350) = 0,5705 + 1,15×10⁻⁶·(50)(−50) = 0,5705 − 0,002875 = **0,567625 kg/m³** {{neden: Karesel Newton polinomunda istenen sıcaklık değerini yerine koy}}
 
 İkinci derece düzeltme yaklaşık %0,5'tir; tablonun eğriliği hesaba katılmıştır.
 
@@ -227,8 +227,8 @@ yaklaşım kötü sonuç verebilir.
   yazılışlarıdır.
 - **Newton**: fₙ(x) = f[x₀] + f[x₁, x₀](x − x₀) + …; katsayılar bölünmüş farklar tablosunun ilk satırıdır. Yeni nokta
   eklemek kolay, sonraki terim hata tahmini verir.
-- **Lagrange**: fₙ(x) = Σ Lᵢ(x)fᵢ, Lᵢ(x) = Π(x − xⱼ)/(xᵢ − xⱼ); Lᵢ(xⱼ) = δᵢⱼ, ΣLᵢ = 1.
-- Hata: Rₙ = f⁽ⁿ⁺¹⁾(ξ)/(n + 1)!·Π(x − xᵢ); doğrusalda |R₁| ≤ h²·max|f″|/8.
+- **Lagrange**: fₙ(x) = Σ Lᵢ(x)fᵢ, Lᵢ(x) = Π(x − xⱼ)/(xᵢ − xⱼ); Lᵢ(xⱼ) = δᵢⱼ, ΣLᵢ = 1. {{neden: -}}
+- Hata: Rₙ = f⁽ⁿ⁺¹⁾(ξ)/(n + 1)!·Π(x − xᵢ); doğrusalda |R₁| ≤ h²·max|f″|/8. {{neden: -}}
 - x'e yakın düğümler seçilmeli; ekstrapolasyondan kaçınılmalıdır.
 
 ## Sınavda nasıl çıkar?

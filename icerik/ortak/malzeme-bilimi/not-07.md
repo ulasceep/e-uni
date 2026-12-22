@@ -36,15 +36,15 @@ Kayma en kolay **en sık paketli düzlemde** ve o düzlemin **en sık paketli do
 
 Çekme gerilmesi σ, kayma düzlemi ve doğrultusunda bir **çözünmüş kayma gerilmesi** oluşturur:
 
-**τ_R = σ · cos φ · cos λ**
+**τ_R = σ · cos φ · cos λ** {{neden: -}}
 
 - φ: çekme ekseni ile kayma düzlemi normali arasındaki açı; λ: çekme ekseni ile kayma doğrultusu arasındaki açı.
 - cos φ·cos λ: **Schmid çarpanı** (en fazla 0,5, φ = λ = 45° iken).
-- Kayma, τ_R **kritik çözünmüş kayma gerilmesine τ_crss** ulaşınca başlar ⇒ tek kristalde akma: **σ_y = τ_crss/(cos φ cos λ)_maks**.
+- Kayma, τ_R **kritik çözünmüş kayma gerilmesine τ_crss** ulaşınca başlar ⇒ tek kristalde akma: **σ_y = τ_crss/(cos φ cos λ)_maks**. {{neden:  ¦ Schmid yasasında τ_R yerine τ_crss yazıp σ_y değerini çek}}
 
 **Örnek**: BCC demir tek kristalinde çekme [010] doğrultusunda, σ = 52 MPa. (110)[1̄11] sistemi için
 cos φ = (110)·[010]/(√2·1) = 1/√2, cos λ = [1̄11]·[010]/(√3·1) = 1/√3 ⇒ Schmid çarpanı 0,408 ⇒ **τ_R ≈ 21,2 MPa**.
-τ_crss = 30 MPa ise bu sistemde akma için σ_y = 30/0,408 ≈ **73,5 MPa** gerekir.
+τ_crss = 30 MPa ise bu sistemde akma için σ_y = 30/0,408 ≈ **73,5 MPa** gerekir. {{neden:  ¦ İki vektörün skaler çarpımından açı kosinüslerini yaz ¦ cos φ ile cos λ değerlerini çarp ¦ Uygulanan gerilmeyi Schmid çarpanıyla çarp ¦ Kritik kayma gerilmesini Schmid çarpanına böl}}
 
 Çok kristalli metalde taneler farklı yönelimlidir; en uygun yönelimli taneler önce kayar, komşu tanelerle uyum gerektiği için
 akma dayanımı tek kristale göre daha yüksektir.
@@ -58,7 +58,7 @@ Tane sınırında kayma düzlemi doğrultu değiştirir ve sınır düzensizdir;
 **Hall–Petch bağıntısı: σ_y = σ₀ + k_y · d^(−1/2)** (d: ortalama tane çapı).
 İnce tane hem **mukavemeti hem tokluğu** artırır (nadir bir avantaj).
 Örnek: d = 0,04 mm'de 150 MPa, d = 0,01 mm'de 230 MPa ⇒ k_y = 80/(10 − 5) = 16 MPa·mm^½, σ₀ = 70 MPa;
-d = 0,0025 mm'de σ_y = 70 + 16·20 = **390 MPa**.
+d = 0,0025 mm'de σ_y = 70 + 16·20 = **390 MPa**. {{neden:  ¦ İki veri noktasını Hall–Petch denklemine yazıp k_y ve σ₀ sabitlerini çöz ¦ Bulunan sabitleri ve yeni tane çapını Hall–Petch bağıntısında yerine koy}}
 
 **b) Katı çözelti mukavemetlenmesi**
 Yabancı atomlar kafeste çarpılma (gerilme alanı) yaratır; dislokasyonlarla etkileşerek onları kilitler. Alaşım elementi
@@ -69,7 +69,7 @@ Oda sıcaklığında (yeniden kristalleşme sıcaklığının altında) plastik 
 dislokasyonlar birbirinin hareketini engeller.
 **Soğuk işlem oranı: %CW = (A₀ − A_d)/A₀ · 100.**
 %CW arttıkça σ_y ve TS artar, süneklik (%EL) azalır.
-Örnek: 15,2 mm çaplı çubuk 12,2 mm'ye çekilirse %CW = (15,2² − 12,2²)/15,2²·100 ≈ **%35,6**.
+Örnek: 15,2 mm çaplı çubuk 12,2 mm'ye çekilirse %CW = (15,2² − 12,2²)/15,2²·100 ≈ **%35,6**. {{neden: Dairesel kesit alanları çapın karesiyle orantılı olduğundan çapları %CW formülünde kullan}}
 
 **d) Çökelme (yaşlanma) sertleşmesi** ileride ısıl işlemler konusunda işlenecektir; ince ikinci faz parçacıkları
 dislokasyonları engeller.
@@ -86,7 +86,7 @@ Soğuk işlenmiş metal yüksek iç enerjili, sert ve az sünektir. Tavlama ile 
    (T_m = 1358 K) için 0,4·T_m ≈ 543 K ≈ 270 °C.
 3. **Tane büyümesi**: daha yüksek sıcaklık ya da uzun sürede büyük taneler küçükleri yutar (tane sınırı enerjisi azalır):
    **dⁿ − d₀ⁿ = K·t** (n çoğu zaman ≈ 2). Örnek: d₀ = 10 µm, 1 saatte d = 30 µm ⇒ K = 800 µm²/h; 3 saatte
-   d = √(100 + 2400) = **50 µm**.
+   d = √(100 + 2400) = **50 µm**. {{neden:  ¦  ¦ Tane büyümesi bağıntısında verilenleri yazıp K sabitini çek ¦ K sabitini ve yeni süreyi aynı bağıntıda yerine koyup karekök al}}
 
 **Sıcak işlem**: yeniden kristalleşme sıcaklığının üstünde yapılan şekillendirme; pekleşme oluşmaz, büyük şekil
 değişimleri mümkündür. **Soğuk işlem**: altında yapılır; mukavemet artar, yüzey ve boyut hassasiyeti iyidir.
@@ -94,6 +94,6 @@ değişimleri mümkündür. **Soğuk işlem**: altında yapılır; mukavemet art
 ## Özet
 
 - Kayma, dislokasyon hareketiyle en sık paketli düzlem/doğrultuda olur; FCC 12, BCC 12+, HSP 3 kayma sistemi.
-- Schmid: τ_R = σ cos φ cos λ; akma τ_R = τ_crss olunca başlar (Schmid çarpanı ≤ 0,5).
+- Schmid: τ_R = σ cos φ cos λ; akma τ_R = τ_crss olunca başlar (Schmid çarpanı ≤ 0,5). {{neden: -}}
 - Mukavemet artırma: tane küçültme (Hall–Petch), katı çözelti, pekleşme (%CW), çökelme.
 - Tavlama: toparlanma → yeniden kristalleşme (~0,3–0,5 T_m) → tane büyümesi (d² − d₀² = Kt).

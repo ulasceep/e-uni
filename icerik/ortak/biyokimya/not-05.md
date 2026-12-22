@@ -130,7 +130,7 @@ Michaelis-Menten eğrisi hiperbolik olduğu için grafikten Vmax'ı doğru okuma
 | x eksenini kestiği nokta | **−1/Km** |
 | Eğim | **Km / Vmax** |
 
-**Çözümlü örnek**: Bir enzim için çift ters grafiğinde doğru y eksenini 0,02 dk/µmol'de, x eksenini −0,25 mM⁻¹'de kesiyor. Vmax = 1/0,02 = **50 µmol/dk**; Km = 1/0,25 = **4 mM**.
+**Çözümlü örnek**: Bir enzim için çift ters grafiğinde doğru y eksenini 0,02 dk/µmol'de, x eksenini −0,25 mM⁻¹'de kesiyor. Vmax = 1/0,02 = **50 µmol/dk**; Km = 1/0,25 = **4 mM**. {{neden: y ekseni kesişiminin çarpmaya göre tersini alarak Vmax değerini bul ¦ x ekseni kesişiminin eksi tersini alarak Km değerini bul}}
 
 > ⚠️ x ekseninin kesildiği nokta **negatiftir** (−1/Km). Km'yi bulurken işaret dikkate alınmaz: Km = 1/|kesişim|.
 

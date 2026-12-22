@@ -34,7 +34,7 @@ n bit 2'ye tümleyen aralığı: **−2ⁿ⁻¹ … 2ⁿ⁻¹ − 1** (16 bit: �
 Değer = (−1)ˢ × 1,kesir × 2^(üs − 127)
 
 **Örnek**: −5,75 = −101,11₂ = −1,0111 × 2² ⇒ s = 1, üs = 2 + 127 = 129 = 10000001, kesir = 0111000…
-⇒ 1 10000001 01110000000000000000000 = **0xC0B80000**.
+⇒ 1 10000001 01110000000000000000000 = **0xC0B80000**. {{neden: Sayıyı ikili tabana çevirip tek basamaklı tam kısımla normalize et ¦ Negatif işaret bitini, yanlı üssü ve örtük bir dışındaki kesir bitlerini belirle ¦ İşaret, üs ve kesir bitlerini birleştirip onaltılı tabanda yaz}}
 
 **Ters yönde**: 0x41200000 = 0 10000010 0100… ⇒ 1,01₂ × 2³ = 1010₂ = **10,0**. {{neden: Onaltılı kodu ikiliye açıp işaret, üs ve kesir alanlarına ayır ¦ Üsten yanlılık değerini çıkar, örtük biri ekleyip onlu değere çevir}}
 

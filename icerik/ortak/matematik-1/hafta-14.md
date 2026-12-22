@@ -327,10 +327,10 @@ y = x² ve y = 4 arasındaki bölge y = 4 doğrusu etrafında döndürülüyor. 
 
 ? klasik
 y = cosh x = (eˣ + e^(−x))/2 eğrisinin [0, ln 2] aralığındaki yay uzunluğunu bulunuz.
-= f′ = sinh x ⇒ √(1 + sinh²x) = cosh x. L = ∫₀^(ln 2) cosh x dx = sinh(ln 2) = (2 − 1/2)/2 = 3/4. Puanlama: türev 3, özdeşlik 3, integral 4.
+= f′ = sinh x ⇒ √(1 + sinh²x) = cosh x. L = ∫₀^(ln 2) cosh x dx = sinh(ln 2) = (2 − 1/2)/2 = 3/4. Puanlama: türev 3, özdeşlik 3, integral 4. {{neden: Yay uzunluğu formülü için f fonksiyonunun türevini al ¦ Hiperbolik özdeşlikle kökü sadeleştir, yay uzunluğu integralini alıp sınırları yerleştir}}
 > cosh²x − sinh²x = 1 özdeşliği kökü yok eder.
 
 ? klasik
 y = x³ − 4x eğrisi ile x ekseni arasında [−2, 2] aralığındaki toplam alanı bulunuz; ∫₋₂² (x³ − 4x) dx değeriyle karşılaştırınız.
-= Kökler −2, 0, 2. [−2, 0]'da f ≥ 0, [0, 2]'de f ≤ 0. Her parça ∫₀² (4x − x³) dx = 8 − 4 = 4 ⇒ toplam alan 8. Net integral 0 (tek fonksiyon). Puanlama: işaret analizi 3, parçalar 4, karşılaştırma 3.
+= Kökler −2, 0, 2. [−2, 0]'da f ≥ 0, [0, 2]'de f ≤ 0. Her parça ∫₀² (4x − x³) dx = 8 − 4 = 4 ⇒ toplam alan 8. Net integral 0 (tek fonksiyon). Puanlama: işaret analizi 3, parçalar 4, karşılaştırma 3. {{neden: İşaret değişim köklerini belirle, simetriden yararlanıp bir parçanın alan integralini al ¦ Parçaların alanlarını topla; simetrik aralıkta tek fonksiyonun net integrali sıfırlanır}}
 > Alan her zaman pozitiftir; net integral ise işaretli alanların toplamıdır.

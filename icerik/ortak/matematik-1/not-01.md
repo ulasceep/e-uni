@@ -121,7 +121,7 @@ f fonksiyonu **birebir** ise (farklı x'ler farklı y'lere gider), tersi f⁻¹ 
 3. x ile y'nin yerini değiştirin.
 4. Kontrol: f(f⁻¹(x)) = x olmalı.
 
-**Örnek:** f(x) = (2x + 3)/(x − 1)
+**Örnek:** f(x) = (2x + 3)/(x − 1) {{neden: -}}
 
 y(x − 1) = 2x + 3 ⇒ yx − y = 2x + 3 ⇒ x(y − 2) = y + 3 ⇒ x = (y + 3)/(y − 2) {{neden: f(x) yerine y yazıp iki tarafı payda ile çarp ¦ Sol tarafta y'yi parantez içine dağıt ¦ x'li terimleri solda toplayıp ortak x parantezine al ¦ İki tarafı x'in katsayısına bölerek x'i yalnız bırak}}
 

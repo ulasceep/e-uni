@@ -36,14 +36,14 @@ Standart sonuçlar:
 | Konsol, düzgün w | wL, M = wL²/2 | **wL²/2** (ankastrede) |
 | Basit mesnetli, üçgen (0 → w₀) | w₀L/6, w₀L/3 | **w₀L²/(9√3)** (x = L/√3) |
 
-Örnek: P = 30 kN, a = 2 m, b = 4 m, L = 6 m ⇒ R_A = 20 kN, R_B = 10 kN, M_max = 30·2·4/6 = **40 kN·m**.
+Örnek: P = 30 kN, a = 2 m, b = 4 m, L = 6 m ⇒ R_A = 20 kN, R_B = 10 kN, M_max = 30·2·4/6 = **40 kN·m**. {{neden:  ¦ Statik dengeden mesnet tepkilerini ve yük altındaki en büyük momenti bul}}
 
 ## 4. Yük, kesme ve moment arasındaki ilişkiler
 
 Kirişten alınan dx elemanının dengesinden (w aşağı pozitif):
 
-- **dV/dx = −w**   ⇒   V₂ − V₁ = −(iki nokta arasındaki yük diyagramının alanı)
-- **dM/dx = V**   ⇒   M₂ − M₁ = (iki nokta arasındaki kesme diyagramının alanı)
+- **dV/dx = −w**   ⇒   V₂ − V₁ = −(iki nokta arasındaki yük diyagramının alanı) {{neden: Kesme kuvvetinin türevi yayılı yükün eksilisine eşittir ¦ Diferansiyel bağıntının iki nokta arasında integralini al}}
+- **dM/dx = V**   ⇒   M₂ − M₁ = (iki nokta arasındaki kesme diyagramının alanı) {{neden: Eğilme momentinin türevi kesme kuvvetine eşittir ¦ Diferansiyel bağıntının iki nokta arasında integralini al}}
 
 Sonuçlar:
 - Yük yoksa V sabit, M doğrusal; düzgün yükte V doğrusal, M **parabol**; üçgen yükte V parabol, M kübik.
@@ -61,17 +61,17 @@ Sonuçlar:
 4. Kontrol: sağ uçta V ve M sınır koşullarını sağlamalı (genellikle sıfır).
 
 Örnek (çıkmalı kiriş): A (x = 0) ve B (x = 6 m) mesnetleri, kiriş C'ye (x = 8 m) uzanıyor, tüm boyda w = 10 kN/m.
-- ΣM_A: R_B·6 = 10·8·4 ⇒ R_B ≈ 53,3 kN, R_A ≈ 26,7 kN.
-- V = 0 ⇒ x = 26,7/10 = 2,67 m ⇒ M⁺_max = 26,7·2,67 − 10·2,67²/2 ≈ **35,6 kN·m**.
+- ΣM_A: R_B·6 = 10·8·4 ⇒ R_B ≈ 53,3 kN, R_A ≈ 26,7 kN. {{neden: A mesnedine göre statik moment dengesini yaz ¦ Moment denkleminden R_B değerini, düşey dengeden R_A değerini çek}}
+- V = 0 ⇒ x = 26,7/10 = 2,67 m ⇒ M⁺_max = 26,7·2,67 − 10·2,67²/2 ≈ **35,6 kN·m**. {{neden: En büyük pozitif momentin yerini bulmak için kesmeyi sıfırla ¦ Kesme kuvveti denkleminden sıfır geçiş konumunu çöz ¦ Bulunan konumu eğilme momenti ifadesine yerleştir}}
 - B mesnedinde M = −10·2²/2 = **−20 kN·m** (negatif moment, üst lifler çekmede).
 
 Örnek (birleşik): basit mesnetli L = 10 m, w = 5 kN/m + x = 3 m'de P = 40 kN ⇒ R_A = 53, R_B = 37 kN; V, x = 3 m'de
-+38'den −2'ye geçer ⇒ M_max = 53·3 − 5·3²/2 = **136,5 kN·m** (tekil yükün altında).
++38'den −2'ye geçer ⇒ M_max = 53·3 − 5·3²/2 = **136,5 kN·m** (tekil yükün altında). {{neden:  ¦ Denge denklemleriyle iki mesnet tepkisini bul ¦ Yayılı yük ve tekil yükü R_A tepkisinden çıkararak kesme sıçramasını bul ¦ Kesmenin işaret değiştirdiği noktada eğilme momentini al}}
 
 ## Özet
 
 - İşaret: pozitif M kirişi "gülen yüz" yapar.
-- dV/dx = −w, dM/dx = V; ΔV = −yük alanı, ΔM = V alanı.
+- dV/dx = −w, dM/dx = V; ΔV = −yük alanı, ΔM = V alanı. {{neden: -}}
 - Tekil kuvvet V'de, tekil moment M'de sıçrama yapar.
 - M_max, V = 0 (ya da işaret değiştiren) noktalarda.
 - Standart: PL/4, Pab/L, wL²/8, PL, wL²/2.

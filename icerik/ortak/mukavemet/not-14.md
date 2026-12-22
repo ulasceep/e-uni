@@ -15,14 +15,14 @@ narinliği ve dönemin genel tekrarını işliyoruz.
 ## 2. Euler kritik yükü (iki ucu mafsallı)
 
 Hafifçe eğilmiş kolonda M = −Pv ⇒ **EIv″ + Pv = 0**. Çözüm v = A sin(kx) + B cos(kx), k² = P/(EI). Sınır koşulları
-v(0) = v(L) = 0 ⇒ B = 0 ve sin(kL) = 0 ⇒ kL = nπ. En küçük (n = 1):
+v(0) = v(L) = 0 ⇒ B = 0 ve sin(kL) = 0 ⇒ kL = nπ. En küçük (n = 1): {{neden: Eğilmiş kesitte eksenel yükün oluşturduğu momenti yaz ¦ M ifadesini elastik eğri denklemine koyup aynı tarafa topla ¦ İkinci mertebe sabit katsayılı diferansiyel denklemin genel çözümünü yaz ¦ İki mafsallı uçta sehimin sıfır olduğunu yaz ¦ Sınır koşullarını genel çözüme koyarak katsayı koşulunu çıkar ¦ Sinüsün sıfır olduğu açı değerlerini yaz ¦ }}
 
-**P_cr = π²EI/L²**
+**P_cr = π²EI/L²** {{neden: k yerine tanımını koyup P için çöz}}
 
 - I: **en küçük** atalet momenti (kolon zayıf ekseni etrafında burkulur).
 - Kritik yük **malzemenin dayanımına değil, E'ye** bağlıdır: yüksek dayanımlı çelik burkulmada sıradan çelikten
   üstün değildir.
-- Örnek: d = 50 mm dolu çelik çubuk, L = 2 m, E = 200 GPa ⇒ I ≈ 306 800 mm⁴ ⇒ **P_cr ≈ 151,4 kN**.
+- Örnek: d = 50 mm dolu çelik çubuk, L = 2 m, E = 200 GPa ⇒ I ≈ 306 800 mm⁴ ⇒ **P_cr ≈ 151,4 kN**. {{neden:  ¦ Dolu dairesel kesitin atalet momentini d'den bul ¦ E, I ve L değerlerini Euler kritik yük formülüne koy}}
 
 ## 3. Mesnet koşulları ve etkin boy
 
@@ -36,28 +36,28 @@ v(0) = v(L) = 0 ⇒ B = 0 ve sin(kL) = 0 ⇒ kL = nπ. En küçük (n = 1):
 | Ankastre–ankastre | 0,5 |
 
 Etkin boy, burkulma biçiminde iki büküm noktası (moment sıfır) arasındaki uzaklıktır. Aynı çubuk (d = 50, L = 2 m)
-için: K = 2 ⇒ 37,8 kN; K = 1 ⇒ 151,4 kN; K = 0,7 ⇒ 309 kN; K = 0,5 ⇒ 606 kN.
+için: K = 2 ⇒ 37,8 kN; K = 1 ⇒ 151,4 kN; K = 0,7 ⇒ 309 kN; K = 0,5 ⇒ 606 kN. {{neden:  ¦ Etkin boy katsayısı K değerini Euler formülüne yerleştir ¦ Yeni K değeriyle Euler kritik yükünü güncelle ¦ Yeni K değeriyle Euler kritik yükünü güncelle ¦ Son K değeriyle Euler kritik yükünü bul}}
 
 **Ara destek (tutma)**: kolon zayıf ekseninde ortadan tutulursa o eksendeki etkin boy yarıya iner, kritik yük 4 katına
-çıkar. Her eksen ayrı kontrol edilir: P_cr = min(π²EI_güçlü/(K L_güçlü)², π²EI_zayıf/(K L_zayıf)²).
+çıkar. Her eksen ayrı kontrol edilir: P_cr = min(π²EI_güçlü/(K L_güçlü)², π²EI_zayıf/(K L_zayıf)²). {{neden: -}}
 
 ## 4. Kritik gerilme ve narinlik
 
 **σ_cr = P_cr/A = π²E/λ²**,   **λ = KL/r** (narinlik oranı), **r = √(I/A)** (atalet yarıçapı).
 
-- Örnek: d = 50 mm ⇒ r = d/4 = 12,5 mm; L = 2 m mafsallı ⇒ λ = 160 ⇒ σ_cr ≈ 77,1 MPa (akma 250 MPa'nın çok altında).
-- Euler formülü yalnız **σ_cr ≤ σ_orantı** iken geçerlidir. Sınır narinlik: **λ_c = π√(E/σ_y)**; çelik
+- Örnek: d = 50 mm ⇒ r = d/4 = 12,5 mm; L = 2 m mafsallı ⇒ λ = 160 ⇒ σ_cr ≈ 77,1 MPa (akma 250 MPa'nın çok altında). {{neden:  ¦ Dolu dairenin jirasyon yarıçapı bağıntısını uygula ¦  ¦ Etkin boyu jirasyon yarıçapı r'ye bölerek narinliği bul ¦ Narinlik λ ve E ile Euler kritik gerilmesini bul}}
+- Euler formülü yalnız **σ_cr ≤ σ_orantı** iken geçerlidir. Sınır narinlik: **λ_c = π√(E/σ_y)**; çelik {{neden:  ¦ Euler kritik gerilmesini akma gerilmesine eşitleyip λ_c değerini çek}}
   (E = 200 GPa, σ_y = 250 MPa) için ≈ **89**.
 - λ > λ_c: **uzun (narin) kolon**, Euler burkulması.
-- λ küçükse: **kısa kolon**, ezilme (σ = P/A ≤ σ_y). Örnek λ = 40 için Euler σ_cr ≈ 1234 MPa çıkar; bu anlamsızdır,
+- λ küçükse: **kısa kolon**, ezilme (σ = P/A ≤ σ_y). Örnek λ = 40 için Euler σ_cr ≈ 1234 MPa çıkar; bu anlamsızdır, {{neden: -}}
   akma belirleyicidir.
 - Arada **orta boy kolonlar**: elastik olmayan burkulma; Johnson parabolü veya yönetmelik eğrileri (ör. Eurocode 3
   burkulma eğrileri) kullanılır.
 
 ## 5. Kolon tasarımı
 
-- Güvenlik katsayısıyla: **P_em = P_cr/n**. Çelikte burkulma için n ≈ 2–3 alınır.
-- Gerekli I: I ≥ nP(KL)²/(π²E). Örnek: P = 50 kN, n = 3, ankastre–serbest L = 2,5 m ⇒ I ≥ 1,90×10⁶ mm⁴ ⇒ dolu
+- Güvenlik katsayısıyla: **P_em = P_cr/n**. Çelikte burkulma için n ≈ 2–3 alınır. {{neden: -}}
+- Gerekli I: I ≥ nP(KL)²/(π²E). Örnek: P = 50 kN, n = 3, ankastre–serbest L = 2,5 m ⇒ I ≥ 1,90×10⁶ mm⁴ ⇒ dolu {{neden: Güvenlikli Euler denkleminden atalet momenti I'yı çek ¦  ¦ Verilen değerleri ve ankastre–serbest K katsayısını formüle koy ¦ }}
   çubuk **d ≈ 79 mm**.
 - Verimli kesitler: **boru ve kutu** kesitler (her yönde büyük r, aynı alanla); I profillerde zayıf eksen
   belirleyicidir.
@@ -88,6 +88,6 @@ ve mertebe kontrolü (N, mm, MPa uyumu).
 ## Özet
 
 - P_cr = π²EI/(KL)², en küçük I ile; K: 2, 1, 0,7, 0,5.
-- σ_cr = π²E/λ²; Euler yalnız λ > λ_c = π√(E/σ_y) için.
+- σ_cr = π²E/λ²; Euler yalnız λ > λ_c = π√(E/σ_y) için. {{neden: -}}
 - Tasarım: P ≤ P_cr/n; boru ve kutu kesitler verimlidir.
 - Dayanım, rijitlik, kararlılık: üç tasarım ölçütü.

@@ -37,12 +37,12 @@ kuvvetleri baskın olabilir.
 **Kaynama noktası**, buhar basıncının dış basınca eşit olduğu sıcaklıktır. **Normal kaynama noktası** 1 atm'deki değerdir.
 Yükseklerde basınç düşük olduğundan su daha düşük sıcaklıkta kaynar.
 
-**Clausius–Clapeyron:** **ln(P₂/P₁) = −(ΔH_buh/R)(1/T₂ − 1/T₁)**
+**Clausius–Clapeyron:** **ln(P₂/P₁) = −(ΔH_buh/R)(1/T₂ − 1/T₁)** {{neden: -}}
 
 **Örnekler:**
 - Su 25 °C'de 23,8 mmHg buhar basıncına sahiptir (ΔH_buh = 43,9 kJ/mol). 50 °C'de buhar basıncı ≈ **93,7 mmHg** olur.
 - Etanolün buhar basıncı 34,9 °C'de 100 mmHg, 63,5 °C'de 400 mmHg ise ΔH_buh = R·ln 4/(1/308,05 − 1/336,65) ≈ **41,8 kJ/mol**.
-- 0,70 atm basınçta (yaklaşık 3000 m) su 1/T = 1/373,15 − R·ln(0,70)/40 700 ⇒ T ≈ **363 K (90 °C)** sıcaklıkta kaynar.
+- 0,70 atm basınçta (yaklaşık 3000 m) su 1/T = 1/373,15 − R·ln(0,70)/40 700 ⇒ T ≈ **363 K (90 °C)** sıcaklıkta kaynar. {{neden: Clausius-Clapeyron denkleminde bilinenleri yazıp ters sıcaklığı yalnız bırak ¦ Çarpmaya göre tersini alıp kelvinden santigrata çevir}}
 
 ## 4. Faz değişimleri ve ısıtma eğrisi
 
@@ -97,15 +97,15 @@ Bir faz diyagramı, P–T düzleminde katı, sıvı ve gaz bölgelerini gösteri
 
 Hücredeki atom sayısı şöyle bulunur: köşedeki atomun 1/8'i, yüzeydekinin 1/2'si, merkezdekinin tamamı hücreye aittir.
 
-**Yoğunluk: d = (Z·M)/(N_A·a³).** Burada Z hücredeki atom (veya formül birimi) sayısıdır.
+**Yoğunluk: d = (Z·M)/(N_A·a³).** Burada Z hücredeki atom (veya formül birimi) sayısıdır. {{neden: -}}
 
 **Örnekler:**
-- Cu (fcc, a = 361,5 pm): d = 4 × 63,55/(6,022 × 10²³ × (3,615 × 10⁻⁸ cm)³) = **8,93 g/cm³**. Yarıçap r = a√2/4 = **127,8 pm**.
+- Cu (fcc, a = 361,5 pm): d = 4 × 63,55/(6,022 × 10²³ × (3,615 × 10⁻⁸ cm)³) = **8,93 g/cm³**. Yarıçap r = a√2/4 = **127,8 pm**. {{neden: Kenar uzunluğunu santimetreye çevirip fcc için yoğunluk formülünde yaz ¦ Yüzey merkezli kübik hücrede yüzey köşegeni bağıntısından yarıçapı bul}}
 - Fe (bcc, a = 286,6 pm): d = **7,88 g/cm³**.
 - NaCl (fcc düzende, hücrede 4 formül birimi, a = 564 pm): d = **2,16 g/cm³**.
 
 **X-ışını kırınımı (Bragg yasası):** **nλ = 2d·sin θ**.
-Örnek: λ = 154 pm ve θ = 22,0° (n = 1) için düzlemler arası uzaklık d = **206 pm**.
+Örnek: λ = 154 pm ve θ = 22,0° (n = 1) için düzlemler arası uzaklık d = **206 pm**. {{neden:  ¦ Bragg yasasında verilenleri yerine koyup d uzaklığını çek}}
 
 ## Sınavda nasıl çıkar?
 

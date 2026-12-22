@@ -11,7 +11,7 @@ Bir iş art arda iki aşamada yapılıyorsa ve birinci aşama n₁, (her durumda
 - 3 gömlek, 4 pantolon ⇒ 12 kombin.
 - Plaka biçimi "3 harf + 3 rakam" (26 harf): 26³ · 10³ = 17.576.000.
 - n bitlik ikili diziler: 2ⁿ. 8 bit ⇒ 256.
-- |A| = m, |B| = n ⇒ A'dan B'ye fonksiyon sayısı nᵐ; birebir fonksiyon n(n − 1)…(n − m + 1).
+- |A| = m, |B| = n ⇒ A'dan B'ye fonksiyon sayısı nᵐ; birebir fonksiyon n(n − 1)…(n − m + 1). {{neden:  ¦ Her eleman için seçenek sayılarını çarpma kuralıyla çarp}}
 - n elemanlı kümenin alt küme sayısı 2ⁿ (her eleman var/yok).
 
 Kod karşılığı — iç içe döngüler:
@@ -45,8 +45,8 @@ Yollar ayrık değilse: |A ∪ B| = |A| + |B| − |A ∩ B|.
 
 > 💡 Kısıtlı basamaktan başla.
 
-- Rakamları farklı 4 basamaklı sayı: ilk basamak 9 (0 olamaz), sonra 9, 8, 7 ⇒ 9 · 9 · 8 · 7 = **4536**.
-- Rakamları farklı 3 basamaklı **çift** sayı: son basamak 0 ise 9 · 8 = 72; son basamak 2, 4, 6, 8 ise 4 · 8 · 8 = 256 ⇒ **328**.
+- Rakamları farklı 4 basamaklı sayı: ilk basamak 9 (0 olamaz), sonra 9, 8, 7 ⇒ 9 · 9 · 8 · 7 = **4536**. {{neden:  ¦ Basamak seçeneklerini çarpma kuralıyla çarp}}
+- Rakamları farklı 3 basamaklı **çift** sayı: son basamak 0 ise 9 · 8 = 72; son basamak 2, 4, 6, 8 ise 4 · 8 · 8 = 256 ⇒ **328**. {{neden: Son, ilk ve orta basamak seçeneklerini çarp ¦ Ayrık iki durumun sonuçlarını toplama kuralıyla topla}}
   (Durumlara ayırmak gerekir, çünkü 0'ın son basamakta olması ilk basamağın seçeneğini etkiler.)
 
 ## 5. Ağaç diyagramları

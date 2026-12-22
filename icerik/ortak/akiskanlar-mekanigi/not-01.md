@@ -163,10 +163,10 @@ Eski kaynaklarda görülen **kilogram-kuvvet** (kgf), 1 kg kütlenin standart ye
 ### 6.3 Sık kullanılan dönüşümler
 
 - 1 km/h = 1/3,6 m/s ⇒ 72 km/h = **20 m/s**. {{neden:  ¦ Hızı dönüşüm katsayısına bölerek metre bölü saniyeye çevir}}
-- 1 bar = 10⁵ Pa = 100 kPa; 1 atm = 101,325 kPa.
-- 1 L = 10⁻³ m³; 1 L/s = 3,6 m³/h.
+- 1 bar = 10⁵ Pa = 100 kPa; 1 atm = 101,325 kPa. {{neden: -}}
+- 1 L = 10⁻³ m³; 1 L/s = 3,6 m³/h. {{neden: -}}
 - 1 kWh = 3,6 MJ.
-- 1 psi ≈ 6,895 kPa; 1 ft = 0,3048 m; 1 lbm ≈ 0,4536 kg; 1 hp ≈ 0,7457 kW.
+- 1 psi ≈ 6,895 kPa; 1 ft = 0,3048 m; 1 lbm ≈ 0,4536 kg; 1 hp ≈ 0,7457 kW. {{neden: -}}
 
 SI önekleri: k (10³), M (10⁶), G (10⁹), m (10⁻³), μ (10⁻⁶), n (10⁻⁹).
 
@@ -216,7 +216,7 @@ Alanı 0,5 m² olan ince bir levha, yağ tabakası üzerinde 20 N'luk teğetsel 
 ### Örnek 2: Birim dönüşümü ve debi
 
 Kesit alanı 0,2 m² olan bir havalandırma kanalında hava (ρ = 1,2 kg/m³) 15 m/s ortalama hızla akıyor.
-Hacimsel debi V̇ = VA = 15·0,2 = 3 m³/s; kütlesel debi ṁ = ρVA = 1,2·15·0,2 = **3,6 kg/s**. Saatlik hacimsel debi 3·3600 = 10 800 m³/h olur.
+Hacimsel debi V̇ = VA = 15·0,2 = 3 m³/s; kütlesel debi ṁ = ρVA = 1,2·15·0,2 = **3,6 kg/s**. Saatlik hacimsel debi 3·3600 = 10 800 m³/h olur. {{neden:  ¦ Hacimsel debiyi hava yoğunluğuyla çarp ¦ Saniyelik debiyi bir saatteki saniye sayısıyla çarp}}
 
 ### Örnek 3: Sıkıştırılabilirlik kararı
 
@@ -227,12 +227,12 @@ uçak etrafındaki hava akışı **sıkıştırılabilir** olarak incelenmelidir
 
 Bir öğrenci boru akışında basınç düşüşü için ΔP = f·(L/D)·ρV bağıntısını yazmış olsun (f boyutsuz). Sağ taraf:
 (m/m)·(kg/m³)·(m/s) = kg/(m²·s). Sol taraf Pa = kg/(m·s²). Boyutlar uyuşmuyor; doğru bağıntı **ΔP = f·(L/D)·ρV²/2** olmalıdır
-(sağ taraf: (kg/m³)·(m²/s²) = kg/(m·s²) ✓). Bu bağıntı 13. haftada Darcy–Weisbach denklemi olarak karşımıza çıkacak.
+(sağ taraf: (kg/m³)·(m²/s²) = kg/(m·s²) ✓). Bu bağıntı 13. haftada Darcy–Weisbach denklemi olarak karşımıza çıkacak. {{neden: Büyüklüklerin SI birimlerini yerine yazıp sadeleştir ¦ Paskalı temel SI birimleri cinsinden yaz}}
 
 ### Örnek 5: Kuvvet ve ivme
 
 1200 kg kütleli bir otomobil 0'dan 100 km/h'e 8 s'de düzgün ivmeyle çıkıyor. V = 100/3,6 ≈ 27,8 m/s; a = 27,8/8 ≈ 3,47 m/s²;
-gerekli net kuvvet F = ma ≈ 1200·3,47 ≈ **4167 N**.
+gerekli net kuvvet F = ma ≈ 1200·3,47 ≈ **4167 N**. {{neden: Hızı dönüşüm katsayısına bölerek metre bölü saniyeye çevir ¦ Hız değişimini süreye bölerek sabit ivmeyi bul ¦ Newton'un ikinci yasasıyla kütle ve ivmeyi çarp}}
 
 ## Özet
 

@@ -78,8 +78,8 @@ divmod(17, 5)   # (3, 2) — bölüm ve kalan birlikte
 
 - `2 + 3 * 4 - 6 / 2` = 2 + 12 − 3.0 = **11.0** (bir `/` varsa sonuç float)
 - `2 ** 3 ** 2` = 2 ** 9 = **512** (sağdan sola)
-- `-2 ** 2` = −(2²) = **−4**; `(-2) ** 2` = 4
-- `17 % 5 * 2` = 2 · 2 = **4**
+- `-2 ** 2` = −(2²) = **−4**; `(-2) ** 2` = 4 {{neden: Üs alma tekli eksiden önceliklidir; parantez tabanı birlikte gruplar}}
+- `17 % 5 * 2` = 2 · 2 = **4** {{neden: Mod ve çarpma eş öncelikli olduğundan soldan sağa uygulanır}}
 
 ## 5. Bileşik atama
 

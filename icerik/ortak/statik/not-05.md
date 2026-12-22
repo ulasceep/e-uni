@@ -88,7 +88,7 @@ x ekseni boyunca uzanan bir kirişe şu yükler etkiyor: x = 1 m'de 200 N aşağ
 Bir levhaya şu kuvvetler etkiyor: (2, 0) m'de F₁ = (−600 j) N, (0, 3) m'de F₂ = (400 i) N, (4, 2) m'de F₃ = (−200 i − 300 j) N. Bileşkeyi ve bileşkenin x eksenini kestiği noktayı bulunuz.
 
 **Çözüm**: F_R = (400 − 200) i + (−600 − 300) j = (200 i − 900 j) N; F_R = **922,0 N**, +x ekseninden 282,5° (dördüncü çeyrek).
-(M_R)_O = Σ(xF_y − yF_x):
+(M_R)_O = Σ(xF_y − yF_x): {{neden: Kuvvetlerin x ve y bileşenlerini ayrı ayrı topla ¦ Pisagor ile büyüklüğü, ters tanjant ile açıyı bul ¦ O noktasına göre toplam moment formülünü yaz}}
 - F₁: 2·(−600) − 0 = −1200 {{neden: F₁ kuvvetinin koordinat ve bileşenlerini moment formülünde yerine koy}}
 - F₂: 0 − 3·400 = −1200 {{neden: F₂ kuvvetinin koordinat ve bileşenlerini moment formülünde yerine koy}}
 - F₃: 4·(−300) − 2·(−200) = −1200 + 400 = −800 {{neden: F₃ kuvvetinin koordinat ve bileşenlerini moment formülünde yerine koyup işaretleri düzenle}}
@@ -111,7 +111,7 @@ Bir döşemeye düşey aşağı üç kuvvet etkiyor: (2, 1) m'de 500 N, (−1, 3
 **Çözüm**: F_R = 1000 N (aşağı).
 (M_R)_O = Σ r × F = (−1000 i + 900 j) N·m.
 Bileşke (x̄, ȳ) noktasından geçiyorsa (x̄, ȳ, 0) × (0, 0, −1000) = (−1000ȳ, 1000x̄, 0). Eşitlersek: −1000ȳ = −1000 ⇒ **ȳ = 1,0 m**; 1000x̄ = 900 ⇒ **x̄ = 0,9 m**.
-Pratik sağlama: x̄ = (500·2 + 300·(−1) + 200·1)/1000 = 900/1000 = 0,9 m. ✓
+Pratik sağlama: x̄ = (500·2 + 300·(−1) + 200·1)/1000 = 900/1000 = 0,9 m. ✓ {{neden: Tüm düşey kolon yüklerini toplayarak bileşkeyi bul ¦ Her kuvvetin O noktasına göre vektörel momentini topla ¦ Bileşkenin O noktasına göre momentini vektörel çarpımla yaz ¦ İki moment ifadesinin i bileşenlerini eşitle ¦ Her iki tarafı ȳ katsayısına böl ¦ İki moment ifadesinin j bileşenlerini eşitle ¦ Her iki tarafı x̄ katsayısına böl ¦ Ağırlıklı ortalama formülüyle x̄ değerini doğrula}}
 
 ## 6. Genel durum: burgu (wrench)
 
@@ -157,7 +157,7 @@ Bina cephesine etkiyen rüzgâr, baraj gövdesine etkiyen su basıncı ya da ist
 
 (a) 5 m uzunluğunda, 4 kN/m'lik düzgün yayılı yük: F = **20 kN**, ortada (2,5 m).
 (b) 3 m boyunca sıfırdan 6 kN/m'ye doğrusal artan yük: F = ½·6·3 = **9 kN**, sıfır ucundan 2 m (büyük uçtan 1 m) uzakta.
-(c) 3 m boyunca 2 kN/m'den 5 kN/m'ye artan yamuk yük: dikdörtgen 2·3 = 6 kN (1,5 m'de) + üçgen ½·3·3 = 4,5 kN (2 m'de). Toplam **10,5 kN**; konum x̄ = (6·1,5 + 4,5·2)/10,5 = **1,714 m** (2 kN/m ucundan).
+(c) 3 m boyunca 2 kN/m'den 5 kN/m'ye artan yamuk yük: dikdörtgen 2·3 = 6 kN (1,5 m'de) + üçgen ½·3·3 = 4,5 kN (2 m'de). Toplam **10,5 kN**; konum x̄ = (6·1,5 + 4,5·2)/10,5 = **1,714 m** (2 kN/m ucundan). {{neden: Dikdörtgen ve üçgen yükleri toplayıp ağırlıklı ortalamayla konumu bul}}
 
 > ⚠️ Yayılı yükü tek kuvvete indirgemek **yalnızca dış denge** (mesnet tepkileri) için geçerlidir. Kirişin iç kuvvetleri hesaplanırken kesitin her iki yanındaki yük ayrı ayrı indirgenmelidir.
 

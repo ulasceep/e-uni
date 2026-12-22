@@ -15,7 +15,7 @@ ATP; adenin bazı, riboz şekeri ve 5' karbonuna bağlı üç fosfattan (α, β,
 ATP hidrolizinin standart serbest enerji değişimi (**ΔG°'**) şöyledir:
 
 - `ATP + H₂O → ADP + Pᵢ` (inorganik fosfat): **ΔG°' ≈ −30,5 kJ/mol** (**−7,3 kcal/mol**).
-- `ATP + H₂O → AMP + PPᵢ` (inorganik pirofosfat): **ΔG°' ≈ −45,6 kJ/mol**. Ardından **inorganik pirofosfataz** `PPᵢ + H₂O → 2 Pᵢ` tepkimesini yürütür (**ΔG°' ≈ −19,2 kJ/mol**). Toplam **−64,8 kJ/mol** olur ve tepkime neredeyse geri dönüşümsüz ilerler.
+- `ATP + H₂O → AMP + PPᵢ` (inorganik pirofosfat): **ΔG°' ≈ −45,6 kJ/mol**. Ardından **inorganik pirofosfataz** `PPᵢ + H₂O → 2 Pᵢ` tepkimesini yürütür (**ΔG°' ≈ −19,2 kJ/mol**). Toplam **−64,8 kJ/mol** olur ve tepkime neredeyse geri dönüşümsüz ilerler. {{neden: -}}
 
 Hücrede ATP yüksek, ADP ve Pᵢ düşük tutulduğu için `ATP → ADP + Pᵢ` hidrolizinin fizyolojik **ΔG** değeri yaklaşık **−50 ila −55 kJ/mol**'dür.
 

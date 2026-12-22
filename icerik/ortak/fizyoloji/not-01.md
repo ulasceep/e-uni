@@ -173,7 +173,7 @@ Fizyoloji ve klinik laboratuvar sonuçlarını doğru yorumlamak için birimleri
 ### 6.1. Mol ve milimol
 
 - **1 mol**, bir maddenin gram cinsinden molekül ağırlığı kadar miktarıdır. Örneğin glukozun molekül ağırlığı yaklaşık 180'dir; 180 g glukoz 1 mol'dür.
-- **1 mmol = 1/1000 mol**. Kan glukozu 90 mg/dL ise: 90 mg/dL = 900 mg/L; 900/180 = **5 mmol/L**.
+- **1 mmol = 1/1000 mol**. Kan glukozu 90 mg/dL ise: 90 mg/dL = 900 mg/L; 900/180 = **5 mmol/L**. {{neden:  ¦ Birim uyumunu sağlamak için desilitreyi litreye çevir ¦ Glukozun mol kütlesine bölerek milimol derişimine geç}}
 - Genel dönüşüm: **mmol/L = (mg/dL × 10) / molekül ağırlığı**.
 
 ### 6.2. Eşdeğer (Eq) ve miliekivalan (mEq)

@@ -263,7 +263,7 @@ Bir cerrahi serviste 24 hasta yatmaktadır. Gündüz vardiyasında 4, gece vardi
 1. Gündüz hemşire başına düşen hasta: 24 / 4 = 6 hasta.
 2. Gece hemşire başına düşen hasta: 24 / 2 = 12 hasta.
 3. Gece yükü gündüzün 12 / 6 = 2 katıdır.
-4. Geceye bir hemşire eklenirse: 24 / 3 = 8 hasta. Azalma: (12 - 8) / 12 = 4 / 12, yani yaklaşık yüzde 33.
+4. Geceye bir hemşire eklenirse: 24 / 3 = 8 hasta. Azalma: (12 - 8) / 12 = 4 / 12, yani yaklaşık yüzde 33. {{neden: Toplam hasta sayısını yeni hemşire sayısına böl ¦ Farkı başlangıç değerine bölüp yüzde azalmaya çevir}}
 
 Bu örnek şunu gösterir: Geceye eklenen tek bir hemşire, gece vardiyasında hemşire başına düşen hasta sayısını yaklaşık üçte bir oranında azaltır.
 

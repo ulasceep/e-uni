@@ -6,8 +6,8 @@ hareketle birebir benzerliğini kullanacak ve dönmenin "kütlesi" olan **eylems
 
 ## 1. Açısal konum, hız ve ivme
 
-- **Açısal konum θ** (radyan): s = r θ (s: yay uzunluğu). 1 tur = 2π rad = 360°.
-- **Açısal hız ω = dθ/dt** (rad/s). Frekansla ilişkisi: **ω = 2πf = 2π/T**.
+- **Açısal konum θ** (radyan): s = r θ (s: yay uzunluğu). 1 tur = 2π rad = 360°. {{neden: -}}
+- **Açısal hız ω = dθ/dt** (rad/s). Frekansla ilişkisi: **ω = 2πf = 2π/T**. {{neden: -}}
 - **Açısal ivme α = dω/dt** (rad/s²).
 
 > 💡 Dakikadaki devir (rpm) → rad/s: **ω = rpm · 2π/60**. Örneğin 3000 rpm = 100π ≈ 314 rad/s.
@@ -40,9 +40,9 @@ Bir çark durgun hâlden 2 rad/s² ile 5 s hızlanıyor:
 
 Eksenden r uzaklıktaki bir nokta için:
 
-- **Yay uzunluğu:** s = rθ
-- **Teğetsel hız:** v = rω
-- **Teğetsel ivme:** aₜ = rα
+- **Yay uzunluğu:** s = rθ {{neden: -}}
+- **Teğetsel hız:** v = rω {{neden: -}}
+- **Teğetsel ivme:** aₜ = rα {{neden: -}}
 - **Merkezcil ivme:** a_r = v²/r = **ω²r** {{neden: Merkezcil ivme formülünde teğetsel hız yerine açısal hız ifadesini yaz}}
 - Toplam ivme: a = √(aₜ² + a_r²)
 
@@ -81,7 +81,7 @@ Dönmeye karşı direncin ölçüsüdür; doğrusal hareketteki kütlenin karş�
 
 Kütle merkezinden geçen eksene paralel, d uzaklıktaki eksene göre:
 
-**I = I_km + M d²**
+**I = I_km + M d²** {{neden: -}}
 
 Örnek: L uzunluklu çubuk, uç ekseni: I = (1/12)ML² + M(L/2)² = **(1/3)ML²** ✓ {{neden: Paralel eksen teoreminde kütle merkezi eylemsizlik momentini ve uç mesafesini yerine koy}}
 

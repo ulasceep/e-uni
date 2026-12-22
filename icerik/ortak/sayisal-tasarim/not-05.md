@@ -41,12 +41,12 @@ AB=10 |    8    9  11  10
 Bir grubun terimi: grupta değeri **değişmeyen** değişkenler (1 ise düz, 0 ise tümlenmiş).
 - n değişkende 2ᵏ hücreli grup **n − k** literal içerir. 4 değişkende 8'li grup → 1 literal, 4'lü → 2, 2'li → 3.
 
-**Örnek 1** (3 değişken): F = Σm(1, 3, 5, 6, 7).
+**Örnek 1** (3 değişken): F = Σm(1, 3, 5, 6, 7). {{neden: -}}
 - C = 1 sütunları (1, 3, 5, 7) → 4'lü grup: **C**.
 - 6 ve 7 → 2'li grup: **AB**.
-- **F = C + AB**.
+- **F = C + AB**. {{neden: Karnaugh haritasındaki en büyük gruplardan sade çarpım toplamını oku}}
 
-**Örnek 2**: F = Σm(0, 2, 4, 5, 6). C = 0 sütunları (0, 2, 4, 6) sarma ile 4'lü: **C'**; 4, 5: **AB'** ⇒ **F = C' + AB'**.
+**Örnek 2**: F = Σm(0, 2, 4, 5, 6). C = 0 sütunları (0, 2, 4, 6) sarma ile 4'lü: **C'**; 4, 5: **AB'** ⇒ **F = C' + AB'**. {{neden:  ¦ Haritada kenardan sarmayla dörtlü ve ikili grupların terimlerini çıkar ¦ Bulunan grup terimlerini toplayarak en sade SOP ifadesini yaz}}
 
 **Örnek 3** (dört köşe): F(A, B, C, D) = Σm(0, 2, 8, 10) — dört köşe sarma ile tek grup: **B'D'**.
 
@@ -62,11 +62,11 @@ Bir grubun terimi: grupta değeri **değişmeyen** değişkenler (1 ise düz, 0 
 2. Esas olanları seç.
 3. Kalan 1'leri en az sayıda (ve en büyük) asal implikantla kapsa.
 
-**Örnek 4**: F = Σm(0, 1, 2, 5, 6, 7, 8, 9, 10, 14).
+**Örnek 4**: F = Σm(0, 1, 2, 5, 6, 7, 8, 9, 10, 14). {{neden: -}}
 - Asal implikantlar: B'C' (0, 1, 8, 9), B'D' (0, 2, 8, 10), CD' (2, 6, 10, 14), A'C'D (1, 5), A'BD (5, 7), A'BC (6, 7).
 - Esas: **B'C'** (9'u yalnızca o kapsar), **CD'** (14'ü yalnızca o kapsar).
 - Kalan: 5 ve 7 ⇒ ikisini birden **A'BD** kapsar.
-- **F = B'C' + CD' + A'BD** (7 literal). B'D' asal ama gereksizdir.
+- **F = B'C' + CD' + A'BD** (7 literal). B'D' asal ama gereksizdir. {{neden: Tüm birleri kapsayan en az terimli esas asal implikantları topla}}
 
 **Örnek 5** (birden çok en sade çözüm): F = Σm(0, 1, 2, 5, 6, 7) (3 değişken) — esas implikant yoktur;
 A'B' + BC' + AC ve A'C' + B'C + AB eşit derecede sadedir.
@@ -74,12 +74,12 @@ A'B' + BC' + AC ve A'C' + B'C + AB eşit derecede sadedir.
 ## 4. POS sadeleştirme
 
 **0**'lar gruplanır ⇒ F' için SOP bulunur ⇒ De Morgan ile F = (F')'.
-Kısayol: her 0 grubu bir **toplam terimi** verir; grupta sabit kalan değişken **0 ise düz, 1 ise tümlenmiş** yazılır.
+Kısayol: her 0 grubu bir **toplam terimi** verir; grupta sabit kalan değişken **0 ise düz, 1 ise tümlenmiş** yazılır. {{neden: Karnaugh haritasında sıfır hücrelerinden en büyük grupları oluştur ¦ Sıfır gruplarının çarpım toplamını tümleyen fonksiyon olarak yaz ¦ Tümleyeni yeniden tümleyip De Morgan ile POS biçimine çevir}}
 
-**Örnek 6**: F = Σm(0, 1, 2, 3, 4, 6) (3 değişken) ⇒ 0'lar: 5, 7 ⇒ grup (AC = 11) ⇒ F' = AC ⇒ **F = A' + C'**.
+**Örnek 6**: F = Σm(0, 1, 2, 3, 4, 6) (3 değişken) ⇒ 0'lar: 5, 7 ⇒ grup (AC = 11) ⇒ F' = AC ⇒ **F = A' + C'**. {{neden:  ¦ Minterim listesinde yer almayan sıfır hücrelerini belirle ¦ Sıfır hücrelerini tek ikili grupta birleştirip sabit değişkenleri oku ¦ Sıfır grubunun çarpım terimini tümleyen fonksiyon olarak yaz ¦ De Morgan kuralıyla tümleyeni alarak POS sonucunu elde et}}
 
 **Örnek 7**: F(A, B, C, D) = Σm(0, 1, 2, 8, 9, 10) ⇒ 0'lardan: **F = B'(C' + D')**. Aynı fonksiyonun SOP'si B'C' + B'D'
-(4 literal); POS 3 literal ⇒ POS daha ucuz.
+(4 literal); POS 3 literal ⇒ POS daha ucuz. {{neden:  ¦ Sıfır hücrelerini gruplayıp De Morgan ile POS ifadesini çıkar ¦ İki biçimdeki toplam literal sayılarını karşılaştır ¦ Daha az literal daha az kapı girişi gerektirir}}
 
 > 💡 Hem SOP hem POS bulunup daha az literal veren seçilir.
 
@@ -93,7 +93,7 @@ Hiç oluşmayacak girişler (ör. BCD'de 10–15) veya çıkışın önemsiz old
 - 5, 7, (13, 15) ⇒ **BD**; 6, 7, (14, 15) ⇒ **BC**.
 - **F = A + BD + BC** (d olmadan: AB'C' + A'BD + A'BC — çok daha pahalı).
 
-**Örnek 9**: F = Σm(1, 3, 7, 11, 15) + d(0, 2, 5) ⇒ **CD + A'B'** veya **CD + A'D** (iki eşdeğer çözüm).
+**Örnek 9**: F = Σm(1, 3, 7, 11, 15) + d(0, 2, 5) ⇒ **CD + A'B'** veya **CD + A'D** (iki eşdeğer çözüm). {{neden:  ¦ Önemsiz hücreleri grupları büyütmek için kullanarak iki farklı kaplama oluştur}}
 
 ## 6. Sınavda dikkat
 

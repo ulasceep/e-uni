@@ -1,5 +1,6 @@
 // Beyaz tahtadaki her işlem adımına "ne yapıldı, neden" satırı yazdırır (Neon yazar, ayrı bir Neon turu denetler).
 // Formüllere dokunmaz: yalnızca metnin sonuna {{neden: … ¦ …}} ekler; sayı tutmazsa birim atlanır.
+// {{neden: -}}: bakıldı, metin kendini zaten açıklıyor (satır eklenmez).
 // Kullanım: node --no-warnings scripts/neon/neden.mjs <işçi sayısı> <dosya deseni…>
 // Yarıda kalırsa aynı komut kaldığı yerden sürer (.neon/neden). Durdurmak için: touch .neon/neden/DUR
 import { spawn } from "node:child_process";
@@ -10,8 +11,8 @@ import { adimliCoz } from "../../src/lib/formul.ts";
 import { birimler } from "../icerik/adimli.mjs";
 
 const [isci, ...desen] = process.argv.slice(2);
-const K = path.resolve(".neon/neden"); mkdirSync(K, { recursive: true });
-const AGY = `${process.env.HOME}/.local/bin/agy`;
+const K = path.resolve(process.env.NEDEN_KAYIT ?? ".neon/neden"); mkdirSync(K, { recursive: true });
+const AGY = process.env.NEDEN_AGY ?? `${process.env.HOME}/.local/bin/agy`;
 const YAZAR = process.env.NEDEN_YAZAR ?? "gemini-4-neon-low", DENETCI = process.env.NEDEN_DENETCI ?? "gemini-4-neon-medium";
 const PARTI = Number(process.env.NEDEN_PARTI ?? 200); // bir istekteki adım sayısı
 const ozet = (s) => createHash("sha256").update(s).digest("hex").slice(0, 16);
@@ -78,7 +79,7 @@ async function parti(ps, ad) {
 
 // Partiler bir dersin haftalarını birleştirir: az istek = az kota
 const isler = [];
-for (const f of desen.flatMap((d) => globSync(d)).sort()) {
+for (const f of desen.flatMap((d) => globSync(d).sort())) {
   const ders = f.split("/").at(-2);
   for (const b of birimler(f, readFileSync(f, "utf8"))) {
     if (b.metin.includes("{{neden:")) continue;
@@ -98,7 +99,7 @@ await Promise.all(Array.from({ length: Number(isci) || 4 }, async () => {
     // Açıklamaları birimlerin son satırına ekle (satır sayısı değişmez)
     for (const f of new Set(x.p.map((b) => b.f))) {
       const L = readFileSync(f, "utf8").replace(/\r\n/g, "\n").split("\n");
-      x.p.forEach((b, i) => { if (b.f === f && y[i]?.some(Boolean) && L[b.son].trimEnd().endsWith(b.metin.split("\n").at(-1).trim())) L[b.son] = `${L[b.son].trimEnd()} {{neden: ${y[i].join(" ¦ ")}}}`; });
+      x.p.forEach((b, i) => { if (b.f === f && y[i] && b.metin.endsWith(L[b.son].trim().replace(/^([-*]|\d+\.|[=>])\s*/, ""))) L[b.son] = `${L[b.son].trimEnd()} {{neden: ${y[i].some(Boolean) ? y[i].join(" ¦ ") : "-"}}}`; });
       writeFileSync(f, L.join("\n"));
     }
   }

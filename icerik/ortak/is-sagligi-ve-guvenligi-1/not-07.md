@@ -152,8 +152,8 @@ yapılırken hangi tabanın kullanıldığına dikkat edilmelidir.
 kaybedilmiştir.
 
 - Toplam çalışma saati = 400 × 2000 = 800.000 saat
-- KSO = 12 × 1.000.000 / 800.000 = **15**
-- KAO = 300 × 1000 / 800.000 = **0,375**
+- KSO = 12 × 1.000.000 / 800.000 = **15** {{neden: Kaza sıklık oranı tanımına kaza sayısı ve çalışma saatini yerleştir}}
+- KAO = 300 × 1000 / 800.000 = **0,375** {{neden: Kaza ağırlık oranı tanımına kayıp gün ve çalışma saatini yerleştir}}
 - 200.000 saat tabanıyla kaza oranı = 12 × 200.000 / 800.000 = **3**
 
 Sıklık oranı kazaların ne kadar sık, ağırlık oranı ne kadar ağır olduğunu gösterir. İki işyerinin sıklık oranları aynı olsa da ağırlık

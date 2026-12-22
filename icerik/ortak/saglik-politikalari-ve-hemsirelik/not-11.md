@@ -165,8 +165,8 @@ Temel sağlık hizmetleri, kişinin ilk başvuruda karşılaşacağı sağlık s
 **Aşılama kapsama oranı hesabı:** Bir aile hekimi biriminde hedef grupta 180 bebek var. Bunlardan 171'i aşı takvimine uygun aşılanmış. Kapsama oranı:
 
 1. Oran = aşılanan / hedef × 100
-2. 171 / 180 = 0,95
-3. 0,95 × 100 = %95
+2. 171 / 180 = 0,95 {{neden: -}}
+3. 0,95 × 100 = %95 {{neden: Ondalık oranı yüzde değerine çevir}}
 
 Bu birimde aşı kapsama oranı %95'tir.
 

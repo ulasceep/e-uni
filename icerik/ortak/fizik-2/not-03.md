@@ -12,17 +12,17 @@ Bir yüzeyden geçen alan çizgilerinin "miktarı":
 - Genel: **Φ = ∫ E · dA** (birim N·m²/C).
 - Kapalı yüzeyde normal **dışa** doğrudur: çıkan akı pozitif, giren akı negatif.
 
-Örnek: E = 10⁴ N/C, 20 cm × 30 cm dikdörtgen, normal alanla 30° ⇒ Φ = 10⁴ · 0,06 · cos 30° ≈ **520 N·m²/C**.
+Örnek: E = 10⁴ N/C, 20 cm × 30 cm dikdörtgen, normal alanla 30° ⇒ Φ = 10⁴ · 0,06 · cos 30° ≈ **520 N·m²/C**. {{neden:  ¦ Alanı metrekareye çevirip elektrik akısı formülünde yerine koy}}
 
 Düzgün alandaki kapalı yüzeyin (ör. küp) net akısı **sıfırdır** (giren = çıkan).
 
 ## 2. Gauss yasası
 
-**∮ E · dA = Q_iç / ε₀**
+**∮ E · dA = Q_iç / ε₀** {{neden: -}}
 
 - Kapalı yüzeyden çıkan net akı yalnızca **içerideki net yüke** bağlıdır; yüzeyin şekli ve dışarıdaki yükler önemli değildir
   (dış yükler E'yi değiştirir, ama net akıyı değiştirmez).
-- 4 nC'u çevreleyen herhangi bir yüzeyde Φ = 4 × 10⁻⁹/8,85 × 10⁻¹² ≈ **452 N·m²/C**.
+- 4 nC'u çevreleyen herhangi bir yüzeyde Φ = 4 × 10⁻⁹/8,85 × 10⁻¹² ≈ **452 N·m²/C**. {{neden: Gauss yasasıyla kapalı yüzeydeki toplam akıyı iç yükten bul}}
 - Küpün merkezindeki q yükü için her yüzden geçen akı **q/(6ε₀)**; küpün köşesindeki yük için bu küpten geçen akı **q/(8ε₀)**.
 
 **Gauss yüzeyi seçimi**: yüzeyde E ya sabit ve yüzeye dik, ya da yüzeye paralel (akı sıfır) olmalı.
@@ -38,11 +38,11 @@ Düzgün alandaki kapalı yüzeyin (ör. küp) net akısı **sıfırdır** (gire
 | Sonsuz düzlem (σ) | Silindir ("hap kutusu") | E = σ/(2ε₀) |
 | İletken yüzeyinin hemen dışı | Hap kutusu | E = σ/ε₀ |
 
-**Örnek (dolu küre)**: R = 10 cm, Q = 6 nC: r = 5 cm ⇒ 2697 N/C; r = 10 cm ⇒ 5394 N/C (en büyük); r = 20 cm ⇒ 1349 N/C.
+**Örnek (dolu küre)**: R = 10 cm, Q = 6 nC: r = 5 cm ⇒ 2697 N/C; r = 10 cm ⇒ 5394 N/C (en büyük); r = 20 cm ⇒ 1349 N/C. {{neden:  ¦ Küre içi alan formülüyle r yarıçapındaki alanı bul ¦ Yüzeyde r yerine R koyarak en büyük alanı bul ¦ Küre dışında tüm yükü merkezde toplayıp noktasal yük formülünü uygula}}
 
-**Türetme (dolu küre içi)**: Q_iç = Q(r/R)³; E · 4πr² = Q r³/(ε₀R³) ⇒ E = Qr/(4πε₀R³).
+**Türetme (dolu küre içi)**: Q_iç = Q(r/R)³; E · 4πr² = Q r³/(ε₀R³) ⇒ E = Qr/(4πε₀R³). {{neden: Düzgün yük yoğunluğundan r yarıçaplı iç kürenin yükünü hacim oranıyla yaz ¦ Küresel Gauss yüzeyine Gauss yasasını uygula ¦ İki tarafı küre yüzey alanına bölerek E'yi yalnız bırak}}
 
-**Eş eksenli silindirler**: iç telde +λ, dış kabukta −λ ⇒ arada E = 2kλ/r, dışarıda E = 0.
+**Eş eksenli silindirler**: iç telde +λ, dış kabukta −λ ⇒ arada E = 2kλ/r, dışarıda E = 0. {{neden:  ¦ Silindirik Gauss yüzeyiyle aradaki alanı, toplam sıfır yükle dış alanı bul}}
 
 ## 4. İletkenler (elektrostatik dengede)
 
@@ -56,7 +56,7 @@ Düzgün alandaki kapalı yüzeyin (ör. küp) net akısı **sıfırdır** (gire
 
 **Hava delinmesi**: hava ≈ 3 × 10⁶ N/C'de iletken olur. R = 10 cm'lik küre en fazla Q = ER²/k ≈ 3,3 µC yük taşıyabilir.
 
-**Dünya**: yüzeyde ≈ 150 N/C aşağı yönlü alan ⇒ Dünya'nın yükü ≈ −E 4πR²ε₀ ≈ **−6,8 × 10⁵ C**.
+**Dünya**: yüzeyde ≈ 150 N/C aşağı yönlü alan ⇒ Dünya'nın yükü ≈ −E 4πR²ε₀ ≈ **−6,8 × 10⁵ C**. {{neden:  ¦ Gauss yasasından yükü çek, içe dönük alan nedeniyle işareti negatif al}}
 
 ## Sınavda nasıl çıkar?
 

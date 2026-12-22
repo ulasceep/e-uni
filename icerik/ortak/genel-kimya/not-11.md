@@ -91,7 +91,7 @@ kalır.
 - Oluşan bağlar: 2(799) + 4(463) = 3450 kJ.
 - ΔH ≈ **−798 kJ** (oluşum entalpileriyle bulunan −802 kJ'e yakın).
 
-**Örnek:** N₂ + 3H₂ → 2NH₃ için ΔH ≈ 945 + 3(436) − 6(391) = **−93 kJ**.
+**Örnek:** N₂ + 3H₂ → 2NH₃ için ΔH ≈ 945 + 3(436) − 6(391) = **−93 kJ**. {{neden: Kırılan bağ enerjileri toplamından oluşan bağ enerjileri toplamını çıkar}}
 
 Bağ entalpileri **ortalama** değerlerdir ve yalnızca gaz fazı için geçerlidir. Bu yüzden sonuç bir tahmindir.
 

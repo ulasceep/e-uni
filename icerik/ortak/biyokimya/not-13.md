@@ -125,7 +125,7 @@ TG **400 mg/dL'nin altında** iken LDL-K **Friedewald formülü** ile hesaplanı
 - `LDL-K = Total Kolesterol − HDL-K − (TG / 5)` (mg/dL)
 - `Non-HDL-K = Total Kolesterol − HDL-K`
 
-**Çözümlü örnek:** Total K = 240, HDL-K = 45, TG = 150 mg/dL ise TG < 400 olduğundan VLDL-K = 150 / 5 = **30 mg/dL**; LDL-K = 240 − 45 − 30 = **165 mg/dL** (yüksek); Non-HDL-K = 240 − 45 = **195 mg/dL**. TG ≥ 400 mg/dL ise formül geçersizdir, doğrudan LDL veya non-HDL-K kullanılır; TG ≥ 500 mg/dL **akut pankreatit** riskini artırır.
+**Çözümlü örnek:** Total K = 240, HDL-K = 45, TG = 150 mg/dL ise TG < 400 olduğundan VLDL-K = 150 / 5 = **30 mg/dL**; LDL-K = 240 − 45 − 30 = **165 mg/dL** (yüksek); Non-HDL-K = 240 − 45 = **195 mg/dL**. TG ≥ 400 mg/dL ise formül geçersizdir, doğrudan LDL veya non-HDL-K kullanılır; TG ≥ 500 mg/dL **akut pankreatit** riskini artırır. {{neden: Trigliserit sınırın altında olduğundan Friedewald yaklaşımıyla TG değerini bölerek VLDL-K bul ¦ Friedewald formülüne göre total kolesterolden HDL-K ve VLDL-K değerlerini çıkar ¦ Total kolesterolden HDL-K değerini çıkararak non-HDL-K tanımını uygula}}
 
 ### Ateroskleroz ve Hemşirelik Yaklaşımı
 
@@ -300,7 +300,7 @@ Uzun açlıkta veya insülin eksikliğinde beyin, kanda albümine bağlı taşı
 - **Kolesterol** yüksek sıcaklıkta akışkanlığı azaltır, düşük sıcaklıkta artırır; *cis* bağ akışkanlığı artırır.
 - **Na⁺/K⁺-ATPaz:** 1 ATP → **3 Na⁺ dışarı, 2 K⁺ içeri** (digoksin hedefi).
 - **Apolipoproteinler:** Şilomikron = ApoB-48; VLDL/LDL = ApoB-100; HDL = ApoA-I; ApoC-II = LPL aktivatörü.
-- **Friedewald:** Yalnızca **TG < 400 mg/dL** iken geçerlidir; TG ≥ 500 mg/dL pankreatit riskidir.
+- **Friedewald:** Yalnızca **TG < 400 mg/dL** iken geçerlidir; TG ≥ 500 mg/dL pankreatit riskidir. {{neden: -}}
 - **İlaç hedefleri:** Kortikosteroid → fosfolipaz A₂; NSAİİ → COX-1/COX-2; seçici COX-2 inhibitörü → PGI₂ azalır, TXA₂ kalır (tromboz riski).
 - **Kolesterol** yakılamaz; **D vitamini** depo ölçümü kalsidiol (25-OH D), etkin biçimi böbrekte kalsitrioldür (1,25-(OH)₂ D).
 - **Sürfaktan** başlıca **DPPC** içerir; **karaciğer** tiyoforaz yokluğundan keton yakamaz; idrar çubuğu **β-hidroksibütiratı saptamaz**.

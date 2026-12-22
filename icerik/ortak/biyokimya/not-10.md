@@ -137,7 +137,7 @@ Tepkime **termal döngüleyici (thermal cycler)** cihazında üç basamaklı dö
 
 Her döngüde hedef DNA ikiye katlanır. Başlangıçta N₀ çift zincirli kalıp varsa n döngü sonunda ideal (%100 verimli) toplam kopya sayısı şöyledir:
 
-**N = N₀ × 2ⁿ**
+**N = N₀ × 2ⁿ** {{neden: -}}
 
 *(Yalnızca hedef uzunluğundaki tam çift zincirli parçalar ilk kez 3. döngüde oluşur; 20–30 döngü sonunda erken fazlalıklı kopyalar ihmal edilecek kadar az olduğundan N = N₀ × 2ⁿ kullanılır.)*
 
@@ -303,7 +303,7 @@ Hemşirenin başlıca sorumlulukları şunlardır:
 
 ## Sınavda dikkat
 
-- **PCR kopya hesabı:** N = N₀ × 2ⁿ. 2¹⁰ = 1.024, 2²⁰ = 1.048.576 (~1 milyon), 2³⁰ = 1.073.741.824 (>1 milyar).
+- **PCR kopya hesabı:** N = N₀ × 2ⁿ. 2¹⁰ = 1.024, 2²⁰ = 1.048.576 (~1 milyon), 2³⁰ = 1.073.741.824 (>1 milyar). {{neden: -}}
 - **Ct ters orantısı:** Küçük Ct = yüksek viral/DNA yükü; 3 döngü fark 2³ = 8 kat, 4 döngü fark 2⁴ = 16 kat demektir.
 - **Kesim ve jel kuralı:** Halkasal plazmitte k kesim = k parça; doğrusal DNA'da k + 1 parça. Jelde büyük parça kuyucuğa, küçük parça anoda (alta) yakındır.
 - **SNOW DROP:** Southern = DNA (prob), Northern = RNA (prob), Western = Protein (antikor).

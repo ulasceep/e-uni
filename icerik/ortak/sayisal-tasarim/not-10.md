@@ -22,14 +22,14 @@ elemanlara dayanır. Bu hafta geri beslemeyle oluşturulan **SR tutucuyu**, **ka
 | 1 | 0 | 1 | Kur (set) |
 | 1 | 1 | — | **Yasak** (Q = Q̄ = 0; ardından 00'a geçilirse sonuç belirsiz) |
 
-**NAND ile S'R' tutucu**: girişler aktif-düşüktür; S' = 0 ⇒ kur, R' = 0 ⇒ sıfırla, S' = R' = 0 yasak, 11 bellek.
+**NAND ile S'R' tutucu**: girişler aktif-düşüktür; S' = 0 ⇒ kur, R' = 0 ⇒ sıfırla, S' = R' = 0 yasak, 11 bellek. {{neden:  ¦ S' sıfırken çıkış bir olur, R' sıfır durumuna geç ¦ R' sıfırken çıkış sıfırlanır, iki giriş birden sıfır yasaktır}}
 
 Karakteristik denklem (SR = 0 koşuluyla): **Q⁺ = S + R'Q**.
 
 ## 3. Kapılı (gated) tutucular
 
-- **Kapılı SR**: SR tutucunun girişlerine bir **enable (C)** ile AND eklenir; C = 0 ⇒ değişmez.
-- **Kapılı D tutucu**: S = D, R = D' ⇒ yasak durum ortadan kalkar. **C = 1 iken Q = D (şeffaf)**, C = 0 iken son değer tutulur.
+- **Kapılı SR**: SR tutucunun girişlerine bir **enable (C)** ile AND eklenir; C = 0 ⇒ değişmez. {{neden:  ¦ AND çıkışları sıfır kaldığından tutucu önceki durumunu korur}}
+- **Kapılı D tutucu**: S = D, R = D' ⇒ yasak durum ortadan kalkar. **C = 1 iken Q = D (şeffaf)**, C = 0 iken son değer tutulur. {{neden: R girişini D'nin tümleyeni yaparak S ve R'nin aynı anda bir olmasını engelle ¦  ¦ }}
 
 > ⚠️ Tutucu **seviye duyarlıdır**: C = 1 süresince D'deki tüm değişimler çıkışa geçer. Geri besleme olan devrelerde bu, durumun bir saat
 > darbesi içinde birçok kez değişmesine yol açabilir (yarış). Bu yüzden senkron devrelerde **flip-flop** kullanılır.
@@ -37,7 +37,7 @@ Karakteristik denklem (SR = 0 koşuluyla): **Q⁺ = S + R'Q**.
 ## 4. Kenar tetiklemeli flip-flop
 
 Çıkış yalnızca saatin **yükselen (pozitif) kenarında** (veya düşen kenarında) değişir.
-- **Ana-köle (master-slave) D flip-flop**: iki D tutucu; ana C = 1'de, köle C = 0'da şeffaf ⇒ çıkış düşen kenarda değişir (C' ile tersi
+- **Ana-köle (master-slave) D flip-flop**: iki D tutucu; ana C = 1'de, köle C = 0'da şeffaf ⇒ çıkış düşen kenarda değişir (C' ile tersi {{neden:  ¦ Saat birden sıfıra inerken ana değer köleye aktarılır}}
   yükselen kenar).
 - Sembolde saat girişindeki **üçgen** kenar tetiklemeyi, önündeki kabarcık düşen kenarı gösterir.
 - **Asenkron girişler**: PRESET (kur) ve CLEAR (sil) saatten bağımsız çalışır; başlangıç durumu vermek için kullanılır.
@@ -70,7 +70,7 @@ Q → Q⁺ geçişi için gereken girişler (tasarımda kullanılır; X = önems
 
 **JK** (Q₀ = 0), her yükselen kenarda JK = 10, 00, 11, 11, 01, 11 ⇒ Q: 1, 1, 0, 1, 0, 1.
 **T** (Q₀ = 0), T = 1, 1, 0, 1, 1 ⇒ Q: 1, 0, 0, 1, 0.
-**SR tutucu** (Q₀ = 1), SR = 00, 01, 00, 10, 00 ⇒ Q: 1, 0, 0, 1, 1.
+**SR tutucu** (Q₀ = 1), SR = 00, 01, 00, 10, 00 ⇒ Q: 1, 0, 0, 1, 1. {{neden:  ¦ Her kenarda JK kuralıyla Q'yu güncelle, sonra T girişlerini al ¦ T birken çıkışı tersle, sıfırken önceki değeri koru ¦  ¦ Her adımda SR tutucu kurallarıyla kur, sıfırla veya koru}}
 
 **Zamanlama parametreleri**:
 - **Kurulma süresi (t_setup)**: kenardan önce girişin kararlı olması gereken süre.
@@ -81,11 +81,11 @@ Q → Q⁺ geçişi için gereken girişler (tasarımda kullanılır; X = önems
 ## 8. Flip-flop dönüşümleri
 
 Hedef FF'nin karakteristik denklemini, eldeki FF'nin girişleriyle sağla (uyarma tablosu kullanılır).
-- **D'den T**: D = T ⊕ Q.
-- **D'den JK**: D = JQ' + K'Q.
-- **JK'dan D**: J = D, K = D'.
-- **JK'dan T**: J = K = T.
-- **T'den D**: T = D ⊕ Q.
+- **D'den T**: D = T ⊕ Q. {{neden: T flip-flop karakteristik denklemini D girişine bağla}}
+- **D'den JK**: D = JQ' + K'Q. {{neden: JK flip-flop karakteristik denklemini D girişine bağla}}
+- **JK'dan D**: J = D, K = D'. {{neden: JK girişlerini ters bağlayarak D davranışını elde et}}
+- **JK'dan T**: J = K = T. {{neden: J ve K'yı birlikte T'ye bağlayarak koruma ve tersleme sağla}}
+- **T'den D**: T = D ⊕ Q. {{neden: D ile Q farklıysa tersleme yapacak biçimde T girişini sür}}
 
 ## Sınavda nasıl çıkar?
 

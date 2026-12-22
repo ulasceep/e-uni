@@ -42,7 +42,7 @@ n kişinin ikişerli gizli haberleşmesi için **n(n − 1)/2** anahtar (100 ki�
 - n kişi için toplam 2n anahtar. Yavaştır ⇒ pratikte (TLS) asimetrik yöntemle simetrik oturum anahtarı paylaşılır (**karma sistem**).
 
 **Küçük RSA örneği**: p = 5, q = 11 ⇒ n = 55, φ = 40. e = 3, d = 27 (3 · 27 = 81 ≡ 1 mod 40). m = 7:
-şifreli c = 7³ mod 55 = 343 mod 55 = **13**; çözme 13²⁷ mod 55 = **7**. (Gerçekte n 2048 bit ve üzeridir.)
+şifreli c = 7³ mod 55 = 343 mod 55 = **13**; çözme 13²⁷ mod 55 = **7**. (Gerçekte n 2048 bit ve üzeridir.) {{neden:  ¦ İki asalı çarparak n'yi, birer eksiklerini çarparak Euler totient değerini elde et ¦ φ ile aralarında asal e ve bunun mod φ tersi d'yi seç ¦ Mesajın e'nci kuvvetinin mod n kalanını alarak şifrele ¦ Şifreli metnin d'nci kuvvetinin mod n kalanıyla mesajı geri elde et}}
 
 **Anahtar uzunluğu**: 56 bit DES, saniyede 10¹² denemeyle 2⁵⁶/10¹² ≈ 20 saatte kırılır; AES-128 için ≈ 10¹⁹ yıl.
 

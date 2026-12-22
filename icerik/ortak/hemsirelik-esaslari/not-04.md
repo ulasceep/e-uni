@@ -95,7 +95,7 @@ Birkaç günlük tam yatak istirahati bile tüm organ sistemlerinde bozulma baş
 
 ### 2. Kardiyovasküler Sistem
 - **Ortostatik (postüral) hipotansiyon:** Uzun süre yatıp aniden ayağa kalkınca bacak damarları yeterince hızlı büzülemez ve kan bacaklarda göllenir. Ayağa kalktıktan sonraki ilk 3 dakika içinde büyük tansiyonda (**sistolik kan basıncı**) **en az 20 mmHg** veya küçük tansiyonda (**diyastolik kan basıncı**) **en az 10 mmHg** düşüş olmasıdır. Baş dönmesi, göz kararması ve bayılma (**senkop**) görülür.
-  - *Çözümlü örnek:* Sırtüstü kan basıncı (KB) 128/80 mmHg iken ayağa kalkınca 2. dakikada 102/68 mmHg ölçülüyor. Sistolik düşüş: 128 − 102 = 26 mmHg (≥ 20 mmHg). Diyastolik düşüş: 80 − 68 = 12 mmHg (≥ 10 mmHg). Ortostatik hipotansiyon gelişmiştir; hasta hemen yatırılmalıdır.
+  - *Çözümlü örnek:* Sırtüstü kan basıncı (KB) 128/80 mmHg iken ayağa kalkınca 2. dakikada 102/68 mmHg ölçülüyor. Sistolik düşüş: 128 − 102 = 26 mmHg (≥ 20 mmHg). Diyastolik düşüş: 80 − 68 = 12 mmHg (≥ 10 mmHg). Ortostatik hipotansiyon gelişmiştir; hasta hemen yatırılmalıdır. {{neden: Sırtüstü sistolik basınçtan ayaktaki değeri çıkarıp ortostatik hipotansiyon eşiğiyle karşılaştır ¦ Sırtüstü diyastolik basınçtan ayaktaki değeri çıkarıp ortostatik hipotansiyon eşiğiyle karşılaştır}}
 - **Kalbin iş yükü artışı:** Yatar pozisyonda toplardamarlarla kalbe dönen kan (**venöz dönüş**) artar, dinlenim kalp hızı yükselir; uzun dönemde kalbin yedek çalışma gücü (**kardiyak rezerv**) azalır.
 - **Venöz staz ve Derin Ven Trombozu (DVT):** Baldır kas pompası durunca kan toplardamarlarda göllenir (**venöz staz**). Pıhtı oluşumunu açıklayan **Virchow triadı** şu üç etkendir:
   1. Venöz staz (kan akımının yavaşlaması),

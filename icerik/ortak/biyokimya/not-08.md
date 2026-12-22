@@ -77,7 +77,7 @@ Erwin Chargaff farklı canlıların DNA'sını incelemiş ve şu kuralları bulm
 
 **Çözümlü örnek**: Bir çift zincirli DNA örneğinin bazlarının %30'u adenin ise: T = %30; geriye kalan %40, G ve C arasında eşit bölünür: G = %20, C = %20.
 
-**Çözümlü örnek**: G = %22 ise C = %22; A + T = 100 − 44 = %56; A = T = **%28**.
+**Çözümlü örnek**: G = %22 ise C = %22; A + T = 100 − 44 = %56; A = T = **%28**. {{neden: Chargaff kuralına göre guanin ve sitozin yüzdelerini eşitle ¦ Toplam baz yüzdesinden guanin ve sitozin toplamını çıkar ¦ Chargaff kuralına göre kalan yüzdeyi adenin ve timine eşit paylaştır}}
 
 > ⚠️ Chargaff kuralları **çift zincirli DNA** için geçerlidir. Tek zincirli DNA virüslerinde ve RNA'da A = T (veya A = U) eşitliği beklenmez.
 

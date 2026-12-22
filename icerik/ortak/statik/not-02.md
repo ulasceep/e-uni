@@ -96,7 +96,7 @@ F = 1300·(3 i − 4 j − 12 k)/13 = **(300 i − 400 j − 1200 k) N**. {{nede
 Bir direğin tepesi A(0, 0, 6) m'dir. AB kablosu B(2, −3, 0) m noktasına bağlıdır ve 700 N kuvvet taşır; AC kablosu C(−3, 2, 0) m noktasına bağlıdır ve 420 N kuvvet taşır. Tepedeki bileşke kuvveti bulunuz.
 
 **Çözüm**: r_AB = (2 i − 3 j − 6 k), uzunluk 7 m ⇒ F_AB = 700/7·(2, −3, −6) = (200 i − 300 j − 600 k) N.
-r_AC = (−3 i + 2 j − 6 k), uzunluk 7 m ⇒ F_AC = 420/7·(−3, 2, −6) = (−180 i + 120 j − 360 k) N.
+r_AC = (−3 i + 2 j − 6 k), uzunluk 7 m ⇒ F_AC = 420/7·(−3, 2, −6) = (−180 i + 120 j − 360 k) N. {{neden: AB konum vektörünü ve Pisagor ile uzunluğunu bul ¦ F_AB için birim vektörle çarp, sonra r_AC konum vektörünü yaz ¦ Kuvvet büyüklüğünü AC birim vektörüyle çarp}}
 
 R = (20 i − 180 j − 960 k) N; R = √(20² + 180² + 960²) = **976,9 N**.
 Doğrultu açıları: α = arccos(20/976,9) = 88,8°, β = arccos(−180/976,9) = 100,6°, γ = arccos(−960/976,9) = 169,3°. {{neden: F_AB ve F_AC kuvvetlerinin karşılıklı eksen bileşenlerini topla ¦ Bileşke bileşenlerinin kareleri toplamının karekökünü al ¦ Her bileşeni R büyüklüğüne bölüp ters kosinüs al}}
@@ -207,7 +207,7 @@ Hangi biçim verilirse verilsin, amaç kuvveti F_x i + F_y j + F_z k biçimine g
 - Kartezyen vektör: A = A_x i + A_y j + A_z k, büyüklük √(A_x² + A_y² + A_z²).
 - Doğrultman kosinüsleri birim vektörün bileşenleridir; cos²α + cos²β + cos²γ = 1.
 - Konum vektörü "uç eksi kuyruk"; bir doğru boyunca yönelen kuvvet F = F·r/r.
-- Skaler çarpım A·B = AB cos θ = A_xB_x + A_yB_y + A_zB_z; sonuç skalerdir.
+- Skaler çarpım A·B = AB cos θ = A_xB_x + A_yB_y + A_zB_z; sonuç skalerdir. {{neden: -}}
 - İzdüşüm A_∥ = A·u; dik bileşen A_⊥ = √(A² − A_∥²).
 - İki vektör arasındaki açı skaler çarpımla bulunur; çarpım sıfır ise vektörler diktir.
 

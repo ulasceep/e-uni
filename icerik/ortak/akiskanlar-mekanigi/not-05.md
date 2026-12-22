@@ -61,7 +61,7 @@ Islanan yüzey yarım silindirdir.
 
 Akışkana batırılmış bir cismin alt yüzüne etkiyen basınç, üst yüzüne etkiyen basınçtan büyüktür. Bu farkın bileşkesi yukarı doğru
 bir kuvvettir: **kaldırma kuvveti**. Kalınlığı s olan yatay bir plaka için F_B = ρg(s + h)A − ρghA = ρg·sA = ρgV.
-Herhangi bir şekil için aynı sonuç, eğri yüzey bileşenleri ya da cismin yerini aynı şekildeki bir akışkan parçasının aldığı düşüncesiyle gösterilir.
+Herhangi bir şekil için aynı sonuç, eğri yüzey bileşenleri ya da cismin yerini aynı şekildeki bir akışkan parçasının aldığı düşüncesiyle gösterilir. {{neden: Alt ve üst yüz basınç kuvvetlerinin farkını alıp sadeleştir}}
 
 **Arşimet ilkesi:** Akışkana batırılmış bir cisme etkiyen kaldırma kuvveti, cismin yerini değiştirdiği akışkanın ağırlığına eşittir:
 
@@ -93,7 +93,7 @@ Suya tamamen batırılmış bir cismi taşımak için gereken kuvvet (görünür
 22,56 − 9,81 ≈ **12,75 kN**'a düşer; yani vincin taşıdığı yük neredeyse yarıya iner.
 
 **Örnek:** Bir cisim havada 50 N, suya tamamen batırıldığında 30 N çekiyor. Kaldırma kuvveti 20 N ⇒ V = 20/9810 ≈ 2,04×10⁻³ m³.
-Yoğunluk ρ = W/(gV) = 50/(9,81·2,04×10⁻³) ≈ **2500 kg/m³**. Arşimet'in kronun saflığını sınadığı yöntem budur.
+Yoğunluk ρ = W/(gV) = 50/(9,81·2,04×10⁻³) ≈ **2500 kg/m³**. Arşimet'in kronun saflığını sınadığı yöntem budur. {{neden: Havadaki ağırlıktan su içindeki ağırlığı çıkar ¦ Kaldırma kuvvetini suyun özgül ağırlığına bölerek hacmi bul ¦ Cismin kütlesini bulduğun hacme böl}}
 
 ### 2.3 Gazlarda kaldırma kuvveti
 
@@ -121,7 +121,7 @@ M sabit bir nokta kabul edilir.
 
 - **G'den M'ye uzaklık GM'ye metasantr yüksekliği** denir.
 - **GM > 0 (M, G'nin üstünde): kararlı.** Ağırlık ve kaldırma kuvveti düzeltici bir kuvvet çifti oluşturur.
-- GM < 0: kararsız; GM = 0: nötr.
+- GM < 0: kararsız; GM = 0: nötr. {{neden: -}}
 
 Böylece yüzen bir cisim, G kaldırma merkezinin üstünde olsa bile kararlı olabilir. Gemiler bu şekilde kararlıdır.
 
@@ -130,7 +130,7 @@ Metasantr yüksekliği:
 **BM = I_su hattı / V_batık**  ve  **GM = BM − BG**  (G, B'nin üstündeyse BG pozitif)
 
 I_su hattı, su hattı kesit alanının dönme eksenine göre ikinci momentidir. Dikdörtgen su hattı (boy L, genişlik B) için I = L B³/12.
-Düzeltici moment küçük θ için yaklaşık **M_düz = W·GM·sin θ**'dır.
+Düzeltici moment küçük θ için yaklaşık **M_düz = W·GM·sin θ**'dır. {{neden: -}}
 
 ### Örnek 3: Mavna kararlılığı
 
@@ -146,7 +146,7 @@ Yükü yukarı yerleştirmek (KG'yi artırmak) ise GM'yi azaltır ve devrilme ri
 ### 3.3 Yatırma deneyi
 
 Bir geminin metasantr yüksekliği deneyle bulunabilir: güverte üzerinde kütlesi w olan bir ağırlık enine x kadar kaydırılır ve
-geminin yattığı açı θ ölçülür. Moment dengesi w·x = W·GM·tan θ ⇒ **GM = w·x/(W tan θ)** (W ve w aynı birimde).
+geminin yattığı açı θ ölçülür. Moment dengesi w·x = W·GM·tan θ ⇒ **GM = w·x/(W tan θ)** (W ve w aynı birimde). {{neden: Kaydırılan ağırlığın yatırma momentini düzeltici momente eşitle ¦ Moment denkleminden metasantr yüksekliği GM'yi çek}}
 
 **Örnek:** 40 000 kg'lık bir tekne üzerinde 500 kg'lık yük 3 m kaydırıldığında 2° yatıyorsa GM = 500·3/(40 000·tan 2°) ≈ **1,07 m**.
 
@@ -159,7 +159,7 @@ Boyu L, çapı D olan dolu ve homojen bir silindirin bağıl yoğunluğu s olsun
 
 L = 1 m, D = 0,6 m, s = 0,6 için T = 0,6 m ve GM = 0,3 + 0,0375 − 0,5 ≈ **−0,16 m**: silindir dik duramaz, yan yatar.
 GM = 0 koşulundan kararlılık için gereken en küçük çap D² = 8T(L − T) ⇒ D ≈ **1,39 m** bulunur. Bu sonuç, kütüklerin ve
-uzun şamandıraların neden yatay yüzdüğünü açıklar; dik durması istenen şamandıraların altına ağırlık (safra) konarak KG düşürülür.
+uzun şamandıraların neden yatay yüzdüğünü açıklar; dik durması istenen şamandıraların altına ağırlık (safra) konarak KG düşürülür. {{neden: GM ifadesini sıfıra eşitleyip D²'yi yalnız bırak ¦ Değerleri yerine koyup karekök alarak D'yi bul}}
 
 ## 4. Ek çözümlü örnekler
 
@@ -221,8 +221,8 @@ Dubaya 500 kg yük konulursa d = 2500/8000 ≈ **0,313 m** olur; yani her 100 kg
 
 - Eğri yüzeyde F_H = düşey izdüşüme etkiyen kuvvet; F_V = yüzey üstündeki (gerçek ya da hayali) sıvı sütununun ağırlığı.
 - Dairesel yüzeylerde bileşke kuvvet merkezden geçer.
-- Arşimet: F_B = ρ_akışkan g V_batık; kaldırma merkezinden etkir. Yüzen cisimde V_batık/V = ρ_c/ρ_akışkan.
-- Batık cisim: G, B'nin altındaysa kararlı. Yüzen cisim: GM = BM − BG > 0 ise kararlı; BM = I/V_batık.
+- Arşimet: F_B = ρ_akışkan g V_batık; kaldırma merkezinden etkir. Yüzen cisimde V_batık/V = ρ_c/ρ_akışkan. {{neden: -}}
+- Batık cisim: G, B'nin altındaysa kararlı. Yüzen cisim: GM = BM − BG > 0 ise kararlı; BM = I/V_batık. {{neden: -}}
 - Yatırma deneyi: GM = w x/(W tan θ).
 
 ## Sınavda nasıl çıkar?

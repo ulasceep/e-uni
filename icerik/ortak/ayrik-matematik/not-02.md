@@ -26,7 +26,7 @@ Sonlu tanım kümesinde (x₁, …, xₙ): ∀x P(x) ≡ P(x₁) ∧ … ∧ P(x
 
 - ∀x (x² ≥ 0) — doğru.
 - ∃x (x² = 2) — yanlış (tam sayılarda); gerçek sayılarda doğru (√2). **Tanım kümesi önemlidir.**
-- Pozitif tam sayılarda ∀n (n² ≥ n) — doğru; ∃n (n² < n) — yanlış.
+- Pozitif tam sayılarda ∀n (n² ≥ n) — doğru; ∃n (n² < n) — yanlış. {{neden: Her pozitif tam sayının karesi kendisinden küçük değildir ¦ Karesi kendisinden küçük pozitif tam sayı bulunmaz}}
 
 ### Kısıtlı niceleyiciler
 
@@ -44,7 +44,7 @@ Sonlu tanım kümesinde (x₁, …, xₙ): ∀x P(x) ≡ P(x₁) ∧ … ∧ P(x
 | ∃x P(x) | **∀x ¬P(x)** |
 
 - "Her öğrenci ödevi yaptı" değili: "**Ödevi yapmayan en az bir öğrenci var**" (≠ "hiçbir öğrenci yapmadı").
-- ¬∀x (x > 0 → x² > 0) ≡ ∃x (x > 0 ∧ x² ≤ 0).
+- ¬∀x (x > 0 → x² > 0) ≡ ∃x (x > 0 ∧ x² ≤ 0). {{neden: De Morgan ve koşullu önerme değili kurallarını uygula}}
 
 ## 4. İç içe niceleyiciler
 

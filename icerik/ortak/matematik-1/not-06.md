@@ -39,7 +39,7 @@ Leibniz gösterimiyle: u = g(x) ve y = f(u) ise **dy/dx = (dy/du) · (du/dx)**.
 
 ### Çok katlı zincir
 
-y = sin³(2x) = [sin(2x)]³ üç katmanlıdır: küp → sinüs → 2x.
+y = sin³(2x) = [sin(2x)]³ üç katmanlıdır: küp → sinüs → 2x. {{neden: -}}
 
 y′ = 3 sin²(2x) · cos(2x) · 2 = **6 sin²(2x) cos(2x)** {{neden: Zincir kuralını dıştan içe uygula ve sabit katsayıları çarp}}
 
@@ -58,7 +58,7 @@ x² + y² = 25 ⇒ 2x + 2y · y′ = 0 ⇒ **y′ = −x / y** {{neden:  ¦ İki
 
 ### Örnek: çarpım içeren terim
 
-x³ + xy + y³ = 3
+x³ + xy + y³ = 3 {{neden: -}}
 
 Türev: 3x² + (1 · y + x · y′) + 3y² · y′ = 0
 

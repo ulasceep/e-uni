@@ -19,7 +19,7 @@ Denklem şu şekilde yazılır: **girenler → ürünler**. Fiziksel hâller (k)
 **Örnek (propanın yanması):**
 - Başlangıç: C₃H₈ + O₂ → CO₂ + H₂O.
 - C için 3CO₂; H için 4H₂O.
-- O: 3·2 + 4 = 10 ⇒ 5O₂.
+- O: 3·2 + 4 = 10 ⇒ 5O₂. {{neden: Ürünler tarafındaki oksijen atomu sayılarını topla ¦ Oksijen atomu sayısını moleküldeki atom sayısına bölerek katsayıyı yaz}}
 - Sonuç: **C₃H₈ + 5O₂ → 3CO₂ + 4H₂O**.
 
 **Kesirli katsayı yöntemi (oktan):**
@@ -47,9 +47,9 @@ Gerçek uygulamada girenler çoğu zaman stokiyometrik oranda değildir.
 oluşabilecek ürünü hesaplayın; en az ürün veren sınırlayıcıdır.)
 
 **Örnek:** 2H₂ + O₂ → 2H₂O tepkimesinde 10,0 g H₂ (4,96 mol) ve 64,0 g O₂ (2,00 mol) var.
-- H₂: 4,96/2 = 2,48. O₂: 2,00/1 = 2,00 ⇒ **O₂ sınırlayıcıdır**.
+- H₂: 4,96/2 = 2,48. O₂: 2,00/1 = 2,00 ⇒ **O₂ sınırlayıcıdır**. {{neden: H₂ mol sayısını tepkime katsayısına böl ¦ O₂ mol sayısını tepkime katsayısına böl ¦ Katsayıya bölünmüş değeri küçük olan bileşeni sınırlayıcı seç}}
 - Oluşan su: 4,00 mol = **72,1 g**.
-- Tükenen H₂: 4,00 mol = 8,06 g ⇒ artan H₂ **1,94 g**.
+- Tükenen H₂: 4,00 mol = 8,06 g ⇒ artan H₂ **1,94 g**. {{neden: Sınırlayıcı bileşenden tükenen H₂ molünü bulup mol kütlesiyle çarp ¦ Başlangıçtaki H₂ kütlesinden tükenen kütleyi çıkar}}
 
 ## 4. Kuramsal, gerçek ve yüzde verim
 

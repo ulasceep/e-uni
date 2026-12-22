@@ -28,16 +28,16 @@ Bu dizilim yoğunluğu, sünekliği, kayma davranışını ve hatta manyetik öz
 
 n = 6 atom, koordinasyon 12, APF = 0,74. İdeal **c/a = 1,633**. Hücre hacmi **V = (3√3/2)a²c**.
 Örnekler: Mg (c/a ≈ 1,624), Ti (1,587), Zn, Co, Cd.
-FCC ve HCP aynı yoğunlukta sıkı paket düzlemlerden oluşur: FCC **ABCABC…**, HCP **ABAB…** istiflenir.
+FCC ve HCP aynı yoğunlukta sıkı paket düzlemlerden oluşur: FCC **ABCABC…**, HCP **ABAB…** istiflenir. {{neden: -}}
 
 ## 4. Teorik yoğunluk
 
 **ρ = nA/(V_C·N_A)** (n: hücredeki atom sayısı, A: atom kütlesi, V_C: hücre hacmi).
-- Cu (FCC, R = 0,128 nm): a = 2R√2 ≈ 0,3620 nm ⇒ ρ ≈ **8,89 g/cm³** (ölçülen 8,94).
-- Fe (BCC, R = 0,1241 nm): a ≈ 0,2866 nm ⇒ ρ ≈ **7,88 g/cm³**.
-- Ti (HCP, a = 0,2950, c = 0,4683 nm): V ≈ 1,059×10⁻²² cm³ ⇒ ρ ≈ **4,50 g/cm³**.
+- Cu (FCC, R = 0,128 nm): a = 2R√2 ≈ 0,3620 nm ⇒ ρ ≈ **8,89 g/cm³** (ölçülen 8,94). {{neden: FCC kafes parametresini atom yarıçapından yaz ¦ Teorik yoğunluk formülünde FCC değerlerini ve a küpünü yerine koy}}
+- Fe (BCC, R = 0,1241 nm): a ≈ 0,2866 nm ⇒ ρ ≈ **7,88 g/cm³**. {{neden: BCC kafes parametresini atom yarıçapından yaz ¦ Teorik yoğunluk formülünde BCC değerlerini ve a küpünü yerine koy}}
+- Ti (HCP, a = 0,2950, c = 0,4683 nm): V ≈ 1,059×10⁻²² cm³ ⇒ ρ ≈ **4,50 g/cm³**. {{neden: HCP hücre hacmi formülünde a ve c değerlerini yerine koy ¦ Teorik yoğunluk formülünde HCP atom sayısını ve hücre hacmini kullan}}
 - Birim dönüşümü: 1 nm = 10⁻⁷ cm.
-- **Yapıyı belirleme**: Nb (R = 0,143 nm, A = 92,91, ölçülen ρ = 8,57): BCC varsayımı 8,57, FCC 9,33 ⇒ **BCC**.
+- **Yapıyı belirleme**: Nb (R = 0,143 nm, A = 92,91, ölçülen ρ = 8,57): BCC varsayımı 8,57, FCC 9,33 ⇒ **BCC**. {{neden: BCC ve FCC için ayrı ayrı teorik yoğunlukları elde et ¦ Ölçülen yoğunlukla eşleşen kristal yapıyı seç}}
 
 ## 5. Çok biçimlilik (polimorfizm/allotropi)
 

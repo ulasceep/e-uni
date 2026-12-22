@@ -61,7 +61,7 @@ Yukarı çıktıkça **hız ve bit başı maliyet artar**, kapasite azalır.
 **Yerellik (locality)**: programlar kısa sürede aynı veriye (zamansal) ve yakın adreslere (uzamsal) tekrar erişir ⇒ önbellek işe yarar.
 
 **Ortalama bellek erişim süresi**: **AMAT = isabet süresi + ıska oranı × ıska cezası**.
-Örnek: 1 ns isabet, %5 ıska, 100 ns ceza ⇒ AMAT = 1 + 5 = **6 ns**. Iska oranı %2'ye inerse 3 ns.
+Örnek: 1 ns isabet, %5 ıska, 100 ns ceza ⇒ AMAT = 1 + 5 = **6 ns**. Iska oranı %2'ye inerse 3 ns. {{neden:  ¦ Iska oranıyla ıska cezasını çarpıp isabet süresine ekle}}
 
 ## 6. Adresleme ve veri yolları
 

@@ -14,7 +14,7 @@ Her düğüm için:
 (boş alt ağacın yüksekliği −1, tek düğümün 0)
 
 - **AVL koşulu**: her düğümde DF ∈ {−1, 0, +1}.
-- DF = +2 → sol ağır; DF = −2 → sağ ağır ⇒ **dönme gerekir**.
+- DF = +2 → sol ağır; DF = −2 → sağ ağır ⇒ **dönme gerekir**. {{neden:  ¦  ¦ Denge faktörü izin verilen aralığı aştığı için ağacı yeniden dengele}}
 
 ## 2. Dört dengesizlik durumu
 
@@ -94,7 +94,7 @@ Dugum *ekle(Dugum *k, int x) {
 1. 10, 20, 30 → 10'da RR → 20 (10, 30)
 2. 40 → 30'un sağı; denge bozulmaz
 3. 50 → 30'da RR → 20 (10, 40 (30, 50))
-4. 25 → 20 → 40 → 30 → sol; 20'de DF = −2, 25 < 40 ⇒ **RL**: 40'ta sağa, 20'de sola ⇒
+4. 25 → 20 → 40 → 30 → sol; 20'de DF = −2, 25 < 40 ⇒ **RL**: 40'ta sağa, 20'de sola ⇒ {{neden: Yeni düğümü BST kuralıyla yerleştirip dengesiz düğümü ve yönü belirle ¦ Sağ alt ağacın soluna eklendiği için çift dönme uygula}}
 
 ```
            30
@@ -117,7 +117,7 @@ BST gibi silinir; köke doğru yol boyunca her düğümde DF kontrol edilir. Ekl
 
 Yüksekliği h olan AVL ağacındaki **en az** düğüm sayısı: N(h) = N(h − 1) + N(h − 2) + 1, N(0) = 1, N(1) = 2
 ⇒ 1, 2, 4, 7, 12, 20, 33… (Fibonacci benzeri büyüme). Buradan **h < 1,44 log₂(n + 2)** ⇒ yükseklik **O(log n)**.
-Örneğin 10⁶ eleman için yükseklik en fazla ≈ 28.
+Örneğin 10⁶ eleman için yükseklik en fazla ≈ 28. {{neden: En dengesiz AVL ağacı için alt ağaç yükseklik farkını bir alarak bağıntıyı kur ¦ Taban değerlerden başlayarak yineleme bağıntısıyla ardışık terimleri üret ¦ Üstel büyümeyi tersine çevirerek yükseklik için üst sınır elde et ¦ Sabit çarpanı atarak logaritmik yükseklik sınırını yaz}}
 
 | İşlem | AVL | Düz BST (en kötü) |
 |---|---|---|

@@ -29,10 +29,10 @@ nesnelerin internetini ve etik sorunları ele alıyoruz.
 
 **Doğrusal regresyon**: ŷ = a + bx; b = Σ(x − x̄)(y − ȳ) / Σ(x − x̄)², a = ȳ − b x̄.
 Örnek (1,2), (2,4), (3,5), (4,4), (5,5): x̄ = 3, ȳ = 4, b = 0,6, a = 2,2 ⇒ x = 6 için ŷ = 5,8.
-Hata ölçüsü **MSE** = (1/n) Σ (y − ŷ)².
+Hata ölçüsü **MSE** = (1/n) Σ (y − ŷ)². {{neden:  ¦ En küçük kareler yöntemiyle eğim b ve kesişim a katsayılarını yaz ¦ Veri noktalarından ortalamaları ve regresyon katsayılarını çıkar ¦ Bulunan a ve b değerleriyle doğrusal modelde tahmin üret ¦ Gerçek ve tahmini değer farklarının karelerinin ortalamasını tanımla}}
 
 **Algılayıcı (perceptron)**: çıktı = 1 eğer w·x + b > 0, değilse 0. w = (0,5; −0,4), b = 0,1, x = (1, 2):
-0,5 − 0,8 + 0,1 = −0,2 ⇒ **0**. Sinir ağları bu yapay nöronların katmanlar hâlinde bağlanmasıdır.
+0,5 − 0,8 + 0,1 = −0,2 ⇒ **0**. Sinir ağları bu yapay nöronların katmanlar hâlinde bağlanmasıdır. {{neden: Ağırlık ve giriş vektörlerinin iç çarpımına yanlılık değeri b'yi ekle ¦ Toplam sıfırdan küçük olduğu için basamak fonksiyonu sıfır üretir}}
 
 **k-ortalamalar (k-means)**: k merkez seç → her noktayı en yakın merkeze ata → merkezleri ortalama olarak güncelle → değişim bitene dek tekrarla.
 

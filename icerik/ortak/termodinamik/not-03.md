@@ -40,13 +40,13 @@ Ek simgeler: **f** doymuş sıvı, **g** doymuş buhar, **fg** fark (örnek v_fg
 - **Doymuş su tablosu**: sıcaklığa göre (T tablosu) veya basınca göre (P tablosu).
 - **Entalpi**: **h = u + Pv** (kJ/kg). Akış içeren sistemlerde çok kullanılır.
 - **Kuruluk derecesi**: **x = m_buhar / m_toplam** (0 ≤ x ≤ 1; yalnızca karışım bölgesinde anlamlı).
-  **y = y_f + x·y_fg** (y = v, u, h, s) ⇒ **x = (v − v_f)/v_fg**.
+  **y = y_f + x·y_fg** (y = v, u, h, s) ⇒ **x = (v − v_f)/v_fg**. {{neden: Islak buhar karışımı özellik bağıntısını yaz ¦ Bağıntıdan kuruluk derecesi x terimini yalnız bırak}}
 
 Örnek: 1,5 m³ rijit tankta 10 kg su, 200 kPa. v = 0,15 m³/kg; v_f = 0,001061, v_g = 0,88568 ⇒ v_f < v < v_g, karışım.
-x = (0,15 − 0,001061)/0,88462 ≈ **0,168**; buhar kütlesi ≈ 1,68 kg.
+x = (0,15 − 0,001061)/0,88462 ≈ **0,168**; buhar kütlesi ≈ 1,68 kg. {{neden: Tank hacmini toplam kütleye bölerek özgül hacmi bul ¦ Verilen basınçta doymuş su tablosundan sınır değerlerini oku ¦ Özgül hacim sınırlar arasında olduğundan fazı ıslak buhar belirle ¦ Kuruluk derecesini bulup toplam kütleyle çarparak buhar kütlesini çıkar}}
 
 - **Kızgın buhar tablosu**: P ve T ile girilir. Aynı P'de T_doy'dan yüksek T; v, u, h, T ile artar.
-  Örnek: 1 MPa, 300 °C ⇒ v = 0,25799 m³/kg, u = 2793,7, h = 3051,6 kJ/kg.
+  Örnek: 1 MPa, 300 °C ⇒ v = 0,25799 m³/kg, u = 2793,7, h = 3051,6 kJ/kg. {{neden:  ¦ Kızgın buhar tablosundan ilgili basınç ve sıcaklık değerlerini oku}}
 - **Sıkıştırılmış sıvı**: tablo yoksa **y ≈ y_f@T** (sıvının özellikleri basınçla çok az değişir).
   İyileştirme: h ≈ h_f@T + v_f(P − P_doy@T).
 
@@ -60,7 +60,7 @@ Verilen P için T_doy (veya verilen T için P_doy) ve v_f, v_g ile karşılaşt�
 ## 6. Ara değer bulma (doğrusal enterpolasyon)
 
 y = y₁ + (x − x₁)·(y₂ − y₁)/(x₂ − x₁).
-Örnek: 1 MPa, 320 °C: 300 °C'de v = 0,25799, 350 °C'de 0,28250 ⇒ v = 0,25799 + 0,4·0,02451 ≈ **0,26779 m³/kg**.
+Örnek: 1 MPa, 320 °C: 300 °C'de v = 0,25799, 350 °C'de 0,28250 ⇒ v = 0,25799 + 0,4·0,02451 ≈ **0,26779 m³/kg**. {{neden: Doğrusal enterpolasyon formülünü yaz ¦  ¦ Sıcaklık oranını özgül hacim farkıyla çarpıp alt sınıra ekle}}
 
 ## Sınavda nasıl çıkar?
 

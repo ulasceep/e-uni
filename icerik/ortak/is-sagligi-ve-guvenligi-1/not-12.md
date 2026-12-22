@@ -109,7 +109,7 @@ ABD Ulusal İş Sağlığı ve Güvenliği Enstitüsü (NIOSH) tarafından geli�
 **önerilen ağırlık sınırını (RWL)** hesaplar. RWL, sağlıklı çalışanların büyük çoğunluğunun bel rahatsızlığı riskinde artış olmadan belirli bir süre
 boyunca kaldırabileceği yük ağırlığıdır.
 
-**RWL = LC × HM × VM × DM × AM × FM × CM**
+**RWL = LC × HM × VM × DM × AM × FM × CM** {{neden: Yük sabitini altı ergonomik düzeltme çarpanıyla çarp}}
 
 | Simge | Anlam | Formül |
 |---|---|---|
@@ -137,12 +137,12 @@ yöntemde üst sınırlar tanımlanmıştır ve bu sınırların dışında ilgi
 
 Bir depoda çalışan, 15 kg'lık bir koliyi şu koşullarda kaldırmaktadır: H = 40 cm, V = 50 cm, D = 60 cm, A = 30°. Tablodan FM = 0,85 ve CM = 0,95 bulunmuştur.
 
-- HM = 25 / 40 = 0,625
-- VM = 1 − 0,003 × |50 − 75| = 1 − 0,075 = 0,925
-- DM = 0,82 + 4,5 / 60 = 0,82 + 0,075 = 0,895
-- AM = 1 − 0,0032 × 30 = 1 − 0,096 = 0,904
-- RWL = 23 × 0,625 × 0,925 × 0,895 × 0,904 × 0,85 × 0,95 ≈ **8,69 kg**
-- LI = 15 / 8,69 ≈ **1,73**
+- HM = 25 / 40 = 0,625 {{neden: Yatay uzaklığı NIOSH yatay çarpan formülüne yerleştir}}
+- VM = 1 − 0,003 × |50 − 75| = 1 − 0,075 = 0,925 {{neden: Dikey yüksekliği NIOSH dikey çarpan formülüne yerleştir}}
+- DM = 0,82 + 4,5 / 60 = 0,82 + 0,075 = 0,895 {{neden: Kaldırma mesafesini NIOSH mesafe çarpanı formülüne yerleştir}}
+- AM = 1 − 0,0032 × 30 = 1 − 0,096 = 0,904 {{neden: Gövde dönme açısını NIOSH asimetri çarpanı formülüne yerleştir}}
+- RWL = 23 × 0,625 × 0,925 × 0,895 × 0,904 × 0,85 × 0,95 ≈ **8,69 kg** {{neden: Yük sabiti ve bulunan tüm çarpanları RWL denkleminde çarp}}
+- LI = 15 / 8,69 ≈ **1,73** {{neden: Kaldırma indeksi için gerçek yükü önerilen ağırlık sınırına böl}}
 
 LI 1'den büyük olduğu için iş risklidir. Hangi çarpanın RWL'yi en çok düşürdüğüne bakılır: en küçük çarpan HM'dir (0,625). Yükün vücuda
 yaklaştırılması (H'nin azaltılması), kolinin daha yüksek bir yüzeyden alınması (V'nin 75 cm'ye yaklaştırılması) ve gövde dönmesini gerektirmeyen
