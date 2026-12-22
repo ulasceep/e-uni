@@ -150,6 +150,7 @@ export default async function DersNotu({ params }: P) {
             <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600">{hafta.ogrenmeHedefleri.map((o) => <li key={o}>{o}</li>)}</ul>
             {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="btn-ana mt-4 w-full text-sm">Testi çöz</Link>}
             <Link href={dersHref} className="btn-cerceve mt-2 w-full text-sm">Tüm haftalar</Link>
+            {hafta.not && <Link href={`/icerik-ilkeleri?adres=${encodeURIComponent(`${ders.ad}, ${no}. hafta`)}#bildir`} className="mt-4 block text-center text-xs font-semibold text-slate-500 hover:text-mavi-700 hover:underline">Bu notta hata var</Link>}
           </div>
         </aside>
       </div>

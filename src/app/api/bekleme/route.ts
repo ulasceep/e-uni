@@ -12,6 +12,7 @@ const Istek = z.object({
   universite: z.string().refine((u) => UNI.has(u), "Üniversiteni listeden seç."),
   bolum: z.string().refine((b) => BOLUM.has(b), "Bölümünü listeden seç."),
   izin: z.literal(true, { message: "E-posta izni gerekli." }),
+  pilot: z.boolean().default(false),
 });
 
 /** "Çok yakında" sayfasındaki bekleme listesine kayıt (site kapalıyken de açık; IP başına sınırlı) */
@@ -23,6 +24,8 @@ export async function POST(req: Request) {
     await sql()`
       insert into bekleme_listesi (eposta, universite, bolum) values (${s.data.eposta}, ${s.data.universite}, ${s.data.bolum})
       on conflict (eposta) do update set universite = excluded.universite, bolum = excluded.bolum`;
+    // Güncelleme 25 kurulmadıysa deneme isteği yazılamaz ama listeye katılım bozulmaz
+    if (s.data.pilot) await sql()`update bekleme_listesi set pilot = true where eposta = ${s.data.eposta}`.catch((e) => console.error("Bekleme pilot:", e));
   } catch (e) {
     console.error("Bekleme listesi:", e);
     return NextResponse.json({ hata: "Şu an kaydedilemedi, biraz sonra tekrar dene." }, { status: 500 });

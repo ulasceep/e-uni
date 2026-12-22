@@ -2,10 +2,11 @@
 
 import { useState } from "react";
 import AramaliSecim, { type Secenek } from "@/components/AramaliSecim";
+import BeklemeAnketi from "./BeklemeAnketi";
 
 /** Açılış öncesi bekleme listesi: okul, bölüm ve e-posta; açılışta haber verilir */
 export default function BeklemeFormu({ universiteler, bolumler }: { universiteler: Secenek[]; bolumler: Secenek[] }) {
-  const [f, setF] = useState({ eposta: "", universite: "", bolum: "", izin: false });
+  const [f, setF] = useState({ eposta: "", universite: "", bolum: "", izin: false, pilot: false });
   const [durum, setDurum] = useState<"" | "gonderiliyor" | "tamam">("");
   const [hata, setHata] = useState("");
 
@@ -23,9 +24,10 @@ export default function BeklemeFormu({ universiteler, bolumler }: { universitele
 
   if (durum === "tamam") {
     return (
-      <div role="status" className="kart mt-10 w-full text-left">
-        <p className="font-bold text-mavi-900">Listeye eklendin</p>
+      <div className="kart mt-10 w-full text-left">
+        <p role="status" className="font-bold text-mavi-900">Listeye eklendin</p>
         <p className="mt-1 text-sm text-slate-600">Açılış günü ve bölümünün dersleri hazır olduğunda {f.eposta} adresine haber vereceğiz.</p>
+        <BeklemeAnketi />
       </div>
     );
   }
@@ -45,6 +47,10 @@ export default function BeklemeFormu({ universiteler, bolumler }: { universitele
       <label className="flex items-start gap-2 text-sm text-slate-600">
         <input type="checkbox" required checked={f.izin} onChange={(e) => setF((x) => ({ ...x, izin: e.target.checked }))} className="mt-0.5 h-4 w-4 accent-mavi-500" />
         <span>Açılış duyurusu için bu e-posta adresime yalnızca e-üni&apos;den e-posta gönderilmesine izin veriyorum. Bilgilerim başka amaçla kullanılmaz. <a href="/kvkk" target="_blank" className="font-semibold underline">Aydınlatma metni</a></span>
+      </label>
+      <label className="flex items-start gap-2 text-sm text-slate-600">
+        <input type="checkbox" checked={f.pilot} onChange={(e) => setF((x) => ({ ...x, pilot: e.target.checked }))} className="mt-0.5 h-4 w-4 accent-mavi-500" />
+        <span>Açılıştan önce siteyi ücretsiz denemek istiyorum; deneme daveti için de bana yazabilirsiniz. (isteğe bağlı)</span>
       </label>
       <button type="submit" disabled={durum === "gonderiliyor"} className="btn-ana w-full">{durum === "gonderiliyor" ? "Kaydediliyor…" : "Listeye katıl"}</button>
       {hata && <p role="alert" className="rounded-2xl bg-pembe px-3 py-2 text-sm text-pembe-koyu">{hata}</p>}

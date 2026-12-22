@@ -15,6 +15,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${site}/kayit`, changeFrequency: "monthly", priority: 0.6 },
     ...rehber.map((y) => ({ url: `${site}${y}`, changeFrequency: "weekly" as const, priority: y === "/rehber" ? 0.8 : 0.6 })),
     { url: `${site}/akademisyen`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${site}/ornek-ders`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${site}/icerik-ilkeleri`, changeFrequency: "yearly", priority: 0.3 },
     { url: `${site}/kvkk`, changeFrequency: "yearly", priority: 0.2 },
     { url: `${site}/sozlesme`, changeFrequency: "yearly", priority: 0.2 },
   ];

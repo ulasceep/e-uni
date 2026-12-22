@@ -5,13 +5,15 @@ import { usePathname } from "next/navigation";
 
 const SEKMELER = [
   { href: "/admin", ad: "Genel bakış" },
+  { href: "/admin/basvuru", ad: "Başvuru paneli" },
+  { href: "/admin/rapor", ad: "Kanıt raporu" },
   { href: "/admin/ziyaretciler", ad: "Ziyaretçiler" },
   { href: "/admin/ogrenciler", ad: "Öğrenciler" },
   { href: "/admin/odemeler", ad: "Ödemeler" },
   { href: "/admin/paketler", ad: "Paketler" },
   { href: "/admin/icerik", ad: "İçerik" },
   { href: "/admin/istekler", ad: "İstekler" },
-  { href: "/admin/hatalar", ad: "Soru hataları" },
+  { href: "/admin/hatalar", ad: "Hata ve telif" },
   { href: "/admin/bekleme", ad: "Bekleme listesi" },
   { href: "/admin/satis", ad: "Satış" },
   { href: "/admin/indirim", ad: "İndirim kodları" },

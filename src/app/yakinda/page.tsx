@@ -58,7 +58,9 @@ export default function Yakinda() {
           bolumler={katalogBolumleri.map((b) => ({ deger: b.id, ad: b.ad, etiket: b.duzey === "onlisans" ? "Önlisans" : "Lisans" })).sort((a, b) => a.ad.localeCompare(b.ad, "tr"))}
         />
 
-        <ul className="mt-12 grid w-full gap-3 text-left sm:grid-cols-2">
+        <a href="/ornek-ders" className="btn-cerceve mt-8">Örnek dersi incele: Matematik I, 1. hafta</a>
+
+        <ul className="mt-8 grid w-full gap-3 text-left sm:grid-cols-2">
           {OZELLIKLER.map(([simge, baslik, metin]) => (
             <li key={baslik} className="kart flex gap-3 p-4">
               <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-mavi-600"><Ikon ad={simge} /></span>

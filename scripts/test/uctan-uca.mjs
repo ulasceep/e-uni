@@ -43,7 +43,7 @@ const kayitVerisi = { ad: "Test", soyad: "Öğrenci", eposta, sifre, universite:
 const ctx = await request.newContext({ baseURL: SITE, maxRedirects: 0 });
 const anonim = await request.newContext({ baseURL: SITE, maxRedirects: 0 });
 // Önceki koşulardan kalan hız sayaçları testleri engellemesin
-await sql`delete from hiz_sayaclari where anahtar like 'hata-eposta%' or anahtar like 'bekleme%'`;
+await sql`delete from hiz_sayaclari where anahtar like 'hata-eposta%' or anahtar like 'bekleme%' or anahtar like 'anket%' or anahtar like 'icerik-bildirimi%'`;
 
 console.log("\nGiriş ve kayıt");
 await test("Giriş yapmadan panel açılmaz, girişe yönlendirir", async () => {
@@ -330,6 +330,50 @@ await test("Not sonu kontrol soruları deftere işlenir", async () => {
   esit((await r.json()).yanlis, 3, "yanlış sayısı");
   const [k] = await sql`select ders_id from yanlis_defteri where soru_id = ${sorular[0].id} and kullanici_id = (select id from auth.users where email = ${eposta})`;
   esit(k?.ders_id, dersId, "defterdeki ders kimliği (katalog)");
+});
+
+console.log("\nKanıt: örnek ders, anketler, bildirim, not tahmini");
+await test("Örnek ders ve içerik ilkeleri girişsiz açılır", async () => {
+  const r = await anonim.get("/ornek-ders");
+  esit(r.status(), 200, "örnek ders");
+  dogru((await r.text()).includes("Sayılar, Eşitsizlikler"), "örnek ders içeriği yok");
+  esit((await anonim.get("/icerik-ilkeleri?adres=Matematik")).status(), 200, "içerik ilkeleri");
+});
+await test("Bekleme anketi isimsiz kaydedilir, deneme isteği listeye yazılır, geçersiz cevap reddedilir", async () => {
+  esit((await anonim.post("/api/bekleme", { data: { eposta: `pilot${no}@ornek.com`, universite: "Hitit Üniversitesi", bolum: "hemsirelik", izin: true, pilot: true } })).status(), 200, "pilot kaydı");
+  esit((await sql`select pilot from bekleme_listesi where eposta = ${`pilot${no}@ornek.com`}`)[0].pilot, true, "pilot işareti");
+  esit((await anonim.post("/api/anket", { data: { tur: "bekleme", yollar: ["slayt"], odeme: "600" } })).status(), 200, "anket");
+  esit((await anonim.post("/api/anket", { data: { tur: "bekleme", yollar: ["uydurma"], odeme: "600" } })).status(), 400, "geçersiz seçenek");
+  esit((await anonim.post("/api/anket", { data: { tur: "memnuniyet", uzuntu: "cok" } })).status(), 401, "girişsiz memnuniyet");
+});
+await test("Telif bildirimi iletişim bilgisi ister ve yönetimde kapatılır; öğrenci kapatamaz", async () => {
+  esit((await anonim.post("/api/icerik-bildirimi", { data: { tur: "telif", aciklama: "Kitabımdan alınmış bölüm" } })).status(), 400, "iletişimsiz telif");
+  const metin = `Kitabımdan alınmış bölüm ${no}`;
+  esit((await anonim.post("/api/icerik-bildirimi", { data: { tur: "telif", aciklama: metin, ad: "Yazar", eposta: "yazar@ornek.com" } })).status(), 200, "telif bildirimi");
+  const [b] = await sql`select id from icerik_bildirimleri where aciklama = ${metin}`;
+  esit((await ctx2.post("/api/admin/icerik-bildirimi", { data: { id: b.id, durum: "kapali" } })).status(), 401, "öğrenci kapatması");
+  esit((await ctx2.post("/api/admin/basvuru", { data: { anahtar: "telif", deger: "x" } })).status(), 401, "öğrencinin başvuru kaydı");
+  dogru((await (await ctx.get("/admin/hatalar")).text()).includes(metin), "yönetimde görünmüyor");
+  esit((await ctx.post("/api/admin/icerik-bildirimi", { data: { id: b.id, durum: "kapali" } })).status(), 200, "yönetici kapatması");
+  dogru((await (await ctx.get("/admin/rapor")).text()).includes("Ödeme isteği"), "kanıt raporu açılmadı");
+  esit((await ctx.post("/api/admin/basvuru", { data: { anahtar: "butce", kalemler: [{ ad: "Sunucu", gerekce: "12 ay", tutar: 12000 }] } })).status(), 200, "bütçe kaydı");
+  esit((await ctx.post("/api/admin/basvuru", { data: { anahtar: "uydurma", deger: "x" } })).status(), 400, "bilinmeyen alan");
+  dogru((await (await ctx.get("/admin/basvuru")).text()).includes("BİGG başvuru paneli"), "başvuru paneli açılmadı");
+});
+await test("Gerçek not yalnızca geçmiş sınava girilir; tahmin sınavdan sonraki cevapları saymaz", async () => {
+  const [{ id: kim }] = await sql`select id from auth.users where email = ${eposta}`;
+  const ekle = async (gun) => (await sql`insert into sinav_takvimi (kullanici_id, ders_id, tur, tarih, haftalar) values (${kim}, ${dersId}, 'vize', now() + make_interval(days => ${gun}), ${[1]}::smallint[]) returning id`)[0].id;
+  const [gelecek, gecmis] = [await ekle(5), await ekle(-1)];
+  dogru((await (await ctx.get("/takvim")).text()).includes("Tahmini notun"), "yaklaşan sınavda tahmin yok");
+  esit((await ctx.patch("/api/takvim", { data: { id: gelecek, not: 70 } })).status(), 404, "gelecek sınava not");
+  esit((await ctx.patch("/api/takvim", { data: { id: gecmis, not: 170 } })).status(), 400, "aralık dışı not");
+  esit((await ctx2.patch("/api/takvim", { data: { id: gecmis, not: 70 } })).ok(), false, "başkasının sınavı");
+  let r = await ctx.patch("/api/takvim", { data: { id: gecmis, not: 70 } });
+  esit(r.status(), 200, "not kaydı");
+  esit((await r.json()).tahmin, null, "bugünkü cevaplar dünkü sınavın tahminine girmemeli");
+  await sql`update sinavlar set teslim = teslim - interval '3 days' where kullanici_id = ${kim}`;
+  r = await (await ctx.patch("/api/takvim", { data: { id: gecmis, not: 70 } })).json();
+  dogru(r.tahmin !== null && r.tahmin < 40, `hepsi yanlış çözülen haftanın tahmini düşük olmalı (gelen ${r.tahmin})`);
 });
 
 console.log("\nHata takibi ve zamanlanmış görevler");

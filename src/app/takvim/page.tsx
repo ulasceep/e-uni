@@ -8,6 +8,9 @@ import { adminMi, bolumErisimi, uyelikGerekli } from "@/lib/uyelik";
 import { ogrencininDersleri } from "@/lib/okulMufredati";
 import { gunAdi, trGun, trSaat } from "@/lib/zaman";
 import { GorevSatiri, SinavEkleFormu, SinavSilDugmesi } from "./Bilesenler";
+import NotGir from "./NotGir";
+import { notBekleyenler, sinavTahminleri } from "@/lib/sinavTahmini";
+import { TAHMIN_ICIN_SORU } from "@/lib/tahmin";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Sınav takvimi ve çalışma planı · e-üni", robots: { index: false } };
@@ -28,6 +31,8 @@ export default async function TakvimSayfasi() {
   const oturum = await uyelikGerekli("/takvim");
   const bugun = trGun();
   const [plan, dersler, hazirIdler] = await Promise.all([planOlustur(oturum.kullaniciId), tumDersler(), mufredatliDersIdleri()]);
+  const [tahminler, notsuz] = await Promise.all([sinavTahminleri(oturum.kullaniciId, plan.sinavlar), notBekleyenler(oturum.kullaniciId)]);
+  const dersAdi = new Map(dersler.map((d) => [d.id, d.ad]));
   const erisilen = adminMi(oturum) ? dersler : await ogrencininDersleri(oturum.profil, dersler.filter((d) => d.bolumId === oturum.profil.bolumId));
   const secenekDersler = await Promise.all(
     erisilen
@@ -48,6 +53,10 @@ export default async function TakvimSayfasi() {
         Sınavlarını ekle; zayıf olduğun haftaları öne alan günlük bir plan hazırlayayım. Test çözdükçe ve konulara baktıkça görevler kendiliğinden tamamlanır.
       </p>
 
+      {notsuz.length > 0 && (
+        <NotGir sinavlar={notsuz.map((s) => ({ id: s.id, ad: `${dersAdi.get(s.dersId) ?? "Ders"} ${SINAV_TURLERI[s.tur].toLocaleLowerCase("tr-TR")}`, tarih: gunAdi(trGun(s.tarih), { day: "numeric", month: "long" }) }))} />
+      )}
+
       {/* Yaklaşan sınavlar */}
       <section className="mt-8">
         {plan.sinavlar.length > 0 && (
@@ -55,6 +64,7 @@ export default async function TakvimSayfasi() {
             {plan.sinavlar.map((s) => {
               const st = geriSayimStili(s.kalanGun);
               const k = kalanMetni(s.kalanGun);
+              const t = tahminler.get(s.id);
               const oran = s.ilerleme.toplam ? Math.round((s.ilerleme.tamam / s.ilerleme.toplam) * 100) : 0;
               return (
                 <li key={s.id} className={`relative overflow-hidden rounded-3xl border bg-yuzey p-5 shadow-kart ${st.zemin}`}>
@@ -77,6 +87,16 @@ export default async function TakvimSayfasi() {
                     <div className="mt-1 h-2 overflow-hidden rounded-full bg-mavi-50">
                       <div className="h-full rounded-full bg-mavi-500 transition-[width]" style={{ width: `${Math.max(oran, 3)}%` }} />
                     </div>
+                  </div>
+                  <div className="mt-4 border-t border-mavi-100 pt-3 text-sm">
+                    {t ? (
+                      <>
+                        <p className="flex items-baseline justify-between gap-2"><span className="font-bold">Tahmini notun</span><span><b className="text-xl tabular-nums text-mavi-700">{t.puan}</b> <span className="tabular-nums text-slate-500">({t.alt}–{t.ust})</span></span></p>
+                        {t.oncelik.kazanc > 0 && <p className="mt-1 text-slate-600">En çok {t.oncelik.hafta}. hafta kazandırır: iyi öğrenirsen yaklaşık +{t.oncelik.kazanc} puan.</p>}
+                      </>
+                    ) : (
+                      <p className="text-slate-600">Bu haftalardan {TAHMIN_ICIN_SORU} soru çözünce not tahminini göreceksin.</p>
+                    )}
                   </div>
                 </li>
               );
@@ -147,6 +167,7 @@ export default async function TakvimSayfasi() {
           <ul className="mt-2 space-y-1.5 text-sm text-slate-600">
             <li>• Zorlandığın ve henüz başlamadığın haftalar öne alınır; önce konu, sonra test.</li>
             <li>• İyi olduğun haftalar sona doğru hızlı tekrarla pekiştirilir.</li>
+            <li>• Not tahmini, çözdüğün sorulardan hesaplanır: eski cevapların etkisi zamanla azalır, şansla doğru yapma payı düşülür. Kesin sonuç değildir; sınavdan sonra notunu girersen tahmin gelişir.</li>
             <li>• Sınavdan önceki son gün tüm konulardan genel deneme çözersin.</li>
             <li>• Yapamadığın görevler bir sonraki güne kayar; plan her gün yeniden hesaplanır.</li>
           </ul>

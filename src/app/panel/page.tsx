@@ -12,6 +12,8 @@ import { SINAV_TURLERI, planOlustur } from "@/lib/calismaPlani";
 import { defterOzeti } from "@/lib/yanlisDefteri";
 import { trGun } from "@/lib/zaman";
 import YorumFormu from "@/components/yorum/YorumFormu";
+import KisaAnket from "@/components/anket/KisaAnket";
+import { UZUNTU } from "@/lib/anket";
 import { dersSecimi } from "@/lib/okulMufredati";
 import { paketDersleriKilitli } from "@/lib/dersErisimi";
 import { kendiYorumum, kisaAd, YORUM_ICIN_SINAV } from "@/lib/yorumlar";
@@ -50,6 +52,9 @@ export default async function PanelSayfasi() {
   const siradaki = plan?.sinavlar[0];
   const dersAdi = new Map(dersler.map((d) => [d.id, d]));
   const biten = sinavlar.filter((s) => s.durum === "bitti" && s.sonuclar);
+  // Memnuniyet anketi: siteyi gerçekten kullanmış (en az 3 sınav bitirmiş) öğrenciye bir kez (Güncelleme 25 yoksa sorulmaz)
+  const anketSor = !adminMi(oturum) && biten.length >= 3
+    && (await sql()`select 1 from anketler where kullanici_id = ${oturum.kullaniciId} and tur = 'memnuniyet'`.then((r) => r.length === 0).catch(() => false));
   const puanlar = biten.map((s) => ({ s, p: toplamPuan(s.sonuclar!).yuzde }));
   const ortalama = puanlar.length ? Math.round(puanlar.reduce((t, x) => t + x.p, 0) / puanlar.length) : null;
 
@@ -199,6 +204,10 @@ export default async function PanelSayfasi() {
           </ul>
         )}
       </section>
+
+      {anketSor && (
+        <KisaAnket tur="memnuniyet" alan="uzuntu" soru="e-üni'yi artık kullanamasan ne hissederdin?" secenekler={UZUNTU} metinSorusu="En çok ne işine yarıyor, ne eksik?" tesekkur="Teşekkürler, cevabın ekibe ulaştı." />
+      )}
 
       {/* Gerçek öğrenci yorumu: kimliği doğrulanmış ve siteyi kullanmış (sınav bitirmiş) öğrenciden istenir */}
       {oturum.profil && !adminMi(oturum) && (yorum || biten.length >= YORUM_ICIN_SINAV) && (await kimlikVarMi(oturum.kullaniciId)) && (

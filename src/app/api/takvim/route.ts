@@ -3,6 +3,7 @@ import { z } from "zod";
 import { dersGetir, mufredatGetir } from "@/lib/depo";
 import { SINAV_TURLERI, takvimGetir, takvimdenSil, takvimeEkle } from "@/lib/calismaPlani";
 import { bolumErisimi, erisimVarMi, oturumGetir } from "@/lib/uyelik";
+import { gercekNotKaydet } from "@/lib/sinavTahmini";
 import { gunFarki, trGun, trTarihSaat } from "@/lib/zaman";
 
 const Ekle = z.object({
@@ -42,6 +43,18 @@ export async function POST(req: Request) {
   if (mevcut.length >= 40) return NextResponse.json({ hata: "Takviminde çok fazla sınav var; geçmiş olanları sil." }, { status: 429 });
   const id = await takvimeEkle(y.oturum.kullaniciId, { dersId: ders.id, tur: v.tur, tarih: trTarihSaat(v.gun, v.saat), haftalar: gecerli.sort((a, b) => a - b) });
   return NextResponse.json({ id });
+}
+
+const Not = z.object({ id: z.string().uuid(), not: z.number().int().min(0).max(100) });
+
+// Geçmiş bir sınavın gerçek notunu kaydeder; o sınav için yapılmış tahminle birlikte döner
+export async function PATCH(req: Request) {
+  const y = await yetkili();
+  if ("hata" in y) return y.hata;
+  const s = Not.safeParse(await req.json().catch(() => null));
+  if (!s.success) return NextResponse.json({ hata: "Notunu 0 ile 100 arasında yaz." }, { status: 400 });
+  const r = await gercekNotKaydet(y.oturum.kullaniciId, s.data.id, s.data.not);
+  return r ? NextResponse.json(r) : NextResponse.json({ hata: "Sınav bulunamadı ya da henüz yapılmadı." }, { status: 404 });
 }
 
 // Takvimden sınav siler: /api/takvim?id=...

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { sql } from "@/lib/db";
 import HataListesi from "./HataListesi";
+import BildirimListesi from "./BildirimListesi";
 
 export const metadata: Metadata = { title: "Soru hataları · Yönetim · e-üni", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -15,8 +16,20 @@ export default async function HatalarSayfasi() {
     group by h.soru_id, s.ders_id, s.hafta, s.zorluk, s.metin
     order by bool_or(h.durum = 'acik') desc, count(*) desc, max(h.olusturulma) desc
     limit 300`.catch(() => null);
+  const bildirimler = await sql()<{ id: string; tur: "hata" | "telif"; adres: string; aciklama: string; ad: string; eposta: string; durum: string; olusturulma: Date }[]>`
+    select id, tur, adres, aciklama, ad, eposta, durum, olusturulma from icerik_bildirimleri
+    order by durum = 'acik' desc, tur = 'telif' desc, olusturulma desc limit 200`.catch(() => null);
   return (
     <div className="space-y-6">
+      <div className="kart">
+        <h2 className="baslik text-2xl">Ders notu ve telif bildirimleri</h2>
+        <p className="mt-2 max-w-3xl text-sm text-slate-600">“İçerik ilkeleri” sayfasındaki formdan gelir. Telif bildirimlerinde sonucu e-posta ile kişiye yaz, sonra kapat.</p>
+        {bildirimler === null ? (
+          <p className="mt-4 text-sm text-pembe-koyu">Tablo bulunamadı. Supabase SQL Editor&apos;da <b>25-guncelleme-anket-tahmin-bildirim.sql</b> dosyasını çalıştırın.</p>
+        ) : (
+          <BildirimListesi satirlar={bildirimler.map(({ olusturulma, ...b }) => ({ ...b, tarih: olusturulma.toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "long" }) }))} />
+        )}
+      </div>
       <div className="kart">
         <h2 className="baslik text-2xl">Soru hata bildirimleri</h2>
         <p className="mt-2 max-w-3xl text-sm text-slate-600">

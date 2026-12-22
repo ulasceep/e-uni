@@ -4,11 +4,11 @@ import { OTURUM_CEREZI } from "@/lib/supabase/ayar";
 import { ONIZLEME_CEREZI, onizlemeCerezi, onizlemeSifresi, sabitZamanliEsit } from "@/lib/onizleme";
 
 // Giriş gerektirmeyen sayfalar
-const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth", "/eposta-iptal", "/rehber", "/akademisyen"];
+const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth", "/eposta-iptal", "/rehber", "/akademisyen", "/icerik-ilkeleri", "/ornek-ders"];
 const ACIK_API = ["/api/kayit", "/api/giris", "/api/giris/dogrula", "/api/giris/yeniden", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum", "/api/eposta-iptal", "/api/onizleme"];
 // Tarayıcının kendiliğinden (çerez/şifre olmadan) istediği dosyalar ve zamanlanmış görevler.
 // Zamanlanmış görevler kendi gizli anahtarıyla (CRON_SECRET) korunur.
-const HER_ZAMAN_ACIK = ["/manifest.webmanifest", "/sw.js", "/robots.txt", "/sitemap.xml", "/api/ziyaret", "/api/bekleme", "/api/bekleme-iptal"];
+const HER_ZAMAN_ACIK = ["/manifest.webmanifest", "/sw.js", "/robots.txt", "/sitemap.xml", "/api/ziyaret", "/api/bekleme", "/api/bekleme-iptal", "/api/anket", "/api/icerik-bildirimi"];
 const herZamanAcikMi = (yol: string) => HER_ZAMAN_ACIK.includes(yol) || yol.startsWith("/api/cron/");
 
 function acikMi(yol: string) {
@@ -102,8 +102,9 @@ export async function middleware(req: NextRequest) {
   // Açılış öncesi mod: SITE_SIFRESI tanımlıysa ziyaretçiler "Çok yakında" sayfasını görür (şifre penceresi çıkmaz).
   // Ekip /onizleme adresinde şifreyi bir kez girer; tarayıcıya 30 günlük önizleme çerezi yazılır ve site tamamen açılır.
   const siteSifresi = onizlemeSifresi();
-  // KVKK aydınlatma metni, "Çok yakında" sayfasındaki bekleme listesi formu için önizlemede de açık kalır
-  const kapiDisi = ["/api/odeme/bildirim", "/api/onizleme", "/kvkk"].includes(req.nextUrl.pathname);
+  // KVKK aydınlatma metni, "Çok yakında" sayfasındaki bekleme listesi formu için önizlemede de açık kalır.
+  // Örnek ders ve içerik ilkeleri, açılıştan önce ürünü gösterebilmek için açıktır.
+  const kapiDisi = ["/api/odeme/bildirim", "/api/onizleme", "/kvkk", "/ornek-ders", "/icerik-ilkeleri"].includes(req.nextUrl.pathname);
   if (siteSifresi && !kapiDisi && !herZamanAcikMi(req.nextUrl.pathname)) {
     const beklenenCerez = await onizlemeCerezi(siteSifresi);
     const cerezVar = req.cookies.get(ONIZLEME_CEREZI)?.value === beklenenCerez;
