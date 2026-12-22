@@ -9,7 +9,7 @@
 * 100 J
 - 25 J
 - 200 J
-> ΔU = mgh = 2 · 10 · 5 = 100 J.
+> ΔU = mgh = 2 · 10 · 5 = 100 J. {{neden: Yer çekimi potansiyel enerji değişimi formülünü uygula}}
 
 ? coktan
 20 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı nedir? (g = 10 m/s², hava direnci yok)
@@ -18,7 +18,7 @@
 - 200 m/s
 * 20 m/s
 - 14 m/s
-> mgh = ½mv² ⇒ v = √(2gh) = √400 = 20 m/s.
+> mgh = ½mv² ⇒ v = √(2gh) = √400 = 20 m/s. {{neden: Başlangıç potansiyel enerjisini yerdeki kinetik enerjiye eşitle ¦ Kütleleri sadeleştirip hızı karekök alarak yalnız bırak}}
 
 ? coktan
 Aşağıdakilerden hangisi korunumsuz bir kuvvettir?
@@ -36,7 +36,7 @@ k = 200 N/m olan bir yay 0,1 m sıkıştırılmıştır. Yayda depolanan enerji 
 - 2 J
 - 10 J
 - 0,5 J
-> U = ½kx² = ½ · 200 · 0,01 = 1 J.
+> U = ½kx² = ½ · 200 · 0,01 = 1 J. {{neden: Yay potansiyel enerjisi formülünde değerleri yerine koy}}
 
 ? coktan
 Sürtünmesiz bir rampanın 5 m yüksekliğindeki tepesinden durgun bırakılan cismin tabandaki hızı nedir? (g = 10 m/s²)
@@ -45,7 +45,7 @@ Sürtünmesiz bir rampanın 5 m yüksekliğindeki tepesinden durgun bırakılan 
 - 50 m/s
 - 7 m/s
 - Rampanın şekline bağlıdır
-> mgh = ½mv² ⇒ v = √100 = 10 m/s; korunumlu kuvvetlerde sonuç yoldan bağımsızdır.
+> mgh = ½mv² ⇒ v = √100 = 10 m/s; korunumlu kuvvetlerde sonuç yoldan bağımsızdır. {{neden: Mekanik enerji korunumundan potansiyeli kinetik enerjiye eşitle ¦ Kütleleri sadeleştirip karekök alarak hızı bul}}
 
 ? coktan
 Korunumlu bir kuvvetin kapalı bir yol boyunca yaptığı iş nedir?
@@ -63,7 +63,7 @@ Mekanik enerji neyin toplamıdır?
 - Momentum ve kinetik enerji
 * Kinetik ve potansiyel enerji
 - Isı ve iş
-> E = K + U.
+> E = K + U. {{neden: Mekanik enerjiyi kinetik ve potansiyel enerji toplamı olarak yaz}}
 
 ? dy
 Yer çekimi potansiyel enerjisinin sıfır olduğu seviye keyfi seçilebilir.
@@ -77,17 +77,17 @@ Sürtünmeli bir sistemde mekanik enerji korunur.
 
 ? klasik
 3 kg'lık bir top 10 m yükseklikten serbest bırakılıyor (g = 10 m/s²). Yere çarpma hızını enerji korunumuyla bulunuz ve 5 m yükseklikteki kinetik ve potansiyel enerjilerini hesaplayınız.
-= Başta E = mgh = 300 J. Yerde ½mv² = 300 ⇒ v = √200 ≈ 14,1 m/s. 5 m'de U = 150 J, K = 300 − 150 = 150 J. Puanlama: toplam enerji 2, çarpma hızı 4, 5 m'deki enerjiler 4.
+= Başta E = mgh = 300 J. Yerde ½mv² = 300 ⇒ v = √200 ≈ 14,1 m/s. 5 m'de U = 150 J, K = 300 − 150 = 150 J. Puanlama: toplam enerji 2, çarpma hızı 4, 5 m'deki enerjiler 4. {{neden: Toplam mekanik enerjiyi bulup yerdeki kinetik enerjiye eşitle ¦ Kütleyi yerine koyup karekök alarak çarpma hızını bul ¦ Ara yükseklikte potansiyeli bulup toplam enerjiden çıkar}}
 > Hava direnci yoksa mekanik enerji her noktada aynıdır.
 
 ? klasik
 k = 500 N/m'lik bir yay 0,2 m sıkıştırılıp 1 kg'lık bloğu sürtünmesiz yatay yüzeyde fırlatıyor. Bloğun hızını bulunuz.
-= ½kx² = ½mv² ⇒ ½ · 500 · 0,04 = ½ · 1 · v² ⇒ 10 = v²/2 ⇒ v = √20 ≈ 4,47 m/s. Puanlama: enerji denklemi 5, hesap 3, sonuç 2.
+= ½kx² = ½mv² ⇒ ½ · 500 · 0,04 = ½ · 1 · v² ⇒ 10 = v²/2 ⇒ v = √20 ≈ 4,47 m/s. Puanlama: enerji denklemi 5, hesap 3, sonuç 2. {{neden: Yay potansiyel enerjisini kinetik enerjiye eşitle ¦ Yay sabiti, sıkışma ve kütleyi yerine koy ¦ Sayısal çarpımları sadeleştir ¦ Hızın karesini yalnız bırakıp karekök al}}
 > Yayda depolanan potansiyel enerji tamamen kinetik enerjiye dönüşür.
 
 ? klasik
 2 m uzunluğundaki ipin ucundaki sarkaç topu, ip yatay konumdayken durgun bırakılıyor. En alt noktadaki hızını bulunuz (g = 10 m/s²).
-= Düşme yüksekliği h = L = 2 m. v = √(2gh) = √40 ≈ 6,32 m/s. Puanlama: yükseklik 4, enerji korunumu 4, sonuç 2.
+= Düşme yüksekliği h = L = 2 m. v = √(2gh) = √40 ≈ 6,32 m/s. Puanlama: yükseklik 4, enerji korunumu 4, sonuç 2. {{neden: Düşme yüksekliğini ip boyuna eşitleyip enerji korunumuyla hızı bul}}
 > İp gerilmesi harekete dik olduğundan iş yapmaz; enerji korunur.
 
 ? klasik
@@ -97,7 +97,7 @@ Korunumlu ve korunumsuz kuvvetleri tanımlayınız; her birine ikişer örnek ve
 
 ? klasik
 Bir kutu 15 m/s hızla sürtünmesiz bir rampadan yukarı kaymaya başlıyor. Kutunun çıkabileceği en büyük yüksekliği bulunuz (g = 10 m/s²).
-= ½mv² = mgh ⇒ h = v²/(2g) = 225/20 = 11,25 m. Puanlama: enerji denklemi 5, sonuç 5.
+= ½mv² = mgh ⇒ h = v²/(2g) = 225/20 = 11,25 m. Puanlama: enerji denklemi 5, sonuç 5. {{neden: Başlangıç kinetik enerjisini tepedeki potansiyel enerjiye eşitle ¦ Kütleleri sadeleştirip yüksekliği yalnız bırak}}
 > Sonuç kütleden ve rampanın eğiminden bağımsızdır.
 
 ? klasik
@@ -114,7 +114,7 @@ Bir kutu 15 m/s hızla sürtünmesiz bir rampadan yukarı kaymaya başlıyor. Ku
 - 4 m
 - 64 m
 * 16 m
-> ½mv² = f · d ⇒ 64 = 4d ⇒ d = 16 m.
+> ½mv² = f · d ⇒ 64 = 4d ⇒ d = 16 m. {{neden: Başlangıç kinetik enerjisini sürtünmenin yaptığı işe eşitle ¦ Kütle, hız ve sürtünme değerlerini yerine koy ¦ Durma mesafesini yalnız bırak}}
 
 ? coktan
 1 kg'lık bir cisim 3 m yüksekliğindeki pürüzlü rampadan durgun bırakılıyor ve tabana 6 m/s ile ulaşıyor. Sürtünmeyle ısıya dönüşen enerji nedir? (g = 10 m/s²)
@@ -123,7 +123,7 @@ Bir kutu 15 m/s hızla sürtünmesiz bir rampadan yukarı kaymaya başlıyor. Ku
 - 18 J
 - 6 J
 - 0
-> Kayıp = mgh − ½mv² = 30 − 18 = 12 J.
+> Kayıp = mgh − ½mv² = 30 − 18 = 12 J. {{neden: Başlangıç potansiyel enerjisinden son kinetik enerjiyi çıkar}}
 
 ? coktan
 k = 800 N/m'lik yay 0,1 m sıkıştırılıp 0,5 kg'lık bir cismi düşey yukarı fırlatıyor. Cisim yayın serbest kaldığı noktadan ne kadar yükselir? (g = 10 m/s², sıkışma payı ihmal)
@@ -132,7 +132,7 @@ k = 800 N/m'lik yay 0,1 m sıkıştırılıp 0,5 kg'lık bir cismi düşey yukar
 - 1,6 m
 - 8 m
 - 0,2 m
-> ½kx² = mgh ⇒ 4 = 5h ⇒ h = 0,8 m.
+> ½kx² = mgh ⇒ 4 = 5h ⇒ h = 0,8 m. {{neden: Yay potansiyel enerjisini yer çekimi potansiyel enerjisine eşitle ¦ Verilen sayısal değerleri denklemde yerine koy ¦ En büyük yüksekliği yalnız bırak}}
 
 ? coktan
 Potansiyel enerji fonksiyonu U(x) = 3x² − 6x (J, x metre) olan bir parçacığa x = 2 m'de etki eden kuvvet nedir?
@@ -141,7 +141,7 @@ Potansiyel enerji fonksiyonu U(x) = 3x² − 6x (J, x metre) olan bir parçacı�
 * −6 N
 - 12 N
 - −12 N
-> F = −dU/dx = −(6x − 6) ⇒ F(2) = −6 N.
+> F = −dU/dx = −(6x − 6) ⇒ F(2) = −6 N. {{neden: Potansiyel enerjinin konuma göre negatif türevini al ¦ Verilen konum değerini kuvvet ifadesinde yerine koy}}
 
 ? coktan
 Aynı U(x) = 3x² − 6x için denge noktası ve türü nedir?
@@ -150,7 +150,7 @@ Aynı U(x) = 3x² − 6x için denge noktası ve türü nedir?
 - x = 0, kararlı denge
 * x = 1 m, kararlı denge
 - Denge noktası yoktur
-> dU/dx = 6x − 6 = 0 ⇒ x = 1. d²U/dx² = 6 > 0 ⇒ minimum ⇒ kararlı.
+> dU/dx = 6x − 6 = 0 ⇒ x = 1. d²U/dx² = 6 > 0 ⇒ minimum ⇒ kararlı. {{neden: Denge noktası için potansiyel enerjinin türevini sıfıra eşitle ¦ Denklemi çözerek denge konumunu bul ¦ İkinci türevi alarak işaretini incele ¦ İkinci türev pozitif olduğundan nokta yerel minimumdur ¦ Potansiyel enerji minimumu kararlı dengeye karşılık gelir}}
 
 ? coktan
 Bir sarkaç topu en alt noktadan 4 m/s ile geçiyor. Çıkabileceği en büyük yükseklik (en alt noktaya göre) nedir? (g = 10 m/s²)
@@ -159,7 +159,7 @@ Bir sarkaç topu en alt noktadan 4 m/s ile geçiyor. Çıkabileceği en büyük 
 - 2 m
 - 0,2 m
 * 0,8 m
-> h = v²/(2g) = 16/20 = 0,8 m.
+> h = v²/(2g) = 16/20 = 0,8 m. {{neden: Enerji korunumundan elde edilen yükseklik formülünü uygula}}
 
 ? dy
 Sürtünmesiz bir sistemde bir cismin bir noktadaki hızı, o noktaya hangi yoldan ulaştığına bağlı değildir.
@@ -173,17 +173,17 @@ F = −dU/dx bağıntısına göre kuvvet, potansiyel enerjinin arttığı yönd
 
 ? klasik
 5 kg'lık bir kutu 4 m yüksekliğindeki bir eğik düzlemin tepesinden durgun bırakılıyor ve tabana 6 m/s ile varıyor. Eğik düzlemin uzunluğu 8 m ise ortalama sürtünme kuvvetini bulunuz (g = 10 m/s²).
-= mgh = 200 J, ½mv² = 90 J ⇒ kayıp 110 J = f · 8 ⇒ f = 13,75 N. Puanlama: enerjiler 4, kayıp 3, sürtünme 3.
+= mgh = 200 J, ½mv² = 90 J ⇒ kayıp 110 J = f · 8 ⇒ f = 13,75 N. Puanlama: enerjiler 4, kayıp 3, sürtünme 3. {{neden: Başlangıç potansiyel ve son kinetik enerjileri bul ¦ Enerji kaybını sürtünmenin yaptığı işe eşitle ¦ Ortalama sürtünme kuvvetini yalnız bırak}}
 > Sürtünmenin işi kuvvet × kayma yolu (eğim uzunluğu) ile hesaplanır.
 
 ? klasik
 2 kg'lık bir blok sürtünmesiz yatay yüzeyde 3 m/s ile k = 200 N/m'lik yaya çarpıyor. Yayın en büyük sıkışmasını ve sıkışma 0,2 m iken bloğun hızını bulunuz.
-= ½mv² = 9 J = ½kx² ⇒ x² = 0,09 ⇒ x = 0,3 m. x = 0,2 m'de U = 4 J ⇒ K = 5 J ⇒ v = √5 ≈ 2,24 m/s. Puanlama: en büyük sıkışma 5, ara noktada hız 5.
+= ½mv² = 9 J = ½kx² ⇒ x² = 0,09 ⇒ x = 0,3 m. x = 0,2 m'de U = 4 J ⇒ K = 5 J ⇒ v = √5 ≈ 2,24 m/s. Puanlama: en büyük sıkışma 5, ara noktada hız 5. {{neden: Başlangıç kinetik enerjisini en büyük yay enerjisine eşitle ¦ Sıkışmanın karesini yalnız bırak ¦ En büyük sıkışmayı bulup ara konumda yay enerjisini hesapla ¦ Toplam enerjiden yay enerjisini çıkararak kinetik enerjiyi bul ¦ Kinetik enerji formülünden ara noktadaki hızı yalnız bırak}}
 > Toplam mekanik enerji her noktada kinetik ve yay enerjisi arasında paylaşılır.
 
 ? klasik
 Bir hız treni vagonu 20 m yüksekliğindeki tepeden 5 m/s ile geçiyor ve 8 m yüksekliğindeki ikinci tepeye ulaşıyor (sürtünme yok, g = 10 m/s²). İkinci tepedeki hızını bulunuz.
-= ½v₁² + gh₁ = ½v₂² + gh₂ ⇒ 12,5 + 200 = ½v₂² + 80 ⇒ v₂² = 265 ⇒ v₂ ≈ 16,3 m/s. Puanlama: enerji denklemi 5, hesap 3, sonuç 2.
+= ½v₁² + gh₁ = ½v₂² + gh₂ ⇒ 12,5 + 200 = ½v₂² + 80 ⇒ v₂² = 265 ⇒ v₂ ≈ 16,3 m/s. Puanlama: enerji denklemi 5, hesap 3, sonuç 2. {{neden: İki tepe arasında enerji korunumunu kütleleri sadeleştirerek yaz ¦ İlk hız ve yükseklik değerlerini yerine koy ¦ İkinci hızın karesini yalnız bırak ¦ Karekök alarak ikinci tepedeki hızı bul}}
 > Kütle her terimde ortak olduğundan sadeleşir.
 
 ? klasik

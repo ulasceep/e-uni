@@ -58,9 +58,11 @@ async function parti(ps, ad) {
   if (existsSync(yer)) return JSON.parse(readFileSync(yer, "utf8"));
   const govde = ps.map(yaziBirim).join("\n\n");
   const uygun = (y) => y && ps.filter((b, i) => Array.isArray(y[i + 1]) && y[i + 1].length === b.adimlar.length).length >= ps.length * 0.9;
-  let y = null;
+  const taslak = `${yer}.taslak`; // yazılmış ama kota yüzünden denetlenememiş parti yeniden yazdırılmaz
+  let y = existsSync(taslak) ? JSON.parse(readFileSync(taslak, "utf8")) : null;
   for (let d = 0; d < 3 && !uygun(y) && !dur(); d++) y = await sor(YAZAR, `${KURAL}\n\nYanıtın YALNIZCA şu biçimde geçerli JSON olsun: {"1": ["1. adım", "2. adım"], "2": [...]} (anahtar: birim numarası). Dosya okuma, araç kullanma.\n\nDers dosyası: ${ad}\n\n${govde}`);
   if (!uygun(y)) return null;
+  writeFileSync(taslak, JSON.stringify(y));
   // Ayrı denetim turu: yanlış ya da boş açıklamalar ayıklanır
   let d = null;
   for (let k = 0; k < 2 && !d && !dur(); k++) d = await sor(DENETCI, `Sen bu dersin titiz bir öğretim üyesisin. Başkasının yazdığı adım açıklamalarını denetle. Her açıklama o adımda gerçekten yapılan işlemi doğru anlatmalı; bir önceki adımdan bu adıma geçişi kendin yeniden kur ve karşılaştır. Yanlış işlem adı, yanlış kural, kaymış sıra (bir önceki ya da sonraki adımı anlatma), adımda olmayan bir işlem, bozuk Türkçe ya da içi boş söz varsa düzelt; düzeltemiyorsan "" yap.\nYazım kuralları:\n${KURAL}\n\nYanıtın YALNIZCA değişmesi gerekenleri içeren geçerli JSON olsun: {"birim no": {"adım no": "yeni açıklama ya da boş"}}. Hepsi doğruysa {} yaz. Dosya okuma, araç kullanma.\n\nDers dosyası: ${ad}\n\n${ps.map((b, i) => `${yaziBirim(b, i)}\nAçıklamalar:\n${(y[i + 1] ?? []).map((a, k) => `${k + 1}) ${a}`).join("\n")}`).join("\n\n")}`);
