@@ -18,7 +18,7 @@ Kuruluk derecesi x neyi ifade eder?
 * Buhar kütlesinin toplam kütleye oranı
 - Sıvı hacminin toplam hacme oranı
 - Basıncın kritik basınca oranı
-> x = m_g/m_toplam.
+> x = m_g/m_toplam. {{neden: -}}
 
 ? coktan
 Doymuş sıvı ve doymuş buhar eğrilerinin birleştiği noktaya ne ad verilir?
@@ -83,12 +83,12 @@ Sabit basınçta (1 atm) 20 °C'deki suyun kızgın buhara kadar ısıtılmasın
 
 ? klasik
 100 kPa'daki doymuş su için T_doy = 99,61 °C ve h_fg = 2257,4 kJ/kg'dır. Kaynayan suya 1 kW ısı verilirse saatte kaç kg su buharlaşır?
-= ṁ = Q̇/h_fg = 1/2257,4 kg/s ≈ 4,43×10⁻⁴ kg/s ≈ **1,59 kg/h**. Puanlama: formül 3, dönüşüm 2.
+= ṁ = Q̇/h_fg = 1/2257,4 kg/s ≈ 4,43×10⁻⁴ kg/s ≈ **1,59 kg/h**. Puanlama: formül 3, dönüşüm 2. {{neden: Isı hızını buharlaşma entalpisine bölüp saatlik debiye çevir}}
 > Isının tamamı buharlaşmaya gider.
 
 ? klasik
 0,3 m³ hacmindeki bir tank 500 kPa'da doymuş su buharıyla doludur (v_g = 0,37481 m³/kg). Tanktaki buharın kütlesini bulunuz.
-= m = V/v_g = 0,3/0,37481 ≈ **0,800 kg**. Puanlama: formül 3, sonuç 2.
+= m = V/v_g = 0,3/0,37481 ≈ **0,800 kg**. Puanlama: formül 3, sonuç 2. {{neden: Tank hacmini doymuş buhar özgül hacmine böl}}
 > Doymuş buhar: x = 1.
 
 ? klasik
@@ -110,7 +110,7 @@ Sıkıştırılmış sıvı, doymuş sıvı, doymuş buhar ve kızgın buhar hal
 * 0,2359
 - 0,2355
 - 0,1574
-> v = v_f + x(v_g − v_f) = 0,001091 + 0,6·0,39136 ≈ 0,2359 m³/kg.
+> v = v_f + x(v_g − v_f) = 0,001091 + 0,6·0,39136 ≈ 0,2359 m³/kg. {{neden: Doymuş karışım özgül hacim bağıntısında kuruluk derecesini yerine koy}}
 
 ? coktan
 2 MPa ve 250 °C'deki su hangi haldedir? (2 MPa'da T_doy = 212,38 °C)
@@ -146,7 +146,7 @@ Sıkıştırılmış sıvı, doymuş sıvı, doymuş buhar ve kızgın buhar hal
 - 0,27025
 - 0,27760
 - 0,25900
-> 0,25799 + (20/50)·0,02451 ≈ 0,26779.
+> 0,25799 + (20/50)·0,02451 ≈ 0,26779. {{neden: Verilen iki sıcaklık arasında doğrusal enterpolasyon uygula}}
 
 ? dy
 Sıkıştırılmış sıvının özellikleri yaklaşık olarak aynı sıcaklıktaki doymuş sıvı özelliklerine eşit alınabilir.
@@ -165,32 +165,32 @@ Kızgın buhar bölgesinde sabit basınçta sıcaklık arttıkça özgül hacim 
 
 ? klasik
 1,5 m³ hacimli rijit bir tankta 200 kPa'da 10 kg su vardır (200 kPa'da v_f = 0,001061, v_g = 0,88568 m³/kg; u_f = 504,49, u_g = 2529,1 kJ/kg). (a) Suyun halini, (b) kuruluk derecesini, (c) buhar kütlesini, (d) özgül iç enerjiyi bulunuz.
-= (a) v = 1,5/10 = 0,15 m³/kg; v_f < v < v_g ⇒ doymuş karışım, T = 120,21 °C. (b) x = (0,15 − 0,001061)/(0,88568 − 0,001061) ≈ **0,168**. (c) m_g = 0,168·10 ≈ **1,68 kg**. (d) u = 504,49 + 0,168·2024,6 ≈ **845 kJ/kg**. Puanlama: (a) 2, (b) 2, (c) 1, (d) 2.
+= (a) v = 1,5/10 = 0,15 m³/kg; v_f < v < v_g ⇒ doymuş karışım, T = 120,21 °C. (b) x = (0,15 − 0,001061)/(0,88568 − 0,001061) ≈ **0,168**. (c) m_g = 0,168·10 ≈ **1,68 kg**. (d) u = 504,49 + 0,168·2024,6 ≈ **845 kJ/kg**. Puanlama: (a) 2, (b) 2, (c) 1, (d) 2. {{neden: Tank hacmini kütleye bölerek ortalama özgül hacmi belirle ¦ Özgül hacmi doyma sınırlarıyla karşılaştır ¦ Aralıkta kaldığı için hali doymuş karışım ve sıcaklığı doyma sıcaklığı al ¦ Özgül hacim bağıntısından kuruluk derecesi x'i çek ¦ Kuruluk derecesini toplam kütleyle çarparak buhar kütlesine geç ¦ Doymuş karışım bağıntısıyla özgül iç enerjiyi belirle}}
 > Özgül hacimle bölge belirlenir.
 
 ? klasik
 150 °C'de kuruluk derecesi 0,6 olan su karışımının basıncını, özgül hacmini, iç enerjisini ve entalpisini bulunuz. (150 °C: P_doy = 476,16 kPa; v_f = 0,001091, v_g = 0,39245 m³/kg; u_f = 631,66, u_g = 2559,1; h_f = 632,18, h_fg = 2113,8 kJ/kg)
-= P = **476,16 kPa**; v = 0,001091 + 0,6·0,39136 ≈ **0,2359 m³/kg**; u = 631,66 + 0,6·1927,4 ≈ **1788 kJ/kg**; h = 632,18 + 0,6·2113,8 ≈ **1900 kJ/kg**. Puanlama: P 1, v 2, u 2, h 2.
-> y = y_f + x·y_fg.
+= P = **476,16 kPa**; v = 0,001091 + 0,6·0,39136 ≈ **0,2359 m³/kg**; u = 631,66 + 0,6·1927,4 ≈ **1788 kJ/kg**; h = 632,18 + 0,6·2113,8 ≈ **1900 kJ/kg**. Puanlama: P 1, v 2, u 2, h 2. {{neden: Doymuş karışımda basıncı doğrudan doyma basıncı olarak al ¦ Kuruluk derecesiyle karışımın özgül hacmini belirle ¦ Kuruluk derecesiyle karışımın özgül iç enerjisini belirle ¦ Kuruluk derecesiyle karışımın özgül entalpisini belirle}}
+> y = y_f + x·y_fg. {{neden: -}}
 
 ? klasik
 200 kPa'da entalpisi 2000 kJ/kg olan suyun halini ve kuruluk derecesini bulunuz. (200 kPa: T_doy = 120,21 °C, h_f = 504,70, h_fg = 2201,5, h_g = 2706,2 kJ/kg)
-= h_f < h < h_g ⇒ doymuş karışım, T = **120,21 °C**; x = (2000 − 504,70)/2201,5 ≈ **0,679**. Puanlama: bölge 3, x 3.
+= h_f < h < h_g ⇒ doymuş karışım, T = **120,21 °C**; x = (2000 − 504,70)/2201,5 ≈ **0,679**. Puanlama: bölge 3, x 3. {{neden: Verilen entalpiyi doyma sınırlarıyla karşılaştır ¦ Sınırlar içinde olduğundan hali doymuş karışım ve sıcaklığı doyma sıcaklığı al ¦ Entalpi bağıntısından kuruluk derecesi x'i çek}}
 > Entalpiyle de bölge belirlenebilir.
 
 ? klasik
 1 MPa ve 320 °C'deki kızgın buharın özgül hacmini ve entalpisini doğrusal enterpolasyonla bulunuz. (1 MPa: 300 °C'de v = 0,25799 m³/kg, h = 3051,6 kJ/kg; 350 °C'de v = 0,28250 m³/kg, h = 3158,2 kJ/kg)
-= Oran (320 − 300)/(350 − 300) = 0,4. v = 0,25799 + 0,4·0,02451 ≈ **0,26779 m³/kg**; h = 3051,6 + 0,4·106,6 ≈ **3094,2 kJ/kg**. Puanlama: oran 2, v 2, h 2.
+= Oran (320 − 300)/(350 − 300) = 0,4. v = 0,25799 + 0,4·0,02451 ≈ **0,26779 m³/kg**; h = 3051,6 + 0,4·106,6 ≈ **3094,2 kJ/kg**. Puanlama: oran 2, v 2, h 2. {{neden: İstenen sıcaklığın aralıktaki doğrusal enterpolasyon oranını belirle ¦ Enterpolasyon oranını özgül hacim farkına uygula ¦ Aynı enterpolasyon oranını entalpi farkına uygula}}
 > Gerçek değerler (0,26786; 3094,4) ile çok yakındır.
 
 ? klasik
 5 MPa ve 80 °C'deki sıkıştırılmış suyun entalpisini (a) doymuş sıvı yaklaşımıyla, (b) basınç düzeltmeli yaklaşımla bulunuz. (80 °C: P_doy = 47,41 kPa, v_f = 0,001029 m³/kg, h_f = 335,01 kJ/kg) Tablo değeri 338,96 kJ/kg ise hataları yorumlayınız.
-= (a) h ≈ h_f@80 °C = **335,0 kJ/kg** (hata ≈ %1,2). (b) h ≈ 335,01 + 0,001029·(5000 − 47,41) ≈ **340,1 kJ/kg** (hata ≈ %0,3). Düzeltme sonucu iyileştirir; her iki yaklaşım da mühendislikte kabul edilebilir. Puanlama: (a) 2, (b) 3, yorum 2.
+= (a) h ≈ h_f@80 °C = **335,0 kJ/kg** (hata ≈ %1,2). (b) h ≈ 335,01 + 0,001029·(5000 − 47,41) ≈ **340,1 kJ/kg** (hata ≈ %0,3). Düzeltme sonucu iyileştirir; her iki yaklaşım da mühendislikte kabul edilebilir. Puanlama: (a) 2, (b) 3, yorum 2. {{neden: Sıkıştırılmış sıvı için aynı sıcaklıktaki doymuş sıvı entalpisini al ¦ Doymuş sıvı entalpisine basınç farkı düzeltme terimini ekle}}
 > Sıvılar neredeyse sıkıştırılamaz.
 
 ? klasik
 Pistonlu bir silindirde 200 kPa'da 2 kg doymuş sıvı su, sabit basınçta tamamen doymuş buhara dönüşene kadar ısıtılıyor (v_f = 0,001061, v_g = 0,88568 m³/kg; h_fg = 2201,5 kJ/kg). (a) Hacim değişimini, (b) gereken enerjiyi bulunuz.
-= (a) ΔV = m(v_g − v_f) = 2·0,88462 ≈ **1,769 m³**. (b) Q = m·h_fg = 2·2201,5 = **4403 kJ**. Puanlama: (a) 3, (b) 3.
+= (a) ΔV = m(v_g − v_f) = 2·0,88462 ≈ **1,769 m³**. (b) Q = m·h_fg = 2·2201,5 = **4403 kJ**. Puanlama: (a) 3, (b) 3. {{neden: Kütle ile doyma özgül hacimleri farkını çarp ¦ Sabit basınçta buharlaşma ısısını kütle ve buharlaşma entalpisiyle belirle}}
 > Sabit basınçta faz değişimi enerjisi h_fg'dir.
 
 ? klasik
@@ -207,7 +207,7 @@ Deniz seviyesinden yüksek bir şehirde atmosfer basıncı 79,5 kPa'dır (T_doy 
 * 0,152
 - 0,848
 - 1,00
-> v sabit: x = (0,25799 − 0,001043)/1,6929 ≈ 0,152.
+> v sabit: x = (0,25799 − 0,001043)/1,6929 ≈ 0,152. {{neden: Rijit tankta özgül hacim sabit kaldığından son basınçta kuruluk derecesini çek}}
 
 ? coktan
 Rijit tankta 0,1 m³ hacmin yarısı doymuş sıvı, yarısı doymuş buhardır (1 MPa: v_f = 0,001127, v_g = 0,19436 m³/kg). Kuruluk derecesi yaklaşık kaçtır?
@@ -216,7 +216,7 @@ Rijit tankta 0,1 m³ hacmin yarısı doymuş sıvı, yarısı doymuş buhardır 
 - 0,0254
 * 0,0058
 - 0,20
-> m_f = 0,05/0,001127 ≈ 44,4 kg, m_g = 0,05/0,19436 ≈ 0,257 kg ⇒ x ≈ 0,0058.
+> m_f = 0,05/0,001127 ≈ 44,4 kg, m_g = 0,05/0,19436 ≈ 0,257 kg ⇒ x ≈ 0,0058. {{neden: Yarı hacimleri ilgili özgül hacimlere bölerek sıvı ve buhar kütlelerini belirle ¦ Buhar kütlesini toplam kütleye oranlayarak kuruluk derecesine geç}}
 
 ? coktan
 Hangi koşulda belirgin bir faz değişimi (kaynama) gözlenmez?
@@ -239,17 +239,17 @@ Hacmin yarısı sıvı, yarısı buhar olan doymuş karışımın kuruluk derece
 
 ? klasik
 1 MPa ve 300 °C'deki su buharı rijit bir kapta soğutuluyor (v = 0,25799 m³/kg). (a) Yoğuşmanın başladığı yaklaşık basınç ve sıcaklık nedir? (b) Basınç 100 kPa'ya düştüğünde kuruluk derecesi nedir? (Yoğuşma, v_g = 0,25799 m³/kg olan halde başlar; bu yaklaşık 742 kPa ve 167,3 °C'dir. 100 kPa: v_f = 0,001043, v_g = 1,6939 m³/kg)
-= Rijit kapta v sabittir. (a) v = v_g olduğunda doymuş buhar: **≈ 742 kPa, ≈ 167,3 °C**. (b) x = (0,25799 − 0,001043)/(1,6939 − 0,001043) ≈ **0,152**. Puanlama: sabit v gerekçesi 2, (a) 2, (b) 3.
+= Rijit kapta v sabittir. (a) v = v_g olduğunda doymuş buhar: **≈ 742 kPa, ≈ 167,3 °C**. (b) x = (0,25799 − 0,001043)/(1,6939 − 0,001043) ≈ **0,152**. Puanlama: sabit v gerekçesi 2, (a) 2, (b) 3. {{neden: Sabit özgül hacmi doymuş buhar değerine eşitleyerek yoğuşma halini belirle ¦ Son basınçtaki doyma değerleriyle kuruluk derecesi x'i çek}}
 > Süreç T-v diyagramında düşey bir çizgidir.
 
 ? klasik
 0,1 m³ hacimli rijit bir tankta 1 MPa'da doymuş su karışımı vardır; hacmin yarısını sıvı, yarısını buhar kaplar (v_f = 0,001127, v_g = 0,19436 m³/kg). (a) Sıvı ve buhar kütlelerini, (b) kuruluk derecesini, (c) ortalama özgül hacmi bulunuz.
-= (a) m_f = 0,05/0,001127 ≈ **44,37 kg**; m_g = 0,05/0,19436 ≈ **0,257 kg**. (b) x = 0,257/44,62 ≈ **0,00577**. (c) v = 0,1/44,62 ≈ **0,002241 m³/kg**. Puanlama: (a) 3, (b) 2, (c) 2.
+= (a) m_f = 0,05/0,001127 ≈ **44,37 kg**; m_g = 0,05/0,19436 ≈ **0,257 kg**. (b) x = 0,257/44,62 ≈ **0,00577**. (c) v = 0,1/44,62 ≈ **0,002241 m³/kg**. Puanlama: (a) 3, (b) 2, (c) 2. {{neden: Sıvı hacmini doymuş sıvı özgül hacmine böl ¦ Buhar hacmini doymuş buhar özgül hacmine böl ¦ Buhar kütlesini toplam kütleye oranla ¦ Toplam hacmi toplam kütleye böl}}
 > Hacimce eşitlik kütlece eşitlik değildir.
 
 ? klasik
 Aşağıdaki su halleri için bölgeyi belirleyiniz ve gerekçe yazınız: (a) 2 MPa, 250 °C (T_doy = 212,38 °C); (b) 500 kPa, 120 °C (T_doy = 151,83 °C); (c) 200 kPa, v = 0,5 m³/kg (v_f = 0,001061, v_g = 0,88568); (d) 1 MPa, u = 2900 kJ/kg (u_g = 2582,8); (e) 120 °C, P = 198,67 kPa, x = 1.
-= (a) T > T_doy ⇒ **kızgın buhar**. (b) T < T_doy ⇒ **sıkıştırılmış sıvı**. (c) v_f < v < v_g ⇒ **doymuş karışım**. (d) u > u_g ⇒ **kızgın buhar**. (e) Doyma basıncında, x = 1 ⇒ **doymuş buhar**. Puanlama: her biri 1,5.
+= (a) T > T_doy ⇒ **kızgın buhar**. (b) T < T_doy ⇒ **sıkıştırılmış sıvı**. (c) v_f < v < v_g ⇒ **doymuş karışım**. (d) u > u_g ⇒ **kızgın buhar**. (e) Doyma basıncında, x = 1 ⇒ **doymuş buhar**. Puanlama: her biri 1,5. {{neden: Verilen sıcaklığı doyma sıcaklığıyla karşılaştır ¦ Sıcaklık doyma sıcaklığından yüksek olduğundan bölgeyi belirle ¦ Verilen sıcaklığı doyma sıcaklığıyla karşılaştır ¦ Sıcaklık doyma sıcaklığından düşük olduğundan bölgeyi belirle ¦ Verilen özgül hacmi doyma sınırlarıyla karşılaştır ¦ Özgül hacim iki sınır arasında olduğundan bölgeyi belirle ¦ Verilen iç enerjiyi doymuş buhar sınırıyla karşılaştır ¦ İç enerji doymuş buhardan büyük olduğundan bölgeyi belirle ¦  ¦ Kuruluk derecesi tam olduğundan hali doymuş buhar olarak belirle}}
 > Her zaman bir doyma değeriyle karşılaştırın.
 
 ? klasik
@@ -259,7 +259,7 @@ P-v diyagramında üçlü nokta, kritik nokta ve süblimleşme kavramlarını a�
 
 ? klasik
 Pistonlu bir silindirde 1 MPa ve 300 °C'de 0,5 kg su buharı vardır (v = 0,25799 m³/kg, h = 3051,6 kJ/kg). Buhar sabit basınçta doymuş buhar haline kadar soğutuluyor (1 MPa'da v_g = 0,19436 m³/kg, h_g = 2777,1 kJ/kg). (a) Son sıcaklığı, (b) hacim değişimini, (c) atılan ısıyı (sabit basınçta Q = mΔh) bulunuz.
-= (a) T = T_doy@1 MPa = **179,88 °C**. (b) ΔV = 0,5·(0,19436 − 0,25799) ≈ **−0,0318 m³**. (c) Q = 0,5·(2777,1 − 3051,6) ≈ **−137,3 kJ** (137,3 kJ ısı atılır). Puanlama: (a) 2, (b) 2, (c) 3.
+= (a) T = T_doy@1 MPa = **179,88 °C**. (b) ΔV = 0,5·(0,19436 − 0,25799) ≈ **−0,0318 m³**. (c) Q = 0,5·(2777,1 − 3051,6) ≈ **−137,3 kJ** (137,3 kJ ısı atılır). Puanlama: (a) 2, (b) 2, (c) 3. {{neden: Doymuş buhar halindeki sıcaklığı verilen basıncın doyma sıcaklığı al ¦ Kütle ile son ve ilk özgül hacimler farkını çarp ¦ Sabit basınçta ısı geçişini kütle ve entalpi değişimiyle belirle}}
 > Sabit basınçlı süreçte ısı = entalpi değişimi (5. haftada türetilecek).
 
 ## orta
@@ -271,15 +271,15 @@ Pistonlu bir silindirde 1 MPa ve 300 °C'de 0,5 kg su buharı vardır (v = 0,257
 
 ? klasik
 2 m³ hacimli rijit bir tankta 200 kPa'da kuruluk derecesi 0,3 olan su karışımı vardır (v_f = 0,001061, v_g = 0,88568 m³/kg; h_f = 504,70, h_fg = 2201,5 kJ/kg). Özgül hacmi, toplam kütleyi ve özgül entalpiyi bulunuz.
-= v = 0,001061 + 0,3·0,88462 ≈ **0,2664 m³/kg**; m = 2/0,2664 ≈ **7,51 kg**; h = 504,70 + 0,3·2201,5 ≈ **1165 kJ/kg**. Puanlama: v 2, m 2, h 2.
+= v = 0,001061 + 0,3·0,88462 ≈ **0,2664 m³/kg**; m = 2/0,2664 ≈ **7,51 kg**; h = 504,70 + 0,3·2201,5 ≈ **1165 kJ/kg**. Puanlama: v 2, m 2, h 2. {{neden: Kuruluk derecesiyle karışımın özgül hacmini belirle ¦ Tank hacmini özgül hacme bölerek toplam kütleye geç ¦ Kuruluk derecesiyle karışımın özgül entalpisini belirle}}
 > Kütle hacim/özgül hacimdir.
 
 ? klasik
 200 kPa ve 250 °C'deki 2 kg kızgın su buharının kapladığı hacmi bulunuz (v = 1,19889 m³/kg). Aynı basınçta doymuş buhara göre (v_g = 0,88568) hacim yüzde kaç büyüktür?
-= V = 2·1,19889 ≈ **2,398 m³**; (1,19889 − 0,88568)/0,88568 ≈ **%35,4** daha büyük. Puanlama: hacim 3, oran 3.
+= V = 2·1,19889 ≈ **2,398 m³**; (1,19889 − 0,88568)/0,88568 ≈ **%35,4** daha büyük. Puanlama: hacim 3, oran 3. {{neden: Kütleyi kızgın buhar özgül hacmiyle çarp ¦ Özgül hacim farkını doymuş buhar özgül hacmine oranla}}
 > Kızgın buharda sabit P'de T arttıkça v artar.
 
 ? klasik
 100 kPa'da 1,5 kg doymuş sıvı su açık bir kapta ısıtılarak kütlesinin %30'u buharlaştırılıyor (h_fg = 2257,4 kJ/kg). Gereken enerjiyi ve son kuruluk derecesini (buharın kapta kaldığı varsayılarak) bulunuz.
-= Buharlaşan kütle 0,45 kg; Q = 0,45·2257,4 ≈ **1016 kJ**; x = 0,45/1,5 = **0,30**. Puanlama: kütle 2, enerji 3, x 1.
+= Buharlaşan kütle 0,45 kg; Q = 0,45·2257,4 ≈ **1016 kJ**; x = 0,45/1,5 = **0,30**. Puanlama: kütle 2, enerji 3, x 1. {{neden: Buharlaşan kütleyi buharlaşma entalpisiyle çarp ¦ Buharlaşan kütleyi toplam kütleye oranla}}
 > Doymuş sıvıdan başlandığı için tüm enerji buharlaştırmaya gider.

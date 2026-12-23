@@ -9,7 +9,7 @@ p(x) = cx, x = 1, 2, 3, 4 bir OKF ise c kaçtır?
 - 1/24
 - 1/5
 - 1/16
-> c(1 + 2 + 3 + 4) = 1.
+> c(1 + 2 + 3 + 4) = 1. {{neden: Olasılık kütle fonksiyonu toplamını bire eşitle}}
 
 ? coktan
 Üç para atışında X = tura sayısı ise P(X = 2) kaçtır?
@@ -36,7 +36,7 @@ Var(X) = 5 ise Var(−2X + 7) kaçtır?
 - 17
 * 20
 - 27
-> a² = 4.
+> a² = 4. {{neden: Doğrusal dönüşümde varyans katsayının karesiyle çarpılır, sabit etkisizdir}}
 
 ? coktan
 Bir hilesiz zar için E[X] kaçtır?
@@ -50,7 +50,7 @@ Bir hilesiz zar için E[X] kaçtır?
 ? dy
 Bir OKF'de tüm olasılıkların toplamı 1 olmalıdır.
 = doğru
-> Σp(x) = 1.
+> Σp(x) = 1. {{neden: Normalizasyon koşulunu toplam biçiminde yaz}}
 
 ? klasik
 Bir partideki kusurlu parça sayısı X'in OKF'si: p(0) = 0,50; p(1) = 0,30; p(2) = 0,15; p(3) = 0,05. E[X], E[X²], Var(X) ve σ'yı bulunuz.
@@ -59,7 +59,7 @@ Bir partideki kusurlu parça sayısı X'in OKF'si: p(0) = 0,50; p(1) = 0,30; p(2
 
 ? klasik
 Yukarıdaki kusur dağılımı için DF F(x)'i tüm x değerleri için yazınız; P(X ≤ 1), P(X > 1) ve P(1 ≤ X ≤ 2) olasılıklarını DF'den okuyunuz.
-= F(x) = 0 (x < 0); 0,50 (0 ≤ x < 1); 0,80 (1 ≤ x < 2); 0,95 (2 ≤ x < 3); 1 (x ≥ 3). P(X ≤ 1) = F(1) = 0,80. P(X > 1) = 1 − F(1) = 0,20. P(1 ≤ X ≤ 2) = F(2) − F(0) = 0,95 − 0,50 = 0,45. Puanlama: DF 5, üç olasılık 5.
+= F(x) = 0 (x < 0); 0,50 (0 ≤ x < 1); 0,80 (1 ≤ x < 2); 0,95 (2 ≤ x < 3); 1 (x ≥ 3). P(X ≤ 1) = F(1) = 0,80. P(X > 1) = 1 − F(1) = 0,20. P(1 ≤ X ≤ 2) = F(2) − F(0) = 0,95 − 0,50 = 0,45. Puanlama: DF 5, üç olasılık 5. {{neden: En küçük değerin altında birikimli olasılık sıfırdır ¦ Sıfırdaki olasılığı birikimli fonksiyona ekle ¦ Birdeki olasılığı önceki birikimli değere ekle ¦ İkideki olasılığı önceki birikimli değere ekle ¦ Üç ve sonrasında toplam olasılık bire ulaşır ¦ Dağılım fonksiyonu tanımından doğrudan oku ¦ Tümleyen kuralını uygula ¦ Uç nokta dahil olduğundan bir önceki tam sayıdaki F değerini çıkar}}
 > Kesikli değişkende "≤" ile "<" farkı önemlidir: P(1 ≤ X) için F(0) çıkarılır.
 
 ? klasik
@@ -91,7 +91,7 @@ p(x) = c(x² + 1), x = 0, 1, 2, 3 bir OKF ise c kaçtır?
 - 1/15
 - 1/10
 - 1/20
-> 1 + 2 + 5 + 10 = 18.
+> 1 + 2 + 5 + 10 = 18. {{neden: Tüm x değerleri için parantez içi terimleri topla}}
 
 ? coktan
 İki zarın toplamı X için Var(X) kaçtır?
@@ -127,7 +127,7 @@ E[X] = 2 ve E[X²] = 7 ise σ kaçtır?
 - √7
 - 1
 * √3
-> Var = 7 − 4 = 3.
+> Var = 7 − 4 = 3. {{neden: Karelerin ortalamasından ortalamanın karesini çıkar}}
 
 ? dy
 Her rastgele değişken için E[X²] ≥ (E[X])² eşitsizliği doğrudur.
@@ -146,7 +146,7 @@ Her rastgele değişken için E[X²] ≥ (E[X])² eşitsizliği doğrudur.
 
 ? klasik
 Bir dükkân günlük talebi X olan bozulabilir bir üründen stok tutuyor: P(X = 0) = 0,1; P(1) = 0,3; P(2) = 0,4; P(3) = 0,2. Birim maliyet 5 TL, satış fiyatı 12 TL; satılmayan ürün çöpe gider. 1, 2 ve 3 birim stok için beklenen kârı hesaplayıp en iyi stok miktarını bulunuz.
-= Kâr = 12·min(X, s) − 5s. s = 1: −5·0,1 + 7·0,9 = 5,8. s = 2: −10·0,1 + 2·0,3 + 14·0,4 + 14·0,2 = −1 + 0,6 + 5,6 + 2,8 = 8,0. s = 3: −15·0,1 − 3·0,3 + 9·0,4 + 21·0,2 = −1,5 − 0,9 + 3,6 + 4,2 = 5,4. En iyi: s = 2 (8 TL). Puanlama: model 2, üç hesap 6, karar 2.
+= Kâr = 12·min(X, s) − 5s. s = 1: −5·0,1 + 7·0,9 = 5,8. s = 2: −10·0,1 + 2·0,3 + 14·0,4 + 14·0,2 = −1 + 0,6 + 5,6 + 2,8 = 8,0. s = 3: −15·0,1 − 3·0,3 + 9·0,4 + 21·0,2 = −1,5 − 0,9 + 3,6 + 4,2 = 5,4. En iyi: s = 2 (8 TL). Puanlama: model 2, üç hesap 6, karar 2. {{neden: Talep sıfır ve en az bir durumlarının kârlarını olasılıklarıyla çarpıp topla ¦ Her talep düzeyi için kârı ilgili olasılıkla çarpıp topla ¦ Her talep düzeyi için kârı ilgili olasılıkla çarpıp topla ¦ En yüksek beklenen kârı veren stok düzeyini seç}}
 > Gazete satıcısı problemi; stok kararları beklenen değerle verilir.
 
 ? klasik
@@ -229,7 +229,7 @@ X, {1, 2, …, n} üzerinde düzgün dağılımlı ise E[X] = (n + 1)/2 ve Var(X
 ? klasik
 İki hilesiz zarın toplamı S için OKF'yi yazınız, E[S] = 7 ve Var(S) = 35/6 olduğunu doğrudan hesaplayınız.
 = p(s) = (6 − |s − 7|)/36, s = 2, …, 12: 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 (/36). Simetri ⇒ E[S] = 7. E[S²] = (4 + 18 + 48 + 100 + 180 + 294 + 320 + 324 + 300 + 242 + 144)/36 = 1974/36 = 329/6. Var = 329/6 − 49 = 35/6 ≈ 5,83. Puanlama: OKF 3, E 2, E[S²] 3, Var 2.
-> Bağımsız zarlarda Var(X₁ + X₂) = 35/12 + 35/12 = 35/6 (8. hafta).
+> Bağımsız zarlarda Var(X₁ + X₂) = 35/12 + 35/12 = 35/6 (8. hafta). {{neden: Bağımsız değişkenlerin toplamının varyansı varyansların toplamına eşittir}}
 
 ? klasik
 Bir yazılım şirketi bir projeye teklif verip vermeme kararında: teklif hazırlamanın maliyeti 20 bin TL; kazanma olasılığı 0,3; kazanılırsa net kâr (teklif maliyeti hariç) 150 bin TL ile 0,6, 50 bin TL ile 0,4 olasılıklıdır. Teklif vermenin beklenen net kazancını ve standart sapmasını bulunuz.
@@ -259,5 +259,5 @@ X'in OKF'si p(x) = (1/2)ˣ, x = 1, 2, 3, … olsun. (a) Bunun geçerli bir OKF o
 
 ? klasik
 Bir yatırımda iki seçenek var. A: 0,5 olasılıkla +20, 0,5 olasılıkla −10 (bin TL). B: 0,8 olasılıkla +8, 0,2 olasılıkla −2. Her biri için beklenen kazanç, standart sapma ve değişim katsayısını hesaplayıp risk açısından karşılaştırınız.
-= A: E = 10 − 5 = 5; E[X²] = 200 + 50 = 250 ⇒ Var = 225, σ = 15, DK = 3. B: E = 6,4 − 0,4 = 6; E[X²] = 51,2 + 0,8 = 52 ⇒ Var = 16, σ = 4, DK ≈ 0,67. B hem daha yüksek beklenen kazanç hem çok daha düşük risk sunar ⇒ B tercih edilir. Puanlama: A 4, B 4, karşılaştırma 2.
+= A: E = 10 − 5 = 5; E[X²] = 200 + 50 = 250 ⇒ Var = 225, σ = 15, DK = 3. B: E = 6,4 − 0,4 = 6; E[X²] = 51,2 + 0,8 = 52 ⇒ Var = 16, σ = 4, DK ≈ 0,67. B hem daha yüksek beklenen kazanç hem çok daha düşük risk sunar ⇒ B tercih edilir. Puanlama: A 4, B 4, karşılaştırma 2. {{neden: Kazançları olasılıklarıyla çarpıp topla ¦ Kazançların karelerini olasılıklarıyla çarpıp topla ¦ Varyans tanımını, karekökü ve değişim katsayısı oranını uygula ¦ Kazançları olasılıklarıyla çarpıp topla ¦ Kazançların karelerini olasılıklarıyla çarpıp topla ¦ Varyans tanımını, karekökü ve değişim katsayısı oranını uygula ¦ Daha yüksek beklenen kazanç ve daha düşük değişim katsayısı nedeniyle seç}}
 > Beklenen değer tek başına yetmez; varyans riski ölçer.

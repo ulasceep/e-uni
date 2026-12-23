@@ -188,7 +188,7 @@ Bir hız treni vagonu 20 m yüksekliğindeki tepeden 5 m/s ile geçiyor ve 8 m y
 
 ? klasik
 U(x) = x³ − 3x (J) potansiyel enerji fonksiyonunun denge noktalarını bulunuz ve her birinin kararlı mı kararsız mı olduğunu belirleyiniz.
-= dU/dx = 3x² − 3 = 0 ⇒ x = ±1. d²U/dx² = 6x: x = 1'de 6 > 0 ⇒ minimum ⇒ kararlı; x = −1'de −6 < 0 ⇒ maksimum ⇒ kararsız. Puanlama: denge koşulu 3, noktalar 3, sınıflandırma 4.
+= dU/dx = 3x² − 3 = 0 ⇒ x = ±1. d²U/dx² = 6x: x = 1'de 6 > 0 ⇒ minimum ⇒ kararlı; x = −1'de −6 < 0 ⇒ maksimum ⇒ kararsız. Puanlama: denge koşulu 3, noktalar 3, sınıflandırma 4. {{neden: Denge noktalarını bulmak için potansiyel enerjinin türevini sıfıra eşitle ¦ Denklemi çözerek x değerlerini bul ¦ Kararlılık testi için ikinci türevi al ve pozitif kökte değerlendir ¦ İkinci türev pozitif olduğundan bu nokta yerel minimumdur ¦ Minimum nokta kararlıdır; şimdi negatif kökte ikinci türevi incele ¦ İkinci türev negatif olduğundan bu nokta yerel maksimumdur ¦ Maksimum nokta kararsız dengedir}}
 > Kararlı dengede küçük bir itme cismi geri getirir; kararsızda uzaklaştırır.
 
 ? klasik
@@ -198,12 +198,12 @@ U(x) = x³ − 3x (J) potansiyel enerji fonksiyonunun denge noktalarını bulunu
 
 ? klasik
 Bir top 1,8 m yükseklikten serbest bırakılıyor ve yere çarpıp 1,25 m yükseğe zıplıyor (g = 10 m/s²). Çarpmadan hemen önceki ve hemen sonraki hızları ve çarpışmada kaybedilen mekanik enerjinin yüzdesini bulunuz.
-= Önce v₁ = √(2 · 10 · 1,8) = 6 m/s. Sonra v₂ = √(2 · 10 · 1,25) = 5 m/s. Enerji oranı h₂/h₁ = 1,25/1,8 ≈ 0,694 ⇒ kayıp ≈ %30,6. Puanlama: iki hız 6, kayıp yüzdesi 4.
+= Önce v₁ = √(2 · 10 · 1,8) = 6 m/s. Sonra v₂ = √(2 · 10 · 1,25) = 5 m/s. Enerji oranı h₂/h₁ = 1,25/1,8 ≈ 0,694 ⇒ kayıp ≈ %30,6. Puanlama: iki hız 6, kayıp yüzdesi 4. {{neden: Enerji korunumundan çarpma öncesi hızı yaz ¦ Zıplama yüksekliğinden enerji korunumuyla çarpma sonrası hızı yaz ¦ Enerji yükseklikle orantılı olduğundan yükseklik oranını al ¦ Kalan enerji oranını birden çıkararak kayıp yüzdesini bul}}
 > Kayıp yüzdesi yüksekliklerin oranından doğrudan bulunabilir.
 
 ? klasik
 Bir cisim A noktasından B noktasına (B, A'dan 5 m aşağıda) iki farklı yoldan sürtünmesiz olarak kayıyor: düz bir eğimden ve kıvrımlı bir yoldan. Her iki durumda B'deki hızları karşılaştırınız. Yollar sürtünmeli olsaydı ne değişirdi?
-= Sürtünmesiz: mgh = ½mv² her iki yolda ⇒ v = √(2 · 10 · 5) = 10 m/s, hızlar eşit. Sürtünmeli: kayıp f · (yol uzunluğu) olduğundan daha uzun (kıvrımlı) yolda daha çok enerji kaybedilir ve B'deki hız daha küçük olur. Puanlama: sürtünmesiz hesap 4, eşitlik 3, sürtünmeli yorum 3.
+= Sürtünmesiz: mgh = ½mv² her iki yolda ⇒ v = √(2 · 10 · 5) = 10 m/s, hızlar eşit. Sürtünmeli: kayıp f · (yol uzunluğu) olduğundan daha uzun (kıvrımlı) yolda daha çok enerji kaybedilir ve B'deki hız daha küçük olur. Puanlama: sürtünmesiz hesap 4, eşitlik 3, sürtünmeli yorum 3. {{neden: Sürtünme olmadığından potansiyel enerji kaybını kinetik enerjiye eşitle ¦ Kütleyi sadeleştirip hızı çek; sonuç yoldan bağımsızdır}}
 > Korunumlu kuvvetin işi yoldan bağımsız, korunumsuzun işi yola bağlıdır.
 
 ## zor
@@ -215,7 +215,7 @@ Düşey bir çemberde (r = 2 m) tepe noktasından ip gevşemeden geçebilmesi i�
 - √40 m/s
 - 20 m/s
 - √60 m/s
-> Tepede v_t² = gr = 20. Enerji: v_alt² = v_t² + 2g(2r) = 20 + 80 = 100 ⇒ v_alt = 10 m/s (√(5gr)).
+> Tepede v_t² = gr = 20. Enerji: v_alt² = v_t² + 2g(2r) = 20 + 80 = 100 ⇒ v_alt = 10 m/s (√(5gr)). {{neden: İp gevşemeden geçiş için tepede merkezcil ivmeyi yerçekimine eşitle ¦ Alt ve tepe noktaları arasında mekanik enerji korunumunu uygula ¦ Karekök alarak en alt noktadaki hızı bul}}
 
 ? coktan
 Bir blok 10 m/s ile μₖ = 0,2 olan yatay yüzeyde kaydıktan sonra k = 1000 N/m'lik bir yaya çarpıyor. Blok yaya ulaşmadan önce 9 m kaymışsa yaya çarpma hızı nedir? (g = 10 m/s²)
@@ -224,7 +224,7 @@ Bir blok 10 m/s ile μₖ = 0,2 olan yatay yüzeyde kaydıktan sonra k = 1000 N/
 - 6 m/s
 - 10 m/s
 - 4 m/s
-> ½v₂² = ½v₁² − μₖ g d = 50 − 18 = 32 ⇒ v₂ = 8 m/s (kütleden bağımsız).
+> ½v₂² = ½v₁² − μₖ g d = 50 − 18 = 32 ⇒ v₂ = 8 m/s (kütleden bağımsız). {{neden: İş-enerji teoreminde kütleyi sadeleştirerek sürtünme kaybını çıkar ¦ Denklemden v₂ hızını çek}}
 
 ? coktan
 Kütlesi 0,1 kg olan bir bilye k = 400 N/m'lik bir yayla 5 cm sıkıştırılarak sürtünmesiz bir ilmek (loop) rayına fırlatılıyor. Bilye kaç m yüksekliğe çıkabilir? (g = 10 m/s²)
@@ -233,7 +233,7 @@ Kütlesi 0,1 kg olan bir bilye k = 400 N/m'lik bir yayla 5 cm sıkıştırılara
 * 0,5 m
 - 2 m
 - 5 m
-> ½kx² = ½ · 400 · 0,0025 = 0,5 J = mgh = 0,1 · 10 · h ⇒ h = 0,5 m.
+> ½kx² = ½ · 400 · 0,0025 = 0,5 J = mgh = 0,1 · 10 · h ⇒ h = 0,5 m. {{neden: Yay potansiyel enerjisini yerçekimi potansiyel enerjisine eşitle ¦ Denklemden h yüksekliğini çek}}
 
 ? coktan
 U(x) = 4/x² − 2/x (x > 0) potansiyel enerji fonksiyonu için kararlı denge noktası nerededir?
@@ -242,7 +242,7 @@ U(x) = 4/x² − 2/x (x > 0) potansiyel enerji fonksiyonu için kararlı denge n
 - x = 0,5
 * x = 4
 - Kararlı denge yoktur
-> dU/dx = −8/x³ + 2/x² = (2x − 8)/x³ = 0 ⇒ x = 4. d²U/dx² = 24/x⁴ − 4/x³; x = 4'te 24/256 − 4/64 = 0,094 − 0,0625 > 0 ⇒ minimum ⇒ kararlı.
+> dU/dx = −8/x³ + 2/x² = (2x − 8)/x³ = 0 ⇒ x = 4. d²U/dx² = 24/x⁴ − 4/x³; x = 4'te 24/256 − 4/64 = 0,094 − 0,0625 > 0 ⇒ minimum ⇒ kararlı. {{neden: Denge noktası için potansiyel enerjinin türevini sıfıra eşitle ¦ Payı sıfır yapan x değerini çek ¦ Kararlılık testi için ikinci türevi al ¦ Bulunan denge noktasını ikinci türevde yerine koy ¦ İkinci türev pozitif olduğundan bu nokta yerel minimumdur ¦ Minimum nokta kararlı dengeyi gösterir}}
 
 ? coktan
 3 kg'lık bir blok 37° eğimli, μₖ = 0,25 olan düzlemden 10 m kayıyor (sin 37° = 0,6, cos 37° = 0,8, g = 10 m/s²). Durgun başladıysa sonundaki hızı nedir?
@@ -251,7 +251,7 @@ U(x) = 4/x² − 2/x (x > 0) potansiyel enerji fonksiyonu için kararlı denge n
 - 6 m/s
 - √40 ≈ 6,3 m/s
 * √80 ≈ 8,9 m/s
-> mg h = 3 · 10 · 6 = 180 J; sürtünme 0,25 · 24 · 10 = 60 J ⇒ K = 120 J = ½ · 3 · v² ⇒ v² = 80.
+> mg h = 3 · 10 · 6 = 180 J; sürtünme 0,25 · 24 · 10 = 60 J ⇒ K = 120 J = ½ · 3 · v² ⇒ v² = 80. {{neden: Eğik düzlem yüksekliğini sinüsle bulup potansiyel enerjiyi yaz ¦ Normal kuvvetle sürtünme kuvvetini bulup yol boyunca işini hesapla ¦ Potansiyel enerjiden sürtünme kaybını çıkarıp kinetik enerjiye eşitle ¦ Denklemden v² değerini çek}}
 
 ? coktan
 Bir cisim sürtünmesiz yüzeyde x = 0'da durgunken U(x) = 2x² − 8x + 10 (J) potansiyelinde serbest bırakılıyor (kütle 1 kg). Cismin en büyük hızı nedir?
@@ -260,7 +260,7 @@ Bir cisim sürtünmesiz yüzeyde x = 0'da durgunken U(x) = 2x² − 8x + 10 (J) 
 - √8 ≈ 2,8 m/s
 - √20 ≈ 4,5 m/s
 - 0
-> E = U(0) = 10 J. U'nun minimumu x = 2'de U = 8 − 16 + 10 = 2 J. K_max = 8 J = ½v² ⇒ v = 4 m/s.
+> E = U(0) = 10 J. U'nun minimumu x = 2'de U = 8 − 16 + 10 = 2 J. K_max = 8 J = ½v² ⇒ v = 4 m/s. {{neden: Toplam enerjiden minimum potansiyeli çıkarıp en büyük kinetik enerjiye eşitle ¦ Kinetik enerji denkleminden v hızını çek}}
 
 ? dy
 Yalnızca korunumlu kuvvetlerin etki ettiği bir sistemde cisim, potansiyel enerjinin toplam mekanik enerjiden büyük olduğu bölgelere giremez.
@@ -269,40 +269,40 @@ Yalnızca korunumlu kuvvetlerin etki ettiği bir sistemde cisim, potansiyel ener
 
 ? klasik
 Bir kayakçı 20 m yüksekliğindeki tepeden durgun başlıyor, sürtünmesiz eğimden inip yatay pürüzlü bölgeye (μₖ = 0,25) giriyor (g = 10 m/s²). Yatay bölgede ne kadar yol alıp durur?
-= Eğim sonunda ½mv² = mgh ⇒ v² = 400. Yatay: μₖ m g d = ½mv² ⇒ d = h/μₖ = 20/0,25 = 80 m. Puanlama: eğimdeki enerji 4, sürtünme işi 4, sonuç 2.
+= Eğim sonunda ½mv² = mgh ⇒ v² = 400. Yatay: μₖ m g d = ½mv² ⇒ d = h/μₖ = 20/0,25 = 80 m. Puanlama: eğimdeki enerji 4, sürtünme işi 4, sonuç 2. {{neden: Sürtünmesiz eğimde potansiyel enerjiyi kinetik enerjiye eşitle ¦ Kütleleri sadeleştirerek v² değerini çek ¦ Yatayda sürtünme kuvvetinin yaptığı işi kinetik enerjiye eşitle ¦ Kinetik enerjiyi ilk potansiyel enerjiye eşitleyip sadeleştirerek d mesafesini çek}}
 > Kütle ve hız ara adımda sadeleşir: d = h/μₖ.
 
 ? klasik
 r = 3 m yarıçaplı sürtünmesiz bir ilmek rayının tepesinden 0,5 kg'lık bir arabanın düşmeden geçebilmesi için bırakılması gereken en küçük yüksekliği bulunuz (g = 10 m/s²).
-= Tepede en küçük hız v² = gr = 30. Enerji: mgh = mg(2r) + ½mv² ⇒ h = 2r + r/2 = 2,5r = 7,5 m. Puanlama: tepe koşulu 4, enerji denklemi 4, sonuç 2.
+= Tepede en küçük hız v² = gr = 30. Enerji: mgh = mg(2r) + ½mv² ⇒ h = 2r + r/2 = 2,5r = 7,5 m. Puanlama: tepe koşulu 4, enerji denklemi 4, sonuç 2. {{neden: Düşmeden geçiş için tepede merkezcil ivmeyi yerçekimine eşitle ¦ Başlangıç ve tepe noktası arasında enerji korunumunu yaz ¦ Tepe hızını yerine koyup kütleyi sadeleştirerek h yüksekliğini çek}}
 > İlmek tepesinde normal kuvvet sıfıra düşerken ağırlık tek başına merkezcil kuvveti sağlar.
 
 ? klasik
 2 kg'lık bir blok 5 m yüksekliğindeki sürtünmesiz rampadan iniyor ve tabanda k = 2000 N/m'lik bir yaya çarpıyor (g = 10 m/s²). Yayın en büyük sıkışmasını bulunuz.
-= mgh = 100 J = ½kx² ⇒ x² = 0,1 ⇒ x ≈ 0,316 m. Puanlama: potansiyel enerji 3, enerji denklemi 4, sonuç 3.
+= mgh = 100 J = ½kx² ⇒ x² = 0,1 ⇒ x ≈ 0,316 m. Puanlama: potansiyel enerji 3, enerji denklemi 4, sonuç 3. {{neden: Yerçekimi potansiyel enerjisini yay potansiyel enerjisine eşitle ¦ Verilen yay sabitini koyarak x² değerini çek ¦ Karekök alarak en büyük sıkışmayı bul}}
 > Enerji yer çekimi potansiyelinden kinetiğe, oradan yay potansiyeline dönüşür.
 
 ? klasik
 Bir sarkaç (L = 1,6 m) ip düşeyle 60° açı yapacak kadar yana çekilip bırakılıyor (g = 10 m/s²). En alt noktadaki hızını ve bu noktada 0,5 kg'lık topa etki eden ip gerilmesini bulunuz.
-= h = L(1 − cos 60°) = 0,8 m ⇒ v² = 2gh = 16 ⇒ v = 4 m/s. Gerilme: T − mg = mv²/L ⇒ T = 5 + 0,5 · 16/1,6 = 10 N. Puanlama: yükseklik 3, hız 3, gerilme 4.
+= h = L(1 − cos 60°) = 0,8 m ⇒ v² = 2gh = 16 ⇒ v = 4 m/s. Gerilme: T − mg = mv²/L ⇒ T = 5 + 0,5 · 16/1,6 = 10 N. Puanlama: yükseklik 3, hız 3, gerilme 4. {{neden: İp uzunluğu ve açıdan düşey yükseklik farkını yaz ¦ Enerji korunumundan en alt noktadaki hızın karesini yaz ¦ Karekök alarak en alt noktadaki hızı bul ¦ En alt noktada merkezcil kuvvet için Newton yasasını yaz ¦ Verilenleri ve hızı yerine koyarak T gerilmesini çek}}
 > Sarkaçta yükseklik farkı L(1 − cos θ) ile bulunur.
 
 ? klasik
 U(x) = 5x² − 20x (J) potansiyelindeki 2 kg'lık parçacık x = 0'dan durgun bırakılıyor. (a) Kuvvet fonksiyonunu, (b) denge noktasını, (c) parçacığın hareket ettiği aralığı (dönüm noktalarını) ve (d) en büyük hızı bulunuz.
-= (a) F = −dU/dx = 20 − 10x. (b) F = 0 ⇒ x = 2 (kararlı, U″ = 10 > 0). (c) E = U(0) = 0; U(x) = 0 ⇒ 5x(x − 4) = 0 ⇒ x = 0 ve x = 4: parçacık [0, 4] aralığında salınır. (d) U_min = U(2) = 20 − 40 = −20 J ⇒ K_max = 20 J = ½ · 2 · v² ⇒ v = √20 ≈ 4,47 m/s. Puanlama: (a) 2, (b) 2, (c) 3, (d) 3.
+= (a) F = −dU/dx = 20 − 10x. (b) F = 0 ⇒ x = 2 (kararlı, U″ = 10 > 0). (c) E = U(0) = 0; U(x) = 0 ⇒ 5x(x − 4) = 0 ⇒ x = 0 ve x = 4: parçacık [0, 4] aralığında salınır. (d) U_min = U(2) = 20 − 40 = −20 J ⇒ K_max = 20 J = ½ · 2 · v² ⇒ v = √20 ≈ 4,47 m/s. Puanlama: (a) 2, (b) 2, (c) 3, (d) 3. {{neden: Kuvveti potansiyel enerjinin negatif türevinden elde et ¦ Denge noktası için net kuvveti sıfıra eşitle ¦ Denklemi çöz ve ikinci türev pozitif olduğundan kararlı olduğunu belirle ¦ Durgun bırakıldığı noktadaki potansiyel enerji toplam enerjiyi verir ¦ Dönüm noktaları için potansiyel enerjiyi toplam enerjiye eşitle ¦ Polinomu ortak çarpan parantezine al ¦ Kökleri bularak hareket aralığını belirle ¦ En küçük potansiyel enerjiyi kararlı denge noktasında hesapla ¦ Toplam enerjiden minimum potansiyeli çıkarıp kinetik enerjiye eşitle ¦ Denklemden v hızını çek}}
 > Dönüm noktalarında K = 0, yani U(x) = E'dir.
 
 ? klasik
 Kütlesi m olan bir cisim yarıçapı R olan sürtünmesiz yarım küresel bir tepenin üstünden çok küçük bir hızla kaymaya başlıyor. Cismin yüzeyden ayrıldığı noktada düşeyle yaptığı açının kosinüsünü bulunuz.
-= θ açısında yükseklik düşüşü R(1 − cos θ) ⇒ v² = 2gR(1 − cos θ). Radyal denklem: mg cos θ − N = mv²/R; ayrılma anında N = 0 ⇒ g cos θ = 2g(1 − cos θ) ⇒ 3 cos θ = 2 ⇒ cos θ = 2/3 (θ ≈ 48°). Puanlama: enerji 4, radyal denklem 3, ayrılma koşulu ve sonuç 3.
+= θ açısında yükseklik düşüşü R(1 − cos θ) ⇒ v² = 2gR(1 − cos θ). Radyal denklem: mg cos θ − N = mv²/R; ayrılma anında N = 0 ⇒ g cos θ = 2g(1 − cos θ) ⇒ 3 cos θ = 2 ⇒ cos θ = 2/3 (θ ≈ 48°). Puanlama: enerji 4, radyal denklem 3, ayrılma koşulu ve sonuç 3. {{neden: Yarıçap ve açıdan cismin düştüğü düşey yüksekliği yaz ¦ Enerji korunumundan hızın karesini yüksekliğe bağlı yaz ¦ Merkeze doğru net kuvveti merkezcil kuvvete eşitle ¦ Yüzeyden ayrılma anında normal kuvvet sıfır olur ¦ Hızın karesini radyal denklemde yerine koyup kütleyi sadeleştir ¦ Yerçekimi ivmesini sadeleştirip kosinüs terimlerini topla ¦ Denklemden açının kosinüsünü çek}}
 > Yüzeyden ayrılma, normal kuvvetin sıfıra düştüğü anda olur.
 
 ? klasik
 Bir asansör kablosu koptuğunda 1000 kg'lık kabin 12 m düşüyor ve dipteki k sabitli bir tampon yayına çarpıyor; yay en fazla 2 m sıkışıyor (g = 10 m/s², sürtünme yok). Yay sabitini bulunuz.
-= Toplam düşüş (yay sıkışması dahil) 14 m: mg(12 + 2) = ½k(2)² ⇒ 140 000 = 2k ⇒ k = 70 000 N/m. Puanlama: toplam yükseklik (sıkışma dahil) 4, enerji denklemi 4, sonuç 2.
+= Toplam düşüş (yay sıkışması dahil) 14 m: mg(12 + 2) = ½k(2)² ⇒ 140 000 = 2k ⇒ k = 70 000 N/m. Puanlama: toplam yükseklik (sıkışma dahil) 4, enerji denklemi 4, sonuç 2. {{neden: Toplam düşüşteki potansiyel enerjiyi yay enerjisine eşitle ¦ Verilen kütle, ivme ve sıkışmayı yerine koy ¦ Denklemden yay sabiti k değerini çek}}
 > Yay sıkışırken cisim alçalmaya devam ettiğinden yer çekimi enerjisi bu mesafe için de hesaba katılır.
 
 ? klasik
 Enerji korunumunu kullanarak, h yüksekliğinden serbest bırakılan bir cismin yere çarpma hızının v = √(2gh) olduğunu türetiniz ve sonucu sabit ivmeli hareket denklemiyle doğrulayınız.
-= Enerji: mgh + 0 = 0 + ½mv² ⇒ v = √(2gh). Kinematik: v² = v₀² + 2gh, v₀ = 0 ⇒ v = √(2gh) ✓. İki yöntem aynı sonucu verir; enerji yöntemi süre bilgisi gerektirmez. Puanlama: enerji türetmesi 5, kinematik doğrulama 3, yorum 2.
+= Enerji: mgh + 0 = 0 + ½mv² ⇒ v = √(2gh). Kinematik: v² = v₀² + 2gh, v₀ = 0 ⇒ v = √(2gh) ✓. İki yöntem aynı sonucu verir; enerji yöntemi süre bilgisi gerektirmez. Puanlama: enerji türetmesi 5, kinematik doğrulama 3, yorum 2. {{neden: Başlangıç ve bitiş arasında mekanik enerji korunumunu yaz ¦ Kütleyi sadeleştirip karekök alarak hızı çek ¦ Zamansız hareket denkleminde ilk hızı sıfır al ¦ Karekök alarak aynı hız ifadesine ulaş}}
 > Enerji yöntemi ile kinematik, sabit kuvvet altında aynı sonucu verir.

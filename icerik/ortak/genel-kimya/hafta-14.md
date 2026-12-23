@@ -9,7 +9,7 @@ Birinci derece bir tepkimenin yarılanma süresi neye bağlıdır?
 - Basınca
 - Tepkimenin ΔH'sine
 * Yalnızca hız sabitine
-> t½ = 0,693/k.
+> t½ = 0,693/k. {{neden: Birinci derece yarılanma süresi formülü başlangıç derişimi içermez}}
 
 ? coktan
 Katalizör için hangisi doğrudur?
@@ -78,12 +78,12 @@ Ekzotermik bir tepkimede sıcaklık artırılırsa denge sabiti azalır.
 
 ? klasik
 N₂O₅'in ayrışması birinci derecedir ve k = 6,2 × 10⁻⁴ s⁻¹'dir. (a) Yarılanma süresini, (b) 30,0 dakika sonra başlangıç miktarının yüzde kaçının kaldığını, (c) %90'ının ayrışması için gereken süreyi bulunuz.
-= (a) t½ = 0,693/6,2 × 10⁻⁴ = 1118 s ≈ 18,6 dk. (b) [A]/[A]₀ = e^(−6,2 × 10⁻⁴ × 1800) = e^(−1,116) = 0,328 ⇒ %32,8. (c) ln(0,10) = −kt ⇒ t = 2,303/6,2 × 10⁻⁴ = 3714 s ≈ 61,9 dk. Puanlama: (a) 3, (b) 4, (c) 3.
+= (a) t½ = 0,693/6,2 × 10⁻⁴ = 1118 s ≈ 18,6 dk. (b) [A]/[A]₀ = e^(−6,2 × 10⁻⁴ × 1800) = e^(−1,116) = 0,328 ⇒ %32,8. (c) ln(0,10) = −kt ⇒ t = 2,303/6,2 × 10⁻⁴ = 3714 s ≈ 61,9 dk. Puanlama: (a) 3, (b) 4, (c) 3. {{neden: Birinci derece yarılanma süresi formülüne k değerini yerleştir ¦ Süreyi saniyeye çevirip birinci derece üstel bozunma yasasını uygula ¦ Kalan oranı yüzdeye çevir ¦ Kalan kesri birinci derece logaritmik hız denklemine yaz ¦ Denklemden süreyi yalnız bırakıp dakikaya çevir}}
 > %90 ayrışma = %10 kalma ≈ 3,32 yarılanma süresi.
 
 ? klasik
 H₂(g) + I₂(g) ⇌ 2HI(g) tepkimesinin 448 °C'de K_c = 50,5'tir. 1,00 L'lik kaba 1,00 mol H₂ ve 1,00 mol I₂ konuyor. Denge derişimlerini ICE tablosuyla bulunuz.
-= Başlangıç: 1,00; 1,00; 0. Değişim: −x, −x, +2x. Denge: 1 − x; 1 − x; 2x. K = (2x)²/(1 − x)² = 50,5 ⇒ 2x/(1 − x) = 7,106 ⇒ 2x = 7,106 − 7,106x ⇒ x = 0,780. [HI] = 1,56 M; [H₂] = [I₂] = 0,220 M. Kontrol: 1,56²/0,220² = 50,3 ≈ 50,5. Puanlama: ICE 3, denklem 3, çözüm 3, kontrol 1.
+= Başlangıç: 1,00; 1,00; 0. Değişim: −x, −x, +2x. Denge: 1 − x; 1 − x; 2x. K = (2x)²/(1 − x)² = 50,5 ⇒ 2x/(1 − x) = 7,106 ⇒ 2x = 7,106 − 7,106x ⇒ x = 0,780. [HI] = 1,56 M; [H₂] = [I₂] = 0,220 M. Kontrol: 1,56²/0,220² = 50,3 ≈ 50,5. Puanlama: ICE 3, denklem 3, çözüm 3, kontrol 1. {{neden: ICE denge derişimlerini K_c ifadesine yerleştir ¦ İki tarafın karekökünü al ¦ Paydadaki ifadeyi sağ tarafla çarp ¦ x terimlerini bir tarafta toplayıp x değerini yalnız bırak ¦ Elde edilen x değerini HI denge ifadesine yaz ¦ Kalan giren derişimlerini yazıp K_c ile doğrula}}
 > Tam kare durumunda karekök almak çözümü kolaylaştırır.
 
 ? klasik
@@ -109,7 +109,7 @@ Bir tepkimenin hızı 25 °C'den 35 °C'ye çıkınca iki katına çıkıyor. Ak
 - 26 kJ/mol
 - 106 kJ/mol
 - 530 kJ/mol
-> E_a = R ln 2/(1/298,15 − 1/308,15).
+> E_a = R ln 2/(1/298,15 − 1/308,15). {{neden: İki noktalı Arrhenius denkleminden E_a değerini yalnız bırak}}
 
 ? coktan
 N₂ + 3H₂ ⇌ 2NH₃ için [N₂] = [H₂] = 0,50 M ve [NH₃] = 0,20 M; K_c = 0,105 ise tepkime hangi yöne ilerler?
@@ -118,7 +118,7 @@ N₂ + 3H₂ ⇌ 2NH₃ için [N₂] = [H₂] = 0,50 M ve [NH₃] = 0,20 M; K_c 
 * Sola
 - Önce sağa sonra sola
 - Belirlenemez
-> Q = 0,64 > K.
+> Q = 0,64 > K. {{neden: Tepkime katsayısı K_c değerinden büyük olduğundan denge sola kayar}}
 
 ? coktan
 Yarılanma süresi 20 dakika olan birinci derece bir tepkimede başlangıç miktarının %10'una kaç dakikada inilir?
@@ -127,7 +127,7 @@ Yarılanma süresi 20 dakika olan birinci derece bir tepkimede başlangıç mikt
 - 100
 * 66
 - 200
-> t = 20 × log₂(10) = 66,4 dk.
+> t = 20 × log₂(10) = 66,4 dk. {{neden: On kat azalma için gereken yarılanma sayısını t½ ile çarp}}
 
 ? dy
 İkinci derece bir tepkimenin yarılanma süresi başlangıç derişimi arttıkça kısalır.
@@ -141,27 +141,27 @@ Bir denklem ters çevrilirse yeni denge sabiti eskisinin tersidir (1/K).
 
 ? klasik
 Arkeolojik bir ahşap örnekte ¹⁴C/¹²C oranı canlı ağaçtakinin %60,0'ıdır (t½ = 5730 yıl). Örneğin yaşını bulunuz. Oran %25 olsaydı yaş ne olurdu?
-= k = 0,693/5730 = 1,210 × 10⁻⁴ yıl⁻¹. t = ln(1/0,600)/k = 0,5108/1,210 × 10⁻⁴ = 4220 yıl. %25 ⇒ iki yarılanma süresi = 11 460 yıl. Puanlama: k 3, yaş 4, ikinci durum 3.
+= k = 0,693/5730 = 1,210 × 10⁻⁴ yıl⁻¹. t = ln(1/0,600)/k = 0,5108/1,210 × 10⁻⁴ = 4220 yıl. %25 ⇒ iki yarılanma süresi = 11 460 yıl. Puanlama: k 3, yaş 4, ikinci durum 3. {{neden: Yarılanma süresinden birinci derece hız sabitini al ¦ Birinci derece bozunma denkleminden süreyi çekip ikinci duruma geç ¦ Dörtte bire düşüş iki yarılanma süresine karşılık gelir}}
 > Radyoaktif bozunma birinci derecedir.
 
 ? klasik
 Bir tepkimenin hız sabiti 25 °C'de k₁ iken 35 °C'de 2k₁ oluyor. (a) Aktivasyon enerjisini bulunuz. (b) Aynı tepkimenin 45 °C'deki hız sabiti k₁'in kaç katıdır?
-= (a) ln 2 = (E_a/8,314)(1/298,15 − 1/308,15) = (E_a/8,314)(1,0885 × 10⁻⁴) ⇒ E_a = 8,314 × 0,6931/1,0885 × 10⁻⁴ = 5,29 × 10⁴ J/mol = 52,9 kJ/mol. (b) ln(k₃/k₁) = (52 900/8,314)(1/298,15 − 1/318,15) = 6363 × 2,108 × 10⁻⁴ = 1,341 ⇒ k₃ = 3,82k₁. Puanlama: (a) 6, (b) 4.
+= (a) ln 2 = (E_a/8,314)(1/298,15 − 1/308,15) = (E_a/8,314)(1,0885 × 10⁻⁴) ⇒ E_a = 8,314 × 0,6931/1,0885 × 10⁻⁴ = 5,29 × 10⁴ J/mol = 52,9 kJ/mol. (b) ln(k₃/k₁) = (52 900/8,314)(1/298,15 − 1/318,15) = 6363 × 2,108 × 10⁻⁴ = 1,341 ⇒ k₃ = 3,82k₁. Puanlama: (a) 6, (b) 4. {{neden: Sıcaklıkları Kelvine çevirip iki noktalı Arrhenius denklemine yaz ¦ Denklemden E_a değerini yalnız bırakıp kJ/mol birimine çevir ¦ Yeni sıcaklık çifti için Arrhenius denklemine E_a değerini yerleştir ¦ İki tarafın üstelini alarak hız sabiti oranını elde et}}
 > "Her 10 °C'de hız iki katına çıkar" kuralı E_a ≈ 50 kJ/mol için geçerlidir.
 
 ? klasik
 PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) tepkimesinin 250 °C'de K_c = 0,0415'tir. 0,100 M PCl₅ ile başlanıyor. Denge derişimlerini ve PCl₅'in ayrışma yüzdesini bulunuz.
-= ICE: 0,100 − x; x; x. x²/(0,100 − x) = 0,0415 ⇒ x² + 0,0415x − 0,00415 = 0 ⇒ x = [−0,0415 + √(0,001722 + 0,0166)]/2 = (−0,0415 + 0,1354)/2 = 0,0469 M. [PCl₃] = [Cl₂] = 0,0469 M; [PCl₅] = 0,0531 M. Ayrışma = %46,9. Puanlama: ICE 3, ikinci derece denklem 4, sonuçlar 3.
+= ICE: 0,100 − x; x; x. x²/(0,100 − x) = 0,0415 ⇒ x² + 0,0415x − 0,00415 = 0 ⇒ x = [−0,0415 + √(0,001722 + 0,0166)]/2 = (−0,0415 + 0,1354)/2 = 0,0469 M. [PCl₃] = [Cl₂] = 0,0469 M; [PCl₅] = 0,0531 M. Ayrışma = %46,9. Puanlama: ICE 3, ikinci derece denklem 4, sonuçlar 3. {{neden: ICE denge derişimlerini K_c ifadesine yerleştir ¦ Paydadaki ifadeyle çarpıp ikinci derece standart biçime getir ¦ Kök formülüyle pozitif kökü alıp denge derişimlerini ve yüzdeyi belirle}}
 > K küçük değilse "x ihmal edilir" yaklaşımı kullanılamaz.
 
 ? klasik
 N₂ + 3H₂ ⇌ 2NH₃ için 472 °C'de K_c = 0,105'tir. (a) K_p'yi hesaplayınız. (b) [N₂] = 0,50 M, [H₂] = 0,50 M, [NH₃] = 0,20 M olan bir karışımda Q'yu hesaplayıp tepkimenin hangi yöne ilerleyeceğini belirtiniz.
-= (a) Δn = 2 − 4 = −2. K_p = K_c(RT)⁻² = 0,105 × (0,08206 × 745,15)⁻² = 0,105/3739 = 2,81 × 10⁻⁵. (b) Q = 0,20²/(0,50 × 0,50³) = 0,040/0,0625 = 0,64 > 0,105 ⇒ tepkime sola (NH₃ ayrışması yönüne) ilerler. Puanlama: (a) 5, (b) 5.
+= (a) Δn = 2 − 4 = −2. K_p = K_c(RT)⁻² = 0,105 × (0,08206 × 745,15)⁻² = 0,105/3739 = 2,81 × 10⁻⁵. (b) Q = 0,20²/(0,50 × 0,50³) = 0,040/0,0625 = 0,64 > 0,105 ⇒ tepkime sola (NH₃ ayrışması yönüne) ilerler. Puanlama: (a) 5, (b) 5. {{neden: Ürün gaz mol sayısından giren gaz mol sayısını çıkar ¦ Sıcaklığı Kelvine çevirip K_p ve K_c ilişkisini uygula ¦ Verilen derişimlerle tepkime katsayısını yazıp K_c ile karşılaştır ¦ Q değeri K_c değerinden büyük olduğundan ürünler azalır}}
 > T kelvin, R = 0,08206 L·atm/(mol·K).
 
 ? klasik
 Dönem tekrarı (stokiyometri + gazlar): 5,00 g Mg, 100 mL 2,00 M HCl ile tepkimeye giriyor: Mg + 2HCl → MgCl₂ + H₂. (a) Sınırlayıcı bileşeni bulunuz. (b) 25 °C ve 1,00 atm'de oluşan H₂ hacmini hesaplayınız. (c) Artan maddenin miktarını bulunuz.
-= (a) n(Mg) = 5,00/24,31 = 0,2057 mol; n(HCl) = 0,200 mol ⇒ HCl/2 = 0,100 < 0,2057 ⇒ HCl sınırlayıcı. (b) n(H₂) = 0,100 mol; V = 0,100 × 0,08206 × 298,15/1,00 = 2,45 L. (c) Tükenen Mg = 0,100 mol ⇒ artan 0,1057 mol = 2,57 g Mg. Puanlama: (a) 4, (b) 3, (c) 3.
+= (a) n(Mg) = 5,00/24,31 = 0,2057 mol; n(HCl) = 0,200 mol ⇒ HCl/2 = 0,100 < 0,2057 ⇒ HCl sınırlayıcı. (b) n(H₂) = 0,100 mol; V = 0,100 × 0,08206 × 298,15/1,00 = 2,45 L. (c) Tükenen Mg = 0,100 mol ⇒ artan 0,1057 mol = 2,57 g Mg. Puanlama: (a) 4, (b) 3, (c) 3. {{neden: Mg kütlesini mol kütlesine böl, HCl molaritesini hacimle çarp ¦ HCl molünü stokiyometrik katsayısına bölüp Mg molüyle karşılaştır ¦ Daha küçük stokiyometrik oran veren bileşen önce tükenir ¦ Sınırlayıcı HCl molünün yarısından H₂ molünü al ¦ İdeal gaz yasasıyla H₂ hacmini elde et ¦ Tepkime oranına göre harcanan Mg molünü belirle ¦ Başlangıçtan tükenen Mg molünü çıkarıp mol kütlesiyle çarp}}
 > Çözelti + gaz stokiyometrisi birleşik problemi.
 
 ## zor
@@ -173,7 +173,7 @@ CO + H₂O ⇌ CO₂ + H₂, K_c = 4,00. 1,00 M CO ve 1,00 M H₂O ile başlanı
 - 0,800 M
 - 2,00 M
 * 0,667 M
-> x²/(1 − x)² = 4 ⇒ x/(1 − x) = 2.
+> x²/(1 − x)² = 4 ⇒ x/(1 − x) = 2. {{neden: ICE denge derişimlerini K_c ifadesine yerleştir ¦ İki tarafın karekökünü al}}
 
 ? coktan
 E_a = 75 kJ/mol olan bir tepkimede 300 K'de k = 1,0 × 10⁻³ s⁻¹ ise 350 K'de k yaklaşık kaçtır?
@@ -182,7 +182,7 @@ E_a = 75 kJ/mol olan bir tepkimede 300 K'de k = 1,0 × 10⁻³ s⁻¹ ise 350 K'
 - 1,2 × 10⁻² s⁻¹
 - 0,73 s⁻¹
 - 1,0 × 10⁻⁴ s⁻¹
-> ln(k₂/k₁) = (75 000/8,314)(1/300 − 1/350) = 4,30.
+> ln(k₂/k₁) = (75 000/8,314)(1/300 − 1/350) = 4,30. {{neden: E_a değerini J/mol birimine çevirip Arrhenius denklemine yerleştir}}
 
 ? dy
 Katalizör, ileri tepkimeyi geri tepkimeden daha fazla hızlandırarak verimi artırır.
@@ -191,7 +191,7 @@ Katalizör, ileri tepkimeyi geri tepkimeden daha fazla hızlandırarak verimi ar
 
 ? klasik
 Dönem tekrarı (termokimya + gazlar): 25 °C ve 1,00 atm'deki 10,0 L metan tamamen yakılıyor (ΔH_yanma = −890,3 kJ/mol, su sıvı). (a) Açığa çıkan ısıyı, (b) bu ısıyla 20,0 °C'deki kaç kg suyun 80,0 °C'ye ısıtılabileceğini, (c) oluşan CO₂'nin aynı koşullardaki hacmini bulunuz.
-= (a) n = PV/RT = 10,0/(0,08206 × 298,15) = 0,409 mol ⇒ q = 0,409 × 890,3 = 364 kJ. (b) m = 364 000/(4,184 × 60,0) = 1450 g = 1,45 kg. (c) 1 mol CH₄ → 1 mol CO₂ ⇒ 10,0 L. Puanlama: (a) 4, (b) 4, (c) 2.
+= (a) n = PV/RT = 10,0/(0,08206 × 298,15) = 0,409 mol ⇒ q = 0,409 × 890,3 = 364 kJ. (b) m = 364 000/(4,184 × 60,0) = 1450 g = 1,45 kg. (c) 1 mol CH₄ → 1 mol CO₂ ⇒ 10,0 L. Puanlama: (a) 4, (b) 4, (c) 2. {{neden: İdeal gaz yasasından yakılan metanın mol sayısını al ¦ Metan molünü yanma entalpisiyle çarp ¦ Isı denkleminden su kütlesini yalnız bırakıp kilograma çevir ¦ Yanma tepkimesindeki bire bir mol oranını kullan ¦ Aynı sıcaklık ve basınçta eşit mol gaz eşit hacim kaplar}}
 > Konular birbirine bağlıdır: gaz → mol → enerji → kalorimetri.
 
 ? klasik
@@ -201,7 +201,7 @@ Birinci derece bir tepkimede [A] 0 s'de 0,100 M, 300 s'de 0,0500 M ölçülüyor
 
 ? klasik
 CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g) tepkimesinin belirli bir sıcaklıkta K_c = 4,00'tür. (a) 1,00 M CO ve 1,00 M H₂O ile başlanırsa denge derişimlerini bulunuz. (b) Dengeye 1,00 M H₂O daha eklenirse yeni dengede [CO]'yu bulunuz. (c) Sonucu Le Chatelier ilkesiyle yorumlayınız.
-= (a) x²/(1 − x)² = 4 ⇒ x/(1 − x) = 2 ⇒ x = 0,667 M. [CO₂] = [H₂] = 0,667; [CO] = [H₂O] = 0,333 M. (b) Yeni başlangıç: CO 0,333; H₂O 1,333; CO₂ 0,667; H₂ 0,667. Sağa y kadar: (0,667 + y)²/((0,333 − y)(1,333 − y)) = 4 ⇒ (0,667 + y)² = 4(0,444 − 1,667y + y²) ⇒ 0,4444 + 1,333y + y² = 1,778 − 6,667y + 4y² ⇒ 3y² − 8,000y + 1,333 = 0 ⇒ y = [8 − √(64 − 16)]/6 = (8 − 6,928)/6 = 0,1786. [CO] = 0,333 − 0,179 = 0,155 M. (c) Giren (H₂O) eklenince denge sağa kayar ve CO daha fazla tüketilir (CO dönüşümü %66,7'den %84,5'e çıkar). Puanlama: (a) 3, (b) 5, (c) 2.
+= (a) x²/(1 − x)² = 4 ⇒ x/(1 − x) = 2 ⇒ x = 0,667 M. [CO₂] = [H₂] = 0,667; [CO] = [H₂O] = 0,333 M. (b) Yeni başlangıç: CO 0,333; H₂O 1,333; CO₂ 0,667; H₂ 0,667. Sağa y kadar: (0,667 + y)²/((0,333 − y)(1,333 − y)) = 4 ⇒ (0,667 + y)² = 4(0,444 − 1,667y + y²) ⇒ 0,4444 + 1,333y + y² = 1,778 − 6,667y + 4y² ⇒ 3y² − 8,000y + 1,333 = 0 ⇒ y = [8 − √(64 − 16)]/6 = (8 − 6,928)/6 = 0,1786. [CO] = 0,333 − 0,179 = 0,155 M. (c) Giren (H₂O) eklenince denge sağa kayar ve CO daha fazla tüketilir (CO dönüşümü %66,7'den %84,5'e çıkar). Puanlama: (a) 3, (b) 5, (c) 2. {{neden: ICE denge derişimlerini K_c ifadesine yerleştir ¦ İki tarafın karekökünü al ¦ x değerini çözüp ürünlerin denge derişimlerini yaz ¦ Başlangıç derişiminden x değerini çıkararak girenleri yaz ¦ Eklenen H₂O ile yeni ICE tablosu kurup K_c ifadesine yaz ¦ Paydadaki ifadeyi açıp sağ tarafla çarp ¦ İki taraftaki parantezleri aç ¦ Tüm terimleri tek tarafta toplayıp ikinci derece denklem oluştur ¦ Kök formülüyle fiziksel olarak anlamlı küçük kökü seç ¦ Önceki CO derişiminden y değişimini çıkar}}
 > Ucuz bir girenin fazlası, pahalı girenin dönüşümünü artırmak için kullanılır.
 
 ? klasik
@@ -213,19 +213,19 @@ Haber–Bosch sürecinde (N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ) neden yaklaş
 
 ? klasik
 Aşağıdaki tepkimeler için K_c ifadelerini yazınız: (a) 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), (b) C(k) + H₂O(g) ⇌ CO(g) + H₂(g), (c) AgCl(k) ⇌ Ag⁺(aq) + Cl⁻(aq). (d) (a)'nın K_c'si 280 ise SO₃(g) ⇌ SO₂(g) + ½O₂(g) için K_c nedir?
-= (a) K = [SO₃]²/([SO₂]²[O₂]). (b) K = [CO][H₂]/[H₂O] (C katısı yazılmaz). (c) K = [Ag⁺][Cl⁻] (çözünürlük çarpımı). (d) Ters çevir ⇒ 1/280; ½ ile çarp ⇒ (1/280)^½ = 0,0598. Puanlama: (a) 2, (b) 2, (c) 2, (d) 4.
+= (a) K = [SO₃]²/([SO₂]²[O₂]). (b) K = [CO][H₂]/[H₂O] (C katısı yazılmaz). (c) K = [Ag⁺][Cl⁻] (çözünürlük çarpımı). (d) Ters çevir ⇒ 1/280; ½ ile çarp ⇒ (1/280)^½ = 0,0598. Puanlama: (a) 2, (b) 2, (c) 2, (d) 4. {{neden: Ürünler bölü girenler oranında katsayıları üs olarak yaz ¦ Heterojen dengede yalnızca gaz türlerini K_c ifadesine al ¦ Saf katıyı dışarıda bırakıp yalnızca sulu iyonları yaz ¦ Tepkime yönünü değiştirmek için K_c değerinin çarpmaya göre tersini al ¦ Ters çevrilmiş K_c değerini yazıp yarıya indirme adımına geç ¦ Katsayılar yarıya indiği için K_c değerinin karekökünü al}}
 > Ters çevirme 1/K, katsayıları n ile çarpma Kⁿ verir.
 
 ? klasik
 Dönem tekrarı (titrasyon): 0,500 g potasyum hidrojen ftalat (KHP, KHC₈H₄O₄, M = 204,22 g/mol, bir protonlu asit) NaOH çözeltisiyle titre ediliyor ve 24,50 mL harcanıyor. NaOH'ın molaritesini bulunuz. KHP neden birincil standart olarak kullanılır?
-= n(KHP) = 0,500/204,22 = 2,448 × 10⁻³ mol = n(NaOH). M = 2,448 × 10⁻³/0,02450 = 0,0999 M. KHP saf, kararlı, nem çekmeyen, mol kütlesi büyük (tartım hatası küçük) bir katıdır; NaOH ise havadan nem ve CO₂ çektiği için doğrudan tartılarak hazırlanamaz. Puanlama: mol 3, molarite 4, açıklama 3.
+= n(KHP) = 0,500/204,22 = 2,448 × 10⁻³ mol = n(NaOH). M = 2,448 × 10⁻³/0,02450 = 0,0999 M. KHP saf, kararlı, nem çekmeyen, mol kütlesi büyük (tartım hatası küçük) bir katıdır; NaOH ise havadan nem ve CO₂ çektiği için doğrudan tartılarak hazırlanamaz. Puanlama: mol 3, molarite 4, açıklama 3. {{neden: KHP kütlesini mol kütlesine böl, bire bir stokiyometriyle NaOH molüne eşitle}}
 > Standartlaştırma, titrasyonun doğruluğunu belirler.
 
 ## orta
 
 ? klasik
 Dönem tekrarı (formül): Bir ester kütlece %54,53 C, %9,15 H ve %36,32 O içerir. Buhar yoğunluğu ölçümünden mol kütlesi 88,1 g/mol bulunmuştur. Kaba ve molekül formülünü bulunuz.
-= C: 54,53/12,01 = 4,540; H: 9,15/1,008 = 9,08; O: 36,32/16,00 = 2,270. O'ya bölünce 2 : 4 : 1 ⇒ C₂H₄O (44,05). n = 88,1/44,05 = 2 ⇒ C₄H₈O₂ (etil asetat). Puanlama: moller 4, oran 3, formüller 3.
+= C: 54,53/12,01 = 4,540; H: 9,15/1,008 = 9,08; O: 36,32/16,00 = 2,270. O'ya bölünce 2 : 4 : 1 ⇒ C₂H₄O (44,05). n = 88,1/44,05 = 2 ⇒ C₄H₈O₂ (etil asetat). Puanlama: moller 4, oran 3, formüller 3. {{neden: Yüz gramda C kütlesini atom kütlesine böl ¦ Yüz gramda H kütlesini atom kütlesine böl ¦ Yüz gramda O kütlesini atom kütlesine böl ¦ En küçük mol sayısına bölerek tam sayı oranlarını elde et ¦ Oranlardan kaba formülü ve birim kütlesini yaz ¦ Verilen mol kütlesini kaba formül kütlesine böl ¦ Kaba formül alt indislerini kat sayısıyla çarp}}
 > Yüzde → mol → oran → kaba formül → M ile n.
 
 ? klasik
@@ -235,17 +235,17 @@ Dönem tekrarı (bağ): SO₂, SO₃ ve SO₄²⁻ türleri için kükürdün el
 
 ? klasik
 Aktivasyon enerjisi 75,0 kJ/mol olan bir tepkimenin hız sabiti 300 K'de 1,0 × 10⁻³ s⁻¹'dir. (a) 350 K'deki hız sabitini bulunuz. (b) Her iki sıcaklıkta yarılanma sürelerini (birinci derece) karşılaştırınız. (c) Bir katalizör E_a'yı 50,0 kJ/mol'e düşürürse 300 K'de hız kaç kat artar (A değişmez)?
-= (a) ln(k₂/k₁) = (75 000/8,314)(1/300 − 1/350) = 9021 × 4,762 × 10⁻⁴ = 4,296 ⇒ k₂ = 73,4 × 10⁻³ = 0,0734 s⁻¹. (b) t½(300 K) = 693 s; t½(350 K) = 9,4 s. (c) k_kat/k = e^((75 000 − 50 000)/(8,314 × 300)) = e^10,02 ≈ 2,3 × 10⁴ kat. Puanlama: (a) 4, (b) 2, (c) 4.
+= (a) ln(k₂/k₁) = (75 000/8,314)(1/300 − 1/350) = 9021 × 4,762 × 10⁻⁴ = 4,296 ⇒ k₂ = 73,4 × 10⁻³ = 0,0734 s⁻¹. (b) t½(300 K) = 693 s; t½(350 K) = 9,4 s. (c) k_kat/k = e^((75 000 − 50 000)/(8,314 × 300)) = e^10,02 ≈ 2,3 × 10⁴ kat. Puanlama: (a) 4, (b) 2, (c) 4. {{neden: E_a değerini J/mol birimine çevirip iki noktalı Arrhenius denklemine yaz ¦ Üstelini alıp k₁ ile çarparak yeni hız sabitini elde et ¦ Birinci derece yarılanma formülünü ilk hız sabitine uygula ¦ Birinci derece yarılanma formülünü yüksek sıcaklık hız sabitine uygula ¦ Arrhenius oranında aktivasyon enerjisi farkını kullanarak hız artışını al}}
 > E_a'daki küçük azalma, hızda üstel artış sağlar.
 
 ## zor
 
 ? klasik
 Dönem tekrarı (gaz + denge): 2,00 L'lik bir kaba 500 K'de 0,200 mol N₂O₄ konuyor: N₂O₄(g) ⇌ 2NO₂(g). Dengede toplam basınç 5,76 atm ölçülüyor. (a) Denge mol sayılarını, (b) K_c ve K_p'yi bulunuz.
-= Başlangıç basıncı (yalnız N₂O₄): P = nRT/V = 0,200 × 0,08206 × 500/2,00 = 4,103 atm. Denge: toplam mol = 0,200 + x ⇒ 5,76/4,103 = (0,200 + x)/0,200 ⇒ 0,200 + x = 0,2808 ⇒ x = 0,0808 mol. (a) n(N₂O₄) = 0,1192 mol; n(NO₂) = 0,1616 mol. (b) [N₂O₄] = 0,0596 M; [NO₂] = 0,0808 M ⇒ K_c = 0,0808²/0,0596 = 0,1095 ≈ 0,110. K_p = K_c(RT)^1 = 0,1095 × 41,03 = 4,49. Puanlama: başlangıç basıncı 2, x 3, mol sayıları 2, K'ler 3.
+= Başlangıç basıncı (yalnız N₂O₄): P = nRT/V = 0,200 × 0,08206 × 500/2,00 = 4,103 atm. Denge: toplam mol = 0,200 + x ⇒ 5,76/4,103 = (0,200 + x)/0,200 ⇒ 0,200 + x = 0,2808 ⇒ x = 0,0808 mol. (a) n(N₂O₄) = 0,1192 mol; n(NO₂) = 0,1616 mol. (b) [N₂O₄] = 0,0596 M; [NO₂] = 0,0808 M ⇒ K_c = 0,0808²/0,0596 = 0,1095 ≈ 0,110. K_p = K_c(RT)^1 = 0,1095 × 41,03 = 4,49. Puanlama: başlangıç basıncı 2, x 3, mol sayıları 2, K'ler 3. {{neden: İdeal gaz yasasıyla başlangıç N₂O₄ basıncını elde et ¦ ICE tablosunda ayrışan x mol için toplam molü yaz ¦ Sabit hacim ve sıcaklıkta basınç oranını mol oranına eşitle ¦ Basınç oranını başlangıç mol sayısıyla çarp ¦ Toplam molden başlangıç molünü çıkararak x değerini al ¦ Başlangıç N₂O₄ molünden x değerini çıkar ¦ Stokiyometri gereği x değerini ikiyle çarp ¦ Denge N₂O₄ molünü kap hacmine böl ¦ Denge NO₂ molünü kap hacmine böl ¦ Denge derişimlerini K_c ifadesine yerleştir ¦ Gaz mol farkını kullanarak K_c değerinden K_p değerine geç}}
 > Toplam basınç artışı, ayrışan miktarı ölçmenin pratik yoludur.
 
 ? klasik
 Dönem tekrarı (koligatif + formül): 1,00 g elektrolit olmayan bir madde 50,0 g suda çözülünce donma noktası −0,207 °C oluyor (K_d = 1,86 °C/m). Madde kütlece %40,0 C, %6,71 H ve %53,3 O içeriyor. Molekül formülünü bulunuz.
-= m = 0,207/1,86 = 0,1113 mol/kg; n = 0,1113 × 0,0500 = 5,565 × 10⁻³ mol; M = 1,00/5,565 × 10⁻³ = 180 g/mol. Kaba formül: C 3,33; H 6,66; O 3,33 ⇒ CH₂O (30,03). n = 180/30,03 = 6 ⇒ C₆H₁₂O₆. Puanlama: M 5, kaba formül 3, molekül formülü 2.
+= m = 0,207/1,86 = 0,1113 mol/kg; n = 0,1113 × 0,0500 = 5,565 × 10⁻³ mol; M = 1,00/5,565 × 10⁻³ = 180 g/mol. Kaba formül: C 3,33; H 6,66; O 3,33 ⇒ CH₂O (30,03). n = 180/30,03 = 6 ⇒ C₆H₁₂O₆. Puanlama: M 5, kaba formül 3, molekül formülü 2. {{neden: Donma noktası düşmesini K_d sabitine böl ¦ Molaliteyi kilogram cinsinden su kütlesiyle çarp ¦ Çözünen kütlesini mol sayısına bölerek mol kütlesini al ¦ Kütle yüzdelerini ilgili atom kütlelerine böl ¦ En küçük mole bölerek kaba formülü ve birim kütlesini yaz ¦ Mol kütlesini kaba formül kütlesine böl ¦ Kaba formül alt indislerini kat sayısıyla çarp}}
 > Farklı haftaların araçları tek problemde birleşir.

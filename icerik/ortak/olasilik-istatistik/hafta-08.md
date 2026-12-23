@@ -45,7 +45,7 @@ Cov(X, Y) = 3 ise Cov(2X, −Y) kaçtır?
 - −3
 - 12
 * −6
-> Cov(aX, cY) = ac Cov(X, Y).
+> Cov(aX, cY) = ac Cov(X, Y). {{neden: Kovaryansın doğrusal ölçekleme özelliğini kullan}}
 
 ? dy
 X ve Y bağımsızsa Cov(X, Y) = 0'dır.
@@ -64,7 +64,7 @@ Aynı tablo için E[XY], Cov(X, Y), Var(X), Var(Y) ve ρ'yu bulunuz; işaretini 
 
 ? klasik
 Aynı tablo için P(X = x | Y = 1) koşullu dağılımını, E[X | Y = 1]'i ve P(Y = 1 | X = 0)'ı bulunuz.
-= P(X = 0 | Y = 1) = 0,2/0,4 = 0,5; P(X = 1 | Y = 1) = 0,1/0,4 = 0,25; P(X = 2 | Y = 1) = 0,25. E[X | Y = 1] = 0,25 + 0,5 = 0,75. P(Y = 1 | X = 0) = 0,2/0,3 = 2/3. Puanlama: koşullu dağılım 5, koşullu E 3, son olasılık 2.
+= P(X = 0 | Y = 1) = 0,2/0,4 = 0,5; P(X = 1 | Y = 1) = 0,1/0,4 = 0,25; P(X = 2 | Y = 1) = 0,25. E[X | Y = 1] = 0,25 + 0,5 = 0,75. P(Y = 1 | X = 0) = 0,2/0,3 = 2/3. Puanlama: koşullu dağılım 5, koşullu E 3, son olasılık 2. {{neden: Ortak olasılığı Y marjinal olasılığına böl ¦ Ortak olasılığı Y marjinal olasılığına böl ¦ Ortak olasılığı Y marjinal olasılığına böl ¦ X değerlerini koşullu olasılıklarıyla çarpıp topla ¦ Ortak olasılığı X marjinal olasılığına böl}}
 > E[X | Y = 1] = 0,75 < E[X] = 1,1: negatif kovaryansla tutarlı.
 
 ? klasik
@@ -74,12 +74,12 @@ X ∈ {1, 2} (olasılıklar 1/4, 3/4) ve Y ∈ {0, 1} (1/3, 2/3) bağımsız de�
 
 ? klasik
 Var(X) = 4, Var(Y) = 9, Cov(X, Y) = −2 olsun. (a) Var(X + Y), (b) Var(X − Y), (c) Var(2X − Y), (d) ρ'yu bulunuz.
-= (a) 4 + 9 − 4 = 9. (b) 4 + 9 + 4 = 17. (c) 4·4 + 9 − 2·2·(−2) = 16 + 9 + 8 = 33. (d) ρ = −2/(2·3) = −1/3. Puanlama: her şık 2,5.
-> Var(aX + bY) = a²Var(X) + b²Var(Y) + 2ab Cov(X, Y).
+= (a) 4 + 9 − 4 = 9. (b) 4 + 9 + 4 = 17. (c) 4·4 + 9 − 2·2·(−2) = 16 + 9 + 8 = 33. (d) ρ = −2/(2·3) = −1/3. Puanlama: her şık 2,5. {{neden: Toplamın varyans formülünde verilenleri yerine koy ¦ Farkın varyans formülünde kovaryans terimini çıkar ¦ Doğrusal bileşimin varyans formülünü uygula ¦ Kovaryansı standart sapmaların çarpımına böl}}
+> Var(aX + bY) = a²Var(X) + b²Var(Y) + 2ab Cov(X, Y). {{neden: Doğrusal bileşimin genel varyans formülünü yaz}}
 
 ? klasik
 Kovaryans ve korelasyonun farkını açıklayınız. Bir veri setinde uzunluk cm cinsinden ölçüldüğünde Cov(uzunluk, ağırlık) = 50 bulunmuş. Uzunluk mm'ye çevrilirse kovaryans ve korelasyon nasıl değişir?
-= Kovaryans birime bağlıdır (değişkenlerin birimlerinin çarpımı); büyüklüğü yorumlanamaz. Korelasyon kovaryansın standart sapmalara bölünmüş hâlidir; birimsizdir ve [−1, 1]'dedir. mm = 10·cm ⇒ Cov(10X, Y) = 10·50 = 500; ρ değişmez (pay ve payda aynı oranda büyür). Puanlama: fark 4, kovaryans 3, korelasyon 3.
+= Kovaryans birime bağlıdır (değişkenlerin birimlerinin çarpımı); büyüklüğü yorumlanamaz. Korelasyon kovaryansın standart sapmalara bölünmüş hâlidir; birimsizdir ve [−1, 1]'dedir. mm = 10·cm ⇒ Cov(10X, Y) = 10·50 = 500; ρ değişmez (pay ve payda aynı oranda büyür). Puanlama: fark 4, kovaryans 3, korelasyon 3. {{neden: Birim dönüşüm katsayısını belirle ¦ Kovaryansın ölçekleme özelliğini uygula}}
 > İlişkinin gücünü karşılaştırmak için korelasyon kullanılır.
 
 ## orta
@@ -91,7 +91,7 @@ f(x, y) = kxy, 0 ≤ x, y ≤ 1 bir ortak yoğunluk ise k kaçtır?
 - 2
 - 1/4
 - 8
-> ∬xy = 1/4.
+> ∬xy = 1/4. {{neden: Ortak yoğunluğu birim kare üzerinde integre et}}
 
 ? coktan
 f(x, y) = 2, 0 < y < x < 1 için f_X(x) nedir?
@@ -156,13 +156,13 @@ X ∈ {−1, 0, 1} eş olasılıklı ve Y = X² olsun. Cov(X, Y) = 0 olduğunu g
 
 ? klasik
 İki yatırımın yıllık getirileri: σ₁ = σ₂ = 10 (%), ρ = −0,5. Paranın yarısı birine, yarısı diğerine yatırılıyor. Portföy getirisinin standart sapmasını bulunuz; ρ = 1 ve ρ = 0 durumlarıyla karşılaştırınız.
-= Var = 0,25·100 + 0,25·100 + 2·0,5·0,5·ρ·10·10 = 50 + 50ρ. ρ = −0,5: 25 ⇒ σ = 5. ρ = 0: 50 ⇒ σ ≈ 7,07. ρ = 1: 100 ⇒ σ = 10. Korelasyon azaldıkça çeşitlendirmenin riski azaltma etkisi artar. Puanlama: formül 4, üç durum 4, yorum 2.
+= Var = 0,25·100 + 0,25·100 + 2·0,5·0,5·ρ·10·10 = 50 + 50ρ. ρ = −0,5: 25 ⇒ σ = 5. ρ = 0: 50 ⇒ σ ≈ 7,07. ρ = 1: 100 ⇒ σ = 10. Korelasyon azaldıkça çeşitlendirmenin riski azaltma etkisi artar. Puanlama: formül 4, üç durum 4, yorum 2. {{neden: Eşit ağırlıklı portföyün varyansını korelasyon cinsinden yaz ¦ Korelasyon değerini varyans ifadesinde yerine koy ¦ Standart sapma için varyansın karekökünü al ¦ Korelasyon değerini varyans ifadesinde yerine koy ¦ Standart sapma için varyansın karekökünü al ¦ Korelasyon değerini varyans ifadesinde yerine koy ¦ Standart sapma için varyansın karekökünü al}}
 > ρ = −1 olsaydı risk tamamen sıfırlanırdı.
 
 ? klasik
 Ortak OKF: p(1,1) = 0,2; p(1,2) = 0,1; p(2,1) = 0,1; p(2,2) = 0,3; p(3,1) = 0,1; p(3,2) = 0,2. E[X], E[Y], Cov(X, Y), Var(X + Y) ve E[X | Y = 2]'yi bulunuz.
 = p_X: 0,3; 0,4; 0,3 ⇒ E[X] = 2, Var(X) = 4,6 − 4 = 0,6. p_Y: 0,4; 0,6 ⇒ E[Y] = 1,6, Var(Y) = 0,24. E[XY] = 0,2 + 0,2 + 0,2 + 1,2 + 0,3 + 1,2 = 3,3 ⇒ Cov = 3,3 − 3,2 = 0,1. Var(X + Y) = 0,6 + 0,24 + 0,2 = 1,04. E[X | Y = 2] = (0,1 + 0,6 + 0,6)/0,6 = 13/6 ≈ 2,17. Puanlama: marjinaller 2, Cov 3, Var(X + Y) 2, koşullu E 3.
-> E[X | Y = 1] = 0,7/0,4 = 1,75 < 2,17: Y büyüdükçe X'in ortalaması artıyor (Cov > 0).
+> E[X | Y = 1] = 0,7/0,4 = 1,75 < 2,17: Y büyüdükçe X'in ortalaması artıyor (Cov > 0). {{neden: -}}
 
 ## zor
 
@@ -182,7 +182,7 @@ X₁, …, Xₙ bağımsız ve her birinin varyansı σ² ise X̄'nin varyansı 
 - nσ²
 - σ/√n
 - σ²/n²
-> Var(ΣXᵢ/n) = nσ²/n².
+> Var(ΣXᵢ/n) = nσ²/n². {{neden: Bağımsız toplamın varyansını n kareye böl}}
 
 ? coktan
 X ve Y bağımsız ise E[XY] için hangisi doğrudur?
@@ -200,7 +200,7 @@ X ve Y bağımsız ise E[XY] için hangisi doğrudur?
 - 0,67
 * 0,8
 - 1
-> w = σ₂²/(σ₁² + σ₂²) = 400/500.
+> w = σ₂²/(σ₁² + σ₂²) = 400/500. {{neden: En küçük varyanslı portföy ağırlık formülünü uygula}}
 
 ? coktan
 Bir zar iki kez atılıyor; X₁ ilk zar, S = X₁ + X₂. ρ(X₁, S) kaçtır?
@@ -209,7 +209,7 @@ Bir zar iki kez atılıyor; X₁ ilk zar, S = X₁ + X₂. ρ(X₁, S) kaçtır?
 - 1
 - 35/12
 * 1/√2
-> Cov = Var(X₁), σ_S = √2·σ.
+> Cov = Var(X₁), σ_S = √2·σ. {{neden: Bağımsızlıkla kovaryansı ve toplamın standart sapmasını yaz}}
 
 ? dy
 Her X, Y için |Cov(X, Y)| ≤ σ_X σ_Y'dir.
@@ -218,17 +218,17 @@ Her X, Y için |Cov(X, Y)| ≤ σ_X σ_Y'dir.
 
 ? klasik
 Var(X + Y) = Var(X) + Var(Y) + 2Cov(X, Y) eşitliğini tanımdan ispatlayınız. Buradan bağımsız X₁, …, Xₙ (her biri σ²) için Var(X̄) = σ²/n sonucunu çıkarınız.
-= Var(X + Y) = E[((X − μ_X) + (Y − μ_Y))²] = E[(X − μ_X)²] + E[(Y − μ_Y)²] + 2E[(X − μ_X)(Y − μ_Y)] = Var(X) + Var(Y) + 2Cov. Genelleşme: Var(ΣXᵢ) = ΣVar(Xᵢ) + 2Σ_{i<j}Cov(Xᵢ, Xⱼ); bağımsızlıkta kovaryanslar 0 ⇒ nσ². Var(X̄) = Var(ΣXᵢ)/n² = σ²/n. Puanlama: ispat 5, genelleme 2, X̄ 3.
+= Var(X + Y) = E[((X − μ_X) + (Y − μ_Y))²] = E[(X − μ_X)²] + E[(Y − μ_Y)²] + 2E[(X − μ_X)(Y − μ_Y)] = Var(X) + Var(Y) + 2Cov. Genelleşme: Var(ΣXᵢ) = ΣVar(Xᵢ) + 2Σ_{i<j}Cov(Xᵢ, Xⱼ); bağımsızlıkta kovaryanslar 0 ⇒ nσ². Var(X̄) = Var(ΣXᵢ)/n² = σ²/n. Puanlama: ispat 5, genelleme 2, X̄ 3. {{neden: Kareyi açıp beklenen değerin doğrusallığını uygula ¦  ¦ Özdeş varyanslı n terimi topla ¦ Sabit çarpanı varyans dışına karesiyle çıkar}}
 > Bu sonuç örneklem ortalamasının neden daha güvenilir olduğunu açıklar (9. hafta).
 
 ? klasik
 Bir zar iki kez atılıyor; X₁ ilk zar, X₂ ikinci zar, S = X₁ + X₂, D = X₁ − X₂. (a) Cov(X₁, S) ve ρ(X₁, S)'yi, (b) Cov(S, D)'yi bulunuz. (c) S ve D bağımsız mıdır?
-= Var(Xᵢ) = 35/12. (a) Cov(X₁, X₁ + X₂) = Var(X₁) + 0 = 35/12. Var(S) = 35/6 ⇒ ρ = (35/12)/√(35/12·35/6) = 1/√2 ≈ 0,707. (b) Cov(S, D) = Var(X₁) − Var(X₂) = 0. (c) Bağımsız değil: S = 12 ise D = 0 kesin; P(S = 12, D = 1) = 0 ≠ P(S = 12)P(D = 1) = (1/36)(5/36). Puanlama: (a) 4, (b) 3, (c) 3.
+= Var(Xᵢ) = 35/12. (a) Cov(X₁, X₁ + X₂) = Var(X₁) + 0 = 35/12. Var(S) = 35/6 ⇒ ρ = (35/12)/√(35/12·35/6) = 1/√2 ≈ 0,707. (b) Cov(S, D) = Var(X₁) − Var(X₂) = 0. (c) Bağımsız değil: S = 12 ise D = 0 kesin; P(S = 12, D = 1) = 0 ≠ P(S = 12)P(D = 1) = (1/36)(5/36). Puanlama: (a) 4, (b) 3, (c) 3. {{neden: Hilesiz tek zarın bilinen varyansını yaz ¦ Kovaryansın doğrusallığını ve zarların bağımsızlığını kullan ¦ Bağımsız iki zarın varyanslarını topla ¦ Kovaryansı standart sapmaların çarpımına böl ¦ Kovaryansı açıp özdeş zarların varyans farkını al ¦ Karşı örnek oluşturarak bağımlılığı göster ¦ Ortak olasılığın marjinal olasılıklar çarpımına eşit olmadığını göster}}
 > Yine korelasyonsuz ama bağımlı bir örnek.
 
 ? klasik
 Bağımsız iki getiride σ₁ = 10, σ₂ = 20; portföy wX₁ + (1 − w)X₂. Varyansı en küçükleyen w'yi türevle bulunuz ve en küçük standart sapmayı hesaplayınız. Bu değer neden her iki yatırımın σ'sından da küçüktür?
-= V(w) = 100w² + 400(1 − w)². V'(w) = 200w − 800(1 − w) = 0 ⇒ w = 0,8. V = 100·0,64 + 400·0,04 = 64 + 16 = 80 ⇒ σ ≈ 8,94 < 10. Bağımsız riskler kısmen birbirini götürür; çeşitlendirme toplam riski en düşük riskli tek varlığın altına indirebilir. Puanlama: V(w) 3, türev 3, sonuç 2, yorum 2.
+= V(w) = 100w² + 400(1 − w)². V'(w) = 200w − 800(1 − w) = 0 ⇒ w = 0,8. V = 100·0,64 + 400·0,04 = 64 + 16 = 80 ⇒ σ ≈ 8,94 < 10. Bağımsız riskler kısmen birbirini götürür; çeşitlendirme toplam riski en düşük riskli tek varlığın altına indirebilir. Puanlama: V(w) 3, türev 3, sonuç 2, yorum 2. {{neden: Bağımsız portföyün varyansını w cinsinden yaz ¦ Minimum için w değişkenine göre türev alıp sıfıra eşitle ¦ Birinci derece denklemden w ağırlığını çöz ¦ Optimal ağırlığı varyans fonksiyonunda yerine koy ¦ Standart sapma için varyansın karekökünü al}}
 > Genel formül (ρ = 0): w* = σ₂²/(σ₁² + σ₂²).
 
 ? klasik
@@ -259,5 +259,5 @@ X ve Y bağımsız, E[X] = 3, Var(X) = 2, E[Y] = −1, Var(Y) = 5. W = 2X − 3Y
 
 ? klasik
 n bağımsız denemede başarı sayıları X (olasılık p₁) ve Y (olasılık p₂) değil, tek bir denemede üç sonuçtan biri çıkıyor: A (p₁), B (p₂), C (1 − p₁ − p₂). n denemede X = A sayısı, Y = B sayısı. Gösterge değişkenleri kullanarak Cov(X, Y) = −np₁p₂ olduğunu gösteriniz ve işaretini yorumlayınız. (n = 10, p₁ = 0,2, p₂ = 0,3 için ρ'yu hesaplayınız.)
-= X = ΣIᵢ, Y = ΣJᵢ (Iᵢ: i. denemede A, Jᵢ: B). Aynı denemede A ve B birlikte olamaz ⇒ E[IᵢJᵢ] = 0 ⇒ Cov(Iᵢ, Jᵢ) = −p₁p₂. Farklı denemeler bağımsız ⇒ Cov(Iᵢ, Jⱼ) = 0. Cov(X, Y) = Σᵢ Cov(Iᵢ, Jᵢ) = −np₁p₂ < 0: A sayısı arttıkça B'ye kalan deneme azalır. Sayısal: Cov = −0,6; Var(X) = 1,6, Var(Y) = 2,1 ⇒ ρ = −0,6/√3,36 ≈ −0,327. Puanlama: gösterge kurulumu 3, Cov ispatı 4, sayısal 3.
+= X = ΣIᵢ, Y = ΣJᵢ (Iᵢ: i. denemede A, Jᵢ: B). Aynı denemede A ve B birlikte olamaz ⇒ E[IᵢJᵢ] = 0 ⇒ Cov(Iᵢ, Jᵢ) = −p₁p₂. Farklı denemeler bağımsız ⇒ Cov(Iᵢ, Jⱼ) = 0. Cov(X, Y) = Σᵢ Cov(Iᵢ, Jᵢ) = −np₁p₂ < 0: A sayısı arttıkça B'ye kalan deneme azalır. Sayısal: Cov = −0,6; Var(X) = 1,6, Var(Y) = 2,1 ⇒ ρ = −0,6/√3,36 ≈ −0,327. Puanlama: gösterge kurulumu 3, Cov ispatı 4, sayısal 3. {{neden:  ¦  ¦ Çarpım her zaman sıfır olduğundan beklenen değeri sıfırdır ¦ Kovaryans formülünde sıfırdan beklenen değerlerin çarpımını çıkar ¦  ¦ Bağımsız göstergelerin kovaryansı sıfırdır ¦ Kovaryansın çift doğrusallığıyla yalnızca aynı deneme terimlerini topla ¦ Verilen değerleri kovaryans formülünde yerine koy ¦ X ve Y için binom varyans formülünü uygula ¦ Kovaryansı standart sapmaların çarpımına böl}}
 > Bu, çok terimli (multinom) dağılımın kovaryansıdır.

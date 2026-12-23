@@ -9,7 +9,7 @@ Dairesel bir milde burulma kayma gerilmesi kesit boyunca nasıl dağılır?
 - Merkezde en büyük, dışta sıfır
 - Parabolik, ortada en büyük
 - Yalnız dış yüzeyde
-> τ = Tρ/J.
+> τ = Tρ/J. {{neden: Burulma kayma gerilmesinin yarıçapla doğrusal değiştiğini yaz}}
 
 ? coktan
 Dolu dairesel milin kutupsal atalet momenti hangisidir?
@@ -45,7 +45,7 @@ Dolu dairesel milde en büyük kayma gerilmesi hangisidir?
 * 16T/(πd³)
 - 16T/(πd⁴)
 - 8T/(πd³)
-> τ_max = Tc/J = T(d/2)/(πd⁴/32).
+> τ_max = Tc/J = T(d/2)/(πd⁴/32). {{neden: Dış yarıçapı ve polar atalet momentini formüle yerleştir}}
 
 ? dy
 Dairesel kesitli millerde burulma sırasında kesitlerin düzlem kaldığı ve çarpılmadığı kabul edilir.
@@ -60,11 +60,11 @@ Gevrek bir malzemeden yapılmış mil burulmada genellikle mil eksenine dik bir 
 ? dy
 Aynı güçte milin dönme hızı artırılırsa iletilen tork azalır.
 = doğru
-> T = P/ω.
+> T = P/ω. {{neden: Güç ve açısal hız bağıntısından torku yaz}}
 
 ? klasik
 50 mm çaplı dolu bir çelik mil 2 kN·m tork iletmektedir. En büyük kayma gerilmesini ve milin merkezinden 15 mm uzaklıktaki kayma gerilmesini bulunuz.
-= J = πd⁴/32 = π·50⁴/32 = 613 592 mm⁴. τ_max = Tc/J = 2×10⁶·25/613 592 ≈ **81,5 MPa** (ya da 16T/(πd³)). ρ = 15 mm'de τ = Tρ/J = 2×10⁶·15/613 592 ≈ **48,9 MPa** (= 81,5·15/25). Puanlama: J 2, τ_max 3, τ(15) 2.
+= J = πd⁴/32 = π·50⁴/32 = 613 592 mm⁴. τ_max = Tc/J = 2×10⁶·25/613 592 ≈ **81,5 MPa** (ya da 16T/(πd³)). ρ = 15 mm'de τ = Tρ/J = 2×10⁶·15/613 592 ≈ **48,9 MPa** (= 81,5·15/25). Puanlama: J 2, τ_max 3, τ(15) 2. {{neden: Dolu dairesel kesitin polar atalet momentini bul ¦ Dış yarıçapı kullanarak en büyük kayma gerilmesini bul ¦ İstenen yarıçapı burulma gerilmesi formülüne yerleştir}}
 > Gerilme yarıçapla doğrusal değişir.
 
 ? klasik
@@ -74,7 +74,7 @@ Dairesel millerde burulma formülünün türetilmesinde kullanılan varsayımlar
 
 ? klasik
 50 kW güç ileten bir mil 1500 dev/dk ile dönüyor. Mildeki torku bulunuz. Emniyetli kayma gerilmesi 40 MPa ise gerekli dolu mil çapını hesaplayıp standart bir değer seçiniz.
-= ω = 2π·1500/60 = 157,1 rad/s. T = P/ω = 50 000/157,1 ≈ **318,3 N·m**. τ_max = 16T/(πd³) ≤ 40 ⇒ d³ ≥ 16·318 300/(π·40) = 40 528 mm³ ⇒ d ≥ **34,4 mm** ⇒ **d = 35 mm** seçilir. Puanlama: ω 1, T 2, denklem 2, çap ve seçim 2.
+= ω = 2π·1500/60 = 157,1 rad/s. T = P/ω = 50 000/157,1 ≈ **318,3 N·m**. τ_max = 16T/(πd³) ≤ 40 ⇒ d³ ≥ 16·318 300/(π·40) = 40 528 mm³ ⇒ d ≥ **34,4 mm** ⇒ **d = 35 mm** seçilir. Puanlama: ω 1, T 2, denklem 2, çap ve seçim 2. {{neden: Devir sayısını radyan bölü saniyeye çevir ¦ Gücü açısal hıza bölerek torku bul ¦ En büyük kayma gerilmesini emniyet sınırıyla kısıtla ¦ Torku N·mm'ye çevirip eşitsizlikten d küpü çek ¦ Küpkök alarak en küçük çapı bul ¦ Sınırı aşan ilk standart çapı seç}}
 > Birimlere dikkat: T, N·mm cinsinden kullanılmalıdır.
 
 ? klasik
@@ -91,7 +91,7 @@ d_o = 60 mm, d_i = 40 mm boru 2 kN·m tork iletiyor. Dış yüzeydeki kayma geri
 - 81 MPa
 - 94 MPa
 - 118 MPa
-> J ≈ 1,021×10⁶ mm⁴; τ = 2×10⁶·30/J.
+> J ≈ 1,021×10⁶ mm⁴; τ = 2×10⁶·30/J. {{neden: Boru kesitinin polar atalet momentini bul ¦ Dış yarıçapla burulma kayma gerilmesini yaz}}
 
 ? coktan
 d = 50 mm, L = 1,5 m, G = 80 GPa olan mil 2 kN·m torkla döndürülürse dönme açısı yaklaşık kaçtır?
@@ -100,7 +100,7 @@ d = 50 mm, L = 1,5 m, G = 80 GPa olan mil 2 kN·m torkla döndürülürse dönme
 * 3,5°
 - 7,0°
 - 35°
-> φ = TL/(GJ) ≈ 0,0611 rad.
+> φ = TL/(GJ) ≈ 0,0611 rad. {{neden: Burulma dönme açısı formülünü uygula}}
 
 ? coktan
 20 kW, 1200 dev/dk motor 1:3 oranlı dişliyle hızı 400 dev/dk'ya düşürüyor. Çıkış milindeki tork yaklaşık kaçtır (kayıp yok)?
@@ -109,7 +109,7 @@ d = 50 mm, L = 1,5 m, G = 80 GPa olan mil 2 kN·m torkla döndürülürse dönme
 * 477 N·m
 - 1432 N·m
 - 20 N·m
-> T₁ = 20 000/125,7 ≈ 159 N·m, T₂ = 3T₁.
+> T₁ = 20 000/125,7 ≈ 159 N·m, T₂ = 3T₁. {{neden: Giriş torkunu güçten bulup dişli oranıyla çarp}}
 
 ? coktan
 Birbirine geçen A (r_A) ve B (r_B) dişlilerinin dönme açıları arasındaki ilişki hangisidir?
@@ -132,27 +132,27 @@ Saf burulmadaki bir milin yüzeyinde, eksenle 45° yapan doğrultularda büyükl
 
 ? klasik
 d_o = 60 mm, d_i = 40 mm olan çelik boru 2 kN·m tork iletiyor. İç ve dış yüzeylerdeki kayma gerilmelerini bulunuz. Aynı torku aynı en büyük gerilmeyle ileten dolu milin çapını hesaplayıp iki milin kütlelerini karşılaştırınız.
-= J = π(60⁴ − 40⁴)/32 = π·10 400 000/32 ≈ 1,021×10⁶ mm⁴. τ_dış = 2×10⁶·30/1,021×10⁶ ≈ **58,8 MPa**, τ_iç = 2×10⁶·20/1,021×10⁶ ≈ **39,2 MPa**. Dolu mil: 16T/(πd³) = 58,8 ⇒ d³ = 16·2×10⁶/(π·58,8) ≈ 173 300 ⇒ d ≈ **55,8 mm**. Alanlar: boru 1571 mm², dolu π·55,8²/4 ≈ 2445 mm² ⇒ boru, dolu milin yaklaşık **%64**'ü kütlededir. Puanlama: J 1, iki gerilme 2, eşdeğer çap 2, karşılaştırma 2.
+= J = π(60⁴ − 40⁴)/32 = π·10 400 000/32 ≈ 1,021×10⁶ mm⁴. τ_dış = 2×10⁶·30/1,021×10⁶ ≈ **58,8 MPa**, τ_iç = 2×10⁶·20/1,021×10⁶ ≈ **39,2 MPa**. Dolu mil: 16T/(πd³) = 58,8 ⇒ d³ = 16·2×10⁶/(π·58,8) ≈ 173 300 ⇒ d ≈ **55,8 mm**. Alanlar: boru 1571 mm², dolu π·55,8²/4 ≈ 2445 mm² ⇒ boru, dolu milin yaklaşık **%64**'ü kütlededir. Puanlama: J 1, iki gerilme 2, eşdeğer çap 2, karşılaştırma 2. {{neden: İçi boş kesitin polar atalet momentini bul ¦ Dış ve iç yarıçaplarla burulma gerilmelerini bul ¦ Dolu milin maksimum gerilmesini borununkine eşitle ¦ Denklemden d küpü çek ¦ Küpkök alarak eşdeğer dolu mil çapını bul ¦ Kütle karşılaştırması için iki kesit alanını bul ¦ Boru alanını dolu mil alanına oranla}}
 > Aynı uzunluk ve malzemede kütle alanla orantılıdır.
 
 ? klasik
 Kademeli bir milin AB kısmı (d = 40 mm, L = 0,6 m) 1,5 kN·m, BC kısmı (d = 30 mm, L = 0,4 m) 0,5 kN·m iç tork taşımaktadır (aynı yönde). G = 80 GPa. Her kısımdaki en büyük kayma gerilmesini ve C ucunun A'ya göre dönme açısını bulunuz.
-= J_AB = π·40⁴/32 = 251 327 mm⁴, J_BC = π·30⁴/32 = 79 522 mm⁴. τ_AB = 1,5×10⁶·20/251 327 ≈ **119,4 MPa**, τ_BC = 0,5×10⁶·15/79 522 ≈ **94,3 MPa**. φ = (1,5×10⁶·600/251 327 + 0,5×10⁶·400/79 522)/80 000 = (3581 + 2515)/80 000 ≈ **0,0762 rad ≈ 4,37°**. Puanlama: J'ler 2, gerilmeler 2, açı 3.
+= J_AB = π·40⁴/32 = 251 327 mm⁴, J_BC = π·30⁴/32 = 79 522 mm⁴. τ_AB = 1,5×10⁶·20/251 327 ≈ **119,4 MPa**, τ_BC = 0,5×10⁶·15/79 522 ≈ **94,3 MPa**. φ = (1,5×10⁶·600/251 327 + 0,5×10⁶·400/79 522)/80 000 = (3581 + 2515)/80 000 ≈ **0,0762 rad ≈ 4,37°**. Puanlama: J'ler 2, gerilmeler 2, açı 3. {{neden: İki kademenin polar atalet momentlerini bul ¦ Her kademede dış yarıçapla en büyük gerilmeyi bul ¦ İki kademenin dönme açılarını toplayıp dereceye çevir}}
 > Kısımların dönmeleri aynı yöndeyse toplanır.
 
 ? klasik
 Bir milde izin verilen kayma gerilmesi 70 MPa ve izin verilen dönme açısı 1°/m'dir. Mil 2 kN·m tork iletecektir (G = 80 GPa). Her iki ölçüte göre gerekli dolu mil çapını bulunuz ve belirleyici ölçütü belirtiniz.
-= Dayanım: d³ ≥ 16T/(πτ_em) = 16·2×10⁶/(π·70) = 145 520 ⇒ d ≥ **52,6 mm**. Rijitlik: θ = T/(GJ) ≤ (π/180)/1000 rad/mm = 1,745×10⁻⁵ ⇒ J ≥ 2×10⁶/(80 000·1,745×10⁻⁵) ≈ 1,432×10⁶ mm⁴ ⇒ d ≥ (32J/π)^(1/4) ≈ **61,8 mm**. **Rijitlik ölçütü belirleyicidir** ⇒ d = 62 mm (ya da standart 65 mm) seçilir. Puanlama: dayanım 3, rijitlik 3, seçim 1.
+= Dayanım: d³ ≥ 16T/(πτ_em) = 16·2×10⁶/(π·70) = 145 520 ⇒ d ≥ **52,6 mm**. Rijitlik: θ = T/(GJ) ≤ (π/180)/1000 rad/mm = 1,745×10⁻⁵ ⇒ J ≥ 2×10⁶/(80 000·1,745×10⁻⁵) ≈ 1,432×10⁶ mm⁴ ⇒ d ≥ (32J/π)^(1/4) ≈ **61,8 mm**. **Rijitlik ölçütü belirleyicidir** ⇒ d = 62 mm (ya da standart 65 mm) seçilir. Puanlama: dayanım 3, rijitlik 3, seçim 1. {{neden: Gerilme sınırından d küp için alt sınırı bul ¦ Küpkök alarak dayanım çapını bul ¦ İzin verilen dönme açısını radyan bölü milimetreye çevir ¦ Rijitlik eşitsizliğinden gerekli en küçük J değerini çek ¦ Polar atalet momenti formülünden çapı çek ¦  ¦ Daha büyük olan çap sınırını sağlayan değeri seç}}
 > Uzun millerde çoğunlukla rijitlik ölçütü belirleyici olur.
 
 ? klasik
 d = 40 mm'lik dolu bir çelik milde emniyetli kayma gerilmesi 60 MPa'dır. Mil 600 dev/dk ile dönerse iletebileceği en büyük gücü bulunuz.
-= T_em = τ_em·πd³/16 = 60·π·40³/16 = 60·12 566 ≈ 753 982 N·mm ≈ **754 N·m**. ω = 2π·600/60 = 62,83 rad/s. P = Tω = 754·62,83 ≈ **47,4 kW**. Puanlama: T_em 3, ω 2, P 2.
+= T_em = τ_em·πd³/16 = 60·π·40³/16 = 60·12 566 ≈ 753 982 N·mm ≈ **754 N·m**. ω = 2π·600/60 = 62,83 rad/s. P = Tω = 754·62,83 ≈ **47,4 kW**. Puanlama: T_em 3, ω 2, P 2. {{neden: Maksimum kayma gerilmesi formülünden emniyet torkunu çek ¦ Devir sayısını açısal hıza çevir ¦ Emniyet torkunu açısal hızla çarpıp gücü bul}}
 > Hız iki katına çıkarsa aynı mil iki kat güç iletebilir.
 
 ? klasik
 Bir motor, A dişlisi (r_A = 50 mm) üzerinden B dişlisini (r_B = 150 mm) döndürmektedir. B dişlisinin bağlı olduğu çıkış milinde 900 N·m tork gerekiyor. Motor milindeki torku ve motor mili 6° döndüğünde B dişlisinin dönmesini (millerin burulmasını ihmal ederek) bulunuz.
-= Temas kuvveti ortak: F = T_B/r_B = 900/0,15 = 6000 N ⇒ T_A = F·r_A = 6000·0,05 = **300 N·m**. Dönme: r_Aφ_A = r_Bφ_B ⇒ φ_B = φ_A·r_A/r_B = 6°·50/150 = **2°**. Puanlama: temas kuvveti 2, T_A 2, dönme ilişkisi 2, sonuç 1.
+= Temas kuvveti ortak: F = T_B/r_B = 900/0,15 = 6000 N ⇒ T_A = F·r_A = 6000·0,05 = **300 N·m**. Dönme: r_Aφ_A = r_Bφ_B ⇒ φ_B = φ_A·r_A/r_B = 6°·50/150 = **2°**. Puanlama: temas kuvveti 2, T_A 2, dönme ilişkisi 2, sonuç 1. {{neden: Çıkış torkunu B dişlisi yarıçapına bölerek temas kuvvetini bul ¦ Ortak temas kuvvetini A dişlisi yarıçapıyla çarp ¦ Dişli temas noktasında yay uzunluklarını eşitle ¦ Denklemden B dişlisinin dönme açısını çek}}
 > Dişli oranı torku artırırken açıyı (ve hızı) azaltır.
 
 ? klasik
@@ -169,7 +169,7 @@ Kademeli milde AB (d = 40 mm, 0,6 m, T = 1,5 kN·m) ve BC (d = 30 mm, 0,4 m, T =
 * 4,4°
 - 6,1°
 - 8,7°
-> φ = (3581 + 2515)/80 000 rad ≈ 0,0762 rad.
+> φ = (3581 + 2515)/80 000 rad ≈ 0,0762 rad. {{neden: İki kademenin dönme açılarını toplayıp radyan cinsinden bul}}
 
 ? coktan
 Dolu bir milin çapı iki katına çıkarılırsa aynı torkta dönme açısı nasıl değişir?
@@ -187,16 +187,16 @@ Bir dolu milin çapı iki katına çıkarılırsa aynı en büyük gerilmede ile
 * 8
 - 16
 - 32
-> T = τπd³/16 ∝ d³.
+> T = τπd³/16 ∝ d³. {{neden: Torkun çapın küpüyle orantılı olduğunu göster}}
 
 ? klasik
 Uzunluğu L, ucu serbest bir milin boyunca düzgün yayılı burulma momenti t (N·m/m) etkimektedir; mil diğer ucundan ankastredir. İç tork dağılımını ve serbest ucun dönme açısını bulunuz.
-= Serbest uçtan x uzaklıktaki kesitte iç tork T(x) = t·x (doğrusal; ankastre uçta en büyük T = tL). φ = ∫₀ᴸ T(x)dx/(GJ) = (t/(GJ))·L²/2 = **tL²/(2GJ)**. Bu, toplam momentin (tL) tek bir noktada uçta etkimesi durumundaki φ = tL²/(GJ) değerinin **yarısıdır**. En büyük kayma gerilmesi ankastrede: τ_max = tL·c/J. Puanlama: T(x) 2, integral 3, karşılaştırma 1, τ_max 1.
+= Serbest uçtan x uzaklıktaki kesitte iç tork T(x) = t·x (doğrusal; ankastre uçta en büyük T = tL). φ = ∫₀ᴸ T(x)dx/(GJ) = (t/(GJ))·L²/2 = **tL²/(2GJ)**. Bu, toplam momentin (tL) tek bir noktada uçta etkimesi durumundaki φ = tL²/(GJ) değerinin **yarısıdır**. En büyük kayma gerilmesi ankastrede: τ_max = tL·c/J. Puanlama: T(x) 2, integral 3, karşılaştırma 1, τ_max 1. {{neden: Doğrusal iç tork dağılımını mil boyunca integralle ¦ Ankastre uçtaki maksimum torku burulma gerilmesi formülüne yerleştir}}
 > Matkap ucu ve sürtünmeli kazık burulması bu modele örnektir.
 
 ? klasik
 İçi boş bir mil (d_o = 80 mm) ile dolu bir mil (d = 80 mm) aynı malzemeden yapılmıştır. İçi boş milin iç çapı ne olmalıdır ki ağırlığı dolu milin yarısı olsun? Bu durumda iki milin taşıyabileceği en büyük torkları karşılaştırınız.
-= Kütle ∝ alan: (80² − d_i²) = 80²/2 ⇒ d_i² = 3200 ⇒ **d_i ≈ 56,6 mm**. Taşınabilecek tork T = τ_emJ/c, c aynı (40 mm) ⇒ T oranı = J oranı: J_boş/J_dolu = (80⁴ − 56,6⁴)/80⁴ = 1 − (56,6/80)⁴ = 1 − 0,25 = **0,75**. Yani yarı ağırlıktaki boru, dolu milin **%75'i** kadar tork taşır. Puanlama: d_i 3, J oranı 3, yorum 1.
+= Kütle ∝ alan: (80² − d_i²) = 80²/2 ⇒ d_i² = 3200 ⇒ **d_i ≈ 56,6 mm**. Taşınabilecek tork T = τ_emJ/c, c aynı (40 mm) ⇒ T oranı = J oranı: J_boş/J_dolu = (80⁴ − 56,6⁴)/80⁴ = 1 − (56,6/80)⁴ = 1 − 0,25 = **0,75**. Yani yarı ağırlıktaki boru, dolu milin **%75'i** kadar tork taşır. Puanlama: d_i 3, J oranı 3, yorum 1. {{neden: Boru alanını dolu mil alanının yarısına eşitleyip sabitleri sadeleştir ¦ Denklemden d_i kareyi yalnız bırak ¦ Karekök alarak iç çapı bul ¦  ¦ Dış yarıçaplar eşit olduğundan tork oranını J oranıyla bul}}
 > (d_i/d_o)² = 0,5 ⇒ (d_i/d_o)⁴ = 0,25.
 
 ? klasik

@@ -64,7 +64,7 @@ Gerinim ölçerler kayma şekil değiştirmesini doğrudan ölçebilir.
 
 ? klasik
 σ_x = 80 MPa, σ_y = −40 MPa, τ_xy = 30 MPa olan düzlem gerilme hâli için asal gerilmeleri, asal doğrultuyu ve en büyük düzlem içi kayma gerilmesini bulunuz.
-= σ_ort = (80 − 40)/2 = **20 MPa**. R = √(60² + 30²) ≈ **67,1 MPa**. **σ₁ ≈ 87,1 MPa**, **σ₂ ≈ −47,1 MPa**. tan 2θ_p = 2·30/(80 + 40) = 0,5 ⇒ 2θ_p ≈ 26,6° ⇒ **θ_p ≈ 13,3°** (x ekseninden saat tersine; bu doğrultuda σ₁). **τ_max = R ≈ 67,1 MPa**, θ_s = θ_p − 45° ≈ −31,7°; bu düzlemlerde σ = 20 MPa. Puanlama: σ_ort ve R 2, asal gerilmeler 2, θ_p 2, τ_max 1.
+= σ_ort = (80 − 40)/2 = **20 MPa**. R = √(60² + 30²) ≈ **67,1 MPa**. **σ₁ ≈ 87,1 MPa**, **σ₂ ≈ −47,1 MPa**. tan 2θ_p = 2·30/(80 + 40) = 0,5 ⇒ 2θ_p ≈ 26,6° ⇒ **θ_p ≈ 13,3°** (x ekseninden saat tersine; bu doğrultuda σ₁). **τ_max = R ≈ 67,1 MPa**, θ_s = θ_p − 45° ≈ −31,7°; bu düzlemlerde σ = 20 MPa. Puanlama: σ_ort ve R 2, asal gerilmeler 2, θ_p 2, τ_max 1. {{neden: Normal gerilmelerin ortalamasıyla Mohr çemberi merkezini bul ¦ Normal gerilme farkı yarısı ve kaymayla Mohr yarıçapını bul ¦ Ortalama gerilmeye yarıçapı ekleyip çıkararak asal gerilmeleri bul ¦ Asal düzlem açısı tanjant formülünü uygula ¦ Ters tanjant alarak çift asal açıyı bul ¦ Çift açıyı ikiye bölerek asal doğrultuyu belirle ¦ Mohr yarıçapını en büyük kayma gerilmesi al, açısını bul ¦ En büyük kayma düzlemlerindeki normal gerilmenin ortalamaya eşitliğini yaz}}
 > Kontrol: σ₁ + σ₂ = 40 = σ_x + σ_y.
 
 ? klasik
@@ -79,7 +79,7 @@ Asal gerilme ve en büyük kayma gerilmesi kavramlarının mühendislik önemini
 
 ? klasik
 45° rozeti oluşturan üç gerinim ölçerin okumalarından ε_x, ε_y ve γ_xy'nin nasıl bulunduğunu gösteriniz.
-= Genel bağıntı: ε_θ = ε_x cos²θ + ε_y sin²θ + γ_xy sin θ cos θ. a (θ = 0°): **ε_a = ε_x**. c (θ = 90°): **ε_c = ε_y**. b (θ = 45°): ε_b = ε_x/2 + ε_y/2 + γ_xy/2 ⇒ **γ_xy = 2ε_b − ε_a − ε_c**. Ardından asal şekil değiştirmeler ε_1,2 = (ε_x + ε_y)/2 ± √[((ε_x − ε_y)/2)² + (γ_xy/2)²] ve asal doğrultu tan 2θ_p = γ_xy/(ε_x − ε_y) hesaplanır; gerilmeye Hooke yasasıyla geçilir. Puanlama: genel bağıntı 2, üç denklem 3, sonraki adımlar 2.
+= Genel bağıntı: ε_θ = ε_x cos²θ + ε_y sin²θ + γ_xy sin θ cos θ. a (θ = 0°): **ε_a = ε_x**. c (θ = 90°): **ε_c = ε_y**. b (θ = 45°): ε_b = ε_x/2 + ε_y/2 + γ_xy/2 ⇒ **γ_xy = 2ε_b − ε_a − ε_c**. Ardından asal şekil değiştirmeler ε_1,2 = (ε_x + ε_y)/2 ± √[((ε_x − ε_y)/2)² + (γ_xy/2)²] ve asal doğrultu tan 2θ_p = γ_xy/(ε_x − ε_y) hesaplanır; gerilmeye Hooke yasasıyla geçilir. Puanlama: genel bağıntı 2, üç denklem 3, sonraki adımlar 2. {{neden: Genel şekil değiştirme dönüşümünde rozet açılarını sırayla yerine koy ¦ Orta ölçer denkleminden kayma şekil değiştirmesini yalnız bırak}}
 > Üç bilinmeyen için üç ölçüm yeterlidir.
 
 ## orta
@@ -100,7 +100,7 @@ Asal gerilme ve en büyük kayma gerilmesi kavramlarının mühendislik önemini
 - 55 MPa
 - 15 MPa
 - 80 MPa
-> (σ_maks − σ_min)/2 = (80 − 0)/2.
+> (σ_maks − σ_min)/2 = (80 − 0)/2. {{neden: Üç asal gerilmenin en büyüğü ile en küçüğünün farkının yarısını al}}
 
 ? coktan
 45° rozette ε_a = 500μ, ε_b = 300μ, ε_c = −100μ ise γ_xy kaçtır?
@@ -123,7 +123,7 @@ Asal gerilme ve en büyük kayma gerilmesi kavramlarının mühendislik önemini
 ? dy
 Mohr çemberinin yarıçapı en büyük düzlem içi kayma gerilmesine eşittir.
 = doğru
-> τ_max = R.
+> τ_max = R. {{neden: En büyük düzlem içi kayma gerilmesini yarıçapa eşitle}}
 
 ? dy
 İki asal gerilme aynı işaretliyse mutlak en büyük kayma gerilmesi düzlem içi en büyük kaymaya eşittir.
@@ -132,32 +132,32 @@ Mohr çemberinin yarıçapı en büyük düzlem içi kayma gerilmesine eşittir.
 
 ? klasik
 σ_x = 80 MPa, σ_y = −40 MPa, τ_xy = 30 MPa olan bir elemanı 30° saat tersine döndürerek yeni yüzlerdeki gerilmeleri bulunuz; sonucu Mohr çemberiyle kontrol ediniz.
-= σ_ort = 20, (σ_x − σ_y)/2 = 60, 2θ = 60°. σ_x′ = 20 + 60·0,5 + 30·0,866 ≈ **76,0 MPa**. σ_y′ = 40 − 76,0 ≈ **−36,0 MPa**. τ_x′y′ = −60·0,866 + 30·0,5 ≈ **−37,0 MPa**. Mohr kontrolü: döndürülmüş nokta da merkezi (20, 0), yarıçapı R = 67,1 olan çember üzerinde olmalıdır: (σ_x′ − 20)² + τ_x′y′² = 56² + 37² ≈ 67,1² ✓. Puanlama: σ_x′ 2, σ_y′ 2, τ_x′y′ 2, kontrol 1.
+= σ_ort = 20, (σ_x − σ_y)/2 = 60, 2θ = 60°. σ_x′ = 20 + 60·0,5 + 30·0,866 ≈ **76,0 MPa**. σ_y′ = 40 − 76,0 ≈ **−36,0 MPa**. τ_x′y′ = −60·0,866 + 30·0,5 ≈ **−37,0 MPa**. Mohr kontrolü: döndürülmüş nokta da merkezi (20, 0), yarıçapı R = 67,1 olan çember üzerinde olmalıdır: (σ_x′ − 20)² + τ_x′y′² = 56² + 37² ≈ 67,1² ✓. Puanlama: σ_x′ 2, σ_y′ 2, τ_x′y′ 2, kontrol 1. {{neden: Ortalama gerilme, yarı fark ve çift dönüş açısını belirle ¦ Gerilme dönüşüm formülüyle yeni x eksenindeki normal gerilmeyi bul ¦ Normal gerilmeler toplamının değişmezliğinden yeni y gerilmesini bul ¦ Kayma gerilmesi dönüşüm formülüyle yeni kayma gerilmesini bul}}
 > Döndürülmüş noktalar her zaman aynı çember üzerindedir.
 
 ? klasik
 σ_x = 50 MPa, σ_y = 10 MPa, τ_xy = −40 MPa için asal gerilmeleri, asal doğrultuyu ve τ_max'ı bulunuz. Mutlak en büyük kayma gerilmesi nedir?
-= σ_ort = 30; R = √(20² + 40²) ≈ **44,7 MPa**. **σ₁ ≈ 74,7**, **σ₂ ≈ −14,7 MPa**. tan 2θ_p = 2(−40)/(50 − 10) = −2 ⇒ 2θ_p ≈ −63,4° ⇒ **θ_p ≈ −31,7°** (saat yönünde; σ₁ doğrultusu, çünkü σ_x > σ_y ve 2θ_p ilk çeyrekten saat yönünde). τ_max (düzlem içi) = **44,7 MPa**. σ₃ = 0 ve σ₁, σ₂ ters işaretli olduğundan **mutlak τ_max = 44,7 MPa** (aynı). Puanlama: R 2, asal 2, θ_p 2, mutlak 1.
+= σ_ort = 30; R = √(20² + 40²) ≈ **44,7 MPa**. **σ₁ ≈ 74,7**, **σ₂ ≈ −14,7 MPa**. tan 2θ_p = 2(−40)/(50 − 10) = −2 ⇒ 2θ_p ≈ −63,4° ⇒ **θ_p ≈ −31,7°** (saat yönünde; σ₁ doğrultusu, çünkü σ_x > σ_y ve 2θ_p ilk çeyrekten saat yönünde). τ_max (düzlem içi) = **44,7 MPa**. σ₃ = 0 ve σ₁, σ₂ ters işaretli olduğundan **mutlak τ_max = 44,7 MPa** (aynı). Puanlama: R 2, asal 2, θ_p 2, mutlak 1. {{neden: Normal gerilmelerin ortalamasıyla Mohr çemberi merkezini bul ¦ Normal gerilme farkı yarısı ve kaymayla Mohr yarıçapını bul ¦ Merkeze yarıçapı ekleyip çıkararak asal gerilmeleri bul ¦ Asal düzlem açısı tanjant formülünü uygula ¦ Ters tanjant alarak çift asal açıyı bul ¦ }}
 > Kontrol: θ = −31,7°'de σ_x′ ≈ 74,7 çıkar.
 
 ? klasik
 Düzlem şekil değiştirme ε_x = 400×10⁻⁶, ε_y = −100×10⁻⁶, γ_xy = 300×10⁻⁶ ile veriliyor. Asal şekil değiştirmeleri, asal doğrultuyu ve en büyük düzlem içi kayma şekil değiştirmesini bulunuz.
-= ε_ort = 150μ; R = √(250² + 150²) ≈ 291,5μ. **ε₁ ≈ 441,5μ**, **ε₂ ≈ −141,5μ**. tan 2θ_p = γ_xy/(ε_x − ε_y) = 300/500 = 0,6 ⇒ **θ_p ≈ 15,5°**. **γ_max = 2R ≈ 583μ**. Puanlama: ε_ort ve R 2, asal 2, θ_p 2, γ_max 1.
+= ε_ort = 150μ; R = √(250² + 150²) ≈ 291,5μ. **ε₁ ≈ 441,5μ**, **ε₂ ≈ −141,5μ**. tan 2θ_p = γ_xy/(ε_x − ε_y) = 300/500 = 0,6 ⇒ **θ_p ≈ 15,5°**. **γ_max = 2R ≈ 583μ**. Puanlama: ε_ort ve R 2, asal 2, θ_p 2, γ_max 1. {{neden: Normal şekil değiştirmelerin ortalamasıyla Mohr merkezini bul ¦ Yarı fark ve yarı kayma şekil değiştirmesiyle yarıçapı bul ¦ Ortalamaya yarıçapı ekleyip çıkararak asal şekil değiştirmeleri bul ¦ Asal doğrultu için şekil değiştirme tanjant formülünü uygula ¦ Ters tanjant alıp ikiye bölerek asal açıyı bul ¦ En büyük kayma şekil değiştirmesi için yarıçapı ikiyle çarp}}
 > Dikkat: Mohr çemberinde düşey eksen γ/2'dir.
 
 ? klasik
 Çelik bir parçaya (E = 200 GPa, ν = 0,3) yapıştırılan 45° rozet ε_a = 500μ, ε_b = 300μ, ε_c = −100μ okuyor. Asal şekil değiştirmeleri ve asal gerilmeleri bulunuz.
-= ε_x = 500μ, ε_y = −100μ, γ_xy = 2·300 − 500 + 100 = **200μ**. ε_ort = 200μ; R = √(300² + 100²) ≈ 316,2μ ⇒ **ε₁ ≈ 516μ**, **ε₂ ≈ −116μ**; θ_p = ½·arctan(200/600) ≈ 9,2°. Gerilmeler: E/(1 − ν²) = 219 780 MPa. σ₁ = 219 780(516,2 − 0,3·116,2)×10⁻⁶ ≈ **105,8 MPa**; σ₂ = 219 780(−116,2 + 0,3·516,2)×10⁻⁶ ≈ **8,5 MPa**. Puanlama: γ_xy 1, asal ε 2, θ_p 1, Hooke 3.
+= ε_x = 500μ, ε_y = −100μ, γ_xy = 2·300 − 500 + 100 = **200μ**. ε_ort = 200μ; R = √(300² + 100²) ≈ 316,2μ ⇒ **ε₁ ≈ 516μ**, **ε₂ ≈ −116μ**; θ_p = ½·arctan(200/600) ≈ 9,2°. Gerilmeler: E/(1 − ν²) = 219 780 MPa. σ₁ = 219 780(516,2 − 0,3·116,2)×10⁻⁶ ≈ **105,8 MPa**; σ₂ = 219 780(−116,2 + 0,3·516,2)×10⁻⁶ ≈ **8,5 MPa**. Puanlama: γ_xy 1, asal ε 2, θ_p 1, Hooke 3. {{neden: Rozet okumalarından dik bileşenleri ve kayma şekil değiştirmesini bul ¦ Normal şekil değiştirmelerin ortalamasını belirle ¦ Şekil değiştirme Mohr çemberinin yarıçapını bul ¦ Ortalamaya yarıçapı ekleyip çıkararak asal şekil değiştirmeleri bul ¦ Tanjant formülünden asal doğrultu açısını bul ¦ Düzlem gerilme Hooke yasasındaki ortak katsayıyı bul ¦ Düzlem gerilme Hooke yasasıyla birinci asal gerilmeyi bul ¦ Düzlem gerilme Hooke yasasıyla ikinci asal gerilmeyi bul}}
 > ε₂ negatif olsa da σ₂ pozitiftir; Poisson etkisini unutmayın.
 
 ? klasik
 Bir çekme çubuğu 100 MPa eksenel gerilme taşıyor ve eksene 30° eğik bir kaynak dikişi içeriyor (dikişin normali eksenle 60° yapar). Dikiş düzlemindeki normal ve kayma gerilmelerini bulunuz.
-= Dikiş normali için θ = 60°: σ_n = σ cos²θ = 100·0,25 = **25 MPa**; τ = σ sin θ cos θ = 100·0,866·0,5 ≈ **43,3 MPa** (dönüşüm denklemleriyle: σ_x′ = 50 + 50 cos 120° = 25; |τ_x′y′| = 50 sin 120° ≈ 43,3). Kaynak dikişi bu iki gerilmeye göre kontrol edilir. Puanlama: θ belirleme 2, σ_n 2, τ 2, yorum 1.
+= Dikiş normali için θ = 60°: σ_n = σ cos²θ = 100·0,25 = **25 MPa**; τ = σ sin θ cos θ = 100·0,866·0,5 ≈ **43,3 MPa** (dönüşüm denklemleriyle: σ_x′ = 50 + 50 cos 120° = 25; |τ_x′y′| = 50 sin 120° ≈ 43,3). Kaynak dikişi bu iki gerilmeye göre kontrol edilir. Puanlama: θ belirleme 2, σ_n 2, τ 2, yorum 1. {{neden: Tek eksenli gerilmede eğik düzlem normal gerilmesi formülünü uygula ¦ Tek eksenli gerilmede eğik düzlem kayma gerilmesi formülünü uygula}}
 > Dikiş eksene dik olsaydı σ_n = 100, τ = 0 olurdu.
 
 ? klasik
 σ_x = −60 MPa, σ_y = 20 MPa, τ_xy = −30 MPa için Mohr çemberini kullanarak asal gerilmeleri, τ_max'ı ve asal doğrultuları bulunuz.
-= Merkez C = (−20, 0); R = √(40² + 30²) = **50 MPa**. **σ₁ = −20 + 50 = 30 MPa**, **σ₂ = −20 − 50 = −70 MPa**, **τ_max = 50 MPa**. tan 2θ_p = 2(−30)/(−60 − 20) = 0,75 ⇒ 2θ_p ≈ 36,9° ⇒ θ_p ≈ 18,4°; bu doğrultuda σ_x′ = −20 − 40·0,8 − 30·0,6 = **−70 MPa = σ₂**. σ₁ doğrultusu buna dik: **θ ≈ 108,4° (veya −71,6°)**. Puanlama: C ve R 2, σ₁, σ₂ 2, τ_max 1, doğrultuların eşleştirilmesi 2.
+= Merkez C = (−20, 0); R = √(40² + 30²) = **50 MPa**. **σ₁ = −20 + 50 = 30 MPa**, **σ₂ = −20 − 50 = −70 MPa**, **τ_max = 50 MPa**. tan 2θ_p = 2(−30)/(−60 − 20) = 0,75 ⇒ 2θ_p ≈ 36,9° ⇒ θ_p ≈ 18,4°; bu doğrultuda σ_x′ = −20 − 40·0,8 − 30·0,6 = **−70 MPa = σ₂**. σ₁ doğrultusu buna dik: **θ ≈ 108,4° (veya −71,6°)**. Puanlama: C ve R 2, σ₁, σ₂ 2, τ_max 1, doğrultuların eşleştirilmesi 2. {{neden: Normal gerilmelerin ortalamasıyla Mohr çemberi merkezini bul ¦ Normal gerilme farkı yarısı ve kaymayla Mohr yarıçapını bul ¦ Merkeze yarıçapı ekleyip çıkararak asal gerilmeleri ve kaymayı bul ¦ Asal düzlem açısı tanjant formülünü uygula ¦ Ters tanjant alarak çift asal açıyı bul ¦ Çift açıyı ikiye bölerek asal doğrultu açısını bul ¦ Dönüşüm formülüyle bu doğrultudaki asal gerilmeyi ve dik doğrultuyu belirle}}
 > tan 2θ_p'nin verdiği açının hangi asal gerilmeye ait olduğu yerine koyarak kontrol edilmelidir.
 
 ## zor
