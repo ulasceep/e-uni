@@ -214,7 +214,7 @@ Bir kalp yetersizliği hastasında kapiller değerleri şöyledir: arteriyel uç
 = Arteriyel uç: (32 − 1) − (26 − 4) = 31 − 22 = +9 mmHg (sıvı dokuya çıkar).
 = Venöz uç: (24 − 1) − (26 − 4) = 23 − 22 = +1 mmHg (pozitif; geri emilim olmaz, sıvı dışarı çıkmaya devam eder).
 = Yorum: Venöz basınç arttığı için venöz uçta geri emilim ortadan kalkmıştır. Dokuda sıvı birikir; lenf akımı bu fazlayı karşılayamazsa ödem gelişir. Mekanizma kapiller hidrostatik basınç artışıdır.
-= Puanlama: Formül 2, arteriyel uç hesabı 2, venöz uç hesabı 3, yorum 3 puan.
+= Puanlama: Formül 2, arteriyel uç hesabı 2, venöz uç hesabı 3, yorum 3 puan. {{neden: Starling formülünde arteriyel hidrostatik ve onkotik basınç farklarını birbirinden çıkar}}
 > Normalde venöz uçta hidrostatik basınç düşük olduğu için net değer negatiftir ve sıvı damara döner. Kalp yetersizliğinde venlere kan birikir, venöz basınç yükselir ve bu denge bozulur.
 
 ? klasik
@@ -298,8 +298,8 @@ Albümin düzeyi düşük bir nefrotik sendrom hastasında kapiller değerleri �
 = Normal: Arteriyel uç (32 − 1) − (26 − 4) = 31 − 22 = +9 mmHg; venöz uç (12 − 1) − (26 − 4) = 11 − 22 = −11 mmHg. Arteriyel uçta sıvı çıkar, venöz uçta geri emilir; denge korunur.
 = Hasta: Arteriyel uç (32 − 1) − (14 − 4) = 31 − 10 = +21 mmHg; venöz uç (12 − 1) − (14 − 4) = 11 − 10 = +1 mmHg. Arteriyel uçta filtrasyon artmış, venöz uçta geri emilim ortadan kalkmıştır.
 = Yorum: İdrarla albümin kaybı plazma onkotik basıncını düşürmüştür; sıvı dokuda birikir ve yaygın ödem gelişir.
-= Puanlama: Normal değerler için iki hesap 3 puan, hasta için iki hesap 3 puan, yorum ve mekanizma 4 puan.
-> Hesap kontrolü: 31 − 22 = 9; 11 − 22 = −11; 31 − 10 = 21; 11 − 10 = 1. Venöz uçtaki değerin negatiften pozitife dönmesi ödemin anahtarıdır.
+= Puanlama: Normal değerler için iki hesap 3 puan, hasta için iki hesap 3 puan, yorum ve mekanizma 4 puan. {{neden: Starling formülüne normal arteriyel hidrostatik ve onkotik basınçları yerleştir ¦ Aynı formülde normal venöz hidrostatik basınçla net geri emilimi belirle ¦ Düşmüş plazma onkotik basıncını arteriyel uç Starling formülüne yerleştir ¦ Düşmüş plazma onkotik basıncını venöz uç Starling formülüne yerleştir}}
+> Hesap kontrolü: 31 − 22 = 9; 11 − 22 = −11; 31 − 10 = 21; 11 − 10 = 1. Venöz uçtaki değerin negatiften pozitife dönmesi ödemin anahtarıdır. {{neden: -}}
 
 ? klasik
 Skorbütte görülen bulguları kollajen sentezindeki bozuklukla adım adım ilişkilendiriniz. Risk grubundaki yaşlı bir hasta için bir NANDA-I hemşirelik tanısı ve iki girişimi gerekçeleriyle yazınız.

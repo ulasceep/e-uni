@@ -252,7 +252,7 @@ Bir serviste 40 hasta ve normalde 5 hemşire (hemşire başına 8 hasta) bulunma
 - 12
 * 13,3
 - 20
-> Kalan hemşire sayısı 5 − 2 = 3 olur. 40 ÷ 3 ≈ 13,3 hasta düşer. 20 yanıtı, iki hemşire kalmış gibi (40 ÷ 2) hesaplayanların hatasıdır.
+> Kalan hemşire sayısı 5 − 2 = 3 olur. 40 ÷ 3 ≈ 13,3 hasta düşer. 20 yanıtı, iki hemşire kalmış gibi (40 ÷ 2) hesaplayanların hatasıdır. {{neden: Mevcut hemşireden izne ayrılanları çıkar ¦ Toplam hastayı kalan hemşire sayısına böl}}
 
 ? coktan
 Bir bölgede memnuniyet anketlerinde hastaların büyük çoğunluğu "memnunum" demiştir. Buna dayanarak aşağıdaki çıkarımlardan hangisi en doğrudur?
@@ -309,7 +309,7 @@ Performansa dayalı ek ödemede unvan katsayılarının farklı olmasının ekip
 ? klasik
 Özel bir hastanede bir işlemin fiyatı 1 500 TL, SGK'nın ödediği tutar 900 TL'dir. Aynı hasta 200 TL tutarında bir ilacı %20 katkı payı oranıyla alıyor (varsayımsal). Hastanın bu iki kalem için toplam ödeyeceği tutarı adım adım hesaplayınız.
 = Fark ücreti: 1 500 − 900 = 600 TL. İlaç katkı payı: 200 × 0,20 = 40 TL. Toplam: 600 + 40 = 640 TL.
-= Puanlama: Fark ücreti 2 puan, katkı payı 2 puan, toplam 1 puan, toplam 5 puan.
+= Puanlama: Fark ücreti 2 puan, katkı payı 2 puan, toplam 1 puan, toplam 5 puan. {{neden: İşlem fiyatından SGK ödemesini çıkar ¦ İlaç tutarını katkı payı oranıyla çarp ¦ Fark ücretiyle ilaç katkı payını topla}}
 > İşlemler ayrı ayrı yapılır. Fark ücreti SGK tutarının üstündeki kısımdır, katkı payı ise bedelin belirli oranıdır.
 
 ? klasik

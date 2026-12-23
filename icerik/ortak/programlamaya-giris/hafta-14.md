@@ -123,7 +123,7 @@ Dosyada "Ali 70\nAyse 90\nCan 50\nDeniz 80\n" yazıyorsa fgetc ile okunan toplam
 * 55
 - 30
 - 50
-> 1 + 4 + 9 + 16 + 25 = 55.
+> 1 + 4 + 9 + 16 + 25 = 55. {{neden: Dosyadan okunan tüm tam sayıları s toplamına ekle}}
 
 ? coktan
 `while (!feof(f)) { fscanf(f, "%d", &x); toplam += x; }` kalıbıyla ilgili doğru ifade hangisidir?

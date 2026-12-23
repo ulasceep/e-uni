@@ -78,7 +78,7 @@ EKG'deki P dalgası, PR aralığı, QRS kompleksi ve T dalgasının anlamların�
 
 ? klasik
 Kalp debisini, atım hacmini ve ejeksiyon fraksiyonunu tanımlayınız. Diyastol sonu hacmi 120 mL, sistol sonu hacmi 50 mL ve kalp hızı 75/dk olan bir kişide bu değerleri hesaplayınız.
-= Atım hacmi: her kasılmada atılan kan (DSH − SSH) = 120 − 50 = 70 mL. Ejeksiyon fraksiyonu: DSH'nin atılan oranı = 70/120 ≈ %58. Kalp debisi: dakikada pompalanan kan = KH × AH = 75 × 70 = 5.250 mL/dk ≈ 5,25 L/dk. Puanlama: üç tanım × 1,5 = 4,5, üç hesap × 2 = 6, toplam 10,5 puan.
+= Atım hacmi: her kasılmada atılan kan (DSH − SSH) = 120 − 50 = 70 mL. Ejeksiyon fraksiyonu: DSH'nin atılan oranı = 70/120 ≈ %58. Kalp debisi: dakikada pompalanan kan = KH × AH = 75 × 70 = 5.250 mL/dk ≈ 5,25 L/dk. Puanlama: üç tanım × 1,5 = 4,5, üç hesap × 2 = 6, toplam 10,5 puan. {{neden:  ¦ Atım hacmini diyastol sonu hacmine bölerek yüzdeye çevir ¦ Kalp hızını atım hacmiyle çarpıp litreye çevir}}
 > Normal EF yaklaşık %55-70'tir.
 
 ? klasik
@@ -189,7 +189,7 @@ Ortostatik hipotansiyonu tanımlayınız, oluşum mekanizmasını açıklayını
 
 ? klasik
 Kan basıncı 150/90 mmHg olan bir hastanın nabız basıncını ve ortalama arter basıncını hesaplayınız. Ortalama arter basıncının neden diyastolik basınca daha yakın olduğunu açıklayınız.
-= Nabız basıncı = 150 − 90 = 60 mmHg. OAB ≈ 90 + 60/3 = 110 mmHg. Bir kalp döngüsünde diyastol, sistolden yaklaşık iki kat daha uzun sürer; arter basıncı zamanın büyük kısmında diyastolik değere yakın seyrettiği için zaman ağırlıklı ortalama diyastolik basınca daha yakındır. Puanlama: nabız basıncı 2, OAB 4, açıklama 4, toplam 10 puan.
+= Nabız basıncı = 150 − 90 = 60 mmHg. OAB ≈ 90 + 60/3 = 110 mmHg. Bir kalp döngüsünde diyastol, sistolden yaklaşık iki kat daha uzun sürer; arter basıncı zamanın büyük kısmında diyastolik değere yakın seyrettiği için zaman ağırlıklı ortalama diyastolik basınca daha yakındır. Puanlama: nabız basıncı 2, OAB 4, açıklama 4, toplam 10 puan. {{neden: Sistolik basınçtan diyastolik basıncı çıkar ¦ Diyastolik basınca nabız basıncının üçte birini ekle}}
 > Kalp hızı çok arttığında diyastol kısalır ve bu yaklaşık formülün doğruluğu azalır.
 
 ? klasik
@@ -247,7 +247,7 @@ Diyastol sonu hacmi 140 mL, sistol sonu hacmi 80 mL olan bir hastanın ejeksiyon
 - Yaklaşık %75; normalin üstünde
 - Yaklaşık %60; normal
 - Yaklaşık %35; normal
-> AH = 140 − 80 = 60 mL; EF = 60/140 ≈ %43. Normal EF yaklaşık %55-70 olduğundan azalmıştır. %57, SSH'nin DSH'ye oranıdır ve yanlış hesaptır.
+> AH = 140 − 80 = 60 mL; EF = 60/140 ≈ %43. Normal EF yaklaşık %55-70 olduğundan azalmıştır. %57, SSH'nin DSH'ye oranıdır ve yanlış hesaptır. {{neden: Diyastol sonu hacminden sistol sonu hacmini çıkararak atım hacmini bul ¦ Atım hacmini diyastol sonu hacmine bölerek yüzdeye çevir}}
 
 ? coktan
 Sağ kalp yetersizliği olan bir hastada bacaklarda ödem gelişmesinin Starling kuvvetleriyle açıklaması hangisidir?

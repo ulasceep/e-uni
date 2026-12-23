@@ -36,7 +36,7 @@ Döngüden tamamen çıkmak için kullanılan deyim hangisidir?
 - 10100
 * 5050
 - 5000
-> 1 + 2 + … + 100 = 100 · 101 / 2 = 5050.
+> 1 + 2 + … + 100 = 100 · 101 / 2 = 5050. {{neden: Ardışık tam sayıların toplam formülünü uygula}}
 
 ? coktan
 `for (i = 10; i > 0; i -= 3) printf("%d ", i);` deyiminin çıktısı nedir?
@@ -150,7 +150,7 @@ for (a = 0; a < 4; a++)
 - 4
 - 16
 * 12
-> 4 · 3 = 12.
+> 4 · 3 = 12. {{neden: Dış ve iç döngünün tekrar sayılarını çarp}}
 
 ? coktan
 `int n = 1234, r = 0; while (n > 0) { r = r * 10 + n % 10; n /= 10; }` sonrasında r kaçtır?

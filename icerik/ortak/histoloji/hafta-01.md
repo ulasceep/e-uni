@@ -175,7 +175,7 @@ Işık mikroskobu ile geçirimli ve taramalı elektron mikroskobunu kaynak, merc
 
 ? klasik
 Ayırma gücünün d = 0,61 λ / NA formülünü kullanarak yeşil ışık (λ = 550 nm) ve sayısal açıklığı 1,4 olan immersiyon objektifi için ışık mikroskobunun ayırma gücünü hesaplayınız ve sonucu yorumlayınız.
-= d = 0,61 × 550 / 1,4 ≈ 240 nm ≈ 0,24 µm. Bu değer ışık mikroskobunun yaklaşık 0,2 µm ayırma gücüne karşılık gelir; bu sınırdan küçük yapılar (ribozom, plazma zarının katmanları) ışık mikroskobunda ayırt edilemez. Puanlama: işlem 2 puan, sonuç 2 puan, yorum 2 puan (toplam 6).
+= d = 0,61 × 550 / 1,4 ≈ 240 nm ≈ 0,24 µm. Bu değer ışık mikroskobunun yaklaşık 0,2 µm ayırma gücüne karşılık gelir; bu sınırdan küçük yapılar (ribozom, plazma zarının katmanları) ışık mikroskobunda ayırt edilemez. Puanlama: işlem 2 puan, sonuç 2 puan, yorum 2 puan (toplam 6). {{neden: Ayırma gücü formülüne dalga boyu ve sayısal açıklığı yerleştir, mikrometreye çevir}}
 > Dalga boyu kısaldıkça d küçülür; elektron mikroskobunun üstünlüğünün temeli budur.
 
 ? klasik

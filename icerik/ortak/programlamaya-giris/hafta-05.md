@@ -274,7 +274,7 @@ printf("%d", d == 0.3);
 - 2
 - 5
 - 6
-> !0 = 1, !5 = 0 ⇒ 1 + 0 = 1.
+> !0 = 1, !5 = 0 ⇒ 1 + 0 = 1. {{neden: Mantıksal değil operatörü sıfırı doğru, sıfır dışındakini yanlış yapar ¦ Elde edilen mantıksal doğruluk değerlerini topla}}
 
 ? coktan
 `int h = 1; int r = (h == 1) ? 10 : (h == 2) ? 20 : 30;` sonrasında r kaçtır?
@@ -312,7 +312,7 @@ printf("%d", u);
 - 4
 - 8
 * 9
-> u = 10 olur; ikinci if de doğrudur: 10 − 1 = 9.
+> u = 10 olur; ikinci if de doğrudur: 10 − 1 = 9. {{neden: İlk koşul sağlandığı için u ikiyle çarpılır ¦ Güncel u ikinci koşulu da sağladığından bir azaltılır}}
 
 ? dy
 `if (b != 0 && a / b > 2)` koşulunda b sıfır olsa bile sıfıra bölme hatası oluşmaz.
@@ -330,7 +330,7 @@ switch (k) {
     default: printf("diger");
 }
 ```
-= k = 2: "iki uc ". k = 4: "dort diger" (break yok, default'a düşer). k = 7: "diger". Puanlama: k = 2 için 3, k = 4 için 4, k = 7 için 3.
+= k = 2: "iki uc ". k = 4: "dort diger" (break yok, default'a düşer). k = 7: "diger". Puanlama: k = 2 için 3, k = 4 için 4, k = 7 için 3. {{neden: İkinci dalda break olmadığından üçüncü dala geçip orada durur ¦  ¦ Hiçbir case eşleşmediği için doğrudan default dalı çalışır}}
 > Fall-through, break görülene veya switch bitene kadar sürer.
 
 ? klasik

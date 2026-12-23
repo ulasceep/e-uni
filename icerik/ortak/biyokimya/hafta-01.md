@@ -119,7 +119,7 @@ Asetik asidin pKa değeri 4,76'dır. Asetat/asetik asit oranı 10 olan bir çöz
 * 5,76
 - 6,76
 - 14,76
-> Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA]) = 4,76 + log 10 = 4,76 + 1 = 5,76. 3,76 seçeneği oran 0,1 olsaydı doğru olurdu; logaritmanın işareti karıştırıldığında bu hataya düşülür.
+> Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA]) = 4,76 + log 10 = 4,76 + 1 = 5,76. 3,76 seçeneği oran 0,1 olsaydı doğru olurdu; logaritmanın işareti karıştırıldığında bu hataya düşülür. {{neden: Verilen pKa ve baz/asit oranını Henderson-Hasselbalch eşitliğinde yerine koy}}
 
 ? coktan
 70 kg ağırlığındaki sağlıklı bir yetişkin erkekte plazma hacmi yaklaşık kaç litredir? (Toplam vücut suyu vücut ağırlığının %60'ı kabul edilecektir.)
@@ -155,7 +155,7 @@ Plazma Na⁺ 140 mmol/L, glukoz 90 mg/dL, BUN 14 mg/dL olan bir hastanın tahmin
 - 285
 * 290
 - 300
-> Tahmini ozmolalite = 2 × 140 + 90/18 + 14/2,8 = 280 + 5 + 5 = 290 mOsm/kg. Yalnızca 2 × Na⁺ hesaplanırsa 280 bulunur; glukoz ve BUN katkısı unutulmamalıdır.
+> Tahmini ozmolalite = 2 × 140 + 90/18 + 14/2,8 = 280 + 5 + 5 = 290 mOsm/kg. Yalnızca 2 × Na⁺ hesaplanırsa 280 bulunur; glukoz ve BUN katkısı unutulmamalıdır. {{neden: Na⁺, glukoz ve BUN değerlerini tahmini plazma ozmolalitesi formülünde yerine koy}}
 
 ? dy
 Kusma ile mide içeriğinin kaybı metabolik alkaloza yol açabilir.
@@ -174,7 +174,7 @@ Kadınlarda ve yaşlılarda toplam vücut suyunun vücut ağırlığına oranı,
 
 ? klasik
 Kan pH'ının hesaplanmasında kullanılan Henderson-Hasselbalch eşitliğini yazınız. HCO₃⁻ = 24 mmol/L ve PaCO₂ = 40 mmHg olan bir kişinin pH'ını hesaplayınız.
-= pH = 6,1 + log([HCO₃⁻] / (0,03 × PaCO₂)). 0,03 × 40 = 1,2; 24/1,2 = 20; log 20 ≈ 1,30; pH = 6,1 + 1,30 = 7,40. Puanlama: eşitlik 2, ara işlemler 2, sonuç 1.
+= pH = 6,1 + log([HCO₃⁻] / (0,03 × PaCO₂)). 0,03 × 40 = 1,2; 24/1,2 = 20; log 20 ≈ 1,30; pH = 6,1 + 1,30 = 7,40. Puanlama: eşitlik 2, ara işlemler 2, sonuç 1. {{neden: Bikarbonat tampon sistemi için Henderson-Hasselbalch eşitliğini yaz ¦ Çözünürlük katsayısıyla PaCO₂ değerini çarparak çözünmüş CO₂ derişimini bul ¦ HCO₃⁻ derişimini çözünmüş CO₂ derişimine böl ¦ Bulunan bikarbonat/CO₂ oranının onluk logaritmasını al ¦ Logaritma sonucunu bikarbonat sisteminin pKa değerine ekle}}
 > Bikarbonat/çözünmüş CO₂ oranı 20/1 olduğunda pH 7,4'tür; pH'ı bu oran belirler.
 
 ? klasik
@@ -199,12 +199,12 @@ Hücre içi ve hücre dışı sıvının başlıca katyon ve anyonlarını yazı
 
 ? klasik
 Bir hastanın kan pH'ı 7,4'ten 7,1'e düşmüştür. Hidrojen iyonu derişimindeki değişimi hesaplayınız ve yorumlayınız.
-= pH 7,4'te [H⁺] = 10⁻⁷'⁴ M ≈ 40 nmol/L; pH 7,1'de [H⁺] = 10⁻⁷'¹ M ≈ 79 nmol/L. H⁺ derişimi yaklaşık 2 katına çıkmıştır. Küçük görünen 0,3 birimlik pH düşüşü aslında büyük bir H⁺ artışıdır ve ciddi asidemiyi gösterir. Puanlama: iki derişim hesabı 2+2, oran 1, yorum 1.
+= pH 7,4'te [H⁺] = 10⁻⁷'⁴ M ≈ 40 nmol/L; pH 7,1'de [H⁺] = 10⁻⁷'¹ M ≈ 79 nmol/L. H⁺ derişimi yaklaşık 2 katına çıkmıştır. Küçük görünen 0,3 birimlik pH düşüşü aslında büyük bir H⁺ artışıdır ve ciddi asidemiyi gösterir. Puanlama: iki derişim hesabı 2+2, oran 1, yorum 1. {{neden: pH tanımından başlangıç H⁺ derişimini üssel biçimde yaz ¦ Düşen pH değeri için yeni H⁺ derişimini aynı yolla bul}}
 > pH logaritmik bir ölçek olduğu için 0,3 birimlik değişim yaklaşık 2 kat (log 2 ≈ 0,30) H⁺ farkına karşılık gelir.
 
 ? klasik
 Fosfat tamponunun (H₂PO₄⁻/HPO₄²⁻, pKa 6,86) en etkin olduğu pH aralığını belirtiniz. HPO₄²⁻/H₂PO₄⁻ oranı 4 olduğunda pH'ı hesaplayınız.
-= Tampon pKa ± 1, yani yaklaşık pH 5,86-7,86 aralığında en etkindir. pH = 6,86 + log 4 = 6,86 + 0,60 = 7,46. Puanlama: aralık 2, eşitlik 1, hesap 2.
+= Tampon pKa ± 1, yani yaklaşık pH 5,86-7,86 aralığında en etkindir. pH = 6,86 + log 4 = 6,86 + 0,60 = 7,46. Puanlama: aralık 2, eşitlik 1, hesap 2. {{neden: Fosfat tamponunun pKa değerini ve verilen oranı Henderson-Hasselbalch eşitliğine yerleştir}}
 > pKa hücre içi pH'a yakın olduğu için fosfat tamponu hücre içinde ve idrarda önemlidir.
 
 ## zor
@@ -243,7 +243,7 @@ pKa değeri 6,1 olan bikarbonat sisteminde plazma pH'ı 7,1 ise [HCO₃⁻]/(0,0
 - 20
 - 7,1
 - 100
-> 7,1 = 6,1 + log(oran) ⇒ log(oran) = 1 ⇒ oran = 10. Normalde bu oran 20'dir ve pH 7,4'tür; oranın 10'a düşmesi belirgin asidemi demektir.
+> 7,1 = 6,1 + log(oran) ⇒ log(oran) = 1 ⇒ oran = 10. Normalde bu oran 20'dir ve pH 7,4'tür; oranın 10'a düşmesi belirgin asidemi demektir. {{neden: Verilen pH ve pKa değerlerini Henderson-Hasselbalch eşitliğinde yerine koy ¦ pKa değerini pH'tan çıkararak logaritma terimini yalnız bırak ¦ Onluk logaritmanın tersini alarak oranı bul}}
 
 ? coktan
 Aşağıdakilerden hangisi suyun "dielektrik sabitinin yüksek olması" özelliğinin sonucudur?
@@ -280,7 +280,7 @@ Bir hastanın kan gazı sonucu: pH 7,52; PaCO₂ 28 mmHg; HCO₃⁻ 23 mmol/L. B
 
 ? klasik
 HCO₃⁻ = 24 mmol/L ve PaCO₂ = 60 mmHg olan bir hastanın kan pH'ını hesaplayınız (log 13,3 ≈ 1,12). Sonucu yorumlayınız.
-= 0,03 × 60 = 1,8; 24/1,8 ≈ 13,3; pH = 6,1 + 1,12 = 7,22. pH düşük, PaCO₂ yüksek, HCO₃⁻ normal: kompanse edilmemiş (akut) solunumsal asidoz. CO₂ birikimi oranı 20'den 13,3'e düşürmüştür. Puanlama: hesap 3, yorum 3.
+= 0,03 × 60 = 1,8; 24/1,8 ≈ 13,3; pH = 6,1 + 1,12 = 7,22. pH düşük, PaCO₂ yüksek, HCO₃⁻ normal: kompanse edilmemiş (akut) solunumsal asidoz. CO₂ birikimi oranı 20'den 13,3'e düşürmüştür. Puanlama: hesap 3, yorum 3. {{neden: PaCO₂ değerini çözünürlük katsayısıyla çarparak çözünmüş CO₂ derişimini bul ¦ HCO₃⁻ derişimini çözünmüş CO₂ derişimine bölerek oranı bul}}
 > Hipoventilasyon (ör. solunum depresyonu, KOAH alevlenmesi) bu tablonun tipik nedenleridir.
 
 ? klasik

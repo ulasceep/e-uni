@@ -18,7 +18,7 @@
 * 128 KB
 - 1 MB
 - 16 KB
-> 2¹⁶ · 16 bit = 2²⁰ bit = 2¹⁷ bayt.
+> 2¹⁶ · 16 bit = 2²⁰ bit = 2¹⁷ bayt. {{neden: Kelime sayısıyla kelime genişliğini çarpıp bayta çevir}}
 
 ? coktan
 Hangi bellek türü periyodik tazeleme (refresh) gerektirir?
@@ -54,7 +54,7 @@ SRAM uçucu olmayan (kalıcı) bir bellektir.
 
 ? klasik
 k adres hattı ve m veri hattı olan bir belleğin kelime sayısını ve kapasitesini yazınız. 1K × 8, 4K × 16 ve 64K × 8 bellekler için adres hattı sayısını, veri hattı sayısını ve kapasiteyi (bit ve bayt) bulunuz.
-= Kelime sayısı 2ᵏ, kapasite 2ᵏ · m bit. 1K × 8: 10 adres, 8 veri, 8192 bit = 1 KB. 4K × 16: 12 adres, 16 veri, 65536 bit = 8 KB. 64K × 8: 16 adres, 8 veri, 524288 bit = 64 KB. Puanlama: formül 1, her bellek 3.
+= Kelime sayısı 2ᵏ, kapasite 2ᵏ · m bit. 1K × 8: 10 adres, 8 veri, 8192 bit = 1 KB. 4K × 16: 12 adres, 16 veri, 65536 bit = 8 KB. 64K × 8: 16 adres, 8 veri, 524288 bit = 64 KB. Puanlama: formül 1, her bellek 3. {{neden: Kelime sayısının iki tabanında logaritmasından adres hattını, çarpımdan kapasiteyi bul ¦ Aynı bağıntılarla ikinci belleğin hat sayılarını ve kapasitesini belirle ¦ Üçüncü bellek için adres hattı, veri hattı ve kapasiteyi çıkar}}
 > 1K = 1024 = 2¹⁰ (ikili önek).
 
 ? klasik
@@ -100,7 +100,7 @@ ROM'un neden "sabit AND dizisi + programlanabilir OR dizisi" olarak düşünüle
 * 16
 - 32
 - 2
-> (2048/256) · (8/4) = 16.
+> (2048/256) · (8/4) = 16. {{neden: Kelime oranı ile bit genişliği oranını çarp}}
 
 ? coktan
 BCD'den 7 parçalı gösterge kodunu üreten devre bir ROM ile gerçeklenirse ROM boyutu ne olmalıdır?
@@ -141,22 +141,22 @@ Bir PLA'da çıkışlarda programlanabilir XOR kapıları varsa fonksiyonun tüm
 
 ? klasik
 256 × 4 yongalardan 2K × 8 bellek kurulacaktır. Gereken yonga sayısını, toplam adres hattını, yonga içi adres hattını ve decoder boyutunu bulunuz.
-= Yonga sayısı: (2048/256) · (8/4) = 8 · 2 = 16 (8 satır, her satırda 2 yonga). Toplam adres: 2K ⇒ 11 hat. Yonga içi: 256 ⇒ 8 hat (A₇–A₀). Satır seçimi: A₁₀A₉A₈ ⇒ 3 × 8 decoder; her decoder çıkışı bir satırdaki 2 yongayı birlikte seçer. Puanlama: yonga sayısı 3, adres hatları 3, decoder 4.
+= Yonga sayısı: (2048/256) · (8/4) = 8 · 2 = 16 (8 satır, her satırda 2 yonga). Toplam adres: 2K ⇒ 11 hat. Yonga içi: 256 ⇒ 8 hat (A₇–A₀). Satır seçimi: A₁₀A₉A₈ ⇒ 3 × 8 decoder; her decoder çıkışı bir satırdaki 2 yongayı birlikte seçer. Puanlama: yonga sayısı 3, adres hatları 3, decoder 4. {{neden: Derinlik ve genişlik oranlarını çarparak toplam yonga sayısını bul ¦  ¦ Toplam kelime sayısını adreslemek için gereken bit sayısını belirle ¦  ¦ Tek yonganın kelime sayısından yonga içi adres hattı sayısını çıkar}}
 > Bit ve kelime genişletme birlikte uygulanmıştır.
 
 ? klasik
 3 bitlik bir sayının (A₂A₁A₀) karesini veren devre ROM ile gerçeklenecektir. Doğrudan gereken ROM boyutunu bulunuz; çıkışların bazılarını doğrudan girişten alarak ROM'u nasıl küçültebileceğinizi açıklayınız.
-= Kare en fazla 49 ⇒ 6 bit çıkış ⇒ doğrudan 8 × 6 ROM. Gözlem: P₀ = A₀ (tek sayının karesi tektir), P₁ = 0 (karelerde bit 1 hep 0). Bu iki çıkış ROM dışında üretilir ⇒ yalnızca P₂–P₅ için 8 × 4 ROM yeterlidir. ROM içeriği (adres 0–7 → P₅P₄P₃P₂): 0 → 0000, 1 → 0000, 2 → 0001, 3 → 0010, 4 → 0100, 5 → 0110, 6 → 1001, 7 → 1100. Puanlama: boyut 3, küçültme 3, içerik 4.
-> Kontrol: 6² = 36 = 100100 ⇒ P₅P₄P₃P₂ = 1001 ✓.
+= Kare en fazla 49 ⇒ 6 bit çıkış ⇒ doğrudan 8 × 6 ROM. Gözlem: P₀ = A₀ (tek sayının karesi tektir), P₁ = 0 (karelerde bit 1 hep 0). Bu iki çıkış ROM dışında üretilir ⇒ yalnızca P₂–P₅ için 8 × 4 ROM yeterlidir. ROM içeriği (adres 0–7 → P₅P₄P₃P₂): 0 → 0000, 1 → 0000, 2 → 0001, 3 → 0010, 4 → 0100, 5 → 0110, 6 → 1001, 7 → 1100. Puanlama: boyut 3, küçültme 3, içerik 4. {{neden: En büyük giriş değerinin karesini alarak çıkış aralığını belirle ¦ En büyük kareyi ikili göstermek için gereken bit sayısını seç ¦ Giriş kombinasyon sayısı ile çıkış bit sayısından ROM boyutunu yaz ¦  ¦ Sabit veya doğrudan bağlı çıkışlar çıkarılınca ROM genişliği azalır}}
+> Kontrol: 6² = 36 = 100100 ⇒ P₅P₄P₃P₂ = 1001 ✓. {{neden: Örnek girişin karesini ikili tabana çevir ¦ Üst dört bitin ROM içeriğiyle eşleştiğini doğrula}}
 
 ? klasik
 F₁ = AB' + AC + A'BC' ve F₂ = (AC + BC)' fonksiyonları 3 girişli, 4 çarpım terimli ve 2 çıkışlı bir PLA ile gerçeklenecektir. PLA programlama tablosunu yazınız.
-= Çarpım terimleri: 1: AB' (A = 1, B = 0, C = –), 2: AC (1, –, 1), 3: BC (–, 1, 1), 4: A'BC' (0, 1, 0). F₁ = terim 1 + 2 + 4 (çıkışta düz). F₂' = AC + BC ⇒ terim 2 + 3, çıkışta tümleme (XOR = 1). Tablo: terim | A B C | F₁ F₂: 1 | 1 0 – | 1 –; 2 | 1 – 1 | 1 1; 3 | – 1 1 | – 1; 4 | 0 1 0 | 1 –; çıkış polaritesi: F₁ düz (T), F₂ tümlenmiş (C). Puanlama: terimler 4, bağlantılar 4, polarite 2.
+= Çarpım terimleri: 1: AB' (A = 1, B = 0, C = –), 2: AC (1, –, 1), 3: BC (–, 1, 1), 4: A'BC' (0, 1, 0). F₁ = terim 1 + 2 + 4 (çıkışta düz). F₂' = AC + BC ⇒ terim 2 + 3, çıkışta tümleme (XOR = 1). Tablo: terim | A B C | F₁ F₂: 1 | 1 0 – | 1 –; 2 | 1 – 1 | 1 1; 3 | – 1 1 | – 1; 4 | 0 1 0 | 1 –; çıkış polaritesi: F₁ düz (T), F₂ tümlenmiş (C). Puanlama: terimler 4, bağlantılar 4, polarite 2. {{neden: Çıkış tümlemesini kullanmak için F₂ ifadesinin tümleyenini yaz ¦ İlgili çarpım terimlerini toplayıp çıkış XOR kapısıyla tümle}}
 > AC terimi iki çıkış arasında paylaşılmıştır.
 
 ? klasik
 BCD'den Excess-3 koduna dönüştürücüyü (a) ROM ile, (b) PLA ile gerçeklemek için gereken boyutları karşılaştırınız. (Sade ifadeler: w = A + BC + BD, x = B'C + B'D + BC'D', y = CD + C'D', z = D'.)
-= (a) ROM: 4 giriş ⇒ 16 × 4 ROM (64 bit); 10–15 adresleri kullanılmaz. (b) PLA: farklı çarpım terimleri: A, BC, BD, B'C, B'D, BC'D', CD, C'D', D' ⇒ 9 terim (z = D' de bir terim olarak) ⇒ 4 giriş × 9 terim × 4 çıkış PLA. Alternatif: y = (C ⊕ D)' ve z = D' gibi çıkışlar PLA dışında da üretilebilir. ROM sadeleştirme gerektirmez; PLA'da terim sayısı sadeleştirmeye bağlıdır. Puanlama: ROM 4, PLA 4, karşılaştırma 2.
+= (a) ROM: 4 giriş ⇒ 16 × 4 ROM (64 bit); 10–15 adresleri kullanılmaz. (b) PLA: farklı çarpım terimleri: A, BC, BD, B'C, B'D, BC'D', CD, C'D', D' ⇒ 9 terim (z = D' de bir terim olarak) ⇒ 4 giriş × 9 terim × 4 çıkış PLA. Alternatif: y = (C ⊕ D)' ve z = D' gibi çıkışlar PLA dışında da üretilebilir. ROM sadeleştirme gerektirmez; PLA'da terim sayısı sadeleştirmeye bağlıdır. Puanlama: ROM 4, PLA 4, karşılaştırma 2. {{neden:  ¦ Dört girişin tüm kombinasyonları ve dört çıkış için ROM boyutunu yaz ¦ Verilen ifadelerdeki farklı çarpım terimlerini say ¦ Giriş, benzersiz terim ve çıkış sayılarıyla PLA boyutunu belirle}}
 > Az sayıda terimli fonksiyonlarda PLA, ROM'dan daha az alan kaplar.
 
 ? klasik
@@ -173,7 +173,7 @@ FPGA'daki bir mantık bloğunun (LUT + D flip-flop) yapısını açıklayınız.
 - 8 yonga, 3 × 8
 - 16 yonga, 2 × 4
 - 16 yonga, 4 × 16
-> (8K/2K) · (8/4) = 4 · 2 = 8; 4 satır ⇒ 2 × 4 decoder.
+> (8K/2K) · (8/4) = 4 · 2 = 8; 4 satır ⇒ 2 × 4 decoder. {{neden: Derinlik ve genişlik oranlarından yonga ve satır sayısını bul ¦ Dört satırdan birini seçmek için uygun kod çözücüyü belirle}}
 
 ? coktan
 32 bit adres hattına sahip bayt adreslemeli bir sistemin adresleyebileceği en büyük bellek ne kadardır?
@@ -218,7 +218,7 @@ Bir bellek yongasında 12 adres hattı ve 8 veri hattı varsa, yonga içinde iki
 
 ? klasik
 8K × 8 bir bellek 2K × 4 yongalardan kurulacaktır. Yonga sayısını, adres hatlarının dağılımını, decoder boyutunu ve veri hatlarının bağlantısını açıklayınız.
-= Yonga sayısı: (8K/2K) · (8/4) = 4 · 2 = 8 (4 satır × 2 sütun). Adres: 8K ⇒ 13 hat (A₁₂–A₀); yonga içi 2K ⇒ 11 hat (A₁₀–A₀) tüm yongalara ortak. A₁₂A₁₁ ⇒ 2 × 4 decoder ⇒ her çıkış bir satırdaki iki yongayı seçer. Veri: her satırda bir yonga D₃–D₀'ı, diğeri D₇–D₄'ü sağlar; satırlar arası veri hatları ortak (üç durumlu). Puanlama: yonga sayısı 2, adres 3, decoder 3, veri 2.
+= Yonga sayısı: (8K/2K) · (8/4) = 4 · 2 = 8 (4 satır × 2 sütun). Adres: 8K ⇒ 13 hat (A₁₂–A₀); yonga içi 2K ⇒ 11 hat (A₁₀–A₀) tüm yongalara ortak. A₁₂A₁₁ ⇒ 2 × 4 decoder ⇒ her çıkış bir satırdaki iki yongayı seçer. Veri: her satırda bir yonga D₃–D₀'ı, diğeri D₇–D₄'ü sağlar; satırlar arası veri hatları ortak (üç durumlu). Puanlama: yonga sayısı 2, adres 3, decoder 3, veri 2. {{neden: Kelime ve bit genişliği oranlarını çarparak yonga düzenini çıkar ¦  ¦ Toplam kelime sayısının iki tabanında logaritmasından adres hattı sayısını bul ¦ Tek yonga derinliğinden yonga içi adres hatlarını belirle ¦ Kalan en anlamlı iki adres bitini satır seçimine ayır ¦ İki seçim bitiyle dört satırı sürecek kod çözücüyü seç ¦ Aynı satırdaki iki yonga birlikte seçilerek sekiz bitlik kelimeyi oluşturur}}
 > Bit genişletme sütunlar, kelime genişletme satırlar oluşturur.
 
 ? klasik
@@ -228,34 +228,34 @@ Bir bellek yongasında 12 adres hattı ve 8 veri hattı varsa, yonga içinde iki
 
 ? klasik
 F₁(A, B, C) = Σm(0, 1, 2, 4), F₂(A, B, C) = Σm(0, 5, 6, 7) fonksiyonlarını en az çarpım terimi kullanan bir PLA ile gerçekleyiniz. Her çıkışın düz veya tümlenmiş gerçeklenebileceğini (çıkış XOR'u) göz önüne alınız.
-= F₁ = A'B' + A'C' + B'C' (3 terim); F₁' = Σm(3, 5, 6, 7) = AB + AC + BC (3 terim). F₂ = A'B'C' + AB + AC (3 terim); F₂' = Σm(1, 2, 3, 4) = A'C + A'B + AB'C' (3 terim). Ortak terim arayışı: F₁' ve F₂ birlikte AB, AC terimlerini paylaşır ⇒ seçim: F₁ = (AB + AC + BC)' (tümlenmiş çıkış), F₂ = AB + AC + A'B'C' (düz) ⇒ farklı terimler: AB, AC, BC, A'B'C' = 4 terim (ayrı gerçeklemede 6). Puanlama: dört ifadenin bulunması 4, paylaşım analizi 4, sonuç 2.
+= F₁ = A'B' + A'C' + B'C' (3 terim); F₁' = Σm(3, 5, 6, 7) = AB + AC + BC (3 terim). F₂ = A'B'C' + AB + AC (3 terim); F₂' = Σm(1, 2, 3, 4) = A'C + A'B + AB'C' (3 terim). Ortak terim arayışı: F₁' ve F₂ birlikte AB, AC terimlerini paylaşır ⇒ seçim: F₁ = (AB + AC + BC)' (tümlenmiş çıkış), F₂ = AB + AC + A'B'C' (düz) ⇒ farklı terimler: AB, AC, BC, A'B'C' = 4 terim (ayrı gerçeklemede 6). Puanlama: dört ifadenin bulunması 4, paylaşım analizi 4, sonuç 2. {{neden: F₁ mintermlerini K-map ile sadeleştir ¦ Kalan mintermlerden F₁ tümleyenini sadeleştir ¦ F₂ mintermlerini K-map ile en aza indirge ¦ Kalan mintermlerden F₂ tümleyenini sadeleştir ¦ En çok ortak terim paylaşan gerçekleme çiftini seç ¦ Seçilen ifadelerdeki benzersiz çarpım terimlerini say}}
 > PLA tasarımında hedef toplam farklı çarpım terimi sayısını en aza indirmektir.
 
 ? klasik
 Bir bilgisayarda 16 bitlik adres yolu vardır. Belleğin alt yarısına (0000–7FFF) 32K × 8 RAM, 8000–BFFF arasına 16K × 8 ROM yerleştirilecek, C000–FFFF boş kalacaktır. Her yonganın CS (seçim) ifadesini adres bitleriyle yazınız.
-= RAM (32K): adres 0000–7FFF ⇔ A₁₅ = 0 ⇒ CS_RAM = A₁₅'. ROM (16K): 8000–BFFF ⇔ A₁₅ = 1, A₁₄ = 0 ⇒ CS_ROM = A₁₅A₁₄'. Boş bölge: A₁₅A₁₄ = 11. RAM içi adres: A₁₄–A₀ (15 hat); ROM içi adres: A₁₃–A₀ (14 hat). Puanlama: RAM CS 3, ROM CS 3, iç adresler 2, boş bölge 2.
+= RAM (32K): adres 0000–7FFF ⇔ A₁₅ = 0 ⇒ CS_RAM = A₁₅'. ROM (16K): 8000–BFFF ⇔ A₁₅ = 1, A₁₄ = 0 ⇒ CS_ROM = A₁₅A₁₄'. Boş bölge: A₁₅A₁₄ = 11. RAM içi adres: A₁₄–A₀ (15 hat); ROM içi adres: A₁₃–A₀ (14 hat). Puanlama: RAM CS 3, ROM CS 3, iç adresler 2, boş bölge 2. {{neden: Verilen onaltılı adres aralığını belirleyen en anlamlı biti oku ¦ Aktif seçim koşulunu adres bitinin tümleyeni olarak yaz ¦ ROM adres aralığını ayıran en anlamlı iki biti belirle ¦ İki bitin aktif koşulunu AND ifadesiyle yaz ¦ Kullanılmayan üst adres aralığının üst bit kombinasyonunu belirt}}
 > Bellek haritası (memory map) tasarımı, adres kod çözmenin uygulamasıdır.
 
 ? klasik
 Bir 8 × 4 ROM'un içeriği adres 0–7 için sırasıyla 0000, 0001, 0011, 0010, 0110, 0111, 0101, 0100'dür. ROM'un hangi dönüşümü yaptığını belirleyiniz ve her çıkış bitinin ifadesini kapılarla yazınız.
-= Adres (A₂A₁A₀) ⇒ çıkış: 0 → 000, 1 → 001, 2 → 011, 3 → 010, 4 → 110, 5 → 111, 6 → 101, 7 → 100 (en anlamlı çıkış biti 0). Bu, 3 bitlik ikili → Gray dönüştürücüdür. Çıkışlar: G₃ = 0, G₂ = A₂, G₁ = A₂ ⊕ A₁, G₀ = A₁ ⊕ A₀. Puanlama: dönüşümün tanınması 5, ifadeler 5.
+= Adres (A₂A₁A₀) ⇒ çıkış: 0 → 000, 1 → 001, 2 → 011, 3 → 010, 4 → 110, 5 → 111, 6 → 101, 7 → 100 (en anlamlı çıkış biti 0). Bu, 3 bitlik ikili → Gray dönüştürücüdür. Çıkışlar: G₃ = 0, G₂ = A₂, G₁ = A₂ ⊕ A₁, G₀ = A₁ ⊕ A₀. Puanlama: dönüşümün tanınması 5, ifadeler 5. {{neden:  ¦ Verilen ROM içeriğini adreslere göre eşleştirip ardışık tek bit değişimini gör ¦ İkiliden Gray koda dönüşüm bağıntılarını XOR kapılarıyla yaz}}
 > Aynı işlev ROM yerine yalnızca 2 XOR ile yapılabilir.
 
 ? klasik
 Final tekrarı: Bir 4 bitlik senkron sayıcının çıkışı (Q₃…Q₀) bir 16 × 7 ROM'a adres olarak verilerek 7 parçalı göstergede 0–F onaltılı rakamları gösterilecektir. Sistemi (sayıcı tipi, ROM içeriğinin nasıl belirleneceği, gerekli saat) tarif ediniz; 0 ve A rakamları için ROM içeriklerini (abcdefg) yazınız.
-= Sayıcı: 4 bitlik senkron ikili yukarı sayıcı (T₀ = 1, T₁ = Q₀, T₂ = Q₀Q₁, T₃ = Q₀Q₁Q₂), saat örneğin 1 Hz (bölücüyle). ROM: adres = sayım (0–15); her kelimenin 7 biti o rakamda yanacak parçalar (ortak katotlu gösterge, 1 = yanar). 0: a, b, c, d, e, f yanar, g sönük ⇒ 1111110. A: a, b, c, e, f, g yanar, d sönük ⇒ 1110111. Puanlama: sayıcı 3, ROM düzeni 3, 0 kodu 2, A kodu 2.
+= Sayıcı: 4 bitlik senkron ikili yukarı sayıcı (T₀ = 1, T₁ = Q₀, T₂ = Q₀Q₁, T₃ = Q₀Q₁Q₂), saat örneğin 1 Hz (bölücüyle). ROM: adres = sayım (0–15); her kelimenin 7 biti o rakamda yanacak parçalar (ortak katotlu gösterge, 1 = yanar). 0: a, b, c, d, e, f yanar, g sönük ⇒ 1111110. A: a, b, c, e, f, g yanar, d sönük ⇒ 1110111. Puanlama: sayıcı 3, ROM düzeni 3, 0 kodu 2, A kodu 2. {{neden: Sıfır rakamını oluşturan yedi parça durumlarını belirle ¦ Yanan parçaları bir yazıp A rakamının parçalarını belirle ¦ A rakamı için parça durumlarını ikili koda dönüştür}}
 > Ders boyunca görülen sayıcı, ROM ve kod çözme konularını birleştiren tipik bir final sorusudur.
 
 ## orta
 
 ? klasik
 (Final tekrarı) F(A, B, C, D) = Σm(1, 3, 7, 11, 15) + d(0, 2, 5) fonksiyonunu (a) K-map ile sadeleştiriniz, (b) 8'e 1 MUX ile (seçmeler A, B, C) gerçekleyiniz (d'leri 0 kabul ederek).
-= (a) CD (3, 7, 11, 15) esas; m1 için A'B' (d0, d2 ile) veya A'D (d5 ile) ⇒ F = CD + A'B' (veya CD + A'D). (b) d = 0 ile F = Σm(1, 3, 7, 11, 15). ABC = 000: m0 = 0, m1 = 1 ⇒ D; 001: m2 = 0, m3 = 1 ⇒ D; 010: m4 = 0, m5 = 0 ⇒ 0; 011: m6 = 0, m7 = 1 ⇒ D; 100: 0; 101: m10 = 0, m11 = 1 ⇒ D; 110: 0; 111: m14 = 0, m15 = 1 ⇒ D. Puanlama: (a) 5, (b) 5.
+= (a) CD (3, 7, 11, 15) esas; m1 için A'B' (d0, d2 ile) veya A'D (d5 ile) ⇒ F = CD + A'B' (veya CD + A'D). (b) d = 0 ile F = Σm(1, 3, 7, 11, 15). ABC = 000: m0 = 0, m1 = 1 ⇒ D; 001: m2 = 0, m3 = 1 ⇒ D; 010: m4 = 0, m5 = 0 ⇒ 0; 011: m6 = 0, m7 = 1 ⇒ D; 100: 0; 101: m10 = 0, m11 = 1 ⇒ D; 110: 0; 111: m14 = 0, m15 = 1 ⇒ D. Puanlama: (a) 5, (b) 5. {{neden: K-map üzerinde esas asal çarpanı ve önemsizlerle kapsanan grupları seç ¦ Seçilen asal çarpanları toplayarak en sade ifadeyi yaz ¦ Önemsiz durumları sıfır kabul ederek fonksiyon mintermlerini güncelle ¦ İlk seçme kombinasyonu için D değişkenine göre çıkış değerlerini oku ¦ Çıkış D ile eşleştiğinden MUX girişini D yap ve sıradakine geç ¦ Çıkış D olduğundan girişi yaz ve sonraki kombinasyonu incele ¦ Her iki minterm sıfır olduğundan girişi sıfır yap ve devam et ¦ Sıradaki MUX girişlerini minterm değerlerinden D veya sıfır olarak belirle ¦ Kalan seçme kombinasyonları için D bağımlılığını tablodan oku ¦ Son kombinasyonda çıkış D değerine eşit olduğundan MUX girişi D olur}}
 > MUX çözümünde d'lerin değeri serbestçe seçilebilir.
 
 ## zor
 
 ? klasik
 (Final tekrarı) Örtüşmeli "11" dizi sezicisinin Mealy çıkışını bir D flip-flop ve bir AND kapısıyla gerçekleyiniz; ardından bu devreyi bir 4 × 2 ROM ve bir D flip-flopla (ROM girişleri: durum Q ve giriş x; çıkışları: D ve y) yeniden tasarlayıp ROM içeriğini yazınız.
-= Kapı tasarımı: D = x (durum = son giriş), y = Qx. ROM: adres Qx (2 bit) ⇒ 4 kelime, 2 çıkış (D, y). İçerik: Qx = 00 ⇒ D = 0, y = 0; 01 ⇒ D = 1, y = 0; 10 ⇒ D = 0, y = 0; 11 ⇒ D = 1, y = 1. Puanlama: kapı tasarımı 4, ROM düzeni 3, içerik 3.
+= Kapı tasarımı: D = x (durum = son giriş), y = Qx. ROM: adres Qx (2 bit) ⇒ 4 kelime, 2 çıkış (D, y). İçerik: Qx = 00 ⇒ D = 0, y = 0; 01 ⇒ D = 1, y = 0; 10 ⇒ D = 0, y = 0; 11 ⇒ D = 1, y = 1. Puanlama: kapı tasarımı 4, ROM düzeni 3, içerik 3. {{neden: Flip-flop son girişi tutar, çıkış önceki ve şimdiki giriş birken aktiftir ¦  ¦ İki adres biti dört kelime, iki fonksiyon iki çıkış gerektirir ¦  ¦ İlk adres için D ve y denklemlerini değerlendir ¦ İkinci adres için D ve y çıkışlarını belirle ¦ Üçüncü adres için D ve y değerlerini yaz ¦ Son adres için her iki çıkışın bir olduğunu yaz}}
 > Her sonlu durum makinesi "ROM + saklayıcı" yapısıyla kurulabilir (mikroprogramlı denetleyicilerin temeli).

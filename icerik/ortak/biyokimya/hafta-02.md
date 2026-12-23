@@ -106,7 +106,7 @@ Glisinin pK₁ değeri 2,34, pK₂ değeri 9,60'tır. Glisinin izoelektrik nokta
 - 7,26
 * 5,97
 - 11,94
-> Yan zinciri iyonlaşmayan aminoasitte pI = (pK₁ + pK₂)/2 = (2,34 + 9,60)/2 = 5,97. 11,94 değeri iki pKa'nın toplamıdır; ikiye bölmeyi unutmak sık yapılan bir hatadır.
+> Yan zinciri iyonlaşmayan aminoasitte pI = (pK₁ + pK₂)/2 = (2,34 + 9,60)/2 = 5,97. 11,94 değeri iki pKa'nın toplamıdır; ikiye bölmeyi unutmak sık yapılan bir hatadır. {{neden: -}}
 
 ? coktan
 pH 7,4 olan bir tamponda elektroforez yapıldığında lizin (pI 9,74) nasıl davranır?
@@ -175,7 +175,7 @@ Oksitosin ve vazopressin aynı aminoasit sayısına sahip olduğu için aynı bi
 
 ? klasik
 Lizinin pK değerleri: α-karboksil 2,18; α-amino 8,95; yan zincir amino 10,53'tür. Lizinin pI değerini hesaplayınız ve hesaplamada hangi pKa değerlerini neden kullandığınızı açıklayınız.
-= Lizin bazik bir aminoasittir. Net yükü sıfır olan biçim, α-amino grubunun proton verdiği ve yan zincirin henüz protonlu olduğu biçimdir; bu biçimin iki yanındaki pKa değerleri iki bazik grubun pKa'larıdır. pI = (8,95 + 10,53)/2 = 9,74. Puanlama: doğru pKa seçimi ve gerekçesi 3, hesap 2.
+= Lizin bazik bir aminoasittir. Net yükü sıfır olan biçim, α-amino grubunun proton verdiği ve yan zincirin henüz protonlu olduğu biçimdir; bu biçimin iki yanındaki pKa değerleri iki bazik grubun pKa'larıdır. pI = (8,95 + 10,53)/2 = 9,74. Puanlama: doğru pKa seçimi ve gerekçesi 3, hesap 2. {{neden: Bazik aminoasit olduğundan iki bazik grubun pKa değerlerinin ortalamasını al}}
 > Asidik aminoasitlerde ise iki asidik grubun (α-karboksil ve yan zincir karboksili) pKa ortalaması alınır.
 
 ? klasik
@@ -257,7 +257,7 @@ Bir polipeptit 300 aminoasit kalıntısından oluşmaktadır. Aminoasit kalınt�
 - 330 kDa ve 299 bağ
 - 3,3 kDa ve 299 bağ
 * 33 kDa ve 299 bağ
-> 300 × 110 = 33 000 Da = 33 kDa. Doğrusal zincirde peptit bağı sayısı n − 1 = 299'dur. "33 kDa ve 300 bağ" seçeneği kütleyi doğru, bağ sayısını yanlış verir.
+> 300 × 110 = 33 000 Da = 33 kDa. Doğrusal zincirde peptit bağı sayısı n − 1 = 299'dur. "33 kDa ve 300 bağ" seçeneği kütleyi doğru, bağ sayısını yanlış verir. {{neden: Aminoasit sayısını ortalama kalıntı kütlesiyle çarpıp kilodaltona çevir}}
 
 ? dy
 Ortam pH'ı 7,4 iken glutamatın yan zincir karboksil grubu büyük ölçüde iyonlaşmış durumdadır ve glutamat net negatif yük taşır.

@@ -36,7 +36,7 @@ a ← 5, b ← 3 iken sırasıyla a ← a + b ve b ← a − b işlemleri yapıl
 - a = 3, b = 5
 * a = 8, b = 5
 - a = 8, b = 2
-> a = 8 olur; sonra b = 8 − 3 = 5.
+> a = 8 olur; sonra b = 8 − 3 = 5. {{neden: İlk atamada a ile b değerlerini toplayıp a'ya ata ¦ Güncel a değerinden b'yi çıkarıp b'ye ata}}
 
 ? coktan
 Sözde kodda "x ← x + 1" ifadesi ne anlama gelir?
@@ -105,7 +105,7 @@ toplam ← 0, i ← 1; i ≤ 5 olduğu sürece toplam ← toplam + i, i ← i + 
 - 5
 - 21
 - 6
-> 1 + 2 + 3 + 4 + 5 = 15.
+> 1 + 2 + 3 + 4 + 5 = 15. {{neden: Döngü boyunca i değerlerini sırayla toplam değişkenine ekle}}
 
 ? coktan
 s ← 0, i ← 1; i ≤ 10 olduğu sürece s ← s + i, i ← i + 3. Döngü bitince s kaçtır?
@@ -123,7 +123,7 @@ f ← 1, i ← 1; i ≤ 4 olduğu sürece f ← f · i, i ← i + 1. Sonuçta f 
 - 120
 * 24
 - 6
-> f = 1 · 1 · 2 · 3 · 4 = 24 (4!).
+> f = 1 · 1 · 2 · 3 · 4 = 24 (4!). {{neden: Döngüdeki her adımda f değerini güncel i ile çarp}}
 
 ? coktan
 x ← 20, sayac ← 0; x > 1 olduğu sürece x ← x div 2 (tam bölme), sayac ← sayac + 1. Sonuçta sayac kaçtır?
@@ -174,7 +174,7 @@ N sayısının faktöriyelini (N!) hesaplayan algoritmanın akış diyagramını
 
 ? klasik
 Pozitif bir tam sayının rakamları toplamını bulan algoritmayı yazınız ve 3507 için izleyiniz.
-= t ← 0; s > 0 olduğu sürece t ← t + s mod 10, s ← s div 10. İzleme: s = 3507, t = 0 → (350, 7) → (35, 7) → (3, 12) → (0, 15). Sonuç 15. Puanlama: algoritma 6, izleme 4.
+= t ← 0; s > 0 olduğu sürece t ← t + s mod 10, s ← s div 10. İzleme: s = 3507, t = 0 → (350, 7) → (35, 7) → (3, 12) → (0, 15). Sonuç 15. Puanlama: algoritma 6, izleme 4. {{neden: Her adımda mod ile son basamağı ekle, div ile basamağı at}}
 > mod 10 son rakamı verir, div 10 son rakamı atar.
 
 ? klasik
@@ -184,7 +184,7 @@ Bir sayının asal olup olmadığını bulan algoritmayı sözde kodla yazınız
 
 ? klasik
 Öklid algoritmasını yazınız ve EBOB(252, 105)'i adım adım bulunuz.
-= b ≠ 0 olduğu sürece: k ← a mod b, a ← b, b ← k; sonuç a. (252, 105): 252 mod 105 = 42 → (105, 42): 105 mod 42 = 21 → (42, 21): 42 mod 21 = 0 → (21, 0). EBOB = 21. Puanlama: algoritma 5, adımlar 4, sonuç 1.
+= b ≠ 0 olduğu sürece: k ← a mod b, a ← b, b ← k; sonuç a. (252, 105): 252 mod 105 = 42 → (105, 42): 105 mod 42 = 21 → (42, 21): 42 mod 21 = 0 → (21, 0). EBOB = 21. Puanlama: algoritma 5, adımlar 4, sonuç 1. {{neden: Kalan sıfır olana kadar böleni a'ya, kalanı b'ye aktar ¦ b sıfırlandığında güncel a değeri EBOB olur}}
 > Öklid algoritması çok büyük sayılarda bile birkaç adımda sonuca ulaşır.
 
 ? klasik
@@ -215,7 +215,7 @@ Onluk 13 sayısının ikili (2 tabanında) karşılığı nedir?
 - 1001
 * 1101
 - 1100
-> 13 = 8 + 4 + 1 ⇒ 1101.
+> 13 = 8 + 4 + 1 ⇒ 1101. {{neden: Sayıyı ikinin kuvvetlerinin toplamı biçiminde ayrıştır ¦ Bulunan kuvvetlere bir, eksik kuvvete sıfır yazarak ikili kodu oluştur}}
 
 ? coktan
 5 elemanlı [5, 1, 4, 2, 8] dizisinde kabarcık sıralamanın ilk geçişi (komşu elemanları karşılaştırıp gerekirse takas etme) sonunda dizi nasıl olur?
@@ -260,7 +260,7 @@ Aynı problemi çözen birden fazla doğru algoritma olabilir.
 
 ? klasik
 Onluk tabandaki pozitif bir tam sayıyı ikili tabana çeviren algoritmayı yazınız ve 45 sayısını adım adım çeviriniz.
-= Sayı > 0 olduğu sürece kalan ← sayı mod 2'yi kaydet, sayı ← sayı div 2; kalanları tersten yaz. 45: 45 mod 2 = 1 (22), 22 → 0 (11), 11 → 1 (5), 5 → 1 (2), 2 → 0 (1), 1 → 1 (0). Tersten: 101101. Kontrol: 32 + 8 + 4 + 1 = 45. Puanlama: algoritma 5, adımlar 3, sonuç ve kontrol 2.
+= Sayı > 0 olduğu sürece kalan ← sayı mod 2'yi kaydet, sayı ← sayı div 2; kalanları tersten yaz. 45: 45 mod 2 = 1 (22), 22 → 0 (11), 11 → 1 (5), 5 → 1 (2), 2 → 0 (1), 1 → 1 (0). Tersten: 101101. Kontrol: 32 + 8 + 4 + 1 = 45. Puanlama: algoritma 5, adımlar 3, sonuç ve kontrol 2. {{neden: Bölüm sıfır olana kadar sayıyı ikiye bölüp kalanları kaydet ¦ Kalanları sondan başa diz ve basamak ağırlıklarıyla doğrula}}
 > Kalanlar en düşük basamaktan başlayarak üretildiği için tersten okunur.
 
 ? klasik
@@ -280,12 +280,12 @@ Kendisi hariç pozitif bölenlerinin toplamı kendisine eşit olan sayılara mü
 
 ? klasik
 ax² + bx + c = 0 denkleminin köklerini bulan algoritmayı a ≠ 0 kabulüyle sözde kodla yazınız; diskriminantın üç durumunu ele alınız.
-= a, b, c oku; D ← b² − 4ac. EĞER D > 0: x1 ← (−b + √D)/(2a), x2 ← (−b − √D)/(2a), ikisini yaz. DEĞİLSE EĞER D = 0: x ← −b/(2a), "çakışık kök" yaz. DEĞİLSE "gerçek kök yok" yaz. Puanlama: D hesabı 2, üç dal 6, formüllerde parantez 2.
+= a, b, c oku; D ← b² − 4ac. EĞER D > 0: x1 ← (−b + √D)/(2a), x2 ← (−b − √D)/(2a), ikisini yaz. DEĞİLSE EĞER D = 0: x ← −b/(2a), "çakışık kök" yaz. DEĞİLSE "gerçek kök yok" yaz. Puanlama: D hesabı 2, üç dal 6, formüllerde parantez 2. {{neden: Pozitif diskriminantta iki farklı gerçek kök formülünü uygula ¦ Sıfır diskriminantta tek çakışık kök formülünü uygula}}
 > −b + √D / 2a yazmak (parantezsiz) yanlış sonuç verir.
 
 ? klasik
 Bir yılın artık yıl olup olmadığını bulan algoritmayı yazınız (4'e bölünen yıllar artıktır; ancak 100'e bölünüp 400'e bölünmeyenler artık değildir). 1900, 2000 ve 2024 için sonuçları veriniz.
-= EĞER (yil mod 4 = 0 VE yil mod 100 ≠ 0) VEYA yil mod 400 = 0 İSE "artık" DEĞİLSE "artık değil". 1900: 100'e bölünür, 400'e bölünmez ⇒ artık değil. 2000: 400'e bölünür ⇒ artık. 2024: 4'e bölünür, 100'e bölünmez ⇒ artık. Puanlama: koşul 6, üç örnek 4.
+= EĞER (yil mod 4 = 0 VE yil mod 100 ≠ 0) VEYA yil mod 400 = 0 İSE "artık" DEĞİLSE "artık değil". 1900: 100'e bölünür, 400'e bölünmez ⇒ artık değil. 2000: 400'e bölünür ⇒ artık. 2024: 4'e bölünür, 100'e bölünmez ⇒ artık. Puanlama: koşul 6, üç örnek 4. {{neden:  ¦ Yüz istisnası nedeniyle koşul sağlanmaz ¦  ¦ İkinci koşul sağlandığı için artık yıl kabul edilir ¦  ¦ İlk koşul sağlandığı için artık yıl kabul edilir}}
 > Bileşik koşullarda VE/VEYA önceliğine dikkat edilmeli, parantez kullanılmalıdır.
 
 ? klasik

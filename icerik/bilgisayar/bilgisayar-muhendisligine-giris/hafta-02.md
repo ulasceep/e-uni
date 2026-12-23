@@ -136,7 +136,7 @@ Moore yasası, fiziksel bir doğa yasası olduğu için sonsuza kadar geçerli o
 
 ? klasik
 Intel 4004 (1971) yaklaşık 2300 transistör içeriyordu. Moore yasasına (iki yılda bir iki katına çıkma) göre 2021'deki bir yongada yaklaşık kaç transistör olması beklenir? 1 milyar transistöre hangi yıl ulaşılmış olmalıdır?
-= 2021 − 1971 = 50 yıl ⇒ 25 katlanma ⇒ 2300 · 2²⁵ = 2300 · 33.554.432 ≈ 7,7 · 10¹⁰ (yaklaşık 77 milyar). 10⁹ = 2300 · 2^{t/2} ⇒ t = 2 log₂(10⁹/2300) ≈ 2 · 18,73 ≈ 37,5 yıl ⇒ yaklaşık 2008. Puanlama: katlanma sayısı 2, hesap 4, ikinci hesap 4.
+= 2021 − 1971 = 50 yıl ⇒ 25 katlanma ⇒ 2300 · 2²⁵ = 2300 · 33.554.432 ≈ 7,7 · 10¹⁰ (yaklaşık 77 milyar). 10⁹ = 2300 · 2^{t/2} ⇒ t = 2 log₂(10⁹/2300) ≈ 2 · 18,73 ≈ 37,5 yıl ⇒ yaklaşık 2008. Puanlama: katlanma sayısı 2, hesap 4, ikinci hesap 4. {{neden: İki yıl arasındaki farkı al ¦ Geçen süreyi iki yıllık katlanma periyoduna böl ¦ Başlangıç sayısını katlanma sayısı kadar ikiyle çarp ¦ Hedef transistör sayısını üstel büyüme denklemine eşitle ¦ İki tabanında logaritma alarak t süresini çek ¦ Bulunan süreyi başlangıç yılına ekle}}
 > Gerçek yongaların sayıları bu tahminlerle aynı mertebededir.
 
 ? klasik
@@ -177,7 +177,7 @@ Bir yongada 2010'da 2 milyar transistör varsa, Moore yasasına göre 2022'de ya
 - 64 milyar
 - 12 milyar
 - 4 milyar
-> 12 yıl = 6 katlanma ⇒ 2 · 2⁶ = 128 milyar.
+> 12 yıl = 6 katlanma ⇒ 2 · 2⁶ = 128 milyar. {{neden: Geçen süreyi iki yıllık periyoda böl ¦ Başlangıç değerini katlanma sayısı kadar ikiyle çarp}}
 
 ? coktan
 q(x) = 2x² − 3x + 1 için x = 0, 1, 2, 3 değerlerinin ikinci farkı nedir?
@@ -186,7 +186,7 @@ q(x) = 2x² − 3x + 1 için x = 0, 1, 2, 3 değerlerinin ikinci farkı nedir?
 * 4
 - 1
 - 6
-> 2! · a = 2 · 2 = 4.
+> 2! · a = 2 · 2 = 4. {{neden: İkinci dereceden polinomda sabit ikinci fark kuralını uygula}}
 
 ? coktan
 Church–Turing tezi neyi öne sürer?
@@ -213,12 +213,12 @@ Hollerith'in delikli kart makinesi bir depolanmış program bilgisayarıdır.
 
 ? klasik
 Moore yasasına göre transistör sayısı iki yılda bir iki katına çıkıyorsa, yıllık büyüme oranını yüzde olarak bulunuz. 10 yılda transistör sayısı kaç katına çıkar?
-= Yıllık çarpan r: r² = 2 ⇒ r = √2 ≈ 1,414 ⇒ yıllık yaklaşık %41,4 artış. 10 yılda: 2^{10/2} = 2⁵ = 32 kat. Puanlama: yıllık çarpan 5, yüzde 2, 10 yıl 3.
+= Yıllık çarpan r: r² = 2 ⇒ r = √2 ≈ 1,414 ⇒ yıllık yaklaşık %41,4 artış. 10 yılda: 2^{10/2} = 2⁵ = 32 kat. Puanlama: yıllık çarpan 5, yüzde 2, 10 yıl 3. {{neden: İki yılda iki katına çıkma koşulunu r ile yaz ¦ İki tarafın karekökünü al ¦ Çarpandan biri çıkarıp yüzdeye çevir ¦ Süreyi katlanma periyoduna bölüp ikinin üssü yap}}
 > Üstel büyümenin gücü: 20 yılda yaklaşık 1000 kat (2¹⁰).
 
 ? klasik
 Fark yöntemini kullanarak q(x) = 2x² − 3x + 1 için x = 0, 1, 2, 3 değerlerinden başlayıp yalnızca toplama ile q(4), q(5) ve q(6)'yı bulunuz.
-= Değerler: 1, 0, 3, 10. Birinci farklar: −1, 3, 7. İkinci fark: 4 (sabit). q(4): yeni birinci fark 7 + 4 = 11 ⇒ 10 + 11 = 21. q(5): 11 + 4 = 15 ⇒ 21 + 15 = 36. q(6): 15 + 4 = 19 ⇒ 36 + 19 = 55. Kontrol: q(6) = 72 − 18 + 1 = 55 ✓. Puanlama: başlangıç tablosu 3, üç değer 6, kontrol 1.
+= Değerler: 1, 0, 3, 10. Birinci farklar: −1, 3, 7. İkinci fark: 4 (sabit). q(4): yeni birinci fark 7 + 4 = 11 ⇒ 10 + 11 = 21. q(5): 11 + 4 = 15 ⇒ 21 + 15 = 36. q(6): 15 + 4 = 19 ⇒ 36 + 19 = 55. Kontrol: q(6) = 72 − 18 + 1 = 55 ✓. Puanlama: başlangıç tablosu 3, üç değer 6, kontrol 1. {{neden: Önceki değere yeni birinci farkı ekle; sonraki farkı sabit farkla artır ¦ Yeni birinci farkı ekleyip sonraki birinci farkı güncelle ¦ Son birinci farkı önceki polinom değerine ekle ¦ Polinom tanımında doğrudan yerine koyarak sonucu doğrula}}
 > Çarpma kullanmadan polinom tablosu üretmek mekanik makineler için büyük kolaylıktı.
 
 ? klasik
@@ -233,7 +233,7 @@ Bilgisayar tarihinde "donanım gelişmesi" ile "kuramsal gelişme" arasındaki i
 
 ? klasik
 ENIAC (1945–46) yaklaşık 18.000 vakum tüpü içeriyordu ve her tüpün ortalama arızasız çalışma süresi 50.000 saat varsayılsın. Tüplerin bağımsız ve aynı hızda arızalandığını kabul ederek bilgisayarın ortalama kaç saatte bir tüp arızası nedeniyle duracağını tahmin ediniz.
-= Bileşen sayısı N, her birinin arıza oranı λ = 1/50.000 saat⁻¹ ⇒ sistemin arıza oranı Nλ = 18.000/50.000 = 0,36 saat⁻¹ ⇒ ortalama arızasız süre ≈ 1/0,36 ≈ 2,8 saat. Yorum: çok sayıda bileşen içeren sistemlerde bileşen güvenilirliği kritik hâle gelir; transistör ve tümleşik devre bu sorunu büyük ölçüde çözdü. Puanlama: arıza oranı 4, süre 4, yorum 2.
+= Bileşen sayısı N, her birinin arıza oranı λ = 1/50.000 saat⁻¹ ⇒ sistemin arıza oranı Nλ = 18.000/50.000 = 0,36 saat⁻¹ ⇒ ortalama arızasız süre ≈ 1/0,36 ≈ 2,8 saat. Yorum: çok sayıda bileşen içeren sistemlerde bileşen güvenilirliği kritik hâle gelir; transistör ve tümleşik devre bu sorunu büyük ölçüde çözdü. Puanlama: arıza oranı 4, süre 4, yorum 2. {{neden: Tek tüp arıza oranını ortalama arızasız sürenin tersi olarak yaz ¦ Tek tüp arıza oranını bileşen sayısıyla çarp ¦ Sistemin arıza oranının çarpmaya göre tersini al}}
 > Gerçekte tüpler açma-kapama sırasında daha sık bozulduğu için ENIAC sürekli açık tutulurdu.
 
 ## kolay
@@ -252,12 +252,12 @@ Pascal'ın ve Leibniz'in mekanik hesap makinelerini yapabildikleri işlemler aç
 
 ? klasik
 Bir Turing makinesi ikili bir sayının tüm bitlerini tersler (0 → 1, 1 → 0): kafa en soldan başlar, her hücrede biti tersleyip sağa gider, boşluk okuyunca durur. 10110 girişi için adımları ve çıktıyı yazınız; makinenin kaç adımda durduğunu belirtiniz.
-= Adımlar: 1 → 0 (sağa), 0 → 1, 1 → 0, 1 → 0, 0 → 1, boşluk ⇒ dur. Çıktı: 01001. n bitlik giriş için n tersleme + 1 durma okuması ⇒ 5 + 1 = 6 adım. Puanlama: adımlar 5, çıktı 3, adım sayısı 2.
+= Adımlar: 1 → 0 (sağa), 0 → 1, 1 → 0, 1 → 0, 0 → 1, boşluk ⇒ dur. Çıktı: 01001. n bitlik giriş için n tersleme + 1 durma okuması ⇒ 5 + 1 = 6 adım. Puanlama: adımlar 5, çıktı 3, adım sayısı 2. {{neden: Kafa her hücrede biti tersleyip bir adım sağa ilerler ¦ Boşluk okunduğu için makine çalışmayı sonlandırır ¦ Her bit için bir tersleme ve boşluk için bir okuma say ¦ Giriş uzunluğunu formülde yerine koy}}
 > Bu, 1'e tümleyen alma işleminin Turing makinesi gerçeklemesidir (5. hafta).
 
 ## zor
 
 ? klasik
 Bir işlemci 1971'de 740 kHz'de çalışıyordu. Saat frekansının da her iki yılda bir iki katına çıktığını varsayarsak 2005'te kaç GHz olması beklenirdi? Gerçekte 2005 civarında frekans artışı yaklaşık 3–4 GHz'de durmuştur; bunun nedenini açıklayınız.
-= 2005 − 1971 = 34 yıl ⇒ 17 katlanma ⇒ 740 kHz · 2¹⁷ = 740 · 131.072 kHz ≈ 9,7 · 10⁷ kHz ≈ 97 GHz. Gerçekte ~3–4 GHz'de durmasının nedeni güç ve ısı duvarıdır (power wall): dinamik güç ∝ C·V²·f; frekans artışı ısıyı soğutulamayacak düzeye çıkarır. Sektör bunun yerine çok çekirdekli işlemcilere yöneldi. Puanlama: hesap 5, neden 3, çözüm 2.
+= 2005 − 1971 = 34 yıl ⇒ 17 katlanma ⇒ 740 kHz · 2¹⁷ = 740 · 131.072 kHz ≈ 9,7 · 10⁷ kHz ≈ 97 GHz. Gerçekte ~3–4 GHz'de durmasının nedeni güç ve ısı duvarıdır (power wall): dinamik güç ∝ C·V²·f; frekans artışı ısıyı soğutulamayacak düzeye çıkarır. Sektör bunun yerine çok çekirdekli işlemcilere yöneldi. Puanlama: hesap 5, neden 3, çözüm 2. {{neden: İki yıl arasındaki toplam süreyi bul ¦ Geçen süreyi iki yıllık katlanma periyoduna böl ¦ Başlangıç frekansını katlanma sayısı kadar ikiyle çarpıp birimi dönüştür}}
 > Transistör sayısı artmaya devam etti ama frekans artışı durdu.

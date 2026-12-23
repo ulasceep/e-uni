@@ -194,7 +194,7 @@ Bir eklemin uzun süre hareketsiz kalması (örneğin uzun süreli alçı veya y
 
 ? klasik
 20 gramlık taze bir hiyalin kıkırdak örneğinde su oranının %70, kuru ağırlığın ise %40'ının tip II kollajen olduğu kabul edilmektedir. Bu örnekteki su kütlesini, kuru ağırlığı ve tip II kollajen kütlesini adım adım hesaplayınız. Kıkırdaktaki yüksek su içeriğinin mekanik ve metabolik önemini açıklayınız.
-= Hesaplama: 1) Su kütlesi = 20 g × 0,70 = 14 g (2 puan). 2) Kuru ağırlık = 20 g - 14 g = 6 g (2 puan). 3) Tip II kollajen kütlesi = 6 g × 0,40 = 2,4 g (2 puan). Yüksek su içeriğinin önemi: Mekanik olarak agrekanlara bağlı su basınca karşı turgor direnci ve şok emilimi sağlar (2 puan); metabolik olarak damarsız kıkırdakta besin, oksijen ve atık maddelerin difüzyonla taşınmasına ortam oluşturur (2 puan). (Toplam 10 puan.)
+= Hesaplama: 1) Su kütlesi = 20 g × 0,70 = 14 g (2 puan). 2) Kuru ağırlık = 20 g - 14 g = 6 g (2 puan). 3) Tip II kollajen kütlesi = 6 g × 0,40 = 2,4 g (2 puan). Yüksek su içeriğinin önemi: Mekanik olarak agrekanlara bağlı su basınca karşı turgor direnci ve şok emilimi sağlar (2 puan); metabolik olarak damarsız kıkırdakta besin, oksijen ve atık maddelerin difüzyonla taşınmasına ortam oluşturur (2 puan). (Toplam 10 puan.) {{neden: Taze kıkırdak kütlesini su oranıyla çarp ¦ Taze kütleden su kütlesini çıkar ¦ Kuru ağırlığı tip II kollajen oranıyla çarp}}
 > Sayısal işlemlerde önce ıslak ağırlıktan su kütlesi çıkarılarak kuru ağırlık bulunur, ardından tip II kollajen oranı kuru ağırlığa uygulanır.
 
 ? klasik
@@ -310,7 +310,7 @@ Yetişkin bir bireyin omurga uzunluğu 70 cm olup intervertebral diskler toplam 
 
 ? klasik
 Bir kıkırdak tabakasının kalınlığı 1 mm'den 3 mm'ye çıktığında, besin maddelerinin difüzyon süresinin (t ∝ d²) nasıl değişeceğini hesaplayınız. Bu fiziksel ilkeyi kullanarak kıkırdak dokusunun neden ince yapılı olduğunu ve kalsifikasyonun kondrositleri neden öldürdüğünü açıklayınız.
-= Hesaplama: Kalınlık oranı d₂ / d₁ = 3 mm / 1 mm = 3 kat (2 puan). Difüzyon süresi mesafenin karesiyle orantılı olduğundan t₂ / t₁ = 3² = 9 katına çıkar (2 puan). İnce yapılı olma nedeni: Kıkırdak damarsızdır ve tüm besin/oksijen alışverişini difüzyonla yapar; kalınlık birkaç milimetreyi aşarsa difüzyon süresi karesel olarak uzadığı için merkezdeki hücreler yeterli besin alamaz (3 puan). Kalsifikasyonun etkisi: Matrikse kalsiyum fosfat tuzları çöktüğünde su kanalları ve geçirgenlik kapanır, difüzyon tamamen durur ve beslenemeyen kondrositler ölür (3 puan). (Toplam 10 puan.)
+= Hesaplama: Kalınlık oranı d₂ / d₁ = 3 mm / 1 mm = 3 kat (2 puan). Difüzyon süresi mesafenin karesiyle orantılı olduğundan t₂ / t₁ = 3² = 9 katına çıkar (2 puan). İnce yapılı olma nedeni: Kıkırdak damarsızdır ve tüm besin/oksijen alışverişini difüzyonla yapar; kalınlık birkaç milimetreyi aşarsa difüzyon süresi karesel olarak uzadığı için merkezdeki hücreler yeterli besin alamaz (3 puan). Kalsifikasyonun etkisi: Matrikse kalsiyum fosfat tuzları çöktüğünde su kanalları ve geçirgenlik kapanır, difüzyon tamamen durur ve beslenemeyen kondrositler ölür (3 puan). (Toplam 10 puan.) {{neden: -}}
 > Sayısal oranın doğrusal (3 kat) değil karesel (9 kat) olduğu adım adım gösterilmelidir.
 
 ? klasik

@@ -131,7 +131,7 @@ Bir serviste hemşireler, daha önce hiçbir düzenleme bulunmayan gece düşmel
 - 10
 * 8
 - 12
-> Hemşire başına hasta = hasta sayısı ÷ hemşire sayısı. Gece: 32 ÷ 4 = 8. "4" çekici bir yanlıştır; bu, gündüz vardiyasının değeridir (32 ÷ 8 = 4).
+> Hemşire başına hasta = hasta sayısı ÷ hemşire sayısı. Gece: 32 ÷ 4 = 8. "4" çekici bir yanlıştır; bu, gündüz vardiyasının değeridir (32 ÷ 8 = 4). {{neden: Toplam hastayı gece hemşire sayısına böl ¦ }}
 
 ? dy
 Bir ülkede başarılı olan bir sağlık politikası, bağlam analizi yapılmadan başka bir ülkeye aynen aktarıldığında da aynı sonucu verir.
@@ -222,7 +222,7 @@ Hemşirelerin sağlık politikası sürecine katılımını engelleyen etkenleri
 40 yataklı, tamamen dolu bir dahiliye servisinde gündüz 8, akşam 5, gece 4 hemşire çalışmaktadır. (a) Her vardiyada hemşire başına düşen hasta sayısını hesaplayınız. (b) Kurum, her vardiyada hemşire başına en fazla 6 hasta hedefini benimsemişse her vardiyada en az kaç hemşire gerektiğini ve hangi vardiyalarda kaç ek hemşire gerektiğini hesaplayınız.
 = (a) Gündüz: 40 ÷ 8 = 5; akşam: 40 ÷ 5 = 8; gece: 40 ÷ 4 = 10 hasta.
 = (b) Gereken hemşire: 40 ÷ 6 ≈ 6,67, yukarı yuvarlanır, 7 hemşire. Gündüz 8 hemşire var, ek gerekmez. Akşam 7 − 5 = 2 ek hemşire. Gece 7 − 4 = 3 ek hemşire. (Kontrol: 7 hemşireyle 40 ÷ 7 ≈ 5,71 hasta, hedefin altında; 6 hemşireyle 40 ÷ 6 ≈ 6,67, hedefin üstünde.)
-= Puanlama: (a) her vardiya 3 puan (9); (b) yukarı yuvarlama ile 7 bulunması 6 puan, ek hemşire sayılarının doğru bulunması 5 puan. Toplam 20 puan.
+= Puanlama: (a) her vardiya 3 puan (9); (b) yukarı yuvarlama ile 7 bulunması 6 puan, ek hemşire sayılarının doğru bulunması 5 puan. Toplam 20 puan. {{neden: Toplam hastayı gündüz hemşire sayısına böl ¦ Toplam hastayı akşam hemşire sayısına böl ¦ Toplam hastayı gece hemşire sayısına böl ¦ Toplam hastayı hedef sınıra böl, tam sayıya tamamla ¦ Gereken sayıdan akşam çalışan hemşire sayısını çıkar ¦ Gereken sayıdan gece çalışan hemşire sayısını çıkar}}
 > Hemşire sayısı kesirli olamaz; hedef oranı aşmamak için sonuç her zaman yukarı yuvarlanır. Aşağı yuvarlayıp 6 demek hedefin aşılmasına yol açar.
 
 ? klasik

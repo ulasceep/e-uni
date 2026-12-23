@@ -115,7 +115,7 @@ Günlük beslenmesiyle 6 mg hazır niasin ve 480 mg triptofan alan bir yetişkin
 * 14 mg NE
 - 18 mg NE
 - 24 mg NE
-> Vücutta yaklaşık 60 mg triptofan 1 mg niasine dönüşür. Triptofandan gelen katkı: 480 / 60 = 8 mg NE. Hazır niasinle toplandığında 6 + 8 = 14 mg NE bulunur. 18 mg NE şıkkı, triptofanı 60 yerine 40'a bölenlerin (6 + 12) bulduğu çeldiricidir. Yalnızca triptofan katkısını (8 mg) hesaplayıp hazır niasini eklemeyi unutmak da sık yapılan bir hatadır.
+> Vücutta yaklaşık 60 mg triptofan 1 mg niasine dönüşür. Triptofandan gelen katkı: 480 / 60 = 8 mg NE. Hazır niasinle toplandığında 6 + 8 = 14 mg NE bulunur. 18 mg NE şıkkı, triptofanı 60 yerine 40'a bölenlerin (6 + 12) bulduğu çeldiricidir. Yalnızca triptofan katkısını (8 mg) hesaplayıp hazır niasini eklemeyi unutmak da sık yapılan bir hatadır. {{neden: Triptofan miktarını dönüşüm katsayısına bölerek niasin eşdeğerini bul ¦ }}
 
 ? coktan
 Hekim istemiyle günde 2000 IU D vitamini takviyesi başlanan bir yetişkinin aldığı günlük doz kaç mikrogramdır (µg)?
@@ -124,7 +124,7 @@ Hekim istemiyle günde 2000 IU D vitamini takviyesi başlanan bir yetişkinin al
 - 25 µg
 - 40 µg
 * 50 µg
-> D vitamininde 1 µg = 40 IU'dur. Buna göre 2000 IU / 40 = 50 µg elde edilir. 25 µg şıkkı 1000 IU'ya karşılık geldiği için en çekici yanlış şıktır; 10 µg ise yenidoğan profilaksisi olan 400 IU'ya eşittir.
+> D vitamininde 1 µg = 40 IU'dur. Buna göre 2000 IU / 40 = 50 µg elde edilir. 25 µg şıkkı 1000 IU'ya karşılık geldiği için en çekici yanlış şıktır; 10 µg ise yenidoğan profilaksisi olan 400 IU'ya eşittir. {{neden:  ¦ Verilen IU dozunu dönüşüm katsayısına bölerek mikrograma çevir}}
 
 ? coktan
 Kas kütlesini artırmak amacıyla aylardır her gün yüksek miktarda çiğ yumurta akı tüketen bir sporcuda saç dökülmesi, konjonktivit ve yüz çevresinde dermatit gelişmiştir. Bu durumdan sorumlu protein ve eksikliği gelişen vitamin hangisidir?

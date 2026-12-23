@@ -68,7 +68,7 @@ Bir evrensel önermeyi ispatlamak için çok sayıda doğru örnek göstermek ye
 
 ? klasik
 "n tek ise n² tektir" önermesini doğrudan ispatla kanıtlayınız.
-= n tek ⇒ ∃k: n = 2k + 1. n² = (2k + 1)² = 4k² + 4k + 1 = 2(2k² + 2k) + 1. m = 2k² + 2k tam sayı olduğundan n² = 2m + 1 tektir. ∎ Puanlama: tanım 3, hesap 4, sonuç 3.
+= n tek ⇒ ∃k: n = 2k + 1. n² = (2k + 1)² = 4k² + 4k + 1 = 2(2k² + 2k) + 1. m = 2k² + 2k tam sayı olduğundan n² = 2m + 1 tektir. ∎ Puanlama: tanım 3, hesap 4, sonuç 3. {{neden: Doğrudan ispat için hipotezi varsay ¦ Tek sayı tanımını yaz ¦ Kareyi aç ve tek sayı biçiminde grupla ¦ Tam sayıların kapalılığıyla tek sayı tanımına ulaş}}
 > Tanımı yazmak ispatın ilk adımıdır.
 
 ? klasik
@@ -83,12 +83,12 @@ Modus ponens, modus tollens, hipotetik kıyas ve ayrık kıyas kurallarını ön
 
 ? klasik
 "3n + 2 tek ise n tektir" önermesini karşıt tersle ispatlayınız.
-= Karşıt ters: n tek değilse (çiftse) 3n + 2 tek değildir (çifttir). n = 2k ⇒ 3n + 2 = 6k + 2 = 2(3k + 1) çift. ∎ Puanlama: karşıt tersin doğru kurulması 4, hesap 4, sonuç 2.
-> Doğrudan ispatta "3n + 2 = 2k + 1 ⇒ n = (2k − 1)/3" ile ilerlemek zordur.
+= Karşıt ters: n tek değilse (çiftse) 3n + 2 tek değildir (çifttir). n = 2k ⇒ 3n + 2 = 6k + 2 = 2(3k + 1) çift. ∎ Puanlama: karşıt tersin doğru kurulması 4, hesap 4, sonuç 2. {{neden: Karşıt ters hipotezinden çift sayı tanımını yaz ¦ n'yi yerine koyup çift çarpan parantezine al}}
+> Doğrudan ispatta "3n + 2 = 2k + 1 ⇒ n = (2k − 1)/3" ile ilerlemek zordur. {{neden: Tek sayı tanımını doğrudan hipoteze uygula ¦ n'yi yalnız bırakınca kesirli ifade oluşur}}
 
 ? klasik
 "Her n tam sayısı için n² + n çifttir" önermesini durum incelemesiyle ispatlayınız.
-= n çift: n = 2k ⇒ n² + n = 4k² + 2k = 2(2k² + k) çift. n tek: n = 2k + 1 ⇒ n² + n = 4k² + 4k + 1 + 2k + 1 = 4k² + 6k + 2 = 2(2k² + 3k + 1) çift. Her iki durumda çift. ∎ Puanlama: iki durum 4+4, sonuç 2.
+= n çift: n = 2k ⇒ n² + n = 4k² + 2k = 2(2k² + k) çift. n tek: n = 2k + 1 ⇒ n² + n = 4k² + 4k + 1 + 2k + 1 = 4k² + 6k + 2 = 2(2k² + 3k + 1) çift. Her iki durumda çift. ∎ Puanlama: iki durum 4+4, sonuç 2. {{neden: İlk durum için çift sayı tanımını yaz ¦ Yerine koyup ortak çarpan parantezine al; sonra tek durumu yaz ¦ Tek tanımını yerine koy, sadeleştir ve ortak çarpan parantezine al}}
 > Kısa yol: n(n + 1) ardışık iki sayının çarpımıdır, biri mutlaka çifttir.
 
 ? klasik
@@ -150,7 +150,7 @@ Teorem, lemma, sonuç (corollary) ve aksiyom kavramlarını açıklayınız.
 * n = 11
 - n = 5
 - n = 7
-> 2¹¹ − 1 = 2047 = 23 · 89.
+> 2¹¹ − 1 = 2047 = 23 · 89. {{neden: Asal üs için bileşik çıkan karşı örneği çarpanlarına ayır}}
 
 ? dy
 Bir önermeyi çelişki yöntemiyle ispatlarken varılan çelişki, varsayımın (önermenin değilinin) yanlış olduğunu gösterir.
@@ -164,7 +164,7 @@ Karşıt tersle ispat ile olmayana ergi tamamen aynı yöntemdir.
 
 ? klasik
 √2'nin irrasyonel olduğunu olmayana ergi yöntemiyle ispatlayınız.
-= √2 rasyonel olsun: √2 = a/b, a, b tam sayı, b ≠ 0 ve kesir sadeleşmiş (ortak böleni yok). 2 = a²/b² ⇒ a² = 2b² ⇒ a² çift ⇒ a çift: a = 2c. 4c² = 2b² ⇒ b² = 2c² ⇒ b² çift ⇒ b çift. a ve b'nin ikisi de çift ⇒ ortak bölenleri 2'dir; sadeleşmiş olma varsayımıyla çelişki. ∎ Puanlama: varsayım 2, a çift 3, b çift 3, çelişki 2.
+= √2 rasyonel olsun: √2 = a/b, a, b tam sayı, b ≠ 0 ve kesir sadeleşmiş (ortak böleni yok). 2 = a²/b² ⇒ a² = 2b² ⇒ a² çift ⇒ a çift: a = 2c. 4c² = 2b² ⇒ b² = 2c² ⇒ b² çift ⇒ b çift. a ve b'nin ikisi de çift ⇒ ortak bölenleri 2'dir; sadeleşmiş olma varsayımıyla çelişki. ∎ Puanlama: varsayım 2, a çift 3, b çift 3, çelişki 2. {{neden: Eşitliğin iki tarafının karesini al ¦ İki tarafı b'nin karesiyle çarp ¦ Çift sayı tanımından a'nın karesinin çift olduğunu çıkar ¦ Karesi çift olan tam sayı da çifttir; tanımı yaz ¦ a yerine yeni ifadesini önceki denklemde koy ¦ İki tarafı sadeleştir ¦ Çift sayı tanımından b'nin karesinin çift olduğunu çıkar ¦ Karesi çift olduğundan b de çifttir ¦ Ortak bölen bulunması en sade kesir varsayımını çürütür}}
 > "a² çift ⇒ a çift" lemması karşıt tersle ispatlanır.
 
 ? klasik
@@ -174,12 +174,12 @@ Sonsuz sayıda asal sayı olduğunu (Öklid) olmayana ergiyle ispatlayınız.
 
 ? klasik
 "n çifttir ⇔ n² çifttir" önermesini her iki yönü ispatlayarak kanıtlayınız.
-= (→) n = 2k ⇒ n² = 4k² = 2(2k²) çift. (←) Karşıt tersle: n tek ⇒ n = 2k + 1 ⇒ n² = 2(2k² + 2k) + 1 tek ⇒ n² çift değil. İki yön ispatlandı. ∎ Puanlama: → yönü 4, ← yönü 5, sonuç 1.
+= (→) n = 2k ⇒ n² = 4k² = 2(2k²) çift. (←) Karşıt tersle: n tek ⇒ n = 2k + 1 ⇒ n² = 2(2k² + 2k) + 1 tek ⇒ n² çift değil. İki yön ispatlandı. ∎ Puanlama: → yönü 4, ← yönü 5, sonuç 1. {{neden: Gidiş yönü için çift sayı tanımını yaz ¦ Kareyi alıp çift çarpan parantezine al ¦ Dönüş yönünde karşıt ters hipotezini varsay ¦ Tek sayı tanımını yaz ¦ Kareyi açıp tek sayı biçimine getir ¦ Tek olan tam sayı çift olamaz}}
 > "Ancak ve ancak" ispatında yönleri açıkça belirtmek gerekir.
 
 ? klasik
 Her tam sayının karesinin 4'e bölümünden kalanın 0 veya 1 olduğunu durum incelemesiyle ispatlayınız. Buradan 4k + 3 biçimindeki hiçbir sayının tam kare olmadığını çıkarınız.
-= n = 2k: n² = 4k² ⇒ kalan 0. n = 2k + 1: n² = 4k² + 4k + 1 = 4(k² + k) + 1 ⇒ kalan 1. Sonuç: 4k + 3'ün 4'e bölümünden kalan 3'tür; karelerin kalanı yalnızca 0 veya 1 olabileceğinden tam kare olamaz (ör. 3, 7, 11, 15, 19). Puanlama: iki durum 3+3, sonuç 4.
+= n = 2k: n² = 4k² ⇒ kalan 0. n = 2k + 1: n² = 4k² + 4k + 1 = 4(k² + k) + 1 ⇒ kalan 1. Sonuç: 4k + 3'ün 4'e bölümünden kalan 3'tür; karelerin kalanı yalnızca 0 veya 1 olabileceğinden tam kare olamaz (ör. 3, 7, 11, 15, 19). Puanlama: iki durum 3+3, sonuç 4. {{neden: Çift sayı durumunda karesini al ¦ Tam bölündüğünden kalan sıfır; tek durumda kareyi açıp grupla}}
 > Modüler aritmetikte durum incelemesi çok güçlü bir araçtır.
 
 ? klasik
@@ -223,7 +223,7 @@ Aşağıdaki "ispat"taki hata nedir? "a = b olsun. a² = ab ⇒ a² − b² = ab
 - n² tek ise n tektir
 - Her sayı asallara ayrılır
 - n² ≥ 0
-> a² = 3b² ⇒ 3 | a² ⇒ 3 | a.
+> a² = 3b² ⇒ 3 | a² ⇒ 3 | a. {{neden: Rasyonel varsayımın karesini alıp paydadan kurtul ¦ Bölünebilme tanımından a'nın karesinin bölündüğünü yaz ¦ Gerekli lemmayı uygulayarak a'nın bölündüğünü çıkar}}
 
 ? coktan
 "Hiçbir tam sayı hem çift hem tek değildir" önermesini ispatlamak için hangi yöntem doğaldır?
@@ -250,17 +250,17 @@ Döngüsel akıl yürütme (ispat edilecek önermeyi ispatın içinde varsaymak)
 
 ? klasik
 "a · b çift ise a veya b çifttir" önermesini karşıt tersle ispatlayınız.
-= Karşıt ters: a ve b'nin ikisi de tek ise a · b tektir. a = 2k + 1, b = 2m + 1 ⇒ ab = 4km + 2k + 2m + 1 = 2(2km + k + m) + 1 tek. ∎ Puanlama: karşıt tersin De Morgan ile kurulması 4, hesap 4, sonuç 2.
+= Karşıt ters: a ve b'nin ikisi de tek ise a · b tektir. a = 2k + 1, b = 2m + 1 ⇒ ab = 4km + 2k + 2m + 1 = 2(2km + k + m) + 1 tek. ∎ Puanlama: karşıt tersin De Morgan ile kurulması 4, hesap 4, sonuç 2. {{neden: İki tek sayı için tek sayı tanımlarını yaz ¦ Çarpımı aç ve tek sayı biçiminde grupla}}
 > ¬(a çift ∨ b çift) ≡ (a tek ∧ b tek).
 
 ? klasik
 √3'ün irrasyonel olduğunu ispatlayınız; gerekli lemmayı (3 | n² ⇒ 3 | n) durum incelemesiyle kanıtlayınız.
-= Lemma (karşıt ters): 3 ∤ n ⇒ n = 3k + 1 veya 3k + 2. (3k + 1)² = 3(3k² + 2k) + 1; (3k + 2)² = 3(3k² + 4k + 1) + 1 ⇒ 3 ∤ n². Teorem: √3 = a/b sadeleşmiş ⇒ a² = 3b² ⇒ 3 | a² ⇒ 3 | a, a = 3c ⇒ 9c² = 3b² ⇒ b² = 3c² ⇒ 3 | b. a ve b'nin ortak böleni 3 ⇒ çelişki. ∎ Puanlama: lemma 4, teorem 6.
-> Aynı yöntem 4 için çalışmaz (√4 = 2); çünkü 4 | n² ⇒ 4 | n doğru değildir (n = 2).
+= Lemma (karşıt ters): 3 ∤ n ⇒ n = 3k + 1 veya 3k + 2. (3k + 1)² = 3(3k² + 2k) + 1; (3k + 2)² = 3(3k² + 4k + 1) + 1 ⇒ 3 ∤ n². Teorem: √3 = a/b sadeleşmiş ⇒ a² = 3b² ⇒ 3 | a² ⇒ 3 | a, a = 3c ⇒ 9c² = 3b² ⇒ b² = 3c² ⇒ 3 | b. a ve b'nin ortak böleni 3 ⇒ çelişki. ∎ Puanlama: lemma 4, teorem 6. {{neden: Lemmayı karşıt tersle ispatlamak için bölünmeme hipotezini varsay ¦ Bölme algoritmasına göre olası kalan durumlarını yaz ¦ İlk durumun karesini açıp kalanını belirle ¦ İkinci durumun karesini açıp kalanını belirle ¦ Her iki durumda kalan sıfırdan farklı olduğundan bölünmez ¦ Olmayana ergi için sadeleşmiş rasyonel varsayımı yap ¦ İki tarafın karesini alıp paydadan kurtul ¦ Bölünebilme tanımını uygula ¦ Kanıtlanan lemmayı uygula ve kat tanımını yaz ¦ a'nın yeni ifadesini önceki denklemde yerine koy ¦ İki tarafı sadeleştir ¦ Aynı lemmadan b'nin de bölündüğünü çıkar ¦ Ortak bölen bulunması sadeleşmiş kesir varsayımını çürütür}}
+> Aynı yöntem 4 için çalışmaz (√4 = 2); çünkü 4 | n² ⇒ 4 | n doğru değildir (n = 2). {{neden:  ¦ Karşı örnek bu çıkarımın her zaman geçerli olmadığını gösterir}}
 
 ? klasik
 "1 = 2" sonucuna varan aşağıdaki hatalı ispattaki hatayı bulunuz ve açıklayınız: a = b ⇒ a² = ab ⇒ a² − b² = ab − b² ⇒ (a + b)(a − b) = b(a − b) ⇒ a + b = b ⇒ 2b = b ⇒ 2 = 1.
-= a = b olduğundan a − b = 0'dır. "(a + b)(a − b) = b(a − b) ⇒ a + b = b" adımında her iki taraf (a − b)'ye, yani 0'a bölünmüştür; bu geçersizdir. 0 · x = 0 · y'den x = y çıkmaz. Puanlama: hatalı adım 5, açıklama 5.
+= a = b olduğundan a − b = 0'dır. "(a + b)(a − b) = b(a − b) ⇒ a + b = b" adımında her iki taraf (a − b)'ye, yani 0'a bölünmüştür; bu geçersizdir. 0 · x = 0 · y'den x = y çıkmaz. Puanlama: hatalı adım 5, açıklama 5. {{neden: Sıfırla sadeleştirme yapılamayacağını genel biçimde belirt}}
 > Bölme yapmadan önce bölenin sıfırdan farklı olduğu gösterilmelidir.
 
 ? klasik
@@ -270,7 +270,7 @@ Döngüsel akıl yürütme (ispat edilecek önermeyi ispatın içinde varsaymak)
 
 ? klasik
 "x ve y gerçek sayılar ve x + y ≥ 2 ise x ≥ 1 veya y ≥ 1" önermesini karşıt tersle ispatlayınız.
-= Karşıt ters: ¬(x ≥ 1 ∨ y ≥ 1) ≡ x < 1 ∧ y < 1 ⇒ x + y < 2 (yani ¬(x + y ≥ 2)). x < 1 ve y < 1'i toplarsak x + y < 2. ∎ Puanlama: karşıt tersin kurulması (De Morgan) 5, ispat 4, sonuç 1.
+= Karşıt ters: ¬(x ≥ 1 ∨ y ≥ 1) ≡ x < 1 ∧ y < 1 ⇒ x + y < 2 (yani ¬(x + y ≥ 2)). x < 1 ve y < 1'i toplarsak x + y < 2. ∎ Puanlama: karşıt tersin kurulması (De Morgan) 5, ispat 4, sonuç 1. {{neden: Sonucun değilini De Morgan kuralıyla aç ¦ Hipotezin değilini yazarak karşıt ters hedefini belirle ¦ Aynı yönlü eşitsizlikleri taraf tarafa topla}}
 > "veya" içeren sonuçlarda karşıt ters çoğu zaman en kolay yoldur.
 
 ? klasik
@@ -282,19 +282,19 @@ Bir algoritmanın her zaman durduğunu (sonlu adımda bittiğini) ispatlamak iç
 
 ? klasik
 "İki çift sayının çarpımı 4'e bölünür" önermesini doğrudan ispatla kanıtlayınız.
-= a = 2k, b = 2m ⇒ a · b = 4km. km tam sayı olduğundan a · b, 4'ün katıdır. ∎ Puanlama: tanımlar 4, hesap 4, sonuç 2.
+= a = 2k, b = 2m ⇒ a · b = 4km. km tam sayı olduğundan a · b, 4'ün katıdır. ∎ Puanlama: tanımlar 4, hesap 4, sonuç 2. {{neden: İki çift sayı için çift sayı tanımını yaz ¦ İki ifadeyi çarpıp tam sayıların kapalılığını kullan}}
 > Farklı sayılar için farklı değişkenler (k, m) kullanılmalıdır.
 
 ## orta
 
 ? klasik
 "Her asal sayı p > 3 için p² − 1, 3'e bölünür" önermesini durum incelemesiyle ispatlayınız.
-= p > 3 asal olduğundan 3'e bölünmez: p = 3k + 1 veya p = 3k + 2. p = 3k + 1 ⇒ p² − 1 = 9k² + 6k = 3(3k² + 2k). p = 3k + 2 ⇒ p² − 1 = 9k² + 12k + 3 = 3(3k² + 4k + 1). Her iki durumda 3 | p² − 1. ∎ Puanlama: durumların belirlenmesi 3, iki durum 3+3, sonuç 1.
-> Örnek: p = 5 ⇒ 24, p = 7 ⇒ 48.
+= p > 3 asal olduğundan 3'e bölünmez: p = 3k + 1 veya p = 3k + 2. p = 3k + 1 ⇒ p² − 1 = 9k² + 6k = 3(3k² + 2k). p = 3k + 2 ⇒ p² − 1 = 9k² + 12k + 3 = 3(3k² + 4k + 1). Her iki durumda 3 | p² − 1. ∎ Puanlama: durumların belirlenmesi 3, iki durum 3+3, sonuç 1. {{neden: Bölme algoritmasıyla olası kalan durumlarını yaz ¦ İlk kalan durumunu seç ¦ Yerine koy, aç ve ortak çarpan parantezine al ¦ İkinci kalan durumunu seç ¦ Yerine koy, aç ve ortak çarpan parantezine al}}
+> Örnek: p = 5 ⇒ 24, p = 7 ⇒ 48. {{neden: İlk örnek asal sayıyı seç ¦ İfadeyi değerlendir; sonraki asal örneğe geç ¦ Yeni asal için ifadeyi değerlendir}}
 
 ## zor
 
 ? klasik
 "n bir tam sayı ve n² + 5 tek ise n çifttir" önermesini hem karşıt tersle hem olmayana ergiyle ispatlayınız; iki yöntemin farkını belirtiniz.
-= Karşıt ters: n tek ⇒ n = 2k + 1 ⇒ n² + 5 = 4k² + 4k + 6 = 2(2k² + 2k + 3) çift, yani n² + 5 tek değil. ∎ Olmayana ergi: n² + 5 tek ve n tek olsun. Aynı hesapla n² + 5 çift çıkar; "n² + 5 tek" ile çelişki. ∎ Fark: karşıt terste ¬q'dan doğrudan ¬p hedeflenir; olmayana ergide p ∧ ¬q birlikte varsayılıp herhangi bir çelişki aranır. Puanlama: karşıt ters 4, olmayana ergi 4, fark 2.
+= Karşıt ters: n tek ⇒ n = 2k + 1 ⇒ n² + 5 = 4k² + 4k + 6 = 2(2k² + 2k + 3) çift, yani n² + 5 tek değil. ∎ Olmayana ergi: n² + 5 tek ve n tek olsun. Aynı hesapla n² + 5 çift çıkar; "n² + 5 tek" ile çelişki. ∎ Fark: karşıt terste ¬q'dan doğrudan ¬p hedeflenir; olmayana ergide p ∧ ¬q birlikte varsayılıp herhangi bir çelişki aranır. Puanlama: karşıt ters 4, olmayana ergi 4, fark 2. {{neden: Karşıt ters hipotezini varsay ¦ Tek sayı tanımını yaz}}
 > Bu tür önermelerde iki ispat neredeyse aynı hesabı kullanır.

@@ -345,7 +345,7 @@ print()
 print("Son", end="\n\n")
 print("!")
 ```
-= 7 34 / 100\2 = 50 / abc. (alt satıra geçmeden) — ardından boş print satırı sonlandırır / Son / (boş satır) / !. Yani çıktı: "7 34", "100\2 = 50", "abc.", "Son", "", "!". Puanlama: her satır yaklaşık 1,5, boş satırlar 1.
+= 7 34 / 100\2 = 50 / abc. (alt satıra geçmeden) — ardından boş print satırı sonlandırır / Son / (boş satır) / !. Yani çıktı: "7 34", "100\2 = 50", "abc.", "Son", "", "!". Puanlama: her satır yaklaşık 1,5, boş satırlar 1. {{neden: Toplama, string birleştirme, kaçış karakteri, sep ve end parametrelerini uygula}}
 > end="\n\n" bir boş satır daha ekler.
 
 ? klasik

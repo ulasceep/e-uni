@@ -96,7 +96,7 @@ Cam lif (E = 69 GPa) ve polyester (E = 3,4 GPa) kompozitinde V_f = 0,4 ise boyun
 * 29,6 GPa
 - 36,2 GPa
 - 72,4 GPa
-> E_cl = 3,4·0,6 + 69·0,4 ≈ 29,6 GPa.
+> E_cl = 3,4·0,6 + 69·0,4 ≈ 29,6 GPa. {{neden: Boyuna elastisite modülü için karışım kuralını uygula}}
 
 ? coktan
 Aynı cam/polyester kompozitte (V_f = 0,4) enine elastisite modülü yaklaşık kaçtır?
@@ -105,7 +105,7 @@ Aynı cam/polyester kompozitte (V_f = 0,4) enine elastisite modülü yaklaşık 
 - 13,5 GPa
 - 29,6 GPa
 - 69 GPa
-> E_ct = E_mE_f/(V_mE_f + V_fE_m) = 234,6/42,76 ≈ 5,5 GPa.
+> E_ct = E_mE_f/(V_mE_f + V_fE_m) = 234,6/42,76 ≈ 5,5 GPa. {{neden: Enine elastisite modülü için ters karışım kuralını uygula}}
 
 ? coktan
 Standart Cu–Zn hücresinin potansiyeli kaçtır? (E°_Cu = +0,340 V, E°_Zn = −0,763 V)
@@ -114,7 +114,7 @@ Standart Cu–Zn hücresinin potansiyeli kaçtır? (E°_Cu = +0,340 V, E°_Zn = 
 - 0,340 V
 - −1,103 V
 - 0,763 V
-> 0,340 − (−0,763) = 1,103 V.
+> 0,340 − (−0,763) = 1,103 V. {{neden: Katot standart potansiyelinden anot standart potansiyelini çıkar}}
 
 ? coktan
 Paslanmaz çeliklerde kaynak sonrası tane sınırlarında Cr karbür çökelmesiyle oluşan korozyon türü hangisidir?
@@ -132,7 +132,7 @@ Kritik lif boyu l_c = σ*_f·d/(2τ_c) ile verilir. σ*_f = 2500 MPa, d = 10 µm
 * 1 mm
 - 10 mm
 - 100 mm
-> 2500·0,010 mm/(2·12,5) = 1 mm.
+> 2500·0,010 mm/(2·12,5) = 1 mm. {{neden: Lif çapını milimetreye çevirip kritik lif boyu bağıntısına koy}}
 
 ? dy
 Kompozitin boyuna yüklenmesinde lif ve matrisin gerinimleri eşit, enine yüklenmesinde gerilmeleri eşit kabul edilir.
@@ -146,17 +146,17 @@ Pirinçte çinkonun seçici olarak çözünmesi galvanik korozyonun bir türüd�
 
 ? klasik
 Cam lif (E_f = 69 GPa) / polyester (E_m = 3,4 GPa) kompozitte V_f = 0,4'tür. Boyuna ve enine elastisite modüllerini bulunuz; boyuna yüklemede yükün ne kadarının lifler tarafından taşındığını hesaplayınız.
-= Boyuna: E_cl = E_mV_m + E_fV_f = 3,4·0,6 + 69·0,4 = 2,04 + 27,6 = **29,6 GPa**. Enine: E_ct = E_mE_f/(V_mE_f + V_fE_m) = 3,4·69/(0,6·69 + 0,4·3,4) = 234,6/42,76 ≈ **5,5 GPa**. F_f/F_m = E_fV_f/(E_mV_m) = 27,6/2,04 ≈ **13,5** ⇒ lifler yükün 13,5/14,5 ≈ **%93**'ünü taşır. Puanlama: E_cl 2, E_ct 2, yük oranı 2, yüzde 1.
+= Boyuna: E_cl = E_mV_m + E_fV_f = 3,4·0,6 + 69·0,4 = 2,04 + 27,6 = **29,6 GPa**. Enine: E_ct = E_mE_f/(V_mE_f + V_fE_m) = 3,4·69/(0,6·69 + 0,4·3,4) = 234,6/42,76 ≈ **5,5 GPa**. F_f/F_m = E_fV_f/(E_mV_m) = 27,6/2,04 ≈ **13,5** ⇒ lifler yükün 13,5/14,5 ≈ **%93**'ünü taşır. Puanlama: E_cl 2, E_ct 2, yük oranı 2, yüzde 1. {{neden: Boyuna modül için üst sınır karışım kuralını uygula ¦ Enine modül için alt sınır karışım kuralını uygula ¦ İzogerinim koşulundan lif ve matris yük oranını yaz ¦ Lif yük oranından toplam yükteki lif payını elde et}}
 > Bu yüzden lif dayanımı kompozit dayanımını belirler.
 
 ? klasik
 Karbon lif (E_f = 230 GPa) / epoksi (E_m = 2,4 GPa) kompozitinde V_f = 0,6'dır. Boyuna ve enine modülleri bulunuz. Lif dayanımı 3500 MPa ve lif kırılırken matristeki gerilme 50 MPa ise boyuna çekme dayanımını hesaplayınız.
-= E_cl = 2,4·0,4 + 230·0,6 = 0,96 + 138 = **139 GPa**. E_ct = 2,4·230/(0,4·230 + 0,6·2,4) = 552/93,44 ≈ **5,9 GPa**. σ*_cl = σ′_m(1 − V_f) + σ*_fV_f = 50·0,4 + 3500·0,6 = 20 + 2100 = **2120 MPa**. Enine modülün çok düşük olması, gerçek parçalarda **çapraz katlı** dizilim gerektirir. Puanlama: E_cl 2, E_ct 2, dayanım 2, yorum 1.
+= E_cl = 2,4·0,4 + 230·0,6 = 0,96 + 138 = **139 GPa**. E_ct = 2,4·230/(0,4·230 + 0,6·2,4) = 552/93,44 ≈ **5,9 GPa**. σ*_cl = σ′_m(1 − V_f) + σ*_fV_f = 50·0,4 + 3500·0,6 = 20 + 2100 = **2120 MPa**. Enine modülün çok düşük olması, gerçek parçalarda **çapraz katlı** dizilim gerektirir. Puanlama: E_cl 2, E_ct 2, dayanım 2, yorum 1. {{neden: Boyuna modül için karışım kuralını uygula ¦ Enine modül için ters karışım kuralını uygula ¦ Boyuna çekme dayanımı için karışım kuralını uygula}}
 > Karbon/epoksi, çeliğe yakın modülü dörtte bir yoğunlukla sağlar.
 
 ? klasik
 WC–Co sermetinde E_Co = 200 GPa, E_WC = 700 GPa ve hacimce %90 WC vardır. Elastisite modülü için üst ve alt sınırları bulunuz. Bu malzeme neden kesici takımlarda kullanılır?
-= Üst sınır: E_u = E_mV_m + E_pV_p = 200·0,1 + 700·0,9 = **650 GPa**. Alt sınır: E_l = E_mE_p/(V_mE_p + V_pE_m) = 200·700/(0,1·700 + 0,9·200) = 140 000/250 = **560 GPa**. Gerçek değer bu aralıktadır. Kullanım: çok sert WC parçacıkları **kesme yüzeyini ve aşınma direncini** sağlar; sünek Co matris parçacıkları bağlar, çatlak ilerlemesini durdurur ve **tokluk** kazandırır; saf WC tek başına çok gevrektir. Puanlama: iki sınır 2×2, kullanım gerekçesi 3.
+= Üst sınır: E_u = E_mV_m + E_pV_p = 200·0,1 + 700·0,9 = **650 GPa**. Alt sınır: E_l = E_mE_p/(V_mE_p + V_pE_m) = 200·700/(0,1·700 + 0,9·200) = 140 000/250 = **560 GPa**. Gerçek değer bu aralıktadır. Kullanım: çok sert WC parçacıkları **kesme yüzeyini ve aşınma direncini** sağlar; sünek Co matris parçacıkları bağlar, çatlak ilerlemesini durdurur ve **tokluk** kazandırır; saf WC tek başına çok gevrektir. Puanlama: iki sınır 2×2, kullanım gerekçesi 3. {{neden: Üst sınır için doğrudan karışım kuralını uygula ¦ Alt sınır için ters karışım kuralını uygula}}
 > Karbür takım uçları bu malzemeden yapılır.
 
 ? klasik
@@ -166,12 +166,12 @@ Kritik lif boyu nedir, neden önemlidir? σ*_f = 2500 MPa, d = 10 µm ve τ_c = 
 
 ? klasik
 645 cm² yüzeyli bir çelik levha (ρ = 7,9 g/cm³) 4 yılda 485 g kütle kaybetmiştir. Korozyon penetrasyon hızını mm/yıl olarak bulunuz. Kabul edilebilir sınır 0,5 mm/yıl ise yorumlayınız.
-= CPR = 87,6·W/(ρAt); W = 485 000 mg, t = 4·8760 = 35 040 h. CPR = 87,6·485 000/(7,9·645·35 040) = 4,249×10⁷/1,786×10⁸ ≈ **0,24 mm/yıl**. 0,5 mm/yıl sınırının altında olduğu için **kabul edilebilir**; 10 yılda yaklaşık 2,4 mm incelme beklenir, tasarımda **korozyon payı** olarak eklenmelidir. Puanlama: birimler 2, hesap 3, yorum 2.
+= CPR = 87,6·W/(ρAt); W = 485 000 mg, t = 4·8760 = 35 040 h. CPR = 87,6·485 000/(7,9·645·35 040) = 4,249×10⁷/1,786×10⁸ ≈ **0,24 mm/yıl**. 0,5 mm/yıl sınırının altında olduğu için **kabul edilebilir**; 10 yılda yaklaşık 2,4 mm incelme beklenir, tasarımda **korozyon payı** olarak eklenmelidir. Puanlama: birimler 2, hesap 3, yorum 2. {{neden: Metrik birimler için korozyon penetrasyon hızı bağıntısını yaz ¦ Kütleyi miligrama, süreyi saate çevirip CPR bağıntısına yerleştir}}
 > CPR, kütle kaybını kalınlık kaybına çevirir.
 
 ? klasik
 Bir yeraltı çelik boru hattında dış akımla katodik koruma uygulanıyor, sürekli 1 A akım geçmektedir. Koruma olmasaydı bu akımın bir yılda çözeceği demir kütlesini Faraday yasasıyla bulunuz (M_Fe = 55,85 g/mol, n = 2, F = 96 485 C/mol).
-= w = ItM/(nF); t = 365·24·3600 = 3,154×10⁷ s. w = 1·3,154×10⁷·55,85/(2·96 485) = 1,761×10⁹/192 970 ≈ **9130 g ≈ 9,1 kg/yıl**. Yani 1 A'lik korozyon akımı her yıl yaklaşık 9 kg demirin çözünmesi demektir; katodik koruma bu akımı tersine çevirerek kaybı önler. Puanlama: formül 2, t 1, hesap 3, yorum 1.
+= w = ItM/(nF); t = 365·24·3600 = 3,154×10⁷ s. w = 1·3,154×10⁷·55,85/(2·96 485) = 1,761×10⁹/192 970 ≈ **9130 g ≈ 9,1 kg/yıl**. Yani 1 A'lik korozyon akımı her yıl yaklaşık 9 kg demirin çözünmesi demektir; katodik koruma bu akımı tersine çevirerek kaybı önler. Puanlama: formül 2, t 1, hesap 3, yorum 1. {{neden: Bir yılı saniyeye çevirip Faraday yasasında yerine koy}}
 > Aynı akımda Zn kurban anot yılda yaklaşık 10,7 kg tükenir.
 
 ? klasik
@@ -188,7 +188,7 @@ Karbon/epoksi (E_f = 230, E_m = 2,4 GPa, V_f = 0,6) için enine modül yaklaşı
 - 92 GPa
 - 139 GPa
 - 230 GPa
-> E_ct = 552/(0,4·230 + 0,6·2,4) ≈ 5,9 GPa.
+> E_ct = 552/(0,4·230 + 0,6·2,4) ≈ 5,9 GPa. {{neden: Enine modül için ters karışım kuralını uygula}}
 
 ? coktan
 1 A'lik sürekli korozyon akımı bir yılda yaklaşık ne kadar demir çözer?
@@ -220,7 +220,7 @@ Aralık korozyonu ve oyuklanma korozyonunun neden "oto-katalitik" (kendini hızl
 
 ? klasik
 Ni ve Fe elektrotlarının bulunduğu bir hücrede [Ni²⁺] = 10⁻³ M ve [Fe²⁺] = 10⁻² M'dir (E°_Ni = −0,250 V, E°_Fe = −0,440 V). Hücre potansiyelini Nernst denklemiyle bulunuz ve hangi metalin korozyona uğradığını belirtiniz.
-= Standart potansiyelde Fe daha negatif ⇒ **Fe anot** (yükseltgenir), Ni²⁺ indirgenir. Tepkime: Fe + Ni²⁺ → Fe²⁺ + Ni, n = 2. ΔV = (E°_Ni − E°_Fe) − (0,0592/2)·log([Fe²⁺]/[Ni²⁺]) = (−0,250 + 0,440) − 0,0296·log(10⁻²/10⁻³) = 0,190 − 0,0296·1 = **0,160 V**. ΔV > 0 ⇒ tepkime kendiliğinden yürür; **Fe korozyona uğrar**. Puanlama: anot belirleme 2, Nernst 3, sonuç ve yorum 2.
+= Standart potansiyelde Fe daha negatif ⇒ **Fe anot** (yükseltgenir), Ni²⁺ indirgenir. Tepkime: Fe + Ni²⁺ → Fe²⁺ + Ni, n = 2. ΔV = (E°_Ni − E°_Fe) − (0,0592/2)·log([Fe²⁺]/[Ni²⁺]) = (−0,250 + 0,440) − 0,0296·log(10⁻²/10⁻³) = 0,190 − 0,0296·1 = **0,160 V**. ΔV > 0 ⇒ tepkime kendiliğinden yürür; **Fe korozyona uğrar**. Puanlama: anot belirleme 2, Nernst 3, sonuç ve yorum 2. {{neden: İki elektrodun standart indirgenme potansiyellerini karşılaştır ¦  ¦ Yükseltgenme ve indirgenme yarı tepkimelerini birleştir ¦ Oda sıcaklığı Nernst denklemine standart potansiyel ve derişimleri koy ¦ Hücre potansiyelinin işaretini kontrol et ¦ }}
 > Ürün iyon derişimi arttıkça hücre potansiyeli azalır.
 
 ? klasik
@@ -235,7 +235,7 @@ Bir bisiklet kadrosu için alüminyum alaşımı ile karbon/epoksi kompozit aras
 
 ? klasik
 Bir deniz platformunun çelik bacakları Zn kurban anotlarla korunacaktır. Gerekli koruma akımı ortalama 5 A ve tasarım ömrü 10 yıldır. Gerekli en az çinko kütlesini bulunuz (M_Zn = 65,38 g/mol, n = 2). Gerçekte neden daha fazla anot kullanılır?
-= w = ItM/(nF) = 5·(10·3,154×10⁷)·65,38/(2·96 485) = 5·3,154×10⁸·65,38/192 970 ≈ 1,031×10¹¹/192 970 ≈ **5,34×10⁵ g ≈ 534 kg**. Gerçekte daha fazla anot kullanılır çünkü: anotun bir kısmı kendi kendine korozyona uğrar (verim < %100), anot tamamen tükenmeden etkinliğini yitirir (**kullanım faktörü** ~%80–90), akım ihtiyacı kaplama bozuldukça zamanla artar ve anotlar yapı boyunca dağıtılmalıdır. Puanlama: hesap 4, gerçekçi düzeltmeler 3.
+= w = ItM/(nF) = 5·(10·3,154×10⁷)·65,38/(2·96 485) = 5·3,154×10⁸·65,38/192 970 ≈ 1,031×10¹¹/192 970 ≈ **5,34×10⁵ g ≈ 534 kg**. Gerçekte daha fazla anot kullanılır çünkü: anotun bir kısmı kendi kendine korozyona uğrar (verim < %100), anot tamamen tükenmeden etkinliğini yitirir (**kullanım faktörü** ~%80–90), akım ihtiyacı kaplama bozuldukça zamanla artar ve anotlar yapı boyunca dağıtılmalıdır. Puanlama: hesap 4, gerçekçi düzeltmeler 3. {{neden: Tasarım ömrünü saniyeye çevirip Faraday yasasına yerleştir}}
 > Tasarımda güvenlik payı ve periyodik ölçüm gerekir.
 
 ? klasik
@@ -245,7 +245,7 @@ Seramik matrisli kompozitlerin (CMC) monolitik seramiklere göre tokluk avantaj�
 
 ? klasik
 Bir kompozit tasarımında V_f = 0,5 olan cam lif (E_f = 72 GPa, σ*_f = 3450 MPa) / polyester (E_m = 3 GPa) kompozitin boyuna modülünü bulunuz. Bu kompozit boyuna yönde 100 MPa ile yüklenirse lif ve matrisin taşıdığı gerilmeleri hesaplayınız.
-= E_cl = 3·0,5 + 72·0,5 = **37,5 GPa**. İzogerinim: ε = σ_c/E_cl = 100/37 500 = 2,67×10⁻³. Lif gerilmesi σ_f = E_fε = 72 000·2,67×10⁻³ ≈ **192 MPa**; matris gerilmesi σ_m = E_mε = 3000·2,67×10⁻³ = **8 MPa**. Kontrol: σ_c = σ_fV_f + σ_mV_m = 96 + 4 = 100 MPa ✓. Lif gerilmesi, lif dayanımının (3450 MPa) çok altındadır. Puanlama: E_cl 2, ε 1, iki gerilme 2×1,5, kontrol 1.
+= E_cl = 3·0,5 + 72·0,5 = **37,5 GPa**. İzogerinim: ε = σ_c/E_cl = 100/37 500 = 2,67×10⁻³. Lif gerilmesi σ_f = E_fε = 72 000·2,67×10⁻³ ≈ **192 MPa**; matris gerilmesi σ_m = E_mε = 3000·2,67×10⁻³ = **8 MPa**. Kontrol: σ_c = σ_fV_f + σ_mV_m = 96 + 4 = 100 MPa ✓. Lif gerilmesi, lif dayanımının (3450 MPa) çok altındadır. Puanlama: E_cl 2, ε 1, iki gerilme 2×1,5, kontrol 1. {{neden: Boyuna modül için karışım kuralını uygula ¦ Hooke yasasıyla kompozitin birim şekil değiştirmesini bul ¦ Ortak birim şekil değiştirmeyi lif modülüyle çarp ¦ Ortak birim şekil değiştirmeyi matris modülüyle çarp ¦ Gerilme karışım kuralıyla toplam gerilmeyi doğrula}}
 > Lif, matrise göre E_f/E_m = 24 kat fazla gerilme taşır.
 
 ? klasik

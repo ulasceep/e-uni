@@ -96,7 +96,7 @@ Martenzitin oluşumunu, kristal yapısını ve özelliklerini açıklayınız.
 * 0,49
 - 0,51
 - 0,94
-> W_α' = (0,76 − 0,40)/(0,76 − 0,022) ≈ 0,49.
+> W_α' = (0,76 − 0,40)/(0,76 − 0,022) ≈ 0,49. {{neden: α–γ bağ çizgisinde proötektoid ferrit için kaldıraç kuralını uygula}}
 
 ? coktan
 %1,2 C'lu çelikte proötektoid sementit oranı yaklaşık kaçtır?
@@ -105,7 +105,7 @@ Martenzitin oluşumunu, kristal yapısını ve özelliklerini açıklayınız.
 - 0,18
 - 0,44
 - 0,93
-> W_Fe₃C' = (1,2 − 0,76)/(6,70 − 0,76) ≈ 0,074.
+> W_Fe₃C' = (1,2 − 0,76)/(6,70 − 0,76) ≈ 0,074. {{neden: Ötektoid üstü γ–Fe₃C bağ çizgisinde kaldıraç kuralını uygula}}
 
 ? coktan
 TTT diyagramında perlit oluşum sıcaklığı düştükçe perlit nasıl değişir?
@@ -146,22 +146,22 @@ Sürekli soğuma (CCT) diyagramında eğriler, TTT diyagramına göre daha kısa
 
 ? klasik
 %0,40 C'lu sade karbonlu çeliğin ötektoid sıcaklığın hemen altındaki yapısında proötektoid ferrit ve perlit oranlarını, ayrıca toplam ferrit ve sementit oranlarını bulunuz.
-= Proötektoid (727 °C hemen üstü, α–γ bağ çizgisi): W_α' = (0,76 − 0,40)/(0,76 − 0,022) = 0,36/0,738 = **0,49**; W_perlit = W_γ = **0,51**. Toplam (hemen altı, α–Fe₃C): W_α = (6,70 − 0,40)/(6,70 − 0,022) = 6,30/6,678 = **0,94**; W_Fe₃C = **0,06**. Puanlama: doğru bağ çizgileri 2, dört oran 4×1,25.
+= Proötektoid (727 °C hemen üstü, α–γ bağ çizgisi): W_α' = (0,76 − 0,40)/(0,76 − 0,022) = 0,36/0,738 = **0,49**; W_perlit = W_γ = **0,51**. Toplam (hemen altı, α–Fe₃C): W_α = (6,70 − 0,40)/(6,70 − 0,022) = 6,30/6,678 = **0,94**; W_Fe₃C = **0,06**. Puanlama: doğru bağ çizgileri 2, dört oran 4×1,25. {{neden: α–γ bağ çizgisinde proötektoid ferrit için kaldıraç kuralını uygula ¦ Kalan östenit perlite dönüşeceğinden birden proötektoid ferrit oranını çıkar ¦ α–Fe₃C bağ çizgisinde toplam ferrit için kaldıraç kuralını uygula ¦ Birden toplam ferrit oranını çıkararak sementit oranını bul}}
 > Toplam ferritin bir kısmı perlit içindedir: 0,94 − 0,49 = 0,45.
 
 ? klasik
 %1,2 C'lu çeliğin 727 °C'nin hemen altındaki yapısında proötektoid sementit ve perlit oranlarını, ayrıca toplam sementit oranını bulunuz.
-= Proötektoid (γ–Fe₃C bağ çizgisi, 727 °C hemen üstü): W_Fe₃C' = (1,2 − 0,76)/(6,70 − 0,76) = 0,44/5,94 = **0,074**; W_perlit = **0,926**. Toplam sementit (α–Fe₃C, hemen altı): (1,2 − 0,022)/(6,70 − 0,022) = 1,178/6,678 = **0,18**. Puanlama: bağ çizgileri 2, oranlar 3×1,5, yorum 0,5.
+= Proötektoid (γ–Fe₃C bağ çizgisi, 727 °C hemen üstü): W_Fe₃C' = (1,2 − 0,76)/(6,70 − 0,76) = 0,44/5,94 = **0,074**; W_perlit = **0,926**. Toplam sementit (α–Fe₃C, hemen altı): (1,2 − 0,022)/(6,70 − 0,022) = 1,178/6,678 = **0,18**. Puanlama: bağ çizgileri 2, oranlar 3×1,5, yorum 0,5. {{neden: γ–Fe₃C bağ çizgisinde proötektoid sementit için kaldıraç kuralını uygula ¦ Kalan östenit perlite dönüşeceğinden birden proötektoid oranı çıkar ¦ α–Fe₃C bağ çizgisinde toplam sementit için kaldıraç kuralını uygula}}
 > Proötektoid sementit tane sınırlarında ağ oluşturur ve çeliği gevrekleştirir.
 
 ? klasik
 Perlitteki ferrit ve sementit oranlarını hesaplayınız. Lamel kalınlıklarının yaklaşık oranını bulunuz (yoğunlukları yakın kabul ediniz).
-= Perlit %0,76 C'dir; α (%0,022) ile Fe₃C (%6,70) arasında kaldıraç: W_α = (6,70 − 0,76)/(6,70 − 0,022) = 5,94/6,678 = **0,89**; W_Fe₃C = **0,11**. Yoğunluklar yakın olduğundan hacim oranı da yakın olur; lamel kalınlık oranı ferrit/sementit ≈ 0,89/0,11 ≈ **8:1**. Puanlama: kaldıraç 2, iki oran 2×1,5, kalınlık oranı 2.
+= Perlit %0,76 C'dir; α (%0,022) ile Fe₃C (%6,70) arasında kaldıraç: W_α = (6,70 − 0,76)/(6,70 − 0,022) = 5,94/6,678 = **0,89**; W_Fe₃C = **0,11**. Yoğunluklar yakın olduğundan hacim oranı da yakın olur; lamel kalınlık oranı ferrit/sementit ≈ 0,89/0,11 ≈ **8:1**. Puanlama: kaldıraç 2, iki oran 2×1,5, kalınlık oranı 2. {{neden:  ¦ Birden W_α'yı çıkararak sementit oranını bul}}
 > İnce perlitte bu oran korunur, yalnız lamel aralığı küçülür.
 
 ? klasik
 Ötektoid altı bir çelikte 727 °C'nin hemen altında proötektoid ferrit oranı 0,25'tir. Çeliğin karbon oranını bulunuz.
-= W_α' = (0,76 − C₀)/(0,76 − 0,022) = 0,25 ⇒ 0,76 − C₀ = 0,25·0,738 = 0,1845 ⇒ **C₀ ≈ %0,58 C**. Puanlama: doğru denklem 3, çözüm 3, birim 1.
+= W_α' = (0,76 − C₀)/(0,76 − 0,022) = 0,25 ⇒ 0,76 − C₀ = 0,25·0,738 = 0,1845 ⇒ **C₀ ≈ %0,58 C**. Puanlama: doğru denklem 3, çözüm 3, birim 1. {{neden: Proötektoid ferrit için α–γ bağ çizgisinde kaldıraç denklemini kur ¦ Paydayı karşı tarafa çarpım olarak geçir ¦ Denklemden karbon oranı C₀'ı çek}}
 > Ters kaldıraç problemi; mikroskopta ölçülen ferrit oranından karbon tahmini yapılır.
 
 ? klasik
@@ -171,7 +171,7 @@ TTT diyagramında burun neden oluşur? İtici güç ve difüzyon kavramlarıyla 
 
 ? klasik
 Bir dönüşümde n = 2,5 ve dönüşümün yarısı 100 s'de tamamlanıyor. Avrami denklemindeki k'yı ve %90 dönüşüm süresini bulunuz.
-= 0,5 = 1 − exp(−k·100^2,5) ⇒ k = ln2/100^2,5 = 0,693/10⁵ = **6,93×10⁻⁶ s⁻²·⁵**. %90 için: 0,9 = 1 − exp(−kt^2,5) ⇒ t^2,5 = ln10/k = 2,303/6,93×10⁻⁶ = 3,32×10⁵ ⇒ t = (3,32×10⁵)^0,4 ≈ **162 s**. Puanlama: k 3, %90 denklemi 2, sonuç 2.
+= 0,5 = 1 − exp(−k·100^2,5) ⇒ k = ln2/100^2,5 = 0,693/10⁵ = **6,93×10⁻⁶ s⁻²·⁵**. %90 için: 0,9 = 1 − exp(−kt^2,5) ⇒ t^2,5 = ln10/k = 2,303/6,93×10⁻⁶ = 3,32×10⁵ ⇒ t = (3,32×10⁵)^0,4 ≈ **162 s**. Puanlama: k 3, %90 denklemi 2, sonuç 2. {{neden: Yarı dönüşüm verilerini Avrami denklemine yerleştir ¦ Doğal logaritma alıp k'yı çek, sonra yeni oran için denklemi yaz ¦ Üstel ifadeyi yalnız bırakıp doğal logaritma al ¦ İki tarafın uygun kuvvetini alarak süre t'yi çek}}
 > Dönüşüm hızı r = 1/t₀,₅ = 0,01 s⁻¹.
 
 ? klasik
@@ -188,7 +188,7 @@ Bir dönüşümde n = 2,5 ve dönüşümün yarısı 100 s'de tamamlanıyor. Avr
 - 0,11
 - 0,22
 - 0,60
-> (0,60 − 0,022)/(6,70 − 0,022) ≈ 0,087.
+> (0,60 − 0,022)/(6,70 − 0,022) ≈ 0,087. {{neden: Ötektoid altı α–Fe₃C bağ çizgisinde kaldıraç kuralını uygula}}
 
 ? coktan
 n = 2,5 ve t₀,₅ = 100 s olan bir dönüşümde %90 dönüşüm yaklaşık ne kadar sürer?
@@ -197,7 +197,7 @@ n = 2,5 ve t₀,₅ = 100 s olan bir dönüşümde %90 dönüşüm yaklaşık ne
 - 213 s
 - 300 s
 - 900 s
-> t = (ln10/k)^(1/n), k = ln2/100^2,5.
+> t = (ln10/k)^(1/n), k = ln2/100^2,5. {{neden: Avrami denkleminden önce k'yı, sonra istenen oran için t'yi çek}}
 
 ? coktan
 Sade karbonlu ötektoid çelikte sürekli soğumada hangi yapı genellikle oluşmaz?
@@ -210,7 +210,7 @@ Sade karbonlu ötektoid çelikte sürekli soğumada hangi yapı genellikle oluş
 
 ? klasik
 Bir çelikte 727 °C'nin hemen altında toplam ferrit oranı 0,90'dır. Çeliğin karbon oranını bulunuz; ötektoid altı mı, üstü mü olduğunu belirleyip proötektoid faz oranını hesaplayınız.
-= W_α = (6,70 − C₀)/(6,70 − 0,022) = 0,90 ⇒ 6,70 − C₀ = 6,010 ⇒ **C₀ ≈ %0,69 C** ⇒ %0,76'dan küçük, **ötektoid altı**. Proötektoid ferrit: (0,76 − 0,69)/(0,76 − 0,022) = 0,07/0,738 ≈ **0,095**; perlit ≈ 0,905. Puanlama: C₀ 3, sınıflandırma 1, proötektoid oran 3.
+= W_α = (6,70 − C₀)/(6,70 − 0,022) = 0,90 ⇒ 6,70 − C₀ = 6,010 ⇒ **C₀ ≈ %0,69 C** ⇒ %0,76'dan küçük, **ötektoid altı**. Proötektoid ferrit: (0,76 − 0,69)/(0,76 − 0,022) = 0,07/0,738 ≈ **0,095**; perlit ≈ 0,905. Puanlama: C₀ 3, sınıflandırma 1, proötektoid oran 3. {{neden: Toplam ferrit için α–Fe₃C bağ çizgisinde kaldıraç denklemini kur ¦ Paydayı karşı tarafa çarpım olarak geçir ¦ Denklemden karbon oranı C₀'ı çek ¦ Bulunan karbon oranını ötektoid bileşimle karşılaştır ¦ α–γ bağ çizgisinde kaldıraçla proötektoid ferriti ve kalan perliti bul}}
 > Toplam ferrit büyük ama çoğu perlit içindedir.
 
 ? klasik

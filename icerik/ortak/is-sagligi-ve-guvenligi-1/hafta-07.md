@@ -97,7 +97,7 @@ Kaza sıklık oranı ve kaza ağırlık oranının formüllerini yazınız ve ne
 * 15
 - 30
 - 150
-> 12 × 1.000.000 / 800.000 = 15.
+> 12 × 1.000.000 / 800.000 = 15. {{neden: Kaza sayısını standart katsayıyla çarpıp toplam çalışma saatine böl}}
 
 ? coktan
 Toplam 240.000 saat çalışılan bir yılda kazalar nedeniyle 90 iş günü kaybedilmiştir. Kaza ağırlık oranı nedir?
@@ -106,7 +106,7 @@ Toplam 240.000 saat çalışılan bir yılda kazalar nedeniyle 90 iş günü kay
 - 3,75
 - 37,5
 - 375
-> 90 × 1000 / 240.000 = 0,375.
+> 90 × 1000 / 240.000 = 0,375. {{neden: Kayıp iş gününü standart katsayıyla çarpıp toplam çalışma saatine böl}}
 
 ? coktan
 Bir iş kazası cuma günü meydana gelmiştir. Arada resmî tatil yoksa ve cumartesi-pazar iş günü sayılmıyorsa, SGK'ya bildirim için son gün hangisidir?
@@ -152,7 +152,7 @@ Kaza piramitlerindeki oranlar tüm sektörlerde aynı olan evrensel sabitlerdir.
 
 ? klasik
 250 çalışanın yılda 230 gün, günde 8 saat çalıştığı bir işyerinde bir yılda 6 iş kazası olmuş ve 145 iş günü kaybedilmiştir. Kaza sıklık ve ağırlık oranlarını hesaplayınız.
-= Toplam saat = 250 × 230 × 8 = 460.000. KSO = 6 × 1.000.000 / 460.000 ≈ **13,04**. KAO = 145 × 1000 / 460.000 ≈ **0,315**. Puanlama: toplam saat 2, KSO 2, KAO 2.
+= Toplam saat = 250 × 230 × 8 = 460.000. KSO = 6 × 1.000.000 / 460.000 ≈ **13,04**. KAO = 145 × 1000 / 460.000 ≈ **0,315**. Puanlama: toplam saat 2, KSO 2, KAO 2. {{neden: Çalışan sayısı, yıllık gün ve günlük çalışma saatini çarp ¦ Kaza sayısını standart katsayıyla çarpıp toplam çalışma saatine böl ¦ Kayıp iş gününü standart katsayıyla çarpıp toplam çalışma saatine böl}}
 > Oranlar dönemler ve işyerleri arasında karşılaştırma sağlar.
 
 ? klasik
@@ -221,7 +221,7 @@ Toplam 152.000 saat çalışılan bir yılda 3 kaza olmuş ve 42 iş günü kayb
 - 197,4 ve 2,76
 - 19,74 ve 2,76
 - 3,00 ve 0,042
-> KSO = 3 × 10⁶ / 152.000 ≈ 19,74; KAO = 42 × 1000 / 152.000 ≈ 0,276.
+> KSO = 3 × 10⁶ / 152.000 ≈ 19,74; KAO = 42 × 1000 / 152.000 ≈ 0,276. {{neden: Kaza sayısını standart katsayıyla çarpıp toplam çalışma saatine böl ¦ Kayıp iş gününü standart katsayıyla çarpıp toplam çalışma saatine böl}}
 
 ? coktan
 Kurşunla çalışan bir işyerinde ortam havasındaki kurşun ölçümleri sınır değerin altında çıkmış, ancak bazı çalışanların kan kurşun düzeyleri yüksek bulunmuştur. En olası açıklama hangisidir?
@@ -259,7 +259,7 @@ Bir inşaat şirketinin servis aracı, çalışanları şantiyeye götürürken 
 
 ? klasik
 Kaza ağırlık oranının, kaza sıklık oranının tek başına gösteremediği hangi bilgiyi sağladığını iki işyeri örneği kurgulayarak sayısal olarak gösteriniz.
-= Örnek: her iki işyerinde 500.000 çalışma saati ve 10 kaza olsun; KSO her ikisinde 10 × 10⁶ / 500.000 = 20. A'da toplam 50 iş günü kaybı: KAO = 50 × 1000 / 500.000 = 0,1. B'de toplam 400 iş günü kaybı: KAO = 400 × 1000 / 500.000 = 0,8. Sıklık aynı olduğu hâlde B'deki kazalar çok daha ağırdır; önceliklendirmede B'nin ağır kaza mekanizmaları (yüksekten düşme, ezilme gibi) öne çıkarılmalıdır. Ölümlü kazalarda kayıp gün için kullanılan standart değerlere dikkat edilmelidir. Puanlama: kurgu ve hesaplar 4, yorum 2.
+= Örnek: her iki işyerinde 500.000 çalışma saati ve 10 kaza olsun; KSO her ikisinde 10 × 10⁶ / 500.000 = 20. A'da toplam 50 iş günü kaybı: KAO = 50 × 1000 / 500.000 = 0,1. B'de toplam 400 iş günü kaybı: KAO = 400 × 1000 / 500.000 = 0,8. Sıklık aynı olduğu hâlde B'deki kazalar çok daha ağırdır; önceliklendirmede B'nin ağır kaza mekanizmaları (yüksekten düşme, ezilme gibi) öne çıkarılmalıdır. Ölümlü kazalarda kayıp gün için kullanılan standart değerlere dikkat edilmelidir. Puanlama: kurgu ve hesaplar 4, yorum 2. {{neden: A işyerinde kayıp günü standart katsayıyla çarpıp toplam çalışma saatine böl ¦ B işyerinde kayıp günü standart katsayıyla çarpıp toplam çalışma saatine böl}}
 > İki oran birlikte yorumlanmalıdır.
 
 ? klasik

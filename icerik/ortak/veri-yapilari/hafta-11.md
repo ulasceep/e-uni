@@ -164,7 +164,7 @@ Heap'te en büyük elemanı (min-heap'te) bulmak için yalnızca yapraklara bakm
 
 ? klasik
 [9, 5, 2, 7, 1, 8] dizisinden build-heap yöntemiyle min-heap oluşturunuz; her aşağı taşıma adımını gösteriniz.
-= n = 6, son iç düğüm indis 2. i = 2 (2): çocuğu 8 (indis 5) ⇒ değişmez. i = 1 (5): çocukları 7, 1 ⇒ 1 ile yer değiştir: [9, 1, 2, 7, 5, 8]. i = 0 (9): çocukları 1, 2 ⇒ 1 ile yer değiştir: [1, 9, 2, 7, 5, 8]; 9'un çocukları 7, 5 ⇒ 5 ile yer değiştir: [1, 5, 2, 7, 9, 8]. Puanlama: başlangıç indisi 2, üç adım 6, sonuç 2.
+= n = 6, son iç düğüm indis 2. i = 2 (2): çocuğu 8 (indis 5) ⇒ değişmez. i = 1 (5): çocukları 7, 1 ⇒ 1 ile yer değiştir: [9, 1, 2, 7, 5, 8]. i = 0 (9): çocukları 1, 2 ⇒ 1 ile yer değiştir: [1, 9, 2, 7, 5, 8]; 9'un çocukları 7, 5 ⇒ 5 ile yer değiştir: [1, 5, 2, 7, 9, 8]. Puanlama: başlangıç indisi 2, üç adım 6, sonuç 2. {{neden: Aşağı taşımaya başlamak için son iç düğüm indisini bul ¦ Bu düğümü çocuğuyla karşılaştır ¦ Ebeveyn çocuktan küçük olduğundan yer değiştirme yapma ¦ Bu düğümü iki çocuğuyla karşılaştır ¦ Daha küçük olan çocukla yer değiştir ¦ Kök düğümü iki çocuğuyla karşılaştır ¦ En küçük çocukla yer değiştirip yeni konumda çocukları kontrol et ¦ Daha küçük çocukla yer değiştirerek aşağı taşımayı bitir}}
 > Aşağı taşıma, alt ağaçlar zaten heap olduğunda doğru çalışır; bu yüzden aşağıdan yukarı gidilir.
 
 ? klasik
@@ -201,7 +201,7 @@ n = 10 elemanlı bir heap'in yüksekliği kaçtır?
 * 3
 - 10
 - 5
-> ⌊log₂10⌋ = 3.
+> ⌊log₂10⌋ = 3. {{neden: Tam ikili ağaç yükseklik formülünde n değerini yerine koy}}
 
 ? coktan
 Min-heap'te herhangi bir anahtarın değeri azaltıldığında (decrease-key) hangi işlem uygulanır?
@@ -237,7 +237,7 @@ Heap'te belirli bir değeri aramanın (indisi bilinmiyorsa) karmaşıklığı ne
 - Heap değildir
 - Sıralı olduğu için heap'tir
 - İkili arama ağacıdır
-> Her ebeveyn çocuklarından küçüktür: 2 ≤ 4, 3; 4 ≤ 8, 5; 3 ≤ 7.
+> Her ebeveyn çocuklarından küçüktür: 2 ≤ 4, 3; 4 ≤ 8, 5; 3 ≤ 7. {{neden: Kök düğümün her iki çocuğundan küçük olduğunu kontrol et ¦ İkinci düğümün çocuklarından küçük olduğunu kontrol et ¦ Üçüncü düğümün çocuğundan küçük olduğunu kontrol et}}
 
 ? coktan
 Bir veri akışının ortancasını (medyan) her yeni elemanda O(log n)'de güncellemek için hangi yapı kullanılır?
@@ -275,7 +275,7 @@ Bir hastanenin acil servisinde hastalar (ad, aciliyet 1–5) geliyor; en yüksek
 
 ? klasik
 Huffman kodlamasında min-heap'in nasıl kullanıldığını açıklayınız. Frekansları a:5, b:9, c:12, d:13 olan karakterler için ağacın oluşum adımlarını gösteriniz.
-= Her karakter frekansıyla bir düğüm olarak min-heap'e eklenir. Heap'te tek düğüm kalana kadar: en küçük iki düğüm çıkarılır, frekansları toplamı olan yeni bir düğümün çocukları yapılır ve heap'e eklenir. Adımlar: {5, 9, 12, 13} → 5 + 9 = 14 → {12, 13, 14} → 12 + 13 = 25 → {14, 25} → 14 + 25 = 39 (kök). Sık geçen karakterler köke yakın olur, daha kısa kod alır. Puanlama: yöntem 4, adımlar 5, yorum 1.
+= Her karakter frekansıyla bir düğüm olarak min-heap'e eklenir. Heap'te tek düğüm kalana kadar: en küçük iki düğüm çıkarılır, frekansları toplamı olan yeni bir düğümün çocukları yapılır ve heap'e eklenir. Adımlar: {5, 9, 12, 13} → 5 + 9 = 14 → {12, 13, 14} → 12 + 13 = 25 → {14, 25} → 14 + 25 = 39 (kök). Sık geçen karakterler köke yakın olur, daha kısa kod alır. Puanlama: yöntem 4, adımlar 5, yorum 1. {{neden: Her adımda en küçük iki frekansı birleştirip heap'e geri ekle}}
 > n karakter için O(n log n).
 
 ## kolay

@@ -18,7 +18,7 @@ Python'da fonksiyon tanımlamak için kullanılan anahtar kelime hangisidir?
 - 14
 - 12
 * 25
-> 9 + 16 = 25.
+> 9 + 16 = 25. {{neden: Fonksiyonu iki değer için ayrı çağırıp dönen kareleri topla}}
 
 ? coktan
 return deyimi olmayan bir fonksiyon ne döndürür?
@@ -155,7 +155,7 @@ print(l)
 - 14
 * 15
 - 9
-> h(3) = 7, h(7) = 15.
+> h(3) = 7, h(7) = 15. {{neden: Önce içteki çağrıyı değerlendir, dönen sonucu dış çağrıya ver}}
 
 ? coktan
 `def topla(*sayilar): return sum(sayilar)` için `topla(1, 2, 3)` ve `topla()` nedir?
@@ -357,7 +357,7 @@ def f(n):
         a, b = b, a + b
     return a
 ```
-= n'inci Fibonacci sayısını döndürür (F0 = 0, F1 = 1). (a, b): (0,1) → (1,1) → (1,2) → (2,3) → (3,5) → (5,8) ⇒ f(5) = 5; f(10) = 55. Puanlama: amaç 3, izleme 4, değerler 3.
+= n'inci Fibonacci sayısını döndürür (F0 = 0, F1 = 1). (a, b): (0,1) → (1,1) → (1,2) → (2,3) → (3,5) → (5,8) ⇒ f(5) = 5; f(10) = 55. Puanlama: amaç 3, izleme 4, değerler 3. {{neden:  ¦ Her adımda a ve b değerlerini eşzamanlı güncelle ¦ Beş yineleme sonunda oluşan a değerini döndür ¦ Aynı güncellemeyi on yineleme boyunca sürdür}}
 > Çoklu atama Fibonacci'yi geçici değişkensiz yazmayı sağlar.
 
 ? klasik

@@ -110,7 +110,7 @@ Toplu beslenme hizmetinde çalışan personelin uyması gereken kişisel hijyen 
 * 3696
 - 4032
 - 1680
-> Adım 1: BMH = 70 × 1 × 24 = 1680 kkal. Adım 2: 1680 × 2,2 = 3696 kkal. En çekici yanlış 1680'dir; bu yalnızca BMH'dir, FAD ile çarpılmamıştır. 3024 ise FAD 1,8 alınarak bulunur.
+> Adım 1: BMH = 70 × 1 × 24 = 1680 kkal. Adım 2: 1680 × 2,2 = 3696 kkal. En çekici yanlış 1680'dir; bu yalnızca BMH'dir, FAD ile çarpılmamıştır. 3024 ise FAD 1,8 alınarak bulunur. {{neden: Ağırlığı pratik erkek katsayısı ve gün saatleriyle çarp ¦ BMH değerini fiziksel aktivite düzeyiyle çarp}}
 
 ? coktan
 Vardiya öncesi 80 kg olan bir dökümhane işçisi vardiya sonunda 78,4 kg gelmektedir. Vücut ağırlığına göre sıvı kaybı yüzde kaçtır?
@@ -119,7 +119,7 @@ Vardiya öncesi 80 kg olan bir dökümhane işçisi vardiya sonunda 78,4 kg gelm
 - %2,5
 * %2
 - %3,2
-> Kayıp = 80 − 78,4 = 1,6 kg. Yüzde = 1,6 ÷ 80 × 100 = %2. Bu, performans düşüşünün belirginleştiği düzeydir. En çekici yanlış %1,6'dır; bu, kaybın kilogram değerini yüzde sanmaktan kaynaklanır.
+> Kayıp = 80 − 78,4 = 1,6 kg. Yüzde = 1,6 ÷ 80 × 100 = %2. Bu, performans düşüşünün belirginleştiği düzeydir. En çekici yanlış %1,6'dır; bu, kaybın kilogram değerini yüzde sanmaktan kaynaklanır. {{neden: Vardiya başı ağırlıktan vardiya sonu ağırlığı çıkar ¦ Kaybı başlangıç ağırlığına bölüp yüzdeye çevir}}
 
 ? coktan
 Gece 24.00-08.00 vardiyasında çalışan bir işçi için en uygun öğün düzeni hangisidir?
@@ -165,7 +165,7 @@ Günde yaklaşık 3600 kkal enerji alan ağır iş işçisinin tiamin (B1 vitami
 * 1,8
 - 3,6
 - 2,4
-> Hesap: 3600 ÷ 1000 = 3,6; 3,6 × 0,5 = 1,8 mg. Tiamin karbonhidratların enerjiye dönüşümünde görev aldığı için gereksinimi enerjiyle birlikte artar. En çekici yanlış 3,6'dır; bu, 1000 kkal başına 1 mg alınmış gibi hesaplanır.
+> Hesap: 3600 ÷ 1000 = 3,6; 3,6 × 0,5 = 1,8 mg. Tiamin karbonhidratların enerjiye dönüşümünde görev aldığı için gereksinimi enerjiyle birlikte artar. En çekici yanlış 3,6'dır; bu, 1000 kkal başına 1 mg alınmış gibi hesaplanır. {{neden: Günlük enerjiyi bin kilokalorilik birimlere böl ¦ Birim sayısını tiamin gereksinim katsayısıyla çarp}}
 
 ? coktan
 Gece 24.00-08.00 vardiyasında çalışan ve sabah 09.00'da uyuyacak bir işçiye kafeinli içeceklerle ilgili en doğru öneri hangisidir?
@@ -178,12 +178,12 @@ Gece 24.00-08.00 vardiyasında çalışan ve sabah 09.00'da uyuyacak bir işçiy
 
 ? klasik
 45 yaşında, 85 kg, 180 cm boyunda bir erkek büro işinden (FAD 1,5) depoda yük taşıma işine (FAD 2,2) geçmiştir. Mifflin-St Jeor denklemiyle BMH'sini ve iki işteki günlük enerji gereksinimini hesaplayınız; farkı bulunuz.
-= BMH = (10 × 85) + (6,25 × 180) − (5 × 45) + 5 = 850 + 1125 − 225 + 5 = 1755 kkal (3 puan). Büro işi: 1755 × 1,5 = 2632,5 ≈ 2633 kkal (2 puan). Depo işi: 1755 × 2,2 = 3861 kkal (2 puan). Fark: 3861 − 2632,5 = 1228,5 ≈ 1229 kkal (2 puan). Artan enerjinin büyük kısmının karbonhidrattan karşılanması gerektiği belirtilirse (1 puan).
+= BMH = (10 × 85) + (6,25 × 180) − (5 × 45) + 5 = 850 + 1125 − 225 + 5 = 1755 kkal (3 puan). Büro işi: 1755 × 1,5 = 2632,5 ≈ 2633 kkal (2 puan). Depo işi: 1755 × 2,2 = 3861 kkal (2 puan). Fark: 3861 − 2632,5 = 1228,5 ≈ 1229 kkal (2 puan). Artan enerjinin büyük kısmının karbonhidrattan karşılanması gerektiği belirtilirse (1 puan). {{neden: Erkek Mifflin-St Jeor denkleminde verileri yerine koy ¦ BMH değerini büro işi FAD katsayısıyla çarp ¦ BMH değerini depo işi FAD katsayısıyla çarp ¦ Depo işi enerjisinden büro işi enerjisini çıkar}}
 > Önce BMH bulunur, sonra FAD ile çarpılır. Boy santimetre olarak kullanılmalı, erkekte +5 eklenmelidir.
 
 ? klasik
 30 yaşında, 65 kg, 160 cm boyunda, serviste çalışan bir kadın hemşirenin (FAD 1,8) günlük enerji gereksinimini Mifflin-St Jeor denklemiyle hesaplayınız. Enerjinin %55'i karbonhidrattan gelecekse günlük karbonhidrat miktarını bulunuz.
-= BMH = (10 × 65) + (6,25 × 160) − (5 × 30) − 161 = 650 + 1000 − 150 − 161 = 1339 kkal (4 puan). Enerji = 1339 × 1,8 = 2410,2 ≈ 2410 kkal (3 puan). Karbonhidrat enerjisi = 2410,2 × 0,55 = 1325,6 kkal; 1325,6 ÷ 4 ≈ 331 g (3 puan).
+= BMH = (10 × 65) + (6,25 × 160) − (5 × 30) − 161 = 650 + 1000 − 150 − 161 = 1339 kkal (4 puan). Enerji = 1339 × 1,8 = 2410,2 ≈ 2410 kkal (3 puan). Karbonhidrat enerjisi = 2410,2 × 0,55 = 1325,6 kkal; 1325,6 ÷ 4 ≈ 331 g (3 puan). {{neden: Kadın Mifflin-St Jeor denkleminde verileri yerine koy ¦ BMH değerini fiziksel aktivite düzeyiyle çarp ¦ Toplam enerjiyi karbonhidrat yüzdesiyle çarp ¦ Karbonhidrat enerjisini enerji katsayısına böl}}
 > Kadında −161 kullanılır. Karbonhidratın grama çevrilmesinde 4 kkal/g faktörü kullanılmalıdır.
 
 ? klasik
@@ -220,7 +220,7 @@ Vardiya öncesi 72 kg olan bir cam fabrikası işçisi vardiya sonunda 70,2 kg g
 * %2,5 kayıp; 2,7 L
 - %1,8 kayıp; 2,7 L
 - %3 kayıp; 3,6 L
-> Adım 1: Kayıp = 72 − 70,2 = 1,8 kg ≈ 1,8 L. Adım 2: Yüzde = 1,8 ÷ 72 × 100 = %2,5. Adım 3: Yerine koyma = 1,8 × 1,5 = 2,7 L. En çekici yanlış "%2,5; 1,8 L" seçeneğidir; kayıp kadar sıvı içmek yetmez, çünkü idrarla kayıp sürer, bu yüzden kaybın 1,25-1,5 katı içilir.
+> Adım 1: Kayıp = 72 − 70,2 = 1,8 kg ≈ 1,8 L. Adım 2: Yüzde = 1,8 ÷ 72 × 100 = %2,5. Adım 3: Yerine koyma = 1,8 × 1,5 = 2,7 L. En çekici yanlış "%2,5; 1,8 L" seçeneğidir; kayıp kadar sıvı içmek yetmez, çünkü idrarla kayıp sürer, bu yüzden kaybın 1,25-1,5 katı içilir. {{neden: Ağırlık farkını bulup başlangıç ağırlığına oranlayarak yüzdeye çevir}}
 
 ? coktan
 90 kg ağırlığındaki bir erkek, FAD'ı 1,4 olan bir güvenlik görevlisi işinden FAD'ı 2,0 olan orman işçiliğine geçmiştir. Pratik yönteme göre günlük enerji gereksinimi yaklaşık ne kadar artar?
@@ -229,7 +229,7 @@ Vardiya öncesi 72 kg olan bir cam fabrikası işçisi vardiya sonunda 70,2 kg g
 - 864 kkal
 - 3024 kkal
 - 4320 kkal
-> Adım 1: BMH = 90 × 1 × 24 = 2160 kkal. Adım 2: Eski gereksinim = 2160 × 1,4 = 3024; yeni = 2160 × 2,0 = 4320 kkal. Adım 3: Fark = 4320 − 3024 = 1296 kkal (ya da 2160 × 0,6). En çekici yanlış 2160'tır; bu BMH'nin kendisidir, FAD farkıyla çarpılmamıştır. 3024 ve 4320 ise artış değil, eski ve yeni toplam gereksinimdir.
+> Adım 1: BMH = 90 × 1 × 24 = 2160 kkal. Adım 2: Eski gereksinim = 2160 × 1,4 = 3024; yeni = 2160 × 2,0 = 4320 kkal. Adım 3: Fark = 4320 − 3024 = 1296 kkal (ya da 2160 × 0,6). En çekici yanlış 2160'tır; bu BMH'nin kendisidir, FAD farkıyla çarpılmamıştır. 3024 ve 4320 ise artış değil, eski ve yeni toplam gereksinimdir. {{neden: Ağırlığı pratik erkek katsayısı ve gün saatleriyle çarp ¦ BMH değerini eski işin FAD katsayısıyla çarp ¦ BMH değerini yeni işin FAD katsayısıyla çarp ¦ Yeni enerji gereksiniminden eski gereksinimi çıkar}}
 
 ? coktan
 Bir yol yapım işçisi sıcak bir günde 8 saat boyunca yoğun terlemiş, öğle yemeği yememiş ve "susuz kalmayayım" diye çok miktarda yalnızca düz su içmiştir. Akşama doğru baş ağrısı, bulantı ve bilinç bulanıklığı gelişmiştir; vardiya sonu ağırlığı vardiya başından biraz fazladır. En olası durum hangisidir?
@@ -284,11 +284,11 @@ Uyku yoksunluğu ghrelini artırıp leptini azaltarak vardiyalı çalışanlarda
 - 3310
 - 3192
 - 1655
-> Adım 1: BMH = (10 × 70) + (6,25 × 172) − (5 × 25) + 5 = 700 + 1075 − 125 + 5 = 1655 kkal. Adım 2: 1655 × 1,9 = 3144,5 ≈ 3145 kkal. En çekici yanlış 3310'dur; bu FAD 2,0 alınarak bulunur. 1655 ise yalnızca BMH'dir.
+> Adım 1: BMH = (10 × 70) + (6,25 × 172) − (5 × 25) + 5 = 700 + 1075 − 125 + 5 = 1655 kkal. Adım 2: 1655 × 1,9 = 3144,5 ≈ 3145 kkal. En çekici yanlış 3310'dur; bu FAD 2,0 alınarak bulunur. 1655 ise yalnızca BMH'dir. {{neden: Erkek Mifflin-St Jeor denkleminde verileri yerine koy ¦ BMH değerini fiziksel aktivite düzeyiyle çarp}}
 
 ? klasik
 40 yaşında bir dökümhane işçisi temmuz ayında baş dönmesi, bulantı, bacak krampları, bol terleme ve hızlı nabızla revire gelmiştir; bilinci açıktır. Kahvaltı yapmadığını, öğlen yemek yemeyip yalnızca su içtiğini söylemektedir. Vardiya başında 75 kg, şimdi 73,5 kg'dır. Ağırlık kaybı yüzdesini hesaplayınız, durumu değerlendiriniz, iki hemşirelik tanısı yazınız ve girişimleri gerekçeleriyle açıklayınız.
-= Hesap: 75 − 73,5 = 1,5 kg; 1,5 ÷ 75 × 100 = %2 (2 puan). Değerlendirme: Bilinç açık, sıcaklık belirgin yüksek değil; ısı bitkinliği ve ısı krampı; ısı çarpması bilinç ve sıcaklık izlenerek dışlanır (2 puan). Tanılar: Sıvı volüm eksikliği (ya da riski); Yaralanma riski (açlık, sıvı kaybı ve dikkat azalmasına bağlı) (2 puan). Girişimler: serin yere alma, yatırma, giysileri gevşetme; bilinci açık olduğundan elektrolitli sıvıyı yudum yudum verme (kaybın yaklaşık 1,5 katı ≈ 2,25 L, saatlere yayarak); bilinç ve sıcaklık izlemi, kötüleşirse 112 ve soğutma; kahvaltı ve öğle yemeğinin atlanmaması, susamadan sık su içme eğitimi (4 puan).
+= Hesap: 75 − 73,5 = 1,5 kg; 1,5 ÷ 75 × 100 = %2 (2 puan). Değerlendirme: Bilinç açık, sıcaklık belirgin yüksek değil; ısı bitkinliği ve ısı krampı; ısı çarpması bilinç ve sıcaklık izlenerek dışlanır (2 puan). Tanılar: Sıvı volüm eksikliği (ya da riski); Yaralanma riski (açlık, sıvı kaybı ve dikkat azalmasına bağlı) (2 puan). Girişimler: serin yere alma, yatırma, giysileri gevşetme; bilinci açık olduğundan elektrolitli sıvıyı yudum yudum verme (kaybın yaklaşık 1,5 katı ≈ 2,25 L, saatlere yayarak); bilinç ve sıcaklık izlemi, kötüleşirse 112 ve soğutma; kahvaltı ve öğle yemeğinin atlanmaması, susamadan sık su içme eğitimi (4 puan). {{neden: Vardiya başı ağırlıktan mevcut ağırlığı çıkar ¦ Kaybı başlangıç ağırlığına bölüp yüzdeye çevir}}
 > Hastanın yalnızca su içip yemek yememesi sodyum kaybının karşılanmadığını gösterir; bu yüzden düz su yerine elektrolitli sıvı tercih edilir.
 
 ? klasik
@@ -303,7 +303,7 @@ Akü fabrikasında iş yeri hemşiresi olarak çalışıyorsunuz. İşçilerin t
 
 ? klasik
 Günlük enerji gereksinimi 3000 kkal olan, 07.00-15.00 vardiyasında ağır işte çalışan bir işçi için enerjiyi kahvaltı %25, öğle %35, akşam %30, ara öğün %10 olacak şekilde dağıtınız. Ağır iş yapan işçide bu öğün düzeninin neden önemli olduğunu açıklayınız.
-= Kahvaltı: 3000 × 0,25 = 750 kkal; öğle: 3000 × 0,35 = 1050 kkal; akşam: 3000 × 0,30 = 900 kkal; ara öğün: 3000 × 0,10 = 300 kkal; toplam 3000 kkal (4 puan). Gerekçe: Yüksek enerji iki öğünde alınamaz (mide hacmi, öğün sonrası hantallık); kahvaltı vardiya başında kan şekerini ve dikkati korur; vardiya ortasındaki ara öğün uzun açlığı önler ve kas glikojenini destekler; çok büyük ve yağlı öğün sindirimi uzatıp uyuşukluk ve kaza riski yaratır (6 puan).
+= Kahvaltı: 3000 × 0,25 = 750 kkal; öğle: 3000 × 0,35 = 1050 kkal; akşam: 3000 × 0,30 = 900 kkal; ara öğün: 3000 × 0,10 = 300 kkal; toplam 3000 kkal (4 puan). Gerekçe: Yüksek enerji iki öğünde alınamaz (mide hacmi, öğün sonrası hantallık); kahvaltı vardiya başında kan şekerini ve dikkati korur; vardiya ortasındaki ara öğün uzun açlığı önler ve kas glikojenini destekler; çok büyük ve yağlı öğün sindirimi uzatıp uyuşukluk ve kaza riski yaratır (6 puan). {{neden: Günlük enerjiyi kahvaltı yüzdesiyle çarp ¦ Günlük enerjiyi öğle yüzdesiyle çarp ¦ Günlük enerjiyi akşam yüzdesiyle çarp ¦ Günlük enerjiyi ara öğün yüzdesiyle çarpıp toplamı doğrula}}
 > Dağılımın bir örnek olduğu ve vardiya saatlerine göre uyarlanacağı belirtilirse cevap tamdır.
 
 ? klasik
@@ -318,5 +318,5 @@ Kış aylarında −20 °C'lik soğuk hava deposunda çalışan işçiler arası
 
 ? klasik
 Günlük enerji gereksinimi 3500 kkal olan bir maden işçisinde enerjinin %55'i karbonhidrattan, %15'i proteinden, %30'u yağdan gelecektir. Her makro besin ögesinin gram miktarını ve 0,5 mg/1000 kkal ölçütüne göre tiamin gereksinimini hesaplayınız. Tiamin gereksiniminin neden enerjiyle birlikte arttığını açıklayınız.
-= Karbonhidrat: 3500 × 0,55 = 1925 kkal; 1925 ÷ 4 = 481,25 g (2 puan). Protein: 3500 × 0,15 = 525 kkal; 525 ÷ 4 = 131,25 g (2 puan). Yağ: 3500 × 0,30 = 1050 kkal; 1050 ÷ 9 ≈ 116,7 g (2 puan). Tiamin: 3500 ÷ 1000 × 0,5 = 1,75 mg (2 puan). Gerekçe: Tiamin karbonhidratların enerjiye dönüşümünde görev aldığı için enerji ve karbonhidrat alımı arttıkça gereksinim de artar; kaynakları tam tahıllar, kurubaklagiller ve ettir (2 puan).
+= Karbonhidrat: 3500 × 0,55 = 1925 kkal; 1925 ÷ 4 = 481,25 g (2 puan). Protein: 3500 × 0,15 = 525 kkal; 525 ÷ 4 = 131,25 g (2 puan). Yağ: 3500 × 0,30 = 1050 kkal; 1050 ÷ 9 ≈ 116,7 g (2 puan). Tiamin: 3500 ÷ 1000 × 0,5 = 1,75 mg (2 puan). Gerekçe: Tiamin karbonhidratların enerjiye dönüşümünde görev aldığı için enerji ve karbonhidrat alımı arttıkça gereksinim de artar; kaynakları tam tahıllar, kurubaklagiller ve ettir (2 puan). {{neden: Toplam enerjiyi karbonhidrat yüzdesiyle çarp ¦ Karbonhidrat enerjisini enerji katsayısına böl ¦ Toplam enerjiyi protein yüzdesiyle çarp ¦ Protein enerjisini enerji katsayısına böl ¦ Toplam enerjiyi yağ yüzdesiyle çarp ¦ Yağ enerjisini enerji katsayısına böl ¦ Enerjiyi binlik birimlere bölüp tiamin katsayısıyla çarp}}
 > Yağ için 9 kkal/g, karbonhidrat ve protein için 4 kkal/g kullanılmalıdır; yüzdeler gram miktarına değil enerjiye uygulanır.

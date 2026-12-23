@@ -68,7 +68,7 @@ Hızlı sıralama her girdide birleştirmeli sıralamadan daha hızlıdır.
 
 ? klasik
 [5, 2, 4, 6, 1, 3] dizisine eklemeli sıralama uygulayınız; her geçişten sonra diziyi yazınız.
-= i = 1: [2, 5, 4, 6, 1, 3]; i = 2: [2, 4, 5, 6, 1, 3]; i = 3: [2, 4, 5, 6, 1, 3] (6 zaten yerinde); i = 4: [1, 2, 4, 5, 6, 3]; i = 5: [1, 2, 3, 4, 5, 6]. Puanlama: her geçiş 2.
+= i = 1: [2, 5, 4, 6, 1, 3]; i = 2: [2, 4, 5, 6, 1, 3]; i = 3: [2, 4, 5, 6, 1, 3] (6 zaten yerinde); i = 4: [1, 2, 4, 5, 6, 3]; i = 5: [1, 2, 3, 4, 5, 6]. Puanlama: her geçiş 2. {{neden: İkinci elemanı sıralı alt dizideki doğru yerine yerleştir ¦ Üçüncü elemanı sola kaydırarak doğru konuma ekle ¦ Eleman soldakilerden büyük olduğundan yerini koru ¦ Sıradaki elemanı tüm büyük elemanların soluna taşı ¦ Son elemanı sola kaydırarak sıralamayı tamamla}}
 > Her geçişte soldaki kısım sıralıdır.
 
 ? klasik
@@ -150,7 +150,7 @@ Hızlı sıralamada en kötü durumu önlemek için yaygın yöntem hangisidir?
 - 10
 - 25
 - 120
-> 5! = 120 sıralama; ⌈log₂120⌉ = 7.
+> 5! = 120 sıralama; ⌈log₂120⌉ = 7. {{neden: Tüm olası permütasyon sayısını faktöriyel ile bul ¦ Karar ağacı alt sınır formülünü uygulayıp yukarı yuvarla}}
 
 ? dy
 Birleştirmeli sıralama bağlı listeleri sıralamak için uygundur ve bu durumda O(n) ek dizi gerektirmez.
@@ -169,7 +169,7 @@ Hızlı sıralamanın Lomuto bölme fonksiyonunu yazınız ve [3, 8, 2, 5, 1, 4,
 
 ? klasik
 Hızlı sıralamanın en iyi, ortalama ve en kötü durum karmaşıklıklarını yineleme bağıntılarıyla açıklayınız.
-= En iyi: pivot diziyi tam ikiye böler: T(n) = 2T(n/2) + O(n) ⇒ O(n log n). Ortalama: rastgele bölmelerde beklenen O(n log n). En kötü: pivot hep en uçta: T(n) = T(n − 1) + O(n) ⇒ O(n²) (ör. sıralı dizi ve son eleman pivot). Puanlama: üç durum 3'er, genel 1.
+= En iyi: pivot diziyi tam ikiye böler: T(n) = 2T(n/2) + O(n) ⇒ O(n log n). Ortalama: rastgele bölmelerde beklenen O(n log n). En kötü: pivot hep en uçta: T(n) = T(n − 1) + O(n) ⇒ O(n²) (ör. sıralı dizi ve son eleman pivot). Puanlama: üç durum 3'er, genel 1. {{neden: Eşit bölünmeye göre yineleme bağıntısını kur ¦ Ana teoremi uygulayarak en iyi durum karmaşıklığını bul ¦ Dengesiz bölünmeye göre yineleme bağıntısını kur ¦ Bağıntıyı aritmetik seriyle çözerek en kötü durumu bul}}
 > Bölme işlemi her seviyede O(n) sürer; seviye sayısı belirleyicidir.
 
 ? klasik
@@ -205,7 +205,7 @@ Eklemeli sıralama ters sıralı 5 elemanlı dizide toplam kaç karşılaştırm
 * 10
 - 15
 - 25
-> 1 + 2 + 3 + 4 = 10.
+> 1 + 2 + 3 + 4 = 10. {{neden: Her geçişteki en kötü durum karşılaştırmalarını topla}}
 
 ? coktan
 Gerçek kütüphanelerde (ör. Timsort, introsort) küçük alt diziler için genellikle hangi algoritmaya geçilir?
@@ -265,7 +265,7 @@ Final tekrarı: Aşağıdaki veri yapılarında arama, ekleme ve en küçük ele
 
 ? klasik
 Final tekrarı: Boş bir AVL ağacına 3, 2, 1 eklenip ardından aynı değerler (3, 2, 1) boş bir min-heap'e ve m = 5 doğrusal yoklamalı (h(k) = k mod 5) hash tablosuna ekleniyor. Üç yapının son hâlini yazınız.
-= AVL: 3, 2, 1 → 3'te LL → kök 2 (1, 3). Min-heap: [3] → [2, 3] → 1 eklenir, 2 ile yer değiştirir ⇒ [1, 3, 2]. Hash (m = 5): 3 → 3, 2 → 2, 1 → 1 ⇒ indis 1:1, 2:2, 3:3. Puanlama: AVL 4, heap 4, hash 2.
+= AVL: 3, 2, 1 → 3'te LL → kök 2 (1, 3). Min-heap: [3] → [2, 3] → 1 eklenir, 2 ile yer değiştirir ⇒ [1, 3, 2]. Hash (m = 5): 3 → 3, 2 → 2, 1 → 1 ⇒ indis 1:1, 2:2, 3:3. Puanlama: AVL 4, heap 4, hash 2. {{neden: Elemanları sırayla ekleyip min-heap özelliği için yukarı taşı ¦ Son yer değiştirmeden sonraki dizi hâlini yaz ¦ Her anahtarın mod değerini bularak indisini belirle ¦ Çakışma olmadığından anahtarları doğrudan indislerine yerleştir}}
 > Aynı veri farklı yapılarda farklı biçimlerde düzenlenir.
 
 ? klasik
@@ -302,5 +302,5 @@ Birleştirmeli ve hızlı sıralamayı böl-ve-yönet açısından karşılaşt�
 
 ? klasik
 Eklemeli sıralamada [3, 1, 2] dizisi için yapılan karşılaştırma ve kaydırma sayılarını adım adım bulunuz; ters çift sayısıyla ilişkisini açıklayınız.
-= i = 1: k = 1; 3 > 1 (1 karşılaştırma, 1 kaydırma), j = −1 → [1, 3, 2]. i = 2: k = 2; 3 > 2 (karşılaştırma, kaydırma), 1 > 2 değil (karşılaştırma) → [1, 2, 3]. Toplam 3 karşılaştırma, 2 kaydırma. Ters çiftler (3, 1) ve (3, 2): 2 ⇒ kaydırma sayısı ters çift sayısına eşittir. Puanlama: adımlar 5, sayılar 3, ilişki 2.
+= i = 1: k = 1; 3 > 1 (1 karşılaştırma, 1 kaydırma), j = −1 → [1, 3, 2]. i = 2: k = 2; 3 > 2 (karşılaştırma, kaydırma), 1 > 2 değil (karşılaştırma) → [1, 2, 3]. Toplam 3 karşılaştırma, 2 kaydırma. Ters çiftler (3, 1) ve (3, 2): 2 ⇒ kaydırma sayısı ters çift sayısına eşittir. Puanlama: adımlar 5, sayılar 3, ilişki 2. {{neden: İlk adımda yerleştirilecek anahtar elemanı seç ¦ Büyük elemanı sağa kaydırıp anahtarı başa yerleştir ¦ İkinci adımda yerleştirilecek anahtar elemanı seç ¦ Büyük elemanı kaydır, küçük elemanda durup anahtarı yerleştir ¦ Sırası bozuk ikilileri say ¦ Toplam kaydırma sayısını ters çift sayısıyla karşılaştır}}
 > Bu nedenle eklemeli sıralama O(n + ters çift sayısı) sürede çalışır.

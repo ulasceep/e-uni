@@ -243,7 +243,7 @@ Bir serviste gece vardiyasında 36 hastaya 3 hemşire bakmaktadır. Hemşirelerd
 - %25
 - %100
 - %66
-> Önce: 36 / 3 = 12 hasta. Sonra: 36 / 2 = 18 hasta. Artış: (18 - 12) / 12 = 6 / 12 = 0,5, yani %50. En çekici yanlış şık %33'tür; bu, hemşire sayısındaki azalma oranıdır ((3 - 2) / 3), hasta yükündeki artış değildir.
+> Önce: 36 / 3 = 12 hasta. Sonra: 36 / 2 = 18 hasta. Artış: (18 - 12) / 12 = 6 / 12 = 0,5, yani %50. En çekici yanlış şık %33'tür; bu, hemşire sayısındaki azalma oranıdır ((3 - 2) / 3), hasta yükündeki artış değildir. {{neden: Toplam hastayı başlangıçtaki hemşire sayısına böl ¦ Toplam hastayı kalan hemşire sayısına böl ¦ Hasta yükü artışını başlangıç yüküne oranla}}
 
 ? dy
 Hemşire göçünün kaynak ülke açısından olası olumlu sonuçlarından biri, göç eden çalışanların ülkelerine gönderdiği para (döviz) girişidir.
@@ -296,7 +296,7 @@ Aşağıdaki vakayı çözümleyiniz: Lisans mezunu ve yoğun bakım sertifikas�
 ? klasik
 Bir serviste 24 hasta yatmaktadır; gündüz 4, gece 2 hemşire çalışmaktadır. Gündüz ve gece hemşire başına düşen hasta sayısını, gece yükünün gündüze oranını ve geceye bir hemşire eklendiğinde hemşire başına düşen hasta sayısındaki yüzde azalmayı adım adım hesaplayınız. Sonucu hasta güvenliğiyle ilişkilendiriniz.
 = Örnek cevap: Gündüz: 24 / 4 = 6 hasta. Gece: 24 / 2 = 12 hasta. Oran: 12 / 6 = 2, gece yükü gündüzün 2 katıdır. Bir hemşire eklenince: 24 / 3 = 8 hasta. Azalma: (12 - 8) / 12 = 4 / 12 = yaklaşık %33. Hemşire başına düşen hasta sayısı arttıkça eksik bakım, düşme, bası yarası, enfeksiyon ve ilaç hatası riski artar; tek bir ek hemşire gece yükünü üçte bir azaltarak hasta güvenliğini destekler.
-= Puanlama: her doğru hesap 2 puan (8), hasta güvenliği yorumu 2 puan (toplam 10).
+= Puanlama: her doğru hesap 2 puan (8), hasta güvenliği yorumu 2 puan (toplam 10). {{neden: Toplam hastayı gündüz hemşire sayısına böl ¦ Toplam hastayı gece hemşire sayısına böl ¦ Gece hasta yükünü gündüz hasta yüküne böl ¦ Toplam hastayı yeni gece hemşire sayısına böl ¦ Yükteki azalmayı önceki gece yüküne oranla}}
 > Yüzde azalma hesaplanırken eski değer (12) paydaya yazılmalıdır; yeni değeri (8) paydaya yazmak sık yapılan hatadır.
 
 ? klasik

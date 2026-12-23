@@ -148,7 +148,7 @@ Bir bölme işleminin hem bölümünü hem kalanını döndüren `void bol(int a
 - 0
 * 9
 - Tanımsız
-> *pp = pm, **pp = *pm = m.
+> *pp = pm, **pp = *pm = m. {{neden: Çift yıldızla iki kez adres izleyip m değişkenine ulaş}}
 
 ? coktan
 64 bit bir sistemde `sizeof(int*)` ve `sizeof(char*)` tipik olarak kaçtır?
@@ -213,7 +213,7 @@ p1 = p2;
 *p1 = 0;
 printf("%d %d\n", n1, n2);
 ```
-= *p1 = 4 + 9 ⇒ n1 = 13. p1 = p2 ile p1 artık n2'yi gösterir. *p1 = 0 ⇒ n2 = 0. Çıktı: 13 0. Puanlama: ilk atama 3, işaretçi ataması 3, son atama 2, çıktı 2.
+= *p1 = 4 + 9 ⇒ n1 = 13. p1 = p2 ile p1 artık n2'yi gösterir. *p1 = 0 ⇒ n2 = 0. Çıktı: 13 0. Puanlama: ilk atama 3, işaretçi ataması 3, son atama 2, çıktı 2. {{neden: İşaretçilerin gösterdiği n1 ve n2 değerlerini topla ¦ Toplamı p1 aracılığıyla n1 değişkenine yaz ¦  ¦ Güncel p1 işaretçisinin gösterdiği belleğe sıfır yaz ¦ p1 artık n2'yi gösterdiğinden n2 sıfırlanır}}
 > p1 = p2 işaretçiyi, *p1 = … gösterilen değeri değiştirir.
 
 ## zor

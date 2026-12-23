@@ -88,7 +88,7 @@ Aşağıdaki değişken adlarının geçerli olup olmadığını gerekçesiyle b
 
 ? klasik
 `int a = 5, b;` tanımından sonra (a) `b = a++;` ve (b) ayrı bir denemede `b = ++a;` deyimleri çalıştırılıyor. Her durumda a ve b'nin değerlerini açıklayarak bulunuz.
-= (a) Sonek: önce eski değer b'ye atanır, sonra a artar ⇒ b = 5, a = 6. (b) Önek: önce a artar, sonra b'ye atanır ⇒ a = 6, b = 6. Puanlama: her şık 4, açıklama 2.
+= (a) Sonek: önce eski değer b'ye atanır, sonra a artar ⇒ b = 5, a = 6. (b) Önek: önce a artar, sonra b'ye atanır ⇒ a = 6, b = 6. Puanlama: her şık 4, açıklama 2. {{neden:  ¦ Atama eski değerle yapılır, ardından a bir artar ¦  ¦ Önce a bir artar, sonra yeni değer b'ye atanır}}
 > Tek başına satırda a++ ile ++a aynı etkiyi yapar; fark ifadenin içinde kullanıldığında ortaya çıkar.
 
 ? klasik
@@ -123,7 +123,7 @@ Bir öğrencinin üç sınav notu int değişkenlerde 70, 85 ve 90 olarak tutulu
 - B
 - 'A'+2
 * C
-> 'A' = 65, 65 + 2 = 67 = 'C'.
+> 'A' = 65, 65 + 2 = 67 = 'C'. {{neden: Karakterin ASCII koduna ekleme yapıp yeni karaktere çevir}}
 
 ? coktan
 `17 % 5 * 2` ifadesinin değeri nedir?
@@ -203,7 +203,7 @@ Bir karakter değişkeninde tutulan rakamı ('7') sayıya (7), küçük harfi ('
 
 ? klasik
 `2.0 * 5 / 2` ve `5 / 2 * 2.0` ifadelerinin değerlerini bulup neden farklı olduklarını açıklayınız.
-= 2.0 * 5 / 2: 2.0 · 5 = 10.0, 10.0 / 2 = 5.0. 5 / 2 * 2.0: önce 5 / 2 = 2 (tam sayı bölmesi), 2 · 2.0 = 4.0. Soldan sağa değerlendirmede tam sayı bölmesinin double'a yükseltmeden önce yapılıp yapılmamasına göre sonuç değişir. Puanlama: iki sonuç 3+3, açıklama 4.
+= 2.0 * 5 / 2: 2.0 · 5 = 10.0, 10.0 / 2 = 5.0. 5 / 2 * 2.0: önce 5 / 2 = 2 (tam sayı bölmesi), 2 · 2.0 = 4.0. Soldan sağa değerlendirmede tam sayı bölmesinin double'a yükseltmeden önce yapılıp yapılmamasına göre sonuç değişir. Puanlama: iki sonuç 3+3, açıklama 4. {{neden: Soldan sağa giderken ondalıklı çarpım sonraki bölmeyi ondalıklı yapar ¦ İlk bölme iki tam sayı arasında yapıldığından kesir atılır}}
 > İfadeye ondalıklı bir sayının ne zaman girdiği önemlidir.
 
 ? klasik
@@ -229,7 +229,7 @@ Kilogram cinsinden ağırlığı ve metre cinsinden boyu alınan bir kişinin v�
 - 0
 - -4
 * -5
-> 5 · (−2) = −10, −10 / 2 = −5.
+> 5 · (−2) = −10, −10 / 2 = −5. {{neden: Önce parantez içlerini bul, sonra soldan sağa çarp ve böl}}
 
 ? coktan
 `unsigned char uc = 255; uc = uc + 1;` sonrasında `printf("%d", uc);` ne yazar?
@@ -247,7 +247,7 @@ Kilogram cinsinden ağırlığı ve metre cinsinden boyu alınan bir kişinin v�
 - p = 11, q = 4
 - p = 7, q = 11
 - p = 3, q = 4
-> p = 11; q = 11 − 7 = 4; p = 11 − 4 = 7. Geçici değişkensiz takas.
+> p = 11; q = 11 − 7 = 4; p = 11 − 4 = 7. Geçici değişkensiz takas. {{neden: İlk atamada p ile q değerlerini topla ¦ Yeni p değerinden eski q değerini çıkarıp q'ya yaz ¦ Yeni p değerinden güncel q değerini çıkarıp p'ye yaz}}
 
 ? coktan
 `9 / 2 * 2 + 9 % 2` ifadesinin değeri nedir?
@@ -256,7 +256,7 @@ Kilogram cinsinden ağırlığı ve metre cinsinden boyu alınan bir kişinin v�
 * 9
 - 9.5
 - 1
-> 9 / 2 = 4, 4 · 2 = 8, 9 % 2 = 1 ⇒ 9. Genel olarak (a / b) · b + a % b = a.
+> 9 / 2 = 4, 4 · 2 = 8, 9 % 2 = 1 ⇒ 9. Genel olarak (a / b) · b + a % b = a. {{neden: Tam sayı bölmesi, çarpma ve kalan işlemlerini ayrı ayrı uygula ¦ Bölümün katı ile kalanı toplayarak bölüneni elde et}}
 
 ? coktan
 Aşağıdakilerden hangisi C'de tanımsız davranışa yol açar?
@@ -285,11 +285,11 @@ printf("%d\n", 'a' - 'A');
 printf("%d\n", 5 / 2 + 5 % 2);
 ```
 = 6 5 / 6 6 / 32 / 3. Puanlama: satır başına 2,5.
-> 5 / 2 + 5 % 2 = 2 + 1 = 3.
+> 5 / 2 + 5 % 2 = 2 + 1 = 3. {{neden: Tam sayı bölmesi ile mod kalanını ayrı bulup topla}}
 
 ? klasik
 int tipinin 4 bayt olduğu bir sistemde işaretli int'in alabileceği en büyük ve en küçük değerleri hesaplayınız. 2 147 483 647 değerine 1 eklenirse ne olur? Bu durumu önlemek için ne yapılabilir?
-= 4 bayt = 32 bit; işaretli aralık −2³¹ … 2³¹ − 1 = −2 147 483 648 … 2 147 483 647. Üst sınıra 1 eklemek taşmaya (overflow) yol açar; işaretli taşma C'de tanımsız davranıştır, pratikte çoğu sistemde en küçük negatif değere döner. Önlem: daha geniş tip (long long) kullanmak veya işlemden önce sınır kontrolü yapmak. Puanlama: aralık 4, taşma açıklaması 4, önlem 2.
+= 4 bayt = 32 bit; işaretli aralık −2³¹ … 2³¹ − 1 = −2 147 483 648 … 2 147 483 647. Üst sınıra 1 eklemek taşmaya (overflow) yol açar; işaretli taşma C'de tanımsız davranıştır, pratikte çoğu sistemde en küçük negatif değere döner. Önlem: daha geniş tip (long long) kullanmak veya işlemden önce sınır kontrolü yapmak. Puanlama: aralık 4, taşma açıklaması 4, önlem 2. {{neden: Bayt sayısını bite çevirip işaretli ikinin tümleyeni sınırlarını yaz}}
 > Faktöriyel gibi hızla büyüyen hesaplarda int çabuk taşar (13! int'e sığmaz).
 
 ? klasik
@@ -327,5 +327,5 @@ Bir markette ürünün KDV hariç fiyatı int olarak kuruş cinsinden (ör. 1234
 
 ? klasik
 Aşağıdaki ifadelerin değerlerini bulunuz (her biri bağımsız; int a = 7, b = 2; double c = 2.0;): (a) a / b * b (b) a / c (c) a % b + a / b (d) (double)a / b (e) a / b / 2.0
-= (a) 7 / 2 = 3, 3 · 2 = 6 (b) 3.5 (c) 1 + 3 = 4 (d) 3.5 (e) 3 / 2.0 = 1.5. Puanlama: her şık 2.
+= (a) 7 / 2 = 3, 3 · 2 = 6 (b) 3.5 (c) 1 + 3 = 4 (d) 3.5 (e) 3 / 2.0 = 1.5. Puanlama: her şık 2. {{neden: Önce tam sayı bölmesini yap, sonra sonucu ondalıklı sayıya böl}}
 > İfadedeki her bölmenin int mi double mı olduğuna ayrı ayrı bakılmalıdır.

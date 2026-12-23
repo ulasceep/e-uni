@@ -136,7 +136,7 @@ Küresel grafitli (sünek) dökme demir elde etmek için ergiyiğe ne eklenir?
 - 179 MPa·cm³/g
 * 200 MPa·cm³/g
 - 4050 MPa·cm³/g
-> 900/4,5 = 200.
+> 900/4,5 = 200. {{neden: Özgül dayanım için çekme dayanımını yoğunluğa böl}}
 
 ? dy
 Alaşım elementleri (Cr, Ni, Mo) çeliğin sertleşebilirliğini artırır.
@@ -160,7 +160,7 @@ Su verilmiş martenzitik bir çeliğe temperleme uygulandığında mikroyapıda 
 
 ? klasik
 %4 Cu içeren Al–Cu alaşımı oda sıcaklığında dengede α (%0,5 Cu) ve θ (CuAl₂, %53 Cu) fazlarını içeriyor. θ fazının ağırlık oranını bulunuz. Çökelme sertleşmesinde bu θ fazının boyutunun önemi nedir?
-= W_θ = (4 − 0,5)/(53 − 0,5) = 3,5/52,5 ≈ **0,067** (%6,7). Aynı θ miktarı **çok ince ve çok sayıda** çökelti hâlinde dağıtılırsa dislokasyonların önünde çok sayıda engel oluşur ve dayanım en yüksek olur. Yavaş soğumada ya da aşırı yaşlanmada θ, **kaba ve az sayıda** parçacıklar olarak (çoğunlukla tane sınırlarında) çökelir ⇒ dayanıma katkısı küçüktür. Puanlama: kaldıraç hesabı 3, boyut ve dağılım yorumu 4.
+= W_θ = (4 − 0,5)/(53 − 0,5) = 3,5/52,5 ≈ **0,067** (%6,7). Aynı θ miktarı **çok ince ve çok sayıda** çökelti hâlinde dağıtılırsa dislokasyonların önünde çok sayıda engel oluşur ve dayanım en yüksek olur. Yavaş soğumada ya da aşırı yaşlanmada θ, **kaba ve az sayıda** parçacıklar olarak (çoğunlukla tane sınırlarında) çökelir ⇒ dayanıma katkısı küçüktür. Puanlama: kaldıraç hesabı 3, boyut ve dağılım yorumu 4. {{neden: α–θ bağ çizgisinde θ fazı için kaldıraç kuralını uygula ¦ }}
 > Çökelme sertleşmesi, fazların miktarından çok dağılımını kontrol eder.
 
 ? klasik
@@ -175,7 +175,7 @@ Dökme demir türlerini (gri, küresel grafitli, beyaz, temper) karbonun bulundu
 
 ? klasik
 Alüminyum, titanyum ve magnezyum alaşımlarını yoğunluk, özgül dayanım, korozyon direnci ve şekillendirilebilirlik açısından karşılaştırınız.
-= **Al** (ρ ≈ 2,7): hafif, FCC ⇒ soğukta kolay şekillendirilir; koruyucu oksit ⇒ iyi korozyon direnci; çökelme sertleşmesiyle yüksek dayanım; ucuz; erime sıcaklığı düşük (≈ 660 °C), yüksek sıcaklıkta kullanılamaz. **Ti** (ρ ≈ 4,5): en yüksek **özgül dayanımlardan** biri, çok iyi korozyon direnci ve biyouyumluluk, yüksek sıcaklığa daha dayanıklı; **pahalı**, işlenmesi zor. **Mg** (ρ ≈ 1,7): **en hafif** yapısal metal, iyi özgül dayanım; HCP ⇒ oda sıcaklığında **şekillendirmesi zor** (genelde döküm); **korozyona yatkın**, ince talaşları yanıcı. Puanlama: her metal 2, genel seçim yorumu 1.
+= **Al** (ρ ≈ 2,7): hafif, FCC ⇒ soğukta kolay şekillendirilir; koruyucu oksit ⇒ iyi korozyon direnci; çökelme sertleşmesiyle yüksek dayanım; ucuz; erime sıcaklığı düşük (≈ 660 °C), yüksek sıcaklıkta kullanılamaz. **Ti** (ρ ≈ 4,5): en yüksek **özgül dayanımlardan** biri, çok iyi korozyon direnci ve biyouyumluluk, yüksek sıcaklığa daha dayanıklı; **pahalı**, işlenmesi zor. **Mg** (ρ ≈ 1,7): **en hafif** yapısal metal, iyi özgül dayanım; HCP ⇒ oda sıcaklığında **şekillendirmesi zor** (genelde döküm); **korozyona yatkın**, ince talaşları yanıcı. Puanlama: her metal 2, genel seçim yorumu 1. {{neden: -}}
 > Uçak gövdelerinde Al, motor ve sıcak bölgelerde Ti tercih edilir.
 
 ? klasik
@@ -224,7 +224,7 @@ Martenzitik bir çeliğe 850 °C'den su verilirken yüzeyle merkez arasında yal
 
 ? klasik
 50 mm çapındaki bir milin merkezinin en az 50 HRC olması isteniyor. Su ve yağda soğutmada merkezdeki soğuma hızları sırasıyla Jominy uçtan 8 mm ve 13 mm mesafeye karşılık geliyor. A çeliğinin Jominy eğrisinde 8 mm'de 52 HRC, 13 mm'de 44 HRC; B çeliğinin 8 mm'de 56 HRC, 13 mm'de 53 HRC. Hangi çelik–ortam bileşimleri uygundur? Hangisini önerirsiniz?
-= A + su: 52 ≥ 50 ✓. A + yağ: 44 < 50 ✗. B + su: 56 ✓. B + yağ: 53 ✓. Uygun bileşimler: **A–su, B–su, B–yağ**. Öneri: **B çeliği + yağda su verme**; yağ daha yumuşak soğuttuğundan **çarpılma ve çatlama riski düşük**, şart yine sağlanır. Maliyet öncelikliyse ve parça biçimi basitse A–su da kabul edilebilir. Puanlama: dört değerlendirme 4×1, öneri ve gerekçe 3.
+= A + su: 52 ≥ 50 ✓. A + yağ: 44 < 50 ✗. B + su: 56 ✓. B + yağ: 53 ✓. Uygun bileşimler: **A–su, B–su, B–yağ**. Öneri: **B çeliği + yağda su verme**; yağ daha yumuşak soğuttuğundan **çarpılma ve çatlama riski düşük**, şart yine sağlanır. Maliyet öncelikliyse ve parça biçimi basitse A–su da kabul edilebilir. Puanlama: dört değerlendirme 4×1, öneri ve gerekçe 3. {{neden: Jominy sertlik değerini istenen en küçük sertlikle karşılaştır ¦ Yağ soğutma sertliğini istenen en küçük sertlikle karşılaştır}}
 > Jominy verileri bu şekilde parça tasarımına aktarılır.
 
 ? klasik
@@ -239,7 +239,7 @@ Bir dişli çarktan yüzeyde yüksek sertlik (aşınma direnci) ve çekirdekte y
 
 ? klasik
 Tasarımda bir parça için çelik, alüminyum ve titanyum alaşımı arasında seçim yapılacaktır: çelik 1000 MPa / 7,85 g/cm³, Al 500 MPa / 2,8 g/cm³, Ti 900 MPa / 4,5 g/cm³. Belirli bir çekme yükünü taşıyan çubuk için en hafif seçenek hangisidir? Maliyet ve sıcaklık açısından değerlendiriniz.
-= Aynı yükü taşıyan çubukta gerekli kesit A = F/σ; kütle m = ρ·L·A = F·L·(ρ/σ). En hafif seçenek **en yüksek σ/ρ** olandır: çelik 1000/7,85 ≈ **127**, Al 500/2,8 ≈ **179**, Ti 900/4,5 = **200** MPa·cm³/g ⇒ **Ti en hafif**, sonra Al, sonra çelik. Kütle oranı Ti:Al:çelik ≈ 1/200 : 1/179 : 1/127 ⇒ Ti çeliğin yaklaşık %64'ü. **Maliyet**: Ti çok pahalı ve işlenmesi zor; Al ucuz ve hafif; çelik en ucuz. **Sıcaklık**: Al ~150–200 °C üstünde dayanım kaybeder; Ti ve çelik daha yüksek sıcaklıkta kullanılabilir. Sonuç: havacılık sıcak bölgesi ⇒ Ti; genel hafif yapı ⇒ Al; maliyet öncelikli ⇒ çelik. Puanlama: kütle–σ/ρ ilişkisi 2, üç değer 2, maliyet/sıcaklık yorumu 3.
+= Aynı yükü taşıyan çubukta gerekli kesit A = F/σ; kütle m = ρ·L·A = F·L·(ρ/σ). En hafif seçenek **en yüksek σ/ρ** olandır: çelik 1000/7,85 ≈ **127**, Al 500/2,8 ≈ **179**, Ti 900/4,5 = **200** MPa·cm³/g ⇒ **Ti en hafif**, sonra Al, sonra çelik. Kütle oranı Ti:Al:çelik ≈ 1/200 : 1/179 : 1/127 ⇒ Ti çeliğin yaklaşık %64'ü. **Maliyet**: Ti çok pahalı ve işlenmesi zor; Al ucuz ve hafif; çelik en ucuz. **Sıcaklık**: Al ~150–200 °C üstünde dayanım kaybeder; Ti ve çelik daha yüksek sıcaklıkta kullanılabilir. Sonuç: havacılık sıcak bölgesi ⇒ Ti; genel hafif yapı ⇒ Al; maliyet öncelikli ⇒ çelik. Puanlama: kütle–σ/ρ ilişkisi 2, üç değer 2, maliyet/sıcaklık yorumu 3. {{neden: Gerilme tanımından gerekli kesit alanı A'yı çek ¦ Kütle bağıntısında A yerine F/σ yaz ¦ Özgül dayanım σ/ρ değerlerini büyükten küçüğe sırala ¦ Kütlenin σ/ρ ile ters orantılı olmasından oranları yaz ¦ Ti ve çelik kütle oranlarını birbirine böl ¦  ¦  ¦  ¦ }}
 > Eğilmede seçim ölçütü σ^(2/3)/ρ olur ve Al/Mg daha avantajlı çıkar.
 
 ? klasik

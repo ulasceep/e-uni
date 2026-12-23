@@ -151,7 +151,7 @@ Halsizlik ve soluklukla başvuran bir hastanın tam kan sayımında RBC = 4,0 mi
 - MCV = 112,0 fL, MCHC = 34,0 g/dL; makrositik normokromik anemi
 - MCV = 70,0 fL, MCHC = 34,0 g/dL; mikrositik normokromik anemi
 - MCV = 84,0 fL, MCHC = 28,0 g/dL; normositik hipokromik anemi
-> Adım adım hesap: MCV = (Hct × 10) / RBC = (28,0 × 10) / 4,0 = 280 / 4,0 = 70,0 fL (<80 fL olduğundan mikrositik); MCHC = (Hb × 100) / Hct = (8,4 × 100) / 28,0 = 840 / 28,0 = 30,0 g/dL (<32 g/dL olduğundan hipokromik). En çekici yanlış şık olan "MCV = 70,0 fL, MCHC = 34,0 g/dL" seçeneği MCV'yi doğru verse de MCHC hesabını hatalı verir.
+> Adım adım hesap: MCV = (Hct × 10) / RBC = (28,0 × 10) / 4,0 = 280 / 4,0 = 70,0 fL (<80 fL olduğundan mikrositik); MCHC = (Hb × 100) / Hct = (8,4 × 100) / 28,0 = 840 / 28,0 = 30,0 g/dL (<32 g/dL olduğundan hipokromik). En çekici yanlış şık olan "MCV = 70,0 fL, MCHC = 34,0 g/dL" seçeneği MCV'yi doğru verse de MCHC hesabını hatalı verir. {{neden: -}}
 
 ? coktan
 Akut gastrointestinal kanama sonrası izlenen bir hastada retikülosit oranının %6,5'e yükseldiği bildiriliyor (normal: %0,5–2). Bu bulgunun en doğru yorumu hangisidir?
@@ -208,7 +208,7 @@ Eritropoezin olgunlaşma basamaklarını sırasıyla yazınız; süreç boyunca 
 
 ? klasik
 Toplam kan hacmi 5.000 mL, hematokriti %44 ve buffy coat oranı %1 olan bir bireyin plazma yüzdesini ve plazma hacmini (mL cinsinden) adım adım hesaplayınız. Karaciğer sirozunda plazma albüminin belirgin azalmasının yol açacağı klinik bulguyu mekanizmasıyla açıklayınız.
-= Plazma yüzdesi = 100 − 44 − 1 = %55. Plazma hacmi = 5.000 mL × 55 / 100 = 2.750 mL (2,75 L). Karaciğer albümin sentezinin temel yeridir; sirozda albümin düzeyi düştüğünde damar içi kolloid ozmotik (onkotik) basınç azalır, su damar içinden interstisyel dokuya ve karın boşluğuna sızar; bunun sonucunda hastada periferik ödem (bacaklarda şişlik) ve asit gelişir. (10 puan: plazma yüzdesi 2 puan, plazma hacmi doğru hesabı 3 puan, onkotik basınç ve ödem/asit mekanizması 5 puan)
+= Plazma yüzdesi = 100 − 44 − 1 = %55. Plazma hacmi = 5.000 mL × 55 / 100 = 2.750 mL (2,75 L). Karaciğer albümin sentezinin temel yeridir; sirozda albümin düzeyi düştüğünde damar içi kolloid ozmotik (onkotik) basınç azalır, su damar içinden interstisyel dokuya ve karın boşluğuna sızar; bunun sonucunda hastada periferik ödem (bacaklarda şişlik) ve asit gelişir. (10 puan: plazma yüzdesi 2 puan, plazma hacmi doğru hesabı 3 puan, onkotik basınç ve ödem/asit mekanizması 5 puan) {{neden: Tam kandan hematokrit ve buffy coat yüzdelerini çıkar ¦ Toplam kan hacmini plazma yüzdesiyle çarp}}
 > Hesaplama adımları açıkça gösterilmeli, ödem mekanizması albümin-onkotik basınç ilişkisine bağlanmalıdır.
 
 ? klasik
@@ -284,7 +284,7 @@ Ağır nötropenisi olan bir hastada çekirdek vücut sıcaklığını en doğru
 
 ? klasik
 Halsizlik, çarpıntı ve ayaklarda uyuşma şikayetiyle başvuran bir hastanın tam kan sayımında RBC = 2,5 milyon/µL, Hct = %30,0 ve Hb = 10,2 g/dL saptanmıştır. MCV, MCH ve MCHC değerlerini adım adım hesaplayınız, anemi türünü belirleyiniz ve en olası iki beslenme eksikliğini yazınız.
-= MCV = (Hct × 10) / RBC = (30,0 × 10) / 2,5 = 300 / 2,5 = 120,0 fL (>100 fL: makrositik). MCH = (Hb × 10) / RBC = (10,2 × 10) / 2,5 = 102 / 2,5 = 40,8 pg (yüksek). MCHC = (Hb × 100) / Hct = (10,2 × 100) / 30,0 = 1.020 / 30,0 = 34,0 g/dL (32–36 g/dL arası: normokromik). Sonuç: makrositik normokromik anemi. En olası iki beslenme eksikliği B12 vitamini ve folat (folik asit) eksikliğidir (DNA sentezi yavaşladığı için eritrosit öncüleri bölünemeden büyür). (10 puan: her indeksin doğru hesabı 2'şer puan = 6 puan, anemi türü 2 puan, B12 ve folat eksikliği 2 puan)
+= MCV = (Hct × 10) / RBC = (30,0 × 10) / 2,5 = 300 / 2,5 = 120,0 fL (>100 fL: makrositik). MCH = (Hb × 10) / RBC = (10,2 × 10) / 2,5 = 102 / 2,5 = 40,8 pg (yüksek). MCHC = (Hb × 100) / Hct = (10,2 × 100) / 30,0 = 1.020 / 30,0 = 34,0 g/dL (32–36 g/dL arası: normokromik). Sonuç: makrositik normokromik anemi. En olası iki beslenme eksikliği B12 vitamini ve folat (folik asit) eksikliğidir (DNA sentezi yavaşladığı için eritrosit öncüleri bölünemeden büyür). (10 puan: her indeksin doğru hesabı 2'şer puan = 6 puan, anemi türü 2 puan, B12 ve folat eksikliği 2 puan) {{neden: -}}
 > Tüm çarpma-bölme adımları ve birimler (fL, pg, g/dL) eksiksiz yazılmalı; B12 ve folat eksikliği belirtilmelidir.
 
 ? klasik
@@ -299,7 +299,7 @@ Kırmızı kemik iliğinin histolojik mimarisini (stroma, sinüzoidler, hematopo
 
 ? klasik
 Kemoterapi sonrası kontrol edilen bir hastanın tam kan sayımında WBC = 2.400/µL, segmentli nötrofil = %22 ve bant nötrofil = %3 olarak raporlanmıştır. Mutlak nötrofil sayısını (ANC) adım adım hesaplayınız, nötropeni düzeyini yorumlayınız ve nötropenik bir hastada enfeksiyon bölgesinde neden irin (püy) görülmeyebileceğini açıklayınız.
-= ANC = WBC × (Segmentli % + Bant %) / 100 = 2.400 × (22 + 3) / 100 = 2.400 × 25 / 100 = 600/µL. Normalde ANC'nin 1.500/µL altında olması nötropeni, 500/µL altında olması ağır nötropenidir; 600/µL değeri ağır nötropeni sınırına çok yakın, belirgin enfeksiyon riski taşıyan nötropeni düzeyidir. İrin (püy), enfeksiyon alanına göç edip bakterilerle savaşarak ölen nötrofillerden ve doku artıklarından oluşur; nötropenik hastada bölgeye gidecek yeterli nötrofil olmadığı için enfeksiyon gelişse bile kızarıklık ve irin oluşmayabilir, bu yüzden 38 °C üzeri ateş tek başına acil uyarı sayılır. (10 puan: doğru ANC hesabı 4 puan, 1.500 ve 500 sınırlarına göre yorum 3 puan, irin mekanizması ve ateşin önemi 3 puan)
+= ANC = WBC × (Segmentli % + Bant %) / 100 = 2.400 × (22 + 3) / 100 = 2.400 × 25 / 100 = 600/µL. Normalde ANC'nin 1.500/µL altında olması nötropeni, 500/µL altında olması ağır nötropenidir; 600/µL değeri ağır nötropeni sınırına çok yakın, belirgin enfeksiyon riski taşıyan nötropeni düzeyidir. İrin (püy), enfeksiyon alanına göç edip bakterilerle savaşarak ölen nötrofillerden ve doku artıklarından oluşur; nötropenik hastada bölgeye gidecek yeterli nötrofil olmadığı için enfeksiyon gelişse bile kızarıklık ve irin oluşmayabilir, bu yüzden 38 °C üzeri ateş tek başına acil uyarı sayılır. (10 puan: doğru ANC hesabı 4 puan, 1.500 ve 500 sınırlarına göre yorum 3 puan, irin mekanizması ve ateşin önemi 3 puan) {{neden: -}}
 > Bant nötrofillerin de formüle dahil edilmesi ve irin-nötrofil bağlantısının kurulması zorunludur.
 
 ? klasik

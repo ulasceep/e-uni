@@ -74,7 +74,7 @@ Ogrenci(no, ad, bolum, sinif, gno) tablosu: (1, Ayşe, BM, 2, 3.40), (2, Mehmet,
 
 ? klasik
 Ogrenci(no, ad, bolum, sinif, gno) tablosu: (1, Ayşe, BM, 2, 3.40), (2, Mehmet, BM, 3, 2.75), (3, Zeynep, EE, 2, 3.85), (4, Can, EE, 1, 2.10), (5, Elif, BM, 1, 3.10), (6, Burak, MAK, 3, 2.95). Bu tabloya göre (a) öğrenci sayısını, (b) en yüksek ve en düşük not ortalamasını, (c) tüm öğrencilerin ortalama gno değerini bulan SQL sorgularını yazınız ve sonuçlarını veriniz.
-= (a) `SELECT COUNT(*) FROM Ogrenci;` ⇒ 6. (b) `SELECT MAX(gno), MIN(gno) FROM Ogrenci;` ⇒ 3.85 ve 2.10. (c) `SELECT AVG(gno) FROM Ogrenci;` ⇒ (3.40 + 2.75 + 3.85 + 2.10 + 3.10 + 2.95) / 6 = 18.15 / 6 = 3.025. Puanlama: (a) 3, (b) 3, (c) 4.
+= (a) `SELECT COUNT(*) FROM Ogrenci;` ⇒ 6. (b) `SELECT MAX(gno), MIN(gno) FROM Ogrenci;` ⇒ 3.85 ve 2.10. (c) `SELECT AVG(gno) FROM Ogrenci;` ⇒ (3.40 + 2.75 + 3.85 + 2.10 + 3.10 + 2.95) / 6 = 18.15 / 6 = 3.025. Puanlama: (a) 3, (b) 3, (c) 4. {{neden: Tüm satırları saymak için COUNT fonksiyonunu kullan ¦  ¦ En büyük ve en küçük gno için MAX ve MIN kullan ¦  ¦ Ortalama gno için AVG kümeleme fonksiyonunu kullan ¦ Tüm gno değerlerini toplayıp öğrenci sayısına böl}}
 > Toplama fonksiyonları birden çok satırdan tek bir değer üretir.
 
 ? klasik
@@ -136,7 +136,7 @@ LEFT JOIN ile INNER JOIN arasındaki fark nedir?
 
 ? klasik
 Ogrenci(no, ad, bolum, sinif, gno) tablosu: (1, Ayşe, BM, 2, 3.40), (2, Mehmet, BM, 3, 2.75), (3, Zeynep, EE, 2, 3.85), (4, Can, EE, 1, 2.10), (5, Elif, BM, 1, 3.10), (6, Burak, MAK, 3, 2.95). Bu tabloya göre her bölümdeki öğrenci sayısını ve ortalama gno'yu bulan sorguyu yazınız ve sonucunu veriniz. Yalnızca en az 2 öğrencisi olan bölümleri listelemek için sorguyu nasıl değiştirirsiniz?
-= `SELECT bolum, COUNT(*), AVG(gno) FROM Ogrenci GROUP BY bolum;` ⇒ BM: 3 öğrenci, (3.40 + 2.75 + 3.10)/3 ≈ 3.083; EE: 2, (3.85 + 2.10)/2 = 2.975; MAK: 1, 2.95. Değişiklik: sonuna `HAVING COUNT(*) >= 2` eklenir ⇒ BM ve EE. Bu koşul WHERE'e yazılamaz çünkü COUNT grup üzerinde hesaplanır. Puanlama: sorgu 3, sonuçlar 4, HAVING 3.
+= `SELECT bolum, COUNT(*), AVG(gno) FROM Ogrenci GROUP BY bolum;` ⇒ BM: 3 öğrenci, (3.40 + 2.75 + 3.10)/3 ≈ 3.083; EE: 2, (3.85 + 2.10)/2 = 2.975; MAK: 1, 2.95. Değişiklik: sonuna `HAVING COUNT(*) >= 2` eklenir ⇒ BM ve EE. Bu koşul WHERE'e yazılamaz çünkü COUNT grup üzerinde hesaplanır. Puanlama: sorgu 3, sonuçlar 4, HAVING 3. {{neden: Bölüme göre gruplayıp her grubun sayısını ve ortalamasını al ¦ BM öğrencilerinin gno değerlerini toplayıp üçe böl ¦ EE ve MAK bölümlerinin ortalama gno değerlerini bul ¦ Grupları öğrenci sayısına göre süzmek için HAVING kullan ¦ Koşulu sağlayan bölümleri listele}}
 > SELECT'te gruplanmamış bir sütun (ör. ad) toplama fonksiyonu olmadan yazılmamalıdır.
 
 ? klasik
@@ -146,7 +146,7 @@ Ogrenci(no, ad, bolum, sinif, gno) tablosu: (1, Ayşe, BM, 2, 3.40), (2, Mehmet,
 
 ? klasik
 Ders(kod, ad, kredi) tablosu: (BM101, Programlama, 4), (MAT101, Matematik I, 5), (FIZ101, Fizik I, 4), (BM201, Veri Yapıları, 3). Kayit(no, kod, notu) tablosu: (1, BM101, 85), (1, MAT101, 72), (2, BM101, 64), (2, BM201, 55), (3, MAT101, 95), (3, FIZ101, 88), (4, FIZ101, 45), (5, BM101, 78), (5, MAT101, 60), (6, MAT101, 70). Bu tablolara göre her dersin adını, kayıtlı öğrenci sayısını, ortalama notunu ve en yüksek notunu veren sorguyu yazınız; sonucu ders adına göre sıralı veriniz.
-= `SELECT d.ad, COUNT(*), AVG(k.notu), MAX(k.notu) FROM Ders d JOIN Kayit k ON d.kod = k.kod GROUP BY d.kod, d.ad ORDER BY d.ad;` Fizik I: 2 öğrenci, (88 + 45)/2 = 66.5, en yüksek 88. Matematik I: 4, (72 + 95 + 60 + 70)/4 = 74.25, 95. Programlama: 3, (85 + 64 + 78)/3 ≈ 75.67, 85. Veri Yapıları: 1, 55, 55. Puanlama: sorgu 4, dört satır 1,5'er.
+= `SELECT d.ad, COUNT(*), AVG(k.notu), MAX(k.notu) FROM Ders d JOIN Kayit k ON d.kod = k.kod GROUP BY d.kod, d.ad ORDER BY d.ad;` Fizik I: 2 öğrenci, (88 + 45)/2 = 66.5, en yüksek 88. Matematik I: 4, (72 + 95 + 60 + 70)/4 = 74.25, 95. Programlama: 3, (85 + 64 + 78)/3 ≈ 75.67, 85. Veri Yapıları: 1, 55, 55. Puanlama: sorgu 4, dört satır 1,5'er. {{neden: Tabloları ders koduyla birleştirip grupla ve Fizik I istatistiklerini bul ¦ Matematik I kayıtlarının sayısını, ortalamasını ve en yükseğini bul ¦ Programlama kayıtlarının sayısını, ortalamasını ve en yükseğini bul}}
 > Gruplama ders koduna göre yapılır; ad da SELECT'te olduğu için GROUP BY'a eklenir.
 
 ? klasik
@@ -218,12 +218,12 @@ Bir sütunda NULL değeri olan satırlar `WHERE sutun = NULL` koşuluyla seçile
 
 ? klasik
 Ogrenci(no, ad, bolum, sinif, gno) tablosu: (1, Ayşe, BM, 2, 3.40), (2, Mehmet, BM, 3, 2.75), (3, Zeynep, EE, 2, 3.85), (4, Can, EE, 1, 2.10), (5, Elif, BM, 1, 3.10), (6, Burak, MAK, 3, 2.95). Ders(kod, ad, kredi) tablosu: (BM101, Programlama, 4), (MAT101, Matematik I, 5), (FIZ101, Fizik I, 4), (BM201, Veri Yapıları, 3). Kayit(no, kod, notu) tablosu: (1, BM101, 85), (1, MAT101, 72), (2, BM101, 64), (2, BM201, 55), (3, MAT101, 95), (3, FIZ101, 88), (4, FIZ101, 45), (5, BM101, 78), (5, MAT101, 60), (6, MAT101, 70). Bu tablolara göre her öğrencinin aldığı derslerin toplam kredisini bulan üç tablolu JOIN sorgusunu yazınız ve sonucu toplam krediye göre azalan sırada veriniz.
-= `SELECT o.ad, SUM(d.kredi) FROM Ogrenci o JOIN Kayit k ON o.no = k.no JOIN Ders d ON d.kod = k.kod GROUP BY o.no, o.ad ORDER BY SUM(d.kredi) DESC;` Ayşe: BM101 4 + MAT101 5 = 9; Elif: 4 + 5 = 9; Zeynep: MAT101 5 + FIZ101 4 = 9; Mehmet: BM101 4 + BM201 3 = 7; Burak: MAT101 5; Can: FIZ101 4. Sonuç: Ayşe 9, Elif 9, Zeynep 9, Mehmet 7, Burak 5, Can 4. Puanlama: iki JOIN 4, gruplama 2, sonuç 4.
+= `SELECT o.ad, SUM(d.kredi) FROM Ogrenci o JOIN Kayit k ON o.no = k.no JOIN Ders d ON d.kod = k.kod GROUP BY o.no, o.ad ORDER BY SUM(d.kredi) DESC;` Ayşe: BM101 4 + MAT101 5 = 9; Elif: 4 + 5 = 9; Zeynep: MAT101 5 + FIZ101 4 = 9; Mehmet: BM101 4 + BM201 3 = 7; Burak: MAT101 5; Can: FIZ101 4. Sonuç: Ayşe 9, Elif 9, Zeynep 9, Mehmet 7, Burak 5, Can 4. Puanlama: iki JOIN 4, gruplama 2, sonuç 4. {{neden: Üç tabloyu birleştirip öğrenciye göre grupla ve Ayşe'nin kredilerini topla ¦ Elif'in aldığı derslerin kredilerini topla ¦ Zeynep'in aldığı derslerin kredilerini topla ¦ Kalan öğrencilerin aldığı derslerin kredilerini topla}}
 > Eşit değerlerin sırası için ek bir ORDER BY sütunu (ör. ad) verilmelidir.
 
 ? klasik
 Ogrenci(no, ad, bolum, sinif, gno) tablosu: (1, Ayşe, BM, 2, 3.40), (2, Mehmet, BM, 3, 2.75), (3, Zeynep, EE, 2, 3.85), (4, Can, EE, 1, 2.10), (5, Elif, BM, 1, 3.10), (6, Burak, MAK, 3, 2.95). Ders(kod, ad, kredi) tablosu: (BM101, Programlama, 4), (MAT101, Matematik I, 5), (FIZ101, Fizik I, 4), (BM201, Veri Yapıları, 3). Kayit(no, kod, notu) tablosu: (1, BM101, 85), (1, MAT101, 72), (2, BM101, 64), (2, BM201, 55), (3, MAT101, 95), (3, FIZ101, 88), (4, FIZ101, 45), (5, BM101, 78), (5, MAT101, 60), (6, MAT101, 70). Bu tablolara göre her öğrencinin kredi ağırlıklı not ortalamasını (Σ notu · kredi / Σ kredi) hesaplayan sorguyu yazınız. Ayşe, Mehmet ve Zeynep için sonucu elle hesaplayınız.
-= `SELECT o.ad, SUM(k.notu * d.kredi) * 1.0 / SUM(d.kredi) FROM Ogrenci o JOIN Kayit k ON o.no = k.no JOIN Ders d ON d.kod = k.kod GROUP BY o.no, o.ad;` Ayşe: (85 · 4 + 72 · 5)/9 = (340 + 360)/9 = 700/9 ≈ 77.78. Mehmet: (64 · 4 + 55 · 3)/7 = (256 + 165)/7 = 421/7 ≈ 60.14. Zeynep: (95 · 5 + 88 · 4)/9 = (475 + 352)/9 = 827/9 ≈ 91.89. Puanlama: sorgu 4, üç hesap 2'şer.
+= `SELECT o.ad, SUM(k.notu * d.kredi) * 1.0 / SUM(d.kredi) FROM Ogrenci o JOIN Kayit k ON o.no = k.no JOIN Ders d ON d.kod = k.kod GROUP BY o.no, o.ad;` Ayşe: (85 · 4 + 72 · 5)/9 = (340 + 360)/9 = 700/9 ≈ 77.78. Mehmet: (64 · 4 + 55 · 3)/7 = (256 + 165)/7 = 421/7 ≈ 60.14. Zeynep: (95 · 5 + 88 · 4)/9 = (475 + 352)/9 = 827/9 ≈ 91.89. Puanlama: sorgu 4, üç hesap 2'şer. {{neden: Not ve kredi çarpımlarının toplamını toplam krediye böl ¦ Mehmet için ağırlıklı not toplamını toplam kredisine böl ¦ Zeynep için ağırlıklı not toplamını toplam kredisine böl}}
 > 1.0 ile çarpmak, bazı VTYS'lerde tam sayı bölmesini önler.
 
 ? klasik
@@ -259,5 +259,5 @@ Ogrenci(no, ad, bolum, sinif, gno) tablosu: (1, Ayşe, BM, 2, 3.40), (2, Mehmet,
 
 ? klasik
 Ogrenci(no, ad, bolum, sinif, gno) tablosu: (1, Ayşe, BM, 2, 3.40), (2, Mehmet, BM, 3, 2.75), (3, Zeynep, EE, 2, 3.85), (4, Can, EE, 1, 2.10), (5, Elif, BM, 1, 3.10), (6, Burak, MAK, 3, 2.95). Ders(kod, ad, kredi) tablosu: (BM101, Programlama, 4), (MAT101, Matematik I, 5), (FIZ101, Fizik I, 4), (BM201, Veri Yapıları, 3). Bu iki tablo `SELECT * FROM Ogrenci, Ders;` ile JOIN koşulu olmadan birleştirilirse kaç satır ve kaç sütun döner? Bu sonucun neden genellikle hatalı olduğunu açıklayınız. Ogrenci tablosu 20.000, Ders tablosu 500 satır olsaydı satır sayısı ne olurdu?
-= Kartezyen çarpım: her öğrenci her dersle eşleşir ⇒ 6 · 4 = 24 satır; sütun sayısı 5 + 3 = 8. Satırlar arasında anlamlı bir ilişki yoktur (öğrencinin almadığı derslerle de eşleşir); doğru sonuç için Kayit tablosu üzerinden ON koşuluyla birleştirme gerekir. 20.000 · 500 = 10.000.000 satır ⇒ hem yanlış hem çok maliyetli bir sorgu olur. Puanlama: satır ve sütun 4, açıklama 3, büyük örnek 3.
+= Kartezyen çarpım: her öğrenci her dersle eşleşir ⇒ 6 · 4 = 24 satır; sütun sayısı 5 + 3 = 8. Satırlar arasında anlamlı bir ilişki yoktur (öğrencinin almadığı derslerle de eşleşir); doğru sonuç için Kayit tablosu üzerinden ON koşuluyla birleştirme gerekir. 20.000 · 500 = 10.000.000 satır ⇒ hem yanlış hem çok maliyetli bir sorgu olur. Puanlama: satır ve sütun 4, açıklama 3, büyük örnek 3. {{neden:  ¦ İki tablonun satır sayılarını çarp ¦ İki tablonun sütun sayılarını topla ¦ Büyük tabloların satır sayılarını çarp ¦ }}
 > JOIN koşulunu unutmak, üretim veritabanlarını yavaşlatan klasik bir hatadır.

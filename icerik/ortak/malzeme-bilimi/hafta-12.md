@@ -105,7 +105,7 @@ M̄_n = 200 000 g/mol olan polietilenin (m = 28,05 g/mol) polimerleşme derecesi
 - 28 050
 - 71 300
 - 5,6×10⁶
-> 200 000/28,05 ≈ 7130.
+> 200 000/28,05 ≈ 7130. {{neden: Sayıca ortalama molekül ağırlığını tekrar birimi ağırlığına böl}}
 
 ? coktan
 Dikdörtgen kesitli seramik numunede (b = 10 mm, d = 5 mm, mesnet aralığı 40 mm) üç nokta eğmede kırılma yükü 300 N'dir. Eğme dayanımı kaçtır?
@@ -114,7 +114,7 @@ Dikdörtgen kesitli seramik numunede (b = 10 mm, d = 5 mm, mesnet aralığı 40 
 * 72 MPa
 - 144 MPa
 - 240 MPa
-> σ = 3FL/(2bd²) = 3·300·40/(2·10·25) = 72 MPa.
+> σ = 3FL/(2bd²) = 3·300·40/(2·10·25) = 72 MPa. {{neden: Dikdörtgen kesitli üç nokta eğme dayanımı bağıntısına verileri yerleştir}}
 
 ? coktan
 Pencere camına Na₂O ve CaO eklenmesinin başlıca amacı nedir?
@@ -146,22 +146,22 @@ Gözeneklilik arttıkça seramiklerin elastisite modülü artar.
 
 ? klasik
 NaCl'nin kristal yapısını açıklayınız (koordinasyon, birim hücre). r_Na = 0,102 nm, r_Cl = 0,181 nm, A_Na = 22,99, A_Cl = 35,45 g/mol için yoğunluğu hesaplayınız.
-= r_K/r_A = 0,102/0,181 ≈ 0,56 ⇒ KS = **6** (sekizyüzlü). Cl⁻ iyonları FCC kafes kurar, Na⁺ sekizyüzlü boşlukları doldurur; birim hücrede **4 Na⁺ + 4 Cl⁻** (n′ = 4). İyonlar kenar boyunca temas eder: a = 2(r_Na + r_Cl) = 0,566 nm. ρ = n′(A_Na + A_Cl)/(a³N_A) = 4·58,44/((0,566×10⁻⁷ cm)³·6,022×10²³) ≈ **2,14 g/cm³**. Puanlama: yapı 2, a 2, ρ formülü ve sonucu 3.
+= r_K/r_A = 0,102/0,181 ≈ 0,56 ⇒ KS = **6** (sekizyüzlü). Cl⁻ iyonları FCC kafes kurar, Na⁺ sekizyüzlü boşlukları doldurur; birim hücrede **4 Na⁺ + 4 Cl⁻** (n′ = 4). İyonlar kenar boyunca temas eder: a = 2(r_Na + r_Cl) = 0,566 nm. ρ = n′(A_Na + A_Cl)/(a³N_A) = 4·58,44/((0,566×10⁻⁷ cm)³·6,022×10²³) ≈ **2,14 g/cm³**. Puanlama: yapı 2, a 2, ρ formülü ve sonucu 3. {{neden: Katyon yarıçapını anyon yarıçapına böl ¦ Yarıçap oranından koordinasyon sayısını ve geometrisini belirle ¦  ¦ Kafes parametresini santimetreye çevirip kuramsal yoğunluk bağıntısına yerleştir}}
 > Ölçülen değer 2,16 g/cm³'tür.
 
 ? klasik
 %5 gözenekli alüminanın (E₀ = 393 GPa) elastisite modülünü hesaplayınız. Gözeneklilik %10'a çıkarsa ne olur?
-= E = E₀(1 − 1,9P + 0,9P²). P = 0,05: E = 393·(1 − 0,095 + 0,00225) = 393·0,907 ≈ **357 GPa**. P = 0,10: E = 393·(1 − 0,19 + 0,009) = 393·0,819 ≈ **322 GPa**. Gözeneklilik iki katına çıkınca E yaklaşık %10 daha düşer; dayanım da gözeneklerin gerilme yığması ve yük taşıyan kesiti azaltması nedeniyle düşer. Puanlama: iki hesap 2×3, yorum 1.
+= E = E₀(1 − 1,9P + 0,9P²). P = 0,05: E = 393·(1 − 0,095 + 0,00225) = 393·0,907 ≈ **357 GPa**. P = 0,10: E = 393·(1 − 0,19 + 0,009) = 393·0,819 ≈ **322 GPa**. Gözeneklilik iki katına çıkınca E yaklaşık %10 daha düşer; dayanım da gözeneklerin gerilme yığması ve yük taşıyan kesiti azaltması nedeniyle düşer. Puanlama: iki hesap 2×3, yorum 1. {{neden: Gözenekliliğin elastisite modülüne etkisi bağıntısını yaz ¦ İlk gözeneklilik oranını bağıntıda yerine koy ¦ İkinci gözeneklilik oranını bağıntıda yerine koy}}
 > Bu yüzden sinterlemede yüksek yoğunluk hedeflenir.
 
 ? klasik
 Bir polimer örneğinde sayıca oranlar x = 0,2 / 0,5 / 0,3 ve molekül ağırlıkları 10 000 / 20 000 / 30 000 g/mol'dür. Sayıca ve ağırlıkça ortalama molekül ağırlıklarını ve çoklu dağılım indeksini bulunuz.
-= M̄_n = Σx_iM_i = 0,2·10 000 + 0,5·20 000 + 0,3·30 000 = **21 000 g/mol**. Kütle oranları w_i = x_iM_i/M̄_n: 2000/21 000 = 0,095; 10 000/21 000 = 0,476; 9000/21 000 = 0,429. M̄_w = Σw_iM_i = 0,095·10 000 + 0,476·20 000 + 0,429·30 000 ≈ **23 300 g/mol**. İndeks = 23 300/21 000 ≈ **1,11**. Puanlama: M̄_n 2, w_i 2, M̄_w 2, indeks 1.
+= M̄_n = Σx_iM_i = 0,2·10 000 + 0,5·20 000 + 0,3·30 000 = **21 000 g/mol**. Kütle oranları w_i = x_iM_i/M̄_n: 2000/21 000 = 0,095; 10 000/21 000 = 0,476; 9000/21 000 = 0,429. M̄_w = Σw_iM_i = 0,095·10 000 + 0,476·20 000 + 0,429·30 000 ≈ **23 300 g/mol**. İndeks = 23 300/21 000 ≈ **1,11**. Puanlama: M̄_n 2, w_i 2, M̄_w 2, indeks 1. {{neden: Sayıca oranlarla molekül ağırlıklarını çarpıp topla ¦ İlk fraksiyonun kütle katkısını M̄_n'e böl ¦ İkinci fraksiyonun kütle katkısını M̄_n'e böl ¦ Üçüncü fraksiyonun kütle katkısını M̄_n'e böl ¦ Kütle oranlarıyla molekül ağırlıklarını çarpıp topla ¦ Çoklu dağılım indeksi için M̄_w değerini M̄_n'e böl}}
 > İndeks 1'e yakınsa zincir uzunlukları birbirine yakındır.
 
 ? klasik
 Bir polietilen örneğinin yoğunluğu 0,925 g/cm³'tür. Tamamen kristal PE 0,998, tamamen amorf PE 0,870 g/cm³ yoğunluktaysa kristallik yüzdesini bulunuz.
-= Kristallik % = ρ_c(ρ_s − ρ_a)/[ρ_s(ρ_c − ρ_a)] × 100 = 0,998·(0,925 − 0,870)/[0,925·(0,998 − 0,870)] × 100 = 0,998·0,055/(0,925·0,128) × 100 = 0,05489/0,1184 × 100 ≈ **%46**. Puanlama: formül 3, yerine koyma 2, sonuç 2.
+= Kristallik % = ρ_c(ρ_s − ρ_a)/[ρ_s(ρ_c − ρ_a)] × 100 = 0,998·(0,925 − 0,870)/[0,925·(0,998 − 0,870)] × 100 = 0,998·0,055/(0,925·0,128) × 100 = 0,05489/0,1184 × 100 ≈ **%46**. Puanlama: formül 3, yerine koyma 2, sonuç 2. {{neden: Yoğunluktan kristallik yüzdesi bağıntısına verilen yoğunlukları yerleştir}}
 > Bu değer dallanmış LDPE için tipiktir.
 
 ? klasik
@@ -197,7 +197,7 @@ CsCl'de r_Cs/r_Cl ≈ 0,94'tür. Koordinasyon sayısı ve yapı nasıldır?
 * 0,925
 - 0,950
 - 0,998
-> Bir önceki hesabın tersi: ρ_s = ρ_cρ_a/(ρ_c − f(ρ_c − ρ_a)) ≈ 0,925.
+> Bir önceki hesabın tersi: ρ_s = ρ_cρ_a/(ρ_c − f(ρ_c − ρ_a)) ≈ 0,925. {{neden: Kristallik bağıntısından örnek yoğunluğu ρ_s'yi çek}}
 
 ? coktan
 M̄_n = 104 150 g/mol olan polistirenin (C₈H₈ tekrar birimi) polimerleşme derecesi kaçtır?
@@ -206,11 +206,11 @@ M̄_n = 104 150 g/mol olan polistirenin (C₈H₈ tekrar birimi) polimerleşme d
 - 8000
 - 10 415
 - 104 150
-> m = 8·12,011 + 8·1,008 = 104,15 g/mol.
+> m = 8·12,011 + 8·1,008 = 104,15 g/mol. {{neden: Tekrar biriminin mol kütlesini atom ağırlıklarından topla}}
 
 ? klasik
 Dairesel kesitli bir seramik çubuk (R = 2,5 mm) mesnet aralığı 50 mm olan üç nokta eğme deneyinde 500 N'da kırılıyor. Eğme dayanımını bulunuz. Aynı malzemeden 10 kat hacimli bir parçanın dayanımı hakkında ne söylenebilir?
-= σ_fs = F_fL/(πR³) = 500·50/(π·2,5³) = 25 000/49,09 ≈ **509 MPa**. Seramiklerde dayanım **en büyük kusura** bağlıdır; hacim büyüdükçe kritik büyüklükte bir kusur bulunma olasılığı artar ⇒ büyük parçanın **ortalama dayanımı daha düşük** ve saçılması belirgindir (Weibull istatistiği). Tasarımda olasılıksal yaklaşım ve tahribatsız muayene gerekir. Puanlama: hesap 4, boyut etkisi 3.
+= σ_fs = F_fL/(πR³) = 500·50/(π·2,5³) = 25 000/49,09 ≈ **509 MPa**. Seramiklerde dayanım **en büyük kusura** bağlıdır; hacim büyüdükçe kritik büyüklükte bir kusur bulunma olasılığı artar ⇒ büyük parçanın **ortalama dayanımı daha düşük** ve saçılması belirgindir (Weibull istatistiği). Tasarımda olasılıksal yaklaşım ve tahribatsız muayene gerekir. Puanlama: hesap 4, boyut etkisi 3. {{neden: Dairesel kesitli üç nokta eğme dayanımı bağıntısına verileri yerleştir}}
 > Bu yüzden seramik dayanımı tek bir değer değil, dağılım olarak verilir.
 
 ? klasik
@@ -225,7 +225,7 @@ Bir termoplastiğin özelliklerine molekül ağırlığının, dallanmanın ve �
 
 ? klasik
 PS ve PE'yi camsı geçiş sıcaklıklarına göre karşılaştırarak oda sıcaklığındaki davranışlarını açıklayınız. Neden PS bardak kırılgan, PE poşet esnektir?
-= **PS** (polistiren): büyük ve sert **fenil yan grubu** zincir dönmesini zorlaştırır ⇒ T_g ≈ 100 °C, oda sıcaklığı T_g'nin **çok altında**; ayrıca ataktik olduğu için amorftur ⇒ **camsı, sert, gevrek** (kırılgan bardak). **PE**: basit –CH₂– zinciri, çok esnek ⇒ T_g oda sıcaklığının **çok altında** (≈ −100 °C ve altı); amorf bölgeler oda sıcaklığında kauçuksu, kristal bölgeler dayanım verir ⇒ **esnek ve tok** (poşet, film). Puanlama: PS yapı ve T_g 3, PE yapı ve T_g 3, sonuç 1.
+= **PS** (polistiren): büyük ve sert **fenil yan grubu** zincir dönmesini zorlaştırır ⇒ T_g ≈ 100 °C, oda sıcaklığı T_g'nin **çok altında**; ayrıca ataktik olduğu için amorftur ⇒ **camsı, sert, gevrek** (kırılgan bardak). **PE**: basit –CH₂– zinciri, çok esnek ⇒ T_g oda sıcaklığının **çok altında** (≈ −100 °C ve altı); amorf bölgeler oda sıcaklığında kauçuksu, kristal bölgeler dayanım verir ⇒ **esnek ve tok** (poşet, film). Puanlama: PS yapı ve T_g 3, PE yapı ve T_g 3, sonuç 1. {{neden: -}}
 > PS'ye kauçuk fazı katılarak darbe dayanımı artırılır (HIPS).
 
 ? klasik
@@ -240,12 +240,12 @@ Elastomerlerin yüksek elastik uzama gösterme nedenini zincir yapısı ve entro
 
 ? klasik
 İyon yarıçapları oranının koordinasyon sayısını neden belirlediğini açıklayınız. r_K/r_A = 0,30 ve 0,60 olan iki seramikte katyonun koordinasyon sayılarını ve düzenlerini yazınız.
-= Kararlı yapı için katyon, çevresindeki **anyonların hepsine temas etmeli**; anyonlar birbirine değip katyondan uzaklaşırsa yapı kararsızlaşır. Katyon büyüdükçe çevresine daha çok anyon sığar; her koordinasyon için anyonların katyona değdiği **en küçük r_K/r_A** geometriden bulunur (4 için 0,225; 6 için 0,414; 8 için 0,732). r_K/r_A = **0,30** ⇒ 0,225–0,414 aralığı ⇒ KS = **4, dörtyüzlü** (ZnS benzeri). r_K/r_A = **0,60** ⇒ 0,414–0,732 aralığı ⇒ KS = **6, sekizyüzlü** (NaCl benzeri). Puanlama: temas ilkesi 3, iki sonuç 2×2.
+= Kararlı yapı için katyon, çevresindeki **anyonların hepsine temas etmeli**; anyonlar birbirine değip katyondan uzaklaşırsa yapı kararsızlaşır. Katyon büyüdükçe çevresine daha çok anyon sığar; her koordinasyon için anyonların katyona değdiği **en küçük r_K/r_A** geometriden bulunur (4 için 0,225; 6 için 0,414; 8 için 0,732). r_K/r_A = **0,30** ⇒ 0,225–0,414 aralığı ⇒ KS = **4, dörtyüzlü** (ZnS benzeri). r_K/r_A = **0,60** ⇒ 0,414–0,732 aralığı ⇒ KS = **6, sekizyüzlü** (NaCl benzeri). Puanlama: temas ilkesi 3, iki sonuç 2×2. {{neden:  ¦ Verilen yarıçap oranını kritik sınır aralıklarıyla eşleştir ¦ Bu aralığa karşılık gelen koordinasyon sayısını yaz ¦  ¦ İkinci yarıçap oranını kritik sınır aralıklarıyla eşleştir ¦ Bu aralığa karşılık gelen koordinasyon sayısını yaz}}
 > Ayrıca kristalin elektriksel olarak nötr olması gerekir.
 
 ? klasik
 PVC'nin tekrar birimi C₂H₃Cl'dir (A_C = 12,011; A_H = 1,008; A_Cl = 35,45). M̄_n = 100 000 g/mol için polimerleşme derecesini bulunuz. Cl yan grubunun PVC'nin T_g'sine PE'ye göre etkisini yorumlayınız.
-= m = 2·12,011 + 3·1,008 + 35,45 = **62,50 g/mol**. DP = 100 000/62,50 = **1600**. Cl atomu PE'deki H'ye göre **büyük ve polar** bir yan gruptur: zincir dönmesini zorlaştırır ve zincirler arası dipol çekimi oluşturur ⇒ PVC'nin T_g'si (~80 °C) PE'ninkinden çok **yüksektir**; bu yüzden saf PVC oda sıcaklığında serttir (boru), esnek ürünler için **plastikleştirici** katılır. Puanlama: m 2, DP 2, T_g yorumu 3.
+= m = 2·12,011 + 3·1,008 + 35,45 = **62,50 g/mol**. DP = 100 000/62,50 = **1600**. Cl atomu PE'deki H'ye göre **büyük ve polar** bir yan gruptur: zincir dönmesini zorlaştırır ve zincirler arası dipol çekimi oluşturur ⇒ PVC'nin T_g'si (~80 °C) PE'ninkinden çok **yüksektir**; bu yüzden saf PVC oda sıcaklığında serttir (boru), esnek ürünler için **plastikleştirici** katılır. Puanlama: m 2, DP 2, T_g yorumu 3. {{neden: Tekrar biriminin mol kütlesini atom ağırlıklarından topla ¦ Sayıca ortalama molekül ağırlığını tekrar birimi kütlesine böl}}
 > Plastikleştirici, zincirler arasına girip T_g'yi düşürür.
 
 ? klasik

@@ -97,7 +97,7 @@ Güneş yükü olmayan bir dökümhanede doğal yaş termometre sıcaklığı 26
 * 30,2 °C
 - 33,0 °C
 - 40,0 °C
-> WBGT = 0,7 × 26 + 0,3 × 40 = 30,2 °C.
+> WBGT = 0,7 × 26 + 0,3 × 40 = 30,2 °C. {{neden: Güneş yükü olmayan iç mekân WBGT katsayılarıyla sıcaklıkları ağırlıklandır}}
 
 ? coktan
 Işık şiddeti 1000 cd olan bir lamba, 2 m uzaklıktaki yüzeyi dik olarak aydınlatmaktadır. Aydınlık düzeyi kaç lükstür?
@@ -106,7 +106,7 @@ Işık şiddeti 1000 cd olan bir lamba, 2 m uzaklıktaki yüzeyi dik olarak ayd�
 - 500
 - 1000
 - 2000
-> E = I / d² = 1000 / 4 = 250 lx.
+> E = I / d² = 1000 / 4 = 250 lx. {{neden: Dik aydınlanma için ışık şiddetini uzaklığın karesine böl}}
 
 ? coktan
 Toplam vücut direnci yaklaşık 1000 Ω olan bir kişi 230 V'a dokunursa vücudundan geçen akım yaklaşık ne kadardır?
@@ -115,7 +115,7 @@ Toplam vücut direnci yaklaşık 1000 Ω olan bir kişi 230 V'a dokunursa vücud
 * 230 mA
 - 2,3 A
 - 23 A
-> I = U / R = 230 / 1000 = 0,23 A; ölümcül olabilecek düzeydedir.
+> I = U / R = 230 / 1000 = 0,23 A; ölümcül olabilecek düzeydedir. {{neden: Ohm yasasıyla gerilimi vücut direncine bölerek akımı bul}}
 
 ? coktan
 Noktasal bir gama kaynağından 1 m uzaklıkta doz hızı 20 birimdir. 3 m uzaklıkta doz hızı yaklaşık kaçtır?
@@ -157,7 +157,7 @@ Sıcak ortamlarda çalışan işçiler için mühendislik, idari ve kişisel ön
 
 ? klasik
 Bir radyografi kaynağından 1 m uzaklıkta doz hızı 20 birimdir. (a) 2 m'de doz hızı nedir? (b) 1 m'de, araya 3 yarı değer kalınlığında kurşun konursa doz hızı nedir?
-= (a) 20 × (1/2)² = **5 birim**. (b) 20 / 2³ = **2,5 birim**. Puanlama: (a) 3, (b) 3.
+= (a) 20 × (1/2)² = **5 birim**. (b) 20 / 2³ = **2,5 birim**. Puanlama: (a) 3, (b) 3. {{neden: Ters kare yasasıyla uzaklık iki katına çıkınca doz hızını azalt ¦ Her yarı değer kalınlığında doz hızını yarıya düşür}}
 > Mesafe ve zırhlama birlikte kullanıldığında etkileri çarpımsaldır.
 
 ? klasik
@@ -194,7 +194,7 @@ Güneş altında çalışılan bir şantiyede T_nw = 25 °C, T_g = 45 °C, T_a =
 - 31,0 °C
 - 33,5 °C
 - 34,1 °C
-> Dış mekân: 0,7 × 25 + 0,2 × 45 + 0,1 × 32 = 17,5 + 9 + 3,2 = 29,7 °C.
+> Dış mekân: 0,7 × 25 + 0,2 × 45 + 0,1 × 32 = 17,5 + 9 + 3,2 = 29,7 °C. {{neden: Güneşli dış mekân WBGT katsayılarıyla üç sıcaklığı ağırlıklandır}}
 
 ? coktan
 Bir lamba tezgâhtan 2,5 m yükseklikte olup tezgâhta 128 lx aydınlık düzeyi sağlamaktadır. Lambanın ışık şiddeti ve lamba 1,25 m'ye indirilirse oluşacak aydınlık düzeyi sırasıyla nedir?
@@ -203,7 +203,7 @@ Bir lamba tezgâhtan 2,5 m yükseklikte olup tezgâhta 128 lx aydınlık düzeyi
 - 800 cd ve 256 lx
 - 512 cd ve 800 lx
 - 320 cd ve 512 lx
-> I = E × d² = 128 × 6,25 = 800 cd; 1,25 m'de E = 800 / 1,5625 = 512 lx.
+> I = E × d² = 128 × 6,25 = 800 cd; 1,25 m'de E = 800 / 1,5625 = 512 lx. {{neden: Ters kare bağıntısında aydınlık düzeyini uzaklığın karesiyle çarp ¦ Bulunan ışık şiddetini yeni uzaklığın karesine böl}}
 
 ? coktan
 Islak bir kazan içinde çalışacak bir işçiye elektrikli el aleti verilecektir. Elektrik güvenliği açısından en uygun çözüm hangisidir?
@@ -221,7 +221,7 @@ Bir çalışan 230 V'luk bir hatta dokunmuştur; kuru deri ve yalıtkan ayakkab�
 - 46 mA ve 23 mA; iki durum benzer tehlikededir
 - 0,46 mA ve 2,3 mA; her iki durum da hissedilmez
 - 230 mA ve 4,6 mA; kuru durum ölümcüldür
-> 230/50.000 = 4,6 mA; 230/1000 = 230 mA. Direnç düştükçe akım ve tehlike büyür.
+> 230/50.000 = 4,6 mA; 230/1000 = 230 mA. Direnç düştükçe akım ve tehlike büyür. {{neden: Kuru ortamda Ohm yasasıyla gerilimi toplam dirence böl ¦ Islak ortamda Ohm yasasıyla gerilimi toplam dirence böl}}
 
 ? coktan
 Bir kaynaktan 2 m uzaklıkta doz hızı 8 birimdir. Doz hızını 2 birime indirmek için yalnızca mesafe kullanılacaksa çalışan kaynaktan en az ne kadar uzakta olmalıdır?

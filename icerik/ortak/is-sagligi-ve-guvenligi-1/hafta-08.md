@@ -97,7 +97,7 @@ Bir çalışan 91 dB(A) gürültüde günde 2 saat çalışmakta, günün geri k
 * 85 dB(A)
 - 88 dB(A)
 - 91 dB(A)
-> 91 + 10 log (2/8) = 91 − 6 ≈ 85 dB(A).
+> 91 + 10 log (2/8) = 91 − 6 ≈ 85 dB(A). {{neden: Maruziyet süresini referans süreye oranlayıp logaritmik düzeltme ekle}}
 
 ? coktan
 90 dB(A) ve 80 dB(A) düzeyindeki iki makine aynı anda çalışmaktadır. Toplam ses düzeyi yaklaşık kaçtır?
@@ -115,7 +115,7 @@ Dört adet 88 dB(A) düzeyinde makine aynı anda çalışmaktadır. Toplam ses d
 * 94 dB(A)
 - 98 dB(A)
 - 352 dB(A)
-> 88 + 10 log 4 ≈ 94 dB(A).
+> 88 + 10 log 4 ≈ 94 dB(A). {{neden: Özdeş kaynak sayısının logaritmik katkısını tekil düzeye ekle}}
 
 ? coktan
 İvmesi 5 m/s² olan bir kırıcıyla günde 2 saat çalışan bir işçinin A(8) değeri nedir?
@@ -124,7 +124,7 @@ Dört adet 88 dB(A) düzeyinde makine aynı anda çalışmaktadır. Toplam ses d
 - 3,5 m/s²
 - 5 m/s²
 - 10 m/s²
-> A(8) = 5 × √(2/8) = 2,5 m/s².
+> A(8) = 5 × √(2/8) = 2,5 m/s². {{neden: İvmeyi maruziyet süresinin referans süreye oranının kareköküyle çarp}}
 
 ? coktan
 Gürültü Yönetmeliği'ne göre kulak koruyucunun sağladığı koruma hangi değerin uygulanmasında hesaba katılır?
@@ -143,7 +143,7 @@ Eşit enerji ilkesine göre ses düzeyi 3 dB arttığında aynı günlük maruzi
 ? dy
 Serbest alanda noktasal bir kaynaktan uzaklık iki katına çıktığında ses düzeyi yaklaşık 6 dB azalır.
 = doğru
-> L₂ = L₁ − 20 log (r₂/r₁); 20 log 2 ≈ 6 dB.
+> L₂ = L₁ − 20 log (r₂/r₁); 20 log 2 ≈ 6 dB. {{neden: Serbest alanda noktasal kaynak için uzaklık zayıflaması bağıntısını yaz ¦ Uzaklık iki katına çıktığında oluşan desibel azalmasını belirle}}
 
 ? dy
 Üst eylem değeri aşıldığında kulak koruyucuların yalnızca kullanıma hazır bulundurulması yeterlidir; kullanılması zorunlu değildir.
@@ -152,17 +152,17 @@ Serbest alanda noktasal bir kaynaktan uzaklık iki katına çıktığında ses d
 
 ? klasik
 Üç makine sırasıyla 85, 88 ve 91 dB(A) gürültü üretmektedir. Toplam ses düzeyini hesaplayınız. En sessiz makine tamamen kaldırılırsa toplam ne olur? Yorumlayınız.
-= L = 10 log (10^8,5 + 10^8,8 + 10^9,1) ≈ **93,4 dB(A)**. 85 dB(A) kaldırılırsa L = 10 log (10^8,8 + 10^9,1) ≈ **92,8 dB(A)**. En sessiz makinenin kaldırılması toplamı yalnızca yaklaşık 0,6 dB azaltır; gürültü azaltmaya en gürültülü kaynaktan başlanmalıdır. Puanlama: toplam 2, ikinci hesap 2, yorum 2.
+= L = 10 log (10^8,5 + 10^8,8 + 10^9,1) ≈ **93,4 dB(A)**. 85 dB(A) kaldırılırsa L = 10 log (10^8,8 + 10^9,1) ≈ **92,8 dB(A)**. En sessiz makinenin kaldırılması toplamı yalnızca yaklaşık 0,6 dB azaltır; gürültü azaltmaya en gürültülü kaynaktan başlanmalıdır. Puanlama: toplam 2, ikinci hesap 2, yorum 2. {{neden: Üç kaynağın ses düzeylerini logaritmik toplama kuralıyla birleştir ¦ Kalan iki kaynağın ses düzeylerini logaritmik olarak topla}}
 > Logaritmik toplamada baskın kaynak belirleyicidir.
 
 ? klasik
 Bir çalışan günde 2 saat 90 dB(A), 6 saat 80 dB(A) gürültüye maruz kalmaktadır. L_EX,8h değerini hesaplayınız ve Gürültü Yönetmeliği'ne göre yükümlülükleri belirtiniz.
-= L_EX,8h = 10 log [(2 × 10⁹ + 6 × 10⁸)/8] = 10 log (3,25 × 10⁸) ≈ **85,1 dB(A)**. Üst eylem değeri (85) aşılmış, sınır değer (87) aşılmamıştır. Yükümlülükler: teknik ve organizasyonel önlem programı, kulak koruyucu kullanımının sağlanması ve denetimi, alanın işaretlenmesi ve erişim sınırlaması, sağlık gözetimi (işitme testleri), bilgilendirme ve eğitim. Puanlama: hesap 3, yükümlülükler 3.
+= L_EX,8h = 10 log [(2 × 10⁹ + 6 × 10⁸)/8] = 10 log (3,25 × 10⁸) ≈ **85,1 dB(A)**. Üst eylem değeri (85) aşılmış, sınır değer (87) aşılmamıştır. Yükümlülükler: teknik ve organizasyonel önlem programı, kulak koruyucu kullanımının sağlanması ve denetimi, alanın işaretlenmesi ve erişim sınırlaması, sağlık gözetimi (işitme testleri), bilgilendirme ve eğitim. Puanlama: hesap 3, yükümlülükler 3. {{neden: Farklı sürelerdeki gürültü düzeylerini enerji ağırlıklı olarak referans süreye ortala}}
 > Kısa süreli yüksek maruziyet günlük değeri belirgin biçimde artırır.
 
 ? klasik
 94 dB(A) düzeyindeki bir ortamda, başka gürültü maruziyeti olmayan bir çalışanın günlük maruziyetinin 85 dB(A)'yı aşmaması için en fazla kaç saat çalışabileceğini hesaplayınız.
-= T = 8 / 10^((94 − 85)/10) = 8 / 10^0,9 ≈ 8 / 7,94 ≈ **1 saat**. Puanlama: formül 3, sonuç 3.
+= T = 8 / 10^((94 − 85)/10) = 8 / 10^0,9 ≈ 8 / 7,94 ≈ **1 saat**. Puanlama: formül 3, sonuç 3. {{neden: Günlük maruziyet bağıntısından izin verilen maksimum çalışma süresini çek}}
 > Her 3 dB'lik artış süreyi yarıya indirir: 88'de 4, 91'de 2, 94'te yaklaşık 1 saat.
 
 ? klasik
@@ -194,7 +194,7 @@ Bir çalışan günde 1 saat 95 dB(A), 3 saat 85 dB(A) ve 4 saat 75 dB(A) gürü
 - 90,0 dB(A)
 - 95,0 dB(A)
 - 255 dB(A)
-> 10 log [(1 × 10^9,5 + 3 × 10^8,5 + 4 × 10^7,5)/8] ≈ 87,2 dB(A). Sınır değer ortam bazında aşılmıştır; kulak koruyucu etkisi de değerlendirilmelidir.
+> 10 log [(1 × 10^9,5 + 3 × 10^8,5 + 4 × 10^7,5)/8] ≈ 87,2 dB(A). Sınır değer ortam bazında aşılmıştır; kulak koruyucu etkisi de değerlendirilmelidir. {{neden: Üç dönemin gürültü enerjilerini süreyle ağırlıklandırıp referans süreye ortala}}
 
 ? coktan
 İvmesi 1,0 m/s² olan bir iş makinesi koltuğunda bütün vücut titreşimi için eylem değerinin aşılmaması amacıyla günlük maruziyet en fazla kaç saat olmalıdır?
@@ -254,7 +254,7 @@ Bir çalışan günde 4 saat 88 dB(A), 4 saat 82 dB(A) gürültüye maruz kalmak
 
 ? klasik
 Bir inşaat işçisi günde 1,5 saat 10 m/s² ivmeli kırıcı, 2 saat 4 m/s² ivmeli matkap kullanmaktadır. Toplam günlük el-kol titreşim maruziyetini A(8) = √(Σ aᵢ² Tᵢ / 8) bağıntısıyla hesaplayınız ve yorumlayınız.
-= A(8) = √[(10² × 1,5 + 4² × 2)/8] = √[(150 + 32)/8] = √22,75 ≈ **4,77 m/s²**. Eylem değeri (2,5) aşılmış, sınır değere (5) çok yaklaşılmıştır. Önlemler: kırıcı süresinin kısaltılması veya düşük titreşimli kırıcı, rotasyon, alet bakımı, sağlık gözetimi; küçük bir süre artışı bile sınırı aşabilir. Puanlama: hesap 4, yorum 2.
+= A(8) = √[(10² × 1,5 + 4² × 2)/8] = √[(150 + 32)/8] = √22,75 ≈ **4,77 m/s²**. Eylem değeri (2,5) aşılmış, sınır değere (5) çok yaklaşılmıştır. Önlemler: kırıcı süresinin kısaltılması veya düşük titreşimli kırıcı, rotasyon, alet bakımı, sağlık gözetimi; küçük bir süre artışı bile sınırı aşabilir. Puanlama: hesap 4, yorum 2. {{neden: İvme karelerini sürelerle çarpıp topla, referans süreye böl ve karekökünü al}}
 > Birden fazla aletin katkıları enerji olarak toplanır.
 
 ? klasik

@@ -187,7 +187,7 @@ Hastaya 12 ünite kristalize (regüler) insülin ile 20 ünite NPH insülin ayn�
 - 0,20 mL; önce kristalize, sonra NPH
 * 0,32 mL; önce kristalize, sonra NPH
 - 0,32 mL; önce NPH, sonra kristalize
-> Toplam ünite 12 + 20 = 32 ünitedir. U-100'de 1 ünite 0,01 mL olduğundan hacim 32 / 100 = 0,32 mL olur. Önce berrak (kristalize), sonra bulanık (NPH) insülin çekilir; böylece berrak insülinin şişesine NPH bulaşmaz. "0,32 mL; önce NPH" şıkkı hacmi doğru verdiği için çekicidir; ancak sıra yanlıştır.
+> Toplam ünite 12 + 20 = 32 ünitedir. U-100'de 1 ünite 0,01 mL olduğundan hacim 32 / 100 = 0,32 mL olur. Önce berrak (kristalize), sonra bulanık (NPH) insülin çekilir; böylece berrak insülinin şişesine NPH bulaşmaz. "0,32 mL; önce NPH" şıkkı hacmi doğru verdiği için çekicidir; ancak sıra yanlıştır. {{neden: Kristalize ve NPH insülin ünitelerini topla ¦ }}
 
 ? klasik
 Hipotalamus ile hipofiz arasındaki ilişkiyi ön lob ve arka lob için ayrı ayrı adım adım açıklayınız.
@@ -233,7 +233,7 @@ Deri altı insülin enjeksiyon bölgelerini emilim hızına göre sıralayınız
 ? klasik
 Tip 2 diyabetli bir hasta 3 mL'lik U-100 insülin kalemi kullanmaktadır. Günde 3 kez 8 ünite insülin yapmakta ve her enjeksiyondan önce 2 ünitelik akış (güvenlik) testi uygulamaktadır. Kalemin kaç gün yeteceğini adım adım hesaplayınız ve kalemle uygulamada iğnenin deri altında bekletilmesinin gerekçesini yazınız.
 = Hesap (4 puan): (1) Kalemdeki toplam insülin = 3 mL × 100 ünite/mL = 300 ünite. (2) Bir enjeksiyonda harcanan = 8 + 2 = 10 ünite. (3) Günlük harcanan = 10 × 3 = 30 ünite. (4) Süre = 300 / 30 = 10 gün.
-= Gerekçe (2 puan): İğne enjeksiyondan sonra yaklaşık 10 saniye deri altında bekletilir; böylece dozun tamamı deri altına verilir ve iğne çekilince ilacın geri sızması önlenir.
+= Gerekçe (2 puan): İğne enjeksiyondan sonra yaklaşık 10 saniye deri altında bekletilir; böylece dozun tamamı deri altına verilir ve iğne çekilince ilacın geri sızması önlenir. {{neden: Uygulanan doza güvenlik testi ünitesini ekle ¦ Tek enjeksiyon miktarını günlük uygulama sayısıyla çarp ¦ Kalemdeki toplam üniteyi günlük harcanan miktara böl}}
 > Akış testinde harcanan ünitenin hesaba katılmaması sık yapılan hatadır; bu durumda yanlış olarak 300 / 24 = 12,5 gün bulunur. Doğru sonuç 10 gündür.
 
 ## zor
@@ -354,5 +354,5 @@ Hipotalamus-hipofiz-tiroid eksenini negatif geri bildirim üzerinden adım adım
 Bir hastaya U-100 insülin flakonundan (10 mL) sabah 22 ünite, akşam 14 ünite insülin uygulanmaktadır. Her dozun mL cinsinden hacmini ve günlük toplam hacmi hesaplayınız; flakonun kaç tam gün yeteceğini adım adım bulunuz. Ardından sabah ve akşam dozları için enjeksiyon bölgesi seçimini anatomik gerekçesiyle planlayınız.
 = Hacim hesabı (3 puan): U-100'de 1 ünite = 0,01 mL. Sabah 22 / 100 = 0,22 mL; akşam 14 / 100 = 0,14 mL; günlük toplam 0,22 + 0,14 = 0,36 mL (36 ünite).
 = Süre hesabı (3 puan): Flakondaki toplam insülin = 10 × 100 = 1000 ünite. 1000 / 36 = 27,78; tam gün sayısı 27 gündür (27 × 36 = 972 ünite; kalan 28 ünite bir günlük doza yetmez).
-= Bölge planı (2 puan): Emilim farkı nedeniyle her doz için kendi bölgesi sabit tutulur (ör. sabah dozu emilimi hızlı olan karına, akşam dozu uyluğa); her bölgenin içinde sistemli rotasyon yapılır ve enjeksiyonlar birbirinden en az bir parmak eni uzağa yapılır.
+= Bölge planı (2 puan): Emilim farkı nedeniyle her doz için kendi bölgesi sabit tutulur (ör. sabah dozu emilimi hızlı olan karına, akşam dozu uyluğa); her bölgenin içinde sistemli rotasyon yapılır ve enjeksiyonlar birbirinden en az bir parmak eni uzağa yapılır. {{neden: Sabah ünite dozunu mililitre cinsinden hacme çevir ¦ Akşam ünite dozunu mililitre cinsinden hacme çevir ¦ Sabah ve akşam hacimlerini topla}}
 > Açılan flakonun kullanım süresi ürüne göre değişir ve prospektüse uyulur; açılış tarihinin flakona yazılması öğretilir. Tam gün sayısının 27,78 yerine 27 olarak verilmesi gerekir, çünkü 28. günün dozunun tamamı flakonda yoktur.

@@ -179,7 +179,7 @@ Josephus problemini dairesel bağlı listeyle simüle eden kodu yazınız ve n =
 
 ? klasik
 Josephus probleminin özyinelemeli formülünü (J(1) = 0, J(n) = (J(n − 1) + k) mod n) kullanarak n = 7, k = 3 için kazananı hesaplayınız.
-= J(1) = 0; J(2) = (0 + 3) mod 2 = 1; J(3) = (1 + 3) mod 3 = 1; J(4) = (1 + 3) mod 4 = 0; J(5) = (0 + 3) mod 5 = 3; J(6) = (3 + 3) mod 6 = 0; J(7) = (0 + 3) mod 7 = 3. 1'den numaralı kazanan J(7) + 1 = 4. Puanlama: adımlar 7, sonuç 3.
+= J(1) = 0; J(2) = (0 + 3) mod 2 = 1; J(3) = (1 + 3) mod 3 = 1; J(4) = (1 + 3) mod 4 = 0; J(5) = (0 + 3) mod 5 = 3; J(6) = (3 + 3) mod 6 = 0; J(7) = (0 + 3) mod 7 = 3. 1'den numaralı kazanan J(7) + 1 = 4. Puanlama: adımlar 7, sonuç 3. {{neden: Taban koşulunu yaz ¦ Özyineleme formülünde önceki sonucu yerine koy ¦ Özyineleme formülünü bir sonraki n için uygula ¦ Önceki sonucu formülde yerine koyup mod al ¦ Önceki sonucu formülde yerine koyup mod al ¦ Önceki sonucu formülde yerine koyup mod al ¦ Son adım için formülü uygula ¦ Sıfır tabanlı indeksi bir tabanlı numaraya çevir}}
 > Formül O(n) sürer; simülasyon O(n · k).
 
 ? klasik
@@ -201,7 +201,7 @@ n = 10, k = 2 Josephus probleminde kazanan kimdir?
 - 3
 - 9
 - 7
-> k = 2 için n = 2ᵐ + l ⇒ 2l + 1; 10 = 8 + 2 ⇒ 5.
+> k = 2 için n = 2ᵐ + l ⇒ 2l + 1; 10 = 8 + 2 ⇒ 5. {{neden: n sayısını en büyük iki kuvveti ve kalan olarak ayır ¦ Kapalı formülü yaz ve verilen n sayısını parçala ¦ Kalan l değerini kapalı formülde yerine koy}}
 
 ? coktan
 Çift yönlü listede ekleme sırasında `p->sonraki->onceki = d;` satırı unutulursa ne olur?
@@ -265,7 +265,7 @@ Dairesel listede döngünün uzunluğunu (eleman sayısını) bulan fonksiyonu y
 
 ? klasik
 k = 2 için Josephus probleminin kapalı formülünü (n = 2ᵐ + l, 0 ≤ l < 2ᵐ ise kazanan 2l + 1) n = 6, 10 ve 41 için uygulayınız ve n = 6 için simülasyonla doğrulayınız.
-= n = 6 = 4 + 2 ⇒ 2 · 2 + 1 = 5. n = 10 = 8 + 2 ⇒ 5. n = 41 = 32 + 9 ⇒ 19. Simülasyon n = 6, k = 2: çıkarılanlar 2, 4, 6, 3, 1 ⇒ kalan 5. Puanlama: üç formül uygulaması 6, simülasyon 4.
+= n = 6 = 4 + 2 ⇒ 2 · 2 + 1 = 5. n = 10 = 8 + 2 ⇒ 5. n = 41 = 32 + 9 ⇒ 19. Simülasyon n = 6, k = 2: çıkarılanlar 2, 4, 6, 3, 1 ⇒ kalan 5. Puanlama: üç formül uygulaması 6, simülasyon 4. {{neden: n sayısını en büyük iki kuvveti ve kalan olarak yaz ¦ Bulunan l değerini kapalı formülde yerine koy ¦ n sayısını en büyük iki kuvveti ve kalan olarak ayır ¦ Formülü uygula ve sıradaki n değerini parçala ¦ Formülü uygula ve her ikinci kişiyi sırayla ele ¦ Son kalan kişiyi kazanan olarak belirle}}
 > İkinin kuvveti kadar kişi varsa (l = 0) kazanan her zaman 1'dir.
 
 ? klasik

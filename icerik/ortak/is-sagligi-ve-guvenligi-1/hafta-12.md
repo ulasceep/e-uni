@@ -106,7 +106,7 @@ Ellerin yerden yüksekliği V = 15 cm olan bir kaldırmada dikey çarpan (VM) ka
 * 0,82
 - 0,91
 - 1,00
-> VM = 1 − 0,003 × |15 − 75| = 1 − 0,18 = 0,82.
+> VM = 1 − 0,003 × |15 − 75| = 1 − 0,18 = 0,82. {{neden: NIOSH dikey çarpan formülünde V değerini yerine koy}}
 
 ? coktan
 Önerilen ağırlık sınırı (RWL) 20 kg olarak hesaplanan bir işte 10 kg'lık yük kaldırılmaktadır. Kaldırma indeksi (LI) kaçtır?
@@ -152,12 +152,12 @@ Statik çalışma, kan dolaşımını kısıtladığı için dinamik çalışmay
 
 ? klasik
 Bir kaldırma işinde H = 25 cm, V = 75 cm, D = 45 cm, A = 0°, FM = 1 ve CM = 1'dir. RWL'yi hesaplayınız; 20 kg'lık yük için LI'yi bulup yorumlayınız.
-= HM = 1, VM = 1, AM = 1. DM = 0,82 + 4,5 / 45 = 0,82 + 0,10 = 0,92. RWL = 23 × 0,92 ≈ 21,16 kg. LI = 20 / 21,16 ≈ 0,95. LI 1'den küçük olduğundan çalışanların büyük çoğunluğu için risk düşüktür; ancak sınıra yakın olduğu için koşullar değişirse yeniden değerlendirilmelidir. Puanlama: DM 3, RWL 3, LI 2, yorum 2.
+= HM = 1, VM = 1, AM = 1. DM = 0,82 + 4,5 / 45 = 0,82 + 0,10 = 0,92. RWL = 23 × 0,92 ≈ 21,16 kg. LI = 20 / 21,16 ≈ 0,95. LI 1'den küçük olduğundan çalışanların büyük çoğunluğu için risk düşüktür; ancak sınıra yakın olduğu için koşullar değişirse yeniden değerlendirilmelidir. Puanlama: DM 3, RWL 3, LI 2, yorum 2. {{neden: İdeal H, V ve A koşullarında ilgili çarpanları bir al ¦ NIOSH mesafe çarpanı formülünde D değerini yerine koy ¦ Yük sabitini tüm NIOSH çarpanlarıyla çarp ¦ Kaldırılan yük ağırlığını RWL değerine böl}}
 > Kaldırma mesafesi arttıkça DM küçülür.
 
 ? klasik
 Gövdenin 90° döndüğü, diğer tüm koşulların ideal olduğu bir kaldırmada RWL'yi hesaplayınız ve 12 kg'lık yük için LI'yi bulunuz.
-= AM = 1 − 0,0032 × 90 = 1 − 0,288 = 0,712. Diğer çarpanlar 1 olduğundan RWL = 23 × 0,712 ≈ 16,38 kg. LI = 12 / 16,38 ≈ 0,73. LI 1'den küçüktür; yine de gövde dönmesini azaltacak yerleşim önerilir. Puanlama: AM 4, RWL 3, LI ve yorum 3.
+= AM = 1 − 0,0032 × 90 = 1 − 0,288 = 0,712. Diğer çarpanlar 1 olduğundan RWL = 23 × 0,712 ≈ 16,38 kg. LI = 12 / 16,38 ≈ 0,73. LI 1'den küçüktür; yine de gövde dönmesini azaltacak yerleşim önerilir. Puanlama: AM 4, RWL 3, LI ve yorum 3. {{neden: NIOSH asimetri çarpanı formülünde A açısını yerine koy ¦ Yük sabitini AM çarpanıyla çarp ¦ Kaldırılan yük ağırlığını RWL değerine böl}}
 > Asimetri, bel yükünü artıran önemli bir etmendir.
 
 ? klasik
@@ -194,7 +194,7 @@ Bir kaldırmada H = 30 cm, V = 25 cm, D = 50 cm, A = 45°, FM = 0,80 ve CM = 0,9
 * 9,1
 - 11,5
 - 13,2
-> HM = 0,833; VM = 0,85; DM = 0,91; AM = 0,856. RWL = 23 × 0,833 × 0,85 × 0,91 × 0,856 × 0,80 × 0,90 ≈ 9,14 kg.
+> HM = 0,833; VM = 0,85; DM = 0,91; AM = 0,856. RWL = 23 × 0,833 × 0,85 × 0,91 × 0,856 × 0,80 × 0,90 ≈ 9,14 kg. {{neden: NIOSH yatay çarpanını H değeriyle belirle ¦ NIOSH dikey çarpanını V değeriyle belirle ¦ NIOSH mesafe çarpanını D değeriyle belirle ¦ NIOSH asimetri çarpanını A açısıyla belirle ¦ Yük sabitini hesaplanan ve verilen tüm çarpanlarla çarp}}
 
 ? coktan
 Bir NIOSH analizinde çarpanlar şöyle bulunmuştur: HM = 0,50; VM = 0,82; DM = 1,00; AM = 0,90; FM = 0,94; CM = 1,00. İyileştirme öncelikle hangi değişikliğe yönelmelidir?
@@ -212,7 +212,7 @@ Ellerin yerden yüksekliğinin 135 cm ve yatay uzaklığın 50 cm olduğu, diğe
 * 0,85
 - 1,18
 - 1,74
-> HM = 0,50; VM = 1 − 0,003 × 60 = 0,82; RWL = 23 × 0,50 × 0,82 ≈ 9,43 kg; LI = 8 / 9,43 ≈ 0,85.
+> HM = 0,50; VM = 1 − 0,003 × 60 = 0,82; RWL = 23 × 0,50 × 0,82 ≈ 9,43 kg; LI = 8 / 9,43 ≈ 0,85. {{neden: NIOSH yatay çarpanını H değeriyle belirle ¦ NIOSH dikey çarpanı formülünde V sapmasını yerine koy ¦ Yük sabitini HM ve VM çarpanlarıyla çarp ¦ Kaldırılan yük ağırlığını RWL değerine böl}}
 
 ? coktan
 Bir hesaplamada LI = 1,73 bulunmuştur. Aşağıdaki yorumlardan hangisi doğrudur?
@@ -249,17 +249,17 @@ Bir çalışanın bel ağrısında yaş ve fiziksel kondisyon gibi bireysel etme
 
 ? klasik
 Bir depoda 15 kg'lık koli H = 40 cm, V = 50 cm, D = 60 cm, A = 30° koşullarında kaldırılmaktadır; FM = 0,85 ve CM = 0,95'tir. Tüm çarpanları, RWL'yi ve LI'yi hesaplayınız; sonucu yorumlayınız.
-= HM = 25 / 40 = 0,625. VM = 1 − 0,003 × 25 = 0,925. DM = 0,82 + 4,5 / 60 = 0,895. AM = 1 − 0,0032 × 30 = 0,904. RWL = 23 × 0,625 × 0,925 × 0,895 × 0,904 × 0,85 × 0,95 ≈ 8,69 kg. LI = 15 / 8,69 ≈ 1,73. LI 1'den büyük olduğundan iş risklidir; en küçük çarpan HM olduğundan önce yük vücuda yaklaştırılmalı, ardından yükseklik ve gövde dönmesi iyileştirilmelidir. Puanlama: çarpanlar 4, RWL 2, LI 2, yorum 2.
+= HM = 25 / 40 = 0,625. VM = 1 − 0,003 × 25 = 0,925. DM = 0,82 + 4,5 / 60 = 0,895. AM = 1 − 0,0032 × 30 = 0,904. RWL = 23 × 0,625 × 0,925 × 0,895 × 0,904 × 0,85 × 0,95 ≈ 8,69 kg. LI = 15 / 8,69 ≈ 1,73. LI 1'den büyük olduğundan iş risklidir; en küçük çarpan HM olduğundan önce yük vücuda yaklaştırılmalı, ardından yükseklik ve gövde dönmesi iyileştirilmelidir. Puanlama: çarpanlar 4, RWL 2, LI 2, yorum 2. {{neden: NIOSH yatay çarpanı formülünde H değerini yerine koy ¦ NIOSH dikey çarpanı formülünde V sapmasını yerine koy ¦ NIOSH mesafe çarpanı formülünde D değerini yerine koy ¦ NIOSH asimetri çarpanı formülünde A açısını yerine koy ¦ Yük sabitini tüm NIOSH çarpanlarıyla çarp ¦ Kaldırılan yük ağırlığını RWL değerine böl}}
 > Yalnızca H 25 cm'ye indirilirse RWL yaklaşık 13,9 kg'a çıkar.
 
 ? klasik
 Bir kaldırmada H = 40 cm, V = 75 cm, D = 100 cm, A = 0°, FM = 0,75 ve CM = 1'dir. 10 kg'lık yük için RWL ve LI'yi hesaplayınız; iki iyileştirme önerisi getiriniz.
-= HM = 25 / 40 = 0,625; VM = 1; DM = 0,82 + 4,5 / 100 = 0,865; AM = 1. RWL = 23 × 0,625 × 0,865 × 0,75 ≈ 9,33 kg. LI = 10 / 9,33 ≈ 1,07. LI 1'i aştığından iyileştirme gerekir. Öneriler: yükü vücuda yaklaştırmak (H'yi azaltmak); kaldırma mesafesini azaltmak (ör. ara rafa bırakma); kaldırma sıklığını azaltmak veya iş rotasyonu; yükü bölmek; mekanik kaldırma yardımcısı. Puanlama: hesap 6, öneriler 4.
+= HM = 25 / 40 = 0,625; VM = 1; DM = 0,82 + 4,5 / 100 = 0,865; AM = 1. RWL = 23 × 0,625 × 0,865 × 0,75 ≈ 9,33 kg. LI = 10 / 9,33 ≈ 1,07. LI 1'i aştığından iyileştirme gerekir. Öneriler: yükü vücuda yaklaştırmak (H'yi azaltmak); kaldırma mesafesini azaltmak (ör. ara rafa bırakma); kaldırma sıklığını azaltmak veya iş rotasyonu; yükü bölmek; mekanik kaldırma yardımcısı. Puanlama: hesap 6, öneriler 4. {{neden: NIOSH yatay çarpanı formülünde H değerini yerine koy ¦ İdeal dikey yükseklikte VM çarpanını bir al ¦ NIOSH mesafe çarpanı formülünde D değerini yerine koy ¦ Gövde dönmesi olmadığından AM çarpanını bir al ¦ Yük sabitini birden farklı tüm çarpanlarla çarp ¦ Kaldırılan yük ağırlığını RWL değerine böl}}
 > En küçük çarpanlar HM ve FM'dir.
 
 ? klasik
 Aynı işi yapan iki seçenek karşılaştırılmaktadır. A seçeneğinde H = 50 cm ve diğer koşullar ideal; B seçeneğinde V = 15 cm ve diğer koşullar ideal. Her ikisinde 12 kg'lık yük kaldırılmaktadır. Hangi seçenek daha güvenlidir? Hesaplayarak gösteriniz.
-= A: HM = 0,50; RWL = 23 × 0,50 = 11,5 kg; LI = 12 / 11,5 ≈ 1,04. B: VM = 1 − 0,003 × 60 = 0,82; RWL = 23 × 0,82 ≈ 18,86 kg; LI = 12 / 18,86 ≈ 0,64. B seçeneğinde LI 1'in altındadır, A'da ise 1'i aşmaktadır; B daha güvenlidir. Bu örnek yatay uzaklığın RWL üzerindeki etkisinin dikey yükseklikten daha büyük olabileceğini gösterir. Puanlama: A 4, B 4, karşılaştırma 2.
+= A: HM = 0,50; RWL = 23 × 0,50 = 11,5 kg; LI = 12 / 11,5 ≈ 1,04. B: VM = 1 − 0,003 × 60 = 0,82; RWL = 23 × 0,82 ≈ 18,86 kg; LI = 12 / 18,86 ≈ 0,64. B seçeneğinde LI 1'in altındadır, A'da ise 1'i aşmaktadır; B daha güvenlidir. Bu örnek yatay uzaklığın RWL üzerindeki etkisinin dikey yükseklikten daha büyük olabileceğini gösterir. Puanlama: A 4, B 4, karşılaştırma 2. {{neden: A seçeneğinde yatay çarpanı H değeriyle belirle ¦ A seçeneğinde yük sabitini HM ile çarp ¦ A seçeneğinde yük ağırlığını RWL değerine böl ¦ B seçeneğinde dikey çarpanı V sapmasıyla belirle ¦ B seçeneğinde yük sabitini VM ile çarp ¦ B seçeneğinde yük ağırlığını RWL değerine böl}}
 > Yükü vücuda yakın tutmak en etkili ilkelerden biridir.
 
 ? klasik

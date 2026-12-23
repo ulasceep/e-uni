@@ -83,12 +83,12 @@ Sağa dönme (LL durumu için) fonksiyonunu C ile yazınız; yüksekliklerin han
 
 ? klasik
 Boş bir AVL ağacına 30, 10, 20 sırasıyla ekleniyor. Dengesizliğin türünü belirleyip uygulanan dönmeleri adım adım gösteriniz.
-= 30 kök; 10 solunda; 20, 10'un sağına eklenir. 30'da DF = +2, ekleme solunun sağına ⇒ LR. Önce 10'da sola dönme: 30'un solu 20 olur (20'nin solu 10). Sonra 30'da sağa dönme: kök 20, sol 10, sağ 30. Puanlama: durum 3, ilk dönme 3, ikinci dönme 3, sonuç 1.
+= 30 kök; 10 solunda; 20, 10'un sağına eklenir. 30'da DF = +2, ekleme solunun sağına ⇒ LR. Önce 10'da sola dönme: 30'un solu 20 olur (20'nin solu 10). Sonra 30'da sağa dönme: kök 20, sol 10, sağ 30. Puanlama: durum 3, ilk dönme 3, ikinci dönme 3, sonuç 1. {{neden: Denge faktörünü ve ekleme yönünü belirle ¦ Sol alt ağacın sağına ekleme yapıldığından dönme türünü seç}}
 > Dört durumun hepsinde üç düğüm için sonuç aynıdır: ortanca kök olur.
 
 ? klasik
 Bir ikili ağacın AVL olup olmadığını belirlemek için her düğümde hangi iki koşulun kontrol edilmesi gerektiğini yazınız. Kök 10, sol 5 (sol 2), sağ 15 olan ağaç AVL midir?
-= 1) BST özelliği (sol < düğüm < sağ, tüm alt ağaçta). 2) Her düğümde |DF| ≤ 1. Örnek: 10'da sol yükseklik 1, sağ 0 ⇒ DF 1; 5'te DF 1 (sol 2); 2 ve 15'te 0 ⇒ tüm DF'ler ≤ 1 ve BST özelliği sağlanıyor ⇒ AVL'dir. Puanlama: iki koşul 4, DF hesapları 4, sonuç 2.
+= 1) BST özelliği (sol < düğüm < sağ, tüm alt ağaçta). 2) Her düğümde |DF| ≤ 1. Örnek: 10'da sol yükseklik 1, sağ 0 ⇒ DF 1; 5'te DF 1 (sol 2); 2 ve 15'te 0 ⇒ tüm DF'ler ≤ 1 ve BST özelliği sağlanıyor ⇒ AVL'dir. Puanlama: iki koşul 4, DF hesapları 4, sonuç 2. {{neden: AVL denge koşulunu yaz ve kökte alt ağaç yüksekliklerini bul ¦ Her düğümde sol ve sağ yükseklik farkını bul ¦ İki AVL koşulunun da sağlandığını kontrol et ¦ Koşullar sağlandığından sonucu belirt}}
 > Yalnızca denge koşulunu sağlayan ama BST olmayan ağaç AVL değildir.
 
 ? klasik
@@ -132,7 +132,7 @@ Yüksekliği 3 olan bir AVL ağacında en az kaç düğüm bulunur?
 - 8
 - 15
 - 12
-> N(h) = N(h − 1) + N(h − 2) + 1: 1, 2, 4, 7.
+> N(h) = N(h − 1) + N(h − 2) + 1: 1, 2, 4, 7. {{neden: AVL en az düğüm bağıntısını tabandan istenen yüksekliğe yürüt}}
 
 ? coktan
 AVL ağacına bir eklemeden sonra en fazla kaç dengeleme işlemi (tekli veya çiftli dönme) gerekir?
@@ -164,7 +164,7 @@ LR durumunda önce dengesiz düğümün sol çocuğunda sola dönme, sonra denge
 
 ? klasik
 Boş bir AVL ağacına 10, 20, 30, 40, 50, 25 değerlerini sırasıyla ekleyiniz; her dengelemenin yerini ve türünü belirtip son ağacın preorder sırasını yazınız.
-= 10, 20, 30: 10'da RR → 20 (10, 30). 40: 30'un sağına, dengeli. 50: 30'da RR → 20 (10, 40 (30, 50)). 25: 20 → 40 → 30 → sol; 20'de DF = −2 ve 25 < 40 ⇒ RL: 40'ta sağa, 20'de sola. Son ağaç: 30 (20 (10, 25), 40 (−, 50)). Preorder: 30 20 10 25 40 50. Puanlama: üç dengeleme 2'şer, ara ağaçlar 2, preorder 2.
+= 10, 20, 30: 10'da RR → 20 (10, 30). 40: 30'un sağına, dengeli. 50: 30'da RR → 20 (10, 40 (30, 50)). 25: 20 → 40 → 30 → sol; 20'de DF = −2 ve 25 < 40 ⇒ RL: 40'ta sağa, 20'de sola. Son ağaç: 30 (20 (10, 25), 40 (−, 50)). Preorder: 30 20 10 25 40 50. Puanlama: üç dengeleme 2'şer, ara ağaçlar 2, preorder 2. {{neden: Yeni değeri yerleştirip bozulan denge faktörünü bul ¦ Sağ alt ağacın soluna ekleme yapıldığından çift dönme uygula}}
 > Her eklemeden sonra yalnızca eklenen düğümün ataları kontrol edilir.
 
 ? klasik
@@ -174,7 +174,7 @@ Boş bir AVL ağacına 20, 4, 26, 3, 9, 15 değerlerini ekleyiniz; son eklemede 
 
 ? klasik
 Yüksekliği h olan AVL ağacının en az düğüm sayısı için yineleme bağıntısını yazınız ve h = 0, …, 5 için değerleri hesaplayınız. Buradan AVL yüksekliğinin neden O(log n) olduğunu açıklayınız.
-= N(h) = N(h − 1) + N(h − 2) + 1 (kök + bir alt ağaç h − 1, diğeri h − 2 yüksekliğinde), N(0) = 1, N(1) = 2. Değerler: 1, 2, 4, 7, 12, 20. N(h) Fibonacci sayıları gibi üstel büyür (≈ 1,618ʰ); yani n ≥ N(h) olduğundan h ≤ ≈ 1,44 log₂n ⇒ O(log n). Puanlama: bağıntı 3, değerler 4, açıklama 3.
+= N(h) = N(h − 1) + N(h − 2) + 1 (kök + bir alt ağaç h − 1, diğeri h − 2 yüksekliğinde), N(0) = 1, N(1) = 2. Değerler: 1, 2, 4, 7, 12, 20. N(h) Fibonacci sayıları gibi üstel büyür (≈ 1,618ʰ); yani n ≥ N(h) olduğundan h ≤ ≈ 1,44 log₂n ⇒ O(log n). Puanlama: bağıntı 3, değerler 4, açıklama 3. {{neden: En az düğümlü AVL ağacı için yineleme bağıntısını kur ¦ Bağıntıdan değerleri üret ve üstel büyümeden logaritmik sınırı çıkar ¦ Sabit çarpanı atıp yükseklik karmaşıklığını yaz}}
 > En seyrek AVL ağaçları "Fibonacci ağaçları" olarak adlandırılır.
 
 ? klasik
@@ -205,7 +205,7 @@ Yüksekliği 5 olan bir AVL ağacındaki en az düğüm sayısı kaçtır?
 - 20
 - 1000
 - 500 000
-> h < 1,44 log₂(n + 2) ≈ 28,7.
+> h < 1,44 log₂(n + 2) ≈ 28,7. {{neden: AVL yükseklik üst sınır formülünde n değerini yerine koy}}
 
 ? coktan
 Sağa dönmede (z'nin sol çocuğu y) y'nin sağ alt ağacı (T3) nereye taşınır?
@@ -255,7 +255,7 @@ Boş bir AVL ağacına 50, 40, 30, 20, 10 değerlerini sırasıyla ekleyiniz; he
 
 ? klasik
 AVL ağacından silme işleminin eklemeden farkını açıklayınız. Silme sonrası dengesiz düğümde hangi dönmenin yapılacağı nasıl belirlenir?
-= Silme BST gibi yapılır; köke doğru tüm atalarda DF kontrol edilir. Eklemede tek dengeleme alt ağacın eski yüksekliğini geri getirdiğinden yeterlidir; silmede dengeleme alt ağacın yüksekliğini bir azaltabilir ve dengesizlik üst atalara yayılabilir, bu yüzden O(log n) dönme gerekebilir. Durum, dengesiz düğümün daha yüksek çocuğunun DF'sine göre seçilir: DF(z) = +2 ve DF(sol) ≥ 0 ⇒ LL; DF(sol) < 0 ⇒ LR; simetrik olarak −2 için RR/RL. Puanlama: fark 4, birden çok dönme 3, durum seçimi 3.
+= Silme BST gibi yapılır; köke doğru tüm atalarda DF kontrol edilir. Eklemede tek dengeleme alt ağacın eski yüksekliğini geri getirdiğinden yeterlidir; silmede dengeleme alt ağacın yüksekliğini bir azaltabilir ve dengesizlik üst atalara yayılabilir, bu yüzden O(log n) dönme gerekebilir. Durum, dengesiz düğümün daha yüksek çocuğunun DF'sine göre seçilir: DF(z) = +2 ve DF(sol) ≥ 0 ⇒ LL; DF(sol) < 0 ⇒ LR; simetrik olarak −2 için RR/RL. Puanlama: fark 4, birden çok dönme 3, durum seçimi 3. {{neden: Tek dönme durumunu yaz ve negatif sol dengeye geç ¦ Çift dönme durumunu yaz, sağ ağırlıklı durumları simetrik belirle}}
 > Silmede "eklenen değer" olmadığı için durum çocukların denge faktörlerinden belirlenir.
 
 ? klasik

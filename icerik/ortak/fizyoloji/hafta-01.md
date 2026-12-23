@@ -146,7 +146,7 @@ Aşağıdakilerden hangisi hissedilmeyen sıvı kaybını artırmaz?
 - 77
 * 154
 - 308
-> 1 L'de 9 g NaCl vardır: 9/58,5 ≈ 0,154 mol = 154 mmol Na⁺ (ve 154 mmol Cl⁻). 308, Na⁺ ve Cl⁻ birlikte hesaplanan kuramsal osmolaritedir; sodyum miktarı değildir.
+> 1 L'de 9 g NaCl vardır: 9/58,5 ≈ 0,154 mol = 154 mmol Na⁺ (ve 154 mmol Cl⁻). 308, Na⁺ ve Cl⁻ birlikte hesaplanan kuramsal osmolaritedir; sodyum miktarı değildir. {{neden: Yüzde derişimden litredeki kütleyi bul, molekül ağırlığına bölüp milimole çevir}}
 
 ? coktan
 Plazma ile interstisyel sıvının bileşimindeki en belirgin fark hangisidir?
@@ -160,7 +160,7 @@ Plazma ile interstisyel sıvının bileşimindeki en belirgin fark hangisidir?
 ? dy
 Kan glukozu 90 mg/dL olan bir kişide bu değer yaklaşık 5 mmol/L'ye karşılık gelir.
 = doğru
-> 90 mg/dL = 900 mg/L; 900/180 = 5 mmol/L (glukozun molekül ağırlığı yaklaşık 180).
+> 90 mg/dL = 900 mg/L; 900/180 = 5 mmol/L (glukozun molekül ağırlığı yaklaşık 180). {{neden: Derişimi desilitreden litreye çevir ¦ Miligram derişimini glukozun molekül ağırlığına bölerek milimole çevir}}
 
 ? dy
 pH'nin 7,40'tan 6,40'a düşmesi, hidrojen iyonu derişiminin iki kat artması anlamına gelir.
@@ -169,12 +169,12 @@ pH'nin 7,40'tan 6,40'a düşmesi, hidrojen iyonu derişiminin iki kat artması a
 
 ? klasik
 80 kg ağırlığındaki yetişkin bir erkekte toplam vücut suyu, hücre içi sıvı, hücre dışı sıvı, interstisyel sıvı ve plazma hacimlerini "60-40-20 kuralı" ile hesaplayınız.
-= TVS = 80 × 0,60 = 48 L; HİS = 80 × 0,40 = 32 L; HDS = 80 × 0,20 = 16 L; interstisyel = 16 × 3/4 = 12 L; plazma = 16 × 1/4 = 4 L. Puanlama: her doğru hacim 2 puan, toplam 10 puan.
+= TVS = 80 × 0,60 = 48 L; HİS = 80 × 0,40 = 32 L; HDS = 80 × 0,20 = 16 L; interstisyel = 16 × 3/4 = 12 L; plazma = 16 × 1/4 = 4 L. Puanlama: her doğru hacim 2 puan, toplam 10 puan. {{neden: Vücut ağırlığının toplam su oranını al ¦ Vücut ağırlığının hücre içi sıvı oranını al ¦ Vücut ağırlığının hücre dışı sıvı oranını al ¦ Hücre dışı sıvının interstisyel payını al ¦ Hücre dışı sıvının plazma payını al}}
 > Oranlar yaklaşık değerlerdir; kadın, yaşlı ve obez bireylerde TVS oranı daha düşüktür.
 
 ? klasik
 Na⁺ 136 mEq/L, glukoz 180 mg/dL ve BUN 28 mg/dL olan bir hastada plazma osmolalitesini hesaplayınız ve normal sınırla karşılaştırınız.
-= Osmolalite ≈ 2 × 136 + 180/18 + 28/2,8 = 272 + 10 + 10 = 292 mOsm/kg. Normal aralık yaklaşık 275-295 mOsm/kg olduğundan sonuç normal sınırlar içindedir. Puanlama: formül 3, işlem 4, yorum 2, toplam 9 puan.
+= Osmolalite ≈ 2 × 136 + 180/18 + 28/2,8 = 272 + 10 + 10 = 292 mOsm/kg. Normal aralık yaklaşık 275-295 mOsm/kg olduğundan sonuç normal sınırlar içindedir. Puanlama: formül 3, işlem 4, yorum 2, toplam 9 puan. {{neden: Plazma osmolalite formülünde sodyum, glukoz ve BUN değerlerini yerine koy}}
 > Formülde sodyum iki ile çarpılır, çünkü sodyuma eşlik eden anyonlar (Cl⁻, HCO₃⁻) da osmolaliteye katkıda bulunur.
 
 ? klasik
@@ -184,7 +184,7 @@ Hücre dışı sıvı hacmini belirleyen en önemli iyon hangisidir? Gerekçesiy
 
 ? klasik
 Elektronötralite ilkesini açıklayınız. mmol ile mEq arasındaki ilişkiyi bir örnekle gösteriniz.
-= Elektronötralite: her sıvı bölmesinde katyonların toplam elektrik yükü (mEq) anyonların toplam yüküne eşittir; bölmeler elektriksel olarak nötrdür. mEq/L = mmol/L × değerlik. Örnek: 140 mmol/L Na⁺ = 140 mEq/L (tek değerli); 2,5 mmol/L Ca²⁺ = 5 mEq/L (iki değerli). Puanlama: ilke 3, formül 3, doğru örnek 3, toplam 9 puan.
+= Elektronötralite: her sıvı bölmesinde katyonların toplam elektrik yükü (mEq) anyonların toplam yüküne eşittir; bölmeler elektriksel olarak nötrdür. mEq/L = mmol/L × değerlik. Örnek: 140 mmol/L Na⁺ = 140 mEq/L (tek değerli); 2,5 mmol/L Ca²⁺ = 5 mEq/L (iki değerli). Puanlama: ilke 3, formül 3, doğru örnek 3, toplam 9 puan. {{neden: Tek değerli katyonun milimol ve miliekivalan değeri eşittir ¦ İki değerli kalsiyumda milimol değerini değerliğiyle çarp}}
 > Tek değerli iyonlarda mmol ve mEq sayıca eşittir; çok değerli iyonlarda farklıdır.
 
 ? klasik
@@ -247,7 +247,7 @@ Aşağıdaki eşleştirmelerden hangisi yanlıştır?
 - Saatlik idrar 50 mL'dir; poliüri vardır.
 - Değerlendirme için 24 saat beklenmelidir.
 * Saatlik idrar 25 mL'dir; ölçüt 30 mL/saat olduğu için yetersizdir.
-> 100/4 = 25 mL/saat; ölçüt 60 × 0,5 = 30 mL/saat. Çıkış ölçütün altındadır ve bildirilmelidir. 24 saat beklemek erken uyarı fırsatını kaçırır.
+> 100/4 = 25 mL/saat; ölçüt 60 × 0,5 = 30 mL/saat. Çıkış ölçütün altındadır ve bildirilmelidir. 24 saat beklemek erken uyarı fırsatını kaçırır. {{neden: Toplam idrar miktarını geçen süreye bölerek saatlik çıkışı bul ¦ Hasta ağırlığını birim saatlik idrar ölçütüyle çarp}}
 
 ? coktan
 Toplam vücut suyu 42 L olan bir kişiye hızla 1 L saf su verildiği ve suyun tüm bölmelere yeniden dengeli dağıldığı varsayılırsa, bu suyun yaklaşık ne kadarı hücre içine geçer?

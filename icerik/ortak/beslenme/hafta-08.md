@@ -18,7 +18,7 @@ Ağırlığı 110 kg, boyu 168 cm olan bir yetişkinin BKİ'si ve DSÖ sınıfla
 * 39,0 kg/m², Sınıf II obez
 - 41,2 kg/m², Sınıf III obez
 - 65,5 kg/m², Sınıf III obez
-> 1) Boy metreye çevrilir: 1,68 m. 2) Karesi alınır: 1,68 × 1,68 = 2,8224. 3) 110 / 2,8224 = 38,97 ≈ 39,0 kg/m². 4) 35,0–39,9 aralığı Sınıf II obezitedir. En çekici yanlış şık "41,2, Sınıf III"tür; değer 40'a yakın olduğu için Sınıf III sanılabilir, ancak hesaplanan BKİ 40'ın altındadır. 65,5 ise boyun karesi alınmadan (110 / 1,68) yapılan hatalı hesaptır.
+> 1) Boy metreye çevrilir: 1,68 m. 2) Karesi alınır: 1,68 × 1,68 = 2,8224. 3) 110 / 2,8224 = 38,97 ≈ 39,0 kg/m². 4) 35,0–39,9 aralığı Sınıf II obezitedir. En çekici yanlış şık "41,2, Sınıf III"tür; değer 40'a yakın olduğu için Sınıf III sanılabilir, ancak hesaplanan BKİ 40'ın altındadır. 65,5 ise boyun karesi alınmadan (110 / 1,68) yapılan hatalı hesaptır. {{neden:  ¦ Ağırlığı boyun karesine bölerek BKİ değerini bul}}
 
 ? dy
 Android (elma tipi) yağlanma, jinoid (armut tipi) yağlanmaya göre tip 2 diyabet ve kalp-damar hastalıkları açısından daha yüksek risk taşır.
@@ -122,7 +122,7 @@ Günlük enerji alımını gereksiniminin 500 kkal altına indiren bir birey, bu
 - 1,4 kg
 * 1,8 kg
 - 4,0 kg
-> 1) Toplam açık: 500 kkal × 7 gün × 4 hafta = 14 000 kkal. 2) 1 kg yağ dokusu yaklaşık 7700 kkal'dir. 3) 14 000 / 7700 = 1,82 ≈ 1,8 kg. En çekici yanlış şık 4,0 kg'dır; bu sonuç "3500 kkal = 1 kg" hatalı kuralı kullanılarak bulunur (14 000 / 3500 = 4). 0,45 kg ise yalnızca bir haftalık kayıptır.
+> 1) Toplam açık: 500 kkal × 7 gün × 4 hafta = 14 000 kkal. 2) 1 kg yağ dokusu yaklaşık 7700 kkal'dir. 3) 14 000 / 7700 = 1,82 ≈ 1,8 kg. En çekici yanlış şık 4,0 kg'dır; bu sonuç "3500 kkal = 1 kg" hatalı kuralı kullanılarak bulunur (14 000 / 3500 = 4). 0,45 kg ise yalnızca bir haftalık kayıptır. {{neden: Toplam enerji açığını bir kilogram yağın enerjisine böl}}
 
 ? coktan
 İki yaşında, bir ay önce anne sütünden kesilip çoğunlukla pirinç lapası ve şekerli çayla beslenen bir çocukta bacaklarda ve yüzde ödem, saçlarda renk açılması, soyulan deri lezyonları, büyümüş karaciğer, ilgisizlik ve iştahsızlık saptanmıştır. Serum albümini belirgin düşüktür. En olası tanı hangisidir?
@@ -173,7 +173,7 @@ Obezite tedavisinde davranış değişikliği tekniklerinden "uyaran kontrolü"n
 ? klasik
 45 yaşında, 102 kg ağırlığında, 175 cm boyunda, masa başı çalışan (fiziksel aktivite düzeyi, FAD = 1,4) bir erkek kilo vermek istemektedir. a) BKİ'sini hesaplayıp sınıflandırınız. b) Mifflin-St Jeor denklemiyle (erkek: 10 × kg + 6,25 × cm − 5 × yaş + 5) bazal metabolizma hızını (BMH) ve günlük enerji gereksinimini (BMH × FAD) hesaplayınız. c) Önerilen enerji alım aralığını ve 6 aylık ağırlık kaybı hedefini belirtiniz.
 = Örnek cevap: a) 1,75² = 3,0625; 102 / 3,0625 = 33,31 kg/m² → Sınıf I obez. b) BMH = 10 × 102 + 6,25 × 175 − 5 × 45 + 5 = 1020 + 1093,75 − 225 + 5 = 1893,75 ≈ 1894 kkal. Günlük gereksinim = 1893,75 × 1,4 = 2651 kkal. c) 500–1000 kkal açık: yaklaşık 1651–2151 kkal/gün. 6 aylık hedef başlangıç ağırlığının %5–10'u: 102 × 0,05 = 5,1 kg ile 102 × 0,10 = 10,2 kg arası.
-= Puanlama (12 puan): BKİ ve sınıf 3 puan; BMH 3 puan; günlük gereksinim 2 puan; enerji aralığı 2 puan; 6 aylık hedef 2 puan.
+= Puanlama (12 puan): BKİ ve sınıf 3 puan; BMH 3 puan; günlük gereksinim 2 puan; enerji aralığı 2 puan; 6 aylık hedef 2 puan. {{neden: Metre cinsinden boyun karesini al ¦ Ağırlığı boy karesine böl; erkek Mifflin-St Jeor denklemini uygula}}
 > Hesaplarda boy BKİ için metre, Mifflin-St Jeor için santimetre olarak kullanılır. Enerji açığı haftada 0,5–1 kg kayıp hedefine karşılık gelir.
 
 ? klasik
@@ -185,7 +185,7 @@ Marasmus ve kwashiorkoru en az altı özellik yönünden karşılaştırınız.
 ? klasik
 47 kg ağırlığında, 168 cm boyunda bir kadının BKİ'sini hesaplayıp DSÖ'ye göre sınıflandırınız. BKİ'sinin 18,5 kg/m²'ye ulaşması için kaç kg alması gerektiğini bulunuz ve beslenme önerilerinizi yazınız.
 = Örnek cevap: 1,68² = 2,8224; 47 / 2,8224 = 16,65 kg/m² → orta derecede zayıf (16,0–16,99). BKİ 18,5 için ağırlık: 18,5 × 2,8224 = 52,2 kg; alınması gereken ≈ 5,2 kg. Öneriler: önce zayıflık nedeninin araştırılması; günlük alımın 300–500 kkal artırılması; günde 5–6 küçük öğün; yemeklere zeytinyağı, süt-yoğurt eklenerek enerji yoğunluğunun artırılması; yeterli protein (süt ürünleri, yumurta, et, kurubaklagil); sıvıların öğün arasında içilmesi; kas güçlendirici egzersiz; şekerli hazır besinlerle kilo alınmaması; haftada 0,25–0,5 kg hedef.
-= Puanlama (12 puan): BKİ ve sınıf 3 puan; hedef ağırlık ve fark 3 puan; en az dört doğru beslenme önerisi 6 puan.
+= Puanlama (12 puan): BKİ ve sınıf 3 puan; hedef ağırlık ve fark 3 puan; en az dört doğru beslenme önerisi 6 puan. {{neden: Metre cinsinden boyun karesini al ¦ Ağırlığı boy karesine bölüp DSÖ aralığına göre sınıflandır ¦ Hedef BKİ ile boy karesini çarpıp mevcut ağırlığı çıkar}}
 > Zayıflıkta amaç yağ değil, sağlıklı doku kazanımıdır; bu yüzden enerji ile birlikte protein ve egzersiz de vurgulanmalıdır.
 
 ? klasik
@@ -230,7 +230,7 @@ Wellcome sınıflamasını açıklayınız. Yaşına göre beklenen ağırlığ�
 - 3 puan; orta risk
 - 4 puan; yüksek risk
 * 5 puan; yüksek risk
-> 1) BKİ: 1,70² = 2,89; 52 / 2,89 = 17,99 → < 18,5 → 2 puan. 2) Kayıp: (57 − 52) / 57 × 100 = %8,8 → %5–10 → 1 puan. 3) Akut hasta ve 5 günden uzun süre besin alımı yok → 2 puan. 4) Toplam 2 + 1 + 2 = 5 → yüksek risk (≥ 2). En çekici yanlış şık "3 puan; yüksek risk"tir; bu sonuç akut hastalık etkisi puanı atlandığında bulunur. 4 puan ise BKİ'nin 18–20 aralığında sanılıp 1 puan verilmesiyle elde edilir.
+> 1) BKİ: 1,70² = 2,89; 52 / 2,89 = 17,99 → < 18,5 → 2 puan. 2) Kayıp: (57 − 52) / 57 × 100 = %8,8 → %5–10 → 1 puan. 3) Akut hasta ve 5 günden uzun süre besin alımı yok → 2 puan. 4) Toplam 2 + 1 + 2 = 5 → yüksek risk (≥ 2). En çekici yanlış şık "3 puan; yüksek risk"tir; bu sonuç akut hastalık etkisi puanı atlandığında bulunur. 4 puan ise BKİ'nin 18–20 aralığında sanılıp 1 puan verilmesiyle elde edilir. {{neden: Metre cinsinden boyun karesini al ¦ Mevcut ağırlığı boy karesine bölüp MUST puanını belirle ¦ Ağırlık kaybını başlangıç ağırlığına oranlayıp MUST puanı ver}}
 
 ? coktan
 Anoreksiya nervoza tanılı, 160 cm boyunda, 39 kg ağırlığında bir hasta son 12 gündür çok az besin almıştır. Yeniden beslenme sendromunu önlemek için NICE ölçütlerine göre başlangıçtaki günlük enerji en fazla yaklaşık ne kadar olmalıdır?
@@ -287,13 +287,13 @@ Akciğer kanseri nedeniyle izlenen bir hastada CRP (iltihap göstergesi) yüksek
 ? klasik
 52 yaşında, tip 2 diyabetli bir kadın hastanın ağırlığı 88 kg, boyu 162 cm, bel çevresi 104 cm, kalça çevresi 120 cm'dir. Hasta "Defalarca diyet yaptım, hep geri aldım; artık umudum yok" demektedir. Antropometrik değerlendirmeyi yapınız, iki hemşirelik tanısı yazınız ve beslenme, fiziksel aktivite ve davranış değişikliğini içeren bir girişim planı hazırlayınız.
 = Örnek cevap: BKİ: 1,62² = 2,6244; 88 / 2,6244 = 33,53 → Sınıf I obez. Bel çevresi 104 cm (kadında ≥ 88) → belirgin artmış risk. Bel/kalça = 104 / 120 = 0,87 (≥ 0,85) → android yağlanma, metabolik risk artmış. Tanılar: Obezite; Etkisiz sağlık öz yönetimi (umutsuzluk ifadesi ve başarısız diyet denemeleriyle ilişkili). Beden imgesinde bozulma da kabul edilir. Plan: 6 ayda %5–10 kayıp (4,4–8,8 kg) hedefi; diyetisyenle 500–1000 kkal açıklı, besin gruplarını koruyan, posadan zengin, şekerli içecek ve doymuş yağdan kısıtlı plan; öğün atlamama; kan şekeri izlemi (enerji kısıtlamasında hipoglisemi riski hekime bildirilir); haftada 150 dk'ya kademeli artan yürüyüş ve 2 gün kas güçlendirme; besin-aktivite günlüğü, küçük ölçülebilir hedefler, uyaran kontrolü, geri dönüşü önleme planı, aile desteği; yargılamayan iletişim ve önceki denemelerin neden başarısız olduğunu birlikte değerlendirme; %5'lik kaybın bile kan şekerini iyileştireceğinin anlatılması.
-= Puanlama (15 puan): Antropometrik hesaplar ve yorum 4 puan; iki tanı 3 puan; beslenme girişimleri 3 puan; fiziksel aktivite 2 puan; davranış değişikliği ve motivasyon 3 puan.
+= Puanlama (15 puan): Antropometrik hesaplar ve yorum 4 puan; iki tanı 3 puan; beslenme girişimleri 3 puan; fiziksel aktivite 2 puan; davranış değişikliği ve motivasyon 3 puan. {{neden: Metre cinsinden boyun karesini al ¦ Ağırlığı boy karesine bölüp obezite sınıfını belirle}}
 > Hastanın umutsuzluğu, davranış değişikliği ve gerçekçi hedef koymanın önemini gösterir. %5–10 gibi ulaşılabilir hedefler hem motivasyonu hem de metabolik kontrolü artırır.
 
 ? klasik
 76 yaşında, yalnız yaşayan bir kadın kalça kırığı nedeniyle yatırılmıştır. Boyu 158 cm'dir; ağırlığı son 6 ayda 56 kg'dan 49 kg'a inmiştir. Ameliyat sonrası iştahsızdır, öğünlerinin yarısından azını yemektedir. a) BKİ'yi ve ağırlık kaybı yüzdesini hesaplayınız. b) MUST puanını hesaplayıp yorumlayınız (ağızdan alımı sürdüğü için akut hastalık etkisini 0 kabul ediniz). c) Bu hasta için hangi ek tarama aracının uygun olduğunu gerekçesiyle belirtiniz. d) Hemşirelik girişimlerinizi yazınız.
 = Örnek cevap: a) 1,58² = 2,4964; 49 / 2,4964 = 19,63 kg/m². Kayıp: (56 − 49) / 56 × 100 = %12,5. b) BKİ 18,5–20 → 1 puan; kayıp > %10 → 2 puan; akut etki 0 → toplam 3 → yüksek risk; tedavi başlatılır, diyetisyene yönlendirilir. c) 65 yaş üzeri olduğu için MNA (kısa formu) uygundur; yatan hasta olduğu için NRS-2002 de kullanılabilir (70 yaş üzeri +1, kalça kırığı 1 puan). d) Diyetisyene yönlendirme; sık, küçük, enerji-protein yoğun öğün ve ara öğünler; tüketilen miktarın kaydı; haftalık ve aynı koşullarda tartı; yemekte yardım, tepsiyi erişilebilir yere koyma; ağız ve protez bakımı, ağrı ve bulantı kontrolü; yemek saatlerinin korunması; yeniden beslenme riski açısından değerlendirme; bası yarası ve düşme riskinin izlenmesi; taburculuk sonrası evde beslenme desteği ve sosyal destek planı.
-= Puanlama (15 puan): BKİ 2 puan; kayıp yüzdesi 2 puan; MUST puanı ve yorumu 3 puan; tarama aracı ve gerekçe 2 puan; en az altı girişim 6 puan.
+= Puanlama (15 puan): BKİ 2 puan; kayıp yüzdesi 2 puan; MUST puanı ve yorumu 3 puan; tarama aracı ve gerekçe 2 puan; en az altı girişim 6 puan. {{neden: Metre cinsinden boyun karesini al ¦ Mevcut ağırlığı boy karesine bölerek BKİ bul}}
 > BKİ'nin normal aralığa yakın olması hastanın risksiz olduğunu göstermez; 6 ayda %12,5'lik istemsiz kayıp tek başına önemli bir malnütrisyon göstergesidir.
 
 ? klasik

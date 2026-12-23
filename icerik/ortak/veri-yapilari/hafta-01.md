@@ -94,7 +94,7 @@ for (int i = 0; i < n; i++)
     toplam += a[i];
 int ort = toplam / n;
 ```
-= Başlangıç 1, döngü n tur (her turda 1 toplama), son satır 1 ⇒ T(n) ≈ n + 2 ⇒ O(n). Puanlama: T(n) 5, Big-O 5.
+= Başlangıç 1, döngü n tur (her turda 1 toplama), son satır 1 ⇒ T(n) ≈ n + 2 ⇒ O(n). Puanlama: T(n) 5, Big-O 5. {{neden: Her kod satırının işlem sayısını ayrı ayrı say ¦ Tüm satırların işlem sayılarını topla ¦ Sabit terimi atıp baskın terimi bırak}}
 > Döngü dışındaki sabit sayıda işlem karmaşıklığı değiştirmez.
 
 ? klasik
@@ -120,7 +120,7 @@ Big-O, Big-Omega ve Big-Theta gösterimlerinin anlamlarını açıklayınız. T(
 * n(n − 1)/2
 - n log n
 - 2n
-> 0 + 1 + … + (n − 1) = n(n − 1)/2 ⇒ O(n²).
+> 0 + 1 + … + (n − 1) = n(n − 1)/2 ⇒ O(n²). {{neden: Her i için iç döngü sayılarını aritmetik seriyle topla ¦ En yüksek dereceli terimi al, sabit çarpanı at}}
 
 ? coktan
 `for (i = 0; i < n; i++) for (j = 0; j < 10; j++) x++;` için karmaşıklık nedir?
@@ -156,7 +156,7 @@ log₂n ile log₁₀n karmaşıklıkları için doğru ifade hangisidir?
 - log₁₀n daha karmaşıktır
 - Karşılaştırılamaz
 - log₂n = O(n)
-> log₂n = log₁₀n / log₁₀2.
+> log₂n = log₁₀n / log₁₀2. {{neden: Logaritma taban değiştirme kuralını uygula}}
 
 ? dy
 Bir algoritmanın en kötü durum karmaşıklığı O(n²) ise, bazı girdilerde O(n) sürede bitmesi mümkündür.
@@ -175,7 +175,7 @@ Aşağıdaki döngülerin her birinin kaç kez döndüğünü ve karmaşıklığ
 /* (b) */ for (i = n; i > 0; i /= 2) x++;
 /* (c) */ for (i = 0; i < n; i += 2) x++;
 ```
-= (a) ≈ log₂n tur, O(log n); n = 1024 için 10. (b) ≈ log₂n + 1 tur, O(log n); n = 1024 için 11 (1024, 512, …, 1). (c) n/2 tur, O(n); n = 1024 için 512. Puanlama: her şık 3, genel 1.
+= (a) ≈ log₂n tur, O(log n); n = 1024 için 10. (b) ≈ log₂n + 1 tur, O(log n); n = 1024 için 11 (1024, 512, …, 1). (c) n/2 tur, O(n); n = 1024 için 512. Puanlama: her şık 3, genel 1. {{neden: i her turda ikiye katlandığından logaritmik tur sayısını bul ¦ i her turda yarıya inip bire ulaştığından tur sayısını belirle ¦ i ikişer arttığından n değerini ikiye böl}}
 > Sabit adımla artış doğrusal, çarpanla artış logaritmik döngü verir.
 
 ? klasik
@@ -185,17 +185,17 @@ for (i = 0; i < n; i++)
     for (j = 0; j < i; j++)
         x++;
 ```
-= i = 0'da 0, i = 1'de 1, …, i = n − 1'de n − 1 kez ⇒ toplam n(n − 1)/2 ⇒ O(n²). n = 8 için 28. Puanlama: toplam formülü 5, Big-O 3, n = 8 2.
+= i = 0'da 0, i = 1'de 1, …, i = n − 1'de n − 1 kez ⇒ toplam n(n − 1)/2 ⇒ O(n²). n = 8 için 28. Puanlama: toplam formülü 5, Big-O 3, n = 8 2. {{neden: Her dış döngü turunda iç döngünün çalışma sayısını yaz ¦ Ardışık doğal sayıların toplam formülünü uygula ¦ Baskın terimi alıp sabit çarpanı at ¦ Bulunan toplam formülünde n değerini yerine koy}}
 > İç döngü sınırı dış değişkene bağlı olsa da karmaşıklık yine karesel çıkar.
 
 ? klasik
 T(n) = 3n² + 5n + 7 için Big-O tanımını kullanarak T(n) = O(n²) olduğunu gösteriniz (c ve n₀ değerlerini bulunuz).
-= n ≥ 1 için 5n ≤ 5n² ve 7 ≤ 7n² olduğundan 3n² + 5n + 7 ≤ 3n² + 5n² + 7n² = 15n². c = 15, n₀ = 1 seçilirse n ≥ n₀ için T(n) ≤ c·n² sağlanır ⇒ O(n²). Puanlama: eşitsizlik 6, c ve n₀ 4.
+= n ≥ 1 için 5n ≤ 5n² ve 7 ≤ 7n² olduğundan 3n² + 5n + 7 ≤ 3n² + 5n² + 7n² = 15n². c = 15, n₀ = 1 seçilirse n ≥ n₀ için T(n) ≤ c·n² sağlanır ⇒ O(n²). Puanlama: eşitsizlik 6, c ve n₀ 4. {{neden: Alt dereceli terimleri aynı katsayılı kare terimlerle üstten sınırla ¦ Big-O tanımındaki sabit ve eşik değerlerini belirle ¦ Big-O tanımı sağlandığı için karmaşıklığı yaz}}
 > Farklı (c, n₀) çiftleri de geçerlidir; önemli olan en az bir çiftin var olmasıdır.
 
 ? klasik
 Saniyede 10⁹ işlem yapan bir bilgisayarda n = 10⁶ elemanlı bir veriyi O(n log n) ve O(n²) algoritmalarla işlemenin yaklaşık sürelerini hesaplayınız.
-= O(n log n): 10⁶ · log₂10⁶ ≈ 10⁶ · 20 = 2 × 10⁷ işlem ⇒ ≈ 0,02 s. O(n²): 10¹² işlem ⇒ 1000 s ≈ 17 dakika. Puanlama: iki hesap 4+4, yorum 2.
+= O(n log n): 10⁶ · log₂10⁶ ≈ 10⁶ · 20 = 2 × 10⁷ işlem ⇒ ≈ 0,02 s. O(n²): 10¹² işlem ⇒ 1000 s ≈ 17 dakika. Puanlama: iki hesap 4+4, yorum 2. {{neden: n değerini karmaşıklık ifadesinde yerine koy ¦ Süreyi bulmak için hıza böl, karesel işlem sayısını yaz ¦ İşlem sayısını hıza bölüp saniyeyi dakikaya çevir}}
 > Büyük verilerde algoritma seçimi donanım hızından çok daha belirleyicidir.
 
 ? klasik
@@ -233,7 +233,7 @@ for (i = n; i > 0; i /= 2)
 * O(n)
 - O(n²)
 - O(log² n)
-> n + n/2 + n/4 + … ≤ 2n ⇒ O(n).
+> n + n/2 + n/4 + … ≤ 2n ⇒ O(n). {{neden: Yarılanarak azalan iç döngü işlerini geometrik seriyle üstten sınırla ¦ Sabit çarpanı atıp Big-O sonucunu yaz}}
 
 ? coktan
 n = 16 için yukarıdaki (i /= 2 dış, j < i iç) kodda x++ kaç kez çalışır?
@@ -242,7 +242,7 @@ n = 16 için yukarıdaki (i /= 2 dış, j < i iç) kodda x++ kaç kez çalışı
 - 32
 * 31
 - 80
-> 16 + 8 + 4 + 2 + 1 = 31.
+> 16 + 8 + 4 + 2 + 1 = 31. {{neden: Her dış turda yarıya inen iç döngü tekrarlarını topla}}
 
 ? coktan
 Aşağıdaki fonksiyonların hangisi O(n²) DEĞİLDİR?
@@ -278,7 +278,7 @@ Aynı soru O(n log n) algoritma için (n = 1000'de 1 s, n = 4000) sorulsa en yak
 * ≈ 4,8 saniye
 - 1 saniye
 - 12 saniye
-> 4000 · log₂4000 / (1000 · log₂1000) ≈ 4 · 11,97 / 9,97 ≈ 4,8.
+> 4000 · log₂4000 / (1000 · log₂1000) ≈ 4 · 11,97 / 9,97 ≈ 4,8. {{neden: Yeni ve eski boyutların karmaşıklık değerlerini oranla}}
 
 ? dy
 Bir algoritmanın O(n) olması, her girdi boyutunda O(n²) bir algoritmadan daha hızlı olduğu anlamına gelir.
@@ -292,7 +292,7 @@ for (i = n; i > 0; i /= 2)
     for (j = 0; j < i; j++)
         x++;
 ```
-= İç döngü i kez çalışır ve i her turda yarıya iner: n + n/2 + n/4 + … + 1. Bu geometrik seri 2n'den küçüktür ⇒ O(n). O(n log n) için her dış turda n iş yapılması gerekirdi; burada iş giderek azalır. n = 1024: 1024 + 512 + … + 1 = 2047. Puanlama: seri 4, sonuç 3, açıklama 2, sayı 1.
+= İç döngü i kez çalışır ve i her turda yarıya iner: n + n/2 + n/4 + … + 1. Bu geometrik seri 2n'den küçüktür ⇒ O(n). O(n log n) için her dış turda n iş yapılması gerekirdi; burada iş giderek azalır. n = 1024: 1024 + 512 + … + 1 = 2047. Puanlama: seri 4, sonuç 3, açıklama 2, sayı 1. {{neden: Yarılanarak inen terimleri geometrik seriyle topla}}
 > Döngü sayılarını çarpmak yalnızca iç döngü sabit sınırlıysa doğrudur.
 
 ? klasik
@@ -311,7 +311,7 @@ Aşağıdaki karmaşıklıkları büyüme hızına göre küçükten büyüğe s
 
 ? klasik
 İkili aramanın neden O(log n) olduğunu açıklayınız. 1 milyon elemanlı sıralı dizide en fazla kaç karşılaştırma gerektiğini hesaplayınız.
-= Her karşılaştırmadan sonra arama aralığı yarıya iner: n → n/2 → n/4 → … → 1. k adım sonra n/2ᵏ = 1 ⇒ k = log₂n. 10⁶ için log₂10⁶ ≈ 19,9 ⇒ en fazla 20 karşılaştırma. Puanlama: yarılama açıklaması 5, k = log₂n 3, sayı 2.
+= Her karşılaştırmadan sonra arama aralığı yarıya iner: n → n/2 → n/4 → … → 1. k adım sonra n/2ᵏ = 1 ⇒ k = log₂n. 10⁶ için log₂10⁶ ≈ 19,9 ⇒ en fazla 20 karşılaştırma. Puanlama: yarılama açıklaması 5, k = log₂n 3, sayı 2. {{neden: İki tarafın ikilik logaritmasını alıp k değerini çek ¦ Eleman sayısını logaritma formülünde yerine koy ¦ Karşılaştırma sayısı tam sayı olduğundan yukarı yuvarla}}
 > Doğrusal arama aynı dizide en kötü 1 000 000 karşılaştırma yapar.
 
 ? klasik
@@ -322,7 +322,7 @@ for (i = 0; i < n; i++)
         for (k = 0; k < 5; k++)
             x++;
 ```
-= En içteki döngü sabit 5 tur. Orta döngü n − i tur. Toplam: 5 · Σ(n − i) = 5 · n(n + 1)/2 ⇒ O(n²). Puanlama: iç döngü 2, orta döngü toplamı 5, sonuç 3.
+= En içteki döngü sabit 5 tur. Orta döngü n − i tur. Toplam: 5 · Σ(n − i) = 5 · n(n + 1)/2 ⇒ O(n²). Puanlama: iç döngü 2, orta döngü toplamı 5, sonuç 3. {{neden: Orta döngü toplamını sabit iç döngüyle çarp ¦ Sabit çarpanları atıp en yüksek dereceli terimi bırak}}
 > Sabit sınırlı döngüler karmaşıklığa yalnızca sabit çarpan ekler.
 
 ? klasik
@@ -341,7 +341,7 @@ for (i = 0; i < n; i++)
             c[i][j] += a[i][k] * b[k][j];
 ```
 Bu kod ne hesaplar? n iki katına çıkarsa çalışma süresi yaklaşık kaç katına çıkar?
-= İki n×n matrisin çarpımını hesaplar. Üç iç içe n'lik döngü ⇒ n³ çarpma ⇒ O(n³). n iki katına çıkarsa süre 2³ = 8 katına çıkar. Puanlama: amaç 2, karmaşıklık 5, ölçekleme 3.
+= İki n×n matrisin çarpımını hesaplar. Üç iç içe n'lik döngü ⇒ n³ çarpma ⇒ O(n³). n iki katına çıkarsa süre 2³ = 8 katına çıkar. Puanlama: amaç 2, karmaşıklık 5, ölçekleme 3. {{neden:  ¦ Üç döngünün tur sayılarını birbiriyle çarp ¦ Karmaşıklığı yaz ve ölçekleme çarpanının küpünü al}}
 > Büyüme oranı, n'i k katına çıkarınca sürenin k^(üs) katına çıktığını söyler.
 
 ? klasik

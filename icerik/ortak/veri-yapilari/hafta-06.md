@@ -179,7 +179,7 @@ Bağlı liste ile kuyruğun dequeue fonksiyonunu yazınız; boş kuyruk ve son e
 
 ? klasik
 Round-robin zamanlamasını kuyrukla simüle eden algoritmayı açıklayınız. A(5), B(2), C(4) süreçleri ve quantum = 3 için her sürecin bitiş zamanını bulunuz.
-= Kuyruktan süreç alınır, min(quantum, kalan) kadar çalıştırılır; süre biterse tamamlandı, kalırsa kuyruğun sonuna eklenir. t = 0: A 3 çalışır (kalan 2), t = 3; B 2 çalışır biter, t = 5; C 3 çalışır (kalan 1), t = 8; A 2 çalışır biter, t = 10; C 1 çalışır biter, t = 11. Bitişler: B 5, A 10, C 11. Puanlama: algoritma 4, izleme 4, sonuç 2.
+= Kuyruktan süreç alınır, min(quantum, kalan) kadar çalıştırılır; süre biterse tamamlandı, kalırsa kuyruğun sonuna eklenir. t = 0: A 3 çalışır (kalan 2), t = 3; B 2 çalışır biter, t = 5; C 3 çalışır (kalan 1), t = 8; A 2 çalışır biter, t = 10; C 1 çalışır biter, t = 11. Bitişler: B 5, A 10, C 11. Puanlama: algoritma 4, izleme 4, sonuç 2. {{neden: İlk süreci quantum kadar çalıştırıp kuyruğun sonuna ekle ¦ Kalan süresi quantumdan küçük olan süreci tamamla ¦ Sıradaki süreci quantum kadar çalıştırıp kuyruğun sonuna ekle ¦ Kuyruktan tekrar gelen sürecin kalan süresini tamamla ¦ Son sürecin kalan süresini tamamla}}
 > Round-robin her sürece adil pay verir.
 
 ? klasik
@@ -260,7 +260,7 @@ Yalnızca kuyruk işlemleri (enqueue, dequeue, boyut) kullanarak bir yığın (p
 
 ? klasik
 Bir bankada müşteriler 0, 1, 2, 5 ve 6. dakikalarda geliyor; tek gişede her müşterinin işlemi 3 dakika sürüyor. Kuyruk simülasyonu yaparak her müşterinin bekleme süresini ve ortalama bekleme süresini bulunuz.
-= Gişe boşalma zamanı s = 0. M1 gelir 0, başlar 0, bekleme 0, s = 3. M2 gelir 1, başlar 3, bekleme 2, s = 6. M3 gelir 2, başlar 6, bekleme 4, s = 9. M4 gelir 5, başlar 9, bekleme 4, s = 12. M5 gelir 6, başlar 12, bekleme 6, s = 15. Ortalama (0 + 2 + 4 + 4 + 6) / 5 = 3,2 dakika. Puanlama: her müşteri 1,5, ortalama 2,5.
+= Gişe boşalma zamanı s = 0. M1 gelir 0, başlar 0, bekleme 0, s = 3. M2 gelir 1, başlar 3, bekleme 2, s = 6. M3 gelir 2, başlar 6, bekleme 4, s = 9. M4 gelir 5, başlar 9, bekleme 4, s = 12. M5 gelir 6, başlar 12, bekleme 6, s = 15. Ortalama (0 + 2 + 4 + 4 + 6) / 5 = 3,2 dakika. Puanlama: her müşteri 1,5, ortalama 2,5. {{neden:  ¦ İlk müşteriyi hemen başlatıp işlem süresini ekle ¦ Gişe boşalınca başlat, bekleme ve yeni bitişi güncelle ¦ Önceki bitişte başlat, bekleme ve yeni bitişi güncelle ¦ Önceki bitişte başlat, bekleme ve yeni bitişi güncelle ¦ Önceki bitişte başlat, bekleme ve yeni bitişi güncelle ¦ Tüm bekleme sürelerini toplayıp müşteri sayısına böl}}
 > Başlama zamanı = max(geliş, gişenin boşalma zamanı).
 
 ? klasik

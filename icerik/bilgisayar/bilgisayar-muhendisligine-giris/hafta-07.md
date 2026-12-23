@@ -109,7 +109,7 @@ Sayfa boyutu 1 KiB olan bir sistemde mantıksal adres 2500'ün sayfa numarası v
 * 2 ve 452
 - 2 ve 476
 - 1 ve 1476
-> 2500 = 2 · 1024 + 452.
+> 2500 = 2 · 1024 + 452. {{neden: Mantıksal adresi sayfa boyutuna bölerek bölüm ve kalanı bul}}
 
 ? coktan
 Bir C programında art arda üç kez `fork()` çağrılırsa toplam kaç süreç olur?
@@ -136,32 +136,32 @@ Kesintili (preemptive) bir zamanlayıcı, çalışan süreci kendi isteği olmad
 
 ? klasik
 Dört sürecin varış ve işlem süreleri: P1 (0, 8), P2 (1, 4), P3 (2, 9), P4 (3, 5) ms. FCFS ve kesintisiz SJF için Gantt şemalarını çiziniz; her sürecin bekleme süresini ve ortalama bekleme süresini bulunuz.
-= FCFS: P1 0–8, P2 8–12, P3 12–21, P4 21–26. Bekleme = başlangıç − varış: P1 0, P2 7, P3 10, P4 18 ⇒ ort. 35/4 = 8,75 ms. SJF (kesintisiz): t = 0'da yalnızca P1 var ⇒ P1 0–8; t = 8'de kuyruk P2 (4), P3 (9), P4 (5) ⇒ P2 8–12, P4 12–17, P3 17–26. Bekleme: P1 0, P2 7, P3 15, P4 9 ⇒ ort. 31/4 = 7,75 ms. Puanlama: her Gantt 3, her ortalama 2.
+= FCFS: P1 0–8, P2 8–12, P3 12–21, P4 21–26. Bekleme = başlangıç − varış: P1 0, P2 7, P3 10, P4 18 ⇒ ort. 35/4 = 8,75 ms. SJF (kesintisiz): t = 0'da yalnızca P1 var ⇒ P1 0–8; t = 8'de kuyruk P2 (4), P3 (9), P4 (5) ⇒ P2 8–12, P4 12–17, P3 17–26. Bekleme: P1 0, P2 7, P3 15, P4 9 ⇒ ort. 31/4 = 7,75 ms. Puanlama: her Gantt 3, her ortalama 2. {{neden: Süreçleri varış sırasıyla çalıştırıp başlangıçtan varışı çıkar ¦  ¦ Dört sürecin bekleme sürelerini toplayıp süreç sayısına böl ¦  ¦ P1 bitince o ana dek gelen süreçleri kuyruğa al ¦ Kuyruktakileri işlem süresine göre çalıştırıp başlangıçtan varış sürelerini çıkar ¦  ¦ Bekleme sürelerini toplayıp süreç sayısına böl}}
 > Kesintisiz SJF, P1 uzun olmasına rağmen ilk geldiği ve tek olduğu için onu başlatır.
 
 ? klasik
 Önceki sorudaki süreçler (P1 (0, 8), P2 (1, 4), P3 (2, 9), P4 (3, 5)) için SRTF (kalan süresi en kısa olan önce, kesintili) algoritmasının Gantt şemasını çiziniz; ortalama bekleme ve ortalama dönüş süresini hesaplayınız.
-= t = 0: P1 başlar. t = 1: P2 (4) < P1 kalan (7) ⇒ P2 keser, 1–5. t = 5: kalanlar P1 7, P3 9, P4 5 ⇒ P4 5–10. t = 10: P1 10–17. P3 17–26. Bitişler: P1 17, P2 5, P3 26, P4 10. Dönüş: 17, 4, 24, 7 ⇒ ort. 52/4 = 13 ms. Bekleme = dönüş − süre: 9, 0, 15, 2 ⇒ ort. 26/4 = 6,5 ms. Puanlama: Gantt 4, dönüş 3, bekleme 3.
+= t = 0: P1 başlar. t = 1: P2 (4) < P1 kalan (7) ⇒ P2 keser, 1–5. t = 5: kalanlar P1 7, P3 9, P4 5 ⇒ P4 5–10. t = 10: P1 10–17. P3 17–26. Bitişler: P1 17, P2 5, P3 26, P4 10. Dönüş: 17, 4, 24, 7 ⇒ ort. 52/4 = 13 ms. Bekleme = dönüş − süre: 9, 0, 15, 2 ⇒ ort. 26/4 = 6,5 ms. Puanlama: Gantt 4, dönüş 3, bekleme 3. {{neden:  ¦ Yeni gelen P2'nin süresini P1'in kalan süresiyle karşılaştır ¦ Daha kısa olan P2'yi bitirip kalan süreleri güncelle ¦ Kalan süresi en kısa süreçleri sırayla çalıştır ¦ Son süreci bitirip bitiş zamanından varış zamanını çıkar ¦  ¦ Dönüş sürelerini toplayıp süreç sayısına böl ¦ Her sürecin dönüş süresinden kendi işlem süresini çıkar ¦  ¦ Bekleme sürelerini toplayıp süreç sayısına böl}}
 > SRTF ortalama beklemede kesintisiz SJF'den (7,75) daha iyidir.
 
 ? klasik
 Üç süreç t = 0'da gelmiştir: P1 = 24, P2 = 3, P3 = 3 ms. Round Robin (q = 4 ms) için Gantt şemasını çiziniz; ortalama bekleme süresini bulup FCFS (17 ms) ve SJF (3 ms) ile karşılaştırınız. RR'nin avantajı nedir?
-= P1 0–4, P2 4–7, P3 7–10, P1 10–14, 14–18, …, 26–30 (P1 tek kaldığı için kesintisiz devam eder). Bitişler: P1 30, P2 7, P3 10. Bekleme: P1 30 − 24 = 6, P2 7 − 3 = 4, P3 10 − 3 = 7 ⇒ ort. 17/3 ≈ 5,67 ms. FCFS'den çok iyi, SJF'den kötüdür. Avantajı: yanıt süresi kısadır (her süreç en geç 2q içinde çalışmaya başlar) ve süreleri önceden bilmek gerekmez; etkileşimli sistemler için uygundur. Puanlama: Gantt 4, ortalama 3, karşılaştırma ve avantaj 3.
+= P1 0–4, P2 4–7, P3 7–10, P1 10–14, 14–18, …, 26–30 (P1 tek kaldığı için kesintisiz devam eder). Bitişler: P1 30, P2 7, P3 10. Bekleme: P1 30 − 24 = 6, P2 7 − 3 = 4, P3 10 − 3 = 7 ⇒ ort. 17/3 ≈ 5,67 ms. FCFS'den çok iyi, SJF'den kötüdür. Avantajı: yanıt süresi kısadır (her süreç en geç 2q içinde çalışmaya başlar) ve süreleri önceden bilmek gerekmez; etkileşimli sistemler için uygundur. Puanlama: Gantt 4, ortalama 3, karşılaştırma ve avantaj 3. {{neden: Varışlar sıfır olduğundan bitiş süresinden işlem süresini çıkar ¦  ¦ Üç sürecin bekleme sürelerini toplayıp üçe böl}}
 > q çok küçük seçilirse bağlam değiştirme ek yükü artar.
 
 ? klasik
 Beş süreç t = 0'da gelmiştir (işlem süresi, öncelik; küçük sayı yüksek öncelik): P1 (10, 3), P2 (1, 1), P3 (2, 4), P4 (1, 5), P5 (5, 2). Kesintisiz öncelik ve SJF zamanlama için Gantt şemalarını çiziniz ve ortalama bekleme sürelerini bulunuz.
-= Öncelik: P2 0–1, P5 1–6, P1 6–16, P3 16–18, P4 18–19. Bekleme: P1 6, P2 0, P3 16, P4 18, P5 1 ⇒ 41/5 = 8,2 ms. SJF: P2 0–1, P4 1–2, P3 2–4, P5 4–9, P1 9–19 (P2 ile P4 eşit sürede; varış/sıra ile P2 önce). Bekleme: P1 9, P2 0, P3 2, P4 1, P5 4 ⇒ 16/5 = 3,2 ms. Puanlama: her Gantt 3, her ortalama 2.
+= Öncelik: P2 0–1, P5 1–6, P1 6–16, P3 16–18, P4 18–19. Bekleme: P1 6, P2 0, P3 16, P4 18, P5 1 ⇒ 41/5 = 8,2 ms. SJF: P2 0–1, P4 1–2, P3 2–4, P5 4–9, P1 9–19 (P2 ile P4 eşit sürede; varış/sıra ile P2 önce). Bekleme: P1 9, P2 0, P3 2, P4 1, P5 4 ⇒ 16/5 = 3,2 ms. Puanlama: her Gantt 3, her ortalama 2. {{neden: Süreçleri öncelik sırasıyla dizip başlangıç anlarını bekleme al ¦ Beş sürecin bekleme sürelerini toplayıp beşe böl ¦ SJF şemasındaki başlangıç anlarını bekleme süresi olarak yaz ¦ Bekleme sürelerini toplayıp süreç sayısına böl}}
 > Öncelik, sistemin ihtiyacını (ör. gerçek zamanlı işler) yansıtır; ortalama bekleme açısından en iyi olmak zorunda değildir.
 
 ? klasik
 32 bitlik mantıksal adres ve 4 KiB sayfa boyutu kullanan bir sistemde (a) sayfa sayısını, (b) adresin kaç bitinin sayfa numarası, kaç bitinin uzaklık olduğunu, (c) her girdi 4 bayt ise sayfa tablosunun boyutunu bulunuz. (d) 0x00003A7F adresi 3 numaralı sayfadadır ve bu sayfa 7 numaralı çerçevededir; fiziksel adresi bulunuz.
-= (a) 2³² / 2¹² = 2²⁰ = 1.048.576 sayfa. (b) Uzaklık 12 bit (4 KiB = 2¹²), sayfa numarası 20 bit. (c) 2²⁰ · 4 B = 4 MiB. (d) 0x3A7F: sayfa = 0x3 (üst 20 bit), uzaklık = 0xA7F; fiziksel = 7 · 4096 + 0xA7F = 0x7A7F (= 31.359). Puanlama: (a) 2, (b) 2, (c) 3, (d) 3.
+= (a) 2³² / 2¹² = 2²⁰ = 1.048.576 sayfa. (b) Uzaklık 12 bit (4 KiB = 2¹²), sayfa numarası 20 bit. (c) 2²⁰ · 4 B = 4 MiB. (d) 0x3A7F: sayfa = 0x3 (üst 20 bit), uzaklık = 0xA7F; fiziksel = 7 · 4096 + 0xA7F = 0x7A7F (= 31.359). Puanlama: (a) 2, (b) 2, (c) 3, (d) 3. {{neden: Toplam mantıksal adres alanını sayfa boyutuna böl ¦ Sayfa sayısını girdi boyutuyla çarp ¦ Sayfa numarasını çerçeve numarasıyla değiştirip uzaklığı ekle}}
 > Onaltılıda sayfa boyutu 2¹² ise son üç basamak uzaklıktır; çeviri yalnızca sayfa kısmını değiştirir.
 
 ? klasik
 Bir sistemde her süreç zamanının %80'ini G/Ç bekleyerek geçirmektedir. Bellekte aynı anda 1, 2 ve 4 süreç bulunduğunda yaklaşık işlemci kullanımını hesaplayınız. Çoklu programlamanın faydasını ve sınırını yorumlayınız.
-= Kullanım ≈ 1 − pⁿ, p = 0,8. n = 1: 0,2 (%20). n = 2: 1 − 0,64 = 0,36 (%36). n = 4: 1 − 0,4096 = 0,59 (%59). Süreç sayısı arttıkça işlemcinin boş kalma olasılığı azalır; ancak her süreç bellek ister, bellek yetmeyince sayfa hataları artar (thrashing) ve kullanım düşer. Puanlama: üç hesap 2 + 2 + 2, yorum 4.
+= Kullanım ≈ 1 − pⁿ, p = 0,8. n = 1: 0,2 (%20). n = 2: 1 − 0,64 = 0,36 (%36). n = 4: 1 − 0,4096 = 0,59 (%59). Süreç sayısı arttıkça işlemcinin boş kalma olasılığı azalır; ancak her süreç bellek ister, bellek yetmeyince sayfa hataları artar (thrashing) ve kullanım düşer. Puanlama: üç hesap 2 + 2 + 2, yorum 4. {{neden: Tüm süreçlerin aynı anda G/Ç bekleme olasılığını birden çıkar ¦ Süreç sayısını kullanım formülüne yerleştir ¦ Süreç sayısını kullanım formülüne yerleştir ¦ Süreç sayısını kullanım formülüne yerleştir}}
 > Bu basit model süreçlerin bağımsız beklediğini varsayar.
 
 ## zor
@@ -214,21 +214,21 @@ Bir C programında `for (i = 0; i < 3; i++) fork();` döngüsü çalışınca to
 ? dy
 SJF algoritmasında bir sürecin işlem süresi genellikle önceki işlem sürelerinin üstel ortalamasıyla tahmin edilir.
 = doğru
-> τₙ₊₁ = α tₙ + (1 − α) τₙ.
+> τₙ₊₁ = α tₙ + (1 − α) τₙ. {{neden: Son gerçek süre ile önceki tahmini ağırlıklı ortala}}
 
 ? klasik
 SJF'de bir sürecin bir sonraki işlemci kullanım süresi τₙ₊₁ = α · tₙ + (1 − α) · τₙ formülüyle tahmin edilmektedir (tₙ: son gerçek süre). α = 0,5 ve başlangıç tahmini τ₀ = 10 ms iken gerçek süreler sırasıyla 6, 4, 6, 4 ms gelmiştir. Her adımdaki tahmini hesaplayınız; α = 0 ve α = 1 seçimlerinin anlamını açıklayınız.
-= τ₁ = 0,5 · 6 + 0,5 · 10 = 8; τ₂ = 0,5 · 4 + 0,5 · 8 = 6; τ₃ = 0,5 · 6 + 0,5 · 6 = 6; τ₄ = 0,5 · 4 + 0,5 · 6 = 5 ms. α = 0: τ hiç güncellenmez, geçmiş ölçümler yok sayılır (hep 10). α = 1: yalnızca son ölçüm kullanılır (τₙ₊₁ = tₙ), geçmiş unutulur. Puanlama: dört tahmin 6, α yorumları 4.
+= τ₁ = 0,5 · 6 + 0,5 · 10 = 8; τ₂ = 0,5 · 4 + 0,5 · 8 = 6; τ₃ = 0,5 · 6 + 0,5 · 6 = 6; τ₄ = 0,5 · 4 + 0,5 · 6 = 5 ms. α = 0: τ hiç güncellenmez, geçmiş ölçümler yok sayılır (hep 10). α = 1: yalnızca son ölçüm kullanılır (τₙ₊₁ = tₙ), geçmiş unutulur. Puanlama: dört tahmin 6, α yorumları 4. {{neden: İlk gerçek süre ve başlangıç tahminini formüle yerleştir ¦ İkinci gerçek süre ile önceki tahmini formüle yerleştir ¦ Üçüncü gerçek süre ile önceki tahmini formüle yerleştir ¦ Dördüncü gerçek süre ile önceki tahmini formüle yerleştir ¦ }}
 > Ara değerler, eski ölçümlerin etkisinin üstel olarak azalmasını sağlar.
 
 ? klasik
 P1 (0, 8), P2 (1, 4), P3 (2, 9), P4 (3, 5) süreçleri için Round Robin (q = 4) Gantt şemasını çiziniz ve ortalama bekleme süresini bulunuz. (Aynı anda kuyruğa giren yeni süreç, dilimi dolan süreçten önce kuyruğa eklenir.) Sonucu SRTF (6,5 ms) ile karşılaştırınız.
-= P1 0–4 (kuyruk: P2, P3, P4, P1), P2 4–8 (bitti), P3 8–12, P4 12–16, P1 16–20 (bitti), P3 20–24, P4 24–25 (bitti), P3 25–26 (bitti). Bitişler: P1 20, P2 8, P3 26, P4 25. Dönüş: 20, 7, 24, 22. Bekleme: 12, 3, 15, 17 ⇒ ort. 47/4 = 11,75 ms. RR ortalama beklemede SRTF'den çok kötüdür ama süreleri bilmeyi gerektirmez ve her süreci kısa aralıklarla çalıştırarak adil davranır. Puanlama: Gantt 5, bekleme 3, karşılaştırma 2.
+= P1 0–4 (kuyruk: P2, P3, P4, P1), P2 4–8 (bitti), P3 8–12, P4 12–16, P1 16–20 (bitti), P3 20–24, P4 24–25 (bitti), P3 25–26 (bitti). Bitişler: P1 20, P2 8, P3 26, P4 25. Dönüş: 20, 7, 24, 22. Bekleme: 12, 3, 15, 17 ⇒ ort. 47/4 = 11,75 ms. RR ortalama beklemede SRTF'den çok kötüdür ama süreleri bilmeyi gerektirmez ve her süreci kısa aralıklarla çalıştırarak adil davranır. Puanlama: Gantt 5, bekleme 3, karşılaştırma 2. {{neden: Bitişten varışı çıkarıp dönüşü, dönüşten işlem süresini çıkarıp beklemeyi bul ¦  ¦ Dört sürecin bekleme sürelerini toplayıp dörde böl}}
 > RR'de bekleme hesabı için bekleme = bitiş − varış − süre formülü en güvenli yoldur.
 
 ? klasik
 Bir dosya sunucusunda 1 GiB RAM ve 4 KiB sayfa vardır. (a) Fiziksel bellekte kaç çerçeve vardır? (b) Bellek erişimi 100 ns, sayfa hatası servis süresi 8 ms'dir. Sayfa hatası olasılığı p iken etkin erişim süresini veren formülü yazınız ve p = 0,001 için hesaplayınız. (c) Etkin erişim süresinin 110 ns'yi aşmaması için p en fazla ne olmalıdır?
-= (a) 2³⁰ / 2¹² = 2¹⁸ = 262.144 çerçeve. (b) EAT = (1 − p) · 100 ns + p · 8.000.000 ns. p = 0,001: 0,999 · 100 + 8000 = 99,9 + 8000 = 8099,9 ns ≈ 8,1 µs (yaklaşık 81 kat yavaş). (c) 100 + p(8.000.000 − 100) ≤ 110 ⇒ p ≤ 10 / 7.999.900 ≈ 1,25 · 10⁻⁶ (yaklaşık 800.000 erişimde 1 hata). Puanlama: (a) 2, (b) 4, (c) 4.
+= (a) 2³⁰ / 2¹² = 2¹⁸ = 262.144 çerçeve. (b) EAT = (1 − p) · 100 ns + p · 8.000.000 ns. p = 0,001: 0,999 · 100 + 8000 = 99,9 + 8000 = 8099,9 ns ≈ 8,1 µs (yaklaşık 81 kat yavaş). (c) 100 + p(8.000.000 − 100) ≤ 110 ⇒ p ≤ 10 / 7.999.900 ≈ 1,25 · 10⁻⁶ (yaklaşık 800.000 erişimde 1 hata). Puanlama: (a) 2, (b) 4, (c) 4. {{neden: Fiziksel bellek boyutunu sayfa boyutuna böl ¦ Normal erişim ve sayfa hatası sürelerini olasılıklarıyla ağırlıklandır ¦ Verilen hata olasılığını etkin erişim formülüne yerleştir ¦ Etkin erişim süresini üst sınırla eşitsizliğe koy ¦ Eşitsizlikte p değerini yalnız bırak}}
 > Disk ile bellek arasındaki 10⁵ kat hız farkı, sayfa hatalarının ne kadar nadir olması gerektiğini gösterir.
 
 ? klasik
@@ -243,17 +243,17 @@ int main(void) {
     return 0;
 }
 ```
-= İlk iki fork'tan sonra 2² = 4 süreç ⇒ "A" 4 kez yazılır. Üçüncü fork her birini ikiye katlar ⇒ 8 süreç ⇒ "B" 8 kez yazılır. Toplam 8 süreç (7 yeni), 12 satır. Puanlama: süreç sayısı 4, A sayısı 3, B sayısı 3.
+= İlk iki fork'tan sonra 2² = 4 süreç ⇒ "A" 4 kez yazılır. Üçüncü fork her birini ikiye katlar ⇒ 8 süreç ⇒ "B" 8 kez yazılır. Toplam 8 süreç (7 yeni), 12 satır. Puanlama: süreç sayısı 4, A sayısı 3, B sayısı 3. {{neden: Her fork çağrısı mevcut süreç sayısını ikiye katlar ¦ Mevcut tüm süreçler aynı yazdırma satırını çalıştırır ¦  ¦ Önceki süreç sayısını ikiyle çarp ¦ Oluşan tüm süreçler ikinci yazdırma satırını çalıştırır}}
 > Çıktının sırası zamanlayıcıya bağlıdır ve her çalıştırmada değişebilir.
 
 ? klasik
 Bir işletim sisteminde Round Robin zaman dilimi seçilecektir. Bağlam değiştirme 0,5 ms sürmektedir. q = 2, 10 ve 100 ms için işlemcinin yararlı iş oranını hesaplayınız (süreçler dilimi tam kullansın). Etkileşimli bir sistemde 10 süreç varken her sürecin en kötü durumda kaç ms içinde yeniden çalışacağını her q için bulunuz ve uygun q'yu öneriniz.
-= Yararlı oran = q / (q + 0,5): q = 2 ⇒ %80; q = 10 ⇒ %95,2; q = 100 ⇒ %99,5. En kötü yeniden çalışma süresi ≈ 9 · (q + 0,5) (diğer 9 süreç birer dilim ve geçiş): q = 2 ⇒ 22,5 ms; q = 10 ⇒ 94,5 ms; q = 100 ⇒ 904,5 ms. q = 100 ms'de kullanıcı ~1 s gecikme hisseder; q = 2 ms'de ek yük %20'dir. q = 10 ms iyi bir dengedir (%95 verim, ~0,1 s yanıt). Puanlama: oranlar 4, gecikmeler 4, öneri 2.
+= Yararlı oran = q / (q + 0,5): q = 2 ⇒ %80; q = 10 ⇒ %95,2; q = 100 ⇒ %99,5. En kötü yeniden çalışma süresi ≈ 9 · (q + 0,5) (diğer 9 süreç birer dilim ve geçiş): q = 2 ⇒ 22,5 ms; q = 10 ⇒ 94,5 ms; q = 100 ⇒ 904,5 ms. q = 100 ms'de kullanıcı ~1 s gecikme hisseder; q = 2 ms'de ek yük %20'dir. q = 10 ms iyi bir dengedir (%95 verim, ~0,1 s yanıt). Puanlama: oranlar 4, gecikmeler 4, öneri 2. {{neden: Zaman dilimini dilim ve bağlam değiştirme toplamına böl ¦ İlk zaman dilimi için yararlı iş oranını bul ¦ İkinci zaman dilimi için yararlı iş oranını bul ¦ Diğer süreçlerin toplam dilim ve geçiş süresini bul ¦ İkinci zaman dilimi için en kötü gecikmeyi bul ¦ Üçüncü zaman dilimi için en kötü gecikmeyi bul ¦  ¦  ¦ }}
 > Pratikte q genellikle 10–100 ms aralığında seçilir.
 
 ? klasik
 Bir bilgisayarda FAT32 dosya sistemi kullanılmaktadır ve kullanıcı 6 GB'lık bir video dosyasını USB belleğe kopyalayamamaktadır. Nedenini açıklayınız ve iki çözüm öneriniz. Ayrıca mutlak ve göreli yol kavramlarını /home/ayse/belgeler/odev.txt dosyasına, çalışma dizini /home/ayse/resimler iken erişim örneğiyle açıklayınız.
-= FAT32'de dosya boyutu alanı 32 bittir ⇒ en büyük dosya 2³² − 1 B ≈ 4 GiB; 6 GB dosya sığmaz. Çözümler: belleği exFAT veya NTFS ile biçimlendirmek; dosyayı parçalara bölmek (sıkıştırıcıyla). Mutlak yol kökten başlar: /home/ayse/belgeler/odev.txt. Göreli yol çalışma dizinine göredir: ../belgeler/odev.txt (.. üst dizin). Puanlama: neden 4, çözümler 2, yollar 4.
+= FAT32'de dosya boyutu alanı 32 bittir ⇒ en büyük dosya 2³² − 1 B ≈ 4 GiB; 6 GB dosya sığmaz. Çözümler: belleği exFAT veya NTFS ile biçimlendirmek; dosyayı parçalara bölmek (sıkıştırıcıyla). Mutlak yol kökten başlar: /home/ayse/belgeler/odev.txt. Göreli yol çalışma dizinine göredir: ../belgeler/odev.txt (.. üst dizin). Puanlama: neden 4, çözümler 2, yollar 4. {{neden:  ¦ İşaretsiz otuz iki bitlik en büyük bayt sınırını belirle}}
 > Dosya sisteminin sınırları, onu tasarlarken seçilen alan bit sayılarından gelir (5. hafta).
 
 ## orta

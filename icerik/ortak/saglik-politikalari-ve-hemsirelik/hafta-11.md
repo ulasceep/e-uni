@@ -115,7 +115,7 @@ Bir ASM'de üç aile hekimi biriminin kayıtlı kişi sayıları 3200, 3600 ve 2
 * 3200
 - 3400
 - 3600
-> Toplam 3200 + 3600 + 2800 = 9600; 9600 / 3 = 3200. 2800 en küçük, 3600 en büyük birimin sayısıdır; ortalama değildir.
+> Toplam 3200 + 3600 + 2800 = 9600; 9600 / 3 = 3200. 2800 en küçük, 3600 en büyük birimin sayısıdır; ortalama değildir. {{neden: Tüm birimlerin kayıtlı kişi sayılarını topla ¦ Toplam kayıtlı kişiyi birim sayısına böl}}
 
 ? coktan
 Hedef grupta 180 bebeği olan bir birimde 171 bebek aşı takvimine uygun aşılanmıştır. Kapsama oranı yüzde kaçtır?

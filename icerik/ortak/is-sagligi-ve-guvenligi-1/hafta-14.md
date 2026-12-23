@@ -259,7 +259,7 @@ Bir kimya tesisinde çözücü depolama alanı için yangından korunma önlemle
 
 ? klasik
 Bir işyerinde çalışan sayısı ve tehlike sınıfı şöyledir: A işyeri az tehlikeli, 45 çalışan; B işyeri tehlikeli, 45 çalışan; C işyeri çok tehlikeli, 45 çalışan. Her biri için en az kaç ilk yardımcı gerektiğini hesaplayınız ve sonucu yorumlayınız.
-= Oranlar: az tehlikeli her 20, tehlikeli her 15, çok tehlikeli her 10 çalışana kadar bir ilk yardımcı. A: 45 / 20 = 2,25, yukarı yuvarlanarak 3 ilk yardımcı. B: 45 / 15 = 3, yani 3 ilk yardımcı. C: 45 / 10 = 4,5, yukarı yuvarlanarak 5 ilk yardımcı. Yorum: tehlike arttıkça kaza olasılığı ve ağırlığı arttığından daha fazla ilk yardımcı gerekir; vardiyalı çalışmada her vardiya için ayrıca planlama yapılmalıdır. Puanlama: her hesap 2,5, yorum 2,5.
+= Oranlar: az tehlikeli her 20, tehlikeli her 15, çok tehlikeli her 10 çalışana kadar bir ilk yardımcı. A: 45 / 20 = 2,25, yukarı yuvarlanarak 3 ilk yardımcı. B: 45 / 15 = 3, yani 3 ilk yardımcı. C: 45 / 10 = 4,5, yukarı yuvarlanarak 5 ilk yardımcı. Yorum: tehlike arttıkça kaza olasılığı ve ağırlığı arttığından daha fazla ilk yardımcı gerekir; vardiyalı çalışmada her vardiya için ayrıca planlama yapılmalıdır. Puanlama: her hesap 2,5, yorum 2,5. {{neden: Çalışan sayısını az tehlikeli sınıf oranına bölüp yukarı yuvarla ¦ Çalışan sayısını tehlikeli sınıf oranına böl ¦ Çalışan sayısını çok tehlikeli sınıf oranına bölüp yukarı yuvarla}}
 > "Her ... çalışana kadar" ifadesi kesirli sonucun yukarı yuvarlanmasını gerektirir.
 
 ? klasik

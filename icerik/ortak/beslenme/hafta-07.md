@@ -197,7 +197,7 @@ Büyüme izleminde kullanılan göstergeleri ve z-skoru ölçütlerini tablo hâ
 ? klasik
 15 kg ve 25 kg ağırlığındaki iki çocuğun günlük sıvı gereksinimini Holliday-Segar yöntemiyle hesaplayınız.
 = 15 kg: ilk 10 kg × 100 = 1000 mL; kalan 5 kg × 50 = 250 mL; toplam 1250 mL/gün. 25 kg: 10 × 100 = 1000; 10 × 50 = 500; 5 × 20 = 100; toplam 1600 mL/gün.
-= Puanlama: yöntem 2 puan, her hesap 4 puan.
+= Puanlama: yöntem 2 puan, her hesap 4 puan. {{neden: Holliday-Segar ilk dilim katsayısıyla çarp ¦ İkinci dilim ağırlığını katsayısıyla çarpıp ilk dilime ekle ¦ İlk dilim ağırlığını Holliday-Segar katsayısıyla çarp ¦ İkinci dilim ağırlığını kendi katsayısıyla çarp ¦ Üçüncü dilimi katsayısıyla çarpıp tüm dilimleri topla}}
 > Yalnızca anne sütüyle beslenen bebeğe ek su verilmediği unutulmamalıdır.
 
 ? klasik

@@ -69,7 +69,7 @@ Yol, halka, yıldız ve tam örgü topolojilerini maliyet, güvenilirlik ve tek 
 
 ? klasik
 192.168.10.77/26 adresi için alt ağ maskesini, ağ adresini, yayın adresini, kullanılabilir host aralığını ve host sayısını bulunuz.
-= /26 ⇒ maske 255.255.255.192. Son sekizlide blok boyutu 2⁶ = 64 ⇒ bloklar 0, 64, 128, 192; 77, 64–127 bloğundadır. Ağ adresi 192.168.10.64; yayın adresi 192.168.10.127; kullanılabilir 192.168.10.65 – 192.168.10.126; host sayısı 2⁶ − 2 = 62. Puanlama: maske 2, ağ 2, yayın 2, aralık 2, sayı 2.
+= /26 ⇒ maske 255.255.255.192. Son sekizlide blok boyutu 2⁶ = 64 ⇒ bloklar 0, 64, 128, 192; 77, 64–127 bloğundadır. Ağ adresi 192.168.10.64; yayın adresi 192.168.10.127; kullanılabilir 192.168.10.65 – 192.168.10.126; host sayısı 2⁶ − 2 = 62. Puanlama: maske 2, ağ 2, yayın 2, aralık 2, sayı 2. {{neden:  ¦ Ağ bitlerinden maskeyi ve kalan host bitlerinden blok boyutunu bul ¦ Blok boyutunun katlarını sıralayıp adresin düştüğü aralığı belirle}}
 > Ağ adresi, IP adresinin maskeyle VE işlemidir: 77 AND 192 = 64.
 
 ? klasik
@@ -84,7 +84,7 @@ Kapsülleme kavramını açıklayınız. Bir HTTP mesajı gönderilirken taşım
 
 ? klasik
 1500 baytlık bir paket 100 Mbit/s hızındaki bir bağlantıda 2000 km uzağa gönderilmektedir (sinyal hızı 2 · 10⁸ m/s). İletim gecikmesini, yayılma gecikmesini ve toplam gecikmeyi (kuyruk ve işleme ihmal) hesaplayınız. Hangisi baskındır?
-= İletim = L/R = 1500 · 8 / 10⁸ = 12.000 / 10⁸ = 1,2 · 10⁻⁴ s = 120 µs. Yayılma = d/v = 2 · 10⁶ / 2 · 10⁸ = 10⁻² s = 10 ms. Toplam ≈ 10,12 ms. Uzun mesafede yayılma gecikmesi baskındır; hızı artırmak yalnızca iletim gecikmesini azaltır. Puanlama: iletim 4, yayılma 4, yorum 2.
+= İletim = L/R = 1500 · 8 / 10⁸ = 12.000 / 10⁸ = 1,2 · 10⁻⁴ s = 120 µs. Yayılma = d/v = 2 · 10⁶ / 2 · 10⁸ = 10⁻² s = 10 ms. Toplam ≈ 10,12 ms. Uzun mesafede yayılma gecikmesi baskındır; hızı artırmak yalnızca iletim gecikmesini azaltır. Puanlama: iletim 4, yayılma 4, yorum 2. {{neden: Paket boyutunu bite çevirip bağlantı hızına böl ¦ Mesafeyi metreye çevirip sinyal hızına böl}}
 > Yayılma gecikmesi fizik yasalarıyla sınırlıdır; daha hızlı bağlantı onu düşürmez.
 
 ## orta
@@ -141,12 +141,12 @@ Bir cihazın IP adresi paket bir yönlendiriciden geçtiğinde (NAT yoksa) deği
 
 ? klasik
 172.16.45.200/20 adresi için alt ağ maskesini, ağ ve yayın adreslerini, host sayısını bulunuz.
-= /20 ⇒ maske 255.255.240.0 (üçüncü sekizlide 11110000 = 240). Üçüncü sekizlide blok boyutu 2⁴ = 16 ⇒ 0, 16, 32, 48 …; 45, 32–47 bloğundadır. Ağ: 172.16.32.0, yayın: 172.16.47.255, kullanılabilir: 172.16.32.1 – 172.16.47.254, host sayısı 2¹² − 2 = 4094. Puanlama: maske 2, ağ 3, yayın 3, host 2.
+= /20 ⇒ maske 255.255.240.0 (üçüncü sekizlide 11110000 = 240). Üçüncü sekizlide blok boyutu 2⁴ = 16 ⇒ 0, 16, 32, 48 …; 45, 32–47 bloğundadır. Ağ: 172.16.32.0, yayın: 172.16.47.255, kullanılabilir: 172.16.32.1 – 172.16.47.254, host sayısı 2¹² − 2 = 4094. Puanlama: maske 2, ağ 3, yayın 3, host 2. {{neden:  ¦ İlk yirmi biti bir yaparak alt ağ maskesini oluştur ¦ Üçüncü sekizlide kalan host bitlerinden blok boyutunu bul ¦ Blok katlarını sıralayıp üçüncü sekizlinin düştüğü aralığı belirle ¦ Bloğun başını ağ, sonunu yayın adresi alıp host sayısını bul}}
 > Önek 16 ile 24 arasındaysa hesap üçüncü sekizlide yapılır.
 
 ? klasik
 192.168.5.0/24 ağı her birinde en az 50 host olan 4 eşit alt ağa bölünecektir. Yeni öneki, maskeyi ve her alt ağın ağ adresi, ilk–son kullanılabilir adres ve yayın adresini veriniz.
-= 4 alt ağ ⇒ 2 bit ödünç ⇒ /26 (maske 255.255.255.192), her biri 62 host ≥ 50 ✓. Alt ağlar: (1) 192.168.5.0: .1 – .62, yayın .63. (2) 192.168.5.64: .65 – .126, yayın .127. (3) 192.168.5.128: .129 – .190, yayın .191. (4) 192.168.5.192: .193 – .254, yayın .255. Puanlama: önek ve maske 2, dört alt ağ 2'şer.
+= 4 alt ağ ⇒ 2 bit ödünç ⇒ /26 (maske 255.255.255.192), her biri 62 host ≥ 50 ✓. Alt ağlar: (1) 192.168.5.0: .1 – .62, yayın .63. (2) 192.168.5.64: .65 – .126, yayın .127. (3) 192.168.5.128: .129 – .190, yayın .191. (4) 192.168.5.192: .193 – .254, yayın .255. Puanlama: önek ve maske 2, dört alt ağ 2'şer. {{neden:  ¦ Dört alt ağ için gereken bit sayısını logaritmayla bul ¦ Ödünç bitleri öneke ekleyip host koşulunu doğrula}}
 > Ardışık alt ağlar blok boyutu (64) kadar artar.
 
 ? klasik
@@ -156,12 +156,12 @@ Bir şirketin üç bölümü sırasıyla 100, 50 ve 20 host gerektirmektedir. Ş
 
 ? klasik
 Bir paket kaynak ile hedef arasında depola-ilet yöntemiyle çalışan iki yönlendiriciden (toplam 3 bağlantı) geçmektedir. Her bağlantı 10 Mbit/s, paket 1500 bayt, her bağlantının yayılma gecikmesi 1 ms'dir. Paketin uçtan uca gecikmesini hesaplayınız (kuyruk ve işleme ihmal).
-= Her bağlantıda iletim = 12.000 bit / 10⁷ bit/s = 1,2 ms. Depola-ilet: her yönlendirici paketin tamamını aldıktan sonra iletir ⇒ 3 iletim = 3,6 ms. Yayılma: 3 · 1 ms = 3 ms. Toplam = 6,6 ms. Puanlama: tek iletim 3, toplam iletim 3, yayılma 2, toplam 2.
+= Her bağlantıda iletim = 12.000 bit / 10⁷ bit/s = 1,2 ms. Depola-ilet: her yönlendirici paketin tamamını aldıktan sonra iletir ⇒ 3 iletim = 3,6 ms. Yayılma: 3 · 1 ms = 3 ms. Toplam = 6,6 ms. Puanlama: tek iletim 3, toplam iletim 3, yayılma 2, toplam 2. {{neden: Tek bağlantı iletim gecikmesini bağlantı sayısıyla çarp ¦ Tek bağlantı yayılma gecikmesini bağlantı sayısıyla çarp}}
 > N paket art arda gönderilirse toplam süre ≈ (N + 2) · L/R + yayılma olur (ardışık düzen etkisi).
 
 ? klasik
 Bir kullanıcı ile sunucu arasında bağlantı hızları sırasıyla 100 Mbit/s (ev ağı), 20 Mbit/s (internet servis sağlayıcısı bağlantısı) ve 1 Gbit/s'dir (sunucu). 5 MB'lık bir dosyanın aktarımında darboğaz hangisidir? Yayılma gecikmesi toplam 40 ms ise aktarım süresini yaklaşık hesaplayınız.
-= Verim en yavaş bağlantıyla sınırlıdır ⇒ darboğaz 20 Mbit/s. İletim ≈ 5 · 10⁶ · 8 / 2 · 10⁷ = 2 s. Toplam ≈ 2 + 0,04 = 2,04 s. Ev ağını 1 Gbit/s'ye yükseltmek bu süreyi değiştirmez; yalnızca servis sağlayıcı bağlantısını hızlandırmak süreyi azaltır. Puanlama: darboğaz 3, süre 5, yorum 2.
+= Verim en yavaş bağlantıyla sınırlıdır ⇒ darboğaz 20 Mbit/s. İletim ≈ 5 · 10⁶ · 8 / 2 · 10⁷ = 2 s. Toplam ≈ 2 + 0,04 = 2,04 s. Ev ağını 1 Gbit/s'ye yükseltmek bu süreyi değiştirmez; yalnızca servis sağlayıcı bağlantısını hızlandırmak süreyi azaltır. Puanlama: darboğaz 3, süre 5, yorum 2. {{neden:  ¦ Üç bağlantı hızı arasından en küçüğünü seç}}
 > Büyük dosyalarda iletim, küçük isteklerde gecikme (RTT) baskındır.
 
 ? klasik
@@ -187,7 +187,7 @@ DHCP, DNS ve NAT'ın ev ağındaki rollerini açıklayınız. Bir evdeki 8 cihaz
 - 125 KB
 - 5 MB
 - 50 MB
-> 10⁸ · 0,05 = 5 · 10⁶ bit.
+> 10⁸ · 0,05 = 5 · 10⁶ bit. {{neden: Bant genişliğini gidiş-dönüş süresiyle çarp}}
 
 ? coktan
 10.20.30.40/12 adresinin ağ adresi nedir?
@@ -223,22 +223,22 @@ Bir /31 veya /32 önekli ağ, klasik kurala (2^(32−n) − 2) göre kullanılab
 
 ? klasik
 Bir istemci 10 Mbit/s bağlantıyla 5000 km uzaktaki sunucudan (sinyal hızı 2 · 10⁸ m/s) 1 KB'lık bir dosyayı ve 100 MB'lık bir dosyayı indirmektedir. TCP bağlantı kurulumu bir gidiş-dönüş, istek-yanıt bir gidiş-dönüş sürer. Her dosya için toplam süreyi yaklaşık hesaplayınız ve hangi gecikmenin baskın olduğunu yorumlayınız.
-= Tek yön yayılma = 5 · 10⁶ / 2 · 10⁸ = 25 ms ⇒ RTT = 50 ms; 2 RTT = 100 ms. 1 KB: iletim = 8000 / 10⁷ = 0,8 ms ⇒ toplam ≈ 100,8 ms (gecikme baskın). 100 MB: iletim = 8 · 10⁸ / 10⁷ = 80 s ⇒ toplam ≈ 80,1 s (bant genişliği baskın). Küçük dosyalarda hızı artırmak işe yaramaz, gecikme (mesafe, RTT sayısı) azaltılmalıdır; büyük dosyalarda bant genişliği belirleyicidir. Puanlama: RTT 2, iki süre 3 + 3, yorum 2.
+= Tek yön yayılma = 5 · 10⁶ / 2 · 10⁸ = 25 ms ⇒ RTT = 50 ms; 2 RTT = 100 ms. 1 KB: iletim = 8000 / 10⁷ = 0,8 ms ⇒ toplam ≈ 100,8 ms (gecikme baskın). 100 MB: iletim = 8 · 10⁸ / 10⁷ = 80 s ⇒ toplam ≈ 80,1 s (bant genişliği baskın). Küçük dosyalarda hızı artırmak işe yaramaz, gecikme (mesafe, RTT sayısı) azaltılmalıdır; büyük dosyalarda bant genişliği belirleyicidir. Puanlama: RTT 2, iki süre 3 + 3, yorum 2. {{neden: Mesafeyi metreye çevirip sinyal hızına böl ¦ Gidiş-dönüş için tek yön yayılmayı ikiyle çarp ¦ Bağlantı kurulumu ve istek-yanıt için RTT değerini ikiyle çarp ¦ Dosya boyutunu bite çevirip bağlantı hızına böl ¦ İletim süresini iki RTT gecikmesine ekle ¦ Büyük dosyayı bite çevirip bağlantı hızına böl ¦ İletim süresini iki RTT gecikmesine ekle}}
 > İçerik dağıtım ağları (CDN), sunucuyu kullanıcıya yaklaştırarak RTT'yi azaltır.
 
 ? klasik
 Bir IP adresinin ağ adresini bulmak için kullanılan VE (AND) işlemini açıklayınız. 10.20.30.40/12 ve 200.10.5.99/28 için ağ ve yayın adreslerini ikili işlemle gösteriniz.
-= Ağ adresi = IP AND maske; yayın = ağ adresi OR (maskenin tersi). /12: maske 255.240.0.0; ikinci sekizli 20 = 00010100 AND 11110000 = 00010000 = 16 ⇒ ağ 10.16.0.0; yayın: 16 OR 00001111 = 31 ve kalan sekizliler 255 ⇒ 10.31.255.255. /28: maske 255.255.255.240; 99 = 01100011 AND 11110000 = 01100000 = 96 ⇒ ağ 200.10.5.96; yayın 96 OR 15 = 111 ⇒ 200.10.5.111 (host 14). Puanlama: kural 2, /12 4, /28 4.
+= Ağ adresi = IP AND maske; yayın = ağ adresi OR (maskenin tersi). /12: maske 255.240.0.0; ikinci sekizli 20 = 00010100 AND 11110000 = 00010000 = 16 ⇒ ağ 10.16.0.0; yayın: 16 OR 00001111 = 31 ve kalan sekizliler 255 ⇒ 10.31.255.255. /28: maske 255.255.255.240; 99 = 01100011 AND 11110000 = 01100000 = 96 ⇒ ağ 200.10.5.96; yayın 96 OR 15 = 111 ⇒ 200.10.5.111 (host 14). Puanlama: kural 2, /12 4, /28 4. {{neden: Ağ adresiyle maskenin tersini OR işlemine sok ¦ İkinci adresin son sekizlisini maskeyle AND işlemine sok ¦ Bulunan ağ adresini maskenin tersiyle OR işlemine sok ¦ }}
 > Yönlendiriciler bu VE işlemini her pakette donanımda yapar.
 
 ? klasik
 Bir üniversite kampüsünde 6 fakülte vardır; her fakülte en fazla 1000 cihaz barındıracaktır. 172.20.0.0/16 adres bloğu eşit alt ağlara bölünecektir. Uygun öneki, alt ağ başına host sayısını, oluşturulabilecek alt ağ sayısını ve ilk üç alt ağın adreslerini bulunuz.
-= 1000 host ⇒ 2¹⁰ − 2 = 1022 ≥ 1000 ⇒ host kısmı 10 bit ⇒ /22. Alt ağ sayısı 2^(22 − 16) = 64 (6 fakülteye fazlasıyla yeter). Blok boyutu üçüncü sekizlide 2² = 4 ⇒ 172.20.0.0/22 (.0.1 – .3.254), 172.20.4.0/22 (.4.1 – .7.254), 172.20.8.0/22 (.8.1 – .11.254). Puanlama: önek 3, host sayısı 2, alt ağ sayısı 2, adresler 3.
+= 1000 host ⇒ 2¹⁰ − 2 = 1022 ≥ 1000 ⇒ host kısmı 10 bit ⇒ /22. Alt ağ sayısı 2^(22 − 16) = 64 (6 fakülteye fazlasıyla yeter). Blok boyutu üçüncü sekizlide 2² = 4 ⇒ 172.20.0.0/22 (.0.1 – .3.254), 172.20.4.0/22 (.4.1 – .7.254), 172.20.8.0/22 (.8.1 – .11.254). Puanlama: önek 3, host sayısı 2, alt ağ sayısı 2, adresler 3. {{neden:  ¦ Gerekli host sayısını karşılayan en küçük ikinin kuvvetini seç ¦  ¦ Host bitlerini otuz ikiden çıkarıp ödünç bitlerle alt ağları say ¦ Üçüncü sekizlide kalan host bitlerinden artış adımını bul ¦ Üçüncü sekizliyi blok boyutu kadar artırarak ilk alt ağları yaz}}
 > Fakülte sayısına göre değil host gereksinimine göre önek seçmek büyüme payı bırakır.
 
 ? klasik
 Ses görüşmesi uygulaması 20 ms'de bir 160 baytlık ses verisi göndermektedir. Her pakete 12 B RTP, 8 B UDP ve 20 B IP başlığı eklenir. (a) Paket boyutunu ve gereken bit hızını bulunuz. (b) Başlıkların ek yükü yüzde kaçtır? (c) Aynı veri TCP ile (20 B başlık) gönderilseydi paket boyutu ne olurdu ve gerçek zamanlı ses için neden UDP tercih edilir?
-= (a) 160 + 12 + 8 + 20 = 200 B; saniyede 50 paket ⇒ 200 · 8 · 50 = 80.000 bit/s = 80 kbit/s (veri kısmı 64 kbit/s). (b) 40 / 200 = %20. (c) 160 + 12 + 20 + 20 = 212 B. TCP kayıp paketi yeniden gönderir ve sırayı bekletir; geç gelen ses verisi işe yaramaz ve gecikme/takılma yaratır. UDP gecikmeyi düşük tutar, kayıp küçük bir ses bozulmasına neden olur. Puanlama: (a) 4, (b) 2, (c) 4.
+= (a) 160 + 12 + 8 + 20 = 200 B; saniyede 50 paket ⇒ 200 · 8 · 50 = 80.000 bit/s = 80 kbit/s (veri kısmı 64 kbit/s). (b) 40 / 200 = %20. (c) 160 + 12 + 20 + 20 = 212 B. TCP kayıp paketi yeniden gönderir ve sırayı bekletir; geç gelen ses verisi işe yaramaz ve gecikme/takılma yaratır. UDP gecikmeyi düşük tutar, kayıp küçük bir ses bozulmasına neden olur. Puanlama: (a) 4, (b) 2, (c) 4. {{neden: Veri ve başlıkları topla, bir saniyeyi paket aralığına böl ¦ Paket boyutunu bite çevirip saniyedeki paket sayısıyla çarp ¦ Toplam başlık boyutunu paket boyutuna böl}}
 > Ethernet çerçeve başlıkları da eklenince gerçek bant ihtiyacı daha da artar.
 
 ? klasik
@@ -257,5 +257,5 @@ Aşağıdaki HTTP durumlarında sunucunun döndürmesi beklenen durum kodunu ve 
 
 ? klasik
 Bir kurumun yönlendiricileri arasında 20 adet noktadan noktaya bağlantı vardır; her bağlantıda yalnızca 2 cihaz (iki uç) adres alacaktır. 10.0.0.0/24 bloğundan bu bağlantılara adres vermek için en uygun öneki bulunuz. Bu blokta kaç bağlantı adreslenebilir? İlk iki bağlantının ağ, uç ve yayın adreslerini yazınız. /24 yerine her bağlantıya /24 verilseydi kaç adres boşa giderdi?
-= 2 host ⇒ 2² − 2 = 2 ⇒ /30. /24 içinde 2^(30 − 24) = 64 adet /30 ⇒ 20 bağlantı için yeterli. 1. bağlantı: ağ 10.0.0.0, uçlar .1 ve .2, yayın .3. 2. bağlantı: ağ 10.0.0.4, uçlar .5 ve .6, yayın .7. Her bağlantıya /24 verilseydi bağlantı başına 254 − 2 = 252 kullanılabilir adres boşa gider ⇒ 20 · 252 = 5040 adres israf olurdu. Puanlama: önek 3, bağlantı sayısı 2, adresler 3, israf 2.
+= 2 host ⇒ 2² − 2 = 2 ⇒ /30. /24 içinde 2^(30 − 24) = 64 adet /30 ⇒ 20 bağlantı için yeterli. 1. bağlantı: ağ 10.0.0.0, uçlar .1 ve .2, yayın .3. 2. bağlantı: ağ 10.0.0.4, uçlar .5 ve .6, yayın .7. Her bağlantıya /24 verilseydi bağlantı başına 254 − 2 = 252 kullanılabilir adres boşa gider ⇒ 20 · 252 = 5040 adres israf olurdu. Puanlama: önek 3, bağlantı sayısı 2, adresler 3, israf 2. {{neden:  ¦ İki uç için gereken en küçük host bitini belirle ¦ Ödünç alınan bit sayısıyla oluşturulabilecek alt ağları say ¦  ¦ Bağlantı başına boşa giden adresi bağlantı sayısıyla çarp}}
 > Bu tür bağlantılarda modern ağlar /31 de kullanır (RFC 3021).

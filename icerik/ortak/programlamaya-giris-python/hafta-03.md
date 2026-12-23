@@ -45,7 +45,7 @@ Aşağıdakilerden hangisi geçerli bir Python değişken adıdır?
 - 10
 - 11
 - 8
-> 5 + 3 = 8, 8 · 2 = 16.
+> 5 + 3 = 8, 8 · 2 = 16. {{neden: Bileşik atama operatörleriyle önce ekleme sonra çarpma yap}}
 
 ? coktan
 İki değişkenin değerini geçici değişken kullanmadan değiştiren Python deyimi hangisidir?
@@ -222,7 +222,7 @@ Kilo (kg) ve boy (m) değerlerinden vücut kitle indeksini (VKİ = kilo / boy²)
 - -4 -3
 - -3.4 3
 * -4 3
-> −17 / 5 = −3.4 → aşağıya −4; kalan −17 − (−20) = 3.
+> −17 / 5 = −3.4 → aşağıya −4; kalan −17 − (−20) = 3. {{neden: Tam bölme operatörü sonucu her zaman eksi sonsuza yuvarlar ¦ Kalanı bölünenden bölen ile bölümün çarpımını çıkararak bul}}
 
 ? coktan
 `print(5 // 2 * 2.0)` çıktısı nedir?

@@ -68,7 +68,7 @@ P(x): "x > 3" yüklemi için P(2) nedir?
 
 ? klasik
 P(x): "x² < 10" yüklemi için tanım kümesi {1, 2, 3, 4} olsun. ∀x P(x) ve ∃x P(x) ifadelerinin doğruluk değerlerini gerekçesiyle bulunuz.
-= P(1): 1 < 10 D; P(2): 4 < 10 D; P(3): 9 < 10 D; P(4): 16 < 10 Y. ∀x P(x) ≡ P(1) ∧ … ∧ P(4) = Y (karşı örnek x = 4). ∃x P(x) = D (ör. x = 1). Puanlama: değerler 4, ∀ 3, ∃ 3.
+= P(1): 1 < 10 D; P(2): 4 < 10 D; P(3): 9 < 10 D; P(4): 16 < 10 Y. ∀x P(x) ≡ P(1) ∧ … ∧ P(4) = Y (karşı örnek x = 4). ∃x P(x) = D (ör. x = 1). Puanlama: değerler 4, ∀ 3, ∃ 3. {{neden: Tanım kümesindeki ilk elemanı yüklemde yerine koy ¦ İkinci elemanın karesini koşulla karşılaştır ¦ Üçüncü elemanın karesini koşulla karşılaştır ¦ Tek bir yanlış değer evrensel niceleyiciyi yanlışlar ¦ En az bir doğru değer varlıksal niceleyiciyi doğrular}}
 > Sonlu tanım kümesinde ∀ büyük bir "ve", ∃ büyük bir "veya"dır.
 
 ? klasik
@@ -83,7 +83,7 @@ Niceleyicilerin değili için De Morgan kurallarını yazınız ve "Bazı öğre
 
 ? klasik
 Tanım kümesi tam sayılar olmak üzere ∃x (x² = 2) ifadesinin doğruluğunu bulunuz. Tanım kümesi gerçek sayılar olursa sonuç nasıl değişir? Bu örnekten çıkarılacak dersi yazınız.
-= Tam sayılarda x² = 2'yi sağlayan sayı yok (1² = 1, 2² = 4) ⇒ yanlış. Gerçek sayılarda x = √2 ⇒ doğru. Ders: niceleyicili ifadenin doğruluğu tanım kümesine bağlıdır; tanım kümesi her zaman belirtilmelidir. Puanlama: tam sayılar 4, gerçek sayılar 3, ders 3.
+= Tam sayılarda x² = 2'yi sağlayan sayı yok (1² = 1, 2² = 4) ⇒ yanlış. Gerçek sayılarda x = √2 ⇒ doğru. Ders: niceleyicili ifadenin doğruluğu tanım kümesine bağlıdır; tanım kümesi her zaman belirtilmelidir. Puanlama: tam sayılar 4, gerçek sayılar 3, ders 3. {{neden: Ardışık tam sayı kareleri arasında kök kalmadığını göster ¦ Tanım kümesinde sağlayan eleman olmadığından varlıksal önerme yanlıştır ¦ Denklemi sağlayan gerçek sayı örneğini ver ¦ Sağlayan bir gerçek sayı bulunduğundan önerme doğrudur}}
 > Aynı yüklem farklı evrenlerde farklı doğruluk değeri alabilir.
 
 ? klasik
@@ -159,7 +159,7 @@ Pozitif tam sayılarda ∃x ∀y (x ≤ y) ifadesi nedir?
 
 ? klasik
 Tanım kümesi tam sayılar olmak üzere ∀x ∃y (x + y = 0) ve ∃y ∀x (x + y = 0) ifadelerinin anlamlarını ve doğruluk değerlerini açıklayınız.
-= ∀x ∃y: her x için ona bağlı bir y bulunabilir; y = −x seçilir ⇒ doğru (her sayının toplamsal tersi var). ∃y ∀x: tüm x'ler için aynı tek y çalışmalı; x = 0 için y = 0, x = 1 için y = −1 gerekir ⇒ tek y yok ⇒ yanlış. Puanlama: iki anlam 3+3, doğruluklar 2+2.
+= ∀x ∃y: her x için ona bağlı bir y bulunabilir; y = −x seçilir ⇒ doğru (her sayının toplamsal tersi var). ∃y ∀x: tüm x'ler için aynı tek y çalışmalı; x = 0 için y = 0, x = 1 için y = −1 gerekir ⇒ tek y yok ⇒ yanlış. Puanlama: iki anlam 3+3, doğruluklar 2+2. {{neden: Farklı x değerleri farklı y gerektirdiğinden ortak y bulunamaz ¦ Tüm x'ler için geçerli tek y olmadığından önerme yanlıştır}}
 > ∀x∃y'de y, x'in fonksiyonu olabilir; ∃y∀x'te olamaz.
 
 ? klasik
@@ -174,7 +174,7 @@ A(x, y): "x, y'yi sever" olmak üzere şu cümleleri sembolik yazınız: (a) Her
 
 ? klasik
 "Her n doğal sayısı için n² + n + 41 asaldır" iddiasını değerlendiriniz. n = 0, 1, 2 için değerleri hesaplayıp bir karşı örnek bulunuz.
-= n = 0: 41; n = 1: 43; n = 2: 47 (asal). n = 0…39 için asal çıkar, ancak n = 40: 1600 + 40 + 41 = 1681 = 41² asal değil ⇒ iddia yanlış. (n = 41 de karşı örnek: 41 · 43.) Puanlama: üç değer 3, karşı örnek ve hesap 5, sonuç 2.
+= n = 0: 41; n = 1: 43; n = 2: 47 (asal). n = 0…39 için asal çıkar, ancak n = 40: 1600 + 40 + 41 = 1681 = 41² asal değil ⇒ iddia yanlış. (n = 41 de karşı örnek: 41 · 43.) Puanlama: üç değer 3, karşı örnek ve hesap 5, sonuç 2. {{neden: İlk doğal sayıyı ifadede yerine koy ¦ Sıradaki doğal sayıyı ifadede yerine koy ¦ Sonraki değeri yerine koyup asallığını kontrol et ¦ Asallığı bozan karşı örneği tam kare olarak çarpanlara ayır ¦ Tek bir karşı örnek evrensel iddiayı çürütür ¦ }}
 > Çok sayıda doğru örnek, evrensel bir iddiayı kanıtlamaz.
 
 ? klasik
@@ -250,7 +250,7 @@ Tanım kümesi {1, 2, 3} olmak üzere ∃x ∀y (x · y = y) ifadesi nedir?
 
 ? klasik
 Bir fonksiyonun birebir olmasının tanımı "∀a ∀b (f(a) = f(b) → a = b)" şeklindedir. Bu tanımın değilini adım adım yazıp Türkçe olarak ifade ediniz; f(x) = x² (tam sayılarda) için değilin doğru olduğunu gösteriniz.
-= ¬∀a ∀b (f(a) = f(b) → a = b) ≡ ∃a ∃b ¬(f(a) = f(b) → a = b) ≡ ∃a ∃b (f(a) = f(b) ∧ a ≠ b). Türkçe: "Görüntüleri aynı olan iki farklı eleman vardır." f(x) = x²: a = 2, b = −2 için f(2) = f(−2) = 4 ve 2 ≠ −2 ⇒ değil doğrudur, f birebir değildir. Puanlama: adımlar 5, Türkçe 2, örnek 3.
+= ¬∀a ∀b (f(a) = f(b) → a = b) ≡ ∃a ∃b ¬(f(a) = f(b) → a = b) ≡ ∃a ∃b (f(a) = f(b) ∧ a ≠ b). Türkçe: "Görüntüleri aynı olan iki farklı eleman vardır." f(x) = x²: a = 2, b = −2 için f(2) = f(−2) = 4 ve 2 ≠ −2 ⇒ değil doğrudur, f birebir değildir. Puanlama: adımlar 5, Türkçe 2, örnek 3. {{neden: Niceleyici değilleme ve koşul değilleme kurallarını sırayla uygula ¦ Karşı örnek değil önermesini doğruladığından birebirlik bozulur}}
 > ¬(p → q) ≡ p ∧ ¬q dönüşümü niceleyicili ifadelerde de kullanılır.
 
 ? klasik
@@ -260,12 +260,12 @@ Tanım kümesi bir sınıftaki öğrenciler, C(x): "x'in bilgisayarı var", A(x,
 
 ? klasik
 "Her ε > 0 için öyle bir N vardır ki her n > N için |aₙ − L| < ε" (dizinin L'ye yakınsaması) ifadesini sembolik yazınız ve değilini (dizinin L'ye yakınsamaması) niceleyicileri çevirerek yazınız.
-= ∀ε > 0 ∃N ∀n > N (|aₙ − L| < ε). Değil: ∃ε > 0 ∀N ∃n > N (|aₙ − L| ≥ ε). Türkçe: öyle bir ε vardır ki ne kadar büyük N seçilse de N'den sonra L'ye ε'dan uzak kalan bir terim bulunur. Puanlama: sembolik ifade 4, değil 4, Türkçe 2.
+= ∀ε > 0 ∃N ∀n > N (|aₙ − L| < ε). Değil: ∃ε > 0 ∀N ∃n > N (|aₙ − L| ≥ ε). Türkçe: öyle bir ε vardır ki ne kadar büyük N seçilse de N'den sonra L'ye ε'dan uzak kalan bir terim bulunur. Puanlama: sembolik ifade 4, değil 4, Türkçe 2. {{neden: Yakınsama tanımını evrensel ve varlıksal niceleyicilerle yaz ¦ Niceleyicileri tersine çevir ve içteki eşitsizliğin değilini al}}
 > Kısıtlı niceleyiciler (ε > 0, n > N) değil alınırken koşulları korunur; yalnızca niceleyici türü değişir.
 
 ? klasik
 Tanım kümesi {1, 2, 3, 4} olmak üzere aşağıdaki ifadelerin doğruluk değerlerini bulunuz: (a) ∀x (x + 1 > x) (b) ∀x (x² > x) (c) ∃x (x² = x) (d) ∀x ∃y (y > x) (e) ∃x ∀y (y ≤ x)
-= (a) Doğru. (b) Yanlış (x = 1: 1 > 1 değil). (c) Doğru (x = 1). (d) Yanlış (x = 4 için kümede daha büyük y yok). (e) Doğru (x = 4 en büyük eleman). Puanlama: her şık 2.
+= (a) Doğru. (b) Yanlış (x = 1: 1 > 1 değil). (c) Doğru (x = 1). (d) Yanlış (x = 4 için kümede daha büyük y yok). (e) Doğru (x = 4 en büyük eleman). Puanlama: her şık 2. {{neden: Evrensel önermeyi çürüten karşı örneği göster ¦ Varlıksal önermeyi sağlayan bir örnek ver ¦ En büyük eleman için daha büyük y bulunamadığını göster ¦ Tüm elemanlardan büyük veya eşit olan elemanı seç}}
 > (d) doğal sayılarda doğrudur ama sonlu kümede yanlıştır: tanım kümesinin etkisi.
 
 ## kolay

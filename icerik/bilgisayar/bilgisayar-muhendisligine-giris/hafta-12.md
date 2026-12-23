@@ -74,12 +74,12 @@ Sezar şifresiyle (kaydırma k = 3, 26 harfli İngiliz alfabesi) "MERHABA" kelim
 
 ? klasik
 Simetrik ve asimetrik şifrelemeyi anahtar sayısı, hız ve kullanım alanı açısından karşılaştırınız. 100 kişilik bir grupta her çiftin gizli haberleşebilmesi için her iki yöntemde kaç anahtar gerektiğini hesaplayınız.
-= Simetrik: şifreleme ve çözmede aynı gizli anahtar; hızlı; büyük veri şifreleme (AES ile disk, dosya, oturum trafiği); anahtar dağıtımı sorunlu. Asimetrik: açık ve gizli anahtar çifti; yavaş; anahtar değişimi ve dijital imza (RSA, ECC). Simetrik: her çift için bir anahtar ⇒ n(n − 1)/2 = 100 · 99 / 2 = 4950 anahtar. Asimetrik: her kişiye bir çift ⇒ 2n = 200 anahtar (100 açık + 100 gizli). Puanlama: karşılaştırma 4, iki hesap 3'er.
+= Simetrik: şifreleme ve çözmede aynı gizli anahtar; hızlı; büyük veri şifreleme (AES ile disk, dosya, oturum trafiği); anahtar dağıtımı sorunlu. Asimetrik: açık ve gizli anahtar çifti; yavaş; anahtar değişimi ve dijital imza (RSA, ECC). Simetrik: her çift için bir anahtar ⇒ n(n − 1)/2 = 100 · 99 / 2 = 4950 anahtar. Asimetrik: her kişiye bir çift ⇒ 2n = 200 anahtar (100 açık + 100 gizli). Puanlama: karşılaştırma 4, iki hesap 3'er. {{neden:  ¦ İkili kombinasyon formülüyle toplam anahtar sayısını bul ¦  ¦ Kişi sayısını ikiyle çarp}}
 > Kişi sayısı arttıkça simetrik anahtar sayısı karesel, asimetrik doğrusal artar.
 
 ? klasik
 Parola uzayını tanımlayınız. Yalnızca küçük harflerden (26) oluşan 8 karakterli bir parola ile 95 yazdırılabilir karakterden oluşan 8 karakterli bir parolanın uzaylarını ve saldırganın saniyede 10¹⁰ deneme yaptığı durumda en kötü kırılma sürelerini hesaplayınız.
-= Parola uzayı, belirli bir kurala uyan tüm olası parolaların sayısıdır: K karakterlik kümeden L uzunluklu parolalar için Kᴸ. 26⁸ ≈ 2,09 · 10¹¹ ⇒ 2,09 · 10¹¹ / 10¹⁰ ≈ 21 s. 95⁸ ≈ 6,63 · 10¹⁵ ⇒ 6,63 · 10⁵ s ≈ 7,7 gün. Karakter kümesini büyütmek süreyi yaklaşık 32.000 kat artırmıştır. Ortalama süre bunların yarısıdır. Puanlama: tanım 2, iki uzay 2 + 2, iki süre 2 + 2.
+= Parola uzayı, belirli bir kurala uyan tüm olası parolaların sayısıdır: K karakterlik kümeden L uzunluklu parolalar için Kᴸ. 26⁸ ≈ 2,09 · 10¹¹ ⇒ 2,09 · 10¹¹ / 10¹⁰ ≈ 21 s. 95⁸ ≈ 6,63 · 10¹⁵ ⇒ 6,63 · 10⁵ s ≈ 7,7 gün. Karakter kümesini büyütmek süreyi yaklaşık 32.000 kat artırmıştır. Ortalama süre bunların yarısıdır. Puanlama: tanım 2, iki uzay 2 + 2, iki süre 2 + 2. {{neden: Küçük harf kümesi için Kᴸ uzay formülünü uygula ¦ İlk uzayı deneme hızına böl ve ikinci uzayı bul ¦ İkinci uzayı deneme hızına bölüp güne çevir}}
 > Bu hesap çevrimdışı saldırı içindir; çevrimiçi sistemler deneme sayısını sınırlayarak saldırıyı çok yavaşlatır.
 
 ? klasik
@@ -141,17 +141,17 @@ Bir özet (hash) değeri, gizli bir anahtar kullanılarak orijinal veriye geri �
 
 ? klasik
 Vigenère şifresiyle "ATTACK" düz metnini "KEY" anahtarıyla şifreleyiniz (A = 0, …, Z = 25). Vigenère'in Sezar'a göre neden daha güçlü olduğunu ve yine de nasıl kırılabileceğini açıklayınız.
-= Anahtar harfleri tekrarlanır: K E Y K E Y (kaydırmalar 10, 4, 24). A(0) + 10 = K; T(19) + 4 = 23 = X; T(19) + 24 = 43 mod 26 = 17 = R; A + 10 = K; C(2) + 4 = 6 = G; K(10) + 24 = 34 mod 26 = 8 = I ⇒ KXRKGI. Aynı düz harf (T) farklı harflere (X, R) dönüştüğü için basit sıklık analizi çalışmaz. Ancak anahtar uzunluğu bulunursa (tekrar eden kalıplarla, Kasiski yöntemi) metin her biri Sezar olan gruplara ayrılır ve her grup sıklık analiziyle kırılır. Puanlama: şifreleme 5, güçlülük 2, kırılma 3.
+= Anahtar harfleri tekrarlanır: K E Y K E Y (kaydırmalar 10, 4, 24). A(0) + 10 = K; T(19) + 4 = 23 = X; T(19) + 24 = 43 mod 26 = 17 = R; A + 10 = K; C(2) + 4 = 6 = G; K(10) + 24 = 34 mod 26 = 8 = I ⇒ KXRKGI. Aynı düz harf (T) farklı harflere (X, R) dönüştüğü için basit sıklık analizi çalışmaz. Ancak anahtar uzunluğu bulunursa (tekrar eden kalıplarla, Kasiski yöntemi) metin her biri Sezar olan gruplara ayrılır ve her grup sıklık analiziyle kırılır. Puanlama: şifreleme 5, güçlülük 2, kırılma 3. {{neden: İlk harfi anahtarın ilk harfi kadar kaydır ¦ İkinci harfi anahtarın ikinci harfi kadar kaydır ¦ Üçüncü harfi kaydırıp alfabe boyutuna göre modunu al ¦ Tekrarlanan anahtarın ilk kaydırmasını uygula ¦ Beşinci harfi anahtarın ikinci harfi kadar kaydır ¦ Son harfi kaydırıp alfabe boyutuna göre modunu al ¦ Elde edilen şifreli harfleri birleştir}}
 > Anahtar düz metin kadar uzun, rastgele ve tek kullanımlıksa (one-time pad) şifre kırılamaz.
 
 ? klasik
 XOR ile şifrelemede düz metin 11001010 ve anahtar 01011100'dır. Şifreli metni bulunuz; şifreli metni aynı anahtarla tekrar XOR'layarak düz metnin geri elde edildiğini gösteriniz. Aynı anahtarın iki farklı mesajda kullanılmasının neden tehlikeli olduğunu açıklayınız.
-= Şifreli = 11001010 ⊕ 01011100 = 10010110. Çözme: 10010110 ⊕ 01011100 = 11001010 ✓ (x ⊕ k ⊕ k = x, çünkü k ⊕ k = 0). Aynı anahtar iki mesajda kullanılırsa c₁ ⊕ c₂ = (m₁ ⊕ k) ⊕ (m₂ ⊕ k) = m₁ ⊕ m₂ olur; anahtar ortadan kalkar ve saldırgan bir mesajın bir kısmını biliyorsa diğerini bulabilir. Puanlama: şifreleme 3, çözme 3, tehlike 4.
+= Şifreli = 11001010 ⊕ 01011100 = 10010110. Çözme: 10010110 ⊕ 01011100 = 11001010 ✓ (x ⊕ k ⊕ k = x, çünkü k ⊕ k = 0). Aynı anahtar iki mesajda kullanılırsa c₁ ⊕ c₂ = (m₁ ⊕ k) ⊕ (m₂ ⊕ k) = m₁ ⊕ m₂ olur; anahtar ortadan kalkar ve saldırgan bir mesajın bir kısmını biliyorsa diğerini bulabilir. Puanlama: şifreleme 3, çözme 3, tehlike 4. {{neden: Düz metin ile anahtarı bit düzeyinde XOR işlemine sok ¦ Şifreli metni aynı anahtarla tekrar XOR işlemine sok}}
 > XOR, modern akış şifrelerinin de temel işlemidir.
 
 ? klasik
 p = 5 ve q = 11 asal sayılarıyla küçük bir RSA sistemi kurulmaktadır. n ve φ(n)'yi bulunuz. e = 3 açık üssü için gizli üs d'yi bulunuz (e · d ≡ 1 mod φ). m = 7 mesajını şifreleyip şifreli metni çözünüz.
-= n = p · q = 55; φ = (p − 1)(q − 1) = 4 · 10 = 40. 3d ≡ 1 (mod 40) ⇒ d = 27 (3 · 27 = 81 = 2 · 40 + 1). Şifreleme: c = mᵉ mod n = 7³ mod 55 = 343 mod 55 = 343 − 330 = 13. Çözme: m = cᵈ mod n = 13²⁷ mod 55 = 7 ✓. Açık anahtar (n = 55, e = 3), gizli anahtar d = 27. Puanlama: n ve φ 2, d 3, şifreleme 3, çözme 2.
+= n = p · q = 55; φ = (p − 1)(q − 1) = 4 · 10 = 40. 3d ≡ 1 (mod 40) ⇒ d = 27 (3 · 27 = 81 = 2 · 40 + 1). Şifreleme: c = mᵉ mod n = 7³ mod 55 = 343 mod 55 = 343 − 330 = 13. Çözme: m = cᵈ mod n = 13²⁷ mod 55 = 7 ✓. Açık anahtar (n = 55, e = 3), gizli anahtar d = 27. Puanlama: n ve φ 2, d 3, şifreleme 3, çözme 2. {{neden: İki asal sayıyı çarparak RSA modülünü bul ¦ Euler totient fonksiyonunu iki asal için uygula ¦ Gizli üs d için modüler ters denklemini kur ¦ Modüler ters koşulunu sağlayan d değerini bul ¦ Mesajın e'inci kuvvetinin n'ye göre modunu al ¦ Şifreli metnin d'inci kuvvetinin n'ye göre modunu al ¦ }}
 > RSA'nın güvenliği büyük n'yi (2048 bit ve üzeri) asal çarpanlarına ayırmanın zorluğuna dayanır.
 
 ? klasik
@@ -161,7 +161,7 @@ Ali, Ayşe'ye bir sözleşme gönderecektir. (a) Sözleşmenin yalnızca Ayşe t
 
 ? klasik
 12 karakterli, büyük-küçük harf ve rakamlardan (62 sembol) oluşan bir parola ile 8 karakterli, 95 yazdırılabilir karakterden oluşan bir parolayı uzay, entropi (bit) ve saniyede 10¹⁰ denemede en kötü kırılma süresi açısından karşılaştırınız. Sonuçtan çıkan dersi yazınız.
-= 62¹² ≈ 3,23 · 10²¹; entropi = 12 · log₂ 62 ≈ 71,5 bit; süre ≈ 3,23 · 10¹¹ s ≈ 10.200 yıl. 95⁸ ≈ 6,63 · 10¹⁵; entropi = 8 · log₂ 95 ≈ 52,6 bit; süre ≈ 7,7 gün. Daha küçük karakter kümesine rağmen uzun parola yaklaşık 500.000 kat daha güçlüdür. Ders: parola uzunluğu karmaşıklıktan daha etkilidir; uzun ve rastgele parola veya parola cümlesi tercih edilmelidir. Puanlama: iki parola için uzay–entropi–süre 4 + 4, ders 2.
+= 62¹² ≈ 3,23 · 10²¹; entropi = 12 · log₂ 62 ≈ 71,5 bit; süre ≈ 3,23 · 10¹¹ s ≈ 10.200 yıl. 95⁸ ≈ 6,63 · 10¹⁵; entropi = 8 · log₂ 95 ≈ 52,6 bit; süre ≈ 7,7 gün. Daha küçük karakter kümesine rağmen uzun parola yaklaşık 500.000 kat daha güçlüdür. Ders: parola uzunluğu karmaşıklıktan daha etkilidir; uzun ve rastgele parola veya parola cümlesi tercih edilmelidir. Puanlama: iki parola için uzay–entropi–süre 4 + 4, ders 2. {{neden: İlk parola için Kᴸ uzay formülünü uygula ¦ Parola uzunluğunu karakter kümesinin ikili logaritmasıyla çarp ¦ Parola uzayını deneme hızına bölüp yıla çevir ¦ İkinci parola için Kᴸ uzay formülünü uygula ¦ İkinci parolanın entropisini ve en kötü kırılma süresini bul}}
 > Her bit entropi kırma süresini iki katına çıkarır.
 
 ? klasik
@@ -178,7 +178,7 @@ Bir sitenin veritabanı sızdırılmıştır ve parolalar tuzsuz SHA-256 özetle
 - 1 dakika
 - 2 yıl
 - 1000 yıl
-> 2⁵⁶ / 10¹² ≈ 7,2 · 10⁴ s.
+> 2⁵⁶ / 10¹² ≈ 7,2 · 10⁴ s. {{neden: Olası anahtar sayısını saniyedeki deneme hızına böl}}
 
 ? coktan
 p = 5, q = 11, e = 3 olan RSA sisteminde gizli üs d kaçtır?
@@ -187,7 +187,7 @@ p = 5, q = 11, e = 3 olan RSA sisteminde gizli üs d kaçtır?
 - 13
 - 37
 - 3
-> 3 · 27 = 81 ≡ 1 (mod 40).
+> 3 · 27 = 81 ≡ 1 (mod 40). {{neden: Açık üssün Euler totient değerine göre modüler tersini doğrula}}
 
 ? coktan
 Aynı anahtarla XOR'lanmış iki şifreli metin c₁ ve c₂ için c₁ ⊕ c₂ neye eşittir?
@@ -223,17 +223,17 @@ Kerckhoffs ilkesine göre bir şifreleme sisteminin güvenliği algoritmanın gi
 
 ? klasik
 Bir bankanın internet şubesinde kullanıcılar 6 haneli sayısal parola kullanmaktadır. (a) Parola uzayını bulunuz. (b) Saldırgan sızan özetlerle çevrimdışı saldırıda saniyede 10¹⁰ deneme yapabiliyorsa en kötü süreyi bulunuz. (c) Çevrimiçi saldırıda sistem 3 hatalı denemeden sonra hesabı kilitliyorsa saldırganın rastgele bir hesabı ele geçirme olasılığı nedir? (d) Sonuçları yorumlayınız.
-= (a) 10⁶. (b) 10⁶ / 10¹⁰ = 10⁻⁴ s (anında). (c) 3 / 10⁶ = 3 · 10⁻⁶ (milyonda 3). (d) Kısa sayısal parolalar çevrimdışı saldırıya karşı hiç güvenli değildir; güvenlikleri deneme sınırlamasına (kilitleme) ve özetlerin sızdırılmamasına dayanır. Bu yüzden ek faktör (SMS/uygulama onayı) kullanılır. Ancak saldırgan 1 milyon farklı hesapta 3'er deneme yaparsa yaklaşık 3 hesabı ele geçirebilir (parola püskürtme saldırısı). Puanlama: (a) 2, (b) 2, (c) 3, (d) 3.
+= (a) 10⁶. (b) 10⁶ / 10¹⁰ = 10⁻⁴ s (anında). (c) 3 / 10⁶ = 3 · 10⁻⁶ (milyonda 3). (d) Kısa sayısal parolalar çevrimdışı saldırıya karşı hiç güvenli değildir; güvenlikleri deneme sınırlamasına (kilitleme) ve özetlerin sızdırılmamasına dayanır. Bu yüzden ek faktör (SMS/uygulama onayı) kullanılır. Ancak saldırgan 1 milyon farklı hesapta 3'er deneme yaparsa yaklaşık 3 hesabı ele geçirebilir (parola püskürtme saldırısı). Puanlama: (a) 2, (b) 2, (c) 3, (d) 3. {{neden: Parola uzayını çevrimdışı deneme hızına böl ¦ İzin verilen deneme sayısını parola uzayına böl}}
 > Güvenlik tek bir önleme değil, katmanlı savunmaya dayanır.
 
 ? klasik
 p = 3 ve q = 11 ile bir RSA sistemi kurulmaktadır. n ve φ(n)'yi bulunuz. e = 3 için d'yi bulunuz. m = 4 mesajını şifreleyiniz ve çözünüz. Ardından aynı anahtarlarla m = 4 mesajının dijital imzasını oluşturup doğrulayınız.
-= n = 33, φ = 2 · 10 = 20. 3d ≡ 1 (mod 20) ⇒ d = 7 (21 = 20 + 1). Şifreleme: c = 4³ mod 33 = 64 mod 33 = 31. Çözme: 31⁷ mod 33: 31 ≡ −2 ⇒ (−2)⁷ = −128 ≡ −128 + 132 = 4 ✓. İmza: s = mᵈ mod n = 4⁷ mod 33 = 16384 mod 33; 4² = 16, 4⁴ = 256 mod 33 = 25, 4⁷ = 4⁴ · 4² · 4 = 25 · 16 · 4 = 1600 mod 33 = 1600 − 1584 = 16 ⇒ s = 16. Doğrulama: sᵉ mod n = 16³ = 4096 mod 33 = 4096 − 4092 = 4 = m ✓. Puanlama: n, φ, d 3; şifreleme–çözme 4; imza–doğrulama 3.
+= n = 33, φ = 2 · 10 = 20. 3d ≡ 1 (mod 20) ⇒ d = 7 (21 = 20 + 1). Şifreleme: c = 4³ mod 33 = 64 mod 33 = 31. Çözme: 31⁷ mod 33: 31 ≡ −2 ⇒ (−2)⁷ = −128 ≡ −128 + 132 = 4 ✓. İmza: s = mᵈ mod n = 4⁷ mod 33 = 16384 mod 33; 4² = 16, 4⁴ = 256 mod 33 = 25, 4⁷ = 4⁴ · 4² · 4 = 25 · 16 · 4 = 1600 mod 33 = 1600 − 1584 = 16 ⇒ s = 16. Doğrulama: sᵉ mod n = 16³ = 4096 mod 33 = 4096 − 4092 = 4 = m ✓. Puanlama: n, φ, d 3; şifreleme–çözme 4; imza–doğrulama 3. {{neden: Asalları çarparak n'yi ve Euler totient değerini bul ¦ Gizli üs d için modüler ters denklemini kur ¦ Modüler ters koşulunu sağlayan d değerini bul ¦ Mesajın e'inci kuvvetinin n'ye göre modunu al ¦ Üs almayı kolaylaştırmak için tabanı negatif kalana indirge ¦ İndirgenmiş tabanın kuvvetini alıp pozitif kalana çevir ¦ Dijital imza için mesajın d'inci kuvvetini mod n'de yaz ¦ Kuvveti ardışık karelerle parçalayarak mod n'de indirge ¦  ¦ İmzanın e'inci kuvvetini mod n'de alarak mesajı doğrula}}
 > İmzada sıra tersine döner: gizli üsle "şifrelenir", açık üsle doğrulanır.
 
 ? klasik
 AES-128 ile şifrelenmiş bir dosyaya saniyede 10¹² anahtar deneyen bir saldırgan kaba kuvvet uygulamaktadır. En kötü durumda süreyi yıl cinsinden hesaplayınız ve evrenin yaşıyla (≈ 1,4 · 10¹⁰ yıl) karşılaştırınız. Bu durumda saldırganın gerçekçi saldırı yolları nelerdir?
-= 2¹²⁸ ≈ 3,4 · 10³⁸ anahtar; 3,4 · 10³⁸ / 10¹² = 3,4 · 10²⁶ s; bir yıl ≈ 3,16 · 10⁷ s ⇒ ≈ 1,08 · 10¹⁹ yıl, evrenin yaşının yaklaşık 770 milyon katı. Kaba kuvvet pratikte imkânsızdır. Gerçekçi yollar: anahtarın türetildiği zayıf parolayı tahmin etmek (sözlük saldırısı), anahtarı çalmak (zararlı yazılım, tuş kaydedici), sosyal mühendislik, uygulamadaki hatalar (anahtarın kodda veya diskte düz metin saklanması). Puanlama: hesap 5, karşılaştırma 2, gerçekçi yollar 3.
+= 2¹²⁸ ≈ 3,4 · 10³⁸ anahtar; 3,4 · 10³⁸ / 10¹² = 3,4 · 10²⁶ s; bir yıl ≈ 3,16 · 10⁷ s ⇒ ≈ 1,08 · 10¹⁹ yıl, evrenin yaşının yaklaşık 770 milyon katı. Kaba kuvvet pratikte imkânsızdır. Gerçekçi yollar: anahtarın türetildiği zayıf parolayı tahmin etmek (sözlük saldırısı), anahtarı çalmak (zararlı yazılım, tuş kaydedici), sosyal mühendislik, uygulamadaki hatalar (anahtarın kodda veya diskte düz metin saklanması). Puanlama: hesap 5, karşılaştırma 2, gerçekçi yollar 3. {{neden: Anahtar bit uzunluğundan toplam anahtar uzayını bul ¦ Anahtar sayısını saniyedeki deneme hızına böl ¦ Toplam saniyeyi bir yıldaki saniye sayısına böl}}
 > Saldırganlar genellikle matematiği değil, en zayıf halkayı (insan, yazılım hatası) hedefler.
 
 ? klasik

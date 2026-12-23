@@ -18,7 +18,7 @@ Değer döndürmeyen bir fonksiyonun dönüş tipi ne olmalıdır?
 - 14
 - 12
 * 25
-> 9 + 16 = 25.
+> 9 + 16 = 25. {{neden: Her iki çağrının döndürdüğü kare değerlerini topla}}
 
 ? coktan
 Fonksiyon tanımındaki `int topla(int a, int b)` ifadesinde a ve b'ye ne ad verilir?
@@ -236,7 +236,7 @@ Bir sayının basamaklarını ters çeviren `int ters(int n)` fonksiyonunu yazı
 - 13
 - 14
 - 9
-> h(3) = 7, h(7) = 15.
+> h(3) = 7, h(7) = 15. {{neden: Önce iç fonksiyon çağrısını değerlendir, sonucunu dış çağrıya ver}}
 
 ? coktan
 `int kare(int x) { return x * x; }` için `kare(kare(2))` kaçtır?
@@ -368,5 +368,5 @@ int f(int n) {
     return a;
 }
 ```
-= Fonksiyon n'inci Fibonacci sayısını (F0 = 0, F1 = 1) döndürür. İzleme (a, b): (0,1) → (1,1) → (1,2) → (2,3) → (3,5) → (5,8). f(5) = 5. Puanlama: amaç 3, izleme 5, sonuç 2.
+= Fonksiyon n'inci Fibonacci sayısını (F0 = 0, F1 = 1) döndürür. İzleme (a, b): (0,1) → (1,1) → (1,2) → (2,3) → (3,5) → (5,8). f(5) = 5. Puanlama: amaç 3, izleme 5, sonuç 2. {{neden: Döngü bitiminde a değişkenindeki son değeri döndür}}
 > Döngü her turda (a, b) çiftini bir sonraki Fibonacci çiftine kaydırır.

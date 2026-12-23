@@ -68,7 +68,7 @@ Komşuluk listesi gösteriminde "u ile v arasında kenar var mı?" sorusu her za
 
 ? klasik
 Yönsüz graf A–B, A–C, B–D, C–D, C–E, D–F, E–F için her düğümün derecesini bulunuz ve el sıkışma lemmasını doğrulayınız.
-= A 2, B 2, C 3, D 3, E 2, F 2. Toplam 14 = 2 · 7 (kenar sayısı) ⇒ lemma doğrulanır. Puanlama: dereceler 6, toplam ve doğrulama 4.
+= A 2, B 2, C 3, D 3, E 2, F 2. Toplam 14 = 2 · 7 (kenar sayısı) ⇒ lemma doğrulanır. Puanlama: dereceler 6, toplam ve doğrulama 4. {{neden: Her düğümün kenar sayısını toplayıp iki kat kenar sayısıyla karşılaştır ¦ İki değer eşit olduğundan el sıkışma lemmasını onayla}}
 > Dereceler toplamı her zaman çifttir; tek dereceli düğüm sayısı da çifttir.
 
 ? klasik
@@ -132,7 +132,7 @@ Komşuluk listesiyle temsil edilen bir grafta BFS'in karmaşıklığı nedir (n 
 - 90
 - 100
 - 20
-> n(n − 1)/2 = 45.
+> n(n − 1)/2 = 45. {{neden: Tam graf kenar sayısı formülünde n değerini yerine koy}}
 
 ? coktan
 DAG A → C, B → C, B → D, C → E, D → F, E → F için aşağıdakilerden hangisi geçerli bir topolojik sıra DEĞİLDİR?

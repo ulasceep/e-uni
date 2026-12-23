@@ -115,7 +115,7 @@ Açlık lipit profilinde Total kolesterol 230 mg/dL, HDL-K 50 mg/dL ve Trigliser
 * 140 mg/dL
 - 120 mg/dL
 - 100 mg/dL
-> TG < 400 mg/dL olduğu için Friedewald formülü geçerlidir: VLDL-K = 200 / 5 = 40 mg/dL; LDL-K = Total K − HDL-K − VLDL-K = 230 − 50 − 40 = 140 mg/dL bulunur. 180 mg/dL seçeneği TG/5 payını (VLDL-K) çıkarmayı unutan öğrencilerin bulduğu non-HDL kolesterol değeridir.
+> TG < 400 mg/dL olduğu için Friedewald formülü geçerlidir: VLDL-K = 200 / 5 = 40 mg/dL; LDL-K = Total K − HDL-K − VLDL-K = 230 − 50 − 40 = 140 mg/dL bulunur. 180 mg/dL seçeneği TG/5 payını (VLDL-K) çıkarmayı unutan öğrencilerin bulduğu non-HDL kolesterol değeridir. {{neden: Trigliserit değerini beşe bölerek VLDL-K değerini bul ¦ Verilen değerler ile bulunan VLDL-K değerini Friedewald eşitliğinde yerine koy}}
 
 ? coktan
 Kolesterolün biyolojik zar akışkanlığı üzerindeki etkisi aşağıdakilerden hangisinde doğru açıklanmıştır?
@@ -179,7 +179,7 @@ Seçici olmayan NSAİİ'lerin mide ülseri ve gastrointestinal kanama riski olu�
 
 ? klasik
 Açlık lipit profilinde Total kolesterol 260 mg/dL, HDL-K 40 mg/dL ve Trigliserit 250 mg/dL bulunan bir erkek hastanın VLDL-K, LDL-K ve non-HDL-K değerlerini Friedewald formülüyle hesaplayınız ve genel referans sınırlarına göre yorumlayınız.
-= TG = 250 mg/dL (< 400 mg/dL) olduğu için Friedewald formülü geçerlidir. 1) VLDL-K = 250 / 5 = 50 mg/dL. 2) LDL-K = 260 − 40 − 50 = 170 mg/dL. 3) Non-HDL-K = 260 − 40 = 220 mg/dL. Yorumlama: Total kolesterol (≥ 240 mg/dL) yüksek, LDL-K (≥ 160 mg/dL) yüksek, Trigliserit (200–499 mg/dL) yüksek ve HDL-K erkek için alt sınırda (40 mg/dL) olup kardiyovasküler risk artmıştır. (Toplam 10 puan: TG < 400 kontrolü 1 puan; VLDL-K = 50 mg/dL 2 puan; LDL-K = 170 mg/dL 3 puan; non-HDL-K = 220 mg/dL 2 puan; klinik yorumlama 2 puan.)
+= TG = 250 mg/dL (< 400 mg/dL) olduğu için Friedewald formülü geçerlidir. 1) VLDL-K = 250 / 5 = 50 mg/dL. 2) LDL-K = 260 − 40 − 50 = 170 mg/dL. 3) Non-HDL-K = 260 − 40 = 220 mg/dL. Yorumlama: Total kolesterol (≥ 240 mg/dL) yüksek, LDL-K (≥ 160 mg/dL) yüksek, Trigliserit (200–499 mg/dL) yüksek ve HDL-K erkek için alt sınırda (40 mg/dL) olup kardiyovasküler risk artmıştır. (Toplam 10 puan: TG < 400 kontrolü 1 puan; VLDL-K = 50 mg/dL 2 puan; LDL-K = 170 mg/dL 3 puan; non-HDL-K = 220 mg/dL 2 puan; klinik yorumlama 2 puan.) {{neden: Friedewald formülüne göre trigliserit değerini beşe böl ¦ Total kolesterolden HDL-K ve VLDL-K değerlerini çıkar ¦ Total kolesterolden HDL-K değerini çıkar}}
 > Tüm adımlarda birimler (mg/dL) belirtilmeli ve TG < 400 mg/dL koşulu mutlaka doğrulanmalıdır.
 
 ? klasik
@@ -271,7 +271,7 @@ Kronik böbrek yetmezliği olan 58 yaşındaki bir hastada hipokalsemi ve kemik 
 ? dy
 Total kolesterolü 215 mg/dL, HDL-K'sı 35 mg/dL ve Trigliseriti 175 mg/dL olan bir hastanın Friedewald formülüyle hesaplanan LDL-K değeri 145 mg/dL'dir.
 = doğru
-> TG = 175 mg/dL (< 400 mg/dL) olduğundan Friedewald formülü uygulanır: VLDL-K = 175 / 5 = 35 mg/dL; LDL-K = 215 − 35 − 35 = 145 mg/dL (sınırda yüksek) bulunur.
+> TG = 175 mg/dL (< 400 mg/dL) olduğundan Friedewald formülü uygulanır: VLDL-K = 175 / 5 = 35 mg/dL; LDL-K = 215 − 35 − 35 = 145 mg/dL (sınırda yüksek) bulunur. {{neden: Trigliserit değerini beşe bölerek VLDL-K değerini bul ¦ Total kolesterolden HDL-K ve VLDL-K değerlerini çıkar}}
 
 ? dy
 Aspirin kullanan duyarlı bir astım hastasında siklooksijenaz (COX) yolunun baskılanması, lökotrien sentezini de durdurarak bronşların genişlemesini sağlar.
@@ -285,7 +285,7 @@ Yenidoğanlarda kahverengi yağ dokusu, mitokondri iç zarındaki termogenin (UC
 
 ? klasik
 Günlük 2.250 kcal enerji alması planlanan bir yetişkinin toplam enerjisinin %30'unun yağlardan karşılanması hedeflenmektedir. Günlük alması gereken yağ miktarını gram olarak hesaplayınız. Aynı kalori miktarını saf karbonhidrattan alsaydı kaç gram gerekirdi? Ayrıca 15 kg saf triaçilgliserol deposunun neden aynı enerjiyi taşıyan hidratlı glikojen deposundan çok daha hafif olduğunu sayısal hesapla gösteriniz.
-= 1) Yağdan gelecek enerji = 2.250 × 0,30 = 675 kcal. 1 g yağ ≈ 9 kcal olduğundan: 675 / 9 = 75 g yağ gerekir. 2) Aynı 675 kcal saf karbonhidrattan (4 kcal/g) alınsaydı: 675 / 4 = 168,75 g karbonhidrat gerekirdi. 3) 15 kg (15.000 g) saf triaçilgliserol = 15.000 × 9 = 135.000 kcal enerji içerir. Aynı 135.000 kcal için kuru glikojen miktarı = 135.000 / 4 = 33.750 g (33,75 kg) olur. Glikojen gram başına ~2 g su bağladığından 33,75 × 2 = 67,5 kg su eklenir ve toplam hidratlı glikojen kütlesi 33,75 + 67,5 = 101,25 kg'a ulaşır (15 kg yağa karşılık ~6,75 kat daha ağır). (Toplam 10 puan: 75 g yağ hesabı 3 puan; 168,75 g karbonhidrat hesabı 2 puan; 135.000 kcal ve 101,25 kg hidratlı glikojen hesabı 5 puan.)
+= 1) Yağdan gelecek enerji = 2.250 × 0,30 = 675 kcal. 1 g yağ ≈ 9 kcal olduğundan: 675 / 9 = 75 g yağ gerekir. 2) Aynı 675 kcal saf karbonhidrattan (4 kcal/g) alınsaydı: 675 / 4 = 168,75 g karbonhidrat gerekirdi. 3) 15 kg (15.000 g) saf triaçilgliserol = 15.000 × 9 = 135.000 kcal enerji içerir. Aynı 135.000 kcal için kuru glikojen miktarı = 135.000 / 4 = 33.750 g (33,75 kg) olur. Glikojen gram başına ~2 g su bağladığından 33,75 × 2 = 67,5 kg su eklenir ve toplam hidratlı glikojen kütlesi 33,75 + 67,5 = 101,25 kg'a ulaşır (15 kg yağa karşılık ~6,75 kat daha ağır). (Toplam 10 puan: 75 g yağ hesabı 3 puan; 168,75 g karbonhidrat hesabı 2 puan; 135.000 kcal ve 101,25 kg hidratlı glikojen hesabı 5 puan.) {{neden: Günlük toplam enerjinin hedeflenen yağ yüzdesini al ¦ Yağdan gelecek enerjiyi yağın gram başına enerji değerine böl}}
 > Sayısal hesapların her adımında kullanılan katsayılar (9 kcal/g, 4 kcal/g ve 2 g su/g glikojen) açıkça gösterilmelidir.
 
 ? klasik

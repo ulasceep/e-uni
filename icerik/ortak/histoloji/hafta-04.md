@@ -170,7 +170,7 @@ Düzenlenmiş salgılamada ürün granüllerde depolanır ve bir uyarı geldiği
 
 ? klasik
 %0,9 NaCl çözeltisinin osmolaritesini hesaplayınız (NaCl mol kütlesi 58,44 g/mol) ve bu çözeltinin neden izotonik kabul edildiğini açıklayınız. 500 mL'lik bir torbada kaç gram NaCl bulunur?
-= %0,9 NaCl litrede 9 g içerir: 9 / 58,44 ≈ 0,154 mol/L. NaCl iki parçacığa (Na⁺, Cl⁻) ayrıştığından osmolarite ≈ 0,154 × 2 × 1000 ≈ 308 mOsm/L. Plazma osmolalitesine (yaklaşık 275–295 mOsm/kg) yakın olduğu için hücre hacminde belirgin değişiklik yapmaz, izotonik kabul edilir. 500 mL'de 0,9 × 500 / 100 = 4,5 g NaCl bulunur. Puanlama: mol hesabı 2, osmolarite 2, yorum 1, 500 mL hesabı 1 (toplam 6).
+= %0,9 NaCl litrede 9 g içerir: 9 / 58,44 ≈ 0,154 mol/L. NaCl iki parçacığa (Na⁺, Cl⁻) ayrıştığından osmolarite ≈ 0,154 × 2 × 1000 ≈ 308 mOsm/L. Plazma osmolalitesine (yaklaşık 275–295 mOsm/kg) yakın olduğu için hücre hacminde belirgin değişiklik yapmaz, izotonik kabul edilir. 500 mL'de 0,9 × 500 / 100 = 4,5 g NaCl bulunur. Puanlama: mol hesabı 2, osmolarite 2, yorum 1, 500 mL hesabı 1 (toplam 6). {{neden: Yüzde derişimi torba hacmiyle orantılayarak NaCl kütlesini elde et}}
 > Ayrışmanın (×2) hesaba katılmaması en sık hatadır.
 
 ? klasik

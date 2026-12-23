@@ -275,7 +275,7 @@ Gebe bir kadının yüksek doz retinol içeren vitamin destekleri kullanması ve
 = BKİ = 52 / 1,68² ≈ 18,4 kg/m² (zayıf); önerilen toplam artış 12,5-18 kg. Ağırlık kaybı = 2/52 × 100 ≈ %3,8.
 = Tanı: Yetersiz beslenme; bulantı-kusmaya bağlı besin alımının azalmasıyla ilişkili; gebelik öncesi ağırlıktan kayıp ile kendini gösteren (ek olarak: Sıvı volüm eksikliği riski).
 = Girişimler: sabah kalkmadan kuru besinler, az ve sık öğün, sıvıların öğün aralarında alınması, kokulu ve yağlı yiyeceklerden kaçınma; haftalık ağırlık, kusma sıklığı, idrar miktar ve rengi, dehidratasyon belirtilerinin izlenmesi; ağırlık kaybı artarsa, sıvı tutamazsa veya idrarda keton çıkarsa hemen başvurma eğitimi; folik asidin hekim önerisiyle hemen başlanması; bulantı geçince enerji ve proteinden zengin beslenme planı; demir ve D vitamini destek programları hakkında bilgilendirme.
-= Puanlama: hesaplar 3 puan, tanı 2 puan, girişimler 5 puan.
+= Puanlama: hesaplar 3 puan, tanı 2 puan, girişimler 5 puan. {{neden: Gebelik öncesi ağırlığı metre cinsinden boyun karesine böl ¦ Kayıp miktarını gebelik öncesi ağırlığa bölüp yüzdeye çevir}}
 > Zayıf başlangıç BKİ'si ve erken dönemde ağırlık kaybı, bu gebeyi beslenme açısından yakın izlenecek bir gruba sokar.
 
 ? klasik

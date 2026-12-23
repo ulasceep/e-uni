@@ -115,7 +115,7 @@ Bir aldoheksozun 4 kiral karbonu vardır. Kaç stereoizomeri mümkündür?
 - 8
 - 32
 - 12
-> Stereoizomer sayısı 2ⁿ'dir: 2⁴ = 16 (8 D, 8 L). Ketoheksozların 3 kiral karbonu olduğundan 2³ = 8 stereoizomeri vardır.
+> Stereoizomer sayısı 2ⁿ'dir: 2⁴ = 16 (8 D, 8 L). Ketoheksozların 3 kiral karbonu olduğundan 2³ = 8 stereoizomeri vardır. {{neden: Kiral karbon sayısını stereoizomer formülünde üs olarak yaz ¦ }}
 
 ? coktan
 Sükrozun indirgeyici olmamasının nedeni nedir?
@@ -185,7 +185,7 @@ Mutarotasyonu tanımlayınız. D-glukoz çözeltisinde dengedeki biçimlerin yak
 
 ? klasik
 1 litre %5 dekstroz çözeltisi kaç gram dekstroz içerir? Dekstroz monohidratın enerji değerini 3,4 kcal/g kabul ederek sağladığı enerjiyi hesaplayınız ve bu çözeltinin beslenme açısından yeterliliğini yorumlayınız.
-= %5 = 100 mL'de 5 g; 1000 mL'de 50 g dekstroz. Enerji = 50 × 3,4 = 170 kcal. Bu miktar bir erişkinin günlük enerji gereksiniminin çok küçük bir kısmıdır; %5 dekstroz bir beslenme çözeltisi olarak yeterli değildir, sıvı ve az miktarda glukoz sağlar. Puanlama: gram 2, enerji 2, yorum 2.
+= %5 = 100 mL'de 5 g; 1000 mL'de 50 g dekstroz. Enerji = 50 × 3,4 = 170 kcal. Bu miktar bir erişkinin günlük enerji gereksiniminin çok küçük bir kısmıdır; %5 dekstroz bir beslenme çözeltisi olarak yeterli değildir, sıvı ve az miktarda glukoz sağlar. Puanlama: gram 2, enerji 2, yorum 2. {{neden: Yüzde derişim tanımından bir litredeki dekstroz kütlesini orantıyla bul ¦ Dekstroz kütlesini gram başına enerji değeriyle çarp}}
 > Uzun süre ağızdan beslenemeyen hastalarda beslenme desteği ayrıca planlanır.
 
 ? klasik
@@ -286,7 +286,7 @@ Glukuronik asidin karaciğerdeki görevini bilirubin örneğiyle açıklayınız
 
 ? klasik
 Bir hastaya 500 mL %10 dekstroz istemi yapılmıştır. Çözeltideki dekstroz miktarını ve yaklaşık enerji değerini (3,4 kcal/g) hesaplayınız. Yoğun dekstroz çözeltileri uygulanırken hemşirenin dikkat etmesi gereken iki noktayı yazınız.
-= %10 = 100 mL'de 10 g; 500 mL'de 50 g dekstroz. Enerji = 50 × 3,4 = 170 kcal. Dikkat edilecekler: yoğun çözeltiler damarı tahriş edebileceğinden infüzyon yerinin flebit ve sızma bakımından izlenmesi; istem edilen hızda infüzyon ve kan glukozunun izlenmesi (hiperglisemi riski); infüzyonun ani kesilmesinin bazı hastalarda hipoglisemiye yol açabileceğinin bilinmesi. Puanlama: gram 2, enerji 2, iki dikkat noktası 3.
+= %10 = 100 mL'de 10 g; 500 mL'de 50 g dekstroz. Enerji = 50 × 3,4 = 170 kcal. Dikkat edilecekler: yoğun çözeltiler damarı tahriş edebileceğinden infüzyon yerinin flebit ve sızma bakımından izlenmesi; istem edilen hızda infüzyon ve kan glukozunun izlenmesi (hiperglisemi riski); infüzyonun ani kesilmesinin bazı hastalarda hipoglisemiye yol açabileceğinin bilinmesi. Puanlama: gram 2, enerji 2, iki dikkat noktası 3. {{neden: Yüzde derişim tanımından verilen hacimdeki dekstroz kütlesini orantıyla bul ¦ Dekstroz kütlesini gram başına enerji değeriyle çarp}}
 > 500 mL %10 dekstroz ile 1000 mL %5 dekstroz aynı miktarda glukoz içerir.
 
 ? klasik

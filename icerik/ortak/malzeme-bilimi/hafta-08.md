@@ -18,7 +18,7 @@ Kırılma tokluğu K_Ic'nin birimi aşağıdakilerden hangisidir?
 - MPa/m
 * MPa·√m
 - J/m²
-> K = Yσ√(πa) ⇒ gerilme × √uzunluk.
+> K = Yσ√(πa) ⇒ gerilme × √uzunluk. {{neden: Gerilme şiddet çarpanı tanımını yaz ¦ Formüldeki büyüklüklerin birimlerini birleştir}}
 
 ? coktan
 Sürünme metallerde genellikle hangi sıcaklığın üstünde önem kazanır?
@@ -100,7 +100,7 @@ Eliptik bir yüzey çatlağının boyu 0,5 mm, uç yarıçapı 0,005 mm'dir. Ger
 * 20
 - 100
 - 200
-> K_t = 2√(a/ρ_t) = 2√100 = 20.
+> K_t = 2√(a/ρ_t) = 2√100 = 20. {{neden: Eliptik çatlak gerilme yığılma bağıntısına a ve ρ_t değerlerini koy}}
 
 ? coktan
 Bir yorulma çevriminde σ_max = 280 MPa, σ_min = −140 MPa'dır. Gerilme genliği kaçtır?
@@ -109,7 +109,7 @@ Bir yorulma çevriminde σ_max = 280 MPa, σ_min = −140 MPa'dır. Gerilme genl
 * 210 MPa
 - 280 MPa
 - 420 MPa
-> σ_a = (σ_max − σ_min)/2 = 420/2 = 210 MPa.
+> σ_a = (σ_max − σ_min)/2 = 420/2 = 210 MPa. {{neden: Gerilme genliği tanımına en büyük ve en küçük gerilmeyi koy}}
 
 ? coktan
 K_Ic = 24 MPa√m olan alaşımda 200 MPa gerilmede (Y = 1) kritik çatlak boyu yaklaşık kaçtır?
@@ -118,7 +118,7 @@ K_Ic = 24 MPa√m olan alaşımda 200 MPa gerilmede (Y = 1) kritik çatlak boyu 
 * 4,6 mm
 - 14 mm
 - 46 mm
-> a_c = (1/π)(24/200)² ≈ 4,58×10⁻³ m.
+> a_c = (1/π)(24/200)² ≈ 4,58×10⁻³ m. {{neden: Kırılma tokluğu bağıntısından kritik çatlak boyu a_c'yi çek}}
 
 ? coktan
 Sünek–gevrek geçiş sıcaklığını düşürmek için hangisi etkilidir?
@@ -150,27 +150,27 @@ Bilyeli dövme yüzeyde çekme artık gerilmesi oluşturarak yorulma ömrünü a
 
 ? klasik
 Eliptik bir iç çatlağın toplam boyu 1,0 mm (yarı boyu a = 0,5 mm) ve uç yarıçapı 0,005 mm'dir. Uygulanan çekme gerilmesi 40 MPa ise çatlak ucundaki en büyük gerilmeyi bulunuz.
-= σ_m = 2σ₀√(a/ρ_t) = 2·40·√(0,5/0,005) = 80·10 = **800 MPa**. Gerilme yığılma çarpanı K_t = 20. Puanlama: formül 3, a'nın yarı boy alınması 2, sonuç 2.
+= σ_m = 2σ₀√(a/ρ_t) = 2·40·√(0,5/0,005) = 80·10 = **800 MPa**. Gerilme yığılma çarpanı K_t = 20. Puanlama: formül 3, a'nın yarı boy alınması 2, sonuç 2. {{neden: İç çatlak için yarı boy a ile en büyük gerilme bağıntısını uygula ¦ En büyük gerilmeyi uygulanan gerilmeye böl}}
 > İç çatlaklarda a yarı boydur.
 
 ? klasik
 Bir camda E = 69 GPa ve yüzey enerjisi γ_s = 0,3 J/m²'dir. 0,05 mm uzunluğunda bir yüzey çatlağı varsa Griffith ölçütüne göre kırılma gerilmesini bulunuz.
-= σ_c = √(2Eγ_s/(πa)) = √(2·69×10⁹·0,3/(π·5×10⁻⁵)) = √(2,64×10¹⁴) ≈ **1,6×10⁷ Pa = 16 MPa**. Puanlama: formül 3, birimler 2, sonuç 2.
+= σ_c = √(2Eγ_s/(πa)) = √(2·69×10⁹·0,3/(π·5×10⁻⁵)) = √(2,64×10¹⁴) ≈ **1,6×10⁷ Pa = 16 MPa**. Puanlama: formül 3, birimler 2, sonuç 2. {{neden: Tüm verileri SI birimlerine çevirip Griffith bağıntısına yerleştir}}
 > Teorik dayanım (≈ E/10 ≈ 7 GPa) ile karşılaştırıldığında çatlağın etkisi açıkça görülür.
 
 ? klasik
 K_Ic = 24 MPa√m olan bir alüminyum alaşım levha 200 MPa çekme gerilmesi altında çalışacaktır (Y = 1). Kritik çatlak boyunu bulunuz. Muayene cihazı 3 mm'den büyük çatlakları görebiliyorsa güvenli mi?
-= a_c = (1/π)(K_Ic/(Yσ))² = (1/π)(24/200)² ≈ **4,6×10⁻³ m = 4,6 mm**. Cihaz 3 mm'den büyük çatlakları bulabildiği için 4,6 mm'lik kritik çatlak kırılmadan önce **tespit edilebilir** ⇒ muayene yeterlidir (güvenli). Puanlama: formül 2, sonuç 3, yorum 2.
+= a_c = (1/π)(K_Ic/(Yσ))² = (1/π)(24/200)² ≈ **4,6×10⁻³ m = 4,6 mm**. Cihaz 3 mm'den büyük çatlakları bulabildiği için 4,6 mm'lik kritik çatlak kırılmadan önce **tespit edilebilir** ⇒ muayene yeterlidir (güvenli). Puanlama: formül 2, sonuç 3, yorum 2. {{neden: Kırılma tokluğu bağıntısından kritik çatlak boyu a_c'yi çek ¦ }}
 > Tespit sınırı a_c'den küçük olmalıdır.
 
 ? klasik
 K_Ic = 50 MPa√m olan bir çelik levhada 2 mm'lik kenar çatlağı vardır (Y = 1,1). Levhanın kırılma gerilmesini bulunuz.
-= σ_c = K_Ic/(Y√(πa)) = 50/(1,1·√(π·0,002)) = 50/(1,1·0,0793) ≈ **573 MPa**. Puanlama: formül 3, √(πa) 2, sonuç 2.
+= σ_c = K_Ic/(Y√(πa)) = 50/(1,1·√(π·0,002)) = 50/(1,1·0,0793) ≈ **573 MPa**. Puanlama: formül 3, √(πa) 2, sonuç 2. {{neden: Çatlak boyunu metreye çevirip kırılma gerilmesi bağıntısına yerleştir}}
 > Bu gerilme çeliğin akma dayanımından düşükse kırılma akmadan önce olur.
 
 ? klasik
 Bir yorulma çevriminde σ_max = 280 MPa ve σ_min = −140 MPa'dır. Ortalama gerilmeyi, gerilme aralığını, gerilme genliğini ve gerilme oranını bulunuz.
-= σ_m = (280 − 140)/2 = **70 MPa**. σ_r = 280 − (−140) = **420 MPa**. σ_a = σ_r/2 = **210 MPa**. R = σ_min/σ_max = −140/280 = **−0,5**. Puanlama: her büyüklük 1,5 (en fazla 6), işaretlere dikkat 1.
+= σ_m = (280 − 140)/2 = **70 MPa**. σ_r = 280 − (−140) = **420 MPa**. σ_a = σ_r/2 = **210 MPa**. R = σ_min/σ_max = −140/280 = **−0,5**. Puanlama: her büyüklük 1,5 (en fazla 6), işaretlere dikkat 1. {{neden: En büyük ve en küçük gerilmenin ortalamasını al ¦ En büyük gerilmeden en küçük gerilmeyi çıkar ¦ Gerilme aralığını ikiye bölerek genliği bul ¦ En küçük gerilmeyi en büyük gerilmeye böl}}
 > Tam değişken (simetrik) çevrimde σ_m = 0 ve R = −1 olur.
 
 ? klasik
@@ -180,12 +180,12 @@ Sünek–gevrek geçiş sıcaklığı nedir? Düşük karbonlu çelikten yapılm
 
 ? klasik
 Kararlı hal sürünme hızı bir alaşımda 100 MPa'da 1,0×10⁻⁶ s⁻¹, aynı sıcaklıkta 150 MPa'da 1,0×10⁻⁵ s⁻¹'dir. ε̇_s = Kσⁿ bağıntısındaki gerilme üstelini bulunuz.
-= n = ln(ε̇₂/ε̇₁)/ln(σ₂/σ₁) = ln(10)/ln(1,5) = 2,303/0,405 ≈ **5,7**. Puanlama: oran yöntemi 3, logaritma 2, sonuç 2.
+= n = ln(ε̇₂/ε̇₁)/ln(σ₂/σ₁) = ln(10)/ln(1,5) = 2,303/0,405 ≈ **5,7**. Puanlama: oran yöntemi 3, logaritma 2, sonuç 2. {{neden: İki durumun sürünme hızı oranının doğal logaritmasını gerilme oranı logaritmasına böl}}
 > Metallerde n genellikle 3–8 arasındadır.
 
 ? klasik
 Bir alaşımın belirli bir gerilmede 800 K'deki kopma ömrü 10⁴ saattir. Larson–Miller parametresini (C = 20) bulunuz ve aynı gerilmede 10⁵ saat ömür için en yüksek çalışma sıcaklığını hesaplayınız.
-= LM = T(20 + log t_r) = 800·(20 + 4) = **19 200**. 10⁵ saat için: T = 19 200/(20 + 5) = **768 K** (≈ 495 °C). Puanlama: LM 3, ikinci sıcaklık 3, yorum 1.
+= LM = T(20 + log t_r) = 800·(20 + 4) = **19 200**. 10⁵ saat için: T = 19 200/(20 + 5) = **768 K** (≈ 495 °C). Puanlama: LM 3, ikinci sıcaklık 3, yorum 1. {{neden: Larson–Miller parametresi tanımına sıcaklık ve ömrü yerleştir ¦ Aynı gerilmede LM sabit kaldığından yeni ömür için T'yi çek}}
 > Daha uzun ömür için daha düşük sıcaklık gerekir.
 
 ## zor
@@ -197,7 +197,7 @@ K_Ic = 40 MPa√m olan çelikte tasarım gerilmesi 260 MPa'dır (Y = 1). İzin v
 * 7,5 mm
 - 15 mm
 - 24 mm
-> a_c = (1/π)(40/260)² ≈ 7,5×10⁻³ m.
+> a_c = (1/π)(40/260)² ≈ 7,5×10⁻³ m. {{neden: Kırılma tokluğu bağıntısından kritik çatlak boyu a_c'yi çek}}
 
 ? coktan
 Bir alaşımda aynı gerilmede kararlı hal sürünme hızı 900 K'de 10⁻⁷ s⁻¹, 1000 K'de 10⁻⁵ s⁻¹'dir. Sürünme aktivasyon enerjisi yaklaşık kaçtır?
@@ -206,7 +206,7 @@ Bir alaşımda aynı gerilmede kararlı hal sürünme hızı 900 K'de 10⁻⁷ s
 * 345 kJ/mol
 - 460 kJ/mol
 - 690 kJ/mol
-> Q_c = R ln(100)/(1/900 − 1/1000) ≈ 8,314·4,605/1,111×10⁻⁴ ≈ 345 kJ/mol.
+> Q_c = R ln(100)/(1/900 − 1/1000) ≈ 8,314·4,605/1,111×10⁻⁴ ≈ 345 kJ/mol. {{neden: Arrhenius bağıntısının iki sıcaklık oranından aktivasyon enerjisi Q_c'yi çek}}
 
 ? coktan
 Bir alaşım için belirli gerilmede Larson–Miller parametresi 24 000'dir (C = 20). 1000 K'de kopma ömrü kaç saattir?
@@ -215,21 +215,21 @@ Bir alaşım için belirli gerilmede Larson–Miller parametresi 24 000'dir (C =
 * 10⁴
 - 10⁵
 - 2,4×10⁴
-> log t_r = 24 000/1000 − 20 = 4.
+> log t_r = 24 000/1000 − 20 = 4. {{neden: Larson–Miller denkleminden log t_r terimini yalnız bırak}}
 
 ? klasik
 Bir alaşımda aynı gerilmede kararlı hal sürünme hızı 900 K'de 1,0×10⁻⁷ s⁻¹ ve 1000 K'de 1,0×10⁻⁵ s⁻¹'dir. Sürünme aktivasyon enerjisini bulunuz ve 950 K'deki hızı tahmin ediniz.
-= Q_c = R·ln(ε̇₂/ε̇₁)/(1/T₁ − 1/T₂) = 8,314·ln(100)/(1/900 − 1/1000) = 8,314·4,605/1,111×10⁻⁴ ≈ **3,45×10⁵ J/mol = 345 kJ/mol**. 950 K: ε̇ = 10⁻⁷·exp[(Q_c/R)(1/900 − 1/950)] = 10⁻⁷·exp(41 450·5,85×10⁻⁵) = 10⁻⁷·exp(2,424) ≈ **1,1×10⁻⁶ s⁻¹**. Puanlama: Q formülü 2, Q 2, 950 K hesabı 3.
+= Q_c = R·ln(ε̇₂/ε̇₁)/(1/T₁ − 1/T₂) = 8,314·ln(100)/(1/900 − 1/1000) = 8,314·4,605/1,111×10⁻⁴ ≈ **3,45×10⁵ J/mol = 345 kJ/mol**. 950 K: ε̇ = 10⁻⁷·exp[(Q_c/R)(1/900 − 1/950)] = 10⁻⁷·exp(41 450·5,85×10⁻⁵) = 10⁻⁷·exp(2,424) ≈ **1,1×10⁻⁶ s⁻¹**. Puanlama: Q formülü 2, Q 2, 950 K hesabı 3. {{neden: İki sıcaklıktaki hız oranıyla Arrhenius denkleminden Q_c'yi çek ¦ Bulunan Q_c ile referans sıcaklıktan Arrhenius oranıyla yeni hızı yaz}}
 > Ara sıcaklıkta hız iki ucun geometrik ortalamasına yakındır.
 
 ? klasik
 K_Ic = 60 MPa√m olan bir çelik levhada 1 mm'lik kenar çatlağı vardır (Y = 1,12). Kırılma gerilmesini bulunuz. Çeliğin akma dayanımı 800 MPa ise parça önce mi akar yoksa kırılır mı? Yorumlayınız.
-= σ_c = K_Ic/(Y√(πa)) = 60/(1,12·√(π·0,001)) = 60/(1,12·0,0560) ≈ **956 MPa**. σ_c > σ_y (800 MPa) ⇒ yük arttırılınca parça önce **akar**; bu çatlak boyunda kırılma tokluğu sınırlayıcı değildir. Çatlak büyürse σ_c düşer ve akmadan önce kırılma riski doğar. Puanlama: σ_c 4, karşılaştırma ve yorum 3.
-> Kritik çatlak boyu σ_c = σ_y için a ≈ (1/π)(60/(1,12·800))² ≈ 1,4 mm'dir.
+= σ_c = K_Ic/(Y√(πa)) = 60/(1,12·√(π·0,001)) = 60/(1,12·0,0560) ≈ **956 MPa**. σ_c > σ_y (800 MPa) ⇒ yük arttırılınca parça önce **akar**; bu çatlak boyunda kırılma tokluğu sınırlayıcı değildir. Çatlak büyürse σ_c düşer ve akmadan önce kırılma riski doğar. Puanlama: σ_c 4, karşılaştırma ve yorum 3. {{neden: Çatlak boyunu metreye çevirip kırılma gerilmesi bağıntısına yerleştir ¦ Kırılma gerilmesini akma dayanımıyla karşılaştır}}
+> Kritik çatlak boyu σ_c = σ_y için a ≈ (1/π)(60/(1,12·800))² ≈ 1,4 mm'dir. {{neden: Kırılma gerilmesini akma dayanımına eşitleyip kritik çatlak boyunu çek}}
 
 ? klasik
 Bir levhada 3 mm'lik merkez çatlağı (a = 3 mm, Y = 1) varken 300 MPa gerilme uygulanmaktadır. Gerilme şiddet çarpanını bulunuz. Malzeme olarak K_Ic = 24 MPa√m'lik Al alaşımı mı, K_Ic = 50 MPa√m'lik çelik mi kullanılmalıdır?
-= K = Yσ√(πa) = 300·√(π·0,003) ≈ **29,1 MPa√m**. Al alaşımında K > K_Ic (24) ⇒ **kırılır**. Çelikte K < K_Ic (50) ⇒ **kırılmaz**, güvenlik oranı 50/29,1 ≈ 1,7. Çelik seçilmelidir (akma dayanımının da 300 MPa'dan büyük olması koşuluyla). Puanlama: K hesabı 3, iki karşılaştırma 2×1,5, seçim 1.
+= K = Yσ√(πa) = 300·√(π·0,003) ≈ **29,1 MPa√m**. Al alaşımında K > K_Ic (24) ⇒ **kırılır**. Çelikte K < K_Ic (50) ⇒ **kırılmaz**, güvenlik oranı 50/29,1 ≈ 1,7. Çelik seçilmelidir (akma dayanımının da 300 MPa'dan büyük olması koşuluyla). Puanlama: K hesabı 3, iki karşılaştırma 2×1,5, seçim 1. {{neden: Çatlak boyunu metreye çevirip gerilme şiddet çarpanını yaz ¦ Hesaplanan K değerini Al alaşımının tokluğuyla karşılaştır ¦  ¦ Hesaplanan K değerini çeliğin kırılma tokluğuyla karşılaştır ¦ Çeliğin kırılma tokluğunu K'ya bölerek güvenlik oranını bul}}
 > Hafiflik gerekirse çatlak boyu muayeneyle sınırlandırılmalıdır.
 
 ? klasik

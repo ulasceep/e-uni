@@ -79,7 +79,7 @@ KVKK'ya göre kişisel veri, özel nitelikli kişisel veri, veri sorumlusu ve a�
 
 ? klasik
 Bir proje şu görevlerden oluşmaktadır (süre gün olarak, parantezde önceki görevler): A 3 (–), B 2 (A), C 4 (A), D 2 (B, C), E 1 (D), F 5 (A). Her görevin en erken başlangıç ve bitiş zamanlarını bulunuz; projenin en kısa süresini, kritik yolu ve kritik olmayan görevlerin bolluklarını belirleyiniz.
-= En erken: A 0–3; B 3–5; C 3–7; F 3–8; D, B ve C'nin bitmesini bekler ⇒ 7–9; E 9–10. Proje süresi 10 gün. Kritik yol: A–C–D–E (3 + 4 + 2 + 1 = 10). Bolluklar: B'nin bitişi 5, D'nin başlangıcı 7 ⇒ bolluk 2 gün; F 8'de biter, proje 10'da biter ⇒ bolluk 2 gün. Kritik görevlerin bolluğu 0'dır. Puanlama: zamanlar 4, süre 2, kritik yol 2, bolluklar 2.
+= En erken: A 0–3; B 3–5; C 3–7; F 3–8; D, B ve C'nin bitmesini bekler ⇒ 7–9; E 9–10. Proje süresi 10 gün. Kritik yol: A–C–D–E (3 + 4 + 2 + 1 = 10). Bolluklar: B'nin bitişi 5, D'nin başlangıcı 7 ⇒ bolluk 2 gün; F 8'de biter, proje 10'da biter ⇒ bolluk 2 gün. Kritik görevlerin bolluğu 0'dır. Puanlama: zamanlar 4, süre 2, kritik yol 2, bolluklar 2. {{neden: Öncül görevlerin bitiş zamanına süreleri ekleyerek en erken zamanları ilerlet ¦ D için en geç biten öncülü seç, E ile toplam süreyi belirle ¦ Toplam proje süresini belirleyen en uzun bağımlılık zincirini seç ¦ B görevinin en erken bitişiyle bağımlı D görevinin başlangıcını karşılaştır ¦ İki zamanın farkını al, ardından F bitişini proje bitişiyle karşılaştır ¦ Proje bitişi ile F bitişi arasındaki farkı al}}
 > Kritik yoldaki bir görevin 1 gün gecikmesi tüm projeyi 1 gün geciktirir.
 
 ## orta
@@ -151,12 +151,12 @@ Bir belediye, şehir merkezindeki kameralarla yüz tanıma yaparak kayıp kişil
 
 ? klasik
 Final tekrarı (sayı sistemleri ve veri temsili): (a) (2F)₁₆ sayısını ikili ve onlu sisteme çeviriniz. (b) −20'yi 8 bitlik 2'ye tümleyen gösterimde yazınız ve onaltılı karşılığını veriniz. (c) 2,5 sayısının IEEE 754 tek duyarlıklı gösterimini onaltılı olarak bulunuz. (d) 1280 × 720 çözünürlüklü 24 bitlik sıkıştırılmamış bir görüntünün boyutunu bayt cinsinden bulunuz.
-= (a) 2F = 0010 1111 = (101111)₂ = 32 + 15 = 47. (b) 20 = 00010100 ⇒ ters 11101011 ⇒ +1 ⇒ 11101100 = 0xEC. (c) 2,5 = 10,1₂ = 1,01 × 2¹ ⇒ s = 0, üs = 128 = 10000000, kesir 01000… ⇒ 0 10000000 0100… = 0x40200000. (d) 1280 · 720 · 3 = 2.764.800 B ≈ 2,76 MB. Puanlama: her şık 2,5.
+= (a) 2F = 0010 1111 = (101111)₂ = 32 + 15 = 47. (b) 20 = 00010100 ⇒ ters 11101011 ⇒ +1 ⇒ 11101100 = 0xEC. (c) 2,5 = 10,1₂ = 1,01 × 2¹ ⇒ s = 0, üs = 128 = 10000000, kesir 01000… ⇒ 0 10000000 0100… = 0x40200000. (d) 1280 · 720 · 3 = 2.764.800 B ≈ 2,76 MB. Puanlama: her şık 2,5. {{neden: Her onaltılı basamağı dört bite çevir, ardından basamak değerlerini topla ¦ Pozitif sayıyı sekiz bitlik ikili tabanda yaz ¦ Tüm bitlerin tümleyenini al ¦ İkiye tümleyen için bire tümleyene bir ekle ¦ Toplamı dörder bitlik gruplarla onaltılı tabana çevir ¦ Sayıyı ikili tabana çevirip bilimsel gösterimde normalize et ¦ İşaret bitini, yanlılık eklenmiş üssü ve kesir kısmını belirle ¦ Üç alanı birleştirip dörder bitlik gruplarla onaltılı yaz ¦ Piksel sayısını piksel başına bayt sayısıyla çarp}}
 > Bu dört işlem, final sınavlarının en sık karşılaşılan hesap türleridir.
 
 ? klasik
 Final tekrarı (işletim sistemleri ve ağlar): (a) t = 0'da gelen P1 = 6, P2 = 8, P3 = 7, P4 = 3 ms süreçleri için SJF ortalama bekleme süresini bulunuz. (b) 192.168.4.150/27 adresinin ağ adresini, yayın adresini ve host sayısını bulunuz. (c) 2 MB'lık bir dosyanın 16 Mbit/s bağlantıda iletim süresini bulunuz.
-= (a) Sıra P4 (0–3), P1 (3–9), P3 (9–16), P2 (16–24). Beklemeler: P4 0, P1 3, P3 9, P2 16 ⇒ ortalama 28/4 = 7 ms. (b) /27 ⇒ blok 32 ⇒ 128–159 bloğu: ağ 192.168.4.128, yayın 192.168.4.159, host 2⁵ − 2 = 30. (c) 2 · 10⁶ · 8 / 16 · 10⁶ = 1 s. Puanlama: (a) 4, (b) 4, (c) 2.
+= (a) Sıra P4 (0–3), P1 (3–9), P3 (9–16), P2 (16–24). Beklemeler: P4 0, P1 3, P3 9, P2 16 ⇒ ortalama 28/4 = 7 ms. (b) /27 ⇒ blok 32 ⇒ 128–159 bloğu: ağ 192.168.4.128, yayın 192.168.4.159, host 2⁵ − 2 = 30. (c) 2 · 10⁶ · 8 / 16 · 10⁶ = 1 s. Puanlama: (a) 4, (b) 4, (c) 2. {{neden: SJF kuralıyla en kısa süreçleri sıralayıp başlangıç zamanlarını bekleme al ¦ Bekleme sürelerinin toplamını süreç sayısına böl ¦  ¦ Kalan host bitlerinden alt ağ boyutunu belirle ¦ Adresin düştüğü bloğun sınırlarını al, ağ ve yayın adreslerini çıkar ¦ Dosya boyutunu bite çevirip bant genişliğine böl}}
 > SJF tüm süreçler aynı anda geldiğinde ortalama beklemede en iyi sonucu verir.
 
 ## zor
@@ -213,7 +213,7 @@ KVKK'ya göre bir kişinin IP adresi, kimliği belirlenebilir kılıyorsa kişis
 
 ? klasik
 Bir projede görevler (süre gün, öncüller): A 2 (–), B 4 (A), C 3 (A), D 5 (B), E 2 (C), F 3 (D, E), G 1 (F). En erken başlangıç–bitiş zamanlarını, proje süresini, kritik yolu ve her görevin bolluğunu bulunuz. C görevi 4 gün gecikirse ne olur?
-= En erken: A 0–2; B 2–6; C 2–5; D 6–11; E 5–7; F, D ve E'yi bekler ⇒ 11–14; G 14–15. Proje 15 gün; kritik yol A–B–D–F–G (2 + 4 + 5 + 3 + 1 = 15). En geç zamanlar: F en geç 11'de başlamalı ⇒ E en geç 11'de bitmeli ⇒ E bolluğu 11 − 7 = 4; C en geç 11 − 2 = 9'da bitmeli ⇒ C bolluğu 9 − 5 = 4. Kritik görevlerin bolluğu 0. C 4 gün gecikirse C 2–9, E 9–11 ⇒ F yine 11'de başlar, proje 15 günde biter (bolluk tamamen tükenir, C–E yolu da kritik olur). Puanlama: zamanlar 4, süre ve kritik yol 2, bolluklar 2, gecikme 2.
+= En erken: A 0–2; B 2–6; C 2–5; D 6–11; E 5–7; F, D ve E'yi bekler ⇒ 11–14; G 14–15. Proje 15 gün; kritik yol A–B–D–F–G (2 + 4 + 5 + 3 + 1 = 15). En geç zamanlar: F en geç 11'de başlamalı ⇒ E en geç 11'de bitmeli ⇒ E bolluğu 11 − 7 = 4; C en geç 11 − 2 = 9'da bitmeli ⇒ C bolluğu 9 − 5 = 4. Kritik görevlerin bolluğu 0. C 4 gün gecikirse C 2–9, E 9–11 ⇒ F yine 11'de başlar, proje 15 günde biter (bolluk tamamen tükenir, C–E yolu da kritik olur). Puanlama: zamanlar 4, süre ve kritik yol 2, bolluklar 2, gecikme 2. {{neden: Öncül bitişlerine görev sürelerini ekleyerek en erken zamanları ilerlet ¦ F için en geç öncülü al, en uzun zincirle kritik yolu belirle ¦ F kritik olduğundan en geç başlangıcı en erken başlangıcına eşittir ¦ E görevi F öncülü olduğundan F başlangıcından önce bitmelidir ¦ E görevinin en geç ve en erken bitiş zamanlarının farkını al ¦ E en geç bitişinden E süresini çıkararak C bitişini belirle ¦ C görevinin en geç ve en erken bitiş zamanlarının farkını al}}
 > Bolluğu tükenen yol da kritik hâle gelir; proje yönetiminde bu yollar ayrıca izlenir.
 
 ? klasik
@@ -223,17 +223,17 @@ Bir girişim, öğrencilerin ders çalışma alışkanlıklarını analiz eden b
 
 ? klasik
 Final tekrarı (mantık ve algoritmalar): (a) F = A'B + AB + AB' ifadesini sadeleştiriniz. (b) 2ⁿ farklı değeri olan sıralı bir dizide ikili aramanın en kötü karşılaştırma sayısını n cinsinden yazınız; 4096 eleman için hesaplayınız. (c) Aşağıdaki sözde kodun çıktısını bulunuz: `x ← 1; i ← 1; iken i ≤ 4: x ← x · i; i ← i + 1; YAZ x`. (d) Bu sözde kodun genel n için karmaşıklığını belirtiniz.
-= (a) A'B + AB = B(A' + A) = B; B + AB' = B + A (B + B'A = B + A) ⇒ F = A + B. (b) ⌊log₂ 2ⁿ⌋ + 1 = n + 1; 4096 = 2¹² ⇒ 13 karşılaştırma. (c) x = 1 · 1 · 2 · 3 · 4 = 24 (4! hesaplanır). (d) Döngü n kez döner ⇒ O(n). Puanlama: (a) 3, (b) 3, (c) 2, (d) 2.
+= (a) A'B + AB = B(A' + A) = B; B + AB' = B + A (B + B'A = B + A) ⇒ F = A + B. (b) ⌊log₂ 2ⁿ⌋ + 1 = n + 1; 4096 = 2¹² ⇒ 13 karşılaştırma. (c) x = 1 · 1 · 2 · 3 · 4 = 24 (4! hesaplanır). (d) Döngü n kez döner ⇒ O(n). Puanlama: (a) 3, (b) 3, (c) 2, (d) 2. {{neden: Ortak B parantezine al ve tümleyen yasasını uygula ¦ Dağıtma ve tümleyen yasalarıyla tümleyen terimi sadeleştir ¦  ¦ İkili aramanın en kötü durum karşılaştırma formülünü uygula ¦ Eleman sayısını ikinin kuvveti olarak yaz ¦ Bulunan üssü en kötü durum ifadesinde yerine koy ¦ Döngüde i değerlerini sırayla x ile çarp ¦  ¦ Tekrarlama sayısından doğrusal zaman karmaşıklığını yaz}}
 > Faktöriyel değerleri hızla büyür; 13! 32 bitlik tam sayıya sığmaz.
 
 ? klasik
 Final tekrarı (veritabanı, güvenlik, yapay zekâ): (a) Ogrenci(no, ad, bolum, gno) tablosunda her bölümün ortalama gno'sunu, yalnızca ortalaması 3'ün üzerinde olan bölümler için listeleyen SQL sorgusunu yazınız. (b) 10 karakterli, küçük harf ve rakamlardan (36 sembol) oluşan bir parolanın uzayını ve saniyede 10¹⁰ denemede en kötü kırılma süresini bulunuz. (c) TP = 30, FP = 10, FN = 20, TN = 140 için doğruluk, kesinlik, duyarlılık ve F1'i bulunuz.
-= (a) `SELECT bolum, AVG(gno) FROM Ogrenci GROUP BY bolum HAVING AVG(gno) > 3;` (b) 36¹⁰ ≈ 3,66 · 10¹⁵ ⇒ 3,66 · 10⁵ s ≈ 4,2 gün. (c) Doğruluk = 170/200 = 0,85; kesinlik = 30/40 = 0,75; duyarlılık = 30/50 = 0,60; F1 = 2 · 30 / (60 + 10 + 20) = 60/90 ≈ 0,667. Puanlama: (a) 3, (b) 3, (c) 4.
+= (a) `SELECT bolum, AVG(gno) FROM Ogrenci GROUP BY bolum HAVING AVG(gno) > 3;` (b) 36¹⁰ ≈ 3,66 · 10¹⁵ ⇒ 3,66 · 10⁵ s ≈ 4,2 gün. (c) Doğruluk = 170/200 = 0,85; kesinlik = 30/40 = 0,75; duyarlılık = 30/50 = 0,60; F1 = 2 · 30 / (60 + 10 + 20) = 60/90 ≈ 0,667. Puanlama: (a) 3, (b) 3, (c) 4. {{neden: Sembol sayısının parola uzunluğu kadar kuvvetini al ¦ Toplam parola uzayını saniyedeki deneme hızına böl ¦ TP ve TN toplamını tüm örnek sayısına böl ¦ TP değerini pozitif tahmin toplamına böl ¦ TP değerini gerçek pozitif toplamına böl ¦ Karışıklık matrisi değerleriyle F1 tanımını doğrudan uygula}}
 > F1 = 2TP / (2TP + FP + FN) biçimi hesabı hızlandırır.
 
 ? klasik
 Bir yazılım ekibi 4 kişiden 12 kişiye çıkarılmıştır. İletişim kanalı sayısındaki değişimi hesaplayınız. "Geç kalmış bir yazılım projesine insan eklemek onu daha da geciktirir" (Brooks yasası) ifadesini bu hesapla ve yeni katılanların öğrenme süresiyle açıklayınız. Çevik ekiplerin neden genellikle küçük tutulduğunu belirtiniz.
-= 4 kişi: 4 · 3 / 2 = 6 kanal. 12 kişi: 12 · 11 / 2 = 66 kanal ⇒ 11 katına çıkar (kişi sayısı 3 kat artarken). Yeni katılanlar projeyi öğrenene kadar verimli değildir ve mevcut ekibin zamanını (eğitim, soru-cevap) tüketir; iletişim ve koordinasyon yükü karesel arttığı için kısa vadede toplam verim düşer; ayrıca iş her zaman paralel parçalara bölünemez. Çevik ekipler (genellikle 3–9 kişi) iletişimi doğrudan ve hızlı tutmak, koordinasyon yükünü azaltmak için küçük tutulur; büyük projeler birden çok küçük ekibe bölünür. Puanlama: hesap 3, Brooks açıklaması 4, çevik ekip 3.
+= 4 kişi: 4 · 3 / 2 = 6 kanal. 12 kişi: 12 · 11 / 2 = 66 kanal ⇒ 11 katına çıkar (kişi sayısı 3 kat artarken). Yeni katılanlar projeyi öğrenene kadar verimli değildir ve mevcut ekibin zamanını (eğitim, soru-cevap) tüketir; iletişim ve koordinasyon yükü karesel arttığı için kısa vadede toplam verim düşer; ayrıca iş her zaman paralel parçalara bölünemez. Çevik ekipler (genellikle 3–9 kişi) iletişimi doğrudan ve hızlı tutmak, koordinasyon yükünü azaltmak için küçük tutulur; büyük projeler birden çok küçük ekibe bölünür. Puanlama: hesap 3, Brooks açıklaması 4, çevik ekip 3. {{neden: Kişi çiftlerini sayan kombinasyon formülünü uygula ¦ Aynı iletişim kanalı formülünü yeni ekip boyutuyla uygula ¦ Yeni kanal sayısını önceki kanal sayısına oranla}}
 > İnsan eklemek ancak iş bölünebilir ve yeni gelenler hızlı uyum sağlayabiliyorsa işe yarar.
 
 ? klasik
@@ -252,7 +252,7 @@ Takım çalışmasında sürüm kontrol sisteminin (Git) sağladığı dört fay
 
 ? klasik
 Final tekrarı (donanım): (a) 4 · 10⁹ komutluk bir program CPI = 2 ve 2 GHz saat frekansıyla çalışmaktadır; CPU zamanını bulunuz. (b) Programın %60'ı 3 kat hızlandırılırsa toplam hızlanmayı Amdahl yasasıyla bulunuz; bu kısım sonsuz hızlandırılsaydı en fazla hızlanma ne olurdu? (c) Önbellek isabet süresi 2 ns, ıska oranı %4, ıska cezası 80 ns ise ortalama bellek erişim süresini bulunuz.
-= (a) CPU zamanı = 4 · 10⁹ · 2 / 2 · 10⁹ = 4 s. (b) S = 1 / ((1 − 0,6) + 0,6/3) = 1 / (0,4 + 0,2) ≈ 1,67. Sonsuz hızlanmada S = 1 / 0,4 = 2,5 (hızlandırılamayan %40 sınırlar). (c) AMAT = 2 + 0,04 · 80 = 2 + 3,2 = 5,2 ns. Puanlama: (a) 3, (b) 4, (c) 3.
+= (a) CPU zamanı = 4 · 10⁹ · 2 / 2 · 10⁹ = 4 s. (b) S = 1 / ((1 − 0,6) + 0,6/3) = 1 / (0,4 + 0,2) ≈ 1,67. Sonsuz hızlanmada S = 1 / 0,4 = 2,5 (hızlandırılamayan %40 sınırlar). (c) AMAT = 2 + 0,04 · 80 = 2 + 3,2 = 5,2 ns. Puanlama: (a) 3, (b) 4, (c) 3. {{neden: Komut sayısı ve CPI çarpımını saat frekansına böl ¦ Hızlandırılan oran ve katsayıyla Amdahl yasasını uygula ¦ Hızlanma katsayısını sonsuza götürerek seri oranın tersini al ¦ İsabet süresine ıska oranı ile ıska cezası çarpımını ekle}}
 > Amdahl yasası, bir sistemin en çok zaman harcanan kısmını iyileştirmenin önemini gösterir.
 
 ## zor
@@ -266,5 +266,5 @@ for (int i = 0; i < a; i += b)
     s += i;
 printf("%d\n", s);
 ```
-= İlk satır: `3 2 3.40`. a / b tam sayı bölmesi ⇒ 3; a % b kalan ⇒ 2 (17 = 3 · 5 + 2); (double)a / b ⇒ a gerçel sayıya çevrildiği için bölme gerçel yapılır ⇒ 3,40. Döngü: i = 0, 5, 10, 15 (20 < 17 yanlış) ⇒ 4 kez çalışır; s = 0 + 5 + 10 + 15 = 30. İkinci satır: `30`. Puanlama: ilk satır 5, döngü değerleri 3, s 2.
+= İlk satır: `3 2 3.40`. a / b tam sayı bölmesi ⇒ 3; a % b kalan ⇒ 2 (17 = 3 · 5 + 2); (double)a / b ⇒ a gerçel sayıya çevrildiği için bölme gerçel yapılır ⇒ 3,40. Döngü: i = 0, 5, 10, 15 (20 < 17 yanlış) ⇒ 4 kez çalışır; s = 0 + 5 + 10 + 15 = 30. İkinci satır: `30`. Puanlama: ilk satır 5, döngü değerleri 3, s 2. {{neden: İki tam sayının bölünmesinde ondalık kısım atılır ¦ Mod işleci tam sayı bölmesinden kalanı verir ¦ Bölmeden kalanı belirle, ardından gerçel bölme için tür dönüştür ¦  ¦ i değerini her adımda b kadar artırarak koşulu kontrol et ¦ Döngü boyunca i değerlerini s değişkeninde topla}}
 > Tür dönüşümü (cast) bölmeden önce yapılmalıdır; (double)(a / b) yazılsaydı sonuç 3,00 olurdu.

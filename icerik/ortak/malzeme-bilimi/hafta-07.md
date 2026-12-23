@@ -54,7 +54,7 @@ Hall–Petch bağıntısına göre akma dayanımı tane çapının hangi kuvveti
 - d^(−1)
 * d^(−1/2)
 - d^(1/2)
-> σ_y = σ₀ + k_y d^(−1/2).
+> σ_y = σ₀ + k_y d^(−1/2). {{neden: Hall–Petch bağıntısından tane çapının üssünü oku}}
 
 ? dy
 Tane boyutunu küçültmek hem mukavemeti hem tokluğu artırabilir.
@@ -88,7 +88,7 @@ Dört mukavemet artırma mekanizmasını sayınız ve hepsinin ortak ilkesini ya
 
 ? klasik
 Bakırın (FCC, a = 0,3615 nm) ve α-demirin (BCC, a = 0,2866 nm) Burgers vektörü büyüklüklerini hesaplayınız.
-= FCC'de b ⟨110⟩ boyunca en yakın komşu mesafesidir: |b| = a√2/2 = 0,3615·0,7071 ≈ **0,256 nm**. BCC'de ⟨111⟩ boyunca: |b| = a√3/2 = 0,2866·0,8660 ≈ **0,248 nm**. Puanlama: FCC formülü ve sonucu 3, BCC formülü ve sonucu 3, doğrultular 1.
+= FCC'de b ⟨110⟩ boyunca en yakın komşu mesafesidir: |b| = a√2/2 = 0,3615·0,7071 ≈ **0,256 nm**. BCC'de ⟨111⟩ boyunca: |b| = a√3/2 = 0,2866·0,8660 ≈ **0,248 nm**. Puanlama: FCC formülü ve sonucu 3, BCC formülü ve sonucu 3, doğrultular 1. {{neden: Yüzey köşegeninin yarısı olarak FCC Burgers büyüklüğünü yaz ¦ Cisim köşegeninin yarısı olarak BCC Burgers büyüklüğünü yaz}}
 > Burgers vektörü atom çapına eşittir (2R).
 
 ## orta
@@ -100,7 +100,7 @@ Bakırın (FCC, a = 0,3615 nm) ve α-demirin (BCC, a = 0,2866 nm) Burgers vektö
 - 0,50
 - 0,57
 - 0,82
-> cos 60°·cos 35° = 0,5·0,819 ≈ 0,41.
+> cos 60°·cos 35° = 0,5·0,819 ≈ 0,41. {{neden: Schmid çarpanı için iki açının kosinüslerini çarp}}
 
 ? coktan
 15,2 mm çaplı çubuk soğuk çekmeyle 12,2 mm'ye indiriliyor. Soğuk işlem oranı yaklaşık yüzde kaçtır?
@@ -109,7 +109,7 @@ Bakırın (FCC, a = 0,3615 nm) ve α-demirin (BCC, a = 0,2866 nm) Burgers vektö
 * 35,6
 - 44,5
 - 64,4
-> %CW = (15,2² − 12,2²)/15,2²·100 ≈ 35,6.
+> %CW = (15,2² − 12,2²)/15,2²·100 ≈ 35,6. {{neden: Dairesel kesit alanlarının çap karesiyle orantılı olmasından yararlan}}
 
 ? coktan
 Saf bakırın erime sıcaklığı 1085 °C'dir. Yeniden kristalleşme sıcaklığı 0,4 T_m kabul edilirse yaklaşık kaç °C'dir?
@@ -118,7 +118,7 @@ Saf bakırın erime sıcaklığı 1085 °C'dir. Yeniden kristalleşme sıcaklı�
 - 434
 - 543
 - 1085
-> 0,4·1358 K ≈ 543 K ≈ 270 °C.
+> 0,4·1358 K ≈ 543 K ≈ 270 °C. {{neden: Erime sıcaklığını Kelvin'e çevir, oranla çarpıp Celsius'a dön}}
 
 ? coktan
 Toparlanma (recovery) aşamasında en belirgin değişen özellik hangisidir?
@@ -136,7 +136,7 @@ Tane büyümesi d² − d₀² = Kt ile tanımlanıyor; d₀ = 10 µm ve 1 saat 
 - 60
 - 70
 - 90
-> K = 800 µm²/h ⇒ d = √(100 + 2400) = 50 µm.
+> K = 800 µm²/h ⇒ d = √(100 + 2400) = 50 µm. {{neden: Başlangıç ve ilk saat verileriyle büyüme sabiti K'yı çek ¦ Bulunan K ve yeni süreyle tane büyümesi denkleminden d'yi çek}}
 
 ? dy
 Yeniden kristalleşme sıcaklığı, soğuk işlem oranı arttıkça düşer.
@@ -150,27 +150,27 @@ Tek kristalde akma, çözünmüş kayma gerilmesi kritik çözünmüş kayma ger
 
 ? klasik
 BCC demir tek kristaline [010] doğrultusunda 52 MPa çekme gerilmesi uygulanıyor. (110)[1̄11] kayma sistemindeki çözünmüş kayma gerilmesini bulunuz.
-= cos φ = (1·0 + 1·1 + 0·0)/(√2·1) = 1/√2 ≈ 0,707. cos λ = (−1·0 + 1·1 + 1·0)/(√3·1) = 1/√3 ≈ 0,577. τ_R = σ cos φ cos λ = 52·0,408 ≈ **21,2 MPa**. Puanlama: cos φ 2, cos λ 2, τ_R 3.
+= cos φ = (1·0 + 1·1 + 0·0)/(√2·1) = 1/√2 ≈ 0,707. cos λ = (−1·0 + 1·1 + 1·0)/(√3·1) = 1/√3 ≈ 0,577. τ_R = σ cos φ cos λ = 52·0,408 ≈ **21,2 MPa**. Puanlama: cos φ 2, cos λ 2, τ_R 3. {{neden: Düzlem normali ile çekme doğrultusunun iç çarpımından cos φ'yi bul ¦ Kayma doğrultusu ile çekme doğrultusunun iç çarpımından cos λ'yı bul ¦ Schmid yasasında gerilme ve kosinüsleri çarp}}
 > Açıların kosinüsü vektörlerin skaler çarpımından bulunur.
 
 ? klasik
 Önceki sorudaki kayma sisteminde τ_crss = 30 MPa ise akmanın başlaması için gereken çekme gerilmesini bulunuz.
-= σ_y = τ_crss/(cos φ cos λ) = 30/0,408 ≈ **73,5 MPa**. Puanlama: bağıntı 3, hesap 3, yorum 1.
+= σ_y = τ_crss/(cos φ cos λ) = 30/0,408 ≈ **73,5 MPa**. Puanlama: bağıntı 3, hesap 3, yorum 1. {{neden: Schmid yasasında kritik kayma gerilmesini Schmid çarpanına böl}}
 > Schmid çarpanı küçükse gereken gerilme artar.
 
 ? klasik
 Bir pirinç alaşımında tane çapı 0,04 mm iken σ_y = 150 MPa, 0,01 mm iken σ_y = 230 MPa'dır. Hall–Petch sabitlerini bulunuz ve 0,0025 mm tane çapında akma dayanımını hesaplayınız.
-= d^(−1/2): 0,04 mm ⇒ 5 mm^(−1/2); 0,01 mm ⇒ 10 mm^(−1/2). k_y = (230 − 150)/(10 − 5) = **16 MPa·mm^½**. σ₀ = 150 − 16·5 = **70 MPa**. d = 0,0025 mm ⇒ d^(−1/2) = 20 ⇒ σ_y = 70 + 16·20 = **390 MPa**. Puanlama: d^(−1/2) değerleri 2, k_y 2, σ₀ 1, σ_y 2.
+= d^(−1/2): 0,04 mm ⇒ 5 mm^(−1/2); 0,01 mm ⇒ 10 mm^(−1/2). k_y = (230 − 150)/(10 − 5) = **16 MPa·mm^½**. σ₀ = 150 − 16·5 = **70 MPa**. d = 0,0025 mm ⇒ d^(−1/2) = 20 ⇒ σ_y = 70 + 16·20 = **390 MPa**. Puanlama: d^(−1/2) değerleri 2, k_y 2, σ₀ 1, σ_y 2. {{neden:  ¦ Tane çapının karekökünün tersini al ¦ İkinci tane çapının karekökünün tersini al ¦ İki nokta arasındaki eğimden Hall–Petch sabiti k_y'yi bul ¦ İlk veriyi Hall–Petch denklemine koyup σ₀'ı çek ¦  ¦ Yeni tane çapının karekökünün tersini al ¦ Bulunan sabitleri Hall–Petch denkleminde yerine koy}}
 > İki ölçüm noktası iki bilinmeyeni belirler.
 
 ? klasik
 Hall–Petch sabitleri σ₀ = 70 MPa ve k_y = 0,74 MPa·m^½ olan bir çelikte tane çapı 25 µm ise akma dayanımını bulunuz.
-= d^(−1/2) = (25×10⁻⁶)^(−1/2) = 200 m^(−1/2). σ_y = 70 + 0,74·200 = **218 MPa**. Puanlama: birim çevirme 2, d^(−1/2) 2, sonuç 3.
+= d^(−1/2) = (25×10⁻⁶)^(−1/2) = 200 m^(−1/2). σ_y = 70 + 0,74·200 = **218 MPa**. Puanlama: birim çevirme 2, d^(−1/2) 2, sonuç 3. {{neden: Tane çapını metreye çevirip karekökünün tersini al ¦ Hall–Petch bağıntısında sabitleri ve d^(−1/2) değerini yerleştir}}
 > Tane çapı metreye çevrilmelidir çünkü k_y m^½ birimindedir.
 
 ? klasik
 Son çapı 10 mm olacak bir çubukta %25 soğuk işlem isteniyor. Başlangıç çapı ne olmalıdır?
-= %CW = (A₀ − A_d)/A₀ = 1 − (d_d/d₀)² = 0,25 ⇒ (d_d/d₀)² = 0,75 ⇒ d₀ = 10/√0,75 ≈ **11,55 mm**. Puanlama: formülü çapla yazma 3, düzenleme 2, sonuç 2.
+= %CW = (A₀ − A_d)/A₀ = 1 − (d_d/d₀)² = 0,25 ⇒ (d_d/d₀)² = 0,75 ⇒ d₀ = 10/√0,75 ≈ **11,55 mm**. Puanlama: formülü çapla yazma 3, düzenleme 2, sonuç 2. {{neden: Soğuk işlem oranı bağıntısını dairesel kesit çaplarıyla yaz ¦ Çap oranının karesini yalnız bırak ¦ Karekök alıp başlangıç çapı d₀'ı çek}}
 > Alanlar çapın karesiyle orantılıdır.
 
 ? klasik
@@ -185,7 +185,7 @@ Pekleşmenin dislokasyon ölçeğindeki nedenini açıklayınız. Tavlanmış ve
 
 ? klasik
 Bir tek kristalde çekme ekseni kayma düzlemi normaliyle 60°, kayma doğrultusuyla 35° açı yapmaktadır. τ_crss = 6,2 MPa ise kaymanın başlaması için gereken çekme gerilmesini bulunuz. Schmid çarpanını en büyük yapan yönelimi belirtiniz.
-= Schmid çarpanı = cos 60°·cos 35° = 0,5·0,819 ≈ 0,410. σ = τ_crss/0,410 = 6,2/0,410 ≈ **15,1 MPa**. Çarpan en büyük değerini (0,5) φ = λ = 45° iken alır; bu durumda gereken gerilme 2τ_crss = 12,4 MPa olurdu. Puanlama: çarpan 2, gerilme 3, en uygun yönelim 2.
+= Schmid çarpanı = cos 60°·cos 35° = 0,5·0,819 ≈ 0,410. σ = τ_crss/0,410 = 6,2/0,410 ≈ **15,1 MPa**. Çarpan en büyük değerini (0,5) φ = λ = 45° iken alır; bu durumda gereken gerilme 2τ_crss = 12,4 MPa olurdu. Puanlama: çarpan 2, gerilme 3, en uygun yönelim 2. {{neden: İki açının kosinüslerini çarparak Schmid çarpanını bul ¦ Kritik kayma gerilmesini Schmid çarpanına böl ¦  ¦ En büyük Schmid çarpanıyla gereken en küçük çekme gerilmesini yaz}}
 > Çekme eksenine paralel ya da dik düzlemlerde kayma olmaz.
 
 ## zor
@@ -197,7 +197,7 @@ Bir alaşımda d = 0,04 mm'de σ_y = 150 MPa, d = 0,01 mm'de σ_y = 230 MPa'dır
 * 390 MPa
 - 460 MPa
 - 550 MPa
-> k_y = 16 MPa·mm^½, σ₀ = 70 MPa ⇒ 70 + 16·20 = 390 MPa.
+> k_y = 16 MPa·mm^½, σ₀ = 70 MPa ⇒ 70 + 16·20 = 390 MPa. {{neden: İki noktadan Hall–Petch doğrusunun eğimini ve kesişimini bul ¦ Yeni tane çapı için Hall–Petch denkleminde yerine koy}}
 
 ? coktan
 FCC tek kristale [001] doğrultusunda çekme uygulanıyor. 12 kayma sisteminin en büyük Schmid çarpanı yaklaşık kaçtır?
@@ -206,7 +206,7 @@ FCC tek kristale [001] doğrultusunda çekme uygulanıyor. 12 kayma sisteminin e
 - 0,47
 - 0,50
 - 0,58
-> {111} için cos φ = 1/√3, ⟨101⟩ için cos λ = 1/√2 ⇒ 0,408 (sekiz sistemde eşit).
+> {111} için cos φ = 1/√3, ⟨101⟩ için cos λ = 1/√2 ⇒ 0,408 (sekiz sistemde eşit). {{neden: FCC kayma sistemiyle çekme ekseni arası kosinüsleri iç çarpımla bul ¦ Bulunan kosinüsleri çarparak Schmid çarpanını elde et}}
 
 ? coktan
 Son çapı 10 mm olan çubukta %25 soğuk işlem için başlangıç çapı yaklaşık kaçtır?
@@ -215,21 +215,21 @@ Son çapı 10 mm olan çubukta %25 soğuk işlem için başlangıç çapı yakla
 - 12,5 mm
 - 13,3 mm
 - 15,0 mm
-> d₀ = 10/√0,75 ≈ 11,55 mm.
+> d₀ = 10/√0,75 ≈ 11,55 mm. {{neden: Soğuk işlem oranı denkleminden başlangıç çapı d₀'ı çek}}
 
 ? klasik
 FCC bir tek kristale [001] doğrultusunda çekme uygulanıyor. (111)[1̄01] kayma sistemi için Schmid çarpanını bulunuz. τ_crss = 0,7 MPa ise akma kaç MPa'da başlar? [01̄1] doğrultusundaki sistemin neden aynı çarpana sahip olduğunu yorumlayınız; [11̄0] doğrultusu için ne olur?
-= cos φ = (111)·[001]/(√3·1) = 1/√3 ≈ 0,577. cos λ = [1̄01]·[001]/(√2·1) = 1/√2 ≈ 0,707. Schmid çarpanı ≈ **0,408**. σ_y = 0,7/0,408 ≈ **1,7 MPa**. [01̄1] için de cos λ = 1/√2 olduğundan çarpan aynıdır (simetri). [11̄0] çekme eksenine diktir: cos λ = 0 ⇒ çarpan **0**, bu sistem kaymaz. Puanlama: çarpan 3, σ_y 2, yorumlar 2.
+= cos φ = (111)·[001]/(√3·1) = 1/√3 ≈ 0,577. cos λ = [1̄01]·[001]/(√2·1) = 1/√2 ≈ 0,707. Schmid çarpanı ≈ **0,408**. σ_y = 0,7/0,408 ≈ **1,7 MPa**. [01̄1] için de cos λ = 1/√2 olduğundan çarpan aynıdır (simetri). [11̄0] çekme eksenine diktir: cos λ = 0 ⇒ çarpan **0**, bu sistem kaymaz. Puanlama: çarpan 3, σ_y 2, yorumlar 2. {{neden: Düzlem normali ile çekme yönünün iç çarpımından cos φ'yi bul ¦ Kayma yönü ile çekme yönünün iç çarpımından cos λ'yı bul ¦ }}
 > Yüksek simetrili yönelimde birçok sistem aynı anda kayar.
 
 ? klasik
 Pirinç çubuk 12,0 mm çaptan 10,0 mm'ye soğuk çekilecek ve sonra 8,0 mm'ye inecektir. Her adımın ve toplamın soğuk işlem oranlarını bulunuz. Neden ara tavlama gerekebileceğini açıklayınız.
-= 1. adım: (12² − 10²)/12² = 44/144 ≈ **%30,6**. 2. adım (10 → 8): (100 − 64)/100 = **%36**. Ara tavlama yapılmazsa toplam: (144 − 64)/144 ≈ **%55,6**. Yüksek soğuk işlemde süneklik çok düşer, çubuk çatlayabilir veya çekme kuvveti aşırı artar; **ara yeniden kristalleşme tavlaması** sünekliği geri kazandırır ve ikinci adım yumuşak malzemeye uygulanır. Puanlama: üç oran 3×1,5 (yaklaşık), ara tavlama gerekçesi 2,5.
+= 1. adım: (12² − 10²)/12² = 44/144 ≈ **%30,6**. 2. adım (10 → 8): (100 − 64)/100 = **%36**. Ara tavlama yapılmazsa toplam: (144 − 64)/144 ≈ **%55,6**. Yüksek soğuk işlemde süneklik çok düşer, çubuk çatlayabilir veya çekme kuvveti aşırı artar; **ara yeniden kristalleşme tavlaması** sünekliği geri kazandırır ve ikinci adım yumuşak malzemeye uygulanır. Puanlama: üç oran 3×1,5 (yaklaşık), ara tavlama gerekçesi 2,5. {{neden: İlk çekme için çap kareleriyle soğuk işlem oranını yaz ¦ İkinci çekme için yeni başlangıç çapıyla oranı yaz ¦ İlk ve son çaplarla toplam soğuk işlem oranını yaz}}
 > Ara tavlamadan sonra CW sıfırdan hesaplanır.
 
 ? klasik
 Bir metalde tane büyümesi d² − d₀² = Kt ile gerçekleşmektedir. Başlangıç tane çapı 10 µm, 1 saatlik tavlamadan sonra 30 µm'dir. Aynı sıcaklıkta 3 saat sonra tane çapını ve 60 µm'ye ulaşmak için gereken süreyi bulunuz.
-= K = (30² − 10²)/1 = **800 µm²/h**. 3 saatte: d = √(100 + 800·3) = √2500 = **50 µm**. 60 µm için: t = (3600 − 100)/800 ≈ **4,4 saat**. Puanlama: K 2, 3 saatlik çap 2, süre 3.
+= K = (30² − 10²)/1 = **800 µm²/h**. 3 saatte: d = √(100 + 800·3) = √2500 = **50 µm**. 60 µm için: t = (3600 − 100)/800 ≈ **4,4 saat**. Puanlama: K 2, 3 saatlik çap 2, süre 3. {{neden: Tane büyümesi denkleminden büyüme sabiti K'yı çek ¦ Bulunan K ve yeni süreyle denklemde d'yi yalnız bırak ¦ Hedef tane çapı için denklemde süre t'yi yalnız bırak}}
 > Tane büyümesi zamanla yavaşlar (d ∝ √t).
 
 ? klasik
@@ -239,7 +239,7 @@ Toparlanma, yeniden kristalleşme ve tane büyümesi aşamalarını; mikroyapı,
 
 ? klasik
 Soğuk işlem ve sıcak işlemi karşılaştırınız; her birinin üstünlüklerini ikişer maddeyle yazınız. Kurşunun (T_m = 327 °C) oda sıcaklığında şekillendirilmesinin neden sıcak işlem sayıldığını açıklayınız.
-= **Soğuk işlem** (T < T_rx): mukavemet ve sertlik artar (pekleşme); iyi yüzey kalitesi ve boyut hassasiyeti. **Sıcak işlem** (T > T_rx): pekleşme olmadığı için büyük şekil değişimleri, daha az kuvvet; döküm yapısı kırılır, ince taneler oluşur. Kurşun: T_m = 600 K ⇒ 0,4 T_m ≈ 240 K ≈ −33 °C; oda sıcaklığı (≈ 298 K) yeniden kristalleşme sıcaklığının **üstündedir** ⇒ oda sıcaklığında şekillendirme **sıcak işlemdir**, pekleşme birikmez. Puanlama: soğuk işlem 2, sıcak işlem 2, kurşun hesabı ve yorumu 3.
+= **Soğuk işlem** (T < T_rx): mukavemet ve sertlik artar (pekleşme); iyi yüzey kalitesi ve boyut hassasiyeti. **Sıcak işlem** (T > T_rx): pekleşme olmadığı için büyük şekil değişimleri, daha az kuvvet; döküm yapısı kırılır, ince taneler oluşur. Kurşun: T_m = 600 K ⇒ 0,4 T_m ≈ 240 K ≈ −33 °C; oda sıcaklığı (≈ 298 K) yeniden kristalleşme sıcaklığının **üstündedir** ⇒ oda sıcaklığında şekillendirme **sıcak işlemdir**, pekleşme birikmez. Puanlama: soğuk işlem 2, sıcak işlem 2, kurşun hesabı ve yorumu 3. {{neden: Erime sıcaklığını Kelvin'e çevir ¦ Yeniden kristalleşme sıcaklığını tahmin edip oda sıcaklığıyla karşılaştır ¦ }}
 > Sıcak/soğuk ayrımı sıcaklığın kendisine değil, T_rx'e göredir.
 
 ? klasik

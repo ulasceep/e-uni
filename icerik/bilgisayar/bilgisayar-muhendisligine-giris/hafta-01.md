@@ -213,7 +213,7 @@ Bir sistemin erişilebilirlik hedefi %99,99'dur. Yılda (365 gün) izin verilen 
 
 ? klasik
 Bir işlemci tasarımında A seçeneği 2 GHz'de 4 W, B seçeneği 2,5 GHz'de 7 W güç tüketmektedir. Performansın frekansla doğru orantılı olduğunu varsayarak performans/watt oranlarını karşılaştırınız. Hangi seçenek pille çalışan bir telefon, hangisi masaüstü bilgisayar için uygundur?
-= Performans ∝ frekans: A: 2/4 = 0,5 GHz/W; B: 2,5/7 ≈ 0,357 GHz/W. A, watt başına %40 daha fazla performans sunar ⇒ pil ömrünün önemli olduğu telefon için uygundur. B, mutlak performansta %25 daha hızlıdır ⇒ güç sınırının gevşek olduğu masaüstü için uygundur. Puanlama: oranlar 4, karşılaştırma 2, seçim ve gerekçe 4.
+= Performans ∝ frekans: A: 2/4 = 0,5 GHz/W; B: 2,5/7 ≈ 0,357 GHz/W. A, watt başına %40 daha fazla performans sunar ⇒ pil ömrünün önemli olduğu telefon için uygundur. B, mutlak performansta %25 daha hızlıdır ⇒ güç sınırının gevşek olduğu masaüstü için uygundur. Puanlama: oranlar 4, karşılaştırma 2, seçim ve gerekçe 4. {{neden: A için frekansı güce bölerek verimliliği bul ¦ B için frekansı güce bölerek verimliliği bul ¦ A ve B verimlilik oranlarını birbirine bölerek karşılaştır ¦  ¦ B ve A saat frekanslarını oranlayarak hız farkını bul ¦ }}
 > Gerçekte güç tüketimi frekansla doğrusal değil, daha hızlı artar (gerilimin karesiyle).
 
 ? klasik
@@ -228,7 +228,7 @@ Bir tasarım sürecinde gereksinimlerin "ölçülebilir ve doğrulanabilir" yaz�
 
 ? klasik
 Moore'un eski bir gözlemine göre bir yongadaki transistör sayısı yaklaşık iki yılda bir iki katına çıkar. Yeni bir projenin 6 yıl süreceği ve ürünün o zaman satışa çıkacağı düşünülürse bugün 10 milyar transistörlü yongalar varken ürünün piyasaya çıktığında rakip yongaların yaklaşık kaç transistöre sahip olacağını tahmin ediniz. Bu tahminin tasarım kararlarına etkisini yorumlayınız.
-= 6 yıl / 2 = 3 katlanma ⇒ 10 × 2³ = 80 milyar transistör. Yorum: uzun süreli projelerde tasarım hedefleri bugünün değil, ürünün çıkacağı zamanın teknolojisine göre belirlenmelidir; aksi hâlde ürün piyasaya çıktığında eskimiş olur. (Not: son yıllarda bu artış hızı yavaşlamaktadır.) Puanlama: hesap 5, yorum 5.
+= 6 yıl / 2 = 3 katlanma ⇒ 10 × 2³ = 80 milyar transistör. Yorum: uzun süreli projelerde tasarım hedefleri bugünün değil, ürünün çıkacağı zamanın teknolojisine göre belirlenmelidir; aksi hâlde ürün piyasaya çıktığında eskimiş olur. (Not: son yıllarda bu artış hızı yavaşlamaktadır.) Puanlama: hesap 5, yorum 5. {{neden: Proje süresini katlanma periyoduna böl ¦ Başlangıç değerini her katlanmada ikiyle çarp}}
 > Moore yasası doğa yasası değil, sektörel bir gözlem ve hedeftir (2. hafta).
 
 ## kolay
@@ -254,7 +254,7 @@ Bir şirket müşterilerine 7/24 hizmet veren bir sunucu sistemi kurmak istiyor.
 
 ? klasik
 Bir sensör ağı tasarımında her düğüm 2 AA pille (toplam enerji yaklaşık 20.000 J) çalışmaktadır. Düğüm etkin hâlde 50 mW, uyku hâlinde 0,05 mW harcamaktadır. Düğüm zamanın %1'inde etkin ise pil ömrünü gün cinsinden hesaplayınız. Etkin süre %10 olsaydı ne olurdu?
-= Ortalama güç (%1): 0,01 · 50 + 0,99 · 0,05 = 0,5 + 0,0495 = 0,5495 mW. Ömür: 20.000 J / 0,5495·10⁻³ W ≈ 3,64·10⁷ s ≈ 421 gün. %10: 0,1 · 50 + 0,9 · 0,05 = 5,045 mW ⇒ ≈ 3,96·10⁶ s ≈ 45,9 gün. Etkin süreyi 10 kat artırmak ömrü yaklaşık 9 kat kısaltır. Puanlama: ortalama güç 4, iki ömür hesabı 4, yorum 2.
+= Ortalama güç (%1): 0,01 · 50 + 0,99 · 0,05 = 0,5 + 0,0495 = 0,5495 mW. Ömür: 20.000 J / 0,5495·10⁻³ W ≈ 3,64·10⁷ s ≈ 421 gün. %10: 0,1 · 50 + 0,9 · 0,05 = 5,045 mW ⇒ ≈ 3,96·10⁶ s ≈ 45,9 gün. Etkin süreyi 10 kat artırmak ömrü yaklaşık 9 kat kısaltır. Puanlama: ortalama güç 4, iki ömür hesabı 4, yorum 2. {{neden: Etkin ve uyku güçlerini süre oranlarıyla ağırlıklandırıp topla ¦ Toplam enerjiyi ortalama güce bölüp güne çevir; yeni oranla gücü yenile ¦ Toplam enerjiyi yeni ortalama güce bölüp güne çevir}}
 > Gömülü sistemlerde "çoğu zaman uyu" stratejisi pil ömrünü belirler.
 
 ? klasik

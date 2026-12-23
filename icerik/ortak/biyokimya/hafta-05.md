@@ -106,7 +106,7 @@ Vmax = 100 µmol/dk ve Km = 2 mM olan bir enzim için substrat derişimi 6 mM ol
 * 75
 - 90
 - 100
-> v₀ = 100 · 6/(2 + 6) = 600/8 = 75 µmol/dk. [S] = 3 Km olduğunda hız Vmax'ın %75'idir. 100 değeri doygunluk varsayımıyla bulunur; 6 mM bu enzim için doygun derişim değildir.
+> v₀ = 100 · 6/(2 + 6) = 600/8 = 75 µmol/dk. [S] = 3 Km olduğunda hız Vmax'ın %75'idir. 100 değeri doygunluk varsayımıyla bulunur; 6 mM bu enzim için doygun derişim değildir. {{neden: Verilen Vmax, Km ve substrat derişimini Michaelis-Menten denkleminde yerine koy ¦ }}
 
 ? coktan
 Lineweaver-Burk grafiğinde doğru y eksenini 0,02 dk/µmol noktasında kesmektedir. Vmax kaçtır?
@@ -170,7 +170,7 @@ Km değeri enzim derişimi iki katına çıkarıldığında yarıya iner.
 
 ? klasik
 Vmax = 100 µmol/dk ve Km = 2 mM olan bir enzim için [S] = 2, 8 ve 18 mM olduğunda başlangıç hızlarını hesaplayınız ve sonuçları yorumlayınız.
-= [S] = 2 mM: v₀ = 100 · 2/4 = 50 µmol/dk (%50). [S] = 8 mM: v₀ = 100 · 8/10 = 80 µmol/dk (%80). [S] = 18 mM: v₀ = 100 · 18/20 = 90 µmol/dk (%90). Substrat derişimi dokuz katına çıkarıldığında hız yalnızca %50'den %90'a çıkmıştır; hiperbolik eğride doygunluğa yaklaştıkça hız artışı giderek azalır. Puanlama: üç hesap 2+2+2, yorum 2.
+= [S] = 2 mM: v₀ = 100 · 2/4 = 50 µmol/dk (%50). [S] = 8 mM: v₀ = 100 · 8/10 = 80 µmol/dk (%80). [S] = 18 mM: v₀ = 100 · 18/20 = 90 µmol/dk (%90). Substrat derişimi dokuz katına çıkarıldığında hız yalnızca %50'den %90'a çıkmıştır; hiperbolik eğride doygunluğa yaklaştıkça hız artışı giderek azalır. Puanlama: üç hesap 2+2+2, yorum 2. {{neden: İlk substrat derişimini Michaelis-Menten denkleminde yerine koy ¦ İkinci substrat derişimini Michaelis-Menten denkleminde yerine koy ¦ Üçüncü substrat derişimini Michaelis-Menten denkleminde yerine koy}}
 > [S]/(Km + [S]) kesri hızın Vmax'a oranını doğrudan verir.
 
 ? klasik
@@ -195,7 +195,7 @@ Organofosfat zehirlenmesinde asetilkolinesterazın baskılanmasının sonuçlar�
 
 ? klasik
 Yarışmalı bir inhibitörün varlığında Km = 2 mM olan enzimin görünür Km değerini hesaplayınız ([I] = 10 µM, Ki = 5 µM; Km(görünür) = Km(1 + [I]/Ki)). [S] = 2 mM'de hızın Vmax'a oranını inhibitörlü ve inhibitörsüz durum için karşılaştırınız.
-= Km(görünür) = 2 · (1 + 10/5) = 2 · 3 = 6 mM. İnhibitörsüz: v₀/Vmax = 2/(2 + 2) = 0,5 (%50). İnhibitörlü: v₀/Vmax = 2/(6 + 2) = 0,25 (%25). İnhibitör aynı substrat derişiminde hızı yarıya düşürmüştür; substrat artırılırsa hız yine Vmax'a yaklaşabilir. Puanlama: görünür Km 2, iki oran 2+2, yorum 1.
+= Km(görünür) = 2 · (1 + 10/5) = 2 · 3 = 6 mM. İnhibitörsüz: v₀/Vmax = 2/(2 + 2) = 0,5 (%50). İnhibitörlü: v₀/Vmax = 2/(6 + 2) = 0,25 (%25). İnhibitör aynı substrat derişiminde hızı yarıya düşürmüştür; substrat artırılırsa hız yine Vmax'a yaklaşabilir. Puanlama: görünür Km 2, iki oran 2+2, yorum 1. {{neden: Yarışmalı inhibisyon formülünde Km, inhibitör derişimi ve Ki değerlerini yerine koy ¦ Gerçek Km ile Michaelis-Menten denkleminden göreli hızı bul ¦ Görünür Km değerini kullanarak inhibitörlü göreli hızı bul}}
 > Yarışmalı inhibisyonun gücü inhibitör derişimine ve ilgisine (Ki) bağlıdır.
 
 ? klasik
@@ -271,7 +271,7 @@ Vmax'ın %90'ına ulaşmak için substrat derişiminin Km'nin iki katı olması 
 
 ? klasik
 Bir enzimin Lineweaver-Burk grafiğinde doğru x eksenini −0,25 mM⁻¹'de, y eksenini 0,02 dk/µmol'de kesmektedir. Km ve Vmax değerlerini hesaplayınız. Bu enzim için [S] = 4 mM'de başlangıç hızını bulunuz.
-= x kesişimi −1/Km = −0,25 ⇒ Km = 4 mM. y kesişimi 1/Vmax = 0,02 ⇒ Vmax = 50 µmol/dk. [S] = 4 mM = Km olduğundan v₀ = Vmax/2 = 25 µmol/dk (50 · 4/(4 + 4) = 25). Puanlama: Km 2, Vmax 2, hız 2.
+= x kesişimi −1/Km = −0,25 ⇒ Km = 4 mM. y kesişimi 1/Vmax = 0,02 ⇒ Vmax = 50 µmol/dk. [S] = 4 mM = Km olduğundan v₀ = Vmax/2 = 25 µmol/dk (50 · 4/(4 + 4) = 25). Puanlama: Km 2, Vmax 2, hız 2. {{neden: Lineweaver-Burk grafiğindeki x ekseni kesişimini formüle eşitle ¦ İlk eşitlikten Km değerini çekip y ekseni kesişimini formüle eşitle ¦ y kesişiminin çarpmaya göre tersini alarak Vmax değerini bul ¦ }}
 > x kesişiminin negatif olduğu unutulmamalıdır; Km pozitif bir derişimdir.
 
 ? klasik

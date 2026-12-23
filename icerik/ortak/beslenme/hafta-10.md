@@ -120,7 +120,7 @@ Bir yaşlıda üç ayda 64 kg'dan 58 kg'a düşüş saptanmıştır. Ağırlık 
 - %9,4; 3 aylık sınır olan %7,5'in altında kaldığı için anlamsızdır
 * %9,4; 3 ay için %7,5 sınırı aşıldığından anlamlı ağırlık kaybıdır
 - %9,4; yalnızca 6 aylık süre için anlamlı sayılır
-> Kayıp 64 − 58 = 6 kg; yüzde 6 / 64 × 100 = %9,4. 3 ayda %7,5'i aşan kayıp anlamlıdır. %10,3 şıkkı kaybı şimdiki ağırlığa (6/58) bölen yaygın hatadır; yüzde olağan ağırlığa göre hesaplanır. %6,0 ise kg sayısını yüzde sanmaktır.
+> Kayıp 64 − 58 = 6 kg; yüzde 6 / 64 × 100 = %9,4. 3 ayda %7,5'i aşan kayıp anlamlıdır. %10,3 şıkkı kaybı şimdiki ağırlığa (6/58) bölen yaygın hatadır; yüzde olağan ağırlığa göre hesaplanır. %6,0 ise kg sayısını yüzde sanmaktır. {{neden: Olağan ağırlıktan mevcut ağırlığı çıkar ¦ Kaybı olağan ağırlığa bölüp yüzdeye çevir}}
 
 ? coktan
 Bir yaşlıda MNA-SF yanıtları şöyledir: besin alımı azalmamış (2), ağırlık kaybı 1-3 kg (2), dışarı çıkabiliyor (2), son 3 ayda stres ya da akut hastalık yok (2), hafif demans (1), BKİ 19-21 arası (1). Toplam puan ve yorum hangisidir?
@@ -180,7 +180,7 @@ Mide asidi azalmış (atrofik gastritli) yaşlıda besine bağlı B12 emilimi bo
 ? klasik
 70 kg ağırlığındaki sağlıklı bir yaşlı için günlük sıvı (30 mL/kg), enerji (25-30 kkal/kg) ve protein (1,0-1,2 g/kg) gereksinimini hesaplayınız.
 = Örnek cevap: Sıvı 30 × 70 = 2100 mL/gün. Enerji 25 × 70 = 1750 kkal ve 30 × 70 = 2100 kkal; yani 1750-2100 kkal/gün. Protein 1,0 × 70 = 70 g ve 1,2 × 70 = 84 g; yani 70-84 g/gün.
-= Puanlama: Her doğru hesap 1 puan (sıvı, enerji aralığı, protein aralığı); işlem basamaklarının gösterilmesi 1 puan (toplam 4 puan).
+= Puanlama: Her doğru hesap 1 puan (sıvı, enerji aralığı, protein aralığı); işlem basamaklarının gösterilmesi 1 puan (toplam 4 puan). {{neden: Ağırlığı alt ve üst protein katsayılarıyla çarp}}
 > Kalp ya da böbrek yetmezliğinde sıvı miktarını hekim belirler.
 
 ? klasik
@@ -228,7 +228,7 @@ Yaşlıda dehidratasyonun nedenlerini ve önlenmesine yönelik hemşirelik giri�
 - Ağırlık kaybı %10'dur ama yaşlılıkta beklenen bir durumdur; müdahale gerekmez
 - Ağırlık kaybı anlamlı değildir; albümin sonucu beklenmelidir
 - Kilo kaybını durdurmak için sıvı ve enerji kısıtlanmalıdır
-> Kayıp 70 − 63 = 7 kg; 7 / 70 × 100 = %10, yani 3 ayda %7,5 sınırını aşar. Yüzde olağan ağırlığa göre hesaplanır; %11,1 şıkkı şimdiki ağırlığa bölme hatasıdır ve yorum da yanlıştır. Yaşlıda ağırlık kaybı normal kabul edilmez, nedeni araştırılır.
+> Kayıp 70 − 63 = 7 kg; 7 / 70 × 100 = %10, yani 3 ayda %7,5 sınırını aşar. Yüzde olağan ağırlığa göre hesaplanır; %11,1 şıkkı şimdiki ağırlığa bölme hatasıdır ve yorum da yanlıştır. Yaşlıda ağırlık kaybı normal kabul edilmez, nedeni araştırılır. {{neden: Olağan ağırlıktan şimdiki ağırlığı çıkar ¦ Kaybı olağan ağırlığa bölüp yüzdeye çevir}}
 
 ? coktan
 85 yaşında, inme geçirmiş bir hasta sulu çorbayı içerken öksürmeye başlamış ve sesi ıslak, gargara gibi duyulmaktadır. Hemşirenin en uygun ilk girişimi hangisidir?
@@ -264,7 +264,7 @@ Hipertansiyon nedeniyle ACE inhibitörü kullanan 77 yaşındaki bir hasta "tuz 
 - 1650 mL
 * 500 mL
 - 2200 mL
-> Hedef 30 × 55 = 1650 mL; kalan 1650 − 1150 = 500 mL'dir. 1650 mL toplam hedeftir, kalan değildir; 1150 mL ise alınan miktardır. 2200 mL ise 40 mL/kg ile bulunur, yanlış bir ölçüttür.
+> Hedef 30 × 55 = 1650 mL; kalan 1650 − 1150 = 500 mL'dir. 1650 mL toplam hedeftir, kalan değildir; 1150 mL ise alınan miktardır. 2200 mL ise 40 mL/kg ile bulunur, yanlış bir ölçüttür. {{neden: Vücut ağırlığını günlük sıvı katsayısıyla çarp ¦ Toplam sıvı hedefinden alınan miktarı çıkar}}
 
 ? coktan
 75 yaşında, 58 kg, 158 cm boyunda, az hareketli (FAD 1,4) bir kadının günlük enerji gereksinimi Mifflin-St Jeor denklemine göre yaklaşık kaç kkal'dir? (Kadın: 10 × kg + 6,25 × cm − 5 × yaş − 161)
@@ -273,7 +273,7 @@ Hipertansiyon nedeniyle ACE inhibitörü kullanan 77 yaşındaki bir hasta "tuz 
 - 1676,5 kkal
 - 1856,7 kkal
 - 1200 kkal
-> BMH = 580 + 987,5 − 375 − 161 = 1031,5 kkal. Günlük gereksinim = 1031,5 × 1,4 = 1444,1 kkal. 1031,5 FAD'la çarpmayı unutmaktır. 1676,5 erkek formülünü (+5) kullanmanın sonucudur: (580 + 987,5 − 375 + 5) × 1,4 = 1197,5 × 1,4 = 1676,5. 1856,7 ise yanlış FAD (1,8) kullanımıdır.
+> BMH = 580 + 987,5 − 375 − 161 = 1031,5 kkal. Günlük gereksinim = 1031,5 × 1,4 = 1444,1 kkal. 1031,5 FAD'la çarpmayı unutmaktır. 1676,5 erkek formülünü (+5) kullanmanın sonucudur: (580 + 987,5 − 375 + 5) × 1,4 = 1197,5 × 1,4 = 1676,5. 1856,7 ise yanlış FAD (1,8) kullanımıdır. {{neden: Kadın Mifflin-St Jeor denkleminde verileri yerine koy ¦ BMH değerini fiziksel aktivite düzeyiyle çarp ¦ }}
 
 ? coktan
 76 yaşındaki bir kadında el kavrama gücü 14 kg, kas kütlesi düşük (DEXA ile) ve yürüme hızı 0,6 m/s'dir. En uygun tanımlama hangisidir?
@@ -303,13 +303,13 @@ Disfajili hastada yemekten sonra en az 30 dakika dik pozisyonun korunması aspir
 ? klasik
 79 yaşında, 1,58 m boyundaki bir kadın üç ay önce 55 kg iken şimdi 50 kg'dır. Öğünlerini orta derecede azaltmış, evden hiç çıkmamakta, son üç ayda akut hastalık geçirmemiş, hafif demansı vardır. BKİ'sini ve ağırlık kaybı yüzdesini hesaplayınız, MNA-SF'ye göre puanlayınız ve yorumlayınız.
 = Örnek cevap: BKİ = 50 / (1,58 × 1,58) = 50 / 2,4964 = 20,0 kg/m². Ağırlık kaybı = 5 kg; yüzde = 5 / 55 × 100 = %9,1 (3 aylık %7,5 sınırını aşıyor). MNA-SF: A orta azalma 1; B >3 kg kayıp 0; C evden çıkmıyor 1; D akut hastalık yok 2; E hafif demans 1; F BKİ 19 - <21 olduğu için 1. Toplam = 1 + 0 + 1 + 2 + 1 + 1 = 6 puan. 0-7 puan malnütrisyondur. Bu hasta için tam MNA, diyetisyen ve hekim değerlendirmesi gerekir.
-= Puanlama: BKİ 1; ağırlık kaybı yüzdesi 1; MNA-SF toplamı 2; yorum 1; yönlendirme 1.
+= Puanlama: BKİ 1; ağırlık kaybı yüzdesi 1; MNA-SF toplamı 2; yorum 1; yönlendirme 1. {{neden: Şimdiki ağırlığı metre cinsinden boyun karesine böl}}
 > Not: E sorusu için hafif demans 1 puandır; B sorusunda 3 kg üzeri kayıp 0 puandır. Toplam 7 olarak bulan öğrenci E'yi 2 puan almış demektir.
 
 ? klasik
 60 kg ağırlığındaki 84 yaşında bir hasta ishal ve ateş sonrası 58,8 kg'a inmiştir. Ağırlık kaybı yüzdesini ve yaklaşık sıvı eksiğini hesaplayınız, günlük sıvı gereksinimini (30 mL/kg) bulunuz; dehidratasyonun diğer belirtilerini ve hemşirelik girişimlerini yazınız.
 = Örnek cevap: Kayıp = 60 − 58,8 = 1,2 kg; yüzde = 1,2 / 60 × 100 = %2. 1 kg yaklaşık 1 litre sıvıya eşdeğer olduğundan eksik yaklaşık 1,2 litredir. Günlük gereksinim = 30 × 60 = 1800 mL; eksiği karşılamak için ek sıvı hekim istemiyle planlanır. Belirtiler: kuru ağız mukozası, koyu az idrar, ortostatik hipotansiyon, taşikardi, konfüzyon. Girişimler: oral sıvıyı gün içine yaymak, sıvı çizelgesi, vital bulgu ve bilinç izlemi, günlük tartı, gerekirse hekime bildirip intravenöz sıvı için hazırlık, düşme önlemleri.
-= Puanlama: Yüzde 1; sıvı eksiği 1; günlük sıvı 1; belirtiler 1; girişimler 2.
+= Puanlama: Yüzde 1; sıvı eksiği 1; günlük sıvı 1; belirtiler 1; girişimler 2. {{neden: Başlangıç ağırlığından son ağırlığı çıkar ¦ Kaybı başlangıç ağırlığına bölüp yüzdeye çevir}}
 > Ateş ve ishal sıvı kaybını artırdığından gereksinim temel hesabın üzerine çıkar.
 
 ? klasik
@@ -327,7 +327,7 @@ Haftalık alendronat başlanan 76 yaşında osteoporozlu bir kadına ilaç, kals
 ? klasik
 72 yaşında, 68 kg, 170 cm boyunda, az hareketli (FAD 1,4) bir erkek için Mifflin-St Jeor denklemiyle günlük enerji gereksinimini, pratik yöntemle (25-30 kkal/kg) enerji aralığını, protein (1,0-1,2 g/kg) ve sıvı (30 mL/kg) hedeflerini hesaplayınız. (Erkek: 10 × kg + 6,25 × cm − 5 × yaş + 5)
 = Örnek cevap: BMH = 680 + 1062,5 − 360 + 5 = 1387,5 kkal. Günlük gereksinim = 1387,5 × 1,4 = 1942,5 kkal. Pratik yöntem: 25 × 68 = 1700 ve 30 × 68 = 2040; yani 1700-2040 kkal (iki yöntem uyumlu). Protein: 1,0 × 68 = 68 g ve 1,2 × 68 = 81,6 g; yani 68-81,6 g (öğün başına yaklaşık 23-27 g). Sıvı: 30 × 68 = 2040 mL.
-= Puanlama: BMH 1; günlük gereksinim 1; pratik aralık 1; protein 1; sıvı 1; yorum (yöntemlerin uyumu) 1.
+= Puanlama: BMH 1; günlük gereksinim 1; pratik aralık 1; protein 1; sıvı 1; yorum (yöntemlerin uyumu) 1. {{neden: Erkek Mifflin-St Jeor denkleminde verileri yerine koy ¦ BMH değerini fiziksel aktivite düzeyiyle çarp ¦ Ağırlığı alt ve üst protein katsayılarıyla çarp ¦ Ağırlığı günlük sıvı katsayısıyla çarp}}
 > Her hesapta işlem basamaklarının gösterilmesi beklenir; yöntemler arası küçük farklar normaldir.
 
 ? klasik

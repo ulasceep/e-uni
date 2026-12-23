@@ -51,7 +51,7 @@ Kontrol listeleri, listede yer almayan tehlikeleri de kendiliğinden ortaya çı
 ? dy
 Fine-Kinney yönteminde O = 1, F = 2, Ş = 7 için risk skoru 14'tür ve kabul edilebilir sınıftadır.
 = doğru
-> 1 × 2 × 7 = 14 < 20.
+> 1 × 2 × 7 = 14 < 20. {{neden: Olasılık, frekans ve şiddeti çarpıp kabul edilebilir eşikle karşılaştır}}
 
 ? dy
 Risk Değerlendirmesi Yönetmeliği, yalnızca Fine-Kinney yönteminin kullanılmasını zorunlu tutar.
@@ -65,7 +65,7 @@ Risk Değerlendirmesi Yönetmeliği, yalnızca Fine-Kinney yönteminin kullanıl
 
 ? klasik
 Fine-Kinney yönteminde kullanılan risk sınıflarını skor aralıklarıyla birlikte yazınız.
-= R < 20: kabul edilebilir; 20 ≤ R < 70: olası risk (dikkat); 70 ≤ R < 200: önemli risk; 200 ≤ R < 400: yüksek (esaslı) risk; R ≥ 400: tolerans gösterilemez risk. Puanlama: her sınıf 1,2.
+= R < 20: kabul edilebilir; 20 ≤ R < 70: olası risk (dikkat); 70 ≤ R < 200: önemli risk; 200 ≤ R < 400: yüksek (esaslı) risk; R ≥ 400: tolerans gösterilemez risk. Puanlama: her sınıf 1,2. {{neden: -}}
 > Sınırlar kaynaklara göre küçük farklılıklar gösterebilir.
 
 ? klasik
@@ -75,7 +75,7 @@ Risk analiz yöntemlerini nitel, yarı nicel ve nicel olarak sınıflandırını
 
 ? klasik
 Hata ağacında VE ve VEYA kapılarının anlamını ve bağımsız olaylar için olasılık hesaplama kurallarını yazınız.
-= VE kapısı: üst olay için tüm alt olayların birlikte gerçekleşmesi gerekir; P = P₁ × P₂ × … VEYA kapısı: alt olaylardan herhangi biri yeterlidir; P = 1 − (1 − P₁)(1 − P₂)…; küçük olasılıklarda P ≈ P₁ + P₂ + … Puanlama: her kapı anlam 1,5 ve formül 1,5.
+= VE kapısı: üst olay için tüm alt olayların birlikte gerçekleşmesi gerekir; P = P₁ × P₂ × … VEYA kapısı: alt olaylardan herhangi biri yeterlidir; P = 1 − (1 − P₁)(1 − P₂)…; küçük olasılıklarda P ≈ P₁ + P₂ + … Puanlama: her kapı anlam 1,5 ve formül 1,5. {{neden: Hiçbir alt olayın gerçekleşmeme olasılığını birden çıkar ¦ Çarpım terimlerini ihmal ederek alt olasılıkları doğrudan topla}}
 > VE kapısı olasılığı küçültür, VEYA kapısı büyütür.
 
 ? klasik
@@ -97,7 +97,7 @@ Fine-Kinney yöntemine göre O = 6, F = 3, Ş = 7 olan bir riskin skoru ve sın�
 * 126, önemli risk
 - 210, yüksek risk
 - 420, tolerans gösterilemez
-> 6 × 3 × 7 = 126; 70 ≤ R < 200 önemli risk.
+> 6 × 3 × 7 = 126; 70 ≤ R < 200 önemli risk. {{neden: Fine-Kinney risk skoru için O, F ve Ş değerlerini çarp ¦ Skoru Fine-Kinney risk sınıfı aralığıyla eşleştir}}
 
 ? coktan
 Bağımsız iki temel olay VEYA kapısıyla birleşmektedir: P₁ = 0,05 ve P₂ = 0,10. Üst olayın olasılığı nedir?
@@ -106,7 +106,7 @@ Bağımsız iki temel olay VEYA kapısıyla birleşmektedir: P₁ = 0,05 ve P₂
 - 0,100
 * 0,145
 - 0,150
-> P = 1 − (0,95 × 0,90) = 1 − 0,855 = 0,145. Yaklaşık toplam 0,15 küçük bir fazlalık verir.
+> P = 1 − (0,95 × 0,90) = 1 − 0,855 = 0,145. Yaklaşık toplam 0,15 küçük bir fazlalık verir. {{neden: VEYA kapısı için gerçekleşmeme olasılıklarını çarpıp birden çıkar}}
 
 ? coktan
 Bir FMEA çalışmasında bir hata türü için S = 6, O = 6, D = 6 verilmiştir. RPN kaçtır?
@@ -115,7 +115,7 @@ Bir FMEA çalışmasında bir hata türü için S = 6, O = 6, D = 6 verilmiştir
 - 108
 * 216
 - 600
-> 6 × 6 × 6 = 216.
+> 6 × 6 × 6 = 216. {{neden: RPN değerini bulmak için S, O ve D puanlarını çarp}}
 
 ? coktan
 Fine-Kinney yönteminde O = 0,5, F = 10, Ş = 40 olan bir risk hangi sınıftadır?
@@ -124,7 +124,7 @@ Fine-Kinney yönteminde O = 0,5, F = 10, Ş = 40 olan bir risk hangi sınıftad�
 - Önemli risk
 * Yüksek (esaslı) risk
 - Tolerans gösterilemez
-> R = 0,5 × 10 × 40 = 200; 200 ≤ R < 400 aralığındadır.
+> R = 0,5 × 10 × 40 = 200; 200 ≤ R < 400 aralığındadır. {{neden: Fine-Kinney risk skoru için O, F ve Ş değerlerini çarp ¦ Skorun düştüğü Fine-Kinney risk sınıfını belirle}}
 
 ? coktan
 Bir başlangıç olayından yola çıkarak güvenlik sistemlerinin başarılı veya başarısız olmasına göre sonuç senaryolarını dallandıran yöntem hangisidir?
@@ -167,7 +167,7 @@ Tümevarımsal ve tümdengelimsel risk analizi yaklaşımlarını açıklayını
 
 ? klasik
 Bir FMEA tablosunda iki hata türü vardır: A (S = 9, O = 3, D = 7) ve B (S = 8, O = 5, D = 4). RPN'leri hesaplayınız, önceliği belirleyiniz ve A için önerilebilecek bir önlemin RPN'e etkisini açıklayınız.
-= A: 9 × 3 × 7 = **189**; B: 8 × 5 × 4 = **160**. Öncelik A'dadır. A'nın saptanması zordur (D = 7); periyodik muayenenin sıklaştırılması veya izleme sensörü eklenmesi saptanabilirliği artırır, D düşer ve RPN azalır (ör. D = 3 için 81). Şiddet yüksek olduğundan her iki hata türü de ayrıca izlenmelidir. Puanlama: hesaplar 2, öncelik 1, önlem ve etki 3.
+= A: 9 × 3 × 7 = **189**; B: 8 × 5 × 4 = **160**. Öncelik A'dadır. A'nın saptanması zordur (D = 7); periyodik muayenenin sıklaştırılması veya izleme sensörü eklenmesi saptanabilirliği artırır, D düşer ve RPN azalır (ör. D = 3 için 81). Şiddet yüksek olduğundan her iki hata türü de ayrıca izlenmelidir. Puanlama: hesaplar 2, öncelik 1, önlem ve etki 3. {{neden: A hata türü için S, O ve D değerlerini çarp ¦ B hata türü için S, O ve D değerlerini çarp}}
 > Yüksek şiddetli hatalar düşük RPN'de bile göz ardı edilmemelidir.
 
 ? klasik
@@ -194,7 +194,7 @@ Bir tankta patlama için "basıncın yükselmesi VE emniyet ventilinin açılmam
 * 0,0140
 - 0,0150
 - 0,2800
-> VEYA: 1 − 0,8 × 0,9 = 0,28; VE: 0,28 × 0,05 = 0,014.
+> VEYA: 1 − 0,8 × 0,9 = 0,28; VE: 0,28 × 0,05 = 0,014. {{neden: Basınç yükselmesi için gerçekleşmeme olasılıklarını çarpıp birden çıkar ¦ Patlama için basınç yükselmesi ve ventil arızası olasılıklarını çarp}}
 
 ? coktan
 Bir tesiste yangın başlama sıklığı yılda 0,02'dir. Algılama sisteminin çalışma olasılığı 0,95, söndürme sisteminin (algılama çalışırsa) çalışma olasılığı 0,8'dir. "Algılama çalışır, söndürme çalışmaz" senaryosunun yıllık sıklığı nedir?
@@ -203,7 +203,7 @@ Bir tesiste yangın başlama sıklığı yılda 0,02'dir. Algılama sisteminin �
 * 0,0038
 - 0,0160
 - 0,0190
-> 0,02 × 0,95 × 0,2 = 0,0038.
+> 0,02 × 0,95 × 0,2 = 0,0038. {{neden: Başlama sıklığı, algılama başarısı ve söndürme başarısızlığı olasılıklarını çarp}}
 
 ? coktan
 Fine-Kinney ile üç risk hesaplanmıştır: A (O = 3, F = 10, Ş = 15), B (O = 10, F = 3, Ş = 7), C (O = 1, F = 6, Ş = 40). Risklerin büyükten küçüğe sıralaması hangisidir?
@@ -212,7 +212,7 @@ Fine-Kinney ile üç risk hesaplanmıştır: A (O = 3, F = 10, Ş = 15), B (O = 
 - C, A, B
 - B, C, A
 - C, B, A
-> A = 450, C = 240, B = 210.
+> A = 450, C = 240, B = 210. {{neden: Her risk için O, F ve Ş değerlerini çarpıp sırala}}
 
 ? coktan
 L tipi matriste "olasılık 5, şiddet 2" ve "olasılık 2, şiddet 5" riskleri aynı skoru (10) alır. Bu durumla ilgili en doğru yorum hangisidir?
@@ -249,17 +249,17 @@ Fine-Kinney skoru 400 olan bir risk "yüksek risk" sınıfındadır ve işin dur
 
 ? klasik
 Bir fabrikada kalıp değiştirme sırasında enerji izolasyonu yapılmadan çalışılmaktadır. Ekip O = 6, F = 6, Ş = 15 değerlerini vermiştir. (a) Fine-Kinney skorunu ve sınıfını bulunuz. (b) Kilitleme-etiketleme prosedürü uygulandıktan sonra O = 1 olursa yeni skoru ve sınıfı bulunuz. (c) Kalan riski daha da azaltmak için ne önerirsiniz?
-= (a) R = 6 × 6 × 15 = **540** → tolerans gösterilemez; iş derhal durdurulmalı. (b) R = 1 × 6 × 15 = **90** → önemli risk. (c) Hızlı kalıp değiştirme sistemleri veya kalıp bölgesine girmeyi gerektirmeyen tasarım (olasılık ve frekansı düşürür), kilitlemeli koruyucular, kilitleme-etiketleme eğitimi ve denetimi; frekans azaltılırsa (ör. F = 2) R = 1 × 2 × 15 = 30 olur. Puanlama: (a) 2, (b) 2, (c) 2.
+= (a) R = 6 × 6 × 15 = **540** → tolerans gösterilemez; iş derhal durdurulmalı. (b) R = 1 × 6 × 15 = **90** → önemli risk. (c) Hızlı kalıp değiştirme sistemleri veya kalıp bölgesine girmeyi gerektirmeyen tasarım (olasılık ve frekansı düşürür), kilitlemeli koruyucular, kilitleme-etiketleme eğitimi ve denetimi; frekans azaltılırsa (ör. F = 2) R = 1 × 2 × 15 = 30 olur. Puanlama: (a) 2, (b) 2, (c) 2. {{neden: Mevcut O, F ve Ş değerlerini çarpıp risk sınıfını belirle ¦ Azalan yeni olasılık değeriyle skoru yeniden hesaplayıp sınıflandır}}
 > Frekansı ve olasılığı birlikte düşüren tasarım önlemleri en etkilidir.
 
 ? klasik
 Basınçlı bir tank için hata ağacı kurulmuştur: Patlama = (Basınç yükselmesi) VE (Ventil açılmaz). Basınç yükselmesi = (Kontrol vanası arızası, 0,1) VEYA (Operatör hatası, 0,05). Ventil açılmama olasılığı 0,02. (a) Patlama olasılığını bulunuz. (b) Minimal kesim kümelerini yazınız. (c) Ventil yerine iki bağımsız ventil paralel konursa (her biri 0,02) yeni olasılık nedir?
-= (a) P(basınç) = 1 − 0,9 × 0,95 = 0,145; P(patlama) = 0,145 × 0,02 = **0,0029**. (b) {kontrol vanası arızası, ventil arızası} ve {operatör hatası, ventil arızası}. (c) İki ventilin birlikte açılmaması: 0,02 × 0,02 = 0,0004; P = 0,145 × 0,0004 = **0,000058**. Puanlama: (a) 2, (b) 2, (c) 2.
+= (a) P(basınç) = 1 − 0,9 × 0,95 = 0,145; P(patlama) = 0,145 × 0,02 = **0,0029**. (b) {kontrol vanası arızası, ventil arızası} ve {operatör hatası, ventil arızası}. (c) İki ventilin birlikte açılmaması: 0,02 × 0,02 = 0,0004; P = 0,145 × 0,0004 = **0,000058**. Puanlama: (a) 2, (b) 2, (c) 2. {{neden: VEYA kapısı için tümleyen olasılıkları çarpıp birden çıkar ¦ VE kapısı için basınç yükselmesi ve ventil arızası olasılıklarını çarp ¦ Paralel iki bağımsız ventilin arızalanma olasılıklarını çarp ¦ Basınç yükselmesi ile iki ventilin birlikte arızalanma olasılığını çarp}}
 > Yedeklilik (redundancy) VE kapısı mantığıyla olasılığı çok azaltır; ortak neden arızaları ayrıca değerlendirilmelidir.
 
 ? klasik
 Bir depoda yangın başlama sıklığı yılda 0,01'dir. Sprinkler çalışma olasılığı 0,9, alarm çalışma olasılığı 0,95'tir. Olay ağacını kurarak (sprinkler çalışmazsa yangın büyür kabul ediniz) senaryoları ve sıklıklarını bulunuz; sonuçları yorumlayınız.
-= Sprinkler ve alarm çalışır: 0,01 × 0,9 × 0,95 = **0,00855**. Sprinkler çalışır, alarm çalışmaz: 0,01 × 0,9 × 0,05 = **0,00045**. Sprinkler çalışmaz: 0,01 × 0,1 = **0,001**. Toplam 0,01'dir. En ağır senaryo (yangının büyümesi) yılda 0,001 sıklıkla, yani ortalama bin yılda bir beklenir; sprinkler güvenilirliğinin artırılması (bakım, test) bu senaryoyu doğrudan azaltır. Puanlama: senaryolar 3, toplam kontrolü 1, yorum 2.
+= Sprinkler ve alarm çalışır: 0,01 × 0,9 × 0,95 = **0,00855**. Sprinkler çalışır, alarm çalışmaz: 0,01 × 0,9 × 0,05 = **0,00045**. Sprinkler çalışmaz: 0,01 × 0,1 = **0,001**. Toplam 0,01'dir. En ağır senaryo (yangının büyümesi) yılda 0,001 sıklıkla, yani ortalama bin yılda bir beklenir; sprinkler güvenilirliğinin artırılması (bakım, test) bu senaryoyu doğrudan azaltır. Puanlama: senaryolar 3, toplam kontrolü 1, yorum 2. {{neden: Yangın sıklığını sprinkler ve alarmın çalışma olasılıklarıyla çarp ¦ Yangın sıklığını sprinkler çalışma ve alarm çalışmama olasılıklarıyla çarp ¦ Yangın başlama sıklığını sprinklerin çalışmama olasılığıyla çarp}}
 > Olay ağacı hangi bariyerin kritik olduğunu gösterir.
 
 ? klasik
@@ -274,7 +274,7 @@ Bir reaktörün soğutma suyu hattı için HAZOP tablosunun "akış yok" ve "dah
 
 ? klasik
 Fine-Kinney yönteminde frekans faktörünün eklenmesinin risk önceliklendirmesine etkisini, aynı olasılık ve şiddete sahip iki iş üzerinden sayısal olarak gösteriniz.
-= Örnek: O = 3, Ş = 40 olan iki iş. İş 1 günde bir yapılıyor (F = 6): R = 3 × 6 × 40 = **720** → tolerans gösterilemez. İş 2 yılda birkaç kez yapılıyor (F = 1): R = 3 × 1 × 40 = **120** → önemli. L matrisinde iki iş aynı olasılık ve şiddet puanını alırsa aynı skoru alırdı. Frekans faktörü sık yapılan işlerin önceliğini yükseltir; ancak seyrek yapılan işlerde de olasılık puanı maruziyet anındaki koşullara göre ayrıca değerlendirilmelidir. Puanlama: iki hesap 2+2, yorum 2.
+= Örnek: O = 3, Ş = 40 olan iki iş. İş 1 günde bir yapılıyor (F = 6): R = 3 × 6 × 40 = **720** → tolerans gösterilemez. İş 2 yılda birkaç kez yapılıyor (F = 1): R = 3 × 1 × 40 = **120** → önemli. L matrisinde iki iş aynı olasılık ve şiddet puanını alırsa aynı skoru alırdı. Frekans faktörü sık yapılan işlerin önceliğini yükseltir; ancak seyrek yapılan işlerde de olasılık puanı maruziyet anındaki koşullara göre ayrıca değerlendirilmelidir. Puanlama: iki hesap 2+2, yorum 2. {{neden:  ¦ Yüksek frekans değeriyle Fine-Kinney skorunu bulup sınıflandır ¦ Düşük frekans değeriyle Fine-Kinney skorunu bulup sınıflandır}}
 > Frekans, maruziyet süresi ve sıklığını risk skoruna taşır.
 
 ? klasik

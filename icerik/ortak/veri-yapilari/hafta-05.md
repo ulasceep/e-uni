@@ -88,7 +88,7 @@ Aşağıdaki infix ifadeleri postfix'e çeviriniz: (a) (A + B) * C (b) A * (B + 
 
 ? klasik
 Postfix ifadeleri yığınla değerlendiriniz: (a) 2 3 4 * + (b) 6 2 / 3 * (c) 2 3 + 4 *
-= (a) 3 · 4 = 12, 2 + 12 = 14. (b) 6 / 2 = 3, 3 · 3 = 9. (c) 2 + 3 = 5, 5 · 4 = 20. Puanlama: her şık 3, yöntem 1.
+= (a) 3 · 4 = 12, 2 + 12 = 14. (b) 6 / 2 = 3, 3 · 3 = 9. (c) 2 + 3 = 5, 5 · 4 = 20. Puanlama: her şık 3, yöntem 1. {{neden: Önce yığındaki son iki sayıyı çarp, sonra topla ¦ Önce bölme işlemini yap, sonucu sıradaki sayıyla çarp ¦ Önce toplama işlemini yap, sonucu sıradaki sayıyla çarp}}
 > Operatör geldiğinde iki değer çekilir, sonuç geri itilir.
 
 ? klasik
@@ -114,7 +114,7 @@ Postfix ifadeleri yığınla değerlendiriniz: (a) 2 3 4 * + (b) 6 2 / 3 * (c) 2
 - 20
 - 9
 * 14
-> 1 + 2 = 3; 3 · 4 = 12; 5 + 12 = 17; 17 − 3 = 14.
+> 1 + 2 = 3; 3 · 4 = 12; 5 + 12 = 17; 17 − 3 = 14. {{neden: Yığının tepesindeki son iki sayıyı topla ¦ Elde edilen toplamı sıradaki sayıyla çarp ¦ Çarpım sonucunu alttaki sayıyla topla ¦ Elde edilen toplamdan sıradaki sayıyı çıkar}}
 
 ? coktan
 `(A + B) * C` ifadesinin prefix karşılığı nedir?

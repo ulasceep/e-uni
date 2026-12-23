@@ -45,7 +45,7 @@ Hanoi kulelerinin hamle sayısı için T(n) = 2T(n − 1) + 1 bağıntısının 
 * O(2ⁿ)
 - O(n log n)
 - O(log n)
-> T(n) = 2ⁿ − 1.
+> T(n) = 2ⁿ − 1. {{neden: Yineleme bağıntısını açarak kapalı çözümü yaz}}
 
 ? coktan
 Derinliği d olan özyinelemeli bir fonksiyonun çağrı yığınında kullandığı ek bellek hangi mertebededir?
@@ -84,7 +84,7 @@ Böl ve yönet yaklaşımını açıklayınız; bir dizinin en büyük elemanın
 ? klasik
 Aşağıdaki bağıntıların çözümlerini yazınız: (a) T(n) = T(n − 1) + n (b) T(n) = T(n/2) + 1 (c) T(n) = 2T(n/2) + n (d) T(n) = 2T(n − 1) + 1 (e) T(n) = 2T(n/2) + 1
 = (a) O(n²) (b) O(log n) (c) O(n log n) (d) O(2ⁿ) (e) O(n). Puanlama: her şık 2.
-> (a) n + (n − 1) + … + 1 = n(n + 1)/2.
+> (a) n + (n − 1) + … + 1 = n(n + 1)/2. {{neden: Bağıntıyı açıp ardışık sayıların toplam formülünü uygula}}
 
 ? klasik
 Özyinelemeli algoritmaların bellek (alan) karmaşıklığının nasıl hesaplandığını açıklayınız. Liste gezme (T(n) = T(n − 1) + 1) ve ikili arama özyinelemelerinin ek bellek kullanımlarını karşılaştırınız.
@@ -93,7 +93,7 @@ Aşağıdaki bağıntıların çözümlerini yazınız: (a) T(n) = T(n − 1) + 
 
 ? klasik
 Fibonacci'nin basit özyinelemeli sürümünde fib(6) için kaç çağrı yapıldığını bulunuz ve neden verimsiz olduğunu açıklayınız; memoization ile çözümü belirtiniz.
-= Çağrı sayısı C(n) = C(n − 1) + C(n − 2) + 1, C(0) = C(1) = 1 ⇒ C(6) = 25. Aynı alt problemler (fib(4), fib(3)…) defalarca çözülür; çağrı sayısı üstel büyür. Memoization: hesaplanan fib(k) değerleri bir dizide saklanır, tekrar istendiğinde hesaplanmadan döndürülür ⇒ O(n) zaman. Puanlama: sayı 3, açıklama 4, memoization 3.
+= Çağrı sayısı C(n) = C(n − 1) + C(n − 2) + 1, C(0) = C(1) = 1 ⇒ C(6) = 25. Aynı alt problemler (fib(4), fib(3)…) defalarca çözülür; çağrı sayısı üstel büyür. Memoization: hesaplanan fib(k) değerleri bir dizide saklanır, tekrar istendiğinde hesaplanmadan döndürülür ⇒ O(n) zaman. Puanlama: sayı 3, açıklama 4, memoization 3. {{neden: Kök çağrıyı iki alt çağrının toplamına ekleyerek bağıntıyı kur ¦ Bağıntıyı taban durumlardan başlayarak ileri doğru uygula ¦ Her alt problem bir kez çözüldüğünden doğrusal zamanı yaz}}
 > Bu, dinamik programlamaya geçişin temel fikridir.
 
 ## orta
@@ -105,7 +105,7 @@ T(n) = 2T(n/2) + n, T(1) = 1 için T(16) kaçtır?
 - 96
 - 256
 * 80
-> n log₂n + n = 16 · 4 + 16 = 80.
+> n log₂n + n = 16 · 4 + 16 = 80. {{neden: Bağıntının kapalı çözümünde verilen n değerini yerine koy}}
 
 ? coktan
 {1, 3, 5, …, 31} (16 eleman) dizisinde özyinelemeli ikili aramayla 25 aranırsa fonksiyon toplam kaç kez çağrılır (mid = (lo + hi) / 2)?
@@ -132,7 +132,7 @@ Hızlı üs fonksiyonu `return us(b, e/2) * us(b, e/2);` (değeri saklamadan) ya
 * O(e)
 - O(1)
 - O(2^e)
-> T(e) = 2T(e/2) + O(1) ⇒ O(e); hızlı üsün kazancı kaybolur.
+> T(e) = 2T(e/2) + O(1) ⇒ O(e); hızlı üsün kazancı kaybolur. {{neden: Aynı alt çağrı iki kez yapıldığından yineleme bağıntısını kur ¦ Ana teoremi uygulayarak doğrusal karmaşıklığı bul}}
 
 ? coktan
 Ana teoreme göre T(n) = 4T(n/2) + n bağıntısının çözümü nedir?
@@ -141,7 +141,7 @@ Ana teoreme göre T(n) = 4T(n/2) + n bağıntısının çözümü nedir?
 - Θ(n³)
 * Θ(n²)
 - Θ(log n)
-> a = 4, b = 2, d = 1; log₂4 = 2 > 1 ⇒ Θ(n²).
+> a = 4, b = 2, d = 1; log₂4 = 2 > 1 ⇒ Θ(n²). {{neden: Ana teorem parametrelerini bağıntıdan oku ¦ Kritik üssü d değeriyle karşılaştır ¦ Özyineleme baskın olduğu için ana teorem sonucunu yaz}}
 
 ? coktan
 1 veya 2 basamak atlayarak 5 basamaklı merdiven kaç farklı yolla çıkılabilir?
@@ -150,7 +150,7 @@ Ana teoreme göre T(n) = 4T(n/2) + n bağıntısının çözümü nedir?
 - 10
 - 13
 * 8
-> yol(n) = yol(n − 1) + yol(n − 2), yol(0) = yol(1) = 1 ⇒ 1, 1, 2, 3, 5, 8.
+> yol(n) = yol(n − 1) + yol(n − 2), yol(0) = yol(1) = 1 ⇒ 1, 1, 2, 3, 5, 8. {{neden: Son adımın bir veya iki basamak olmasına göre bağıntıyı kur ¦ Önceki iki terimi toplayarak istenen basamağa ulaş}}
 
 ? dy
 Kuyruk özyinelemesi (özyinelemeli çağrının son işlem olduğu durum) doğrudan bir döngüye çevrilebilir.
@@ -164,12 +164,12 @@ Fibonacci'nin basit özyinelemeli sürümünün çağrı yığını derinliği (
 
 ? klasik
 T(n) = 2T(n/2) + n bağıntısını özyineleme ağacı yöntemiyle çözünüz; her seviyedeki iş miktarını ve seviye sayısını gösteriniz. T(1) = 1 için T(8)'i hesaplayınız.
-= Kökte n iş; 1. seviyede 2 düğüm, her biri n/2 ⇒ toplam n; i. seviyede 2ⁱ düğüm × n/2ⁱ = n. Seviye sayısı log₂n + 1 (yapraklar dahil). Toplam ≈ n log₂n + n ⇒ O(n log n). T(8) = 8 · 3 + 8 = 32. Puanlama: seviye işi 4, seviye sayısı 3, sonuç 2, T(8) 1.
+= Kökte n iş; 1. seviyede 2 düğüm, her biri n/2 ⇒ toplam n; i. seviyede 2ⁱ düğüm × n/2ⁱ = n. Seviye sayısı log₂n + 1 (yapraklar dahil). Toplam ≈ n log₂n + n ⇒ O(n log n). T(8) = 8 · 3 + 8 = 32. Puanlama: seviye işi 4, seviye sayısı 3, sonuç 2, T(8) 1. {{neden: Özyineleme ağacının ilk iki seviyesindeki düğüm işlerini yaz ¦ Her seviyedeki toplam işi ve seviye sayısını genelleştir ¦ Seviye işini toplam seviye sayısıyla çarp ¦ Baskın terimi alıp Big-O karmaşıklığını yaz ¦ Bulunan kapalı ifadede n değerini yerine koy}}
 > Her seviyede iş sabit kalıyorsa toplam = iş × seviye sayısı.
 
 ? klasik
 Ana teoremi (basit hâli) yazınız ve şu bağıntılara uygulayınız: (a) T(n) = 2T(n/2) + n (b) T(n) = T(n/2) + 1 (c) T(n) = 4T(n/2) + n (d) T(n) = 2T(n/2) + n².
-= T(n) = aT(n/b) + Θ(nᵈ): d > log_b a ⇒ Θ(nᵈ); d = log_b a ⇒ Θ(nᵈ log n); d < log_b a ⇒ Θ(n^(log_b a)). (a) log₂2 = 1 = d ⇒ Θ(n log n). (b) log₂1 = 0 = d ⇒ Θ(log n). (c) log₂4 = 2 > 1 ⇒ Θ(n²). (d) 2 > 1 ⇒ Θ(n²). Puanlama: teorem 2, her şık 2.
+= T(n) = aT(n/b) + Θ(nᵈ): d > log_b a ⇒ Θ(nᵈ); d = log_b a ⇒ Θ(nᵈ log n); d < log_b a ⇒ Θ(n^(log_b a)). (a) log₂2 = 1 = d ⇒ Θ(n log n). (b) log₂1 = 0 = d ⇒ Θ(log n). (c) log₂4 = 2 > 1 ⇒ Θ(n²). (d) 2 > 1 ⇒ Θ(n²). Puanlama: teorem 2, her şık 2. {{neden: Ana teoremin ilk durum koşulunu yaz ¦ İlk durum sonucunu ve ikinci durum koşulunu yaz ¦ İkinci durum sonucunu ve üçüncü durum koşulunu yaz ¦ Üçüncü durum sonucunu yaz ¦ Kritik üssü hesaplayıp d ile karşılaştır ¦ Eşitlik durumuna göre ana teorem sonucunu yaz ¦ Kritik üssü hesaplayıp d ile karşılaştır ¦ Eşitlik durumuna göre ana teorem sonucunu yaz ¦ Kritik üssü hesaplayıp d ile karşılaştır ¦ Kritik üs büyük olduğundan üçüncü durumu uygula ¦ d değerini kritik üsle karşılaştır ¦ d büyük olduğundan ilk durumu uygula}}
 > Ana teorem T(n − 1) biçimindeki bağıntılara uygulanmaz.
 
 ? klasik
@@ -179,7 +179,7 @@ Hızlı üs alma fonksiyonunu yazınız; yineleme bağıntısını kurunuz ve 2�
 
 ? klasik
 Bir kümenin tüm alt kümelerini üreten özyinelemeli algoritmayı açıklayınız; {1, 2, 3} için alt küme sayısını bulup yineleme bağıntısını ve karmaşıklığını yazınız.
-= Her eleman için iki seçenek: dahil et / etme. alt(S) = alt(S − {ilk}) ∪ {ilk eklenmiş hâlleri}. {1, 2, 3} için 2³ = 8 alt küme. T(n) = 2T(n − 1) + O(1) (her alt kümenin oluşturulması da sayılırsa O(n · 2ⁿ)) ⇒ üstel. Puanlama: algoritma 4, sayı 2, bağıntı ve karmaşıklık 4.
+= Her eleman için iki seçenek: dahil et / etme. alt(S) = alt(S − {ilk}) ∪ {ilk eklenmiş hâlleri}. {1, 2, 3} için 2³ = 8 alt küme. T(n) = 2T(n − 1) + O(1) (her alt kümenin oluşturulması da sayılırsa O(n · 2ⁿ)) ⇒ üstel. Puanlama: algoritma 4, sayı 2, bağıntı ve karmaşıklık 4. {{neden: Her eleman için iki dal açıldığından yineleme bağıntısını kur ¦ Her adımda iş ikiye katlandığından karmaşıklık sınıfını belirt}}
 > Çıktının kendisi üstel boyutta olduğu için daha hızlı bir algoritma olamaz.
 
 ? klasik
@@ -196,7 +196,7 @@ T(n) = T(n − 1) + n, T(1) = 1 için T(10) kaçtır?
 - 45
 - 100
 - 1023
-> 1 + 2 + … + 10 = 55.
+> 1 + 2 + … + 10 = 55. {{neden: Yinelemeyi açıp ardışık sayıların toplamını bul}}
 
 ? coktan
 T(n) = T(n/2) + n bağıntısının çözümü nedir?
@@ -205,7 +205,7 @@ T(n) = T(n/2) + n bağıntısının çözümü nedir?
 - O(log n)
 - O(n²)
 - O(log² n)
-> n + n/2 + n/4 + … ≤ 2n.
+> n + n/2 + n/4 + … ≤ 2n. {{neden: Bağıntıyı açıp geometrik seriyi üstten sınırla}}
 
 ? coktan
 Ana teoreme göre T(n) = 8T(n/2) + n² bağıntısının çözümü nedir?
@@ -214,7 +214,7 @@ Ana teoreme göre T(n) = 8T(n/2) + n² bağıntısının çözümü nedir?
 * Θ(n³)
 - Θ(n⁸)
 - Θ(n log n)
-> log₂8 = 3 > 2 ⇒ Θ(n³) (standart böl-yönet matris çarpımı).
+> log₂8 = 3 > 2 ⇒ Θ(n³) (standart böl-yönet matris çarpımı). {{neden: Ana teoremdeki kritik üssü d ile karşılaştır ¦ Kritik üs büyük olduğundan ana teorem sonucunu yaz}}
 
 ? coktan
 Strassen matris çarpımı T(n) = 7T(n/2) + Θ(n²) bağıntısına sahiptir. Çözümü nedir?
@@ -223,7 +223,7 @@ Strassen matris çarpımı T(n) = 7T(n/2) + Θ(n²) bağıntısına sahiptir. Ç
 - Θ(n²)
 * Θ(n^log₂7) ≈ Θ(n^2,81)
 - Θ(7ⁿ)
-> log₂7 ≈ 2,81 > 2.
+> log₂7 ≈ 2,81 > 2. {{neden: Kritik üssü d ile karşılaştırarak özyinelemenin baskın olduğunu göster}}
 
 ? coktan
 10 basamaklı merdiven 1 veya 2 basamak atlanarak kaç yolla çıkılır?
@@ -263,12 +263,12 @@ int f(int n) {
     return f(n / 2) + f(n / 2) + s;
 }
 ```
-= Her çağrıda O(n) döngü ve n/2 boyutlu iki çağrı: T(n) = 2T(n/2) + O(n) ⇒ O(n log n). (f(n/2) bir kez hesaplanıp iki kez kullanılsaydı T(n) = T(n/2) + O(n) = O(n) olurdu.) Puanlama: bağıntı 5, çözüm 3, iyileştirme yorumu 2.
+= Her çağrıda O(n) döngü ve n/2 boyutlu iki çağrı: T(n) = 2T(n/2) + O(n) ⇒ O(n log n). (f(n/2) bir kez hesaplanıp iki kez kullanılsaydı T(n) = T(n/2) + O(n) = O(n) olurdu.) Puanlama: bağıntı 5, çözüm 3, iyileştirme yorumu 2. {{neden: Döngü maliyetini ve özyinelemeli çağrıları bağıntıda birleştir ¦ Ana teoremi uygulayarak karmaşıklığı bul}}
 > Aynı özyinelemeli çağrıyı iki kez yapmak bağıntıdaki a katsayısını iki katına çıkarır.
 
 ? klasik
 Bir dizideki en büyük ve en küçük elemanı böl ve yönet ile aynı anda bulan fonksiyonun karşılaştırma sayısını hesaplayınız (n = 2ᵏ). Doğrusal yöntemin 2(n − 1) karşılaştırmasıyla karşılaştırınız.
-= C(2) = 1, C(n) = 2C(n/2) + 2 (iki alt sonucun enb'leri ve enk'leri karşılaştırılır). Çözüm: C(n) = 3n/2 − 2. Örn. n = 8: 2C(4) + 2 = 2(2 · 1 + 2) + 2 = 10 = 3 · 8/2 − 2. Doğrusal yöntem 2(n − 1) = 14. Böl-yönet ≈ %25 daha az karşılaştırma yapar. Puanlama: bağıntı 4, çözüm 3, karşılaştırma 3.
+= C(2) = 1, C(n) = 2C(n/2) + 2 (iki alt sonucun enb'leri ve enk'leri karşılaştırılır). Çözüm: C(n) = 3n/2 − 2. Örn. n = 8: 2C(4) + 2 = 2(2 · 1 + 2) + 2 = 10 = 3 · 8/2 − 2. Doğrusal yöntem 2(n − 1) = 14. Böl-yönet ≈ %25 daha az karşılaştırma yapar. Puanlama: bağıntı 4, çözüm 3, karşılaştırma 3. {{neden: Yineleme bağıntısının kapalı çözümünü yaz ¦ Bağıntıyı ve kapalı formülü aynı n değerinde doğrula ¦ Aynı n değerini doğrusal yöntem formülünde yerine koy}}
 > İkişerli karşılaştırma tekniği aynı sonucu döngüyle de verir.
 
 ? klasik
@@ -278,19 +278,19 @@ Bir dizideki en büyük ve en küçük elemanı böl ve yönet ile aynı anda bu
 
 ? klasik
 T(n) = 3T(n/4) + n bağıntısını ana teoremle çözünüz ve özyineleme ağacındaki seviye işlerinin geometrik olarak azaldığını gösteriniz.
-= a = 3, b = 4, d = 1; log₄3 ≈ 0,79 < 1 ⇒ Θ(n). Ağaç: seviye 0'da n, seviye 1'de 3 · n/4 = 3n/4, seviye 2'de 9n/16, … oran 3/4 < 1 olan geometrik seri ⇒ toplam ≤ n / (1 − 3/4) = 4n ⇒ Θ(n). Puanlama: ana teorem 4, seviye işleri 4, toplam 2.
+= a = 3, b = 4, d = 1; log₄3 ≈ 0,79 < 1 ⇒ Θ(n). Ağaç: seviye 0'da n, seviye 1'de 3 · n/4 = 3n/4, seviye 2'de 9n/16, … oran 3/4 < 1 olan geometrik seri ⇒ toplam ≤ n / (1 − 3/4) = 4n ⇒ Θ(n). Puanlama: ana teorem 4, seviye işleri 4, toplam 2. {{neden: Ana teorem parametrelerini bağıntıdan çıkar ¦ Kritik üssü d değeriyle karşılaştır ¦ d büyük olduğundan ana teorem sonucunu yaz ¦ Azalan geometrik seri toplam formülünü uygula ¦ Sabit çarpanı atıp asimptotik sonucu yaz}}
 > Kökteki iş baskınsa çözüm kökün işiyle aynı mertebededir.
 
 ? klasik
 Bir string'in tüm permütasyonlarını üreten özyinelemeli algoritmanın yineleme bağıntısını kurup karmaşıklığını bulunuz; "abcd" için kaç permütasyon üretilir?
-= Her konuma n seçenek, kalan n − 1 karakterin permütasyonları: T(n) = n · T(n − 1) + O(n) ⇒ O(n · n!) (n! permütasyonun her biri n uzunlukta). "abcd": 4! = 24. Puanlama: bağıntı 4, çözüm 4, sayı 2.
+= Her konuma n seçenek, kalan n − 1 karakterin permütasyonları: T(n) = n · T(n − 1) + O(n) ⇒ O(n · n!) (n! permütasyonun her biri n uzunlukta). "abcd": 4! = 24. Puanlama: bağıntı 4, çözüm 4, sayı 2. {{neden: Seçenek sayısına göre yineleme bağıntısını kur ¦ Bağıntıyı çöz ve verilen dizge için faktöriyel al}}
 > Faktöriyel büyüme üstelden bile hızlıdır; n = 12 için ≈ 479 milyon permütasyon.
 
 ## kolay
 
 ? klasik
 Hanoi kuleleri probleminin hamle sayısı için yineleme bağıntısını kurunuz ve açarak çözünüz; 10 disk için hamle sayısını bulunuz.
-= n diski taşımak için n − 1 diski iki kez taşıyıp bir hamle yapılır: T(n) = 2T(n − 1) + 1, T(1) = 1. Açılım: T(n) = 2ⁿ⁻¹T(1) + 2ⁿ⁻² + … + 1 = 2ⁿ − 1 ⇒ O(2ⁿ). 10 disk: 1023 hamle. Puanlama: bağıntı 4, çözüm 4, sayı 2.
+= n diski taşımak için n − 1 diski iki kez taşıyıp bir hamle yapılır: T(n) = 2T(n − 1) + 1, T(1) = 1. Açılım: T(n) = 2ⁿ⁻¹T(1) + 2ⁿ⁻² + … + 1 = 2ⁿ − 1 ⇒ O(2ⁿ). 10 disk: 1023 hamle. Puanlama: bağıntı 4, çözüm 4, sayı 2. {{neden: Bağıntıyı yineleyerek aç ve geometrik seriyi topla ¦ Sabit terimi atıp üstel karmaşıklığı yaz}}
 > Disk sayısı bir artınca hamle sayısı yaklaşık iki katına çıkar.
 
 ? klasik

@@ -45,7 +45,7 @@ Sabit basınçta ikili bir sistemde iki faz bölgesinde serbestlik derecesi kaç
 - 2
 - 3
 - 4
-> F = C − P + 1 = 2 − 2 + 1 = 1.
+> F = C − P + 1 = 2 − 2 + 1 = 1. {{neden: Sabit basınçlı Gibbs faz kuralına bileşen ve faz sayısını koy}}
 
 ? dy
 Saf bir metal tek bir sıcaklıkta erirken, izomorf bir alaşım bir sıcaklık aralığında katılaşır.
@@ -79,7 +79,7 @@ Bileşen, faz, çözünürlük sınırı ve mikroyapı kavramlarını tanımlay�
 
 ? klasik
 Gibbs faz kuralını yazınız. Sabit basınçta ikili bir sistemde tek faz, iki faz ve üç faz durumları için serbestlik derecesini hesaplayıp yorumlayınız.
-= P + F = C + N. Sabit basınçta N = 1 ⇒ F = C − P + 1; ikili sistemde C = 2 ⇒ F = 3 − P. **Tek faz**: F = 2; sıcaklık ve bileşim bağımsız olarak değiştirilebilir. **İki faz**: F = 1; sıcaklık seçilince faz bileşimleri (bağ çizgisi uçları) belirlenir. **Üç faz**: F = 0; yalnız belirli sıcaklık ve bileşimde (ötektik, ötektoid, peritektik nokta) bulunur, **değişmez nokta**. Puanlama: kural 2, üç durum 3×1,5, yorum 0,5.
+= P + F = C + N. Sabit basınçta N = 1 ⇒ F = C − P + 1; ikili sistemde C = 2 ⇒ F = 3 − P. **Tek faz**: F = 2; sıcaklık ve bileşim bağımsız olarak değiştirilebilir. **İki faz**: F = 1; sıcaklık seçilince faz bileşimleri (bağ çizgisi uçları) belirlenir. **Üç faz**: F = 0; yalnız belirli sıcaklık ve bileşimde (ötektik, ötektoid, peritektik nokta) bulunur, **değişmez nokta**. Puanlama: kural 2, üç durum 3×1,5, yorum 0,5. {{neden: Genel Gibbs faz kuralını yazıp sabit basınç koşulunu uygula ¦ Serbestlik derecesi F'yi yalnız bırak ¦  ¦ İkili sistem için C'yi yerleştirip tek faz durumunu yorumla}}
 > Bu yüzden ötektik katılaşma sabit sıcaklıkta olur.
 
 ? klasik
@@ -96,7 +96,7 @@ Cu–Ni alaşımı (%35 Ni) 1250 °C'de, C_L = %31,5 Ni ve C_α = %42,5 Ni'dir. 
 * 0,68
 - 0,79
 - 0,92
-> W_L = (42,5 − 35)/(42,5 − 31,5) = 7,5/11 ≈ 0,68.
+> W_L = (42,5 − 35)/(42,5 − 31,5) = 7,5/11 ≈ 0,68. {{neden: Sıvı oranı için bağ çizgisinde kaldıraç kuralını uygula}}
 
 ? coktan
 Kaldıraç kuralında bir fazın oranı neyle orantılıdır?
@@ -146,22 +146,22 @@ Peritektik tepkime soğurken nasıl yazılır?
 
 ? klasik
 %35 Ni içeren Cu–Ni alaşımı 1250 °C'de L + α bölgesindedir. Bağ çizgisi C_L = %31,5 Ni ve C_α = %42,5 Ni değerlerini veriyor. Fazların bileşimlerini ve ağırlık oranlarını bulunuz.
-= Bileşimler: sıvı %31,5 Ni (%68,5 Cu), α %42,5 Ni (%57,5 Cu). W_L = (C_α − C₀)/(C_α − C_L) = (42,5 − 35)/(42,5 − 31,5) = **0,68**. W_α = (C₀ − C_L)/(C_α − C_L) = (35 − 31,5)/11 = **0,32**. Kontrol: 0,68 + 0,32 = 1. Puanlama: bileşimler 2, iki oran 2×2, kontrol 1.
+= Bileşimler: sıvı %31,5 Ni (%68,5 Cu), α %42,5 Ni (%57,5 Cu). W_L = (C_α − C₀)/(C_α − C_L) = (42,5 − 35)/(42,5 − 31,5) = **0,68**. W_α = (C₀ − C_L)/(C_α − C_L) = (35 − 31,5)/11 = **0,32**. Kontrol: 0,68 + 0,32 = 1. Puanlama: bileşimler 2, iki oran 2×2, kontrol 1. {{neden: Sıvı ağırlık oranı için kaldıraç kuralını uygula ¦ Katı α oranı için kaldıraç kuralını uygula ¦ Faz oranları toplamının bire eşit olduğunu doğrula}}
 > Sıvı oranı, C₀'ın C_L'ye daha yakın olmasından dolayı büyüktür.
 
 ? klasik
 Bir izomorf sistemde %50 B içeren alaşım belirli bir sıcaklıkta L + α bölgesindedir; C_L = %46 B, C_α = %58 B'dir. Alaşım 2 kg ise her fazın kütlesini ve her fazdaki B kütlesini bulunuz.
-= W_α = (50 − 46)/(58 − 46) = 4/12 = 0,333; W_L = 0,667. Kütleler: α = 0,667 kg, L = 1,333 kg. B kütlesi: α'da 0,667·0,58 = **0,387 kg**, L'de 1,333·0,46 = **0,613 kg**; toplam 1,0 kg = 2·0,50 ✓. Puanlama: oranlar 3, kütleler 2, B kütlesi ve kontrol 2.
+= W_α = (50 − 46)/(58 − 46) = 4/12 = 0,333; W_L = 0,667. Kütleler: α = 0,667 kg, L = 1,333 kg. B kütlesi: α'da 0,667·0,58 = **0,387 kg**, L'de 1,333·0,46 = **0,613 kg**; toplam 1,0 kg = 2·0,50 ✓. Puanlama: oranlar 3, kütleler 2, B kütlesi ve kontrol 2. {{neden: Kaldıraç kuralıyla α fazının ağırlık oranını bul ¦ Birden W_α'yı çıkararak sıvı oranını bul ¦ Toplam kütleyi faz oranlarıyla çarp ¦ Her fazın kütlesini o fazdaki B bileşimiyle çarp ¦ İki fazdaki B kütlelerini toplayıp kütle dengesini doğrula}}
 > Kütle dengesi kaldıraç kuralının doğruluğunu kontrol eder.
 
 ? klasik
 Pb–Sn sisteminde ötektik 183 °C ve %61,9 Sn'dir; bu sıcaklıkta α en çok %18,3 Sn, β en az %97,8 Sn içerir. %40 Sn'lik alaşım için ötektik sıcaklığın hemen üstünde birincil α ve sıvının oranlarını bulunuz.
-= Ötektiğin hemen üstünde α + L bölgesi, bağ çizgisi uçları C_α = 18,3 ve C_L = 61,9. W_α' = (61,9 − 40)/(61,9 − 18,3) = 21,9/43,6 = **0,50**. W_L = (40 − 18,3)/43,6 = **0,50**. Bu sıvı ötektik sıcaklıkta α + β ötektik yapısına dönüşür, yani son yapının %50'si ötektik olur. Puanlama: bağ çizgisi uçları 2, iki oran 2×2, yorum 1.
+= Ötektiğin hemen üstünde α + L bölgesi, bağ çizgisi uçları C_α = 18,3 ve C_L = 61,9. W_α' = (61,9 − 40)/(61,9 − 18,3) = 21,9/43,6 = **0,50**. W_L = (40 − 18,3)/43,6 = **0,50**. Bu sıvı ötektik sıcaklıkta α + β ötektik yapısına dönüşür, yani son yapının %50'si ötektik olur. Puanlama: bağ çizgisi uçları 2, iki oran 2×2, yorum 1. {{neden: α–L bağ çizgisinde birincil α için kaldıraç kuralını uygula ¦ Aynı bağ çizgisinde sıvı oranı için kaldıraç kuralını uygula}}
 > Birincil α, ötektik içindeki α'dan ayrı tutulur.
 
 ? klasik
 Aynı Pb–Sn verileriyle (%18,3 / %61,9 / %97,8 Sn), %40 Sn'lik alaşımda ötektik sıcaklığın hemen altında toplam α oranını ve ötektik yapı içindeki α oranını bulunuz.
-= Hemen altta α + β bölgesi: W_α(toplam) = (97,8 − 40)/(97,8 − 18,3) = 57,8/79,5 = **0,73**; W_β = **0,27**. Birincil α (önceki hesap) = 0,50 ⇒ ötektik içindeki α = 0,73 − 0,50 = **0,22** (yuvarlamayla 0,23). Puanlama: toplam α 3, birincil α'nın çıkarılması 3, sonuç 1.
+= Hemen altta α + β bölgesi: W_α(toplam) = (97,8 − 40)/(97,8 − 18,3) = 57,8/79,5 = **0,73**; W_β = **0,27**. Birincil α (önceki hesap) = 0,50 ⇒ ötektik içindeki α = 0,73 − 0,50 = **0,22** (yuvarlamayla 0,23). Puanlama: toplam α 3, birincil α'nın çıkarılması 3, sonuç 1. {{neden: Ötektik altı bağ çizgisinde toplam α için kaldıraç kuralını uygula ¦ Birden toplam α oranını çıkararak W_β'yı bul ¦  ¦ Toplam α oranından birincil α oranını çıkar}}
 > Ötektik yapı oranı = 0,50; bunun içinde α ve β vardır.
 
 ? klasik
@@ -171,7 +171,7 @@ Aynı Pb–Sn verileriyle (%18,3 / %61,9 / %97,8 Sn), %40 Sn'lik alaşımda öte
 
 ? klasik
 Pb–Sn sisteminde (%61,9 Sn ötektik, %97,8 Sn β sınırı) %70 Sn'lik alaşım için ötektik sıcaklığın hemen üstünde birincil faz hangisidir? Oranlarını bulunuz.
-= %70 Sn > %61,9 ⇒ alaşım **ötektik üstüdür**; birincil faz **β**'dır. Ötektiğin hemen üstünde β + L: W_β' = (70 − 61,9)/(97,8 − 61,9) = 8,1/35,9 = **0,23**; W_L = (97,8 − 70)/35,9 = **0,77**. Sıvı ötektik yapıya dönüşür. Puanlama: faz belirleme 2, iki oran 2×2, yorum 1.
+= %70 Sn > %61,9 ⇒ alaşım **ötektik üstüdür**; birincil faz **β**'dır. Ötektiğin hemen üstünde β + L: W_β' = (70 − 61,9)/(97,8 − 61,9) = 8,1/35,9 = **0,23**; W_L = (97,8 − 70)/35,9 = **0,77**. Sıvı ötektik yapıya dönüşür. Puanlama: faz belirleme 2, iki oran 2×2, yorum 1. {{neden: Alaşım bileşimini ötektik bileşimle karşılaştır ¦  ¦ β + L bağ çizgisinde birincil β için kaldıraç kuralını uygula ¦ Aynı bağ çizgisinde sıvı oranı için kaldıraç kuralını uygula}}
 > Ötektiğe yakın alaşımlarda ötektik yapı oranı yüksektir.
 
 ? klasik
@@ -186,7 +186,7 @@ Bir faz diyagramında iki faz bölgesindeki bir noktada fazların bileşimleri v
 
 ? klasik
 Gibbs faz kuralına göre basınç sabit tutulduğunda tek bileşenli (saf) bir maddede erime noktasındaki serbestlik derecesini bulunuz ve soğuma eğrisindeki karşılığını açıklayınız.
-= Sabit basınçta F = C − P + 1. Saf madde C = 1; erime noktasında katı ve sıvı birlikte P = 2 ⇒ F = 1 − 2 + 1 = **0**. Sıcaklık serbestçe değişemez; katılaşma tamamlanana kadar açığa çıkan **gizli ısı** soğumayı dengeler ve soğuma eğrisinde **yatay (sabit sıcaklık) bölge** görülür. Tek faz bölgesinde (yalnız sıvı ya da yalnız katı) F = 1 ve sıcaklık zamanla düşer. Puanlama: F hesabı 3, sabit sıcaklık yorumu 3, tek faz durumu 1.
+= Sabit basınçta F = C − P + 1. Saf madde C = 1; erime noktasında katı ve sıvı birlikte P = 2 ⇒ F = 1 − 2 + 1 = **0**. Sıcaklık serbestçe değişemez; katılaşma tamamlanana kadar açığa çıkan **gizli ısı** soğumayı dengeler ve soğuma eğrisinde **yatay (sabit sıcaklık) bölge** görülür. Tek faz bölgesinde (yalnız sıvı ya da yalnız katı) F = 1 ve sıcaklık zamanla düşer. Puanlama: F hesabı 3, sabit sıcaklık yorumu 3, tek faz durumu 1. {{neden: Sabit basınçlı Gibbs faz kuralını yaz ¦  ¦  ¦ Bileşen ve faz sayılarını kuralda yerine koy}}
 > İkili ötektik bileşimde de aynı davranış görülür.
 
 ## zor
@@ -198,7 +198,7 @@ Pb–Sn sisteminde (%18,3 / %61,9 / %97,8 Sn) %40 Sn'lik alaşımda ötektik sı
 - 0,62
 * 0,73
 - 0,82
-> (97,8 − 40)/(97,8 − 18,3) ≈ 0,73.
+> (97,8 − 40)/(97,8 − 18,3) ≈ 0,73. {{neden: Ötektik altı α + β bağ çizgisinde kaldıraç kuralını uygula}}
 
 ? coktan
 Pb–Sn alaşımı 150 °C'de α + β bölgesindedir; C_α = %11 Sn, C_β = %98 Sn ve C₀ = %40 Sn'dir. β'nın ağırlık oranı kaçtır?
@@ -207,7 +207,7 @@ Pb–Sn alaşımı 150 °C'de α + β bölgesindedir; C_α = %11 Sn, C_β = %98 
 - 0,40
 - 0,60
 - 0,67
-> W_β = (40 − 11)/(98 − 11) = 29/87 ≈ 0,33.
+> W_β = (40 − 11)/(98 − 11) = 29/87 ≈ 0,33. {{neden: β ağırlık oranı için kaldıraç kuralını uygula}}
 
 ? coktan
 Hume-Rothery kurallarına göre iki metalin her bileşimde tam katı çözünürlük göstermesi için hangisi gerekli DEĞİLDİR?
@@ -220,12 +220,12 @@ Hume-Rothery kurallarına göre iki metalin her bileşimde tam katı çözünür
 
 ? klasik
 Pb–Sn sisteminde 150 °C'de C_α = %11 Sn, C_β = %98 Sn'dir. %40 Sn'lik 500 g alaşımda her fazın kütlesini ve Sn kütlelerini bulunuz; kütle dengesiyle kontrol ediniz.
-= W_α = (98 − 40)/(98 − 11) = 58/87 = **0,667**; W_β = **0,333**. Kütleler: α = 333 g, β = 167 g. Sn: α'da 333·0,11 = 36,7 g, β'da 167·0,98 = 163,3 g; toplam 200 g = 500·0,40 ✓. Puanlama: oranlar 3, kütleler 2, Sn ve kontrol 2.
+= W_α = (98 − 40)/(98 − 11) = 58/87 = **0,667**; W_β = **0,333**. Kütleler: α = 333 g, β = 167 g. Sn: α'da 333·0,11 = 36,7 g, β'da 167·0,98 = 163,3 g; toplam 200 g = 500·0,40 ✓. Puanlama: oranlar 3, kütleler 2, Sn ve kontrol 2. {{neden: Kaldıraç kuralıyla α fazının ağırlık oranını bul ¦ Birden W_α'yı çıkararak β oranını bul ¦ Toplam kütleden faz kütlelerini, sonra bileşimle Sn kütlelerini bul ¦ İki fazdaki Sn kütlelerini toplayıp kütle dengesini doğrula}}
 > Faz kütleleri ile faz bileşimleri birlikte kütle korunumunu sağlamalıdır.
 
 ? klasik
 Bir ötektik sistemde ötektik sıcaklıkta α sınırı %15 B, ötektik %60 B, β sınırı %90 B'dir. Ötektik sıcaklığın hemen altında birincil α oranı 0,40 olan alaşımın bileşimini bulunuz.
-= Ötektiğin hemen üstünde birincil α oranı: W_α' = (60 − C₀)/(60 − 15) = 0,40 ⇒ 60 − C₀ = 18 ⇒ **C₀ = %42 B**. Kontrol: ötektik yapı oranı = 0,60. Hemen altta toplam α = (90 − 42)/(90 − 15) = 48/75 = 0,64; ötektik içindeki α = 0,64 − 0,40 = 0,24. Puanlama: denklemi kurma 3, C₀ 2, kontrol 2.
+= Ötektiğin hemen üstünde birincil α oranı: W_α' = (60 − C₀)/(60 − 15) = 0,40 ⇒ 60 − C₀ = 18 ⇒ **C₀ = %42 B**. Kontrol: ötektik yapı oranı = 0,60. Hemen altta toplam α = (90 − 42)/(90 − 15) = 48/75 = 0,64; ötektik içindeki α = 0,64 − 0,40 = 0,24. Puanlama: denklemi kurma 3, C₀ 2, kontrol 2. {{neden: Birincil α oranı için kaldıraç kuralını C₀ cinsinden kur ¦ Paydayı karşı tarafa çarpım olarak geçir ¦ Denklemden alaşım bileşimi C₀'ı çek ¦ Ötektik altı bağ çizgisinde toplam α oranını kaldıraçla bul ¦ Toplam α oranından birincil α oranını çıkar}}
 > Ters problemde kaldıraç kuralı bilinmeyen bileşim için çözülür.
 
 ? klasik
@@ -241,11 +241,11 @@ Metallerarası bileşik içeren bir faz diyagramının nasıl okunabileceğini a
 ? klasik
 Gibbs faz kuralını kullanarak, ikili bir sistemin ötektik katılaşmasının neden sabit sıcaklıkta gerçekleştiğini; izomorf alaşımın katılaşmasının ise neden bir sıcaklık aralığında olduğunu açıklayınız.
 = Sabit basınçta F = C − P + 1, C = 2. **Ötektik**: L, α, β üç faz bir arada ⇒ F = 0; ne sıcaklık ne faz bileşimleri değişebilir; dönüşüm tamamlanana kadar sıcaklık sabit kalır (soğuma eğrisinde düz bölge). **İzomorf**: L + α iki faz ⇒ F = 1; sıcaklık değişebilir ve bileşimler buna bağlı kayar; katılaşma likidüsten solidüse bir aralıkta ilerler (soğuma eğrisinde eğim değişimi). Puanlama: ötektik 3,5, izomorf 3,5.
-> Saf metal için C = 1, iki faz ⇒ F = 0; saf metal de sabit sıcaklıkta katılaşır.
+> Saf metal için C = 1, iki faz ⇒ F = 0; saf metal de sabit sıcaklıkta katılaşır. {{neden:  ¦ Sabit basınçlı Gibbs faz kuralıyla serbestlik derecesini bul}}
 
 ? klasik
 Bir ötektik sistemde ötektik sıcaklıkta α sınırı %20 B, ötektik %55 B, β sınırı %92 B'dir. Ötektik sıcaklığın hemen altında, toplam yapının yarısı ötektik olacak şekilde iki farklı alaşım bileşimi (ötektik altı ve üstü) bulunuz.
-= Ötektik yapı oranı = ötektik sıcaklığın hemen üstündeki sıvı oranı. **Ötektik altı**: W_L = (C₀ − 20)/(55 − 20) = 0,5 ⇒ C₀ = 20 + 17,5 = **%37,5 B**. **Ötektik üstü**: W_L = (92 − C₀)/(92 − 55) = 0,5 ⇒ C₀ = 92 − 18,5 = **%73,5 B**. Puanlama: ötektik yapı = sıvı oranı fikri 2, iki bileşim 2×2,5.
+= Ötektik yapı oranı = ötektik sıcaklığın hemen üstündeki sıvı oranı. **Ötektik altı**: W_L = (C₀ − 20)/(55 − 20) = 0,5 ⇒ C₀ = 20 + 17,5 = **%37,5 B**. **Ötektik üstü**: W_L = (92 − C₀)/(92 − 55) = 0,5 ⇒ C₀ = 92 − 18,5 = **%73,5 B**. Puanlama: ötektik yapı = sıvı oranı fikri 2, iki bileşim 2×2,5. {{neden: Ötektik altı sıvı oranı için kaldıraç denklemini kur ¦ Denklemden C₀'ı çek ¦ Ötektik üstü sıvı oranı için kaldıraç denklemini kur ¦ Denklemden C₀'ı çek}}
 > İki alaşımın birincil fazları farklıdır (α ve β).
 
 ? klasik

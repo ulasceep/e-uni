@@ -36,7 +36,7 @@ Döngüden tamamen çıkmak için kullanılan deyim hangisidir?
 - 10100
 * 5050
 - 5000
-> 1 + 2 + … + 100 = 5050.
+> 1 + 2 + … + 100 = 5050. {{neden: Üst sınır hariç olduğundan birden yüze kadar sayıları topla}}
 
 ? coktan
 `print(list(range(2, 10, 3)))` çıktısı nedir?
@@ -134,7 +134,7 @@ for a in range(4):
 - 16
 * 12
 - 4
-> 4 · 3 = 12.
+> 4 · 3 = 12. {{neden: Bağımsız dış ve iç döngü yineleme sayılarını çarp}}
 
 ? coktan
 `n = 1234; r = 0` başlangıcıyla `while n > 0: r = r * 10 + n % 10; n //= 10` sonrasında r kaçtır?
@@ -296,7 +296,7 @@ print(i)
 ? dy
 for a in range(5): for b in range(a, 5): biçimindeki iç içe döngüde içteki gövde 15 kez çalışır.
 = doğru
-> 5 + 4 + 3 + 2 + 1 = 15.
+> 5 + 4 + 3 + 2 + 1 = 15. {{neden: Her dış adımda azalan iç döngü yineleme sayılarını topla}}
 
 ? klasik
 Aşağıdaki kodun çıktısını açıklayarak bulunuz.
@@ -308,7 +308,7 @@ print(s)
 for i, h in enumerate("xyz", start=1):
     print(i, h, end=" ")
 ```
-= range(10, 0, −2): 10, 8, 6, 4, 2 ⇒ s = 30. enumerate 1'den başlayan indisler üretir: "1 x 2 y 3 z ". Çıktı: 30 / 1 x 2 y 3 z. Puanlama: s 5, enumerate çıktısı 5.
+= range(10, 0, −2): 10, 8, 6, 4, 2 ⇒ s = 30. enumerate 1'den başlayan indisler üretir: "1 x 2 y 3 z ". Çıktı: 30 / 1 x 2 y 3 z. Puanlama: s 5, enumerate çıktısı 5. {{neden: Bitiş hariç tutularak ikişer azalan diziyi üret ¦ Üretilen sayıları topla ve karakterleri başlangıç indisiyle eşleştir}}
 > enumerate, indis için ayrı bir sayaç tutma ihtiyacını ortadan kaldırır.
 
 ? klasik

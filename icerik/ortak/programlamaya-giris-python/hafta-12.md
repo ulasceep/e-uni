@@ -219,7 +219,7 @@ Pascal üçgeninin ilk 5 satırını liste üreteciyle oluşturan kodu yazınız
 * [2, 3, 6]
 - [1, 4, 9]
 - [6]
-> (1,2)=2, (1,3)=3, (2,3)=6.
+> (1,2)=2, (1,3)=3, (2,3)=6. {{neden: Koşulu sağlayan i ve j çiftlerini bulup çarp}}
 
 ? coktan
 `g = (x * x for x in range(4))` için `type(g).__name__` ve `sum(g)` nedir?

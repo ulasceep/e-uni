@@ -18,7 +18,7 @@
 * 120
 - 720
 - 5
-> 5 · 4 · 3 · 2 · 1 = 120.
+> 5 · 4 · 3 · 2 · 1 = 120. {{neden: Özyineleme taban duruma inene dek n değerlerini çarp}}
 
 ? coktan
 `int topla(int n) { return n == 0 ? 0 : n + topla(n - 1); }` için topla(10) kaçtır?
@@ -27,7 +27,7 @@
 - 100
 * 55
 - 50
-> 10 + 9 + … + 1 + 0 = 55.
+> 10 + 9 + … + 1 + 0 = 55. {{neden: Özyineleme sıfıra inene dek azalan n değerlerini topla}}
 
 ? coktan
 `int us(int b, int e) { return e == 0 ? 1 : b * us(b, e - 1); }` için us(2, 5) kaçtır?
@@ -36,7 +36,7 @@
 - 16
 - 64
 * 32
-> 2⁵ = 32.
+> 2⁵ = 32. {{neden: Üs sıfır olana dek tabanı kendisiyle çarp}}
 
 ? coktan
 Temel durumu olmayan özyinelemeli bir fonksiyon çağrıldığında genellikle ne olur?
@@ -54,7 +54,7 @@ Temel durumu olmayan özyinelemeli bir fonksiyon çağrıldığında genellikle 
 - 13
 - 6
 - 21
-> 0, 1, 1, 2, 3, 5, 8 ⇒ fib(6) = 8.
+> 0, 1, 1, 2, 3, 5, 8 ⇒ fib(6) = 8. {{neden: Önceki iki terimi toplayarak Fibonacci dizisini ilerlet ¦ Dizinin altıncı indeksindeki terimi oku}}
 
 ? dy
 Her özyinelemeli fonksiyon döngü kullanılarak da yazılabilir.
@@ -150,7 +150,7 @@ void yaz(int n) {
 - 6
 - 8
 - 9
-> 2ⁿ − 1 = 7.
+> 2ⁿ − 1 = 7. {{neden: Hanoi kulesi en az hamle formülünde n yerine koy}}
 
 ? coktan
 `int f(int n) { if (n <= 0) return 0; return n % 2 + f(n / 2); }` için f(13) kaçtır?
@@ -188,7 +188,7 @@ Fibonacci'nin özyinelemeli ve döngülü sürümlerini yazınız. fib(5) için 
 
 ? klasik
 2 diskli Hanoi kulesi için `hanoi(2, 'A', 'C', 'B')` çağrısının ürettiği hamleleri yazınız (fonksiyon: n − 1 diski yardımcıya, en büyüğü hedefe, n − 1 diski hedefe). 4 disk için hamle sayısını bulunuz.
-= Hamleler: A→B, A→C, B→C. Hamle sayısı H(n) = 2H(n − 1) + 1, H(1) = 1 ⇒ H(n) = 2ⁿ − 1; 4 disk için 15. Puanlama: hamleler 5, formül 3, 4 disk 2.
+= Hamleler: A→B, A→C, B→C. Hamle sayısı H(n) = 2H(n − 1) + 1, H(1) = 1 ⇒ H(n) = 2ⁿ − 1; 4 disk için 15. Puanlama: hamleler 5, formül 3, 4 disk 2. {{neden: Üç adımlı algoritmadan özyineleme bağıntısını kur ¦ Kapalı formülü elde edip dört disk için değerlendir}}
 > Hanoi, özyinelemenin döngüyle yazmaktan çok daha doğal olduğu klasik bir örnektir.
 
 ? klasik
@@ -215,7 +215,7 @@ int topla(int n) {
 - 11
 * 9
 - 15
-> g(0) = g(1) = 1, g(2) = 3, g(3) = 5, g(4) = 9.
+> g(0) = g(1) = 1, g(2) = 3, g(3) = 5, g(4) = 9. {{neden: Taban değerlerden başlayarak özyineleme bağıntısıyla sırayla ilerle}}
 
 ? coktan
 Aşağıdaki fonksiyon için h(99) kaçtır?
@@ -230,7 +230,7 @@ int h(int n) {
 - 99
 - 110
 * 91
-> h(99) = h(h(110)) = h(100) = h(h(111)) = h(101) = 91. (Bu fonksiyon n ≤ 100 için her zaman 91 döndürür.)
+> h(99) = h(h(110)) = h(100) = h(h(111)) = h(101) = 91. (Bu fonksiyon n ≤ 100 için her zaman 91 döndürür.) {{neden: Koşula göre iç çağrıları adım adım açıp indirge ¦ }}
 
 ? coktan
 `int q(int a, int b) { if (a < b) return 0; return 1 + q(a - b, b); }` için q(17, 5) neyi ve kaçı hesaplar?
@@ -282,7 +282,7 @@ Ackermann fonksiyonu A(0, n) = n + 1, A(m, 0) = A(m − 1, 1), A(m, n) = A(m −
 
 ? klasik
 fib(n) çağrısındaki toplam çağrı sayısı C(n) için bir özyineleme bağıntısı yazınız (C(0) = C(1) = 1). C(5) ve C(6)'yı hesaplayınız ve neden üstel büyüdüğünü açıklayınız.
-= C(n) = C(n − 1) + C(n − 2) + 1. C(2) = 3, C(3) = 5, C(4) = 9, C(5) = 15, C(6) = 25. Her çağrı iki yeni çağrı açar ve aynı alt problemler tekrar tekrar çözülür; çağrı sayısı yaklaşık Fibonacci sayıları gibi (≈ 1,618ⁿ) büyür. Puanlama: bağıntı 3, hesaplar 4, açıklama 3.
+= C(n) = C(n − 1) + C(n − 2) + 1. C(2) = 3, C(3) = 5, C(4) = 9, C(5) = 15, C(6) = 25. Her çağrı iki yeni çağrı açar ve aynı alt problemler tekrar tekrar çözülür; çağrı sayısı yaklaşık Fibonacci sayıları gibi (≈ 1,618ⁿ) büyür. Puanlama: bağıntı 3, hesaplar 4, açıklama 3. {{neden: İki alt çağrının toplamına mevcut çağrıyı ekle ¦ Taban durumlardan başlayarak bağıntıyı sırayla uygula}}
 > Sonuçları bir dizide saklamak (memoization) çağrı sayısını n'e indirir.
 
 ? klasik
@@ -308,7 +308,7 @@ int f(int n) {
     return n % 2 + f(n / 2);
 }
 ```
-= Fonksiyon n'in ikili gösterimindeki 1 bitlerinin sayısını döndürür. 10 = 1010₂ ⇒ 2. 255 = 11111111₂ ⇒ 8. Puanlama: amaç 4, f(10) 3, f(255) 3.
+= Fonksiyon n'in ikili gösterimindeki 1 bitlerinin sayısını döndürür. 10 = 1010₂ ⇒ 2. 255 = 11111111₂ ⇒ 8. Puanlama: amaç 4, f(10) 3, f(255) 3. {{neden: Sayıyı ikili tabana çevir ¦ Bir bitlerini say ve ikinci sayıyı ikili tabana çevir ¦ İkili gösterimdeki bir bitlerinin sayısını yaz}}
 > n % 2 son biti, n / 2 sayıyı bir bit sağa kaydırmayı verir.
 
 ? klasik

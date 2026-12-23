@@ -207,7 +207,7 @@ D vitamininin vücutta aktif hâle gelme basamaklarını ve D vitamini yetersizl
 ? klasik
 Bir yetişkinin vücut ağırlığı 70 kg'dır. Vücut ağırlığına dayanan pratik yöntemle günlük sıvı gereksinimini hesaplayınız ve gereksinimin arttığı dört durumu yazınız.
 = 30-35 mL/kg/gün: 70 × 30 = 2100 mL; 70 × 35 = 2450 mL. Gereksinim yaklaşık 2100-2450 mL/gün'dür. Artıran durumlar: ateş, sıcak ortam, ağır fiziksel aktivite, kusma, ishal, emzirme, yüksek posalı veya yüksek proteinli diyet.
-= Puanlama: hesap 5 puan, dört durum 5 puan.
+= Puanlama: hesap 5 puan, dört durum 5 puan. {{neden: Vücut ağırlığını alt sıvı katsayısıyla çarp ¦ Vücut ağırlığını üst sıvı katsayısıyla çarp}}
 > Kalp ve böbrek yetmezliğinde sıvı kısıtlaması gerekebileceği eklenirse yanıt daha da güçlenir.
 
 ? klasik
@@ -252,7 +252,7 @@ Günde 60 g protein alan ve 24 saatlik idrar üre azotu 14 g olan yanık hastas�
 - −2,0
 * −8,4
 - −14,0
-> Alınan azot = 60/6,25 = 9,6 g; atılan = 14 + 4 = 18 g; denge = 9,6 − 18 = −8,4 g. "+4 g" eklenmeyi unutan biri −4,4 g bulur. Belirgin negatif denge yanığın yarattığı yoğun katabolizmayı gösterir.
+> Alınan azot = 60/6,25 = 9,6 g; atılan = 14 + 4 = 18 g; denge = 9,6 − 18 = −8,4 g. "+4 g" eklenmeyi unutan biri −4,4 g bulur. Belirgin negatif denge yanığın yarattığı yoğun katabolizmayı gösterir. {{neden: Alınan proteini azot dönüşüm katsayısına böl ¦ İdrar üre azotuna idrar dışı kaybı ekle ¦ Alınan azottan atılan toplam azotu çıkar}}
 
 ? coktan
 Vegan olarak beslenen 25 yaşındaki bir kadının diyetiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?

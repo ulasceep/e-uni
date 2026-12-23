@@ -110,7 +110,7 @@ Bir deneyde, kontrol sistemi çalışmazken bir bozucu etki bir değişkeni 40 b
 * −3
 - +3
 - −10
-> Düzeltme = 40 − 10 = 30; kalan hata = 10; kazanç = −30/10 = −3. −4 şıkkı toplam değişikliğin hataya bölünmesiyle bulunur ve yanlıştır; kazanç düzeltmenin hataya oranıdır.
+> Düzeltme = 40 − 10 = 30; kalan hata = 10; kazanç = −30/10 = −3. −4 şıkkı toplam değişikliğin hataya bölünmesiyle bulunur ve yanlıştır; kazanç düzeltmenin hataya oranıdır. {{neden: Kontrolsüz değişimden kontrol altındaki değişimi çıkararak düzeltmeyi bul ¦ Negatif geri bildirim kazancı için düzeltmeyi kalan hataya böl}}
 
 ? coktan
 Endojen pirojenlerin ayar noktasını yükseltmesine aracılık eden hipotalamik madde hangisidir?
@@ -184,7 +184,7 @@ pH 7,32; PaCO₂ 28 mmHg; HCO₃⁻ 14 mEq/L olan kan gazını adım adım yorum
 
 ? klasik
 Kontrol sistemlerinde kazanç kavramını tanımlayınız. Baroreseptör sistemi çalışmazken kan basıncı 100 mmHg'den 175 mmHg'ye, çalışırken yalnızca 125 mmHg'ye yükseliyorsa kazancı hesaplayınız ve işaretini yorumlayınız.
-= Kazanç = düzeltme / kalan hata; kontrol sisteminin etkinliğini gösterir. Düzeltme = 175 − 125 = 50 mmHg (ters yönde, −50); kalan hata = 125 − 100 = 25 mmHg. Kazanç = −50/25 = −2. Eksi işaret negatif geri bildirimi gösterir; mutlak değer büyüdükçe kontrol daha etkindir. Puanlama: tanım 3, hesap 4, yorum 3, toplam 10 puan.
+= Kazanç = düzeltme / kalan hata; kontrol sisteminin etkinliğini gösterir. Düzeltme = 175 − 125 = 50 mmHg (ters yönde, −50); kalan hata = 125 − 100 = 25 mmHg. Kazanç = −50/25 = −2. Eksi işaret negatif geri bildirimi gösterir; mutlak değer büyüdükçe kontrol daha etkindir. Puanlama: tanım 3, hesap 4, yorum 3, toplam 10 puan. {{neden: Baroreseptörsüz basınçtan baroreseptörlü basıncı çıkararak düzeltmeyi bul ¦ Kontrollü basınçtan başlangıç basıncını çıkararak kalan hatayı bul ¦ Ters yönlü düzeltmeyi kalan hataya bölerek kazancı bul}}
 > Vücut sıcaklığı kontrolünün kazancı baroreseptör sisteminkinden çok daha büyüktür.
 
 ? klasik
@@ -229,7 +229,7 @@ HCO₃⁻ 24 mEq/L sabit kalırken PaCO₂ 40 mmHg'den 60 mmHg'ye yükselirse pH
 - 7,52
 - 7,10
 * 7,22
-> pH = 6,1 + log [24 / (0,03 × 60)] = 6,1 + log (24/1,8) = 6,1 + log 13,3 ≈ 6,1 + 1,12 = 7,22.
+> pH = 6,1 + log [24 / (0,03 × 60)] = 6,1 + log (24/1,8) = 6,1 + log 13,3 ≈ 6,1 + 1,12 = 7,22. {{neden: Henderson-Hasselbalch denkleminde HCO₃⁻ ve PaCO₂ değerlerini yerine koy}}
 
 ? coktan
 Ateşli bir hasta titremektedir, derisi soluk ve soğuktur, "üşüyorum" demektedir. Ölçülen sıcaklık 38,4 °C'dir. En uygun hemşirelik yaklaşımı hangisidir?

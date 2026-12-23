@@ -228,7 +228,7 @@ a = 4 ve b = 6 iken aşağıdaki iki satırın çıktılarını bulunuz ve hangi
 printf("%d\n", a + b / 2);
 printf("%d\n", (a + b) / 2);
 ```
-= Birinci: 4 + 6/2 = 4 + 3 = 7. İkinci: (4 + 6)/2 = 5. Bölme toplama işleminden önceliklidir; ortalama için parantez gerekir, ikinci satır doğrudur. Puanlama: iki çıktı 3+3, öncelik açıklaması 4.
+= Birinci: 4 + 6/2 = 4 + 3 = 7. İkinci: (4 + 6)/2 = 5. Bölme toplama işleminden önceliklidir; ortalama için parantez gerekir, ikinci satır doğrudur. Puanlama: iki çıktı 3+3, öncelik açıklaması 4. {{neden: İşlem önceliği gereği bölmeyi toplamadan önce uygula ¦ Parantez içindeki toplamayı bölmeden önce uygula}}
 > Operatör önceliğini gelecek hafta ayrıntılı göreceğiz.
 
 ? klasik
@@ -272,7 +272,7 @@ printf("%d\n", 10 + 4 / 2);
 * 12
 - 10
 - 2
-> 4 / 2 = 2 önce hesaplanır; 10 + 2 = 12.
+> 4 / 2 = 2 önce hesaplanır; 10 + 2 = 12. {{neden: Bölme işlemi toplamaya göre önceliklidir ¦ Bulunan bölümü ilk terimle topla}}
 
 ? coktan
 Aşağıdakilerden hangisi C'de geçerli bir yorum DEĞİLDİR?

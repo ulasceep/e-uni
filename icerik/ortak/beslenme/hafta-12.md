@@ -119,7 +119,7 @@ Glisemik indeksi 60 olan bir besinin bir porsiyonunda 25 g sindirilebilir karbon
 - 15 — Yüksek glisemik yük
 - 24 — Yüksek glisemik yük
 - 6 — Düşük glisemik yük
-> Formül: GY = (Gİ × KH) / 100 = (60 × 25) / 100 = 1500 / 100 = 15. Tek porsiyon için GY ≤ 10 düşük, 11–19 orta ve ≥ 20 yüksek olduğundan 15 değeri orta glisemik yük grubundadır. En çekici yanlış şık olan "15 — Düşük glisemik yük", doğru hesaplamaya karşın GY sınırlarını (≤ 10) yanlış hatırlamaktan kaynaklanır.
+> Formül: GY = (Gİ × KH) / 100 = (60 × 25) / 100 = 1500 / 100 = 15. Tek porsiyon için GY ≤ 10 düşük, 11–19 orta ve ≥ 20 yüksek olduğundan 15 değeri orta glisemik yük grubundadır. En çekici yanlış şık olan "15 — Düşük glisemik yük", doğru hesaplamaya karşın GY sınırlarını (≤ 10) yanlış hatırlamaktan kaynaklanır. {{neden: Gİ ve karbonhidrat miktarını GY formülünde yerine koy}}
 
 ? coktan
 84 kg ağırlığında, yeni tanı almış Tip 2 diyabetli bir hasta için başlangıç ağırlığının %5'i oranındaki ilk ağırlık kaybı hedefi ve hedeflenen ağırlık hangisidir?
@@ -128,7 +128,7 @@ Glisemik indeksi 60 olan bir besinin bir porsiyonunda 25 g sindirilebilir karbon
 - 5,0 kg kayıp; hedef 79,0 kg
 - 5,9 kg kayıp; hedef 78,1 kg
 * 4,2 kg kayıp; hedef 79,8 kg
-> 84 kg'ın %5'i = 84 × 0,05 = 4,2 kg'dır. Hedef ağırlık = 84 − 4,2 = 79,8 kg bulunur. En çekici yanlış şık olan 5,0 kg kayıp, "%5" ifadesini doğrudan "5 kg" şeklinde okumaktan kaynaklanan yaygın bir hesap hatasıdır.
+> 84 kg'ın %5'i = 84 × 0,05 = 4,2 kg'dır. Hedef ağırlık = 84 − 4,2 = 79,8 kg bulunur. En çekici yanlış şık olan 5,0 kg kayıp, "%5" ifadesini doğrudan "5 kg" şeklinde okumaktan kaynaklanan yaygın bir hesap hatasıdır. {{neden: Başlangıç ağırlığını hedef kayıp yüzdesiyle çarp ¦ Başlangıç ağırlığından hedeflenen kaybı çıkar}}
 
 ? coktan
 Serviste yatan bir diyabet hastasına öğle yemeği için hızlı etkili insülin (aspart) uygulanacaktır. Hemşirenin en güvenli uygulaması hangisidir?
@@ -169,7 +169,7 @@ Diyabetli bir hasta ateşli grip nedeniyle yemek yiyemediği günlerde kan şeke
 
 ? klasik
 Bir diyabet hastası kahvaltıda 2 ince dilim tam buğday ekmeği, 1 haşlanmış yumurta, 1 dilim beyaz peynir, 1 su bardağı (200 mL) süt, 1 küçük elma ve 1 porsiyon domates-salatalık tüketmiştir. Her besinin yaklaşık karbonhidrat miktarını yazarak toplam karbonhidratı ve karbonhidrat değişimini hesaplayınız.
-= 2 ince dilim tam buğday ekmeği = 2 × 15 = 30 g KH; 1 haşlanmış yumurta = 0 g KH; 1 dilim beyaz peynir = 0 g KH; 1 su bardağı (200 mL) süt = 10 g KH; 1 küçük elma = 15 g KH; 1 porsiyon domates-salatalık = 5 g KH. Toplam karbonhidrat = 30 + 0 + 0 + 10 + 15 + 5 = 60 g KH. Karbonhidrat değişimi = 60 / 15 = 4 karbonhidrat değişimi. Puanlama ölçütü: Altı besinin KH değerlerini doğru yazma 6 puan (her biri 1 puan), doğru toplama (60 g) 2 puan, 15'e bölerek doğru değişim sayısı (4 değişim) 2 puan (toplam 10 puan).
+= 2 ince dilim tam buğday ekmeği = 2 × 15 = 30 g KH; 1 haşlanmış yumurta = 0 g KH; 1 dilim beyaz peynir = 0 g KH; 1 su bardağı (200 mL) süt = 10 g KH; 1 küçük elma = 15 g KH; 1 porsiyon domates-salatalık = 5 g KH. Toplam karbonhidrat = 30 + 0 + 0 + 10 + 15 + 5 = 60 g KH. Karbonhidrat değişimi = 60 / 15 = 4 karbonhidrat değişimi. Puanlama ölçütü: Altı besinin KH değerlerini doğru yazma 6 puan (her biri 1 puan), doğru toplama (60 g) 2 puan, 15'e bölerek doğru değişim sayısı (4 değişim) 2 puan (toplam 10 puan). {{neden: Öğündeki tüm besinlerin karbonhidrat miktarlarını topla ¦ Toplam karbonhidratı bir değişim miktarına böl}}
 > Süt laktoz içerdiği için 10 g KH olarak hesaba katılırken yumurta ve peynirin 0 g KH olduğunu ayırt etmek temel karbonhidrat sayımının anahtarıdır.
 
 ? klasik
@@ -211,7 +211,7 @@ Diyabetli bir bireyde egzersizin kan glukozu üzerindeki fizyolojik etkisini aç
 - 7 ünite
 * 8 ünite
 - 9 ünite
-> Öğün karbonhidratı = 15 + 15 + 15 + 5 + 0 = 50 g KH. Öğün insülini = 50 / 10 = 5 ünite. Düzeltme insülini = (230 − 110) / 40 = 120 / 40 = 3 ünite. Toplam hızlı etkili insülin = 5 + 3 = 8 ünite. En çekici yanlış şık olan 5 ünite yalnızca öğün bolusunu hesaplayıp yüksek yemek öncesi şeker için düzeltme dozunu unutmanın sonucudur.
+> Öğün karbonhidratı = 15 + 15 + 15 + 5 + 0 = 50 g KH. Öğün insülini = 50 / 10 = 5 ünite. Düzeltme insülini = (230 − 110) / 40 = 120 / 40 = 3 ünite. Toplam hızlı etkili insülin = 5 + 3 = 8 ünite. En çekici yanlış şık olan 5 ünite yalnızca öğün bolusunu hesaplayıp yüksek yemek öncesi şeker için düzeltme dozunu unutmanın sonucudur. {{neden: Öğündeki besinlerin karbonhidrat miktarlarını topla ¦ Toplam karbonhidratı İKO paydasına böl ¦ Mevcut ve hedef glukoz farkını İDF değerine böl ¦ Öğün insülini ile düzeltme insülinini topla}}
 
 ? coktan
 A besininin glisemik indeksi 70 ve tüketilen porsiyonundaki karbonhidrat miktarı 10 g'dır. B besininin glisemik indeksi 50 ve tüketilen porsiyonundaki karbonhidrat miktarı 45 g'dır. İki besinin glisemik yükü (GY) karşılaştırıldığında hangisi doğrudur?
@@ -220,7 +220,7 @@ A besininin glisemik indeksi 70 ve tüketilen porsiyonundaki karbonhidrat miktar
 - A besininin GY'si 7,0 (orta), B besininin GY'si 22,5 (orta) düzeyindedir
 - A besininin GY'si 70, B besininin GY'si 22,5'tir
 - İki besinin glisemik yükü birbirine eşittir
-> GY(A) = (70 × 10) / 100 = 7,0 (≤ 10, düşük GY). GY(B) = (50 × 45) / 100 = 22,5 (≥ 20, yüksek GY). Düşük Gİ'li bir besin büyük porsiyonda tüketildiğinde yüksek glisemik yük oluşturabilir. En çekici yanlış şık olan "A besininin Gİ'si daha yüksek olduğu için GY'si mutlaka fazladır" porsiyon miktarını göz ardı eden klasik bir yanılgıdır.
+> GY(A) = (70 × 10) / 100 = 7,0 (≤ 10, düşük GY). GY(B) = (50 × 45) / 100 = 22,5 (≥ 20, yüksek GY). Düşük Gİ'li bir besin büyük porsiyonda tüketildiğinde yüksek glisemik yük oluşturabilir. En çekici yanlış şık olan "A besininin Gİ'si daha yüksek olduğu için GY'si mutlaka fazladır" porsiyon miktarını göz ardı eden klasik bir yanılgıdır. {{neden: A besininin Gİ ve KH değerlerini GY formülüne koy ¦ B besininin Gİ ve KH değerlerini GY formülüne koy}}
 
 ? coktan
 Acil servise getirilen Tip 1 diyabetli bir hasta uykuya meyilli, sorulara anlamsız yanıt vermekte ve yutma refleksi zayıftır; parmak ucu kan glukozu 42 mg/dL ölçülmüştür. Hemşirenin öncelikli ve en güvenli girişimi hangisidir?
@@ -270,12 +270,12 @@ Uzun süreli ve yoğun egzersiz yapan insülin bağımlı bir diyabetlide, kas g
 
 ? klasik
 İleri düzey karbonhidrat sayımı yapan Tip 1 diyabetli bir hastanın İKO'su 1:12, İDF'si 50 mg/dL ve hedef kan glukozu 100 mg/dL'dir. Hasta öğle yemeğinde 2 ince dilim tam buğday ekmeği, 4 yemek kaşığı pişmiş mercimek, 1 kase (200 g) yoğurt ve 1 porsiyon salata yiyecektir. Yemek öncesi kan glukozu 250 mg/dL ölçülmüştür. a) Öğünün toplam karbonhidratını ve karbonhidrat değişimini bulunuz. b) Öğün bolus insülinini, düzeltme insülinini ve toplam hızlı etkili insülin dozunu adım adım hesaplayınız. c) Bu hesaplamada hekim ve hemşirenin rol sınırını belirtiniz.
-= a) 2 ince dilim ekmek (30 g) + 4 yemek kaşığı mercimek (15 g) + 1 kase yoğurt (10 g) + 1 porsiyon salata (5 g) = 60 g KH; 60 / 15 = 4 karbonhidrat değişimi. b) Öğün insülini = 60 / 12 = 5 ünite. Düzeltme insülini = (250 − 100) / 50 = 150 / 50 = 3 ünite. Toplam hızlı etkili insülin = 5 + 3 = 8 ünite. c) İKO, İDF ve hedef değerleri belirlemek veya değiştirmek hekimin görevidir; hemşire hastaya doğru hesaplama ve uygulama eğitimi verir, kan şekeri kayıtlarını izleyip anormallikleri hekime bildirir, kendi başına doz değişikliği yapmaz. Puanlama ölçütü: a şıkkı 3 puan (60 g ve 4 değişim), b şıkkı 5 puan (öğün 2, düzeltme 2, toplam 1), c şıkkı 2 puan (toplam 10 puan).
+= a) 2 ince dilim ekmek (30 g) + 4 yemek kaşığı mercimek (15 g) + 1 kase yoğurt (10 g) + 1 porsiyon salata (5 g) = 60 g KH; 60 / 15 = 4 karbonhidrat değişimi. b) Öğün insülini = 60 / 12 = 5 ünite. Düzeltme insülini = (250 − 100) / 50 = 150 / 50 = 3 ünite. Toplam hızlı etkili insülin = 5 + 3 = 8 ünite. c) İKO, İDF ve hedef değerleri belirlemek veya değiştirmek hekimin görevidir; hemşire hastaya doğru hesaplama ve uygulama eğitimi verir, kan şekeri kayıtlarını izleyip anormallikleri hekime bildirir, kendi başına doz değişikliği yapmaz. Puanlama ölçütü: a şıkkı 3 puan (60 g ve 4 değişim), b şıkkı 5 puan (öğün 2, düzeltme 2, toplam 1), c şıkkı 2 puan (toplam 10 puan). {{neden: Toplam KH değerini değişim ölçütüne ve İKO paydasına böl ¦ Mevcut ve hedef glukoz farkını İDF değerine böl}}
 > Her aşamada süt/yoğurt ve salatanın karbonhidratının hesaba katılması ve düzeltme dozunun eklenmesi klinik doğruluğu belirler.
 
 ? klasik
 56 yaşında, 96 kg ağırlığında, 165 cm boyunda, yeni tanı almış Tip 2 diyabetli bir kadın için diyetisyen 1800 kkal'lik ve enerjinin %50'si karbonhidrattan gelen bir beslenme planı oluşturmuştur. a) Hastanın BKİ'sini hesaplayınız. b) Başlangıç ağırlığının %5–7'si oranındaki ağırlık kaybı hedefini (kg olarak) ve hedef ağırlık aralığını hesaplayınız. c) Günlük karbonhidrat hedefini gram ve değişim sayısı olarak, posa hedefini ise 14 g/1000 kkal kuralına göre hesaplayınız.
-= a) BKİ = 96 / (1,65 × 1,65) = 96 / 2,7225 ≈ 35,26 kg/m² (sınıf II obezite). b) %5 kayıp = 96 × 0,05 = 4,8 kg (hedef 91,2 kg); %7 kayıp = 96 × 0,07 = 6,72 kg (hedef 89,28 kg) → ilk ağırlık kaybı hedefi 4,8–6,7 kg (hedef ağırlık ~89,3–91,2 kg). c) Karbonhidrat enerjisi = 1800 × 0,50 = 900 kkal; 1 g KH = 4 kkal olduğundan 900 / 4 = 225 g KH; değişim sayısı = 225 / 15 = 15 karbonhidrat değişimi. Posa hedefi = 14 × (1800 / 1000) = 14 × 1,8 = 25,2 g (günde en az 25–30 g önerisiyle uyumlu). Puanlama ölçütü: a şıkkı 2 puan, b şıkkı 3 puan, c şıkkı KH gram ve değişim 3 puan, posa hesabı 2 puan (toplam 10 puan).
+= a) BKİ = 96 / (1,65 × 1,65) = 96 / 2,7225 ≈ 35,26 kg/m² (sınıf II obezite). b) %5 kayıp = 96 × 0,05 = 4,8 kg (hedef 91,2 kg); %7 kayıp = 96 × 0,07 = 6,72 kg (hedef 89,28 kg) → ilk ağırlık kaybı hedefi 4,8–6,7 kg (hedef ağırlık ~89,3–91,2 kg). c) Karbonhidrat enerjisi = 1800 × 0,50 = 900 kkal; 1 g KH = 4 kkal olduğundan 900 / 4 = 225 g KH; değişim sayısı = 225 / 15 = 15 karbonhidrat değişimi. Posa hedefi = 14 × (1800 / 1000) = 14 × 1,8 = 25,2 g (günde en az 25–30 g önerisiyle uyumlu). Puanlama ölçütü: a şıkkı 2 puan, b şıkkı 3 puan, c şıkkı KH gram ve değişim 3 puan, posa hesabı 2 puan (toplam 10 puan). {{neden: Karbonhidrat enerjisini enerji katsayısına böl ¦ Günlük karbonhidratı bir değişim miktarına böl}}
 > Hemşire bu sayısal hedefleri hastaya somut günlük porsiyonlara (örneğin tabak modeli ve 15 g'lık değişimler) çevirerek aktarır.
 
 ? klasik

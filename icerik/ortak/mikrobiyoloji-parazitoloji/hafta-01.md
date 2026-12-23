@@ -183,7 +183,7 @@ Koch postülalarını sıralayınız ve en az üç sınırlılığını örnekle
 ? klasik
 Bir öğrenci 40× objektif ve 10× oküler ile çalışıyor, ardından 100× immersiyon objektifine geçiyor. İki durumdaki toplam büyütmeyi hesaplayınız ve büyütme ile ayırma gücü arasındaki farkı açıklayınız.
 = 40 × 10 = 400×; 100 × 10 = 1000×. Büyütme görüntünün kaç kat büyük göründüğüdür; ayırma gücü ise birbirine yakın iki noktanın ayrı ayrı görülebildiği en küçük uzaklıktır. Işık mikroskobunda ayırma gücü yaklaşık 0,2 µm ile sınırlıdır; ayırma gücü yetersizse büyütmeyi artırmak yalnızca bulanık ve büyük bir görüntü verir (boş büyütme).
-= Puanlama (10 puan): Her doğru hesap 2 puan (4), büyütme tanımı 2, ayırma gücü tanımı 2, boş büyütme kavramı 2 puan.
+= Puanlama (10 puan): Her doğru hesap 2 puan (4), büyütme tanımı 2, ayırma gücü tanımı 2, boş büyütme kavramı 2 puan. {{neden: Toplam büyütme için objektif ve oküler büyütmelerini çarp ¦ İmmersiyon objektifi ile oküler büyütmesini çarp}}
 > 100× objektifle immersiyon yağı kullanılarak ayırma gücünün artırıldığı belirtilebilir.
 
 ? klasik

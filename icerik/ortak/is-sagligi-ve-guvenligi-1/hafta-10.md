@@ -97,7 +97,7 @@ Bir çalışan günde 2 saat 100 ppm, 4 saat 50 ppm ve 2 saat 0 ppm konsantrasyo
 - 62,5 ppm
 - 75 ppm
 - 150 ppm
-> TWA = (200 + 200 + 0) / 8 = 50 ppm.
+> TWA = (200 + 200 + 0) / 8 = 50 ppm. {{neden: Konsantrasyon ve süre çarpımlarını toplayıp referans süreye böl}}
 
 ? coktan
 Gaz ve buharlar için patlayıcı ortamın normal çalışma sırasında ara sıra oluşabileceği bölge hangisidir?
@@ -124,7 +124,7 @@ Molekül kütlesi 92 g/mol olan bir buharın 50 ppm konsantrasyonu 25 °C ve 1 a
 - 130
 * 188
 - 230
-> mg/m³ = 50 × 92 / 24,45 ≈ 188.
+> mg/m³ = 50 × 92 / 24,45 ≈ 188. {{neden: ppm değerini molekül kütlesiyle çarpıp standart molar hacme böl}}
 
 ? coktan
 Kimyasal depolama ile ilgili hangi uygulama yanlıştır?
@@ -152,7 +152,7 @@ Sınır değerin altındaki her maruziyet, kanserojen maddeler için kesinlikle 
 
 ? klasik
 Bir çalışan günde 3 saat 120 ppm ve 5 saat 40 ppm konsantrasyonda bir buhara maruz kalmaktadır. TWA'yı hesaplayınız; sınır değeri (varsayımsal) 50 ppm ise yorumlayınız.
-= TWA = (3 × 120 + 5 × 40) / 8 = (360 + 200) / 8 = **70 ppm**. Sınır değer 50 ppm aşılmıştır; maruziyet derhal azaltılmalı: kaynak kontrolü, yerel egzoz havalandırması, ikame araştırması, geçici olarak uygun solunum koruyucu, ölçümün tekrarlanması. Ayrıca 120 ppm'lik dönemin STEL açısından da değerlendirilmesi gerekir. Puanlama: hesap 3, yorum 3.
+= TWA = (3 × 120 + 5 × 40) / 8 = (360 + 200) / 8 = **70 ppm**. Sınır değer 50 ppm aşılmıştır; maruziyet derhal azaltılmalı: kaynak kontrolü, yerel egzoz havalandırması, ikame araştırması, geçici olarak uygun solunum koruyucu, ölçümün tekrarlanması. Ayrıca 120 ppm'lik dönemin STEL açısından da değerlendirilmesi gerekir. Puanlama: hesap 3, yorum 3. {{neden: Konsantrasyonları maruziyet süreleriyle çarpıp topla ve referans süreye böl}}
 > Yüksek konsantrasyonlu kısa dönemler TWA'yı belirgin artırır.
 
 ? klasik

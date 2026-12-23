@@ -88,7 +88,7 @@ Dolu, tam ve mükemmel ikili ağaçları tanımlayınız; her biri için küçü
 
 ? klasik
 Yüksekliği h olan bir ikili ağaçta en fazla kaç düğüm bulunabileceğini türetiniz; h = 3 için hesaplayınız. 100 düğümlü bir ikili ağacın en küçük ve en büyük yüksekliğini bulunuz.
-= i. seviyede en fazla 2ⁱ düğüm ⇒ toplam 2⁰ + 2¹ + … + 2ʰ = 2^(h+1) − 1. h = 3 → 15. 100 düğüm: en küçük yükseklik ⌊log₂100⌋ = 6 (2⁷ − 1 = 127 ≥ 100, 2⁶ − 1 = 63 < 100); en büyük 99 (dejenere). Puanlama: türetme 4, h = 3 2, en küçük 2, en büyük 2.
+= i. seviyede en fazla 2ⁱ düğüm ⇒ toplam 2⁰ + 2¹ + … + 2ʰ = 2^(h+1) − 1. h = 3 → 15. 100 düğüm: en küçük yükseklik ⌊log₂100⌋ = 6 (2⁷ − 1 = 127 ≥ 100, 2⁶ − 1 = 63 < 100); en büyük 99 (dejenere). Puanlama: türetme 4, h = 3 2, en küçük 2, en büyük 2. {{neden: İkili ağaçta her seviyedeki en büyük düğüm sayısını yaz ¦ Tüm seviyeleri geometrik seri formülüyle topla ¦ Verilen yüksekliği toplam formülünde yerine koy}}
 > Dengeli ağaçların değeri, yüksekliği log n düzeyinde tutmalarından gelir.
 
 ? klasik
@@ -114,7 +114,7 @@ Yüksekliği 4 olan bir ikili ağaçta en fazla kaç düğüm olabilir?
 - 32
 * 31
 - 63
-> 2^(4+1) − 1 = 31.
+> 2^(4+1) − 1 = 31. {{neden: En fazla düğüm sayısı formülünde h değerini yerine koy}}
 
 ? coktan
 Dolu bir ikili ağaçta 10 iç düğüm varsa kaç yaprak vardır?
@@ -287,7 +287,7 @@ Ağaç veri yapısının doğrusal yapılardan (dizi, liste) farkını açıklay
 
 ? klasik
 Yüksekliği 2 olan mükemmel bir ikili ağaçta kaç düğüm, kaç yaprak ve kaç iç düğüm bulunur? Genel formülleri yazınız.
-= Düğüm: 2^(h+1) − 1 = 7. Yaprak: 2ʰ = 4. İç düğüm: 2ʰ − 1 = 3 (yaprak = iç + 1). Puanlama: düğüm 3, yaprak 3, iç düğüm 2, formüller 2.
+= Düğüm: 2^(h+1) − 1 = 7. Yaprak: 2ʰ = 4. İç düğüm: 2ʰ − 1 = 3 (yaprak = iç + 1). Puanlama: düğüm 3, yaprak 3, iç düğüm 2, formüller 2. {{neden: Mükemmel ikili ağaç toplam düğüm formülünü uygula ¦ En alt seviyedeki yaprak sayısı formülünü uygula ¦ Toplam düğümden yaprak sayısını çıkar}}
 > Mükemmel ağaçta düğümlerin yaklaşık yarısı yapraktır.
 
 ## orta

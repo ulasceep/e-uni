@@ -18,7 +18,7 @@
 * 256
 - 64
 - 512
-> 2⁸ = 256.
+> 2⁸ = 256. {{neden: Her bitin iki seçeneği olduğundan çarpma kuralını uygula}}
 
 ? coktan
 Bir kulüp başkanı 12 kız veya 15 erkek öğrenciden biri olarak seçilecektir. Kaç seçenek vardır?
@@ -45,7 +45,7 @@ Bir yılda 366 gün olabileceği düşünülürse, kaç kişilik bir grupta ikis
 - 10
 - 12
 - 7
-> ⌈100/12⌉ = 9.
+> ⌈100/12⌉ = 9. {{neden: Genelleştirilmiş güvercin yuvası ilkesini kişi ve ay sayısıyla uygula}}
 
 ? coktan
 Aşağıdaki iç içe döngülerde sayac kaç olur?
@@ -74,7 +74,7 @@ Güvercin yuvası ilkesi hangi kutuda iki nesne olduğunu da söyler.
 
 ? klasik
 Bir plaka 3 harf ve ardından 3 rakamdan oluşmaktadır (26 harf, 10 rakam). (a) Kaç farklı plaka vardır? (b) Harfler ve rakamlar tekrar etmezse kaç plaka vardır?
-= (a) 26³ · 10³ = 17.576 · 1000 = 17.576.000. (b) 26 · 25 · 24 · 10 · 9 · 8 = 15.600 · 720 = 11.232.000. Puanlama: (a) 5, (b) 5.
+= (a) 26³ · 10³ = 17.576 · 1000 = 17.576.000. (b) 26 · 25 · 24 · 10 · 9 · 8 = 15.600 · 720 = 11.232.000. Puanlama: (a) 5, (b) 5. {{neden: Tekrarlı seçimde her konumun seçenek sayısını çarpma kuralıyla çarp ¦ Tekrarsız seçimde her adımda seçenek sayısını bir azaltarak çarp}}
 > Tekrar yoksa her aşamada seçenek bir azalır.
 
 ? klasik
@@ -89,7 +89,7 @@ Güvercin yuvası ilkesini ifade ediniz ve olmayana ergiyle ispatlayınız.
 
 ? klasik
 Bir değişken adı 1 veya 2 karakter uzunluğundadır. İlk karakter bir harf (26 seçenek), ikinci karakter (varsa) bir harf veya rakam (36 seçenek) olmalıdır. Kaç farklı değişken adı vardır?
-= 1 karakterli: 26. 2 karakterli: 26 · 36 = 936. Toplam (toplama kuralı, uzunluklar ayrık): 26 + 936 = 962. Puanlama: 1 karakterli 2, 2 karakterli 4, toplam 4.
+= 1 karakterli: 26. 2 karakterli: 26 · 36 = 936. Toplam (toplama kuralı, uzunluklar ayrık): 26 + 936 = 962. Puanlama: 1 karakterli 2, 2 karakterli 4, toplam 4. {{neden: İki uzunluk için ayrı ayrı çarpma kuralını uygula ¦ }}
 > Uzunluklara göre ayrık durumlara ayırmak toplama kuralını uygulanabilir kılar.
 
 ? klasik
@@ -100,11 +100,11 @@ Bir değişken adı 1 veya 2 karakter uzunluğundadır. İlk karakter bir harf (
 ? klasik
 30 öğrenci 7 çalışma grubuna ayrılıyor. En az bir grupta en az kaç öğrenci olduğu garantidir? Genelleştirilmiş güvercin yuvası ilkesini kullanarak açıklayınız.
 = N nesne k kutuya konursa bir kutuda en az ⌈N/k⌉ nesne vardır. ⌈30/7⌉ = ⌈4,28…⌉ = 5. Her grupta en fazla 4 kişi olsaydı toplam en fazla 28 olurdu; 30 > 28 olduğundan bir grupta en az 5 kişi vardır. Puanlama: ilke 3, hesap 4, açıklama 3.
-> 7 · 4 = 28 < 30.
+> 7 · 4 = 28 < 30. {{neden: En fazla dört kişilik grupların toplamının öğrenci sayısından az olduğunu göster}}
 
 ? klasik
 4 farklı renkte çorap bulunan karanlık bir çekmeceden (a) aynı renkten 2 çorap, (b) aynı renkten 3 çorap çekmeyi garantilemek için en az kaç çorap çekilmelidir?
-= Kutular renkler (k = 4). (a) 4 + 1 = 5 çorap (her renkten birer tane çekilebilir, beşincisi tekrar eder). (b) k(r − 1) + 1 = 4 · 2 + 1 = 9 çorap. Puanlama: (a) 4, (b) 6.
+= Kutular renkler (k = 4). (a) 4 + 1 = 5 çorap (her renkten birer tane çekilebilir, beşincisi tekrar eder). (b) k(r − 1) + 1 = 4 · 2 + 1 = 9 çorap. Puanlama: (a) 4, (b) 6. {{neden: En kötü senaryoda her renkten bir eksik çekip bir ekle}}
 > En kötü durumu (her renkten eşit dağılım) düşünmek sınırı verir.
 
 ## orta
@@ -116,7 +116,7 @@ Bir değişken adı 1 veya 2 karakter uzunluğundadır. İlk karakter bir harf (
 * 160
 - 96
 - 176
-> 2⁷ + 2⁶ − 2⁵ = 160.
+> 2⁷ + 2⁶ − 2⁵ = 160. {{neden: İki kümenin birleşimi için içerme-dışlama ilkesini uygula}}
 
 ? coktan
 Rakamları birbirinden farklı kaç tane 4 basamaklı sayı vardır?
@@ -152,7 +152,7 @@ Rakamları birbirinden farklı kaç tane 3 basamaklı çift sayı vardır?
 - 15
 - 21
 - 5
-> k(r − 1) + 1 = 5 · 3 + 1.
+> k(r − 1) + 1 = 5 · 3 + 1. {{neden: En kötü durumda her renkten üçer bilye çekip bir ekle}}
 
 ? coktan
 {1, 2, …, 10} kümesinden en az kaç sayı seçilirse ikisinin ardışık olduğu garanti edilir?
@@ -175,7 +175,7 @@ n elemanlı bir kümenin alt küme sayısı çarpma kuralıyla 2ⁿ olarak bulun
 
 ? klasik
 1 ile başlayan veya 00 ile biten 8 bitlik ikili dizilerin sayısını bulunuz.
-= A: 1 ile başlayanlar, kalan 7 bit serbest: 2⁷ = 128. B: 00 ile bitenler, kalan 6 bit serbest: 2⁶ = 64. A ∩ B: 1 ile başlayıp 00 ile biten, kalan 5 bit: 2⁵ = 32. |A ∪ B| = 128 + 64 − 32 = 160. Puanlama: |A| 2, |B| 2, |A ∩ B| 3, sonuç 3.
+= A: 1 ile başlayanlar, kalan 7 bit serbest: 2⁷ = 128. B: 00 ile bitenler, kalan 6 bit serbest: 2⁶ = 64. A ∩ B: 1 ile başlayıp 00 ile biten, kalan 5 bit: 2⁵ = 32. |A ∪ B| = 128 + 64 − 32 = 160. Puanlama: |A| 2, |B| 2, |A ∩ B| 3, sonuç 3. {{neden: İlk bit sabitken kalan bitler için çarpma kuralını uygula ¦ Son iki bit sabitken kalan bitler için çarpma kuralını uygula ¦ İki koşul birlikte sağlanırken kalan bitler için çarpma kuralını uygula ¦ İki kümenin birleşimi için içerme-dışlama ilkesini uygula}}
 > Ortak dizileri iki kez saymamak için çıkarma kuralı kullanılır.
 
 ? klasik
@@ -185,12 +185,12 @@ Rakamları birbirinden farklı 3 basamaklı çift sayıların sayısını durum 
 
 ? klasik
 Büyük harf (26) ve rakamlardan (10) oluşan, 6 ile 8 karakter arasında, en az bir rakam içeren şifre sayısını ifade ediniz. Tek bir uzunluk (6) için sayısal değeri hesaplayınız.
-= n uzunluğu için: toplam 36ⁿ, hiç rakam içermeyen 26ⁿ ⇒ 36ⁿ − 26ⁿ. Toplam: Σₙ₌₆⁸ (36ⁿ − 26ⁿ). n = 6: 36⁶ − 26⁶ = 2.176.782.336 − 308.915.776 = 1.867.866.560. Puanlama: tümleyen fikri 4, toplam ifadesi 3, sayısal değer 3.
+= n uzunluğu için: toplam 36ⁿ, hiç rakam içermeyen 26ⁿ ⇒ 36ⁿ − 26ⁿ. Toplam: Σₙ₌₆⁸ (36ⁿ − 26ⁿ). n = 6: 36⁶ − 26⁶ = 2.176.782.336 − 308.915.776 = 1.867.866.560. Puanlama: tümleyen fikri 4, toplam ifadesi 3, sayısal değer 3. {{neden: Tüm şifrelerden hiç rakam içermeyenleri çıkarmak için sayıları belirle ¦ Tümleyen yöntemiyle en az bir rakam içerenleri bul ¦ Verilen uzunluk için üsleri açıp farkı al}}
 > Uzunluklar ayrık olduğundan toplanır; her uzunlukta tümleyen kullanılır.
 
 ? klasik
 Ardışık iki 1 içermeyen 4 bitlik ikili dizileri ağaç diyagramı mantığıyla listeleyiniz ve sayınız. n bitlik bu tür dizilerin sayısı aₙ için bir yineleme bağıntısı yazınız.
-= Diziler: 0000, 0001, 0010, 0100, 0101, 1000, 1001, 1010 ⇒ 8. Yineleme: dizi 0 ile biterse önceki n − 1 bit herhangi geçerli dizi (aₙ₋₁); 1 ile biterse sondan bir önceki 0 olmalı, öncesi geçerli n − 2 bitlik dizi (aₙ₋₂). aₙ = aₙ₋₁ + aₙ₋₂, a₁ = 2, a₂ = 3 ⇒ a₃ = 5, a₄ = 8. Puanlama: liste 4, yineleme 4, kontrol 2.
+= Diziler: 0000, 0001, 0010, 0100, 0101, 1000, 1001, 1010 ⇒ 8. Yineleme: dizi 0 ile biterse önceki n − 1 bit herhangi geçerli dizi (aₙ₋₁); 1 ile biterse sondan bir önceki 0 olmalı, öncesi geçerli n − 2 bitlik dizi (aₙ₋₂). aₙ = aₙ₋₁ + aₙ₋₂, a₁ = 2, a₂ = 3 ⇒ a₃ = 5, a₄ = 8. Puanlama: liste 4, yineleme 4, kontrol 2. {{neden: Son bite göre ayrık durumları toplayıp başlangıç koşullarını yaz ¦ Yineleme bağıntısını sırayla uygulayarak sonraki terimleri bul}}
 > Fibonacci dizisi sayma problemlerinde sık ortaya çıkar (10. hafta).
 
 ? klasik
@@ -200,7 +200,7 @@ Ardışık iki 1 içermeyen 4 bitlik ikili dizileri ağaç diyagramı mantığı
 
 ? klasik
 Herhangi n + 1 tam sayıdan ikisinin farkının n'ye bölündüğünü ispatlayınız.
-= Kutular: n'ye bölümden kalanlar 0, 1, …, n − 1 (n kutu). n + 1 sayıdan ikisi aynı kalana sahiptir: a ≡ b (mod n), yani a = qn + r, b = q'n + r ⇒ a − b = (q − q')n ⇒ n | a − b. ∎ Puanlama: kutular 4, ilke 3, sonuç 3.
+= Kutular: n'ye bölümden kalanlar 0, 1, …, n − 1 (n kutu). n + 1 sayıdan ikisi aynı kalana sahiptir: a ≡ b (mod n), yani a = qn + r, b = q'n + r ⇒ a − b = (q − q')n ⇒ n | a − b. ∎ Puanlama: kutular 4, ilke 3, sonuç 3. {{neden: Aynı kalana sahip iki sayının farkında kalanlar birbirini götürür ¦ Fark n sayısının tam katı olduğundan bölünebilme sağlanır}}
 > Kalan sınıfları güvercin yuvası ilkesinde çok sık kullanılan kutulardır.
 
 ? klasik
@@ -253,7 +253,7 @@ Bir seride ilk 3 galibiyeti alan takım kazanır (en fazla 5 maç). Seri kaç fa
 * 5
 - 10
 - 50
-> ⌈50/10⌉ = 5.
+> ⌈50/10⌉ = 5. {{neden: Genelleştirilmiş güvercin yuvası ilkesini öğrenci ve puan sayısıyla uygula}}
 
 ? coktan
 Bir şirkette çalışan kimlik kodu 2 büyük harf (26) ve ardından 4 rakamdan oluşuyor; iki harf birbirinden farklı olmalı ("AA" olamaz), rakamlar tekrar edebilir. Kaç kod üretilebilir?
@@ -262,7 +262,7 @@ Bir şirkette çalışan kimlik kodu 2 büyük harf (26) ve ardından 4 rakamdan
 - 6.760.026
 * 6.500.000
 - 650.000
-> Harfler: 26 · 25 = 650; rakamlar 10⁴ ⇒ 6.500.000.
+> Harfler: 26 · 25 = 650; rakamlar 10⁴ ⇒ 6.500.000. {{neden: Farklı harfler ve tekrarlı rakamlar için seçenek sayılarını belirle ¦ Çarpma kuralıyla harf ve rakam seçeneklerini çarp}}
 
 ? dy
 Ramsey sayısı R(3, 3) = 6 olduğundan 5 kişilik bir grupta da üç karşılıklı arkadaş ya da üç karşılıklı yabancı her zaman bulunur.
@@ -276,7 +276,7 @@ Kenar uzunluğu 2 birim olan bir karenin içine 5 nokta yerleştiriliyor. Aralar
 
 ? klasik
 {1, 2, …, 200} kümesinden 101 sayı seçilirse, seçilenlerden birinin diğerini böldüğünü ispatlayınız.
-= Her sayı tek biçimde 2ᵏ · m yazılır (m tek). m ∈ {1, 3, …, 199}: 100 farklı değer (kutu). 101 sayıdan ikisi aynı m'ye sahiptir: a = 2ⁱ · m, b = 2ʲ · m, i < j ⇒ a | b. ∎ Puanlama: 2ᵏ · m yazımı 4, kutu sayısı 3, bölünme 3.
+= Her sayı tek biçimde 2ᵏ · m yazılır (m tek). m ∈ {1, 3, …, 199}: 100 farklı değer (kutu). 101 sayıdan ikisi aynı m'ye sahiptir: a = 2ⁱ · m, b = 2ʲ · m, i < j ⇒ a | b. ∎ Puanlama: 2ᵏ · m yazımı 4, kutu sayısı 3, bölünme 3. {{neden: Güvercin yuvası ilkesiyle aynı tek çarpanlı iki sayı bulunur ¦ Küçük üslü sayı büyük üslü sayıyı tam böler}}
 > 100 sayı (101, …, 200) seçilirse hiçbiri diğerini bölmez; sınır kesindir.
 
 ? klasik
@@ -286,15 +286,15 @@ Kenar uzunluğu 2 birim olan bir karenin içine 5 nokta yerleştiriliyor. Aralar
 
 ? klasik
 İlk 3 galibiyeti alan takımın kazandığı (en fazla 5 maçlık) bir seride, galibiyet sıralarına göre kaç farklı seri sonucu olduğunu ağaç/sayma yöntemiyle bulunuz.
-= Kazanan X olsun. 3 maç: XXX (1). 4 maç: son maç X; ilk 3 maçta X'in 2 galibiyeti: C(3, 2) = 3. 5 maç: son maç X; ilk 4'te X 2 galibiyet: C(4, 2) = 6. X için 1 + 3 + 6 = 10; iki takım için 2 · 10 = 20. Puanlama: durumlar 3+3+3, sonuç 1.
+= Kazanan X olsun. 3 maç: XXX (1). 4 maç: son maç X; ilk 3 maçta X'in 2 galibiyeti: C(3, 2) = 3. 5 maç: son maç X; ilk 4'te X 2 galibiyet: C(4, 2) = 6. X için 1 + 3 + 6 = 10; iki takım için 2 · 10 = 20. Puanlama: durumlar 3+3+3, sonuç 1. {{neden: Son maçı sabitleyip önceki galibiyet konumlarını kombinasyonla seç ¦ Ayrık maç uzunluklarındaki durumları toplama kuralıyla topla ¦ Simetriden dolayı iki takım için sonucu ikiyle çarp}}
 > Son maçı kazananın alması gerektiğine dikkat; aksi hâlde seri daha önce biterdi.
 
 ? klasik
 Bir hash tablosunda 1000 anahtar 128 kovaya yerleştiriliyor. (a) Bir kovada en az kaç anahtar olacağı garantidir? (b) Her kovada en fazla 5 anahtar olması isteniyorsa en az kaç kova gerekir?
-= (a) ⌈1000/128⌉ = ⌈7,8125⌉ = 8. (b) k · 5 ≥ 1000 ⇒ k ≥ 200 kova (200 · 5 = 1000; 199 kovada ⌈1000/199⌉ = 6 olurdu). Puanlama: (a) 5, (b) 5.
+= (a) ⌈1000/128⌉ = ⌈7,8125⌉ = 8. (b) k · 5 ≥ 1000 ⇒ k ≥ 200 kova (200 · 5 = 1000; 199 kovada ⌈1000/199⌉ = 6 olurdu). Puanlama: (a) 5, (b) 5. {{neden: Genelleştirilmiş güvercin yuvası ilkesini anahtar ve kova sayısıyla uygula ¦ Kova kapasitelerinin toplamının anahtar sayısını karşılaması koşulunu yaz ¦ Eşitsizliği k için çözerek en az kova sayısını bul}}
 > Hash fonksiyonu ne kadar iyi olursa olsun güvercin yuvası sınırı aşılamaz.
 
 ? klasik
 Rakamları birbirinden farklı ve 5'e bölünebilen 4 basamaklı sayıların sayısını bulunuz.
-= Son basamak 0 veya 5. Son 0: ilk 9 seçenek, sonra 8, 7 ⇒ 9 · 8 · 7 = 504. Son 5: ilk basamak 0 ve 5 olamaz ⇒ 8; sonraki iki basamak kalan 8 ve 7 ⇒ 8 · 8 · 7 = 448. Toplam 952. Puanlama: son 0 durumu 4, son 5 durumu 4, toplam 2.
+= Son basamak 0 veya 5. Son 0: ilk 9 seçenek, sonra 8, 7 ⇒ 9 · 8 · 7 = 504. Son 5: ilk basamak 0 ve 5 olamaz ⇒ 8; sonraki iki basamak kalan 8 ve 7 ⇒ 8 · 8 · 7 = 448. Toplam 952. Puanlama: son 0 durumu 4, son 5 durumu 4, toplam 2. {{neden: Son basamağı sıfır alıp kalan basamakların tekrarsız seçeneklerini belirle ¦ Çarpma kuralıyla bu durumdaki sayıları çarp ¦ İlk basamakta sıfır ve son rakam kısıtını belirt ¦ Kalan basamaklar için tekrarsız seçenek sayılarını belirle ¦ Çarpma kuralıyla bu durumdaki sayıları çarp}}
 > Kısıtlı basamaklar (ilk ve son) önce yerleştirilir.

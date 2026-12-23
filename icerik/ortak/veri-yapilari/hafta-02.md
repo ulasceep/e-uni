@@ -105,7 +105,7 @@ Kapasitesi 1'den başlayıp her dolduğunda iki katına çıkarılan dinamik diz
 - 500500
 - 10
 * 1023
-> 1 + 2 + 4 + … + 512 = 1023.
+> 1 + 2 + 4 + … + 512 = 1023. {{neden: Kapasite her ikiye katlandığında yapılan kopyalamaları topla}}
 
 ? coktan
 Dinamik dizide kapasiteyi her dolduğunda iki katına çıkarmanın sona ekleme için amortize karmaşıklığı nedir?
@@ -123,7 +123,7 @@ Kapasite her dolduğunda yalnızca 10 artırılırsa (başlangıç 10), n ekleme
 - O(n log n)
 - O(log n)
 - O(1)
-> 10 + 20 + 30 + … ≈ n²/20 ⇒ O(n²).
+> 10 + 20 + 30 + … ≈ n²/20 ⇒ O(n²). {{neden: Sabit artışlı her genişlemedeki kopyalamaları aritmetik seriyle topla ¦ Sabit çarpanı atıp baskın terimi yaz}}
 
 ? coktan
 `int *p = calloc(3, sizeof(int));` sonrasında p[1] nedir?
@@ -169,12 +169,12 @@ Dinamik dizi yapısını (veri, boyut, kapasite) C struct'ıyla tanımlayınız 
 
 ? klasik
 Amortize analizi açıklayınız. Kapasitesi 1'den başlayıp iki katına çıkan dinamik dizide n ekleme için toplam kopyalama sayısının 2n'den az olduğunu gösteriniz.
-= Amortize analiz, bir işlem dizisinin toplam maliyetini işlem sayısına bölerek "işlem başına ortalama maliyeti" verir (tek işlemin en kötü maliyeti yerine). Kopyalamalar kapasite 1, 2, 4, …, 2ᵏ olduğunda yapılır (2ᵏ < n): toplam 1 + 2 + … + 2ᵏ = 2ᵏ⁺¹ − 1 < 2n. n ekleme + < 2n kopyalama ⇒ toplam O(n) ⇒ ekleme başına amortize O(1). Puanlama: tanım 3, geometrik seri 5, sonuç 2.
+= Amortize analiz, bir işlem dizisinin toplam maliyetini işlem sayısına bölerek "işlem başına ortalama maliyeti" verir (tek işlemin en kötü maliyeti yerine). Kopyalamalar kapasite 1, 2, 4, …, 2ᵏ olduğunda yapılır (2ᵏ < n): toplam 1 + 2 + … + 2ᵏ = 2ᵏ⁺¹ − 1 < 2n. n ekleme + < 2n kopyalama ⇒ toplam O(n) ⇒ ekleme başına amortize O(1). Puanlama: tanım 3, geometrik seri 5, sonuç 2. {{neden: Genişleme kopyalamalarını geometrik seriyle toplayıp eklemelerle birleştir ¦ Sabit çarpanları atarak toplam maliyeti belirle ¦ Toplam maliyeti ekleme sayısı n ile böl}}
 > Olasılık kullanılmaz; garanti edilen bir ortalamadır.
 
 ? klasik
 Kapasiteyi iki katına çıkarmak ile sabit miktar (ör. +10) artırmayı 100 ve 1000 ekleme için toplam kopyalama sayısı bakımından karşılaştırınız (iki katında başlangıç 1, sabitte başlangıç 10).
-= İki katı: 100 ekleme → 1 + 2 + … + 64 = 127; 1000 ekleme → 1023. Sabit +10: 100 ekleme → 10 + 20 + … + 90 = 450; 1000 ekleme → 10 + 20 + … + 990 = 49 500. İki katına çıkarma O(n), sabit artış O(n²) toplam maliyet verir. Puanlama: dört sayı 2'şer, sonuç 2.
+= İki katı: 100 ekleme → 1 + 2 + … + 64 = 127; 1000 ekleme → 1023. Sabit +10: 100 ekleme → 10 + 20 + … + 90 = 450; 1000 ekleme → 10 + 20 + … + 990 = 49 500. İki katına çıkarma O(n), sabit artış O(n²) toplam maliyet verir. Puanlama: dört sayı 2'şer, sonuç 2. {{neden: İkinin kuvvetlerindeki kopyalamaları geometrik seriyle topla ¦ Sabit artışlı kopyalamaları aritmetik seriyle topla ¦ Aynı aritmetik seri toplamını daha büyük boyut için uygula}}
 > Bu fark, büyük veride performansı belirler.
 
 ? klasik
@@ -272,7 +272,7 @@ Güvenli realloc kullanımını açıklayan bir fonksiyon yazınız: diziyi yeni
 
 ? klasik
 Bir dinamik diziye eklenen elemanları tutan programda kapasitenin 1, 2, 4, 8, … şeklinde arttığını varsayın. 17 eleman eklendiğinde kapasite ve toplam kopyalanan eleman sayısı nedir? Boşa ayrılmış (kullanılmayan) bellek oranı en fazla ne olabilir?
-= Kapasite: 1 → 2 → 4 → 8 → 16 → 32 ⇒ 32. Kopyalama: 1 + 2 + 4 + 8 + 16 = 31. Kullanılmayan oran: kapasitenin yarısından biraz fazlası boş kalabilir (17/32 dolu, 15/32 boş ≈ %47); genel olarak en fazla ≈ %50. Puanlama: kapasite 3, kopyalama 4, oran 3.
+= Kapasite: 1 → 2 → 4 → 8 → 16 → 32 ⇒ 32. Kopyalama: 1 + 2 + 4 + 8 + 16 = 31. Kullanılmayan oran: kapasitenin yarısından biraz fazlası boş kalabilir (17/32 dolu, 15/32 boş ≈ %47); genel olarak en fazla ≈ %50. Puanlama: kapasite 3, kopyalama 4, oran 3. {{neden: Eleman sayısını aşana dek kapasiteyi ikiye katla ¦ Her genişlemeden önceki eleman sayılarını topla}}
 > İki katına çıkarma zaman kazandırır ama bellekte boşluk bırakır; bu bir takastır.
 
 ? klasik

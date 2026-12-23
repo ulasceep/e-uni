@@ -115,7 +115,7 @@ Nükleozomun yapısını açıklayınız.
 - %40
 - %70
 - %15
-> A = T = %30; A + T = %60. Kalan %40, G ve C arasında eşit bölünür: G = C = %20. %40 değeri G + C toplamıdır; ikiye bölmeyi unutmak sık yapılan bir hatadır.
+> A = T = %30; A + T = %60. Kalan %40, G ve C arasında eşit bölünür: G = C = %20. %40 değeri G + C toplamıdır; ikiye bölmeyi unutmak sık yapılan bir hatadır. {{neden: Chargaff kuralına göre timin oranını adenin oranına eşitle ¦ Adenin ve timin yüzdelerini topla}}
 
 ? coktan
 5'-ATGCCA-3' DNA zincirinin tamamlayıcı zinciri 5'→3' yönünde yazıldığında hangisidir?
@@ -179,7 +179,7 @@ DNA'nın denatürasyonu sırasında fosfodiester bağları kırılarak zincirler
 
 ? klasik
 Çift zincirli bir DNA'da guanin oranı %22'dir. Diğer bazların yüzdelerini hesaplayınız ve kullandığınız kuralı belirtiniz.
-= Chargaff kuralına göre G = C: C = %22. G + C = %44; A + T = 100 − 44 = %56. A = T olduğundan A = %28, T = %28. Puanlama: kural 1, C 1, A 2, T 2.
+= Chargaff kuralına göre G = C: C = %22. G + C = %44; A + T = 100 − 44 = %56. A = T olduğundan A = %28, T = %28. Puanlama: kural 1, C 1, A 2, T 2. {{neden:  ¦ Guanin ve sitozin yüzdelerini topla ¦ Toplam baz yüzdesinden G ve C toplamını çıkar ¦ Kalan yüzdeyi adenin ve timin arasında eşit böl}}
 > Bu hesap tek zincirli nükleik asitlere uygulanamaz.
 
 ? klasik
@@ -221,7 +221,7 @@ Replikasyonun yarı korunumlu olmasını açıklayınız. DNA polimerazın çal�
 * 24
 - 26
 - 22
-> 4 × 3 + 6 × 2 = 12 + 12 = 24. G-C çiftlerine 2, A-T çiftlerine 3 bağ yazmak (4 × 2 + 6 × 3 = 26) en sık yapılan hatadır.
+> 4 × 3 + 6 × 2 = 12 + 12 = 24. G-C çiftlerine 2, A-T çiftlerine 3 bağ yazmak (4 × 2 + 6 × 3 = 26) en sık yapılan hatadır. {{neden: G-C çiftlerini üç, A-T çiftlerini iki hidrojen bağıyla çarpıp topla}}
 
 ? coktan
 Bir virüsün nükleik asidinde baz bileşimi A %25, G %20, C %15, T %40 bulunmuştur. Bu bulgu için en doğru yorum hangisidir?

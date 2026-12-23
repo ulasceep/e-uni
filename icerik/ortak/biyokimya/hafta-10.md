@@ -115,7 +115,7 @@ Başlangıçta 5 kopya çift zincirli hedef DNA bulunan bir örnekte %100 veriml
 * 1.280
 - 2.560
 - 5.120
-> PCR üstel çoğalma formülü N = N₀ × 2ⁿ şeklindedir. N₀ = 5 ve n = 8 için 2⁸ = 256 olduğundan N = 5 × 256 = 1.280 kopya elde edilir. En çekici yanlış şık olan 40, üstel artış yerine yanlışlıkla doğrusal çarpma (5 × 8) yapılmasından kaynaklanır; 256 ise başlangıçtaki 5 kopyayla çarpmayı unutanların bulduğu sonuçtur.
+> PCR üstel çoğalma formülü N = N₀ × 2ⁿ şeklindedir. N₀ = 5 ve n = 8 için 2⁸ = 256 olduğundan N = 5 × 256 = 1.280 kopya elde edilir. En çekici yanlış şık olan 40, üstel artış yerine yanlışlıkla doğrusal çarpma (5 × 8) yapılmasından kaynaklanır; 256 ise başlangıçtaki 5 kopyayla çarpmayı unutanların bulduğu sonuçtur. {{neden:  ¦ Başlangıç kopya sayısını ve döngü sayısını formülde yerine koy}}
 
 ? coktan
 İnsan insülin genini bakteride üreterek işlevsel protein elde etmek isteyen bir araştırmacının genomik DNA yerine cDNA kullanmasının temel nedeni nedir?
@@ -189,7 +189,7 @@ Bir insan geninin bakteride klonlanmasının altı temel basamağını sırasıy
 
 ? klasik
 Başlangıçta 2 kopya çift zincirli hedef DNA bulunan bir örnekte %100 verimle 12 PCR döngüsü sonunda kaç kopya oluşacağını adım adım hesaplayınız. Ayrıca başlangıçta 1 kopya varken 20 döngü sonunda kaç kopya oluşacağını hesaplayarak PCR'nin tanıdaki yüksek duyarlılığını yorumlayınız.
-= Formül: N = N₀ × 2ⁿ. İlk hesap: N₀ = 2, n = 12; 2¹² = 4.096; N = 2 × 4.096 = 8.192 kopya. İkinci hesap: N₀ = 1, n = 20; N = 1 × 2²⁰ = 1.048.576 kopya. Yorum: Her döngüde miktar ikiye katlandığı (üstel artış) için örnekteki tek bir patojen DNA molekülü bile kısa sürede bir milyondan fazla kopyaya çıkarak saptanabilir düzeye ulaşır. Puanlama ölçütü (10 puan): Formül 2 puan, 8.192 hesabı 3 puan, 1.048.576 hesabı 3 puan, duyarlılık yorumu 2 puan.
+= Formül: N = N₀ × 2ⁿ. İlk hesap: N₀ = 2, n = 12; 2¹² = 4.096; N = 2 × 4.096 = 8.192 kopya. İkinci hesap: N₀ = 1, n = 20; N = 1 × 2²⁰ = 1.048.576 kopya. Yorum: Her döngüde miktar ikiye katlandığı (üstel artış) için örnekteki tek bir patojen DNA molekülü bile kısa sürede bir milyondan fazla kopyaya çıkarak saptanabilir düzeye ulaşır. Puanlama ölçütü (10 puan): Formül 2 puan, 8.192 hesabı 3 puan, 1.048.576 hesabı 3 puan, duyarlılık yorumu 2 puan. {{neden: PCR üstel çoğalma formülünü yaz ¦  ¦ Döngü sayısına göre çoğalma katsayısını bul ¦ Çoğalma katsayısını başlangıç kopya sayısıyla çarp ¦  ¦ Yeni başlangıç kopyası ve döngü sayısını formülde yerine koy}}
 > 2¹⁰ = 1.024 değerini referans almak 2¹² = 4.096 ve 2²⁰ = 1.048.576 hesaplarını hatasız yapmayı kolaylaştırır.
 
 ? klasik
@@ -285,7 +285,7 @@ Adli bir saldırı olgusunda acil servise getirilen hastadan alınan biyolojik �
 
 ? klasik
 Doğrusal yapıda 5.000 baz çifti uzunluğundaki bir DNA molekülü, bir restriksiyon enzimi tarafından 1.200 ve 3.500. baz çifti konumlarından kesiliyor. (a) Kaç parça oluşur ve her parçanın uzunluğu kaç baz çiftidir? (b) Agaroz jel elektroforezinde kuyucuktan (katottan) anoda doğru bant dizilimini yazınız. (c) 4 bazlık ve 6 bazlık tanıma dizilerinin rastgele DNA'da ortalama kesim sıklığını hesaplayınız.
-= (a) Doğrusal DNA'da k = 2 kesim noktası k + 1 = 3 parça oluşturur: 0–1.200 arası 1.200 bç; 1.200–3.500 arası 2.300 bç; 3.500–5.000 arası 1.500 bç (toplam 1.200 + 2.300 + 1.500 = 5.000 bç). (b) Büyük parça kuyucuğa yakın, küçük parça anoda yakın olacağından kuyucuktan anoda doğru sıra: 2.300 bç → 1.500 bç → 1.200 bç. (c) 4 bazlık dizi: 4⁴ = 256 bç'de bir; 6 bazlık dizi: 4⁶ = 4.096 bç'de bir. Puanlama ölçütü (10 puan): Parça sayısı ve uzunlukları 4 puan, jel bant sırası 3 puan, 256 ve 4.096 hesapları 3 puan.
+= (a) Doğrusal DNA'da k = 2 kesim noktası k + 1 = 3 parça oluşturur: 0–1.200 arası 1.200 bç; 1.200–3.500 arası 2.300 bç; 3.500–5.000 arası 1.500 bç (toplam 1.200 + 2.300 + 1.500 = 5.000 bç). (b) Büyük parça kuyucuğa yakın, küçük parça anoda yakın olacağından kuyucuktan anoda doğru sıra: 2.300 bç → 1.500 bç → 1.200 bç. (c) 4 bazlık dizi: 4⁴ = 256 bç'de bir; 6 bazlık dizi: 4⁶ = 4.096 bç'de bir. Puanlama ölçütü (10 puan): Parça sayısı ve uzunlukları 4 puan, jel bant sırası 3 puan, 256 ve 4.096 hesapları 3 puan. {{neden: Dört olası baz için tanıma dizisi uzunluğunu üs olarak yaz ¦ Altı bazlık dizi için aynı olasılık kuralını uygula}}
 > Doğrusal DNA (k + 1 parça) ile halkasal plazmit (k parça) ayrımının karıştırılmaması bu tip sorularda belirleyicidir.
 
 ? klasik

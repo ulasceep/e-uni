@@ -169,7 +169,7 @@ Bir çekme çubuğu 100 MPa eksenel gerilme taşıyor ve eksene 30° eğik bir k
 * −200μ
 - 200μ
 - 0
-> ε_y = (2ε_b + 2ε_c − ε_a)/3 = (200 − 400 − 400)/3.
+> ε_y = (2ε_b + 2ε_c − ε_a)/3 = (200 − 400 − 400)/3. {{neden: Delta rozet dönüşüm bağıntısında ölçülen şekil değiştirmeleri yerine koy}}
 
 ? coktan
 Hangi gerilme hâlinin Mohr çemberi tek bir noktaya dönüşür?
@@ -191,13 +191,13 @@ Gerinim ölçer okumalarından gerilme hesaplanırken düzlem gerilmede hangi ba
 
 ? klasik
 Dönüşüm denklemlerinden yola çıkarak asal doğrultuları (tan 2θ_p) ve asal gerilmeleri türetiniz; asal düzlemlerde kayma gerilmesinin sıfır olduğunu gösteriniz.
-= σ_x′(θ) = σ_ort + ((σ_x − σ_y)/2)cos 2θ + τ_xy sin 2θ. Uç değer için dσ_x′/dθ = −(σ_x − σ_y) sin 2θ + 2τ_xy cos 2θ = 0 ⇒ **tan 2θ_p = 2τ_xy/(σ_x − σ_y)**. Bu ifade tam olarak **2τ_x′y′ = 0** koşuludur (τ_x′y′ = −((σ_x − σ_y)/2)sin 2θ + τ_xy cos 2θ) ⇒ asal düzlemlerde kayma sıfırdır. cos 2θ_p = ±((σ_x − σ_y)/2)/R, sin 2θ_p = ±τ_xy/R yerine konursa **σ_1,2 = σ_ort ± R**, R = √[((σ_x − σ_y)/2)² + τ_xy²]. Puanlama: türev 2, tan 2θ_p 1, kayma sıfır 2, σ_1,2 2.
+= σ_x′(θ) = σ_ort + ((σ_x − σ_y)/2)cos 2θ + τ_xy sin 2θ. Uç değer için dσ_x′/dθ = −(σ_x − σ_y) sin 2θ + 2τ_xy cos 2θ = 0 ⇒ **tan 2θ_p = 2τ_xy/(σ_x − σ_y)**. Bu ifade tam olarak **2τ_x′y′ = 0** koşuludur (τ_x′y′ = −((σ_x − σ_y)/2)sin 2θ + τ_xy cos 2θ) ⇒ asal düzlemlerde kayma sıfırdır. cos 2θ_p = ±((σ_x − σ_y)/2)/R, sin 2θ_p = ±τ_xy/R yerine konursa **σ_1,2 = σ_ort ± R**, R = √[((σ_x − σ_y)/2)² + τ_xy²]. Puanlama: türev 2, tan 2θ_p 1, kayma sıfır 2, σ_1,2 2. {{neden: Normal gerilme dönüşüm denklemini yaz ¦ Uç değer için θ değişkenine göre türev alıp sıfıra eşitle ¦ Sinüs ve kosinüs terimlerini oranlayarak tan 2θ_p ifadesini çek ¦ Türev ifadesinin kayma gerilmesi dönüşüm denkleminin iki katı olduğunu gör ¦ Türev sıfır olduğundan asal düzlemlerde kayma gerilmesinin sıfır olduğunu çıkar ¦ Asal açı trigonometrik değerlerini dönüşüm denkleminde yerine koyarak σ_1,2 elde et}}
 > Aynı yöntem dτ/dθ = 0 ile τ_max'ı verir.
 
 ? klasik
 Delta rozet (0°, 60°, 120°) okumaları ε_a = 400μ, ε_b = 100μ, ε_c = −200μ'dir. ε_x, ε_y, γ_xy ve asal şekil değiştirmeleri bulunuz.
-= ε_θ = ε_x cos²θ + ε_y sin²θ + γ_xy sin θ cos θ. θ = 0: **ε_x = 400μ**. θ = 60°: 100 = 0,25ε_x + 0,75ε_y + 0,433γ; θ = 120°: −200 = 0,25ε_x + 0,75ε_y − 0,433γ. Toplam: −100 = 0,5·400 + 1,5ε_y ⇒ **ε_y = −200μ**. Fark: 300 = 0,866γ ⇒ **γ_xy ≈ 346,4μ**. ε_ort = 100μ; R = √(300² + 173,2²) ≈ 346,4μ ⇒ **ε₁ ≈ 446μ**, **ε₂ ≈ −246μ**. Puanlama: denklemler 2, ε_y 2, γ_xy 1, asal 2.
-> Formül kontrolü: ε_y = (2ε_b + 2ε_c − ε_a)/3 = −200μ ✓.
+= ε_θ = ε_x cos²θ + ε_y sin²θ + γ_xy sin θ cos θ. θ = 0: **ε_x = 400μ**. θ = 60°: 100 = 0,25ε_x + 0,75ε_y + 0,433γ; θ = 120°: −200 = 0,25ε_x + 0,75ε_y − 0,433γ. Toplam: −100 = 0,5·400 + 1,5ε_y ⇒ **ε_y = −200μ**. Fark: 300 = 0,866γ ⇒ **γ_xy ≈ 346,4μ**. ε_ort = 100μ; R = √(300² + 173,2²) ≈ 346,4μ ⇒ **ε₁ ≈ 446μ**, **ε₂ ≈ −246μ**. Puanlama: denklemler 2, ε_y 2, γ_xy 1, asal 2. {{neden: Rozet dönüşüm denkleminde sıfır derece için ε_x değerini doğrudan oku ¦ Altmış derece açısı ve okunan değerle ikinci denklemi kur ¦ Yüz yirmi derece açısı ve okunan değerle üçüncü denklemi kur ¦ İkinci ve üçüncü denklemleri taraf tarafa toplayarak γ terimini yok et ¦ Toplam denkleminden ε_y bilinmeyenini çek ¦ İkinci denklemden üçüncü denklemi çıkararak ε_x ve ε_y terimlerini yok et ¦ Fark denkleminden γ_xy kayma şekil değiştirmesini çek ¦ ε_x ve ε_y değerlerinin aritmetik ortalamasını al ¦ Mohr çemberi yarıçapı R değerini şekil değiştirme bileşenlerinden belirle ¦ Ortalama değere R ekleyip çıkararak asal şekil değiştirmeleri elde et}}
+> Formül kontrolü: ε_y = (2ε_b + 2ε_c − ε_a)/3 = −200μ ✓. {{neden: Delta rozet için hazır ε_y bağıntısıyla önceki sonucu doğrula}}
 
 ? klasik
 İki eksenli çekmede (σ₁ = 80 MPa, σ₂ = 30 MPa, σ₃ = 0) düzlem içi ve mutlak en büyük kayma gerilmelerini bulunuz; hangi düzlemlerde oluştuklarını açıklayınız. Basınçlı kaplar açısından önemini belirtiniz.
@@ -206,35 +206,35 @@ Delta rozet (0°, 60°, 120°) okumaları ε_a = 400μ, ε_b = 100μ, ε_c = −
 
 ? klasik
 Bir milde (d = 40 mm) 500 N·m burulma momenti ve 50 kN eksenel çekme kuvveti birlikte etkiyor. Yüzeydeki bir noktada asal gerilmeleri ve en büyük kayma gerilmesini bulunuz.
-= τ = 16T/(πd³) = 16·500 000/(π·64 000) ≈ **39,8 MPa**. σ = P/A = 50 000/(π·400) ≈ **39,8 MPa** (A = 1256,6 mm²). σ_x = 39,8, σ_y = 0, τ_xy = 39,8. σ_ort = 19,9; R = √(19,9² + 39,8²) ≈ **44,5 MPa**. **σ₁ ≈ 64,4 MPa**, **σ₂ ≈ −24,6 MPa**, **τ_max ≈ 44,5 MPa**; tan 2θ_p = 2·39,8/39,8 = 2 ⇒ θ_p ≈ 31,7°. Puanlama: τ 2, σ 1, R 2, sonuçlar 2.
+= τ = 16T/(πd³) = 16·500 000/(π·64 000) ≈ **39,8 MPa**. σ = P/A = 50 000/(π·400) ≈ **39,8 MPa** (A = 1256,6 mm²). σ_x = 39,8, σ_y = 0, τ_xy = 39,8. σ_ort = 19,9; R = √(19,9² + 39,8²) ≈ **44,5 MPa**. **σ₁ ≈ 64,4 MPa**, **σ₂ ≈ −24,6 MPa**, **τ_max ≈ 44,5 MPa**; tan 2θ_p = 2·39,8/39,8 = 2 ⇒ θ_p ≈ 31,7°. Puanlama: τ 2, σ 1, R 2, sonuçlar 2. {{neden: Dolu dairesel milde burulma kayma gerilmesi formülünü uygula ¦ Eksenel kuvveti kesit alanına bölerek normal gerilmeyi bul ¦ Yüzeydeki düzlem gerilme bileşenlerini eksen takımına yerleştir ¦ σ_x ve σ_y değerlerinin ortalamasını al ¦ Mohr çemberi yarıçapı R değerini gerilme bileşenlerinden bul ¦ Ortalama gerilmeye R ekleyip çıkararak asal gerilmeleri ve τ_max değerini yaz ¦ Asal doğrultu açısı için tan 2θ_p bağıntısını kullan ¦ Arktanjant alıp ikiye bölerek θ_p açısını bul}}
 > Birleşik yüklemeler 11. haftada ayrıntılı işlenir.
 
 ? klasik
 Bir noktada iki farklı eksen takımında gerilmeler ölçülmüştür. Birinci takımda σ_x = 80, σ_y = −40 MPa'dır. İkinci takımda σ_x′ = 76 ve σ_y′ = −36 MPa ölçülmüştür. Ölçümler tutarlı mıdır? τ_xy = 30 MPa ise ikinci takımdaki kayma gerilmesinin büyüklüğünü bulunuz.
-= Değişmez: σ_x + σ_y = 40 ve σ_x′ + σ_y′ = 40 ⇒ **tutarlı** ✓. İkinci değişmez: σ_xσ_y − τ_xy² = σ_x′σ_y′ − τ_x′y′² ⇒ 80·(−40) − 900 = −4100 = 76·(−36) − τ′² = −2736 − τ′² ⇒ τ′² = 1364 ⇒ **|τ_x′y′| ≈ 36,9 MPa** (θ = 30° dönüşümle bulunan −37,0 MPa ile uyumlu). Puanlama: birinci değişmez 2, ikinci değişmez 3, sonuç 2.
+= Değişmez: σ_x + σ_y = 40 ve σ_x′ + σ_y′ = 40 ⇒ **tutarlı** ✓. İkinci değişmez: σ_xσ_y − τ_xy² = σ_x′σ_y′ − τ_x′y′² ⇒ 80·(−40) − 900 = −4100 = 76·(−36) − τ′² = −2736 − τ′² ⇒ τ′² = 1364 ⇒ **|τ_x′y′| ≈ 36,9 MPa** (θ = 30° dönüşümle bulunan −37,0 MPa ile uyumlu). Puanlama: birinci değişmez 2, ikinci değişmez 3, sonuç 2. {{neden: Birinci gerilme değişmezini iki eksen takımında karşılaştır ¦ Toplamlar eşit çıktığı için ölçümlerin tutarlı olduğunu doğrula ¦ İkinci gerilme değişmezinin iki eksen takımında eşitliğini yaz ¦ Verilen gerilme bileşenlerini ikinci değişmez eşitliğinde yerine koy ¦ Denklemden ikinci takımdaki kayma gerilmesinin karesini çek ¦ Karekök alarak kayma gerilmesinin büyüklüğünü elde et}}
 > Değişmezler ölçüm hatalarını yakalamanın kolay yoludur.
 
 ? klasik
 Kalınlığı küçük bir çelik levhada (E = 200 GPa, ν = 0,3) σ_x = 100 MPa, σ_y = 50 MPa, τ_xy = 0 gerilmeleri vardır. Levha düzlemindeki x, y ve 45° doğrultularındaki şekil değiştirmeleri ve kalınlık şekil değiştirmesini bulunuz.
-= Hooke: ε_x = (σ_x − νσ_y)/E = (100 − 15)/200 000 = **425μ**; ε_y = (50 − 30)/200 000 = **100μ**; ε_z = −ν(σ_x + σ_y)/E = −0,3·150/200 000 = **−225μ**; γ_xy = 0. 45° doğrultusu: ε_45 = (ε_x + ε_y)/2 + ((ε_x − ε_y)/2)cos 90° + 0 = **262,5μ**. Puanlama: ε_x 2, ε_y 2, ε_z 2, ε_45 1.
+= Hooke: ε_x = (σ_x − νσ_y)/E = (100 − 15)/200 000 = **425μ**; ε_y = (50 − 30)/200 000 = **100μ**; ε_z = −ν(σ_x + σ_y)/E = −0,3·150/200 000 = **−225μ**; γ_xy = 0. 45° doğrultusu: ε_45 = (ε_x + ε_y)/2 + ((ε_x − ε_y)/2)cos 90° + 0 = **262,5μ**. Puanlama: ε_x 2, ε_y 2, ε_z 2, ε_45 1. {{neden: Düzlem gerilme Hooke yasasıyla x doğrultusu şekil değiştirmesini bul ¦ Düzlem gerilme Hooke yasasıyla y doğrultusu şekil değiştirmesini bul ¦ Poisson etkisiyle kalınlık doğrultusundaki ε_z şekil değiştirmesini bul ¦ Kayma gerilmesi sıfır olduğundan γ_xy değerinin sıfır olduğunu yaz ¦ Şekil değiştirme dönüşüm denkleminde kırk beş dereceyi yerine koy}}
 > Kalınlık azalması ölçülerek de gerilmeler tahmin edilebilir.
 
 ? klasik
 Bir kirişin gövdesindeki bir noktada eğilmeden σ_x = −40 MPa ve kaymadan τ_xy = 15 MPa vardır (σ_y = 0). Asal gerilmeleri ve en büyük kayma gerilmesini bulunuz; sonucu yorumlayınız.
-= σ_ort = −20 MPa; R = √(20² + 15²) = **25 MPa**. **σ₁ = −20 + 25 = 5 MPa** (çekme), **σ₂ = −20 − 25 = −45 MPa**, **τ_max = 25 MPa**. tan 2θ_p = 2·15/(−40) = −0,75. Yorum: noktada yalnız basma eğilme gerilmesi olsa da kayma nedeniyle eğik bir doğrultuda **küçük bir asal çekme** oluşur; betonarme kirişlerde mesnet yakınındaki **eğik (kesme) çatlakları** bu asal çekmeden kaynaklanır. Puanlama: σ_ort ve R 2, asal 2, τ_max 1, yorum 2.
+= σ_ort = −20 MPa; R = √(20² + 15²) = **25 MPa**. **σ₁ = −20 + 25 = 5 MPa** (çekme), **σ₂ = −20 − 25 = −45 MPa**, **τ_max = 25 MPa**. tan 2θ_p = 2·15/(−40) = −0,75. Yorum: noktada yalnız basma eğilme gerilmesi olsa da kayma nedeniyle eğik bir doğrultuda **küçük bir asal çekme** oluşur; betonarme kirişlerde mesnet yakınındaki **eğik (kesme) çatlakları** bu asal çekmeden kaynaklanır. Puanlama: σ_ort ve R 2, asal 2, τ_max 1, yorum 2. {{neden: σ_x ve σ_y değerlerinin aritmetik ortalamasını al ¦ Mohr çemberi yarıçapı R değerini gerilme bileşenlerinden bul ¦ Ortalama gerilmeye R ekleyip çıkararak asal gerilmeleri ve τ_max değerini yaz ¦ Asal düzlem açısı için tan 2θ_p bağıntısını kullan}}
 > Kayma gerilmesi, kesitte hiç çekme olmasa bile asal çekme üretir.
 
 ? klasik
 σ_x = 60 MPa, σ_y = 120 MPa, τ_xy = 0 olan bir eleman 45° döndürülüyor. Yeni yüzlerdeki gerilmeleri bulunuz ve Mohr çemberi üzerinde gösteriniz.
-= σ_ort = 90, (σ_x − σ_y)/2 = −30, 2θ = 90°. σ_x′ = 90 + (−30)·0 + 0 = **90 MPa**; σ_y′ = **90 MPa**; τ_x′y′ = −(−30)·1 + 0 = **30 MPa**. Mohr çemberi: merkez (90, 0), R = 30; X(60, 0) ve Y(120, 0) yatay çapın uçlarıdır (asal noktalar). 90° döndürülünce çemberin en üst/en alt noktası, yani **τ_max = 30 MPa** ve σ = σ_ort = 90 MPa elde edilir. Puanlama: σ_x′, σ_y′ 2, τ_x′y′ 2, Mohr gösterimi 3.
+= σ_ort = 90, (σ_x − σ_y)/2 = −30, 2θ = 90°. σ_x′ = 90 + (−30)·0 + 0 = **90 MPa**; σ_y′ = **90 MPa**; τ_x′y′ = −(−30)·1 + 0 = **30 MPa**. Mohr çemberi: merkez (90, 0), R = 30; X(60, 0) ve Y(120, 0) yatay çapın uçlarıdır (asal noktalar). 90° döndürülünce çemberin en üst/en alt noktası, yani **τ_max = 30 MPa** ve σ = σ_ort = 90 MPa elde edilir. Puanlama: σ_x′, σ_y′ 2, τ_x′y′ 2, Mohr gösterimi 3. {{neden: Dönüşüm denklemi için ortalama gerilme, yarı fark ve çift açıyı belirle ¦ Normal gerilme dönüşüm denkleminde verilen değerleri yerine koy ¦ Birinci değişmezden veya dönüşümden σ_y′ gerilmesini yaz ¦ Kayma gerilmesi dönüşüm denkleminde verilen değerleri yerine koy}}
 > Asal eksenlerden 45° döndürmek her zaman τ_max düzlemlerini verir.
 
 ? klasik
 Gerilme dönüşümünde birinci ve ikinci değişmezleri yazınız. Bu değişmezlerin asal gerilmelerle ilişkisini gösteriniz.
-= **I₁ = σ_x + σ_y** ve **I₂ = σ_xσ_y − τ_xy²** her eksen takımında aynı kalır. Asal eksenlerde τ = 0 olduğundan **I₁ = σ₁ + σ₂**, **I₂ = σ₁σ₂**. Dolayısıyla asal gerilmeler **σ² − I₁σ + I₂ = 0** denkleminin kökleridir: σ = I₁/2 ± √(I₁²/4 − I₂) = σ_ort ± √[((σ_x − σ_y)/2)² + τ_xy²] — Mohr çemberinin verdiği sonuçla aynı. Bu ilişki, ölçümlerin tutarlılık kontrolünde ve üç boyutlu gerilme hâlinde (özdeğer problemi) kullanılır. Puanlama: değişmezler 2, asal ilişki 2, karakteristik denklem 2, kullanım 1.
+= **I₁ = σ_x + σ_y** ve **I₂ = σ_xσ_y − τ_xy²** her eksen takımında aynı kalır. Asal eksenlerde τ = 0 olduğundan **I₁ = σ₁ + σ₂**, **I₂ = σ₁σ₂**. Dolayısıyla asal gerilmeler **σ² − I₁σ + I₂ = 0** denkleminin kökleridir: σ = I₁/2 ± √(I₁²/4 − I₂) = σ_ort ± √[((σ_x − σ_y)/2)² + τ_xy²] — Mohr çemberinin verdiği sonuçla aynı. Bu ilişki, ölçümlerin tutarlılık kontrolünde ve üç boyutlu gerilme hâlinde (özdeğer problemi) kullanılır. Puanlama: değişmezler 2, asal ilişki 2, karakteristik denklem 2, kullanım 1. {{neden: Eksen dönüşümünde değişmeyen I₁ ve I₂ gerilme değişmezlerini tanımla ¦ Asal düzlemlerde kayma sıfır olduğundan değişmezleri asal gerilmeler cinsinden yaz}}
 > Üç boyutta üç değişmez vardır.
 
 ? klasik
 Bir çelik levhaya (E = 200 GPa, ν = 0,3) x ve y doğrultularında gerinim ölçer yapıştırılmıştır; ε_x = 600μ, ε_y = −200μ okunuyor. Bu eksenlerde kayma olmadığını bildiğimize göre σ_x ve σ_y gerilmelerini, en büyük kayma gerilmesini bulunuz.
-= Düzlem gerilme Hooke: σ_x = E(ε_x + νε_y)/(1 − ν²) = 200 000·(600 − 60)×10⁻⁶/0,91 ≈ **118,7 MPa**; σ_y = E(ε_y + νε_x)/(1 − ν²) = 200 000·(−200 + 180)×10⁻⁶/0,91 ≈ **−4,4 MPa**. τ_xy = 0 olduğundan bunlar asal gerilmelerdir. τ_max = (118,7 + 4,4)/2 ≈ **61,5 MPa**. Kontrol: G = E/(2(1 + ν)) ≈ 76,9 GPa; γ_max = ε₁ − ε₂ = 800μ ⇒ τ_max = Gγ_max ≈ 61,5 MPa ✓. Puanlama: σ_x 2, σ_y 2, τ_max 2, kontrol 1.
+= Düzlem gerilme Hooke: σ_x = E(ε_x + νε_y)/(1 − ν²) = 200 000·(600 − 60)×10⁻⁶/0,91 ≈ **118,7 MPa**; σ_y = E(ε_y + νε_x)/(1 − ν²) = 200 000·(−200 + 180)×10⁻⁶/0,91 ≈ **−4,4 MPa**. τ_xy = 0 olduğundan bunlar asal gerilmelerdir. τ_max = (118,7 + 4,4)/2 ≈ **61,5 MPa**. Kontrol: G = E/(2(1 + ν)) ≈ 76,9 GPa; γ_max = ε₁ − ε₂ = 800μ ⇒ τ_max = Gγ_max ≈ 61,5 MPa ✓. Puanlama: σ_x 2, σ_y 2, τ_max 2, kontrol 1. {{neden: Düzlem gerilme ters Hooke bağıntısıyla σ_x gerilmesini bul ¦ Düzlem gerilme ters Hooke bağıntısıyla σ_y gerilmesini bul ¦ Kayma gerilmesi olmadığı için σ_x ve σ_y değerlerinin asal olduğunu belirt ¦ Asal gerilmelerin yarı farkıyla düzlem içi τ_max değerini bul ¦ Elastisite modülü ve Poisson oranından kayma modülü G değerini bul ¦ Asal şekil değiştirmelerin farkıyla en büyük kayma şekil değiştirmesini bul ¦ Kayma Hooke yasasıyla τ_max değerini doğrulayarak kontrol et}}
 > ε_y negatif olsa da σ_y yalnızca küçük bir basmadır.

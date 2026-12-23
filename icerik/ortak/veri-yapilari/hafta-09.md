@@ -205,7 +205,7 @@ Aynı BST'de (8, 3, 10, 1, 6, 14, 4, 7, 13) 12'nin tabanı (12'den küçük veya
 * 10
 - 14
 - 7
-> 10 ≤ 12 < 13.
+> 10 ≤ 12 < 13. {{neden: Aranan değerden küçük veya eşit en büyük düğümü seç}}
 
 ? coktan
 3 farklı anahtarla kaç farklı BST oluşturulabilir?

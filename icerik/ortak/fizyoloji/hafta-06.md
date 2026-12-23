@@ -189,7 +189,7 @@ Heparin ve varfarinin etki mekanizmalarını, izlem testlerini, antidotlarını 
 
 ? klasik
 Bir hastanın lökosit sayısı 3.200/µL, segmentli nötrofil %15, çomak nötrofil %5'tir. Mutlak nötrofil sayısını hesaplayınız, yorumlayınız ve üç hemşirelik önlemi yazınız.
-= MNS = 3.200 × (0,15 + 0,05) = 3.200 × 0,20 = 640/µL. Normalin belirgin altındadır (nötropeni); enfeksiyon riski yüksektir, ancak 500/µL'nin altındaki ağır nötropeni sınırına ulaşmamıştır. Önlemler: el hijyeni ve hastayla temas eden herkesin el hijyenine uyması; mümkünse tek kişilik oda ve ziyaretçi kısıtlaması, enfeksiyonu olan kişilerden uzak tutma; vücut sıcaklığının düzenli izlenmesi ve ateşin hemen bildirilmesi (inflamasyon bulguları silik olabilir); invaziv girişimlerde asepsi. Puanlama: hesap 3, yorum 2, üç önlem × 1,5 = 4,5, toplam 9,5 puan.
+= MNS = 3.200 × (0,15 + 0,05) = 3.200 × 0,20 = 640/µL. Normalin belirgin altındadır (nötropeni); enfeksiyon riski yüksektir, ancak 500/µL'nin altındaki ağır nötropeni sınırına ulaşmamıştır. Önlemler: el hijyeni ve hastayla temas eden herkesin el hijyenine uyması; mümkünse tek kişilik oda ve ziyaretçi kısıtlaması, enfeksiyonu olan kişilerden uzak tutma; vücut sıcaklığının düzenli izlenmesi ve ateşin hemen bildirilmesi (inflamasyon bulguları silik olabilir); invaziv girişimlerde asepsi. Puanlama: hesap 3, yorum 2, üç önlem × 1,5 = 4,5, toplam 9,5 puan. {{neden: Lökosit sayısını segmentli ve çomak nötrofil yüzdelerinin toplamıyla çarp}}
 > Nötropenik hastada ateş çoğu zaman enfeksiyonun tek bulgusudur.
 
 ? klasik

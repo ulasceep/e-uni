@@ -241,7 +241,7 @@ n elemanlı bir dizide kabarcık sıralama (erken çıkışsız) toplam kaç kar
 - n − 1
 - n²
 - log₂n
-> (n − 1) + (n − 2) + … + 1 = n(n − 1)/2.
+> (n − 1) + (n − 2) + … + 1 = n(n − 1)/2. {{neden: Her geçişteki karşılaştırma sayılarını ardışık toplam formülüyle topla}}
 
 ? coktan
 Bir fonksiyonda `void f(int a[]) { printf("%zu", sizeof(a)); }` yazılırsa 64 bit bir sistemde ne yazdırılır (main'de 10 elemanlı int dizisi gönderildiğinde)?

@@ -126,7 +126,7 @@ Generasyon süresi 20 dakika olan bir bakteriden başlangıçta 100 hücre vard�
 - 3200
 * 6400
 - 12 800
-> n = 120 / 20 = 6 generasyon; N = 100 × 2⁶ = 6400. 600, sayının üstel değil doğrusal arttığı varsayılarak yapılan yaygın hatadır.
+> n = 120 / 20 = 6 generasyon; N = 100 × 2⁶ = 6400. 600, sayının üstel değil doğrusal arttığı varsayılarak yapılan yaygın hatadır. {{neden: Toplam süreyi dakikaya çevirip generasyon süresine böl ¦ Üstel büyüme formülüne başlangıç sayısını ve generasyon sayısını yerleştir}}
 
 ? coktan
 Direnç plazmidlerinin bakteriler arasında seks pilusu aracılığıyla doğrudan temasla aktarılmasına ne ad verilir?
@@ -177,7 +177,7 @@ Buzdolabı sıcaklığında da üreyebildiği için soğukta saklanan gıdalarla
 ? klasik
 Generasyon süresi 30 dakika olan bir bakteriden bir hücre, uygun koşullarda 5 saat sonunda kaç hücreye ulaşır? Hesaplamayı gösteriniz ve sonucun klinik örneklerin saklanmasıyla ilişkisini açıklayınız.
 = Generasyon sayısı n = 300 dakika / 30 dakika = 10. N = N₀ × 2ⁿ = 1 × 2¹⁰ = 1024 hücre. Bakteri sayısı üstel arttığı için oda sıcaklığında bekleyen bir örnekte (ör. idrar) az sayıdaki bakteri kısa sürede çok yüksek sayılara ulaşabilir; bu da yanlış pozitif kültür sonucuna ve gereksiz tedaviye yol açar. Bu nedenle örnekler hemen gönderilmeli ya da türüne uygun koşulda saklanmalıdır.
-= Puanlama (10 puan): Generasyon sayısı 3, formül ve sonuç 4, klinik yorum 3 puan.
+= Puanlama (10 puan): Generasyon sayısı 3, formül ve sonuç 4, klinik yorum 3 puan. {{neden: Toplam süreyi dakikaya çevirip generasyon süresine böl ¦ Başlangıç hücresi ve generasyon sayısını üstel üreme formülüne yerleştir}}
 > Üstel artışın doğrusal artışla karıştırılmaması beklenir.
 
 ? klasik
@@ -243,7 +243,7 @@ Tek bir bakteri hücresi, generasyon süresi 20 dakika ise 3 saat sonunda uygun 
 - 256
 * 512
 - 1024
-> 180 / 20 = 9 generasyon; 2⁹ = 512. 9, generasyon sayısının hücre sayısıyla karıştırılmasından kaynaklanan yanlış cevaptır.
+> 180 / 20 = 9 generasyon; 2⁹ = 512. 9, generasyon sayısının hücre sayısıyla karıştırılmasından kaynaklanan yanlış cevaptır. {{neden: Toplam süreyi dakikaya çevirip generasyon süresine böl ¦ Başlangıçtaki tek hücre için üstel üreme formülünü uygula}}
 
 ? dy
 Clostridioides difficile ile enfekte bir hastanın bakımından sonra alkol bazlı el antiseptiği kullanmak, eldeki sporları uzaklaştırmak için yeterlidir.
@@ -291,7 +291,7 @@ Bir öğrenci "Kaynatılan aletler sterildir" diyor. Bu ifadeyi bakteri yapısı
 ? klasik
 Bir hastanın idrar örneği alındıktan sonra 4 saat oda sıcaklığında bekletilmiştir. Örnekte başlangıçta 1000 bakteri bulunduğunu ve generasyon süresinin 40 dakika olduğunu varsayarak bekleme sonundaki bakteri sayısını hesaplayınız ve sonucu yorumlayınız.
 = n = 240 / 40 = 6 generasyon. N = 1000 × 2⁶ = 1000 × 64 = 64 000 bakteri. Bekleme sırasında bakteri sayısı 64 kat artmıştır. Kültürde koloni sayısı yapay olarak yüksek çıkar ve enfeksiyon olmayan bir hastada yanlış pozitif sonuç, gereksiz antibiyotik kullanımı ve direnç gelişimine katkı ortaya çıkabilir. İdrar hemen gönderilmeli, gecikecekse buzdolabında saklanmalıdır.
-= Puanlama (10 puan): Generasyon sayısı 2, doğru sonuç 4, klinik yorum ve doğru uygulama 4 puan.
+= Puanlama (10 puan): Generasyon sayısı 2, doğru sonuç 4, klinik yorum ve doğru uygulama 4 puan. {{neden: Bekleme süresini dakikaya çevirip generasyon süresine böl ¦ Başlangıç bakteri sayısını ve generasyon sayısını üstel üreme formülüne yerleştir}}
 > Hesaplamanın üstel artışa göre yapılması gerekir.
 
 ? klasik

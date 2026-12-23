@@ -36,7 +36,7 @@ p ∧ q hangi durumda doğrudur?
 - 9
 * 8
 - 16
-> 2³ = 8.
+> 2³ = 8. {{neden: Her önermenin iki değeri olduğundan satır sayısı üssel artar}}
 
 ? coktan
 ¬(p ∧ q) ifadesinin De Morgan kuralına göre denki hangisidir?
@@ -88,12 +88,12 @@ p: "Yağmur yağıyor", q: "Şemsiye alırım" olsun. Şu ifadeleri Türkçeye �
 
 ? klasik
 p ∨ ¬p, p ∧ ¬p ve p → q ifadelerinin her birinin totoloji, çelişki veya olumsallık olduğunu doğruluk tablosuyla gösteriniz.
-= p ∨ ¬p: p = D → D, p = Y → D ⇒ totoloji. p ∧ ¬p: her iki durumda Y ⇒ çelişki. p → q: (D, Y) satırında Y, diğerlerinde D ⇒ olumsallık. Puanlama: her ifade 3, tanımlar 1.
+= p ∨ ¬p: p = D → D, p = Y → D ⇒ totoloji. p ∧ ¬p: her iki durumda Y ⇒ çelişki. p → q: (D, Y) satırında Y, diğerlerinde D ⇒ olumsallık. Puanlama: her ifade 3, tanımlar 1. {{neden: p'nin iki doğruluk değeri için ifadeyi dene ¦ Her satır doğru olduğundan totoloji; şimdi p ∧ ¬p'yi dene ¦ Her satır yanlış olduğundan çelişki; şimdi p → q'yu incele ¦ Hem doğru hem yanlış satır olduğundan olumsallık}}
 > Totoloji tüm satırlarda doğru, çelişki tüm satırlarda yanlıştır.
 
 ? klasik
 p → q ≡ ¬p ∨ q denkliğini doğruluk tablosuyla gösteriniz.
-= (D, D): p → q = D, ¬p ∨ q = Y ∨ D = D. (D, Y): Y, Y ∨ Y = Y. (Y, D): D, D ∨ D = D. (Y, Y): D, D ∨ Y = D. Son sütunlar aynı ⇒ denk. Puanlama: tablo 8, sonuç 2.
+= (D, D): p → q = D, ¬p ∨ q = Y ∨ D = D. (D, Y): Y, Y ∨ Y = Y. (Y, D): D, D ∨ D = D. (Y, Y): D, D ∨ Y = D. Son sütunlar aynı ⇒ denk. Puanlama: tablo 8, sonuç 2. {{neden: Tüm doğruluk değeri çiftleri için iki ifadeyi karşılaştır ¦ Doğruluk tabloları özdeş olduğundan mantıksal denklik kurulur}}
 > Bu denklik, koşullu önermeleri sadeleştirmede en çok kullanılan kuraldır.
 
 ## orta
@@ -164,7 +164,7 @@ p → (q → r) ≡ (p ∧ q) → r denkliği doğrudur.
 
 ? klasik
 De Morgan kurallarını yazınız ve ¬(p ∨ q) ≡ ¬p ∧ ¬q kuralını doğruluk tablosuyla kanıtlayınız.
-= ¬(p ∧ q) ≡ ¬p ∨ ¬q ve ¬(p ∨ q) ≡ ¬p ∧ ¬q. Tablo: (D, D): ¬(D) = Y, Y ∧ Y = Y. (D, Y): Y, Y ∧ D = Y. (Y, D): Y, D ∧ Y = Y. (Y, Y): ¬(Y) = D, D ∧ D = D. Sütunlar aynı. Puanlama: kurallar 2, tablo 7, sonuç 1.
+= ¬(p ∧ q) ≡ ¬p ∨ ¬q ve ¬(p ∨ q) ≡ ¬p ∧ ¬q. Tablo: (D, D): ¬(D) = Y, Y ∧ Y = Y. (D, Y): Y, Y ∧ D = Y. (Y, D): Y, D ∧ Y = Y. (Y, Y): ¬(Y) = D, D ∧ D = D. Sütunlar aynı. Puanlama: kurallar 2, tablo 7, sonuç 1. {{neden: De Morgan kurallarını yaz ¦ Her doğruluk çiftinde sol ve sağ tarafı karşılaştır}}
 > Programlamada !(a || b) ≡ !a && !b olarak sık kullanılır.
 
 ? klasik
@@ -174,12 +174,12 @@ De Morgan kurallarını yazınız ve ¬(p ∨ q) ≡ ¬p ∧ ¬q kuralını doğ
 
 ? klasik
 (p → q) ∧ (q → r) → (p → r) ifadesinin totoloji olduğunu (geçişme / hipotetik kıyas) doğruluk tablosuyla veya akıl yürütmeyle gösteriniz.
-= Akıl yürütme: ifade ancak öncül doğru ve sonuç (p → r) yanlışsa yanlış olabilir; p → r yanlışsa p = D, r = Y. O zaman q → r'nin doğru olması için q = Y olmalı; ama p → q = D → Y = Y olur ve öncül yanlışlanır. Çelişki ⇒ ifade hiçbir zaman yanlış değildir ⇒ totoloji. (8 satırlık tablo da aynı sonucu verir.) Puanlama: yöntem 4, gerekçe 5, sonuç 1.
+= Akıl yürütme: ifade ancak öncül doğru ve sonuç (p → r) yanlışsa yanlış olabilir; p → r yanlışsa p = D, r = Y. O zaman q → r'nin doğru olması için q = Y olmalı; ama p → q = D → Y = Y olur ve öncül yanlışlanır. Çelişki ⇒ ifade hiçbir zaman yanlış değildir ⇒ totoloji. (8 satırlık tablo da aynı sonucu verir.) Puanlama: yöntem 4, gerekçe 5, sonuç 1. {{neden: p ve q değerlerini p → q'da yerine koy ¦ Öncülün hem doğru hem yanlış olması çelişki doğurur ¦ Yanlışlama varsayımı çeliştiğinden ifade daima doğrudur ¦ Her durumda doğru olan önerme totolojidir}}
 > Yanlış olabileceği tek durumu arayıp çelişki bulmak, büyük tablolardan daha hızlıdır.
 
 ? klasik
 (p → q) ∧ ¬q → ¬p (modus tollens) ifadesinin totoloji, (p → q) ∧ q → p ifadesinin ise totoloji olmadığını gösteriniz.
-= Modus tollens: yanlış olabilmesi için ¬p = Y (p = D) ve öncül D olmalı; ¬q = D ⇒ q = Y; p → q = D → Y = Y, öncül yanlışlanır ⇒ totoloji. İkinci ifade: p = Y, q = D için öncül (D ∧ D) = D, sonuç p = Y ⇒ ifade yanlış ⇒ totoloji değildir ("sonucu doğrulama" safsatası). Puanlama: modus tollens 5, karşı örnek 5.
+= Modus tollens: yanlış olabilmesi için ¬p = Y (p = D) ve öncül D olmalı; ¬q = D ⇒ q = Y; p → q = D → Y = Y, öncül yanlışlanır ⇒ totoloji. İkinci ifade: p = Y, q = D için öncül (D ∧ D) = D, sonuç p = Y ⇒ ifade yanlış ⇒ totoloji değildir ("sonucu doğrulama" safsatası). Puanlama: modus tollens 5, karşı örnek 5. {{neden: Öncülün doğru olması için ¬q doğru seçilir ¦ Değili doğru olan önermenin kendisi yanlıştır ¦ p ve q değerlerini koşul önermesinde yerine koy ¦ Yanlışlama varsayımı çeliştiğinden ifade totolojidir ¦ İfadeyi yanlış kılan bir karşı örnek seç ¦ Doğru öncülden yanlış sonuç çıktığından koşul yanlıştır ¦ Tek bir yanlış satır totoloji olmasını engeller}}
 > "Yağmur yağarsa yol ıslanır; yol ıslak ⇒ yağmur yağdı" geçersiz bir çıkarımdır.
 
 ? klasik
@@ -196,7 +196,7 @@ p ↔ q ≡ (p → q) ∧ (q → p) denkliğini doğruluk tablosuyla gösteriniz
 * 16
 - 32
 - 12
-> 2⁴ = 16.
+> 2⁴ = 16. {{neden: Her önerme için iki olasılık olduğundan üssel çarpım kuralını uygula}}
 
 ? coktan
 İki önermeli (p, q) birbirinden farklı kaç Boole fonksiyonu (doğruluk tablosu son sütunu) vardır?
@@ -270,7 +270,7 @@ Yalnızca ¬ ve ∨ bağlaçlarını kullanarak p ∧ q, p → q ve p ↔ q ifad
 
 ? klasik
 p, q, r için (p ∨ q) → r ifadesinin doğruluk tablosunu kurup kaç satırda yanlış olduğunu bulunuz.
-= Yanlış olması için p ∨ q = D ve r = Y olmalı. r = Y olan 4 satırdan p ∨ q'nun doğru olduğu 3 satır: (D, D, Y), (D, Y, Y), (Y, D, Y). Toplam 3 satırda yanlış, 5 satırda doğru. Puanlama: tablo 6, sayım 4.
+= Yanlış olması için p ∨ q = D ve r = Y olmalı. r = Y olan 4 satırdan p ∨ q'nun doğru olduğu 3 satır: (D, D, Y), (D, Y, Y), (Y, D, Y). Toplam 3 satırda yanlış, 5 satırda doğru. Puanlama: tablo 6, sayım 4. {{neden: Koşul önermesinin tek yanlış olduğu durumu yaz ¦ p veya q'dan en az birinin doğru olduğu satırları seç}}
 > Koşullu ifadenin yanlış olduğu satırları bulmak, tüm tabloyu kurmaktan hızlıdır.
 
 ? klasik

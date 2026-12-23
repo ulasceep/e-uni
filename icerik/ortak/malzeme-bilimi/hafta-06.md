@@ -45,7 +45,7 @@ Poisson oranının tanımı aşağıdakilerden hangisidir?
 - Akma dayanımının çekme dayanımına oranı
 - Son boyun ilk boya oranı
 - Gerilmenin şekil değiştirmeye oranı
-> ν = −ε_x/ε_z.
+> ν = −ε_x/ε_z. {{neden: Poisson oranının tanımını sembollerle yaz}}
 
 ? coktan
 Metallerde plastik şekil değiştirme temel olarak hangi mekanizmayla gerçekleşir?
@@ -78,12 +78,12 @@ Elastik ve plastik şekil değiştirmeyi karşılaştırınız; her birinin atom
 
 ? klasik
 10 mm çaplı çelik çubuğa 10 kN çekme kuvveti uygulanıyor. Gerilmeyi ve elastik birim şekil değiştirmeyi bulunuz (E = 207 GPa).
-= A₀ = π·10²/4 = 78,5 mm². σ = 10 000/78,5 ≈ **127 MPa**. ε = σ/E = 127/207 000 ≈ **6,15×10⁻⁴**. Puanlama: alan 2, gerilme 2, şekil değiştirme 3.
+= A₀ = π·10²/4 = 78,5 mm². σ = 10 000/78,5 ≈ **127 MPa**. ε = σ/E = 127/207 000 ≈ **6,15×10⁻⁴**. Puanlama: alan 2, gerilme 2, şekil değiştirme 3. {{neden: Dairesel kesit alanını çap cinsinden yaz ¦ Kuvveti Newton'a çevirip ilk kesit alanına böl ¦ Hooke yasasından elastik birim şekil değiştirmeyi çek}}
 > MPa = N/mm² olduğu için alan mm² ile kullanılabilir.
 
 ? klasik
 Bir numunenin ilk ölçü boyu 50 mm, kırılmadan sonraki boyu 62 mm'dir. İlk çapı 12,8 mm, kırılma kesitindeki çapı 10,7 mm'dir. % uzamayı ve % kesit daralmasını bulunuz.
-= %EL = (62 − 50)/50·100 = **%24**. %RA = (12,8² − 10,7²)/12,8²·100 ≈ **%30,1**. Puanlama: %EL 3, %RA 4.
+= %EL = (62 − 50)/50·100 = **%24**. %RA = (12,8² − 10,7²)/12,8²·100 ≈ **%30,1**. Puanlama: %EL 3, %RA 4. {{neden: Boy değişimini ilk ölçü boyuna oranlayıp yüzdesini al ¦ Daire alanları çapın karesiyle orantılı olduğundan çaplarla oranla}}
 > Alan oranı çapların karesi oranıdır.
 
 ? klasik
@@ -100,7 +100,7 @@ Rezilyans ve tokluk kavramlarını tanımlayınız; her biri için önemli oldu�
 * 0,77
 - 1,10
 - 2,76
-> Δl = σl₀/E = 276·305/110 000 ≈ 0,77 mm.
+> Δl = σl₀/E = 276·305/110 000 ≈ 0,77 mm. {{neden: Hooke yasası ile birim uzama tanımını birleştir}}
 
 ? coktan
 Çelik için E = 207 GPa ve ν = 0,30 ise kayma modülü G yaklaşık kaçtır?
@@ -109,7 +109,7 @@ Rezilyans ve tokluk kavramlarını tanımlayınız; her biri için önemli oldu�
 - 104 GPa
 - 159 GPa
 - 269 GPa
-> G = E/(2(1 + ν)) = 207/2,6 ≈ 80 GPa.
+> G = E/(2(1 + ν)) = 207/2,6 ≈ 80 GPa. {{neden: İzotropik elastik sabitler arasındaki ilişkiyi uygula}}
 
 ? coktan
 Mühendislik gerilmesi 400 MPa ve mühendislik birim şekil değiştirmesi 0,20 olan noktada (boyun vermeden önce) gerçek gerilme kaçtır?
@@ -118,7 +118,7 @@ Mühendislik gerilmesi 400 MPa ve mühendislik birim şekil değiştirmesi 0,20 
 - 440 MPa
 * 480 MPa
 - 800 MPa
-> σ_T = σ(1 + ε) = 400·1,2 = 480 MPa.
+> σ_T = σ(1 + ε) = 400·1,2 = 480 MPa. {{neden: Sabit hacim varsayımıyla gerçek gerilme dönüşümünü uygula}}
 
 ? coktan
 σ_y = 345 MPa ve E = 207 GPa olan çeliğin rezilyans modülü yaklaşık kaçtır?
@@ -127,7 +127,7 @@ Mühendislik gerilmesi 400 MPa ve mühendislik birim şekil değiştirmesi 0,20 
 * 0,29 MJ/m³
 - 0,58 MJ/m³
 - 1,67 MJ/m³
-> U_r = σ_y²/(2E) = 345²/(2·207 000) ≈ 0,29 MPa = 0,29 MJ/m³.
+> U_r = σ_y²/(2E) = 345²/(2·207 000) ≈ 0,29 MPa = 0,29 MJ/m³. {{neden: Elastik üçgen alanından rezilyans modülü formülünü uygula}}
 
 ? coktan
 Mühendislik eğrisinde çekme dayanımından sonra gerilmenin azalıyor görünmesinin nedeni nedir?
@@ -146,37 +146,37 @@ Elastisite modülü sıcaklık arttıkça genellikle azalır.
 ? dy
 Hacim sabit kabul edilirse boyun vermeye kadar gerçek şekil değiştirme ε_T = ln(1 + ε) ile bulunur.
 = doğru
-> ε_T = ln(l_i/l₀) = ln(1 + ε).
+> ε_T = ln(l_i/l₀) = ln(1 + ε). {{neden: Boy oranını mühendislik birim şekil değiştirmesi cinsinden yaz}}
 
 ? klasik
 10 mm çaplı pirinç çubukta (E = 97 GPa, ν = 0,34) çapın 2,5×10⁻³ mm azalması için gereken eksenel çekme kuvvetini bulunuz. Davranış elastiktir.
-= ε_x = Δd/d₀ = −2,5×10⁻³/10 = −2,5×10⁻⁴. ε_z = −ε_x/ν = 2,5×10⁻⁴/0,34 ≈ 7,35×10⁻⁴. σ = Eε_z = 97 000·7,35×10⁻⁴ ≈ 71,3 MPa. A₀ = 78,5 mm² ⇒ F = σA₀ ≈ **5,6×10³ N**. Puanlama: ε_x 1, ε_z 2, σ 2, F 2.
+= ε_x = Δd/d₀ = −2,5×10⁻³/10 = −2,5×10⁻⁴. ε_z = −ε_x/ν = 2,5×10⁻⁴/0,34 ≈ 7,35×10⁻⁴. σ = Eε_z = 97 000·7,35×10⁻⁴ ≈ 71,3 MPa. A₀ = 78,5 mm² ⇒ F = σA₀ ≈ **5,6×10³ N**. Puanlama: ε_x 1, ε_z 2, σ 2, F 2. {{neden: Çap azalmasını ilk çapa bölüp enine şekil değiştirmeyi yaz ¦ Poisson oranı tanımından boyuna şekil değiştirmeyi çek ¦ Hooke yasasıyla eksenel gerilmeyi yaz ¦ Dairesel kesit alanını çap cinsinden yaz ¦ Gerilmeyi ilk kesit alanıyla çarp}}
 > Poisson oranı enine ve boyuna şekil değiştirmeyi bağlar.
 
 ? klasik
 300 mm uzunluğunda, 10 mm çaplı çelik çubuğun 0,25 mm elastik uzaması için gereken kuvveti bulunuz (E = 207 GPa).
-= ε = 0,25/300 = 8,33×10⁻⁴. σ = Eε = 207 000·8,33×10⁻⁴ ≈ 172,5 MPa. F = σA₀ = 172,5·78,5 ≈ **13,5 kN**. Puanlama: ε 2, σ 2, F 3.
+= ε = 0,25/300 = 8,33×10⁻⁴. σ = Eε = 207 000·8,33×10⁻⁴ ≈ 172,5 MPa. F = σA₀ = 172,5·78,5 ≈ **13,5 kN**. Puanlama: ε 2, σ 2, F 3. {{neden: Uzamayı ilk boya bölüp birim şekil değiştirmeyi yaz ¦ Hooke yasasıyla eksenel gerilmeyi yaz ¦ Gerilmeyi dairesel kesit alanıyla çarp}}
 > Gerilmenin akma dayanımından küçük olduğu kabul edilmiştir.
 
 ? klasik
 200 mm boyundaki alüminyum çubuğa 100 MPa elastik gerilme uygulanıyor (E = 69 GPa). Uzamayı bulunuz. Aynı gerilmede aynı boydaki çelik çubuk (E = 207 GPa) ne kadar uzar?
-= Al: Δl = σl₀/E = 100·200/69 000 ≈ **0,29 mm**. Çelik: 100·200/207 000 ≈ **0,097 mm**. Çelik E'si üç kat büyük olduğu için yaklaşık üçte bir uzar. Puanlama: Al 3, çelik 3, yorum 1.
+= Al: Δl = σl₀/E = 100·200/69 000 ≈ **0,29 mm**. Çelik: 100·200/207 000 ≈ **0,097 mm**. Çelik E'si üç kat büyük olduğu için yaklaşık üçte bir uzar. Puanlama: Al 3, çelik 3, yorum 1. {{neden: Hooke yasasından alüminyumun elastik uzamasını yaz ¦ Aynı bağıntıyı çeliğin elastisite modülüyle uygula}}
 > Rijitlik E ile orantılıdır.
 
 ? klasik
 Akma dayanımı 250 MPa olan 12 mm çaplı çelik çubuğun akmadan taşıyabileceği en büyük çekme kuvvetini bulunuz.
-= A₀ = π·12²/4 = 113,1 mm². F_max = σ_y·A₀ = 250·113,1 ≈ **28,3 kN**. Puanlama: alan 3, kuvvet 4.
+= A₀ = π·12²/4 = 113,1 mm². F_max = σ_y·A₀ = 250·113,1 ≈ **28,3 kN**. Puanlama: alan 3, kuvvet 4. {{neden: Dairesel kesit alanını çap cinsinden yaz ¦ Akma dayanımını ilk kesit alanıyla çarp}}
 > Güvenlik katsayısı verilmediği için tam akma sınırı kullanılmıştır.
 
 ? klasik
 Akma dayanımı 300 MPa olan çelikten yapılacak dairesel çubuk 50 kN çekme yükü taşıyacaktır. Güvenlik katsayısı 2 alınırsa en küçük çapı bulunuz.
-= σ_w = σ_y/N = 150 MPa. A = F/σ_w = 50 000/150 = 333 mm². d = √(4A/π) ≈ **20,6 mm**. Puanlama: çalışma gerilmesi 2, alan 2, çap 3.
+= σ_w = σ_y/N = 150 MPa. A = F/σ_w = 50 000/150 = 333 mm². d = √(4A/π) ≈ **20,6 mm**. Puanlama: çalışma gerilmesi 2, alan 2, çap 3. {{neden: Akma dayanımını güvenlik katsayısına böl ¦ Yükü çalışma gerilmesine bölerek gereken alanı yaz ¦ Daire alanı formülünden en küçük çapı çek}}
 > Pratikte bir üst standart çap seçilir.
 
 ? klasik
 Brinell sertlik deneyinde 10 mm çaplı bilye 3000 kgf yükle bastırılmış ve 4,0 mm çaplı iz ölçülmüştür. HB değerini ve çeliğin yaklaşık çekme dayanımını bulunuz.
-= HB = 2P/[πD(D − √(D² − d²))] = 6000/[π·10·(10 − √84)] = 6000/(31,42·0,8348) ≈ **229**. TS ≈ 3,45·HB ≈ **790 MPa**. Puanlama: formül 2, HB 3, TS 2.
-> √84 ≈ 9,165.
+= HB = 2P/[πD(D − √(D² − d²))] = 6000/[π·10·(10 − √84)] = 6000/(31,42·0,8348) ≈ **229**. TS ≈ 3,45·HB ≈ **790 MPa**. Puanlama: formül 2, HB 3, TS 2. {{neden: Brinell sertlik formülünde yük ve çapları yerine koy ¦ Çelikler için ampirik sertlik-çekme dayanımı bağıntısını uygula}}
+> √84 ≈ 9,165. {{neden: -}}
 
 ? klasik
 %0,2 ofset yöntemini bir çizimle anlatır gibi adım adım açıklayınız; neden ihtiyaç duyulduğunu belirtiniz.
@@ -185,7 +185,7 @@ Brinell sertlik deneyinde 10 mm çaplı bilye 3000 kgf yükle bastırılmış ve
 
 ? klasik
 Çelik için E = 207 GPa ve ν = 0,30'dur. Kayma modülünü bulunuz. Bu çelikten bir parçada 50 MPa kayma gerilmesi oluşursa kayma şekil değiştirmesi ne olur?
-= G = E/(2(1 + ν)) = 207/(2·1,30) ≈ **79,6 GPa**. γ = τ/G = 50/79 600 ≈ **6,3×10⁻⁴** (rad). Puanlama: G formülü 2, G 2, γ 3.
+= G = E/(2(1 + ν)) = 207/(2·1,30) ≈ **79,6 GPa**. γ = τ/G = 50/79 600 ≈ **6,3×10⁻⁴** (rad). Puanlama: G formülü 2, G 2, γ 3. {{neden: İzotropik elastik sabitler arasındaki bağıntıyı uygula ¦ Kayma için Hooke yasasından γ'yı çek}}
 > Bağıntı izotrop malzemeler için geçerlidir.
 
 ## zor
@@ -197,7 +197,7 @@ Bir metalde gerçek gerilme–gerçek şekil değiştirme ilişkisi σ_T = Kε_T
 - 0,35
 - 0,50
 - 0,70
-> n = ln(485/415)/ln(2) ≈ 0,225.
+> n = ln(485/415)/ln(2) ≈ 0,225. {{neden: Hollomon denklemini iki nokta için oranlayıp logaritma al}}
 
 ? coktan
 K = 1035 MPa ve n = 0,20 olan metalde ε_T = 0,10 için gerçek gerilme yaklaşık kaçtır?
@@ -206,7 +206,7 @@ K = 1035 MPa ve n = 0,20 olan metalde ε_T = 0,10 için gerçek gerilme yaklaş�
 * 653 MPa
 - 818 MPa
 - 1035 MPa
-> σ_T = 1035·0,1^0,2 ≈ 1035·0,631 ≈ 653 MPa.
+> σ_T = 1035·0,1^0,2 ≈ 1035·0,631 ≈ 653 MPa. {{neden: Hollomon bağıntısında verilen K, n ve ε_T'yi kullan}}
 
 ? coktan
 Akma dayanımı 345 MPa olan çelik (E = 207 GPa) 400 MPa'ya kadar çekilip yük kaldırılıyor. Elastik geri dönüşe karşılık gelen birim şekil değiştirme yaklaşık kaçtır?
@@ -215,21 +215,21 @@ Akma dayanımı 345 MPa olan çelik (E = 207 GPa) 400 MPa'ya kadar çekilip yük
 - 3,5×10⁻³
 - 1,9×10⁻²
 - 0,19
-> ε_el = σ/E = 400/207 000 ≈ 1,93×10⁻³.
+> ε_el = σ/E = 400/207 000 ≈ 1,93×10⁻³. {{neden: Yük kalkınca geri dönen elastik şekil değiştirmeyi Hooke yasasıyla yaz}}
 
 ? klasik
 Bir metalde gerçek gerilme–gerçek şekil değiştirme ilişkisi σ_T = Kε_Tⁿ'dir. ε_T = 0,10'da σ_T = 415 MPa ve ε_T = 0,20'de σ_T = 485 MPa ölçülmüştür. n ve K'yı bulunuz.
-= İki denklem oranlanır: 485/415 = (0,20/0,10)ⁿ ⇒ n = ln(1,1687)/ln 2 ≈ **0,225**. K = σ_T/ε_Tⁿ = 415/0,10^0,225 ≈ **697 MPa**. Puanlama: oran yöntemi 3, n 2, K 2.
+= İki denklem oranlanır: 485/415 = (0,20/0,10)ⁿ ⇒ n = ln(1,1687)/ln 2 ≈ **0,225**. K = σ_T/ε_Tⁿ = 415/0,10^0,225 ≈ **697 MPa**. Puanlama: oran yöntemi 3, n 2, K 2. {{neden: K sabitini yok etmek için iki noktayı oranla ¦ İki tarafın doğal logaritmasını alıp üs n'yi çek ¦ Bulunan n ile ilk noktadan K sabitini çek}}
 > Kontrol: 697·0,2^0,225 ≈ 485 MPa.
 
 ? klasik
 Bir çekme numunesinde mühendislik gerilmesi 400 MPa iken mühendislik birim şekil değiştirmesi 0,20'dir (boyun verme başlamamış). Gerçek gerilmeyi ve gerçek şekil değiştirmeyi bulunuz; bu dönüşümün hangi varsayıma dayandığını yazınız.
-= σ_T = σ(1 + ε) = 400·1,20 = **480 MPa**. ε_T = ln(1 + ε) = ln 1,20 ≈ **0,182**. Varsayım: plastik şekil değiştirmede **hacim sabittir** (A_i·l_i = A₀·l₀) ve şekil değiştirme **boyun vermeye kadar düzgündür**. Puanlama: σ_T 2, ε_T 2, varsayımlar 3.
+= σ_T = σ(1 + ε) = 400·1,20 = **480 MPa**. ε_T = ln(1 + ε) = ln 1,20 ≈ **0,182**. Varsayım: plastik şekil değiştirmede **hacim sabittir** (A_i·l_i = A₀·l₀) ve şekil değiştirme **boyun vermeye kadar düzgündür**. Puanlama: σ_T 2, ε_T 2, varsayımlar 3. {{neden: Sabit hacim varsayımıyla gerçek gerilme dönüşümünü uygula ¦ Mühendislik değerinden gerçek birim şekil değiştirmeye geç}}
 > Boyun vermeden sonra gerçek değerler anlık kesitten ölçülmelidir.
 
 ? klasik
 Akma dayanımı 345 MPa olan çelikten (E = 207 GPa) yapılmış numune 400 MPa'ya kadar çekiliyor; bu anda toplam birim şekil değiştirme 0,012'dir. Yük kaldırılınca kalıcı şekil değiştirme ne olur? Numune yeniden yüklenirse akma yaklaşık hangi gerilmede başlar?
-= Elastik geri dönüş ε_el = σ/E = 400/207 000 ≈ 0,00193. Kalıcı şekil değiştirme ε_p = 0,012 − 0,00193 ≈ **0,0101**. Boşaltma çizgisi elastik doğruya paraleldir. Yeniden yüklemede malzeme elastik davranır ve akma yaklaşık **400 MPa**'da başlar (pekleşme nedeniyle ilk akma dayanımından yüksek). Puanlama: elastik kısım 2, kalıcı kısım 2, yeniden akma ve gerekçe 3.
+= Elastik geri dönüş ε_el = σ/E = 400/207 000 ≈ 0,00193. Kalıcı şekil değiştirme ε_p = 0,012 − 0,00193 ≈ **0,0101**. Boşaltma çizgisi elastik doğruya paraleldir. Yeniden yüklemede malzeme elastik davranır ve akma yaklaşık **400 MPa**'da başlar (pekleşme nedeniyle ilk akma dayanımından yüksek). Puanlama: elastik kısım 2, kalıcı kısım 2, yeniden akma ve gerekçe 3. {{neden: Hooke yasasıyla elastik geri dönüşü bul, E'yi MPa birimine çevir ¦ Toplam şekil değiştirmeden elastik geri dönüşü çıkar}}
 > Bu olay soğuk şekillendirmede dayanım artışının temelidir.
 
 ? klasik
@@ -244,7 +244,7 @@ Gevrek ve sünek malzemelerin çekme eğrilerini karşılaştırınız. Tasarım
 
 ? klasik
 Rezilyansı yüksek bir yay malzemesi seçilecektir. U_r = σ_y²/(2E) bağıntısını kullanarak hangi özelliklerin istendiğini açıklayınız. σ_y = 1000 MPa, E = 207 GPa olan yay çeliğinin rezilyansını σ_y = 345 MPa'lık yapı çeliğiyle karşılaştırınız.
-= Rezilyans σ_y² ile artar, E ile azalır ⇒ **yüksek akma dayanımı ve görece düşük elastisite modülü** istenir. Yay çeliği: U_r = 1000²/(2·207 000) ≈ **2,42 MJ/m³**. Yapı çeliği: 345²/(2·207 000) ≈ **0,29 MJ/m³**. Yay çeliği yaklaşık **8,4 kat** fazla elastik enerji depolar. Puanlama: yorum 2, iki hesap 2×2, oran 1.
+= Rezilyans σ_y² ile artar, E ile azalır ⇒ **yüksek akma dayanımı ve görece düşük elastisite modülü** istenir. Yay çeliği: U_r = 1000²/(2·207 000) ≈ **2,42 MJ/m³**. Yapı çeliği: 345²/(2·207 000) ≈ **0,29 MJ/m³**. Yay çeliği yaklaşık **8,4 kat** fazla elastik enerji depolar. Puanlama: yorum 2, iki hesap 2×2, oran 1. {{neden: Rezilyans bağıntısına yay çeliği verilerini MPa cinsinden yerleştir ¦ Aynı rezilyans bağıntısını yapı çeliği için uygula}}
 > Akma dayanımının karesi belirleyicidir.
 
 ? klasik

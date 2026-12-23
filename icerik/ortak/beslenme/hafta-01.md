@@ -117,7 +117,7 @@ Bir ürünün bir porsiyonu 20 g karbonhidrat, 5 g protein ve 8 g yağ içermekt
 * 172
 - 192
 - 297
-> 20×4 + 5×4 + 8×9 = 80 + 20 + 72 = 172 kkal. Yağ için 4 kkal/g alınırsa 132 kkal bulunur; bu, en çekici hatalı yanıttır.
+> 20×4 + 5×4 + 8×9 = 80 + 20 + 72 = 172 kkal. Yağ için 4 kkal/g alınırsa 132 kkal bulunur; bu, en çekici hatalı yanıttır. {{neden: Her makroyu Atwater enerji katsayısıyla çarpıp topla}}
 
 ? coktan
 Olağan ağırlığı 80 kg olan bir hastanın şimdiki ağırlığı 72 kg'dır. İstemsiz ağırlık kaybı yüzdesi kaçtır?
@@ -177,7 +177,7 @@ Prealbüminin yarı ömrü albüminden uzun olduğu için uzun dönem beslenme d
 ? klasik
 Bir atıştırmalığın 100 gramında 50 g karbonhidrat, 20 g protein ve 15 g yağ bulunmaktadır. 100 gramın enerjisini ve enerjinin yüzde kaçının yağdan geldiğini hesaplayınız.
 = Karbonhidrat: 50×4 = 200 kkal; protein: 20×4 = 80 kkal; yağ: 15×9 = 135 kkal. Toplam = 415 kkal. Yağdan gelen enerji yüzdesi = 135/415 × 100 ≈ %32,5.
-= Puanlama: her makro ögenin enerjisi 2 puan (6), toplam 2 puan, yağ yüzdesi 2 puan.
+= Puanlama: her makro ögenin enerjisi 2 puan (6), toplam 2 puan, yağ yüzdesi 2 puan. {{neden: Karbonhidrat gramını enerji katsayısıyla çarp ¦ Protein gramını enerji katsayısıyla çarp ¦ Yağ gramını enerji katsayısıyla çarp ¦ Yağ enerjisini toplam enerjiye bölüp yüzdeye çevir}}
 > Yüzde hesabında pay yağdan gelen enerji (kkal), payda toplam enerjidir; gram oranı (15/85) kullanmak yanlıştır.
 
 ? klasik
@@ -225,7 +225,7 @@ Bir hasta günde 60 g karbonhidrat, 25 g protein, 20 g yağ içeren bir sıvı b
 - %10,0
 * %11,9
 - %14,3
-> Enerji = 60×4 + 25×4 + 20×9 + 10×7 = 240 + 100 + 180 + 70 = 590 kkal. Alkol payı = 70/590 × 100 ≈ %11,9. Alkol için 7 kkal/g yerine 4 kkal/g kullanılırsa daha düşük bir yüzde bulunur; %10,0 ise yalnızca gram oranına yakın bir tahmindir.
+> Enerji = 60×4 + 25×4 + 20×9 + 10×7 = 240 + 100 + 180 + 70 = 590 kkal. Alkol payı = 70/590 × 100 ≈ %11,9. Alkol için 7 kkal/g yerine 4 kkal/g kullanılırsa daha düşük bir yüzde bulunur; %10,0 ise yalnızca gram oranına yakın bir tahmindir. {{neden: Makroları ve alkolü kendi enerji katsayılarıyla çarpıp topla ¦ Alkol enerjisini toplam enerjiye bölüp yüzdeye çevir}}
 
 ? coktan
 Siroz nedeniyle asiti ve bacaklarında ödemi olan bir hastanın BKİ'si 24 kg/m², albümini düşüktür. Hemşirenin bu verileri yorumlaması için en doğru yaklaşım hangisidir?
@@ -270,7 +270,7 @@ Kronik alkol tüketen bir bireyde enerji alımı yeterli görünmesine karşın 
 - Her iki hastada da kayıp %8'dir.
 * Birinci hastada kayıp %5, ikincide %8'dir.
 - Birinci hastada kayıp %3,25, ikincide %6'dır.
-> Birinci: (65 − 61,75)/65 × 100 = %5. İkinci: (75 − 69)/75 × 100 = %8. Son şık kilogram cinsinden kaybı yüzde gibi yazmaktadır; kilogram ve yüzde karıştırılmamalıdır.
+> Birinci: (65 − 61,75)/65 × 100 = %5. İkinci: (75 − 69)/75 × 100 = %8. Son şık kilogram cinsinden kaybı yüzde gibi yazmaktadır; kilogram ve yüzde karıştırılmamalıdır. {{neden: Kilo kaybını başlangıç ağırlığına bölüp yüzdeye çevir ¦ İkinci hastanın kaybını başlangıç ağırlığına oranla}}
 
 ? dy
 Ödemi olan bir hastada vücut ağırlığının normal bulunması, beslenme durumunun iyi olduğunu göstermez.
@@ -305,7 +305,7 @@ Aşağıdaki klinik bulguların hangi besin ögesi yetersizliğini düşündürd
 ? klasik
 Bir hastanın günlük alımı 240 g karbonhidrat, 70 g protein ve 60 g yağdır. Toplam enerjiyi ve her makro besin ögesinin enerjiye katkı yüzdesini hesaplayınız.
 = Karbonhidrat: 240×4 = 960 kkal; protein: 70×4 = 280 kkal; yağ: 60×9 = 540 kkal. Toplam = 1780 kkal. Yüzdeler: karbonhidrat 960/1780 ≈ %53,9; protein 280/1780 ≈ %15,7; yağ 540/1780 ≈ %30,3 (toplam %100).
-= Puanlama: enerji hesapları 4 puan, toplam 2 puan, yüzdeler 4 puan.
+= Puanlama: enerji hesapları 4 puan, toplam 2 puan, yüzdeler 4 puan. {{neden: Karbonhidrat gramını enerji katsayısıyla çarp ¦ Protein gramını enerji katsayısıyla çarp ¦ Yağ gramını enerji katsayısıyla çarp ¦ Karbonhidrat enerjisini toplam enerjiye oranla ¦ Protein enerjisini toplam enerjiye oranla ¦ Yağ enerjisini toplam enerjiye oranla}}
 > Yüzdelerin toplamının %100 olduğunu kontrol etmek hesap hatasını yakalamanın kolay yoludur.
 
 ? klasik

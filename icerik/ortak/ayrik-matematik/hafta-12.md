@@ -18,7 +18,7 @@ Bir bağıntının denklik bağıntısı olması için hangi üç özelliğe sah
 - −2
 - 4
 - 1
-> −17 = 5 · (−4) + 3.
+> −17 = 5 · (−4) + 3. {{neden: Bölme algoritmasıyla negatif olmayan kalanı ayır}}
 
 ? coktan
 3 elemanlı bir küme üzerinde kaç farklı denklik bağıntısı vardır?
@@ -54,12 +54,12 @@ Aşağıdakilerden hangisi bir kısmi sıralamadır?
 
 ? klasik
 ℤ üzerinde a R b ⇔ a ≡ b (mod 3) bağıntısının denklik bağıntısı olduğunu ispatlayınız ve denklik sınıflarını yazınız.
-= a ≡ b (mod 3) ⇔ 3 | (a − b). Yansıma: a − a = 0 = 3 · 0. Simetri: a − b = 3k ⇒ b − a = 3(−k). Geçişme: a − b = 3k, b − c = 3m ⇒ a − c = 3(k + m). Sınıflar: [0] = {…, −6, −3, 0, 3, 6, …}, [1] = {…, −5, −2, 1, 4, 7, …}, [2] = {…, −4, −1, 2, 5, 8, …}. Puanlama: her özellik 2, sınıflar 4.
+= a ≡ b (mod 3) ⇔ 3 | (a − b). Yansıma: a − a = 0 = 3 · 0. Simetri: a − b = 3k ⇒ b − a = 3(−k). Geçişme: a − b = 3k, b − c = 3m ⇒ a − c = 3(k + m). Sınıflar: [0] = {…, −6, −3, 0, 3, 6, …}, [1] = {…, −5, −2, 1, 4, 7, …}, [2] = {…, −4, −1, 2, 5, 8, …}. Puanlama: her özellik 2, sınıflar 4. {{neden: Modüler denklik tanımını bölünebilme biçiminde yaz ¦ Farkın sıfır olduğunu göstererek yansımayı kanıtla ¦ Bölünebilme tanımını a ve b farkı için yaz ¦ Denklemi eksiyle çarpıp simetriyi kanıtla ¦ İki çift için bölünebilme tanımını yaz ¦ İki denklemi taraf tarafa toplayarak geçişmeyi kanıtla ¦ Kalanlara göre ayrışan denklik sınıflarını listele}}
 > Sınıflar ℤ'yi üç ayrık parçaya böler.
 
 ? klasik
 A = {1, 2, 3, 4, 5, 6} kümesinin {{1, 2}, {3}, {4, 5, 6}} bölümlemesine karşılık gelen denklik bağıntısını sıralı ikililerle yazınız ve eleman sayısını kontrol ediniz.
-= R = {(1,1), (1,2), (2,1), (2,2), (3,3), (4,4), (4,5), (4,6), (5,4), (5,5), (5,6), (6,4), (6,5), (6,6)}. Eleman sayısı: her k elemanlı parça k² çift verir: 2² + 1² + 3² = 4 + 1 + 9 = 14 ✓. Puanlama: bağıntı 7, sayım 3.
+= R = {(1,1), (1,2), (2,1), (2,2), (3,3), (4,4), (4,5), (4,6), (5,4), (5,5), (5,6), (6,4), (6,5), (6,6)}. Eleman sayısı: her k elemanlı parça k² çift verir: 2² + 1² + 3² = 4 + 1 + 9 = 14 ✓. Puanlama: bağıntı 7, sayım 3. {{neden: Her bölümleme parçasının kendisiyle kartezyen çarpımını birleştir}}
 > Aynı parçadaki her (a, b) çifti, a = b dahil, bağıntıdadır.
 
 ? klasik
@@ -74,7 +74,7 @@ Denklik bağıntısı ve kısmi sıralama tanımlarını karşılaştırınız; 
 
 ? klasik
 7¹⁰⁰ sayısının 5'e bölümünden kalanı modüler aritmetikle bulunuz.
-= 7 ≡ 2 (mod 5). 2⁴ = 16 ≡ 1 (mod 5). 100 = 4 · 25 ⇒ 7¹⁰⁰ ≡ 2¹⁰⁰ = (2⁴)²⁵ ≡ 1²⁵ = 1 (mod 5). Kalan 1. Puanlama: taban indirgeme 3, döngü 4, sonuç 3.
+= 7 ≡ 2 (mod 5). 2⁴ = 16 ≡ 1 (mod 5). 100 = 4 · 25 ⇒ 7¹⁰⁰ ≡ 2¹⁰⁰ = (2⁴)²⁵ ≡ 1²⁵ = 1 (mod 5). Kalan 1. Puanlama: taban indirgeme 3, döngü 4, sonuç 3. {{neden: Tabanı verilen modüle göre indirge ¦ Kuvvetlerin modülde bire denk olduğu döngüyü bul ¦ Üssü döngü uzunluğunun katı biçiminde yaz ¦ Üs kuralları ve denklik özellikleriyle kalanı bul}}
 > Kuvvetlerin döngüsünü bulmak büyük üslerde anahtar yöntemdir.
 
 ## orta
@@ -104,7 +104,7 @@ Denklik bağıntısı ve kısmi sıralama tanımlarını karşılaştırınız; 
 - 8
 - 16
 - 24
-> B₄ = 15.
+> B₄ = 15. {{neden: Bölümleme sayısını ilgili Bell sayısıyla belirt}}
 
 ? coktan
 3²⁰²⁶ sayısının 7'ye bölümünden kalan kaçtır?
@@ -113,7 +113,7 @@ Denklik bağıntısı ve kısmi sıralama tanımlarını karşılaştırınız; 
 * 4
 - 3
 - 5
-> 3⁶ ≡ 1; 2026 = 6 · 337 + 4; 3⁴ = 81 ≡ 4.
+> 3⁶ ≡ 1; 2026 = 6 · 337 + 4; 3⁴ = 81 ≡ 4. {{neden: Fermat küçük teoremiyle modülde bire denk kuvveti yaz ¦ Üssü döngü uzunluğuna bölerek kalanı ayır ¦ İndirgenen kuvvetin modüldeki kalanını bul}}
 
 ? coktan
 Sözlük sıralamasına göre (ℤ × ℤ üzerinde) hangisi doğrudur?
@@ -131,12 +131,12 @@ Sözlük sıralamasına göre (ℤ × ℤ üzerinde) hangisi doğrudur?
 
 ? klasik
 ℤ × (ℤ − {0}) üzerinde (a, b) R (c, d) ⇔ ad = bc bağıntısının denklik bağıntısı olduğunu ispatlayınız. (1, 2)'nin denklik sınıfını tarif ediniz.
-= Yansıma: ab = ba. Simetri: ad = bc ⇒ cb = da. Geçişme: ad = bc ve cf = de (d ≠ 0). İlk denklemi f ile çarp: adf = bcf = b(de) = bde ⇒ d(af − be) = 0, d ≠ 0 ⇒ af = be ⇒ (a, b) R (e, f). Sınıf: [(1, 2)] = {(k, 2k) | k ≠ 0}, yani 1/2'ye eşit tüm kesirler: (1, 2), (2, 4), (−3, −6), … Puanlama: yansıma 1, simetri 2, geçişme 5, sınıf 2.
+= Yansıma: ab = ba. Simetri: ad = bc ⇒ cb = da. Geçişme: ad = bc ve cf = de (d ≠ 0). İlk denklemi f ile çarp: adf = bcf = b(de) = bde ⇒ d(af − be) = 0, d ≠ 0 ⇒ af = be ⇒ (a, b) R (e, f). Sınıf: [(1, 2)] = {(k, 2k) | k ≠ 0}, yani 1/2'ye eşit tüm kesirler: (1, 2), (2, 4), (−3, −6), … Puanlama: yansıma 1, simetri 2, geçişme 5, sınıf 2. {{neden: Çarpmanın değişme özelliğiyle yansımayı kanıtla ¦ Simetri için bağıntı koşulunu yaz ¦ Eşitliğin yönünü ve çarpım sırasını değiştirerek simetriyi kanıtla ¦ Geçişme için iki bağıntı koşulunu yaz ¦ İlk denklemi f ile çarpıp ikinci denklemi yerine koy ¦ Terimleri bir tarafa toplayıp ortak d parantezine al ¦ Sıfırdan farklı d çarpanını sadeleştir ¦ Elde edilen eşitlikten bağıntı sonucunu yaz ¦ Bağıntı koşulunu sağlayan tüm ikilileri sınıf olarak tanımla}}
 > Rasyonel sayılar tam olarak bu bağıntının denklik sınıflarıdır.
 
 ? klasik
 ({2, 3, 4, 6, 8, 12}, |) poset'i için maksimal, minimal, en büyük ve en küçük elemanları belirleyiniz; {4, 6} alt kümesinin üst sınırlarını, alt sınırlarını, lub ve glb'sini bulunuz.
-= Maksimal: 8, 12 (onları bölen daha büyük eleman yok). Minimal: 2, 3. En büyük: yok (8 ∤ 12, 12 ∤ 8). En küçük: yok (2 ∤ 3). {4, 6} üst sınırları: 4 | x ve 6 | x ⇒ {12}; lub = 12. Alt sınırları: x | 4 ve x | 6 ⇒ {2}; glb = 2. Puanlama: maksimal/minimal 4, en büyük/küçük 2, sınırlar 4.
+= Maksimal: 8, 12 (onları bölen daha büyük eleman yok). Minimal: 2, 3. En büyük: yok (8 ∤ 12, 12 ∤ 8). En küçük: yok (2 ∤ 3). {4, 6} üst sınırları: 4 | x ve 6 | x ⇒ {12}; lub = 12. Alt sınırları: x | 4 ve x | 6 ⇒ {2}; glb = 2. Puanlama: maksimal/minimal 4, en büyük/küçük 2, sınırlar 4. {{neden: En küçük elemanın olmadığını belirtip üst sınır koşulunu yaz ¦ Ortak kat olan elemanları ve en küçüğünü belirle ¦ Alt sınır için ortak bölen koşulunu yaz ¦ Ortak bölen elemanları ve en büyüğünü belirle}}
 > Birden çok maksimal eleman varsa en büyük eleman yoktur.
 
 ? klasik
@@ -146,7 +146,7 @@ Sözlük sıralamasına göre (ℤ × ℤ üzerinde) hangisi doğrudur?
 
 ? klasik
 Bugün pazartesi ise 1000 gün sonra haftanın hangi günü olur? 5²⁰²⁵'in 11'e bölümünden kalanı bulunuz.
-= 1000 = 7 · 142 + 6 ⇒ 1000 ≡ 6 (mod 7). Pazartesi + 6 gün = pazar. 5² = 25 ≡ 3, 5⁴ ≡ 9, 5⁵ ≡ 45 ≡ 1 (mod 11). 2025 = 5 · 405 ⇒ 5²⁰²⁵ ≡ 1. Puanlama: gün 4, kuvvet 6.
+= 1000 = 7 · 142 + 6 ⇒ 1000 ≡ 6 (mod 7). Pazartesi + 6 gün = pazar. 5² = 25 ≡ 3, 5⁴ ≡ 9, 5⁵ ≡ 45 ≡ 1 (mod 11). 2025 = 5 · 405 ⇒ 5²⁰²⁵ ≡ 1. Puanlama: gün 4, kuvvet 6. {{neden: Bölme algoritmasıyla gün sayısını haftalara ayır ¦ Bölme sonucunu modüler denklik biçiminde yaz ¦ Kuvvetleri ardışık mod indirgemesiyle bire ulaşana dek sürdür ¦ Üssü bulunan döngü uzunluğunun katı biçiminde yaz ¦ Döngü denkliğini kullanarak kalanı sonuçlandır}}
 > Haftanın günleri ℤ₇'nin denklik sınıflarıdır.
 
 ? klasik
@@ -156,7 +156,7 @@ Bugün pazartesi ise 1000 gün sonra haftanın hangi günü olur? 5²⁰²⁵'in
 
 ? klasik
 ℤ⁺ üzerindeki "|" (böler) bağıntısının kısmi sıralama olduğunu ispatlayınız. ℤ (negatifler dahil) üzerinde neden kısmi sıralama olmadığını gösteriniz.
-= Yansıma: a = a · 1 ⇒ a | a. Ters simetri: a | b ve b | a ⇒ b = ak, a = bm ⇒ a = akm ⇒ km = 1; pozitiflerde k = m = 1 ⇒ a = b. Geçişme: b = ak, c = bm ⇒ c = a(km) ⇒ a | c. ℤ'de: 2 | −2 ve −2 | 2 ama 2 ≠ −2; ters simetri bozulur (k = m = −1 de olabilir). Puanlama: yansıma 2, ters simetri 4, geçişme 2, ℤ karşı örneği 2.
+= Yansıma: a = a · 1 ⇒ a | a. Ters simetri: a | b ve b | a ⇒ b = ak, a = bm ⇒ a = akm ⇒ km = 1; pozitiflerde k = m = 1 ⇒ a = b. Geçişme: b = ak, c = bm ⇒ c = a(km) ⇒ a | c. ℤ'de: 2 | −2 ve −2 | 2 ama 2 ≠ −2; ters simetri bozulur (k = m = −1 de olabilir). Puanlama: yansıma 2, ters simetri 4, geçişme 2, ℤ karşı örneği 2. {{neden: Her sayının kendisinin katı olduğunu yaz ¦ Yansımayı bitirip ters simetri hipotezini kur ¦ Bölünebilme tanımını her iki ilişki için yaz ¦ İlk eşitliği ikincide yerine koy ¦ Sıfırdan farklı a çarpanını sadeleştir ¦ Pozitif tam sayılarda çarpımı bir olan değerleri belirle ¦ Ters simetriyi bitirip geçişme için bölünebilme tanımlarını yaz ¦ İlk eşitliği ikincide yerine koyup parantezle ¦ Geçişmeyi bitirip tam sayılarda karşı örneği ver ¦ Karşı örneğin ters simetriyi nasıl bozduğunu açıkla}}
 > Tanım kümesi bağıntının özelliklerini değiştirir.
 
 ## zor
@@ -168,7 +168,7 @@ Bugün pazartesi ise 1000 gün sonra haftanın hangi günü olur? 5²⁰²⁵'in
 - 120
 - 25
 * 52
-> B₅ = 52.
+> B₅ = 52. {{neden: Denklik bağıntısı sayısını ilgili Bell sayısıyla belirt}}
 
 ? coktan
 ({1, 2, 3, 5, 6, 10, 15, 30}, |) Hasse diyagramında kaç kenar vardır?
@@ -177,7 +177,7 @@ Bugün pazartesi ise 1000 gün sonra haftanın hangi günü olur? 5²⁰²⁵'in
 - 10
 - 16
 - 19
-> Küp yapısı: 3 asal çarpan ⇒ 3 · 2² = 12 kenar.
+> Küp yapısı: 3 asal çarpan ⇒ 3 · 2² = 12 kenar. {{neden: Bölenler posetini asal çarpan sayısına göre küp grafına benzet ¦ Küp grafı kenar sayısı formülünü uygula}}
 
 ? coktan
 Ön koşullar: MAT2 ← MAT1, AYR ← MAT1, VY ← BIL1 ve AYR, ALG ← VY ve MAT2. Aşağıdakilerden hangisi geçerli bir topolojik sıralamadır?
@@ -204,7 +204,7 @@ Bir A kümesi üzerinde R₁ ve R₂ denklik bağıntıları ise hangisi her zam
 - 12
 * 3
 - 4
-> 2¹² ≡ 1 (mod 13), 100 = 12 · 8 + 4, 2⁴ = 16 ≡ 3.
+> 2¹² ≡ 1 (mod 13), 100 = 12 · 8 + 4, 2⁴ = 16 ≡ 3. {{neden: Fermat küçük teoremiyle üssü bölüp kalan kuvveti modülde indirge}}
 
 ? dy
 Sonlu ve boş olmayan her poset en az bir maksimal elemana sahiptir.
@@ -213,12 +213,12 @@ Sonlu ve boş olmayan her poset en az bir maksimal elemana sahiptir.
 
 ? klasik
 A üzerinde R₁ ve R₂ denklik bağıntıları ise R₁ ∩ R₂'nin denklik bağıntısı olduğunu ispatlayınız. R₁ ∪ R₂'nin denklik bağıntısı olmayabileceğini bir örnekle gösteriniz.
-= Yansıma: her a için (a, a) ∈ R₁ ve R₂ ⇒ ∈ R₁ ∩ R₂. Simetri: (a, b) ∈ R₁ ∩ R₂ ⇒ (b, a) ikisinde de ⇒ kesişimde. Geçişme: (a, b), (b, c) ∈ R₁ ∩ R₂ ⇒ (a, c) ∈ R₁ ve R₂. ∎ Karşı örnek: A = {1, 2, 3}, R₁: bölümleme {{1, 2}, {3}}, R₂: {{1}, {2, 3}}. R₁ ∪ R₂ ∋ (1, 2), (2, 3) ama (1, 3) ∉ ⇒ geçişmeli değil. Puanlama: ispat 6, karşı örnek 4.
+= Yansıma: her a için (a, a) ∈ R₁ ve R₂ ⇒ ∈ R₁ ∩ R₂. Simetri: (a, b) ∈ R₁ ∩ R₂ ⇒ (b, a) ikisinde de ⇒ kesişimde. Geçişme: (a, b), (b, c) ∈ R₁ ∩ R₂ ⇒ (a, c) ∈ R₁ ve R₂. ∎ Karşı örnek: A = {1, 2, 3}, R₁: bölümleme {{1, 2}, {3}}, R₂: {{1}, {2, 3}}. R₁ ∪ R₂ ∋ (1, 2), (2, 3) ama (1, 3) ∉ ⇒ geçişmeli değil. Puanlama: ispat 6, karşı örnek 4. {{neden: Her iki bağıntının yansıma özelliğini kullan ¦ Ortak elemanı kesişim kümesine taşı ¦ Simetri için kesişimden bir ikili al ¦ Her iki bağıntının simetri özelliğini uygula ¦ Ortak ters ikiliyi kesişime taşı ¦ Geçişme için kesişimden zincir oluşturan iki ikili al ¦ Her iki bağıntıda geçişmeyi uygulayıp karşı örneği tanımla ¦ Birleşimde zinciri tamamlamayan eksik ikiliyi göster ¦ Eksik ikiliden dolayı geçişmesizlik sonucunu yaz}}
 > Birleşimin geçişmeli kapanışı alınırsa yeniden denklik bağıntısı elde edilir.
 
 ? klasik
 Bell sayıları Bₙ₊₁ = Σₖ₌₀ⁿ C(n, k) Bₖ bağıntısını sağlar (B₀ = 1). Bu bağıntıyı açıklayınız ve B₁'den B₅'e kadar hesaplayınız.
-= n + 1 elemanlı kümede belirli bir x elemanını düşün. x'in parçasında x'ten başka k' eleman varsa, geri kalan n − k' eleman Bₙ₋ₖ' biçimde bölümlenir; k = n − k' ile C(n, k') = C(n, k) ⇒ Σ C(n, k) Bₖ. B₁ = 1. B₂ = 1 + 1 = 2. B₃ = B₀ + 2B₁ + B₂ = 1 + 2 + 2 = 5. B₄ = 1 + 3 + 3 · 2 + 5 = 15. B₅ = 1 + 4 + 6 · 2 + 4 · 5 + 15 = 52. Puanlama: açıklama 4, değerler 6.
+= n + 1 elemanlı kümede belirli bir x elemanını düşün. x'in parçasında x'ten başka k' eleman varsa, geri kalan n − k' eleman Bₙ₋ₖ' biçimde bölümlenir; k = n − k' ile C(n, k') = C(n, k) ⇒ Σ C(n, k) Bₖ. B₁ = 1. B₂ = 1 + 1 = 2. B₃ = B₀ + 2B₁ + B₂ = 1 + 2 + 2 = 5. B₄ = 1 + 3 + 3 · 2 + 5 = 15. B₅ = 1 + 4 + 6 · 2 + 4 · 5 + 15 = 52. Puanlama: açıklama 4, değerler 6. {{neden: İndis dönüşümüyle Bell yineleme formülünü elde et ¦ Taban değerden ilk Bell sayısını yaz ¦ Önceki değerleri Bell yineleme bağıntısında yerine koy ¦ Önceki değerleri yineleme bağıntısında yerine koy ¦ Binom katsayıları ve önceki değerlerle yinelemeyi uygula ¦ Binom katsayıları ve önceki değerlerle yinelemeyi uygula}}
 > Bell sayıları, n elemanlı kümedeki denklik bağıntılarının sayısıdır.
 
 ? klasik
@@ -228,12 +228,12 @@ Bell sayıları Bₙ₊₁ = Σₖ₌₀ⁿ C(n, k) Bₖ bağıntısını sağla
 
 ? klasik
 ℤ üzerinde a R b ⇔ a² ≡ b² (mod 5) bağıntısının denklik bağıntısı olduğunu gösteriniz ve denklik sınıflarını belirleyiniz.
-= R, f(a) = a² mod 5 fonksiyonunun "aynı değeri vermek" bağıntısıdır; eşitlik yansıyan, simetrik ve geçişmeli olduğundan R de öyledir. Kareler mod 5: 0² ≡ 0, 1² ≡ 1, 2² ≡ 4, 3² ≡ 4, 4² ≡ 1. Sınıflar: a ≡ 0 (mod 5) olanlar (kare 0); a ≡ 1 veya 4 (kare 1); a ≡ 2 veya 3 (kare 4). Üç sınıf: {…, 0, 5, …}, {…, 1, 4, 6, 9, …}, {…, 2, 3, 7, 8, …}. Puanlama: denklik 4, kare hesabı 3, sınıflar 3.
+= R, f(a) = a² mod 5 fonksiyonunun "aynı değeri vermek" bağıntısıdır; eşitlik yansıyan, simetrik ve geçişmeli olduğundan R de öyledir. Kareler mod 5: 0² ≡ 0, 1² ≡ 1, 2² ≡ 4, 3² ≡ 4, 4² ≡ 1. Sınıflar: a ≡ 0 (mod 5) olanlar (kare 0); a ≡ 1 veya 4 (kare 1); a ≡ 2 veya 3 (kare 4). Üç sınıf: {…, 0, 5, …}, {…, 1, 4, 6, 9, …}, {…, 2, 3, 7, 8, …}. Puanlama: denklik 4, kare hesabı 3, sınıflar 3. {{neden: Tüm kalanların karelerini modülde bulup ilk sınıfı yaz ¦ Aynı kare değerini veren kalanları ikinci sınıfta topla ¦ Kalan diğer kare değerini verenleri üçüncü sınıfta topla}}
 > Genel ilke: f(a) = f(b) biçimindeki her bağıntı bir denklik bağıntısıdır.
 
 ? klasik
 (ℤ⁺, |) poset'inde her {a, b} kümesinin lub'ının ekok(a, b), glb'sinin ebob(a, b) olduğunu açıklayınız; bu poset'in bir kafes olduğunu belirtiniz. {12, 18} için lub ve glb'yi bulunuz.
-= Üst sınır: a | x ve b | x ⇒ x ortak kattır; ortak katların en küçüğü (her ortak katı bölen) ekok'tur ⇒ lub = ekok. Alt sınır: x | a ve x | b ⇒ ortak bölen; her ortak bölen ebob'u böler ⇒ glb = ebob. Her ikili için lub ve glb var ⇒ kafes. {12, 18}: lub = 36, glb = 6. Puanlama: lub 4, glb 3, örnek 3.
+= Üst sınır: a | x ve b | x ⇒ x ortak kattır; ortak katların en küçüğü (her ortak katı bölen) ekok'tur ⇒ lub = ekok. Alt sınır: x | a ve x | b ⇒ ortak bölen; her ortak bölen ebob'u böler ⇒ glb = ebob. Her ikili için lub ve glb var ⇒ kafes. {12, 18}: lub = 36, glb = 6. Puanlama: lub 4, glb 3, örnek 3. {{neden: En küçük ortak kat tanımından en küçük üst sınırı yaz ¦ Alt sınırın bölünebilme koşulunu yaz ¦ Ortak bölenlerin en büyük ortak bölenle ilişkisini belirt ¦ En büyük ortak bölen tanımından en büyük alt sınırı yaz ¦ Kafes tanımındaki koşulun sağlandığını belirt ¦ Kafes sonucunu yaz ve verilen ikiliye uygula}}
 > "En küçük" burada | sıralamasına göredir: ekok her ortak katı böler.
 
 ## kolay
@@ -247,17 +247,17 @@ Bir kümenin bölümlemesini tanımlayınız. A = {1, 2, 3, 4} için aşağıdak
 
 ? klasik
 Bir dizgi kümesinde (İngilizce küçük harflerden oluşan) "a R b ⇔ a ve b aynı uzunluktadır" bağıntısının denklik bağıntısı olduğunu açıklayınız. Uzunluğu en fazla 2 olan dizgiler üzerinde kaç denklik sınıfı vardır ve her sınıfta kaç eleman bulunur?
-= R, f(s) = uzunluk(s) fonksiyonunun aynı değeri verme bağıntısıdır ⇒ yansıyan, simetrik, geçişmeli. Uzunluk 0, 1, 2 için 3 sınıf: [λ] = {λ} (1 eleman), uzunluk 1: 26 eleman, uzunluk 2: 26² = 676 eleman. Puanlama: denklik 4, sınıf sayısı 2, eleman sayıları 4.
+= R, f(s) = uzunluk(s) fonksiyonunun aynı değeri verme bağıntısıdır ⇒ yansıyan, simetrik, geçişmeli. Uzunluk 0, 1, 2 için 3 sınıf: [λ] = {λ} (1 eleman), uzunluk 1: 26 eleman, uzunluk 2: 26² = 676 eleman. Puanlama: denklik 4, sınıf sayısı 2, eleman sayıları 4. {{neden: Bağıntıyı fonksiyon değeri eşitliği biçiminde ifade et ¦ Eşitliğin özelliklerinden denklik özelliklerini çıkar}}
 > Sınıfların toplam büyüklüğü 1 + 26 + 676 = 703, kümenin tamamıdır.
 
 ? klasik
 ℝ × ℝ üzerinde (a, b) ≼ (c, d) ⇔ a ≤ c ve b ≤ d (çarpım sıralaması) bağıntısının kısmi sıralama olduğunu gösteriniz. Tam sıralama mıdır? (1, 3) ve (2, 2) için lub ve glb'yi bulunuz.
-= Yansıma: a ≤ a, b ≤ b. Ters simetri: a ≤ c, c ≤ a ve b ≤ d, d ≤ b ⇒ a = c, b = d. Geçişme: ≤'nin geçişmeliliğinden bileşen bazında. Tam değil: (1, 3) ve (2, 2) karşılaştırılamaz (1 ≤ 2 ama 3 > 2). lub = (max(1, 2), max(3, 2)) = (2, 3); glb = (1, 2). Puanlama: kısmi sıralama 5, tam olmama 2, lub/glb 3.
+= Yansıma: a ≤ a, b ≤ b. Ters simetri: a ≤ c, c ≤ a ve b ≤ d, d ≤ b ⇒ a = c, b = d. Geçişme: ≤'nin geçişmeliliğinden bileşen bazında. Tam değil: (1, 3) ve (2, 2) karşılaştırılamaz (1 ≤ 2 ama 3 > 2). lub = (max(1, 2), max(3, 2)) = (2, 3); glb = (1, 2). Puanlama: kısmi sıralama 5, tam olmama 2, lub/glb 3. {{neden: Yansımayı bileşen bazında yazıp ters simetri hipotezini kur ¦ Ters simetriyi çıkarıp geçişmenin bileşen bazında sağlandığını belirt}}
 > Sözlük sıralaması ise aynı küme üzerinde tam bir sıralamadır.
 
 ## zor
 
 ? klasik
 n ≥ 2 sabit olmak üzere, a ≡ b (mod n) ve c ≡ d (mod n) ise a + c ≡ b + d ve ac ≡ bd (mod n) olduğunu ispatlayınız. Bu sonucu kullanarak 123456789'un 9'a bölümünden kalanı rakamları toplamıyla bulunuz.
-= a = b + nk, c = d + nm. a + c = b + d + n(k + m) ⇒ a + c ≡ b + d. ac = bd + n(bm + dk + nkm) ⇒ ac ≡ bd. ∎ 10 ≡ 1 (mod 9) ⇒ 10ⁱ ≡ 1 ⇒ Σ dᵢ10ⁱ ≡ Σ dᵢ. Rakamlar toplamı 1 + 2 + … + 9 = 45 ≡ 0 (mod 9) ⇒ kalan 0. Puanlama: toplama 3, çarpma 3, 9 kuralı ve hesap 4.
+= a = b + nk, c = d + nm. a + c = b + d + n(k + m) ⇒ a + c ≡ b + d. ac = bd + n(bm + dk + nkm) ⇒ ac ≡ bd. ∎ 10 ≡ 1 (mod 9) ⇒ 10ⁱ ≡ 1 ⇒ Σ dᵢ10ⁱ ≡ Σ dᵢ. Rakamlar toplamı 1 + 2 + … + 9 = 45 ≡ 0 (mod 9) ⇒ kalan 0. Puanlama: toplama 3, çarpma 3, 9 kuralı ve hesap 4. {{neden: Modüler denklik tanımını tam sayı katlarıyla yaz ¦ İki denklemi taraf tarafa toplayıp n parantezine al ¦ Toplama denkliğini çıkarıp iki denklemi taraf tarafa çarp ¦ Çarpma denkliğini çıkarıp onluk taban için mod denkliğini yaz ¦ Çarpma denkliğini yineleyerek kuvvetlere genelle ¦ Basamak açılımında her kuvveti bir ile değiştir ¦ Rakamları toplayıp modüldeki denkliğini belirle ¦ Denklikten bölme kalanını sonuçlandır}}
 > Aynı mantıkla 11'e bölünebilme (10 ≡ −1) türetilir.

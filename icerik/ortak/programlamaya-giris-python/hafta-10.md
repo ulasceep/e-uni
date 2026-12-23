@@ -83,7 +83,7 @@ Bir listedeki farklı elemanların sayısını ve sıralı listesini küme kulla
 
 ? klasik
 `A = {1, 2, 3, 4}` ve `B = {3, 4, 5}` için birleşim, kesişim, A − B, B − A ve simetrik farkı yazınız.
-= A | B = {1, 2, 3, 4, 5}; A & B = {3, 4}; A − B = {1, 2}; B − A = {5}; A ^ B = {1, 2, 5}. Puanlama: her işlem 2.
+= A | B = {1, 2, 3, 4, 5}; A & B = {3, 4}; A − B = {1, 2}; B − A = {5}; A ^ B = {1, 2, 5}. Puanlama: her işlem 2. {{neden: İki kümenin tüm elemanlarını tekrarsız birleştir ¦ İki kümenin ortak elemanlarını al ¦ Yalnızca A kümesinde bulunan elemanları seç ¦ Yalnızca B kümesinde bulunan elemanları seç ¦ Yalnızca tek kümede bulunan elemanları seç}}
 > Simetrik fark, yalnızca birinde bulunan elemanlardır.
 
 ? klasik

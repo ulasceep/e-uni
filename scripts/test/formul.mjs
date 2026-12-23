@@ -48,7 +48,8 @@ for (const f of globSync("icerik/**/*-[0-9][0-9].md")) {
 // Adım açıklamaları: her {{neden: …}} kendi metnindeki adım sayısını tutmalı ve metnin içinde görünmemeli
 let neden = 0;
 for (const f of globSync("icerik/**/{not,hafta}-[0-9][0-9].md")) {
-  const md = readFileSync(f, "utf8"), b = birimler(f, md).filter((x) => x.metin.includes("{{neden:"));
+  const md = readFileSync(f, "utf8"), hepsi = birimler(f, md), b = hepsi.filter((x) => x.metin.includes("{{neden:"));
+  for (const x of hepsi) assert.ok(b.includes(x) || !adimliCoz(x.metin).adimSayisi, `${f}:${x.son + 1} adımların açıklaması yok (scripts/neon/neden.mjs tamamlar)`);
   assert.equal(b.length, md.split("{{neden:").length - 1, `${f}: {{neden: …}} metnin sonunda değil`);
   for (const x of b) { assert.ok(x.metin.endsWith("{{neden: -}}") || adimliCoz(x.metin).nedenler.length, `${f}:${x.son + 1} açıklama sayısı adım sayısını tutmuyor`); neden++; }
 }

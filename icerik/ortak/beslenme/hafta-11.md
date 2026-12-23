@@ -97,7 +97,7 @@ Akdeniz tipi beslenmenin temel özelliklerini piramit mantığına göre (yaşam
 
 ? klasik
 Sofra tuzu ile sodyum arasındaki ilişkiyi açıklayınız; 2000 mg ve 1500 mg sodyumun yaklaşık kaç gram tuza karşılık geldiğini hesaplayınız ve beş gizli sodyum kaynağı yazınız.
-= Sofra tuzu (NaCl) ağırlığının yaklaşık %40'ı sodyumdur; 1 g tuz ≈ 400 mg sodyum içerir (2 puan). Hesaplama: 2000 mg / 400 = 5 g tuz; 1500 mg / 400 = 3,75 g tuz (3 puan). Gizli sodyum kaynakları (en az 5 örnek): Ekmek, salça, turşu, zeytin, salamura peynir, hazır çorba ve bulyon tabletleri, soya sosu/ketçap, işlenmiş etler (sucuk, salam, sosis), konserveler, cips/kraker, kabartma tozu, yüksek sodyumlu maden suyu (5 puan).
+= Sofra tuzu (NaCl) ağırlığının yaklaşık %40'ı sodyumdur; 1 g tuz ≈ 400 mg sodyum içerir (2 puan). Hesaplama: 2000 mg / 400 = 5 g tuz; 1500 mg / 400 = 3,75 g tuz (3 puan). Gizli sodyum kaynakları (en az 5 örnek): Ekmek, salça, turşu, zeytin, salamura peynir, hazır çorba ve bulyon tabletleri, soya sosu/ketçap, işlenmiş etler (sucuk, salam, sosis), konserveler, cips/kraker, kabartma tozu, yüksek sodyumlu maden suyu (5 puan). {{neden: Sodyum miktarını bir gram tuzdaki sodyuma böl ¦ Sodyum miktarını bir gram tuzdaki sodyuma böl}}
 > Birçok hasta masada tuzluk kullanmadığını söylese de günlük sodyum yükünün büyük bölümü ekmek, peynir, salça ve paketli ürünlerden gelir; hemşire eğitiminde tuz-sodyum dönüşümü mutlaka öğretilmelidir.
 
 ? klasik
@@ -114,7 +114,7 @@ Açlık kan lipitleri Total Kolesterol = 250 mg/dL, HDL-K = 45 mg/dL ve Triglise
 * 170 ve 205
 - 170 ve 215
 - 145 ve 205
-> Önce TG < 400 mg/dL koşulu kontrol edilir (175 < 400). TG / 5 = 175 / 5 = 35 mg/dL bulunur. Friedewald formülüyle LDL-K = TK − HDL-K − (TG / 5) = 250 − 45 − 35 = 170 mg/dL (yüksek) ve Non-HDL-K = TK − HDL-K = 250 − 45 = 205 mg/dL hesaplanır. Dördüncü şık Non-HDL-K hesabında hatalı olarak TG/5'i çıkarıp HDL'yi ihmal eden bir çeldiricidir.
+> Önce TG < 400 mg/dL koşulu kontrol edilir (175 < 400). TG / 5 = 175 / 5 = 35 mg/dL bulunur. Friedewald formülüyle LDL-K = TK − HDL-K − (TG / 5) = 250 − 45 − 35 = 170 mg/dL (yüksek) ve Non-HDL-K = TK − HDL-K = 250 − 45 = 205 mg/dL hesaplanır. Dördüncü şık Non-HDL-K hesabında hatalı olarak TG/5'i çıkarıp HDL'yi ihmal eden bir çeldiricidir. {{neden: Friedewald formülünün geçerlilik koşulunu doğrula ¦ Trigliserit değerinden Friedewald bölümüyle VLDL payını bul}}
 
 ? coktan
 Diyetinde doymuş yağları azaltan ancak bunların yerine beyaz ekmek, galeta ve şekerli atıştırmalıklar (rafine karbonhidrat) koyan bir bireyin kan lipitlerinde en olası değişiklik aşağıdakilerden hangisidir?
@@ -132,7 +132,7 @@ Günlük 1800 kkal enerji alan koroner arter hastası bir bireyde doymuş yağ a
 - 10 g ve 1 g
 - 14 g ve 4 g
 * 14 g ve 2 g
-> 1 g yağ = 9 kkal olduğundan: Doymuş yağ enerjisi = 1800 × 0,07 = 126 kkal; gram karşılığı = 126 / 9 = 14 g/gün. Trans yağ enerjisi = 1800 × 0,01 = 18 kkal; gram karşılığı = 18 / 9 = 2 g/gün (tercihen 0 g). İlk şıktaki 20 g değeri genel toplum için %10 doymuş yağ sınırına karşılık geldiğinden yüksek riskli kalp hastası için yanlıştır.
+> 1 g yağ = 9 kkal olduğundan: Doymuş yağ enerjisi = 1800 × 0,07 = 126 kkal; gram karşılığı = 126 / 9 = 14 g/gün. Trans yağ enerjisi = 1800 × 0,01 = 18 kkal; gram karşılığı = 18 / 9 = 2 g/gün (tercihen 0 g). İlk şıktaki 20 g değeri genel toplum için %10 doymuş yağ sınırına karşılık geldiğinden yüksek riskli kalp hastası için yanlıştır. {{neden: Doymuş yağ enerjisini yağ enerji katsayısına böl ¦ Günlük enerjiyi trans yağ üst sınır yüzdesiyle çarp ¦ Trans yağ enerjisini yağ enerji katsayısına böl}}
 
 ? coktan
 Yüksek LDL kolesterolü nedeniyle günde yaklaşık 2 g bitki sterolü içeren zenginleştirilmiş ürün kullanmaya başlayan bir hastaya hemşirenin vereceği en uygun ek beslenme önerisi hangisidir?
@@ -159,7 +159,7 @@ Günlük 1500 mL sıvı kısıtlaması uygulanan bir kalp yetmezliği hastası s
 - 800 mL
 - 1100 mL
 - 150 mL
-> Sıvı kısıtlamasında suyun yanı sıra çorba, çay ve süt gibi oda sıcaklığında sıvı olan tüm besinler hesaba katılır. Alınan toplam sıvı = 400 + 250 + 300 + 200 = 1150 mL'dir. Kalan sıvı hakkı = 1500 − 1150 = 350 mL olur. 600 mL şıkkı çorbayı sıvıdan saymayan, 1100 mL şıkkı ise yalnızca suyu hesaplayan tipik hatalardır.
+> Sıvı kısıtlamasında suyun yanı sıra çorba, çay ve süt gibi oda sıcaklığında sıvı olan tüm besinler hesaba katılır. Alınan toplam sıvı = 400 + 250 + 300 + 200 = 1150 mL'dir. Kalan sıvı hakkı = 1500 − 1150 = 350 mL olur. 600 mL şıkkı çorbayı sıvıdan saymayan, 1100 mL şıkkı ise yalnızca suyu hesaplayan tipik hatalardır. {{neden: Tüketilen tüm sıvı besinlerin hacimlerini topla ¦ Günlük sıvı sınırından alınan toplam sıvıyı çıkar}}
 
 ? coktan
 Atorvastatin (statin grubu) kullanan 58 yaşındaki bir hasta "Kolesterolümü daha hızlı düşürsün diye her sabah bir bardak taze sıkılmış greyfurt suyu içiyorum" demektedir. Hemşirenin öncelikli yanıtı ve gerekçesi hangisidir?
@@ -202,7 +202,7 @@ Kalp yetmezliğinde sıvı tutulumunun fizyopatolojik mekanizmasını (RAAS ve A
 
 ? klasik
 Günde 2000 kkal enerji alan koroner arter hastası bir birey için: a) Doymuş yağ (< %7) ve trans yağ (< %1) üst sınırlarını gram olarak hesaplayınız. b) 14 g / 1000 kkal ölçütüne göre günlük toplam posa hedefini bulunuz. c) Çözünür posa hedefini ve üç besin kaynağını yazınız.
-= a) Doymuş yağ: 2000 × 0,07 = 140 kkal; 140 / 9 = 15,56 g (yaklaşık 15,6 g/gün altı). Trans yağ: 2000 × 0,01 = 20 kkal; 20 / 9 = 2,22 g (yaklaşık 2,2 g/gün altı, tercihen 0 g) (5 puan). b) Toplam posa: (2000 / 1000) × 14 = 28 g/gün (2 puan). c) Çözünür posa hedefi günde en az 5-10 g'dır; kaynaklar (en az 3 örnek): yulaf, arpa, kuru fasulye, nohut, mercimek, elma, portakal, keten tohumu, psilyum (3 puan).
+= a) Doymuş yağ: 2000 × 0,07 = 140 kkal; 140 / 9 = 15,56 g (yaklaşık 15,6 g/gün altı). Trans yağ: 2000 × 0,01 = 20 kkal; 20 / 9 = 2,22 g (yaklaşık 2,2 g/gün altı, tercihen 0 g) (5 puan). b) Toplam posa: (2000 / 1000) × 14 = 28 g/gün (2 puan). c) Çözünür posa hedefi günde en az 5-10 g'dır; kaynaklar (en az 3 örnek): yulaf, arpa, kuru fasulye, nohut, mercimek, elma, portakal, keten tohumu, psilyum (3 puan). {{neden: Günlük enerjiyi doymuş yağ üst sınır yüzdesiyle çarp ¦ Doymuş yağ enerjisini yağ enerji katsayısına böl ¦ Günlük enerjiyi trans yağ üst sınır yüzdesiyle çarp}}
 > Hesaplamalarda 1 g yağ = 9 kkal dönüşümü doğru uygulanmalı ve kalp hastasında doymuş yağ için genel %10 yerine %7 sınırı kullanılmalıdır.
 
 ? klasik
@@ -212,7 +212,7 @@ Günde 2000 kkal enerji alan koroner arter hastası bir birey için: a) Doymuş 
 
 ? klasik
 Bir hastanın açlık kan lipit sonuçları şöyledir: Total kolesterol = 224 mg/dL, HDL-K = 44 mg/dL, Trigliserit = 150 mg/dL. Friedewald formülünün uygulanma koşulunu belirterek LDL-K ve Non-HDL-K değerlerini hesaplayınız ve tüm profili klinik olarak yorumlayınız.
-= Koşul: Friedewald formülü yalnızca trigliserit 400 mg/dL'nin altındaysa güvenilir biçimde uygulanır; burada 150 < 400 olduğundan uygundur (2 puan). Hesaplama: TG / 5 = 150 / 5 = 30 mg/dL; LDL-K = 224 − 44 − 30 = 150 mg/dL; Non-HDL-K = 224 − 44 = 180 mg/dL (4 puan). Klinik yorum: Total kolesterol (200-239), LDL-K (130-159) ve trigliserit (150-199) sınırda yüksektir; HDL-K 44 mg/dL koruyucu düzeyin (≥ 60) altındadır (erkekte alt sınırın hemen üzerinde, kadında ise < 50 olduğu için düşük/riskli kabul edilir). Yaşam tarzı ve Akdeniz tipi beslenme değişikliği önerilir (4 puan).
+= Koşul: Friedewald formülü yalnızca trigliserit 400 mg/dL'nin altındaysa güvenilir biçimde uygulanır; burada 150 < 400 olduğundan uygundur (2 puan). Hesaplama: TG / 5 = 150 / 5 = 30 mg/dL; LDL-K = 224 − 44 − 30 = 150 mg/dL; Non-HDL-K = 224 − 44 = 180 mg/dL (4 puan). Klinik yorum: Total kolesterol (200-239), LDL-K (130-159) ve trigliserit (150-199) sınırda yüksektir; HDL-K 44 mg/dL koruyucu düzeyin (≥ 60) altındadır (erkekte alt sınırın hemen üzerinde, kadında ise < 50 olduğu için düşük/riskli kabul edilir). Yaşam tarzı ve Akdeniz tipi beslenme değişikliği önerilir (4 puan). {{neden: Friedewald formülü için trigliseritten VLDL payını bul ¦ Total kolesterolden HDL-K ve VLDL payını çıkar ¦ Total kolesterolden HDL-K değerini çıkar}}
 > HDL-K yorumunda cinsiyet eşiklerinin (erkek < 40, kadın < 50 mg/dL) belirtilmesi klinik değerlendirmenin eksiksiz olduğunu gösterir.
 
 ## zor
@@ -224,7 +224,7 @@ Bir hastanın açlık kan lipit sonuçları şöyledir: Total kolesterol = 224 m
 - 232 mg/dL; çok yüksek LDL-K ve düşük HDL-K
 - 182 mg/dL; yüksek LDL-K ve koruyucu HDL-K
 * 190 mg/dL; çok yüksek LDL-K ve düşük HDL-K nedeniyle belirgin aterojenik risk
-> TG 210 < 400 olduğundan Friedewald uygulanır: TG / 5 = 210 / 5 = 42 mg/dL; LDL-K = 268 − 36 − 42 = 190 mg/dL (≥ 190 mg/dL çok yüksek sınıftadır). HDL-K erkek için < 40 mg/dL olduğundan düşük/risklidir; Non-HDL-K = 232 mg/dL'dir. Üçüncü şık Non-HDL-K değerini (232) LDL-K ile karıştıran güçlü bir çeldiricidir.
+> TG 210 < 400 olduğundan Friedewald uygulanır: TG / 5 = 210 / 5 = 42 mg/dL; LDL-K = 268 − 36 − 42 = 190 mg/dL (≥ 190 mg/dL çok yüksek sınıftadır). HDL-K erkek için < 40 mg/dL olduğundan düşük/risklidir; Non-HDL-K = 232 mg/dL'dir. Üçüncü şık Non-HDL-K değerini (232) LDL-K ile karıştıran güçlü bir çeldiricidir. {{neden: Koşulu doğrulayıp trigliseritten VLDL payını bul ¦ Total kolesterolden HDL-K ve VLDL payını çıkar}}
 
 ? coktan
 Açlık trigliserit düzeyi 480 mg/dL, total kolesterolü 270 mg/dL ve HDL-K düzeyi 34 mg/dL ölçülen bir hastada LDL kolesterol değerlendirmesi için en doğru yaklaşım hangisidir?
@@ -242,7 +242,7 @@ Açlık trigliserit düzeyi 480 mg/dL, total kolesterolü 270 mg/dL ve HDL-K dü
 - 4,8 g tuz; sınırın %96'sı
 * 3,6 g tuz; sınırın %72'si
 - 1,44 g tuz; sınırın %36'sı
-> Paket 150 g / 50 g = 3 porsiyondur. Toplam sodyum = 3 × 480 = 1440 mg'dır. Tuz eşdeğeri = 1440 / 400 = 3,6 g tuz. Günlük 2000 mg sınırına oranı = (1440 / 2000) × 100 = %72'dir. İlk şık etiketteki porsiyon sayısını (3 porsiyon) çarpmayı unutan hastaların ve öğrencilerin en sık yaptığı hatayı yansıtır.
+> Paket 150 g / 50 g = 3 porsiyondur. Toplam sodyum = 3 × 480 = 1440 mg'dır. Tuz eşdeğeri = 1440 / 400 = 3,6 g tuz. Günlük 2000 mg sınırına oranı = (1440 / 2000) × 100 = %72'dir. İlk şık etiketteki porsiyon sayısını (3 porsiyon) çarpmayı unutan hastaların ve öğrencilerin en sık yaptığı hatayı yansıtır. {{neden: Paket ağırlığını porsiyon ağırlığına böl ¦ Porsiyon sayısını bir porsiyondaki sodyumla çarp ¦ Toplam sodyumu bir gram tuzdaki sodyuma böl ¦ Alınan sodyumu günlük sınıra bölüp yüzdeye çevir}}
 
 ? coktan
 Kronik kalp yetmezliği nedeniyle furosemid (loop diüretik) ve digoksin kullanan 70 yaşındaki bir hastada bulantı, görmede sarı-yeşil bulanıklık, halsizlik ve bradikardi gelişmiş; serum potasyumu 2,9 mEq/L ölçülmüştür. Hemşirenin bu tabloyu yorumlaması ve öncelikli girişimi hangisidir?
@@ -292,7 +292,7 @@ Digoksin kullanan bir hastanın ilacın bağırsaktan emilimini artırmak için 
 
 ? klasik
 VAKA: 66 yaşında, 175 cm boyunda, 92 kg ağırlığında erkek hasta koroner arter hastalığı ve kronik kalp yetmezliği nedeniyle polikliniğe başvuruyor. Son 2 günde ağırlığı 2,2 kg artmış, bacaklarında gode bırakan ödemi var. Açlık lipitleri: TK = 256 mg/dL, HDL-K = 36 mg/dL, TG = 230 mg/dL. Simvastatin, furosemid ve ramipril kullanıyor; kahvaltıda sık sık sucuk, salamura peynir, tuzlu zeytin yediğini ve her sabah greyfurt suyu içtiğini belirtiyor. a) BKİ, LDL-K ve Non-HDL-K değerlerini hesaplayıp yorumlayınız. b) Klinik, beslenme ve ilaç-besin sorunlarını belirleyiniz. c) NANDA-I diliyle iki hemşirelik tanısı yazınız. d) Öncelikli beş hemşirelik girişimini gerekçeleriyle belirtiniz.
-= a) BKİ = 92 / (1,75 × 1,75) = 92 / 3,0625 = 30,04 kg/m² (1. derece obez). TG 230 < 400 olduğundan Friedewald uygulanır: LDL-K = 256 − 36 − (230 / 5) = 256 − 36 − 46 = 174 mg/dL (koroner arter hastası için yüksek); Non-HDL-K = 256 − 36 = 220 mg/dL; HDL-K 36 mg/dL (erkekte < 40 olduğu için düşük/riskli) (3 puan). b) Sorunlar: 2 günde 2,2 kg artış ve ödem sıvı yüklenmesi (dekompansasyon) alarmı; sucuk/salamura peynir/zeytin yüksek doymuş yağ ve gizli sodyum yükü; simvastatin + greyfurt suyu miyopati/rabdomiyoliz riski; ramipril ve furosemid birlikte kullanımında potasyum izlemi gerekliliği (2 puan). c) NANDA-I tanıları: 1) Sıvı Hacim Fazlalığı (kalp yetmezliği ve aşırı sodyum alımına bağlı sıvı tutulumu ile ilişkili; 2 günde 2,2 kg artış ve ödemle kendini gösteren); 2) Bilgi Eksikliği (gizli sodyum, doymuş yağ ve statin-greyfurt etkileşimi konusunda) (2 puan). d) Girişimler ve gerekçeleri: 1) Vital bulgular, akciğer sesleri ve ödemi değerlendirip kilo artışını derhâl hekime bildirmek (erken dekompansasyon yönetimi); 2) Greyfurt suyunu hemen kestirmek ve kas ağrısı/güçsüzlüğü sorgulamak (statin toksisitesini önleme); 3) Serum elektrolitlerini (özellikle K, Na) izlemek (diüretik/ACEi güvenliği); 4) Sucuk, salamura peynir ve tuzlu zeytin yerine az tuzlu Akdeniz kahvaltısı ve etiket okuma eğitimi vermek, evde yemek hazırlayan aile bireyini eğitime katmak (doymuş yağ ve gizli sodyumu azaltma); 5) Günlük sabah tartı kuralını öğretip ayrıntılı diyet planı için diyetisyene yönlendirmek (tekrar yatışı önleme) (3 puan).
+= a) BKİ = 92 / (1,75 × 1,75) = 92 / 3,0625 = 30,04 kg/m² (1. derece obez). TG 230 < 400 olduğundan Friedewald uygulanır: LDL-K = 256 − 36 − (230 / 5) = 256 − 36 − 46 = 174 mg/dL (koroner arter hastası için yüksek); Non-HDL-K = 256 − 36 = 220 mg/dL; HDL-K 36 mg/dL (erkekte < 40 olduğu için düşük/riskli) (3 puan). b) Sorunlar: 2 günde 2,2 kg artış ve ödem sıvı yüklenmesi (dekompansasyon) alarmı; sucuk/salamura peynir/zeytin yüksek doymuş yağ ve gizli sodyum yükü; simvastatin + greyfurt suyu miyopati/rabdomiyoliz riski; ramipril ve furosemid birlikte kullanımında potasyum izlemi gerekliliği (2 puan). c) NANDA-I tanıları: 1) Sıvı Hacim Fazlalığı (kalp yetmezliği ve aşırı sodyum alımına bağlı sıvı tutulumu ile ilişkili; 2 günde 2,2 kg artış ve ödemle kendini gösteren); 2) Bilgi Eksikliği (gizli sodyum, doymuş yağ ve statin-greyfurt etkileşimi konusunda) (2 puan). d) Girişimler ve gerekçeleri: 1) Vital bulgular, akciğer sesleri ve ödemi değerlendirip kilo artışını derhâl hekime bildirmek (erken dekompansasyon yönetimi); 2) Greyfurt suyunu hemen kestirmek ve kas ağrısı/güçsüzlüğü sorgulamak (statin toksisitesini önleme); 3) Serum elektrolitlerini (özellikle K, Na) izlemek (diüretik/ACEi güvenliği); 4) Sucuk, salamura peynir ve tuzlu zeytin yerine az tuzlu Akdeniz kahvaltısı ve etiket okuma eğitimi vermek, evde yemek hazırlayan aile bireyini eğitime katmak (doymuş yağ ve gizli sodyumu azaltma); 5) Günlük sabah tartı kuralını öğretip ayrıntılı diyet planı için diyetisyene yönlendirmek (tekrar yatışı önleme) (3 puan). {{neden: Ağırlığı metre cinsinden boyun karesine böl}}
 > Bütüncül vaka çözümünde hem sayısal doğruluk (BKİ 30,04; LDL-K 174; Non-HDL-K 220) hem de yaşamı tehdit edebilecek acil önceliklerin (dekompansasyon alarmı ve statin-greyfurt etkileşimi) ilk sıraya konması belirleyicidir.
 
 ? klasik

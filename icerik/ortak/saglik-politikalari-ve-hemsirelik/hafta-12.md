@@ -113,7 +113,7 @@ Nüfusu 320.000 olan bir ilde 800 hemşire çalışmaktadır. Bu ilde 1000 kişi
 - 25
 * 2,5
 - 40
-> Formül: (hemşire ÷ nüfus) × 1000. Adımlar: 800 ÷ 320.000 = 0,0025; 0,0025 × 1000 = 2,5. En çekici yanlış 0,25'tir; bu, 1000 yerine 100 ile çarpıldığında elde edilir.
+> Formül: (hemşire ÷ nüfus) × 1000. Adımlar: 800 ÷ 320.000 = 0,0025; 0,0025 × 1000 = 2,5. En çekici yanlış 0,25'tir; bu, 1000 yerine 100 ile çarpıldığında elde edilir. {{neden: Hemşire sayısını toplam nüfusa böl ¦ Oranı hedef nüfus ölçeğine çevir}}
 
 ? dy
 Özel bir hastanede 4857 sayılı İş Kanunu'na tabi çalışan hemşire için haftalık çalışma süresi kural olarak en fazla 45 saattir.
@@ -136,7 +136,7 @@ Bir hastanede yıl içinde ortalama 60 hemşire çalışmış ve 9 hemşire işt
 - 6,7
 - 9
 * 15
-> Formül: (ayrılan ÷ ortalama çalışan) × 100. Adımlar: 9 ÷ 60 = 0,15; 0,15 × 100 = 15. En çekici yanlış 6,7'dir; bu, oran ters kurulup 60 ÷ 9 hesaplandığında çıkan sayıdır.
+> Formül: (ayrılan ÷ ortalama çalışan) × 100. Adımlar: 9 ÷ 60 = 0,15; 0,15 × 100 = 15. En çekici yanlış 6,7'dir; bu, oran ters kurulup 60 ÷ 9 hesaplandığında çıkan sayıdır. {{neden: Ayrılan sayısını ortalama çalışan sayısına böl ¦ Oranı yüzde biçimine çevir}}
 
 ? dy
 Türkiye'de hemşireler için, tabip odalarına benzer biçimde kanunla kurulmuş ve üyeliği zorunlu bir meslek birliği bulunmaktadır.
@@ -175,8 +175,8 @@ Hemşirelik Kanunu'nun hemşireye tanıdığı bağımsız ve bağımlı işlevl
 ? klasik
 Bir yoğun bakım pozisyonunun günün her saatinde dolu olması gerekmektedir. (a) Haftalık kaç saat hizmet gerekir? (b) Haftada 40 saat çalışan hemşirelerle kaç hemşire gerekir? (c) 12 saatlik vardiya düzeninde haftada kaç vardiya düzenlenmelidir? Adımları gösteriniz.
 = Örnek cevap: (a) 24 × 7 = 168 saat. (b) 168 ÷ 40 = 4,2 hemşire (izinler hariç; uygulamada en az 5 kişilik plan gerekir). (c) 168 ÷ 12 = 14 vardiya.
-= Puanlama: (a) 3 puan, (b) 4 puan (izin yorumu 1 puan dahil), (c) 3 puan.
-> Hesap: 24 × 7 = 168; 168 ÷ 40 = 4,2; 168 ÷ 12 = 14. Kesirli sonucun gerçekte yukarı yuvarlanması gerektiğinin fark edilmesi önemlidir.
+= Puanlama: (a) 3 puan, (b) 4 puan (izin yorumu 1 puan dahil), (c) 3 puan. {{neden: Haftalık toplam saati vardiya süresine böl}}
+> Hesap: 24 × 7 = 168; 168 ÷ 40 = 4,2; 168 ÷ 12 = 14. Kesirli sonucun gerçekte yukarı yuvarlanması gerektiğinin fark edilmesi önemlidir. {{neden: Günlük saati haftanın gün sayısıyla çarp ¦ Haftalık toplam saati haftalık çalışma süresine böl ¦ Haftalık toplam saati vardiya süresine böl}}
 
 ? klasik
 Dahiliye servisinde 34 hasta varken gece 2 hemşire görev yapmaktadır. Hemşire başına düşen hasta sayısını hesaplayınız, bu durumun hasta ve hemşire açısından olası sonuçlarını ve hemşirenin yapması gerekenleri açıklayınız.
@@ -240,7 +240,7 @@ Kamuda çalışan bir hemşire hafta içi 5 gün 08.00-16.00 arası çalışmakt
 - 72 ve 40
 * 72 ve 32
 - 88 ve 48
-> Adımlar: mesai 5 × 8 = 40 saat; nöbet 2 × 16 = 32 saat; toplam 40 + 32 = 72 saat; yasal süre 40 olduğundan fazla çalışma 72 − 40 = 32 saattir. En çekici yanlış "88 ve 48"dir; bu, 16.00-08.00 nöbetinin 24 saat sayılmasıyla bulunur (2 × 24 = 48). Oysa nöbet 16 saattir.
+> Adımlar: mesai 5 × 8 = 40 saat; nöbet 2 × 16 = 32 saat; toplam 40 + 32 = 72 saat; yasal süre 40 olduğundan fazla çalışma 72 − 40 = 32 saattir. En çekici yanlış "88 ve 48"dir; bu, 16.00-08.00 nöbetinin 24 saat sayılmasıyla bulunur (2 × 24 = 48). Oysa nöbet 16 saattir. {{neden: Hafta içi gün sayısını günlük mesaiyle çarp ¦ Haftalık nöbet sayısını nöbet süresiyle çarp ¦ Mesai ve nöbet sürelerini topla ¦ Toplam süreden haftalık yasal süreyi çıkar}}
 
 ? coktan
 Aşağıdakilerden hangisi, Türk Hemşireler Derneği gibi gönüllü üyelikli bir meslek derneğinin yasal olarak yapamayacağı, ancak kanunla kurulmuş bir meslek odasının yapabileceği bir işlevdir?
@@ -279,8 +279,8 @@ Türkiye'deki hemşire açığını azaltmak için eğitim, istihdam, hemşireni
 ? klasik
 12 yataklı, tamamen dolu bir yoğun bakımda her vardiyada 2 hastaya 1 hemşire düşmesi isteniyor. (a) Her an kaç hemşire bulunmalıdır? (b) 8 saatlik üçlü vardiyada günde toplam kaç hemşire-vardiyası gerekir? (c) Haftalık toplam kaç hemşire-saat gerekir? (d) Haftada 40 saat çalışan hemşirelerle (izinler hariç) kaç hemşire gerekir? Adımları gösteriniz.
 = Örnek cevap: (a) 12 ÷ 2 = 6 hemşire. (b) 6 × 3 = 18 hemşire-vardiyası. (c) 6 × 168 = 1008 hemşire-saat (168 = 24 × 7). (d) 1008 ÷ 40 = 25,2 hemşire; uygulamada yukarı yuvarlanır ve izinler için ek kadro planlanır.
-= Puanlama: (a) 2, (b) 2, (c) 3, (d) 3 puan.
-> Kontrol: 24 × 7 = 168; 6 × 168 = 1008; 1008 ÷ 40 = 25,2. Bu sonuç, tek bir yoğun bakım için bile gereken kadronun ne kadar büyük olduğunu gösterir.
+= Puanlama: (a) 2, (b) 2, (c) 3, (d) 3 puan. {{neden: Toplam yatak sayısını hemşire başına düşen hastaya böl ¦ Anlık hemşire sayısını günlük vardiya sayısıyla çarp ¦ Anlık hemşire sayısını haftalık toplam saatle çarp}}
+> Kontrol: 24 × 7 = 168; 6 × 168 = 1008; 1008 ÷ 40 = 25,2. Bu sonuç, tek bir yoğun bakım için bile gereken kadronun ne kadar büyük olduğunu gösterir. {{neden: Günlük saati haftanın gün sayısıyla çarp ¦ Anlık hemşire sayısını haftalık toplam saatle çarp ¦ Toplam hemşire-saati haftalık çalışma süresine böl}}
 
 ? klasik
 Türkiye'de hemşirelerin mesleki örgütlenmesinin zayıf kalmasının nedenlerini ve bunun sağlık politikalarına etkisini tartışınız.

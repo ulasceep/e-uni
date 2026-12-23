@@ -54,7 +54,7 @@ Listenin sonuna eleman ekleyen metot hangisidir?
 - 9 3 26
 - 5 9 26
 * 9 1 26
-> 5 + 3 + 8 + 1 + 9 = 26.
+> 5 + 3 + 8 + 1 + 9 = 26. {{neden: sum çağrısı için listedeki tüm elemanları topla}}
 
 ? dy
 Python listeleri farklı tipte elemanlar içerebilir.
@@ -78,7 +78,7 @@ Bir listedeki en büyük elemanı ve indisini (a) yerleşik fonksiyonlarla, (b) 
 
 ? klasik
 `a = [1, 2, 3]` listesine sırasıyla a.append(4), a.insert(0, 0), a.remove(2), x = a.pop() işlemleri uygulanıyor. Her adımdan sonra listeyi ve x'i yazınız.
-= [1, 2, 3, 4] → [0, 1, 2, 3, 4] → [0, 1, 3, 4] → x = 4, [0, 1, 3]. Puanlama: her adım 2, x 2.
+= [1, 2, 3, 4] → [0, 1, 2, 3, 4] → [0, 1, 3, 4] → x = 4, [0, 1, 3]. Puanlama: her adım 2, x 2. {{neden: Sona ekleme, başa yerleştirme, değer silme ve sondan çıkarma uygula}}
 > pop elemanı listeden çıkarır ve döndürür.
 
 ? klasik

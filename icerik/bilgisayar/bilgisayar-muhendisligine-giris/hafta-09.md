@@ -96,7 +96,7 @@ for (i = 1; i <= 10; i += 3)
     s += i;
 printf("%d %d\n", s, i);
 ```
-= i = 1, 4, 7, 10 değerleri için gövde çalışır (4 kez): s = 1 + 4 + 7 + 10 = 22. i = 13 olunca koşul (13 ≤ 10) yanlış ⇒ döngü biter. Çıktı: `22 13`. Puanlama: değerler 4, çıktı 4, i'nin son değeri açıklaması 2.
+= i = 1, 4, 7, 10 değerleri için gövde çalışır (4 kez): s = 1 + 4 + 7 + 10 = 22. i = 13 olunca koşul (13 ≤ 10) yanlış ⇒ döngü biter. Çıktı: `22 13`. Puanlama: değerler 4, çıktı 4, i'nin son değeri açıklaması 2. {{neden: i değerini üçer artırarak s toplamına ekle ¦ Son artırmadan sonra döngü koşulunu denetle ¦ }}
 > Döngü değişkeni, koşulu ilk kez sağlamayan değerde kalır.
 
 ## orta
@@ -167,7 +167,7 @@ switch (k) {
 
 ? klasik
 Aşağıdaki işlemlerin sonuçlarını C ve Python için ayrı ayrı bulunuz ve farkları açıklayınız: (a) 7 / 2 (b) −7 / 2 (C) ve −7 // 2 (Python) (c) −7 % 3.
-= (a) C: 3 (tam sayı bölmesi); Python: 3.5 (/ her zaman gerçel bölme). (b) C: −3 (sıfıra doğru keser); Python: −4 (aşağı, −∞'a yuvarlar). (c) C: −1 (işaret bölünenle aynı, (−7) = (−3)(3) + (−1)); Python: 2 (işaret bölenle aynı, (−7) = (−4)(3) + 2). Her iki dilde de bölüm · bölen + kalan = bölünen eşitliği korunur. Puanlama: (a) 3, (b) 3, (c) 4.
+= (a) C: 3 (tam sayı bölmesi); Python: 3.5 (/ her zaman gerçel bölme). (b) C: −3 (sıfıra doğru keser); Python: −4 (aşağı, −∞'a yuvarlar). (c) C: −1 (işaret bölünenle aynı, (−7) = (−3)(3) + (−1)); Python: 2 (işaret bölenle aynı, (−7) = (−4)(3) + 2). Her iki dilde de bölüm · bölen + kalan = bölünen eşitliği korunur. Puanlama: (a) 3, (b) 3, (c) 4. {{neden: C'deki sıfıra kesen bölümden kalanı bul ¦ Python'daki aşağı yuvarlayan bölümden kalanı bul}}
 > Negatif sayılarla mod alırken dilin kuralını bilmek gerekir; dizi indisi hesaplarında hata kaynağıdır.
 
 ? klasik
@@ -199,7 +199,7 @@ else printf("guvenli\n");
 
 ? klasik
 Bir program her çalıştırmada aynı işi yapmaktadır. Derlenen sürümde derleme 20 s, her çalıştırma 0,5 s; yorumlanan sürümde her çalıştırma 3 s sürmektedir. Kaç çalıştırmadan sonra derleme yaklaşımı toplam sürede avantajlı olur? Yorumlamanın hangi durumlarda yine de tercih edildiğini açıklayınız.
-= Derlenen: 20 + 0,5n; yorumlanan: 3n. 20 + 0,5n < 3n ⇔ 20 < 2,5n ⇔ n > 8 ⇒ 9. çalıştırmadan itibaren derleme avantajlıdır (n = 8'de eşit: 24 s). Yorumlama; sık değiştirilip denenen kodlarda (geliştirme aşaması, betikler), etkileşimli kullanımda (REPL, veri analizi) ve taşınabilirlik önemli olduğunda tercih edilir. Puanlama: denklem 3, eşik 4, yorum 3.
+= Derlenen: 20 + 0,5n; yorumlanan: 3n. 20 + 0,5n < 3n ⇔ 20 < 2,5n ⇔ n > 8 ⇒ 9. çalıştırmadan itibaren derleme avantajlıdır (n = 8'de eşit: 24 s). Yorumlama; sık değiştirilip denenen kodlarda (geliştirme aşaması, betikler), etkileşimli kullanımda (REPL, veri analizi) ve taşınabilirlik önemli olduğunda tercih edilir. Puanlama: denklem 3, eşik 4, yorum 3. {{neden: Derlenen süreyi yorumlanandan küçük tutup n'yi yalnız bırak ¦ Sınırı aşan ilk tam sayı çalıştırmayı seç}}
 > Gerçek sistemlerde JIT derleyiciler bu iki yaklaşımın avantajlarını birleştirir.
 
 ? klasik
@@ -229,7 +229,7 @@ Aşağıdaki C döngüsünden sonra t'nin değeri nedir? `int t = 0; for (int p 
 - 24
 - 10
 - 14
-> p = 0: 6, p = 1: 6, p = 2: 5, p = 3: 3.
+> p = 0: 6, p = 1: 6, p = 2: 5, p = 3: 3. {{neden: Her p değeri için iç döngüdeki q değerlerini topla}}
 
 ? coktan
 Python'da `def f(l=[]): l.append(1); return len(l)` tanımından sonra `f()` iki kez çağrılırsa dönen değerler nedir?
@@ -278,7 +278,7 @@ printf("%d\n", n);
 
 ? klasik
 8 bitlik `unsigned char` ve `signed char` tipleriyle aşağıdaki işlemlerin sonuçlarını bulunuz ve nedenini açıklayınız: (a) unsigned char c = 250; c += 10; (b) signed char s = 127; s = s + 1; (dönüşümde sarma kabul ediniz) (c) Bir sayaç değişkeni olarak unsigned char kullanılan `for (unsigned char i = 0; i < 300; i++)` döngüsünün davranışı nedir?
-= (a) 260 mod 256 = 4 (işaretsiz taşmada değer modüler sarar). (b) 128 temsil edilemez; 8 bit 2'ye tümleyende 10000000 = −128 olur. (c) i en fazla 255 olabilir; 255'ten sonra 0'a sarar, i < 300 hep doğrudur ⇒ sonsuz döngü. Puanlama: (a) 3, (b) 3, (c) 4.
+= (a) 260 mod 256 = 4 (işaretsiz taşmada değer modüler sarar). (b) 128 temsil edilemez; 8 bit 2'ye tümleyende 10000000 = −128 olur. (c) i en fazla 255 olabilir; 255'ten sonra 0'a sarar, i < 300 hep doğrudur ⇒ sonsuz döngü. Puanlama: (a) 3, (b) 3, (c) 4. {{neden: Sekiz bit sınırını aşan toplamın modunu al ¦ En yüksek bit işarete dönünce ikiye tümleyen değerini oku ¦ }}
 > Veri tipi aralıkları (5. hafta) gerçek programlarda böyle sessiz hatalara yol açar.
 
 ? klasik
@@ -290,7 +290,7 @@ def ortalama(notlar):
         toplam += notlar[i]
     return toplam / len(notlar)
 ```
-= Mantık hatası: range(1, len(notlar)) 0. indisi atlar; ilk not toplama katılmaz. Çalışma zamanı hatası riski: boş liste verilirse len = 0 ⇒ ZeroDivisionError. Düzeltme: `def ortalama(notlar): if not notlar: return 0` (veya hata fırlat); `toplam = 0; for n in notlar: toplam += n; return toplam / len(notlar)` (ya da `sum(notlar) / len(notlar)`). Örnek: [80, 90, 70] için hatalı kod 53,3, doğrusu 80 verir. Puanlama: iki hata 3 + 3, düzeltme 4.
+= Mantık hatası: range(1, len(notlar)) 0. indisi atlar; ilk not toplama katılmaz. Çalışma zamanı hatası riski: boş liste verilirse len = 0 ⇒ ZeroDivisionError. Düzeltme: `def ortalama(notlar): if not notlar: return 0` (veya hata fırlat); `toplam = 0; for n in notlar: toplam += n; return toplam / len(notlar)` (ya da `sum(notlar) / len(notlar)`). Örnek: [80, 90, 70] için hatalı kod 53,3, doğrusu 80 verir. Puanlama: iki hata 3 + 3, düzeltme 4. {{neden:  ¦ Sıfıra bölme gerçekleşince istisna oluşur}}
 > Sınır durumlarını (boş liste, tek eleman) test etmek bu tür hataları ortaya çıkarır.
 
 ? klasik
@@ -325,5 +325,5 @@ for i in range(1, 10, 2):
     s += i
 print(s, i)
 ```
-= range(1, 10, 2) = 1, 3, 5, 7, 9 (10 dahil değil). s = 1 + 3 + 5 + 7 + 9 = 25. Çıktı: `25 9`. Python'da i, range'in ürettiği son değerde (9) kalır; C'deki `for (i = 1; i < 10; i += 2)` döngüsünde ise i, koşulu bozan değere (11) artırıldıktan sonra döngü biter, yani çıkışta i = 11'dir. Puanlama: değerler 3, çıktı 3, fark açıklaması 4.
+= range(1, 10, 2) = 1, 3, 5, 7, 9 (10 dahil değil). s = 1 + 3 + 5 + 7 + 9 = 25. Çıktı: `25 9`. Python'da i, range'in ürettiği son değerde (9) kalır; C'deki `for (i = 1; i < 10; i += 2)` döngüsünde ise i, koşulu bozan değere (11) artırıldıktan sonra döngü biter, yani çıkışta i = 11'dir. Puanlama: değerler 3, çıktı 3, fark açıklaması 4. {{neden: range tarafından üretilen tek sayıları topla}}
 > Python'un for döngüsü bir dizideki elemanları tek tek dolaşır; C'nin for'u ise koşul denetimli bir while döngüsüdür.

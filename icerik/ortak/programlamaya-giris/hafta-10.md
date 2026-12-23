@@ -123,7 +123,7 @@ Bir 3×4 matristeki en büyük elemanı ve bulunduğu satır-sütun konumunu bul
 - 10
 - 14
 - 5
-> 2 · 4 + 3 = 11.
+> 2 · 4 + 3 = 11. {{neden: Atama formülünde i ve j indekslerini yerine koy}}
 
 ? coktan
 `int a[2][3] = {{1, 2, 3}, {4, 5, 6}};` için t[j][i] = a[i][j] ile oluşturulan devrik matrisin boyutu ve t[2][0] değeri nedir?
@@ -270,7 +270,7 @@ Bir sinema salonunun oturma düzeni 5×8'lik bir char dizisiyle tutuluyor ('.' b
 
 ? klasik
 Bir matrisin "eyer noktası"nı (bulunduğu satırın en küçüğü ve sütununun en büyüğü olan eleman) bulan algoritmayı yazınız. {{3, 8, 4}, {9, 11, 10}, {7, 5, 6}} için sonucu bulunuz.
-= Her satır i için satırın en küçük elemanını ve sütununu (mj) bul; sonra o elemanın mj sütununun en büyüğü olup olmadığını kontrol et. Satır 0: min 3 (sütun 0), sütun 0 = {3, 9, 7} max 9 → değil. Satır 1: min 9 (sütun 0), sütun 0 max 9 → eyer noktası 9 (1, 0). Satır 2: min 5 (sütun 1), sütun 1 = {8, 11, 5} max 11 → değil. Puanlama: algoritma 5, adımlar 4, sonuç 1.
+= Her satır i için satırın en küçük elemanını ve sütununu (mj) bul; sonra o elemanın mj sütununun en büyüğü olup olmadığını kontrol et. Satır 0: min 3 (sütun 0), sütun 0 = {3, 9, 7} max 9 → değil. Satır 1: min 9 (sütun 0), sütun 0 max 9 → eyer noktası 9 (1, 0). Satır 2: min 5 (sütun 1), sütun 1 = {8, 11, 5} max 11 → değil. Puanlama: algoritma 5, adımlar 4, sonuç 1. {{neden: Satır en küçüğünü sütununun en büyüğüyle karşılaştır}}
 > Bu kavram oyun kuramında kullanılır.
 
 ? klasik

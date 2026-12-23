@@ -18,7 +18,7 @@
 * 120
 - 720
 - 5
-> 5 · 4 · 3 · 2 · 1 = 120.
+> 5 · 4 · 3 · 2 · 1 = 120. {{neden: Taban duruma ulaşana kadar özyinelemeli çarpımları aç}}
 
 ? coktan
 `def topla(n): return 0 if n == 0 else n + topla(n - 1)` için topla(10) kaçtır?
@@ -27,7 +27,7 @@
 - 100
 * 55
 - 50
-> 10 + 9 + … + 1 = 55.
+> 10 + 9 + … + 1 = 55. {{neden: Taban durum sıfıra kadar özyinelemeli toplamları aç}}
 
 ? coktan
 Temel durumu olmayan özyinelemeli bir fonksiyon Python'da çalıştırılınca ne olur?
@@ -45,7 +45,7 @@ Temel durumu olmayan özyinelemeli bir fonksiyon Python'da çalıştırılınca 
 - 25
 - 16
 - 64
-> 2⁵ = 32.
+> 2⁵ = 32. {{neden: Üs sıfırlanana kadar tabanı kendisiyle özyinelemeli çarp}}
 
 ? coktan
 `def fib(n): return n if n < 2 else fib(n - 1) + fib(n - 2)` için fib(6) kaçtır?
@@ -116,7 +116,7 @@ fib(n) = fib(n − 1) + fib(n − 2) (n < 2 için n) fonksiyonu fib(5) çağrıl
 * 15
 - 25
 - 10
-> C(n) = C(n − 1) + C(n − 2) + 1: 1, 1, 3, 5, 9, 15.
+> C(n) = C(n − 1) + C(n − 2) + 1: 1, 1, 3, 5, 9, 15. {{neden: Her çağrı için iki alt çağrıya kendisini ekleyerek ilerle}}
 
 ? coktan
 Aşağıdaki fonksiyonun yaz(5) çıktısı nedir?
@@ -141,7 +141,7 @@ def yaz(n):
 - "0110"
 - "1110"
 * "1101"
-> 13 = 8 + 4 + 1.
+> 13 = 8 + 4 + 1. {{neden: Sayıyı ikinin kuvvetlerinin toplamı olarak yazarak ikili gösterimi doğrula}}
 
 ? coktan
 `def ters(s): return s if len(s) <= 1 else ters(s[1:]) + s[0]` için ters("abc") nedir?
@@ -159,7 +159,7 @@ def yaz(n):
 - 6
 - 8
 - 9
-> 2³ − 1 = 7.
+> 2³ − 1 = 7. {{neden: Hanoi kulesi en az hamle formülünü uygula}}
 
 ? coktan
 `def f(n): return 0 if n <= 0 else n % 2 + f(n // 2)` için f(13) kaçtır?
@@ -198,7 +198,7 @@ Fibonacci'nin basit özyinelemeli sürümünün neden yavaş olduğunu açıklay
 ? klasik
 3 diskli Hanoi kulesi için hamleleri sırayla yazınız ve hamle sayısını formülle doğrulayınız.
 = A→C, A→B, C→B, A→C, B→A, B→C, A→C (7 hamle = 2³ − 1). İlk üç hamle 2 diski B'ye, 4. hamle en büyük diski C'ye, son üç hamle 2 diski C'ye taşır. Puanlama: hamleler 6, yapı 2, sayı 2.
-> H(n) = 2H(n − 1) + 1 ⇒ 2ⁿ − 1.
+> H(n) = 2H(n − 1) + 1 ⇒ 2ⁿ − 1. {{neden: Üst diskleri taşıma, taban diski taşıma ve geri getirmeyi topla ¦ Özyineleme bağıntısının kapalı form çözümünü yaz}}
 
 ? klasik
 Bir string'in palindrom olup olmadığını özyinelemeli kontrol eden fonksiyonu yazınız ve "kayak" için çağrıları izleyiniz.
@@ -223,7 +223,7 @@ def topla(n):
 - 11
 * 9
 - 15
-> g(2) = 3, g(3) = 5, g(4) = 9.
+> g(2) = 3, g(3) = 5, g(4) = 9. {{neden: Taban değerlerden başlayarak özyineleme bağıntısını sırayla uygula}}
 
 ? coktan
 `def h(n): return n - 10 if n > 100 else h(h(n + 11))` için h(99) kaçtır?
@@ -241,7 +241,7 @@ Hızlı üs fonksiyonunda (h = hus(b, e // 2); e tekse h * h * b, çiftse h * h)
 - 100
 - 512
 - 2048
-> 2¹⁰ = 1024; e: 10 → 5 → 2 → 1 → 0.
+> 2¹⁰ = 1024; e: 10 → 5 → 2 → 1 → 0. {{neden: Üssü her adımda yarılayarak sonucu kare alma ve çarpmayla oluştur}}
 
 ? coktan
 Aşağıdaki fonksiyon [1, [2, [3, 4]], 5] için ne döndürür?
@@ -293,7 +293,7 @@ lsum(L) = L[0] + lsum(L[1:]) biçimindeki özyinelemeli toplam, 5000 elemanlı b
 
 ? klasik
 fib(n) çağrısındaki toplam çağrı sayısı C(n) için bağıntı yazınız (C(0) = C(1) = 1) ve C(5), C(6)'yı hesaplayınız; neden üstel büyüdüğünü açıklayınız.
-= C(n) = C(n − 1) + C(n − 2) + 1. C(2) = 3, C(3) = 5, C(4) = 9, C(5) = 15, C(6) = 25. Her çağrı iki yeni çağrı açar ve aynı alt problemler tekrar çözülür; çağrı sayısı ≈ 1,618ⁿ ile büyür. Puanlama: bağıntı 3, hesaplar 4, açıklama 3.
+= C(n) = C(n − 1) + C(n − 2) + 1. C(2) = 3, C(3) = 5, C(4) = 9, C(5) = 15, C(6) = 25. Her çağrı iki yeni çağrı açar ve aynı alt problemler tekrar çözülür; çağrı sayısı ≈ 1,618ⁿ ile büyür. Puanlama: bağıntı 3, hesaplar 4, açıklama 3. {{neden: İki özyinelemeli çağrıya mevcut çağrıyı ekleyerek bağıntıyı kur ¦ Taban değerlerden başlayarak bağıntıyı sırayla uygula}}
 > Memoization çağrı sayısını n'e indirir.
 
 ? klasik

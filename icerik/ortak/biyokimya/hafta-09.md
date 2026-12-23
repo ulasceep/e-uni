@@ -179,12 +179,12 @@ Karbamoil fosfat sentetaz II (CPS II) mitokondride bulunur ve üre döngüsünü
 
 ? klasik
 `Fosfokreatin + H₂O → Kreatin + Pᵢ` tepkimesinin ΔG°' = −43,0 kJ/mol ve `ATP + H₂O → ADP + Pᵢ` tepkimesinin ΔG°' = −30,5 kJ/mol'dür. `Fosfokreatin + ADP → Kreatin + ATP` tepkimesinin net ΔG°' değerini hesaplayınız ve bu tepkimenin iskelet kasındaki önemini açıklayınız.
-= ADP + Pᵢ → ATP + H₂O ters tepkimesinin ΔG°' değeri +30,5 kJ/mol'dür (30 puan). Net ΔG°' = −43,0 + 30,5 = −12,5 kJ/mol bulunur (40 puan). Klinik/fizyolojik önemi: Fosfokreatin ATP'den daha yüksek fosforil aktarım potansiyeline sahip olduğu için ani kas kasılmasında kreatin kinaz aracılığıyla ADP'den saniyeler içinde hızlı ATP yenilenmesini sağlar (30 puan).
+= ADP + Pᵢ → ATP + H₂O ters tepkimesinin ΔG°' değeri +30,5 kJ/mol'dür (30 puan). Net ΔG°' = −43,0 + 30,5 = −12,5 kJ/mol bulunur (40 puan). Klinik/fizyolojik önemi: Fosfokreatin ATP'den daha yüksek fosforil aktarım potansiyeline sahip olduğu için ani kas kasılmasında kreatin kinaz aracılığıyla ADP'den saniyeler içinde hızlı ATP yenilenmesini sağlar (30 puan). {{neden: Fosfokreatin hidrolizi ile ters ATP tepkimesinin ΔG°' değerlerini topla}}
 > Hesaplamada ATP sentezinin hidrolizin tersi (+30,5 kJ/mol) olduğu unutulmamalıdır.
 
 ? klasik
 Vücudunda herhangi bir anda 60 g ATP havuzu bulunan ve yoğun fiziksel etkinlikte günde 72 kg ATP tüketen bir kişide her bir ATP molekülünün günde ortalama kaç kez yenilendiğini hesaplayınız. İskemi veya hipokside bu küçük ATP havuzunun hücreye etkisini açıklayınız.
-= 72 kg = 72.000 g (20 puan). Günlük devir sayısı = 72.000 g / 60 g = 1200 kez/gün (40 puan). İskemi/hipoksi etkisi: ATP deposu çok küçük olduğu için oksidatif fosforilasyon durduğunda ATP dakikalar içinde tükenir; Na⁺/K⁺-ATPaz pompası durur, hücre içine Na⁺ ve su dolar, hücresel şişme ve hasar gelişir (40 puan).
+= 72 kg = 72.000 g (20 puan). Günlük devir sayısı = 72.000 g / 60 g = 1200 kez/gün (40 puan). İskemi/hipoksi etkisi: ATP deposu çok küçük olduğu için oksidatif fosforilasyon durduğunda ATP dakikalar içinde tükenir; Na⁺/K⁺-ATPaz pompası durur, hücre içine Na⁺ ve su dolar, hücresel şişme ve hasar gelişir (40 puan). {{neden: Günlük ATP tüketimini havuzla aynı birim olan grama çevir ¦ Günlük tüketilen ATP kütlesini vücuttaki ATP havuzuna böl}}
 > Hücreler büyük ATP stoku tutmaz; bunun yerine küçük bir havuzu çok yüksek hızda döndürür.
 
 ? klasik
@@ -221,7 +221,7 @@ Serum ürik asit düzeyi 10,08 mg/dL ölçülen bir hastanın bu değeri µmol/L
 - 500 µmol/L
 * 600 µmol/L
 - 720 µmol/L
-> 10,08 mg/dL = 100,8 mg/L'dir. Molekül kütlesine bölündüğünde 100,8 / 168 = 0,6 mmol/L = 600 µmol/L elde edilir. En çekici yanlış şık olan 500 µmol/L, 8,4 mg/dL değerinin karşılığıdır.
+> 10,08 mg/dL = 100,8 mg/L'dir. Molekül kütlesine bölündüğünde 100,8 / 168 = 0,6 mmol/L = 600 µmol/L elde edilir. En çekici yanlış şık olan 500 µmol/L, 8,4 mg/dL değerinin karşılığıdır. {{neden: Desilitreden litreye geçerek derişimi miligram/litre birimine çevir ¦ Derişimi molekül kütlesine bölüp sonucu mikromol/litre birimine çevir}}
 
 ? coktan
 Acil servise göğüs ağrısıyla başvuran 62 yaşındaki erkek hastaya dil altı nitrogliserin istemi yapılmıştır. Hasta hemşireye 6 saat önce sildenafil kullandığını söylüyor. Hemşirenin bu durumda yapması gereken en doğru yaklaşım ve biyokimyasal gerekçesi hangisidir?
@@ -290,7 +290,7 @@ Yüksek doz metotreksat tedavisinde sağlıklı hücreleri korumak için uygulan
 
 ? klasik
 `ATP + H₂O → AMP + PPᵢ` (ΔG°' = −45,6 kJ/mol) tepkimesinin ardından inorganik pirofosfatazın yürüttüğü `PPᵢ + H₂O → 2 Pᵢ` (ΔG°' = −19,2 kJ/mol) tepkimesinin toplam ΔG°' değerini hesaplayınız. Bu iki basamaklı hidrolizin biyosentez tepkimeleri açısından önemini açıklayınız.
-= Toplam tepkime: `ATP + 2 H₂O → AMP + 2 Pᵢ` (20 puan). Toplam ΔG°' = −45,6 + (−19,2) = −64,8 kJ/mol (40 puan). Biyolojik önemi: Açığa çıkan PPᵢ'nin pirofosfataz tarafından hemen parçalanması hem ortamdan ürünü uzaklaştırır hem de çok büyük negatif ΔG°' oluşturur. Böylece DNA/RNA sentezi veya PRPP'nin kullanıldığı nükleotit sentezi (ör. HGPRT tepkimesi) gibi PPᵢ açığa çıkaran biyosentez tepkimelerini hücre içinde neredeyse geri dönüşümsüz kılar (40 puan).
+= Toplam tepkime: `ATP + 2 H₂O → AMP + 2 Pᵢ` (20 puan). Toplam ΔG°' = −45,6 + (−19,2) = −64,8 kJ/mol (40 puan). Biyolojik önemi: Açığa çıkan PPᵢ'nin pirofosfataz tarafından hemen parçalanması hem ortamdan ürünü uzaklaştırır hem de çok büyük negatif ΔG°' oluşturur. Böylece DNA/RNA sentezi veya PRPP'nin kullanıldığı nükleotit sentezi (ör. HGPRT tepkimesi) gibi PPᵢ açığa çıkaran biyosentez tepkimelerini hücre içinde neredeyse geri dönüşümsüz kılar (40 puan). {{neden: İki ardışık hidroliz basamağının ΔG°' değerlerini topla}}
 > Standart ATP → ADP hidrolizine (−30,5 kJ/mol) kıyasla yaklaşık iki kat daha büyük bir termodinamik itici güç sağlandığı belirtilmelidir.
 
 ? klasik

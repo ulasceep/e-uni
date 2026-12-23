@@ -87,7 +87,7 @@ Bazal metabolizmayı artıran ve azaltan etmenlerden üçer örnek veriniz.
 ? klasik
 70 kg bir erkek ile 60 kg bir kadının bazal metabolizma hızını pratik yöntemle hesaplayınız.
 = Erkek: 1 kkal/kg/saat → 70 × 24 = 1680 kkal/gün. Kadın: 0,9 kkal/kg/saat → 60 × 0,9 × 24 = 1296 kkal/gün.
-= Puanlama: katsayılar 4 puan, iki hesap 3'er puan.
+= Puanlama: katsayılar 4 puan, iki hesap 3'er puan. {{neden: Ağırlığı erkek saatlik katsayısı ve gün saatleriyle çarp ¦ Ağırlığı kadın saatlik katsayısı ve gün saatleriyle çarp}}
 > Pratik yöntem hızlı bir tahmin sağlar; denklemler daha bireysel sonuç verir.
 
 ? klasik
@@ -117,7 +117,7 @@ Sağlıklı tabak modelini açıklayınız ve bu modelin hasta eğitimindeki yar
 - 1486
 - 1716
 - 1642
-> BMH = 10×60 + 6,25×165 − 5×30 − 161 = 600 + 1031,25 − 150 − 161 = 1320,25 kkal. Erkek formülü (+5) kullanılırsa 1486 kkal bulunur; bu en çekici yanlıştır.
+> BMH = 10×60 + 6,25×165 − 5×30 − 161 = 600 + 1031,25 − 150 − 161 = 1320,25 kkal. Erkek formülü (+5) kullanılırsa 1486 kkal bulunur; bu en çekici yanlıştır. {{neden: Kadın Mifflin-St Jeor denkleminde ağırlık, boy ve yaşı yerine koy}}
 
 ? coktan
 Bazal metabolizma hızı 1730 kkal olan ve fiziksel aktivite düzeyi 1,75 olan bir erkeğin günlük enerji gereksinimi yaklaşık kaç kkal'dir?
@@ -126,7 +126,7 @@ Bazal metabolizma hızı 1730 kkal olan ve fiziksel aktivite düzeyi 1,75 olan b
 - 3460
 - 1730
 * 3028
-> Toplam enerji ≈ BMH × FAD = 1730 × 1,75 = 3027,5 ≈ 3028 kkal. 3460, FAD 2,0 alınarak; 2595, FAD 1,5 alınarak bulunur.
+> Toplam enerji ≈ BMH × FAD = 1730 × 1,75 = 3027,5 ≈ 3028 kkal. 3460, FAD 2,0 alınarak; 2595, FAD 1,5 alınarak bulunur. {{neden: BMH değerini fiziksel aktivite düzeyiyle çarp}}
 
 ? coktan
 2000 kkal'lik bir diyette enerjinin %30'u yağdan gelecekse günlük yağ miktarı yaklaşık kaç gramdır?
@@ -177,19 +177,19 @@ Bir diyette enerjinin yüzde kaçının yağdan geldiği hesaplanırken yağın 
 ? klasik
 40 yaşında, 80 kg, 180 cm boyunda, ayakta ve hareketli bir işte çalışan erkeğin (FAD 1,75) bazal metabolizma hızını Mifflin-St Jeor denklemiyle ve günlük enerji gereksinimini hesaplayınız.
 = BMH = 10×80 + 6,25×180 − 5×40 + 5 = 800 + 1125 − 200 + 5 = 1730 kkal. Günlük enerji = 1730 × 1,75 = 3027,5 kkal (yaklaşık 3030 kkal).
-= Puanlama: doğru formül 3 puan, BMH 4 puan, toplam enerji 3 puan.
+= Puanlama: doğru formül 3 puan, BMH 4 puan, toplam enerji 3 puan. {{neden: Erkek Mifflin-St Jeor denkleminde ağırlık, boy ve yaşı yerine koy ¦ BMH değerini fiziksel aktivite düzeyiyle çarp}}
 > Boy santimetre olarak yazılmalı, erkekte +5 eklenmelidir.
 
 ? klasik
 2000 kkal'lik bir diyette enerjinin %55'inin karbonhidrattan, %15'inin proteinden, %30'unun yağdan gelmesi planlanmaktadır. Her besin ögesinin günlük gram miktarını hesaplayınız.
 = Karbonhidrat: 2000 × 0,55 = 1100 kkal; 1100 / 4 = 275 g. Protein: 2000 × 0,15 = 300 kkal; 300 / 4 = 75 g. Yağ: 2000 × 0,30 = 600 kkal; 600 / 9 ≈ 66,7 g.
-= Puanlama: her öge için kkal 1,5 puan ve gram 1,5 puan (9), birimlerin doğru yazılması 1 puan.
+= Puanlama: her öge için kkal 1,5 puan ve gram 1,5 puan (9), birimlerin doğru yazılması 1 puan. {{neden: Toplam enerjiyi karbonhidrat yüzdesiyle çarp ¦ Karbonhidrat enerjisini katsayısına böl; toplamı protein yüzdesiyle çarp ¦ Protein enerjisini katsayısına böl; toplamı yağ yüzdesiyle çarp ¦ Yağ enerjisini yağ enerji katsayısına böl}}
 > Yağ için 9'a, karbonhidrat ve protein için 4'e bölünür.
 
 ? klasik
 Bir bireyin günlük alımı 300 g karbonhidrat, 90 g protein ve 80 g yağdır. Toplam enerjiyi ve makro besin ögelerinin enerji yüzdelerini hesaplayarak önerilen aralıklarla karşılaştırınız.
 = Enerji = 300×4 + 90×4 + 80×9 = 1200 + 360 + 720 = 2280 kkal. Karbonhidrat 1200/2280 ≈ %52,6 (öneri %45-65, uygun). Protein 360/2280 ≈ %15,8 (öneri %10-20, uygun). Yağ 720/2280 ≈ %31,6 (öneri %20-35, uygun).
-= Puanlama: toplam enerji 3 puan, üç yüzde 1,5'er puan (4,5), karşılaştırma 2,5 puan.
+= Puanlama: toplam enerji 3 puan, üç yüzde 1,5'er puan (4,5), karşılaştırma 2,5 puan. {{neden: Makroları kendi enerji katsayılarıyla çarpıp topla ¦ Karbonhidrat enerjisini toplama oranlayıp önerilen aralıkla karşılaştır ¦ Protein enerjisini toplama oranlayıp önerilen aralıkla karşılaştır ¦ Yağ enerjisini toplama oranlayıp önerilen aralıkla karşılaştır}}
 > Dağılımın uygun olması tek başına enerjinin yeterli olduğunu göstermez; gereksinimle karşılaştırılmalıdır.
 
 ? klasik
@@ -219,7 +219,7 @@ Hastaya besin etiketini okumayı öğretirken vurgulamanız gereken noktaları a
 - 2577
 * 2286
 - 2850
-> BMH = 680 + 1012,5 − 225 − 161 = 1306,5 kkal; toplam = 1306,5 × 1,75 ≈ 2286 kkal. 1307 yalnızca BMH'dir, FAD ile çarpılmamıştır; 2577 ise erkek formülüyle (+5) bulunan değerdir.
+> BMH = 680 + 1012,5 − 225 − 161 = 1306,5 kkal; toplam = 1306,5 × 1,75 ≈ 2286 kkal. 1307 yalnızca BMH'dir, FAD ile çarpılmamıştır; 2577 ise erkek formülüyle (+5) bulunan değerdir. {{neden: Kadın Mifflin-St Jeor denklemiyle BMH değerini bul ¦ BMH değerini fiziksel aktivite düzeyiyle çarp}}
 
 ? coktan
 Bir hastanın günlük alımı 200 g karbonhidrat, 60 g protein ve 90 g yağdır. Bu diyetle ilgili en doğru yorum hangisidir?
@@ -228,7 +228,7 @@ Bir hastanın günlük alımı 200 g karbonhidrat, 60 g protein ve 90 g yağdır
 - Enerjinin yaklaşık %25'i proteinden gelir; protein fazladır.
 - Toplam enerji yaklaşık 1400 kkal'dir.
 * Enerjinin yaklaşık %44'ü yağdan gelir; yağ önerilen üst sınırın üzerindedir.
-> Enerji = 800 + 240 + 810 = 1850 kkal. Yağ = 810/1850 ≈ %43,8 (öneri %20-35); karbonhidrat ≈ %43,2, protein ≈ %13,0. Yağ için 4 kkal/g kullanılırsa toplam yaklaşık 1400 kkal ve yağ payı yaklaşık %26 bulunur; bu iki şık aynı hatadan kaynaklanır.
+> Enerji = 800 + 240 + 810 = 1850 kkal. Yağ = 810/1850 ≈ %43,8 (öneri %20-35); karbonhidrat ≈ %43,2, protein ≈ %13,0. Yağ için 4 kkal/g kullanılırsa toplam yaklaşık 1400 kkal ve yağ payı yaklaşık %26 bulunur; bu iki şık aynı hatadan kaynaklanır. {{neden: Makroların enerji katsayılarıyla çarpımlarını topla ¦ Her makronun enerjisini toplam enerjiye oranla}}
 
 ? coktan
 Uzun süre çok düşük enerjili bir diyet uygulayan bireyde diyet bırakıldığında ağırlığın hızla geri alınmasını açıklayan mekanizmalardan biri hangisidir?
@@ -281,7 +281,7 @@ Toplam enerji harcamasının bileşenleri arasında besinlerin termik etkisi, a�
 = BKİ = 55 / 1,6² ≈ 21,5 kg/m² (normal). BMH (Mifflin) = 550 + 1000 − 100 − 161 = 1289 kkal; enerji ≈ 1289 × 1,4 ≈ 1805 kkal/gün.
 = Sorunlar: kahvaltı atlama, uzun açlık süresi, akşam aşırı yeme, sebze-meyve ve süt grubunun yetersizliği, serbest şeker ve yağ fazlalığı, hareketsizlik.
 = Öneriler: pratik kahvaltı (peynirli tam tahıllı ekmek, domates-salatalık, süt veya yoğurt; zaman yoksa meyve ve süt); öğle yemeği ve sağlıklı ara öğünlerle uzun açlığı önleme; akşam tabak modeli, fast food sıklığını azaltma; şekerli içecekleri azaltma, etiket okuma; haftada en az 150 dakika orta şiddette fiziksel aktivite.
-= Puanlama: BKİ 1 puan, BMH ve enerji 3 puan, sorunlar 3 puan, öneriler 3 puan.
+= Puanlama: BKİ 1 puan, BMH ve enerji 3 puan, sorunlar 3 puan, öneriler 3 puan. {{neden: Ağırlığı metre cinsinden boyun karesine böl ¦ Kadın Mifflin-St Jeor denkleminde verileri yerine koy ¦ BMH değerini fiziksel aktivite düzeyiyle çarp}}
 > Ağırlık normal olsa da beslenme düzeni ve kalitesi bozuk olabilir.
 
 ? klasik
@@ -305,7 +305,7 @@ Ateşli bir hastanın enerji ve sıvı gereksiniminin neden arttığını açık
 ? klasik
 75 kg, 178 cm boyunda, 22 yaşında, her gün yoğun antrenman yapan bir erkek sporcunun (FAD 2,0) günlük enerji gereksinimini hesaplayınız. Aynı kişi sakatlanıp hareketsiz kalırsa (FAD 1,4) gereksinimi nasıl değişir?
 = BMH = 750 + 1112,5 − 110 + 5 = 1757,5 kkal. FAD 2,0 ile: 1757,5 × 2,0 = 3515 kkal/gün. FAD 1,4 ile: 1757,5 × 1,4 = 2460,5 kkal/gün. Hareketsiz kaldığında gereksinim yaklaşık 1055 kkal azalır; aynı miktarda yemeye devam ederse ağırlık kazanır.
-= Puanlama: BMH 3 puan, iki toplam enerji 2'şer puan, fark ve yorum 3 puan.
+= Puanlama: BMH 3 puan, iki toplam enerji 2'şer puan, fark ve yorum 3 puan. {{neden: Erkek Mifflin-St Jeor denkleminde verileri yerine koy ¦ BMH değerini yoğun antrenman FAD katsayısıyla çarp ¦ BMH değerini hareketsiz dönem FAD katsayısıyla çarp}}
 > BMH aynı kalırken FAD değişimi toplam gereksinimi büyük ölçüde değiştirir.
 
 ? klasik

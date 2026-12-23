@@ -248,7 +248,7 @@ Parkinson hastalığında orta beyindeki substantia nigra nöronlarının kaybı
 - Miyelinli: 50 ms, miyelinsiz: 1500 ms; 30 kat fark
 * Miyelinli: 20 ms, miyelinsiz: 1000 ms; 50 kat fark
 - Miyelinli: 200 ms, miyelinsiz: 1000 ms; 5 kat fark
-> Adım adım hesaplama: Miyelinli lif için 1,5 m / 75 m/s = 0,02 saniye = 20 ms; miyelinsiz lif için 1,5 m / 1,5 m/s = 1 saniye = 1000 ms; oran 1000 ms / 20 ms = 50 kat. En çekici yanlış şık olan "2 ms ve 100 ms" seçeneğinde saniyeden milisaniyeye çevirmede (1000 yerine 100 ile çarpma) ondalık basamak hatası yapılmıştır.
+> Adım adım hesaplama: Miyelinli lif için 1,5 m / 75 m/s = 0,02 saniye = 20 ms; miyelinsiz lif için 1,5 m / 1,5 m/s = 1 saniye = 1000 ms; oran 1000 ms / 20 ms = 50 kat. En çekici yanlış şık olan "2 ms ve 100 ms" seçeneğinde saniyeden milisaniyeye çevirmede (1000 yerine 100 ile çarpma) ondalık basamak hatası yapılmıştır. {{neden: Yol uzunluğunu miyelinsiz iletim hızına böl, milisaniyeye çevir ¦ Miyelinsiz lif süresini miyelinli lif süresine böl}}
 
 ? coktan
 Multipl skleroz (MS) tanılı 28 yaşındaki bir kadın hasta, sıcak suyla banyo yaptıktan sonra görme bulanıklığının ve bacak güçsüzlüğünün geçici olarak arttığını bildiriyor. Bu hastalıkta etkilenen temel histolojik yapı ve hemşirenin vereceği en uygun eğitim hangisidir?

@@ -9,7 +9,7 @@ Büyük, açık bir tankın tabanındaki küçük bir delikten su atmosfere akı
 * 9,90
 - 49,05
 - 98,1
-> V = √(2gh) = √(98,1).
+> V = √(2gh) = √(98,1). {{neden: Açık tankta Torricelli bağıntısını uygula}}
 
 ? coktan
 Su taşıyan bir boruda Pitot tüpündeki su seviyesi piyezometre tüpündekinden 0,45 m yüksektir. Akış hızı yaklaşık kaç m/s'dir?
@@ -18,7 +18,7 @@ Su taşıyan bir boruda Pitot tüpündeki su seviyesi piyezometre tüpündekinde
 * 2,97
 - 4,41
 - 8,83
-> V²/(2g) = 0,45 ⇒ V = √(2·9,81·0,45).
+> V²/(2g) = 0,45 ⇒ V = √(2·9,81·0,45). {{neden: Pitot ile piyezometre seviye farkını dinamik yük olarak al ¦ Eşitlikten akış hızı V değerini çek}}
 
 ? coktan
 Laminer, tam gelişmiş boru akışında kinetik enerji düzeltme katsayısı α kaçtır?
@@ -36,7 +36,7 @@ Bir pompa akışkana 6 kW yararlı güç veriyor ve milinden 8 kW güç çekiyor
 - 1,33
 - 0,48
 - 0,80
-> η = 6/8.
+> η = 6/8. {{neden: Pompa verimini yararlı gücün mil gücüne oranı olarak yaz}}
 
 ? coktan
 Keskin kenarlı bir orifisin boşalma katsayısı (C_d) için tipik değer hangisidir?
@@ -64,17 +64,17 @@ Mekanik enerji denkleminde yük kaybı h_L her zaman pozitiftir.
 
 ? klasik
 Açık bir tankın tabanındaki küçük bir delik su yüzeyinin 1,8 m altındadır. Kayıpsız çıkış hızını bulunuz ve bu hızın serbest düşmeyle ilişkisini açıklayınız.
-= Yüzey ile delik arasında Bernoulli (P₁ = P₂ = P_atm, V₁ ≈ 0): V = √(2gh) = √(2·9,81·1,8) ≈ 5,94 m/s. Bu, 1,8 m yükseklikten sürtünmesiz serbest düşen bir cismin kazanacağı hızla aynıdır; potansiyel enerji kinetik enerjiye dönüşür. Puanlama: Bernoulli 2, sonuç 2, yorum 2.
+= Yüzey ile delik arasında Bernoulli (P₁ = P₂ = P_atm, V₁ ≈ 0): V = √(2gh) = √(2·9,81·1,8) ≈ 5,94 m/s. Bu, 1,8 m yükseklikten sürtünmesiz serbest düşen bir cismin kazanacağı hızla aynıdır; potansiyel enerji kinetik enerjiye dönüşür. Puanlama: Bernoulli 2, sonuç 2, yorum 2. {{neden: -}}
 > Torricelli bağıntısı.
 
 ? klasik
 Bir rüzgâr tünelinde Pitot-statik tüpe bağlı su manometresinde 3 cm seviye farkı okunuyor. Hava yoğunluğu 1,2 kg/m³ ise hava hızını bulunuz.
-= ΔP = ρ_su g h = 1000·9,81·0,03 = 294,3 Pa (hava sütunu ihmal). V = √(2ΔP/ρ_hava) = √(2·294,3/1,2) ≈ 22,1 m/s. Puanlama: ΔP 3, V 3.
+= ΔP = ρ_su g h = 1000·9,81·0,03 = 294,3 Pa (hava sütunu ihmal). V = √(2ΔP/ρ_hava) = √(2·294,3/1,2) ≈ 22,1 m/s. Puanlama: ΔP 3, V 3. {{neden: Manometre seviye farkından dinamik basınç farkını yaz ¦ Pitot-statik hız bağıntısında basınç farkı ve hava yoğunluğunu yerine koy}}
 > Formülde akışkan (hava) yoğunluğu kullanılır.
 
 ? klasik
 Bir pompa suyu 15 m yukarıdaki açık bir depoya 0,02 m³/s debiyle basıyor. Borulardaki toplam yük kaybı 2 m, pompa verimi %80'dir. Depo yüzeylerindeki hızları ihmal ederek pompanın mil gücünü bulunuz.
-= h_p = Δz + h_L = 15 + 2 = 17 m. Ẇ_u = ρgV̇h_p = 9810·0,02·17 = 3335,4 W. Ẇ_mil = 3335,4/0,8 ≈ 4169 W ≈ 4,17 kW. Puanlama: h_p 2, yararlı güç 2, mil gücü 2.
+= h_p = Δz + h_L = 15 + 2 = 17 m. Ẇ_u = ρgV̇h_p = 9810·0,02·17 = 3335,4 W. Ẇ_mil = 3335,4/0,8 ≈ 4169 W ≈ 4,17 kW. Puanlama: h_p 2, yararlı güç 2, mil gücü 2. {{neden: Enerji denkleminden pompa yükünü, yararlı gücü ve verimle mil gücünü yaz}}
 > Mil gücü yararlı güçten büyüktür.
 
 ? klasik
@@ -84,7 +84,7 @@ Venturimetrenin çalışma ilkesini süreklilik ve Bernoulli denklemleriyle aç�
 
 ? klasik
 Bir hidroelektrik santralde net düşü 30 m, debi 1,5 m³/s, türbin verimi %85'tir. Türbinin mil gücünü bulunuz.
-= Ẇ = η ρgV̇h = 0,85·9810·1,5·30 ≈ 375 233 W ≈ 375 kW. Puanlama: bağıntı 3, sonuç 3.
+= Ẇ = η ρgV̇h = 0,85·9810·1,5·30 ≈ 375 233 W ≈ 375 kW. Puanlama: bağıntı 3, sonuç 3. {{neden: Hidrolik gücü türbin verimiyle çarparak mil gücünü yaz}}
 > Türbinde verim akışkan gücüyle çarpılır.
 
 ? klasik
@@ -106,7 +106,7 @@ Bir sifonun çıkışı kaynak tanktaki su yüzeyinin 2 m altındadır. Kayıpla
 - 9,9
 - 31,6
 - 4,0
-> ΔP ≈ 18 541 Pa; V₂ = √(2ΔP/(ρ·0,9375)) ≈ 6,29 m/s; V̇ = π·0,02²·6,29 ≈ 7,90 L/s.
+> ΔP ≈ 18 541 Pa; V₂ = √(2ΔP/(ρ·0,9375)) ≈ 6,29 m/s; V̇ = π·0,02²·6,29 ≈ 7,90 L/s. {{neden: Cıvalı diferansiyel manometre bağıntısından basınç farkını yaz ¦ Venturimetre hız bağıntısında çap oranıyla boğaz hızını yaz ¦ Boğaz kesit alanıyla hızı çarparak ideal debiyi yaz}}
 
 ? coktan
 Çapı 0,8 m olan bir tankta su 1,5 m yüksekliğindedir; tabanda 1,5 cm çaplı kayıpsız bir delik var. Tank yaklaşık kaç dakikada boşalır?
@@ -115,7 +115,7 @@ Bir sifonun çıkışı kaynak tanktaki su yüzeyinin 2 m altındadır. Kayıpla
 - 7,7
 - 52,4
 - 18,5
-> t = (A_t/A_o)√(2/g)√h = 2844·0,4515·1,2247 ≈ 1573 s.
+> t = (A_t/A_o)√(2/g)√h = 2844·0,4515·1,2247 ≈ 1573 s. {{neden: Sabit kesitli tankın Torricelli boşalma süresi formülünü uygula}}
 
 ? coktan
 Bir sifonun çıkışı serbest yüzeyin 2,5 m altında, tepesi 1 m üstündedir (P_atm = 101,3 kPa). Kayıplar ihmal edilirse tepedeki mutlak basınç yaklaşık kaç kPa'dır?
@@ -124,7 +124,7 @@ Bir sifonun çıkışı serbest yüzeyin 2,5 m altında, tepesi 1 m üstündedir
 * 67,0
 - 57,2
 - 34,3
-> P = 101,3 − 9,81·1 − 9,81·2,5 ≈ 67,0 kPa.
+> P = 101,3 − 9,81·1 − 9,81·2,5 ≈ 67,0 kPa. {{neden: Bernoulli denkleminde kot ve dinamik basınç terimlerini atmosfer basıncından çıkar}}
 
 ? coktan
 Bir uçağın Pitot-statik tüpü 3 kPa dinamik basınç ölçüyor; hava yoğunluğu 0,9 kg/m³'tür. Uçağın hava hızı yaklaşık kaç m/s'dir?
@@ -133,7 +133,7 @@ Bir uçağın Pitot-statik tüpü 3 kPa dinamik basınç ölçüyor; hava yoğun
 * 81,6
 - 115,5
 - 66,7
-> V = √(2·3000/0,9).
+> V = √(2·3000/0,9). {{neden: Dinamik basınç formülünden uçak hava hızını çek}}
 
 ? coktan
 Bir barajda kot farkı 80 m, debi 3 m³/s, cebri borudaki yük kaybı 6 m, türbin verimi %88'dir. Türbin mil gücü yaklaşık kaç MW'tır?
@@ -142,7 +142,7 @@ Bir barajda kot farkı 80 m, debi 3 m³/s, cebri borudaki yük kaybı 6 m, türb
 - 2,35
 - 1,75
 - 2,18
-> Ẇ = 0,88·9810·3·74 ≈ 1,92 MW.
+> Ẇ = 0,88·9810·3·74 ≈ 1,92 MW. {{neden: Net düşüyü kullanarak hidrolik gücü türbin verimiyle çarp}}
 
 ? dy
 Bir tankın boşalma süresinin yarısında su seviyesi başlangıç seviyesinin yarısına iner.
@@ -152,7 +152,7 @@ Bir tankın boşalma süresinin yarısında su seviyesi başlangıç seviyesinin
 ? dy
 Sifonun tepe noktası serbest yüzeyden ne kadar yükseğe çıkarılırsa tepe basıncı o kadar düşer.
 = doğru
-> P_tepe = P_atm − ρg z_t − ρV²/2.
+> P_tepe = P_atm − ρg z_t − ρV²/2. {{neden: Yüzey ile tepe noktası arasında Bernoulli denkleminden tepe basıncını çek}}
 
 ? dy
 Venturimetrede (1 − β⁴) terimi, boru kesitindeki yaklaşım hızını hesaba katar.
@@ -161,37 +161,37 @@ Venturimetrede (1 − β⁴) terimi, boru kesitindeki yaklaşım hızını hesab
 
 ? klasik
 Çapı 8 cm olan bir su borusuna boğaz çapı 4 cm olan venturimetre takılmıştır. Uçlara bağlı cıvalı diferansiyel manometrede seviye farkı 15 cm'dir. İdeal debiyi ve C_d = 0,98 için gerçek debiyi bulunuz.
-= ΔP = (13 600 − 1000)·9,81·0,15 ≈ 18 541 Pa. β = 0,5 ⇒ 1 − β⁴ = 0,9375. V₂ = √(2·18 541/(1000·0,9375)) ≈ 6,29 m/s. V̇_ideal = π·0,02²·6,29 ≈ 7,90×10⁻³ m³/s; V̇ = 0,98·7,90 ≈ 7,75 L/s. Puanlama: ΔP 2, V₂ 2, debiler 2.
+= ΔP = (13 600 − 1000)·9,81·0,15 ≈ 18 541 Pa. β = 0,5 ⇒ 1 − β⁴ = 0,9375. V₂ = √(2·18 541/(1000·0,9375)) ≈ 6,29 m/s. V̇_ideal = π·0,02²·6,29 ≈ 7,90×10⁻³ m³/s; V̇ = 0,98·7,90 ≈ 7,75 L/s. Puanlama: ΔP 2, V₂ 2, debiler 2. {{neden: Cıva ve su yoğunluk farkıyla diferansiyel manometre basınç farkını yaz ¦ Boğaz çapının boru çapına oranını yaz ¦ Venturimetre hız ifadesindeki çap oranı katsayısını değerlendir ¦ Bernoulli ve süreklilikten türetilen boğaz hızı bağıntısını uygula ¦ Boğaz kesit alanı ile boğaz hızını çarp ¦ İdeal debiyi debi katsayısı C_d ile çarp}}
 > Manometre okuması boru eğiminden bağımsızdır.
 
 ? klasik
 Çapı 0,8 m olan bir tankta su 1,5 m yüksekliğindedir; tabandaki 1,5 cm çaplı delikten (kayıpsız) boşalıyor. Boşalma süresi bağıntısını kullanarak tamamen boşalma süresini ve seviyenin 1,5 m'den 0,75 m'ye inme süresini bulunuz.
-= A_t/A_o = (0,8/0,015)² ≈ 2844. t = (A_t/A_o)√(2/g)(√h₁ − √h₂). Tam boşalma: 2844·0,4515·1,2247 ≈ 1573 s ≈ 26,2 dk. 1,5 → 0,75 m: 2844·0,4515·(1,2247 − 0,8660) ≈ 461 s ≈ 7,7 dk. Puanlama: bağıntı 2, iki süre 2+2.
+= A_t/A_o = (0,8/0,015)² ≈ 2844. t = (A_t/A_o)√(2/g)(√h₁ − √h₂). Tam boşalma: 2844·0,4515·1,2247 ≈ 1573 s ≈ 26,2 dk. 1,5 → 0,75 m: 2844·0,4515·(1,2247 − 0,8660) ≈ 461 s ≈ 7,7 dk. Puanlama: bağıntı 2, iki süre 2+2. {{neden: Tank ve delik alan oranını çapların karesiyle yaz ¦ İki seviye arasındaki boşalma süresi bağıntısını yaz ¦ Son yüksekliği sıfır alarak tam boşalma süresini yaz ¦ İlk ve son yükseklikleri formülde yerine koy}}
 > İlk yarı hacim çok daha hızlı boşalır.
 
 ? klasik
 Bir sifonun çıkışı kaynak tanktaki serbest yüzeyin 2,5 m altında, tepe noktası serbest yüzeyin 1 m üstündedir. Kayıpları ihmal ederek çıkış hızını ve tepedeki mutlak basıncı bulunuz (P_atm = 101,3 kPa, su).
-= V = √(2·9,81·2,5) ≈ 7,00 m/s; V²/2 = 24,5 J/kg. Tepe: P = P_atm − ρg z_t − ρV²/2 = 101,3 − 9,81 − 24,5 ≈ 67,0 kPa (mutlak). Puanlama: hız 3, basınç 3.
+= V = √(2·9,81·2,5) ≈ 7,00 m/s; V²/2 = 24,5 J/kg. Tepe: P = P_atm − ρg z_t − ρV²/2 = 101,3 − 9,81 − 24,5 ≈ 67,0 kPa (mutlak). Puanlama: hız 3, basınç 3. {{neden: Yüzey ile çıkış arasında Torricelli bağıntısından hızı yaz ¦ Sifon boyunca sabit olan özgül kinetik enerjiyi yaz ¦ Yüzey ile tepe arasında Bernoulli denkleminden tepe basıncını çek}}
 > Tepedeki hız borunun çapı sabitse çıkıştaki hızla aynıdır.
 
 ? klasik
 Bir pompanın emme ağzında basınç −20 kPa (gösterge), boru çapı 10 cm; basma ağzında basınç 300 kPa (gösterge), boru çapı 6 cm'dir. Basma ağzı emme ağzından 0,5 m yüksektedir; debi 0,02 m³/s'dir. Pompanın yararlı yükünü, yararlı gücünü ve %80 verimle mil gücünü bulunuz.
-= V₁ = 0,02/(π·0,05²) ≈ 2,55 m/s; V₂ = 0,02/(π·0,03²) ≈ 7,07 m/s. h_p = (P₂ − P₁)/(ρg) + (V₂² − V₁²)/(2g) + Δz = 320 000/9810 + (50,04 − 6,48)/19,62 + 0,5 ≈ 32,62 + 2,22 + 0,5 ≈ 35,3 m. Ẇ_u = 9810·0,02·35,34 ≈ 6,93 kW; Ẇ_mil ≈ 8,67 kW. Puanlama: hızlar 1, h_p 3, güçler 2.
+= V₁ = 0,02/(π·0,05²) ≈ 2,55 m/s; V₂ = 0,02/(π·0,03²) ≈ 7,07 m/s. h_p = (P₂ − P₁)/(ρg) + (V₂² − V₁²)/(2g) + Δz = 320 000/9810 + (50,04 − 6,48)/19,62 + 0,5 ≈ 32,62 + 2,22 + 0,5 ≈ 35,3 m. Ẇ_u = 9810·0,02·35,34 ≈ 6,93 kW; Ẇ_mil ≈ 8,67 kW. Puanlama: hızlar 1, h_p 3, güçler 2. {{neden: Debiyi emme borusu kesit alanına bölerek V₁ hızını yaz ¦ Debiyi basma borusu kesit alanına bölerek V₂ hızını yaz ¦ Enerji denkleminden pompa yükünü ve akışkana verilen yararlı gücü yaz ¦ Yararlı gücü pompa verimine bölerek mil gücünü yaz}}
 > Pompa içi kayıplar verime dahildir.
 
 ? klasik
 Kinetik enerji düzeltme katsayısının fiziksel anlamını açıklayınız. 1 m/s ortalama hızla laminer akan suyun çıkış kesitindeki kinetik enerji yükünü α = 1 ve gerçek α ile hesaplayıp karşılaştırınız.
-= Hız profili üniform değilse, kinetik enerji akısı hızın küpüyle orantılı olduğundan ortalama hızla hesaplanan değerden büyüktür; α bu farkı düzeltir. Laminerde α = 2: αV²/(2g) = 2·1/19,62 ≈ 0,102 m; α = 1 ile 0,051 m. Gerçek değer iki katıdır; α = 1 almak %50 hata verir. Puanlama: açıklama 3, hesaplar 3.
+= Hız profili üniform değilse, kinetik enerji akısı hızın küpüyle orantılı olduğundan ortalama hızla hesaplanan değerden büyüktür; α bu farkı düzeltir. Laminerde α = 2: αV²/(2g) = 2·1/19,62 ≈ 0,102 m; α = 1 ile 0,051 m. Gerçek değer iki katıdır; α = 1 almak %50 hata verir. Puanlama: açıklama 3, hesaplar 3. {{neden: Laminer akış katsayısıyla düzeltilmiş kinetik enerji yükünü yaz ¦ Üniform akış varsayımıyla kinetik enerji yükünü yazıp karşılaştır ¦ }}
 > Türbülanslı akışta hata yalnızca birkaç yüzdedir.
 
 ? klasik
 Bir uçağın Pitot-statik sistemi 3 kPa dinamik basınç ölçüyor. Uçuş irtifasında hava yoğunluğu 0,9 kg/m³ ise gerçek hava hızını bulunuz. Gösterge, deniz seviyesi yoğunluğuna (1,225 kg/m³) göre kalibre edilmişse ne okur?
-= Gerçek: V = √(2·3000/0,9) ≈ 81,6 m/s. Gösterge: V_g = √(2·3000/1,225) ≈ 70,0 m/s. Gösterge hızı (eşdeğer hava hızı) irtifada gerçek hızdan küçüktür. Puanlama: gerçek hız 3, gösterge hızı 2, yorum 1.
+= Gerçek: V = √(2·3000/0,9) ≈ 81,6 m/s. Gösterge: V_g = √(2·3000/1,225) ≈ 70,0 m/s. Gösterge hızı (eşdeğer hava hızı) irtifada gerçek hızdan küçüktür. Puanlama: gerçek hız 3, gösterge hızı 2, yorum 1. {{neden: Pitot-statik bağıntısında uçuş irtifasındaki hava yoğunluğunu kullan ¦ Aynı dinamik basınçta deniz seviyesi yoğunluğunu kullan}}
 > Pilotlar bu nedenle gösterge hızı ile gerçek hız arasında düzeltme yapar.
 
 ? klasik
 Bir barajda su yüzeyi ile kuyruk suyu arasındaki kot farkı 50 m, debi 2 m³/s, cebri borudaki yük kaybı 5 m'dir. Türbin verimi %90, jeneratör verimi %95'tir. Türbin mil gücünü ve elektrik gücünü bulunuz.
-= h_t = 50 − 5 = 45 m. Ẇ_mil = 0,90·9810·2·45 ≈ 794,6 kW. Ẇ_e = 0,95·794,6 ≈ 754,9 kW. Toplam verim (brüt düşüye göre) 754,9/(9810·2·50/1000) ≈ 0,77. Puanlama: net düşü 2, mil gücü 2, elektrik 1, toplam verim 1.
+= h_t = 50 − 5 = 45 m. Ẇ_mil = 0,90·9810·2·45 ≈ 794,6 kW. Ẇ_e = 0,95·794,6 ≈ 754,9 kW. Toplam verim (brüt düşüye göre) 754,9/(9810·2·50/1000) ≈ 0,77. Puanlama: net düşü 2, mil gücü 2, elektrik 1, toplam verim 1. {{neden: Kot farkından yük kaybını çıkarıp türbin verimiyle mil gücünü yaz ¦ Mil gücünü jeneratör verimiyle çarparak elektrik gücünü yaz ¦ Elektrik gücünü brüt hidrolik güce böl}}
 > Brüt düşüdeki güç 981 kW'tır.
 
 ## zor
@@ -203,7 +203,7 @@ Kesit alanı çıkış ağzının yalnızca iki katı olan bir kaptan su boşal�
 - 8,86
 - 12,53
 - 5,42
-> Süreklilik ve Bernoulli: V₂ = √(2gh/(1 − (A₂/A₁)²)) = √(39,24/0,75).
+> Süreklilik ve Bernoulli: V₂ = √(2gh/(1 − (A₂/A₁)²)) = √(39,24/0,75). {{neden: Yüzey hızı ihmal edilmeden süreklilik ve Bernoulli denklemlerini birleştir}}
 
 ? coktan
 Bir sifonun çıkışı serbest yüzeyin 4 m altındadır. P_atm = 101,325 kPa, P_v = 2,34 kPa ise kayıpsız durumda tepe noktası serbest yüzeyden en fazla kaç m yukarıda olabilir?
@@ -212,7 +212,7 @@ Bir sifonun çıkışı serbest yüzeyin 4 m altındadır. P_atm = 101,325 kPa, 
 * 6,09
 - 4,00
 - 14,09
-> z_t = (P_atm − P_v)/(ρg) − V²/(2g) = 10,09 − 4.
+> z_t = (P_atm − P_v)/(ρg) − V²/(2g) = 10,09 − 4. {{neden: Tepe basıncını buhar basıncına eşitleyip Bernoulli denkleminden z_t yüksekliğini çek}}
 
 ? coktan
 Düşey duvarlı, açık bir tankın yan duvarında su yüzeyinin 2 m altında küçük bir delik var; delik yerden 3 m yüksektedir. Jet yere delikten yatayda yaklaşık kaç m uzakta düşer?
@@ -221,7 +221,7 @@ Düşey duvarlı, açık bir tankın yan duvarında su yüzeyinin 2 m altında k
 - 6,00
 - 3,46
 - 9,80
-> V = √(2gh), t = √(2y/g) ⇒ x = 2√(hy) = 2√6.
+> V = √(2gh), t = √(2y/g) ⇒ x = 2√(hy) = 2√6. {{neden: Torricelli yasasıyla çıkış hızını, serbest düşmeyle süreyi yaz ¦ Yatay menzili hız ile süreyi çarparak bul}}
 
 ? coktan
 Verimi %90 olan bir elektrik motoru, verimi %75 olan bir pompayı çalıştırıyor; motor şebekeden 20 kW çekiyor. Debi 0,05 m³/s ise pompanın suya verdiği yük yaklaşık kaç m'dir?
@@ -230,7 +230,7 @@ Verimi %90 olan bir elektrik motoru, verimi %75 olan bir pompayı çalıştırı
 - 36,7
 - 40,8
 - 22,9
-> Ẇ_u = 20·0,9·0,75 = 13,5 kW; h = 13 500/(9810·0,05) ≈ 27,5 m.
+> Ẇ_u = 20·0,9·0,75 = 13,5 kW; h = 13 500/(9810·0,05) ≈ 27,5 m. {{neden: Şebeke gücünü motor ve pompa verimleriyle çarparak yararlı gücü bul ¦ Yararlı gücü özgül ağırlık ve debiye bölerek pompa yükünü bul}}
 
 ? coktan
 Kayıplı bir sifonda çıkış serbest yüzeyin 4 m altında, toplam yük kaybı 1 m'dir ve kaybın 0,5 m'si tepe noktasından önce oluşmaktadır. Tepe noktası serbest yüzeyin 2 m üstündeyse tepedeki mutlak basınç yaklaşık kaç kPa'dır (P_atm = 101,325 kPa)?
@@ -239,7 +239,7 @@ Kayıplı bir sifonda çıkış serbest yüzeyin 4 m altında, toplam yük kayb�
 - 42,4
 - 62,1
 - 33,6
-> V²/(2g) = 3 m; P_tepe/ρg = 10,33 − 2 − 3 − 0,5 ⇒ P ≈ 47,4 kPa.
+> V²/(2g) = 3 m; P_tepe/ρg = 10,33 − 2 − 3 − 0,5 ⇒ P ≈ 47,4 kPa. {{neden: Yüzey ile çıkış arasında enerji denkleminden hız yükünü bul ¦ Yüzey ile tepe arasında enerji denklemini yazarak basınç yükünü çek ¦ Basınç yükünü suyun özgül ağırlığıyla çarparak mutlak basıncı bul}}
 
 ? dy
 Açık bir tankın yan duvarındaki deliklerden çıkan jetlerin yerden en uzağa ulaşanı, tank yüksekliğinin ortasındaki delikten çıkandır (tank yerde duruyor).
@@ -254,34 +254,34 @@ Eğik bir boruya takılmış venturimetrede, cıvalı diferansiyel manometrenin 
 ? dy
 Bir tankın boşalma süresi, boşalma katsayısı C_d ile ters orantılıdır.
 = doğru
-> t = (A_t/(C_d A_o))√(2/g)(√h₁ − √h₂).
+> t = (A_t/(C_d A_o))√(2/g)(√h₁ − √h₂). {{neden: Boşalma süresi bağıntısında C_d paydada yer alır}}
 
 ? klasik
 Kesit alanı A_t olan açık bir tank, alanı A_o ve boşalma katsayısı C_d olan bir delikten boşalıyor. h₁'den h₂'ye inme süresinin t = (A_t/(C_d A_o))√(2/g)(√h₁ − √h₂) olduğunu türetiniz. Çapı 1,2 m olan tankta su 3 m yüksekliğindedir; 3 cm çaplı delik için C_d = 0,6 ise boşalma süresini bulunuz.
-= Kütle korunumu: −A_t dh/dt = C_d A_o√(2gh). Ayırma: −dh/√h = (C_d A_o/A_t)√(2g) dt. İntegral: 2(√h₁ − √h₂) = (C_d A_o/A_t)√(2g) t ⇒ t = (A_t/(C_d A_o))·√(2/g)(√h₁ − √h₂). Sayısal: A_t/A_o = (1,2/0,03)² = 1600; t = (1600/0,6)·0,4515·√3 ≈ 2085 s ≈ 34,8 dk. Puanlama: türetme 3, sayısal 3.
+= Kütle korunumu: −A_t dh/dt = C_d A_o√(2gh). Ayırma: −dh/√h = (C_d A_o/A_t)√(2g) dt. İntegral: 2(√h₁ − √h₂) = (C_d A_o/A_t)√(2g) t ⇒ t = (A_t/(C_d A_o))·√(2/g)(√h₁ − √h₂). Sayısal: A_t/A_o = (1,2/0,03)² = 1600; t = (1600/0,6)·0,4515·√3 ≈ 2085 s ≈ 34,8 dk. Puanlama: türetme 3, sayısal 3. {{neden: Tanktaki hacim azalmasını delikten çıkan debiye eşitle ¦ Değişkenleri ayırarak h terimlerini bir tarafa topla ¦ İki tarafın h₁ ile h₂ arasında integralini al ¦ Süre t terimini yalnız bırak ¦ Alanlar oranını çapların oranının karesi olarak yaz ¦ Verilen değerleri türetilen süre bağıntısında yerine koy}}
 > Yarı-daimi kabul: her an Torricelli geçerli sayılır.
 
 ? klasik
 Laminer boru akışında u = U_max(1 − r²/R²) profili için kinetik enerji düzeltme katsayısının α = 2 olduğunu gösteriniz.
-= V_ort = U_max/2 ⇒ u/V_ort = 2(1 − r²/R²). α = (1/(πR²))∫₀ᴿ 8(1 − r²/R²)³ 2πr dr. η = r²/R² dönüşümüyle 2r dr = R² dη: α = 8∫₀¹(1 − η)³ dη = 8·(1/4) = 2. Puanlama: oran 2, integral kurulumu 2, sonuç 2.
+= V_ort = U_max/2 ⇒ u/V_ort = 2(1 − r²/R²). α = (1/(πR²))∫₀ᴿ 8(1 − r²/R²)³ 2πr dr. η = r²/R² dönüşümüyle 2r dr = R² dη: α = 8∫₀¹(1 − η)³ dη = 8·(1/4) = 2. Puanlama: oran 2, integral kurulumu 2, sonuç 2. {{neden: Parabolik laminer profilde ortalama hızı maksimum hız cinsinden yaz ¦ Yerel hızı ortalama hıza bölerek boyutsuz hız profilini bul ¦ Kinetik enerji katsayısı tanımında değişken dönüşümü yaparak integrali çöz}}
 > Türbülanslı akışta profil basık olduğundan α 1'e yakındır.
 
 ? klasik
 Yerde duran, yüksekliği H olan açık bir tankın yan duvarında, su yüzeyinden h derinlikte küçük bir delik açılıyor. Jetin yere düştüğü yatay uzaklığı h ve H cinsinden bulunuz; en büyük uzaklığı veren h'yi belirleyiniz. H = 5 m, h = 2 m için uzaklığı hesaplayınız.
-= Çıkış hızı yatay V = √(2gh). Delik yerden y = H − h yüksekte; düşüş süresi t = √(2y/g). x = Vt = 2√(h(H − h)). dx/dh = 0 ⇒ H − 2h = 0 ⇒ h = H/2, x_max = H. Sayısal: y = 3 m, x = 2√(2·3) ≈ 4,90 m. Puanlama: ifade 3, optimum 2, sayısal 1.
+= Çıkış hızı yatay V = √(2gh). Delik yerden y = H − h yüksekte; düşüş süresi t = √(2y/g). x = Vt = 2√(h(H − h)). dx/dh = 0 ⇒ H − 2h = 0 ⇒ h = H/2, x_max = H. Sayısal: y = 3 m, x = 2√(2·3) ≈ 4,90 m. Puanlama: ifade 3, optimum 2, sayısal 1. {{neden: Torricelli bağıntısıyla delikten çıkış hızını yaz ¦ Deliğin yerden yüksekliğini toplam yükseklikten derinliği çıkararak yaz ¦ Serbest düşme bağıntısından yere düşüş süresini yaz ¦ Yatay menzili çıkış hızı ile düşüş süresini çarparak bul ¦ En büyük menzil için x ifadesinin h türevini sıfıra eşitle ¦ Türevden gelen pay ifadesini sıfıra eşitle ¦ Optimum derinliği ve en büyük menzili yazıp verilenlerle sayısal değeri bul}}
 > Kayıplar ve vena contracta etkisi ihmal edilmiştir.
 
 ? klasik
 Bir sifonun çıkışı serbest yüzeyin 4 m altında, tepe noktası 2 m üstündedir. Toplam yük kaybı 1 m'dir ve bunun 0,5 m'si tepe noktasından önce oluşur. Çıkış hızını ve tepedeki mutlak basıncı bulunuz (P_atm = 101,325 kPa, su). Kavitasyon riski var mıdır (P_v = 2,34 kPa)?
-= Yüzey–çıkış enerji denklemi: 4 = V²/(2g) + 1 ⇒ V²/(2g) = 3 m, V ≈ 7,67 m/s. Yüzey–tepe: P_tepe/(ρg) = P_atm/(ρg) − 2 − 3 − 0,5 ⇒ P_tepe = 101,325 − 9,81·5,5 ≈ 47,4 kPa. P_tepe ≫ P_v, kavitasyon beklenmez. Puanlama: hız 2, tepe basıncı 3, yorum 1.
+= Yüzey–çıkış enerji denklemi: 4 = V²/(2g) + 1 ⇒ V²/(2g) = 3 m, V ≈ 7,67 m/s. Yüzey–tepe: P_tepe/(ρg) = P_atm/(ρg) − 2 − 3 − 0,5 ⇒ P_tepe = 101,325 − 9,81·5,5 ≈ 47,4 kPa. P_tepe ≫ P_v, kavitasyon beklenmez. Puanlama: hız 2, tepe basıncı 3, yorum 1. {{neden: Yüzey ile çıkış arasında kayıplı enerji denklemini yaz ¦ Hız yükünü çekip çıkış hızı V değerini bul ¦ Yüzey ile tepe arasında enerji denkleminden tepe basınç yükünü çek ¦ Basınç yükünü özgül ağırlıkla çarparak mutlak basıncı bul ¦ Tepe basıncını buhar basıncıyla karşılaştırarak kavitasyonu değerlendir}}
 > Kayıp, tepe basıncını kayıpsız duruma göre düşürür.
 
 ? klasik
 Bir pompa, atmosfere açık bir depodan aldığı suyu 25 m yukarıdaki atmosfere açık başka bir depoya basıyor. Boru hattındaki toplam yük kaybı debiye bağlı olarak h_L = 800V̇² (h_L metre, V̇ m³/s) ile veriliyor; debi 0,05 m³/s. Pompa verimi %72, motor verimi %92 ise pompanın yükünü, mil gücünü ve şebekeden çekilen elektrik gücünü bulunuz.
-= h_L = 800·0,0025 = 2 m. h_p = 25 + 2 = 27 m. Ẇ_u = 9810·0,05·27 ≈ 13 244 W. Ẇ_mil = 13 244/0,72 ≈ 18 394 W ≈ 18,4 kW. Ẇ_e = 18 394/0,92 ≈ 19 993 W ≈ 20,0 kW. Puanlama: h_L ve h_p 2, mil gücü 2, elektrik 2.
+= h_L = 800·0,0025 = 2 m. h_p = 25 + 2 = 27 m. Ẇ_u = 9810·0,05·27 ≈ 13 244 W. Ẇ_mil = 13 244/0,72 ≈ 18 394 W ≈ 18,4 kW. Ẇ_e = 18 394/0,92 ≈ 19 993 W ≈ 20,0 kW. Puanlama: h_L ve h_p 2, mil gücü 2, elektrik 2. {{neden: Yük kaybı, pompa yükü, yararlı güç ve mil gücünü sırayla bul ¦ Mil gücünü motor verimine bölerek elektrik gücünü bul}}
 > Verimler zincir hâlinde bölünür.
 
 ? klasik
 Eğik bir boruya takılmış bir venturimetrenin giriş ve boğaz uçları cıvalı bir diferansiyel manometreye bağlıdır. Manometre okumasının (h) boru eğiminden bağımsız olarak (ρ_m − ρ)gh = (P₁ + ρgz₁) − (P₂ + ρgz₂) olduğunu gösteriniz ve bunun debi hesabındaki önemini belirtiniz.
-= Manometre denklemi: P₁ + ρg(z₁ − z_a) − ρ_m g h − ρg(z_a + h − z₂) = P₂ (z_a: alt cıva yüzeyi). Düzenlenirse (P₁ + ρgz₁) − (P₂ + ρgz₂) = (ρ_m − ρ)gh. Bernoulli: (P₁ + ρgz₁) − (P₂ + ρgz₂) = (ρ/2)(V₂² − V₁²). Dolayısıyla V₂ = √(2(ρ_m − ρ)gh/(ρ(1 − β⁴))): debi bağıntısı eğimden bağımsızdır, aynı kalibrasyon her konumda kullanılabilir. Puanlama: manometre denklemi 3, Bernoulli ile birleştirme 2, yorum 1.
+= Manometre denklemi: P₁ + ρg(z₁ − z_a) − ρ_m g h − ρg(z_a + h − z₂) = P₂ (z_a: alt cıva yüzeyi). Düzenlenirse (P₁ + ρgz₁) − (P₂ + ρgz₂) = (ρ_m − ρ)gh. Bernoulli: (P₁ + ρgz₁) − (P₂ + ρgz₂) = (ρ/2)(V₂² − V₁²). Dolayısıyla V₂ = √(2(ρ_m − ρ)gh/(ρ(1 − β⁴))): debi bağıntısı eğimden bağımsızdır, aynı kalibrasyon her konumda kullanılabilir. Puanlama: manometre denklemi 3, Bernoulli ile birleştirme 2, yorum 1. {{neden: Manometre kolları boyunca hidrostatik basınç dengesini yaz ¦ Benzer terimleri toplayıp piyezometrik basınç farkını yalnız bırak ¦ Giriş ile boğaz arasında Bernoulli denklemini yaz}}
 > Manometre piyezometrik basınç farkını ölçer.
