@@ -77,6 +77,14 @@ await test("Kayıt: e-postaya kod gider, yanlış kod reddedilir, doğru kodla h
   dogru((await r.text()).includes("Ücretsiz deneme"), "panelde ücretsiz deneme kartı yok");
 });
 
+const kilitSayisi = async () => (await (await ctx.get("/uygulamalar/hemsirelik-biyokimya")).text()).split("</main>")[0].match(/<a[^>]+href="\/uyelik\?gerekli=1"/g)?.length ?? 0;
+await test("Uygulamalar: ders ders listelenir, üyeliksiz yalnızca ücretsiz hafta açık, başka bölüm kapalı", async () => {
+  const liste = await (await ctx.get("/uygulamalar")).text();
+  dogru(liste.includes('href="/uygulamalar/hemsirelik-biyokimya"') && liste.includes('href="/uygulamalar/hemsirelik-anatomi"'), "dersler listede yok");
+  esit(await kilitSayisi(), 2, "kilitli uygulama");
+  esit((await ctx.get("/uygulamalar/makine-statik")).status(), 404, "başka bölümün dersi");
+});
+
 console.log("\nBekleme listesi");
 await test("Geçerli kayıt alınır, hatalı e-posta reddedilir", async () => {
   let r = await anonim.post("/api/bekleme", { data: { eposta: `bekle${no}@ornek.com`, universite: "Hitit Üniversitesi", bolum: "hemsirelik", izin: true } });
@@ -128,6 +136,7 @@ await test("PayTR onayı üyeliği açar ve makbuz e-postası gönderir", async 
   dogru(e, "makbuz e-postası gelmedi");
   dogru(e.text.includes(siparisNo) && e.text.includes(KOD), "makbuzda sipariş no / indirim yok");
   esit((await ctx.get("/panel")).status(), 200, "üyelikle panel");
+  esit(await kilitSayisi(), 0, "üyelikle kilitli uygulama");
 });
 await test("Aynı öğrenci aynı kodu ikinci kez kullanamaz", async () => {
   const r = await ctx.post("/api/odeme/kod", { data: { plan: "yil", kod: KOD } });

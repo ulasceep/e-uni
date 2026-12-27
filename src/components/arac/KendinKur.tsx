@@ -15,25 +15,37 @@ const ARACLAR = {
   madde: dynamic(() => import("./deney/Madde")),
   saglik: dynamic(() => import("./deney/Saglik")),
   sekil: dynamic(() => import("./SekilMasasi")),
+  resim: dynamic(() => import("./deney/Resim")),
+  ekonomi: dynamic(() => import("./deney/Ekonomi")),
   yapi: dynamic(() => import("./yapi/VeriYapilari")),
   kod: dynamic(() => import("./KodIzleyici")),
 };
 
-/** Ders notunun içindeki etkileşimli araç: tek düğme; araç tam ekran pencerede açılır, kapatınca kaldığın yerde durur. */
-export default function KendinKur({ yer }: { yer: AracYeri }) {
-  const pencere = useRef<HTMLDialogElement>(null);
+/** Aracı tam ekran pencerede açar; kapatınca kaldığın yerde durur. */
+export function useArac(yer: AracYeri) {
+  const ref = useRef<HTMLDialogElement>(null);
   const [acildi, setAcildi] = useState(false);
+  const [acik, setAcik] = useState(false);
   const Arac = ARACLAR[yer.tur];
+  const pencere = (
+    <dialog ref={ref} aria-label={yer.ad} className="arac-pencere" onClose={() => setAcik(false)}>
+      {acildi && <Arac anahtar={yer.anahtar} baslik={yer.ad} kapat={() => ref.current?.close()} />}
+    </dialog>
+  );
+  return { acik, pencere, ac: () => { setAcildi(true); setAcik(true); ref.current?.showModal(); } };
+}
+
+/** Ders notunun içindeki etkileşimli araç: tek düğme */
+export default function KendinKur({ yer }: { yer: AracYeri }) {
+  const { ac, pencere } = useArac(yer);
   const dur = (e: { stopPropagation: () => void }) => e.stopPropagation(); // notun kaydırma ve ok tuşu geçişleri pencerede çalışmaz
   return (
     <div className="mt-8 print:hidden" aria-live="off" onTouchStart={dur} onTouchEnd={dur} onKeyDown={dur}>
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-3xl bg-mavi-50 p-5">
         <p className="flex items-center gap-3 font-bold"><Ikon ad="arac" boyut={20} className="text-mavi-600" />{yer.ad}</p>
-        <button type="button" className="btn-cerceve" onClick={() => { setAcildi(true); pencere.current?.showModal(); }}>{yer.tur === "devre" ? "Kendin kur" : "Kendin dene"}</button>
+        <button type="button" className="btn-cerceve" onClick={ac}>{yer.tur === "devre" ? "Kendin kur" : "Kendin dene"}</button>
       </div>
-      <dialog ref={pencere} aria-label={yer.ad} className="arac-pencere">
-        {acildi && <Arac anahtar={yer.anahtar} baslik={yer.ad} kapat={() => pencere.current?.close()} />}
-      </dialog>
+      {pencere}
     </div>
   );
 }

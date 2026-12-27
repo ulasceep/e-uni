@@ -13,6 +13,9 @@ import { KUVVET } from "../../src/lib/arac/deneyler/kuvvet.ts";
 import { FIZIK } from "../../src/lib/arac/deneyler/fizik.ts";
 import { MADDE } from "../../src/lib/arac/deneyler/madde.ts";
 import { SAGLIK } from "../../src/lib/arac/deneyler/saglik.ts";
+import { RESIM, kenarlar } from "../../src/lib/arac/deneyler/resim.ts";
+import { EKONOMI } from "../../src/lib/arac/deneyler/ekonomi.ts";
+import { dersUygulamalari } from "../../src/lib/arac/uygulamalar.ts";
 import { SEKILLER } from "../../src/lib/arac/sekiller.ts";
 import { DOGRUSAL } from "../../src/lib/arac/yapilar/dogrusal.ts";
 import { DALLANAN } from "../../src/lib/arac/yapilar/dallanan.ts";
@@ -55,7 +58,7 @@ for (const [anahtar, liste] of Object.entries(DEVRE_GOREVLERI)) for (const g of 
 }
 
 // ---- Deney masası ----
-const DENEYLER = { matematik: MATEMATIK, istatistik: ISTATISTIK, kuvvet: KUVVET, fizik: FIZIK, madde: MADDE, saglik: SAGLIK };
+const DENEYLER = { matematik: MATEMATIK, istatistik: ISTATISTIK, kuvvet: KUVVET, fizik: FIZIK, madde: MADDE, saglik: SAGLIK, resim: RESIM, ekonomi: EKONOMI };
 for (const [tur, liste] of Object.entries(DENEYLER)) for (const [anahtar, deney] of Object.entries(liste)) for (const g of deney.gorevler) {
   gorev++;
   const ad = `${tur} ${anahtar} · ${g.metin}`;
@@ -74,6 +77,12 @@ for (const [tur, liste] of Object.entries(DENEYLER)) for (const [anahtar, deney]
   for (const s of g.cozum) assert.ok(s.split(" :: ").length === 2, `${ad}: çözüm satırı "açıklama :: formül" değil: ${s}`);
   for (const [, v] of [...deney.oku(bas), ...deney.oku(son)]) assert.ok(typeof v === "string" ? v : Number.isFinite(v), `${ad}: ölçüm sayı değil`);
 }
+
+// Teknik resim: düz levhanın önü yalnızca çerçeve, oluklu parçanın soldan görünüşünde oluk kesikli
+const cizgiSay = (parca, g) => { const k = kenarlar(parca.map((s) => [...s].map(Number)), g); return [k.filter((x) => !x.gizli).length, k.filter((x) => x.gizli).length]; };
+assert.deepEqual(cizgiSay(["111", "111", "111"], "on"), [8, 0]);
+assert.deepEqual(cizgiSay(["313", "313", "333"], "sol"), [12, 4]);
+assert.deepEqual(cizgiSay(["111", "222", "333"], "on"), [18, 0]);
 
 // ---- Yapı masası: her hamle o karede dokunulabilir mi, kareler tutarlı mı? ----
 const YAPILAR = { yapi: { ...DOGRUSAL, ...DALLANAN } };
@@ -199,6 +208,24 @@ for (const [icerik, haftalar] of Object.entries(ARAC_YERLERI)) for (const [hafta
   assert.ok(GOREVLER[y.tur][y.anahtar], `${y.anahtar}: görev listesi yok`);
   kullanilan.add(`${y.tur} ${y.anahtar}`);
 }
-for (const [tur, liste] of Object.entries(GOREVLER)) for (const a of Object.keys(liste)) assert.ok(kullanilan.has(`${tur} ${a}`), `${tur} ${a} hiçbir haftada görünmüyor`);
+// ---- Uygulamalar sayfası: her bölümün dersleri ----
+const uyg = (ad, konuBasliklari = []) => dersUygulamalari({ ad, konuBasliklari }, "yok");
+const ortakHarita = JSON.parse(readFileSync(new URL("../../src/lib/ortakIcerik.json", import.meta.url), "utf8"));
+for (const b of JSON.parse(readFileSync(new URL("../../src/lib/bolumKataloglari.json", import.meta.url), "utf8"))) {
+  let dersli = 0;
+  for (const d of b.dersler) {
+    const l = d.ortak ? dersUygulamalari({ ad: "" }, ortakHarita[`${b.bolum}-${d.ortak}`] ?? `ortak-${d.ortak}`) : dersUygulamalari(d, ortakHarita[d.id] ?? d.id);
+    if (l.length) dersli++;
+    assert.equal(new Set(l.map((u) => `${u.yer.tur} ${u.yer.anahtar}`)).size, l.length, `${b.bolum} ${d.ad}: aynı araç iki kez`);
+    for (const { yer } of l) { assert.ok(GOREVLER[yer.tur]?.[yer.anahtar], `${b.bolum} ${d.ad}: ${yer.anahtar} yok`); kullanilan.add(`${yer.tur} ${yer.anahtar}`); }
+  }
+  assert.ok(dersli >= 5, `${b.bolum}: yalnızca ${dersli} derste uygulama var`);
+}
+for (const [ad, arac] of [["MATEMATİK II", "mat2/seri"], ["Lojik Devreler", "sayisal-tasarim:3"], ["Devre Analizi I", "fiz/rc"], ["Statik ve Mukavemet", "muk/mohr"], ["İnsan Anatomisi", "sek/kalp"], ["Teknik Resim", "res/parca"], ["Mühendislik Ekonomisi", "eko/nbd"], ["Analysis of Algorithms", "vy/bst"], ["Isı Transferi", "dif/soguma"], ["Bilgisayar Programlama", "c/1"]])
+  assert.ok(uyg(ad).some((u) => u.yer.anahtar === arac), `${ad}: ${arac} gelmedi`);
+for (const ad of ["Jeolojik Harita Bilgisi", "Biyolojik Çeşitlilik ve Koruma", "Dokuma Teknolojisi", "Bitki Fizyolojisi", "Görüntü İşleme", "Türkçe I", "Girişimcilik Projesi", "Mobil Programlama", "İstatistik Fizik"]) assert.deepEqual(uyg(ad), [], `${ad}: ilgisiz araç geldi`);
+assert.ok(uyg("Bilgisayar Programlama", ["Python'a giriş"]).every((u) => u.icerik.endsWith("python")) && !uyg("Bilgisayar Programlama", ["MATLAB arayüzü"]).length);
+
+for (const [tur, liste] of Object.entries(GOREVLER)) for (const a of Object.keys(liste)) assert.ok(kullanilan.has(`${tur} ${a}`), `${tur} ${a} hiçbir derste görünmüyor`);
 
 console.log(`Araç denetimi geçti: ${gorev} görev.`);

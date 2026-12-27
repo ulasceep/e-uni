@@ -9,7 +9,7 @@ type Alan = { id: string; ad: string };
 const sade = (s: string) => s.toLocaleLowerCase("tr-TR").replace(/[çğıöşü]/g, (c) => ({ ç: "c", ğ: "g", ı: "i", ö: "o", ş: "s", ü: "u" })[c] ?? c);
 
 /** Yönetici için tüm bölümler: arama, alan filtresi, yalnızca dersi olanlar */
-export default function BolumGezgini({ bolumler, alanlar }: { bolumler: B[]; alanlar: Alan[] }) {
+export default function BolumGezgini({ bolumler, alanlar, kok = "/dersler/" }: { bolumler: B[]; alanlar: Alan[]; kok?: string }) {
   const [q, setQ] = useState("");
   const [alan, setAlan] = useState("hepsi");
   const [dersli, setDersli] = useState(true);
@@ -42,7 +42,7 @@ export default function BolumGezgini({ bolumler, alanlar }: { bolumler: B[]; ala
       ) : (
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {liste.slice(0, 300).map((b) => (
-            <Link key={b.id} href={`/dersler/${b.id}`} className="kart group flex items-center gap-4 p-4 transition-colors hover:border-mavi-300">
+            <Link key={b.id} href={`${kok}${b.id}`} className="kart group flex items-center gap-4 p-4 transition-colors hover:border-mavi-300">
               <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-mavi-50 text-lg text-mavi-600">{b.ikon}</span>
               <span className="min-w-0">
                 <span className="block font-semibold leading-snug group-hover:text-mavi-700">{b.ad}</span>

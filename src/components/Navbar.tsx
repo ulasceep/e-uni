@@ -12,6 +12,7 @@ export type NavKullanici = { ad: string; admin: boolean; uyelikAktif: boolean } 
 const ALT_SEKMELER = [
   { href: "/panel", ad: "Bugün", ikon: <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" /> },
   { href: "/dersler", ad: "Derslerim", ikon: <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5" /> },
+  { href: "/uygulamalar", ad: "Uygulamalar", ikon: <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /> },
   { href: "/asistan", ad: "Asistan", ikon: <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" /> },
   { href: "/kampus", ad: "Kampüs", ikon: <><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" /></> },
 ];
@@ -32,12 +33,13 @@ export default function Navbar({ kullanici }: { kullanici: NavKullanici }) {
     ? [
         { href: "/panel", ad: "Bugün" },
         { href: "/dersler", ad: "Derslerim" },
+        { href: "/uygulamalar", ad: "Uygulamalar" },
         { href: "/asistan", ad: "Asistan" },
         { href: "/kampus", ad: "Kampüs" },
         ...(kullanici.admin ? [{ href: "/admin", ad: "Yönetim" }] : []),
       ]
     : kullanici
-      ? [{ href: "/panel", ad: "Bugün" }, { href: "/dersler", ad: "Derslerim" }, { href: "/uyelik", ad: "Paketler" }]
+      ? [{ href: "/panel", ad: "Bugün" }, { href: "/dersler", ad: "Derslerim" }, { href: "/uygulamalar", ad: "Uygulamalar" }, { href: "/uyelik", ad: "Paketler" }]
       : [{ href: "/uyelik", ad: "Paketler" }];
 
   const linkSinif = (href: string, mobil = false) =>
