@@ -1,12 +1,12 @@
 /** Etkileşimli araçların haftalardaki yeri: ders içeriği → hafta → araç. `bolum`: düğmenin altına konacağı ## başlığında geçen sözcük. */
-export type AracTuru = "devre" | "matematik" | "istatistik" | "kuvvet" | "fizik" | "madde" | "yapi" | "kod";
+export type AracTuru = "devre" | "matematik" | "istatistik" | "kuvvet" | "fizik" | "madde" | "yapi" | "kod" | "saglik" | "sekil";
 export type AracYeri = { tur: AracTuru; anahtar: string; ad: string; bolum: string };
 
 const devre = (anahtar: string, bolum: string): AracYeri => ({ tur: "devre", anahtar, ad: "Devre masası", bolum });
 const deney = (tur: AracTuru) => (anahtar: string, ad: string, bolum: string): AracYeri => ({ tur, anahtar, ad, bolum });
-const mat = deney("matematik"), ist = deney("istatistik"), kuv = deney("kuvvet"), fiz = deney("fizik"), mad = deney("madde"), vy = deney("yapi"), kod = deney("kod");
+const mat = deney("matematik"), ist = deney("istatistik"), kuv = deney("kuvvet"), fiz = deney("fizik"), mad = deney("madde"), vy = deney("yapi"), kod = deney("kod"), sag = deney("saglik"), sek = deney("sekil");
 
-export const ARAC_YERLERI: Record<string, Record<number, AracYeri>> = {
+export const ARAC_YERLERI: Record<string, Record<number, AracYeri | AracYeri[]>> = {
   "ortak-ayrik-matematik": { 1: devre("ayrik-matematik:1", "Mantıksal denklik") },
   "bilgisayar-muhendisligine-giris": { 6: devre("bilgisayar-muhendisligine-giris:6", "Toplayıcılar") },
   "ortak-sayisal-tasarim": {
@@ -176,5 +176,41 @@ export const ARAC_YERLERI: Record<string, Record<number, AracYeri>> = {
     12: vy("vy/hash", "Anahtarları yerleştir", "Açık adresleme"),
     13: vy("vy/graf", "Grafı gez", "Derinlik öncelikli arama"),
     14: vy("vy/siralama", "Adım adım sırala", "Birleştirmeli sıralama"),
+  },
+  "ortak-anatomi": {
+    3: sek("sek/iskelet", "Kemikleri bul", "9. Alt ekstremite kemikleri"),
+    5: sek("sek/eklem", "Eklemin parçalarını bul", "Sinovyal eklemin yapısı"),
+    6: sek("sek/solunum", "Solunum yolunu bul", "7. Akciğerler"),
+    7: sek("sek/kalp", "Kalbin bölümlerini bul", "8. Aorta ve dalları"),
+    8: sek("sek/sindirim", "Sindirim organlarını bul", "Karaciğer, safra yolları"),
+    9: sek("sek/bobrek", "Böbreği ve nefronu tanı", "Böbreğin İç Yapısı"),
+    13: sek("sek/beyin", "Beynin bölümlerini bul", "4. Meninksler"),
+    14: [sek("sek/goz", "Gözün yapılarını bul", "Göz küresinin tabakaları"), sek("sek/kulak", "Kulağın yapılarını bul", "5. Kulak")],
+  },
+  "ortak-histoloji": { 5: sek("sek/hucre", "Organelleri bul", "Organellerin karşılaştırmalı") },
+  "ortak-mikrobiyoloji-parazitoloji": { 3: sek("sek/bakteri", "Bakteri hücresini tanı", "Hücre dışı yapılar") },
+  "ortak-biyokimya": {
+    1: sag("bio/tampon", "Kanın pH'ını dengele", "7. Tamponlar"),
+    3: sag("bio/oksijen", "Oksijen eğrisini kaydır", "Oksijen bağlayan proteinler"),
+    5: sag("bio/enzim", "Enzimi yavaşlat", "6. Enzim inhibisyonu"),
+  },
+  "ortak-fizyoloji": {
+    3: sag("fzy/tonisite", "Hücreyi suya koy", "Zardan madde taşınması"),
+    4: sag("fzy/aksiyon", "Aksiyon potansiyeli başlat", "4. Aksiyon potansiyeli"),
+    6: sag("fzy/kan", "Doğru kanı seç", "7. Kan grupları"),
+    7: sag("fzy/dolasim", "Kan akımını ayarla", "3. Hemodinamik"),
+  },
+  "ortak-hemsirelik-esaslari": { 3: sag("hem/tansiyon", "Tansiyon ölç", "Kan Basıncı, Hipertansiyon") },
+  "ortak-is-sagligi-ve-guvenligi-1": {
+    5: sag("isg/matris", "Riski düşür", "4. Risk değerlendirmesinin aşamaları"),
+    6: sag("isg/kinney", "Risk skorunu bul", "4. Fine-Kinney yöntemi"),
+    8: sag("isg/gurultu", "Gürültüyü azalt", "2. Gürültü düzeylerinin hesaplanması"),
+    12: sag("isg/kaldirma", "Yükü güvenle kaldır", "4. NIOSH kaldırma denklemi"),
+  },
+  "ortak-beslenme": {
+    4: sag("bes/enerji", "Enerjiyi paylaştır", "Enerjinin besin ögelerine dağılımı"),
+    8: sag("bes/bki", "BKİ hesapla", "2. Antropometrik ölçütler"),
+    12: sag("bes/kh", "Karbonhidratı say", "3. Karbonhidrat Miktarı"),
+    13: sag("bes/tuz", "Tuzu say", "2. Sodyum ve Tuz"),
   },
 };

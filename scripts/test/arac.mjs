@@ -12,6 +12,8 @@ import { ISTATISTIK } from "../../src/lib/arac/deneyler/istatistik.ts";
 import { KUVVET } from "../../src/lib/arac/deneyler/kuvvet.ts";
 import { FIZIK } from "../../src/lib/arac/deneyler/fizik.ts";
 import { MADDE } from "../../src/lib/arac/deneyler/madde.ts";
+import { SAGLIK } from "../../src/lib/arac/deneyler/saglik.ts";
+import { SEKILLER } from "../../src/lib/arac/sekiller.ts";
 import { DOGRUSAL } from "../../src/lib/arac/yapilar/dogrusal.ts";
 import { DALLANAN } from "../../src/lib/arac/yapilar/dallanan.ts";
 import { cCalistir } from "../../src/lib/arac/kod/c.ts";
@@ -53,7 +55,7 @@ for (const [anahtar, liste] of Object.entries(DEVRE_GOREVLERI)) for (const g of 
 }
 
 // ---- Deney masası ----
-const DENEYLER = { matematik: MATEMATIK, istatistik: ISTATISTIK, kuvvet: KUVVET, fizik: FIZIK, madde: MADDE };
+const DENEYLER = { matematik: MATEMATIK, istatistik: ISTATISTIK, kuvvet: KUVVET, fizik: FIZIK, madde: MADDE, saglik: SAGLIK };
 for (const [tur, liste] of Object.entries(DENEYLER)) for (const [anahtar, deney] of Object.entries(liste)) for (const g of deney.gorevler) {
   gorev++;
   const ad = `${tur} ${anahtar} · ${g.metin}`;
@@ -166,10 +168,31 @@ for (const [kod, hata] of [
 ]) assert.match(pyCalistir(kod).hata ?? "hata yok", hata, kod);
 for (const [g, c, d] of [["3", "3.0", true], ["abc", "'abc'", true], ["3,5", "3.5", true], ["[1,2]", "[1, 2]", true], ["&x", "x", true], ["", "''", false], ["4", "3", false], ["true", "True", true]]) assert.equal(dogruMu(g, c), d, `${g} ${c}`);
 
+// ---- Şekilde bul ----
+for (const [anahtar, s] of Object.entries(SEKILLER)) {
+  const svg = readFileSync(new URL(`../../public/sekil/${s.dosya}.svg`, import.meta.url), "utf8");
+  assert.deepEqual(svg.match(/viewBox="([^"]+)"/)[1].split(/[ ,]+/).map(Number), s.boy, `${anahtar}: çizimin ölçüsü farklı`);
+  assert.deepEqual([...new Set(s.bolumler.flatMap((b) => b.yapilar))].sort(), Object.keys(s.yapilar).sort(), `${anahtar}: sorulmayan ya da tanımsız yapı`);
+  for (const [ad, y] of Object.entries(s.yapilar)) assert.ok(y.bilgi.length > 15, `${anahtar} ${ad}: bilgi yok`);
+  for (const { ad, kutu = s.boy, yapilar } of s.bolumler) {
+    gorev++;
+    const [x, y, en, boy] = kutu, olcek = Math.min(358 / en, 330 / boy); // telefonda 1 birim kaç piksel
+    assert.ok(yapilar.length >= 4, `${anahtar} ${ad}: en az dört yapı`);
+    yapilar.forEach((a, i) => {
+      const [px, py] = s.yapilar[a].yer;
+      assert.ok(px > x && px < x + en && py > y && py < y + boy, `${anahtar} ${ad}: ${a} çizimin dışında`);
+      for (const b of yapilar.slice(i + 1)) {
+        const u = Math.hypot(px - s.yapilar[b].yer[0], py - s.yapilar[b].yer[1]) * olcek;
+        assert.ok(u >= 24, `${anahtar} ${ad}: ${a} ile ${b} telefonda çok yakın (${u.toFixed(0)} px)`);
+      }
+    });
+  }
+}
+
 // ---- Yerleşim ----
-const GOREVLER = { devre: DEVRE_GOREVLERI, ...DENEYLER, ...YAPILAR, kod: KOD_GOREVLERI };
+const GOREVLER = { devre: DEVRE_GOREVLERI, ...DENEYLER, ...YAPILAR, kod: KOD_GOREVLERI, sekil: SEKILLER };
 const kullanilan = new Set();
-for (const [icerik, haftalar] of Object.entries(ARAC_YERLERI)) for (const [hafta, y] of Object.entries(haftalar)) {
+for (const [icerik, haftalar] of Object.entries(ARAC_YERLERI)) for (const [hafta, y] of Object.entries(haftalar).flatMap(([n, l]) => [l].flat().map((y) => [n, y]))) {
   const klasor = icerik.startsWith("ortak-") ? `ortak/${icerik.slice(6)}` : `bilgisayar/${icerik}`;
   const not = readFileSync(new URL(`../../icerik/${klasor}/not-${String(hafta).padStart(2, "0")}.md`, import.meta.url), "utf8");
   assert.ok(not.split("\n").some((s) => s.startsWith("## ") && s.includes(y.bolum)), `${icerik} ${hafta}. hafta: notta "${y.bolum}" başlığı yok`);

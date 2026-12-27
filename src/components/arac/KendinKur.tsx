@@ -13,6 +13,8 @@ const ARACLAR = {
   kuvvet: dynamic(() => import("./deney/Kuvvet")),
   fizik: dynamic(() => import("./deney/Fizik")),
   madde: dynamic(() => import("./deney/Madde")),
+  saglik: dynamic(() => import("./deney/Saglik")),
+  sekil: dynamic(() => import("./SekilMasasi")),
   yapi: dynamic(() => import("./yapi/VeriYapilari")),
   kod: dynamic(() => import("./KodIzleyici")),
 };

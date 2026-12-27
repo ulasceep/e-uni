@@ -49,12 +49,11 @@ export default async function DersNotu({ params }: P) {
   const onaylayan = onaylar.flatMap((o) => (o.ad ? [o.ad] : [])).join("; ");
   const onceki = mufredat.haftalar.find((h) => h.hafta === no - 1);
   const sonraki = mufredat.haftalar.find((h) => h.hafta === no + 1);
-  const arac = ARAC_YERLERI[icerikKimligi(ders.id)]?.[no];
   const testVar = aiHazirMi() || (sayilar.get(no) ?? 0) > 0;
   const basliklar = hafta.not ? notBasliklari(hafta.not) : [];
   const sayfalar = hafta.not ? notSayfalari(hafta.not) : [];
   // Etkileşimli araç, anlattığı bölümün altında durur (bölüm iki sayfaya ayrıldıysa ikincisinde)
-  const aracSayfasi = arac ? sayfalar.findLastIndex((sf) => sf.baslik.includes(arac.bolum)) : -1;
+  const araclar = [ARAC_YERLERI[icerikKimligi(ders.id)]?.[no] ?? []].flat().map((yer) => ({ yer, sayfa: sayfalar.findLastIndex((sf) => sf.baslik.includes(yer.bolum)) }));
   // Sayfalar arasına serpiştirilen "Anladın mı?" soruları: haftanın kolay test soruları (her 3 sayfada bir)
   // Not sonunda da 3 soruluk "Anladın mı?" kontrolü: ara sorulardan sonra kalan kolay (yetmezse orta) sorular
   const araSoruSayisi = Math.floor((sayfalar.length - 1) / 3);
@@ -117,7 +116,7 @@ export default async function DersNotu({ params }: P) {
             <TakildimSaglayici dersId={ders.id} hafta={no} onkosullar={onkosullar}>
             <SayfaliNot
               anahtar={`${ders.id}:${no}`}
-              sayfalar={sayfalar.map((sf, i) => <Fragment key={sf.baslik}><NotGosterici md={sf.md} />{arac && i === aracSayfasi && <KendinKur yer={arac} />}</Fragment>)}
+              sayfalar={sayfalar.map((sf, i) => <Fragment key={sf.baslik}><NotGosterici md={sf.md} />{araclar.filter((a) => a.sayfa === i).map((a) => <KendinKur key={a.yer.anahtar} yer={a.yer} />)}</Fragment>)}
               basliklar={sayfalar.map((sf) => sf.baslik)}
               idler={sayfalar.map((sf) => sf.idler)}
               sorular={araSorular}
