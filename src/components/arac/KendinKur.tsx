@@ -2,13 +2,18 @@
 
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import Zengin from "@/components/Formul";
 import Ikon from "@/components/Ikon";
 import type { AracYeri } from "@/lib/arac/yerler";
 
 const ARACLAR = {
   devre: dynamic(() => import("./DevreMasasi")),
+  matematik: dynamic(() => import("./deney/Matematik")),
+  istatistik: dynamic(() => import("./deney/Istatistik")),
+  kuvvet: dynamic(() => import("./deney/Kuvvet")),
+  fizik: dynamic(() => import("./deney/Fizik")),
+  madde: dynamic(() => import("./deney/Madde")),
 };
-const DUGME = { devre: "Kendin kur" };
 
 /** Ders notunun içindeki etkileşimli araç: tek düğme; araç tam ekran pencerede açılır, kapatınca kaldığın yerde durur. */
 export default function KendinKur({ yer }: { yer: AracYeri }) {
@@ -20,7 +25,7 @@ export default function KendinKur({ yer }: { yer: AracYeri }) {
     <div className="mt-8 print:hidden" aria-live="off" onTouchStart={dur} onTouchEnd={dur} onKeyDown={dur}>
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-3xl bg-mavi-50 p-5">
         <p className="flex items-center gap-3 font-bold"><Ikon ad="arac" boyut={20} className="text-mavi-600" />{yer.ad}</p>
-        <button type="button" className="btn-cerceve" onClick={() => { setAcildi(true); pencere.current?.showModal(); }}>{DUGME[yer.tur]}</button>
+        <button type="button" className="btn-cerceve" onClick={() => { setAcildi(true); pencere.current?.showModal(); }}>{yer.tur === "devre" ? "Kendin kur" : "Kendin dene"}</button>
       </div>
       <dialog ref={pencere} aria-label={yer.ad} className="arac-pencere">
         {acildi && <Arac anahtar={yer.anahtar} baslik={yer.ad} kapat={() => pencere.current?.close()} />}
@@ -85,5 +90,22 @@ export function AracBasligi({ baslik, adet, no, setNo, bitenler, serbest, kapat 
 export function Sonuc({ dogru, children }: { dogru: boolean | null; children: ReactNode }) {
   return (
     <p role="status" className={children ? `rounded-2xl px-4 py-2.5 text-sm font-semibold ${dogru === null ? "bg-mavi-50 text-mavi-800" : dogru ? "bg-nane text-nane-koyu" : "bg-seftali text-seftali-koyu"}` : "sr-only"}>{children}</p>
+  );
+}
+
+/** Görevin çözümü tahtada: her satırda bir adım, "açıklama :: formül" */
+export function CozumTahtasi({ satirlar }: { satirlar: string[] }) {
+  return (
+    <ol className="tahta !my-0 text-[.95rem]">
+      {satirlar.map((s, i) => {
+        const [neden, islem] = s.split(" :: ");
+        return (
+          <li key={i} className="tahta-satir">
+            <span className="tahta-no">{i + 1}</span>
+            <div className="min-w-0"><p className="tahta-aciklama">{neden}</p>{islem && <div className="tahta-govde"><Zengin metin={islem} /></div>}</div>
+          </li>
+        );
+      })}
+    </ol>
   );
 }

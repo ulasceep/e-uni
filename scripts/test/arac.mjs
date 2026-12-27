@@ -4,6 +4,11 @@ import { readFileSync } from "node:fs";
 import { ARAC_YERLERI } from "../../src/lib/arac/yerler.ts";
 import { calistir, cozumDevresi, ifadeHesapla, ifadeOku, kontrolEt, saatVer } from "../../src/lib/arac/devre.ts";
 import { DEVRE_GOREVLERI } from "../../src/lib/arac/devreGorevleri.ts";
+import { MATEMATIK } from "../../src/lib/arac/deneyler/matematik.ts";
+import { ISTATISTIK } from "../../src/lib/arac/deneyler/istatistik.ts";
+import { KUVVET } from "../../src/lib/arac/deneyler/kuvvet.ts";
+import { FIZIK } from "../../src/lib/arac/deneyler/fizik.ts";
+import { MADDE } from "../../src/lib/arac/deneyler/madde.ts";
 
 let gorev = 0;
 
@@ -38,8 +43,29 @@ for (const [anahtar, liste] of Object.entries(DEVRE_GOREVLERI)) for (const g of 
   }
 }
 
+// ---- Deney masası ----
+const DENEYLER = { matematik: MATEMATIK, istatistik: ISTATISTIK, kuvvet: KUVVET, fizik: FIZIK, madde: MADDE };
+for (const [tur, liste] of Object.entries(DENEYLER)) for (const [anahtar, deney] of Object.entries(liste)) for (const g of deney.gorevler) {
+  gorev++;
+  const ad = `${tur} ${anahtar} · ${g.metin}`;
+  const ayar = Object.fromEntries(deney.ayarlar.map((a) => [a.ad, a]));
+  const bas = { ...Object.fromEntries(deney.ayarlar.map((a) => [a.ad, a.ilk])), ...g.ayar }, son = { ...bas, ...g.hedef };
+  assert.ok(!g.tamam(bas), `${ad}: başlangıç zaten doğru`);
+  assert.ok(g.tamam(son), `${ad}: örnek çözüm geçmiyor ${JSON.stringify(deney.oku(son))}`);
+  for (const k of Object.keys(g.hedef)) assert.ok(!g.sabit?.includes(k), `${ad}: ${k} kilitli ama çözümde değişiyor`);
+  for (const k of [...Object.keys(g.ayar ?? {}), ...(g.sabit ?? []), ...Object.keys(g.hedef)]) assert.ok(ayar[k], `${ad}: ${k} diye bir ayar yok`);
+  // Başlangıç ve çözüm değerleri sürgünün sınırında ve adımında olmalı
+  for (const [k, v] of [...Object.entries(bas), ...Object.entries(son)]) {
+    const a = ayar[k];
+    if (a.secenekler) assert.ok(a.secenekler[v] !== undefined, `${ad}: ${k} = ${v} seçeneği yok`);
+    else { const n = (v - a.enAz) / a.adim; assert.ok(v >= a.enAz && v <= a.enCok && Math.abs(n - Math.round(n)) < 1e-6, `${ad}: ${k} = ${v} sürgüde yok`); }
+  }
+  for (const s of g.cozum) assert.ok(s.split(" :: ").length === 2, `${ad}: çözüm satırı "açıklama :: formül" değil: ${s}`);
+  for (const [, v] of [...deney.oku(bas), ...deney.oku(son)]) assert.ok(typeof v === "string" ? v : Number.isFinite(v), `${ad}: ölçüm sayı değil`);
+}
+
 // ---- Yerleşim ----
-const GOREVLER = { devre: DEVRE_GOREVLERI };
+const GOREVLER = { devre: DEVRE_GOREVLERI, ...DENEYLER };
 const kullanilan = new Set();
 for (const [icerik, haftalar] of Object.entries(ARAC_YERLERI)) for (const [hafta, y] of Object.entries(haftalar)) {
   const klasor = icerik.startsWith("ortak-") ? `ortak/${icerik.slice(6)}` : `bilgisayar/${icerik}`;

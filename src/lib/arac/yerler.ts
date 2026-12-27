@@ -1,13 +1,16 @@
 /** Etkileşimli araçların haftalardaki yeri: ders içeriği → hafta → araç. `bolum`: düğmenin altına konacağı ## başlığında geçen sözcük. */
-export type AracTuru = "devre";
+export type AracTuru = "devre" | "matematik" | "istatistik" | "kuvvet" | "fizik" | "madde";
 export type AracYeri = { tur: AracTuru; anahtar: string; ad: string; bolum: string };
 
 const devre = (anahtar: string, bolum: string): AracYeri => ({ tur: "devre", anahtar, ad: "Devre masası", bolum });
+const deney = (tur: AracTuru) => (anahtar: string, ad: string, bolum: string): AracYeri => ({ tur, anahtar, ad, bolum });
+const mat = deney("matematik"), ist = deney("istatistik"), kuv = deney("kuvvet"), fiz = deney("fizik"), mad = deney("madde");
 
 export const ARAC_YERLERI: Record<string, Record<number, AracYeri>> = {
   "ortak-ayrik-matematik": { 1: devre("ayrik-matematik:1", "Mantıksal denklik") },
   "bilgisayar-muhendisligine-giris": { 6: devre("bilgisayar-muhendisligine-giris:6", "Toplayıcılar") },
   "ortak-sayisal-tasarim": {
+    1: mat("dij/bit", "Bit düğmeleri", "İşaretli sayı gösterimleri"),
     2: devre("sayisal-tasarim:2", "Cebirsel sadeleştirme"),
     3: devre("sayisal-tasarim:3", "Sentez"),
     4: devre("sayisal-tasarim:4", "Doğruluk tablosundan fonksiyon"),
@@ -20,5 +23,116 @@ export const ARAC_YERLERI: Record<string, Record<number, AracYeri>> = {
     11: devre("sayisal-tasarim:11", "Moore devresi"),
     12: devre("sayisal-tasarim:12", "yukarı/aşağı sayıcı"),
     13: devre("sayisal-tasarim:13", "Halka ve Johnson"),
+  },
+  "ortak-matematik-1": {
+    1: mat("mat/donusum", "Grafiği oynat", "Grafik dönüşümleri"),
+    3: mat("mat/epsilon", "ε–δ oyunu", "Limit kavramı"),
+    4: mat("mat/sureklilik", "Parçaları birleştir", "5. Süreklilik"),
+    5: mat("mat/teget", "Kirişten teğete", "Türev nedir?"),
+    8: mat("mat/odt", "Paralel teğeti bul", "Ortalama değer teoremi"),
+    9: mat("mat/kutu", "En büyük kutu", "Optimizasyon"),
+    10: mat("mat/aile", "Doğru eğriyi seç", "Başlangıç değer problemleri"),
+    11: mat("mat/riemann", "Dikdörtgenlerle alan", "Riemann toplamları"),
+    14: mat("mat/alan", "Bölgeyi kapla", "İki eğri arasındaki alan"),
+  },
+  "ortak-matematik-2": {
+    1: mat("mat2/dizi", "Terimleri banda sok", "Limit ve yakınsaklık"),
+    2: mat("mat2/seri", "Serinin toplamı", "Seri ve kısmi toplamlar"),
+    5: mat("mat2/taylor", "Polinomla yaklaş", "Taylor polinomları"),
+    6: mat("mat2/kutupsal", "Kutupsal eğri çiz", "4. Kutupsal koordinatlar"),
+    10: mat("mat2/gradyan", "Yönünü seç", "Yönlü türev"),
+    11: mat("mat2/lagrange", "Kısıtta en büyük", "Lagrange çarpanları"),
+  },
+  "ortak-diferansiyel-denklemler": {
+    1: mat("dif/yon", "Yön alanında gez", "Yön alanı"),
+    7: mat("dif/soguma", "Çayı soğut", "Newton'un soğuma"),
+    11: mat("dif/titresim", "Yay ve sönüm", "Mekanik titreşimler"),
+  },
+  "ortak-sayisal-analiz": {
+    2: mat("mat2/taylor", "Polinomla yaklaş", "Kesme hatası"),
+    4: mat("say/newton", "Teğetle köke in", "2. Newton-Raphson"),
+    11: mat("say/regresyon", "Doğruyu oturt", "Normal denklemler"),
+    13: mat("say/yamuk", "Yamuk mu, Simpson mı?", "Simpson 1/3"),
+    14: mat("say/euler", "Adımı küçült", "Euler yöntemi"),
+  },
+  "ortak-lineer-cebir": {
+    1: mat("lin/dogrular", "İki doğru, kaç çözüm?", "Çözüm sayısını okumak"),
+    4: mat("lin/determinant", "Kareyi ger", "Geometrik anlam"),
+    7: mat("lin/germe", "Hedefe git", "Germe (span)"),
+    10: mat("lin/donusum", "Matrisini kur", "Geometrik dönüşümler"),
+    12: mat("lin/ozvektor", "Özvektörü bul", "3. Öz uzay"),
+  },
+  "ortak-olasilik-istatistik": {
+    1: ist("ist/veri", "Ortalama ve medyan", "Yayılım ölçüleri"),
+    2: ist("ist/zar", "İki zar", "Eş olasılıklı"),
+    3: ist("ist/bayes", "Test pozitif çıktı", "Bayes teoremi"),
+    5: ist("ist/binom", "Binomu kur", "Binom dağılımı"),
+    7: ist("ist/normal", "Çan eğrisini boya", "Uygulamalar"),
+    9: ist("ist/mlt", "Ortalamaların dağılımı", "Merkezi limit teoremi"),
+    11: ist("ist/guven", "Güven aralığını daralt", "5. Örneklem büyüklüğü"),
+    12: ist("ist/hipotez", "Ret mi, değil mi?", "p-değeri"),
+    14: mat("say/regresyon", "Doğruyu oturt", "EKK regresyon"),
+  },
+  "ortak-statik": {
+    1: kuv("kuv/bileske", "Bileşkeyi bul", "Sinüs ve kosinüs"),
+    3: kuv("kuv/denge", "Halkayı dengele", "Düzlemde parçacık dengesi"),
+    4: kuv("kuv/moment", "Anahtarı çevir", "skaler yaklaşım"),
+    6: kuv("kuv/mesnet", "Yükü kaydır", "Çözümlü örnekler"),
+    8: kuv("kuv/kafes", "Kafesi yükle", "Düğüm noktası yöntemi"),
+    11: kuv("kuv/kiris", "V ve M diyagramları", "Kesme kuvveti ve eğilme momenti"),
+    12: kuv("kuv/surtunme", "Kayar mı, durur mu?", "Sürtünme açısı"),
+    13: kuv("kuv/atalet", "Kesiti biçimlendir", "Tanımlar"),
+  },
+  "ortak-mukavemet": {
+    1: kuv("muk/cubuk", "Çubuğu boyutlandır", "Emniyet katsayısı"),
+    2: kuv("muk/cekme", "Çekme deneyi", "Gerilme–şekil değiştirme"),
+    4: kuv("muk/burulma", "Mili döndür", "Dönme açısı"),
+    6: kuv("kuv/kiris", "V ve M diyagramları", "Alan yöntemiyle çizim"),
+    7: kuv("muk/egilme", "Kirişi seç", "Kiriş boyutlandırma"),
+    10: kuv("muk/mohr", "Mohr çemberi", "Mohr çemberi"),
+    12: kuv("muk/sehim", "Kiriş ne kadar çöker?", "Rijitlik tasarımı"),
+    14: kuv("muk/burkulma", "Kolonu yükle", "Mesnet koşulları"),
+  },
+  "ortak-fizik-1": {
+    1: kuv("kuv/bileske", "Bileşkeyi bul", "Vektörler ve skalerler"),
+    2: fiz("fiz/konum", "Arabayı sür", "Sabit ivmeli hareket"),
+    3: fiz("fiz/atis", "Topu at", "Eğik atış"),
+    5: kuv("fiz/egik", "Kayar mı, durur mu?", "Eğik düzlem"),
+    7: fiz("fiz/enerji", "Rampadan bırak", "Mekanik enerjinin korunumu"),
+    8: fiz("fiz/carpisma", "Çarpıştır", "Çarpışma türleri"),
+    14: fiz("fiz/yay", "Yay ve kütle", "Yay–kütle sistemi"),
+  },
+  "ortak-fizik-2": {
+    1: fiz("fiz/coulomb", "İki yük", "Coulomb yasası"),
+    2: fiz("fiz/alan", "Alanın sıfır olduğu yer", "Alan çizgileri"),
+    7: fiz("fiz/devre", "Dirençleri bağla", "Seri ve paralel dirençler"),
+    8: fiz("fiz/rc", "Kondansatörü doldur", "Dolma (şarj)"),
+    13: fiz("fiz/rlc", "Rezonansı yakala", "Rezonans"),
+  },
+  "ortak-genel-kimya": {
+    1: mad("aki/yuzme", "Yüzer mi, batar mı?", "Yoğunluk"),
+    5: mad("kim/titrasyon", "Titrasyon yap", "titrasyon"),
+    6: mad("kim/gaz", "Pistonu it", "İdeal gaz denklemi"),
+    9: mad("kim/elektron", "Orbitalleri doldur", "Elektron dizilimleri"),
+    14: mad("kim/hiz", "Yarılanmayı izle", "yarılanma süresi"),
+  },
+  "ortak-malzeme-bilimi": {
+    1: mad("mal/bag", "Atomları yaklaştır", "Bağ kuvvetleri"),
+    6: kuv("muk/cekme", "Çekme deneyi", "Plastik davranış"),
+    9: mad("mal/kaldirac", "Kaldıraç kuralı", "kaldıraç kuralı"),
+    10: mad("mal/celik", "Çeliğin içi", "Ötektoid, ötektoid altı"),
+  },
+  "ortak-termodinamik": {
+    1: mad("ter/basinc", "Manometreyi oku", "6. Basınç"),
+    4: mad("kim/gaz", "Pistonu it", "İdeal gaz hal denklemi"),
+    5: mad("ter/is", "Sınır işi", "Hareketli sınır işi"),
+    10: mad("ter/carnot", "En yüksek verim", "Carnot ısı makinesi"),
+    13: mad("ter/otto", "Motoru sıkıştır", "Otto çevrimi"),
+  },
+  "ortak-akiskanlar-mekanigi": {
+    3: mad("ter/basinc", "Manometreyi oku", "5. Manometreler"),
+    5: mad("aki/yuzme", "Yüzer mi, batar mı?", "Kaldırma kuvveti"),
+    8: mad("aki/venturi", "Boruyu daralt", "Bernoulli denkleminin yorumları"),
+    13: mad("aki/reynolds", "Laminer mi, türbülanslı mı?", "Laminer ve türbülanslı"),
   },
 };
