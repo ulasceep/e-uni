@@ -1,10 +1,10 @@
 /** Etkileşimli araçların haftalardaki yeri: ders içeriği → hafta → araç. `bolum`: düğmenin altına konacağı ## başlığında geçen sözcük. */
-export type AracTuru = "devre" | "matematik" | "istatistik" | "kuvvet" | "fizik" | "madde";
+export type AracTuru = "devre" | "matematik" | "istatistik" | "kuvvet" | "fizik" | "madde" | "yapi" | "kod";
 export type AracYeri = { tur: AracTuru; anahtar: string; ad: string; bolum: string };
 
 const devre = (anahtar: string, bolum: string): AracYeri => ({ tur: "devre", anahtar, ad: "Devre masası", bolum });
 const deney = (tur: AracTuru) => (anahtar: string, ad: string, bolum: string): AracYeri => ({ tur, anahtar, ad, bolum });
-const mat = deney("matematik"), ist = deney("istatistik"), kuv = deney("kuvvet"), fiz = deney("fizik"), mad = deney("madde");
+const mat = deney("matematik"), ist = deney("istatistik"), kuv = deney("kuvvet"), fiz = deney("fizik"), mad = deney("madde"), vy = deney("yapi"), kod = deney("kod");
 
 export const ARAC_YERLERI: Record<string, Record<number, AracYeri>> = {
   "ortak-ayrik-matematik": { 1: devre("ayrik-matematik:1", "Mantıksal denklik") },
@@ -134,5 +134,47 @@ export const ARAC_YERLERI: Record<string, Record<number, AracYeri>> = {
     5: mad("aki/yuzme", "Yüzer mi, batar mı?", "Kaldırma kuvveti"),
     8: mad("aki/venturi", "Boruyu daralt", "Bernoulli denkleminin yorumları"),
     13: mad("aki/reynolds", "Laminer mi, türbülanslı mı?", "Laminer ve türbülanslı"),
+  },
+  "ortak-programlamaya-giris": {
+    1: kod("c/1", "Kodu satır satır izle", "Algoritma izleme"),
+    3: kod("c/3", "Kodu satır satır izle", "Artırma ve azaltma"),
+    5: kod("c/5", "Kodu satır satır izle", "switch-case"),
+    6: kod("c/6", "Kodu satır satır izle", "Döngü izleme"),
+    7: kod("c/7", "Kodu satır satır izle", "Değer ile çağırma"),
+    8: kod("c/8", "Kodu satır satır izle", "Hanoi kuleleri"),
+    9: kod("c/9", "Kodu satır satır izle", "5. Sıralama"),
+    10: kod("c/10", "Kodu satır satır izle", "Kare matris işlemleri"),
+    11: kod("c/11", "Kodu satır satır izle", "String algoritmaları"),
+    12: kod("c/12", "Kodu satır satır izle", "Adres ile çağırma"),
+    13: kod("c/13", "Kodu satır satır izle", "Yapılar ve işaretçiler"),
+  },
+  "ortak-programlamaya-giris-python": {
+    1: kod("py/1", "Kodu satır satır izle", "Algoritma izleme"),
+    3: kod("py/3", "Kodu satır satır izle", "Bileşik atama"),
+    5: kod("py/5", "Kodu satır satır izle", "if, elif, else"),
+    6: kod("py/6", "Kodu satır satır izle", "Döngü izleme"),
+    7: kod("py/7", "Kodu satır satır izle", "Kapsam"),
+    8: kod("py/8", "Kodu satır satır izle", "Yazdırma sırası"),
+    9: kod("py/9", "Kodu satır satır izle", "Kopyalama tuzağı"),
+    10: kod("py/10", "Kodu satır satır izle", "Sözlükle sayma"),
+    11: kod("py/11", "Kodu satır satır izle", "Klasik metin algoritmaları"),
+    12: kod("py/12", "Kodu satır satır izle", "Kopyalama tuzakları"),
+    13: kod("py/13", "Kodu satır satır izle", "finally"),
+  },
+  "ortak-veri-yapilari": {
+    1: mat("vy/buyume", "Adım sayısını karşılaştır", "Yaygın karmaşıklık sınıfları"),
+    2: vy("vy/dizi", "Diziyi kaydır", "Dizi işlemlerinin maliyeti"),
+    3: vy("vy/liste", "Okları bağla", "5. Ters çevirme"),
+    4: vy("vy/josephus", "Josephus çemberi", "Josephus problemi"),
+    5: vy("vy/yigin", "Yığını yönet", "Postfix değerlendirme"),
+    6: vy("vy/kuyruk", "Dairesel kuyruk", "Dairesel dizi ile kuyruk"),
+    7: vy("vy/ikili", "İkili arama", "Böl ve yönet"),
+    8: vy("vy/gezinme", "Ağacı gez", "Gezinme (traversal)"),
+    9: vy("vy/bst", "Ağaca ekle, ağaçtan sil", "Silme — üç durum"),
+    10: vy("vy/avl", "Ağacı dengele", "5. Ekleme algoritması"),
+    11: vy("vy/heap", "Heap'i düzelt", "Heap oluşturma"),
+    12: vy("vy/hash", "Anahtarları yerleştir", "Açık adresleme"),
+    13: vy("vy/graf", "Grafı gez", "Derinlik öncelikli arama"),
+    14: vy("vy/siralama", "Adım adım sırala", "Birleştirmeli sıralama"),
   },
 };

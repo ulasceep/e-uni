@@ -2,7 +2,7 @@
 
 import type { ComponentType } from "react";
 import {
-  AILE, ALAN_F, dogruKesisim, DIZI, EPS_F, epsilonSigar, euler, HEDEFLER, kisitNoktasi, KISIT, kutuHacmi, MATEMATIK, NEWTON, newton, NOKTALAR, ODT, ozAci, RIEMANN, seriKismi, taylor, TAYLOR,
+  AILE, ALAN_F, BUYUME, dogruKesisim, DIZI, EPS_F, epsilonSigar, euler, HEDEFLER, kisitNoktasi, KISIT, kutuHacmi, MATEMATIK, NEWTON, newton, NOKTALAR, ODT, ozAci, RIEMANN, seriKismi, taylor, TAYLOR,
   TEMEL_F, titresim, TUREV_F, YON,
 } from "@/lib/arac/deneyler/matematik";
 import DeneyMasasi from "../DeneyMasasi";
@@ -507,11 +507,41 @@ function Bit({ d, en, boy, ayarla }: CizimProps) {
   );
 }
 
+function Buyume({ d, en, boy }: CizimProps) {
+  const f = [Math.log2, BUYUME[1], BUYUME[2], BUYUME[3], BUYUME[4]], adlar = ["log n", "n", "n log n", "n²", "2ⁿ"];
+  const tavan = Math.max(8, Math.min(1e12, f[d.k](d.n)) * 1.3), x1 = Math.max(4, d.k === 4 ? Math.min(d.n, 40) * 1.2 : d.n * 1.2);
+  /** Eğri çerçeveyi üstten keserse adı kestiği yerin sağında, yoksa sağ uçta; seçili eğri önce, üst üste binenler adsız kalır */
+  const etiketler = (X: (x: number) => number, Y: (y: number) => number) => {
+    const l: { i: number; ad: string; x: number; y: number }[] = [];
+    for (const i of [d.k, 0, 1, 2, 3, 4]) {
+      const g = f[i], ust = g(x1) > tavan;
+      let a = 1, b = x1;
+      for (let k = 0; ust && k < 40; k++) { const m = (a + b) / 2; if (g(m) > tavan) b = m; else a = m; }
+      const e = { i, ad: adlar[i], x: ust ? Math.min(en - 40, X(a) + 28) : en - 58, y: ust ? 44 : Math.max(30, Y(g(x1)) - 14) };
+      if (!l.some((q) => Math.abs(q.x - e.x) < 34 && Math.abs(q.y - e.y) < 16) && (!ust || i === d.k || X(a) > 50)) l.push(e);
+    }
+    return l;
+  };
+  return (
+    <Grafik en={en} boy={boy} x={[0, x1]} y={[0, tavan]} xAd="n" ySayisiz sol={20}>
+      {({ X, Y, yol }) => (
+        <>
+          {f.map((g, i) => i !== d.k && <Egri key={i} d={yol(g, 1)} renk={SOLUK} kalin={1.75} />)}
+          <Egri d={yol(f[d.k], 1)} renk={MAVI} kalin={4} />
+          {etiketler(X, Y).map((e) => <Yazi key={e.ad} x={e.x} y={e.y} renk={e.i === d.k ? MAVI : SOLUK}>{e.ad}</Yazi>)}
+          <Yazi x={46} y={22} boy={12} kalin={700}>adım</Yazi>
+          <Nokta x={X(Math.min(d.n, x1))} y={Y(Math.min(tavan, f[d.k](d.n)))} />
+        </>
+      )}
+    </Grafik>
+  );
+}
+
 const CIZIMLER: Record<string, ComponentType<CizimProps>> = {
   "dij/bit": Bit, "mat/donusum": Donusum, "mat/epsilon": Epsilon, "mat/sureklilik": Sureklilik, "mat/teget": Teget, "mat/odt": Odt, "mat/kutu": Kutu, "mat/riemann": riemann(0), "say/yamuk": riemann(1), "mat/aile": Aile, "mat/alan": Alan,
   "mat2/dizi": Dizi, "mat2/seri": Seri, "mat2/taylor": Taylor, "mat2/kutupsal": Kutupsal, "mat2/gradyan": Gradyan, "mat2/lagrange": Lagrange,
   "dif/yon": Yon, "dif/soguma": Soguma, "dif/titresim": Titresim, "say/newton": Newton, "say/regresyon": Regresyon, "say/euler": Euler,
-  "lin/dogrular": Dogrular, "lin/determinant": matris(KARE), "lin/donusum": matris(HARF_F), "lin/germe": Germe, "lin/ozvektor": Ozvektor,
+  "lin/dogrular": Dogrular, "lin/determinant": matris(KARE), "lin/donusum": matris(HARF_F), "lin/germe": Germe, "lin/ozvektor": Ozvektor, "vy/buyume": Buyume,
 };
 
 export default function Matematik(p: AracOzellikleri) {

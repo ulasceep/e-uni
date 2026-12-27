@@ -13,6 +13,8 @@ const ARACLAR = {
   kuvvet: dynamic(() => import("./deney/Kuvvet")),
   fizik: dynamic(() => import("./deney/Fizik")),
   madde: dynamic(() => import("./deney/Madde")),
+  yapi: dynamic(() => import("./yapi/VeriYapilari")),
+  kod: dynamic(() => import("./KodIzleyici")),
 };
 
 /** Ders notunun içindeki etkileşimli araç: tek düğme; araç tam ekran pencerede açılır, kapatınca kaldığın yerde durur. */

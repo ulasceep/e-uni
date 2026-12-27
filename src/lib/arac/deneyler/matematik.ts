@@ -67,6 +67,8 @@ export const isaretsiz = (d: Record<string, number>) => [7, 6, 5, 4, 3, 2, 1, 0]
 export const isaretli = (d: Record<string, number>) => { const n = isaretsiz(d); return n > 127 ? n - 256 : n; };
 const bitler = (n: number) => Object.fromEntries([7, 6, 5, 4, 3, 2, 1, 0].map((i) => [`b${i}`, ((n + 256) >> i) & 1]));
 
+/** İkili aramada en kötü adım ⌊log₂n⌋ + 1; diğerleri baskın terim */
+export const BUYUME = [(n: number) => Math.floor(Math.log2(n)) + 1, (n: number) => n, (n: number) => n * Math.log2(n), (n: number) => n * n, (n: number) => 2 ** n];
 export const MATEMATIK: Record<string, Deney> = {
   "dij/bit": {
     cizimde: true,
@@ -322,6 +324,16 @@ export const MATEMATIK: Record<string, Deney> = {
       { metin: "x'i döndür: Ax, x ile aynı doğrultuda ve λ = 3 olsun.", ayar: { m: 0, t: 20 }, sabit: ["m"], tamam: (d) => yakin(d.t, 45, 1), hedef: { t: 45 }, cozum: ["λ = 3 için sistemi yaz :: (A − 3I)x = 0 ⇒ −x₁ + x₂ = 0", "Doğrultu :: x = (1, 1) ⇒ 45°"] },
       { metin: "Şimdi λ = 1 olan doğrultuyu bul.", ayar: { m: 0, t: 20 }, sabit: ["m"], tamam: (d) => yakin(d.t, 135, 1), hedef: { t: 135 }, cozum: ["λ = 1 için sistemi yaz :: x₁ + x₂ = 0", "Doğrultu :: x = (1, −1) ⇒ 135°"] },
       { metin: "İkinci matris için λ = 2 olan doğrultuyu bul.", ayar: { m: 1, t: 20 }, sabit: ["m"], tamam: (d) => yakin(d.t, 116.6, 1), hedef: { t: 117 }, cozum: ["λ = 2 için sistemi yaz :: 2x₁ + x₂ = 0", "Doğrultu :: x = (1, −2) ⇒ 116,6°"] },
+    ],
+  },
+  "vy/buyume": {
+    ayarlar: [{ ad: "k", etiket: "Karmaşıklık", ilk: 2, secenekler: ["O(log n)", "O(n)", "O(n log n)", "O(n²)", "O(2ⁿ)"] }, { ad: "n", etiket: "n", ilk: 20, enAz: 1, enCok: 2000, adim: 1 }],
+    oku: (d) => { const a = BUYUME[d.k](d.n), s = a / 1e9; return [["Yaklaşık adım", a >= 1e15 ? `2^${d.n}` : Math.round(a)], ["Saniyede 10⁹ adımla", s < 1e-3 ? "1 ms'den az" : s < 1 ? s * 1000 : s < 3.2e7 ? s : "1 yıldan çok", s < 1e-3 || s >= 3.2e7 ? undefined : s < 1 ? "ms" : "s"]]; },
+    gorevler: [
+      { metin: "n = 1000 iken yaklaşık 10 000 adım yapan karmaşıklığı bul.", gizli: true, ayar: { k: 1, n: 1000 }, sabit: ["n"], tamam: (d) => d.k === 2, hedef: { k: 2 }, cozum: ["Logaritmayı yaklaşık al :: log₂1000 ≈ 10", "n ile çarp :: 1000 · 10 = 10 000 ⇒ O(n log n)"] },
+      { metin: "İkili arama en kötü 10 adım yapsın. En büyük n kaç?", gizli: true, ayar: { k: 0, n: 100 }, sabit: ["k"], tamam: (d) => d.n === 1023, hedef: { n: 1023 }, cozum: ["Her adım diziyi yarıya indirir :: 2¹⁰ = 1024", "10 adımda bitecek en büyük dizi :: n = 2¹⁰ − 1 = 1023"] },
+      { metin: "O(n²) algoritması 250 000 adım yapsın.", ayar: { k: 3, n: 100 }, sabit: ["k"], gizli: true, tamam: (d) => d.n === 500, hedef: { n: 500 }, cozum: ["Denklemi yaz :: n² = 250 000", "Kökünü al :: n = 500"] },
+      { metin: "O(2ⁿ): adım sayısı 1 milyarı geçen en küçük n kaç?", ayar: { k: 4, n: 10 }, sabit: ["k"], gizli: true, tamam: (d) => d.n === 30, hedef: { n: 30 }, cozum: ["10'un kuvvetine çevir :: 2¹⁰ ≈ 10³", "Küpünü al :: 2³⁰ ≈ 1,07·10⁹, 2²⁹ ≈ 0,54·10⁹ ⇒ n = 30"] },
     ],
   },
 };

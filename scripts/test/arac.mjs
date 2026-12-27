@@ -1,6 +1,9 @@
 // Etkileşimli araçların denetimi: her görev çözülebilir mi, boş hâli yanlış mı, yerleştiği bölüm notta var mı?
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { execFile } from "node:child_process";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { promisify } from "node:util";
 import { ARAC_YERLERI } from "../../src/lib/arac/yerler.ts";
 import { calistir, cozumDevresi, ifadeHesapla, ifadeOku, kontrolEt, saatVer } from "../../src/lib/arac/devre.ts";
 import { DEVRE_GOREVLERI } from "../../src/lib/arac/devreGorevleri.ts";
@@ -9,6 +12,12 @@ import { ISTATISTIK } from "../../src/lib/arac/deneyler/istatistik.ts";
 import { KUVVET } from "../../src/lib/arac/deneyler/kuvvet.ts";
 import { FIZIK } from "../../src/lib/arac/deneyler/fizik.ts";
 import { MADDE } from "../../src/lib/arac/deneyler/madde.ts";
+import { DOGRUSAL } from "../../src/lib/arac/yapilar/dogrusal.ts";
+import { DALLANAN } from "../../src/lib/arac/yapilar/dallanan.ts";
+import { cCalistir } from "../../src/lib/arac/kod/c.ts";
+import { pyCalistir } from "../../src/lib/arac/kod/python.ts";
+import { dogruMu, sorular } from "../../src/lib/arac/kod/sorular.ts";
+import { KOD_GOREVLERI } from "../../src/lib/arac/kodGorevleri.ts";
 
 let gorev = 0;
 
@@ -64,8 +73,101 @@ for (const [tur, liste] of Object.entries(DENEYLER)) for (const [anahtar, deney]
   for (const [, v] of [...deney.oku(bas), ...deney.oku(son)]) assert.ok(typeof v === "string" ? v : Number.isFinite(v), `${ad}: ölçüm sayı değil`);
 }
 
+// ---- Yapı masası: her hamle o karede dokunulabilir mi, kareler tutarlı mı? ----
+const YAPILAR = { yapi: { ...DOGRUSAL, ...DALLANAN } };
+const kareDenetle = (g, ad) => {
+  const kareler = g.kareler();
+  assert.ok(kareler.length > 1, `${ad}: hamle yok`);
+  kareler.forEach(({ sahne, hamle }, i) => {
+    const son = i === kareler.length - 1, ids = sahne.dugumler.map((d) => d.id);
+    assert.equal(!hamle, son, `${ad}: ${i}. kare`);
+    assert.equal(new Set(ids).size, ids.length, `${ad}: ${i}. karede aynı kimlik iki kez`);
+    for (const d of sahne.dugumler) assert.ok(Number.isFinite(d.x) && Number.isFinite(d.y) && !/undefined|NaN/.test(d.yazi), `${ad}: ${i}. karede bozuk düğüm`);
+    for (const k of sahne.kenarlar ?? []) assert.ok(ids.includes(k.a) && ids.includes(k.b), `${ad}: ${i}. karede boşa giden ok`);
+    if (!hamle) return;
+    assert.ok(hamle.secenekler ? hamle.secenekler.some(([k]) => k === hamle.hedef) : sahne.dugumler.some((d) => d.id === hamle.hedef && d.bicim !== "yazi"), `${ad}: ${i}. karede ${hamle.hedef} yok`);
+    assert.ok(hamle.neden && hamle.islem && !/undefined|NaN/.test(hamle.neden + hamle.islem), `${ad}: ${i}. adım açıklamasız`);
+  });
+  return kareler;
+};
+for (const [tur, liste] of Object.entries(YAPILAR)) for (const [anahtar, y] of Object.entries(liste)) {
+  for (const g of y.gorevler) { gorev++; kareDenetle(g, `${tur} ${anahtar} · ${g.metin}`); }
+  if (y.serbest) kareDenetle(y.serbest.kur(Object.fromEntries(y.serbest.alanlar.map((a) => [a.ad, a.ilk]))), `${tur} ${anahtar} serbest`);
+}
+// Rastgele girdilerle sonuç, bağımsız hesapla karşılaştırılır
+const sonYazi = (a, girdi, sec = (d) => /^h\d+$/.test(d.id)) => kareDenetle(YAPILAR.yapi[a].serbest.kur(girdi), `${a} ${JSON.stringify(girdi)}`).at(-1).sahne.dugumler.filter(sec).map((d) => d.yazi);
+let tohum = 11;
+const zar = (n) => (tohum = (tohum * 48271) % 2147483647) % n;
+const sayilar = (n) => { const s = new Set(); while (s.size < n) s.add(zar(90) + 1); return [...s]; };
+const artan = (l) => [...l].sort((p, q) => p - q).map(String);
+for (let t = 0; t < 150; t++) {
+  const l = sayilar(2 + zar(7)), a = l.join(" "), y = zar(l.length), yeni = 95;
+  for (const yontem of ["Kabarcık", "Seçmeli", "Eklemeli"]) assert.deepEqual(sonYazi("vy/siralama", { a, y: yontem }), artan(l));
+  assert.deepEqual(sonYazi("vy/dizi", { a, x: String(yeni), i: String(y) }), l.toSpliced(y, 0, yeni).map(String));
+  const agac = (d) => d.bicim !== "yazi";
+  assert.deepEqual(sonYazi("vy/bst", { l: a, i: "Ekle", x: String(yeni) }, agac), artan([...l, yeni]));
+  assert.deepEqual(sonYazi("vy/bst", { l: a, i: "Sil", x: String(l[y]) }, agac), artan(l.toSpliced(y, 1)));
+  assert.deepEqual(sonYazi("vy/avl", { l: a }, agac), artan(l));
+  const h = sonYazi("vy/heap", { l: a, i: "Heap kur", x: "" }).map(Number);
+  assert.deepEqual(artan(h), artan(l));
+  h.forEach((v, i) => assert.ok(!i || v >= h[(i - 1) >> 1], `heap bozuk: ${h}`));
+  assert.deepEqual(artan(sonYazi("vy/heap", { l: h.join(" "), i: "En küçüğü çıkar", x: "" })), artan(l).slice(1));
+  assert.deepEqual(artan(sonYazi("vy/hash", { k: a, m: "11", y: "Doğrusal" }).filter(Boolean)), artan(l));
+}
+// Postfix: çıkan ifade, aynı sayılarla infix'in değerini vermeli
+for (const ifade of ["A*(B+C)/D", "A-B+C", "(A+B)*(C-D)", "A^B^C", "A+B*C-D/E", "((A))", "A-(B-C)*D"]) {
+  const deger = { A: 7, B: 2, C: 3, D: 5, E: 4 }, y = [];
+  for (const c of sonYazi("vy/yigin", { i: ifade }, (d) => /^c\d/.test(d.id))) {
+    if (deger[c]) y.push(deger[c]); else { const b = y.pop(), a = y.pop(); y.push(c === "+" ? a + b : c === "−" ? a - b : c === "*" ? a * b : c === "/" ? a / b : a ** b); }
+  }
+  assert.deepEqual(y, [Function(...Object.keys(deger), `return ${ifade.replaceAll("^", "**")}`)(...Object.values(deger))], ifade);
+}
+for (const [a, girdi] of [["vy/yigin", { i: "A + * B" }], ["vy/yigin", { i: "(A + B" }], ["vy/kuyruk", { n: "4", i: "1 - -" }], ["vy/kuyruk", { n: "3", i: "1 2 3 4" }], ["vy/dizi", { a: "1 x", x: "3", i: "0" }], ["vy/bst", { l: "1 2", i: "Sil", x: "9" }], ["vy/graf", { e: "A", b: "A", y: "BFS" }]]) assert.throws(() => YAPILAR.yapi[a].serbest.kur(girdi), Error, a);
+
+// ---- Kod izleyici ----
+// Görev programları ve kapsamlı sınama programları gerçek gcc ve python3 ile aynı çıktıyı vermeli (kurulu değilse atlanır)
+const kos = promisify(execFile), gecici = mkdtempSync(`${tmpdir()}/kod-`), INC = ["stdio", "stdlib", "string", "math", "ctype"].map((x) => `#include <${x}.h>\n`).join("");
+const sonCikti = (iz) => iz.adimlar.at(-1).cikti;
+const programlar = [["c", 1], ["c", 2], ["c", 3], ["py", 1], ["py", 2]].map(([dil, n]) => ({ ad: `${n}.${dil}`, dil, kod: readFileSync(new URL(`kod/${n}.${dil}`, import.meta.url), "utf8"), girdi: "5 3 7 2 9 4 1 0 6 8 12 -3 0\n".replaceAll(dil === "py" ? " " : "\0", "\n") }));
+for (const [anahtar, { dil, gorevler }] of Object.entries(KOD_GOREVLERI)) gorevler.forEach((g, n) => {
+  const ad = `${anahtar} ${n + 1}. görev`, iz = (dil === "c" ? cCalistir : pyCalistir)(g.kod, g.girdi), s = sorular(iz, g.sor, g.kod).filter(Boolean);
+  assert.equal(iz.hata, undefined, ad);
+  assert.ok(s.length >= 2 && s.length <= 12, `${ad}: ${s.length} soru`);
+  for (const q of s) assert.ok(dogruMu(q.cevap, q.cevap) && !dogruMu("", q.cevap) && !/undefined|NaN/.test(q.metin + q.cevap), `${ad}: ${q.metin}`);
+  for (const k of g.sor) assert.ok(["çıktı", "dönüş", "satır"].includes(k) || iz.adimlar.some((a) => a.cerceveler.some((c) => c.d.some(([x]) => x === k))), `${ad}: ${k} diye bir değişken yok`);
+  programlar.push({ ad, dil, kod: g.kod, girdi: g.girdi ?? "" });
+  gorev++;
+});
+const var_ = async (k) => kos(k, ["--version"]).then(() => true, () => false), kurulu = { c: await var_("gcc"), py: await var_("python3") };
+await Promise.all(Array.from({ length: 4 }, async (_, isci) => {
+  for (let i = isci; i < programlar.length; i += 4) {
+    const { ad, dil, kod, girdi } = programlar[i];
+    const iz = dil === "c" ? cCalistir(kod, girdi) : pyCalistir(kod, girdi, false);
+    assert.equal(iz.hata, undefined, ad);
+    if (!kurulu[dil]) continue;
+    const dosya = `${gecici}/${i}`;
+    writeFileSync(`${dosya}.${dil}`, dil === "c" ? INC + kod : kod);
+    if (dil === "c") await kos("gcc", ["-w", "-O0", "-o", dosya, `${dosya}.c`, "-lm"]);
+    const p = kos(dil === "c" ? dosya : "python3", dil === "c" ? [] : ["-I", `${dosya}.py`], { timeout: 5000 });
+    p.child.stdin.on("error", () => {});
+    p.child.stdin.end(girdi);
+    // main'in dönüş değeri yazılmayınca gcc çıkış kodu yine 0'dır
+    assert.equal(sonCikti(iz), (await p).stdout, ad);
+  }
+}));
+rmSync(gecici, { recursive: true });
+for (const [kod, hata] of [
+  ["int main() {\n int a[3], i = 3;\n a[i] = 1;\n}", /^3\. satır: İndis sınırın dışında/], ["int main() {\n int x = 5\n return 0;\n}", /^2\. satır: .*eksik/], ["int main() {\n int x = 0;\n x = 5 / x;\n}", /^3\. satır: .*[Ss]ıfıra/],
+  ["int main() {\n while (1) ;\n}", /çok uzun sürdü/], ["int f(int n) { return f(n + 1); }\nint main() { f(0); }", /kendini durmadan|çok uzun/], ["int main() {\n int *p = NULL;\n *p = 3;\n}", /^3\. satır/], ["int main() {\n y = 3;\n}", /^2\. satır: y tanımlı değil/], ["int topla() { return 1; }", /main/],
+]) assert.match(cCalistir(kod).hata ?? "hata yok", hata, kod);
+for (const [kod, hata] of [
+  ["for i in range(3)\n  print(i)", /^1\. satır: .*“:” eksik/], ["if True:\nprint(1)", /^2\. satır: Burada girintili/], ["x = 1\n  y = 2", /^2\. satır/], ["print(a)", /^1\. satır: NameError: a tanımlı değil/], ["l = [1]\nl[3]", /^2\. satır: IndexError/], ["'a' + 1", /str ile int/],
+  ["while True: pass", /çok uzun sürdü/], ["def f(n): return f(n)\nf(1)", /RecursionError/], ["if x = 3: pass", /==/], ["x = int(input())", /Girdi/], ["class A: pass", /class bu araçta yok/], ["print('a)", /tırnağı eksik/], ["10 ** 10 ** 10", /çok büyük/], ["[0] * 10 ** 9", /çok uzun/],
+]) assert.match(pyCalistir(kod).hata ?? "hata yok", hata, kod);
+for (const [g, c, d] of [["3", "3.0", true], ["abc", "'abc'", true], ["3,5", "3.5", true], ["[1,2]", "[1, 2]", true], ["&x", "x", true], ["", "''", false], ["4", "3", false], ["true", "True", true]]) assert.equal(dogruMu(g, c), d, `${g} ${c}`);
+
 // ---- Yerleşim ----
-const GOREVLER = { devre: DEVRE_GOREVLERI, ...DENEYLER };
+const GOREVLER = { devre: DEVRE_GOREVLERI, ...DENEYLER, ...YAPILAR, kod: KOD_GOREVLERI };
 const kullanilan = new Set();
 for (const [icerik, haftalar] of Object.entries(ARAC_YERLERI)) for (const [hafta, y] of Object.entries(haftalar)) {
   const klasor = icerik.startsWith("ortak-") ? `ortak/${icerik.slice(6)}` : `bilgisayar/${icerik}`;
