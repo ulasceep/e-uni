@@ -73,6 +73,7 @@ export default function Yakinda() {
         </ul>
 
         <p className="mt-10 text-sm text-slate-500">© {new Date().getFullYear()} e-üni</p>
+        <p className="mt-1 text-xs text-slate-500">E-Üni bağımsız bir eğitim teknolojisi platformudur; herhangi bir üniversite veya resmi kurumla bağlantısı bulunmamaktadır.</p>
       </div>
     </div>
   );

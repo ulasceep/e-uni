@@ -44,6 +44,7 @@ export default async function Footer({ girisli }: { girisli: boolean }) {
         <p className="kapsayici pb-4 text-center text-xs text-slate-500">{kunye.join(" · ")}{a.kep ? ` · KEP: ${a.kep}` : ""}</p>
       )}
       <div className="border-t border-mavi-100 px-4 py-4 text-center text-xs text-slate-400">
+        <p className="mb-1 text-slate-500">E-Üni bağımsız bir eğitim teknolojisi platformudur; herhangi bir üniversite veya resmi kurumla bağlantısı bulunmamaktadır.</p>
         © {new Date().getFullYear()} e-üni · Yapay zekâ içerikleri hata içerebilir; kaynağından doğrula.
       </div>
     </footer>
