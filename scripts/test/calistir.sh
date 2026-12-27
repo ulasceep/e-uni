@@ -22,4 +22,5 @@ if [[ "${1:-}" != "--hizli" || ! -d .next ]]; then npx next build > /tmp/e-uni-t
 npx next start -p 3199 > /tmp/e-uni-test-sunucu.log 2>&1 & PIDLER+=($!)
 for _ in $(seq 1 60); do curl -s -o /dev/null http://localhost:3199/giris && break; sleep 1; done
 node --no-warnings scripts/test/formul.mjs
+node --no-warnings scripts/test/arac.mjs
 node scripts/test/uctan-uca.mjs

@@ -1,11 +1,14 @@
 import Link from "next/link";
+import { Fragment, Suspense } from "react";
 import Ikon from "@/components/Ikon";
 import { notFound, redirect } from "next/navigation";
 import Yol from "@/components/Yol";
 import NotGosterici, { notBasliklari, notSayfalari } from "@/components/NotGosterici";
 import SayfaliNot, { type AraSoru } from "./SayfaliNot";
+import KendinKur from "@/components/arac/KendinKur";
+import { ARAC_YERLERI } from "@/lib/arac/yerler";
 import DersVideolari from "@/components/DersVideosu";
-import { bolumGetir, dersGetir, dersSorulari, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
+import { bolumGetir, dersGetir, dersSorulari, haftaSoruSayilari, icerikKimligi, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
 import { haftaOnaylari } from "@/lib/haftaOnayi";
 import { bolumErisimi, profilGerekli, erisimVarMi } from "@/lib/uyelik";
@@ -46,9 +49,12 @@ export default async function DersNotu({ params }: P) {
   const onaylayan = onaylar.flatMap((o) => (o.ad ? [o.ad] : [])).join("; ");
   const onceki = mufredat.haftalar.find((h) => h.hafta === no - 1);
   const sonraki = mufredat.haftalar.find((h) => h.hafta === no + 1);
+  const arac = ARAC_YERLERI[icerikKimligi(ders.id)]?.[no];
   const testVar = aiHazirMi() || (sayilar.get(no) ?? 0) > 0;
   const basliklar = hafta.not ? notBasliklari(hafta.not) : [];
   const sayfalar = hafta.not ? notSayfalari(hafta.not) : [];
+  // Etkileşimli araç, anlattığı bölümün altında durur (bölüm iki sayfaya ayrıldıysa ikincisinde)
+  const aracSayfasi = arac ? sayfalar.findLastIndex((sf) => sf.baslik.includes(arac.bolum)) : -1;
   // Sayfalar arasına serpiştirilen "Anladın mı?" soruları: haftanın kolay test soruları (her 3 sayfada bir)
   // Not sonunda da 3 soruluk "Anladın mı?" kontrolü: ara sorulardan sonra kalan kolay (yetmezse orta) sorular
   const araSoruSayisi = Math.floor((sayfalar.length - 1) / 3);
@@ -102,6 +108,8 @@ export default async function DersNotu({ params }: P) {
       </div>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_300px]">
+        {/* Uzun notun parçaları sonradan iner; sınır olmazsa React sayfayı tarayıcıda baştan çizer */}
+        <Suspense>
         <article className="kart min-w-0 p-6 sm:p-10">
           {/* Video notun başında: önce izle, sonra oku */}
           {hafta.videolar && hafta.videolar.length > 0 && <div className="mb-8 border-b border-mavi-100 pb-8"><DersVideolari videolar={hafta.videolar} /></div>}
@@ -109,7 +117,7 @@ export default async function DersNotu({ params }: P) {
             <TakildimSaglayici dersId={ders.id} hafta={no} onkosullar={onkosullar}>
             <SayfaliNot
               anahtar={`${ders.id}:${no}`}
-              sayfalar={sayfalar.map((sf) => <NotGosterici key={sf.baslik} md={sf.md} />)}
+              sayfalar={sayfalar.map((sf, i) => <Fragment key={sf.baslik}><NotGosterici md={sf.md} />{arac && i === aracSayfasi && <KendinKur yer={arac} />}</Fragment>)}
               basliklar={sayfalar.map((sf) => sf.baslik)}
               idler={sayfalar.map((sf) => sf.idler)}
               sorular={araSorular}
@@ -143,7 +151,9 @@ export default async function DersNotu({ params }: P) {
             )}
           </nav>}
         </article>
+        </Suspense>
 
+        <Suspense>
         <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
           {basliklar.length > 0 && (
             <div className="kart">
@@ -159,6 +169,7 @@ export default async function DersNotu({ params }: P) {
             {hafta.not && <Link href={`/icerik-ilkeleri?adres=${encodeURIComponent(`${ders.ad}, ${no}. hafta`)}#bildir`} className="text-xs font-semibold text-slate-500 hover:text-mavi-700 hover:underline">Hata bildir</Link>}
           </div>
         </aside>
+        </Suspense>
       </div>
     </div>
   );

@@ -271,6 +271,15 @@ math { font-family: var(--font-matematik), "STIX Two Math", "Cambria Math", math
 .tahta-sonuc .tahta-no { background: #b4532a; color: #fff; }
 @media (min-width: 640px) { .tahta-satir, .tahta-baslik, .tahta-alt { padding-left: 1.25rem; padding-right: 1.25rem; } }
 
+/* ---- Etkileşimli araçlar (devre masası vb.): telefonda tam ekran, geniş ekranda ortada pencere ---- */
+.arac-pencere { flex-direction: column; width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgb(var(--yuzey)); color: rgb(var(--mavi-900)); }
+.arac-pencere[open] { display: flex; }
+.arac-pencere::backdrop { background: rgba(10, 20, 36, .55); }
+html:has(.arac-pencere[open]) { overflow: hidden; }
+.arac-uc { outline: none; }
+.arac-uc:focus-visible > :first-child { stroke: rgb(var(--mavi-500)); stroke-width: 2; }
+@media (min-width: 1024px) { .arac-pencere { width: min(1120px, 94vw); height: min(780px, 94dvh); margin: auto; border-radius: 1.5rem; } }
+
 /* Yazdırma ("Son 1 saat" sayfası): menü, alt çubuk ve site altı kâğıda basılmaz */
 @media print {
   header.sticky, footer, nav[aria-label="Hızlı geçiş"], .marka-serit, .yazdirmada-gizle { display: none !important; }
