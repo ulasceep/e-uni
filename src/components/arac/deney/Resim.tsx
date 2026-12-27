@@ -3,7 +3,7 @@
 import type { D } from "@/lib/arac/deney";
 import { kenarlar, RESIM, yukseklikler, type Gorunus } from "@/lib/arac/deneyler/resim";
 import DeneyMasasi from "../DeneyMasasi";
-import type { AracOzellikleri } from "../KendinKur";
+import type { AracOzellikleri } from "../AracPenceresi";
 import { ACIK, KENAR, MAVI, SOLUK, YAZI, Yazi, type CizimProps } from "./ortak";
 
 const ton = (oran: number) => `color-mix(in srgb, ${MAVI} ${oran}%, var(--tahta-zemin))`;

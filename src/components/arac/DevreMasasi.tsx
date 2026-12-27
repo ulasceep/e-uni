@@ -6,7 +6,7 @@ import Ikon from "@/components/Ikon";
 import { beklenenTablo, calistir, cozumDevresi, flipFlopMu, KAPILAR, kontrolEt, saatVer, sahibi, type Bit, type Degerler, type Devre, type DevreGorevi, type KapiTuru } from "@/lib/arac/devre";
 import { DEVRE_GOREVLERI } from "@/lib/arac/devreGorevleri";
 import { KAPI_EN, kapiBoy, KapiSimge } from "./KapiSimge";
-import { AracBasligi, oku, sakla, Sonuc, useGorevler, type AracOzellikleri } from "./KendinKur";
+import { AracBasligi, oku, sakla, Sonuc, useGorevler, type AracOzellikleri } from "./AracPenceresi";
 
 const BOS: Devre = { kapilar: [], teller: {} };
 const SERBEST: DevreGorevi = { metin: "", girisler: ["A", "B", "C", "D"], cikislar: { F: "0", G: "0" }, parcalar: ["VE", "VEYA", "DEGIL", "NAND", "NOR", "XOR", "XNOR", "D", "T", "JK"] };

@@ -6,7 +6,7 @@ import type { Adim, Cerceve, Goster } from "@/lib/arac/kod/iz";
 import { pyCalistir } from "@/lib/arac/kod/python";
 import { dogruMu, sorular, yapraklar, type Dil, type KodGorevi } from "@/lib/arac/kod/sorular";
 import { KOD_GOREVLERI } from "@/lib/arac/kodGorevleri";
-import { AracBasligi, oku, sakla, Sonuc, useGorevler, type AracOzellikleri } from "./KendinKur";
+import { AracBasligi, oku, sakla, Sonuc, useGorevler, type AracOzellikleri } from "./AracPenceresi";
 import { ACIK, KENAR, MAVI, SEFTALI, SEFTALI_SOLUK, SOLUK } from "./deney/ortak";
 
 const calistir = (dil: Dil, kod: string, girdi?: string) => (dil === "c" ? cCalistir : pyCalistir)(kod, girdi);

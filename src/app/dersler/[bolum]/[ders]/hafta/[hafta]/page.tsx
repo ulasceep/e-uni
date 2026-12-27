@@ -1,14 +1,12 @@
 import Link from "next/link";
-import { Fragment, Suspense } from "react";
+import { Suspense } from "react";
 import Ikon from "@/components/Ikon";
 import { notFound, redirect } from "next/navigation";
 import Yol from "@/components/Yol";
 import NotGosterici, { notBasliklari, notSayfalari } from "@/components/NotGosterici";
 import SayfaliNot, { type AraSoru } from "./SayfaliNot";
-import KendinKur from "@/components/arac/KendinKur";
-import { ARAC_YERLERI } from "@/lib/arac/yerler";
 import DersVideolari from "@/components/DersVideosu";
-import { bolumGetir, dersGetir, dersSorulari, haftaSoruSayilari, icerikKimligi, mufredatGetir } from "@/lib/depo";
+import { bolumGetir, dersGetir, dersSorulari, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
 import { haftaOnaylari } from "@/lib/haftaOnayi";
 import { bolumErisimi, profilGerekli, erisimVarMi } from "@/lib/uyelik";
@@ -52,8 +50,6 @@ export default async function DersNotu({ params }: P) {
   const testVar = aiHazirMi() || (sayilar.get(no) ?? 0) > 0;
   const basliklar = hafta.not ? notBasliklari(hafta.not) : [];
   const sayfalar = hafta.not ? notSayfalari(hafta.not) : [];
-  // Etkileşimli araç, anlattığı bölümün altında durur (bölüm iki sayfaya ayrıldıysa ikincisinde)
-  const araclar = [ARAC_YERLERI[icerikKimligi(ders.id)]?.[no] ?? []].flat().map((yer) => ({ yer, sayfa: sayfalar.findLastIndex((sf) => sf.baslik.includes(yer.bolum)) }));
   // Sayfalar arasına serpiştirilen "Anladın mı?" soruları: haftanın kolay test soruları (her 3 sayfada bir)
   // Not sonunda da 3 soruluk "Anladın mı?" kontrolü: ara sorulardan sonra kalan kolay (yetmezse orta) sorular
   const araSoruSayisi = Math.floor((sayfalar.length - 1) / 3);
@@ -116,7 +112,7 @@ export default async function DersNotu({ params }: P) {
             <TakildimSaglayici dersId={ders.id} hafta={no} onkosullar={onkosullar}>
             <SayfaliNot
               anahtar={`${ders.id}:${no}`}
-              sayfalar={sayfalar.map((sf, i) => <Fragment key={sf.baslik}><NotGosterici md={sf.md} />{araclar.filter((a) => a.sayfa === i).map((a) => <KendinKur key={a.yer.anahtar} yer={a.yer} />)}</Fragment>)}
+              sayfalar={sayfalar.map((sf) => <NotGosterici key={sf.baslik} md={sf.md} />)}
               basliklar={sayfalar.map((sf) => sf.baslik)}
               idler={sayfalar.map((sf) => sf.idler)}
               sorular={araSorular}

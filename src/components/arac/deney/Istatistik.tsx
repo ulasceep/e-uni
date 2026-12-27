@@ -3,7 +3,7 @@
 import { useMemo, type ComponentType } from "react";
 import { ALFA, binom, fi, ISTATISTIK, ozet, rastgele, yogunluk, Z_GUVEN, zarYolu } from "@/lib/arac/deneyler/istatistik";
 import DeneyMasasi from "../DeneyMasasi";
-import type { AracOzellikleri } from "../KendinKur";
+import type { AracOzellikleri } from "../AracPenceresi";
 import { ACIK, Cizgi, Egri, Grafik, KENAR, MAVI, MAVI_SOLUK, Nokta, say, SEFTALI, SEFTALI_SOLUK, SOLUK, Tutamac, YAZI, Yazi, type CizimProps, type Olcek } from "./ortak";
 
 /** Eğrinin altındaki a–b arası alan */

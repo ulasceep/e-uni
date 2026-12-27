@@ -3,7 +3,7 @@
 import type { ComponentType } from "react";
 import { bileske, burulmaAcisi, cekme, enBuyukMoment, kayar, kiris, KOLON, KUVVET, L, mohr, uckuvvet } from "@/lib/arac/deneyler/kuvvet";
 import DeneyMasasi from "../DeneyMasasi";
-import type { AracOzellikleri } from "../KendinKur";
+import type { AracOzellikleri } from "../AracPenceresi";
 import { ACIK, Cizgi, Egri, Grafik, KENAR, MAVI, MAVI_SOLUK, Nokta, Ok, say, SEFTALI, SEFTALI_SOLUK, SOLUK, Tutamac, YAZI, Yazi, Zemin, ZEMIN, type CizimProps } from "./ortak";
 
 type N = [number, number];

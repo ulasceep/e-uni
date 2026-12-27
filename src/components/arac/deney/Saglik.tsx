@@ -4,7 +4,7 @@ import { useMemo, type ComponentType } from "react";
 import { antijen, atesler, BKI_SINIF, dolasim, doygunluk, duzey, enerji, ESIK, FK_SINIF, gunlukDb, hacim, kinetik, kinney, kinneySinif, manson, OGUN, SAGLIK, sesVar, TUZLULAR, uyusmaz, zarPotansiyeli } from "@/lib/arac/deneyler/saglik";
 import { rastgele } from "@/lib/arac/deneyler/istatistik";
 import DeneyMasasi from "../DeneyMasasi";
-import type { AracOzellikleri } from "../KendinKur";
+import type { AracOzellikleri } from "../AracPenceresi";
 import { ACIK, Cizgi, Egri, Grafik, KENAR, MAVI, MAVI_SOLUK, Nokta, Ok, say, SEFTALI, SEFTALI_SOLUK, SOLUK, Tutamac, YAZI, Yazi, ZEMIN, type CizimProps } from "./ortak";
 
 const YESIL = "#2f9e77", SARI = "#d9a441", KIRMIZI = "#d0554f", MOR = "#8d78c9";

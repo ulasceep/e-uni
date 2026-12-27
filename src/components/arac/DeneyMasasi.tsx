@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type ComponentType } from "react";
 import Zengin from "@/components/Formul";
 import Ikon from "@/components/Ikon";
 import type { Ayar, D, Deney, DeneyGorevi } from "@/lib/arac/deney";
-import { AracBasligi, CozumTahtasi, Sonuc, useGorevler, type AracOzellikleri } from "./KendinKur";
+import { AracBasligi, CozumTahtasi, Sonuc, useGorevler, type AracOzellikleri } from "./AracPenceresi";
 import { birimli, type CizimProps } from "./deney/ortak";
 
 const ilkDegerler = (deney: Deney, g?: DeneyGorevi): D => ({ ...Object.fromEntries(deney.ayarlar.map((a) => [a.ad, a.ilk])), ...g?.ayar });

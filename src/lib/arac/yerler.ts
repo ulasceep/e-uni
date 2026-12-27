@@ -1,4 +1,4 @@
-/** Etkileşimli araçların haftalardaki yeri: ders içeriği → hafta → araç. `bolum`: düğmenin altına konacağı ## başlığında geçen sözcük. */
+/** Etkileşimli araçların haftalardaki yeri: ders içeriği → hafta → araç. `bolum`: aracın anlattığı ## başlığında geçen sözcük (scripts/test/arac.mjs notta arar). */
 export type AracTuru = "devre" | "matematik" | "istatistik" | "kuvvet" | "fizik" | "madde" | "yapi" | "kod" | "saglik" | "sekil" | "resim" | "ekonomi";
 export type AracYeri = { tur: AracTuru; anahtar: string; ad: string; bolum: string };
 

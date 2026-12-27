@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import Ikon from "@/components/Ikon";
 import type { AracYeri } from "@/lib/arac/yerler";
-import { oku, useArac } from "./KendinKur";
+import { oku, useArac } from "./AracPenceresi";
 
 /** Uygulamalar sayfasındaki kart: üstte konu, altta aracın adı; dokununca araç açılır. `kilit`: üyelik ya da ders seçimi adresi. */
 export default function UygulamaKarti({ yer, konu, hafta, kilit }: { yer: AracYeri; konu?: string; hafta?: number; kilit?: string }) {

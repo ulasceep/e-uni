@@ -6,7 +6,7 @@ import {
   TEMEL_F, titresim, TUREV_F, YON,
 } from "@/lib/arac/deneyler/matematik";
 import DeneyMasasi from "../DeneyMasasi";
-import type { AracOzellikleri } from "../KendinKur";
+import type { AracOzellikleri } from "../AracPenceresi";
 import { ACIK, Cizgi, Egri, Grafik, KENAR, MAVI, MAVI_SOLUK, Nokta, Ok, say, SEFTALI, SEFTALI_SOLUK, SOLUK, Tutamac, YAZI, Yazi, type CizimProps, type Olcek } from "./ortak";
 
 const der = Math.PI / 180;

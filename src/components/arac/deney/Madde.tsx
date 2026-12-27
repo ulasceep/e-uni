@@ -4,7 +4,7 @@ import { useMemo, type ComponentType } from "react";
 import { bag, carnot, daldirma, dizilim, ELEMENT, gazP, KATI, MADDE, ORBITALLER, otto, perlit, pH, reynolds, SIVI, venturi, yarilanma } from "@/lib/arac/deneyler/madde";
 import { rastgele } from "@/lib/arac/deneyler/istatistik";
 import DeneyMasasi from "../DeneyMasasi";
-import type { AracOzellikleri } from "../KendinKur";
+import type { AracOzellikleri } from "../AracPenceresi";
 import { ACIK, Cizgi, Egri, Grafik, KENAR, MAVI, MAVI_SOLUK, Nokta, Ok, say, SEFTALI, SEFTALI_SOLUK, SOLUK, Tutamac, YAZI, Yazi, ZEMIN, type CizimProps } from "./ortak";
 
 const SIVI_RENK = [MAVI, "#d9a441", SOLUK];

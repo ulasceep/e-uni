@@ -464,10 +464,11 @@ await test("Ders notunda formüller matematik olarak, işlem zinciri beyaz tahta
   // Sonraki sayfaların tahtaları sayfa verisinde satır türleriyle gelir
   dogru(/tur\\?":\\?"soru/.test(h) && /tur\\?":\\?"sonuc/.test(h), "beyaz tahta yok");
 });
-await test("Etkileşimli araç kendi haftasında çıkar, olmadığı haftada çıkmaz", async () => {
-  const sayfa = async (hafta) => (await ctx.get(`/dersler/bilgisayar/sayisal-tasarim/hafta/${hafta}`)).text();
-  dogru((await sayfa(3)).includes("sayisal-tasarim:3"), "3. haftada devre masası yok");
-  dogru(!(await sayfa(14)).includes("Devre masası"), "14. haftada olmaması gereken araç");
+await test("Etkileşimli araçlar yalnızca Uygulamalar'da çıkar, ders notunda çıkmaz", async () => {
+  dogru((await (await ctx.get("/uygulamalar/sayisal-tasarim")).text()).includes("sayisal-tasarim:3"), "Uygulamalar'da devre masası yok");
+  const not = await ctx.get("/dersler/bilgisayar/sayisal-tasarim/hafta/3");
+  esit(not.status(), 200, "ders notu");
+  dogru(!(await not.text()).includes("Devre masası"), "notta araç duruyor");
 });
 await test("Canlı Tahta: çözüm kapalı gelir; Takıldım yalnızca notta yazan adımı bir kez kaydeder", async () => {
   const ders = "bilgisayar-diferansiyel-denklemler";

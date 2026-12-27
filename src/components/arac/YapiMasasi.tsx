@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import Zengin from "@/components/Formul";
 import type { Dugum, Kare, Kenar, Sahne, Yapi, YapiGorevi } from "@/lib/arac/yapi";
-import { AracBasligi, CozumTahtasi, Sonuc, useGorevler, type AracOzellikleri } from "./KendinKur";
+import { AracBasligi, CozumTahtasi, Sonuc, useGorevler, type AracOzellikleri } from "./AracPenceresi";
 import { ACIK, KENAR, MAVI, MAVI_SOLUK, SEFTALI, SOLUK, YAZI, ZEMIN } from "./deney/ortak";
 
 /** Yapı masası: şekildeki sıradaki hamleye dokun (ya da doğru düğmeyi seç); her doğru hamle tahtaya nedeniyle yazılır. */

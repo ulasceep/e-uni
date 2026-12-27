@@ -3,7 +3,7 @@
 import type { ComponentType } from "react";
 import { arz, basit, bilesik, bugunku, EKONOMI, kar, nbd, talep } from "@/lib/arac/deneyler/ekonomi";
 import DeneyMasasi from "../DeneyMasasi";
-import type { AracOzellikleri } from "../KendinKur";
+import type { AracOzellikleri } from "../AracPenceresi";
 import { Cizgi, Egri, Grafik, MAVI, MAVI_SOLUK, Nokta, SEFTALI, SEFTALI_SOLUK, SOLUK, Tutamac, Yazi, YAZI, type CizimProps } from "./ortak";
 
 function Faiz({ d, en, boy, ayarla, gorevde }: CizimProps) {

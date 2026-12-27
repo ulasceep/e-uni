@@ -3,7 +3,7 @@
 import { useMemo, type ComponentType } from "react";
 import { alan, atis, carpisma, direnc, FIZIK, rlc } from "@/lib/arac/deneyler/fizik";
 import DeneyMasasi from "../DeneyMasasi";
-import type { AracOzellikleri } from "../KendinKur";
+import type { AracOzellikleri } from "../AracPenceresi";
 import { ACIK, Cizgi, Egri, Grafik, KENAR, MAVI, MAVI_SOLUK, Nokta, Ok, say, SEFTALI, SOLUK, Tutamac, YAZI, Yazi, yay, Zemin, ZEMIN, type CizimProps } from "./ortak";
 
 type N = [number, number];

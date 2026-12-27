@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Zengin from "@/components/Formul";
 import { SEKILLER, type Kutu, type Sekil } from "@/lib/arac/sekiller";
-import { AracBasligi, Sonuc, useGorevler, type AracOzellikleri } from "./KendinKur";
+import { AracBasligi, Sonuc, useGorevler, type AracOzellikleri } from "./AracPenceresi";
 
 const karistir = <T,>(d: T[]) => d.map((v) => [Math.random(), v] as const).sort((a, b) => a[0] - b[0]).map(([, v]) => v);
 
