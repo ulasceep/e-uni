@@ -50,7 +50,7 @@ Düzgün alandaki kapalı yüzeyin (ör. küp) net akısı **sıfırdır** (gire
 2. Net yük **dış yüzeyde** toplanır.
 3. Yüzeyin hemen dışında alan **yüzeye diktir** ve E = σ/ε₀ (σ = 2 µC/m² ⇒ 2,26 × 10⁵ N/C).
 4. Yük, **eğrilik yarıçapı küçük** (sivri) noktalarda yoğunlaşır ⇒ paratonerler.
-5. İçi boş iletkenin boşluğunda yük yoksa boşlukta E = 0: **Faraday kafesi** (asansörde ve arabada telefonun çekmemesi, yıldırımdan korunma).
+5. İçi boş iletkenin boşluğunda yük yoksa boşlukta E = 0: **Faraday kafesi** (asansörde telefonun çekmemesi, arabada yıldırımdan korunma).
 
 **Boşlukta yük varsa**: iletkenin iç boşluğunda +q yükü varsa iç yüzeyde −q indüklenir; iletkenin net yükü Q ise dış yüzeyde Q + q bulunur.
 

@@ -246,7 +246,7 @@ F₁ = 500 N, +x ekseniyle 30° açı yapıyor. Bileşkenin +y yönünde 800 N o
 > F₂ = R − F₁ = (0 − 433,0; 800 − 250) = (−433,0; 550) N ⇒ F₂ = 700 N (128,2°). {{neden: Bileşke vektöründen F₁ bileşenlerini çıkararak F₂ bileşenlerini bul ¦ Pisagor bağıntısıyla büyüklüğü, ikinci çeyrekten yön açısını belirle}}
 
 ? dy
-Bileşkenin doğrultusu belli ve bir kuvvetin doğrultusu sabitse, ikinci kuvvetin en küçük değeri bu kuvvet bileşkeye paralel olduğunda elde edilir.
+Bileşkenin büyüklüğü ve doğrultusu belli ve bir kuvvetin doğrultusu sabitse, ikinci kuvvetin en küçük değeri bu kuvvet bileşkeye paralel olduğunda elde edilir.
 = yanlış
 > Doğrultusu sabit olan kuvvet belliyken ikinci kuvvetin en küçük değeri, ikinci kuvvet birinci kuvvete dik olduğunda elde edilir (bir noktadan doğruya en kısa uzaklık).
 

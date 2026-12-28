@@ -78,7 +78,33 @@ Basit (dairesel olmayan) dizi tabanlı kuyruğun sorununu açıklayınız; daire
 
 ? klasik
 Sayaçlı dairesel kuyruğun (on, arka, sayi) C struct'ını ve enqueue/dequeue fonksiyonlarını yazınız.
-= typedef struct { int veri[N]; int on, arka, sayi; } Kuyruk; baslat: on = 0, arka = −1, sayi = 0. int enqueue(Kuyruk *k, int x) { if (k->sayi == N) return 0; k->arka = (k->arka + 1) % N; k->veri[k->arka] = x; k->sayi++; return 1; } int dequeue(Kuyruk *k, int *x) { if (k->sayi == 0) return 0; *x = k->veri[k->on]; k->on = (k->on + 1) % N; k->sayi−−; return 1; } Puanlama: struct ve başlatma 2, enqueue 4, dequeue 4.
+=
+```c
+typedef struct {
+    int veri[N];
+    int on, arka, sayi;
+} Kuyruk;
+```
+baslat: on = 0, arka = −1, sayi = 0.
+```c
+int enqueue(Kuyruk *k, int x) {
+    if (k->sayi == N)
+        return 0;
+    k->arka = (k->arka + 1) % N;
+    k->veri[k->arka] = x;
+    k->sayi++;
+    return 1;
+}
+int dequeue(Kuyruk *k, int *x) {
+    if (k->sayi == 0)
+        return 0;
+    *x = k->veri[k->on];
+    k->on = (k->on + 1) % N;
+    k->sayi--;
+    return 1;
+}
+```
+Puanlama: struct ve başlatma 2, enqueue 4, dequeue 4.
 > Sayaç, dolu/boş ayrımını kolaylaştırır.
 
 ? klasik
@@ -88,7 +114,18 @@ Kuyruğun dört gerçek hayat veya bilgisayar bilimi uygulamasını yazınız.
 
 ? klasik
 Bağlı liste ile kuyruğun enqueue fonksiyonunu yazınız; boş kuyruk durumunu ele alınız.
-= void enqueue(Kuyruk *k, int x) { Dugum *d = yeni(x); if (k->arka) k->arka->sonraki = d; else k->on = d; k->arka = d; } Kuyruk boşken hem on hem arka yeni düğümü göstermelidir. Puanlama: düğüm oluşturma 2, boş durum 4, arka güncelleme 4.
+=
+```c
+void enqueue(Kuyruk *k, int x) {
+    Dugum *d = yeni(x);
+    if (k->arka)
+        k->arka->sonraki = d;
+    else
+        k->on = d;
+    k->arka = d;
+}
+```
+Kuyruk boşken hem on hem arka yeni düğümü göstermelidir. Puanlama: düğüm oluşturma 2, boş durum 4, arka güncelleme 4.
 > Kuyruk işaretçisi sayesinde sona ekleme O(1)'dir.
 
 ? klasik
@@ -108,7 +145,7 @@ N = 5 sayaçlı dairesel kuyruğa 10, 20, 30, 40 eklenip iki dequeue yapılıyor
 > İki dequeue on'u 2 yapar; arka 3'ten sonra 4, 0, 1'e sarılır.
 
 ? coktan
-Yukarıdaki kuyrukta (sayi = 5) bir enqueue daha yapılırsa ne olur?
+N = 5 elemanlı, eleman sayısını `sayi` ile tutan dairesel kuyrukta sayi = 5 iken bir enqueue daha yapılırsa ne olur?
 - Eleman 2. indise yazılır
 - En eski eleman silinir
 * Kuyruk dolu olduğu için eklenmez
@@ -169,7 +206,21 @@ N = 5 sayaçlı dairesel kuyrukta şu işlemleri izleyiniz ve her adımda on, ar
 
 ? klasik
 Bağlı liste ile kuyruğun dequeue fonksiyonunu yazınız; boş kuyruk ve son elemanın çıkarılması durumlarını ele alınız.
-= int dequeue(Kuyruk *k, int *x) { if (!k->on) return 0; Dugum *d = k->on; *x = d->veri; k->on = d->sonraki; if (!k->on) k->arka = NULL; free(d); return 1; } Puanlama: boş kontrol 2, on güncelleme 3, arka NULL 3, free 2.
+=
+```c
+int dequeue(Kuyruk *k, int *x) {
+    if (!k->on)
+        return 0;
+    Dugum *d = k->on;
+    *x = d->veri;
+    k->on = d->sonraki;
+    if (!k->on)
+        k->arka = NULL;
+    free(d);
+    return 1;
+}
+```
+Puanlama: boş kontrol 2, on güncelleme 3, arka NULL 3, free 2.
 > Son eleman çıkınca arka da NULL yapılmalıdır.
 
 ? klasik

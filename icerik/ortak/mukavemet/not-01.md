@@ -34,8 +34,8 @@ Kesit düzlemine **paralel** etkiyen kuvvetin oluşturduğu gerilme. Ortalama de
 **τ_ort = V/A** {{neden: Kesme kuvvetinin kesit alanına oranı ortalama kayma gerilmesini verir}}
 
 - **Tek tesirli kayma**: bağlantı elemanı (pim, perçin, cıvata) tek bir kesitten kesilmeye zorlanır ⇒ V = P.
-- **Çift tesirli kayma**: eleman iki kesitten kesilir (çatal bağlantı) ⇒ her kesitte V = P/2. {{neden:  ¦ Toplam yük iki kesme düzlemine eşit paylaşılır}}
-  Örnek: P = 30 kN, d = 12 mm pim, çift kayma ⇒ τ = 30 000/(2·113,1) ≈ **133 MPa**. {{neden:  ¦ Çift kaymada yükü iki pim kesit alanının toplamına böl}}
+- **Çift tesirli kayma**: eleman iki kesitten kesilir (çatal bağlantı) ⇒ her kesitte V = P/2.
+  Örnek: P = 30 kN, d = 12 mm pim, çift kayma ⇒ τ = 30 000/(2·113,1) ≈ **133 MPa**. {{neden:  ¦ Toplam yük iki kesme düzlemine eşit paylaşılır ¦  ¦ Çift kaymada yükü iki pim kesit alanının toplamına böl}}
 - **Zımbalama**: levhadan d çaplı delik zımbalanırken kesilen yüzey, çevre × kalınlık: A = πdt.
   Örnek: d = 20 mm, t = 5 mm, kayma dayanımı 300 MPa ⇒ P = 300·π·20·5 ≈ **94 kN**. {{neden:  ¦ Kayma dayanımını silindirik zımba yan alanıyla çarp}}
 
@@ -73,8 +73,8 @@ Gerçek yükler, malzeme özellikleri, üretim kusurları ve analiz varsayımlar
 - **Emniyetli gerilme**: σ_em = σ_y/n. {{neden: Akma gerilmesini emniyet katsayısına bölerek izin verilen gerilmeyi tanımla}}
 - **Tasarım adımları**: (1) statik denge ile iç kuvvetleri bul, (2) gerilme ifadesini yaz, (3) σ ≤ σ_em ya da τ ≤ τ_em
   şartından gerekli alanı/çapı bul, (4) standart ölçüye yuvarla (yukarı).
-- Örnek: σ_y = 250 MPa, n = 2 ⇒ σ_em = 125 MPa. P = 40 kN için A ≥ 40 000/125 = 320 mm² ⇒ d ≥ √(4·320/π) ≈ 20,2 mm {{neden:  ¦ Akma gerilmesini emniyet katsayısına böl ¦ Gerekli en küçük alanı kuvvetin emniyetli gerilmeye oranından bul ¦ Daire kesit alanı bağıntısından gereken en küçük çapı çek}}
-  ⇒ **d = 22 mm** seçilir. {{neden: Güvenli tarafta kalmak için standart üst çapa yuvarla}}
+- Örnek: σ_y = 250 MPa, n = 2 ⇒ σ_em = 125 MPa. P = 40 kN için A ≥ 40 000/125 = 320 mm² ⇒ d ≥ √(4·320/π) ≈ 20,2 mm
+  ⇒ **d = 22 mm** seçilir. {{neden:  ¦ Akma gerilmesini emniyet katsayısına böl ¦ Gerekli en küçük alanı kuvvetin emniyetli gerilmeye oranından bul ¦ Daire kesit alanı bağıntısından gereken en küçük çapı çek ¦ Güvenli tarafta kalmak için standart üst çapa yuvarla}}
 - Bir bağlantıda **tüm göçme biçimleri** kontrol edilir: çubukta çekme (delikli net kesitte), pimde kayma, levhada yatak
   gerilmesi; en küçük izin verilen yük belirleyicidir.
 

@@ -190,7 +190,7 @@ temelidir.
 
 u = ∂ψ/∂y = 3x² − 3y², v = −∂ψ/∂x = −6xy {{neden: Akım fonksiyonunun kısmi türevlerini alarak hız bileşenlerini bul}}
 
-Süreklilik: ∂u/∂x + ∂v/∂y = 6x − 6x = 0; sağlanır (akım fonksiyonu tanımı gereği). Vortisite ω_z = ∂v/∂x − ∂u/∂y = −6y + 6y = 0; akış dönümsüzdür. {{neden: -}}
+Süreklilik: ∂u/∂x + ∂v/∂y = 6x − 6x = 0; sağlanır (akım fonksiyonu tanımı gereği). Vortisite ζ_z = ∂v/∂x − ∂u/∂y = −6y + 6y = 0; akış dönümsüzdür. {{neden: -}}
 
 (1, 2) noktasında u = 3 − 12 = −9 m/s, v = −12 m/s, hız büyüklüğü **15 m/s**. (1, 1) ve (2, 1) noktalarından geçen akım çizgileri arasındaki birim genişlik başına debi:
 

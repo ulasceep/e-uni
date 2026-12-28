@@ -54,12 +54,12 @@ P₀'dan geçen, normali n = ⟨a, b, c⟩ olan düzlem: a(x − x₀) + b(y −
 
 | Büyüklük | Formül |
 |---|---|
-| İki düzlem arası açı | cos θ = |n₁ · n₂|/(|n₁||n₂|) |
-| Doğru–düzlem açısı | sin φ = |v · n|/(|v||n|) |
-| Nokta–düzlem uzaklığı | D = |ax₁ + by₁ + cz₁ − d|/√(a² + b² + c²) |
-| Paralel düzlemler arası | |d₁ − d₂|/|n| |
-| Nokta–doğru uzaklığı | D = |AP × v|/|v| |
-| Aykırı doğrular arası | D = |PQ · (v₁ × v₂)|/|v₁ × v₂| |
+| İki düzlem arası açı | cos θ = \|n₁ · n₂\|/(\|n₁\|\|n₂\|) |
+| Doğru–düzlem açısı | sin φ = \|v · n\|/(\|v\|\|n\|) |
+| Nokta–düzlem uzaklığı | D = \|ax₁ + by₁ + cz₁ − d\|/√(a² + b² + c²) |
+| Paralel düzlemler arası | \|d₁ − d₂\|/\|n\| |
+| Nokta–doğru uzaklığı | D = \|AP × v\|/\|v\| |
+| Aykırı doğrular arası | D = \|PQ · (v₁ × v₂)\|/\|v₁ × v₂\| |
 
 - (1, 1, 1)'in 2x − y + 2z = 8 düzlemine uzaklığı: |2 − 1 + 2 − 8|/3 = **5/3**.
 - x + y + z = 1 ile x − y + 2z = 3 arasındaki açı: cos θ = 2/(√3 √6) = √2/3 ⇒ θ ≈ 61,9°. {{neden: Normal vektörlerin nokta çarpımını uzunluklarının çarpımına böl ¦ Ters kosinüs fonksiyonuyla dar açıyı belirle}}

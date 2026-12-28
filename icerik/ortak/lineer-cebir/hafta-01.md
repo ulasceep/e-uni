@@ -228,7 +228,7 @@ Bir kare yol ağında kavşaklar A, B, C, D'dir; tek yönlü yollarda akışlar 
 
 ? klasik
 x + 2y = 3, 2x + ay = b sistemini a ve b parametrelerine göre tartışınız. Geometrik yorumunu yapınız.
-= R₂ − 2R₁ ⇒ [0  a − 4 | b − 6]. (i) a ≠ 4: tek çözüm y = (b − 6)/(a − 4), x = 3 − 2y; iki doğru kesişir. (ii) a = 4, b = 6: 0 = 0 ⇒ sonsuz çözüm (x = 3 − 2t, y = t); doğrular çakışık. (iii) a = 4, b ≠ 6: 0 = b − 6 ≠ 0 ⇒ çözüm yok; doğrular paralel. Puanlama: eliminasyon 3, her durum 2, yorum 1. {{neden: İkinci satırdaki x katsayısını sıfırlamak için satır işlemi uygula ¦ Güncellenmiş ikinci satırı yaz ¦ İkinci satırdaki y katsayısı sıfırdan farklıyken tek çözümü yaz ¦ İki koşul birlikte sağlandığında ikinci satırı yaz ¦ Özdeşlikten serbest parametre tanımlayıp sonsuz çözümü yaz ¦ Katsayı sıfır ve sabit terim sıfırdan farklıyken ikinci satırı yaz ¦ Çelişki nedeniyle çözüm yoktur ve doğrular paraleldir}}
+= R₂ − 2R₁ ⇒ [0, a − 4 | b − 6]. (i) a ≠ 4: tek çözüm y = (b − 6)/(a − 4), x = 3 − 2y; iki doğru kesişir. (ii) a = 4, b = 6: 0 = 0 ⇒ sonsuz çözüm (x = 3 − 2t, y = t); doğrular çakışık. (iii) a = 4, b ≠ 6: 0 = b − 6 ≠ 0 ⇒ çözüm yok; doğrular paralel. Puanlama: eliminasyon 3, her durum 2, yorum 1. {{neden: İkinci satırdaki x katsayısını sıfırlamak için satır işlemi uygula ¦ Güncellenmiş ikinci satırı yaz ¦ İkinci satırdaki y katsayısı sıfırdan farklıyken tek çözümü yaz ¦ İki koşul birlikte sağlandığında ikinci satırı yaz ¦ Özdeşlikten serbest parametre tanımlayıp sonsuz çözümü yaz ¦ Katsayı sıfır ve sabit terim sıfırdan farklıyken ikinci satırı yaz ¦ Çelişki nedeniyle çözüm yoktur ve doğrular paraleldir}}
 > Eğimler eşitse (a = 4) doğrular ya paralel ya çakışıktır.
 
 ? klasik

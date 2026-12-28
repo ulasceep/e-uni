@@ -198,7 +198,7 @@ Anakütle büyüklüğü N = 500, n = 100 iken (iade etmeden) SH'ye uygulanan so
 > √((N − n)/(N − 1)) = √(400/499). {{neden: İadesiz örneklemede sonlu anakütle düzeltme çarpanı tanımını uygula}}
 
 ? coktan
-Var(S²) için normal anakütlede hangisi doğrudur? (E[S²] = σ²)
+Normal anakütleden alınan örneklemde S² = Σ(xᵢ − x̄)²/(n − 1) için hangisi doğrudur?
 - S² yanlıdır
 - E[S] = σ'dır
 - Var(S²) = 0

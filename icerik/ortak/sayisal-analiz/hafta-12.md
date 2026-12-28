@@ -163,7 +163,7 @@ f(x) = −0,1x⁴ − 0,15x³ − 0,5x² − 0,25x + 1,2 için x = 0,5'te h = 0,
 > h = 0,5 büyük bir adımdır; merkezi fark bile %10'a yakın hata verir.
 
 ? klasik
-Aynı polinom (x = 0,5) için merkezi fark tahminleri D(0,5) = −1,0 ve D(0,25) = −0,934375'tir. Richardson ekstrapolasyonu uygulayınız ve sonucu yorumlayınız.
+f(x) = −0,1x⁴ − 0,15x³ − 0,5x² − 0,25x + 1,2 için x = 0,5'te merkezi fark tahminleri D(0,5) = −1,0 ve D(0,25) = −0,934375'tir (gerçek değer −0,9125). Richardson ekstrapolasyonu uygulayınız ve sonucu yorumlayınız.
 = D ≈ (4D(0,25) − D(0,5))/3 = (−3,7375 + 1,0)/3 = **−0,9125**.
 = Sonuç gerçek değere eşittir: Richardson O(h⁴) doğruluk sağlar ve fonksiyon dördüncü dereceden olduğu için kesme hatası tamamen ortadan kalkar. Puanlama: formül 2, hesap 2, yorum 1. {{neden: İki merkezi fark tahminini Richardson ekstrapolasyon formülünde birleştir}}
 > İki kaba tahminin akıllıca birleşimi, çok daha küçük adımla yapılan hesaptan daha doğru olabilir.

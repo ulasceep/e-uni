@@ -278,7 +278,7 @@ Toplam enerji harcamasının bileşenleri arasında besinlerin termik etkisi, a�
 
 ? klasik
 22 yaşında üniversite öğrencisi bir kadın, 55 kg, 160 cm boyundadır ve düzenli egzersiz yapmamaktadır (FAD 1,4). Kahvaltı yapmadan derse geldiğini, öğleye kadar yalnızca kahve içtiğini, akşamları fast food ve tatlı tükettiğini anlatmaktadır. BKİ'sini ve günlük enerji gereksinimini hesaplayınız; beslenme sorunlarını belirleyerek önerilerde bulununuz.
-= BKİ = 55 / 1,6² ≈ 21,5 kg/m² (normal). BMH (Mifflin) = 550 + 1000 − 100 − 161 = 1289 kkal; enerji ≈ 1289 × 1,4 ≈ 1805 kkal/gün.
+= BKİ = 55 / 1,6² ≈ 21,5 kg/m² (normal). BMH (Mifflin) = 550 + 1000 − 110 − 161 = 1279 kkal; enerji ≈ 1279 × 1,4 ≈ 1791 kkal/gün.
 = Sorunlar: kahvaltı atlama, uzun açlık süresi, akşam aşırı yeme, sebze-meyve ve süt grubunun yetersizliği, serbest şeker ve yağ fazlalığı, hareketsizlik.
 = Öneriler: pratik kahvaltı (peynirli tam tahıllı ekmek, domates-salatalık, süt veya yoğurt; zaman yoksa meyve ve süt); öğle yemeği ve sağlıklı ara öğünlerle uzun açlığı önleme; akşam tabak modeli, fast food sıklığını azaltma; şekerli içecekleri azaltma, etiket okuma; haftada en az 150 dakika orta şiddette fiziksel aktivite.
 = Puanlama: BKİ 1 puan, BMH ve enerji 3 puan, sorunlar 3 puan, öneriler 3 puan. {{neden: Ağırlığı metre cinsinden boyun karesine böl ¦ Kadın Mifflin-St Jeor denkleminde verileri yerine koy ¦ BMH değerini fiziksel aktivite düzeyiyle çarp}}

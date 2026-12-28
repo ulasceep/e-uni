@@ -237,8 +237,8 @@ birimdir ve işaret değişebildiği için birikme daha yavaştır. Kesmede bağ
 
 Üç anlamlı basamaklı onluk bir makine düşünelim (her ara sonuç 3 basamağa yuvarlanıyor):
 
-- 1,23×10³ + 4,56×10⁰ = 1230 + 4,56 = 1234,56 → **1,23×10³**. Küçük sayının katkısı tamamen kaybolmuştur. Büyük ve {{neden: Üsleri eşitleyip topladıktan sonra anlamlı basamak sayısına yuvarla}}
-  küçük sayıların toplanması bu tür kayıplara yol açar.
+- 1,23×10³ + 4,56×10⁰ = 1230 + 4,56 = 1234,56 → **1,23×10³**. Küçük sayının katkısı tamamen kaybolmuştur. Büyük ve
+  küçük sayıların toplanması bu tür kayıplara yol açar. {{neden: Üsleri eşitleyip topladıktan sonra anlamlı basamak sayısına yuvarla}}
 - 0,1 değerini tek duyarlıkla 10 000 kez toplamak tam 1000 yerine yaklaşık 999,9029 verir. Her toplamada küçük bir
   yuvarlama hatası yapılır ve hata **birikir**. Çözüm: çift duyarlık kullanmak ya da küçük sayıları önce toplamak
   (Kahan toplama gibi telafi yöntemleri).
@@ -274,7 +274,7 @@ cos x = 1 − x²/2! + x⁴/4! − x⁶/6! + … serisiyle cos(0,3)'ü **4 anlam
 | 1 | 1 | 4,68 | – |
 | 2 | 0,955 | 0,0352 | 4,71 |
 | 3 | 0,9553375 | 0,000106 | 0,0353 |
-| 4 | 0,955336487 | 2,3×10⁻⁷ | 0,000106 |
+| 4 | 0,955336487 | 1,7×10⁻⁷ | 0,000106 |
 
 Üçüncü terimde εₐ = %0,0353 > %0,005, dördüncü terimde εₐ = %0,000106 < %0,005 olur. Dört terimle sonuç **0,9553365**'tir.
 Alterne (işaret değiştiren) serilerde kesme hatası, atılan ilk terimin mutlak değerinden küçüktür; bu da güvenli bir

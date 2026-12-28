@@ -30,7 +30,7 @@ Somut bir klinik örnek düşünelim. Yara enfeksiyonu olan bir hastanın pansum
 
 Enfeksiyon dört klinik evreden geçer. **Kuluçka (inkübasyon) dönemi** etkenin girişi ile ilk belirti arasındaki süredir. **Ön belirti (prodromal) dönemi** halsizlik ve kırgınlık gibi özgül olmayan belirtilerin görüldüğü, bulaştırıcılığın çoğu zaman en yüksek olduğu evredir. **Hastalık (akut) dönemi** özgül bulguların belirginleştiği, **iyileşme (konvalesan) dönemi** ise belirtilerin gerilediği aşamadır.
 
-Enfeksiyon tek bölgedeyse **lokal (local)** (kızarıklık, ısı artışı, şişlik, ağrı, akıntı), kan dolaşımıyla tüm vücudu etkiliyorsa **sistemik (systemic)** olarak tanımlanır. Sistemik enfeksiyonda ateş (normal oral sıcaklık yaklaşık 36,5-37,2 °C), titreme, **taşikardi (tachycardia - kalp atım hızının normalin üzerine çıkması)** ve halsizlik görülür. Laboratuvar incelemelerinde ise **lökosit (WBC - white blood cell, beyaz kan hücresi; normal değer çoğu laboratuvarda yaklaşık 4.000-10.000/mm³)** sayısında genellikle yükselme (lökositoz) ile iltihaplanma belirteçleri olan **C-reaktif protein (CRP)** ve **eritrosit sedimantasyon hızında (ESH - kırmızı kan hücrelerinin çökme hızı)** artış saptanır.
+Enfeksiyon tek bölgedeyse **lokal (local)** (kızarıklık, ısı artışı, şişlik, ağrı, akıntı), kan dolaşımıyla tüm vücudu etkiliyorsa **sistemik (systemic)** olarak tanımlanır. Sistemik enfeksiyonda ateş (normal oral sıcaklık yaklaşık 36,5-37,5 °C), titreme, **taşikardi (tachycardia - kalp atım hızının normalin üzerine çıkması)** ve halsizlik görülür. Laboratuvar incelemelerinde ise **lökosit (WBC - white blood cell, beyaz kan hücresi; normal değer çoğu laboratuvarda yaklaşık 4.000-10.000/mm³)** sayısında genellikle yükselme (lökositoz) ile iltihaplanma belirteçleri olan **C-reaktif protein (CRP)** ve **eritrosit sedimantasyon hızında (ESH - kırmızı kan hücrelerinin çökme hızı)** artış saptanır.
 
 > 💡 Enfeksiyon zincirini "E-K-Ç-B-G-D" sırasıyla kodla: Etken, Kaynaktan Çıkar, Bulaşarak Girer, Duyarlı konağı bulur.
 
@@ -180,7 +180,7 @@ Ticari **sodyum hipoklorit (çamaşır suyu)** genellikle %5'liktir; bu oran yak
 1. **1/10'luk çözelti (1.000 mL):** Çamaşır suyu = 1.000 / 10 = **100 mL**; soğuk su = 1.000 - 100 = **900 mL**. Aktif klor düzeyi: 50.000 / 10 = **5.000 ppm**. {{neden: Toplam hacmi seyreltme faktörüne bölerek gereken çamaşır suyu miktarını belirle ¦ Toplam hacimden çamaşır suyu hacmini çıkararak eklenecek su miktarını belirle ¦ Başlangıç klor derişimini seyreltme faktörüne böl}}
 2. **1/100'lük çözelti (1.000 mL):** Çamaşır suyu = 1.000 / 100 = **10 mL**; soğuk su = 1.000 - 10 = **990 mL**. Aktif klor düzeyi: 50.000 / 100 = **500 ppm**. {{neden: Toplam hacmi seyreltme faktörüne bölerek gereken çamaşır suyu miktarını belirle ¦ Toplam hacimden çamaşır suyu hacmini çıkararak eklenecek su miktarını belirle ¦ Başlangıç klor derişimini seyreltme faktörüne böl}}
 
-Çözelti günlük taze ve soğuk suyla hazırlanır; amonyak veya asitli temizleyicilerle kesinlikle karıştırılmaz (zehirli klor gazı çıkar).
+Çözelti günlük taze ve soğuk suyla hazırlanır; amonyak veya asitli temizleyicilerle kesinlikle karıştırılmaz (asitle klor gazı, amonyakla kloramin gazı çıkar; ikisi de zehirlidir).
 
 ### Tıbbi Atık Yönetimi
 
@@ -250,9 +250,13 @@ Araç ilişkili enfeksiyon hızı şöyle hesaplanır:
 `Enfeksiyon Hızı = (İlgili Enfeksiyon Sayısı / Toplam Araç Günü) × 1.000`
 
 **Çözümlü Örnek:** Bir yoğun bakımda bir ayda **250 santral kateter günü** izlenmiş ve **2** SKİ-KDE saptanmıştır.
-1. `SKİ-KDE Hızı = (2 / 250) × 1.000`
-2. `2 / 250 = 0,008` ve `0,008 × 1.000 = 8,0`
-3. Sonuç: **1.000 kateter gününde 8,0** enfeksiyondur.
+
+```tahta
+Enfeksiyon sayısını araç gününe böl :: 2 / 250 = 0,008
+1.000 ile çarp (1.000 kateter günündeki sayı) :: 0,008 × 1.000 = 8,0
+```
+
+Sonuç: **1.000 kateter gününde 8,0** enfeksiyondur.
 
 ### Enfeksiyon Kontrol Komitesi ve Hemşirenin Rolleri
 

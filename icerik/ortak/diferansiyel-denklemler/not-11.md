@@ -64,7 +64,7 @@ u₁' = eˣ/(1 + eˣ) ⇒ u₁ = ln(1 + eˣ); u₂' = −e²ˣ/(1 + eˣ) ⇒ u�
 - **Serbest, sönümlü**: karakteristik denklem mr² + cr + k = 0; Δ = c² − 4mk: {{neden:  ¦ Köklerin türünü belirlemek için diskriminantı yaz}}
   - Δ > 0 aşırı sönümlü (salınım yok), Δ = 0 kritik sönümlü (c_kr = 2√(mk)), Δ < 0 eksik sönümlü (azalan salınım,
     yarı-frekans μ = √(4mk − c²)/(2m)).
-- **Zorlanmış**: F(t) = F₀cos ωt. Sönümsüz ve ω = ω₀ ⇒ **rezonans** (genlik t ile büyür). Sönümlü ⇒ kalıcı salınım {{neden: -}}
+- **Zorlanmış**: F(t) = F₀cos ωt. Sönümsüz ve ω = ω₀ ⇒ **rezonans** (genlik t ile büyür). Sönümlü ⇒ kalıcı salınım
   y_k = (F₀/√((k − mω²)² + c²ω²)) cos(ωt − δ). {{neden: -}}
 
 **Örnek**: m = 1 kg, k = 4 N/m, c = 0: ω₀ = 2 rad/s, T = π s. y(0) = 0,1 m, y'(0) = 0 ⇒ y = 0,1 cos 2t. {{neden:  ¦ Doğal frekans ve başlangıç koşullarını harmonik harekette yerine yaz}}

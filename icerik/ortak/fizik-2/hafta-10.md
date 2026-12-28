@@ -232,7 +232,7 @@ Uzun düz bir telden I₁ = 20 A geçmektedir. Telle aynı düzlemde, kenarları
 > Düzgün olmayan alanda kapalı halkaya net kuvvet etkiyebilir.
 
 ? klasik
-İki uzun paralel tel aralarında d = 4 cm olacak biçimde yatay düzlemdedir; üstteki tel serbest, alttaki tel sabittir ve aynı düşey düzlemdedir. Üstteki telin birim uzunluk kütlesi 5 g/m'dir. Her iki telden aynı I akımı geçerse, üstteki telin havada asılı kalması için akımın yönü ve büyüklüğü ne olmalıdır?
+İki uzun, yatay ve paralel tel aynı düşey düzlemdedir ve aralarında d = 4 cm vardır; alttaki tel sabit, üstteki serbesttir. Üstteki telin birim uzunluk kütlesi 5 g/m'dir. Her iki telden aynı I akımı geçerse, üstteki telin havada asılı kalması için akımın yönü ve büyüklüğü ne olmalıdır?
 = Üstteki tel yukarı itilmeli ⇒ akımlar zıt yönlü. F/L = µ₀I²/(2πd) = (m/L)g ⇒ I² = (m/L)g · 2πd/µ₀ = 0,005 · 9,8 · 2π · 0,04/(4π × 10⁻⁷) = 0,049 · 0,04/(2 × 10⁻⁷) = 9800 ⇒ I ≈ 99 A. Puanlama: yön 3, denklem 4, sayısal 3. {{neden: Ağırlığı dengelemek için manyetik kuvvet yukarı yönlü olmalıdır ¦ Paralel teller zıt yönlü akımlarda birbirini iter ¦ Birim uzunluk başına manyetik itme kuvvetini ağırlığa eşitle ¦ Denklemden I²'yi yalnız bırakıp verilenleri yerine koy ¦ İki tarafın karekökünü alıp akımı bul}}
 > Bu denge düşey yönde kararlıdır: tel aşağı inerse itme artar, yukarı çıkarsa azalır.
 

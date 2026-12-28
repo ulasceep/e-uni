@@ -32,11 +32,11 @@ Genel Sağlık Sigortası'nın temel amacı aşağıdakilerden hangisidir?
 ? coktan
 Aile hekimliği biriminde hekimle birlikte çalışan sağlık personeli kimdir?
 - Hasta hakları görevlisi
-* Aile sağlığı elemanı (hemşire veya ebe)
+* Aile sağlığı çalışanı (hemşire veya ebe)
 - Döner sermaye sorumlusu
 - Şehir hastanesi yöneticisi
 - Kalite koordinatörü
-> Aile hekimliği biriminde hekimle birlikte aile sağlığı elemanı (hemşire ya da ebe) görev yapar.
+> Aile hekimliği biriminde hekimle birlikte aile sağlığı çalışanı (hemşire ya da ebe) görev yapar.
 
 ? coktan
 Hasta, kendisine uygulanacak girişimin riskleri anlatıldıktan sonra kabul veya ret kararı veriyorsa bu hak hangi kavramla adlandırılır?
@@ -92,7 +92,7 @@ Hasta haklarından üçünü yazınız ve her birinde hemşirenin sorumluluğunu
 
 ? klasik
 Aile hekimliği birimi nasıl oluşur ve birinci basamaktaki rolü nedir?
-= Bir aile hekimi ve bir aile sağlığı elemanından (hemşire ya da ebe) oluşur. Kayıtlı kişilere yakın, sürekli ve koruyucu hizmet sunar (gebe, bebek, çocuk izlemi vb.) ve gerekirse hastayı üst basamağa sevk eder.
+= Bir aile hekimi ve bir aile sağlığı çalışanından (hemşire ya da ebe) oluşur. Kayıtlı kişilere yakın, sürekli ve koruyucu hizmet sunar (gebe, bebek, çocuk izlemi vb.) ve gerekirse hastayı üst basamağa sevk eder.
 = Puanlama: Ekip 2 puan, koruyucu hizmet 2 puan, sevk 1 puan, toplam 5 puan.
 > Aile hekimliği sevk zincirinin ilk halkasıdır.
 

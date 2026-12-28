@@ -43,7 +43,7 @@ m = 20 g, L = 25 cm, B = 0,5 T, R = 0,1 Ω ⇒ v_L ≈ **1,25 m/s**. {{neden: Li
 Değişen manyetik alan, iletken olmasa bile uzayda **dairesel bir elektrik alanı** indükler: **∮ E · dl = −dΦ_B/dt**.
 Bu alan **korunumlu değildir** (potansiyel tanımlanamaz).
 - n = 1000 /m'lik selenoid (yarıçap 2 cm), dI/dt = 50 A/s: içeride r = 1 cm'de E = (r/2)µ₀n dI/dt ≈ **3,1 × 10⁻⁴ V/m**;
-  dışarıda r = 3 cm'de E = (R²/(2r))µ₀n dI/dt ≈ 4,2 × 10⁻⁴ V/m. {{neden: Selenoid dışındaki çemberde Faraday yasasından indüklenen elektrik alanını yaz}}
+  dışarıda r = 3 cm'de E = (R²/(2r))µ₀n dI/dt ≈ 4,2 × 10⁻⁴ V/m. {{neden: Selenoid içindeki çemberde Faraday yasasından indüklenen elektrik alanını yaz ¦ Selenoid dışındaki çemberde Faraday yasasından indüklenen elektrik alanını yaz}}
 
 ## 6. Jeneratörler
 

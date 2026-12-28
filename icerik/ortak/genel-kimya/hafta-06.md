@@ -161,7 +161,7 @@ Bilinmeyen bir gazın 0,250 g'ı 25 °C ve 0,950 atm'de 125 mL hacim kaplıyor. 
 ? klasik
 10,0 L'lik bir kapta 27 °C'de 2,00 g H₂ ve 8,00 g He bulunuyor. (a) Toplam basıncı, (b) her gazın mol kesrini ve kısmi basıncını bulunuz.
 = n(H₂) = 0,992 mol; n(He) = 2,00 mol; toplam 2,99 mol. (a) P = 2,99 × 0,08206 × 300,15/10,0 = 7,37 atm. (b) x(H₂) = 0,332 ⇒ P = 2,44 atm; x(He) = 0,668 ⇒ P = 4,92 atm. Puanlama: moller 2, (a) 4, (b) 4. {{neden: Hidrojen kütlesini mol kütlesine böl ¦ Helyum molünü bulup iki gazın mollerini topla ¦ Toplam molle ideal gaz denkleminden toplam basıncı bul ¦ Hidrojen molünü toplam mole bölerek mol kesrini bul ¦ Mol kesrini toplam basınçla çarp ¦ Helyum molünü toplam mole bölerek mol kesrini bul ¦ Mol kesrini toplam basınçla çarp}}
-> Kütlece He fazla olduğu kadar molce de fazladır, çünkü He'nin mol kütlesi H₂'nin yalnızca 2 katıdır.
+> He kütlece H₂'nin 4 katı ama molce yalnızca 2 katıdır, çünkü He'nin mol kütlesi H₂'ninkinin 2 katıdır.
 
 ? klasik
 KClO₃ ısıtılarak (2KClO₃ → 2KCl + 3O₂) oluşan O₂ su üstünde toplanıyor: 25 °C'de toplam basınç 755 mmHg, hacim 250 mL. Su buharı basıncı 23,8 mmHg'dir. Ayrışan KClO₃ kütlesini bulunuz (M = 122,55).

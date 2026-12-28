@@ -233,7 +233,7 @@ Aynı akışta (u = 1, v = t) orijinden sürekli boyar madde veriliyorsa t = 2 s
 > τ anında çıkan parçacık: x = t − τ, y = (t² − τ²)/2 ⇒ y = tx − x²/2. {{neden: Hızların τ başlangıç anından t anına kadar integralini al ¦ x denkleminden τ ifadesini çekip y denkleminde yerine koy}}
 
 ? coktan
-Açısal hız dağılımı u_θ = Ωr + K/r olan bir akışta vortisite nedir?
+Teğetsel hız dağılımı u_θ = Ωr + K/r olan bir akışta vortisite nedir?
 - 0
 - Ω
 * 2Ω

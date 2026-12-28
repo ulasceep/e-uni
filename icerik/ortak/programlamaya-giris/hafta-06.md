@@ -68,12 +68,27 @@ continue deyimi döngüyü tamamen sonlandırır.
 
 ? klasik
 1'den N'e kadar olan çift sayıların toplamını for döngüsüyle hesaplayan programı yazınız. N = 10 için sonucu veriniz.
-= int n, s = 0; scanf("%d", &n); for (int i = 2; i <= n; i += 2) s += i; printf("%d\n", s); N = 10: 2 + 4 + 6 + 8 + 10 = 30. Puanlama: başlangıç değeri 2, döngü 5, sonuç 3.
+=
+```c
+int n, s = 0;
+scanf("%d", &n);
+for (int i = 2; i <= n; i += 2)
+    s += i;
+printf("%d\n", s);
+```
+N = 10: 2 + 4 + 6 + 8 + 10 = 30. Puanlama: başlangıç değeri 2, döngü 5, sonuç 3.
 > Alternatif: i++ ile her sayıyı gezip if (i % 2 == 0) kontrolü yapmak.
 
 ? klasik
 Kullanıcıdan alınan N için N! değerini hesaplayan programı yazınız. Hangi veri tipini seçtiğinizi gerekçelendiriniz ve 10! değerini veriniz.
-= long long f = 1; for (int i = 1; i <= n; i++) f *= i; printf("%lld\n", f); 10! = 3 628 800. long long seçilir çünkü faktöriyel hızla büyür; 13! = 6 227 020 800 int sınırını (≈ 2,1 milyar) aşar. Puanlama: döngü 4, başlangıç değeri 1, 2, tip gerekçesi 2, sonuç 2.
+=
+```c
+long long f = 1;
+for (int i = 1; i <= n; i++)
+    f *= i;
+printf("%lld\n", f);
+```
+10! = 3 628 800. long long seçilir çünkü faktöriyel hızla büyür; 13! = 6 227 020 800 int sınırını (≈ 2,1 milyar) aşar. Puanlama: döngü 4, başlangıç değeri 1, 2, tip gerekçesi 2, sonuç 2.
 > Çarpım için başlangıç değeri 1, toplam için 0'dır.
 
 ? klasik
@@ -83,17 +98,41 @@ while, for ve do-while döngülerini karşılaştırınız: koşulun ne zaman ko
 
 ? klasik
 1'den 10'a kadar sayıların karelerini "sayi kare" biçiminde iki sütun hâlinde yazdıran programı yazınız.
-= for (int i = 1; i <= 10; i++) printf("%2d %4d\n", i, i * i); Çıktı 1 1, 2 4, …, 10 100. Puanlama: döngü 5, kare hesabı 2, biçimli çıktı 3.
+=
+```c
+for (int i = 1; i <= 10; i++)
+    printf("%2d %4d\n", i, i *i);
+```
+Çıktı 1 1, 2 4, …, 10 100. Puanlama: döngü 5, kare hesabı 2, biçimli çıktı 3.
 > Alan genişliği sütunları hizalar.
 
 ? klasik
 Kullanıcı 0 girene kadar sayı okuyup girilen sayıların toplamını ve adedini yazan programı while döngüsüyle yazınız (0 toplama katılmasın).
-= int x, s = 0, adet = 0; scanf("%d", &x); while (x != 0) { s += x; adet++; scanf("%d", &x); } printf("Toplam: %d, Adet: %d\n", s, adet); Puanlama: ilk okuma 2, koşul 3, gövde 3, çıktı 2.
+=
+```c
+int x, s = 0, adet = 0;
+scanf("%d", &x);
+while (x != 0) {
+    s += x;
+    adet++;
+    scanf("%d", &x);
+}
+printf("Toplam: %d, Adet: %d\n", s, adet);
+```
+Puanlama: ilk okuma 2, koşul 3, gövde 3, çıktı 2.
 > Sonlandırmayı belirten özel değere nöbetçi (sentinel) değer denir.
 
 ? klasik
 Kullanıcıdan 1 ile 5 arasında bir sayı girmesini isteyen ve geçersiz girişte tekrar soran kodu do-while ile yazınız. Neden do-while'ın uygun olduğunu açıklayınız.
-= int n; do { printf("1-5 arasi bir sayi: "); scanf("%d", &n); } while (n < 1 || n > 5); Kullanıcıya en az bir kez sormak gerektiğinden koşulun sonradan kontrol edildiği do-while doğal seçimdir; while ile yazılırsa n'ye geçersiz bir başlangıç değeri vermek gerekir. Puanlama: kod 6, açıklama 4.
+=
+```c
+int n;
+do {
+    printf("1-5 arasi bir sayi: ");
+    scanf("%d", &n);
+} while (n < 1 || n > 5);
+```
+Kullanıcıya en az bir kez sormak gerektiğinden koşulun sonradan kontrol edildiği do-while doğal seçimdir; while ile yazılırsa n'ye geçersiz bir başlangıç değeri vermek gerekir. Puanlama: kod 6, açıklama 4.
 > while (n < 1 || n > 5) koşulu "geçersiz olduğu sürece tekrar" anlamına gelir.
 
 ## orta
@@ -190,27 +229,74 @@ for (int a = 1; a <= 3; a++) {
 }
 ```
 Ardından aynı deseni ters (ilk satırda 3 yıldız) yazdıracak şekilde kodu değiştiriniz.
-= Çıktı: "*", "**", "***" (üç satır). Ters desen: for (int a = 3; a >= 1; a--) { for (int b = 1; b <= a; b++) printf("*"); printf("\n"); } Puanlama: çıktı 4, ters desen kodu 6.
+= Çıktı: "*", "**", "***" (üç satır). Ters desen:
+```c
+for (int a = 3; a >= 1; a--) {
+    for (int b = 1; b <= a; b++)
+        printf("*");
+    printf("\n");
+}
+```
+Puanlama: çıktı 4, ters desen kodu 6.
 > İç döngünün sınırı dış döngünün değişkenine bağlıdır.
 
 ? klasik
 Pozitif bir tam sayının basamak sayısını ve basamaklarının toplamını bulan programı yazınız. 9875 için sonuçları veriniz.
-= int n, adet = 0, top = 0; scanf("%d", &n); do { top += n % 10; adet++; n /= 10; } while (n > 0); 9875: 4 basamak, toplam 29. Puanlama: döngü 5, iki sonuç 3, do-while seçimi gerekçesi (0 girişinde 1 basamak) 2.
+=
+```c
+int n, adet = 0, top = 0;
+scanf("%d", &n);
+do {
+    top += n % 10;
+    adet++;
+    n /= 10;
+} while (n > 0);
+```
+9875: 4 basamak, toplam 29. Puanlama: döngü 5, iki sonuç 3, do-while seçimi gerekçesi (0 girişinde 1 basamak) 2.
 > while kullanılırsa n = 0 için basamak sayısı 0 bulunur; do-while 1 verir.
 
 ? klasik
 İlk 10 Fibonacci sayısını (0, 1, 1, 2, …) yazdıran programı for döngüsüyle yazınız ve çıktıyı veriniz.
-= int a = 0, b = 1, t; for (int i = 0; i < 10; i++) { printf("%d ", a); t = a + b; a = b; b = t; } Çıktı: 0 1 1 2 3 5 8 13 21 34. Puanlama: değişkenler 2, döngü ve güncelleme 5, çıktı 3.
+=
+```c
+int a = 0, b = 1, t;
+for (int i = 0; i < 10; i++) {
+    printf("%d ", a);
+    t = a + b;
+    a = b;
+    b = t;
+}
+```
+Çıktı: 0 1 1 2 3 5 8 13 21 34. Puanlama: değişkenler 2, döngü ve güncelleme 5, çıktı 3.
 > Yalnızca son iki terimi tutmak yeterlidir.
 
 ? klasik
 Kullanıcıdan alınan bir sayının asal olup olmadığını bulan programı yazınız; j · j ≤ n koşulunu ve break'i kullanınız. 2–30 arasında kaç asal sayı olduğunu belirtiniz.
-= int asal = (n >= 2); for (int j = 2; j * j <= n; j++) if (n % j == 0) { asal = 0; break; } printf(asal ? "Asal\n" : "Asal degil\n"); 2–30 arası asallar: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 ⇒ 10 tane. Puanlama: n < 2 kontrolü 2, döngü sınırı 3, break 2, sonuç 3.
+=
+```c
+int asal = (n >= 2);
+for (int j = 2; j * j <= n; j++)
+    if (n % j == 0) {
+        asal = 0;
+        break;
+    }
+printf(asal ? "Asal\n" : "Asal degil\n");
+```
+2–30 arası asallar: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 ⇒ 10 tane. Puanlama: n < 2 kontrolü 2, döngü sınırı 3, break 2, sonuç 3.
 > Bölen bulunduğu anda break ile çıkmak gereksiz denemeleri önler.
 
 ? klasik
 Öklid algoritmasıyla iki sayının EBOB'unu bulan programı while döngüsüyle yazınız. EBOB(48, 18) için her turdaki değerleri gösteriniz.
-= while (b != 0) { int t = a % b; a = b; b = t; } printf("%d\n", a); (48, 18) → (18, 12) → (12, 6) → (6, 0) ⇒ 6. Puanlama: döngü 5, izleme 3, sonuç 2.
+=
+```c
+while (b != 0) {
+    int t = a % b;
+    a = b;
+    b = t;
+}
+printf("%d\n", a);
+```
+(48, 18) → (18, 12) → (12, 6) → (6, 0) ⇒ 6. Puanlama: döngü 5, izleme 3, sonuç 2.
 > EKOK = a · b / EBOB ile bulunabilir: 48 · 18 / 6 = 144.
 
 ? klasik
@@ -228,7 +314,17 @@ printf("%d %d\n", x, cnt);
 
 ? klasik
 N satırlık bir piramidi (satır r'de N − r boşluk ve 2r − 1 yıldız) iç içe döngülerle yazdıran programı yazınız. N = 4 için çıktıyı veriniz.
-= for (int r = 1; r <= n; r++) { for (int s = 0; s < n - r; s++) printf(" "); for (int y = 0; y < 2 * r - 1; y++) printf("*"); printf("\n"); } N = 4: "   *", "  ***", " *****", "*******". Puanlama: boşluk döngüsü 3, yıldız döngüsü 3, satır sonu 1, çıktı 3.
+=
+```c
+for (int r = 1; r <= n; r++) {
+    for (int s = 0; s < n - r; s++)
+        printf(" ");
+    for (int y = 0; y < 2 * r - 1; y++)
+        printf("*");
+    printf("\n");
+}
+```
+N = 4: `"   *"`, `"  ***"`, " *****", "*******". Puanlama: boşluk döngüsü 3, yıldız döngüsü 3, satır sonu 1, çıktı 3.
 > Desen sorularında önce satır numarasına göre boşluk ve yıldız sayısının formülünü bulun.
 
 ## zor
@@ -324,17 +420,55 @@ printf("%d\n", i);
 
 ? klasik
 1–1000 arasındaki mükemmel sayıları (kendisi hariç bölenlerinin toplamı kendisine eşit) iç içe döngüyle bulan programı yazınız ve çıktıyı veriniz.
-= for (int n = 2; n <= 1000; n++) { int t = 0; for (int d = 1; d <= n / 2; d++) if (n % d == 0) t += d; if (t == n) printf("%d ", n); } Çıktı: 6 28 496. Puanlama: dış döngü 2, bölen toplamı 5, karşılaştırma 1, çıktı 2.
+=
+```c
+for (int n = 2; n <= 1000; n++) {
+    int t = 0;
+    for (int d = 1; d <= n / 2; d++)
+        if (n % d == 0)
+            t += d;
+    if (t == n)
+        printf("%d ", n);
+}
+```
+Çıktı: 6 28 496. Puanlama: dış döngü 2, bölen toplamı 5, karşılaştırma 1, çıktı 2.
 > Bölenleri n/2'ye kadar aramak yeterlidir.
 
 ? klasik
 Kullanıcıdan sayılar okuyup (0 girilince durarak) en büyüğünü, en küçüğünü ve ortalamasını (iki ondalıkla) yazan programı yazınız. Hiç sayı girilmezse uygun mesaj veriniz.
-= int x, enb, enk, adet = 0; long toplam = 0; while (scanf("%d", &x) == 1 && x != 0) { if (adet == 0 || x > enb) enb = x; if (adet == 0 || x < enk) enk = x; toplam += x; adet++; } if (adet == 0) printf("Sayi girilmedi\n"); else printf("%d %d %.2f\n", enb, enk, (double)toplam / adet); Puanlama: döngü ve nöbetçi 3, enb/enk başlatma 3, ortalama (cast) 2, boş durum 2.
+=
+```c
+int x, enb, enk, adet = 0;
+long toplam = 0;
+while (scanf("%d", &x) == 1 && x != 0) {
+    if (adet == 0 || x > enb)
+        enb = x;
+    if (adet == 0 || x < enk)
+        enk = x;
+    toplam += x;
+    adet++;
+}
+if (adet == 0)
+    printf("Sayi girilmedi\n");
+else
+    printf("%d %d %.2f\n", enb, enk, (double)toplam / adet);
+```
+Puanlama: döngü ve nöbetçi 3, enb/enk başlatma 3, ortalama (cast) 2, boş durum 2.
 > enb/enk'yi ilk sayıyla başlatmak, sabit bir başlangıç değerinden (ör. 0) daha güvenlidir.
 
 ? klasik
 Bir bankada yıllık %40 bileşik faiz uygulanıyor. Başlangıç parasının (ör. 10 000 TL) kaç yıl sonra en az iki katına çıkacağını while döngüsüyle hesaplayan programı yazınız ve sonucu bulunuz.
-= double para = 10000; int yil = 0; while (para < 20000) { para *= 1.40; yil++; } printf("%d yil, %.2f TL\n", yil, para); 1. yıl 14 000, 2. yıl 19 600, 3. yıl 27 440 ⇒ 3 yıl. Puanlama: döngü koşulu 4, güncelleme 3, sonuç 3.
+=
+```c
+double para = 10000;
+int yil = 0;
+while (para < 20000) {
+    para *= 1.40;
+    yil++;
+}
+printf("%d yil, %.2f TL\n", yil, para);
+```
+1. yıl 14 000, 2. yıl 19 600, 3. yıl 27 440 ⇒ 3 yıl. Puanlama: döngü koşulu 4, güncelleme 3, sonuç 3.
 > Tekrar sayısı önceden bilinmediği için while uygundur.
 
 ? klasik
@@ -346,12 +480,31 @@ Aşağıdaki çarpım tablosunu (1–5) iç içe döngülerle, sütunlar hizalı
    4   8  12  16  20
    5  10  15  20  25
 ```
-= for (int i = 1; i <= 5; i++) { for (int j = 1; j <= 5; j++) printf("%4d", i * j); printf("\n"); } Puanlama: iç içe döngü 5, %4d 3, satır sonu 2.
+=
+```c
+for (int i = 1; i <= 5; i++) {
+    for (int j = 1; j <= 5; j++)
+        printf("%4d", i * j);
+    printf("\n");
+}
+```
+Puanlama: iç içe döngü 5, %4d 3, satır sonu 2.
 > Her değer 4 karakterlik alana sağa hizalı yazılır.
 
 ? klasik
 İkili tabanda verilen bir sayıyı (int olarak, ör. 101101) onluk tabana çeviren programı döngüyle yazınız. 101101 için sonucu bulunuz.
-= int b, ondalik = 0, us = 1; scanf("%d", &b); while (b > 0) { ondalik += (b % 10) * us; us *= 2; b /= 10; } printf("%d\n", ondalik); 101101 ⇒ 1 + 0 + 4 + 8 + 0 + 32 = 45. Puanlama: basamak alma 3, üs güncelleme 3, toplama 2, sonuç 2.
+=
+```c
+int b, ondalik = 0, us = 1;
+scanf("%d", &b);
+while (b > 0) {
+    ondalik += (b % 10) * us;
+    us *= 2;
+    b /= 10;
+}
+printf("%d\n", ondalik);
+```
+101101 ⇒ 1 + 0 + 4 + 8 + 0 + 32 = 45. Puanlama: basamak alma 3, üs güncelleme 3, toplama 2, sonuç 2.
 > Her basamak, 2'nin konumuna karşılık gelen kuvvetiyle çarpılır.
 
 ? klasik

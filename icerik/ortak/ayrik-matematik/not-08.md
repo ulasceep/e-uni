@@ -46,8 +46,8 @@ Yollar ayrık değilse: |A ∪ B| = |A| + |B| − |A ∩ B|.
 > 💡 Kısıtlı basamaktan başla.
 
 - Rakamları farklı 4 basamaklı sayı: ilk basamak 9 (0 olamaz), sonra 9, 8, 7 ⇒ 9 · 9 · 8 · 7 = **4536**. {{neden:  ¦ Basamak seçeneklerini çarpma kuralıyla çarp}}
-- Rakamları farklı 3 basamaklı **çift** sayı: son basamak 0 ise 9 · 8 = 72; son basamak 2, 4, 6, 8 ise 4 · 8 · 8 = 256 ⇒ **328**. {{neden: Son, ilk ve orta basamak seçeneklerini çarp ¦ Ayrık iki durumun sonuçlarını toplama kuralıyla topla}}
-  (Durumlara ayırmak gerekir, çünkü 0'ın son basamakta olması ilk basamağın seçeneğini etkiler.)
+- Rakamları farklı 3 basamaklı **çift** sayı: son basamak 0 ise 9 · 8 = 72; son basamak 2, 4, 6, 8 ise 4 · 8 · 8 = 256 ⇒ **328**.
+  (Durumlara ayırmak gerekir, çünkü 0'ın son basamakta olması ilk basamağın seçeneğini etkiler.) {{neden: Son, ilk ve orta basamak seçeneklerini çarp ¦ Ayrık iki durumun sonuçlarını toplama kuralıyla topla}}
 
 ## 5. Ağaç diyagramları
 

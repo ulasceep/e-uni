@@ -71,7 +71,16 @@ Yorum satırları derleyici tarafından dikkate alınmaz.
 
 ? klasik
 Ekrana adınızı ve bir alt satıra bölümünüzü yazan tam bir C programı yazınız.
-= #include <stdio.h> int main(void) { printf("Ayşe Yılmaz\n"); printf("Bilgisayar Mühendisliği\n"); return 0; } Puanlama: include 2, main 2, printf ve \n 4, return 2.
+=
+```c
+#include <stdio.h>
+int main(void) {
+    printf("Ayşe Yılmaz\n");
+    printf("Bilgisayar Mühendisliği\n");
+    return 0;
+}
+```
+Puanlama: include 2, main 2, printf ve \n 4, return 2.
 > Program iskeleti: include, main, süslü parantezler, return 0.
 
 ? klasik
@@ -195,7 +204,12 @@ int main(void) {
     printf("Sonuc: %d\n", 10 + 20)
     return 0;
 ```
-= Hata 1: printf satırının sonunda ; eksik (sözdizimi). Hata 2: main bloğunu kapatan } eksik (sözdizimi). Düzeltilmiş: printf("Sonuc: %d\n", 10 + 20); return 0; } Çıktı: Sonuc: 30. Puanlama: her hata 3, düzeltilmiş kod 3, çıktı 1.
+= Hata 1: printf satırının sonunda ; eksik (sözdizimi). Hata 2: main bloğunu kapatan } eksik (sözdizimi). Düzeltilmiş:
+```c
+printf("Sonuc: %d\n", 10 + 20);
+return 0;
+```
+} Çıktı: Sonuc: 30. Puanlama: her hata 3, düzeltilmiş kod 3, çıktı 1.
 > Derleyici çoğu zaman hatayı bir sonraki satırda raporlar; hata mesajının satır numarasının bir üstüne de bakın.
 
 ? klasik
@@ -214,7 +228,11 @@ printf("Ali\t85\n");
 
 ? klasik
 Ekrana tırnak işaretleri ve ters eğik çizgi içeren şu satırı yazdıran printf deyimini yazınız: Dosya yolu: "C:\Belgeler"
-= printf("Dosya yolu: \"C:\\Belgeler\"\n"); Puanlama: \" kullanımı 4, \\ kullanımı 4, genel doğruluk 2.
+=
+```c
+printf("Dosya yolu: \"C:\\Belgeler\"\n");
+```
+Puanlama: \" kullanımı 4, \\ kullanımı 4, genel doğruluk 2.
 > Tırnak ve ters eğik çizgi, dize içinde kaçış dizisiyle yazılır.
 
 ? klasik
@@ -254,7 +272,7 @@ printf("Bitti\n");
 > Yorum içindeki printf deyimleri derlenmez.
 
 ? coktan
-`prinft("Merhaba");` (printf yanlış yazılmış) içeren bir program derlenince tipik olarak hangi aşamada hata oluşur?
+`prinft("Merhaba");` (printf yanlış yazılmış) içeren bir program eski bir derleyicide varsayılan ayarlarla derlenince hata hangi aşamada oluşur?
 - Ön işlemci
 * Bağlama (linker): prinft tanımı bulunamaz
 - Yalnızca derleme, program yine çalışır
@@ -316,7 +334,17 @@ Ders     Kredi
 Fizik    4
 Kimya    3
 ```
-= #include <stdio.h> int main(void) { printf("Ders\tKredi\n"); printf("Fizik\t4\n"); printf("Kimya\t3\n"); return 0; } Puanlama: program iskeleti 3, \t kullanımı 4, \n kullanımı 3.
+=
+```c
+#include <stdio.h>
+int main(void) {
+    printf("Ders\tKredi\n");
+    printf("Fizik\t4\n");
+    printf("Kimya\t3\n");
+    return 0;
+}
+```
+Puanlama: program iskeleti 3, \t kullanımı 4, \n kullanımı 3.
 > Sekme sütunları otomatik hizalar; boşluklarla hizalamaya göre daha pratiktir.
 
 ? klasik

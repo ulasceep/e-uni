@@ -15,7 +15,7 @@ Fe–Fe₃C sisteminde ötektoid bileşim ve sıcaklık nedir?
 Östenitin (γ-Fe) kristal yapısı nedir?
 - HMK (BCC)
 * YMK (FCC)
-- SDH (HCP)
+- HSP (HCP)
 - HMT (BCT)
 - Ortorombik
 > FCC'deki büyük boşluklar daha fazla karbon çözmesini sağlar.

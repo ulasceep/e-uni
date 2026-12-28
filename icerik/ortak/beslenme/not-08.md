@@ -154,7 +154,7 @@ Obezite tedavisinin amacı yalnızca kilo vermek değil, verilen kiloyu korumak 
 - İlk hedef genellikle **6 ayda başlangıç ağırlığının %5–10'unun kaybıdır**. Bu düzeydeki kayıp bile kan basıncı, kan şekeri ve kan lipitlerinde belirgin düzelme sağlar.
 - Önerilen hız **haftada yaklaşık 0,5–1 kg**'dır.
 - Bunun için günlük enerji alımı, gereksinimin **yaklaşık 500–1000 kkal altında** planlanır.
-- Günlük enerji gereksinimi şöyle kestirilir: **gereksinim = bazal metabolizma hızı (BMH) × fiziksel aktivite düzeyi (FAD)**. BMH, vücudun dinlenirken yaşamsal işlevler için harcadığı enerjidir. Sık kullanılan Mifflin-St Jeor denklemi: erkekte **10 × kg + 6,25 × cm − 5 × yaş + 5**, kadında **10 × kg + 6,25 × cm − 5 × yaş − 161**. FAD, masa başı yaşamda yaklaşık 1,2–1,4, orta düzeyde aktif yaşamda yaklaşık 1,5–1,7 alınır.
+- Günlük enerji gereksinimi şöyle kestirilir: **gereksinim = bazal metabolizma hızı (BMH) × fiziksel aktivite düzeyi (FAD)**. BMH, vücudun dinlenirken yaşamsal işlevler için harcadığı enerjidir. Sık kullanılan Mifflin-St Jeor denklemi: erkekte **10 × kg + 6,25 × cm − 5 × yaş + 5**, kadında **10 × kg + 6,25 × cm − 5 × yaş − 161**. FAD, masa başı yaşamda yaklaşık 1,40–1,69, orta düzeyde aktif yaşamda yaklaşık 1,70–1,99 alınır (bkz. 4. hafta).
 
 **Çözümlü örnek 4:** 95 kg'lık hastanın 6 aylık hedefi nedir? Günlük 500 kkal enerji açığıyla haftada ne kadar kayıp beklenir?
 1. %5'i: 95 × 0,05 = 4,75 kg. %10'u: 95 × 0,10 = 9,5 kg.

@@ -15,7 +15,7 @@ viskozite ve çözünürlük gibi fiziksel özellikleri belirler.
   - Uzun, zincir biçimli moleküllerde temas alanı büyük olduğundan daha güçlüdür. Örnek: n-pentan (36 °C) > neopentan (9,5 °C).
 - **Dipol–dipol kuvvetleri**: polar moleküllerin kalıcı dipolleri arasındaki çekimdir.
 - **Hidrojen bağı**: H atomu **N, O veya F**'ye bağlıyken, komşu moleküldeki N, O veya F'nin ortaklanmamış çiftine çekilir.
-  En güçlü moleküller arası kuvvettir (10–40 kJ/mol).
+  Nötr moleküller arasındaki en güçlü kuvvettir (10–40 kJ/mol).
   - Örnek kaynama noktaları: H₂O (100 °C) ≫ H₂S (−60 °C). HF > HCl. NH₃ > PH₃.
 - **İyon–dipol kuvvetleri**: iyonik katıların suda çözünmesini sağlar.
 

@@ -83,7 +83,7 @@ lim (x → 0) (x + 1)/(x + 2) limitine L'Hospital kuralı uygulanabilir.
 ## orta
 
 ? coktan
-f(x) = x³ − 3x² + 2 fonksiyonu hangi aralıkta aşağı bükük (∩)?
+f(x) = x³ − 3x² + 2 fonksiyonunun aşağı bükük (∩) olduğu en geniş aralık hangisidir?
 - (1, ∞)
 * (−∞, 1)
 - (0, 2)
@@ -334,3 +334,8 @@ Bir fabrikanın günlük kârı P(x) = −2x² + 120x − 1000 (TL, x ürün ade
 lim (x → 0⁺) (sin x)^x limitini hesaplayınız.
 = 0⁰. ln y = x ln(sin x) = ln(sin x)/(1/x) → −∞/∞. L'Hospital: (cos x/sin x)/(−1/x²) = −x² cos x/sin x = −x · (x/sin x) · cos x → 0 ⇒ y → e⁰ = 1. Puanlama: ln alma 3, L'Hospital 4, sonuç 3. {{neden: Logaritma alıp çarpımı kesre dönüştür ¦ Pay ve paydanın türevini alıp temel trigonometrik limiti kullan ¦ Logaritmadan geri dönmek için üstel al}}
 > 0⁰ belirsizliği de logaritma alınarak çözülür.
+
+? klasik
+lim (x → 0) (x − sin x)/x³ limitini L'Hospital kuralı kullanmadan, sin x ≈ x − x³/6 yaklaşımının nedenini tartışarak tahmin ediniz; sonra L'Hospital kuralıyla doğrulayınız.
+= Küçük x için sin x ≈ x − x³/6 (Taylor açılımının ilk iki terimi) ⇒ x − sin x ≈ x³/6 ⇒ oran → 1/6. L'Hospital (3 kez, her adımda 0/0): (1 − cos x)/(3x²) → sin x/(6x) → cos x/6 → 1/6. Puanlama: yaklaşım ve tahmin 4, L'Hospital adımları 4, sonuç 2. {{neden:  ¦ Taylor yaklaşımını paydaki fark ifadesinde yerine yaz ¦ Belirsizlik sürdükçe pay ve paydanın ayrı ayrı türevini al}}
+> Bu limit, sin x ile x arasındaki farkın x³ mertebesinde olduğunu gösterir.

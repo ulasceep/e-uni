@@ -34,10 +34,10 @@ L{1} = 1/s; L{t} = 1/s² (kısmi integrasyon). {{neden: Üstel fonksiyonu Laplac
 
 ## 3. Özellikler
 
-- **Doğrusallık**: L{af + bg} = aF + bG. {{neden: -}}
-  Örnek: L{3t² − 2e⁻ᵗ + 5 cos 4t} = 6/s³ − 2/(s + 1) + 5s/(s² + 16). {{neden: Doğrusallık özelliğiyle her terimin Laplace dönüşümünü ayrı uygula}}
-- **Birinci öteleme (s-ötelemesi)**: **L{e^{at}f(t)} = F(s − a)**. {{neden: -}}
-  Örnek: L{e²ᵗcos 3t} = (s − 2)/((s − 2)² + 9); L{t²e⁻³ᵗ} = 2/(s + 3)³. {{neden: Kosinüs dönüşümünde birinci öteleme kuralıyla s kaydırması uygula ¦ Kuvvet dönüşümünde birinci öteleme kuralıyla s kaydırması uygula}}
+- **Doğrusallık**: L{af + bg} = aF + bG.
+  Örnek: L{3t² − 2e⁻ᵗ + 5 cos 4t} = 6/s³ − 2/(s + 1) + 5s/(s² + 16). {{neden:  ¦ Doğrusallık özelliğiyle her terimin Laplace dönüşümünü ayrı uygula}}
+- **Birinci öteleme (s-ötelemesi)**: **L{e^{at}f(t)} = F(s − a)**.
+  Örnek: L{e²ᵗcos 3t} = (s − 2)/((s − 2)² + 9); L{t²e⁻³ᵗ} = 2/(s + 3)³. {{neden:  ¦ Kosinüs dönüşümünde birinci öteleme kuralıyla s kaydırması uygula ¦ Kuvvet dönüşümünde birinci öteleme kuralıyla s kaydırması uygula}}
 - **tⁿ ile çarpma**: L{tⁿf(t)} = (−1)ⁿ dⁿF/dsⁿ. Örnek: L{t sin t} = −d/ds[1/(s² + 1)] = 2s/(s² + 1)². {{neden:  ¦ Sinüs dönüşümünün s değişkenine göre türevini alıp eksiyle çarp}}
 - **Türevin dönüşümü**:
   **L{f'} = sF(s) − f(0)**,

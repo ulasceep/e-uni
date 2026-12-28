@@ -74,7 +74,7 @@ F = xyz + x'y + xyz' ifadesini sadeleştiriniz; her adımda kullanılan kuralı 
 
 ? klasik
 F = AB + A(B + C) + B(B + C) ifadesini en az literale sadeleştiriniz.
-= Açma: AB + AB + AC + BB + BC. AB + AB = AB (sabit kuvvet), BB = B. F = AB + AC + B + BC. B + AB + BC = B(1 + A + C) = B (yutma). F = B + AC. Literal sayısı 7'den 3'e indi. Puanlama: açma 3, sadeleştirme 5, sonuç 2. {{neden: Aynı terimleri sabit kuvvet kuralıyla teke indir ¦ B ortak çarpanına alıp yutma kuralını uygula ¦ Kalan terimleri birleştirerek sonucu yaz}}
+= Açma: AB + AB + AC + BB + BC. AB + AB = AB (sabit kuvvet), BB = B. F = AB + AC + B + BC. B + AB + BC = B(1 + A + C) = B (yutma). F = B + AC. Literal sayısı 8'den 3'e indi. Puanlama: açma 3, sadeleştirme 5, sonuç 2. {{neden: Aynı terimleri sabit kuvvet kuralıyla teke indir ¦ B ortak çarpanına alıp yutma kuralını uygula ¦ Kalan terimleri birleştirerek sonucu yaz}}
 > Kontrol: A = 1, B = 0, C = 1: sol 1, sağ 1 ✓.
 
 ? klasik
@@ -96,7 +96,7 @@ F = x'y'z + x'yz + xy' ifadesinin sadeleşmiş hâli hangisidir?
 ? coktan
 (x + y)(x' + z)(y + z) ifadesi neye eşittir?
 - (x + y)(y + z)
-- xz + x'y
+- xy + x'z
 * (x + y)(x' + z)
 - x + z
 - y + z

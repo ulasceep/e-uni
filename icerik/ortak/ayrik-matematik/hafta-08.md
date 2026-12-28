@@ -30,7 +30,7 @@ Bir kulüp başkanı 12 kız veya 15 erkek öğrenciden biri olarak seçilecekti
 > Ayrık kümeler: toplama kuralı.
 
 ? coktan
-Bir yılda 366 gün olabileceği düşünülürse, kaç kişilik bir grupta ikisinin aynı gün doğduğu garantidir?
+Bir yılda 366 gün olabileceği düşünülürse, ikisinin aynı gün doğduğunu garanti etmek için bir grupta en az kaç kişi olmalıdır?
 - 365
 - 366
 - 183

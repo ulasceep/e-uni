@@ -143,8 +143,8 @@ derece arttıkça salınım **büyür**. Nedeni, hata formülündeki Π(x − x�
 
 Çözümler:
 
-1. **Chebyshev düğümleri**: Düğümleri uçlarda sıklaştırmak (xₖ = cos((2k + 1)π/(2n + 2))). n = 10 için en büyük hata {{neden: -}}
-   0,109'a iner. Ancak tablo verisinde düğümleri seçme şansımız genellikle yoktur.
+1. **Chebyshev düğümleri**: Düğümleri uçlarda sıklaştırmak (xₖ = cos((2k + 1)π/(2n + 2))). n = 10 için en büyük hata
+   0,109'a iner. Ancak tablo verisinde düğümleri seçme şansımız genellikle yoktur. {{neden: -}}
 2. **Parçalı (spline) interpolasyon**: Her alt aralıkta düşük dereceli polinom kullanmak. Pratikte en çok kullanılan
    çözüm budur.
 

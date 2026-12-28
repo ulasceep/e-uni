@@ -170,7 +170,7 @@ Propanın yanma entalpisini oluşum entalpilerinden hesaplayınız: C₃H₈(g) 
 > Isıl değer (MJ/kg) yakıt karşılaştırmasında kullanılır.
 
 ? klasik
-Etanolün yanma entalpisini hesaplayınız: C₂H₅OH(s) + 3O₂ → 2CO₂ + 3H₂O(s). ΔH°_f(C₂H₅OH) = −277,7 kJ/mol (diğerleri yukarıdaki gibi). Gram başına ısıyı propanınkiyle (50,3 kJ/g) karşılaştırınız.
+Etanolün yanma entalpisini hesaplayınız: C₂H₅OH(s) + 3O₂ → 2CO₂ + 3H₂O(s). ΔH°_f(C₂H₅OH) = −277,7; ΔH°_f(CO₂) = −393,5; ΔH°_f(H₂O, s) = −285,8 kJ/mol. Gram başına ısıyı propanınkiyle (50,3 kJ/g) karşılaştırınız.
 = ΔH° = 2(−393,5) + 3(−285,8) − (−277,7) = −787,0 − 857,4 + 277,7 = −1366,7 kJ/mol. Gram başına: 1366,7/46,07 = 29,7 kJ/g. Propan gram başına yaklaşık %70 daha fazla ısı verir; etanol zaten kısmen yükseltgenmiş (O içerir) bir yakıttır. Puanlama: ΔH° 5, gram başına 3, yorum 2. {{neden: Ürünlerin oluşum entalpileri toplamından girenlerinkini çıkar ¦ Molar yanma entalpisini etanolün mol kütlesine böl}}
 > Molekülde oksijen bulunması ısıl değeri düşürür.
 

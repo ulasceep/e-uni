@@ -113,7 +113,7 @@ Pratik ipuçları:
 - **F_EF için C'ye göre moment** (EC ve BC, C'de kesişir): A_y'nin kolu 6 m, E'deki yükün kolu 3 m, EF'nin kolu 3 m (yükseklik).
   −13,33·6 + 10·3 − 3F_EF = 0 ⇒ **F_EF = −16,67 kN (C)** {{neden: Kesilen parçada C noktasına göre moment alarak diğer bilinmeyenleri ele ¦ Moment denkleminden F_EF basınç kuvvetini çek}}
 - **F_BC için E'ye göre moment** (EF ve EC, E'de kesişir):
-  −13,33·3 + 3F_BC = 0 ⇒ **F_BC = 13,33 kN (T)** {{neden: Kesilen parçada E noktasına göre moment alarak F_EF ve F_EC kuvvetlerini ele ¦ Moment denkleminden F_BC çekme kuvvetini çek}}
+  −13,33·3 + 3F_BC = 0 ⇒ **F_BC = 13,33 kN (T)** {{neden: Kesilen parçada E noktasına göre moment alıp F_BC çekme kuvvetini çek}}
 - **F_EC için ΣF_y**: 13,33 − 10 − 0,7071F_EC = 0 ⇒ **F_EC = 4,71 kN (T)** {{neden: Kesilen parçada düşey kuvvet dengesini yaz ¦ Düşey denge denkleminden F_EC çekme kuvvetini çek}}
 
 Sonuçlar düğüm yöntemiyle aynıdır; ancak yalnızca üç denklemle bulunmuştur.

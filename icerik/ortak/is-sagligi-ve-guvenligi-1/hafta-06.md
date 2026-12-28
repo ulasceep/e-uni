@@ -136,7 +136,7 @@ Bir başlangıç olayından yola çıkarak güvenlik sistemlerinin başarılı v
 > Olay ağacı tümevarımsal bir yöntemdir.
 
 ? dy
-L tipi matriste olasılığı 5, şiddeti 4 olan bir risk tolere edilemez düzeydedir.
+20-25 aralığını tolere edilemez sayan 5×5 L tipi matriste olasılığı 5, şiddeti 4 olan bir risk tolere edilemez düzeydedir.
 = doğru
 > 5 × 4 = 20; 20-25 aralığı tolere edilemez.
 

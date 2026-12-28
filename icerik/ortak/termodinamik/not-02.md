@@ -12,8 +12,8 @@ Toplam enerji E = U + KE + PE (birim kütle için e = u + V²/2 + gz).
 - **Makroskopik** enerji (KE, PE) dış referansa göre; **mikroskopik** enerji (U) maddenin iç yapısına bağlı.
 - Durağan sistemlerde (KE, PE değişimi yok) ΔE = ΔU.
 - **Akan akışkanın mekanik enerjisi** (birim kütle): **e_mek = P/ρ + V²/2 + gz**. Akış hızı ṁ ile Ė_mek = ṁ·e_mek. {{neden: -}}
-- Rüzgârın gücü: ṁ = ρVA, Ẇ = ½ṁV². Örnek: V = 10 m/s, D = 60 m, ρ = 1,25 ⇒ ṁ ≈ 35 340 kg/s, Ẇ ≈ **1767 kW** {{neden:  ¦  ¦ Çaptan dairesel alanı bulup kütlesel debi ve kinetik gücü çıkar}}
-  (%30 dönüşümle ≈ 530 kW).
+- Rüzgârın gücü: ṁ = ρVA, Ẇ = ½ṁV². Örnek: V = 10 m/s, D = 60 m, ρ = 1,25 ⇒ ṁ ≈ 35 340 kg/s, Ẇ ≈ **1767 kW**
+  (%30 dönüşümle ≈ 530 kW). {{neden:  ¦  ¦ Çaptan dairesel alanı bulup kütlesel debi ve kinetik gücü çıkar}}
 
 ## 2. Isı ile enerji aktarımı
 
@@ -53,8 +53,8 @@ Hız biçiminde: Ė_giriş − Ė_çıkış = dE_sistem/dt.
 **Verim = istenen çıktı / gerekli girdi.**
 - **Yanma/ısıtıcı verimi**: η = yararlı ısı / yakıtın (veya elektriğin) enerjisi.
 - **Motor verimi**: η_motor = Ẇ_mil / Ẇ_elektrik. **Jeneratör**: η_jen = Ẇ_elektrik / Ẇ_mil. {{neden: -}}
-- **Pompa/fan verimi**: η_pompa = ΔĖ_mek,akışkan / Ẇ_mil. Örnek: 50 L/s suya 300 kPa basınç artışı ⇒ ΔĖ = 0,05·300 = 15 kW; {{neden:  ¦ Debiyi metreküp bölü saniyeye çevirip basınç artışıyla çarp}}
-  mil gücü 20 kW ⇒ η = **0,75**. {{neden:  ¦ Akışkana aktarılan gücü mil gücüne böl}}
+- **Pompa/fan verimi**: η_pompa = ΔĖ_mek,akışkan / Ẇ_mil. Örnek: 50 L/s suya 300 kPa basınç artışı ⇒ ΔĖ = 0,05·300 = 15 kW;
+  mil gücü 20 kW ⇒ η = **0,75**. {{neden:  ¦ Debiyi metreküp bölü saniyeye çevirip basınç artışıyla çarp ¦ Akışkana aktarılan gücü mil gücüne böl}}
 - **Türbin verimi**: η_türbin = Ẇ_mil / |ΔĖ_mek,akışkan|.
 - **Toplam verim**: çarpımdır. η_türbin = 0,85, η_jen = 0,95 ⇒ η_toplam ≈ **0,81**. {{neden:  ¦ Türbin ve jeneratör verimlerini birbiriyle çarp}}
 - **Hidroelektrik**: Ẇ = η·ρ·g·h·V̇. h = 70 m, V̇ = 1,5 m³/s, η = 0,80 ⇒ ≈ **824 kW**. {{neden:  ¦  ¦ Su yoğunluğu ve verilenleri hidroelektrik güç formülünde yerine koy}}

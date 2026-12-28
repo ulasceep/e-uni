@@ -140,7 +140,7 @@ En büyük güç aktarımı koşulunda (R = r) pilin verimi %50'dir.
 > Ortak koldaki direnç her iki halka denkleminde de yer alır.
 
 ? klasik
-Önceki sorudaki devre (ε₁ = 12 V, R₁ = 2 Ω; ε₂ = 6 V, R₃ = 6 Ω; R₂ = 4 Ω; I₁ = 24/11 A, I₂ = −3/11 A, I₃ = 21/11 A) için her pilin verdiği veya aldığı gücü ve dirençlerde harcanan toplam gücü hesaplayarak enerji korunumunu doğrulayınız.
+İki pilli bir devrede bir kolda ε₁ = 12 V ile R₁ = 2 Ω, ikinci kolda ε₂ = 6 V ile R₃ = 6 Ω, ortak kolda R₂ = 4 Ω vardır; pillerin + uçları aynı düğüme bakar. Kol akımları I₁ = 24/11 A, I₂ = −3/11 A, I₃ = 21/11 A'dır. Her pilin verdiği veya aldığı gücü ve dirençlerde harcanan toplam gücü hesaplayarak enerji korunumunu doğrulayınız.
 = ε₁ verir: 12 · 24/11 = 288/11 ≈ 26,18 W. ε₂'den geçen akım ters yönde (pil şarj oluyor): alınan güç 6 · 3/11 = 18/11 ≈ 1,64 W. Dirençler: 2(24/11)² + 6(3/11)² + 4(21/11)² = (1152 + 54 + 1764)/121 = 2970/121 = 270/11 ≈ 24,55 W. Denge: 26,18 = 1,64 + 24,55 ✓. Puanlama: pil güçleri 4, direnç güçleri 4, doğrulama 2.
 > Güç dengesi, Kirchhoff çözümünün doğruluğunu kontrol etmenin güvenilir bir yoludur.
 
@@ -162,13 +162,13 @@ Kenar uzunluğu boyunca 12 özdeş R direncinden yapılmış bir küpte karşıt
 ## zor
 
 ? coktan
-ε₁ = 12 V, R₁ = 2 Ω; ε₂ = 6 V, R₃ = 6 Ω; ortak R₂ = 4 Ω devresinde ortak koldan geçen akım nedir?
+ε₁ = 12 V ile R₁ = 2 Ω bir kolda, ε₂ = 6 V ile R₃ = 6 Ω ikinci kolda, R₂ = 4 Ω ortak koldadır; iki pilin + ucu aynı düğüme bakar. Ortak koldan geçen akım nedir?
 * 21/11 A
 - 1,5 A
 - 24/11 A
 - 3/11 A
 - 2 A
-> I₃ = I₁ + I₂. {{neden: Düğümde Kirchhoff akım yasasını uygula}}
+> Düğüm gerilimi V = (12/2 + 6/6)/(1/2 + 1/6 + 1/4) = 84/11 V ⇒ I₃ = V/4 = 21/11 A. {{neden: Düğümde akımların toplamını sıfırlayıp düğüm gerilimini çek ¦ Ohm yasasıyla ortak koldaki akımı bul}}
 
 ? coktan
 Akü (ε = 12,6 V, r = 0,02 Ω) 150 A verirken uç gerilimi nedir?

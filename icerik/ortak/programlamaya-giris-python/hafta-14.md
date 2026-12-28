@@ -68,12 +68,29 @@ Dosyadan okunan sayılar otomatik olarak int tipine dönüştürülür.
 
 ? klasik
 "notlar.txt" dosyasına üç öğrencinin adını ve notunu ("Ali 70", "Ayse 90", "Can 50") her satıra bir kayıt olacak şekilde with kullanarak yazan programı yazınız.
-= with open("notlar.txt", "w", encoding="utf-8") as f: f.write("Ali 70\n"); f.write("Ayse 90\n"); f.write("Can 50\n"). Puanlama: with ve kip 4, write ve \n 4, encoding 2.
+=
+```python
+with open("notlar.txt", "w", encoding="utf-8") as f:
+    f.write("Ali 70\n")
+    f.write("Ayse 90\n")
+    f.write("Can 50\n")
+```
+Puanlama: with ve kip 4, write ve \n 4, encoding 2.
 > Liste kullanılabilir: for ad, n in kayitlar: f.write(f"{ad} {n}\n").
 
 ? klasik
 "notlar.txt" dosyasındaki ("ad not" satırları) kayıtları okuyup öğrenci sayısını ve ortalamayı yazan programı yazınız. Ali 70, Ayse 90, Can 50 için sonucu veriniz.
-= toplam = adet = 0; with open("notlar.txt", encoding="utf-8") as f: for satir in f: ad, n = satir.split(); toplam += int(n); adet += 1. print(adet, toplam / adet) → 3 70.0. Puanlama: with 2, satır döngüsü 3, split ve int 3, sonuç 2.
+=
+```python
+toplam = adet = 0
+with open("notlar.txt", encoding="utf-8") as f:
+    for satir in f:
+        ad, n = satir.split()
+        toplam += int(n)
+        adet += 1
+print(adet, toplam / adet)
+```
+→ 3 70.0. Puanlama: with 2, satır döngüsü 3, split ve int 3, sonuç 2.
 > split() satır sonundaki \n'yi de ayırıcı olarak kabul eder.
 
 ? klasik
@@ -88,12 +105,27 @@ Dosyada "Ali 70\nAyse 90\nCan 50\n" varken read(), readline() ve readlines() met
 
 ? klasik
 Kullanıcıdan alınan bir cümleyi "gunluk.txt" dosyasının sonuna, eski kayıtları silmeden ekleyen programı yazınız.
-= s = input(); with open("gunluk.txt", "a", encoding="utf-8") as f: f.write(s + "\n"). Puanlama: input 2, "a" kipi 4, \n 2, with 2.
+=
+```python
+s = input()
+with open("gunluk.txt", "a", encoding="utf-8") as f:
+    f.write(s + "\n")
+```
+Puanlama: input 2, "a" kipi 4, \n 2, with 2.
 > Her çalıştırmada yeni satır sona eklenir.
 
 ? klasik
 Dosya işlemlerinde FileNotFoundError hatasını yakalayan, dosya varsa satır sayısını yazan programı yazınız.
-= ad = input(); try: with open(ad, encoding="utf-8") as f: print(len(f.readlines())) except FileNotFoundError: print("Dosya bulunamadı"). Puanlama: try/except 4, with 2, satır sayısı 3, mesaj 1.
+=
+```python
+ad = input()
+try:
+    with open(ad, encoding="utf-8") as f:
+        print(len(f.readlines()))
+except FileNotFoundError:
+    print("Dosya bulunamadı")
+```
+Puanlama: try/except 4, with 2, satır sayısı 3, mesaj 1.
 > Dosya işlemleri dış koşullara bağlı olduğundan hata yönetimi önemlidir.
 
 ## orta
@@ -164,32 +196,87 @@ Bir dosya "x" kipiyle açılmak istendiğinde dosya zaten varsa FileExistsError 
 
 ? klasik
 Bir metin dosyasının satır, kelime ve karakter sayısını bulan programı yazınız.
-= with open(ad, encoding="utf-8") as f: s = f.read(); print(len(s.splitlines()), len(s.split()), len(s)). Puanlama: read 2, satır 3, kelime 3, karakter 2.
+=
+```python
+with open(ad, encoding="utf-8") as f:
+    s = f.read()
+    print(len(s.splitlines()), len(s.split()), len(s))
+```
+Puanlama: read 2, satır 3, kelime 3, karakter 2.
 > Bu program Unix'teki wc komutunun yaptığı işi yapar.
 
 ? klasik
 "kaynak.txt" dosyasını "hedef.txt" dosyasına küçük harfleri büyük harfe çevirerek kopyalayan programı tek bir with ifadesiyle yazınız. Kaynakta "merhaba\ndunya\n" varsa hedefin içeriğini veriniz.
-= with open("kaynak.txt", encoding="utf-8") as a, open("hedef.txt", "w", encoding="utf-8") as b: b.write(a.read().upper()). Hedef: "MERHABA\nDUNYA\n". Puanlama: iki dosya 4, dönüşüm 3, sonuç 3.
+=
+```python
+with open("kaynak.txt", encoding="utf-8") as a, open("hedef.txt", "w", encoding="utf-8") as b:
+    b.write(a.read().upper())
+```
+Hedef: "MERHABA\nDUNYA\n". Puanlama: iki dosya 4, dönüşüm 3, sonuç 3.
 > Büyük dosyalarda satır satır kopyalamak bellek açısından daha uygundur.
 
 ? klasik
 Bir dosyadaki sayıları (boşluk veya satırla ayrılmış) okuyup toplamını, ortalamasını ve en büyüğünü bulan programı yazınız; dosya boşsa uygun mesaj veriniz. "1 4 9 16 25" için sonuçları veriniz.
-= with open(ad) as f: L = [int(x) for x in f.read().split()]; if not L: print("Dosya boş") else: print(sum(L), sum(L) / len(L), max(L)) → 55 11.0 25. Puanlama: okuma ve dönüşüm 4, istatistikler 3, boş dosya 3.
+=
+```python
+with open(ad) as f:
+    L = [int(x) for x in f.read().split()]
+    if not L:
+        print("Dosya boş")
+    else:
+        print(sum(L), sum(L) / len(L), max(L))
+```
+→ 55 11.0 25. Puanlama: okuma ve dönüşüm 4, istatistikler 3, boş dosya 3.
 > Boş dosyada len(L) = 0 olduğundan bölme yapılmamalıdır.
 
 ? klasik
 Öğrenci kayıtlarını (ad, no, ortalama) içeren bir listeyi "kayit.txt" dosyasına her satıra bir kayıt yazan ve tekrar okuyup sözlük listesine çeviren iki fonksiyon yazınız.
-= def kaydet(L): with open("kayit.txt", "w", encoding="utf-8") as f: for o in L: f.write(f"{o['ad']} {o['no']} {o['ort']}\n"). def yukle(): sonuc = []; with open("kayit.txt", encoding="utf-8") as f: for s in f: ad, no, ort = s.split(); sonuc.append({"ad": ad, "no": int(no), "ort": float(ort)}); return sonuc. Puanlama: kaydet 4, yukle 4, tip dönüşümleri 2.
+=
+```python
+def kaydet(L):
+    with open("kayit.txt", "w", encoding="utf-8") as f:
+        for o in L:
+            f.write(f"{o['ad']} {o['no']} {o['ort']}\n")
+
+def yukle():
+    sonuc = []
+    with open("kayit.txt", encoding="utf-8") as f:
+        for s in f:
+            ad, no, ort = s.split()
+            sonuc.append({"ad": ad, "no": int(no), "ort": float(ort)})
+    return sonuc
+```
+Puanlama: kaydet 4, yukle 4, tip dönüşümleri 2.
 > Okurken her alan uygun tipe çevrilmelidir.
 
 ? klasik
 "urunler.csv" dosyasında her satır "urun,adet,birimFiyat" biçimindedir. Toplam tutarı hesaplayan programı (a) split ile, (b) csv modülüyle yazınız. "kalem,3,12.50" ve "defter,2,40.00" için sonucu veriniz.
-= (a) for s in f: u, a, p = s.strip().split(","); t += int(a) * float(p). (b) import csv; for u, a, p in csv.reader(f): t += int(a) * float(p). Sonuç: 37.5 + 80.0 = 117.5. Puanlama: (a) 4, (b) 4, sonuç 2.
+= (a)
+```python
+for s in f:
+    u, a, p = s.strip().split(",")
+    t += int(a) * float(p)
+```
+(b)
+```python
+import csv
+for u, a, p in csv.reader(f):
+    t += int(a) * float(p)
+```
+Sonuç: 37.5 + 80.0 = 117.5. Puanlama: (a) 4, (b) 4, sonuç 2.
 > csv modülü tırnak içindeki virgülleri de doğru işler.
 
 ? klasik
 1'den 10'a kadar sayıların karelerini her satıra bir sayı olacak şekilde "kareler.txt" dosyasına yazan, ardından dosyayı okuyup toplamı hesaplayan programı yazınız.
-= with open("kareler.txt", "w") as f: for i in range(1, 11): f.write(f"{i * i}\n"). with open("kareler.txt") as f: print(sum(int(s) for s in f)) → 385. Puanlama: yazma 4, okuma ve toplama 4, sonuç 2.
+=
+```python
+with open("kareler.txt", "w") as f:
+    for i in range(1, 11):
+        f.write(f"{i * i}\n")
+with open("kareler.txt") as f:
+    print(sum(int(s) for s in f))
+```
+→ 385. Puanlama: yazma 4, okuma ve toplama 4, sonuç 2.
 > int(" 9\n") gibi baştaki/sondaki boşluklar int tarafından yok sayılır.
 
 ## zor
@@ -255,12 +342,32 @@ Bir dosyayı "a+" kipinde açmak, dosya yoksa oluşturur ve yazılanları sona e
 
 ? klasik
 Bir not dosyasını ("ad not" satırları) okuyup ortalamanın üstündeki öğrencileri "basarili.txt" dosyasına yazan programı yazınız. Neden verilerin önce bir listeye okunması gerektiğini açıklayınız.
-= with open("notlar.txt", encoding="utf-8") as f: kayitlar = [(a, int(n)) for a, n in (s.split() for s in f)]. ort = sum(n for _, n in kayitlar) / len(kayitlar). with open("basarili.txt", "w", encoding="utf-8") as g: for a, n in kayitlar: if n > ort: g.write(f"{a} {n}\n"). Ortalama tüm veriler okunmadan bilinemez; ikinci geçiş için veriler bellekte tutulmalıdır (veya dosya iki kez okunur). Puanlama: okuma 3, ortalama 2, yazma 3, açıklama 2.
+=
+```python
+with open("notlar.txt", encoding="utf-8") as f:
+    kayitlar = [(a, int(n)) for a, n in (s.split() for s in f)]
+ort = sum(n for _, n in kayitlar) / len(kayitlar)
+with open("basarili.txt", "w", encoding="utf-8") as g:
+    for a, n in kayitlar:
+        if n > ort:
+            g.write(f"{a} {n}\n")
+```
+Ortalama tüm veriler okunmadan bilinemez; ikinci geçiş için veriler bellekte tutulmalıdır (veya dosya iki kez okunur). Puanlama: okuma 3, ortalama 2, yazma 3, açıklama 2.
 > Ali 70, Ayse 90, Can 50 için ortalama 70; yalnızca Ayse yazılır.
 
 ? klasik
 Bir log dosyasında her satır "SEVİYE: mesaj" biçimindedir (ör. "HATA: disk dolu", "BILGI: başladı"). Her seviyenin kaç kez geçtiğini sözlükle sayan ve en sık seviyeyi yazan programı yazınız.
-= sayac = {}; with open("log.txt", encoding="utf-8") as f: for s in f: if ":" in s: sev = s.split(":", 1)[0].strip(); sayac[sev] = sayac.get(sev, 0) + 1. print(sayac, max(sayac, key=sayac.get)). Puanlama: satır gezme 2, split(":", 1) 3, sözlükle sayma 3, en sık 2.
+=
+```python
+sayac = {}
+with open("log.txt", encoding="utf-8") as f:
+    for s in f:
+        if ":" in s:
+            sev = s.split(":", 1)[0].strip()
+            sayac[sev] = sayac.get(sev, 0) + 1
+print(sayac, max(sayac, key=sayac.get))
+```
+Puanlama: satır gezme 2, split(":", 1) 3, sözlükle sayma 3, en sık 2.
 > split(":", 1) mesajın içinde ":" olsa bile yalnızca ilk iki noktadan böler.
 
 ? klasik
@@ -278,7 +385,17 @@ print(f(d))
 
 ? klasik
 Final tekrarı: Kullanıcıdan N ve N tane sayı alıp listeye koyan, listeyi sıralayan, medyanı hesaplayan ve sıralı listeyi "sirali.txt" dosyasına her satıra bir sayı yazan programı yazınız. [7, 1, 9, 3, 5] için medyanı veriniz.
-= n = int(input()); L = [int(input()) for _ in range(n)]; L.sort(); med = L[n // 2] if n % 2 else (L[n // 2 - 1] + L[n // 2]) / 2; print(med); with open("sirali.txt", "w") as f: f.write("\n".join(map(str, L)) + "\n"). [7, 1, 9, 3, 5] → [1, 3, 5, 7, 9], medyan 5. Puanlama: okuma 2, sıralama 2, medyan (tek/çift) 3, dosya 3.
+=
+```python
+n = int(input())
+L = [int(input()) for _ in range(n)]
+L.sort()
+med = L[n // 2] if n % 2 else (L[n // 2 - 1] + L[n // 2]) / 2
+print(med)
+with open("sirali.txt", "w") as f:
+    f.write("\n".join(map(str, L)) + "\n")
+```
+[7, 1, 9, 3, 5] → [1, 3, 5, 7, 9], medyan 5. Puanlama: okuma 2, sıralama 2, medyan (tek/çift) 3, dosya 3.
 > Çift sayıda elemanda medyan ortadaki iki değerin ortalamasıdır.
 
 ? klasik
@@ -290,12 +407,29 @@ for satir in f:
     toplam += satir
 print("Ortalama: " + toplam / len(f))
 ```
-= 1) Okumak için "r" kipi gerekir ("w" dosyayı siler). 2) with kullanılmamış/dosya kapatılmamış. 3) satir str'dir: int(satir) gerekir. 4) len(f) geçersiz; sayılar sayılmalı (adet değişkeni). 5) str ile sayı + ile birleştirilemez: f-string kullanılmalı. Düzeltilmiş: toplam = adet = 0; with open("sayi.txt") as f: for s in f: toplam += int(s); adet += 1; print(f"Ortalama: {toplam / adet}"). Puanlama: her hata 2.
+= 1) Okumak için "r" kipi gerekir ("w" dosyayı siler). 2) with kullanılmamış/dosya kapatılmamış. 3) satir str'dir: int(satir) gerekir. 4) len(f) geçersiz; sayılar sayılmalı (adet değişkeni). 5) str ile sayı + ile birleştirilemez: f-string kullanılmalı. Düzeltilmiş:
+```python
+toplam = adet = 0
+with open("sayi.txt") as f:
+    for s in f:
+        toplam += int(s)
+        adet += 1
+print(f"Ortalama: {toplam / adet}")
+```
+Puanlama: her hata 2.
 > Bu kısa programda dönemin en sık yapılan beş hatası bir arada bulunuyor.
 
 ? klasik
 Final tekrarı: Bir sözlük listesi (ürün adı, stok, fiyat) üzerinde liste üreteçleri kullanarak stokta olmayan ürünlerin adlarını, toplam stok değerini (stok · fiyat) bulan ve sonucu "rapor.txt" dosyasına yazan programı yazınız.
-= tukenen = [u["ad"] for u in urunler if u["stok"] == 0]; deger = sum(u["stok"] * u["fiyat"] for u in urunler); with open("rapor.txt", "w", encoding="utf-8") as f: f.write(f"Tükenen: {', '.join(tukenen)}\n"); f.write(f"Stok değeri: {deger:.2f} TL\n"). Puanlama: tükenen listesi 3, toplam 3, dosyaya yazma 3, biçim 1.
+=
+```python
+tukenen = [u["ad"] for u in urunler if u["stok"] == 0]
+deger = sum(u["stok"] * u["fiyat"] for u in urunler)
+with open("rapor.txt", "w", encoding="utf-8") as f:
+    f.write(f"Tükenen: {', '.join(tukenen)}\n")
+    f.write(f"Stok değeri: {deger:.2f} TL\n")
+```
+Puanlama: tükenen listesi 3, toplam 3, dosyaya yazma 3, biçim 1.
 > Sözlük, liste üreteci, f-string ve dosya bir arada kullanılmıştır.
 
 ? klasik
@@ -307,5 +441,16 @@ Final tekrarı: Python'da dönem boyunca karşılaşılan üç "beklenmedik payl
 
 ? klasik
 Bir dosyadaki boş satırları atlayarak dolu satırları numaralandırıp "numarali.txt" dosyasına "1: satır" biçiminde yazan programı yazınız. Kaynakta "elma\n\narmut\n" varsa hedefin içeriğini veriniz.
-= with open("kaynak.txt", encoding="utf-8") as a, open("numarali.txt", "w", encoding="utf-8") as b: n = 0; for s in a: s = s.strip(); if not s: continue; n += 1; b.write(f"{n}: {s}\n"). Hedef: "1: elma\n2: armut\n". Puanlama: strip ve boş satır kontrolü 4, sayaç 2, biçimli yazma 3, sonuç 1.
+=
+```python
+with open("kaynak.txt", encoding="utf-8") as a, open("numarali.txt", "w", encoding="utf-8") as b:
+    n = 0
+    for s in a:
+        s = s.strip()
+        if not s:
+            continue
+        n += 1
+        b.write(f"{n}: {s}\n")
+```
+Hedef: "1: elma\n2: armut\n". Puanlama: strip ve boş satır kontrolü 4, sayaç 2, biçimli yazma 3, sonuç 1.
 > Boş satırı strip sonrası boş string olmasından anlarız.

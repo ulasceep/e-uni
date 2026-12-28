@@ -227,7 +227,7 @@ C dilinde `!(a > 0 && b > 0)` ifadesinin De Morgan ile denki hangisidir?
 
 ? coktan
 p: "Sınavı geçtim", q: "Ödevi yaptım" olsun. "Ödevi yapmadıysam sınavı geçemem" cümlesinin sembolik gösterimi hangisidir?
-- p → q
+- p ∨ q
 * ¬q → ¬p
 - q → p
 - ¬p → ¬q

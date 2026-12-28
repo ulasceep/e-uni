@@ -68,12 +68,39 @@ fgetc fonksiyonu dosya sonuna ulaşıldığında EOF değerini döndürür.
 
 ? klasik
 "notlar.txt" dosyasını yazma kipinde açıp üç öğrencinin adını ve notunu ("Ali 70", "Ayse 90", "Can 50") her satıra bir öğrenci gelecek şekilde yazan programı yazınız; dosyanın açılıp açılmadığını kontrol ediniz.
-= FILE *f = fopen("notlar.txt", "w"); if (f == NULL) { printf("Acilamadi\n"); return 1; } fprintf(f, "Ali 70\n"); fprintf(f, "Ayse 90\n"); fprintf(f, "Can 50\n"); fclose(f); Puanlama: fopen 2, NULL kontrolü 3, fprintf 3, fclose 2.
+=
+```c
+FILE *f = fopen("notlar.txt", "w");
+if (f == NULL) {
+    printf("Acilamadi\n");
+    return 1;
+}
+fprintf(f, "Ali 70\n");
+fprintf(f, "Ayse 90\n");
+fprintf(f, "Can 50\n");
+fclose(f);
+```
+Puanlama: fopen 2, NULL kontrolü 3, fprintf 3, fclose 2.
 > Kontrol, olmayan klasör veya izin sorunlarında programın çökmesini önler.
 
 ? klasik
 "notlar.txt" dosyasındaki (her satırda ad ve not) kayıtları okuyup öğrenci sayısını ve not ortalamasını yazan programı yazınız. Ali 70, Ayse 90, Can 50 için sonucu veriniz.
-= FILE *f = fopen("notlar.txt", "r"); if (!f) return 1; char ad[20]; int n, top = 0, say = 0; while (fscanf(f, "%19s %d", ad, &n) == 2) { top += n; say++; } fclose(f); if (say) printf("%d %.2f\n", say, (double)top / say); ⇒ 3 öğrenci, ortalama 70.00. Puanlama: açma ve kontrol 2, fscanf döngüsü 4, ortalama 2, sonuç 2.
+=
+```c
+FILE *f = fopen("notlar.txt", "r");
+if (!f)
+    return 1;
+char ad[20];
+int n, top = 0, say = 0;
+while (fscanf(f, "%19s %d", ad, &n) == 2) {
+    top += n;
+    say++;
+}
+fclose(f);
+if (say)
+    printf("%d %.2f\n", say, (double)top / say);
+```
+⇒ 3 öğrenci, ortalama 70.00. Puanlama: açma ve kontrol 2, fscanf döngüsü 4, ortalama 2, sonuç 2.
 > fscanf'in dönüş değeri, kaç değerin başarıyla okunduğunu gösterir.
 
 ? klasik
@@ -83,12 +110,34 @@ fgetc fonksiyonu dosya sonuna ulaşıldığında EOF değerini döndürür.
 
 ? klasik
 Bir dosyadaki satır sayısını fgets ile sayan programı yazınız.
-= FILE *f = fopen("veri.txt", "r"); if (!f) return 1; char s[256]; int n = 0; while (fgets(s, sizeof(s), f) != NULL) n++; fclose(f); printf("%d\n", n); Puanlama: açma/kontrol 2, döngü 5, kapatma 1, çıktı 2.
+=
+```c
+FILE *f = fopen("veri.txt", "r");
+if (!f)
+    return 1;
+char s[256];
+int n = 0;
+while (fgets(s, sizeof(s), f) != NULL)
+    n++;
+fclose(f);
+printf("%d\n", n);
+```
+Puanlama: açma/kontrol 2, döngü 5, kapatma 1, çıktı 2.
 > 255 karakterden uzun satırlar birden fazla fgets çağrısında okunacağından bu yöntem kısa satırlar içindir; kesin sayım için '\n' karakterleri sayılır.
 
 ? klasik
 Kullanıcıdan alınan bir cümleyi "gunluk.txt" dosyasının sonuna, eski kayıtları silmeden ekleyen programı yazınız.
-= char s[200]; fgets(s, sizeof(s), stdin); FILE *f = fopen("gunluk.txt", "a"); if (!f) return 1; fputs(s, f); fclose(f); Puanlama: girdi 2, "a" kipi 4, yazma 2, kapatma ve kontrol 2.
+=
+```c
+char s[200];
+fgets(s, sizeof(s), stdin);
+FILE *f = fopen("gunluk.txt", "a");
+if (!f)
+    return 1;
+fputs(s, f);
+fclose(f);
+```
+Puanlama: girdi 2, "a" kipi 4, yazma 2, kapatma ve kontrol 2.
 > fgets satır sonunu da okuduğu için her kayıt ayrı satıra yazılır.
 
 ? klasik
@@ -164,27 +213,98 @@ Metin dosyaları ikili dosyalardan genellikle daha küçüktür ve daha hızlı 
 
 ? klasik
 Bir metin dosyasının karakter sayısını, satır sayısını ve kelime sayısını (boşluk, sekme veya yeni satırla ayrılmış) fgetc ile tek geçişte sayan programı yazınız.
-= int c, kar = 0, sat = 0, kel = 0, ic = 0; while ((c = fgetc(f)) != EOF) { kar++; if (c == '\n') sat++; if (isspace(c)) ic = 0; else if (!ic) { ic = 1; kel++; } } printf("%d %d %d\n", sat, kel, kar); Puanlama: karakter 2, satır 2, kelime (durum değişkeni) 4, int c ve EOF 2.
+=
+```c
+int c, kar = 0, sat = 0, kel = 0, ic = 0;
+while ((c = fgetc(f)) != EOF) {
+    kar++;
+    if (c == '\n')
+        sat++;
+    if (isspace(c))
+        ic = 0;
+    else if (!ic) {
+        ic = 1;
+        kel++;
+    }
+}
+printf("%d %d %d\n", sat, kel, kar);
+```
+Puanlama: karakter 2, satır 2, kelime (durum değişkeni) 4, int c ve EOF 2.
 > Bu program Unix'teki wc komutunun yaptığı işi yapar.
 
 ? klasik
 "kaynak.txt" dosyasını "hedef.txt" dosyasına küçük harfleri büyük harfe çevirerek kopyalayan programı yazınız. Kaynakta "merhaba\ndunya\n" varsa hedefin içeriğini veriniz.
-= FILE *in = fopen("kaynak.txt", "r"), *out = fopen("hedef.txt", "w"); if (!in || !out) return 1; int c; while ((c = fgetc(in)) != EOF) fputc(toupper(c), out); fclose(in); fclose(out); Hedef: "MERHABA\nDUNYA\n". Puanlama: iki dosya ve kontrol 3, döngü 4, dönüştürme 2, kapatma 1.
+=
+```c
+FILE *in = fopen("kaynak.txt", "r"), *out = fopen("hedef.txt", "w");
+if (!in || !out)
+    return 1;
+int c;
+while ((c = fgetc(in)) != EOF)
+    fputc(toupper(c), out);
+fclose(in);
+fclose(out);
+```
+Hedef: "MERHABA\nDUNYA\n". Puanlama: iki dosya ve kontrol 3, döngü 4, dönüştürme 2, kapatma 1.
 > Dosyalar okunurken dönüştürülerek başka dosyaya yazılabilir.
 
 ? klasik
 Bir dosyadaki tam sayıları (boşlukla ayrılmış) okuyup toplamını, ortalamasını ve en büyüğünü bulan programı yazınız. "1 4 9 16 25" için sonuçları veriniz. Dosya boşsa ne yapılmalıdır?
-= int x, s = 0, n = 0, mx; while (fscanf(f, "%d", &x) == 1) { s += x; if (n == 0 || x > mx) mx = x; n++; } if (n == 0) printf("Dosya bos\n"); else printf("%d %.2f %d\n", s, (double)s / n, mx); ⇒ 55, 11.00, 25. Puanlama: okuma döngüsü 3, toplam/ortalama 3, en büyük 2, boş dosya 2.
+=
+```c
+int x, s = 0, n = 0, mx;
+while (fscanf(f, "%d", &x) == 1) {
+    s += x;
+    if (n == 0 || x > mx)
+        mx = x;
+    n++;
+}
+if (n == 0)
+    printf("Dosya bos\n");
+else
+    printf("%d %.2f %d\n", s, (double)s / n, mx);
+```
+⇒ 55, 11.00, 25. Puanlama: okuma döngüsü 3, toplam/ortalama 3, en büyük 2, boş dosya 2.
 > Boş dosyada n = 0 olduğundan sıfıra bölme önlenmelidir.
 
 ? klasik
 Ogrenci yapısı (ad, no, ort) dizisini "kayit.txt" dosyasına her satıra bir öğrenci yazacak şekilde kaydeden ve tekrar diziye okuyan iki fonksiyon yazınız.
-= void kaydet(const Ogrenci *s, int n) { FILE *f = fopen("kayit.txt", "w"); if (!f) return; for (int i = 0; i < n; i++) fprintf(f, "%s %d %.2f\n", s[i].ad, s[i].no, s[i].ort); fclose(f); } int yukle(Ogrenci *s, int max) { FILE *f = fopen("kayit.txt", "r"); if (!f) return 0; int n = 0; while (n < max && fscanf(f, "%19s %d %lf", s[n].ad, &s[n].no, &s[n].ort) == 3) n++; fclose(f); return n; } Puanlama: kaydet 4, yukle 4, sınır ve kontroller 2.
+=
+```c
+void kaydet(const Ogrenci *s, int n) {
+    FILE *f = fopen("kayit.txt", "w");
+    if (!f)
+        return;
+    for (int i = 0; i < n; i++)
+        fprintf(f, "%s %d %.2f\n", s[i].ad, s[i].no, s[i].ort);
+    fclose(f);
+}
+int yukle(Ogrenci *s, int max) {
+    FILE *f = fopen("kayit.txt", "r");
+    if (!f)
+        return 0;
+    int n = 0;
+    while (n < max && fscanf(f, "%19s %d %lf", s[n].ad, &s[n].no, &s[n].ort) == 3)
+        n++;
+    fclose(f);
+    return n;
+}
+```
+Puanlama: kaydet 4, yukle 4, sınır ve kontroller 2.
 > Okurken dizinin kapasitesi (max) aşılmamalıdır; double için %lf kullanılır.
 
 ? klasik
 Bir dosyada belirli bir kelimenin (ör. "hata") kaç satırda geçtiğini bulan programı fgets ve strstr kullanarak yazınız.
-= char s[256]; int n = 0; while (fgets(s, sizeof(s), f)) if (strstr(s, "hata") != NULL) n++; printf("%d\n", n); Puanlama: satır döngüsü 4, strstr 4, sayaç ve çıktı 2.
+=
+```c
+char s[256];
+int n = 0;
+while (fgets(s, sizeof(s), f))
+    if (strstr(s, "hata") != NULL)
+        n++;
+printf("%d\n", n);
+```
+Puanlama: satır döngüsü 4, strstr 4, sayaç ve çıktı 2.
 > Bir satırda kelime birden çok kez geçse de bu kod satırı bir kez sayar.
 
 ? klasik
@@ -259,12 +379,38 @@ Bir dosya hem okuma hem yazma için "r+" kipiyle açılabilir; bu kipte dosya yo
 
 ? klasik
 Bir sınıfın not dosyasını ("ad not" satırları) okuyup ortalamanın üstündeki öğrencileri "basarili.txt" dosyasına yazan programı yazınız (en fazla 100 öğrenci). Neden verilerin önce bir diziye okunması gerektiğini açıklayınız.
-= typedef struct { char ad[20]; int n; } K; K k[100]; int say = 0, top = 0; while (say < 100 && fscanf(f, "%19s %d", k[say].ad, &k[say].n) == 2) top += k[say++].n; double ort = (double)top / say; FILE *o = fopen("basarili.txt", "w"); for (int i = 0; i < say; i++) if (k[i].n > ort) fprintf(o, "%s %d\n", k[i].ad, k[i].n); fclose(o); Ortalama ancak tüm veriler okunduktan sonra bilinir; ikinci geçiş için veriler bellekte tutulmalıdır (ya da dosya iki kez okunur). Puanlama: okuma 3, ortalama 2, yazma 3, açıklama 2.
+=
+```c
+typedef struct {
+    char ad[20];
+    int n;
+} K;
+K k[100];
+int say = 0, top = 0;
+while (say < 100 && fscanf(f, "%19s %d", k[say].ad, &k[say].n) == 2)
+    top += k[say++].n;
+double ort = (double)top / say;
+FILE *o = fopen("basarili.txt", "w");
+for (int i = 0; i < say; i++)
+    if (k[i].n > ort)
+        fprintf(o, "%s %d\n", k[i].ad, k[i].n);
+fclose(o);
+```
+Ortalama ancak tüm veriler okunduktan sonra bilinir; ikinci geçiş için veriler bellekte tutulmalıdır (ya da dosya iki kez okunur). Puanlama: okuma 3, ortalama 2, yazma 3, açıklama 2.
 > rewind(f) ile dosya başa sarılıp ikinci kez okunabilir.
 
 ? klasik
 Bir CSV dosyasında her satır "urun,adet,birimFiyat" biçimindedir (ör. "kalem,3,12.50"). Tüm ürünlerin toplam tutarını hesaplayan programı yazınız. "kalem,3,12.50" ve "defter,2,40.00" satırları için sonucu veriniz.
-= char ad[30]; int adet; double fiyat, toplam = 0; while (fscanf(f, "%29[^,],%d,%lf\n", ad, &adet, &fiyat) == 3) toplam += adet * fiyat; printf("%.2f\n", toplam); ⇒ 37.50 + 80.00 = 117.50. Puanlama: biçim dizisi (%[^,]) 4, döngü 3, hesap 2, sonuç 1.
+=
+```c
+char ad[30];
+int adet;
+double fiyat, toplam = 0;
+while (fscanf(f, "%29[^,],%d,%lf\n", ad, &adet, &fiyat) == 3)
+    toplam += adet * fiyat;
+printf("%.2f\n", toplam);
+```
+⇒ 37.50 + 80.00 = 117.50. Puanlama: biçim dizisi (%[^,]) 4, döngü 3, hesap 2, sonuç 1.
 > %[^,] virgüle kadar olan karakterleri okur; böylece boşluklu ürün adları da okunabilir.
 
 ? klasik
@@ -279,12 +425,19 @@ int main(void) {
     printf("%d\n", f(d, 5));
 }
 ```
-= f, dizinin son n elemanındaki çift sayıların toplamını özyinelemeli hesaplar: 2 + 6 + 8 = 16. Çıktı: 16. Puanlama: fonksiyonun amacı 4, özyineleme izlemesi 4, sonuç 2.
+= f, dizinin ilk n elemanındaki çift sayıların toplamını özyinelemeli hesaplar (sondan başlayarak): 2 + 6 + 8 = 16. Çıktı: 16. Puanlama: fonksiyonun amacı 4, özyineleme izlemesi 4, sonuç 2.
 > Dizi, işaretçi ve özyineleme birlikte kullanılmıştır.
 
 ? klasik
 Final tekrarı: Kullanıcıdan N (≤ 50) ve N tane tam sayı okuyup bunları bir diziye alan; diziyi kabarcık sıralamayla sıralayan; ortanca değeri (medyan) hesaplayan ve sıralı diziyi "sirali.txt" dosyasına yazan programı yazınız. 5 sayı {7, 1, 9, 3, 5} için medyanı veriniz.
-= int a[50], n; scanf("%d", &n); for (i < n) scanf("%d", &a[i]); kabarcık sıralama; double med = (n % 2) ? a[n / 2] : (a[n / 2 − 1] + a[n / 2]) / 2.0; FILE *f = fopen("sirali.txt", "w"); if (f) { for (i < n) fprintf(f, "%d\n", a[i]); fclose(f); } {7, 1, 9, 3, 5} → {1, 3, 5, 7, 9}, medyan 5. Puanlama: okuma 2, sıralama 3, medyan (tek/çift) 3, dosya 2.
+=
+```c
+int a[50], n;
+scanf("%d", &n);
+for (i < n)
+    scanf("%d", &a[i]);
+```
+kabarcık sıralama; double med = (n % 2) ? a[n / 2] : (a[n / 2 − 1] + a[n / 2]) / 2.0; FILE *f = fopen("sirali.txt", "w"); if (f) { for (i < n) fprintf(f, "%d\n", a[i]); fclose(f); } {7, 1, 9, 3, 5} → {1, 3, 5, 7, 9}, medyan 5. Puanlama: okuma 2, sıralama 3, medyan (tek/çift) 3, dosya 2.
 > Çift sayıda elemanda medyan ortadaki iki değerin ortalamasıdır.
 
 ? klasik
@@ -306,7 +459,19 @@ int main(void) {
 
 ? klasik
 Final tekrarı: Bir yapı (struct Urun { char ad[20]; int stok; double fiyat; }) dizisini işaretçiyle gezerek stokta olmayan ürünleri ekrana yazan ve toplam stok değerini (stok · fiyat) döndüren fonksiyonu yazınız.
-= double stokDegeri(const struct Urun *u, int n) { double t = 0; for (const struct Urun *p = u; p < u + n; p++) { if (p->stok == 0) printf("%s tukendi\n", p->ad); t += p->stok * p->fiyat; } return t; } Puanlama: işaretçiyle gezme 3, -> kullanımı 3, tükenen ürünler 2, toplam 2.
+=
+```c
+double stokDegeri(const struct Urun *u, int n) {
+    double t = 0;
+    for (const struct Urun *p = u; p < u + n; p++) {
+        if (p->stok == 0)
+            printf("%s tukendi\n", p->ad);
+        t += p->stok * p->fiyat;
+    }
+    return t;
+}
+```
+Puanlama: işaretçiyle gezme 3, -> kullanımı 3, tükenen ürünler 2, toplam 2.
 > Yapı, dizi, işaretçi ve const bir arada kullanılmıştır.
 
 ? klasik
@@ -318,5 +483,22 @@ Final tekrarı: Dönem boyunca öğrenilen üç "parametre gönderme" durumunu k
 
 ? klasik
 1'den 10'a kadar sayıların karelerini her satıra bir sayı olacak şekilde "kareler.txt" dosyasına yazan, ardından dosyayı tekrar açıp sayıların toplamını hesaplayan programı yazınız. Toplamı veriniz.
-= FILE *f = fopen("kareler.txt", "w"); if (!f) return 1; for (int i = 1; i <= 10; i++) fprintf(f, "%d\n", i * i); fclose(f); f = fopen("kareler.txt", "r"); if (!f) return 1; int x, s = 0; while (fscanf(f, "%d", &x) == 1) s += x; fclose(f); printf("%d\n", s); Toplam: 385. Puanlama: yazma 4, okuma ve toplama 4, sonuç 2.
+=
+```c
+FILE *f = fopen("kareler.txt", "w");
+if (!f)
+    return 1;
+for (int i = 1; i <= 10; i++)
+    fprintf(f, "%d\n", i *i);
+fclose(f);
+f = fopen("kareler.txt", "r");
+if (!f)
+    return 1;
+int x, s = 0;
+while (fscanf(f, "%d", &x) == 1)
+    s += x;
+fclose(f);
+printf("%d\n", s);
+```
+Toplam: 385. Puanlama: yazma 4, okuma ve toplama 4, sonuç 2.
 > Aynı dosya önce "w" ile yazılıp kapatılır, sonra "r" ile yeniden açılır.

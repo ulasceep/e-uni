@@ -259,5 +259,5 @@ X ~ Üstel(λ) için E[X] = 1/λ ve Var(X) = 1/λ² olduğunu kısmi integrasyon
 
 ? klasik
 Bir kalite mühendisi parçaların çapını X (mm) olarak modelliyor: f(x) = k(x − 9)(11 − x), 9 ≤ x ≤ 11. (a) k'yı bulunuz. (b) Tolerans 9,5 ≤ X ≤ 10,5 ise toleransa uyan parçaların oranını bulunuz. (c) E[X]'i yazınız.
-= u = x − 10 ⇒ f = k(1 − u²), −1 ≤ u ≤ 1. ∫₋₁¹ (1 − u²) du = 4/3 ⇒ k = 3/4. (b) (3/4)∫₋₀,₅^₀,₅ (1 − u²) du = (3/4)(1 − 2·0,125/3) = (3/4)(1 − 1/12) = (3/4)(11/12) = 11/16 = 0,6875. (c) Simetri ⇒ E[X] = 10 mm. Puanlama: (a) 4, (b) 4, (c) 2.
+= u = x − 10 ⇒ f = k(1 − u²), −1 ≤ u ≤ 1. ∫₋₁¹ (1 − u²) du = 4/3 ⇒ k = 3/4. (b) (3/4)∫₋₀,₅⁰·⁵ (1 − u²) du = (3/4)(1 − 2·0,125/3) = (3/4)(1 − 1/12) = (3/4)(11/12) = 11/16 = 0,6875. (c) Simetri ⇒ E[X] = 10 mm. Puanlama: (a) 4, (b) 4, (c) 2.
 > Değişken kaydırma (u = x − 10) integrali simetrik hâle getirerek hesabı kısaltır.

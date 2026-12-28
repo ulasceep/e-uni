@@ -44,7 +44,7 @@ formülleriyle**, **kofaktör açılımıyla** ve **satır işlemleriyle** hesap
 ## 5. Özel determinantlar
 
 - **Vandermonde**: det [1 a a²; 1 b b²; 1 c c²] = **(b − a)(c − a)(c − b)**. a, b, c farklıysa sıfırdan farklı
-  ⇒ farklı üç noktadan tek bir parabol geçer.
+  ⇒ farklı üç noktadan tek bir parabol geçer. {{neden: -}}
 - **Parametreli**: det [x 1 1; 1 x 1; 1 1 x] = **(x − 1)²(x + 2)** (satırları toplayıp ortak çarpan çıkararak).
 - **Üç köşegenli**: köşegeni 2, yan köşegenleri 1 olan n × n matrisin determinantı n + 1'dir (yineleme Dₙ = 2Dₙ₋₁ − Dₙ₋₂).
 

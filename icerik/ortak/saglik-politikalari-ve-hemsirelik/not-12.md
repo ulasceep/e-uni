@@ -39,7 +39,7 @@ Türkiye'de hemşireliği düzenleyen temel yasa **1954 yılında kabul edilen 6
 **2007 yılında yapılan kapsamlı değişiklik** mesleğin bugünkü yasal kimliğini oluşturdu. Bu değişikliğin getirdiği başlıca yenilikler şunlardır:
 
 1. Erkeklerin de hemşire olabilmesinin önü açıldı.
-2. Hemşirelik eğitimi lisans (üniversite) düzeyine taşındı. Lise düzeyinde hemşire yetiştirilmesi sona erdi.
+2. Hemşirelik eğitiminde lisans (üniversite) düzeyi esas alındı. Sağlık meslek liselerinin hemşirelik bölümleri geçici maddeyle birkaç yıl daha öğrenci aldı; bu alım 2014'te durduruldu.
 3. Hemşire, kendi mesleki bilgisiyle karar veren ve sorumluluk alan bir sağlık profesyoneli olarak yeniden tanımlandı.
 4. Hemşirelerin lisansüstü eğitimle uzmanlaşabileceği belirtildi.
 5. Görev, yetki ve sorumlulukların ayrıntısının yönetmelikle düzenleneceği hükme bağlandı.
@@ -364,7 +364,7 @@ Tek bir hemşirenin sesi, bir bakanlığın kararını değiştirmeye genellikle
 | Özellik | Dernek (meslek derneği) | Sendika | Kamu kurumu niteliğinde meslek kuruluşu (oda/birlik) |
 |---|---|---|---|
 | Temel amaç | Mesleki ve bilimsel gelişim, mesleği temsil | Ekonomik ve sosyal hakları korumak | Mesleği düzenlemek, meslek mensuplarını denetlemek |
-| Üyelik | Gönüllü | Gönüllü | Kanunla zorunlu |
+| Üyelik | Gönüllü | Gönüllü | Kanunla zorunlu (yalnızca kamuda çalışan hekim için isteğe bağlı) |
 | Dayanağı | Dernekler mevzuatı | 4688 ya da 6356 sayılı kanun | Kendi özel kanunu |
 | Tipik işi | Kongre, kılavuz, eğitim, görüş bildirme | Toplu sözleşme, ücret ve çalışma koşulları | Meslek sicili, etik ve disiplin denetimi |
 | Örnek | Türk Hemşireler Derneği | Sağlık ve sosyal hizmetler kolundaki sendikalar | Tabip odaları (hekimler için) |

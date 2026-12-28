@@ -105,8 +105,8 @@ Tepedeki basınç atmosferin altındadır. P₂ buhar basıncına düşerse sıv
 **Örnek:** Çıkış serbest yüzeyin 3 m altında, sifonun tepesi serbest yüzeyin 1,5 m üstündedir (su, P_atm = 101,325 kPa).
 - V = √(2·9,81·3) ≈ **7,67 m/s**. {{neden: Çıkış hızını Torricelli bağıntısıyla bul}}
 - P₂ = 101,325 − 9,81·1,5 − ½·7,67²·1 ≈ 101,3 − 14,7 − 29,4 ≈ **57,2 kPa** (mutlak). {{neden: Tepe basıncı bağıntısında verileri kPa cinsinden yerine koy}}
-- P₂ = P_v = 2,34 kPa koşulundan tepe yüksekliğinin üst sınırı: z_t = (101 325 − 2340)/(1000·9,81) − 3 ≈ **7,09 m**. {{neden: Kavitasyon sınırında tepe basıncını buhar basıncına eşitleyip z_t değerini çek}}
-  (Gerçekte sürtünme ve çözünmüş gazların açığa çıkması nedeniyle sınır daha düşüktür.)
+- P₂ = P_v = 2,34 kPa koşulundan tepe yüksekliğinin üst sınırı: z_t = (101 325 − 2340)/(1000·9,81) − 3 ≈ **7,09 m**.
+  (Gerçekte sürtünme ve çözünmüş gazların açığa çıkması nedeniyle sınır daha düşüktür.) {{neden: Kavitasyon sınırında tepe basıncını buhar basıncına eşitleyip z_t değerini çek}}
 
 ## 5. Mekanik enerji denklemi
 

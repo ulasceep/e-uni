@@ -35,8 +35,8 @@ Yapı ölçekleri: atom altı → atomik → mikroskobik (tane, faz) → makrosk
 
 İki atom arasındaki net kuvvet F_N = F_A (çekme) + F_R (itme). **Denge uzaklığı r₀**'da F_N = 0, potansiyel enerji en düşüktür.
 **Bağ enerjisi E₀**: iki atomu sonsuza ayırmak için gereken enerji.
-- Potansiyel: E_N = −A/r + B/rⁿ. dE/dr = 0 ⇒ **r₀ = (nB/A)^(1/(n−1))**. {{neden:  ¦ Denge uzaklığında potansiyel enerji minimum olduğundan türevi sıfıra eşitle ¦ Türevi alıp r₀ değerini çek}}
-  Örnek: A = 1,436 eV·nm, B = 7,32×10⁻⁶ eV·nm⁸, n = 8 ⇒ r₀ ≈ 0,236 nm, E₀ ≈ −5,32 eV. {{neden:  ¦ Verilen sabitleri r₀ ve E_N bağıntılarında yerine koy}}
+- Potansiyel: E_N = −A/r + B/rⁿ. dE/dr = 0 ⇒ **r₀ = (nB/A)^(1/(n−1))**.
+  Örnek: A = 1,436 eV·nm, B = 7,32×10⁻⁶ eV·nm⁸, n = 8 ⇒ r₀ ≈ 0,236 nm, E₀ ≈ −5,32 eV. {{neden:  ¦ Denge uzaklığında potansiyel enerji minimum olduğundan türevi sıfıra eşitle ¦ Türevi alıp r₀ değerini çek ¦  ¦ Verilen sabitleri r₀ ve E_N bağıntılarında yerine koy}}
 - Bağ enerjisi büyük ⇒ **ergime sıcaklığı yüksek**. E–r eğrisinin r₀'daki **eğriliği** ⇒ **elastisite modülü**
   (dik, dar kuyu ⇒ rijit). Kuyunun **simetrisi** ⇒ **ısıl genleşme** (derin, simetrik kuyu ⇒ düşük genleşme).
 
@@ -46,8 +46,8 @@ Yapı ölçekleri: atom altı → atomik → mikroskobik (tane, faz) → makrosk
   Örnek: Na⁺ ile Cl⁻ arası r = 0,282 nm ⇒ F = ke²/r² ≈ 2,9×10⁻⁹ N. {{neden:  ¦ Coulomb yasasında birim yükleri ve uzaklığı yerine koy}}
 - **Kovalent bağ**: elektron paylaşımı; **yönlü**. Elmas (çok sert, yüksek ergime), Si, polimer zincirleri.
 - **Metalik bağ**: değerlik elektronları "elektron denizi" oluşturur; **yönsüz**. İletkenlik, süneklik.
-- Karma bağlar: **% iyonik karakter = [1 − exp(−0,25(X_A − X_B)²)]·100**. NaCl (ΔX = 2,1) ≈ %67; MgO (ΔX = 2,3) ≈ %73; {{neden:  ¦ Elektronegatiflik farkını yüzde iyonik karakter formülünde yerine koy ¦ MgO için ΔX değerini aynı formülde yerine koy}}
-  SiC (ΔX = 0,7) ≈ %12.
+- Karma bağlar: **% iyonik karakter = [1 − exp(−0,25(X_A − X_B)²)]·100**. NaCl (ΔX = 2,1) ≈ %67; MgO (ΔX = 2,3) ≈ %73;
+  SiC (ΔX = 0,7) ≈ %12. {{neden:  ¦ Elektronegatiflik farkını yüzde iyonik karakter formülünde yerine koy ¦ MgO için ΔX değerini aynı formülde yerine koy ¦ SiC için ΔX değerini aynı formülde yerine koy}}
 
 ## 6. İkincil (van der Waals) bağlar
 

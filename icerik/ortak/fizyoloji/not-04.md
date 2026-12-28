@@ -216,7 +216,7 @@ OSS'de MSS'den efektöre iki nöronlu bir yol vardır: **preganglioner nöron** 
   - **α₁**: damar düz kasında kasılma (vazokonstriksiyon), pupilin radyal (dilatatör) kasında kasılma (midriyazis), mesane iç sfinkterinde kasılma.
   - **α₂**: presinaptik uçta noradrenalin salınımını azaltır.
   - **β₁**: kalpte hız ve kasılma gücünü artırır; böbrekte renin salgısını artırır.
-  - **β₂**: bronşlarda genişleme, iskelet kası damarlarında genişleme, uterus ve mesane düz kasında gevşeme, karaciğerde glikojen yıkımı.
+  - **β₂**: bronşlarda genişleme, iskelet kası damarlarında genişleme, uterus düz kasında gevşeme (mesane gevşemesi başlıca β₃ ile), karaciğerde glikojen yıkımı.
 
 ### 7.3. Organlara etkiler
 

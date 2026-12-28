@@ -68,22 +68,62 @@ switch yapısında break yazılmazsa eşleşen case'den sonraki case'ler de çal
 
 ? klasik
 Kullanıcıdan bir tam sayı okuyup sayının pozitif, negatif veya sıfır olduğunu yazan C programını yazınız.
-= int n; scanf("%d", &n); if (n > 0) printf("Pozitif\n"); else if (n < 0) printf("Negatif\n"); else printf("Sifir\n"); Puanlama: okuma 2, else if zinciri 6, çıktılar 2.
+=
+```c
+int n;
+scanf("%d", &n);
+if (n > 0)
+    printf("Pozitif\n");
+else if (n < 0)
+    printf("Negatif\n");
+else
+    printf("Sifir\n");
+```
+Puanlama: okuma 2, else if zinciri 6, çıktılar 2.
 > Üç durumu ayırmak için else if zinciri kullanılır.
 
 ? klasik
 Kullanıcıdan alınan sayının tek mi çift mi olduğunu if-else ile, ardından aynı işi koşul operatörü (?:) ile yapan deyimleri yazınız.
-= if (n % 2 == 0) printf("Cift\n"); else printf("Tek\n"); — printf("%s\n", n % 2 == 0 ? "Cift" : "Tek"); Puanlama: if-else 5, ?: 5.
+=
+```c
+if (n % 2 == 0)
+    printf("Cift\n");
+else
+    printf("Tek\n");
+```
+— `printf("%s\n", n % 2 == 0 ? "Cift" : "Tek");` Puanlama: if-else 5, ?: 5.
 > ?: kısa iki seçenekli kararlar için uygundur.
 
 ? klasik
 0–100 arası notu okuyup 85 ve üstüne "AA", 70–84'e "BB", 50–69'a "CC", 50 altına "FF" yazan; aralık dışı girişte "Gecersiz" yazan programı yazınız.
-= int not; scanf("%d", &not); if (not < 0 || not > 100) printf("Gecersiz\n"); else if (not >= 85) printf("AA\n"); else if (not >= 70) printf("BB\n"); else if (not >= 50) printf("CC\n"); else printf("FF\n"); Puanlama: geçersiz kontrolü 2, zincir 6, sınırlar 2.
+=
+```c
+int not ;
+scanf("%d", &not );
+if (not < 0 || not > 100)
+    printf("Gecersiz\n");
+else if (not >= 85)
+    printf("AA\n");
+else if (not >= 70)
+    printf("BB\n");
+else if (not >= 50)
+    printf("CC\n");
+else
+    printf("FF\n");
+```
+Puanlama: geçersiz kontrolü 2, zincir 6, sınırlar 2.
 > else if zincirinde ilk doğru koşulun bloğu çalıştığından alt sınırları tekrar yazmaya gerek yoktur.
 
 ? klasik
 İki sayıdan büyük olanı yazan programı (a) if-else ile, (b) koşul operatörüyle yazınız.
-= (a) if (a > b) printf("%d\n", a); else printf("%d\n", b); (b) printf("%d\n", a > b ? a : b); Puanlama: her yöntem 5.
+= (a)
+```c
+if (a > b)
+    printf("%d\n", a);
+else
+    printf("%d\n", b);
+```
+(b) `printf("%d\n", a > b ? a : b);` Puanlama: her yöntem 5.
 > Sayılar eşitse iki yöntem de b'yi yazar; sonuç yine doğrudur.
 
 ? klasik
@@ -93,7 +133,20 @@ Aşağıdaki ifadelerin değerlerini (1 veya 0) bulunuz (a = 5, b = 10): (a) a =
 
 ? klasik
 Kullanıcıdan 1–7 arası bir sayı alıp haftanın gününü (1: Pazartesi … 7: Pazar) yazan programı switch ile yazınız.
-= switch (g) { case 1: printf("Pazartesi\n"); break; case 2: printf("Sali\n"); break; … case 7: printf("Pazar\n"); break; default: printf("Gecersiz\n"); } Puanlama: switch yapısı 3, case'ler ve break 5, default 2.
+=
+```c
+switch (g) {
+    case 1: printf("Pazartesi\n"); break;
+    case 2:
+        printf("Sali\n");
+        break;
+    … case 7:
+        printf("Pazar\n");
+        break;
+    default: printf("Gecersiz\n");
+}
+```
+Puanlama: switch yapısı 3, case'ler ve break 5, default 2.
 > Her case'in sonunda break unutulmamalıdır.
 
 ## orta
@@ -202,12 +255,37 @@ printf("%d %d\n", i, j);
 
 ? klasik
 Bir yılın artık yıl olup olmadığını tek bir if koşuluyla belirleyen programı yazınız (4'e bölünüp 100'e bölünmeyen veya 400'e bölünen yıllar artıktır). 1900, 2000 ve 2024 için sonuçları veriniz.
-= if ((y % 4 == 0 && y % 100 != 0) || y % 400 == 0) printf("Artik\n"); else printf("Artik degil\n"); 1900: değil; 2000: artık; 2024: artık. Puanlama: koşul 6, örnekler 4.
+=
+```c
+if ((y % 4 == 0 && y % 100 != 0) || y % 400 == 0)
+    printf("Artik\n");
+else
+    printf("Artik degil\n");
+```
+1900: değil; 2000: artık; 2024: artık. Puanlama: koşul 6, örnekler 4.
 > && önceliği || önceliğinden yüksektir; parantez okunabilirliği artırır.
 
 ? klasik
 İki sayı ve bir işlem karakteri (+, −, *, /) okuyup sonucu yazan basit hesap makinesini switch ile yazınız; sıfıra bölmeyi kontrol ediniz.
-= double a, b; char op; scanf("%lf %c %lf", &a, &op, &b); switch (op) { case '+': printf("%.2f\n", a + b); break; case '-': printf("%.2f\n", a - b); break; case '*': printf("%.2f\n", a * b); break; case '/': if (b != 0) printf("%.2f\n", a / b); else printf("Sifira bolme!\n"); break; default: printf("Gecersiz islem\n"); } Puanlama: okuma 2, switch ve break 4, sıfıra bölme 2, default 2.
+=
+```c
+double a, b;
+char op;
+scanf("%lf %c %lf", &a, &op, &b);
+switch (op) {
+    case '+': printf("%.2f\n", a + b); break;
+    case '-': printf("%.2f\n", a - b); break;
+    case '*': printf("%.2f\n", a * b); break;
+    case '/':
+        if (b != 0)
+            printf("%.2f\n", a / b);
+        else
+            printf("Sifira bolme!\n");
+        break;
+    default: printf("Gecersiz islem\n");
+}
+```
+Puanlama: okuma 2, switch ve break 4, sıfıra bölme 2, default 2.
 > Karakter sabitleri case etiketinde tek tırnakla yazılır.
 
 ? klasik
@@ -217,12 +295,33 @@ if (n > 5)
     if (n > 10) printf("C\n");
     else printf("D\n");
 ```
-= else iç if'e (n > 10) bağlıdır. n = 7: dış koşul doğru, iç koşul yanlış ⇒ "D". n = 3: dış koşul yanlış ⇒ hiçbir şey yazılmaz. Düzeltme: if (n > 5) { if (n > 10) printf("C\n"); } else printf("D\n"); Puanlama: n = 7 2, n = 3 2, açıklama 3, düzeltme 3.
+= else iç if'e (n > 10) bağlıdır. n = 7: dış koşul doğru, iç koşul yanlış ⇒ "D". n = 3: dış koşul yanlış ⇒ hiçbir şey yazılmaz. Düzeltme:
+```c
+if (n > 5) {
+    if (n > 10)
+        printf("C\n");
+} else
+    printf("D\n");
+```
+Puanlama: n = 7 2, n = 3 2, açıklama 3, düzeltme 3.
 > Bu duruma "sarkan else" (dangling else) problemi denir.
 
 ? klasik
 Bir karakterin büyük harf, küçük harf, rakam veya diğer olduğunu bulan programı ilişkisel operatörlerle (ctype.h kullanmadan) yazınız.
-= char c; scanf(" %c", &c); if (c >= 'A' && c <= 'Z') printf("Buyuk harf\n"); else if (c >= 'a' && c <= 'z') printf("Kucuk harf\n"); else if (c >= '0' && c <= '9') printf("Rakam\n"); else printf("Diger\n"); Puanlama: her aralık koşulu 3, diğer 1.
+=
+```c
+char c;
+scanf(" %c", &c);
+if (c >= 'A' && c <= 'Z')
+    printf("Buyuk harf\n");
+else if (c >= 'a' && c <= 'z')
+    printf("Kucuk harf\n");
+else if (c >= '0' && c <= '9')
+    printf("Rakam\n");
+else
+    printf("Diger\n");
+```
+Puanlama: her aralık koşulu 3, diğer 1.
 > Harfler ve rakamlar ASCII tablosunda ardışık olduğundan aralık karşılaştırması yapılabilir.
 
 ? klasik
@@ -232,7 +331,20 @@ Bir karakterin büyük harf, küçük harf, rakam veya diğer olduğunu bulan pr
 
 ? klasik
 Bir kargo şirketi ağırlığa göre ücret alıyor: 1 kg'a kadar 30 TL, 1–5 kg arası 50 TL, 5–20 kg arası kg başına 12 TL, 20 kg üstü gönderilmiyor. Ağırlığı (double) okuyup ücreti yazan programı yazınız; 3,5 kg ve 10 kg için ücretleri veriniz.
-= if (w <= 0) "Gecersiz"; else if (w <= 1) u = 30; else if (w <= 5) u = 50; else if (w <= 20) u = 12 * w; else "Gonderilemez"; 3,5 kg → 50 TL; 10 kg → 120 TL. Puanlama: zincir 6, örnekler 4.
+=
+```c
+if (w <= 0)
+    "Gecersiz";
+else if (w <= 1)
+    u = 30;
+else if (w <= 5)
+    u = 50;
+else if (w <= 20)
+    u = 12 * w;
+else
+    "Gonderilemez";
+```
+3,5 kg → 50 TL; 10 kg → 120 TL. Puanlama: zincir 6, örnekler 4.
 > Sınır değerlerin (1, 5, 20) hangi aralığa dahil olduğu açıkça belirtilmelidir.
 
 ## zor
@@ -335,12 +447,44 @@ switch (k) {
 
 ? klasik
 ax² + bx + c = 0 denkleminin köklerini bulan programı yazınız (a = 0 durumunu da ele alınız). Diskriminantın üç durumunu if-else ile ayırınız; 1, −3, 2 katsayıları için sonucu veriniz.
-= if (a == 0) { if (b != 0) x = −c / b; else "Denklem degil"; } else { D = b*b − 4*a*c; if (D > 0) x1 = (−b + sqrt(D)) / (2*a), x2 = (−b − sqrt(D)) / (2*a); else if (D == 0) x = −b / (2*a); else "Gercek kok yok"; } math.h eklenmeli. (1, −3, 2): D = 1 ⇒ x1 = 2, x2 = 1. Puanlama: a = 0 durumu 2, D'nin üç durumu 5, formüller 2, örnek 1.
+=
+```c
+if (a == 0) {
+    if (b != 0)
+        x = -c / b;
+    else
+        "Denklem degil";
+} else {
+    D = b * b - 4 * a * c;
+    if (D > 0)
+        x1 = (-b + sqrt(D)) / (2 * a), x2 = (-b - sqrt(D)) / (2 * a);
+    else if (D == 0)
+        x = -b / (2 * a);
+    else
+        "Gercek kok yok";
+}
+```
+math.h eklenmeli. (1, −3, 2): D = 1 ⇒ x1 = 2, x2 = 1. Puanlama: a = 0 durumu 2, D'nin üç durumu 5, formüller 2, örnek 1.
 > sqrt için #include <math.h> ve bazı sistemlerde derlerken -lm gerekir.
 
 ? klasik
 Kullanıcıdan alınan bir karakterin ünlü mü ünsüz mü olduğunu (yalnızca küçük İngilizce harfler için) switch ile ve case gruplamasıyla yazınız. Bu yöntemin if ile yazılmış hâline göre avantajını belirtiniz.
-= switch (c) { case 'a': case 'e': case 'i': case 'o': case 'u': printf("Unlu\n"); break; default: if (c >= 'a' && c <= 'z') printf("Unsuz\n"); else printf("Harf degil\n"); } Avantaj: if ile uzun bir c == 'a' || c == 'e' || c == 'i' … koşulu yazmaktan daha okunaklı bir liste oluşur; yeni değer eklemek kolaydır. Puanlama: case gruplaması 5, default'ta harf kontrolü 2, avantaj 3.
+=
+```c
+switch (c) {
+    case 'a':
+    case 'e':
+    case 'i':
+    case 'o':
+    case 'u': printf("Unlu\n"); break;
+    default:
+        if (c >= 'a' && c <= 'z')
+            printf("Unsuz\n");
+        else
+            printf("Harf degil\n");
+}
+```
+Avantaj: if ile uzun bir c == 'a' || c == 'e' || c == 'i' … koşulu yazmaktan daha okunaklı bir liste oluşur; yeni değer eklemek kolaydır. Puanlama: case gruplaması 5, default'ta harf kontrolü 2, avantaj 3.
 > Bilinçli fall-through, aynı işi yapan değerleri gruplamanın standart yoludur.
 
 ? klasik
@@ -358,16 +502,37 @@ printf("%d\n", 5 > 3 > 2);
 
 ? klasik
 Bir otoparkta ilk 1 saat 20 TL, sonraki her saat (başlayan saat tam sayılır) 15 TL; günlük üst sınır 120 TL'dir. Dakika cinsinden süreyi okuyup ücreti hesaplayan programı yazınız ve 50, 130 ve 600 dakika için ücretleri bulunuz.
-= saat = (dk + 59) / 60; if (dk <= 0) u = 0; else if (saat <= 1) u = 20; else u = 20 + (saat − 1) * 15; if (u > 120) u = 120; 50 dk: 1 saat → 20 TL. 130 dk: 3 saat → 20 + 30 = 50 TL. 600 dk: 10 saat → 20 + 135 = 155 → üst sınır 120 TL. Puanlama: yukarı yuvarlama 3, ücret formülü 3, üst sınır 2, örnekler 2.
+=
+```c
+saat = (dk + 59) / 60;
+if (dk <= 0)
+    u = 0;
+else if (saat <= 1)
+    u = 20;
+else
+    u = 20 + (saat - 1) * 15;
+if (u > 120)
+    u = 120;
+```
+50 dk: 1 saat → 20 TL. 130 dk: 3 saat → 20 + 30 = 50 TL. 600 dk: 10 saat → 20 + 135 = 155 → üst sınır 120 TL. Puanlama: yukarı yuvarlama 3, ücret formülü 3, üst sınır 2, örnekler 2.
 > (dk + 59) / 60 tam sayı bölmesiyle yukarı yuvarlama yapar.
 
 ? klasik
 Üç sayıyı küçükten büyüğe sıralayıp yazan programı yalnızca if ve takas kullanarak yazınız. 7, 2, 5 için adımları gösteriniz.
-= if (a > b) takas(a, b); if (b > c) takas(b, c); if (a > b) takas(a, b); 7, 2, 5: a > b → 2, 7, 5; b > c → 2, 5, 7; a > b değil ⇒ 2 5 7. Puanlama: üç karşılaştırma 6, takas kodu 2, izleme 2.
+=
+```c
+if (a > b)
+    takas(a, b);
+if (b > c)
+    takas(b, c);
+if (a > b)
+    takas(a, b);
+```
+7, 2, 5: a > b → 2, 7, 5; b > c → 2, 5, 7; a > b değil ⇒ 2 5 7. Puanlama: üç karşılaştırma 6, takas kodu 2, izleme 2.
 > Üç karşılaştırma–takas üç elemanı her durumda sıralar (küçük bir kabarcık sıralama).
 
 ? klasik
-Aşağıdaki kodun neden her zaman "Esit" yazdığını açıklayınız ve düzeltiniz. Derleyicinin bu hatayı nasıl gösterebileceğini belirtiniz.
+Aşağıdaki kodun neden a ile b farklıyken de (b ≠ 0) "Esit" yazdığını açıklayınız ve düzeltiniz. Derleyicinin bu hatayı nasıl gösterebileceğini belirtiniz.
 ```c
 int a, b;
 scanf("%d %d", &a, &b);

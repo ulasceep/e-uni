@@ -104,7 +104,7 @@ function parcalariCiz(parcalar: Parca[], kodlar: string[]): ReactNode[] {
       if (!x) continue;
       if (x === "\ue000" || x === "\ue001") kalin = x === "\ue000";
       else if (x === "\ue002" || x === "\ue003") egikYazi = x === "\ue002";
-      else if (x.length === 1 && x.charCodeAt(0) >= KOD_BAS && x.charCodeAt(0) <= 0xf8ff) ekle(<code className="rounded-md bg-mavi-50 px-1.5 py-0.5 font-mono text-[0.9em] text-mavi-800">{kodlar[x.charCodeAt(0) - KOD_BAS]}</code>);
+      else if (x.length === 1 && x.charCodeAt(0) >= KOD_BAS && x.charCodeAt(0) <= 0xf8ff) ekle(<code className="whitespace-pre-wrap rounded-md bg-mavi-50 px-1.5 py-0.5 font-mono text-[0.9em] text-mavi-800">{kodlar[x.charCodeAt(0) - KOD_BAS]}</code>);
       else ekle(x);
     }
   }

@@ -9,7 +9,7 @@ yansıtarak yeni grafikler üretmeyi öğreneceğiz. Limit ve türev haftaların
 P(x) = aₙxⁿ + aₙ₋₁xⁿ⁻¹ + … + a₁x + a₀ biçimindeki fonksiyonlardır. **n** (en büyük üs) polinomun **derecesi**, aₙ **baş katsayısıdır**.
 
 - Tanım kümesi her zaman **ℝ**'dir; grafik kopukluksuz ve köşesizdir.
-- n. dereceden bir polinomun en fazla **n** reel kökü ve en fazla **n − 1** dönüm noktası vardır.
+- n. dereceden bir polinomun en fazla **n** reel kökü ve en fazla **n − 1** yerel ekstremumu (tepe ya da çukur noktası) vardır.
 - **Uç davranış** (x → ±∞) yalnızca baş terime bağlıdır:
 
 | Derece | Baş katsayı | x → −∞ | x → +∞ |

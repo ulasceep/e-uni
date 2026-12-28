@@ -73,7 +73,7 @@ Noktasal, çizgisel, yüzeysel ve hacimsel kusurlara birer örnek veriniz ve her
 > Kusurlar çoğu özelliğin kaynağıdır.
 
 ? klasik
-Bakırın yoğunluğu 8,4 g/cm³, mol kütlesi 63,5 g/mol'dür. 1 m³ bakırdaki atom (kafes noktası) sayısını bulunuz.
+Bakırın 1000 °C'deki yoğunluğu 8,4 g/cm³, mol kütlesi 63,5 g/mol'dür. 1 m³ bakırdaki atom (kafes noktası) sayısını bulunuz.
 = N = N_A·ρ/A = 6,022×10²³·8,4/63,5 ≈ **7,97×10²² atom/cm³** = **7,97×10²⁸ atom/m³**. Puanlama: formül 3, sayı 2, birim 2. {{neden: Birim hacimdeki atom sayısını yazıp metreküpe çevir}}
 > 1 m³ = 10⁶ cm³. {{neden: -}}
 

@@ -151,7 +151,7 @@ p₁ = 1 − x + 2x², p₂ = 2 + x + x², p₃ = 1 + 5x − 4x² polinomların�
 
 ? klasik
 A₁ = [1 0; 0 1], A₂ = [1 1; 0 0], A₃ = [0 1; 1 0] matrislerinin M₂ₓ₂'de bağımsız olduğunu gösteriniz. Bu üç matris M₂ₓ₂'yi gerer mi?
-= aA₁ + bA₂ + cA₃ = [a + b  b + c; c  a] = 0 ⇒ a = 0, c = 0, b + c = 0 ⇒ b = 0 ⇒ bağımsız. Germe: M₂ₓ₂ 4 boyutlu; 3 matris germeye yetmez. Örnek: [0 0; 0 1]'i yazmak için a = 1, c = 0, b = −1, ama b + c = −1 ≠ 0 ⇒ yazılamaz. Puanlama: bağımsızlık 5, germe 5. {{neden: Lineer birleşimi sıfır matrisine eşitle ¦ Matris elemanlarını sıfıra eşitle ¦ c değerini b + c denkleminde yerine koy ¦ Tüm katsayılar sıfır olduğundan bağımsızdır ¦ Hedef matrisle elemanları eşitleyip çelişki göster ¦ Çelişki olduğundan matris span içinde değil}}
+= aA₁ + bA₂ + cA₃ = [a + b, b + c; c, a] = 0 ⇒ a = 0, c = 0, b + c = 0 ⇒ b = 0 ⇒ bağımsız. Germe: M₂ₓ₂ 4 boyutlu; 3 matris germeye yetmez. Örnek: [0 0; 0 1]'i yazmak için a = 1, c = 0, b = −1, ama b + c = −1 ≠ 0 ⇒ yazılamaz. Puanlama: bağımsızlık 5, germe 5. {{neden: Lineer birleşimi sıfır matrisine eşitle ¦ Matris elemanlarını sıfıra eşitle ¦ c değerini b + c denkleminde yerine koy ¦ Tüm katsayılar sıfır olduğundan bağımsızdır ¦ Hedef matrisle elemanları eşitleyip çelişki göster ¦ Çelişki olduğundan matris span içinde değil}}
 > Boyut = taban eleman sayısı; 8. haftada formel olarak.
 
 ? klasik
@@ -189,7 +189,7 @@ W(1, x, x²) Wronskiyeni nedir?
 > det [1 x x²; 0 1 2x; 0 0 2] = 2. {{neden: Üst üçgen matrisin köşegen elemanlarını çarp}}
 
 ? coktan
-f(x) = x ve g(x) = |x| fonksiyonları ℝ üzerinde için hangisi doğrudur?
+f(x) = x ve g(x) = |x| fonksiyonları için ℝ üzerinde hangisi doğrudur?
 - Bağımlıdır
 - Wronskiyen sıfırdan farklıdır
 - g = −f

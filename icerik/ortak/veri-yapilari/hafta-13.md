@@ -108,7 +108,7 @@ A–B, A–C, B–D, C–D, C–E, D–F, E–F grafında A'dan BFS ile (komşul
 > A → B → D → F veya A → C → E → F.
 
 ? coktan
-Aynı grafta A'dan özyinelemeli DFS (komşular alfabetik) sırası nedir?
+Yönsüz grafta kenarlar A–B, A–C, B–D, C–D, C–E, D–F, E–F'dir. A'dan özyinelemeli DFS (komşular alfabetik) sırası nedir?
 - A B C D E F
 - A C E F D B
 - A B D F E C
@@ -282,7 +282,7 @@ Yönlü ve yönsüz graf ile ağırlıklı graf kavramlarını açıklayınız; 
 
 ? klasik
 Bir grafın ağaç olması için gereken koşulları yazınız. 6 düğümlü ve 5 kenarlı bir graf her zaman ağaç mıdır? Açıklayınız.
-= Ağaç: bağlantılı ve döngüsüz yönsüz graf; eşdeğer olarak bağlantılı ve n − 1 kenarlı ya da döngüsüz ve n − 1 kenarlı. 6 düğüm 5 kenar her zaman ağaç değildir: örneğin 4 düğümlü bir döngü (4 kenar) + bir kenarla bağlı 2 düğüm ve 1 yalnız düğüm olabilir — bağlantısız ve döngülü. Ek olarak bağlantılı (veya döngüsüz) olduğu bilinirse ağaçtır. Puanlama: koşullar 5, karşı örnek ve açıklama 5.
+= Ağaç: bağlantılı ve döngüsüz yönsüz graf; eşdeğer olarak bağlantılı ve n − 1 kenarlı ya da döngüsüz ve n − 1 kenarlı. 6 düğüm 5 kenar her zaman ağaç değildir: örneğin 4 düğümlü bir döngü (4 kenar) + bir kenarla bağlı 2 düğüm (1 kenar) olabilir — bağlantısız ve döngülü. Ek olarak bağlantılı (veya döngüsüz) olduğu bilinirse ağaçtır. Puanlama: koşullar 5, karşı örnek ve açıklama 5.
 > n − 1 kenar tek başına yetmez; ikinci bir koşul gerekir.
 
 ## orta

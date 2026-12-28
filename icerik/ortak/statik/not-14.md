@@ -186,7 +186,7 @@ Statik dersinin bütün konuları tek bir ilkeye dayanır: **dengedeki bir cisme
 5. **Birimleri ve işaretleri kontrol edin**; negatif sonuç, varsayılan yönün ters olduğunu gösterir.
 6. **Sağlama yapın**: Kullanılmayan bir denge denklemi sonucun doğruluğunu sınar.
 
-> ⚠️ Dönem boyunca en çok puan kaybettiren hatalar: eksik SCD (özellikle ağırlığın ya da bir tepki bileşeninin unutulması), birim karışıklığı (mm ile m), yayılı yükün bileşkesini yanlış noktaya koymak ve sürtünme kuvvetini dengede olmayan durumlar için μs N almaktır.
+> ⚠️ Dönem boyunca en çok puan kaybettiren hatalar: eksik SCD (özellikle ağırlığın ya da bir tepki bileşeninin unutulması), birim karışıklığı (mm ile m), yayılı yükün bileşkesini yanlış noktaya koymak ve sürtünme kuvvetini kayma eşiğinde olmayan durumlar için μs N almaktır.
 
 ## Özet
 

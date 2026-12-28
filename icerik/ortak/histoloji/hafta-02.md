@@ -230,7 +230,7 @@ Bir antibiyotiğin bakterilerin ribozomlarına bağlanarak protein sentezini boz
 - İnsan ribozomlarının çekirdek içinde bulunması
 - Bakterilerin zarlı organellerinin bulunması
 - İnsan hücrelerinin hücre duvarı taşıması
-> Prokaryot ribozomları (70S) ile ökaryot sitoplazmik ribozomları (80S) yapı olarak farklıdır; bazı antibiyotikler bu farktan yararlanır. Bakterilerde ribozom bulunmaması yanlıştır; protein sentezi için ribozom her hücrede vardır.
+> Prokaryot ribozomları (70S) ile ökaryot sitoplazmik ribozomları (80S) yapı olarak farklıdır; bazı antibiyotikler bu farktan yararlanır. Bakterilerde ribozom bulunmaması yanlıştır; protein sentezleyen her hücrede ribozom vardır.
 
 ? coktan
 Down sendromunun (trizomi 21) oluşumunda en sık rol oynayan mekanizma hangisidir?

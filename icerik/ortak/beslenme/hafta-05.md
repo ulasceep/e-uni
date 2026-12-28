@@ -321,7 +321,7 @@ Bir köyde çocuklarda raşitizm bulgularının görüldüğü bildirilmiştir. 
 
 ? klasik
 "Hasta çocuk iyileşene kadar aç bırakılmalı, ishalde süt ve yemek kesilmelidir" diyen bir anneye nasıl bir eğitim verirsiniz? Gerekçesiyle açıklayınız.
-= Gerekçe: enfeksiyon iştahı azaltır, gereksinimi ve kayıpları artırır; aç bırakma malnütrisyonu ağırlaştırır, bu da bağışıklığı zayıflatarak yeni enfeksiyonlara zemin hazırlar (kısır döngü). Eğitim: emzirmeye devam etmek, hatta sıklaştırmak; yaşına uygun beslenmeyi az ve sık öğünlerle sürdürmek; sıvı kaybını sağlık personelinin önerdiği şekilde (oral rehidratasyon) yerine koymak; iyileşme döneminde ek öğün vermek; kansızlık, dehidratasyon belirtileri (ağız kuruluğu, idrarın azalması, uyuşukluk) olursa hemen sağlık kuruluşuna başvurmak; el yıkama ve temiz su kullanımı.
+= Gerekçe: enfeksiyon iştahı azaltır, gereksinimi ve kayıpları artırır; aç bırakma malnütrisyonu ağırlaştırır, bu da bağışıklığı zayıflatarak yeni enfeksiyonlara zemin hazırlar (kısır döngü). Eğitim: emzirmeye devam etmek, hatta sıklaştırmak; yaşına uygun beslenmeyi az ve sık öğünlerle sürdürmek; sıvı kaybını sağlık personelinin önerdiği şekilde (oral rehidratasyon) yerine koymak; iyileşme döneminde ek öğün vermek; dışkıda kan, dehidratasyon belirtileri (ağız kuruluğu, idrarın azalması, uyuşukluk) olursa hemen sağlık kuruluşuna başvurmak; el yıkama ve temiz su kullanımı.
 = Puanlama: gerekçe 4 puan, eğitim içeriği 6 puan.
 > Yanlış inanışları düzeltirken anneyi suçlamadan, saygılı ve anlaşılır bir dil kullanılmalıdır.
 

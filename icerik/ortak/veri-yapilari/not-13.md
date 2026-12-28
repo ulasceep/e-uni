@@ -127,7 +127,7 @@ Bir **DAG**'ın düğümlerini, her u → v kenarı için u'nun v'den **önce** 
 Örnek DAG: A → C, B → C, B → D, C → E, D → F, E → F. Giriş dereceleri: A 0, B 0, C 2, D 1, E 1, F 2.
 Bir topolojik sıra (eşitlikte alfabetik): **A B C D E F**. (B A D C E F de geçerlidir; topolojik sıra **tek olmak zorunda değildir**.)
 
-DFS ile: her düğüm **bittiğinde** (tüm torunları işlendikten sonra) bir yığına eklenir; yığının tersi topolojik sıradır.
+DFS ile: her düğüm **bittiğinde** (tüm torunları işlendikten sonra) bir yığına eklenir; yığından çıkarma sırası topolojik sıradır.
 
 ## Sınavda nasıl çıkar?
 

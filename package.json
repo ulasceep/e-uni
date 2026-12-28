@@ -9,6 +9,7 @@
     "start": "next start",
     "lint": "next lint",
     "icerik:kontrol": "node scripts/icerik/yukle.mjs --kontrol",
+    "icerik:denetle": "node --no-warnings scripts/icerik/denetle.mjs",
     "icerik:yukle": "node scripts/icerik/yukle.mjs",
     "test": "bash scripts/test/calistir.sh"
   },

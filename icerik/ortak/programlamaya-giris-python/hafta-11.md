@@ -27,7 +27,7 @@ Bir string'in başındaki ve sonundaki boşlukları silen metot hangisidir?
 * strip
 - remove
 - cut
-> "  ali  ".strip() → "ali".
+> `"  ali  "`.strip() → "ali".
 
 ? coktan
 `print("banana".count("a"))` çıktısı nedir?
@@ -68,27 +68,51 @@ Python'da string'ler değiştirilemez; s[0] = "m" ataması hata verir.
 
 ? klasik
 Kullanıcıdan alınan bir kelimenin uzunluğunu, ilk ve son harfini, büyük harfli hâlini ve tersini yazdıran programı yazınız. "python" için çıktıları veriniz.
-= s = input(); print(len(s), s[0], s[-1], s.upper(), s[::-1]). "python" → 6 p n PYTHON nohtyp. Puanlama: len 2, indisler 2, upper 2, ters 2, çıktılar 2.
+=
+```python
+s = input()
+print(len(s), s[0], s[-1], s.upper(), s[::-1])
+```
+"python" → 6 p n PYTHON nohtyp. Puanlama: len 2, indisler 2, upper 2, ters 2, çıktılar 2.
 > Negatif indis sondan sayar.
 
 ? klasik
 Bir cümledeki sesli harflerin (İngilizce a, e, i, o, u; büyük/küçük) sayısını bulan programı yazınız. "Programlama" için sonucu veriniz.
-= sayac = 0; for c in s: if c in "aeiouAEIOU": sayac += 1. (Kısa: sum(1 for c in s if c.lower() in "aeiou").) "Programlama" → 4. Puanlama: döngü 3, in ile kontrol 5, sonuç 2.
+=
+```python
+sayac = 0
+for c in s:
+    if c in "aeiouAEIOU":
+        sayac += 1
+```
+(Kısa: sum(1 for c in s if c.lower() in "aeiou").) "Programlama" → 4. Puanlama: döngü 3, in ile kontrol 5, sonuç 2.
 > in operatörü karakterin bir string içinde olup olmadığını sınar.
 
 ? klasik
 String'lerin değiştirilemez olmasının ne anlama geldiğini açıklayınız. "kedi" string'inin ilk harfini "K" yapan kodu yazınız.
-= Bir string oluşturulduktan sonra karakterleri yerinde değiştirilemez; tüm işlemler yeni string üretir. s = "kedi"; s = "K" + s[1:] → "Kedi" (veya s.capitalize()). Puanlama: açıklama 5, kod 5.
+= Bir string oluşturulduktan sonra karakterleri yerinde değiştirilemez; tüm işlemler yeni string üretir.
+```python
+s = "kedi"
+s = "K" + s[1:]
+```
+→ "Kedi" (veya s.capitalize()). Puanlama: açıklama 5, kod 5.
 > Değişken yeni bir string'e bağlanır; eski string değişmez.
 
 ? klasik
-"  Ali Veli  " string'ine strip(), upper(), lower() ve title() uygulandığında sonuçları yazınız (strip'ten sonra diğerleri uygulanmış kabul ediniz).
+`"  Ali Veli  "` string'ine strip(), upper(), lower() ve title() uygulandığında sonuçları yazınız (strip'ten sonra diğerleri uygulanmış kabul ediniz).
 = strip → "Ali Veli"; upper → "ALI VELI"; lower → "ali veli"; title → "Ali Veli". Puanlama: her metot 2,5.
 > Metotlar zincirlenebilir: s.strip().upper().
 
 ? klasik
 Bir string'de bir karakterin kaç kez geçtiğini (a) count metoduyla, (b) döngüyle bulan kodları yazınız. "banana" ve "a" için sonucu veriniz.
-= (a) s.count("a"). (b) n = 0; for c in s: if c == "a": n += 1. Sonuç: 3. Puanlama: (a) 3, (b) 5, sonuç 2.
+= (a) `s.count("a")`. (b)
+```python
+n = 0
+for c in s:
+    if c == "a":
+        n += 1
+```
+Sonuç: 3. Puanlama: (a) 3, (b) 5, sonuç 2.
 > Döngüyle yazabilmek algoritmanın mantığını gösterir.
 
 ? klasik
@@ -164,32 +188,70 @@ find ve index metotlarının farkını "banana" örneğiyle açıklayınız: "n"
 
 ? klasik
 Bir kelimenin palindrom olup olmadığını büyük/küçük harf ve boşlukları yok sayarak kontrol eden fonksiyonu yazınız. "Kayak" ve "Ey Edip Adanada pide ye" için sonuçları veriniz.
-= def palindrom(s): t = s.lower().replace(" ", ""); return t == t[::-1]. "Kayak" → True; "Ey Edip Adanada pide ye" → "eyedipadanadapideye" → True. Puanlama: temizleme 4, karşılaştırma 4, sonuçlar 2.
+=
+```python
+def palindrom(s):
+    t = s.lower().replace(" ", "")
+    return t == t[::-1]
+```
+"Kayak" → True; "Ey Edip Adanada pide ye" → "eyedipadanadapideye" → True. Puanlama: temizleme 4, karşılaştırma 4, sonuçlar 2.
 > Dilimlemeyle ters çevirme palindrom kontrolünü tek satıra indirir.
 
 ? klasik
 Bir cümlede her kelimenin ilk harfini büyük yapan kodu (a) title ile, (b) split, capitalize ve join ile yazınız. "hello world" için sonucu veriniz.
-= (a) s.title(). (b) " ".join(k.capitalize() for k in s.split()). Sonuç: "Hello World". Puanlama: (a) 3, (b) 5, sonuç 2.
+= (a) `s.title()`. (b) `" ".join(k.capitalize() for k in s.split())`. Sonuç: "Hello World". Puanlama: (a) 3, (b) 5, sonuç 2.
 > title, kesme işaretinden sonraki harfi de büyütebilir ("ali's" → "Ali'S"); (b) yöntemi daha denetimlidir.
 
 ? klasik
 Sezar şifreleme fonksiyonunu (büyük ve küçük harfleri ayrı, diğer karakterler aynı) ord ve chr ile yazınız. "Sezar" kelimesini 3 kaydırmayla şifreleyip aynı fonksiyonla geri çözünüz.
-= def sezar(s, k): r = ""; for c in s: if c.islower(): r += chr((ord(c) - 97 + k) % 26 + 97) elif c.isupper(): r += chr((ord(c) - 65 + k) % 26 + 65) else: r += c; return r. sezar("Sezar", 3) = "Vhcdu"; sezar("Vhcdu", -3) = "Sezar". Puanlama: küçük harf 3, büyük harf 3, şifreleme 2, çözme 2.
+=
+```python
+def sezar(s, k):
+    r = ""
+    for c in s:
+        if c.islower():
+            r += chr((ord(c) - 97 + k) % 26 + 97)
+        elif c.isupper():
+            r += chr((ord(c) - 65 + k) % 26 + 65)
+        else:
+            r += c
+    return r
+```
+sezar("Sezar", 3) = "Vhcdu"; sezar("Vhcdu", -3) = "Sezar". Puanlama: küçük harf 3, büyük harf 3, şifreleme 2, çözme 2.
 > Python'da negatif sayıların % 26 sonucu 0–25 arasında olduğu için −3 ile çözme doğrudan çalışır.
 
 ? klasik
 "15/06/2000" biçimindeki bir tarihten gün, ay ve yılı tam sayı olarak ayıran kodu split ve map ile yazınız; ardından tarihi "2000-06-15" biçiminde yazdırınız.
-= g, a, y = map(int, t.split("/")); print(f"{y}-{a:02d}-{g:02d}") → 2000-06-15. Puanlama: split ve map 5, açma 2, biçim 3.
+=
+```python
+g, a, y = map(int, t.split("/"))
+print(f"{y}-{a:02d}-{g:02d}")
+```
+→ 2000-06-15. Puanlama: split ve map 5, açma 2, biçim 3.
 > :02d tek basamaklı ayı/günü iki basamaklı yazar.
 
 ? klasik
 Basit bir e-posta kontrolü yazınız: tam olarak bir "@" içermeli, "@" ile başlamamalı, "@"den sonraki kısımda en az bir "." bulunmalı ve nokta ile bitmemeli. "ali@ornek.com" ve "ali@ornek" için sonuçları veriniz.
-= def gecerli(e): if e.count("@") != 1 or e.startswith("@"): return False; alan = e.split("@")[1]; return "." in alan and not alan.endswith("."). "ali@ornek.com" → True; "ali@ornek" → False. Puanlama: @ kontrolleri 4, alan adı kontrolü 4, sonuçlar 2.
+=
+```python
+def gecerli(e):
+    if e.count("@") != 1 or e.startswith("@"):
+        return False
+    alan = e.split("@")[1]
+    return "." in alan and not alan.endswith(".")
+```
+"ali@ornek.com" → True; "ali@ornek" → False. Puanlama: @ kontrolleri 4, alan adı kontrolü 4, sonuçlar 2.
 > Gerçek doğrulama için düzenli ifadeler (re modülü) kullanılır.
 
 ? klasik
 Bir cümledeki en uzun kelimeyi ve uzunluğunu bulan kodu yazınız. "Python ile programlama öğreniyorum" için sonucu veriniz.
-= kelimeler = s.split(); en = max(kelimeler, key=len); print(en, len(en)) → "programlama" 11 ("öğreniyorum" da 11 harflidir; max eşitlikte ilk karşılaşılanı döndürür). Puanlama: split 3, max ve key 5, sonuç 2.
+=
+```python
+kelimeler = s.split()
+en = max(kelimeler, key=len)
+print(en, len(en))
+```
+→ "programlama" 11 ("öğreniyorum" da 11 harflidir; max eşitlikte ilk karşılaşılanı döndürür). Puanlama: split 3, max ve key 5, sonuç 2.
 > Eşit uzunlukta kelimeler varsa max ilk karşılaşılanı döndürür.
 
 ## zor
@@ -214,11 +276,11 @@ Bir cümledeki en uzun kelimeyi ve uzunluğunu bulan kodu yazınız. "Python ile
 
 ? coktan
 `print("ab".center(6, "*"), "7".zfill(3))` çıktısı nedir?
-- ab**** 700
-- ***ab* 007
-- **ab** 7
-- ab 007
-* **ab** 007
+- `ab**** 700`
+- `***ab* 007`
+- `**ab** 7`
+- `ab 007`
+* `**ab** 007`
 > center ortalar ve dolgu karakteri ekler; zfill başa sıfır ekler.
 
 ? coktan
@@ -259,23 +321,69 @@ Aşağıdakilerden hangisi s string'inin büyük harfli hâlini s'ye kalıcı ol
 > sorted bir string'i sıralı karakter listesine çevirir.
 
 ? klasik
-Bir string'deki boşlukları silen, art arda gelen aynı karakterleri teke indiren (ör. "aaabbc" → "abc") ve sonucu döndüren fonksiyonu yazınız. "a  aab bbc" için sonucu veriniz.
-= def sadelestir(s): s = s.replace(" ", ""); if not s: return ""; r = [s[0]]; for c in s[1:]: if c != r[-1]: r.append(c); return "".join(r). "a  aab bbc" → "aaabbbc" → "abc". Puanlama: boşluk silme 2, tekrar kontrolü 5, join 2, sonuç 1.
+Bir string'deki boşlukları silen, art arda gelen aynı karakterleri teke indiren (ör. "aaabbc" → "abc") ve sonucu döndüren fonksiyonu yazınız. `"a  aab bbc"` için sonucu veriniz.
+=
+```python
+def sadelestir(s):
+    s = s.replace(" ", "")
+    if not s:
+        return ""
+    r = [s[0]]
+    for c in s[1:]:
+        if c != r[-1]:
+            r.append(c)
+    return "".join(r)
+```
+`"a  aab bbc"` → "aaabbbc" → "abc". Puanlama: boşluk silme 2, tekrar kontrolü 5, join 2, sonuç 1.
 > Liste + join kalıbı verimli string üretimi sağlar.
 
 ? klasik
 Bir şifrenin güçlü olup olmadığını kontrol eden fonksiyonu yazınız: en az 8 karakter, en az bir büyük harf, bir küçük harf, bir rakam ve bir özel karakter (harf/rakam olmayan) içermeli. "Abc123!x" ve "abc12345" için sonuçları veriniz.
-= def guclu(s): return len(s) >= 8 and any(c.isupper() for c in s) and any(c.islower() for c in s) and any(c.isdigit() for c in s) and any(not c.isalnum() for c in s). "Abc123!x" → True; "abc12345" → False. Puanlama: uzunluk 2, dört any koşulu 6, sonuçlar 2.
+=
+```python
+def guclu(s):
+    return len(s) >= 8 and any(c.isupper() for c in s) and any(c.islower() for c in s) and any(c.isdigit() for c in s) and any(not c.isalnum() for c in s)
+```
+"Abc123!x" → True; "abc12345" → False. Puanlama: uzunluk 2, dört any koşulu 6, sonuçlar 2.
 > any, en az bir eleman koşulu sağlıyorsa True döndürür.
 
 ? klasik
 Bir metindeki kelimelerin frekansını, noktalama işaretlerini atıp küçük harfe çevirerek sözlükle hesaplayan fonksiyonu yazınız. "Bir, iki. Bir!" için sonucu veriniz.
-= def frekans(metin): for p in ".,!?;:": metin = metin.replace(p, ""); f = {}; for k in metin.lower().split(): f[k] = f.get(k, 0) + 1; return f. → {'bir': 2, 'iki': 1}. Puanlama: noktalama temizleme 3, lower ve split 3, sayma 3, sonuç 1.
+=
+```python
+def frekans(metin):
+    for p in ".,!?;:":
+        metin = metin.replace(p, "")
+    f = {}
+    for k in metin.lower().split():
+        f[k] = f.get(k, 0) + 1
+    return f
+```
+→ {'bir': 2, 'iki': 1}. Puanlama: noktalama temizleme 3, lower ve split 3, sayma 3, sonuç 1.
 > string modülündeki string.punctuation tüm noktalama işaretlerini içerir.
 
 ? klasik
 "Run-length encoding" sıkıştırmasını yazınız: "aaabccdddd" → "a3b1c2d4". Çözme fonksiyonunu da yazınız (sayıların tek basamaklı olduğunu kabul ediniz).
-= def sikistir(s): if not s: return ""; r = []; say = 1; for i in range(1, len(s)): if s[i] == s[i - 1]: say += 1 else: r.append(s[i - 1] + str(say)); say = 1; r.append(s[-1] + str(say)); return "".join(r). def ac(k): return "".join(k[i] * int(k[i + 1]) for i in range(0, len(k), 2)). "aaabccdddd" → "a3b1c2d4" → geri "aaabccdddd". Puanlama: sıkıştırma 6, açma 3, sonuç 1.
+=
+```python
+def sikistir(s):
+    if not s:
+        return ""
+    r = []
+    say = 1
+    for i in range(1, len(s)):
+        if s[i] == s[i - 1]:
+            say += 1
+        else:
+            r.append(s[i - 1] + str(say))
+            say = 1
+    r.append(s[-1] + str(say))
+    return "".join(r)
+
+def ac(k):
+    return "".join(k[i] * int(k[i + 1]) for i in range(0, len(k), 2))
+```
+"aaabccdddd" → "a3b1c2d4" → geri "aaabccdddd". Puanlama: sıkıştırma 6, açma 3, sonuç 1.
 > Son grubu döngüden sonra eklemeyi unutmamak gerekir.
 
 ? klasik
@@ -291,12 +399,22 @@ print(s.replace("a", "").upper())
 
 ? klasik
 Python'da Türkçe karakterlerle çalışırken dikkat edilmesi gereken bir büyük/küçük harf sorununu açıklayınız ("I" ve "i" harfleri). Türkçe'ye uygun bir küçük harfe çevirme fonksiyonu yazınız.
-= Python'un lower/upper metotları dilden bağımsız Unicode kurallarını uygular: "I".lower() → "i" (Türkçede "ı" olmalı), "i".upper() → "I" (Türkçede "İ" olmalı); "İ".lower() ise "i̇" (noktalı birleşik karakter) üretir. Çözüm: def tr_lower(s): return s.replace("I", "ı").replace("İ", "i").lower(). Puanlama: sorunun açıklaması 5, fonksiyon 5.
+= Python'un lower/upper metotları dilden bağımsız Unicode kurallarını uygular: "I".lower() → "i" (Türkçede "ı" olmalı), "i".upper() → "I" (Türkçede "İ" olmalı); "İ".lower() ise "i̇" (noktalı birleşik karakter) üretir. Çözüm:
+```python
+def tr_lower(s):
+    return s.replace("I", "ı").replace("İ", "i").lower()
+```
+Puanlama: sorunun açıklaması 5, fonksiyon 5.
 > Kullanıcı adlarını karşılaştırırken bu fark hatalara yol açabilir.
 
 ## kolay
 
 ? klasik
 Kullanıcının girdiği ad ve soyadı alıp baş harflerini (ör. "Ali Veli" → "A.V.") büyük harfle yazdıran programı split ile yazınız.
-= ad, soyad = input().split(); print(f"{ad[0].upper()}.{soyad[0].upper()}."). "ali veli" → "A.V.". Puanlama: split ve açma 4, indis 2, upper 2, biçim 2.
+=
+```python
+ad, soyad = input().split()
+print(f"{ad[0].upper()}.{soyad[0].upper()}.")
+```
+"ali veli" → "A.V.". Puanlama: split ve açma 4, indis 2, upper 2, biçim 2.
 > Birden fazla ad varsa: ".".join(k[0].upper() for k in s.split()) + ".".

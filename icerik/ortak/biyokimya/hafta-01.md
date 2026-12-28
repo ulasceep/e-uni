@@ -280,7 +280,7 @@ Bir hastanın kan gazı sonucu: pH 7,52; PaCO₂ 28 mmHg; HCO₃⁻ 23 mmol/L. B
 
 ? klasik
 HCO₃⁻ = 24 mmol/L ve PaCO₂ = 60 mmHg olan bir hastanın kan pH'ını hesaplayınız (log 13,3 ≈ 1,12). Sonucu yorumlayınız.
-= 0,03 × 60 = 1,8; 24/1,8 ≈ 13,3; pH = 6,1 + 1,12 = 7,22. pH düşük, PaCO₂ yüksek, HCO₃⁻ normal: kompanse edilmemiş (akut) solunumsal asidoz. CO₂ birikimi oranı 20'den 13,3'e düşürmüştür. Puanlama: hesap 3, yorum 3. {{neden: PaCO₂ değerini çözünürlük katsayısıyla çarparak çözünmüş CO₂ derişimini bul ¦ HCO₃⁻ derişimini çözünmüş CO₂ derişimine bölerek oranı bul}}
+= 0,03 × 60 = 1,8; 24/1,8 ≈ 13,3; log 13,3 ≈ 1,12; pH = 6,1 + 1,12 = 7,22. pH düşük, PaCO₂ yüksek, HCO₃⁻ normal: kompanse edilmemiş (akut) solunumsal asidoz. CO₂ birikimi oranı 20'den 13,3'e düşürmüştür. Puanlama: hesap 3, yorum 3. {{neden: PaCO₂ değerini çözünürlük katsayısıyla çarparak çözünmüş CO₂ derişimini bul ¦ HCO₃⁻ derişimini çözünmüş CO₂ derişimine bölerek oranı bul ¦ Bikarbonat/CO₂ oranının onluk logaritmasını al}}
 > Hipoventilasyon (ör. solunum depresyonu, KOAH alevlenmesi) bu tablonun tipik nedenleridir.
 
 ? klasik

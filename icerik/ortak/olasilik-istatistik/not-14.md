@@ -93,7 +93,7 @@ Toplam değişkenlik iki parçaya ayrılır: **SST = SSR + SSE**.
 | Sürekli ölçümler | Düzgün, üstel, **normal** (standartlaştırma Z = (X − μ)/σ) |
 | İki değişken | Ortak dağılım, kovaryans, korelasyon |
 | Ortalamanın dağılımı | **MLT**: X̄ ≈ N(μ, σ²/n) |
-| Parametre tahmini | Moment yöntemi, **EYO**, yansızlık |
+| Parametre tahmini | Moment yöntemi, **EÇO**, yansızlık |
 | Aralık tahmini | z / t / oran / varyans güven aralıkları |
 | Karar | z, t, oran testleri; p-değeri; I./II. tip hata, güç |
 | Karşılaştırma | İki örneklem t, eşleştirilmiş t, iki oran, ki-kare |

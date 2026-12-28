@@ -68,7 +68,7 @@ A = [[1, 2, 3], [2, 5, 8], [3, 8, 14]] matrisinin Doolittle LU ayrıştırmasın
 > L'nin köşegen altı elemanları eliminasyon çarpanlarıdır.
 
 ? klasik
-Önceki sorudaki L ve U ile b = [6, 15, 25]ᵀ için sistemi çözünüz.
+L = [[1, 0, 0], [2, 1, 0], [3, 2, 1]] ve U = [[1, 2, 3], [0, 1, 2], [0, 0, 1]] ile A = LU'dur. b = [6, 15, 25]ᵀ için Ax = b sistemini çözünüz.
 = Ld = b: d₁ = 6; d₂ = 15 − 2·6 = 3; d₃ = 25 − 3·6 − 2·3 = 1. Ux = d: x₃ = 1; x₂ = 3 − 2·1 = 1; x₁ = 6 − 2 − 3 = 1. **x = (1, 1, 1)**. Puanlama: ileri yerine koyma 2,5, geri yerine koyma 2,5. {{neden: İleri yerine koymada ilk satırdan d₁ değerini oku ¦ İkinci satırda d₁ değerini yerine koy ¦ Üçüncü satırda önceki d değerlerini yerine koy ¦ Geri yerine koymada son satırdan x₃ değerini oku ¦ İkinci satırda x₃ değerini yerine koy ¦ İlk satırda x₂ ve x₃ değerlerini yerine koy ¦ }}
 > Ayrıştırma bir kez yapıldıktan sonra her yeni b için yalnızca bu iki adım tekrarlanır.
 

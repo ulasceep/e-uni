@@ -40,7 +40,7 @@ Ek simgeler: **f** doymuş sıvı, **g** doymuş buhar, **fg** fark (örnek v_fg
 - **Doymuş su tablosu**: sıcaklığa göre (T tablosu) veya basınca göre (P tablosu).
 - **Entalpi**: **h = u + Pv** (kJ/kg). Akış içeren sistemlerde çok kullanılır.
 - **Kuruluk derecesi**: **x = m_buhar / m_toplam** (0 ≤ x ≤ 1; yalnızca karışım bölgesinde anlamlı).
-  **y = y_f + x·y_fg** (y = v, u, h, s) ⇒ **x = (v − v_f)/v_fg**. {{neden: Islak buhar karışımı özellik bağıntısını yaz ¦ Bağıntıdan kuruluk derecesi x terimini yalnız bırak}}
+  **y = y_f + x·y_fg** (y = v, u, h, s) ⇒ **x = (v − v_f)/v_fg**. {{neden:  ¦ Islak buhar karışımı özellik bağıntısını yaz ¦ Bağıntıdan kuruluk derecesi x terimini yalnız bırak}}
 
 Örnek: 1,5 m³ rijit tankta 10 kg su, 200 kPa. v = 0,15 m³/kg; v_f = 0,001061, v_g = 0,88568 ⇒ v_f < v < v_g, karışım.
 x = (0,15 − 0,001061)/0,88462 ≈ **0,168**; buhar kütlesi ≈ 1,68 kg. {{neden: Tank hacmini toplam kütleye bölerek özgül hacmi bul ¦ Verilen basınçta doymuş su tablosundan sınır değerlerini oku ¦ Özgül hacim sınırlar arasında olduğundan fazı ıslak buhar belirle ¦ Kuruluk derecesini bulup toplam kütleyle çarparak buhar kütlesini çıkar}}

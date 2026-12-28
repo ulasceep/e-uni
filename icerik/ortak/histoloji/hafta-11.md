@@ -310,7 +310,7 @@ Yetişkin bir bireyin omurga uzunluğu 70 cm olup intervertebral diskler toplam 
 
 ? klasik
 Bir kıkırdak tabakasının kalınlığı 1 mm'den 3 mm'ye çıktığında, besin maddelerinin difüzyon süresinin (t ∝ d²) nasıl değişeceğini hesaplayınız. Bu fiziksel ilkeyi kullanarak kıkırdak dokusunun neden ince yapılı olduğunu ve kalsifikasyonun kondrositleri neden öldürdüğünü açıklayınız.
-= Hesaplama: Kalınlık oranı d₂ / d₁ = 3 mm / 1 mm = 3 kat (2 puan). Difüzyon süresi mesafenin karesiyle orantılı olduğundan t₂ / t₁ = 3² = 9 katına çıkar (2 puan). İnce yapılı olma nedeni: Kıkırdak damarsızdır ve tüm besin/oksijen alışverişini difüzyonla yapar; kalınlık birkaç milimetreyi aşarsa difüzyon süresi karesel olarak uzadığı için merkezdeki hücreler yeterli besin alamaz (3 puan). Kalsifikasyonun etkisi: Matrikse kalsiyum fosfat tuzları çöktüğünde su kanalları ve geçirgenlik kapanır, difüzyon tamamen durur ve beslenemeyen kondrositler ölür (3 puan). (Toplam 10 puan.) {{neden: -}}
+= Hesaplama: Kalınlık oranı d₂ / d₁ = 3 mm / 1 mm = 3 kat (2 puan). Difüzyon süresi mesafenin karesiyle orantılı olduğundan t₂ / t₁ = 3² = 9 katına çıkar (2 puan). İnce yapılı olma nedeni: Kıkırdak damarsızdır ve tüm besin/oksijen alışverişini difüzyonla yapar; kalınlık birkaç milimetreyi aşarsa difüzyon süresi karesel olarak uzadığı için merkezdeki hücreler yeterli besin alamaz (3 puan). Kalsifikasyonun etkisi: Matrikse kalsiyum fosfat tuzları çöktüğünde su kanalları ve geçirgenlik kapanır, difüzyon tamamen durur ve beslenemeyen kondrositler ölür (3 puan). (Toplam 10 puan.) {{neden: Yeni kalınlığı eski kalınlığa böl}}
 > Sayısal oranın doğrusal (3 kat) değil karesel (9 kat) olduğu adım adım gösterilmelidir.
 
 ? klasik

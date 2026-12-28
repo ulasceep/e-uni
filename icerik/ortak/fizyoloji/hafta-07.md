@@ -149,7 +149,7 @@ Bir arteriyolün yarıçapı yarıya inerse damar direnci yaklaşık kaç kat ar
 > Poiseuille yasasına göre direnç yarıçapın dördüncü kuvvetiyle ters orantılıdır: (1/0,5)⁴ = 2⁴ = 16.
 
 ? coktan
-Anjiyotensin II'nin etkilerinden biri değildir?
+Aşağıdakilerden hangisi anjiyotensin II'nin etkilerinden biri değildir?
 - Arteriyollerde vazokonstriksiyon
 - Aldosteron salgısının artması
 - Susama hissinin artması
@@ -275,7 +275,7 @@ Kol çevresine göre dar bir tansiyon manşonu kullanılması kan basıncının 
 
 ? klasik
 Kalp yetersizliği olan bir hastada S3 sesi, bacaklarda ödem ve akciğer bazallerinde raller vardır. Bu bulguları ön yük, Frank-Starling mekanizması ve Starling kuvvetleriyle açıklayınız; ön yükü azaltmaya yönelik hemşirelik uygulamalarını yazınız.
-= Yetersiz ventrikül kanı tam atamaz; SSH ve DSH artar, ventrikül genişler. Frank-Starling mekanizması bir sınıra kadar gücü artırır, ancak aşırı genişlemiş ventrikülde lif örtüşmesi bozulur ve güç azalır. Erken diyastolde kanın genişlemiş, dolu ventrikül duvarına çarpması S3'ü oluşturur. Sol kalp yetersizliğinde pulmoner kapiller hidrostatik basınç yükselir, sıvı akciğer interstisyumu ve alveollere geçer (raller); sağ kalp yetersizliğinde sistemik venöz basınç ve kapiller hidrostatik basınç artar (bacak ödemi). Ayrıca azalmış debi RAAS'ı uyararak sıvı tutulmasını artırır. Uygulamalar: yarı oturur pozisyon (venöz dönüşü azaltır); hekim önerisine göre sıvı ve tuz kısıtlaması; istemli diüretik; günlük tartı ve A-Ç izlemi; ödemli bacakları kalp seviyesine kaldırma (oturur durumda); hastaya kilo artışını bildirmesini öğretmek. Puanlama: S3 ve ventrikül değişiklikleri 3, raller ve ödem mekanizmaları 4, RAAS 1, hemşirelik 4, toplam 12 puan.
+= Yetersiz ventrikül kanı tam atamaz; SSH ve DSH artar, ventrikül genişler. Frank-Starling mekanizması bir sınıra kadar gücü artırır, ancak aşırı genişlemiş ventrikülde lif örtüşmesi bozulur ve güç azalır. Erken diyastolde kanın genişlemiş, dolu ventrikül duvarına çarpması S3'ü oluşturur. Sol kalp yetersizliğinde pulmoner kapiller hidrostatik basınç yükselir, sıvı akciğer interstisyumu ve alveollere geçer (raller); sağ kalp yetersizliğinde sistemik venöz basınç ve kapiller hidrostatik basınç artar (bacak ödemi). Ayrıca azalmış debi RAAS'ı uyararak sıvı tutulmasını artırır. Uygulamalar: yarı oturur pozisyon (venöz dönüşü azaltır); hekim önerisine göre sıvı ve tuz kısıtlaması; istemli diüretik; günlük tartı ve A-Ç izlemi; hastaya kilo artışını bildirmesini öğretmek. (Bacakları yükseltmek ödemi rahatlatabilir, ancak venöz dönüşü ve ön yükü artırdığı için ön yükü azaltan bir uygulama sayılmaz.) Puanlama: S3 ve ventrikül değişiklikleri 3, raller ve ödem mekanizmaları 4, RAAS 1, hemşirelik 4, toplam 12 puan.
 > Yetişkinde S3 genellikle kalp yetersizliğini düşündürür.
 
 ? klasik

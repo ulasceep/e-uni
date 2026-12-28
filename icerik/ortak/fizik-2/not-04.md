@@ -58,7 +58,7 @@ Küresel simetride E_r = −dV/dr: V = kQ/r ⇒ E = kQ/r² ✓. {{neden:  ¦ Pot
 - Eşpotansiyel yüzey üzerinde yük taşımak **iş gerektirmez**; alan çizgileri eşpotansiyel yüzeylere **diktir**.
 - Noktasal yük: eş merkezli küreler. Düzgün alan: alana dik düzlemler.
 - **İletken eşpotansiyeldir** (yüzeyi ve içi aynı potansiyelde). R = 10 cm küre 1000 V'ta ise Q = VR/k ≈ 11 nC.
-- **Bağlı küreler**: R₁ = 2 cm, R₂ = 6 cm, toplam 8 nC ⇒ Q ∝ R ⇒ Q₁ = 2 nC, Q₂ = 6 nC, ortak V ≈ 899 V. Küçük kürede yüzey alanı daha büyüktür (sivri uç etkisi). {{neden:  ¦ İki kürenin yüzey potansiyellerini eşitleyerek yüklerin yarıçapla orantılı olduğunu gör}}
+- **Bağlı küreler**: R₁ = 2 cm, R₂ = 6 cm, toplam 8 nC ⇒ Q ∝ R ⇒ Q₁ = 2 nC, Q₂ = 6 nC, ortak V ≈ 899 V. Küçük kürenin yüzeyindeki elektrik alanı daha büyüktür (sivri uç etkisi). {{neden:  ¦ İki kürenin yüzey potansiyellerini eşitleyerek yüklerin yarıçapla orantılı olduğunu gör}}
 
 ## Sınavda nasıl çıkar?
 

@@ -51,8 +51,8 @@ Yük yoğunlukları: çizgisel λ = dq/dl, yüzeysel σ = dq/dA, hacimsel ρ = d
 
 a = qE/m (düzgün alanda sabit ivme ⇒ Fizik I'deki kinematik denklemler).
 - Elektron, E = 1000 N/C, durgun başlayıp 1 cm: a ≈ 1,76 × 10¹⁴ m/s², t ≈ 10,7 ns, v ≈ 1,88 × 10⁶ m/s.
-- **Saptırma (katot ışını tüpü)**: v₀ = 2 × 10⁷ m/s elektron, 5 cm uzunluklu levhalar arası E = 2000 N/C ⇒ t = L/v₀, sapma {{neden:  ¦ Yatay sabit hızla uçuş süresini bul, düşey ivmeyle sapmayı yaz}}
-  y = (1/2)(eE/m)t² ≈ **1,1 mm**, sapma açısı ≈ 2,5°.
+- **Saptırma (katot ışını tüpü)**: v₀ = 2 × 10⁷ m/s elektron, 5 cm uzunluklu levhalar arası E = 2000 N/C ⇒ t = L/v₀, sapma
+  y = (1/2)(eE/m)t² ≈ **1,1 mm**, sapma açısı ≈ 2,5°. {{neden:  ¦ Yatay sabit hızla uçuş süresini bul, düşey ivmeyle sapmayı yaz}}
 - **Millikan yağ damlası**: m = 10⁻¹⁴ kg damlayı E = 3 × 10⁵ N/C'de asılı tutmak için q = mg/E ≈ 3,27 × 10⁻¹⁹ C ≈ **2e**. {{neden: Aşağı yönlü ağırlığı yukarı yönlü elektriksel kuvvete eşitleyip yükü çek}}
 
 ## Sınavda nasıl çıkar?

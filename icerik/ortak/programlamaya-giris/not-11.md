@@ -118,6 +118,7 @@ for (int i = 0; s[i]; i++) {
 
 ```c
 if (islower(c)) c = (c - 'a' + 3) % 26 + 'a';
+else if (isupper(c)) c = (c - 'A' + 3) % 26 + 'A';
 // "xyz" → "abc", "Sezar" → "Vhcdu"
 ```
 

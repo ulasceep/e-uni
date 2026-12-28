@@ -48,7 +48,7 @@ Aşağıdakilerden hangisi bir kısmi sıralamadır?
 > ekok(4, 6) = 12.
 
 ? dy
-İki farklı denklik sınıfı ya aynıdır ya da kesişimleri boş kümedir.
+İki denklik sınıfı ya aynıdır ya da kesişimleri boş kümedir.
 = doğru
 > Denklik sınıfları bir bölümleme oluşturur.
 

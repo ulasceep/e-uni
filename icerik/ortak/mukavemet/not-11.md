@@ -20,10 +20,10 @@ r/t ≳ 10 ise cidar boyunca gerilme düzgün kabul edilir (r: iç yarıçap, t:
 - Silindirik kaplar bu yüzden genellikle **boyuna dikiş boyunca** (çevresel gerilmenin etkisiyle) yarılır. Sosis
   pişerken boyuna çatlar.
 - Kalınlık tasarımı: t ≥ pr/σ_em (silindir), t ≥ pr/(2σ_em) (küre). Küre aynı basınç için yarı kalınlık ister.
-- Dış yüzeyde σ₃ = 0, iç yüzeyde σ₃ = −p; ince cidarda p ≪ σ₁ olduğundan genellikle ihmal edilir. Ama **mutlak en büyük {{neden: -}}
+- Dış yüzeyde σ₃ = 0, iç yüzeyde σ₃ = −p; ince cidarda p ≪ σ₁ olduğundan genellikle ihmal edilir. Ama **mutlak en büyük
   kayma** σ₃ = 0 ile hesaplanır: τ_mutlak = σ₁/2 = pr/(2t). {{neden: -}}
-- Şekil değiştirme (Hooke): ε_çevre = (σ₁ − νσ₂)/E; yarıçaptaki artış Δr = r·ε_çevre. Örnek (E = 200 GPa, ν = 0,3): {{neden: -}}
-  ε_çevre = (100 − 15)/200 000 = 425μ ⇒ Δr ≈ 0,21 mm. {{neden: σ₁, σ₂, E ve ν değerlerini Hooke bağıntısına koy ¦ Yarıçap r ile çevresel şekil değiştirme ε_çevre değerini çarp}}
+- Şekil değiştirme (Hooke): ε_çevre = (σ₁ − νσ₂)/E; yarıçaptaki artış Δr = r·ε_çevre. Örnek (E = 200 GPa, ν = 0,3):
+  ε_çevre = (100 − 15)/200 000 = 425μ ⇒ Δr ≈ 0,21 mm. {{neden: İki eksenli gerilmede çevresel gerinimi Hooke yasasıyla yaz ¦ Çevre uzaması yarıçapla orantılı olduğundan gerinimi yarıçapla çarp ¦ σ₁, σ₂, E ve ν değerlerini Hooke bağıntısına koy ¦ Yarıçap r ile çevresel şekil değiştirme ε_çevre değerini çarp}}
 - Eğik kaynak dikişi: dikiş normali çevresel yönle θ yapıyorsa dönüşüm denklemleri (10. hafta) kullanılır.
 
 ## 2. Birleşik yüklemeler
@@ -37,10 +37,10 @@ Doğrusal elastik bölgede her yükün etkisi ayrı hesaplanıp **süperpoze** e
 
 **Eğilme + burulma (miller):** dolu dairesel milde yüzeyde σ = 32M/(πd³), τ = 16T/(πd³). Asal gerilmeler:
 σ_1,2 = σ/2 ± √((σ/2)² + τ²). {{neden: -}}
-- Örnek: d = 50 mm, M = 1,2 kN·m, T = 1,5 kN·m ⇒ σ ≈ 97,8 MPa, τ ≈ 61,1 MPa ⇒ σ₁ ≈ 127,2, σ₂ ≈ −29,4, {{neden:  ¦ Dolu dairesel mil için eğilme ve burulma formüllerini uygula ¦ Bulunan σ ve τ değerlerini asal gerilme bağıntısına koy}}
-  τ_max ≈ 78,3 MPa. {{neden: Asal gerilmeler farkının yarısını alarak en büyük kaymayı bul}}
+- Örnek: d = 50 mm, M = 1,2 kN·m, T = 1,5 kN·m ⇒ σ ≈ 97,8 MPa, τ ≈ 61,1 MPa ⇒ σ₁ ≈ 127,2, σ₂ ≈ −29,4,
+  τ_max ≈ 78,3 MPa. {{neden:  ¦ Dolu dairesel mil için eğilme ve burulma formüllerini uygula ¦ Bulunan σ ve τ değerlerini asal gerilme bağıntısına koy}}
 - Kısa formüller: Tresca'ya göre **τ_max = 16√(M² + T²)/(πd³)**; von Mises'e göre
-  **σ_eş = 32√(M² + 0,75T²)/(πd³)**. {{neden: Eğilme ve burulma gerilmelerini von Mises kriterinde birleştir}}
+  **σ_eş = 32√(M² + 0,75T²)/(πd³)**. {{neden: Eğilme ve burulma gerilmelerini Tresca kriterinde birleştir ¦ Eğilme ve burulma gerilmelerini von Mises kriterinde birleştir}}
 
 **Basınç + burulma (borular):** kapalı ince boru, p = 4 MPa, r = 50, t = 3 mm, T = 2 kN·m ⇒ σ_çevre ≈ 66,7, σ_boy ≈ 33,3,
 τ = T/(2πr²t) ≈ 42,4 MPa ⇒ σ₁ ≈ 95,6, σ₂ ≈ 4,4 MPa. {{neden:  ¦ İnce cidarlı basınçlı kap ve burulma formüllerini ayrı uygula ¦ Elde edilen normal ve kayma gerilmelerinden asal gerilmeleri bul}}
@@ -50,8 +50,8 @@ Doğrusal elastik bölgede her yükün etkisi ayrı hesaplanıp **süperpoze** e
 Çekme deneyi tek eksenli σ_y verir; çok eksenli durumda hangi birleşimin akmaya yol açtığı kriterlerle belirlenir.
 
 **Tresca (en büyük kayma gerilmesi):** akma, τ_mutlak çekme deneyindeki akma kaymasına (σ_y/2) ulaşınca başlar:
-- **σ_maks − σ_min = σ_y** (σ₃ = 0 dahil). Düzlem gerilmede: aynı işaretli σ₁, σ₂ için |σ₁| ≤ σ_y, |σ₂| ≤ σ_y; {{neden: -}}
-  zıt işaretliyse |σ₁ − σ₂| ≤ σ_y. Grafikte altıgen.
+- **σ_maks − σ_min = σ_y** (σ₃ = 0 dahil). Düzlem gerilmede: aynı işaretli σ₁, σ₂ için |σ₁| ≤ σ_y, |σ₂| ≤ σ_y;
+  zıt işaretliyse |σ₁ − σ₂| ≤ σ_y. Grafikte altıgen. {{neden: -}}
 
 **von Mises (en büyük çarpılma enerjisi):** eşdeğer gerilme
 - **σ_eş = √(σ₁² − σ₁σ₂ + σ₂²)** (düzlem gerilme) ≤ σ_y. Grafikte elips.
@@ -63,7 +63,7 @@ Doğrusal elastik bölgede her yükün etkisi ayrı hesaplanıp **süperpoze** e
 
 Örnekler:
 - Silindir (σ₁ = 100, σ₂ = 50, σ₃ = 0): Tresca 100 MPa, von Mises ≈ 86,6 MPa.
-- σ_x = 80, σ_y = −40, τ = 30 (σ₁ ≈ 87,1, σ₂ ≈ −47,1), σ_y = 250 MPa ⇒ von Mises ≈ 117,9 (n ≈ 2,12), Tresca 134,2 (n ≈ 1,86). {{neden:  ¦ Asal gerilmeleri akma kriterlerine koyup σ_y ile güvenlik katsayısını bul}}
+- σ_x = 80, σ_y = −40, τ = 30 (σ₁ ≈ 87,1, σ₂ ≈ −47,1), akma dayanımı 250 MPa ⇒ von Mises ≈ 117,9 (n ≈ 2,12), Tresca 134,2 (n ≈ 1,86). {{neden:  ¦ Asal gerilmeleri akma kriterlerine koyup akma dayanımıyla güvenlik katsayısını bul}}
 
 ## 4. Gevrek malzemeler
 

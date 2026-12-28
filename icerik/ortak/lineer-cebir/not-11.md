@@ -19,8 +19,8 @@ T(1, 0, 0) = (1, 0) = ½(1, 1) + ½(1, −1); T(1, 1, 0) = (2, 1) = (3/2)(1, 1) 
 
 **Polinom örnekleri** (taban {1, x, x²}):
 - Türev D : P₂ → P₂: D(1) = 0, D(x) = 1, D(x²) = 2x ⇒ [D] = [0 1 0; 0 0 2; 0 0 0]. {{neden: Standart polinom tabanının her elemanının türevini al ¦ Türevlerin standart tabandaki koordinatlarını sütunlara yerleştir}}
-- Öteleme T(p) = p(x + 1): T(1) = 1, T(x) = 1 + x, T(x²) = 1 + 2x + x² ⇒ [T] = [1 1 1; 0 1 2; 0 0 1]. {{neden: Standart taban polinomlarını öteleyip açarak görüntüleri bul ¦ Görüntü polinomlarının katsayılarını matrisin sütunlarına yerleştir}}
-  p = 2 − x + 3x² ⇒ [T](2, −1, 3) = (4, 5, 3) ⇒ p(x + 1) = 4 + 5x + 3x² ✓. {{neden:  ¦ Dönüşüm matrisini polinomun koordinat vektörüyle çarp ¦ Elde edilen koordinat vektörünü polinom biçimine geri çevir}}
+- Öteleme T(p) = p(x + 1): T(1) = 1, T(x) = 1 + x, T(x²) = 1 + 2x + x² ⇒ [T] = [1 1 1; 0 1 2; 0 0 1].
+  p = 2 − x + 3x² ⇒ [T](2, −1, 3) = (4, 5, 3) ⇒ p(x + 1) = 4 + 5x + 3x² ✓. {{neden: Standart taban polinomlarını öteleyip açarak görüntüleri bul ¦ Görüntü polinomlarının katsayılarını matrisin sütunlarına yerleştir ¦  ¦ Dönüşüm matrisini polinomun koordinat vektörüyle çarp ¦ Elde edilen koordinat vektörünü polinom biçimine geri çevir}}
 
 ## 2. Geçiş (taban değiştirme) matrisi
 

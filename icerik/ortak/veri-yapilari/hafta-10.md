@@ -78,7 +78,18 @@ AVL ağacındaki dört dengesizlik durumunu (LL, RR, LR, RL) tanımlayınız ve 
 
 ? klasik
 Sağa dönme (LL durumu için) fonksiyonunu C ile yazınız; yüksekliklerin hangi sırayla güncellenmesi gerektiğini açıklayınız.
-= Dugum *sagaDon(Dugum *z) { Dugum *y = z->sol; z->sol = y->sag; y->sag = z; guncelle(z); guncelle(y); return y; } Önce z güncellenir, çünkü dönmeden sonra z, y'nin çocuğu olmuştur ve y'nin yüksekliği z'nin yeni yüksekliğine bağlıdır. Puanlama: işaretçi değişiklikleri 5, güncelleme sırası 3, dönüş 2.
+=
+```c
+Dugum *sagaDon(Dugum *z) {
+    Dugum *y = z->sol;
+    z->sol = y->sag;
+    y->sag = z;
+    guncelle(z);
+    guncelle(y);
+    return y;
+}
+```
+Önce z güncellenir, çünkü dönmeden sonra z, y'nin çocuğu olmuştur ve y'nin yüksekliği z'nin yeni yüksekliğine bağlıdır. Puanlama: işaretçi değişiklikleri 5, güncelleme sırası 3, dönüş 2.
 > Fonksiyon yeni alt ağaç kökünü döndürür; çağıran ebeveyn bağlantısını günceller.
 
 ? klasik
@@ -179,7 +190,35 @@ Yüksekliği h olan AVL ağacının en az düğüm sayısı için yineleme bağ�
 
 ? klasik
 AVL ekleme fonksiyonunu dört durumu kontrol edecek şekilde C ile yazınız (sagaDon, solaDon, yuk ve guncelle hazır kabul edilsin).
-= Dugum *ekle(Dugum *k, int x) { if (!k) return yeni(x); if (x < k->veri) k->sol = ekle(k->sol, x); else if (x > k->veri) k->sag = ekle(k->sag, x); else return k; guncelle(k); int df = yuk(k->sol) − yuk(k->sag); if (df > 1 && x < k->sol->veri) return sagaDon(k); if (df < −1 && x > k->sag->veri) return solaDon(k); if (df > 1 && x > k->sol->veri) { k->sol = solaDon(k->sol); return sagaDon(k); } if (df < −1 && x < k->sag->veri) { k->sag = sagaDon(k->sag); return solaDon(k); } return k; } Puanlama: BST ekleme 2, yükseklik/DF 2, dört durum 1,5'er.
+=
+```c
+Dugum *ekle(Dugum *k, int x) {
+    if (!k)
+        return yeni(x);
+    if (x < k->veri)
+        k->sol = ekle(k->sol, x);
+    else if (x > k->veri)
+        k->sag = ekle(k->sag, x);
+    else
+        return k;
+    guncelle(k);
+    int df = yuk(k->sol) - yuk(k->sag);
+    if (df > 1 && x < k->sol->veri)
+        return sagaDon(k);
+    if (df < -1 && x > k->sag->veri)
+        return solaDon(k);
+    if (df > 1 && x > k->sol->veri) {
+        k->sol = solaDon(k->sol);
+        return sagaDon(k);
+    }
+    if (df < -1 && x < k->sag->veri) {
+        k->sag = sagaDon(k->sag);
+        return solaDon(k);
+    }
+    return k;
+}
+```
+Puanlama: BST ekleme 2, yükseklik/DF 2, dört durum 1,5'er.
 > Özyinelemenin dönüşünde her ata kontrol edilir.
 
 ? klasik
@@ -222,7 +261,7 @@ Kırmızı-siyah ağaçların AVL ağaçlarına göre tipik avantajı nedir?
 - Daha hızlı arama
 * Ekleme/silmede daha az dönme gerektirmesi
 - Sıralı gezinme yapabilmesi
-- Daha az bellek kullanmaması
+- Daha az bellek kullanması
 > Daha gevşek denge, güncellemeleri ucuzlatır; AVL ise aramada biraz daha hızlıdır.
 
 ? coktan
@@ -260,7 +299,23 @@ AVL ağacından silme işleminin eklemeden farkını açıklayınız. Silme sonr
 
 ? klasik
 Sola dönme fonksiyonunu yazınız ve RL durumunu iki dönmeyle çözen kodu bu fonksiyon ve sagaDon ile ifade ediniz. Neden tek bir sola dönmenin RL durumunu çözmediğini 10, 30, 20 örneğiyle gösteriniz.
-= Dugum *solaDon(Dugum *x) { Dugum *y = x->sag; x->sag = y->sol; y->sol = x; guncelle(x); guncelle(y); return y; } RL: k->sag = sagaDon(k->sag); return solaDon(k); Örnek: 10 (sağ 30 (sol 20)). Yalnızca 10'da sola dönme: kök 30, sol 10 (sağ 20) — 30'da DF +2 olur, ağaç yine dengesizdir. Önce 30'da sağa dönme 10 (sağ 20 (sağ 30)) yapar (RR durumu); sonra 10'da sola dönme kök 20 (10, 30) verir. Puanlama: solaDon 4, RL kodu 2, örnek 4.
+=
+```c
+Dugum *solaDon(Dugum *x) {
+    Dugum *y = x->sag;
+    x->sag = y->sol;
+    y->sol = x;
+    guncelle(x);
+    guncelle(y);
+    return y;
+}
+```
+RL:
+```c
+k->sag = sagaDon(k->sag);
+return solaDon(k);
+```
+Örnek: 10 (sağ 30 (sol 20)). Yalnızca 10'da sola dönme: kök 30, sol 10 (sağ 20) — 30'da DF +2 olur, ağaç yine dengesizdir. Önce 30'da sağa dönme 10 (sağ 20 (sağ 30)) yapar (RR durumu); sonra 10'da sola dönme kök 20 (10, 30) verir. Puanlama: solaDon 4, RL kodu 2, örnek 4.
 > Çift dönme, "zikzak" yapıyı önce düz bir çizgiye çevirir.
 
 ? klasik

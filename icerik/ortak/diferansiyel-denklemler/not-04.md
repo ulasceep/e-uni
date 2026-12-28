@@ -70,7 +70,7 @@ y²dx + (2xy − y²eʸ)dy = 0 ⇒ F = xy² − ∫y²eʸdy = **xy² − (y² �
 | (y dx − x dy)/y² | d(x/y) |
 | (x dy − y dx)/(x² + y²) | d(arctan(y/x)) |
 | (x dx + y dy)/(x² + y²) | d((1/2)ln(x² + y²)) |
-| (x dy − y dx)/(xy) | d(ln|y/x|) |
+| (x dy − y dx)/(xy) | d(ln\|y/x\|) |
 
 **Örnek 8**: y dx − x dy = 0. μ = 1/x², 1/y², 1/(xy) hepsi çarpandır: d(−y/x) = 0 ⇒ **y = Cx**. (İntegrasyon çarpanı tek değildir.) {{neden:  ¦ Bölüm türevi biçimine getirmek için integrasyon çarpanıyla çarp ¦ İki tarafın integralini alıp y değişkenini yalnız bırak}}
 

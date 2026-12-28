@@ -244,7 +244,7 @@ Kabarcık itme (bubble pushing) yöntemini açıklayınız. F = ((A + B)' + (C' 
 ? klasik
 Bir tasarımcı yalnızca 2 girişli NAND kapısı içeren 7400 entegrelerine sahiptir (her entegrede 4 kapı). F = AB' + A'B + C fonksiyonu için kaç entegre gerektiğini bulunuz (A', B', C' hazır değil).
 = F = (A ⊕ B) + C. X = A ⊕ B için 4 NAND gerekir. OR için F = (X' · C')' yazılır: X' = NAND(X, X) (1 kapı), C' = NAND(C, C) (1 kapı), çıkış NAND(X', C') (1 kapı). Toplam 4 + 3 = 7 NAND ⇒ 2 adet 7400 (8 kapı, biri boşta). Puanlama: ifade 3, kapı sayısı 5, entegre sayısı 2. {{neden: XOR ve OR bloklarının kapı sayılarını topla ¦ Toplam kapı sayısını entegre başına kapasiteye bölüp yukarı yuvarla}}
-> 3 girişli NAND olsaydı F = (G2 · G3 · C')' ile 6 kapı yeterdi.
+> 3 girişli NAND olsaydı F = (G2 · G3 · C')' ile 5 kapı yeterdi.
 
 ? klasik
 F(A, B, C, D) = Σm(1, 3, 4, 6, 9, 11, 12, 14) fonksiyonunu sadeleştiriniz ve (a) NAND-NAND, (b) XOR kullanılarak gerçekleyiniz.

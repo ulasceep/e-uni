@@ -75,7 +75,7 @@ A = [[1, 1], [4, 1]] için X' = AX, X(0) = (1, 0) problemini çözünüz.
 ? klasik
 2 × 2 bir X' = AX sisteminde denge noktasının (orijin) türünü özdeğerlere göre sınıflandırınız; iz ve determinant ile nasıl belirlenebileceğini açıklayınız.
 = Gerçel aynı işaretli: negatif ⇒ kararlı düğüm, pozitif ⇒ kararsız düğüm. Zıt işaretli ⇒ eyer. Karmaşık α ± iβ: α < 0 kararlı odak, α > 0 kararsız odak, α = 0 merkez. λ² − Tλ + Δ = 0 (T = tr A, Δ = det A): Δ < 0 ⇒ eyer; Δ > 0 ve T² − 4Δ < 0 ⇒ odak/merkez (T'nin işaretine göre); Δ > 0 ve T² − 4Δ ≥ 0 ⇒ düğüm. Puanlama: sınıflandırma 6, iz-determinant 4. {{neden: İki gerçel özdeğer de negatifse çözümler orijine yaklaşır ¦  ¦ İki gerçel özdeğer de pozitifse çözümler orijinden uzaklaşır ¦ Özdeğerler zıt işaretliyse bir yönde yaklaşır, diğerinde uzaklaşır ¦  ¦ Determinant negatifse özdeğerler gerçel ve zıt işaretlidir ¦  ¦  ¦ Determinant pozitif ve diskriminant negatif değilse özdeğerler aynı işaretli gerçeldir}}
-> Kararlılık için T < 0 ve Δ > 0 gerekir ve yeterlidir.
+> Asimptotik kararlılık için T < 0 ve Δ > 0 gerekir ve yeterlidir.
 
 ## orta
 

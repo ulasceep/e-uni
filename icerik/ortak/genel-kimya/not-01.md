@@ -35,6 +35,7 @@ karşımıza çıkar: korozyon, yakıtlar, malzeme seçimi, su arıtma ve pil te
 | Sıcaklık | K |
 | Madde miktarı | mol |
 | Elektrik akımı | A |
+| Işık şiddeti | cd |
 
 **Ön ekler:**
 

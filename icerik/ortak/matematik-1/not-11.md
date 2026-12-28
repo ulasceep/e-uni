@@ -9,11 +9,11 @@ birleştiren kalkülüsün en önemli sonucunu, **analizin temel teoremini** gö
 [a, b] aralığını n eşit parçaya böl: her parçanın genişliği **Δx = (b − a)/n**. Her parçada bir yükseklik seç (sol uç, sağ uç ya da orta nokta) ve
 dikdörtgenlerin alanlarını topla:
 
-**Rₙ = Σ f(xᵢ*) Δx**
+**Rₙ = Σ f(xᵢ*) Δx** {{neden: Aralığı n parçaya böl, her dikdörtgenin alanını topla}}
 
 n büyüdükçe dikdörtgenler incelir ve toplam gerçek alana yaklaşır:
 
-**∫ₐᵇ f(x) dx = lim (n → ∞) Σ f(xᵢ*) Δx**
+**∫ₐᵇ f(x) dx = lim (n → ∞) Σ f(xᵢ*) Δx** {{neden: Parça sayısını sonsuza götürerek Riemann toplamının limitini al}}
 
 ### Örnek
 

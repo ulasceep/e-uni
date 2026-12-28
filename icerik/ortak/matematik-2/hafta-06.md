@@ -30,7 +30,7 @@ Kutupsal (2, π/3) noktasının kartezyen koordinatları nedir?
 > x = 2 cos 60°, y = 2 sin 60°. {{neden: Kutupsaldan kartezyene dönüşüm formüllerini uygula}}
 
 ? coktan
-Kutupsal koordinatlarda r = θ₁ ≤ θ ≤ θ₂ aralığındaki bir eğrinin sınırladığı alan formülü hangisidir?
+Kutupsal koordinatlarda r = f(θ) eğrisinin θ₁ ≤ θ ≤ θ₂ aralığında sınırladığı alanın formülü hangisidir?
 - ∫ r dθ
 - ∫ r² dθ
 - (1/2) ∫ r dθ

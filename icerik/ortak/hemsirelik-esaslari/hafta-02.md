@@ -312,7 +312,7 @@ Bir cerrahi klinikte 1 ayda toplam 500 santral venöz kateter gününde 4 santra
 
 ? klasik
 Ticari %5'lik sodyum hipoklorit (yaklaşık 50.000 ppm) kullanarak (a) kan döküntüsü temizliği için 1.000 mL 1/10'luk ve (b) genel yüzey dezenfeksiyonu için 1.000 mL 1/100'lük çözelti hazırlama hesabını adım adım yapınız; hazırlama sırasında uyulması gereken iki güvenlik kuralını yazınız.
-= (a) 1/10'luk 1.000 mL çözelti: `1.000 / 10 = 100 mL` çamaşır suyu + `1.000 - 100 = 900 mL` soğuk su (aktif klor: 5.000 ppm). (b) 1/100'lük 1.000 mL çözelti: `1.000 / 100 = 10 mL` çamaşır suyu + `1.000 - 10 = 990 mL` soğuk su (aktif klor: 500 ppm). İki güvenlik kuralı: Çözeltiler günlük taze ve soğuk suyla hazırlanmalıdır; amonyak veya asitli temizleyicilerle kesinlikle karıştırılmamalıdır (zehirli klor gazı açığa çıkar). Puanlama ölçütü (10 puan): 1/10 hesabı 3,5 puan, 1/100 hesabı 3,5 puan, iki güvenlik kuralı 3 puan (her biri 1,5 puan).
+= (a) 1/10'luk 1.000 mL çözelti: `1.000 / 10 = 100 mL` çamaşır suyu + `1.000 - 100 = 900 mL` soğuk su (aktif klor: 5.000 ppm). (b) 1/100'lük 1.000 mL çözelti: `1.000 / 100 = 10 mL` çamaşır suyu + `1.000 - 10 = 990 mL` soğuk su (aktif klor: 500 ppm). İki güvenlik kuralı: Çözeltiler günlük taze ve soğuk suyla hazırlanmalıdır; amonyak veya asitli temizleyicilerle kesinlikle karıştırılmamalıdır (asitle klor gazı, amonyakla kloramin gazı çıkar; ikisi de zehirlidir). Puanlama ölçütü (10 puan): 1/10 hesabı 3,5 puan, 1/100 hesabı 3,5 puan, iki güvenlik kuralı 3 puan (her biri 1,5 puan).
 > Yanlış seyreltme ya yüzeyde etkisiz kalır ya da çalışan için toksik maruziyet doğurur; soğuk su ve günlük hazırlık etkin klor düzeyini korur.
 
 ? klasik

@@ -223,7 +223,7 @@ y'' + 3y' + 2y = 1/(1 + eˣ) denklemini parametrelerin değişimiyle çözünüz
 
 ? klasik
 y'' + 2y' + y = e⁻ˣ ln x (x > 0) denklemini çözünüz.
-= y₁ = e⁻ˣ, y₂ = xe⁻ˣ, W = e⁻²ˣ. u₁' = −xe⁻ˣ · e⁻ˣ ln x / e⁻²ˣ = −x ln x ⇒ u₁ = −(x²/2)ln x + x²/4. u₂' = ln x ⇒ u₂ = x ln x − x. y_p = e⁻ˣ[−(x²/2)ln x + x²/4 + x² ln x − x²] = e⁻ˣ[(x²/2)ln x − (3/4)x²] = (x²e⁻ˣ/4)(2 ln x − 3). Puanlama: W 2, u₁ 3, u₂ 2, sadeleştirme 3. {{neden: Çift kökten temel çözümleri yaz ve Wronskiyeni bul ¦ İlk parametre formülünde yerine koyup üstel terimleri sadeleştir ¦ Kısmi integrasyon uygulayarak u₁' ifadesinin integralini al ¦ İkinci parametre formülünde yerine koyup sadeleştir ¦ Kısmi integrasyonla u₂'yi bul, y_p'de yerine koyup benzer terimleri topla}}
+= y₁ = e⁻ˣ, y₂ = xe⁻ˣ, W = e⁻²ˣ. u₁' = −xe⁻ˣ · e⁻ˣ ln x / e⁻²ˣ = −x ln x ⇒ u₁ = −(x²/2)ln x + x²/4. u₂' = ln x ⇒ u₂ = x ln x − x. y_p = e⁻ˣ[−(x²/2)ln x + x²/4 + x² ln x − x²] = e⁻ˣ[(x²/2)ln x − (3/4)x²] = (x²e⁻ˣ/4)(2 ln x − 3). Genel çözüm y = (c₁ + c₂x)e⁻ˣ + (x²e⁻ˣ/4)(2 ln x − 3). Puanlama: W 2, u₁ 3, u₂ 2, sadeleştirme 3. {{neden: Çift kökten temel çözümleri yaz ve Wronskiyeni bul ¦ İlk parametre formülünde yerine koyup üstel terimleri sadeleştir ¦ Kısmi integrasyon uygulayarak u₁' ifadesinin integralini al ¦ İkinci parametre formülünde yerine koyup sadeleştir ¦ Kısmi integrasyonla u₂'yi bul, y_p'de yerine koyup benzer terimleri topla ¦ Homojen çözümle özel çözümü topla}}
 > ∫ x ln x dx = (x²/2)ln x − x²/4. {{neden: Kısmi integrasyon kuralıyla logaritmalı çarpımın integralini al}}
 
 ? klasik

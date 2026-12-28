@@ -136,7 +136,7 @@ Renklerin genel anlamı şöyle özetlenebilir: **kırmızı** yasak, tehlike al
 **İş ekipmanı**, işin yapılmasında kullanılan herhangi bir makine, alet, tesis ve tesisattır. İki düzenleme öne çıkar:
 
 - **Makine Emniyeti Yönetmeliği**: Makinelerin tasarım ve imalatında temel sağlık ve güvenlik gereklerini, uygunluk değerlendirmesini ve **CE
-  işaretlemesini** düzenler; üreticiye yöneliktir.
+  işaretlemesini** düzenler; üreticiye yöneliktir. (2023/1230/AB'ye uyumlu yeni sürümü 16 Ekim 2026'da yayımlandı, 20 Ocak 2027'de yürürlüğe girer.)
 - **İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği**: İşyerindeki ekipmanın seçimi, kullanımı, bakımı ve **periyodik
   kontrollerini** düzenler; işverene yöneliktir.
 

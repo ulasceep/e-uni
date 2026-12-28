@@ -79,6 +79,8 @@ derecelendirme şöyledir:
 | 15-16 | Yüksek (önemli) | Risk azaltılıncaya kadar işe başlanmamalı veya iş kısıtlanmalı, acil önlem alınır |
 | 20-25 | Tolere edilemez | Risk kabul edilebilir düzeye indirilinceye kadar işe başlanmaz, devam eden iş durdurulur |
 
+> 💡 Bazı tablolar 15-16-20'yi "önemli", yalnızca 25'i "tolere edilemez" sayar; sınavda dersinizde verilen tabloyu kullanın.
+
 ### 3.3. Örnek
 
 Bir şantiyede iskele üzerinde korkuluk olmadan çalışılmaktadır. Ekip olasılığı 4 (sıklıkla), şiddeti 5 (ölüm) olarak
@@ -213,7 +215,7 @@ saptanabilirlik puanı düşer ve RPN azalır.
 **mantık kapıları** ile geriye doğru dallandıran tümdengelimsel bir yöntemdir. En alttaki olaylara **temel olaylar** denir.
 
 - **VE kapısı**: Üst olayın gerçekleşmesi için alt olayların **hepsinin** birlikte gerçekleşmesi gerekir. Bağımsız olaylar için:
-  **P = P₁ × P₂ × …** {{neden: VE kapısı için bağımsız olayların olasılıklarını çarp}}
+  **P = P₁ × P₂ × …**
 - **VEYA kapısı**: Alt olaylardan **herhangi birinin** gerçekleşmesi yeterlidir. Bağımsız olaylar için:
   **P = 1 − (1 − P₁)(1 − P₂)…** Olasılıklar küçükse yaklaşık olarak **P ≈ P₁ + P₂ + …** alınabilir.
 

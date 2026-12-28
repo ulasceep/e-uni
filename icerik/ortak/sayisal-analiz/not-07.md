@@ -85,7 +85,7 @@ Yazılımlar P'yi tam matris olarak değil, satır sırasını tutan bir dizi ol
 ## 5. LU ile ters matris ve determinant
 
 - **Determinant**: det A = det L·det U = (Doolittle'da) u₁₁·u₂₂·…·uₙₙ (pivotlamada (−1)ᵖ ile çarpılır). Örnekte
-  det A = 2·1·2 = **4**. {{neden: Üst üçgen U matrisinin köşegen elemanlarını çarp}}
+  det A = 2·1·2 = **4**. {{neden: Determinantın çarpım kuralını uygula; üçgen matriste köşegen çarpılır ¦ Üst üçgen U matrisinin köşegen elemanlarını çarp}}
 - **Ters matris**: A⁻¹'in j. sütunu, Ax = eⱼ (birim matrisin j. sütunu) sisteminin çözümüdür. Ayrıştırma bir kez yapılır,
   n tane sağ taraf için ileri-geri yerine koyma yapılır. Toplam ≈ (2/3 + 2)n³ = 8n³/3 işlem; Gauss-Jordan ile aynı
   mertebededir ama daha düzenlidir.
@@ -184,11 +184,11 @@ cond(A) = 10¹⁰ ise sonuçta yaklaşık 6 güvenilir basamak kalır.
 ### Örnekler
 
 1. A = [[1, 2], [3, 4]]: A⁻¹ = [[−2, 1], [1,5; −0,5]]. ‖A‖∞ = 7, ‖A⁻¹‖∞ = max(3; 2) = 3 ⇒ cond∞ = **21**. İyi koşullu. {{neden:  ¦ Sonsuzluk normu için her matriste en büyük mutlak satır toplamını al ¦ Koşul sayısı için A ve A⁻¹ normlarını çarp}}
-2. A = [[1, 1], [1; 1,0001]]: A⁻¹ ≈ [[10 001, −10 000], [−10 000, 10 000]]. ‖A‖∞ = 2,0001, ‖A⁻¹‖∞ = 20 001 ⇒ {{neden:  ¦ Her iki matrisin en büyük mutlak satır toplamını al}}
-   cond∞ ≈ **40 004**. 6. haftadaki örnekte sağ tarafın küçük değişiminin çözümü tamamen değiştirmesinin nedeni budur.
-3. **Hilbert matrisi** H₃ = [[1, 1/2, 1/3], [1/2, 1/3, 1/4], [1/3, 1/4, 1/5]]: ‖H₃‖∞ = 1,8333; H₃⁻¹'in satır toplamları {{neden: İlk satırın toplamı H₃ matrisinin sonsuzluk normunu verir}}
+2. A = [[1, 1], [1; 1,0001]]: A⁻¹ ≈ [[10 001, −10 000], [−10 000, 10 000]]. ‖A‖∞ = 2,0001, ‖A⁻¹‖∞ = 20 001 ⇒
+   cond∞ ≈ **40 004**. 6. haftadaki örnekte sağ tarafın küçük değişiminin çözümü tamamen değiştirmesinin nedeni budur. {{neden:  ¦ Her iki matrisin en büyük mutlak satır toplamını al ¦ Matrisin ve tersinin normlarını çarp}}
+3. **Hilbert matrisi** H₃ = [[1, 1/2, 1/3], [1/2, 1/3, 1/4], [1/3, 1/4, 1/5]]: ‖H₃‖∞ = 1,8333; H₃⁻¹'in satır toplamları
    75, 408, 390 ⇒ ‖H₃⁻¹‖∞ = 408 ⇒ cond∞ = **748**. n büyüdükçe Hilbert matrislerinin koşul sayısı çok hızlı artar
-   (n = 10 için ≈ 10¹³); yüksek dereceli polinom uydurmada bu tür matrisler ortaya çıkar. {{neden:  ¦ En büyük satır toplamını H₃⁻¹ sonsuzluk normu olarak seç}}
+   (n = 10 için ≈ 10¹³); yüksek dereceli polinom uydurmada bu tür matrisler ortaya çıkar. {{neden: İlk satırın toplamı H₃ matrisinin sonsuzluk normunu verir ¦ En büyük satır toplamını H₃⁻¹ sonsuzluk normu olarak seç}}
 
 ### Determinant koşulun ölçüsü değildir
 

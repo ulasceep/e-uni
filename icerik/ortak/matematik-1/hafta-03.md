@@ -311,11 +311,6 @@ f(x) = (x² − ax + 8)/(x − 4) için lim (x → 4) f(x) sonlu olsun. a'yı ve
 ## zor
 
 ? klasik
-lim (x → 0) (x − sin x)/x³ limitini L'Hospital kuralı kullanmadan, sin x ≈ x − x³/6 yaklaşımının nedenini tartışarak tahmin ediniz; sonra L'Hospital kuralıyla doğrulayınız.
-= Küçük x için sin x ≈ x − x³/6 (Taylor açılımının ilk iki terimi) ⇒ x − sin x ≈ x³/6 ⇒ oran → 1/6. L'Hospital (3 kez, her adımda 0/0): (1 − cos x)/(3x²) → sin x/(6x) → cos x/6 → 1/6. Puanlama: yaklaşım ve tahmin 4, L'Hospital adımları 4, sonuç 2. {{neden:  ¦ Taylor yaklaşımını paydaki fark ifadesinde yerine yaz ¦ Belirsizlik sürdükçe pay ve paydanın ayrı ayrı türevini al}}
-> Bu limit, sin x ile x arasındaki farkın x³ mertebesinde olduğunu gösterir.
-
-? klasik
 lim (x → 0) (√(1 + x) − √(1 − x))/(√(4 + x) − 2) limitini hesaplayınız.
 = Pay: eşlenikle 2x/(√(1 + x) + √(1 − x)) → 2x/2 = x ölçeğinde. Payda: eşlenikle x/(√(4 + x) + 2) → x/4 ölçeğinde. Oran = [2/(√(1 + x) + √(1 − x))] · [(√(4 + x) + 2)/1] → (2/2) · 4 = 4. Puanlama: pay eşleniği 3, payda eşleniği 3, birleştirme 2, sonuç 2. {{neden: Payı eşleniğiyle çarpıp sadeleştir ¦ Paydayı eşleniğiyle çarpıp sadeleştir ¦ Ortak x çarpanlarını sadeleştirip limit noktasını yerine yaz}}
 > Pay ve paydada ayrı ayrı kök varsa her birini kendi eşleniğiyle çarp.

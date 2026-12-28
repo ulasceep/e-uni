@@ -299,7 +299,7 @@ Bir cismin ivmesi a(t) = 4 − 2t (m/s²) ve v(0) = 0'dır. Hız fonksiyonunu ve
 > Hızın en büyük olduğu anda ivme sıfırdır.
 
 ? klasik
-Bir trenden ilk vagon geçerken durgun hâlden 1 m/s² ile hızlanıyor. 100 m'lik peronu ne kadar sürede geçer ve peronun sonunda hızı ne olur?
+Ön ucu 100 m'lik peronun başında duran bir tren 1 m/s² sabit ivmeyle harekete başlıyor. Trenin ön ucu peronun sonuna ne kadar sürede varır ve o anda hızı ne olur?
 = 100 = ½ · 1 · t² ⇒ t = √200 ≈ 14,1 s. v = at ≈ 14,1 m/s (ya da v² = 2ax ⇒ v = √200). Puanlama: süre 5, hız 5. {{neden: Durgun hâlden sabit ivmeli konum denkleminde verilenleri yerine koy ¦ Süreyi çekip sabit ivmeli hız formülünde kullan}}
 > v² = v₀² + 2ax süreye ihtiyaç duymadan hızı verir.
 

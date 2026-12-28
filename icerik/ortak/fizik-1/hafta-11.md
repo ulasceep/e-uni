@@ -66,7 +66,7 @@ Tork ile açısal momentum arasındaki ilişki hangisidir?
 > Net dış tork, açısal momentumun zamanla değişim hızıdır.
 
 ? dy
-Patencinin kollarını çektiğinde dönme kinetik enerjisi de korunur.
+Patenci kollarını çektiğinde dönme kinetik enerjisi de korunur.
 = yanlış
 > L korunur ama K = L²/(2I) olduğundan I azalınca K artar; artış patencinin kaslarının yaptığı işten gelir.
 
@@ -112,13 +112,13 @@ Dönen bir disk (I₁ = 2 kg·m², ω₁ = 6 rad/s) üzerine durgun bir halka (I
 > I₁ω₁ = (I₁ + I₂)ω ⇒ 12 = 3ω ⇒ ω = 4 rad/s. {{neden: Dış tork olmadığından çarpışma öncesi ve sonrası açısal momentumu eşitle ¦ Verilen eylemsizlik momentlerini ve ilk açısal hızı yerine koy ¦ Ortak açısal hızı yalnız bırak}}
 
 ? coktan
-Aynı durumda kinetik enerji kaybı nedir?
+6 rad/s ile dönen bir diskin (I₁ = 2 kg·m²) üzerine durgun bir halka (I₂ = 1 kg·m²) bırakılıyor ve birlikte dönüyorlar. Kinetik enerji kaybı nedir?
 - 0
 * 12 J
 - 36 J
 - 24 J
 - 6 J
-> K₁ = ½ · 2 · 36 = 36 J; K₂ = ½ · 3 · 16 = 24 J ⇒ kayıp 12 J. {{neden: Başlangıçtaki dönme kinetik enerjisini yaz ¦ Birleşme sonrasındaki toplam dönme kinetik enerjisini yaz ¦ İlk ve son kinetik enerjilerin farkını al}}
+> 2 · 6 = 3ω ⇒ ω = 4 rad/s. K₁ = ½ · 2 · 36 = 36 J; K₂ = ½ · 3 · 16 = 24 J ⇒ kayıp 12 J. {{neden: Dış tork olmadığından açısal momentumun korunumunu yaz ¦ Denklemden ortak açısal hızı çek ¦ Başlangıçtaki dönme kinetik enerjisini yaz ¦ Birleşme sonrasındaki toplam dönme kinetik enerjisini yaz ¦ İlk ve son kinetik enerjilerin farkını al}}
 
 ? coktan
 Durgun bir platform (I = 200 kg·m², R = 2 m) kenarına teğet olarak 3 m/s ile atlayan 40 kg'lık çocukla birlikte dönmeye başlıyor. Ortak açısal hız nedir?

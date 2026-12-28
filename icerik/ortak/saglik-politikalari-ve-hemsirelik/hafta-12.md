@@ -64,7 +64,7 @@ Sendikaların temel amacı aşağıdakilerden hangisidir?
 
 ? klasik
 2007 yılında Hemşirelik Kanunu'nda yapılan değişikliğin mesleğe getirdiği başlıca yenilikleri yazınız.
-= Örnek cevap: (1) Erkeklerin de hemşire olabilmesinin önü açıldı. (2) Hemşirelik eğitimi lisans düzeyine taşındı, lise düzeyinde hemşire yetiştirilmesi sona erdi. (3) Hemşire bağımsız ve bağımlı işlevleri olan bir profesyonel olarak yeniden tanımlandı; hemşirelik tanısı koyma ve bakımı planlama yetkisi tanındı. (4) Lisansüstü eğitimle uzmanlaşma yolu açıldı. (5) Görev, yetki ve sorumlulukların yönetmelikle ayrıntılandırılacağı belirtildi.
+= Örnek cevap: (1) Erkeklerin de hemşire olabilmesinin önü açıldı. (2) Hemşirelik eğitiminde lisans düzeyi esas alındı; lise düzeyindeki alım geçiş süresinin ardından 2014'te sona erdi. (3) Hemşire bağımsız ve bağımlı işlevleri olan bir profesyonel olarak yeniden tanımlandı; hemşirelik tanısı koyma ve bakımı planlama yetkisi tanındı. (4) Lisansüstü eğitimle uzmanlaşma yolu açıldı. (5) Görev, yetki ve sorumlulukların yönetmelikle ayrıntılandırılacağı belirtildi.
 = Puanlama: Her doğru yenilik 2 puan (en fazla 10 puan).
 > Bu değişiklik, mesleğin bugünkü yasal kimliğinin temelidir. En çok unutulan nokta, hemşireye bağımsız işlev tanınmasıdır.
 

@@ -267,7 +267,7 @@ Boyutları 5,0 m × 4,0 m × 3,0 m olan bir sınıftaki havanın kütlesini kg c
 
 ? klasik
 Bir öğrenci alüminyumun yoğunluğunu 2,65 g/cm³ ölçüyor (kabul edilen değer 2,70 g/cm³). Yüzde hatayı hesaplayınız ve bu hataya yol açabilecek iki deneysel nedeni yazınız.
-= Yüzde hata = |2,65 − 2,70|/2,70 × 100 = %1,85 ≈ %1,9. Ölçülen değer düşük çıkmıştır. Olası nedenler: hacmin fazla ölçülmesi (silindirde hava kabarcığı, menisküsün yanlış okunması) veya kütlenin az ölçülmesi (terazi darası, numunenin ıslak olması). Puanlama: hesap 5, nedenler 5. {{neden: Mutlak hatayı kabul edilen değere bölüp yüzdeye çevir}}
+= Yüzde hata = |2,65 − 2,70|/2,70 × 100 = %1,85 ≈ %1,9. Ölçülen değer düşük çıkmıştır. Olası nedenler: hacmin fazla ölçülmesi (silindirde hava kabarcığı, menisküsün yanlış okunması) veya kütlenin az ölçülmesi (terazi darasının yanlış ayarlanması, numuneden parça kopması). Puanlama: hesap 5, nedenler 5. {{neden: Mutlak hatayı kabul edilen değere bölüp yüzdeye çevir}}
 > Yüzde hata = |deneysel − kabul edilen|/kabul edilen × 100.
 
 ## zor

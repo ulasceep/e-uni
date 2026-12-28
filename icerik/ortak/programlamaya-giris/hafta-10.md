@@ -68,32 +68,92 @@ C'de 2B diziler bellekte satır satır ardışık olarak saklanır.
 
 ? klasik
 3×3'lük bir matrisi kullanıcıdan okuyup tablo biçiminde (her eleman 4 karakter genişliğinde) yazdıran programı yazınız.
-= int m[3][3]; for (int i = 0; i < 3; i++) for (int j = 0; j < 3; j++) scanf("%d", &m[i][j]); for (int i = 0; i < 3; i++) { for (int j = 0; j < 3; j++) printf("%4d", m[i][j]); printf("\n"); } Puanlama: okuma döngüsü 4, yazma döngüsü 4, satır sonu 2.
+=
+```c
+int m[3][3];
+for (int i = 0; i < 3; i++)
+    for (int j = 0; j < 3; j++)
+        scanf("%d", &m[i][j]);
+for (int i = 0; i < 3; i++) {
+    for (int j = 0; j < 3; j++)
+        printf("%4d", m[i][j]);
+    printf("\n");
+}
+```
+Puanlama: okuma döngüsü 4, yazma döngüsü 4, satır sonu 2.
 > Her satırın sonunda \n yazılarak tablo görünümü elde edilir.
 
 ? klasik
 2×3'lük `{{1, 2, 3}, {4, 5, 6}}` matrisinin satır toplamlarını ve sütun toplamlarını hesaplayan kodu yazınız ve sonuçları veriniz.
-= Satır: for (i) { t = 0; for (j) t += a[i][j]; } ⇒ 6, 15. Sütun: for (j) { t = 0; for (i) t += a[i][j]; } ⇒ 5, 7, 9. Puanlama: satır kodu 3, sütun kodu 3, sonuçlar 4.
+= Satır:
+```c
+for (i) {
+    t = 0;
+    for (j)
+        t += a[i][j];
+}
+```
+⇒ 6, 15. Sütun:
+```c
+for (j) {
+    t = 0;
+    for (i)
+        t += a[i][j];
+}
+```
+⇒ 5, 7, 9. Puanlama: satır kodu 3, sütun kodu 3, sonuçlar 4.
 > Sütun toplamında dış döngü sütunlar üzerinde döner.
 
 ? klasik
 n×n'lik bir matrisin ana köşegen ve yan köşegen toplamlarını bulan kodu yazınız. {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}} için sonuçları veriniz.
-= int ana = 0, yan = 0; for (int i = 0; i < n; i++) { ana += a[i][i]; yan += a[i][n − 1 − i]; } Ana: 1 + 5 + 9 = 15; yan: 3 + 5 + 7 = 15. Puanlama: ana köşegen 4, yan köşegen 4, sonuçlar 2.
+=
+```c
+int ana = 0, yan = 0;
+for (int i = 0; i < n; i++) {
+    ana += a[i][i];
+    yan += a[i][n - 1 - i];
+}
+```
+Ana: 1 + 5 + 9 = 15; yan: 3 + 5 + 7 = 15. Puanlama: ana köşegen 4, yan köşegen 4, sonuçlar 2.
 > Yan köşegende i + j = n − 1'dir.
 
 ? klasik
 Aynı boyutlu (2×3) iki matrisi toplayıp üçüncü bir matrise yazan kodu yazınız. Toplama işleminin boyutlarla ilgili koşulunu belirtiniz.
-= for (int i = 0; i < 2; i++) for (int j = 0; j < 3; j++) c[i][j] = a[i][j] + b[i][j]; Matrisler toplanabilmek için aynı satır ve sütun sayısına sahip olmalıdır. Puanlama: kod 7, koşul 3.
+=
+```c
+for (int i = 0; i < 2; i++)
+    for (int j = 0; j < 3; j++)
+        c[i][j] = a[i][j] + b[i][j];
+```
+Matrisler toplanabilmek için aynı satır ve sütun sayısına sahip olmalıdır. Puanlama: kod 7, koşul 3.
 > Karşılık gelen elemanlar toplanır.
 
 ? klasik
 Bir 3×4 matristeki en büyük elemanı ve bulunduğu satır-sütun konumunu bulan kodu yazınız. {{3, 8, 1, 9}, {4, 2, 7, 6}, {5, 0, 11, 2}} için sonucu veriniz.
-= int mx = e[0][0], mi = 0, mj = 0; for (i) for (j) if (e[i][j] > mx) { mx = e[i][j]; mi = i; mj = j; } Sonuç: 11, satır 2, sütun 2. Puanlama: başlangıç 2, döngü ve koşul 5, sonuç 3.
+=
+```c
+int mx = e[0][0], mi = 0, mj = 0;
+for (i)
+    for (j)
+        if (e[i][j] > mx) {
+            mx = e[i][j];
+            mi = i;
+            mj = j;
+        }
+```
+Sonuç: 11, satır 2, sütun 2. Puanlama: başlangıç 2, döngü ve koşul 5, sonuç 3.
 > Konum bilgisi için iki indis ayrı değişkenlerde tutulur.
 
 ? klasik
 3×3 birim matrisi (köşegen 1, diğerleri 0) iç içe döngüyle oluşturup yazdıran kodu yazınız.
-= int id[3][3]; for (int i = 0; i < 3; i++) for (int j = 0; j < 3; j++) id[i][j] = (i == j); Çıktı: 1 0 0 / 0 1 0 / 0 0 1. Puanlama: döngüler 4, koşul 4, çıktı 2.
+=
+```c
+int id[3][3];
+for (int i = 0; i < 3; i++)
+    for (int j = 0; j < 3; j++)
+        id[i][j] = (i == j);
+```
+Çıktı: 1 0 0 / 0 1 0 / 0 0 1. Puanlama: döngüler 4, koşul 4, çıktı 2.
 > (i == j) ifadesi doğruysa 1, yanlışsa 0 verir.
 
 ## orta
@@ -164,22 +224,71 @@ Matris çarpımı değişmelidir; yani her zaman A × B = B × A'dır.
 
 ? klasik
 İki matrisi çarpan fonksiyonun ana bölümünü (üç iç içe döngü) yazınız. A = {{1, 2, 3}, {4, 5, 6}} (2×3) ve B = {{7, 8}, {9, 10}, {11, 12}} (3×2) için sonucu bulunuz.
-= for (i < 2) for (j < 2) { C[i][j] = 0; for (k < 3) C[i][j] += A[i][k] * B[k][j]; } C = {{58, 64}, {139, 154}} (ör. C[0][0] = 7 + 18 + 33 = 58). Puanlama: döngüler 4, sıfırlama 1, sonuç 4, boyut 1.
+=
+```c
+for (i < 2)
+    for (j < 2) {
+        C[i][j] = 0;
+        for (k < 3)
+            C[i][j] += A[i][k] * B[k][j];
+    }
+```
+C = {{58, 64}, {139, 154}} (ör. C[0][0] = 7 + 18 + 33 = 58). Puanlama: döngüler 4, sıfırlama 1, sonuç 4, boyut 1.
 > Sonuç matrisi A'nın satır sayısı × B'nin sütun sayısı (2×2) boyutundadır.
 
 ? klasik
 Bir kare matrisi yerinde (ek matris kullanmadan) devrik hâline getiren kodu yazınız. İç döngü j = 0'dan başlarsa neden yanlış sonuç elde edileceğini açıklayınız.
-= for (int i = 0; i < n; i++) for (int j = i + 1; j < n; j++) { int t = a[i][j]; a[i][j] = a[j][i]; a[j][i] = t; } j = 0'dan başlanırsa her (i, j) çifti iki kez — bir kez (i, j)'de bir kez (j, i)'de — takas edilir ve matris eski hâline döner. Puanlama: kod 6, açıklama 4.
+=
+```c
+for (int i = 0; i < n; i++)
+    for (int j = i + 1; j < n; j++) {
+        int t = a[i][j];
+        a[i][j] = a[j][i];
+        a[j][i] = t;
+    }
+```
+j = 0'dan başlanırsa her (i, j) çifti iki kez — bir kez (i, j)'de bir kez (j, i)'de — takas edilir ve matris eski hâline döner. Puanlama: kod 6, açıklama 4.
 > {{1,2,3},{4,5,6},{7,8,9}} devriği {{1,4,7},{2,5,8},{3,6,9}}'dur.
 
 ? klasik
 3 öğrencinin 4 dersten aldığı notlar 3×4'lük bir dizide tutuluyor: {{70, 80, 90, 60}, {50, 65, 75, 85}, {100, 90, 80, 70}}. Her öğrencinin ortalamasını ve her dersin sınıf ortalamasını hesaplayan kodu yazınız; öğrenci ortalamalarını veriniz.
-= Öğrenci: for (i) { s = 0; for (j) s += n[i][j]; printf("%.2f", s / 4.0); } ⇒ 75.00, 68.75, 85.00. Ders: for (j) { s = 0; for (i) s += n[i][j]; printf("%.2f", s / 3.0); } ⇒ 73.33, 78.33, 81.67, 71.67. Puanlama: öğrenci kodu 3, ders kodu 3, sonuçlar 4.
+= Öğrenci:
+```c
+for (i) {
+    s = 0;
+    for (j)
+        s += n[i][j];
+    printf("%.2f", s / 4.0);
+}
+```
+⇒ 75.00, 68.75, 85.00. Ders:
+```c
+for (j) {
+    s = 0;
+    for (i)
+        s += n[i][j];
+    printf("%.2f", s / 3.0);
+}
+```
+⇒ 73.33, 78.33, 81.67, 71.67. Puanlama: öğrenci kodu 3, ders kodu 3, sonuçlar 4.
 > Satırlar öğrencileri, sütunlar dersleri temsil eder.
 
 ? klasik
 Bir 3×3 matrisin "sihirli kare" olup olmadığını (tüm satır ve sütun toplamları eşit) kontrol eden kodu yazınız. {{2, 7, 6}, {9, 5, 1}, {4, 3, 8}} için sonucu veriniz.
-= int hedef = m[0][0] + m[0][1] + m[0][2], ok = 1; for (i) { int r = 0, c = 0; for (j) { r += m[i][j]; c += m[j][i]; } if (r != hedef || c != hedef) ok = 0; } Sonuç: tüm toplamlar 15 ⇒ sihirli kare (köşegenler de 15). Puanlama: hedef 2, satır/sütun kontrolü 5, sonuç 3.
+=
+```c
+int hedef = m[0][0] + m[0][1] + m[0][2], ok = 1;
+for (i) {
+    int r = 0, c = 0;
+    for (j) {
+        r += m[i][j];
+        c += m[j][i];
+    }
+    if (r != hedef || c != hedef)
+        ok = 0;
+}
+```
+Sonuç: tüm toplamlar 15 ⇒ sihirli kare (köşegenler de 15). Puanlama: hedef 2, satır/sütun kontrolü 5, sonuç 3.
 > Tam tanımda iki köşegen toplamı da aynı olmalıdır.
 
 ? klasik
@@ -189,7 +298,16 @@ Bir 3×3 matrisin "sihirli kare" olup olmadığını (tüm satır ve sütun topl
 
 ? klasik
 Pascal üçgeninin ilk 5 satırını 2B dizi kullanarak oluşturan kodu yazınız (p[i][0] = 1, p[i][j] = p[i−1][j−1] + p[i−1][j]). 5. satırı veriniz.
-= int p[5][5] = {0}; for (int i = 0; i < 5; i++) { p[i][0] = 1; for (int j = 1; j <= i; j++) p[i][j] = p[i − 1][j − 1] + p[i − 1][j]; } 5. satır (i = 4): 1 4 6 4 1. Puanlama: başlangıç 2, bağıntı 5, sonuç 3.
+=
+```c
+int p[5][5] = {0};
+for (int i = 0; i < 5; i++) {
+    p[i][0] = 1;
+    for (int j = 1; j <= i; j++)
+        p[i][j] = p[i - 1][j - 1] + p[i - 1][j];
+}
+```
+5. satır (i = 4): 1 4 6 4 1. Puanlama: başlangıç 2, bağıntı 5, sonuç 3.
 > {0} ile sıfırlanan dizide p[i−1][i] = 0 olduğundan her satırın son elemanı da 1 çıkar.
 
 ## zor
@@ -255,17 +373,52 @@ Kare bir matrisi yerinde devirmek için iç döngü `for (j = 0; j < n; j++)` il
 
 ? klasik
 Bir kare matrisi saat yönünde 90° döndüren kodu yazınız. {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}} için sonucu veriniz ve döndürmenin "devrik + her satırı ters çevirme" ile de yapılabildiğini gösteriniz.
-= for (i) for (j) r[j][n − 1 − i] = a[i][j]; Sonuç: {{7, 4, 1}, {8, 5, 2}, {9, 6, 3}}. Devrik: {{1, 4, 7}, {2, 5, 8}, {3, 6, 9}}; her satır ters çevrilince {{7, 4, 1}, {8, 5, 2}, {9, 6, 3}} — aynı sonuç. Puanlama: kod 4, sonuç 3, ikinci yöntem 3.
+=
+```c
+for (i)
+    for (j)
+        r[j][n - 1 - i] = a[i][j];
+```
+Sonuç: {{7, 4, 1}, {8, 5, 2}, {9, 6, 3}}. Devrik: {{1, 4, 7}, {2, 5, 8}, {3, 6, 9}}; her satır ters çevrilince {{7, 4, 1}, {8, 5, 2}, {9, 6, 3}} — aynı sonuç. Puanlama: kod 4, sonuç 3, ikinci yöntem 3.
 > İkinci yöntem ek matris gerektirmez.
 
 ? klasik
 Bir n×n matrisin simetrik olup olmadığını (a[i][j] == a[j][i]) kontrol eden fonksiyonu yazınız. Gereksiz karşılaştırmalardan kaçınmak için döngü sınırlarını nasıl seçtiğinizi açıklayınız.
-= int simetrik(int a[][N], int n) { for (int i = 0; i < n; i++) for (int j = i + 1; j < n; j++) if (a[i][j] != a[j][i]) return 0; return 1; } Köşegen kendisiyle her zaman eşittir; (i, j) ile (j, i) aynı çifti oluşturduğundan yalnızca üst üçgen (j > i) kontrol edilir: n(n − 1)/2 karşılaştırma. Puanlama: fonksiyon 6, döngü sınırı açıklaması 4.
+=
+```c
+int simetrik(int a[][N], int n) {
+    for (int i = 0; i < n; i++)
+        for (int j = i + 1; j < n; j++)
+            if (a[i][j] != a[j][i])
+                return 0;
+    return 1;
+}
+```
+Köşegen kendisiyle her zaman eşittir; (i, j) ile (j, i) aynı çifti oluşturduğundan yalnızca üst üçgen (j > i) kontrol edilir: n(n − 1)/2 karşılaştırma. Puanlama: fonksiyon 6, döngü sınırı açıklaması 4.
 > Uyumsuzluk bulunur bulunmaz return 0 ile erken çıkılır.
 
 ? klasik
 Bir sinema salonunun oturma düzeni 5×8'lik bir char dizisiyle tutuluyor ('.' boş, 'X' dolu). Boş koltuk sayısını sayan ve verilen sıra/koltuk numarası boşsa rezerve eden (doluysa uyarı veren) kodu yazınız.
-= Sayma: int bos = 0; for (i < 5) for (j < 8) if (s[i][j] == '.') bos++; Rezervasyon: if (r < 0 || r >= 5 || k < 0 || k >= 8) printf("Gecersiz\n"); else if (s[r][k] == 'X') printf("Dolu\n"); else { s[r][k] = 'X'; printf("Rezerve edildi\n"); } Puanlama: sayma 4, sınır kontrolü 2, rezervasyon 4.
+= Sayma:
+```c
+int bos = 0;
+for (i < 5)
+    for (j < 8)
+        if (s[i][j] == '.')
+            bos++;
+```
+Rezervasyon:
+```c
+if (r < 0 || r >= 5 || k < 0 || k >= 8)
+    printf("Gecersiz\n");
+else if (s[r][k] == 'X')
+    printf("Dolu\n");
+else {
+    s[r][k] = 'X';
+    printf("Rezerve edildi\n");
+}
+```
+Puanlama: sayma 4, sınır kontrolü 2, rezervasyon 4.
 > Kullanıcı 1'den başlayan numara girerse indisler r − 1, k − 1 olarak çevrilmelidir.
 
 ? klasik
@@ -280,7 +433,25 @@ Spiral sırayla (dıştan içe, saat yönünde) bir 3×3 matrisi yazdıran algor
 
 ? klasik
 5×5'lik bir "mayın tarlası" tahtasında mayınlar 1, boş hücreler 0 ile gösteriliyor. Her boş hücre için komşu (8 yön) mayın sayısını hesaplayıp ikinci bir matrise yazan kodu, kenar hücrelerde dizi sınırını aşmadan yazınız.
-= for (i < 5) for (j < 5) { if (t[i][j] == 1) { s[i][j] = -1; continue; } int c = 0; for (int di = -1; di <= 1; di++) for (int dj = -1; dj <= 1; dj++) { int ni = i + di, nj = j + dj; if ((di || dj) && ni >= 0 && ni < 5 && nj >= 0 && nj < 5) c += t[ni][nj]; } s[i][j] = c; } Puanlama: komşu döngüsü 4, sınır kontrolü 4, kendisini hariç tutma 2.
+=
+```c
+for (i < 5)
+    for (j < 5) {
+        if (t[i][j] == 1) {
+            s[i][j] = -1;
+            continue;
+        }
+        int c = 0;
+        for (int di = -1; di <= 1; di++)
+            for (int dj = -1; dj <= 1; dj++) {
+                int ni = i + di, nj = j + dj;
+                if ((di || dj) && ni >= 0 && ni < 5 && nj >= 0 && nj < 5)
+                    c += t[ni][nj];
+            }
+        s[i][j] = c;
+    }
+```
+Puanlama: komşu döngüsü 4, sınır kontrolü 4, kendisini hariç tutma 2.
 > Sınır kontrolü yapılmazsa kenar hücrelerde dizi dışına erişilir.
 
 ? klasik
@@ -292,5 +463,16 @@ Bir matris çarpımında A (m×p) ve B (p×n) boyutları için yapılan toplam �
 
 ? klasik
 Bir matrisin her satırını kendi içinde küçükten büyüğe sıralayan kodu (satır başına kabarcık sıralama) yazınız. {{3, 1, 2}, {9, 7, 8}} için sonucu veriniz.
-= for (int i = 0; i < R; i++) for (int a = 0; a < C − 1; a++) for (int b = 0; b < C − 1 − a; b++) if (m[i][b] > m[i][b + 1]) { int t = m[i][b]; m[i][b] = m[i][b + 1]; m[i][b + 1] = t; } Sonuç: {{1, 2, 3}, {7, 8, 9}}. Puanlama: satır döngüsü 3, sıralama 5, sonuç 2.
+=
+```c
+for (int i = 0; i < R; i++)
+    for (int a = 0; a < C - 1; a++)
+        for (int b = 0; b < C - 1 - a; b++)
+            if (m[i][b] > m[i][b + 1]) {
+                int t = m[i][b];
+                m[i][b] = m[i][b + 1];
+                m[i][b + 1] = t;
+            }
+```
+Sonuç: {{1, 2, 3}, {7, 8, 9}}. Puanlama: satır döngüsü 3, sıralama 5, sonuç 2.
 > Her satır, m[i] tek boyutlu dizisi gibi ele alınabilir.

@@ -50,8 +50,8 @@ Koligatif özellikler çözünenin **türüne değil, tanecik sayısına** bağl
 
 - **Kaynama noktası yükselmesi:** **ΔT_k = i·K_k·m**. Su için K_k = 0,512 °C/m. {{neden: -}}
 - **Donma noktası düşmesi:** **ΔT_d = i·K_d·m**. Su için K_d = 1,86 °C/m, benzen için 5,12 °C/m. {{neden: -}}
-- **Ozmotik basınç:** **Π = i·M·R·T**. Çözücü yarı geçirgen zardan derişik tarafa geçer. Ozmotik basınçtan büyük bir basınç {{neden: -}}
-  uygulanırsa akış tersine döner: **ters ozmoz** (deniz suyu arıtma).
+- **Ozmotik basınç:** **Π = i·M·R·T**. Çözücü yarı geçirgen zardan derişik tarafa geçer. Ozmotik basınçtan büyük bir basınç
+  uygulanırsa akış tersine döner: **ters ozmoz** (deniz suyu arıtma). {{neden: -}}
 
 **van 't Hoff faktörü i:** çözünen başına oluşan tanecik sayısıdır.
 - Elektrolit olmayanlar için i = 1.

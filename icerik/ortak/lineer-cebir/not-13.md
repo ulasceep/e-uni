@@ -35,7 +35,7 @@ P = [1 1; 1 −2], D = diag(5, 2). Kontrol: AP = [5 2; 5 −4] = PD ✓. {{neden
 A = PDP⁻¹ ⇒ **Aᵏ = PDᵏP⁻¹**, Dᵏ = diag(λ₁ᵏ, …, λₙᵏ). {{neden:  ¦ Ardışık çarpımda içteki ters matrisler sadeleşir, köşegenin kuvveti alınır}}
 
 A = [4 1; 2 3]: P⁻¹ = (1/3)[2 1; 1 −1] ⇒
-**Aⁿ = (1/3)[2·5ⁿ + 2ⁿ  5ⁿ − 2ⁿ; 2·5ⁿ − 2ⁿ⁺¹  5ⁿ + 2ⁿ⁺¹]**. n = 5: [2094 1031; 2062 1063]. {{neden: Ters matris formülüyle P matrisinin tersini al ¦ P, Dⁿ ve P⁻¹ matrislerini sırayla çarp ¦ Genel formülde n değerini yerine koy}}
+**Aⁿ = (1/3)[2·5ⁿ + 2ⁿ, 5ⁿ − 2ⁿ; 2·5ⁿ − 2ⁿ⁺¹, 5ⁿ + 2ⁿ⁺¹]**. n = 5: [2094 1031; 2062 1063]. {{neden: Ters matris formülüyle P matrisinin tersini al ¦ P, Dⁿ ve P⁻¹ matrislerini sırayla çarp ¦ Genel formülde n değerini yerine koy}}
 
 Aynı fikirle polinom ve fonksiyonlar: p(A) = P p(D) P⁻¹, **eᴬ = P e^D P⁻¹** (diferansiyel denklem sistemlerinde x(t) = e^{At}x₀).
 

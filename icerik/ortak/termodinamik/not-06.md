@@ -28,8 +28,8 @@ Buhar için tablolar kullandık. İdeal gazlar, katılar ve sıvılar için ise 
 
 - **Rijit tank**: Q = mc_v(T₂ − T₁). 2 kg hava 300 → 500 K ⇒ Q = 2·0,718·200 = **287,2 kJ**. {{neden: Rijit tankta ideal gaz iç enerji değişimini ısıya eşitle ¦  ¦ Kütle, özgül ısı ve sıcaklık farkını formülde yerine koy}}
 - **Sabit basınç**: Q = mc_p(T₂ − T₁) (başka iş yoksa); W_b = mR(T₂ − T₁). {{neden: Sabit basınçta ısıyı ideal gaz entalpi değişimine eşitle ¦ Sabit basınç sınır işinde ideal gaz denklemini yerine koy}}
-- **Politropik**: W_b = mR(T₂ − T₁)/(1 − n), ΔU = mc_v(T₂ − T₁), Q = ΔU + W_b. {{neden: -}}
-  Örnek: 0,2 kg hava, n = 1,25, 300 → 454,7 K: W_b ≈ −35,5 kJ, ΔU ≈ 22,2 kJ ⇒ Q ≈ **−13,3 kJ** (ısı atılır). {{neden:  ¦ Birinci yasaya göre iç enerji değişimiyle sınır işini topla}}
+- **Politropik**: W_b = mR(T₂ − T₁)/(1 − n), ΔU = mc_v(T₂ − T₁), Q = ΔU + W_b.
+  Örnek: 0,2 kg hava, n = 1,25, 300 → 454,7 K: W_b ≈ −35,5 kJ, ΔU ≈ 22,2 kJ ⇒ Q ≈ **−13,3 kJ** (ısı atılır). {{neden:  ¦ Sınır işi ve iç enerji formüllerinde verilenleri yerine koy ¦ Birinci yasaya göre iç enerji değişimiyle sınır işini topla}}
 - **Elektrikli ısıtıcılı pistonlu silindir (sabit P)**: W_e − Q_kayıp = mc_pΔT. {{neden: Sabit basınçta net enerji girişini entalpi değişimine eşitle}}
 - **Serbest genleşme** (yalıtılmış rijit kapta gazın vakuma genleşmesi): Q = W = 0 ⇒ ΔU = 0 ⇒ ideal gazda **T değişmez**. {{neden:  ¦ Birinci yasada ısı ve işi sıfırlayarak iç enerji değişimini bul ¦ İdeal gazda iç enerji yalnızca sıcaklığa bağlı olduğundan sıcaklık sabit kalır}}
 
@@ -37,8 +37,8 @@ Buhar için tablolar kullandık. İdeal gazlar, katılar ve sıvılar için ise 
 
 **Sıkıştırılamaz madde** (v ≈ sabit): **c_p = c_v = c**.
 - **Δu = cΔT**. {{neden: -}}
-- **Δh = Δu + vΔP = cΔT + vΔP**. Katılarda vΔP ihmal edilir; sıvılarda: sabit basınçta Δh = cΔT, sabit sıcaklıkta (pompa) {{neden: Sıkıştırılamaz madde için entalpi tanımında özgül hacmi sabit tut}}
-  Δh = vΔP. {{neden: Sabit sıcaklıkta cΔT terimi sıfırlandığından yalnızca basınç terimi kalır}}
+- **Δh = Δu + vΔP = cΔT + vΔP**. Katılarda vΔP ihmal edilir; sıvılarda: sabit basınçta Δh = cΔT, sabit sıcaklıkta (pompa)
+  Δh = vΔP. {{neden: Sıkıştırılamaz madde için entalpi tanımında özgül hacmi sabit tut}}
 - Değerler: su 4,18; buz 2,11; demir 0,45; alüminyum 0,90; bakır 0,385 kJ/kg·K.
 
 **Isıl denge örneği**: 5 kg demir (300 °C) yalıtılmış kapta 20 kg suya (20 °C) atılıyor.

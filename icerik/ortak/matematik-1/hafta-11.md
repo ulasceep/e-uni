@@ -86,7 +86,7 @@ Belirli integralin sonucu her zaman pozitiftir.
 ∫₀¹ 2x(x² + 1)³ dx kaçtır?
 * 15/4
 - 4
-- 16/4
+- 17/4
 - 3
 - 1/4
 > u = x² + 1; sınırlar 1 → 2. ∫₁² u³ du = [u⁴/4]₁² = 4 − 1/4 = 15/4. {{neden: Değişken değiştirip integral sınırlarını u'ya göre güncelle ¦ Yeni sınırlarla kuvvet kuralını uygula}}

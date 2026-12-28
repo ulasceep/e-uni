@@ -126,7 +126,7 @@ Epidermiste tabandan yüzeye doğru şu tabakalar ayırt edilir: **bazal tabaka*
 
 ## 4. Bez epiteli
 
-**Bez**, salgı yapmaya özelleşmiş epitel hücrelerinden oluşan yapıdır. Bezler, embriyoda örtü epitelinin alttaki bağ dokuya doğru çoğalıp büyümesiyle gelişir. Örtü epitelini bağlantısı kalırsa bu bağlantı **boşaltım kanalına** dönüşür ve **ekzokrin bez** oluşur; bağlantı kaybolursa salgı kana verilir ve **endokrin bez** oluşur.
+**Bez**, salgı yapmaya özelleşmiş epitel hücrelerinden oluşan yapıdır. Bezler, embriyoda örtü epitelinin alttaki bağ dokuya doğru çoğalıp büyümesiyle gelişir. Örtü epiteliyle bağlantısı kalırsa bu bağlantı **boşaltım kanalına** dönüşür ve **ekzokrin bez** oluşur; bağlantı kaybolursa salgı kana verilir ve **endokrin bez** oluşur.
 
 | Özellik | Ekzokrin bez | Endokrin bez |
 |---|---|---|

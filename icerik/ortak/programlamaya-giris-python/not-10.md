@@ -62,8 +62,11 @@ v = d.pop("ali")        # sil ve değeri döndür
 
 ```python
 for k in d:                 # anahtarlar
+    print(k)
 for v in d.values():        # değerler
+    print(v)
 for k, v in d.items():      # anahtar-değer çiftleri
+    print(k, v)
 ```
 
 - `d.keys()`, `d.values()`, `d.items()`; `len(d)` anahtar sayısı.

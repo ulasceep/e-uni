@@ -210,7 +210,7 @@ Bir gazın yoğunluğu 300 K'de 0,616; 400 K'de 0,525; 500 K'de 0,457 kg/m³'tü
 
 - Doğrusal (300-400): 0,616 + (0,525 − 0,616)/100·50 = **0,5705 kg/m³**
 - Karesel: bölünmüş farklar f[x₁, x₀] = −0,00091, f[x₂, x₁] = −0,00068, f[x₂, x₁, x₀] = 1,15×10⁻⁶;
-  f₂(350) = 0,5705 + 1,15×10⁻⁶·(50)(−50) = 0,5705 − 0,002875 = **0,567625 kg/m³** {{neden: Karesel Newton polinomunda istenen sıcaklık değerini yerine koy}}
+  f₂(350) = 0,5705 + 1,15×10⁻⁶·(50)(−50) = 0,5705 − 0,002875 = **0,567625 kg/m³** {{neden: Tablodan ardışık bölünmüş farkları hesapla ¦ Karesel Newton polinomunda istenen sıcaklık değerini yerine koy}}
 
 İkinci derece düzeltme yaklaşık %0,5'tir; tablonun eğriliği hesaba katılmıştır.
 

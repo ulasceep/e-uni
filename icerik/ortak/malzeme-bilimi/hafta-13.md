@@ -99,7 +99,7 @@ Cam lif (E = 69 GPa) ve polyester (E = 3,4 GPa) kompozitinde V_f = 0,4 ise boyun
 > E_cl = 3,4·0,6 + 69·0,4 ≈ 29,6 GPa. {{neden: Boyuna elastisite modülü için karışım kuralını uygula}}
 
 ? coktan
-Aynı cam/polyester kompozitte (V_f = 0,4) enine elastisite modülü yaklaşık kaçtır?
+Cam lif (E = 69 GPa) ve polyester (E = 3,4 GPa) kompozitinde V_f = 0,4 ise enine elastisite modülü yaklaşık kaçtır?
 - 3,4 GPa
 * 5,5 GPa
 - 13,5 GPa

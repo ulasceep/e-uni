@@ -49,8 +49,8 @@ Moment vektörü kesitin asal eksenlerinden biriyle çakışmıyorsa M, asal eks
 
 - θ açısı M ile z ekseni arasındaysa M_z = M cos θ, M_y = M sin θ.
 - Tarafsız eksen açısı: **tan φ = (I_z/I_y)·tan θ** — genellikle **moment doğrultusuyla çakışmaz**; I_z ≠ I_y ise φ ≠ θ.
-- Örnek: 100 × 200 mm kesit, M = 20 kN·m, θ = 30° ⇒ M_z ≈ 17,32, M_y = 10 kN·m; en büyük gerilme köşede ≈ **56 MPa** {{neden:  ¦ Momenti kosinüs ve sinüs ile asal eksen bileşenlerine ayır}}
-  (θ = 0 olsaydı 30 MPa). Tarafsız eksen φ ≈ 66,6°. {{neden:  ¦ Eğik eğilmede tarafsız eksen açısını tan φ bağıntısından bul}}
+- Örnek: 100 × 200 mm kesit, M = 20 kN·m, θ = 30° ⇒ M_z ≈ 17,32, M_y = 10 kN·m; en büyük gerilme köşede ≈ **56 MPa**
+  (θ = 0 olsaydı 30 MPa). Tarafsız eksen φ ≈ 66,6°. {{neden:  ¦ Momenti kosinüs ve sinüs ile asal eksen bileşenlerine ayır ¦  ¦ Eğik eğilmede tarafsız eksen açısını tan φ bağıntısından bul}}
 - Dikdörtgende küçük bir yük açısı bile, zayıf eksen I'sı küçük olduğundan gerilmeyi çok artırır.
 
 ## 5. Eğri çubuklar (giriş)
@@ -59,7 +59,7 @@ Eğrilik yarıçapı kesit boyutuna göre küçükse (kancalar, zincir halkalar�
 hiperboliktir** ve tarafsız eksen ağırlık merkezinden **eğrilik merkezine doğru** kayar.
 - Dikdörtgen kesit için tarafsız eksen yarıçapı: **R = h / ln(r_o/r_i)**; e = r̄ − R. {{neden:  ¦ Ağırlık merkezi ile tarafsız eksen arasındaki dışmerkezliği yaz}}
 - Gerilme: **σ = M(R − r)/(A·e·r)**.
-- Örnek: b = 20, h = 50, r_i = 100, r_o = 150 mm, M = 1 kN·m ⇒ R ≈ 123,3 mm, iç lifte ≈ **138 MPa**, dış lifte ≈ **106 MPa** {{neden:  ¦ Dikdörtgen kesit için R ve eğri çubuk gerilme formülünü uygula}}
+- Örnek: b = 20, h = 50, r_i = 100, r_o = 150 mm, M = 1 kN·m ⇒ R ≈ 123,3 mm, iç lifte ≈ **138 MPa**, dış lifte ≈ **106 MPa**
   (ters işaretli); düz kiriş formülü her iki yüzde 120 MPa verir. **İç lif en kritik yerdir.**
 - r̄/h büyükse (≳ 5) düz kiriş formülü yeterince doğrudur.
 

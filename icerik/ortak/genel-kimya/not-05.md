@@ -29,7 +29,7 @@ Kimyasal tepkimelerin çoğu suda gerçekleşir: su arıtma, maden liçi, galvan
 
 **Genel çözünürlük kuralları:**
 - Na⁺, K⁺, NH₄⁺ ve NO₃⁻ tuzları **çözünür**.
-- Cl⁻ tuzları çözünür; **istisnalar** AgCl, PbCl₂, Hg₂Cl₂.
+- Cl⁻, Br⁻ ve I⁻ tuzları çözünür; **istisnalar** Ag⁺, Pb²⁺ ve Hg₂²⁺ tuzlarıdır (AgCl, PbCl₂, PbI₂, Hg₂Cl₂).
 - SO₄²⁻ tuzları çözünür; **istisnalar** BaSO₄, PbSO₄, CaSO₄ (az çözünür).
 - CO₃²⁻, PO₄³⁻, S²⁻ ve OH⁻ tuzları genellikle **çözünmez**. İstisnalar 1A metalleri ve NH₄⁺'tır; Ca, Sr ve Ba hidroksitleri
   kısmen çözünür.

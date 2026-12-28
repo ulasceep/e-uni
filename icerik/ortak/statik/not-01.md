@@ -147,7 +147,7 @@ F₁ = 500 N, +x ekseniyle 30° açı yapıyor. F₂'nin büyüklüğü ve yön�
 
 **Çözüm**: Bileşke x ekseni üzerinde olmalı; yani F₂, F₁'in ucundan x eksenine uzanan bir vektör olmalıdır. Bir noktadan bir doğruya en kısa uzaklık dik olandır; dolayısıyla F₂ düşey olmalıdır: F₂,min = 500 sin 30° = **250 N** (aşağı doğru). Bu durumda R = 500 cos 30° = **433,0 N**.
 
-Aynı mantık şu genel kuralı verir: **Bileşkenin doğrultusu belli ise, ikinci kuvvetin en küçük değeri, bu kuvvet bileşkeye dik olduğunda elde edilir.** Benzer bir soru "bileşke doğrultusu belli, iki kuvvetin doğrultusundan biri belli, diğeri seçilebilir" biçiminde sorulur; o durumda en küçük kuvvet, doğrultusu belli olan kuvvete dik olandır.
+Aynı mantık şu genel kuralı verir: **Bileşkenin doğrultusu belli ise, ikinci kuvvetin en küçük değeri, bu kuvvet bileşkeye dik olduğunda elde edilir.** Benzer bir soru "bileşkenin büyüklüğü ve doğrultusu belli, iki kuvvetin doğrultusundan biri belli, diğeri seçilebilir" biçiminde sorulur; o durumda en küçük kuvvet, doğrultusu belli olan kuvvete dik olandır.
 
 ### Kuvvet poligonu ve grafik yöntem
 

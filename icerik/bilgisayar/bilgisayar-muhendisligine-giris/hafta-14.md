@@ -171,7 +171,7 @@ A(3), B(2; A), C(4; A), D(2; B, C), E(1; D), F(5; A) görevlerinden oluşan proj
 > Kritik yol A–C–D–E.
 
 ? coktan
-Önceki sorudaki projede B görevi 3 gün gecikirse proje süresi kaç gün olur?
+A(3), B(2; A), C(4; A), D(2; B, C), E(1; D), F(5; A) görevlerinden oluşan projede B görevi 3 gün gecikirse proje süresi kaç gün olur?
 - 10
 * 11
 - 12

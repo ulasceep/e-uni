@@ -68,17 +68,48 @@ Böl ve yönet ile en büyük elemanı bulmak (T(n) = 2T(n/2) + O(1)) doğrusal 
 
 ? klasik
 Bir dizinin elemanlarını toplayan özyinelemeli fonksiyonu yazınız; yineleme bağıntısını kurup açarak çözünüz.
-= int topla(int a[], int n) { if (n == 0) return 0; return a[n − 1] + topla(a, n − 1); } T(n) = T(n − 1) + c, T(0) = c₀. Açılım: T(n) = T(n − 2) + 2c = … = T(0) + nc ⇒ O(n). Ek bellek O(n) (çağrı derinliği). Puanlama: fonksiyon 3, bağıntı 3, çözüm 3, bellek 1.
+=
+```c
+int topla(int a[], int n) {
+    if (n == 0)
+        return 0;
+    return a[n - 1] + topla(a, n - 1);
+}
+```
+T(n) = T(n − 1) + c, T(0) = c₀. Açılım: T(n) = T(n − 2) + 2c = … = T(0) + nc ⇒ O(n). Ek bellek O(n) (çağrı derinliği). Puanlama: fonksiyon 3, bağıntı 3, çözüm 3, bellek 1.
 > Döngüyle yazılırsa ek bellek O(1)'e iner.
 
 ? klasik
 İkili aramayı özyinelemeli olarak yazınız; yineleme bağıntısını ve karmaşıklığını belirtiniz.
-= int ara(int a[], int lo, int hi, int x) { if (lo > hi) return −1; int m = (lo + hi) / 2; if (a[m] == x) return m; if (a[m] < x) return ara(a, m + 1, hi, x); return ara(a, lo, m − 1, x); } T(n) = T(n/2) + O(1) ⇒ O(log n). Puanlama: temel durum 2, karşılaştırmalar 4, bağıntı 2, karmaşıklık 2.
+=
+```c
+int ara(int a[], int lo, int hi, int x) {
+    if (lo > hi)
+        return -1;
+    int m = (lo + hi) / 2;
+    if (a[m] == x)
+        return m;
+    if (a[m] < x)
+        return ara(a, m + 1, hi, x);
+    return ara(a, lo, m - 1, x);
+}
+```
+T(n) = T(n/2) + O(1) ⇒ O(log n). Puanlama: temel durum 2, karşılaştırmalar 4, bağıntı 2, karmaşıklık 2.
 > Dizinin sıralı olması gerekir.
 
 ? klasik
 Böl ve yönet yaklaşımını açıklayınız; bir dizinin en büyük elemanını bu yaklaşımla bulan fonksiyonu yazınız ve karmaşıklığını bulunuz.
-= Problem alt problemlere bölünür (böl), alt problemler özyinelemeyle çözülür (yönet), sonuçlar birleştirilir. int enb(int a[], int l, int r) { if (l == r) return a[l]; int m = (l + r) / 2; int x = enb(a, l, m), y = enb(a, m + 1, r); return x > y ? x : y; } T(n) = 2T(n/2) + O(1) ⇒ O(n). Puanlama: açıklama 3, fonksiyon 5, karmaşıklık 2.
+= Problem alt problemlere bölünür (böl), alt problemler özyinelemeyle çözülür (yönet), sonuçlar birleştirilir.
+```c
+int enb(int a[], int l, int r) {
+    if (l == r)
+        return a[l];
+    int m = (l + r) / 2;
+    int x = enb(a, l, m), y = enb(a, m + 1, r);
+    return x > y ? x : y;
+}
+```
+T(n) = 2T(n/2) + O(1) ⇒ O(n). Puanlama: açıklama 3, fonksiyon 5, karmaşıklık 2.
 > {3, 9, 2, 7, 5} için sonuç 9.
 
 ? klasik
@@ -174,7 +205,16 @@ Ana teoremi (basit hâli) yazınız ve şu bağıntılara uygulayınız: (a) T(n
 
 ? klasik
 Hızlı üs alma fonksiyonunu yazınız; yineleme bağıntısını kurunuz ve 2¹³ için çağrıları izleyerek sonucu bulunuz.
-= long us(long b, int e) { if (e == 0) return 1; long h = us(b, e / 2); return (e % 2) ? h * h * b : h * h; } T(e) = T(e/2) + O(1) ⇒ O(log e). Çağrılar e = 13, 6, 3, 1, 0. Dönüşler: us(…, 0) = 1; e = 1: 1 · 1 · 2 = 2; e = 3: 2 · 2 · 2 = 8; e = 6: 8 · 8 = 64; e = 13: 64 · 64 · 2 = 8192. Puanlama: kod 4, bağıntı 2, izleme 3, sonuç 1.
+=
+```c
+long us(long b, int e) {
+    if (e == 0)
+        return 1;
+    long h = us(b, e / 2);
+    return (e % 2) ? h * h * b : h * h;
+}
+```
+T(e) = T(e/2) + O(1) ⇒ O(log e). Çağrılar e = 13, 6, 3, 1, 0. Dönüşler: us(…, 0) = 1; e = 1: 1 · 1 · 2 = 2; e = 3: 2 · 2 · 2 = 8; e = 6: 8 · 8 = 64; e = 13: 64 · 64 · 2 = 8192. Puanlama: kod 4, bağıntı 2, izleme 3, sonuç 1.
 > Basit üs 14 çağrı yapardı.
 
 ? klasik
@@ -184,7 +224,24 @@ Bir kümenin tüm alt kümelerini üreten özyinelemeli algoritmayı açıklayı
 
 ? klasik
 ebob fonksiyonunun özyinelemeli (kuyruk özyinelemeli) sürümünü yazıp döngülü sürüme çeviriniz. Kuyruk özyinelemesinin neden kolayca döngüye dönüştüğünü açıklayınız.
-= int ebob(int a, int b) { return b == 0 ? a : ebob(b, a % b); } → int ebob2(int a, int b) { while (b) { int t = a % b; a = b; b = t; } return a; } Özyinelemeli çağrı son işlem olduğundan dönüşte yapılacak iş yoktur; parametrelerin yeni değerleri atanıp başa dönülmesi yeterlidir. Ek bellek O(log) → O(1) olur. Puanlama: iki sürüm 3+3, açıklama 4.
+=
+```c
+int ebob(int a, int b) {
+    return b == 0 ? a : ebob(b, a % b);
+}
+```
+→
+```c
+int ebob2(int a, int b) {
+    while (b) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    return a;
+}
+```
+Özyinelemeli çağrı son işlem olduğundan dönüşte yapılacak iş yoktur; parametrelerin yeni değerleri atanıp başa dönülmesi yeterlidir. Ek bellek O(log) → O(1) olur. Puanlama: iki sürüm 3+3, açıklama 4.
 > fakt'taki n * fakt(n − 1) kuyruk özyinelemesi değildir; dönüşte çarpma yapılır.
 
 ## zor
@@ -283,7 +340,14 @@ T(n) = 3T(n/4) + n bağıntısını ana teoremle çözünüz ve özyineleme ağa
 
 ? klasik
 Bir string'in tüm permütasyonlarını üreten özyinelemeli algoritmanın yineleme bağıntısını kurup karmaşıklığını bulunuz; "abcd" için kaç permütasyon üretilir?
-= Her konuma n seçenek, kalan n − 1 karakterin permütasyonları: T(n) = n · T(n − 1) + O(n) ⇒ O(n · n!) (n! permütasyonun her biri n uzunlukta). "abcd": 4! = 24. Puanlama: bağıntı 4, çözüm 4, sayı 2. {{neden: Seçenek sayısına göre yineleme bağıntısını kur ¦ Bağıntıyı çöz ve verilen dizge için faktöriyel al}}
+=
+```tahta
+Her konuma n seçenek var, geriye n − 1 karakterin permütasyonları kalıyor :: T(n) = n · T(n − 1) + O(n)
+Bağıntıyı aç: çarpanlar faktöriyel oluşturur :: çağrıların maliyeti O(n!)
+n! permütasyonun her birini yazmak O(n) sürer :: toplam O(n · n!)
+Verilen dizge için faktöriyel al :: "abcd": 4! = 24
+```
+Puanlama: bağıntı 4, çözüm 4, sayı 2.
 > Faktöriyel büyüme üstelden bile hızlıdır; n = 12 için ≈ 479 milyon permütasyon.
 
 ## kolay
@@ -295,7 +359,16 @@ Hanoi kuleleri probleminin hamle sayısı için yineleme bağıntısını kurunu
 
 ? klasik
 Bir string'i özyinelemeli olarak ters yazdıran fonksiyonu yazınız (yazdır(s) = önce s+1'i yazdır, sonra s[0]); yineleme bağıntısını ve ek bellek kullanımını belirtiniz.
-= void tersYaz(const char *s) { if (*s == '\0') return; tersYaz(s + 1); putchar(*s); } T(n) = T(n − 1) + O(1) ⇒ O(n) zaman; derinlik n ⇒ O(n) ek bellek. "abc" → "cba". Puanlama: fonksiyon 5, bağıntı 3, bellek 2.
+=
+```c
+void tersYaz(const char *s) {
+    if (*s == '\0')
+        return;
+    tersYaz(s + 1);
+    putchar(*s);
+}
+```
+T(n) = T(n − 1) + O(1) ⇒ O(n) zaman; derinlik n ⇒ O(n) ek bellek. "abc" → "cba". Puanlama: fonksiyon 5, bağıntı 3, bellek 2.
 > Yazdırma çağrıdan sonra yapıldığı için karakterler ters sırada çıkar.
 
 ## orta
@@ -309,5 +382,13 @@ int g(int n) {
 }
 ```
 Aynı değeri çok daha hızlı hesaplayan bir sürüm öneriniz.
-= T(n) = 2T(n − 1) + O(1) ⇒ O(2ⁿ); g(n) = 2ⁿ⁻¹ döndürür. İyileştirme: int g2(int n) { if (n <= 1) return 1; return 2 * g2(n − 1); } ⇒ T(n) = T(n − 1) + O(1) = O(n) (ya da doğrudan 1 << (n − 1), O(1)). Puanlama: bağıntı 3, çözüm 3, iyileştirme 4.
+= T(n) = 2T(n − 1) + O(1) ⇒ O(2ⁿ); g(n) = 2ⁿ⁻¹ döndürür. İyileştirme:
+```c
+int g2(int n) {
+    if (n <= 1)
+        return 1;
+    return 2 * g2(n - 1);
+}
+```
+⇒ T(n) = T(n − 1) + O(1) = O(n) (ya da doğrudan 1 << (n − 1), O(1)). Puanlama: bağıntı 3, çözüm 3, iyileştirme 4.
 > Aynı çağrıyı iki kez yapmak yerine sonucu bir kez hesaplayıp kullanmak karmaşıklığı üstelden doğrusala indirir.

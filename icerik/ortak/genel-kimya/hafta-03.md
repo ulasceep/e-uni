@@ -42,7 +42,7 @@ FeCl₃ bileşiğinin adı nedir?
 N₂O₅ bileşiğinin adı nedir?
 - Azot oksit
 - Diazot tetraoksit
-- Azot(V) oksit
+- Azot(II) oksit
 * Diazot pentaoksit
 - Nitrat
 > Molekül bileşiklerde Yunanca ön ekler kullanılır.

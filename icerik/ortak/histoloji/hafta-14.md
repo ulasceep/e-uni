@@ -145,13 +145,13 @@ Bir periferik sinirin enine kesitinde fasikülleri çevreleyen, hücreleri aras�
 > Rejenerasyon süresi, uzaklığın büyüme hızına bölünmesiyle bulunur: 240 mm / 2 mm/gün = 120 gün (yaklaşık 4 ay). En çekici yanlış şık olan 240 gün, hızın 1 mm/gün alınması durumunda veya bölme işlemi yapılmadan santimetreyi milimetreye çevirmekle yetinildiğinde elde edilen hatalı sonuçtur.
 
 ? coktan
-Akşam saatlerine doğru artan göz kapağı düşüklüğü (pitozis), çiğnemede yorulma ve kol kaslarında güçsüzlük yakınmasıyla başvuran bir hastaya miyastenia gravis tanısı konuyor. Bu klinik tablonun sinaptik düzeydeki temel mekanizması hangisidir?
-* Sinir-kas kavşağında postsinaptik asetilkolin reseptörlerine karşı otoantikor gelişmesi
-- Presinaptik uçta dopamin sentezinin tamamen durması
-- Merkezi sinir sisteminde GABA salınımının aşırı artması
-- Schwann hücrelerinin periferik sinirde miyelin kılıfını yıkması
-- Akson başlangıç segmentindeki voltaj kapılı Na⁺ kanallarının doğuştan olmaması
-> Miyastenia graviste bağışıklık sistemi sinir-kas kavşağındaki postsinaptik asetilkolin reseptörlerine karşı antikor üretir; bu nedenle asetilkolin kası yeterince uyaramaz ve özellikle tekrarlayan kullanımda artan kas güçsüzlüğü gelişir. En çekici yanlış şık olan Schwann hücresi miyelin yıkımı miyastenia gravisi değil, Guillain-Barré sendromunu tanımlar.
+Kimyasal sinapsta aksiyon potansiyeli akson ucuna ulaştığında, sinaptik veziküllerin zarla kaynaşıp nörotransmitteri boşaltmasını doğrudan tetikleyen olay hangisidir?
+* Voltaj kapılı kanallardan akson ucuna Ca²⁺ girmesi
+- Postsinaptik zardan hücre dışına K⁺ çıkması
+- Sinaptik aralıkta asetilkolinesterazın etkinleşmesi
+- Astrositlerin nörotransmitteri geri alması
+- Schwann hücresinin miyelin kılıfını kalınlaştırması
+> Aksiyon potansiyeli akson ucundaki voltaj kapılı Ca²⁺ kanallarını açar; içeri giren Ca²⁺ veziküllerin presinaptik zarla kaynaşmasını (ekzositoz) sağlar. Asetilkolinesteraz ve geri alım, salınımı başlatmaz; iletiyi sonlandırır.
 
 ? coktan
 Omuriliğin (medulla spinalis) enine kesitinde kelebek biçimindeki gri maddenin ön (ventral) boynuzunda tipik olarak hangi hücreler yerleşmiştir?

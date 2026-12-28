@@ -229,7 +229,7 @@ Bir 4 bitlik Johnson sayıcının 8 durumunu ve her durumu sezen 2 girişli AND 
 ? klasik
 Bir senkron sayıcı 0 → 1 → 3 → 7 → 6 → 4 → 0 dizisini (A en anlamlı, ABC) izleyecektir. D flip-flop denklemlerini bulunuz; kullanılmayan 2 ve 5 durumlarının nereye gittiğini kontrol ediniz.
 = Geçişler: 000 → 001, 001 → 011, 011 → 111, 111 → 110, 110 → 100, 100 → 000; d: 010, 101. D_A = 1: 011, 111, 110 ⇒ D_A = B. D_B = 1: 001, 011, 111 ⇒ D_B = C. D_C = 1: 000, 001, 011 ⇒ D_C = A'. Bu bir Johnson sayıcısıdır (3 bit). 010 ⇒ (B, C, A') = 101; 101 ⇒ (0, 1, 0) = 010 ⇒ ayrık döngü (kilitlenme). Puanlama: denklemler 6, kullanılmayan durumlar 4. {{neden: Sonraki A bitinin bir olduğu geçişleri tablodan seç ¦ Önemsiz durumlarla D_A ifadesini sadeleştirip D_B durumlarını seç ¦ D_B ifadesini indirge ve sonraki C bitinin bir olduğu durumları oku ¦ Önemsiz durumları kullanarak D_C ifadesini sadeleştir ¦  ¦ Kullanılmayan durumu bulunan D denklemlerinde yerine koy ¦ Elde edilen yeni durumu tekrar D denklemlerinde değerlendir ¦ İki geçersiz durum kendi arasında döndüğünden kilitlenme oluşur}}
-> Kilitlenmeyi önlemek için önceki haftadaki D_C = A'B' + A'C düzeltmesi uygulanabilir.
+> Kilitlenmeyi önlemek için 11. haftadaki D_C = A'B' + A'C düzeltmesi uygulanabilir.
 
 ? klasik
 İki adet 4 bitlik senkron ikili sayıcıyla (her birinin ENABLE ve elde çıkışı RCO var) 8 bitlik bir senkron sayıcı kurunuz. Bağlantıyı ve sayıcının 0000 1111'den sonraki durumunu açıklayınız.

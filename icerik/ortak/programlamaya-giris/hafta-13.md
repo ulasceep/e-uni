@@ -68,7 +68,17 @@ Aynı tipteki iki yapı değişkeni = operatörüyle birbirine atanabilir.
 
 ? klasik
 Ad (en fazla 19 karakter), numara ve ortalama içeren bir Ogrenci yapısını typedef ile tanımlayınız; bir öğrenci değişkeni oluşturup bilgilerini yazdırınız.
-= typedef struct { char ad[20]; int no; double ort; } Ogrenci; Ogrenci s = {"Ali", 101, 72.5}; printf("%s %d %.1f\n", s.ad, s.no, s.ort); Puanlama: yapı tanımı 4, değişken ve ilk değer 3, yazdırma 3.
+=
+```c
+typedef struct {
+    char ad[20];
+    int no;
+    double ort;
+} Ogrenci;
+Ogrenci s = {"Ali", 101, 72.5};
+printf("%s %d %.1f\n", s.ad, s.no, s.ort);
+```
+Puanlama: yapı tanımı 4, değişken ve ilk değer 3, yazdırma 3.
 > İlk değerler üyelerin tanım sırasına göre verilir.
 
 ? klasik
@@ -78,22 +88,46 @@ Bir yapı ile bir dizi arasındaki farkları üç madde hâlinde yazınız.
 
 ? klasik
 İki noktanın koordinatlarını tutan `struct Nokta { double x, y; };` yapısını kullanarak iki nokta arasındaki uzaklığı döndüren fonksiyonu yazınız. (0, 0) ile (3, 4) için sonucu veriniz.
-= double uzaklik(struct Nokta a, struct Nokta b) { double dx = a.x − b.x, dy = a.y − b.y; return sqrt(dx * dx + dy * dy); } ⇒ 5.0. Puanlama: fonksiyon 6, math.h/sqrt 2, sonuç 2.
+=
+```c
+double uzaklik(struct Nokta a, struct Nokta b) {
+    double dx = a.x - b.x, dy = a.y - b.y;
+    return sqrt(dx * dx + dy * dy);
+}
+```
+⇒ 5.0. Puanlama: fonksiyon 6, math.h/sqrt 2, sonuç 2.
 > Yapılar ilgili verileri tek parametrede toplar.
 
 ? klasik
 Ogrenci yapısında ad üyesine (char ad[20]) yeni bir isim atamak için neden `s.ad = "Veli";` yazılamayacağını açıklayınız ve doğru kodu yazınız.
-= ad bir dizidir; dizi adları değiştirilemez adres olduğundan = ile atanamaz. Doğrusu: strcpy(s.ad, "Veli"); (string.h). Puanlama: açıklama 5, doğru kod 5.
+= ad bir dizidir; dizi adları değiştirilemez adres olduğundan = ile atanamaz. Doğrusu: `strcpy(s.ad, "Veli");` (string.h). Puanlama: açıklama 5, doğru kod 5.
 > Tanım sırasında ilk değer vermek ({"Ali", …}) ise geçerlidir.
 
 ? klasik
 3 öğrencilik bir yapı dizisinde en yüksek ortalamalı öğrencinin adını ve numarasını bulan kodu yazınız. {"Ali", 101, 72.5}, {"Ayse", 102, 88.0}, {"Can", 103, 65.0} için sonucu veriniz.
-= int en = 0; for (int i = 1; i < 3; i++) if (s[i].ort > s[en].ort) en = i; printf("%s %d\n", s[en].ad, s[en].no); ⇒ Ayse 102. Puanlama: döngü 4, karşılaştırma 3, sonuç 3.
+=
+```c
+int en = 0;
+for (int i = 1; i < 3; i++)
+    if (s[i].ort > s[en].ort)
+        en = i;
+printf("%s %d\n", s[en].ad, s[en].no);
+```
+⇒ Ayse 102. Puanlama: döngü 4, karşılaştırma 3, sonuç 3.
 > En büyüğün değeri yerine indisini tutmak, tüm bilgilerine erişmeyi sağlar.
 
 ? klasik
 Gün, ay ve yıl üyelerinden oluşan bir Tarih yapısı tanımlayınız ve bir tarihi "gg.aa.yyyy" biçiminde (gün ve ay iki basamaklı) yazdıran fonksiyonu yazınız. 5 Mart 2024 için çıktıyı veriniz.
-= typedef struct { int g, a, y; } Tarih; void yaz(Tarih t) { printf("%02d.%02d.%04d\n", t.g, t.a, t.y); } ⇒ 05.03.2024. Puanlama: yapı 3, fonksiyon 5, çıktı 2.
+=
+```c
+typedef struct {
+    int g, a, y;
+} Tarih;
+void yaz(Tarih t) {
+    printf("%02d.%02d.%04d\n", t.g, t.a, t.y);
+}
+```
+⇒ 05.03.2024. Puanlama: yapı 3, fonksiyon 5, çıktı 2.
 > %02d tek basamaklı değerlerin önüne 0 ekler.
 
 ## orta
@@ -168,32 +202,87 @@ Fonksiyonlar dönüş değeri olarak bir struct döndüremez.
 
 ? klasik
 Pay ve paydadan oluşan Kesir yapısını ve iki kesri toplayıp sadeleştirerek döndüren fonksiyonu (EBOB kullanarak) yazınız. 1/4 + 1/4 ve 1/2 + 1/3 sonuçlarını veriniz.
-= typedef struct { int pay, payda; } Kesir; Kesir topla(Kesir a, Kesir b) { Kesir c = {a.pay * b.payda + b.pay * a.payda, a.payda * b.payda}; int g = ebob(c.pay, c.payda); c.pay /= g; c.payda /= g; return c; } 1/4 + 1/4 = 8/16 → 1/2; 1/2 + 1/3 = 5/6. Puanlama: yapı 2, toplama 4, sadeleştirme 2, sonuçlar 2.
+=
+```c
+typedef struct {
+    int pay, payda;
+} Kesir;
+Kesir topla(Kesir a, Kesir b) {
+    Kesir c = {a.pay * b.payda + b.pay * a.payda, a.payda * b.payda};
+    int g = ebob(c.pay, c.payda);
+    c.pay /= g;
+    c.payda /= g;
+    return c;
+}
+```
+1/4 + 1/4 = 8/16 → 1/2; 1/2 + 1/3 = 5/6. Puanlama: yapı 2, toplama 4, sadeleştirme 2, sonuçlar 2.
 > Fonksiyon yeni bir yapı döndürür; parametreler değişmez.
 
 ? klasik
 Değer ile ve adres ile yapı gönderen iki fonksiyon yazınız (bir noktanın x'ini 10 artıran). p = {3, 4} ile sırasıyla çağrıldığında p.x'in her adımdaki değerini açıklayınız.
-= void kaydir(struct Nokta n) { n.x += 10; } void kaydirP(struct Nokta *n) { n->x += 10; } kaydir(p) sonrası p.x = 3 (kopya değişti). kaydirP(&p) sonrası p.x = 13 (asıl yapı değişti). Puanlama: iki fonksiyon 2+2, değerler 2+2, açıklama 2.
+=
+```c
+void kaydir(struct Nokta n) {
+    n.x += 10;
+}
+void kaydirP(struct Nokta *n) {
+    n->x += 10;
+}
+```
+kaydir(p) sonrası p.x = 3 (kopya değişti). kaydirP(&p) sonrası p.x = 13 (asıl yapı değişti). Puanlama: iki fonksiyon 2+2, değerler 2+2, açıklama 2.
 > Yapılar diziler gibi otomatik olarak adresle gitmez.
 
 ? klasik
 Ogrenci yapılarından oluşan bir diziyi ortalamaya göre büyükten küçüğe kabarcık sıralamasıyla sıralayan kodu yazınız. {Ali 72.5, Ayse 88.0, Can 65.0} için sonucu veriniz.
-= for (int i = 0; i < n − 1; i++) for (int j = 0; j < n − 1 − i; j++) if (s[j].ort < s[j + 1].ort) { Ogrenci t = s[j]; s[j] = s[j + 1]; s[j + 1] = t; } Sonuç: Ayse, Ali, Can. Puanlama: karşılaştırma 3, tüm yapının takası 4, sonuç 3.
+=
+```c
+for (int i = 0; i < n - 1; i++)
+    for (int j = 0; j < n - 1 - i; j++)
+        if (s[j].ort < s[j + 1].ort) {
+            Ogrenci t = s[j];
+            s[j] = s[j + 1];
+            s[j + 1] = t;
+        }
+```
+Sonuç: Ayse, Ali, Can. Puanlama: karşılaştırma 3, tüm yapının takası 4, sonuç 3.
 > Yalnızca ortalamaları takas etmek isimleri yanlış öğrenciyle eşleştirir; tüm yapı takas edilmelidir.
 
 ? klasik
-Aynı yapı dizisini isme göre alfabetik sıralamak için kodda neyin değişmesi gerektiğini yazınız ve sonucu veriniz.
+`ad` ve `ort` alanlı `Ogrenci s[]` dizisi `if (s[j].ort < s[j + 1].ort)` karşılaştırmasıyla ortalamaya göre sıralanmış ve Ayse, Ali, Can sırası elde edilmiştir. Diziyi isme göre alfabetik sıralamak için kodda neyin değişmesi gerektiğini yazınız ve sonucu veriniz.
 = Karşılaştırma koşulu strcmp(s[j].ad, s[j + 1].ad) > 0 olur (takas kısmı aynı kalır). {Ayse, Ali, Can} → Ali, Ayse, Can. Puanlama: koşul 5, strcmp açıklaması 2, sonuç 3.
 > Stringler < ile karşılaştırılamaz; strcmp kullanılır.
 
 ? klasik
 Karmaşık sayıyı (reel ve sanal kısım) temsil eden bir yapı tanımlayınız ve iki karmaşık sayıyı çarpan fonksiyonu yazınız. (1 + 2i)(3 + 4i) sonucunu veriniz.
-= typedef struct { double re, im; } Karmasik; Karmasik carp(Karmasik a, Karmasik b) { Karmasik c = {a.re * b.re − a.im * b.im, a.re * b.im + a.im * b.re}; return c; } (1 + 2i)(3 + 4i) = 3 − 8 + (4 + 6)i = −5 + 10i. Puanlama: yapı 2, formül 5, sonuç 3.
+=
+```c
+typedef struct {
+    double re, im;
+} Karmasik;
+Karmasik carp(Karmasik a, Karmasik b) {
+    Karmasik c = {a.re * b.re - a.im * b.im, a.re * b.im + a.im * b.re};
+    return c;
+}
+```
+(1 + 2i)(3 + 4i) = 3 − 8 + (4 + 6)i = −5 + 10i. Puanlama: yapı 2, formül 5, sonuç 3.
 > i² = −1 olduğu için reel kısımda çıkarma yapılır.
 
 ? klasik
 Bir yapı dizisindeki öğrencilerin ortalamasını ve ortalaması 70 ve üstü olan öğrenci sayısını bulan fonksiyonu yazınız (yapı dizisi const işaretçiyle gönderilsin). {72.5, 88.0, 65.0} için sonuçları veriniz.
-= double sinifOrt(const Ogrenci *s, int n, int *gecen) { double t = 0; *gecen = 0; for (int i = 0; i < n; i++) { t += s[i].ort; if (s[i].ort >= 70) (*gecen)++; } return t / n; } Sonuç: 75.17 ve 2. Puanlama: const parametre 2, toplama 3, sayaç işaretçisi 3, sonuçlar 2.
+=
+```c
+double sinifOrt(const Ogrenci *s, int n, int *gecen) {
+    double t = 0;
+    *gecen = 0;
+    for (int i = 0; i < n; i++) {
+        t += s[i].ort;
+        if (s[i].ort >= 70)
+            (*gecen)++;
+    }
+    return t / n;
+}
+```
+Sonuç: 75.17 ve 2. Puanlama: const parametre 2, toplama 3, sayaç işaretçisi 3, sonuçlar 2.
 > (*gecen)++ parantezsiz yazılırsa işaretçi artırılır.
 
 ## zor
@@ -259,17 +348,61 @@ Kendi tipinde bir üye içeren `struct Dugum { int veri; struct Dugum sonraki; }
 
 ? klasik
 Saat ve dakikadan oluşan Zaman yapısını ve bir zamana dakika ekleyen (24 saat biçiminde, gece yarısını geçince başa saran) fonksiyonu yazınız. 23:45 + 30 dk ve 10:20 + 135 dk sonuçlarını veriniz.
-= typedef struct { int saat, dk; } Zaman; Zaman ekle(Zaman z, int m) { int t = z.saat * 60 + z.dk + m; Zaman r = {(t / 60) % 24, t % 60}; return r; } 23:45 + 30 → 00:15; 10:20 + 135 → 12:35. Puanlama: toplam dakika 3, saat/dakika ayırma 3, % 24 2, sonuçlar 2.
+=
+```c
+typedef struct {
+    int saat, dk;
+} Zaman;
+Zaman ekle(Zaman z, int m) {
+    int t = z.saat * 60 + z.dk + m;
+    Zaman r = {(t / 60) % 24, t % 60};
+    return r;
+}
+```
+23:45 + 30 → 00:15; 10:20 + 135 → 12:35. Puanlama: toplam dakika 3, saat/dakika ayırma 3, % 24 2, sonuçlar 2.
 > Zamanı tek bir birime (dakika) çevirip sonra geri ayırmak işlemi basitleştirir.
 
 ? klasik
 Bir kütüphane için Kitap yapısı (ad, yazar, yıl, ödünçte mi) tanımlayınız. Kitap dizisinde belirli bir yazarın kitaplarını listeleyen ve ödünçte olmayanların sayısını döndüren fonksiyonu yazınız.
-= typedef struct { char ad[50], yazar[30]; int yil; int oduncte; } Kitap; int yazarKitaplari(const Kitap *k, int n, const char *yazar) { int musait = 0; for (int i = 0; i < n; i++) if (strcmp(k[i].yazar, yazar) == 0) { printf("%s (%d)\n", k[i].ad, k[i].yil); if (!k[i].oduncte) musait++; } return musait; } Puanlama: yapı 3, strcmp ile filtreleme 3, listeleme 2, sayma 2.
+=
+```c
+typedef struct {
+    char ad[50], yazar[30];
+    int yil;
+    int oduncte;
+} Kitap;
+int yazarKitaplari(const Kitap *k, int n, const char *yazar) {
+    int musait = 0;
+    for (int i = 0; i < n; i++)
+        if (strcmp(k[i].yazar, yazar) == 0) {
+            printf("%s (%d)\n", k[i].ad, k[i].yil);
+            if (!k[i].oduncte)
+                musait++;
+        }
+    return musait;
+}
+```
+Puanlama: yapı 3, strcmp ile filtreleme 3, listeleme 2, sayma 2.
 > Gerçek uygulamalarda veriler yapı dizilerinde tutulup dosyaya kaydedilir.
 
 ? klasik
 Bir dikdörtgeni sol-alt ve sağ-üst köşe noktalarıyla (iç içe yapı) tanımlayınız. Alanını hesaplayan ve verilen bir noktanın dikdörtgenin içinde olup olmadığını döndüren fonksiyonları yazınız. Köşeler (1, 1)–(5, 4) ve nokta (3, 2) için sonuçları veriniz.
-= typedef struct { double x, y; } Nokta; typedef struct { Nokta sa, su; } Dikdortgen; double alan(Dikdortgen d) { return (d.su.x − d.sa.x) * (d.su.y − d.sa.y); } int icinde(Dikdortgen d, Nokta p) { return p.x >= d.sa.x && p.x <= d.su.x && p.y >= d.sa.y && p.y <= d.su.y; } Alan = 4 · 3 = 12; (3, 2) içinde ⇒ 1. Puanlama: iç içe yapı 3, alan 3, içinde 3, sonuçlar 1.
+=
+```c
+typedef struct {
+    double x, y;
+} Nokta;
+typedef struct {
+    Nokta sa, su;
+} Dikdortgen;
+double alan(Dikdortgen d) {
+    return (d.su.x - d.sa.x) * (d.su.y - d.sa.y);
+}
+int icinde(Dikdortgen d, Nokta p) {
+    return p.x >= d.sa.x && p.x <= d.su.x && p.y >= d.sa.y && p.y <= d.su.y;
+}
+```
+Alan = 4 · 3 = 12; (3, 2) içinde ⇒ 1. Puanlama: iç içe yapı 3, alan 3, içinde 3, sonuçlar 1.
 > İç içe yapılarda erişim d.su.x gibi zincirlenir.
 
 ? klasik
@@ -279,7 +412,13 @@ Yapılarda dolgu baytlarının (padding) neden eklendiğini açıklayınız. `st
 
 ? klasik
 Bir bağlı liste düğümünü `struct Dugum { int veri; struct Dugum *sonraki; };` olarak tanımlayınız. Üç düğümü (10 → 20 → 30) yerel değişkenlerle oluşturup bağlayan ve listeyi baştan sona dolaşarak yazdıran kodu yazınız.
-= struct Dugum c = {30, NULL}, b = {20, &c}, a = {10, &b}; for (struct Dugum *p = &a; p != NULL; p = p->sonraki) printf("%d ", p->veri); Çıktı: 10 20 30. Puanlama: düğüm tanımı 2, bağlama 3, dolaşma döngüsü 4, çıktı 1.
+=
+```c
+struct Dugum c = {30, NULL}, b = {20, &c}, a = {10, &b};
+for (struct Dugum *p = &a; p != NULL; p = p->sonraki)
+    printf("%d ", p->veri);
+```
+Çıktı: 10 20 30. Puanlama: düğüm tanımı 2, bağlama 3, dolaşma döngüsü 4, çıktı 1.
 > Son düğümün sonraki işaretçisi NULL'dur; dolaşma NULL'a ulaşınca biter. Dinamik listeler malloc ile kurulur (Veri Yapıları dersi).
 
 ? klasik
@@ -289,12 +428,32 @@ Bir yapının fonksiyona değer ile, işaretçi ile ve const işaretçi ile gön
 
 ? klasik
 Bir yapı dizisinde numarası verilen öğrenciyi arayıp bulursa ortalamasını güncelleyen, bulamazsa 0 döndüren `int guncelle(Ogrenci *s, int n, int no, double yeniOrt)` fonksiyonunu yazınız. Neden işaretçi parametre kullanıldığını açıklayınız.
-= int guncelle(Ogrenci *s, int n, int no, double y) { for (int i = 0; i < n; i++) if (s[i].no == no) { s[i].ort = y; return 1; } return 0; } Dizi adresle gönderildiği için yapılan değişiklik çağırandaki diziye yansır; ayrıca büyük dizinin kopyalanması önlenir. Puanlama: arama 4, güncelleme 2, dönüş değerleri 2, açıklama 2.
+=
+```c
+int guncelle(Ogrenci *s, int n, int no, double y) {
+    for (int i = 0; i < n; i++)
+        if (s[i].no == no) {
+            s[i].ort = y;
+            return 1;
+        }
+    return 0;
+}
+```
+Dizi adresle gönderildiği için yapılan değişiklik çağırandaki diziye yansır; ayrıca büyük dizinin kopyalanması önlenir. Puanlama: arama 4, güncelleme 2, dönüş değerleri 2, açıklama 2.
 > s[i].ort ile (s + i)->ort aynı şeydir.
 
 ## kolay
 
 ? klasik
 Bir dikdörtgeni en ve boy üyeleriyle temsil eden `typedef struct { double en, boy; } Dikdortgen;` yapısını kullanarak alanı ve çevreyi döndüren iki fonksiyon yazınız. En 4, boy 2,5 için sonuçları veriniz.
-= double alan(Dikdortgen d) { return d.en * d.boy; } double cevre(Dikdortgen d) { return 2 * (d.en + d.boy); } Alan = 10, çevre = 13. Puanlama: alan 4, çevre 4, sonuçlar 2.
+=
+```c
+double alan(Dikdortgen d) {
+    return d.en * d.boy;
+}
+double cevre(Dikdortgen d) {
+    return 2 * (d.en + d.boy);
+}
+```
+Alan = 10, çevre = 13. Puanlama: alan 4, çevre 4, sonuçlar 2.
 > Yapı parametresi, birbirine ait iki değeri tek argümanda taşır.

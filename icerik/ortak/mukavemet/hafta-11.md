@@ -195,7 +195,7 @@ Kapalı ince boruda burulma kayma gerilmesi hangisidir?
 > Bredt bağıntısının dairesel hali.
 
 ? klasik
-Bir eleman σ_x = 80 MPa, σ_y = −40 MPa, τ_xy = 30 MPa gerilme hâlindedir (σ₁ ≈ 87,1, σ₂ ≈ −47,1 MPa). Malzemenin σ_y = 250 MPa'dır. Tresca ve von Mises'e göre güvenlik katsayılarını bulunuz.
+Bir eleman σ_x = 80 MPa, σ_y = −40 MPa, τ_xy = 30 MPa gerilme hâlindedir (σ₁ ≈ 87,1, σ₂ ≈ −47,1 MPa). Malzemenin akma dayanımı 250 MPa'dır. Tresca ve von Mises'e göre güvenlik katsayılarını bulunuz.
 = σ₃ = 0; asal gerilmeler zıt işaretli ⇒ Tresca: σ_maks − σ_min = 87,1 + 47,1 = 134,2 MPa ⇒ **n ≈ 1,86**. von Mises: √(87,1² + 87,1·47,1 + 47,1²) ≈ **117,9 MPa** ⇒ **n ≈ 2,12**. Kontrol (σ_x, σ_y, τ cinsinden): √(80² + 80·40 + 40² + 3·30²) = √(6400 + 3200 + 1600 + 2700) ≈ 117,9 ✓. Puanlama: Tresca 3, von Mises 3, kontrol 1. {{neden: Düzlem gerilmede üçüncü asal gerilmenin sıfır ve diğerlerinin zıt işaretli olduğunu belirt ¦ Zıt işaretli asal gerilmelerin farkıyla Tresca eşdeğer gerilmesini bul ¦ Tresca güvenlik katsayısını bul ve von Mises eşdeğer gerilmesini yaz ¦ Akma gerilmesini von Mises eşdeğer gerilmesine bölerek güvenlik katsayısını bul ¦ Genel gerilme bileşenleri formülüyle von Mises sonucunu doğrula}}
 > Zıt işaretli asal gerilmelerde iki kriter belirgin ayrışır.
 

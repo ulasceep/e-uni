@@ -36,7 +36,7 @@ Politropik süreçte (PVⁿ = C) n = 0 hangi süreci temsil eder?
 - İzotermal
 - Adyabatik
 - İzantropik
-> Pⁱ·V⁰ = P = sabit.
+> P·V⁰ = P = sabit.
 
 ? coktan
 Sabit basınçlı yarı-dengeli bir süreçte (başka iş yok) ısı hangisine eşittir?

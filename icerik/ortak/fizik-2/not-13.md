@@ -1,6 +1,6 @@
 # Alternatif Akım Devreleri
 
-Prizdeki elektrik doğru akım değil, saniyede 50 kez yön değiştiren **alternatif akımdır (AC)**. AC'nin üstünlüğü, **transformatörlerle**
+Prizdeki elektrik doğru akım değil, saniyede 50 tam salınım yapan (yönü saniyede 100 kez değişen) **alternatif akımdır (AC)**. AC'nin üstünlüğü, **transformatörlerle**
 gerilimin kolayca yükseltilip düşürülebilmesidir. Bu hafta AC'nin **etkin (rms) değerlerini**, direnç, bobin ve kondansatörün AC'deki
 davranışını (**reaktans**), **seri RLC devresini** ve **empedansı**, **rezonansı**, AC'de **gücü ve güç faktörünü** ve **transformatörleri**
 öğreniyoruz.
@@ -45,7 +45,7 @@ Yukarıdaki devrede f₀ ≈ **41,1 Hz**, rezonans akımı 220/40 = 5,5 A.
 Ortalama güç: **P = V_rms I_rms cos φ = I_rms²R**. **Güç faktörü** = cos φ = R/Z. {{neden: -}}
 - Örnek devre: cos φ ≈ 0,794, P ≈ **764 W**.
 - Endüstride düşük güç faktörü aynı gücü taşımak için daha büyük akım ve hat kaybı demektir ⇒ **kompanzasyon**: indüktif yüke paralel kondansatör.
-  2 kW, cos φ = 0,7 motor (220 V, 50 Hz): reaktif güç Q = P tan φ ≈ 2040 VAR ⇒ C = Q/(V²ω) ≈ **134 µF** ile cos φ = 1. {{neden: Güç faktöründen faz açısını bulup reaktif gücü belirle ¦ Reaktif gücü sıfırlayacak paralel kondansatör sığasını C ifadesinden çöz}}
+  2 kW, cos φ = 0,7 motor (220 V, 50 Hz): reaktif güç Q = P tan φ ≈ 2040 VAR ⇒ C = Q/(V²ω) ≈ **134 µF** ile cos φ = 1. {{neden:  ¦ Güç faktöründen faz açısını bulup reaktif gücü belirle ¦ Reaktif gücü sıfırlayacak paralel kondansatör sığasını C ifadesinden çöz}}
 
 ## 6. Transformatör
 

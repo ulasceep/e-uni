@@ -241,7 +241,7 @@ export const SAGLIK: Record<string, Deney> = {
     gorevler: [
       { metin: "Kahvaltı 1490 mg sodyum. Peynir ve zeytin tabakta kalsın, 800 mg'ın altına in.", sabit: ["e", "c", "t", "a"], tamam: (d) => sodyum(d) < 800 && d.p > 0 && d.z > 0, hedef: { p: 1, z: 1 }, cozum: ["Ekmek :: 2·160 = 320 mg", "Bir dilim peynir :: 360 mg, toplam 680 mg", "Zeytine kalan pay :: 1 tane, 75 mg"] },
       { metin: "Bir günün listesi. Tek bir besini çıkararak 2000 mg'ın altına in.", ayar: GUN, tamam: (d) => sodyum(d) < 2000 && TUZLULAR.filter(([a]) => d[a] !== GUN[a]).length === 1, hedef: { c: 0 }, cozum: ["Toplam :: 640 + 360 + 300 + 850 + 270 + 240 = 2660 mg", "En az 660 mg azalmalı :: tek başına yeten hazır çorba", "Yeni toplam :: 2660 − 850 = 1810 mg"] },
-      { metin: "Yüksek riskli hasta: çorba, ayran ve en az 2 dilim ekmek kalsın, 1500 mg'ı aşma.", ayar: GUN, tamam: (d) => sodyum(d) <= 1500 && d.c > 0 && d.a > 0 && d.e >= 2, hedef: { e: 2, p: 0, z: 0, t: 0 }, cozum: ["Kalması istenenler :: 850 + 240 + 320 = 1410 mg", "Peynir, zeytin ve turşuya yer kalmaz :: 1500 − 1410 = 90 mg"] },
+      { metin: "Yüksek riskli hasta: çorba, ayran ve en az 2 dilim ekmek kalsın, 1500 mg'ı aşma.", ayar: GUN, tamam: (d) => sodyum(d) <= 1500 && d.c > 0 && d.a > 0 && d.e >= 2, hedef: { e: 2, p: 0, z: 0, t: 0 }, cozum: ["Kalması istenenler :: 850 + 240 + 320 = 1410 mg", "Peynir ve turşuya yer kalmaz, en çok 1 zeytin sığar :: 1500 − 1410 = 90 mg"] },
     ],
   },
 };

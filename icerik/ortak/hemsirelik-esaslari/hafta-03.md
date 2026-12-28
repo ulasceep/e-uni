@@ -229,7 +229,7 @@ Soba dumanı zehirlenmesi (karbonmonoksit) kuşkusuyla acil servise getirilen 42
 - Hasta hiperventilasyon yaptığı için arteriyel oksijen satürasyonu geçici olarak yükselmiştir
 - Parmak ucunda oje olabileceği için kulak memesinden tekrar ölçüm kesin tanı koydurur
 * Standart oksimetre karboksihemoglobini ayırt edemediğinden değer yanlış yüksek çıkabilir; CO-oksimetreli arteriyel kan gazı gerekir
-> Standart nabız oksimetresi kırmızı ve kızılötesi ışığı soğurma özelliklerinin benzerliği nedeniyle karboksihemoglobini oksihemoglobin gibi okur ve ağır doku hipoksisi varken bile SpO2'yi %98–%100 gösterebilir. "Kulak memesinden tekrar ölçüm kesin tanı koydurur" şıkkı çekici bir çeldiricidir; sorun periferik dolaşım değil standart oksimetrenin kimyasal ayrım yapamamasıdır, bu yüzden CO-oksimetreli arteriyel kan gazı gerekir.
+> Standart nabız oksimetresi kırmızı ve kızılötesi ışığı soğurma özelliklerinin benzerliği nedeniyle karboksihemoglobini oksihemoglobin gibi okur ve ağır doku hipoksisi varken bile SpO2'yi %98–%100 gösterebilir. "Kulak memesinden tekrar ölçüm kesin tanı koydurur" şıkkı çekici bir çeldiricidir; sorun periferik dolaşım değil standart oksimetrenin kimyasal ayrım yapamamasıdır, bu yüzden CO-oksimetreli arteriyel kan gazı gerekir. Kuşku varsa sonuç beklenmeden hasta temiz havaya çıkarılır ve hekim istemi/acil protokolüyle rezervuarlı maskeden %100 oksijen başlanır.
 
 ? coktan
 Hipertansiyon takibindeki bir hastanın kan basıncı 135/75 mmHg olarak ölçülüyor. Bu hastanın nabız basıncı (NB) ve ortalama arteriyel basıncı (OAB / MAP) sırasıyla kaç mmHg'dir?
@@ -238,7 +238,7 @@ Hipertansiyon takibindeki bir hastanın kan basıncı 135/75 mmHg olarak ölçü
 - NB: 60 mmHg, OAB: 105 mmHg
 - NB: 45 mmHg, OAB: 95 mmHg
 - NB: 60 mmHg, OAB: 90 mmHg
-> Adım adım hesaplayalım: Nabız Basıncı (NB) = SKB − DKB = 135 − 75 = 60 mmHg. Ortalama Arteriyel Basınç (OAB) = DKB + (NB / 3) = 75 + (60 / 3) = 75 + 20 = 95 mmHg bulunur. "NB: 60 mmHg, OAB: 105 mmHg" en çekici çeldiricidir; çünkü sistolik ve diyastolik değerlerin basit aritmetik ortalaması olan (135 + 75) / 2 = 105 mmHg yanılgısına dayanır, oysa diyastol süresi daha uzun olduğundan OAB ağırlıklı hesaplanır. {{neden: -}}
+> Adım adım hesaplayalım: Nabız Basıncı (NB) = SKB − DKB = 135 − 75 = 60 mmHg. Ortalama Arteriyel Basınç (OAB) = DKB + (NB / 3) = 75 + (60 / 3) = 75 + 20 = 95 mmHg bulunur. "NB: 60 mmHg, OAB: 105 mmHg" en çekici çeldiricidir; çünkü sistolik ve diyastolik değerlerin basit aritmetik ortalaması olan (135 + 75) / 2 = 105 mmHg yanılgısına dayanır, oysa diyastol süresi daha uzun olduğundan OAB ağırlıklı hesaplanır. {{neden: Sistolik basınçtan diyastolik basıncı çıkar}}
 
 ? coktan
 Kalp yetmezliği nedeniyle günde bir kez oral digoksin kullanan 70 yaşındaki hastada ilaç uygulama saatinden hemen önce 1 tam dakika apikal nabız sayılıyor ve 54 atım/dk (düzenli) bulunuyor. Hemşirenin öncelikli girişimi aşağıdakilerden hangisi olmalıdır?

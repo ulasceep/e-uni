@@ -256,7 +256,7 @@ pivotlamaya gerek kalmadan kararlı biçimde çözülür ve 7. haftada göreceğ
 ## 10. Kötü koşullu sistemlere ilk bakış
 
 x₁ + x₂ = 2, x₁ + 1,0001x₂ = 2,0001 sisteminin çözümü (1, 1)'dir. Sağ taraf yalnızca 0,0001 değişip 2,0002 olursa çözüm
-**(0, 2)** olur. Katsayıdaki %0,005'lik değişim çözümü tamamen değiştirmiştir. Geometrik olarak iki doğru neredeyse
+**(0, 2)** olur. Sağ taraftaki %0,005'lik değişim çözümü tamamen değiştirmiştir. Geometrik olarak iki doğru neredeyse
 paraleldir; det A = 0,0001 çok küçüktür. Bu tür sistemlerde iyi bir algoritma bile girdi belirsizliğinin büyük çıktı
 hatasına dönüşmesini engelleyemez. Bir sistemin koşulunu ölçmek için 7. haftada koşul sayısını göreceğiz.
 

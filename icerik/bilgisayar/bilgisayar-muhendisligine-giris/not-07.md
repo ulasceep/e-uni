@@ -76,8 +76,10 @@ Dönüş süresi = bitiş − varış; **bekleme = dönüş − işlem süresi**
   Mantıksal adres = (sayfa no, uzaklık). Sayfa 1 KiB, adres 2500 ⇒ sayfa 2, uzaklık 452; sayfa 2 → çerçeve 5 ⇒ fiziksel 5 · 1024 + 452 = **5572**. {{neden:  ¦ Adresi sayfa boyutuna bölerek bölümle sayfayı, kalanla uzaklığı belirle ¦ Çerçeve numarasını sayfa boyutuyla çarpıp uzaklığı ekle}}
 - 32 bit adres, 4 KiB sayfa ⇒ 2²⁰ sayfa; girdi 4 B ⇒ sayfa tablosu **4 MiB**.
 - **Sayfa hatası**: istenen sayfa bellekte değilse diskten getirilir (yavaş). Çok sık olursa **thrashing**.
+- **Sayfa değiştirme**: çerçeveler doluysa **FIFO** en eski geleni, **LRU** en uzun süredir kullanılmayanı, **OPT** en uzun süre kullanılmayacak olanı çıkarır (OPT uygulanamaz, alt sınırdır).
+- **Boş alana yerleştirme**: **ilk uyan** sığan ilk boşluğu, **en iyi uyan** sığan en küçüğünü, **en kötü uyan** en büyüğünü seçer. Arada kalan küçük boşluklar **dış parçalanmadır**.
 - **Çoklu programlama** ile işlemci kullanımı: her süreç zamanın p kesrinde G/Ç bekliyorsa n süreçle kullanım ≈ **1 − pⁿ**
-  (p = 0,8, n = 4 ⇒ %59). {{neden: Tüm süreçlerin bekleme olasılığını birden çıkararak CPU kullanım oranını elde et}}
+  (p = 0,8, n = 4 ⇒ %59).
 
 ## 6. Dosya yönetimi
 

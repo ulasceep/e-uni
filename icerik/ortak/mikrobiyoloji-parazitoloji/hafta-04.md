@@ -177,7 +177,7 @@ Diş işlemleri sonrası kana geçerek hasarlı kalp kapağında subakut infekti
 ? klasik
 Normal flora üyelerinin hangi koşullarda hastalık yapabileceğini açıklayınız ve üç örnek veriniz.
 = Flora üyeleri normal yaşam yerlerinin dışına çıktıklarında (yer değiştirme), deri-mukoza bütünlüğü bozulduğunda, invaziv araç bulunduğunda, bağışıklık baskılandığında veya antibiyotiklerle flora dengesi bozulduğunda fırsatçı patojen olarak hastalık yapabilir; buna endojen enfeksiyon denir. Örnekler: E. coli'nin üretraya geçerek idrar yolu enfeksiyonu yapması; viridans streptokokların diş işlemi sonrası hasarlı kapakta endokardit yapması; S. epidermidis'in kateter üzerinde biyofilm oluşturarak bakteriyemi yapması; C. albicans'ın antibiyotik sonrası pamukçuk yapması.
-= Puanlama (10 puan): Koşulların açıklanması 4, endojen enfeksiyon kavramı 1, her örnek 1,5 puan (en fazla üç örnek, 5 puan).
+= Puanlama (10 puan): Koşulların açıklanması 4, endojen enfeksiyon kavramı 1,5, her örnek 1,5 puan (en fazla üç örnek, 4,5 puan).
 > Fırsatçı patojen kavramının kullanılması beklenir.
 
 ? klasik
@@ -245,7 +245,7 @@ Mide asidini baskılayan ilaç kullanımı, Clostridioides difficile enfeksiyonu
 C. difficile ishali olan bir hastada aşağıdaki hemşirelik uygulamalarından hangisi yanlıştır?
 - Temas önlemlerinin uygulanması
 - Ellerin su ve sabunla yıkanması
-* Ishali kesmek için hekim değerlendirmesi olmadan bağırsak hareketlerini azaltan ilaç verilmesi
+* İshali kesmek için hekim değerlendirmesi olmadan bağırsak hareketlerini azaltan ilaç verilmesi
 - Sıvı alımının ve çıkışının izlenmesi
 - Çevre temizliğinde sporlara etkili dezenfektan kullanılması
 > Antimotilite ilaçları toksinin bağırsakta kalmasını artırarak tabloyu ağırlaştırabileceğinden hekim değerlendirmesi olmadan verilmez. Diğer seçenekler doğru uygulamalardır.

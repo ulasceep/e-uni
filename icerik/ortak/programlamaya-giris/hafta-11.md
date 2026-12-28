@@ -68,12 +68,28 @@ scanf("%s", ad) ile okunan bir string, ilk boşluk karakterinde okumayı durduru
 
 ? klasik
 Kullanıcıdan alınan bir kelimenin uzunluğunu strlen kullanmadan bulan fonksiyonu yazınız. "bilgisayar" için sonucu veriniz.
-= int uzun(const char *s) { int n = 0; while (s[n] != '\0') n++; return n; } "bilgisayar" → 10. Puanlama: döngü koşulu 5, sayaç 3, sonuç 2.
+=
+```c
+int uzun(const char *s) {
+    int n = 0;
+    while (s[n] != '\0')
+        n++;
+    return n;
+}
+```
+"bilgisayar" → 10. Puanlama: döngü koşulu 5, sayaç 3, sonuç 2.
 > Null karaktere ulaşana kadar sayılır.
 
 ? klasik
 Bir cümledeki sesli harflerin (a, e, ı, i, o, ö, u, ü değil, yalnızca İngilizce a, e, i, o, u; büyük/küçük) sayısını bulan kodu yazınız. "Programlama" için sonucu veriniz.
-= int u = 0; for (int i = 0; s[i]; i++) if (strchr("aeiouAEIOU", s[i])) u++; "Programlama" → o, a, a, a ⇒ 4. Puanlama: döngü 3, sesli kontrolü 5, sonuç 2.
+=
+```c
+int u = 0;
+for (int i = 0; s[i]; i++)
+    if (strchr("aeiouAEIOU", s[i]))
+        u++;
+```
+"Programlama" → o, a, a, a ⇒ 4. Puanlama: döngü 3, sesli kontrolü 5, sonuç 2.
 > strchr karakter listede yoksa NULL döndürür.
 
 ? klasik
@@ -83,7 +99,12 @@ strlen ve sizeof arasındaki farkı `char t[20] = "abc";` örneğiyle açıklay�
 
 ? klasik
 Bir stringi tamamen büyük harfe çeviren kodu yazınız. "Ankara 06" için sonucu veriniz.
-= for (int i = 0; s[i]; i++) s[i] = toupper(s[i]); Sonuç: "ANKARA 06" (rakam ve boşluk değişmez). Puanlama: döngü 4, toupper 4, sonuç 2.
+=
+```c
+for (int i = 0; s[i]; i++)
+    s[i] = toupper(s[i]);
+```
+Sonuç: "ANKARA 06" (rakam ve boşluk değişmez). Puanlama: döngü 4, toupper 4, sonuç 2.
 > toupper harf olmayan karakterleri olduğu gibi döndürür.
 
 ? klasik
@@ -93,7 +114,17 @@ strcpy ve strcat fonksiyonlarının görevini açıklayınız. Hedef dizinin boy
 
 ? klasik
 Bir string içinde belirli bir karakterin kaç kez geçtiğini sayan `int say(const char *s, char c)` fonksiyonunu yazınız. "banana" içinde 'a' için sonucu veriniz.
-= int say(const char *s, char c) { int n = 0; for (int i = 0; s[i]; i++) if (s[i] == c) n++; return n; } "banana" → 3. Puanlama: fonksiyon 7, sonuç 3.
+=
+```c
+int say(const char *s, char c) {
+    int n = 0;
+    for (int i = 0; s[i]; i++)
+        if (s[i] == c)
+            n++;
+    return n;
+}
+```
+"banana" → 3. Puanlama: fonksiyon 7, sonuç 3.
 > const, fonksiyonun stringi değiştirmeyeceğini belirtir.
 
 ## orta
@@ -164,32 +195,86 @@ toupper('5') çağrısı bir hata oluşturur.
 
 ? klasik
 Bir stringi yerinde ters çeviren `void ters(char s[])` fonksiyonunu yazınız. "abc" ve "kayak" için sonuçları veriniz.
-= void ters(char s[]) { for (int i = 0, j = strlen(s) − 1; i < j; i++, j−−) { char t = s[i]; s[i] = s[j]; s[j] = t; } } "abc" → "cba"; "kayak" → "kayak" (palindrom). Puanlama: iki indis 3, takas 4, sonuçlar 3.
+=
+```c
+void ters(char s[]) {
+    for (int i = 0, j = strlen(s) - 1; i < j; i++, j--) {
+        char t = s[i];
+        s[i] = s[j];
+        s[j] = t;
+    }
+}
+```
+"abc" → "cba"; "kayak" → "kayak" (palindrom). Puanlama: iki indis 3, takas 4, sonuçlar 3.
 > Null karakter yerinde kalmalıdır; bu yüzden j strlen − 1'den başlar.
 
 ? klasik
 Bir kelimenin palindrom olup olmadığını döndüren fonksiyonu yazınız (büyük/küçük harf duyarsız). "Kayak" ve "kayik" için sonuçları veriniz.
-= int pal(const char *s) { int n = strlen(s); for (int i = 0; i < n / 2; i++) if (tolower(s[i]) != tolower(s[n − 1 − i])) return 0; return 1; } "Kayak" → 1, "kayik" → 0. Puanlama: karşılaştırma döngüsü 5, tolower 3, sonuçlar 2.
+=
+```c
+int pal(const char *s) {
+    int n = strlen(s);
+    for (int i = 0; i < n / 2; i++)
+        if (tolower(s[i]) != tolower(s[n - 1 - i]))
+            return 0;
+    return 1;
+}
+```
+"Kayak" → 1, "kayik" → 0. Puanlama: karşılaştırma döngüsü 5, tolower 3, sonuçlar 2.
 > tolower ile karşılaştırma büyük/küçük harf farkını ortadan kaldırır.
 
 ? klasik
-Bir cümledeki kelime sayısını bulan kodu yazınız; kelimeler arasında birden fazla boşluk ve baştaki/sondaki boşluklar olabilir. "  bir  iki uc  " için sonucu veriniz.
-= int k = 0, ic = 0; for (int i = 0; s[i]; i++) { if (s[i] != ' ' && !ic) { k++; ic = 1; } else if (s[i] == ' ') ic = 0; } Sonuç: 3. Puanlama: durum değişkeni 4, koşullar 4, sonuç 2.
+Bir cümledeki kelime sayısını bulan kodu yazınız; kelimeler arasında birden fazla boşluk ve baştaki/sondaki boşluklar olabilir. `"  bir  iki uc  "` için sonucu veriniz.
+=
+```c
+int k = 0, ic = 0;
+for (int i = 0; s[i]; i++) {
+    if (s[i] != ' ' && !ic) {
+        k++;
+        ic = 1;
+    } else if (s[i] == ' ')
+        ic = 0;
+}
+```
+Sonuç: 3. Puanlama: durum değişkeni 4, koşullar 4, sonuç 2.
 > Yalnızca boşlukları sayıp 1 eklemek, fazladan boşluklarda yanlış sonuç verir.
 
 ? klasik
 Kendi strcmp fonksiyonunuzu yazınız: `int karsilastir(const char *a, const char *b)` eşitse 0, a önce gelirse negatif, sonra gelirse pozitif döndürsün.
-= int karsilastir(const char *a, const char *b) { int i = 0; while (a[i] && a[i] == b[i]) i++; return (unsigned char)a[i] − (unsigned char)b[i]; } İlk farklı karakterin kod farkı döndürülür; biri bittiyse null (0) ile karşılaştırılır, kısa olan önce gelir ("ab" < "abc"). Puanlama: döngü 5, dönüş değeri 3, kısa string durumu 2.
+=
+```c
+int karsilastir(const char *a, const char *b) {
+    int i = 0;
+    while (a[i] && a[i] == b[i])
+        i++;
+    return (unsigned char)a[i] - (unsigned char)b[i];
+}
+```
+İlk farklı karakterin kod farkı döndürülür; biri bittiyse null (0) ile karşılaştırılır, kısa olan önce gelir ("ab" < "abc"). Puanlama: döngü 5, dönüş değeri 3, kısa string durumu 2.
 > unsigned char dönüşümü, 127'den büyük kodlu karakterlerde doğru sıralamayı sağlar.
 
 ? klasik
 fgets ile boşluk içeren bir ad-soyad okuyup sondaki '\n' karakterini silen ve "Merhaba, Ad Soyad!" yazan kodu yazınız. gets'in neden kullanılmaması gerektiğini açıklayınız.
-= char ad[50]; fgets(ad, sizeof(ad), stdin); ad[strcspn(ad, "\n")] = '\0'; printf("Merhaba, %s!\n", ad); gets dizinin boyutunu bilmez; kullanıcı uzun bir satır girerse dizinin dışına yazar (tampon taşması); bu nedenle C11'de standarttan kaldırılmıştır. Puanlama: fgets 3, '\n' silme 3, çıktı 1, gets açıklaması 3.
+=
+```c
+char ad[50];
+fgets(ad, sizeof(ad), stdin);
+ad[strcspn(ad, "\n")] = '\0';
+printf("Merhaba, %s!\n", ad);
+```
+gets dizinin boyutunu bilmez; kullanıcı uzun bir satır girerse dizinin dışına yazar (tampon taşması); bu nedenle C11'de standarttan kaldırılmıştır. Puanlama: fgets 3, '\n' silme 3, çıktı 1, gets açıklaması 3.
 > fgets en fazla boyut − 1 karakter okur ve her zaman null ekler.
 
 ? klasik
 Bir stringdeki rakamların toplamını bulan kodu yazınız. "a1b2c3" için sonucu veriniz.
-= int t = 0; for (int i = 0; s[i]; i++) if (isdigit(s[i])) t += s[i] − '0'; Sonuç: 6. Puanlama: isdigit 3, karakter → sayı dönüşümü 4, sonuç 3.
+=
+```c
+int t = 0;
+for (int i = 0; s[i]; i++)
+    if (isdigit(s[i]))
+        t += s[i] - '0';
+```
+Sonuç: 6. Puanlama: isdigit 3, karakter → sayı dönüşümü 4, sonuç 3.
 > '0' çıkarılarak rakam karakteri sayısal değerine çevrilir.
 
 ## zor
@@ -255,40 +340,131 @@ Aşağıdakilerden hangisi tampon taşmasına (buffer overflow) yol açabilir?
 
 ? klasik
 Bir cümlede her kelimenin ilk harfini büyük harf yapan kodu yazınız. "hello world" için sonucu veriniz.
-= if (s[0]) s[0] = toupper(s[0]); for (int i = 1; s[i]; i++) if (s[i − 1] == ' ') s[i] = toupper(s[i]); Sonuç: "Hello World". Puanlama: ilk karakter 3, boşluk sonrası kontrol 5, sonuç 2.
+=
+```c
+if (s[0])
+    s[0] = toupper(s[0]);
+for (int i = 1; s[i]; i++)
+    if (s[i - 1] == ' ')
+        s[i] = toupper(s[i]);
+```
+Sonuç: "Hello World". Puanlama: ilk karakter 3, boşluk sonrası kontrol 5, sonuç 2.
 > Bir karakterin kelime başı olması, solundaki karakterin boşluk olmasıyla anlaşılır.
 
 ? klasik
 Sezar şifreleme fonksiyonunu büyük ve küçük harfleri ayrı ayrı ele alarak (diğer karakterler değişmesin) yazınız. "Sezar" kelimesini 3 kaydırmayla şifreleyiniz ve çözme işleminin nasıl yapılacağını belirtiniz.
-= void sezar(char s[], int k) { for (int i = 0; s[i]; i++) { if (islower(s[i])) s[i] = (s[i] − 'a' + k) % 26 + 'a'; else if (isupper(s[i])) s[i] = (s[i] − 'A' + k) % 26 + 'A'; } } "Sezar" → "Vhcdu". Çözme: sezar(s, 26 − k) (k = 3 için 23 kaydırma). Puanlama: küçük harf 3, büyük harf 3, örnek 2, çözme 2.
+=
+```c
+void sezar(char s[], int k) {
+    for (int i = 0; s[i]; i++) {
+        if (islower(s[i]))
+            s[i] = (s[i] - 'a' + k) % 26 + 'a';
+        else if (isupper(s[i]))
+            s[i] = (s[i] - 'A' + k) % 26 + 'A';
+    }
+}
+```
+"Sezar" → "Vhcdu". Çözme: sezar(s, 26 − k) (k = 3 için 23 kaydırma). Puanlama: küçük harf 3, büyük harf 3, örnek 2, çözme 2.
 > Negatif kaydırmada % sonucu negatif olabileceği için 26 − k kullanmak güvenlidir.
 
 ? klasik
 İki kelimenin anagram olup olmadığını frekans dizisiyle kontrol eden fonksiyonu yazınız. "listen" / "silent" ve "kedi" / "kede" için sonuçları veriniz.
-= int anagram(const char *a, const char *b) { int f[26] = {0}; for (int i = 0; a[i]; i++) f[a[i] − 'a']++; for (int i = 0; b[i]; i++) f[b[i] − 'a']−−; for (int i = 0; i < 26; i++) if (f[i]) return 0; return 1; } listen/silent → 1; kedi/kede → 0. Puanlama: artırma/azaltma 5, kontrol 3, sonuçlar 2.
+=
+```c
+int anagram(const char *a, const char *b) {
+    int f[26] = {0};
+    for (int i = 0; a[i]; i++)
+        f[a[i] - 'a']++;
+    for (int i = 0; b[i]; i++)
+        f[b[i] - 'a']--;
+    for (int i = 0; i < 26; i++)
+        if (f[i])
+            return 0;
+    return 1;
+}
+```
+listen/silent → 1; kedi/kede → 0. Puanlama: artırma/azaltma 5, kontrol 3, sonuçlar 2.
 > Tek bir dizi kullanıp birinde artırıp diğerinde azaltmak, iki dizi karşılaştırmaktan daha kısadır.
 
 ? klasik
-Bir stringdeki tüm boşlukları (ek dizi kullanmadan) silen fonksiyonu yazınız. "a b  c" için sonucu veriniz.
-= void bosluksuz(char s[]) { int k = 0; for (int i = 0; s[i]; i++) if (s[i] != ' ') s[k++] = s[i]; s[k] = '\0'; } Sonuç: "abc". Puanlama: iki indis yöntemi 5, null ekleme 3, sonuç 2.
+Bir stringdeki tüm boşlukları (ek dizi kullanmadan) silen fonksiyonu yazınız. `"a b  c"` için sonucu veriniz.
+=
+```c
+void bosluksuz(char s[]) {
+    int k = 0;
+    for (int i = 0; s[i]; i++)
+        if (s[i] != ' ')
+            s[k++] = s[i];
+    s[k] = '\0';
+}
+```
+Sonuç: "abc". Puanlama: iki indis yöntemi 5, null ekleme 3, sonuç 2.
 > Okuma indisi (i) her zaman yazma indisinden (k) önde veya eşit olduğu için aynı dizi üzerinde güvenle çalışılır.
 
 ? klasik
 Kendi strcat fonksiyonunuzu (`void ekle(char hedef[], const char kaynak[])`) yazınız ve hedef dizinin yeterli boyutta olması gerektiğini neden fonksiyonun kontrol edemediğini açıklayınız.
-= void ekle(char h[], const char k[]) { int i = 0, j = 0; while (h[i]) i++; while (k[j]) h[i++] = k[j++]; h[i] = '\0'; } Fonksiyona yalnızca dizinin adresi gelir; dizinin ne kadar yer ayrıldığı bilgisi aktarılmaz (sizeof işaretçinin boyutunu verir). Bu yüzden boyutu ayrı bir parametre olarak almak gerekir (strncat gibi). Puanlama: sona gitme 3, kopyalama 3, null 1, açıklama 3.
+=
+```c
+void ekle(char h[], const char k[]) {
+    int i = 0, j = 0;
+    while (h[i])
+        i++;
+    while (k[j])
+        h[i++] = k[j++];
+    h[i] = '\0';
+}
+```
+Fonksiyona yalnızca dizinin adresi gelir; dizinin ne kadar yer ayrıldığı bilgisi aktarılmaz (sizeof işaretçinin boyutunu verir). Bu yüzden boyutu ayrı bir parametre olarak almak gerekir (strncat gibi). Puanlama: sona gitme 3, kopyalama 3, null 1, açıklama 3.
 > Güvenli API'ler her zaman hedef boyutunu da parametre olarak alır.
 
 ? klasik
 "gg/aa/yyyy" biçimindeki bir tarih stringinden (ör. "15/06/2000") gün, ay ve yılı tam sayı olarak ayıklayan kodu, sscanf kullanmadan karakter işlemleriyle yazınız.
-= int g = (s[0] − '0') * 10 + (s[1] − '0'); int a = (s[3] − '0') * 10 + (s[4] − '0'); int y = 0; for (int i = 6; i < 10; i++) y = y * 10 + (s[i] − '0'); "15/06/2000" → 15, 6, 2000. Puanlama: gün 3, ay 3, yıl 3, sonuç 1.
+=
+```c
+int g = (s[0] - '0') * 10 + (s[1] - '0');
+int a = (s[3] - '0') * 10 + (s[4] - '0');
+int y = 0;
+for (int i = 6; i < 10; i++)
+    y = y * 10 + (s[i] - '0');
+```
+"15/06/2000" → 15, 6, 2000. Puanlama: gün 3, ay 3, yıl 3, sonuç 1.
 > Aynı iş sscanf(s, "%d/%d/%d", &g, &a, &y) ile tek satırda da yapılabilir.
 
 ? klasik
 Bir stringde en sık geçen küçük harfi ve kaç kez geçtiğini bulan kodu yazınız. "programlama" için sonucu veriniz.
-= int f[26] = {0}; for (i) if (islower(s[i])) f[s[i] − 'a']++; int en = 0; for (int k = 1; k < 26; k++) if (f[k] > f[en]) en = k; printf("%c %d\n", 'a' + en, f[en]); Sonuç: a, 3 kez. Puanlama: frekans 4, en büyüğü bulma 4, sonuç 2.
+=
+```c
+int f[26] = {0};
+for (i)
+    if (islower(s[i]))
+        f[s[i] - 'a']++;
+int en = 0;
+for (int k = 1; k < 26; k++)
+    if (f[k] > f[en])
+        en = k;
+printf("%c %d\n", 'a' + en, f[en]);
+```
+Sonuç: a, 3 kez. Puanlama: frekans 4, en büyüğü bulma 4, sonuç 2.
 > Eşitlikte alfabede önce gelen harf seçilir (> kullanıldığı için).
 
 ? klasik
 Kullanıcının girdiği bir şifrenin güçlü olup olmadığını kontrol eden fonksiyonu yazınız: en az 8 karakter, en az bir büyük harf, bir küçük harf ve bir rakam içermeli. "Abc12345" ve "abc12345" için sonuçları veriniz.
-= int guclu(const char *s) { int b = 0, k = 0, r = 0; if (strlen(s) < 8) return 0; for (int i = 0; s[i]; i++) { if (isupper(s[i])) b = 1; else if (islower(s[i])) k = 1; else if (isdigit(s[i])) r = 1; } return b && k && r; } "Abc12345" → 1; "abc12345" → 0 (büyük harf yok). Puanlama: uzunluk 2, bayraklar 5, sonuç ifadesi 1, örnekler 2.
+=
+```c
+int guclu(const char *s) {
+    int b = 0, k = 0, r = 0;
+    if (strlen(s) < 8)
+        return 0;
+    for (int i = 0; s[i]; i++) {
+        if (isupper(s[i]))
+            b = 1;
+        else if (islower(s[i]))
+            k = 1;
+        else if (isdigit(s[i]))
+            r = 1;
+    }
+    return b && k && r;
+}
+```
+"Abc12345" → 1; "abc12345" → 0 (büyük harf yok). Puanlama: uzunluk 2, bayraklar 5, sonuç ifadesi 1, örnekler 2.
 > Bayrak değişkenleri, bir özelliğin en az bir kez görülüp görülmediğini tutar.

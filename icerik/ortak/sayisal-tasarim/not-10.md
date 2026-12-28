@@ -37,7 +37,7 @@ Karakteristik denklem (SR = 0 koşuluyla): **Q⁺ = S + R'Q**.
 ## 4. Kenar tetiklemeli flip-flop
 
 Çıkış yalnızca saatin **yükselen (pozitif) kenarında** (veya düşen kenarında) değişir.
-- **Ana-köle (master-slave) D flip-flop**: iki D tutucu; ana C = 1'de, köle C = 0'da şeffaf ⇒ çıkış düşen kenarda değişir (C' ile tersi {{neden:  ¦ Saat birden sıfıra inerken ana değer köleye aktarılır}}
+- **Ana-köle (master-slave) D flip-flop**: iki D tutucu; ana C = 1'de, köle C = 0'da şeffaf ⇒ çıkış düşen kenarda değişir (C' ile tersi
   yükselen kenar).
 - Sembolde saat girişindeki **üçgen** kenar tetiklemeyi, önündeki kabarcık düşen kenarı gösterir.
 - **Asenkron girişler**: PRESET (kur) ve CLEAR (sil) saatten bağımsız çalışır; başlangıç durumu vermek için kullanılır.

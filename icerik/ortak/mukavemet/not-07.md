@@ -30,8 +30,8 @@ Gerilmelerin momenti M'ye eşitlenirse:
 - I: kesitin tarafsız eksene göre **alan atalet momenti** (mm⁴); c: tarafsız eksenden en uzak life uzaklık;
   **S = I/c: kesit (mukavemet) modülü** (mm³).
 - **Eğrilik**: 1/ρ = M/(EI). EI: eğilme rijitliği.
-- Örnek: 100 × 200 mm dikdörtgen (b × h), M = 40 kN·m ⇒ I = bh³/12 = 6,67×10⁷ mm⁴, S = bh²/6 = 6,67×10⁵ mm³ ⇒ {{neden:  ¦ Dikdörtgen kesitin atalet ve mukavemet momentlerini boyutlardan çıkar}}
-  σ_max = **60 MPa**; çelikse (E = 200 GPa) ρ = EI/M ≈ 333 m. {{neden: Eğilme momentini mukavemet momentine böl ¦ Eğrilik yarıçapı bağıntısına E, I ve M değerlerini yerleştir}}
+- Örnek: 100 × 200 mm dikdörtgen (b × h), M = 40 kN·m ⇒ I = bh³/12 = 6,67×10⁷ mm⁴, S = bh²/6 = 6,67×10⁵ mm³ ⇒
+  σ_max = **60 MPa**; çelikse (E = 200 GPa) ρ = EI/M ≈ 333 m. {{neden:  ¦ Dikdörtgen kesitin atalet ve mukavemet momentlerini boyutlardan çıkar ¦ Eğilme momentini mukavemet momentine böl ¦ Eğrilik yarıçapı bağıntısına E, I ve M değerlerini yerleştir}}
 
 ## 4. Alan atalet momenti
 
@@ -63,8 +63,8 @@ Gerekli kesit modülü:
 - Ahşap kiriş örneği: 4 m açıklık, w = 5 kN/m ⇒ M = 10 kN·m; 100 × 250 mm ⇒ σ = 10×10⁶/1,042×10⁶ ≈ 9,6 MPa. {{neden:  ¦ Basit kirişin yayılı yük altındaki en büyük momentini bul ¦ Momenti dikdörtgen kesitin mukavemet momentine böl}}
 - **Verimli kesitler**: eğilme gerilmesi tarafsız eksende sıfır, uç liflerde en büyük olduğundan malzemeyi uçlara
   yerleştirmek (I profil, kutu profil) aynı alanla çok daha büyük S sağlar. Örnek: 200 × 300 mm I profil (başlık
-  200 × 20, gövde 10 × 260) I ≈ 1,72×10⁸ mm⁴, S ≈ 1,14×10⁶ mm³ (alanı 6600 mm²); aynı alanlı kare kesitin S'si yalnızca
-  ≈ 8,9×10⁴ mm³'tür.
+  200 × 20, gövde 10 × 260) I ≈ 1,72×10⁸ mm⁴, S ≈ 1,14×10⁶ mm³ (alanı 10 600 mm²); aynı alanlı kare kesitin S'si yalnızca
+  ≈ 1,82×10⁵ mm³'tür.
 - Dikdörtgen kesit **dik** konduğunda (h > b) çok daha dayanıklıdır: S = bh²/6, yükseklik karesiyle artar.
 - Standart çelik profiller (IPE, HEA, NPU) tablolardaki S değerine göre seçilir; kirişin öz ağırlığı da M'ye eklenir.
 

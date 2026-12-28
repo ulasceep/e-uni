@@ -126,7 +126,7 @@ m₁ = 2 kg (6 m/s) durgun m₂ = 4 kg'a esnek olarak kafa kafaya çarpıyor. Ç
 > v₁′ = (m₁ − m₂)/(m₁ + m₂) · v₁ = (−2/6) · 6 = −2 m/s (geri döner). {{neden: Durgun hedefle esnek çarpışma hız formülünü uygula}}
 
 ? coktan
-Aynı çarpışmada m₂'nin son hızı nedir?
+m₁ = 2 kg'lık cisim 6 m/s hızla, durgun m₂ = 4 kg'lık cisme esnek olarak kafa kafaya çarpıyor. Çarpışmadan sonra m₂'nin hızı nedir?
 * 4 m/s
 - 2 m/s
 - 6 m/s
@@ -293,7 +293,7 @@ Kütleleri m ve 2m olan iki parçacık sırasıyla (0, 0) ve (3, 0) m noktaları
 > İki boyutta kütle merkezinin her koordinatı ayrı hesaplanır.
 
 ? klasik
-Kütlesi M = 4 kg olan bir takoz sürtünmesiz yatay yüzeyde durgun. Kütlesi m = 1 kg olan bir blok takozun 0,8 m yüksekliğindeki sürtünmesiz eğimli yüzeyinden durgun bırakılıyor. Blok tabana indiğinde blok ve takozun hızlarını bulunuz (g = 10 m/s²).
+Kütlesi M = 4 kg olan bir takoz sürtünmesiz yatay yüzeyde durgun. Kütlesi m = 1 kg olan bir blok takozun 0,8 m yüksekliğindeki, alt ucu yataya teğet biten sürtünmesiz eğri yüzeyinden durgun bırakılıyor. Blok tabana indiğinde blok ve takozun hızlarını bulunuz (g = 10 m/s²).
 = Yatay momentum: m v_b = M v_t (zıt yönler) ⇒ v_b = 4v_t. Enerji: mgh = ½mv_b² + ½Mv_t² ⇒ 8 = ½(16v_t²) + 2v_t² = 10v_t² ⇒ v_t² = 0,8 ⇒ v_t ≈ 0,894 m/s, v_b ≈ 3,58 m/s. Puanlama: momentum 3, enerji 3, çözüm 4. {{neden: Dış yatay kuvvet olmadığından yatay momentum korunumunu yaz ¦ Kütleleri yerine koyarak hızlar arasındaki oranı bul ¦ Potansiyel enerjiyi iki cismin kinetik enerjileri toplamına eşitle ¦ Hız oranını ve verilenleri enerji denkleminde yerine koy ¦ Denklemden takoz hızının karesini çek ¦ Karekök alıp oranla blok hızını da bul}}
 > Takoz da hareket edebildiğinde yalnızca yatay momentum korunur; düşey yönde yüzey dış kuvvet uygular.
 

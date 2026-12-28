@@ -60,8 +60,8 @@ yaklaşık 0,57 ile çarpılır. Tablo bu öngörüyle birebir uyuşmaktadır.
 x³ − x − 2 için kök r ≈ 1,5214'te:
 
 - g₁′(x) = 3x² ⇒ g₁′(1,52) ≈ 6,94 > 1: **ıraksar**. x₀ = 1,5'ten: 1,375; 0,5996; −1,7844; −7,6819… {{neden: Yakınsama testi için g₁ fonksiyonunun türevini al ¦ Türevin mutlak değeri birden büyük olduğu için ıraksar ¦ Başlangıç değerinden g₁ iterasyonlarını sırayla uygula}}
-- g₂′(x) = (1/3)(x + 2)^(−2/3) ⇒ g₂′(1,52) ≈ 0,144 < 1: **hızlı yakınsar**. x₀ = 1,5'ten: 1,518294; 1,520935; 1,521316; {{neden: Yakınsama testi için g₂ fonksiyonunun türevini al ¦ Türevin mutlak değeri birden küçük olduğu için yakınsar ¦ Başlangıç değerinden g₂ iterasyonlarını sırayla uygula}}
-  1,521370; 1,521378.
+- g₂′(x) = (1/3)(x + 2)^(−2/3) ⇒ g₂′(1,52) ≈ 0,144 < 1: **hızlı yakınsar**. x₀ = 1,5'ten: 1,518294; 1,520935; 1,521316;
+  1,521370; 1,521378. {{neden: Yakınsama testi için g₂ fonksiyonunun türevini al ¦ Türevin mutlak değeri birden küçük olduğu için yakınsar ¦ Başlangıç değerinden g₂ iterasyonlarını sırayla uygula}}
 
 Grafik yorumu: y = x doğrusu ile y = g(x) eğrisinin kesişimi aranır. Örümcek ağı (cobweb) diyagramında eğri y = x'ten
 daha yatıksa (|eğim| < 1) adımlar kesişime doğru sarmal ya da merdiven şeklinde yaklaşır.
@@ -184,8 +184,8 @@ f(x) = (x − 1)²(x − 3) fonksiyonunun x = 1'de **çift katlı** kökü vard�
 
 **Değiştirilmiş Newton yöntemleri**:
 
-- Kökün katlılığı m biliniyorsa: **xᵢ₊₁ = xᵢ − m·f(xᵢ)/f′(xᵢ)**. Örnekte m = 2 ile x₀ = 0'dan: 0,857143; 0,995392; {{neden: Karesel yakınsamayı korumak için adımı katlılık m ile çarp ¦ Değiştirilmiş Newton formülünü başlangıç noktasından uygula}}
-  0,999995. Karesel yakınsama geri gelir.
+- Kökün katlılığı m biliniyorsa: **xᵢ₊₁ = xᵢ − m·f(xᵢ)/f′(xᵢ)**. Örnekte m = 2 ile x₀ = 0'dan: 0,857143; 0,995392;
+  0,999995. Karesel yakınsama geri gelir. {{neden: Karesel yakınsamayı korumak için adımı katlılık m ile çarp ¦ Değiştirilmiş Newton formülünü başlangıç noktasından uygula}}
 - m bilinmiyorsa u(x) = f(x)/f′(x) fonksiyonu tanımlanır; u'nun tüm kökleri basittir ve f ile aynıdır. Newton u'ya
   uygulanırsa:
   **xᵢ₊₁ = xᵢ − f(xᵢ)f′(xᵢ)/([f′(xᵢ)]² − f(xᵢ)f″(xᵢ))** {{neden: Newton-Raphson yöntemini f/f′ oranına uygula}}
@@ -237,7 +237,7 @@ Re = 10⁵ ve bağıl pürüzlülük ε/D = 10⁻⁴ için x₀ = 5 ile başlaya
 | 5 | 7,349424 | 0,018514 |
 
 Beş adımda sürtünme katsayısı f ≈ **0,01851** olarak dört anlamlı basamakla bulunur. Yakınsamanın hızlı olmasının nedeni
-g′(x)'in kök civarında küçük olmasıdır: g′(x) = −(2/ln 10)·(2,51/Re)/((ε/D)/3,7 + 2,51x/Re) ≈ −0,097. Negatif işaret,
+g′(x)'in kök civarında küçük olmasıdır: g′(x) = −(2/ln 10)·(2,51/Re)/((ε/D)/3,7 + 2,51x/Re) ≈ −0,103. Negatif işaret,
 tabloda görülen salınımı (7,63 → 7,32 → 7,35 → …) açıklar; her adımda hata yaklaşık 10'da birine iner.
 
 Bu örnek önemli bir pratik dersi de içerir: sabit nokta iterasyonu genellikle yavaş olarak bilinse de, denklem
@@ -248,10 +248,10 @@ Swamee-Jain) elde edilen başlangıç tahmini ile Newton adımı kullanılır.
 
 ## Özet
 
-- **Sabit nokta**: x = g(x), xᵢ₊₁ = g(xᵢ); kök çevresinde **|g′| < 1** ise yakınsar, hata oranı |g′(r)|; g′ < 0 salınım, {{neden: -}}
-  g′ > 0 monoton yaklaşım.
-- **Newton-Raphson**: xᵢ₊₁ = xᵢ − f(xᵢ)/f′(xᵢ); basit kökte **karesel** yakınsar: Eᵢ₊₁ ≈ −f″/(2f′)·Eᵢ². f′ ≈ 0, salınım, {{neden: -}}
-  ıraksama ve türev gereksinimi zayıf yanlarıdır.
+- **Sabit nokta**: x = g(x), xᵢ₊₁ = g(xᵢ); kök çevresinde **|g′| < 1** ise yakınsar, hata oranı |g′(r)|; g′ < 0 salınım,
+  g′ > 0 monoton yaklaşım. {{neden: -}}
+- **Newton-Raphson**: xᵢ₊₁ = xᵢ − f(xᵢ)/f′(xᵢ); basit kökte **karesel** yakınsar: Eᵢ₊₁ ≈ −f″/(2f′)·Eᵢ². f′ ≈ 0, salınım,
+  ıraksama ve türev gereksinimi zayıf yanlarıdır. {{neden: -}}
 - **Sekant**: türev yerine son iki noktanın kirişi; mertebe ≈ 1,618; adım başına tek f hesabı; kökün hapsedilmesi gerekmez.
 - **Değiştirilmiş sekant**: f′ ≈ [f(x + δx) − f(x)]/(δx). {{neden: -}}
 - **Katlı kökte** Newton doğrusala düşer; m biliniyorsa x − m·f/f′, bilinmiyorsa u = f/f′ ile düzeltilir.

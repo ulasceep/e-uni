@@ -73,7 +73,7 @@ Sağlığın sosyalleştirilmesi nedir? Kısaca açıklayınız.
 
 ? klasik
 224 sayılı Kanun hangi yıl çıkmış ve pilot uygulama hangi ilde başlamıştır?
-= Kanun 1961'de çıkmıştır. Pilot uygulama Muğla'da (1963) başlatılmıştır. Puanlama: Kanun yılı (2), pilot il (2).
+= Kanun 1961'de çıkmıştır. Pilot uygulama Muş'ta (1963) başlatılmıştır. Puanlama: Kanun yılı (2), pilot il (2).
 > Pilot uygulama, modelin önce küçük bir bölgede denenmesi anlamına gelir.
 
 ? klasik
@@ -163,9 +163,9 @@ Sağlık ocağı hemşiresi doğum yapmış bir annenin evine gidip emzirme eği
 > Ev ziyareti ve sağlık eğitimi, sosyalleştirme dönemindeki hemşirenin koruyucu ve eğitici rolünün tipik örneğidir. Denetçi rolü sağlık evlerini denetlemekle ilgili olabilir ama bu vakada anlatılan iş eğitimdir.
 
 ? dy
-Sosyalleştirme modelinin pilot uygulaması Muğla'da başlatılmıştır.
+Sosyalleştirme modelinin pilot uygulaması Muş'ta başlatılmıştır.
 = doğru
-> Model önce Muğla'da pilot olarak denenmiş, sonra kademeli olarak diğer illere yayılmıştır.
+> Model önce Muş'ta pilot olarak denenmiş, sonra kademeli olarak diğer illere yayılmıştır.
 
 ? klasik
 Sosyalleştirmenin yedi ilkesini sayınız.
@@ -234,7 +234,7 @@ Aşağıdakilerden hangisi sosyalleştirmenin ilkelerinden **biri değildir**?
 ? coktan
 Sosyalleştirme modeli "kâğıtta güçlü, sahada sınırlı" diye değerlendirilir. Aşağıdakilerden hangisi bu değerlendirmeyi en iyi destekler?
 * Personel yetersizliği ve sosyal güvenlikte parçalılığın modelin yaygınlığını sınırlaması
-- Pilot uygulamanın Muğla'da yapılması
+- Pilot uygulamanın Muş'ta yapılması
 - Sağlık ocağında ekip kurulması
 - Bakanlığın kurulmuş olması
 - Hemşirelik Kanunu'nun çıkarılması

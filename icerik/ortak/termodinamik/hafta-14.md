@@ -155,7 +155,7 @@ Basit ideal Rankine çevriminde kazan 3 MPa ve 350 °C (h₃ = 3116,1 kJ/kg, s�
 > Geri iş oranı ≈ %0,4.
 
 ? klasik
-Önceki Rankine çevriminde kondenser basıncı 10 kPa'ya düşürülüyor (h_f = 191,81, h_fg = 2392,1; s_f = 0,6492, s_fg = 7,4996; v_f = 0,001010). Yeni türbin çıkış kuruluğunu ve verimi bulup karşılaştırınız (h₃ = 3116,1, s₃ = 6,7449).
+Kazanı 3 MPa ve 350 °C'de çalışan ideal Rankine çevriminde kondenser basıncı 75 kPa'dan 10 kPa'ya düşürülüyor (h_f = 191,81, h_fg = 2392,1; s_f = 0,6492, s_fg = 7,4996; v_f = 0,001010). Yeni türbin çıkış kuruluğunu ve verimi bulup karşılaştırınız (h₃ = 3116,1, s₃ = 6,7449).
 = w_p ≈ 0,001010·2990 ≈ 3,02; h₂ ≈ 194,83. x₄ = (6,7449 − 0,6492)/7,4996 ≈ **0,813**; h₄ ≈ 191,81 + 0,813·2392,1 ≈ 2136,1; w_t ≈ 980,0; q_giriş ≈ 2921,3; η ≈ 977,0/2921,3 ≈ **%33,4** (75 kPa'da %26,0). Nem %11,4'ten %18,7'ye çıkar. Puanlama: x₄ 2, h₄ ve w 2, η 2, yorum 1. {{neden: Sıkıştırılamaz sıvı için izantropik pompa işini vΔP ile bul ¦ Giriş entalpisine pompa işini ekleyerek h₂'yi bul ¦ İzantropik türbin çıkışında yeni kuruluk derecesi x₄'ü bul ¦ Kuruluk derecesini kullanarak yeni çıkış entalpisi h₄'ü bul ¦ Türbin giriş ve çıkış entalpilerinin farkından w_t'yi bul ¦ Kazan çıkış ve giriş entalpilerinin farkından q_giriş'i bul ¦ Net işi ısı girişine bölerek yeni ısıl verimi bul}}
 > Verim artar, nem sorunu büyür.
 
@@ -190,7 +190,7 @@ Soğutma çevriminde kondenser basıncı 0,8 MPa'dan 1 MPa'ya çıkarılırsa (b
 > Sıcaklık farkı büyür; kompresör işi artar, q_L azalır.
 
 ? coktan
-Soğutma çevriminde buharlaştırıcı basıncı 0,14 MPa'dan 0,2 MPa'ya çıkarılırsa (kondenser 0,8 MPa) COP yaklaşık ne olur?
+R-134a'lı ideal soğutma çevriminde buharlaştırıcı basıncı 0,14 MPa'dan 0,2 MPa'ya çıkarılıyor (kondenser 0,8 MPa). Yeni durumda q_L ≈ 149,0 ve w ≈ 28,8 kJ/kg ise COP yaklaşık ne olur?
 - 3,21
 - 3,97
 * 5,17

@@ -63,7 +63,7 @@ Bir f fonksiyonunun x = a'da sürekli olması için aşağıdakilerden hangisi g
 * f, x = a'da türevlenebilir olmalı
 - lim (x → a) f(x) = f(a) olmalı
 - Sağdan ve soldan limitler eşit olmalı
-> Süreklilik için türevlenebilirlik gerekmez (ör. |x| sürekli ama x = 0'da türevlenemez). Diğer üçü süreklilik tanımının parçasıdır.
+> Süreklilik için türevlenebilirlik gerekmez (ör. |x| sürekli ama x = 0'da türevlenemez). Diğer dördü sürekliliğin gerektirdiği koşullardır.
 
 ? dy
 lim (x → a⁺) f(x) = lim (x → a⁻) f(x) ise lim (x → a) f(x) vardır ve bu ortak değere eşittir.

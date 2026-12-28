@@ -169,8 +169,8 @@ nedeniyle daha savunmasızdır. Düzenlemeler:
 
 - On beş yaşını doldurmamış çocukların çalıştırılması kural olarak yasaktır; on dört yaşını doldurmuş ve zorunlu ilköğretimi tamamlamış
   çocuklar gelişimlerine ve okula devamlarına engel olmayacak **hafif işlerde** çalıştırılabilir.
-- **On sekiz yaşını doldurmamış** genç işçilerin **maden ocakları, kablo döşemesi, kanalizasyon ve tünel inşaatı gibi yer altı veya su altında**
-  çalışılacak işlerde çalıştırılması yasaktır.
+- **On sekiz yaşını doldurmamış** erkek işçilerin ve **her yaştaki kadınların** **maden ocakları, kablo döşemesi, kanalizasyon ve tünel inşaatı gibi yer altı veya su altında**
+  çalışılacak işlerde çalıştırılması yasaktır (İş Kanunu madde 72).
 - Sanayiye ait işlerde on sekiz yaşından küçüklerin **gece çalıştırılması** yasaktır.
 - Çocuk ve Genç İşçilerin Çalıştırılma Usul ve Esasları Hakkında Yönetmelik, yaşlarına göre çalıştırılabilecekleri ve çalıştırılamayacakları
   işleri ve çalışma sürelerini ayrıntılı olarak düzenler.
@@ -180,7 +180,7 @@ nedeniyle daha savunmasızdır. Düzenlemeler:
 - Risk değerlendirmesinde gebe ve emziren çalışanlar için ayrıca değerlendirme yapılır; **kurşun, bazı ilaçlar ve kimyasallar, iyonlaştırıcı radyasyon,
   bazı biyolojik etkenler (ör. kızamıkçık), ağır yük kaldırma, uzun süre ayakta durma, aşırı sıcak, titreşim ve gece çalışması** gibi riskler önemlidir.
 - Risk varsa işveren çalışma koşullarını veya saatlerini değiştirir; bu mümkün değilse çalışanı uygun başka bir işe geçici olarak aktarır.
-- Doğumdan önce sekiz, doğumdan sonra sekiz hafta olmak üzere toplam on altı haftalık **analık izni** (çoğul gebelikte doğum öncesine iki hafta eklenir).
+- Doğumdan önce sekiz, doğumdan sonra on altı hafta olmak üzere toplam yirmi dört haftalık **analık izni** (çoğul gebelikte doğum öncesine iki hafta eklenir).
 - Kadın işçilere bir yaşından küçük çocuklarını emzirmeleri için günde toplam **bir buçuk saat süt izni** verilir.
 - Gebe veya Emziren Kadınların Çalıştırılma Şartlarıyla Emzirme Odaları ve Çocuk Bakım Yurtlarına Dair Yönetmelik, belirli sayıda kadın çalışanı
   bulunan işyerlerinde emzirme odası ve çocuk bakım yurdu yükümlülüklerini düzenler.

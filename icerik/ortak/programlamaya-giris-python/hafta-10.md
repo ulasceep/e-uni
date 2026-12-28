@@ -68,17 +68,36 @@ Python 3.7 ve sonrasında sözlükler anahtarların eklenme sırasını korur.
 
 ? klasik
 Bir öğrencinin adını, numarasını ve bölümünü tutan bir demet oluşturup demet açma (unpacking) ile üç değişkene alan ve yazdıran kodu yazınız. Demetin bir elemanını değiştirmeye çalışırsak ne olur?
-= ogr = ("Ali", 101, "Bilgisayar"); ad, no, bolum = ogr; print(ad, no, bolum). ogr[0] = "Veli" → TypeError: 'tuple' object does not support item assignment. Puanlama: demet 2, açma 4, çıktı 1, hata 3.
+=
+```python
+ogr = ("Ali", 101, "Bilgisayar")
+ad, no, bolum = ogr
+print(ad, no, bolum)
+ogr[0] = "Veli"
+```
+→ TypeError: 'tuple' object does not support item assignment. Puanlama: demet 2, açma 4, çıktı 1, hata 3.
 > Değişmemesi gereken kayıtlar için demet güvenli bir seçimdir.
 
 ? klasik
 Bir listedeki farklı elemanların sayısını ve sıralı listesini küme kullanarak bulan kodu yazınız. [3, 1, 3, 2, 1] için sonucu veriniz.
-= print(len(set(L)), sorted(set(L))) → 3 [1, 2, 3]. Puanlama: set 4, len 2, sorted 2, sonuç 2.
+=
+```python
+print(len(set(L)), sorted(set(L)))
+```
+→ 3 [1, 2, 3]. Puanlama: set 4, len 2, sorted 2, sonuç 2.
 > Küme tekrarları atar ama sıra tutmaz; sorted ile sıralanır.
 
 ? klasik
 Üç öğrencinin adını ve notunu bir sözlükte tutunuz; yeni bir öğrenci ekleyip birinin notunu güncelleyiniz ve tüm öğrencileri "ad: not" biçiminde yazdırınız.
-= d = {"ali": 70, "ayse": 90, "can": 50}; d["deniz"] = 80; d["ali"] = 75; for ad, n in d.items(): print(f"{ad}: {n}"). Puanlama: sözlük 2, ekleme 2, güncelleme 2, gezinme 4.
+=
+```python
+d = {"ali": 70, "ayse": 90, "can": 50}
+d["deniz"] = 80
+d["ali"] = 75
+for ad, n in d.items():
+    print(f"{ad}: {n}")
+```
+Puanlama: sözlük 2, ekleme 2, güncelleme 2, gezinme 4.
 > Aynı anahtara atama değeri günceller; yeni anahtar ekler.
 
 ? klasik
@@ -169,12 +188,22 @@ Bir küme elemanlarına indisle (s[0]) erişilebilir.
 
 ? klasik
 Bir cümledeki kelimelerin kaç kez geçtiğini sözlükle sayan programı yazınız. "bir iki bir uc iki bir" için sonucu veriniz ve en sık geçen kelimeyi bulunuz.
-= s = {}; for k in cumle.split(): s[k] = s.get(k, 0) + 1 → {'bir': 3, 'iki': 2, 'uc': 1}. En sık: max(s, key=s.get) → 'bir'. Puanlama: split 2, sayma 5, en sık 2, sonuç 1.
+=
+```python
+s = {}
+for k in cumle.split():
+    s[k] = s.get(k, 0) + 1
+```
+→ {'bir': 3, 'iki': 2, 'uc': 1}. En sık: max(s, key=s.get) → 'bir'. Puanlama: split 2, sayma 5, en sık 2, sonuç 1.
 > collections.Counter aynı işi hazır olarak yapar.
 
 ? klasik
 Öğrenci adı → not sözlüğünde sınıf ortalamasını, en yüksek ve en düşük notlu öğrenciyi ve notu 60 ve üstü olanları içeren yeni bir sözlüğü bulan kodu yazınız. {"ali": 70, "ayse": 90, "can": 50} için sonuçları veriniz.
-= ort = sum(d.values()) / len(d) → 70.0; en_yuksek = max(d, key=d.get) → 'ayse'; en_dusuk = min(d, key=d.get) → 'can'; gecen = {k: v for k, v in d.items() if v >= 60} → {'ali': 70, 'ayse': 90}. Puanlama: ortalama 2, max/min 4, sözlük üreteci 3, sonuçlar 1.
+=
+```python
+ort = sum(d.values()) / len(d)
+```
+→ 70.0; en_yuksek = max(d, key=d.get) → 'ayse'; en_dusuk = min(d, key=d.get) → 'can'; gecen = {k: v for k, v in d.items() if v >= 60} → {'ali': 70, 'ayse': 90}. Puanlama: ortalama 2, max/min 4, sözlük üreteci 3, sonuçlar 1.
 > key=d.get sözlüğün değerlerine göre karşılaştırma yapar.
 
 ? klasik
@@ -184,17 +213,32 @@ Bir cümledeki kelimelerin kaç kez geçtiğini sözlükle sayan programı yazı
 
 ? klasik
 Bir sözlüğü notlara göre büyükten küçüğe sıralayıp "1. ayse 90" biçiminde sıralama listesi yazdıran kodu yazınız.
-= for i, (ad, n) in enumerate(sorted(d.items(), key=lambda kv: kv[1], reverse=True), start=1): print(f"{i}. {ad} {n}"). {"ali": 70, "ayse": 90, "can": 50} → 1. ayse 90, 2. ali 70, 3. can 50. Puanlama: items ve sorted 4, key 3, enumerate ve çıktı 3.
+=
+```python
+for i, (ad, n) in enumerate(sorted(d.items(), key=lambda kv: kv[1], reverse=True), start=1):
+    print(f"{i}. {ad} {n}")
+```
+{"ali": 70, "ayse": 90, "can": 50} → 1. ayse 90, 2. ali 70, 3. can 50. Puanlama: items ve sorted 4, key 3, enumerate ve çıktı 3.
 > Sözlüğün kendisi sıralanmaz; items() listesinin sıralı kopyası oluşturulur.
 
 ? klasik
 İsimleri baş harflerine göre gruplayan programı sözlük ve setdefault (veya get) ile yazınız. ["Ali", "Ayse", "Can", "Ahmet"] için sonucu veriniz.
-= g = {}; for ad in isimler: g.setdefault(ad[0], []).append(ad) → {'A': ['Ali', 'Ayse', 'Ahmet'], 'C': ['Can']}. (Alternatif: if ad[0] not in g: g[ad[0]] = []; g[ad[0]].append(ad).) Puanlama: sözlük ve liste değerler 4, ekleme 4, sonuç 2.
+=
+```python
+g = {}
+for ad in isimler:
+    g.setdefault(ad[0], []).append(ad)
+```
+→ {'A': ['Ali', 'Ayse', 'Ahmet'], 'C': ['Can']}. (Alternatif: if ad[0] not in g: g[ad[0]] = []; g[ad[0]].append(ad).) Puanlama: sözlük ve liste değerler 4, ekleme 4, sonuç 2.
 > Değerleri liste olan sözlükler gruplama için standarttır.
 
 ? klasik
-İki listeden ([“a”, “b”, “c”] anahtarlar ve [1, 2, 3] değerler) bir sözlük oluşturan ve sonra bu sözlüğün anahtar ile değerlerini yer değiştiren (ters çeviren) kodu yazınız.
-= d = dict(zip(anahtarlar, degerler)) → {'a': 1, 'b': 2, 'c': 3}; ters = {v: k for k, v in d.items()} → {1: 'a', 2: 'b', 3: 'c'}. Puanlama: zip ve dict 4, sözlük üreteci 4, sonuçlar 2.
+İki listeden (["a", "b", "c"] anahtarlar ve [1, 2, 3] değerler) bir sözlük oluşturan ve sonra bu sözlüğün anahtar ile değerlerini yer değiştiren (ters çeviren) kodu yazınız.
+=
+```python
+d = dict(zip(anahtarlar, degerler))
+```
+→ {'a': 1, 'b': 2, 'c': 3}; ters = {v: k for k, v in d.items()} → {1: 'a', 2: 'b', 3: 'c'}. Puanlama: zip ve dict 4, sözlük üreteci 4, sonuçlar 2.
 > Değerler tekrar ediyorsa ters çevirmede bazı anahtarlar kaybolur.
 
 ## zor
@@ -260,27 +304,78 @@ Sözlükte aynı anahtar iki kez kullanılarak {"a": 1, "a": 2} yazılırsa söz
 
 ? klasik
 Bir metindeki harflerin frekansını sözlükle bulup en sık geçen üç harfi, sayılarıyla birlikte azalan sırada yazdıran programı (a) sözlük ve sorted ile, (b) Counter ile yazınız. "programlama" için sonucu veriniz.
-= (a) f = {}; for h in s: f[h] = f.get(h, 0) + 1; print(sorted(f.items(), key=lambda kv: kv[1], reverse=True)[:3]). (b) from collections import Counter; print(Counter(s).most_common(3)). "programlama": a 3, r 2, m 2. Puanlama: (a) 5, (b) 3, sonuç 2.
+= (a)
+```python
+f = {}
+for h in s:
+    f[h] = f.get(h, 0) + 1
+print(sorted(f.items(), key=lambda kv: kv[1], reverse=True)[:3])
+```
+(b)
+```python
+from collections import Counter
+print(Counter(s).most_common(3))
+```
+"programlama": a 3, r 2, m 2. Puanlama: (a) 5, (b) 3, sonuç 2.
 > Eşit sayılı harflerde sıra ilk görülme sırasına göredir.
 
 ? klasik
 İki kelimenin anagram olup olmadığını (a) sorted ile, (b) sözlükle sayarak kontrol eden fonksiyonlar yazınız. "listen" / "silent" ve "kedi" / "kede" için sonuçları veriniz.
-= (a) def anagram(a, b): return sorted(a) == sorted(b). (b) def anagram2(a, b): return Counter(a) == Counter(b) (veya iki frekans sözlüğünü karşılaştırma). listen/silent → True; kedi/kede → False. Puanlama: (a) 4, (b) 4, sonuçlar 2.
+= (a)
+```python
+def anagram(a, b):
+    return sorted(a) == sorted(b)
+```
+(b) İki frekans sözlüğünü karşılaştırmak:
+```python
+from collections import Counter
+
+def anagram2(a, b):
+    return Counter(a) == Counter(b)
+```
+listen/silent → True; kedi/kede → False. Puanlama: (a) 4, (b) 4, sonuçlar 2.
 > İki sözlük == ile içerik bakımından karşılaştırılabilir.
 
 ? klasik
 Bir telefon rehberi programının çekirdeğini yazınız: sözlükte ad → numara tutulsun; kişi ekleme, arama (yoksa "bulunamadı"), silme ve tüm rehberi alfabetik sırayla listeleme fonksiyonları olsun.
-= rehber = {}; def ekle(ad, no): rehber[ad] = no; def ara(ad): return rehber.get(ad, "bulunamadı"); def sil(ad): rehber.pop(ad, None); def listele(): for ad in sorted(rehber): print(ad, rehber[ad]). Puanlama: ekle 2, ara (get) 3, sil (pop varsayılanlı) 2, sıralı listeleme 3.
+=
+```python
+rehber = {}
+
+def ekle(ad, no):
+    rehber[ad] = no
+
+def ara(ad):
+    return rehber.get(ad, "bulunamadı")
+
+def sil(ad):
+    rehber.pop(ad, None)
+
+def listele():
+    for ad in sorted(rehber):
+        print(ad, rehber[ad])
+```
+Puanlama: ekle 2, ara (get) 3, sil (pop varsayılanlı) 2, sıralı listeleme 3.
 > pop(ad, None) anahtar yoksa hata vermez.
 
 ? klasik
 Bir sınavda öğrencilerin cevap listeleri sözlükte tutuluyor: {"ali": ["A", "B", "C"], "ayse": ["A", "C", "C"]}, cevap anahtarı ["A", "C", "C"]. Her öğrencinin doğru sayısını hesaplayıp yeni bir sözlükte döndüren kodu yazınız.
-= sonuc = {ad: sum(1 for c, d in zip(cev, anahtar) if c == d) for ad, cev in cevaplar.items()} → {'ali': 2, 'ayse': 3}. Puanlama: items ile gezinme 3, zip ile eşleştirme 4, sayma 2, sonuç 1.
+=
+```python
+sonuc = {ad: sum(1 for c, d in zip(cev, anahtar) if c == d) for ad, cev in cevaplar.items()}
+```
+→ {'ali': 2, 'ayse': 3}. Puanlama: items ile gezinme 3, zip ile eşleştirme 4, sayma 2, sonuç 1.
 > zip iki listeyi eşleştirir; üreteç ifadesi koşulu sağlayanları sayar.
 
 ? klasik
 Koordinat noktalarını sözlük anahtarı olarak kullanan bir ızgara örneği yazınız: (0, 0), (1, 2) ve (3, 1) noktalarında "X" bulunan 4×3'lük bir ızgarayı (diğer yerler ".") satır satır yazdırınız. Neden liste değil demet anahtar kullanıldığını açıklayınız.
-= izgara = {(0, 0): "X", (1, 2): "X", (3, 1): "X"}; for y in range(3): print("".join(izgara.get((x, y), ".") for x in range(4))). Çıktı: "X...", "...X", ".X..". Demetler değiştirilemez (hashable) olduğu için anahtar olabilir; listeler olamaz. Puanlama: sözlük 2, gezinme ve get 5, açıklama 3.
+=
+```python
+izgara = {(0, 0): "X", (1, 2): "X", (3, 1): "X"}
+for y in range(3):
+    print("".join(izgara.get((x, y), ".") for x in range(4)))
+```
+Çıktı: "X...", "...X", ".X..". Demetler değiştirilemez (hashable) olduğu için anahtar olabilir; listeler olamaz. Puanlama: sözlük 2, gezinme ve get 5, açıklama 3.
 > Seyrek ızgaralarda sözlük, büyük bir 2B listeden daha az yer kaplar.
 
 ? klasik
@@ -298,12 +393,36 @@ print({k for k, v in d.items() if v > 1})
 
 ? klasik
 Bir e-ticaret sepeti sözlükle tutuluyor: {"kalem": (3, 12.5), "defter": (2, 40.0)} (ürün → (adet, birim fiyat)). Toplam tutarı hesaplayan, adedi 0'a düşen ürünü sepetten silen ve sepeti "ürün x adet = tutar" biçiminde yazdıran kodu yazınız.
-= toplam = sum(a * f for a, f in sepet.values()) → 117.5. Azaltma: a, f = sepet[u]; if a - 1 == 0: del sepet[u] else: sepet[u] = (a - 1, f). Yazdırma: for u, (a, f) in sepet.items(): print(f"{u} x {a} = {a * f:.2f}"). Puanlama: toplam 3, silme/güncelleme 4, yazdırma 3.
+=
+```python
+toplam = sum(a * f for a, f in sepet.values())
+```
+→ 117.5. Azaltma:
+```python
+a, f = sepet[u]
+if a - 1 == 0:
+    del sepet[u]
+else:
+    sepet[u] = (a - 1, f)
+```
+Yazdırma:
+```python
+for u, (a, f) in sepet.items():
+    print(f"{u} x {a} = {a * f:.2f}")
+```
+Puanlama: toplam 3, silme/güncelleme 4, yazdırma 3.
 > Demet değiştirilemediği için adedi güncellemek için yeni demet atanır.
 
 ## kolay
 
 ? klasik
 Bir fonksiyondan bir listenin en küçük ve en büyük elemanını demet olarak döndürüp sonucu iki değişkene açan kodu yazınız. [4, -2, 9, 0, 7] için sonucu veriniz.
-= def minmax(L): return min(L), max(L). enk, enb = minmax([4, -2, 9, 0, 7]) → −2 ve 9. Puanlama: demet döndürme 4, açma 4, sonuç 2.
+=
+```python
+def minmax(L):
+    return min(L), max(L)
+
+enk, enb = minmax([4, -2, 9, 0, 7])
+```
+→ −2 ve 9. Puanlama: demet döndürme 4, açma 4, sonuç 2.
 > return a, b ifadesi aslında (a, b) demetini döndürür.

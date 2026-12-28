@@ -94,7 +94,7 @@ X ~ N(70, 9) ve Y ~ N(80, 16) bağımsız ise X + Y'nin standart sapması kaçt�
 > √(9 + 16).
 
 ? coktan
-Aynı X ve Y için Y − X'in varyansı kaçtır?
+X ~ N(70, 9) ve Y ~ N(80, 16) bağımsız ise Y − X'in varyansı kaçtır?
 - 7
 * 25
 - 10

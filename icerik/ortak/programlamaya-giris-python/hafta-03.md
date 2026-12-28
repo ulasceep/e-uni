@@ -78,7 +78,16 @@ Python'un dört temel veri tipini (int, float, str, bool) birer örnekle açıkl
 
 ? klasik
 Yarıçapı r = 2.5 olan dairenin alanını ve çevresini hesaplayıp yazdıran Python kodunu yazınız (pi = 3.14159).
-= pi = 3.14159; r = 2.5; alan = pi * r ** 2; cevre = 2 * pi * r; print("Alan:", alan); print("Cevre:", cevre). Alan ≈ 19.6349, çevre ≈ 15.708. Puanlama: değişkenler 2, alan (** kullanımı) 3, çevre 3, çıktı 2.
+=
+```python
+pi = 3.14159
+r = 2.5
+alan = pi * r ** 2
+cevre = 2 * pi * r
+print("Alan:", alan)
+print("Cevre:", cevre)
+```
+Alan ≈ 19.6349, çevre ≈ 15.708. Puanlama: değişkenler 2, alan (** kullanımı) 3, çevre 3, çıktı 2.
 > math modülündeki math.pi daha hassas bir değerdir.
 
 ? klasik
@@ -88,7 +97,11 @@ Aşağıdaki değişken adlarının geçerli olup olmadığını gerekçesiyle b
 
 ? klasik
 Bir öğrencinin üç notu 70, 85 ve 90'dır. Ortalamayı hesaplayıp iki ondalık basamağa yuvarlayarak yazdıran kodu yazınız. Aynı hesap // ile yapılırsa ne olur?
-= ort = (70 + 85 + 90) / 3 → 81.666…; print(round(ort, 2)) → 81.67. // ile: 245 // 3 = 81 (ondalık kısım kaybolur). Puanlama: parantezli ifade 3, / kullanımı 2, round 3, // karşılaştırması 2.
+=
+```python
+ort = (70 + 85 + 90) / 3
+```
+→ 81.666…; print(round(ort, 2)) → 81.67. // ile: 245 // 3 = 81 (ondalık kısım kaybolur). Puanlama: parantezli ifade 3, / kullanımı 2, round 3, // karşılaştırması 2.
 > Python'da / zaten ondalıklı sonuç verdiği için C'deki gibi tür dönüşümüne gerek yoktur.
 
 ? klasik
@@ -176,12 +189,25 @@ Aşağıdaki ifadelerin değerlerini bulunuz: (a) 2 + 3 * 4 - 6 / 2 (b) 10 - 4 -
 
 ? klasik
 Saniye cinsinden verilen süreyi (ör. 3725) saat, dakika ve saniyeye çeviren Python deyimlerini // ve % ile yazınız. Aynı işi divmod ile nasıl yapabileceğinizi gösteriniz.
-= saat = s // 3600; dakika = s % 3600 // 60; saniye = s % 60 → 1, 2, 5. divmod ile: saat, kalan = divmod(s, 3600); dakika, saniye = divmod(kalan, 60). Puanlama: // ve % çözümü 6, divmod çözümü 3, sonuç 1.
+=
+```python
+saat = s // 3600
+dakika = s % 3600 // 60
+saniye = s % 60
+```
+→ 1, 2, 5. divmod ile: saat, kalan = divmod(s, 3600); dakika, saniye = divmod(kalan, 60). Puanlama: // ve % çözümü 6, divmod çözümü 3, sonuç 1.
 > divmod(a, b) (a // b, a % b) demetini döndürür.
 
 ? klasik
 Dört basamaklı bir sayının (1234) basamaklarını // ve % kullanarak ayıran ifadeleri yazınız.
-= binler = n // 1000 (1); yuzler = n // 100 % 10 (2); onlar = n // 10 % 10 (3); birler = n % 10 (4). Puanlama: her basamak 2, sonuçlar 2.
+=
+```python
+binler = n // 1000        # 1
+yuzler = n // 100 % 10    # 2
+onlar = n // 10 % 10      # 3
+birler = n % 10           # 4
+```
+Puanlama: her basamak 2, sonuçlar 2.
 > Alternatif: str(n) ile string'e çevirip karakterlere erişmek.
 
 ? klasik
@@ -196,12 +222,23 @@ Aşağıdaki dönüşümlerin sonuçlarını yazınız: (a) float(7) (b) int("42
 
 ? klasik
 Celsius sıcaklığını Fahrenheit'a çeviren ifadeyi (F = 9/5 · C + 32) Python'da yazınız ve C = 100 için sonucu bulunuz. Aynı ifadede / yerine // kullanılırsa ne olur?
-= F = 9 / 5 * C + 32 → 212.0. // ile: 9 // 5 = 1 ⇒ F = 1 · 100 + 32 = 132 (yanlış). Puanlama: doğru ifade 4, sonuç 2, // hatası 4.
+=
+```python
+F = 9 / 5 * C + 32
+```
+→ 212.0. // ile: 9 // 5 = 1 ⇒ F = 1 · 100 + 32 = 132 (yanlış). Puanlama: doğru ifade 4, sonuç 2, // hatası 4.
 > Python'da / kullanmak C'deki tam sayı bölmesi tuzağını ortadan kaldırır; // bilinçli kullanılmalıdır.
 
 ? klasik
 Kilo (kg) ve boy (m) değerlerinden vücut kitle indeksini (VKİ = kilo / boy²) hesaplayıp bir ondalıkla yazdıran kodu yazınız. 72 kg ve 1,80 m için sonucu veriniz.
-= kilo = 72; boy = 1.80; vki = kilo / boy ** 2; print(round(vki, 1)) → 22.2. Puanlama: ** kullanımı 3, formül 4, yuvarlama ve sonuç 3.
+=
+```python
+kilo = 72
+boy = 1.80
+vki = kilo / boy ** 2
+print(round(vki, 1))
+```
+→ 22.2. Puanlama: ** kullanımı 3, formül 4, yuvarlama ve sonuç 3.
 > ** çarpma ve bölmeden önce uygulandığı için kilo / boy ** 2 doğrudur; parantez kullanmak da okunurluğu artırır.
 
 ## zor
@@ -266,7 +303,7 @@ Her a ve b ≠ 0 tam sayısı için Python'da (a // b) * b + a % b == a eşitli�
 > // ve % bu eşitliği sağlayacak şekilde tanımlanmıştır (negatif sayılar dahil).
 
 ? klasik
-Aşağıdaki ifadelerin değerlerini açıklayarak bulunuz: (a) 2 ** 3 ** 2 (b) -2 ** 2 (c) (-2) ** 2 (d) 2 ** -1 (e) 4 ** 0.5
+Aşağıdaki ifadelerin değerlerini açıklayarak bulunuz: (a) `2 ** 3 ** 2` (b) `-2 ** 2` (c) `(-2) ** 2` (d) `2 ** -1` (e) `4 ** 0.5`
 = (a) 512 (sağdan sola: 2 ** 9) (b) −4 (** tekli eksiden önce) (c) 4 (d) 0.5 (negatif üs float verir) (e) 2.0 (karekök). Puanlama: her şık 2.
 > Kesirli üs ile kök alınabilir: x ** 0.5 = √x.
 
@@ -301,7 +338,13 @@ Kullanıcının girdiği iki tam sayının ortalamasını iki ondalıkla yazan b
 
 ? klasik
 Bir ürünün KDV hariç fiyatı 123.45 TL'dir. %20 KDV eklenmiş fiyatı hesaplayan ve sonucu 2 ondalıkla yazdıran kodu yazınız. Para hesaplarında float kullanmanın riskini ve bir çözümünü belirtiniz.
-= fiyat = 123.45; kdvli = fiyat * 1.20; print(round(kdvli, 2)) → 148.14. Risk: float ondalık değerleri tam gösteremez, toplamalarda kuruş hataları birikir. Çözüm: kuruş cinsinden int ile çalışmak (12345 * 120 // 100) veya decimal.Decimal kullanmak. Puanlama: hesap 4, sonuç 2, risk 2, çözüm 2.
+=
+```python
+fiyat = 123.45
+kdvli = fiyat * 1.20
+print(round(kdvli, 2))
+```
+→ 148.14. Risk: float ondalık değerleri tam gösteremez, toplamalarda kuruş hataları birikir. Çözüm: kuruş cinsinden int ile çalışmak (12345 * 120 // 100) veya decimal.Decimal kullanmak. Puanlama: hesap 4, sonuç 2, risk 2, çözüm 2.
 > Bankacılık yazılımları kesin ondalık aritmetik kullanır.
 
 ? klasik

@@ -151,7 +151,7 @@ R(θ) döndürme ve S (y = x'e göre yansıma) için (a) R(90°)S ve SR(90°) ma
 
 ? klasik
 u = (1, 2) doğrultusundaki doğruya dik izdüşüm P'nin matrisini bulunuz. (a) P(3, 1)'i hesaplayınız. (b) P² = P olduğunu gösteriniz ve geometrik anlamını yazınız. (c) ker P ve Im P'yi bulunuz.
-= P = uuᵀ/(uᵀu) = (1/5)[1 2; 2 4]. (a) P(3, 1) = (1/5)(3 + 2, 6 + 4) = (1, 2). (b) P² = (1/25)[1 + 4  2 + 8; 2 + 8  4 + 16] = (1/25)[5 10; 10 20] = P. İzdüşüm alınmış vektörün yeniden izdüşümü değişmez. (c) Im P = span{(1, 2)} (doğru), ker P = span{(−2, 1)} (dik doğru). Puanlama: matris 2, (a) 2, (b) 3, (c) 3. {{neden: Doğruya dik izdüşüm matrisi formülünü uygula ¦ İzdüşüm matrisini verilen vektörle çarp ¦ Matrisi kendisiyle çarparak idempotent özelliğini doğrula}}
+= P = uuᵀ/(uᵀu) = (1/5)[1 2; 2 4]. (a) P(3, 1) = (1/5)(3 + 2, 6 + 4) = (1, 2). (b) P² = (1/25)[1 + 4, 2 + 8; 2 + 8, 4 + 16] = (1/25)[5 10; 10 20] = P. İzdüşüm alınmış vektörün yeniden izdüşümü değişmez. (c) Im P = span{(1, 2)} (doğru), ker P = span{(−2, 1)} (dik doğru). Puanlama: matris 2, (a) 2, (b) 3, (c) 3. {{neden: Doğruya dik izdüşüm matrisi formülünü uygula ¦ İzdüşüm matrisini verilen vektörle çarp ¦ Matrisi kendisiyle çarparak idempotent özelliğini doğrula}}
 > İzdüşüm matrisleri idempotenttir ve rankları izdüşüm yapılan uzayın boyutudur.
 
 ? klasik

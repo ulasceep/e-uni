@@ -277,7 +277,7 @@ BPH cerrahisinde sık yapılan **TURP** (transüretral prostat rezeksiyonu) sonr
 
 ### Erkekte Üriner Kateterizasyon ve Sayısal Ölçümler
 
-Kateter çapı **French (Fr)** birimiyle ölçülür ve **1 Fr = 1/3 mm (~0,33 mm)** dir. Erişkin erkekte standart Foley kateter genellikle **14-16 Fr** seçilir:
+Kateter çapı **French (Fr)** birimiyle ölçülür ve **1 Fr = 1/3 mm (~0,33 mm)** dir. Erişkin erkekte standart Foley kateter genellikle **14-18 Fr** (sıklıkla 16 Fr) seçilir:
 
 - 14 Fr dış çapı: `14 ÷ 3 = 4,67 mm`
 - 16 Fr dış çapı: `16 ÷ 3 = 5,33 mm`

@@ -172,7 +172,7 @@ Bir sistemde 7F onaltılı sayısı 8 bitlik işaretsiz tam sayıdır. Buna 1 ek
 
 ? coktan
 Bir veri tabanında 2 milyon kayıt vardır ve her kayıt 512 bayttır. Toplam boyut yaklaşık nedir?
-- 1 GB
+- 100 MB
 * 1,024 GB (≈ 0,95 GiB)
 - 512 MB
 - 10 GB
@@ -224,7 +224,7 @@ Bir sensör saniyede 1000 örnek almaktadır; her örnek 12 bitlik bir değerdir
 ? klasik
 Bir bilgisayar oyunu 4 GB'lık güncelleme indiriyor. Kullanıcı bağlantısının 50 Mbit/s olduğunu biliyor ancak indirme yöneticisi "6,25 MB/s" gösteriyor. Bu iki değerin aynı hız olduğunu gösteriniz ve indirme süresini dakika cinsinden hesaplayınız.
 = 50 Mbit/s ÷ 8 = 6,25 MB/s (aynı hız, farklı birim: bit ↔ bayt). Süre: 4 · 10⁹ B / 6,25 · 10⁶ B/s = 640 s ≈ 10,7 dk. Puanlama: birim dönüşümü 4, süre 4, yorum 2. {{neden: Dosya boyutunu bayt cinsinden indirme hızına bölüp dakikaya çevir}}
-> Büyük "b" bayt, küçük "b" bit için kullanılır (MB/s ↔ Mb/s).
+> Büyük "B" bayt, küçük "b" bit için kullanılır (MB/s ↔ Mb/s).
 
 ? klasik
 (1023)₁₀ ve (1024)₁₀ sayılarını ikili ve onaltılı sistemlerde yazınız. 2ⁿ − 1 biçimindeki sayıların ikili gösterimi için genel bir kural çıkarınız.
@@ -238,7 +238,7 @@ Bir bilgisayar oyunu 4 GB'lık güncelleme indiriyor. Kullanıcı bağlantısın
 
 ? klasik
 (725)₈ sayısını önce ikiliye, sonra onaltılıya çeviriniz ve onlu değerini bulunuz. Sekizliden onaltılıya geçişte neden doğrudan bir rakam eşlemesi yapılamadığını açıklayınız.
-= (725)₈ = 111 010 101 = (111010101)₂. Soldan 4'lü gruplama: 1 1101 0101 = (1D5)₁₆. Onlu: 7 · 64 + 2 · 8 + 5 = 469 (= 1 · 256 + 13 · 16 + 5 ✓). Sekizli basamak 3 bit, onaltılı basamak 4 bittir; grup sınırları çakışmadığı için ara adım olarak ikili kullanılır. Puanlama: ikili 3, onaltılı 3, onlu 2, açıklama 2. {{neden: Her sekizli rakamı üç bitlik ikili karşılığıyla değiştir ¦ Bitleri sağdan dörderli gruplayıp onaltılı rakamlara çevir ¦ Sekizli basamakları sekizin kuvvetleriyle çarpıp topla ve onaltılıyla doğrula}}
+= (725)₈ = 111 010 101 = (111010101)₂. Sağdan 4'lü gruplama: 1 1101 0101 = (1D5)₁₆. Onlu: 7 · 64 + 2 · 8 + 5 = 469 (= 1 · 256 + 13 · 16 + 5 ✓). Sekizli basamak 3 bit, onaltılı basamak 4 bittir; grup sınırları çakışmadığı için ara adım olarak ikili kullanılır. Puanlama: ikili 3, onaltılı 3, onlu 2, açıklama 2. {{neden: Her sekizli rakamı üç bitlik ikili karşılığıyla değiştir ¦ Bitleri sağdan dörderli gruplayıp onaltılı rakamlara çevir ¦ Sekizli basamakları sekizin kuvvetleriyle çarpıp topla ve onaltılıyla doğrula}}
 > Gruplama her zaman virgülden (sayının sağından) başlanarak yapılır.
 
 ? klasik

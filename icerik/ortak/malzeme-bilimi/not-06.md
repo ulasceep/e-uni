@@ -18,8 +18,8 @@ kalıcı şekil değiştirir, kopmadan önce ne kadar şekil değiştirebilir, n
 
 Küçük gerilmelerde çoğu metal **doğrusal elastik** davranır: yük kalkınca şekil değişimi tamamen geri döner.
 
-- **Hooke yasası**: **σ = E·ε**. E: **elastisite (Young) modülü**; malzemenin **rijitliği** (atomlar arası bağ kuvvetiyle {{neden: -}}
-  ilgilidir). Tipik değerler: çelik ≈ 207 GPa, bakır ≈ 110 GPa, pirinç ≈ 97 GPa, alüminyum ≈ 69 GPa.
+- **Hooke yasası**: **σ = E·ε**. E: **elastisite (Young) modülü**; malzemenin **rijitliği** (atomlar arası bağ kuvvetiyle
+  ilgilidir). Tipik değerler: çelik ≈ 207 GPa, bakır ≈ 110 GPa, pirinç ≈ 97 GPa, alüminyum ≈ 69 GPa. {{neden: -}}
 - Kayma için **τ = G·γ** (G: kayma modülü).
 - **Poisson oranı**: çekmede boy uzarken kesit daralır: **ν = −ε_x/ε_z** (ε_z: yük doğrultusu). Metallerde ν ≈ 0,25–0,35.
 - İzotrop malzemede **E = 2G(1 + ν)**. Çelik için G = 207/(2·1,30) ≈ 80 GPa. {{neden:  ¦ İzotrop bağıntıda E ve ν değerlerini yazıp G değerini çek}}
@@ -78,7 +78,7 @@ Sertlik, yerel plastik şekil değiştirmeye (iz bırakmaya) karşı dirençtir;
 
 - **Brinell (HB)**: sert bilye (D) belirli yükle (P) bastırılır, iz çapı d ölçülür:
   **HB = 2P / [πD(D − √(D² − d²))]** (P kgf, D ve d mm).
-  Örnek: P = 3000 kgf, D = 10 mm, d = 4,0 mm ⇒ **HB ≈ 229**. {{neden:  ¦  ¦ Yük ve çap değerlerini Brinell sertlik formülünde yerine koy}}
+  Örnek: P = 3000 kgf, D = 10 mm, d = 4,0 mm ⇒ **HB ≈ 229**. {{neden:  ¦ Yük ve çap değerlerini Brinell sertlik formülünde yerine koy}}
 - **Rockwell (HRB, HRC…)**: iki yük arasındaki batma derinliği farkından okunur; hızlıdır.
 - **Vickers ve Knoop**: elmas piramit uç, mikro sertlik (ince katmanlar, fazlar).
 - Çelikler için yaklaşık ilişki: **TS (MPa) ≈ 3,45·HB**. HB = 229 ⇒ TS ≈ 790 MPa. {{neden:  ¦ Çelikler için yaklaşık çekme dayanımı bağıntısında HB değerini yerine koy}}

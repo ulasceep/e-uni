@@ -136,7 +136,7 @@ Kompozit kirişte en büyük gerilme her zaman tarafsız eksenden en uzak lifte 
 > Levha olmasaydı ahşap uç gerilmesi 30 MPa olurdu.
 
 ? klasik
-Önceki ahşap–çelik kompozit kirişte (ȳ = 57,5 mm alttan, I = 1,771×10⁸ mm⁴ ahşap cinsinden, n = 20) ahşabın emniyetli gerilmesi 12 MPa, çeliğinki 150 MPa'dır. Kirişin taşıyabileceği en büyük momenti bulunuz.
+Altına çelik levha yapıştırılmış 210 mm yüksekliğindeki bir ahşap kirişte (ȳ = 57,5 mm alttan, I = 1,771×10⁸ mm⁴ ahşap cinsinden, n = 20) ahşabın emniyetli gerilmesi 12 MPa, çeliğinki 150 MPa'dır. Kirişin taşıyabileceği en büyük momenti bulunuz.
 = Ahşap (üst lif, y = 152,5): M ≤ 12·1,771×10⁸/152,5 ≈ **13,9 kN·m**. Çelik (alt lif, y = 57,5): M ≤ 150·1,771×10⁸/(20·57,5) ≈ **23,1 kN·m**. Küçüğü yönetir: **M_em ≈ 13,9 kN·m** (ahşap kritik). Puanlama: ahşap sınırı 3, çelik sınırı 3, sonuç 1. {{neden: Ahşap emniyet gerilmesine göre izin verilen en büyük momenti çek ¦ Çelik emniyet gerilmesi ve n çarpanıyla izin verilen momenti çek ¦ }}
 > Çelik levha ahşaba göre fazla güçlü; üste de levha eklemek daha dengeli olur.
 

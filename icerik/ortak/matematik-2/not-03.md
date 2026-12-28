@@ -36,7 +36,7 @@ ve hata, ilk atılan terimle **aynı işaretlidir**.
 - Σ |aₙ| yakınsaksa Σ aₙ **mutlak yakınsak**tır. **Mutlak yakınsak ⇒ yakınsak.**
 - Σ aₙ yakınsak ama Σ |aₙ| ıraksaksa **koşullu yakınsak**.
 
-| Seri | Σ |aₙ| | Sonuç |
+| Seri | Σ \|aₙ\| | Sonuç |
 |---|---|---|
 | Σ (−1)ⁿ/n² | Σ 1/n² yakınsak | Mutlak yakınsak |
 | Σ (−1)ⁿ⁺¹/n | Harmonik ıraksak | Koşullu yakınsak |

@@ -68,12 +68,26 @@ Her özyinelemeli fonksiyon döngü kullanılarak da yazılabilir.
 
 ? klasik
 fakt(n) fonksiyonunu özyinelemeli yazınız ve fakt(4) çağrısının çağrı ve dönüş adımlarını gösteriniz.
-= def fakt(n): if n <= 1: return 1; return n * fakt(n - 1). fakt(4) → 4 · fakt(3) → 3 · fakt(2) → 2 · fakt(1) = 1; dönüş: 2, 6, 24. Puanlama: fonksiyon 5, izleme 5.
+=
+```python
+def fakt(n):
+    if n <= 1:
+        return 1
+    return n * fakt(n - 1)
+```
+fakt(4) → 4 · fakt(3) → 3 · fakt(2) → 2 · fakt(1) = 1; dönüş: 2, 6, 24. Puanlama: fonksiyon 5, izleme 5.
 > Önce çağrılar derinleşir, sonra sonuçlar geri hesaplanır.
 
 ? klasik
 1'den n'e kadar toplamı özyinelemeli hesaplayan fonksiyonu yazınız ve temel durumunu belirtiniz.
-= def topla(n): if n == 0: return 0; return n + topla(n - 1). Temel durum: n = 0 → 0. topla(5) = 15. Puanlama: temel durum 4, özyineleme 4, örnek 2.
+=
+```python
+def topla(n):
+    if n == 0:
+        return 0
+    return n + topla(n - 1)
+```
+Temel durum: n = 0 → 0. topla(5) = 15. Puanlama: temel durum 4, özyineleme 4, örnek 2.
 > sum(range(1, n + 1)) veya n * (n + 1) // 2 aynı sonucu verir.
 
 ? klasik
@@ -83,7 +97,14 @@ fakt(n) fonksiyonunu özyinelemeli yazınız ve fakt(4) çağrısının çağrı
 
 ? klasik
 Üs alan özyinelemeli fonksiyonu yazınız; us(3, 4) değerini adımlarıyla bulunuz.
-= def us(b, e): if e == 0: return 1; return b * us(b, e - 1). us(3, 4) = 3 · 3 · 3 · 3 · 1 = 81. Puanlama: fonksiyon 6, adımlar 3, sonuç 1.
+=
+```python
+def us(b, e):
+    if e == 0:
+        return 1
+    return b * us(b, e - 1)
+```
+us(3, 4) = 3 · 3 · 3 · 3 · 1 = 81. Puanlama: fonksiyon 6, adımlar 3, sonuç 1.
 > b⁰ = 1 temel durumdur.
 
 ? klasik
@@ -104,7 +125,14 @@ def ileri(n):
 
 ? klasik
 Basamak toplamını özyinelemeli bulan bt(n) fonksiyonunu yazınız; bt(4721) değerini adımlarıyla bulunuz.
-= def bt(n): if n < 10: return n; return n % 10 + bt(n // 10). bt(4721) = 1 + bt(472) = 1 + 2 + bt(47) = 1 + 2 + 7 + 4 = 14. Puanlama: fonksiyon 6, adımlar 3, sonuç 1.
+=
+```python
+def bt(n):
+    if n < 10:
+        return n
+    return n % 10 + bt(n // 10)
+```
+bt(4721) = 1 + bt(472) = 1 + 2 + bt(47) = 1 + 2 + 7 + 4 = 14. Puanlama: fonksiyon 6, adımlar 3, sonuç 1.
 > Tek basamaklı sayı temel durumdur.
 
 ## orta
@@ -182,17 +210,37 @@ functools.lru_cache ile süslenmiş özyinelemeli Fibonacci fonksiyonu, daha ön
 
 ? klasik
 Öklid algoritmasını özyinelemeli yazınız ve ebob(252, 105) çağrısını izleyiniz.
-= def ebob(a, b): return a if b == 0 else ebob(b, a % b). ebob(252, 105) → ebob(105, 42) → ebob(42, 21) → ebob(21, 0) → 21. Puanlama: fonksiyon 5, izleme 4, sonuç 1.
+=
+```python
+def ebob(a, b):
+    return a if b == 0 else ebob(b, a % b)
+```
+ebob(252, 105) → ebob(105, 42) → ebob(42, 21) → ebob(21, 0) → 21. Puanlama: fonksiyon 5, izleme 4, sonuç 1.
 > Bu bir kuyruk özyinelemesidir.
 
 ? klasik
 Bir listenin elemanları toplamını özyinelemeli bulan fonksiyonu dilimleme ile yazınız ve [3, 9, 2, 7] için çağrıları gösteriniz.
-= def toplam(L): if not L: return 0; return L[0] + toplam(L[1:]). toplam([3, 9, 2, 7]) = 3 + toplam([9, 2, 7]) = 3 + 9 + toplam([2, 7]) = 3 + 9 + 2 + toplam([7]) = 3 + 9 + 2 + 7 + toplam([]) = 21. Puanlama: temel durum 3, özyineleme 4, izleme 3.
+=
+```python
+def toplam(L):
+    if not L:
+        return 0
+    return L[0] + toplam(L[1:])
+```
+toplam([3, 9, 2, 7]) = 3 + toplam([9, 2, 7]) = 3 + 9 + toplam([2, 7]) = 3 + 9 + 2 + toplam([7]) = 3 + 9 + 2 + 7 + toplam([]) = 21. Puanlama: temel durum 3, özyineleme 4, izleme 3.
 > Her dilimleme yeni bir liste oluşturur; çok uzun listelerde verimsizdir ama kavramı gösterir.
 
 ? klasik
 Fibonacci'nin basit özyinelemeli sürümünün neden yavaş olduğunu açıklayınız; lru_cache ile hızlandırılmış sürümünü yazınız ve fib(50) değerini veriniz.
-= Basit sürüm aynı alt problemleri defalarca çözer (fib(5) için 15 çağrı, fib(3) iki kez, fib(2) üç kez); çağrı sayısı üstel artar. from functools import lru_cache; @lru_cache(maxsize=None) def fib(n): return n if n < 2 else fib(n - 1) + fib(n - 2). fib(50) = 12586269025. Puanlama: açıklama 4, kod 4, değer 2.
+= Basit sürüm aynı alt problemleri defalarca çözer (fib(5) için 15 çağrı, fib(3) iki kez, fib(2) üç kez); çağrı sayısı üstel artar. Sonuçları saklayan sürüm:
+```python
+from functools import lru_cache
+
+@lru_cache(maxsize=None)
+def fib(n):
+    return n if n < 2 else fib(n - 1) + fib(n - 2)
+```
+fib(50) = 12586269025. Puanlama: açıklama 4, kod 4, değer 2.
 > Memoization dinamik programlamanın temel fikridir.
 
 ? klasik
@@ -202,7 +250,16 @@ Fibonacci'nin basit özyinelemeli sürümünün neden yavaş olduğunu açıklay
 
 ? klasik
 Bir string'in palindrom olup olmadığını özyinelemeli kontrol eden fonksiyonu yazınız ve "kayak" için çağrıları izleyiniz.
-= def palindrom(s): if len(s) < 2: return True; if s[0] != s[-1]: return False; return palindrom(s[1:-1]). "kayak" → "aya" → "y" → True. Puanlama: iki temel durum 4, özyineleme 3, izleme 3.
+=
+```python
+def palindrom(s):
+    if len(s) < 2:
+        return True
+    if s[0] != s[-1]:
+        return False
+    return palindrom(s[1:-1])
+```
+"kayak" → "aya" → "y" → True. Puanlama: iki temel durum 4, özyineleme 3, izleme 3.
 > s[1:-1] ilk ve son karakteri atar.
 
 ? klasik
@@ -211,7 +268,14 @@ Aşağıdaki fonksiyondaki hatayı bulunuz, ne olacağını açıklayınız ve d
 def topla(n):
     return n + topla(n - 1)
 ```
-= Temel durum yok: topla(3) → topla(2) → … → topla(−1) … sonsuza gider; Python ~1000 derinlikte RecursionError verir. Düzeltme: def topla(n): if n <= 0: return 0; return n + topla(n - 1). Puanlama: tespit 3, sonuç açıklaması 3, düzeltme 4.
+= Temel durum yok: topla(3) → topla(2) → … → topla(−1) … sonsuza gider; Python ~1000 derinlikte RecursionError verir. Düzeltme:
+```python
+def topla(n):
+    if n <= 0:
+        return 0
+    return n + topla(n - 1)
+```
+Puanlama: tespit 3, sonuç açıklaması 3, düzeltme 4.
 > Temel durum özyinelemenin olmazsa olmazıdır.
 
 ## zor
@@ -298,22 +362,60 @@ fib(n) çağrısındaki toplam çağrı sayısı C(n) için bağıntı yazınız
 
 ? klasik
 Hızlı üs alma fonksiyonunu özyinelemeli yazınız ve hus(3, 5) çağrısını izleyiniz; basit sürüme göre avantajını belirtiniz.
-= def hus(b, e): if e == 0: return 1; h = hus(b, e // 2); return h * h * b if e % 2 else h * h. hus(3, 5) → hus(3, 2) → hus(3, 1) → hus(3, 0) = 1; hus(3, 1) = 3; hus(3, 2) = 9; hus(3, 5) = 81 · 3 = 243. Basit sürüm e çağrı, hızlı sürüm ≈ log₂e çağrı yapar. Puanlama: fonksiyon 5, izleme 3, avantaj 2.
+=
+```python
+def hus(b, e):
+    if e == 0:
+        return 1
+    h = hus(b, e // 2)
+    return h * h * b if e % 2 else h * h
+```
+hus(3, 5) → hus(3, 2) → hus(3, 1) → hus(3, 0) = 1; hus(3, 1) = 3; hus(3, 2) = 9; hus(3, 5) = 81 · 3 = 243. Basit sürüm e çağrı, hızlı sürüm ≈ log₂e çağrı yapar. Puanlama: fonksiyon 5, izleme 3, avantaj 2.
 > h bir kez hesaplanıp iki kez kullanılmalıdır.
 
 ? klasik
 İç içe listeleri düzleştiren özyinelemeli fonksiyonu yazınız. Bu problemin neden döngüyle yazılmasının zor olduğunu açıklayınız.
-= def duzlestir(L): s = []; for x in L: if isinstance(x, list): s += duzlestir(x) else: s.append(x); return s. [1, [2, [3, 4]], 5] → [1, 2, 3, 4, 5]. İç içelik derinliği önceden bilinmediği için sabit sayıda iç içe döngüyle yazılamaz; özyineleme her seviyede kendini çağırarak derinliğe uyum sağlar (döngüyle yazmak için açık bir yığın gerekir). Puanlama: fonksiyon 6, açıklama 4.
+=
+```python
+def duzlestir(L):
+    s = []
+    for x in L:
+        if isinstance(x, list):
+            s += duzlestir(x)
+        else:
+            s.append(x)
+    return s
+```
+[1, [2, [3, 4]], 5] → [1, 2, 3, 4, 5]. İç içelik derinliği önceden bilinmediği için sabit sayıda iç içe döngüyle yazılamaz; özyineleme her seviyede kendini çağırarak derinliğe uyum sağlar (döngüyle yazmak için açık bir yığın gerekir). Puanlama: fonksiyon 6, açıklama 4.
 > Ağaç ve iç içe veri yapılarında özyineleme en doğal yaklaşımdır.
 
 ? klasik
 Bir listedeki en büyük elemanı özyinelemeli bulan fonksiyonu yazınız; [3, 9, 2, 7] için çağrıları açıklayınız.
-= def enb(L): if len(L) == 1: return L[0]; m = enb(L[1:]); return L[0] if L[0] > m else m. enb([3, 9, 2, 7]) → enb([9, 2, 7]) → enb([2, 7]) → enb([7]) = 7; enb([2, 7]) = 7; enb([9, 2, 7]) = 9; enb([3, 9, 2, 7]) = 9. Puanlama: temel durum 3, özyineleme 4, izleme 3.
+=
+```python
+def enb(L):
+    if len(L) == 1:
+        return L[0]
+    m = enb(L[1:])
+    return L[0] if L[0] > m else m
+```
+enb([3, 9, 2, 7]) → enb([9, 2, 7]) → enb([2, 7]) → enb([7]) = 7; enb([2, 7]) = 7; enb([9, 2, 7]) = 9; enb([3, 9, 2, 7]) = 9. Puanlama: temel durum 3, özyineleme 4, izleme 3.
 > "İlk eleman ile geri kalanın en büyüğünü karşılaştır" fikri.
 
 ? klasik
 Bir string'in tüm permütasyonlarını üreten özyinelemeli fonksiyonu yazınız ve "abc" için sonuçları veriniz. n karakterli bir string için kaç permütasyon üretildiğini belirtiniz.
-= def perm(s): if len(s) <= 1: return [s]; sonuc = []; for i in range(len(s)): for p in perm(s[:i] + s[i+1:]): sonuc.append(s[i] + p); return sonuc. "abc" → abc, acb, bac, bca, cab, cba. n karakter için n! permütasyon. Puanlama: temel durum 2, özyineleme 5, sonuç 2, n! 1.
+=
+```python
+def perm(s):
+    if len(s) <= 1:
+        return [s]
+    sonuc = []
+    for i in range(len(s)):
+        for p in perm(s[:i] + s[i+1:]):
+            sonuc.append(s[i] + p)
+    return sonuc
+```
+"abc" → abc, acb, bac, bca, cab, cba. n karakter için n! permütasyon. Puanlama: temel durum 2, özyineleme 5, sonuç 2, n! 1.
 > itertools.permutations hazır olarak bulunur.
 
 ? klasik
@@ -325,7 +427,12 @@ def f(n):
         s += i * i
     return s
 ```
-= Fonksiyon 1² + … + n² toplamını hesaplar. def f(n): return 0 if n == 0 else n * n + f(n - 1). f(4) = 16 + 9 + 4 + 1 = 30. Puanlama: amaç 2, temel durum 3, özyineleme 3, sonuç 2.
+= Fonksiyon 1² + … + n² toplamını hesaplar.
+```python
+def f(n):
+    return 0 if n == 0 else n * n + f(n - 1)
+```
+f(4) = 16 + 9 + 4 + 1 = 30. Puanlama: amaç 2, temel durum 3, özyineleme 3, sonuç 2.
 > Döngünün başlangıç değeri temel durumun dönüş değeri olur.
 
 ? klasik
@@ -337,5 +444,12 @@ def f(n):
 
 ? klasik
 Bir sayıyı ikili (2 tabanında) string'e çeviren özyinelemeli ikili(n) fonksiyonunu yazınız ve ikili(45) değerini açıklayınız. Sonucu bin() ile doğrulayınız.
-= def ikili(n): if n < 2: return str(n); return ikili(n // 2) + str(n % 2). 45 → 22 → 11 → 5 → 2 → 1; kalanlar dönüşte sırayla eklenir: "101101". bin(45) = "0b101101". Puanlama: temel durum 3, özyineleme 4, sonuç ve doğrulama 3.
+=
+```python
+def ikili(n):
+    if n < 2:
+        return str(n)
+    return ikili(n // 2) + str(n % 2)
+```
+45 → 22 → 11 → 5 → 2 → 1; kalanlar dönüşte sırayla eklenir: "101101". bin(45) = "0b101101". Puanlama: temel durum 3, özyineleme 4, sonuç ve doğrulama 3.
 > Kalanların ters sırada birleşmesini özyineleme kendiliğinden sağlar.

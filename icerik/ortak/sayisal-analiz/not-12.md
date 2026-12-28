@@ -191,7 +191,7 @@ D ≈ (4(−0,934375) − (−1,0))/3 = (−3,7375 + 1)/3 = **−0,9125** (tam d
 
 **Örnek 2.** e^x, x = 1: D(0,1) = 2,7228146, D(0,05) = 2,7194146: {{neden: -}}
 
-D ≈ (4·2,7194146 − 2,7228146)/3 = **2,7182813**; gerçek 2,7182818. Hata 3×10⁻³'ten 5×10⁻⁷'ye inmiştir. {{neden: İki tahmini Richardson ekstrapolasyonuyla birleştirip gerçek değerle karşılaştır}}
+D ≈ (4·2,7194146 − 2,7228146)/3 = **2,7182813**; gerçek 2,7182818. Hata 1,1×10⁻³'ten 5×10⁻⁷'ye inmiştir. {{neden: İki tahmini Richardson ekstrapolasyonuyla birleştirip gerçek değerle karşılaştır}}
 
 Richardson ekstrapolasyonu gelecek hafta **Romberg integrasyonunun** temelini oluşturacaktır.
 

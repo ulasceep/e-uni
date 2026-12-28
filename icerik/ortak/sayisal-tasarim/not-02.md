@@ -85,7 +85,7 @@ uzlaşma kurallarını ara.
 **Örnek 8**: F = xy + x'z + yz' = xy + yz' + x'z. Uzlaşmadan (x'z ve yz' terimleriyle x'y eklenebilir) xy + x'y = y ⇒ y + x'z + yz' =
 y + x'z ⇒ **y + x'z**. {{neden: Terimlerin sırasını uzlaşma uygulanacak biçimde yeniden düzenle ¦ Uzlaşma terimini ekleyip y ortak paranteziyle sadeleştir ¦ Yutma kuralıyla y içeren gereksiz çarpım terimini at ¦ }}
 
-**Literal sayısı**: Örnek 1'de 7 literal (AB, A, B, C, B, B, C) → 3 literal (B, A, C).
+**Literal sayısı**: Örnek 1'de 8 literal (A, B, A, B, C, B, B, C) → 3 literal (B, A, C).
 
 ## 6. Doğruluk tablosuyla doğrulama
 

@@ -68,7 +68,18 @@ except bloğu yalnızca try bloğunda hata oluşmadığında çalışır.
 
 ? klasik
 Kullanıcıdan iki sayı alıp birinciyi ikinciye bölen ve sıfıra bölme ile geçersiz girişte uygun mesaj veren programı yazınız.
-= try: a = float(input()); b = float(input()); print(a / b) except ValueError: print("Lütfen sayı girin") except ZeroDivisionError: print("Sıfıra bölünemez"). Puanlama: try bloğu 3, iki except 3+3, mesajlar 1.
+=
+```python
+try:
+    a = float(input())
+    b = float(input())
+    print(a / b)
+except ValueError:
+    print("Lütfen sayı girin")
+except ZeroDivisionError:
+    print("Sıfıra bölünemez")
+```
+Puanlama: try bloğu 3, iki except 3+3, mesajlar 1.
 > Her hata türü için ayrı except yazılabilir.
 
 ? klasik
@@ -83,12 +94,31 @@ import math, from math import sqrt ve from math import sqrt as kok biçimlerini 
 
 ? klasik
 Bir zar atma simülasyonu yazınız: zarı 1000 kez atıp her yüzün kaç kez geldiğini bir listede sayınız.
-= import random; say = [0] * 7; for _ in range(1000): say[random.randint(1, 6)] += 1; for y in range(1, 7): print(y, say[y]). Her yüz yaklaşık 166 kez gelir. Puanlama: import 1, randint 3, sayma 4, yazdırma 2.
+=
+```python
+import random
+say = [0] * 7
+for _ in range(1000):
+    say[random.randint(1, 6)] += 1
+for y in range(1, 7):
+    print(y, say[y])
+```
+Her yüz yaklaşık 166 kez gelir. Puanlama: import 1, randint 3, sayma 4, yazdırma 2.
 > Rastgele sonuçlar her çalıştırmada farklıdır; random.seed ile sabitlenebilir.
 
 ? klasik
 Kullanıcıdan geçerli bir tam sayı girene kadar tekrar soran programı while True ve try/except ile yazınız.
-= while True: try: n = int(input("Sayı: ")); break except ValueError: print("Geçersiz, tekrar deneyin"). print("Girilen:", n). Puanlama: döngü 3, try/except 4, break 2, mesaj 1.
+=
+```python
+while True:
+    try:
+        n = int(input("Sayı: "))
+        break
+    except ValueError:
+        print("Geçersiz, tekrar deneyin")
+print("Girilen:", n)
+```
+Puanlama: döngü 3, try/except 4, break 2, mesaj 1.
 > break yalnızca dönüşüm başarılı olursa çalışır.
 
 ? klasik
@@ -199,27 +229,85 @@ def cevir(s):
 
 ? klasik
 Bir karekök fonksiyonu yazınız: negatif sayı verilirse raise ile ValueError("negatif olamaz") fırlatsın. Fonksiyonu −4 ile çağırıp hatayı yakalayarak mesajı yazdıran kodu yazınız.
-= def karekok(x): if x < 0: raise ValueError("negatif olamaz"); return math.sqrt(x). try: karekok(-4) except ValueError as e: print("Hata:", e) → "Hata: negatif olamaz". Puanlama: raise 4, try/except 4, çıktı 2.
+=
+```python
+def karekok(x):
+    if x < 0:
+        raise ValueError("negatif olamaz")
+    return math.sqrt(x)
+
+try:
+    karekok(-4)
+except ValueError as e:
+    print("Hata:", e)
+```
+→ "Hata: negatif olamaz". Puanlama: raise 4, try/except 4, çıktı 2.
 > Kendi fonksiyonlarımız da hatalı girdiyi hata fırlatarak bildirebilir.
 
 ? klasik
 Bir listedeki string'lerden yalnızca tam sayıya çevrilebilenleri toplayan kodu try/except ile yazınız. ["10", "x", "20", "3.5"] için sonucu veriniz.
-= s = 0; for t in L: try: s += int(t) except ValueError: pass. Sonuç: 30 ("x" ve "3.5" atlanır). Puanlama: döngü 2, try/except 5, pass 1, sonuç 2.
+=
+```python
+s = 0
+for t in L:
+    try:
+        s += int(t)
+    except ValueError:
+        pass
+```
+Sonuç: 30 ("x" ve "3.5" atlanır). Puanlama: döngü 2, try/except 5, pass 1, sonuç 2.
 > pass "hiçbir şey yapma" anlamına gelir.
 
 ? klasik
 Kendi modülünüzü yazınız: geometri.py dosyasında daire alanı ve çevresi fonksiyonları olsun; dosya doğrudan çalıştırılınca bir test yazdırsın, import edilince yazdırmasın. Başka bir dosyadan nasıl kullanılacağını gösteriniz.
-= geometri.py: import math; def alan(r): return math.pi * r ** 2; def cevre(r): return 2 * math.pi * r; if __name__ == "__main__": print(alan(1), cevre(1)). Kullanım: import geometri; print(geometri.alan(3)). Puanlama: fonksiyonlar 4, __name__ kontrolü 4, kullanım 2.
+= geometri.py:
+```python
+import math
+
+def alan(r):
+    return math.pi * r ** 2
+
+def cevre(r):
+    return 2 * math.pi * r
+
+if __name__ == "__main__":
+    print(alan(1), cevre(1))
+```
+Kullanım:
+```python
+import geometri
+print(geometri.alan(3))
+```
+Puanlama: fonksiyonlar 4, __name__ kontrolü 4, kullanım 2.
 > Bu yapı modülü hem kütüphane hem bağımsız program olarak kullanmayı sağlar.
 
 ? klasik
 Bir sözlükte anahtar arayan güvenli_getir(d, k) fonksiyonunu (a) try/except KeyError ile, (b) get ile yazınız. Anahtar yoksa "yok" döndürsün.
-= (a) def g1(d, k): try: return d[k] except KeyError: return "yok". (b) def g2(d, k): return d.get(k, "yok"). Puanlama: (a) 5, (b) 3, karşılaştırma 2.
+= (a)
+```python
+def g1(d, k):
+    try:
+        return d[k]
+    except KeyError:
+        return "yok"
+```
+(b)
+```python
+def g2(d, k):
+    return d.get(k, "yok")
+```
+Puanlama: (a) 5, (b) 3, karşılaştırma 2.
 > Python'da "önce dene, sonra hatayı yakala" (EAFP) yaygın bir yaklaşımdır.
 
 ? klasik
 random modülüyle 1–49 arasından tekrarsız 6 sayı seçen bir piyango programı yazınız ve sayıları sıralı yazdırınız. Neden randint ile 6 kez seçmenin doğru olmayabileceğini belirtiniz.
-= import random; sayilar = sorted(random.sample(range(1, 50), 6)); print(sayilar). randint ile 6 kez seçimde aynı sayı birden fazla gelebilir; sample tekrarsız seçim yapar. Puanlama: sample 4, range sınırı 2, sıralama 2, açıklama 2.
+=
+```python
+import random
+sayilar = sorted(random.sample(range(1, 50), 6))
+print(sayilar)
+```
+randint ile 6 kez seçimde aynı sayı birden fazla gelebilir; sample tekrarsız seçim yapar. Puanlama: sample 4, range sınırı 2, sıralama 2, açıklama 2.
 > Alternatif: küme kullanıp 6 eleman olana kadar randint ile eklemek.
 
 ## zor
@@ -306,17 +394,66 @@ Bir hata except bloğunda yakalanmazsa ne olur?
 
 ? klasik
 Kullanıcıdan alınan bir dosya adındaki sayıları satır satır okuyup toplayan; dosya yoksa ve geçersiz satır varsa uygun mesaj veren bir program yazınız (dosya işlemlerinin ayrıntısı gelecek hafta).
-= try: with open(ad) as f: toplam = 0; for i, satir in enumerate(f, 1): try: toplam += float(satir) except ValueError: print(f"{i}. satır geçersiz, atlandı"); print("Toplam:", toplam) except FileNotFoundError: print("Dosya bulunamadı"). Puanlama: FileNotFoundError 3, iç try/except 4, toplam 2, satır numarası 1.
+=
+```python
+try:
+    with open(ad) as f:
+        toplam = 0
+        for i, satir in enumerate(f, 1):
+            try:
+                toplam += float(satir)
+            except ValueError:
+                print(f"{i}. satır geçersiz, atlandı")
+        print("Toplam:", toplam)
+except FileNotFoundError:
+    print("Dosya bulunamadı")
+```
+Puanlama: FileNotFoundError 3, iç try/except 4, toplam 2, satır numarası 1.
 > İç içe try blokları farklı düzeydeki hataları ayrı ayrı ele alır.
 
 ? klasik
 Bir banka hesabından para çeken cek(bakiye, tutar) fonksiyonunu yazınız: tutar negatifse ValueError, bakiyeden büyükse ValueError("Yetersiz bakiye") fırlatsın; aksi hâlde yeni bakiyeyi döndürsün. 100 TL bakiyeden 150 ve −10 çekme denemelerini hatayı yakalayarak gösteriniz.
-= def cek(b, t): if t < 0: raise ValueError("Tutar negatif olamaz"); if t > b: raise ValueError("Yetersiz bakiye"); return b - t. for t in (150, -10): try: print(cek(100, t)) except ValueError as e: print("Hata:", e) → "Hata: Yetersiz bakiye", "Hata: Tutar negatif olamaz". Puanlama: iki raise 4, try/except 4, çıktılar 2.
+=
+```python
+def cek(b, t):
+    if t < 0:
+        raise ValueError("Tutar negatif olamaz")
+    if t > b:
+        raise ValueError("Yetersiz bakiye")
+    return b - t
+
+for t in (150, -10):
+    try:
+        print(cek(100, t))
+    except ValueError as e:
+        print("Hata:", e)
+```
+→ "Hata: Yetersiz bakiye", "Hata: Tutar negatif olamaz". Puanlama: iki raise 4, try/except 4, çıktılar 2.
 > raise, iş kurallarının ihlalini çağırana bildirmenin standart yoludur.
 
 ? klasik
 Bir sayı tahmin oyunu yazınız: program 1–100 arası rastgele bir sayı tutar; kullanıcı tahmin eder, program "büyük/küçük" ipucu verir; geçersiz girişte uyarır; bilinince deneme sayısını yazar.
-= import random; hedef = random.randint(1, 100); deneme = 0; while True: try: t = int(input("Tahmin: ")) except ValueError: print("Sayı girin"); continue; deneme += 1; if t < hedef: print("Daha büyük") elif t > hedef: print("Daha küçük") else: print(f"Bildiniz! {deneme} deneme"); break. Puanlama: randint 2, try/except + continue 3, ipuçları 3, sayaç ve bitiş 2.
+=
+```python
+import random
+hedef = random.randint(1, 100)
+deneme = 0
+while True:
+    try:
+        t = int(input("Tahmin: "))
+    except ValueError:
+        print("Sayı girin")
+        continue
+    deneme += 1
+    if t < hedef:
+        print("Daha büyük")
+    elif t > hedef:
+        print("Daha küçük")
+    else:
+        print(f"Bildiniz! {deneme} deneme")
+        break
+```
+Puanlama: randint 2, try/except + continue 3, ipuçları 3, sayaç ve bitiş 2.
 > İkili aramayla en fazla 7 denemede bulunabilir (2⁷ = 128 ≥ 100).
 
 ? klasik
@@ -347,14 +484,36 @@ Python'da hata yönetiminde iki yaklaşımı karşılaştırınız: "atlamadan �
 
 ? klasik
 Bir sınav notu girişi programı yazınız: kullanıcıdan 5 not alınsın; her not 0–100 arası tam sayı olmalı, değilse kendi tanımladığınız bir kontrolle raise ValueError ile reddedilip tekrar sorulsun; sonunda ortalama yazdırılsın.
-= def not_al(): while True: try: n = int(input()); if not 0 <= n <= 100: raise ValueError("0-100 arası olmalı"); return n except ValueError as e: print("Geçersiz:", e). notlar = [not_al() for _ in range(5)]; print(sum(notlar) / 5). Puanlama: aralık kontrolü ve raise 4, döngü/tekrar 3, liste ve ortalama 3.
+=
+```python
+def not_al():
+    while True:
+        try:
+            n = int(input())
+            if not 0 <= n <= 100:
+                raise ValueError("0-100 arası olmalı")
+            return n
+        except ValueError as e:
+            print("Geçersiz:", e)
+
+notlar = [not_al() for _ in range(5)]
+print(sum(notlar) / 5)
+```
+Puanlama: aralık kontrolü ve raise 4, döngü/tekrar 3, liste ve ortalama 3.
 > Aynı except bloğu hem int dönüşüm hatasını hem kendi fırlattığımız hatayı yakalar.
 
 ## kolay
 
 ? klasik
 math modülünü kullanarak kullanıcıdan alınan bir açının (derece) sinüs ve kosinüsünü 4 ondalıkla yazan programı yazınız. 30° için sonuçları veriniz.
-= import math; d = float(input()); r = math.radians(d); print(f"{math.sin(r):.4f} {math.cos(r):.4f}"). 30° → 0.5000 0.8660. Puanlama: radians dönüşümü 4, sin/cos 4, biçim 2.
+=
+```python
+import math
+d = float(input())
+r = math.radians(d)
+print(f"{math.sin(r):.4f} {math.cos(r):.4f}")
+```
+30° → 0.5000 0.8660. Puanlama: radians dönüşümü 4, sin/cos 4, biçim 2.
 > math'in trigonometri fonksiyonları radyan bekler.
 
 ## orta

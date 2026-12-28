@@ -68,7 +68,7 @@ x ekseni üzerinde q₁ = +2 µC x = 0'da, q₂ = −3 µC x = 0,3 m'de, q₃ = 
 > Yönler işaretlerden değil, itme/çekme durumundan belirlenirse hata azalır.
 
 ? klasik
-Bir yükün, sürtünme, dokunma ve etki (indüksiyon) yoluyla nasıl yüklenebileceğini açıklayınız. Pozitif yüklü bir çubukla nötr bir iletken küreyi etki yoluyla negatif yüklemenin adımlarını sıralayınız.
+Bir cismin sürtünme, dokunma ve etki (indüksiyon) yoluyla nasıl yüklenebileceğini açıklayınız. Pozitif yüklü bir çubukla nötr bir iletken küreyi etki yoluyla negatif yüklemenin adımlarını sıralayınız.
 = Sürtünme: iki farklı malzeme sürtülünce elektronlar birinden diğerine geçer; biri pozitif, diğeri negatif yüklenir. Dokunma: yüklü iletken nötr iletkene dokununca yük paylaşılır; aynı işaretli yüklenir. Etki: (1) Pozitif çubuk küreye yaklaştırılır (dokundurulmaz); serbest elektronlar çubuğa yakın tarafa toplanır. (2) Küre topraklanır; topraktan elektronlar küreye akar. (3) Çubuk yerinde dururken toprak bağlantısı kesilir. (4) Çubuk uzaklaştırılır; küre net negatif yüklü kalır ve yük yüzeye düzgün dağılır. Puanlama: üç yöntem 2'şer, adımlar 4.
 > Etkiyle yüklemede küre, çubuğun zıt işaretine yüklenir.
 

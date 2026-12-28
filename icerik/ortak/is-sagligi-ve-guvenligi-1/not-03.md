@@ -104,6 +104,10 @@ tehlike sınıfına göre belirler:
 | Tehlikeli | 12 saat | En az 2 yılda bir |
 | Çok tehlikeli | 16 saat | En az yılda bir |
 
+2 Nisan 2026'da yürürlüğe giren yeni yönetmelikle: işe başlama eğitimi en az 2 saattir, yüz yüze ve uygulamalı verilir, temel eğitim
+süresinden sayılmaz; temel eğitim işe girişten itibaren en geç üç ay içinde tamamlanır; tekrar eğitimi bütün tehlike sınıflarında
+en az 8 saattir.
+
 Eğitim konuları dört ana grupta toplanır:
 
 1. **Genel konular**: Çalışma mevzuatı ile ilgili bilgiler, çalışanların yasal hak ve sorumlulukları, işyeri temizliği ve düzeni,
@@ -113,7 +117,7 @@ Eğitim konuları dört ana grupta toplanır:
 3. **Teknik konular**: Kimyasal, fiziksel ve ergonomik risk etmenleri, elle kaldırma ve taşıma, parlama, patlama, yangın ve
    yangından korunma, iş ekipmanlarının güvenli kullanımı, ekranlı araçlarla çalışma, elektrik tehlikeleri, iş kazalarının
    sebepleri, güvenlik ve sağlık işaretleri, KKD kullanımı, tahliye ve kurtarma.
-4. **Diğer konular**: İşyerine ve işe özgü riskler.
+4. **İşe ve işyerine özgü riskler**: Yapılan işin ve işyerinin kendi tehlikeleri.
 
 **Örnek.** Tehlikeli sınıftaki bir fabrikada 1 Şubat 2025'te işe başlayan bir çalışanın İSG eğitimi en az 12 saat olmalıdır ve
 en geç iki yıl içinde, yani 2027 yılının Şubat ayına kadar tekrarlanmalıdır. Çalışan arada başka bir bölüme (iş değişikliği)

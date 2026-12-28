@@ -141,12 +141,12 @@ T(x, y, z) = (x + y, y + z) dönüşümünün B = {(1, 0, 0), (1, 1, 0), (1, 1, 
 
 ? klasik
 y = 2x doğrusuna göre yansımanın standart matrisini taban değişimiyle bulunuz.
-= Uygun taban B = {(1, 2), (−2, 1)}: T(1, 2) = (1, 2), T(−2, 1) = −(−2, 1) ⇒ [T]_B = D = diag(1, −1). P = [1 −2; 2 1], P⁻¹ = (1/5)[1 2; −2 1]. A = PDP⁻¹ = [1 2; 2 −1]·(1/5)[1 2; −2 1] = (1/5)[1 − 4  2 + 2; 2 + 2  4 − 1] = (1/5)[−3 4; 4 3]. Kontrol: A(1, 2) = (1/5)(−3 + 8, 4 + 6) = (1, 2) ✓. Puanlama: taban seçimi 3, D 2, A 4, kontrol 1. {{neden: Doğru boyunca sabit kalan ve dik yönde terslenen taban seç ¦ Taban vektörlerinin ölçek katsayılarını köşegene yaz ¦ B vektörlerini sütunlara yerleştirip matrisin tersini al ¦ Benzerlik formülüyle standart matrise geri dön ¦ Doğru üzerindeki vektörün sabit kaldığını doğrula}}
+= Uygun taban B = {(1, 2), (−2, 1)}: T(1, 2) = (1, 2), T(−2, 1) = −(−2, 1) ⇒ [T]_B = D = diag(1, −1). P = [1 −2; 2 1], P⁻¹ = (1/5)[1 2; −2 1]. A = PDP⁻¹ = [1 2; 2 −1]·(1/5)[1 2; −2 1] = (1/5)[1 − 4, 2 + 2; 2 + 2, 4 − 1] = (1/5)[−3 4; 4 3]. Kontrol: A(1, 2) = (1/5)(−3 + 8, 4 + 6) = (1, 2) ✓. Puanlama: taban seçimi 3, D 2, A 4, kontrol 1. {{neden: Doğru boyunca sabit kalan ve dik yönde terslenen taban seç ¦ Taban vektörlerinin ölçek katsayılarını köşegene yaz ¦ B vektörlerini sütunlara yerleştirip matrisin tersini al ¦ Benzerlik formülüyle standart matrise geri dön ¦ Doğru üzerindeki vektörün sabit kaldığını doğrula}}
 > Geometrik dönüşümlerde "doğal taban" seçmek hesabı çok kolaylaştırır.
 
 ? klasik
 A = [4 −2; 1 1] ve P = [1 2; 1 1] için P⁻¹AP'yi hesaplayınız. Sonucun köşegen olmasının nedenini P'nin sütunları ile açıklayınız.
-= P⁻¹ = (1/(1 − 2))[1 −2; −1 1] = [−1 2; 1 −1]. AP = [4 − 2  8 − 2; 1 + 1  2 + 1] = [2 6; 2 3]. P⁻¹AP = [−2 + 4  −6 + 6; 2 − 2  6 − 3] = [2 0; 0 3]. Neden: A(1, 1) = (2, 2) = 2(1, 1) ve A(2, 1) = (6, 3) = 3(2, 1); P'nin sütunları A'nın yalnızca ölçeklediği vektörlerdir. Puanlama: hesap 6, açıklama 4. {{neden: İki çarpı iki matris tersi kuralını P'ye uygula ¦ A matrisi ile P matrisini çarp ¦ AP çarpımını soldan P⁻¹ ile çarp}}
+= P⁻¹ = (1/(1 − 2))[1 −2; −1 1] = [−1 2; 1 −1]. AP = [4 − 2, 8 − 2; 1 + 1, 2 + 1] = [2 6; 2 3]. P⁻¹AP = [−2 + 4, −6 + 6; 2 − 2, 6 − 3] = [2 0; 0 3]. Neden: A(1, 1) = (2, 2) = 2(1, 1) ve A(2, 1) = (6, 3) = 3(2, 1); P'nin sütunları A'nın yalnızca ölçeklediği vektörlerdir. Puanlama: hesap 6, açıklama 4. {{neden: İki çarpı iki matris tersi kuralını P'ye uygula ¦ A matrisi ile P matrisini çarp ¦ AP çarpımını soldan P⁻¹ ile çarp}}
 > Bu vektörler özvektör, 2 ve 3 özdeğerdir.
 
 ? klasik
@@ -156,7 +156,7 @@ B = {(1, 1), (1, −1)} ve C = {(2, 1), (1, 1)} tabanları için P_{C←B}'yi [C
 
 ? klasik
 M = [3 1; 0 2] ve Q = [1 2; 1 3] için N = Q⁻¹MQ'yu hesaplayınız. M ile N'nin iz, determinant ve karakteristik polinomlarını karşılaştırınız.
-= Q⁻¹ = [3 −2; −1 1] (det Q = 1). MQ = [3 + 1  6 + 3; 2  6] = [4 9; 2 6]. N = [12 − 4  27 − 12; −4 + 2  −9 + 6] = [8 15; −2 −3]. İz: 3 + 2 = 5, 8 − 3 = 5 ✓. det: 6, −24 + 30 = 6 ✓. Karakteristik polinom: ikisi de λ² − 5λ + 6. Puanlama: N 6, karşılaştırma 4. {{neden: Determinant bir olduğundan Q'nun tersini doğrudan yaz ¦ M matrisi ile Q matrisini çarp ¦ MQ çarpımını soldan Q⁻¹ ile çarp ¦ Köşegen toplamlarının ve determinantların iki matriste eşit olduğunu doğrula}}
+= Q⁻¹ = [3 −2; −1 1] (det Q = 1). MQ = [3 + 1, 6 + 3; 2, 6] = [4 9; 2 6]. N = [12 − 4, 27 − 12; −4 + 2, −9 + 6] = [8 15; −2 −3]. İz: 3 + 2 = 5, 8 − 3 = 5 ✓. det: 6, −24 + 30 = 6 ✓. Karakteristik polinom: ikisi de λ² − 5λ + 6. Puanlama: N 6, karşılaştırma 4. {{neden: Determinant bir olduğundan Q'nun tersini doğrudan yaz ¦ M matrisi ile Q matrisini çarp ¦ MQ çarpımını soldan Q⁻¹ ile çarp ¦ Köşegen toplamlarının ve determinantların iki matriste eşit olduğunu doğrula}}
 > Benzer matrislerin özdeğerleri (2 ve 3) aynıdır.
 
 ## zor
@@ -219,7 +219,7 @@ A ~ B ise (a) Aᵏ ~ Bᵏ, (b) A tersinirse A⁻¹ ~ B⁻¹, (c) A − λI ~ B �
 ? klasik
 A = [1 2; 3 2] ve P = [2 1; 3 −1] için D = P⁻¹AP'yi hesaplayınız ve A¹⁰ = PD¹⁰P⁻¹ biçiminde yazınız (sayısal değerleri açmadan).
 = P⁻¹ = (1/(−2 − 3))[−1 −1; −3 2] = (1/5)[1 1; 3 −2]. A(2, 3) = (8, 12) = 4(2, 3); A(1, −1) = (−1, 1) = −1·(1, −1) ⇒ D = diag(4, −1). A¹⁰ = P diag(4¹⁰, 1) P⁻¹ = [2 1; 3 −1] diag(4¹⁰, 1) (1/5)[1 1; 3 −2]. Puanlama: P⁻¹ 2, D 5, kuvvet formülü 3. {{neden: İki çarpı iki matris tersi formülünü P'ye uygula ¦ A'yı P'nin ilk sütunuyla çarpıp ölçek katsayısını bul ¦ A'yı P'nin ikinci sütunuyla çarpıp ölçek katsayısını bul ¦ Bulunan ölçek katsayılarını köşegen matrise yerleştir ¦ Köşegen elemanların onuncu kuvvetini alıp benzerlik formülünde yaz}}
-> Açılırsa A¹⁰ = (1/5)[2·4¹⁰ + 3  2·4¹⁰ − 2; 3·4¹⁰ − 3  3·4¹⁰ + 2]; köşegenleştirme 13. haftada. {{neden: Üç matrisin çarpımını açarak kapalı biçimi yaz}}
+> Açılırsa A¹⁰ = (1/5)[2·4¹⁰ + 3, 2·4¹⁰ − 2; 3·4¹⁰ − 3, 3·4¹⁰ + 2]; köşegenleştirme 13. haftada. {{neden: Üç matrisin çarpımını açarak kapalı biçimi yaz}}
 
 ? klasik
 P₂'de D türev dönüşümünün B = {1, 1 + x, 1 + x + x²} tabanına göre matrisini bulunuz. Standart tabandaki matrisle benzer olduğunu P_{E←B} ile doğrulayınız.

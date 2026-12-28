@@ -80,8 +80,8 @@ birlikte İş Kanunu'nda İSG ile yakından ilişkili hükümler hâlâ bulunmak
 - **Çocuk ve genç işçiler**: On beş yaşını doldurmamış çocukların çalıştırılması yasaktır; ancak on dört yaşını doldurmuş ve
   zorunlu ilköğretimi tamamlamış çocuklar gelişmelerine ve okula devamlarına engel olmayacak hafif işlerde çalıştırılabilir
   (madde 71).
-- **Analık hâlinde çalışma**: Kadın işçilerin doğumdan önce sekiz ve doğumdan sonra sekiz hafta olmak üzere toplam on altı
-  haftalık süre için çalıştırılmamaları esastır; çoğul gebelikte doğumdan önceki süreye iki hafta eklenir (madde 74).
+- **Analık hâlinde çalışma**: Kadın işçilerin doğumdan önce sekiz ve doğumdan sonra on altı hafta olmak üzere toplam yirmi dört
+  haftalık süre için çalıştırılmamaları esastır (1 Mayıs 2026'da yürürlüğe giren 7578 sayılı Kanun ile; önceden toplam on altı haftaydı); çoğul gebelikte doğumdan önceki süreye iki hafta eklenir (madde 74).
 - **Eşit davranma** (madde 5) ve **işçinin haklı nedenle derhal fesih hakkı** (madde 24): İşin yapılması sırasında işçinin
   sağlığı veya yaşayışı için tehlikeli bir durum ortaya çıkarsa işçi sözleşmeyi bildirim süresini beklemeden feshedebilir.
 
@@ -94,7 +94,7 @@ birlikte İş Kanunu'nda İSG ile yakından ilişkili hükümler hâlâ bulunmak
   sebeple veya işin yürütüm şartları yüzünden uğradığı geçici veya sürekli hastalık, bedensel veya ruhsal engellilik hâlleri.
 - **Madde 21**: İş kazası ve meslek hastalığı, işverenin kastı veya sigortalıların sağlığını koruma ve iş güvenliği mevzuatına
   aykırı hareketi sonucu meydana gelmişse, Kurum'un sigortalıya yaptığı ödemeler işverenden tahsil edilir (**rücu**). Bu hüküm
-  İSG önlemlerinin almamasının işverene ağır mali sonuçları olduğunu gösterir.
+  İSG önlemlerinin alınmamasının işverene ağır mali sonuçları olduğunu gösterir.
 
 Bu kanunun sağladığı haklar (geçici iş göremezlik ödeneği, sürekli iş göremezlik geliri, ölüm hâlinde hak sahiplerine gelir
 vb.) **tazmin edici** niteliktedir; yani olay olduktan sonra devreye girer.
@@ -203,7 +203,7 @@ Başlıca düzenlemeler şunlardır:
 **Ekipman, işaret ve sektörle ilgili olanlar**
 
 - Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik
-- Güvenlik ve Sağlık İşaretleri Yönetmeliği
+- Sağlık ve Güvenlik İşaretleri Yönetmeliği
 - İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği
 - İşyeri Bina ve Eklentilerinde Alınacak Sağlık ve Güvenlik Önlemlerine İlişkin Yönetmelik
 - Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği

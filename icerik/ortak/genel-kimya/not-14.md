@@ -31,10 +31,10 @@ aA + bB → ürünler tepkimesi için **hız = −(1/a)Δ[A]/Δt**. Birimi M/s'd
 **Birinci derece tepkimeler:**
 - Hız = k[A] ⇒ **ln[A] = ln[A]₀ − kt** (ln[A]–t grafiği doğrudur).
 - **Yarılanma süresi t½ = ln 2/k = 0,693/k**. Başlangıç derişiminden bağımsızdır.
-- Örnek: N₂O₅'in ayrışmasında k = 6,2 × 10⁻⁴ s⁻¹ ⇒ t½ = **1118 s** (≈ 18,6 dk). 30 dakika sonra kalan kesir {{neden:  ¦ Birinci derece yarılanma süresi bağıntısında hız sabitini yerine koy}}
-  e^(−6,2 × 10⁻⁴ × 1800) = **0,328** olur.
+- Örnek: N₂O₅'in ayrışmasında k = 6,2 × 10⁻⁴ s⁻¹ ⇒ t½ = **1118 s** (≈ 18,6 dk). 30 dakika sonra kalan kesir
+  e^(−6,2 × 10⁻⁴ × 1800) = **0,328** olur. {{neden:  ¦ Birinci derece yarılanma süresi bağıntısında hız sabitini yerine koy ¦ Süreyi saniyeye çevirip üstel azalma bağıntısında yerine koy}}
 - **Radyoaktif bozunma** da birinci derecedir.
-  Örnek (¹⁴C, t½ = 5730 yıl): ¹⁴C'nin %60'ı kalmışsa yaş t = 5730 × ln(1/0,60)/ln 2 ≈ **4220 yıl** olur. {{neden: Birinci derece bozunma denkleminde yarılanma süresiyle yaşı çek}}
+  Örnek (¹⁴C, t½ = 5730 yıl): ¹⁴C'nin %60'ı kalmışsa yaş t = 5730 × ln(1/0,60)/ln 2 ≈ **4220 yıl** olur.
 
 **İkinci derece tepkimeler** (hız = k[A]²):
 - **1/[A] = 1/[A]₀ + kt**. {{neden: -}}

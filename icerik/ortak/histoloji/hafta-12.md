@@ -179,7 +179,15 @@ Osteoporozda temel histolojik bozukluk, organik osteoidin sentezlenmesine karş�
 
 ? klasik
 Kuru ağırlığı 300 g olan bir kemikte inorganik bileşenin %65, organik bileşenin %35 ve organik bileşenin %90'ının tip I kollajen olduğu kabul edilmektedir. İnorganik kısım, organik kısım, tip I kollajen ve kollajen dışı organik bileşenlerin kütlelerini adım adım hesaplayınız. Bu kemik yüksek ısıda yakılırsa hangi bileşen kaybolur ve kemiğin mekanik özelliği nasıl değişir?
-= Hesaplama: 1. İnorganik kısım = 300 g × 0,65 = 195 g. 2. Organik kısım = 300 g × 0,35 = 105 g. 3. Tip I kollajen = 105 g × 0,90 = 94,5 g. 4. Kollajen dışı organik bileşenler (proteoglikan ve glikoproteinler) = 105 g × 0,10 = 10,5 g (Sağlama: 195 + 94,5 + 10,5 = 300 g). Yakma sonucu: Organik kısım (başlıca 94,5 g tip I kollajen) yanarak yok olur, geriye 195 g inorganik mineral kalır; kemik gerilme dayanımını kaybettiği için sert ama çok kırılgan hale gelir ve hafif darbede tebeşir gibi ufalanır. Puanlama: Dört doğru sayısal sonuç 6 puan (her biri 1,5 puan), yakma sonucu kaybolan bileşen ve mekanik etki 4 puan. {{neden: Kuru kemik ağırlığını inorganik bileşen oranıyla çarp ¦ Kuru kemik ağırlığını organik bileşen oranıyla çarp ¦ Organik kısım kütlesini tip I kollajen oranıyla çarp}}
+=
+```tahta
+Kuru kemik ağırlığını inorganik oranla çarp :: İnorganik kısım = 300 g × 0,65 = 195 g
+Kuru kemik ağırlığını organik oranla çarp :: Organik kısım = 300 g × 0,35 = 105 g
+Organik kısmı tip I kollajen oranıyla çarp :: Tip I kollajen = 105 g × 0,90 = 94,5 g
+Kalan %10 kollajen dışı organik bileşenlerdir (proteoglikan ve glikoproteinler) :: 105 g × 0,10 = 10,5 g
+Parçaları toplayarak sağlama yap :: 195 + 94,5 + 10,5 = 300 g
+```
+Yakma sonucu: Organik kısım (başlıca 94,5 g tip I kollajen) yanarak yok olur, geriye 195 g inorganik mineral kalır; kemik gerilme dayanımını kaybettiği için sert ama çok kırılgan hale gelir ve hafif darbede tebeşir gibi ufalanır. Puanlama: Dört doğru sayısal sonuç 6 puan (her biri 1,5 puan), yakma sonucu kaybolan bileşen ve mekanik etki 4 puan.
 > Sayısal adımların doğrulanması ve organik kollajenin gerilme dayanımındaki rolünün yakma deneyiyle ilişkilendirilmesi beklenir.
 
 ? klasik

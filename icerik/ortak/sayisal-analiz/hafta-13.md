@@ -163,7 +163,7 @@ Romberg integrasyonunun ikinci sütunu (O(h⁴)), aynı noktalar kullanılarak e
 > Tek uygulamalı yamuk aynı integral için 0,1728 (%89,5 hata) vermişti.
 
 ? klasik
-Aynı polinom integrali (f(0) = 0,2; f(0,2) = 1,288; f(0,4) = 2,456; f(0,6) = 3,464; f(0,8) = 0,232) için bileşik Simpson 1/3 kuralını n = 4 ile uygulayınız (6 ondalık) ve yüzde hatayı bulunuz.
+f(0) = 0,2; f(0,2) = 1,288; f(0,4) = 2,456; f(0,6) = 3,464; f(0,8) = 0,232 değerleriyle ∫₀^0,8 f(x) dx için bileşik Simpson 1/3 kuralını n = 4 ile uygulayınız (6 ondalık) ve gerçek değer 1,640533'e göre yüzde hatayı bulunuz.
 = h = 0,2: (0,2/3)[0,2 + 4(1,288 + 3,464) + 2·2,456 + 0,232] = (0,2/3)(24,352) = **1,623467**.
 = Hata 1,640533 − 1,623467 = 0,017067 (%1,04). Puanlama: katsayılar 2, hesap 2, hata 1. {{neden: Verilen fonksiyon değerlerini bileşik Simpson 1/3 kuralında yerine koy ¦ Gerçek değerden yaklaşık sonucu çıkararak mutlak ve yüzde hatayı bul}}
 > Aynı beş noktayla yamuk %9,5 hata vermiştir.
@@ -246,7 +246,7 @@ Bileşik yamukla hesaplanan iki değer T(h) = 1,0688 ve T(h/2) = 1,4848 ise T(h/
 > x = 0'da integrand tanımsızdır; uç noktaları kullanmayan açık formüller (Gauss, orta nokta) uygulanabilir. Yakınsama yine de yavaştır; x = t² dönüşümü daha iyidir.
 
 ? dy
-n noktalı Gauss–Legendre formülü, n + 1 noktalı Newton–Cotes formülünden her zaman daha az fonksiyon değerlendirmesiyle aynı polinom derecesini tam integre eder.
+n noktalı Gauss–Legendre formülünün tam integre ettiği polinom derecesi, n + 1 noktalı kapalı Newton–Cotes formülününkinden hiçbir zaman düşük değildir.
 = doğru
 > n noktalı Gauss 2n − 1 dereceye kadar tamdır; Newton–Cotes ile aynı dereceye ulaşmak için yaklaşık 2n nokta gerekir.
 

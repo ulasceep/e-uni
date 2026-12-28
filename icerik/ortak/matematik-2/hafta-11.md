@@ -229,7 +229,7 @@ f(x, y) = 2x³ + xy² + 5x² + y² fonksiyonunun tüm kritik noktalarını bulup
 ? klasik
 f(x, y, z) = xyz fonksiyonunun x + y + z = 6 ve x − y + z = 2 kısıtları altındaki ekstremum adaylarını iki Lagrange çarpanıyla bulunuz.
 = ∇f = λ∇g + μ∇h: yz = λ + μ, xz = λ − μ, xy = λ + μ. Birinci ve üçüncüden yz = xy ⇒ y(z − x) = 0. Kısıtlardan: toplayınca 2x + 2z = 8 ⇒ x + z = 4; çıkarınca 2y = 4 ⇒ y = 2 ⇒ z = x. x + z = 4 ⇒ x = z = 2 ⇒ aday (2, 2, 2), f = 8. Kısıt kümesi bir doğrudur (x = t, y = 2, z = 4 − t) ⇒ f = 2t(4 − t), t = 2'de maksimum 8; minimum yoktur (t → ±∞'da f → −∞). Puanlama: kurulum 3, çözüm 4, doğrulama ve yorum 3. {{neden: İki kısıtlı Lagrange koşulunu kurup eşit sağ tarafları eşitle ¦ Terimleri tek tarafa toplayıp y parantezine al ¦ İki kısıt denklemini taraf tarafa toplayıp y'yi yok et ¦ İki tarafı sadeleştir ¦ Kısıt denklemlerini çıkarıp x ve z'yi yok et ¦  ¦ y sıfır olmadığından diğer çarpanı sıfıra eşitle ¦ Eşitliği toplam denkleminde yerine koy ¦ Bulunan noktayı amaç fonksiyonunda yerine yaz ¦ Kesişim doğrusunu t parametresiyle yaz ¦ Parametrik ifadeyi fonksiyona yazıp parabolün davranışını incele}}
-> İki kısıtın kesişimi doğru gibi sınırsız bir küme olduğunda Lagrange adayı yalnızca bir yerel ekstremumdur.
+> İki kısıtın kesişimi doğru gibi sınırsız bir küme olduğunda mutlak ekstremumlardan biri bulunmayabilir; burada 8 mutlak maksimumdur, minimum yoktur.
 
 ? klasik
 Bir firma iki ürün üretmektedir; kârı K(x, y) = 4x + 6y − x² − y² + xy (bin TL) ile verilir. (a) Kısıtsız en büyük kârı bulunuz. (b) Üretim kapasitesi x + y = 8 ile sınırlıysa en büyük kârı Lagrange ile bulunuz ve λ'yı yorumlayınız.

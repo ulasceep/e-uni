@@ -47,10 +47,12 @@ P(|X̄ − μ| < E) ≥ 0,95 ⇒ 1,96σ/√n ≤ E ⇒ **n ≥ (1,96σ/E)²**.
 
 ## 6. t, ki-kare ve F dağılımları (giriş)
 
-- **t dağılımı**: anakütle normal, σ bilinmiyor ⇒ **T = (X̄ − μ)/(S/√n) ~ t(n − 1)**. Normale benzer ama kuyrukları daha kalın; {{neden:  ¦ Bilinmeyen σ yerine örneklem standart sapması S'yi koy}}
-  n büyüdükçe N(0, 1)'e yaklaşır. t₀,₀₂₅;₉ = 2,262, t₀,₀₂₅;₂₄ = 2,064 (z₀,₀₂₅ = 1,96).
+- **t dağılımı**: anakütle normal, σ bilinmiyor ⇒ **T = (X̄ − μ)/(S/√n) ~ t(n − 1)**. Normale benzer ama kuyrukları daha kalın;
+  n büyüdükçe N(0, 1)'e yaklaşır. t₀,₀₂₅;₉ = 2,262, t₀,₀₂₅;₂₄ = 2,064 (z₀,₀₂₅ = 1,96). {{neden:  ¦ Bilinmeyen σ yerine örneklem standart sapması S'yi koy}}
 - **Ki-kare**: **(n − 1)S²/σ² ~ χ²(n − 1)** (normal anakütle). Sağa çarpık, pozitif. χ²₀,₀₂₅;₉ = 19,023, χ²₀,₉₇₅;₉ = 2,700.
 - **F dağılımı**: iki örneklem varyansının oranı (S₁²/σ₁²)/(S₂²/σ₂²) ~ F(n₁ − 1, n₂ − 1).
+
+- Küçük anakütleden (N) iadesiz çekişte SH = (σ/√n)·√((N − n)/(N − 1)). {{neden: -}}
 
 ## Sınavda nasıl çıkar?
 

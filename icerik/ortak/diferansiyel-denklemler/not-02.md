@@ -147,6 +147,7 @@ Soldaki kesri böl: pay, paydadan 1 fazladır :: (1 + 1/(u − 1)) du = dx
 İntegral al :: u + ln|u − 1| = x + C
 u yerine x − y yaz :: x − y + ln|x − y − 1| = x + C
 Sonuç: x'ler sadeleşir; y yalnız bırakılamaz, kapalı çözümdür :: ln|x − y − 1| − y = C
+Kayıp çözüm: u − 1 ile böldük; u = 1 de çözümdür, cevaba ayrıca yazılır :: y = x − 1
 ```
 
 

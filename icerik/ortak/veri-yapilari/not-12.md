@@ -106,7 +106,7 @@ Bir hücreyi doğrudan boşaltmak, o hücreden geçen yoklama zincirlerini **kop
 | İşlem | Hash (ortalama) | Hash (en kötü) | Dengeli BST |
 |---|---|---|---|
 | Ekleme / arama / silme | **O(1)** | O(n) (hepsi çakışırsa) | O(log n) |
-| Sıralı gezinme, en küçük, aralık | **Desteklemez** (O(n log n)) | | O(n), O(log n) |
+| Sıralı gezinme, en küçük, aralık | **Desteklemez** (sıralı gezinme O(n log n), en küçük O(n)) | | O(n), O(log n) |
 
 Hash tablosu, sıra gerekmeyen anahtar-değer erişimi için en hızlı yapıdır; sıra gerektiren sorgularda BST tercih edilir.
 

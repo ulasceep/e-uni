@@ -38,7 +38,7 @@ Yakınsak dizilerde toplam, fark, çarpım, bölüm (payda limiti ≠ 0), sabitl
 
 | Limit | Değer |
 |---|---|
-| rⁿ | 0 (|r| < 1), 1 (r = 1), ıraksak (r > 1 veya r ≤ −1) |
+| rⁿ | 0 (\|r\| < 1), 1 (r = 1), ıraksak (r > 1 veya r ≤ −1) |
 | n^(1/n) | 1 |
 | c^(1/n), c > 0 | 1 |
 | (1 + x/n)ⁿ | eˣ |

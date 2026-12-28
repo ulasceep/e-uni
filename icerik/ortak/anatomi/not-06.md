@@ -116,7 +116,7 @@ Trakea, karina düzeyinde sağ ve sol ana bronşa ayrılır:
 
 Klinik bağlantı: Sağ ana bronşun **daha kısa, geniş ve dik** olması nedeniyle:
 
-- **Yutulan yabancı cisimler ve aspire edilen içerik çoğunlukla sağ ana bronşa** ve sağ akciğerin alt kısımlarına gider. Aspirasyon pnömonisi sağ akciğerde daha sık görülür.
+- **Solunum yoluna kaçan yabancı cisimler ve aspire edilen içerik çoğunlukla sağ ana bronşa** ve sağ akciğerin alt kısımlarına gider. Aspirasyon pnömonisi sağ akciğerde daha sık görülür.
 - **Endotrakeal tüp gereğinden derine itilirse** çoğunlukla sağ ana bronşa girer; bu durumda yalnızca sağ akciğer havalanır, sol akciğerde solunum sesleri azalır veya kaybolur. Bu yüzden entübasyon sonrası **her iki akciğer** dinlenerek solunum seslerinin eşit olduğu doğrulanır, göğsün iki tarafının eşit kalktığı gözlenir ve tüpün dudak hizasındaki derinliği kaydedilir.
 - Aspirasyon sondası çoğunlukla sağ bronşa ilerler.
 

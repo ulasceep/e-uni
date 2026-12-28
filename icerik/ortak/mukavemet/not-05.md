@@ -11,13 +11,13 @@ ilişkisi φ = TL/(GJ)**.
 
 - **İki ucu ankastre mil, ara noktada T₀**: A'dan a, B'den b uzaklıkta. Denge: T_A + T_B = T₀. Uygunluk: C'nin dönmesi
   iki taraftan aynı ⇒ T_Aa/(GJ) = T_Bb/(GJ) (aynı kesit) ⇒ **T_A = T₀b/L, T_B = T₀a/L**.
-  Örnek: T₀ = 3 kN·m, a = 0,4 m, b = 0,6 m ⇒ T_A = 1,8 kN·m, T_B = 1,2 kN·m. {{neden:  ¦ Uygulama noktasındaki dönme açısını iki mesnetten eşit yaz ¦ Moment dengesi ve açı eşitliğini birlikte çözerek tepkileri çıkar ¦  ¦ Verilen değerleri bulunan mesnet tepkisi formüllerine yerleştir}}
+  Örnek: T₀ = 3 kN·m, a = 0,4 m, b = 0,6 m ⇒ T_A = 1,8 kN·m, T_B = 1,2 kN·m. {{neden: Mildeki dış ve tepki momentlerini dengele ¦ Uygulama noktasındaki dönme açısını iki mesnetten eşit yaz ¦ Dönme açısını her iki parça için formülle ifade et ¦ Moment dengesi ve açı eşitliğini birlikte çözerek tepkileri çıkar ¦  ¦ Verilen değerleri bulunan mesnet tepkisi formüllerine yerleştir}}
 - Kesitler farklıysa: T_A/T_B = (J_A/a)/(J_B/b), yani **burulma rijitliği k = GJ/L** ile orantılı paylaşım.
   Örnek: AC (d = 50 mm, 0,5 m), CB (d = 40 mm, 0,5 m), T₀ = 4 kN·m ⇒ T_A ≈ 2,84, T_B ≈ 1,16 kN·m; τ_AC ≈ 116 MPa,
   τ_CB ≈ 92 MPa. {{neden:  ¦ Moment dengesi ve dönme açısı eşitliğinden mesnet tepkilerini çöz ¦ Bulunan bölge momentlerini her kesitin burulma formülüne yerleştir}}
 - **Kompozit mil** (iç çekirdek + dış boru, birbirine kaynaklı): iki eleman aynı açıyla döner ⇒ T_i = T·(G_iJ_i)/Σ(GJ).
   Örnek: çelik çekirdek d = 40 mm (G = 80 GPa) + Al boru 60/40 mm (G = 28 GPa), T = 3 kN·m ⇒ T_s ≈ 1,24 kN·m
-  (τ ≈ 98,6 MPa), T_a ≈ 1,76 kN·m (τ ≈ 51,8 MPa). {{neden:  ¦ Eşit dönme açısı koşuluyla toplam momenti GJ oranında paylaştır}}
+  (τ ≈ 98,6 MPa), T_a ≈ 1,76 kN·m (τ ≈ 51,8 MPa). {{neden: Eşit dönme açısı koşuluyla toplam momenti GJ oranında paylaştır ¦  ¦ Her parçanın GJ değerini bulup paylaşım formülünde yerine koy}}
 
 ## 2. Burulmada gerilme yığılması
 
@@ -45,8 +45,8 @@ Kapalı bir boru kesitinde (dairesel olması gerekmez) cidar boyunca **kayma ak�
 - **q = T/(2A_m)**, **τ = T/(2tA_m)** (A_m: cidar **orta çizgisinin** çevrelediği alan)
 - En büyük gerilme cidarın **en ince** olduğu yerdedir.
 - Dönme açısı: **φ = (TL/(4A_m²G))·∮ds/t** (sabit t için ∮ds/t = s/t, s: orta çizgi çevresi).
-- Örnek: orta çizgi boyutları 100 × 60 mm, t = 4 mm, T = 2 kN·m ⇒ A_m = 6000 mm², q ≈ 166,7 N/mm, τ ≈ **41,7 MPa**; {{neden:  ¦ Orta çizgi alanından Bredt formülüyle kayma akışını ve gerilmeyi bul}}
-  L = 1 m, G = 80 GPa ⇒ φ ≈ 0,0139 rad. {{neden:  ¦ İnce cidarlı kapalı kesit dönme açısı bağıntısına değerleri yerleştir}}
+- Örnek: orta çizgi boyutları 100 × 60 mm, t = 4 mm, T = 2 kN·m ⇒ A_m = 6000 mm², q ≈ 166,7 N/mm, τ ≈ **41,7 MPa**;
+  L = 1 m, G = 80 GPa ⇒ φ ≈ 0,0139 rad. {{neden:  ¦ Orta çizgi alanından Bredt formülüyle kayma akışını ve gerilmeyi bul ¦  ¦ İnce cidarlı kapalı kesit dönme açısı bağıntısına değerleri yerleştir}}
 - Dairesel ince boruya uygulanınca kesin çözüme yakın sonuç verir (cidar inceldikçe fark azalır).
 - Kapalı kesit, aynı malzemeyle yapılmış **yarıklı (açık)** kesitten burulmada **çok daha rijit ve dayanımlıdır**.
 

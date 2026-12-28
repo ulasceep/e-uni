@@ -185,7 +185,7 @@ Tümevarımla ispatlayınız: her n ≥ 0 için n³ + 2n, 3'e bölünür.
 
 ? klasik
 Tümevarımla ispatlayınız: n ≥ 5 için 2ⁿ > n². Taban değerinin neden 5 seçildiğini açıklayınız.
-= n = 2, 3, 4 için 4 = 4, 8 < 9, 16 = 16 olduğundan önerme sağlanmaz; ilk sağlanan 5'tir (32 > 25). Hipotez: 2ᵏ > k² (k ≥ 5). Adım: 2ᵏ⁺¹ = 2 · 2ᵏ > 2k². 2k² ≥ (k + 1)² ⇔ k² − 2k − 1 ≥ 0 ⇔ (k − 1)² ≥ 2, k ≥ 3 için doğru. Dolayısıyla 2ᵏ⁺¹ > (k + 1)² ✓. ∎ Puanlama: taban seçimi 3, hipotez 1, adım 5, sonuç 1. {{neden: Küçük değerleri deneyerek önermenin sağlanmadığını göster ¦ Önermenin sağlandığı ilk taban değerini doğrula ¦ Önermenin k için doğru olduğunu varsay ¦ Üssü ayırıp tümevarım hipotezini eşitsizliğe uygula ¦ Gerekli eşitsizliği tam kareye tamamlayarak doğruluğunu göster ¦ İki eşitsizliği geçişlilikle birleştirerek ispatı tamamla}}
+= n = 0 ve 1 için doğrudur, ancak n = 2, 3, 4 için 4 = 4, 8 < 9, 16 = 16 olduğundan önerme sağlanmaz; bu noktadan sonra kesintisiz sağlandığı ilk değer 5'tir (32 > 25). Hipotez: 2ᵏ > k² (k ≥ 5). Adım: 2ᵏ⁺¹ = 2 · 2ᵏ > 2k². 2k² ≥ (k + 1)² ⇔ k² − 2k − 1 ≥ 0 ⇔ (k − 1)² ≥ 2, k ≥ 3 için doğru. Dolayısıyla 2ᵏ⁺¹ > (k + 1)² ✓. ∎ Puanlama: taban seçimi 3, hipotez 1, adım 5, sonuç 1. {{neden: Önermenin k için doğru olduğunu varsay ¦ Üssü ayırıp tümevarım hipotezini eşitsizliğe uygula ¦ Gerekli eşitsizliği tam kareye tamamlayarak doğruluğunu göster ¦ İki eşitsizliği geçişlilikle birleştirerek ispatı tamamla}}
 > Eşitsizlik ispatlarında ara bir eşitsizlik (2k² ≥ (k + 1)²) ayrıca gösterilir.
 
 ? klasik

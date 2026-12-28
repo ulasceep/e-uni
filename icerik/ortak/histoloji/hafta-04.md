@@ -124,7 +124,7 @@ Kandaki LDL kolesterolün hücreye alınmasını sağlayan mekanizma hangisidir?
 - Fagositoz
 - Basit difüzyon
 - Ekzositoz
-> LDL zardaki özgül reseptörlere bağlanır ve klatrin kaplı veziküllerle hücreye alınır. Fagositoz büyük partiküllerin psödopodlarla yutulmasıdır ve seçici reseptör-ligant bağlanmasına dayanmaz.
+> LDL zardaki özgül reseptörlere bağlanır ve klatrin kaplı veziküllerle hücreye alınır. Fagositoz bakteri, hücre artığı gibi büyük partiküllerin psödopodlarla yutulmasıdır; LDL gibi küçük parçacıkların alınma yolu değildir.
 
 ? coktan
 Aşağıdakilerden hangisi çekirdek porlarından sitoplazmaya doğru taşınır?

@@ -68,12 +68,28 @@ Her özyinelemeli fonksiyon döngü kullanılarak da yazılabilir.
 
 ? klasik
 n'inci faktöriyeli hesaplayan özyinelemeli fonksiyonu yazınız. fakt(4) çağrısının çağrı ve dönüş adımlarını gösteriniz.
-= long fakt(int n) { if (n <= 1) return 1; return n * fakt(n - 1); } fakt(4) = 4 · fakt(3) → 3 · fakt(2) → 2 · fakt(1) → 1 (temel durum); dönüş: fakt(2) = 2, fakt(3) = 6, fakt(4) = 24. Puanlama: fonksiyon 5, izleme 5.
+=
+```c
+long fakt(int n) {
+    if (n <= 1)
+        return 1;
+    return n * fakt(n - 1);
+}
+```
+fakt(4) = 4 · fakt(3) → 3 · fakt(2) → 2 · fakt(1) → 1 (temel durum); dönüş: fakt(2) = 2, fakt(3) = 6, fakt(4) = 24. Puanlama: fonksiyon 5, izleme 5.
 > Önce çağrılar derinleşir, sonra sonuçlar geriye doğru hesaplanır.
 
 ? klasik
 1'den n'e kadar sayıların toplamını özyinelemeli olarak hesaplayan fonksiyonu yazınız ve temel durumunu belirtiniz.
-= int topla(int n) { if (n == 0) return 0; return n + topla(n - 1); } Temel durum: n = 0 için 0 döndürmek. topla(5) = 15. Puanlama: temel durum 4, özyineleme 4, örnek 2.
+=
+```c
+int topla(int n) {
+    if (n == 0)
+        return 0;
+    return n + topla(n - 1);
+}
+```
+Temel durum: n = 0 için 0 döndürmek. topla(5) = 15. Puanlama: temel durum 4, özyineleme 4, örnek 2.
 > Aynı sonuç n(n + 1)/2 formülüyle tek adımda bulunur.
 
 ? klasik
@@ -83,7 +99,15 @@ n'inci faktöriyeli hesaplayan özyinelemeli fonksiyonu yazınız. fakt(4) çağ
 
 ? klasik
 Bir tabanın tam sayı kuvvetini (bᵉ, e ≥ 0) hesaplayan özyinelemeli fonksiyonu yazınız. us(3, 4) değerini adımlarıyla bulunuz.
-= int us(int b, int e) { if (e == 0) return 1; return b * us(b, e - 1); } us(3, 4) = 3 · us(3, 3) = 3 · 3 · us(3, 2) = … = 3 · 3 · 3 · 3 · 1 = 81. Puanlama: fonksiyon 6, adımlar 3, sonuç 1.
+=
+```c
+int us(int b, int e) {
+    if (e == 0)
+        return 1;
+    return b * us(b, e - 1);
+}
+```
+us(3, 4) = 3 · us(3, 3) = 3 · 3 · us(3, 2) = … = 3 · 3 · 3 · 3 · 1 = 81. Puanlama: fonksiyon 6, adımlar 3, sonuç 1.
 > b⁰ = 1 olduğu için temel durum e = 0'dır.
 
 ? klasik
@@ -97,7 +121,15 @@ void ileri(int n) { if (n == 0) return; ileri(n - 1); printf("%d ", n); }
 
 ? klasik
 Bir sayının basamakları toplamını bulan özyinelemeli fonksiyonu yazınız ve bt(4721) değerini adımlarıyla bulunuz.
-= int bt(int n) { if (n < 10) return n; return n % 10 + bt(n / 10); } bt(4721) = 1 + bt(472) = 1 + 2 + bt(47) = 1 + 2 + 7 + bt(4) = 1 + 2 + 7 + 4 = 14. Puanlama: fonksiyon 6, adımlar 3, sonuç 1.
+=
+```c
+int bt(int n) {
+    if (n < 10)
+        return n;
+    return n % 10 + bt(n / 10);
+}
+```
+bt(4721) = 1 + bt(472) = 1 + 2 + bt(47) = 1 + 2 + 7 + bt(4) = 1 + 2 + 7 + 4 = 14. Puanlama: fonksiyon 6, adımlar 3, sonuç 1.
 > Tek basamaklı sayı temel durumdur.
 
 ## orta
@@ -173,17 +205,51 @@ void yaz(int n) {
 
 ? klasik
 Öklid algoritmasını özyinelemeli olarak yazınız ve ebob(252, 105) çağrısını adım adım izleyiniz.
-= int ebob(int a, int b) { if (b == 0) return a; return ebob(b, a % b); } ebob(252, 105) → ebob(105, 42) → ebob(42, 21) → ebob(21, 0) → 21. Puanlama: fonksiyon 5, izleme 4, sonuç 1.
+=
+```c
+int ebob(int a, int b) {
+    if (b == 0)
+        return a;
+    return ebob(b, a % b);
+}
+```
+ebob(252, 105) → ebob(105, 42) → ebob(42, 21) → ebob(21, 0) → 21. Puanlama: fonksiyon 5, izleme 4, sonuç 1.
 > Son çağrının sonucu doğrudan yukarı aktarıldığı için bu bir kuyruk özyinelemesidir.
 
 ? klasik
 Bir sayıyı ikili tabanda yazdıran özyinelemeli fonksiyonu yazınız ve ikili(45) çıktısını açıklayınız.
-= void ikili(int n) { if (n > 1) ikili(n / 2); printf("%d", n % 2); } 45 → 22 → 11 → 5 → 2 → 1; kalanlar dönüşte 1, 0, 1, 1, 0, 1 sırasıyla yazılır ⇒ 101101. Puanlama: fonksiyon 5, açıklama 3, sonuç 2.
+=
+```c
+void ikili(int n) {
+    if (n > 1)
+        ikili(n / 2);
+    printf("%d", n % 2);
+}
+```
+45 → 22 → 11 → 5 → 2 → 1; kalanlar dönüşte 1, 0, 1, 1, 0, 1 sırasıyla yazılır ⇒ 101101. Puanlama: fonksiyon 5, açıklama 3, sonuç 2.
 > Döngüyle yazarken kalanları dizide saklayıp ters çevirmek gerekirdi; özyineleme bunu kendiliğinden yapar.
 
 ? klasik
 Fibonacci'nin özyinelemeli ve döngülü sürümlerini yazınız. fib(5) için özyinelemeli sürümde kaç çağrı yapıldığını bulup iki sürümü verimlilik açısından karşılaştırınız.
-= Özyinelemeli: int fib(int n) { if (n < 2) return n; return fib(n − 1) + fib(n − 2); } Döngülü: int a = 0, b = 1; for (i = 0; i < n; i++) { t = a + b; a = b; b = t; } return a; fib(5) için 15 çağrı yapılır (fib(3) 2 kez, fib(2) 3 kez hesaplanır). Özyinelemeli sürümün çağrı sayısı üstel artar; döngülü sürüm n adımda biter ve sabit bellek kullanır. Puanlama: iki sürüm 3+3, çağrı sayısı 2, karşılaştırma 2.
+= Özyinelemeli:
+```c
+int fib(int n) {
+    if (n < 2)
+        return n;
+    return fib(n - 1) + fib(n - 2);
+}
+```
+Döngülü:
+```c
+int a = 0, b = 1;
+for (i = 0; i < n; i++) {
+    t = a + b;
+    a = b;
+    b = t;
+}
+return a;
+```
+fib(5) için 15 çağrı yapılır (fib(3) 2 kez, fib(2) 3 kez hesaplanır). Özyinelemeli sürümün çağrı sayısı üstel artar; döngülü sürüm n adımda biter ve sabit bellek kullanır. Puanlama: iki sürüm 3+3, çağrı sayısı 2, karşılaştırma 2.
 > Aynı alt problemlerin tekrar çözülmesi, özyinelemenin en yaygın verimsizliğidir.
 
 ? klasik
@@ -193,7 +259,15 @@ Fibonacci'nin özyinelemeli ve döngülü sürümlerini yazınız. fib(5) için 
 
 ? klasik
 Bir sayının basamak sayısını döndüren özyinelemeli fonksiyonu yazınız. bsay(5) ve bsay(98765) değerlerini veriniz.
-= int bsay(int n) { if (n < 10) return 1; return 1 + bsay(n / 10); } bsay(5) = 1, bsay(98765) = 5. Puanlama: temel durum 3, özyineleme 4, değerler 3.
+=
+```c
+int bsay(int n) {
+    if (n < 10)
+        return 1;
+    return 1 + bsay(n / 10);
+}
+```
+bsay(5) = 1, bsay(98765) = 5. Puanlama: temel durum 3, özyineleme 4, değerler 3.
 > Her çağrı sayıdan bir basamak atar.
 
 ? klasik
@@ -203,7 +277,13 @@ int topla(int n) {
     return n + topla(n - 1);
 }
 ```
-= Temel durum yoktur: topla(3) → topla(2) → topla(1) → topla(0) → topla(−1) … sonsuza kadar devam eder, yığın taşar ve program çöker. Düzeltme: if (n <= 0) return 0; return n + topla(n − 1); Puanlama: hatanın tespiti 3, sonuç açıklaması 3, düzeltme 4.
+= Temel durum yoktur: topla(3) → topla(2) → topla(1) → topla(0) → topla(−1) … sonsuza kadar devam eder, yığın taşar ve program çöker. Düzeltme:
+```c
+if (n <= 0)
+    return 0;
+return n + topla(n - 1);
+```
+Puanlama: hatanın tespiti 3, sonuç açıklaması 3, düzeltme 4.
 > Temel durum, özyinelemenin olmazsa olmazıdır.
 
 ## zor
@@ -287,7 +367,16 @@ fib(n) çağrısındaki toplam çağrı sayısı C(n) için bir özyineleme bağ
 
 ? klasik
 Hızlı üs alma fonksiyonunu özyinelemeli yazınız (e çiftse bᵉ = (b^(e/2))², tekse b · (b^(e/2))²). hus(3, 5) çağrısını izleyiniz ve bu yöntemin basit özyinelemeye göre avantajını belirtiniz.
-= int hus(int b, int e) { if (e == 0) return 1; int h = hus(b, e / 2); return (e % 2) ? h * h * b : h * h; } İzleme: hus(3, 5) → hus(3, 2) → hus(3, 1) → hus(3, 0) = 1; hus(3, 1) = 1 · 1 · 3 = 3; hus(3, 2) = 9; hus(3, 5) = 81 · 3 = 243. Basit sürüm e çağrı, hızlı sürüm yaklaşık log₂e çağrı yapar. Puanlama: fonksiyon 5, izleme 3, avantaj 2.
+=
+```c
+int hus(int b, int e) {
+    if (e == 0)
+        return 1;
+    int h = hus(b, e / 2);
+    return (e % 2) ? h * h * b : h * h;
+}
+```
+İzleme: hus(3, 5) → hus(3, 2) → hus(3, 1) → hus(3, 0) = 1; hus(3, 1) = 1 · 1 · 3 = 3; hus(3, 2) = 9; hus(3, 5) = 81 · 3 = 243. Basit sürüm e çağrı, hızlı sürüm yaklaşık log₂e çağrı yapar. Puanlama: fonksiyon 5, izleme 3, avantaj 2.
 > h'yi bir kez hesaplayıp iki kez kullanmak önemlidir; hus(b, e / 2) · hus(b, e / 2) yazmak kazancı yok eder.
 
 ? klasik
@@ -297,7 +386,17 @@ Hızlı üs alma fonksiyonunu özyinelemeli yazınız (e çiftse bᵉ = (b^(e/2)
 
 ? klasik
 Bir karakter dizisinin palindrom olup olmadığını özyinelemeli kontrol eden fonksiyonu yazınız (baş ve son indeksler parametre olarak verilsin). "kayak" için çağrıları izleyiniz.
-= int pal(char *s, int i, int j) { if (i >= j) return 1; if (s[i] != s[j]) return 0; return pal(s, i + 1, j − 1); } "kayak": pal(0, 4) k = k → pal(1, 3) a = a → pal(2, 2): i ≥ j ⇒ 1. Puanlama: iki temel durum 4, özyineleme 3, izleme 3.
+=
+```c
+int pal(char *s, int i, int j) {
+    if (i >= j)
+        return 1;
+    if (s[i] != s[j])
+        return 0;
+    return pal(s, i + 1, j - 1);
+}
+```
+"kayak": pal(0, 4) k = k → pal(1, 3) a = a → pal(2, 2): i ≥ j ⇒ 1. Puanlama: iki temel durum 4, özyineleme 3, izleme 3.
 > İki temel durum vardır: ortaya ulaşmak (doğru) ve uyuşmazlık bulmak (yanlış).
 
 ? klasik
@@ -313,7 +412,16 @@ int f(int n) {
 
 ? klasik
 Bir dizideki en büyük elemanı özyinelemeli olarak bulan fonksiyonu yazınız: `int enb(int a[], int n)` (n eleman sayısı). {3, 9, 2, 7} için çağrıları açıklayınız.
-= int enb(int a[], int n) { if (n == 1) return a[0]; int m = enb(a, n − 1); return a[n − 1] > m ? a[n − 1] : m; } enb(a, 4) → enb(a, 3) → enb(a, 2) → enb(a, 1) = 3; enb(a, 2) = max(9, 3) = 9; enb(a, 3) = max(2, 9) = 9; enb(a, 4) = max(7, 9) = 9. Puanlama: temel durum 3, özyineleme 4, izleme 3.
+=
+```c
+int enb(int a[], int n) {
+    if (n == 1)
+        return a[0];
+    int m = enb(a, n - 1);
+    return a[n - 1] > m ? a[n - 1] : m;
+}
+```
+enb(a, 4) → enb(a, 3) → enb(a, 2) → enb(a, 1) = 3; enb(a, 2) = max(9, 3) = 9; enb(a, 3) = max(2, 9) = 9; enb(a, 4) = max(7, 9) = 9. Puanlama: temel durum 3, özyineleme 4, izleme 3.
 > Problem "ilk n − 1 elemanın en büyüğü ile son elemanın büyüğü" şeklinde küçültülür.
 
 ? klasik
@@ -332,5 +440,13 @@ int f(int n) {
     return s;
 }
 ```
-= Fonksiyon 1² + 2² + … + n² toplamını hesaplar. Özyinelemeli: int f(int n) { if (n == 0) return 0; return n * n + f(n − 1); } f(4) = 16 + 9 + 4 + 1 = 30. Puanlama: amaç 2, temel durum 3, özyineleme 3, sonuç 2.
+= Fonksiyon 1² + 2² + … + n² toplamını hesaplar. Özyinelemeli:
+```c
+int f(int n) {
+    if (n == 0)
+        return 0;
+    return n * n + f(n - 1);
+}
+```
+f(4) = 16 + 9 + 4 + 1 = 30. Puanlama: amaç 2, temel durum 3, özyineleme 3, sonuç 2.
 > Döngünün başlangıç değeri (s = 0) özyinelemede temel durumun döndürdüğü değer olur.

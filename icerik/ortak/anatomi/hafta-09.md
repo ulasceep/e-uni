@@ -49,12 +49,12 @@ Mesanenin iç-arka tabanında yer alan, mesane boşken bile kıvrımsız ve her 
 
 ? coktan
 Erişkin kadın üretrası için aşağıdaki ifadelerden hangisi doğrudur?
-- Yaklaşık 18-20 cm uzunluğunda ve S biçiminde kıvrımlıdır
+- Yaklaşık 18-22 cm uzunluğunda ve S biçiminde kıvrımlıdır
 * Yaklaşık 3-4 cm uzunluğunda, neredeyse düz ve yalnızca idrar taşıyan bir kanaldır
 - Hem idrarı hem de üreme salgılarını taşıyan dört bölümlü bir kanaldır
 - Dış ağzı vajina girişinin arkasında ve anüsün hemen önünde yer alır
 - Uzun yapısı nedeniyle idrar yolu enfeksiyonu gelişme riski erkeklere göre düşüktür
-> Kadın üretrası yaklaşık 3-4 cm uzunluğunda, neredeyse düz ve yalnızca idrarı taşıyan kısa bir kanaldır; dış ağzı klitorisin altında ve vajina girişinin üstündedir. "18-20 cm ve S biçimli" tanımı erkek üretrasına aittir.
+> Kadın üretrası yaklaşık 3-4 cm uzunluğunda, neredeyse düz ve yalnızca idrarı taşıyan kısa bir kanaldır; dış ağzı klitorisin altında ve vajina girişinin üstündedir. "18-22 cm ve S biçimli" tanımı erkek üretrasına aittir.
 
 ? dy
 Böbrekler kan basıncının düzenlenmesinde görevli renin enzimini ve kemik iliğinde kırmızı kan hücresi yapımını uyaran eritropoietin (EPO) hormonunu salgılar.
@@ -194,12 +194,12 @@ Kanın arteria renalisten başlayarak böbrek içindeki arter dallarından geçi
 
 ? klasik
 İşeme (miksiyon) refleksinin anatomik ve fizyolojik basamaklarını sakral omurilik düzeyi, detrusör kas ve iki sfinkter üzerinden sırasıyla açıklayınız.
-= 1. Mesane yaklaşık 150-250 mL ve üzeri idrarla doldukça duvardaki gerilme reseptörleri uyarılır ve sinyaller omuriliğin sakral bölgesine (S2-S4) iletilir. 2. S2-S4 parasempatik merkezi aktive olur; mesane duvarındaki detrusör kası (m. detrusor vesicae) kasar ve mesane boynundaki istemsiz iç üretral sfinkteri gevşetir. 3. Beyin kabuğu ortamın uygun olduğuna karar verirse somatik n. pudendus aracılığıyla çizgili kas yapısındaki dış üretral sfinkteri istemli olarak gevşetir ve işeme gerçekleşir (ortam uygun değilse dış sfinkter kasılı tutularak ertelenir). S2-S4 hasarlarında nörojenik mesane gelişir. Puanlama ölçütü (10 puan): S2-S4 düzeyi 2 puan, detrusör kasılması ve iç sfinkter gevşemesi 4 puan, kortikal kontrol ve dış sfinkter gevşemesi 4 puan.
+= 1. Mesane yaklaşık 150-250 mL ve üzeri idrarla doldukça duvardaki gerilme reseptörleri uyarılır ve sinyaller omuriliğin sakral bölgesine (S2-S4) iletilir. 2. S2-S4 parasempatik merkezi aktive olur; mesane duvarındaki detrusör kasını (m. detrusor vesicae) kasar ve mesane boynundaki istemsiz iç üretral sfinkteri gevşetir. 3. Beyin kabuğu ortamın uygun olduğuna karar verirse somatik n. pudendus aracılığıyla çizgili kas yapısındaki dış üretral sfinkteri istemli olarak gevşetir ve işeme gerçekleşir (ortam uygun değilse dış sfinkter kasılı tutularak ertelenir). S2-S4 hasarlarında nörojenik mesane gelişir. Puanlama ölçütü (10 puan): S2-S4 düzeyi 2 puan, detrusör kasılması ve iç sfinkter gevşemesi 4 puan, kortikal kontrol ve dış sfinkter gevşemesi 4 puan.
 > İşeme refleksi istemsiz parasempatik kasılma ile istemli somatik sfinkter gevşemesinin uyumlu çalışmasına dayanır.
 
 ? klasik
 Kadın ve erkek üretrasını uzunluk, seyir/eğrilik, bölümler, görev, dış ağız konumu ve idrar yolu enfeksiyonu riski bakımından karşılaştırınız.
-= Kadın üretrası: Yaklaşık 3-4 cm uzunluğunda, neredeyse düz, tek kısa kanaldır; yalnızca idrarı taşır; dış ağzı klitorisin hemen altında ve vajina girişinin üstündedir; kısa olması ve anüse yakınlığı nedeniyle İYE riski yüksektir. Erkek üretrası: Yaklaşık 18-20 cm uzunluğunda, S biçiminde iki eğriliklidir (subpubik sabit ve prepubik hareketli); dört bölümü vardır (intramural, prostatik, membranöz, spongiyöz); hem idrarı hem semeni taşır; dış ağzı penis ucundadır (glans penis); uzunluğu nedeniyle İYE riski görece düşüktür. Puanlama ölçütü (10 puan): Uzunluk 1,5 puan, seyir/eğrilik 2 puan, bölümler 2 puan, görev 1,5 puan, dış ağız konumu 1,5 puan, İYE riski 1,5 puan.
+= Kadın üretrası: Yaklaşık 3-4 cm uzunluğunda, neredeyse düz, tek kısa kanaldır; yalnızca idrarı taşır; dış ağzı klitorisin hemen altında ve vajina girişinin üstündedir; kısa olması ve anüse yakınlığı nedeniyle İYE riski yüksektir. Erkek üretrası: Yaklaşık 18-22 cm uzunluğunda, S biçiminde iki eğriliklidir (subpubik sabit ve prepubik hareketli); dört bölümü vardır (intramural, prostatik, membranöz, spongiyöz); hem idrarı hem semeni taşır; dış ağzı penis ucundadır (glans penis); uzunluğu nedeniyle İYE riski görece düşüktür. Puanlama ölçütü (10 puan): Uzunluk 1,5 puan, seyir/eğrilik 2 puan, bölümler 2 puan, görev 1,5 puan, dış ağız konumu 1,5 puan, İYE riski 1,5 puan.
 > Kadın ve erkek üretrasının bu yapısal farkları üriner kateterizasyon pozisyonunu, ilerletme derinliğini ve enfeksiyon korunma stratejilerini doğrudan belirler.
 
 ? klasik
@@ -285,7 +285,7 @@ Böbrek taşı bulunan bir hastada ağrının neden sırt-yan bölgeden (böğü
 
 ? klasik
 Erkek hastada üriner kateterizasyonun anatomik dayanaklarını (üretra eğrilikleri, penis pozisyonu, darlık/direnç noktası, balon şişirme derinliği ve 16 Fr kateterin mm cinsinden dış çap hesabı) adım adım açıklayınız.
-= 1. Kateter çap hesabı: 1 Fr = 1/3 mm kuralına göre 16 Fr = 16 / 3 ≈ 5,33 mm dış çaptır (erişkin erkekte drenaj için çoğunlukla 14-18 Fr, sıklıkla 16 Fr arasından en ince uygun çap seçilir). 2. Eğrilikler ve penis pozisyonu: Erkek üretrası 18-20 cm uzunluğunda olup subpubik (arka, sabit) ve prepubik (ön, hareketli) olmak üzere iki eğriliğe sahiptir. Penis karına doğru 60-90 derece yukarı kaldırılıp hafifçe gerilerek prepubik eğrilik düzleştirilir ve bol kayganlaştırıcı ile ilerletilir. 3. Direnç noktası: Yaklaşık 15-18 cm'de en dar ve riskli bölüm olan membranöz üretra (dış sfinkter) veya prostatik üretra düzeyinde direnç hissedilebilir; hasta derin nefes alıp gevşetilir ve kateter asla zorlanmaz (yalancı yol ve yırtık riski). 4. Balon şişirme derinliği: İdrar akışı görüldükten sonra balonun üretrada şişmesini önlemek için kateter Y çatallanmasına (hub) kadar (~18-22 cm) ilerletilir, akış doğrulanır, ardından balon steril distile su ile mesane içinde şişirilip nazikçe geri çekilir. Puanlama ölçütü (10 puan): 16 Fr = 5,33 mm hesabı 2 puan, iki eğrilik ve 60-90 derece manevrası 3 puan, membranöz/prostatik üretra direnç yönetimi 2,5 puan, Y çatallanmasına ilerletip mesanede balon şişirme 2,5 puan.
+= 1. Kateter çap hesabı: 1 Fr = 1/3 mm kuralına göre 16 Fr = 16 / 3 ≈ 5,33 mm dış çaptır (erişkin erkekte drenaj için çoğunlukla 14-18 Fr, sıklıkla 16 Fr arasından en ince uygun çap seçilir). 2. Eğrilikler ve penis pozisyonu: Erkek üretrası 18-22 cm uzunluğunda olup subpubik (arka, sabit) ve prepubik (ön, hareketli) olmak üzere iki eğriliğe sahiptir. Penis karına doğru 60-90 derece yukarı kaldırılıp hafifçe gerilerek prepubik eğrilik düzleştirilir ve bol kayganlaştırıcı ile ilerletilir. 3. Direnç noktası: Yaklaşık 15-18 cm'de en dar ve riskli bölüm olan membranöz üretra (dış sfinkter) veya prostatik üretra düzeyinde direnç hissedilebilir; hasta derin nefes alıp gevşetilir ve kateter asla zorlanmaz (yalancı yol ve yırtık riski). 4. Balon şişirme derinliği: İdrar akışı görüldükten sonra balonun üretrada şişmesini önlemek için kateter Y çatallanmasına (hub) kadar (~18-22 cm) ilerletilir, akış doğrulanır, ardından balon steril distile su ile mesane içinde şişirilip nazikçe geri çekilir. Puanlama ölçütü (10 puan): 16 Fr = 5,33 mm hesabı 2 puan, iki eğrilik ve 60-90 derece manevrası 3 puan, membranöz/prostatik üretra direnç yönetimi 2,5 puan, Y çatallanmasına ilerletip mesanede balon şişirme 2,5 puan.
 > Erkek kateterizasyonundaki her teknik adım doğrudan erkek üretrasının anatomik engellerini güvenle aşmak için tasarlanmıştır.
 
 ? klasik

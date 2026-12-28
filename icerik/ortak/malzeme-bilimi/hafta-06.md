@@ -240,7 +240,7 @@ Gerilme–şekil değiştirme eğrisinden elde edilen beş temel mekanik özelli
 ? klasik
 Gevrek ve sünek malzemelerin çekme eğrilerini karşılaştırınız. Tasarımda sünekliğin neden önemli olduğunu iki gerekçeyle açıklayınız.
 = **Gevrek**: kırılmaya kadar plastik şekil değiştirme çok azdır (%EL < %5), eğri neredeyse doğrusaldır, kırılma ani olur, tokluk (alan) küçüktür. **Sünek**: akmadan sonra uzun plastik bölge, boyun verme ve büyük kırılma uzaması; tokluk büyüktür. Süneklik önemlidir çünkü (1) aşırı yüklenmede parça **kırılmadan önce şekil değiştirerek uyarı verir**; (2) imalatta **şekillendirmeye** (bükme, dövme, haddeleme) izin verir; ayrıca gerilme yığılmalarını yerel akmayla yumuşatır. Puanlama: karşılaştırma 3, gerekçeler 2×2.
-> Seramikler gevrek, yumuşak çelik ve bakır süneldir.
+> Seramikler gevrek, yumuşak çelik ve bakır sünektir.
 
 ? klasik
 Rezilyansı yüksek bir yay malzemesi seçilecektir. U_r = σ_y²/(2E) bağıntısını kullanarak hangi özelliklerin istendiğini açıklayınız. σ_y = 1000 MPa, E = 207 GPa olan yay çeliğinin rezilyansını σ_y = 345 MPa'lık yapı çeliğiyle karşılaştırınız.

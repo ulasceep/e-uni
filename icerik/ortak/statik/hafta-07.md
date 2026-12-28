@@ -223,7 +223,7 @@ Uzayda bir problemin çözüm stratejisini, "en az bilinmeyenli denklemden başl
 > x = −0,25 doğrusuna göre moment: N₁·0,75 = 200·0,25 + 400·0,55 = 270 ⇒ N₁ = 360 N. {{neden: Diğer iki ayaktan geçen eksene göre moment dengesi yaz ¦ Moment denkleminden N₁ ayak tepkisini çek}}
 
 ? coktan
-Aynı masada (ağırlık 200 N, merkezde) yalnızca bir P yükü x = −0,45 m, y = 0 noktasına konacaktır. Masa devrilmeden konabilecek en büyük P kaç N'dur?
+Üç ayaklı yuvarlak bir masanın ayakları (0,5; 0), (−0,25; 0,433) ve (−0,25; −0,433) m noktalarındadır. Masanın 200 N'luk ağırlığı merkezden (0; 0) etkir. x = −0,45 m, y = 0 noktasına bir P yükü konacaktır. Masa devrilmeden konabilecek en büyük P kaç N'dur?
 - 111
 - 200
 * 250

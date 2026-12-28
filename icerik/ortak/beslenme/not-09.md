@@ -99,7 +99,7 @@ Burada iki yöntemi kullanacağız.
 
 ### Makro besin ögeleri ve vitaminler
 
-Ağır işte artan enerjinin büyük kısmı **karbonhidratlardan** karşılanmalıdır. Karbonhidrat çalışan kasın temel ve en ekonomik yakıtıdır; kas ve karaciğerdeki glikojen depoları ağır işte hızla tükenir. Önerilen dağılım, genel sağlıklı beslenmedeki gibidir: enerjinin yaklaşık %45-60'ı karbonhidrattan, %10-20'si proteinden, %20-35'i yağdan (DSÖ'ye göre %30'u aşmayacak şekilde).
+Ağır işte artan enerjinin büyük kısmı **karbonhidratlardan** karşılanmalıdır. Karbonhidrat çalışan kasın temel ve en ekonomik yakıtıdır; kas ve karaciğerdeki glikojen depoları ağır işte hızla tükenir. Önerilen dağılım, genel sağlıklı beslenmedeki gibidir: enerjinin yaklaşık %45-65'i karbonhidrattan, %10-20'si proteinden, %20-35'i yağdan (DSÖ'ye göre %30'u aşmayacak şekilde).
 
 **Çözümlü örnek 4:** 3500 kkal gereksinimi olan bir işçide %55 karbonhidrat, %15 protein, %30 yağ:
 

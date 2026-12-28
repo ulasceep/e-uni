@@ -101,13 +101,13 @@ Kinetik enerji negatif olabilir.
 > W_net = ΔK ⇒ −5000 d = −½ · 1000 · 400 ⇒ d = 40 m. {{neden: İş–kinetik enerji teoremini yaz ¦ Sürtünme işini ve kinetik enerji değişimini yerine koy ¦ Durma mesafesini yalnız bırakarak değerini bul}}
 
 ? coktan
-Aynı araç 40 m/s ile giderken aynı fren kuvvetiyle durursa durma mesafesi kaç olur?
+40 m/s hızla giden 1000 kg'lık bir araç frene basıyor; frenlerin oluşturduğu sürtünme kuvveti 5000 N. Durma mesafesi nedir?
 - 40 m
 - 80 m
 - 120 m
 - 60 m
 * 160 m
-> d ∝ v²; hız iki kat ⇒ mesafe dört kat: 160 m.
+> 5000 d = ½ · 1000 · 40² ⇒ d = 160 m. {{neden: Fren kuvvetinin işini aracın kinetik enerjisine eşitle ¦ Denklemden durma mesafesini çek}}
 
 ? coktan
 k = 200 N/m'lik yayı 0,1 m'den 0,2 m'ye germek için gereken ek iş nedir?

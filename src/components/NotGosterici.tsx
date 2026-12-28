@@ -153,7 +153,12 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
       const sirali = /^\s*\d+\./.test(s);
       const baslangic = sirali ? Number(s.trim().match(/^(\d+)/)![1]) : undefined;
       const maddeler: string[] = [];
-      while (i < satirlar.length && /^\s*([-*]|\d+\.)\s+/.test(satirlar[i])) maddeler.push(satirlar[i++].replace(/^\s*([-*]|\d+\.)\s+/, ""));
+      for (; i < satirlar.length; i++) {
+        if (/^\s*([-*]|\d+\.)\s+/.test(satirlar[i])) maddeler.push(satirlar[i].replace(/^\s*([-*]|\d+\.)\s+/, ""));
+        // Girintili satır, uzun olduğu için alta kaydırılmış aynı maddedir
+        else if (/^\s+[^\s>|`]/.test(satirlar[i])) maddeler[maddeler.length - 1] += ` ${satirlar[i].trim()}`;
+        else break;
+      }
       const Liste = sirali ? "ol" : "ul";
       ogeler.push(
         <Liste key={k()} start={baslangic !== 1 ? baslangic : undefined} className={`my-4 space-y-1.5 pl-6 leading-[1.8] text-slate-700 ${sirali ? "list-decimal" : "list-disc"} marker:text-mavi-400`}>

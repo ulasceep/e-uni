@@ -20,10 +20,10 @@ modelleri **Rankine çevrimidir**. Buzdolapları, klimalar ve ısı pompaları i
 ## 2. Rankine verimini artırma yolları
 
 Fikir: ısıyı daha yüksek ortalama sıcaklıkta almak, daha düşük ortalama sıcaklıkta atmak.
-- **Kondenser basıncını düşürmek**: 75 kPa → 10 kPa ⇒ η %26,0 → **%33,4**. Sakıncası: türbin çıkışında nem artar (x₄ = 0,813), {{neden:  ¦ Düşen kondenser basıncı ortalama ısı atma sıcaklığını azaltır ¦ }}
-  kanat erozyonu; kondenserde vakum ve hava sızıntısı.
-- **Buharı daha fazla kızdırmak**: 350 °C → 600 °C (3 MPa, 75 kPa) ⇒ η ≈ **%30,3**; türbin çıkışı kuru hale gelir. {{neden:  ¦ Artan kızdırma sıcaklığı ortalama ısı giriş sıcaklığını yükseltir}}
-  Sınır: malzeme (≈ 620 °C).
+- **Kondenser basıncını düşürmek**: 75 kPa → 10 kPa ⇒ η %26,0 → **%33,4**. Sakıncası: türbin çıkışında nem artar (x₄ = 0,813),
+  kanat erozyonu; kondenserde vakum ve hava sızıntısı. {{neden:  ¦ Düşen kondenser basıncı ortalama ısı atma sıcaklığını azaltır}}
+- **Buharı daha fazla kızdırmak**: 350 °C → 600 °C (3 MPa, 75 kPa) ⇒ η ≈ **%30,3**; türbin çıkışı kuru hale gelir.
+  Sınır: malzeme (≈ 620 °C). {{neden:  ¦ Artan kızdırma sıcaklığı ortalama ısı giriş sıcaklığını yükseltir}}
 - **Kazan basıncını artırmak**: 10 MPa, 500 °C, 10 kPa ⇒ η ≈ **%40,2** (ama x₄ ≈ 0,79, nem artar ⇒ ara ısıtma gerekir). {{neden:  ¦ Yüksek kazan basıncı kaynama sıcaklığını yükselterek verimi artırır}}
 - **Ara ısıtma** (reheat) ve **rejenerasyon** (besleme suyu ısıtıcıları) gerçek santrallerde kullanılır.
 - Gerçek çevrim: η_T = η_P = 0,85 ile son örnek ⇒ η ≈ **%34,1**. {{neden:  ¦ İzantropik verimlerle gerçek türbin ve pompa işlerini güncelleyip oranı al}}

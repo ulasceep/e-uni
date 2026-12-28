@@ -38,7 +38,7 @@ Geçişi anlamak için önce eski sistemi bilmek gerekir. Eski sistemde birinci 
 Geçişin kısa tarihçesi şöyledir:
 
 1. 2003'ten itibaren **Sağlıkta Dönüşüm Programı** uygulanmaya başlandı. Program birinci basamağın güçlendirilmesini, sevk zincirini ve genel sağlık sigortasını hedefliyordu.
-2. 2004'te **5258 sayılı Kanun** çıkarıldı. Kanunun ilk adı "Aile Hekimliği Pilot Uygulaması Hakkında Kanun" idi. 2010'da adı "Aile Hekimliği Kanunu" olarak değiştirildi. Kanun, aile hekimliğinin pilot illerden başlayarak kademeli uygulanmasını öngörüyordu.
+2. 2004'te **5258 sayılı Kanun** çıkarıldı. Kanunun ilk adı "Aile Hekimliği Pilot Uygulaması Hakkında Kanun" idi. 2011'de adı "Aile Hekimliği Kanunu" olarak değiştirildi. Kanun, aile hekimliğinin pilot illerden başlayarak kademeli uygulanmasını öngörüyordu.
 3. 2005'te **Düzce** ilinde pilot uygulama başladı.
 4. Sonraki yıllarda uygulama il il genişletildi ve 2010 yılında tüm illere yayıldı.
 5. Sağlık ocakları kaldırıldı. Birinci basamak tedavi edici ve koruyucu hizmetin bir bölümü aile hekimliğine, toplum düzeyindeki hizmetler ise sonradan toplum sağlığı merkezlerine devredildi.
@@ -64,18 +64,18 @@ Geçişin kısa tarihçesi şöyledir:
 
 Geçişten sonra birinci basamakta iki ana yapı oluştu. İkisini birbirine karıştırmamalısın.
 
-**Aile sağlığı merkezi (ASM):** Bir ya da birden fazla aile hekiminin, aile sağlığı elemanlarıyla birlikte hizmet verdiği birinci basamak sağlık kuruluşudur. Kişiler orada kayıtlı oldukları hekimin muayenesine ve ekibin hizmetlerine ulaşır.
+**Aile sağlığı merkezi (ASM):** Bir ya da birden fazla aile hekiminin, aile sağlığı çalışanlarıyla birlikte hizmet verdiği birinci basamak sağlık kuruluşudur. Kişiler orada kayıtlı oldukları hekimin muayenesine ve ekibin hizmetlerine ulaşır.
 
-**Aile hekimi birimi:** Bir aile hekimi ile en az bir aile sağlığı elemanından oluşan çalışma birimidir. Bir ASM'de birden fazla birim bulunabilir.
+**Aile hekimi birimi:** Bir aile hekimi ile en az bir aile sağlığı çalışanından oluşan çalışma birimidir. Bir ASM'de birden fazla birim bulunabilir.
 
-**Aile sağlığı elemanı:** Aile hekimiyle birlikte çalışan sağlık personelidir. Bu görevi hemşire, ebe, sağlık memuru gibi sağlık çalışanları üstlenebilir. Hemşire bu ekibin en tanıdık üyesidir.
+**Aile sağlığı çalışanı** (2018'den önceki adıyla aile sağlığı elemanı): Aile hekimiyle birlikte çalışan sağlık personelidir. Bu görevi hemşire, ebe, sağlık memuru gibi sağlık çalışanları üstlenebilir. Hemşire bu ekibin en tanıdık üyesidir.
 
 **Toplum sağlığı merkezi (TSM):** Halk sağlığı hizmetlerinin ilçe düzeyinde yürütüldüğü ve koordine edildiği birimdir. TSM kişiye tek tek muayene hizmeti vermekten çok toplumu ilgilendiren işlere odaklanır. Örnekler: bulaşıcı hastalıkların kontrolü ve bildirimi, aşı hizmetlerinin yönetimi ve denetimi, çevre sağlığı, kanser tarama hizmetleri, sağlık eğitimi ve aile hekimlerinin izlenmesi ve desteklenmesi.
 
 | Özellik | Aile sağlığı merkezi (ASM) | Toplum sağlığı merkezi (TSM) |
 |---|---|---|
 | Ana işlev | Kişiye yönelik birinci basamak muayene, izlem ve koruyucu hizmet | Toplum düzeyinde halk sağlığı hizmetleri ve koordinasyon |
-| Kimler çalışır | Aile hekimi, aile sağlığı elemanı | Halk sağlığı alanında çalışan hekim, hemşire, ebe, sağlık memuru, çevre sağlığı personeli vb. |
+| Kimler çalışır | Aile hekimi, aile sağlığı çalışanı | Halk sağlığı alanında çalışan hekim, hemşire, ebe, sağlık memuru, çevre sağlığı personeli vb. |
 | Hizmet alanı | Kayıtlı kişiler | İlçedeki toplum ve çevre |
 | Örnek iş | Bebek izlemi, gebe izlemi, kronik hastalık takibi | Salgın kontrolü, çevre sağlığı denetimi, tarama programı yönetimi |
 
@@ -105,7 +105,7 @@ Türkiye'de aile hekimlerinin ödemesi **kapitasyon esaslı** olup performans bi
 1. Hekimin ödemesinin temelini listesindeki **kayıtlı kişi sayısı** oluşturur.
 2. Kayıtlı kişilerin **yaş grubu** gibi özellikleri ödemeyi etkiler. Örneğin bebek ve yaşlı gibi daha çok bakım gerektiren gruplar için ağırlık farkı uygulanır.
 3. Çalışılan bölgenin **sosyoekonomik gelişmişliği** ve zor çalışma koşulları (örneğin kırsal bölge) ek ödemeyi etkiler.
-4. **Performans göstergeleri** ödemede dikkate alınır. Türkiye'de bu çoğunlukla kesinti biçiminde işler: aşılama, gebe ve bebek izlemi gibi koruyucu hizmetlerde belirlenen hedeflere ulaşılamazsa ödemeden kesinti yapılır. Buna "negatif performans" da denir.
+4. **Performans göstergeleri** ödemede dikkate alınır. Türkiye'de bu çoğunlukla kesinti biçiminde işler: aşılama, gebe ve bebek izlemi gibi koruyucu hizmetlerde belirlenen hedeflere ulaşılamazsa ödemeden kesinti yapılır. Buna "negatif performans" da denir. 2021'den sonra buna **tarama ve takip katsayısı** eklendi: hipertansiyon ve diyabet gibi hastalıkların tarama ve izlem başarısı da ödemeyi etkiler.
 5. Mevzuattaki diğer yükümlülükler yerine getirilmediğinde de ödemeden kesinti yapılabilir.
 
 Kesin tutarlar ve katsayılar sık değiştiğinden bunları ezberlemene gerek yok. Sınavda sistemin **mantığı** sorulur.

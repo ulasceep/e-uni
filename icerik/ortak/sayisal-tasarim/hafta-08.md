@@ -85,7 +85,7 @@ Toplayıcı-çıkarıcı devresinin yapısını açıklayınız: M kontrol sinya
 ## orta
 
 ? coktan
-İleri bakışlı taşımada C₂ ifadesi hangisidir?
+İleri bakışlı taşımada C₂'nin yalnızca G, P ve C₀ cinsinden açık ifadesi hangisidir?
 - G₁ + P₁C₁
 * G₁ + P₁G₀ + P₁P₀C₀
 - G₁G₀ + P₁P₀
@@ -165,7 +165,7 @@ BCD toplayıcıda 8 + 7 ve 4 + 3 toplamlarını izleyiniz; düzeltme koşulunun 
 > İlk farklı bitten sonraki bitler sonucu etkilemez.
 
 ? klasik
-8 bitlik bir toplayıcıyı iki adet 4 bitlik dalgalı toplayıcıdan nasıl kurarsınız? Her 4 bitlik blok 8 kapı gecikmeli ise toplam gecikme nedir? Blokların her biri 4 bitlik CLA olsaydı ve blok içi elde 4 seviyede hazır olsaydı, bloklar dalgalı bağlanınca gecikme nasıl değişirdi?
+8 bitlik bir toplayıcıyı iki adet 4 bitlik dalgalı toplayıcıdan nasıl kurarsınız? Her 4 bitlik blok 8 kapı gecikmeli ise toplam gecikme nedir? Bloklar 4 bitlik CLA olsaydı (P/G üretimi 1, blok eldesi 2, son XOR 1 seviye), dalgalı bağlanınca toplam gecikme kaç seviye olurdu?
 = Alt bloğun C₄ çıkışı üst bloğun C₀ girişine bağlanır. Dalgalı: 8 + 8 = 16 kapı gecikmesi (en kötü). CLA blokları dalgalı bağlanırsa: her blok eldesini yaklaşık 2 seviyede (G, P hazırken) üretir; toplam ≈ 1 (P/G) + 2 + 2 + 1 (toplam XOR) ≈ 6 seviye. Ayrıca ikinci seviye ileri bakış (blok G/P) ile bloklar arası dalgalanma da kaldırılabilir. Puanlama: bağlantı 3, dalgalı gecikme 3, CLA analizi 4.
 > Gecikme sayıları kapı modeline göre değişir; önemli olan büyüme hızıdır.
 

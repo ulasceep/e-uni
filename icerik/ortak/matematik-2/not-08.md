@@ -43,8 +43,8 @@ lim (x, y)→(a, b) f(x, y) = L: (x, y), (a, b)'ye **her yoldan** yaklaşırken 
 Farklı yollardan farklı değerler çıkarsa **limit yoktur**.
 - xy/(x² + y²): y = mx ⇒ m/(1 + m²) — m'ye bağlı ⇒ **yok**. {{neden: Orijinden geçen farklı eğimli doğrular boyunca yaklaş ¦ Verilen yolu yerine koyup x karesini sadeleştir ¦ Limit seçilen yola bağlı değiştiğinden limit mevcut değildir}}
 - (x² − y²)/(x² + y²): x ekseni (y = 0) ⇒ 1, y ekseni ⇒ −1 ⇒ yok. {{neden:  ¦ x ekseninde limiti al, sonra y eksenini dene ¦ x sıfırken sadeleştirip y ekseni boyunca limiti al ¦ İki yoldaki limitler farklı olduğundan limit mevcut değil}}
-- x²y/(x⁴ + y²): her doğru y = mx boyunca 0, ama **y = x² boyunca 1/2** ⇒ yok. {{neden: Doğrular ve parabol boyunca yaklaşarak limitleri karşılaştır ¦ Farklı yollarda farklı değerler çıktığından limit yok}}
-  Tüm doğrular boyunca aynı limit çıkması, limitin varlığını **kanıtlamaz**.
+- x²y/(x⁴ + y²): her doğru y = mx boyunca 0, ama **y = x² boyunca 1/2** ⇒ yok.
+  Tüm doğrular boyunca aynı limit çıkması, limitin varlığını **kanıtlamaz**. {{neden: Doğrular ve parabol boyunca yaklaşarak limitleri karşılaştır ¦ Farklı yollarda farklı değerler çıktığından limit yok}}
 
 ### Limitin varlığını gösterme
 

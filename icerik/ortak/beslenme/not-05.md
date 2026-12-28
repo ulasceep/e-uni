@@ -108,6 +108,8 @@ DSÖ'nün yaygın kullanılan anemi eşikleri (hemoglobin, g/dL):
 | Gebe kadın | <11,0 |
 | Erkek (15 yaş ve üzeri) | <13,0 |
 
+> DSÖ 2024 rehberinde iki değer değişmiştir: 6-23 aylık çocukta sınır <10,5, gebeliğin ikinci üç ayında <10,5 g/dL'dir. Ders kitaplarının çoğu hâlâ yukarıdaki değerleri kullanır.
+
 Sonuçları: halsizlik, iş verimliliğinde azalma, çocuklarda bilişsel gelişim ve okul başarısında gerileme, enfeksiyonlara yatkınlık, gebelikte erken doğum ve düşük doğum ağırlığı riski.
 
 Önleme: hem demiri ve C vitamininden zengin beslenme, çayın öğünle birlikte içilmemesi, parazit tedavisi, risk gruplarına demir desteği.

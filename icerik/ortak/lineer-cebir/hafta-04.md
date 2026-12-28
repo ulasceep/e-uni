@@ -256,7 +256,7 @@ Determinant ile tersinirlik arasındaki ilişkiyi yazınız. [1 2 3; 2 4 7; 3 5 
 ## orta
 
 ? klasik
-p(x) = det [1 − x  2; 3  2 − x] polinomunu açınız ve p(x) = 0 denklemini çözünüz. Bulduğunuz x değerlerinde A − xI matrisinin (A = [1 2; 3 2]) tersinir olup olmadığını yorumlayınız.
+p(x) = det [1 − x, 2; 3, 2 − x] polinomunu açınız ve p(x) = 0 denklemini çözünüz. Bulduğunuz x değerlerinde A − xI matrisinin (A = [1 2; 3 2]) tersinir olup olmadığını yorumlayınız.
 = p(x) = (1 − x)(2 − x) − 6 = x² − 3x + 2 − 6 = x² − 3x − 4 = (x − 4)(x + 1). Kökler x = 4 ve x = −1. Bu değerlerde det(A − xI) = 0 ⇒ A − xI tersinir değildir; (A − xI)v = 0'ın sıfırdan farklı çözümü vardır. Örnek x = 4: A − 4I = [−3 2; 3 −2], v = (2, 3). Puanlama: polinom 4, kökler 3, yorum 3. {{neden: İki boyutlu determinantı açıp ifadeyi çarpanlara ayır ¦ Çarpanları ayrı ayrı sıfıra eşitle ¦  ¦ Sıfır determinant koşulundan tekillik ve homojen çözüm sonucunu çıkar ¦ Kökü matriste yerine koyup sıfır uzayından bir vektör seç}}
 > Bu x değerleri A'nın özdeğerleridir (12. hafta); v ise özvektördür.
 

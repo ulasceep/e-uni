@@ -68,12 +68,37 @@ Bir fonksiyon içinde tanımlanan yerel değişkene başka bir fonksiyondan doğ
 
 ? klasik
 İki tam sayının büyüğünü döndüren `maks` fonksiyonunu yazınız ve main'de kullanıcıdan alınan üç sayının en büyüğünü bu fonksiyonla bulunuz.
-= int maks(int a, int b) { return a > b ? a : b; } main: scanf("%d %d %d", &x, &y, &z); printf("%d\n", maks(maks(x, y), z)); Puanlama: fonksiyon 5, iç içe çağrı 3, okuma/yazma 2.
+=
+```c
+int maks(int a, int b) {
+    return a > b ? a : b;
+}
+```
+main:
+```c
+scanf("%d %d %d", &x, &y, &z);
+printf("%d\n", maks(maks(x, y), z));
+```
+Puanlama: fonksiyon 5, iç içe çağrı 3, okuma/yazma 2.
 > Küçük fonksiyonlar birleştirilerek daha büyük işler yapılır.
 
 ? klasik
 Bir sayının faktöriyelini döndüren `long long fakt(int n)` fonksiyonunu yazınız ve 1'den 5'e kadar sayıların faktöriyellerini yazdırınız.
-= long long fakt(int n) { long long f = 1; for (int i = 2; i <= n; i++) f *= i; return f; } main: for (int i = 1; i <= 5; i++) printf("%d! = %lld\n", i, fakt(i)); Çıktı: 1, 2, 6, 24, 120. Puanlama: fonksiyon 6, çağrı döngüsü 2, çıktı 2.
+=
+```c
+long long fakt(int n) {
+    long long f = 1;
+    for (int i = 2; i <= n; i++)
+        f *= i;
+    return f;
+}
+```
+main:
+```c
+for (int i = 1; i <= 5; i++)
+    printf("%d! = %lld\n", i, fakt(i));
+```
+Çıktı: 1, 2, 6, 24, 120. Puanlama: fonksiyon 6, çağrı döngüsü 2, çıktı 2.
 > Fonksiyon bir kez yazılır, döngü içinde tekrar tekrar çağrılır.
 
 ? klasik
@@ -83,17 +108,40 @@ Fonksiyon kullanmanın dört faydasını yazınız.
 
 ? klasik
 n tane yıldızı tek satırda yazdıran `void yildiz(int n)` fonksiyonunu yazınız ve bu fonksiyonu kullanarak 1'den 4'e kadar artan bir yıldız üçgeni çiziniz.
-= void yildiz(int n) { for (int i = 0; i < n; i++) printf("*"); printf("\n"); } main: for (int i = 1; i <= 4; i++) yildiz(i); Çıktı: *, **, ***, ****. Puanlama: fonksiyon 5, main'de kullanım 3, çıktı 2.
+=
+```c
+void yildiz(int n) {
+    for (int i = 0; i < n; i++)
+        printf("*");
+    printf("\n");
+}
+```
+main:
+```c
+for (int i = 1; i <= 4; i++)
+    yildiz(i);
+```
+Çıktı: *, **, ***, ****. Puanlama: fonksiyon 5, main'de kullanım 3, çıktı 2.
 > void fonksiyonlar bir iş yapar ama değer döndürmez.
 
 ? klasik
 Bir sayının işaretini döndüren `int isaret(int x)` fonksiyonunu yazınız: pozitifse 1, negatifse −1, sıfırsa 0 döndürsün. isaret(−5), isaret(0), isaret(8) değerlerini veriniz.
-= int isaret(int x) { if (x > 0) return 1; if (x < 0) return -1; return 0; } Değerler: −1, 0, 1. Puanlama: fonksiyon 7, değerler 3.
+=
+```c
+int isaret(int x) {
+    if (x > 0)
+        return 1;
+    if (x < 0)
+        return -1;
+    return 0;
+}
+```
+Değerler: −1, 0, 1. Puanlama: fonksiyon 7, değerler 3.
 > Birden fazla return kullanmak, else gerektirmeden erken çıkış sağlar.
 
 ? klasik
 Prototip nedir? Prototip yazılmadan main'den sonra tanımlanan bir fonksiyon main'de çağrılırsa ne olur? Bir örnekle açıklayınız.
-= Prototip fonksiyonun adını, dönüş tipini ve parametre tiplerini gövdesiz olarak bildiren satırdır: double ort(int a, int b);. Prototip yoksa derleyici fonksiyonla ilk çağrıda karşılaşır; modern C'de "implicit declaration" uyarısı/hatası verir, eski C'de int döndürdüğünü varsayar ve double döndüren bir fonksiyonda yanlış sonuç oluşabilir. Puanlama: tanım 3, örnek 3, sonuç açıklaması 4.
+= Prototip fonksiyonun adını, dönüş tipini ve parametre tiplerini gövdesiz olarak bildiren satırdır: `double ort(int a, int b);`. Prototip yoksa derleyici fonksiyonla ilk çağrıda karşılaşır; modern C'de "implicit declaration" uyarısı/hatası verir, eski C'de int döndürdüğünü varsayar ve double döndüren bir fonksiyonda yanlış sonuç oluşabilir. Puanlama: tanım 3, örnek 3, sonuç açıklaması 4.
 > Fonksiyonlar main'den önce tanımlanırsa ayrıca prototip gerekmez.
 
 ## orta
@@ -180,12 +228,43 @@ Bir fonksiyonda birden fazla return deyimi bulunamaz.
 
 ? klasik
 Bir sayının asal olup olmadığını döndüren `int asal(int n)` fonksiyonunu yazınız ve 1–50 arasındaki asal sayıları bu fonksiyonla yazdırınız. Kaç tane olduğunu belirtiniz.
-= int asal(int n) { if (n < 2) return 0; for (int i = 2; i * i <= n; i++) if (n % i == 0) return 0; return 1; } main: for (int i = 1; i <= 50; i++) if (asal(i)) printf("%d ", i); 2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 ⇒ 15 asal. Puanlama: fonksiyon 6, kullanım 2, sonuç 2.
+=
+```c
+int asal(int n) {
+    if (n < 2)
+        return 0;
+    for (int i = 2; i * i <= n; i++)
+        if (n % i == 0)
+            return 0;
+    return 1;
+}
+```
+main:
+```c
+for (int i = 1; i <= 50; i++)
+    if (asal(i))
+        printf("%d ", i);
+```
+2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 ⇒ 15 asal. Puanlama: fonksiyon 6, kullanım 2, sonuç 2.
 > Bölen bulunduğunda return 0 ile erken çıkmak döngüyü kısaltır.
 
 ? klasik
 EBOB'u Öklid algoritmasıyla bulan `int ebob(int a, int b)` ve bunu kullanan `int ekok(int a, int b)` fonksiyonlarını yazınız. 84 ve 36 için sonuçları veriniz.
-= int ebob(int a, int b) { while (b != 0) { int t = a % b; a = b; b = t; } return a; } int ekok(int a, int b) { return a / ebob(a, b) * b; } 84, 36: EBOB = 12, EKOK = 252. Puanlama: ebob 5, ekok 3, sonuçlar 2.
+=
+```c
+int ebob(int a, int b) {
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    return a;
+}
+int ekok(int a, int b) {
+    return a / ebob(a, b) * b;
+}
+```
+84, 36: EBOB = 12, EKOK = 252. Puanlama: ebob 5, ekok 3, sonuçlar 2.
 > a / ebob · b sırası, a · b'nin taşmasını önler.
 
 ? klasik
@@ -214,7 +293,16 @@ int main(void) { int x = 3, y = 7; takas(x, y); printf("%d %d", x, y); }
 
 ? klasik
 Tam sayı üs hesaplayan `long us(int taban, int ust)` fonksiyonunu döngüyle yazınız (ust ≥ 0). us(3, 4) ve us(2, 0) değerlerini veriniz. math.h'deki pow ile farkını belirtiniz.
-= long us(int t, int u) { long r = 1; for (int i = 0; i < u; i++) r *= t; return r; } us(3, 4) = 81, us(2, 0) = 1. pow double döndürür ve ondalıklı üsleri destekler; büyük tam sayılarda yuvarlama hatası olabilir; kendi fonksiyonumuz kesin tam sayı sonucu verir. Puanlama: fonksiyon 5, değerler 2, pow farkı 3.
+=
+```c
+long us(int t, int u) {
+    long r = 1;
+    for (int i = 0; i < u; i++)
+        r *= t;
+    return r;
+}
+```
+us(3, 4) = 81, us(2, 0) = 1. pow double döndürür ve ondalıklı üsleri destekler; büyük tam sayılarda yuvarlama hatası olabilir; kendi fonksiyonumuz kesin tam sayı sonucu verir. Puanlama: fonksiyon 5, değerler 2, pow farkı 3.
 > Başlangıç değeri 1 olduğu için ust = 0 durumunda döngü hiç çalışmaz ve 1 döner.
 
 ? klasik
@@ -224,7 +312,18 @@ Global değişkenlerin iki avantajını ve iki dezavantajını yazınız. Neden 
 
 ? klasik
 Bir sayının basamaklarını ters çeviren `int ters(int n)` fonksiyonunu yazınız. ters(1234) ve ters(ters(1200)) değerlerini bularak sonuçlarını açıklayınız.
-= int ters(int n) { int r = 0; while (n > 0) { r = r * 10 + n % 10; n /= 10; } return r; } ters(1234) = 4321. ters(1200) = 21 (baştaki sıfırlar kaybolur), ters(21) = 12 ⇒ ters(ters(1200)) = 12 ≠ 1200. Puanlama: fonksiyon 5, ters(1234) 2, ters(ters(1200)) ve açıklama 3.
+=
+```c
+int ters(int n) {
+    int r = 0;
+    while (n > 0) {
+        r = r * 10 + n % 10;
+        n /= 10;
+    }
+    return r;
+}
+```
+ters(1234) = 4321. ters(1200) = 21 (baştaki sıfırlar kaybolur), ters(21) = 12 ⇒ ters(ters(1200)) = 12 ≠ 1200. Puanlama: fonksiyon 5, ters(1234) 2, ters(ters(1200)) ve açıklama 3.
 > Sayının sonundaki sıfırlar ters çevrilince başa geçer ve kaybolur.
 
 ## zor
@@ -332,12 +431,36 @@ int main(void) {
 
 ? klasik
 Bir dizi istatistik hesaplayan programı fonksiyonlara bölünüz: kullanıcıdan N sayı okuyup toplamı, ortalamayı ve en büyüğü bulan üç ayrı fonksiyonun prototiplerini yazınız ve main'in bunları nasıl kullanacağını açıklayınız (diziler henüz kullanılmadan, sayılar okunurken güncellenebilir).
-= Örnek tasarım: int enBuyuk(int eskiEnb, int x, int ilk); long topla(long toplam, int x); double ortalama(long toplam, int n); main bir döngüde sayıları okur, toplam = topla(toplam, x); enb = enBuyuk(enb, x, i == 0); döngü bitince printf("%.2f", ortalama(toplam, n)); Her fonksiyon tek bir iş yapar ve sonucunu döndürür; main yalnızca akışı yönetir. Puanlama: prototipler 4, main akışı 4, tasarım gerekçesi 2.
+= Örnek tasarım:
+```c
+int enBuyuk(int eskiEnb, int x, int ilk);
+long topla(long toplam, int x);
+double ortalama(long toplam, int n);
+```
+main bir döngüde sayıları okur, toplam = topla(toplam, x); enb = enBuyuk(enb, x, i == 0); döngü bitince printf("%.2f", ortalama(toplam, n)); Her fonksiyon tek bir iş yapar ve sonucunu döndürür; main yalnızca akışı yönetir. Puanlama: prototipler 4, main akışı 4, tasarım gerekçesi 2.
 > Farklı doğru tasarımlar olabilir; önemli olan her fonksiyonun tek ve açık bir görevi olmasıdır.
 
 ? klasik
 Bir sayının mükemmel sayı olup olmadığını döndüren `int mukemmel(int n)` fonksiyonunu ve bir sayının basamakları toplamını döndüren `int basamakTop(int n)` fonksiyonunu yazınız. 1–10000 arasındaki mükemmel sayıları ve basamakları toplamlarını yazdırınız.
-= int mukemmel(int n) { int t = 0; for (int d = 1; d <= n / 2; d++) if (n % d == 0) t += d; return n > 1 && t == n; } int basamakTop(int n) { int s = 0; while (n) { s += n % 10; n /= 10; } return s; } Sonuç: 6 (6), 28 (10), 496 (19), 8128 (19). Puanlama: mukemmel 4, basamakTop 3, sonuçlar 3.
+=
+```c
+int mukemmel(int n) {
+    int t = 0;
+    for (int d = 1; d <= n / 2; d++)
+        if (n % d == 0)
+            t += d;
+    return n > 1 && t == n;
+}
+int basamakTop(int n) {
+    int s = 0;
+    while (n) {
+        s += n % 10;
+        n /= 10;
+    }
+    return s;
+}
+```
+Sonuç: 6 (6), 28 (10), 496 (19), 8128 (19). Puanlama: mukemmel 4, basamakTop 3, sonuçlar 3.
 > Fonksiyonlar bağımsız yazılıp birlikte kullanılabilir.
 
 ? klasik
@@ -347,12 +470,59 @@ Global, yerel ve static yerel değişkenleri kapsam (nerede erişilebilir) ve ö
 
 ? klasik
 Bir sayının "Armstrong sayısı" (basamak sayısı k olmak üzere her basamağın k'inci kuvvetleri toplamı kendisine eşit, ör. 153 = 1³ + 5³ + 3³) olup olmadığını döndüren fonksiyonu, yardımcı fonksiyonlarla (basamak sayısı, tam sayı üs) yazınız. 100–999 arasındaki Armstrong sayılarını veriniz.
-= int basamakSay(int n) { int k = 0; do { k++; n /= 10; } while (n); return k; } int us(int b, int e) { int r = 1; while (e--) r *= b; return r; } int armstrong(int n) { int k = basamakSay(n), t = 0, m = n; while (m) { t += us(m % 10, k); m /= 10; } return t == n; } 100–999: 153, 370, 371, 407. Puanlama: yardımcı fonksiyonlar 4, armstrong 4, sonuçlar 2.
+=
+```c
+int basamakSay(int n) {
+    int k = 0;
+    do {
+        k++;
+        n /= 10;
+    } while (n);
+    return k;
+}
+int us(int b, int e) {
+    int r = 1;
+    while (e--)
+        r *= b;
+    return r;
+}
+int armstrong(int n) {
+    int k = basamakSay(n), t = 0, m = n;
+    while (m) {
+        t += us(m % 10, k);
+        m /= 10;
+    }
+    return t == n;
+}
+```
+100–999: 153, 370, 371, 407. Puanlama: yardımcı fonksiyonlar 4, armstrong 4, sonuçlar 2.
 > Problemi küçük fonksiyonlara bölmek, her parçanın ayrı test edilmesini sağlar.
 
 ? klasik
 Kullanıcıya menü gösteren (1: kare, 2: küp, 3: çıkış) ve seçime göre ilgili fonksiyonu çağıran programı yazınız. Menü do-while ile tekrar etsin; kare ve küp ayrı fonksiyonlar olsun.
-= int kare(int x) { return x * x; } int kup(int x) { return x * x * x; } int main(void) { int s, n; do { printf("1-Kare 2-Kup 3-Cikis: "); scanf("%d", &s); if (s == 1 || s == 2) { scanf("%d", &n); printf("%d\n", s == 1 ? kare(n) : kup(n)); } else if (s != 3) printf("Gecersiz\n"); } while (s != 3); return 0; } Puanlama: fonksiyonlar 3, do-while menü 4, seçim mantığı 3.
+=
+```c
+int kare(int x) {
+    return x * x;
+}
+int kup(int x) {
+    return x * x * x;
+}
+int main(void) {
+    int s, n;
+    do {
+        printf("1-Kare 2-Kup 3-Cikis: ");
+        scanf("%d", &s);
+        if (s == 1 || s == 2) {
+            scanf("%d", &n);
+            printf("%d\n", s == 1 ? kare(n) : kup(n));
+        } else if (s != 3)
+            printf("Gecersiz\n");
+    } while (s != 3);
+    return 0;
+}
+```
+Puanlama: fonksiyonlar 3, do-while menü 4, seçim mantığı 3.
 > Menü programları fonksiyon, döngü ve koşul yapılarını birlikte kullanmanın tipik örneğidir.
 
 ? klasik

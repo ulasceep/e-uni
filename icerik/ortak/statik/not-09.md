@@ -130,7 +130,7 @@ Toplam sağlama: 3,67 + 10,33 + 4 = 18 kN = 10 + 8 ✓. {{neden: Tüm mesnet tep
 
 ## 7. Çerçeve analizinde stratejiler
 
-- Önce **dış tepkileri** tüm yapıdan bulmaya çalışın; dörtten fazla dış bilinmeyen varsa parçalara ayırmaya geçin.
+- Önce **dış tepkileri** tüm yapıdan bulmaya çalışın; üçten fazla dış bilinmeyen varsa parçalara ayırmaya geçin.
 - Yüksüz, iki ucu mafsallı elemanları **iki kuvvet elemanı** olarak işaretleyin.
 - Mafsal kuvvetlerini bir parçada varsayılan yönde, diğer parçada **ters** yönde çizin.
 - Bir mafsala ikiden çok eleman bağlıysa, pimi ayrı bir cisim olarak ele almak karışıklığı önler.

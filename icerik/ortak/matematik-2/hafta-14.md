@@ -136,7 +136,7 @@ Silindirik koordinatlarda r = 2 denklemi z ekseni etrafında yarıçapı 2 olan 
 
 ? klasik
 z = x² + y² ile z = 4 arasındaki homojen katının kütle merkezini bulunuz.
-= Simetriden x̄ = ȳ = 0. V = 8π (önceki soru). ∭ z dV = ∫₀^(2π) ∫₀² ∫_{r²}^{4} z r dz dr dθ = 2π ∫₀² (16 − r⁴)/2 · r dr = π ∫₀² (16r − r⁵) dr = π(32 − 64/6) = π(32 − 32/3) = 64π/3. z̄ = (64π/3)/(8π) = 8/3. Kütle merkezi (0, 0, 8/3). Puanlama: simetri 2, ∭ z dV 5, z̄ 3. {{neden:  ¦  ¦ Silindirik koordinatlarda z çarpı hacim elemanıyla moment integralini al ¦ z momentini hacme bölerek kütle merkezinin z koordinatını bul}}
+= Simetriden x̄ = ȳ = 0. V = ∫₀^(2π) ∫₀² (4 − r²) r dr dθ = 8π. ∭ z dV = ∫₀^(2π) ∫₀² ∫_{r²}^{4} z r dz dr dθ = 2π ∫₀² (16 − r⁴)/2 · r dr = π ∫₀² (16r − r⁵) dr = π(32 − 64/6) = π(32 − 32/3) = 64π/3. z̄ = (64π/3)/(8π) = 8/3. Kütle merkezi (0, 0, 8/3). Puanlama: simetri 2, ∭ z dV 5, z̄ 3. {{neden:  ¦  ¦ Silindirik koordinatlarda z çarpı hacim elemanıyla moment integralini al ¦ z momentini hacme bölerek kütle merkezinin z koordinatını bul}}
 > z̄ = 8/3 > 2: katı yukarıda (z = 4'e yakın) daha geniştir.
 
 ? klasik

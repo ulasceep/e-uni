@@ -248,8 +248,8 @@ Aktiflik sırası (K > Na > Mg > Al > Zn > Fe > Pb > H₂ > Cu > Ag > Au) kullan
 ## orta
 
 ? klasik
-1,00 M stok çözeltiden ardışık seyreltme yapılıyor: 10,0 mL alınıp 100,0 mL'ye, sonra bu çözeltiden 10,0 mL alınıp 250,0 mL'ye tamamlanıyor. Son derişimi M ve mM cinsinden bulunuz. Neden tek adımda 1,00 mL'yi 2,500 L'ye seyreltmek yerine ardışık seyreltme tercih edilir?
-= 1. adım: 1,00 × 10,0/100,0 = 0,100 M. 2. adım: 0,100 × 10,0/250,0 = 4,00 × 10⁻³ M = 4,00 mM. Çok küçük hacimleri doğru ölçmek zordur (bağıl hata büyüktür) ve çok büyük hacimli kap gerekir; ardışık seyreltme hem daha doğru hem pratiktir. Puanlama: adımlar 6, açıklama 4. {{neden: Her adımda seyreltme bağıntısını uygulayıp sonucu milimolara çevir}}
+1,00 M stok çözeltiden ardışık seyreltme yapılıyor: 10,0 mL alınıp 100,0 mL'ye, sonra bu çözeltiden 10,0 mL alınıp 250,0 mL'ye tamamlanıyor. Son derişimi M ve mM cinsinden bulunuz. Neden tek adımda 0,100 mL'yi 25,0 mL'ye seyreltmek yerine ardışık seyreltme tercih edilir?
+= 1. adım: 1,00 × 10,0/100,0 = 0,100 M. 2. adım: 0,100 × 10,0/250,0 = 4,00 × 10⁻³ M = 4,00 mM. Çok küçük hacimleri doğru ölçmek zordur (bağıl hata büyüktür); aynı oran 10,0 mL ile istenirse 2,500 L'lik kap gerekir; ardışık seyreltme hem daha doğru hem pratiktir. Puanlama: adımlar 6, açıklama 4. {{neden: Her adımda seyreltme bağıntısını uygulayıp sonucu milimolara çevir}}
 > Toplam seyreltme faktörü adım faktörlerinin çarpımıdır (10 × 25 = 250).
 
 ## zor

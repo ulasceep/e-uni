@@ -34,7 +34,7 @@ Bir vektörün yönü, pozitif x, y ve z eksenleriyle yaptığı **α, β, γ** 
 
 **cos α = A_x/A, cos β = A_y/A, cos γ = A_z/A** {{neden: Her bileşeni vektör büyüklüğüne bölerek doğrultman kosinüslerini tanımla}}
 
-A'nın yönündeki birim vektör u_A = A/A şu şekilde yazılır:
+A'nın yönündeki birim vektör u_A = A/|A| şu şekilde yazılır:
 
 **u_A = cos α i + cos β j + cos γ k** {{neden: Doğrultman kosinüsleriyle birim vektörü ifade et}}
 
@@ -115,7 +115,13 @@ Kartezyen bileşenlerle:
 
 Skaler çarpımın statikteki üç kullanımı:
 
-1. **İki vektör (veya iki doğru) arasındaki açı**: θ = arccos[(A·B)/(A·B)]. Skaler çarpım sıfırsa vektörler diktir. Örnek: A = (2, 3, −1), B = (4, −1, 5) ⇒ A·B = 8 − 3 − 5 = 0 ⇒ A ⊥ B. {{neden:  ¦ Karşılıklı bileşenleri çarpıp toplayarak skaler çarpımı bul ¦ Skaler çarpım sıfır çıktığından vektörler birbirine diktir}}
+1. **İki vektör (veya iki doğru) arasındaki açı**: θ = arccos[(A·B)/(|A||B|)]. Skaler çarpım sıfırsa vektörler diktir. Örnek: A = (2, 3, −1), B = (4, −1, 5):
+
+```tahta
+Karşılıklı bileşenleri çarpıp topla :: A·B = 8 − 3 − 5 = 0
+Skaler çarpım sıfır çıktığından vektörler birbirine diktir :: A ⊥ B
+```
+
 2. **Bir vektörün bir doğruya paralel bileşeni (izdüşümü)**: u doğrunun birim vektörü ise **A_∥ = A · u**. Vektör biçiminde **A_∥ = (A·u) u**.
 3. **Doğruya dik bileşen**: **A_⊥ = A − A_∥** veya büyüklük olarak **A_⊥ = √(A² − A_∥²)**.
 
@@ -170,7 +176,7 @@ F = (2 i + 3 j + 6 k) kN kuvvetinin xy düzlemiyle yaptığı açıyı bulunuz.
 | Toplama | (A_x + B_x, A_y + B_y, A_z + B_z) | vektör |
 | Skalerle çarpma | (aA_x, aA_y, aA_z) | vektör |
 | Büyüklük | √(A_x² + A_y² + A_z²) | skaler |
-| Birim vektör | A/A | boyutsuz vektör |
+| Birim vektör | vektör ÷ kendi büyüklüğü | boyutsuz vektör |
 | Skaler çarpım | A_xB_x + A_yB_y + A_zB_z | skaler |
 
 Gelecek haftalarda bu tabloya vektörel çarpım (A × B) ve karma üçlü çarpım eklenecek.
@@ -181,7 +187,7 @@ Sınav sorularında kuvvetin yönü genellikle şu dört biçimden biriyle veril
 
 1. **Doğrultu açıları (α, β, γ)**: F = F(cos α i + cos β j + cos γ k). İki açı verilmişse üçüncüsü özdeşlikten bulunur.
 2. **Düşey açı ve yatay izdüşüm açısı (φ, θ)**: önce F_z ve F_yatay, sonra F_x ve F_y.
-3. **İki nokta (kablo, çubuk)**: F = F·r_AB/r_AB. En yaygın biçimdir.
+3. **İki nokta (kablo, çubuk)**: F = |F|·r_AB/|r_AB|. En yaygın biçimdir.
 4. **Eğim oranları**: örneğin "yatayda 3, düşeyde 4 birim" gibi; bu da aslında bir konum vektörüdür.
 
 Hangi biçim verilirse verilsin, amaç kuvveti F_x i + F_y j + F_z k biçimine getirmektir; sonraki tüm işlemler (toplama, denge, moment) bu biçimde yapılır.
@@ -206,7 +212,7 @@ Hangi biçim verilirse verilsin, amaç kuvveti F_x i + F_y j + F_z k biçimine g
 
 - Kartezyen vektör: A = A_x i + A_y j + A_z k, büyüklük √(A_x² + A_y² + A_z²).
 - Doğrultman kosinüsleri birim vektörün bileşenleridir; cos²α + cos²β + cos²γ = 1.
-- Konum vektörü "uç eksi kuyruk"; bir doğru boyunca yönelen kuvvet F = F·r/r.
+- Konum vektörü "uç eksi kuyruk"; bir doğru boyunca yönelen kuvvet F = |F|·r/|r|.
 - Skaler çarpım A·B = AB cos θ = A_xB_x + A_yB_y + A_zB_z; sonuç skalerdir. {{neden: -}}
 - İzdüşüm A_∥ = A·u; dik bileşen A_⊥ = √(A² − A_∥²).
 - İki vektör arasındaki açı skaler çarpımla bulunur; çarpım sıfır ise vektörler diktir.

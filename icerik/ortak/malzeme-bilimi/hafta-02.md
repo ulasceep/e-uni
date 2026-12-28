@@ -187,7 +187,7 @@ Magnezyum HCP yapıda a = 0,3209 nm, c = 0,5211 nm, A = 24,31 g/mol'dür. Teorik
 - 2,70
 - 3,48
 - 0,87
-> V = (3√3/2)a²c ≈ 4,647×10⁻²³ cm³; ρ = 6·24,31/(V·N_A). {{neden: HCP birim hücre hacmini altıgen prizma formülüyle yaz ¦ Teorik yoğunluk formülünde HCP atom sayısını kullan}}
+> V = (3√3/2)a²c ≈ 1,394×10⁻²² cm³; ρ = 6·24,31/(V·N_A) ≈ 1,74 g/cm³. {{neden: HCP birim hücre hacmini altıgen prizma formülüyle yaz ¦ Teorik yoğunluk formülünde HCP atom sayısını kullan}}
 
 ? coktan
 Aynı atom yarıçapında FCC yapının yoğunluğu BCC'ye göre yaklaşık kaç kattır?

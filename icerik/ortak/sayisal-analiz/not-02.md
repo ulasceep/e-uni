@@ -179,7 +179,7 @@ Bu sayı "girdideki bağıl hatanın sonuca kaç kat büyüyerek yansıdığın�
 
 - f(x) = √x: KS = x·(1/(2√x))/√x = **1/2**. Karekök bağıl hatayı yarıya indirir, çok iyi koşulludur.
 - f(x) = x³: KS = 3; bağıl hata üç katına çıkar (Örnek 4 ile uyumlu).
-- f(x) = tan x, x = 1,57 (π/2'ye yakın): KS = x·(1 + tan²x)/tan x ≈ 1,57·(1 + 1255,8²)/1255,8 ≈ **1,97×10³**. x'teki {{neden: Tanjantın türevini koşul sayısı formülünde yerine koy}}
+- f(x) = tan x, x = 1,57 (π/2'ye yakın): KS = x·(1 + tan²x)/tan x ≈ 1,57·(1 + 1255,8²)/1255,8 ≈ **1,97×10³**. x'teki
   küçük bağıl hata yaklaşık 2000 katına çıkar.
 - f(x) = ln x, x = 1,01: KS = x·(1/x)/ln x = 1/ln(1,01) ≈ **100,5**. ln x, x = 1 yakınında kötü koşulludur. {{neden: Doğal logaritmanın türevini koşul sayısı formülünde sadeleştir}}
 
@@ -217,7 +217,7 @@ Genel kural: b > 0 ise küçük kökü **x = −2c/(b + √(b² − 4ac))**, bü
 ### Örnek: 1 − cos x, x küçük
 
 x = 10⁻⁴ için 1 − cos x doğrudan hesaplandığında çift duyarlıkta yaklaşık 4,99999997×10⁻⁹ bulunur; gerçek değer
-4,999999996×10⁻⁹'dur. Yalnızca birkaç basamak doğrudur. Trigonometrik özdeşlik **1 − cos x = 2sin²(x/2)** kullanılırsa
+4,999999996×10⁻⁹'dur. 16 basamağın yaklaşık yarısı kaybolmuştur (8 basamak doğrudur). Trigonometrik özdeşlik **1 − cos x = 2sin²(x/2)** kullanılırsa
 çıkarma ortadan kalkar ve tam duyarlık korunur.
 
 ## 7. Ek çözümlü örnek: √4,1 hesabı ve hata sınırı

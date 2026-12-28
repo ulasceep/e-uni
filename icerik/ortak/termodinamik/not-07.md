@@ -41,7 +41,7 @@ Birim tuzağı: **V²/2 m²/s² cinsindendir; kJ/kg için 1000'e bölünür** (1
 Akışkan kanatları döndürerek **iş üretir**. Genellikle q ≈ 0 (iyi yalıtılmış), Δke ve Δpe çoğunlukla küçüktür.
 **w_çıkış = h₁ − h₂** (+ kinetik enerji değişimi gerekirse).
 
-Örnek (buhar türbini): giriş 2 MPa, 400 °C (h₁ = 3248,3 kJ/kg); çıkış 15 kPa, x = 0,90 (h_f = 225,94, h_fg = 2372,3 ⇒
+Örnek (buhar türbini): giriş 2 MPa, 400 °C (h₁ = 3248,4 kJ/kg); çıkış 15 kPa, x = 0,90 (h_f = 225,94, h_fg = 2372,3 ⇒
 h₂ = 2361,0). w = **887,3 kJ/kg**; 5 MW için ṁ = 5000/887,3 ≈ **5,64 kg/s**. Hızlar 50 ve 180 m/s ise Δke = −14,95 kJ/kg ⇒
 w ≈ 872,3 kJ/kg (≈ %1,7 fark). {{neden:  ¦ Kuruluk derecesiyle çıkış entalpisini ıslak buhar bağıntısından bul ¦ Adyabatik türbinde giriş ve çıkış entalpilerinin farkını al ¦ Toplam gücü birim kütle başına işe bölerek debiyi bul ¦ Giriş ve çıkış hızlarından kinetik enerji değişimini kilojule çevir ¦ Kinetik enerji değişimini entalpi farkına ekleyerek işi güncelle}}
 

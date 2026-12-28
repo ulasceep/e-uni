@@ -27,10 +27,10 @@ Bir polinomun köklerini aramaya başlamadan önce iki basit araç, nerede arama
 Pozitif gerçel köklerin sayısı ya V'dir ya da V'den bir çift sayı eksiğidir (V, V − 2, …). Negatif kökler için aynı kural
 p(−x)'e uygulanır.
 
-- p(x) = x³ − 6x² + 11x − 6: işaretler +, −, +, − ⇒ V = 3 ⇒ 3 ya da 1 pozitif kök. p(−x) = −x³ − 6x² − 11x − 6: işaret {{neden: Terimlerin işaretlerini sırayla listele ¦ Ardışık terimler arasındaki işaret değişimlerini say ¦ Descartes işaret kuralıyla olası pozitif kök sayısını belirle ¦ Negatif kökler için x yerine −x koyup işaretlere bak}}
-  değişimi yok ⇒ negatif kök yok. Gerçekte kökler 1, 2, 3'tür.
-- p(x) = x³ − 13x − 12: işaretler +, −, − ⇒ V = 1 ⇒ tam olarak 1 pozitif kök. p(−x) = −x³ + 13x − 12: −, +, − ⇒ 2 ya da 0 {{neden: Sıfır olmayan terimlerin işaretlerini sırayla yaz ¦ İşaret değişim sayısını belirle ¦ Descartes kuralıyla kesin pozitif kök sayısını çıkar ¦ Negatif kökler için p(−x) işaretlerini listele ¦ Descartes kuralıyla olası negatif kök sayısını belirle}}
-  negatif kök. Gerçekte kökler 4, −1, −3'tür.
+- p(x) = x³ − 6x² + 11x − 6: işaretler +, −, +, − ⇒ V = 3 ⇒ 3 ya da 1 pozitif kök. p(−x) = −x³ − 6x² − 11x − 6: işaret
+  değişimi yok ⇒ negatif kök yok. Gerçekte kökler 1, 2, 3'tür. {{neden: Terimlerin işaretlerini sırayla listele ¦ Ardışık terimler arasındaki işaret değişimlerini say ¦ Descartes işaret kuralıyla olası pozitif kök sayısını belirle ¦ Negatif kökler için x yerine −x koyup işaretlere bak ¦ İşaret değişimi olmadığından negatif kök çıkmaz}}
+- p(x) = x³ − 13x − 12: işaretler +, −, − ⇒ V = 1 ⇒ tam olarak 1 pozitif kök. p(−x) = −x³ + 13x − 12: −, +, − ⇒ 2 ya da 0
+  negatif kök. Gerçekte kökler 4, −1, −3'tür. {{neden: Sıfır olmayan terimlerin işaretlerini sırayla yaz ¦ İşaret değişim sayısını belirle ¦ Descartes kuralıyla kesin pozitif kök sayısını çıkar ¦ Negatif kökler için p(−x) işaretlerini listele ¦ Descartes kuralıyla olası negatif kök sayısını belirle}}
 
 **Cauchy sınırı.** a₀ ≠ 0 olmak üzere bütün kökler (karmaşık olanlar dahil) şu diskin içindedir:
 
@@ -220,8 +220,8 @@ Sabit nokta yönteminin başarısı büyük ölçüde dönüşümün seçimine b
 x² + y² = 4 ve xy = 1 eğrilerinin birinci bölgedeki kesişimini bulalım. u = x² + y² − 4, v = xy − 1;
 J = [[2x, 2y], [y, x]]. Grafikten (2; 0,5) iyi bir başlangıçtır. {{neden:  ¦ Denklemleri sıfıra eşitlenecek biçimde u ve v olarak yaz ¦ u ve v'nin kısmi türevlerinden Jakobiyen matrisini kur}}
 
-- **1. iterasyon**: u = 0,25, v = 0; J = [[4, 1], [0,5; 2]], det J = 7,5. Δx = (−0,25·2 + 0·1)/7,5 = −0,066667; {{neden: Başlangıç noktasında u, v, J ve det J değerlerini al ¦ Cramer formülüyle ilk iterasyonun Δx düzeltmesini belirle}}
-  Δy = (−0·4 + 0,25·0,5)/7,5 = 0,016667 ⇒ (1,933333; 0,516667). {{neden: Cramer formülüyle ilk iterasyonun Δy düzeltmesini belirle ¦ Başlangıç noktasına Δx ve Δy ekleyip tahmini güncelle}}
+- **1. iterasyon**: u = 0,25, v = 0; J = [[4, 1], [0,5; 2]], det J = 7,5. Δx = (−0,25·2 + 0·1)/7,5 = −0,066667;
+  Δy = (−0·4 + 0,25·0,5)/7,5 = 0,016667 ⇒ (1,933333; 0,516667). {{neden: Başlangıç noktasında u, v, J ve det J değerlerini al ¦ Cramer formülüyle ilk iterasyonun Δx düzeltmesini belirle ¦ Cramer formülüyle ilk iterasyonun Δy düzeltmesini belirle ¦ Başlangıç noktasına Δx ve Δy ekleyip tahmini güncelle}}
 - **2. iterasyon**: u = 0,004722, v = −0,001111; det J = 6,941667 ⇒ (1,931853; 0,517637). {{neden: Güncel noktada u ve v değerlerini değerlendir ¦ Güncel noktadaki Jakobiyen determinantını değerlendir ¦ Yeni düzeltmeleri ekleyerek ikinci iterasyon tahminini elde et}}
 - **3. iterasyon**: (1,931852; 0,517638).
 

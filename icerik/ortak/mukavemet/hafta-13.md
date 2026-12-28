@@ -186,13 +186,13 @@ L = 3 m konsolun ucu k = 500 N/mm'lik yayla desteklenmiştir; w = 5 kN/m, EI = 4
 > R = (wL⁴/8EI)/(L³/(3EI) + 1/k). {{neden: Kiriş ve yay esneklikleriyle uyumluluktan yay kuvveti ifadesini yaz}}
 
 ? coktan
-Moment–alan yönteminde yarım parabol (tepe noktasında teğet yatay) alanının dikdörtgen alanına oranı nedir?
+Düzgün yayılı yüklü konsolun moment diyagramı, tepe noktası serbest uçta tabana teğet olan bir paraboldür. Bu alanın aynı taban ve yükseklikteki dikdörtgenin alanına oranı nedir?
 - 1/2
 * 1/3
 - 2/3
 - 1/4
 - 3/4
-> Ağırlık merkezi tepe tarafından değil, uç tarafından b/4 uzaklıktadır.
+> Alan bh/3; ağırlık merkezi tepe noktasından 3b/4, büyük ordinatlı kenardan b/4 uzaktadır.
 
 ? klasik
 L = 3 m'lik konsol kirişin (EI = 4×10¹² N·mm²) serbest ucu k = 500 N/mm'lik bir yayla desteklenmiştir; kiriş 5 kN/m düzgün yük taşıyor. Yay kuvvetini, uç sehimini bulunuz; rijit mesnetle karşılaştırınız.

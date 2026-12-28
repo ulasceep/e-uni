@@ -298,7 +298,7 @@ Seçici toksisite açısından antifungal ilaçların antibakteriyel ilaçlara g
 Bir mikrobiyoloji raporunda "Gram pozitif çomaklar, Çin harfi dizilimi" ifadesi yer alıyor. Bu ifadeyi yorumlayınız ve basillerde görülebilen başka bir dizilim örneği veriniz.
 = Gram pozitif çomakların yan yana ve açılı dizilerek Çin harfi veya çit (palisad) görünümü vermesi Corynebacterium cinsini düşündürür. Basillerde başka bir dizilim örneği Bacillus anthracis'in uç uca dizilerek oluşturduğu bambu kamışı görünümüdür. Bu morfolojik bulgular ön tanı koydurur ancak kesin tür tanısı kültür ve ek testlerle yapılır.
 = Puanlama (8 puan): Corynebacterium yorumu 4, ikinci dizilim örneği 2, kesin tanının ek testlerle yapılacağı 2 puan.
-> Corynebacterium diphtheriae'nın difteri etkeni olduğu ileriki haftalarda ele alınacaktır.
+> Corynebacterium diphtheriae'nin difteri etkeni olduğu ileriki haftalarda ele alınacaktır.
 
 ? klasik
 Hücre içi zorunlu parazit olan bakterileri ve virüsleri karşılaştırınız; ortak ve farklı yönlerini belirtiniz.

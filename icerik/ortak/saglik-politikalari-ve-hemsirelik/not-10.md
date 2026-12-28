@@ -43,7 +43,7 @@ Kaynaklarda bileşenlerin gruplanışı küçük farklılıklar gösterir. Aşa�
 
 Sağlık hizmeti üç basamakta verilir. **Birinci basamak** aile hekimliği ve toplum sağlığı merkezleridir. **İkinci basamak** devlet hastaneleri gibi genel hastanelerdir. **Üçüncü basamak** ise eğitim ve araştırma hastaneleri ile üniversite hastaneleri gibi ileri düzey merkezlerdir. **Sevk zinciri**, hastanın önce birinci basamağa başvurması ve gerekirse üst basamağa yönlendirilmesidir.
 
-**Aile hekimliği birimi**, bir aile hekimi ile bir **aile sağlığı elemanından** oluşur. Aile sağlığı elemanı çoğunlukla hemşire ya da ebedir. Birim, kendisine kayıtlı kişilere yakın ve sürekli hizmet verir. Gebe, bebek ve çocuk izlemi gibi koruyucu hizmetleri yürütür, gerekirse hastayı üst basamağa sevk eder.
+**Aile hekimliği birimi**, bir aile hekimi ile bir **aile sağlığı çalışanından** oluşur. Aile sağlığı çalışanı çoğunlukla hemşire ya da ebedir. Birim, kendisine kayıtlı kişilere yakın ve sürekli hizmet verir. Gebe, bebek ve çocuk izlemi gibi koruyucu hizmetleri yürütür, gerekirse hastayı üst basamağa sevk eder.
 
 ### Programın önemli adımları
 
@@ -407,7 +407,7 @@ Kısaca: Dönüşüm hemşire istihdamını ve olanakları artırmış, ancak i�
 - Finansman prim, genel vergi ve cepten ödemeden oluşur. Ödeme yöntemleri hizmet başı, kapitasyon, global bütçe ve DRG olarak sıralanır.
 - Katkı payı bedelin bir bölümünü hastanın ödemesidir. Fark ücreti SGK tutarının üstündeki farktır.
 - Döner sermaye hastanenin hizmet gelirlerinden oluşur. Performansa dayalı ek ödeme puan temelli çalışır, nicelik odaklılık ve puanlanmayan bakımın görünmezliği eleştirilir.
-- Aile hekimliği 2005'te Düzce'de pilot olarak başlamış, 2010 sonunda tüm illere yayılmıştır. Birimde hekimle birlikte aile sağlığı elemanı (çoğunlukla hemşire ya da ebe) çalışır.
+- Aile hekimliği 2005'te Düzce'de pilot olarak başlamış, 2010 sonunda tüm illere yayılmıştır. Birimde hekimle birlikte aile sağlığı çalışanı (çoğunlukla hemşire ya da ebe) çalışır.
 - Kamu hastane birlikleri (2011–2017) il düzeyinde kamu hastanelerini birleştirmiştir. Özel sektörün payı artmıştır. Şehir hastaneleri kamu-özel ortaklığı ile yapılır.
 - Hasta hakları: yararlanma, bilgilendirilme, seçme, bilgilendirilmiş onam, mahremiyet, saygı, şikâyet. Şikâyet yollarından biri SABİM 184'tür.
 - Toplum sağlığında güvence ve erişim artmış, ancak yoğunluk, koruyucu hizmetin gölgelenmesi ve eşitsizlik sürmektedir. Değişimler tek nedene bağlanmaz.

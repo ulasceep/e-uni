@@ -34,8 +34,8 @@ Sağa çarpık dağılımda genellikle **mod < medyan < ortalama**.
 ## 4. Yayılım ölçüleri
 
 - **Açıklık (range)**: en büyük − en küçük = 22 − 11 = 11.
-- **Örneklem varyansı**: **s² = Σ(xᵢ − x̄)² / (n − 1)**. Yukarıda Σ(xᵢ − x̄)² = 108 ⇒ s² = 108/9 = **12**. {{neden:  ¦  ¦ Kareler toplamını serbestlik derecesine böl}}
-  Kısa yol: Σ(xᵢ − x̄)² = Σxᵢ² − n x̄².
+- **Örneklem varyansı**: **s² = Σ(xᵢ − x̄)² / (n − 1)**. Yukarıda Σ(xᵢ − x̄)² = 108 ⇒ s² = 108/9 = **12**.
+  Kısa yol: Σ(xᵢ − x̄)² = Σxᵢ² − n x̄². {{neden:  ¦  ¦ Kareler toplamını serbestlik derecesine böl ¦ Karelerin toplamından ortalama terimini çıkar}}
 - **Standart sapma**: s = √12 ≈ **3,46** (verinin birimiyle).
 - **Anakütle varyansı**: σ² = Σ(xᵢ − μ)²/N (n − 1 yerine N). Neden n − 1? 10. haftada: s² yansızdır.
 - **Değişim katsayısı**: DK = s / x̄ × %100 = 3,46/16 ≈ **%21,7** (farklı birimli verileri karşılaştırmak için). {{neden: Standart sapmayı ortalamaya bölüp yüzdeye çevir}}

@@ -262,7 +262,7 @@ Boyu L, çapı D olan dolu homojen bir silindir (bağıl yoğunluk s) suda eksen
 > Uzun ince cisimler ekseni yatay olarak yüzer.
 
 ? klasik
-Yarıçapı R = 1 m olan küresel bir tank suyla tamamen doludur ve tepesindeki küçük bir delikle atmosfere açıktır. Alt yarım küreyi üst yarım küreye bağlayan cıvatalara (yarım küre ağırlıkları ihmal) gelen toplam kuvveti bulunuz.
+Yarıçapı R = 1 m olan küresel bir tank suyla tamamen doludur ve tepesindeki küçük bir delikle atmosfere açıktır. Tank alt yarım küreden mesnetlenmiştir. Alt yarım küreyi üst yarım küreye bağlayan cıvatalara (yarım küre ağırlıkları ihmal) gelen toplam kuvveti bulunuz.
 = Üst yarım küreye etkiyen düşey kuvvet, ona yukarı doğru etkiyen basıncın sonucudur. Ekvator düzleminde gösterge basıncı ρgR'dir. Üst yarım küre için F_V = (üstündeki hayali sıvı hacmi) = πR²·R − (2/3)πR³ = (1/3)πR³ (yukarı) ⇒ F = 9810·π/3 ≈ 10,3 kN. Cıvatalar bu kuvveti taşır. (Alt yarım küre üzerine aşağı yönde (5/3)πR³ρg ≈ 51,4 kN etkir; bu kuvvet tank mesnetlerince karşılanır.) Puanlama: hayali hacim 3, sayısal 2, yorum 1.
 > Toplam su ağırlığı (4/3)πR³ρg = 51,4 − 10,3 ≈ 41,1 kN ile tutarlıdır. {{neden: Alt ve üst yarım küre düşey kuvvetlerinin farkını su ağırlığıyla doğrula}}
 
@@ -274,7 +274,7 @@ Hacmi 2000 m³ olan bir sıcak hava balonunda dış hava 290 K ve 1,2 kg/m³'tü
 ? klasik
 Çapı 3 m, boyu 2 m olan yatay bir silindir, bir tarafında silindirin tepesine kadar su olacak biçimde duruyor. Silindire etkiyen yatay ve düşey su kuvvetlerini bulunuz.
 = F_H: düşey izdüşüm 3 m × 2 m, ağırlık merkezi 1,5 m derinde ⇒ F_H = 9810·1,5·6 = 88 290 N. F_V: ıslanan yarım silindirin yerini değiştirdiği hacim kadar yukarı yönlü kuvvet: F_V = 9810·(π·1,5²/2)·2 ≈ 69 343 N (yukarı). Puanlama: F_H 3, F_V 3.
-> Alt çeyrekte sıvı yüzeyin üstünde, üst çeyrekte altındadır; net etki yarım silindir hacmidir.
+> Alt çeyrekte su yüzeyin altında (yukarı iter), üst çeyrekte üstündedir (aşağı iter); net etki yarım silindir hacminin ağırlığı kadar yukarı kuvvettir.
 
 ? klasik
 Su hattı alanı 1500 m² ve kütlesi 6000 t olan bir gemi nehirden (1000 kg/m³) denize (1025 kg/m³) geçiyor. Draft değişimini bulunuz (su hattı alanı sabit kabul).

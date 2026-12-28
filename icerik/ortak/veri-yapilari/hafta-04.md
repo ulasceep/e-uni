@@ -68,12 +68,38 @@ Dairesel listede bir son (tail) işaretçisi tutulursa baş düğüme de O(1)'de
 
 ? klasik
 Çift yönlü bağlı liste düğümünü C'de tanımlayınız ve listeyi önce baştan sona, sonra sondan başa yazdıran fonksiyonu yazınız.
-= typedef struct D { int veri; struct D *onceki, *sonraki; } D; void yaz(D *b) { D *son = NULL; for (; b; b = b->sonraki) { printf("%d ", b->veri); son = b; } for (; son; son = son->onceki) printf("%d ", son->veri); } 10 ⇄ 20 ⇄ 30 için: "10 20 30 30 20 10". Puanlama: struct 3, ileri gezme 3, geri gezme 4.
+=
+```c
+typedef struct D {
+    int veri;
+    struct D *onceki, *sonraki;
+} D;
+void yaz(D *b) {
+    D *son = NULL;
+    for (; b; b = b->sonraki) {
+        printf("%d ", b->veri);
+        son = b;
+    }
+    for (; son; son = son->onceki)
+        printf("%d ", son->veri);
+}
+```
+10 ⇄ 20 ⇄ 30 için: "10 20 30 30 20 10". Puanlama: struct 3, ileri gezme 3, geri gezme 4.
 > Geri gezmek için önce son düğüme ulaşılır.
 
 ? klasik
 Çift yönlü listenin başına eleman ekleyen fonksiyonu yazınız; boş liste durumunu ele alınız.
-= void basaEkle(D **bas, int x) { D *d = yeni(x); d->sonraki = *bas; if (*bas) (*bas)->onceki = d; *bas = d; } Puanlama: sonraki bağlantısı 3, eski başın öncekisi (boş kontrolü ile) 4, baş güncelleme 3.
+=
+```c
+void basaEkle(D **bas, int x) {
+    D *d = yeni(x);
+    d->sonraki = *bas;
+    if (*bas)
+        (*bas)->onceki = d;
+    *bas = d;
+}
+```
+Puanlama: sonraki bağlantısı 3, eski başın öncekisi (boş kontrolü ile) 4, baş güncelleme 3.
 > Liste boşken (*bas)->onceki erişimi NULL hatası olurdu.
 
 ? klasik
@@ -83,7 +109,19 @@ Tek yönlü, çift yönlü ve dairesel listeleri (a) geriye gezme, (b) verilen d
 
 ? klasik
 Dairesel bir listeyi bir tur gezip elemanlarını yazdıran fonksiyonu yazınız; boş liste durumunu ele alınız.
-= void yaz(D *bas) { if (!bas) return; D *p = bas; do { printf("%d ", p->veri); p = p->sonraki; } while (p != bas); } Puanlama: boş kontrol 2, do-while 4, durma koşulu 4.
+=
+```c
+void yaz(D *bas) {
+    if (!bas)
+        return;
+    D *p = bas;
+    do {
+        printf("%d ", p->veri);
+        p = p->sonraki;
+    } while (p != bas);
+}
+```
+Puanlama: boş kontrol 2, do-while 4, durma koşulu 4.
 > do-while, baş düğümün de yazdırılmasını sağlar; while (p != bas) baştan hiç çalışmazdı.
 
 ? klasik
@@ -144,7 +182,7 @@ Son işaretçisi tutulan tek yönlü dairesel listede başa ekleme nasıl yapıl
 > Yeni düğüm son ile eski baş arasına girer; son aynı kalır.
 
 ? coktan
-Yukarıdaki başa eklemeye ek olarak `son = d;` yapılırsa ne elde edilir?
+Son düğümü `son` ile tutulan tek yönlü dairesel listede `d->sonraki = son->sonraki; son->sonraki = d;` satırlarından sonra ayrıca `son = d;` yapılırsa ne elde edilir?
 * Sona ekleme
 - Baştan silme
 - Listeyi ters çevirme
@@ -164,12 +202,35 @@ Josephus probleminin dairesel listeyle simülasyonu O(log n) sürede çalışır
 
 ? klasik
 Çift yönlü listede işaretçisi verilen düğümü silen fonksiyonu yazınız; baş ve son düğüm durumlarını ele alınız.
-= void sil(D **bas, D *p) { if (p->onceki) p->onceki->sonraki = p->sonraki; else *bas = p->sonraki; if (p->sonraki) p->sonraki->onceki = p->onceki; free(p); } Puanlama: önceki bağlantısı ve baş durumu 4, sonraki bağlantısı ve son durumu 4, free 2.
+=
+```c
+void sil(D **bas, D *p) {
+    if (p->onceki)
+        p->onceki->sonraki = p->sonraki;
+    else
+        *bas = p->sonraki;
+    if (p->sonraki)
+        p->sonraki->onceki = p->onceki;
+    free(p);
+}
+```
+Puanlama: önceki bağlantısı ve baş durumu 4, sonraki bağlantısı ve son durumu 4, free 2.
 > İki koşul birbirinden bağımsızdır; tek elemanlı listede ikisi de NULL'dır.
 
 ? klasik
 Çift yönlü listede p düğümünden sonra x değerini ekleyen fonksiyonu yazınız. İşaretçi atamalarının sırasının önemini açıklayınız.
-= void araya(D *p, int x) { D *d = yeni(x); d->onceki = p; d->sonraki = p->sonraki; if (p->sonraki) p->sonraki->onceki = d; p->sonraki = d; } p->sonraki, diğer atamalar yapılmadan değiştirilirse eski sonraki düğümün adresi kaybolur; bu yüzden p->sonraki en son güncellenir. Puanlama: dört atama 6, son düğüm kontrolü 2, sıra açıklaması 2.
+=
+```c
+void araya(D *p, int x) {
+    D *d = yeni(x);
+    d->onceki = p;
+    d->sonraki = p->sonraki;
+    if (p->sonraki)
+        p->sonraki->onceki = d;
+    p->sonraki = d;
+}
+```
+p->sonraki, diğer atamalar yapılmadan değiştirilirse eski sonraki düğümün adresi kaybolur; bu yüzden p->sonraki en son güncellenir. Puanlama: dört atama 6, son düğüm kontrolü 2, sıra açıklaması 2.
 > Çizim yaparak işaretçileri takip etmek hataları önler.
 
 ? klasik
@@ -184,12 +245,42 @@ Josephus probleminin özyinelemeli formülünü (J(1) = 0, J(n) = (J(n − 1) + 
 
 ? klasik
 Son işaretçisi tutulan tek yönlü dairesel listede başa ekleme ve sona ekleme fonksiyonlarını yazınız; boş liste durumunu ele alınız.
-= void basaEkle(D **son, int x) { D *d = yeni(x); if (!*son) { d->sonraki = d; *son = d; return; } d->sonraki = (*son)->sonraki; (*son)->sonraki = d; } void sonaEkle(D **son, int x) { basaEkle(son, x); *son = (*son)->sonraki; } Puanlama: boş liste (kendini gösteren düğüm) 3, başa ekleme 4, sona ekleme 3.
+=
+```c
+void basaEkle(D **son, int x) {
+    D *d = yeni(x);
+    if (!*son) {
+        d->sonraki = d;
+        *son = d;
+        return;
+    }
+    d->sonraki = (*son)->sonraki;
+    (*son)->sonraki = d;
+}
+void sonaEkle(D **son, int x) {
+    basaEkle(son, x);
+    *son = (*son)->sonraki;
+}
+```
+Puanlama: boş liste (kendini gösteren düğüm) 3, başa ekleme 4, sona ekleme 3.
 > Sona ekleme = başa ekle + son işaretçisini bir ilerlet.
 
 ? klasik
 Çift yönlü bir listeyi yerinde ters çeviren fonksiyonu yazınız.
-= D *ters(D *bas) { D *p = bas, *t = NULL; while (p) { t = p->onceki; p->onceki = p->sonraki; p->sonraki = t; p = p->onceki; } return t ? t->onceki : bas; } Her düğümde önceki ve sonraki takas edilir; döngü bittiğinde t, eski sondan bir önceki düğümün (yeni ikinci düğüm) işaretçilerini tutar ve yeni baş t->onceki'dir. Puanlama: takas 5, ilerleme 2, yeni baş 3.
+=
+```c
+D *ters(D *bas) {
+    D *p = bas, *t = NULL;
+    while (p) {
+        t = p->onceki;
+        p->onceki = p->sonraki;
+        p->sonraki = t;
+        p = p->onceki;
+    }
+    return t ? t->onceki : bas;
+}
+```
+Her düğümde önceki ve sonraki takas edilir; döngü bittiğinde t, eski sondan bir önceki düğümün (yeni ikinci düğüm) işaretçilerini tutar ve yeni baş t->onceki'dir. Puanlama: takas 5, ilerleme 2, yeni baş 3.
 > Tek yönlü ters çevirmeden farklı olarak yeni düğüm/ek işaretçi zinciri gerekmez; yalnızca iki alan takas edilir.
 
 ## zor
@@ -255,12 +346,38 @@ Tek yönlü dairesel listede yalnızca son işaretçisi tutulursa, son düğüm�
 
 ? klasik
 Nöbetçi düğümlü çift yönlü dairesel listede sona ekleme ve verilen düğümü silme fonksiyonlarını yazınız; özel durum kontrolü gerekmediğini gösteriniz.
-= Başlangıç: nob->onceki = nob->sonraki = nob. void sonaEkle(D *nob, int x) { D *d = yeni(x); d->onceki = nob->onceki; d->sonraki = nob; nob->onceki->sonraki = d; nob->onceki = d; } void sil(D *p) { p->onceki->sonraki = p->sonraki; p->sonraki->onceki = p->onceki; free(p); } Komşular her zaman gerçek düğümdür (nöbetçi dahil); NULL kontrolü, baş/son ayrımı yoktur. Puanlama: başlangıç 2, sonaEkle 4, sil 3, açıklama 1.
+= Başlangıç: nob->onceki = nob->sonraki = nob.
+```c
+void sonaEkle(D *nob, int x) {
+    D *d = yeni(x);
+    d->onceki = nob->onceki;
+    d->sonraki = nob;
+    nob->onceki->sonraki = d;
+    nob->onceki = d;
+}
+void sil(D *p) {
+    p->onceki->sonraki = p->sonraki;
+    p->sonraki->onceki = p->onceki;
+    free(p);
+}
+```
+Komşular her zaman gerçek düğümdür (nöbetçi dahil); NULL kontrolü, baş/son ayrımı yoktur. Puanlama: başlangıç 2, sonaEkle 4, sil 3, açıklama 1.
 > Bu, en sade ve en az hataya açık liste gerçeklemesidir.
 
 ? klasik
 Dairesel listede döngünün uzunluğunu (eleman sayısını) bulan fonksiyonu yazınız. Ayrıca tek yönlü bir listenin "dairesel olup olmadığını" (son düğüm başa bağlanmış mı) kontrol eden basit bir yöntem öneriniz.
-= int uzunluk(D *bas) { if (!bas) return 0; int n = 1; for (D *p = bas->sonraki; p != bas; p = p->sonraki) n++; return n; } Dairesellik kontrolü: baştan ilerle; NULL'a ulaşırsan dairesel değil, başa geri dönersen daireseldir (genel döngüler için Floyd algoritması kullanılır). Puanlama: uzunluk 5, kontrol yöntemi 5.
+=
+```c
+int uzunluk(D *bas) {
+    if (!bas)
+        return 0;
+    int n = 1;
+    for (D *p = bas->sonraki; p != bas; p = p->sonraki)
+        n++;
+    return n;
+}
+```
+Dairesellik kontrolü: baştan ilerle; NULL'a ulaşırsan dairesel değil, başa geri dönersen daireseldir (genel döngüler için Floyd algoritması kullanılır). Puanlama: uzunluk 5, kontrol yöntemi 5.
 > Döngü başa değil ortadaki bir düğüme bağlanıyorsa basit kontrol sonsuz döngüye girer; Floyd güvenlidir.
 
 ? klasik
@@ -286,8 +403,19 @@ LRU (en uzun süredir kullanılmayan) önbelleği için çift yönlü liste ile 
 ## kolay
 
 ? klasik
-Çift yönlü bir listenin son düğümünü (baştan başlayarak) bulup listeyi sondan başa yazdıran fonksiyonu yazınız. Neden tek yönlü listede bu işlemin özyineleme veya ek bellek olmadan O(n)'de yapılamadığını açıklayınız.
-= void geriYaz(D *b) { if (!b) return; while (b->sonraki) b = b->sonraki; for (; b; b = b->onceki) printf("%d ", b->veri); } Tek yönlü listede geriye işaretçi olmadığından sondan başa gitmek için ya özyineleme (çağrı yığını, O(n) bellek), ya ek bir yığın/dizi, ya da listeyi ters çevirmek gerekir. Puanlama: kod 6, açıklama 4.
+Çift yönlü bir listenin son düğümünü (baştan başlayarak) bulup listeyi sondan başa yazdıran fonksiyonu yazınız. Tek yönlü listede bu işlemin neden doğrudan yapılamadığını ve hangi yollarla yapılabileceğini açıklayınız.
+=
+```c
+void geriYaz(D *b) {
+    if (!b)
+        return;
+    while (b->sonraki)
+        b = b->sonraki;
+    for (; b; b = b->onceki)
+        printf("%d ", b->veri);
+}
+```
+Tek yönlü listede geriye işaretçi olmadığından sondan başa gitmek için ya özyineleme (çağrı yığını, O(n) bellek), ya ek bir yığın/dizi, ya da listeyi ters çevirmek gerekir. Puanlama: kod 6, açıklama 4.
 > Çift yönlülük bu işlemi doğal hâle getirir.
 
 ## orta

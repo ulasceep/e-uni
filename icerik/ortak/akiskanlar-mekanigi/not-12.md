@@ -135,7 +135,7 @@ büyükse eksik Re benzerliği kabul edilebilir hata verir.
 
 ## 5. Deney verilerinin sunumu
 
-Boyut analizi deney sayısını azaltır. Örneğin küre sürüklemesinde beş değişkenin her biri için beş değer denenecek olsa 5⁴ = 625 deney
+Boyut analizi deney sayısını azaltır. Örneğin küre sürüklemesinde dört bağımsız değişkenin (V, D, ρ, μ) her biri için beş değer denenecek olsa 5⁴ = 625 deney
 gerekirdi; boyutsuz biçimde yalnızca Re değiştirilerek C_D–Re eğrisi birkaç deneyle elde edilir ve bu eğri her akışkan, her çap ve her hız
 için geçerlidir. Bu nedenle akışkanlar mekaniği verileri (Moody diyagramı, C_D eğrileri, pompa karakteristikleri) daima boyutsuz sunulur.
 

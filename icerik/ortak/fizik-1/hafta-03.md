@@ -128,7 +128,7 @@ Bir nehir 3 m/s ile akıyor. Suya göre 4 m/s hızla akıntıya dik yönelen tek
 > Dik vektörler: √(4² + 3²) = 5 m/s.
 
 ? coktan
-Aynı nehir 80 m genişliğindeyse tekne karşıya kaç saniyede geçer ve akıntı yönünde ne kadar sürüklenir?
+80 m genişliğindeki bir nehir 3 m/s hızla akıyor. Suya göre 4 m/s hızla akıntıya dik yönelen tekne karşıya kaç saniyede geçer ve akıntı yönünde ne kadar sürüklenir?
 - 16 s, 48 m
 * 20 s, 60 m
 - 20 s, 80 m

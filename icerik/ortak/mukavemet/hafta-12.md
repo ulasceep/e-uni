@@ -172,7 +172,7 @@ L = 6 m basit kirişe soldan 2 m'de P = 30 kN etkiyor (EI = 2×10¹³ N·mm²). 
 > Pa²b²/(3EIL).
 
 ? coktan
-Aynı kirişte en büyük sehim nerede oluşur?
+L = 6 m basit kirişe soldan 2 m'de tekil yük etkiyor. En büyük sehim nerede oluşur?
 - x = 2 m (yük altında)
 * x ≈ 2,73 m
 - x = 3 m (orta)
@@ -211,8 +211,8 @@ Bir ucu ankastre, diğer ucu serbest L boyundaki konsol kirişe, ankastreden iti
 
 ? klasik
 Eğrilik–moment bağıntısındaki küçük eğim varsayımının ne zaman geçersiz olduğunu açıklayınız. 2 m'lik konsol uçta 8,33 mm sehim yapıyorsa varsayımın hatasını tahmin ediniz.
-= Tam ifade 1/ρ = v″/(1 + v′²)^(3/2). Varsayım v′² ≪ 1'dir. Örnekte en büyük eğim θ = 3v/L = 3·8,33/2000 = **0,0125 rad** ⇒ v′² ≈ 1,56×10⁻⁴ ⇒ payda (1 + v′²)^(3/2) ≈ 1,000234 ⇒ hata **%0,02** gibi ihmal edilebilir düzeydedir. Varsayım, eğimin 0,1 rad (~6°) mertebesini aştığı **çok esnek elemanlarda** (ince yaylar, uzun çubuklar, olta kamışları) geçersizdir; bunlarda **büyük sehim (elastika)** çözümleri gerekir. Puanlama: tam ifade 2, eğim hesabı 2, hata 2, geçersizlik örnekleri 1. {{neden: Eğri geometrisinden tam eğrilik bağıntısını yaz ¦ Küçük eğim yaklaşımının geçerlilik koşulunu belirt ¦ Verilen uç sehiminden konsoldaki en büyük eğimi bul ¦ Eğimin karesini alarak v′² büyüklüğünü bul ¦ Tam eğrilik paydasındaki düzeltme çarpanını bul ¦ Paydanın birden sapmasından bağıl yüzde hatayı belirle}}
-> Konsolun uç eğimi θ = PL²/(2EI) = 3v/(2L) ile de bulunabilir; burada 0,00625 rad'dır ve hata daha da küçüktür.
+= Tam ifade 1/ρ = v″/(1 + v′²)^(3/2). Varsayım v′² ≪ 1'dir. Örnekte en büyük eğim θ = PL²/(2EI) = 3v/(2L) = 3·8,33/(2·2000) = **0,00625 rad** ⇒ v′² ≈ 3,9×10⁻⁵ ⇒ payda (1 + v′²)^(3/2) ≈ 1,00006 ⇒ hata **%0,006** gibi ihmal edilebilir düzeydedir. Varsayım, eğimin 0,1 rad (~6°) mertebesini aştığı **çok esnek elemanlarda** (ince yaylar, uzun çubuklar, olta kamışları) geçersizdir; bunlarda **büyük sehim (elastika)** çözümleri gerekir. Puanlama: tam ifade 2, eğim hesabı 2, hata 2, geçersizlik örnekleri 1. {{neden: Eğri geometrisinden tam eğrilik bağıntısını yaz ¦ Küçük eğim yaklaşımının geçerlilik koşulunu belirt ¦ Verilen uç sehiminden konsoldaki en büyük eğimi bul ¦ Eğimin karesini alarak v′² büyüklüğünü bul ¦ Tam eğrilik paydasındaki düzeltme çarpanını bul ¦ Paydanın birden sapmasından bağıl yüzde hatayı belirle}}
+> Eğim bağıntısı, v = PL³/(3EI) ile θ = PL²/(2EI) oranından gelir.
 
 ? klasik
 Basit mesnetli L açıklıklı kirişin sol yarısında (0 ≤ x ≤ L/2) düzgün w yükü vardır. Macaulay fonksiyonlarıyla moment ifadesini yazınız ve orta noktadaki sehimi bulunuz.

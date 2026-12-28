@@ -85,7 +85,7 @@ Yorum: x = 1 iken 2 bitlik **yukarı sayıcı**, x = 0 iken durur; y = 1 sayıc�
 ## 8. Durum indirgemeye ön bakış
 
 İki durum, **her giriş için aynı çıkışı** veriyor ve **eşdeğer sonraki durumlara** gidiyorsa eşdeğerdir ve birleştirilebilir (12. hafta).
-Örnek 1'de 10 ve 11 durumları her iki girişte aynı sonraki durumu (00, 10) ve aynı çıkışı veriyor ⇒ eşdeğer.
+Örnek 1'de 10 ve 11 durumları her iki girişte aynı sonraki durumu (00, 10) ve aynı çıkışı veriyor ⇒ eşdeğer. Birleştirince 01 de aynı satırı verir ⇒ devre 2 duruma iner.
 
 ## Sınavda nasıl çıkar?
 

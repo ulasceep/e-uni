@@ -331,7 +331,7 @@ Deri iki katmandan oluşur: yüzeyde **epidermis**, altında **dermis**. Altınd
 **Epidermis** çok katlı yassı keratinize epiteldir ve **damarsızdır**. Derinden yüzeye katmanları şunlardır:
 1. Stratum basale: Bölünen kök hücreler, melanositler ve Merkel hücreleri.
 2. Stratum spinosum: Hücreler birbirine sıkıca bağlıdır; Langerhans hücreleri burada yoğundur.
-3. Stratum granulosum: Keratin yapımı başlar, hücreler ölmeye başlar.
+3. Stratum granulosum: Keratohiyalin granülleri görülür, keratinleşme belirginleşir; hücreler ölmeye başlar.
 4. Stratum lucidum: Yalnızca kalın deride (avuç içi, ayak tabanı) bulunur.
 5. Stratum corneum: Ölü, keratinle dolu yassı hücreler; su geçirmez koruyucu tabaka.
 

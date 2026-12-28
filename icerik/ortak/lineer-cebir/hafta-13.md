@@ -54,12 +54,12 @@ Her gerçek simetrik matris köşegenleştirilebilir.
 
 ? klasik
 A = [4 1; 2 3] matrisini köşegenleştiriniz (P ve D'yi bulunuz) ve AP = PD eşitliğiyle kontrol ediniz.
-= det(A − λI) = λ² − 7λ + 10 = (λ − 2)(λ − 5). λ = 5: v₁ = (1, 1); λ = 2: v₂ = (1, −2). P = [1 1; 1 −2], D = diag(5, 2). Kontrol: AP = [4 + 1  4 − 2; 2 + 3  2 − 6] = [5 2; 5 −4]; PD = [5 2; 5 −4] ✓. Puanlama: özdeğerler 3, özvektörler 3, P ve D 2, kontrol 2. {{neden: Karakteristik polinomu açıp çarpanlarına ayır ¦ İlk özdeğere karşılık gelen özvektörü bul ¦ İkinci özdeğere karşılık gelen özvektörü bul ¦ Özvektörleri P sütunlarına, özdeğerleri aynı sırayla D'ye yaz ¦ AP ve PD çarpımlarını ayrı ayrı alıp eşitliği doğrula}}
+= det(A − λI) = λ² − 7λ + 10 = (λ − 2)(λ − 5). λ = 5: v₁ = (1, 1); λ = 2: v₂ = (1, −2). P = [1 1; 1 −2], D = diag(5, 2). Kontrol: AP = [4 + 1, 4 − 2; 2 + 3, 2 − 6] = [5 2; 5 −4]; PD = [5 2; 5 −4] ✓. Puanlama: özdeğerler 3, özvektörler 3, P ve D 2, kontrol 2. {{neden: Karakteristik polinomu açıp çarpanlarına ayır ¦ İlk özdeğere karşılık gelen özvektörü bul ¦ İkinci özdeğere karşılık gelen özvektörü bul ¦ Özvektörleri P sütunlarına, özdeğerleri aynı sırayla D'ye yaz ¦ AP ve PD çarpımlarını ayrı ayrı alıp eşitliği doğrula}}
 > P'nin sütun sırası ile D'nin köşegen sırası uyumlu olmalıdır.
 
 ? klasik
 A = [4 1; 2 3] için Aⁿ formülünü köşegenleştirmeyle bulunuz ve A² ile kontrol ediniz.
-= P = [1 1; 1 −2], D = diag(5, 2), P⁻¹ = (1/3)[2 1; 1 −1]. Aⁿ = PDⁿP⁻¹ = [5ⁿ 2ⁿ; 5ⁿ −2·2ⁿ]·(1/3)[2 1; 1 −1] = (1/3)[2·5ⁿ + 2ⁿ  5ⁿ − 2ⁿ; 2·5ⁿ − 2ⁿ⁺¹  5ⁿ + 2ⁿ⁺¹]. n = 2: (1/3)[50 + 4  25 − 4; 50 − 8  25 + 8] = [18 7; 14 11]; doğrudan A² = [16 + 2  4 + 3; 8 + 6  2 + 9] = [18 7; 14 11] ✓. Puanlama: P⁻¹ 2, çarpım 5, kontrol 3. {{neden: Köşegenleştirme matrislerini yazıp P'nin tersini bul ¦ Köşegen elemanların n. kuvvetini alıp üç matrisi çarp ¦ Formülde n yerine iki koyup doğrudan A² ile karşılaştır}}
+= P = [1 1; 1 −2], D = diag(5, 2), P⁻¹ = (1/3)[2 1; 1 −1]. Aⁿ = PDⁿP⁻¹ = [5ⁿ 2ⁿ; 5ⁿ −2·2ⁿ]·(1/3)[2 1; 1 −1] = (1/3)[2·5ⁿ + 2ⁿ, 5ⁿ − 2ⁿ; 2·5ⁿ − 2ⁿ⁺¹, 5ⁿ + 2ⁿ⁺¹]. n = 2: (1/3)[50 + 4, 25 − 4; 50 − 8, 25 + 8] = [18 7; 14 11]; doğrudan A² = [16 + 2, 4 + 3; 8 + 6, 2 + 9] = [18 7; 14 11] ✓. Puanlama: P⁻¹ 2, çarpım 5, kontrol 3. {{neden: Köşegenleştirme matrislerini yazıp P'nin tersini bul ¦ Köşegen elemanların n. kuvvetini alıp üç matrisi çarp ¦ Formülde n yerine iki koyup doğrudan A² ile karşılaştır}}
 > n = 5 için [2094 1031; 2062 1063] elde edilir.
 
 ? klasik

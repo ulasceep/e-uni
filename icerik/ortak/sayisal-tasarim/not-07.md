@@ -59,7 +59,9 @@ Parçalar a (üst), b (sağ üst), c (sağ alt), d (alt), e (sol alt), f (sol ü
 | a | 0, 2, 3, 5, 6, 7, 8, 9 | A + C + BD + B'D' |
 | b | 0, 1, 2, 3, 4, 7, 8, 9 | B' + C'D' + CD |
 | c | 0, 1, 3, 4, 5, 6, 7, 8, 9 | B + C' + D |
+| d | 0, 2, 3, 5, 6, 8, 9 | A + CD' + B'C + B'D' + BC'D |
 | e | 0, 2, 6, 8 | B'D' + CD' |
+| f | 0, 4, 5, 6, 8, 9 | A + BC' + BD' + C'D' |
 | g | 2, 3, 4, 5, 6, 8, 9 | A + B'C + BC' + CD' |
 
 (Ortak katotlu gösterge varsayılmıştır: 1 = parça yanar. Ortak anotlu göstergede çıkışlar terslenir.)

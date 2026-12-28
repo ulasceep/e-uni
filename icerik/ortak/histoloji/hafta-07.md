@@ -185,7 +185,7 @@ Aralıklı bağlantıların yapısını açıklayınız; bu bağlantılardan han
 
 ? klasik
 Granülasyon dokusunun bileşenlerini, görünümünü ve yara iyileşmesindeki önemini açıklayınız. Hemşire granülasyon dokusunun sağlıklı olup olmadığını nasıl değerlendirir?
-= Bileşenler: yeni kılcal damarlar (anjiyogenez), çoğalan fibroblastlar, gevşek ESM ve tip III kollajen; makrofajlar da bulunur. Görünüm: kırmızı-pembe, nemli, granüler, kolay kanayan doku. Önemi: yara tabanını doldurur, epitel göçü için zemin oluşturur, kontraksiyon ve skar oluşumuna temel olur. Değerlendirme: sağlıklı doku kırmızı-pembe, nemli ve granülerdir; soluk, koyu kırmızı, kolay kanayan veya kötü kokulu doku enfeksiyon ya da yetersiz kan akımını düşündürür; sarı yapışkan (slough) veya siyah (eskar) doku ölü dokudur. Puanlama: bileşenler 2, görünüm 1, önem 1, değerlendirme 2 (toplam 6).
+= Bileşenler: yeni kılcal damarlar (anjiyogenez), çoğalan fibroblastlar, gevşek ESM ve tip III kollajen; makrofajlar da bulunur. Görünüm: kırmızı-pembe, nemli, granüler, kolay kanayan doku. Önemi: yara tabanını doldurur, epitel göçü için zemin oluşturur, kontraksiyon ve skar oluşumuna temel olur. Değerlendirme: sağlıklı doku kırmızı-pembe, nemli ve granülerdir (damardan zengin olduğu için kanayabilir); soluk ya da koyu kırmızı, hafif temasta dağılıp kanayan (frajil) veya kötü kokulu doku enfeksiyonu ya da yetersiz kan akımını düşündürür; sarı yapışkan (slough) veya siyah (eskar) doku ölü dokudur. Puanlama: bileşenler 2, görünüm 1, önem 1, değerlendirme 2 (toplam 6).
 > Değerlendirme bulgularının kaydedilmesi ve değişikliklerin bildirilmesi eklenebilir.
 
 ? klasik

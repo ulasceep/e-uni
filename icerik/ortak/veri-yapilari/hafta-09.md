@@ -73,17 +73,50 @@ Aynı değerler farklı sıralarla eklendiğinde farklı şekilli BST'ler oluşa
 
 ? klasik
 BST'de arama yapan fonksiyonu (döngüyle) C ile yazınız ve karmaşıklığını ağacın yüksekliği cinsinden belirtiniz.
-= Dugum *ara(Dugum *k, int x) { while (k && k->veri != x) k = (x < k->veri) ? k->sol : k->sag; return k; } Karmaşıklık O(h): dengeli ağaçta O(log n), dejenere ağaçta O(n). Puanlama: döngü 4, yön seçimi 3, NULL dönüşü 1, karmaşıklık 2.
+=
+```c
+Dugum *ara(Dugum *k, int x) {
+    while (k && k->veri != x)
+        k = (x < k->veri) ? k->sol : k->sag;
+    return k;
+}
+```
+Karmaşıklık O(h): dengeli ağaçta O(log n), dejenere ağaçta O(n). Puanlama: döngü 4, yön seçimi 3, NULL dönüşü 1, karmaşıklık 2.
 > Her adımda ağacın bir seviyesi aşağı inilir.
 
 ? klasik
 BST'ye ekleme yapan özyinelemeli fonksiyonu yazınız; tekrarlı değerlerin nasıl ele alındığını belirtiniz.
-= Dugum *ekle(Dugum *k, int x) { if (!k) return yeni(x); if (x < k->veri) k->sol = ekle(k->sol, x); else if (x > k->veri) k->sag = ekle(k->sag, x); return k; } Eşit değer bulunduğunda hiçbir şey yapılmaz (tekrar eklenmez). Puanlama: temel durum 3, özyinelemeli ekleme 4, dönüş 1, tekrar açıklaması 2.
+=
+```c
+Dugum *ekle(Dugum *k, int x) {
+    if (!k)
+        return yeni(x);
+    if (x < k->veri)
+        k->sol = ekle(k->sol, x);
+    else if (x > k->veri)
+        k->sag = ekle(k->sag, x);
+    return k;
+}
+```
+Eşit değer bulunduğunda hiçbir şey yapılmaz (tekrar eklenmez). Puanlama: temel durum 3, özyinelemeli ekleme 4, dönüş 1, tekrar açıklaması 2.
 > Fonksiyon alt ağacın (değişmiş olabilecek) kökünü döndürür.
 
 ? klasik
 BST'de en küçük ve en büyük değeri bulan iki fonksiyon yazınız; 50, 30, 70, 20, 40, 60, 80 ağacı için sonuçları veriniz.
-= int enKucuk(Dugum *k) { while (k->sol) k = k->sol; return k->veri; } int enBuyuk(Dugum *k) { while (k->sag) k = k->sag; return k->veri; } Sonuçlar 20 ve 80. Puanlama: iki fonksiyon 4+4, sonuçlar 2.
+=
+```c
+int enKucuk(Dugum *k) {
+    while (k->sol)
+        k = k->sol;
+    return k->veri;
+}
+int enBuyuk(Dugum *k) {
+    while (k->sag)
+        k = k->sag;
+    return k->veri;
+}
+```
+Sonuçlar 20 ve 80. Puanlama: iki fonksiyon 4+4, sonuçlar 2.
 > İkisi de O(h)'dir.
 
 ? klasik
@@ -169,12 +202,51 @@ Yukarıdaki BST'den (45, 15, 79, 90, 10, 55, 12, 20, 50) kök 45 silinirse (inor
 
 ? klasik
 BST'den silme yapan özyinelemeli fonksiyonu C ile yazınız (iki çocuklu durumda inorder ardılını kullanınız).
-= Dugum *sil(Dugum *k, int x) { if (!k) return NULL; if (x < k->veri) k->sol = sil(k->sol, x); else if (x > k->veri) k->sag = sil(k->sag, x); else { if (!k->sol) { Dugum *s = k->sag; free(k); return s; } if (!k->sag) { Dugum *s = k->sol; free(k); return s; } Dugum *a = k->sag; while (a->sol) a = a->sol; k->veri = a->veri; k->sag = sil(k->sag, a->veri); } return k; } Puanlama: arama 2, yaprak/tek çocuk 3, iki çocuk 4, free 1.
+=
+```c
+Dugum *sil(Dugum *k, int x) {
+    if (!k)
+        return NULL;
+    if (x < k->veri)
+        k->sol = sil(k->sol, x);
+    else if (x > k->veri)
+        k->sag = sil(k->sag, x);
+    else {
+        if (!k->sol) {
+            Dugum *s = k->sag;
+            free(k);
+            return s;
+        }
+        if (!k->sag) {
+            Dugum *s = k->sol;
+            free(k);
+            return s;
+        }
+        Dugum *a = k->sag;
+        while (a->sol)
+            a = a->sol;
+        k->veri = a->veri;
+        k->sag = sil(k->sag, a->veri);
+    }
+    return k;
+}
+```
+Puanlama: arama 2, yaprak/tek çocuk 3, iki çocuk 4, free 1.
 > Yaprak durumu "sol NULL" dalına düşer ve NULL döndürülür.
 
 ? klasik
 Bir ikili ağacın BST olup olmadığını kontrol eden fonksiyonu yazınız; sadece çocuklarla karşılaştırmanın neden yetersiz olduğunu bir örnekle gösteriniz.
-= int bstMi(Dugum *k, long alt, long ust) { if (!k) return 1; if (k->veri <= alt || k->veri >= ust) return 0; return bstMi(k->sol, alt, k->veri) && bstMi(k->sag, k->veri, ust); } İlk çağrı bstMi(kok, LONG_MIN, LONG_MAX). Karşı örnek: kök 50, sol 30, 30'un sağ çocuğu 55: her düğüm çocuklarıyla uyumlu (30 < 55) ama 55 > 50 olduğundan sol alt ağaçta olamaz. (Alternatif: inorder sıralı mı kontrolü.) Puanlama: fonksiyon 6, karşı örnek 4.
+=
+```c
+int bstMi(Dugum *k, long alt, long ust) {
+    if (!k)
+        return 1;
+    if (k->veri <= alt || k->veri >= ust)
+        return 0;
+    return bstMi(k->sol, alt, k->veri) && bstMi(k->sag, k->veri, ust);
+}
+```
+İlk çağrı bstMi(kok, LONG_MIN, LONG_MAX). Karşı örnek: kök 50, sol 30, 30'un sağ çocuğu 55: her düğüm çocuklarıyla uyumlu (30 < 55) ama 55 > 50 olduğundan sol alt ağaçta olamaz. (Alternatif: inorder sıralı mı kontrolü.) Puanlama: fonksiyon 6, karşı örnek 4.
 > Her düğüm, atalarından gelen bir aralığa uymalıdır.
 
 ? klasik
@@ -184,7 +256,20 @@ Ekleme sırasının BST yüksekliğine etkisini 1, 2, 3, 4, 5 ve 3, 1, 4, 2, 5 s
 
 ? klasik
 8, 3, 10, 1, 6, 14, 4, 7, 13 BST'sinde 5 ile 12 arasındaki (dahil) değerleri artan sırada yazdıran aralık sorgusu fonksiyonunu yazınız ve sonucu veriniz.
-= void aralik(Dugum *k, int a, int b) { if (!k) return; if (a < k->veri) aralik(k->sol, a, b); if (a <= k->veri && k->veri <= b) printf("%d ", k->veri); if (k->veri < b) aralik(k->sag, a, b); } Sonuç: 6 7 8 10. Puanlama: budama koşulları 4, inorder sırası 3, sonuç 3.
+=
+```c
+void aralik(Dugum *k, int a, int b) {
+    if (!k)
+        return;
+    if (a < k->veri)
+        aralik(k->sol, a, b);
+    if (a <= k->veri && k->veri <= b)
+        printf("%d ", k->veri);
+    if (k->veri < b)
+        aralik(k->sag, a, b);
+}
+```
+Sonuç: 6 7 8 10. Puanlama: budama koşulları 4, inorder sırası 3, sonuç 3.
 > Aralık dışındaki alt ağaçlar ziyaret edilmez; maliyet O(h + k) (k: çıktı sayısı).
 
 ## zor
@@ -255,7 +340,21 @@ Preorder sırası 8 3 1 6 4 7 10 14 13 olan BST'yi kurunuz ve postorder sırası
 
 ? klasik
 BST'de iki düğümün en yakın ortak atasını (LCA) bulan O(h) fonksiyonu yazınız. 8, 3, 10, 1, 6, 14, 4, 7, 13 ağacında (4, 7), (1, 7) ve (13, 4) çiftleri için sonuçları veriniz.
-= int lca(Dugum *k, int a, int b) { while (k) { if (a < k->veri && b < k->veri) k = k->sol; else if (a > k->veri && b > k->veri) k = k->sag; else return k->veri; } return −1; } (4, 7) → 6; (1, 7) → 3; (13, 4) → 8. Puanlama: fonksiyon 6, üç sonuç 4.
+=
+```c
+int lca(Dugum *k, int a, int b) {
+    while (k) {
+        if (a < k->veri && b < k->veri)
+            k = k->sol;
+        else if (a > k->veri && b > k->veri)
+            k = k->sag;
+        else
+            return k->veri;
+    }
+    return -1;
+}
+```
+(4, 7) → 6; (1, 7) → 3; (13, 4) → 8. Puanlama: fonksiyon 6, üç sonuç 4.
 > İki değer bir düğümün farklı taraflarına düştüğünde o düğüm LCA'dır.
 
 ? klasik
@@ -265,7 +364,19 @@ BST'de k'inci en küçük elemanı bulmanın iki yolunu karşılaştırınız: (
 
 ? klasik
 Sıralı bir diziden (ör. 1..7) yüksekliği en küçük olan BST'yi oluşturan algoritmayı yazınız ve 1..7 için ağacın preorder sırasını veriniz.
-= Dugum *olustur(int a[], int l, int r) { if (l > r) return NULL; int m = (l + r) / 2; Dugum *k = yeni(a[m]); k->sol = olustur(a, l, m − 1); k->sag = olustur(a, m + 1, r); return k; } 1..7: kök 4; sol 2 (1, 3); sağ 6 (5, 7). Preorder: 4 2 1 3 6 5 7. Yükseklik 2, O(n) zaman. Puanlama: algoritma 6, preorder 4.
+=
+```c
+Dugum *olustur(int a[], int l, int r) {
+    if (l > r)
+        return NULL;
+    int m = (l + r) / 2;
+    Dugum *k = yeni(a[m]);
+    k->sol = olustur(a, l, m - 1);
+    k->sag = olustur(a, m + 1, r);
+    return k;
+}
+```
+1..7: kök 4; sol 2 (1, 3); sağ 6 (5, 7). Preorder: 4 2 1 3 6 5 7. Yükseklik 2, O(n) zaman. Puanlama: algoritma 6, preorder 4.
 > Ortadaki eleman kök seçilerek her iki tarafa eşit sayıda eleman düşer.
 
 ? klasik

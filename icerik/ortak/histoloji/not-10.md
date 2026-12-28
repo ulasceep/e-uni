@@ -34,7 +34,7 @@ Plazma yaklaşık **%90–92 su**, **%7 plazma proteini** (toplam yaklaşık 6�
 |---|---|---|
 | Tüp tipi | Antikoagülanlı (mor EDTA, mavi sitrat, yeşil heparin) | Antikoagülansız düz/jelli (sarı/kırmızı) |
 | Fibrinojen ve pıhtılaşma faktörleri | Var | Yok (pıhtıda tüketilir) |
-| Klinik kullanım örneği | Tam kan sayımı, PT/aPTT | Biyokimya (glukoz, karaciğer/böbrek testleri) |
+| Klinik kullanım örneği | Pıhtılaşma testleri (PT/aPTT, sitratlı mavi tüp) | Biyokimya (glukoz, karaciğer/böbrek testleri) |
 
 > 💡 **Akılda tutma:** "Serum = Plazma − Fibrinojen" eşitliğini unutmayın.
 

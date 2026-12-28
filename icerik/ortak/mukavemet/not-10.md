@@ -27,10 +27,10 @@ Eksenler θ açısıyla (saat yönü tersine) döndürülürse:
   birbirine diktir.
 - **En büyük düzlem içi kayma gerilmesi**: τ_max = R, asal doğrultulara **45°** açıda; bu düzlemlerde normal gerilme
   σ_ort = (σ_x + σ_y)/2. {{neden: -}}
-- Örnek: σ_x = 80, σ_y = −40, τ_xy = 30 ⇒ σ_ort = 20, R ≈ 67,1 ⇒ **σ₁ ≈ 87,1**, **σ₂ ≈ −47,1 MPa**, θ_p ≈ 13,3°, {{neden:  ¦ Ortalama gerilmeyi ve Mohr çemberi yarıçapı R değerini belirle ¦ σ_ort ile R'yi toplayıp çıkar; asal açıyı tan 2θ_p bağıntısından bul}}
-  τ_max ≈ 67,1 MPa. {{neden: En büyük düzlem içi kayma gerilmesi R değerine eşittir}}
-- Özel durumlar: tek eksenli σ ⇒ τ_max = σ/2 (45°'de; sünek çubuklarda 45° kayma çizgileri); **saf kayma** τ ⇒ {{neden: -}}
-  σ₁ = τ, σ₂ = −τ (45°'de; gevrek milin helis kırılması).
+- Örnek: σ_x = 80, σ_y = −40, τ_xy = 30 ⇒ σ_ort = 20, R ≈ 67,1 ⇒ **σ₁ ≈ 87,1**, **σ₂ ≈ −47,1 MPa**, θ_p ≈ 13,3°,
+  τ_max ≈ 67,1 MPa. {{neden:  ¦ Ortalama gerilmeyi ve Mohr çemberi yarıçapı R değerini belirle ¦ σ_ort ile R'yi toplayıp çıkar; asal açıyı tan 2θ_p bağıntısından bul}}
+- Özel durumlar: tek eksenli σ ⇒ τ_max = σ/2 (45°'de; sünek çubuklarda 45° kayma çizgileri); **saf kayma** τ ⇒
+  σ₁ = τ, σ₂ = −τ (45°'de; gevrek milin helis kırılması). {{neden: -}}
 - **Mutlak en büyük kayma**: üç asal gerilme (σ₃ = 0 dahil) düşünülür: τ_mutlak = (σ_maks − σ_min)/2. σ₁ ve σ₂ aynı
   işaretliyse τ_mutlak = σ₁/2 düzlem içi değerden büyüktür.
 
@@ -57,7 +57,7 @@ kullanılır: ε_θ = ε_x cos²θ + ε_y sin²θ + γ_xy sin θ cos θ. {{neden
 - **60° (delta) rozet** (0°, 60°, 120°): ε_x = ε_a, ε_y = (2ε_b + 2ε_c − ε_a)/3, γ_xy = 2(ε_b − ε_c)/√3.
 - Örnek (45°): ε_a = 500μ, ε_b = 300μ, ε_c = −100μ ⇒ γ_xy = 200μ ⇒ ε₁ ≈ 516μ, ε₂ ≈ −116μ. {{neden:  ¦ Ölçümleri rozet γ_xy bağıntısında yerine koy ¦ ε_x, ε_y ve γ_xy ile asal şekil değiştirmeleri bul}}
 - Gerilmeye geçiş (düzlem gerilme, genelleştirilmiş Hooke): **σ₁ = E(ε₁ + νε₂)/(1 − ν²)**, σ₂ = E(ε₂ + νε₁)/(1 − ν²).
-  Çelikte (E = 200 GPa, ν = 0,3) yukarıdaki örnek ⇒ σ₁ ≈ 105,8 MPa, σ₂ ≈ 8,5 MPa. {{neden:  ¦ Düzlem gerilmede genelleştirilmiş Hooke yasasını asal gerinimlere uygula}}
+  Çelikte (E = 200 GPa, ν = 0,3) yukarıdaki örnek ⇒ σ₁ ≈ 105,8 MPa, σ₂ ≈ 8,5 MPa. {{neden: Düzlem gerilmede genelleştirilmiş Hooke yasasını asal gerinimlere uygula ¦  ¦ Örneğin asal gerinimlerini bu bağıntılarda yerine koy}}
 
 ## Özet
 

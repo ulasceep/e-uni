@@ -9,7 +9,12 @@ export function notBirimleri(md) {
     if (s.trim().startsWith("```")) { i++; while (i < L.length && !L[i].trim().startsWith("```")) i++; i++; continue; }
     if (/^#{1,4}\s/.test(s)) { baslik = s.replace(/^#+\s*/, ""); i++; continue; }
     if (/^-{3,}$/.test(s.trim()) || s.startsWith(">") || s.trim().startsWith("|")) { i++; continue; }
-    if (/^\s*([-*]|\d+\.)\s+/.test(s)) { cik.push({ tur: "not", baglam: baslik, metin: s.replace(/^\s*([-*]|\d+\.)\s+/, ""), son: i++ }); continue; }
+    if (/^\s*([-*]|\d+\.)\s+/.test(s)) {
+      let metin = s.replace(/^\s*([-*]|\d+\.)\s+/, "");
+      while (/^\s+[^\s>|`]/.test(L[i + 1] ?? "") && !/^\s*([-*]|\d+\.)\s+/.test(L[i + 1])) metin += ` ${L[++i].trim()}`;
+      cik.push({ tur: "not", baglam: baslik, metin, son: i++ });
+      continue;
+    }
     const p = [];
     while (i < L.length && L[i].trim() && !/^(#{1,4}\s|>|```|\s*([-*]|\d+\.)\s|\|)/.test(L[i])) p.push(L[i++].trim());
     if (!p.length) { i++; continue; }

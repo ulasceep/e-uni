@@ -3,7 +3,7 @@
 ## kolay
 
 ? coktan
-T(n) = 3n² + 5n + 7 fonksiyonunun Big-O karmaşıklığı nedir?
+T(n) = 3n² + 5n + 7 fonksiyonunun en sade biçimde yazılmış sıkı Big-O karmaşıklığı nedir?
 * O(n²)
 - O(n)
 - O(3n²)
@@ -39,7 +39,7 @@ Aşağıdaki karmaşıklıklardan hangisi en hızlı büyür?
 > Üstel fonksiyon her polinomdan hızlı büyür.
 
 ? coktan
-Sıralanmamış n elemanlı dizide doğrusal aramanın en kötü durum karmaşıklığı nedir?
+Sıralanmamış n elemanlı dizide doğrusal aramanın en kötü durum karmaşıklığı en sade biçimde nedir?
 - O(1)
 - O(log n)
 - O(n²)
@@ -141,7 +141,7 @@ Big-O, Big-Omega ve Big-Theta gösterimlerinin anlamlarını açıklayınız. T(
 > Dış döngü n, iç döngü log n tur.
 
 ? coktan
-Arka arkaya gelen bir O(n) döngüsü ile bir O(n²) iç içe döngü içeren programın toplam karmaşıklığı nedir?
+Arka arkaya gelen bir O(n) döngüsü ile bir O(n²) iç içe döngü içeren programın en sade biçimde yazılmış sıkı toplam karmaşıklığı nedir?
 * O(n²)
 - O(n³)
 - O(n)
@@ -155,7 +155,7 @@ log₂n ile log₁₀n karmaşıklıkları için doğru ifade hangisidir?
 * İkisi de O(log n)'dir; yalnızca sabit çarpanla farklıdırlar
 - log₁₀n daha karmaşıktır
 - Karşılaştırılamaz
-- log₂n = O(n)
+- log₂n = O(1)
 > log₂n = log₁₀n / log₁₀2. {{neden: Logaritma taban değiştirme kuralını uygula}}
 
 ? dy

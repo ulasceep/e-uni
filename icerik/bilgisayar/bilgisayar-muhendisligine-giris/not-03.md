@@ -44,7 +44,7 @@ Beş temel birim: **giriş**, **çıkış**, **bellek**, **aritmetik-mantık bir
 
 - **MIPS** = f/(CPI · 10⁶): 3 GHz, CPI 1,5 ⇒ 2000 MIPS. (Farklı komut kümelerini karşılaştırmada yanıltıcıdır.) {{neden:  ¦ Saat frekansını CPI ve milyon ölçeği çarpımına böl}}
 - **Amdahl yasası**: programın p kesri s kat hızlandırılırsa toplam hızlanma **S = 1/((1 − p) + p/s)**.
-  p = 0,4, s = 4 ⇒ S = 1/(0,6 + 0,1) ≈ 1,43. Hızlandırılamayan kısım toplam kazancı sınırlar. {{neden:  ¦ Amdahl yasasında seri pay ile hızlandırılmış paralel payı toplayıp tersini al}}
+  p = 0,4, s = 4 ⇒ S = 1/(0,6 + 0,1) ≈ 1,43. Hızlandırılamayan kısım toplam kazancı sınırlar. {{neden:  ¦  ¦ Amdahl yasasında seri pay ile hızlandırılmış paralel payı toplayıp tersini al}}
 
 ## 5. Bellek hiyerarşisi
 

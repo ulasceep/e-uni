@@ -54,7 +54,7 @@ Tersinir bir matrisin tersi tektir.
 
 ? klasik
 A = [2 1; 5 3] matrisinin tersini bulunuz ve 2x + y = 4, 5x + 3y = 11 sistemini x = A⁻¹b ile çözünüz.
-= ad − bc = 6 − 5 = 1 ⇒ A⁻¹ = [3 −1; −5 2]. Kontrol: AA⁻¹ = [6 − 5  −2 + 2; 15 − 15  −5 + 6] = I ✓. x = A⁻¹b = (3·4 − 11, −5·4 + 2·11) = (1, 2). Kontrol: 2 + 2 = 4 ✓, 5 + 6 = 11 ✓. Puanlama: ters 5, çözüm 4, kontrol 1. {{neden: Matrisin tersinirliğini ve ölçeğini belirlemek için determinantı bul ¦ İki boyutlu matris ters formülünü uygula ¦ A ile bulduğun tersi çarpıp birim matrisi doğrula ¦ Ters matrisi sabit vektörle çarpıp çözümü bul ¦ Bulunan çözümü özgün denklemlerde yerine koyarak doğrula}}
+= ad − bc = 6 − 5 = 1 ⇒ A⁻¹ = [3 −1; −5 2]. Kontrol: AA⁻¹ = [6 − 5, −2 + 2; 15 − 15, −5 + 6] = I ✓. x = A⁻¹b = (3·4 − 11, −5·4 + 2·11) = (1, 2). Kontrol: 2 + 2 = 4 ✓, 5 + 6 = 11 ✓. Puanlama: ters 5, çözüm 4, kontrol 1. {{neden: Matrisin tersinirliğini ve ölçeğini belirlemek için determinantı bul ¦ İki boyutlu matris ters formülünü uygula ¦ A ile bulduğun tersi çarpıp birim matrisi doğrula ¦ Ters matrisi sabit vektörle çarpıp çözümü bul ¦ Bulunan çözümü özgün denklemlerde yerine koyarak doğrula}}
 > 2 × 2 formül sınavda zaman kazandırır.
 
 ? klasik
@@ -79,7 +79,7 @@ A ve B n × n tersinir matrisler ise (a) (AB)⁻¹ = B⁻¹A⁻¹, (b) (Aᵀ)⁻
 
 ? klasik
 A = [3 7; 2 5] için A⁻¹'i bulunuz ve AX = [1 0; 4 2] matris denklemini çözünüz.
-= det = 15 − 14 = 1 ⇒ A⁻¹ = [5 −7; −2 3]. X = A⁻¹B = [5 − 28  0 − 14; −2 + 12  0 + 6] = [−23 −14; 10 6]. Kontrol: AX = [3·(−23) + 7·10  3·(−14) + 7·6; 2·(−23) + 5·10  2·(−14) + 5·6] = [1 0; 4 2] ✓. Puanlama: ters 4, X 4, kontrol 2. {{neden: Ana köşegen çarpımından yan köşegen çarpımını çıkar ¦ Ana köşegeni yer değiştir, diğerlerinin işaretini değiştir ¦ Denklemi soldan A⁻¹ ile çarp ¦ Bulunan X matrisini ilk denklemde yerine koy}}
+= det = 15 − 14 = 1 ⇒ A⁻¹ = [5 −7; −2 3]. X = A⁻¹B = [5 − 28, 0 − 14; −2 + 12, 0 + 6] = [−23 −14; 10 6]. Kontrol: AX = [3·(−23) + 7·10, 3·(−14) + 7·6; 2·(−23) + 5·10, 2·(−14) + 5·6] = [1 0; 4 2] ✓. Puanlama: ters 4, X 4, kontrol 2. {{neden: Ana köşegen çarpımından yan köşegen çarpımını çıkar ¦ Ana köşegeni yer değiştir, diğerlerinin işaretini değiştir ¦ Denklemi soldan A⁻¹ ile çarp ¦ Bulunan X matrisini ilk denklemde yerine koy}}
 > AX = B'de A⁻¹ soldan çarpılır.
 
 ## orta
@@ -146,7 +146,7 @@ A = [1 2; 3 7] matrisini elementer matrislerin çarpımı olarak yazınız ve bu
 
 ? klasik
 A = [1 2; 3 4] ve B = [5 6; 7 8] için AX = B ve XA = B denklemlerini ayrı ayrı çözünüz; sonuçları karşılaştırınız.
-= A⁻¹ = (1/(4 − 6))[4 −2; −3 1] = [−2 1; 3/2 −1/2]. AX = B ⇒ X = A⁻¹B = [−10 + 7  −12 + 8; 15/2 − 7/2  9 − 4] = [−3 −4; 4 5]. XA = B ⇒ X = BA⁻¹ = [−10 + 9  5 − 3; −14 + 12  7 − 4] = [−1 2; −2 3]. Farklı çözümler: matris çarpımı değişmeli olmadığından "bölme" yönü önemlidir. Puanlama: ters 2, her denklem 3, yorum 2. {{neden: İki boyutlu ters matris formülünü uygula ¦  ¦ Her iki tarafı soldan A⁻¹ ile çarp ¦  ¦ Her iki tarafı sağdan A⁻¹ ile çarp}}
+= A⁻¹ = (1/(4 − 6))[4 −2; −3 1] = [−2 1; 3/2 −1/2]. AX = B ⇒ X = A⁻¹B = [−10 + 7, −12 + 8; 15/2 − 7/2, 9 − 4] = [−3 −4; 4 5]. XA = B ⇒ X = BA⁻¹ = [−10 + 9, 5 − 3; −14 + 12, 7 − 4] = [−1 2; −2 3]. Farklı çözümler: matris çarpımı değişmeli olmadığından "bölme" yönü önemlidir. Puanlama: ters 2, her denklem 3, yorum 2. {{neden: İki boyutlu ters matris formülünü uygula ¦  ¦ Her iki tarafı soldan A⁻¹ ile çarp ¦  ¦ Her iki tarafı sağdan A⁻¹ ile çarp}}
 > B/A gibi bir gösterim matrislerde anlamsızdır.
 
 ? klasik
@@ -156,12 +156,12 @@ A = [1 1 1; 1 2 k; 1 4 k²] matrisinin tersinir olduğu k değerlerini bulunuz. 
 
 ? klasik
 A² − 3A + 2I = 0 eşitliğini sağlayan bir kare A matrisinin tersinir olduğunu gösterip A⁻¹'i A cinsinden yazınız. A = [1 0; 1 2] için doğrulayınız.
-= A² − 3A = −2I ⇒ A(3I − A) = 2I ⇒ A · (3I − A)/2 = I ⇒ A⁻¹ = (3I − A)/2. A = [1 0; 1 2]: A² = [1 0; 3 4]; A² − 3A + 2I = [1 − 3 + 2  0; 3 − 3  4 − 6 + 2] = 0 ✓. A⁻¹ = (1/2)[2 0; −1 1] = [1 0; −1/2 1/2]. Kontrol: AA⁻¹ = [1 0; 1 − 1  1] = I ✓. Puanlama: genel ispat 5, doğrulama 5. {{neden: Sabit terimi eşitliğin sağ tarafına geçir ¦ İki tarafı eksiyle çarpıp A ortak çarpan parantezine al ¦ Her iki tarafı skaler katsayıya böl ¦ Ters matris tanımından A⁻¹ ifadesini çek ¦ Verilen matrisin denklemi sağladığını yerine koyarak doğrula ¦ Bulunan ters formülünde A matrisini yerine koy ¦ Matrisle tersinin çarpımının birim matris olduğunu doğrula}}
+= A² − 3A = −2I ⇒ A(3I − A) = 2I ⇒ A · (3I − A)/2 = I ⇒ A⁻¹ = (3I − A)/2. A = [1 0; 1 2]: A² = [1 0; 3 4]; A² − 3A + 2I = [1 − 3 + 2, 0; 3 − 3, 4 − 6 + 2] = 0 ✓. A⁻¹ = (1/2)[2 0; −1 1] = [1 0; −1/2 1/2]. Kontrol: AA⁻¹ = [1 0; 1 − 1, 1] = I ✓. Puanlama: genel ispat 5, doğrulama 5. {{neden: Sabit terimi eşitliğin sağ tarafına geçir ¦ İki tarafı eksiyle çarpıp A ortak çarpan parantezine al ¦ Her iki tarafı skaler katsayıya böl ¦ Ters matris tanımından A⁻¹ ifadesini çek ¦ Verilen matrisin denklemi sağladığını yerine koyarak doğrula ¦ Bulunan ters formülünde A matrisini yerine koy ¦ Matrisle tersinin çarpımının birim matris olduğunu doğrula}}
 > Sabit terim sıfır olsaydı (ör. A² − 3A = 0) tersinirlik garanti edilemezdi.
 
 ? klasik
 A = [1 2; 3 4] ve C = [2 0; 1 −1] için (AC)⁻¹'i iki yoldan hesaplayınız: (a) önce AC'yi bulup tersini alarak, (b) C⁻¹A⁻¹ ile.
-= (a) AC = [4 −2; 10 −4], det = −16 + 20 = 4 ⇒ (AC)⁻¹ = (1/4)[−4 2; −10 4] = [−1 1/2; −5/2 1]. (b) A⁻¹ = [−2 1; 3/2 −1/2]; C⁻¹ = (1/(−2))[−1 0; −1 2] = [1/2 0; 1/2 −1]. C⁻¹A⁻¹ = [−1  1/2; −1 − 3/2  1/2 + 1/2] = [−1 1/2; −5/2 1] ✓. Puanlama: (a) 4, (b) 5, karşılaştırma 1. {{neden: Matrisleri çarpıp determinantını bul ¦ İki boyutlu ters matris formülünü AC çarpımına uygula ¦ İki boyutlu ters formülüyle A⁻¹ matrisini bul ¦ İki boyutlu ters formülüyle C⁻¹ matrisini bul ¦ Tersleri ters sırada çarpıp ilk sonuçla karşılaştır}}
+= (a) AC = [4 −2; 10 −4], det = −16 + 20 = 4 ⇒ (AC)⁻¹ = (1/4)[−4 2; −10 4] = [−1 1/2; −5/2 1]. (b) A⁻¹ = [−2 1; 3/2 −1/2]; C⁻¹ = (1/(−2))[−1 0; −1 2] = [1/2 0; 1/2 −1]. C⁻¹A⁻¹ = [−1, 1/2; −1 − 3/2, 1/2 + 1/2] = [−1 1/2; −5/2 1] ✓. Puanlama: (a) 4, (b) 5, karşılaştırma 1. {{neden: Matrisleri çarpıp determinantını bul ¦ İki boyutlu ters matris formülünü AC çarpımına uygula ¦ İki boyutlu ters formülüyle A⁻¹ matrisini bul ¦ İki boyutlu ters formülüyle C⁻¹ matrisini bul ¦ Tersleri ters sırada çarpıp ilk sonuçla karşılaştır}}
 > A⁻¹C⁻¹ hesaplanırsa farklı (yanlış) bir sonuç çıkar.
 
 ## zor
@@ -234,7 +234,7 @@ A = [1 2 1; 0 1 3; 0 0 1] üst üçgen matrisinin tersini bulunuz; sonucun üst 
 ? klasik
 A tersinir simetrik bir matris ise A⁻¹'in de simetrik olduğunu; A ters simetrik ve tersinir ise A⁻¹'in de ters simetrik olduğunu gösteriniz. 3 × 3 ters simetrik bir matrisin neden tersinir olamayacağını (det kullanarak) açıklayınız.
 = Simetrik: (A⁻¹)ᵀ = (Aᵀ)⁻¹ = A⁻¹. Ters simetrik: (A⁻¹)ᵀ = (Aᵀ)⁻¹ = (−A)⁻¹ = −A⁻¹. 3 × 3: det A = det(Aᵀ) = det(−A) = (−1)³ det A = −det A ⇒ det A = 0 ⇒ tersinir değildir. Puanlama: simetrik 3, ters simetrik 3, 3 × 3 durumu 4. {{neden: Devrikle tersin yer değişme kuralını ve simetri tanımını uygula ¦ Devrikle tersin yer değişme kuralını ve ters simetri tanımını uygula ¦ Devriğin determinantı ve skaler çarpan kuralını uygula ¦ Eşitlikte terimleri aynı tarafa topla ¦ Determinantı sıfır olan matris tekildir}}
-> Tek boyutlu ters simetrik matrisler her zaman tekildir; 2 × 2 örnek [0 1; −1 0] ise tersinirdir.
+> Boyutu tek sayı olan (n tek) ters simetrik matrisler her zaman tekildir; 2 × 2 örnek [0 1; −1 0] ise tersinirdir.
 
 ? klasik
 Bir şifreleme yönteminde harfler sayılara çevrilip (A = 1, B = 2, …) ikişerli bloklar K = [3 7; 2 5] anahtar matrisiyle çarpılmaktadır. (a) (1, 2) bloğunun şifresini bulunuz. (b) Şifreli blok (31, 21) ise açık metni K⁻¹ ile bulunuz. (c) Anahtar matrisinin neden tersinir olması gerektiğini açıklayınız.
@@ -257,7 +257,7 @@ Bir kare matrisin tersinir olması ne demektir? Tersinir ve tekil matrise birer 
 
 ? klasik
 A = [k 2; 3 k + 1] matrisinin tersinir olmadığı k değerlerini bulunuz. k = 1 için A⁻¹'i hesaplayınız.
-= det A = k(k + 1) − 6 = k² + k − 6 = (k + 3)(k − 2). Tersinir değil ⇔ k = −3 veya k = 2. k = 1: A = [1 2; 3 2], det = 2 − 6 = −4 ⇒ A⁻¹ = (−1/4)[2 −2; −3 1] = [−1/2 1/2; 3/4 −1/4]. Kontrol: AA⁻¹ = [−1/2 + 3/2  1/2 − 1/2; −3/2 + 3/2  3/2 − 1/2] = I ✓. Puanlama: koşul 5, ters 4, kontrol 1. {{neden: Determinantı açıp ifadeyi çarpanlara ayır ¦ Determinantı sıfır yapan k köklerini yaz ¦ Verilen k değerini matriste yerine koyup determinantı bul ¦ İki boyutlu ters matris formülünü uygula ¦ Matrisle tersinin çarpımının birim matris olduğunu doğrula}}
+= det A = k(k + 1) − 6 = k² + k − 6 = (k + 3)(k − 2). Tersinir değil ⇔ k = −3 veya k = 2. k = 1: A = [1 2; 3 2], det = 2 − 6 = −4 ⇒ A⁻¹ = (−1/4)[2 −2; −3 1] = [−1/2 1/2; 3/4 −1/4]. Kontrol: AA⁻¹ = [−1/2 + 3/2, 1/2 − 1/2; −3/2 + 3/2, 3/2 − 1/2] = I ✓. Puanlama: koşul 5, ters 4, kontrol 1. {{neden: Determinantı açıp ifadeyi çarpanlara ayır ¦ Determinantı sıfır yapan k köklerini yaz ¦ Verilen k değerini matriste yerine koyup determinantı bul ¦ İki boyutlu ters matris formülünü uygula ¦ Matrisle tersinin çarpımının birim matris olduğunu doğrula}}
 > Parametreli sorularda önce ad − bc = 0 denklemi çözülür.
 
 ## zor

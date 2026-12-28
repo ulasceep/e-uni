@@ -14,13 +14,13 @@ kimyasal reaktörler. Gazların davranışı şaşırtıcı derecede basit yasal
 ## 2. Basit gaz yasaları
 
 - **Boyle (n, T sabit)**: **P₁V₁ = P₂V₂**. Basınç iki katına çıkınca hacim yarıya iner. {{neden: -}}
-- **Charles (n, P sabit)**: **V₁/T₁ = V₂/T₂**. T **kelvin** cinsinden olmalıdır. {{neden: -}}
-  Örnek: 1,50 L gaz 25 °C'den 100 °C'ye ısıtılırsa V₂ = 1,50 × 373,15/298,15 = **1,88 L** olur. {{neden: Sıcaklıkları kelvine çevirip Charles yasasında yerine koy}}
-- **Gay-Lussac (n, V sabit)**: **P₁/T₁ = P₂/T₂**. {{neden: -}}
-  Örnek: 15 °C'de 2,20 atm olan lastik basıncı 45 °C'de **2,43 atm** olur.
+- **Charles (n, P sabit)**: **V₁/T₁ = V₂/T₂**. T **kelvin** cinsinden olmalıdır.
+  Örnek: 1,50 L gaz 25 °C'den 100 °C'ye ısıtılırsa V₂ = 1,50 × 373,15/298,15 = **1,88 L** olur. {{neden:  ¦ Sıcaklıkları kelvine çevirip Charles yasasında yerine koy}}
+- **Gay-Lussac (n, V sabit)**: **P₁/T₁ = P₂/T₂**.
+  Örnek: 15 °C'de 2,20 atm olan lastik basıncı 45 °C'de **2,43 atm** olur. {{neden: -}}
 - **Avogadro (P, T sabit)**: **V ∝ n**. Aynı koşullarda eşit hacimlerde eşit sayıda molekül bulunur.
-- **Birleşik yasa**: **P₁V₁/T₁ = P₂V₂/T₂**. {{neden: -}}
-  Örnek: 25 °C ve 750 mmHg'de 500 mL gaz, STP'de **452 mL** olur.
+- **Birleşik yasa**: **P₁V₁/T₁ = P₂V₂/T₂**.
+  Örnek: 25 °C ve 750 mmHg'de 500 mL gaz, STP'de **452 mL** olur. {{neden: -}}
 
 ## 3. İdeal gaz denklemi
 

@@ -43,6 +43,8 @@ f(x) = λe^(−λx), x ≥ 0. **F(x) = 1 − e^(−λx)**, **P(X > x) = e^(−λ
 P(T > 1500 | T > 1000) = P(T > 500) ≈ 0,6065; medyan ≈ 693 saat.
 **Örnek**: saatte 5 müşteri ⇒ iki müşteri arasında 15 dakikadan uzun süre: e^(−5·0,25) = e^(−1,25) ≈ **0,2865**. {{neden: Üstel kuyruk olasılığı formülünde λ ve süreyi yerine koy ¦ Üstel dağılımın belleksizlik özelliğini ve medyan formülünü uygula ¦  ¦ Süreyi saate çevirip üstel kuyruk olasılığı formülünü uygula}}
 
+- Bağımsız üstellerin en küçüğü üsteldir: hızı λ₁ + λ₂. {{neden: -}}
+
 ## Sınavda nasıl çıkar?
 
 - OYF'de sabit bulma, olasılığı integralle hesaplama.

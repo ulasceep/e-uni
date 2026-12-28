@@ -234,9 +234,9 @@ Başka ülkelerin deneyimi bize hazır bir laboratuvar sunar. Ama bir uyarıyla 
 
 ### 5.1. Küresel çerçeve
 
-- **WHO Dünya Hemşireliğin Durumu Raporu 2020** (State of the World's Nursing 2020): WHO, ICN ve Nursing Now kampanyası işbirliğiyle hazırlanmıştır. Hemşire insan gücünün dünyada eşitsiz dağıldığını ve hemşireliğe yatırımın gerekli olduğunu vurgular. 2020 yılı WHO tarafından Uluslararası Hemşire ve Ebe Yılı ilan edilmiştir.
-- **Hemşirelik ve Ebelik için Küresel Stratejik Yönelimler 2021-2025** (WHO): Dört politika alanı belirler: **eğitim**, **istihdam (işler)**, **liderlik** ve **hizmet sunumu**.
-- **Nursing Now kampanyası:** Hemşireliğin statüsünü yükseltmeyi ve hemşirelerin liderlik rollerini güçlendirmeyi amaçlayan küresel bir kampanyadır.
+- **WHO Dünya Hemşireliğin Durumu Raporu 2020** (State of the World's Nursing 2020): WHO, ICN ve Nursing Now kampanyası işbirliğiyle hazırlanmıştır. Hemşire insan gücünün dünyada eşitsiz dağıldığını ve hemşireliğe yatırımın gerekli olduğunu vurgular. 2020 yılı WHO tarafından Uluslararası Hemşire ve Ebe Yılı ilan edilmiştir. Raporun ikincisi 2025'te yayımlanmıştır.
+- **Hemşirelik ve Ebelik için Küresel Stratejik Yönelimler 2021-2025** (WHO): Dört politika alanı belirler: **eğitim**, **istihdam (işler)**, **liderlik** ve **hizmet sunumu**. Belgenin süresi 2025'te 2030'a uzatılmıştır.
+- **Nursing Now kampanyası:** Hemşireliğin statüsünü yükseltmeyi ve hemşirelerin liderlik rollerini güçlendirmeyi amaçlayan, 2018-2021 arasında yürütülmüş küresel bir kampanyadır.
 - **ICN:** Ulusal hemşire derneklerini bir araya getiren uluslararası meslek örgütüdür; hemşirelik politikaları ve etik konularında yol gösterir.
 
 > 💡 WHO stratejik yönelimlerini "**E-İ-L-H**" ile hatırla: Eğitim, İstihdam, Liderlik, Hizmet sunumu.

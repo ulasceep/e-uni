@@ -9,7 +9,7 @@ Uluslararası Kanser Araştırma Ajansı (IARC) tarafından "Grup 1 (insanda kes
 - Tam tahıllar
 - Kuru baklagiller
 - Fermente süt ürünleri
-> IARC, tuzlama, kürleme veya tütsüleme gibi işlemlerden geçirilmiş işlenmiş etleri Grup 1 (kesin kanserojen) sınıfına almıştır. En çekici yanlış şık olan taze kırmızı etler Grup 2A (olası kanserojen) sınıfında yer alır; kesin kanserojen sınıfında değildir.
+> IARC, tuzlama, kürleme veya tütsüleme gibi işlemlerden geçirilmiş işlenmiş etleri Grup 1 (kesin kanserojen) sınıfına almıştır. En çekici yanlış şık olan taze kırmızı etler Grup 2A (muhtemel kanserojen) sınıfında yer alır; kesin kanserojen sınıfında değildir.
 
 ? coktan
 Nemli ve sıcak koşullarda saklanan yer fıstığı, fındık, mısır ve kırmızı pul biberde üreyen küflerin oluşturduğu, özellikle karaciğer kanseri riskini artıran toksin hangisidir?
@@ -83,7 +83,7 @@ Beslenmeyle ilişkili başlıca beş kanser risk etmenini yazınız ve her birin
 ? klasik
 Kırmızı et ile işlenmiş et arasındaki farkı açıklayınız ve WCRF/AICR'nin bu iki grup için önerisini yazınız.
 = Kırmızı et sığır, dana, kuzu, koyun gibi memelilerin taze kas etidir (3 puan). İşlenmiş et ise lezzet artırma veya raf ömrünü uzatma amacıyla tuzlama, kürleme, tütsüleme ya da koruyucu ekleme işleminden geçirilmiş ettir; örneğin sucuk, salam, sosis, pastırma, jambon (3 puan). WCRF/AICR önerisi: kırmızı et haftada en fazla 350–500 g pişmiş ağırlıkla sınırlandırılmalı (2 puan), işlenmiş etlerden ise olabildiğince kaçınılmalıdır (2 puan). (Toplam 10 puan)
-> Öğrenciler iki grubu sıkça aynı kefeye koyar; IARC sınıflamasında işlenmiş et Grup 1 (kesin), kırmızı et Grup 2A (olası) kanserojendir.
+> Öğrenciler iki grubu sıkça aynı kefeye koyar; IARC sınıflamasında işlenmiş et Grup 1 (kesin), kırmızı et Grup 2A (muhtemel) kanserojendir.
 
 ? klasik
 Kanser kaşeksisini tanımlayınız ve uluslararası uzlaşıya (Fearon ve ark.) göre üç tanı ölçütünü yazınız.

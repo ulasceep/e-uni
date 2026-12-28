@@ -249,7 +249,7 @@ x₁ + 2x₂ − 2x₃ = 7, x₁ + x₂ + x₃ = 2, 2x₁ + 2x₂ + x₃ = 5 sis
 ? klasik
 2x₁ − x₂ + x₃ = −1, 2x₁ + 2x₂ + 2x₃ = 4, −x₁ − x₂ + 2x₃ = −5 sistemini sıfır başlangıçla Jacobi ve Gauss-Seidel yöntemleriyle 3'er iterasyon çözünüz ve davranışlarını karşılaştırınız (gerçek çözüm (1, 2, −1)).
 = Jacobi: x₁ = (−1 + x₂ − x₃)/2; x₂ = 2 − x₁ − x₃; x₃ = (−5 + x₁ + x₂)/2. k = 1: (−0,5; 2; −2,5); k = 2: (1,75; 5; −1,75); k = 3: (2,875; 2; 0,875) ⇒ düzensiz büyüyen salınım, **ıraksama** (ρ(T_J) ≈ 1,118). Gauss-Seidel: k = 1: x₁ = −0,5; x₂ = 2,5; x₃ = −1,5. k = 2: (1,5; 2; −0,75). k = 3: (0,875; 1,875; −1,125) ⇒ **yakınsıyor** (ρ(T_G) = 0,5). Puanlama: Jacobi 2, GS 2, karşılaştırma 1. {{neden: Birinci denklemden x₁'i yalnız bırak ¦ İkinci denklemden x₂'yi yalnız bırak ¦ Üçüncü denklemden x₃'ü yalnız bırak ¦ Sıfır başlangıç değerlerini Jacobi formüllerine yerleştir ¦ Birinci iterasyon değerlerini eşzamanlı yerine koy ¦ İkinci iterasyon değerlerini eşzamanlı yerine koy ¦  ¦ Sıfır başlangıçla ilk x₁ değerini al ¦ Yeni x₁ ve sıfır x₃ ile x₂'yi güncelle ¦ Yeni x₁ ve x₂ ile x₃'ü güncelle ¦ Güncel değerleri sırayla kullanarak ikinci iterasyonu uygula ¦ Güncel değerleri sırayla kullanarak üçüncü iterasyonu uygula ¦ }}
-> Önceki soruyla birlikte, hangi yöntemin yakınsayacağının matrise bağlı olduğunu gösterir.
+> Hangi yöntemin yakınsayacağı matrise bağlıdır; Gauss-Seidel yakınsarken Jacobi ıraksayabilir.
 
 ? klasik
 4x₁ − x₂ = 2, −x₁ + 4x₂ − x₃ = 4, −x₂ + 4x₃ = 10 sistemini ω = 1,1 ile SOR yöntemiyle sıfır başlangıçtan 2 iterasyon çözünüz (6 ondalık).

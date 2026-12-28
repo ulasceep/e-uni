@@ -244,7 +244,7 @@ Bir devre 4 bitlik işaretsiz bir sayı alıp sayı 3'e tam bölünüyorsa (0 da
 ? klasik
 BCD girişli bir devre, giriş 5 veya daha büyükse 1 (F), girişin tek olması durumunda ise ayrı bir çıkışta 1 (T) vermelidir. Her iki çıkışı d(10–15) ile sadeleştiriniz ve ortak kapı kullanımını tartışınız.
 = F = Σm(5, 6, 7, 8, 9) + d ⇒ F = A + BC + BD = A + B(C + D). T = Σm(1, 3, 5, 7, 9) + d ⇒ T = D. Ortak kapı yok; T doğrudan D'den alınır (kapı gerekmez). F için (C + D) OR, B ile AND, A ile OR ⇒ 3 kapı. Puanlama: F 5, T 3, tartışma 2. {{neden: Koşulu sağlayan BCD rakamlarını önemsiz durumlarla minterim olarak yaz ¦ K-map ile sadeleştirip ortak B çarpanını paranteze al ¦ Tek BCD rakamlarını önemsiz durumlarla minterim olarak yaz ¦ Teklik yalnızca en anlamsız bite bağlı olduğundan T'yi D'ye eşitle ¦ Parantezli F ifadesindeki işlemleri sırayla kapılara eşle ¦ F devresi için gereken toplam kapı sayısını belirle}}
-> Önemsizler F'yi 9'dan 4 literale indirir.
+> Önemsizler F'yi 9'dan 5 literale (parantezli biçimde 4) indirir.
 
 ? klasik
 Bir kombinasyonel devrenin analizi isteniyor: T1 = NOR(A, B), T2 = AND(A, B), T3 = NOR(T1, T2), F = XOR(T3, C). F'nin ifadesini çıkarınız ve devrenin ne yaptığını yorumlayınız.

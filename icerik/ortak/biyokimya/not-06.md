@@ -77,7 +77,7 @@ Beş ve daha fazla karbonlu monosakkaritler sulu çözeltide büyük ölçüde *
 - Anomerik karbonu **serbest** (glikozit bağına katılmamış) olan şekerler açık zincir biçime geçebilir ve aldehit grubu, Cu²⁺ veya Fe³⁺ gibi iyonları **indirger**; kendisi yükseltgenir. Bunlara **indirgeyici şekerler** denir.
 - Tüm monosakkaritler (fruktoz dahil; ketozlar ortamda aldoz biçimine dönüşebilir) indirgeyicidir. Maltoz ve laktoz indirgeyicidir; **sükroz indirgeyici değildir**, çünkü her iki şekerin anomerik karbonu glikozit bağına katılmıştır.
 - **Benedict ve Fehling testleri**: indirgeyici şekerler mavi Cu²⁺'yi kırmızı-turuncu Cu₂O çökeltisine indirger. Geçmişte idrarda şeker araştırmasında kullanılmıştır; ancak tüm indirgeyici maddelerle olumlu sonuç verdiği için **glukoza özgül değildir**.
-- Günümüzde kan glukozu laboratuvarda ve glukometrelerde **enzimatik yöntemlerle** (glukoz oksidaz veya heksokinaz/glukoz dehidrogenaz temelli) ölçülür; bu yöntemler glukoza özgüldür.
+- Günümüzde kan glukozu laboratuvarda ve glukometrelerde **enzimatik yöntemlerle** (glukoz oksidaz, heksokinaz veya glukoz dehidrogenaz temelli) ölçülür; bu yöntemler Benedict testine göre glukoza çok daha özgüldür. İstisna: GDH-PQQ temelli şeritler maltozu da glukoz gibi okur; ikodekstrinli periton diyalizi alan hastada yalancı yüksek sonuç verebilir.
 
 ## 6. Monosakkarit türevleri
 

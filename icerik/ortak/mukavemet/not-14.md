@@ -46,10 +46,10 @@ için: K = 2 ⇒ 37,8 kN; K = 1 ⇒ 151,4 kN; K = 0,7 ⇒ 309 kN; K = 0,5 ⇒ 60
 **σ_cr = P_cr/A = π²E/λ²**,   **λ = KL/r** (narinlik oranı), **r = √(I/A)** (atalet yarıçapı).
 
 - Örnek: d = 50 mm ⇒ r = d/4 = 12,5 mm; L = 2 m mafsallı ⇒ λ = 160 ⇒ σ_cr ≈ 77,1 MPa (akma 250 MPa'nın çok altında). {{neden:  ¦ Dolu dairenin jirasyon yarıçapı bağıntısını uygula ¦  ¦ Etkin boyu jirasyon yarıçapı r'ye bölerek narinliği bul ¦ Narinlik λ ve E ile Euler kritik gerilmesini bul}}
-- Euler formülü yalnız **σ_cr ≤ σ_orantı** iken geçerlidir. Sınır narinlik: **λ_c = π√(E/σ_y)**; çelik {{neden:  ¦ Euler kritik gerilmesini akma gerilmesine eşitleyip λ_c değerini çek}}
-  (E = 200 GPa, σ_y = 250 MPa) için ≈ **89**.
+- Euler formülü yalnız **σ_cr ≤ σ_orantı** iken geçerlidir. Sınır narinlik: **λ_c = π√(E/σ_y)**; çelik
+  (E = 200 GPa, σ_y = 250 MPa) için ≈ **89**. {{neden:  ¦ Euler kritik gerilmesini akma gerilmesine eşitleyip λ_c değerini çek ¦ Çeliğin E ve σ_y değerlerini yerine koy}}
 - λ > λ_c: **uzun (narin) kolon**, Euler burkulması.
-- λ küçükse: **kısa kolon**, ezilme (σ = P/A ≤ σ_y). Örnek λ = 40 için Euler σ_cr ≈ 1234 MPa çıkar; bu anlamsızdır, {{neden: -}}
+- λ küçükse: **kısa kolon**, ezilme (σ = P/A ≤ σ_y). Örnek λ = 40 için Euler σ_cr ≈ 1234 MPa çıkar; bu anlamsızdır,
   akma belirleyicidir.
 - Arada **orta boy kolonlar**: elastik olmayan burkulma; Johnson parabolü veya yönetmelik eğrileri (ör. Eurocode 3
   burkulma eğrileri) kullanılır.
@@ -57,14 +57,14 @@ için: K = 2 ⇒ 37,8 kN; K = 1 ⇒ 151,4 kN; K = 0,7 ⇒ 309 kN; K = 0,5 ⇒ 60
 ## 5. Kolon tasarımı
 
 - Güvenlik katsayısıyla: **P_em = P_cr/n**. Çelikte burkulma için n ≈ 2–3 alınır. {{neden: -}}
-- Gerekli I: I ≥ nP(KL)²/(π²E). Örnek: P = 50 kN, n = 3, ankastre–serbest L = 2,5 m ⇒ I ≥ 1,90×10⁶ mm⁴ ⇒ dolu {{neden: Güvenlikli Euler denkleminden atalet momenti I'yı çek ¦  ¦ Verilen değerleri ve ankastre–serbest K katsayısını formüle koy ¦ }}
-  çubuk **d ≈ 79 mm**.
+- Gerekli I: I ≥ nP(KL)²/(π²E). Örnek: P = 50 kN, n = 3, ankastre–serbest L = 2,5 m ⇒ I ≥ 1,90×10⁶ mm⁴ ⇒ dolu
+  çubuk **d ≈ 79 mm**. {{neden: Güvenlikli Euler denkleminden atalet momenti I'yı çek ¦  ¦ Verilen değerleri ve ankastre–serbest K katsayısını formüle koy ¦ }}
 - Verimli kesitler: **boru ve kutu** kesitler (her yönde büyük r, aynı alanla); I profillerde zayıf eksen
   belirleyicidir.
 - Kusurlar (başlangıç eğriliği, yük kaçıklığı) gerçek taşıma gücünü Euler değerinin altına düşürür; sekant formülü
   bu etkiyi hesaba katar.
 - **Isıl burkulma**: iki rijit duvar arasındaki çubuk ısıtılırsa basınç kuvveti doğar: P = EAαΔT; P = P_cr ⇒
-  ΔT_cr = π²I/(αAL²). Raylardaki dilatasyon boşlukları bu yüzdendir.
+  ΔT_cr = π²I/(αAL²). Raylardaki dilatasyon boşlukları bu yüzdendir. {{neden: -}}
 
 ## 6. Dönem tekrarı: formül haritası
 

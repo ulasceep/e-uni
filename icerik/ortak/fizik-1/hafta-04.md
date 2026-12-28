@@ -176,13 +176,13 @@ Sürtünmesiz yatay düzlemde birbirine temas eden m₁ = 3 kg ve m₂ = 1 kg ku
 > a = 12/4 = 3 m/s². m₂'yi itecek tek kuvvet temas kuvvetidir: F₁₂ = 1 · 3 = 3 N.
 
 ? coktan
-Aynı kutular yer değiştirirse (kuvvet 1 kg'lık kutuya uygulanırsa) temas kuvveti kaç olur?
+Sürtünmesiz yatay düzlemde birbirine temas eden 1 kg ve 3 kg'lık iki kutudan 1 kg'lık olana, öbürüne doğru 12 N yatay kuvvet uygulanıyor. Kutular arasındaki temas kuvveti nedir?
 - 3 N
 - 12 N
 * 9 N
 - 4 N
 - 6 N
-> a yine 3 m/s². Şimdi temas kuvveti 3 kg'lık kutuyu iter: 3 · 3 = 9 N.
+> a = 12/4 = 3 m/s². Temas kuvveti 3 kg'lık kutuyu iter: 3 · 3 = 9 N. {{neden: Kuvveti toplam kütleye bölerek ortak ivmeyi bul ¦ Newton'un ikinci yasasını yalnız öndeki kutuya uygula}}
 
 ? coktan
 Tavana asılı iki ipin uçlarındaki 10 kg'lık bir cisim dengede. İplerin her biri yatayla 30° açı yapıyor. Her ipteki gerilme nedir? (g = 10 m/s²)
@@ -212,13 +212,13 @@ Bir makaradan geçen ipin uçlarında 3 kg ve 5 kg kütleler asılı (Atwood mak
 > a = (m₂ − m₁)g/(m₁ + m₂) = 2 · 10/8 = 2,5 m/s². {{neden: Atwood makinesinde net kuvveti toplam kütleye böl}}
 
 ? coktan
-Aynı Atwood makinesinde ipteki gerilme nedir? (g = 10 m/s²)
+Kütlesiz ve sürtünmesiz bir makaradan geçen ipin uçlarında 3 kg ve 5 kg kütleler asılı (Atwood makinesi). Sistem serbest bırakıldığında ipteki gerilme nedir? (g = 10 m/s²)
 - 30 N
 * 37,5 N
 - 50 N
 - 40 N
 - 80 N
-> Hafif kütle için: T − m₁g = m₁a ⇒ T = 3(10 + 2,5) = 37,5 N. (Kontrol: 50 − T = 5 · 2,5 ⇒ T = 37,5 N.) {{neden: Hafif kütle için yukarı yönlü hareket denklemini yaz ¦ T terimini yalnız bırakıp verilenleri yerine koy}}
+> a = (5 − 3) · 10/8 = 2,5 m/s². Hafif kütle için: T − m₁g = m₁a ⇒ T = 3(10 + 2,5) = 37,5 N. (Kontrol: 50 − T = 5 · 2,5 ⇒ T = 37,5 N.) {{neden: Ağırlık farkını toplam kütleye bölerek ivmeyi bul ¦ Hafif kütle için yukarı yönlü hareket denklemini yaz ¦ T terimini yalnız bırakıp verilenleri yerine koy}}
 
 ? coktan
 Düşey düşen 0,5 kg'lık bir topa 2 N hava direnci etki ediyor. Topun ivmesi nedir? (g = 10 m/s²)

@@ -50,7 +50,7 @@ typedef struct Dugum {
 | **Dolu (full / proper)** | Her düğümün 0 veya 2 çocuğu var |
 | **Tam (complete)** | Son seviye hariç tüm seviyeler dolu; son seviye **soldan sağa** dolu (heap'lerin yapısı) |
 | **Mükemmel (perfect)** | Tüm iç düğümlerin 2 çocuğu var ve tüm yapraklar aynı seviyede |
-| **Dejenere (çarpık)** | Her düğümün tek çocuğu var — aslında bir bağlı liste |
+| **Dejenere (çarpık)** | Yaprak dışındaki her düğümün tek çocuğu var — aslında bir bağlı liste |
 
 ### Özellikler
 

@@ -68,12 +68,28 @@ continue deyimi döngüyü tamamen sonlandırır.
 
 ? klasik
 1'den N'e kadar olan çift sayıların toplamını for ve range ile hesaplayan programı yazınız. N = 10 için sonucu veriniz.
-= n = int(input()); s = 0; for i in range(2, n + 1, 2): s += i; print(s). N = 10: 30. (Alternatif: sum(range(2, n + 1, 2)).) Puanlama: range parametreleri 5, toplama 3, sonuç 2.
+=
+```python
+n = int(input())
+s = 0
+for i in range(2, n + 1, 2):
+    s += i
+print(s)
+```
+N = 10: 30. (Alternatif: sum(range(2, n + 1, 2)).) Puanlama: range parametreleri 5, toplama 3, sonuç 2.
 > range'in adım parametresiyle yalnızca çift sayılar üretilir.
 
 ? klasik
 Kullanıcıdan N alıp N! değerini hesaplayan programı yazınız. 10! ve 25! değerlerinin Python'da taşma olmadan hesaplanabildiğini açıklayınız.
-= n = int(input()); f = 1; for i in range(2, n + 1): f *= i; print(f). 10! = 3628800. Python'un int tipi keyfi büyüklükte olduğu için 25! = 15511210043330985984000000 de taşmadan hesaplanır (C'de long long bile yetmez). Puanlama: döngü 5, başlangıç 1, 2, açıklama 3.
+=
+```python
+n = int(input())
+f = 1
+for i in range(2, n + 1):
+    f *= i
+print(f)
+```
+10! = 3628800. Python'un int tipi keyfi büyüklükte olduğu için 25! = 15511210043330985984000000 de taşmadan hesaplanır (C'de long long bile yetmez). Puanlama: döngü 5, başlangıç 1, 2, açıklama 3.
 > math.factorial(n) aynı işi yapar.
 
 ? klasik
@@ -83,17 +99,41 @@ while ve for döngülerini karşılaştırınız; her birinin en uygun olduğu b
 
 ? klasik
 1'den 10'a kadar sayıları ve karelerini iki hizalı sütun hâlinde yazdıran programı yazınız.
-= for i in range(1, 11): print(f"{i:2d} {i * i:4d}"). Puanlama: döngü 5, kare 2, biçim 3.
+=
+```python
+for i in range(1, 11):
+    print(f"{i:2d} {i * i:4d}")
+```
+Puanlama: döngü 5, kare 2, biçim 3.
 > f-string genişlik belirteçleri sütunları hizalar.
 
 ? klasik
 Kullanıcı 0 girene kadar sayı okuyup girilen sayıların toplamını ve adedini yazan programı while ile yazınız (0 toplama katılmasın).
-= s = 0; adet = 0; x = int(input()); while x != 0: s += x; adet += 1; x = int(input()); print("Toplam:", s, "Adet:", adet). Puanlama: ilk okuma 2, koşul 3, gövde 3, çıktı 2.
+=
+```python
+s = 0
+adet = 0
+x = int(input())
+while x != 0:
+    s += x
+    adet += 1
+    x = int(input())
+print("Toplam:", s, "Adet:", adet)
+```
+Puanlama: ilk okuma 2, koşul 3, gövde 3, çıktı 2.
 > Sonlandırmayı belirten özel değere nöbetçi değer denir.
 
 ? klasik
 Kullanıcıdan 1–5 arasında bir sayı isteyen ve geçersiz girişte tekrar soran kodu while True ve break ile yazınız.
-= while True: n = int(input("1-5 arası: ")); if 1 <= n <= 5: break; print("Geçersiz, tekrar deneyin"). Puanlama: sonsuz döngü 3, koşul 3, break 3, mesaj 1.
+=
+```python
+while True:
+    n = int(input("1-5 arası: "))
+    if 1 <= n <= 5:
+        break
+    print("Geçersiz, tekrar deneyin")
+```
+Puanlama: sonsuz döngü 3, koşul 3, break 3, mesaj 1.
 > Bu kalıp diğer dillerdeki do-while'ın Python karşılığıdır.
 
 ## orta
@@ -155,7 +195,12 @@ for a in range(4):
 > Negatif adımla geriye sayılır; 0'a ulaşmadan durur.
 
 ? coktan
-`k = 0; while k < 10: k += 3` sonrasında k kaçtır?
+Aşağıdaki kod bitince k kaçtır?
+```python
+k = 0
+while k < 10:
+    k += 3
+```
 - 9
 * 12
 - 10
@@ -184,22 +229,56 @@ for a in range(1, 4):
 
 ? klasik
 Pozitif bir tam sayının basamak sayısını ve basamakları toplamını while döngüsüyle bulan programı yazınız. 9875 için sonuçları veriniz.
-= n = int(input()); adet = 0; top = 0; while True: top += n % 10; adet += 1; n //= 10; if n == 0: break. 9875 → 4 basamak, toplam 29. (Alternatif: len(str(n)) ve sum(int(c) for c in str(n)).) Puanlama: döngü 5, sonuçlar 3, n = 0 durumu 2.
+=
+```python
+n = int(input())
+adet = 0
+top = 0
+while True:
+    top += n % 10
+    adet += 1
+    n //= 10
+    if n == 0:
+        break
+```
+9875 → 4 basamak, toplam 29. (Alternatif: len(str(n)) ve sum(int(c) for c in str(n)).) Puanlama: döngü 5, sonuçlar 3, n = 0 durumu 2.
 > while True kalıbı n = 0 için de 1 basamak verir.
 
 ? klasik
 İlk 10 Fibonacci sayısını (0, 1, 1, 2, …) çoklu atama kullanarak yazdıran programı yazınız ve çıktıyı veriniz.
-= a, b = 0, 1; for _ in range(10): print(a, end=" "); a, b = b, a + b. Çıktı: 0 1 1 2 3 5 8 13 21 34. Puanlama: çoklu atama 4, döngü 3, çıktı 3.
+=
+```python
+a, b = 0, 1
+for _ in range(10):
+    print(a, end=" ")
+    a, b = b, a + b
+```
+Çıktı: 0 1 1 2 3 5 8 13 21 34. Puanlama: çoklu atama 4, döngü 3, çıktı 3.
 > a, b = b, a + b sağ tarafı önce hesapladığı için geçici değişken gerekmez. _ kullanılmayan döngü değişkenini belirtir.
 
 ? klasik
 Bir sayının asal olup olmadığını for-else yapısıyla bulan programı yazınız ve 2–30 arasındaki asal sayıları listeleyiniz.
-= for n in range(2, 31): for d in range(2, int(n ** 0.5) + 1): if n % d == 0: break; else: print(n, end=" "). Asallar: 2 3 5 7 11 13 17 19 23 29. Puanlama: iç döngü sınırı 3, break 2, else 3, sonuç 2.
+=
+```python
+for n in range(2, 31):
+    for d in range(2, int(n ** 0.5) + 1):
+        if n % d == 0:
+            break
+    else:
+        print(n, end=" ")
+```
+Asallar: 2 3 5 7 11 13 17 19 23 29. Puanlama: iç döngü sınırı 3, break 2, else 3, sonuç 2.
 > else bloğu yalnızca hiç bölen bulunamazsa çalışır.
 
 ? klasik
 Öklid algoritmasıyla iki sayının EBOB'unu bulan programı while ve çoklu atamayla yazınız. EBOB(48, 18) için her turdaki değerleri gösteriniz.
-= while b != 0: a, b = b, a % b; print(a). (48, 18) → (18, 12) → (12, 6) → (6, 0) ⇒ 6. Puanlama: döngü 5, izleme 3, sonuç 2.
+=
+```python
+while b != 0:
+    a, b = b, a % b
+print(a)
+```
+(48, 18) → (18, 12) → (12, 6) → (6, 0) ⇒ 6. Puanlama: döngü 5, izleme 3, sonuç 2.
 > math.gcd(48, 18) aynı sonucu verir.
 
 ? klasik
@@ -217,7 +296,12 @@ print(x, cnt)
 
 ? klasik
 N satırlık bir piramidi (satır r'de N − r boşluk ve 2r − 1 yıldız) yazdıran programı string çarpımı kullanarak yazınız. N = 4 için çıktıyı veriniz.
-= for r in range(1, n + 1): print(" " * (n - r) + "*" * (2 * r - 1)). N = 4: "   *", "  ***", " *****", "*******". Puanlama: boşluk 3, yıldız 3, döngü 2, çıktı 2.
+=
+```python
+for r in range(1, n + 1):
+    print(" " * (n - r) + "*" * (2 * r - 1))
+```
+N = 4: `"   *"`, `"  ***"`, " *****", "*******". Puanlama: boşluk 3, yıldız 3, döngü 2, çıktı 2.
 > Python'da desenler tek bir döngü ve string çarpımıyla yazılabilir.
 
 ## zor
@@ -258,7 +342,14 @@ print(i)
 > break ile çıkıldığı için else çalışmaz; i = 1.
 
 ? coktan
-`z = 10` için `while True: z -= 4; if z <= 0: break` sonrasında z kaçtır?
+Aşağıdaki kod bitince z kaçtır?
+```python
+z = 10
+while True:
+    z -= 4
+    if z <= 0:
+        break
+```
 - 2
 - 0
 - 6
@@ -267,7 +358,14 @@ print(i)
 > z: 6, 2, −2.
 
 ? coktan
-`i = 1; cnt = 0; while i <= 1000: i *= 2; cnt += 1` sonrasında cnt kaçtır?
+Aşağıdaki kod bitince cnt kaçtır?
+```python
+i = 1
+cnt = 0
+while i <= 1000:
+    i *= 2
+    cnt += 1
+```
 * 10
 - 9
 - 11
@@ -313,30 +411,86 @@ for i, h in enumerate("xyz", start=1):
 
 ? klasik
 1–10000 arasındaki mükemmel sayıları (kendisi hariç bölenleri toplamı kendisine eşit) bulan programı yazınız ve çıktıyı veriniz.
-= for n in range(2, 10001): t = 0; for d in range(1, n // 2 + 1): if n % d == 0: t += d; if t == n: print(n, end=" "). Çıktı: 6 28 496 8128. Puanlama: dış döngü 2, bölen toplamı 5, karşılaştırma 1, çıktı 2.
+=
+```python
+for n in range(2, 10001):
+    t = 0
+    for d in range(1, n // 2 + 1):
+        if n % d == 0:
+            t += d
+    if t == n:
+        print(n, end=" ")
+```
+Çıktı: 6 28 496 8128. Puanlama: dış döngü 2, bölen toplamı 5, karşılaştırma 1, çıktı 2.
 > Bölenleri √n'e kadar çift çift toplamak programı çok hızlandırır.
 
 ? klasik
 Kullanıcı 0 girene kadar sayılar okuyup en büyüğünü, en küçüğünü ve ortalamasını yazan programı yazınız; hiç sayı girilmezse uygun mesaj veriniz.
-= enb = enk = None; top = 0; adet = 0; while (x := int(input())) != 0: if enb is None or x > enb: enb = x; if enk is None or x < enk: enk = x; top += x; adet += 1. if adet == 0: print("Sayı girilmedi") else: print(enb, enk, f"{top / adet:.2f}"). Puanlama: döngü (nöbetçi) 3, enb/enk 3, ortalama 2, boş durum 2.
+=
+```python
+enb = enk = None
+top = 0
+adet = 0
+while (x := int(input())) != 0:
+    if enb is None or x > enb:
+        enb = x
+    if enk is None or x < enk:
+        enk = x
+    top += x
+    adet += 1
+if adet == 0:
+    print("Sayı girilmedi")
+else:
+    print(enb, enk, f"{top / adet:.2f}")
+```
+Puanlama: döngü (nöbetçi) 3, enb/enk 3, ortalama 2, boş durum 2.
 > := (walrus) operatörü atama ve karşılaştırmayı tek ifadede yapar (Python 3.8+); while True + break da kullanılabilir.
 
 ? klasik
 Yıllık %40 bileşik faizle 10 000 TL'nin kaç yıl sonra en az iki katına çıkacağını while ile hesaplayınız.
-= para = 10000; yil = 0; while para < 20000: para *= 1.40; yil += 1; print(yil, round(para, 2)). 1. yıl 14000, 2. yıl 19600, 3. yıl 27440 ⇒ 3 yıl. Puanlama: koşul 4, güncelleme 3, sonuç 3.
+=
+```python
+para = 10000
+yil = 0
+while para < 20000:
+    para *= 1.40
+    yil += 1
+print(yil, round(para, 2))
+```
+1. yıl 14000, 2. yıl 19600, 3. yıl 27440 ⇒ 3 yıl. Puanlama: koşul 4, güncelleme 3, sonuç 3.
 > Tekrar sayısı bilinmediğinden while uygundur.
 
 ? klasik
 1–5 çarpım tablosunu iç içe döngüyle, her değer 4 karakterlik alana sağa hizalı olacak şekilde yazdıran programı yazınız.
-= for i in range(1, 6): for j in range(1, 6): print(f"{i * j:4d}", end=""); print(). Puanlama: iç içe döngü 5, f-string genişliği 3, satır sonu 2.
+=
+```python
+for i in range(1, 6):
+    for j in range(1, 6):
+        print(f"{i * j:4d}", end="")
+    print()
+```
+Puanlama: iç içe döngü 5, f-string genişliği 3, satır sonu 2.
 > İç döngüden sonraki boş print() satırı bitirir.
 
 ? klasik
 İkili (2 tabanında) yazılmış bir sayıyı (ör. "101101" string olarak) onluk tabana çeviren programı döngüyle yazınız; int(…, 2) ile sonucu doğrulayınız.
-= s = "101101"; d = 0; for ch in s: d = d * 2 + int(ch); print(d) → 45. Doğrulama: int("101101", 2) = 45. Puanlama: döngü 5, Horner yöntemi 3, doğrulama 2.
+=
+```python
+s = "101101"
+d = 0
+for ch in s:
+    d = d * 2 + int(ch)
+print(d)
+```
+→ 45. Doğrulama: int("101101", 2) = 45. Puanlama: döngü 5, Horner yöntemi 3, doğrulama 2.
 > Her adımda önceki değeri 2 ile çarpıp yeni biti eklemek (Horner yöntemi) üs hesabı gerektirmez.
 
 ? klasik
 Bir döngü içinde sayaç kullanmak yerine Python'un sum, max, min ve len fonksiyonlarıyla 1–100 arasındaki 7'nin katlarının toplamını, sayısını ve en büyüğünü bulan kısa kodu yazınız; sonuçları veriniz.
-= katlar = range(7, 101, 7); print(sum(katlar), len(katlar), max(katlar)) → 735, 14, 98. Puanlama: range 4, üç fonksiyon 4, sonuçlar 2.
+=
+```python
+katlar = range(7, 101, 7)
+print(sum(katlar), len(katlar), max(katlar))
+```
+→ 735, 14, 98. Puanlama: range 4, üç fonksiyon 4, sonuçlar 2.
 > Python'da birçok döngü kalıbı yerleşik fonksiyonlarla tek satırda yazılabilir.

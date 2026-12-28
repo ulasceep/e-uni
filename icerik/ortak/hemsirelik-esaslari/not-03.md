@@ -67,8 +67,16 @@ Vücut fazla ısıyı dört fiziksel yolla kaybeder:
 > 💡 **Akılda Tutma İpucu:** Timpanik ölçümde "Erişkin **büyük** (yukarı-geri), küçük çocuk **kısa** (aşağı-geri)" kuralını hatırlayın. Terli koltuk altını ovalamayın (sürtünme ısıyı artırır), nazikçe tamponlayarak kurulayın.
 
 **Sıcaklık Dönüşümü (Çözümlü Örnek):** `°F = (°C × 9 / 5) + 32` ve `°C = (°F − 32) × 5 / 9`
-- **38,5 °C kaç °F?** `(38,5 × 9 / 5) + 32 = 69,3 + 32 = 101,3 °F`
-- **100,4 °F kaç °C?** `(100,4 − 32) × 5 / 9 = 68,4 × 5 / 9 = 38,0 °C`
+- **38,5 °C kaç °F?** 
+```tahta
+9/5 ile çarp, 32 ekle :: °F = (38,5 × 9 / 5) + 32
+Toplamı al :: °F = 69,3 + 32 = 101,3
+```
+- **100,4 °F kaç °C?** 
+```tahta
+Önce 32 çıkar :: 100,4 − 32 = 68,4
+Kalanı 5/9 ile çarp :: °C = 68,4 × 5 / 9 = 38,0
+```
 
 ### Ateş (Pireksi), Ateş Tipleri ve Hipotermi
 
@@ -107,7 +115,12 @@ Kalbin her kasılması atardamar (arter) duvarında bir basınç dalgası oluşt
 
 Kalbin sol karıncığının (**sol ventrikül**) tek atımda pompaladığı kan miktarına **atım hacmi (stroke volume — SV; erişkinde ~70 mL)** denir. Kalbin bir dakikada pompaladığı toplam kan miktarı ise **kalp debisidir (kardiyak çıktı — CO)**: `CO = SV × Kalp Hızı (HR)`.
 
-**Çözümlü Örnek:** SV = 70 mL ve HR = 75 atım/dk ise `CO = 70 × 75 = 5250 mL/dk = 5,25 L/dk` bulunur (erişkinde normal istirahat kalp debisi 4–6 L/dk'dır).
+**Çözümlü Örnek:** SV = 70 mL ve HR = 75 atım/dk ise (erişkinde normal istirahat kalp debisi 4–6 L/dk'dır):
+
+```tahta
+Atım hacmini kalp hızıyla çarp :: CO = 70 × 75 = 5250 mL/dk
+Litreye çevir (1000'e böl) :: CO = 5,25 L/dk
+```
 
 | Yaş Grubu | Normal Nabız (atım/dk) |
 | :--- | :--- |
@@ -225,8 +238,16 @@ Kanın beyin, kalp ve böbrek gibi hayati organlara ulaşması için damar için
 - **Ortalama Arteriyel Basınç (OAB / MAP):** `OAB = DKB + (SKB − DKB) / 3`. Kalp döngüsünde gevşeme (diyastol) süresi kasılma (sistol) süresinden yaklaşık iki kat uzun olduğu için diyastolik basınç formülde iki kat ağırlık taşır. Normali **70–100 mmHg**'dir; hayati organ perfüzyonu için genellikle en az **60–65 mmHg** gerekir.
 
 **Çözümlü Örnekler:**
-- **KB 120/80 mmHg:** `NB = 120 − 80 = 40 mmHg`; `OAB = 80 + 40 / 3 = 93,33 mmHg` (normal).
-- **KB 84/54 mmHg:** `NB = 84 − 54 = 30 mmHg`; `OAB = 54 + 30 / 3 = 64 mmHg` (< 65 mmHg, organ perfüzyonu risk altında).
+
+```tahta KB 120/80 mmHg
+Sistolikten diyastoliği çıkar (nabız basıncı) :: NB = 120 − 80 = 40 mmHg
+Diyastoliğe nabız basıncının üçte birini ekle (normal) :: OAB = 80 + 40/3 ≈ 93,3 mmHg
+```
+
+```tahta KB 84/54 mmHg
+Sistolikten diyastoliği çıkar (nabız basıncı) :: NB = 84 − 54 = 30 mmHg
+Diyastoliğe nabız basıncının üçte birini ekle; 65'in altında organ perfüzyonu risk altındadır :: OAB = 54 + 30/3 = 64 mmHg
+```
 
 ### Ölçüm Tekniği, Korotkoff Sesleri ve Hata Kaynakları
 
@@ -292,7 +313,7 @@ Sağlıklı bir erişkinde oda havasında normal SpO2 **%95–%100**'dür; **< %
 
 **Ölçümü Bozan Faktörler:** Düşük periferik perfüzyon (hipotermi, şok, hipotansiyon, vazokonstriksiyon), koyu renkli oje veya takma tırnak, hareket/titreme, parlak ortam ışığı, aynı kolda kan basıncı manşonunun şişirilmesi ve **karbonmonoksit (CO) zehirlenmesi**.
 
-> ⚠️ **Sık Yapılan Hata:** Karbonmonoksit zehirlenmesinde oluşan karbonmonoksit bağlı hemoglobin (**karboksihemoglobin**), standart nabız oksimetresinde oksihemoglobin gibi algılanır ve ağır doku hipoksisi varken bile SpO2 **yanlış olarak %98–%100** çıkabilir. Kesin tanı, karboksihemoglobini ayırt edebilen özel gaz analizi (**CO-oksimetreli arteriyel kan gazı**) ile konur.
+> ⚠️ **Sık Yapılan Hata:** Karbonmonoksit zehirlenmesinde oluşan karbonmonoksit bağlı hemoglobin (**karboksihemoglobin**), standart nabız oksimetresinde oksihemoglobin gibi algılanır ve ağır doku hipoksisi varken bile SpO2 **yanlış olarak %98–%100** çıkabilir. Kesin tanı, karboksihemoglobini ayırt edebilen özel gaz analizi (**CO-oksimetreli arteriyel kan gazı**) ile konur. Kuşku varsa sonuç beklenmeden hasta temiz havaya çıkarılır ve hekim istemi/acil protokolüyle rezervuarlı maskeden %100 oksijen başlanır.
 
 ### Beşinci Yaşam Bulgusu: Ağrı Değerlendirmesi
 

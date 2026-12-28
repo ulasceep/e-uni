@@ -68,12 +68,31 @@ Bir fonksiyon, dosyada tanımından önce çağrılabilir.
 
 ? klasik
 İki sayının büyüğünü döndüren maks fonksiyonunu yazınız ve kullanıcıdan alınan üç sayının en büyüğünü bu fonksiyonla bulunuz.
-= def maks(a, b): return a if a > b else b. x, y, z = map(int, input().split()); print(maks(maks(x, y), z)). Puanlama: fonksiyon 5, iç içe çağrı 3, okuma/yazma 2.
+=
+```python
+def maks(a, b):
+    return a if a > b else b
+
+x, y, z = map(int, input().split())
+print(maks(maks(x, y), z))
+```
+Puanlama: fonksiyon 5, iç içe çağrı 3, okuma/yazma 2.
 > Yerleşik max(x, y, z) aynı işi yapar; amaç fonksiyon yazmayı öğrenmektir.
 
 ? klasik
 N faktöriyeli döndüren fakt(n) fonksiyonunu yazınız ve 1–5 arası faktöriyelleri yazdırınız.
-= def fakt(n): f = 1; for i in range(2, n + 1): f *= i; return f. for i in range(1, 6): print(i, fakt(i)). Çıktı: 1, 2, 6, 24, 120. Puanlama: fonksiyon 6, döngü 2, çıktı 2.
+=
+```python
+def fakt(n):
+    f = 1
+    for i in range(2, n + 1):
+        f *= i
+    return f
+
+for i in range(1, 6):
+    print(i, fakt(i))
+```
+Çıktı: 1, 2, 6, 24, 120. Puanlama: fonksiyon 6, döngü 2, çıktı 2.
 > math.factorial hazır olarak bulunur.
 
 ? klasik
@@ -83,7 +102,16 @@ Fonksiyon kullanmanın dört faydasını yazınız.
 
 ? klasik
 Bir sayının işaretini döndüren isaret(x) fonksiyonunu yazınız: pozitifse 1, negatifse −1, sıfırsa 0. isaret(−5), isaret(0), isaret(8) değerlerini veriniz.
-= def isaret(x): if x > 0: return 1; if x < 0: return -1; return 0. Değerler: −1, 0, 1. Puanlama: fonksiyon 7, değerler 3.
+=
+```python
+def isaret(x):
+    if x > 0:
+        return 1
+    if x < 0:
+        return -1
+    return 0
+```
+Değerler: −1, 0, 1. Puanlama: fonksiyon 7, değerler 3.
 > Birden fazla return ile erken çıkış yapılabilir.
 
 ? klasik
@@ -93,7 +121,15 @@ Varsayılan değerli parametre ve isimli argüman kavramlarını `def us(t, u=2)
 
 ? klasik
 Bir dairenin alanını ve çevresini birlikte döndüren daire(r) fonksiyonunu yazınız ve sonuçları iki değişkene alarak yazdırınız (r = 2).
-= def daire(r): return 3.14159 * r ** 2, 2 * 3.14159 * r. alan, cevre = daire(2); print(f"{alan:.2f} {cevre:.2f}") → 12.57 12.57. Puanlama: iki değer döndürme 5, açma 3, çıktı 2.
+=
+```python
+def daire(r):
+    return 3.14159 * r ** 2, 2 * 3.14159 * r
+
+alan, cevre = daire(2)
+print(f"{alan:.2f} {cevre:.2f}")
+```
+→ 12.57 12.57. Puanlama: iki değer döndürme 5, açma 3, çıktı 2.
 > r = 2 için alan ve çevre sayısal olarak eşittir (πr² = 2πr ⇔ r = 2).
 
 ## orta
@@ -140,7 +176,17 @@ print(l)
 > golge içindeki x yereldir; global x değişmez.
 
 ? coktan
-`x = 1; def gdeg(): global x; x += 10` tanımından sonra `gdeg(); print(x)` çıktısı nedir?
+Aşağıdaki kodun çıktısı nedir?
+```python
+x = 1
+
+def gdeg():
+    global x
+    x += 10
+
+gdeg()
+print(x)
+```
 - 1
 - 10
 * 11
@@ -178,12 +224,34 @@ Fonksiyon içinde global bir değişkenin değerini okumak için global anahtar 
 
 ? klasik
 asal(n) fonksiyonunu yazınız ve 1–50 arasındaki asal sayıları bu fonksiyonla bulunuz; kaç tane olduğunu belirtiniz.
-= def asal(n): if n < 2: return False; for i in range(2, int(n ** 0.5) + 1): if n % i == 0: return False; return True. print([i for i in range(1, 51) if asal(i)]) → 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47 ⇒ 15 tane. Puanlama: fonksiyon 6, kullanım 2, sonuç 2.
+=
+```python
+def asal(n):
+    if n < 2:
+        return False
+    for i in range(2, int(n ** 0.5) + 1):
+        if n % i == 0:
+            return False
+    return True
+
+print([i for i in range(1, 51) if asal(i)])
+```
+→ 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47 ⇒ 15 tane. Puanlama: fonksiyon 6, kullanım 2, sonuç 2.
 > Bölen bulunduğunda return False ile erken çıkılır.
 
 ? klasik
 EBOB'u Öklid algoritmasıyla bulan ebob(a, b) ve onu kullanan ekok(a, b) fonksiyonlarını yazınız; 84 ve 36 için sonuçları veriniz.
-= def ebob(a, b): while b: a, b = b, a % b; return a. def ekok(a, b): return a * b // ebob(a, b). 84, 36: EBOB 12, EKOK 252. Puanlama: ebob 5, ekok 3, sonuçlar 2.
+=
+```python
+def ebob(a, b):
+    while b:
+        a, b = b, a % b
+    return a
+
+def ekok(a, b):
+    return a * b // ebob(a, b)
+```
+84, 36: EBOB 12, EKOK 252. Puanlama: ebob 5, ekok 3, sonuçlar 2.
 > math.gcd ve (Python 3.9+) math.lcm hazır fonksiyonlardır.
 
 ? klasik
@@ -208,22 +276,50 @@ def say(n=[]):
     return len(n)
 print(say(), say(), say())
 ```
-= Çıktı: 1 2 3. Varsayılan değer (boş liste) fonksiyon tanımlanırken bir kez oluşturulur ve tüm çağrılarda aynı liste kullanılır; her çağrı ona eleman ekler. Düzeltme: def say(n=None): if n is None: n = []; n.append(1); return len(n) → 1 1 1. Puanlama: çıktı 3, açıklama 4, düzeltme 3.
+= Çıktı: 1 2 3. Varsayılan değer (boş liste) fonksiyon tanımlanırken bir kez oluşturulur ve tüm çağrılarda aynı liste kullanılır; her çağrı ona eleman ekler. Düzeltme:
+```python
+def say(n=None):
+    if n is None:
+        n = []
+    n.append(1)
+    return len(n)
+```
+→ 1 1 1. Puanlama: çıktı 3, açıklama 4, düzeltme 3.
 > Değiştirilebilir nesneler varsayılan değer olarak kullanılmamalıdır.
 
 ? klasik
 Bir listedeki sayıların ortalamasını, en büyüğünü ve en küçüğünü tek seferde döndüren istatistik(liste) fonksiyonunu yazınız. [4, 8, 15, 16, 23, 42] için sonuçları veriniz.
-= def istatistik(L): return sum(L) / len(L), max(L), min(L). ort, enb, enk = istatistik([4, 8, 15, 16, 23, 42]) → 18.0, 42, 4. Puanlama: fonksiyon 5, açma 2, sonuçlar 3.
+=
+```python
+def istatistik(L):
+    return sum(L) / len(L), max(L), min(L)
+
+ort, enb, enk = istatistik([4, 8, 15, 16, 23, 42])
+```
+→ 18.0, 42, 4. Puanlama: fonksiyon 5, açma 2, sonuçlar 3.
 > Birden çok sonucu demetle döndürmek C'deki işaretçi parametrelerinin yerini tutar.
 
 ? klasik
 Tam sayı üs hesaplayan us(taban, ust) fonksiyonunu döngüyle yazınız (ust ≥ 0); us(3, 4) ve us(2, 0) değerlerini veriniz. ** operatörüyle karşılaştırınız.
-= def us(t, u): r = 1; for _ in range(u): r *= t; return r. us(3, 4) = 81, us(2, 0) = 1. ** operatörü aynı sonucu verir (3 ** 4 = 81) ve negatif/kesirli üsleri de destekler. Puanlama: fonksiyon 5, değerler 2, karşılaştırma 3.
+=
+```python
+def us(t, u):
+    r = 1
+    for _ in range(u):
+        r *= t
+    return r
+```
+us(3, 4) = 81, us(2, 0) = 1. ** operatörü aynı sonucu verir (3 ** 4 = 81) ve negatif/kesirli üsleri de destekler. Puanlama: fonksiyon 5, değerler 2, karşılaştırma 3.
 > Başlangıç değeri 1 olduğu için ust = 0'da döngü çalışmaz ve 1 döner.
 
 ? klasik
 Bir sayının basamaklarını ters çeviren ters(n) fonksiyonunu yazınız; ters(1234) ve ters(ters(1200)) değerlerini bulup açıklayınız.
-= def ters(n): return int(str(n)[::-1]) (veya döngüyle r = r * 10 + n % 10). ters(1234) = 4321. ters(1200) = 21 (int("0021") = 21), ters(21) = 12 ⇒ 12 ≠ 1200; sondaki sıfırlar kaybolur. Puanlama: fonksiyon 5, ters(1234) 2, açıklama 3.
+=
+```python
+def ters(n):
+    return int(str(n)[::-1])
+```
+(Veya döngüyle `r = r * 10 + n % 10`.) ters(1234) = 4321. ters(1200) = 21 (int("0021") = 21), ters(21) = 12 ⇒ 12 ≠ 1200; sondaki sıfırlar kaybolur. Puanlama: fonksiyon 5, ters(1234) 2, açıklama 3.
 > [::-1] dilimlemesi string'i ters çevirir (11. hafta).
 
 ## zor
@@ -249,7 +345,14 @@ def ff(n):
 > Çiftler toplanır: 2, 6, 12; 12 > 10 olunca döner.
 
 ? coktan
-`def g(x): if x > 0: return 1` için `print(g(-3))` çıktısı nedir?
+Aşağıdaki kodun çıktısı nedir?
+```python
+def g(x):
+    if x > 0:
+        return 1
+
+print(g(-3))
+```
 - 0
 * None
 - -1
@@ -335,17 +438,52 @@ print(x)
 
 ? klasik
 1–10000 arasındaki mükemmel sayıları bulmak için mukemmel(n) ve basamak toplamını döndüren basamak_top(n) fonksiyonlarını yazınız; mükemmel sayıları ve basamak toplamlarını veriniz.
-= def mukemmel(n): return n > 1 and sum(d for d in range(1, n // 2 + 1) if n % d == 0) == n. def basamak_top(n): return sum(int(c) for c in str(n)). Sonuç: 6 (6), 28 (10), 496 (19), 8128 (19). Puanlama: mukemmel 4, basamak_top 3, sonuçlar 3.
+=
+```python
+def mukemmel(n):
+    return n > 1 and sum(d for d in range(1, n // 2 + 1) if n % d == 0) == n
+
+def basamak_top(n):
+    return sum(int(c) for c in str(n))
+```
+Sonuç: 6 (6), 28 (10), 496 (19), 8128 (19). Puanlama: mukemmel 4, basamak_top 3, sonuçlar 3.
 > Fonksiyonlar bağımsız yazılıp birlikte kullanılabilir.
 
 ? klasik
 Bir sayının Armstrong sayısı (k basamaklı sayıda her basamağın k'inci kuvvetleri toplamı kendisine eşit, ör. 153) olup olmadığını döndüren fonksiyonu yazınız; 100–999 arasındaki Armstrong sayılarını veriniz.
-= def armstrong(n): s = str(n); k = len(s); return sum(int(c) ** k for c in s) == n. [n for n in range(100, 1000) if armstrong(n)] → 153, 370, 371, 407. Puanlama: fonksiyon 6, liste 2, sonuçlar 2.
+=
+```python
+def armstrong(n):
+    s = str(n)
+    k = len(s)
+    return sum(int(c) ** k for c in s) == n
+
+[n for n in range(100, 1000) if armstrong(n)]
+```
+→ 153, 370, 371, 407. Puanlama: fonksiyon 6, liste 2, sonuçlar 2.
 > String'e çevirmek basamaklara erişmeyi kolaylaştırır.
 
 ? klasik
 Kullanıcıya menü gösteren (1: kare, 2: küp, 3: çıkış) ve seçime göre ilgili fonksiyonu çağıran programı while döngüsüyle yazınız.
-= def kare(x): return x * x; def kup(x): return x ** 3. while True: s = input("1-Kare 2-Kup 3-Cikis: "); if s == "3": break; if s in ("1", "2"): n = int(input("Sayi: ")); print(kare(n) if s == "1" else kup(n)); else: print("Geçersiz"). Puanlama: fonksiyonlar 3, menü döngüsü 4, seçim mantığı 3.
+=
+```python
+def kare(x):
+    return x * x
+
+def kup(x):
+    return x ** 3
+
+while True:
+    s = input("1-Kare 2-Kup 3-Cikis: ")
+    if s == "3":
+        break
+    if s in ("1", "2"):
+        n = int(input("Sayi: "))
+        print(kare(n) if s == "1" else kup(n))
+    else:
+        print("Geçersiz")
+```
+Puanlama: fonksiyonlar 3, menü döngüsü 4, seçim mantığı 3.
 > Menü programları fonksiyon, döngü ve koşulları bir arada kullanır.
 
 ? klasik
@@ -367,5 +505,12 @@ Bir listeyi değiştirmeden sıralanmış yeni bir kopyasını döndüren ve bir
 
 ? klasik
 Varsayılan, isimli ve değişken sayıda (*args) parametreleri birlikte kullanan bir `ortalama(*notlar, yuvarla=2)` fonksiyonu yazınız: notların ortalamasını yuvarla basamağa yuvarlayarak döndürsün, hiç not verilmezse None döndürsün. ortalama(70, 85, 90) ve ortalama(70, 85, 90, yuvarla=0) değerlerini veriniz.
-= def ortalama(*notlar, yuvarla=2): if not notlar: return None; return round(sum(notlar) / len(notlar), yuvarla). ortalama(70, 85, 90) = 81.67; yuvarla=0 ile 82.0. Puanlama: *notlar 3, isimli parametre 3, boş kontrol 2, değerler 2.
+=
+```python
+def ortalama(*notlar, yuvarla=2):
+    if not notlar:
+        return None
+    return round(sum(notlar) / len(notlar), yuvarla)
+```
+ortalama(70, 85, 90) = 81.67; yuvarla=0 ile 82.0. Puanlama: *notlar 3, isimli parametre 3, boş kontrol 2, değerler 2.
 > *args'tan sonra gelen parametreler yalnızca isimle verilebilir.

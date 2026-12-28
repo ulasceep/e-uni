@@ -18,18 +18,18 @@ yarıçapları oranına r_K/r_A bağlıdır:
 | 0,414–0,732 | 6 | sekizyüzlü |
 | 0,732–1,0 | 8 | kübik |
 
-- **AX tipi**: **NaCl (kaya tuzu)**: r_Na/r_Cl = 0,102/0,181 ≈ 0,56 ⇒ KS = 6; FCC anyon kafesi, birim hücrede 4 Na⁺ + 4 Cl⁻. {{neden: Katyon yarıçapını anyon yarıçapına böl ¦ Yarıçap oranına karşılık gelen koordinasyon sayısını tablodan belirle}}
-  **CsCl**: 0,170/0,181 ≈ 0,94 ⇒ KS = 8 (BCC değil, basit kübik iki iç içe kafes). **ZnS (çinko sülfür)**: KS = 4. {{neden: Katyon yarıçapını anyon yarıçapına böl ¦ Yarıçap oranına karşılık gelen koordinasyon sayısını tablodan belirle ¦ }}
+- **AX tipi**: **NaCl (kaya tuzu)**: r_Na/r_Cl = 0,102/0,181 ≈ 0,56 ⇒ KS = 6; FCC anyon kafesi, birim hücrede 4 Na⁺ + 4 Cl⁻.
+  **CsCl**: 0,170/0,181 ≈ 0,94 ⇒ KS = 8 (BCC değil, basit kübik iki iç içe kafes). **ZnS (çinko sülfür)**: KS = 4. {{neden: Katyon yarıçapını anyon yarıçapına böl ¦ Yarıçap oranına karşılık gelen koordinasyon sayısını tablodan belirle ¦ Katyon yarıçapını anyon yarıçapına böl ¦ Yarıçap oranına karşılık gelen koordinasyon sayısını tablodan belirle ¦ }}
 - **AₘXₚ tipi**: **CaF₂ (florit)**; **ABₘXₚ**: **BaTiO₃ (perovskit)**.
 - **Yoğunluk**: ρ = n′(ΣA_K + ΣA_A)/(V_C·N_A), n′: birim hücredeki formül birimi sayısı.
-  Örnek NaCl: a = 2(r_Na + r_Cl) = 0,566 nm, n′ = 4 ⇒ ρ = 4·58,44/((0,566×10⁻⁷)³·6,022×10²³) ≈ **2,14 g/cm³**. {{neden: Kenar boyunca değen iyonların yarıçaplarından kafes parametresi a değerini yaz ¦ Seramik teorik yoğunluk formülünde a değerini santimetreye çevirip yerine koy}}
+  Örnek NaCl: a = 2(r_Na + r_Cl) = 0,566 nm, n′ = 4 ⇒ ρ = 4·58,44/((0,566×10⁻⁷)³·6,022×10²³) ≈ **2,14 g/cm³**. {{neden:  ¦ Kenar boyunca değen iyonların yarıçaplarından kafes parametresi a değerini yaz ¦ Seramik teorik yoğunluk formülünde a değerini santimetreye çevirip yerine koy}}
 
 ## 2. Silikatlar, karbon ve cam
 
 - **Silikatlar**: temel birim **SiO₄⁴⁻ dörtyüzlüsü**. Dörtyüzlüler köşelerinden birleşerek zincir, tabaka (killer, mika) ya da
   üç boyutlu ağ (silika SiO₂: kuvars, kristobalit) oluşturur.
 - **Silika camı**: aynı dörtyüzlülerin **düzensiz (amorf)** ağı. Na₂O, CaO gibi **ağ değiştiriciler** ağı kırar, erime ve
-  şekillendirme sıcaklığını düşürür (pencere camı: soda–kireç–silika). B₂O₃, Al₂O₃ gibi **ara oksitler** özellikleri ayarlar.
+  şekillendirme sıcaklığını düşürür (pencere camı: soda–kireç–silika). B₂O₃ de SiO₂ gibi **ağ yapıcıdır**; Al₂O₃, TiO₂ gibi **ara oksitler** ağa katılıp özellikleri ayarlar.
 - **Karbon**: elmas (kovalent, en sert), grafit (tabakalı, yağlayıcı, iletken), fullerenler, karbon nanotüp, grafen.
 - **Kusurlar**: seramiklerde nötrlük korunmalıdır ⇒ **Frenkel** (katyon boşluk + aynı katyonun ara yer atomu) ve
   **Schottky** (bir katyon + bir anyon boşluğu çifti, yük oranında) kusurları.
@@ -42,10 +42,10 @@ yarıçapları oranına r_K/r_A bağlıdır:
   saçılma görülür (en büyük kusura bağlı) ⇒ istatistiksel (Weibull) tasarım.
 - Basma dayanımı çekmeye göre çok yüksektir (~10 kat); bu yüzden çekme yerine **eğme deneyi** kullanılır:
   - Dikdörtgen kesit, üç nokta eğme: **σ_fs = 3F_fL/(2bd²)**.
-    Örnek: F = 300 N, L = 40 mm, b = 10 mm, d = 5 mm ⇒ σ_fs = **72 MPa**. {{neden:  ¦ Üç nokta eğme dayanımı formülünde verilen boyut ve kuvveti yerine koy}}
+    Örnek: F = 300 N, L = 40 mm, b = 10 mm, d = 5 mm ⇒ σ_fs = **72 MPa**. {{neden:  ¦  ¦ Üç nokta eğme dayanımı formülünde verilen boyut ve kuvveti yerine koy}}
   - Dairesel kesit: σ_fs = F_fL/(πR³).
-- **Gözenekliliğin etkisi**: E = E₀(1 − 1,9P + 0,9P²). Örnek: Al₂O₃ E₀ = 393 GPa, P = 0,05 ⇒ E ≈ **357 GPa**. Dayanım da {{neden:  ¦  ¦ Gözeneklilik oranı P ve E₀ değerini formülde yerine koy}}
-  gözeneklilikle üstel azalır.
+- **Gözenekliliğin etkisi**: E = E₀(1 − 1,9P + 0,9P²). Örnek: Al₂O₃ E₀ = 393 GPa, P = 0,05 ⇒ E ≈ **357 GPa**. Dayanım da
+  gözeneklilikle üstel azalır. {{neden:  ¦  ¦ Gözeneklilik oranı P ve E₀ değerini formülde yerine koy}}
 - Yüksek sıcaklıkta camlarda **viskoz akış** ile şekillendirme yapılır (ergime, yumuşama, tavlama, gerinim noktaları).
 - **Üretim**: cam şekillendirme (presleme, üfleme, çekme); **toz işleme**: kuru presleme, döküm (slip casting), ardından
   **sinterleme** (tozlar difüzyonla birleşir, gözenekler küçülür, parça çeker). Cam için **temperleme** (yüzeye basma
@@ -58,8 +58,8 @@ yarıçapları oranına r_K/r_A bağlıdır:
   PVC (62,50), PTFE (100,02), polipropilen (42,08), polistiren (104,15).
 - Zincirler aynı uzunlukta değildir ⇒ ortalama molekül ağırlıkları:
   - **Sayıca ortalama**: M̄_n = Σx_iM_i (x_i: mol/sayı oranı).
-  - **Ağırlıkça ortalama**: M̄_w = Σw_iM_i (w_i: kütle oranı). Her zaman M̄_w ≥ M̄_n; **çoklu dağılım indeksi** M̄_w/M̄_n. {{neden: -}}
-  Örnek: x = 0,2 / 0,5 / 0,3 için M = 10 000 / 20 000 / 30 000 g/mol ⇒ M̄_n = 21 000, M̄_w ≈ 23 300 g/mol. {{neden:  ¦ Sayıca ortalama için x_iM_i toplamını, ağırlıkça ortalama için w_iM_i toplamını al}}
+  - **Ağırlıkça ortalama**: M̄_w = Σw_iM_i (w_i: kütle oranı). Her zaman M̄_w ≥ M̄_n; **çoklu dağılım indeksi** M̄_w/M̄_n.
+  Örnek: x = 0,2 / 0,5 / 0,3 için M = 10 000 / 20 000 / 30 000 g/mol ⇒ M̄_n = 21 000, M̄_w ≈ 23 300 g/mol. {{neden:  ¦  ¦  ¦ Sayıca ortalama için x_iM_i toplamını, ağırlıkça ortalama için w_iM_i toplamını al}}
 - **Polimerleşme derecesi**: **DP = M̄_n/m**. Örnek: M̄_n = 200 000 g/mol PE ⇒ DP ≈ **7130**. {{neden: Sayıca ortalama molekül ağırlığını tekrar birimi ağırlığına böl ¦  ¦ Verilen M̄_n değerini polietilenin tekrar birimi ağırlığına böl}}
 - Zincir yapıları: **doğrusal**, **dallanmış** (yoğunluk düşer), **çapraz bağlı**, **ağ**. Yan grupların dizilişi
   (taktisite): izotaktik, sindiyotaktik, ataktik. Kopolimerler: rastgele, ardışık, blok, aşı.

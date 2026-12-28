@@ -140,8 +140,8 @@ NAND işlemi birleşmelidir: ((AB)'C)' = (A(BC)')'.
 > ((AB)'C)' = AB + C' ve (A(BC)')' = A' + BC. A = 0, B = 1, C = 1 için ilki 0, ikincisi 1 verir. {{neden: Her iki ifadeye De Morgan kuralını uygula ¦ Aynı girişte farklı çıkış veren karşı örnek göster}}
 
 ? klasik
-Üç girişli bir tek eşlik üretici devresi tasarlayınız: veri bitleri A, B, C'deki 1 sayısı tek olduğunda P = 1 olsun. Doğruluk tablosunu yazıp P'yi XOR kapılarıyla ifade ediniz. Alıcı tarafta hata denetimi nasıl yapılır?
-= P = 1 satırları: 001, 010, 100, 111 ⇒ P = A ⊕ B ⊕ C (iki adet 2 girişli XOR). Çift eşlik sistemi kurulmak istenirse gönderilen 4 bit A, B, C, P'de toplam 1 sayısı çift olur. Alıcı: E = A ⊕ B ⊕ C ⊕ P hesaplar; E = 1 ise tek sayıda bit hatası vardır. Puanlama: tablo 3, XOR ifadesi 3, denetim 4. {{neden: Tek sayıda bir içeren giriş satırlarını seç ¦ Bu satırları üçlü XOR ifadesiyle birleştir ¦  ¦ }}
+Üç girişli bir çift eşlik üretici devresi tasarlayınız: veri bitleri A, B, C'deki 1 sayısı tek olduğunda P = 1 olsun. Doğruluk tablosunu yazıp P'yi XOR kapılarıyla ifade ediniz. Alıcı tarafta hata denetimi nasıl yapılır?
+= P = 1 satırları: 001, 010, 100, 111 ⇒ P = A ⊕ B ⊕ C (iki adet 2 girişli XOR). Böylece gönderilen 4 bit A, B, C, P'de toplam 1 sayısı çift olur. Alıcı: E = A ⊕ B ⊕ C ⊕ P hesaplar; E = 1 ise tek sayıda bit hatası vardır. Puanlama: tablo 3, XOR ifadesi 3, denetim 4. {{neden: Tek sayıda bir içeren giriş satırlarını seç ¦ Bu satırları üçlü XOR ifadesiyle birleştir ¦  ¦ }}
 > İki bitlik hatalar eşliği değiştirmediği için sezilemez.
 
 ? klasik

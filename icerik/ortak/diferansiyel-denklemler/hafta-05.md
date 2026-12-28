@@ -228,7 +228,7 @@ Bir tankta başlangıçta 100 L suda 10 kg tuz vardır. Tanka dakikada 4 L, litr
 
 ? klasik
 y' + y = x·e⁻ˣ ve y' + y = e⁻ˣ denklemlerini çözünüz; sağ taraftaki terim homojen çözüme benzediğinde özel çözümün biçiminin nasıl değiştiğini yorumlayınız.
-= μ = eˣ. (a) (eˣy)' = x ⇒ eˣy = x²/2 + C ⇒ y = (x²/2 + C)e⁻ˣ. (b) (eˣy)' = 1 ⇒ y = (x + C)e⁻ˣ. Homojen çözüm Ce⁻ˣ'tir; sağ taraf e⁻ˣ olduğunda özel çözüm xe⁻ˣ (bir x çarpanı), xe⁻ˣ olduğunda (x²/2)e⁻ˣ olur. Bu, belirsiz katsayılar yöntemindeki "rezonans" (n ile çarpma) kuralının birinci mertebe karşılığıdır. Puanlama: (a) 4, (b) 3, yorum 3. {{neden: y katsayısının üstel integralinden integrasyon çarpanını bul ¦ İlk denklemi μ ile çarpıp çarpım türevi biçiminde yaz ¦ İki tarafın x'e göre integralini al ¦ İki tarafı üstel terime bölerek y'yi yalnız bırak ¦ İkinci denklemi μ ile çarpıp çarpım türevi biçiminde yaz ¦ İki tarafı integre edip üstel terime bölerek y'yi bul}}
+= μ = eˣ. (a) (eˣy)' = x ⇒ eˣy = x²/2 + C ⇒ y = (x²/2 + C)e⁻ˣ. (b) (eˣy)' = 1 ⇒ y = (x + C)e⁻ˣ. Homojen çözüm Ce⁻ˣ'tir; sağ taraf e⁻ˣ olduğunda özel çözüm xe⁻ˣ (bir x çarpanı), xe⁻ˣ olduğunda (x²/2)e⁻ˣ olur. Bu, belirsiz katsayılar yöntemindeki "rezonans" (x ile çarpma) kuralının birinci mertebe karşılığıdır. Puanlama: (a) 4, (b) 3, yorum 3. {{neden: y katsayısının üstel integralinden integrasyon çarpanını bul ¦ İlk denklemi μ ile çarpıp çarpım türevi biçiminde yaz ¦ İki tarafın x'e göre integralini al ¦ İki tarafı üstel terime bölerek y'yi yalnız bırak ¦ İkinci denklemi μ ile çarpıp çarpım türevi biçiminde yaz ¦ İki tarafı integre edip üstel terime bölerek y'yi bul}}
 > 10. haftada yüksek mertebeli denklemlerde aynı kural görülecektir.
 
 ? klasik

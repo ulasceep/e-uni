@@ -53,7 +53,7 @@ taşır:
 - Bağlantı aralığı: **s = F_bağ / q** (F_bağ: bir bağlantı elemanının kapasitesi; bir kesitte n eleman varsa n·F_bağ).
 - Örnek: iki 50 × 150 mm kalastan T kiriş (başlık 150 × 50 üstte, gövde 50 × 150): ȳ = 125 mm alttan,
   I = 5,31×10⁷ mm⁴, Q_başlık = 7500·50 = 375 000 mm³. V = 3 kN ⇒ q ≈ 21,2 N/mm; çivi kapasitesi 1 kN ise
-  **s ≈ 47 mm** ⇒ 45 mm aralık seçilir. {{neden: Kesit atalet momentini ve başlığın statik momentini belirle ¦  ¦ V, Q_başlık ve I değerlerini kayma akışı formülüne koy ¦ Çivi dayanımını kayma akışı q değerine bölerek aralığı bul ¦ Güvenli tarafta kalmak için aralığı aşağı yuvarla}}
+  **s ≈ 47 mm** ⇒ 45 mm aralık seçilir. {{neden:  ¦ V, Q_başlık ve I değerlerini kayma akışı formülüne koy ¦ Çivi dayanımını kayma akışı q değerine bölerek aralığı bul ¦ Güvenli tarafta kalmak için aralığı aşağı yuvarla}}
 - Kayma akışı V ile orantılıdır: mesnet yakınında bağlantılar sık, açıklık ortasında seyrek konabilir.
 
 ## 6. Kısa kirişler ve tasarım

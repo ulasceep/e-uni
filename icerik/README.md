@@ -67,6 +67,8 @@ y = 0 da çözümdür; C = 0 yazınca bu formülden çıkar.
 - Pay ya da payda birden çok terimse parantez kullanılır: `1/(2x)`. `1/2x` ve `sin x/2` belirsizdir, yazılmaz.
 - `{{neden: 1. adım ¦ 2. adım}}`: tahta bloğu dışındaki işlemlerin (paragraf, liste maddesi, `=` ve `>` satırları) adım açıklamalarıdır; metnin
   en sonunda durur, site her birini kendi adımının üstüne yazar. Elle sayılmaz: `node --no-warnings scripts/neon/neden.mjs 4 <dosya>` ekler.
+  Sayısı adım sayısını tutmazsa hiçbiri görünmez; `npm run icerik:denetle` uyuşmayanları (ve bozuk tablo, italiğe dönen kod gibi hataları) gösterir.
+- Her soru tek başına çözülebilir yazılır: sınav soruları karışık seçtiği için "yukarıdaki", "önceki sorudaki" denmez, veri köke yazılır. Kod, `=` altında bile kod bloğuna girer.
   Metni sonradan değiştirirseniz bu bölümü silip komutu yeniden çalıştırın (adım sayısı tutmazsa açıklamalar gösterilmez, test de uyarır).
 - `{{neden: -}}`: bakıldı, metin kendini zaten açıklıyor demektir; ekranda görünmez.
 - Tahta aydınlık temada beyaz zemin siyah yazı, karanlık temada siyah zemin beyaz yazıdır; renk yazılmaz, site ayarlar.

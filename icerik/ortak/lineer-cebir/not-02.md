@@ -34,7 +34,7 @@ A m × **n**, B **n** × p ise AB tanımlıdır ve **m × p** boyutludur:
 **(AB)ᵢⱼ = aᵢ₁b₁ⱼ + aᵢ₂b₂ⱼ + … + aᵢₙbₙⱼ** = (A'nın i. satırı) · (B'nin j. sütunu).
 
 **Örnek**: A = [1 2; 3 4], B = [2 0; 1 −1]:
-AB = [1·2 + 2·1   1·0 + 2·(−1); 3·2 + 4·1   3·0 + 4·(−1)] = **[4 −2; 10 −4]**, oysa BA = **[2 4; −2 −2]**. {{neden:  ¦ Satır-sütun iç çarpımıyla iki çarpımı ayrı ayrı oluştur}}
+AB = [1·2 + 2·1, 1·0 + 2·(−1); 3·2 + 4·1, 3·0 + 4·(−1)] = **[4 −2; 10 −4]**, oysa BA = **[2 4; −2 −2]**. {{neden:  ¦ Satır-sütun iç çarpımıyla iki çarpımı ayrı ayrı oluştur}}
 
 **Sıradan çarpmadan farklar (yaygın hatalar)**:
 - **AB ≠ BA** (genel olarak). Bu nedenle (A + B)² = A² + AB + BA + B² ≠ A² + 2AB + B². {{neden:  ¦ Çarpma değişmeli olmadığından AB ve BA terimlerini birleştiremezsin}}
@@ -62,7 +62,7 @@ AB = [1·2 + 2·1   1·0 + 2·(−1); 3·2 + 4·1   3·0 + 4·(−1)] = **[4 −
 ## 5. Ax = b ve çarpımın yorumları
 
 - **Sütun yorumu**: Ax, A'nın sütunlarının x'in elemanlarıyla **lineer birleşimidir**:
-  [1 2; 3 4](1, 1) = 1·(1, 3) + 1·(2, 4) = (3, 7). {{neden: Matris-vektör çarpımını sütunların lineer birleşimi olarak yaz}}
+  [1 2; 3 4](1, 1) = 1·(1, 3) + 1·(2, 4) = (3, 7).
 - Lineer sistem tek denklemle yazılır: **Ax = b**.
 - **İç çarpım** uᵀv bir sayıdır (1 × 1); **dış çarpım** uvᵀ bir matristir (n × n).
 

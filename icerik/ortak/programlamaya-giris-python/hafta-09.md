@@ -68,12 +68,36 @@ Python listeleri farklı tipte elemanlar içerebilir.
 
 ? klasik
 Kullanıcıdan 10 not alıp bir listeye ekleyen, ortalamayı ve ortalamanın üstündeki not sayısını bulan programı yazınız.
-= notlar = []; for _ in range(10): notlar.append(int(input())). ort = sum(notlar) / len(notlar); ust = 0; for n in notlar: if n > ort: ust += 1; print(f"{ort:.2f} {ust}"). Puanlama: okuma ve append 3, ortalama 3, sayma 3, çıktı 1.
+=
+```python
+notlar = []
+for _ in range(10):
+    notlar.append(int(input()))
+ort = sum(notlar) / len(notlar)
+ust = 0
+for n in notlar:
+    if n > ort:
+        ust += 1
+print(f"{ort:.2f} {ust}")
+```
+Puanlama: okuma ve append 3, ortalama 3, sayma 3, çıktı 1.
 > Ortalamayı bilmeden "üstündekileri" sayamayız; değerler listede saklanır.
 
 ? klasik
 Bir listedeki en büyük elemanı ve indisini (a) yerleşik fonksiyonlarla, (b) döngüyle bulan kodları yazınız. [5, 3, 8, 1, 9] için sonucu veriniz.
-= (a) enb = max(m); idx = m.index(enb). (b) enb, idx = m[0], 0; for i in range(1, len(m)): if m[i] > enb: enb, idx = m[i], i. Sonuç: 9, indis 4. Puanlama: (a) 3, (b) 5, sonuç 2.
+= (a)
+```python
+enb = max(m)
+idx = m.index(enb)
+```
+(b)
+```python
+enb, idx = m[0], 0
+for i in range(1, len(m)):
+    if m[i] > enb:
+        enb, idx = m[i], i
+```
+Sonuç: 9, indis 4. Puanlama: (a) 3, (b) 5, sonuç 2.
 > Algoritmayı döngüyle yazabilmek sınavlarda istenir.
 
 ? klasik
@@ -83,12 +107,27 @@ Bir listedeki en büyük elemanı ve indisini (a) yerleşik fonksiyonlarla, (b) 
 
 ? klasik
 Bir listede verilen değerin kaç kez geçtiğini (a) count ile, (b) döngüyle bulan kodları yazınız. [4, 2, 7, 2, 9, 2] ve 2 için sonucu veriniz.
-= (a) L.count(2). (b) c = 0; for x in L: if x == 2: c += 1. Sonuç: 3. Puanlama: (a) 3, (b) 5, sonuç 2.
+= (a) `L.count(2)`. (b)
+```python
+c = 0
+for x in L:
+    if x == 2:
+        c += 1
+```
+Sonuç: 3. Puanlama: (a) 3, (b) 5, sonuç 2.
 > Hazır metotları bilmek kodu kısaltır.
 
 ? klasik
 Doğrusal arama yapan ara(L, x) fonksiyonunu yazınız: bulursa indisi, bulamazsa −1 döndürsün. En kötü durumda kaç karşılaştırma yaptığını belirtiniz.
-= def ara(L, x): for i in range(len(L)): if L[i] == x: return i; return -1. En kötü durumda n karşılaştırma. (L.index(x) bulamazsa ValueError verir.) Puanlama: fonksiyon 6, −1 2, en kötü durum 2.
+=
+```python
+def ara(L, x):
+    for i in range(len(L)):
+        if L[i] == x:
+            return i
+    return -1
+```
+En kötü durumda n karşılaştırma. (L.index(x) bulamazsa ValueError verir.) Puanlama: fonksiyon 6, −1 2, en kötü durum 2.
 > enumerate ile de yazılabilir: for i, v in enumerate(L).
 
 ? klasik
@@ -126,7 +165,12 @@ Doğrusal arama yapan ara(L, x) fonksiyonunu yazınız: bulursa indisi, bulamazs
 > append listeyi tek bir eleman olarak ekler.
 
 ? coktan
-`L = [10, 20, 30, 40, 50]; for i in range(1, 5): L[i] += L[i - 1]` sonrasında L nedir?
+Aşağıdaki kod bitince L nedir?
+```python
+L = [10, 20, 30, 40, 50]
+for i in range(1, 5):
+    L[i] += L[i - 1]
+```
 - [10, 30, 50, 70, 90]
 - [10, 20, 30, 40, 50]
 - [30, 50, 70, 90, 50]
@@ -164,38 +208,84 @@ Sıralı [1, 3, 5, 7, 9, 11, 13, 15] listesinde ikili aramayla 11 aranıyor (mid
 
 ? klasik
 Bir listeyi (a) dilimlemeyle, (b) reverse metoduyla, (c) döngü ve takasla (yerinde) ters çeviren kodları yazınız ve aralarındaki farkı belirtiniz.
-= (a) T = L[::-1] — yeni liste, L değişmez. (b) L.reverse() — yerinde, None döndürür. (c) for i in range(len(L) // 2): L[i], L[-1 - i] = L[-1 - i], L[i] — yerinde. Puanlama: her yöntem 3, fark 1.
+= (a) `T = L[::-1]` — yeni liste, L değişmez. (b) `L.reverse()` — yerinde, None döndürür. (c)
+```python
+for i in range(len(L) // 2):
+    L[i], L[-1 - i] = L[-1 - i], L[i]
+```
+— yerinde. Puanlama: her yöntem 3, fark 1.
 > Döngü len(L) // 2'ye kadar gitmelidir; sonuna kadar giderse liste eski hâline döner.
 
 ? klasik
 Kabarcık sıralama fonksiyonunu yazınız (Python takasıyla) ve [64, 34, 25, 12, 22, 11, 90] için sonucu veriniz. Bir geçişte takas olmazsa erken çıkışı ekleyiniz.
-= def kabarcik(a): n = len(a); for i in range(n - 1): takas = False; for j in range(n - 1 - i): if a[j] > a[j + 1]: a[j], a[j + 1] = a[j + 1], a[j]; takas = True; if not takas: break. Sonuç: [11, 12, 22, 25, 34, 64, 90]. Puanlama: algoritma 5, erken çıkış 3, sonuç 2.
+=
+```python
+def kabarcik(a):
+    n = len(a)
+    for i in range(n - 1):
+        takas = False
+        for j in range(n - 1 - i):
+            if a[j] > a[j + 1]:
+                a[j], a[j + 1] = a[j + 1], a[j]
+                takas = True
+        if not takas:
+            break
+```
+Sonuç: [11, 12, 22, 25, 34, 64, 90]. Puanlama: algoritma 5, erken çıkış 3, sonuç 2.
 > Pratikte sort() kullanılır; bu algoritma sıralama mantığını öğretmek içindir.
 
 ? klasik
 Sıralı bir listede ikili arama yapan fonksiyonu yazınız. 1000 elemanlı listede en fazla kaç karşılaştırma gerektiğini açıklayınız.
-= def ikili(a, x): lo, hi = 0, len(a) - 1; while lo <= hi: mid = (lo + hi) // 2; if a[mid] == x: return mid; elif a[mid] < x: lo = mid + 1; else: hi = mid - 1; return -1. Her adımda aralık yarıya iner; 2¹⁰ = 1024 ≥ 1000 ⇒ en fazla ≈ 10 karşılaştırma. Puanlama: fonksiyon 6, açıklama 4.
+=
+```python
+def ikili(a, x):
+    lo, hi = 0, len(a) - 1
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        if a[mid] == x:
+            return mid
+        elif a[mid] < x:
+            lo = mid + 1
+        else:
+            hi = mid - 1
+    return -1
+```
+Her adımda aralık yarıya iner; 2¹⁰ = 1024 ≥ 1000 ⇒ en fazla ≈ 10 karşılaştırma. Puanlama: fonksiyon 6, açıklama 4.
 > bisect modülü hazır ikili arama sağlar.
 
 ? klasik
 Liste kopyalamada `b = a`, `b = a.copy()` ve `b = a[:]` arasındaki farkı açıklayınız. a = [1, 2] iken her biri için b.append(3) sonrasında a'nın değerini yazınız.
-= b = a: aynı nesneye ikinci ad; b.append(3) a'yı da değiştirir → a = [1, 2, 3]. b = a.copy() ve b = a[:]: yeni bir liste (sığ kopya); a değişmez → a = [1, 2]. Puanlama: atama 4, copy 3, dilim 3.
+= b = a: aynı nesneye ikinci ad; b.append(3) a'yı da değiştirir → `a = [1, 2, 3]`. b = a.copy() ve b = a[:]: yeni bir liste (sığ kopya); a değişmez → `a = [1, 2]`. Puanlama: atama 4, copy 3, dilim 3.
 > İç içe listelerde sığ kopya iç listeleri paylaşır (12. hafta).
 
 ? klasik
 Bir listeyi bir adım sola döndüren (ilk eleman sona geçen) kodu (a) dilimlemeyle, (b) pop ve append ile yazınız. [1, 2, 3, 4, 5] için sonucu veriniz.
-= (a) L = L[1:] + L[:1]. (b) L.append(L.pop(0)). Sonuç: [2, 3, 4, 5, 1]. Puanlama: (a) 4, (b) 4, sonuç 2.
+= (a) `L = L[1:] + L[:1]`. (b) `L.append(L.pop(0))`. Sonuç: [2, 3, 4, 5, 1]. Puanlama: (a) 4, (b) 4, sonuç 2.
 > pop(0) baştaki elemanı çıkarıp döndürür.
 
 ? klasik
 0–9 arası notlardan oluşan [3, 5, 3, 9, 5, 3, 1, 9] listesinde her notun kaç kez geçtiğini 10 elemanlı bir sayaç listesiyle bulunuz.
-= frek = [0] * 10; for n in notlar: frek[n] += 1; for k in range(10): if frek[k]: print(k, frek[k]). Sonuç: 1:1, 3:3, 5:2, 9:2. Puanlama: [0] * 10 3, sayma 4, sonuç 3.
+=
+```python
+frek = [0] * 10
+for n in notlar:
+    frek[n] += 1
+for k in range(10):
+    if frek[k]:
+        print(k, frek[k])
+```
+Sonuç: 1:1, 3:3, 5:2, 9:2. Puanlama: [0] * 10 3, sayma 4, sonuç 3.
 > Değerin kendisini indis olarak kullanmak sayımı tek geçişte yapar; sözlüklerle (10. hafta) daha genel yapılır.
 
 ## zor
 
 ? coktan
-`L = [10, 20, 30, 40, 50]; for i in range(1, 5): L[i] = L[i - 1]` sonrasında L nedir?
+Aşağıdaki kod bitince L nedir?
+```python
+L = [10, 20, 30, 40, 50]
+for i in range(1, 5):
+    L[i] = L[i - 1]
+```
 - [10, 10, 20, 30, 40]
 * [10, 10, 10, 10, 10]
 - [20, 30, 40, 50, 50]
@@ -255,17 +345,46 @@ Bir döngü içinde üzerinde gezilen listeden eleman silmek, bazı elemanların
 
 ? klasik
 Bir listedeki ikinci en büyük farklı değeri (a) set ve sorted ile, (b) tek geçişte iki değişkenle bulan kodları yazınız. [12, 35, 1, 10, 34, 1] için sonucu veriniz.
-= (a) sorted(set(L))[-2] → 34. (b) b1 = b2 = float("-inf"); for x in L: if x > b1: b1, b2 = x, b1; elif b1 > x > b2: b2 = x → 34. Puanlama: (a) 3, (b) 5, sonuç 2.
+= (a) sorted(set(L))[-2] → 34. (b)
+```python
+b1 = b2 = float("-inf")
+for x in L:
+    if x > b1:
+        b1, b2 = x, b1
+    elif b1 > x > b2:
+        b2 = x
+```
+→ 34. Puanlama: (a) 3, (b) 5, sonuç 2.
 > float("-inf") her sayıdan küçük bir başlangıç değeridir.
 
 ? klasik
 İki sıralı listeyi ([1, 4, 7] ve [2, 3, 8, 9]) sort kullanmadan tek bir sıralı listede birleştiren kodu yazınız.
-= i = j = 0; r = []; while i < len(x) and j < len(y): if x[i] <= y[j]: r.append(x[i]); i += 1 else: r.append(y[j]); j += 1; r += x[i:] + y[j:]. Sonuç: [1, 2, 3, 4, 7, 8, 9]. Puanlama: ana döngü 5, kalanlar 3, sonuç 2.
+=
+```python
+i = j = 0
+r = []
+while i < len(x) and j < len(y):
+    if x[i] <= y[j]:
+        r.append(x[i])
+        i += 1
+    else:
+        r.append(y[j])
+        j += 1
+r += x[i:] + y[j:]
+```
+Sonuç: [1, 2, 3, 4, 7, 8, 9]. Puanlama: ana döngü 5, kalanlar 3, sonuç 2.
 > Birleştirme sıralamasının (merge sort) temel adımıdır.
 
 ? klasik
 Sıralı bir listedeki tekrarları (sırayı koruyarak) kaldıran kodu yazınız. [1, 2, 2, 3, 3, 3, 5] için sonucu veriniz. set kullanmanın sıralı olmayan bir listede sırayı neden bozabileceğini belirtiniz.
-= sonuc = [L[0]] if L else []; for x in L[1:]: if x != sonuc[-1]: sonuc.append(x) → [1, 2, 3, 5]. set sıra garantisi vermez; sırayı korumak için dict.fromkeys(L) kullanılabilir: list(dict.fromkeys(L)). Puanlama: kod 5, sonuç 2, set açıklaması 3.
+=
+```python
+sonuc = [L[0]] if L else []
+for x in L[1:]:
+    if x != sonuc[-1]:
+        sonuc.append(x)
+```
+→ [1, 2, 3, 5]. set sıra garantisi vermez; sırayı korumak için dict.fromkeys(L) kullanılabilir: list(dict.fromkeys(L)). Puanlama: kod 5, sonuç 2, set açıklaması 3.
 > Sıralı listede tekrarlar yan yanadır.
 
 ? klasik
@@ -285,7 +404,17 @@ print(a, s)
 
 ? klasik
 Bir sınıfın notlarından oluşan listede harf dağılımını (AA ≥ 85, BB ≥ 70, CC ≥ 50, FF < 50) bulan ve her harfin yanına sayısı kadar yıldız basan programı yazınız.
-= harfler = ["AA", "BB", "CC", "FF"]; say = [0] * 4; for n in notlar: k = 0 if n >= 85 else 1 if n >= 70 else 2 if n >= 50 else 3; say[k] += 1. for h, c in zip(harfler, say): print(h, "*" * c). Puanlama: sayaç 3, sınıflandırma 3, histogram 4.
+=
+```python
+harfler = ["AA", "BB", "CC", "FF"]
+say = [0] * 4
+for n in notlar:
+    k = 0 if n >= 85 else 1 if n >= 70 else 2 if n >= 50 else 3
+    say[k] += 1
+for h, c in zip(harfler, say):
+    print(h, "*" * c)
+```
+Puanlama: sayaç 3, sınıflandırma 3, histogram 4.
 > zip iki listeyi eş eleman çiftleri olarak gezer.
 
 ? klasik
@@ -297,12 +426,29 @@ for x in L:
         L.remove(x)
 print(L)
 ```
-= Çıktı [4, 5] olur (beklenen [5]). 2 silinince elemanlar sola kayar; döngü bir sonraki indise geçtiğinde 4 atlanır. Çözümler: 1) Yeni liste oluşturmak: L = [x for x in L if x % 2 != 0]. 2) Kopya üzerinde gezmek: for x in L[:]: if x % 2 == 0: L.remove(x). Puanlama: çıktı 2, neden 4, iki çözüm 2+2.
+= Çıktı [4, 5] olur (beklenen [5]). 2 silinince elemanlar sola kayar; döngü bir sonraki indise geçtiğinde 4 atlanır.
+1) Yeni liste oluşturmak: `L = [x for x in L if x % 2 != 0]`.
+2) Kopya üzerinde gezmek:
+```python
+for x in L[:]:
+    if x % 2 == 0:
+        L.remove(x)
+```
+Puanlama: çıktı 2, neden 4, iki çözüm 2+2.
 > Gezilen koleksiyonu döngü içinde değiştirmekten kaçının.
 
 ? klasik
 Seçmeli sıralama algoritmasını Python ile yazınız ve [29, 10, 14, 37, 13] listesinin her adımdan sonraki hâlini gösteriniz.
-= for i in range(n - 1): mi = i; for j in range(i + 1, n): if a[j] < a[mi]: mi = j; a[i], a[mi] = a[mi], a[i]. Adımlar: [10, 29, 14, 37, 13] → [10, 13, 14, 37, 29] → [10, 13, 14, 37, 29] → [10, 13, 14, 29, 37]. Puanlama: algoritma 5, adımlar 4, sonuç 1.
+=
+```python
+for i in range(n - 1):
+    mi = i
+    for j in range(i + 1, n):
+        if a[j] < a[mi]:
+            mi = j
+    a[i], a[mi] = a[mi], a[i]
+```
+Adımlar: [10, 29, 14, 37, 13] → [10, 13, 14, 37, 29] → [10, 13, 14, 37, 29] → [10, 13, 14, 29, 37]. Puanlama: algoritma 5, adımlar 4, sonuç 1.
 > Seçmeli sıralama en fazla n − 1 takas yapar.
 
 ? klasik

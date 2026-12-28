@@ -146,7 +146,7 @@ arctan x'in kuvvet serisinin x³ teriminin katsayısı nedir?
 
 ? klasik
 arctan x'in kuvvet serisini 1/(1 + t²)'nin serisini integralleyerek bulunuz. x = 1 yazarak π için bir seri elde ediniz ve bu serinin neden π'yi hesaplamada pratik olmadığını açıklayınız.
-= 1/(1 + t²) = Σ (−1)ⁿ t²ⁿ ⇒ arctan x = Σ (−1)ⁿ x²ⁿ⁺¹/(2n + 1), |x| ≤ 1 (uçlarda Leibniz ile yakınsak). x = 1: π/4 = 1 − 1/3 + 1/5 − 1/7 + … (Leibniz serisi). Hata sınırı 1/(2n + 3) olduğundan 4 basamak doğruluk için yaklaşık 5000 terim gerekir; çok yavaş yakınsar. (Pratikte arctan(1/5), arctan(1/239) gibi küçük argümanlı formüller kullanılır.) Puanlama: seri 4, π serisi 3, açıklama 3. {{neden: Geometrik seri açılımını t cinsinden yaz ¦ İki tarafın sıfırdan x'e terim terim integralini al ¦ Elde edilen açılımda x yerine bir yaz}}
+= 1/(1 + t²) = Σ (−1)ⁿ t²ⁿ ⇒ arctan x = Σ (−1)ⁿ x²ⁿ⁺¹/(2n + 1), |x| ≤ 1 (uçlarda Leibniz ile yakınsak). x = 1: π/4 = 1 − 1/3 + 1/5 − 1/7 + … (Leibniz serisi). π için hata sınırı 4/(2n + 3) olduğundan 4 basamak doğruluk için yaklaşık 20.000 terim gerekir; çok yavaş yakınsar. (Pratikte arctan(1/5), arctan(1/239) gibi küçük argümanlı formüller kullanılır.) Puanlama: seri 4, π serisi 3, açıklama 3. {{neden: Geometrik seri açılımını t cinsinden yaz ¦ İki tarafın sıfırdan x'e terim terim integralini al}}
 > x küçüldükçe kuvvet serisi çok daha hızlı yakınsar.
 
 ? klasik

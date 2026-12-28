@@ -7,8 +7,8 @@
 
 Herhangi bir çevrim için: **∮ δQ/T ≤ 0** (T: ısının geçtiği sınırın mutlak sıcaklığı).
 - = 0: içten tersinir çevrim; < 0: tersinmez çevrim; > 0: **imkânsız**.
-- Örnek: 600 K'den 1000 kJ alıp 300 K'ye 600 kJ atan makine: 1000/600 − 600/300 = −0,333 < 0 ⇒ mümkün (tersinmez). {{neden: Çevrim boyunca ısı bölü sıcaklık toplamını al ¦ Clausius toplamı negatif olduğundan süreç tersinmez biçimde gerçekleşebilir}}
-  Aynı makine 400 kJ atsaydı: 1,667 − 1,333 = +0,333 > 0 ⇒ **imkânsız** (η = %60 > η_Carnot = %50). {{neden: Çevrim boyunca ısı bölü sıcaklık toplamını al ¦ Clausius toplamı pozitif olduğundan ikinci yasaya aykırıdır}}
+- Örnek: 600 K'den 1000 kJ alıp 300 K'ye 600 kJ atan makine: 1000/600 − 600/300 = −0,333 < 0 ⇒ mümkün (tersinmez).
+  Aynı makine 400 kJ atsaydı: 1,667 − 1,333 = +0,333 > 0 ⇒ **imkânsız** (η = %60 > η_Carnot = %50). {{neden: Çevrim boyunca ısı bölü sıcaklık toplamını al ¦ Clausius toplamı negatif olduğundan süreç tersinmez biçimde gerçekleşebilir ¦ Çevrim boyunca ısı bölü sıcaklık toplamını al ¦ Clausius toplamı pozitif olduğundan ikinci yasaya aykırıdır}}
 
 ## 2. Entropinin tanımı
 

@@ -64,7 +64,7 @@ Karbon (r ≈ 0,071 nm) FCC γ-demirin oktahedral boşluğundan (≈ 0,053 nm) b
 - **Karma dislokasyon**: ikisinin birleşimi; gerçek dislokasyonların çoğu böyledir.
 - **Burgers vektörü b**: dislokasyon çevresinde kapalı devre çizildiğinde kapanmayan fark. Kenar: b ⊥ çizgi; vida: b ∥ çizgi.
   Metallerde b en sıkı doğrultudadır ve büyüklüğü atomlar arası uzaklıktır:
-  FCC b = (a/2)⟨110⟩, |b| = a√2/2 = 2R (Cu: 0,256 nm); BCC b = (a/2)⟨111⟩, |b| = √3a/2 = 2R (Fe: 0,248 nm). {{neden: FCC en sıkı doğrultusundaki atomlar arası uzaklığı Burgers vektörü olarak yaz ¦ BCC en sıkı doğrultusundaki atomlar arası uzaklığı Burgers vektörü olarak yaz}}
+  FCC b = (a/2)⟨110⟩, |b| = a√2/2 = 2R (Cu: 0,256 nm); BCC b = (a/2)⟨111⟩, |b| = √3a/2 = 2R (Fe: 0,248 nm). {{neden: BCC en sıkı doğrultusundaki atomlar arası uzaklığı Burgers vektörü olarak yaz}}
 - Plastik şekil değiştirme **dislokasyonların hareketiyle** olur (7. hafta). Dislokasyon yoğunluğu: tavlanmış metalde
   ~10¹⁰–10¹² m⁻², soğuk işlenmiş metalde ~10¹⁴–10¹⁶ m⁻².
 
@@ -85,7 +85,7 @@ düşürür.
 
 - **ASTM tane boyutu numarası n**: 100× büyütmede inç² başına tane sayısı **N = 2ⁿ⁻¹**. n büyüdükçe tane **küçülür**.
   Örnek: n = 6 ⇒ N = 32 tane/inç² (100×'te) ≈ 496 tane/mm² (gerçek yüzeyde, 1 inç = 25,4 mm, alan büyütmenin karesiyle küçülür).
-  Ters örnek: 100×'te 45 tane/inç² ⇒ n = 1 + log₂45 ≈ **6,5**. {{neden:  ¦  ¦ ASTM tane boyutu bağıntısında N değerini yazıp n değerini çek}}
+  Ters örnek: 100×'te 45 tane/inç² ⇒ n = 1 + log₂45 ≈ **6,5**. {{neden:  ¦ ASTM tane boyutu bağıntısında N değerini yazıp n değerini çek}}
 - Başka büyütmede M: N_M(M/100)² = 2ⁿ⁻¹.
 - **Ortalama kesişme uzunluğu**: mikrograf üzerine çizgiler çizilir; ℓ̄ = toplam çizgi uzunluğu / (kesişme sayısı × M).
 

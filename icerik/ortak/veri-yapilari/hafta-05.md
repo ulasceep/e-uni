@@ -62,13 +62,40 @@ Postfix gösterimde işlem önceliğini belirtmek için parantez gerekmez.
 > İşlem sırası simgelerin sırasıyla belirlenir.
 
 ? dy
-Bağlı liste tabanlı yığında tepe olarak listenin sonu kullanılırsa push ve pop O(1) olur.
+Tek yönlü bağlı liste tabanlı yığında tepe olarak listenin sonu kullanılırsa push ve pop O(1) olur.
 = yanlış
 > Tek yönlü listede sondan silme O(n)'dir; tepe olarak baş kullanılmalıdır.
 
 ? klasik
 Dizi tabanlı yığını C'de (struct, baslat, bos, push, pop) gerçekleyiniz; overflow ve underflow kontrollerini ekleyiniz.
-= typedef struct { int veri[MAX]; int tepe; } Yigin; void baslat(Yigin *y) { y->tepe = −1; } int bos(Yigin *y) { return y->tepe == −1; } void push(Yigin *y, int x) { if (y->tepe == MAX − 1) { puts("Overflow"); return; } y->veri[++y->tepe] = x; } int pop(Yigin *y) { if (bos(y)) { puts("Underflow"); return −1; } return y->veri[y->tepe−−]; } Puanlama: struct ve başlatma 2, push 3, pop 3, kontroller 2.
+=
+```c
+typedef struct {
+    int veri[MAX];
+    int tepe;
+} Yigin;
+void baslat(Yigin *y) {
+    y->tepe = -1;
+}
+int bos(Yigin *y) {
+    return y->tepe == -1;
+}
+void push(Yigin *y, int x) {
+    if (y->tepe == MAX - 1) {
+        puts("Overflow");
+        return;
+    }
+    y->veri[++y->tepe] = x;
+}
+int pop(Yigin *y) {
+    if (bos(y)) {
+        puts("Underflow");
+        return -1;
+    }
+    return y->veri[y->tepe--];
+}
+```
+Puanlama: struct ve başlatma 2, push 3, pop 3, kontroller 2.
 > ++tepe (önce artır) ve tepe−− (sonra azalt) sırası önemlidir.
 
 ? klasik
@@ -78,7 +105,24 @@ Yığın ADT'sinin işlemlerini ve karmaşıklıklarını yazınız; LIFO ilkesi
 
 ? klasik
 Bağlı liste tabanlı yığının push ve pop fonksiyonlarını yazınız; tepenin neden listenin başı seçildiğini açıklayınız.
-= void push(Dugum **t, int x) { Dugum *d = yeni(x); d->sonraki = *t; *t = d; } int pop(Dugum **t) { if (!*t) return −1; Dugum *d = *t; int x = d->veri; *t = d->sonraki; free(d); return x; } Başa ekleme ve baştan silme O(1)'dir; sona ekleme/sondan silme tek yönlü listede O(n) olurdu. Puanlama: push 3, pop (boş kontrolü ve free) 4, açıklama 3.
+=
+```c
+void push(Dugum **t, int x) {
+    Dugum *d = yeni(x);
+    d->sonraki = *t;
+    *t = d;
+}
+int pop(Dugum **t) {
+    if (!*t)
+        return -1;
+    Dugum *d = *t;
+    int x = d->veri;
+    *t = d->sonraki;
+    free(d);
+    return x;
+}
+```
+Başa ekleme ve baştan silme O(1)'dir; sona ekleme/sondan silme tek yönlü listede O(n) olurdu. Puanlama: push 3, pop (boş kontrolü ve free) 4, açıklama 3.
 > Bu gerçeklemede boyut sınırı yoktur.
 
 ? klasik
@@ -174,7 +218,28 @@ Postfix ifadeyi değerlendiren algoritmayı sözde kod veya C ile yazınız ve `
 
 ? klasik
 Parantez dengesini ( ), [ ], { } için kontrol eden fonksiyonu C ile yazınız (yığın olarak char dizisi kullanabilirsiniz).
-= int dengeli(const char *s) { char y[100]; int t = −1; for (int i = 0; s[i]; i++) { char c = s[i]; if (c == '(' || c == '[' || c == '{') y[++t] = c; else if (c == ')' || c == ']' || c == '}') { if (t < 0) return 0; char a = y[t−−]; if ((c == ')' && a != '(') || (c == ']' && a != '[') || (c == '}' && a != '{')) return 0; } } return t == −1; } Puanlama: push 2, boş yığın kontrolü 2, eşleşme kontrolü 4, son kontrol 2.
+=
+```c
+int dengeli(const char *s) {
+    char y[100];
+    int t = -1;
+    for (int i = 0; s[i]; i++) {
+        char c = s[i];
+        if (c == '(' || c == '[' || c == '{')
+            y[++t] = c;
+        else if (c == ')' || c == ']' || c == '}') {
+            if (t < 0)
+                return 0;
+            char a = y[t--];
+            if ((c == ')' && a != '(') || (c == ']' && a != '[') ||
+                (c == '}' && a != '{'))
+                return 0;
+        }
+    }
+    return t == -1;
+}
+```
+Puanlama: push 2, boş yığın kontrolü 2, eşleşme kontrolü 4, son kontrol 2.
 > Diğer karakterler (harf, operatör) yok sayılır.
 
 ? klasik
@@ -270,7 +335,25 @@ En küçük elemanı O(1)'de döndürebilen bir yığın (min-stack) tasarlayın
 
 ? klasik
 Postfix ifadeyi tam sayı yığınıyla değerlendiren C fonksiyonunu yazınız (simgeler boşlukla ayrılmış, tek basamaklı sayılar ve + − * / operatörleri). "8 2 - 3 /" için sonucu veriniz.
-= int degerlendir(const char *s) { int y[100], t = −1; for (int i = 0; s[i]; i++) { char c = s[i]; if (c == ' ') continue; if (isdigit(c)) y[++t] = c − '0'; else { int b = y[t−−], a = y[t−−]; y[++t] = c == '+' ? a + b : c == '-' ? a − b : c == '*' ? a * b : a / b; } } return y[t]; } "8 2 - 3 /": 8 − 2 = 6; 6 / 3 = 2. Puanlama: sayı push 2, operatör işleme (sıra a, b) 5, dönüş 1, sonuç 2.
+=
+```c
+int degerlendir(const char *s) {
+    int y[100], t = -1;
+    for (int i = 0; s[i]; i++) {
+        char c = s[i];
+        if (c == ' ')
+            continue;
+        if (isdigit(c))
+            y[++t] = c - '0';
+        else {
+            int b = y[t--], a = y[t--];
+            y[++t] = c == '+' ? a + b : c == '-' ? a - b : c == '*' ? a * b : a / b;
+        }
+    }
+    return y[t];
+}
+```
+"8 2 - 3 /": 8 − 2 = 6; 6 / 3 = 2. Puanlama: sayı push 2, operatör işleme (sıra a, b) 5, dönüş 1, sonuç 2.
 > Önce b sonra a pop edilir; a op b hesaplanır.
 
 ? klasik

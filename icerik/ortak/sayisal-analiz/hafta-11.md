@@ -193,7 +193,7 @@ x = −2, −1, 0, 1, 2 ve y = 4,1; 1,2; 0,1; 0,9; 3,8 verisi için ikinci derec
 > Simetrik x değerleri tek kuvvet toplamlarını sıfır yaparak sistemi sadeleştirir.
 
 ? klasik
-Bir önceki soruda (x = −2…2, y = 4,1; 1,2; 0,1; 0,9; 3,8) ikinci derece model için Sr = 0,00914 ve St = 13,108 bulunmuştur. Aynı veriye doğru uydurulduğunda Sr = 13,027 olmaktadır. İki modelin r² değerlerini hesaplayıp karşılaştırınız (4 ondalık).
+x = −2, −1, 0, 1, 2 ve y = 4,1; 1,2; 0,1; 0,9; 3,8 verisi için ikinci derece modelde Sr = 0,00914 ve St = 13,108 bulunmuştur. Aynı veriye doğru uydurulduğunda Sr = 13,027 olmaktadır. İki modelin r² değerlerini hesaplayıp karşılaştırınız (4 ondalık).
 = Karesel: r² = (13,108 − 0,00914)/13,108 = **0,9993**.
 = Doğrusal: r² = (13,108 − 13,027)/13,108 = **0,0062**.
 = Veri parabolik bir eğilim gösterir; doğru neredeyse hiçbir değişkenliği açıklamaz. Doğrunun eğimi yaklaşık sıfırdır, çünkü simetrik veride artış ve azalış birbirini götürür. Puanlama: her r² 2, yorum 1. {{neden: Karesel modelin Sr ve St değerlerini belirlilik katsayısı formülüne yerleştir ¦ Doğrusal modelin Sr ve St değerlerini belirlilik katsayısı formülüne yerleştir}}

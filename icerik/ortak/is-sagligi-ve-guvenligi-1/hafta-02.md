@@ -181,7 +181,7 @@ Yönetmelik ve tebliğlerin kanunlardan farkı nedir? İSG mevzuatında neden bu
 
 ? klasik
 4857 sayılı İş Kanunu'nda İSG ile yakından ilişkili olarak yer alan hükümlerden dördünü açıklayınız.
-= Haftalık en çok 45 saat çalışma süresi; gece dönemi (20.00-06.00 arasında en fazla 11 saat) ve gece çalışmasının 7,5 saati geçemeyeceği; on beş yaşını doldurmamış çocukların çalıştırılma yasağı (14 yaşını doldurmuş ve ilköğretimi tamamlamış çocuklar hafif işlerde istisna); doğumdan önce 8, sonra 8 hafta analık izni (çoğul gebelikte doğum öncesine 2 hafta eklenir); eşit davranma ilkesi; işçinin sağlığı için tehlikeli durumda haklı nedenle fesih hakkı. Puanlama: her hüküm 1,5.
+= Haftalık en çok 45 saat çalışma süresi; gece dönemi (20.00-06.00 arasında en fazla 11 saat) ve gece çalışmasının 7,5 saati geçemeyeceği; on beş yaşını doldurmamış çocukların çalıştırılma yasağı (14 yaşını doldurmuş ve ilköğretimi tamamlamış çocuklar hafif işlerde istisna); doğumdan önce 8, sonra 16 hafta analık izni (çoğul gebelikte doğum öncesine 2 hafta eklenir); eşit davranma ilkesi; işçinin sağlığı için tehlikeli durumda haklı nedenle fesih hakkı. Puanlama: her hüküm 1,5.
 > 6331 sayılı Kanun İş Kanunu'ndaki İSG bölümünün büyük kısmını yürürlükten kaldırmıştır.
 
 ? klasik

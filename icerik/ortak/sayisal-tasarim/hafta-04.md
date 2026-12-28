@@ -155,7 +155,7 @@ F(A, B, C) = A(B + C') ifadesi ne SOP ne de kanonik biçimdedir. Bu fonksiyonu �
 > A = 0 olan tüm satırlar (0–3) maksterim kümesindedir.
 
 ? klasik
-Üç girişli çoğunluk fonksiyonu M(A, B, C) için Σm, ΠM ve M'' (tümleyen) için Σm biçimlerini yazınız. M ile M' arasındaki simetriyi yorumlayınız.
+Üç girişli çoğunluk fonksiyonu M(A, B, C) için Σm, ΠM ve M' (tümleyen) için Σm biçimlerini yazınız. M ile M' arasındaki simetriyi yorumlayınız.
 = M = Σm(3, 5, 6, 7) = ΠM(0, 1, 2, 4). M' = Σm(0, 1, 2, 4) (en fazla bir giriş 1). Simetri: M'(A, B, C) = M(A', B', C'); girişlerin hepsi terslenince çoğunluk da tersine döner (kendi kendinin duali). Puanlama: Σm 3, ΠM 3, M' 2, yorum 2. {{neden: En az iki biti bir olan indisleri minterim, kalanları maksterim yap ¦ M'nin sıfır olduğu indisleri M' için minterim yap}}
 > Çoğunluk fonksiyonu öz-dual (self-dual) bir fonksiyondur.
 

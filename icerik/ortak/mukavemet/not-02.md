@@ -36,7 +36,7 @@ Doğrusal elastik bölgede:
 
 **σ = E·ε**   ve   **τ = G·γ** {{neden: Elastik bölgede gerilme ile şekil değiştirme doğrusal orantılıdır}}
 
-- E: elastisite (Young) modülü, G: kayma modülü. Tipik değerler: çelik E ≈ 200 GPa, G ≈ 77 GPa; Al E ≈ 70 GPa; {{neden: -}}
+- E: elastisite (Young) modülü, G: kayma modülü. Tipik değerler: çelik E ≈ 200 GPa, G ≈ 77 GPa; Al E ≈ 70 GPa;
   bakır ≈ 110–120 GPa; beton ≈ 25–30 GPa; ahşap (lif yönü) ≈ 10–12 GPa.
 - E'nin deneyle bulunması: d = 10 mm, ölçüm boyu 50 mm, P = 10 kN'da uzama 0,03 mm ⇒ σ = 127,3 MPa, ε = 6×10⁻⁴ ⇒
   E ≈ **212 GPa**. {{neden: -}}
@@ -50,8 +50,8 @@ Doğrusal elastik bölgede:
 **ν = −ε_enine/ε_boyuna** {{neden: Enine ve boyuna şekil değiştirmelerin ters işaretli oranı tanımlanır}}
 
 - Metallerde ν ≈ 0,25–0,35; kauçukta ≈ 0,5 (hacim sabit); mantarda ≈ 0.
-- Örnek: d = 20 mm çelik çubuk (E = 200 GPa, ν = 0,3), P = 40 kN ⇒ σ = 127,3 MPa, ε_x = 6,37×10⁻⁴, {{neden:  ¦ Normal gerilmeyi bulup Hooke yasasıyla boyuna şekil değiştirmeyi çıkar}}
-  ε_enine = −1,91×10⁻⁴ ⇒ çap **0,0038 mm** azalır. {{neden: Poisson oranı tanımıyla boyuna şekil değiştirmeden enine değere geç ¦ Enine şekil değiştirmeyi başlangıç çapıyla çarp}}
+- Örnek: d = 20 mm çelik çubuk (E = 200 GPa, ν = 0,3), P = 40 kN ⇒ σ = 127,3 MPa, ε_x = 6,37×10⁻⁴,
+  ε_enine = −1,91×10⁻⁴ ⇒ çap **0,0038 mm** azalır. {{neden:  ¦ Hooke yasasıyla boyuna, Poisson oranıyla enine şekil değiştirmeyi bul ¦ Enine şekil değiştirmeyi başlangıç çapıyla çarp}}
 
 ## 6. Genelleştirilmiş Hooke yasası (üç eksenli)
 

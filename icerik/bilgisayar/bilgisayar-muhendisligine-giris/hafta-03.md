@@ -98,7 +98,7 @@ von Neumann darboğazını açıklayınız. Harvard mimarisinin bu soruna nasıl
 - 64 MB/s
 * 800 MB/s
 - 100 MB/s
-- 6400 MB/s
+- 1600 MB/s
 - 6,4 GB/s
 > 8 B × 10⁸ /s.
 

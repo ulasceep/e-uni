@@ -80,7 +80,7 @@ y' = y/x + e^{−y/x} denklemini çözünüz ve y(1) = 0 için özel çözümü 
 ? klasik
 y' = (y² + 2xy)/x², y(1) = 1 problemini çözünüz.
 = y' = v² + 2v. v + xv' = v² + 2v ⇒ xv' = v² + v ⇒ dv/(v(v + 1)) = dx/x. Kısmi kesir: 1/v − 1/(v + 1) ⇒ ln|v/(v + 1)| = ln|x| + C ⇒ v/(v + 1) = Kx. y(1) = 1 ⇒ v = 1 ⇒ 1/2 = K. v = Kx(v + 1) ⇒ v(1 − x/2) = x/2 ⇒ v = x/(2 − x) ⇒ y = x²/(2 − x). Puanlama: dönüşüm 2, kısmi kesir 3, sabit 2, açık çözüm 3. {{neden: Denklemi homojen dönüşümle v cinsinden yaz ¦ y' türevini v cinsinden yerine koy ¦ v terimini sağ tarafa geçir ¦ v ve x değişkenlerini ayır ¦  ¦ İki tarafın integralini alıp logaritmaları birleştir ¦ İki tarafa üstel fonksiyon uygula ¦  ¦ Başlangıç koşulundan v değerini bul ¦ Başlangıç değerleriyle K sabitini bul ¦ K değerini yazıp v terimlerini topla ¦ v değişkenini yalnız bırak ¦ y için v ile x'i çarp}}
-> Çözüm x = 2'de tanımsızdır; aralık (−∞, 2).
+> Denklem x = 0'da, çözüm x = 2'de tanımsızdır; x₀ = 1'i içeren aralık (0, 2). {{neden: Denklemin ve çözümün tanımsız olduğu noktaları belirle ¦ Bu noktalar arasında kalan ve başlangıç noktasını içeren aralığı seç}}
 
 ## orta
 

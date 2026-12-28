@@ -78,7 +78,35 @@ Her ikili ağaç aynı zamanda tam (complete) ikili ağaçtır.
 
 ? klasik
 İkili ağaç düğümünü C'de tanımlayınız ve preorder, inorder, postorder gezinme fonksiyonlarını yazınız.
-= typedef struct Dugum { int veri; struct Dugum *sol, *sag; } Dugum; void pre(Dugum *k) { if (!k) return; printf("%d ", k->veri); pre(k->sol); pre(k->sag); } void in(Dugum *k) { if (!k) return; in(k->sol); printf("%d ", k->veri); in(k->sag); } void post(Dugum *k) { if (!k) return; post(k->sol); post(k->sag); printf("%d ", k->veri); } Puanlama: struct 1, her gezinme 3.
+=
+```c
+typedef struct Dugum {
+    int veri;
+    struct Dugum *sol, *sag;
+} Dugum;
+void pre(Dugum *k) {
+    if (!k)
+        return;
+    printf("%d ", k->veri);
+    pre(k->sol);
+    pre(k->sag);
+}
+void in(Dugum *k) {
+    if (!k)
+        return;
+    in(k->sol);
+    printf("%d ", k->veri);
+    in(k->sag);
+}
+void post(Dugum *k) {
+    if (!k)
+        return;
+    post(k->sol);
+    post(k->sag);
+    printf("%d ", k->veri);
+}
+```
+Puanlama: struct 1, her gezinme 3.
 > Üç fonksiyon yalnızca printf satırının yeriyle ayrılır.
 
 ? klasik
@@ -93,7 +121,20 @@ Yüksekliği h olan bir ikili ağaçta en fazla kaç düğüm bulunabileceğini 
 
 ? klasik
 Bir ikili ağaçtaki düğüm sayısını ve yaprak sayısını özyinelemeli olarak hesaplayan iki fonksiyon yazınız; örnek ağaç (kök A; A'nın sol çocuğu B, sağ çocuğu C; B'nin çocukları D ve E; E'nin sol çocuğu G; C'nin sağ çocuğu F) için sonuçları veriniz.
-= int dugum(Dugum *k) { return k ? 1 + dugum(k->sol) + dugum(k->sag) : 0; } int yaprak(Dugum *k) { if (!k) return 0; if (!k->sol && !k->sag) return 1; return yaprak(k->sol) + yaprak(k->sag); } Örnek ağaç: 7 düğüm, 3 yaprak (D, G, F). Puanlama: dugum 4, yaprak 4, sonuçlar 2.
+=
+```c
+int dugum(Dugum *k) {
+    return k ? 1 + dugum(k->sol) + dugum(k->sag) : 0;
+}
+int yaprak(Dugum *k) {
+    if (!k)
+        return 0;
+    if (!k->sol && !k->sag)
+        return 1;
+    return yaprak(k->sol) + yaprak(k->sag);
+}
+```
+Örnek ağaç: 7 düğüm, 3 yaprak (D, G, F). Puanlama: dugum 4, yaprak 4, sonuçlar 2.
 > İkisi de her düğümü bir kez ziyaret eder: O(n).
 
 ## orta
@@ -169,7 +210,16 @@ Preorder 1 2 4 5 3 6 7 ve inorder 4 2 5 1 6 3 7 verilen ikili ağacı adım adı
 
 ? klasik
 Bir ikili ağacın yüksekliğini hesaplayan özyinelemeli fonksiyonu yazınız (boş ağaç −1); yineleme bağıntısını ve karmaşıklığını belirtiniz. Örnek ağaç (kök A; A'nın sol çocuğu B, sağ çocuğu C; B'nin çocukları D ve E; E'nin sol çocuğu G; C'nin sağ çocuğu F) için sonucu veriniz.
-= int yuk(Dugum *k) { if (!k) return −1; int a = yuk(k->sol), b = yuk(k->sag); return 1 + (a > b ? a : b); } T(n) = T(sol) + T(sağ) + O(1) ⇒ O(n). Örnek ağaç: 3. Puanlama: fonksiyon 5, bağıntı/karmaşıklık 3, sonuç 2.
+=
+```c
+int yuk(Dugum *k) {
+    if (!k)
+        return -1;
+    int a = yuk(k->sol), b = yuk(k->sag);
+    return 1 + (a > b ? a : b);
+}
+```
+T(n) = T(sol) + T(sağ) + O(1) ⇒ O(n). Örnek ağaç: 3. Puanlama: fonksiyon 5, bağıntı/karmaşıklık 3, sonuç 2.
 > Boş ağaç için −1 seçimi, tek düğümlü ağacın yüksekliğini 0 yapar.
 
 ? klasik
@@ -244,7 +294,7 @@ Preorder gezinmeyi özyinelemesiz yapmak için hangi yapı kullanılır ve çocu
 > Yığın LIFO olduğu için son eklenen (sol) önce çıkar.
 
 ? dy
-Her düğümün tam olarak bir çocuğu olduğu n düğümlü bir ikili ağaçta arama O(n) sürer.
+Yaprak dışındaki her düğümün tam olarak bir çocuğu olduğu n düğümlü bir ikili ağaçta arama O(n) sürer.
 = doğru
 > Dejenere ağaç bağlı liste gibidir.
 
@@ -255,12 +305,34 @@ Her düğümün tam olarak bir çocuğu olduğu n düğümlü bir ikili ağaçta
 
 ? klasik
 İki ikili ağacın yapı ve değer olarak aynı olup olmadığını kontrol eden özyinelemeli fonksiyonu yazınız; karmaşıklığını belirtiniz.
-= int ayni(Dugum *a, Dugum *b) { if (!a && !b) return 1; if (!a || !b) return 0; return a->veri == b->veri && ayni(a->sol, b->sol) && ayni(a->sag, b->sag); } O(min(n₁, n₂)) — her düğüm çifti en fazla bir kez karşılaştırılır. Puanlama: temel durumlar 4, özyinelemeli koşul 4, karmaşıklık 2.
+=
+```c
+int ayni(Dugum *a, Dugum *b) {
+    if (!a && !b)
+        return 1;
+    if (!a || !b)
+        return 0;
+    return a->veri == b->veri && ayni(a->sol, b->sol) && ayni(a->sag, b->sag);
+}
+```
+O(min(n₁, n₂)) — her düğüm çifti en fazla bir kez karşılaştırılır. Puanlama: temel durumlar 4, özyinelemeli koşul 4, karmaşıklık 2.
 > && kısa devre yaptığı için ilk farkta durulur.
 
 ? klasik
 Bir ikili ağacı aynasına çeviren (her düğümde sol ve sağ çocuğu takas eden) fonksiyonu yazınız; örnek ağacın (kök A; A'nın sol çocuğu B, sağ çocuğu C; B'nin çocukları D ve E; E'nin sol çocuğu G; C'nin sağ çocuğu F) aynasının preorder sırasını veriniz.
-= void ayna(Dugum *k) { if (!k) return; Dugum *t = k->sol; k->sol = k->sag; k->sag = t; ayna(k->sol); ayna(k->sag); } Ayna ağaç: A'nın sol C (sol F), sağ B; B'nin sol E (sağ G), sağ D. Preorder: A C F B E G D. Puanlama: fonksiyon 6, ayna preorder 4.
+=
+```c
+void ayna(Dugum *k) {
+    if (!k)
+        return;
+    Dugum *t = k->sol;
+    k->sol = k->sag;
+    k->sag = t;
+    ayna(k->sol);
+    ayna(k->sag);
+}
+```
+Ayna ağaç: A'nın sol C (sol F), sağ B; B'nin sol E (sağ G), sağ D. Preorder: A C F B E G D. Puanlama: fonksiyon 6, ayna preorder 4.
 > Aynanın inorder sırası, orijinal inorder'ın tersidir.
 
 ? klasik
@@ -270,7 +342,23 @@ Postorder D G E B F C A ve inorder D B G E A C F sıralarından ağacı yeniden 
 
 ? klasik
 Bir ikili ağacın "dengeli" olup olmadığını (her düğümde sol ve sağ alt ağaç yükseklik farkı ≤ 1) O(n) zamanda kontrol eden fonksiyonu tasarlayınız. Her düğümde ayrı ayrı yükseklik hesaplamanın neden O(n²) olabileceğini açıklayınız.
-= int kontrol(Dugum *k) { if (!k) return 0; int a = kontrol(k->sol); if (a < 0) return −1; int b = kontrol(k->sag); if (b < 0) return −1; if (abs(a − b) > 1) return −1; return 1 + max(a, b); } (−1: dengesiz; diğer değerler: düğüm sayısıyla yükseklik.) Her düğüm bir kez ziyaret edilir ⇒ O(n). Her düğümde yukseklik() ayrıca çağrılırsa alt ağaçlar defalarca gezilir; dejenere ağaçta O(n²). Puanlama: fonksiyon 6, açıklama 4.
+=
+```c
+int kontrol(Dugum *k) {
+    if (!k)
+        return 0;
+    int a = kontrol(k->sol);
+    if (a < 0)
+        return -1;
+    int b = kontrol(k->sag);
+    if (b < 0)
+        return -1;
+    if (abs(a - b) > 1)
+        return -1;
+    return 1 + max(a, b);
+}
+```
+(−1: dengesiz; diğer değerler: düğüm sayısıyla yükseklik.) Her düğüm bir kez ziyaret edilir ⇒ O(n). Her düğümde yukseklik() ayrıca çağrılırsa alt ağaçlar defalarca gezilir; dejenere ağaçta O(n²). Puanlama: fonksiyon 6, açıklama 4.
 > Bu "dengeli" tanımı gelecek haftaların AVL ağaçlarının temelidir.
 
 ? klasik
@@ -294,5 +382,18 @@ Yüksekliği 2 olan mükemmel bir ikili ağaçta kaç düğüm, kaç yaprak ve k
 
 ? klasik
 Bir ikili ağaçtaki tüm değerlerin toplamını ve en büyük değerini bulan iki özyinelemeli fonksiyon yazınız; her birinin karmaşıklığını belirtiniz.
-= int toplam(Dugum *k) { return k ? k->veri + toplam(k->sol) + toplam(k->sag) : 0; } int enb(Dugum *k) { if (!k) return INT_MIN; int a = enb(k->sol), b = enb(k->sag); int m = a > b ? a : b; return k->veri > m ? k->veri : m; } İkisi de her düğümü bir kez ziyaret eder: O(n). Puanlama: toplam 4, enb (boş ağaç için INT_MIN) 4, karmaşıklık 2.
+=
+```c
+int toplam(Dugum *k) {
+    return k ? k->veri + toplam(k->sol) + toplam(k->sag) : 0;
+}
+int enb(Dugum *k) {
+    if (!k)
+        return INT_MIN;
+    int a = enb(k->sol), b = enb(k->sag);
+    int m = a > b ? a : b;
+    return k->veri > m ? k->veri : m;
+}
+```
+İkisi de her düğümü bir kez ziyaret eder: O(n). Puanlama: toplam 4, enb (boş ağaç için INT_MIN) 4, karmaşıklık 2.
 > Genel ikili ağaçta en büyük değer her yerde olabilir; arama ağacında (gelecek hafta) en sağdaki düğümdür.

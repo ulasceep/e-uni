@@ -47,13 +47,13 @@ Sıfır olmayan çözüm varsa **lineer bağımlıdır** — en az bir vektör d
 
 ## 5. Polinom, matris ve fonksiyon kümeleri
 
-- **Polinomlar**: katsayıları vektör gibi yaz. 1 + x, x + x², 1 + x² ⇒ sütunlar (1, 1, 0), (0, 1, 1), (1, 0, 1), det = 2 ≠ 0 ⇒ bağımsız. {{neden:  ¦ Polinomları katsayı vektörlerine çevirip determinantın sıfır olmadığını gör ¦ Determinant sıfırdan farklı olduğundan polinomlar lineer bağımsızdır}}
-  1 − x + 2x², 2 + x + x², 1 + 5x − 4x²: det = 0, bağıntı 3p₁ − 2p₂ + p₃ = 0.
+- **Polinomlar**: katsayıları vektör gibi yaz. 1 + x, x + x², 1 + x² ⇒ sütunlar (1, 1, 0), (0, 1, 1), (1, 0, 1), det = 2 ≠ 0 ⇒ bağımsız.
+  1 − x + 2x², 2 + x + x², 1 + 5x − 4x²: det = 0, bağıntı 3p₁ − 2p₂ + p₃ = 0. {{neden:  ¦ Polinomları katsayı vektörlerine çevirip determinantın sıfır olmadığını gör ¦ Determinant sıfırdan farklı olduğundan polinomlar lineer bağımsızdır ¦ Katsayı determinantı sıfır olduğundan bağıntıyı ara}}
 - **Matrisler**: aA₁ + bA₂ + cA₃ = 0 matris denklemini eleman eleman yaz.
-- **Fonksiyonlar — Wronskiyen**: W(f₁, …, fₙ) = det [f₁ … fₙ; f₁' … fₙ'; …; f₁⁽ⁿ⁻¹⁾ … fₙ⁽ⁿ⁻¹⁾]. {{neden: -}}
+- **Fonksiyonlar — Wronskiyen**: W(f₁, …, fₙ) = det [f₁ … fₙ; f₁' … fₙ'; …; f₁⁽ⁿ⁻¹⁾ … fₙ⁽ⁿ⁻¹⁾].
   **Bir noktada W ≠ 0 ⇒ bağımsız**. W(eˣ, e²ˣ, e³ˣ) = 2e⁶ˣ ≠ 0; W(1, x, x²) = 2.
   Dikkat: W ≡ 0 her zaman bağımlılık anlamına gelmez (genel fonksiyonlar için); bağımlılığı göstermek için açık bağıntı verin:
-  sin²x + cos²x − 1 = 0 ⇒ {sin²x, cos²x, 1} bağımlı. {{neden:  ¦  ¦ Üstel fonksiyonların türevlerinden oluşan Wronskiyen determinantını aç ¦ Polinomların türevlerinden oluşan üçgen determinantı köşegenden oku ¦  ¦ Sıfırdan farklı katsayılı lineer bağıntı bulunduğundan küme bağımlıdır}}
+  sin²x + cos²x − 1 = 0 ⇒ {sin²x, cos²x, 1} bağımlı. {{neden:  ¦  ¦  ¦ Üstel fonksiyonların türevlerinden oluşan Wronskiyen determinantını aç ¦ Polinomların türevlerinden oluşan üçgen determinantı köşegenden oku ¦  ¦ Sıfırdan farklı katsayılı lineer bağıntı bulunduğundan küme bağımlıdır}}
 
 ## Sınavda nasıl çıkar?
 

@@ -73,7 +73,20 @@ Hızlı sıralama her girdide birleştirmeli sıralamadan daha hızlıdır.
 
 ? klasik
 Eklemeli sıralama fonksiyonunu C ile yazınız; en iyi ve en kötü durumlarını ve bunların hangi girdilerde oluştuğunu belirtiniz.
-= void ekleme(int a[], int n) { for (int i = 1; i < n; i++) { int k = a[i], j = i − 1; while (j >= 0 && a[j] > k) { a[j + 1] = a[j]; j−−; } a[j + 1] = k; } } En iyi: sıralı dizi, O(n). En kötü: ters sıralı dizi, O(n²). Puanlama: kod 6, en iyi 2, en kötü 2.
+=
+```c
+void ekleme(int a[], int n) {
+    for (int i = 1; i < n; i++) {
+        int k = a[i], j = i - 1;
+        while (j >= 0 && a[j] > k) {
+            a[j + 1] = a[j];
+            j--;
+        }
+        a[j + 1] = k;
+    }
+}
+```
+En iyi: sıralı dizi, O(n). En kötü: ters sıralı dizi, O(n²). Puanlama: kod 6, en iyi 2, en kötü 2.
 > Neredeyse sıralı dizilerde çok hızlıdır.
 
 ? klasik
@@ -88,7 +101,19 @@ Kabarcık, seçmeli ve eklemeli sıralamayı en iyi/en kötü karmaşıklık, ta
 
 ? klasik
 İki sıralı diziyi tek sıralı dizide birleştiren merge fonksiyonunu C ile yazınız; karmaşıklığını belirtiniz ve kararlılığın nasıl korunduğunu açıklayınız.
-= void birlestir(int a[], int n, int b[], int m, int c[]) { int i = 0, j = 0, k = 0; while (i < n && j < m) c[k++] = (a[i] <= b[j]) ? a[i++] : b[j++]; while (i < n) c[k++] = a[i++]; while (j < m) c[k++] = b[j++]; } O(n + m). Eşitlikte (<=) soldaki diziden alınır; böylece eşit elemanların göreli sırası korunur. Puanlama: kod 6, karmaşıklık 2, kararlılık 2.
+=
+```c
+void birlestir(int a[], int n, int b[], int m, int c[]) {
+    int i = 0, j = 0, k = 0;
+    while (i < n && j < m)
+        c[k++] = (a[i] <= b[j]) ? a[i++] : b[j++];
+    while (i < n)
+        c[k++] = a[i++];
+    while (j < m)
+        c[k++] = b[j++];
+}
+```
+O(n + m). Eşitlikte (<=) soldaki diziden alınır; böylece eşit elemanların göreli sırası korunur. Puanlama: kod 6, karmaşıklık 2, kararlılık 2.
 > < kullanılsaydı sıralama kararlı olmazdı.
 
 ? klasik
@@ -164,7 +189,20 @@ Seçmeli sıralamada yapılan karşılaştırma sayısı girdinin sıralı olup 
 
 ? klasik
 Hızlı sıralamanın Lomuto bölme fonksiyonunu yazınız ve [3, 8, 2, 5, 1, 4, 7, 6] dizisine (pivot = son eleman, 6) uygulayıp sonucu ve pivot indisini veriniz.
-= int bol(int a[], int lo, int hi) { int p = a[hi], i = lo − 1; for (int j = lo; j < hi; j++) if (a[j] <= p) { i++; takas(a[i], a[j]); } takas(a[i + 1], a[hi]); return i + 1; } Sonuç: [3, 2, 5, 1, 4, 6, 7, 8], pivot indisi 5. Puanlama: fonksiyon 6, sonuç 3, indis 1.
+=
+```c
+int bol(int a[], int lo, int hi) {
+    int p = a[hi], i = lo - 1;
+    for (int j = lo; j < hi; j++)
+        if (a[j] <= p) {
+            i++;
+            takas(&a[i], &a[j]);
+        }
+    takas(&a[i + 1], &a[hi]);
+    return i + 1;
+}
+```
+Sonuç: [3, 2, 5, 1, 4, 6, 7, 8], pivot indisi 5. Puanlama: fonksiyon 6, sonuç 3, indis 1.
 > Pivotun solundakiler ≤ 6, sağındakiler > 6.
 
 ? klasik

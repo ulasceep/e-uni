@@ -172,12 +172,12 @@ Nikel FCC yapıdadır (a = 0,3524 nm). λ = 0,1542 nm için (200) yansımasını
 ## zor
 
 ? coktan
-Kübik bir metalin ilk üç kırınım pikinin sin²θ oranları 1 : 2 : 3 ise yapı hangisidir?
+Basit kübik olmadığı bilinen kübik bir metalin ilk üç kırınım pikinin sin²θ oranları 1 : 2 : 3 ise yapı hangisidir?
 - FCC
 * BCC
 - HCP
 - Elmas kübik
-- Belirlenemez
+- Tetragonal
 > BCC: (110), (200), (211) ⇒ h² + k² + l² = 2, 4, 6. {{neden: BCC'de indis toplamı çift olan ilk üç düzlemi seç ¦ Bu düzlemlerin kareler toplamı verilen oranı sağlar}}
 
 ? coktan

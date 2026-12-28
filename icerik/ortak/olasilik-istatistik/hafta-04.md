@@ -58,7 +58,7 @@ Bir partideki kusurlu parça sayısı X'in OKF'si: p(0) = 0,50; p(1) = 0,30; p(2
 > Var = E[X²] − (E[X])² kısa yolu tanımdan daha az işlem ister.
 
 ? klasik
-Yukarıdaki kusur dağılımı için DF F(x)'i tüm x değerleri için yazınız; P(X ≤ 1), P(X > 1) ve P(1 ≤ X ≤ 2) olasılıklarını DF'den okuyunuz.
+Bir üründeki kusur sayısı X'in olasılık fonksiyonu p(0) = 0,50; p(1) = 0,30; p(2) = 0,15; p(3) = 0,05'tir. DF F(x)'i tüm x değerleri için yazınız; P(X ≤ 1), P(X > 1) ve P(1 ≤ X ≤ 2) olasılıklarını DF'den okuyunuz.
 = F(x) = 0 (x < 0); 0,50 (0 ≤ x < 1); 0,80 (1 ≤ x < 2); 0,95 (2 ≤ x < 3); 1 (x ≥ 3). P(X ≤ 1) = F(1) = 0,80. P(X > 1) = 1 − F(1) = 0,20. P(1 ≤ X ≤ 2) = F(2) − F(0) = 0,95 − 0,50 = 0,45. Puanlama: DF 5, üç olasılık 5. {{neden: En küçük değerin altında birikimli olasılık sıfırdır ¦ Sıfırdaki olasılığı birikimli fonksiyona ekle ¦ Birdeki olasılığı önceki birikimli değere ekle ¦ İkideki olasılığı önceki birikimli değere ekle ¦ Üç ve sonrasında toplam olasılık bire ulaşır ¦ Dağılım fonksiyonu tanımından doğrudan oku ¦ Tümleyen kuralını uygula ¦ Uç nokta dahil olduğundan bir önceki tam sayıdaki F değerini çıkar}}
 > Kesikli değişkende "≤" ile "<" farkı önemlidir: P(1 ≤ X) için F(0) çıkarılır.
 

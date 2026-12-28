@@ -78,22 +78,60 @@ Dizide (a) i'nci elemana erişim, (b) sona ekleme (yer varken), (c) başa ekleme
 
 ? klasik
 n elemanlı bir diziye k konumuna x elemanını ekleyen fonksiyonu C ile yazınız. {10, 20, 30, 40, 50} dizisine k = 2, x = 25 için sonucu veriniz.
-= void ekle(int a[], int *n, int k, int x) { for (int i = *n; i > k; i−−) a[i] = a[i − 1]; a[k] = x; (*n)++; } Sonuç: {10, 20, 25, 30, 40, 50}, n = 6. Puanlama: sondan kaydırma 4, atama 2, n güncelleme 2, sonuç 2.
+=
+```c
+void ekle(int a[], int *n, int k, int x) {
+    for (int i = *n; i > k; i--)
+        a[i] = a[i - 1];
+    a[k] = x;
+    (*n)++;
+}
+```
+Sonuç: {10, 20, 25, 30, 40, 50}, n = 6. Puanlama: sondan kaydırma 4, atama 2, n güncelleme 2, sonuç 2.
 > Dizide en az n + 1 elemanlık yer olmalıdır.
 
 ? klasik
 k konumundaki elemanı silen fonksiyonu C ile yazınız. {10, 20, 25, 30, 40, 50} dizisinden k = 0 silinince sonucu veriniz.
-= void sil(int a[], int *n, int k) { for (int i = k; i < *n − 1; i++) a[i] = a[i + 1]; (*n)−−; } Sonuç: {20, 25, 30, 40, 50}, n = 5. Puanlama: baştan kaydırma 4, n güncelleme 3, sonuç 3.
+=
+```c
+void sil(int a[], int *n, int k) {
+    for (int i = k; i < *n - 1; i++)
+        a[i] = a[i + 1];
+    (*n)--;
+}
+```
+Sonuç: {20, 25, 30, 40, 50}, n = 5. Puanlama: baştan kaydırma 4, n güncelleme 3, sonuç 3.
 > Silmede kaydırma soldan sağa yapılır.
 
 ? klasik
 malloc ile n elemanlık bir int dizisi ayırıp 1'den n'e kadar sayılarla dolduran, toplamını yazdıran ve belleği geri veren C programını yazınız; NULL kontrolünü unutmayınız.
-= int *a = malloc(n * sizeof(int)); if (a == NULL) { printf("Bellek yok\n"); return 1; } for (int i = 0; i < n; i++) a[i] = i + 1; long s = 0; for (int i = 0; i < n; i++) s += a[i]; printf("%ld\n", s); free(a); Puanlama: malloc ve sizeof 3, NULL kontrolü 2, doldurma/toplam 3, free 2.
+=
+```c
+int *a = malloc(n * sizeof(int));
+if (a == NULL) {
+    printf("Bellek yok\n");
+    return 1;
+}
+for (int i = 0; i < n; i++)
+    a[i] = i + 1;
+long s = 0;
+for (int i = 0; i < n; i++)
+    s += a[i];
+printf("%ld\n", s);
+free(a);
+```
+Puanlama: malloc ve sizeof 3, NULL kontrolü 2, doldurma/toplam 3, free 2.
 > sizeof(int) kullanmak programı farklı sistemlere taşınabilir kılar.
 
 ? klasik
 Bellek sızıntısı (memory leak) nedir? Bir örnek kod parçasıyla gösterip nasıl önleneceğini açıklayınız.
-= Dinamik olarak ayrılan belleğin free edilmeden adresinin kaybedilmesidir; program çalıştıkça kullanılamayan bellek birikir. Örnek: for (i = 0; i < 1000; i++) { int *p = malloc(100 * sizeof(int)); } — her turda yeni bellek alınır, hiçbiri geri verilmez. Önleme: işi biten bellek free edilmeli; işaretçi üzerine yazılmadan önce eski bellek serbest bırakılmalı; valgrind gibi araçlarla kontrol edilmelidir. Puanlama: tanım 3, örnek 4, önleme 3.
+= Dinamik olarak ayrılan belleğin free edilmeden adresinin kaybedilmesidir; program çalıştıkça kullanılamayan bellek birikir. Örnek:
+```c
+for (i = 0; i < 1000; i++) {
+    int *p = malloc(100 * sizeof(int));
+}
+```
+— her turda yeni bellek alınır, hiçbiri geri verilmez. Önleme: işi biten bellek free edilmeli; işaretçi üzerine yazılmadan önce eski bellek serbest bırakılmalı; valgrind gibi araçlarla kontrol edilmelidir. Puanlama: tanım 3, örnek 4, önleme 3.
 > Uzun süre çalışan programlarda (sunucular) sızıntı sonunda belleği tüketir.
 
 ## orta
@@ -164,7 +202,24 @@ free edilen bir işaretçi otomatik olarak NULL olur.
 
 ? klasik
 Dinamik dizi yapısını (veri, boyut, kapasite) C struct'ıyla tanımlayınız ve sona ekleme fonksiyonunu kapasiteyi iki katına çıkararak yazınız. Kapasite 4 ile başlayıp 10 eleman eklenince son kapasiteyi bulunuz.
-= typedef struct { int *veri; int boyut, kapasite; } DinamikDizi; void sonaEkle(DinamikDizi *d, int x) { if (d->boyut == d->kapasite) { int *y = realloc(d->veri, 2 * d->kapasite * sizeof(int)); if (!y) return; d->veri = y; d->kapasite *= 2; } d->veri[d->boyut++] = x; } Kapasite: 4 → 8 → 16 ⇒ 16. Puanlama: struct 2, büyütme 4, güvenli realloc 2, sonuç 2.
+=
+```c
+typedef struct {
+    int *veri;
+    int boyut, kapasite;
+} DinamikDizi;
+void sonaEkle(DinamikDizi *d, int x) {
+    if (d->boyut == d->kapasite) {
+        int *y = realloc(d->veri, 2 * d->kapasite * sizeof(int));
+        if (!y)
+            return;
+        d->veri = y;
+        d->kapasite *= 2;
+    }
+    d->veri[d->boyut++] = x;
+}
+```
+Kapasite: 4 → 8 → 16 ⇒ 16. Puanlama: struct 2, büyütme 4, güvenli realloc 2, sonuç 2.
 > Bu yapı C++ vector ve Python list'in temelidir.
 
 ? klasik
@@ -179,12 +234,34 @@ Kapasiteyi iki katına çıkarmak ile sabit miktar (ör. +10) artırmayı 100 ve
 
 ? klasik
 Sıralı bir diziye, sıralamayı bozmadan yeni bir eleman ekleyen fonksiyonu yazınız. {10, 20, 30, 40} dizisine 25 eklenince sonucu ve fonksiyonun karmaşıklığını veriniz.
-= void sirali_ekle(int a[], int *n, int x) { int i = *n − 1; while (i >= 0 && a[i] > x) { a[i + 1] = a[i]; i−−; } a[i + 1] = x; (*n)++; } Sonuç: {10, 20, 25, 30, 40}. Karmaşıklık O(n) (en kötü durumda tüm elemanlar kayar). Puanlama: döngü 5, yerleştirme 2, sonuç 1, karmaşıklık 2.
+=
+```c
+void sirali_ekle(int a[], int *n, int x) {
+    int i = *n - 1;
+    while (i >= 0 && a[i] > x) {
+        a[i + 1] = a[i];
+        i--;
+    }
+    a[i + 1] = x;
+    (*n)++;
+}
+```
+Sonuç: {10, 20, 25, 30, 40}. Karmaşıklık O(n) (en kötü durumda tüm elemanlar kayar). Puanlama: döngü 5, yerleştirme 2, sonuç 1, karmaşıklık 2.
 > Bu, eklemeli sıralamanın (insertion sort) temel adımıdır.
 
 ? klasik
 Bir dizideki tüm x değerlerini silen fonksiyonu O(n) zamanda, ek dizi kullanmadan yazınız. {3, 1, 3, 2, 3} dizisinden 3'ler silinince sonucu veriniz.
-= int hepsini_sil(int a[], int n, int x) { int k = 0; for (int i = 0; i < n; i++) if (a[i] != x) a[k++] = a[i]; return k; } Sonuç: {1, 2}, yeni boyut 2. Her x için ayrı sil() çağırmak O(n²) olurdu. Puanlama: iki indis yöntemi 5, dönüş değeri 2, sonuç 1, karmaşıklık yorumu 2.
+=
+```c
+int hepsini_sil(int a[], int n, int x) {
+    int k = 0;
+    for (int i = 0; i < n; i++)
+        if (a[i] != x)
+            a[k++] = a[i];
+    return k;
+}
+```
+Sonuç: {1, 2}, yeni boyut 2. Her x için ayrı sil() çağırmak O(n²) olurdu. Puanlama: iki indis yöntemi 5, dönüş değeri 2, sonuç 1, karmaşıklık yorumu 2.
 > Okuma ve yazma indisleri ayrı tutulur.
 
 ? klasik
@@ -267,12 +344,22 @@ Bir dizide döndürme (rotate) işlemini üç farklı yolla karşılaştırını
 
 ? klasik
 Güvenli realloc kullanımını açıklayan bir fonksiyon yazınız: diziyi yeni boyuta büyütsün, başarısız olursa eski diziyi koruyup −1 döndürsün. `a = realloc(a, n)` yazımının neden tehlikeli olduğunu açıklayınız.
-= int buyut(int **a, int yeni) { int *t = realloc(*a, yeni * sizeof(int)); if (t == NULL) return −1; *a = t; return 0; } realloc başarısız olursa NULL döner ama eski blok serbest bırakılmaz; a = realloc(…) yazılırsa a NULL olur, eski bloğun adresi kaybolur (sızıntı) ve veriye erişilemez. Puanlama: fonksiyon 5, int ** kullanımı 2, açıklama 3.
-> Çağıranın işaretçisini değiştirmek için adres (int **) gönderilir.
+=
+```c
+int buyut(int **a, int yeni) {
+    int *t = realloc(*a, yeni * sizeof(int));
+    if (t == NULL)
+        return -1;
+    *a = t;
+    return 0;
+}
+```
+realloc başarısız olursa NULL döner ama eski blok serbest bırakılmaz; a = realloc(…) yazılırsa a NULL olur, eski bloğun adresi kaybolur (sızıntı) ve veriye erişilemez. Puanlama: fonksiyon 5, int ** kullanımı 2, açıklama 3.
+> Çağıranın işaretçisini değiştirmek için adres (`int **`) gönderilir.
 
 ? klasik
 Bir dinamik diziye eklenen elemanları tutan programda kapasitenin 1, 2, 4, 8, … şeklinde arttığını varsayın. 17 eleman eklendiğinde kapasite ve toplam kopyalanan eleman sayısı nedir? Boşa ayrılmış (kullanılmayan) bellek oranı en fazla ne olabilir?
-= Kapasite: 1 → 2 → 4 → 8 → 16 → 32 ⇒ 32. Kopyalama: 1 + 2 + 4 + 8 + 16 = 31. Kullanılmayan oran: kapasitenin yarısından biraz fazlası boş kalabilir (17/32 dolu, 15/32 boş ≈ %47); genel olarak en fazla ≈ %50. Puanlama: kapasite 3, kopyalama 4, oran 3. {{neden: Eleman sayısını aşana dek kapasiteyi ikiye katla ¦ Her genişlemeden önceki eleman sayılarını topla}}
+= Kapasite: 1 → 2 → 4 → 8 → 16 → 32 ⇒ 32. Kopyalama: 1 + 2 + 4 + 8 + 16 = 31. Kullanılmayan oran: kapasitenin yarısından biraz azı boş kalabilir (17/32 dolu, 15/32 boş ≈ %47); genel olarak en fazla ≈ %50. Puanlama: kapasite 3, kopyalama 4, oran 3. {{neden: Eleman sayısını aşana dek kapasiteyi ikiye katla ¦ Her genişlemeden önceki eleman sayılarını topla}}
 > İki katına çıkarma zaman kazandırır ama bellekte boşluk bırakır; bu bir takastır.
 
 ? klasik
@@ -304,7 +391,16 @@ free(d);
 
 ? klasik
 Bir dizide verilen bir x değerinin ilk geçtiği konumu bulan ve bulamazsa −1 döndüren doğrusal arama fonksiyonunu C ile yazınız; en iyi ve en kötü durum karşılaştırma sayılarını belirtiniz.
-= int ara(const int a[], int n, int x) { for (int i = 0; i < n; i++) if (a[i] == x) return i; return −1; } En iyi durum 1 karşılaştırma (ilk elemanda), en kötü n karşılaştırma (sonda veya yok). Puanlama: fonksiyon 6, en iyi 2, en kötü 2.
+=
+```c
+int ara(const int a[], int n, int x) {
+    for (int i = 0; i < n; i++)
+        if (a[i] == x)
+            return i;
+    return -1;
+}
+```
+En iyi durum 1 karşılaştırma (ilk elemanda), en kötü n karşılaştırma (sonda veya yok). Puanlama: fonksiyon 6, en iyi 2, en kötü 2.
 > const, fonksiyonun diziyi değiştirmeyeceğini belirtir.
 
 ## orta

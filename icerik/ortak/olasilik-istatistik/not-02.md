@@ -20,8 +20,8 @@ ve eş olasılıklı durumlarda olasılık hesaplamak için gereken **sayma tekn
 **Sonuçlar**:
 - **P(Aᶜ) = 1 − P(A)** ("en az bir" sorularının anahtarı), P(∅) = 0.
 - A ⊂ B ⇒ P(A) ≤ P(B). {{neden:  ¦ B'yi ayrık iki parçaya bölüp toplamsallık aksiyomunu kullan}}
-- **Toplama kuralı**: **P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**. {{neden: İki kez sayılan kesişimi toplamdan bir kez çıkar}}
-  Örn. P(A) = 0,6, P(B) = 0,5, P(A ∩ B) = 0,3 ⇒ P(A ∪ B) = 0,8; P(hiçbiri) = 0,2. {{neden:  ¦ Toplama kuralıyla birleşimi, tümleyenle hiçbiri olasılığını belirle}}
+- **Toplama kuralı**: **P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**.
+  Örn. P(A) = 0,6, P(B) = 0,5, P(A ∩ B) = 0,3 ⇒ P(A ∪ B) = 0,8; P(hiçbiri) = 0,2. {{neden: İki kez sayılan kesişimi toplamdan bir kez çıkar ¦  ¦ Toplama kuralıyla birleşimi, tümleyenle hiçbiri olasılığını belirle}}
 - Üç olay: P(A ∪ B ∪ C) = ΣP(A) − ΣP(A ∩ B) + P(A ∩ B ∩ C). {{neden: Üç küme için içerme-dışlama ilkesini uygula}}
 
 ## 3. Eş olasılıklı örnek uzay

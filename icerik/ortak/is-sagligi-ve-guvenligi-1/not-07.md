@@ -28,8 +28,8 @@ Bu tanım, kazanın mutlaka işyerinde olmasını gerektirmez. Örneğin şirket
 durumu (5. bent) ya da başka bir şehre görevli gönderilen çalışanın otelde geçirdiği kaza (3. bent) iş kazası sayılabilir. Buna
 karşılık çalışanın kendi aracıyla işe gelirken geçirdiği trafik kazası, kural olarak bu bentlerin kapsamına girmez.
 
-> 💡 Bir olayın iş kazası sayılması için olay ile zarar arasında **uygun illiyet bağı** bulunmalıdır. Kalp krizi gibi iç nedenli
-> olaylar, işin yürütümüyle bağlantısı olup olmadığına göre değerlendirilir; bu konuda yargı kararları belirleyicidir.
+> 💡 İşyerinde geçirilen kalp krizini SGK, 2016/21 sayılı Genelge'den beri iş kazası sayar (5510 md. 13/a). İşverenin tazminat
+> sorumluluğu için ise olay ile işin yürütümü arasındaki **uygun illiyet bağı** ve kusur ayrıca araştırılır.
 
 ### 1.3. Teknik tanım
 

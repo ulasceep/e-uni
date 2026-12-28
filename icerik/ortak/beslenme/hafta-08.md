@@ -230,7 +230,7 @@ Wellcome sınıflamasını açıklayınız. Yaşına göre beklenen ağırlığ�
 - 3 puan; orta risk
 - 4 puan; yüksek risk
 * 5 puan; yüksek risk
-> 1) BKİ: 1,70² = 2,89; 52 / 2,89 = 17,99 → < 18,5 → 2 puan. 2) Kayıp: (57 − 52) / 57 × 100 = %8,8 → %5–10 → 1 puan. 3) Akut hasta ve 5 günden uzun süre besin alımı yok → 2 puan. 4) Toplam 2 + 1 + 2 = 5 → yüksek risk (≥ 2). En çekici yanlış şık "3 puan; yüksek risk"tir; bu sonuç akut hastalık etkisi puanı atlandığında bulunur. 4 puan ise BKİ'nin 18–20 aralığında sanılıp 1 puan verilmesiyle elde edilir. {{neden: Metre cinsinden boyun karesini al ¦ Mevcut ağırlığı boy karesine bölüp MUST puanını belirle ¦ Ağırlık kaybını başlangıç ağırlığına oranlayıp MUST puanı ver}}
+> 1) BKİ: 1,70² = 2,89; 52 / 2,89 = 17,99 → < 18,5 → 2 puan. 2) Kayıp: (57 − 52) / 57 × 100 = %8,8 → %5–10 → 1 puan. 3) Akut hasta ve 5 günden uzun süre besin alımı yok → 2 puan. 4) Toplam 2 + 1 + 2 = 5 → yüksek risk (≥ 2). En çekici yanlış şık "3 puan; yüksek risk"tir; bu sonuç akut hastalık etkisi puanı atlandığında bulunur. 4 puan ise BKİ'nin 18,5–20 aralığında sanılıp 1 puan verilmesiyle elde edilir. {{neden: Metre cinsinden boyun karesini al ¦ Mevcut ağırlığı boy karesine bölüp MUST puanını belirle ¦ Ağırlık kaybını başlangıç ağırlığına oranlayıp MUST puanı ver}}
 
 ? coktan
 Anoreksiya nervoza tanılı, 160 cm boyunda, 39 kg ağırlığında bir hasta son 12 gündür çok az besin almıştır. Yeniden beslenme sendromunu önlemek için NICE ölçütlerine göre başlangıçtaki günlük enerji en fazla yaklaşık ne kadar olmalıdır?

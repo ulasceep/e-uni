@@ -68,17 +68,34 @@ Liste üreteçleri, aynı işi yapan for döngüsü + append yapısının daha k
 
 ? klasik
 1'den 20'ye kadar çift sayıların karelerinden oluşan listeyi (a) for döngüsü ve append ile, (b) liste üreteciyle oluşturunuz.
-= (a) L = []; for x in range(1, 21): if x % 2 == 0: L.append(x * x). (b) L = [x * x for x in range(1, 21) if x % 2 == 0]. Sonuç: [4, 16, 36, …, 400]. Puanlama: (a) 4, (b) 4, sonuç 2.
+= (a)
+```python
+L = []
+for x in range(1, 21):
+    if x % 2 == 0:
+        L.append(x * x)
+```
+(b) `L = [x * x for x in range(1, 21) if x % 2 == 0]`. Sonuç: [4, 16, 36, …, 400]. Puanlama: (a) 4, (b) 4, sonuç 2.
 > Filtreleme koşulu üretecin sonuna yazılır.
 
 ? klasik
 Bir cümledeki kelimelerin uzunluklarından oluşan listeyi liste üreteciyle oluşturunuz. "bir iki uc" için sonucu veriniz.
-= [len(k) for k in cumle.split()] → [3, 3, 2]. Puanlama: split 3, üreteç 5, sonuç 2.
+=
+```python
+[len(k) for k in cumle.split()]
+```
+→ [3, 3, 2]. Puanlama: split 3, üreteç 5, sonuç 2.
 > Üreteçler herhangi bir dizi (liste, string, range) üzerinde çalışır.
 
 ? klasik
 3×3'lük bir matrisi kullanıcıdan satır satır (her satır boşlukla ayrılmış üç sayı) okuyup tablo biçiminde yazdıran programı yazınız.
-= m = [list(map(int, input().split())) for _ in range(3)]; for satir in m: print(" ".join(f"{x:4d}" for x in satir)). Puanlama: okuma (üreteç + map) 5, yazdırma 5.
+=
+```python
+m = [list(map(int, input().split())) for _ in range(3)]
+for satir in m:
+    print(" ".join(f"{x:4d}" for x in satir))
+```
+Puanlama: okuma (üreteç + map) 5, yazdırma 5.
 > Her satır ayrı bir liste olarak okunur.
 
 ? klasik
@@ -88,12 +105,20 @@ Bir cümledeki kelimelerin uzunluklarından oluşan listeyi liste üreteciyle ol
 
 ? klasik
 3×3 birim matrisi liste üreteciyle oluşturup yazdırınız.
-= I = [[1 if i == j else 0 for j in range(3)] for i in range(3)] → [[1, 0, 0], [0, 1, 0], [0, 0, 1]]. Puanlama: iç içe üreteç 5, koşul ifadesi 3, sonuç 2.
+=
+```python
+I = [[1 if i == j else 0 for j in range(3)] for i in range(3)]
+```
+→ [[1, 0, 0], [0, 1, 0], [0, 0, 1]]. Puanlama: iç içe üreteç 5, koşul ifadesi 3, sonuç 2.
 > Değer seçimi (if-else) üretecin başında yazılır.
 
 ? klasik
 İki listenin karşılık gelen elemanlarını çarpıp yeni liste oluşturan kodu zip ve liste üreteciyle yazınız. [1, 2, 3] ve [4, 5, 6] için sonucu ve bu listelerin skaler çarpımını veriniz.
-= [a * b for a, b in zip(x, y)] → [4, 10, 18]; skaler çarpım sum(...) → 32. Puanlama: zip 4, üreteç 3, sonuçlar 3.
+=
+```python
+[a * b for a, b in zip(x, y)]
+```
+→ [4, 10, 18]; skaler çarpım sum(...) → 32. Puanlama: zip 4, üreteç 3, sonuçlar 3.
 > zip en kısa liste bitince durur.
 
 ## orta
@@ -164,7 +189,11 @@ Bir cümledeki kelimelerin uzunluklarından oluşan listeyi liste üreteciyle ol
 
 ? klasik
 İki matrisi çarpan kodu liste üreteciyle yazınız. A = [[1, 2, 3], [4, 5, 6]] ve B = [[7, 8], [9, 10], [11, 12]] için sonucu bulunuz.
-= C = [[sum(A[i][k] * B[k][j] for k in range(len(B))) for j in range(len(B[0]))] for i in range(len(A))] → [[58, 64], [139, 154]] (ör. 1·7 + 2·9 + 3·11 = 58). Puanlama: üreteç yapısı 5, boyutlar 2, sonuç 3.
+=
+```python
+C = [[sum(A[i][k] * B[k][j] for k in range(len(B))) for j in range(len(B[0]))] for i in range(len(A))]
+```
+→ [[58, 64], [139, 154]] (ör. 1·7 + 2·9 + 3·11 = 58). Puanlama: üreteç yapısı 5, boyutlar 2, sonuç 3.
 > A'nın sütun sayısı B'nin satır sayısına eşit olmalıdır.
 
 ? klasik
@@ -179,17 +208,35 @@ Bir cümledeki kelimelerin uzunluklarından oluşan listeyi liste üreteciyle ol
 
 ? klasik
 Bir matrisin sihirli kare olup olmadığını (tüm satır, sütun ve iki köşegen toplamı eşit) kontrol eden fonksiyonu yazınız. [[2, 7, 6], [9, 5, 1], [4, 3, 8]] için sonucu veriniz.
-= def sihirli(m): n = len(m); h = sum(m[0]); return all(sum(r) == h for r in m) and all(sum(c) == h for c in zip(*m)) and sum(m[i][i] for i in range(n)) == h and sum(m[i][n - 1 - i] for i in range(n)) == h. Sonuç: True (hepsi 15). Puanlama: satırlar 2, sütunlar 3, köşegenler 3, sonuç 2.
+=
+```python
+def sihirli(m):
+    n = len(m)
+    h = sum(m[0])
+    return all(sum(r) == h for r in m) and all(sum(c) == h for c in zip(*m)) and sum(m[i][i] for i in range(n)) == h and sum(m[i][n - 1 - i] for i in range(n)) == h
+```
+Sonuç: True (hepsi 15). Puanlama: satırlar 2, sütunlar 3, köşegenler 3, sonuç 2.
 > all, tüm elemanlar koşulu sağlıyorsa True döndürür.
 
 ? klasik
 Bir matristeki en büyük elemanı ve konumunu (satır, sütun) bulan kodu yazınız. [[3, 8, 1, 9], [4, 2, 7, 6], [5, 0, 11, 2]] için sonucu veriniz.
-= mx = max(max(r) for r in e); konum = [(i, r.index(mx)) for i, r in enumerate(e) if mx in r][0] → 11, (2, 2). (Ya da iç içe döngüyle mx, mi, mj güncellenerek.) Puanlama: en büyük 4, konum 4, sonuç 2.
+=
+```python
+mx = max(max(r) for r in e)
+konum = [(i, r.index(mx)) for i, r in enumerate(e) if mx in r][0]
+```
+→ 11, (2, 2). (Ya da iç içe döngüyle mx, mi, mj güncellenerek.) Puanlama: en büyük 4, konum 4, sonuç 2.
 > enumerate satır indisini verir.
 
 ? klasik
 Pascal üçgeninin ilk 5 satırını liste üreteciyle oluşturan kodu yazınız ve 5. satırı veriniz.
-= p = [[1]]; for i in range(1, 5): p.append([1] + [p[-1][j - 1] + p[-1][j] for j in range(1, i)] + [1]). 5. satır: [1, 4, 6, 4, 1]. Puanlama: başlangıç 2, üreteç 5, sonuç 3.
+=
+```python
+p = [[1]]
+for i in range(1, 5):
+    p.append([1] + [p[-1][j - 1] + p[-1][j] for j in range(1, i)] + [1])
+```
+5. satır: [1, 4, 6, 4, 1]. Puanlama: başlangıç 2, üreteç 5, sonuç 3.
 > Her eleman üstündeki iki elemanın toplamıdır.
 
 ## zor
@@ -255,27 +302,70 @@ Pascal üçgeninin ilk 5 satırını liste üreteciyle oluşturan kodu yazınız
 
 ? klasik
 Kare bir matrisi saat yönünde 90° döndüren fonksiyonu (a) indislerle, (b) zip ve ters çevirme ile yazınız. [[1, 2, 3], [4, 5, 6], [7, 8, 9]] için sonucu veriniz.
-= (a) [[m[n - 1 - j][i] for j in range(n)] for i in range(n)]. (b) [list(r)[::-1] for r in zip(*m)] (devrik + her satırı ters çevir). Sonuç: [[7, 4, 1], [8, 5, 2], [9, 6, 3]]. Puanlama: (a) 4, (b) 4, sonuç 2.
+= (a) `[[m[n - 1 - j][i] for j in range(n)] for i in range(n)]`. (b) [list(r)[::-1] for r in zip(*m)] (devrik + her satırı ters çevir). Sonuç: [[7, 4, 1], [8, 5, 2], [9, 6, 3]]. Puanlama: (a) 4, (b) 4, sonuç 2.
 > Devrik + satır tersi = saat yönünde döndürme.
 
 ? klasik
 Bir sinema salonunun oturma düzeni 5×8'lik bir listeyle tutuluyor ('.' boş, 'X' dolu). Salonu doğru şekilde oluşturan kodu, boş koltuk sayısını sayan üreteci ve verilen sıra/koltuk boşsa rezerve eden (doluysa uyarı veren) fonksiyonu yazınız.
-= salon = [["."] * 8 for _ in range(5)]; bos = sum(r.count(".") for r in salon); def rezerve(s, k): if not (0 <= s < 5 and 0 <= k < 8): return "Geçersiz"; if salon[s][k] == "X": return "Dolu"; salon[s][k] = "X"; return "Rezerve edildi". Puanlama: doğru oluşturma (üreteç) 3, sayma 3, rezervasyon 4.
+=
+```python
+salon = [["."] * 8 for _ in range(5)]
+bos = sum(r.count(".") for r in salon)
+
+def rezerve(s, k):
+    if not (0 <= s < 5 and 0 <= k < 8):
+        return "Geçersiz"
+    if salon[s][k] == "X":
+        return "Dolu"
+    salon[s][k] = "X"
+    return "Rezerve edildi"
+```
+Puanlama: doğru oluşturma (üreteç) 3, sayma 3, rezervasyon 4.
 > [["."] * 8] * 5 yazılsaydı bir koltuk rezerve edilince tüm sıralarda aynı koltuk dolu görünürdü.
 
 ? klasik
 Bir matrisin simetrik olup olmadığını (m == devriği) iki farklı yolla kontrol ediniz: (a) iç içe döngüyle yalnızca üst üçgeni karşılaştırarak, (b) zip ile.
-= (a) def simetrik(m): n = len(m); for i in range(n): for j in range(i + 1, n): if m[i][j] != m[j][i]: return False; return True. (b) def simetrik2(m): return [list(r) for r in zip(*m)] == m. Puanlama: (a) 5, (b) 3, karşılaştırma yorumu 2.
+= (a)
+```python
+def simetrik(m):
+    n = len(m)
+    for i in range(n):
+        for j in range(i + 1, n):
+            if m[i][j] != m[j][i]:
+                return False
+    return True
+```
+(b)
+```python
+def simetrik2(m):
+    return [list(r) for r in zip(*m)] == m
+```
+Puanlama: (a) 5, (b) 3, karşılaştırma yorumu 2.
 > (a) gereksiz karşılaştırmaları atlar ve uyumsuzlukta erken döner.
 
 ? klasik
 5×5'lik mayın tarlasında (1 mayın, 0 boş) her boş hücrenin komşu mayın sayısını hesaplayan kodu sınır kontrolü yaparak yazınız.
-= def komsu(t): n = len(t); return [[-1 if t[i][j] else sum(t[a][b] for a in range(max(0, i - 1), min(n, i + 2)) for b in range(max(0, j - 1), min(n, j + 2)) if (a, b) != (i, j)) for j in range(n)] for i in range(n)]. Puanlama: sınırlar (max/min) 4, komşu toplamı 4, mayın hücresi 2.
+=
+```python
+def komsu(t):
+    n = len(t)
+    return [[-1 if t[i][j] else sum(t[a][b] for a in range(max(0, i - 1), min(n, i + 2)) for b in range(max(0, j - 1), min(n, j + 2)) if (a, b) != (i, j)) for j in range(n)] for i in range(n)]
+```
+Puanlama: sınırlar (max/min) 4, komşu toplamı 4, mayın hücresi 2.
 > range sınırlarını max/min ile kırpmak indis hatasını önler.
 
 ? klasik
 Spiral sırayla (dıştan içe, saat yönünde) bir matrisi gezen fonksiyonu yazınız ve [[1, 2, 3], [4, 5, 6], [7, 8, 9]] için çıktıyı veriniz.
-= def spiral(m): s = []; while m: s += m.pop(0); m = [list(r) for r in zip(*m)][::-1]; return s. (İlk satırı al, kalan matrisi saat yönünün tersine döndür, tekrarla.) Çıktı: [1, 2, 3, 6, 9, 8, 7, 4, 5]. Puanlama: algoritma 6, çıktı 3, bitiş koşulu 1.
+=
+```python
+def spiral(m):
+    s = []
+    while m:
+        s += m.pop(0)
+        m = [list(r) for r in zip(*m)][::-1]
+    return s
+```
+(İlk satırı al, kalan matrisi saat yönünün tersine döndür, tekrarla.) Çıktı: [1, 2, 3, 6, 9, 8, 7, 4, 5]. Puanlama: algoritma 6, çıktı 3, bitiş koşulu 1.
 > Bu kısa çözüm orijinal matrisi tükettiği için gerekirse önce kopyası alınmalıdır.
 
 ? klasik
@@ -294,12 +384,19 @@ print(len(a), len(c))
 
 ? klasik
 Bir sınıfın not listesinden (sözlük listesi) liste üreteçleri kullanarak: (a) 50 ve üstü alanların adlarını, (b) not → harf ("G" geçti / "K" kaldı) sözlüğünü, (c) sınıf ortalamasını hesaplayınız. [{"ad": "Ali", "not": 70}, {"ad": "Can", "not": 40}, {"ad": "Ece", "not": 90}] için sonuçları veriniz.
-= (a) [o["ad"] for o in L if o["not"] >= 50] → ['Ali', 'Ece']. (b) {o["ad"]: "G" if o["not"] >= 50 else "K" for o in L} → {'Ali': 'G', 'Can': 'K', 'Ece': 'G'}. (c) sum(o["not"] for o in L) / len(L) → 66.67. Puanlama: (a) 3, (b) 4, (c) 3.
+= (a) `[o["ad"] for o in L if o["not"] >= 50]` → ['Ali', 'Ece']. (b) `{o["ad"]: "G" if o["not"] >= 50 else "K" for o in L}` → {'Ali': 'G', 'Can': 'K', 'Ece': 'G'}. (c) sum(o["not"] for o in L) / len(L) → 66.67. Puanlama: (a) 3, (b) 4, (c) 3.
 > Sözlük listeleri tablo biçimindeki verileri temsil etmenin yaygın yoludur.
 
 ## kolay
 
 ? klasik
 Aynı boyutlu iki matrisi (A = [[1, 2], [3, 4]], B = [[5, 6], [7, 8]]) toplayan kodu (a) iç içe döngüyle, (b) liste üreteci ve zip ile yazınız; sonucu veriniz.
-= (a) C = [[0] * 2 for _ in range(2)]; for i in range(2): for j in range(2): C[i][j] = A[i][j] + B[i][j]. (b) C = [[a + b for a, b in zip(ra, rb)] for ra, rb in zip(A, B)]. Sonuç: [[6, 8], [10, 12]]. Puanlama: (a) 4, (b) 4, sonuç 2.
+= (a)
+```python
+C = [[0] * 2 for _ in range(2)]
+for i in range(2):
+    for j in range(2):
+        C[i][j] = A[i][j] + B[i][j]
+```
+(b) `C = [[a + b for a, b in zip(ra, rb)] for ra, rb in zip(A, B)]`. Sonuç: [[6, 8], [10, 12]]. Puanlama: (a) 4, (b) 4, sonuç 2.
 > Toplama için matrislerin boyutları aynı olmalıdır.

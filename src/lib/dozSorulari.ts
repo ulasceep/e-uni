@@ -28,7 +28,7 @@ function damla(): DozSorusu {
   const ham = (v * f) / (s * 60);
   const cevap = Math.round(ham);
   return {
-    tur: "damla", birim: "damla/dk", cevap, tolerans: 1,
+    tur: "damla", birim: "damla/dk", cevap, tolerans: 0.5,
     metin: `Hekim istemi: ${sayi(v)} mL izotonik sıvı ${s} saatte verilecek. ${mikro ? "Mikro set (1 mL = 60 damla)" : "Standart set (1 mL = 20 damla)"} kullanılıyor. Dakikada kaç damla olmalı?`,
     cozum: [
       "Damla/dk = (Hacim (mL) × damla faktörü) ÷ süre (dk)",
@@ -69,7 +69,7 @@ function surup(): DozSorusu {
   const istenen = yuvarla(mg * kat, 1);
   const cevap = yuvarla((istenen / mg) * ml, 2);
   return {
-    tur: "surup", birim: "mL", cevap, tolerans: 0.1,
+    tur: "surup", birim: "mL", cevap, tolerans: 0.01,
     metin: `İstem: ${sayi(istenen)} mg şurup. Şişenin etiketi: ${mg} mg / ${ml} mL. Kaç mL verilmeli?`,
     cozum: ["mL = (İstenen doz ÷ eldeki doz) × eldeki hacim", `(${sayi(istenen)} ÷ ${mg}) × ${ml} = ${sayi(cevap)} mL`],
   };
@@ -81,7 +81,7 @@ function kilo(): DozSorusu {
   const doz = kg * mgkg;
   const cevap = yuvarla((doz / mg) * ml, 2);
   return {
-    tur: "kilo", birim: "mL", cevap, tolerans: 0.1,
+    tur: "kilo", birim: "mL", cevap, tolerans: 0.01,
     metin: `${kg} kg bir çocuğa ${ilac} ${sayi(mgkg)} mg/kg/doz istendi. Şurup ${mg} mg / ${ml} mL. Bir dozda kaç mL verilmeli?`,
     cozum: ["1) Doz = kilo × mg/kg", `${kg} × ${sayi(mgkg)} = ${sayi(doz)} mg`, "2) mL = (doz ÷ eldeki doz) × hacim", `(${sayi(doz)} ÷ ${mg}) × ${ml} = ${sayi(cevap)} mL`],
   };
@@ -93,12 +93,12 @@ function flakon(): DozSorusu {
   const istenen = sec([0.3, 0.4, 0.5, 0.6, 0.75]) * toz;
   const cevap = yuvarla(istenen / kons, 2);
   return {
-    tur: "flakon", birim: "mL", cevap, tolerans: 0.1,
+    tur: "flakon", birim: "mL", cevap, tolerans: 0.01,
     metin: `${ilac} ${toz >= 1000 ? `${toz / 1000} g` : `${toz} mg`}'lık flakon ${cozucu} mL distile su ile sulandırıldı. Hastaya ${sayi(istenen)} mg verilecek. Kaç mL çekilmeli?`,
     cozum: [
       ...(toz >= 1000 ? [`${toz / 1000} g = ${toz} mg`] : []),
-      `1) Yoğunluk = ${toz} mg ÷ ${cozucu} mL = ${sayi(kons)} mg/mL`,
-      `2) mL = istenen ÷ yoğunluk = ${sayi(istenen)} ÷ ${sayi(kons)} = ${sayi(cevap)} mL`,
+      `1) Derişim = ${toz} mg ÷ ${cozucu} mL = ${sayi(kons)} mg/mL`,
+      `2) mL = istenen ÷ derişim = ${sayi(istenen)} ÷ ${sayi(kons)} = ${sayi(cevap)} mL`,
     ],
   };
 }
@@ -111,7 +111,7 @@ function heparin(): DozSorusu {
   return {
     tur: "heparin", birim: "mL/saat", cevap, tolerans: 0.1,
     metin: `${sayi(unite)} ünite heparin ${ml} mL serum içinde hazırlandı. Hastaya saatte ${sayi(istenen)} ünite verilecek. Pompa kaç mL/saat'e ayarlanmalı?`,
-    cozum: [`1) Yoğunluk = ${sayi(unite)} ÷ ${ml} = ${sayi(kons)} ünite/mL`, `2) mL/saat = ${sayi(istenen)} ÷ ${sayi(kons)} = ${sayi(cevap)} mL/saat`],
+    cozum: [`1) Derişim = ${sayi(unite)} ÷ ${ml} = ${sayi(kons)} ünite/mL`, `2) mL/saat = ${sayi(istenen)} ÷ ${sayi(kons)} = ${sayi(cevap)} mL/saat`],
   };
 }
 

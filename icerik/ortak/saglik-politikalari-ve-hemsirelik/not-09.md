@@ -77,7 +77,7 @@ Somut bir örnek verelim. 1930'larda bir köyde sıtma salgını olduğunu düş
 
 Sosyalleştirme, sağlık hizmetlerinin **herkese, eşit, ulaşılabilir, koruyucu ve tedavi edici hizmetleri bir arada sunacak biçimde, devlet eliyle ve halkın katılımıyla** örgütlenmesidir. Başka bir deyişle sağlık, ödenen bir hizmet olmaktan çıkıp herkesin hakkı olarak görülür.
 
-Uygulama önce **Muğla'da pilot olarak (1963)** başlatıldı. Sonra kademeli olarak diğer illere yayıldı. Önce küçük bir bölgede denemek, hataları görüp düzeltmek için akıllıca bir yöntemdi. Doğu illerinde uygulama daha sonra ve daha zor ilerledi.
+Uygulama önce **Muş'ta pilot olarak (1963)** başlatıldı. Sonra kademeli olarak diğer illere yayıldı; 1983'te bütün illerin kapsama alındığı ilan edildi. Önce küçük bir bölgede denemek, hataları görüp düzeltmek için akıllıca bir yöntemdi.
 
 ### Sosyalleştirmenin yedi ilkesi
 
@@ -116,7 +116,7 @@ Hasta önce en alt basamağa başvurur. Orada çözülemeyen sorun bir üst basa
 
 > ⚠️ Sık yapılan hata: "Devletleştirme" ilkesini "özel sektör tamamen kapatıldı" diye anlamak. İlke, hizmetin devlet eliyle örgütlenmesini hedefler. Uygulamada özel sektör, üniversite hastaneleri ve sosyal güvenlik kurumlarının hastaneleri ayrı yapılar olarak varlığını sürdürdü.
 
-**Kısaca:** 224 sayılı Kanun sağlığı herkesin hakkı sayan, basamaklı, ekip temelli ve koruyucu hizmeti öne çıkaran bir modeldir. Pilot uygulama Muğla'da yapılmıştır.
+**Kısaca:** 224 sayılı Kanun sağlığı herkesin hakkı sayan, basamaklı, ekip temelli ve koruyucu hizmeti öne çıkaran bir modeldir. Pilot uygulama Muş'ta yapılmıştır.
 
 ---
 
@@ -316,7 +316,7 @@ Böylece genel bir değerlendirme yapabiliriz. Sosyalleştirme **güçlü bir fi
 - Osmanlı'da sağlık vakıf ağırlıklıydı. 1827'de Tıphane-i Amire ile Batı tipi tıp eğitimi başladı (1832'de Cerrahhane-i Amire eklendi).
 - 1920'de Sıhhiye ve İçtimai Muavenet Vekaleti kuruldu. Bakanlık sonradan Sağlık ve Sosyal Yardım Bakanlığı adını aldı.
 - Refik Saydam dönemi merkeziyetçi ve bulaşıcı hastalık odaklıdır. 1930 tarihli Umumi Hıfzıssıhha Kanunu halk sağlığının yasal temelidir.
-- 1961'de 224 sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun çıktı. Pilot uygulama Muğla'da (1963) yapıldı.
+- 1961'de 224 sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun çıktı. Pilot uygulama Muş'ta (1963) yapıldı.
 - Yedi ilke: devletleştirme, genelleştirme, hizmette bütünlük, kademelendirme, halkın katılımı, ekip hizmeti, dengeli dağılım.
 - Sevk zinciri: sağlık evi, sağlık ocağı, sağlık merkezi, ilçe hastanesi, il hastanesi, bölge hastanesi.
 - Sağlık evi ebe ağırlıklı en küçük birimdir. Sağlık ocağı hekimli ekip hizmeti veren, bölgeden sorumlu birimdir.

@@ -23,9 +23,9 @@ Hooke yasası ile τ = Gγ ⇒ gerilme de yarıçapla doğrusaldır. Kesitteki t
   - Dolu mil: **J = πd⁴/32 = πc⁴/2** ⇒ τ_max = **16T/(πd³)**. {{neden:  ¦ Polar atalet momentini ve dış yarıçapı burulma formülüne yerleştir}}
   - İçi boş mil: **J = π(d_o⁴ − d_i⁴)/32**.
 - Örnek (dolu): d = 50 mm, T = 2 kN·m ⇒ J = 613 592 mm⁴, τ_max = 2×10⁶·25/613 592 ≈ **81,5 MPa**. {{neden:  ¦ Dolu milin J değerini bulup burulma gerilmesi formülüne yerleştir}}
-- Örnek (boru): d_o = 60, d_i = 40 mm, T = 2 kN·m ⇒ J ≈ 1,021×10⁶ mm⁴; dışta τ ≈ **58,8 MPa**, içte ≈ 39,2 MPa. {{neden:  ¦ Dış ve iç çaplarla borunun polar atalet momentini bul ¦ Dış ve iç yarıçapları burulma gerilmesi formülüne ayrı ayrı yerleştir}}
+- Örnek (boru): d_o = 60, d_i = 40 mm, T = 2 kN·m ⇒ J ≈ 1,021×10⁶ mm⁴; dışta τ ≈ **58,8 MPa**, içte ≈ 39,2 MPa.
   Bu boru dolu 50 mm'lik milden **%20 daha hafif** (1571 mm² vs 1963 mm²) olduğu hâlde gerilmesi daha düşüktür: malzeme
-  gerilmenin büyük olduğu dış bölgededir.
+  gerilmenin büyük olduğu dış bölgededir. {{neden:  ¦ Dış ve iç çaplarla borunun polar atalet momentini bul ¦ Dış ve iç yarıçapları burulma gerilmesi formülüne ayrı ayrı yerleştir}}
 - Saf burulmada eleman yüzeyinde **saf kayma** vardır; 45° doğrultularında τ_max'a eşit asal çekme ve basma gerilmeleri
   oluşur ⇒ gevrek malzeme (tebeşir, dökme demir) burulmada **45° helis** boyunca kırılır, sünek malzeme kesit düzleminde
   kayarak kopar.
@@ -56,15 +56,15 @@ Birbirine geçen iki dişlide temas kuvveti F ortaktır:
 **P = T·ω**,  ω = 2πf = 2πn/60 (n: dev/dk)
 
 - Birimler: P [W], T [N·m], ω [rad/s].
-- Örnek: 50 kW, 1500 dev/dk ⇒ ω = 157,1 rad/s ⇒ T = 318,3 N·m. τ_em = 40 MPa için {{neden:  ¦ Devir sayısını açısal hıza dönüştür ¦ Gücü açısal hıza bölerek burulma momentini bul ¦ }}
-  d ≥ (16T/(πτ_em))^(1/3) ≈ **34,4 mm** ⇒ **35 mm** seçilir. {{neden: Dolu mil gerilme formülünden gereken en küçük çapı çek ¦ Güvenli tarafta kalmak için standart üst çapa yuvarla}}
+- Örnek: 50 kW, 1500 dev/dk ⇒ ω = 157,1 rad/s ⇒ T = 318,3 N·m. τ_em = 40 MPa için
+  d ≥ (16T/(πτ_em))^(1/3) ≈ **34,4 mm** ⇒ **35 mm** seçilir. {{neden:  ¦ Devir sayısını açısal hıza dönüştür ¦ Gücü açısal hıza bölerek burulma momentini bul ¦ Dolu mil gerilme formülünden gereken en küçük çapı çek ¦ Güvenli tarafta kalmak için standart üst çapa yuvarla}}
 - Aynı güçte **hız artarsa tork azalır** ⇒ yüksek devirli miller daha ince olabilir.
 
 ## 6. Tasarım ölçütleri
 
 Bir mil hem **dayanım** (τ_max ≤ τ_em) hem **rijitlik** (φ ≤ φ_em, örn. 1°/m) koşulunu sağlamalıdır; büyük çıkan çap seçilir.
-- Örnek: T = 2 kN·m, G = 80 GPa, φ_em = 1°/m ⇒ J ≥ T/(Gθ_em) ≈ 1,43×10⁶ mm⁴ ⇒ d ≥ 61,8 mm (dayanım için gereken çaptan {{neden:  ¦ Birim boy dönme sınırını radyana çevirip gereken J değerini çek ¦ Dolu milin J formülünden gereken en küçük çapı çıkar}}
-  büyük olabilir).
+- Örnek: T = 2 kN·m, G = 80 GPa, φ_em = 1°/m ⇒ J ≥ T/(Gθ_em) ≈ 1,43×10⁶ mm⁴ ⇒ d ≥ 61,8 mm (dayanım için gereken çaptan
+  büyük olabilir). {{neden:  ¦ Birim boy dönme sınırını radyana çevirip gereken J değerini çek ¦ Dolu milin J formülünden gereken en küçük çapı çıkar}}
 
 ## Özet
 

@@ -166,7 +166,7 @@ cos x − x = 0 denklemini sekant yöntemiyle x₋₁ = 0, x₀ = 1 başlangıç
 
 ? klasik
 x² − 3x + 2 = 0 denkleminin kökleri 1 ve 2'dir. g(x) = (x² + 2)/3 ile sabit nokta iterasyonunu x₀ = 0'dan 3 adım uygulayınız. Bu dönüşümle x = 2 köküne yakınsanabilir mi?
-= x₁ = 2/3 = **0,666667**; x₂ = (0,444444 + 2)/3 = **0,814815**; x₃ = **0,887974**. Tahminler x = 1'e yaklaşıyor. g′(x) = 2x/3: g′(1) = 2/3 < 1 ⇒ x = 1 çekicidir; g′(2) = 4/3 > 1 ⇒ x = 2 iterik olarak iticidir, 2'ye çok yakın başlansa bile tahminler uzaklaşır. Puanlama: iterasyonlar 2, analiz 3. {{neden: Başlangıç değerini g dönüşümünde yerine koy ¦ Önceki tahmin x₁ değerini g dönüşümünde yerine koy ¦ Önceki tahmin x₂ değerini g dönüşümünde yerine koy ¦  ¦ Yakınsama ölçütü için g türevini ilk kökte değerlendir ¦ Türevin mutlak değeri birden küçük olduğundan kök çekicidir ¦ Türevi diğer kökte değerlendirerek yakınsama koşulunu sına}}
+= x₁ = 2/3 = **0,666667**; x₂ = (0,444444 + 2)/3 = **0,814815**; x₃ = **0,887974**. Tahminler x = 1'e yaklaşıyor. g′(x) = 2x/3: g′(1) = 2/3 < 1 ⇒ x = 1 çekicidir; g′(2) = 4/3 > 1 ⇒ x = 2 iticidir (itici sabit nokta), 2'ye çok yakın başlansa bile tahminler uzaklaşır. Puanlama: iterasyonlar 2, analiz 3. {{neden: Başlangıç değerini g dönüşümünde yerine koy ¦ Önceki tahmin x₁ değerini g dönüşümünde yerine koy ¦ Önceki tahmin x₂ değerini g dönüşümünde yerine koy ¦  ¦ Yakınsama ölçütü için g türevini ilk kökte değerlendir ¦ Türevin mutlak değeri birden küçük olduğundan kök çekicidir ¦ Türevi diğer kökte değerlendirerek yakınsama koşulunu sına}}
 > Aynı dönüşüm bir kökte yakınsayıp diğerinde ıraksayabilir.
 
 ? klasik
@@ -176,7 +176,7 @@ x² − 3x + 2 = 0 denkleminin kökleri 1 ve 2'dir. g(x) = (x² + 2)/3 ile sabit
 
 ? klasik
 e^(−x) − x = 0 denklemini değiştirilmiş sekant yöntemiyle x₀ = 1 ve δ = 0,01 kullanarak 2 iterasyonda çözünüz (6 ondalık).
-= xᵢ₊₁ = xᵢ − δxᵢ f(xᵢ)/[f(xᵢ + δxᵢ) − f(xᵢ)]. x₀ = 1: f(1) = −0,632121; f(1,01) = e^(−1,01) − 1,01 = −0,645781; fark −0,013660 ⇒ x₁ = 1 − 0,01·(−0,632121)/(−0,013709) = **0,537263**. x₁ için δx = 0,005373: aynı işlemle x₂ = **0,567010**. Gerçek kök 0,567143. Puanlama: formül 1, her iterasyon 2. {{neden: Değiştirilmiş sekant yineleme formülünü yaz ¦ Başlangıç noktasında fonksiyon değerini belirle ¦ Pertürbe edilmiş noktada fonksiyon değerini ve farkını belirle ¦ Değiştirilmiş sekant formülünü sırasıyla ilk iki adım için uygula}}
+= xᵢ₊₁ = xᵢ − δxᵢ f(xᵢ)/[f(xᵢ + δxᵢ) − f(xᵢ)]. x₀ = 1: f(1) = −0,632121; f(1,01) = e^(−1,01) − 1,01 = −0,645781; fark −0,013660 ⇒ x₁ = 1 − 0,01·(−0,632121)/(−0,013660) = **0,537263**. x₁ için δx = 0,005373: aynı işlemle x₂ = **0,567010**. Gerçek kök 0,567143. Puanlama: formül 1, her iterasyon 2. {{neden: Değiştirilmiş sekant yineleme formülünü yaz ¦ Başlangıç noktasında fonksiyon değerini belirle ¦ Pertürbe edilmiş noktada fonksiyon değerini ve farkını belirle ¦ Değiştirilmiş sekant formülünü sırasıyla ilk iki adım için uygula}}
 > δ, türev yaklaşımının doğruluğu ile yuvarlama hatası arasında denge kurularak seçilir.
 
 ? klasik

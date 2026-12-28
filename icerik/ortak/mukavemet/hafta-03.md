@@ -205,8 +205,8 @@ Bakır bir çubuk (A = 300 mm², E = 120 GPa, α = 17×10⁻⁶ /°C) ile çelik
 > Montaj (ön germe) gerilmeleri bu yolla hesaplanır.
 
 ? klasik
-Önceki problemdeki cıvata–manşon sistemi (somun çeyrek tur sıkılmış) daha sonra 60 °C ısıtılıyor (α_çelik = 12×10⁻⁶, α_Al = 23×10⁻⁶ /°C). Ek kuvveti bulup sıcaklık sonrası cıvata kuvvetini hesaplayınız.
-= Al manşon çeliğe göre daha çok genleşmek ister; serbest genleşme farkı: (23 − 12)×10⁻⁶·60·200 = **0,132 mm**. Bu fark, cıvatanın ek uzaması ile manşonun ek kısalmasıyla karşılanır ⇒ ek kuvvet ΔF = 0,132/1,2143×10⁻⁵ ≈ **10,9 kN** (cıvatada ek çekme, manşonda ek basma). Toplam cıvata kuvveti ≈ 30,9 + 10,9 = **41,8 kN** (σ_c ≈ 209 MPa). Puanlama: genleşme farkı 2, uygunluk 2, ΔF 2, toplam 1. {{neden: Genleşme farkını önceki sistem esnekliğine böl ¦ İlk montaj kuvvetine ısıl ek kuvveti ekle}}
+Çelik cıvata (A = 200 mm², E = 200 GPa) alüminyum manşonun (A = 400 mm², E = 70 GPa) içinden geçirilip sıkılmıştır; boylar L = 200 mm, cıvatadaki ön çekme kuvveti 30,9 kN'dur. Sistem daha sonra 60 °C ısıtılıyor (α_çelik = 12×10⁻⁶, α_Al = 23×10⁻⁶ /°C). Ek kuvveti bulup sıcaklık sonrası cıvata kuvvetini hesaplayınız.
+= Al manşon çeliğe göre daha çok genleşmek ister; serbest genleşme farkı: (23 − 12)×10⁻⁶·60·200 = **0,132 mm**. Bu fark, cıvatanın ek uzaması ile manşonun ek kısalmasıyla karşılanır ⇒ ek kuvvet ΔF = 0,132/1,2143×10⁻⁵ ≈ **10,9 kN** (cıvatada ek çekme, manşonda ek basma). Toplam cıvata kuvveti ≈ 30,9 + 10,9 = **41,8 kN** (σ_c ≈ 209 MPa). Puanlama: genleşme farkı 2, uygunluk 2, ΔF 2, toplam 1. {{neden: Genleşme farkını cıvata ve manşonun toplam esnekliğine böl ¦ İlk montaj kuvvetine ısıl ek kuvveti ekle}}
 > Isıtma, farklı α'lı birleştirmelerde ön gerilmeyi değiştirir.
 
 ? klasik

@@ -34,6 +34,7 @@ olarak raporlanmalı, kullanıcıya zarar verecek bir açık gizlenmemelidir.
 | **Apache 2.0** | İzin verici | MIT'e ek olarak patent hakkı verir, değişiklikleri belirtmek gerekir |
 | **GPL** | Copyleft (güçlü) | Türetilmiş yazılım **dağıtılırsa** kaynak kodu da GPL ile açılmalıdır |
 | **LGPL** | Zayıf copyleft | Kütüphane olarak bağlanınca uygulama kapalı kalabilir |
+| **AGPL** | Copyleft (en güçlü) | GPL gibidir; yazılım yalnızca ağ üzerinden hizmet olarak sunulsa bile değiştirilmiş kaynak kod kullanıcılara açılır |
 | **Tescilli** | Kapalı | Kullanım sözleşmesi (EULA) ile sınırlı haklar |
 | **Creative Commons** | İçerik (metin, görsel) | BY (atıf), SA (aynı lisans), NC (ticari olmayan), ND (değiştirme yok) |
 

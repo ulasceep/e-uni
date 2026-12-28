@@ -222,9 +222,9 @@ Aynı sözel tanım için Mealy ve Moore tasarımları farklı zamanlarda çık�
 > Örtüşme: S4'ün son 1'i yeni dizinin ilk biti olur.
 
 ? klasik
-"1001" Moore sezicisine (yukarıdaki tablo) 1001001 dizisi uygulanıyor (başlangıç S0). Durum dizisini ve çıkışları bulunuz; kaç sezim yapıldığını belirtiniz.
+Örtüşmeli "1001" Moore sezicisi: S0 (0 ⇒ S0, 1 ⇒ S1), S1 (0 ⇒ S2, 1 ⇒ S1), S2 (0 ⇒ S3, 1 ⇒ S1), S3 (0 ⇒ S0, 1 ⇒ S4), S4 (y = 1; 0 ⇒ S2, 1 ⇒ S1). 1001001 dizisi uygulanıyor (başlangıç S0). Durum dizisini ve çıkışları bulunuz; kaç sezim yapıldığını belirtiniz.
 = 1: S0 → S1; 0: S1 → S2; 0: S2 → S3; 1: S3 → S4 (y = 1); 0: S4 → S2; 0: S2 → S3; 1: S3 → S4 (y = 1). Durumlar: S1, S2, S3, S4, S2, S3, S4; çıkışlar (durumlara göre): 0, 0, 0, 1, 0, 0, 1. İki sezim yapılmıştır (örtüşmeli). Puanlama: durum dizisi 6, çıkışlar 2, sezim sayısı 2. {{neden: Giriş bitlerini sırayla durum tablosundan izleyerek geçişleri yaz ¦ Son giriş bitiyle S4 durumuna ulaşılıp ikinci sezim gerçekleşir}}
-> Örtüşmesiz tasarımda da bu dizide iki sezim olurdu; "1001001"de ortak bit 4. bittir.
+> Örtüşmesiz tasarımda yalnızca bir sezim olurdu; çünkü iki "1001" 4. bitteki 1'i ortak kullanır.
 
 ? klasik
 Sırası 0 → 2 → 3 → 1 → 0 olan 2 bitlik bir sayıcıyı JK flip-floplarla tasarlayınız ve bu sayıcının hangi koda karşılık geldiğini yorumlayınız.

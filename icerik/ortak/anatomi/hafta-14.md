@@ -177,7 +177,7 @@ Kokleanın tepe (apeks) bölümündeki tüy hücreleri yüksek frekanslı (ince)
 > Kokleanın tabanı (oval pencereye yakın bölüm) yüksek frekanslı sesleri, tepesi ise düşük frekanslı (kalın) sesleri algılar.
 
 ? coktan
-Yatağa bağımlı bir hastanın Braden puanları şöyledir: duyusal algılama 3, nem 2, aktivite 3, hareket 2, beslenme 3, sürtünme-makaslama 1. Hastanın toplam puanı ve risk düzeyi hangisidir?
+Hareketi kısıtlı, ancak ara sıra yürüyebilen bir hastanın Braden puanları şöyledir: duyusal algılama 3, nem 2, aktivite 3, hareket 2, beslenme 3, sürtünme-makaslama 1. Hastanın toplam puanı ve risk düzeyi hangisidir?
 - 12 puan, yüksek risk
 * 14 puan, orta risk
 - 16 puan, hafif risk

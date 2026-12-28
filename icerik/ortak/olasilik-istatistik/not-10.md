@@ -18,8 +18,8 @@ yöntemini** öğreniyoruz.
   - **S² = Σ(xᵢ − x̄)²/(n − 1) σ² için yansızdır**; n'e bölünen σ̂² = ((n − 1)/n)S² yanlıdır (E = (n − 1)σ²/n). {{neden: -}}
 - **Etkinlik**: yansızlar arasında varyansı küçük olan tercih edilir.
   Örnek: X̄ (Var = σ²/n) ile (X₁ + Xₙ)/2 (Var = σ²/2) ikisi de yansız; n > 2 için X̄ daha etkindir. {{neden:  ¦ Yansız tahmin edicilerden varyansı daha küçük olan daha etkindir}}
-- **Ortalama kare hata**: **OKH(θ̂) = E[(θ̂ − θ)²] = Var(θ̂) + Yan²**. Biraz yanlı ama çok küçük varyanslı bir tahmin edici {{neden: Kare hata beklentisini varyans ve yanın karesi toplamına ayır}}
-  daha küçük OKH verebilir.
+- **Ortalama kare hata**: **OKH(θ̂) = E[(θ̂ − θ)²] = Var(θ̂) + Yan²**. Biraz yanlı ama çok küçük varyanslı bir tahmin edici
+  daha küçük OKH verebilir. {{neden: Kare hata beklentisini varyans ve yanın karesi toplamına ayır}}
 - **Tutarlılık**: n → ∞ iken θ̂ → θ (ör. Var → 0 olan yansız tahmin ediciler).
 
 ## 3. Momentler yöntemi

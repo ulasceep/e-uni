@@ -51,7 +51,8 @@ Gerekçe: F = (A + B)(C + D) = ((A + B)' + (C + D)')'. {{neden: Çift tümleme v
 ## 5. Diğer iki seviyeli biçimler
 
 - AND-OR (SOP) = NAND-NAND. OR-AND (POS) = NOR-NOR. {{neden: İki seviyeli SOP devresi doğrudan NAND kapılarıyla eşdeğer kurulur ¦ İki seviyeli POS devresi doğrudan NOR kapılarıyla eşdeğer kurulur}}
-- **NOR-OR, NAND-AND** (dejenere olmayan diğer biçimler): AND-OR-INVERT (AOI): F = (AB + CD)' — F' SOP'si ile kurulur.
+- **AND-NOR, NAND-AND** ⇒ AND-OR-INVERT (AOI): F = (AB + CD)' — F' SOP'si ile kurulur. {{neden: -}}
+- **OR-NAND, NOR-OR** ⇒ OR-AND-INVERT (OAI): F = ((A + B)(C + D))' — F' POS'u ile kurulur. {{neden: -}}
 
 ## 6. Çok seviyeli devrelerin dönüştürülmesi
 
@@ -62,14 +63,14 @@ Yöntem (NAND için):
 **Örnek**: F = A(CD + B) + BC'. {{neden: -}}
 - Seviyeler: AND(C, D) → OR(·, B) → AND(A, ·) → OR(·, BC').
 - N1 = (CD)'. OR seviyesi "kabarcıklı OR" olarak NAND olur; diğer girişi B olan bu NAND'a **B'** girilir:
-  N2 = (N1 · B')' = CD + B. {{neden: De Morgan kuralıyla ara NAND çıkışının toplam terimine eşitliğini göster}}
+  N2 = (N1 · B')' = CD + B.
 - N3 = (A · N2)'. N4 = (B · C')'. Çıkış: F = (N3 · N4)' = A(CD + B) + BC'. {{neden: Üst daldaki çarpımı bir NAND kapısıyla üret ¦ Alt daldaki çarpımı ayrı bir NAND kapısıyla üret ¦ İki ara NAND çıkışını son NAND ile birleştirip De Morgan'la doğrula}}
 - Toplam **5 NAND** (B' ve C' hazır kabul edilirse). Doğruluk tablosuyla 16 girişin hepsinde orijinal devreyle aynı çıkış verir.
 
 ## 7. XOR ve eşlik devreleri
 
 - XOR 4 NAND ile: G1 = (AB)', G2 = (A G1)', G3 = (B G1)', F = (G2 G3)' = A ⊕ B.
-- 3 bit tek eşlik üretici: P = A ⊕ B ⊕ C; alıcıda C = A ⊕ B ⊕ C ⊕ P (C = 1 ⇒ hata). {{neden:  ¦ Veri bitleri ile eşlik bitini XOR'layarak tek bitlik hatayı yakala}}
+- 3 bit çift eşlik üretici: P = A ⊕ B ⊕ C (toplam 1 sayısı çift olur); alıcıda E = A ⊕ B ⊕ C ⊕ P (E = 1 ⇒ hata). Tek eşlik için P = (A ⊕ B ⊕ C)'. {{neden: Veri bitleri ile eşlik bitini XOR'layarak tek bitlik hatayı yakala ¦ Çift eşlik bitinin tümleyenini al}}
 - XOR'un K-map'i dama tahtası desenlidir; SOP ile pahalı, XOR kapısıyla ucuzdur.
 
 ## Sınavda nasıl çıkar?

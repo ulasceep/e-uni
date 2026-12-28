@@ -227,7 +227,7 @@ Bir blok 10 m/s ile μₖ = 0,2 olan yatay yüzeyde kaydıktan sonra k = 1000 N/
 > ½v₂² = ½v₁² − μₖ g d = 50 − 18 = 32 ⇒ v₂ = 8 m/s (kütleden bağımsız). {{neden: İş-enerji teoreminde kütleyi sadeleştirerek sürtünme kaybını çıkar ¦ Denklemden v₂ hızını çek}}
 
 ? coktan
-Kütlesi 0,1 kg olan bir bilye k = 400 N/m'lik bir yayla 5 cm sıkıştırılarak sürtünmesiz bir ilmek (loop) rayına fırlatılıyor. Bilye kaç m yüksekliğe çıkabilir? (g = 10 m/s²)
+Kütlesi 0,1 kg olan bir bilye k = 400 N/m'lik bir yayla 5 cm sıkıştırılarak sürtünmesiz, eğik bir raya fırlatılıyor. Bilye kaç m yüksekliğe çıkabilir? (g = 10 m/s²)
 - 0,25 m
 - 1 m
 * 0,5 m

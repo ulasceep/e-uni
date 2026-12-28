@@ -30,7 +30,7 @@ Hastaya yalnızca "sağlıklı beslenin" demek yetmez; hangi alışkanlığın n
 
 Sık karıştırılan iki kavramı yan yana koyalım: **Kırmızı et** sığır, dana, kuzu gibi memelilerin taze kas etidir; **işlenmiş et** ise tuzlama, kürleme (nitrit/nitrat tuzlarıyla koruma), tütsüleme veya koruyucu ekleme işleminden geçirilmiş ettir (sucuk, salam, sosis, pastırma, jambon).
 
-IARC, **işlenmiş etleri Grup 1 (kesin kanserojen)**, **kırmızı eti Grup 2A (olası kanserojen)** sınıfında değerlendirir. Aşırı tüketimleri özellikle **kolorektal kanser (kalın bağırsak ve rektum kanseri)** riskini artırır:
+IARC, **işlenmiş etleri Grup 1 (kesin kanserojen)**, **kırmızı eti Grup 2A (muhtemel kanserojen)** sınıfında değerlendirir. Aşırı tüketimleri özellikle **kolorektal kanser (kalın bağırsak ve rektum kanseri)** riskini artırır:
 
 1. **Nitrozamin oluşumu:** İşlenmiş etlere eklenen nitrit ve nitratlar sindirim kanalında kanserojen **N-nitrozo bileşiklerine (nitrozamin)** dönüşebilir.
 2. **Hem demiri:** Kırmızı etteki hem demiri bağırsakta oksidatif stresi ve N-nitrozo oluşumunu artırarak DNA hasarına zemin hazırlar.
@@ -290,7 +290,7 @@ Hemşire ayrıca kanıtlanmamış kanser diyetlerine karşı hastayı bilimsel b
 ## Özet
 
 - Kanser başlama, gelişme (promosyon) ve yaygınlaşma aşamalarından oluşur; beslenme bu süreçte risk artırıcı veya koruyucu rol oynar.
-- IARC'ye göre **işlenmiş et, alkol ve aflatoksin** Grup 1 kesin kanserojen, **kırmızı et** Grup 2A olası kanserojendir; obezite ve >5 g/gün tuz da başlıca risklerdir.
+- IARC'ye göre **işlenmiş et, alkol ve aflatoksin** Grup 1 kesin kanserojen, **kırmızı et** Grup 2A muhtemel kanserojendir; obezite ve >5 g/gün tuz da başlıca risklerdir.
 - Korunmada sağlıklı ağırlık, haftada ≥150 dk hareket, günde ≥400 g sebze-meyve, ≥25–30 g posa, kırmızı ette ≤350–500 g/hafta sınırı, işlenmiş et ve alkolden kaçınma esastır.
 - **Kanser kaşeksisi** iltihaba bağlı ilerleyici kas kaybıdır; 6 ayda >%5 kayıp VEYA BKİ <20 kg/m² ile >%2 kayıp VEYA sarkopeni ile >%2 kayıp tanı koydurur.
 - Bulantı-kusma, oral mukozit, disguzi, kserostomi, iştahsızlık, ishal ve kabızlık belirtiye özgü beslenme ve bakım girişimleriyle yönetilir.

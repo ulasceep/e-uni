@@ -31,7 +31,7 @@ Yüzeyden h yükseklikte: **g(h) = GM/(R + h)² = g₀ · R²/(R + h)²** {{nede
 | Yükseklik | g (m/s²) |
 |---|---|
 | Deniz seviyesi | 9,81 |
-| Everest (8,8 km) | ≈ 9,77 |
+| Everest (8,8 km) | ≈ 9,78 |
 | Uzay istasyonu (400 km) | ≈ 8,7 |
 | h = R (12 740 km merkezden) | ≈ 2,45 |
 

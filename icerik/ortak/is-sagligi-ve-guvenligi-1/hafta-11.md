@@ -230,7 +230,7 @@ Uluslararası Kanser Araştırma Ajansı (IARC), sirkadiyen ritmi bozan gece var
 * 10
 - 12
 - 16
-> Doğum öncesi sekiz haftalık süreye çoğul gebelikte iki hafta eklenir; doğum sonrası süre sekiz haftadır.
+> Doğum öncesi sekiz haftalık süreye çoğul gebelikte iki hafta eklenir; doğum sonrası süre on altı haftadır.
 
 ? dy
 Biyolojik etkenlere karşı korunmada kişisel koruyucu donanım kullanıldığında güvenlikli tıbbi alet ve biyogüvenlik kabini gibi mühendislik önlemlerine gerek kalmaz.

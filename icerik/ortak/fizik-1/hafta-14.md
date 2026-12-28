@@ -275,7 +275,7 @@ Fiziksel sarkacın periyodu, aynı kütle merkezi uzaklığına sahip basit sark
 ? klasik
 Yarıçapı 0,2 m olan düzgün bir disk kenarındaki bir noktadan asılıp küçük salınımlar yapıyor. Asılma noktasına göre eylemsizlik momentini paralel eksen teoremiyle bulup periyodu ve eşdeğer basit sarkaç uzunluğunu hesaplayınız (g = 9,8 m/s²).
 = I = ½mR² + mR² = 1,5mR². T = 2π√(I/(mgR)) = 2π√(1,5R/g) = 2π√(0,3/9,8) ≈ 1,10 s. L_eş = I/(mR) = 1,5R = 0,3 m. Puanlama: paralel eksen 3, T 4, L_eş 3. {{neden: Kenar noktasına göre eylemsizlik momenti için paralel eksen teoremini uygula ¦ Fiziksel sarkaç periyodunu ve eşdeğer basit sarkaç uzunluğunu yaz}}
-> Paralel eksen teoremi (10. hafta) fiziksel sarkaç problemlerinde sıkça gerekir.
+> Paralel eksen teoremi (9. hafta) fiziksel sarkaç problemlerinde sıkça gerekir.
 
 ? klasik
 1 m'lik bir basit sarkaç bir asansörde bulunuyor (g = 9,8 m/s²). Asansör (a) 2,2 m/s² ile yukarı hızlanırken, (b) 2,2 m/s² ile aşağı hızlanırken, (c) serbest düşerken periyotları bulunuz.

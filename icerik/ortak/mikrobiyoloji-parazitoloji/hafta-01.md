@@ -121,7 +121,7 @@ Koch postülalarına göre hastadan izole edilen mikroorganizma için bir sonrak
 
 ? coktan
 Aşağıdakilerden hangisi Koch postülalarının sınırlılıklarına örnek değildir?
-- Mycobacterium leprae'nın yapay besiyerinde üretilememesi
+- Mycobacterium leprae'nin yapay besiyerinde üretilememesi
 - Sağlıklı burun taşıyıcılarında Staphylococcus aureus bulunması
 - Pnömoninin birden çok etken tarafından oluşturulabilmesi
 * Bacillus anthracis'in saf kültürde üretilip hayvanda şarbon oluşturması

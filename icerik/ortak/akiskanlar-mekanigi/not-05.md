@@ -54,7 +54,7 @@ kapağın üst (iç bükey) tarafındadır.
 Çapı 2 m, boyu 1 m olan bir silindir, bir tarafında silindirin tepesine kadar su olacak biçimde yatay duruyor.
 Islanan yüzey yarım silindirdir.
 - F_H: düşey izdüşüm 2 m × 1 m, ağırlık merkezi 1 m derinde ⇒ F_H = 9810·1·2 = **19,6 kN**. {{neden:  ¦ İzdüşüm alanını ağırlık merkezi basıncıyla çarp}}
-- F_V: alt çeyrekte su yüzeyin üstünde, üst çeyrekte yüzeyin altında. Net etki yarım dairelik hacmin ağırlığı kadar yukarı yönlü kuvvettir:
+- F_V: alt çeyrekte su yüzeyin altındadır (yukarı iter), üst çeyrekte yüzeyin üstündedir (aşağı iter). Net etki yarım dairelik hacmin ağırlığı kadar yukarı yönlü kuvvettir:
   F_V = 9810·(π·1²/2)·1 ≈ **15,4 kN** (yukarı).
 
 ## 2. Kaldırma kuvveti ve Arşimet ilkesi

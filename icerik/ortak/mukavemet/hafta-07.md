@@ -162,7 +162,7 @@ Bir çelik kirişte (E = 200 GPa) en dış lifte gerinim ölçer 3×10⁻⁴ şe
 
 ? klasik
 200 mm × 300 mm I profilin başlıkları 200 × 20 mm, gövdesi 10 × 260 mm'dir. Atalet momentini ve kesit modülünü bulunuz; 150 kN·m momentte en büyük gerilmeyi hesaplayınız.
-= Çıkarma yöntemi: I = (200·300³ − 190·260³)/12 = (1,8×10¹⁰ − 3,339×10⁹)/12 ≈ **1,717×10⁸ mm⁴**. S = I/150 ≈ **1,145×10⁶ mm³**. σ = 150×10⁶/1,145×10⁶ ≈ **131 MPa**. Alan = 2·4000 + 2600 = 6600 mm². Puanlama: yöntem 2, I 2, S 1, σ 2. {{neden: Dış dikdörtgenin atalet momentinden iki yan boşluğu çıkar ¦ Atalet momentini yarı yüksekliğe bölerek kesit modülünü bul ¦ Momenti kesit modülüne bölerek en büyük eğilme gerilmesini bul ¦ İki başlık ve gövdenin alanlarını topla}}
+= Çıkarma yöntemi: I = (200·300³ − 190·260³)/12 = (5,4×10⁹ − 3,339×10⁹)/12 ≈ **1,717×10⁸ mm⁴**. S = I/150 ≈ **1,145×10⁶ mm³**. σ = 150×10⁶/1,145×10⁶ ≈ **131 MPa**. Alan = 2·4000 + 2600 = 10 600 mm². Puanlama: yöntem 2, I 2, S 1, σ 2. {{neden: Dış dikdörtgenin atalet momentinden iki yan boşluğu çıkar ¦ Atalet momentini yarı yüksekliğe bölerek kesit modülünü bul ¦ Momenti kesit modülüne bölerek en büyük eğilme gerilmesini bul ¦ İki başlık ve gövdenin alanlarını topla}}
 > Dış dikdörtgenden boşluk dikdörtgeni çıkarmak hızlı bir yoldur.
 
 ## zor
@@ -215,8 +215,8 @@ Dikdörtgen kesitli bir kiriş elastik–mükemmel plastik malzemedendir (σ_y).
 > Plastik tasarım bu ek kapasiteyi kullanır.
 
 ? klasik
-200 mm × 300 mm I profilin (başlık 200 × 20, gövde 10 × 260) kesit modülünü aynı alanlı (6600 mm²) kare kesitle ve yüksekliği 300 mm olan aynı alanlı dikdörtgenle karşılaştırınız.
-= I profil: S ≈ **1,145×10⁶ mm³**. Kare: a = √6600 ≈ 81,2 mm ⇒ S = a³/6 ≈ **8,93×10⁴ mm³** (≈ 1/12,8). Dikdörtgen h = 300: b = 22 mm ⇒ S = 22·300²/6 = **3,30×10⁵ mm³** (≈ 1/3,5). Sonuç: aynı malzeme miktarıyla I profil kareden ~13 kat, ince dikdörtgenden ~3,5 kat daha yüksek eğilme kapasitesi sağlar; ince dikdörtgen ise yanal burkulmaya çok açıktır. Puanlama: üç S 3×2, yorum 1. {{neden: I profilin atalet momentini yarı yüksekliğe bölerek kesit modülünü bul ¦ Aynı alana sahip kare kesitin kenar uzunluğunu karekökten bul ¦ Kare kesit modülü formülünü uygula ve I profille oranla ¦ Verilen alanı yüksekliğe bölerek dikdörtgenin genişliğini bul ¦ Dikdörtgen kesit modülü formülünü uygula ve I profille oranla}}
+200 mm × 300 mm I profilin (başlık 200 × 20, gövde 10 × 260) kesit modülünü aynı alanlı (10 600 mm²) kare kesitle ve yüksekliği 300 mm olan aynı alanlı dikdörtgenle karşılaştırınız.
+= I profil: S ≈ **1,145×10⁶ mm³**. Kare: a = √10 600 ≈ 103 mm ⇒ S = a³/6 ≈ **1,82×10⁵ mm³** (≈ 1/6,3). Dikdörtgen h = 300: b ≈ 35,3 mm ⇒ S = 35,3·300²/6 ≈ **5,30×10⁵ mm³** (≈ 1/2,2). Sonuç: aynı malzeme miktarıyla I profil kareden ~6 kat, ince dikdörtgenden ~2 kat daha yüksek eğilme kapasitesi sağlar; ince dikdörtgen ise yanal burkulmaya çok açıktır. Puanlama: üç S 3×2, yorum 1. {{neden: I profilin atalet momentini yarı yüksekliğe bölerek kesit modülünü bul ¦ Aynı alana sahip kare kesitin kenar uzunluğunu karekökten bul ¦ Kare kesit modülü formülünü uygula ve I profille oranla ¦ Verilen alanı yüksekliğe bölerek dikdörtgenin genişliğini bul ¦ Dikdörtgen kesit modülü formülünü uygula ve I profille oranla}}
 > Kesit biçimi, eğilmede malzeme miktarından daha etkilidir.
 
 ? klasik

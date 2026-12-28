@@ -228,7 +228,7 @@ K_Ic = 60 MPa√m olan bir çelik levhada 1 mm'lik kenar çatlağı vardır (Y =
 > Kritik çatlak boyu σ_c = σ_y için a ≈ (1/π)(60/(1,12·800))² ≈ 1,4 mm'dir. {{neden: Kırılma gerilmesini akma dayanımına eşitleyip kritik çatlak boyunu çek}}
 
 ? klasik
-Bir levhada 3 mm'lik merkez çatlağı (a = 3 mm, Y = 1) varken 300 MPa gerilme uygulanmaktadır. Gerilme şiddet çarpanını bulunuz. Malzeme olarak K_Ic = 24 MPa√m'lik Al alaşımı mı, K_Ic = 50 MPa√m'lik çelik mi kullanılmalıdır?
+Bir levhada yarı boyu a = 3 mm olan bir merkez çatlağı (Y = 1) varken 300 MPa gerilme uygulanmaktadır. Gerilme şiddet çarpanını bulunuz. Malzeme olarak K_Ic = 24 MPa√m'lik Al alaşımı mı, K_Ic = 50 MPa√m'lik çelik mi kullanılmalıdır?
 = K = Yσ√(πa) = 300·√(π·0,003) ≈ **29,1 MPa√m**. Al alaşımında K > K_Ic (24) ⇒ **kırılır**. Çelikte K < K_Ic (50) ⇒ **kırılmaz**, güvenlik oranı 50/29,1 ≈ 1,7. Çelik seçilmelidir (akma dayanımının da 300 MPa'dan büyük olması koşuluyla). Puanlama: K hesabı 3, iki karşılaştırma 2×1,5, seçim 1. {{neden: Çatlak boyunu metreye çevirip gerilme şiddet çarpanını yaz ¦ Hesaplanan K değerini Al alaşımının tokluğuyla karşılaştır ¦  ¦ Hesaplanan K değerini çeliğin kırılma tokluğuyla karşılaştır ¦ Çeliğin kırılma tokluğunu K'ya bölerek güvenlik oranını bul}}
 > Hafiflik gerekirse çatlak boyu muayeneyle sınırlandırılmalıdır.
 

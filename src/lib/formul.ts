@@ -519,8 +519,9 @@ export function isaretle(metin: string): { s: string; kodlar: string[] } {
   const kodlar: string[] = [];
   const s = metin
     .replace(/`([^`]+)`/g, (_, k: string) => String.fromCharCode(KOD_BAS + kodlar.push(k) - 1))
-    .replace(/\*\*([^*]+)\*\*/g, "\ue000$1\ue001")
-    .replace(/(?<![\p{L}\d)\]])\*([^*\s][^*]*)\*(?![\p{L}\d(])/gu, "\ue002$1\ue003");
+    // Kalın yazının içinde *italik* olabilir; boşluğa bitişik yıldız (2 ** 9, a * b) işaret sayılmaz
+    .replace(/\*\*(?=\S)((?:[^*]|\*(?!\*)|\*(?=\*\*(?!\*)))+?)(?<=\S)\*\*(?!\*)/g, "\ue000$1\ue001")
+    .replace(/(?<![\p{L}\d)\]])\*([^*\s]|[^*\s][^*]*[^*\s])\*(?![\p{L}\d(])/gu, "\ue002$1\ue003");
   return { s, kodlar };
 }
 

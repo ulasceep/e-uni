@@ -266,9 +266,9 @@ X ve Y için Var(X) = 4, Var(Y) = 9, Cov(X, Y) = 2'dir. (a) ρ(X, Y)'yi, (b) Var
 > Var(aX + bY) = a²Var X + b²Var Y + 2ab Cov(X, Y). {{neden: Doğrusal bileşimin genel varyans formülünü yaz}}
 
 ? klasik
-5 bileşenin ömürleri (saat) 120, 80, 200, 150, 50'dir. Ömrün üstel dağıldığı varsayılıyor (f(t) = λe^(−λt)). λ'nın en yüksek olabilirlik kestiricisini türetip hesaplayınız ve 100 saatten uzun çalışma olasılığını tahmin ediniz.
+5 bileşenin ömürleri (saat) 120, 80, 200, 150, 50'dir. Ömrün üstel dağıldığı varsayılıyor (f(t) = λe^(−λt)). λ'nın en çok olabilirlik kestiricisini türetip hesaplayınız ve 100 saatten uzun çalışma olasılığını tahmin ediniz.
 = L(λ) = λⁿe^(−λΣtᵢ) ⇒ ln L = n ln λ − λΣtᵢ. d/dλ: n/λ − Σtᵢ = 0 ⇒ λ̂ = n/Σtᵢ = 1/t̄. Σt = 600 ⇒ λ̂ = 5/600 ≈ 0,00833 /saat (ortalama 120 saat). P(T > 100) ≈ e^(−100/120) ≈ 0,435. Puanlama: olabilirlik 3, türev 3, λ̂ 2, olasılık 2. {{neden: Bağımsız üstel yoğunlukları çarparak olabilirlik fonksiyonunu kur ¦ Log-olabilirlik fonksiyonunun λ parametresine göre türevini sıfırla ¦ Denklemden λ kestiricisini çek ¦ Verilen bileşen ömürlerini topla ¦ Kestirici formülünde gözlem sayısı ve toplamı yerine koy ¦ Üstel dağılım sağkalım fonksiyonunu uygula}}
-> EYO'nun değişmezlik özelliği: g(λ̂), g(λ)'nın EYO'sudur.
+> EÇO'nun (en çok olabilirlik) değişmezlik özelliği: g(λ̂), g(λ)'nın EÇO'sudur.
 
 ## orta
 

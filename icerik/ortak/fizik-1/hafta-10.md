@@ -12,13 +12,13 @@ Menteşeden 0,8 m uzaktaki kapı koluna kapıya dik 50 N kuvvet uygulanıyor. To
 > τ = rF = 0,8 · 50 = 40 N·m. {{neden: Dik kuvvet için tork formülünü uygula}}
 
 ? coktan
-Aynı kuvvet (50 N) kapıyla 30° açı yapacak şekilde uygulanırsa tork nedir?
+Menteşeden 0,8 m uzaktaki kapı koluna, kapıyla 30° açı yapan 50 N'luk kuvvet uygulanıyor. Torkun büyüklüğü nedir?
 * 20 N·m
 - 40 N·m
 - 34,6 N·m
 - 0
 - 80 N·m
-> τ = rF sin 30° = 40 · 0,5 = 20 N·m. {{neden: Açılı kuvvet için sinüslü tork formülünü uygula}}
+> τ = rF sin 30° = 0,8 · 50 · 0,5 = 20 N·m. {{neden: Açılı kuvvet için sinüslü tork formülünü uygula}}
 
 ? coktan
 Dönme için Newton'un ikinci yasası hangisidir?
@@ -117,13 +117,13 @@ Kütlesi 2 kg olan dolu disk makaraya sarılı ipin ucunda 1 kg kütle asılı. 
 > a = mg/(m + ½M) = 10/2 = 5 m/s². {{neden: Asılı kütle ve disk makara sistemi için ivme formülünü uygula}}
 
 ? coktan
-Aynı sistemde ipteki gerilme nedir?
+Kütlesi 2 kg olan dolu disk biçiminde, ekseni sabit bir makaraya sarılı ipin ucunda 1 kg'lık kütle asılı. Sistem serbest bırakıldığında ipteki gerilme nedir? (g = 10 m/s²)
 - 10 N
 - 2,5 N
 * 5 N
 - 1 N
 - 7,5 N
-> mg − T = ma ⇒ T = 10 − 5 = 5 N (ya da T = ½Ma = 5 N). {{neden: Asılı kütle için Newton'un ikinci yasasını yaz ¦ Bulunan ivmeyi yerine koyarak T gerilmesini çek}}
+> a = mg/(m + ½M) = 10/2 = 5 m/s². mg − T = ma ⇒ T = 10 − 5 = 5 N (ya da T = ½Ma = 5 N). {{neden: Ağırlığı kütle ile diskin etkin kütlesinin toplamına böl ¦ Asılı kütle için Newton'un ikinci yasasını yaz ¦ Bulunan ivmeyi yerine koyarak T gerilmesini çek}}
 
 ? coktan
 Aynı yükseklikten kaymadan yuvarlanarak inen dolu küre, dolu silindir ve halkadan hangisi tabana önce ulaşır?
@@ -137,7 +137,7 @@ Aynı yükseklikten kaymadan yuvarlanarak inen dolu küre, dolu silindir ve halk
 ? coktan
 1,8 m yüksekliğindeki bir eğik düzlemden kaymadan yuvarlanan dolu silindirin tabandaki hızı nedir? (g = 10 m/s²)
 - 6 m/s
-- √36 = 6 m/s
+- √27 ≈ 5,2 m/s
 - √18 ≈ 4,2 m/s
 - √12 ≈ 3,5 m/s
 * √24 ≈ 4,9 m/s

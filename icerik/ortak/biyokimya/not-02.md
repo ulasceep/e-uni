@@ -90,7 +90,7 @@ Glisin asidik ortamdan başlanarak bazla titre edildiğinde eğride iki **düzl�
 **İzoelektrik nokta (pI)**: aminoasidin (veya proteinin) **net yükünün sıfır** olduğu pH'tır. Bu pH'ta molekül elektrik alanında hareket etmez.
 
 - Yan zinciri iyonlaşmayan aminoasitlerde: **pI = (pK₁ + pK₂) / 2**.
-  Glisin: (2,34 + 9,60) / 2 = **5,97**.
+  Glisin: (2,34 + 9,60) / 2 = **5,97**. {{neden: -}}
 - **Asidik aminoasitlerde** pI, iki asidik grubun (α-karboksil ve yan zincir karboksili) pKa ortalamasıdır.
   Aspartat: (1,88 + 3,65) / 2 ≈ **2,77**. Glutamat: (2,19 + 4,25) / 2 = **3,22**. {{neden: Asidik aminoasit için iki asidik pKa değerinin ortalamasını al ¦ Asidik aminoasit için iki asidik pKa değerinin ortalamasını al}}
 - **Bazik aminoasitlerde** pI, iki bazik grubun (α-amino ve yan zincir) pKa ortalamasıdır.

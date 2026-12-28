@@ -167,7 +167,7 @@ Risklerden korunma ilkelerini 6331 sayılı Kanun'daki sırasıyla yazınız.
 
 ? klasik
 Çalışanların İSG eğitiminde ele alınan dört ana konu grubunu yazınız ve her gruptan iki örnek veriniz.
-= Genel konular: çalışma mevzuatı, yasal hak ve sorumluluklar, işyeri temizliği ve düzeni, kaza ve meslek hastalığının hukuki sonuçları. Sağlık konuları: meslek hastalıklarının sebepleri, korunma prensipleri, biyolojik ve psikososyal riskler, ilk yardım, tütün zararları. Teknik konular: kimyasal, fiziksel, ergonomik riskler, elle taşıma, yangın, iş ekipmanı, elektrik, güvenlik işaretleri, KKD, tahliye. Diğer konular: işyerine ve işe özgü riskler. Puanlama: her grup ve örnekleri 1,5.
+= Genel konular: çalışma mevzuatı, yasal hak ve sorumluluklar, işyeri temizliği ve düzeni, kaza ve meslek hastalığının hukuki sonuçları. Sağlık konuları: meslek hastalıklarının sebepleri, korunma prensipleri, biyolojik ve psikososyal riskler, ilk yardım, tütün zararları. Teknik konular: kimyasal, fiziksel, ergonomik riskler, elle taşıma, yangın, iş ekipmanı, elektrik, güvenlik işaretleri, KKD, tahliye. İşe ve işyerine özgü riskler: yapılan işin ve işyerinin kendi tehlikeleri. Puanlama: her grup ve örnekleri 1,5.
 > Asgari eğitim süresi tehlike sınıfına göre belirlenir.
 
 ? klasik

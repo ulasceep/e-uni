@@ -113,7 +113,7 @@ Pulmoner ve bronşiyal dolaşımı karşılaştırınız.
 ## orta
 
 ? coktan
-Yutulan yabancı cisimlerin çoğunlukla sağ ana bronşa gitmesinin nedeni hangisidir?
+Solunum yoluna kaçan (aspire edilen) yabancı cisimlerin çoğunlukla sağ ana bronşa gitmesinin nedeni hangisidir?
 - Sağ ana bronşun daha uzun ve dar olması
 * Sağ ana bronşun daha kısa, geniş ve dik olması
 - Sol ana bronşun kıkırdak içermemesi

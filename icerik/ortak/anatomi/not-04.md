@@ -6,7 +6,7 @@ Vücut ağırlığının önemli bir kısmını oluşturan kaslar; hareket, duru
 
 | Özellik | İskelet kası | Kalp kası | Düz kas |
 |---|---|---|---|
-| Bulunduğu yer | Kemiklere tutunur; dil, farinksin üst kısmı, özofagusun üst kısmı | Yalnızca kalp duvarı (miyokard) | İç organların ve damarların duvarı, gözde iris, deride kılı dikleştiren kaslar |
+| Bulunduğu yer | Kemiklere tutunur; dil, farinks, özofagusun üst kısmı | Yalnızca kalp duvarı (miyokard) | İç organların ve damarların duvarı, gözde iris, deride kılı dikleştiren kaslar |
 | Hücre biçimi | Uzun, silindirik lifler | Dallanan, kısa hücreler | İğ biçimli hücreler |
 | Çekirdek | Çok sayıda, kenarda | Bir veya iki, ortada | Tek, ortada |
 | Enine çizgilenme | Var | Var | Yok |

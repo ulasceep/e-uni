@@ -15,7 +15,7 @@ tavlanmasını (toparlanma, yeniden kristalleşme, tane büyümesi) inceliyoruz.
 - **Kayma**: dislokasyon, bağları teker teker kopararak ilerler (halının kırışığını iterek kaydırmaya benzer). Bütün bir
   düzlemi aynı anda kaydırmak çok daha büyük gerilme gerektirirdi; dislokasyonlar bu yüzden metalleri "kolay" şekillendirir.
 - **Dislokasyon yoğunluğu**: birim hacimdeki toplam dislokasyon çizgi uzunluğu (mm/mm³ = mm⁻²). Tavlanmış metallerde
-  ~10³–10⁵ mm⁻², ağır soğuk işlenmişte 10⁹–10¹⁰ mm⁻².
+  ~10⁴–10⁶ mm⁻² (10¹⁰–10¹² m⁻²), ağır soğuk işlenmişte 10⁸–10¹⁰ mm⁻² (10¹⁴–10¹⁶ m⁻²).
 - **Gerilme alanları**: kenar dislokasyonunun fazladan düzlem tarafında basma, öbür tarafında çekme bölgesi vardır.
   Dislokasyonlar bu alanlarla birbirini iter ya da çeker; pekleşmenin temeli budur.
 
@@ -86,7 +86,7 @@ Soğuk işlenmiş metal yüksek iç enerjili, sert ve az sünektir. Tavlama ile 
    (T_m = 1358 K) için 0,4·T_m ≈ 543 K ≈ 270 °C.
 3. **Tane büyümesi**: daha yüksek sıcaklık ya da uzun sürede büyük taneler küçükleri yutar (tane sınırı enerjisi azalır):
    **dⁿ − d₀ⁿ = K·t** (n çoğu zaman ≈ 2). Örnek: d₀ = 10 µm, 1 saatte d = 30 µm ⇒ K = 800 µm²/h; 3 saatte
-   d = √(100 + 2400) = **50 µm**. {{neden:  ¦  ¦ Tane büyümesi bağıntısında verilenleri yazıp K sabitini çek ¦ K sabitini ve yeni süreyi aynı bağıntıda yerine koyup karekök al}}
+   d = √(100 + 2400) = **50 µm**. {{neden:  ¦ Tane büyümesi bağıntısında verilenleri yazıp K sabitini çek ¦ K sabitini ve yeni süreyi aynı bağıntıda yerine koyup karekök al}}
 
 **Sıcak işlem**: yeniden kristalleşme sıcaklığının üstünde yapılan şekillendirme; pekleşme oluşmaz, büyük şekil
 değişimleri mümkündür. **Soğuk işlem**: altında yapılır; mukavemet artar, yüzey ve boyut hassasiyeti iyidir.

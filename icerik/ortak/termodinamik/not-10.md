@@ -57,6 +57,8 @@ Soğutucu ve ısı pompası için COP ile aynı karşılaştırma yapılır.
 **Enerjinin niteliği**: aynı ısının yüksek sıcaklıkta olanı daha fazla işe dönüştürülebilir. T_H'yi artırmak verimi T_L'yi
 aynı miktar düşürmekten daha az etkiler; ancak T_L çevre sıcaklığının altına indirilemez.
 
+- **Seri iki Carnot makinesi** (T_H → T_ara → T_L): verimler eşitse T_ara = √(T_H·T_L); işler eşitse T_ara = (T_H + T_L)/2. 1000 K–300 K için ≈ 548 K ve 650 K. {{neden: Verim eşitliğinde sıcaklık oranlarını birbirine eşitle ¦ İş eşitliğinde sıcaklık farklarını birbirine eşitle}}
+
 ## Sınavda nasıl çıkar?
 
 - Tersinmezlik kaynaklarını sayma; tersinir sürecin önemi.

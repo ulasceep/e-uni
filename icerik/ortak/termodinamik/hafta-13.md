@@ -72,7 +72,7 @@ Hava standardı varsayımlarında yanma süreci dışarıdan ısı girişiyle mo
 > Egzoz da ısı atılmasıyla modellenir.
 
 ? dy
-Brayton çevriminin verimi basınç oranı arttıkça artar.
+İdeal basit (rejeneratörsüz) Brayton çevriminin verimi basınç oranı arttıkça artar.
 = doğru
 > η = 1 − 1/r_p^((k−1)/k). {{neden: İdeal Brayton çevrimi ısıl verimini basınç oranı cinsinden yaz}}
 
@@ -170,7 +170,7 @@ Ortalama efektif basınç, aynı net işi üretecek sabit basınçtır.
 > Gaz türbinleri çok büyük hava debileri ister.
 
 ? klasik
-Önceki Brayton çevriminde kompresör verimi 0,80, türbin verimi 0,85 ise gerçek kompresör ve türbin işlerini, net işi ve verimi bulunuz.
+İdeal Brayton çevriminde T₁ = 300 K, T₃ = 1300 K, r_p = 8, w_K = 244,7 ve w_T = 585,3 kJ/kg'dır (c_p = 1,005 kJ/kg·K). Kompresör verimi 0,80, türbin verimi 0,85 ise gerçek kompresör ve türbin işlerini, net işi ve verimi bulunuz.
 = w_K,a = 244,7/0,8 ≈ **305,8**; w_T,a = 0,85·585,3 ≈ **497,5**; w_net ≈ **191,7 kJ/kg**; T₂a = 300 + 305,8/1,005 ≈ 604,3 K; q_giriş = 1,005·(1300 − 604,3) ≈ 699,2; η ≈ **%27,4**. Puanlama: işler 3, q 2, η 2. {{neden: İzantropik kompresör işini verime bölerek gerçek işi bul ¦ İzantropik türbin işini verimle çarparak gerçek işi bul ¦ Gerçek türbin işinden gerçek kompresör işini çıkar ¦ Gerçek kompresör işinden gerçek çıkış sıcaklığı T₂a'yı bul ¦ Sabit c_p ile yanma odasındaki gerçek sıcaklık artışını çarp ¦ Gerçek net işi gerçek ısı girişine böl}}
 > İdealde %44,8 olan verim %27,4'e düştü.
 

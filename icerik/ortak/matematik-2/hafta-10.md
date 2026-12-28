@@ -213,7 +213,7 @@ Elektrik potansiyeli V(x, y, z) = 1/√(x² + y² + z²) ise E = −∇V alanı 
 > ∇V = −⟨x, y, z⟩/r³. {{neden: Potansiyelin gradyanını zincir kuralıyla alıp negatifini E için hazırla}}
 
 ? coktan
-f(x, y) = √(x² + y²)'nin (0, 0)'da yönlü türevi için hangisi doğrudur?
+f(x, y) = √(x² + y²)'nin (0, 0)'da yönlü türevi için, D_u f = lim (h → 0⁺) [f(hu) − f(0, 0)]/h tanımıyla, hangisi doğrudur?
 - Tüm yönlerde 0'dır
 - Hiçbir yönde yoktur
 - Gradyan ⟨1, 1⟩'dir

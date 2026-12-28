@@ -146,7 +146,7 @@ A = [3 1; 0 3] için özdeğerleri, öz uzayı ve katlılıkları bulunuz. Bu ma
 
 ? klasik
 Cayley–Hamilton teoremini A = [4 1; 2 3] için doğrulayınız ve bu teoremi kullanarak A⁻¹ ve A³'ü A ile I cinsinden yazınız.
-= p(λ) = λ² − 7λ + 10. A² = [16 + 2  4 + 3; 8 + 6  2 + 9] = [18 7; 14 11]. A² − 7A + 10I = [18 − 28 + 10  7 − 7; 14 − 14  11 − 21 + 10] = 0 ✓. A(A − 7I) = −10I ⇒ A⁻¹ = (7I − A)/10 = (1/10)[3 −1; −2 4]. A³ = A·A² = A(7A − 10I) = 7A² − 10A = 7(7A − 10I) − 10A = 39A − 70I. Puanlama: doğrulama 3, A⁻¹ 4, A³ 3. {{neden: İz ve determinantla karakteristik polinomu yaz ¦ A matrisini kendisiyle çarp ¦ Karakteristik polinomda A'yı yerine koyup sıfır çıktığını doğrula ¦ Sabit terimi karşıya atıp sol tarafı A parantezine al ¦ Birim matris eşitliğinden A'nın tersini çek ¦ A² yerine karakteristik eşitlikten gelen ifadeyi iki kez koy}}
+= p(λ) = λ² − 7λ + 10. A² = [16 + 2, 4 + 3; 8 + 6, 2 + 9] = [18 7; 14 11]. A² − 7A + 10I = [18 − 28 + 10, 7 − 7; 14 − 14, 11 − 21 + 10] = 0 ✓. A(A − 7I) = −10I ⇒ A⁻¹ = (7I − A)/10 = (1/10)[3 −1; −2 4]. A³ = A·A² = A(7A − 10I) = 7A² − 10A = 7(7A − 10I) − 10A = 39A − 70I. Puanlama: doğrulama 3, A⁻¹ 4, A³ 3. {{neden: İz ve determinantla karakteristik polinomu yaz ¦ A matrisini kendisiyle çarp ¦ Karakteristik polinomda A'yı yerine koyup sıfır çıktığını doğrula ¦ Sabit terimi karşıya atıp sol tarafı A parantezine al ¦ Birim matris eşitliğinden A'nın tersini çek ¦ A² yerine karakteristik eşitlikten gelen ifadeyi iki kez koy}}
 > Kontrol: (1/10)[3 −1; −2 4] = (1/det A)[3 −1; −2 4] ✓ (det A = 10).
 
 ? klasik

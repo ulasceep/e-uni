@@ -50,6 +50,8 @@ np ≥ 5 ve n(1 − p) ≥ 5 ise B(n, p) ≈ N(np, np(1 − p)). **Süreklilik d
 - n = 100, p = 0,5: P(X ≤ 55) ≈ Φ(5,5/5) = Φ(1,1) = **0,8643** (kesin değer 0,8644). {{neden: Süreklilik düzeltmesiyle standartlaştırıp z tablosundan oku}}
 - n = 50, p = 0,2 (μ = 10, σ = √8): P(X ≥ 15) ≈ 1 − Φ(4,5/2,828) ≈ 0,0558 (kesin 0,0607). {{neden: Süreklilik düzeltmesi uygulayıp sağ kuyruk olasılığını tablodan oku}}
 
+- **Chebyshev**: her dağılımda P(|X − μ| ≥ kσ) ≤ 1/k². {{neden: -}}
+
 ## Sınavda nasıl çıkar?
 
 - Standartlaştırıp z tablosundan olasılık; aralık, kuyruk ve tolerans soruları.

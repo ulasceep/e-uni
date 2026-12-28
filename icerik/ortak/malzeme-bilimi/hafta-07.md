@@ -62,7 +62,7 @@ Tane boyutunu küçültmek hem mukavemeti hem tokluğu artırabilir.
 > Bu, mukavemet artırma yolları içinde ince tanenin önemli bir avantajıdır.
 
 ? dy
-HSP metaller genellikle FCC metallerden daha süneldir çünkü daha çok kayma sistemine sahiptir.
+HSP metaller genellikle FCC metallerden daha sünektir çünkü daha çok kayma sistemine sahiptir.
 = yanlış
 > HSP'de yalnızca 3 temel kayma sistemi vardır; görece gevrektir.
 
@@ -154,7 +154,7 @@ BCC demir tek kristaline [010] doğrultusunda 52 MPa çekme gerilmesi uygulanıy
 > Açıların kosinüsü vektörlerin skaler çarpımından bulunur.
 
 ? klasik
-Önceki sorudaki kayma sisteminde τ_crss = 30 MPa ise akmanın başlaması için gereken çekme gerilmesini bulunuz.
+BCC demir tek kristaline [010] doğrultusunda çekme uygulanıyor. (110)[1̄11] kayma sisteminde τ_crss = 30 MPa ise akmanın başlaması için gereken çekme gerilmesini bulunuz.
 = σ_y = τ_crss/(cos φ cos λ) = 30/0,408 ≈ **73,5 MPa**. Puanlama: bağıntı 3, hesap 3, yorum 1. {{neden: Schmid yasasında kritik kayma gerilmesini Schmid çarpanına böl}}
 > Schmid çarpanı küçükse gereken gerilme artar.
 
@@ -180,7 +180,7 @@ Katı çözelti mukavemetlenmesinin mekanizmasını açıklayınız. Neden alaş
 
 ? klasik
 Pekleşmenin dislokasyon ölçeğindeki nedenini açıklayınız. Tavlanmış ve ağır soğuk işlenmiş metallerdeki tipik dislokasyon yoğunluklarını karşılaştırınız.
-= Plastik şekil değiştirme sırasında yeni dislokasyonlar üretilir; **dislokasyon yoğunluğu artar**. Dislokasyonlar birbirlerine yaklaştıkça **gerilme alanları birbirini iter** ve birbirinin hareketini engeller; kaymayı sürdürmek için daha büyük gerilme gerekir. Yoğunluk: tavlanmış ~10³–10⁵ mm⁻², ağır soğuk işlenmiş ~10⁹–10¹⁰ mm⁻². Puanlama: üretim 2, etkileşim 3, sayılar 2.
+= Plastik şekil değiştirme sırasında yeni dislokasyonlar üretilir; **dislokasyon yoğunluğu artar**. Dislokasyonlar birbirlerine yaklaştıkça **gerilme alanları birbirini iter** ve birbirinin hareketini engeller; kaymayı sürdürmek için daha büyük gerilme gerekir. Yoğunluk: tavlanmış ~10⁴–10⁶ mm⁻², ağır soğuk işlenmiş ~10⁸–10¹⁰ mm⁻². Puanlama: üretim 2, etkileşim 3, sayılar 2.
 > Soğuk işlem enerjisinin bir kısmı dislokasyonlarda depolanır.
 
 ? klasik

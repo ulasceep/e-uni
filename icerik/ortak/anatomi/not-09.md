@@ -214,7 +214,7 @@ Duvarın üç katlı düz kası **detrusör kas** (*m. detrusor vesicae*) idrar�
 
 **Kadın üretrası** (*urethra feminina*) yaklaşık **3-4 cm** uzunluğunda, kısa ve neredeyse düzdür; yalnızca idrar taşır. Dış ağzı (*ostium urethrae externum*), **klitorisin hemen altında ve vajina girişinin hemen üstünde** yer alır. Kısa olması ve anüse yakınlığı nedeniyle kadınlarda **idrar yolu enfeksiyonu (İYE)** çok sıktır; genital bölge ile makat arasındaki alanın (**perine**) temizliği mutlaka **önden arkaya** yapılmalıdır.
 
-**Erkek üretrası** (*urethra masculina*) yaklaşık **18-20 cm** uzunluğunda, S biçimli çift eğrilikli olup hem idrar hem meni (**semen**) taşır. Mesaneden dışa dört bölümdür:
+**Erkek üretrası** (*urethra masculina*) yaklaşık **18-22 cm** uzunluğunda, S biçimli çift eğrilikli olup hem idrar hem meni (**semen**) taşır. Mesaneden dışa dört bölümdür:
 
 1. **İntramural (preprostatik) bölüm** (~0,5-1 cm): Mesane boynu içinden geçer.
 2. **Prostatik üretra** (~3-4 cm): Prostat içinden geçer; normalde **en geniş** bölümdür. İleri yaşta iyi huylu prostat büyümesi (**benign prostat hiperplazisi – BPH**) bu bölümü sıkıştırarak işemeyi ve kateter geçişini zorlaştırır.
@@ -225,13 +225,13 @@ Duvarın üç katlı düz kası **detrusör kas** (*m. detrusor vesicae*) idrar�
 
 | Özellik | Kadın Üretrası | Erkek Üretrası |
 | :--- | :--- | :--- |
-| Uzunluk ve seyir | ~3-4 cm, düz | ~18-20 cm, S biçimli iki eğrilik |
+| Uzunluk ve seyir | ~3-4 cm, düz | ~18-22 cm, S biçimli iki eğrilik |
 | Bölümleri | Tek kısa kanal | İntramural, prostatik, membranöz, spongiyöz |
 | Görevi | Yalnızca idrar | İdrar ve meni (semen) |
 | Dış ağız yeri | Klitoris altı, vajina girişi üstü | Penis başı (*glans penis*) ucu |
 | İYE riski / Ana risk | Yüksek İYE / vajinaya yanlış giriş | Düşük İYE / membranöz-prostatik travma |
 
-**Kısaca:** Subperitoneal mesane boşken simfizis pubika arkasındadır ve tabanında düz *trigonum vesicae* bulunur; kadın üretrası 3-4 cm ve düz, erkek üretrası 18-20 cm ve çift eğriliklidir.
+**Kısaca:** Subperitoneal mesane boşken simfizis pubika arkasındadır ve tabanında düz *trigonum vesicae* bulunur; kadın üretrası 3-4 cm ve düz, erkek üretrası 18-22 cm ve çift eğriliklidir.
 
 ---
 
@@ -315,7 +315,7 @@ Sayısal örnek: 70 kg ameliyat sonrası hastada minimum saatlik çıkış `70 �
 - Böbrekler T12-L3 düzeyinde primer retroperitonealdir; sağ böbrek 1-2 cm daha aşağıdadır; kılıflar içten dışa fibröz kapsül, perirenal yağ, renal fasya ve pararenal yağdır.
 - İdrar yolu: papilla → küçük kaliks → büyük kaliks → pelvis renalis → üreter; ~1 milyon nefron günde 180 L süzer, %99'unu geri emer ve ~1,5 L idrar üretir.
 - Böbrekler kalp debisinin %20-25'ini alır; segmental arterler uç arterdir; üreterler 25-30 cm olup eğik girişle reflüyü önler.
-- Mesane subperitonealdir (kapasite ~300-500 mL); kadın üretrası 3-4 cm düz, erkek üretrası 18-20 cm, dört bölümlü ve çift eğriliklidir.
+- Mesane subperitonealdir (kapasite ~300-500 mL); kadın üretrası 3-4 cm düz, erkek üretrası 18-22 cm, dört bölümlü ve çift eğriliklidir.
 
 ---
 

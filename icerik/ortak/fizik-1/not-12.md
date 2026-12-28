@@ -48,7 +48,7 @@ Bir cisim, ağırlık merkezinden inen düşey çizgi **taban alanının içinde
 Duvara menteşeli L uzunluğunda kütlesiz yatay çubuğun ucunda 100 N tabela; uçtan duvara bağlı ip çubukla 30° yapıyor:
 
 - Menteşeye göre tork: T sin 30° · L = 100 · L ⇒ **T = 200 N** {{neden: İp gerilmesinin dik bileşeninin torkunu ağırlığın torkuna eşitle ¦ İki taraftan L sadeleştirip T katsayısına bölerek gerilmeyi yalnız bırak}}
-- Menteşe kuvveti: yatay H = T cos 30° ≈ **173 N** (duvara doğru), düşey V = 100 − T sin 30° = **0**
+- Menteşe kuvveti: yatay H = T cos 30° ≈ **173 N** (duvardan dışarı doğru; ipin duvara doğru yatay çekişini dengeler), düşey V = 100 − T sin 30° = **0**
 
 ### Duvara dayalı merdiven
 

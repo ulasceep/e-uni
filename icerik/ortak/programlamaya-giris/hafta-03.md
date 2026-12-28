@@ -78,7 +78,19 @@ C'nin dört temel veri tipini (char, int, float, double) tipik bayt boyutları, 
 
 ? klasik
 Bir dairenin yarıçapını r değişkeninde tutup alanını ve çevresini hesaplayıp yazdıran bir C programı yazınız (PI sabitini const ile tanımlayınız, r = 2.5 alınız).
-= #include <stdio.h> int main(void) { const double PI = 3.14159; double r = 2.5; double alan = PI * r * r; double cevre = 2 * PI * r; printf("Alan: %f\nCevre: %f\n", alan, cevre); return 0; } Çıktı: Alan ≈ 19.634937, Çevre ≈ 15.707950. Puanlama: const 2, double kullanımı 2, formüller 4, çıktı 2.
+=
+```c
+#include <stdio.h>
+int main(void) {
+    const double PI = 3.14159;
+    double r = 2.5;
+    double alan = PI * r * r;
+    double cevre = 2 * PI * r;
+    printf("Alan: %f\nCevre: %f\n", alan, cevre);
+    return 0;
+}
+```
+Çıktı: Alan ≈ 19.634937, Çevre ≈ 15.707950. Puanlama: const 2, double kullanımı 2, formüller 4, çıktı 2.
 > Ondalıklı hesaplarda double kullanmak hassasiyet kaybını önler.
 
 ? klasik
@@ -93,7 +105,11 @@ Aşağıdaki değişken adlarının geçerli olup olmadığını gerekçesiyle b
 
 ? klasik
 Bir öğrencinin üç sınav notu int değişkenlerde 70, 85 ve 90 olarak tutuluyor. Ortalamayı ondalıklı olarak doğru hesaplayan C deyimlerini yazınız. `(70 + 85 + 90) / 3` yazılırsa sonuç ne olur, neden?
-= double ort = (n1 + n2 + n3) / 3.0; veya (double)(n1 + n2 + n3) / 3; ⇒ 81.666667. (70 + 85 + 90) / 3 = 245 / 3 = 81 olur; iki int bölündüğünden ondalık kısım atılır. Puanlama: doğru deyim 5, hatalı sonucun değeri 2, açıklama 3.
+=
+```c
+double ort = (n1 + n2 + n3) / 3.0;
+```
+veya (double)(n1 + n2 + n3) / 3; ⇒ 81.666667. (70 + 85 + 90) / 3 = 245 / 3 = 81 olur; iki int bölündüğünden ondalık kısım atılır. Puanlama: doğru deyim 5, hatalı sonucun değeri 2, açıklama 3.
 > Bölenlerden birini double yapmak yeterlidir.
 
 ## orta
@@ -176,7 +192,13 @@ printf("%f\n", (float)(a / b));
 
 ? klasik
 Saniye cinsinden verilen bir süreyi (ör. 3725) saat, dakika ve saniyeye çeviren C deyimlerini yazınız ve 3725 için sonucu veriniz.
-= saat = sure / 3600; dakika = sure % 3600 / 60; saniye = sure % 60; 3725 için 1 saat 2 dakika 5 saniye. Puanlama: üç ifade 2+3+2, sonuç 3.
+=
+```c
+saat = sure / 3600;
+dakika = sure % 3600 / 60;
+saniye = sure % 60;
+```
+3725 için 1 saat 2 dakika 5 saniye. Puanlama: üç ifade 2+3+2, sonuç 3.
 > sure % 3600 / 60 ifadesinde önce mod, sonra bölme yapılır (aynı öncelik, soldan sağa).
 
 ? klasik
@@ -198,7 +220,11 @@ printf("%d\n", x);
 
 ? klasik
 Bir karakter değişkeninde tutulan rakamı ('7') sayıya (7), küçük harfi ('b') büyük harfe ('B') çeviren deyimleri yazınız ve ASCII mantığıyla açıklayınız.
-= int s = c - '0'; ('7' = 55, '0' = 48 ⇒ 7). char b = k - 'a' + 'A'; veya k - 32; ('b' = 98 ⇒ 66 = 'B'). Rakam ve harfler ASCII tablosunda ardışık olduğundan fark alınarak dönüşüm yapılır. Puanlama: rakam dönüşümü 4, harf dönüşümü 4, açıklama 2.
+=
+```c
+int s = c - '0';
+```
+('7' = 55, '0' = 48 ⇒ 7). char b = k - 'a' + 'A'; veya k - 32; ('b' = 98 ⇒ 66 = 'B'). Rakam ve harfler ASCII tablosunda ardışık olduğundan fark alınarak dönüşüm yapılır. Puanlama: rakam dönüşümü 4, harf dönüşümü 4, açıklama 2.
 > 'a' − 'A' = 32 olduğu için büyük/küçük harf arasında 32 fark vardır.
 
 ? klasik
@@ -208,7 +234,13 @@ Bir karakter değişkeninde tutulan rakamı ('7') sayıya (7), küçük harfi ('
 
 ? klasik
 Kilogram cinsinden ağırlığı ve metre cinsinden boyu alınan bir kişinin vücut kitle indeksini (VKİ = kilo / boy²) hesaplayan C deyimlerini uygun veri tipleriyle yazınız; 72 kg ve 1,80 m için sonucu veriniz.
-= double kilo = 72, boy = 1.80; double vki = kilo / (boy * boy); printf("%.2f\n", vki); ⇒ 22.22. Puanlama: veri tipleri 3, parantezli formül 4, sonuç 3.
+=
+```c
+double kilo = 72, boy = 1.80;
+double vki = kilo / (boy * boy);
+printf("%.2f\n", vki);
+```
+⇒ 22.22. Puanlama: veri tipleri 3, parantezli formül 4, sonuç 3.
 > kilo / boy * boy yazmak, (kilo / boy) · boy = kilo sonucunu verir; parantez şarttır.
 
 ## zor
@@ -294,7 +326,7 @@ int tipinin 4 bayt olduğu bir sistemde işaretli int'in alabileceği en büyük
 
 ? klasik
 Kullanıcıdan alınan Celsius sıcaklığını Fahrenheit'a çeviren deyimi yazınız (F = 9/5 · C + 32). `F = 9 / 5 * C + 32;` yazmanın neden yanlış olduğunu C = 100 için göstererek açıklayınız.
-= Doğru: F = 9.0 / 5 * C + 32; (veya 9 * C / 5.0 + 32). Yanlış ifadede 9 / 5 = 1 (tam sayı bölmesi) olduğundan F = 1 · 100 + 32 = 132 bulunur; doğru sonuç 212'dir. Puanlama: doğru deyim 4, hatalı sonucun hesabı 3, açıklama 3.
+= Doğru: `F = 9.0 / 5 * C + 32;` (veya 9 * C / 5.0 + 32). Yanlış ifadede 9 / 5 = 1 (tam sayı bölmesi) olduğundan F = 1 · 100 + 32 = 132 bulunur; doğru sonuç 212'dir. Puanlama: doğru deyim 4, hatalı sonucun hesabı 3, açıklama 3.
 > Sabit kesirleri ondalıklı yazmak (9.0 / 5) tam sayı bölmesini önler.
 
 ? klasik
@@ -312,17 +344,30 @@ printf("%.2f\n", (double)(7 / 2));
 
 ? klasik
 Geçici değişken kullanmadan iki tam sayıyı takas eden (p = p + q; q = p − q; p = p − q;) yöntemi p = 4, q = 7 için adım adım izleyiniz. Bu yöntemin geçici değişkenli yönteme göre bir sakıncasını belirtiniz.
-= p = 4 + 7 = 11; q = 11 − 7 = 4; p = 11 − 4 = 7 ⇒ p = 7, q = 4. Sakınca: p + q toplamı int sınırını aşarsa taşma olur; ayrıca kod daha az okunurdur. Geçici değişkenli takas her zaman güvenlidir. Puanlama: izleme 6, sakınca 4.
+=
+```c
+p = 4 + 7 = 11;
+q = 11 - 7 = 4;
+```
+p = 11 − 4 = 7 ⇒ p = 7, q = 4. Sakınca: p + q toplamı int sınırını aşarsa taşma olur; ayrıca kod daha az okunurdur. Geçici değişkenli takas her zaman güvenlidir. Puanlama: izleme 6, sakınca 4.
 > Okunabilirlik çoğu zaman küçük bellek kazancından daha değerlidir.
 
 ? klasik
 Bir markette ürünün KDV hariç fiyatı int olarak kuruş cinsinden (ör. 12345 kuruş) tutuluyor. %20 KDV eklenmiş fiyatı TL ve kuruş olarak ayrı ayrı yazdıran deyimleri yazınız. Neden paranın kuruş cinsinden int ile tutulmasının tercih edildiğini açıklayınız.
-= int toplam = fiyat * 120 / 100; ⇒ 12345 · 120 / 100 = 14814 kuruş. TL = toplam / 100 = 148, kuruş = toplam % 100 = 14 ⇒ "148 TL 14 kuruş". float/double ondalık değerleri (0.1 gibi) ikili sistemde tam gösteremez; para hesaplarında yuvarlama hataları birikir. Kuruş cinsinden int ile hesap kesin sonuç verir. Puanlama: hesap 4, TL/kuruş ayırma 3, açıklama 3.
+=
+```c
+int toplam = fiyat * 120 / 100;
+```
+⇒ 12345 · 120 / 100 = 14814 kuruş. TL = toplam / 100 = 148, kuruş = toplam % 100 = 14 ⇒ "148 TL 14 kuruş". float/double ondalık değerleri (0.1 gibi) ikili sistemde tam gösteremez; para hesaplarında yuvarlama hataları birikir. Kuruş cinsinden int ile hesap kesin sonuç verir. Puanlama: hesap 4, TL/kuruş ayırma 3, açıklama 3.
 > Önce çarpıp sonra bölmek (fiyat · 120 / 100), tam sayı bölmesindeki kaybı azaltır.
 
 ? klasik
 `sizeof` operatörünü kullanarak char, int, float ve double tiplerinin boyutlarını yazdıran bir program yazınız. Tipik bir 64 bit sistemde beklenen çıktıyı veriniz.
-= printf("%zu %zu %zu %zu\n", sizeof(char), sizeof(int), sizeof(float), sizeof(double)); Tipik çıktı: 1 4 4 8. sizeof derleme zamanında hesaplanan bir operatördür; sonucu size_t tipindedir (%zu). Puanlama: kod 5, çıktı 3, size_t/%zu açıklaması 2.
+=
+```c
+printf("%zu %zu %zu %zu\n", sizeof(char), sizeof(int), sizeof(float), sizeof(double));
+```
+Tipik çıktı: 1 4 4 8. sizeof derleme zamanında hesaplanan bir operatördür; sonucu size_t tipindedir (%zu). Puanlama: kod 5, çıktı 3, size_t/%zu açıklaması 2.
 > sizeof(char) standart gereği her zaman 1'dir.
 
 ? klasik

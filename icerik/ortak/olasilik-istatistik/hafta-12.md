@@ -232,8 +232,8 @@ Hilesiz olduğu varsayılan bir zarda 60 atışta 15 kez 6 geldi. α = 0,05 ile 
 > Yön, araştırma sorusundan gelir, veriden değil.
 
 ? klasik
-"İstatistiksel anlamlılık" ile "pratik önem" arasındaki farkı açıklayınız. Bir web sitesinde n = 1 000 000 ziyaretçiyle yapılan testte yeni tasarımın tıklama oranı %10,0'dan %10,1'e çıkmış ve p < 0,001 bulunmuş. Karar vericiye ne önerirsiniz?
-= Anlamlılık: gözlenen farkın şansla açıklanamayacağı; pratik önem: farkın büyüklüğünün gerçek dünyada değerli olup olmadığı. Çok büyük n'de 0,1 puanlık küçük fark bile anlamlı çıkar. Öneri: etki büyüklüğünü ve güven aralığını raporla (ör. fark ≈ 0,1 puan ± ~0,08); tasarım değişikliğinin maliyeti bu kazançla karşılaştırılarak karar verilmeli. Puanlama: iki kavram 4, örnek yorumu 4, öneri 2.
+"İstatistiksel anlamlılık" ile "pratik önem" arasındaki farkı açıklayınız. Bir web sitesinde tıklama oranı uzun süredir %10,0'dır. Yeni tasarım n = 1 000 000 ziyaretçiye gösterilmiş, oran %10,1 çıkmış ve p < 0,001 bulunmuş. Karar vericiye ne önerirsiniz?
+= Anlamlılık: gözlenen farkın şansla açıklanamayacağı; pratik önem: farkın büyüklüğünün gerçek dünyada değerli olup olmadığı. Çok büyük n'de 0,1 puanlık küçük fark bile anlamlı çıkar. Öneri: etki büyüklüğünü ve güven aralığını raporla (ör. fark ≈ 0,1 puan ± ~0,06); tasarım değişikliğinin maliyeti bu kazançla karşılaştırılarak karar verilmeli. Puanlama: iki kavram 4, örnek yorumu 4, öneri 2.
 > p-değeri etkinin büyüklüğünü söylemez.
 
 ## kolay

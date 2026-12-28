@@ -101,7 +101,7 @@ U(x) = ½kx² ⇒ F = −kx (Hooke yasası). x = 0 minimum ⇒ kararlı denge. {
 | Newton yasaları | ΣF = ma; SCD; etki–tepki farklı cisimlerde |
 | Sürtünme | fₛ ≤ μₛN, fₖ = μₖN; eğimde N = mg cos θ |
 | İş–enerji | W = Fd cos θ, W_net = ΔK, P = Fv |
-| Enerji korunumu | K₁ + U₁ = K₂ + U₂ (+ W_sürtünme) |
+| Enerji korunumu | K₁ + U₁ + W_sürtünme = K₂ + U₂ (W_sürtünme = −f·d) |
 
 ## Sınavda nasıl çıkar?
 

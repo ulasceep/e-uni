@@ -289,7 +289,7 @@ Aktivite toleransı, eklem açıklığı, denge, nörovasküler bulgular, cilt b
 - **Hasta ve aile eğitimi:** Evde düşme önlemleri (gevşek halıları kaldırma, iyi aydınlatma), doğru araç kullanımı, izometrik egzersizde nefes tutmama ve tek bacakta ani şişlik/ağrıda acil başvuru öğretilir.
 
 #### Çözümlü Klinik Vaka
-**Vaka:** 68 yaşında sağ kalça protezi ameliyatı sonrası 2. gündeki Bayan A., ağrı nedeniyle dönmekten ve derin nefes almaktan kaçınıyor. Sakrumda kızarıklık başlamış (Braden: 11); sırtüstü KB 130/80 mmHg.
+**Vaka:** 68 yaşında sağ kalça protezi ameliyatı sonrası 2. gündeki Bayan A., ağrı nedeniyle dönmekten ve derin nefes almaktan kaçınıyor. Sakrumda basmakla solan kızarıklık başlamış (Braden: 11); sırtüstü KB 130/80 mmHg.
 
 **Hemşirelik Planı:** Öncelikli tanılar *Fiziksel Mobilitede Bozulma*, *Deri Bütünlüğünde Bozulma Riski*, *Etkisiz Periferik Doku Perfüzyonu Riski*, *Etkisiz Solunum Örüntüsü* (veya *Etkisiz Hava Yolu Temizliği*) ve *Düşme Riski*dir. Mobilizasyondan 30 dakika önce istemdeki ağrı kesici (**analjezik**) uygulanır. Saat başı derin solunum ve teşvik edici spirometre başlatılır.
 

@@ -151,7 +151,7 @@ Halsizlik ve soluklukla başvuran bir hastanın tam kan sayımında RBC = 4,0 mi
 - MCV = 112,0 fL, MCHC = 34,0 g/dL; makrositik normokromik anemi
 - MCV = 70,0 fL, MCHC = 34,0 g/dL; mikrositik normokromik anemi
 - MCV = 84,0 fL, MCHC = 28,0 g/dL; normositik hipokromik anemi
-> Adım adım hesap: MCV = (Hct × 10) / RBC = (28,0 × 10) / 4,0 = 280 / 4,0 = 70,0 fL (<80 fL olduğundan mikrositik); MCHC = (Hb × 100) / Hct = (8,4 × 100) / 28,0 = 840 / 28,0 = 30,0 g/dL (<32 g/dL olduğundan hipokromik). En çekici yanlış şık olan "MCV = 70,0 fL, MCHC = 34,0 g/dL" seçeneği MCV'yi doğru verse de MCHC hesabını hatalı verir. {{neden: -}}
+> Adım adım hesap: MCV = (Hct × 10) / RBC = (28,0 × 10) / 4,0 = 280 / 4,0 = 70,0 fL (<80 fL olduğundan mikrositik); MCHC = (Hb × 100) / Hct = (8,4 × 100) / 28,0 = 840 / 28,0 = 30,0 g/dL (<32 g/dL olduğundan hipokromik). En çekici yanlış şık olan "MCV = 70,0 fL, MCHC = 34,0 g/dL" seçeneği MCV'yi doğru verse de MCHC hesabını hatalı verir. {{neden: Hemoglobini 100 ile çarpıp hematokrite böl}}
 
 ? coktan
 Akut gastrointestinal kanama sonrası izlenen bir hastada retikülosit oranının %6,5'e yükseldiği bildiriliyor (normal: %0,5–2). Bu bulgunun en doğru yorumu hangisidir?
@@ -183,7 +183,7 @@ Eritropoez sırasında öncü hücreler olgunlaştıkça boyutları küçülür 
 
 ? klasik
 Plazma ve serumu elde edilme biçimi, kullanılan tüp tipi, pıhtılaşma faktörü içeriği ve klinik kullanım örnekleri yönünden karşılaştırınız.
-= Plazma antikoagülanlı tüpe (mor EDTA, mavi sitrat, yeşil heparin) alınan ve pıhtılaşması önlenen kanın santrifüjüyle elde edilir; fibrinojen ve pıhtılaşma faktörlerini içerir; tam kan sayımı ve PT/aPTT gibi pıhtılaşma testlerinde kullanılır. Serum ise antikoagülansız düz veya jelli tüpe (sarı/kırmızı) alınan kanın pıhtılaşması beklendikten sonra santrifüjle pıhtıdan ayrılan sıvıdır; fibrinojen ve tüketilen pıhtılaşma faktörlerini içermez; glukoz, karaciğer ve böbrek fonksiyon testleri gibi rutin biyokimya incelemelerinde kullanılır. (10 puan: dört ölçütün her birinin doğru karşılaştırılması 2,5 puan)
+= Plazma antikoagülanlı tüpe (mor EDTA, mavi sitrat, yeşil heparin) alınan ve pıhtılaşması önlenen kanın santrifüjüyle elde edilir; fibrinojen ve pıhtılaşma faktörlerini içerir; PT/aPTT gibi pıhtılaşma testlerinde kullanılır (tam kan sayımı ise santrifüj edilmemiş EDTA'lı tam kanda yapılır). Serum ise antikoagülansız düz veya jelli tüpe (sarı/kırmızı) alınan kanın pıhtılaşması beklendikten sonra santrifüjle pıhtıdan ayrılan sıvıdır; fibrinojen ve tüketilen pıhtılaşma faktörlerini içermez; glukoz, karaciğer ve böbrek fonksiyon testleri gibi rutin biyokimya incelemelerinde kullanılır. (10 puan: dört ölçütün her birinin doğru karşılaştırılması 2,5 puan)
 > Her iki sıvıda da albümin ve globülinlerin bulunduğu, temel ayrımın fibrinojen ve pıhtılaşma faktörleri olduğu vurgulanmalıdır.
 
 ? klasik
@@ -284,7 +284,7 @@ Ağır nötropenisi olan bir hastada çekirdek vücut sıcaklığını en doğru
 
 ? klasik
 Halsizlik, çarpıntı ve ayaklarda uyuşma şikayetiyle başvuran bir hastanın tam kan sayımında RBC = 2,5 milyon/µL, Hct = %30,0 ve Hb = 10,2 g/dL saptanmıştır. MCV, MCH ve MCHC değerlerini adım adım hesaplayınız, anemi türünü belirleyiniz ve en olası iki beslenme eksikliğini yazınız.
-= MCV = (Hct × 10) / RBC = (30,0 × 10) / 2,5 = 300 / 2,5 = 120,0 fL (>100 fL: makrositik). MCH = (Hb × 10) / RBC = (10,2 × 10) / 2,5 = 102 / 2,5 = 40,8 pg (yüksek). MCHC = (Hb × 100) / Hct = (10,2 × 100) / 30,0 = 1.020 / 30,0 = 34,0 g/dL (32–36 g/dL arası: normokromik). Sonuç: makrositik normokromik anemi. En olası iki beslenme eksikliği B12 vitamini ve folat (folik asit) eksikliğidir (DNA sentezi yavaşladığı için eritrosit öncüleri bölünemeden büyür). (10 puan: her indeksin doğru hesabı 2'şer puan = 6 puan, anemi türü 2 puan, B12 ve folat eksikliği 2 puan) {{neden: -}}
+= MCV = (Hct × 10) / RBC = (30,0 × 10) / 2,5 = 300 / 2,5 = 120,0 fL (>100 fL: makrositik). MCH = (Hb × 10) / RBC = (10,2 × 10) / 2,5 = 102 / 2,5 = 40,8 pg (yüksek). MCHC = (Hb × 100) / Hct = (10,2 × 100) / 30,0 = 1.020 / 30,0 = 34,0 g/dL (32–36 g/dL arası: normokromik). Sonuç: makrositik normokromik anemi. En olası iki beslenme eksikliği B12 vitamini ve folat (folik asit) eksikliğidir (DNA sentezi yavaşladığı için eritrosit öncüleri bölünemeden büyür). (10 puan: her indeksin doğru hesabı 2'şer puan = 6 puan, anemi türü 2 puan, B12 ve folat eksikliği 2 puan) {{neden: Hematokriti 10 ile çarpıp eritrosit sayısına böl ¦ Hemoglobini 10 ile çarpıp eritrosit sayısına böl ¦ Hemoglobini 100 ile çarpıp hematokrite böl}}
 > Tüm çarpma-bölme adımları ve birimler (fL, pg, g/dL) eksiksiz yazılmalı; B12 ve folat eksikliği belirtilmelidir.
 
 ? klasik
@@ -299,7 +299,7 @@ Kırmızı kemik iliğinin histolojik mimarisini (stroma, sinüzoidler, hematopo
 
 ? klasik
 Kemoterapi sonrası kontrol edilen bir hastanın tam kan sayımında WBC = 2.400/µL, segmentli nötrofil = %22 ve bant nötrofil = %3 olarak raporlanmıştır. Mutlak nötrofil sayısını (ANC) adım adım hesaplayınız, nötropeni düzeyini yorumlayınız ve nötropenik bir hastada enfeksiyon bölgesinde neden irin (püy) görülmeyebileceğini açıklayınız.
-= ANC = WBC × (Segmentli % + Bant %) / 100 = 2.400 × (22 + 3) / 100 = 2.400 × 25 / 100 = 600/µL. Normalde ANC'nin 1.500/µL altında olması nötropeni, 500/µL altında olması ağır nötropenidir; 600/µL değeri ağır nötropeni sınırına çok yakın, belirgin enfeksiyon riski taşıyan nötropeni düzeyidir. İrin (püy), enfeksiyon alanına göç edip bakterilerle savaşarak ölen nötrofillerden ve doku artıklarından oluşur; nötropenik hastada bölgeye gidecek yeterli nötrofil olmadığı için enfeksiyon gelişse bile kızarıklık ve irin oluşmayabilir, bu yüzden 38 °C üzeri ateş tek başına acil uyarı sayılır. (10 puan: doğru ANC hesabı 4 puan, 1.500 ve 500 sınırlarına göre yorum 3 puan, irin mekanizması ve ateşin önemi 3 puan) {{neden: -}}
+= ANC = WBC × (Segmentli % + Bant %) / 100 = 2.400 × (22 + 3) / 100 = 2.400 × 25 / 100 = 600/µL. Normalde ANC'nin 1.500/µL altında olması nötropeni, 500/µL altında olması ağır nötropenidir; 600/µL değeri ağır nötropeni sınırına çok yakın, belirgin enfeksiyon riski taşıyan nötropeni düzeyidir. İrin (püy), enfeksiyon alanına göç edip bakterilerle savaşarak ölen nötrofillerden ve doku artıklarından oluşur; nötropenik hastada bölgeye gidecek yeterli nötrofil olmadığı için enfeksiyon gelişse bile kızarıklık ve irin oluşmayabilir, bu yüzden 38 °C üzeri ateş tek başına acil uyarı sayılır. (10 puan: doğru ANC hesabı 4 puan, 1.500 ve 500 sınırlarına göre yorum 3 puan, irin mekanizması ve ateşin önemi 3 puan) {{neden: Lökosit sayısını segmentli ve bant yüzdelerinin toplamıyla çarp}}
 > Bant nötrofillerin de formüle dahil edilmesi ve irin-nötrofil bağlantısının kurulması zorunludur.
 
 ? klasik

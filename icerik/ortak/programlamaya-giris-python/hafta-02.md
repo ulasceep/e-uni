@@ -362,5 +362,11 @@ Aşağıdaki şekli ekrana yazdıran bir Python programını, string çarpma iş
 *   *
 *****
 ```
-= print("*" * 5); print("*" + " " * 3 + "*"); print("*" * 5). Puanlama: ilk ve son satır 4, orta satır 4, doğru çıktı 2.
+=
+```python
+print("*" * 5)
+print("*" + " " * 3 + "*")
+print("*" * 5)
+```
+Puanlama: ilk ve son satır 4, orta satır 4, doğru çıktı 2.
 > "*" * 5 ifadesi "*****" üretir; string'ler + ile birleştirilir.

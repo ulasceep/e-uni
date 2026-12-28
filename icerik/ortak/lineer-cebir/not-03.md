@@ -61,8 +61,8 @@ n × n A için aşağıdakiler **denktir** (biri doğruysa hepsi doğru):
 
 ## 6. Matris denklemleri
 
-- AX = B ⇒ **X = A⁻¹B** (soldan çarp); XA = B ⇒ **X = BA⁻¹** (sağdan çarp). İkisi genelde farklıdır! {{neden:  ¦ X matrisini yalnız bırakmak için denklemi soldan A tersiyle çarp ¦  ¦ X matrisini yalnız bırakmak için denklemi sağdan A tersiyle çarp}}
-  A = [1 2; 3 4], B = [5 6; 7 8]: A⁻¹B = [−3 −4; 4 5], BA⁻¹ = [−1 2; −2 3]. {{neden: A tersini bulup B ile soldan ve sağdan ayrı ayrı çarp}}
+- AX = B ⇒ **X = A⁻¹B** (soldan çarp); XA = B ⇒ **X = BA⁻¹** (sağdan çarp). İkisi genelde farklıdır!
+  A = [1 2; 3 4], B = [5 6; 7 8]: A⁻¹B = [−3 −4; 4 5], BA⁻¹ = [−1 2; −2 3]. {{neden:  ¦ X matrisini yalnız bırakmak için denklemi soldan A tersiyle çarp ¦  ¦ X matrisini yalnız bırakmak için denklemi sağdan A tersiyle çarp ¦ A tersini bulup B ile soldan ve sağdan ayrı ayrı çarp}}
 - Aynı A ile birçok b için Ax = b çözülecekse A⁻¹'i bir kez hesaplamak işe yarar; tek sistem için eliminasyon daha ucuzdur.
 
 ## Sınavda nasıl çıkar?

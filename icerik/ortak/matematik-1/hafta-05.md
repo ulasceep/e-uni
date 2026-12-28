@@ -399,8 +399,8 @@ y = 1/x eğrisine (2, 1/2) noktasında çizilen teğet ve normal doğrularının
 ## zor
 
 ? klasik
-f(x) = x² (x ≤ 1), f(x) = ax + b (x > 1) fonksiyonunun x = 1'de türevlenebilir olması için a ve b'yi bulunuz.
-= Süreklilik: 1 = a + b. Türevlerin eşitliği: soldan 2x → 2, sağdan a ⇒ a = 2 ⇒ b = −1. Puanlama: süreklilik koşulu 4, türev koşulu 4, sonuç 2. {{neden: Sınırda süreklilik denklemini ve tek taraflı türevleri yaz ¦ Sağ ve sol türevleri birbirine eşitle ¦ Bulunan a değerini süreklilik denkleminde yerine koy}}
+f(x) = x³ (x ≤ 1), f(x) = ax + b (x > 1) fonksiyonunun x = 1'de türevlenebilir olması için a ve b'yi bulunuz.
+= Süreklilik: 1 = a + b. Türevlerin eşitliği: soldan 3x² → 3, sağdan a ⇒ a = 3 ⇒ b = −2. Puanlama: süreklilik koşulu 4, türev koşulu 4, sonuç 2. {{neden: Sınırda süreklilik denklemini ve tek taraflı türevleri yaz ¦ Sağ ve sol türevleri birbirine eşitle ¦ Bulunan a değerini süreklilik denkleminde yerine koy}}
 > Türevlenebilirlik için hem süreklilik hem de sağ ve sol türevlerin eşitliği gerekir.
 
 ? klasik

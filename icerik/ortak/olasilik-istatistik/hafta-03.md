@@ -30,7 +30,7 @@ Her biri 0,9 olasılıkla bağımsız çalışan 3 bileşen seri bağlanırsa si
 > Seri: hepsi çalışmalı.
 
 ? coktan
-Aynı 3 bileşen paralel bağlanırsa sistemin çalışma olasılığı nedir?
+Her biri 0,9 olasılıkla ve bağımsız çalışan 3 bileşen paralel bağlanırsa sistemin çalışma olasılığı nedir?
 - 0,729
 - 0,9
 - 0,97
@@ -94,7 +94,7 @@ P(A) = 0,5, P(B | A) = 0,4, P(B | Aᶜ) = 0,2 ise P(B) kaçtır?
 > 0,5·0,4 + 0,5·0,2.
 
 ? coktan
-Yukarıdaki verilerle P(A | B) kaçtır?
+P(A) = 0,5, P(B | A) = 0,4 ve P(B | Aᶜ) = 0,2 ise P(A | B) kaçtır?
 - 0,4
 * 2/3
 - 0,5

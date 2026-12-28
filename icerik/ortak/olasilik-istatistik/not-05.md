@@ -56,6 +56,8 @@ n = 200, p = 0,01: P(X ≤ 2) binomla 0,6767, Poisson(2) ile 0,6767. {{neden:  �
 | Sınırlı partiden iade etmeden seçim | Hipergeometrik |
 | Birim zamanda/alanda olay sayısı | Poisson |
 
+- Bağımsız Poisson(λ₁) + Poisson(λ₂) = Poisson(λ₁ + λ₂). {{neden: -}}
+
 ## Sınavda nasıl çıkar?
 
 - Doğru dağılımı seçip olasılık hesaplama ("en az", "en çok", tümleyen).

@@ -206,7 +206,7 @@ Etikette genellikle 100 g veya 100 mL ve/veya porsiyon başına enerji, yağ, do
 **Vaka**: 22 yaşında üniversite öğrencisi kadın, 55 kg, 160 cm. Sabah kahvaltı yapmadan derse geldiğini, öğleye kadar yalnızca kahve içtiğini, akşamları ise "acıktığı için" fast food ve tatlı tükettiğini anlatıyor. Ağırlığını korumak istiyor; düzenli egzersiz yapmıyor (FAD 1,4).
 
 - BKİ = 55 / 1,6² ≈ **21,5 kg/m²** (normal).
-- BMH (Mifflin) = 550 + 1000 − 100 − 161 = **1289 kkal**; toplam ≈ 1289 × 1,4 ≈ **1805 kkal/gün**. {{neden: Kadınlar için Mifflin-St Jeor terimlerini toplayıp BMH değerini bul ¦ BMH değerini fiziksel aktivite katsayısıyla çarparak günlük enerjiyi bul}}
+- BMH (Mifflin) = 550 + 1000 − 110 − 161 = **1279 kkal**; toplam ≈ 1279 × 1,4 ≈ **1791 kkal/gün**. {{neden: Kadınlar için Mifflin-St Jeor terimlerini toplayıp BMH değerini bul ¦ BMH değerini fiziksel aktivite katsayısıyla çarparak günlük enerjiyi bul}}
 - Sorunlar: Kahvaltı atlama, uzun açlık süresi, akşam aşırı yeme, sebze-meyve ve süt grubunun yetersizliği, hareketsizlik.
 
 **Hemşirelik tanısı**: *Sağlığı geliştirmeye hazır beslenme* (bireyin değişim isteğine dayanarak) veya beslenme düzeninde bozukluk varsa *Etkisiz sağlık yönetimi*.

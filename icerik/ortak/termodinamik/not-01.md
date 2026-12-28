@@ -39,8 +39,8 @@ SI temel birimleri: m, kg, s, K, mol… Türetilmiş birimler:
 - **Kuvvet**: 1 N = 1 kg·m/s². **Ağırlık** W = mg (g ≈ 9,81 m/s²). Kütle her yerde aynı, ağırlık değişir. {{neden: -}}
 - **Basınç**: 1 Pa = 1 N/m²; 1 kPa = 10³ Pa; 1 bar = 10⁵ Pa = 100 kPa; **1 atm = 101,325 kPa = 760 mmHg**. {{neden: -}}
 - **Enerji**: 1 J = 1 N·m; 1 kJ = 10³ J; 1 kWh = 3600 kJ. **Güç**: 1 W = 1 J/s. {{neden: -}}
-- **Boyut tutarlılığı**: bir denklemin her terimi aynı birimde olmalıdır. Örnek: KE = ½mV² = ½·1200·25² = 375 000 J = **375 kJ** {{neden: Kinetik enerji formülüne SI birimlerini yerleştirip kilojule çevir}}
-  (90 km/h = 25 m/s). {{neden: Hızı boyut tutarlılığı için metre bölü saniyeye çevir}}
+- **Boyut tutarlılığı**: bir denklemin her terimi aynı birimde olmalıdır. Örnek: KE = ½mV² = ½·1200·25² = 375 000 J = **375 kJ**
+  (90 km/h = 25 m/s). {{neden: Kinetik enerji formülüne SI birimlerini yerleştirip kilojule çevir}}
 
 ## 5. Yoğunluk ve özgül ağırlık
 

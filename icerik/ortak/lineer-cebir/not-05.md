@@ -49,7 +49,7 @@ k ≠ 0 ⇒ tek çözüm. k = 0: R₁ + R₂ = 3x + y = 3 ⇒ c = 3 ise sonsuz �
 ## 4. Geometrik uygulamalar
 
 - **Üçgen alanı** (köşeler (x₁, y₁), (x₂, y₂), (x₃, y₃)): **Alan = (1/2) |det [x₁ y₁ 1; x₂ y₂ 1; x₃ y₃ 1]|**.
-  Determinant 0 ⇒ üç nokta **doğrusaldır**.
+  Determinant 0 ⇒ üç nokta **doğrusaldır**. {{neden: -}}
 - **İki noktadan geçen doğru**: det [x y 1; x₁ y₁ 1; x₂ y₂ 1] = 0. {{neden: -}}
 - **Paralelyüz hacmi** = |det [u; v; w]|; **dört yüzlü (tetrahedron) hacmi** = (1/6)|det|.
   Köşeler O, (1, 0, 0), (0, 2, 0), (1, 1, 3) ⇒ hacim = |6|/6 = 1. {{neden:  ¦ Köşe vektörlerinin determinantının mutlak değerini altıya bölerek hacmi bul}}

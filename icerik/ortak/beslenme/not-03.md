@@ -15,7 +15,7 @@ Besinler, **içerdikleri besin ögelerinin benzerliğine göre** gruplandırıl�
 
 ### Türkiye'de kullanılan besin grupları
 
-Türkiye'de beslenme eğitiminde ve Sağlık Bakanlığının yayımladığı **Türkiye Beslenme Rehberi (TÜBER)** gibi kaynaklarda besinler **dört temel grupta** toplanır:
+Türkiye'de beslenme eğitiminde besinler geleneksel olarak **dört temel grupta** toplanır (Sağlık Bakanlığının güncel **Türkiye Beslenme Rehberi, TÜBER 2022**, sebze ile meyveyi ayrı sayarak **beş** grup kullanır):
 
 1. **Süt ve süt ürünleri**
 2. **Et, tavuk, balık, yumurta, kurubaklagiller ve yağlı tohumlar**

@@ -32,7 +32,7 @@ Kontrol sinyalleri: **CS / EN** (yonga seçimi), **R/W'** (okuma/yazma).
 - **Kelime sayısını artırma** (adres genişletme): ek adres bitleri bir decoder ile yonga seçimi (CS) üretir.
   1K × 8 yongalardan 4K × 8 ⇒ 4 yonga, 12 adres hattı; en üst 2 bit 2 × 4 decoder ile CS'leri seçer.
 - Genel: (A × B) bellek, (a × b) yongalardan ⇒ (A/a) · (B/b) yonga.
-  Örnek: 256 × 4 yongalardan 2K × 8 ⇒ (2048/256) · (8/4) = 8 · 2 = **16 yonga**; 11 adres hattı, 3 × 8 decoder. {{neden:  ¦ Sözcük sayısı ve genişlik oranlarını çarpıp yonga sayısını ve kod çözücüyü belirle}}
+  Örnek: 256 × 4 yongalardan 2K × 8 ⇒ (2048/256) · (8/4) = 8 · 2 = **16 yonga**; 11 adres hattı, 3 × 8 decoder. {{neden:  ¦ Sözcük sayısı ve genişlik oranlarını çarp ¦  ¦ Oranları yerine koyup yonga sayısını ve kod çözücüyü belirle}}
 
 ## 4. ROM ile kombinasyonel devre
 

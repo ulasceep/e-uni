@@ -41,6 +41,7 @@ Otto'dan farkı: ısı **sabit basınçta** verilir (2–3). **Kesme (kesilme) o
 - **Basınç oranı r_p = P₂/P₁**. **η_Brayton = 1 − 1/r_p^((k−1)/k)**. {{neden:  ¦ İzantropik sıcaklık oranlarını ısıl verim ifadesinde yerine koy}}
 - w_K = c_p(T₂ − T₁), w_T = c_p(T₃ − T₄), w_net = w_T − w_K. {{neden: Adyabatik kompresör ve türbin işlerini entalpi farkından c_pΔT ile yaz}}
 - **Geri iş oranı** r_bw = w_K/w_T: gaz türbinlerinde büyüktür (%40–80); buhar santrallerinde çok küçük.
+- T₁ ve T₃ sabitken net iş, **r_p,opt = (T₃/T₁)^(k/(2(k−1)))** oranında en büyüktür; bu durumda T₂ = T₄ = √(T₁T₃). Örnek: (1300/300)^1,75 ≈ 13,0 ⇒ w_net ≈ 352,8 kJ/kg. {{neden: Net işin basınç oranına göre türevini sıfırla ¦ Sıcaklık oranını verilen üsle yükselt ¦ Bulunan basınç oranıyla türbin işinden kompresör işini çıkar}}
 - Türbin giriş sıcaklığı (T₃) malzeme dayanımıyla sınırlıdır.
 
 Örnek: T₁ = 300 K, T₃ = 1300 K, r_p = 8 ⇒ T₂ ≈ 543,4 K, T₄ ≈ 717,7 K; w_K ≈ 244,7, w_T ≈ 585,3, w_net ≈ **340,6 kJ/kg**;

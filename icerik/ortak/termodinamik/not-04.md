@@ -44,7 +44,7 @@ değerleri yaklaşık aynıdır ⇒ **genelleştirilmiş sıkıştırılabilirli
 
 - **Van der Waals**: **(P + a/v²)(v − b) = RT**. a: moleküller arası çekim, b: moleküllerin hacmi.
   a = 27R²T_kr²/(64P_kr), b = RT_kr/(8P_kr). N₂: a ≈ 0,1746 kPa·m⁶/kg², b ≈ 0,001381 m³/kg.
-  Örnek: N₂, v = 0,01 m³/kg, T = 150 K: ideal gaz P ≈ 4452 kPa, van der Waals P ≈ 3419 kPa, gerçek ≈ 3463 kPa. {{neden: Kritik nokta verilerinden van der Waals sabitlerini yaz ¦ Azotun kritik değerlerini sabit formüllerinde yerine koy}}
+  Örnek: N₂, v = 0,01 m³/kg, T = 150 K: ideal gaz P ≈ 4452 kPa, van der Waals P ≈ 3419 kPa, gerçek ≈ 3463 kPa. {{neden:  ¦ Kritik nokta verilerinden van der Waals sabitlerini yaz ¦ Azotun kritik değerlerini sabit formüllerinde yerine koy}}
 - **Beattie–Bridgeman**, **Benedict–Webb–Rubin**: daha çok sabitle daha doğru.
 - **Viryal denklemi**: Pv/RT = 1 + a(T)/v + b(T)/v² + … {{neden: -}}
 

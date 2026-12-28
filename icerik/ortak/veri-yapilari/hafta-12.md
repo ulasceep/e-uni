@@ -282,7 +282,7 @@ Hash tablosunun temel çalışma fikrini açıklayınız. m = 7 ve h(k) = k mod 
 
 ? klasik
 Hash tablolarının dört gerçek hayat kullanımını yazınız.
-= Programlama dillerindeki sözlük/map yapıları (Python dict, Java HashMap); veritabanı indeksleri ve önbellekler (cache); derleyicilerde sembol tabloları; parola özetlerinin saklanması ve doğrulanması; tekrar eden kayıtların tespiti; DNS önbelleği. Puanlama: her kullanım 2,5.
+= Programlama dillerindeki sözlük/map yapıları (Python dict, Java HashMap); veritabanı indeksleri ve önbellekler (cache); derleyicilerde sembol tabloları; tekrar eden kayıtların tespiti; DNS önbelleği. Puanlama: her kullanım 2,5.
 > Ortak nokta: anahtarla çok hızlı erişim ihtiyacı.
 
 ## orta

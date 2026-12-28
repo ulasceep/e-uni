@@ -75,6 +75,8 @@ WHERE k.notu < 60;        -- Mehmet BM201 55, Can FIZ101 45
 **Diğer komutlar**: `INSERT INTO`, `UPDATE … SET … WHERE`, `DELETE FROM … WHERE` (WHERE unutulursa **tüm** satırlar etkilenir!),
 `CREATE TABLE`.
 
+**SQL enjeksiyonu:** kullanıcı girdisi sorguya metin olarak eklenirse girdi SQL kodu gibi çalışabilir (ör. `' OR '1'='1`). Önlem: parametreli sorgu (`WHERE ad = ? AND parola = ?`).
+
 ## Sınavda nasıl çıkar?
 
 - Veri/bilgi, VTYS üstünlükleri, ACID.

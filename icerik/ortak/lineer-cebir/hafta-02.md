@@ -54,7 +54,7 @@ Aynı boyutlu her A ve B kare matrisi için AB = BA'dır.
 
 ? klasik
 A = [1 2; 3 4] ve B = [2 0; 1 −1] matrisleri için AB ve BA'yı hesaplayınız; matris çarpımı hakkında ne sonuç çıkarırsınız?
-= AB = [1·2 + 2·1  1·0 + 2·(−1); 3·2 + 4·1  3·0 + 4·(−1)] = [4 −2; 10 −4]. BA = [2·1 + 0·3  2·2 + 0·4; 1·1 − 1·3  1·2 − 1·4] = [2 4; −2 −2]. AB ≠ BA: matris çarpımı değişmeli değildir. (İzler eşittir: tr(AB) = tr(BA) = 0.) Puanlama: AB 4, BA 4, yorum 2. {{neden: Satır ve sütun çarpımıyla AB matrisini oluştur ¦ Satır ve sütun çarpımıyla BA matrisini oluştur ¦ İki çarpım farklı olduğundan değişme özelliğinin olmadığını belirt ¦ Köşegen toplamlarını karşılaştırarak izlerin eşitliğini gözlemle}}
+= AB = [1·2 + 2·1, 1·0 + 2·(−1); 3·2 + 4·1, 3·0 + 4·(−1)] = [4 −2; 10 −4]. BA = [2·1 + 0·3, 2·2 + 0·4; 1·1 − 1·3, 1·2 − 1·4] = [2 4; −2 −2]. AB ≠ BA: matris çarpımı değişmeli değildir. (İzler eşittir: tr(AB) = tr(BA) = 0.) Puanlama: AB 4, BA 4, yorum 2. {{neden: Satır ve sütun çarpımıyla AB matrisini oluştur ¦ Satır ve sütun çarpımıyla BA matrisini oluştur ¦ İki çarpım farklı olduğundan değişme özelliğinin olmadığını belirt ¦ Köşegen toplamlarını karşılaştırarak izlerin eşitliğini gözlemle}}
 > Çarpımda sıra önemlidir; işlemleri "satır × sütun" kuralıyla yapın.
 
 ? klasik
@@ -64,12 +64,12 @@ A = [1 2; 3 4] ve B = [2 0; 1 −1] verildiğine göre 2X + A = 3B denklemini sa
 
 ? klasik
 C = [1 −1 2; 0 3 1] (2 × 3) ve D = [2 1; 1 0; −1 4] (3 × 2) için CD ve DC'yi hesaplayınız; boyutlarını ve izlerini karşılaştırınız.
-= CD (2 × 2) = [2 − 1 − 2  1 + 0 + 8; 0 + 3 − 1  0 + 0 + 4] = [−1 9; 2 4]. DC (3 × 3) = [2 1 5; 1 −1 2; −1 13 2]. Boyutlar farklı (2 × 2 ve 3 × 3), ama tr(CD) = −1 + 4 = 3 ve tr(DC) = 2 − 1 + 2 = 3: eşit. Puanlama: CD 4, DC 4, iz karşılaştırması 2. {{neden: Satır ve sütun çarpımıyla CD matrisini oluştur ¦ Satır ve sütun çarpımıyla DC matrisini oluştur ¦ İki çarpımın boyutlarını ve köşegen toplamlarını karşılaştır}}
+= CD (2 × 2) = [2 − 1 − 2, 1 + 0 + 8; 0 + 3 − 1, 0 + 0 + 4] = [−1 9; 2 4]. DC (3 × 3) = [2 1 5; 1 −1 2; −1 13 2]. Boyutlar farklı (2 × 2 ve 3 × 3), ama tr(CD) = −1 + 4 = 3 ve tr(DC) = 2 − 1 + 2 = 3: eşit. Puanlama: CD 4, DC 4, iz karşılaştırması 2. {{neden: Satır ve sütun çarpımıyla CD matrisini oluştur ¦ Satır ve sütun çarpımıyla DC matrisini oluştur ¦ İki çarpımın boyutlarını ve köşegen toplamlarını karşılaştır}}
 > tr(AB) = tr(BA) özelliği boyutlar farklıyken bile geçerlidir.
 
 ? klasik
 A = [1 2; 3 4] için Aᵀ, AᵀA ve AAᵀ'yi hesaplayınız. AᵀA'nın simetrik olduğunu gözlemleyip genel olarak ispatlayınız.
-= Aᵀ = [1 3; 2 4]. AᵀA = [1 + 9  2 + 12; 2 + 12  4 + 16] = [10 14; 14 20]. AAᵀ = [1 + 4  3 + 8; 3 + 8  9 + 16] = [5 11; 11 25]. Her ikisi de simetrik. İspat: (AᵀA)ᵀ = Aᵀ(Aᵀ)ᵀ = AᵀA. Puanlama: hesaplar 6, ispat 4. {{neden: Satır ve sütunların yerini değiştirerek devriği yaz ¦ Devrik matris ile A matrisini çarp ¦ A matrisi ile devriğini çarp ¦ Çarpımın devriği ve çift devrik kurallarını uygula}}
+= Aᵀ = [1 3; 2 4]. AᵀA = [1 + 9, 2 + 12; 2 + 12, 4 + 16] = [10 14; 14 20]. AAᵀ = [1 + 4, 3 + 8; 3 + 8, 9 + 16] = [5 11; 11 25]. Her ikisi de simetrik. İspat: (AᵀA)ᵀ = Aᵀ(Aᵀ)ᵀ = AᵀA. Puanlama: hesaplar 6, ispat 4. {{neden: Satır ve sütunların yerini değiştirerek devriği yaz ¦ Devrik matris ile A matrisini çarp ¦ A matrisi ile devriğini çarp ¦ Çarpımın devriği ve çift devrik kurallarını uygula}}
 > AᵀA en küçük kareler yönteminde (14. hafta) karşımıza çıkar.
 
 ? klasik
@@ -136,17 +136,17 @@ Her A matrisi için AAᵀ tanımlıdır ve simetriktir.
 
 ? klasik
 A = [1 2; 2 4] ve B = [2 −4; −1 2] için AB ve BA'yı hesaplayınız. Sonuç, sıradan sayılardaki "ab = 0 ise a = 0 veya b = 0" kuralı hakkında ne söyler?
-= AB = [2 − 2  −4 + 4; 4 − 4  −8 + 8] = [0 0; 0 0]. BA = [2 − 8  4 − 16; −1 + 4  −2 + 8] = [−6 −12; 3 6] ≠ 0. A ≠ 0, B ≠ 0 olduğu hâlde AB = 0: matrislerde sıfır bölen vardır; kural geçerli değildir. Ayrıca AB = 0 iken BA ≠ 0 olabilir. Puanlama: AB 3, BA 3, yorum 4. {{neden: Satır ve sütun çarpımıyla AB matrisinin sıfır olduğunu göster ¦ Satır ve sütun çarpımıyla BA matrisinin sıfır olmadığını göster ¦ Değişme özelliği olmadığından çarpımlardan biri sıfırken diğeri olmayabilir}}
+= AB = [2 − 2, −4 + 4; 4 − 4, −8 + 8] = [0 0; 0 0]. BA = [2 − 8, 4 − 16; −1 + 4, −2 + 8] = [−6 −12; 3 6] ≠ 0. A ≠ 0, B ≠ 0 olduğu hâlde AB = 0: matrislerde sıfır bölen vardır; kural geçerli değildir. Ayrıca AB = 0 iken BA ≠ 0 olabilir. Puanlama: AB 3, BA 3, yorum 4. {{neden: Satır ve sütun çarpımıyla AB matrisinin sıfır olduğunu göster ¦ Satır ve sütun çarpımıyla BA matrisinin sıfır olmadığını göster ¦ Değişme özelliği olmadığından çarpımlardan biri sıfırken diğeri olmayabilir}}
 > Bu yüzden matris denklemlerinde "iki tarafı A'ya bölmek" yapılamaz; yalnızca A tersinirse A⁻¹ ile çarpılır.
 
 ? klasik
 A = [1 2; 3 4], B = [2 0; 1 −1] için (A + B)² ve A² + 2AB + B²'yi hesaplayıp karşılaştırınız. Farkın nedenini açıklayınız.
-= A + B = [3 2; 4 3] ⇒ (A + B)² = [9 + 8  6 + 6; 12 + 12  8 + 9] = [17 12; 24 17]. A² = [7 10; 15 22], AB = [4 −2; 10 −4], B² = [4 0; 1 1]. A² + 2AB + B² = [7 + 8 + 4  10 − 4 + 0; 15 + 20 + 1  22 − 8 + 1] = [19 6; 36 15]. Farklı, çünkü (A + B)² = A² + AB + BA + B² ve AB ≠ BA. Kontrol: A² + AB + BA + B² = [17 12; 24 17] ✓. Puanlama: hesaplar 7, açıklama 3. {{neden: A ve B matrislerini eleman eleman topla ¦ Toplam matrisini kendisiyle çarp ¦ A ve B matrislerinin kareleri ile AB çarpımını oluştur ¦ Elde edilen matrisleri katsayılarıyla topla ¦ Dağılma özelliğini açıp çarpımın değişmeli olmadığını belirt ¦ Doğru açılımı toplayarak önceki sonuçla eşleştiğini doğrula}}
+= A + B = [3 2; 4 3] ⇒ (A + B)² = [9 + 8, 6 + 6; 12 + 12, 8 + 9] = [17 12; 24 17]. A² = [7 10; 15 22], AB = [4 −2; 10 −4], B² = [4 0; 1 1]. A² + 2AB + B² = [7 + 8 + 4, 10 − 4 + 0; 15 + 20 + 1, 22 − 8 + 1] = [19 6; 36 15]. Farklı, çünkü (A + B)² = A² + AB + BA + B² ve AB ≠ BA. Kontrol: A² + AB + BA + B² = [17 12; 24 17] ✓. Puanlama: hesaplar 7, açıklama 3. {{neden: A ve B matrislerini eleman eleman topla ¦ Toplam matrisini kendisiyle çarp ¦ A ve B matrislerinin kareleri ile AB çarpımını oluştur ¦ Elde edilen matrisleri katsayılarıyla topla ¦ Dağılma özelliğini açıp çarpımın değişmeli olmadığını belirt ¦ Doğru açılımı toplayarak önceki sonuçla eşleştiğini doğrula}}
 > Özdeşlikler (a + b)² = a² + 2ab + b² yalnızca AB = BA olduğunda matrislere taşınır.
 
 ? klasik
 M = [2 1; 0 3] için M² − 5M + 6I'yı hesaplayınız. Bu sonuçtan yararlanarak M³'ü M ve I cinsinden yazınız.
-= M² = [4 5; 0 9]. M² − 5M + 6I = [4 − 10 + 6  5 − 5; 0  9 − 15 + 6] = [0 0; 0 0]. Buna göre M² = 5M − 6I ⇒ M³ = M·M² = 5M² − 6M = 5(5M − 6I) − 6M = 19M − 30I = [8 19; 0 27]. Kontrol: M³ = [8 19; 0 27] (doğrudan: köşegen 2³, 3³ ✓). Puanlama: polinom 5, M³ 5. {{neden: M matrisini kendisiyle çarp ¦ Matris polinomunu eleman eleman toplayıp sıfır matrisini bul ¦ Polinom eşitliğinden M karesini yalnız bırak ¦ İki tarafı M ile çarpıp karesini tekrar yerine koy ¦ Üst üçgen matrisin köşegen kuvvetleriyle sonucu doğrula}}
+= M² = [4 5; 0 9]. M² − 5M + 6I = [4 − 10 + 6, 5 − 5; 0, 9 − 15 + 6] = [0 0; 0 0]. Buna göre M² = 5M − 6I ⇒ M³ = M·M² = 5M² − 6M = 5(5M − 6I) − 6M = 19M − 30I = [8 19; 0 27]. Kontrol: M³ = [8 19; 0 27] (doğrudan: köşegen 2³, 3³ ✓). Puanlama: polinom 5, M³ 5. {{neden: M matrisini kendisiyle çarp ¦ Matris polinomunu eleman eleman toplayıp sıfır matrisini bul ¦ Polinom eşitliğinden M karesini yalnız bırak ¦ İki tarafı M ile çarpıp karesini tekrar yerine koy ¦ Üst üçgen matrisin köşegen kuvvetleriyle sonucu doğrula}}
 > Bu, Cayley–Hamilton teoreminin (12. hafta) bir örneğidir.
 
 ? klasik
@@ -187,7 +187,7 @@ X = [1 a; 0 1] ve Y = [1 0; b 1] matrisleri hangi koşulda değişmelidir (XY = 
 - a + b = 0
 - a = 1
 - Her a, b için
-> XY = [1 + ab  a; b  1], YX = [1  a; b  1 + ab]. {{neden: Her iki sıradaki çarpımı yazıp elemanları karşılaştırmaya hazırla}}
+> XY = [1 + ab, a; b, 1], YX = [1, a; b, 1 + ab]. {{neden: Her iki sıradaki çarpımı yazıp elemanları karşılaştırmaya hazırla}}
 
 ? coktan
 Üçgen grafın komşuluk matrisi A = [0 1 1; 1 0 1; 1 1 0] ise A²'nin (1, 1) elemanı kaçtır?
@@ -233,7 +233,7 @@ A = [1 2 3; 4 5 6; 7 8 9] matrisini simetrik ve ters simetrik iki matrisin topla
 
 ? klasik
 X = [1 a; 0 1] ve Y = [1 0; b 1] için XY ve YX'i hesaplayınız. Hangi a, b değerlerinde XY = YX olur?
-= XY = [1 + ab  a; b  1], YX = [1  a; b  1 + ab]. Eşitlik için (1, 1) ve (2, 2) elemanlarından ab = 0 gerekir: a = 0 veya b = 0. Puanlama: çarpımlar 6, koşul 4. {{neden: Satır ve sütun çarpımıyla XY ve YX matrislerini oluştur ¦ Karşılık gelen köşegen elemanlarını eşitleyerek değişme koşulunu çıkar}}
+= XY = [1 + ab, a; b, 1], YX = [1, a; b, 1 + ab]. Eşitlik için (1, 1) ve (2, 2) elemanlarından ab = 0 gerekir: a = 0 veya b = 0. Puanlama: çarpımlar 6, koşul 4. {{neden: Satır ve sütun çarpımıyla XY ve YX matrislerini oluştur ¦ Karşılık gelen köşegen elemanlarını eşitleyerek değişme koşulunu çıkar}}
 > Değişmelilik özel durumdur; birim matris ve köşegen matrisler kendi aralarında değişmelidir.
 
 ? klasik
@@ -243,12 +243,12 @@ X = [1 a; 0 1] ve Y = [1 0; b 1] için XY ve YX'i hesaplayınız. Hangi a, b de�
 
 ? klasik
 θ açısıyla döndürme matrisi R(θ) = [cos θ −sin θ; sin θ cos θ] veriliyor. (a) R(α)R(β) = R(α + β) olduğunu gösteriniz. (b) R(30°)'yi (2, 0) vektörüne uygulayınız. (c) R(30°)¹² nedir?
-= (a) R(α)R(β) = [cos α cos β − sin α sin β  −(cos α sin β + sin α cos β); sin α cos β + cos α sin β  cos α cos β − sin α sin β] = [cos(α + β) −sin(α + β); sin(α + β) cos(α + β)] = R(α + β). (b) (2 cos 30°, 2 sin 30°) = (√3, 1). (c) R(30°)¹² = R(360°) = I. Puanlama: (a) 5, (b) 2, (c) 3. {{neden: Matrisleri çarpıp trigonometrik toplam formüllerini uygula ¦ Döndürme matrisini verilen vektöre uygulayıp değerleri yaz ¦ Açı toplama özelliğini yineleyerek tam tur döndürmenin birim olduğunu göster}}
+= (a) R(α)R(β) = [cos α cos β − sin α sin β, −(cos α sin β + sin α cos β); sin α cos β + cos α sin β, cos α cos β − sin α sin β] = [cos(α + β) −sin(α + β); sin(α + β) cos(α + β)] = R(α + β). (b) (2 cos 30°, 2 sin 30°) = (√3, 1). (c) R(30°)¹² = R(360°) = I. Puanlama: (a) 5, (b) 2, (c) 3. {{neden: Matrisleri çarpıp trigonometrik toplam formüllerini uygula ¦ Döndürme matrisini verilen vektöre uygulayıp değerleri yaz ¦ Açı toplama özelliğini yineleyerek tam tur döndürmenin birim olduğunu göster}}
 > Döndürmeler değişmelidir: R(α)R(β) = R(β)R(α).
 
 ? klasik
 A = [3 1; 2 −1] için A² − 2A − 5I = 0 olduğunu gösteriniz. Buradan yararlanarak A'nın tersinir olduğunu gösterip A⁻¹'i A ve I cinsinden yazınız.
-= A² = [9 + 2  3 − 1; 6 − 2  2 + 1] = [11 2; 4 3]. A² − 2A − 5I = [11 − 6 − 5  2 − 2; 4 − 4  3 + 2 − 5] = 0 ✓. A² − 2A = 5I ⇒ A(A − 2I) = 5I ⇒ A·(A − 2I)/5 = I ⇒ A⁻¹ = (A − 2I)/5 = [1/5 1/5; 2/5 −3/5]. Kontrol: AA⁻¹ = [3/5 + 2/5  3/5 − 3/5; 2/5 − 2/5  2/5 + 3/5] = I ✓. Puanlama: polinom 4, ters 4, kontrol 2. {{neden: A matrisini kendisiyle çarp ¦ Polinom ifadesini eleman eleman toplayıp sıfır matrisini doğrula ¦ Birim matris terimini eşitliğin karşı tarafına at ¦ Sol tarafı A ortak çarpan parantezine al ¦ İki tarafı skaler katsayıya bölerek sağda birim matris elde et ¦ Ters matris tanımından A tersini doğrudan oku ve yaz ¦ A ile bulduğun tersi çarpıp birim matrisi doğrula}}
+= A² = [9 + 2, 3 − 1; 6 − 2, 2 + 1] = [11 2; 4 3]. A² − 2A − 5I = [11 − 6 − 5, 2 − 2; 4 − 4, 3 + 2 − 5] = 0 ✓. A² − 2A = 5I ⇒ A(A − 2I) = 5I ⇒ A·(A − 2I)/5 = I ⇒ A⁻¹ = (A − 2I)/5 = [1/5 1/5; 2/5 −3/5]. Kontrol: AA⁻¹ = [3/5 + 2/5, 3/5 − 3/5; 2/5 − 2/5, 2/5 + 3/5] = I ✓. Puanlama: polinom 4, ters 4, kontrol 2. {{neden: A matrisini kendisiyle çarp ¦ Polinom ifadesini eleman eleman toplayıp sıfır matrisini doğrula ¦ Birim matris terimini eşitliğin karşı tarafına at ¦ Sol tarafı A ortak çarpan parantezine al ¦ İki tarafı skaler katsayıya bölerek sağda birim matris elde et ¦ Ters matris tanımından A tersini doğrudan oku ve yaz ¦ A ile bulduğun tersi çarpıp birim matrisi doğrula}}
 > Matris polinomu sabit terimi sıfırdan farklıysa ters, polinomdan doğrudan okunur.
 
 ## kolay

@@ -141,7 +141,7 @@ Yatay bir BC kirişi C'den mafsallı, B ucundan eğik bir AB çubuğuyla asılm�
 > Çubuk elemanlar yalnız eksenel kuvvet taşır.
 
 ? klasik
-Önceki problemde BC kirişi C'de 25 mm çaplı pimle çift kayma oluşturan bir çatala bağlanmıştır. Pimdeki ortalama kayma gerilmesini bulunuz.
+40 kN eksenel basma kuvveti taşıyan BC kirişi C'de 25 mm çaplı pimle çift kayma oluşturan bir çatala bağlanmıştır. Pimdeki ortalama kayma gerilmesini bulunuz.
 = Pime gelen kuvvet F_BC = 40 kN. Çift kayma ⇒ her kesitte V = 20 kN. A = π·25²/4 = 490,9 mm². τ = 20 000/490,9 ≈ **40,7 MPa**. Puanlama: kuvvet 2, çift kayma 2, sonuç 3. {{neden:  ¦  ¦ Toplam kuvveti iki kesme düzlemine eşit paylaştır ¦ Pimin dairesel kesit alanını bul ¦ Bir kesitteki kesme kuvvetini pim alanına böl}}
 > Aynı pim tek kaymada 81,5 MPa gerilme altında kalırdı.
 

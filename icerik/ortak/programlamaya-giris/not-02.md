@@ -7,7 +7,7 @@ nasıl yazıldığını, **derleme** sürecinde neler olduğunu, `printf` ile ek
 
 - Donanıma yakın, hızlı ve küçük bir dildir; işletim sistemleri (Linux), gömülü sistemler ve pek çok dilin derleyicisi C ile yazılmıştır.
 - Bellek, işaretçi gibi kavramları açıkça gösterdiği için **bilgisayarın nasıl çalıştığını** öğretir.
-- C, Java, C#, JavaScript gibi pek çok dilin sözdizimi C'den gelir.
+- C++, Java, C#, JavaScript gibi pek çok dilin sözdizimi C'den gelir.
 
 ## 2. Kaynak koddan çalışan programa
 

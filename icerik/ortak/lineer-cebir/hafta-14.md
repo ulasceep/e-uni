@@ -240,7 +240,7 @@ P bir izdüşüm matrisiyse I − P de bir izdüşüm matrisidir.
 
 ? klasik
 (Final tekrarı) A = [2 1; 1 2] matrisinin özdeğer ve özvektörlerini bulunuz, ortogonal köşegenleştirip A¹⁰'u hesaplayınız.
-= λ² − 4λ + 3 = (λ − 1)(λ − 3). λ = 3: (1, 1); λ = 1: (1, −1). Q = (1/√2)[1 1; 1 −1], D = diag(3, 1). A¹⁰ = Q diag(3¹⁰, 1) Qᵀ = (1/2)[3¹⁰ + 1  3¹⁰ − 1; 3¹⁰ − 1  3¹⁰ + 1] = [29525 29524; 29524 29525] (3¹⁰ = 59049). Puanlama: özdeğer/özvektör 4, Q ve D 2, A¹⁰ 4. {{neden: Karakteristik polinomu bul ve çarpanlarına ayır ¦ İlk özdeğer için homojen sistemi çözerek özvektörü bul ¦ İkinci özdeğer için homojen sistemi çözerek özvektörü bul ¦ Özvektörleri birim yapıp Q sütunlarına, özdeğerleri D köşegenine yerleştir ¦ Ortogonal köşegenleştirme kuvvet formülünü uygulayıp matris çarpımını aç}}
+= λ² − 4λ + 3 = (λ − 1)(λ − 3). λ = 3: (1, 1); λ = 1: (1, −1). Q = (1/√2)[1 1; 1 −1], D = diag(3, 1). A¹⁰ = Q diag(3¹⁰, 1) Qᵀ = (1/2)[3¹⁰ + 1, 3¹⁰ − 1; 3¹⁰ − 1, 3¹⁰ + 1] = [29525 29524; 29524 29525] (3¹⁰ = 59049). Puanlama: özdeğer/özvektör 4, Q ve D 2, A¹⁰ 4. {{neden: Karakteristik polinomu bul ve çarpanlarına ayır ¦ İlk özdeğer için homojen sistemi çözerek özvektörü bul ¦ İkinci özdeğer için homojen sistemi çözerek özvektörü bul ¦ Özvektörleri birim yapıp Q sütunlarına, özdeğerleri D köşegenine yerleştir ¦ Ortogonal köşegenleştirme kuvvet formülünü uygulayıp matris çarpımını aç}}
 > Kontrol: tr A¹⁰ = 59050 = 3¹⁰ + 1¹⁰ ✓. {{neden: Matris izinin özdeğer kuvvetleri toplamına eşitliğini doğrula}}
 
 ## orta
@@ -254,7 +254,7 @@ b = (1, 2, 3) noktasının x + y + z = 0 düzlemine dik izdüşümünü ve düzl
 
 ? klasik
 Q n × n ortogonal (QᵀQ = I) ise (a) ‖Qx‖ = ‖x‖, (b) (Qx)·(Qy) = x·y, (c) det Q = ±1 olduğunu gösteriniz. Q = [cos θ −sin θ; sin θ cos θ] için yorumlayınız.
-= (a) ‖Qx‖² = (Qx)ᵀ(Qx) = xᵀQᵀQx = xᵀx = ‖x‖². (b) (Qx)ᵀ(Qy) = xᵀQᵀQy = xᵀy. (c) det(QᵀQ) = (det Q)² = det I = 1 ⇒ det Q = ±1. Döndürme matrisi: QᵀQ = [cos² + sin²  0; 0  sin² + cos²] = I, det = cos²θ + sin²θ = 1: uzunluk ve açıyı korur (yansıma olmadan döndürme). Puanlama: (a) 3, (b) 2, (c) 3, yorum 2. {{neden: Normun karesini devrik çarpımla aç ve QᵀQ birim özelliğini kullan ¦ İç çarpımı devrikle yazıp QᵀQ birim matrisini sadeleştir ¦ Ortogonal eşitliğin determinantını al ve çarpım ile devrik kurallarını uygula ¦ Karesi bir olan determinantın olası değerlerini yaz}}
+= (a) ‖Qx‖² = (Qx)ᵀ(Qx) = xᵀQᵀQx = xᵀx = ‖x‖². (b) (Qx)ᵀ(Qy) = xᵀQᵀQy = xᵀy. (c) det(QᵀQ) = (det Q)² = det I = 1 ⇒ det Q = ±1. Döndürme matrisi: QᵀQ = [cos² + sin², 0; 0, sin² + cos²] = I, det = cos²θ + sin²θ = 1: uzunluk ve açıyı korur (yansıma olmadan döndürme). Puanlama: (a) 3, (b) 2, (c) 3, yorum 2. {{neden: Normun karesini devrik çarpımla aç ve QᵀQ birim özelliğini kullan ¦ İç çarpımı devrikle yazıp QᵀQ birim matrisini sadeleştir ¦ Ortogonal eşitliğin determinantını al ve çarpım ile devrik kurallarını uygula ¦ Karesi bir olan determinantın olası değerlerini yaz}}
 > det Q = −1 olanlar yansıma içerir.
 
 ? klasik

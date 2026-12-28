@@ -69,7 +69,7 @@ V vektör uzayının, aynı işlemlerle kendisi de vektör uzayı olan alt küme
 - **W₁ ∩ W₂** her zaman alt uzaydır.
 - **W₁ ∪ W₂** genellikle **değildir** (iki eksen örneği); yalnızca biri diğerini içeriyorsa alt uzaydır.
 - **W₁ + W₂ = {w₁ + w₂}**: her zaman alt uzaydır ve W₁ ile W₂'yi içeren en küçük alt uzaydır.
-  ℝ³'te iki farklı düzlem (orijinden geçen) ⇒ kesişim bir doğru, toplam ℝ³.
+  ℝ³'te iki farklı düzlem (orijinden geçen) ⇒ kesişim bir doğru, toplam ℝ³. {{neden: -}}
 
 ## Sınavda nasıl çıkar?
 

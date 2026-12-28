@@ -31,6 +31,8 @@ Türkiye'de Türk Hipertansiyon Uzlaşı Raporu ve Avrupa kılavuzları (ESC/ESH
 | Evre 3 hipertansiyon | ≥ 180 | ve/veya | ≥ 110 |
 | İzole sistolik hipertansiyon | ≥ 140 | ve | < 90 |
 
+> ESC'nin 2024 kılavuzu bu ara basamakları kaldırıp "yükselmemiş (<120/70)", "yükselmiş (120–139/70–89)" ve "hipertansiyon (≥140/90)" ayrımına geçmiştir; tanı eşiği değişmemiştir.
+
 Sistolik ve diyastolik farklı sınıfa düşerse **yüksek kategori** seçilir (ör. 164/96 mmHg'da sistolik Evre 2, diyastolik Evre 1 aralığındadır; hasta Evre 2 sayılır). İleri yaşta damar sertliği nedeniyle yalnızca büyük tansiyonun yükseldiği **izole sistolik hipertansiyon** sıktır.
 
 Kontrolsüz hipertansiyon **hedef organ hasarına** (target organ damage) yol açar: kalpte sol karıncık kalınlaşması (**sol ventrikül hipertrofisi**) ve kalp yetmezliği, beyinde inme, böbrekte damar hasarı (**hipertansif nefropati**) ve gözde ağ tabaka hasarı (**hipertansif retinopati**) gelişir.

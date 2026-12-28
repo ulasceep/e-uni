@@ -103,7 +103,7 @@ Tanım kümesi tam sayılar olmak üzere ∀x ∃y (x + y = 0) ifadesi nedir?
 > Her x için y = −x seçilebilir.
 
 ? coktan
-Aynı tanım kümesinde ∃y ∀x (x + y = 0) ifadesi nedir?
+Tanım kümesi tam sayılar olmak üzere ∃y ∀x (x + y = 0) ifadesi nedir?
 * Yanlış
 - Doğru
 - Önerme değil
@@ -163,7 +163,7 @@ Tanım kümesi tam sayılar olmak üzere ∀x ∃y (x + y = 0) ve ∃y ∀x (x +
 > ∀x∃y'de y, x'in fonksiyonu olabilir; ∃y∀x'te olamaz.
 
 ? klasik
-¬∀x ∃y (x < y) ifadesinin değilini niceleyicileri içeri iterek adım adım yazınız; tanım kümesi doğal sayılar olmak üzere asıl ifadenin ve değilinin doğruluğunu belirtiniz.
+∀x ∃y (x < y) ifadesinin değilini niceleyicileri içeri iterek adım adım yazınız; tanım kümesi doğal sayılar olmak üzere asıl ifadenin ve değilinin doğruluğunu belirtiniz.
 = ¬∀x ∃y (x < y) ≡ ∃x ¬∃y (x < y) ≡ ∃x ∀y ¬(x < y) ≡ ∃x ∀y (x ≥ y). Asıl ifade ∀x ∃y (x < y): her doğal sayıdan büyük bir doğal sayı vardır ⇒ doğru. Dolayısıyla değili (∃x ∀y (x ≥ y), "en büyük doğal sayı vardır") yanlıştır. Puanlama: adımlar 6, doğruluklar 4.
 > Her niceleyici çevrilir, en sonda yüklem olumsuzlanır.
 
@@ -254,7 +254,7 @@ Bir fonksiyonun birebir olmasının tanımı "∀a ∀b (f(a) = f(b) → a = b)"
 > ¬(p → q) ≡ p ∧ ¬q dönüşümü niceleyicili ifadelerde de kullanılır.
 
 ? klasik
-Tanım kümesi bir sınıftaki öğrenciler, C(x): "x'in bilgisayarı var", A(x, y): "x ile y arkadaştır" olsun. Şu cümleleri sembolik yazınız: (a) Her öğrencinin bilgisayarı var ya da bilgisayarı olan bir arkadaşı var. (b) Sınıfta herkesle arkadaş olan bir öğrenci var. (c) Hiçbir öğrencinin bütün arkadaşlarının bilgisayarı yoktur.
+Tanım kümesi bir sınıftaki öğrenciler, C(x): "x'in bilgisayarı var", A(x, y): "x ile y arkadaştır" olsun. Şu cümleleri sembolik yazınız: (a) Her öğrencinin bilgisayarı var ya da bilgisayarı olan bir arkadaşı var. (b) Sınıfta herkesle arkadaş olan bir öğrenci var. (c) Bütün arkadaşlarının bilgisayarı olan bir öğrenci yoktur.
 = (a) ∀x (C(x) ∨ ∃y (A(x, y) ∧ C(y))) (b) ∃x ∀y (x ≠ y → A(x, y)) (c) ¬∃x ∀y (A(x, y) → C(y)) ≡ ∀x ∃y (A(x, y) ∧ ¬C(y)). Puanlama: (a) 4, (b) 3, (c) 3.
 > (b)'de "kendisiyle arkadaş olmak" durumunu dışlamak için x ≠ y koşulu eklenir.
 

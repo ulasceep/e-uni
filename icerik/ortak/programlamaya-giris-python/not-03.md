@@ -88,7 +88,8 @@ x = 5
 x += 3    # 8
 x *= 2    # 16
 x %= 5    # 1
-x //= 2, x **= 2 …
+x //= 2   # 0
+x **= 2   # 0
 ```
 
 > 💡 Python'da `++` ve `--` operatörleri **yoktur**; `x += 1` yazılır.

@@ -68,7 +68,20 @@ Hiçbir geçerli yeri göstermeyen bir işaretçiye atanması önerilen değer h
 
 ? klasik
 İki tam sayıyı takas eden fonksiyonu işaretçi kullanarak yazınız ve main'de nasıl çağrılacağını gösteriniz. x = 3, y = 7 için sonucu veriniz.
-= void takas(int *a, int *b) { int t = *a; *a = *b; *b = t; } main: takas(&x, &y); printf("%d %d", x, y); ⇒ 7 3. Puanlama: parametre tipleri 2, gövde 4, & ile çağrı 2, sonuç 2.
+=
+```c
+void takas(int *a, int *b) {
+    int t = *a;
+    *a = *b;
+    *b = t;
+}
+```
+main:
+```c
+takas(&x, &y);
+printf("%d %d", x, y);
+```
+⇒ 7 3. Puanlama: parametre tipleri 2, gövde 4, & ile çağrı 2, sonuç 2.
 > Fonksiyon adresleri aldığı için main'deki değişkenleri değiştirebilir.
 
 ? klasik
@@ -78,7 +91,15 @@ Hiçbir geçerli yeri göstermeyen bir işaretçiye atanması önerilen değer h
 
 ? klasik
 Bir sayının değerini iki katına çıkaran `void ikiKat(int *p)` fonksiyonunu yazınız. y = 5 iken fonksiyon iki kez çağrılırsa y'nin son değerini bulunuz.
-= void ikiKat(int *p) { *p *= 2; } ikiKat(&y); ikiKat(&y); ⇒ y = 20. Puanlama: fonksiyon 5, çağrı 2, sonuç 3.
+=
+```c
+void ikiKat(int *p) {
+    *p *= 2;
+}
+ikiKat(&y);
+ikiKat(&y);
+```
+⇒ y = 20. Puanlama: fonksiyon 5, çağrı 2, sonuç 3.
 > *p *= 2, *p = *p * 2 ile aynıdır.
 
 ? klasik
@@ -100,7 +121,19 @@ printf("%d\n", *q);
 
 ? klasik
 Bir bölme işleminin hem bölümünü hem kalanını döndüren `void bol(int a, int b, int *q, int *r)` fonksiyonunu yazınız ve bol(17, 5, …) sonuçlarını veriniz.
-= void bol(int a, int b, int *q, int *r) { *q = a / b; *r = a % b; } main: int q, r; bol(17, 5, &q, &r); ⇒ 3 ve 2. Puanlama: fonksiyon 5, çağrı 3, sonuçlar 2.
+=
+```c
+void bol(int a, int b, int *q, int *r) {
+    *q = a / b;
+    *r = a % b;
+}
+```
+main:
+```c
+int q, r;
+bol(17, 5, &q, &r);
+```
+⇒ 3 ve 2. Puanlama: fonksiyon 5, çağrı 3, sonuçlar 2.
 > return yalnızca bir değer döndürebilir; işaretçi parametreleri birden fazla sonuç döndürmeyi sağlar.
 
 ## orta
@@ -171,7 +204,19 @@ Dizi adı bir işaretçi değişkeni gibi artırılabilir: `arr++;`
 
 ? klasik
 Bir dizinin en küçük ve en büyük elemanını işaretçi parametreleri aracılığıyla döndüren `void minmax(int a[], int n, int *mn, int *mx)` fonksiyonunu yazınız. {4, −2, 9, 0, 7} için sonuçları veriniz.
-= void minmax(int a[], int n, int *mn, int *mx) { *mn = *mx = a[0]; for (int i = 1; i < n; i++) { if (a[i] < *mn) *mn = a[i]; if (a[i] > *mx) *mx = a[i]; } } ⇒ −2 ve 9. Puanlama: başlangıç 2, döngü 5, sonuçlar 3.
+=
+```c
+void minmax(int a[], int n, int *mn, int *mx) {
+    *mn = *mx = a[0];
+    for (int i = 1; i < n; i++) {
+        if (a[i] < *mn)
+            *mn = a[i];
+        if (a[i] > *mx)
+            *mx = a[i];
+    }
+}
+```
+⇒ −2 ve 9. Puanlama: başlangıç 2, döngü 5, sonuçlar 3.
 > Çağrı: int mn, mx; minmax(h, 5, &mn, &mx);
 
 ? klasik
@@ -181,7 +226,16 @@ Bir dizinin en küçük ve en büyük elemanını işaretçi parametreleri arac�
 
 ? klasik
 Bir dizinin elemanlarının toplamını indis kullanmadan, yalnızca işaretçi aritmetiğiyle hesaplayan fonksiyonu yazınız. {10, 20, 30, 40, 50} için sonucu veriniz.
-= int topla(int *a, int n) { int s = 0; for (int *p = a; p < a + n; p++) s += *p; return s; } ⇒ 150. Puanlama: işaretçi döngüsü 5, toplama 3, sonuç 2.
+=
+```c
+int topla(int *a, int n) {
+    int s = 0;
+    for (int *p = a; p < a + n; p++)
+        s += *p;
+    return s;
+}
+```
+⇒ 150. Puanlama: işaretçi döngüsü 5, toplama 3, sonuç 2.
 > a + n, dizinin son elemanından bir sonraki adresi gösterir ve döngünün bitiş sınırıdır.
 
 ? klasik
@@ -190,17 +244,51 @@ Aşağıdaki fonksiyon neden çağırandaki işaretçiyi NULL yapmaz? Açıklay�
 void f(int *p) { p = NULL; }
 int main(void) { int k = 1; int *pk = &k; f(pk); /* pk hâlâ &k */ }
 ```
-= İşaretçinin kendisi de değer ile gönderilir: f, pk'nin kopyası olan p'yi alır ve yalnızca kopyayı NULL yapar. pk değişmez ve k'yi göstermeye devam eder. Çağırandaki işaretçiyi değiştirmek için işaretçinin adresi (int **pp) gönderilmelidir: void f(int **pp) { *pp = NULL; } f(&pk);. Puanlama: açıklama 6, çözüm 4.
+= İşaretçinin kendisi de değer ile gönderilir: f, pk'nin kopyası olan p'yi alır ve yalnızca kopyayı NULL yapar. pk değişmez ve k'yi göstermeye devam eder. Çağırandaki işaretçiyi değiştirmek için işaretçinin adresi (int **pp) gönderilmelidir:
+```c
+void f(int **pp) {
+    *pp = NULL;
+}
+f(&pk);
+```
+Puanlama: açıklama 6, çözüm 4.
 > *p = … verinin kendisini, p = … ise yalnızca yerel kopyayı değiştirir.
 
 ? klasik
 Bir diziyi iki işaretçi (baş ve son) kullanarak ters çeviren kodu yazınız. {1, 2, 3, 4} için sonucu veriniz.
-= int *lo = B, *hi = B + n − 1; while (lo < hi) { int t = *lo; *lo = *hi; *hi = t; lo++; hi−−; } ⇒ 4 3 2 1. Puanlama: işaretçilerin başlatılması 3, döngü koşulu 2, takas ve ilerletme 3, sonuç 2.
+=
+```c
+int *lo = B, *hi = B + n - 1;
+while (lo < hi) {
+    int t = *lo;
+    *lo = *hi;
+    *hi = t;
+    lo++;
+    hi--;
+}
+```
+⇒ 4 3 2 1. Puanlama: işaretçilerin başlatılması 3, döngü koşulu 2, takas ve ilerletme 3, sonuç 2.
 > İşaretçiler karşılaştırma operatörleriyle karşılaştırılabilir.
 
 ? klasik
 Bir stringin uzunluğunu işaretçiyle bulan `int uzunluk(const char *s)` fonksiyonunu yazınız. "kedi" için sonucu veriniz.
-= int uzunluk(const char *s) { const char *p = s; while (*p) p++; return p − s; } ⇒ 4. (Alternatif: int n = 0; while (*s++) n++; return n;) Puanlama: döngü 5, fark ile uzunluk 3, sonuç 2.
+=
+```c
+int uzunluk(const char *s) {
+    const char *p = s;
+    while (*p)
+        p++;
+    return p - s;
+}
+```
+⇒ 4. (Alternatif:
+```c
+int n = 0;
+while (*s++)
+    n++;
+return n;
+```
+) Puanlama: döngü 5, fark ile uzunluk 3, sonuç 2.
 > İki işaretçinin farkı aralarındaki eleman sayısını verir.
 
 ? klasik
@@ -284,7 +372,19 @@ Değer ile çağırma ve adres ile çağırmayı karşılaştırınız. Her biri
 
 ? klasik
 Bir dizideki elemanları işaretçiyle gezerek negatif sayıları 0 yapan ve kaç eleman değiştirildiğini döndüren fonksiyonu yazınız. {3, −1, 4, −5, 0} için sonucu veriniz.
-= int negSifirla(int *a, int n) { int c = 0; for (int *p = a; p < a + n; p++) if (*p < 0) { *p = 0; c++; } return c; } Sonuç: dizi {3, 0, 4, 0, 0}, dönüş 2. Puanlama: işaretçi döngüsü 4, değiştirme 3, sayma 1, sonuç 2.
+=
+```c
+int negSifirla(int *a, int n) {
+    int c = 0;
+    for (int *p = a; p < a + n; p++)
+        if (*p < 0) {
+            *p = 0;
+            c++;
+        }
+    return c;
+}
+```
+Sonuç: dizi {3, 0, 4, 0, 0}, dönüş 2. Puanlama: işaretçi döngüsü 4, değiştirme 3, sayma 1, sonuç 2.
 > Dizi adresle gönderildiğinden değişiklikler çağırana yansır.
 
 ? klasik
@@ -295,22 +395,78 @@ int *kareAl(int x) {
     return &sonuc;
 }
 ```
-= sonuc yerel bir değişkendir; fonksiyon bitince yığındaki yeri serbest kalır. Dönen adres geçersiz (sarkan) bir bölgeyi gösterir; *p okunduğunda çöp değer veya çökme olur. Çözüm 1: değeri döndürmek: int kareAl(int x) { return x * x; }. Çözüm 2: sonucu çağıranın verdiği adrese yazmak: void kareAl(int x, int *s) { *s = x * x; }. (Ya da malloc ile ayrılan bellek; çağıran free etmelidir.) Puanlama: hata açıklaması 4, iki çözüm 3+3.
+= sonuc yerel bir değişkendir; fonksiyon bitince yığındaki yeri serbest kalır. Dönen adres geçersiz (sarkan) bir bölgeyi gösterir; *p okunduğunda çöp değer veya çökme olur. Çözüm 1: değeri döndürmek:
+```c
+int kareAl(int x) {
+    return x * x;
+}
+```
+Çözüm 2: sonucu çağıranın verdiği adrese yazmak:
+```c
+void kareAl(int x, int *s) {
+    *s = x * x;
+}
+```
+(Ya da malloc ile ayrılan bellek; çağıran free etmelidir.) Puanlama: hata açıklaması 4, iki çözüm 3+3.
 > Yerel değişkenlerin adresi fonksiyon dışına taşınmamalıdır.
 
 ? klasik
 İki işaretçi parametresi alıp gösterdikleri değerleri sıralayan (küçük olan ilkinde kalacak şekilde) `void sirala2(int *a, int *b)` fonksiyonunu ve bu fonksiyonu kullanarak üç sayıyı sıralayan kodu yazınız. 9, 2, 5 için sonucu veriniz.
-= void sirala2(int *a, int *b) { if (*a > *b) { int t = *a; *a = *b; *b = t; } } main: sirala2(&x, &y); sirala2(&y, &z); sirala2(&x, &y); 9, 2, 5 → (2, 9, 5) → (2, 5, 9) → (2, 5, 9). Puanlama: fonksiyon 4, üç çağrı 4, sonuç 2.
+=
+```c
+void sirala2(int *a, int *b) {
+    if (*a > *b) {
+        int t = *a;
+        *a = *b;
+        *b = t;
+    }
+}
+```
+main:
+```c
+sirala2(&x, &y);
+sirala2(&y, &z);
+sirala2(&x, &y);
+```
+9, 2, 5 → (2, 9, 5) → (2, 5, 9) → (2, 5, 9). Puanlama: fonksiyon 4, üç çağrı 4, sonuç 2.
 > Küçük, tek işlevli fonksiyonlar birleştirilerek daha büyük işler yapılır.
 
 ? klasik
 İşaretçiyi gösteren işaretçi (int **) kavramını açıklayınız. Bir fonksiyonun çağırandaki işaretçiyi başka bir değişkeni gösterecek şekilde değiştirmesini sağlayan kodu yazınız.
-= int **pp, bir int işaretçisinin adresini tutar; *pp işaretçinin kendisi, **pp gösterilen int'tir. Örnek: void yonlendir(int **pp, int *yeni) { *pp = yeni; } main: int a = 1, b = 2; int *p = &a; yonlendir(&p, &b); printf("%d", *p); ⇒ 2. Puanlama: kavram 4, fonksiyon 4, çağrı ve sonuç 2.
+= int **pp, bir int işaretçisinin adresini tutar; *pp işaretçinin kendisi, **pp gösterilen int'tir. Örnek:
+```c
+void yonlendir(int **pp, int *yeni) {
+    *pp = yeni;
+}
+```
+main:
+```c
+int a = 1, b = 2;
+int *p = &a;
+yonlendir(&p, &b);
+printf("%d", *p);
+```
+⇒ 2. Puanlama: kavram 4, fonksiyon 4, çağrı ve sonuç 2.
 > Dinamik bellek ve bağlı listelerde sık kullanılır.
 
 ? klasik
 Bir dizide verilen değeri arayıp bulursa o elemanın adresini, bulamazsa NULL döndüren `int *bul(int *a, int n, int x)` fonksiyonunu yazınız. Dönen işaretçi kullanılarak bulunan elemanın değiştirilmesini gösteriniz.
-= int *bul(int *a, int n, int x) { for (int i = 0; i < n; i++) if (a[i] == x) return &a[i]; return NULL; } main: int *p = bul(d, 5, 30); if (p != NULL) *p = 99; Bulunan eleman dizide doğrudan değişir. Puanlama: fonksiyon 5, NULL dönüşü 2, NULL kontrolü ve kullanım 3.
+=
+```c
+int *bul(int *a, int n, int x) {
+    for (int i = 0; i < n; i++)
+        if (a[i] == x)
+            return &a[i];
+    return NULL;
+}
+```
+main:
+```c
+int *p = bul(d, 5, 30);
+if (p != NULL)
+    *p = 99;
+```
+Bulunan eleman dizide doğrudan değişir. Puanlama: fonksiyon 5, NULL dönüşü 2, NULL kontrolü ve kullanım 3.
 > Dönen adres dizinin içini gösterdiği için geçerlidir (yerel değişken değildir).
 
 ? klasik

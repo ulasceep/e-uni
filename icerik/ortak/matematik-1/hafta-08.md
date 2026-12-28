@@ -110,7 +110,7 @@ f(x) = x⁴ − 2x² fonksiyonunun yerel minimum noktaları hangileridir?
 > f′ = 4x³ − 4x = 4x(x − 1)(x + 1). İşaretler: (−∞,−1) −, (−1,0) +, (0,1) −, (1,∞) +. x = ±1'de − → + (min), x = 0'da + → − (maks). {{neden: Türevi alıp işaret incelemesi için çarpanlarına ayır}}
 
 ? coktan
-f(x) = x e^(−x) fonksiyonu hangi aralıkta artandır?
+f(x) = x e^(−x) fonksiyonunun artan olduğu en geniş aralık hangisidir?
 - (1, ∞)
 - (0, ∞)
 * (−∞, 1)

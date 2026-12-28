@@ -12,7 +12,7 @@ C₃H₈ + a O₂ → b CO₂ + c H₂O denkleminde a kaçtır?
 > 3CO₂ ve 4H₂O ⇒ O: 6 + 4 = 10 ⇒ 5O₂. {{neden: Önce karbon ve hidrojen atomlarını denkleştir ¦ Ürünler tarafındaki toplam oksijen atomlarını say ¦ Oksijen atomu sayısını ikiye bölerek katsayıyı yaz}}
 
 ? coktan
-Bir denklem denkleştirilirken hangisi değiştirilemez?
+Bir denklem denkleştirilirken hangisini değiştirmek maddenin kimliğini bozar?
 - Katsayılar
 - Katsayıların sırası
 - Hâl gösterimleri

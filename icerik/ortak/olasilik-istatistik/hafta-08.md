@@ -58,12 +58,12 @@ Ortak OKF tablosu: p(0,0) = 0,1; p(0,1) = 0,2; p(1,0) = 0,2; p(1,1) = 0,1; p(2,0
 > Bağımsızlık için tüm hücreler kontrol edilmeli; bozulan tek hücre yeter.
 
 ? klasik
-Aynı tablo için E[XY], Cov(X, Y), Var(X), Var(Y) ve ρ'yu bulunuz; işaretini yorumlayınız.
+X ve Y'nin ortak olasılıkları p(0,0) = 0,1; p(0,1) = 0,2; p(1,0) = 0,2; p(1,1) = 0,1; p(2,0) = 0,3; p(2,1) = 0,1'dir (ilk sayı X). E[XY], Cov(X, Y), Var(X), Var(Y) ve ρ'yu bulunuz; işaretini yorumlayınız.
 = E[XY] = 1·1·0,1 + 2·1·0,1 = 0,3. Cov = 0,3 − 1,1·0,4 = −0,14. E[X²] = 0,3 + 1,6 = 1,9 ⇒ Var(X) = 1,9 − 1,21 = 0,69. Var(Y) = 0,4 − 0,16 = 0,24. ρ = −0,14/√(0,1656) ≈ −0,344. Zayıf-orta negatif ilişki: X büyüdükçe Y = 1 olma eğilimi azalır. Puanlama: E[XY] 2, Cov 2, varyanslar 3, ρ 2, yorum 1.
 > Y Bernoulli olduğundan Var(Y) = p(1 − p) = 0,24.
 
 ? klasik
-Aynı tablo için P(X = x | Y = 1) koşullu dağılımını, E[X | Y = 1]'i ve P(Y = 1 | X = 0)'ı bulunuz.
+X ve Y'nin ortak olasılıkları p(0,0) = 0,1; p(0,1) = 0,2; p(1,0) = 0,2; p(1,1) = 0,1; p(2,0) = 0,3; p(2,1) = 0,1'dir (ilk sayı X). P(X = x | Y = 1) koşullu dağılımını, E[X | Y = 1]'i ve P(Y = 1 | X = 0)'ı bulunuz.
 = P(X = 0 | Y = 1) = 0,2/0,4 = 0,5; P(X = 1 | Y = 1) = 0,1/0,4 = 0,25; P(X = 2 | Y = 1) = 0,25. E[X | Y = 1] = 0,25 + 0,5 = 0,75. P(Y = 1 | X = 0) = 0,2/0,3 = 2/3. Puanlama: koşullu dağılım 5, koşullu E 3, son olasılık 2. {{neden: Ortak olasılığı Y marjinal olasılığına böl ¦ Ortak olasılığı Y marjinal olasılığına böl ¦ Ortak olasılığı Y marjinal olasılığına böl ¦ X değerlerini koşullu olasılıklarıyla çarpıp topla ¦ Ortak olasılığı X marjinal olasılığına böl}}
 > E[X | Y = 1] = 0,75 < E[X] = 1,1: negatif kovaryansla tutarlı.
 

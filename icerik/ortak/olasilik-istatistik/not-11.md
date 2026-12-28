@@ -40,8 +40,8 @@ Anakütle normal değilse n ≥ 30 ile MLT sayesinde yaklaşık geçerlidir. {{n
 ## 5. Örneklem büyüklüğü
 
 - Ortalama: **n = (z_{α/2} σ/E)²** (yukarı yuvarla). σ = 15, E = 3, %95 ⇒ 96,04 ⇒ **n = 97**. {{neden:  ¦  ¦ Verilen değerleri ve kritik z değerini örneklem büyüklüğü formülünde yerine koy ¦ Gerekli tam sayıya ulaşmak için sonucu bir üst tam sayıya yuvarla}}
-- Oran: **n = z² p(1 − p)/E²**; p bilinmiyorsa en kötü durum **p = 0,5**: E = 0,03, %95 ⇒ 1067,1 ⇒ **n = 1068**. {{neden:  ¦  ¦ En kötü durum oranı ve kritik z değerini formülde yerine koy ¦ Sonucu bir üst tam sayıya yuvarla}}
-  Ön bilgi p ≈ 0,2 ise ⇒ **n = 683**. {{neden:  ¦ Ön bilgi oranını formülde yerine koyup sonucu yukarı yuvarla}}
+- Oran: **n = z² p(1 − p)/E²**; p bilinmiyorsa en kötü durum **p = 0,5**: E = 0,03, %95 ⇒ 1067,1 ⇒ **n = 1068**.
+  Ön bilgi p ≈ 0,2 ise ⇒ **n = 683**. {{neden:  ¦  ¦ En kötü durum oranı ve kritik z değerini formülde yerine koy ¦ Sonucu bir üst tam sayıya yuvarla ¦  ¦ Ön bilgi oranını formülde yerine koyup sonucu yukarı yuvarla}}
 
 ## 6. Varyans için güven aralığı (normal anakütle)
 

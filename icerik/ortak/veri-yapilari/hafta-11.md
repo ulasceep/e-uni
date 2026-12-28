@@ -83,12 +83,39 @@ Min-heap [3, 4, 8, 20, 10, 15]'ten en küçük eleman çıkarılıyor. Adımlar�
 
 ? klasik
 Bir dizinin min-heap olup olmadığını kontrol eden fonksiyonu yazınız. [1, 3, 6, 5, 9, 8] ve [1, 3, 2, 5, 4, 1] için sonuçları veriniz.
-= int minHeapMi(int h[], int n) { for (int i = 0; i < n; i++) { int l = 2*i + 1, r = 2*i + 2; if (l < n && h[i] > h[l]) return 0; if (r < n && h[i] > h[r]) return 0; } return 1; } [1, 3, 6, 5, 9, 8] → heap. [1, 3, 2, 5, 4, 1] → değil (indis 2'deki 2, çocuğu indis 5'teki 1'den büyük). Puanlama: fonksiyon 6, iki sonuç 2+2.
+=
+```c
+int minHeapMi(int h[], int n) {
+    for (int i = 0; i < n; i++) {
+        int l = 2 * i + 1, r = 2 * i + 2;
+        if (l < n && h[i] > h[l])
+            return 0;
+        if (r < n && h[i] > h[r])
+            return 0;
+    }
+    return 1;
+}
+```
+[1, 3, 6, 5, 9, 8] → heap. [1, 3, 2, 5, 4, 1] → değil (indis 2'deki 2, çocuğu indis 5'teki 1'den büyük). Puanlama: fonksiyon 6, iki sonuç 2+2.
 > Yalnızca iç düğümleri (i < n/2) kontrol etmek yeterlidir.
 
 ? klasik
 Min-heap'e ekleme (yukarı taşıma) fonksiyonunu C ile yazınız.
-= void ekle(int h[], int *n, int x) { int i = (*n)++; h[i] = x; while (i > 0 && h[i] < h[(i − 1) / 2]) { int p = (i − 1) / 2; int t = h[i]; h[i] = h[p]; h[p] = t; i = p; } } Puanlama: sona ekleme 3, ebeveyn karşılaştırması 4, takas ve ilerleme 3.
+=
+```c
+void ekle(int h[], int *n, int x) {
+    int i = (*n)++;
+    h[i] = x;
+    while (i > 0 && h[i] < h[(i - 1) / 2]) {
+        int p = (i - 1) / 2;
+        int t = h[i];
+        h[i] = h[p];
+        h[p] = t;
+        i = p;
+    }
+}
+```
+Puanlama: sona ekleme 3, ebeveyn karşılaştırması 4, takas ve ilerleme 3.
 > Döngü köke ulaşınca veya ebeveyn daha küçük olunca biter.
 
 ? klasik
@@ -174,7 +201,25 @@ Heap sort algoritmasını açıklayınız ve [4, 10, 3, 5, 1] dizisini artan sı
 
 ? klasik
 Min-heap'te aşağı taşıma (sift-down) fonksiyonunu C ile yazınız; neden daha küçük çocukla yer değiştirilmesi gerektiğini açıklayınız.
-= void asagi(int h[], int n, int i) { while (1) { int l = 2*i + 1, r = 2*i + 2, k = i; if (l < n && h[l] < h[k]) k = l; if (r < n && h[r] < h[k]) k = r; if (k == i) break; int t = h[i]; h[i] = h[k]; h[k] = t; i = k; } } Daha büyük çocukla yer değiştirilirse yukarı çıkan değer diğer çocuktan büyük olabilir ve heap özelliği bozulur. Puanlama: fonksiyon 6, açıklama 4.
+=
+```c
+void asagi(int h[], int n, int i) {
+    while (1) {
+        int l = 2 * i + 1, r = 2 * i + 2, k = i;
+        if (l < n && h[l] < h[k])
+            k = l;
+        if (r < n && h[r] < h[k])
+            k = r;
+        if (k == i)
+            break;
+        int t = h[i];
+        h[i] = h[k];
+        h[k] = t;
+        i = k;
+    }
+}
+```
+Daha büyük çocukla yer değiştirilirse yukarı çıkan değer diğer çocuktan büyük olabilir ve heap özelliği bozulur. Puanlama: fonksiyon 6, açıklama 4.
 > Örnek: 15'in çocukları 4 ve 8 iken 8 ile yer değiştirmek 8'i 4'ün ebeveyni yapar (8 > 4).
 
 ? klasik
@@ -249,7 +294,7 @@ Bir veri akışının ortancasını (medyan) her yeni elemanda O(log n)'de günc
 > İki heap'in kökleri ortancayı verir; boyutlar dengeli tutulur.
 
 ? dy
-Heap sort'un en iyi durumu (ör. zaten sıralı dizi) O(n)'dir.
+Elemanları farklı bir dizide heap sort'un en iyi durumu (ör. zaten sıralı dizi) O(n)'dir.
 = yanlış
 > Çıkarma adımları her durumda O(n log n) sürer.
 

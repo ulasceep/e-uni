@@ -191,7 +191,7 @@ Basit mesnetli üçgen yüklü kirişte (w₀ = 12 kN/m, L = 6 m) en büyük mom
 
 ? klasik
 Uzunluğu L olan basit mesnetli kiriş üzerinde, aralarında d mesafesi olan iki eşit P yükü (ör. bir araç aksı) hareket ediyor. En büyük momentin oluştuğu konumu ve değerini bulunuz. L = 12 m, d = 2 m, P = 50 kN için hesaplayınız.
-= Hareketli yük kuralı: en büyük moment, yüklerden birinin altında oluşur ve bu yük ile **bileşkenin** orta noktası kirişin ortasına simetrik yerleştirildiğinde elde edilir. Bileşke 2P, iki yükün ortasında; sol yük kiriş ortasından d/4 solda olur: x₁ = L/2 − d/4 = 6 − 0,5 = **5,5 m**, x₂ = 7,5 m. R_A = [50(12 − 5,5) + 50(12 − 7,5)]/12 = (325 + 225)/12 ≈ **45,83 kN**. M(x₁) = 45,83·5,5 ≈ **252,1 kN·m**. (Kontrol: iki yük ortaya simetrik konduğunda M = 50·5·... = 250 kN·m < 252,1.) Puanlama: kural 3, konum 1, tepki 1, M_max 2. {{neden: Sol tepkiyi ilk yükün A mesnedine uzaklığıyla çarp ¦ Simetrik yerleşimdeki momentle karşılaştırarak en büyük değeri doğrula}}
+= Hareketli yük kuralı: en büyük moment, yüklerden birinin altında oluşur ve bu yük ile **bileşkenin** orta noktası kirişin ortasına simetrik yerleştirildiğinde elde edilir. Bileşke 2P, iki yükün ortasında; sol yük kiriş ortasından d/4 solda olur: x₁ = L/2 − d/4 = 6 − 0,5 = **5,5 m**, x₂ = 7,5 m. R_A = [50(12 − 5,5) + 50(12 − 7,5)]/12 = (325 + 225)/12 ≈ **45,83 kN**. M(x₁) = 45,83·5,5 ≈ **252,1 kN·m**. (Kontrol: iki yük ortaya simetrik konduğunda M = 50·5 = 250 kN·m < 252,1.) Puanlama: kural 3, konum 1, tepki 1, M_max 2. {{neden: Sol tepkiyi ilk yükün A mesnedine uzaklığıyla çarp ¦ Simetrik yerleşimdeki momentle karşılaştırarak en büyük değeri doğrula}}
 > Köprü tasarımında hareketli yükler için etki çizgileri kullanılır.
 
 ? klasik

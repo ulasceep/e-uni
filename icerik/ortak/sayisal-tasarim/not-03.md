@@ -24,7 +24,7 @@ sonunda işlemciler oluşur. Bu hafta temel ve türetilmiş kapıları, doğrulu
 
 **XOR özellikleri**:
 - x ⊕ 0 = x, x ⊕ 1 = x', x ⊕ x = 0, x ⊕ x' = 1. {{neden: XOR işleminin temel özdeşliklerini tanımla}}
-- Değişmeli ve birleşmeli: A ⊕ B ⊕ C = 1 ⇔ **tek sayıda** giriş 1 ⇒ **tek eşlik** üretici/denetleyici. {{neden:  ¦ Tek sayıda birde çıkış vermesi eşlik devresi olarak kullanılmasını sağlar}}
+- Değişmeli ve birleşmeli: A ⊕ B ⊕ C = 1 ⇔ **tek sayıda** giriş 1 (tek fonksiyon) ⇒ **çift eşlik** üretici/denetleyici. {{neden:  ¦ Tek sayıda birde çıkış vermesi eşlik devresi olarak kullanılmasını sağlar}}
 - **Kontrollü tersleyici**: B ⊕ K, K = 0 ise B, K = 1 ise B' (toplayıcı-çıkarıcıda kullanılır, 8. hafta).
 
 **Çok girişli kapılar**: AND/OR/NAND/NOR çok girişli olabilir. Dikkat: 3 girişli NAND = (ABC)', ama ((AB)'C)' ≠ (ABC)'

@@ -114,7 +114,7 @@ y = xy' + 1/y' Clairaut denkleminin tekil çözümü hangisidir?
 ? coktan
 y' = y² − 2/x² Riccati denkleminin bir özel çözümü hangisidir?
 - y = x
-- y = −2/x
+- y = −1/x
 - y = x²
 * y = 1/x
 - y = 2/x
@@ -191,7 +191,7 @@ Riccati denkleminin iki özel çözümü y₁ ve y₂ biliniyorsa genel çözüm
 * Genel çözüm yalnızca tek bir integral (∫q₂(y₁ − y₂)dx) hesaplanarak bulunur
 - y = y₁ + y₂'dir
 - y = y₁y₂'dir
-> (y − y₁)/(y − y₂) = C exp(∫q₂(y₂ − y₁)dx). {{neden: İki özel çözümlü Riccati genel çözüm formülünü yaz}}
+> (y − y₁)/(y − y₂) = C exp(∫q₂(y₁ − y₂)dx). {{neden: İki özel çözümlü Riccati genel çözüm formülünü yaz}}
 
 ? coktan
 Bernoulli denkleminde n < 0 iken y = 0 için ne söylenir?

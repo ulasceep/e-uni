@@ -97,7 +97,7 @@ Bir cismin ağırlık merkezi cismin dışında bir noktada olabilir.
 
 ? klasik
 Duvara menteşeli, kütlesi ihmal edilen yatay bir çubuğun ucuna 100 N'luk bir tabela asılmış. Çubuğun ucundan duvara bağlanan ip çubukla 30° açı yapıyor. İpteki gerilmeyi ve menteşe kuvvetinin bileşenlerini bulunuz.
-= Menteşeye göre tork: T sin 30° · L = 100 · L ⇒ T = 200 N. Yatay: H = T cos 30° ≈ 173 N (duvara doğru, çubuğu iter). Düşey: V = 100 − 200 · 0,5 = 0. Puanlama: tork 4, T 2, H 2, V 2. {{neden: Menteşeye göre ip gerilmesi ile tabela ağırlığının torklarını eşitle ¦ Torktan ip gerilmesini çekip yatay kuvvet dengesinden H bileşenini bul ¦ Düşey kuvvet dengesinden menteşenin düşey bileşenini bul}}
+= Menteşeye göre tork: T sin 30° · L = 100 · L ⇒ T = 200 N. Yatay: H = T cos 30° ≈ 173 N (duvardan dışarı doğru; ipin yatay çekişini dengeler). Düşey: V = 100 − 200 · 0,5 = 0. Puanlama: tork 4, T 2, H 2, V 2. {{neden: Menteşeye göre ip gerilmesi ile tabela ağırlığının torklarını eşitle ¦ Torktan ip gerilmesini çekip yatay kuvvet dengesinden H bileşenini bul ¦ Düşey kuvvet dengesinden menteşenin düşey bileşenini bul}}
 > Tork menteşeye göre alınınca menteşenin bilinmeyen kuvveti denklemden düşer.
 
 ? klasik
@@ -153,13 +153,13 @@ Aynı uzunlukta ve aynı malzemeden iki telden birinin çapı diğerinin iki kat
 > Üst uç 4 m yüksekte. Yere göre tork: N_d · 4 = 200 · 1,5 ⇒ N_d = 75 N. {{neden: Pisagorla üst uç yüksekliğini bulup yere temas noktasına göre tork dengesini yaz ¦ Tork denkleminden duvar tepki kuvvetini yalnız bırak}}
 
 ? coktan
-Aynı merdivenin kaymaması için yer ile merdiven arasındaki en küçük statik sürtünme katsayısı nedir?
+5 m uzunluğunda, 200 N ağırlığında düzgün bir merdiven sürtünmesiz bir duvara dayalı; alt ucu duvardan 3 m uzaktadır. Merdivenin kaymaması için yer ile merdiven arasındaki en küçük statik sürtünme katsayısı nedir?
 - 0,25
 - 0,5
 - 0,75
 - 0,6
 * 0,375
-> f = N_d = 75 N, N_yer = 200 N ⇒ μs ≥ 0,375. {{neden: Yatay kuvvet dengesinden sürtünmeyi, düşey dengeden yerin normal kuvvetini yaz ¦ Statik sürtünme koşulunda sürtünmeyi normal kuvvete böl}}
+> N_d · 4 = 200 · 1,5 ⇒ N_d = 75 N. f = N_d = 75 N, N_yer = 200 N ⇒ μs ≥ 0,375. {{neden: Alt uca göre duvar tepkisi ile ağırlığın torklarını eşitleyip tepkiyi çek ¦ Yatay kuvvet dengesinden sürtünmeyi, düşey dengeden yerin normal kuvvetini yaz ¦ Statik sürtünme koşulunda sürtünmeyi normal kuvvete böl}}
 
 ? dy
 Young modülü malzemenin cinsine bağlıdır; telin uzunluğuna ve kalınlığına bağlı değildir.
@@ -192,7 +192,7 @@ Hacim modülü 1,6 × 10¹¹ Pa olan çelik bir küre denizde 1000 m derinliğe 
 > Katılar ve sıvılar çok büyük basınçlarda bile çok az sıkışır.
 
 ? klasik
-Önceki çelik tel örneğinde (Y = 2 × 10¹¹ Pa, L = 2 m, A = 1 mm², F = 200 N, ΔL = 2 mm) telin eşdeğer yay sabitini ve depoladığı esnek potansiyel enerjiyi bulunuz.
+Bir çelik telde (Y = 2 × 10¹¹ Pa, L = 2 m, A = 1 mm², F = 200 N, ΔL = 2 mm) telin eşdeğer yay sabitini ve depoladığı esnek potansiyel enerjiyi bulunuz.
 = k = YA/L = 2 × 10¹¹ · 10⁻⁶/2 = 10⁵ N/m. U = ½FΔL = ½ · 200 · 2 × 10⁻³ = 0,2 J (ya da ½kΔL² = ½ · 10⁵ · 4 × 10⁻⁶ = 0,2 J). Puanlama: k 5, U 5. {{neden: Young modülü ve Hooke yasasını eşleştirerek eşdeğer yay sabitini bul ¦ Esnek potansiyel enerjiyi kuvvet ve uzama çarpımının yarısıyla bul}}
 > Esnek sınır içinde tel bir yay gibi davranır.
 
@@ -236,13 +236,13 @@ Aynı boyutta çelik (Y = 2 × 10¹¹ Pa) ve alüminyum (Y = 7 × 10¹⁰ Pa) te
 > Pime göre tork: N_d · 1 = 200 · 2 + 600 · 4 = 2800 N. {{neden: Pim noktasına göre ağırlıkların torklarını destek kuvvetinin torkuna eşitle}}
 
 ? coktan
-Aynı atlama tahtasında pimin tahtaya uyguladığı kuvvet nedir?
+4 m uzunluğunda, 200 N ağırlığında düzgün bir atlama tahtası sol ucundan pimle bağlı ve sol uçtan 1 m uzakta bir desteğe oturuyor. Sağ uçta 600 N ağırlığında biri duruyor. Pimin tahtaya uyguladığı kuvvet nedir?
 - 2000 N yukarı
 - 800 N aşağı
 - 2800 N aşağı
 * 2000 N aşağı
 - 0
-> ΣFy: N_d − 200 − 600 + F_pim = 0 ⇒ F_pim = −2000 N (aşağı). {{neden: Düşey kuvvet dengesinde destek, pim ve ağırlık kuvvetlerini sıfıra eşitle ¦ Denklemden pim kuvvetini çek; eksi işaret aşağı yönü gösterir}}
+> Pime göre tork: N_d · 1 = 200 · 2 + 600 · 4 ⇒ N_d = 2800 N. ΣFy: N_d − 200 − 600 + F_pim = 0 ⇒ F_pim = −2000 N (aşağı). {{neden: Pime göre destek tepkisi ile ağırlıkların torklarını eşitleyip tepkiyi çek ¦ Düşey kuvvet dengesinde destek, pim ve ağırlık kuvvetlerini sıfıra eşitle ¦ Denklemden pim kuvvetini çek; eksi işaret aşağı yönü gösterir}}
 
 ? coktan
 Yarıçapı 0,4 m ve ağırlığı 300 N olan bir tekerlek 0,1 m yüksekliğindeki basamağa dayanıyor. Aksına uygulanan yatay kuvvetle tekerleği basamağa çıkarmak için gereken en küçük kuvvet yaklaşık kaçtır?

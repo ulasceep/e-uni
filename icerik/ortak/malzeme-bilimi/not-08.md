@@ -21,7 +21,7 @@ yığılmasıdır.
   Örnek: a = 0,5 mm, ρ_t = 0,005 mm ⇒ K_t = 2√100 = **20**. {{neden:  ¦  ¦ Çatlak boyu ve uç yarıçapını K_t formülünde yerine koy}}
 - Keskin köşeler, delikler, kanallar da gerilme yığar; tasarımda köşe yuvarlatılır.
 - **Griffith ölçütü** (gevrek malzeme): **σ_c = √(2Eγ_s/(πa))** (γ_s: yüzey enerjisi).
-  Örnek (cam): E = 69 GPa, γ_s = 0,3 J/m², a = 0,05 mm ⇒ σ_c ≈ **16 MPa**. {{neden:  ¦ Griffith kırılma gerilmesi formülünde SI birimleriyle değerleri yerine koy}}
+  Örnek (cam): E = 69 GPa, γ_s = 0,3 J/m², a = 0,05 mm ⇒ σ_c ≈ **16 MPa**. {{neden:  ¦  ¦ Griffith kırılma gerilmesi formülünde SI birimleriyle değerleri yerine koy}}
 
 ## 3. Kırılma tokluğu
 
@@ -33,10 +33,10 @@ yığılmasıdır.
 - **Düzlem şekil değiştirme kırılma tokluğu K_Ic** (kalın numune, mod I açılma): malzeme özelliğidir, birimi **MPa·√m**.
   Tipik: yüksek dayanımlı Al alaşımları ~24–30, çelikler ~40–150, cam ve seramikler ~0,7–5, polimerler ~1–3.
 - Tasarım soruları:
-  - **Kritik çatlak boyu**: a_c = (1/π)·[K_Ic/(Yσ)]². {{neden: Kırılma tokluğu bağıntısından kritik çatlak boyu a_c değerini çek}}
-    Örnek: K_Ic = 24 MPa√m, σ = 200 MPa, Y = 1 ⇒ a_c ≈ **4,6 mm**. {{neden:  ¦ Verilenleri kritik çatlak boyu formülünde yerine koy}}
-  - **Kırılma gerilmesi**: σ_c = K_Ic/(Y√(πa)). {{neden: Kırılma tokluğu bağıntısından kırılma gerilmesi σ_c değerini çek}}
-    Örnek: K_Ic = 50 MPa√m, a = 2 mm, Y = 1,1 ⇒ σ_c ≈ **573 MPa**. {{neden:  ¦ Çatlak boyunu metreye çevirip kırılma gerilmesi formülünde yerine koy}}
+  - **Kritik çatlak boyu**: a_c = (1/π)·[K_Ic/(Yσ)]².
+    Örnek: K_Ic = 24 MPa√m, σ = 200 MPa, Y = 1 ⇒ a_c ≈ **4,6 mm**. {{neden: Kırılma tokluğu bağıntısından kritik çatlak boyu a_c değerini çek ¦  ¦ Verilenleri kritik çatlak boyu formülünde yerine koy}}
+  - **Kırılma gerilmesi**: σ_c = K_Ic/(Y√(πa)).
+    Örnek: K_Ic = 50 MPa√m, a = 2 mm, Y = 1,1 ⇒ σ_c ≈ **573 MPa**. {{neden: Kırılma tokluğu bağıntısından kırılma gerilmesi σ_c değerini çek ¦  ¦ Çatlak boyunu metreye çevirip kırılma gerilmesi formülünde yerine koy}}
 - Tahribatsız muayene (ultrasonik, radyografi) ile bulunabilen en küçük çatlak, a_c'den küçük olmalıdır.
 
 ## 4. Darbe deneyi ve sünek–gevrek geçiş
@@ -44,7 +44,7 @@ yığılmasıdır.
 - **Charpy ve Izod** deneylerinde çentikli numune sarkaçla kırılır; yutulan enerji (J) ölçülür.
 - Birçok BCC metal ve düşük karbonlu çelikte, sıcaklık düştükçe yutulan enerji ani düşer: **sünek–gevrek geçiş sıcaklığı**.
   Bu sıcaklığın altında yapı gevrek kırılabilir (II. Dünya Savaşı Liberty gemileri örneği).
-- FCC metallerde (Al, Cu) belirgin geçiş yoktur; düşük sıcaklıkta da süneldir.
+- FCC metallerde (Al, Cu) belirgin geçiş yoktur; düşük sıcaklıkta da sünektir.
 - Geçiş sıcaklığını düşürmek için: **ince tane**, düşük karbon, uygun alaşım.
 
 ## 5. Yorulma

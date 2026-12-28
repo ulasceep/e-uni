@@ -221,7 +221,7 @@ a_y = u ∂v/∂x + v ∂v/∂y = x²(−2y) + (−2xy)(−2x) = 2x²y = **2 m/s
 
 Daimi bir akışta da akışkan parçacıkları ivmelenebilir; çünkü parçacık hızın farklı olduğu bölgelere taşınır.
 
-**Vortisite:** ω_z = ∂v/∂x − ∂u/∂y = −2y − 0 = −2y. (1, 1) noktasında ω_z = **−2 s⁻¹**; akış dönümlüdür ve bu noktadaki parçacıklar saat yönünde döner. {{neden: Hız bileşenlerinin çapraz kısmi türevlerini alıp çıkar}}
+**Vortisite:** ζ_z = ∂v/∂x − ∂u/∂y = −2y − 0 = −2y. (1, 1) noktasında ζ_z = **−2 s⁻¹**; akış dönümlüdür ve bu noktadaki parçacıklar saat yönünde döner. {{neden: Hız bileşenlerinin çapraz kısmi türevlerini alıp çıkar}}
 
 ## Özet
 

@@ -25,8 +25,8 @@ Düzlemdeki kural aynen geçerlidir: mesnet hangi ötelemeyi engelliyorsa o yön
 | Düzgün yüzey, bilye, kayıcı mesnet | Yüzeye dik kuvvet | 1 |
 | Raydaki tekerlek | Raya dik iki kuvvet | 2 |
 | Bilyalı (küresel) mafsal | F_x, F_y, F_z | 3 |
-| Radyal yatak (tek başına, düzgün hizalı) | Mile dik iki kuvvet | 2 |
-| Eksenel + radyal yatak (baskı yatağı) | Üç kuvvet | 3 |
+| Radyal yatak (birden çok, düzgün hizalı) | Mile dik iki kuvvet (tek başına: ayrıca mile dik iki moment, 4) | 2 |
+| Eksenel + radyal yatak (birden çok, düzgün hizalı) | Üç kuvvet (tek başına: ayrıca mile dik iki moment, 5) | 3 |
 | Menteşe (tek başına) | Üç kuvvet + mile dik iki moment | 5 |
 | Ankastre mesnet | Üç kuvvet + üç moment | 6 |
 

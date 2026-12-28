@@ -68,27 +68,74 @@ Bir dizinin tüm elemanları aynı veri tipinde olmalıdır.
 
 ? klasik
 10 elemanlı bir diziye kullanıcıdan notlar okuyup ortalamayı ve ortalamanın üstündeki not sayısını bulan programı yazınız.
-= int a[10], s = 0; for (int i = 0; i < 10; i++) { scanf("%d", &a[i]); s += a[i]; } double ort = (double)s / 10; int ust = 0; for (int i = 0; i < 10; i++) if (a[i] > ort) ust++; printf("%.2f %d\n", ort, ust); Puanlama: okuma 3, ortalama 3, ikinci döngü 3, çıktı 1.
+=
+```c
+int a[10], s = 0;
+for (int i = 0; i < 10; i++) {
+    scanf("%d", &a[i]);
+    s += a[i];
+}
+double ort = (double)s / 10;
+int ust = 0;
+for (int i = 0; i < 10; i++)
+    if (a[i] > ort)
+        ust++;
+printf("%.2f %d\n", ort, ust);
+```
+Puanlama: okuma 3, ortalama 3, ikinci döngü 3, çıktı 1.
 > Ortalamayı bilmeden "üstündekileri" sayamayız; bu yüzden değerleri dizide saklamak gerekir.
 
 ? klasik
 Bir dizideki en büyük elemanı ve indisini bulan kodu yazınız. {5, 3, 8, 1, 9} için sonucu veriniz.
-= int enb = a[0], idx = 0; for (int i = 1; i < n; i++) if (a[i] > enb) { enb = a[i]; idx = i; } Sonuç: en büyük 9, indis 4. Puanlama: başlangıç 2, döngü ve koşul 5, sonuç 3.
+=
+```c
+int enb = a[0], idx = 0;
+for (int i = 1; i < n; i++)
+    if (a[i] > enb) {
+        enb = a[i];
+        idx = i;
+    }
+```
+Sonuç: en büyük 9, indis 4. Puanlama: başlangıç 2, döngü ve koşul 5, sonuç 3.
 > enb'yi a[0] ile başlatmak negatif sayılı dizilerde de doğru çalışır.
 
 ? klasik
 Bir dizide verilen bir değerin kaç kez geçtiğini sayan `int say(int a[], int n, int x)` fonksiyonunu yazınız. {4, 2, 7, 2, 9, 2} dizisinde 2 için sonucu veriniz.
-= int say(int a[], int n, int x) { int c = 0; for (int i = 0; i < n; i++) if (a[i] == x) c++; return c; } Sonuç: 3. Puanlama: fonksiyon 7, sonuç 3.
+=
+```c
+int say(int a[], int n, int x) {
+    int c = 0;
+    for (int i = 0; i < n; i++)
+        if (a[i] == x)
+            c++;
+    return c;
+}
+```
+Sonuç: 3. Puanlama: fonksiyon 7, sonuç 3.
 > Dizi fonksiyona gönderilirken eleman sayısı da ayrı bir parametreyle verilir.
 
 ? klasik
 Doğrusal arama yapan `int ara(int a[], int n, int x)` fonksiyonunu yazınız; bulursa indisi, bulamazsa −1 döndürsün. En kötü durumda kaç karşılaştırma yaptığını belirtiniz.
-= int ara(int a[], int n, int x) { for (int i = 0; i < n; i++) if (a[i] == x) return i; return -1; } En kötü durumda (eleman sonda veya yok) n karşılaştırma yapılır. Puanlama: fonksiyon 6, −1 dönüşü 2, en kötü durum 2.
+=
+```c
+int ara(int a[], int n, int x) {
+    for (int i = 0; i < n; i++)
+        if (a[i] == x)
+            return i;
+    return -1;
+}
+```
+En kötü durumda (eleman sonda veya yok) n karşılaştırma yapılır. Puanlama: fonksiyon 6, −1 dönüşü 2, en kötü durum 2.
 > −1 geçerli bir indis olmadığı için "bulunamadı" işareti olarak kullanılır.
 
 ? klasik
 Bir diziyi başka bir diziye kopyalayan kodu yazınız. Neden `b = a;` yazılamadığını açıklayınız.
-= for (int i = 0; i < n; i++) b[i] = a[i]; Dizi adı, dizinin ilk elemanının sabit adresini temsil eder; değiştirilemeyen bir değer olduğu için atama yapılamaz ve derleyici hata verir. Elemanlar tek tek kopyalanmalıdır. Puanlama: kod 5, açıklama 5.
+=
+```c
+for (int i = 0; i < n; i++)
+    b[i] = a[i];
+```
+Dizi adı, dizinin ilk elemanının sabit adresini temsil eder; değiştirilemeyen bir değer olduğu için atama yapılamaz ve derleyici hata verir. Elemanlar tek tek kopyalanmalıdır. Puanlama: kod 5, açıklama 5.
 > string.h'deki memcpy de bayt bayt kopyalama yapar.
 
 ? klasik
@@ -168,32 +215,101 @@ Bir dizi fonksiyona gönderildiğinde dizinin tüm elemanlarının bir kopyası 
 
 ? klasik
 Bir diziyi yerinde (ek dizi kullanmadan) ters çeviren `void tersCevir(int a[], int n)` fonksiyonunu yazınız. Döngü n/2 yerine n'e kadar giderse ne olacağını açıklayınız.
-= void tersCevir(int a[], int n) { for (int i = 0; i < n / 2; i++) { int t = a[i]; a[i] = a[n − 1 − i]; a[n − 1 − i] = t; } } n'e kadar gidilirse ilk yarıda yapılan takaslar ikinci yarıda geri alınır ve dizi eski hâline döner. Puanlama: fonksiyon 6, açıklama 4.
+=
+```c
+void tersCevir(int a[], int n) {
+    for (int i = 0; i < n / 2; i++) {
+        int t = a[i];
+        a[i] = a[n - 1 - i];
+        a[n - 1 - i] = t;
+    }
+}
+```
+n'e kadar gidilirse ilk yarıda yapılan takaslar ikinci yarıda geri alınır ve dizi eski hâline döner. Puanlama: fonksiyon 6, açıklama 4.
 > Her takas iki elemanı yerleştirdiği için n/2 takas yeterlidir.
 
 ? klasik
 Kabarcık sıralama fonksiyonunu yazınız ve {64, 34, 25, 12, 22, 11, 90} dizisinin sıralanmış hâlini veriniz. Bir geçişte hiç takas olmazsa algoritmanın erken bitirilebileceğini kodla gösteriniz.
-= void kabarcik(int a[], int n) { for (int i = 0; i < n − 1; i++) { int takas = 0; for (int j = 0; j < n − 1 − i; j++) if (a[j] > a[j + 1]) { int t = a[j]; a[j] = a[j + 1]; a[j + 1] = t; takas = 1; } if (!takas) break; } } Sonuç: 11 12 22 25 34 64 90. Puanlama: temel algoritma 5, erken çıkış 3, sonuç 2.
+=
+```c
+void kabarcik(int a[], int n) {
+    for (int i = 0; i < n - 1; i++) {
+        int takas = 0;
+        for (int j = 0; j < n - 1 - i; j++)
+            if (a[j] > a[j + 1]) {
+                int t = a[j];
+                a[j] = a[j + 1];
+                a[j + 1] = t;
+                takas = 1;
+            }
+        if (!takas)
+            break;
+    }
+}
+```
+Sonuç: 11 12 22 25 34 64 90. Puanlama: temel algoritma 5, erken çıkış 3, sonuç 2.
 > Zaten sıralı bir dizide erken çıkışlı sürüm tek geçişte biter.
 
 ? klasik
 Seçmeli sıralama algoritmasını yazınız ve {29, 10, 14, 37, 13} dizisinin her adımdan sonraki hâlini gösteriniz.
-= for (int i = 0; i < n − 1; i++) { int mi = i; for (int j = i + 1; j < n; j++) if (a[j] < a[mi]) mi = j; takas(a[i], a[mi]); } Adımlar: {10, 29, 14, 37, 13} → {10, 13, 14, 37, 29} → {10, 13, 14, 37, 29} → {10, 13, 14, 29, 37}. Puanlama: algoritma 5, adımlar 4, sonuç 1.
+=
+```c
+for (int i = 0; i < n - 1; i++) {
+    int mi = i;
+    for (int j = i + 1; j < n; j++)
+        if (a[j] < a[mi])
+            mi = j;
+    takas(a[i], a[mi]);
+}
+```
+Adımlar: {10, 29, 14, 37, 13} → {10, 13, 14, 37, 29} → {10, 13, 14, 37, 29} → {10, 13, 14, 29, 37}. Puanlama: algoritma 5, adımlar 4, sonuç 1.
 > Seçmeli sıralama en fazla n − 1 takas yapar.
 
 ? klasik
 Sıralı bir dizide ikili arama yapan fonksiyonu yazınız. 1000 elemanlı bir dizide en fazla kaç karşılaştırma gerektiğini ve doğrusal aramayla karşılaştırmasını açıklayınız.
-= int ikili(int a[], int n, int x) { int lo = 0, hi = n − 1; while (lo <= hi) { int mid = (lo + hi) / 2; if (a[mid] == x) return mid; if (a[mid] < x) lo = mid + 1; else hi = mid − 1; } return −1; } Her adımda arama aralığı yarıya iner: 2¹⁰ = 1024 ≥ 1000 olduğundan en fazla yaklaşık 10 karşılaştırma. Doğrusal aramada en kötü 1000 karşılaştırma gerekir. Puanlama: fonksiyon 6, adım sayısı 2, karşılaştırma 2.
+=
+```c
+int ikili(int a[], int n, int x) {
+    int lo = 0, hi = n - 1;
+    while (lo <= hi) {
+        int mid = (lo + hi) / 2;
+        if (a[mid] == x)
+            return mid;
+        if (a[mid] < x)
+            lo = mid + 1;
+        else
+            hi = mid - 1;
+    }
+    return -1;
+}
+```
+Her adımda arama aralığı yarıya iner: 2¹⁰ = 1024 ≥ 1000 olduğundan en fazla yaklaşık 10 karşılaştırma. Doğrusal aramada en kötü 1000 karşılaştırma gerekir. Puanlama: fonksiyon 6, adım sayısı 2, karşılaştırma 2.
 > Dizi bir kez sıralanıp çok kez aranacaksa ikili arama büyük kazanç sağlar.
 
 ? klasik
 0–9 arasında 8 not içeren {3, 5, 3, 9, 5, 3, 1, 9} dizisinde her notun kaç kez geçtiğini bir frekans dizisiyle bulan kodu yazınız ve sıfırdan farklı frekansları veriniz.
-= int frek[10] = {0}; for (int i = 0; i < 8; i++) frek[not[i]]++; for (int k = 0; k < 10; k++) if (frek[k]) printf("%d: %d\n", k, frek[k]); Sonuç: 1:1, 3:3, 5:2, 9:2. Puanlama: frekans dizisi 3, sayma döngüsü 4, sonuç 3.
+=
+```c
+int frek[10] = {0};
+for (int i = 0; i < 8; i++)
+    frek[not [i]]++;
+for (int k = 0; k < 10; k++)
+    if (frek[k])
+        printf("%d: %d\n", k, frek[k]);
+```
+Sonuç: 1:1, 3:3, 5:2, 9:2. Puanlama: frekans dizisi 3, sayma döngüsü 4, sonuç 3.
 > Değerin kendisini indis olarak kullanmak, sayma işlemini tek geçişte yapar.
 
 ? klasik
 Bir diziyi bir adım sola döndüren (ilk eleman sona geçen) kodu yazınız. {1, 2, 3, 4, 5} için sonucu veriniz.
-= int t = a[0]; for (int i = 0; i < n − 1; i++) a[i] = a[i + 1]; a[n − 1] = t; Sonuç: 2 3 4 5 1. Puanlama: geçici değişken 3, kaydırma 4, sonuç 3.
+=
+```c
+int t = a[0];
+for (int i = 0; i < n - 1; i++)
+    a[i] = a[i + 1];
+a[n - 1] = t;
+```
+Sonuç: 2 3 4 5 1. Puanlama: geçici değişken 3, kaydırma 4, sonuç 3.
 > İlk eleman kaybolmasın diye önce geçici değişkene alınır.
 
 ## zor
@@ -259,17 +375,50 @@ Bir fonksiyonda `void f(int a[]) { printf("%zu", sizeof(a)); }` yazılırsa 64 b
 
 ? klasik
 Bir dizideki ikinci en büyük (farklı) elemanı tek geçişte bulan kodu yazınız. {12, 35, 1, 10, 34, 1} ve {7, 7, 7} için sonuçları açıklayınız.
-= int b1 = INT_MIN, b2 = INT_MIN; for (int i = 0; i < n; i++) { if (a[i] > b1) { b2 = b1; b1 = a[i]; } else if (a[i] > b2 && a[i] != b1) b2 = a[i]; } {12, 35, 1, 10, 34, 1}: b1 = 35, b2 = 34. {7, 7, 7}: b2 değişmez (INT_MIN) ⇒ ikinci en büyük yoktur. Puanlama: iki değişkenin güncellenmesi 5, eşitlik durumu 2, örnekler 3.
+=
+```c
+int b1 = INT_MIN, b2 = INT_MIN;
+for (int i = 0; i < n; i++) {
+    if (a[i] > b1) {
+        b2 = b1;
+        b1 = a[i];
+    } else if (a[i] > b2 && a[i] != b1)
+        b2 = a[i];
+}
+```
+{12, 35, 1, 10, 34, 1}: b1 = 35, b2 = 34. {7, 7, 7}: b2 değişmez (INT_MIN) ⇒ ikinci en büyük yoktur. Puanlama: iki değişkenin güncellenmesi 5, eşitlik durumu 2, örnekler 3.
 > Sıralamak O(n log n), tek geçiş O(n) zamanda çalışır.
 
 ? klasik
 İki sıralı diziyi (ör. {1, 4, 7} ve {2, 3, 8, 9}) tek bir sıralı dizide birleştiren kodu yazınız ve sonucu veriniz.
-= int i = 0, j = 0, k = 0; while (i < n && j < m) c[k++] = (a[i] <= b[j]) ? a[i++] : b[j++]; while (i < n) c[k++] = a[i++]; while (j < m) c[k++] = b[j++]; Sonuç: 1 2 3 4 7 8 9. Puanlama: ana döngü 5, kalanların kopyalanması 3, sonuç 2.
+=
+```c
+int i = 0, j = 0, k = 0;
+while (i < n && j < m)
+    c[k++] = (a[i] <= b[j]) ? a[i++] : b[j++];
+while (i < n)
+    c[k++] = a[i++];
+while (j < m)
+    c[k++] = b[j++];
+```
+Sonuç: 1 2 3 4 7 8 9. Puanlama: ana döngü 5, kalanların kopyalanması 3, sonuç 2.
 > Bu işlem birleştirme sıralamasının (merge sort) temel adımıdır.
 
 ? klasik
 Bir dizideki tekrar eden elemanları silip benzersiz elemanları dizinin başında toplayan ve yeni eleman sayısını döndüren fonksiyonu yazınız (dizi sıralı). {1, 2, 2, 3, 3, 3, 5} için sonucu veriniz.
-= int tekil(int a[], int n) { if (n == 0) return 0; int k = 1; for (int i = 1; i < n; i++) if (a[i] != a[k − 1]) a[k++] = a[i]; return k; } Sonuç: dizinin başı 1 2 3 5, dönüş 4. Puanlama: fonksiyon 6, boş dizi kontrolü 1, sonuç 3.
+=
+```c
+int tekil(int a[], int n) {
+    if (n == 0)
+        return 0;
+    int k = 1;
+    for (int i = 1; i < n; i++)
+        if (a[i] != a[k - 1])
+            a[k++] = a[i];
+    return k;
+}
+```
+Sonuç: dizinin başı 1 2 3 5, dönüş 4. Puanlama: fonksiyon 6, boş dizi kontrolü 1, sonuç 3.
 > Sıralı dizide tekrarlar yan yanadır; yalnızca son eklenenle karşılaştırmak yeterlidir.
 
 ? klasik
@@ -293,7 +442,22 @@ printf("| %d\n", s);
 
 ? klasik
 Bir sınıftaki 30 öğrencinin notlarının harf dağılımını (AA ≥ 85, BB ≥ 70, CC ≥ 50, FF < 50) bir sayaç dizisiyle bulan ve her harfin yanına sayısı kadar yıldız basan (histogram) programın ana bölümünü yazınız.
-= char *harf[4] = {"AA", "BB", "CC", "FF"}; int say[4] = {0}; for (int i = 0; i < 30; i++) { int k = notlar[i] >= 85 ? 0 : notlar[i] >= 70 ? 1 : notlar[i] >= 50 ? 2 : 3; say[k]++; } for (int k = 0; k < 4; k++) { printf("%s: ", harf[k]); for (int j = 0; j < say[k]; j++) printf("*"); printf("\n"); } Puanlama: sayaç dizisi 3, sınıflandırma 3, histogram 4.
+=
+```c
+char *harf[4] = {"AA", "BB", "CC", "FF"};
+int say[4] = {0};
+for (int i = 0; i < 30; i++) {
+    int k = notlar[i] >= 85 ? 0 : notlar[i] >= 70 ? 1 : notlar[i] >= 50 ? 2 : 3;
+    say[k]++;
+}
+for (int k = 0; k < 4; k++) {
+    printf("%s: ", harf[k]);
+    for (int j = 0; j < say[k]; j++)
+        printf("*");
+    printf("\n");
+}
+```
+Puanlama: sayaç dizisi 3, sınıflandırma 3, histogram 4.
 > Dizi indisleri kategorileri temsil ettiğinde sayma işlemi basitleşir.
 
 ? klasik

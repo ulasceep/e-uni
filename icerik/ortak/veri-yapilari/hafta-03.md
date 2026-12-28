@@ -68,17 +68,58 @@ Sıralı bir bağlı listede ikili arama O(log n) sürede yapılabilir.
 
 ? klasik
 Tek yönlü bağlı liste düğümünü C'de tanımlayınız ve yeni bir düğüm oluşturan fonksiyonu yazınız.
-= typedef struct Dugum { int veri; struct Dugum *sonraki; } Dugum; Dugum *yeni(int x) { Dugum *d = malloc(sizeof(Dugum)); if (!d) return NULL; d->veri = x; d->sonraki = NULL; return d; } Puanlama: struct (öz-başvurulu işaretçi) 4, malloc 3, alanların ilk değerleri 2, NULL kontrolü 1.
+=
+```c
+typedef struct Dugum {
+    int veri;
+    struct Dugum *sonraki;
+} Dugum;
+Dugum *yeni(int x) {
+    Dugum *d = malloc(sizeof(Dugum));
+    if (!d)
+        return NULL;
+    d->veri = x;
+    d->sonraki = NULL;
+    return d;
+}
+```
+Puanlama: struct (öz-başvurulu işaretçi) 4, malloc 3, alanların ilk değerleri 2, NULL kontrolü 1.
 > Yapı kendini değil, kendine işaretçiyi içerebilir.
 
 ? klasik
 Listenin başına eleman ekleyen basaEkle fonksiyonunu yazınız. Fonksiyonun neden Dugum ** parametresi aldığını açıklayınız.
-= void basaEkle(Dugum **bas, int x) { Dugum *d = yeni(x); d->sonraki = *bas; *bas = d; } Fonksiyon çağırandaki baş işaretçisini değiştirmelidir; C'de argümanlar değer ile gittiği için işaretçinin adresi (Dugum **) gönderilir. (Alternatif: yeni başı döndürmek.) Puanlama: kod 6, açıklama 4.
+=
+```c
+void basaEkle(Dugum **bas, int x) {
+    Dugum *d = yeni(x);
+    d->sonraki = *bas;
+    *bas = d;
+}
+```
+Fonksiyon çağırandaki baş işaretçisini değiştirmelidir; C'de argümanlar değer ile gittiği için işaretçinin adresi (Dugum **) gönderilir. (Alternatif: yeni başı döndürmek.) Puanlama: kod 6, açıklama 4.
 > Önce yeni düğüm eski başa bağlanır, sonra baş güncellenir.
 
 ? klasik
 Bir bağlı listenin elemanlarını yazdıran ve uzunluğunu döndüren iki fonksiyon yazınız.
-= void yaz(Dugum *p) { while (p) { printf("%d ", p->veri); p = p->sonraki; } printf("\n"); } int uzunluk(Dugum *p) { int n = 0; while (p) { n++; p = p->sonraki; } return n; } Puanlama: yaz 5, uzunluk 5.
+=
+```c
+void yaz(Dugum *p) {
+    while (p) {
+        printf("%d ", p->veri);
+        p = p->sonraki;
+    }
+    printf("\n");
+}
+int uzunluk(Dugum *p) {
+    int n = 0;
+    while (p) {
+        n++;
+        p = p->sonraki;
+    }
+    return n;
+}
+```
+Puanlama: yaz 5, uzunluk 5.
 > Gezinme için ayrı bir işaretçi kullanılır; baş kaybolmaz (p yerel kopyadır).
 
 ? klasik
@@ -88,12 +129,34 @@ Dizi ve tek yönlü bağlı listeyi (a) i'nci elemana erişim, (b) başa ekleme,
 
 ? klasik
 Listede bir değerin olup olmadığını arayan ve bulduğu düğümün adresini (yoksa NULL) döndüren fonksiyonu yazınız; karmaşıklığını belirtiniz.
-= Dugum *ara(Dugum *p, int x) { while (p && p->veri != x) p = p->sonraki; return p; } Karmaşıklık O(n). Puanlama: fonksiyon 6, NULL dönüşü 2, karmaşıklık 2.
+=
+```c
+Dugum *ara(Dugum *p, int x) {
+    while (p && p->veri != x)
+        p = p->sonraki;
+    return p;
+}
+```
+Karmaşıklık O(n). Puanlama: fonksiyon 6, NULL dönüşü 2, karmaşıklık 2.
 > Koşulda önce p'nin NULL olmadığı kontrol edilmelidir (kısa devre).
 
 ? klasik
 Listenin sonuna eleman ekleyen sonaEkle fonksiyonunu boş liste durumunu da ele alarak yazınız.
-= void sonaEkle(Dugum **bas, int x) { Dugum *d = yeni(x); if (*bas == NULL) { *bas = d; return; } Dugum *p = *bas; while (p->sonraki) p = p->sonraki; p->sonraki = d; } Puanlama: boş liste 3, son düğümü bulma 4, bağlama 3.
+=
+```c
+void sonaEkle(Dugum **bas, int x) {
+    Dugum *d = yeni(x);
+    if (*bas == NULL) {
+        *bas = d;
+        return;
+    }
+    Dugum *p = *bas;
+    while (p->sonraki)
+        p = p->sonraki;
+    p->sonraki = d;
+}
+```
+Puanlama: boş liste 3, son düğümü bulma 4, bağlama 3.
 > Boş listede p->sonraki erişimi NULL işaretçi hatasına yol açardı.
 
 ## orta
@@ -164,32 +227,117 @@ free(p) çağrısından sonra p->sonraki değerine erişmek güvenlidir.
 
 ? klasik
 Değeri x olan ilk düğümü silen fonksiyonu yazınız; baş düğüm, ortadaki düğüm ve bulunamama durumlarını ele alınız.
-= int sil(Dugum **bas, int x) { Dugum *p = *bas, *o = NULL; while (p && p->veri != x) { o = p; p = p->sonraki; } if (!p) return 0; if (o) o->sonraki = p->sonraki; else *bas = p->sonraki; free(p); return 1; } Puanlama: arama ve önceki 3, bulunamadı 2, baş durumu 2, bağlama 2, free 1.
+=
+```c
+int sil(Dugum **bas, int x) {
+    Dugum *p = *bas, *o = NULL;
+    while (p && p->veri != x) {
+        o = p;
+        p = p->sonraki;
+    }
+    if (!p)
+        return 0;
+    if (o)
+        o->sonraki = p->sonraki;
+    else
+        *bas = p->sonraki;
+    free(p);
+    return 1;
+}
+```
+Puanlama: arama ve önceki 3, bulunamadı 2, baş durumu 2, bağlama 2, free 1.
 > Fonksiyon başarılı olup olmadığını dönüş değeriyle bildirir.
 
 ? klasik
 Bağlı listeyi yerinde (yeni düğüm oluşturmadan) ters çeviren fonksiyonu yazınız ve 10 → 30 → 50 listesi için adımları gösteriniz.
-= Dugum *ters(Dugum *b) { Dugum *o = NULL; while (b) { Dugum *s = b->sonraki; b->sonraki = o; o = b; b = s; } return o; } Adımlar: 10 → NULL; 30 → 10; 50 → 30; yeni baş 50: 50 → 30 → 10. Puanlama: üç işaretçi 4, döngü 3, dönüş 1, izleme 2.
+=
+```c
+Dugum *ters(Dugum *b) {
+    Dugum *o = NULL;
+    while (b) {
+        Dugum *s = b->sonraki;
+        b->sonraki = o;
+        o = b;
+        b = s;
+    }
+    return o;
+}
+```
+Adımlar: 10 → NULL; 30 → 10; 50 → 30; yeni baş 50: 50 → 30 → 10. Puanlama: üç işaretçi 4, döngü 3, dönüş 1, izleme 2.
 > s değişkeni, bağlantı değiştirilmeden önce listenin kalanını kaybetmemek için tutulur.
 
 ? klasik
 Bir listenin ortanca düğümünü tek geçişte bulan fonksiyonu yavaş/hızlı işaretçi yöntemiyle yazınız. 1 → 2 → 3 → 4 → 5 için sonucu veriniz.
-= Dugum *orta(Dugum *b) { Dugum *y = b, *h = b; while (h && h->sonraki) { y = y->sonraki; h = h->sonraki->sonraki; } return y; } 1..5 → 3. Puanlama: iki işaretçi 4, döngü koşulu 4, sonuç 2.
+=
+```c
+Dugum *orta(Dugum *b) {
+    Dugum *y = b, *h = b;
+    while (h && h->sonraki) {
+        y = y->sonraki;
+        h = h->sonraki->sonraki;
+    }
+    return y;
+}
+```
+1..5 → 3. Puanlama: iki işaretçi 4, döngü koşulu 4, sonuç 2.
 > Hızlı iki kat hızla gittiği için sona vardığında yavaş ortadadır.
 
 ? klasik
 Listedeki sondan k'inci elemanı tek geçişte bulan fonksiyonu yazınız. 60 → 55 → 50 → 30 → 10 listesinde k = 2 için sonucu veriniz.
-= int sondanK(Dugum *b, int k) { Dugum *a = b, *c = b; for (int i = 0; i < k; i++) c = c->sonraki; while (c) { a = a->sonraki; c = c->sonraki; } return a->veri; } Sonuç: 30 (sondan 1. 10, 2. 30). Puanlama: k adım ileri alma 4, birlikte ilerletme 4, sonuç 2.
+=
+```c
+int sondanK(Dugum *b, int k) {
+    Dugum *a = b, *c = b;
+    for (int i = 0; i < k; i++)
+        c = c->sonraki;
+    while (c) {
+        a = a->sonraki;
+        c = c->sonraki;
+    }
+    return a->veri;
+}
+```
+Sonuç: 30 (sondan 1. 10, 2. 30). Puanlama: k adım ileri alma 4, birlikte ilerletme 4, sonuç 2.
 > Liste k'den kısaysa c NULL olur; gerçek kodda kontrol edilmelidir.
 
 ? klasik
 Bir bağlı listenin tüm düğümlerini serbest bırakan fonksiyonu yazınız. `while (p) { free(p); p = p->sonraki; }` yazımının neden hatalı olduğunu açıklayınız.
-= void temizle(Dugum **bas) { Dugum *p = *bas; while (p) { Dugum *s = p->sonraki; free(p); p = s; } *bas = NULL; } Hatalı kodda free'den sonra p->sonraki okunur; serbest bırakılmış belleğe erişim tanımsız davranıştır. Puanlama: doğru kod 6, baş NULL 1, açıklama 3.
+=
+```c
+void temizle(Dugum **bas) {
+    Dugum *p = *bas;
+    while (p) {
+        Dugum *s = p->sonraki;
+        free(p);
+        p = s;
+    }
+    *bas = NULL;
+}
+```
+Hatalı kodda free'den sonra p->sonraki okunur; serbest bırakılmış belleğe erişim tanımsız davranıştır. Puanlama: doğru kod 6, baş NULL 1, açıklama 3.
 > Sonraki düğüm her zaman free'den önce saklanmalıdır.
 
 ? klasik
 Bir bağlı listedeki çift değerlerin toplamını (a) döngüyle, (b) özyinelemeyle bulan fonksiyonlar yazınız. 1 → 2 → 3 → 4 → 5 → 6 için sonucu veriniz.
-= (a) int ciftTop(Dugum *p) { int s = 0; for (; p; p = p->sonraki) if (p->veri % 2 == 0) s += p->veri; return s; } (b) int ciftTopR(Dugum *p) { if (!p) return 0; return (p->veri % 2 == 0 ? p->veri : 0) + ciftTopR(p->sonraki); } Sonuç: 2 + 4 + 6 = 12. Puanlama: (a) 4, (b) 4, sonuç 2.
+= (a)
+```c
+int ciftTop(Dugum *p) {
+    int s = 0;
+    for (; p; p = p->sonraki)
+        if (p->veri % 2 == 0)
+            s += p->veri;
+    return s;
+}
+```
+(b)
+```c
+int ciftTopR(Dugum *p) {
+    if (!p)
+        return 0;
+    return (p->veri % 2 == 0 ? p->veri : 0) + ciftTopR(p->sonraki);
+}
+```
+Sonuç: 2 + 4 + 6 = 12. Puanlama: (a) 4, (b) 4, sonuç 2.
 > Liste doğal olarak özyinelemelidir: düğüm + listenin geri kalanı.
 
 ## zor
@@ -253,7 +401,7 @@ Baş işaretçisi değer olarak alınıp fonksiyon içinde `bas = yeniDugum;` ya
 - Bellek sızıntısı olmaz, liste silinir
 * Yalnızca yerel kopya değişir; çağırandaki baş işaretçisi değişmez
 - Program çöker
-> Baş değişecekse Dugum ** gönderilmeli veya yeni baş döndürülmelidir.
+> Baş değişecekse `Dugum **` gönderilmeli veya yeni baş döndürülmelidir.
 
 ? dy
 Kuyruk işaretçisi tutan tek yönlü bağlı listede sona ekleme O(1) sürede yapılabilir.
@@ -262,22 +410,83 @@ Kuyruk işaretçisi tutan tek yönlü bağlı listede sona ekleme O(1) sürede y
 
 ? klasik
 Floyd'un döngü tespit algoritmasını yazınız ve neden çalıştığını açıklayınız.
-= int donguVar(Dugum *b) { Dugum *y = b, *h = b; while (h && h->sonraki) { y = y->sonraki; h = h->sonraki->sonraki; if (y == h) return 1; } return 0; } Döngü yoksa hızlı işaretçi NULL'a ulaşır. Döngü varsa ikisi de döngüye girer; hızlı her adımda yavaşa bir düğüm yaklaşır, bu yüzden en fazla döngü uzunluğu kadar adımda karşılaşırlar. O(n) zaman, O(1) ek bellek. Puanlama: kod 5, açıklama 4, karmaşıklık 1.
+=
+```c
+int donguVar(Dugum *b) {
+    Dugum *y = b, *h = b;
+    while (h && h->sonraki) {
+        y = y->sonraki;
+        h = h->sonraki->sonraki;
+        if (y == h)
+            return 1;
+    }
+    return 0;
+}
+```
+Döngü yoksa hızlı işaretçi NULL'a ulaşır. Döngü varsa ikisi de döngüye girer; hızlı her adımda yavaşa bir düğüm yaklaşır, bu yüzden en fazla döngü uzunluğu kadar adımda karşılaşırlar. O(n) zaman, O(1) ek bellek. Puanlama: kod 5, açıklama 4, karmaşıklık 1.
 > Ziyaret edilen düğümleri bir kümede tutmak da işe yarar ama O(n) ek bellek ister.
 
 ? klasik
 İki sıralı bağlı listeyi tek bir sıralı listede (yeni düğüm oluşturmadan) birleştiren fonksiyonu yazınız. 1 → 4 → 7 ve 2 → 3 → 8 için sonucu veriniz.
-= Dugum *birlestir(Dugum *a, Dugum *b) { Dugum kukla, *s = &kukla; kukla.sonraki = NULL; while (a && b) { if (a->veri <= b->veri) { s->sonraki = a; a = a->sonraki; } else { s->sonraki = b; b = b->sonraki; } s = s->sonraki; } s->sonraki = a ? a : b; return kukla.sonraki; } Sonuç: 1 → 2 → 3 → 4 → 7 → 8. Puanlama: kukla düğüm 2, döngü 5, kalanın eklenmesi 2, sonuç 1.
+=
+```c
+Dugum *birlestir(Dugum *a, Dugum *b) {
+    Dugum kukla, *s = &kukla;
+    kukla.sonraki = NULL;
+    while (a && b) {
+        if (a->veri <= b->veri) {
+            s->sonraki = a;
+            a = a->sonraki;
+        } else {
+            s->sonraki = b;
+            b = b->sonraki;
+        }
+        s = s->sonraki;
+    }
+    s->sonraki = a ? a : b;
+    return kukla.sonraki;
+}
+```
+Sonuç: 1 → 2 → 3 → 4 → 7 → 8. Puanlama: kukla düğüm 2, döngü 5, kalanın eklenmesi 2, sonuç 1.
 > Kukla (dummy) baş düğüm, boş liste özel durumlarını ortadan kaldırır.
 
 ? klasik
 Sıralı bir bağlı listeye, sırayı bozmadan eleman ekleyen fonksiyonu yazınız. 10 → 30 → 50 listesine sırasıyla 5, 40, 60 eklenince sonucu veriniz.
-= void siraliEkle(Dugum **bas, int x) { Dugum *d = yeni(x); if (!*bas || (*bas)->veri >= x) { d->sonraki = *bas; *bas = d; return; } Dugum *p = *bas; while (p->sonraki && p->sonraki->veri < x) p = p->sonraki; d->sonraki = p->sonraki; p->sonraki = d; } Sonuç: 5 → 10 → 30 → 40 → 50 → 60. Puanlama: başa ekleme durumu 3, konum bulma 4, bağlama 2, sonuç 1.
+=
+```c
+void siraliEkle(Dugum **bas, int x) {
+    Dugum *d = yeni(x);
+    if (!*bas || (*bas)->veri >= x) {
+        d->sonraki = *bas;
+        *bas = d;
+        return;
+    }
+    Dugum *p = *bas;
+    while (p->sonraki && p->sonraki->veri < x)
+        p = p->sonraki;
+    d->sonraki = p->sonraki;
+    p->sonraki = d;
+}
+```
+Sonuç: 5 → 10 → 30 → 40 → 50 → 60. Puanlama: başa ekleme durumu 3, konum bulma 4, bağlama 2, sonuç 1.
 > Ekleme noktası bulunduktan sonra bağlama O(1)'dir; toplam O(n).
 
 ? klasik
 Sıralı bir bağlı listedeki tekrar eden değerleri silen fonksiyonu yazınız. 1 → 1 → 2 → 3 → 3 → 3 için sonucu veriniz.
-= void tekrarSil(Dugum *p) { while (p && p->sonraki) { if (p->veri == p->sonraki->veri) { Dugum *t = p->sonraki; p->sonraki = t->sonraki; free(t); } else p = p->sonraki; } } Sonuç: 1 → 2 → 3. Puanlama: karşılaştırma 3, atlama ve free 4, ilerleme koşulu 2, sonuç 1.
+=
+```c
+void tekrarSil(Dugum *p) {
+    while (p && p->sonraki) {
+        if (p->veri == p->sonraki->veri) {
+            Dugum *t = p->sonraki;
+            p->sonraki = t->sonraki;
+            free(t);
+        } else
+            p = p->sonraki;
+    }
+}
+```
+Sonuç: 1 → 2 → 3. Puanlama: karşılaştırma 3, atlama ve free 4, ilerleme koşulu 2, sonuç 1.
 > Silme yapıldığında p ilerletilmez; çünkü yeni komşu da aynı değerde olabilir.
 
 ? klasik
@@ -301,12 +510,20 @@ printf("%d\n", uzunluk(b));
 
 ? klasik
 Kukla (dummy/sentinel) baş düğüm kullanmanın bağlı liste kodunu nasıl sadeleştirdiğini, başa ekleme ve silme örnekleriyle açıklayınız.
-= Kukla düğüm her zaman listenin başında bulunan, veri taşımayan bir düğümdür; gerçek ilk eleman kukla->sonraki'dir. Böylece liste hiçbir zaman "boş işaretçi" değildir: başa ekleme ve baş silme, ortadaki herhangi bir konuma ekleme/silmeyle aynı koda dönüşür (önceki = kukla). Baş işaretçisi hiç değişmediği için Dugum ** de gerekmez. Bedeli bir düğümlük ek bellektir. Puanlama: tanım 3, sadeleşme örnekleri 5, bedel 2.
+= Kukla düğüm her zaman listenin başında bulunan, veri taşımayan bir düğümdür; gerçek ilk eleman kukla->sonraki'dir. Böylece liste hiçbir zaman "boş işaretçi" değildir: başa ekleme ve baş silme, ortadaki herhangi bir konuma ekleme/silmeyle aynı koda dönüşür (önceki = kukla). Baş işaretçisi hiç değişmediği için `Dugum **` de gerekmez. Bedeli bir düğümlük ek bellektir. Puanlama: tanım 3, sadeleşme örnekleri 5, bedel 2.
 > Birleştirme gibi algoritmalarda geçici kukla düğüm çok kullanışlıdır.
 
 ## kolay
 
 ? klasik
 Belirli bir p düğümünden sonra yeni bir x değeri ekleyen fonksiyonu yazınız. Bağlantıların hangi sırayla değiştirilmesi gerektiğini ve sıra ters olursa ne olacağını açıklayınız.
-= void araya(Dugum *p, int x) { Dugum *d = yeni(x); d->sonraki = p->sonraki; p->sonraki = d; } Önce yeni düğüm p'nin sonrakine bağlanır, sonra p yeni düğüme bağlanır. Sıra ters olursa (p->sonraki = d önce) p'nin eski sonrakinin adresi kaybolur, d->sonraki = p->sonraki ifadesi d'yi kendisine bağlar ve listenin geri kalanı kaybolur. Puanlama: kod 5, doğru sıra 2, ters sıranın sonucu 3.
+=
+```c
+void araya(Dugum *p, int x) {
+    Dugum *d = yeni(x);
+    d->sonraki = p->sonraki;
+    p->sonraki = d;
+}
+```
+Önce yeni düğüm p'nin sonrakine bağlanır, sonra p yeni düğüme bağlanır. Sıra ters olursa (p->sonraki = d önce) p'nin eski sonrakinin adresi kaybolur, d->sonraki = p->sonraki ifadesi d'yi kendisine bağlar ve listenin geri kalanı kaybolur. Puanlama: kod 5, doğru sıra 2, ters sıranın sonucu 3.
 > Bu işlem O(1)'dir; dizide aynı iş O(n) kaydırma gerektirir.

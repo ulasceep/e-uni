@@ -113,7 +113,7 @@ AB ve BC elemanları B(3, 4) m'de birbirine, A(0, 0) ve C(6, 0) m'de zemine mafs
 > Simetriden A_y = 12 kN; AB'de B'ye göre moment: 12·3 − 4A_x − 12·1,5 = 0 ⇒ A_x = 4,5 kN. {{neden:  ¦ B mafsal kuvvetini elemek için B'ye göre moment al ¦ Moment denkleminden A_x'i yalnız bırak}}
 
 ? coktan
-Aynı üç mafsallı çerçevede yalnızca AB'nin ortasına (1,5; 2) m noktasında 12 kN düşey yük varsa C'deki düşey tepki kaç kN'dur?
+AB ve BC elemanları B(3, 4) m'de birbirine, A(0, 0) ve C(6, 0) m'de zemine mafsallıdır. Yalnızca AB'nin ortasına, (1,5; 2) m noktasına 12 kN düşey aşağı yük etkiyor. C'deki düşey tepki kaç kN'dur?
 - 9
 - 6
 * 3
@@ -261,7 +261,7 @@ Bir Gerber kirişi A'da ankastredir (x = 0); B'de (x = 3 m) iç mafsal, C'de (x 
 > Bu kiriş, bir konsol ile ona asılı basit bir kirişten oluşur.
 
 ? klasik
-Yatay ABC kirişi A(0, 0)'da duvara mafsallıdır; B(2, 0) m'den D(0, −2) m'ye bir dikmeyle desteklidir. C(4, 0) m'deki sürtünmesiz makaradan geçen kablonun bir ucunda 2 kN yük düşey asılıdır; diğer ucu bu kez yatay değil, makaradan düşey aşağı inip zemine bağlanmıştır. Dikme kuvvetini ve A tepkisini bulunuz. Önceki (yatay kablolu) durumla karşılaştırınız.
+Yatay ABC kirişi A(0, 0)'da duvara mafsallıdır; B(2, 0) m'den D(0, −2) m'ye bir dikmeyle desteklidir. C(4, 0) m'deki sürtünmesiz makaradan geçen kablonun bir ucunda 2 kN yük düşey asılıdır; diğer ucu makaradan düşey aşağı inip zemine bağlanmıştır. Dikme kuvvetini ve A tepkisini bulunuz. Kablonun bu ucu yatay olarak duvara bağlansaydı dikme kuvveti ne olurdu? Karşılaştırınız.
 = Makaraya iki düşey kol 2'şer kN aşağı etkir ⇒ makara kirişe C'de (0, −4) kN uygular. ΣM_A: 2·0,7071F − 4·4 = 0 ⇒ **F = 11,31 kN (basınç)**. ΣF_x: A_x + 8 = 0 ⇒ **A_x = −8 kN**; ΣF_y: A_y + 8 − 4 = 0 ⇒ **A_y = −4 kN**. Yatay kablolu durumda makara kuvveti (−2, −2) ve dikme kuvveti 5,66 kN idi; düşey kablo düzeni dikme kuvvetini iki katına çıkarır. Puanlama: makara kuvveti 2, dikme 2, A tepkileri 2, karşılaştırma 1. {{neden:  ¦ İki düşey kablo kuvvetini C'de topla ¦ A tepkisini elemek için A'ya göre moment al ¦ Moment denkleminden F dikme kuvvetini çek ¦ Kirişte yatay kuvvet dengesini yaz ¦ Yatay dengeden A_x'i yalnız bırak ¦ Kirişte düşey kuvvet dengesini yaz ¦ Düşey dengeden A_y'yi yalnız bırak}}
 > Kablonun nereye bağlandığı, makaranın yapıya aktardığı kuvveti doğrudan değiştirir.
 

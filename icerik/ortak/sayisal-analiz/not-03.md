@@ -174,7 +174,7 @@ yöntemin tahminleri şöyledir:
 
 İkinci iterasyondan sonra b = 1,3 ucundaki f değeri her adımda yarıya bölünür (12,79 → 6,39 → 3,20 → …); kiriş sağa
 doğru dönerek kesişimi köke taşır. Altıncı adımda b nihayet değişir ve 10. adımda tahmin 0,99968'e ulaşır. Klasik regula
-falsi ise aynı sayıda adımda hâlâ 0,6 civarında kalır.
+falsi ise aynı sayıda adımda hâlâ 0,69 civarında kalır.
 
 ### Sözde kod
 
@@ -249,7 +249,7 @@ Sınavda ya da programlamada hata yapmamak için şu adımlar izlenmelidir:
 
 - Kök, f(x) = 0'ı sağlayan x'tir. Grafik yöntem ve artımlı arama, kök sayısı ve başlangıç aralığı için kullanılır.
 - f sürekli ve f(a)f(b) < 0 ise (a, b)'de en az bir kök vardır. Çift katlı kökler ve süreksizlikler kapalı yöntemleri yanıltır.
-- **İkiye bölme**: c = (a + b)/2; her zaman yakınsar; n ≥ log₂(Δx⁰/E_ad) iterasyonla istenen hataya ulaşılır; her 3,3 {{neden: -}}
+- **İkiye bölme**: c = (a + b)/2; her zaman yakınsar; n ≥ log₂(Δx⁰/E_ad) iterasyonla istenen hataya ulaşılır; her 3,3
   iterasyon bir ondalık basamak kazandırır.
 - **Regula falsi**: c = b − f(b)(a − b)/(f(a) − f(b)); genellikle ikiye bölmeden hızlıdır, ama bir uç takılı kalırsa
   (f eğri ise) çok yavaşlayabilir. Değiştirilmiş regula falsi bu sorunu giderir.

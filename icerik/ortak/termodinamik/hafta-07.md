@@ -113,7 +113,7 @@ Hava bir difüzöre 10 °C ve 200 m/s hızla giriyor, ihmal edilebilir hızla ç
 > T₂ = 283,15 + 200²/2010 ≈ 303,1 K ≈ 29,9 °C. {{neden: Adyabatik difüzör enerji dengesinden çıkış sıcaklığını çek}}
 
 ? coktan
-Bir buhar türbininde h₁ = 3248,3 kJ/kg ve h₂ = 2361,0 kJ/kg'dır. 5 MW güç için buhar debisi yaklaşık kaç kg/s'dir?
+Bir buhar türbininde h₁ = 3248,4 kJ/kg ve h₂ = 2361,0 kJ/kg'dır. 5 MW güç için buhar debisi yaklaşık kaç kg/s'dir?
 - 2,1
 * 5,6
 - 8,9
@@ -160,12 +160,12 @@ Hava bir difüzöre 80 kPa, 10 °C ve 200 m/s hızla giriyor; giriş alanı 0,4 
 > Uçak motorlarının girişinde difüzör vardır.
 
 ? klasik
-Bir buhar türbinine buhar 2 MPa ve 400 °C'de (h₁ = 3248,3 kJ/kg) girip 15 kPa'da kuruluk derecesi 0,90 olarak çıkıyor (15 kPa: h_f = 225,94, h_fg = 2372,3 kJ/kg). Türbin 5 MW güç üretiyor; ısı kaybı ve kinetik/potansiyel enerji ihmal ediliyor. Buhar debisini bulunuz.
+Bir buhar türbinine buhar 2 MPa ve 400 °C'de (h₁ = 3248,4 kJ/kg) girip 15 kPa'da kuruluk derecesi 0,90 olarak çıkıyor (15 kPa: h_f = 225,94, h_fg = 2372,3 kJ/kg). Türbin 5 MW güç üretiyor; ısı kaybı ve kinetik/potansiyel enerji ihmal ediliyor. Buhar debisini bulunuz.
 = h₂ = 225,94 + 0,9·2372,3 ≈ 2361,0 kJ/kg; w = h₁ − h₂ ≈ 887,3 kJ/kg; ṁ = 5000/887,3 ≈ **5,64 kg/s**. Puanlama: h₂ 3, w 2, ṁ 2. {{neden: Kuruluk derecesiyle çıkış karışımının entalpisini bul ¦ Adyabatik türbinde özgül işi entalpi düşüşünden yaz ¦ Türbin gücünü özgül işe bölerek buhar debisini bul}}
 > Sürekli akış enerji denklemi: w = h₁ − h₂.
 
 ? klasik
-Önceki türbinde (h₁ = 3248,3, h₂ = 2361,0 kJ/kg) giriş hızı 50 m/s, çıkış hızı 180 m/s ise birim kütle başına işi bulunuz. Kinetik enerji değişimini ihmal etmenin hatası yüzde kaçtır?
+Bir buhar türbininde (h₁ = 3248,4, h₂ = 2361,0 kJ/kg) giriş hızı 50 m/s, çıkış hızı 180 m/s ise birim kütle başına işi bulunuz. Kinetik enerji değişimini ihmal etmenin hatası yüzde kaçtır?
 = Δke = (180² − 50²)/2000 = 14,95 kJ/kg; w = 887,3 − 14,95 ≈ **872,3 kJ/kg**; hata ≈ 14,95/872,3 ≈ **%1,7**. Puanlama: Δke 3, w 2, hata 2. {{neden: Özgül kinetik enerji değişimini kJ/kg biriminde yaz ¦ Entalpi düşüşünden kinetik enerji artışını çıkar ¦ İhmal edilen kinetik enerjiyi gerçek işe oranla}}
 > m²/s²'yi 1000'e bölün.
 
@@ -191,7 +191,7 @@ Hava bir lüleye 300 kPa, 200 °C ve 30 m/s ile girip 100 kPa'da 180 m/s ile ç�
 > T₂ = 473,15 − (180² − 30²)/2010 ≈ 457,5 K. {{neden: Adyabatik lüle enerji dengesinden çıkış sıcaklığını çek}}
 
 ? coktan
-Aynı lülede giriş yoğunluğu 2,209 kg/m³, çıkış yoğunluğu 0,762 kg/m³ ise A₁/A₂ oranı yaklaşık kaçtır?
+Hava bir lüleye 30 m/s hızla girip 180 m/s hızla çıkıyor. Giriş yoğunluğu 2,209 kg/m³, çıkış yoğunluğu 0,762 kg/m³ ise A₁/A₂ oranı yaklaşık kaçtır?
 * 2,07
 - 0,48
 - 1,00
@@ -270,6 +270,6 @@ Bir fan durgun havayı 1,2 kg/s debiyle 10 m/s hıza çıkarıyor. Havanın kine
 ## zor
 
 ? klasik
-Bir buhar türbinine buhar h₁ = 3248,3 kJ/kg ile girip h₂ = 2361,0 kJ/kg ile çıkıyor; türbin gövdesinden birim kütle başına 20 kJ/kg ısı kaybediliyor (kinetik ve potansiyel enerji ihmal). Birim kütle başına işi ve 5 MW için gereken debiyi bulunuz; ısı kaybı olmayan durumla karşılaştırınız.
+Bir buhar türbinine buhar h₁ = 3248,4 kJ/kg ile girip h₂ = 2361,0 kJ/kg ile çıkıyor; türbin gövdesinden birim kütle başına 20 kJ/kg ısı kaybediliyor (kinetik ve potansiyel enerji ihmal). Birim kütle başına işi ve 5 MW için gereken debiyi bulunuz; ısı kaybı olmayan durumla karşılaştırınız.
 = w = (h₁ − h₂) − q_kayıp = 887,3 − 20 = **867,3 kJ/kg**; ṁ = 5000/867,3 ≈ **5,77 kg/s** (kayıpsız durumda 5,64 kg/s). Isı kaybı aynı güç için ≈ %2,3 daha fazla buhar gerektirir. Puanlama: w 3, ṁ 2, karşılaştırma 2. {{neden: Entalpi düşüşünden özgül ısı kaybını çıkararak işi bul ¦ İstenen gücü özgül işe bölerek gereken debiyi bul}}
 > q − w = Δh, q negatif.

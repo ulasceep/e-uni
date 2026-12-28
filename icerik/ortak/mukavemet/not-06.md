@@ -18,7 +18,7 @@ gösteren **V ve M diyagramları** bu haftanın konusudur. Gelecek haftalarda bu
 
 Kesitin **solundaki** parça düşünüldüğünde:
 - **V pozitif**: sol parçanın kesit yüzünde aşağı doğru (sol parça üzerindeki dış kuvvetlerin toplamı yukarı).
-- **M pozitif**: kirişi **"gülen yüz"** biçiminde eğer (üst lifler basma, alt lifler çekme); sol parçada saat yönünde.
+- **M pozitif**: kirişi **"gülen yüz"** biçiminde eğer (üst lifler basma, alt lifler çekme); sol parçanın kesit yüzünde saat yönünün tersine (sol parçadaki dış kuvvetlerin kesite göre momenti saat yönünde).
 
 ## 3. Kesim yöntemi
 

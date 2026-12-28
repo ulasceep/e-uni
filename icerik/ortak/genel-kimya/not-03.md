@@ -15,7 +15,7 @@ bulmayı, **yanma analizini**, **yükseltgenme basamaklarını** ve **adlandırm
 
 ## 2. Mol kütlesi ve yüzde bileşim
 
-**Mol kütlesi** formüldeki atom kütlelerinin toplamıdır: M(H₂SO₄) = 2(1,008) + 32,06 + 4(16,00) = **98,07 g/mol**. {{neden: -}}
+**Mol kütlesi** formüldeki atom kütlelerinin toplamıdır: M(H₂SO₄) = 2(1,008) + 32,06 + 4(16,00) = **98,08 g/mol**. {{neden: -}}
 
 **Kütle yüzdesi** = (formüldeki atom sayısı × atom kütlesi)/M × 100.
 Glikoz (M = 180,16 g/mol) için: C: 72,07/180,16 = **%40,00**, H: **%6,71**, O: **%53,29**.
@@ -73,7 +73,7 @@ C, H ve O içeren bir bileşik yakılır. Bütün C, CO₂'ye; bütün H, H₂O'
 
 **İyonik bileşikler:** önce katyon, sonra anyon okunur.
 - Değişken değerlikli metallerde Roma rakamı kullanılır: FeCl₃ demir(III) klorür, Cu₂O bakır(I) oksit.
-- Tek atomlu anyonlar "-ür" ekiyle okunur: klorür, oksit, sülfür, nitrür.
+- Tek atomlu anyonlar "-ür" ekiyle okunur: klorür, sülfür, nitrür. O²⁻ ise **oksit** diye okunur.
 
 **Yaygın çok atomlu iyonlar:**
 
