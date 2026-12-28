@@ -162,7 +162,13 @@ Nabız dört temel özellikle incelenir: **hız**, **ritim** (vuruş aralıklar�
 
 `Nabız Defisiti = Apikal Hız − Radyal Hız` (Normalde 0'dır; iki kişinin eş zamanlı sayımında en fazla 1–2 atımlık teknik fark görülebilir, bunun üzerindeki farklar anlamlıdır).
 
-**Çözümlü Vaka:** Ritim düzensizliği olan hastada apikal nabız 96 atım/dk, radyal nabız 82 atım/dk ölçülüyor. `Nabız Defisiti = 96 − 82 = 14 atım/dk`. Bu belirgin fark etkisiz ventrikül kasılmalarını ve kalp debisinde azalma riskini gösterir; ölçüm kaydedilir ve hemen hekime bildirilir.
+**Çözümlü Vaka:** Ritim düzensizliği olan hastada apikal nabız 96 atım/dk, radyal nabız 82 atım/dk ölçülüyor.
+
+```tahta
+Apikal hızdan radyal hızı çıkar :: Nabız Defisiti = 96 − 82 = 14 atım/dk
+```
+
+Bu belirgin fark etkisiz ventrikül kasılmalarını ve kalp debisinde azalma riskini gösterir; ölçüm kaydedilir ve hemen hekime bildirilir.
 
 **Karıştırılan Kavram Çifti — Nabız Defisiti ve Nabız Basıncı:** **Nabız defisiti** apikal ve radyal nabız arasındaki hız farkıdır (atım/dk); **nabız basıncı** ise sistolik ve diyastolik kan basıncı arasındaki basınç farkıdır (mmHg).
 
@@ -293,7 +299,13 @@ Türkiye'de (**Türk Hipertansiyon Uzlaşı Raporu**) ve Avrupa Hipertansiyon De
 **Hipotansiyon** genellikle **SKB < 90 mmHg** olmasıdır. Dikkat ederseniz burada önemli olan yalnızca sayı değil, dokulara yetersiz kan ulaşması (**hipoperfüzyon**) bulgularının varlığıdır: baş dönmesi, soğuk-nemli cilt ve idrar çıkışında azalma (**oligüri**). **Ortostatik (Postüral) Hipotansiyon**, en az 5 dk sırtüstü (**supin**) yattıktan sonra ayağa kalkınca **1–3 dakika içinde SKB'de ≥ 20 mmHg** veya **DKB'de ≥ 10 mmHg düşüş** olmasıdır; sıklıkla vücudun düşen tansiyonu dengelemek için kalbi hızlandırması (**refleks taşikardi**) eşlik eder.
 
 **Çözümlü Vaka:** İdrar söktürücü (**diüretik**) kullanan hastada supin KB 126/78 mmHg (nabız 74/dk), ayağa kalktıktan 2 dk sonra KB 102/66 mmHg (nabız 94/dk) ve baş dönmesi gelişiyor.
-- SKB düşüşü: `126 − 102 = 24 mmHg` (≥ 20 mmHg); DKB düşüşü: `78 − 66 = 12 mmHg` (≥ 10 mmHg); nabız artışı `+20 atım/dk`.
+
+```tahta
+Yatarken ve ayaktaki sistolik basıncın farkını al (sınır 20) :: SKB düşüşü = 126 − 102 = 24 mmHg
+Diyastolik basınç için aynı farkı al (sınır 10) :: DKB düşüşü = 78 − 66 = 12 mmHg
+Nabız farkı dengelemeyi (refleks taşikardi) gösterir :: Nabız artışı = 94 − 74 = 20 atım/dk
+```
+
 - **Hemşirelik Yönetimi (NANDA-I: *Düşme Riski*):** Hasta derhal güvenli biçimde oturtulup yatırılır ve durum hekime bildirilir.
 - **Ortostatik Hipotansiyonda Hasta Eğitimi:** Yataktan aniden kalkmamak (önce yatak kenarında 1–2 dk oturup ayakları sarkıtmak, baş dönmesi yoksa yavaşça kalkmak), baş dönmesi veya göz kararması hissedilince hemen güvenli bir yere oturmak/uzanmak, hekim kısıtlaması yoksa gün içinde yeterli sıvı almak ve ilaçları kendi başına kesmeden bu belirtileri hekime bildirmek öğretilir.
 

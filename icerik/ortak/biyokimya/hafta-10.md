@@ -141,13 +141,13 @@ Mavi-beyaz tarama yapılan ampisilinli ve X-gal içeren bir besi yerinde hem mav
 - Mavi koloniler; çünkü yalnızca rekombinant bakteriler ampisiline dirençlidir
 - Beyaz koloniler; çünkü bu bakteriler plazmit alamamıştır
 - Mavi koloniler; çünkü X-gal yalnızca yabancı DNA'ya bağlanır
-* Beyaz koloniler; çünkü çoklu klonlama bölgesine giren yabancı gen lacZ genini bozarak beta-galaktozidaz üretimini durdurmuştur
+* Beyaz koloniler; çünkü araya giren yabancı gen lacZ genini bozmuştur
 > Mavi-beyaz taramada çoklu klonlama bölgesi lacZ geninin içindedir. Yabancı gen araya girdiğinde lacZ bozulur (insersiyonel inaktivasyon), beta-galaktozidaz üretilemez, X-gal maviye dönemez ve koloni beyaz kalır. Plazmit alamayan bakteriler ampisilinli ortamda zaten hiç büyüyemez; bu nedenle "plazmit alamamıştır" şıkkı yanlıştır.
 
 ? coktan
 Sanger (dideoksi) DNA dizileme yönteminde tepkime karışımına eklenen ddNTP molekülü DNA zincirinin uzamasını hangi yapısal özelliği nedeniyle durdurur?
 - Fosfat grubu taşımaması
-* Şekerin 3' karbonunda –OH grubunun bulunmaması
+* 3' karbonunda –OH bulunmaması
 - Baz olarak urasil içermesi
 - DNA polimeraza bağlanamaması
 - Çift zincirli yapıda olması
@@ -158,7 +158,7 @@ Bir hastanede SARS-CoV-2 (COVID-19 etkeni) veya hepatit C virüsü gibi bir RNA 
 - Klasik PCR
 - Southern blot
 - Sanger dizileme
-* Ters transkripsiyon gerçek zamanlı PCR (RT-qPCR)
+* RT-qPCR
 - Mavi-beyaz tarama
 > RNA virüsü önce ters transkriptazla cDNA'ya çevrilmeli (RT), ardından viral yükü ölçmek için her döngüde floresan sinyali izleyen gerçek zamanlı nicel PCR (qPCR) uygulanmalıdır. Klasik PCR yalnızca DNA'yı çoğaltır ve işlem sonunda jelde nitel (var/yok) sonuç verir, viral yükü ölçemez.
 
@@ -225,7 +225,7 @@ Aynı laboratuvarda ve %100 çoğalma verimiyle yapılan RT-qPCR testinde Hasta 
 
 ? coktan
 Kronik böbrek hastalığı nedeniyle evde rekombinant eritropoetin ve diyabet nedeniyle rekombinant insülin kullanan bir hasta, "Bozulmasın diye ilaçları buzlukta sakladım, kullanmadan önce de iyice çalkaladım" diyor. Hemşirenin bu durumla ilgili en doğru biyokimyasal açıklaması ve yaklaşımı hangisidir?
-* Donma ve şiddetli çalkalama protein yapılı rekombinant ilaçları denatüre ederek etkisizleştirir; bu flakonlar kullanılmamalı, hastaya 2–8 °C'de dondurmadan ve çalkalamadan saklama eğitimi verilmelidir
+* Donma ve çalkalama ilacı denatüre eder; flakonlar kullanılmamalı, doğru saklama öğretilmelidir
 - Donma ilacın ömrünü uzatır ancak yalnızca çalkalamaktan kaçınması yeterlidir
 - Rekombinant proteinler ısıya dayanıklıdır, oda sıcaklığında çözüldükten sonra güvenle uygulanabilir
 - Çalkalamak ilacın emilimini hızlandırır, yalnızca dozun yarıya indirilmesi gerekir
@@ -246,14 +246,14 @@ Acil serviste solunum yolu enfeksiyonu şüphesiyle RT-qPCR sürüntü örneği 
 - Viral RNA'nın hızla DNA'ya dönüşmesi
 - Örnekteki viral yükün yapay olarak üstel artması
 - Taq polimerazın tüp içinde etkinleşmesi
-* Çevredeki RNaz enzimlerinin viral RNA'yı parçalaması nedeniyle yalancı negatif sonuç çıkması
+* RNA'nın RNaz ile yıkılıp yalancı negatif sonuç vermesi
 - Örnekteki DNA'nın metilasyonla kesilmez hâle gelmesi
 > RNA molekülleri kimyasal olarak kararsızdır ve ortamdaki RNaz enzimleriyle hızla yıkılır. Uygun viral taşıma besiyeri ve soğuk zincir olmadan uzun süre bekletilen örnekte viral RNA parçalanır ve hasta enfekte olduğu hâlde test yalancı negatif sonuç verebilir. En çekici yanlış şık olan "viral yükün üstel artması" yanlıştır; virüsler cansız tüpte değil yalnızca canlı konak hücrede çoğalır.
 
 ? coktan
 Poliklinikte aşı danışmanlığı sırasında bir hasta, "mRNA aşısı yaptırırsam aşının içindeki genetik kod benim DNA'ma girip genlerimi kalıcı olarak değiştirir mi" diye soruyor. Hemşirenin kanıta dayalı en doğru yanıtı hangisidir?
 - Evet, mRNA çekirdeğe girip kromozoma eklenir ancak yalnızca birkaç hafta kalır
-* Hayır, mRNA hücre sitoplazmasında ribozomlar tarafından okunup antijen ürettikten sonra hızla parçalanır; hücre çekirdeğine girmez ve insan DNA'sına eklenmez
+* Hayır, mRNA sitoplazmada okunup yıkılır; çekirdeğe girmez, DNA'ya eklenmez
 - Hayır, çünkü mRNA aşısında nükleik asit değil yalnızca ölü virüs proteinleri bulunur
 - Evet, ancak yalnızca kas hücrelerinin DNA'sı değişir, diğer dokular etkilenmez
 - Hayır, çünkü insan hücrelerinde mRNA'yı okuyacak enzim bulunmaz

@@ -129,7 +129,7 @@ Nükleozomun yapısını açıklayınız.
 ? coktan
 DNA çift sarmalının kararlılığına en büyük katkıyı sağlayan etkileşim hangisidir?
 - Fosfat grupları arasındaki itme
-* Üst üste istiflenen bazlar arasındaki istiflenme (stacking) etkileşimleri
+* Bazlar arasındaki istiflenme etkileşimi
 - Fosfodiester bağları
 - Şekerler arasındaki disülfit bağları
 - Bazlar arasındaki peptit bağları
@@ -238,7 +238,7 @@ Kseroderma pigmentozumlu bir çocuğun ailesine yapılacak en öncelikli eğitim
 - Laktozsuz beslenme
 - Bakla tüketiminden kaçınma
 - Fenilalaninden kısıtlı diyet
-* Ultraviyole ışıktan (güneş ışığı) sıkı korunma
+* Ultraviyole ışıktan korunma
 > Bu hastalıkta ultraviyole ışığın oluşturduğu timin dimerlerini onaran sistem bozuktur; güneşe maruz kalan deride kanser riski çok yüksektir. Bakla kaçınması G6PD eksikliğinde, fenilalanin kısıtlaması fenilketonüride önerilir.
 
 ? coktan
@@ -246,7 +246,7 @@ Bazı antibiyotiklerin bakteriler üzerinde insan hücrelerine göre görece se�
 - Bakterilerin DNA içermemesi
 - İnsan ribozomlarının 70S olması
 - Bakterilerin RNA polimeraz kullanmaması
-* Bakteri ribozomlarının (70S) insanın sitoplazmik ribozomlarından (80S) yapısal olarak farklı olması
+* Bakteri ribozomunun (70S) farklı yapısı
 - Bakterilerin protein sentezlememesi
 > Aminoglikozit, makrolit ve tetrasiklin gibi antibiyotikler bakterilerin 70S ribozomuna etki eder; insanın sitoplazmik ribozomu 80S'tir. Bakteriler de DNA içerir, RNA polimeraz kullanır ve protein sentezler.
 

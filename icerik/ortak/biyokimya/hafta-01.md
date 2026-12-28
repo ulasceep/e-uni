@@ -145,7 +145,7 @@ Bikarbonat tampon sisteminin plazmada çok etkili olmasının temel nedeni hangi
 - Yalnızca hücre içinde bulunması
 - Güçlü bir asit içermesi
 - Hemoglobine bağlı olarak taşınması
-* Bileşenlerinin akciğer (CO₂) ve böbrek (HCO₃⁻) tarafından bağımsız olarak ayarlanabilmesi
+* CO₂ ve HCO₃⁻'ün ayrı ayrı ayarlanabilmesi
 > Bikarbonat sisteminin görünür pKa'sı 6,1'dir ve kan pH'ına yakın değildir; buna rağmen etkili olmasının nedeni CO₂'nin solunumla, HCO₃⁻'ün böbrekle düzenlenebildiği açık bir sistem olmasıdır.
 
 ? coktan
@@ -214,7 +214,7 @@ Arter kan gazı: pH 7,30; PaCO₂ 60 mmHg; HCO₃⁻ 28 mmol/L. Bu tablo en iyi 
 - Metabolik asidoz
 - Metabolik alkaloz
 - Solunumsal alkaloz
-* Solunumsal asidoz (böbrek kompanzasyonu başlamış)
+* Solunumsal asidoz
 - Normal kan gazı
 > pH düşük ve PaCO₂ yüksek: birincil bozukluk solunumsaldır (pH ile PaCO₂ ters yönde). HCO₃⁻'ün hafif yüksek olması böbreklerin HCO₃⁻ tutarak kompanse etmeye çalıştığını gösterir. Metabolik asidozda HCO₃⁻ düşük olurdu.
 
@@ -231,7 +231,7 @@ Arter kan gazı: pH 7,30; PaCO₂ 60 mmHg; HCO₃⁻ 28 mmol/L. Bu tablo en iyi 
 Yaşlı bir hasta kusma ve ishal olmaksızın iki gündür çok az sıvı almıştır. Mukozalar kuru, idrar koyu ve az. Hangi hemşirelik tanısı ve girişim eşleştirmesi en uygundur?
 - Sıvı Volüm Fazlalığı - sıvı kısıtlaması
 - Enfeksiyon Riski - el hijyeni
-* Sıvı Volüm Eksikliği - aldığı-çıkardığı sıvı takibi ve günlük tartı
+* Sıvı Volüm Eksikliği - aldığı-çıkardığı takibi
 - Akut Ağrı - analjezik uygulaması
 - Hipotermi - ısıtma
 > Yetersiz sıvı alımı, kuru mukoza ve azalmış koyu idrar sıvı volüm eksikliğini düşündürür. Aldığı-çıkardığı takibi ve aynı koşullarda günlük tartı sıvı dengesini izlemenin en duyarlı yollarıdır. Sıvı kısıtlaması ödem ve sıvı fazlalığında yapılır; bu hastada durumu ağırlaştırır.

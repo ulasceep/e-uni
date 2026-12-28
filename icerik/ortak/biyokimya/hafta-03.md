@@ -13,7 +13,7 @@ Bir proteinin birincil (primer) yapısı neyi ifade eder?
 
 ? coktan
 Protein ikincil yapısını (α-heliks ve β-tabaka) kararlı kılan başlıca bağ hangisidir?
-* Peptit omurgasındaki C=O ve N–H grupları arasındaki hidrojen bağları
+* Omurgadaki C=O ve N–H arası hidrojen bağları
 - Disülfit bağları
 - Yan zincirler arasındaki iyonik bağlar
 - Glikozit bağları
@@ -105,7 +105,7 @@ Kolajenin üçlü sarmalında her üç kalıntıdan birinin glisin olmasının n
 - Glisinin fosforilasyon yeri olması
 - Glisinin yüklü yan zincir taşıması
 - Glisinin hidroksilasyona uğraması
-* Glisinin üçlü sarmalın sıkıca istiflenen merkezine sığabilen tek aminoasit olması
+* Yalnızca glisinin merkeze sığabilmesi
 > Üç zincir birbirine çok yakın sarıldığı için sarmalın merkezinde yalnızca yan zinciri H olan glisin yer alabilir. Hidroksilasyon prolin ve lizine uygulanır; glisin hidroksilenmez.
 
 ? coktan
@@ -131,7 +131,7 @@ Prion hastalıklarında prion proteininin hastalık yapan biçimi için hangisi 
 - Aminoasit dizisi normal biçimden tamamen farklıdır.
 - α-heliks oranı artmıştır ve suda kolayca çözünür.
 - Bakteriler tarafından üretilen bir toksindir.
-* β-tabakadan zengin, yanlış katlanmış bir biçimdir ve normal proteini de kendisi gibi katlanmaya zorlar.
+* Normal proteini de yanlış katlanmaya zorlar.
 - Standart sterilizasyon yöntemleriyle kolayca etkisizleşir.
 > Prion hastalığında sorun dizi değil konformasyondur: normal PrP ile aynı diziye sahip protein β-tabakadan zengin, kümelenmeye yatkın bir biçim alır ve normal molekülleri de dönüştürür. Standart sterilizasyona dirençlidir.
 
@@ -146,7 +146,7 @@ Glikozillenmiş hemoglobinin (HbA1c) son 2-3 ayın ortalama kan glukozunu yansı
 
 ? coktan
 Bir globüler proteinin su içinde katlanmasında temel itici güç hangisidir?
-* Apolar yan zincirlerin proteinin iç kısmında toplanmasını sağlayan hidrofobik etkileşimler
+* Apolar yan zincirlerin hidrofobik etkileşimi
 - Peptit bağlarının oluşumu
 - Disülfit bağlarının hepsinin aynı anda kurulması
 - Polar yan zincirlerin içte toplanması
@@ -219,7 +219,7 @@ Kış aylarında sobalı bir evde bulunan hasta baş ağrısı, bulantı ve sers
 - SpO₂ normal olduğu için oksijen gereksinimi olmadığını kabul etmek
 - Hastayı oda havasında gözleme almak
 - Önce analjezik vererek baş ağrısının geçip geçmediğini izlemek
-* Karbon monoksit zehirlenmesinden şüphelenip hekime hemen bildirmek ve istemle yüksek akımlı %100 oksijene hazırlanmak
+* CO zehirlenmesini düşünüp hekime hemen bildirmek
 - Hastaya bol sıvı içirmek
 > Standart pulse oksimetre karboksihemoglobini oksihemoglobinden ayıramaz; SpO₂ yalancı normal görünebilir. Öykü ve bulgular CO zehirlenmesini düşündürür; gecikmeden yüksek akımlı oksijen gereklidir. SpO₂'ye güvenip oksijen vermemek ağır hipoksiyi gözden kaçırır.
 
@@ -234,7 +234,7 @@ Orak hücre anemisi olan ve yaygın kemik ağrısıyla yatırılan hastada hangi
 
 ? coktan
 Orak hücre anemisinde β-zincirinin 6. konumundaki glutamatın valinle yer değiştirmesi neden hemoglobin polimerleşmesine yol açar?
-* Yüzeyde yüklü bir kalıntının yerine apolar bir kalıntı geçer ve deoksi-HbS molekülleri hidrofobik etkileşimle birbirine yapışır.
+* Yüzeye gelen apolar valin, molekülleri hidrofobik olarak yapıştırır.
 - Valin disülfit bağı kurarak hemoglobin moleküllerini kovalent bağlar.
 - Valin hem grubundaki demiri Fe³⁺'e yükseltger.
 - Mutasyon α-zincirlerinin sentezini durdurur.

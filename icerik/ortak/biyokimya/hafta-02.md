@@ -225,7 +225,7 @@ Yenidoğan taramasında fenilketonüri saptanan bir bebeğin annesi "Büyüyünc
 
 ? coktan
 Albümini 2,2 g/dL olan bir hastada albümine yüksek oranda bağlanan bir ilaç standart dozda başlanmıştır. Hemşirenin en çok dikkat etmesi gereken durum hangisidir?
-* İlacın serbest fraksiyonu artabileceği için yan etki/toksisite belirtileri
+* Serbest ilaç artışına bağlı toksisite
 - İlacın hiç etki göstermeyeceği
 - Albüminin ilacı hızla idrarla atacağı
 - Hastada hiperproteinemi gelişeceği

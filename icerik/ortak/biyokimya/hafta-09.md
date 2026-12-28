@@ -50,7 +50,7 @@ Hücre içinde ATP'den siklik AMP (cAMP) sentezini katalizleyen enzim hangisidir
 ? coktan
 Akut gut atağında en sık tutulan eklem (podagra) aşağıdakilerden hangisidir?
 - Diz eklemi
-* Ayak başparmağı birinci metatarsofalangeal eklemi
+* Ayak başparmağı eklemi
 - Omuz eklemi
 - El bileği eklemi
 - Kalça eklemi
@@ -132,7 +132,7 @@ Pürin de novo sentezi ile pirimidin de novo sentezini karşılaştıran aşağ�
 - Pirimidin sentezinin hız kısıtlayıcı enzimi glutamin-PRPP amidotransferazdır.
 - Pürin sentezinde oluşan ilk tam nükleotit UMP'dir.
 - Pirimidin sentezinde halka kuruluşu için N¹⁰-formil-THF zorunludur.
-* Pürin halkası doğrudan PRPP üzerinde kurulurken, pirimidin halkası önce serbest orotat olarak yapılıp sonra PRPP'ye bağlanır.
+* Pürin halkası PRPP üzerinde, pirimidin halkası önce serbest kurulur.
 > Pürin sentezi şeker (PRPP) üzerinde adım adım kurulup IMP verir; pirimidin sentezi ise önce serbest orotat halkasını oluşturup sonra PRPP ekler ve UMP'ye dönüşür. En çekici yanlış şık olan ilk seçenek iki yolun sırasını tersine çevirmiştir.
 
 ? coktan
@@ -229,12 +229,12 @@ Acil servise göğüs ağrısıyla başvuran 62 yaşındaki erkek hastaya dil al
 - Nitrogliserini hemen uygulayıp ardından kafein vermek; çünkü PDE uyarılır
 - Nitrogliserini normal dozda uygulamak; çünkü sildenafil yalnızca karaciğeri etkiler
 - Nitrogliserin yerine hastaya kolşisin vermek; çünkü damar düz kasını gevşetir
-* İlacı uygulamadan hekimi hemen bilgilendirmek; çünkü nitrogliserin cGMP üretimini artırırken sildenafil PDE-5 inhibisyonuyla cGMP yıkımını engeller ve aşırı cGMP şiddetli hipotansiyona yol açar
+* İlacı vermeden hekime bildirmek; çünkü biriken cGMP şiddetli hipotansiyon yapar
 > Nitratlar NO üzerinden guanilat siklazı uyararak cGMP üretir; sildenafil ise PDE-5'i inhibe ederek cGMP yıkımını durdurur. Birlikte kullanımları yaşamı tehdit eden şiddetli hipotansiyon yaptığından hemşire ilacı uygulamayıp hemen hekimi uyarır. En çekici yanlış şık olan yarım dozda uygulama seçeneği, mutlak kontrendikasyonu göz ardı ettiği ve yolu cAMP ile karıştırdığı için yanlıştır.
 
 ? coktan
 Böbrek nakli sonrası düzenli azatioprin kullanan bir hastada gut gelişmiş ve dış merkezde tedaviye allopurinol eklenmiştir. İki hafta sonra hasta ateş, diş eti kanaması ve halsizlikle başvuruyor; tam kan sayımında ağır pansitopeni saptanıyor. Bu tablonun biyokimyasal nedeni hangisidir?
-* Azatioprinden oluşan 6-merkaptopürin ksantin oksidazla yıkılır; allopurinol bu enzimi inhibe ettiği için ilaç birikerek ağır kemik iliği toksisitesi yapmıştır
+* Allopurinol ksantin oksidazı baskıladığı için 6-merkaptopürin birikmiştir
 - Allopurinol, azatioprinin böbreklerden atılımını artırarak ilacın etkisini yok etmiştir
 - Azatioprin, allopurinolün tübüline bağlanmasını artırarak nötrofil göçünü hızlandırmıştır
 - Allopurinol, DHFR enzimini inhibe ederek lökovorin eksikliğini tetiklemiştir
@@ -245,7 +245,7 @@ Böbrek nakli sonrası düzenli azatioprin kullanan bir hastada gut gelişmiş v
 Şiddetli sulu "pirinç suyu" ishal ve derin dehidratasyonla başvuran bir kolera hastasında bağırsak epitel hücresindeki moleküler bozukluk hangisidir?
 - Fosfodiesterazın aşırı aktive olmasıyla cAMP'nin hızla tükenmesi
 - Guanilat siklazın kapanmasıyla cGMP'nin düşmesi
-* Kolera toksininin Gₛα alt biriminin GTPaz etkinliğini geri dönüşümsüz kapatmasıyla cAMP'nin sürekli yüksek kalması ve klor kanallarının açık kalması
+* Gₛα'nın sürekli açık kalmasıyla cAMP'nin yüksek kalması
 - Adenilat siklazın yıkılarak ATP birikmesine yol açması
 - Gᵢ proteininin sürekli etkinleşmesiyle cAMP sentezinin durması
 > Kolera toksini Gₛα alt birimini ADP-ribozilleştirerek kendi GTPaz etkinliğini durdurur; Gₛα sürekli açık kalınca adenilat siklaz durmaksızın cAMP üretir ve CFTR klor kanalı açık kalarak bağırsağa yoğun klor, sodyum ve su kaybına neden olur. En çekici yanlış şık olan Gᵢ aktivasyonu cAMP'yi artırıcı değil azaltıcı etki gösterir.
@@ -253,7 +253,7 @@ Böbrek nakli sonrası düzenli azatioprin kullanan bir hastada gut gelişmiş v
 ? coktan
 Bir erkek bebekte bezde "turuncu kum" benzeri kristaller, motor gelişme geriliği, istemsiz hareketler ve dudak-parmak ısırma davranışları gözleniyor; serum ürik asit çok yüksek bulunuyor. Bu hastada eksik olan enzim ve aşırı ürik asit üretiminin temel mekanizması hangisidir?
 - Ksantin oksidaz eksikliği → ksantin birikimi
-* HGPRT eksikliği → hipoksantin/guaninin kurtarılamaması, PRPP birikimi ve de novo pürin sentezinin aşırı hızlanması
+* HGPRT eksikliği → PRPP birikimi ve hızlanan pürin sentezi
 - Adenozin deaminaz eksikliği → dATP birikimiyle lenfosit ölümü
 - UMP sentaz eksikliği → orotik asit birikimi
 - PRPP sentetaz eksikliği → PRPP tükenmesi
@@ -264,7 +264,7 @@ Yüksek tümör yükü olan akut lösemili bir hastaya kemoterapi başlanmadan �
 - Rasburikazın G6PD eksikliğinde hiçbir sakıncası yoktur, doğrudan uygulanır
 - İlacı yarı dozda uygulayıp idrarı asitleştirmek yeterlidir
 - Rasburikaz yerine kolşisin vererek serum ürik asidi hızla düşürmek gerekir
-* Rasburikaz ürik asidi allantoine çevirirken hidrojen peroksit ürettiği için G6PD eksikliğinde ağır hemoliz yapar; hekim derhâl bilgilendirilmelidir
+* Rasburikaz H₂O₂ ürettiği için ağır hemoliz yapabilir; hekime bildirilir
 - G6PD eksikliğinde rasburikaz nötrofil göçünü durdurduğu için enfeksiyon yapar
 > Rekombinant ürikaz (rasburikaz), ürik asidi allantoine dönüştürürken yan ürün olarak hidrojen peroksit (H₂O₂) oluşturur. G6PD eksikliğinde NADPH ve indirgenmiş glutatyon yetersiz olduğundan eritrositler oksidatif hasara uğrar ve ağır hemoliz gelişir; ilaç kontrendikedir. En çekici yanlış şık olan kolşisin ürik asidi düşürmez.
 

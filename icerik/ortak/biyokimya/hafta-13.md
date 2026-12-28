@@ -119,7 +119,7 @@ Açlık lipit profilinde Total kolesterol 230 mg/dL, HDL-K 50 mg/dL ve Trigliser
 
 ? coktan
 Kolesterolün biyolojik zar akışkanlığı üzerindeki etkisi aşağıdakilerden hangisinde doğru açıklanmıştır?
-* Yüksek sıcaklıkta fosfolipit hareketini kısıtlayarak akışkanlığı azaltır; düşük sıcaklıkta sıkı paketlenmeyi engelleyerek akışkanlığı artırır.
+* Yüksek sıcaklıkta azaltır, düşük sıcaklıkta artırır.
 - Sıcaklıktan bağımsız olarak zar akışkanlığını her zaman artırır.
 - Sıcaklıktan bağımsız olarak zar akışkanlığını her zaman azaltır.
 - Yalnızca *cis* çift bağlarını kırarak zarın sertleşmesini sağlar.
@@ -228,7 +228,7 @@ Açlık lipit profilinde Total kolesterol 310 mg/dL, HDL-K 36 mg/dL ve Trigliser
 - Friedewald formülüyle LDL-K 166 mg/dL hesaplanır ve sonuç tamamen güvenilirdir.
 - Trigliserit yüksekliği yalnızca aç kalınmadığını gösterir, klinik risk taşımaz.
 - HDL-K düzeyi kardiyovasküler açıdan yüksek ve koruyucu aralıktadır.
-* Trigliserit ≥ 400 mg/dL olduğu için Friedewald formülü geçersizdir; doğrudan LDL-K veya non-HDL-K değerlendirilmeli ve akut pankreatit riski göz önünde bulundurulmalıdır.
+* Friedewald formülü geçersizdir; pankreatit riski de düşünülmelidir.
 - Total kolesterol normal aralıkta olduğu için ek izleme gerek yoktur.
 > TG ≥ 400 mg/dL olduğunda TG/5 yaklaşımı VLDL kolesterolünü doğru yansıtmaz ve Friedewald formülü uygulanmaz; doğrudan LDL ölçümü veya non-HDL-K (310 − 36 = 274 mg/dL) kullanılır. Ayrıca TG ≥ 500 mg/dL akut pankreatit riskini belirgin artırır. İlk seçenek Friedewald formülünün sınır koşulunu göz ardı ettiği için en çekici yanlış şıktır.
 
@@ -238,13 +238,13 @@ Seçici COX-2 inhibitörlerinin (ör. selekoksib) seçici olmayan NSAİİ'lere g
 - Karaciğerde LDL reseptör sayısını azaltarak aterosklerozu hızlandırması
 - Akciğerde sürfaktan sentezini durdurarak hipoksi oluşturması
 - Fosfolipaz A₂'yi etkinleştirerek mide asidini aşırı artırması
-* Damar endotelinde COX-2 aracılı prostasiklin (PGI₂) sentezini azaltırken trombositlerde COX-1 aracılı tromboksan A₂ (TXA₂) sentezini baskılamaması
+* Endotelde PGI₂'yi azaltıp trombositte TXA₂'yi baskılamaması
 > Damar sağlığı endotel kaynaklı PGI₂ (vazodilatasyon, antiagregan) ile trombosit kaynaklı TXA₂ (vazokonstriksiyon, agregasyon) dengesine bağlıdır. Seçici COX-2 inhibitörleri endotel PGI₂'sini azaltıp trombosit TXA₂'sine dokunmadığı için dengeyi pıhtılaşma lehine bozar. İlk seçenek aspirinin etkisini tarif eder ve tromboz değil kanama eğilimi yaratır.
 
 ? coktan
 Tip 1 diyabetli 20 yaşındaki bir hasta iki gündür insülin dozlarını atladıktan sonra bulantı, Kussmaul solunumu, nefeste meyvemsi koku, kan glukozu 480 mg/dL ve arteriyel pH 7,16 ile acile yatırılmıştır. Sıvı ve damar içi insülin tedavisinden birkaç saat sonra hastanın kliniği ve kan pH'ı düzelmeye başlamış ancak idrar keton çubuğu hâlâ belirgin pozitif çıkmıştır. Bu durumun en olası biyokimyasal açıklaması hangisidir?
 - İnsülin tedavisi keton sentezini daha da hızlandırmıştır.
-* İdrar nitroprussid çubuğu başlıca asetoasetatı saptar, β-hidroksibütiratı saptamaz; iyileşme sırasında birikmiş β-hidroksibütirat asetoasetata dönüştüğü için idrar testi geçici olarak yüksek görünebilir.
+* β-hidroksibütirat, çubuğun saptadığı asetoasetata dönüşmektedir.
 - Karaciğer tiyoforaz enzimiyle ketonları yeniden glukoza çevirmiştir.
 - Böbrekler iyileşme döneminde aseton üretmeye başlamıştır.
 - Kan şekeri düştüğünde idrar çubuğu glukozu yanlışlıkla keton olarak ölçer.
@@ -254,7 +254,7 @@ Tip 1 diyabetli 20 yaşındaki bir hasta iki gündür insülin dozlarını atlad
 Gebeliğin 29. haftasında doğan bir prematüre yenidoğanda hızlı solunum, ekspiryumda inleme, burun kanadı solunumu ve göğüs çekilmeleri gözlenmektedir. Bu tablonun Laplace yasasına (`P = 2T / r`) göre mekanizması ve öncelikli NANDA-I hemşirelik tanısı hangisidir?
 - Alveol yarıçapının büyümesiyle basıncın düşmesi; Sıvı Hacim Fazlalığı
 - Safra tuzu eksikliğiyle yağ emiliminin bozulması; Dengesiz Beslenme
-* Sürfaktan (DPPC) eksikliği nedeniyle yüzey geriliminin (T) yüksek kalması ve küçük alveollerde kapatıcı basıncın (P) artarak alveol kollapsına yol açması; Gaz Değişiminde Bozulma
+* Sürfaktan eksikliğiyle alveollerin kapanması; Gaz Değişiminde Bozulma
 - Kolesterol fazlalığına bağlı alveol zarının donması; Hipertermi
 - Keton cisimlerinin akciğerde birikmesi; Kanama Riski
 > Prematüre yenidoğanda tip II pnömositler henüz yeterli DPPC ağırlıklı sürfaktan üretemediğinden yüzey gerilimi (T) yüksek kalır; `P = 2T / r` eşitliğine göre küçük yarıçaplı (r) alveollerde kapatıcı basınç aşırı yükselip atelektazi ve RDS geliştirir. Öncelikli hemşirelik tanısı *Gaz Değişiminde Bozulma*dır. İlk şık Laplace yasasında yarıçap-basınç ilişkisini ve kliniği yanlış eşleştirmektedir.

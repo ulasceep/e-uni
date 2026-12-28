@@ -123,13 +123,13 @@ Metanol zehirlenmesinde fomepizol veya etanol verilmesinin biyokimyasal gerekçe
 - Alkol dehidrogenazı geri dönüşümsüz olarak yok etmek
 - Formik asidi doğrudan nötralize etmek
 - Metanolü daha hızlı formaldehite dönüştürmek
-* Alkol dehidrogenazın aktif bölgesi için metanolle yarışarak toksik metabolitlerin oluşumunu azaltmak
+* Alkol dehidrogenaz için metanolle yarışmak
 > Fomepizol ve etanol alkol dehidrogenazda metanolle yarışır; metanol formaldehit ve formik aside dönüşmeden böbrekle (gerekirse hemodiyalizle) uzaklaştırılır. Amaç metanol yıkımını hızlandırmak değil, yavaşlatmaktır.
 
 ? coktan
 Aspirinin trombositler üzerindeki etkisinin ilaç kesildikten sonra da günlerce sürmesinin nedeni nedir?
 - Aspirinin kanda haftalarca kalması
-* Siklooksijenazın kovalent olarak baskılanması ve çekirdeksiz trombositin yeni enzim sentezleyememesi
+* Trombositin yeni COX enzimi yapamaması
 - Aspirinin yarışmalı inhibitör olması
 - Trombositlerin aspirini depolaması
 - Aspirinin trombosit sayısını azaltması
@@ -219,13 +219,13 @@ Tarlada ilaçlama sonrası terleme, aşırı tükürük, miyozis, bradikardi, br
 - Hastaya ağızdan bol sıvı içirmek
 - Kirli giysileri çıplak elle hızla çıkarıp poşetlemek
 - Serum kolinesteraz sonucunu bekleyip ardından girişim planlamak
-* Kendini koruyucu ekipmanla koruyarak hava yolunu açık tutmak, gerekirse aspire etmek ve istemle oksijen vermek
+* Koruyucu ekipman giyip hava yolunu açık tutmak
 - Hastayı yalnız bırakıp hekimi aramaya gitmek
 > Bronşiyal salgı artışı ve solunum kası güçsüzlüğü yaşamı tehdit eder; öncelik hava yolu ve solunumdur. Organofosfat deriden emildiği için personel eldiven ve koruyucu ekipman kullanmalıdır; çıplak elle temas personeli zehirleyebilir.
 
 ? coktan
 Organofosfat zehirlenmesinde pralidoksim gibi oksimlerin erken verilmesinin önemli olmasının nedeni nedir?
-* Fosfat-enzim bağı zamanla daha kararlı hâle gelir ("yaşlanma") ve enzim artık yeniden etkinleştirilemez.
+* Fosfat-enzim bağı zamanla kalıcı hâle gelir ("yaşlanma").
 - Oksimler zamanla karaciğerde depolanır.
 - Atropin oksimlerin etkisini kalıcı olarak ortadan kaldırır.
 - Oksimler yalnızca yarışmalı inhibitörlere etki eder.
@@ -245,7 +245,7 @@ Organofosfat zehirlenmesinde pralidoksim gibi oksimlerin erken verilmesinin öne
 Planlı bir ameliyat öncesi değerlendirmede hasta her gün düşük doz aspirin kullandığını söylüyor. Hemşirenin en uygun yaklaşımı hangisidir?
 - "Ameliyattan bir gece önce aspirini bırakmanız yeterli olur."
 - "Aspirin kanamayı etkilemez, kullanmaya devam edin."
-* Bilgiyi hekime ve ameliyat ekibine iletmek; hastaya ilacı kendi kendine kesmemesini, kararın hekimce verileceğini açıklamak
+* Bilgiyi hekime iletmek; ilacı kendi kendine kesmemesini söylemek
 - Hastaya aspirinin etkisini geri çevirmek için K vitamini önermek
 - Hastaya ameliyatın kesinlikle iptal edileceğini söylemek
 > Aspirinin trombosit üzerindeki etkisi geri dönüşümsüzdür ve günlerce sürer; bir gece önce bırakmak yetersizdir. Ancak aspirinin kesilmesi bazı hastalarda (ör. stent takılmış hastalar) risklidir; karar hekime aittir. K vitamini aspirinin etkisini geri çevirmez.
@@ -255,7 +255,7 @@ Bir hastaya yarışmalı inhibitör özellikte bir ilaç verildiğinde, ilacın 
 - Yüksek substrat enzimi denatüre eder.
 - Yüksek substrat inhibitörü kovalent olarak parçalar.
 - Yüksek substrat enzimin Km değerini düşürür.
-* Substrat ve inhibitör aktif bölge için yarıştığından, substrat derişimi arttıkça aktif bölgeleri substrat doldurur.
+* Artan substrat aktif bölge yarışını kazanır.
 - Yüksek substrat Vmax'ı azaltır.
 > Yarışmalı inhibisyonda enzimi substrat ya da inhibitör bağlar; substrat çok arttığında yarışı substrat kazanır ve hız Vmax'a yaklaşır. Gerçek Km değişmez; inhibitörün varlığında görünür Km artar.
 

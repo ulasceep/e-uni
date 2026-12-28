@@ -211,7 +211,7 @@ Glukoz ile heksokinaz arasındaki etkileşimi indüklenmiş uyum modeliyle açı
 - Ağızdan alım tripsinojenin sentezini durdurur.
 - Açlık zimojenlerin etkinleşmesini hızlandırır.
 - Ağızdan alınan besinler serum lipaz ölçümünü bozar.
-* Besin alımı pankreas salgısını uyararak enzim salınımını ve doku hasarını artırabilir.
+* Besin alımı pankreas salgısını ve hasarı artırabilir.
 > Ağızdan besin alımı pankreas salgısını uyarır; pankreatitte bu, enzimlerin daha fazla salınması ve inflamasyonun artması demektir. Açlık zimojen etkinleşmesini hızlandırmaz; amaç pankreası dinlendirmektir.
 
 ? coktan
@@ -252,7 +252,7 @@ Alteplaz (doku plazminojen aktivatörü) uygulanan bir hastada hemşirenin önce
 
 ? coktan
 Glukagonun karaciğerde etkisini gösterdiği sırada glikojen yıkımının artması ve glikojen sentezinin aynı anda azalması hangi mekanizmayla en iyi açıklanır?
-* Protein kinazların hem glikojen fosforilazı hem glikojen sentazı fosforilasyonla zıt yönde etkilemesi
+* İki enzimin fosforilasyonla zıt yönde etkilenmesi
 - Glukagonun glikojen sentazın zimojen biçimini kesmesi
 - Glikojen fosforilazın allosterik olarak ATP ile etkinleşmesi
 - Glikojen sentazın geri dönüşümsüz inhibisyonu

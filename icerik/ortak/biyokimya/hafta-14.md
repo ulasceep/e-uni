@@ -228,7 +228,7 @@ Halsizlik ve ayaklarda uyuşma yakınmasıyla başvuran bir hastada hemoglobin 9
 - Demir emilimini engelleyerek mikrositik anemi oluşturması
 - Karaciğerde birikerek akut hipervitaminoz yapması
 - Böbrekte kalsiyum okzalat taşı oluşumunu hızlandırması
-* Megaloblastik anemiyi düzeltirken B12 eksikliğine bağlı ilerleyici sinir hasarını maskelemesi
+* Anemiyi düzeltirken ilerleyen sinir hasarını maskelemesi
 - K vitaminini antagonize ederek INR değerini yükseltmesi
 > Yüksek doz folik asit, folat tuzağını geçici olarak aşarak DNA sentezini başlatır ve megaloblastik anemiyi (kan tablosunu) düzeltebilir; ancak B12 eksikliğine bağlı metilmalonik asit birikimi ve omurilikteki subakut kombine dejenerasyon gizlice ilerlemeye devam eder ("maskeleme etkisi"). Okzalat taşı riski yüksek doz C vitaminine, K antagonizmi ise yüksek doz E vitaminine özgüdür.
 
@@ -263,7 +263,7 @@ Saç ve tırnak güçlendirmek amacıyla iki aydır yüksek doz biyotin (B7) tak
 Sekiz yıldır metformin ve dört yıldır proton pompa inhibitörü (PPİ) kullanan 65 yaşındaki bir hastada hemoglobin 9,4 g/dL, MCV 115 fL, serum B12 128 pg/mL ve iki ayak tabanında uyuşma ile yürürken dengesizlik saptanıyor. Bu hastada öncelikli hemşirelik tanısı ve buna uygun girişim eşleştirmesi hangisidir?
 - Kanama Riski — Her gün PT/INR izlemi ve yumuşak diş fırçası kullanımı
 - Hipervitaminoz Riski — Tüm hayvansal gıdaların diyetten çıkarılması
-* Düşme Riski — Ayak duyu kaybı ve yürüme dengesinin değerlendirilmesi, aydınlatmanın güçlendirilmesi ve güvenli destek sağlanması
+* Düşme Riski — Yürüme dengesinin izlenmesi ve güvenli destek sağlanması
 - Sıvı Fazlalığı — Tuzsuz diyet ve günlük idrar kısıtlaması
 - Gaz Değişiminde Bozulma — Yüksek akımlı oksijen ve bronkodilatör uygulanması
 > Uzun süreli metformin ve PPİ kullanımı B12 emilimini azaltarak megaloblastik anemiye ve omurilik tutulumuna bağlı duyu kaybı ile ataksiye yol açmıştır. Dengesiz yürüyen ve ayak tabanında duyu kaybı olan 65 yaşındaki hastada akut travmayı önlemek için "Düşme Riski" öncelikli tanıdır. "Kanama Riski" K vitamini eksikliği veya skorbüte özgü olduğu için en çekici yanlış şıktır.

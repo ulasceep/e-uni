@@ -236,7 +236,7 @@ Sekiz aylık bir bebekte başını tutamama, sese aşırı irkilme, ilerleyici g
 Uzun süredir lipit emülsiyonu eklenmeden total parenteral beslenme (TPN) uygulanan bir hastada kuru, pullu dermatit ve yara iyileşmesinde gecikme gelişiyor. Bu tablonun biyokimyasal nedeni en iyi hangisiyle açıklanır?
 - Vücudun palmitik asit sentezleyememesi
 - Kolesterolün insan hücrelerinde hiç üretilememesi
-* İnsan desatüraz enzimlerinin C-9'dan metil ucuna doğru çift bağ ekleyememesi sonucu esansiyel yağ asidi eksikliği gelişmesi
+* Esansiyel yağ asidi eksikliği gelişmesi
 - Yağ asitlerinin gliserolle esterleşememesi
 - Triaçilgliserollerin suda çözünerek idrarla kaybı
 > İnsan enzimleri Δ12 ve Δ15 konumlarına çift bağ ekleyemediğinden linoleik (ω-6) ve α-linolenik (ω-3) asit vücutta üretilemez; yağsız uzun süreli TPN'de eksiklikleri pullu dermatit ve yara iyileşmesinde gecikmeye neden olur. "Vücudun palmitik asit sentezleyememesi" en çekici yanlıştır çünkü palmitik asit vücutta en bol sentezlenen doymuş yağ asididir.
@@ -261,7 +261,7 @@ Dislipidemi nedeniyle statin başlanan 58 yaşındaki bir hasta, tedavinin üç�
 
 ? coktan
 Uzun süreli safra yolu tıkanıklığı bulunan bir hastada gece görmede azalma ve pıhtılaşma süresinde uzama gelişmesi hangi biyokimyasal mekanizmayla en iyi açıklanır?
-* Safra tuzlarının bağırsağa ulaşamaması sonucu yağ emiliminin bozulması ve izoprenoit yapılı yağda çözünen A ile K vitaminlerinin emilememesi
+* Safra tuzu eksikliğiyle A ve K vitaminlerinin emilememesi
 - Kolesterolün bağırsakta doğrudan pıhtılaşma faktörüne dönüşememesi
 - Triaçilgliserollerin midede sabunlaşamaması
 - Fosfatidilserinin karaciğerde sentezlenememesi

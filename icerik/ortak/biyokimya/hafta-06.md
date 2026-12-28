@@ -123,7 +123,7 @@ Sükrozun indirgeyici olmamasının nedeni nedir?
 - Glikozit bağının β(1→4) olması
 - Suda çözünmemesi
 - Halkalı yapı oluşturamaması
-* Her iki monosakkaridin anomerik karbonunun glikozit bağına katılmış olması
+* İki anomerik karbonun da bağa katılması
 > Sükrozda glukozun C1'i ile fruktozun C2'si birbirine bağlıdır; serbest anomerik karbon kalmaz ve açık zincir biçime geçemez. Fruktoz tek başına indirgeyicidir; ketoz içermek tek başına bir neden değildir.
 
 ? coktan
@@ -228,7 +228,7 @@ Hepatik ensefalopatisi olan sirozlu bir hastaya laktuloz başlanmıştır. Laktu
 - İnce bağırsakta laktazla yıkılarak kan glukozunu yükseltir.
 - Kan amonyağını karaciğerde üreye dönüştürür.
 - İndirgeyici olmadığı için bağırsaktan emilir.
-* İnsan enzimlerince yıkılmaz; kalın bağırsakta bakterilerce fermente edilerek amonyağın emilimini azaltır ve dışkılamayı artırır.
+* Kalın bağırsakta fermente olup amonyak emilimini azaltır.
 - Albümin sentezini artırarak ödemi azaltır.
 > Laktuloz galaktoz ve fruktozdan oluşan sentetik bir disakkarittir; insan disakkaridazlarınca yıkılmaz, kalın bağırsağa ulaşır. Bakteriyel fermentasyon ortamı asitleştirir, amonyağın emilimini azaltır ve ozmotik etkiyle dışkılamayı artırır.
 

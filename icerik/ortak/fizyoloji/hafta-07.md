@@ -125,7 +125,7 @@ Düzenli ritimli bir EKG'de iki R dalgası arası 5 büyük karedir (kâğıt h�
 Ventrikül kas hücresinin aksiyon potansiyelindeki plato evresinden sorumlu iyon hareketi hangisidir?
 - Hızlı Na⁺ girişi
 - Yalnızca K⁺ çıkışı
-* Ca²⁺ girişi ile K⁺ çıkışının dengelenmesi
+* Ca²⁺ girişi ile K⁺ çıkışı
 - Cl⁻ girişi
 - Na⁺/K⁺ pompasının durması
 > Platoda L tipi kanallardan giren Ca²⁺, çıkan K⁺'u dengeler; AP ve refrakter dönem uzar. Hızlı Na⁺ girişi evre 0'dır.
@@ -207,7 +207,7 @@ Sinoatriyal düğüm hücrelerinde aksiyon potansiyelinin oluşumunu açıklayı
 ? coktan
 Trafik kazası sonrası getirilen bir hastada kan basıncı 100/70 mmHg, nabız 124/dk, deri soğuk ve nemli, son 1 saatte idrar 15 mL'dir. Bu tabloyla ilgili en doğru yorum hangisidir?
 - Kan basıncı normal sınırlarda olduğu için şok yoktur.
-* Kompansasyon mekanizmaları çalışmaktadır; taşikardi, vazokonstriksiyon ve oligüri hipovolemiyi düşündürür.
+* Kompansasyon çalışmaktadır; hipovolemi düşünülür.
 - Bulgular parasempatik etkinliğin arttığını gösterir.
 - Soğuk ve nemli deri sıcak çarpmasının bulgusudur.
 - İdrar azlığı ADH'nin azalmasına bağlıdır.
@@ -216,7 +216,7 @@ Trafik kazası sonrası getirilen bir hastada kan basıncı 100/70 mmHg, nabız 
 ? coktan
 Kalp hızı 180/dk'ya çıkan bir hastada kalp debisinin artmayıp azalmasının en önemli nedeni hangisidir?
 - Kasılabilirliğin azalması
-* Diyastolün kısalması nedeniyle ventrikül dolumunun ve atım hacminin azalması
+* Diyastolün kısalıp dolumun azalması
 - Ard yükün azalması
 - AV düğüm gecikmesinin uzaması
 - Ön yükün artması
@@ -226,7 +226,7 @@ Kalp hızı 180/dk'ya çıkan bir hastada kalp debisinin artmayıp azalmasının
 Meme kanseri nedeniyle sol aksiller lenf düğümleri çıkarılmış bir hastada hangi uygulamadan kaçınılması önerilir ve neden?
 - Sağ koldan tansiyon ölçümü; onkotik basıncı düşürdüğü için
 - Sol kolun yükseltilmesi; venöz dönüşü azalttığı için
-* Sol koldan tansiyon ölçümü ve kan alma; lenf drenajı bozulduğu için lenfödem ve enfeksiyon riskini artırabilir
+* Sol koldan tansiyon ölçümü ve kan alma; lenfödem riski artabileceği için
 - Sol kolun egzersizi; kapiller geçirgenliği artırdığı için
 - Sağ koldan damar yolu açılması; hidrostatik basıncı artırdığı için
 > Lenf düğümleri çıkarılınca o tarafta lenf drenajı bozulur. Kolun yükseltilmesi ve önerilen egzersizler drenajı destekler, sakıncalı değildir.
@@ -242,7 +242,7 @@ ACE inhibitörü başlanan bir hastada gelişen kuru öksürüğün nedeni hangi
 
 ? coktan
 Diyastol sonu hacmi 140 mL, sistol sonu hacmi 80 mL olan bir hastanın ejeksiyon fraksiyonu ve yorumu hangisidir?
-* Yaklaşık %43; normalin altında, ventrikül pompa işlevi azalmış
+* Yaklaşık %43; normalin altında
 - Yaklaşık %57; normal
 - Yaklaşık %75; normalin üstünde
 - Yaklaşık %60; normal
@@ -254,7 +254,7 @@ Sağ kalp yetersizliği olan bir hastada bacaklarda ödem gelişmesinin Starling
 - Plazma onkotik basıncının artması
 - Kapiller geçirgenliğin azalması
 - İnterstisyel onkotik basıncın azalması
-* Venöz basınç artışıyla kapiller hidrostatik basıncın yükselmesi
+* Kapiller hidrostatik basıncın yükselmesi
 - Lenf akımının artması
 > Sağ kalp kanı yeterince pompalayamayınca sistemik venlerde basınç artar; kapillerin venöz ucunda hidrostatik basınç yükselir ve geri emilim azalır.
 

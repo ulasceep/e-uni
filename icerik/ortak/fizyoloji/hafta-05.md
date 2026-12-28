@@ -114,7 +114,7 @@ Uyarılma-kasılma eşleşmesinde aksiyon potansiyelini kas lifinin derinlikleri
 
 ? coktan
 Ca²⁺ troponin C'ye bağlandığında kasılmanın başlamasını sağlayan olay hangisidir?
-* Tropomiyozinin aktin üzerindeki miyozin bağlanma bölgelerinden çekilmesi
+* Tropomiyozinin aktinden kayması
 - Miyozinin Z çizgisine bağlanması
 - Aktinin ATP'yi yıkması
 - Titinin kısalması
@@ -216,7 +216,7 @@ Bir hasta akşamları artan göz kapağı düşüklüğü ve yemeğin sonuna do�
 ? coktan
 Anestezi sırasında inhalasyon anestezisi ve süksinilkolin verilen bir hastada kas katılığı, hızla yükselen vücut sıcaklığı ve CO₂ üretiminde artış gelişmiştir. Bu tablonun hücresel temeli hangisidir?
 - Asetilkolin reseptörlerine karşı otoantikor
-* Riyanodin reseptörü bozukluğu nedeniyle SR'den kontrolsüz Ca²⁺ salınımı
+* SR'den kontrolsüz Ca²⁺ salınımı
 - Hipotalamik ayar noktasının yükselmesi
 - Asetilkolin salınımının engellenmesi
 - Kreatin fosfat depolarının tükenmesi
@@ -244,7 +244,7 @@ Bir kas aşırı gerilmiş bir uzunluktan uyarılırsa ürettiği gerimin dinlen
 Kreatin fosfat sisteminin kas kasılmasındaki rolüyle ilgili hangisi doğrudur?
 - Oksijen gerektirir ve saatlerce enerji sağlar.
 - Laktat üretimine yol açar.
-* ADP'ye fosfat vererek ATP'yi çok hızlı yeniler; ancak birkaç saniye yeter.
+* ATP'yi çok hızlı ama kısa süre yeniler.
 - Yalnızca düz kasta bulunur.
 - Yağ asitlerinin yıkımıyla çalışır.
 > Kreatin kinaz aracılığıyla kreatin fosfat ADP'yi ATP'ye çevirir; en hızlı ama en kısa süreli kaynaktır. Laktat anaerobik glikolizin ürünüdür.
@@ -255,7 +255,7 @@ Düz kasın damar tonusunu gün boyu çok az enerjiyle sürdürebilmesini sağla
 - Troponin içermesi
 - Sarkomerlerin çok sayıda olması
 - Çok çekirdekli olması
-* Kilit (latch) mekanizmasıyla çapraz köprülerin uzun süre bağlı kalması
+* Kilit (latch) mekanizması
 > Düz kasta çapraz köprüler yavaş döner ve uzun süre bağlı kalır; gerim az ATP ile korunur. Düz kasta troponin ve sarkomer yoktur.
 
 ? dy

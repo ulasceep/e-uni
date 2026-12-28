@@ -235,7 +235,7 @@ Proteomik analizde kullanılan iki boyutlu jel elektroforezi (2D-PAGE) ile kütl
 ? coktan
 Tonsillektomi sonrası ağrı kontrolü için standart dozda kodein verilen 6 yaşındaki bir çocukta kısa süre içinde aşırı uyku hâli, bilinç bulanıklığı ve solunum hızında belirgin düşme (dakikada 8) gelişmiştir. Bu klinik tablonun en olası farmakogenomik açıklaması ve hemşirenin öncelikli yaklaşımı hangisidir?
 - Çocuk CYP2D6 zayıf metabolize edicisidir; ağrı devam ettiği için ek doz kodein uygulanmalıdır
-* Çocuk CYP2D6 ultra hızlı metabolize edicisidir; kodein hızla yüksek morfine dönüşmüştür, hava yolu ve solunum desteklenerek hekime acil bildirim yapılmalı ve ilaç durdurulmalıdır
+* Çocuk ultra hızlı metabolize edicidir; ilaç kesilip solunum desteklenir, hekim çağrılır
 - Çocuk CYP2C19 zayıf metabolize edicisidir; antikoagülan etki arttığı için INR istenmelidir
 - Çocukta `HLA-B*5701` aleli pozitiftir; ilaç kesilmeden antihistaminik verilmelidir
 - Çocuk VKORC1 varyantı taşımaktadır; K vitamini uygulanmalıdır
@@ -247,12 +247,12 @@ Mekanik kalp kapağı nedeniyle yeni varfarin başlanan 64 yaşındaki bir hasta
 - Hastaya bu genetik sonucun kalıtsal bir kan hastalığı olduğunu söylemek
 - K vitamini içeren tüm sebzeleri diyetten tamamen yasaklamak ve INR izlemine gerek olmadığını belirtmek
 - Test sonucunu hastanın haberi olmadan çocuklarına bildirmek
-* İlaç yıkımı yavaşladığından INR ve kanama bulgularını (ekimoz, diş eti kanaması, melena, hematüri) yakından izlemek; K vitamini alımında tutarlılık ve hekim dışı ilaç/bitkisel ürün kullanmama eğitimi vermek
+* INR ve kanama bulgularını yakından izlemek, K vitamini alımını değişmeden tutmayı öğretmek
 > CYP2C9 varfarini yıkan enzimdir; düşük etkinlik varyantında ilaç kanda birikir, INR hızla yükselir ve kanama riski artar. Hemşire INR ile kanama bulgularını yakından izlemeli ve K vitamini alımını tamamen kesmek yerine tutarlı sürdürmeyi öğretmelidir. En çekici yanlış şık olan K vitaminli sebzeleri tamamen yasaklamak doğru değildir; ani dalgalanmalardan kaçınılarak dengeli ve tutarlı alım esastır.
 
 ? coktan
 Leber kalıtsal optik nöropatisi (LHON) tanılı ve patojenik mtDNA mutasyonu taşıyan bir erkek hasta evlenmeyi planlamakta ve hastalığın çocuklarına geçme riskini sormaktadır. Mitokondriyal kalıtım kurallarına göre hastaya verilecek en doğru bilgi hangisidir?
-* mtDNA yalnızca anneden kalıtıldığı için babanın mtDNA mutasyonunu çocuklarına aktarması beklenmez; ayrıntılı değerlendirme için tıbbi genetik danışmanlığına yönlendirilir
+* mtDNA anneden kalıtıldığı için çocuklarına geçmesi beklenmez
 - Mutasyon yalnızca erkek çocuklara %100 oranında geçer
 - Mutasyon yalnızca kız çocuklara %100 oranında geçer
 - Her gebelikte %50 oranında hem kız hem erkek çocuklara geçer
@@ -263,7 +263,7 @@ Leber kalıtsal optik nöropatisi (LHON) tanılı ve patojenik mtDNA mutasyonu t
 Kalıtsal meme kanseri yatkınlığı (*BRCA1*) için genetik test yaptıran 34 yaşındaki bir kadın hastada patojenik varyant saptanmıştır. Hastanın kız kardeşi servisi arayarak ablasının test sonucunu öğrenmek istemektedir. Hemşirenin etik ve mesleki sorumluluğuna en uygun davranışı hangisidir?
 - Kardeş de aynı riski taşıyabileceği için sonucu hemen telefonda paylaşmak
 - Yalnızca "test pozitif çıktı" deyip ayrıntı vermemek
-* Hastanın açık izni olmadan sonucu kesinlikle paylaşmamak; gizlilik ilkesini koruyarak hastayı aile içi bilgilendirme ve tıbbi genetik danışmanlık konusunda desteklemek
+* Açık izin olmadan sonucu paylaşmamak ve hastayı desteklemek
 - Test sonucunu aile hekimine ve kız kardeşine yazılı olarak göndermek
 - Kız kardeşe ablasının test yaptırmadığını söyleyerek gerçeği gizlemek
 > Genetik test sonuçları hassas kişisel sağlık verisidir ve gizlilik/mahremiyet ilkesi gereği hastanın açık onamı olmadan biyolojik akrabalar dahil kimseyle paylaşılamaz. Hemşire hastayı yargılamadan dinleyip yakınlarını bilgilendirmenin önemi ve genetik danışmanlık seçenekleri konusunda destekler. En çekici yanlış şık olan "kardeş de risk taşıdığı için hemen paylaşmak" iyi niyetli görünse de hasta mahremiyetinin ve bilgilendirilmiş onam hakkının ağır ihlalidir.

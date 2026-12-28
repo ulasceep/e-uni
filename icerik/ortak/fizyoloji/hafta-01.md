@@ -136,7 +136,7 @@ Aşağıdakilerden hangisi hissedilmeyen sıvı kaybını artırmaz?
 - Takipne
 - Yanık
 - Sıcak ve kuru ortam
-* Antidiüretik hormon (ADH) salgısının artması
+* ADH salgısının artması
 > Hissedilmeyen kayıp deri ve solunum yoluyladır; ateş, takipne, yanık ve sıcak-kuru ortam bunu artırır. ADH böbrekten su geri emilimini artırır ve idrar kaybını azaltır; hissedilmeyen kaybı artırmaz.
 
 ? coktan

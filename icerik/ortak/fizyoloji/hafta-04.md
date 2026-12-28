@@ -117,7 +117,7 @@ Mutlak refrakter dönemin temel nedeni hangisidir?
 - K⁺ kanallarının kapalı olması
 - Na⁺/K⁺ pompasının durması
 - Hücre dışı Ca²⁺'un azalması
-* Voltaj kapılı Na⁺ kanallarının açık veya inaktive durumda olması
+* Na⁺ kanallarının inaktive olması
 - Miyelinin iletimi engellemesi
 > Na⁺ kanalları inaktive iken ne kadar güçlü olursa olsun yeni AP oluşamaz. Göreli refrakter dönemde kanalların bir kısmı toparlanmıştır.
 
@@ -127,12 +127,12 @@ Hipokalsemisi olan bir hastada kola tansiyon manşonu şişirildiğinde el ve bi
 - Asetilkolin salınımının durması
 - Na⁺ kanallarının açılmasının zorlaşması
 - K⁺ kanallarının sürekli açık kalması
-* Hücre dışı Ca²⁺ azalınca Na⁺ kanallarının daha kolay açılması ve uyarılabilirliğin artması
+* Na⁺ kanallarının daha kolay açılması
 > Düşük hücre dışı Ca²⁺ sinir ve kas zarının uyarılabilirliğini artırır; bu Trousseau bulgusudur. Na⁺ kanallarının zor açılması hiperkalseminin özelliğidir.
 
 ? coktan
 Lidokainin ağrı duyusunu engellemesinin mekanizması hangisidir?
-* Voltaj kapılı Na⁺ kanallarını bloke ederek AP oluşumunu ve iletimini engeller.
+* Voltaj kapılı Na⁺ kanallarını bloke eder.
 - K⁺ kanallarını açarak zarı depolarize eder.
 - Asetilkolinesterazı inhibe eder.
 - GABA reseptörlerini uyarır.
@@ -226,7 +226,7 @@ Serum potasyumu 2,8 mEq/L olan bir hastada kas güçsüzlüğünün mekanizması
 Guillain-Barré sendromu tanısı alan bir hastada hemşirenin en öncelikli izlemi hangisidir?
 - Kan glukozu
 - Bağırsak sesleri
-* Solunum sayısı, derinliği, öksürük gücü ve oksijen saturasyonu
+* Solunum işlevi
 - Pupil büyüklüğü
 - Deri turgoru
 > Periferik miyelin hasarına bağlı güçsüzlük yukarı doğru ilerleyerek solunum kaslarını tutabilir; solunum yetersizliği yaşamı tehdit eden komplikasyondur.
@@ -242,7 +242,7 @@ Astım öyküsü olan bir hastaya hipertansiyon için seçici olmayan bir beta-b
 
 ? coktan
 Hiperkalemide uyarılabilirlikle ilgili hangisi doğrudur?
-* Zar depolarize olur; ileri düzeyde Na⁺ kanalları inaktive kaldığı için uyarılabilirlik azalır.
+* Zar depolarize olur; ileri düzeyde uyarılabilirlik azalır.
 - Zar hiperpolarize olur ve uyarılabilirlik her zaman artar.
 - DZP'yi etkilemez, yalnızca eşiği değiştirir.
 - Yalnızca iskelet kasını etkiler, kalbi etkilemez.
@@ -254,7 +254,7 @@ Tetanoz toksininin yaygın kas spazmlarına yol açma mekanizması hangisidir?
 - Asetilkolin salınımını engeller.
 - Asetilkolinesterazı inhibe eder.
 - Dopamin reseptörlerini bloke eder.
-* Omurilikte baskılayıcı nörotransmitterlerin (glisin, GABA) salınımını engeller.
+* Glisin ve GABA salınımını engeller.
 - Na⁺ kanallarını bloke eder.
 > Baskılayıcı etki ortadan kalkınca motor nöronlar aşırı uyarılır ve kaslar spazma girer. Asetilkolin salınımını engellemek botulinum toksininin etkisidir ve gevşek felç yapar.
 

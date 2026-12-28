@@ -217,7 +217,7 @@ Bir hastanın laboratuvar sonuçlarında aPTT uzun, PT ve trombosit sayısı nor
 Transfüzyonun 10. dakikasında hastada titreme, ateş, bel ağrısı ve hipotansiyon gelişmiştir. Hemşirenin ilk yapması gereken hangisidir?
 - İnfüzyon hızını yavaşlatıp gözlemeye devam etmek
 - Antipiretik verip transfüzyonu sürdürmek
-* Transfüzyonu hemen durdurmak ve damar yolunu yeni bir setle %0,9 NaCl ile açık tutmak
+* Transfüzyonu hemen durdurup damar yolunu açık tutmak
 - Setteki kanı hızlıca hastaya vermek
 - Damar yolunu çıkarmak
 > Bulgular akut hemolitik reaksiyonu düşündürür; ilk adım uyumsuz kanın girişini durdurmaktır. Damar yolunu çıkarmak tedavi için gerekli yolu kaybettirir; yalnızca yavaşlatmak uyumsuz kanın girişini sürdürür.
@@ -246,7 +246,7 @@ Kronik obstrüktif akciğer hastalığı olan ve uzun süredir ağır sigara iç
 - Eritropoetin yapımının azalması
 - Demir emiliminin azalması
 - Dalakta eritrosit yıkımının artması
-* Kronik hipoksiye yanıt olarak EPO salgısının artması (sekonder polisitemi)
+* Hipoksiyle EPO salgısının artması
 > Kronik hipoksi böbrekten EPO salgısını artırır ve eritrosit yapımı yükselir. Ayrıca CO'nun hemoglobine bağlanması da doku hipoksisine katkıda bulunur. Plazma hacminin artması hematokriti düşürürdü.
 
 ? coktan

@@ -17,7 +17,7 @@ Selülozun insan tarafından sindirilememesinin nedeni nedir?
 - Selülozun suda çok iyi çözünmesi
 - Selülozun dallı yapıda olması
 - Selülozun α(1→6) bağları içermesi
-* İnsanda β(1→4) glikozit bağlarını kesen selülaz enziminin bulunmaması
+* β(1→4) bağını kesen enzimin bulunmaması
 > Selüloz glukoz birimlerinin β(1→4) bağlarıyla bağlandığı dallanmamış bir polimerdir; insanda bu bağı kesen enzim yoktur. Selüloz suda çözünmez ve dallı değildir.
 
 ? coktan
@@ -111,7 +111,7 @@ Glukoz metabolizmasının başlıca yollarını (glikoliz, glukoneogenez, glikoj
 ? coktan
 Glikojenin çok sık dallanmış olmasının işlevsel avantajı nedir?
 - Suda tamamen çözünmez hâle gelmesi
-* Çok sayıda indirgeyici olmayan uçtan aynı anda glukoz serbestleştirilebilmesi
+* Birçok uçtan aynı anda glukoz salınması
 - Selülaz enzimiyle yıkılabilmesi
 - Glukoz yerine fruktoz depolaması
 - Hücrenin ozmotik basıncını artırması
@@ -128,7 +128,7 @@ Oral rehidratasyon çözeltisinin (ORS) ishalde etkili olmasının biyokimyasal 
 
 ? coktan
 Laktoz intoleransında karın şişkinliği ve gazın başlıca nedeni hangisidir?
-* Sindirilemeyen laktozun kalın bağırsakta bakteriler tarafından fermente edilmesi
+* Laktozun kalın bağırsakta fermente edilmesi
 - Laktozun midede pepsinle yıkılması
 - Laktozun aşırı emilerek kan glukozunu yükseltmesi
 - Glukozun SGLT1 ile emilememesi
@@ -141,7 +141,7 @@ Heparinin antikoagülan etkisi hangi mekanizmayla ortaya çıkar?
 - K vitamininin etkisini engelleyerek
 - Trombosit sayısını azaltarak
 - Fibrinojen sentezini durdurarak
-* Antitrombine bağlanıp onun pıhtılaşma faktörlerini baskılama etkinliğini artırarak
+* Antitrombinin etkinliğini artırarak
 > Heparin yoğun sülfatlı, çok negatif yüklü bir GAG'dır; antitrombine bağlanarak onun trombin ve diğer faktörleri baskılamasını hızlandırır. K vitamininin etkisini engelleyen ilaç varfarindir.
 
 ? coktan
@@ -158,7 +158,7 @@ Glikoproteinler ile proteoglikanları ayıran temel özellik hangisidir?
 - Glikoproteinlerde hiç karbonhidrat bulunmaz.
 - Proteoglikanlar yalnızca hücre içinde bulunur.
 - Glikoproteinler yalnızca glikozaminoglikan içerir.
-* Glikoproteinlerde protein oranı yüksek ve şeker zincirleri kısadır; proteoglikanlarda uzun GAG zincirleri nedeniyle karbonhidrat oranı baskındır.
+* Proteoglikanlarda uzun GAG zincirleri baskındır.
 - Proteoglikanlarda şeker zincirleri proteine bağlı değildir.
 > Glikoproteinlerde kısa ve dallı oligosakkaritler bulunur; proteoglikanlarda çekirdek proteine çok sayıda uzun GAG zinciri kovalent bağlıdır ve karbonhidrat baskındır.
 
@@ -220,7 +220,7 @@ Tip 1 diyabetli bir hasta terli, titrek ve konfüzedir; yutabilmektedir. Kapille
 - Hastaya çikolata vermek ve bir saat sonra ölçüm yapmak
 - Planlanan sabah insülin dozunu hemen uygulamak
 - Damar yolu açılana kadar hastayı izlemek
-* 15-20 g hızlı etkili karbonhidrat vermek ve 15 dakika sonra kan glukozunu yeniden ölçmek
+* 15-20 g hızlı karbonhidrat verip 15 dakika sonra ölçmek
 > Yutabilen hipoglisemik hastada ilk girişim hızlı etkili karbonhidrattır; 15 dakika sonra ölçüm tekrarlanır. Çikolatanın yağ içeriği glukoz emilimini yavaşlatır. İnsülin uygulamak hipoglisemiyi derinleştirir.
 
 ? coktan
@@ -236,7 +236,7 @@ Hipoglisemi nedeniyle bilinci kapanan, yutamayan bir hastada hangisi YAPILMAMALI
 Akut gastroenterit geçiren bir çocuğun annesi evde ishal için çok şekerli meyve suyu ve gazlı içecek vermeyi düşünüyor. Hemşirenin en doğru açıklaması hangisidir?
 - "Ne kadar şekerli olursa o kadar hızlı emilir, ishal azalır."
 - "İshalde hiçbir sıvı verilmemelidir, bağırsak dinlenmelidir."
-* "Aşırı şekerli içecekler ozmotik etkiyle ishali artırabilir; ORS'deki glukoz ve sodyum oranı birlikte emilim için ayarlanmıştır."
+* "Aşırı şeker ozmotik etkiyle ishali artırabilir; ORS verin."
 - "Yalnızca tuzlu su vermek yeterlidir, glukoza gerek yoktur."
 - "Süt ürünleri ORS'nin yerine geçebilir."
 > SGLT1 glukoz ve sodyumu birlikte taşır; dengeli oran emilimi en üst düzeye çıkarır. Aşırı şeker bağırsakta emilemeyen ozmotik yük oluşturur. Glukozsuz tuzlu su bu birlikte taşınma avantajını kullanamaz.
@@ -256,7 +256,7 @@ Septik şokta olan bir hastada serum laktat düzeyi yüksek bulunmuştur. Bunun 
 - Pentoz fosfat yolunun hızlanması
 - Glukoneogenezin uyarılması
 - İnsülinin glukozu laktata çevirmesi
-* Doku hipoperfüzyonu ve hipoksisi nedeniyle anaerobik glikolizin artması
+* Hipoksiyle anaerobik glikolizin artması
 > Oksijen yetersizliğinde piruvat mitokondride oksitlenemez ve laktata dönüştürülür; laktat birikir ve metabolik asidoz gelişebilir. Glukoneogenez laktatı tüketen bir yoldur, üreten değil.
 
 ? coktan

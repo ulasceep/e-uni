@@ -207,7 +207,7 @@ Endositoz türlerini (fagositoz, pinositoz, reseptör aracılı endositoz) ve ek
 ? coktan
 Hipoksik bir hücrede iskemik hasarın erken evresinde hücrenin şişmesinin temel nedeni hangisidir?
 - Lizozom zarının parçalanması
-* ATP azalmasıyla Na⁺/K⁺ pompasının yetersizleşmesi ve hücrede Na⁺ ile su birikmesi
+* ATP azalınca Na⁺/K⁺ pompasının yavaşlaması
 - Hücre zarından proteinlerin dışarı çıkması
 - Golgi aygıtının aşırı salgı yapması
 - Mitokondride ATP üretiminin artması
