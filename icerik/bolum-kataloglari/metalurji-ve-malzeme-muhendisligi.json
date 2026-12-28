@@ -398,21 +398,7 @@
    "donem": "Bahar",
    "okul": 4,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İstatistiğe Giriş ( Tanımı, amacı faydaları, madencilikte kullanımı)",
-    "Örnekleme ve Verilerin sunulması (Seriler, grafikler)",
-    "Dağılım parametreleri (ortalama,varyans, mod, medyan vb.)",
-    "Madenciliğin çeşitli alanlarındaki yapılan örneklemeler için dağılım parametrelerinin hesaplanışı",
-    "Dağılım Modelleri (Normal Dağılım, Lognormal dağılım)",
-    "Madencilikte normal dağılım ve lognormal dağılım uygulamaları",
-    "Güven Aralığı Tahminleri (Ana kütle ortalaması için güven aralığı",
-    "Madencilikte Güven aralığı tahminleri uygulamaları",
-    "Hipotez Testleri (Büyük Örnekleme Testleri, Küçük Örnekleme Testleri)",
-    "Hipotez testleri uygulamaları",
-    "Regrasyon Analizleri (Doğrusal regrasyon, üssel regrasyon, eğrisel regrasyon) ve Korelasyon analizleri",
-    "Çoklu Regrasyon Analizleri ve Çoklu Korelasyon",
-    "Madencilikte regrasyon korelasyon analizleri uygulamaları"
-   ],
+   "konuBasliklari": [],
    "kod": "MTL1209"
   },
   {

@@ -68,19 +68,7 @@
    "donem": "Güz",
    "okul": 4,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Maddenin özellikleri; etkileşimler, elementler ve bileşikler",
-    "Çözeltiler ve karışımlar; maddenin halleri",
-    "Karbon bileşikleri ve zehirli karbon bileşikleri",
-    "Fiziksel ve kimyasal değişiklikler",
-    "Çözünürlük ve çökertme",
-    "Oksitlenme ve redüklenme, yaşamın kimyası",
-    "Kimyasal tepkimeler ve kara maddeleri",
-    "Kayalar, mineral biçimleri, yeryüzü değişimleri",
-    "Kara şekilleri ve hareketleri",
-    "Kimyasal kirlilikler ve insan etkisi",
-    "Genel Tekrar"
-   ],
+   "konuBasliklari": [],
    "kod": "OTO1101"
   },
   {

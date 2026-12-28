@@ -1127,22 +1127,7 @@
    "donem": "Bahar",
    "okul": 2,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Giriş, Genel olarak sondaj mühendisliği, Döner Sondaj",
-    "Kule sistemleri, Açık deniz donanımları",
-    "Sondaj maliyeti analizi, Sondaj akışkanları",
-    "Sondaj akışkanları, Çimento ve çimentolama, Sondajın çevre etkisi",
-    "Sondaj hidroliği, Bouyancy",
-    "Kuyu kontrol operasyonları",
-    "Statik olmayan kuyu koşulları, Reolojik modeller, Rotasyonel viskometre, Boru ve anülüste laminer akış",
-    "Konili sondaj matkaplar, Matkap türleri, Mohr teorisi ve kayaç başarısızlık mekanizması",
-    "Matkap seçimi ve değerlendirmesi, Diş ve yatak aşınımı",
-    "Matkap çalışmasının sonlandırılması, İlerleme hızına etkiyen faktörler",
-    "Matkap operasyonu",
-    "Koruma borusu tasarımı, API koruma borusu performans özellikleri",
-    "Özel koruma borusu tasarım koşulları",
-    "Yönlü sondaj, Yön kontrolü"
-   ],
+   "konuBasliklari": [],
    "kod": "PDM3202"
   },
   {

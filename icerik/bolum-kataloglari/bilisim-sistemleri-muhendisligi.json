@@ -472,20 +472,7 @@
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Doğrusal Programlama, Doğrusal Programlamanın Uygulama Alanları",
-    "Grafik Yöntem ve Bazı Doğrusal Programlama Modellerinin Grafik Yöntemle Çözümü",
-    "Dualite Kavramı, Dualite Teoremi, Primal-Dual Modeller, Bir Modelin Dualini Bulma, Duyarlılık Analizi",
-    "Programlama kullanarak bazı Primal ve Dual doğrusal programlama modellerinin çözümü, analizi ve yorumu",
-    "Programlama kullanarak bazı Primal ve Dual doğrusal programlama modellerinin çözümü, analizi ve yorumu",
-    "5 haftalık konular kapsamında çalışma soruları verilecektir",
-    "Arı Tamsayılı Programlama, Karma Tamsayılı Programlama, 0-1 Tamsayılı Programlama",
-    "En kısa yol problemi, En küçük yayılma problemi, Kritik Yol Yöntemi, PERT Analizi",
-    "En kısa yol problemi, En küçük yayılma problemi, Kritik Yol Yöntemi, PERT Analizi",
-    "Sezgisel Arama, Yapay Zeka, Optimizasyon Modelleri, Optimizasyon Teknikleri, Tam Çözüm Veren Yöntemler",
-    "Sezgisel Arama, Yapay Zeka, Optimizasyon Modelleri, Optimizasyon Teknikleri, Tam Çözüm Veren Yöntemler",
-    "Yazılım Uygulaması (Örnek Doğrusal Programlama Uygulamaları)"
-   ],
+   "konuBasliklari": [],
    "kod": "BSI2103"
   },
   {
@@ -792,22 +779,7 @@
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Bilgisayar Mimarisine Giriş",
-    "Mimari Performansı",
-    "Komut Kümesi",
-    "Aritmetik İşlemler",
-    "Kayan Nokta İşlemler",
-    "Tek Vuruşluk Veri Yolu",
-    "Denetim Biriminin Tasarımı",
-    "Çok Vuruşluk Veri Yolu",
-    "Mikro Programlama ve Kural Dışı Durumlar",
-    "İşlemci Mimarisinde Boru-Hattı Yapısı",
-    "Dallanma İşletme Yöntemleri",
-    "Bellek Düzeni, Sanal Bellek",
-    "Yol Tasarımı",
-    "Giriş-Çıkış İşlemleri"
-   ],
+   "konuBasliklari": [],
    "kod": "BSI2207"
   },
   {
@@ -867,22 +839,7 @@
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Yazılım proje yönetimine giriş",
-    "Proje yönetimi yaşam döngüsü ve metodolojileri",
-    "Proje Hazırlama amaçlı Teknik Gezi",
-    "Proje başlatmanın temelleri",
-    "Proje başarısı için kaynakları ve araçları kullanma, Planlama aşamasına başlamak, bir proje planı oluşturmak",
-    "Bütçeleme ve satınalma yönetimi",
-    "Riskleri etkin bir şekilde yönetmek",
-    "İletişim ve dokümantasyonun düzenlenmesi",
-    "Kalite yönetimi ve sürekli iyileştirme",
-    "Veriye dayalı karar verme, Liderlik ve etkileme becerileri, Etkili proje iletişimi",
-    "Çevik geliştirme temelleri",
-    "Scrum, Scrum uygulaması",
-    "Çevikliği organizasyonda uygulamak",
-    "Sunum ve Genel değerlendirme"
-   ],
+   "konuBasliklari": [],
    "kod": "BSI3102"
   },
   {
@@ -892,22 +849,7 @@
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Sayı sistemleri ve birbirine dönüşümleri",
-    "Tümleyen işlemleri ve İkili sayılarda aritmetik işlemleri",
-    "Lojik Kapılar ve devre eşdeğerleri",
-    "Boolean Cebri ve sadeleştirmeleri",
-    "Günlük yaşama ilişkin dijital tasarım problemleri",
-    "Minterm ve Maxterm Kavramları",
-    "Karnaugh Diyagramları ve sadeleştirmeleri",
-    "Yarı Toplayıcı, Tam Toplayıcı ve Paralel Toplayıcı Tasarımı",
-    "Yarı Çıkarıcı, Tam Çıkarıcı ve Paralel Çıkarıcı Tasarımı",
-    "Encoder ve Decoder Devreleri",
-    "Multiplexer ve Demultiplexer Devreleri",
-    "Ardışık Lojik Devre tasarımı",
-    "Senkron Sayıcı Tasarımı ve Uygulamaları",
-    "Asenkron Sayıcı Tasarımı ve Uygulamaları"
-   ],
+   "konuBasliklari": [],
    "kod": "BSI3103"
   },
   {
@@ -942,22 +884,7 @@
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Mobil programlama temelleri",
-    "Android Studio proje dizini",
-    "Android Tasarım",
-    "Android çalışma yapısı",
-    "Navigasyon işlemleri",
-    "Android Widgetler ve Stillendirmeler",
-    "Android Widgetler ve Stillendirmeler",
-    "Android kullanıcı etkileşimi",
-    "Material Design",
-    "Depolama işlemleri",
-    "Veritabanı uygulamaları",
-    "İleri uygulamalar",
-    "Mobil Uygulama Geliştirme İçin Proje Planı Oluşturma",
-    "Mobil uygulama geliştirme"
-   ],
+   "konuBasliklari": [],
    "kod": "BSI3105"
   },
   {
@@ -1143,22 +1070,7 @@
    "donem": "Bahar",
    "okul": 2,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Algoritma kavramı ve temel tanımlar",
-    "Algoritma analizi",
-    "Sıralama algoritmaları tasarımı ve analizi",
-    "Arama algoritmaları tasarımı ve analizi",
-    "Temel veri yapıları",
-    "İkili Ağaçlar, İkili Arama Ağaçları",
-    "Dengeli Ağaçlar (AVL, B, B+, Trie)",
-    "Dengeli Ağaçlar (Red-Black, Splay Ağaçları)",
-    "Heaps, Huffman Kodlama Ağacı, Hash Tablosu",
-    "Graflar",
-    "Graflarda Arama",
-    "En Kısa Yol Algoritmaları",
-    "Sıkıştırma Algoritmaları",
-    "Dinamik Programlama"
-   ],
+   "konuBasliklari": [],
    "kod": "BSI3204"
   },
   {
@@ -1168,22 +1080,7 @@
    "donem": "Bahar",
    "okul": 2,
    "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Makine öğrenimine giriş",
-    "Veri ön işleme süreci",
-    "Doğrusal regresyon",
-    "Polinom regresyon",
-    "Çoklu doğrusal regresyon",
-    "Lojistik regresyon",
-    "Regresyon performans değerlendirme ölçütleri",
-    "Sınıflama",
-    "K-en yakın komşu algoritması",
-    "Bayes teoremi",
-    "Yapay sinir ağları",
-    "Destek vektör makineleri",
-    "Uygulama örnekleri",
-    "Uygulama örnekleri"
-   ],
+   "konuBasliklari": [],
    "kod": "BSI3205"
   },
   {
@@ -1193,20 +1090,7 @@
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Doğrusal Programlama, Doğrusal Programlamanın Uygulama Alanları",
-    "Grafik Yöntem ve Bazı Doğrusal Programlama Modellerinin Grafik Yöntemle Çözümü",
-    "Dualite Kavramı, Dualite Teoremi, Primal-Dual Modeller, Bir Modelin Dualini Bulma, Duyarlılık Analizi",
-    "Programlama kullanarak bazı Primal ve Dual doğrusal programlama modellerinin çözümü, analizi ve yorumu",
-    "Programlama kullanarak bazı Primal ve Dual doğrusal programlama modellerinin çözümü, analizi ve yorumu",
-    "5 haftalık konular kapsamında çalışma soruları verilecektir",
-    "Arı Tamsayılı Programlama, Karma Tamsayılı Programlama, 0-1 Tamsayılı Programlama",
-    "En kısa yol problemi, En küçük yayılma problemi, Kritik Yol Yöntemi, PERT Analizi",
-    "En kısa yol problemi, En küçük yayılma problemi, Kritik Yol Yöntemi, PERT Analizi",
-    "Sezgisel Arama, Yapay Zeka, Optimizasyon Modelleri, Optimizasyon Teknikleri, Tam Çözüm Veren Yöntemler",
-    "Sezgisel Arama, Yapay Zeka, Optimizasyon Modelleri, Optimizasyon Teknikleri, Tam Çözüm Veren Yöntemler",
-    "Yazılım Uygulaması (Örnek Doğrusal Programlama Uygulamaları)"
-   ],
+   "konuBasliklari": [],
    "kod": "BSI3206"
   },
   {

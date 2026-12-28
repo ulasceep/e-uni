@@ -32,7 +32,7 @@
    "kod": "MAT 111",
    "ad": "Kalkülüs I",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-1"
   },
   {
    "yy": 1,
@@ -67,14 +67,14 @@
    "kod": "MAT 112",
    "ad": "Kalkülüs II",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-2"
   },
   {
    "yy": 2,
    "kod": "MEG 102",
    "ad": "Mühendisler için Biyolojik Bilimler",
    "tur": "Z",
-   "havuz": "sayisal-tasarim"
+   "havuz": null
   },
   {
    "yy": 2,

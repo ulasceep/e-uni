@@ -839,22 +839,7 @@
    "donem": "Güz",
    "okul": 5,
    "zorunluOrani": 0.8,
-   "konuBasliklari": [
-    "Dersin Tanıtımı, Maden yatakları ile ilgili terimler",
-    "Elementlerin Yerküre ve Yerkabuğundaki Jeokimyasal Dağılımları, Maden Yataklarının Oluşumu",
-    "Maden Yataklarının Sınıflandırılması",
-    "Yataklanma ve yan kayaç ilişkileri",
-    "Cevher yapı ve dokuları",
-    "Granitleşme ve Granitik kayaçlara bağlı yataklar",
-    "Pegmatitik Yataklar, Pnömatolitik yataklar",
-    "Pirometazomatik ve Hidrotermal yataklar",
-    "Volkanizma ve yarı volkanizmaya bağlı yataklar",
-    "Taneli Bazik ve Ultrabazik Kayaçlara bağlı yataklar",
-    "Başkalaşım ve başkalaşmış serilere bağlı yataklar",
-    "Kalıntı yataklar",
-    "Oksidasyon ve sementasyon yatakları",
-    "Kırıntı yataklar"
-   ],
+   "konuBasliklari": [],
    "kod": "MDN3103"
   },
   {

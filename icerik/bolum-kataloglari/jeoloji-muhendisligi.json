@@ -825,22 +825,7 @@
    "donem": "Güz",
    "okul": 6,
    "zorunluOrani": 0.83,
-   "konuBasliklari": [
-    "Yeryuvarı’nı anlamak: dinamik ve gelişen bir gezegen olarak dünya",
-    "Güneş sistemi, gezegenler, yıldızlar ve evren",
-    "Gezegen olarak yer yuvarı: hareketleri, şekil ve boyutları, atmosfer ve yeryüzü",
-    "Yerkabuğu ve yer yuvarının iç yapısı: manto, çekirdek, yerkürenin sıcaklığı ve yaşı",
-    "Yerküredeki elementlerin jeokimyasal dağılımı ve yerkabuğuna etki eden faktörler",
-    "Yerçekimi ve izostazi: Airy ve Pratt’in teorileri",
-    "Yerkabuğunu oluşturan materyaller: mineraller, kayaçlar (magmatik kayaçlar)",
-    "Yerkabuğunu oluşturan materyaller: kayaçlar (metamorfik kayaçlar, sedimanter kayaçlar)",
-    "Volkanizma ve volkanlar",
-    "Magmatik kayaçlar ve plütonik etkinlik",
-    "Metamorfizma ve metamorfik kayaçlar",
-    "Sedimantasyon ve sedimanter kayaçlar",
-    "Sedimanter ortamlar",
-    "Dersin genel tekrarı"
-   ],
+   "konuBasliklari": [],
    "kod": "JEO3104"
   },
   {

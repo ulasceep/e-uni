@@ -32,7 +32,7 @@
    "kod": "MATH 101",
    "ad": "Tek Değişkenli Analiz",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-1"
   },
   {
    "yy": 1,
@@ -81,7 +81,7 @@
    "kod": "MATH 102",
    "ad": "Çok Değişkenli Analiz",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-2"
   },
   {
    "yy": 2,

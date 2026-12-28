@@ -203,8 +203,24 @@ await test("Aynı ürüne art arda ikinci ödeme başlatılamaz", async () => {
   const r = await ctx2.post("/api/odeme/baslat", { data: { plan: "yil", telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true } });
   esit(r.status(), 429, "ikinci başlatma");
 });
-await test("Sıfırlama bağlantısı olmadan oturumla şifre değiştirilemez", async () => {
-  esit((await ctx2.post("/api/sifre-yenile", { data: { sifre: "yeniSifre999" } })).status(), 401, "izinsiz şifre yenileme");
+await test("Şifre sıfırlama: kodla yeni şifre belirlenir, eski oturum kapanır, kayıtsız e-posta belli olmaz", async () => {
+  const e4 = `test${no}s@ornek.com`, c = await request.newContext({ baseURL: SITE, maxRedirects: 0 });
+  const veri = { ...kayitVerisi, ad: "Sifre", eposta: e4 };
+  await c.post("/api/kayit", { data: veri });
+  await c.post("/api/kayit", { data: { ...veri, kod: (await sonEposta(e4, "doğrulama")).text.match(/\b\d{6}\b/)[0] } });
+  esit((await c.get("/panel")).status(), 200, "kayıt sonrası panel");
+  esit((await anonim.post("/api/sifre-sifirla", { data: { eposta: `yok${no}@ornek.com` } })).status(), 200, "kayıtsız e-posta");
+  esit((await anonim.post("/api/sifre-sifirla", { data: { eposta: e4 } })).status(), 200, "kod isteği");
+  const kod = (await sonEposta(e4, "sıfırlama")).text.match(/\b\d{6}\b/)[0];
+  const dene = (k, eposta = e4) => anonim.put("/api/sifre-sifirla", { data: { eposta, kod: k, sifre: "yeniSifre999" } });
+  const yanlis = await dene(kod === "000000" ? "111111" : "000000"), yok = await dene("123456", `yok${no}@ornek.com`);
+  esit(yanlis.status(), 400, "yanlış kod");
+  esit(await yanlis.text(), await yok.text(), "kayıtlı ve kayıtsız e-posta yanıtı");
+  esit((await dene(kod)).status(), 200, "doğru kod");
+  esit((await dene(kod)).status(), 400, "kod ikinci kez");
+  esit((await c.get("/panel")).status(), 307, "eski oturum");
+  esit((await anonim.post("/api/giris", { data: { eposta: e4, sifre } })).status(), 401, "eski şifre");
+  esit((await (await anonim.post("/api/giris", { data: { eposta: e4, sifre: "yeniSifre999" } })).json()).durum, "kod", "yeni şifre");
 });
 await test("Yönetici ödemeleri Excel'e indirir, öğrenci indiremez", async () => {
   esit((await ctx.get("/api/admin/odemeler/indir")).status(), 403, "öğrenci");
@@ -383,6 +399,17 @@ await test("Sınav oluşturulur ve bitirilince yanlışlar deftere girer", async
   const [{ n }] = await sql`select count(*)::int as n from yanlis_defteri y join auth.users u on u.id = y.kullanici_id where u.email = ${eposta}`;
   esit(n, s.soru_idleri.length, "defterdeki soru sayısı");
 });
+await test("Süresi dolmuş sınava dönen öğrencinin kayıtlı cevapları sayılır", async () => {
+  const j = await (await ctx2.post("/api/sinav", { data: { dersId, haftalar: [2], zorluk: "kolay", sayi: 10, sureDk: 30, tipler: ["coktan"] } })).json();
+  const [s] = await sql`select soru_idleri from sinavlar where id = ${j.id}`;
+  const dogrular = await sql`select id, dogru from sorular where id = any(${s.soru_idleri})`;
+  const cevaplar = Object.fromEntries(dogrular.slice(0, 4).map((x) => [x.id, { soruId: x.id, secim: x.dogru }]));
+  esit((await ctx2.put(`/api/sinav/${j.id}/taslak`, { data: { cevaplar } })).status(), 200, "taslak");
+  await sql`update sinavlar set baslangic = now() - interval '2 hours', bitis = now() - interval '1 hour' where id = ${j.id}`;
+  esit((await ctx2.post(`/api/sinav/${j.id}/bitir`, { data: { cevaplar: [] } })).status(), 200, "geç teslim");
+  const [{ sonuclar }] = await sql`select sonuclar from sinavlar where id = ${j.id}`;
+  esit(sonuclar.filter((x) => x.dogruMu).length, 4, "sayılan doğru");
+});
 await test("Not sonu kontrol soruları deftere işlenir", async () => {
   const sorular = await sql`select id, dogru from sorular where ders_id = ${icerikId} and hafta = 2 and tip = 'coktan' order by id limit 3`;
   dogru(sorular.length === 3, "2. haftada soru yok");
@@ -393,6 +420,11 @@ await test("Not sonu kontrol soruları deftere işlenir", async () => {
 });
 
 console.log("\nKanıt: örnek ders, anketler, bildirim, not tahmini");
+await test("İçeriği olmayan ders rehberde not vaat etmez", async () => {
+  const t = await (await anonim.get("/rehber/bilgisayar/bilgisayar-mimarisi")).text();
+  dogru(t.includes("Bu ders hazırlanıyor") && /name="robots" content="noindex/.test(t) && !t.includes("1. hafta testleri ücretsiz"), "hazırlanan ders sayfası");
+  dogru((await (await anonim.get("/rehber/bilgisayar/veri-yapilari")).text()).includes("Bu derse hazırlan"), "hazır ders sayfası");
+});
 await test("Örnek ders ve içerik ilkeleri girişsiz açılır", async () => {
   const r = await anonim.get("/ornek-ders");
   esit(r.status(), 200, "örnek ders");

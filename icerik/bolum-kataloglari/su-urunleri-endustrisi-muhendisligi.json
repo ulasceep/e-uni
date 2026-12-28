@@ -340,22 +340,7 @@
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kariyer yolculuğun başladı. İlk durak kariyer merkezi",
-    "Bunları biliyor musunuz? Zeka",
-    "Bunları biliyor musunuz? Kişilik",
-    "Bunları biliyor musunuz? Kişisel Özellikler",
-    "Kariyer yolunda fark yaratmanın anahtarı: Beceriler",
-    "Kariyer yolunda fark yaratmanın anahtarı:Beceri,yetenek ve yetkinlikler",
-    "Kariyer nedir?",
-    "Kariyerime nasıl hazırlanırım?",
-    "Kariyer Seçeneklerinin Keşfedilmesi: kamu sektörü",
-    "Kariyer Seçeneklerinin Keşfedilmesi:özel sektör",
-    "Kariyer Seçeneklerinin Keşfedilmesi:akademi",
-    "Sektör Günleri – Girişimcilik",
-    "Sektör Günleri - Ulusal Sivil Toplum Kuruluşları",
-    "Sektör Günleri - Uluslararası Sivil Toplum Kuruluşları"
-   ],
+   "konuBasliklari": [],
    "kod": "SUE2201"
   },
   {

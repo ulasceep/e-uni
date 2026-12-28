@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import Planlar from "@/components/Planlar";
-import { bolumGetir } from "@/lib/depo";
+import { bolumGetir, hazirDersSayilari } from "@/lib/depo";
 import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
 import { GUNLUK_UCRETSIZ_SINAV, UCRETSIZ_HAFTA, oturumGetir } from "@/lib/uyelik";
 import { aktifPaketler } from "@/lib/paketler";
@@ -19,6 +19,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
   const { gerekli } = await searchParams;
   const [oturum, paketler] = await Promise.all([oturumGetir(), aktifPaketler()]);
   const bolum = oturum?.profil ? await bolumGetir(oturum.profil.bolumId) : undefined;
+  const hazirDers = bolum ? ((await hazirDersSayilari()).get(bolum.id) ?? 0) : 0;
   // Yönetici her zaman satın alabilir (deneme için); öğrencide bölümün satış durumu geçerli
   const satisAcik = !bolum || oturum?.profil?.rol === "admin" || (await satisAcikMi(bolum.id)).acik;
 
@@ -46,7 +47,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
       </section>
 
       <section className="kapsayici max-w-5xl py-12">
-        {bolum && <p className="mb-6 text-center text-sm text-slate-600">Bölüm paketleri <b>{bolum.ad}</b> bölümünü kapsar.</p>}
+        {bolum && <p className="mb-6 text-center text-sm text-slate-600"><b>{bolum.ad}</b> bölümünde şu an <Link href="/dersler/sec" className="font-bold text-mavi-600 hover:underline">{hazirDers} ders hazır</Link>.</p>}
         {bolum && !satisAcik && (
           <p className="mx-auto mb-8 max-w-2xl rounded-2xl bg-limon px-5 py-3 text-sm text-limon-koyu">ℹ <b>{bolum.ad}</b>: {SATIS_KAPALI_MESAJI}</p>
         )}

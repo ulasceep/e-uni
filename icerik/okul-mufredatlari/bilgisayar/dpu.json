@@ -29,13 +29,6 @@
   },
   {
    "yy": 1,
-   "kod": "G111",
-   "ad": "Fizik I Ders Grubu",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 1,
    "kod": "131711302",
    "ad": "Fizik I",
    "tur": "Z",
@@ -50,13 +43,6 @@
   },
   {
    "yy": 1,
-   "kod": "G121",
-   "ad": "Matematik I Ders Grubu",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 1,
    "kod": "131711306",
    "ad": "Matematik I",
    "tur": "Z",
@@ -66,13 +52,6 @@
    "yy": 1,
    "kod": "131711356",
    "ad": "Mathematics I",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 1,
-   "kod": "G131",
-   "ad": "Bilgisayar ve Programlamaya Giriş Ders Grubu",
    "tur": "Z",
    "havuz": null
   },
@@ -134,13 +113,6 @@
   },
   {
    "yy": 2,
-   "kod": "G112",
-   "ad": "Algoritmalar ve Programlama Ders Grubu",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 2,
    "kod": "131712129",
    "ad": "Algoritmalar ve Programlama",
    "tur": "Z",
@@ -150,13 +122,6 @@
    "yy": 2,
    "kod": "131712179",
    "ad": "Algorithms and Programming",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 2,
-   "kod": "G122",
-   "ad": "Deney Aletleri ve Ölçümler Ders Grubu",
    "tur": "Z",
    "havuz": null
   },
@@ -218,13 +183,6 @@
   },
   {
    "yy": 3,
-   "kod": "G211",
-   "ad": "Sayısal Analiz Ders Grubu",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 3,
    "kod": "131713310",
    "ad": "Sayısal Analiz",
    "tur": "Z",
@@ -234,13 +192,6 @@
    "yy": 3,
    "kod": "131713360",
    "ad": "Numerical Analysis",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 3,
-   "kod": "G221",
-   "ad": "C Programlama Ders Grubu",
    "tur": "Z",
    "havuz": null
   },
@@ -295,13 +246,6 @@
   },
   {
    "yy": 4,
-   "kod": "G212",
-   "ad": "Nesneye Dayalı Programlama Ders Grubu",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 4,
    "kod": "131714110",
    "ad": "Nesneye Dayalı Programlama",
    "tur": "Z",
@@ -311,13 +255,6 @@
    "yy": 4,
    "kod": "131714160",
    "ad": "Object-Oriented Programming",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 4,
-   "kod": "G232",
-   "ad": "Elektronik Ders Grubu",
    "tur": "Z",
    "havuz": null
   },
@@ -372,13 +309,6 @@
   },
   {
    "yy": 5,
-   "kod": "G341",
-   "ad": "Veri Tabanı Yönetim Sistemleri Ders Grubu",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 5,
    "kod": "131715123",
    "ad": "Veri Tabanı Yönetim Sistemleri",
    "tur": "Z",
@@ -400,13 +330,6 @@
   },
   {
    "yy": 6,
-   "kod": "G312",
-   "ad": "İnternet Programlama Ders Grubu",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 6,
    "kod": "131716163",
    "ad": "İnternet Programlama",
    "tur": "Z",
@@ -416,13 +339,6 @@
    "yy": 6,
    "kod": "131716213",
    "ad": "Internet Programming",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 6,
-   "kod": "G322",
-   "ad": "Bilgisayar Grafikleri Ders Grubu",
    "tur": "Z",
    "havuz": null
   },
@@ -442,13 +358,6 @@
   },
   {
    "yy": 6,
-   "kod": "G332",
-   "ad": "İşletim Sistemleri Ders Grubu",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 6,
    "kod": "131716117",
    "ad": "İşletim Sistemleri",
    "tur": "Z",
@@ -458,13 +367,6 @@
    "yy": 6,
    "kod": "131716167",
    "ad": "Operating Systems",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 6,
-   "kod": "G342",
-   "ad": "Hesaplama Kuramı Ders Grubu",
    "tur": "Z",
    "havuz": null
   },
@@ -512,13 +414,6 @@
   },
   {
    "yy": 7,
-   "kod": "G411",
-   "ad": "Bilgisayar Ağları Ders Grubu",
-   "tur": "Z",
-   "havuz": null
-  },
-  {
-   "yy": 7,
    "kod": "131717124",
    "ad": "Bilgisayar Ağları",
    "tur": "Z",
@@ -535,13 +430,6 @@
    "yy": 7,
    "kod": "1317MTHG01",
    "ad": "Modern Web Geliştirme Temelleri (Doğuş Bilgi İşlem ve Tek. Hiz. A.Ş.)",
-   "tur": "S",
-   "havuz": null
-  },
-  {
-   "yy": 7,
-   "kod": "G451",
-   "ad": "Mühendislik Çözümlemeleri Ders Grubu",
    "tur": "S",
    "havuz": null
   },
@@ -638,13 +526,6 @@
   },
   {
    "yy": 8,
-   "kod": "G442",
-   "ad": "Mühendislik Projesi Ders Grubu",
-   "tur": "S",
-   "havuz": null
-  },
-  {
-   "yy": 8,
    "kod": "131718951",
    "ad": "Gerçekçi Modelleme ve Simülasyon Projesi",
    "tur": "S",
@@ -717,13 +598,6 @@
    "yy": 8,
    "kod": "131718962",
    "ad": "Yapay Zekâ Projesi",
-   "tur": "S",
-   "havuz": null
-  },
-  {
-   "yy": 8,
-   "kod": "G452",
-   "ad": "Mühendislik Tasarımı Ders Grubu",
    "tur": "S",
    "havuz": null
   },

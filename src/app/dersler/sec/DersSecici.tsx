@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import HazirEtiketi, { type HazirHafta } from "@/components/HazirEtiketi";
 import Ikon from "@/components/Ikon";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 
-type D = { id: string; ad: string; sinif: number; donem: "Güz" | "Bahar"; hazir: boolean };
+type D = { id: string; ad: string; sinif: number; donem: "Güz" | "Bahar"; hazir?: HazirHafta };
 type Mod = "serbest" | "donemlik" | "kilitli";
 
 const katla = (s: string) => s.toLocaleLowerCase("tr-TR").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i");
@@ -86,7 +87,7 @@ export default function DersSecici({ bolumId, dersler, baslangic, mod, sinir, do
                         {!kilitli && !kilitliDers && <input type="checkbox" checked={secili.has(d.id)} disabled={pasif} onChange={() => degistir(d.id)} className="h-5 w-5 shrink-0 accent-mavi-600" />}
                         {(kilitli || kilitliDers) && <Ikon ad="kilit" className="text-slate-500" />}
                         <span className="min-w-0 flex-1 font-semibold">{d.ad}</span>
-                        {d.hazir ? <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>
+                        {d.hazir ? <HazirEtiketi {...d.hazir} />
                           : mod === "donemlik" && <span className="shrink-0 text-xs font-semibold text-slate-500">Hazırlanıyor</span>}
                       </label>
                     </li>
@@ -123,7 +124,7 @@ export default function DersSecici({ bolumId, dersler, baslangic, mod, sinir, do
             <h2 id="onay-baslik" className="baslik text-xl">Derslerin kesinleşsin mi?</h2>
             <p className="mt-2 text-sm text-slate-600">Paketin şu <b>{secili.size} dersi</b> açacak. Onayladıktan sonra <b>paket süresince değiştirilemez</b>.</p>
             <ul className="mt-3 max-h-48 list-disc overflow-y-auto pl-5 text-sm">
-              {dersler.filter((d) => secili.has(d.id)).map((d) => <li key={d.id}>{d.ad}</li>)}
+              {dersler.filter((d) => secili.has(d.id)).map((d) => <li key={d.id}>{d.ad}{d.hazir && d.hazir.hazir < d.hazir.toplam && <b> ({d.hazir.hazir}/{d.hazir.toplam} hafta hazır)</b>}</li>)}
             </ul>
             <div className="mt-5 flex justify-end gap-2">
               <button type="button" className="btn-cerceve" onClick={() => setOnay(false)}>Vazgeç</button>

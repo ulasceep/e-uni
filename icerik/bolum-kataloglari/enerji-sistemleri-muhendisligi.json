@@ -1182,22 +1182,7 @@
    "donem": "Bahar",
    "okul": 4,
    "zorunluOrani": 0.25,
-   "konuBasliklari": [
-    "Ders tanıtımı ve dersle ilgili gerekli materyallerin listesinin verilmesi",
-    "Enerji Kaynakları, Fosil Enerji Kaynakları, Yenilenebilir Enerji Kaynakları",
-    "Güneş Işınımı, Işınım yasaları, Işınım ile ısı transferi",
-    "Türkiye’de Güneş Enerjisi Potansiyeli Güneş Enerjisi Sistemleri ve uygulamaları",
-    "Güneş Enerjisinden Elektrik Üretimi",
-    "Yenilenebilir ve yenilenemez enerji kaynakları ve ekonomiklik durumu",
-    "Dalga enerjisi, akıntı gel-git enerjisi",
-    "Dalga enerjisi, akıntı gel-git enerjisi",
-    "Nükleer enerji",
-    "Nükleer enerji",
-    "Biyokütle enerjisi",
-    "Hidrojen enerjisi",
-    "Rüzgar enerjisi",
-    "Yenilenebilir enerji çeşitlerinin diğer enerji kaynakları ile karşılaştırılması"
-   ],
+   "konuBasliklari": [],
    "kod": "ENS3207"
   },
   {
@@ -1400,22 +1385,7 @@
    "donem": "Güz",
    "okul": 3,
    "zorunluOrani": 0.0,
-   "konuBasliklari": [
-    "Ders tanıtımı ve dersle ilgili gerekli materyallerin listesinin verilmesi",
-    "Enerji Kaynakları, Fosil Enerji Kaynakları, Yenilenebilir Enerji Kaynakları",
-    "Güneş Işınımı, Işınım yasaları, Işınım ile ısı transferi",
-    "Türkiye’de Güneş Enerjisi Potansiyeli Güneş Enerjisi Sistemleri ve uygulamaları",
-    "Güneş Enerjisinden Elektrik Üretimi",
-    "Yenilenebilir ve yenilenemez enerji kaynakları ve ekonomiklik durumu",
-    "Dalga enerjisi, akıntı gel-git enerjisi",
-    "Dalga enerjisi, akıntı gel-git enerjisi",
-    "Nükleer enerji",
-    "Nükleer enerji",
-    "Biyokütle enerjisi",
-    "Hidrojen enerjisi",
-    "Rüzgar enerjisi",
-    "Yenilenebilir enerji çeşitlerinin diğer enerji kaynakları ile karşılaştırılması"
-   ],
+   "konuBasliklari": [],
    "kod": "ENS4103"
   },
   {

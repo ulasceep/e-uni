@@ -58,7 +58,7 @@ export default function SatisPaneli({ satirlar }: { satirlar: readonly Satir[] }
               <tr key={s.id} className="border-b border-mavi-50 last:border-0">
                 <td className="px-4 py-2.5 font-semibold">{s.ad}<span className="ml-2 text-xs font-normal text-slate-400">{s.duzey === "onlisans" ? "önlisans" : "lisans"}</span></td>
                 <td className="px-4 py-2.5 tabular-nums">{s.ogrenci}</td>
-                <td className="px-4 py-2.5">{s.icerik === "tam" ? <span className="etiket bg-nane text-nane-koyu">Tam ders var</span> : s.icerik === "kismi" ? <span className="etiket bg-limon text-limon-koyu">Kısmi</span> : <span className="etiket bg-mavi-50 text-slate-500">Yok</span>}</td>
+                <td className="px-4 py-2.5">{s.icerik === "tam" ? <span className="etiket bg-nane text-nane-koyu">Satışa yeterli</span> : s.icerik === "kismi" ? <span className="etiket bg-limon text-limon-koyu">Kısmi</span> : <span className="etiket bg-mavi-50 text-slate-500">Yok</span>}</td>
                 <td className="px-4 py-2.5">{s.acik ? <span className="etiket bg-nane text-nane-koyu">Açık</span> : <span className="etiket bg-pembe text-pembe-koyu">Kapalı</span>}</td>
                 <td className="px-4 py-2.5">
                   <div role="radiogroup" aria-label={`${s.ad} satış ayarı`} className="inline-flex rounded-full bg-mavi-50 p-0.5">

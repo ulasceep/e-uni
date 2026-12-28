@@ -17,7 +17,7 @@ import { epostaGonder, epostaHazirMi, sablon } from "./eposta";
  */
 export const ikiAdimAcikMi = () => epostaHazirMi();
 
-export type Amac = "kayit" | "giris";
+export type Amac = "kayit" | "giris" | "sifre";
 export const KOD_SURESI_DK = 10;
 export const YENI_KOD_BEKLEME_SN = 60;
 const EN_FAZLA_DENEME = 5;
@@ -83,6 +83,10 @@ async function satirGetir(amac: Amac, eOzet: string): Promise<Satir | undefined>
 }
 
 function icerik(amac: Amac, kod: string) {
+  if (amac === "sifre") return sablon({
+    baslik: `Şifre sıfırlama kodun: ${kod}`,
+    metin: `e-üni hesabına yeni şifre belirlemek için bu kodu şifre sıfırlama ekranına yaz:\n\n${kod}\n\nKod ${KOD_SURESI_DK} dakika geçerlidir. İsteği sen yapmadıysan bu e-postayı yok sayabilirsin; şifren değişmez.`,
+  });
   return amac === "kayit"
     ? sablon({
         baslik: `Doğrulama kodun: ${kod}`,
@@ -107,7 +111,7 @@ export async function kodGonder(p: {
   const db = sql();
   const eOzet = epostaOzeti(p.eposta);
   const onceki = await satirGetir(p.amac, eOzet);
-  const ayniIstek = onceki?.gecerli && (p.amac === "giris" ? onceki.kullanici_id === p.kullaniciId : onceki.veri_ozet === p.veriOzet);
+  const ayniIstek = onceki?.gecerli && (p.amac === "kayit" ? onceki.veri_ozet === p.veriOzet : onceki.kullanici_id === p.kullaniciId);
   if (ayniIstek && onceki!.bekleme > 0) {
     // Aynı istek kısa süre önce gönderildi: yeni kod yok. Girişte bu denemenin açtığı fazladan oturum kapatılır.
     if (p.oturum?.id && p.oturum.id !== onceki!.oturum_id) await db`delete from auth.sessions where id = ${p.oturum.id}`.catch(() => undefined);
@@ -124,7 +128,7 @@ export async function kodGonder(p: {
       son_gonderim = now(), veri_ozet = excluded.veri_ozet, kimlik_inceleme = excluded.kimlik_inceleme, kullanici_id = excluded.kullanici_id,
       oturum_id = excluded.oturum_id, oturum_sifreli = excluded.oturum_sifreli`;
   try {
-    await epostaGonder({ kime: p.eposta.trim().toLowerCase(), konu: `e-üni ${p.amac === "kayit" ? "doğrulama" : "giriş"} kodun: ${kod}`, ...icerik(p.amac, kod) });
+    await epostaGonder({ kime: p.eposta.trim().toLowerCase(), konu: `e-üni ${{ kayit: "doğrulama", giris: "giriş", sifre: "şifre sıfırlama" }[p.amac]} kodun: ${kod}`, ...icerik(p.amac, kod) });
   } catch (e) {
     console.error("doğrulama e-postası:", e);
     await iptalEt(p.amac, p.eposta);
@@ -152,14 +156,16 @@ export async function koduKontrolEt(amac: Amac, eposta: string, kod: string): Pr
   const r = await satirGetir(amac, eOzet);
   const yeniden = amac === "kayit" ? "Yeni kod iste." : "E-posta ve şifrenle yeniden giriş yap.";
   if (!r || !r.gecerli) throw new DogrulamaHatasi(`Kodun süresi doldu. ${yeniden}`, 410);
-  if (r.deneme >= EN_FAZLA_DENEME) {
+  // Hak, karşılaştırmadan önce tek sorguda düşer: aynı anda gönderilen denemeler sınırı aşamaz
+  const [hak] = await sql()<{ deneme: number }[]>`
+    update dogrulama_kodlari set deneme = deneme + 1 where amac = ${amac} and eposta_ozet = ${eOzet} and deneme < ${EN_FAZLA_DENEME} returning deneme`;
+  if (!hak) {
     await iptalEt(amac, eposta);
     throw new DogrulamaHatasi(`Çok fazla hatalı deneme. ${yeniden}`, 429);
   }
   const beklenen = Buffer.from(r.kod_ozet), gelen = Buffer.from(kodOzeti(amac, eOzet, kod.trim()));
   if (beklenen.length !== gelen.length || !timingSafeEqual(beklenen, gelen)) {
-    await sql()`update dogrulama_kodlari set deneme = deneme + 1 where amac = ${amac} and eposta_ozet = ${eOzet}`;
-    const kalan = EN_FAZLA_DENEME - r.deneme - 1;
+    const kalan = EN_FAZLA_DENEME - hak.deneme;
     if (kalan <= 0) await iptalEt(amac, eposta);
     throw new DogrulamaHatasi(kalan > 0 ? `Kod hatalı. ${kalan} deneme hakkın kaldı.` : `Kod 5 kez hatalı girildi. ${yeniden}`, kalan > 0 ? 400 : 429);
   }

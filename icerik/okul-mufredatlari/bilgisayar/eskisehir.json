@@ -46,7 +46,7 @@
    "kod": "MAT1011",
    "ad": "Calculus I (Genel Matematik I)",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-1"
   },
   {
    "yy": 1,
@@ -88,7 +88,7 @@
    "kod": "MAT1012",
    "ad": "Calculus II (Genel Matematik II)",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-2"
   },
   {
    "yy": 2,

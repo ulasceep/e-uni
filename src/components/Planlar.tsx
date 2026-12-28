@@ -36,7 +36,7 @@ export default function Planlar({ paketler, hedef, kapali = false }: { paketler:
             <p className="mt-4"><span className="text-4xl font-bold tracking-tight">{tlYaz(p.fiyatKurus)}</span></p>
             <p className="text-sm text-slate-500">{ay >= 1 ? `${ay} ay` : `${p.gun} gün`}{ay >= 2 ? ` · aylık ~${tlYaz(Math.round(p.fiyatKurus / ay))}` : ""}</p>
             <ul className="mt-5 flex-1 space-y-2 text-sm">
-              {(p.tur !== "bolum" ? ekMaddeler[p.tur] : [sinir ? `Seçtiğin ${sinir} ders, tüm haftalar` : "Bölümündeki tüm dersler, tüm haftalar", ...ortak]).map((o) => (
+              {(p.tur !== "bolum" ? ekMaddeler[p.tur] : [sinir ? `Hazır derslerden seçtiğin ${sinir} ders` : "Bölümündeki hazır tüm dersler ve yeni eklenenler", ...ortak]).map((o) => (
                 <li key={o} className="flex gap-2"><span className="text-nane-koyu">✓</span>{o}</li>
               ))}
             </ul>

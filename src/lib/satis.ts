@@ -12,7 +12,7 @@ export async function satisAyarlari(): Promise<Map<string, boolean>> {
 
 /**
  * Bölümde üyelik satışı açık mı? Yönetici elle karar verdiyse o geçerli;
- * vermediyse bölümde baştan sona hazır en az bir ders varsa açık, yoksa kapalı (boş ya da yarım bölüme para alınmaz).
+ * vermediyse bölümde dönemlik paketi dolduracak kadar (8) hazır ders varsa açık, yoksa kapalı (yarım bölüme para alınmaz).
  */
 export async function satisAcikMi(bolumId: string): Promise<{ acik: boolean; ayar: SatisAyari }> {
   const [elle, hazir] = await Promise.all([satisAyarlari(), satisaHazirBolumIdleri().catch(() => new Set<string>())]);
@@ -26,4 +26,4 @@ export async function satisAyarla(bolumId: string, ayar: SatisAyari): Promise<vo
                    on conflict (bolum_id) do update set acik = excluded.acik, guncelleme = now()`;
 }
 
-export const SATIS_KAPALI_MESAJI = "Bölümünün ders içerikleri hazırlanıyor; üyelik satışı içerikler eklenince açılacak. Bu sırada Kampüs'ü, sınav takvimini ve ücretsiz deneme derslerini kullanabilirsin.";
+export const SATIS_KAPALI_MESAJI = "Bölümünün dersleri hazırlanıyor; satış, yeterli ders hazır olunca açılacak. Hazır derslerin 1. haftası, Kampüs ve sınav takvimi şimdiden açık.";

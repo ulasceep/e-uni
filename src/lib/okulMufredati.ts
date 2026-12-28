@@ -32,16 +32,17 @@ export function planliUniversiteler(bolumId: string): string[] {
 /**
  * Okul planından önerilen dersler (öğrenci henüz kendi seçimini yapmadıysa varsayılan liste).
  * Okul planları her zaman güncel/doğru olmadığı için yalnızca öneridir; öğrenci "Derslerimi seç" ekranında düzeltir.
- * Planı olmayan okulda: öğrencinin sınıfına kadar olan dersler.
+ * Öğrencinin sınıfına kadar olan dersler önerilir; yalnizSinif verilirse yalnızca kendi sınıfınınkiler (dönemlik paket).
  */
-export function onerilenDersIdleri(profil: { universite: string; bolumId: string; sinif?: number }, bolumDersleri: Ders[]): string[] {
+export function onerilenDersIdleri(profil: { universite: string; bolumId: string; sinif?: number }, bolumDersleri: Ders[], yalnizSinif = false): string[] {
+  const uygun = (sinif: number) => !profil.sinif || (yalnizSinif ? sinif === profil.sinif : sinif <= profil.sinif);
   const p = okulPlani(profil.universite, profil.bolumId);
   if (p) {
-    const okulda = new Set(p.dersler.map((d) => d.havuz).filter(Boolean));
+    const okulda = new Set(p.dersler.filter((d) => uygun(Math.ceil(d.yy / 2))).map((d) => d.havuz).filter(Boolean));
     const l = bolumDersleri.filter((d) => okulda.has(d.id)).map((d) => d.id);
     if (l.length) return l;
   }
-  return bolumDersleri.filter((d) => !profil.sinif || d.sinif <= profil.sinif).map((d) => d.id);
+  return bolumDersleri.filter((d) => uygun(d.sinif)).map((d) => d.id);
 }
 
 /** Okul planı olan öğrencide katalog derslerinin okuldaki yarıyılı (ders kimliği → yarıyıl). Yalnızca sıralama/gruplama için. */

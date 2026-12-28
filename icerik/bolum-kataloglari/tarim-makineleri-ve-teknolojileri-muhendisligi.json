@@ -265,22 +265,7 @@
    "donem": "Bahar",
    "okul": 2,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
-    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
-    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
-    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
-    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
-    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
-    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
-    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
-    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
-    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
-    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
-   ],
+   "konuBasliklari": [],
    "kod": "TMT1208"
   },
   {
@@ -365,22 +350,7 @@
    "donem": "Güz",
    "okul": 3,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
-    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
-    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
-    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
-    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
-    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
-    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
-    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
-    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
-    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
-    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
-   ],
+   "konuBasliklari": [],
    "kod": "TMT2103"
   },
   {
@@ -586,22 +556,7 @@
    "donem": "Bahar",
    "okul": 3,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
-    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
-    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
-    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
-    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
-    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
-    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
-    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
-    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
-    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
-    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
-   ],
+   "konuBasliklari": [],
    "kod": "TMT2204"
   },
   {
@@ -711,22 +666,7 @@
    "donem": "Bahar",
    "okul": 2,
    "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
-    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
-    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
-    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
-    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
-    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
-    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
-    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
-    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
-    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
-    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
-   ],
+   "konuBasliklari": [],
    "kod": "TMT2209"
   },
   {
@@ -785,22 +725,7 @@
    "donem": "Bahar",
    "okul": 2,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
-    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
-    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
-    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
-    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
-    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
-    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
-    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
-    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
-    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
-    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
-   ],
+   "konuBasliklari": [],
    "kod": "TMT2212"
   },
   {
@@ -985,22 +910,7 @@
    "donem": "Bahar",
    "okul": 3,
    "zorunluOrani": 0.33,
-   "konuBasliklari": [
-    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
-    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
-    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
-    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
-    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
-    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
-    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
-    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
-    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
-    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
-    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
-   ],
+   "konuBasliklari": [],
    "kod": "TMT3202"
   },
   {
@@ -1105,22 +1015,7 @@
    "donem": "Bahar",
    "okul": 2,
    "zorunluOrani": 0.5,
-   "konuBasliklari": [
-    "Tarımsal mekanizasyon tanımı, yararları, tarımsal mekanizasyondaki gelişmeler",
-    "Kuvvet ve iş makinaları, tarımda enerji kullanımı",
-    "Termik motorlar (Giriş, motorların sınıflandırılması, yakıtlar ve yanma, Motor parçaları, Güç",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Tarım traktörleri, yapısı, tipleri, kuvvet ve güç analizi, traktör gücünden yararlanma",
-    "Toprak işleme, toprak işlemenin amaçları, yöntem ve ekipmanlar, birinci sınıf toprak işleme makinaları",
-    "Toprak işleme makinaları, Muhafazalı toprak işleme sistemleri, toprak işleme aletlerinin mekaniği",
-    "Ekim yöntemleri ve makinaları, Dikim ve gübreleme makinaları esasları ve perforformansları",
-    "Tarımsal Savaş Makinaları, çalışma esasları, tarla ve bahçe pülverizatörleri",
-    "Sulama makinaları, pompaj tesisleri, santrifüj pompalar, şekilli ve düz boru kayıpları ve hesaplamaları",
-    "Hasat yöntemleri ve makinaları, sınıflandırılması, kesme mekaniği ve bitki yapısı",
-    "Biçerdöverler, genel çalışma ilkeleri, biçerdöver üniteleri (Hasat, harmanlama",
-    "Pamuk, mısır, soya, ayçiçeği gibi bitkilerin hasadı, harmanlama yöntemleri ve makinaları",
-    "Bahçe bitkilerinde mekanizasyon uygulamaları, meyve hasat yöntemleri, teorik esasları"
-   ],
+   "konuBasliklari": [],
    "kod": "TMT3207"
   },
   {

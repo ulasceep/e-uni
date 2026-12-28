@@ -3,7 +3,8 @@ import Ikon from "@/components/Ikon";
 import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
-import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
+import HazirEtiketi from "@/components/HazirEtiketi";
+import { bolumDersleri, bolumGetir, hazirHaftalar } from "@/lib/depo";
 import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import { bolumIstekleri, DURUM_ADI, istekAnahtari } from "@/lib/icerikIstek";
 import IstekDugmesi from "@/components/IstekDugmesi";
@@ -26,7 +27,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
 
   const admin = adminMi(oturum);
   const [katalog, hazir, istekler, secim] = await Promise.all([
-    bolumDersleri(bolum.id), mufredatliDersIdleri(), bolumIstekleri(bolum.id, oturum.kullaniciId),
+    bolumDersleri(bolum.id), hazirHaftalar(), bolumIstekleri(bolum.id, oturum.kullaniciId),
     admin ? Promise.resolve(null) : dersSecimi(oturum.kullaniciId),
   ]);
   const donemlik = !admin && oturum.uyelik.kapsam === "secili";
@@ -113,7 +114,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
                     <span className="font-semibold">{d.ad}</span>
                   </span>
                   {hazir.has(d.id) ? (
-                    <span className="etiket shrink-0 bg-nane text-nane-koyu">Hazır</span>
+                    <HazirEtiketi {...hazir.get(d.id)!} />
                   ) : dersIstegi(d.id, d.ad) ? (
                     <span className="etiket shrink-0 bg-limon text-limon-koyu">{dersIstegi(d.id, d.ad)!.benim ? "İstedin" : `${dersIstegi(d.id, d.ad)!.destek} istek`}</span>
                   ) : adminMi(oturum) ? (

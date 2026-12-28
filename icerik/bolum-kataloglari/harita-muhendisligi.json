@@ -492,22 +492,7 @@
    "donem": "Bahar",
    "okul": 11,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İş Güvenliğine Giriş",
-    "İş Kazaları ve Meslek Hastalıkları / İş Kazaları",
-    "İş Kazaları ve Meslek Hastalıkları / Meslek Hastalıkları",
-    "Kazanın Temel Nedenleri",
-    "İş Güvenliğniin Temel İlkeleri",
-    "İş Güvenliğinin Temel İlkeleri",
-    "İş Güvenliğinin Üretime ve Verimliliğe Etkisi",
-    "İş Güvenliğinde Yöntem / Mühendislik Revizyon",
-    "İş Güvenliği Organizasyonu / İş Güvenliği Görevlileri",
-    "İş Güvenliği Organizasyonu / İş Güvenliği Hizmetlerin Yürütülmesi",
-    "İş Kazası Soruşturması / Özel ve Yasal Soruşturma",
-    "İş Kazası Soruşturması / Kusur Oranı Tespiti",
-    "İş Kazaları ve Meslek Hastalıkları Davaları",
-    "Dönem Sonu Sınavı"
-   ],
+   "konuBasliklari": [],
    "kod": "HRT2201"
   },
   {

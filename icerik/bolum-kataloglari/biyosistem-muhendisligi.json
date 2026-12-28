@@ -247,22 +247,7 @@
    "donem": "Bahar",
    "okul": 5,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İş Sağlığı ve Güvenliğinin Kavram ve Kurallarının Gelişimi",
-    "İş Sağlığı ve Güvenliğine Genel Bakış ve Güvenlik Kültürü",
-    "Dünyada ve Türkiye'de İş Sağlığı ve Güvenliği",
-    "İSG ile ilgili Ulusal ve Uluslararası Kuruluşlar ve Sözleşmeler",
-    "İş Hukuku ve Kanunlarda İSG",
-    "İş Kazaları ve Meslek Hastalıkları",
-    "İş Kazaları ve Meslek Hastalıkları",
-    "Ergonomi",
-    "Ofis ergonomisi",
-    "Kişisel koruyucu donanımlar",
-    "Sağlık güvenlik işaretleri",
-    "Laboratuvar ve atölye güvenliği",
-    "İlk yardım",
-    "İSG Etik"
-   ],
+   "konuBasliklari": [],
    "kod": "BSM1201"
   },
   {
@@ -1344,21 +1329,7 @@
    "donem": "Güz",
    "okul": 2,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Tarımsal mekanizasyonun tanımı, tarihsel gelişimi, yararları)",
-    "Türkiye’de tarımsal mekanizasyon (tarımsal yapı, tarihsel gelişimi ve düzeyi",
-    "Tarımsal üretimde mekanizasyon sistemi, Tarımda kullanılan enerji kaynakları Tarım traktörleri (teknik",
-    "Tarım traktörleri (işlevsel özellikleri)",
-    "Toprak işleme alet ve makinaları (sürüm teknikleri, pulluklar, dipkazan)",
-    "Toprak işleme alet ve makinaları (kültivatör, tırmık, merdane, toprak frezesi)",
-    "Gübre dağıtma makinaları (çiftlik, mineral)",
-    "Ekim makinaları",
-    "Hassas ve özel ekim, dikim makinaları",
-    "Sulama mekanizasyonu",
-    "Bitki koruma makinaları",
-    "Hasat-harman makinaları (kaba yem hasat makinaları)",
-    "Hasat-harman makinaları (tahıl, yumru ve özel hasat makinaları)"
-   ],
+   "konuBasliklari": [],
    "kod": "BSM3108"
   },
   {

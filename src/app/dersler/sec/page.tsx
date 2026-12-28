@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import Link from "next/link";
-import { bolumDersleri, bolumGetir, mufredatliDersIdleri } from "@/lib/depo";
+import { bolumDersleri, bolumGetir, hazirHaftalar, icerikKimligi } from "@/lib/depo";
 import { adminMi, DONEMLIK_DERS_SINIRI, profilGerekli } from "@/lib/uyelik";
 import { dersSecimi, okulDonemleri, onerilenDersIdleri } from "@/lib/okulMufredati";
 import { paketDersleriKilitli } from "@/lib/dersErisimi";
@@ -14,7 +14,7 @@ export default async function DersSecSayfasi() {
   const oturum = await profilGerekli("/dersler/sec");
   if (adminMi(oturum)) redirect("/dersler");
   const [bolum, katalog, hazir, secim, kilitli] = await Promise.all([
-    bolumGetir(oturum.profil.bolumId), bolumDersleri(oturum.profil.bolumId), mufredatliDersIdleri(), dersSecimi(oturum.kullaniciId), paketDersleriKilitli(oturum),
+    bolumGetir(oturum.profil.bolumId), bolumDersleri(oturum.profil.bolumId), hazirHaftalar(), dersSecimi(oturum.kullaniciId), paketDersleriKilitli(oturum),
   ]);
   if (!katalog.length) redirect(`/dersler/${oturum.profil.bolumId}`);
   const donemlik = oturum.uyelik.kapsam === "secili";
@@ -24,7 +24,8 @@ export default async function DersSecSayfasi() {
   const eklenebilir = kilitli && (secim?.length ?? 0) < sinir;
   // Paket seçiminde öneriler yalnızca içeriği hazır derslerden gelir (hazır olmayan ders pakete eklenemez)
   const baslangic = kilitli ? (secim ?? []) : donemlik
-    ? (secim ?? onerilenDersIdleri(oturum.profil, katalog)).filter((id) => hazir.has(id)).slice(0, sinir)
+    ? (secim ?? onerilenDersIdleri(oturum.profil, katalog, true)).filter((id) => hazir.has(id))
+      .filter((id, i, l) => l.findIndex((x) => icerikKimligi(x) === icerikKimligi(id)) === i).slice(0, sinir) // aynı içeriği açan iki ders hakkı boşa harcamasın
     : (secim ?? onerilenDersIdleri(oturum.profil, katalog));
   return (
     <div className="kapsayici max-w-3xl pb-28 pt-6 sm:pt-12">
@@ -52,7 +53,7 @@ export default async function DersSecSayfasi() {
         bolumId={oturum.profil.bolumId}
         dersler={katalog.map((d) => {
           const yy = okul.get(d.id);
-          return { id: d.id, ad: d.ad, sinif: yy ? Math.ceil(yy / 2) : d.sinif, donem: yy ? (yy % 2 ? "Güz" : "Bahar") : d.donem, hazir: hazir.has(d.id) };
+          return { id: d.id, ad: d.ad, sinif: yy ? Math.ceil(yy / 2) : d.sinif, donem: yy ? (yy % 2 ? "Güz" : "Bahar") : d.donem, hazir: hazir.get(d.id) };
         })}
         baslangic={baslangic}
         mod={kilitli && !eklenebilir ? "kilitli" : donemlik ? "donemlik" : "serbest"}

@@ -1,5 +1,25 @@
 {
-  "dersler": ["programlamaya-giris", "genetik-ve-biyomuhendislik-bilgisayar-programlama", "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-bilgisayar-programlama", "mekatronik-muhendisligi-bilgisayar-programlama-1"],
+  "dersler": [
+    "bilisim-sistemleri-muhendisligi-algoritmalar-ve-programlama-1",
+    "cevre-muhendisligi-bilgisayar-programlama-1",
+    "elektrik-elektronik-bilgisayar-programlama-1",
+    "elektrik-muhendisligi-bilgisayar-programlama",
+    "elektronik-muhendisligi-algorithms-and-programming-2",
+    "fizik-muhendisligi-bilgisayar-programlama",
+    "genetik-ve-biyomuhendislik-bilgisayar-programlama",
+    "maden-muhendisligi-bilgisayar-programlama",
+    "malzeme-bilimi-ve-muhendisligi-bilgisayar-programlama",
+    "malzeme-bilimi-ve-nanoteknoloji-muhendisligi-bilgisayar-programlama",
+    "matematik-muhendisligi-intro-to-programming-language",
+    "mekatronik-muhendisligi-bilgisayar-programlama-1",
+    "metalurji-ve-malzeme-muhendisligi-bilgisayar-programlama-1",
+    "programlamaya-giris",
+    "robotik-ve-otonom-sistemleri-muhendisligi-computer-programming-1",
+    "siber-guvenlik-muhendisligi-intr-to-sci-eng-comp",
+    "tarim-makineleri-ve-teknolojileri-muhendisligi-bilgisayar-programlama",
+    "yapay-zeka-muhendisligi-programlama-ve-hesaplama-1",
+    "yazilim-muhendisligi-programlama-dilleri"
+  ],
   "mufredat": [
     {
       "hafta": 1,

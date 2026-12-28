@@ -25,7 +25,7 @@
    "kod": "MATH151",
    "ad": "Kalkülüs I",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-1"
   },
   {
    "yy": 1,
@@ -95,7 +95,7 @@
    "kod": "MATH152",
    "ad": "Kalkülüs II",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-2"
   },
   {
    "yy": 2,

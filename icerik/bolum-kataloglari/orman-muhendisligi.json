@@ -1287,22 +1287,7 @@
    "donem": "Güz",
    "okul": 2,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "İş güvenliğinin tanımı ve tarihçesi",
-    "Devletin, işverenin ve işçinin görevleri, Hukuk kavramı ve çeşitleri",
-    "İş kazası kavramı, oluş sebepleri ve iş kazası çeşitleri",
-    "Meslek Hastalıkları kavramı, çeşitleri ve korunma yolları",
-    "Ergonomi (İşçi ve işyeri yeri koşullarının işçi sağlığına etkisi)",
-    "Çalışma alanlarında elektriksiz aletlerle çalışmalarda iş güvenliği",
-    "Çalışma alanlarında elektrikli aletlerde çalışmalarda iş güvenliği",
-    "Ş güvenliğinde Koruyucular (Makine ve Kişisel Koruyucular)",
-    "Bakım ve onarım işlerinde iş güvenlik kuralları",
-    "Çalışma hayatında etik kurallar",
-    "Kaldırma ve taşıma araçlarında iş güvenliği",
-    "Yangın, Patlama, ve doğal afetlerde güvenlik önlemleri",
-    "İlkyardım ve ilkyardım kuralları",
-    "Sağlık ve güvenlik işaretleri"
-   ],
+   "konuBasliklari": [],
    "kod": "ORM3112"
   },
   {

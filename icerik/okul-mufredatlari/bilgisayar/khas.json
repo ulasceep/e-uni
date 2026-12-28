@@ -18,7 +18,7 @@
    "kod": "FENS101",
    "ad": "Mühendislik Matematiği I",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-1"
   },
   {
    "yy": 1,
@@ -67,7 +67,7 @@
    "kod": "FENS102",
    "ad": "Mühendislik Matematiği II",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-2"
   },
   {
    "yy": 2,

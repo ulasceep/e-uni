@@ -4,6 +4,7 @@ import { sinavBitir, sinavGetir } from "@/lib/depo";
 import { sql } from "@/lib/db";
 import { EN_FAZLA_SORU, puanla, sinavSorulari } from "@/lib/sinav";
 import { defteriGuncelle } from "@/lib/yanlisDefteri";
+import type { Cevap } from "@/lib/tipler";
 import { erisimVarMi, oturumGetir } from "@/lib/uyelik";
 
 export const maxDuration = 300;
@@ -27,6 +28,10 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
 
   const gecerliIdler = new Set(sinav.soruIdleri);
   const cevaplar = sonuc.data.cevaplar.filter((c) => gecerliIdler.has(c.soruId));
+  // Süre bitip geri dönen öğrencinin tarayıcısı boş gönderebilir: eksik cevaplar sınav sırasında kaydedilen taslaktan tamamlanır
+  const [taslak] = await sql()<{ cevaplar: Record<string, Cevap> }[]>`select cevaplar from sinav_taslaklari where sinav_id = ${id}`.catch(() => []);
+  const gelen = new Set(cevaplar.map((c) => c.soruId));
+  for (const c of Object.values(taslak?.cevaplar ?? {})) if (gecerliIdler.has(c.soruId) && !gelen.has(c.soruId)) cevaplar.push(c);
   const { sonuclar, not } = await puanla(sinav, cevaplar, erisimVarMi(oturum));
   const bitirildi = await sinavBitir(id, { cevaplar, sonuclar, gecTeslimToleransMs: 2 * 60_000, ekNot: not });
   // Teslim edilen sınavın taslağı silinir (tablo yoksa önemsiz)

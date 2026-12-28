@@ -1,5 +1,5 @@
 import "server-only";
-import { bolumGetir, dersSorulari, mufredatGetir, tumBolumler, tumDersler } from "./depo";
+import { bolumGetir, dersSorulari, mufredatGetir, mufredatliDersIdleri, tumBolumler, tumDersler } from "./depo";
 import { alanlar } from "./katalog";
 import type { Bolum, Ders } from "./tipler";
 
@@ -38,11 +38,11 @@ export async function rehberDers(bolumId: string, dersId: string) {
 }
 
 export async function rehberAdresleri(): Promise<string[]> {
-  const [gruplar, dersler] = await Promise.all([rehberBolumleri(), tumDersler()]);
+  const [gruplar, dersler, hazir] = await Promise.all([rehberBolumleri(), tumDersler(), mufredatliDersIdleri()]);
   const bolumler = new Set(gruplar.flatMap((g) => g.bolumler.map((b) => b.id)));
   return [
     "/rehber",
     ...[...bolumler].map((b) => `/rehber/${b}`),
-    ...dersler.filter((d) => bolumler.has(d.bolumId)).map((d) => `/rehber/${d.bolumId}/${d.id}`),
+    ...dersler.filter((d) => bolumler.has(d.bolumId) && hazir.has(d.id)).map((d) => `/rehber/${d.bolumId}/${d.id}`),
   ];
 }

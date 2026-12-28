@@ -32,14 +32,14 @@
    "kod": "FLB2-1101",
    "ad": "Fizik Laboratuarı I",
    "tur": "Z",
-   "havuz": "bilgisayar-fizik-1"
+   "havuz": null
   },
   {
    "yy": 1,
    "kod": "FZK2-1101",
    "ad": "Fizik I",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-fizik-1"
   },
   {
    "yy": 1,
@@ -88,14 +88,14 @@
    "kod": "FLB2-1202",
    "ad": "Fizik Laboratuarı II",
    "tur": "Z",
-   "havuz": "bilgisayar-fizik-2"
+   "havuz": null
   },
   {
    "yy": 2,
    "kod": "FZK2-1202",
    "ad": "Fizik II",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-fizik-2"
   },
   {
    "yy": 2,

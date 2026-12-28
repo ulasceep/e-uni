@@ -53,7 +53,7 @@
    "kod": "MATH1001",
    "ad": "Diferansiyel ve Integral Hesap I",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-1"
   },
   {
    "yy": 1,
@@ -102,7 +102,7 @@
    "kod": "MATH1002",
    "ad": "Diferansiyel ve Integral Hesap II",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-2"
   },
   {
    "yy": 2,

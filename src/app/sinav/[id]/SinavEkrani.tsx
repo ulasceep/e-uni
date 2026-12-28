@@ -126,7 +126,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
     } catch (e) {
       gonderildi.current = false;
       setGonderiliyor(false);
-      setHata(`${(e as Error).message} Tekrar dene.`);
+      setHata(e instanceof TypeError ? "İnternet bağlantın yok; cevapların bu cihazda duruyor. Bağlanınca tekrar dene." : `${(e as Error).message} Tekrar dene.`);
     }
   }, [cevaplar, depoAnahtari, router, sinavId]);
 
@@ -138,7 +138,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
     const tik = () => {
       const k = hedef - (Date.now() + kayma.current);
       setKalan(k);
-      if (k <= 0) teslimRef.current();
+      if (k <= 0 && hazir.current) teslimRef.current(); // kayıtlı cevaplar yüklenmeden teslim edilmez
     };
     tik();
     const z = setInterval(tik, 1000);
@@ -188,7 +188,7 @@ export default function SinavEkrani({ sinavId, dersAdi, bitis, sunucuZamani, sor
       {hata && <p role="alert" className="mb-4 rounded-2xl bg-pembe px-4 py-2.5 text-sm text-pembe-koyu">{hata}</p>}
 
       <div className="grid gap-6 lg:grid-cols-[1fr_260px]">
-        <section className="kart">
+        <section className="kart min-w-0">
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="etiket bg-mavi-100 text-mavi-700">Soru {aktif + 1} / {sorular.length}</span>
             <span className="etiket bg-mavi-50 text-slate-600">{TIP_AD[soru.tip]}</span>

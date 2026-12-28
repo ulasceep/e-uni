@@ -391,21 +391,7 @@
    "donem": "Bahar",
    "okul": 2,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Kimya ve madde, kimyanın amacı, bilimsel yöntem, maddenin özellikleri ve sınıflandırılması, maddenin ölçümü",
-    "Atomun yapısı, kimyada ilk buluşlar ve atom kuramı, elektronlar ve atom fiziğinde diğer buluşlar",
-    "Periyodik sistem ve enerji seviyeleri, periyodik çizelgeye giriş,periyodik özellikler",
-    "Kimyasal bağlar, Lewis kuramı, kovalent bağlanma, polar kovalent bağlar, Lewis yapılarının yazılması",
-    "Sembol, formül ve denklemler sembollerin gösterilmesi, formüllerin yazılması ve bulunması",
-    "Stokiyometri, kimyasal tepkimeler ve kimyasal eşitlikler, kimyasal eşitlik ve stokiyometri",
-    "Problem çözümleri",
-    "Gazlar ve gaz kanunları, gazların özellikleri",
-    "Örnek Problem Çözümleri",
-    "Sıvılar, Moleküller arası kuvvetler ve sıvıların bazı özellikleri, sıvıların buharlaşması",
-    "Örnek Problem Çözümleri",
-    "Katılar, kristal yapıları, yoğunluk, X-ışınları",
-    "Örnek Problem Çözümleri"
-   ],
+   "konuBasliklari": [],
    "kod": "MLZ1201"
   },
   {
@@ -659,22 +645,7 @@
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Fizik ve Ölçüm",
-    "Tek Boyutta Hareket",
-    "Vektörler, İki ve Üç Boyutta Hareket",
-    "İki ve Üç Boyutta Hareket",
-    "Hareket Kanunları",
-    "Dairesel Hareket ve Newton Kanunlarının Diğer Uygulamaları",
-    "Yerçekimi ve Newton Sentezi",
-    "İş ve Enerji",
-    "Enerjinin Korunumu",
-    "Doğrusal Momentum ve Çarpışmalar",
-    "Katı Bir Nesnenin Sabit Bir Eksen Etrafında Dönmesi",
-    "Açısal Momentum",
-    "Açısal Momentum Korunumu",
-    "Denge"
-   ],
+   "konuBasliklari": [],
    "kod": "MLZ1212"
   },
   {

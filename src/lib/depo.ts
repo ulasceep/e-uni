@@ -122,25 +122,37 @@ export async function mufredatKaynaklari(): Promise<Map<string, string>> {
   return harita;
 }
 
+const SATIS_ICIN_DERS = 8;
+
 /** En az bir dersinin müfredatı yayında olan bölümler ("içerik hazır") */
 export async function hazirBolumIdleri(): Promise<Set<string>> {
   const [dersler, hazir] = await Promise.all([tumDersler(), mufredatliDersIdleri()]);
   return new Set(dersler.filter((d) => hazir.has(d.id)).map((d) => d.bolumId));
 }
 
-/** Tamamı hazır dersler: müfredattaki her haftada en az bir aktif soru var (kısmi yayımlanan dersler hariç) */
-export async function tamDersIdleri(): Promise<Set<string>> {
-  const satirlar = await onbellekli("tamDersler", () => sql()<{ ders_id: string }[]>`
-    select m.ders_id from mufredatlar m
-    where jsonb_array_length(m.haftalar) > 0
-      and (select count(distinct s.hafta) from sorular s where s.ders_id = m.ders_id and s.aktif) >= jsonb_array_length(m.haftalar)`);
-  return derslereAc(satirlar.map((s) => s.ders_id));
+/** Müfredatı yayında olan derslerin kaç haftası hazır (haftada en az bir aktif soru varsa hazır sayılır) */
+export async function hazirHaftalar(): Promise<Map<string, { hazir: number; toplam: number }>> {
+  const satirlar = await onbellekli("hazirHaftalar", () => sql()<{ ders_id: string; hazir: number; toplam: number }[]>`
+    select m.ders_id, jsonb_array_length(m.haftalar)::int as toplam,
+      (select count(distinct s.hafta) from sorular s where s.ders_id = m.ders_id and s.aktif)::int as hazir
+    from mufredatlar m where jsonb_array_length(m.haftalar) > 0`);
+  return new Map(satirlar.flatMap((s) => [...derslereAc([s.ders_id])].map((d) => [d, { hazir: s.hazir, toplam: s.toplam }] as const)));
 }
 
-/** Satışa hazır bölümler: en az bir dersi baştan sona hazır olanlar */
+/** Bölümlerde baştan sona hazır ders sayısı; aynı içeriği açan iki ders bir sayılır */
+export async function hazirDersSayilari(): Promise<Map<string, number>> {
+  const [dersler, haftalar] = await Promise.all([tumDersler(), hazirHaftalar()]);
+  const icerikler = new Map<string, Set<string>>();
+  for (const d of dersler) {
+    const h = haftalar.get(d.id);
+    if (h && h.hazir >= h.toplam) icerikler.set(d.bolumId, (icerikler.get(d.bolumId) ?? new Set()).add(icerikKimligi(d.id)));
+  }
+  return new Map([...icerikler].map(([b, s]) => [b, s.size]));
+}
+
+/** Satışa hazır bölümler: dönemlik paketi (8 ders) dolduracak kadar hazır dersi olanlar */
 export async function satisaHazirBolumIdleri(): Promise<Set<string>> {
-  const [dersler, tam] = await Promise.all([tumDersler(), tamDersIdleri()]);
-  return new Set(dersler.filter((d) => tam.has(d.id)).map((d) => d.bolumId));
+  return new Set([...(await hazirDersSayilari())].filter(([, n]) => n >= SATIS_ICIN_DERS).map(([b]) => b));
 }
 
 export async function mufredatliDersIdleri(): Promise<Set<string>> {
@@ -154,7 +166,7 @@ export async function mufredatKaydet(m: Mufredat): Promise<void> {
     insert into mufredatlar (ders_id, haftalar, kaynak, olusturulma)
     values (${m.dersId}, ${db.json(m.haftalar)}, ${m.kaynak}, ${m.olusturulma}::timestamptz)
     on conflict (ders_id) do update set haftalar = excluded.haftalar, kaynak = excluded.kaynak, olusturulma = excluded.olusturulma`;
-  onbellekTemizle(`mufredat:${m.dersId}`, "mufredatli", "tamDersler");
+  onbellekTemizle(`mufredat:${m.dersId}`, "mufredatli", "hazirHaftalar");
 }
 
 // ---- Soru havuzu ----
@@ -195,7 +207,7 @@ export async function sorulariEkle(yeni: Soru[]): Promise<void> {
         values (${s.id}, ${s.dersId}, ${s.hafta}, ${s.zorluk}, ${s.tip}, ${s.metin}, ${s.siklar}::text[], ${s.dogru}, ${s.ornekCevap}, ${s.aciklama}, ${s.kaynak})`;
     }
   });
-  onbellekTemizle(...new Set(yeni.map((s) => `soruSayisi:${s.dersId}`)), "tamDersler");
+  onbellekTemizle(...new Set(yeni.map((s) => `soruSayisi:${s.dersId}`)), "hazirHaftalar");
 }
 
 // ---- Sınavlar ----

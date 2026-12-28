@@ -11,7 +11,7 @@
    "kod": "MATH151",
    "ad": "Diferansiyel ve İntegral Matematik I",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-1"
   },
   {
    "yy": 1,
@@ -60,7 +60,7 @@
    "kod": "MATH152",
    "ad": "Diferansiyel ve İntegral Matematik II",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-2"
   },
   {
    "yy": 2,

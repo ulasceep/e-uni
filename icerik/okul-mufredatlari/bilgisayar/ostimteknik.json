@@ -32,7 +32,7 @@
    "kod": "FZK 121",
    "ad": "Mühendislik Fiziği I",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-fizik-1"
   },
   {
    "yy": 1,
@@ -46,7 +46,7 @@
    "kod": "MAT 121",
    "ad": "Mühendislik Matematiği I",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-1"
   },
   {
    "yy": 1,
@@ -81,7 +81,7 @@
    "kod": "FZK 122",
    "ad": "Mühendislik Fiziği II",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-fizik-2"
   },
   {
    "yy": 2,
@@ -116,7 +116,7 @@
    "kod": "MAT 122",
    "ad": "Mühendislik Matematiği II",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-matematik-2"
   },
   {
    "yy": 2,

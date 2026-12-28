@@ -316,22 +316,7 @@
    "donem": "Bahar",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Fizik ve Ölçüm",
-    "Tek Boyutta Hareket",
-    "Vektörler, İki ve Üç Boyutta Hareket",
-    "İki ve Üç Boyutta Hareket",
-    "Hareket Kanunları",
-    "Dairesel Hareket ve Newton Kanunlarının Diğer Uygulamaları",
-    "Yerçekimi ve Newton Sentezi",
-    "İş ve Enerji",
-    "Enerjinin Korunumu",
-    "Doğrusal Momentum ve Çarpışmalar",
-    "Katı Bir Nesnenin Sabit Bir Eksen Etrafında Dönmesi",
-    "Açısal Momentum",
-    "Açısal Momentum Korunumu",
-    "Denge"
-   ],
+   "konuBasliklari": [],
    "kod": "YZK1206"
   },
   {

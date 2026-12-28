@@ -160,22 +160,7 @@
    "donem": "Güz",
    "okul": 1,
    "zorunluOrani": 1.0,
-   "konuBasliklari": [
-    "Belirsiz integral kavramı ve uygulamaları",
-    "İntegral alma yöntemleri ve uygulamaları",
-    "Belirli integral kavramı ve uygulamaları",
-    "İntegrallerin türevi ve ortalama değer teoremleri",
-    "Alan hesabı, iki eğri arasında kalan alanın hesabı",
-    "Hacim hesabı, eğri uzunluğu hesabı",
-    "Dönel yüzeylerin alanı, moment ve ağırlık merkezi, bazı limitlerin integral yardımıyla hesabı",
-    "Genelleştirilmiş integraller ve uygulamaları",
-    "Diziler, dizilerin yakınsaklığı Newton yöntemi",
-    "Seriler, pozitif terimli seriler için yakınsaklık testleri",
-    "Alterne seriler, mutlak ve şartlı yakınsaklık",
-    "Kuvvet serileri, Taylor serileri, Fourier serileri",
-    "Çok değişkenli fonksiyonlar, kısmi türevler",
-    "Çok katlı integraller"
-   ],
+   "konuBasliklari": [],
    "kod": "JFM1106"
   },
   {

@@ -14,6 +14,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { bolum, ders } = await params;
   const r = await rehberDers(bolum, ders);
   if (!r) return { title: "Ders bulunamadı · e-üni", robots: { index: false } };
+  if (!r.mufredat) return { title: `${r.ders.ad} (${r.ders.kod}) · ${r.bolum.ad} · e-üni`, robots: { index: false } };
   const baslik = `${r.ders.ad} (${r.ders.kod}) konu başlıkları ve örnek sorular · ${r.bolum.ad}`;
   return {
     title: `${baslik} · e-üni`,
@@ -44,12 +45,12 @@ export default async function RehberDers({ params }: P) {
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_320px]">
         <div className="space-y-8">
-          <section className="kart">
+          {r.ders.konuBasliklari.length > 0 && <section className="kart">
             <h2 className="baslik text-xl">Konu başlıkları</h2>
             <ul className="mt-3 flex flex-wrap gap-2">
               {r.ders.konuBasliklari.map((k) => <li key={k} className="rounded-full bg-mavi-100 px-3 py-1 text-sm text-mavi-800">{k}</li>)}
             </ul>
-          </section>
+          </section>}
 
           {r.mufredat && (
             <section className="kart">
@@ -91,15 +92,15 @@ export default async function RehberDers({ params }: P) {
         </div>
         <aside className="lg:sticky lg:top-24 lg:self-start">
           <div className="kart">
-            <p className="text-lg font-bold">Bu derse hazırlan</p>
-            <ul className="mt-3 space-y-1.5 text-sm text-slate-600">
+            <p className="text-lg font-bold">{r.mufredat ? "Bu derse hazırlan" : "Bu ders hazırlanıyor"}</p>
+            {r.mufredat && <ul className="mt-3 space-y-1.5 text-sm text-slate-600">
               <li>✓ Hafta hafta konu anlatımı</li>
               <li>✓ Süreli örnek vize ve final</li>
               <li>✓ Yanlış defteri ve çalışma planı</li>
               <li>✓ Okulundaki öğrencilerle Kampüs</li>
-            </ul>
+            </ul>}
             <Link href={hedef} className="btn-ana mt-5 w-full">{hedef === "/kayit" ? "Ücretsiz dene →" : "Derse git →"}</Link>
-            <p className="mt-2 text-center text-xs text-slate-500">1. hafta testleri ücretsiz</p>
+            {r.mufredat && <p className="mt-2 text-center text-xs text-slate-500">1. hafta testleri ücretsiz</p>}
           </div>
         </aside>
       </div>

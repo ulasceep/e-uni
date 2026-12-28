@@ -2,6 +2,7 @@
 // Kullanım: node scripts/test/sahte-servisler.mjs  (DATABASE_URL gerekli)
 import http from "node:http";
 import { createHash, createHmac, randomUUID } from "node:crypto";
+import bcrypt from "bcryptjs";
 import postgres from "postgres";
 
 const sql = postgres(process.env.DATABASE_URL ?? "postgres://postgres:postgres@localhost:5432/euni");
@@ -54,7 +55,7 @@ http.createServer(async (req, res) => {
       const tur = url.searchParams.get("grant_type");
       if (tur === "password") {
         const [u] = await sql`select * from auth.users where email = ${veri.email}`;
-        if (!u || u.encrypted_password !== sifreOzet(veri.password)) return hata(res, 400, "invalid_credentials", "Invalid login credentials");
+        if (!u || !(u.encrypted_password.startsWith("$2") ? bcrypt.compareSync(veri.password, u.encrypted_password) : u.encrypted_password === sifreOzet(veri.password))) return hata(res, 400, "invalid_credentials", "Invalid login credentials");
         if (!u.email_confirmed_at) return hata(res, 400, "email_not_confirmed", "Email not confirmed");
         return json(res, 200, await oturum(u, req));
       }

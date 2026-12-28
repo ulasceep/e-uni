@@ -53,14 +53,14 @@
    "kod": "19111",
    "ad": "Fizik Laboratuvar I",
    "tur": "Z",
-   "havuz": "bilgisayar-fizik-1"
+   "havuz": null
   },
   {
    "yy": 1,
    "kod": "20103",
    "ad": "Fizik I",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-fizik-1"
   },
   {
    "yy": 2,
@@ -109,14 +109,14 @@
    "kod": "19112",
    "ad": "Fizik Laborutuvar II",
    "tur": "Z",
-   "havuz": "bilgisayar-fizik-2"
+   "havuz": null
   },
   {
    "yy": 2,
    "kod": "20104",
    "ad": "Fizik II",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-fizik-2"
   },
   {
    "yy": 3,

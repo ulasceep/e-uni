@@ -2,7 +2,7 @@ import { redirect } from "next/navigation";
 import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { bolumGetir } from "@/lib/depo";
+import { bolumGetir, hazirDersSayilari } from "@/lib/depo";
 import { satisAcikMi, SATIS_KAPALI_MESAJI } from "@/lib/satis";
 import { paketGetir, satista, TUR_ADI } from "@/lib/paketler";
 import { kimlikVarMi } from "@/lib/kimlik";
@@ -45,6 +45,7 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
           <dl className="mt-3 space-y-1.5 text-sm">
             <div className="flex justify-between gap-2"><dt className="text-slate-500">Paket</dt><dd className="text-right font-semibold">{p.ad}</dd></div>
             {!ekTur && <div className="flex justify-between gap-2"><dt className="text-slate-500">Bölüm</dt><dd className="text-right font-semibold">{bolum?.ad}</dd></div>}
+            {!ekTur && bolum && <div className="flex justify-between gap-2"><dt className="text-slate-500">Şu an hazır</dt><dd className="font-semibold">{(await hazirDersSayilari()).get(bolum.id) ?? 0} ders</dd></div>}
             <div className="flex justify-between gap-2"><dt className="text-slate-500">Süre</dt><dd className="font-semibold">{p.gun} gün</dd></div>
           </dl>
           <div className="mt-4 flex items-end justify-between border-t border-mavi-100 pt-4">

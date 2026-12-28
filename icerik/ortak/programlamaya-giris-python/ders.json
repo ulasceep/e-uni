@@ -1,5 +1,23 @@
 {
-  "dersler": ["programlamaya-giris-python", "elektrik-muhendisligi-algoritmalar-ve-programlama", "gemi-insaati-ve-gemi-makineleri-muhendisligi-bilgisayar-programlama", "gida-muhendisligi-bilgisayar-programlama", "harita-muhendisligi-programlama-1", "malzeme-bilimi-ve-muhendisligi-programlama-1", "biyomedikal-muhendisligi-bilgisayar-programlama-1", "cevher-hazirlama-muhendisligi-introduction-to-prog-language", "fizik-muhendisligi-introduction-to-prog-language", "gemi-ve-deniz-teknolojisi-muhendisligi-introduction-to-prog-language", "iklim-bilimi-ve-meteoroloji-muhendisligi-introduction-to-prog-language", "isletme-muhendisligi-introduction-to-prog-language", "meteoroloji-muhendisligi-introduction-to-prog-language", "petrol-ve-dogalgaz-muhendisligi-muhendisler-icin-python-ile-programlama"],
+  "dersler": [
+    "bilisim-sistemleri-muhendisligi-algoritmalar-ve-programlama-2",
+    "biyomedikal-muhendisligi-bilgisayar-programlama-1",
+    "cevher-hazirlama-muhendisligi-introduction-to-prog-language",
+    "elektrik-elektronik-bilgisayar-programlama-2",
+    "elektrik-muhendisligi-algoritmalar-ve-programlama",
+    "fizik-muhendisligi-introduction-to-prog-language",
+    "gemi-insaati-ve-gemi-makineleri-muhendisligi-bilgisayar-programlama",
+    "gemi-ve-deniz-teknolojisi-muhendisligi-introduction-to-prog-language",
+    "genetik-ve-biyomuhendislik-biyomuhendislikte-programlama",
+    "gida-muhendisligi-bilgisayar-programlama",
+    "harita-muhendisligi-programlama-1",
+    "iklim-bilimi-ve-meteoroloji-muhendisligi-introduction-to-prog-language",
+    "isletme-muhendisligi-introduction-to-prog-language",
+    "malzeme-bilimi-ve-muhendisligi-programlama-1",
+    "meteoroloji-muhendisligi-introduction-to-prog-language",
+    "petrol-ve-dogalgaz-muhendisligi-muhendisler-icin-python-ile-programlama",
+    "programlamaya-giris-python"
+  ],
   "mufredat": [
     {
       "hafta": 1,

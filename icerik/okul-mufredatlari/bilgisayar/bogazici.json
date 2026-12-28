@@ -18,7 +18,7 @@
    "kod": "PHYS121",
    "ad": "Introductory Mechanics & Thermodynamics",
    "tur": "Z",
-   "havuz": null
+   "havuz": "bilgisayar-fizik-1"
   },
   {
    "yy": 1,
@@ -53,7 +53,7 @@
    "kod": "PHYS201",
    "ad": "Physics III",
    "tur": "Z",
-   "havuz": "bilgisayar-fizik-1"
+   "havuz": null
   },
   {
    "yy": 2,

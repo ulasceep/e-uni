@@ -3,6 +3,7 @@
     "adli-bilisim-muhendisligi-fizik-2",
     "agac-isleri-endustri-muhendisligi-fizik-2",
     "agac-isleri-endustri-muhendisligi-genel-fizik-2",
+    "bilgisayar-fizik-2",
     "bilisim-sistemleri-muhendisligi-fizik-2",
     "bilisim-sistemleri-muhendisligi-genel-fizik-2",
     "biyomedikal-muhendisligi-fizik-2",
@@ -55,6 +56,7 @@
     "nanoteknoloji-muhendisligi-fizik-2",
     "nanoteknoloji-muhendisligi-genel-fizik-2",
     "nukleer-enerji-muhendisligi-fizik-2",
+    "optik-ve-akustik-muhendisligi-electricity-and-magnetism",
     "otomotiv-muhendisligi-fizik-2",
     "petrol-ve-dogalgaz-muhendisligi-fizik-2",
     "polimer-malzeme-muhendisligi-fizik-2",
@@ -67,8 +69,7 @@
     "uzay-muhendisligi-fizik-2",
     "yapay-zeka-muhendisligi-fizik-2",
     "yapay-zeka-ve-veri-muhendisligi-fizik-2",
-    "yazilim-muhendisligi-fizik-2",
-    "bilgisayar-fizik-2"
+    "yazilim-muhendisligi-fizik-2"
   ],
   "mufredat": [
     {

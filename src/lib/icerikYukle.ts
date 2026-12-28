@@ -161,8 +161,17 @@ async function klasoruYaz(klasorAdi: string, bas: number) {
  * Yapay zekayla üretilmiş içerik (kaynak = 'ai') etkilenmez.
  */
 export async function eskiIcerigiKaldir(): Promise<{ mufredat: number; soru: number; dersler: string[] }> {
-  const { hazir } = await hazirDersleriListele();
+  const { hazir, atlanan } = await hazirDersleriListele();
   const korunacak = hazir.flatMap((h) => (h.icerikId ? [h.icerikId] : h.dersler));
+  // Klasörü duran ama şu an yüklenemeyen (hatalı, yarım) ders kaldırılmış sayılmaz: yayındaki hâli korunur
+  const klasorler = dersKlasorleri(kok());
+  for (const a of atlanan) {
+    const d = dersOku(klasorler.find((k) => path.basename(k) === a.klasor)!);
+    const kimlikler = d.icerikId ? [d.icerikId as string] : (d.dersler as string[]);
+    if (!kimlikler.length) return { mufredat: 0, soru: 0, dersler: [] }; // hangi ders olduğu okunamıyor
+    korunacak.push(...kimlikler);
+  }
+  if (!hazir.length) return { mufredat: 0, soru: 0, dersler: [] };
   const db = sql();
   try {
     return await db.begin(async (tx) => {
@@ -170,6 +179,8 @@ export async function eskiIcerigiKaldir(): Promise<{ mufredat: number; soru: num
         delete from mufredatlar where kaynak = 'editor' and not (ders_id = any(${korunacak}::text[])) returning ders_id`;
       const s = await tx`
         update sorular set aktif = false where kaynak = 'editor' and aktif and not (ders_id = any(${korunacak}::text[]))`;
+      // Ders ileride geri gelirse yeniden yüklensin
+      await tx`delete from icerik_eslesme where not (klasor = any(${klasorler.map((k) => path.basename(k))}::text[]))`;
       return { mufredat: m.length, soru: s.count, dersler: m.map((x) => x.ders_id) };
     });
   } finally {
