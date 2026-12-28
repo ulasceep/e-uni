@@ -1,10 +1,10 @@
 /** Etkileşimli araçların haftalardaki yeri: ders içeriği → hafta → araç. `bolum`: aracın anlattığı ## başlığında geçen sözcük (scripts/test/arac.mjs notta arar). */
-export type AracTuru = "devre" | "matematik" | "istatistik" | "kuvvet" | "fizik" | "madde" | "yapi" | "kod" | "saglik" | "sekil" | "resim" | "ekonomi";
+export type AracTuru = "devre" | "matematik" | "istatistik" | "kuvvet" | "fizik" | "madde" | "yapi" | "kod" | "saglik" | "sekil" | "resim" | "ekonomi" | "biyomekanik" | "kinezyoloji";
 export type AracYeri = { tur: AracTuru; anahtar: string; ad: string; bolum: string };
 
 const devre = (anahtar: string, bolum: string): AracYeri => ({ tur: "devre", anahtar, ad: "Devre masası", bolum });
 const deney = (tur: AracTuru) => (anahtar: string, ad: string, bolum: string): AracYeri => ({ tur, anahtar, ad, bolum });
-const mat = deney("matematik"), ist = deney("istatistik"), kuv = deney("kuvvet"), fiz = deney("fizik"), mad = deney("madde"), vy = deney("yapi"), kod = deney("kod"), sag = deney("saglik"), sek = deney("sekil");
+const mat = deney("matematik"), ist = deney("istatistik"), kuv = deney("kuvvet"), fiz = deney("fizik"), mad = deney("madde"), vy = deney("yapi"), kod = deney("kod"), sag = deney("saglik"), sek = deney("sekil"), biy = deney("biyomekanik"), kin = deney("kinezyoloji");
 
 export const ARAC_YERLERI: Record<string, Record<number, AracYeri | AracYeri[]>> = {
   "ortak-ayrik-matematik": { 1: devre("ayrik-matematik:1", "Mantıksal denklik") },
@@ -212,5 +212,21 @@ export const ARAC_YERLERI: Record<string, Record<number, AracYeri | AracYeri[]>>
     8: sag("bes/bki", "BKİ hesapla", "2. Antropometrik ölçütler"),
     12: sag("bes/kh", "Karbonhidratı say", "3. Karbonhidrat Miktarı"),
     13: sag("bes/tuz", "Tuzu say", "2. Sodyum ve Tuz"),
+  },
+  "ortak-biyomekanik-ve-kinezyoloji": {
+    1: biy("biy/duzlem", "Hareketi düzlemine yerleştir", "Düzlemler ve eksenler"),
+    2: biy("biy/moment", "Momenti değiştir", "moment kolu"),
+    3: biy("biy/kaldirac", "Kaldıracı kur", "kaldıraç"),
+    4: biy("biy/doku", "Tendonu ger", "Gerilme-gerinim"),
+    5: [biy("biy/kayma", "Yuvarla ve kaydır", "Konveks-konkav"), sek("sek/eklem", "Eklemin parçalarını bul", "Sinovyal")],
+    6: [biy("biy/kas", "Kasın en güçlü olduğu yer", "Uzunluk-gerilim"), sek("sek/kas-on", "Ön yüzdeki kasları bul", "rolleri"), sek("sek/kas-arka", "Arka yüzdeki kasları bul", "rolleri")],
+    7: kin("kin/ritim", "Kolu kaldır", "Skapulohumeral ritim"),
+    8: kin("kin/dirsek", "Eli ağza götür", "Fonksiyonel hareket"),
+    9: [kin("kin/tenodez", "Tenodezle kavra", "Tenodez"), sek("sek/el", "El kemiklerini bul", "kemikleri")],
+    10: kin("kin/kavrama", "Doğru kavramayı seç", "kavrama"),
+    11: kin("kin/bel", "Yükü kaldır", "Bele binen yük"),
+    12: kin("kin/baston", "Bastonu doğru ele ver", "Baston"),
+    13: [kin("kin/denge", "Dengede tut", "Destek yüzeyi"), sek("sek/ayak", "Ayak kemiklerini bul", "eklem")],
+    14: kin("kin/yuruyus", "Adım adım yürü", "Yürüyüş döngüsü"),
   },
 };

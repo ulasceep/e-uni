@@ -56,6 +56,7 @@ const BENZER: [ad: RegExp, kaynak: string, haric?: RegExp][] = [
   [/reaksiyon muh/, "genel-kimya:14 biyokimya:5"],
   [/biyokimya|biochem/, "biyokimya"],
   [/fizyoloji/, "fizyoloji", /bitki|agac|fizyolojik|hasat|balik|bocek/],
+  [/biyomekani|kinezyoloji/, "biyomekanik-ve-kinezyoloji"],
   [/anatomi/, "anatomi", /odun|agac|bitki|balik/],
   [/mikrobiyoloji/, "mikrobiyoloji-parazitoloji"],
   [/^((genel|tibbi) )?(biyoloji|biology)( i| ii)?$|hucre biyoloji|molekuler biyoloji|cell biology/, "histoloji mikrobiyoloji-parazitoloji:3 fizyoloji:3 biyokimya:5"],

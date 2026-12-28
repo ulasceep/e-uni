@@ -1,7 +1,8 @@
 // İçerik denetimi: gösterimi ya da soruyu bozan yazım hatalarını bulur. Kullanım: npm run icerik:denetle [dosya…]
 // 1) {{neden}} sayısı adım sayısını tutmuyor (açıklamalar ekranda görünmez)  2) adımlı çözümde açıklama yok
 // 3) yıldızı ekranda kalan ya da kodu italiğe çevrilen satır  4) sütun sayısı tutmayan tablo satırı  5) verisini önceki sorudan alan soru
-import { globSync, readFileSync } from "node:fs";
+// 6) ```sekil: dosya yok, ölçüsü tutmuyor, anlatımı yok ya da yazısı telefonda okunmayacak kadar küçük
+import { existsSync, globSync, readFileSync } from "node:fs";
 import { adimliCoz, isaretle, nedenAyir } from "../../src/lib/formul.ts";
 import { birimler } from "./adimli.mjs";
 
@@ -9,10 +10,23 @@ const dosyalar = process.argv.length > 2 ? process.argv.slice(2) : globSync("ice
 let n = 0;
 const bildir = (f, satir, ne) => { n++; console.log(`${f}:${satir} ${ne}`); };
 const sutun = (s) => s.trim().replace(/^\||\|$/g, "").split(/(?<!\\)\|/).length;
+function sekilDenetle(f, i, s, satirlar) {
+  const m = s.trim().match(/^```sekil\s+(\S+)\s+(\d+)x(\d+)\s*\|\s*(.+)$/);
+  if (!m) return bildir(f, i + 1, "```sekil satırı `dosya 600x400 | alt yazı` biçiminde değil");
+  const yol = `public/sekil/not/${m[1]}`, alt = satirlar[i + 1] ?? "";
+  if (!existsSync(yol)) return bildir(f, i + 1, `görsel yok: ${yol}`);
+  if (alt.startsWith("kaynak:") || alt.startsWith("```") || alt.length < 30) bildir(f, i + 1, "görselin anlatımı (ekran okuyucu metni) yok ya da çok kısa");
+  if (!yol.endsWith(".svg")) return;
+  const svg = readFileSync(yol, "utf8"), v = svg.match(/viewBox="0 0 (\d+) (\d+)"/);
+  if (!v || v[1] !== m[2] || v[2] !== m[3]) bildir(f, i + 1, `${yol}: viewBox ölçüsü ${m[2]}x${m[3]} değil`);
+  const kucuk = [...svg.matchAll(/font-size[:=]\s*"?([\d.]+)/g)].filter((x) => +x[1] < 0.03 * +m[2]);
+  if (kucuk.length) bildir(f, i + 1, `${yol}: ${kucuk.length} yazı telefonda okunmaz (en az ${Math.ceil(0.03 * +m[2])})`);
+}
 for (const f of dosyalar) {
   const metin = readFileSync(f, "utf8"), satirlar = metin.split("\n");
   let kod = false, baslik = 0;
   satirlar.forEach((s, i) => {
+    if (s.trim().startsWith("```sekil")) sekilDenetle(f, i, s, satirlar);
     if (s.trim().startsWith("```")) { kod = !kod; return; }
     if (kod) return;
     if (!s.trim().startsWith("|")) baslik = 0;

@@ -15,6 +15,8 @@ import { MADDE } from "../../src/lib/arac/deneyler/madde.ts";
 import { SAGLIK } from "../../src/lib/arac/deneyler/saglik.ts";
 import { RESIM, kenarlar } from "../../src/lib/arac/deneyler/resim.ts";
 import { EKONOMI } from "../../src/lib/arac/deneyler/ekonomi.ts";
+import { BIYOMEKANIK } from "../../src/lib/arac/deneyler/biyomekanik.ts";
+import { KINEZYOLOJI } from "../../src/lib/arac/deneyler/kinezyoloji.ts";
 import { dersUygulamalari } from "../../src/lib/arac/uygulamalar.ts";
 import { SEKILLER } from "../../src/lib/arac/sekiller.ts";
 import { DOGRUSAL } from "../../src/lib/arac/yapilar/dogrusal.ts";
@@ -58,7 +60,7 @@ for (const [anahtar, liste] of Object.entries(DEVRE_GOREVLERI)) for (const g of 
 }
 
 // ---- Deney masası ----
-const DENEYLER = { matematik: MATEMATIK, istatistik: ISTATISTIK, kuvvet: KUVVET, fizik: FIZIK, madde: MADDE, saglik: SAGLIK, resim: RESIM, ekonomi: EKONOMI };
+const DENEYLER = { matematik: MATEMATIK, istatistik: ISTATISTIK, kuvvet: KUVVET, fizik: FIZIK, madde: MADDE, saglik: SAGLIK, resim: RESIM, ekonomi: EKONOMI, biyomekanik: BIYOMEKANIK, kinezyoloji: KINEZYOLOJI };
 for (const [tur, liste] of Object.entries(DENEYLER)) for (const [anahtar, deney] of Object.entries(liste)) for (const g of deney.gorevler) {
   gorev++;
   const ad = `${tur} ${anahtar} · ${g.metin}`;
@@ -219,7 +221,7 @@ for (const b of JSON.parse(readFileSync(new URL("../../src/lib/bolumKataloglari.
     assert.equal(new Set(l.map((u) => `${u.yer.tur} ${u.yer.anahtar}`)).size, l.length, `${b.bolum} ${d.ad}: aynı araç iki kez`);
     for (const { yer } of l) { assert.ok(GOREVLER[yer.tur]?.[yer.anahtar], `${b.bolum} ${d.ad}: ${yer.anahtar} yok`); kullanilan.add(`${yer.tur} ${yer.anahtar}`); }
   }
-  assert.ok(dersli >= 5, `${b.bolum}: yalnızca ${dersli} derste uygulama var`);
+  assert.ok(dersli >= Math.min(5, b.dersler.length), `${b.bolum}: yalnızca ${dersli} derste uygulama var`);
 }
 for (const [ad, arac] of [["MATEMATİK II", "mat2/seri"], ["Lojik Devreler", "sayisal-tasarim:3"], ["Devre Analizi I", "fiz/rc"], ["Statik ve Mukavemet", "muk/mohr"], ["İnsan Anatomisi", "sek/kalp"], ["Teknik Resim", "res/parca"], ["Mühendislik Ekonomisi", "eko/nbd"], ["Analysis of Algorithms", "vy/bst"], ["Isı Transferi", "dif/soguma"], ["Bilgisayar Programlama", "c/1"]])
   assert.ok(uyg(ad).some((u) => u.yer.anahtar === arac), `${ad}: ${arac} gelmedi`);

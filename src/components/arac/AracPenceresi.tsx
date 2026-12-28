@@ -17,6 +17,8 @@ const ARACLAR = {
   sekil: dynamic(() => import("./SekilMasasi")),
   resim: dynamic(() => import("./deney/Resim")),
   ekonomi: dynamic(() => import("./deney/Ekonomi")),
+  biyomekanik: dynamic(() => import("./deney/Biyomekanik")),
+  kinezyoloji: dynamic(() => import("./deney/Kinezyoloji")),
   yapi: dynamic(() => import("./yapi/VeriYapilari")),
   kod: dynamic(() => import("./KodIzleyici")),
 };

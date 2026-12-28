@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" font-family="Plus Jakarta Sans, Segoe UI, Roboto, Arial, sans-serif"><path d="M20,260 C22,185 16,125 30,89 C40,61 70,49 100,55 C120,61 134,79 132,105 C128,155 126,205 128,260 Z" fill="#dcebfa" stroke="#1f5f9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M72,69 C110,59 170,69 240,75 C290,71 330,75 385,83 C405,83 420,75 440,73 L444,83 L428,89 C450,91 452,103 440,107 C420,113 400,109 385,107 C330,113 290,117 240,115 C170,125 110,129 76,123 C56,111 56,81 72,69 Z" fill="#f8dcc8" stroke="#c98f6e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M427,43 h30 v8 h4 v46 q0,8 -8,8 h-22 q-8,0 -8,-8 v-46 h4 Z" fill="#cfe6f6" stroke="#1f5f9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="90.0" cy="95.0" r="6" fill="#1f5f9e" stroke="#fff" stroke-width="2"/>
+<line x1="262.0" y1="95.0" x2="262.0" y2="139.4" stroke="#1b3558" stroke-width="6" stroke-linecap="round"/><polygon points="262.0,157.0 251.9,138.4 272.1,138.4" fill="#1b3558"/>
+<text x="276" y="157" font-size="20" text-anchor="start" fill="#1b3558" font-weight="600" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">35 N (kol)</text>
+<line x1="442.0" y1="99.0" x2="442.0" y2="121.4" stroke="#1b3558" stroke-width="6" stroke-linecap="round"/><polygon points="442.0,139.0 431.9,120.4 452.1,120.4" fill="#1b3558"/>
+<text x="456" y="143" font-size="20" text-anchor="start" fill="#1b3558" font-weight="600" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">10 N</text>
+<line x1="90.0" y1="103.0" x2="90.0" y2="207.0" stroke="#2f9e77" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="442.0" y1="153.0" x2="442.0" y2="207.0" stroke="#2f9e77" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="92.0" y1="199.0" x2="440.0" y2="199.0" stroke="#2f9e77" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 7"/>
+<text x="270" y="227" font-size="22" text-anchor="middle" fill="#2f9e77" font-weight="800" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">0,60 m → 15,8 N·m</text>
+<path d="M20,510 C22,435 16,375 30,339 C40,311 70,299 100,305 C120,311 134,329 132,355 C128,405 126,455 128,510 Z" fill="#dcebfa" stroke="#1f5f9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M66,331 C76,315 110,317 118,337 C126,375 118,415 114,447 C150,449 190,457 232,463 C250,461 262,455 280,453 L284,463 L268,469 C290,471 292,483 280,487 C262,493 246,491 232,487 C180,495 120,501 90,491 C68,481 66,445 64,405 C62,375 60,351 66,331 Z" fill="#f8dcc8" stroke="#c98f6e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M267,421 h30 v8 h4 v46 q0,8 -8,8 h-22 q-8,0 -8,-8 v-46 h4 Z" fill="#cfe6f6" stroke="#1f5f9e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="90.0" cy="345.0" r="6" fill="#1f5f9e" stroke="#fff" stroke-width="2"/>
+<line x1="178.0" y1="475.0" x2="178.0" y2="495.4" stroke="#1b3558" stroke-width="6" stroke-linecap="round"/><polygon points="178.0,513.0 167.9,494.4 188.1,494.4" fill="#1b3558"/>
+<text x="192" y="527" font-size="19" text-anchor="start" fill="#1b3558" font-weight="600" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">15,4 N (önkol + el)</text>
+<line x1="282.0" y1="479.0" x2="282.0" y2="488.0" stroke="#1b3558" stroke-width="5" stroke-linecap="round"/><polygon points="282.0,503.0 273.2,487.0 290.8,487.0" fill="#1b3558"/>
+<text x="300" y="505" font-size="20" text-anchor="start" fill="#1b3558" font-weight="600" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">10 N</text>
+<line x1="90.0" y1="311.0" x2="90.0" y2="293.0" stroke="#2f9e77" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="282.0" y1="415.0" x2="282.0" y2="293.0" stroke="#2f9e77" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="90.0" y1="339.0" x2="90.0" y2="311.0" stroke="#2f9e77" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="92.0" y1="299.0" x2="280.0" y2="299.0" stroke="#2f9e77" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 7"/>
+<text x="296" y="305" font-size="22" text-anchor="start" fill="#2f9e77" font-weight="800" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">0,32 m → 5,5 N·m</text>
+<text x="330" y="385" font-size="20" text-anchor="start" fill="#1b3558" font-weight="600" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Dirsek bükülünce</text>
+<text x="330" y="411" font-size="20" text-anchor="start" fill="#1b3558" font-weight="600" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">moment küçülür</text></svg>

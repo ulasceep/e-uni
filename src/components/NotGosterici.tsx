@@ -5,9 +5,30 @@ import Zengin, { AdimliMetin, ElleTahta } from "@/components/Formul";
 /**
  * Ders notlarını (Markdown alt kümesi) güvenli biçimde React öğelerine çevirir; ham HTML kullanılmaz.
  * Desteklenen: # başlıklar, paragraf, **kalın**, *italik*, `kod`, ``` kod bloğu ```, - / 1. listeler,
- * | tablo |, > not kutusu (💡 ipucu, ⚠️ uyarı), --- ayraç, ```tahta (adım adım çözüm).
+ * | tablo |, > not kutusu (💡 ipucu, ⚠️ uyarı), --- ayraç, ```tahta (adım adım çözüm), ```sekil (görsel).
  * Formüller kendiliğinden okunur matematiğe, uzun işlem zincirleri beyaz tahtaya çevrilir (lib/formul.ts).
  */
+
+/** ```sekil klasor/ad.svg 600x400 | Alt yazı ⏎ görselin anlattığı (ekran okuyucu için) ⏎ kaynak: Ad | adres ``` · dosyalar public/sekil/not altında */
+export function sekilOku(bas: string, govde: string[]) {
+  const m = bas.trim().match(/^```sekil\s+(\S+)\s+(\d+)x(\d+)\s*\|\s*(.+)$/);
+  if (!m) return null;
+  const kaynak = govde.map((s) => s.match(/^kaynak:\s*(.+?)\s*\|\s*(https:\S+)\s*$/)).find(Boolean);
+  return { dosya: m[1], en: +m[2], boy: +m[3], yazi: m[4], alt: govde.filter((s) => s.trim() && !s.startsWith("kaynak:")).join(" "), kaynak: kaynak ? { ad: kaynak[1], url: kaynak[2] } : null };
+}
+
+/** Çizimin kâğıdı iki temada da beyazdır; çizimler buna göre boyanmış. */
+function Sekil({ s }: { s: NonNullable<ReturnType<typeof sekilOku>> }) {
+  return (
+    <figure className="my-6">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={`/sekil/not/${s.dosya}`} width={s.en} height={s.boy} alt={s.alt} loading="lazy" decoding="async" className="h-auto w-full rounded-2xl border border-mavi-100 bg-[#ffffff]" />
+      <figcaption className="mt-2 text-sm leading-relaxed text-slate-600">
+        {satirIci(s.yazi)}{s.kaynak && <> <a href={s.kaynak.url} target="_blank" rel="noopener noreferrer" className="text-xs underline">{s.kaynak.ad}</a></>}
+      </figcaption>
+    </figure>
+  );
+}
 
 let anahtarSayaci = 0;
 const k = () => `n${anahtarSayaci++}`;
@@ -100,6 +121,8 @@ export default function NotGosterici({ md, ilkBaslikGizle = true }: { md: string
       i++;
       while (i < satirlar.length && !satirlar[i].trim().startsWith("```")) kod.push(satirlar[i++]);
       i++;
+      const sekil = sekilOku(s, kod);
+      if (sekil) { ogeler.push(<Sekil key={k()} s={sekil} />); continue; }
       if (tahta) { ogeler.push(<ElleTahta key={k()} baslik={tahta[1]} satirlar={kod} />); continue; }
       ogeler.push(<pre key={k()} tabIndex={0} aria-label="Kod örneği" className="my-4 overflow-x-auto focus-visible:ring-4 focus-visible:ring-mavi-200 outline-none rounded-2xl bg-[#1b3558] px-4 py-3 font-mono text-sm leading-relaxed text-[#f3f9ff]"><code>{kod.join("\n")}</code></pre>);
       continue;

@@ -1,0 +1,260 @@
+{
+  "dersler": [
+    "ergoterapi-biyomekanik-ve-kinezyoloji"
+  ],
+  "mufredat": [
+    {
+      "hafta": 1,
+      "baslik": "Biyomekanik ve kinezyolojiye giriş: düzlemler, eksenler ve hareketler",
+      "altKonular": [
+        "Biyomekanik, kinezyoloji, kinematik ve kinetik kavramları",
+        "Ergoterapide hareket analizinin yeri",
+        "Anatomik pozisyon, düzlemler ve eksenler",
+        "Osteokinematik hareketler ve adlandırılmaları",
+        "Serbestlik derecesi ve eklem hareket açıklığı",
+        "Açık ve kapalı kinetik zincir"
+      ],
+      "ogrenmeHedefleri": [
+        "Biyomekanik ve kinezyolojinin inceleme alanlarını ayırt eder",
+        "Bir hareketi düzlemi ve ekseniyle birlikte adlandırır",
+        "Eklemlerin serbestlik derecesini belirler",
+        "Günlük yaşam aktivitesindeki hareketi açık ya da kapalı zincir olarak sınıflar"
+      ]
+    },
+    {
+      "hafta": 2,
+      "baslik": "Kuvvet, moment ve Newton yasaları",
+      "altKonular": [
+        "Kuvvetin ögeleri ve vücuda etki eden kuvvetler",
+        "Kütle, ağırlık ve segment ağırlıkları",
+        "Vektörlerin bileşenlerine ayrılması ve bileşke",
+        "Kasın çekiş açısı: döndürücü ve stabilize edici bileşen",
+        "Moment (tork) ve moment kolu",
+        "Newton yasalarının insan hareketine uygulanması"
+      ],
+      "ogrenmeHedefleri": [
+        "Vücuda etki eden iç ve dış kuvvetleri serbest cisim diyagramında gösterir",
+        "Kas kuvvetini bileşenlerine ayırır",
+        "Dış yükün eklemde oluşturduğu momenti hesaplar",
+        "Newton yasalarını transfer ve itme-çekme örneklerinde açıklar"
+      ]
+    },
+    {
+      "hafta": 3,
+      "baslik": "Denge, kaldıraçlar ve eklem tepki kuvveti",
+      "altKonular": [
+        "Statik denge koşulları",
+        "Birinci, ikinci ve üçüncü tip kaldıraçlar",
+        "Mekanik avantaj ve hareket hızı ilişkisi",
+        "Kas kuvvetinin ve eklem tepki kuvvetinin hesaplanması",
+        "Ağırlık merkezi, ağırlık çizgisi ve destek yüzeyi",
+        "Yardımcı cihazlarda kaldıraç ilkesi"
+      ],
+      "ogrenmeHedefleri": [
+        "Vücuttaki kaldıraçları tipine göre sınıflar",
+        "Mekanik avantajı hesaplar ve yorumlar",
+        "Dengedeki bir segmentte kas ve eklem tepki kuvvetini bulur",
+        "Uyarlanmış araç gereçte moment kolunun etkisini açıklar"
+      ]
+    },
+    {
+      "hafta": 4,
+      "baslik": "Doku mekaniği: kemik, kıkırdak, tendon ve bağ",
+      "altKonular": [
+        "Yüklenme biçimleri: çekme, basma, kesme, eğilme, burulma",
+        "Gerilme-gerinim eğrisi",
+        "Viskoelastisite: sürünme, gevşeme, histerezis",
+        "Kemiğin yüke uyumu (Wolff yasası)",
+        "Eklem kıkırdağının beslenmesi ve yük taşıması",
+        "Tendon ve bağların mekaniği, immobilizasyonun etkileri"
+      ],
+      "ogrenmeHedefleri": [
+        "Yüklenme biçimlerini ayırt eder",
+        "Gerilme-gerinim eğrisinin bölgelerini yorumlar",
+        "Viskoelastik davranışı splintleme ve germeyle ilişkilendirir",
+        "İmmobilizasyon ve yeniden yüklenmenin dokulara etkisini açıklar"
+      ]
+    },
+    {
+      "hafta": 5,
+      "baslik": "Eklemlerin yapısı ve artrokinematik",
+      "altKonular": [
+        "Eklemlerin sınıflandırılması",
+        "Sinovyal eklem tipleri ve serbestlik dereceleri",
+        "Yuvarlanma, kayma ve dönme",
+        "Konveks-konkav kuralı",
+        "Kapalı ve açık paket pozisyonları",
+        "Kapsüler örüntü ve hareket sonu hissi"
+      ],
+      "ogrenmeHedefleri": [
+        "Sinovyal eklem tiplerini örnekleriyle sayar",
+        "Konveks-konkav kuralıyla kayma yönünü bulur",
+        "Kapalı ve açık paket pozisyonlarını ayırt eder",
+        "Normal ve patolojik hareket sonu hissini karşılaştırır"
+      ]
+    },
+    {
+      "hafta": 6,
+      "baslik": "Kas mekaniği",
+      "altKonular": [
+        "Motor ünite ve kuvvetin derecelendirilmesi",
+        "Kasılma tipleri: izometrik, konsantrik, eksantrik",
+        "Uzunluk-gerilim ve kuvvet-hız ilişkisi",
+        "Kas mimarisi ve fizyolojik kesit alanı",
+        "Kasların rolleri: agonist, antagonist, sinerjist, stabilizatör",
+        "Aktif ve pasif yetersizlik"
+      ],
+      "ogrenmeHedefleri": [
+        "Bir aktivitedeki kasılma tipini belirler",
+        "Uzunluk-gerilim ve kuvvet-hız eğrilerini yorumlar",
+        "Kas mimarisinin kuvvet ve hıza etkisini açıklar",
+        "Aktif ve pasif yetersizliği örnekle ayırt eder"
+      ]
+    },
+    {
+      "hafta": 7,
+      "baslik": "Omuz kompleksinin kinezyolojisi",
+      "altKonular": [
+        "Sternoklaviküler, akromiyoklaviküler, glenohumeral ve skapulotorasik eklemler",
+        "Skapula hareketleri",
+        "Skapulohumeral ritim",
+        "Rotator manşet ve deltoid kuvvet çifti",
+        "Statik ve dinamik stabilizasyon",
+        "Subakromiyal sıkışma, skapular kanatlanma ve günlük yaşama etkileri"
+      ],
+      "ogrenmeHedefleri": [
+        "Omuz kompleksinin eklemlerini ve hareketlerini açıklar",
+        "Skapulohumeral ritmi hesaplar",
+        "Kuvvet çiftlerinin rolünü açıklar",
+        "Omuz sorunlarının uzanma ve giyinme aktivitelerine etkisini yorumlar"
+      ]
+    },
+    {
+      "hafta": 8,
+      "baslik": "Dirsek ve önkolun kinezyolojisi",
+      "altKonular": [
+        "Humeroulnar, humeroradial ve radioulnar eklemler",
+        "Taşıma açısı, kubitus valgus ve varus",
+        "Fonksiyonel hareket açıklığı",
+        "Dirsek fleksör ve ekstansörleri",
+        "Pronasyon ve supinasyon mekaniği",
+        "İnterosseöz membran, bağlar ve sık görülen sorunlar"
+      ],
+      "ogrenmeHedefleri": [
+        "Dirsek ve önkol eklemlerinin hareketlerini açıklar",
+        "Günlük yaşam için gerekli hareket açıklığını bilir",
+        "Önkol pozisyonuna göre fleksörlerin etkinliğini karşılaştırır",
+        "Dirsek sorunlarının yeme ve öz bakıma etkisini yorumlar"
+      ]
+    },
+    {
+      "hafta": 9,
+      "baslik": "El bileğinin kinezyolojisi",
+      "altKonular": [
+        "El bileği kemikleri ve eklemleri",
+        "Fleksiyon-ekstansiyon ve radial-ulnar deviasyon",
+        "Karpal bağlar ve stabilite",
+        "Karpal tünel ve içinden geçen yapılar",
+        "El bileğini hareket ettiren kaslar",
+        "Tenodez etkisi ve fonksiyonel pozisyon"
+      ],
+      "ogrenmeHedefleri": [
+        "Karpal kemikleri ve eklemleri sıralar",
+        "El bileği hareketlerinde radiokarpal ve midkarpal katkıyı açıklar",
+        "Tenodez etkisini kavrama ile ilişkilendirir",
+        "El bileği pozisyonunun kavrama gücüne etkisini açıklar"
+      ]
+    },
+    {
+      "hafta": 10,
+      "baslik": "Elin kinezyolojisi ve kavrama",
+      "altKonular": [
+        "Elin arkları",
+        "Karpometakarpal, metakarpofalangeal ve interfalangeal eklemler",
+        "Başparmak oppozisyonu",
+        "Ekstrinsik ve intrinsik kaslar, ekstansör mekanizma",
+        "Pulley sistemi ve fleksör tendon zonları",
+        "Güç kavramaları ve hassas kavramalar",
+        "Sinir lezyonlarında el ve splintleme ilkeleri"
+      ],
+      "ogrenmeHedefleri": [
+        "Elin ark ve eklemlerinin kavramadaki rolünü açıklar",
+        "Kavrama tiplerini aktivitelerle eşleştirir",
+        "İntrinsik ve ekstrinsik kas dengesini açıklar",
+        "Median, ulnar ve radial sinir lezyonlarında kaybolan işlevi belirler"
+      ]
+    },
+    {
+      "hafta": 11,
+      "baslik": "Omurganın kinezyolojisi ve postür",
+      "altKonular": [
+        "Omurganın eğrilikleri ve hareket segmenti",
+        "İntervertebral disk mekaniği",
+        "Bölgelere göre omurga hareketleri",
+        "Gövde kasları ve karın içi basınç",
+        "Bele binen yükün hesaplanması",
+        "Oturma ve ayakta duruş postürü, postür bozuklukları"
+      ],
+      "ogrenmeHedefleri": [
+        "Hareket segmentinin bölümlerini ve görevlerini açıklar",
+        "Yük kaldırmada bele binen momenti ve kuvveti hesaplar",
+        "Oturma pozisyonunun disk yüküne etkisini yorumlar",
+        "Ergonomik düzenleme önerisini biyomekanik gerekçesiyle açıklar"
+      ]
+    },
+    {
+      "hafta": 12,
+      "baslik": "Pelvis, kalça ve dizin kinezyolojisi",
+      "altKonular": [
+        "Pelvis hareketleri ve lumbopelvik ritim",
+        "Kalça eklemi, inklinasyon ve anteversiyon açıları",
+        "Kalça abduktorları ve Trendelenburg bulgusu",
+        "Baston kullanımının biyomekaniği",
+        "Tibiofemoral eklem, menisküsler ve çapraz bağlar",
+        "Patellofemoral eklem, Q açısı ve vida-yuva mekanizması"
+      ],
+      "ogrenmeHedefleri": [
+        "Pelvis ve kalça hareketlerini açıklar",
+        "Tek ayak duruşunda abduktor kuvvetini ve bastonun etkisini hesaplar",
+        "Diz bağlarının ve menisküslerin görevlerini karşılaştırır",
+        "Oturup kalkma ve merdivende diz yükünü yorumlar"
+      ]
+    },
+    {
+      "hafta": 13,
+      "baslik": "Ayak bileği, ayak ve denge",
+      "altKonular": [
+        "Talokrural, subtalar ve midtarsal eklemler",
+        "Pronasyon ve supinasyon",
+        "Ayağın arkları ve windlass mekanizması",
+        "Ayak bileği kasları ve triceps surae",
+        "Destek yüzeyi, ağırlık merkezi ve stabilite sınırları",
+        "Ayak bileği, kalça ve adım stratejileri"
+      ],
+      "ogrenmeHedefleri": [
+        "Ayak ve ayak bileği eklemlerinin hareketlerini açıklar",
+        "Arkların yük taşıma ve itmedeki rolünü açıklar",
+        "Destek yüzeyi değişince dengenin nasıl değiştiğini yorumlar",
+        "Denge stratejilerini düşme riskiyle ilişkilendirir"
+      ]
+    },
+    {
+      "hafta": 14,
+      "baslik": "Yürüyüş ve günlük yaşam aktivitelerinin analizi",
+      "altKonular": [
+        "Yürüyüş döngüsü: duruş ve salınım fazları",
+        "Adım, çift adım, kadans ve hız",
+        "Yürüyüşte eklem açıları ve kas aktivitesi",
+        "Yer tepki kuvveti",
+        "Patolojik yürüyüş örnekleri",
+        "Oturup kalkma, uzanma, transfer ve yük taşımanın biyomekanik analizi"
+      ],
+      "ogrenmeHedefleri": [
+        "Yürüyüş döngüsünün alt fazlarını sıralar",
+        "Zaman-mesafe değişkenlerini hesaplar",
+        "Patolojik yürüyüşleri nedeniyle eşleştirir",
+        "Bir günlük yaşam aktivitesini biyomekanik olarak analiz eder"
+      ]
+    }
+  ]
+}

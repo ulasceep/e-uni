@@ -1,0 +1,36 @@
+{
+ "bolum": "ergoterapi",
+ "okulSayisi": 1,
+ "kaynaklar": [
+  {
+   "universite": "Bezmialem Vakıf Üniversitesi",
+   "program": "Ergoterapi",
+   "kaynak": "https://bezmialem.edu.tr/saglik-bilimleri-fakultesi/tr/Documents/dersplanlari/2-2026-2027%20ERG%20DERS%20PLANI.pdf"
+  }
+ ],
+ "dersler": [
+  {
+   "id": "ergoterapi-biyomekanik-ve-kinezyoloji",
+   "kod": "ERG221",
+   "ad": "Biyomekanik ve Kinezyoloji",
+   "sinif": 2,
+   "donem": "Güz",
+   "konuBasliklari": [
+    "Biyomekanik ve kinezyolojiye giriş: düzlemler, eksenler ve hareketler",
+    "Kuvvet, moment ve Newton yasaları",
+    "Denge, kaldıraçlar ve eklem tepki kuvveti",
+    "Doku mekaniği: kemik, kıkırdak, tendon ve bağ",
+    "Eklemlerin yapısı ve artrokinematik",
+    "Kas mekaniği",
+    "Omuz kompleksinin kinezyolojisi",
+    "Dirsek ve önkolun kinezyolojisi",
+    "El bileğinin kinezyolojisi",
+    "Elin kinezyolojisi ve kavrama",
+    "Omurganın kinezyolojisi ve postür",
+    "Pelvis, kalça ve dizin kinezyolojisi",
+    "Ayak bileği, ayak ve denge",
+    "Yürüyüş ve günlük yaşam aktivitelerinin analizi"
+   ]
+  }
+ ]
+}

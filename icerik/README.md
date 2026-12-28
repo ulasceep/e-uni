@@ -47,6 +47,18 @@ Desteklenenler: `#`/`##`/`###` başlıklar, **kalın**, *italik*, `kod`, ``` kod
 `| tablo |` (hücre içinde dikey çizgi için `\|`), `> 💡 ipucu` ve `> ⚠️ uyarı` kutuları, `---` ayraç ve ```` ```tahta ```` (adım adım çözüm, aşağıda). HTML kullanılmaz.
 `##` başlıkları sayfanın yanındaki "Bu notta" içindekiler listesine eklenir.
 
+### Görsel eklemek
+
+````
+```sekil biyomekanik/h07-ritim.svg 600x420 | Kolun yükselmesinde iki eklemin payı.
+Görseli göremeyen öğrenci için en az bir cümlelik anlatım.
+kaynak: Çizim: Ad, Lisans | https://…
+```
+````
+
+Dosya `public/sekil/not/` altında durur; ölçü SVG'nin `viewBox`'ı ile aynıdır, yazılar genişliğin en az %3'ü boyundadır (telefonda okunsun).
+Kâğıt iki temada da beyazdır. `kaynak` satırı yalnızca başkasının çizimi kullanılınca yazılır. `npm run icerik:denetle` eksikleri gösterir.
+
 ### Formül ve çözüm yazımı (zorunlu)
 
 Formüller düz metin olarak yazılır (`(1 + y²)/(1 + x²)`, `√(x² + 4)`, `e^{x²/2}`, `∫₀¹ x dx`, `[1 2; 3 4]`); site bunları kesir, kök,
