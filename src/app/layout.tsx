@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     locale: "tr_TR",
     siteName: "e-üni",
     title: "e-üni · Sınavlara hafta hafta, akıllıca hazırlan",
-    description: "Doğrulanmış soru havuzu, örnek vize ve final, yanlış defteri ve kişisel çalışma planı.",
+    description: "Soru havuzu, örnek vize ve final, yanlış defteri ve kişisel çalışma planı.",
   },
   twitter: { card: "summary_large_image" },
 };

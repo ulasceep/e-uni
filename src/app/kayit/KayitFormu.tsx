@@ -50,7 +50,7 @@ export default function KayitFormu({ bolumler, universiteler, tur = "ogrenci" }:
     if (f.sifre !== f.sifre2) return setHata("Şifreler eşleşmiyor.");
     if (!f.universite.trim()) return setHata(uniOzel ? "Üniversitenin adını yaz." : "Üniversiteni listeden seç.");
     if (bolumOzel ? bolumOzel.ad.trim().length < 3 : !f.bolumId) return setHata(bolumOzel ? "Bölümünün adını yaz." : "Bölümünü listeden seç.");
-    if (!f.kvkk) return setHata("Devam etmek için KVKK aydınlatma metnini onaylamalısın.");
+    if (!f.kvkk) return setHata("Devam etmek için KVKK aydınlatma metnini okuduğunu işaretle.");
     setBekle(true);
     const { r, j } = await kayitIstegi();
     setBekle(false);
@@ -205,7 +205,7 @@ export default function KayitFormu({ bolumler, universiteler, tur = "ogrenci" }:
 
       <label className="flex items-start gap-3 text-sm sm:col-span-2">
         <input type="checkbox" checked={f.kvkk} onChange={d("kvkk")} className="mt-1 h-4 w-4 accent-mavi-500" />
-        <span><Link href="/kvkk" target="_blank" className="font-bold text-mavi-600 underline">KVKK Aydınlatma Metni</Link>&apos;ni okudum, kabul ediyorum.</span>
+        <span><Link href="/kvkk" target="_blank" className="font-bold text-mavi-600 underline">KVKK Aydınlatma Metni</Link>&apos;ni okudum.</span>
       </label>
 
       <label className="flex items-start gap-3 text-sm text-slate-600 sm:col-span-2">

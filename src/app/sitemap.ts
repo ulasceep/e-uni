@@ -19,5 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${site}/icerik-ilkeleri`, changeFrequency: "yearly", priority: 0.3 },
     { url: `${site}/kvkk`, changeFrequency: "yearly", priority: 0.2 },
     { url: `${site}/sozlesme`, changeFrequency: "yearly", priority: 0.2 },
+    { url: `${site}/iletisim`, changeFrequency: "yearly", priority: 0.2 },
+    { url: `${site}/iade`, changeFrequency: "yearly", priority: 0.2 },
   ];
 }

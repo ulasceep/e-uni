@@ -88,7 +88,7 @@ export function SikayetDugmesi({ hedefId }: { hedefId: string }) {
     <span className="relative">
       <button type="button" onClick={() => setAcik((a) => !a)} className="rounded-full px-2.5 py-1.5 text-xs font-semibold text-slate-400 transition hover:bg-pembe hover:text-pembe-koyu"><Ikon ad="bayrak" boyut={14} className="mr-1 align-[-2px]" />Şikayet et</button>
       {acik && (
-        <span className="absolute right-0 z-20 mt-1 block w-56 rounded-2xl border border-mavi-100 bg-yuzey p-1.5 shadow-kabarik">
+        <span className="absolute left-0 z-20 mt-1 block w-56 sm:left-auto sm:right-0 rounded-2xl border border-mavi-100 bg-yuzey p-1.5 shadow-kabarik">
           {NEDENLER.map(([k, ad]) => (
             <button key={k} type="button" className="block w-full rounded-xl px-3 py-2 text-left text-sm hover:bg-mavi-50"
               onClick={async () => {

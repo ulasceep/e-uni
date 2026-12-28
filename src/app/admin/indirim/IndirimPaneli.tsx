@@ -77,7 +77,7 @@ export default function IndirimPaneli({ kodlar, paketler }: { kodlar: IndirimKod
               const secili = f.paketler.includes(p.id);
               return (
                 <button key={p.id} type="button" aria-pressed={secili} onClick={() => setF({ ...f, paketler: secili ? f.paketler.filter((x) => x !== p.id) : [...f.paketler, p.id] })}
-                  className={`rounded-full px-3 py-1.5 text-sm font-semibold transition ${secili ? "bg-mavi-700 text-white" : "bg-mavi-50 text-mavi-800 hover:bg-mavi-100"}`}>
+                  className={`rounded-full px-3 py-1.5 text-sm font-semibold transition ${secili ? "bg-dugme text-white" : "bg-mavi-50 text-mavi-800 hover:bg-mavi-100"}`}>
                   {p.ad}
                 </button>
               );

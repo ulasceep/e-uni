@@ -9,6 +9,8 @@ import { kimlikVarMi } from "@/lib/kimlik";
 import { paytrHazirMi } from "@/lib/paytr";
 import { girisGerekli, tlYaz } from "@/lib/uyelik";
 import { davetIndirimi } from "@/lib/davet";
+import { siteAyarlari } from "@/lib/siteAyarlari";
+import { onBilgilendirme } from "@/lib/sozlesme";
 import OdemeFormu from "./OdemeFormu";
 
 export const dynamic = "force-dynamic";
@@ -31,7 +33,8 @@ export default async function OdemeSayfasi({ searchParams }: { searchParams: Pro
       <h1 className="baslik text-4xl">Ödeme</h1>
       <div className="mt-8 grid gap-6 md:grid-cols-[1fr_300px]">
         {satisAcik ? (
-          <OdemeFormu plan={p.id} hazir={paytrHazirMi()} kimlikGerekli={!(await kimlikVarMi(oturum.kullaniciId))} ad={oturum.profil.ad} soyad={oturum.profil.soyad} fiyatKurus={p.fiyatKurus} davetKurus={await davetIndirimi(oturum.kullaniciId, p).catch(() => 0)} />
+          <OdemeFormu plan={p.id} hazir={paytrHazirMi()} kimlikGerekli={!(await kimlikVarMi(oturum.kullaniciId))} ad={oturum.profil.ad} soyad={oturum.profil.soyad} fiyatKurus={p.fiyatKurus} davetKurus={await davetIndirimi(oturum.kullaniciId, p).catch(() => 0)}
+            onBilgi={onBilgilendirme(await siteAyarlari(), { urun: `e-üni ${p.ad} üyeliği`, sure: `${p.gun} gün`, canli: false })} />
         ) : (
           <div className="kart text-center">
             <Ikon ad="arac" boyut={32} className="mx-auto text-mavi-600" />

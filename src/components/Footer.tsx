@@ -19,12 +19,12 @@ export default async function Footer({ girisli }: { girisli: boolean }) {
             <li><Link href="/uyelik" className="hover:text-mavi-600">Üyelik & fiyatlar</Link></li>
             <li><Link href="/kvkk" className="hover:text-mavi-600">KVKK Aydınlatma Metni</Link></li>
             <li><Link href="/sozlesme" className="hover:text-mavi-600">Mesafeli Satış Sözleşmesi</Link></li>
+            <li><Link href="/iade" className="hover:text-mavi-600">İptal ve iade</Link></li>
+            <li><Link href="/iletisim" className="hover:text-mavi-600">İletişim</Link></li>
             <li><Link href="/rehber" className="hover:text-mavi-600">Ders rehberi</Link></li>
             <li><Link href="/ornek-ders" className="hover:text-mavi-600">Örnek ders</Link></li>
             <li><Link href="/icerik-ilkeleri" className="hover:text-mavi-600">İçerik ilkeleri</Link></li>
             <li><Link href="/akademisyen" className="hover:text-mavi-600">Akademisyenler için</Link></li>
-            {a.eposta && <li><a href={`mailto:${a.eposta}`} className="hover:text-mavi-600">İletişim: {a.eposta}</a></li>}
-            {a.telefon && <li><a href={`tel:${a.telefon.replace(/[^\d+]/g, "")}`} className="hover:text-mavi-600">{a.telefon}</a></li>}
           </ul>
         </div>
         <div>

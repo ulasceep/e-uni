@@ -132,6 +132,19 @@ await test("Ödeme indirimli tutarla başlar", async () => {
   const [o] = await sql`select tutar_kurus, indirim_kodu, indirim_kurus from odemeler where merchant_oid = ${siparisNo}`;
   esit(o.tutar_kurus, Math.round(paket.fiyat_kurus * 0.8), "kayıtlı tutar");
   esit(o.indirim_kodu, KOD, "kayıtlı kod");
+  const [f] = await sql`select alici_ad, alici_eposta, alici_telefon, alici_adres, sozlesme_onay, cayma_onay, sozlesme_metni from odemeler where merchant_oid = ${siparisNo}`;
+  esit([f.alici_ad, f.alici_eposta, f.alici_telefon, f.alici_adres].join("|"), `Test Öğrenci|${eposta}|05551234567|Test Mahallesi Deneme Sokak No:1 Çorum`, "fatura bilgisi");
+  dogru(f.sozlesme_onay && f.cayma_onay && f.sozlesme_metni.includes("ÖN BİLGİLENDİRME FORMU") && f.sozlesme_metni.includes("Deneme A.Ş."), "sözleşme kaydı eksik");
+});
+await test("Ödeme ekranında ön bilgilendirme formu ve ödeme yükümlülüğü düğmesi var; yasal sayfalar açık", async () => {
+  const h = await (await ctx.get("/odeme?plan=yil")).text();
+  if (h.includes("Ön bilgilendirme formu")) dogru(h.includes("Siparişi onayla ve öde") && h.includes("Deneme A.Ş."), "form eksik");
+  else throw new Error("ödeme formu görünmüyor");
+  for (const y of ["/sozlesme", "/iletisim", "/iade", "/kvkk"]) {
+    const r = await anonim.get(y);
+    esit(r.status(), 200, y);
+    dogru(!(await r.text()).includes("hukukçu"), `${y}: taslak cümle`);
+  }
 });
 const paytrBildirimi = (oid, tutar, hash) => anonim.post("/api/odeme/bildirim", { form: { merchant_oid: oid, status: "success", total_amount: String(tutar), hash } });
 await test("Sahte imzalı ödeme bildirimi reddedilir", async () => {
@@ -149,6 +162,7 @@ await test("PayTR onayı üyeliği açar ve makbuz e-postası gönderir", async 
   const e = await sonEposta(eposta, "makbuz");
   dogru(e, "makbuz e-postası gelmedi");
   dogru(e.text.includes(siparisNo) && e.text.includes(KOD), "makbuzda sipariş no / indirim yok");
+  dogru(e.text.includes("MESAFELİ SATIŞ SÖZLEŞMESİ"), "makbuzda sözleşme yok");
   esit((await ctx.get("/panel")).status(), 200, "üyelikle panel");
   esit(await kilitSayisi(), 0, "üyelikle kilitli uygulama");
 });

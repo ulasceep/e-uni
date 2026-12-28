@@ -9,6 +9,8 @@ import { paytrHazirMi } from "@/lib/paytr";
 import { adminMi, erisimVarMi, profilGerekli, tlYaz } from "@/lib/uyelik";
 import { BAGLANTI_ONCE_DK, baglantiAcikMi, canliDersGetir, canliFiyatKurus, katildiMi, kayitEngeli, tarihSaat } from "@/lib/canliDers";
 import OdemeFormu from "@/app/odeme/OdemeFormu";
+import { siteAyarlari } from "@/lib/siteAyarlari";
+import { onBilgilendirme } from "@/lib/sozlesme";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Canlı ders · e-üni", robots: { index: false } };
@@ -81,7 +83,8 @@ export default async function CanliDersSayfasi({ params }: { params: Promise<{ i
             <section>
               <h2 className="mb-3 text-lg font-bold">Derse kaydol</h2>
               <OdemeFormu canli={d.id} hazir={paytrHazirMi()} kimlikGerekli={!(await kimlikVarMi(oturum.kullaniciId))}
-                ad={oturum.profil.ad} soyad={oturum.profil.soyad} fiyatKurus={fiyat} />
+                ad={oturum.profil.ad} soyad={oturum.profil.soyad} fiyatKurus={fiyat}
+                onBilgi={onBilgilendirme(await siteAyarlari(), { urun: `Canlı ders: ${d.baslik}`, sure: `${tarihSaat(d.baslangic)}, ${d.sureDk} dakika`, canli: true })} />
             </section>
           )}
         </div>

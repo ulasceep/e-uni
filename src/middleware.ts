@@ -4,7 +4,7 @@ import { OTURUM_CEREZI } from "@/lib/supabase/ayar";
 import { ONIZLEME_CEREZI, onizlemeCerezi, onizlemeSifresi, sabitZamanliEsit } from "@/lib/onizleme";
 
 // Giriş gerektirmeyen sayfalar
-const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/sifremi-unuttum", "/auth", "/eposta-iptal", "/rehber", "/akademisyen", "/icerik-ilkeleri", "/ornek-ders"];
+const ACIK = ["/", "/uyelik", "/giris", "/kayit", "/kvkk", "/sozlesme", "/iletisim", "/iade", "/sifremi-unuttum", "/auth", "/eposta-iptal", "/rehber", "/akademisyen", "/icerik-ilkeleri", "/ornek-ders"];
 const ACIK_API = ["/api/kayit", "/api/giris", "/api/giris/dogrula", "/api/giris/yeniden", "/api/sifre-sifirla", "/api/odeme/bildirim", "/api/durum", "/api/eposta-iptal", "/api/onizleme"];
 // Tarayıcının kendiliğinden (çerez/şifre olmadan) istediği dosyalar ve zamanlanmış görevler.
 // Zamanlanmış görevler kendi gizli anahtarıyla (CRON_SECRET) korunur.
@@ -103,8 +103,9 @@ export async function middleware(req: NextRequest) {
   // Ekip /onizleme adresinde şifreyi bir kez girer; tarayıcıya 30 günlük önizleme çerezi yazılır ve site tamamen açılır.
   const siteSifresi = onizlemeSifresi();
   // KVKK aydınlatma metni, "Çok yakında" sayfasındaki bekleme listesi formu için önizlemede de açık kalır.
+  // Sözleşme, iletişim ve iade sayfaları ödeme kuruluşunun incelemesi için açıktır.
   // Örnek ders ve içerik ilkeleri, açılıştan önce ürünü gösterebilmek için açıktır.
-  const kapiDisi = ["/api/odeme/bildirim", "/api/onizleme", "/kvkk", "/ornek-ders", "/icerik-ilkeleri"].includes(req.nextUrl.pathname);
+  const kapiDisi = ["/api/odeme/bildirim", "/api/onizleme", "/kvkk", "/sozlesme", "/iletisim", "/iade", "/ornek-ders", "/icerik-ilkeleri"].includes(req.nextUrl.pathname);
   if (siteSifresi && !kapiDisi && !herZamanAcikMi(req.nextUrl.pathname)) {
     const beklenenCerez = await onizlemeCerezi(siteSifresi);
     const cerezVar = req.cookies.get(ONIZLEME_CEREZI)?.value === beklenenCerez;

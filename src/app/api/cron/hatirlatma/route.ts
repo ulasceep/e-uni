@@ -8,6 +8,7 @@ import { kullaniciOturumu } from "@/lib/uyelik";
 import { soruOlcumleriniGuncelle } from "@/lib/soruKalitesi";
 import { trGun } from "@/lib/zaman";
 import { canliHatirlatmalariGonder } from "@/lib/canliDers";
+import { sql } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -21,6 +22,13 @@ export async function GET(req: Request) {
   await hizSayaclariniTemizle().catch(() => 0);
   await sahipsizGorselleriSil().catch((e) => console.error("Sahipsiz fotoğraf temizliği:", e));
   await soruOlcumleriniGuncelle().catch((e) => console.error("Soru ölçümleri:", e));
+  // KVKK metnindeki saklama süreleri dolan kayıtlar silinir
+  const db = sql();
+  await Promise.all([
+    db`delete from ziyaretler where gun < current_date - 365`,
+    db`delete from bekleme_listesi where haber_verildi < now() - interval '90 days'`,
+    db`update icerik_bildirimleri set ad = '', eposta = '' where durum = 'kapali' and kapanma < now() - interval '1 year' and (ad <> '' or eposta <> '')`,
+  ]).catch((e) => console.error("Saklama süresi temizliği:", e));
   // Önümüzdeki 24 saatte başlayacak canlı dersler için e-posta + telefon bildirimi (her öğrenciye bir kez)
   const site = (process.env.NEXT_PUBLIC_SITE_URL || new URL(req.url).origin).replace(/\/$/, "");
   const canli = await canliHatirlatmalariGonder(site).catch((e) => { console.error("Canlı ders hatırlatması:", e); return null; });

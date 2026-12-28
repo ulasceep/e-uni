@@ -38,7 +38,8 @@ export type OgrenciSatiri = {
 
 export async function ogrenciler(p: { arama?: string; durum?: "aktif" | "pasif" | "admin"; sayfa: number; boyut: number }) {
   const db = sql();
-  const ara = p.arama?.trim() ? `%${p.arama.trim().toLocaleLowerCase("tr")}%` : null;
+  // I, İ ve ı aynı harf sayılır ("Işıl" aramada kaybolmasın)
+  const ara = p.arama?.trim() ? `%${p.arama.trim().replace(/[Iİı]/g, "i").toLowerCase()}%` : null;
   const satirlar = await db<(OgrenciSatiri & { toplam: number })[]>`
     with t as (
       select pr.id, pr.ad, pr.soyad, u.email as eposta, pr.universite, pr.bolum_id, pr.sinif, pr.rol, pr.olusturulma,
@@ -46,7 +47,7 @@ export async function ogrenciler(p: { arama?: string; durum?: "aktif" | "pasif" 
         exists (select 1 from uyelikler m where m.kullanici_id = pr.id and m.baslangic <= now() and m.bitis > now()) as aktif,
         (select count(*)::int from sinavlar s where s.kullanici_id = pr.id) as sinav_sayisi
       from profiller pr join auth.users u on u.id = pr.id
-      where (${ara}::text is null or lower(pr.ad || ' ' || pr.soyad || ' ' || u.email || ' ' || pr.universite) like ${ara})
+      where (${ara}::text is null or lower(translate(pr.ad || ' ' || pr.soyad || ' ' || u.email || ' ' || pr.universite, 'Iİı', 'iii')) like ${ara})
     )
     select *, count(*) over ()::int as toplam from t
     where (${p.durum ?? null}::text is null

@@ -4,13 +4,14 @@ import Link from "next/link";
 import Ikon from "@/components/Ikon";
 import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
+import type { Bolum } from "@/lib/sozlesme";
 
 const AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
 
 /** kimlikGerekli: ilk satın alma; T.C. Kimlik (NVİ) doğrulaması burada yapılır (kayıtta istenmez). canli: paket yerine canlı ders kaydı */
 const tl = (kurus: number) => (kurus / 100).toLocaleString("tr-TR", { maximumFractionDigits: 2 }) + " ₺";
 
-export default function OdemeFormu({ plan, canli, hazir, kimlikGerekli, ad, soyad, fiyatKurus, davetKurus = 0 }: { plan?: string; canli?: string; hazir: boolean; kimlikGerekli: boolean; ad: string; soyad: string; fiyatKurus: number; davetKurus?: number }) {
+export default function OdemeFormu({ plan, canli, hazir, kimlikGerekli, ad, soyad, fiyatKurus, davetKurus = 0, onBilgi }: { plan?: string; canli?: string; hazir: boolean; kimlikGerekli: boolean; ad: string; soyad: string; fiyatKurus: number; davetKurus?: number; onBilgi: Bolum[] }) {
   const yil = new Date().getFullYear();
   const [k, setK] = useState({ tc: "", ad, soyad, dogumYili: "", dogumGun: "", dogumAy: "" });
   const [yabanci, setYabanci] = useState(false);
@@ -24,6 +25,7 @@ export default function OdemeFormu({ plan, canli, hazir, kimlikGerekli, ad, soya
   const [kodGirdi, setKodGirdi] = useState("");
   const [indirim, setIndirim] = useState<{ kod: string; indirimKurus: number; odenecekKurus: number } | null>(null);
   const [kodHata, setKodHata] = useState("");
+  const odenecek = indirim?.odenecekKurus ?? fiyatKurus - davetKurus;
 
   async function koduUygula() {
     setKodHata("");
@@ -61,7 +63,7 @@ export default function OdemeFormu({ plan, canli, hazir, kimlikGerekli, ad, soya
   if (!hazir) {
     return (
       <div className="kart">
-        <Uyari tur="bilgi">Online ödeme çok yakında aktif olacak. Şimdilik havale/EFT ile ödeme yapıp destek ekibimize yazarak üyeliğini açtırabilirsin.</Uyari>
+        <Uyari tur="bilgi">Online ödeme çok yakında açılacak.</Uyari>
       </div>
     );
   }
@@ -119,8 +121,8 @@ export default function OdemeFormu({ plan, canli, hazir, kimlikGerekli, ad, soya
           <p className="flex gap-3 rounded-2xl bg-nane/60 px-4 py-3 text-xs text-slate-700">
             <Ikon ad="kilit" className="text-nane-koyu" />
             <span>
-              <b className="text-nane-koyu">Numaran saklanmaz.</b> Yalnızca e-Devlet&apos;in (NVİ) resmi servisinde doğrulanır; sistemimizde numaranın
-              kendisi değil, geri çevrilemeyen şifreli bir izi tutulur. Amaç her kimliğe tek üyelik açılmasıdır.
+              <b className="text-nane-koyu">Numaran saklanmaz.</b> Yalnızca Nüfus ve Vatandaşlık İşleri&apos;nin (NVİ) resmî servisinde doğrulanır; sistemimizde numaranın
+              kendisi değil, gizli anahtarla üretilen bir özeti tutulur. Amaç her kimliğe tek üyelik açılmasıdır.
             </span>
           </p>
         </fieldset>
@@ -131,16 +133,6 @@ export default function OdemeFormu({ plan, canli, hazir, kimlikGerekli, ad, soya
       </label>
       <label className="block text-sm font-bold">Fatura adresi
         <textarea autoComplete="street-address" required minLength={10} rows={3} value={adres} onChange={(e) => setAdres(e.target.value)} className="giris-alani mt-1" />
-      </label>
-      <label className="flex items-start gap-3 text-sm">
-        <input type="checkbox" checked={sozlesme} onChange={(e) => setSozlesme(e.target.checked)} className="mt-1 h-4 w-4 accent-mavi-500" />
-        <span><Link href="/sozlesme" target="_blank" className="font-bold text-mavi-600 underline">Mesafeli Satış Sözleşmesi</Link>&apos;ni ve ön bilgilendirme formunu okudum, onaylıyorum.</span>
-      </label>
-      <label className="flex items-start gap-3 text-sm">
-        <input type="checkbox" checked={cayma} onChange={(e) => setCayma(e.target.checked)} className="mt-1 h-4 w-4 accent-mavi-500" />
-        {canli
-          ? <span>Ders belirtilen saatte başladığında <b>cayma hakkımın sona ereceğini</b> biliyorum. Ders başlamadan önce vazgeçersem ya da ders iptal edilirse ücretin iade edileceğini biliyorum.</span>
-          : <span>Üyeliğimin ödemeden hemen sonra açılmasını istiyorum. Dijital içerik hemen sunulduğu için <b>cayma hakkımın sona ereceğini</b> biliyor ve kabul ediyorum.</span>}
       </label>
       {!canli && <div className="border-t border-mavi-100 pt-4">
         <label htmlFor="indirim-kodu" className="block text-sm font-bold">İndirim kodu <span className="font-normal text-slate-500">(varsa)</span></label>
@@ -155,14 +147,32 @@ export default function OdemeFormu({ plan, canli, hazir, kimlikGerekli, ad, soya
           <dl className="mt-3 space-y-1 rounded-2xl bg-nane/60 px-4 py-3 text-sm" role="status">
             <div className="flex justify-between"><dt>Paket fiyatı</dt><dd className="tabular-nums">{tl(fiyatKurus)}</dd></div>
             <div className="flex justify-between text-nane-koyu"><dt>{indirim ? `İndirim (${indirim.kod})` : "Arkadaş daveti indirimi"}</dt><dd className="tabular-nums">−{tl(indirim?.indirimKurus ?? davetKurus)}</dd></div>
-            <div className="flex justify-between font-bold"><dt>Ödenecek</dt><dd className="tabular-nums">{tl(indirim?.odenecekKurus ?? fiyatKurus - davetKurus)}</dd></div>
+            <div className="flex justify-between font-bold"><dt>Ödenecek</dt><dd className="tabular-nums">{tl(odenecek)}</dd></div>
           </dl>
         )}
         {!indirim && davetKurus > 0 && <p className="mt-1 text-xs text-slate-500">Bir indirim kodu uygularsan davet indirimi yerine o geçerli olur.</p>}
       </div>}
+      <section className="border-t border-mavi-100 pt-4">
+        <h2 className="font-bold">Ön bilgilendirme formu</h2>
+        <dl className="mt-2 space-y-2 text-slate-700">
+          {[...onBilgi, ["Ödenecek toplam tutar", [`${tl(odenecek)} (KDV dahil)`]] as Bolum].map(([ad, p]) => (
+            <div key={ad}><dt className="text-sm text-slate-500">{ad}</dt><dd>{p[0]}</dd></div>
+          ))}
+        </dl>
+      </section>
+      <label className="flex items-start gap-3 text-sm">
+        <input type="checkbox" checked={sozlesme} onChange={(e) => setSozlesme(e.target.checked)} className="mt-1 h-4 w-4 accent-mavi-500" />
+        <span><Link href="/sozlesme" target="_blank" className="font-bold text-mavi-600 underline">Mesafeli Satış Sözleşmesi</Link>&apos;ni ve yukarıdaki ön bilgilendirme formunu okudum, onaylıyorum.</span>
+      </label>
+      <label className="flex items-start gap-3 text-sm">
+        <input type="checkbox" checked={cayma} onChange={(e) => setCayma(e.target.checked)} className="mt-1 h-4 w-4 accent-mavi-500" />
+        {canli
+          ? <span>Ders belirtilen saatte başladığında <b>cayma hakkımın sona ereceğini</b> biliyorum. Ders başlamadan önce vazgeçersem ya da ders iptal edilirse ücretin iade edileceğini biliyorum.</span>
+          : <span>Üyeliğimin ödemeden hemen sonra açılmasını istiyorum. Dijital içerik hemen sunulduğu için <b>cayma hakkımın sona ereceğini</b> biliyor ve kabul ediyorum.</span>}
+      </label>
       {hata && <Uyari tur="hata">{hata}</Uyari>}
-      <button disabled={bekle || !sozlesme || !cayma} className="btn-ana w-full">{bekle ? (kimlikGerekli ? "Kimlik doğrulanıyor…" : "Hazırlanıyor…") : "Güvenli ödemeye geç"}</button>
-      <p className="text-center text-xs text-slate-500">Kart bilgilerin PayTR güvenli ödeme sayfasında girilir, bize ulaşmaz.</p>
+      <button disabled={bekle || !sozlesme || !cayma} className="btn-ana w-full">{bekle ? (kimlikGerekli ? "Kimlik doğrulanıyor…" : "Hazırlanıyor…") : `Siparişi onayla ve öde (${tl(odenecek)})`}</button>
+      <p className="text-center text-xs text-slate-500">Bu sipariş ödeme yükümlülüğü doğurur. Kart bilgilerin PayTR güvenli ödeme sayfasında girilir, bize ulaşmaz.</p>
     </form>
   );
 }

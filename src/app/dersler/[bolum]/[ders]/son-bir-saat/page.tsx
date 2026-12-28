@@ -59,7 +59,7 @@ export default async function SonBirSaat({ params, searchParams }: P) {
       <nav className="yazdirmada-gizle mt-6 flex flex-wrap gap-2" aria-label="Hafta aralığı">
         {(Object.keys(ARALIKLAR) as Aralik[]).map((a) => (
           <Link key={a} href={`?aralik=${a}`} aria-current={a === aralik ? "page" : undefined}
-            className={`rounded-full px-4 py-2 text-sm font-semibold transition ${a === aralik ? "bg-mavi-700 text-white" : "bg-mavi-50 text-mavi-800 hover:bg-mavi-100"}`}>
+            className={`rounded-full px-4 py-2 text-sm font-semibold transition ${a === aralik ? "bg-dugme text-white" : "bg-mavi-50 text-mavi-800 hover:bg-mavi-100"}`}>
             {ARALIKLAR[a].ad}
           </Link>
         ))}

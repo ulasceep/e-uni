@@ -9,8 +9,9 @@ import { KimlikGirdisi, kimlikBagla, kimlikVarMi } from "@/lib/kimlik";
 import { COK_DENEME, hizSinirlari } from "@/lib/hizSiniri";
 import { indirimHesapla } from "@/lib/indirim";
 import { DAVET_ETIKETI, davetIndirimi } from "@/lib/davet";
-import { eksikAyarlar } from "@/lib/siteAyarlari";
-import { canliDersGetir, canliFiyatKurus, kayitEngeli } from "@/lib/canliDers";
+import { eksikAyarlar, siteAyarlari } from "@/lib/siteAyarlari";
+import { siparisMetni } from "@/lib/sozlesme";
+import { canliDersGetir, canliFiyatKurus, kayitEngeli, tarihSaat } from "@/lib/canliDers";
 
 const Istek = z.object({
   // Ya bir paket (üyelik) ya da bir canlı ders satın alınır
@@ -85,6 +86,12 @@ export async function POST(req: Request) {
   if (n >= 5) return NextResponse.json({ hata: "Çok fazla ödeme denemesi yaptın, biraz sonra tekrar dene." }, { status: 429 });
 
   const siparisNo = siparisNoUret();
+  // Alıcının onayladığı metin siparişle birlikte saklanır (fatura ve ispat için; hesap silinse de kalır)
+  const alici = { ad: `${oturum.profil.ad} ${oturum.profil.soyad}`, eposta: oturum.eposta, telefon, adres };
+  const metin = siparisMetni(await siteAyarlari(), {
+    ...alici, tutarKurus, canli: Boolean(canliDers), urun: p ? `e-üni ${p.ad} üyeliği` : urunAd,
+    sure: p ? `${p.gun} gün` : `${tarihSaat(canliDers!.baslangic)}, ${canliDers!.sureDk} dakika`,
+  });
   // Çift tıklama / iki sekme: aynı ürün için az önce açılmış ödeme varsa ikincisi açılmaz (kilitle, yarışsız)
   const acildi = await db.begin(async (tx) => {
     await tx`select pg_advisory_xact_lock(hashtext(${"odeme:" + oturum.kullaniciId}))`;
@@ -92,14 +99,19 @@ export async function POST(req: Request) {
       and olusturulma > now() - interval '2 minutes'
       and (${canliDers ? tx`canli_ders_id = ${canliDers.id}` : tx`plan = ${p!.id} and canli_ders_id is null`})`;
     if (acik) return false;
-    await tx`insert into odemeler (merchant_oid, kullanici_id, plan, paket_ad, gun, tutar_kurus, canli_ders_id, indirim_kodu, indirim_kurus)
+    await tx`insert into odemeler (merchant_oid, kullanici_id, plan, paket_ad, gun, tutar_kurus, canli_ders_id, indirim_kodu, indirim_kurus,
+        alici_ad, alici_eposta, alici_telefon, alici_adres, sozlesme_onay, sozlesme_metni, cayma_onay)
       values (${siparisNo}, ${oturum.kullaniciId}, ${p?.id ?? null}, ${urunAd}, ${p?.gun ?? 0}, ${tutarKurus}, ${canliDers?.id ?? null},
-              ${indirim?.kod ?? null}, ${indirim?.indirimKurus ?? 0})`;
+              ${indirim?.kod ?? null}, ${indirim?.indirimKurus ?? 0},
+              ${alici.ad}, ${alici.eposta}, ${telefon}, ${adres}, now(), ${metin}, now())`;
     return true;
+  }).catch((e) => {
+    // Güncelleme SQL'i 28 çalıştırılmadıysa sözleşme saklanamaz; saklanamayan sipariş için ödeme alınmaz
+    if (e?.code === "42703") return null;
+    throw e;
   });
+  if (acildi === null) return NextResponse.json({ hata: "Satış henüz açılmadı. Kısa süre sonra tekrar dene." }, { status: 503 });
   if (!acildi) return NextResponse.json({ hata: "Bu ürün için az önce bir ödeme başlattın. Ödeme penceresini kapattıysan 2 dakika sonra tekrar deneyebilirsin." }, { status: 429 });
-  // Cayma hakkı onayının zamanı (güncelleme SQL'i 16 kurulmadıysa ödeme yine de başlar)
-  await db`update odemeler set cayma_onay = now() where merchant_oid = ${siparisNo}`.catch((e) => console.error("cayma_onay:", e));
 
   const origin = new URL(req.url).origin;
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() || req.headers.get("x-real-ip") || "127.0.0.1";

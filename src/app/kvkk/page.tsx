@@ -1,4 +1,5 @@
 import { goster, siteAyarlari } from "@/lib/siteAyarlari";
+import YasalMetin from "@/components/YasalMetin";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "KVKK Aydınlatma Metni · e-üni" };
@@ -8,7 +9,14 @@ const bolumlerOlustur = (a: Awaited<ReturnType<typeof siteAyarlari>>): [string, 
   ["İşlenen kişisel veriler", [
     "Kimlik: ad, soyad, doğum yılı, T.C. Kimlik Numarası; yabancı uyruklu öğrencilerde yabancı kimlik numarası ve doğum tarihi.",
     "İletişim: e-posta adresi; ödeme sırasında telefon ve fatura adresi.",
+    "Sipariş: satın aldığın paket, tutar, ödeme sonucu, onayladığın sözleşme metni ve onay zamanı. Kart bilgilerin bize ulaşmaz.",
+    "Açılış listesi: listeye katıldıysan e-posta adresin, üniversiten ve bölümün.",
     "Eğitim: üniversite, bölüm, sınıf.",
+    "Ziyaret: açılan sayfa, geldiğin site, cihaz türü ve IP adresinden türetilip her gün değişen, kimliğini göstermeyen bir iz.",
+    "Bildirimler: telefon ya da tarayıcı bildirimlerini açarsan cihazının bildirim adresi.",
+    "Davet ve canlı ders: seni davet eden ya da davet ettiğin üye; kaydolduğun canlı dersler.",
+    "Asistan: kişisel asistana yazdığın mesajlar.",
+    "Akademisyen başvurusu: ad, unvan, kurum, kurum e-postası, akademik profil bağlantısı, özgeçmiş ve hakediş bilgileri.",
     "Kullanım: çözülen sınavlar, cevaplar ve sonuçlar; sınav takvimi ve çalışma planı; ders notunda “Takıldım” dediğin adımlar.",
     "Yüklediğin içerik: e-üni Asistan'a yüklediğin notlar, PDF'ler ve fotoğraflar ile Kampüs'te paylaştığın gönderi, cevap ve puanlar.",
     "İşlem güvenliği: oturum bilgileri, IP adresi, oturum açılan cihazın tarayıcı/işletim sistemi bilgisi (aynı anda en fazla 2 cihaz kuralı için).",
@@ -32,7 +40,7 @@ const bolumlerOlustur = (a: Awaited<ReturnType<typeof siteAyarlari>>): [string, 
   ]],
   ["T.C. Kimlik Numarası", [
     "T.C. Kimlik Numaran (ya da yabancı kimlik numaran), ad, soyad ve doğum yılınla (yabancı uyruklularda doğum tarihinle) birlikte yalnızca ilk üyelik satın alımında doğrulama amacıyla Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü'nün (NVİ) kimlik doğrulama servisine iletilir. Doğum günü ve ayı saklanmaz.",
-    "Numaranın kendisi sistemimizde saklanmaz; yalnızca aynı kimliğin ikinci bir hesapta kullanılmasını önlemek için geri döndürülemez şekilde şifrelenmiş bir özeti (HMAC) tutulur.",
+    "Numaranın kendisi sistemimizde saklanmaz; yalnızca aynı kimliğin ikinci bir hesapta kullanılmasını önlemek için gizli anahtarla üretilen bir özeti (HMAC) tutulur.",
   ]],
   ["Kampüs paylaşımları", [
     "Kampüs'te paylaştıkların yalnızca aynı üniversitedeki üyelere, adının ilk hâli ve soyadının baş harfiyle (ör. “Mehmet D.”) gösterilir; tam adın, e-postan ve diğer bilgilerin gösterilmez.",
@@ -40,26 +48,23 @@ const bolumlerOlustur = (a: Awaited<ReturnType<typeof siteAyarlari>>): [string, 
     "Paylaşımlarını istediğin zaman silebilirsin; hesabını sildiğinde tüm paylaşımların da silinir.",
   ]],
   ["Aktarım", [
-    "Veriler; barındırma ve veritabanı hizmeti (Vercel, Supabase), ödeme hizmeti (PayTR), kimlik doğrulama için NVİ, e-posta gönderim hizmeti (Resend) ve yapay zeka hizmeti (Anthropic) ile amaçla sınırlı olarak paylaşılır.",
-    "Yapay zeka hizmetine yalnızca işlenmesi gereken içerik (sınav cevapların, çözüm fotoğrafların ya da e-üni Asistan'a yüklediğin notlar) gönderilir; kimlik bilgilerin gönderilmez.",
-    "Barındırma, veritabanı ve yapay zeka hizmet sağlayıcılarının sunucuları yurt dışındadır. Bu aktarım KVKK m.9 kapsamında [standart sözleşme / açık rıza — hukukçu ile belirlenecek] dayanağıyla yapılır.",
+    "Veriler; barındırma ve veritabanı hizmeti (Vercel, Supabase), ödeme hizmeti (PayTR), kimlik doğrulama için NVİ ve Türkiye'deki bağlantı sunucumuz, e-posta gönderim hizmeti (Resend), yapay zeka hizmeti (Anthropic) ve bildirimi açtıysan tarayıcının bildirim hizmeti ile amaçla sınırlı olarak paylaşılır.",
+    "Yapay zeka hizmetine yalnızca işlenmesi gereken içerik (sınav cevapların, çözüm fotoğrafların, e-üni Asistan'a yüklediğin notlar, asistana yazdığın mesajlar ve ders başarı özetin) gönderilir; kimlik bilgilerin gönderilmez.",
+    "Ders videosunu açtığında video, YouTube ya da Vimeo'dan yüklenir ve bu hizmetler IP adresini görür.",
+    "Barındırma, veritabanı, e-posta, yapay zeka, bildirim ve video hizmeti sağlayıcılarının sunucuları yurt dışındadır; bu veriler KVKK m.9 kapsamında yurt dışına aktarılır.",
   ]],
+  ["Saklama süreleri", [
+    "Hesabın, sınavların, notların, paylaşımların ve mesajların: hesabın açık olduğu sürece. Hesabını sildiğinde silinir.",
+    "Sipariş ve fatura kayıtları: hesabını silsen bile vergi, ticaret ve tüketici mevzuatının öngördüğü süre boyunca.",
+    "Ziyaret kayıtları: 1 yıl.",
+    "Açılış listesi: listeden çıktığında hemen, açılış haberi gönderildikten sonra en geç 90 gün içinde silinir.",
+    "İçerik bildirimlerindeki ad ve e-posta: bildirim sonuçlandıktan sonra en geç 1 yıl içinde silinir.",
+  ]],
+  ["Çerezler", ["Yalnızca sitenin çalışması için gereken çerezler (oturum, görünüm ve açılış öncesi ekip girişi) kullanılır; reklam ya da takip çerezi yoktur."]],
   ["Hukuki sebep", ["KVKK m.5/2-c (sözleşmenin kurulması/ifası), m.5/2-ç (hukuki yükümlülük), m.5/2-f (meşru menfaat) ve gerekli hâllerde açık rızan."]],
   ["Hakların", [`KVKK m.11 uyarınca verilerinin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme, itiraz etme ve zararın giderilmesini talep etme haklarına sahipsin. Başvuruların için: ${goster(a.eposta, "iletişim e-postası")}${a.kep ? ` ya da KEP: ${a.kep}` : ""}.`]],
 ];
 
 export default async function KvkkSayfasi() {
-  const a = await siteAyarlari();
-  const bolumler = bolumlerOlustur(a);
-  return (
-    <div className="kapsayici max-w-3xl py-12">
-      <h1 className="baslik text-4xl">KVKK Aydınlatma Metni</h1>
-      {bolumler.map(([b, p]) => (
-        <section key={b} className="mt-8">
-          <h2 className="baslik text-xl">{b}</h2>
-          {p.length > 1 ? <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">{p.map((x) => <li key={x}>{x}</li>)}</ul> : <p className="mt-2 text-slate-700">{p[0]}</p>}
-        </section>
-      ))}
-    </div>
-  );
+  return <YasalMetin baslik="KVKK Aydınlatma Metni" bolumler={bolumlerOlustur(await siteAyarlari())} />;
 }

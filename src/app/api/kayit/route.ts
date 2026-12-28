@@ -61,7 +61,7 @@ async function kayitIsle(req: Request) {
     const mesajlar: Record<string, string> = {
       ad: "Adını kontrol et.", soyad: "Soyadını kontrol et.", eposta: "Geçerli bir e-posta gir.",
       sifre: "Şifre en az 8 karakter olmalı.", universite: "Üniversiteni yaz.", bolumId: "Bölümünü seç.", sinif: "Sınıfını seç.",
-      kvkk: "Devam etmek için KVKK aydınlatma metnini onaylamalısın.",
+      kvkk: "Devam etmek için KVKK aydınlatma metnini okuduğunu işaretle.",
     };
     return hata(mesajlar[String(alan)] ?? "Formu kontrol et.");
   }
