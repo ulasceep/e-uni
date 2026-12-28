@@ -31,6 +31,9 @@ export async function POST(req: Request) {
     await tx`insert into odemeler (merchant_oid, kullanici_id, plan, paket_ad, gun, tutar_kurus, saglayici)
              values (${oid}, ${k.id}, ${p.id}, ${p.ad}, ${p.gun}, ${p.fiyatKurus}, 'manuel')`;
     await tx`select odeme_onayla(${oid}, ${tx.json({ manuel: true })})`;
+    // Sonuçlanmamış PayTR siparişi kapanır; onayı sonradan gelirse ikinci üyelik açılmaz, yöneticiye haber gider
+    await tx`update odemeler set durum = 'basarisiz', tamamlanma = now(), ham_bildirim = ${tx.json({ elle_acildi: oid })}
+             where kullanici_id = ${k.id} and plan = ${p.id} and durum = 'bekliyor' and saglayici = 'paytr'`;
   });
   const [{ bitis }] = await db<{ bitis: Date }[]>`select bitis from uyelikler where odeme_oid = ${oid}`;
   await yonetimKaydi(yonetici, "uyelik-tanimla", k.id, { paket: p.id, siparisNo: oid });

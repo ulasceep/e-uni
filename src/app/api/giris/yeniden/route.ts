@@ -10,7 +10,7 @@ export async function POST(req: Request) {
   const sonuc = Istek.safeParse(await req.json().catch(() => null));
   if (!sonuc.success) return NextResponse.json({ hata: "E-posta adresi eksik." }, { status: 400 });
   const { eposta } = sonuc.data;
-  if (!(await hizSinirlari([["kod-eposta", eposta, 6, 900], ["kod-ip", istemciIp(req), 30, 900]]))) {
+  if (!(await hizSinirlari([["kod-eposta", eposta, 6, 900], ["kod-ip", istemciIp(req), 200, 900]]))) {
     return NextResponse.json({ hata: COK_DENEME }, { status: 429 });
   }
   try {

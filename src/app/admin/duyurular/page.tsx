@@ -5,11 +5,13 @@ import { pushHazirMi } from "@/lib/push";
 import { tumBolumler } from "@/lib/depo";
 import { universiteler } from "@/lib/katalog";
 import DuyuruPaneli from "./DuyuruPaneli";
+import { adminGerekli } from "@/lib/uyelik";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Duyurular · Yönetim · e-üni", robots: { index: false } };
 
 export default async function DuyurularSayfasi() {
+  await adminGerekli();
   const [liste, bolumler] = await Promise.all([duyurulariListele().catch(() => []), tumBolumler()]);
   return (
     <DuyuruPaneli

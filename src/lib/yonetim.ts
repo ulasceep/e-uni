@@ -59,10 +59,11 @@ export async function ogrenciler(p: { arama?: string; durum?: "aktif" | "pasif" 
 export async function ogrenciDetay(id: string) {
   if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
   const db = sql();
-  const [o] = await db<(OgrenciSatiri & { dogum_yili: number | null; kimlikli: boolean; yabanci: boolean; kimlik_inceleme: boolean })[]>`
+  const [o] = await db<(OgrenciSatiri & { dogum_yili: number | null; kimlikli: boolean; yabanci: boolean; kimlik_inceleme: boolean; dersKilitli: boolean })[]>`
     select pr.id, pr.ad, pr.soyad, u.email as eposta, pr.universite, pr.bolum_id, pr.sinif, pr.rol, pr.olusturulma, pr.dogum_yili, pr.tc_ozet is not null as kimlikli, pr.yabanci, pr.kimlik_inceleme,
       (select max(bitis) from uyelikler m where m.kullanici_id = pr.id) as uyelik_bitis,
       exists (select 1 from uyelikler m where m.kullanici_id = pr.id and m.baslangic <= now() and m.bitis > now()) as aktif,
+      exists (select 1 from ders_secimleri d join uyelikler m on m.id = d.kilit_uyelik where d.kullanici_id = pr.id and m.bitis > now()) as "dersKilitli",
       (select count(*)::int from sinavlar s where s.kullanici_id = pr.id) as sinav_sayisi
     from profiller pr join auth.users u on u.id = pr.id where pr.id = ${id}`;
   if (!o) return null;

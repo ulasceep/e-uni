@@ -3,12 +3,14 @@ import Link from "next/link";
 import { kampusOzeti, sikayetliIcerikler } from "@/lib/kampus";
 import { goreceliGun } from "@/lib/zaman";
 import KampusDugmeleri from "./KampusDugmeleri";
+import { adminGerekli } from "@/lib/uyelik";
 
 export const metadata: Metadata = { title: "Kampüs denetimi · e-üni", robots: { index: false } };
 
 const NEDEN: Record<string, string> = { hakaret: "Hakaret", spam: "Spam", kopya: "Kopya", telif: "Telif", kisisel: "Kişisel bilgi", diger: "Diğer" };
 
 export default async function KampusDenetimi() {
+  await adminGerekli();
   const [ozet, liste] = await Promise.all([kampusOzeti(), sikayetliIcerikler()]);
   return (
     <div className="space-y-6">

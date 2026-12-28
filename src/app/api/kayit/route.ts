@@ -55,7 +55,7 @@ async function kayitIsle(req: Request) {
   // Toplu sahte hesap açmaya karşı: kod isteyen istekler sınırlı.
   // Kod onayı ayrı sayılır (kod en fazla 5 kez denenebilir); böylece aynı kampüs ağındaki öğrenciler birbirini engellemez.
   const kodOnayi = Boolean(sonuc.success && sonuc.data.kod);
-  if (!(await hizSinirlari([kodOnayi ? ["kayit-kod-ip", istemciIp(req), 60, 900] : ["kayit-ip", istemciIp(req), 20, 3600]]))) return hata(COK_DENEME, 429);
+  if (!(await hizSinirlari([kodOnayi ? ["kayit-kod-ip", istemciIp(req), 200, 900] : ["kayit-ip", istemciIp(req), 200, 3600]]))) return hata(COK_DENEME, 429);
   if (!sonuc.success) {
     const alan = sonuc.error.issues[0]?.path[0];
     const mesajlar: Record<string, string> = {
@@ -98,7 +98,7 @@ async function kayitIsle(req: Request) {
   }
 
   if (ikiAdim && !v.kod) {
-    if (!(await hizSinirlari([["kod-eposta", v.eposta, 6, 900], ["kod-ip", istemciIp(req), 30, 900]]))) return hata(COK_DENEME, 429);
+    if (!(await hizSinirlari([["kod-eposta", v.eposta, 6, 900], ["kod-ip", istemciIp(req), 200, 900]]))) return hata(COK_DENEME, 429);
     try {
       const { bekleme } = await kodGonder({ amac: "kayit", eposta: v.eposta, veriOzet: formOzeti, kimlikInceleme: false });
       return NextResponse.json({ durum: "kod", eposta: maskele(v.eposta), bekleme });

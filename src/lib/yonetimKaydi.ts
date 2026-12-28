@@ -25,6 +25,7 @@ export const ISLEM_ADLARI: Record<string, string> = {
   "kimlik-incelendi": "Kimlik incelemesini kapattı",
   "mufredat-uret": "AI ile müfredat üretti",
   "rol": "Kullanıcı rolünü değiştirdi",
+  "ders-secimi-ac": "Öğrencinin paket ders seçimini açtı",
   "okul-duzelt": "Öğrencinin okul bilgisini düzeltti",
   "uyelik-bitir": "Üyeliği sonlandırdı",
   "uyelik-tanimla": "Elle üyelik tanımladı",

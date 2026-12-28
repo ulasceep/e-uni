@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { tumBolumler, tumDersler } from "@/lib/depo";
-import { tlYaz } from "@/lib/uyelik";
+import { adminGerekli, tlYaz } from "@/lib/uyelik";
 import { HOCA_PAY_ORANI, canliFiyatKurus, hocaHakedisleri, iadeBekleyenler, tarihSaat, tumHocalar, yonetimCanliDersler } from "@/lib/canliDers";
 import CanliYonetimi from "./CanliYonetimi";
 import DersIptalButonu from "./DersIptalButonu";
@@ -13,6 +13,7 @@ export const dynamic = "force-dynamic";
 const ayAdi = (ay: string) => new Date(`${ay}-15T12:00:00Z`).toLocaleDateString("tr-TR", { month: "long", year: "numeric" });
 
 export default async function CanliYonetimSayfasi() {
+  await adminGerekli();
   const hocalar = await tumHocalar().catch(() => null);
   if (!hocalar) return <p className="kart text-sm text-pembe-koyu">Tablo bulunamadı. Supabase SQL Editor&apos;da <b>22-guncelleme-canli-ders.sql</b> dosyasını çalıştırın.</p>;
   const [fiyat, dersler, hakedis, iadeler, bolumler, katalog] = await Promise.all([

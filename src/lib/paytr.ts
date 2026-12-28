@@ -18,6 +18,8 @@ function ayar() {
 }
 
 export const paytrHazirMi = () => ayar() !== null;
+/** Deneme modunda para çekilmez ama üyelik açılır */
+export const paytrDenemeMi = () => ayar()?.testModu === "1";
 
 const hmac = (key: string, veri: string) => createHmac("sha256", key).update(veri).digest("base64");
 

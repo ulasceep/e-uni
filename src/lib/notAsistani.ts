@@ -3,9 +3,12 @@ import { PDFDocument } from "pdf-lib";
 import { AiHatasi, NOT_MODEL, NotUygunDegil, notuIsle, type NotGirdisi, type NotVizeSorusu } from "./ai";
 import { sql } from "./db";
 import { dersGetir } from "./depo";
+import { hizSiniri } from "./hizSiniri";
 
 /** Ayda yüklenebilecek not sayısı (başarısız olanlar sayılmaz) */
 export const AYLIK_NOT_SINIRI = 30;
+/** 30 günde en çok deneme; not silmekle azalmaz (yapay zekâ gideri sınırlı kalır) */
+const AYLIK_ISLEM_SINIRI = 40;
 export const SINIRLAR = {
   pdfMb: 15,
   pdfSayfa: 30,
@@ -140,6 +143,7 @@ export async function islemeBaslat(kullaniciId: string, notId: string): Promise<
     const k = await aylikKullanim(kullaniciId);
     if (k.kalan <= 0) return `Bu ayki ${AYLIK_NOT_SINIRI} not hakkını kullandın.`;
   }
+  if (!(await hizSiniri("not-isle", kullaniciId, AYLIK_ISLEM_SINIRI, 30 * 86400))) return `Bu ayki ${AYLIK_NOT_SINIRI} not hakkını kullandın.`;
   const g = await db`update kisisel_notlar set durum = 'isleniyor', hata = null, isleme_baslangic = now()
                      where id = ${notId} and durum = ${n.durum} returning id`;
   return g.length ? null : "Bu not şu an işleniyor.";

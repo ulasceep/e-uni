@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import Sayfalama from "@/components/admin/Sayfalama";
-import { tlYaz } from "@/lib/uyelik";
+import { adminGerekli, tlYaz } from "@/lib/uyelik";
+import IadeButonu from "../canli/IadeButonu";
 import { odemeOzeti, odemeler, type OdemeOzeti } from "@/lib/yonetim";
 
 export const metadata: Metadata = { title: "Ödemeler · Yönetim · e-üni", robots: { index: false } };
@@ -23,6 +24,7 @@ function OzetKarti({ baslik, o }: { baslik: string; o: OdemeOzeti }) {
 }
 
 export default async function Odemeler({ searchParams }: { searchParams: Promise<{ durum?: string; sayfa?: string }> }) {
+  await adminGerekli();
   const { durum, sayfa: s } = await searchParams;
   const sayfa = Math.max(1, Number(s) || 1);
   const d = durum && durum in FILTRE ? durum : undefined;
@@ -67,6 +69,7 @@ export default async function Odemeler({ searchParams }: { searchParams: Promise
                     ? <span className="etiket bg-pembe text-pembe-koyu" title={`İade: ${o.iade_tarihi.toLocaleString("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "short", timeStyle: "short" })}`}>İade edildi</span>
                     : <span className={`etiket ${DURUM[o.durum][1]}`}>{DURUM[o.durum][0]}</span>}
                   {o.iade_tarihi && <span className="mt-0.5 block text-[10px] text-slate-500">{o.iade_tarihi.toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "short" })}</span>}
+                  {o.durum === "basarili" && !o.iade_tarihi && <span className="mt-1 block"><IadeButonu siparisNo={o.merchant_oid} paket /></span>}
                 </td>
               </tr>
             ))}

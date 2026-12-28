@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { bolumGetir, tumBolumler } from "@/lib/depo";
 import { universiteler } from "@/lib/katalog";
 import { tumPaketler } from "@/lib/paketler";
-import { tlYaz } from "@/lib/uyelik";
+import { adminGerekli, tlYaz } from "@/lib/uyelik";
 import { ogrenciDetay } from "@/lib/yonetim";
 import OgrenciIslemleri from "./OgrenciIslemleri";
 
@@ -12,6 +12,7 @@ export const metadata: Metadata = { title: "Öğrenci · Yönetim · e-üni", ro
 const DURUM = { basarili: "bg-nane text-nane-koyu", bekliyor: "bg-limon text-limon-koyu", basarisiz: "bg-pembe text-pembe-koyu" } as Record<string, string>;
 
 export default async function OgrenciSayfasi({ params }: { params: Promise<{ id: string }> }) {
+  await adminGerekli();
   const { id } = await params;
   const o = await ogrenciDetay(id);
   if (!o) notFound();
@@ -29,7 +30,7 @@ export default async function OgrenciSayfasi({ params }: { params: Promise<{ id:
             ))}
           </dl>
         </div>
-        <OgrenciIslemleri kullaniciId={o.id} rol={o.rol} aktif={o.aktif} paketler={paketler.map((p) => ({ id: p.id, ad: `${p.ad} (${p.gun} gün)${p.aktif ? "" : " · satış dışı"}` }))}
+        <OgrenciIslemleri kullaniciId={o.id} rol={o.rol} aktif={o.aktif} dersKilitli={o.dersKilitli} paketler={paketler.map((p) => ({ id: p.id, ad: `${p.ad} (${p.gun} gün)${p.aktif ? "" : " · satış dışı"}` }))}
           okul={{ universite: o.universite, bolumId: o.bolum_id, sinif: o.sinif }}
           universiteler={universiteler.map((u) => u.ad)} bolumler={tumBolumlerListesi.map((b) => ({ id: b.id, ad: `${b.ad}${b.duzey === "onlisans" ? " (önlisans)" : ""}` }))} />
       </div>

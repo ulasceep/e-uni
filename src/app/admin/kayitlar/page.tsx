@@ -2,13 +2,14 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import Sayfalama from "@/components/admin/Sayfalama";
 import { ISLEM_ADLARI, yonetimKayitlari } from "@/lib/yonetimKaydi";
+import { adminGerekli } from "@/lib/uyelik";
 
 export const metadata: Metadata = { title: "İşlem kaydı · Yönetim · e-üni", robots: { index: false } };
 export const dynamic = "force-dynamic";
 const BOYUT = 50;
 
 // Hedefi tanınan işlemlerde ilgili sayfaya bağlantı verilir
-const OGRENCI_ISLEMLERI = new Set(["rol", "okul-duzelt", "uyelik-bitir", "uyelik-tanimla", "kimlik-incelendi"]);
+const OGRENCI_ISLEMLERI = new Set(["rol", "okul-duzelt", "ders-secimi-ac", "uyelik-bitir", "uyelik-tanimla", "kimlik-incelendi"]);
 
 const ayrintiYaz = (a: Record<string, unknown>) =>
   Object.entries(a)
@@ -17,6 +18,7 @@ const ayrintiYaz = (a: Record<string, unknown>) =>
     .join(" · ");
 
 export default async function IslemKaydi({ searchParams }: { searchParams: Promise<{ islem?: string; sayfa?: string }> }) {
+  await adminGerekli();
   const { islem: i, sayfa: s } = await searchParams;
   const sayfa = Math.max(1, Number(s) || 1);
   const islem = i && i in ISLEM_ADLARI ? i : undefined;

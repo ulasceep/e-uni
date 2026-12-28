@@ -38,5 +38,5 @@ export async function hizSinirlari(kurallar: [tur: string, kimlik: string, sinir
 export const COK_DENEME = "Çok fazla deneme yapıldı. Lütfen birkaç dakika sonra tekrar dene.";
 
 export async function hizSayaclariniTemizle(): Promise<number> {
-  return (await sql()`delete from hiz_sayaclari where pencere_bas < now() - interval '1 day'`).count;
+  return (await sql()`delete from hiz_sayaclari where pencere_bas < now() - (case when anahtar like 'not-isle:%' then interval '31 days' else interval '1 day' end)`).count;
 }

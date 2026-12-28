@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { HAZIRLIK_YOLLARI, ODEME_SINIRLARI, UZUNTU, YARAR } from "@/lib/anket";
 import { anketYorumlari, kanitRaporu } from "@/lib/kanit";
-import { tlYaz } from "@/lib/uyelik";
+import { adminGerekli, tlYaz } from "@/lib/uyelik";
 import Yazdir from "./Yazdir";
 
 export const metadata: Metadata = { title: "Kanıt raporu · Yönetim · e-üni", robots: { index: false } };
@@ -31,6 +31,7 @@ const dagilim = (secenekler: Record<string, string>, d: Record<string, number>, 
 
 /** Yatırım ve destek başvurularına eklenecek, gerçek kayıtlardan sayılan ölçümler */
 export default async function KanitRaporu() {
+  await adminGerekli();
   const [k, yorumlar] = await Promise.all([kanitRaporu(), anketYorumlari()]);
   if (!k) return <p className="kart text-sm text-pembe-koyu">Rapor hazırlanamadı. Supabase SQL Editor&apos;da <b>25-guncelleme-anket-tahmin-bildirim.sql</b> dosyasını çalıştırın.</p>;
   const { kullanim: u, tahmin: t } = k;

@@ -9,6 +9,7 @@ import { KimlikGirdisi, kimlikBagla, kimlikVarMi } from "@/lib/kimlik";
 import { COK_DENEME, hizSinirlari } from "@/lib/hizSiniri";
 import { indirimHesapla } from "@/lib/indirim";
 import { DAVET_ETIKETI, davetIndirimi } from "@/lib/davet";
+import { eksikAyarlar } from "@/lib/siteAyarlari";
 import { canliDersGetir, canliFiyatKurus, kayitEngeli } from "@/lib/canliDers";
 
 const Istek = z.object({
@@ -43,6 +44,10 @@ export async function POST(req: Request) {
   if (canli) {
     const engel = await kayitEngeli(oturum, canliDers);
     if (engel) return NextResponse.json({ hata: engel }, { status: 400 });
+  }
+  // Sözleşmede satıcı bilgisi boşken satış yapılmaz
+  if (oturum.profil.rol !== "admin" && (await eksikAyarlar()).length) {
+    return NextResponse.json({ hata: "Satış henüz açılmadı. Kısa süre sonra tekrar dene." }, { status: 403 });
   }
   // İçeriği hazır olmayan bölüme satış yapılmaz (yönetici deneme amaçlı satın alabilir)
   // İngilizce Hazırlık bölümden bağımsızdır; bölüm satış ayarı ona uygulanmaz

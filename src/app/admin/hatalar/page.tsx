@@ -4,11 +4,13 @@ import HataListesi from "./HataListesi";
 import BildirimListesi from "./BildirimListesi";
 import SupheliSorular from "./SupheliSorular";
 import { supheliSorular } from "@/lib/soruKalitesi";
+import { adminGerekli } from "@/lib/uyelik";
 
 export const metadata: Metadata = { title: "Soru hataları · Yönetim · e-üni", robots: { index: false } };
 export const dynamic = "force-dynamic";
 
 export default async function HatalarSayfasi() {
+  await adminGerekli();
   // Aynı soruya gelen bildirimler tek satırda toplanır; en çok bildirilen üstte
   const satirlar = await sql()<{ soru_id: string; ders_id: string | null; hafta: number | null; zorluk: string | null; metin: string | null; durum: string; sayi: number; aciklamalar: string[]; son: Date }[]>`
     select h.soru_id, s.ders_id, s.hafta, s.zorluk, s.metin,

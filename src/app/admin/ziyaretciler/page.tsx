@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import SutunGrafik from "@/components/admin/SutunGrafik";
 import { ziyaretRaporu } from "@/lib/ziyaretler";
+import { adminGerekli } from "@/lib/uyelik";
 
 export const metadata: Metadata = { title: "Ziyaretçiler · Yönetim · e-üni", robots: { index: false } };
 
@@ -32,6 +33,7 @@ function Liste({ baslik, satirlar }: { baslik: string; satirlar: { ad: string; d
 }
 
 export default async function Ziyaretciler({ searchParams }: { searchParams: Promise<{ gun?: string }> }) {
+  await adminGerekli();
   const istenen = Number((await searchParams).gun);
   const gun = ARALIKLAR.includes(istenen) ? istenen : 30;
   const r = await ziyaretRaporu(gun);

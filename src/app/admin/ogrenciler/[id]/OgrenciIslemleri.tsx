@@ -5,8 +5,8 @@ import { useState } from "react";
 import { Uyari } from "@/components/FormKutusu";
 import AramaliSecim from "@/components/AramaliSecim";
 
-export default function OgrenciIslemleri({ kullaniciId, rol, aktif, paketler, okul, universiteler, bolumler }: {
-  kullaniciId: string; rol: string; aktif: boolean; paketler: { id: string; ad: string }[];
+export default function OgrenciIslemleri({ kullaniciId, rol, aktif, dersKilitli, paketler, okul, universiteler, bolumler }: {
+  kullaniciId: string; rol: string; aktif: boolean; dersKilitli: boolean; paketler: { id: string; ad: string }[];
   okul: { universite: string; bolumId: string; sinif: number }; universiteler: string[]; bolumler: { id: string; ad: string }[];
 }) {
   const router = useRouter();
@@ -39,6 +39,11 @@ export default function OgrenciIslemleri({ kullaniciId, rol, aktif, paketler, ok
           <button disabled={bekle || !paket} onClick={() => istek("/api/admin/uyelik", { kullaniciId, paket }, (j) => `Üyelik tanımlandı. Bitiş: ${new Date(j.bitis!).toLocaleDateString("tr-TR")}`)} className="btn-ana shrink-0 px-4 py-2 text-sm">Ver</button>
         </div>
       </div>
+      {dersKilitli && (
+        <button disabled={bekle} onClick={() => istek("/api/admin/ogrenci", { islem: "ders-secimi-ac", kullaniciId }, () => "Ders seçimi açıldı; öğrenci derslerini yeniden seçebilir.", "Öğrenci dönemlik paketinin derslerini yeniden seçebilecek. Emin misin?")} className="btn-cerceve w-full py-2 text-sm">
+          Ders seçimini aç
+        </button>
+      )}
       {aktif && (
         <button disabled={bekle} onClick={() => istek("/api/admin/ogrenci", { islem: "uyelik-bitir", kullaniciId }, () => "Üyelik sonlandırıldı.", "Bu öğrencinin aktif ve sıradaki tüm üyelikleri şimdi sonlandırılacak. Emin misin?")} className="btn-cerceve w-full border-pembe-koyu/30 py-2 text-sm text-pembe-koyu hover:bg-pembe">
           Üyeliği sonlandır

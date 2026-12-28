@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import { tumBolumler } from "@/lib/depo";
 import { tumIstekler } from "@/lib/icerikIstek";
 import IstekListesi from "./IstekListesi";
+import { adminGerekli } from "@/lib/uyelik";
 
 export const metadata: Metadata = { title: "İstekler · Yönetim · e-üni", robots: { index: false } };
 export const dynamic = "force-dynamic";
 
 export default async function IsteklerSayfasi() {
+  await adminGerekli();
   const [istekler, bolumler] = await Promise.all([tumIstekler(), tumBolumler()]);
   const bolumAdi = new Map(bolumler.map((b) => [b.id, b.ad]));
   const satirlar = istekler.map((i) => ({

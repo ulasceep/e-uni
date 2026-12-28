@@ -20,7 +20,7 @@ export async function POST(req: Request) {
   if (!sonuc.success) return hata("E-posta ve şifreni gir.", 400);
   const { eposta, sifre } = sonuc.data;
   // Şifre tahmin saldırılarına karşı kişi (IP) ve hesap başına deneme sınırı
-  if (!(await hizSinirlari([["giris-ip", istemciIp(req), 30, 900], ["giris-eposta", eposta, 10, 900]]))) return hata(COK_DENEME, 429);
+  if (!(await hizSinirlari([["giris-ip", istemciIp(req), 200, 900], ["giris-eposta", eposta, 10, 900]]))) return hata(COK_DENEME, 429);
 
   // E-posta kodu zorunlu: e-posta servisi (Resend) kurulmadıysa kod gönderilemez, giriş/kayıt yapılmaz (kod atlanmaz)
   // EPOSTA_KODU_GECICI_KAPALI=1: e-posta servisi kurulana kadar kodsuz giriş/kayıt (yalnızca Vercel'den bilerek açılır)
@@ -40,7 +40,7 @@ export async function POST(req: Request) {
   const sid = belirtectenOturum(data.session.access_token);
 
   if (ikiAdim) {
-    if (!(await hizSinirlari([["kod-eposta", eposta, 6, 900], ["kod-ip", istemciIp(req), 30, 900]]))) {
+    if (!(await hizSinirlari([["kod-eposta", eposta, 6, 900], ["kod-ip", istemciIp(req), 200, 900]]))) {
       await supabase.auth.signOut({ scope: "local" }).catch(() => undefined);
       return hata(COK_DENEME, 429);
     }

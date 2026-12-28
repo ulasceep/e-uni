@@ -1,9 +1,9 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import SutunGrafik from "@/components/admin/SutunGrafik";
-import { tlYaz } from "@/lib/uyelik";
+import { adminGerekli, tlYaz } from "@/lib/uyelik";
 import { aiHazirMi } from "@/lib/ai";
-import { paytrHazirMi } from "@/lib/paytr";
+import { paytrDenemeMi, paytrHazirMi } from "@/lib/paytr";
 import { genelIstatistik, gunlukKayitlar, kayitKaynaklari } from "@/lib/yonetim";
 import KayitKaynaklari from "@/components/admin/KayitKaynaklari";
 import { ikiAdimAcikMi } from "@/lib/dogrulamaKodu";
@@ -23,6 +23,7 @@ import YorumOnayi from "@/components/admin/YorumOnayi";
 export const metadata: Metadata = { title: "Yönetim · e-üni", robots: { index: false } };
 
 export default async function GenelBakis() {
+  await adminGerekli();
   const [s, gunluk, ai, istekler, kimlik, kaynaklar, icerikIstek, yorumlar, ziyaretci, eksikKunye, ornekKunye] = await Promise.all([
     genelIstatistik(), gunlukKayitlar(30), notMaliyeti().catch(() => null), acikIstekler().catch(() => []),
     sql()<{ id: string; ad: string; universite: string }[]>`select id, ad || ' ' || soyad as ad, universite from profiller where kimlik_inceleme order by ad limit 50`.catch(() => []),
@@ -55,6 +56,12 @@ export default async function GenelBakis() {
           return k.href ? <Link key={k.ad} href={k.href} className="kart transition hover:shadow-kabarik">{icerik}</Link> : <div key={k.ad} className="kart">{icerik}</div>;
         })}
       </div>
+
+      {paytrDenemeMi() && (
+        <p className="rounded-2xl bg-pembe px-4 py-4 text-base font-bold text-pembe-koyu">
+          Ödeme DENEME modunda: para gelmez ama üyelik açılır. Gerçek satıştan önce Vercel&apos;de PAYTR_TEST_MODE değerini 0 yapıp yeniden yayınla.
+        </p>
+      )}
 
       {(eksikKunye.length > 0 || ornekKunye.length > 0) && (
         <p className="rounded-2xl bg-pembe px-4 py-2.5 text-sm text-pembe-koyu">

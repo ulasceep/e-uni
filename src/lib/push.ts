@@ -61,7 +61,7 @@ export async function bugunGonderilmemisAboneler(bugun: string, limit: number): 
   return sql()<AboneSatiri[]>`
     select endpoint, kullanici_id, p256dh, auth from push_abonelikleri
     where son_gonderim is null or son_gonderim < ${bugun}::date
-    order by kullanici_id limit ${limit}`;
+    order by son_gonderim nulls first, kullanici_id limit ${limit}`;
 }
 
 export async function gonderildiIsaretle(kullaniciId: string, bugun: string): Promise<void> {

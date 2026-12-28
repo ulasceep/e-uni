@@ -3,11 +3,13 @@ import { sql } from "@/lib/db";
 import { hazirBolumIdleri, satisaHazirBolumIdleri, tumBolumler } from "@/lib/depo";
 import { satisAyarlari } from "@/lib/satis";
 import SatisPaneli from "./SatisPaneli";
+import { adminGerekli } from "@/lib/uyelik";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Satış · Yönetim · e-üni", robots: { index: false } };
 
 export default async function SatisSayfasi() {
+  await adminGerekli();
   const [bolumler, kismi, hazir, elle, ogrenciler] = await Promise.all([
     tumBolumler(), hazirBolumIdleri().catch(() => new Set<string>()), satisaHazirBolumIdleri().catch(() => new Set<string>()), satisAyarlari(),
     sql()<{ bolum_id: string; n: number }[]>`select bolum_id, count(*)::int as n from profiller group by bolum_id`,

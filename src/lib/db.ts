@@ -13,7 +13,8 @@ function baglan() {
   if (!url) throw new Error("DATABASE_URL tanımlı değil (.env.local / Vercel ortam değişkenleri).");
   // max_pipeline: 1 → bir bağlantıda aynı anda tek sorgu. Supabase havuzu (Supavisor, transaction modu)
   // aynı bağlantıdan üst üste gönderilen sorgularda takılabiliyor; fazla sorgular boş bağlantı bekler.
-  return postgres(url, { prepare: false, max: 5, max_pipeline: 1, idle_timeout: 20, connect_timeout: 10 });
+  const yerel = /@(localhost|127\.0\.0\.1)[:/]/.test(url);
+  return postgres(url, { ssl: yerel ? false : "require", prepare: false, max: 5, max_pipeline: 1, idle_timeout: 20, connect_timeout: 10 });
 }
 
 export function sql() {

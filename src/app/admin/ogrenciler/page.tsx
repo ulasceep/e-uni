@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import Sayfalama from "@/components/admin/Sayfalama";
 import { tumBolumler } from "@/lib/depo";
 import { ogrenciler } from "@/lib/yonetim";
+import { adminGerekli } from "@/lib/uyelik";
 
 export const metadata: Metadata = { title: "Öğrenciler · Yönetim · e-üni", robots: { index: false } };
 const BOYUT = 25;
 
 export default async function Ogrenciler({ searchParams }: { searchParams: Promise<{ q?: string; durum?: string; sayfa?: string }> }) {
+  await adminGerekli();
   const { q, durum, sayfa: s } = await searchParams;
   const sayfa = Math.max(1, Number(s) || 1);
   const d = durum === "aktif" || durum === "pasif" || durum === "admin" ? durum : undefined;

@@ -2,6 +2,7 @@
 // Doğrudan çalıştırma yerine: npm run test  (scripts/test/calistir.sh sunucuyu ve sahte servisleri kendisi açar)
 import { createRequire } from "node:module";
 import { createHmac } from "node:crypto";
+import { readdirSync } from "node:fs";
 import postgres from "postgres";
 const require = createRequire(import.meta.url);
 const { request } = require("playwright");
@@ -99,6 +100,19 @@ await sql`insert into indirim_kodlari (kod, oran, aciklama) values (${KOD}, 20, 
 await sql`insert into bolum_satis (bolum_id, acik) values ('hemsirelik', true) on conflict (bolum_id) do update set acik = true`;
 const [paket] = await sql`select id, fiyat_kurus from paketler where id = 'yil'`;
 let siparisNo;
+const eskiAyarlar = await sql`select anahtar, deger from site_ayarlari`;
+await test("Şirket bilgileri boşken satış başlamaz", async () => {
+  const rol = (r) => sql`update profiller set rol = ${r} where id = (select id from auth.users where email = ${eposta})`;
+  const ayar = (d) => ctx.patch("/api/admin/ayarlar", { data: d });
+  const odeme = { plan: "yil", telefon: "05551234567", adres: "Test Mahallesi Deneme Sokak No:1 Çorum", sozlesme: true, cayma: true };
+  await rol("admin");
+  esit((await ayar({ unvan: "" })).status(), 200, "ayarı boşalt");
+  await rol("ogrenci");
+  esit((await ctx.post("/api/odeme/baslat", { data: odeme })).status(), 403, "boş bilgiyle ödeme");
+  await rol("admin");
+  esit((await ayar({ unvan: "Deneme A.Ş.", adres: "Deneme Mah. No:1 Çorum", vergiDairesi: "Çorum", vergiNo: "1111111111", eposta: "destek@ornek.com", telefon: "0 555 000 00 00" })).status(), 200, "ayarları doldur");
+  await rol("ogrenci");
+});
 await test("Kod önizlemesi %20 indirimi doğru hesaplar, olmayan kod reddedilir", async () => {
   let r = await ctx.post("/api/odeme/kod", { data: { plan: "yil", kod: KOD.toLowerCase() } });
   const j = await r.json();
@@ -201,6 +215,43 @@ await test("Yönetici ödemeleri Excel'e indirir, öğrenci indiremez", async ()
   dogru(metin.startsWith("\uFEFF\"Tarih\";"), "başlık satırı");
   dogru(metin.includes(siparis2) && metin.includes("\"DAVET\""), "davet ödemesi listede yok");
 });
+
+const basariBildir = async (oid) => {
+  const [o] = await sql`select tutar_kurus from odemeler where merchant_oid = ${oid}`;
+  return paytrBildirimi(oid, o.tutar_kurus, createHmac("sha256", PAYTR_KEY).update(oid + PAYTR_SALT + "success" + o.tutar_kurus).digest("base64"));
+};
+const uyelikAcik = async (oid) => (await sql`select 1 from uyelikler where odeme_oid = ${oid} and bitis > now()`).length;
+const [{ id: ogrenci2 }] = await sql`select id from auth.users where email = ${eposta2}`;
+await test("Önce başarısız, sonra başarılı gelen ödeme üyeliği açar; iade üyeliği kapatır, diğerine dokunmaz", async () => {
+  const [{ merchant_oid: oid }] = await sql`select merchant_oid from odemeler where kullanici_id = ${ogrenci2} and durum = 'bekliyor'`;
+  const hash = createHmac("sha256", PAYTR_KEY).update(oid + PAYTR_SALT + "failed" + "0").digest("base64");
+  await anonim.post("/api/odeme/bildirim", { form: { merchant_oid: oid, status: "failed", total_amount: "0", hash } });
+  esit((await sql`select durum from odemeler where merchant_oid = ${oid}`)[0].durum, "basarisiz", "ilk bildirim");
+  await basariBildir(oid);
+  esit(await uyelikAcik(oid), 1, "başarı sonrası üyelik");
+  esit((await ctx2.post("/api/admin/canli", { data: { islem: "iade", siparisNo: oid } })).status(), 401, "öğrenci iade işaretleyemez");
+  esit((await ctx.post("/api/admin/canli", { data: { islem: "iade", siparisNo: oid } })).status(), 200, "iade");
+  esit(await uyelikAcik(oid), 0, "iade sonrası üyelik");
+  esit(await uyelikAcik(siparis2), 1, "diğer üyelik");
+});
+await test("İlk paket iade edilince sıradaki üyelik hemen başlar", async () => {
+  const ver = async () => { await ctx.post("/api/admin/uyelik", { data: { kullaniciId: ogrenci2, paket: "yil" } }); return (await sql`select odeme_oid from uyelikler where kullanici_id = ${ogrenci2} order by olusturulma desc limit 1`)[0].odeme_oid; };
+  const oid = await ver();
+  await ctx.post("/api/admin/canli", { data: { islem: "iade", siparisNo: siparis2 } });
+  const [u] = await sql`select baslangic <= now() as basladi, round(extract(epoch from bitis - now()) / 86400)::int as gun from uyelikler where odeme_oid = ${oid}`;
+  dogru(u.basladi && Math.abs(u.gun - 365) <= 1, `başladı: ${u.basladi}, kalan gün: ${u.gun}`);
+});
+await test("Elle üyelik verilince bekleyen sipariş kapanır; geç gelen onay ikinci üyelik açmaz, yöneticiye haber gider", async () => {
+  const oid = `EUTEST${no}`;
+  await sql`insert into odemeler (merchant_oid, kullanici_id, plan, paket_ad, gun, tutar_kurus) values (${oid}, ${ogrenci2}, 'yil', 'Yıllık', 365, 1000)`;
+  esit((await ctx.post("/api/admin/uyelik", { data: { kullaniciId: ogrenci2, paket: "yil" } })).status(), 200, "elle üyelik");
+  esit((await sql`select durum from odemeler where merchant_oid = ${oid}`)[0].durum, "basarisiz", "bekleyen sipariş");
+  esit(await (await basariBildir(oid)).text(), "OK", "geç bildirim");
+  esit(await uyelikAcik(oid), 0, "ikinci üyelik");
+  dogru((await sonEposta("hata@ornek.com", "Ödeme alındı"))?.text.includes(oid), "yönetici uyarısı gelmedi");
+});
+// 10 dakikadaki ödeme denemesi sınırı sonraki testleri engellemesin
+await sql`update odemeler set olusturulma = olusturulma - interval '1 hour' where kullanici_id = ${ogrenci2}`;
 
 console.log("\nCanlı dersler");
 const eposta3 = `test${no}h@ornek.com`;
@@ -501,6 +552,22 @@ await test("Kâğıt çözüm fotoğrafı satır satır kontrol edilir; bozuk do
   esit((await ctx.patch("/api/cozum", { data: { id: j.id, dogru: false } })).status(), 200, "okuma geri bildirimi");
 });
 
+console.log("\nYönetim sayfaları gizliliği");
+await test("Öğrenci hiçbir yönetim sayfasının ham yanıtında veri göremez", async () => {
+  const [{ id }] = await sql`select id from auth.users where email = ${eposta}`;
+  const klasor = new URL("../../src/app/admin", import.meta.url).pathname;
+  const yollar = readdirSync(klasor, { recursive: true }).filter((y) => /(^|\/)page\.tsx$/.test(y))
+    .map((y) => `/admin/${y.replace(/\/?page\.tsx$/, "")}`.replace(/\/$/, "").replace("[id]", id));
+  dogru(yollar.length >= 17, `yalnızca ${yollar.length} sayfa bulundu`);
+  for (const yol of yollar) for (const headers of [{}, { RSC: "1" }]) {
+    const r = await ctx2.get(yol, { headers });
+    const govde = await r.text();
+    const sizan = (govde.match(/(?!destek@)\b[\w.+-]+@(ornek\.com|demo\.co)/g) ?? []);
+    dogru(!sizan.length, `${yol}: ${sizan.length} e-posta sızdı`);
+    dogru(r.status() !== 200 || govde.includes("NEXT_REDIRECT"), `${yol}: yönlendirme yok (${r.status()})`);
+  }
+});
+
 console.log("\nHata takibi ve zamanlanmış görevler");
 await test("Sunucu hatasında yöneticiye tek e-posta gider (tekrarında gitmez)", async () => {
   const once = (await epostalar()).filter((e) => e.to?.[0] === "hata@ornek.com").length;
@@ -518,6 +585,8 @@ await test("Zamanlanmış görev gizli anahtarsız çalışmaz", async () => {
 });
 
 await sql`delete from indirim_kodlari where kod = ${KOD}`;
+await sql`delete from site_ayarlari`;
+if (eskiAyarlar.length) await sql`insert into site_ayarlari ${sql(eskiAyarlar)}`;
 await sql.end();
 console.log(`\n${gecen} test geçti, ${kalan} test başarısız.\n`);
 process.exit(kalan ? 1 : 0);

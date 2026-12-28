@@ -1,6 +1,7 @@
 import { sql } from "@/lib/db";
 import { bildirimDogrula } from "@/lib/paytr";
 import { makbuzGonder } from "@/lib/makbuz";
+import { hataBildir } from "@/lib/hataBildirimi";
 
 /**
  * PayTR Bildirim URL'i (PayTR Mağaza Paneli > Ayarlar > Bildirim URL).
@@ -17,11 +18,23 @@ export async function POST(req: Request) {
   const db = sql();
   const [odeme] = await db<{ tutar_kurus: number; durum: string }[]>`
     select tutar_kurus, durum from odemeler where merchant_oid = ${alanlar.merchant_oid}`;
-  if (!odeme || odeme.durum !== "bekliyor") return new Response("OK"); // bilinmeyen veya zaten işlenmiş: tekrar gönderilmesin
+  const basarili = alanlar.status === "success";
+  // Bilinmeyen veya zaten işlenmiş: tekrar gönderilmesin. Önce "başarısız" gelmiş siparişe sonradan gelen onay ise işlenir.
+  if (!odeme || odeme.durum === "basarili" || (odeme.durum === "basarisiz" && !basarili)) return new Response("OK");
 
   const ham = db.json(Object.fromEntries([...(f?.entries() ?? [])].filter(([k]) => k !== "hash").map(([k, v]) => [k, String(v)])));
-  if (alanlar.status === "success" && Number(alanlar.total_amount) >= odeme.tutar_kurus) {
-    const [{ onaylandi }] = await db<{ onaylandi: boolean }[]>`select odeme_onayla(${alanlar.merchant_oid}, ${ham}) as onaylandi`;
+  if (basarili) {
+    const onaylandi = Number(alanlar.total_amount) >= odeme.tutar_kurus && await db.begin(async (tx) => {
+      // Yönetici bu siparişin yerine elle üyelik verdiyse ikinci kez açılmaz
+      await tx`update odemeler set durum = 'bekliyor' where merchant_oid = ${alanlar.merchant_oid} and durum = 'basarisiz'
+               and not coalesce(ham_bildirim ? 'elle_acildi', false)`;
+      const [r] = await tx<{ onaylandi: boolean }[]>`select odeme_onayla(${alanlar.merchant_oid}, ${ham}) as onaylandi`;
+      return r.onaylandi;
+    });
+    if (!onaylandi) {
+      await hataBildir(new Error(`Ödeme alındı ama üyelik açılmadı. Sipariş: ${alanlar.merchant_oid}. PayTR panelinden kontrol edin.`), "/api/odeme/bildirim", "POST", "ödeme")
+        .catch((e) => console.error("ödeme uyarısı:", e));
+    }
     // Makbuz e-postası; gönderilemese de ödeme onayı geçerlidir (PayTR'a yine "OK" dönülür)
     if (onaylandi) await makbuzGonder(alanlar.merchant_oid, new URL(req.url).origin).catch((e) => console.error("makbuz e-postası:", e));
   } else {

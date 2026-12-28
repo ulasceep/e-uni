@@ -309,8 +309,21 @@ export async function iadeKolonuVar(): Promise<boolean> {
 /** Yönetici kartına iadeyi yaptıktan sonra ödemeyi "İade edildi" diye işaretler (gelirden düşer, listeden çıkar) */
 export async function iadeIsaretle(siparisNo: string): Promise<boolean> {
   if (!(await iadeKolonuVar())) return false;
-  const r = await sql()`update odemeler set iade_tarihi = now() where merchant_oid = ${siparisNo} and durum = 'basarili' and iade_tarihi is null`;
-  return r.count > 0;
+  return sql().begin(async (tx) => {
+    const r = await tx`update odemeler set iade_tarihi = now() where merchant_oid = ${siparisNo} and durum = 'basarili' and iade_tarihi is null`;
+    if (!r.count) return false;
+    // İade edilen paketin üyeliği biter; aynı türden sıradaki üyelikler kalan süre kadar öne çekilir
+    const [u] = await tx<{ kullanici_id: string; eski_bitis: Date; kalan: string; tur: string }[]>`
+      select u.kullanici_id, u.bitis as eski_bitis, (u.bitis - greatest(u.baslangic, now()))::text as kalan, coalesce(p.tur, 'bolum') as tur
+      from uyelikler u left join paketler p on p.id = u.plan where u.odeme_oid = ${siparisNo} and u.bitis > now()`;
+    if (u) {
+      await tx`update uyelikler set baslangic = least(baslangic, now() - interval '1 second'), bitis = now() where odeme_oid = ${siparisNo}`;
+      await tx`update uyelikler s set baslangic = s.baslangic - ${u.kalan}::interval, bitis = s.bitis - ${u.kalan}::interval
+               where s.kullanici_id = ${u.kullanici_id} and s.baslangic >= ${u.eski_bitis}
+                 and coalesce((select tur from paketler where id = s.plan), 'bolum') = ${u.tur}`;
+    }
+    return true;
+  });
 }
 
 /** Öğrenci bu derse kaydolabilir mi? Engel varsa nedenini döndürür (sayfa ve ödeme başlatma aynı kuralı kullanır). */

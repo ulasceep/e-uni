@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { sql } from "@/lib/db";
 import { katalogBolumleri } from "@/lib/katalog";
 import AcilisEpostasi from "./AcilisEpostasi";
+import { adminGerekli } from "@/lib/uyelik";
 
 export const metadata: Metadata = { title: "Bekleme listesi · Yönetim · e-üni", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -9,6 +10,7 @@ export const dynamic = "force-dynamic";
 const bolumAdi = new Map(katalogBolumleri.map((b) => [b.id, `${b.ad}${b.duzey === "onlisans" ? " (Önlisans)" : ""}`]));
 
 export default async function BeklemeSayfasi() {
+  await adminGerekli();
   const db = sql();
   const veri = await Promise.all([
     db<{ bolum: string; sayi: number }[]>`select bolum, count(*)::int as sayi from bekleme_listesi group by bolum order by sayi desc, bolum limit 50`,
