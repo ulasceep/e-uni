@@ -45,9 +45,17 @@ Talusun makarası **önde geniş, arkada dardır**. Dorsifleksiyonda geniş böl
 
 **Subtalar eklem**, talusun altı ile kalkaneus arasındadır. Ekseni eğiktir: arkadan öne, yukarıya ve içe doğru uzanır. Yerden yaklaşık 42° yukarı, ayağın orta çizgisinden yaklaşık 16° içe eğimlidir. Eğik eksen nedeniyle hareketi tek düzlemde kalmaz; en belirgin parçası **inversiyon** (tabanın içe bakması) ve **eversiyondur** (tabanın dışa bakması). İnversiyon açıklığı eversiyonun yaklaşık iki katıdır.
 
+Eğik ekseni menteşeli bir kapıya benzetin: menteşe eğik takılırsa kapı açılırken hem döner hem yükselir. Subtalar eklemde de ayağın yana yatması ile bacağın kendi çevresinde dönmesi birbirine bağlıdır. Eklem böylece **dönüştürücü** gibi çalışır: bacaktaki dönmeyi ayakta yana yatmaya, ayaktaki yana yatmayı bacakta dönmeye çevirir.
+
+**Donarsa ne olur?** Subtalar eklemi kaynaşmış (artrodez) ya da artritle sertleşmiş kişi düz zeminde iyi yürür, eğimli ve taşlı yolda zorlanır; çünkü taban zemine uyamaz ve dönme isteği talokrural ekleme biner. Ergoterapide bahçe yolunu düzleştirmek, geniş tabanlı ayakkabı seçmek ve rampada baston kullanmak bu kaybı karşılar.
+
 ### 2.3. Midtarsal (transvers tarsal) eklem
 
 **Midtarsal eklem** (Chopart eklemi) iki eklemin birlikte çalışmasıdır: içte **talonaviküler**, dışta **kalkaneoküboid** eklem. Arka ayak ile orta ayağı birleştirir. Arka ayak ne yaparsa yapsın ön ayağın yere düz basabilmesi bu eklem sayesindedir. Engebeli zeminde topuk yana yatarken parmakların yerde kalması buna örnektir.
+
+Sertliği arka ayağın konumuna bağlıdır. Topuk **eversiyonda** iken iki eklemin eksenleri birbirine yaklaşık paraleldir, eklem kolay oynar ve ayak esnektir. Topuk **inversiyona** gelince eksenler kesişir, eklem kilitlenir ve ayak itme için sert bir kola dönüşür. Yürüyüşün başında esneklik, sonunda sertlik gerekir; geçişi bu eklem sağlar.
+
+**Klinikte:** Tibialis posterior çalışmıyorsa topuk inversiyona gelemez, midtarsal eklem kilitlenmez ve parmak ucuna kalkmak zorlaşır. "Tek ayakta parmak ucuna kalk" testinde topuğun içe dönmemesi bunun belirtisidir.
 
 ### 2.4. Öne doğru diğer eklemler
 
@@ -91,6 +99,15 @@ Burkulmaların büyük bölümü **inversiyon burkulmasıdır**. Üç neden üst
 ### Tibiofibular birleşme (sindesmoz)
 
 Tibia ile fibulanın alt uçlarını güçlü bağlar birbirine tutar. Zorlu dorsifleksiyon ve dışa dönmede talusun geniş ön bölümü çatalı açmaya çalışır ve bu bağlar yaralanabilir. "Yüksek ayak bileği burkulması" denen bu durum daha yavaş iyileşir.
+
+| | Dış yan bağ burkulması | Sindesmoz yaralanması |
+|---|---|---|
+| Mekanizma | Plantar fleksiyon + inversiyon | Dorsifleksiyon + dışa dönme |
+| Ağrının yeri | Dış malleolun önü ve altı | Bileğin üstü, iki kemiğin arası |
+| Ağrıyı artıran | Ayağı içe çevirmek | Ayağı dışa döndürmek, baldırı ortadan sıkmak |
+| İyileşme | Daha hızlı | Daha yavaş |
+
+Çatalın açılması küçük görünse de önemlidir: talus yana kayarsa temas alanı küçülür, aynı yük daha dar kıkırdağa biner ve basınç artar. Ağrı merdiven inerken ve çömelirken belirginleşir, çünkü ikisi de dorsifleksiyon ister.
 
 ## 4. Pronasyon ve supinasyon
 
@@ -166,6 +183,19 @@ Bu basit model kasları hesaba katmaz; amacı oranı göstermektir. Düztabanlı
 
 - **Pes planus** (düztabanlık): İç ark alçaktır, topuk valgustadır. Ark parmak ucuna kalkınca beliriyorsa **esnek**, belirmiyorsa **rijit** düztabanlıktır. Darbeyi iyi alır, itmede zayıftır.
 - **Pes kavus** (yüksek ark): Ayak serttir, darbeyi az emer. Yük topuk ve metatars başlarında toplanır.
+
+| | Pes planus | Pes kavus |
+|---|---|---|
+| Ayak izi | Orta bölüm geniş basar | Orta bölüm ince ya da hiç basmaz |
+| Topuk | Valgus | Çoğu kez varus |
+| Zemine uyum | İyi | Kötü |
+| İtme | Zayıf | Ayak serttir, ama parmaklarda pençeleşme olabilir |
+| Sık yakınma | İç arkta yorulma, tibialis posterior ağrısı | Topuk ve metatars başında ağrı, nasır, sık burkulma |
+| Ayakkabı ve tabanlık | Arkı destekleyen, topuğu saran | Yumuşak, darbeyi emen, yükü yayan |
+
+Çocukta 5–6 yaşına kadar düz görünen ark olağandır; ark yaşla belirginleşir. Erişkinde **sonradan** ve tek tarafta gelişen düztabanlıkta tibialis posterior yetersizliği aranır. İki tarafta ilerleyen pes kavusta ise sinir hastalığı düşünülür ve hekime yönlendirilir.
+
+**Vaka:** Gün boyu ayakta çalışan esnek düztabanlı bir kasiyer akşama doğru iç arkında yorulma duyuyor. Ark kaslarla desteklenmeye çalışıldığı için tibialis posterior sürekli çalışmaktadır. Öneri: arkı destekleyen tabanlık, işin bir bölümünü oturarak yapmak ve sık kısa aralar.
 
 ## 6. Windlass mekanizması
 

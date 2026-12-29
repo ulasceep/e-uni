@@ -280,7 +280,7 @@ Sonuç: aynı kas kuvveti için patella yükü yaklaşık 2,7 katına çıkar ::
 
 > ⚠️ Sık yapılan hata: Yalnızca kuvvete bakmak. Kıkırdağı zorlayan **basınçtır** (kuvvet/alan). Fleksiyonla temas alanı da büyür, ama derin açılarda kuvvet alandan hızlı artar.
 
-## 9. Oturup kalkma ve merdivende diz yükü
+## 9. Oturup kalkmada diz yükü
 
 **Oturmadan kalkma evreleri**
 
@@ -314,9 +314,63 @@ Bu hesap yalnızca yükselticinin değil, öteki önerilerin de gerekçesidir:
 | Gövdeyi öne eğmek | Ağırlık çizgisi dize yaklaşır; iş dizden kalçaya kayar |
 | Kolçağa bastırmak | Ağırlığın bir bölümünü kollar taşır |
 
-**Merdiven**: Çıkışta öndeki bacağın quadricepsi ve gluteus maximusu konsantrik çalışıp vücudu kaldırır. İnişte üst basamakta kalan bacağın quadricepsi **eksantrik** kasılarak vücudu indirir; diz bükülü ve yük altındadır. Yaşlıda ve patellofemoral ağrıda iniş daha zor gelir. Yaklaşık diz fleksiyonu gereksinimi: düz yürüme 60–65°, merdiven 80–100°, alçak olmayan sandalye 90°, derin koltuk ve küvet 100°'nin üstü.
+Yaklaşık diz fleksiyonu gereksinimi: düz yürüme 60–65°, merdiven 80–100°, alçak olmayan sandalye 90°, derin koltuk ve küvet 100°'nin üstü.
 
-## 10. Ergoterapide uygulama
+## 10. Merdiven çıkma ve inme
+
+Merdiven, evden çıkabilmenin ve üst kattaki odaya ulaşmanın ölçütüdür. Düz yürüyüşten üç yönden ayrılır: vücut her adımda bir basamak boyu **kaldırılır ya da indirilir**, diz daha çok bükülür ve ayağın basacağı yer dardır.
+
+### Evreler
+
+| | Çıkış | İniş |
+|---|---|---|
+| 1 | **Yükü alma:** Öndeki ayak üst basamağa basar | **Yükü alma:** Ayak alt basamağa önce ön bölümüyle değer |
+| 2 | **Yukarı çekme:** Üstteki bacak vücudu kaldırır; en zor an | **Öne geçme:** Gövde tek bacağın üzerinden ilerler |
+| 3 | **İlerleme:** Arkadaki ayak iter, gövde öne geçer | **Denetimli indirme:** Üstteki diz yavaşça bükülür; en zor an |
+| Salınım | Diz ve kalça bükülür, ayak basamak kenarını aşar | Ayak öne ve aşağı uzanır |
+
+### Hangi kas ne yapar?
+
+| Kas | Çıkışta | İnişte |
+|---|---|---|
+| Quadriceps | Dizi açar, **konsantrik** | Diz bükülmesini frenler, **eksantrik** |
+| Gluteus maximus | Kalçayı açar, konsantrik | Gövdeyi denetler |
+| Triceps surae | Arkadaki ayakla iter, konsantrik | Alt basamağa değince darbeyi alır, eksantrik |
+| Gluteus medius | Pelvisi düz tutar | Pelvisi düz tutar; dizin içe kaçmasını önler |
+| Tibialis anterior | Ayak ucunu basamaktan kurtarır | Ayağı yerleştirmeye yardım eder |
+
+### Dize binen yük
+
+```tahta Örnek: basamağı çıkarken quadriceps
+Soru :: 700 N ağırlığındaki danışan tek bacakla yükseliyor. Dizin üstündeki ağırlık vücudun %93,9'u. Ağırlık çizgisi dizin 10 cm arkasında; gövdesini öne eğince 6 cm arkasında. Quadriceps moment kolu 4 cm ise iki durumda kuvveti nedir?
+Dizin üstünde kalan ağırlığı bul (bir bacak ve ayak çıkar) :: 700 × 0,939 = 657,3 N
+Gövde dikken dizdeki momenti bul :: 657,3 × 0,10 ≈ 65,7 N·m
+Momenti quadricepsin koluna böl :: 65,7 / 0,04 ≈ 1643 N
+Gövde öne eğilince moment küçülür :: 657,3 × 0,06 ≈ 39,4 N·m
+Aynı kola yeniden böl :: 39,4 / 0,04 ≈ 986 N
+Sonuç: gövdeyi hafif öne almak quadricepsin yükünü azaltır :: (1643 − 986) / 1643 = %40
+Kazanılan yükü kalça ekstansörleri üstlenir; kalçası zayıf kişide bu yol işe yaramaz.
+```
+
+**İniş neden daha zordur?** Çıkışta zorlanan kişi durabilir; inişte vücut yer çekimiyle zaten iner ve kas onu **frenlemek** zorundadır. Diz bükülü ve yük altındayken patella femura daha çok bastırır. Ayrıca ayağın bastığı yer görülmez, ağırlık merkezi öne kayar ve denge kaybında düşme **aşağı** doğrudur. Bu yüzden ağır düşmelerin çoğu inişte olur.
+
+### Kısıtlılığa göre belirti ve çözüm
+
+| Eksik | Ne görülür? | Ne yapılır? |
+|---|---|---|
+| Quadriceps zayıflığı | Tırabzana asılır, basamakları tek tek çıkar | İyi bacak önce çıkar; tırabzan iki yanda; basamak yüksekliği azaltılır |
+| Diz fleksiyonu 80°'nin altında | Bacağını dışa savurur, pelvisini kaldırır | Sırayla değil, ayakları her basamakta birleştirerek çıkma |
+| Dorsifleksiyon kısıtlılığı | İnişte topuk erken kalkar, ayak yan basar | Yan dönerek inme, daha alçak basamak |
+| Gluteus medius zayıflığı | Pelvis düşer, gövde yana yatar | Karşı elde baston ya da tırabzan |
+| Görme azalması | Son basamağı kaçırır | Basamak kenarına zıt renkli kaymaz bant, iyi aydınlatma |
+
+**Kural:** Çıkarken sağlam bacak, inerken etkilenen bacak öne gider (5. bölüm). Yardım eden kişi çıkışta danışanın bir basamak **arkasında**, inişte bir basamak **önünde** durur; düşme yönü hep aşağıdır.
+
+**Vaka:** Sol diz protezi yapılan 68 yaşındaki danışanın yatak odası üst katta. Diz fleksiyonu 85°, quadriceps kuvveti 3+. İlk haftalarda günde bir kez, tırabzana tutunarak, ayakları her basamakta birleştirerek çıkması; eşyaların iki katta da bulundurulması önerilir. Çalışma, 10 cm'lik basamağa çıkıp **yavaş inme** ile başlar; eksantrik denetim geliştikçe yükseklik artırılır.
+
+> ⚠️ Sık yapılan hata: "İnerken yer çekimi yardım eder, o yüzden iniş kolaydır" demek. Enerji harcaması inişte daha azdır, ama eklem yükü ve düşme tehlikesi daha büyüktür.
+
+## 11. Ergoterapide uygulama
 
 **Vaka 1: Total kalça protezi (arka giriş), 68 yaş.** Bu girişten sonra çoğu klinikte belirli bir süre kalça fleksiyonunun **90°'yi aşması**, bacağın orta hattı geçmesi (**adduksiyon**) ve **iç rotasyon** birlikte sakıncalıdır; femur başı arkadan çıkabilir. Kesin kısıt ve süreyi cerrah belirler.
 
@@ -350,3 +404,4 @@ Bu hesap yalnızca yükselticinin değil, öteki önerilerin de gerekçesidir:
 - Menisküsler basıncı dağıtır; çapraz bağlar öne-arkaya, yan bağlar yana kararlılık verir.
 - Diz son 30°'de yaklaşık 10° dönerek kilitlenir, popliteus kilidi açar.
 - Patella yükü fleksiyonla artar; yüksek oturak ve kolçak diz yükünü belirgin azaltır.
+- Merdiven çıkışında quadriceps konsantrik, inişinde eksantrik çalışır. İnişte eklem yükü ve düşme tehlikesi daha büyüktür; yardım eden kişi hep alt yanda durur.

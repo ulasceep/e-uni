@@ -397,3 +397,13 @@ Elastik modül, akma noktası, en yüksek dayanım ve tokluk kavramlarını geri
 = Ev düzenlemesi: enerjiyi kemik değil çevre azaltmalıdır; gevşek halıları kaldırmak, banyoya tutunma barı koymak, aydınlatmayı artırmak.
 = Puanlama (12 puan): dört kavram 8, yaşlanma 2, ev düzenlemesi 2 puan.
 > Tokluğun azalması, düşmenin önlenmesini kemik güçlendirmek kadar önemli kılar.
+
+? klasik
+Kırığın ikincil iyileşme evrelerini sırasıyla yazınız; her evrede dokunun yük taşıma durumunu belirtiniz. Kırık uçlarındaki aşırı hareketin iyileşmeyi neden bozduğunu açıklayınız.
+= Enflamasyon: hematom oluşur, onarım hücreleri toplanır; dayanım yoktur.
+= Yumuşak kallus: bağ dokusu ve fibrokıkırdak uçları köprüler; bükülür, yük taşımaz.
+= Sert kallus: kıkırdak örgü kemiğe döner; hekim onayıyla hafif yük alabilir.
+= Yeniden biçimlenme: örgü kemik yük yönünde katmanlı kemiğe döner; dayanım olağana yaklaşır, aylar ya da yıllar sürer.
+= Aşırı hareket: aralıktaki gerinim kemiğin ve kıkırdağın dayanabildiği sınırı aşar, kallus yırtılır; gecikmiş kaynama ya da kaynamama görülür.
+= Puanlama (12 puan): her evre 2, aşırı hareketin açıklaması 4.
+> Küçük ve denetimli hareket kallusu uyarır. Plakla kıpırdamaz tespitte ise kallus oluşmadan birincil iyileşme görülür.

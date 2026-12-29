@@ -344,3 +344,22 @@ Bir terapist yatağın kenarında oturan 70 kg'lık kişiyi kollarından çekere
 = Doğrusu: tekerleri kilitle, yüzeyleri yaklaştır; kişiyi öne kaydır, ayaklarını geri aldır, gövdesini öne eğdir; adım duruşu al, dizlerini bük, kişiyi kendine yakın tut; pelvisten ya da kemerden kavra ve ayaklarınla dön; oturuşu yavaşça denetle.
 = Puanlama (12 puan): her yanlış 3, basamaklar 6 puan.
 > Yük gövdeye yaklaştıkça moment küçülür; kişi kendi ayaklarına yük verdiğinde terapistin taşıdığı pay azalır.
+
+? klasik
+60 kg kütleli bir danışanın sol bacağına vücut ağırlığının %25'i kadar yük izni var ve iki koltuk değneği kullanıyor. Sol bacak basarken bir ele düşen kuvveti bulunuz. Uygun yürüyüş düzenini ve merdivendeki sırayı yazınız; koltuk altına asılmanın sakıncasını belirtiniz. (g = 9,81 m/s²)
+= W = 60 × 9,81 = 588,6 N ⇒ F_bacak = 588,6 × 0,25 = 147,2 N ⇒ F_el = (588,6 − 147,2)/2 ≈ 221 N
+= Düzen: üç nokta; iki değnek ile sol bacak birlikte ilerler, ardından sağ bacak atılır.
+= Merdiven: çıkarken önce sağ (sağlam) bacak, sonra değnekler ve sol bacak; inerken önce değnekler ve sol bacak, sonra sağ bacak.
+= Sakınca: koltuk altına asılmak radial siniri ve damarları sıkıştırır; yük ellerle taşınır.
+= Puanlama (12 puan): hesap 5, düzen 2, merdiven 3, sakınca 2. {{neden: Vücut ağırlığını bul ¦ Bacağın izin verilen payını hesapla ¦ Kalan yükü iki ele eşit böl}}
+> Yük izninin düzeyini hekim belirler. İki durumda da vücudu kaldıran ya da indiren sağlam bacaktır.
+
+? klasik
+Paraplejili bir danışan tekerlekli sandalyesini kısa, sık ve çembere vurarak itiyor; akşamları omzu ağrıyor. İtme ve geri dönüş evrelerinde çalışan ikişer kası yazınız. İtiş biçimi, sandalye ayarı ve çevre için birer öneriyi gerekçesiyle veriniz.
+= İtme: ön deltoid, pektoralis majör (triceps ve biceps de kabul edilir).
+= Geri dönüş: arka deltoid, orta trapezius (rotator manşet de kabul edilir).
+= İtiş biçimi: uzun ve yumuşak itmek; itiş sayısı ve darbe kuvveti azalır.
+= Sandalye: arka aksı güvenli sınırda öne almak; ağırlık büyük tekere geçer, direnç azalır. Geriye devrilmeye karşı önleyici takılır.
+= Çevre: rampayı uzatmak ya da eşyayı omuz altına indirmek; itme kuvveti ya da baş üstü uzanma azalır.
+= Puanlama (13 puan): her kas 1, gerekçeli her öneri 3.
+> Yalnız kuvvetlendirme yetmez; yük aynı kaldıkça ağrılı omuz zorlanmayı sürdürür. Transferler de günlük omuz yükünün parçasıdır.

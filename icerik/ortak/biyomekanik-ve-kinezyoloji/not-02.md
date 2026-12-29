@@ -310,7 +310,82 @@ Sonuç: yer, ağırlıktan yaklaşık %10 fazla kuvvet uygular :: YTK = 756,7 N
 
 **Sürtünme** (friction), iki yüzeyin birbiri üzerinde kaymasına karşı koyar. Kaymanın başlaması için aşılması gereken en büyük değer F_s = μ × N'dir; μ sürtünme katsayısı, N yüzeyi bastıran dik kuvvettir. Sürtünmenin iyi mi kötü mü olduğu işe bağlıdır: kayan çorapla transfer yapılmaz, ayakkabı tabanı sürtünme ister; transfer tahtası ve kaydırma çarşafı ise sürtünmeyi azaltmak için kullanılır.
 
-## 9. Vaka: yataktan sandalyeye transfer
+## 9. Sürtünme ve eğik düzlem: rampa hesabı
+
+### Sürtünmenin türleri
+
+**Statik sürtünme** duran cismin kaymaya başlamasını, **kinetik sürtünme** kaymakta olan cismin hareketini zorlaştırır. Kayma başladıktan sonra direnç genellikle azalır. Çorabı kayan kişinin kendini toparlayamamasının bir nedeni budur. Tekerlekte ise **yuvarlanma direnci** vardır; kaymaya göre çok küçüktür, ama yumuşak halı, havası inik lastik ve küçük ön teker onu büyütür.
+
+Sürtünme iki şeye bağlıdır: yüzeylerin cinsi (μ) ve yüzeyleri bastıran dik kuvvet (N). Bastona ucu aşınmış lastikle basmak ya da zemini ıslatmak μ'yü düşürür. Basit modelde temas alanı en büyük sürtünmeyi değiştirmez; alanın büyümesi **basıncı** azaltır.
+
+### Eğik düzlemde ağırlığın iki bileşeni
+
+**Eğik düzlem** (inclined plane), yükü daha küçük kuvvetle ama daha uzun yoldan yükselten basit makinedir. Ağırlık yine dik aşağı yönelir; rampada iki bileşene ayrılır:
+
+| Bileşen | Büyüklüğü | Etkisi |
+|---|---|---|
+| Rampaya paralel | W × sin θ | Sandalyeyi aşağı kaydırır; itenin yenmesi gereken bölüm |
+| Rampaya dik | W × cos θ | Tekerleri zemine bastırır |
+
+Eğimin sinüsü, rampanın yüksekliğinin boyuna oranıdır: sin θ = h/L. Rampa uzadıkça bu oran, dolayısıyla itme kuvveti küçülür.
+
+```tahta Örnek: kısa rampa mı, uzun rampa mı?
+Soru :: Kişi ve sandalye 90 kg, kapı eşiği 0,50 m yüksek, yuvarlanma direnci 15 N. Rampa 3 m ya da 6 m uzunluğunda olursa sabit hızla çıkarmak için kaç N gerekir?
+Toplam ağırlığı bul :: W = 90 × 9,81 = 882,9 N
+Kısa rampada eğimin sinüsü, yüksekliğin boya oranıdır :: sin θ = 0,50/3 = 0,167
+Ağırlığın rampa boyunca bileşenine direnci ekle :: F₁ = 882,9 × 0,50/3 + 15 ≈ 162 N
+Uzun rampada sinüs yarıya iner :: sin θ = 0,50/6 = 0,083
+Aynı toplamı yeniden kur :: F₂ = 882,9 × 0,50/6 + 15 ≈ 89 N
+Sonuç: boyu iki katına çıkarmak kuvveti neredeyse yarıya indirir :: 162 N → 89 N
+```
+
+Kazanç bedelsiz değildir: kuvvet azalırken yol uzar. Yer çekimine karşı yapılan iş iki rampada da aynıdır (882,9 × 0,50 ≈ 441 J).
+
+**Ergoterapide:** Yükseklik/uzunluk oranı 1/12 (yaklaşık %8) sık kullanılan bir üst sınırdır; yapıda geçerli yönetmelik değeri ayrıca denetlenir. Rampa planlanırken kaymaz yüzey, kenar koruması, başta ve sonda düz sahanlık, uzun rampada dinlenme sahanlığı istenir. Bakım veren, yokuş aşağı inerken sandalyenin önünde ya da sandalyeyi geri geri indirerek alt tarafta durur; böylece ağırlığın rampaya paralel bileşenini gövdesiyle karşılar.
+
+> ⚠️ Sık yapılan hata: Rampada "ağırlık azalır" demek. Ağırlık değişmez; yalnızca **karşılanması gereken bileşeni** küçülür. İkinci hata, dik bileşende sinüs kullanmaktır: θ rampanın yatayla açısıysa paralel bileşen sinüs, dik bileşen kosinüstür.
+
+## 10. İş, enerji ve itme-momentum
+
+### İş ve mekanik enerji
+
+**İş** (work), kuvvetin kendi doğrultusundaki yolla çarpımıdır: W_iş = F × s. Birimi **joule**dür (J). Nesneyi kıpırdatmadan tutan kişi mekanik iş yapmaz, ama kasları enerji harcar ve yorulur (6. hafta).
+
+- **Konum enerjisi** (potential): m × g × h. Yükselen cisimde artar.
+- **Hareket enerjisi** (kinetic): ½ × m × v². Hız iki katına çıkınca **dört** katına çıkar.
+- **Güç** (power): işin süreye bölümü, birimi watt (W).
+
+Yüksek yatakta oturan kişi düştüğünde konum enerjisi hareket enerjisine döner; yere çarpınca bu enerjiyi kaslar, dokular ve zemin emer. Düşme riski olan danışanda yatağı alçaltmanın gerekçesi, düşme yüksekliğini ve çarpma enerjisini azaltmaktır.
+
+### İtme ve momentum
+
+**Momentum** (p = m × v), hareket eden cismin hareket miktarıdır. **İtme** (impulse), kuvvet ile etki süresinin çarpımıdır ve momentumdaki değişime eşittir:
+
+**F × t = m × Δv** {{neden: İtmeyi, momentumdaki değişime eşitle}}
+
+Durdurulacak momentum belliyse kuvvet süreyle ters orantılıdır. Süre uzarsa kuvvet küçülür: **yumuşak durmanın** bütün sırrı budur.
+
+```tahta Örnek: sert ve yumuşak iniş
+Soru :: 60 kg'lık kişi basamaktan inerken ayağı yere 1 m/s hızla değiyor. Gövdesi dizler kilitliyken 0,05 s'de, dizler bükülerek 0,25 s'de duruyor. Durdurmak için gereken ortalama net kuvvetler nedir?
+Yok edilecek momentumu bul :: p = 60 × 1 = 60 kg·m/s
+Sert inişte momentumu kısa süreye böl :: F₁ = 60/0,05 = 1200 N
+Yumuşak inişte uzun süreye böl :: F₂ = 60/0,25 = 240 N
+Sonuç: süre beş katına çıkınca net kuvvet beşte bire iner :: 1200/240 = 5
+Yer tepkisini bulmak için net kuvvete vücut ağırlığı (588,6 N) da eklenir.
+```
+
+| Günlük durum | Uzatılan süre | Azalan |
+|---|---|---|
+| Sandalyeye quadriceps ile yavaşlayarak oturmak | Gövdenin durma süresi | Omurgaya ve kalçaya gelen darbe |
+| Yumuşak tabanlı ayakkabı, esnek zemin | Topuğun durma süresi | Eklemlere gelen darbe |
+| Kalça koruyucu, köpük minder | Çarpma süresi | Femura binen en büyük kuvvet |
+| Topu ellerini geri çekerek tutmak | Topun durma süresi | Parmaklara gelen kuvvet |
+
+Momentum yararlı da olabilir. Oturan kişi gövdesini öne sallayınca kazandığı momentumu kalkışa aktarır; kas kuvveti az olan danışan bu yolla kalkabilir. Bunun bedeli **denge** gereksinimidir: öne giden gövdeyi ayaktayken durdurması gerekir. Dengesi zayıf kişide momentum yerine yüksek oturak ve kolçak seçilir.
+
+> ⚠️ Sık yapılan hata: İtme ile gücü karıştırmak. İtme kuvvet × **süre** (N·s), iş kuvvet × **yol** (J), güç iş ÷ süredir (W).
+
+## 11. Vaka: yataktan sandalyeye transfer
 
 **Durum.** Hasan Bey, 80 kg, inme sonrası sol tarafı zayıf. Eşi onu yatağın kenarından sandalyeye geçirirken bel ağrısı yaşıyor. Eşi, kolları uzanmış hâlde önünde durup koltuk altlarından çekerek kaldırıyor.
 
@@ -334,7 +409,7 @@ Sonuç: yalnızca yaklaşmak, yükün beldeki momentini yarıdan fazla azaltır 
 
 Hesap yalnızca taşınan yükü içerir; eşinin öne eğilen gövdesinin ağırlığı da ayrıca moment oluşturur. Dizlerini büküp gövdesini dikleştirmesi bu ikinci payı küçültür.
 
-## 10. Vaka: raftan kavanoz indirmek
+## 12. Vaka: raftan kavanoz indirmek
 
 **Durum.** Elif Hanım, 34 yaşında, sağ omuz ağrısı var. Üst raftan 1,5 kg'lık kavanozu kolu öne uzanmış, dirseği düz indiriyor. Ağrı en çok kolu yatay düzeye geldiğinde oluyor.
 
@@ -359,6 +434,7 @@ Sonuç: dirseği bükmek omuzdaki dış momenti yaklaşık %38 azaltır :: 17,2 
 - **Moment karşılaştırma:** Yük aynı kalır, konum değişir. Sorulan çoğunlukla moment koludur.
 - **Newton yasası eşleme:** Ani durunca savrulma birinci, itince hızlanma ikinci, yeri itip kalkma üçüncü yasadır.
 - **Vaka:** Önce hangi eklemde dış momentin arttığını söyleyin, sonra uzaklığı nasıl azaltacağınızı yazın.
+- **Rampa:** Paralel bileşen W × sin θ, dik bileşen W × cos θ. sin θ, yüksekliğin rampa boyuna oranıdır.
 
 ## Özet
 
@@ -370,3 +446,4 @@ Sonuç: dirseği bükmek omuzdaki dış momenti yaklaşık %38 azaltır :: 17,2 
 - M = F × d; d eksenden etki doğrusuna **dik** uzaklıktır. Önkol yatayken yükün moment kolu en uzundur.
 - Dış momenti azaltmanın en hızlı yolu yükü eksene yaklaştırmaktır.
 - Newton yasaları: eylemsizlik, ΣF = m × a, etki = tepki. Yavaş başlamak kuvveti azaltır; yeri aşağı iten kişiyi yer yukarı iter.
+- Rampa uzadıkça itme kuvveti azalır, yapılan iş değişmez. Durma süresi uzadıkça darbe kuvveti küçülür (F × t = m × Δv).

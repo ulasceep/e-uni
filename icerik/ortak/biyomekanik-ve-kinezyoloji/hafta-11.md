@@ -353,3 +353,11 @@ Bir danışan 150 N'luk alışveriş yükünü tek sağ elinde, L5–S1 eksenind
 = Yan momentler birbirini götürür; kasların dengeleyici kuvveti ortadan kalkar, diske yalnız yükün kendi ağırlığı eklenir.
 = Puanlama (8 puan): moment 2, kas kuvveti 2, net moment 2, yorum 2 puan. {{neden: Yükü yana uzaklığıyla çarp ¦ Momenti yan kasların koluna böl ¦ Sağ ve sol yükün ters yönlü momentlerini topla}}
 > Tek elde taşımada dengeyi sol kuadratus lumborum ile sol erektör spina ve oblikler sağlar; bu kuvvet diski ayrıca bastırır.
+
+? klasik
+Oturan bir danışanın baş, gövde ve kol ağırlığı 320 N'dur. Skolyoz nedeniyle ağırlık merkezi orta hattan 6 cm yana kaymıştır; yan gövde desteği pelvisten 32 cm yukarıdadır. Desteğe binen kuvveti bulunuz. Skolyozda omur dönmesinin yönünü ve oturma düzeninin ilk basamağını yazınız.
+= M = 320 × 0,06 = 19,2 N·m ⇒ F = 19,2/0,32 = 60 N
+= Dönme: omur gövdeleri konveks yana, dikensi çıkıntılar konkav yana döner; konveks yanda kaburga kamburu oluşur.
+= İlk basamak: pelvisi dengelemek; esnek oblikitede alçak yanı yükseltmek, sabitse minderi pelvise uydurmak.
+= Puanlama (10 puan): moment 2, kuvvet 3, dönme yönü 3, pelvis 2. {{neden: Yana kayan ağırlığın devirme momentini bul ¦ Momenti desteğin pelvisten yüksekliğine böl}}
+> Desteği yükseltmek kuvveti azaltır, ama koltuk altına dayanan destek sinir ve damarlara bası yapar. Sabit eğrilik zorla düzeltilmez.

@@ -133,6 +133,29 @@ Düz yolda yaklaşık olarak kalçada 30° fleksiyon ve 10° ekstansiyon, dizde 
 
 Ağırlık merkezi yürürken düz çizgide gitmez; yukarı aşağı ve yana yaklaşık 4–5 cm salınır. **Orta duruşta en yüksek**, **çift destekte en alçaktır**. Yüklenmede dizin bükülmesi, pelvisin dönmesi ve hafifçe düşmesi salınımı yumuşatır. Salınımın büyümesi enerji harcamasını artırır.
 
+Neden böyle olur? Tek ayakta bacak neredeyse diktir, gövde onun üstünde en yükseğe çıkar. Çift destekte bacaklar eğiktir, gövde alçalır. Ters sarkaç gibi çalışan bu düzende yükselirken hız azalır, alçalırken artar; konum enerjisi ile hareket enerjisi birbirine dönüşür ve kasların yapacağı iş azalır.
+
+Yolu düzleştiren hareketler:
+
+1. **Pelvisin dönmesi:** Kalçalar öne arkaya döner, adım uzar, bacaklar daha az eğilir.
+2. **Pelvisin hafifçe düşmesi:** Salınan taraf birkaç derece alçalır, tepe noktası düşer.
+3. **Duruşta dizin bükülmesi:** Darbeyi yumuşatır ve ani yükselmeyi önler.
+4. **Ayak ile dizin birlikte çalışması:** Topuk, bilek ve parmak kökleri üzerinde sırayla yuvarlanmak geçişi yumuşatır.
+5. **Yana kaymanın sınırlanması:** Femurun içe eğimi ayakları orta hatta yaklaştırır.
+
+Bu liste klasik anlatımdır ve sınavda sorulur. Yeni ölçümler bazı maddelerin katkısını sanılandan küçük bulur. Yolun tümüyle düz olması da istenmez: bir miktar yükselip alçalma, konum ve hareket enerjisinin birbirine dönüşmesini sağlar.
+
+```tahta Örnek: salınımın enerji karşılığı
+Soru :: 70 kg bir kişinin ağırlık merkezi her adımda 4 cm yükseliyor. Dizini bükemeyen başka bir yürüyüşte 7 cm yükselirse adım başına konum enerjisi ne kadar artar? (g = 9,81 m/s²)
+Kişinin ağırlığını bul :: 70 × 9,81 = 686,7 N
+Olağan yürüyüşte ağırlığı yükseklikle çarp :: 686,7 × 0,04 ≈ 27,5 J
+Öteki yürüyüşte aynı işlemi yap :: 686,7 × 0,07 ≈ 48,1 J
+Sonuç: farkı al :: 48,1 − 27,5 = 20,6 J
+Bu enerjinin bir bölümü sarkaç düzeniyle geri kazanılır; yine de fark her adımda yinelenir.
+```
+
+Dizi sert ortezle düz tutulan ya da eklemi kaynaşmış danışan bu yüzden kısa yolda bile çabuk yorulur. Dinlenme noktaları koymak ve gereksiz gidiş gelişi azaltmak (6. hafta, enerji koruma) yürüyüşü sürdürülebilir kılar.
+
 ## 4. Yürüyüşte kas aktivitesi
 
 Yürürken kaslar sürekli tam güçle çalışmaz; kısa aralıklarla devreye girer. Çoğu zaman görevleri **frenlemektir** (eksantrik kasılma).
@@ -166,6 +189,17 @@ Gluteus maximus, gluteus medius, quadriceps ve hamstringler ilk temasın çevres
 ### Kol salınımı
 
 Kollar bacakların tersine salınır: sağ bacak öne giderken sol kol öne gider. Bu, gövdenin dönmesini dengeler. Kol salınımının tek taraflı azalması Parkinson hastalığının erken bulgularından biri olabilir.
+
+Düzenek şudur: öne savrulan bacak pelvisi bir yöne döndürür, karşı kol omuz kuşağını ters yöne döndürür; iki dönme birbirini büyük ölçüde siler ve ayağın yere uyguladığı burulma azalır. Salınımın çoğu gövde hareketinden kendiliğinden doğar, omuz kasları küçük bir katkıyla onu ayarlar.
+
+| Bulgu | Düşündürdüğü |
+|---|---|
+| Tek kolda azalma, kol gövdeye yakın | Parkinson hastalığı, omuz ağrısı |
+| Kol dirsekten bükülü, gövdeye yapışık | İnme sonrası spastisite |
+| İki kol yanda açık, az salınıyor | Denge kaybı korkusu, ataksi |
+| Kollar taşınan yükle dolu | Salınım yok; denge ve hız azalır |
+
+Son satır günlük yaşam için önemlidir: iki elinde torba taşıyan yaşlı danışan hem kol salınımını hem düşerken tutunacak elini yitirir. Sırt çantası ya da tekerlekli alışveriş arabası önerilir.
 
 ## 5. Yer tepki kuvveti
 
@@ -246,7 +280,54 @@ Tibialis anterior iki yerde iş görür, dolayısıyla kaybı iki yerde görül�
 
 **Vaka 1 · İnme sonrası ev içi yürüyüş.** Sağ hemiplejisi olan kişi orak yürüyüşüyle ilerliyor. Diz bükülemediği ve ayak ucu kalkmadığı için bacak işlevsel olarak uzundur; dışa savurmak yerden kurtarmanın yoludur. Ayak dışa yay çizdiğinden koridorda **yana daha çok yer** gerekir. Halı kenarları sabitlenir, geçiş genişletilir, sol elde baston verilir; ayak-bilek ortezi için ekip arkadaşlarıyla görüşülür. Ortezle birlikte giyilebilecek ayakkabı ve tek elle bağlama yöntemi ergoterapinin işidir.
 
-## 7. Aktivite analizinin adımları
+## 7. Yürüme yardımcıları ve değnekle yürüyüş
+
+Yürüme yardımcısı üç iş yapar: **destek yüzeyini büyütür**, ağrılı ya da zayıf bacaktan **yük alır**, elden gelen dokunma bilgisiyle dengeyi destekler. Seçim, kişinin ne kadar yüke izinli olduğuna, kol gücüne, dengesine ve evine göre yapılır.
+
+| Araç | Destek ve yük azaltma | Uygun kişi | Sınırı |
+|---|---|---|---|
+| Tek baston | Az | Hafif denge ya da kalça-diz ağrısı; karşı elde (12. hafta) | Yükün tamamını alamaz |
+| Dört ayaklı baston | Az–orta | İnme sonrası tek kolunu kullanan | Dört ucu birden basmazsa sallanır, merdivende dar |
+| Önkol (kanadiyen) değneği | Orta–çok | Kolu güçlü, uzun süre kullanacak kişi | Gövdeye destek vermez |
+| Koltuk değneği | Çok | Bacağına geçici olarak yük veremeyen | Koltuk altına asılınca sinir basısı |
+| Yürüteç | En geniş taban | Dengesi zayıf, yavaş yürüyen | İki eli de doldurur, merdivende kullanılmaz |
+
+### Ölçü
+
+- **El tutacağı** bilek çizgisi hizasındadır; tutunca dirsek yaklaşık 20–30° bükülür. Triceps bu açıda dirseği itebilir.
+- Koltuk değneğinin üstü ile koltuk altı arasında yaklaşık **iki-üç parmak** boşluk kalır. Yük **ellerle** taşınır. Koltuk altına asılmak radial siniri ve damarları sıkıştırır.
+
+### Yük verme düzeyleri
+
+Yük vermeme, parmak ucu teması (yalnız denge için), kısmi yük, dayanabildiği kadar yük ve tam yük. Düzeyi **hekim** belirler; kısmi yük tartıya basılarak öğretilir.
+
+```tahta Örnek: kısmi yükte ellere ne kalır?
+Soru :: 70 kg'lık danışanın sağ bacağına vücut ağırlığının %30'u kadar yük izni var. Sağ bacak basarken iki koltuk değneği toplam kaç N taşır? Kuvvet çizgisi dirsekten 5 cm uzaksa ve triceps moment kolu 2 cm ise bir triceps kaç N üretir?
+Vücut ağırlığını bul :: W = 70 × 9,81 = 686,7 N
+Bacağın payını hesapla :: 686,7 × 0,30 = 206 N
+Kalan yük iki değneğe geçer :: 686,7 − 206 = 480,7 N
+Bir ele düşeni bul :: 480,7/2 ≈ 240 N
+Bu kuvvet dirseği bükmek ister; momentini bul :: 240 × 0,05 = 12 N·m
+Triceps momentini kendi koluna böl :: 12/0,02 = 600 N
+Sonuç: değnekle yürümek kollar için ağır iştir :: el başına 240 N, triceps 600 N
+```
+
+### Yürüyüş düzenleri
+
+| Düzen | Sıra | Kime uygun? | Özelliği |
+|---|---|---|---|
+| **Dört nokta** | Sağ değnek → sol ayak → sol değnek → sağ ayak | İki bacağına yük verebilen, dengesi zayıf | Her an üç nokta yerde; en güvenli, en yavaş |
+| **İki nokta** | Sağ değnek + sol ayak → sol değnek + sağ ayak | Dengesi daha iyi, iki bacağına kısmi yük veren | Olağan kol-bacak düzenine benzer, daha hızlı |
+| **Üç nokta** | İki değnek + etkilenen bacak → sağlam bacak | Tek bacağına yük veremeyen ya da kısmi yük veren | Kol gücü ve denge ister |
+| **Salınarak** | İki değnek → iki bacak birlikte (değneğe kadar ya da ötesine) | İki bacağı güçsüz, kolları güçlü kişi | Ötesine geçen biçimi hızlı ama çok yorucu |
+
+**Merdiven:** Çıkarken önce sağlam bacak, sonra değnek ve etkilenen bacak; inerken önce değnek ve etkilenen bacak, sonra sağlam bacak. İki durumda da vücudu kaldıran ya da indiren **sağlam** bacaktır. Tırabzan varsa bir el tırabzanı tutar.
+
+**Vaka:** Ayak bileği kırığı olan danışan üç nokta düzeniyle yürüyor, ama çayını masaya götüremiyor ve ellerinde uyuşma başlıyor. Uyuşma, yükün elde ve bilek ekstansiyonunda toplandığını düşündürür: tutacak kalınlaştırılır, boy denetlenir. Taşıma için boyun askılı torba ve kapaklı termos, mutfakta yüksek tabure önerilir. Halı kenarı ve ıslak zemin kaldırılır, çünkü değnek ucunun kayması bütün desteği bir anda yok eder.
+
+> ⚠️ Sık yapılan hata: Üç nokta düzenini "üç ayrı adım" sanmak. İki değnek ile etkilenen bacak **birlikte** ilerler. Bir başka hata, yürüteci çok öne koymaktır; gövde öne eğilir, ağırlık çizgisi tabanın ön kenarına yaklaşır.
+
+## 8. Aktivite analizinin adımları
 
 Yürüyüşte yaptığımız her aktivitede yapılabilir. Biyomekanik analiz altı soruyla ilerler:
 
@@ -275,7 +356,7 @@ Aynı eksik her görevde aynı sonucu doğurmaz. Omuz fleksiyonu 90° ile sını
 
 > 💡 Çözüm sırası: önce **çevreyi** (yükseklik, uzaklık), sonra **aracı** (sap, tutamak), sonra **yöntemi** (oturarak, iki elle) değiştirin. Kas gücünü artırmak haftalar alır, rafı indirmek bir gün.
 
-## 8. Oturup kalkma
+## 9. Oturup kalkma
 
 Oturmadan ayağa kalkmak bağımsız yaşamın eşiğidir ve gün içinde onlarca kez yapılır.
 
@@ -313,7 +394,7 @@ Uylukların ağırlığı hesaba katılmamıştır. Dizdeki yük azalırken kal�
 
 > 💡 Hastaya "kalk" demeden önce üç söz yeter: **öne kay, ayaklarını geri çek, burnunu dizlerinin önüne getir.**
 
-## 9. Uzanma, transfer ve yük taşıma
+## 10. Uzanma, transfer ve yük taşıma
 
 ### Uzanma
 
@@ -371,6 +452,56 @@ Bu hesapta yalnızca kutunun payı vardır; gövdenin kendi ağırlığı ayrıc
 
 **Vaka 3 · Yürüteçle mutfakta çalışma.** Yürüteç kullanan kişinin iki eli doludur, tabağı masaya götüremez. Tek elle yürüteci bırakması destek yüzeyini küçültür, tabağı uzakta tutması momenti büyütür. Yürütece takılan **tepsi ya da torba** yükü destek yüzeyinin içine alır. Tezgâh boyunca **kaydırarak taşıma** ise yükü hiç kaldırtmaz.
 
+## 11. Tekerlekli sandalyeyi itmenin biyomekaniği
+
+Tekerlekli sandalye kullanan kişi için **itme** (propulsion), yürüyüşün yerini tutar; günde yüzlerce kez yinelenir. Omuz, ayakta durmak için değil hareketlilik için yapılmış bir eklemdir; bu yüzden küçük ayar farkları bile önemlidir.
+
+### İki evre
+
+| Evre | El nerede? | Hareket | Başlıca kaslar |
+|---|---|---|---|
+| **İtme** | İtme çemberinde | Omuz ekstansiyondan fleksiyona, dirsek önce bükülü, sonra açılır | Ön deltoid, pektoralis majör; başta biceps, sonda triceps |
+| **Geri dönüş** | Çemberden ayrılmış | Omuz ekstansiyona, kol geriye gider | Arka deltoid, orta trapezius, rotator manşet |
+
+El çemberi ittiği sürece kuvvetin yalnızca çembere **teğet** bileşeni tekeri döndürür. Merkeze doğru bastıran bileşen döndürmez; kavramaya ve sürtünmeye yarar, fazlası eklemlere yük olur.
+
+```tahta Örnek: düz yolda ve rampada itme
+Soru :: Sandalyenin aşması gereken toplam direnç düz yolda 15 N, 1/12 eğimli rampada 89 N. Teker yarıçapı 30 cm, itme çemberinin yarıçapı 26 cm. Sabit hızda her el çembere kaç N teğet kuvvet uygular?
+Direnci iki tekere böl :: 15/2 = 7,5 N ve 89/2 = 44,5 N
+Düz yolda tekerin istediği momenti bul :: 7,5 × 0,30 = 2,25 N·m
+Momenti çemberin yarıçapına böl :: 2,25/0,26 ≈ 8,7 N
+Rampada momenti bul :: 44,5 × 0,30 = 13,35 N·m
+Aynı yarıçapa böl :: 13,35/0,26 ≈ 51 N
+Sonuç: küçük bir eğim el kuvvetini yaklaşık altı katına çıkarır :: 51/8,7 ≈ 5,9
+İtme aralıklı olduğu için gerçekte itme anındaki kuvvet bu ortalamalardan büyüktür.
+```
+
+### Sandalye ayarının etkisi
+
+| Ayar | Kazanç | Bedel |
+|---|---|---|
+| Arka aksı **öne** almak | Ağırlık büyük tekere geçer, yuvarlanma direnci azalır; el çemberi daha uzun kavrar | Sandalye **geriye devrilmeye** yatkınlaşır; devrilme önleyici takılır |
+| Oturağı çok **yükseltmek** | Transfer kolaylaşabilir | El çembere yetişmez, itiş kısalır |
+| Oturağı çok **alçaltmak** | Çembere ulaşmak kolaylaşır | Omuz abduksiyonu ve elevasyonu artar |
+| Genişliği **fazla** tutmak | Giysi için yer | Kollar yana açılır, kapıdan geçmek zorlaşır |
+| Lastik havasını denetlemek | Direnç azalır | Yok |
+
+El çemberin tepesindeyken üst kol ile önkol arasındaki açının yaklaşık 100–120° olması iyi bir başlangıç ayarıdır.
+
+### Omzu ve bileği koruyan itiş
+
+1. **Uzun ve yumuşak** it: aynı hız için itiş sayısı azalır.
+2. Çembere **vurma**; eli tekerin hızına uydurarak yerleştir. Süre uzayınca darbe kuvveti küçülür (2. hafta, itme-momentum).
+3. Geri dönüşte eli çemberin **altından** geçir; kol yarım daire çizer, omuz abduksiyonda yüksek kalmaz.
+4. Bileği uç ekstansiyonda bırakma; karpal tünel basıncı artar. Uygun eldiven kavramayı kolaylaştırır.
+5. Omzun arka kasları ile skapula kaslarını da çalıştır; itme yalnızca ön kasları güçlendirir.
+
+Uzun süreli kullanıcılarda omuz ağrısı ve karpal tünel sendromu sıktır. Transfer, rampa ve baş üstü uzanma aynı eklemi yükler; bu nedenle günlük yük **toplam** olarak planlanır.
+
+**Vaka:** T8 düzeyinde yaralanması olan danışanın omzu akşamları ağrıyor. Kısa ve sık itiyor, elini çembere vuruyor, işyerinin girişinde dik bir rampa var. Plan: aksı güvenli sınırda öne almak ve devrilme önleyici takmak, uzun itiş eğitimi, rampanın uzatılması ya da girişte yardım, sık kullanılan dosyaların omuz altına indirilmesi. Ağrı sürerse itmeye yardımcı motorlu teker değerlendirilir.
+
+> ⚠️ Sık yapılan hata: Omuz ağrısında yalnızca kuvvetlendirme vermek. Yük aynı kalırsa ağrılı eklem daha çok çalışır; önce **sandalye ayarı, itiş biçimi ve çevre** düzeltilir.
+
 ## Sınavda nasıl çıkar?
 
 - **Sıralama:** sekiz alt fazın adı ve yüzdeleri. Önce duruşun beş, salınımın üç fazı olduğunu yazın.
@@ -378,6 +509,8 @@ Bu hesapta yalnızca kutunun payı vardır; gövdenin kendi ağırlığı ayrıc
 - **Eşleştirme:** kas ile çalıştığı faz ve kasılma tipi; yürüyüş bozukluğu ile nedeni.
 - **Grafik:** dikey yer tepki kuvveti eğrisinde tepelerin ve çukurun hangi faza denk geldiği.
 - **Vaka:** bir aktiviteyi faz, eklem, kas, kuvvet, denge ve uyarlama başlıklarıyla çözümleme. Uyarlamayı mutlaka biyomekanik gerekçesiyle yazın.
+- **Değnek:** Dört, iki ve üç nokta düzenlerinin sırası ve hangi yük izninde kullanıldığı.
+- **Tekerlekli sandalye:** İtme ile geri dönüş evresinin kasları ve arka aks konumunun etkisi.
 
 ## Özet
 
@@ -389,3 +522,5 @@ Bu hesapta yalnızca kutunun payı vardır; gövdenin kendi ağırlığı ayrıc
 - Telafi hareketleri moment kolunu kısaltır ya da yönünü değiştirir.
 - Oturup kalkmada gövdeyi öne eğmek ağırlık merkezini ayakların üstüne taşır ve dizin yükünü azaltır.
 - Uzanma ve taşımada kural aynıdır: yük gövdeye yaklaştıkça moment ve kas kuvveti küçülür.
+- Yürüme yardımcısı destek yüzeyini büyütür ve bacağın yükünü ele geçirir; koltuk değneğinde yük elle taşınır.
+- Tekerlekli sandalyede uzun, yumuşak itiş ve doğru aks ayarı omzun yükünü azaltır.

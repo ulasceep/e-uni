@@ -323,6 +323,54 @@ Uygun uyarlamalar: hafif ve iki kulplu bardak, kaymaz yüzey, kalın saplı kaş
 
 **Tenodez ayırıcı tanıda da işe yarar.** Bilek pasif olarak ekstansiyona getirildiğinde bir parmak diğerleri gibi bükülmüyorsa o parmağın fleksör tendonu kopmuş olabilir. Tendon sağlam ama sinir hasarlıysa pasif tenodez korunur, aktif bükme kaybolur.
 
+## 11. Distal radius kırığı ve sonuçları
+
+Açık elin üzerine düşmek, distal radius kırığının en sık nedenidir. İki grupta öne çıkar: yüksek enerjili yaralanma geçiren gençler ve kemiği zayıflamış, ayakta durma yüksekliğinden düşen ileri yaştaki kişiler. İkinci grupta kırık, **osteoporozun ilk habercisi** olabilir.
+
+| | Colles kırığı | Smith kırığı |
+|---|---|---|
+| Düşüş | Bilek **ekstansiyonda**, avuç üstüne | Çoğunlukla bilek **fleksiyonda**, el sırtı üstüne |
+| Distal parça | **Dorsale** ve radiale kayar, kısalır | **Palmara** kayar |
+| Görünüm | "Yemek çatalı" biçimi | Bunun tersi |
+| Sıklık | Çok daha sık | Seyrek |
+
+### Kötü kaynama biyomekaniği nasıl bozar?
+
+Radiusun ucu olağan durumda palmara ve ulnara eğimlidir (1. bölüm). Kırık bu düzeni üç yoldan bozar:
+
+1. **Palmar eğimin kaybolması ya da dorsale dönmesi:** Fleksiyon azalır, karpal kemikler sırta doğru yatar, fleksör tendonların çekişi elverişsizleşir ve kavrama zayıflar.
+2. **Radiusun kısalması:** Ulna görece uzun kalır (**ulnar artı varyans**). TFCC ve ulna başı daha çok yük taşır; bileğin ulnar yanı ağrır.
+3. **Distal radioulnar eklemin bozulması:** Önkol dönmesi, özellikle supinasyon kısıtlanır.
+
+```tahta Örnek: radius kısalınca yük nereye gider?
+Soru :: Danışan kolçağa bir eliyle 200 N basıyor. Ulnanın payı olağan bilekte %20; radius birkaç milimetre kısa kaynadığında bu örnekte %40 alınıyor. Ulna yükü nasıl değişir?
+Olağan bilekte ulnanın payını bul :: 200 × 0,20 = 40 N
+Kısa kaynamada yeni payı uygula :: 200 × 0,40 = 80 N
+Radiusa kalan yükü bul :: 200 − 80 = 120 N
+Sonuç: toplam yük aynıyken ulnar yanın yükü iki katına çıkar :: 80/40 = 2
+```
+
+### Aşamalara göre ergoterapi
+
+| Dönem | Amaç | Yapılacaklar |
+|---|---|---|
+| Alçı ya da tespit | Ödemi ve sertliği önlemek | Eli kalp düzeyinin üstünde tutmak; parmak, dirsek ve **omuz** hareketleri; alçının MKF eklemlerini kapatmadığını denetlemek; tek elle giyinme |
+| Tespit sonrası ilk dönem | Hareketi geri kazanmak | Aktif bilek ve önkol hareketi, tendon kaydırma, elin hafif işlerde kullanımı, gerekirse koruyucu ortez |
+| Kaynama onaylanınca | Güç ve yük aktarma | Aşamalı kavrama, önce masaya önkolla, sonra avuçla dayanma, hamur açma, kolçaktan itme |
+
+Bilek ekstansiyonu çalışılırken **parmaklar gevşek** bırakılır. Danışan bileği parmak ekstansörleriyle kaldırıyorsa yumruk yapınca bilek düşer; hafif bir nesneyi kavrayarak çalışmak ECRL ile ECRB'yi devreye sokar.
+
+### Gözden kaçmaması gerekenler
+
+- **Median sinir basısı:** Başparmak, işaret ve orta parmakta artan uyuşma.
+- **Ekstansör pollisis longus kopması:** Haftalar sonra başparmak ucunun kaldırılamaması. Tendon, dorsal çıkıntının çevresinde aşınabilir.
+- **Karmaşık bölgesel ağrı sendromu:** Yaralanmayla orantısız ağrı, renk ve ısı değişikliği, şişlik, aşırı duyarlık.
+- **Alçı basısı:** Giderek artan ağrı, morarma, parmak hareketinde azalma. Acil yönlendirme gerekir.
+
+**Vaka:** 66 yaşındaki danışan alçısı çıktıktan sonra para üstünü avucuna alamıyor. Bilek ekstansiyonu iyi, supinasyonu 25°'dir. Sorun radiokarpal değil **distal radioulnar** eklemdedir. Omuz dış rotasyonuyla telafi ettiği için dirsek gövdeye sabitlenerek ölçülür; çalışma da avucu yukarı çeviren işlerle (tepsi tutma, kâğıt destesi çevirme) yapılır. Ev düzenlemesi ve düşme önleme plana eklenir.
+
+> ⚠️ Sık yapılan hata: Yalnız bileği izlemek. Alçı döneminde kullanılmayan **omuz ve parmaklar** da sertleşir; ileride işlevi bilekten çok bunlar kısıtlayabilir.
+
 ## Sınavda nasıl çıkar?
 
 - **Kemik sıralama:** Proksimal ve distal sırayı radialden ulnara doğru yazdırırlar. Skafoid, lunat, trikuetrum, pisiform / trapezium, trapezoid, kapitat, hamat.
@@ -332,6 +380,7 @@ Uygun uyarlamalar: hafif ve iki kulplu bardak, kaymaz yüzey, kalın saplı kaş
 - **Tenodez vakası:** Bilek ekstansiyonu → parmak fleksiyonu. C6'da çalışan kas radial bilek ekstansörleridir; bilek ve parmak birlikte gerilmez.
 - **Hesap:** Bilek kuvvet sorularında momenti kapitatın başındaki eksene göre alın. Tendon kaymasında açıyı radyana çevirmeyi unutmayın.
 - **Ortez açısı:** Karpal tünelde nötr, kavrama işlevi için 20–30° ekstansiyon.
+- **Colles–Smith:** Collesde distal parça dorsale, Smithte palmara kayar. Kötü kaynamanın üç sonucu ayrıca sorulur.
 
 ## Özet
 
@@ -343,3 +392,4 @@ Uygun uyarlamalar: hafif ve iki kulplu bardak, kaymaz yüzey, kalın saplı kaş
 - Karpal tünelden 9 tendon ve median sinir geçer; basınç nötr konumda en düşüktür.
 - Bilek ekstansörleri kavrama sırasında bileği sabitler; en güçlü kavrama yaklaşık 20–35° ekstansiyondadır.
 - **Tenodez**: bilek ekstansiyonu parmakları kapatır, fleksiyonu açar. C6 tetraplejide işlevsel kavramanın temelidir ve germe hatalarından korunmalıdır.
+- Distal radius kırığında palmar eğimin kaybı fleksiyonu ve kavramayı, radius kısalığı ulnar yanı ve önkol dönmesini bozar.

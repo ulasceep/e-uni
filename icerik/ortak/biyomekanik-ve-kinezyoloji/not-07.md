@@ -248,7 +248,58 @@ Serratus çalışmazken deltoid kasıldığında skapula zemini tutunmamıştır
 
 > ⚠️ Sık yapılan hata: Her kanatlanmayı serratus felci saymak. Hafif kanatlanma; yorgunluk, ağrı, duruş ya da pektoralis minor kısalığıyla da görülür. Felç düşünmek için kas testi, sinir öyküsü ve belirgin kuvvet kaybı aranır.
 
-## 9. Uzanmanın mekaniği: moment kolu neyi değiştirir?
+## 9. Omuz çıkığı ve instabilite
+
+**İnstabilite**, humerus başının hareket sırasında glenoidin ortasında tutulamaması ve bunun yakınma yaratmasıdır. Yüzlerin teması bir ölçüde sürüyorsa **subluksasyon**, bütünüyle ayrılmışsa **çıkık** (dislokasyon) denir. **Laksite** ise yalnızca gevşekliktir; ağrı ve işlev kaybı yoksa hastalık sayılmaz.
+
+### Neden en çok öne çıkar?
+
+Çıkıkların büyük çoğunluğu **önedir**. Tipik zorlanma, kol **abduksiyon, dış rotasyon ve ekstansiyondayken** gelir: topu fırlatırken kolun geriye itilmesi, açık kolun üzerine düşmek. Bu konumda:
+
+1. Baş öne doğru itilir.
+2. Onu tek başına durdurması gereken yapı, gergin **alt glenohumeral bağın ön bandıdır**.
+3. Kapsülün önü ve ön-alt labrum kemikten ayrılırsa baş öne ve aşağı kayar.
+
+| | Öne çıkık | Arkaya çıkık |
+|---|---|---|
+| Sıklık | Çok daha sık | Seyrek, gözden kaçabilir |
+| Mekanizma | Abduksiyon + dış rotasyon zorlaması | Fleksiyon + adduksiyon + iç rotasyonda öne düşme, nöbet, elektrik çarpması |
+| Kolun duruşu | Hafif abduksiyon ve dış rotasyonda tutulur, omzun yuvarlaklığı kaybolur | İç rotasyonda kilitli, dış rotasyon yapılamaz |
+
+### Birlikte görülen hasarlar
+
+- **Bankart lezyonu:** Ön-alt labrumun glenoidden ayrılması. Çukurun kenar yüksekliği kaybolur, yineleme kolaylaşır.
+- **Hill-Sachs lezyonu:** Humerus başının arka-dış bölümünün glenoid kenarına çarparak çökmesi.
+- **N. aksillaris yaralanması:** Deltoid zayıflar, omzun dış yüzünde duyu azalır. Çıkıktan sonra bu alan mutlaka sorgulanır.
+- **Rotator manşet yırtığı:** Özellikle orta yaş ve sonrasında kol kaldırılamıyorsa düşünülür.
+
+İlk çıkık ne kadar **genç** yaşta olursa yineleme olasılığı o kadar yüksektir. İleri yaşta yinelemeden çok sertlik ve manşet yırtığı sorun olur.
+
+### İki farklı instabilite
+
+| | Travmatik | Travmasız, çok yönlü |
+|---|---|---|
+| Başlangıç | Belirgin bir zorlanma | Kendiliğinden, yineleyen küçük zorlanmalarla |
+| Yön | Çoğunlukla tek yön, öne | Birden çok yön; öteki omuz da gevşek olabilir |
+| Yapı | Labrum ve kapsül yırtığı | Geniş, esnek kapsül; zayıf kas denetimi |
+| Ağırlıklı yaklaşım | Koruma, denetim eğitimi; yineleyende cerrahi değerlendirme | Uzun süreli rotator manşet ve skapula eğitimi |
+
+Kaslar bu eksiği nasıl kapatır? Rotator manşet başı çukura **bastırır**. Bastırma kuvveti ne kadar büyükse başı kenardan aşırmak için o kadar büyük kuvvet gerekir. Buna **konkavite-kompresyon** düzeneği denir ve labrum sağlamken daha iyi çalışır.
+
+### Günlük yaşamda koruma (öne instabilite)
+
+Kaçınılacak birleşim, kolun **yanda, geride ve dışa dönük** olmasıdır.
+
+| Riskli iş | Güvenli biçimi |
+|---|---|
+| Arka koltuktan çanta almak | Gövdeyi döndürmek ya da araçtan inip arka kapıyı açmak |
+| Montu iki kolu birden geriye atarak giymek | Önce etkilenen kolu, dirsek gövde yanında, önden geçirmek |
+| Eli ense altına koyup uyumak | Kolu gövde yanında yastıkla desteklemek |
+| Saçı dirsek yanda ve geride taramak | Dirseği gövdenin önünde tutmak, uzun saplı tarak |
+
+> ⚠️ Sık yapılan hata: İnme sonrası **aşağı** subluksasyon ile travmatik **öne** çıkığı aynı kurallarla yönetmek. Birincide sorun gevşek kasların kolun ağırlığını taşıyamamasıdır, kol alttan desteklenir. İkincide sakıncalı olan abduksiyon ile dış rotasyonun birleşimidir. Çıkık omuz ergoterapist tarafından yerine oturtulmaya çalışılmaz; kol desteklenir ve acile yönlendirilir.
+
+## 10. Uzanmanın mekaniği: moment kolu neyi değiştirir?
 
 Omuz kasları için yükü belirleyen, cismin ağırlığından çok **omuza yatay uzaklığıdır**. Hafif bir kavanoz bile kol uzatılınca büyük moment oluşturur.
 
@@ -285,7 +336,7 @@ Sonuç: kuvveti yalnız bırak :: F = 15,8 ÷ 0,03 ≈ 527 N
 
 Elindeki 10 N'luk kavanoz için omuz kasları yaklaşık 527 N üretir. Yorgunluğun ve omuz ağrısının nedeni kavanoz değil, uzaklıktır. **"Yükü kendine yaklaştır"** önerisinin sayısal karşılığı budur.
 
-## 10. Günlük yaşamda omuz: vaka çözümlemeleri
+## 11. Günlük yaşamda omuz: vaka çözümlemeleri
 
 | Aktivite | Öne çıkan omuz hareketi | Zorlandığında öneri |
 |---|---|---|
@@ -311,6 +362,7 @@ Elindeki 10 N'luk kavanoz için omuz kasları yaklaşık 527 N üretir. Yorgunlu
 - **Vaka:** Kanatlanma ve sinir eşleştirmesi, ağrılı ark, inme sonrası subluksasyonda kol desteği, giyinme sırası.
 - **Moment:** Kolun ağırlığı ve eldeki yük ayrı ayrı hesaplanıp toplanır; kolun kendi ağırlığını unutmak en sık puan kaybıdır.
 - **Ayırt etme:** Elevasyon ile yukarı rotasyon, statik ile dinamik stabilizatör, serratus ile trapezius felci.
+- **Öne çıkık:** Zorlayan konum (abduksiyon + dış rotasyon), engelleyen yapı (alt glenohumeral bağ) ve n. aksillaris birlikte yazılır.
 
 ## Özet
 
@@ -324,3 +376,4 @@ Elindeki 10 N'luk kavanoz için omuz kasları yaklaşık 527 N üretir. Yorgunlu
 - Serratus felcinde (n. torasikus longus) iç kenar kalkar, kolu baş üstüne kaldırmak güçleşir.
 - Uzanmada omuz yükünü en çok yatay uzaklık belirler; dirseği büküp yükü yaklaştırmak momenti belirgin azaltır.
 - Giyinirken önce etkilenen, soyunurken önce sağlam kol; inme sonrası kol alttan desteklenir ve kişi kolundan çekilmez.
+- Omuz en çok öne çıkar; öne instabilitede kolun yanda, geride ve dışa dönük olduğu işlerden kaçınılır.

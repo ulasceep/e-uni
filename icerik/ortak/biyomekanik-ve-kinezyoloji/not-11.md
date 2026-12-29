@@ -290,7 +290,62 @@ Sonuç: moment kolu üç katına çıkınca kas kuvveti de üç katına çıkar 
 
 > ⚠️ Sık yapılan hata: Her postür farkını hastalık saymak. Postür kişiden kişiye değişir; ağrıyla ilişkisi bire bir değildir. Ergoterapist görüntüyü değil, **işlevi ve süreyi** değerlendirir.
 
-## 11. Ergoterapide uygulama
+## 11. Skolyoz ve oturmada gövde dengesi
+
+**Skolyoz**, omurganın önden bakışta yana eğrilmesine omurların kendi çevresinde **dönmesinin** eşlik etmesidir; üç boyutlu bir bozukluktur. Röntgende eğriliğin büyüklüğü **Cobb açısı** ile ölçülür: eğriliğin en çok yatan üst ve alt omurlarının yüzeylerine çizilen doğrular arasındaki açıdır. Tanı için 10° ve üstü aranır.
+
+### Eğriliği okumak
+
+- Eğrilik **dışbükey (konveks)** yanına göre adlandırılır: "sağ torakal skolyoz"da göğüs eğriliğinin tümseği sağdadır.
+- Omur gövdeleri konveks yana, dikensi çıkıntılar **konkav** yana döner. Bu nedenle dikensi çıkıntıları izleyen göz, eğriliği olduğundan küçük görür.
+- Kaburgalar omurlarla döndüğü için konveks yanda arkada **kaburga kamburu** belirir. Öne eğilme testinde görülen budur (10. bölüm).
+
+| | Konkav (içbükey) yan | Konveks (dışbükey) yan |
+|---|---|---|
+| Disk ve omur | Sıkışır | Gerilir |
+| Kaslar ve bağlar | Kısalmış | Uzamış |
+| Kaburgalar | Birbirine yaklaşır | Aralanır, arkaya çıkıntı yapar |
+
+Büyümesi süren çocukta sürekli basınç altında kalan konkav yan daha yavaş uzar, omur kama biçimini alır ve eğrilik artar. İlerleme riskinin **büyüme atağında** en yüksek olmasının nedeni budur.
+
+### Türleri
+
+| Tür | Neden | Özellik |
+|---|---|---|
+| İdiyopatik | Bilinmiyor | En sık; ergenlikte, kızlarda ilerleme daha sık |
+| Doğumsal (konjenital) | Omur gelişim kusuru | Erken başlar |
+| Nöromüsküler | Serebral palsi, kas hastalığı, omurilik yaralanması | Uzun, C biçimli eğrilik; oturma dengesi bozulur, büyüme bitince de ilerleyebilir |
+| İşlevsel | Bacak boyu farkı, ağrı, kas spazmı | Dönme yoktur, neden giderilince düzelir |
+
+Küçük eğrilik izlenir, büyümesi süren çocukta orta eğrilikte korse, büyük ve ilerleyen eğrilikte cerrahi gündeme gelir. Sınırları hekim, açı ve kalan büyümeye göre belirler.
+
+### Oturmada mekanik: gövde neden devrilir?
+
+Gövde yana kaydıkça üst vücudun ağırlığı pelvise göre bir devirme momenti oluşturur. Kas denetimi yoksa bu momenti dış destek karşılar.
+
+```tahta Örnek: yan gövde desteğine binen kuvvet
+Soru :: Oturan danışanın baş, gövde ve kol ağırlığı 300 N. Ağırlık merkezi orta hattan 4 cm, eğrilik ilerleyince 8 cm yana kayıyor. Yan destek pelvisten 30 cm yukarıda. Desteğe binen kuvvet nedir?
+İlk durumda devirme momentini bul :: M₁ = 300 × 0,04 = 12 N·m
+Momenti desteğin yüksekliğine böl :: F₁ = 12/0,30 = 40 N
+Eğrilik ilerleyince momenti yeniden hesapla :: M₂ = 300 × 0,08 = 24 N·m
+Aynı yüksekliğe böl :: F₂ = 24/0,30 = 80 N
+Sonuç: kayma iki katına çıkınca desteğe ve deriye binen kuvvet de iki katına çıkar :: 80/40 = 2
+```
+
+Desteği yükseltmek moment kolunu uzatıp kuvveti azaltır, ama koltuk altına dayanan destek sinir ve damarlara bası yapar. Bu yüzden destek koltuk altının **altında** bitirilir ve geniş, yumuşak yüzeyle basınç yayılır.
+
+**Oturma düzeninin sırası:**
+
+1. **Pelvis:** Bir yanı alçak mı (pelvik oblikite)? Esnekse alçak yan yükseltilir; sabitse minder oymayla uydurulur, zorla düzeltilmez.
+2. **Üç nokta desteği:** Konveks yanda eğriliğin tepesine yakın bir destek, konkav yanda biri üstte biri altta (pelvis hizası) iki destek.
+3. **Baş ve kollar:** Baş orta hatta gelince görme ve yutma kolaylaşır; tabla, kolların ağırlığını omurgadan alır.
+4. **Basınç denetimi:** Pelvisin **alçak** yanındaki oturma kemiği daha çok yüklenir; deri düzenli denetlenir.
+
+**Vaka:** Nöromüsküler skolyozu olan 13 yaşındaki öğrenci dersin yarısında sağ koluna dayanıyor ve yazamıyor. Kolu gövdeyi taşıdığı için el serbest kalmıyordur. Pelvis düzeltilip yan destek ve tabla eklenince kol taşıma görevinden kurtulur ve yazı yazabilir.
+
+> ⚠️ Sık yapılan hata: Skolyozu "kötü oturmanın" sonucu saymak ya da sırt çantasıyla açıklamak. İdiyopatik skolyozun nedeni bilinmez; duruş uyarısı yapısal eğriliği düzeltmez. İkinci hata, sabit eğriliği desteklerle zorla düzeltmeye çalışmaktır; sonuç ağrı ve bası yarasıdır.
+
+## 12. Ergoterapide uygulama
 
 **Vaka 1: Mutfakta bel ağrısı.** 52 yaşında bir danışan, bulaşık makinesinin alt rafını boşaltırken ağrı duyuyor.
 
@@ -317,6 +372,7 @@ Sonuç: moment kolu üç katına çıkınca kas kuvveti de üç katına çıkar 
 - **Karşılaştırma**: "Hangi duruşta disk basıncı en yüksek?" sorusunda öne eğilme ve yük birlikteyse cevap odur.
 - **Faset yönü**: Bel → fleksiyon-ekstansiyon, göğüs → rotasyon ve yana eğilme, C1–C2 → rotasyon.
 - **Vaka**: Öneriyi yazmak yetmez, gerekçesini moment kolu, eğim ya da destek yüzeyiyle bağla.
+- **Skolyoz**: Eğrilik konveks yana göre adlandırılır; omur gövdesi konveks yana, dikensi çıkıntı konkav yana döner.
 
 ## Özet
 
@@ -328,3 +384,4 @@ Sonuç: moment kolu üç katına çıkınca kas kuvveti de üç katına çıkar 
 - Erektör spinanın kolu 5 cm kadardır; küçük yükler bile bin newtonlarca kas ve disk kuvveti doğurur.
 - Yükü yaklaştırmak, gövdeyi dikleştirmek, dönmemek ve yükü bölmek beli korur.
 - Çökmüş oturuş lordozu siler; bel desteği, arkaya yaslanma ve sık konum değiştirme disk yükünü azaltır.
+- Skolyoz yana eğilme ile dönmenin birleşimidir; oturma düzeni pelvisten başlar, üç nokta desteğiyle sürer.

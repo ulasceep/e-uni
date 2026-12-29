@@ -196,13 +196,82 @@ Hücre düzeyinde **osteositler** şekil değişimini algılar, **osteoblastlar*
 
 ### 4.1. Yorgunluk kırığı
 
-Tek seferde kırmaya yetmeyen yükler, onarım hızından sık yinelenirse mikro çatlaklar birikir: **yorgunluk (stres) kırığı**. Yük büyüdükçe kırık için gereken yineleme sayısı azalır. Kaslar yorulunca darbeyi daha az emer, kemiğe binen yük artar. Uzun yürüyüşlere birden başlayan acemi askerde metatars ya da tibia kırığı buna örnektir. Osteoporotik kemikte ise olağan yükle kırık olur; buna **yetmezlik kırığı** denir.
+Tek seferde kırmaya yetmeyen yükler, onarım hızından sık yinelenirse mikro çatlaklar birikir: **yorgunluk (stres) kırığı**. Yük büyüdükçe kırık için gereken yineleme sayısı azalır. Kaslar yorulunca darbeyi daha az emer, kemiğe binen yük artar. Uzun yürüyüşlere birden başlayan acemi askerde metatars ya da tibia kırığı buna örnektir.
+
+Neden özellikle ilk haftalar tehlikelidir? Kemik, artan yüke önce hasarlı bölgeyi **yıkarak**, sonra yenisini **yaparak** uyar. Yıkım birkaç haftada tamamlanır, yeni kemiğin olgunlaşması aylar sürer. Arada kemik geçici olarak daha zayıftır; yük bu dönemde hızla artırılırsa çatlaklar birleşir.
+
+| | Yorgunluk (stres) kırığı | Yetmezlik kırığı |
+|---|---|---|
+| Kemik | Normal | Zayıflamış (osteoporoz, uzun süreli kortizon) |
+| Yük | Aşırı yinelenen | Olağan günlük yük |
+| Tipik kişi | Koşucu, acemi asker, dansçı | İleri yaşta kişi, romatoid artritli danışan |
+| Sık yerler | Tibia, metatarslar | Sakrum, pelvis, femur boynu, omur |
+
+**Belirti:** Ağrı önce yalnız yüklenmenin sonunda duyulur, dinlenince geçer; sürdürülürse daha erken başlar ve dinlenirken de kalır. Parmakla basınca küçük bir noktada belirgin duyarlık vardır. İlk haftalarda röntgen olağan görünebilir.
+
+**Önleme ve ergoterapi:** Yük küçük basamaklarla artırılır, araya dinlenme günleri konur, darbe emen ayakkabı ve zemin seçilir. Noktasal kemik ağrısı olan danışanda yüklenme durdurulur ve hekime yönlendirilir.
+
+> ⚠️ Sık yapılan hata: Yorgunluk kırığını kas yorgunluğuyla karıştırmak. Birincisi **kemikte** biriken hasardır; kas yorgunluğu (6. hafta) onu kolaylaştıran etkenlerden yalnız biridir.
 
 ### 4.2. Hız ve kırık
 
 Kemik de viskoelastiktir: hızlı yüklenince daha sert ve daha dayanıklı davranır, kırılmadan önce daha çok enerji depolar. Kırılınca bu enerji birden boşalır. Bu yüzden trafik kazası gibi yüksek enerjili yaralanmalarda kırık çok parçalı, yumuşak doku hasarı ağırdır.
 
-## 5. Eklem kıkırdağının beslenmesi ve yük taşıması
+| | Yavaş yüklenme (düşük enerji) | Hızlı yüklenme (yüksek enerji) |
+|---|---|---|
+| Örnek | Kayıp el üzerine düşmek, burkulmak | Trafik kazası, yüksekten düşmek |
+| Kırık | Az parçalı, çoğu kez tek çizgi | Çok parçalı |
+| Yumuşak doku | Daha az hasar | Ağır hasar, açık yara olabilir |
+| Rehabilitasyon | Genellikle daha kısa | Uzun; ödem, yapışıklık ve duyu kaybı sık |
+
+Hız, bağ yaralanmalarını da etkiler. Çok yavaş yüklenmede bağın kemiğe tutunduğu yer daha zayıf halkadır ve küçük bir kemik parçası kopabilir (avulsiyon); hızlı yüklenmede bağın kendisi yırtılmaya daha yatkındır.
+
+**Ergoterapide:** Dosyada yalnız "radius kırığı" değil, **nasıl** olduğu da okunur. Yüksek enerjili yaralanmada el terapisinde ödem denetimi ve tendon kaydırma çalışmaları daha uzun sürer; ev değerlendirmesinde düşme yüksekliğini ve sert köşeleri azaltmak çarpma enerjisini küçültür.
+
+## 5. Kırık iyileşmesi
+
+Kemik, iz dokusu bırakmadan kendi dokusuyla onarılabilen az sayıdaki dokudan biridir. Onarımın yolunu kırık uçlarının ne kadar **oynadığı** belirler.
+
+- **İkincil (dolaylı) iyileşme:** Uçlar arasında küçük bir hareket vardır (alçı, çivi). Onarım **kallus** denen ara doku üzerinden yürür. En sık görülen yoldur.
+- **Birincil (doğrudan) iyileşme:** Uçlar plakla sıkıştırılıp kıpırdamaz hâle getirilmiştir. Kallus oluşmaz; kemik hücreleri kırık çizgisini doğrudan geçer.
+
+### 5.1. İkincil iyileşmenin evreleri
+
+| Evre | Yaklaşık süre | Dokuda ne olur? | Mekanik durum | Ergoterapi |
+|---|---|---|---|---|
+| Enflamasyon | İlk günler | Kan pıhtısı (hematom) oluşur, onarım hücreleri toplanır | Dayanım yok | Yükseğe alma, ödem denetimi, serbest eklemleri hareket ettirme |
+| Yumuşak kallus | İlk haftalar | Bağ dokusu ve fibrokıkırdak uçları köprüler | Bükülür, yük taşımaz | Tek elle giyinme, yardımcı araç |
+| Sert kallus | Haftalar–birkaç ay | Kıkırdak örgü kemiğe döner | Sertleşir, hafif yük alır | Hekim onayıyla hafif günlük işler |
+| Yeniden biçimlenme | Aylar–yıllar | Örgü kemik, yük yönünde dizilen katmanlı kemiğe döner | Olağan dayanıma yaklaşır | Aşamalı kuvvetlendirme, işe dönüş |
+
+Son evre Wolff yasasının iyileşmedeki karşılığıdır: kemik, yük aldığı doğrultuda düzenlenir. Süre kemiğe göre değişir; üst ekstremite kemikleri ve çocuk kemiği genellikle daha çabuk kaynar.
+
+### 5.2. Neden az hareket yararlı, çok hareket zararlıdır?
+
+Her doku ancak belli bir gerinime dayanır. Granülasyon dokusu çok uzayabilir; fibrokıkırdak yaklaşık %10, kemik ise yaklaşık %2 gerinimde bozulur. Kırık aralığındaki gerinim, hareketin aralığa oranıdır. Aralık önce esnek dokuyla dolar; o doku hareketi azaltınca daha sert doku yerleşebilir.
+
+```tahta Örnek: kırık aralığındaki gerinim
+Soru :: Kırık uçları her yüklenmede 0,2 mm oynuyor. Aralık 1 mm iken ve tespit güçlenip oynama 0,02 mm'ye inince gerinim nedir?
+Gerinim, oynamanın aralığa oranıdır :: ε₁ = 0,2/1 = %20
+Fibrokıkırdağın sınırıyla karşılaştır; bu ortamda kemik oluşamaz :: %20 > %10
+Oynama azalınca oranı yeniden hesapla :: ε₂ = 0,02/1 = %2
+Sonuç: kemik ancak gerinim bu düzeye inince köprü kurabilir :: %20 → %2
+```
+
+Aşırı hareket yumuşak kallusu yırtar. Hiç uyarı almayan kırıkta ise kallus zayıf kalır. Denetimli, küçük ve eksen boyunca yüklenme bu yüzden iyileşmeye yardım edebilir; miktarını hekim belirler.
+
+### 5.3. İyileşmeyi bozan etkenler ve sonuçları
+
+- **Yerel:** kötü kanlanma (skafoidin proksimal ucu, femur boynu), enfeksiyon, geniş aralık, yetersiz tespit.
+- **Genel:** sigara, diyabet, ileri yaş, yetersiz beslenme, uzun süreli kortizon.
+
+**Gecikmiş kaynama** beklenen sürede kaynamamaktır; **kaynamama** (nonunion) onarımın durmasıdır; **kötü kaynama** (malunion) kemiğin açılı ya da kısa kaynamasıdır. Kötü kaynama moment kollarını ve eklem yüzünün yönünü değiştirdiği için kas gücü ve hareket açıklığı da etkilenir.
+
+**Vaka:** Humerus kırığı tespit edilen danışan "röntgende kaynıyor görünüyor" diyerek alışveriş torbasını taşımaya başlamak istiyor. Kallusun görünmesi, kemiğin eğilme ve burulmaya hazır olduğu anlamına gelmez. Hekim yüklenme iznini verene kadar torba sağlam elle ya da tekerlekli araçla taşınır; el, bilek ve parmaklar hafif işlerde kullanılır.
+
+> ⚠️ Sık yapılan hata: Alçının çıkmasını iyileşmenin bitişi saymak. Yeniden biçimlenme aylarca sürer; bu dönemde kemik, kas ve bağ birlikte zayıftır.
+
+## 6. Eklem kıkırdağının beslenmesi ve yük taşıması
 
 **Eklem kıkırdağı** (hiyalin, articular cartilage) sinovyal eklemde kemik uçlarını örten, çoğu eklemde yaklaşık 1-4 mm kalınlığında parlak dokudur. Görevi yükü geniş alana yaymak ve neredeyse sürtünmesiz kayma sağlamaktır. **Damarı, siniri ve lenf damarı yoktur.** Bunun iki sonucu vardır: beslenmesi eklem sıvısına bağlıdır ve kendini onarma gücü çok sınırlıdır. Erken hasar, sinir olmadığı için ağrı yapmayabilir.
 
@@ -213,7 +282,7 @@ Kemik de viskoelastiktir: hızlı yüklenince daha sert ve daha dayanıklı davr
 | Proteoglikan | Kuru ağırlığın geri kalanının çoğu | Negatif yüküyle suyu çeker, dokuyu şişkin tutar |
 | Kondrosit | Hacmin küçük bir bölümü | Matriksi üretir ve yeniler |
 
-### 5.1. Katmanlar
+### 6.1. Katmanlar
 
 - **Yüzeyel (tanjansiyel)**: Kollajen lifleri yüzeye paraleldir; kesmeye direnir.
 - **Orta (geçiş)**: Lifler eğik ve dağınıktır.
@@ -224,7 +293,7 @@ Kemik de viskoelastiktir: hızlı yüklenince daha sert ve daha dayanıklı davr
 Solda yüksüz, sağda yük altında kıkırdak kesiti vardır. Yüzeyel katmanda lifler yüzeye paralel, orta katmanda eğik, derin katmanda diktir; en altta kireçli katman ve kemik bulunur. Yük altında yüzey çöker ve sıvı dışarı çıkar.
 ```
 
-### 5.2. Yük altında ne olur?
+### 6.2. Yük altında ne olur?
 
 Kıkırdak gözenekleri çok ince, su dolu bir süngere benzer; katı matriks ile sıvının birlikte çalıştığı bu modele **bifazik** (iki fazlı) model denir.
 
@@ -241,13 +310,13 @@ Alan küçülünce aynı işlemi yap :: σ₂ = 1800 / 450 = 4 MPa
 Sonuç: kuvvet değişmediği hâlde kıkırdaktaki gerilme iki katına çıkar :: 4 / 2 = 2
 ```
 
-### 5.3. Kayganlık
+### 6.3. Kayganlık
 
 Sağlıklı eklemde sürtünme katsayısı çok düşüktür, buz üstünde kayan buzdan bile azdır. Bunu iki düzenek sağlar: yüzeye tutunan kaygan moleküllerin (lubrisin gibi) oluşturduğu **sınır yağlaması** ve yüzeyleri ayıran ince sıvı tabakasının oluşturduğu **sıvı film yağlaması**.
 
 **Osteoartritte** proteoglikan azalır, kollajen ağı bozulur, doku yumuşar ve sıvıyı tutamaz. Yük katı matrikse ve alttaki kemiğe biner, kıkırdak incelir. Eklem koruma eğitimi burada iki yoldan yardım eder: yükü azaltmak ve hareketi **aralıklı** kılmak.
 
-## 6. Tendon ve bağların mekaniği
+## 7. Tendon ve bağların mekaniği
 
 **Tendon** (kiriş) kası kemiğe, **bağ** (ligament) kemiği kemiğe bağlar. İkisi de başlıca tip I kollajenden oluşur; sudan sonra en büyük pay kollajenindir. Kollajen lifleri çekmeye çok dirençlidir, basmaya ve kesmeye direnci azdır.
 
@@ -262,7 +331,7 @@ Sağlıklı eklemde sürtünme katsayısı çok düşüktür, buz üstünde kaya
 Yüksüz tendonda lifler paralel ve hafif dalgalıdır; yük altında düzleşir. Bağda lifler çoğunlukla paraleldir ama bazıları birbirini çaprazlar. Deride lifler her yöne dağılmıştır.
 ```
 
-### 6.1. Tendonun eğrisi
+### 7.1. Tendonun eğrisi
 
 ```sekil biyomekanik/h04-tendon-egrisi.svg 600x530 | Tendonun gerilme-gerinim eğrisi (şematik; sınırlar yaklaşıktır).
 Eğri toe bölgesinde yatık başlar, yaklaşık yüzde iki gerinimden sonra doğrusal ve dik yükselir. Yaklaşık yüzde dörtten sonra mikro yırtıklar başlar, yüzde sekiz dolayından sonra doku kopar.
@@ -275,7 +344,7 @@ Eğri toe bölgesinde yatık başlar, yaklaşık yüzde iki gerinimden sonra do�
 
 Sınırlar tendona, yaşa ve ölçüm yöntemine göre değişir; sayıları kesin eşik değil, sıra olarak öğrenin. Bağ yaralanmaları da bu eğriye oturur: **1. derece** burkulmada lifler gerilmiş ama eklem sağlam, **2. derecede** kısmi yırtık ve bir miktar gevşeklik, **3. derecede** tam kopma ve belirgin instabilite vardır.
 
-### 6.2. Tendon iyileşmesi ve yüklenme
+### 7.2. Tendon iyileşmesi ve yüklenme
 
 | Evre | Yaklaşık süre | Dokunun durumu | Yüklenme ilkesi |
 |---|---|---|---|
@@ -285,7 +354,7 @@ Sınırlar tendona, yaşa ve ölçüm yöntemine göre değişir; sayıları kes
 
 El cerrahisinden sonra denetimli erken hareketin iki yararı vardır: tendonun çevre dokuya yapışmasını azaltmak ve kollajenin çekme yönünde dizilmesini sağlamak. Yüklenmenin zamanını cerrahın ve protokolün belirlediğini unutmayın; erken ve aşırı yük onarımı koparabilir.
 
-## 7. İmmobilizasyonun etkileri ve yeniden yüklenme
+## 8. İmmobilizasyonun etkileri ve yeniden yüklenme
 
 **İmmobilizasyon** (hareketsiz bırakma) iyileşen dokuyu korur, ama sağlam dokuları zayıflatır. Kayıp günler ve haftalar içinde gelişir, geri kazanım genellikle daha uzun sürer.
 
@@ -311,7 +380,7 @@ Zayıflamış bağ :: 1200 / 500 = 2,4
 Sonuç: aynı etkinlik artık daha riskli, bu yüzden yük aşamalı artırılır :: 4'ten 2,4'e iner
 ```
 
-### 7.1. Vaka: alçı sonrası el bileği
+### 8.1. Vaka: alçı sonrası el bileği
 
 Ayşe Hanım'ın (61) distal radius kırığı altı hafta alçıda kaldı. Kaynama yeterli, ama el bileği ve parmaklar sert; kavanoz açamıyor, düğme ilikleyemiyor.
 
@@ -320,7 +389,7 @@ Ayşe Hanım'ın (61) distal radius kırığı altı hafta alçıda kaldı. Kayn
 - **Plan**: Ödem denetimi ve tendon kaydırma egzersizleri; ılık uygulamadan sonra yavaş ve uzun süreli germe; hareket artışı durursa hekim onayıyla statik ilerleyici splint (gevşeme) ya da dinamik splint (sürünme); hamur yoğurma, bez sıkma gibi giderek ağırlaşan etkinlikler.
 - **İzlem**: Germeden sonra uzun süren ağrı ya da artan şişlik, dozun fazla olduğunu gösterir.
 
-### 7.2. Vaka: yanık sonrası el
+### 8.2. Vaka: yanık sonrası el
 
 Elinin sırtı yanan danışanda iyileşen deri kısalmaya eğilimlidir. El, dinlenme splintinde el bileği hafif ekstansiyonda, metakarpofalangeal eklemler bükük, interfalangeal eklemler düz tutulur. Bu konumda metakarpofalangeal eklemin yan bağları **uzun** kalır; düz konumda bırakılsaydı kısalır ve yumruk yapmayı engellerdi. Kural geneldir: hareketsiz bırakmak zorundaysanız dokuyu **kısalmasını istemediğiniz uzunlukta** bırakın ve serbest eklemleri çalıştırın.
 
@@ -334,6 +403,7 @@ Elinin sırtı yanan danışanda iyileşen deri kısalmaya eğilimlidir. El, din
 - **Sürünme ya da gevşeme**: Hangisinin sabit tutulduğunu bulun. Dinamik splint sürünmeyi, statik ilerleyici splint gevşemeyi kullanır.
 - **Kıkırdak**: "Damarsız, sinirsiz; aralıklı yükle beslenir" üçlüsünü yazın.
 - **Gerekçe soruları**: "Neden uzun süreli hafif germe?" sorusunda viskoelastisite, sürünme ve yeniden düzenlenme sözcükleri aranır.
+- **Kırık iyileşmesi:** Dört evre sırayla yazılır; her evrede dokunun yük taşıyıp taşımadığı belirtilir.
 
 ## Özet
 
@@ -344,3 +414,4 @@ Elinin sırtı yanan danışanda iyileşen deri kısalmaya eğilimlidir. El, din
 - Eklem kıkırdağı damarsız ve sinirsizdir; aralıklı yük sıvı pompası gibi çalışarak onu besler.
 - Tendon ve bağ kollajeni çekmeye direnir; yük altında önce dalgalar düzleşir, sonra doku doğrusal olarak sertleşir.
 - İmmobilizasyon bütün dokuları zayıflatır, kapsülü kısaltır. Çözüm: doğru konumda, gerekli en kısa süre hareketsizlik ve aşamalı yeniden yüklenme.
+- Kırık enflamasyon, yumuşak kallus, sert kallus ve yeniden biçimlenme evreleriyle iyileşir; az hareket kallusu uyarır, çok hareket yırtar.

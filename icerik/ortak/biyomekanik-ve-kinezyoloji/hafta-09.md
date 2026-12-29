@@ -302,3 +302,12 @@ Bir danışanda bilek 0°'de iken kavrama gücü 160 N, 30° ekstansiyonda 200 N
 Elini açarak düşen bir danışanın enfiye çukurunda ağrısı var, ilk röntgeni temiz. Ergoterapist olarak neden kuvvetlendirmeye başlamazsınız? Anatomik ve biyomekanik gerekçeyle yazınız.
 = Enfiye çukurundaki ağrı skafoid kırığını düşündürür ve ilk filmde kırık görünmeyebilir. Skafoid iki sırayı da kat ettiği için kavrama ve dayanma sırasında eğilme kuvveti alır; yük kırığı ayırabilir. Kanı distalden geldiği için kaynama gecikebilir ve proksimal parça beslenemeyebilir. Hekime yönlendirilir, bu sürede bilek korunur. Puanlama: şüphe 2, yük gerekçesi 2, kanlanma 2, yönlendirme 1.
 > Atlanan skafoid kırığı kaynamama ve ilerleyen dönemde bilek artriti ile sonuçlanabilir.
+
+? klasik
+Colles ve Smith kırıklarını düşme biçimi ve distal parçanın kayma yönü bakımından karşılaştırınız. Radiusun kısa ve dorsale eğik kaynamasının üç işlevsel sonucunu yazınız ve alçı dönemindeki üç ergoterapi girişimini belirtiniz.
+= Colles: bilek ekstansiyondayken avuç üstüne düşme; distal parça dorsale kayar.
+= Smith: çoğunlukla bilek fleksiyondayken el sırtı üstüne düşme; distal parça palmara kayar.
+= Sonuçlar: bilek fleksiyonu ve kavrama gücü azalır; ulnaya ve TFCC'ye binen yük artar, ulnar yanda ağrı olur; önkol dönmesi, özellikle supinasyon kısıtlanır.
+= Alçı dönemi: eli yükseğe almak ve ödemi izlemek; parmak, dirsek ve omuz hareketleri; tek elle giyinme ve öz bakım eğitimi.
+= Puanlama (13 puan): her kırık 2, her sonuç 2, her girişim 1.
+> Artan uyuşma, morarma ya da giderek şiddetlenen ağrı alçı basısını veya sinir sıkışmasını düşündürür; hekime hemen haber verilir.

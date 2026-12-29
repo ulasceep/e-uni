@@ -346,3 +346,13 @@ Boyacı bir danışan tavan boyarken 60–120° arasında omuz ağrısı duyuyor
 = Değişiklikler: iskele ya da basamakla çalışma yüksekliğini omuz altına indirme; uzun saplı rulo kullanma; kolu skapular düzlemde ve dış rotasyona yakın tutma; kısa aralar verip el değiştirme (üçü yeterli).
 = Puanlama (9 puan): duruş 2, rotasyon 2, sıkışma 2, değişiklikler 3 puan.
 > Ağrılı arkın dışında rahatlama subakromiyal sıkışmayla uyumludur; kesin tanıyı hekim koyar.
+
+? klasik
+Öne omuz çıkığı geçiren 20 yaşındaki bir danışanda çıkığın tipik mekanizmasını, baş öne kayarken en çok zorlanan bağı, bakılması gereken siniri ve muayene bulgusunu yazınız. Giyinme ve arabada uzanma için birer öneri veriniz.
+= Mekanizma: kol abduksiyon ve dış rotasyondayken (çoğu kez ekstansiyonla) zorlanma.
+= Yapı: alt glenohumeral bağın ön bandı; ön-alt labrumun ayrılmasına Bankart lezyonu denir.
+= Sinir: n. aksillaris; deltoid zayıflığı ve omzun dış yüzünde duyu azalması.
+= Giyinme: önce etkilenen kolu, dirsek gövde yanındayken önden geçirmek.
+= Araba: arka koltuğa kolu geriye atarak uzanmamak; gövdeyi döndürmek ya da inip arka kapıyı açmak.
+= Puanlama (12 puan): mekanizma 3, yapı 2, sinir ve bulgu 3, her öneri 2.
+> Sakıncalı birleşim abduksiyon ile dış rotasyondur. Genç yaşta ilk çıkıktan sonra yineleme olasılığı yüksektir; alışkanlıkların değiştirilmesi bu yüzden önemlidir.

@@ -117,6 +117,29 @@ Aktif ve pasif yetersizliği birer cümleyle tanımlayınız.
 = Puanlama (3 puan): formül 1, sonuç 1, birim 1 puan.
 > Tencere aynı yolu yavaşça indirilirse iş −8 J olur; kaslar eksantrik çalışır.
 
+? coktan
+Kas yorgunluğunun en doğru tanımı hangisidir?
+- Kasın dinlenmişken de az kuvvet üretmesi
+- Çalışmadan bir gün sonra başlayan kas ağrısı
+- Kas liflerinin kalıcı olarak incelmesi
+* Çalışırken en büyük kuvvetin geri dönebilir azalması
+- Eklemin pasif olarak daha az hareket etmesi
+> Dinlenmişken de az kuvvet üretmek güçsüzlüktür; ertesi gün başlayan ağrı gecikmiş kas ağrısıdır; liflerin incelmesi atrofidir.
+
+? coktan
+Merkezî yorgunlukta zincirin hangi bölümü yetersiz kalır?
+- Çapraz köprülerin kurulması
+* Motor nöronlara giden istemli uyarı
+- Sarkoplazmik retikulumdan kalsiyum salınımı
+- Sinir-kas kavşağındaki ileti
+- Kas lifinin glikojen deposu
+> Öteki dördü motor nöronun ucunda ya da kasın içindedir; periferik yorgunluğa girer.
+
+? dy
+Enerji korumada dinlenme arası, danışan iyice yorulduktan sonra verilmelidir.
+= yanlış
+> Ara, yorulmadan önce verilir; böylece toparlanmanın hızlı bölümünden yararlanılır.
+
 ## orta
 
 ? coktan
@@ -233,6 +256,32 @@ Vaka: Danışan yatakta dizleri düz otururken çorabına uzanınca arkaya devri
 = Uyarlama: dizi bükerek ayağı karşı uyluğa almak; çorap giyme aracı kullanmak.
 = Puanlama (8 puan): neden 4, uyarlamalar 4 puan.
 > Diz bükülünce kas dizde gevşer ve kalça daha çok bükülebilir.
+
+? coktan
+En güçlü istemli kasılma sırasında sinire verilen elektrik uyarısı kuvveti belirgin artırıyor. Bu bulgu neyi gösterir?
+- Kasın glikojeninin bittiğini
+- Çapraz köprülerin koptuğunu
+* Merkezî yorgunluğun bulunduğunu
+- Kasın tümüyle etkinleştiğini
+- Pasif yetersizliğin geliştiğini
+> Dışarıdan uyarı fazladan kuvvet çıkarabiliyorsa sinir sistemi kasın tamamını kullanmıyordur. Kas tümüyle etkin olsaydı kuvvet artmazdı.
+
+? coktan
+Kolu öne uzatıp ağır tepsiyi kıpırdatmadan tutmak, aynı tepsiyi ara ara bırakarak taşımaktan neden daha çabuk yorar?
+* Sürekli kasılma kan akımını kısıtlar
+- İzometrik kasılmada motor ünite çalışmaz
+- Sürekli kasılmada yalnız Tip I lif katılır
+- Uzun tutuşta kas boyu durmadan uzar
+- İzometrik kasılma eksantrikten hızlıdır
+> Gevşeme olmadığı için oksijen gelişi ve artıkların uzaklaşması zorlaşır.
+
+? klasik
+Kavrama kuvveti ilk sıkışta 320 N, on beşinci sıkışta 240 N ölçülüyor. Yorgunluk indeksini bulunuz ve sonucun neden algılanan yorgunluğu göstermediğini yazınız.
+= Kuvvet kaybı: 320 − 240 = 80 N
+= Yorgunluk indeksi: 80 / 320 = %25
+= Bu değer başarımdaki düşüştür (yorulabilirlik); kişinin duyduğu bitkinlik ayrı bir yaşantıdır ve FSS gibi bir ölçekle sorulur.
+= Puanlama (6 puan): hesap 3, ayrım 3 puan. {{neden: İlk ve son kuvvetin farkını al ¦ Farkı başlangıç kuvvetine böl}}
+> Kas testi olağan çıkan bir danışan yüksek düzeyde yorgunluk bildirebilir.
 
 ## zor
 
@@ -353,3 +402,52 @@ Danışanın diz fleksiyonu, yüzüstü yatarken (kalça düz) otururkenkinden d
 = Otururken kalça fleksiyondadır, kas kalçada uzar ve diz bükülürken elverişli boyda kalır.
 = Puanlama (8 puan): iki eklem 2, yüzüstü 3, oturma 3 puan.
 > Test pozisyonu değişince güç değişmiş gibi görünür; ölçümler aynı pozisyonda yinelenmelidir.
+
+? coktan
+Bir sürahiyi tutmak 40 N kavrama kuvveti istiyor. Azami kavrama kuvveti danışanda 100 N, sağlıklı kişide 400 N'dur. Hangi yorum doğrudur?
+- İkisi için iş eşit zordur, çünkü yük aynıdır
+- Danışan kuvvetinin %25'ini, öteki %4'ünü kullanır
+- Danışan yalnız dört kat uzun süre dayanır
+* Danışan %40, öteki %10 düzeyinde çalışır
+- Yorgunluk yalnız sürahinin ağırlığına bağlıdır
+> Zorluğu, gereken kuvvetin azami kuvvete oranı belirler: 40/100 = %40, 40/400 = %10. Danışanın dayanma süresi çok daha kısadır.
+
+? klasik
+Merkezî ve periferik yorgunluğu yer, neden, belirgin olduğu iş ve değerlendirme bakımından karşılaştırınız. "Kas laktik asit yüzünden yorulur" cümlesini değerlendiriniz.
+= Yer: merkezî yorgunluk beyin ve omurilikte; periferik yorgunluk sinirin uç bölümü, sinir-kas kavşağı ve kastadır.
+= Neden: merkezîde motor nöronlara giden istemli uyarı azalır; periferikte fosfat birikir, kalsiyum salınımı ve zar uyarılabilirliği azalır, kan akımı kısıtlanır.
+= Belirgin olduğu iş: merkezî düşük kuvvetli uzun işte, periferik yüksek kuvvetli kısa işte öne çıkar; çoğu işte ikisi birliktedir.
+= Değerlendirme: en güçlü kasılmada sinire verilen uyarı kuvveti artırıyorsa merkezî; dinlenen kasın uyarıya yanıtı küçülmüşse periferik pay vardır.
+= Cümle eksiktir: laktik asit başlıca neden sayılmaz; fosfat birikimi ve kalsiyum salınımındaki azalma daha önemlidir.
+= Puanlama (12 puan): yer 2, neden 4, iş 2, değerlendirme 2, cümle 2 puan.
+> Ertesi gün başlayan ağrının nedeni de laktik asit değil, alışılmamış eksantrik çalışmadır.
+
+? klasik
+Vaka: Multipl sklerozlu danışan sabah alışveriş yapıyor, ardından ayakta yemek pişirip ütülüyor; akşam çok önem verdiği çocuklarıyla ders saatine enerjisi kalmıyor. Nasıl değerlendirirsiniz? Enerji korumanın dört ilkesini bu güne uygulayınız.
+= Değerlendirme: bir haftalık aktivite günlüğü, Yorgunluk Şiddet Ölçeği, yinelemeli kavramada kuvvet düşüşü; uyku, ilaç ve ısı etkisi sorulur.
+= Planla: ağır işler haftaya yayılır, ütü başka güne alınır.
+= Önceliklendir: akşam ders saati korunur; alışveriş devredilir ya da internetten yapılır.
+= Tempo: işlerin arasına yorulmadan önce kısa dinlenmeler konur, ağır ve hafif iş sırayla yapılır.
+= Pozisyon ve araç: yemek ve ütü oturarak, serin saatte, malzeme gövdeye yakın tutularak yapılır.
+= İzlem: birkaç hafta sonra günlük ve ölçek yinelenir, ders saatinin kaç kez yapılabildiği sayılır.
+= Puanlama (12 puan): değerlendirme 3, dört ilke 8, izlem 1 puan.
+> Enerji koruma işi bırakmak değildir; anlamlı role enerji kalacak biçimde işi yeniden düzenlemektir. Uygun egzersizle birlikte planlanır.
+
+? klasik
+Sekiz haftalık kuvvetlendirme programına başlayan 75 yaşındaki danışan ikinci haftada daha kolay kalkıyor, ama uyluk çevresi değişmemiş. Nedenini açıklayınız, sonraki haftalarda beklenen değişimi yazınız ve programın uyması gereken dört ilkeyi kalkma işi üzerinden örnekleyiniz.
+= İkinci hafta: kazanç sinirseldir; daha çok motor ünite katılır, ateşleme hızı artar, gereksiz kokontraksiyon azalır.
+= Sonraki haftalar: miyofibril eklenir, lifler kalınlaşır (hipertrofi), kesit alanı büyür.
+= Aşırı yüklenme: alıştığından zor bir oturak yüksekliğinde çalışmak. Aşamalı artış: oturağı küçük basamaklarla alçaltmak.
+= Özgüllük: kalkmayı kalkarak çalışmak. Geri dönüş: program bitince günlük kalkma tekrarlarını sürdürmek.
+= Puanlama (12 puan): sinirsel uyum 3, hipertrofi 1, her ilke ve örneği 2.
+> Yaşlı kas da güçlenir. Sarkopenide Tip II lifler daha çok inceldiği için hızlı kuvvet üretimi ayrıca önemlidir.
+
+? klasik
+Elle kas testinin 0–5 derecelerini tanımlayınız. 3. derecenin neden "kuvvetin yarısından çoğu" anlamına gelmediğini ve 4. derecenin izlemde neden yetersiz kaldığını açıklayınız.
+= 0: kasılma yok. 1: kasılma elle duyulur, hareket yok.
+= 2: yer çekimi etkisizken tam hareket. 3: yer çekimine karşı tam hareket.
+= 4: yer çekimine ve orta dirence karşı. 5: tam dirence karşı konumunu korur.
+= 3. derece yalnız segmentin kendi ağırlığını kaldırabilmektir; hafif segmentlerde bu, en büyük kuvvetin küçük bir parçasıdır.
+= 4. derece çok geniş bir kuvvet aralığını kapsar; kuvvet artsa da derece değişmeyebilir. İzlemde el dinamometresi daha duyarlıdır.
+= Puanlama (10 puan): dereceler 6, 3. derece 2, 4. derece 2 puan.
+> Dereceler sıralamadır, eşit aralıklı ölçüm değildir; toplanıp yüzdeye çevrilmez.

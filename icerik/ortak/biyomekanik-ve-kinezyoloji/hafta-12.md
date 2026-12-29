@@ -355,3 +355,12 @@ Koksa varanın abduktorlar için kazançlı, femur boynu için zararlı olmasın
 = Koksa valga: boyun dikleşir; abduktor kolu kısalır, kas kuvveti ve eklem yükü artar; boyundaki eğilme azalır, çıkık eğilimi yükselir.
 = Puanlama (10 puan): varada kas etkisi 3, varada boyun etkisi 3, valga 4 puan.
 > Aynı geometri iki ayrı moment kolunu birlikte değiştirir; biri kazançken öteki bedeldir.
+
+? klasik
+Merdiven çıkma ile inmeyi quadricepsin kasılma tipi, en zor an, güvenlik ve yardım eden kişinin duracağı yer bakımından karşılaştırınız. İnişin neden daha tehlikeli olduğunu açıklayınız.
+= Kasılma tipi: çıkışta konsantrik, dizi açar; inişte eksantrik, dizin bükülmesini frenler.
+= En zor an: çıkışta üstteki bacağın vücudu yukarı çekmesi; inişte üstte kalan dizin denetimli bükülmesi.
+= Yardım eden kişi çıkışta danışanın bir basamak arkasında, inişte bir basamak önünde, yani hep alt yanda durur.
+= Tehlike: inişte vücut yer çekimiyle zaten iner, kas frenlemek zorundadır; diz bükülü ve yüklüdür, ağırlık merkezi öne kayar ve düşme aşağı doğrudur.
+= Puanlama (10 puan): kasılma 3, en zor an 2, yardımın yeri 2, tehlike 3 puan.
+> İnişte enerji harcaması daha azdır; kolay görünmesinin nedeni budur, ama eklem yükü ve düşme tehlikesi daha büyüktür.

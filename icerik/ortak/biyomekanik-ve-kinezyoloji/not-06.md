@@ -40,7 +40,7 @@ Sayılar hesabı göstermek için seçilmiştir; gerçek değerler kişiden kiş
 
 > 💡 Sürekli kasılması gereken postür kaslarında (örneğin soleus) Tip I lifler baskındır. Uzun süre düşük kuvvetle klavye kullanan kişide ise hep aynı küçük üniteler çalışır; kısa molalar bu ünitelere dinlenme fırsatı verir.
 
-**Yorgunluk** (kas yorgunluğu), kasın istenen kuvveti sürdürememesidir. Aynı yük uzun süre tutulursa çalışan üniteler yorulur, sinir sistemi açığı kapatmak için yeni ve daha büyük üniteler çağırır. Danışan bunu titreme ve "ağırlaşma" olarak anlatır. Aktiviteyi parçalara bölmek, oturarak çalışmak ve ağır işle hafif işi sırayla yapmak enerji koruma yöntemleridir.
+Aynı yük uzun süre tutulursa çalışan üniteler yorulur, sinir sistemi açığı kapatmak için yeni ve daha büyük üniteler çağırır. **Kas yorgunluğunun** nedenleri, ölçülmesi ve yönetimi 8–11. bölümlerde anlatılıyor.
 
 **Klinik bağlantı:** Periferik sinir yaralanmasında çalışan motor ünite sayısı azalır. Sağ kalan nöronlar yakındaki sahipsiz liflere yeni dallar uzatabilir; kuvvet kısmen geri gelir ama üniteler büyüdüğü için ince ayar bozulabilir. Güçsüzlükte yalnızca "kaç kilo kaldırıyor" değil, "kuvveti ne kadar düzgün ayarlıyor" da değerlendirilir: yumurtayı kırmadan tutmak bunun günlük ölçütüdür.
 
@@ -97,7 +97,9 @@ Aynı açıda bardak **yükselirken** hareketin başlaması için bu momentin bi
 - Kas eksantrikte, izometrikten daha büyük kuvvet üretebilir.
 - Alışılmamış ve yoğun eksantrik çalışma, 24–72 saat içinde belirginleşen **gecikmiş kas ağrısına** (DOMS) yol açabilir.
 
-Bu yüzden kas gücü zayıf bir danışan sandalyeye oturmayı kalkmaktan önce başarabilir; oturuşu yavaşlatmak iyi bir kuvvetlendirme basamağıdır.
+Son madde günlük yaşamda da görülür: uzun bir yokuş inişinden ertesi gün uyluğun önü ağrır, çünkü quadriceps her adımda uzayarak frenlemiştir. Ağrı genellikle birkaç günde geçer ve aynı çalışma yinelendiğinde belirgin biçimde azalır; buna **yinelenen yüklenme etkisi** denir. Eksantrik çalışmaya bu nedenle az tekrarla ve küçük yükle başlanır. Ağrının günlerce artması, belirgin şişlik ya da koyu renkli idrar olağan değildir; hekime yönlendirilir.
+
+Kas gücü zayıf bir danışan ise sandalyeye oturmayı kalkmaktan önce başarabilir; oturuşu yavaşlatmak iyi bir kuvvetlendirme basamağıdır.
 
 ## 3. Uzunluk-gerilim ilişkisi
 
@@ -238,7 +240,18 @@ En çok sorulan örnek yumruk yapmadır. Parmak fleksörleri bileği de bükmek 
 
 ### Birlikte kasılma
 
-**Kokontraksiyon** (co-contraction), agonist ile antagonistin aynı anda kasılmasıdır. Eklemi sertleştirir ve korur; ağır tepsi taşırken ya da yeni bir beceri öğrenirken artar. Bedeli fazladan enerji ve eklem kompresyonudur. Beceri geliştikçe gereksiz kokontraksiyon azalır, hareket akıcılaşır.
+**Kokontraksiyon** (co-contraction), agonist ile antagonistin aynı anda kasılmasıdır. Eklemi sertleştirir ve korur; ağır tepsi taşırken ya da yeni bir beceri öğrenirken artar. Bedeli fazladan enerji ve eklem kompresyonudur: iki kasın eklem ucundaki momentleri birbirinden çıkar, ama eklemi bastıran kuvvetleri **toplanır**.
+
+```tahta Örnek: kokontraksiyonun bedeli
+Soru :: Dirsekte 12 N·m'lik dış moment dengeleniyor. Fleksörlerin moment kolu 4 cm, triceps'inki 2 cm. Triceps 100 N ile birlikte kasılırsa fleksör kuvveti ne kadar artar?
+Yalnız fleksörler çalışınca gereken kuvvet :: 12 / 0,04 = 300 N
+Triceps ters yönde moment üretir :: 100 × 0,02 = 2 N·m
+Fleksörler iki momenti birden karşılar :: 12 + 2 = 14 N·m
+Yeni fleksör kuvvetini bul :: 14 / 0,04 = 350 N
+Sonuç: aynı iş için kasların toplam kuvveti artar :: 350 + 100 = 450 N
+```
+
+Yükün kendisi değişmediği hâlde kasların toplam kuvveti 300 N'dan 450 N'a çıkar. Beceri geliştikçe gereksiz kokontraksiyon azalır, hareket akıcılaşır ve daha az yorar. İnme sonrası görülen aşırı kokontraksiyon ise hareketi yavaşlatır: danışan dirseğini açmak isterken fleksörleri de kasılır ve kol yarı yolda kalır.
 
 ### Kuvvet çifti
 
@@ -291,7 +304,295 @@ Moment kolları örnek için seçilmiş yaklaşık değerlerdir.
 
 C6 düzeyinde omurilik yaralanması olan bir kişi parmaklarını istemli bükemeyebilir ama bileğini ekstansiyona getirebilir. Bilek ekstansiyonda parmak fleksörleri pasif olarak gerilir ve parmaklar kapanır; bilek bırakılınca açılır. Buna **tenodez kavraması** denir. Bu kişide parmak fleksörleri, bilek ve parmaklar aynı anda açık tutularak **tam gerilmez**; gevşerlerse kavrama kaybolur.
 
-## 8. Ergoterapide uygulama
+## 8. Kas yorgunluğu
+
+**Kas yorgunluğu** (muscle fatigue), çalışma sürerken kasın üretebileceği en büyük kuvvetin ya da gücün **geri dönebilir** biçimde azalmasıdır. İki noktaya dikkat edin:
+
+- Yorgunluk, iş bırakıldığı anda değil, çalışma başladıktan kısa süre sonra başlar. Kişi tepsiyi hâlâ tutuyor olabilir; ama o anda "var gücünle sık" denirse baştakinden az kuvvet üretir.
+- İşin sürdürülemediği ana **görev yetmezliği** (task failure) denir. Yorgunluk süreçtir, görev yetmezliği onun sonucudur.
+
+Yorgunluk **güçsüzlükten** de ayrılır. Güçsüz kas dinlenmişken de az kuvvet üretir; yorgun kas dinlenince toparlanır. "Danışan sabah ilk denemede de kavanozu açamıyor mu, yoksa üçüncü kavanozda mı zorlanıyor?" sorusu bu ayrımı yapar.
+
+### Yorgunluk nerede doğar?
+
+İstemli kasılma, beyinden kas lifine uzanan bir zincirdir. Zincirin her halkası yorulabilir.
+
+```sekil biyomekanik/h06-yorgunluk-zinciri.svg 600x470 | Merkezî ve periferik yorgunluğun yeri.
+Yukarıdan aşağıya beş basamak: motor korteks, omurilikteki motor nöron, periferik sinir ve sinir-kas kavşağı, lif zarı ile kalsiyum salınımı, çapraz köprüler. İlk ikisi merkezî, son üçü periferik yorgunluk olarak işaretlidir.
+```
+
+| | Merkezî yorgunluk (central) | Periferik yorgunluk (peripheral) |
+|---|---|---|
+| Yeri | Beyin ve omurilik | Periferik sinirin uç bölümü, sinir-kas kavşağı ve kasın kendisi |
+| Ne olur? | Motor nöronlara giden istemli uyarı azalır | Uyarı gelir ama kas ona eskisi kadar kuvvetle yanıt vermez |
+| Belirgin olduğu iş | Düşük kuvvetli, uzun süren iş | Yüksek kuvvetli, kısa süren iş |
+| Nasıl anlaşılır? | Kişi en güçlü kasılmadayken sinire elektrik uyarısı verilince kuvvet **artar** | Dinlenen kasa verilen uyarıya yanıt **küçülmüştür** |
+
+Son satırdaki yöntem **araya giren uyarı** (twitch interpolation) testidir. Mantığı basittir: dışarıdan verilen uyarı fazladan kuvvet çıkarabiliyorsa sinir sistemi kasın tamamını kullanmıyor demektir.
+
+> ⚠️ Sık yapılan hata: Merkezî yorgunluğu "isteksizlik" saymak. Merkezî yorgunluk sinir sisteminde ölçülebilen bir uyarı azalmasıdır; kişi elinden geleni yapıyor olabilir. Çoğu işte iki tür **birlikte** bulunur, yalnız payları değişir.
+
+### Kasın içinde ne değişir?
+
+1. **Fosfat birikir.** ATP ve fosfokreatin parçalanınca ortama inorganik fosfat çıkar. Fosfat, çapraz köprünün güçlü bağlanma basamağını zorlaştırır; köprü başına kuvvet azalır.
+2. **Kalsiyum salınımı azalır.** Sarkoplazmik retikulumdan daha az kalsiyum çıkar, filamentlerin kalsiyuma duyarlığı da düşer. Daha az köprü kurulur.
+3. **Zar uyarılabilirliği bozulur.** Sık uyarıda potasyum lifin dışında birikir; aksiyon potansiyeli lifin derinine zayıf ulaşır.
+4. **Yakıt azalır.** Uzun süren işte glikojen depoları boşalır; kalsiyum salınımı bundan da etkilenir.
+5. **Kan akımı kısıtlanır.** Kasılan kas kendi damarlarını sıkıştırır. Kuvvet arttıkça oksijen gelişi ve artıkların uzaklaşması zorlaşır; güçlü izometrik kasılmada akım büyük ölçüde durabilir.
+
+> ⚠️ Sık yapılan hata: "Kas laktik asit biriktiği için yorulur ve ertesi gün bu yüzden ağrır." Güncel görüşte başlıca etkenler fosfat birikimi ve kalsiyum salınımının azalmasıdır. Laktat, çalışma bittikten sonra kısa sürede uzaklaştırılır; 24–72 saatte belirginleşen gecikmiş kas ağrısının (DOMS) nedeni ise alışılmamış **eksantrik** çalışmanın yaptığı küçük doku hasarı ve ardından gelen onarımdır.
+
+## 9. Dayanma süresi ve toparlanma
+
+### Neden her iş aynı biçimde yormaz?
+
+Yorgunluğun tek bir nedeni yoktur; baskın neden işe göre değişir. Buna **göreve bağlılık** (task dependency) ilkesi denir.
+
+| Etken | Daha çabuk yorar | Neden? | Günlük örnek |
+|---|---|---|---|
+| Kuvvet düzeyi | Azami kuvvete yakın çalışmak | Çabuk yorulan büyük üniteler katılır, damarlar sıkışır | Güçsüz elle kavanoz açmak |
+| Kasılma tipi | Uzun izometrik tutuş | Gevşeme olmadığı için kan akımı yenilenmez | Telefonu kulakta tutmak |
+| Süre ve ara | Ara vermeden sürdürmek | Toparlanmaya zaman kalmaz | Bütün çamaşırı bir seferde asmak |
+| Lif tipi | Tip II lifi çok olan kas | Anaerobik yolu kullanır | Hızlı merdiven çıkmak |
+| Kas boyu, moment kolu | Uzakta, elverişsiz açıda çalışmak | Aynı yük için daha çok kuvvet gerekir | Kolu uzatarak ütü yapmak |
+| Kokontraksiyon | Eklemi kasarak çalışmak | Karşıt kaslar da enerji harcar | Yeni öğrenilen yazı yazma |
+
+Eksantrik çalışma aynı yük için daha az enerji ister, bu yüzden iş sırasında daha az yorar; ama alışılmamışsa sonraki günlerde ağrı ve güç kaybı bırakabilir.
+
+### Yük azalınca süre ne kadar uzar?
+
+Bir işin zorluğu yükün kendisiyle değil, kişinin azami kuvvetinin (en büyük istemli kasılma, MVC) **yüzde kaçını** istediğiyle belirlenir. Tutulabilen süre bu yüzdeyle düz orantılı azalmaz; eğri dik düşer.
+
+```sekil biyomekanik/h06-dayanma.svg 600x430 | İzometrik tutuşta kuvvet yüzdesi ile dayanma süresi.
+Yatay eksende azami kuvvetin yüzdesi, düşeyde dakika vardır. Eğri yüzde 10'da yaklaşık 10,4, yüzde 20'de 5,3, yüzde 40'ta 1,4 dakikadan geçer; kuvvet yüzde 40'tan 20'ye inince süre yaklaşık dört katına çıkar.
+```
+
+Ergonomide bu eğri çoğu kez üstel bir bağıntıyla yaklaşık gösterilir. Aşağıdaki örnekte `t = 20,5·e^(−0,068·y)` kullanılıyor (y: kuvvet yüzdesi, t: dakika). Katsayılar yalnız bu örnek içindir; sınavda bağıntı soruda verilir.
+
+```tahta Örnek 7: tencereyi yaklaştırmak ne kazandırır?
+Soru :: Azami dirsek fleksiyon momenti 40 N·m olan danışan, 40 N'luk tencereyi önce dirsekten 40 cm, sonra 20 cm uzakta tutuyor. Tutma süreleri yaklaşık kaç dakikadır?
+Uzakta gereken moment, kuvvet çarpı moment koludur :: 40 × 0,40 = 16 N·m
+Bunun azami momente oranını bul :: 16 / 40 = %40
+Modelde y = 40 yaz :: t = 20,5 × e^(−2,72) ≈ 1,4 dk
+Yakında moment kolu yarıya iner :: 40 × 0,20 = 8 N·m
+Oran da yarıya iner :: 8 / 40 = %20
+Modelde y = 20 yaz :: t = 20,5 × e^(−1,36) ≈ 5,3 dk
+Sonuç: iki süreyi oranla :: 5,3 / 1,4 ≈ 3,8 kat
+Bu örnekte yük yarıya inince süre iki değil yaklaşık dört kat uzar. Önkolun ağırlığı hesaba katılmamıştır.
+```
+
+Model bir ortalamadır; süre kasa, ekleme ve kişiye göre belirgin değişir. Sınavda önemli olan eğrinin **biçimidir**: kuvveti biraz azaltmak süreyi çok uzatır.
+
+**Klinik sonucu:** Bir sürahiyi tutmak 40 N kavrama kuvveti istesin. Azami kavrama kuvveti 400 N olan biri bunu gücünün %10'uyla, kuvveti 100 N'a düşmüş danışan %40'ıyla yapar. İş aynıdır, ama danışandan istenen kuvvet yüzdesi dört katıdır. Güçsüzlük bu yüzden yorgunluk olarak yaşanır; kası güçlendirmek de yükü hafifletmek de aynı yüzdeyi düşürür.
+
+### Toparlanma
+
+Toparlanma iki hızda olur.
+
+- **Hızlı bölüm (saniyeler, dakikalar):** Kan akımı döner, fosfokreatin yenilenir, iyon dengesi düzelir. Kuvvetin çoğu birkaç dakikada geri gelir.
+- **Yavaş bölüm (saatler, bazen günler):** Kalsiyum salınımındaki bozukluk ve doku hasarı daha geç düzelir. Kas en güçlü kasılmada iyileşmiş görünür, ama günlük işlerin istediği düşük uyarı sıklığında hâlâ zayıftır. Buna **düşük frekans yorgunluğu** denir. Glikojenin yenilenmesi de yaklaşık bir gün sürer.
+
+Dinlenmenin **ne zaman** verildiği de önemlidir. Toparlanmanın hızlı bölümünden yararlanmak için ara, kas tükenmeden verilmelidir.
+
+```sekil biyomekanik/h06-mola.svg 600x410 | Aralıksız ve aralıklı çalışmada azami kuvvetin değişimi.
+Turuncu eğri aralıksız çalışmada hızla düşer ve işin istediği kuvvet çizgisinin altına iner; iş bırakılır. Mavi testere dişi eğri kısa molalarda yeniden yükselir ve aynı sürede çizginin üstünde kalır. Eğriler şematiktir.
+```
+
+```tahta Örnek 8: çalışma oranı
+Soru :: Danışan hamur yoğururken 9 s sıkıp 3 s gevşiyor. Terapist 6 s sıkma, 6 s gevşeme öneriyor. Çalışma oranları ve 10 dakikadaki toplam sıkma süreleri nedir?
+İlk düzende bir döngünün uzunluğunu bul :: 9 + 3 = 12 s
+Çalışma oranı, sıkma süresinin döngüye oranıdır :: 9 / 12 = %75
+Yeni düzende de döngü 12 saniyedir :: 6 / 12 = %50
+On dakikayı saniyeye çevir :: 10 × 60 = 600 s
+İlk düzendeki toplam sıkma süresi :: 600 × 0,75 = 450 s
+Yeni düzendeki toplam sıkma süresi :: 600 × 0,50 = 300 s
+Sonuç: toplam sıkma süresi üçte bir azalır, dinlenme iki katına çıkar :: 150 s → 300 s
+```
+
+## 10. Yorgunluğu değerlendirmek
+
+Danışanın "yoruluyorum" sözü iki ayrı şeyi anlatabilir ve ikisi ayrı ölçülür.
+
+- **Yorulabilirlik** (fatigability): Başarımdaki ölçülebilir düşüş. Kuvvet, hız ya da tekrar sayısı azalır.
+- **Algılanan yorgunluk** (perceived fatigue): Kişinin duyduğu bitkinlik ve enerji azlığı. Kas testi olağanken de yüksek olabilir.
+
+| Yöntem | Ne ölçer? | Nasıl uygulanır? |
+|---|---|---|
+| Yinelemeli ya da sürekli kavrama (dinamometre) | Yorulabilirlik | İlk ve son kuvvet karşılaştırılır |
+| Yüzeyel EMG | Kasın elektriksel etkinliği | Azami altı sürekli tutuşta sinyalin büyüklüğü artar, frekansı düşer |
+| Borg ölçeği | Çaba algısı | 6–20 ya da 0–10 arasında puan, iş sırasında sorulur |
+| Yorgunluk Şiddet Ölçeği (FSS) | Yorgunluğun günlük yaşama etkisi | 9 madde, her biri 1–7; ortalaması alınır |
+| Aktivite günlüğü | Yorgunluğun gün içindeki dağılımı | Saat, iş ve 0–10 yorgunluk puanı yazılır |
+
+EMG bulgusunun nedeni 1. bölümdeki ilkedir: yorulan ünitelerin açığını kapatmak için yeni üniteler çağrılır, **aynı kuvvet için daha çok uyarı** gerekir. Danışan bunu titreme ve yükün "ağırlaşması" olarak anlatır.
+
+```tahta Örnek 9: iki ölçümü birlikte okumak
+Soru :: Danışanın kavrama kuvveti ilk sıkışta 250 N, onuncu sıkışta 175 N. FSS maddeleri 5, 6, 4, 5, 7, 5, 4, 6, 3. Yorgunluk indeksini ve FSS ortalamasını bul.
+İlk ve son kuvvetin farkını al :: 250 − 175 = 75 N
+Kaybı başlangıç kuvvetine böl :: 75 / 250 = %30
+Dokuz maddenin puanlarını topla :: 5 + 6 + 4 + 5 + 7 + 5 + 4 + 6 + 3 = 45
+Toplamı madde sayısına böl :: 45 / 9 = 5,0
+Sonuç: kas yorulabilir, algılanan yorgunluk da yüksektir :: %30 ve 5,0
+FSS'de 4 ve üzeri sık kullanılan bir sınırdır; tek başına tanı koydurmaz.
+```
+
+### Hastalıklarda yorgunluk
+
+| Durum | Yorgunluğun özelliği | Ergoterapide dikkat |
+|---|---|---|
+| Multipl skleroz | **Birincil:** hastalığın merkezî sinir sistemindeki etkisi. **İkincil:** uyku bozukluğu, depresyon, hareketsizlik, ilaçlar. Isıyla artabilir | Serin ortam, zor işi iyi saate koymak, enerji koruma eğitimi |
+| İnme | Kas gücü geri gelse de bitkinlik sürebilir; hareket daha çok çaba ister | Kısa seanslar, dikkat isteyen işle fiziksel işi ayırmak |
+| Myastenia gravis | Sorun sinir-kas kavşağındadır; güçsüzlük kullandıkça artar, dinlenince azalır | Önemli işi sabaha ya da ilacın etkili olduğu saate koymak |
+| KOAH, kalp yetmezliği | Oksijen sunumu yetersizdir; nefes darlığı eşlik eder | Oturarak çalışmak, soluğu tutmamak, kolu yukarıda tutan işi azaltmak |
+| Romatoid artrit | İltihap, ağrı ve uyku bozukluğu birlikte etkiler | Eklem koruma ile enerji korumayı birlikte öğretmek |
+
+Sağlıklı yorgunluk işle orantılıdır ve dinlenince geçer. **Hastalık yorgunluğu** ise işle orantısız olabilir, dinlenmekle tam geçmeyebilir ve günlük rolleri bozar. Yeni başlayan ya da hızla artan yorgunluk hekime yönlendirilir; kansızlık, tiroit hastalığı ve enfeksiyon gibi düzeltilebilir nedenler atlanmamalıdır.
+
+## 11. Enerji koruma
+
+### Dört ilke
+
+**Enerji koruma** (energy conservation), işi bırakmak değil; aynı işi daha az enerjiyle, önemli rollere enerji kalacak biçimde yapmaktır.
+
+1. **Planla:** Malzemeyi başlamadan topla, zor işleri haftaya ve güne yay.
+2. **Önceliklendir:** "Bunu yapmam şart mı, bugün mü, ben mi?" Kişi için anlamlı iş korunur, ötekiler devredilir ya da atlanır.
+3. **Tempoyu ayarla:** Yorulduktan sonra değil, **yorulmadan önce** dinlen. Ağır işle hafif işi sırayla yap.
+4. **Pozisyonu ve aracı düzelt:** Otur, yükü gövdeye yaklaştır, dirsekleri daya, taşımak yerine tekerlekli servis kullan.
+
+Dördüncü ilke doğrudan bu haftanın ve 3. haftanın mekaniğidir: moment kolu kısalınca gereken kuvvet, kuvvet yüzdesi düşünce yorgunluk azalır.
+
+```tahta Örnek 10: aynı işi oturarak yapmak
+Soru :: 70 kg bir danışan 20 dakika sebze doğruyor. İşin enerji düzeyi ayakta 3 MET, oturarak 2 MET alınsın. Harcanan enerjileri karşılaştır.
+Dakikadaki enerji için bağıntıyı yaz :: E = MET × 3,5 × kütle / 200
+Ayakta çalışmada değerleri yerine koy :: 3 × 3,5 × 70 / 200 ≈ 3,68 kcal/dk
+Yirmi dakikayla çarp :: 3,675 × 20 = 73,5 kcal
+Oturarak çalışmada aynı hesabı yap :: 2 × 3,5 × 70 / 200 = 2,45 kcal/dk
+Yirmi dakikayla çarp :: 2,45 × 20 = 49 kcal
+Sonuç: farkı başlangıca böl :: 24,5 / 73,5 ≈ %33 daha az
+MET değerleri örnek için seçilmiştir.
+```
+
+### Vaka: multipl sklerozlu danışanın salı günü
+
+42 yaşında, iki çocuklu bir danışan öğleden sonra "pilim bitiyor" diyor. Salı günü sabah alışverişe gidiyor, dönünce ayakta yemek pişiriyor, ütü yapıyor; akşam çocuklarıyla ders çalışamadan uyuyakalıyor. Onun için en önemli iş, akşamki ders saati.
+
+```sekil biyomekanik/h06-gun-plani.svg 600x500 | Aynı gün, iki plan: işler yığılınca ve yayılınca.
+Üst satırda alışveriş, yemek ve ütü sabaha yığılmıştır; akşam ders saati yapılamaz. Alt satırda yemek oturarak hazırlanır, iki dinlenme arası konur, ütü başka güne ve oturarak yapılmak üzere taşınır, akşam ders saatine enerji kalır.
+```
+
+| Basamak | Uygulama |
+|---|---|
+| Değerlendir | Bir haftalık aktivite günlüğü, FSS, kavramada yorulabilirlik; uyku ve ilaç saatleri |
+| Çözümle | Üç ayakta iş art arda; ütüde kol gövdeden uzakta izometrik çalışıyor; mutfak sıcak |
+| Önceliklendir | Akşam ders saati korunur; alışveriş internetten ya da eşi tarafından yapılır |
+| Uyarla | Yemek oturarak ve serin saatte, ütü ayrı güne ve oturarak; işlerin arasında yorulmadan 10–15 dakika dinlenme |
+| İzle | Dört hafta sonra günlük ve FSS yinelenir; ders saatinin haftada kaç kez yapılabildiği sayılır |
+
+Bu yaklaşımın dayanağı vardır: MS'li 169 kişiyle yapılan rastgele kontrollü bir çalışmada, ergoterapistlerin yürüttüğü altı haftalık enerji koruma kursu yorgunluğun etkisini azaltmıştır (Mathiowetz ve ark., 2005).
+
+> 💡 Dinlenme tek başına çözüm değildir. Uzun süre hareketsiz kalan kas zayıflar, aynı iş kuvvetin daha büyük yüzdesini ister ve kişi daha çabuk yorulur. Enerji koruma, kişiye uygun düzenli egzersizle birlikte planlanır.
+
+## 12. Kasın kullanıma ve kullanılmamaya uyumu
+
+Kas, üzerine binen işe göre yapısını değiştirir. Düzenli yüklenince güçlenir, kullanılmayınca zayıflar. İkisi de bu haftanın kavramlarıyla açıklanır: motor ünite, kesit alanı ve sarkomer sayısı.
+
+### Kuvvet iki yoldan artar
+
+| | Sinirsel uyum | Kas büyümesi (hipertrofi) |
+|---|---|---|
+| Ne değişir? | Daha çok ünite katılır, ateşleme hızı artar, gereksiz kokontraksiyon azalır | Liflere yan yana yeni miyofibril eklenir, kesit alanı büyür |
+| Ne zaman? | İlk haftalarda baskındır | Haftalar içinde belirginleşir, aylarca sürer |
+| Kas görünüşü | Pek değişmez | Kalınlaşır |
+
+Bu yüzden danışan ikinci haftada "kolum kalınlaşmadı" dese de kavanozu açmaya başlayabilir. Büyüme başlıca **lif kalınlığının** artmasıdır; lif sayısının artışı insanda küçük bir pay sayılır.
+
+### Kuvvetlendirmenin ilkeleri
+
+1. **Aşırı yüklenme** (overload): Yük, kasın alıştığı düzeyin üstünde olmalıdır.
+2. **Aşamalı artış** (progression): Kas uyum sağladıkça yük, tekrar ya da süre küçük basamaklarla artırılır.
+3. **Özgüllük** (specificity): Kazanç, çalışılan açıya, hıza ve kasılma tipine yakındır. Kalkmayı geliştirmek için en iyi çalışma, kalkmanın kendisidir.
+4. **Geri dönüş** (reversibility): Çalışma bırakılınca kazanç azalır.
+
+**İzometrik** çalışma eklem hareketi ağrılıyken seçilir, kazancı daha çok çalışılan açıdadır. **Konsantrik** ve **eksantrik** çalışma hareket boyunca kazandırır; eksantrik bölüm büyük kuvvet üretir, ama alışılmamış danışanda azdan başlanır.
+
+```tahta Örnek: kuvvet artınca iş neden kolaylaşır?
+Soru :: Bir danışanda sandalyeden kalkmak her dizde 50 N·m istiyor. En büyük diz ekstansiyon momenti 60 N·m'den 75 N·m'ye çıkarsa kullandığı yüzde nasıl değişir?
+Başlangıçta işin istediğini en büyük momente böl :: 50/60 = %83
+Çalışmadan sonra aynı işi yeni değere böl :: 50/75 = %67
+Kuvvetteki artışı bul :: (75 − 60)/60 = %25
+Sonuç: iş aynı kalır, istenen pay küçülür :: %83 → %67
+```
+
+Yedek kuvvet büyüyünce kişi hem daha geç yorulur hem de sendelediğinde kullanabileceği bir pay kalır.
+
+### Kullanılmayan kas: atrofi
+
+**Atrofi**, liflerin incelip kesit alanının küçülmesidir. Yatak istirahatinde ve alçıda ilk günlerden başlar. En çok yer çekimine karşı çalışan kaslar (quadriceps, soleus, gluteal kaslar) etkilenir. Kas **kısa** konumda sabitlenirse seri sarkomer de azalır; hem kuvvet hem boy yitirilir. Sinir kesisinden sonraki atrofi, uyarı hiç gelmediği için daha hızlı ve ağırdır.
+
+**Sarkopeni**, yaşlanmayla kas kütlesinin, kuvvetinin ve işlevin azalmasıdır. Motor nöron sayısı azalır, sahipsiz liflerin bir bölümünü komşu nöronlar üstlenir; **Tip II lifler** daha çok incelir. Bu nedenle hızlı kuvvet üretimi, yavaş ve en büyük kuvvetten daha çabuk bozulur: kişi yürür, ama ayağı takılınca adımı yetişmez.
+
+**Ergoterapide:** 78 yaşındaki danışan hastaneden sonra klozetten kalkamıyor. İlk gün klozet yükseltilir; böylece istenen moment düşer. Ardından aynı iş, yükseklik basamak basamak azaltılarak günde birkaç kısa kümede çalışılır. Uyarlama güvenliği, aşamalı yüklenme gücü sağlar. Beslenme ve ağrı için ekiple görüşülür.
+
+> ⚠️ Sık yapılan hata: İlk iki haftadaki kuvvet artışını kas büyümesiyle açıklamak. Bu dönemde kazancın çoğu **sinirseldir**. İkinci hata, yaşlı kasın güçlenemeyeceğini sanmaktır; uygun ve aşamalı yüklenmeye ileri yaşta da yanıt verir.
+
+## 13. Elle kas testi (0–5)
+
+**Elle kas testi** (manual muscle testing, MMT), bir kas grubunun kuvvetini **yer çekimi** ve uygulayıcının elle verdiği **dirençle** karşılaştırıp 0–5 arasında derecelendirir. Araç istemez, yatak başında yapılabilir; bu yüzden sinir ve kas hastalıklarında ilk değerlendirmedir.
+
+| Derece | Ad | Bulgu | Dirsek fleksiyonunda örnek |
+|---|---|---|---|
+| 0 | Yok | Kasılma görülmez ve elle duyulmaz | Biceps tendonunda gerilme duyulmaz |
+| 1 | Eser | Kasılma elle duyulur, hareket yok | Tendon gerilir, önkol oynamaz |
+| 2 | Zayıf | Yer çekimi **etkisizken** tam hareket | Kol masada desteklenmişken dirsek yatayda bükülür |
+| 3 | Orta | Yer çekimine **karşı** tam hareket, direnç kaldıramaz | Otururken el omza gider, hafif dirençte düşer |
+| 4 | İyi | Yer çekimine ve **orta** dirence karşı | Direnç artınca çözülür |
+| 5 | Normal | **Tam** dirence karşı konumunu korur | Uygulayıcı kolu açamaz |
+
+Ara durumlar + ve − ile gösterilir; örneğin 3+, hafif dirence kısa süre karşı koyabilmektir.
+
+### Uygulama sırası
+
+1. **Pasif hareketi denetle.** Eklem sertse kas zayıf sanılabilir; derece, var olan açıklığa göre verilir.
+2. **Yer çekimine karşı** konumla başla (3. derecenin sınavı). Başarırsa direnç ekle, başaramazsa yer çekimini etkisiz kılan konuma geç.
+3. **Üst segmenti sabitle.** Dirsek test edilirken üst kol sabit değilse omuz telafi eder.
+4. **Direnci segmentin uç bölümüne, harekete ters yönde** ve yavaş artırarak ver. Araya ikinci eklemi sokma.
+5. **İki yanı karşılaştır**, önce sağlam yanı ölç. Eklem açısını ve konumu yaz (3. bölüm).
+
+Çok eklemli kasta öteki eklemin konumu sonucu değiştirir: hamstringler yüzüstü yatarken aktif yetersizliğe yaklaşır (7. bölüm).
+
+### Dereceler eşit aralıklı değildir
+
+"3, 5'in yarısından çoktur; demek ki kuvvetin %60'ı var" çıkarımı yanlıştır. 3. derece yalnız segmentin **kendi ağırlığını** kaldırabilmektir.
+
+```tahta Örnek 11: 3. derece kuvvetin yüzde kaçıdır?
+Soru :: 700 N ağırlığındaki kişide önkol ile elin ağırlığı vücudun %2,2'si, dirseğe uzaklığı 16 cm. Sağlıklı en büyük dirsek fleksiyon momenti 60 N·m alınırsa 3. derece bunun kaçta kaçıdır?
+Önkol ile elin ağırlığını bul :: 700 × 0,022 = 15,4 N
+Ağırlığın dirseğe göre momentini bul :: 15,4 × 0,16 ≈ 2,46 N·m
+Bu momenti en büyük momente böl :: 2,46 / 60 ≈ %4
+Sonuç: 3. derece, dirsekte sağlıklı kuvvetin küçük bir parçasıdır :: yaklaşık %4
+Ağır segmentlerde (örneğin kalça) bu pay daha büyüktür. 60 N·m örnek değerdir.
+```
+
+Bunun iki sonucu vardır:
+
+- 3. derece "yarı iyileşti" demek değildir. Danışan boş eliyle ağzına uzanabilir, dolu bardağı kaldıramaz.
+- 4. derece çok geniş bir aralığı kaplar. Kuvveti iki katına çıkan danışan yine 4 alabilir; ilerlemeyi izlemek için **el dinamometresi** daha duyarlıdır.
+
+### Ne zaman güvenilmez?
+
+| Durum | Neden? |
+|---|---|
+| Ağrı | Kişi ağrı yüzünden bırakır; sonuç "ağrıyla sınırlı" diye yazılır |
+| Spastisite, istemli denetim bozukluğu | Tek kası ayrı çalıştıramaz; tonus kuvvet gibi görünür |
+| Kavrama güçlüğü | Yönerge anlaşılmaz |
+| Yeni kırık, tendon onarımı | Direnç dokuya zarar verir; hekim izni olmadan yapılmaz |
+| Yorulan kas (myastenia gravis) | Tek deneme olağan çıkabilir; **yinelemeli** test gerekir |
+
+**Vaka:** Radial sinir yaralanmasından sonra el bileği ekstansörü 2. derecede olan danışan bardağı kavrayamıyor. Kas yer çekimine karşı bileği kaldıramadığı için splint kavramada bileği ekstansiyonda tutar, çalışma önkol masada yan dururken (yer çekimi etkisizken) yapılır. 3. dereceye geçince önkol masaya avuç aşağı konur; hafif sünger, sonra boş bardakla sürdürülür. Derece, **hangi konumda hangi işin** verileceğini gösterir.
+
+> ⚠️ Sık yapılan hata: 2. dereceyi "yer çekimine karşı yarım hareket" diye tanımlamak. 2. derecede yer çekimi **etkisizdir** ve hareket **tamdır**.
+
+## 14. Ergoterapide uygulama
 
 ### Aktivite çözümlemesi: tencereyi raftan indirmek
 
@@ -332,7 +633,9 @@ Danışan yatakta dizleri düz, uzun oturuşta ayağına uzanıyor. Hamstringler
 4. **Büyüklük ilkesi:** Küçük ünite önce, büyük ünite sonra katılır; ayrılma sırası terstir.
 5. **Rol ayırt etme:** Yumrukta el bileği ekstansörleri sinerjisttir. Rol, kasa değil harekete aittir.
 6. **Aktif-pasif yetersizlik:** Kısalan agonist aktif, uzayan antagonist pasif yetersizliktedir. Aynı pozisyonda ikisi birlikte sorulabilir.
-7. **Vaka:** Düşük el, uzun oturuş ve sandalyeye oturma örneklerinde biyomekanik gerekçe yazmanız beklenir.
+7. **Yorgunluk:** Merkezî ve periferik yorgunluğu yeri, belirtisi ve testiyle ayırın. Nedende "laktik asit" yetmez; fosfat birikimi, kalsiyum salınımı ve kan akımını yazın. Vakada enerji korumanın dört ilkesini işe uygulayın.
+8. **Vaka:** Düşük el, uzun oturuş ve sandalyeye oturma örneklerinde biyomekanik gerekçe yazmanız beklenir.
+9. **Kasın uyumu:** İlk haftalardaki kuvvet artışı sinirsel, sonraki artış daha çok hipertrofiyle açıklanır.
 
 ## Özet
 
@@ -343,3 +646,7 @@ Danışan yatakta dizleri düz, uzun oturuşta ayağına uzanıyor. Hamstringler
 - En büyük kuvvet fizyolojik kesit alanıyla, kısalma yolu ve hızı lif boyuyla ilişkilidir. Tüylü kas güçlü, uzun lifli kas hızlıdır.
 - Agonist hareketi yapar, antagonist karşı hareketin kasıdır, sinerjist yardım eder ya da istenmeyen hareketi söndürür, stabilizatör başlangıç kemiğini sabitler.
 - Çok eklemli kas fazla kısalınca aktif, fazla uzayınca pasif yetersizlik görülür. Tenodez kavraması pasif gerilimden yararlanır.
+- Yorgunluk, çalışma sırasında en büyük kuvvetin geri dönebilir azalmasıdır. Merkezîde uyarı azalır, periferikte kasın yanıtı küçülür. Süreyi, işin azami kuvvetin yüzde kaçını istediği belirler; molalar kas tükenmeden verilir.
+- Yorulabilirlik kuvvet ölçümüyle, algılanan yorgunluk ölçekle değerlendirilir. Enerji koruma: planla, önceliklendir, tempoyu ayarla, pozisyonu ve aracı düzelt.
+- Kuvvetlendirme aşırı yüklenme, aşamalı artış, özgüllük ve geri dönüş ilkelerine dayanır; yaşlanmada Tip II lifler daha çok incelir.
+- Elle kas testinde 2. derece yer çekimi etkisizken, 3. derece yer çekimine karşı tam harekettir; 4 ve 5 dirençle ayrılır. Dereceler eşit aralıklı değildir.

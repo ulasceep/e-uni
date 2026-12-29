@@ -340,7 +340,60 @@ Avuç yüzünde başparmaktan yüzük parmağının radial yarısına kadar medi
 
 **Ergoterapi vakası 3.** Humerus kırığı sonrası radial sinir felci olan danışan bardağı tutamadığını söylüyor. Fleksörleri sağlamdır; ama bilek düştüğü için fleksörler kısalır (aktif yetersizlik) ve sıkamaz. Bileği 20–30° ekstansiyonda destekleyen ortez takılınca kavraması hemen düzelir. Sinir iyileşene kadar güç egzersizinden önce **doğru konum** verilmiştir.
 
-## 12. Splintleme ilkeleri
+## 12. Romatoid elde deformiteler ve eklem koruma
+
+**Romatoid artrit**, eklem zarının (sinovyum) süreğen iltihabıdır. Şişen zar kapsülü ve bağları gerer, kıkırdağı ve kemiği aşındırır, tendonlara da yayılabilir. Bağlar gevşeyince günlük kavrama kuvvetleri eklemi belirli yönlere iter; deformite bu iki etkenin **birleşiminden** doğar.
+
+### MKF'de ulnar kayma (ulnar drift)
+
+Parmakların küçük parmak yanına yatmasıdır; çoğu kez falanks tabanının palmara kaymasıyla birlikte görülür. Nedenleri üst üste biner:
+
+1. Metakarp başlarının biçimi ve bağların uzunluğu parmakları zaten hafifçe ulnara yöneltir.
+2. Radial sagital bant ve radial kollateral bağ gevşer; ekstansör tendon metakarp başları arasındaki **ulnar oluğa** kayar ve artık parmağı yana da çeker.
+3. Bilek radiale yatarsa parmaklar karşı yöne gider (**zikzak** biçimi).
+4. Başparmakla yapılan yan sıkma, kavanoz çevirme ve avuç üstünde yüzü destekleme parmakları ulnara iter.
+
+Tendon eksenden saptıkça kendi kuvveti deformiteyi büyütür:
+
+```tahta Örnek: sapma arttıkça yana çekiş
+Soru :: Bir parmağın tendonu 60 N ile çekiyor. Tendon ile parmak ekseni arasındaki sapma 10° iken ve 30° iken parmağı yana iten bileşen nedir?
+Yana iten bileşen sapma açısının karşısındadır; sinüs kullan :: F_yan = 60 × sin 10°
+Küçük sapmada hesapla :: F_yan = 60 × 0,174 ≈ 10,4 N
+Büyük sapmada aynı işlemi yap :: F_yan = 60 × 0,500 = 30 N
+Sonuç: aynı kavrama, yamulmuş parmağı yaklaşık üç kat iter :: 30/10,4 ≈ 2,9
+```
+
+Bu bir **kısır döngüdür**; eklem korumanın deformite yerleşmeden öğretilmesinin nedeni budur.
+
+### Öteki tipik deformiteler
+
+| Deformite | Duruş | Bozulan iş |
+|---|---|---|
+| Kuğu boynu | PİF hiperekstansiyon, DİF fleksiyon | Parmağı kapatmaya başlamak, bardağı sarmak |
+| Düğme iliği | PİF fleksiyon, DİF hiperekstansiyon | Avucu düz açmak, eldiven giymek |
+| Z biçimli başparmak | MKF fleksiyon, İF hiperekstansiyon | Çimdikle sıkmak |
+
+İlk ikisinin mekanizması 5. bölümdedir. Romatoid artritte uç eklemler görece korunur; DİF'te kemik çıkıntısı (Heberden nodülü) daha çok **osteoartriti** düşündürür.
+
+### Eklem koruma ilkeleri
+
+| İlke | Biyomekanik gerekçe | Uygulama |
+|---|---|---|
+| Ağrıya saygı göster | Süren ağrı aşırı yükün işaretidir | İşten uzun süre sonra da devam eden ağrıda işi azaltmak |
+| Büyük eklemi kullan | Aynı yük geniş yüzeye ve güçlü kasa biner | Çantayı önkolda ya da omuzda taşımak |
+| Yükü iki ele böl | Her eklemin kuvveti azalır | Tencereyi iki avuçla kaldırmak |
+| Ulnara iten kuvvetten kaçın | Deformite yönünde moment oluşmaz | Kavanozu avuçla, uygun elle radiale doğru açmak; açacak kullanmak |
+| Sıkı ve uzun kavramadan kaçın | Tendon kuvveti ve eklem basıncı düşer | Kalın sap, kitap standı, kaymaz altlık |
+| Eklemi dengeli konumda kullan | Bağlara yana yük binmez | Bıçağı hançer gibi tutmak, bileği nötre yakın tutmak |
+| Konum değiştir, ara ver | Sinovyal dolaşım sürer, kas yorulmaz | On-on beş dakikada bir kısa ara |
+
+**Ortez:** Alevli dönemde gece dinlenme ortezi bileği nötre yakın, MKF'leri hafif fleksiyonda ve ulnara kaymadan tutar; amaç ağrıyı azaltmaktır. Gündüz ortezi işe göre seçilir. Ortez yerleşmiş deformiteyi kalıcı olarak düzeltmez.
+
+**Vaka:** 48 yaşındaki danışan bez sıkarken ve kapak açarken MKF'lerinde ağrı duyuyor; parmakları ulnara 15° kaymış. Bezi musluğa dolayıp iki avuçla çekerek ya da düz yüzeye bastırarak sıkması, kapakta tabana sabit açacak kullanması ve sürahi yerine musluklu bidon seçmesi önerilir. Üç öneride de çimdik ve yana itme kalkar, kuvvet avuç ile önkola geçer.
+
+> ⚠️ Sık yapılan hata: Eklem korumayı "elini kullanma" diye anlatmak. Amaç eli **farklı** kullanmaktır; hareketsiz bırakılan eklem sertleşir, kas zayıflar. Alevli dönem dışında ağrısız hareket ve uygun kuvvetlendirme sürdürülür.
+
+## 13. Splintleme ilkeleri
 
 Ortez (splint) ya korur ve dinlendirir, ya konumu düzeltir, ya da kaybolan kasın yerini tutar.
 
@@ -377,6 +430,7 @@ Ortez çıkarıldığında kızarıklık yaklaşık 15–20 dakikada geçmiyorsa
 - **Konum soruları:** Fonksiyonel konum MKF ≈ 45°; güvenli konum MKF 70–90°, İF düz.
 - **Kas görevi:** Lumbrikal MKF'yi büker, İF'yi açar. Dorsal interosseöz açar, palmar interosseöz kapatır.
 - **Hesap:** Çimdik ve sap sorularında momenti eklem ekseninde alın; tendon kaymasında s = r × θ ve radyan kullanın.
+- **Eklem koruma:** Her ilkeyi biyomekanik gerekçesi ve bir günlük iş örneğiyle yazın.
 
 ## Özet
 
@@ -388,3 +442,4 @@ Ortez çıkarıldığında kızarıklık yaklaşık 15–20 dakikada geçmiyorsa
 - Güç kavramaları: silindirik, küresel, kanca. İnce kavramalar: yanal, uç uca, pulpa, üç noktalı.
 - Sürtünmeyi, sap kalınlığını ve kol uzunluğunu artırmak gereken kas kuvvetini azaltır.
 - Radial lezyonda düşük el, ulnarda pençe, medianda oppozisyon kaybı görülür; ortez kaybolan dengeyi geri verir.
+- Romatoid elde bağ gevşekliği ile yineleyen kuvvet birleşince parmaklar ulnara kayar; eklem koruma bu kuvveti büyük eklemlere taşır.

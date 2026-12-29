@@ -382,3 +382,17 @@ Tekerlekli sandalyede kemersiz oturan kişi 1,2 m/s hızla giderken sandalye eng
 = Uygulama: göğüs ya da kalça kemeri bu kuvveti sağlar; geniş bant basıncı düşürür.
 = Puanlama (10 puan): hesap 4, birinci yasa 2, ikinci yasa 2, uygulama 2 puan. {{neden: Hız değişimini durma süresine bölüp yavaşlama ivmesini bul ¦ Durdurulacak kütleyi yavaşlama ivmesiyle çarp}}
 > Durma süresi 0,3 saniyeden 0,6 saniyeye çıksaydı gereken kuvvet yarıya, 90 N'a inerdi.
+
+? klasik
+Kişi ve tekerlekli sandalye toplam 80 kg'dır. 0,40 m yüksek girişe 4 m uzunluğunda rampa konuyor; yuvarlanma direnci 12 N'dur. Sabit hızla çıkarmak için gereken kuvveti bulunuz. Rampa 2 m olsaydı kuvvet ne olurdu? Yapılan işi yorumlayınız. (g = 9,81 m/s²)
+= W = 80 × 9,81 = 784,8 N ⇒ F₁ = 784,8 × 0,40/4 + 12 = 90,5 N ⇒ F₂ = 784,8 × 0,40/2 + 12 = 169 N
+= Yorum: yer çekimine karşı iş iki rampada da 784,8 × 0,40 ≈ 314 J'dür; uzun rampa işi azaltmaz, kuvveti azaltır.
+= Puanlama (10 puan): ağırlık 2, F₁ 3, F₂ 2, iş yorumu 3. {{neden: Toplam ağırlığı bul ¦ Ağırlığın rampaya paralel bileşenine direnci ekle; sin θ yüksekliğin boya oranıdır ¦ Kısa rampada aynı toplamı yeniden kur}}
+> Rampaya paralel bileşen W × sin θ'dır. Direncin yaptığı iş uzun rampada biraz artar, ama itenin bir anda üretmesi gereken kuvvet belirgin düşer.
+
+? klasik
+60 kg'lık bir danışan sandalyeye kendini bırakarak oturunca gövdesi 1,2 m/s hızdan 0,06 s'de, denetimli oturunca 0,30 s'de duruyor. Durdurmak için gereken ortalama net kuvvetleri bulunuz ve bir ergoterapi önerisi yazınız.
+= p = 60 × 1,2 = 72 kg·m/s ⇒ F₁ = 72/0,06 = 1200 N ⇒ F₂ = 72/0,30 = 240 N
+= Öneri: kolçaktan destek alarak, quadriceps ile yavaşlayarak oturmak; oturağı yükseltmek ya da minder kullanmak (biri yeterli).
+= Puanlama (10 puan): momentum 2, her kuvvet 3, gerekçeli öneri 2. {{neden: Yok edilecek momentumu bul ¦ Momentumu sert oturuşun kısa süresine böl ¦ Aynı momentumu uzun süreye böl}}
+> İtme momentum değişimine eşittir: F × t = m × Δv. Değişim aynıysa süre beş katına çıkınca kuvvet beşte bire iner. Hesaplanan net kuvvettir; oturağın tepkisine ağırlık da eklenir.

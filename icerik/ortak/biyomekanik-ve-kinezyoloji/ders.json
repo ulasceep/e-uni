@@ -30,7 +30,9 @@
         "Vektörlerin bileşenlerine ayrılması ve bileşke",
         "Kasın çekiş açısı: döndürücü ve stabilize edici bileşen",
         "Moment (tork) ve moment kolu",
-        "Newton yasalarının insan hareketine uygulanması"
+        "Newton yasalarının insan hareketine uygulanması",
+        "Sürtünme ve eğik düzlem",
+        "İş, enerji ve itme-momentum"
       ],
       "ogrenmeHedefleri": [
         "Vücuda etki eden iç ve dış kuvvetleri serbest cisim diyagramında gösterir",
@@ -66,7 +68,8 @@
         "Viskoelastisite: sürünme, gevşeme, histerezis",
         "Kemiğin yüke uyumu (Wolff yasası)",
         "Eklem kıkırdağının beslenmesi ve yük taşıması",
-        "Tendon ve bağların mekaniği, immobilizasyonun etkileri"
+        "Tendon ve bağların mekaniği, immobilizasyonun etkileri",
+        "Kırık iyileşmesi"
       ],
       "ogrenmeHedefleri": [
         "Yüklenme biçimlerini ayırt eder",
@@ -102,13 +105,17 @@
         "Uzunluk-gerilim ve kuvvet-hız ilişkisi",
         "Kas mimarisi ve fizyolojik kesit alanı",
         "Kasların rolleri: agonist, antagonist, sinerjist, stabilizatör",
-        "Aktif ve pasif yetersizlik"
+        "Aktif ve pasif yetersizlik",
+        "Kas yorgunluğu: merkezî, periferik, ölçme ve enerji koruma",
+        "Kasın uyumu: kuvvetlenme, atrofi, sarkopeni",
+        "Elle kas testi"
       ],
       "ogrenmeHedefleri": [
         "Bir aktivitedeki kasılma tipini belirler",
         "Uzunluk-gerilim ve kuvvet-hız eğrilerini yorumlar",
         "Kas mimarisinin kuvvet ve hıza etkisini açıklar",
-        "Aktif ve pasif yetersizliği örnekle ayırt eder"
+        "Aktif ve pasif yetersizliği örnekle ayırt eder",
+        "Kas yorgunluğunun nedenini, ölçülmesini ve yönetimini açıklar"
       ]
     },
     {
@@ -120,7 +127,8 @@
         "Skapulohumeral ritim",
         "Rotator manşet ve deltoid kuvvet çifti",
         "Statik ve dinamik stabilizasyon",
-        "Subakromiyal sıkışma, skapular kanatlanma ve günlük yaşama etkileri"
+        "Subakromiyal sıkışma, skapular kanatlanma ve günlük yaşama etkileri",
+        "Omuz çıkığı ve instabilite"
       ],
       "ogrenmeHedefleri": [
         "Omuz kompleksinin eklemlerini ve hareketlerini açıklar",
@@ -156,7 +164,8 @@
         "Karpal bağlar ve stabilite",
         "Karpal tünel ve içinden geçen yapılar",
         "El bileğini hareket ettiren kaslar",
-        "Tenodez etkisi ve fonksiyonel pozisyon"
+        "Tenodez etkisi ve fonksiyonel pozisyon",
+        "Distal radius kırığı"
       ],
       "ogrenmeHedefleri": [
         "Karpal kemikleri ve eklemleri sıralar",
@@ -175,7 +184,8 @@
         "Ekstrinsik ve intrinsik kaslar, ekstansör mekanizma",
         "Pulley sistemi ve fleksör tendon zonları",
         "Güç kavramaları ve hassas kavramalar",
-        "Sinir lezyonlarında el ve splintleme ilkeleri"
+        "Sinir lezyonlarında el ve splintleme ilkeleri",
+        "Romatoid elde deformiteler ve eklem koruma"
       ],
       "ogrenmeHedefleri": [
         "Elin ark ve eklemlerinin kavramadaki rolünü açıklar",
@@ -193,7 +203,8 @@
         "Bölgelere göre omurga hareketleri",
         "Gövde kasları ve karın içi basınç",
         "Bele binen yükün hesaplanması",
-        "Oturma ve ayakta duruş postürü, postür bozuklukları"
+        "Oturma ve ayakta duruş postürü, postür bozuklukları",
+        "Skolyoz ve oturmada gövde dengesi"
       ],
       "ogrenmeHedefleri": [
         "Hareket segmentinin bölümlerini ve görevlerini açıklar",
@@ -211,7 +222,8 @@
         "Kalça abduktorları ve Trendelenburg bulgusu",
         "Baston kullanımının biyomekaniği",
         "Tibiofemoral eklem, menisküsler ve çapraz bağlar",
-        "Patellofemoral eklem, Q açısı ve vida-yuva mekanizması"
+        "Patellofemoral eklem, Q açısı ve vida-yuva mekanizması",
+        "Merdiven çıkma ve inme"
       ],
       "ogrenmeHedefleri": [
         "Pelvis ve kalça hareketlerini açıklar",
@@ -247,7 +259,9 @@
         "Yürüyüşte eklem açıları ve kas aktivitesi",
         "Yer tepki kuvveti",
         "Patolojik yürüyüş örnekleri",
-        "Oturup kalkma, uzanma, transfer ve yük taşımanın biyomekanik analizi"
+        "Oturup kalkma, uzanma, transfer ve yük taşımanın biyomekanik analizi",
+        "Yürüme yardımcıları ve değnekle yürüyüş",
+        "Tekerlekli sandalyeyi itme"
       ],
       "ogrenmeHedefleri": [
         "Yürüyüş döngüsünün alt fazlarını sıralar",

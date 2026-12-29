@@ -302,3 +302,12 @@ Bir markette çalışan danışan 8 kg'lık iki sepeti, her birini tek elle dör
 Median siniri bilekte kesilmiş bir terzi iğne ve ince düğme tutamıyor, ama anahtarı çevirebiliyor. Bunu kas ve duyu düzeyinde açıklayıp işe dönüş için üç uyarlama öneriniz.
 = Bilek düzeyi keside tenar kaslar (oppozisyon) çalışmaz ve başparmak, işaret, orta parmak uçlarının duyusu kaybolur; uç uca ve pulpa kavrama kurulamaz, nesne hissedilmez. Yanal kavramayı ulnar sinirli adduktor pollisis ve 1. dorsal interosseöz yaptırır, korunur. Uyarlamalar: başparmağı oppozisyonda tutan kısa ortez, kalın saplı ya da manyetik iğne tutucu ve iğne geçirici, iyi ışıkla görsel denetim, duyusuz parmakları iğne ve ütüden koruyan yüksük-eldiven. Puanlama: kas 2, duyu 2, korunan kavrama 2, her uyarlama 1.
 > Duyu geri gelmeden yalnızca kas gücü ince işi geri vermez; görme duyunun yerini kısmen tutar.
+
+? klasik
+Romatoid artritte MKF eklemlerinde ulnar kaymanın nasıl geliştiğini açıklayınız. Kavanoz açma, tencere taşıma ve bez sıkma için birer eklem koruma önerisini biyomekanik gerekçesiyle yazınız.
+= Gelişim: iltihaplı sinovyum kapsülü ve bağları gevşetir; radial destek zayıflayınca ekstansör tendon ulnar oluğa kayar, kavrama ve çimdik kuvvetleri parmağı ulnara iter. Sapma arttıkça tendonun yana çeken bileşeni büyür (kısır döngü).
+= Kavanoz: sabit açacak ya da avuçla açma; parmaklara ulnar yönde kuvvet binmez.
+= Tencere: iki avuç ve önkolla taşıma; yük küçük eklemlerden büyük eklemlere geçer ve ikiye bölünür.
+= Bez: musluğa dolayıp çekme ya da düz yüzeye bastırma; sıkı kavrama ve burma kuvveti kalkar.
+= Puanlama (12 puan): gelişim 6, gerekçeli her öneri 2.
+> Eklem koruma eli kullanmamak değil, kuvveti büyük eklemlere ve deformiteyi artırmayan yönlere taşımaktır.
