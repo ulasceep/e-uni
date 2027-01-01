@@ -1,169 +1,218 @@
 "use client";
 
-import Zengin from "@/components/Formul";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import Zengin from "@/components/Formul";
+import Ikon from "@/components/Ikon";
 import SoruMetni from "@/components/SoruMetni";
+import DersResmi from "@/components/ders/DersResmi";
+import HaftaMenusu, { type DersOzeti } from "@/components/ders/HaftaMenusu";
+import { sonKonu, sonKonuYaz, useBitenler, type Bitenler } from "@/components/ders/bitenler";
+import type { KonuSorusu } from "@/lib/konuSorulari";
 
-export type AraSoru = { metin: string; siklar: string[]; dogru: number; aciklama: string };
-type Adim = { tur: "sayfa"; no: number } | { tur: "soru"; no: number };
-
-const SORU_ARALIGI = 3; // her 3 sayfada bir "Anladın mı?" sorusu
-
-function oku(anahtar: string): string | null {
-  try { return localStorage.getItem(anahtar); } catch { return null; }
-}
-function yaz(anahtar: string, deger: string) {
-  try { localStorage.setItem(anahtar, deger); } catch { /* gizli pencere vb. */ }
-}
+const BOS: Bitenler = {};
 
 /**
- * Ders notunu kitap gibi sayfa sayfa gösterir: kaydırma / ok tuşlarıyla geçiş, ilerleme çubuğu,
- * kalınan sayfayı hatırlama ve sayfalar arasında kısa "Anladın mı?" soruları. Son sayfada
- * ileri düğmesi bir sonraki haftaya geçer.
+ * Haftanın notunu konu konu gösterir: solda haftalar, üstte konu adı ve adımlar, metnin altında o konunun
+ * soruları, en altta "Anladım". Kalınan konu hatırlanır; klavye okları ve kaydırma da konu değiştirir.
  */
-export default function SayfaliNot({ anahtar, sayfalar, basliklar, idler, sorular, son, sonrakiHafta }: {
-  anahtar: string;
-  sayfalar: ReactNode[];
-  basliklar: string[];
-  idler: string[][];
-  sorular: AraSoru[];
-  son: ReactNode;
+export default function SayfaliNot({ kayit, hafta, haftaBaslik, ders, bitenler = BOS, hesapta = false, konular, rozet, bas, son, alt, bos, testHref, sonrakiHafta }: {
+  kayit: string; // ilerlemenin cihazdaki anahtarı (dersin kimliği)
+  hafta: number;
+  haftaBaslik: string;
+  ders?: DersOzeti; // verilirse hafta menüsü gösterilir
+  bitenler?: Bitenler;
+  hesapta?: boolean; // biten konu hesaba da yazılır
+  konular: { id: string; ad: string; icerik: ReactNode; sorular: KonuSorusu[] }[];
+  rozet?: ReactNode;
+  bas?: ReactNode;
+  son?: ReactNode;
+  alt?: ReactNode;
+  bos?: ReactNode; // not yokken
+  testHref?: string;
   sonrakiHafta?: { href: string; baslik: string };
 }) {
-  // Sayfa ve soru adımları sırayla dizilir
-  const adimlar: Adim[] = [];
-  let soruNo = 0;
-  sayfalar.forEach((_, i) => {
-    adimlar.push({ tur: "sayfa", no: i });
-    if ((i + 1) % SORU_ARALIGI === 0 && i < sayfalar.length - 1 && soruNo < sorular.length) adimlar.push({ tur: "soru", no: soruNo++ });
-  });
-  const toplam = adimlar.length;
-
-  const [adim, setAdim] = useState(0);
+  const { bitti, bitir } = useBitenler(kayit, bitenler);
+  const [no, setNo] = useState(0);
   const [hazir, setHazir] = useState(false);
-  const kutu = useRef<HTMLDivElement>(null);
-  const konumAnahtari = `not-konum:${anahtar}`;
+  const baslik = useRef<HTMLHeadingElement>(null);
+  const konu = konular[no];
+  const bitenler_ = bitti[hafta] ?? [];
+  const sonMu = no >= konular.length - 1;
 
-  // Kayıtlı görünüm ve kalınan yer (ya da adresteki #başlık)
+  // Adresteki #konu, yoksa bu haftada kalınan konu açılır
   useEffect(() => {
-    const hedef = window.location.hash.slice(1);
-    const sayfa = hedef ? idler.findIndex((l) => l.includes(decodeURIComponent(hedef))) : -1;
-    const kayitli = Number(oku(konumAnahtari));
-    if (sayfa >= 0) setAdim(adimlar.findIndex((a) => a.tur === "sayfa" && a.no === sayfa));
-    else if (Number.isInteger(kayitli) && kayitli > 0 && kayitli < toplam) setAdim(kayitli);
-    setHazir(true);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  const git = useCallback((yeni: number, kaydir = true) => {
-    const s = Math.max(0, Math.min(toplam - 1, yeni));
-    setAdim(s);
-    yaz(konumAnahtari, String(s));
-    if (kaydir && kutu.current && kutu.current.getBoundingClientRect().top < 0) kutu.current.scrollIntoView({ behavior: "smooth", block: "start" });
-  }, [toplam, konumAnahtari]);
-
-  // Yan menüdeki "Bu notta" bağlantıları ilgili sayfayı açar
-  useEffect(() => {
-    const degisti = () => {
+    const ac = (ilk: boolean) => {
       const hedef = decodeURIComponent(window.location.hash.slice(1));
-      const sayfa = idler.findIndex((l) => l.includes(hedef));
-      if (sayfa >= 0) git(adimlar.findIndex((a) => a.tur === "sayfa" && a.no === sayfa), false);
+      const s = ilk && !hedef ? sonKonu(kayit) : undefined;
+      const i = konular.findIndex((k) => k.id === (hedef || (s?.hafta === hafta ? s.konu : "")));
+      if (i < 0) return;
+      setNo(i);
+      sonKonuYaz(kayit, hafta, konular[i].id);
+      if (!ilk) window.scrollTo({ top: 0, behavior: "instant" });
     };
+    ac(true);
+    setHazir(true);
+    const degisti = () => ac(false);
     window.addEventListener("hashchange", degisti);
     return () => window.removeEventListener("hashchange", degisti);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [git]);
+  }, [kayit, hafta]);
+
+  const git = useCallback((i: number) => {
+    if (i < 0 || i >= konular.length) return;
+    setNo(i);
+    sonKonuYaz(kayit, hafta, konular[i].id);
+    window.history.replaceState(window.history.state, "", `#${konular[i].id}`);
+    window.scrollTo({ top: 0, behavior: "instant" });
+    baslik.current?.focus({ preventScroll: true });
+  }, [konular, kayit, hafta]);
+
+  const anladim = () => {
+    bitir(hafta, konu.id);
+    if (hesapta) fetch("/api/takip", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ dersId: kayit, hafta, tur: "not", konu: konu.id }), keepalive: true }).catch(() => {});
+    git(no + 1);
+  };
 
   // Klavye: sağ/sol ok
   useEffect(() => {
     const tus = (e: KeyboardEvent) => {
-      const el = e.target as HTMLElement;
-      if (el.closest("input, textarea, select, [contenteditable=true]") || e.altKey || e.ctrlKey || e.metaKey) return;
-      if (e.key === "ArrowRight") git(adim + 1);
-      if (e.key === "ArrowLeft") git(adim - 1);
+      if ((e.target as HTMLElement).closest("input, textarea, select, [contenteditable=true], [role=region], pre") || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === "ArrowRight") git(no + 1);
+      if (e.key === "ArrowLeft") git(no - 1);
     };
     window.addEventListener("keydown", tus);
     return () => window.removeEventListener("keydown", tus);
-  }, [adim, git]);
+  }, [no, git]);
 
   // Dokunmatik kaydırma
-  const bas = useRef<{ x: number; y: number } | null>(null);
-  const dokunBasla = (e: React.TouchEvent) => { bas.current = { x: e.touches[0].clientX, y: e.touches[0].clientY }; };
+  const dokunma = useRef<{ x: number; y: number } | null>(null);
   const dokunBit = (e: React.TouchEvent) => {
-    if (!bas.current) return;
-    const dx = e.changedTouches[0].clientX - bas.current.x;
-    const dy = e.changedTouches[0].clientY - bas.current.y;
-    bas.current = null;
-    // Tablo ya da kod gibi yana kayan alanlarda sayfa değişmez
-    if ((e.target as HTMLElement).closest("[role=region], pre")) return;
-    if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) git(adim + (dx < 0 ? 1 : -1));
+    if (!dokunma.current) return;
+    const dx = e.changedTouches[0].clientX - dokunma.current.x, dy = e.changedTouches[0].clientY - dokunma.current.y;
+    dokunma.current = null;
+    // Tablo ya da kod gibi yana kayan alanlarda konu değişmez
+    if ((e.target as HTMLElement).closest("[role=region], pre, textarea")) return;
+    if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) git(no + (dx < 0 ? 1 : -1));
   };
 
-  const a = adimlar[adim] ?? adimlar[0];
-  const sonSayfa = adim === toplam - 1;
+  const govde = (
+    <div className="min-w-0">
+      <section className="bg-[#1b3558] text-white">
+        <div className="mx-auto grid max-w-4xl items-center gap-8 px-4 py-8 sm:px-8 sm:py-10 md:grid-cols-[minmax(0,1fr)_auto]">
+          <div>
+            <p className="font-semibold text-[#c9e3ff]">{konu ? `${hafta}. hafta: ${haftaBaslik}` : `${hafta}. hafta`}</p>
+            <h1 ref={baslik} tabIndex={-1} className="mt-2 text-3xl font-extrabold leading-tight tracking-tight outline-none sm:text-[2.6rem]">{konu ? <Zengin metin={konu.ad} /> : haftaBaslik}</h1>
+            {rozet}
+            {konular.length > 1 && (
+              <ol className="mt-6 flex flex-wrap gap-y-2" aria-label="Haftanın konuları">
+                {konular.map((k, i) => {
+                  const b = bitenler_.includes(k.id);
+                  return (
+                    <li key={k.id} className="flex items-center">
+                      {i > 0 && <span aria-hidden className="h-0.5 w-2 bg-white/40 sm:w-4" />}
+                      <button type="button" onClick={() => git(i)} aria-current={i === no ? "step" : undefined} aria-label={`${i + 1}. konu: ${k.ad}${b ? " (bitti)" : ""}`} title={k.ad}
+                        className={`grid h-8 w-8 place-items-center rounded-full border-2 text-sm font-bold tabular-nums transition-colors ${i === no ? "border-[#f4a27f] bg-[#f4a27f] text-[#1b3558]" : b ? "border-[#a9d2ff] bg-[#a9d2ff] text-[#1b3558]" : "border-white/50 hover:border-white"}`}>
+                        {b && i !== no ? <Ikon ad="onay" boyut={14} /> : i + 1}
+                      </button>
+                    </li>
+                  );
+                })}
+              </ol>
+            )}
+          </div>
+          {ders && <DersResmi icerik={ders.icerik} className="hidden w-52 rounded-3xl md:block" />}
+        </div>
+      </section>
+
+      <article className="mx-auto max-w-4xl px-4 py-8 sm:px-8 sm:py-10" onTouchStart={(e) => { dokunma.current = { x: e.touches[0].clientX, y: e.touches[0].clientY }; }} onTouchEnd={dokunBit}>
+        {no === 0 && bas}
+        {konu ? (
+          <div key={konu.id} className={`transition-opacity duration-200 ${hazir ? "opacity-100" : "opacity-0"}`}>
+            {konu.icerik}
+            {konu.sorular.map((s) => (s.cevap === undefined ? <KisaSoru key={s.id} soru={s} /> : <KendinCoz key={s.id} soru={s} />))}
+          </div>
+        ) : bos}
+        {sonMu && son}
+
+        <nav className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-3xl bg-mavi-100 p-4 sm:p-5" aria-label="Konular arası geçiş">
+          {no > 0 ? <button type="button" onClick={() => git(no - 1)} className="min-w-0 max-w-full truncate text-left text-sm font-semibold text-mavi-700 underline underline-offset-4">Önceki: <Zengin metin={konular[no - 1].ad} /></button>
+            : sonMu || <span />}
+          {!sonMu ? (
+            <button type="button" onClick={anladim} className="btn-ana rounded-2xl">Anladım, sıradaki konu</button>
+          ) : (
+            <span className="flex flex-wrap items-center gap-x-5 gap-y-3">
+              {testHref && sonrakiHafta && <Link href={sonrakiHafta.href} onClick={konu && anladim} className="text-sm font-semibold text-mavi-700 underline underline-offset-4">Sonraki hafta</Link>}
+              {testHref ? <Link href={testHref} onClick={konu && anladim} className="btn-ana rounded-2xl">Bitirdim, hafta testine geç</Link>
+                : sonrakiHafta && <Link href={sonrakiHafta.href} onClick={konu && anladim} className="btn-ana rounded-2xl">Sonraki hafta: {sonrakiHafta.baslik}</Link>}
+            </span>
+          )}
+        </nav>
+        {alt}
+      </article>
+    </div>
+  );
+  if (!ders) return govde;
   return (
-    <div ref={kutu} className="scroll-mt-24" onTouchStart={dokunBasla} onTouchEnd={dokunBit}>
-      <p className="sr-only">Sayfa {Math.min(adim + 1, toplam)} / {toplam}</p>
-      <div className="h-1.5 overflow-hidden rounded-full bg-mavi-50" role="progressbar" aria-label="Okuma ilerlemesi" aria-valuemin={1} aria-valuemax={toplam} aria-valuenow={adim + 1}>
-        <div className="h-full rounded-full bg-mavi-600 transition-[width] duration-300" style={{ width: `${((adim + 1) / toplam) * 100}%` }} />
-      </div>
-
-      <div className={`mt-6 min-h-[50vh] transition-opacity duration-200 ${hazir ? "opacity-100" : "opacity-0"}`} aria-live="polite">
-        {a.tur === "sayfa" ? <div key={`s${a.no}`}>{sayfalar[a.no]}</div> : <AraSoruKarti key={`q${a.no}`} soru={sorular[a.no]} devam={() => git(adim + 1)} />}
-      </div>
-
-      {sonSayfa && son}
-
-      <nav className="mt-8 flex items-center justify-between gap-3" aria-label="Sayfalar arası geçiş">
-        <button type="button" onClick={() => git(adim - 1)} disabled={adim === 0} className="btn-cerceve min-w-0 text-sm disabled:invisible">
-          ← Önceki
-        </button>
-        {!sonSayfa ? (
-          <button type="button" onClick={() => git(adim + 1)} className="btn-ana min-w-0 text-sm">
-            <span className="truncate">Sonraki{adimlar[adim + 1]?.tur === "sayfa" ? `: ${basliklar[adimlar[adim + 1].no]}` : ": kısa soru"}</span> →
-          </button>
-        ) : sonrakiHafta && (
-          <Link href={sonrakiHafta.href} className="btn-cerceve min-w-0 text-sm">
-            <span className="truncate">Sonraki hafta: {sonrakiHafta.baslik}</span> →
-          </Link>
-        )}
-      </nav>
+    <div className="lg:grid lg:grid-cols-[290px_minmax(0,1fr)]">
+      <HaftaMenusu ders={ders} bitti={bitti} hafta={hafta} konu={konu?.id} />
+      {govde}
     </div>
   );
 }
 
-function AraSoruKarti({ soru, devam }: { soru: AraSoru; devam: () => void }) {
+function SoruKutusu({ ad, ikon, children }: { ad: string; ikon: "soru" | "kalem"; children: ReactNode }) {
+  return (
+    <section className="mt-8 rounded-3xl border border-mavi-100 bg-yuzey p-5 shadow-kart sm:p-6" aria-label={ad}>
+      <h2 className="flex items-center gap-2.5 text-lg font-bold text-mavi-900"><span className="grid h-8 w-8 place-items-center rounded-xl bg-mavi-100 text-mavi-700"><Ikon ad={ikon} boyut={16} /></span>{ad}</h2>
+      {children}
+    </section>
+  );
+}
+
+function KisaSoru({ soru }: { soru: KonuSorusu }) {
   const [secim, setSecim] = useState<number | null>(null);
   const cevaplandi = secim !== null;
   return (
-    <div className="rounded-3xl border border-mavi-100 bg-mavi-50/60 p-5 sm:p-8">
-      <p className="text-sm font-bold text-mavi-600">Anladın mı?</p>
-      <SoruMetni metin={soru.metin} className="mt-2 text-lg font-semibold text-mavi-900" />
-      <div className="mt-5 grid gap-2">
+    <SoruKutusu ad="Hızlı soru" ikon="soru">
+      <SoruMetni metin={soru.metin} className="mt-4 font-semibold text-mavi-900" />
+      <div className="mt-4 grid gap-2">
         {soru.siklar.map((s, i) => {
-          const dogru = i === soru.dogru;
           const stil = !cevaplandi
-            ? "border-mavi-100 bg-yuzey hover:border-mavi-300"
-            : dogru ? "border-nane-koyu/40 bg-nane text-nane-koyu" : i === secim ? "border-seftali-koyu/40 bg-seftali text-seftali-koyu" : "border-mavi-100 bg-yuzey opacity-60";
+            ? "border-mavi-100 hover:border-mavi-400"
+            : i === soru.dogru ? "border-nane-koyu/40 bg-nane text-nane-koyu" : i === secim ? "border-seftali-koyu/40 bg-seftali text-seftali-koyu" : "border-mavi-100 opacity-60";
           return (
-            <button key={i} type="button" disabled={cevaplandi} onClick={() => setSecim(i)} className={`rounded-2xl border px-4 py-3 text-left transition ${stil}`}>
-              {soru.siklar.length === 5 && <b className="mr-2">{"ABCDE"[i]})</b>}<Zengin metin={s} />
+            <button key={i} type="button" disabled={cevaplandi} onClick={() => setSecim(i)} className={`flex items-start gap-3 rounded-2xl border px-3 py-2.5 text-left transition-colors ${stil}`}>
+              <span aria-hidden className="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-mavi-100 text-sm font-bold text-mavi-700">{"ABCDE"[i]}</span><span className="min-w-0 pt-0.5"><Zengin metin={s} /></span>
             </button>
           );
         })}
       </div>
-      {cevaplandi && (
-        <div className="mt-5">
-          <p className="font-bold">{secim === soru.dogru ? "Doğru." : "Bu sefer olmadı."}</p>
-          {soru.aciklama && <SoruMetni adimli metin={soru.aciklama} className="mt-1 text-sm text-slate-700" />}
+      <div aria-live="polite">
+        {cevaplandi && (
+          <div className="mt-4">
+            <p className="font-bold">{secim === soru.dogru ? "Doğru." : "Bu sefer olmadı."}</p>
+            {soru.aciklama && <SoruMetni adimli metin={soru.aciklama} className="mt-1 text-sm text-slate-700" />}
+          </div>
+        )}
+      </div>
+    </SoruKutusu>
+  );
+}
+
+function KendinCoz({ soru }: { soru: KonuSorusu }) {
+  const [acik, setAcik] = useState(false);
+  return (
+    <SoruKutusu ad="Kendin çöz" ikon="kalem">
+      <SoruMetni metin={soru.metin} className="mt-4 font-semibold text-mavi-900" />
+      <textarea rows={4} aria-label="Çözümün" className="giris-alani mt-4" />
+      <button type="button" onClick={() => setAcik(!acik)} aria-expanded={acik} className="btn-cerceve mt-3 text-sm">{acik ? "Çözümü gizle" : "Çözümü göster"}</button>
+      {acik && (
+        <div className="mt-4 text-sm text-slate-700">
+          <SoruMetni adimli metin={soru.cevap!} />
+          {soru.aciklama && <SoruMetni adimli metin={soru.aciklama} className="mt-3 border-t border-mavi-100 pt-3" />}
         </div>
       )}
-      <div className="mt-6 flex justify-end">
-        <button type="button" onClick={devam} className={cevaplandi ? "btn-ana text-sm" : "rounded-full px-4 py-2 text-sm font-semibold text-slate-600 hover:bg-yuzey"}>
-          {cevaplandi ? "Okumaya devam →" : "Atla"}
-        </button>
-      </div>
-    </div>
+    </SoruKutusu>
   );
 }

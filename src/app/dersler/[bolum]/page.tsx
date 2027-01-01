@@ -4,7 +4,9 @@ import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
 import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
 import HazirEtiketi from "@/components/HazirEtiketi";
-import { bolumDersleri, bolumGetir, hazirHaftalar } from "@/lib/depo";
+import DersResmi from "@/components/ders/DersResmi";
+import { sql } from "@/lib/db";
+import { bolumDersleri, bolumGetir, hazirHaftalar, icerikKimligi } from "@/lib/depo";
 import { adminMi, bolumErisimi, erisimVarMi, profilGerekli, UCRETSIZ_HAFTA } from "@/lib/uyelik";
 import { bolumIstekleri, DURUM_ADI, istekAnahtari } from "@/lib/icerikIstek";
 import IstekDugmesi from "@/components/IstekDugmesi";
@@ -26,10 +28,12 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   if (!bolum || !bolumErisimi(oturum, bolum.id)) notFound();
 
   const admin = adminMi(oturum);
-  const [katalog, hazir, istekler, secim] = await Promise.all([
+  const [katalog, hazir, istekler, secim, okunanlar] = await Promise.all([
     bolumDersleri(bolum.id), hazirHaftalar(), bolumIstekleri(bolum.id, oturum.kullaniciId),
     admin ? Promise.resolve(null) : dersSecimi(oturum.kullaniciId),
+    sql()<{ ders_id: string; n: number }[]>`select ders_id, count(*)::int as n from konu_goruntulemeler where kullanici_id = ${oturum.kullaniciId} and tur = 'not' group by ders_id`.catch(() => []),
   ]);
+  const okunan = new Map(okunanlar.map((r) => [r.ders_id, r.n]));
   const donemlik = !admin && oturum.uyelik.kapsam === "secili";
   const paketKilitli = donemlik && (await paketDersleriKilitli(oturum));
   // Okul planı olan öğrencide dersler okulun dönemlerine göre gruplanır (yalnızca sıralama; liste öğrencinin seçimi)
@@ -105,25 +109,34 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
       {[...gruplar.entries()].map(([grup, liste]) => (
         <section key={grup} className="mt-10">
           <h2 className="baslik border-b-2 border-mavi-100 pb-2 text-xl">{grup}</h2>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {liste.map((d) => (
+          <ul className="mt-4 grid grid-cols-1 items-start gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            {/* Hazır dersler önde */}
+            {[...liste].sort((a, b) => Number(hazir.has(b.id)) - Number(hazir.has(a.id))).map((d) => {
+              const h = hazir.get(d.id), n = okunan.get(d.id) ?? 0;
+              return (
               <li key={d.id}>
-                <Link href={`/dersler/${bolum.id}/${d.id}`} className="kart flex items-center justify-between gap-3 p-4 transition hover:shadow-kabarik">
-                  <span>
-                    <span className="block text-xs font-semibold text-slate-600">{d.kod}</span>
-                    <span className="font-semibold">{d.ad}</span>
+                <Link href={`/dersler/${bolum.id}/${d.id}`} className="flex h-full items-center overflow-hidden rounded-3xl border border-mavi-100 bg-yuzey shadow-kart transition hover:shadow-kabarik sm:flex-col sm:items-stretch">
+                  {h && <DersResmi icerik={icerikKimligi(d.id)} className="min-h-24 w-28 shrink-0 self-stretch sm:h-32 sm:w-full" />}
+                  <span className="flex min-w-0 flex-1 flex-col gap-2 p-4">
+                    <span className="text-xs font-semibold text-slate-600">{d.kod}</span>
+                    <span className="flex-1 font-bold leading-snug">{d.ad}</span>
+                    {h && n > 0 && h.hazir >= h.toplam ? (
+                      <span className="flex items-center gap-3 text-xs font-semibold tabular-nums text-slate-600">
+                        <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-mavi-100"><span className="block h-full rounded-full bg-nane-koyu" style={{ width: `${(n / h.toplam) * 100}%` }} /></span>{n} / {h.toplam} hafta
+                      </span>
+                    ) : h ? (
+                      <span><HazirEtiketi {...h} /></span>
+                    ) : dersIstegi(d.id, d.ad) ? (
+                      <span><span className="etiket bg-limon text-limon-koyu">{dersIstegi(d.id, d.ad)!.benim ? "İstedin" : `${dersIstegi(d.id, d.ad)!.destek} istek`}</span></span>
+                    ) : adminMi(oturum) ? (
+                      // Henüz içeriği olmayan ders: yalnızca yönetici görür
+                      <span><span className="etiket bg-mavi-50 text-mavi-700">İçerik yok</span></span>
+                    ) : null}
                   </span>
-                  {hazir.has(d.id) ? (
-                    <HazirEtiketi {...hazir.get(d.id)!} />
-                  ) : dersIstegi(d.id, d.ad) ? (
-                    <span className="etiket shrink-0 bg-limon text-limon-koyu">{dersIstegi(d.id, d.ad)!.benim ? "İstedin" : `${dersIstegi(d.id, d.ad)!.destek} istek`}</span>
-                  ) : adminMi(oturum) ? (
-                    // Henüz içeriği olmayan ders: yalnızca yönetici görür
-                    <span className="etiket shrink-0 bg-mavi-50 text-mavi-700">İçerik yok</span>
-                  ) : null}
                 </Link>
               </li>
-            ))}
+              );
+            })}
           </ul>
         </section>
       ))}

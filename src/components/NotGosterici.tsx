@@ -44,61 +44,46 @@ function hucreler(satir: string): string[] {
 const baslikId = (metin: string) =>
   metin.toLocaleLowerCase("tr-TR").replace(/[^a-z0-9çğıöşü]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
 
-export function notBasliklari(md: string): { id: string; metin: string }[] {
-  return md
-    .split("\n")
-    .filter((s) => /^## /.test(s))
-    .map((s) => s.slice(3).trim())
-    .map((metin) => ({ id: baslikId(metin), metin }));
-}
-
-export type NotSayfasi = { md: string; baslik: string; idler: string[] };
+/** baslik: konunun sıra numarasız adı (sayfada ayrıca gösterilir, md içinde yoktur) */
+export type NotSayfasi = { id: string; md: string; baslik: string };
 
 /**
- * Notu "sayfa sayfa" okuma için ## başlıklarından böler. Başlıktan önceki giriş ilk bölüme eklenir;
- * çok uzun bölüm ### başlıklarından ikiye-üçe ayrılır (her parça "(devam)" başlığıyla gösterilir).
+ * Notu konu konu okuma için ## başlıklarından böler. Başlıktan önceki giriş ilk konuya eklenir;
+ * çok uzun konu ### başlıklarından bölünür ve her parça kendi ### başlığıyla ayrı konu olur.
  */
 export function notSayfalari(md: string, enUzun = 6000): NotSayfasi[] {
-  const satirlar = md.replace(/\r\n/g, "\n").split("\n");
   const bolumler: { baslik: string; satirlar: string[] }[] = [];
-  let giris: string[] = [];
-  let kodIcinde = false;
-  for (const s of satirlar) {
-    if (s.trim().startsWith("```")) kodIcinde = !kodIcinde;
-    if (!kodIcinde && /^## /.test(s)) bolumler.push({ baslik: s.slice(3).trim(), satirlar: [s] });
+  const giris: string[] = [];
+  let kod = false;
+  for (const s of md.replace(/\r\n/g, "\n").split("\n")) {
+    if (s.trim().startsWith("```")) kod = !kod;
+    if (!kod && /^## /.test(s)) bolumler.push({ baslik: s.slice(3).trim(), satirlar: [] });
     else if (bolumler.length) bolumler[bolumler.length - 1].satirlar.push(s);
-    else giris.push(s);
+    else if (!/^# /.test(s)) giris.push(s); // # başlığı sayfada zaten gösteriliyor
   }
-  // İlk # başlığı sayfada zaten gösteriliyor; geri kalan giriş metni varsa ilk bölüme katılır
-  giris = giris.filter((s) => !/^# /.test(s));
-  if (!bolumler.length) return [{ md, baslik: "Ders notu", idler: [] }];
-  if (giris.some((s) => s.trim())) bolumler[0].satirlar = [...giris, "", ...bolumler[0].satirlar];
+  if (!bolumler.length) return [{ id: "ders-notu", md, baslik: "Ders notu" }];
+  bolumler[0].satirlar.unshift(...giris, "");
 
   const sayfalar: NotSayfasi[] = [];
+  const ekle = (baslik: string, satirlar: string[]) => {
+    const id = baslikId(baslik), ayni = sayfalar.filter((s) => s.id === id || s.id.startsWith(`${id}--`)).length;
+    sayfalar.push({ id: ayni ? `${id}--${ayni + 1}` : id, md: satirlar.join("\n"), baslik: baslik.replace(/^\d+[.)]\s+/, "") });
+  };
   for (const b of bolumler) {
-    const id = baslikId(b.baslik);
-    const metin = b.satirlar.join("\n");
-    if (metin.length <= enUzun) { sayfalar.push({ md: metin, baslik: b.baslik, idler: [id] }); continue; }
     // ### başlıklarında böl, parçaları enUzun'u aşmayacak şekilde birleştir
     const parcalar: string[][] = [[]];
-    let kod = false;
     for (const s of b.satirlar) {
       if (s.trim().startsWith("```")) kod = !kod;
-      if (!kod && /^### /.test(s) && parcalar[parcalar.length - 1].length) parcalar.push([]);
+      if (!kod && /^### /.test(s) && parcalar[parcalar.length - 1].some((x) => x.trim())) parcalar.push([]);
       parcalar[parcalar.length - 1].push(s);
     }
-    let birikim: string[] = [];
-    const grup: string[][] = [];
+    const gruplar: string[][] = [[]];
     for (const p of parcalar) {
-      if (birikim.length && [...birikim, ...p].join("\n").length > enUzun) { grup.push(birikim); birikim = []; }
-      birikim = [...birikim, ...p];
+      const son = gruplar[gruplar.length - 1];
+      if (son.length && [...son, ...p].join("\n").length > enUzun) gruplar.push(p);
+      else son.push(...p);
     }
-    if (birikim.length) grup.push(birikim);
-    grup.forEach((g, i) => sayfalar.push({
-      md: i === 0 ? g.join("\n") : [`## ${b.baslik} (devam)`, ...g].join("\n"),
-      baslik: i === 0 ? b.baslik : `${b.baslik} (devam)`,
-      idler: i === 0 ? [id] : [],
-    }));
+    gruplar.forEach((g, i) => (i === 0 ? ekle(b.baslik, g) : ekle(g[0].slice(4).trim(), g.slice(1))));
   }
   return sayfalar;
 }

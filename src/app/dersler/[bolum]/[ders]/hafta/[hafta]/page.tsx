@@ -2,19 +2,20 @@ import Link from "next/link";
 import { Suspense } from "react";
 import Ikon from "@/components/Ikon";
 import { notFound, redirect } from "next/navigation";
-import Yol from "@/components/Yol";
-import NotGosterici, { notBasliklari, notSayfalari } from "@/components/NotGosterici";
-import SayfaliNot, { type AraSoru } from "./SayfaliNot";
+import NotGosterici, { notSayfalari } from "@/components/NotGosterici";
+import SayfaliNot from "./SayfaliNot";
 import DersVideolari from "@/components/DersVideosu";
 import { bolumGetir, dersGetir, dersSorulari, haftaSoruSayilari, mufredatGetir } from "@/lib/depo";
 import { aiHazirMi } from "@/lib/ai";
 import { haftaOnaylari } from "@/lib/haftaOnayi";
 import { bolumErisimi, profilGerekli, erisimVarMi } from "@/lib/uyelik";
-import { dersHaftaErisimi, paketDersleriKilitli } from "@/lib/dersErisimi";
+import { dersErisimi, dersHaftaErisimi, paketDersleriKilitli } from "@/lib/dersErisimi";
 import { TakildimSaglayici } from "@/components/CanliTahta";
 import { onkosulKonulari } from "@/lib/eksikKonu";
 import OkumaKaydi from "./OkumaKaydi";
-import SonKontrol, { type KontrolSorusu } from "./SonKontrol";
+import SonKontrol from "./SonKontrol";
+import { bitenKonular, dersOzeti } from "@/lib/dersOzeti";
+import { haftaKonulari } from "@/lib/konuSorulari";
 import IstekDugmesi from "@/components/IstekDugmesi";
 import { bolumIstekleri, istekAnahtari } from "@/lib/icerikIstek";
 
@@ -45,26 +46,11 @@ export default async function DersNotu({ params }: P) {
   }
   const onaylar = hafta.not ? await haftaOnaylari(ders.id, no, hafta.not) : [];
   const onaylayan = onaylar.flatMap((o) => (o.ad ? [o.ad] : [])).join("; ");
-  const onceki = mufredat.haftalar.find((h) => h.hafta === no - 1);
   const sonraki = mufredat.haftalar.find((h) => h.hafta === no + 1);
   const testVar = aiHazirMi() || (sayilar.get(no) ?? 0) > 0;
-  const basliklar = hafta.not ? notBasliklari(hafta.not) : [];
-  const sayfalar = hafta.not ? notSayfalari(hafta.not) : [];
-  // Sayfalar arasına serpiştirilen "Anladın mı?" soruları: haftanın kolay test soruları (her 3 sayfada bir)
-  // Not sonunda da 3 soruluk "Anladın mı?" kontrolü: ara sorulardan sonra kalan kolay (yetmezse orta) sorular
-  const araSoruSayisi = Math.floor((sayfalar.length - 1) / 3);
-  const SIRA = { kolay: 0, orta: 1, zor: 2 } as const;
-  const havuz = hafta.not
-    ? (await dersSorulari(ders.id, [no]))
-        .filter((s) => s.zorluk !== "zor" && s.tip !== "klasik")
-        .sort((x, y) => SIRA[x.zorluk] - SIRA[y.zorluk] || (x.id < y.id ? -1 : 1))
-    : [];
-  const araSorular: AraSoru[] = havuz.filter((s) => s.zorluk === "kolay").slice(0, araSoruSayisi)
-    .map((s) => ({ metin: s.metin, siklar: s.siklar, dogru: s.dogru, aciklama: s.aciklama }));
-  const kontrolSorulari: KontrolSorusu[] = havuz.slice(araSorular.length, araSorular.length + 3)
-    .map((s) => ({ id: s.id, metin: s.metin, siklar: s.siklar, dogru: s.dogru, aciklama: s.aciklama }));
+  const [tamErisim, bitenler, sorular] = await Promise.all([dersErisimi(oturum, ders.id), bitenKonular(oturum.kullaniciId, ders.id), hafta.not ? dersSorulari(ders.id, [no]) : []]);
+  const { konular, kontrol } = haftaKonulari(hafta.not ? notSayfalari(hafta.not) : [], sorular);
   const dersHref = `/dersler/${bolum.id}/${ders.id}`;
-  const haftaHref = (h: number) => `${dersHref}/hafta/${h}`;
   const videoYok = !hafta.videolar?.length;
   const videoIstegi = videoYok
     ? (await bolumIstekleri(bolum.id, oturum.kullaniciId)).find((i) => i.anahtar === istekAnahtari({ tur: "video", bolumId: bolum.id, dersId: ders.id, dersAdi: ders.ad, hafta: no }))
@@ -72,100 +58,47 @@ export default async function DersNotu({ params }: P) {
 
   const onkosullar = hafta.not ? await onkosulKonulari(oturum, ders, no) : [];
 
-  // Okuma sonu: teste geçiş (sayfalı okumada yalnızca son sayfada görünür)
-  const okumaSonu = (
-            <>
-            {kontrolSorulari.length === 3 && <SonKontrol dersId={ders.id} sorular={kontrolSorulari} />}
-            {testVar && (
-              <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-3xl bg-[#1b3558] p-6 text-white">
-                <p className="text-lg font-bold">Konuyu bitirdin</p>
-                <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="rounded-full bg-white px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-[#e8f2fd]">Testini çöz</Link>
-              </div>
-            )}
-            </>
-          );
+  const testHref = testVar ? `/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay` : undefined;
+  const alt = (
+    <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+      {videoYok && <IstekDugmesi kucuk govde={{ tur: "video", dersId: ders.id, hafta: no }} istendi={videoIstegi?.benim ?? false} destek={videoIstegi?.destek ?? 0} metin="Video iste" />}
+      {hafta.not && <Link href={`/icerik-ilkeleri?adres=${encodeURIComponent(`${ders.ad}, ${no}. hafta`)}#bildir`} className="text-xs font-semibold text-slate-500 hover:text-mavi-700 hover:underline">Hata bildir</Link>}
+    </div>
+  );
 
   return (
-    <div className="kapsayici py-10">
+    <>
       <OkumaKaydi dersId={ders.id} hafta={no} />
-      <Yol parcalar={[{ ad: bolum.ad, href: `/dersler/${bolum.id}` }, { ad: ders.ad, href: dersHref }, { ad: `${no}. hafta` }]} />
-      <div className="mt-4 flex items-center gap-4">
-        <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl text-xl font-bold ${no <= 7 ? "bg-mavi-100 text-mavi-700" : "bg-seftali text-seftali-koyu"}`}>{no}</span>
-        <div className="min-w-0">
-          <h1 className="baslik text-3xl sm:text-4xl">{hafta.baslik}</h1>
-          {onaylar.length > 0 && (
-            <p className="mt-2 flex items-start gap-1.5 text-sm text-nane-koyu">
-              <Ikon ad="onay" boyut={16} className="mt-0.5 shrink-0" />
-              <span><b className="font-semibold">Bu notu akademisyen kontrol etti</b>{onaylayan && `: ${onaylayan}`}</span>
-            </p>
-          )}
-        </div>
-      </div>
-
-      <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_300px]">
-        {/* Uzun notun parçaları sonradan iner; sınır olmazsa React sayfayı tarayıcıda baştan çizer */}
-        <Suspense>
-        <article className="kart min-w-0 p-6 sm:p-10">
-          {/* Video notun başında: önce izle, sonra oku */}
-          {hafta.videolar && hafta.videolar.length > 0 && <div className="mb-8 border-b border-mavi-100 pb-8"><DersVideolari videolar={hafta.videolar} /></div>}
-          {hafta.not ? (
-            <TakildimSaglayici dersId={ders.id} hafta={no} onkosullar={onkosullar}>
-            <SayfaliNot
-              anahtar={`${ders.id}:${no}`}
-              sayfalar={sayfalar.map((sf) => <NotGosterici key={sf.baslik} md={sf.md} />)}
-              basliklar={sayfalar.map((sf) => sf.baslik)}
-              idler={sayfalar.map((sf) => sf.idler)}
-              sorular={araSorular}
-              son={okumaSonu}
-              sonrakiHafta={sonraki && { href: haftaHref(sonraki.hafta), baslik: `${sonraki.hafta}. ${sonraki.baslik}` }}
-            />
-            </TakildimSaglayici>
-          ) : (
-            <>
-              <div className="py-6 text-center">
-                <Ikon ad="belge" boyut={32} className="mx-auto text-mavi-600" />
-                <p className="mt-2 text-lg font-bold">Bu haftanın ders notu hazırlanıyor</p>
-                <ul className="mx-auto mt-5 max-w-md list-disc space-y-1 pl-6 text-left text-slate-700">{hafta.altKonular.map((a) => <li key={a}>{a}</li>)}</ul>
-              </div>
-              {okumaSonu}
-            </>
-          )}
-
-          {!hafta.not && <nav className="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Haftalar arası geçiş">
-            {onceki ? (
-              <Link href={haftaHref(onceki.hafta)} className="rounded-2xl border border-mavi-100 p-4 transition hover:border-mavi-300 hover:bg-mavi-50">
-                <span className="text-xs font-bold text-slate-500">← Önceki hafta</span>
-                <span className="mt-0.5 block font-bold">{onceki.hafta}. {onceki.baslik}</span>
-              </Link>
-            ) : <span />}
-            {sonraki && (
-              <Link href={haftaHref(sonraki.hafta)} className="rounded-2xl border border-mavi-100 p-4 text-right transition hover:border-mavi-300 hover:bg-mavi-50">
-                <span className="text-xs font-bold text-slate-500">Sonraki hafta →</span>
-                <span className="mt-0.5 block font-bold">{sonraki.hafta}. {sonraki.baslik}</span>
-              </Link>
+      {/* Uzun notun parçaları sonradan iner; sınır olmazsa React sayfayı tarayıcıda baştan çizer */}
+      <Suspense>
+        <TakildimSaglayici dersId={ders.id} hafta={no} onkosullar={onkosullar}>
+          <SayfaliNot
+            kayit={ders.id}
+            hafta={no}
+            haftaBaslik={hafta.baslik}
+            ders={dersOzeti(ders, mufredat, tamErisim)}
+            bitenler={bitenler}
+            hesapta
+            konular={konular.map((k) => ({ id: k.id, ad: k.baslik, icerik: <NotGosterici md={k.md} />, sorular: k.sorular }))}
+            rozet={onaylar.length > 0 && (
+              <p className="mt-4 flex items-start gap-1.5 text-sm text-[#daf5ea]">
+                <Ikon ad="onay" boyut={16} className="mt-0.5 shrink-0" />
+                <span><b className="font-semibold">Bu notu akademisyen kontrol etti</b>{onaylayan && `: ${onaylayan}`}</span>
+              </p>
             )}
-          </nav>}
-        </article>
-        </Suspense>
-
-        <Suspense>
-        <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
-          {basliklar.length > 0 && (
-            <div className="kart">
-              <p className="text-sm font-bold">Bu notta</p>
-              <ol className="mt-2 space-y-1.5 text-sm">
-                {basliklar.map((b) => <li key={b.id}><a href={`#${b.id}`} className="text-slate-600 hover:text-mavi-700 hover:underline">{b.metin}</a></li>)}
-              </ol>
-            </div>
-          )}
-          {testVar && <Link href={`/testler?ders=${ders.id}&haftalar=${no}&zorluk=kolay`} className="btn-ana w-full">Testi çöz</Link>}
-          <div className="flex flex-col items-center gap-3">
-            {videoYok && <IstekDugmesi kucuk govde={{ tur: "video", dersId: ders.id, hafta: no }} istendi={videoIstegi?.benim ?? false} destek={videoIstegi?.destek ?? 0} metin="Video iste" />}
-            {hafta.not && <Link href={`/icerik-ilkeleri?adres=${encodeURIComponent(`${ders.ad}, ${no}. hafta`)}#bildir`} className="text-xs font-semibold text-slate-500 hover:text-mavi-700 hover:underline">Hata bildir</Link>}
-          </div>
-        </aside>
-        </Suspense>
-      </div>
-    </div>
+            // Video notun başında: önce izle, sonra oku
+            bas={hafta.videolar && hafta.videolar.length > 0 && <div className="mb-8 border-b border-mavi-100 pb-8"><DersVideolari videolar={hafta.videolar} /></div>}
+            son={kontrol.length === 3 && <SonKontrol dersId={ders.id} sorular={kontrol} />}
+            alt={alt}
+            bos={<>
+              <p className="text-lg font-bold">Bu haftanın ders notu hazırlanıyor</p>
+              <ul className="mt-4 list-disc space-y-1 pl-6 text-slate-700">{hafta.altKonular.map((a) => <li key={a}>{a}</li>)}</ul>
+            </>}
+            testHref={testHref}
+            sonrakiHafta={sonraki && { href: `${dersHref}/hafta/${sonraki.hafta}`, baslik: `${sonraki.hafta}. ${sonraki.baslik}` }}
+          />
+        </TakildimSaglayici>
+      </Suspense>
+    </>
   );
 }
