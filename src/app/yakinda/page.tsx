@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Ikon, { type IkonAdi } from "@/components/Ikon";
 import Logo from "@/components/Logo";
@@ -25,6 +26,7 @@ const OZELLIKLER = [
  */
 export default function Yakinda() {
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="relative min-h-screen overflow-hidden bg-mavi-50">
       <div aria-hidden className="marka-serit relative" />
       <div className="relative mx-auto flex min-h-[calc(100vh-3px)] min-h-[calc(100dvh-3px)] max-w-2xl flex-col items-center justify-center px-5 py-14 text-center">
@@ -76,5 +78,6 @@ export default function Yakinda() {
         <p className="mt-1 text-xs text-slate-500">E-Üni bağımsız bir eğitim teknolojisi platformudur; herhangi bir üniversite veya resmi kurumla bağlantısı bulunmamaktadır.</p>
       </div>
     </div>
+    </Suspense>
   );
 }

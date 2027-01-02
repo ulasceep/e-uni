@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { unstable_cache } from "next/cache";
@@ -78,6 +79,7 @@ export default async function AnaSayfa() {
   };
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
@@ -164,5 +166,6 @@ export default async function AnaSayfa() {
         </section>
       </div>
     </>
+    </Suspense>
   );
 }

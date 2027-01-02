@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Yol from "@/components/Yol";
@@ -45,6 +46,7 @@ export default async function SonBirSaat({ params, searchParams }: P) {
   const dersHref = `/dersler/${bolum.id}/${ders.id}`;
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-10">
       <div className="yazdirmada-gizle"><Yol parcalar={[{ ad: bolum.ad, href: `/dersler/${bolum.id}` }, { ad: ders.ad, href: dersHref }, { ad: "Son 1 saat" }]} /></div>
       <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
@@ -91,5 +93,6 @@ export default async function SonBirSaat({ params, searchParams }: P) {
         </div>
       )}
     </div>
+    </Suspense>
   );
 }

@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import Ikon from "@/components/Ikon";
 import { notFound } from "next/navigation";
@@ -59,6 +60,7 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
   }
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici pb-12 pt-6 sm:pt-12">
       {adminMi(oturum) && <Yol parcalar={[{ ad: "Dersler", href: "/dersler" }, { ad: bolum.ad }]} />}
       <AltMenu ogeler={admin ? [] : DERS_MENUSU} aktif="/dersler">
@@ -169,5 +171,6 @@ export default async function BolumSayfasi({ params }: { params: Promise<{ bolum
       )}
       </AltMenu>
     </div>
+    </Suspense>
   );
 }

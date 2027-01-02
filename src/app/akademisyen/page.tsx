@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Ikon, { type IkonAdi } from "@/components/Ikon";
@@ -43,6 +44,7 @@ export default async function Akademisyen() {
   const pay = fiyat > 0 ? Math.floor((fiyat * HOCA_PAY_ORANI) / 100) : 0;
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-12 sm:py-16">
       <section className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr]">
         <div>
@@ -115,5 +117,6 @@ export default async function Akademisyen() {
         </div>
       </section>
     </div>
+    </Suspense>
   );
 }

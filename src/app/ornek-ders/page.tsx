@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -27,6 +28,7 @@ export default async function OrnekDers() {
   if (!hafta?.not) notFound();
   const { konular, kontrol } = haftaKonulari(notSayfalari(hafta.not), sorular);
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <>
       <SayfaliNot
         kayit={`ornek:${ICERIK}`}
@@ -45,5 +47,6 @@ export default async function OrnekDers() {
         <Link href="/icerik-ilkeleri" className="btn-cerceve">Notlar nasıl hazırlanıyor?</Link>
       </div>
     </>
+    </Suspense>
   );
 }

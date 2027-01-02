@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import AsistanSohbet from "@/components/asistan/AsistanSohbet";
 import HaftaIzgarasi, { DurumLejant } from "@/components/asistan/HaftaIzgarasi";
@@ -38,6 +39,7 @@ export default async function AsistanSayfasi() {
   ];
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-12">
       <AltMenu ogeler={ASISTAN_MENUSU} aktif="/asistan">
       <h1 className="baslik text-4xl">Durumun</h1>
@@ -83,5 +85,6 @@ export default async function AsistanSayfasi() {
       )}
       </AltMenu>
     </div>
+    </Suspense>
   );
 }

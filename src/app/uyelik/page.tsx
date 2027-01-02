@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Planlar from "@/components/Planlar";
@@ -24,6 +25,7 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
   const satisAcik = !bolum || oturum?.profil?.rol === "admin" || (await satisAcikMi(bolum.id)).acik;
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div>
       <section>
         <div className="kapsayici py-14 text-center">
@@ -77,5 +79,6 @@ export default async function UyelikSayfasi({ searchParams }: { searchParams: Pr
         </div>
       </section>
     </div>
+    </Suspense>
   );
 }

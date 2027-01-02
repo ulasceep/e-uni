@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import AltMenu, { DERS_MENUSU } from "@/components/AltMenu";
 import Ikon from "@/components/Ikon";
@@ -62,6 +63,7 @@ export default async function TestlerSayfasi({ searchParams }: P) {
   const hazirDersler = erisilen.filter((d) => hazirIdler.has(d.id) && bolumErisimi(oturum, d.bolumId));
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-12">
       <AltMenu ogeler={DERS_MENUSU} aktif="/testler">
       <p className="text-sm font-semibold text-seftali-koyu">Örnek vize ve final</p>
@@ -99,5 +101,6 @@ export default async function TestlerSayfasi({ searchParams }: P) {
       )}
       </AltMenu>
     </div>
+    </Suspense>
   );
 }

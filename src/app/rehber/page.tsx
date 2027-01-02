@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { rehberBolumleri, siteAdresi } from "@/lib/rehber";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
 export default async function Rehber() {
   const gruplar = await rehberBolumleri();
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-12">
       <h1 className="baslik text-4xl sm:text-5xl">Bölüm bölüm dersler ve konular</h1>
       <p className="mt-3 max-w-2xl text-lg text-slate-600">Bölümünü seç; konulara ve örnek sorulara bak.</p>
@@ -38,5 +40,6 @@ export default async function Rehber() {
         <Link href="/kayit" className="btn-ana mt-4">Ücretsiz kayıt ol</Link>
       </div>
     </div>
+    </Suspense>
   );
 }

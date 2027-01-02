@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -26,6 +27,7 @@ export default async function RehberBolum({ params }: P) {
     gruplar.set(k, [...(gruplar.get(k) ?? []), d]);
   }
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-12">
       <Yol parcalar={[{ ad: "Ders rehberi", href: "/rehber" }, { ad: r.bolum.ad }]} />
       <p className="mt-4 text-sm font-semibold text-mavi-600">{r.bolum.duzey === "onlisans" ? "Önlisans · 2 yıllık program" : "Lisans programı"}</p>
@@ -53,5 +55,6 @@ export default async function RehberBolum({ params }: P) {
         <Link href="/kayit" className="mt-4 inline-flex rounded-full bg-white px-6 py-2.5 font-semibold text-[#1b3558] transition-colors hover:bg-mavi-50">Ücretsiz başla →</Link>
       </div>
     </div>
+    </Suspense>
   );
 }

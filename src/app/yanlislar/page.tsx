@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Zengin from "@/components/Formul";
 import Link from "next/link";
 import Ikon from "@/components/Ikon";
@@ -92,6 +93,7 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
   const haftaAdi = (dersId: string, h: number) => mufredatlar.get(dersId)?.haftalar.find((m) => m.hafta === h)?.baslik ?? "";
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-12">
       <AltMenu ogeler={ASISTAN_MENUSU} aktif="/yanlislar">
       <h1 className="baslik text-4xl">Yanlış defteri</h1>
@@ -180,5 +182,6 @@ export default async function YanlisDefteri({ searchParams }: { searchParams: Pr
       {goster === "ogrenilen" && ogrenilen.length === 0 && <p className="mt-8 text-slate-600">Henüz öğrenilmiş soru yok.</p>}
       </AltMenu>
     </div>
+    </Suspense>
   );
 }

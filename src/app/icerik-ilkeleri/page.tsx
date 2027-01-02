@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { siteAdresi } from "@/lib/rehber";
 import BildirimFormu from "./BildirimFormu";
@@ -33,6 +34,7 @@ const BOLUMLER: { baslik: string; maddeler: string[] }[] = [
 export default async function IcerikIlkeleri({ searchParams }: { searchParams: Promise<{ adres?: string | string[] }> }) {
   const { adres } = await searchParams;
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici max-w-3xl py-12 sm:py-16">
       <h1 className="baslik text-4xl">Ders notları nasıl hazırlanıyor</h1>
       <p className="mt-4 text-lg text-slate-600">Çalıştığın notun nereden geldiğini, nasıl kontrol edildiğini ve hata görünce ne yapacağını burada bulursun.</p>
@@ -47,5 +49,6 @@ export default async function IcerikIlkeleri({ searchParams }: { searchParams: P
         <BildirimFormu adres={typeof adres === "string" ? adres.slice(0, 300) : ""} />
       </section>
     </div>
+    </Suspense>
   );
 }

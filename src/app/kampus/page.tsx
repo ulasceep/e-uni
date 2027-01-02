@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Ikon from "@/components/Ikon";
 import Link from "next/link";
@@ -59,6 +60,7 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
     `flex items-center gap-2 rounded-xl px-3 py-2 text-sm transition ${etkin ? "bg-mavi-100 font-bold text-mavi-800" : "text-slate-700 hover:bg-mavi-50"}`;
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-8 sm:py-10">
       {/* ============ Kampüs kapağı ============ */}
       <section className="kart overflow-hidden p-0" aria-labelledby="kampus-baslik">
@@ -216,5 +218,6 @@ export default async function KampusSayfasi({ searchParams }: { searchParams: Pr
         </aside>
       </div>
     </div>
+    </Suspense>
   );
 }

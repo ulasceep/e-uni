@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { redirect } from "next/navigation";
 import Link from "next/link";
 import Ikon from "@/components/Ikon";
@@ -78,6 +79,7 @@ export default async function PanelSayfasi() {
     : { ust: "Çalışmaya devam", baslik: "Kısa bir test çöz", aciklama: "", href: "/testler", dugme: "Test oluştur" };
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-12">
       <AltMenu ogeler={BUGUN_MENUSU} aktif="/panel">
       <h1 className="baslik text-4xl">Bugün</h1>
@@ -195,5 +197,6 @@ export default async function PanelSayfasi() {
       )}
       </AltMenu>
     </div>
+    </Suspense>
   );
 }

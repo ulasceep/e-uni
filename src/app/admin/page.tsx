@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import SutunGrafik from "@/components/admin/SutunGrafik";
@@ -53,6 +54,7 @@ export default async function GenelBakis() {
     ...(ai ? [{ ad: "Not asistanı (bu ay)", deger: ai.not, alt: `Tahmini maliyet ≈ ${ai.usd.toFixed(2)} USD`, href: null }] : []),
   ];
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="space-y-6">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
         {kartlar.map((k) => {
@@ -115,5 +117,6 @@ export default async function GenelBakis() {
         <SutunGrafik baslik="Çözülen sınavlar" birim="sınav" veri={gunluk.map((g) => ({ etiket: g.gun, deger: g.sinav }))} />
       </div>
     </div>
+    </Suspense>
   );
 }

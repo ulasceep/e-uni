@@ -1,8 +1,10 @@
+import { Suspense } from "react";
 import type { Bolum } from "@/lib/sozlesme";
 
 /** Yasal metin sayfalarının ortak düzeni: başlık + bölümler (birden çok paragraf madde imiyle) */
 export default function YasalMetin({ baslik, bolumler }: { baslik: string; bolumler: Bolum[] }) {
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici max-w-3xl py-12">
       <h1 className="baslik text-4xl">{baslik}</h1>
       {bolumler.map(([b, p]) => (
@@ -12,5 +14,6 @@ export default function YasalMetin({ baslik, bolumler }: { baslik: string; bolum
         </section>
       ))}
     </div>
+    </Suspense>
   );
 }

@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import AltMenu, { BUGUN_MENUSU } from "@/components/AltMenu";
 import Ikon from "@/components/Ikon";
 import type { Metadata } from "next";
@@ -42,6 +43,7 @@ export default async function TakvimSayfasi() {
   const bugunOrani = plan.bugun.toplam ? Math.round((plan.bugun.tamam / plan.bugun.toplam) * 100) : 0;
 
   return (
+    <Suspense>{/* Yavaş bağlantıda sayfanın baştan çizilmesini önler (#418) */}
     <div className="kapsayici py-12">
       <AltMenu ogeler={BUGUN_MENUSU} aktif="/takvim">
       <div className="flex flex-wrap items-end justify-between gap-4">
@@ -168,5 +170,6 @@ export default async function TakvimSayfasi() {
       </details>
       </AltMenu>
     </div>
+    </Suspense>
   );
 }
