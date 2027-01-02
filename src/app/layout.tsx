@@ -9,6 +9,7 @@ import KaynakYakalayici from "@/components/KaynakYakalayici";
 import ZiyaretSayaci from "@/components/ZiyaretSayaci";
 import { Suspense } from "react";
 import { cookies, headers } from "next/headers";
+import { siteAyarlari } from "@/lib/siteAyarlari";
 import { adminMi, oturumGetir } from "@/lib/uyelik";
 
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin", "latin-ext"], variable: "--font-jakarta", display: "swap" });
@@ -54,7 +55,10 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
       </html>
     );
   }
-  const o = await oturumGetir().catch(() => null);
+  const [o, a] = await Promise.all([oturumGetir().catch(() => null), siteAyarlari()]);
+  // E-ticaret künyesi (6563 sayılı Kanun): satıcı bilgileri
+  const kunye = [a.unvan, a.adres, a.vergiDairesi && a.vergiNo ? `${a.vergiDairesi} V.D. ${a.vergiNo}` : "", a.mersis ? `MERSİS ${a.mersis}` : "", a.etbis ? `ETBİS ${a.etbis}` : ""].filter(Boolean);
+  if (kunye.length && a.kep) kunye.push(`KEP: ${a.kep}`);
   const kullanici = o ? { ad: o.profil?.ad ?? "", admin: adminMi(o), uyelikAktif: o.uyelik.aktif } : null;
   return (
     <html lang="tr" className={`${jakarta.variable} ${matematik.variable}`} data-tema={tema}>
@@ -65,7 +69,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         {!kullanici?.admin && <ZiyaretSayaci />}
         <Navbar kullanici={kullanici} />
         <main id="icerik" tabIndex={-1} className="flex-1 outline-none">{children}</main>
-        <Footer girisli={Boolean(kullanici)} />
+        <Footer girisli={Boolean(kullanici)} kunye={kunye.join(" · ")} yil={new Date().getFullYear()} />
       </body>
     </html>
   );

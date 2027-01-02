@@ -1,11 +1,10 @@
+"use client";
+
 import Link from "next/link";
 import Logo from "./Logo";
-import { siteAyarlari } from "@/lib/siteAyarlari";
 
-export default async function Footer({ girisli }: { girisli: boolean }) {
-  const a = await siteAyarlari();
-  // E-ticaret künyesi (6563 sayılı Kanun): satıcı bilgileri
-  const kunye = [a.unvan, a.adres, a.vergiDairesi && a.vergiNo ? `${a.vergiDairesi} V.D. ${a.vergiNo}` : "", a.mersis ? `MERSİS ${a.mersis}` : "", a.etbis ? `ETBİS ${a.etbis}` : ""].filter(Boolean);
+// Tarayıcı bileşeni: sunucu bileşeniyken içeriği ayrı parça olarak iniyor, yavaş bağlantıda React sayfayı baştan çiziyordu (#418)
+export default function Footer({ girisli, kunye, yil }: { girisli: boolean; kunye: string; yil: number }) {
   return (
     <footer className="mt-20 border-t border-mavi-100 bg-yuzey">
       <div className="kapsayici grid grid-cols-2 gap-8 py-12 sm:grid-cols-3">
@@ -40,12 +39,12 @@ export default async function Footer({ girisli }: { girisli: boolean }) {
           </ul>
         </div>
       </div>
-      {kunye.length > 0 && (
-        <p className="kapsayici pb-4 text-center text-xs text-slate-500">{kunye.join(" · ")}{a.kep ? ` · KEP: ${a.kep}` : ""}</p>
+      {kunye && (
+        <p className="kapsayici pb-4 text-center text-xs text-slate-500">{kunye}</p>
       )}
       <div className="border-t border-mavi-100 px-4 py-4 text-center text-xs text-slate-400">
         <p className="mb-1 text-slate-500">E-Üni bağımsız bir eğitim teknolojisi platformudur; herhangi bir üniversite veya resmi kurumla bağlantısı bulunmamaktadır.</p>
-        © {new Date().getFullYear()} e-üni · Yapay zekâ içerikleri hata içerebilir; kaynağından doğrula.
+        © {yil} e-üni · Yapay zekâ içerikleri hata içerebilir; kaynağından doğrula.
       </div>
     </footer>
   );
